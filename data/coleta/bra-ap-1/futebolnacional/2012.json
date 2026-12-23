@@ -1,0 +1,418 @@
+{
+ "jogos_registrados": "45",
+ "jogos_com_resultado": "44",
+ "gols": "107",
+ "completude": "67.45",
+ "artilheiro": "Armando Maranhão (Independente) 7 gols",
+ "observacoes": "Decisão do campeonato chegou aos tribunais. O STJD decidiu em dezembro que o título ficasse com o Oratório. Pesquisa: Gerson Rodrigues Fonte: site Bola na Área",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-04-29",
+   "mandante": "Santos",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "0EA008F5F8B3E020443BC7A95B5BC6B8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-01",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Oratório",
+   "code": "524748F57EDB4142C46ABF52D0A7CA06",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-03",
+   "mandante": "São Paulo FC",
+   "placar": "1-1",
+   "visitante": "Independente",
+   "code": "85B07B909352FE01E41F7F4BE8C4F045",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-05",
+   "mandante": "Santana",
+   "placar": "1-1",
+   "visitante": "Trem",
+   "code": "BB83D32A2DDEBC87052A9542F35DD2C6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-06",
+   "mandante": "São Paulo FC",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "E0E8FFFF78F675C6B9FCBE358423C99B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-08",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Oratório",
+   "code": "EEB79463B74AC3E1B96EA89D7815734E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-10",
+   "mandante": "Trem",
+   "placar": "2-2",
+   "visitante": "São José",
+   "code": "AAE0411A49C0D971BAFDA900F41B315F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-12",
+   "mandante": "Santana",
+   "placar": "1-1",
+   "visitante": "Independente",
+   "code": "D20079C823E3B9442160209622636A37",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-13",
+   "mandante": "São José",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "code": "FEF75A5B287E30C4636D06F11BF991CF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-15",
+   "mandante": "Oratório",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "55BD2943C3BCD4C88880A831EB95262B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-17",
+   "mandante": "Trem",
+   "placar": "0-1",
+   "visitante": "Independente",
+   "code": "F81E83BF32999A33A3ABCC84E195C274",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-19",
+   "mandante": "Santana",
+   "placar": "1-1",
+   "visitante": "São Paulo FC",
+   "code": "B71195424C30EE0C8E4D5AB0A083D887",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-20",
+   "mandante": "Santos",
+   "placar": "2-1",
+   "visitante": "Trem",
+   "code": "D91E99685CB8577D4671A1345702A2A8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-22",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "São Paulo FC",
+   "code": "606810B661095836A19FE720DF85E746",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-24",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Santana",
+   "code": "2C432A0D0BA5D2B6F238F76AA4469606",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-26",
+   "mandante": "Independente",
+   "placar": "1-1",
+   "visitante": "Oratório",
+   "code": "7E84CFB5A5DAD27858FA1A5C35437AA5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-27",
+   "mandante": "Trem",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "code": "57FC86892944209AE56917A801C0FE12",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-29",
+   "mandante": "Oratório",
+   "placar": "1-0",
+   "visitante": "São Paulo FC",
+   "code": "0965B2B5BA37D968092C7A0FF511A526",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-05-31",
+   "mandante": "Santos",
+   "placar": "2-1",
+   "visitante": "Independente",
+   "code": "1337BFE61734FEE6C9A2A4AC0E824446",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-02",
+   "mandante": "Santana",
+   "placar": "1-2",
+   "visitante": "São José",
+   "code": "D96FDD636670E6E7B855BE08D389A567",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-03",
+   "mandante": "Trem",
+   "placar": "1-1",
+   "visitante": "São Paulo FC",
+   "code": "1AE793258E01E025BEAA12CAE6BAD21C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-05",
+   "mandante": "Oratório",
+   "placar": "0-1",
+   "visitante": "Santana",
+   "code": "712904FD5B38D9FE9B329A0315259D79",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-07",
+   "mandante": "Santos",
+   "placar": "0-0",
+   "visitante": "São José",
+   "code": "CC79C759B9D23B314792D9CE7538009C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-09",
+   "mandante": "Independente",
+   "placar": "0-2",
+   "visitante": "Ypiranga",
+   "code": "CAB36FF5189C47B8FB1D59C06DD53F2E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-11",
+   "mandante": "Oratório",
+   "placar": "3-3",
+   "visitante": "Trem",
+   "code": "D69E788B24F9C53A257D4710EE55DDF3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-12",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "São Paulo FC",
+   "code": "71CB4DA78B93A879FC99E5DE218FB601",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-14",
+   "mandante": "Santos",
+   "placar": "2-2",
+   "visitante": "Santana",
+   "code": "DF9651BF729618836559994EFF60084E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2012-06-16",
+   "mandante": "Independente",
+   "placar": "3-2",
+   "visitante": "São José",
+   "code": "652698C6545A3A07006B985B7F72F2C5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2012-07-21",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Oratório",
+   "code": "951CECD6689CEE34A2151B394D25C908",
+   "nota": "[Anderson 74] [Oratório conquistou o 1º Turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-06-24",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Independente",
+   "code": "3263AE68E066958E3C2247D33D9B960A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-06-26",
+   "mandante": "Oratório",
+   "placar": "0-0",
+   "visitante": "Santos",
+   "code": "F91B5E8C71C10137B99B5ABD52FA5141",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-06-28",
+   "mandante": "São José",
+   "placar": "1-1",
+   "visitante": "Santana",
+   "code": "FFB8F14FCDAC33777E74E0FD3EBD25E7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-01",
+   "mandante": "Oratório",
+   "placar": "3-2",
+   "visitante": "São José",
+   "code": "32348E1377F959604F6D1837F7319B58",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-05",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Ypiranga",
+   "code": "4155C539437D1694A786675DB7310C8F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-07",
+   "mandante": "Independente",
+   "placar": "2-2",
+   "visitante": "Santana",
+   "code": "A601FB3953ADD39B9600D60149E23920",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-08",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Oratório",
+   "code": "255A8A1DF76E68C9CB97F2239C6270B1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-14",
+   "mandante": "Santana",
+   "placar": "1-2",
+   "visitante": "Santos",
+   "code": "BA1241E52A7160A91E17FE6C1AA5C961",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-15",
+   "mandante": "São José",
+   "placar": "3-2",
+   "visitante": "Independente",
+   "code": "439CC06B24316E4A4DD38E531788156B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-17",
+   "mandante": "Ypiranga",
+   "placar": "0-3",
+   "visitante": "Santana",
+   "code": "4026B99E98B1795775C37859D8F4A818",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-21",
+   "mandante": "Independente",
+   "placar": "1-4",
+   "visitante": "Santos",
+   "code": "8C0B826AB89731D16A3482BC4C2ED3DF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-24",
+   "mandante": "Independente",
+   "placar": "1-1",
+   "visitante": "Oratório",
+   "code": "3606300BB16293CEA02BC3B1AD705613",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-28",
+   "mandante": "Oratório",
+   "placar": "1-0",
+   "visitante": "Santana",
+   "code": "D89A88F201B910A039B78380662A3BC1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-07-29",
+   "mandante": "São José",
+   "placar": "1-2",
+   "visitante": "Santos",
+   "code": "4E1A79253D7268B3EF728386315380D1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2012-08-02",
+   "mandante": "São José",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "A1F97139F16BBF7FE1F1F7F541CC35EF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2012-08-02",
+   "mandante": "Oratório",
+   "placar": "-",
+   "visitante": "Santos",
+   "code": "15E1E4F3686CEEDA93DB114F939D9DD9",
+   "nota": "[O Santos não compareceu. Houve vários problemas de comunicação entre a FAF e o TJD/AP sobre a data do jogo. A decisão do campeonato chegou aos tribunais. O STJD decidiu em dezembro que o título ficasse com o Oratório.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2B54D4441125324FA9922E46DE036AF0&lang=pt-br",
+ "campeao": "Oratório",
+ "vice": "Ypiranga"
+}

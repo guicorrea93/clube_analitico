@@ -3034,3 +3034,268 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    2011 (página sem acentos); 2023 (os W.O. do Ferroviário).
 8. **Próximos campeonatos:** os outros estaduais que faltam (ES, TO, AC, AP), na construção em lotes do Guilherme; a
    reconferência das páginas do Internet Archive quando a RSSSF voltar.
+
+## Recado de fim de coleta — bra-to-1 (Tocantinense) — 23/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12 (versão 2, refeita com
+a RSSSF, com as recomendações).
+
+1. **O que foi feito:**
+   - **Números:** 34 edições (1993 a 2026, as profissionais), todas com jogos (nenhuma só com campeão e vice); 1.874 jogos
+     (1.704 da RSSSF e 170 do Futebol Nacional); 31 clubes (17 novos no banco); gols com autor: 36% (1.818 de 5.091);
+     cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablessz/to{ano}.htm`, 31 páginas de jogos, 1993-2008, 2010-2023 e 2026, mais
+     `tocamp.htm` e `totops.htm`; as de ano e a lista de campeões vieram do site em 22/12, na pesquisa do escopo; a de 2024
+     só tem a tabela sem placares; a lista de artilheiros é a cópia do Internet Archive de 04/08/2025, com o site fora do ar
+     em 23/12, `rsssfbrasil/origem.json`; `to2025.htm` não existe, nem no Internet Archive); ogol (jogos de 2008 a 2026; o
+     calendário de 2010 está vazio e antes de 2008 as edições do ogol não têm jogos); Futebol Nacional (2009 e 2024, D-60;
+     2025, sem página; o resumo como 3ª lista de campeão e vice); Wikipédia pt (campeão e vice,
+     "Predefinição:Campeões do Campeonato Tocantinense de Futebol": o artigo não tem a tabela).
+   - **Código:** `coleta/bra-to-1/`, copiado do Acreano. Novidades: a lista da Wikipédia lida da predefinição, uma linha por
+     ano (`importar.campeoes`); a data da rodada levada para baixo de cada grupo (1997, `rsssf_to1._data_depois_do_grupo`);
+     os pênaltis entre parênteses no fim da linha ("(pen. 1-3)", "(Alvorada win 6-5 on penalties)"), que o leitor comum
+     perdia; o ano entre parênteses no nome do clube não vira cidade (`clubes_to1.sem_ogol`, "Paraíso EC (1999)").
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 34 edições, 1.874 jogos, 17 clubes novos, nenhuma trava, nenhum aviso de cidade.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-to-1` (competição nova: nome curto "Tocantinense", região TO);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 35 jogos (1999: 4, os resultados dados contra o Paraíso excluído; 2006: 1;
+     2009: 18, o Ipiranga suspenso; 2018: 5, o Paraíso excluído; 2023: 7, o Palmas, que desistiu); 6 jogos "n/p";
+   - 12 clubes novos pelo ogol (Araguacema, Arsenal-TO, Atlético Cerrado, Batalhão, Bela Vista-TO, Força Jovem-TO,
+     Guaraí, Ipiranga-TO, Juventude-TO, Nova Conquista, São José-TO, Tubarão-TO) e 5 só pela RSSSF (`rs-to1-`: Intercap,
+     Miracema, Clube dos XXX, Miranorte, Paraíso EC (1999)).
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12, com as recomendações):** 1993-2026; amadores de 1989-1992 fora; Intercap à parte do
+     Paraíso do ogol (decisão 3); União Araguainense = União (276477, decisão 4); Paraíso EC de 1999 clube próprio
+     (decisão A); Atlético Tocantinense = Tocantins FC (15739, decisão B: a ficha do ogol dá fundação em 10/10/1999, antes
+     do primeiro jogo de 2002, e não contradiz).
+   - **Mudou na construção:** nada no escopo. Detalhe novo: os resultados dados fora de campo entram como W.O. sem gols
+     (D-15), também os 4 de 1999 que a página escreve como 1-0 (rsssf_to1, página de 1999); o calendário do ogol de 2015
+     dá o Tocantins FC no lugar do Tocantins EC de Miracema (a página e o Futebol Nacional dão o de Miracema:
+     `importar.CORRIGE_OGOL`); a ficha do Ipiranga de Aliança fica com a cidade da página (Aliança do Tocantins; o ogol dá
+     Palmas: `clubes_to1.FICHA_CORRIGIDA`).
+   - **Campeão:** pelas três listas; à mão 2025 (Araguaína) e 2026 (Tocantinópolis) (a lista da RSSSF vai até 2024).
+   - **Vice:** por duas das três fontes; VICE_PELA_TABELA em 1993 (Intercap: a tabela da página e o Futebol Nacional; a
+     Wikipédia dá o Gurupi); nos outros anos as três concordam (2009, 2024 e 2025 só Wikipédia e Futebol Nacional).
+   - **Placares:** nenhum corrigido.
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 6): 1998 Gurupi 0-1 Palmas (01/04, Futebol Nacional; a página o põe em
+     29/03, o dia do Interporto 4-0 Gurupi); os 5 W.O. de 2018 (as datas da página e do Futebol Nacional; o ogol dá outras).
+   - **Correções nas páginas** (`rsssf_to1.py`): 1997 (a "Tocantins Cup" sai; a data da rodada embaixo de cada grupo);
+     1998 ("March 8th:"); 1997 e 1999 ("First Leg [Jun 22]"); 1999 (os 4 jogos dados contra o Paraíso viram W.O.;
+     "[3-4 pen]"); 2001 ("Qualifiers" é a 2ª fase); 2021 e 2022 ("[B] " na frente das semifinais); linhas de tabela com J
+     diferente de V+E+D (2002 Gurupi, 2004 Araguaína, 2006 Miracema, 2008 Tubarão); os pênaltis entre parênteses;
+     `totops.htm` (as notas "[1]" e "MEC" = Miracema); fases: 1995 (os dois turnos e o quadrangular), 2000 (a final em
+     três jogos), 2012 (turnos com fases dentro) e 2013 (os dois turnos com final própria).
+   - **Identidade dos clubes:**
+     - "Tocantins" é o Tocantins EC, de Miracema (94479), nos anos em que o cabeçalho só tem ele, e o Tocantins FC, de
+       Palmas (15739), em 2008-2013; em 2006 e 2007 a página escreve "Tocantins/M" e "Tocantins/P"; "Atlético"
+       (2002-2005) é o Tocantins FC; o Miracema EC é outro clube (`rs-to1-miracema`);
+     - "Intercap" é o Intercap (1993-2006, `rs-to1-intercap`), menos nas linhas de 2010 e 2012 e no Futebol Nacional de
+       2009, onde é o Paraíso EC (3293; a lista de participantes da página diz Paraíso); "Paraíso" de 1999 é o
+       `rs-to1-paraiso-ec-1999`;
+     - Ricanato (2016) = Capital FC (85267) e NC Paraíso (2021-2022, a parceria do Nova Conquista com o Paraíso FC) = Nova
+       Conquista (104794), como no ogol; "Clube dos XXX" = "Clube dos Trinta" (Araguaína);
+     - as fichas do ogol têm fundação anterior aos primeiros jogos de cada clube (Alvorada 27/01/1993, Tocantins EC
+       10/03/1993, Araguaína e Palmas 1997, Colinas 08/03/2001, Capital FC 2012);
+     - cidades dos 5 clubes que só a RSSSF tem, pelos cabeçalhos das páginas (`cidades_rsssf.csv`).
+6. **O que não deu e pendências:**
+   - **RSSSF:** trocar `totops.htm` pela do site quando ele voltar; 2025 sem página (404); 2024 sem placares e 2009 parada
+     na 1ª fase (por isso o Futebol Nacional).
+   - **Série C de 1995:** o Intercap está no código 3293 ("Paraíso"), que aqui é o Paraíso EC de 2007 em diante (decisão 3:
+     o Intercap fica à parte); a revisão decide se a Série C passa para o `rs-to1-intercap`. A ficha do ogol 3293 dá
+     fundação em 13/07/1992 (a do Intercap, provavelmente).
+   - **Punições de pontos** (2008, 2010, 2023 e 2025): não entram na classificação calculada (como nos outros estaduais);
+     ficam nas tabelas publicadas e na observação de 2023 e 2025.
+   - **2025:** o mata-mata de março, anulado pelo STJD (4 jogos do União, "[Cancelado]" no Futebol Nacional), fica de fora.
+   - **Autores dos gols:** as páginas de 1993-2003, 2006-2008, 2012 e 2015 não trazem (2010 e 2011 quase nada).
+   - **2ª divisão, Torneio Início e taças de turno:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (11, contra 97 que batem): 1999, 2018 e 2023 (os W.O.
+   sem gols, que as tabelas contam 1-0 ou 3-0), 2006 (3: o W.O. de 17/06 e a "Overall table" sem as finais), 2001 e 2005
+   (erros da página nos gols sofridos); a identidade dos três Tocantins e dos três clubes de Paraíso do Tocantins; 2015 (o
+   Tocantins do ogol trocado).
+8. **Próximos campeonatos:** os outros estaduais que faltam (ES, AP), na construção em lotes do Guilherme.
+
+## Recado de fim de coleta — bra-ap-1 (Amapaense) — 23/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12 (versão 2, com a RSSSF).
+
+1. **O que foi feito:**
+   - **Números:** 81 edições (1944 a 2026, sem 1949 e 1996; 1944-1990 é a era amadora), 44 com jogos e 37 só com campeão
+     e vice; 1.371 jogos; 26 clubes (16 novos no banco); gols com autor: 37% (1.434 de 3.903); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesae/ap{ano}.htm`, 35 páginas com jogos, mais `apcamp.htm` e `aptops.htm`; todas do
+     site: as 48 da pesquisa de 22/12 e a `aptops.htm` de 23/12; `rsssfbrasil/origem.json` vazio); ogol (jogos de 2012 a
+     2026; antes o calendário dele é vazio); Futebol Nacional (1962, 1964 e 2025, sem página; 1965, 1974, 2010, 2012,
+     2021 e 2024, D-60; o resumo como 3ª lista de campeão e vice); Wikipédia pt (campeão e vice, artigo "Campeonato
+     Amapaense de Futebol", tabelas "Fase amadora" e "Fase profissional").
+   - **Código:** `coleta/bra-ap-1/`, copiado do Acreano. Novidades: as duas tabelas da Wikipédia (a profissional com o
+     placar entre o campeão e o vice e as linhas de 2022-2025 começando com "||", `importar.campeoes`); os turnos com
+     final própria de 1997-2003, 2006, 2007 e 2011 (`rsssf_ap1.ANOS_TURNOS`, com "First Phase" lido como "First Stage" em
+     1998 e 1999); as datas por extenso abreviadas ("Apr 24th:", 1998); os pênaltis entre parênteses ("(pen. 10-9)") e
+     colados ao nome ("Independente(p. 9-8)", 2022) e o "pk 6-5" (2004); os artilheiros empatados sem os gols nas linhas de
+     baixo (`pacote.artilheiros`); a observação das edições só com o pódio diz se o vice falta por só a Wikipédia dá-lo ou
+     por nenhuma lista.
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 81 edições, 1.371 jogos, 16 clubes novos, nenhuma trava (aviso: 1 clube sem cidade, o Municipal).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-ap-1` (competição nova: nome curto "Amapaense", região AP);
+   - 37 edições só com campeão e vice (29 delas sem vice); 1972 com nota (título dividido na RSSSF);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 3 jogos (2002 Santos x São Paulo, 2015 Ypiranga x Macapá, 2024 Trem x
+     Santos);
+   - 2 clubes novos pelo ogol (São Paulo-AP, Portuguesa-AP) e 14 só pela RSSSF ou pelo Futebol Nacional (`rs-ap1-`).
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12, com as recomendações):** 1949 fica de fora; 1972 Santana campeão e São José vice, com nota;
+     uma competição só para as eras amadora e profissional; os anos de 3 a 9 jogos (1963, 1972, 1977, 1988 e 1989) só com o
+     pódio, salvo a final entre os jogos.
+   - **A pendência da pesquisa:** as páginas de 1945, 1955, 1958, 1984 e 1986 (ligadas nas páginas vizinhas) dão 404 no
+     site, que voltou em 23/12 (o Internet Archive não tem cópia de 1945, 1958 e 1986): não existem, e nada muda no "só
+     pódio". 2025 também dá 404.
+   - **Mudou na construção (recomendação mais conservadora):** 1972 só com o pódio (o Futebol Nacional tem 5 jogos, 2
+     deles da decisão Santana x São José, 04/02 e 27/05/1973, mas não a série inteira); 1974 com os 2 jogos sem data nem
+     título do alto da página do Futebol Nacional no 1º turno (`edicoes.FASES_FN`); 2008 sem o Macapá 1-1 Santos de 12/05
+     (cancelado no Futebol Nacional, como o Ypiranga 0-0 Santos que a página dá como anulado; a 1ª fase é em turno único e
+     a página traz outro Macapá x Santos), `importar.JOGOS_ANULADOS`; a lista de artilheiros (`aptops.htm`), que a pesquisa
+     não tinha, entrou.
+   - **Campeão:** pelas três listas; à mão 2025 (Trem) e 2026 (Santos) (a lista da RSSSF vai até 2024).
+   - **Vice:** por duas das três fontes; os 48 vices concordam (nenhum VICE_PELA_WIKI nem VICES_MANUAIS); SEM_VICE em 1962
+     (nenhuma lista) e 1964, 1965 e 1974 (só a Wikipédia), anos do Futebol Nacional.
+   - **Correções nas páginas** (`rsssf_ap1.py`): 1975 ("[unknown date]"); 1997 (os títulos "Final First Stage" e "Final
+     Second Stage"); 1998 (os turnos "First Phase"/"Second Phase", o desempate do grupo B e os pênaltis "(Ypiranga 4-3 on
+     pen)"); 1999 (os turnos, as datas por extenso e os pênaltis da final do 1º turno); 2001 (a data na linha do título da
+     final do turno); 2002 (o "Playoff" do turno é desempate); 2004 ("pk 6-5"); 2007 (a página mistura UTF-8 e latin-1:
+     "S?o Jos?", "Amap?"); 2009, 2013, 2016-2020, 2022, 2023 e 2026 (os nomes das fases, `FASE_ANO`); as grafias "Amapa",
+     "Sao Paulo", "Alianca" (1998) e "Ypíranga" (2006).
+   - **Identidade dos clubes:**
+     - o Panair (1944) é o Macapá (15303; "former/antigo Panair EC" na lista da RSSSF; a ficha do ogol dá a fundação em
+       18/11/1944, a data do nome novo) e o Trem Beneficente (Futebol Nacional de 1952) é o Trem;
+     - o "Guarani" dos jogos das páginas é o Guarany Atlético Clube ("GUARANY" nos participantes e na lista de campeões);
+     - os clubes de Macapá só pela RSSSF ou pelo Futebol Nacional (`rs-ap1-`, com "-AP" quando o nome já existe):
+       Construção e Cumaú (1944), Juventus (campeão de 1964, 1966 e 1967), CEA Clube (1963), América, Atlético Latitude Zero
+       e Municipal (Futebol Nacional de 1962-1965), Guarany (campeão de 1977), Treze de Setembro, União e Londrina; o Aliança
+       é de Santana (campeão de 1998), o Mazagão de Mazagão e o Ruy Barbosa de Ferreira Gomes;
+     - o São Paulo (3467, de 1988) entra pelo ogol desde 1998 ("São Paulo FC" no Futebol Nacional); a página de 1991 põe o
+       Independente em Macapá (é o de Santana, 3288, de 1962);
+     - as fichas do ogol têm fundação anterior aos primeiros jogos de cada clube (Santana 1955, Ypiranga 1963, Cristal e
+       Oratório 1969, Santos 1973);
+     - cidades de 13 clubes que só a RSSSF ou o Futebol Nacional têm, pelos cabeçalhos das páginas ("All from Macapá",
+       "Clube Atlético Londrina (Macapá)", o cabeçalho de 1956) e pela lista de campeões (`cidades_rsssf.csv`).
+6. **O que não deu e pendências:**
+   - **2005:** a página dá as finais em 10/07 e 17/07, dentro do 2º turno (10 a 30/07): o São José e o Amapá ficam com
+     dois jogos em 10/07 (o Futebol Nacional só tem o 1º turno; o ogol não tem 2005). Ficou como na página.
+   - **22 jogos sem data**, sem data também no Futebol Nacional: 1962 (12, só a campanha do Santana), 1974 (4), 1975 (3),
+     1985 (as 2 finais) e 1965 (1).
+   - **1962-1965:** só os jogos do Futebol Nacional (em 1962, a campanha do campeão).
+   - **Sem cidade:** Municipal (só no Futebol Nacional de 1964 e 1965).
+   - **2ª divisão, sub-20, Torneio Início e taças/turnos:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (14, contra 103 que batem): 2008 (3; o jogo tirado e
+   uma diferença que sobra), 1975 (2; "several results missing"), 1993 (2), 2001 (2; os pênaltis em colunas), 1973, 1999,
+   2005, 2013 e 2015 (o W.O. que a tabela conta 3-0); as fases dos anos de turnos (1997-2003, 2006, 2007, 2009, 2011, 2013,
+   2014 e 2016); 1985 (só as duas finais, "Fase única").
+8. **Próximos campeonatos:** os outros estaduais que faltam (TO, ES), na construção em lotes do Guilherme.
+
+## Recado de fim de coleta — bra-es-1 (Capixaba) — 23/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 22/12 (versão 2, refeita
+com as páginas da RSSSF; com as recomendações).
+
+1. **O que foi feito:**
+   - **Números:** 110 edições (1917 a 2026; 1917-1929 é a Taça Cidade de Vitória, que a federação reconhece como
+     estadual), 83 com jogos e 27 só com campeão e vice; 5.519 jogos; 92 clubes (66 novos no banco: 56 só pela RSSSF ou
+     pelo Futebol Nacional, `rs-es1-`, e 12 fichas novas do ogol); gols com autor: 25% (3.335 de 13.334); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesae/es{ano}.htm`, 74 páginas, mais `escamp.htm` e `estops.htm`; todas do site: as
+     páginas e a lista vieram da pesquisa do escopo em 22/12, a `estops.htm` na construção; `rsssfbrasil/origem.json`
+     vazio); ogol (jogos de 2006 a 2026; 2002-2005 sem calendário); Futebol Nacional (14 edições, `edicoes.FUTEBOL_NACIONAL`;
+     2 jogos que a página não traz em 1958 e 1975, `importar.JOGOS_DO_FN`; as datas que faltam em 1973 e 2000); Wikipédia
+     pt (artigo "Campeonato Capixaba de Futebol": campeão e vice).
+   - **Código:** `coleta/bra-es-1/`, copiado do Acreano. Novidades: `importar.JOGOS_DO_FN` (jogo do Futebol Nacional que a
+     página não traz, pelo código do jogo, com a fonte do Futebol Nacional); `importar.NOME_LISTA` (os nomes das listas de
+     campeões e vices casados à mão: "Sociedade Desportiva Serra" ia para a Desportiva e "Rio Branco-VN" para o Rio Branco
+     AC); a Wikipédia em três tabelas (1917-1929, 1930-1961, 1962-presente); nas páginas (`rsssf_es1.py`): a data
+     "29/jul/1970", o W.O. "W0-0", os jogos do campeão de 1940 em pares ("A - B 5-2, 2-2"), a página de 1979 com as células
+     da tabela HTML partidas, a data antes do grupo em 1992 e 1993 ("Chave Norte"), o estádio e a hora na linha do jogo e os
+     pênaltis "2 (4) X 2 (3)" de 2018-2026, os acentos perdidos das páginas de 1947, 1996-2001 e 2004-2008 e a tabela
+     repetida antes e depois dos jogos (fica uma); os turnos com fases dentro em 1981, 1982, 2000 e 2007.
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 110 edições, 5.519 jogos, 66 clubes novos, nenhuma trava (aviso: 16 clubes sem cidade).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-es-1` (competição nova: nome curto "Capixaba", região ES);
+   - 27 edições só com campeão e vice, 17 delas sem vice; 25 edições sem vice ao todo (só a Wikipédia dá o vice, ou
+     nenhuma fonte: regra das duas fontes);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 25 jogos; 1 "n/p" (1986) e 1 "abd" (2001, Riachuelo x Estrela do Norte,
+     encerrado aos 68 minutos);
+   - 12 clubes novos pelo ogol (Capixaba, Castelo, Colatina SE, Colatinense, Conilon, Doze, Forte FC, GEL, Pinheiros-ES, Rio
+     Bananal, Sport Capixaba e Tupy-ES) e 56 só pela RSSSF ou pelo Futebol Nacional (`rs-es1-`; o Santo Antônio é o
+     "Santo Antônio-ES" e o Guarapari o "Guarapari" do banco).
+5. **Decisões:**
+   - **Escopo (Guilherme, 22/12, com as recomendações):** 1917-1929 entram; os anos de 3-9 jogos (1917, 1919, 1927, 1929,
+     1951, 1956, 1969 e 1971) com os jogos do Futebol Nacional, sem os cancelados e anulados de 1917 e 1919; 1951 vice o
+     Comercial; vice só da Wikipédia = indefinido; 2014 pela RSSSF, sem os 18 W.O. do Aracruz, com nota.
+   - **Mudou na construção (decisões novas pela recomendação mais conservadora; o Guilherme pode rever):**
+     - 1945: o Rio Branco 15-0 América (05/05/1945), que o Futebol Nacional traz e a página não, **fica de fora**, com
+       nota: o América foi eliminado e os pontos dele cancelados, e as tabelas da página e do Futebol Nacional não contam o
+       jogo (o escopo mandava completar 1945 pelo Futebol Nacional);
+     - o "Capixaba" de 2025-2026 é o Capixaba Sport Club de Guaçuí (ficha do ogol 43253, de 1917), o mesmo "Sport Club
+       Capixaba (Guaçuí)" de 1997 (o escopo o dava como clube novo);
+     - o "Nova Venécia" de 2002 e 2003 é o SE Veneciano, como dizem as próprias páginas ("actually SE Veneciano are the
+       participants, but using the entry in the FA as AA Nova Venécia"; em 2002 a página escreve "Venenciano" em três jogos
+       do mesmo clube); o de 1992-1995 é a AA Nova Venécia;
+     - o Comercial de 1951 (só no Futebol Nacional) fica à parte dos Comerciais de Castelo, Alegre e Muqui, sem cidade
+       ("Comercial-ES"; o escopo diz "sem cidade clara");
+     - o Atlético de 1958-1969 é o "Atlético de Vila Velha" ("Atlético(VV)" no Futebol Nacional), sem cidade no cadastro (a
+       página de 1960 o põe em Vitória).
+   - **Campeão:** pelas três listas; à mão 2025 (Rio Branco) e 2026 (Porto Vitória) (a lista da RSSSF vai até 2024).
+   - **Vice:** por duas das três fontes; VICE_PELA_WIKI em 1945 (Caxias: Wikipédia, Futebol Nacional e a tabela da página;
+     os jogos são só os do Vitória) e 2001 (Estrela do Norte: Wikipédia e a tabela do quadrangular final, com os pontos de
+     bonificação); 1985 Desportiva (Wikipédia e Futebol Nacional; a tabela incompleta da página dá o Estrela do Norte);
+     SEM_VICE em 1926, 1929, 1940, 1954, 1956, 1957, 1958 e 1959.
+   - **Placares** (`placares_corrigidos.csv`, 2): 1981 Colatina 1-1 Estrela do Norte (o Colatina ganhou os pontos, nota da
+     página) e 1984 Rio Branco 2-2 Colatina ("awarded to Rio Branco"): vitória sem gols; pelo ogol, porque fecha a tabela:
+     2009 Colatinense 1-3 Serra, 2018 São Mateus 0-2 Serra e 2022 Serra 2-0 Rio Branco (o Futebol Nacional dá o mesmo nos
+     dois últimos).
+   - **Datas corrigidas** (`datas_corrigidas.csv`, 2, pelo ogol): a 2ª semifinal de 2013 (07/05) e o Vitória 3-1 Serra de
+     2024 (23/01).
+   - **Correções nas páginas** (`rsssf_es1.py`): 1994 (o Aracruz 1-2 de 24/04 é contra o São Mateus: a página dá o Aracruz
+     x Colatina três vezes, e com o jogo trocado as linhas do São Mateus e do Colatina da tabela final fecham); 2003 (dois
+     jogos escritos na coluna da nota de outro jogo, e no Alegrense x Vitória a vitória é do Vitória, não do "Estrela"); 2009
+     (a 2ª final encerrada aos 2-2, resultado dado 2-0); 2020 (a volta das quartas é de 28/11, não 28/01); 2023 (a 2ª final
+     é contra o Nova Venécia, não o Porto Vitória); 2025 ("Jaguaré 0  2 Desportiva", sem o "x"); 1944 e 1970 ("W0-0").
+   - **ogol corrigido** (`importar.CORRIGE_OGOL`): o Linhares EC do calendário de 2014 é o Linhares FC.
+   - **Identidade dos clubes:**
+     - o Rio Branco Atlético Clube (3426: "Rio Branco FC" na página de 1932 e no Futebol Nacional até 1941, "(Cariacica)"
+       em 1975, 1982 e 1985, "Rio Branco/C", "/VTA", "A.C") e o Rio Branco FC de Venda Nova do Imigrante (208784: "(VN)",
+       "/VN", "VN", "VNI", "F.C"; em 2018, "Rio Branco" sozinho, pela lista de participantes);
+     - o Linhares EC (20122, de 1991) em 1991-2002 e o Linhares FC (9783, de 2001, o antigo CF Linhares) de 2006 em diante;
+     - a AA Colatina (18516, de 1978) em 1978-1996 e no Futebol Nacional de 1990; o Colatina SE (43251, de 2010) em
+       2011-2014; o CTE Colatina (8451); o Clube Atlético Colatinense (15359, de 2005) à parte do AC Colatinense de 1950-1969;
+     - o Vilavelhense dos anos 1940 ("Vilavelhense 1940") à parte do de hoje (3534, fundado em 2002);
+     - o América de Vitória (até 1944 e no Futebol Nacional de 1917-1929) à parte do América de Linhares (1973-1982); o
+       Santos de Vitória (1942), o Santos de Aribiri (1963-1964) e o Santos de Barra de São Francisco (1970-1993); os
+       Comerciais de Castelo (1936), de Alegre (1991-1999) e de Muqui (1992 e 2000);
+     - o Castelo FC (58752, de 1939) e o EC Tupy (3503, de 1938, "Tupy-ES") pelas fichas do ogol, também nos anos antigos;
+       o Conilon (56557) é o "Botafogo" de Jaguaré de 2013 e 2014 ("former Conilon FC"); o Capixaba de Guaçuí (43253);
+     - "Ceunes" (1976) e "Universitário" (1977) são o CEUNES; "UACEC" é a União Colatinense; "Ferroviária" (1969-1974) é a
+       AA Ferroviária de João Neiva, à parte da Desportiva; "Ferroviário" (1957-1960) e "Vale do Rio Doce" são anteriores à
+       Desportiva (1963) e ficam à parte;
+     - as fichas do ogol têm fundação anterior aos primeiros jogos de cada clube (exceto o Vilavelhense, acima);
+     - cidades de 41 clubes que só a RSSSF tem, pelos cabeçalhos de participantes e pela lista de campeões
+       (`cidades_rsssf.csv`).
+6. **O que não deu e pendências:**
+   - **1983:** a página repete a 7ª rodada da 1ª fase no lugar da última rodada da 2ª fase: os 4 jogos repetidos saem, e a
+     2ª fase fica com 51 jogos (sem 2ª fonte: o Futebol Nacional não tem 1983); 1982 e 1983 têm clubes com dois jogos no
+     mesmo dia (datas da página, sem 2ª fonte).
+   - **2020:** Estrela do Norte 0-1 Vitória (25/11, quartas): o ogol e o Futebol Nacional dão 1-0; ficou a página (mata-mata,
+     sem tabela que decida).
+   - **1988:** dois jogos "drew" sem placar e um "?-?" ficam de fora; **1998:** três jogos que a página dá como "apparently
+     won by", sem placar certo, ficam de fora.
+   - **38 jogos sem data:** 1940 (14) e 1944 (12), só os jogos do campeão, sem data também no Futebol Nacional; 1948 (3),
+     2000 (4), 1973 (3) e 1951 (2).
+   - **Sem cidade (16):** os clubes que só o Futebol Nacional tem (Barroso, Moscoso, Bangu, Botafogo de Vitória, São
+     Cristóvão, Tiradentes, Vila Nova, Santos de Aribiri, Comercial de 1951, Atlético de Vila Velha), o Centenário e o Vasco
+     da Gama de 1940, o Mariano ("São Silvano", distrito), a Santa Tereza, o Riachuelo (Barra de São Francisco em 2000 e
+     Aracruz em 2001) e o Santo Antônio-ES do banco (cidade Vitória em `cidades_rsssf.csv`).
+   - **2ª divisão, Torneio Início, Copa Espírito Santo, a Taça Cidade de Vitória depois de 1961 e os campeonatos do Sul:**
+     na etapa 4.
+7. **Onde a revisão deve olhar primeiro:** as tabelas que não batem (57, contra 119 que batem): 2001 (7), 1996 (5), 1985
+   (5; a tabela do 1º turno conta 6 jogos para a Desportiva e o Ordem e Progresso, que têm 7), 1982 (4), 1997 (3) e 1981 (3); as tabelas
+   sem jogos de 1960 (os turnos só com a tabela) e as páginas só com os jogos de um clube (1940, 1942, 1945, 1953, 1954,
+   1958, 1959); as fases dos anos de turnos (1972-1988, 1995-2007); o 1994 trocado (acima).
+8. **Próximos campeonatos:** os outros estaduais que faltam (TO e AP), na construção em lotes do Guilherme.

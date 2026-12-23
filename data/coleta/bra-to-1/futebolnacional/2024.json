@@ -1,0 +1,319 @@
+{
+ "jogos_registrados": "34",
+ "jogos_com_resultado": "34",
+ "gols": "77",
+ "completude": "89.50",
+ "artilheiro": "Bruno Morais (União) 4 gols",
+ "observacoes": "União campeão e Tocantinópolis vice Bela Vista e Batalhão foram rebaixados",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2024-01-27",
+   "mandante": "Batalhão",
+   "placar": "1-2",
+   "visitante": "Tocantinópolis",
+   "code": "831FA1706BA79587D97232FD58F30DA2",
+   "nota": "[Maikon Leite 36 | Everson Bilau 04, Wanderson 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-01-27",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Bela Vista",
+   "code": "397462383CFCA0C6B8FDB66E8F6E1254",
+   "nota": "[Bruno Moraes 28c]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-01-30",
+   "mandante": "Araguaína",
+   "placar": "1-2",
+   "visitante": "Capital",
+   "code": "A394E732514B0B4438DDC417AD7D3227",
+   "nota": "[Márcio Júnior 44 (contra) | Cairo 55, Wesley 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-01-31",
+   "mandante": "Gurupi",
+   "placar": "0-0",
+   "visitante": "Tocantins(M)",
+   "code": "ACD90F4F31CD04AB74EDC05E8A72B79D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-03",
+   "mandante": "Capital",
+   "placar": "0-0",
+   "visitante": "Gurupi",
+   "code": "BFB859E545DF2D4D7947FE57D94A4B1C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-03",
+   "mandante": "Tocantins(M)",
+   "placar": "0-2",
+   "visitante": "União",
+   "code": "365B069883307B64349915C995711DDE",
+   "nota": "[Bruno Moraes 06, Matheus Morais 45+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-03",
+   "mandante": "Bela Vista",
+   "placar": "2-0",
+   "visitante": "Batalhão",
+   "code": "871C8C8DCF4DEBBCD7ADD48ECFACF3FF",
+   "nota": "[Murylo 37, Edno 45+3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-04",
+   "mandante": "Tocantinópolis",
+   "placar": "0-1",
+   "visitante": "Araguaína",
+   "code": "D3EB31A1D3326B15B416C0715340EB50",
+   "nota": "[Igor Pato 44]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-09",
+   "mandante": "Tocantinópolis",
+   "placar": "2-1",
+   "visitante": "Bela Vista",
+   "code": "6AC9C9504918B7D9016EFD1110E19629",
+   "nota": "[Igor 49, Gustavo 66 | Célio 20]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-10",
+   "mandante": "Gurupi",
+   "placar": "0-1",
+   "visitante": "União",
+   "code": "754B6E2AC25B8DFB63E4D9306BAD1DC8",
+   "nota": "[Gabriel Vinícius 53]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-10",
+   "mandante": "Tocantins(M)",
+   "placar": "0-2",
+   "visitante": "Araguaína",
+   "code": "E3602278541B75E4ABF5C2DCF051B2F2",
+   "nota": "[Igor Pato (2) 44, 69]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-10",
+   "mandante": "Batalhão",
+   "placar": "0-3",
+   "visitante": "Capital",
+   "code": "80DE584C2CFCE1832EB173BFCAD68526",
+   "nota": "[Márcio Júnior 03, Romário 43, Hugo Moreno 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-14",
+   "mandante": "Tocantinópolis",
+   "placar": "1-0",
+   "visitante": "Capital",
+   "code": "3B1B4DDDFE0EC35FB2543E5B91F73D11",
+   "nota": "[Pedro Igor 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-17",
+   "mandante": "Bela Vista",
+   "placar": "2-3",
+   "visitante": "Tocantins(M)",
+   "code": "475550AAF3A4BA6F9DED5AAD09C7EA6B",
+   "nota": "[Carioca 34, Célio 45+3 | Maicon 48, Anderson 55, Júlio 80]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-17",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Batalhão",
+   "code": "8B5EA1A704E41AA934419FF0EB771D0A",
+   "nota": "[Bruno Moraes 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-20",
+   "mandante": "Araguaína",
+   "placar": "2-1",
+   "visitante": "Gurupi",
+   "code": "80BE7ABA08AA1E31FCEAC566D83B7986",
+   "nota": "[Clau 90, Rafael Leandro 90+13 | João Marcelo 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-24",
+   "mandante": "Batalhão",
+   "placar": "2-3",
+   "visitante": "Tocantins(M)",
+   "code": "AD526794B2DFEF17A1751C7D09F608FC",
+   "nota": "[Maikon Leite 34, Leonardo 56 | Maikon 31, Danilo 48, Júlio 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-24",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Araguaína",
+   "code": "88422FB3725C6D9B2C27264A9174C4D9",
+   "nota": "[Clau 42 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-24",
+   "mandante": "Gurupi",
+   "placar": "0-0",
+   "visitante": "Tocantinópolis",
+   "code": "744A48983AED0FF52B50CEBB433A358F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-25",
+   "mandante": "Capital",
+   "placar": "2-0",
+   "visitante": "Bela Vista",
+   "code": "6ECB093025FE51BAC8576B1F0701617F",
+   "nota": "[Arthurzinho 55, Wesley 64]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-02",
+   "mandante": "Gurupi",
+   "placar": "3-2",
+   "visitante": "Batalhão",
+   "code": "E655FE2BA72433FDC8B81E14127DF35A",
+   "nota": "[Marcão 61, Arian 90+1, Roniel 90+3 | Rhaillan 71, Cristiano 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-02",
+   "mandante": "União",
+   "placar": "0-0",
+   "visitante": "Tocantinópolis",
+   "code": "A097E154C8B52FB88EEE27D4299D09EA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-03",
+   "mandante": "Tocantins(M)",
+   "placar": "0-2",
+   "visitante": "Capital",
+   "code": "40C7894F233027ACC88B288AAAA31FD1",
+   "nota": "[Cairo 49, Giancarlo 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-05",
+   "mandante": "Araguaína",
+   "placar": "1-1",
+   "visitante": "Bela Vista",
+   "code": "6717BC0E87B2C33E2EF32CC543F1D5DF",
+   "nota": "[Mateus Café 73 | Gilberto Macena 90+7]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-10",
+   "mandante": "Bela Vista",
+   "placar": "1-2",
+   "visitante": "Gurupi",
+   "code": "9B461DFFDFC01BDB1B9DF6B2886A9EAC",
+   "nota": "[Diogo 02 | João Marcelo 20, Marcão 45+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-10",
+   "mandante": "Capital",
+   "placar": "1-4",
+   "visitante": "União",
+   "code": "0943ECBDBD471308A1FD99D8DF695280",
+   "nota": "[Arturzinho 62 | Johan Arango 15, Gabriel Vinícius 32, Frank (2) 51, 64]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-10",
+   "mandante": "Tocantinópolis",
+   "placar": "3-0",
+   "visitante": "Tocantins(M)",
+   "code": "BD18C36BBEF164859B41BBA0CAD05EE5",
+   "nota": "[Everson Bilau 03, Gustavo 60, Pedro Igor 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-10",
+   "mandante": "Batalhão",
+   "placar": "0-2",
+   "visitante": "Araguaína",
+   "code": "7C82DFBAFE16E639A8193E2227F06256",
+   "nota": "[Ítalo 32, Café 39]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-03-16",
+   "mandante": "Araguaína",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "692AE8235FC246838E12EBF08A3D61AB",
+   "nota": "[João Pedro 10 | Jean 57]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-03-19",
+   "mandante": "Capital",
+   "placar": "2-3",
+   "visitante": "Tocantinópolis",
+   "code": "87529ACFAB7B423FF8B6D18831FD1606",
+   "nota": "[Giancarlo 17, William 68 | Pedro Igor 13, Gustavo Santos 38, Wanderson 85]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-03-23",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Araguaína",
+   "code": "6D5BF58CB2A3E1CE21423EFF43EF8C98",
+   "nota": "[Pen 5-4] [Bruno Moraes 88 | Giovani 45+4]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-03-24",
+   "mandante": "Tocantinópolis",
+   "placar": "1-0",
+   "visitante": "Capital",
+   "code": "5FDFF2DBA9C378D4BA9B310CEF443DA0",
+   "nota": "[Wanderson 76]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2024-03-30",
+   "mandante": "Tocantinópolis",
+   "placar": "1-2",
+   "visitante": "União",
+   "code": "91F5A4C210515C4EB0CE8C85F8CA4B81",
+   "nota": "[Robinho 28 | Gustavo Costa 13 (contra), Jean Bala 45+3]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2024-04-06",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Tocantinópolis",
+   "code": "AE3B6DAADFAB433A04BCDA2944F9F4D8",
+   "nota": "[Matheus Morais 47, Felipe 79 | Daniel Barros 45+5]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2BB6842CCEA9819C17E2F73FA6CFC748&lang=pt-br",
+ "campeao": "União",
+ "vice": "Tocantinópolis"
+}

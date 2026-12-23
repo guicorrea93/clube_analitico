@@ -1,0 +1,355 @@
+{
+ "jogos_registrados": "38",
+ "jogos_com_resultado": "34",
+ "gols": "86",
+ "completude": "78.36",
+ "artilheiro": "Marquinhos Bala (Tocantinópolis) 5 gols",
+ "observacoes": "Araguaína campeão e Tocantinópolis vice-campeão. Em setembro o STJD retirou 6 pontos do União e uma nova semifinal será disputada. O processo foi aberto pelo Batalhão. Em 10 de outubro, o STJD acolheu os embargos e o União perdeu apenas 3 pontos, não mas sendo rebaixado e uma semifinal passou a valer novamente. A outra foi programada para janeiro de 2026. Batalhão e Tocantins(M) foram rebaixados.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-04",
+   "mandante": "Araguaína",
+   "placar": "2-1",
+   "visitante": "Batalhão",
+   "code": "65F915907C08D97A0EDDB300D0CF55DE",
+   "nota": "[Marcos Paulo 14, Clau 90+6 | Aislan 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-05",
+   "mandante": "Gurupi",
+   "placar": "2-0",
+   "visitante": "Bela Vista",
+   "code": "CFE604B8E72F572ADC1B48755B779733",
+   "nota": "[Felipe 50, Carlos Alfredo 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-05",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Capital",
+   "code": "161C1814C97CB757125453F9C28E9648",
+   "nota": "[Gabriel Vinícius 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-08",
+   "mandante": "Batalhão",
+   "placar": "1-1",
+   "visitante": "Gurupi",
+   "code": "9C2EB8FDB1BF350DBEE7B7D3FC638E50",
+   "nota": "[Allan Alencar 06 | Richard 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Bela Vista",
+   "placar": "1-4",
+   "visitante": "Araguaína",
+   "code": "673CBC5A5D13C257CCB5DD6C8342E87F",
+   "nota": "[Rômulo 67 | Rafael Leandro 45, Gabriel Cassimiro (2) 45+2, 68, Matheus Paulista 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-09",
+   "mandante": "Capital",
+   "placar": "1-0",
+   "visitante": "Tocantins(M)",
+   "code": "44607CAA4179BE352BF7D7DBE2DEAA2B",
+   "nota": "[Wanderson 59]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-12",
+   "mandante": "Tocantins(M)",
+   "placar": "0-3",
+   "visitante": "Tocantinópolis",
+   "code": "CB9B10A81FF6103AB27D9170B39D5E36",
+   "nota": "[Kamdem 12, Alan Maia 85, Marquinhos Bala 90+5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Tocantinópolis",
+   "placar": "0-1",
+   "visitante": "Bela Vista",
+   "code": "73CEFFD99033150DB332831E40BE1D5E",
+   "nota": "[Elves 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "Capital",
+   "placar": "1-0",
+   "visitante": "Batalhão",
+   "code": "D380F207FDDE03A692C6B38602FAAC36",
+   "nota": "[Cairo 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-15",
+   "mandante": "União",
+   "placar": "0-3",
+   "visitante": "Gurupi",
+   "code": "492B6D420CC2F50D5627BAB86FD07AE7",
+   "nota": "[Carlos Alfredo 24, Americano (2) 83, 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-16",
+   "mandante": "Araguaína",
+   "placar": "2-0",
+   "visitante": "Tocantins(M)",
+   "code": "E2398DF2497F6B3F335F1E3A5A996063",
+   "nota": "[Rivaldo 03, Marcos Paulo 28]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Gurupi",
+   "placar": "1-1",
+   "visitante": "Araguaína",
+   "code": "F4196DF3E1A1ABF99220EE9CF11FFBDF",
+   "nota": "[Douglas Lima 39 | Gabriel Cassimiro 37]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Tocantins(M)",
+   "placar": "2-1",
+   "visitante": "Bela Vista",
+   "code": "A0564BA88E514AEC9C45DFA531CC16D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-22",
+   "mandante": "Capital",
+   "placar": "2-3",
+   "visitante": "Tocantinópolis",
+   "code": "2EA0594674FA4CF69FB5E28211538DEA",
+   "nota": "[Wanderson 11, Ítalo Cauã 79 | Marquinhos Bala (2) 39, 46, Rian 45]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-02-23",
+   "mandante": "Batalhão",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "F708CD13B7D994B098B2DE2C6C395AA6",
+   "nota": "[Robinho 02, Lucas 88 | Felipe Afonso 52, Bruno Morais 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-01",
+   "mandante": "União",
+   "placar": "2-0",
+   "visitante": "Araguaína",
+   "code": "E77AB4FC4E4CD199F2C0C9256167C953",
+   "nota": "[Gustavo Gomes 30, Jean Mineiro 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-01",
+   "mandante": "Bela Vista",
+   "placar": "0-2",
+   "visitante": "Capital",
+   "code": "3E5E152BCBDF72FA99EE483931DBF6A6",
+   "nota": "[Wanderson 47, Vitinho 77]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-01",
+   "mandante": "Tocantinópolis",
+   "placar": "1-1",
+   "visitante": "Gurupi",
+   "code": "59FB83967D3138CD9CA3E182CFEDBAD0",
+   "nota": "[Marquinhos Bala 45+3 | Mineiro 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-01",
+   "mandante": "Tocantins(M)",
+   "placar": "0-5",
+   "visitante": "Batalhão",
+   "code": "1B4E10C9635437F760D6E99C06ACDC32",
+   "nota": "[Thiago Jhuan (2) 25, 27, Robinho 29, Allan (2) 45, 45+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "Gurupi",
+   "placar": "0-1",
+   "visitante": "Capital",
+   "code": "784655D96953D3D30E02A35539BF9401",
+   "nota": "[Vitinho 90+9]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "Batalhão",
+   "placar": "1-1",
+   "visitante": "Bela Vista",
+   "code": "565223B552C8BFB9073B85FBCDC2DB41",
+   "nota": "[Julio Vitor 79 | Arnaldo 16]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-08",
+   "mandante": "Araguaína",
+   "placar": "0-1",
+   "visitante": "Tocantinópolis",
+   "code": "D2F8CFCBF6FCB519194BF4BA4702785F",
+   "nota": "[Rian 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-09",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Tocantins(M)",
+   "code": "486C401095EEFB44FC6A990EC76064A9",
+   "nota": "[Jhonattas Brasileiro (2) 48, 60 | Denílson Piauí 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-12",
+   "mandante": "Tocantinópolis",
+   "placar": "3-0",
+   "visitante": "União",
+   "code": "12864844665504E3CBB98F3774965DED",
+   "nota": "[Marquinhos Bala 26, Rian 55, Eduardo 72] [O União perdeu 6 pontos nesta partida em processo no STJD]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Tocantins(M)",
+   "placar": "1-1",
+   "visitante": "Gurupi",
+   "code": "480451E1888CF86282D431F69AED780A",
+   "nota": "[Laerth 06 | Felype Hebert 22]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Capital",
+   "placar": "1-0",
+   "visitante": "Araguaína",
+   "code": "0DC5D88DBB5B05AC204299381011A547",
+   "nota": "[Tibúrcio 39 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Tocantinópolis",
+   "placar": "4-2",
+   "visitante": "Batalhão",
+   "code": "8D85CED3C3AA41413418F2D22B93D805",
+   "nota": "[Alan Maia 22, Marcus Vinícius 56, Pedrão 81, Pedrinho 90+4 | Allan Alencar (2) 04, 20p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2025-03-15",
+   "mandante": "Bela Vista",
+   "placar": "3-0",
+   "visitante": "União",
+   "code": "193074753A3920B26BE878AD95BB22CA",
+   "nota": "[Rômulo 04, Arnaldo 78, Marquinhos 90+4]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-03-18",
+   "mandante": "Araguaína",
+   "placar": "1-2",
+   "visitante": "Capital",
+   "code": "E42F87369D01021D3C5BA6C4B30BF4E8",
+   "nota": "[Gabriel Cassimiro 34 | Cairo Muniz 82, Jhonata Lima 90+4]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-03-22",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Tocantinópolis",
+   "code": "4D86DEB6E11D2F6F4FA423523F168C9E",
+   "nota": "[Cancelado] [Wanderson 41]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-03-23",
+   "mandante": "Capital",
+   "placar": "0-3",
+   "visitante": "Araguaína",
+   "code": "383E2CC87379341F526D14948C38F811",
+   "nota": "[Marcos Paulo (2) 43, 84, Kevin Freitas 46]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-03-26",
+   "mandante": "Tocantinópolis",
+   "placar": "0-0",
+   "visitante": "União",
+   "code": "F7CE7E45234018CAC468786F60AE8904",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-12-20",
+   "mandante": "Gurupi",
+   "placar": "1-2",
+   "visitante": "Tocantinópolis",
+   "code": "20324A5E092E2C7DF7BDEB31AF8A44DF",
+   "nota": "[Vinicius Silva 59 | Emerson 14, Allan 90+2] [Jogo foi interrompido aos 20min devido ao mau tempo e finailzado no dia seguinte] [Jogo concluído em 21/12/2025 10:00 [-3]]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2025-12-24",
+   "mandante": "Tocantinópolis",
+   "placar": "0-1",
+   "visitante": "Gurupi",
+   "code": "256D79E2498B37F3CE750372CB1D97F1",
+   "nota": "[Pen 4-3] [Raphael Luz 89]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-03-29",
+   "mandante": "Araguaína",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "5F3FAAD7A832D0F74E1C837EC45C3C0A",
+   "nota": "[Cancelado] [Matheus Café 68 | Douglas Pantera 34]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-04-05",
+   "mandante": "União",
+   "placar": "0-0",
+   "visitante": "Araguaína",
+   "code": "F0E01F6B1D8E478334A6FF79A7E5F525",
+   "nota": "[Cancelado] [Pen 5-4]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-12-27",
+   "mandante": "Araguaína",
+   "placar": "2-1",
+   "visitante": "Tocantinópolis",
+   "code": "574D704F8D548C3852C1B255D5586A68",
+   "nota": "[Clau 01, Rafael Leandro 51 | Emerson 55]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2025-12-30",
+   "mandante": "Tocantinópolis",
+   "placar": "1-1",
+   "visitante": "Araguaína",
+   "code": "8ED353A1731B0A3E871858C4109AFE4D",
+   "nota": "[Marcos 76 | Ailton Jr. 16]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=42F2F3A47CC89698597814C15CE9B7A7&lang=pt-br",
+ "campeao": "Araguaína",
+ "vice": "Tocantinópolis"
+}

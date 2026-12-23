@@ -1,0 +1,1435 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1964-0001,Macapá,Avelino,,,normal,RSSSF
+1964-0001,Macapá,Avelino,,,normal,RSSSF
+1964-0001,Macapá,Avelino,,,normal,RSSSF
+1964-0001,Macapá,Quarentinha,,,normal,RSSSF
+1964-0001,Macapá,Cecílio,,,normal,RSSSF
+1964-0001,Macapá,Cecílio,,,normal,RSSSF
+1964-0001,Macapá,Pelé,,,normal,RSSSF
+1964-0001,Trem,Francisco,,,normal,RSSSF
+1964-0002,Juventus-AP,Macaco,,,normal,RSSSF
+1964-0002,Juventus-AP,Enildo,,,normal,RSSSF
+1964-0006,Municipal-AP,Tico-Tico,,,normal,RSSSF
+1964-0006,Municipal-AP,Tico-Tico,,,normal,RSSSF
+1964-0006,CEA Clube,Juvenal,,,normal,RSSSF
+1964-0006,CEA Clube,Maximino,,,normal,RSSSF
+1964-0007,Amapá,Timbó,,,normal,RSSSF
+1964-0007,Amapá,Timbó,,,normal,RSSSF
+1964-0008,Santana,Castanhal,,,normal,RSSSF
+1964-0008,Santana,Castanhal,,,normal,RSSSF
+1964-0008,Juventus-AP,Penafort,,,normal,RSSSF
+1964-0011,Juventus-AP,Enildo,,,normal,RSSSF
+1964-0011,Juventus-AP,Enildo,,,normal,RSSSF
+1964-0011,Juventus-AP,Enildo,,,normal,RSSSF
+1964-0011,Juventus-AP,Américo,,,normal,RSSSF
+1964-0011,Juventus-AP,Américo,,,normal,RSSSF
+1964-0014,Santana,Palito,,,normal,RSSSF
+1964-0014,Santana,Palito,,,normal,RSSSF
+1964-0014,Santana,Palito,,,normal,RSSSF
+1964-0014,Santana,Côco,,,normal,RSSSF
+1964-0014,Santana,Côco,,,normal,RSSSF
+1964-0014,Santana,Pereira,,,normal,RSSSF
+1964-0014,Santana,Coroca,,,normal,RSSSF
+1973-0011,Amapá,Mareco,12,,normal,RSSSF
+1973-0011,Amapá,Tenasort,22,,normal,RSSSF
+1973-0011,Amapá,Orivaldo,67,,normal,RSSSF
+1973-0011,Amapá,Orivaldo,89,,normal,RSSSF
+1973-0012,Guarany-AP,Tival,4,,normal,RSSSF
+1973-0012,Guarany-AP,Carlinhos,25,,normal,RSSSF
+1973-0012,Independente-AP,Betô,47,,normal,RSSSF
+1973-0027,Guarany-AP,Eduardo,33,,contra,RSSSF
+1973-0027,Guarany-AP,Assis,68,,normal,RSSSF
+1973-0027,Guarany-AP,Sandin,88,,normal,RSSSF
+1973-0028,Santana,Trevesani,52,,normal,RSSSF
+1973-0028,Santana,Trevesani,75,,normal,RSSSF
+1973-0028,Santana,Trevesani,76,,normal,RSSSF
+1973-0028,Santana,Sacaca,69,,normal,RSSSF
+1973-0028,Santana,Sacaca,88,,normal,RSSSF
+1973-0028,Trem,Davi,65,,normal,RSSSF
+1975-0001,Amapá,Norberto,,,normal,RSSSF
+1975-0001,Amapá,??,,,normal,RSSSF
+1975-0002,Ypiranga-AP,Louremir,,,normal,RSSSF
+1975-0002,Ypiranga-AP,Louremir,,,normal,RSSSF
+1975-0002,Ypiranga-AP,??,,,normal,RSSSF
+1975-0002,Ypiranga-AP,??,,,normal,RSSSF
+1975-0002,Guarany-AP,??,,,normal,RSSSF
+1975-0002,Guarany-AP,??,,,normal,RSSSF
+1975-0003,Macapá,Marcos Antônio,,,normal,RSSSF
+1975-0003,Macapá,Marcos Antônio,,,normal,RSSSF
+1975-0003,Macapá,Marcos Antônio,,,normal,RSSSF
+1975-0003,Macapá,Barradas,,,normal,RSSSF
+1975-0003,Macapá,??,,,normal,RSSSF
+1975-0003,Santana,Antonio Trevisani,,,normal,RSSSF
+1975-0003,Santana,??,,,normal,RSSSF
+1975-0003,Santana,??,,,normal,RSSSF
+1975-0005,Amapá,Marambaia,78,,normal,RSSSF
+1975-0005,Amapá,Norberto,84,,normal,RSSSF
+1975-0005,Macapá,Barradas,20,,normal,RSSSF
+1975-0006,Trem,Aríston,3,,normal,RSSSF
+1975-0006,Trem,Fábio,54,,normal,RSSSF
+1975-0006,Trem,Rodrigues,57,,normal,RSSSF
+1975-0006,Guarany-AP,Zé Marques,21,,contra,RSSSF
+1975-0006,Guarany-AP,Tota,60,,normal,RSSSF
+1975-0007,Ypiranga-AP,Assis,49,,normal,RSSSF
+1975-0007,Ypiranga-AP,Assis,79,,normal,RSSSF
+1975-0007,Independente-AP,Ivanildo,81,,normal,RSSSF
+1975-0008,São José-AP,Santana,6,,normal,RSSSF
+1975-0008,São José-AP,Aracildo,60,,normal,RSSSF
+1975-0008,Santana,Mareco,78,,penalti,RSSSF
+1975-0009,Amapá,Dias,30,,contra,RSSSF
+1975-0010,Santana,Nílton,45,,normal,RSSSF
+1975-0010,Santana,Edílson,59,,normal,RSSSF
+1975-0010,Santana,Edílson,90,1,normal,RSSSF
+1975-0010,Trem,Fábio,63,,normal,RSSSF
+1975-0011,Macapá,Nariz,72,,normal,RSSSF
+1975-0011,Macapá,Aldo,78,,normal,RSSSF
+1975-0012,Guarany-AP,Haroldo Pena,14,,normal,RSSSF
+1975-0012,Guarany-AP,João,17,,normal,RSSSF
+1975-0012,Amapá,Orivaldo,7,,normal,RSSSF
+1975-0012,Amapá,Antúsio,13,,normal,RSSSF
+1975-0012,Amapá,Antúsio,41,,normal,RSSSF
+1975-0012,Amapá,Antúsio,64,,normal,RSSSF
+1975-0012,Amapá,Antúsio,75,,normal,RSSSF
+1975-0012,Amapá,Antúsio,84,,normal,RSSSF
+1975-0012,Amapá,Norberto,23,,normal,RSSSF
+1975-0012,Amapá,Raul,77,,contra,RSSSF
+1975-0012,Amapá,Piraca,88,,normal,RSSSF
+1975-0013,Ypiranga-AP,Antônio,6,,normal,RSSSF
+1975-0015,Amapá,Antúsio,,,normal,RSSSF
+1975-0018,São José-AP,Carlito,20,,normal,RSSSF
+1975-0018,São José-AP,Zezinho,62,,normal,RSSSF
+1975-0018,Ypiranga-AP,Bil,1,,normal,RSSSF
+1975-0018,Ypiranga-AP,Antônio,7,,normal,RSSSF
+1975-0019,São José-AP,Joca,71,,normal,RSSSF
+1975-0019,São José-AP,Joca,82,,normal,RSSSF
+1975-0020,Trem,Mariozinho,21,,normal,RSSSF
+1975-0020,Trem,Julinho,23,,contra,RSSSF
+1975-0020,Trem,Davi,30,,normal,RSSSF
+1975-0020,Trem,Rodrigues,50,,normal,RSSSF
+1975-0020,Independente-AP,Sustênio,60,,normal,RSSSF
+1975-0021,Amapá,Antúsio,46,,normal,RSSSF
+1975-0021,Amapá,Zecélio,60,,normal,RSSSF
+1975-0021,Ypiranga-AP,Assis,78,,normal,RSSSF
+1975-0024,Guarany-AP,Ademir Pena,9,,normal,RSSSF
+1975-0024,Guarany-AP,Ademir Pena,80,,normal,RSSSF
+1975-0025,Macapá,Haroldo Santos,51,,normal,RSSSF
+1975-0025,São José-AP,Santana,73,,normal,RSSSF
+1975-0033,Amapá,Batista,56,,normal,RSSSF
+1975-0033,Santana,Socó,85,,normal,RSSSF
+1975-0034,São José-AP,Santana,20,,penalti,RSSSF
+1975-0034,São José-AP,Orlando Torres,65,,normal,RSSSF
+1975-0034,Ypiranga-AP,Bil,25,,normal,RSSSF
+1975-0034,Ypiranga-AP,Bil,35,,normal,RSSSF
+1975-0034,Ypiranga-AP,Bil,62,,normal,RSSSF
+1975-0034,Ypiranga-AP,Tadeu,31,,penalti,RSSSF
+1975-0034,Ypiranga-AP,Eduardo,59,,normal,RSSSF
+1975-0037,Macapá,Nariz,14,,penalti,RSSSF
+1975-0037,Macapá,Bira,78,,normal,RSSSF
+1975-0037,Amapá,Marambaia,10,,normal,RSSSF
+1975-0037,Amapá,Antúsio,74,,normal,RSSSF
+2003-0002,Ypiranga-AP,Ivan,,,normal,RSSSF
+2003-0002,Ypiranga-AP,Ivan,,,normal,RSSSF
+2003-0002,São Paulo-AP,Iranilson,,,normal,RSSSF
+2003-0002,São Paulo-AP,Teco,,,normal,RSSSF
+2003-0003,Amapá,Pretinho,,,normal,RSSSF
+2003-0003,São Paulo-AP,Bugrão,,,normal,RSSSF
+2003-0003,São Paulo-AP,Da Silva,,,normal,RSSSF
+2003-0004,Ypiranga-AP,Jan,,,normal,RSSSF
+2003-0005,São Paulo-AP,Bugrão,39,,normal,RSSSF
+2003-0005,São Paulo-AP,?,,,normal,RSSSF
+2003-0005,São Paulo-AP,Da Silva,,,normal,RSSSF
+2003-0005,Santos-AP,Cleberson Belém,,,normal,RSSSF
+2003-0011,Trem,Bruno Boca,,,normal,RSSSF
+2003-0011,Aliança-AP,Ladilson,,,normal,RSSSF
+2003-0012,Independente-AP,Chumbinho,90,1,penalti,RSSSF
+2003-0012,Cristal,Jackson,,,normal,RSSSF
+2003-0013,São Paulo-AP,Iranilson,4,,normal,RSSSF
+2003-0013,São Paulo-AP,Bugrão,11,,normal,RSSSF
+2003-0013,São Paulo-AP,?,,,normal,RSSSF
+2003-0013,São Paulo-AP,Da Silva,90,3,normal,RSSSF
+2003-0013,Aliança-AP,Cristian,,,penalti,RSSSF
+2003-0014,Ypiranga-AP,Demir ?,,,normal,RSSSF
+2003-0014,Ypiranga-AP,Demir ?,70,,normal,RSSSF
+2003-0015,Ypiranga-AP,Demir,,,normal,RSSSF
+2003-0035,Ypiranga-AP,Charles,69,,normal,RSSSF
+2003-0036,Ypiranga-AP,Denir,,,normal,RSSSF
+2003-0036,Ypiranga-AP,João Paulo,,,normal,RSSSF
+2003-0036,Independente-AP,Gago,,,normal,RSSSF
+2003-0036,Independente-AP,Fábio Fernando,,,normal,RSSSF
+2004-0001,Ypiranga-AP,Fernando,,,normal,RSSSF
+2004-0001,Ypiranga-AP,Teco,,,normal,RSSSF
+2004-0001,Trem,Everton,,,penalti,RSSSF
+2004-0002,Santos-AP,Eráclio,,,normal,RSSSF
+2004-0004,Trem,Betinho,,,normal,RSSSF
+2004-0004,Santos-AP,Anderson,,,normal,RSSSF
+2004-0005,Amapá,Clécio,,,normal,RSSSF
+2004-0005,Amapá,Clécio,,,normal,RSSSF
+2004-0005,Amapá,Clécio,,,normal,RSSSF
+2004-0005,Amapá,Leleu,,,normal,RSSSF
+2004-0005,Amapá,Bruno Rafael,,,normal,RSSSF
+2004-0005,Cristal,Billa,,,normal,RSSSF
+2004-0005,Cristal,Babalú,,,normal,RSSSF
+2004-0005,Cristal,David,,,normal,RSSSF
+2004-0007,São José-AP,Jean,,,normal,RSSSF
+2004-0007,São José-AP,Zé Roberto,,,normal,RSSSF
+2004-0008,Ypiranga-AP,Marclésio,,,normal,RSSSF
+2004-0008,Ypiranga-AP,Bujura,,,normal,RSSSF
+2004-0008,Ypiranga-AP,Demir,,,normal,RSSSF
+2004-0008,Ypiranga-AP,Demir,,,normal,RSSSF
+2004-0008,Santos-AP,Felipe,,,normal,RSSSF
+2004-0008,Santos-AP,Neneco,,,normal,RSSSF
+2004-0010,Amapá,Pedrinho,,,normal,RSSSF
+2004-0010,Ypiranga-AP,Demir,,,normal,RSSSF
+2004-0011,São José-AP,Jhon,,,normal,RSSSF
+2004-0015,Trem,Everton,,,normal,RSSSF
+2004-0015,Cristal,Baco,,,normal,RSSSF
+2004-0015,Cristal,Max,,,normal,RSSSF
+2004-0016,São José-AP,Siqueirinha,,,normal,RSSSF
+2004-0018,Amapá,Leleu,,,normal,RSSSF
+2004-0018,Trem,Everton,,,normal,RSSSF
+2004-0018,Trem,Everton,,,normal,RSSSF
+2004-0018,Trem,Igor,,,normal,RSSSF
+2004-0019,Ypiranga-AP,Leandro Xavier,,,normal,RSSSF
+2004-0019,Ypiranga-AP,Marclésio,,,normal,RSSSF
+2004-0019,Ypiranga-AP,Leandrinho,,,normal,RSSSF
+2004-0019,Ypiranga-AP,Fernando,,,normal,RSSSF
+2004-0021,Trem,Everton,,,normal,RSSSF
+2004-0021,Trem,Everton,,,normal,RSSSF
+2004-0021,Trem,Everton,,,normal,RSSSF
+2004-0021,Trem,Colozinho,,,normal,RSSSF
+2004-0022,Ypiranga-AP,Marclésio,,,normal,RSSSF
+2004-0024,São José-AP,Carlos Walber,,,normal,RSSSF
+2004-0024,São José-AP,Mário Pimpão,,,normal,RSSSF
+2004-0024,Trem,Everton,,,normal,RSSSF
+2004-0027,Amapá,Leleu,,,normal,RSSSF
+2004-0027,Amapá,Leleu,,,normal,RSSSF
+2004-0027,Amapá,Clécio,,,normal,RSSSF
+2004-0030,Trem,Everton,,,normal,RSSSF
+2004-0030,Ypiranga-AP,Carlos Henrique,,,normal,RSSSF
+2004-0030,Ypiranga-AP,Marclécio,,,normal,RSSSF
+2005-0003,Trem,Ewerton,,,normal,RSSSF
+2005-0003,Trem,Ewerton,,,normal,RSSSF
+2005-0003,Trem,Ewerton,,,normal,RSSSF
+2005-0003,Trem,Igor,,,normal,RSSSF
+2005-0003,Cristal,Ícaro,,,normal,RSSSF
+2005-0003,Cristal,Val,,,normal,RSSSF
+2005-0003,Cristal,Val,,,normal,RSSSF
+2005-0004,Amapá,Cléo,,,normal,RSSSF
+2005-0004,São José-AP,Jean,,,normal,RSSSF
+2005-0004,São José-AP,Ronaldo Capeta,,,normal,RSSSF
+2005-0004,São José-AP,Marcelo Braz,,,normal,RSSSF
+2005-0005,Macapá,Bugrão,,,normal,RSSSF
+2005-0005,Macapá,Tocantins,,,normal,RSSSF
+2005-0006,Ypiranga-AP,Zezinho,,,normal,RSSSF
+2005-0006,Ypiranga-AP,Zezinho,,,normal,RSSSF
+2005-0006,Ypiranga-AP,Zezinho,,,normal,RSSSF
+2005-0006,Ypiranga-AP,Bujura,,,normal,RSSSF
+2005-0006,Ypiranga-AP,Edgar,,,normal,RSSSF
+2005-0008,Cristal,Pelé,,,normal,RSSSF
+2005-0008,Amapá,Jean,,,normal,RSSSF
+2005-0008,Amapá,Demir,,,normal,RSSSF
+2005-0008,Amapá,Demir,,,normal,RSSSF
+2005-0008,Amapá,Demir,,,normal,RSSSF
+2005-0009,São José-AP,Adilson,,,normal,RSSSF
+2005-0009,Ypiranga-AP,Teco,,,normal,RSSSF
+2005-0010,Amapá,Jean,,,normal,RSSSF
+2005-0010,Macapá,Babalu,,,normal,RSSSF
+2005-0010,Macapá,Patrick,,,normal,RSSSF
+2005-0010,Macapá,Da Silva,,,normal,RSSSF
+2005-0012,São José-AP,Marcelo Braz,,,normal,RSSSF
+2005-0012,São José-AP,Marcelo Braz,,,normal,RSSSF
+2005-0012,São José-AP,Marcelo Braz,,,normal,RSSSF
+2005-0012,São José-AP,Marcelo Braz,,,normal,RSSSF
+2005-0012,São José-AP,Éder,,,normal,RSSSF
+2005-0012,Trem,Ewerton,,,normal,RSSSF
+2005-0012,Trem,Ewerton,,,normal,RSSSF
+2005-0013,Macapá,Bugrão,,,normal,RSSSF
+2005-0013,Ypiranga-AP,Leandro Xavier,,,normal,RSSSF
+2005-0013,Ypiranga-AP,Marcelo,,,normal,RSSSF
+2005-0014,Cristal,Viana,,,normal,RSSSF
+2005-0014,São José-AP,Leandrinho,,,normal,RSSSF
+2005-0016,São José-AP,Jean Marabaixo,,,normal,RSSSF
+2005-0016,São José-AP,Jean Marabaixo,,,normal,RSSSF
+2005-0017,Amapá,Clécio,,,normal,RSSSF
+2005-0019,Macapá,Lula,,,normal,RSSSF
+2005-0019,Cristal,Colozinho,,,normal,RSSSF
+2005-0021,Ypiranga-AP,Guto Gaúcho,,,normal,RSSSF
+2005-0023,Macapá,Lula,,,normal,RSSSF
+2005-0023,Macapá,Max,,,normal,RSSSF
+2005-0023,Macapá,Max,,,normal,RSSSF
+2005-0023,Trem,Ewerton,,,normal,RSSSF
+2005-0023,Trem,Ewerton,,,normal,RSSSF
+2005-0023,Trem,Igor,,,normal,RSSSF
+2005-0023,Trem,Wellington,,,normal,RSSSF
+2005-0024,Ypiranga-AP,Zezinho,,,normal,RSSSF
+2005-0024,Ypiranga-AP,Leandro Xavier,,,penalti,RSSSF
+2005-0024,São José-AP,Jean Marabaixo,,,normal,RSSSF
+2005-0024,São José-AP,Marcelo Braz,,,normal,RSSSF
+2005-0025,Cristal,Pelezão,,,normal,RSSSF
+2005-0025,Cristal,Ademir,,,normal,RSSSF
+2005-0025,Ypiranga-AP,Edgar,,,normal,RSSSF
+2005-0025,Ypiranga-AP,Bujura,,,normal,RSSSF
+2005-0025,Ypiranga-AP,Leandro Xavier,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Marcelo,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Marcelo,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Waldinei,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Waldinei,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Edgar,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Leandro Xavier,,,normal,RSSSF
+2005-0028,Ypiranga-AP,Caçula,,,normal,RSSSF
+2005-0028,Macapá,Max,,,normal,RSSSF
+2005-0028,Macapá,Max,,,normal,RSSSF
+2005-0029,São José-AP,Eduardo,,,normal,RSSSF
+2005-0030,Amapá,Demir,,,normal,RSSSF
+2005-0030,Amapá,Djalma Santos,,,normal,RSSSF
+2005-0030,Amapá,Jean,,,normal,RSSSF
+2005-0030,Amapá,Jean,,,normal,RSSSF
+2005-0031,São José-AP,Leandrinho,,,normal,RSSSF
+2005-0031,São José-AP,Marclécio,,,normal,RSSSF
+2005-0031,São José-AP,Jean,,,normal,RSSSF
+2005-0031,Amapá,Demir,,,normal,RSSSF
+2005-0031,Amapá,Válber,,,normal,RSSSF
+2005-0031,Amapá,Djalma Santos,,,normal,RSSSF
+2005-0032,São José-AP,John,,,normal,RSSSF
+2009-0001,Ypiranga-AP,Pituca,52,,normal,RSSSF
+2009-0002,Santana,Joabi,30,,normal,RSSSF
+2009-0003,Mazagão,Rogério Tarauacá,90,1,normal,RSSSF
+2009-0004,São José-AP,Paulinho,45,2,normal,RSSSF
+2009-0005,Ypiranga-AP,Marcelo Lemos,65,,normal,RSSSF
+2009-0005,Ypiranga-AP,Sandro Silva,72,,normal,RSSSF
+2009-0005,Independente-AP,Diego Dirceu,53,,normal,RSSSF
+2009-0005,Independente-AP,Jean,57,,normal,RSSSF
+2009-0007,Macapá,Alexandre,,,normal,RSSSF
+2009-0007,Macapá,Alexandre,,,normal,RSSSF
+2009-0007,Macapá,André,,,normal,RSSSF
+2009-0007,Macapá,Ciel,4,,normal,RSSSF
+2009-0007,São José-AP,Patrick Anderson,,,normal,RSSSF
+2009-0007,São José-AP,Patrick Anderson,,,normal,RSSSF
+2009-0008,Santos-AP,Hélio,52,,normal,RSSSF
+2009-0008,Oratório,Pablo Valente,72,,penalti,RSSSF
+2009-0009,Santana,Marclécio,28,,penalti,RSSSF
+2009-0009,Santana,Bironga,43,,normal,RSSSF
+2009-0009,Santana,Éverton,53,,normal,RSSSF
+2009-0009,Santana,Jean Marabaixo,67,,normal,RSSSF
+2009-0009,Independente-AP,Nélio,14,,normal,RSSSF
+2009-0009,Independente-AP,Nélio,42,,normal,RSSSF
+2009-0009,Independente-AP,Jean,32,,normal,RSSSF
+2009-0009,Independente-AP,Jean Guianense,79,,normal,RSSSF
+2009-0010,Ypiranga-AP,Glauber Lopes,4,,normal,RSSSF
+2009-0010,São José-AP,Patrick Anderson,25,,normal,RSSSF
+2009-0010,São José-AP,Patrick Anderson,82,,normal,RSSSF
+2009-0011,Mazagão,Mico,55,,normal,RSSSF
+2009-0011,Oratório,Cid,85,,normal,RSSSF
+2009-0012,Macapá,Ciel,,,normal,RSSSF
+2009-0012,Macapá,Ciel,,,normal,RSSSF
+2009-0012,São Paulo-AP,Idalvo,,,normal,RSSSF
+2009-0012,São Paulo-AP,André,,,normal,RSSSF
+2009-0012,São Paulo-AP,Zé Maria,,,normal,RSSSF
+2009-0013,Cristal,Paulinho Guerreiro,10,,normal,RSSSF
+2009-0013,Cristal,?,,,normal,RSSSF
+2009-0013,Cristal,Edivan,43,,normal,RSSSF
+2009-0013,Cristal,Demir,87,,normal,RSSSF
+2009-0014,Trem,Leandro Xavier,,,normal,RSSSF
+2009-0014,Trem,Leandro Xavier,,,normal,RSSSF
+2009-0014,Trem,Leandro Xavier,,,normal,RSSSF
+2009-0014,Trem,Kléber,,,normal,RSSSF
+2009-0014,Trem,Sillas,,,normal,RSSSF
+2009-0017,Mazagão,Rogério Tarauacá,23,,normal,RSSSF
+2009-0017,Mazagão,Cameta,90,,penalti,RSSSF
+2009-0017,Independente-AP,Amaral,75,,normal,RSSSF
+2009-0020,Macapá,Ciel,36,,normal,RSSSF
+2009-0020,Trem,Diego Ratinho,90,1,normal,RSSSF
+2009-0023,Santana,Bironga,75,,normal,RSSSF
+2009-0024,São Paulo-AP,André Barata,,,normal,RSSSF
+2009-0024,São Paulo-AP,André Barata,,,normal,RSSSF
+2009-0025,Santos-AP,Fabricio Sá,,,normal,RSSSF
+2009-0025,Santos-AP,Hélio,,,normal,RSSSF
+2009-0025,Independente-AP,Jean,,,normal,RSSSF
+2009-0025,Independente-AP,Jean,,,normal,RSSSF
+2009-0025,Independente-AP,Jean,,,normal,RSSSF
+2009-0025,Independente-AP,Diodai,,,normal,RSSSF
+2009-0025,Independente-AP,Diodai,,,normal,RSSSF
+2009-0025,Independente-AP,Miro ?p,,,normal,RSSSF
+2009-0026,Ypiranga-AP,Glauber,,,contra,RSSSF
+2009-0026,Ypiranga-AP,Soares,,,normal,RSSSF
+2009-0026,Ypiranga-AP,Garrinchinha,,,normal,RSSSF
+2009-0026,São Paulo-AP,André Barata,,,normal,RSSSF
+2009-0028,Santana,Marclésio ?p,,,normal,RSSSF
+2009-0028,Santana,Lecheva ?p,,,normal,RSSSF
+2009-0032,Mazagão,Sassá,89,,normal,RSSSF
+2009-0033,Santana,Gil,,,contra,RSSSF
+2009-0033,Mazagão,Daniel,,,normal,RSSSF
+2009-0034,Mazagão,Josa,19,,normal,RSSSF
+2009-0034,Mazagão,Josa,90,,normal,RSSSF
+2009-0034,São José-AP,Laércio Júnior,70,,normal,RSSSF
+2009-0035,Macapá,André Cabeça,,,normal,RSSSF
+2009-0035,Macapá,Ciel,,,normal,RSSSF
+2009-0035,Macapá,Ciel,,,normal,RSSSF
+2009-0035,Macapá,Azevedo ?f,,,normal,RSSSF
+2009-0035,São Paulo-AP,Totti,,,normal,RSSSF
+2009-0036,Santana,Demir,45,1,normal,RSSSF
+2009-0036,Santana,Anderson Problema,85,,normal,RSSSF
+2009-0036,Oratório,Silvinho,11,,penalti,RSSSF
+2009-0036,Oratório,Renan,47,,falta,RSSSF
+2009-0037,Santana,Sinésio,,,normal,RSSSF
+2009-0037,Santana,Marclesio,,,normal,RSSSF
+2009-0037,Santana,Santiago,,,normal,RSSSF
+2009-0037,São José-AP,Emerson Bala,,,normal,RSSSF
+2009-0037,São José-AP,Vitor,,,normal,RSSSF
+2009-0037,São José-AP,Patrick Anderson ?p,,,normal,RSSSF
+2009-0038,Macapá,André Cabeça,,,normal,RSSSF
+2009-0039,Mazagão,Roberto Cavalo,,,normal,RSSSF
+2009-0039,São Paulo-AP,Mocajuba,,,normal,RSSSF
+2009-0039,São Paulo-AP,Garrinchinha,,,normal,RSSSF
+2009-0040,Santana,Demir,32,,normal,RSSSF
+2009-0040,São Paulo-AP,Sandro,22,,normal,RSSSF
+2009-0041,Mazagão,Sassá,13,,normal,RSSSF
+2009-0041,Mazagão,Josa,40,,normal,RSSSF
+2009-0041,Oratório,Renan,15,,normal,RSSSF
+2009-0043,Macapá,Alexandre Calango,36,,normal,RSSSF
+2009-0043,São Paulo-AP,Fidalgo,49,,normal,RSSSF
+2009-0043,São Paulo-AP,Fidalgo,61,,normal,RSSSF
+2009-0043,São Paulo-AP,Garrinchinha,86,,normal,RSSSF
+2009-0044,São José-AP,Adriano,43,,normal,RSSSF
+2009-0044,São José-AP,Patrick Anderson,54,,normal,RSSSF
+2009-0044,São José-AP,Laércio Júnior,69,,normal,RSSSF
+2009-0044,Mazagão,Sassá,84,,normal,RSSSF
+2009-0045,São José-AP,Pituta,73,,normal,RSSSF
+2009-0046,São José-AP,Marcelo Pitbll,17,,normal,RSSSF
+2009-0046,São José-AP,Emerson Bala,34,,normal,RSSSF
+2009-0046,São José-AP,Laércio Júnior,64,,normal,RSSSF
+2010-0002,Santana,Jean,20,,normal,RSSSF
+2010-0003,Trem,Rubran,26,,normal,RSSSF
+2010-0004,Santos-AP,Fabrício,30,,normal,RSSSF
+2010-0005,Trem,Max Jari,34,,normal,RSSSF
+2010-0005,Trem,Batata,71,,falta,RSSSF
+2010-0005,Trem,Tocantins,81,,normal,RSSSF
+2010-0005,Oratório,Demir,30,,normal,RSSSF
+2010-0006,São Paulo-AP,Judar,52,,normal,RSSSF
+2010-0006,São Paulo-AP,Rosélio,56,,normal,RSSSF
+2010-0006,São Paulo-AP,Biqui,70,,falta,RSSSF
+2010-0006,Santana,Jean Marabaixo,27,,normal,RSSSF
+2010-0007,São Paulo-AP,Amaral,15,,normal,RSSSF
+2010-0008,Santana,Ronaldo Macapá,88,,falta,RSSSF
+2010-0008,Trem,Max Jari,42,,normal,RSSSF
+2010-0008,Trem,Tocantins,64,,normal,RSSSF
+2010-0008,Trem,Tocantins,81,,normal,RSSSF
+2010-0011,Oratório,Demir,2,,normal,RSSSF
+2010-0011,Oratório,Emerson Bala,26,,normal,RSSSF
+2010-0011,Oratório,Jonathan,43,,normal,RSSSF
+2010-0012,Santana,Everton,58,,normal,RSSSF
+2010-0012,Santana,Mecharlem,89,,falta,RSSSF
+2010-0013,São Paulo-AP,Netinho,49,,normal,RSSSF
+2010-0014,Santana,Ronaldo Macapá,35,,normal,RSSSF
+2010-0014,Santana,Bruno Rafael,62,,normal,RSSSF
+2010-0015,Santana,Eri,64,,normal,RSSSF
+2010-0015,Santana,Everton,81,,normal,RSSSF
+2010-0015,Oratório,Souza,17,,normal,RSSSF
+2010-0015,Oratório,Demir,36,,normal,RSSSF
+2010-0017,Oratório,Souza,,,normal,RSSSF
+2010-0017,Santos-AP,Oberdan,,,normal,RSSSF
+2010-0017,Santos-AP,Leozinho,39,,normal,RSSSF
+2010-0017,Santos-AP,Fabrício,90,,penalti,RSSSF
+2012-0029,Oratório,Anderson,74,,normal,RSSSF
+2013-0001,Santos-AP,André Cabeça,7,,normal,RSSSF
+2013-0001,Santos-AP,Willian Fazendinha,40,,normal,RSSSF
+2013-0001,Trem,Max,45,,normal,RSSSF
+2013-0002,São Paulo-AP,Garrinchinha,26,,normal,RSSSF
+2013-0002,Ypiranga-AP,Armando,42,,normal,RSSSF
+2013-0002,Ypiranga-AP,Patrick,67,,normal,RSSSF
+2013-0003,Independente-AP,Hélio,26,,normal,RSSSF
+2013-0003,Independente-AP,Hélio,76,,normal,RSSSF
+2013-0004,Macapá,Junior,73,,normal,RSSSF
+2013-0005,Santos-AP,Diego,33,,falta,RSSSF
+2013-0005,Santos-AP,André Cabeça,90,1,normal,RSSSF
+2013-0005,Macapá,James,50,,normal,RSSSF
+2013-0006,Ypiranga-AP,Rodriguinho,46,,normal,RSSSF
+2013-0006,Ypiranga-AP,Romeu,50,,normal,RSSSF
+2013-0007,São José-AP,Kalindi,17,,normal,RSSSF
+2013-0007,Santana,Visagem,36,,normal,RSSSF
+2013-0008,São Paulo-AP,Soares,61,,penalti,RSSSF
+2013-0008,São Paulo-AP,Celso,88,,normal,RSSSF
+2013-0008,Trem,Bené,22,,normal,RSSSF
+2013-0008,Trem,Toniel,55,,normal,RSSSF
+2013-0008,Trem,Maxi,90,,normal,RSSSF
+2013-0009,São José-AP,Paulo Preto,72,,normal,RSSSF
+2013-0009,Ypiranga-AP,Armando,21,,normal,RSSSF
+2013-0009,Ypiranga-AP,Cicinho,29,,normal,RSSSF
+2013-0010,Independente-AP,Wesley,11,,normal,RSSSF
+2013-0010,Trem,Toniel,61,,normal,RSSSF
+2013-0010,Trem,Cleiton Coló,79,,normal,RSSSF
+2013-0012,Santos-AP,Everton,11,,normal,RSSSF
+2013-0012,Santos-AP,Everton,25,,normal,RSSSF
+2013-0012,Santos-AP,André Cabeça,65,,penalti,RSSSF
+2013-0014,Macapá,Rafinha,49,,normal,RSSSF
+2013-0014,Macapá,Louro,85,,normal,RSSSF
+2013-0014,Macapá,Ismael,90,1,normal,RSSSF
+2013-0014,Trem,Toniel,40,,normal,RSSSF
+2013-0016,Independente-AP,Hélio,49,,falta,RSSSF
+2013-0016,Independente-AP,Deco,89,,falta,RSSSF
+2013-0016,São Paulo-AP,Batata,9,,normal,RSSSF
+2013-0016,São Paulo-AP,Albertinho,82,,normal,RSSSF
+2013-0017,Ypiranga-AP,Patrick,63,,normal,RSSSF
+2013-0017,Trem,Alan,28,,normal,RSSSF
+2013-0020,São José-AP,Kléber,24,,normal,RSSSF
+2013-0020,São José-AP,Kalinde,27,,normal,RSSSF
+2013-0020,São José-AP,Paulinho,75,,normal,RSSSF
+2013-0020,São José-AP,Ferreirinha,90,2,normal,RSSSF
+2013-0022,Santos-AP,Everton,51,,normal,RSSSF
+2013-0022,Santos-AP,Everton,65,,normal,RSSSF
+2013-0022,Santos-AP,França,90,1,normal,RSSSF
+2013-0023,Trem,Diego Ratinho,40,,normal,RSSSF
+2013-0023,Trem,Diego Ratinho,54,,normal,RSSSF
+2013-0023,Trem,Bené,42,,normal,RSSSF
+2013-0023,Trem,Bené,74,,normal,RSSSF
+2013-0023,Trem,Max,65,,normal,RSSSF
+2013-0023,Trem,Daniel,89,,normal,RSSSF
+2013-0023,Santana,Cavalo,47,,normal,RSSSF
+2013-0023,Santana,Mecharlen,87,,normal,RSSSF
+2013-0024,Macapá,Ânderson,53,,normal,RSSSF
+2013-0024,Ypiranga-AP,Bruno,83,,normal,RSSSF
+2013-0025,Independente-AP,Wesley,14,,normal,RSSSF
+2013-0025,Independente-AP,Henrique,16,,normal,RSSSF
+2013-0025,Independente-AP,Henrique,90,1,normal,RSSSF
+2013-0025,Macapá,Alessandro,51,,normal,RSSSF
+2013-0026,São Paulo-AP,Renan,59,,normal,RSSSF
+2013-0026,São Paulo-AP,Garrinchinha,61,,normal,RSSSF
+2013-0026,São Paulo-AP,Garrinchinha,74,,normal,RSSSF
+2013-0026,São Paulo-AP,Batata,68,,normal,RSSSF
+2013-0026,São Paulo-AP,Diemerson,89,,normal,RSSSF
+2013-0026,Santana,Jean Macapá,35,,normal,RSSSF
+2013-0027,Trem,Bené,35,,normal,RSSSF
+2013-0028,Santos-AP,Acosta,71,,normal,RSSSF
+2013-0028,Ypiranga-AP,Kênio,45,1,falta,RSSSF
+2013-0029,Santos-AP,Everton,25,,normal,RSSSF
+2013-0029,Trem,Bené,65,,falta,RSSSF
+2013-0030,Macapá,Morrinho,46,,normal,RSSSF
+2013-0030,Macapá,Alessandro,58,,normal,RSSSF
+2013-0030,Macapá,Ismael,90,,normal,RSSSF
+2013-0030,São Paulo-AP,Dinei,32,,normal,RSSSF
+2013-0030,São Paulo-AP,Garrinchinha,37,,normal,RSSSF
+2013-0030,São Paulo-AP,Rivando,39,,normal,RSSSF
+2013-0030,São Paulo-AP,Romarinhho,79,,normal,RSSSF
+2013-0031,Ypiranga-AP,Rodriguinho,90,,normal,RSSSF
+2013-0032,Independente-AP,Toniel,90,1,contra,RSSSF
+2013-0033,Ypiranga-AP,Bruno,10,,normal,RSSSF
+2013-0033,Ypiranga-AP,Bruno,36,,normal,RSSSF
+2013-0034,Macapá,Alessandro,7,,normal,RSSSF
+2013-0035,Santos-AP,André Cabeça,27,,normal,RSSSF
+2013-0035,Independente-AP,Cametá,64,,normal,RSSSF
+2013-0036,Macapá,Alessandro,67,,normal,RSSSF
+2013-0036,Macapá,Alessandro,83,,normal,RSSSF
+2013-0036,Macapá,Alessandro,90,1,normal,RSSSF
+2013-0037,Trem,Diego Ratinho,30,,normal,RSSSF
+2013-0038,São Paulo-AP,Gláuber,75,,normal,RSSSF
+2013-0038,Independente-AP,Wesley,18,,normal,RSSSF
+2013-0038,Independente-AP,Wesley,48,,normal,RSSSF
+2013-0039,Santos-AP,Pretinho,22,,normal,RSSSF
+2013-0039,Santos-AP,Fabrício,85,,normal,RSSSF
+2013-0039,São Paulo-AP,Albertinho,13,,normal,RSSSF
+2013-0040,Independente-AP,Amaral,65,,normal,RSSSF
+2013-0040,Macapá,Michel,35,,normal,RSSSF
+2013-0040,Macapá,Michel,75,,normal,RSSSF
+2013-0041,Trem,Bené,,,normal,RSSSF
+2013-0043,Trem,Raylan,72,,normal,RSSSF
+2013-0044,Independente-AP,Wesley,,,normal,RSSSF
+2013-0044,Independente-AP,Júnior Belém,,,normal,RSSSF
+2013-0044,Independente-AP,Deco,88,,normal,RSSSF
+2013-0044,Ypiranga-AP,Davi,57,,normal,RSSSF
+2013-0044,Ypiranga-AP,Fernandinho,70,,normal,RSSSF
+2013-0045,Macapá,Jínior,24,,normal,RSSSF
+2013-0045,Independente-AP,Magrão,80,,normal,RSSSF
+2013-0046,Santos-AP,Acosta,36,,normal,RSSSF
+2013-0046,Santos-AP,Everton,57,,normal,RSSSF
+2013-0047,Macapá,Rafinha,20,,normal,RSSSF
+2013-0047,Macapá,Júnior,81,,normal,RSSSF
+2013-0047,Santos-AP,Acosta,16,,normal,RSSSF
+2013-0047,Santos-AP,Everton,84,,normal,RSSSF
+2014-0002,Santos-AP,Éverton,25,,penalti,RSSSF
+2014-0003,Macapá,Armando,64,,normal,RSSSF
+2014-0004,Santos-AP,Fabinho,23,,normal,RSSSF
+2014-0004,Santana,Danilo Peixe,28,,normal,RSSSF
+2014-0005,Santana,Batata,68,,normal,RSSSF
+2014-0005,São Paulo-AP,Marba Junior,10,,normal,RSSSF
+2014-0005,São Paulo-AP,Wallace,25,,normal,RSSSF
+2014-0006,Santos-AP,Fabinho,54,,normal,RSSSF
+2014-0006,Santos-AP,Vasques,84,,normal,RSSSF
+2014-0006,Santos-AP,Maycon Gaúcho,90,1,normal,RSSSF
+2014-0007,Santos-AP,Éverton,55,,normal,RSSSF
+2014-0007,Santos-AP,Vasques,75,,normal,RSSSF
+2014-0007,Santos-AP,Fabinho,88,,normal,RSSSF
+2014-0007,Macapá,Fábricio,79,,normal,RSSSF
+2014-0008,São Paulo-AP,Luciano,57,,normal,RSSSF
+2014-0008,Santos-AP,Éverton,26,,normal,RSSSF
+2014-0008,Santos-AP,Fabinho,75,,normal,RSSSF
+2014-0009,Macapá,Fábricio,55,,normal,RSSSF
+2014-0009,Macapá,Paulinho McLaren,65,,normal,RSSSF
+2014-0010,Santos-AP,Diego,7,,falta,RSSSF
+2014-0011,Macapá,Elivan,32,,normal,RSSSF
+2014-0011,São Paulo-AP,Fausto Júnior,4,,normal,RSSSF
+2014-0011,São Paulo-AP,Fausto Júnior,41,,normal,RSSSF
+2014-0012,Santos-AP,Éverton,90,,normal,RSSSF
+2014-0013,São Paulo-AP,Rafinha,36,,normal,RSSSF
+2014-0013,São Paulo-AP,Romarinho,90,1,penalti,RSSSF
+2014-0013,Santana,Batata,34,,normal,RSSSF
+2014-0014,Santos-AP,Hector,30,,normal,RSSSF
+2014-0014,Santos-AP,Maycon Gaúcho,82,,normal,RSSSF
+2015-0001,Santos-AP,Cabralzinho,10,,normal,RSSSF
+2015-0001,Santos-AP,Cabralzinho,60,,normal,RSSSF
+2015-0001,Santos-AP,Beto Acosta,52,,normal,RSSSF
+2015-0001,Santos-AP,Leto,66,,normal,RSSSF
+2015-0001,Santos-AP,Diego Índio,79,,normal,RSSSF
+2015-0001,Santos-AP,Rai,88,,normal,RSSSF
+2015-0002,São José-AP,Bruno,50,,normal,RSSSF
+2015-0002,Santana,Léo,53,,normal,RSSSF
+2015-0002,Santana,Hélio,62,,normal,RSSSF
+2015-0003,São Paulo-AP,Klebson Bragança,57,,normal,RSSSF
+2015-0003,São Paulo-AP,Klebson Bragança,80,,normal,RSSSF
+2015-0004,Independente-AP,Rafinha,19,,normal,RSSSF
+2015-0004,Ypiranga-AP,Adriano Miranda,14,,normal,RSSSF
+2015-0004,Ypiranga-AP,Ney Carioca,85,,normal,RSSSF
+2015-0005,São José-AP,Darlan,16,,falta,RSSSF
+2015-0005,São José-AP,Frank,34,,normal,RSSSF
+2015-0005,São José-AP,Edkleber,47,,normal,RSSSF
+2015-0005,Macapá,Fabrício,19,,normal,RSSSF
+2015-0005,Macapá,Deco,67,,normal,RSSSF
+2015-0006,Trem,Tonhão,76,,normal,RSSSF
+2015-0007,Independente-AP,Mico,77,,normal,RSSSF
+2015-0008,São Paulo-AP,Kleberson,18,,normal,RSSSF
+2015-0008,São José-AP,Renan,45,2,normal,RSSSF
+2015-0008,São José-AP,Fábio,86,,normal,RSSSF
+2015-0010,Oratório,Wallace,87,,normal,RSSSF
+2015-0010,Santana,Hélio,15,,normal,RSSSF
+2015-0011,Trem,Dudu,39,,normal,RSSSF
+2015-0012,Ypiranga-AP,Paulinho McLaren,36,,normal,RSSSF
+2015-0013,Santos-AP,Fabinho,90,1,normal,RSSSF
+2015-0013,Independente-AP,Rafinha,9,,normal,RSSSF
+2015-0013,Independente-AP,Rafinha,38,,normal,RSSSF
+2015-0014,Macapá,Fabrício,44,,normal,RSSSF
+2015-0014,Macapá,Fabrício,67,,penalti,RSSSF
+2015-0014,Macapá,Deco,84,,normal,RSSSF
+2015-0015,Trem,Léo Rosa,60,,normal,RSSSF
+2015-0016,Santana,Romarinho,67,,normal,RSSSF
+2015-0016,Independente-AP,Balão Marabá,35,,normal,RSSSF
+2015-0016,Independente-AP,Moisés,90,,normal,RSSSF
+2015-0017,Oratório,Heverton,23,,normal,RSSSF
+2015-0017,Oratório,Heverton,78,,normal,RSSSF
+2015-0017,Oratório,Leandro,34,,normal,RSSSF
+2015-0018,Santos-AP,Sandro Costa,33,,normal,RSSSF
+2015-0018,São José-AP,Pequi,87,,normal,RSSSF
+2015-0020,Independente-AP,Rafinha,54,,normal,RSSSF
+2015-0020,Independente-AP,El,73,,normal,RSSSF
+2015-0021,Santos-AP,Dedé,53,,normal,RSSSF
+2015-0021,Trem,Dudu,18,,falta,RSSSF
+2015-0021,Trem,Toni,25,,normal,RSSSF
+2015-0023,Ypiranga-AP,Adriano Miranda,73,,normal,RSSSF
+2015-0024,Macapá,Deco,84,,normal,RSSSF
+2015-0025,Oratório,Robinho,31,,normal,RSSSF
+2015-0025,Oratório,Heverton,45,1,normal,RSSSF
+2015-0025,Oratório,Yan,75,,normal,RSSSF
+2015-0025,Trem,Toni,52,,normal,RSSSF
+2015-0026,São Paulo-AP,Paulinho Potiguar,90,2,normal,RSSSF
+2015-0026,Santos-AP,Vinícius,55,,normal,RSSSF
+2015-0026,Santos-AP,Jean Marabaixo,75,,normal,RSSSF
+2015-0028,São Paulo-AP,Filho,16,,contra,RSSSF
+2015-0028,São Paulo-AP,Ednílson,82,,normal,RSSSF
+2015-0028,São Paulo-AP,Bruno,90,5,normal,RSSSF
+2015-0028,Ypiranga-AP,Cristiano Tiririca,31,,normal,RSSSF
+2015-0028,Ypiranga-AP,Eliélton,37,,normal,RSSSF
+2015-0028,Ypiranga-AP,Eliélton,60,,normal,RSSSF
+2015-0028,Ypiranga-AP,Leandrinho,52,,normal,RSSSF
+2015-0028,Ypiranga-AP,Wando,80,,normal,RSSSF
+2015-0029,Macapá,Deco,30,,normal,RSSSF
+2015-0029,Independente-AP,Max,44,,normal,RSSSF
+2015-0029,Independente-AP,Moisés,56,,normal,RSSSF
+2015-0029,Independente-AP,Balão Marabá,67,,normal,RSSSF
+2015-0030,Oratório,Robinho,23,,normal,RSSSF
+2015-0030,Oratório,Éverton Reis,26,,normal,RSSSF
+2015-0030,Oratório,Leandro,85,,penalti,RSSSF
+2015-0031,Santana,Hélio,9,,normal,RSSSF
+2015-0031,Santana,Demerson,27,,normal,RSSSF
+2015-0031,São Paulo-AP,Pablo,5,,normal,RSSSF
+2015-0031,São Paulo-AP,Edílson,42,,normal,RSSSF
+2015-0031,São Paulo-AP,Bruno,67,,normal,RSSSF
+2015-0031,São Paulo-AP,Bruno,68,,normal,RSSSF
+2015-0032,Trem,Dudu,32,,normal,RSSSF
+2015-0032,Ypiranga-AP,Eliélton,24,,normal,RSSSF
+2015-0032,Ypiranga-AP,Adriano Miranda,64,,normal,RSSSF
+2015-0032,Ypiranga-AP,Adriano Miranda,86,,normal,RSSSF
+2015-0033,São Paulo-AP,Romário,34,,contra,RSSSF
+2015-0033,Macapá,Deco,86,,normal,RSSSF
+2015-0034,Santos-AP,Preto Bocudo,27,,contra,RSSSF
+2015-0034,Santos-AP,Beto Acosta,2,,normal,RSSSF
+2015-0034,Santos-AP,Beto Acosta,45,2,normal,RSSSF
+2015-0034,Santos-AP,Fabinho,43,,normal,RSSSF
+2015-0034,Santos-AP,Luciano,72,,normal,RSSSF
+2015-0034,Santos-AP,Sandro Costa,85,,normal,RSSSF
+2015-0034,Santos-AP,Dedé,90,,normal,RSSSF
+2015-0034,Santana,Hélio,23,,normal,RSSSF
+2015-0035,Independente-AP,Perema,14,,normal,RSSSF
+2015-0035,Independente-AP,Armando Maranhão,77,,normal,RSSSF
+2015-0035,Trem,Felipe,7,,normal,RSSSF
+2015-0036,Ypiranga-AP,Adriano Miranda,40,,normal,RSSSF
+2015-0036,Ypiranga-AP,Cristiano Tiririca,63,,normal,RSSSF
+2015-0036,Ypiranga-AP,Caçula,77,,normal,RSSSF
+2015-0036,São José-AP,Marajó,57,,normal,RSSSF
+2015-0037,Santos-AP,Gilson Tussi,51,,normal,RSSSF
+2015-0037,Santos-AP,Dedé,82,,normal,RSSSF
+2015-0038,Ypiranga-AP,Monga,43,,normal,RSSSF
+2015-0039,Independente-AP,Balão Marabá,32,,normal,RSSSF
+2015-0039,Santos-AP,Fabinho,86,,normal,RSSSF
+2015-0040,Trem,Toni,17,,normal,RSSSF
+2015-0041,Trem,Diego Ratinho,20,,normal,RSSSF
+2015-0042,Santos-AP,Fabinho,66,,normal,RSSSF
+2016-0001,Santos-AP,Lessandro,24,,normal,RSSSF
+2016-0001,Trem,Balão Marabá,67,,normal,RSSSF
+2016-0002,Macapá,Japonês,59,,normal,RSSSF
+2016-0002,São Paulo-AP,Malaquias,51,,normal,RSSSF
+2016-0002,São Paulo-AP,Tiquel,88,,normal,RSSSF
+2016-0003,Trem,Branco,4,,penalti,RSSSF
+2016-0003,Trem,Branco,74,,normal,RSSSF
+2016-0003,Trem,Frank,71,,normal,RSSSF
+2016-0003,Macapá,Bruno Maranhão,17,,normal,RSSSF
+2016-0003,Macapá,Bruno Maranhão,24,,normal,RSSSF
+2016-0004,Santos-AP,Jean Marabaixo,30,,normal,RSSSF
+2016-0004,Santos-AP,Rafinha,79,,normal,RSSSF
+2016-0005,Santos-AP,Fabinho,36,,penalti,RSSSF
+2016-0005,Santos-AP,Jean Marabaixo,82,,normal,RSSSF
+2016-0009,Trem,Monga,5,,normal,RSSSF
+2016-0009,Trem,Monga,50,,normal,RSSSF
+2016-0009,Trem,Monga,75,,normal,RSSSF
+2016-0009,Trem,Rodrigo,10,,normal,RSSSF
+2016-0009,Trem,Serafim,27,,normal,RSSSF
+2016-0009,Trem,Almir,40,,normal,RSSSF
+2016-0010,São Paulo-AP,Tikel,3,,normal,RSSSF
+2016-0010,São Paulo-AP,Sandro,14,,normal,RSSSF
+2016-0010,São Paulo-AP,Diego,32,,normal,RSSSF
+2016-0010,São Paulo-AP,Diego,38,,normal,RSSSF
+2016-0010,São Paulo-AP,Everton,79,,normal,RSSSF
+2016-0010,São Paulo-AP,Everton,89,,normal,RSSSF
+2016-0010,São Paulo-AP,Neném,90,,normal,RSSSF
+2016-0011,São Paulo-AP,Everton,77,,normal,RSSSF
+2016-0011,Trem,Lucão,64,,normal,RSSSF
+2016-0011,Trem,Lucão,70,,normal,RSSSF
+2016-0012,Santana,Bena,45,,penalti,RSSSF
+2016-0012,Santana,Dieguinho,86,,normal,RSSSF
+2016-0012,Trem,Balão Marabá,88,,falta,RSSSF
+2016-0013,Santos-AP,Jean Marabaixo,36,,normal,RSSSF
+2016-0014,Macapá,Deco,7,,normal,RSSSF
+2016-0014,Macapá,Deco,61,,normal,RSSSF
+2016-0014,Macapá,Rodrigo Marajó,39,,normal,RSSSF
+2016-0014,Macapá,Cristiano Tiririca,52,,normal,RSSSF
+2016-0015,Trem,Diego Maclaren,4,,normal,RSSSF
+2016-0015,Trem,Branco,74,,normal,RSSSF
+2016-0015,São Paulo-AP,Everton,75,,normal,RSSSF
+2016-0016,São Paulo-AP,Everton,45,,normal,RSSSF
+2016-0016,São Paulo-AP,Pedrinho,73,,normal,RSSSF
+2016-0016,Macapá,Bruno Maranhão,64,,normal,RSSSF
+2016-0017,Santos-AP,Denilson,18,,normal,RSSSF
+2016-0017,Santos-AP,Denilson,30,,normal,RSSSF
+2016-0017,Santos-AP,Jean Marabaixo,39,,normal,RSSSF
+2016-0017,Santos-AP,Lessandro,90,2,normal,RSSSF
+2016-0018,Santos-AP,Fabinho,29,,normal,RSSSF
+2016-0018,Santos-AP,Armando Maranhão,74,,normal,RSSSF
+2016-0019,Macapá,Japonês,46,,normal,RSSSF
+2016-0019,Macapá,Japonês,82,,normal,RSSSF
+2016-0019,Trem,Rodrigo,13,,normal,RSSSF
+2016-0020,São Paulo-AP,Silvinho,3,,normal,RSSSF
+2016-0020,São Paulo-AP,Silvinho,44,,normal,RSSSF
+2016-0020,São Paulo-AP,Eduardo,12,,normal,RSSSF
+2016-0020,São Paulo-AP,Everton,26,,normal,RSSSF
+2016-0020,São Paulo-AP,Everton,30,,normal,RSSSF
+2016-0020,São Paulo-AP,Neném,54,,normal,RSSSF
+2016-0020,São Paulo-AP,Paulinho Cascavel,75,,normal,RSSSF
+2016-0020,São Paulo-AP,Tiquel,84,,penalti,RSSSF
+2016-0020,Santana,Léo,45,1,normal,RSSSF
+2016-0021,Santos-AP,Bruno,28,,normal,RSSSF
+2016-0021,Macapá,Deco,12,,normal,RSSSF
+2016-0023,Trem,Zé Adriano,14,,normal,RSSSF
+2016-0023,Santos-AP,Rubran,70,,normal,RSSSF
+2017-0001,Independente-AP,Vinícius,62,,normal,RSSSF
+2017-0001,São Paulo-AP,Riquelme,59,,normal,RSSSF
+2017-0002,Santos-AP,Paulo Henrique,14,,normal,RSSSF
+2017-0002,Santos-AP,Walace,55,,normal,RSSSF
+2017-0002,Santos-AP,Diego Carajás,62,,normal,RSSSF
+2017-0002,Santos-AP,Luciano,84,,normal,RSSSF
+2017-0003,Independente-AP,Vinícius,71,,normal,RSSSF
+2017-0004,Macapá,Feijão,58,,normal,RSSSF
+2017-0004,Macapá,Frank,90,3,normal,RSSSF
+2017-0005,Independente-AP,Kleber,14,,normal,RSSSF
+2017-0006,São Paulo-AP,Bequi,65,,normal,RSSSF
+2017-0006,São Paulo-AP,Diego,69,,normal,RSSSF
+2017-0006,Trem,Chicão,61,,normal,RSSSF
+2017-0008,São Paulo-AP,Diego Ratinho,53,,normal,RSSSF
+2017-0008,Ypiranga-AP,Alexandre,60,,normal,RSSSF
+2017-0008,Ypiranga-AP,Felipinho,90,4,normal,RSSSF
+2017-0009,Trem,Wegno,22,,normal,RSSSF
+2017-0009,Trem,Wegno,59,,normal,RSSSF
+2017-0009,Macapá,Daelson,64,,normal,RSSSF
+2017-0011,Macapá,Daniel,7,,normal,RSSSF
+2017-0011,Macapá,Rodrigo Marajó,63,,normal,RSSSF
+2017-0011,Independente-AP,Kaik,19,,normal,RSSSF
+2017-0011,Independente-AP,Felipinho,85,,normal,RSSSF
+2017-0013,Santos-AP,Felipe,88,,normal,RSSSF
+2017-0013,Santos-AP,Dedé,90,4,normal,RSSSF
+2017-0013,Trem,Wegno,70,,normal,RSSSF
+2017-0014,Santos-AP,Balão Marabá,14,,normal,RSSSF
+2017-0014,Santos-AP,Bruno Lopes,90,2,normal,RSSSF
+2017-0015,Macapá,Feijão,68,,normal,RSSSF
+2017-0016,Santos-AP,Balão Marabá,53,,normal,RSSSF
+2017-0016,Santos-AP,Luquinha,82,,normal,RSSSF
+2017-0017,Macapá,Erê,20,,normal,RSSSF
+2017-0017,Macapá,Erê,62,,normal,RSSSF
+2017-0017,Independente-AP,Kaik,84,,penalti,RSSSF
+2017-0018,Santos-AP,Fabinho,81,,normal,RSSSF
+2017-0019,Independente-AP,Cristovam,40,,normal,RSSSF
+2017-0019,Macapá,Anderson,90,5,contra,RSSSF
+2017-0020,Santos-AP,Rafinha,38,,normal,RSSSF
+2017-0020,Santos-AP,Rafinha,64,,normal,RSSSF
+2017-0020,Santos-AP,Denilson,81,,normal,RSSSF
+2017-0021,Santos-AP,Luquinha,3,,normal,RSSSF
+2017-0021,Santos-AP,Luquinha,55,,normal,RSSSF
+2017-0021,Santos-AP,Rafinha,15,,normal,RSSSF
+2017-0021,Santos-AP,Fabinho,27,,normal,RSSSF
+2017-0021,Santos-AP,Japonês,42,,contra,RSSSF
+2017-0021,Santos-AP,Luciano,61,,normal,RSSSF
+2017-0021,Santos-AP,Luciano,63,,normal,RSSSF
+2017-0021,Macapá,Rodrigo Marajó,51,,normal,RSSSF
+2017-0021,Macapá,Daelson,73,,normal,RSSSF
+2018-0001,Santos-AP,Tiquel,21,,normal,RSSSF
+2018-0001,Santos-AP,Tiquel,68,,normal,RSSSF
+2018-0001,Santos-AP,Rodrigão,38,,normal,RSSSF
+2018-0001,Santos-AP,Dedé,70,,normal,RSSSF
+2018-0001,São Paulo-AP,Tales,48,,normal,RSSSF
+2018-0002,Macapá,Marcelo,39,,normal,RSSSF
+2018-0002,Macapá,Caeté,61,,normal,RSSSF
+2018-0002,Ypiranga-AP,Tony Love,43,,normal,RSSSF
+2018-0002,Ypiranga-AP,Luquinha,54,,normal,RSSSF
+2018-0003,Ypiranga-AP,Edinaldo,10,,penalti,RSSSF
+2018-0003,Ypiranga-AP,Galileu,60,,normal,RSSSF
+2018-0003,Ypiranga-AP,Tony Love,63,,penalti,RSSSF
+2018-0003,Ypiranga-AP,Tony Love,90,4,normal,RSSSF
+2018-0004,Santos-AP,Dedé,54,,normal,RSSSF
+2018-0004,Santos-AP,Luciano,77,,normal,RSSSF
+2018-0006,Trem,Lucão,39,,normal,RSSSF
+2018-0006,São Paulo-AP,Marquinhos,52,,normal,RSSSF
+2018-0007,São Paulo-AP,Markejane,9,,normal,RSSSF
+2018-0007,São Paulo-AP,Everton,66,,normal,RSSSF
+2018-0007,Ypiranga-AP,Caça Rato,66,,normal,RSSSF
+2018-0007,Ypiranga-AP,Luquinha,80,,normal,RSSSF
+2018-0007,Ypiranga-AP,Tony Love,90,,normal,RSSSF
+2018-0008,Trem,Wando,39,,normal,RSSSF
+2018-0009,Trem,Mateus Ferreira,22,,normal,RSSSF
+2018-0009,Santos-AP,Tiquel,1,,normal,RSSSF
+2018-0009,Santos-AP,Dedé,74,,normal,RSSSF
+2018-0010,Santos-AP,Tiquel,17,,normal,RSSSF
+2018-0011,Ypiranga-AP,Caça Rato,23,,normal,RSSSF
+2018-0011,Ypiranga-AP,Cristovam,45,3,normal,RSSSF
+2018-0011,Ypiranga-AP,Tony Love,51,,penalti,RSSSF
+2018-0012,Santos-AP,Léo Rosa,6,,normal,RSSSF
+2018-0012,Santos-AP,Luciano,84,,normal,RSSSF
+2018-0014,Santos-AP,Lessandro,11,,normal,RSSSF
+2018-0014,Macapá,Pedrinho,24,,normal,RSSSF
+2018-0016,Santos-AP,Lessandro,44,,normal,RSSSF
+2018-0016,Ypiranga-AP,Tony Love,63,,normal,RSSSF
+2019-0001,Ypiranga-AP,Dhonata,14,,falta,RSSSF
+2019-0001,Ypiranga-AP,Jailton,22,,normal,RSSSF
+2019-0001,Santana,Alexandre,27,,contra,RSSSF
+2019-0001,Santana,Edin,73,,normal,RSSSF
+2019-0002,Santos-AP,Luciano,18,,normal,RSSSF
+2019-0003,Santana,Paulista,45,,normal,RSSSF
+2019-0003,Santos-AP,William Fazendinha,31,,normal,RSSSF
+2019-0003,Santos-AP,Luciano,43,,normal,RSSSF
+2019-0003,Santos-AP,Beto Acosta,51,,normal,RSSSF
+2019-0003,Santos-AP,Adriano,69,,normal,RSSSF
+2019-0003,Santos-AP,Jean Marabaixo,77,,penalti,RSSSF
+2019-0003,Santos-AP,Perseu,81,,normal,RSSSF
+2019-0003,Santos-AP,Perseu,85,,normal,RSSSF
+2019-0003,Santos-AP,Lauri,90,1,normal,RSSSF
+2019-0004,Trem,Sílvio,86,,normal,RSSSF
+2019-0004,Ypiranga-AP,Jailton,53,,normal,RSSSF
+2019-0004,Ypiranga-AP,Armando Maranhão,66,,normal,RSSSF
+2019-0005,São Paulo-AP,Wesley,16,,normal,RSSSF
+2019-0005,São Paulo-AP,Wesley,83,,normal,RSSSF
+2019-0005,São Paulo-AP,Rafael,29,,normal,RSSSF
+2019-0005,São Paulo-AP,Rafael,68,,normal,RSSSF
+2019-0005,São Paulo-AP,Negão,43,,contra,RSSSF
+2019-0005,São Paulo-AP,Marcão,73,,normal,RSSSF
+2019-0005,Santana,Remerson,59,,normal,RSSSF
+2019-0006,Santos-AP,Beto Acosta,18,,normal,RSSSF
+2019-0006,Trem,Balão Marabá,2,,falta,RSSSF
+2019-0007,Ypiranga-AP,Jaílson,5,,normal,RSSSF
+2019-0007,Ypiranga-AP,Kairo,39,,normal,RSSSF
+2019-0008,Trem,Tony Love,7,,normal,RSSSF
+2019-0008,Trem,Tony Love,34,,normal,RSSSF
+2019-0008,Trem,Tony Love,50,,normal,RSSSF
+2019-0008,Trem,Tony Love,65,,normal,RSSSF
+2019-0008,Trem,Thiago Costa,43,,normal,RSSSF
+2019-0008,Trem,Matheusinho,68,,normal,RSSSF
+2019-0009,Trem,Gabriel,2,,normal,RSSSF
+2019-0009,Trem,Gabriel,49,,normal,RSSSF
+2019-0009,Trem,Tony Love,35,,normal,RSSSF
+2019-0009,Trem,Léo Ribeiro,70,,normal,RSSSF
+2019-0009,São Paulo-AP,Jhackson,72,,normal,RSSSF
+2019-0010,Ypiranga-AP,Jailton,68,,normal,RSSSF
+2019-0010,Ypiranga-AP,Dhonata,73,,normal,RSSSF
+2019-0010,Ypiranga-AP,Kendel Nené,90,,normal,RSSSF
+2019-0010,Santos-AP,Luciano,23,,normal,RSSSF
+2019-0010,Santos-AP,Araújo,47,,normal,RSSSF
+2019-0010,Santos-AP,Perseu,70,,normal,RSSSF
+2019-0011,Trem,Tony Love,1,,normal,RSSSF
+2019-0011,Ypiranga-AP,Fernando,4,,normal,RSSSF
+2019-0011,Ypiranga-AP,Jailton,6,,normal,RSSSF
+2019-0012,Santos-AP,Luciano,58,,normal,RSSSF
+2019-0013,Ypiranga-AP,Kairo,58,,normal,RSSSF
+2019-0013,Trem,Tony Love,45,1,normal,RSSSF
+2019-0014,Santos-AP,Luciano,10,,normal,RSSSF
+2019-0014,Santos-AP,Luciano,51,,normal,RSSSF
+2019-0014,Santos-AP,Batata,23,,normal,RSSSF
+2019-0014,Santos-AP,Araújo,59,,normal,RSSSF
+2019-0014,Santos-AP,Beto Acosta,87,,normal,RSSSF
+2019-0015,Ypiranga-AP,Aldair,2,,normal,RSSSF
+2019-0016,Santos-AP,Lessandro,1,,normal,RSSSF
+2019-0016,Santos-AP,Preto Barcarena,90,3,normal,RSSSF
+2020-0001,Santos-AP,Preto Barcarena,35,,normal,RSSSF
+2020-0001,Santos-AP,Paulo Roberto,38,,normal,RSSSF
+2020-0001,Santos-AP,Denilson,74,,normal,RSSSF
+2020-0001,Santana,Tinho,3,,normal,RSSSF
+2020-0003,Ypiranga-AP,Guilherme,35,,normal,RSSSF
+2020-0004,Santos-AP,Denilson,2,,normal,RSSSF
+2020-0004,Santos-AP,Júnior Gaúcho,49,,normal,RSSSF
+2020-0004,Santos-AP,Palito,50,,normal,RSSSF
+2020-0004,Trem,Jeferson,24,,normal,RSSSF
+2020-0004,Trem,Gabriel,72,,normal,RSSSF
+2020-0005,Santana,Willian Afuá,55,,normal,RSSSF
+2020-0005,Santana,Willian Afuá,64,,normal,RSSSF
+2020-0005,Santana,Tuloza,68,,falta,RSSSF
+2020-0005,Santana,Feijão,75,,normal,RSSSF
+2020-0005,Ypiranga-AP,Wilker,5,,normal,RSSSF
+2020-0005,Ypiranga-AP,Luan,26,,normal,RSSSF
+2020-0005,Ypiranga-AP,Caio,90,2,normal,RSSSF
+2020-0006,São Paulo-AP,Tony Love,17,,normal,RSSSF
+2020-0006,São Paulo-AP,Tony Love,66,,normal,RSSSF
+2020-0006,São Paulo-AP,Gleison,37,,normal,RSSSF
+2020-0007,Trem,Nenem,32,,normal,RSSSF
+2020-0008,São Paulo-AP,Tácio,19,,normal,RSSSF
+2020-0009,Santos-AP,Luciano,14,,normal,RSSSF
+2020-0010,São Paulo-AP,Raimundo,22,,normal,RSSSF
+2020-0010,Santana,Tuloza,46,,normal,RSSSF
+2020-0011,Ypiranga-AP,Wilker,73,,normal,RSSSF
+2020-0011,Ypiranga-AP,Luan,86,,normal,RSSSF
+2020-0011,Santos-AP,Aldair,84,,normal,RSSSF
+2020-0012,Trem,Mocajuba,49,,normal,RSSSF
+2020-0012,Trem,Léo Ribeiro,76,,normal,RSSSF
+2020-0012,Trem,Nenem,87,,normal,RSSSF
+2020-0013,São Paulo-AP,Richard,52,,normal,RSSSF
+2020-0013,São Paulo-AP,Tales,55,,normal,RSSSF
+2020-0013,Santos-AP,Dedé,28,,normal,RSSSF
+2020-0013,Santos-AP,Fabinho,66,,penalti,RSSSF
+2020-0014,Trem,Balão Marabá,14,,normal,RSSSF
+2020-0014,Trem,Balão Marabá,27,,normal,RSSSF
+2020-0014,Ypiranga-AP,Debu,21,,normal,RSSSF
+2020-0014,Ypiranga-AP,Debu,61,,normal,RSSSF
+2020-0014,Ypiranga-AP,Luan,22,,normal,RSSSF
+2020-0014,Ypiranga-AP,Luan,82,,normal,RSSSF
+2020-0015,Santana,Paulista,33,,normal,RSSSF
+2020-0015,Santana,Tinho,50,,normal,RSSSF
+2020-0015,Santana,Tinho,64,,normal,RSSSF
+2020-0015,Santana,Tuloza,57,,penalti,RSSSF
+2020-0016,Santos-AP,Fabinho,4,,normal,RSSSF
+2020-0016,Santos-AP,Fabinho,37,,normal,RSSSF
+2020-0016,Santana,Tinho,6,,normal,RSSSF
+2020-0016,Santana,Ozenildo,23,,normal,RSSSF
+2020-0017,Ypiranga-AP,David,90,2,normal,RSSSF
+2020-0017,São Paulo-AP,Kaité,69,,normal,RSSSF
+2020-0018,Santana,Tinho,55,,normal,RSSSF
+2020-0019,São Paulo-AP,Jordan,52,,normal,RSSSF
+2020-0019,Ypiranga-AP,Luan,69,,normal,RSSSF
+2020-0019,Ypiranga-AP,Wilker,90,4,normal,RSSSF
+2020-0020,Santana,Sávio,63,,normal,RSSSF
+2020-0020,Ypiranga-AP,Luan,16,,normal,RSSSF
+2020-0020,Ypiranga-AP,Wilker,36,,normal,RSSSF
+2020-0021,Ypiranga-AP,Wilker,16,,penalti,RSSSF
+2020-0021,Ypiranga-AP,Edenilson,82,,normal,RSSSF
+2021-0001,Ypiranga-AP,Thulio,8,,normal,RSSSF
+2021-0001,Ypiranga-AP,Leandro,86,,normal,RSSSF
+2021-0001,Santos-AP,Michel,64,,normal,RSSSF
+2021-0001,Santos-AP,Dedé,90,10,normal,RSSSF
+2021-0002,Santana,Tinho Jari,45,,normal,RSSSF
+2021-0002,Macapá,Cleberson,70,,normal,RSSSF
+2021-0003,Independente-AP,Lucas Rondineles,13,,normal,RSSSF
+2021-0003,Independente-AP,Marcus Bastos,22,,normal,RSSSF
+2021-0003,Independente-AP,Marcus Bastos,90,4,normal,RSSSF
+2021-0003,Independente-AP,Higo Calçoene,27,,normal,RSSSF
+2021-0003,Independente-AP,Paulo Henrique,73,,normal,RSSSF
+2021-0004,Macapá,Luiz Fernando,72,,normal,RSSSF
+2021-0004,Independente-AP,Rafael Santana,37,,normal,RSSSF
+2021-0005,São Paulo-AP,Tony Love,47,,normal,RSSSF
+2021-0005,Ypiranga-AP,Thulio,31,,normal,RSSSF
+2021-0006,Santos-AP,Fabinho,10,,normal,RSSSF
+2021-0006,Santos-AP,Fabinho,58,,normal,RSSSF
+2021-0006,Santos-AP,Dedé,62,,normal,RSSSF
+2021-0007,São Paulo-AP,Tairon,45,,normal,RSSSF
+2021-0007,Trem,Rafinha,29,,normal,RSSSF
+2021-0008,Independente-AP,Bruno Lopes,32,,normal,RSSSF
+2021-0010,Independente-AP,Waldeci,44,,normal,RSSSF
+2021-0011,Macapá,Pezão,10,,contra,RSSSF
+2021-0011,Macapá,Zé Vitor,69,,normal,RSSSF
+2021-0011,São Paulo-AP,André Luiz,5,,contra,RSSSF
+2021-0011,São Paulo-AP,Tairon,19,,normal,RSSSF
+2021-0011,São Paulo-AP,Tony Love,37,,normal,RSSSF
+2021-0011,São Paulo-AP,Tony Love,50,,normal,RSSSF
+2021-0011,São Paulo-AP,Tony Love,82,,normal,RSSSF
+2021-0011,São Paulo-AP,Caeté,89,,normal,RSSSF
+2021-0012,Trem,Balão Marabá,60,,normal,RSSSF
+2021-0012,Trem,Debu,90,6,normal,RSSSF
+2021-0013,Santana,Picolé,11,,normal,RSSSF
+2021-0013,Santana,Danilo Lorinho,43,,normal,RSSSF
+2021-0013,Santana,Danilo Lorinho,54,,normal,RSSSF
+2021-0013,São Paulo-AP,Lucas Matheus,4,,normal,RSSSF
+2021-0013,São Paulo-AP,Serra Azul,26,,contra,RSSSF
+2021-0013,São Paulo-AP,Tairon,84,,normal,RSSSF
+2021-0013,São Paulo-AP,Tairon,86,,normal,RSSSF
+2021-0014,Ypiranga-AP,Renatinho,1,,normal,RSSSF
+2021-0014,Ypiranga-AP,Renatinho,62,,normal,RSSSF
+2021-0014,Macapá,Leão,37,,normal,RSSSF
+2021-0014,Macapá,Deyvison,68,,normal,RSSSF
+2021-0014,Macapá,Zé Vitor,78,,normal,RSSSF
+2021-0015,Trem,Debu,20,,normal,RSSSF
+2021-0015,Santos-AP,Luciano,90,1,normal,RSSSF
+2021-0016,Independente-AP,Marcus Bastos,2,,normal,RSSSF
+2021-0016,Santos-AP,Michel,4,,normal,RSSSF
+2021-0016,Santos-AP,Rebé,72,,normal,RSSSF
+2021-0016,Santos-AP,Diego,89,,normal,RSSSF
+2021-0017,Ypiranga-AP,Deni Michels,6,,normal,RSSSF
+2021-0017,Ypiranga-AP,Willian Afuá,16,,normal,RSSSF
+2021-0017,Ypiranga-AP,Willian Afuá,33,,normal,RSSSF
+2021-0017,Ypiranga-AP,Vitinho,24,,normal,RSSSF
+2021-0017,Ypiranga-AP,Feijão,85,,normal,RSSSF
+2021-0018,Macapá,Lucas,44,,normal,RSSSF
+2021-0018,Macapá,Lucas,48,,normal,RSSSF
+2021-0018,Trem,Debu,23,,normal,RSSSF
+2021-0018,Trem,Debu,53,,normal,RSSSF
+2021-0018,Trem,Valker,43,,normal,RSSSF
+2021-0018,Trem,Tharcio,72,,normal,RSSSF
+2021-0019,São Paulo-AP,Tony Love,8,,penalti,RSSSF
+2021-0019,São Paulo-AP,Tony Love,79,,normal,RSSSF
+2021-0019,São Paulo-AP,Caeté,43,,normal,RSSSF
+2021-0019,Independente-AP,Bruno Lopes,63,,normal,RSSSF
+2021-0020,Trem,Léo Frazão,7,,normal,RSSSF
+2021-0020,Trem,Renatinho,45,,normal,RSSSF
+2021-0020,Trem,Starnoly,65,,normal,RSSSF
+2021-0021,Santos-AP,Aldair,7,,normal,RSSSF
+2021-0021,Santos-AP,Aldair,27,,normal,RSSSF
+2021-0021,Santos-AP,Aldair,75,,normal,RSSSF
+2021-0021,Santos-AP,Fabinho,21,,normal,RSSSF
+2021-0021,São Paulo-AP,Janiel,53,,normal,RSSSF
+2021-0023,Trem,Debu,3,,normal,RSSSF
+2021-0023,Trem,Léo Rosa,17,,normal,RSSSF
+2021-0023,Trem,Balão Marabá,65,,normal,RSSSF
+2021-0023,São Paulo-AP,Tairon,73,,normal,RSSSF
+2021-0024,Santos-AP,Luciano,6,,normal,RSSSF
+2021-0024,Santos-AP,Luciano,78,,normal,RSSSF
+2021-0024,Santos-AP,Fabinho,17,,normal,RSSSF
+2021-0024,Santos-AP,Fabinho,52,,normal,RSSSF
+2021-0024,Santos-AP,Eduardo,80,,normal,RSSSF
+2021-0024,Santos-AP,Douglas,84,,normal,RSSSF
+2021-0025,Ypiranga-AP,Vitinho,15,,normal,RSSSF
+2021-0025,Santos-AP,Fabinho,1,,normal,RSSSF
+2021-0027,Trem,Alexandre Pinho,30,,normal,RSSSF
+2021-0027,Trem,Charles,51,,normal,RSSSF
+2021-0027,Santos-AP,Luciano,80,,normal,RSSSF
+2021-0027,Santos-AP,Bruno Limão,90,,penalti,RSSSF
+2023-0001,Trem,Leandro Cearense,45,,penalti,RSSSF
+2023-0001,Trem,Dudu,47,,normal,RSSSF
+2023-0001,Trem,Dudu,75,,normal,RSSSF
+2023-0001,Trem,Silvio,69,,normal,RSSSF
+2023-0001,Trem,Wanderson Gotinha,90,2,normal,RSSSF
+2023-0001,São Paulo-AP,José Ednaldo,45,5,penalti,RSSSF
+2023-0001,São Paulo-AP,José Ednaldo,56,,penalti,RSSSF
+2023-0002,Macapá,Filipe Noturno,50,,normal,RSSSF
+2023-0002,Macapá,Filipe Noturno,54,,normal,RSSSF
+2023-0002,Ypiranga-AP,Elielson,28,,normal,RSSSF
+2023-0002,Ypiranga-AP,Peterson,34,,normal,RSSSF
+2023-0003,Santos-AP,Nycollas Maranhão,83,,normal,RSSSF
+2023-0003,Independente-AP,Alexandre Alemão,9,,normal,RSSSF
+2023-0003,Independente-AP,Guly,23,,penalti,RSSSF
+2023-0004,Santana,Adryel,9,,normal,RSSSF
+2023-0004,Oratório,Matheuzinho,57,,normal,RSSSF
+2023-0004,Oratório,Matheuzinho,79,,normal,RSSSF
+2023-0004,Oratório,Matheus Silva,84,,normal,RSSSF
+2023-0006,Oratório,Leandro Balotelli,43,,normal,RSSSF
+2023-0006,Oratório,Anderson Banana,90,7,normal,RSSSF
+2023-0008,São Paulo-AP,Gabriel Bozzolan,19,,normal,RSSSF
+2023-0008,Macapá,Zé Paulo,79,,normal,RSSSF
+2023-0009,Ypiranga-AP,Gustavo,66,,penalti,RSSSF
+2023-0009,Oratório,Lucas Victor,44,,normal,RSSSF
+2023-0010,Trem,Wanderson Gotinha,1,,normal,RSSSF
+2023-0011,Independente-AP,Higo Calçoense,6,,normal,RSSSF
+2023-0011,Independente-AP,Joilson Lukaku,8,,normal,RSSSF
+2023-0011,Independente-AP,Daniel Felipe,48,,normal,RSSSF
+2023-0012,Santana,Wagner Carioca,13,,penalti,RSSSF
+2023-0012,Santana,Marcelo Pano,30,,normal,RSSSF
+2023-0012,Santana,Marcilio,45,3,normal,RSSSF
+2023-0012,Macapá,Acara,23,,normal,RSSSF
+2023-0012,Macapá,Filipe Nortunno,61,,normal,RSSSF
+2023-0012,Macapá,Ângelo,81,,normal,RSSSF
+2023-0012,Macapá,Dayverson,90,7,normal,RSSSF
+2023-0013,Santos-AP,Luciano Marba,14,,normal,RSSSF
+2023-0013,Santos-AP,Luciano Marba,33,,normal,RSSSF
+2023-0013,Santos-AP,Luciano Marba,45,2,normal,RSSSF
+2023-0013,Santos-AP,Luciano Marba,78,,penalti,RSSSF
+2023-0013,Santos-AP,Thárcio Santos,68,,normal,RSSSF
+2023-0014,Trem,Rafinha,37,,normal,RSSSF
+2023-0015,Independente-AP,Bruno Ernandes,27,,normal,RSSSF
+2023-0015,Independente-AP,Bruno Ernandes,45,2,normal,RSSSF
+2023-0015,Independente-AP,Victor Hugo,90,6,normal,RSSSF
+2023-0015,Oratório,Matheus Silva,78,,normal,RSSSF
+2023-0018,Oratório,Ramonzinho,23,,normal,RSSSF
+2023-0018,Oratório,Matheus Silva,59,,penalti,RSSSF
+2023-0018,Oratório,Matheus Silva,88,,normal,RSSSF
+2023-0019,Santana,Raniel,5,,penalti,RSSSF
+2023-0019,Independente-AP,Joilson Lukaku,24,,normal,RSSSF
+2023-0019,Independente-AP,Rafael Augusto,29,,normal,RSSSF
+2023-0019,Independente-AP,Higo Calçoense,32,,normal,RSSSF
+2023-0019,Independente-AP,Fabinho,50,,normal,RSSSF
+2023-0019,Independente-AP,Bruno Ernandes,87,,penalti,RSSSF
+2023-0019,Independente-AP,Victor Hugo,90,1,normal,RSSSF
+2023-0020,Macapá,Dayverson,14,,penalti,RSSSF
+2023-0021,Santos-AP,Eduardo Felipe,72,,normal,RSSSF
+2023-0021,Ypiranga-AP,Gustavo,13,,normal,RSSSF
+2023-0021,Ypiranga-AP,Kattê,17,,normal,RSSSF
+2023-0022,Santana,Rian Tavares,27,,normal,RSSSF
+2023-0022,Santana,Cavalinho,62,,normal,RSSSF
+2023-0022,São Paulo-AP,Mateus Silva,2,,normal,RSSSF
+2023-0022,São Paulo-AP,Dennis,17,,normal,RSSSF
+2023-0022,São Paulo-AP,Gabriel Bozzolan,31,,normal,RSSSF
+2023-0022,São Paulo-AP,Gabriel Bozzolan,57,,normal,RSSSF
+2023-0022,São Paulo-AP,Everton,34,,normal,RSSSF
+2023-0022,São Paulo-AP,Everton,53,,normal,RSSSF
+2023-0022,São Paulo-AP,Everton,64,,normal,RSSSF
+2023-0022,São Paulo-AP,Yago,55,,normal,RSSSF
+2023-0023,Macapá,Acará,50,,normal,RSSSF
+2023-0023,Independente-AP,Fabinho,33,,normal,RSSSF
+2023-0023,Independente-AP,Wandinho,63,,normal,RSSSF
+2023-0024,Trem,Gerson,22,,penalti,RSSSF
+2023-0024,Trem,Silvio,35,,normal,RSSSF
+2023-0024,Trem,Aleílson,40,,normal,RSSSF
+2023-0024,Trem,Aleílson,68,,normal,RSSSF
+2023-0024,Trem,Aleílson,77,,normal,RSSSF
+2023-0024,Trem,Erick Mendes,80,,normal,RSSSF
+2023-0025,Ypiranga-AP,Emerson Bacas,7,,penalti,RSSSF
+2023-0025,Ypiranga-AP,Maurício Leal,16,,normal,RSSSF
+2023-0025,Ypiranga-AP,Caio Vinicius,37,,normal,RSSSF
+2023-0025,Ypiranga-AP,Kattê,41,,normal,RSSSF
+2023-0025,Ypiranga-AP,Kattê,63,,normal,RSSSF
+2023-0025,Ypiranga-AP,Gustavo,42,,normal,RSSSF
+2023-0025,Ypiranga-AP,Alex,60,,normal,RSSSF
+2023-0025,Ypiranga-AP,Lucas Caetano,73,,normal,RSSSF
+2023-0026,Santos-AP,Carlos Magno,54,,normal,RSSSF
+2023-0026,Santos-AP,Marcelinho,71,,normal,RSSSF
+2023-0026,Oratório,Bambelo,51,,normal,RSSSF
+2023-0026,Oratório,Alex Mineiro,77,,normal,RSSSF
+2023-0027,Trem,Adriano Maldinni,10,,normal,RSSSF
+2023-0027,Ypiranga-AP,Gustavo,26,,normal,RSSSF
+2023-0027,Ypiranga-AP,Vinícius Matos,86,,normal,RSSSF
+2023-0028,Independente-AP,Wandinho,73,,penalti,RSSSF
+2023-0028,Trem,Aleílson,12,,normal,RSSSF
+2023-0028,Trem,Neto,19,,normal,RSSSF
+2023-0028,Trem,Wanderson Gotinha,75,,normal,RSSSF
+2023-0028,Trem,Dudu,87,,normal,RSSSF
+2023-0030,Trem,Aleílson,43,,normal,RSSSF
+2023-0030,Trem,Aleílson,47,,normal,RSSSF
+2023-0031,Independente-AP,Daniel Felipe,83,,normal,RSSSF
+2023-0031,Independente-AP,Daniel Felipe,90,1,normal,RSSSF
+2023-0031,Oratório,Bambelo,2,,normal,RSSSF
+2023-0031,Oratório,Mateus Lopes,50,,normal,RSSSF
+2023-0032,Trem,Aleílson,1,,normal,RSSSF
+2023-0032,Trem,Wanderson Gotinha,65,,normal,RSSSF
+2023-0032,Trem,Rubran,84,,normal,RSSSF
+2023-0032,Ypiranga-AP,Alesson,86,,normal,RSSSF
+2023-0033,Trem,Dudu,43,,normal,RSSSF
+2023-0033,Trem,Wanderson Gotinha,82,,normal,RSSSF
+2023-0034,Independente-AP,Rafael Santana,30,,normal,RSSSF
+2023-0034,Independente-AP,Wandinho,33,,normal,RSSSF
+2023-0034,Independente-AP,Guly,50,,normal,RSSSF
+2023-0034,Trem,Aleílson,18,,normal,RSSSF
+2023-0034,Trem,Silvio,61,,normal,RSSSF
+2023-0034,Trem,Gilmar,90,4,normal,RSSSF
+2024-0001,Independente-AP,Fabinho,14,,falta,RSSSF
+2024-0001,Independente-AP,Higo Calçoene,21,,normal,RSSSF
+2024-0001,Independente-AP,Marcus Bastos,68,,normal,RSSSF
+2024-0001,Independente-AP,Gustavo,82,,normal,RSSSF
+2024-0001,São Paulo-AP,Nilson,40,,penalti,RSSSF
+2024-0002,Santana,Lucas Victor,62,,falta,RSSSF
+2024-0002,Ypiranga-AP,Mauricio Feijão,90,1,normal,RSSSF
+2024-0003,Trem,Michael,90,4,normal,RSSSF
+2024-0004,Trem,Rogério Feijão,12,,normal,RSSSF
+2024-0004,Trem,Alexandre Pinho,56,,normal,RSSSF
+2024-0004,Trem,Gerson,75,,penalti,RSSSF
+2024-0004,Trem,Gerson,90,2,normal,RSSSF
+2024-0004,Trem,Pedro Foguete,87,,normal,RSSSF
+2024-0005,Macapá,Sávio,87,,normal,RSSSF
+2024-0005,Oratório,Néverton,33,,normal,RSSSF
+2024-0005,Oratório,Abuda,35,,normal,RSSSF
+2024-0006,Ypiranga-AP,Cauã Guilherme,26,,normal,RSSSF
+2024-0007,Oratório,Abuda,17,,normal,RSSSF
+2024-0007,Oratório,Abuda,39,,normal,RSSSF
+2024-0008,Independente-AP,Fabinho,44,,falta,RSSSF
+2024-0008,Independente-AP,Fabinho,52,,normal,RSSSF
+2024-0008,Independente-AP,Aldair,47,,normal,RSSSF
+2024-0009,São Paulo-AP,Wandinho,50,,falta,RSSSF
+2024-0009,Oratório,Ricardo,44,,normal,RSSSF
+2024-0009,Oratório,Abuda,83,,normal,RSSSF
+2024-0010,Trem,Polaco,80,,normal,RSSSF
+2024-0011,Macapá,Dayverson,83,,falta,RSSSF
+2024-0011,Independente-AP,Fabinho,15,,normal,RSSSF
+2024-0011,Independente-AP,Maranhão,72,,normal,RSSSF
+2024-0012,Macapá,Felipe Gabriel,87,,normal,RSSSF
+2024-0012,Santana,Heuler,58,,normal,RSSSF
+2024-0012,Santana,Heuler,90,8,normal,RSSSF
+2024-0013,Ypiranga-AP,Joilson Lukaku,25,,normal,RSSSF
+2024-0014,Independente-AP,Balão Marabá,28,,falta,RSSSF
+2024-0016,Oratório,Igor,69,,normal,RSSSF
+2024-0016,Santos-AP,Jimmy Fazendinha,79,,normal,RSSSF
+2024-0017,São Paulo-AP,Matheus,7,,normal,RSSSF
+2024-0017,São Paulo-AP,Ere,27,,normal,RSSSF
+2024-0017,Macapá,Jônatas,11,,normal,RSSSF
+2024-0017,Macapá,Rian,73,,normal,RSSSF
+2024-0017,Macapá,Rian,81,,normal,RSSSF
+2024-0018,Santos-AP,Davi,13,,normal,RSSSF
+2024-0019,Trem,Pedro Foguete,25,,normal,RSSSF
+2024-0019,Trem,Pedro Foguete,45,4,normal,RSSSF
+2024-0020,Santana,Lucas Victor,17,,normal,RSSSF
+2024-0020,Independente-AP,Lucas Ray,10,,contra,RSSSF
+2024-0021,Santos-AP,Leandrinho,61,,normal,RSSSF
+2024-0021,Macapá,Felipe Gabriel,41,,normal,RSSSF
+2024-0021,Macapá,Jeremias,90,7,normal,RSSSF
+2024-0021,Macapá,Sanderson,90,,penalti,RSSSF
+2024-0022,São Paulo-AP,Bobô,89,,normal,RSSSF
+2024-0022,Trem,Pedro Foguete,45,,normal,RSSSF
+2024-0022,Trem,Pedro Foguete,72,,normal,RSSSF
+2024-0022,Trem,Neto,54,,normal,RSSSF
+2024-0023,Santos-AP,Dock,53,,normal,RSSSF
+2024-0023,Independente-AP,Eduardo,3,,contra,RSSSF
+2024-0024,Santana,Lucas Victor,65,,normal,RSSSF
+2024-0024,Santos-AP,Luciano Marba,48,,normal,RSSSF
+2024-0024,Santos-AP,Davi,72,,normal,RSSSF
+2024-0024,Santos-AP,Danilo,86,,normal,RSSSF
+2024-0025,Ypiranga-AP,Enzo Ritacco,9,,normal,RSSSF
+2024-0025,Ypiranga-AP,Enzo Ritacco,47,,normal,RSSSF
+2024-0025,Ypiranga-AP,Douglas,50,,falta,RSSSF
+2024-0026,Santana,Lucas Victor,24,,normal,RSSSF
+2024-0026,Santana,Lucas Victor,59,,normal,RSSSF
+2024-0026,Santana,Luiz Guilherme,32,,falta,RSSSF
+2024-0026,Santana,Carlos Henrique,57,,normal,RSSSF
+2024-0026,Santana,Ebube,62,,normal,RSSSF
+2024-0026,Santana,Heuler,66,,normal,RSSSF
+2024-0026,Santana,André,77,,contra,RSSSF
+2024-0026,São Paulo-AP,Ere,53,,normal,RSSSF
+2024-0027,Santos-AP,Luciano Marba,23,,normal,RSSSF
+2024-0027,Santos-AP,Michel,45,4,normal,RSSSF
+2024-0028,Independente-AP,Maruda,18,,normal,RSSSF
+2024-0028,Independente-AP,Balão Marabá,85,,normal,RSSSF
+2024-0028,Oratório,Abuda,74,,normal,RSSSF
+2024-0029,Santos-AP,Dock,90,1,penalti,RSSSF
+2024-0029,Trem,Silvio,13,,penalti,RSSSF
+2024-0031,Independente-AP,Edlcleber,49,,normal,RSSSF
+2024-0031,Independente-AP,Lucas Rondineles,81,,normal,RSSSF
+2024-0031,Oratório,Magno,38,,normal,RSSSF
+2024-0031,Oratório,Magno,89,,normal,RSSSF
+2024-0031,Oratório,Néverton,52,,normal,RSSSF
+2024-0033,Trem,Gilmar,20,,normal,RSSSF
+2024-0034,Trem,Aleílson,32,,normal,RSSSF
+2024-0034,Trem,Mauro Ajuruteua,73,,normal,RSSSF
+2024-0034,Oratório,Abuda,62,,normal,RSSSF
+2025-0001,Trem,Fabinho,4,,normal,RSSSF
+2025-0001,Trem,Wendel,33,,normal,RSSSF
+2025-0001,Trem,Aleílson,75,,normal,RSSSF
+2025-0001,Portuguesa-AP,Irailton Junior,78,,normal,RSSSF
+2025-0002,Independente-AP,Luiz Phillipe,17,,normal,RSSSF
+2025-0002,Independente-AP,Willian Fazendinha,23,,normal,RSSSF
+2025-0002,Independente-AP,Pablo Bueno,30,,normal,RSSSF
+2025-0002,Santana,Heuler,63,,normal,RSSSF
+2025-0003,Oratório,Balão Marabá,60,,normal,RSSSF
+2025-0003,Oratório,Mosquito,90,4,normal,RSSSF
+2025-0004,Santos-AP,Taygor,85,,normal,RSSSF
+2025-0005,Cristal,Aldomar,40,,normal,RSSSF
+2025-0005,Trem,Douglas,7,,normal,RSSSF
+2025-0006,Portuguesa-AP,Thiago,9,,normal,RSSSF
+2025-0006,Portuguesa-AP,Irailton Junior,90,3,normal,RSSSF
+2025-0007,Ypiranga-AP,Vitinho Caiçara,64,,penalti,RSSSF
+2025-0007,Oratório,Magno Ribeiro,49,,normal,RSSSF
+2025-0007,Oratório,Lucas Amparo,68,,normal,RSSSF
+2025-0008,Independente-AP,Leandro Pires,68,,normal,RSSSF
+2025-0008,Independente-AP,Luiz Phillipe,86,,normal,RSSSF
+2025-0009,Trem,Douglas,27,,normal,RSSSF
+2025-0009,Trem,Mauro Ajuruteua,33,,normal,RSSSF
+2025-0009,Trem,Tácio,38,,normal,RSSSF
+2025-0009,Trem,Dudu,73,,normal,RSSSF
+2025-0009,Trem,Dudu,90,,normal,RSSSF
+2025-0009,Santana,Tikó,89,,normal,RSSSF
+2025-0010,Ypiranga-AP,Gleidson Baianinho,17,,normal,RSSSF
+2025-0011,Portuguesa-AP,Cauã,54,,normal,RSSSF
+2025-0011,Santos-AP,Taygor,90,4,normal,RSSSF
+2025-0011,Santos-AP,Jean Kennedy,90,10,penalti,RSSSF
+2025-0012,Independente-AP,PK,45,4,contra,RSSSF
+2025-0012,Independente-AP,Luiz Phillipe,90,3,normal,RSSSF
+2025-0013,Trem,Rubran,10,,normal,RSSSF
+2025-0013,Trem,Aleílson,44,,normal,RSSSF
+2025-0013,Trem,Jonas Moreira,80,,normal,RSSSF
+2025-0014,Santos-AP,Taygor,21,,normal,RSSSF
+2025-0014,Santos-AP,Maicon,26,,normal,RSSSF
+2025-0014,Santos-AP,Jimmy,54,,normal,RSSSF
+2025-0014,Santos-AP,Jhonatan,56,,normal,RSSSF
+2025-0015,Independente-AP,Pablo Bueno,13,,normal,RSSSF
+2025-0015,Independente-AP,Gabriel Neto,54,,normal,RSSSF
+2025-0015,Cristal,Thárcio Santos,4,,normal,RSSSF
+2025-0015,Cristal,Tony Love,48,,normal,RSSSF
+2025-0016,Oratório,Magno Ribeiro,90,3,normal,RSSSF
+2025-0016,Portuguesa-AP,Rodrigo Mamede,50,,falta,RSSSF
+2025-0017,Santos-AP,Taygor,54,,normal,RSSSF
+2025-0017,Trem,Aleílson,45,,normal,RSSSF
+2025-0017,Trem,Rubran,70,,normal,RSSSF
+2025-0019,Santana,Sidney,47,,normal,RSSSF
+2025-0019,Oratório,Magno Ribeiro,26,,normal,RSSSF
+2025-0019,Oratório,Magno Ribeiro,63,,normal,RSSSF
+2025-0019,Oratório,Balão Marabá,31,,normal,RSSSF
+2025-0019,Oratório,Danúbio,55,,normal,RSSSF
+2025-0020,Cristal,Tony Love,9,,normal,RSSSF
+2025-0021,Trem,Neto Sergipano,48,,normal,RSSSF
+2025-0021,Trem,Dudu,53,,normal,RSSSF
+2025-0022,Oratório,João Carlos,51,,contra,RSSSF
+2025-0024,Cristal,Tony Love,58,,normal,RSSSF
+2025-0024,Cristal,Tony Love,61,,normal,RSSSF
+2025-0024,Cristal,Tony Love,69,,normal,RSSSF
+2025-0024,Cristal,Felipe Vigia,62,,normal,RSSSF
+2025-0024,Cristal,Felipe Vigia,81,,normal,RSSSF
+2025-0024,Cristal,Juan Pitbull,89,,normal,RSSSF
+2025-0025,Oratório,Heverton,89,,normal,RSSSF
+2025-0026,Independente-AP,Lucas Doutor,33,,normal,RSSSF
+2025-0026,Independente-AP,Tirson,90,8,normal,RSSSF
+2025-0027,Santos-AP,Debu,59,,normal,RSSSF
+2025-0027,Cristal,Alexandre Pinho,14,,normal,RSSSF
+2025-0027,Cristal,Tony Love,56,,normal,RSSSF
+2025-0027,Cristal,Dudu Ourem,90,6,normal,RSSSF
+2025-0028,Santana,Heuler,18,,normal,RSSSF
+2025-0028,Ypiranga-AP,Felipe Fazendinha,30,,normal,RSSSF
+2025-0028,Ypiranga-AP,Felipe Fazendinha,49,,normal,RSSSF
+2025-0028,Ypiranga-AP,Gleidson Baianinho,45,5,normal,RSSSF
+2025-0028,Ypiranga-AP,Rickelmy,78,,normal,RSSSF
+2025-0028,Ypiranga-AP,Martins,82,,normal,RSSSF
+2025-0028,Ypiranga-AP,Luiz Henrique,90,,normal,RSSSF
+2025-0029,Trem,Mauro Ajuruteua,85,,penalti,RSSSF
+2025-0029,Santos-AP,Debu,70,,normal,RSSSF
+2025-0030,Oratório,Balão Marabá,38,,falta,RSSSF
+2025-0030,Oratório,Gabriel Marreta,82,,normal,RSSSF
+2025-0031,Trem,Aleílson,32,,normal,RSSSF
+2025-0031,Trem,Fabinho,55,,normal,RSSSF
+2025-0031,Trem,Reginaldo,65,,contra,RSSSF
+2025-0032,Independente-AP,Lucas Rondineles,56,,normal,RSSSF
+2025-0032,Independente-AP,Lucas Rondineles,88,,normal,RSSSF
+2025-0033,Trem,Aleílson,38,,normal,RSSSF
+2025-0034,Oratório,Heverton,90,8,normal,RSSSF
+2025-0034,Trem,Aleílson,35,,normal,RSSSF
+2026-0001,Trem,Magno,87,,normal,RSSSF
+2026-0002,Oratório,Bambelo,69,,normal,RSSSF
+2026-0002,Oratório,Gabriel Marreta,79,,normal,RSSSF
+2026-0003,Santos-AP,Marcos,22,,normal,RSSSF
+2026-0003,São José-AP,Adriel,25,,normal,RSSSF
+2026-0003,São José-AP,João Antônio,52,,normal,RSSSF
+2026-0004,Independente-AP,Fabio Linderberg,19,,normal,RSSSF
+2026-0004,Independente-AP,Leandro Pires,64,,normal,RSSSF
+2026-0004,Independente-AP,João Leonardo,83,,normal,RSSSF
+2026-0005,Oratório,Fabinho,45,4,falta,RSSSF
+2026-0005,Oratório,Thiago Ribeiro,48,,normal,RSSSF
+2026-0005,Oratório,Aldair,90,5,penalti,RSSSF
+2026-0006,Macapá,Jeremias,20,,normal,RSSSF
+2026-0006,São José-AP,Gustavo,90,3,normal,RSSSF
+2026-0007,Santos-AP,Felipe Geydson,59,,normal,RSSSF
+2026-0007,Santos-AP,Hyslan,88,,normal,RSSSF
+2026-0007,Cristal,Tony Love,25,,normal,RSSSF
+2026-0008,São José-AP,Adriel,51,,normal,RSSSF
+2026-0008,São José-AP,Marcus Bastos,66,,normal,RSSSF
+2026-0008,Trem,Magno Ribeiro,26,,normal,RSSSF
+2026-0009,Independente-AP,Rubran,45,5,normal,RSSSF
+2026-0009,Independente-AP,Aleilson,49,,normal,RSSSF
+2026-0009,Independente-AP,Daivison,79,,normal,RSSSF
+2026-0010,Cristal,Tony Love,86,,normal,RSSSF
+2026-0010,Macapá,Juninho,42,,normal,RSSSF
+2026-0010,Macapá,Dayveson,45,4,normal,RSSSF
+2026-0011,Ypiranga-AP,Mateus Lopes,53,,normal,RSSSF
+2026-0011,Ypiranga-AP,Daniel Pereira,79,,normal,RSSSF
+2026-0011,Santos-AP,Felipe Geydson,42,,penalti,RSSSF
+2026-0011,Santos-AP,Adriel,60,,normal,RSSSF
+2026-0011,Santos-AP,Fafa Hissendjy,62,,normal,RSSSF
+2026-0012,Trem,Perema,2,,normal,RSSSF
+2026-0012,Independente-AP,Tavinho,35,,normal,RSSSF
+2026-0013,São José-AP,João Carlos,42,,normal,RSSSF
+2026-0013,São José-AP,Adriel,70,,normal,RSSSF
+2026-0013,Cristal,Tony Love,36,,penalti,RSSSF
+2026-0014,Oratório,Fabinho,75,,normal,RSSSF
+2026-0014,Santos-AP,Danilo Lorinho,16,,normal,RSSSF
+2026-0014,Santos-AP,Gabriel Vidal,51,,normal,RSSSF
+2026-0014,Santos-AP,Gabriel Santos,88,,normal,RSSSF
+2026-0015,Ypiranga-AP,Alisson Zé,49,,penalti,RSSSF
+2026-0016,Trem,Magno,42,,normal,RSSSF
+2026-0016,Trem,Wanderson Gotinha,45,,normal,RSSSF
+2026-0016,Trem,Zé Lucas,90,,normal,RSSSF
+2026-0016,Cristal,Moisés,66,,normal,RSSSF
+2026-0017,Independente-AP,Rubran,59,,normal,RSSSF
+2026-0017,Independente-AP,Leandro Pires,61,,normal,RSSSF
+2026-0017,Santos-AP,Furtado,52,,contra,RSSSF
+2026-0017,Santos-AP,Gabriel Santos,86,,normal,RSSSF
+2026-0018,Oratório,Aldair,35,,normal,RSSSF
+2026-0018,Oratório,Fabinho,36,,normal,RSSSF
+2026-0018,Oratório,Bambelo,57,,normal,RSSSF
+2026-0019,São José-AP,Willian Fazendinha,4,,falta,RSSSF
+2026-0020,Santos-AP,Pecel,75,,normal,RSSSF
+2026-0020,Trem,Perema,15,,normal,RSSSF
+2026-0021,Macapá,Jeremias,43,,normal,RSSSF
+2026-0021,Independente-AP,Leandro Pires,45,,normal,RSSSF
+2026-0021,Independente-AP,Cloves,58,,normal,RSSSF
+2026-0021,Independente-AP,João Leonardo,65,,normal,RSSSF
+2026-0022,Ypiranga-AP,Alisson Zé,44,,penalti,RSSSF
+2026-0022,Ypiranga-AP,Igor,84,,normal,RSSSF
+2026-0023,São José-AP,João Antônio,49,,normal,RSSSF
+2026-0023,Oratório,Aldair,46,,normal,RSSSF
+2026-0023,Oratório,Jonathan Chula,63,,normal,RSSSF
+2026-0024,Independente-AP,João Leonardo,19,,normal,RSSSF
+2026-0024,Ypiranga-AP,Igor,5,,normal,RSSSF
+2026-0025,Oratório,Jonathan Chula,8,,normal,RSSSF
+2026-0025,Oratório,Jonathan Chula,22,,normal,RSSSF
+2026-0025,Oratório,Jonathan Chula,49,,normal,RSSSF
+2026-0025,Oratório,Jonathan Chula,68,,penalti,RSSSF
+2026-0025,Cristal,Moisés,58,,penalti,RSSSF
+2026-0026,Santos-AP,Hyslan,4,,normal,RSSSF
+2026-0026,Santos-AP,Pecel,30,,normal,RSSSF
+2026-0026,Santos-AP,Danilo Lorinho,45,1,normal,RSSSF
+2026-0026,Santos-AP,Douglas,60,,normal,RSSSF
+2026-0026,Santos-AP,Judá,70,,normal,RSSSF
+2026-0027,Trem,Magno,33,,normal,RSSSF
+2026-0027,Trem,Magno,43,,normal,RSSSF
+2026-0027,Trem,Wanderson Gotinha,45,2,normal,RSSSF
+2026-0027,Trem,Wanderson Gotinha,53,,normal,RSSSF
+2026-0027,Trem,Luquinha,50,,normal,RSSSF
+2026-0028,Independente-AP,Aleílson,88,,normal,RSSSF
+2026-0028,São José-AP,Willian Fazendinha,38,,penalti,RSSSF
+2026-0028,São José-AP,Fabio Linderberg,85,,contra,RSSSF
+2026-0029,Independente-AP,Wandinho,10,,normal,RSSSF
+2026-0029,Independente-AP,Aleílson,83,,normal,RSSSF
+2026-0029,São José-AP,Willian Fazendinha,65,,penalti,RSSSF
+2026-0029,São José-AP,Willian Fazendinha,72,,normal,RSSSF
+2026-0030,Santos-AP,Pecel,23,,normal,RSSSF
+2026-0030,Oratório,Aldair,20,,normal,RSSSF
+2026-0031,São José-AP,Maicon Paraíba,21,,normal,RSSSF
+2026-0031,São José-AP,Samuel Silva,90,4,normal,RSSSF
+2026-0031,Independente-AP,João Leonardo,82,,normal,RSSSF
+2026-0031,Independente-AP,Leandro Pires,90,1,normal,RSSSF
+2026-0032,Oratório,Juniel,10,,normal,RSSSF
+2026-0032,Santos-AP,Adriel,49,,normal,RSSSF
+2026-0032,Santos-AP,Adriel,64,,penalti,RSSSF
+2026-0033,Santos-AP,Adriel,8,,normal,RSSSF
+2026-0033,Santos-AP,Adriel,69,,normal,RSSSF
+2026-0033,Santos-AP,Danilo,67,,normal,RSSSF
+2026-0033,Santos-AP,Felipe,88,,normal,RSSSF

@@ -1,0 +1,31 @@
+{
+ "jogos_registrados": "2",
+ "jogos_com_resultado": "2",
+ "gols": "4",
+ "completude": "46.50",
+ "artilheiro": null,
+ "observacoes": "Disputado entre o campeão da capital e do interior Pesquisa: Carlos Alberto Franco Jr.",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Cachoeiro",
+   "code": "1F38ECA55D27EC4C163764ABC3B30A04",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Cachoeiro",
+   "code": "F90F368F4877B462FD94A82F05C79B22",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9FF34C0CDF0E74681D60CA5E891904CF&lang=pt-br",
+ "campeao": "Caxias",
+ "vice": "Cachoeiro"
+}

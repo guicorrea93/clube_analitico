@@ -1,0 +1,850 @@
+{
+ "jogos_registrados": "93",
+ "jogos_com_resultado": "88",
+ "gols": "192",
+ "completude": "55.51",
+ "artilheiro": "Jorginho (Ibiraçu) 11 gols",
+ "observacoes": "AA Colatina campeã e Guarapari vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-04",
+   "mandante": "Muniz Freire",
+   "placar": "0-1",
+   "visitante": "Desportiva",
+   "code": "A94D0AE8989F7A93076368CF7E408CC5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-04",
+   "mandante": "Rio Branco",
+   "placar": "4-2",
+   "visitante": "Guarapari",
+   "code": "CBBA5AFAF128610965B57034B13BAFB0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-04",
+   "mandante": "Ordem e Progresso",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "code": "9D31E206CE6BEF516295634829B2DB86",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-04",
+   "mandante": "AA Colatina",
+   "placar": "2-1",
+   "visitante": "Castelo",
+   "code": "30184451694F6238A62BFD8E7A70958C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-04",
+   "mandante": "Estrela do Norte",
+   "placar": "2-2",
+   "visitante": "Ibiraçu",
+   "code": "AB9A0CC49E07B571F1C72E4C6AB1E2ED",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-11",
+   "mandante": "Guarapari",
+   "placar": "1-1",
+   "visitante": "Ordem e Progresso",
+   "code": "CC3011CA640F48C988618BFDC4215D2C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-11",
+   "mandante": "Castelo",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "20CAE946FA1F49556B7706051DC3CFF3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-11",
+   "mandante": "Ibiraçu",
+   "placar": "2-0",
+   "visitante": "Muniz Freire",
+   "code": "8FEE8514026AB23C84EAAF6416758AA0",
+   "nota": "[Dúvida] [2-0 ou 1-1?]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-11",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "AA Colatina",
+   "code": "9872B76A8399F9A4CDD1805EE5DD1941",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-11",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Estrela do Norte",
+   "code": "CC450E9FDB84BD82502BEE991EADB9D0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-17",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Castelo",
+   "code": "FE59BC2F7487168AD6539DFB0D83BBE0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-18",
+   "mandante": "Estrela do Norte",
+   "placar": "3-1",
+   "visitante": "Ordem e Progresso",
+   "code": "7F0DF73835F8DAFC3AB0E7B30449B63E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-18",
+   "mandante": "AA Colatina",
+   "placar": "1-0",
+   "visitante": "Guarapari",
+   "code": "2FD39C3715E34F194A63EA4FB0126476",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-18",
+   "mandante": "Muniz Freire",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "71D252BA0F937060EB4097B8B6FCA388",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-18",
+   "mandante": "Desportiva",
+   "placar": "2-2",
+   "visitante": "Ibiraçu",
+   "code": "98806BD40AD0B4E72551B57C7E66CBD0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-21",
+   "mandante": "Desportiva",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "code": "91AF10C877AE8DE743076DCF3392C3B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-21",
+   "mandante": "Ibiraçu",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "B6A6F6B3A4B6BD108A719A4E18D8B7B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-21",
+   "mandante": "AA Colatina",
+   "placar": "2-1",
+   "visitante": "Estrela do Norte",
+   "code": "77DAAC80C597BA6BBEB1A968F9847024",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-21",
+   "mandante": "Castelo",
+   "placar": "-",
+   "visitante": "Guarapari",
+   "code": "5288C3173C28DD89686631F511766CA9",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-25",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Ordem e Progresso",
+   "code": "4FE105706CF78065FCAF7E5392122BE9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-25",
+   "mandante": "Guarapari",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "22121C403375CF7CC2EC8BC0349A2746",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-25",
+   "mandante": "Estrela do Norte",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "code": "C475D449D12B87B3B75AF5B92791D08B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-25",
+   "mandante": "Ibiraçu",
+   "placar": "2-1",
+   "visitante": "AA Colatina",
+   "code": "E29151283C04E3113B94E43F3038F8E0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-25",
+   "mandante": "Muniz Freire",
+   "placar": "0-0",
+   "visitante": "Castelo",
+   "code": "25E762035165C3ED86C08483F484CA18",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-28",
+   "mandante": "Estrela do Norte",
+   "placar": "1-0",
+   "visitante": "Guarapari",
+   "code": "818EE4B52998AF4913FB65F5BF527491",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-29",
+   "mandante": "Ordem e Progresso",
+   "placar": "0-1",
+   "visitante": "Desportiva",
+   "code": "44DACD8BC07E30256053F2CE09DBA278",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-29",
+   "mandante": "AA Colatina",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "87F50618AE7DB6E2FAA7E22D9EAED00B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-29",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Muniz Freire",
+   "code": "E418DA06770BB2CE76B6CD49AF91E937",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-03-29",
+   "mandante": "Castelo",
+   "placar": "0-0",
+   "visitante": "Ibiraçu",
+   "code": "E90B1A2D6643DEF15E3D381E3008F52D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-01",
+   "mandante": "Desportiva",
+   "placar": "2-1",
+   "visitante": "Estrela do Norte",
+   "code": "1407CB1297CB2FD3B206A0EB662D1892",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-01",
+   "mandante": "Ordem e Progresso",
+   "placar": "1-1",
+   "visitante": "AA Colatina",
+   "code": "0C1E170ED45E7C07C88AFEE0A756C706",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-01",
+   "mandante": "Muniz Freire",
+   "placar": "2-1",
+   "visitante": "Guarapari",
+   "code": "9AB7EDB472D0CD07BFB3FCFEA074A505",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-01",
+   "mandante": "Ibiraçu",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "code": "B40352C28B0CF8E1C6F75F85CB57F6F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-01",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Castelo",
+   "code": "53B8FC51DF3CF5882249083A9C7CF4A8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-04",
+   "mandante": "AA Colatina",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "39B34B5029ED7F2869C56DAA4D6FD3F5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-04",
+   "mandante": "Estrela do Norte",
+   "placar": "0-0",
+   "visitante": "Muniz Freire",
+   "code": "997939C415952EE6ED247C10B871B10F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-04",
+   "mandante": "Guarapari",
+   "placar": "2-1",
+   "visitante": "Ibiraçu",
+   "code": "7722DEBFCC0B6CBED50DD50254F7A03D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-04",
+   "mandante": "Castelo",
+   "placar": "0-2",
+   "visitante": "Ordem e Progresso",
+   "code": "2543B49622EA5348FA123291B4FD72F8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-04",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "843C66C0B7EC2A1741AF1A3DE4F8C669",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-08",
+   "mandante": "Desportiva",
+   "placar": "3-4",
+   "visitante": "Rio Branco",
+   "code": "9944F206740CCEF0B49562BEC12663DA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-08",
+   "mandante": "Guarapari",
+   "placar": "2-2",
+   "visitante": "Vitória",
+   "code": "2C7BCDE43748CF55901F331F69B8A876",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-08",
+   "mandante": "Ibiraçu",
+   "placar": "2-1",
+   "visitante": "Ordem e Progresso",
+   "code": "F1303FED7706BD24CE5EA24CC1ACE68C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-08",
+   "mandante": "Castelo",
+   "placar": "2-3",
+   "visitante": "Estrela do Norte",
+   "code": "8C6284308256D02DCFC20D2A1108B723",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-08",
+   "mandante": "Muniz Freire",
+   "placar": "1-5",
+   "visitante": "AA Colatina",
+   "code": "7F1351355636A060A8EEC29BC5B910FA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1990-04-11",
+   "mandante": "Ordem e Progresso",
+   "placar": "1-0",
+   "visitante": "Muniz Freire",
+   "code": "81D1697383A78E477E81B820660B61CC",
+   "nota": "[Adiado do dia 21/03]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-18",
+   "mandante": "Ibiraçu",
+   "placar": "0-0",
+   "visitante": "Estrela do Norte",
+   "code": "2E634DC782A3EBD86405A2F228A8FBD4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-18",
+   "mandante": "Castelo",
+   "placar": "0-2",
+   "visitante": "AA Colatina",
+   "code": "F6432E9B53C8F287FD4B1D122D56AAED",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-18",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Ordem e Progresso",
+   "code": "FA551E088128D709CE43D2CF9C32C4EB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-18",
+   "mandante": "Guarapari",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "A315FA458997C1AF5BA5F6A5F7D2A0F2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-19",
+   "mandante": "Desportiva",
+   "placar": "0-0",
+   "visitante": "Muniz Freire",
+   "code": "4F96F8E87A812EB51FA045564D6F9BBB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-22",
+   "mandante": "Desportiva",
+   "placar": "2-1",
+   "visitante": "Castelo",
+   "code": "55025602BB83EA585CF4DEC8F3E70E64",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-22",
+   "mandante": "Muniz Freire",
+   "placar": "1-0",
+   "visitante": "Ibiraçu",
+   "code": "416FC8C832E2A34B206564BB35CD7F74",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-22",
+   "mandante": "AA Colatina",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "code": "25A63A067C17C29CE273383712798435",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-22",
+   "mandante": "Estrela do Norte",
+   "placar": "5-1",
+   "visitante": "Rio Branco",
+   "code": "3493BA5BCF50B1A4EE7D1CA84B55D62C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-22",
+   "mandante": "Ordem e Progresso",
+   "placar": "3-4",
+   "visitante": "Guarapari",
+   "code": "D81E765121733771051097A7293DA7DC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-29",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Muniz Freire",
+   "code": "02704897F70416435E4E7D872B90F451",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-29",
+   "mandante": "Ibiraçu",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "E737227E6EA9CD5D6D2B33216327AF4D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-29",
+   "mandante": "Castelo",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "code": "844F2F1FCF702BBCB8E01233DD1ACE1A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-29",
+   "mandante": "Guarapari",
+   "placar": "2-0",
+   "visitante": "AA Colatina",
+   "code": "703F0D3689ACFE2ECFAC903A9F3A2D2C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-04-29",
+   "mandante": "Ordem e Progresso",
+   "placar": "1-1",
+   "visitante": "Estrela do Norte",
+   "code": "8E731FEA7A24996DB25379E84C795E79",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-06",
+   "mandante": "Vitória",
+   "placar": "0-2",
+   "visitante": "Desportiva",
+   "code": "E38A4B840682ADA1D8DCBD1F26A2735C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-06",
+   "mandante": "Estrela do Norte",
+   "placar": "1-0",
+   "visitante": "AA Colatina",
+   "code": "B2B99C6F17C6E3754D9ED3C1F504BBFA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-06",
+   "mandante": "Muniz Freire",
+   "placar": "2-0",
+   "visitante": "Ordem e Progresso",
+   "code": "E18274B7846D3471ED9739075B9BA991",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-06",
+   "mandante": "Guarapari",
+   "placar": "1-0",
+   "visitante": "Castelo",
+   "code": "AD79E6F34F2F7EBA5F5F4E57CEA1A207",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-06",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Ibiraçu",
+   "code": "4936DFEE3338580B84394BC12B844591",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-09",
+   "mandante": "Vitória",
+   "placar": "2-2",
+   "visitante": "Estrela do Norte",
+   "code": "50751F3A480E1BA05AA52E7EC50C7A20",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-09",
+   "mandante": "Desportiva",
+   "placar": "0-1",
+   "visitante": "Guarapari",
+   "code": "48A3E1C1BD8FC327C739EC3102FE099C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-09",
+   "mandante": "Ordem e Progresso",
+   "placar": "2-2",
+   "visitante": "Rio Branco",
+   "code": "2D437ED8468E2EC829CDD25C09DDD6C0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-09",
+   "mandante": "AA Colatina",
+   "placar": "1-1",
+   "visitante": "Ibiraçu",
+   "code": "A0AA665531CB22207B83D61900766028",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-09",
+   "mandante": "Castelo",
+   "placar": "-",
+   "visitante": "Muniz Freire",
+   "code": "8EC4C5063097975E5612839C52D92459",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-12",
+   "mandante": "Ibiraçu",
+   "placar": "2-1",
+   "visitante": "Castelo",
+   "code": "C68235B66957EBCB683A9C27D81EDF7B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-13",
+   "mandante": "Guarapari",
+   "placar": "1-1",
+   "visitante": "Estrela do Norte",
+   "code": "D5AE5D29BEB335457BFF4786B6749ED5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-13",
+   "mandante": "Muniz Freire",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "04CEC9CC21171A6EB1C8D05B3AEACB61",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-13",
+   "mandante": "Desportiva",
+   "placar": "-",
+   "visitante": "Ordem e Progresso",
+   "code": "3EAB3C0B1E043217B428C686E6E366D5",
+   "nota": "[Dúvida] [Desportiva ganhou a partida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-13",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "AA Colatina",
+   "code": "27C859AB8795A07E8992FE49AB6F8B32",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-16",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Ibiraçu",
+   "code": "86A55C57F874472708B5FC78525B9CFA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-16",
+   "mandante": "AA Colatina",
+   "placar": "1-1",
+   "visitante": "Ordem e Progresso",
+   "code": "B8FB4D3773B834FF197674DA8D7ACDC7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-16",
+   "mandante": "Castelo",
+   "placar": "-",
+   "visitante": "Rio Branco",
+   "code": "48BF45D3F3E9DE341D0B78203D0B7EDD",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-16",
+   "mandante": "Guarapari",
+   "placar": "0-0",
+   "visitante": "Muniz Freire",
+   "code": "00AE3C42F3F95B395BD65DBAC557FC38",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-16",
+   "mandante": "Estrela do Norte",
+   "placar": "-",
+   "visitante": "Desportiva",
+   "code": "1BF2073A673888AD650D0A9139BF4D37",
+   "nota": "[Dúvida] [Estrela do Norte ganhou a partida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-19",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "code": "BB5C3461994085257C6D241CACF705C3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-20",
+   "mandante": "Ibiraçu",
+   "placar": "1-1",
+   "visitante": "Guarapari",
+   "code": "883521C0E11254F1F4302E9627E6CD40",
+   "nota": "[Dúvida] [1-1 ou 2-1?]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-20",
+   "mandante": "Ordem e Progresso",
+   "placar": "2-3",
+   "visitante": "Castelo",
+   "code": "C77C31A2AD5699AA89412332D34BCC07",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-20",
+   "mandante": "Muniz Freire",
+   "placar": "3-2",
+   "visitante": "Estrela do Norte",
+   "code": "B3EB91709C84DAC5B1DFCAF62E102973",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-20",
+   "mandante": "Desportiva",
+   "placar": "1-0",
+   "visitante": "AA Colatina",
+   "code": "CB54D4D3FF042EDBF5F9B4DFD217D3B3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-23",
+   "mandante": "Vitória",
+   "placar": "1-2",
+   "visitante": "Guarapari",
+   "code": "9CD21E5792F32AEACB89096A4E307802",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-23",
+   "mandante": "AA Colatina",
+   "placar": "1-4",
+   "visitante": "Muniz Freire",
+   "code": "28DF1365A688DFD0A7CB0208A131A8ED",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-23",
+   "mandante": "Estrela do Norte",
+   "placar": "2-0",
+   "visitante": "Castelo",
+   "code": "75F6EF37F8A19452835C87A5434BDABE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-23",
+   "mandante": "Ordem e Progresso",
+   "placar": "0-2",
+   "visitante": "Ibiraçu",
+   "code": "ED9444DBECA8FAEBC24F1488D6E74811",
+   "nota": "[Dúvida] [0-1 ou 0-2?]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1990-05-23",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "A700CB5F90225B10BFB2AB2F2B075D96",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-27",
+   "mandante": "AA Colatina",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "4A4CF5DE36529E8E7C1C85F435B1EB0E",
+   "nota": "[Arildo]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-05-30",
+   "mandante": "Desportiva",
+   "placar": "0-0",
+   "visitante": "Guarapari",
+   "code": "7E035C06656990CE3E8D1732CB77F3D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1990-06-03",
+   "mandante": "Guarapari",
+   "placar": "1-1",
+   "visitante": "AA Colatina",
+   "code": "769203AA81D572D1E684CD7CAE57079E",
+   "nota": "[Cacau 88 (contra) | Arildo 31]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=55BD23C2BA6A0B88B23E3998F02B523F&lang=pt-br",
+ "campeao": "AA Colatina",
+ "vice": "Guarapari"
+}

@@ -1,0 +1,193 @@
+{
+ "jogos_registrados": "20",
+ "jogos_com_resultado": "20",
+ "gols": "61",
+ "completude": "76.40",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "2010-09-25",
+   "mandante": "Trem",
+   "placar": "2-2",
+   "visitante": "Santos",
+   "code": "393A164BA682DFD5159068325D0DD4AB",
+   "nota": "[Diego, Batata ?f | Oberdan, Louro]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-09-30",
+   "mandante": "Santana",
+   "placar": "1-0",
+   "visitante": "Oratório",
+   "code": "FBAA3624B497AC753F4EF3C544D42A0C",
+   "nota": "[Jean 20]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-07",
+   "mandante": "Trem",
+   "placar": "1-0",
+   "visitante": "São Paulo FC",
+   "code": "7DC28DFF6BBA1D76BF771CE71B41ACFC",
+   "nota": "[Rubran 26c]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-11",
+   "mandante": "Oratório",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "DEA900005A96B6EBEAFA768C7EEE2F65",
+   "nota": "[Fabrício 30]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-14",
+   "mandante": "Trem",
+   "placar": "3-1",
+   "visitante": "Oratório",
+   "code": "29387D41ED5C98477072222CAB32465E",
+   "nota": "[Max Jari 34c, Batata 71f, Tocantins 81 | Demir 30]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-16",
+   "mandante": "São Paulo FC",
+   "placar": "3-1",
+   "visitante": "Santana",
+   "code": "29BF8E22718E5D17EFDEB27167F4CB71",
+   "nota": "[Judar 52, Rosélio 56, Biqui 70f | Jean Marabaixo 27]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-18",
+   "mandante": "São Paulo FC",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "7DAAC70D9F1CFCDF61B818C06B622C28",
+   "nota": "[Amaral 15]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-21",
+   "mandante": "Santana",
+   "placar": "1-3",
+   "visitante": "Trem",
+   "code": "98C5E157583C1B8F0D476111B7C19409",
+   "nota": "[Ronaldo Macapá 88f | Max Jari 42, Tocantins (2) 64, 81] [Trem campeão do 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-25",
+   "mandante": "Oratório",
+   "placar": "1-4",
+   "visitante": "São Paulo FC",
+   "code": "C50E776D3C2D0FA9CB7E293005FB1418",
+   "nota": "[Rosélio (2), Judá, Amaral]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "2010-10-25",
+   "mandante": "Santos",
+   "placar": "0-2",
+   "visitante": "Santana",
+   "code": "AB65FFAEE3820C32B1E346D45D59CEA6",
+   "nota": "[Ronaldo Macapá]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-10-30",
+   "mandante": "Trem",
+   "placar": "0-3",
+   "visitante": "Oratório",
+   "code": "A6A8A74DC82D429D735F261934C2BE49",
+   "nota": "[Demir 02, Emerson Bala 26, Jonathan 43]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-01",
+   "mandante": "São Paulo FC",
+   "placar": "0-2",
+   "visitante": "Santana",
+   "code": "BF09CF12FAF1C72B0F6339956A6B0A87",
+   "nota": "[Everton 58, Mecharlem 89f]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-04",
+   "mandante": "Oratório",
+   "placar": "0-1",
+   "visitante": "São Paulo FC",
+   "code": "9C32FB9A1A5631E9EA3DAA6BCDAAEBF2",
+   "nota": "[Netinho 49]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-06",
+   "mandante": "Santos",
+   "placar": "0-2",
+   "visitante": "Santana",
+   "code": "1F0D1C6E6EAE7D62E072D313F0BECE47",
+   "nota": "[Ronaldo Macapá 35, Bruno Rafael 62]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-08",
+   "mandante": "Santana",
+   "placar": "2-2",
+   "visitante": "Oratório",
+   "code": "1E208C2ED16AB93921AC342EABAAFA00",
+   "nota": "[Eri 64, Everton 81 | Souza 17, Demir 36]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-11",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Trem",
+   "code": "E96E18F2956491CB7C27957F8DBF899F",
+   "nota": "[Fabrício | Max Jari, Armando, Paulinho]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-13",
+   "mandante": "Oratório",
+   "placar": "1-3",
+   "visitante": "Santos",
+   "code": "C9DFB153DDD4C4C27AB44C05DAFE6817",
+   "nota": "[Souza | Oberdan, Leozinho 39, Fabrício 90p]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-13",
+   "mandante": "Trem",
+   "placar": "4-1",
+   "visitante": "São Paulo FC",
+   "code": "E399B248730CE411A8E34CC77B06A7F8",
+   "nota": "[Renan, Remerson, Max Jari, Tocantins | Rosélio]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-15",
+   "mandante": "São Paulo FC",
+   "placar": "2-2",
+   "visitante": "Santos",
+   "code": "5D2ADC8626864E6CCAD99FB98FB3595E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "2010-11-15",
+   "mandante": "Santana",
+   "placar": "2-3",
+   "visitante": "Trem",
+   "code": "5623EC44D219C8A2F487D358D97EA69B",
+   "nota": "[Magrão 24, Abraão 90+2 | Paulinho, Max Jari (2) 29p, 55, Paulinho McLaren 66] [Trem conquistou o 2º turno e o campeonato]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DC589A058FCA6BF7BE74E1E741ACB92B&lang=pt-br",
+ "campeao": "Trem",
+ "vice": "Santana"
+}

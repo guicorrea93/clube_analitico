@@ -1,0 +1,103 @@
+{
+ "jogos_registrados": "10",
+ "jogos_com_resultado": "8",
+ "gols": "28",
+ "completude": "50.50",
+ "artilheiro": null,
+ "observacoes": "Rio Branco campeão e Comercial vice-campeão",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Castelo",
+   "placar": "-",
+   "visitante": "Comercial",
+   "code": "AE5C5E7CD6869A450D10B74339ED1492",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Comercial",
+   "placar": "-",
+   "visitante": "Castelo",
+   "code": "29D2221BAB1F4EE170FC01B3855DE693",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": "1952-03-29",
+   "mandante": "Comercial",
+   "placar": "3-1",
+   "visitante": "Castelo",
+   "code": "A1D05828463F488FF4279F7D8A9BD866",
+   "nota": "[Em Cahcoeiro do Itapemirim]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1952-01-06",
+   "mandante": "Rio Branco",
+   "placar": "6-1",
+   "visitante": "AC Colatinense",
+   "code": "49C273ACBD628F6F5D9EE489B9EB0325",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1952-04-06",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "AC Colatinense",
+   "code": "89212134DD57228073BF90FA0B13A833",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "1952-04-13",
+   "mandante": "Rio Branco",
+   "placar": "4-0",
+   "visitante": "AC Colatinense",
+   "code": "192B7A690F40212AE26BBE7888CFE891",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Cachoeiro",
+   "placar": "0-WO",
+   "visitante": "Comercial",
+   "code": "23235AF9E841D6D1337A32C5BCCBA604",
+   "nota": "[Cachoeiro desistiu da competição]"
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Comercial",
+   "placar": "WO-0",
+   "visitante": "Cachoeiro",
+   "code": "63E21907552488E479936BEF4CE68B51",
+   "nota": "[Cachoeiro desistiu da competição]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1952-04-21",
+   "mandante": "Rio Branco",
+   "placar": "6-1",
+   "visitante": "Comercial",
+   "code": "615B4C0D81D31AE72C3D0A6E92BCACEC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1952-04-27",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "5F5852C9EC78F79539AEF66CB33113A3",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5010632390A36BFD0268F10B51931F73&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Comercial"
+}

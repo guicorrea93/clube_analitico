@@ -1,0 +1,544 @@
+{
+ "jogos_registrados": "59",
+ "jogos_com_resultado": "59",
+ "gols": "128",
+ "completude": "64.33",
+ "artilheiro": "Baiano e Rogério (Rio Branco) 18 gols",
+ "observacoes": "Rio Branco campeão e Desportiva vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "UACEC",
+   "placar": "1-1",
+   "visitante": "Industrial",
+   "code": "E0A546E744D190F19A2D3D999DABBCD8",
+   "nota": "[Edinho | Valdemir]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "América(L)",
+   "placar": "1-5",
+   "visitante": "Desportiva",
+   "code": "031B79C6F19D31B3BE77B4D2F85CA022",
+   "nota": "[Elias ?p | Eliseu, Dico, Adalberto, Serginho, Jusi ?p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Ferroviária",
+   "code": "38EA9FA58585F4026552D73961CCAE86",
+   "nota": "[Volmar 19, Jorginho 55, Amadeu 87 | Dico 49p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Santo Antônio",
+   "code": "B622B465362A8B3D720BB66187A7E9E7",
+   "nota": "[Carlinhos (2) 06, 78, Edson 11]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-04",
+   "mandante": "UACEC",
+   "placar": "2-6",
+   "visitante": "Rio Branco",
+   "code": "B985CA8FD416A0D7B4A2A5626AA1C5DB",
+   "nota": "[Gelsinho 39, Válter 78 | Baiano (2) 13, 28, Rogério (2) 65, 73, Carlinhos (2) 87, 89]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Desportiva",
+   "placar": "3-2",
+   "visitante": "Ferroviária",
+   "code": "1981F6B833CC3AC8D1516FD3C20233AF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Industrial",
+   "placar": "0-0",
+   "visitante": "Santo Antônio",
+   "code": "F695048D276717B6F32E8EF617E3D8FE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "América(L)",
+   "code": "9A3D17B9898C491E2865BC14533EE8F2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Industrial",
+   "code": "9BF4CD420EFD80C27540F72CC57AE754",
+   "nota": "[Rogério 06 | Zé Carlos 84]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "América(L)",
+   "placar": "0-1",
+   "visitante": "Ferroviária",
+   "code": "84D8F88C51C7005A9CC26678A95AFD23",
+   "nota": "[Adão 85]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "UACEC",
+   "placar": "0-1",
+   "visitante": "Santo Antônio",
+   "code": "B858CE0C4AB995E4E2781697A949679F",
+   "nota": "[Pego 48]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "5D7A1D8A7788B58C3DABE73BD7D3BF8E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Ferroviária",
+   "placar": "0-2",
+   "visitante": "Rio Branco",
+   "code": "59123FBDA67C48AA9690D740393AD41B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Industrial",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "code": "1FE200F58601DBF13B8EFEFB73D5BC98",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "América(L)",
+   "placar": "0-1",
+   "visitante": "Santo Antônio",
+   "code": "23A5731422D3BA637692314064C5EF76",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Desportiva",
+   "placar": "4-1",
+   "visitante": "UACEC",
+   "code": "D7D83507ABD5A759DE3E4AEBEA1F5DB7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-27",
+   "mandante": "Desportiva",
+   "placar": "2-0",
+   "visitante": "Santo Antônio",
+   "code": "DC993DECCBBAF76E266FB34180DFD15F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-27",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "code": "1539FF8B9C2840BBE4B23BA144D01F53",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-27",
+   "mandante": "América(L)",
+   "placar": "3-0",
+   "visitante": "UACEC",
+   "code": "AEDEF51870DB3D808562D17FC3EBE783",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-27",
+   "mandante": "Ferroviária",
+   "placar": "0-0",
+   "visitante": "Industrial",
+   "code": "84C56907F3595E41C8335D9EFC3785F5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Industrial",
+   "placar": "0-2",
+   "visitante": "Desportiva",
+   "code": "3CE5B5DA3E33A97A1018E1CEA87ADA3E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "UACEC",
+   "placar": "3-1",
+   "visitante": "Vitória",
+   "code": "0064F06C8FFA00FBC43B1A106FF28F42",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Santo Antônio",
+   "placar": "1-2",
+   "visitante": "Ferroviária",
+   "code": "4FC0969B02A6C118187184DAD2539AF4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "América(L)",
+   "code": "EAB8895395089BEDBA115DF99D387A20",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-10",
+   "mandante": "América(L)",
+   "placar": "0-1",
+   "visitante": "Industrial",
+   "code": "57B5938B8A7EA729C38A73667F21B41A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Ferroviária",
+   "placar": "0-1",
+   "visitante": "UACEC",
+   "code": "7D7095C8D31D37D0E46A06F11FBB5141",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "2081F125DB0B1106EB28FD37CE1941C8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Desportiva",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "82FFC5F354389621F65473FA11CB2297",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Santo Antônio",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "EA3018A46A946B54788E26B669B20EC4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Ferroviária",
+   "placar": "1-3",
+   "visitante": "Vitória",
+   "code": "AC327D0056F33BC3E2B80D7737EFC690",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Industrial",
+   "placar": "1-1",
+   "visitante": "UACEC",
+   "code": "E605157917C097D43C6FC6BE3436542F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-17",
+   "mandante": "Desportiva",
+   "placar": "2-0",
+   "visitante": "América(L)",
+   "code": "4FED257916624B73FFB48BBF11C4F2A3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-21",
+   "mandante": "UACEC",
+   "placar": "0-0",
+   "visitante": "América(L)",
+   "code": "F69FB52AD996231B625A21723019F3A6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-21",
+   "mandante": "Industrial",
+   "placar": "0-0",
+   "visitante": "Ferroviária",
+   "code": "EC11E7C8CD4418A3803E010B9376FB0F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-21",
+   "mandante": "Desportiva",
+   "placar": "4-0",
+   "visitante": "Santo Antônio",
+   "code": "23B087A150FA57C59874A2AD6D51D945",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Santo Antônio",
+   "placar": "2-2",
+   "visitante": "Industrial",
+   "code": "5F3E5F1F274199DC7D0C9FA90744DBFB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "UACEC",
+   "code": "9BEE65A67D852630C9FC3DCA324AEE69",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "América(L)",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "code": "7B3631C1442185CEFF396888FF1AA6B8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-24",
+   "mandante": "Ferroviária",
+   "placar": "2-2",
+   "visitante": "Desportiva",
+   "code": "157D4B305771FCFC34C85CC0C377880D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-06-28",
+   "mandante": "Desportiva",
+   "placar": "1-1",
+   "visitante": "Industrial",
+   "code": "D036E0BC973FC7E9463F51B16C947139",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Ferroviária",
+   "placar": "1-1",
+   "visitante": "América(L)",
+   "code": "6947DE1972E9387D86F90AAC92139587",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Industrial",
+   "placar": "0-4",
+   "visitante": "Rio Branco",
+   "code": "E2CAE1E491F7DF6D07409A76CA5C3ABA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Santo Antônio",
+   "placar": "2-1",
+   "visitante": "UACEC",
+   "code": "7EC355698D54FBD460B053C89FACEEAC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-01",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "10BE859FCBC962B20D0240D8871727D3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-05",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "59731E05C91A3F61766DD9C0181D8C46",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-08",
+   "mandante": "América(L)",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "BFAEED588EB5CE5ED0B83F81EC26DDC9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Ferroviária",
+   "placar": "3-0",
+   "visitante": "Santo Antônio",
+   "code": "C3A45F9BF9B2331BAD998349D9368993",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-08",
+   "mandante": "UACEC",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "D0EFA15EC7D797E4983BDC31704230E4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-08",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Industrial",
+   "code": "B1ADA2509801C7CC738B64AECBC1748F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-11",
+   "mandante": "Rio Branco",
+   "placar": "4-0",
+   "visitante": "Ferroviária",
+   "code": "10E20DC131C1B0779DA91D5E5FFD06DB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Industrial",
+   "placar": "1-0",
+   "visitante": "América(L)",
+   "code": "856EAE6F1BCF4F4AFDFEA290D51528DE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-15",
+   "mandante": "UACEC",
+   "placar": "2-0",
+   "visitante": "Ferroviária",
+   "code": "1D33DED9CB4E01F11E2C7A9424AC926D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Santo Antônio",
+   "placar": "0-4",
+   "visitante": "Vitória",
+   "code": "2DD8F0D16B93E1CF15D6A58F3C8E0A88",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-15",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "A57859EEA6AF336E632E643DCF1027A2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-22",
+   "mandante": "América(L)",
+   "placar": "0-0",
+   "visitante": "Santo Antônio",
+   "code": "B09F9909139B2F9CF04918107851A6A7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Vitória",
+   "placar": "4-0",
+   "visitante": "UACEC",
+   "code": "23F2BE44C6699AB33375B76E9C780198",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1973-07-25",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "9051DE37F592098A3064999DC9A889B4",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1973-07-29",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "0A5B83AC313209BCC54A149FA853BEC7",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1973-08-01",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Desportiva",
+   "code": "A018D63B9375C347A8B6E5D842F9F212",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6FDD0C59A8C9D55D41987AF3E2CEE51B&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Desportiva"
+}

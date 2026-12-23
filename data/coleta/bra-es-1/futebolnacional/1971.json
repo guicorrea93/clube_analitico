@@ -1,0 +1,40 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "3",
+ "completude": "59.67",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Turno Desconhecido",
+   "data": "1971-11-07",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "FECF48E826063AC817932A64D923DC14",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Desconhecido",
+   "data": "1971-11-21",
+   "mandante": "Desportiva",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "code": "70D0F6277461B18327FC95B1A246CBEF",
+   "nota": ""
+  },
+  {
+   "fase": "Turno Desconhecido",
+   "data": "1971-11-28",
+   "mandante": "Cachoeiro",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "634B932085B7A4E649BFC97C35F7719A",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C2425324A2B8F4EA525C4B12C922A941&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Desportiva"
+}

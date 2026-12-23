@@ -1,0 +1,931 @@
+{
+ "jogos_registrados": "102",
+ "jogos_com_resultado": "102",
+ "gols": "253",
+ "completude": "73.91",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-14",
+   "mandante": "Tubarão",
+   "placar": "0-2",
+   "visitante": "Araguaína",
+   "code": "0D9D4773B0BBFEB54B11F7F910FCDC3F",
+   "nota": "[Mauricio 25, Godói 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-15",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Tocantinópolis",
+   "code": "8D586FC98B0C6409DA03F1A241CCB97D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-15",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Intercap",
+   "code": "BDC25015A2D37F72542A0C0AAE061D30",
+   "nota": "[GF: Oliveira 09, 72, Rivaldo 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-15",
+   "mandante": "Tocantins",
+   "placar": "2-5",
+   "visitante": "Gurupi",
+   "code": "8A86229C60043AC76C4C17A71A47CB9B",
+   "nota": "[Bruno 45+1, Martoni 47 | Alisson (2) 33, 38, Paulo 73, Rodrigo (2) 82, 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-19",
+   "mandante": "Kaburé",
+   "placar": "1-3",
+   "visitante": "Palmas",
+   "code": "0162DD1FA3207A71E622C57596B51320",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-21",
+   "mandante": "Araguaína",
+   "placar": "3-1",
+   "visitante": "Juventude",
+   "code": "9F859C2B67E58A03B3FC7A9A297D8344",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-21",
+   "mandante": "Gurupi",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "3E8E44B3AA9C85F81F4C5EDB6DC6B6BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-22",
+   "mandante": "Tocantinópolis",
+   "placar": "3-2",
+   "visitante": "Tocantins",
+   "code": "48EA001D3894F412572505AF75850800",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-22",
+   "mandante": "Palmas",
+   "placar": "2-1",
+   "visitante": "Tubarão",
+   "code": "9EF97C979BE8640993DC694FCC66B48C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-22",
+   "mandante": "Intercap",
+   "placar": "4-1",
+   "visitante": "Kaburé",
+   "code": "C43018467405764CBEB594346CB993FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-28",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Kaburé",
+   "code": "DAE58FF36456E5E3CA6BE8CCCBD5210F",
+   "nota": "[Warley (2) 15, 50, Biocione 87 | Ricardo 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-28",
+   "mandante": "Araguaína",
+   "placar": "5-0",
+   "visitante": "Tocantinópolis",
+   "code": "6A419B37C1B43DD70021BCB17255EBF5",
+   "nota": "[Mauricinho (2), Ernando, Andrezinho, Dieguinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-02-28",
+   "mandante": "Tocantins",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "124E42C6185CC53E423B502C08A25C6F",
+   "nota": "[GC: Marconi 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-01",
+   "mandante": "Tubarão",
+   "placar": "0-0",
+   "visitante": "Gurupi",
+   "code": "069DCDB61F5DFDDC3EACBBAE62BAC83A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-03",
+   "mandante": "Palmas",
+   "placar": "0-0",
+   "visitante": "Intercap",
+   "code": "612CE5FE1A6E41D0A22013E65CBFA8C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-07",
+   "mandante": "Kaburé",
+   "placar": "0-0",
+   "visitante": "Tocantins",
+   "code": "BE66B896894CD930575A80AB65CD8A02",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-07",
+   "mandante": "Tubarão",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "4CF16AFBFE51D98A93B1DF45FE9213DA",
+   "nota": "[Layslan 49, Jocion 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-08",
+   "mandante": "Gurupi",
+   "placar": "1-1",
+   "visitante": "Palmas",
+   "code": "763B3F03B95AF53C8773056CA349A7AF",
+   "nota": "[Héder 61 | Éderson 66]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-08",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Araguaína",
+   "code": "7692D070E4B78198DE5BB010E4A46EE7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-08",
+   "mandante": "Intercap",
+   "placar": "4-0",
+   "visitante": "Tocantinópolis",
+   "code": "D78C72C005F4050B992B5969344FED90",
+   "nota": "[Oliveira 43, Leandro Fonseca 53, Araújo 60, Vivaldo 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-14",
+   "mandante": "Juventude",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "64FF1C0E746FF4EB3C7DD2EB8A4A1B02",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-14",
+   "mandante": "Kaburé",
+   "placar": "0-3",
+   "visitante": "Tubarão",
+   "code": "B462E45E535C1CB0242B60242E79014F",
+   "nota": "[Niltinho (2) 09, 23, Israel 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-14",
+   "mandante": "Araguaína",
+   "placar": "0-0",
+   "visitante": "Intercap",
+   "code": "6A28A59895A06494C7C4553F894334E9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-14",
+   "mandante": "Palmas",
+   "placar": "3-1",
+   "visitante": "Tocantins",
+   "code": "D7DBEB8AC5F1E25AE7D16CAED2BF034E",
+   "nota": "[Lucca (2) 16, 30, Éderson 78 | Martoni 37p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-15",
+   "mandante": "Tocantinópolis",
+   "placar": "2-1",
+   "visitante": "Gurupi",
+   "code": "4D20C83880BC3920A61165FCCFC5DA10",
+   "nota": "[Mateus 05, Rocha 44 | Jales 33]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-17",
+   "mandante": "Tocantins",
+   "placar": "2-1",
+   "visitante": "Tubarão",
+   "code": "0AF43190A37188D5B508342CE4208553",
+   "nota": "[Israel 34p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-18",
+   "mandante": "Gurupi",
+   "placar": "2-1",
+   "visitante": "Araguaína",
+   "code": "CA615C8B67C9671862D698F374F9C489",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-18",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Kaburé",
+   "code": "B5945D5DBAAB8D0B89429979744B9987",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-18",
+   "mandante": "Palmas",
+   "placar": "1-1",
+   "visitante": "Tocantinópolis",
+   "code": "C36CEA513A4736509900FDAEA0CDE051",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-18",
+   "mandante": "Intercap",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "FD23C274E251444E17738D414BE7A53D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-21",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Tocantins",
+   "code": "96E7D499D0919CA2DE360A28974FDB94",
+   "nota": "[Warley (2) 01, 58, Niltinho Goiano 43 | Rêmulo 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-21",
+   "mandante": "Tubarão",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "8845DD11B46B77DAC53B8855E2C88030",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-22",
+   "mandante": "Araguaína",
+   "placar": "3-0",
+   "visitante": "Palmas",
+   "code": "64ABBAE61C070523E1651049899FC57B",
+   "nota": "[Mauricinho (2) 08, 27, Fernando 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-22",
+   "mandante": "Tocantinópolis",
+   "placar": "3-2",
+   "visitante": "Kaburé",
+   "code": "A98375EBBAD49051B08D9176EBC873DC",
+   "nota": "[Leomar, Alexandre 11, Bauiú 43 | Ricardo Bombinha 04]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-22",
+   "mandante": "Intercap",
+   "placar": "1-0",
+   "visitante": "Gurupi",
+   "code": "514DEEEC65C726FAF029F9E8B18FBBBD",
+   "nota": "[Ricardo 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-26",
+   "mandante": "Tubarão",
+   "placar": "3-3",
+   "visitante": "Intercap",
+   "code": "98A2C1F3298578FE778E2E27D79011CF",
+   "nota": "[Israel 22, Renan 54, Niltinho 57 | Oliveira (3) 09, 10, 34]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-28",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Palmas",
+   "code": "F5890E47321AC4A115984146886A50AC",
+   "nota": "[Lucca 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-28",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Tocantinópolis",
+   "code": "5AD7E49DA263F4ACB3E8213DC5C463C6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-28",
+   "mandante": "Kaburé",
+   "placar": "0-5",
+   "visitante": "Gurupi",
+   "code": "B1CEAB4D3C77CED8E358F6D2F1463C84",
+   "nota": "[Héder 34]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-28",
+   "mandante": "Tocantins",
+   "placar": "1-1",
+   "visitante": "Araguaína",
+   "code": "3E6DD36DA697F8BEA1F7A4D659F8896D",
+   "nota": "[Bruno Moreira 53 | Mauricinho 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-03-31",
+   "mandante": "Tocantins",
+   "placar": "0-0",
+   "visitante": "Intercap",
+   "code": "F74D5B02C8F888A8A57A87895693EBC9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-02",
+   "mandante": "Tocantinópolis",
+   "placar": "1-2",
+   "visitante": "Tubarão",
+   "code": "EC4C5AAB5FC3B0463EB001156BF9DCD3",
+   "nota": "[Niltinho, Jocion]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-02",
+   "mandante": "Araguaína",
+   "placar": "3-1",
+   "visitante": "Kaburé",
+   "code": "550A62D741DA4608307407FE52044975",
+   "nota": "[Mauricinho (2) 32, 73, Fernando Gabriel 76 | Thiago 09]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-02",
+   "mandante": "Gurupi",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "5F59A7B12A904C31A22C814DB0748C65",
+   "nota": "[Heraldo 15, Luciano 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-02",
+   "mandante": "Palmas",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "DB99C251437F34E0F37249F481E2F163",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Araguaína",
+   "placar": "1-0",
+   "visitante": "Tubarão",
+   "code": "85EABC26D2411503B3B951B177BFFB61",
+   "nota": "[Mauricinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Tocantinópolis",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "887E25959C3D7294471C2F6CF6FD107F",
+   "nota": "[Joel, Alexandre | Warley]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Gurupi",
+   "placar": "1-0",
+   "visitante": "Tocantins",
+   "code": "ABCF3C1CB4F7B38D88E821D89AFF4C7F",
+   "nota": "[Eraldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Palmas",
+   "placar": "2-0",
+   "visitante": "Kaburé",
+   "code": "D0B3CC8C8583A6BA8091A9B016115CEF",
+   "nota": "[Lucca, Heberson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-05",
+   "mandante": "Intercap",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "647AF93002B2A65D9DC836105E14E9B6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-11",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Araguaína",
+   "code": "C1D325F08012786FAF677FBDF7CB36EC",
+   "nota": "[Jáder 11]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-11",
+   "mandante": "Tocantins",
+   "placar": "1-1",
+   "visitante": "Tocantinópolis",
+   "code": "1E5C2C2B290DD4A1D545BF2979653753",
+   "nota": "[Kanu 90 | Matheus Amaral 51, Mateus Amaral 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-11",
+   "mandante": "Kaburé",
+   "placar": "0-0",
+   "visitante": "Intercap",
+   "code": "9CECE18A46D8B1DFDCD8AF1DC3CFF444",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-12",
+   "mandante": "Tubarão",
+   "placar": "2-2",
+   "visitante": "Palmas",
+   "code": "1CE61F9AD1B719C92CE73B55D188F009",
+   "nota": "[Israel 68, Jocion 80 | Lucca (2) 81, 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-12",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Gurupi",
+   "code": "8798248A4B854BA47D39589775BC690E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-16",
+   "mandante": "Intercap",
+   "placar": "1-2",
+   "visitante": "Palmas",
+   "code": "4BE303D646B924FB460AB622575FFBF9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-18",
+   "mandante": "Tocantinópolis",
+   "placar": "0-1",
+   "visitante": "Araguaína",
+   "code": "22E5BE6E4068AFA91301B8295C62A180",
+   "nota": "[Marcinho 45p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-18",
+   "mandante": "Gurupi",
+   "placar": "2-1",
+   "visitante": "Tubarão",
+   "code": "B8FAD3E88237D11C2344CA9E91A2AC75",
+   "nota": "[Hevandro 06, Rbson 90+2 | Niltinho 15]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-18",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Tocantins",
+   "code": "5274753D345CBF33F4B7BC9DD39EF0FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-18",
+   "mandante": "Kaburé",
+   "placar": "3-5",
+   "visitante": "Juventude",
+   "code": "D5691157E9042ED15DFCEFAEA1C59DE3",
+   "nota": "[Galizé 45, Thiaguinho Bahia 57, Rafael 78 | Cleidson (2) 61, 83, Warley 71, Diego 81, Jáder 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-21",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Tubarão",
+   "code": "2E56682B5FE40CBDDC3A242DBC6A78C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-21",
+   "mandante": "Palmas",
+   "placar": "0-0",
+   "visitante": "Gurupi",
+   "code": "B7C53A59D2703F145A0AEAACA86EEB5D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-21",
+   "mandante": "Tocantinópolis",
+   "placar": "4-3",
+   "visitante": "Intercap",
+   "code": "02CFCD9A0188333A05830ADD13CEBA92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-21",
+   "mandante": "Araguaína",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "7C3C50287DD2F2F6B058EB4526648197",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-22",
+   "mandante": "Tocantins",
+   "placar": "1-1",
+   "visitante": "Kaburé",
+   "code": "03F7C59D33D9FA78271522070D87AC7E",
+   "nota": "[Bruno 15 | Tiago 31]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-25",
+   "mandante": "Tubarão",
+   "placar": "4-1",
+   "visitante": "Kaburé",
+   "code": "E4374C84F6E0382A7CE95328871DD8D5",
+   "nota": "[Israel 42, Jocion (2) 45+1, 78p, Weslei 87 | Renato Xavier 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-26",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Juventude",
+   "code": "0AE23312F7A931F84C0E4F49EFC159E5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-26",
+   "mandante": "Gurupi",
+   "placar": "4-0",
+   "visitante": "Tocantinópolis",
+   "code": "AC0A768314D7A060AA4D6DDD197C79FD",
+   "nota": "[Matera (2) 09, 35, Romarino 45+2, Wilis 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-26",
+   "mandante": "Tocantins",
+   "placar": "0-6",
+   "visitante": "Palmas",
+   "code": "09D5F0FB91C556466FEB47E8ED674E54",
+   "nota": "[Lucca (2) 44, 54, Demir (3) 50, 63, 83, Diogo 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-04-26",
+   "mandante": "Intercap",
+   "placar": "1-2",
+   "visitante": "Araguaína",
+   "code": "61034BA63C1B5A0F0FACB7418A1A1215",
+   "nota": "[Alisson 27p | Fernando Gabriel 47, Cleiton 51]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-01",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Intercap",
+   "code": "323720BC3DAE482EBF5B0CA80E564344",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-01",
+   "mandante": "Tubarão",
+   "placar": "4-0",
+   "visitante": "Tocantins",
+   "code": "2C08FC1BAF43F0115EE6FBDF1356591E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-01",
+   "mandante": "Tocantinópolis",
+   "placar": "2-0",
+   "visitante": "Palmas",
+   "code": "9A6F25CA02FA44D5B37C5A19E66CC6C5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-01",
+   "mandante": "Araguaína",
+   "placar": "5-0",
+   "visitante": "Gurupi",
+   "code": "213255625A4BEC5BF0DE7553F2ACF77C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-01",
+   "mandante": "Kaburé",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "F46132D0974CCD8154C94CC821296DB4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-03",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Tubarão",
+   "code": "E8A99237BE3D18E5917F38823D86C0F1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-03",
+   "mandante": "Gurupi",
+   "placar": "1-2",
+   "visitante": "Intercap",
+   "code": "AE9B06FC3BF0B0FFD3A7E533C5086254",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-03",
+   "mandante": "Tocantins",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "AF57FB4198177B0B46681F2676B39C6D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-03",
+   "mandante": "Kaburé",
+   "placar": "2-2",
+   "visitante": "Tocantinópolis",
+   "code": "1CFF82D69B4857037F3724BB07DFF995",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-05",
+   "mandante": "Palmas",
+   "placar": "4-1",
+   "visitante": "Araguaína",
+   "code": "912AA80060942DC5A7CBDBA0D2307F78",
+   "nota": "[Valença 12, Buiu (2) 65, 68, Lucca 90+2 | Cris 77]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-09",
+   "mandante": "Palmas",
+   "placar": "1-3",
+   "visitante": "Juventude",
+   "code": "CA1200E2A83CAE3B9708F8FB3867C0ED",
+   "nota": "[Buiu 68 | Niltinho (2) 44, 60, Warley 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-10",
+   "mandante": "Tocantinópolis",
+   "placar": "WO-0",
+   "visitante": "Ipiranga",
+   "code": "E2B32799E30F091B3AA7C6D6342C9387",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-10",
+   "mandante": "Gurupi",
+   "placar": "5-1",
+   "visitante": "Kaburé",
+   "code": "2E1302499C2F61A52CE5984339F3F224",
+   "nota": "[Ramon 02, Rodrigo Ayres (3) 12, 80, 86, Alisson 75 | Douglas 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-10",
+   "mandante": "Araguaína",
+   "placar": "2-2",
+   "visitante": "Tocantins",
+   "code": "F3D132700EE4ED4E70BD81C79238A68C",
+   "nota": "[Sandro Goiano 32, Fernando 90+1 | Dudu 19, Carlinhos 40]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-10",
+   "mandante": "Intercap",
+   "placar": "1-2",
+   "visitante": "Tubarão",
+   "code": "369CFFF415F0DF8F1B41C193795A6266",
+   "nota": "[Oliveira 38 | Israel (2) 10, 70p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-16",
+   "mandante": "Ipiranga",
+   "placar": "0-WO",
+   "visitante": "Palmas",
+   "code": "2ED817E3175A54F5107CB5E628EA450A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-16",
+   "mandante": "Tubarão",
+   "placar": "0-0",
+   "visitante": "Tocantinópolis",
+   "code": "A22BCE18CCB373D8E72E87CA6EBD4B3B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-16",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "Gurupi",
+   "code": "CD4D4D2F69E5FB969E25A78ADF9169CD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-16",
+   "mandante": "Kaburé",
+   "placar": "0-0",
+   "visitante": "Araguaína",
+   "code": "9348483B3457DD2805EB461DC1641FA0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2009-05-16",
+   "mandante": "Intercap",
+   "placar": "6-1",
+   "visitante": "Tocantins",
+   "code": "0FC9F49DFEACAB62F702C0C9F8FD1A79",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2009-05-23",
+   "mandante": "Tocantinópolis",
+   "placar": "1-2",
+   "visitante": "Araguaína",
+   "code": "35461F13CA8FB8A79EF8F271FBC8DBB1",
+   "nota": "[Rocha 09 | Marquinhos 47, Cristiano 90 (contra)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2009-05-23",
+   "mandante": "Tubarão",
+   "placar": "2-2",
+   "visitante": "Palmas",
+   "code": "6539620715B3A17673E8B11A0FE1F1D3",
+   "nota": "[Israel, Niltinho | Buiu, Júnior]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2009-05-23",
+   "mandante": "Intercap",
+   "placar": "0-2",
+   "visitante": "Gurupi",
+   "code": "0A855028004E69C464007070F5D90ADC",
+   "nota": "[Aldrovani, Bruno Lopes]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2009-05-30",
+   "mandante": "Araguaína",
+   "placar": "2-1",
+   "visitante": "Tocantinópolis",
+   "code": "96ECBB50D371221A0ABAA00170065DAD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2009-05-30",
+   "mandante": "Palmas",
+   "placar": "0-1",
+   "visitante": "Tubarão",
+   "code": "CDFDB033111A08E6CADEAB6D903A9C3A",
+   "nota": "[Jocion]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "2009-05-30",
+   "mandante": "Gurupi",
+   "placar": "2-2",
+   "visitante": "Intercap",
+   "code": "5E1192F9B01CB76B0C33388E8A150E02",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2009-06-06",
+   "mandante": "Tubarão",
+   "placar": "0-1",
+   "visitante": "Palmas",
+   "code": "6C0764458724A87089CB00A260A7BAD2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2009-06-07",
+   "mandante": "Gurupi",
+   "placar": "3-1",
+   "visitante": "Araguaína",
+   "code": "AF80F5EFA052FC66A9F0CE02CE25A2A3",
+   "nota": "[Androvane (2) 25p, 32, Paulo Roberto 87 | Rondineli 49]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2009-06-13",
+   "mandante": "Araguaína",
+   "placar": "4-2",
+   "visitante": "Gurupi",
+   "code": "BDFCD094D4A8430CAB96A0250904A91B",
+   "nota": "[Pen 5-4] [Fernando, Fernando Gabriel (2) 18, ?, Sandro Goiano 20 | Aldrovane (2) 80, 87]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "2009-06-13",
+   "mandante": "Palmas",
+   "placar": "2-1",
+   "visitante": "Tubarão",
+   "code": "EE50072E86218A49B0E3D95B58C03F79",
+   "nota": "[Leandro Cesar 35, Lucca 90+7 | Israel 40]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2009-06-16",
+   "mandante": "Palmas",
+   "placar": "1-1",
+   "visitante": "Araguaína",
+   "code": "C47AFC551E13074F69AC75A4AD1D2271",
+   "nota": "[Lucca 15p | Mauricinho 69p]"
+  },
+  {
+   "fase": "4ª Fase - Final",
+   "data": "2009-06-20",
+   "mandante": "Araguaína",
+   "placar": "2-2",
+   "visitante": "Palmas",
+   "code": "64483D3ECAD7EC8618110898EC48EAB8",
+   "nota": "[Pen 5-3] [Fernando Gabriel 17p, Mauricinho 83p | Lucca 58p, Júnior 90+13] [Araguaína campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D54F95E9F74E2CBA747D1627411AADE8&lang=pt-br",
+ "campeao": "Araguaína",
+ "vice": "Palmas"
+}

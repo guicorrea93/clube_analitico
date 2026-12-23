@@ -1,0 +1,130 @@
+{
+ "jogos_registrados": "13",
+ "jogos_com_resultado": "5",
+ "gols": "17",
+ "completude": "52.20",
+ "artilheiro": null,
+ "observacoes": "América campeão e Rio Branco FC vice-campeão",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1927-05-29",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Rio Branco FC",
+   "code": "7B21E4EC465EA1C5CB3B01CE189D9968",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-06-19",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "31F699E517557CC2478536BBE0E514E5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-08-13",
+   "mandante": "Victoria",
+   "placar": "0-WO",
+   "visitante": "Floriano",
+   "code": "C4DC230D3F06AAC62C947FC15B3215EF",
+   "nota": "[O Vitória entregou os pontos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-08-28",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Uruguayano",
+   "code": "8751CCC18D4F9DB6D2D5DF567227A06D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-11-20",
+   "mandante": "Victoria",
+   "placar": "3-2",
+   "visitante": "Uruguayano",
+   "code": "EBB96CFA11560767F2BE40BFD25E2187",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-11-20",
+   "mandante": "Rio Branco FC",
+   "placar": "3-1",
+   "visitante": "Floriano",
+   "code": "0A2D7F3F7F4BE784314C342235A5C8C2",
+   "nota": "[Othelo (2) | Octacilio ?p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-11-27",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "0C8B6F00EDC64F17559C277360A5D6F9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-11-27",
+   "mandante": "Uruguayano",
+   "placar": "-",
+   "visitante": "Santo Antônio",
+   "code": "11C0A9B813C69B1AF0E8A7D58961CD51",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-12-11",
+   "mandante": "Santo Antônio",
+   "placar": "-",
+   "visitante": "Uruguayano",
+   "code": "6A26CD7D9C7DF482C5A959B8365D2DE9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-12-11",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "BEA10D55D97393FC8CD4F9A00F641C9E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-12-18",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "América",
+   "code": "7C9E1608AD1F6396955757F0022DA667",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-12-18",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "Santo Antônio",
+   "code": "4C20CCEF9ECBD160F6ABAE622129F68D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1928-01-15",
+   "mandante": "Uruguayano",
+   "placar": "1-3",
+   "visitante": "América",
+   "code": "57FEEA4550E6C3220EE69AE9575DF16F",
+   "nota": "[Azarias | Bezerra, Octacio, Milton]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=ED07C6CEA0C5541AD94E2129948A333F&lang=pt-br",
+ "campeao": "América",
+ "vice": "Rio Branco FC"
+}

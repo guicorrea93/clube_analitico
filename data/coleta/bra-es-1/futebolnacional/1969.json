@@ -1,0 +1,58 @@
+{
+ "jogos_registrados": "5",
+ "jogos_com_resultado": "3",
+ "gols": "15",
+ "completude": "53.10",
+ "artilheiro": null,
+ "observacoes": "Classificação final: 01º RIO BRANCO 10 07 02 01 13 03 16 02º DESPORTIVA 10 06 03 01 14 05 15 03º COLATINENSE 09 03 02 04 12 13 08 04º FERROVIÁRIA 08 02 02 04 06 14 06 05º ATLÉTICO 10 01 04 05 08 12 06 06º VITÓRIA 09 01 03 05 04 09 05 Pesquisa: Julio Bovi Diogo",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-08",
+   "mandante": "Ferroviária",
+   "placar": "2-1",
+   "visitante": "AC Colatinense",
+   "code": "CC95D4BA72523B61A788B0A8A1F7C0A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "Desportiva",
+   "placar": "6-2",
+   "visitante": "AC Colatinense",
+   "code": "F24B76B47D716587D190D82FAD8067ED",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-06-15",
+   "mandante": "Rio Branco",
+   "placar": "3-1",
+   "visitante": "Atlético(VV)",
+   "code": "1CCCF665588226E27AA1E5B13B86F843",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-12",
+   "mandante": "Atlético(VV)",
+   "placar": "-",
+   "visitante": "Vitória",
+   "code": "18A14F5D6DE583EDEF0CA63D05525BE4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1969-07-13",
+   "mandante": "Desportiva",
+   "placar": "-",
+   "visitante": "Rio Branco",
+   "code": "7647F87001C49EA35E299ACE0F873FA7",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2F561D3767E3C014804333DE5A9AB265&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Desportiva"
+}

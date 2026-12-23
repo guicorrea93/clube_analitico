@@ -1,0 +1,1264 @@
+{
+ "jogos_registrados": "139",
+ "jogos_com_resultado": "138",
+ "gols": "372",
+ "completude": "55.79",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-11",
+   "mandante": "Aracruz",
+   "placar": "0-0",
+   "visitante": "Serra",
+   "code": "6FD5CF29DA6E476009F22FA6839E5165",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "Santa Maria EC",
+   "placar": "1-0",
+   "visitante": "Nacional",
+   "code": "524B1A5C1857D6D58EEAD64AED0F5FCA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "Estrela do Norte",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "7B239F6D0FF65D863C3F35AAF7099745",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "Riachuelo",
+   "placar": "1-2",
+   "visitante": "Desportiva",
+   "code": "7F5C54A2A2950804EAB847B67B6A6311",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "code": "C6F1676C73F800B9811DA601F29B65B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-12",
+   "mandante": "São Mateus",
+   "placar": "1-1",
+   "visitante": "Linhares EC",
+   "code": "DE7BADAB5427FC73693C08DA96F92CE6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-18",
+   "mandante": "Vitória",
+   "placar": "2-3",
+   "visitante": "Estrela do Norte",
+   "code": "2884E185F6D1BC70678D7CA88F4B3920",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "F83FAAB455D140276B1D4B239970BA2C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "Desportiva",
+   "placar": "3-2",
+   "visitante": "Aracruz",
+   "code": "C45B1A726D46DE7AB289602AED97F0B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "Nacional",
+   "placar": "1-3",
+   "visitante": "São Mateus",
+   "code": "1DDA72D0688D14E30ADC0C63E9414F90",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "Serra",
+   "placar": "0-2",
+   "visitante": "Santa Maria EC",
+   "code": "F619305E164742B45B50296B17012A74",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-19",
+   "mandante": "Linhares EC",
+   "placar": "1-0",
+   "visitante": "Riachuelo",
+   "code": "2EC2CED6B9E406A1C9B5DF4FA87B0C38",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-25",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Santa Maria EC",
+   "code": "6E81B8E9424AA1FB62E2FF4E3EEFC340",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Comercial",
+   "placar": "0-1",
+   "visitante": "Riachuelo",
+   "code": "442ECF1C82884B36F494D938B9DDA970",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Estrela do Norte",
+   "placar": "3-4",
+   "visitante": "Desportiva",
+   "code": "6CD30E0177D4325D55F8A1368D48066D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Rio Branco",
+   "placar": "7-0",
+   "visitante": "Nacional",
+   "code": "DCCF9DC5A20CDC718337A40A3376BFC8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "São Mateus",
+   "placar": "2-1",
+   "visitante": "Serra",
+   "code": "6DFB48A956B1029657906BA705237F9A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-03-26",
+   "mandante": "Aracruz",
+   "placar": "1-5",
+   "visitante": "Linhares EC",
+   "code": "8BD935C755AA6F766F1A1572FE56EC47",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Desportiva",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "code": "1922440C4AF9D921ECCC13997FB702DF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Nacional",
+   "placar": "0-1",
+   "visitante": "Aracruz",
+   "code": "B8B412E51F0A16E7995340A5B833379B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Riachuelo",
+   "placar": "1-1",
+   "visitante": "São Mateus",
+   "code": "B9E290B8653926B6C2C6665774089584",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Santa Maria EC",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "AD1C98FE8F7A50B4B46FA5CC1D27346E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Serra",
+   "placar": "1-1",
+   "visitante": "Estrela do Norte",
+   "code": "9261936B047AC309E52768BC6F272856",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-02",
+   "mandante": "Linhares EC",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "BCFCEFAB3D76B051F79E5EDE736C093E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-05",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Serra",
+   "code": "BA7F90CE44BE4434CDEC70650C612311",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-06",
+   "mandante": "Aracruz",
+   "placar": "1-1",
+   "visitante": "Riachuelo",
+   "code": "7BFC4C209F4F085E14F2C8B6B0ECBBCF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-06",
+   "mandante": "Comercial",
+   "placar": "1-3",
+   "visitante": "Desportiva",
+   "code": "AEDA8B37FA5032A63B5CAAE31B381FF0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-06",
+   "mandante": "São Mateus",
+   "placar": "2-2",
+   "visitante": "Santa Maria EC",
+   "code": "7C4441AEA123E5B52E094843F36D56FB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-06",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "code": "562ABA221910A418EAD4E9CA252004B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-07",
+   "mandante": "Estrela do Norte",
+   "placar": "2-2",
+   "visitante": "Linhares EC",
+   "code": "DE0C931B617276CE209C2744D961EDBD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-09",
+   "mandante": "Aracruz",
+   "placar": "0-2",
+   "visitante": "São Mateus",
+   "code": "C1A0E443B6711B09953BB2A111B548B8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-09",
+   "mandante": "Nacional",
+   "placar": "1-2",
+   "visitante": "Estrela do Norte",
+   "code": "22907AD6B76E9F982D91851A4C4297FA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-09",
+   "mandante": "Riachuelo",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "code": "7ECBF983F8795F891E920AC88B128684",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-09",
+   "mandante": "Santa Maria EC",
+   "placar": "2-4",
+   "visitante": "Rio Branco",
+   "code": "0F904B7B142015BAAC78912B01E32B5D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-09",
+   "mandante": "Desportiva",
+   "placar": "1-1",
+   "visitante": "Linhares EC",
+   "code": "15F4FBE5E636328E4EF76F9995DB901E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-12",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "code": "859BEA37C66041AB6284B282D6A57186",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-12",
+   "mandante": "Estrela do Norte",
+   "placar": "2-2",
+   "visitante": "Riachuelo",
+   "code": "97780AE988AFD79C658FD6585A063CE9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-12",
+   "mandante": "São Mateus",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "F92DC69F675D854945BF8EF6D3CE5951",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-12",
+   "mandante": "Linhares EC",
+   "placar": "3-1",
+   "visitante": "Santa Maria EC",
+   "code": "888D7ED1AAF19BD08A4678D08EC6DA35",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-13",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Serra",
+   "code": "71BC67F3A4582B6DFEEC86A8F1D6696F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Aracruz",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "E095841117CB86FEE326A6B43876D666",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Desportiva",
+   "placar": "0-2",
+   "visitante": "Serra",
+   "code": "3687AC9C6F241B14867EF8371AA84E07",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Riachuelo",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "E8F5848D293192B35AA850A7F1411634",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Santa Maria EC",
+   "placar": "2-2",
+   "visitante": "Estrela do Norte",
+   "code": "A1811DB4EFA81C03961039598AFCE9F8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "São Mateus",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "code": "877CDA650504C5B5D09E9F83155521BA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-16",
+   "mandante": "Nacional",
+   "placar": "2-2",
+   "visitante": "Linhares EC",
+   "code": "BCACA246827C0FE4195BCA69C4179B03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-19",
+   "mandante": "Aracruz",
+   "placar": "1-2",
+   "visitante": "Santa Maria EC",
+   "code": "B65D283332A52A99F9D1376F7E4C8C5F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-19",
+   "mandante": "Desportiva",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "code": "9102AD86DE4689653E7FA4F8765E7801",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-19",
+   "mandante": "Estrela do Norte",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "4E01BA9F27847B0ADC48826CC3162315",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-19",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "São Mateus",
+   "code": "1B3501B587B03E68887A9434795DB5B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-19",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Linhares EC",
+   "code": "9444FEE94B63A8F479CA5E2422787BEF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-22",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "code": "B2E2250F2B9754FCC556B38609728A22",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-23",
+   "mandante": "Santa Maria EC",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "C62AF8520FD0F83E912A5E78CE031DA9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-23",
+   "mandante": "Estrela do Norte",
+   "placar": "3-0",
+   "visitante": "Aracruz",
+   "code": "027071D44BD3EE0B4C9ADFE21045DE7C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-23",
+   "mandante": "Nacional",
+   "placar": "3-0",
+   "visitante": "Riachuelo",
+   "code": "C76BBF0926C5ACD7827FBEC1B0322F07",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-23",
+   "mandante": "Rio Branco",
+   "placar": "1-3",
+   "visitante": "São Mateus",
+   "code": "65D1303EF7C4239F048EB17313965CB9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-23",
+   "mandante": "Linhares EC",
+   "placar": "1-1",
+   "visitante": "Serra",
+   "code": "4A56655CA50D5EFF31B01A147377941B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-25",
+   "mandante": "Serra",
+   "placar": "1-0",
+   "visitante": "Riachuelo",
+   "code": "1F3A7CE459D9CE891A54C23C6EE906E8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-27",
+   "mandante": "Rio Branco",
+   "placar": "4-1",
+   "visitante": "Aracruz",
+   "code": "40425A116EFDC97D52541413E5BDF30C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-27",
+   "mandante": "Serra",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "code": "D389E63F0F65349B41CFC82882142DBE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-30",
+   "mandante": "Comercial",
+   "placar": "1-0",
+   "visitante": "Aracruz",
+   "code": "983C974E34DC35A81CF19B15EBFD1224",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-30",
+   "mandante": "Desportiva",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "F5E91A6B8BD6C3C3DEDE8FD599E1CACA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-30",
+   "mandante": "Riachuelo",
+   "placar": "0-2",
+   "visitante": "Santa Maria EC",
+   "code": "B23B02B93BDF9B764BC4DEE4B35118F0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-30",
+   "mandante": "São Mateus",
+   "placar": "2-0",
+   "visitante": "Estrela do Norte",
+   "code": "C40E9D84EA5DBFEB27CE51CEEE08218B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-30",
+   "mandante": "Serra",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "6A41734E0D689FF375B3D31634B9D4C3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "2000-04-30",
+   "mandante": "Linhares EC",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "code": "C7339122FEF352DD767FFE21C327D442",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2000-05-04",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Serra",
+   "code": "64C312D038A607A46D2DA67E9A37ADE4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "2000-05-04",
+   "mandante": "São Mateus",
+   "placar": "3-0",
+   "visitante": "Santa Maria EC",
+   "code": "EE49D770C5B0D01B34CDA2845B2A03DF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2000-05-07",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "São Mateus",
+   "code": "4730A187B169802CEA3996C7E65F2F98",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "2000-05-10",
+   "mandante": "São Mateus",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "5318271EE7DFFB81523ED23C17865CE1",
+   "nota": "[Rio Branco campeão do 1º turno.]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Estrela do Norte",
+   "code": "3E395D7CFF9BB70C7CF9245AA4CD3D75",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Desportiva",
+   "placar": "1-0",
+   "visitante": "Riachuelo",
+   "code": "34A808ACF0E87332587C921F05AECD6E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Nacional",
+   "placar": "3-2",
+   "visitante": "Santa Maria EC",
+   "code": "643F6863FE8376F1BB5EAC73A2639BE2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Serra",
+   "placar": "1-0",
+   "visitante": "Aracruz",
+   "code": "447C92CEBB12770AA2780A0DC9213BBD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "7FC4DBB70F9A0C07614FFDA2F7C12119",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-14",
+   "mandante": "Linhares EC",
+   "placar": "1-0",
+   "visitante": "São Mateus",
+   "code": "9E392ED73024C58624E983615FA86082",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "Santa Maria EC",
+   "placar": "3-1",
+   "visitante": "Serra",
+   "code": "EDC5B7D8C61AA168D0A782ACFE92FB65",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "São Mateus",
+   "placar": "4-1",
+   "visitante": "Nacional",
+   "code": "02137FDE8395D14AD028A4E8A826F145",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "5A12FC61ECFFEE86F3A4678A387C03D5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "Aracruz",
+   "placar": "1-2",
+   "visitante": "Desportiva",
+   "code": "FF77B2660DA875ACE5834416CCB1B00B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "Estrela do Norte",
+   "placar": "3-1",
+   "visitante": "Vitória",
+   "code": "F7DE7DF6FCE49966597E8ABABB7C5804",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-17",
+   "mandante": "Riachuelo",
+   "placar": "1-3",
+   "visitante": "Linhares EC",
+   "code": "4703B24434A19FEECF1F7D2CD8361CE4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Desportiva",
+   "placar": "0-2",
+   "visitante": "Estrela do Norte",
+   "code": "17474390AFB92B50F70C91B3FA3BAB61",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Nacional",
+   "placar": "3-2",
+   "visitante": "Rio Branco",
+   "code": "5D7FB682AACF33C68D4B051B3AD4A974",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Riachuelo",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "code": "7724B75A9BDCA019895FAA58E68B300C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Santa Maria EC",
+   "placar": "0-5",
+   "visitante": "Vitória",
+   "code": "C03CBC21B51E0F34A90B589508E51EC1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Serra",
+   "placar": "0-0",
+   "visitante": "São Mateus",
+   "code": "7F9DEA9ABBCDE63FA0A40C3CECD4D209",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-21",
+   "mandante": "Linhares EC",
+   "placar": "1-0",
+   "visitante": "Aracruz",
+   "code": "7171C1D99577DD743EDD13D32B294961",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-24",
+   "mandante": "Aracruz",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "code": "A7156F880FD088BC4BA35877B6930015",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-24",
+   "mandante": "Comercial",
+   "placar": "2-2",
+   "visitante": "Santa Maria EC",
+   "code": "319D8D9E45A81734C2E59E089AC272D3",
+   "nota": "[Sspenso aos 22(2) por falta de segurança.]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-24",
+   "mandante": "Estrela do Norte",
+   "placar": "0-0",
+   "visitante": "Serra",
+   "code": "9F73C03D5930338992224D3628BE42AB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-24",
+   "mandante": "São Mateus",
+   "placar": "0-4",
+   "visitante": "Riachuelo",
+   "code": "83E2F6411CF8FCC35D0CBB9073716962",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-24",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "1EABC98729B483126E652D0315C366D6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-25",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Linhares EC",
+   "code": "DCABA514A2FF23927F706BB072A0CDE0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-27",
+   "mandante": "Nacional",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "code": "96B4D3E947FA238EE3581FED1F44D797",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Desportiva",
+   "placar": "3-0",
+   "visitante": "Comercial",
+   "code": "7B0D609F84FC1BE8CF9AE74F2E7CF6FD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Riachuelo",
+   "placar": "1-0",
+   "visitante": "Aracruz",
+   "code": "F1CDE0AF34D5605F4BE1D81E46A4F44E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Santa Maria EC",
+   "placar": "1-0",
+   "visitante": "São Mateus",
+   "code": "E90F5DC0F16D76A99F85008B95AA5FF7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Serra",
+   "placar": "0-1",
+   "visitante": "Rio Branco",
+   "code": "1A79845859185C2F4324BC90345CD944",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-28",
+   "mandante": "Linhares EC",
+   "placar": "1-1",
+   "visitante": "Estrela do Norte",
+   "code": "A6A657DFC00DDE3B0C78469B25175F14",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-05-31",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Riachuelo",
+   "code": "6AE8A8761802A1FCD07414E1A6B85BBD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-01",
+   "mandante": "Comercial",
+   "placar": "2-2",
+   "visitante": "Serra",
+   "code": "0FC8797D6FA6451D0478DFEA890BB9FE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-01",
+   "mandante": "Estrela do Norte",
+   "placar": "2-1",
+   "visitante": "Nacional",
+   "code": "C9954864DA5252272BAD4ACD043D408C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-01",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Santa Maria EC",
+   "code": "18C370D6F51A09B9F0C2A9A895393FB4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-01",
+   "mandante": "São Mateus",
+   "placar": "0-0",
+   "visitante": "Aracruz",
+   "code": "B4D751823C4B8CD55FC936F57D6F2839",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-01",
+   "mandante": "Linhares EC",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "10BDC99ED7BA8CCF199C1EA051BB6AA1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Aracruz",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "E34FC89E30A317C73B075EF4ABC1071E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Desportiva",
+   "placar": "1-1",
+   "visitante": "São Mateus",
+   "code": "DDEF30F7B7FE4592B97E47C7340BC87A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Nacional",
+   "placar": "6-1",
+   "visitante": "Comercial",
+   "code": "BA5DD33E70EF7F31A623BED177F42ABC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Riachuelo",
+   "placar": "3-1",
+   "visitante": "Estrela do Norte",
+   "code": "740DB84D899AC1FD4E48CA397743D22E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-04",
+   "mandante": "Santa Maria EC",
+   "placar": "1-2",
+   "visitante": "Linhares EC",
+   "code": "68B8C6DA37B808158EE03DC1623D9A6C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Comercial",
+   "placar": "2-2",
+   "visitante": "São Mateus",
+   "code": "6FAD881690D0AC892A308510FC0BCCA5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Riachuelo",
+   "code": "99F36412618CA2D9A8D3366DC15A875C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Serra",
+   "placar": "3-2",
+   "visitante": "Desportiva",
+   "code": "095D313A0593BAAA62D5E7D9A8C5B52D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-07",
+   "mandante": "Vitória",
+   "placar": "5-0",
+   "visitante": "Aracruz",
+   "code": "0A9ADB34A0384CECAC777BBF99C65078",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-08",
+   "mandante": "Estrela do Norte",
+   "placar": "6-0",
+   "visitante": "Santa Maria EC",
+   "code": "8F8DDB21649277ABC8F5577CA7FBF821",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-08",
+   "mandante": "Linhares EC",
+   "placar": "3-1",
+   "visitante": "Nacional",
+   "code": "F3C8630586DD07E542939A9FDC98924B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-09",
+   "mandante": "Serra",
+   "placar": "3-1",
+   "visitante": "Vitória",
+   "code": "92FF093ABE506F4C26EAC2A1E9DFDE42",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "Nacional",
+   "placar": "0-2",
+   "visitante": "Desportiva",
+   "code": "6DB8594031CA64EB3DDFD6C4D70694A6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "Riachuelo",
+   "placar": "0-1",
+   "visitante": "Serra",
+   "code": "3184B18F432F1D02E8B3A41D7C488371",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Estrela do Norte",
+   "code": "B8FEF895A7DFFD5D4DB83831C2BE158C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "Santa Maria EC",
+   "placar": "1-1",
+   "visitante": "Aracruz",
+   "code": "7D5FA5FABF658B266CB49961C5EE9B4B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "São Mateus",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "4459CFAA934F9EE9D7B92514526B4ACA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-11",
+   "mandante": "Linhares EC",
+   "placar": "2-2",
+   "visitante": "Comercial",
+   "code": "EC270CF6413E9F49F1216F35E983DFFE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Aracruz",
+   "placar": "0-1",
+   "visitante": "Estrela do Norte",
+   "code": "FB14ED3C06B111DF2B9EF049BE5D41C8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Comercial",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "code": "8A50470B4EF6B213313FAE363D63ECB4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Desportiva",
+   "placar": "5-1",
+   "visitante": "Santa Maria EC",
+   "code": "7B8BAD61B46C3C474D92DD4E381BAD5C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Riachuelo",
+   "placar": "2-3",
+   "visitante": "Nacional",
+   "code": "232A95DBEFC7FDF67B2DA5733431EBFF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "São Mateus",
+   "placar": "2-2",
+   "visitante": "Rio Branco",
+   "code": "BD81F4649886890871181A8102F16CB2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-14",
+   "mandante": "Serra",
+   "placar": "1-1",
+   "visitante": "Linhares EC",
+   "code": "D9868BF8AB85655429F633CA5392925C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Estrela do Norte",
+   "placar": "4-1",
+   "visitante": "São Mateus",
+   "code": "537BB4B39AA50E1934AED4A60BC44242",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Nacional",
+   "placar": "0-4",
+   "visitante": "Serra",
+   "code": "1C6ED8A1F1BBFA4B86214EBF0D077C97",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Desportiva",
+   "code": "5ACFC6F747F5B2E0C04C03854EC216F6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Santa Maria EC",
+   "placar": "0-1",
+   "visitante": "Riachuelo",
+   "code": "BE786CDEACB9E400069E5FD6FEC6ACED",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Aracruz",
+   "placar": "-",
+   "visitante": "Comercial",
+   "code": "B6050FFD62B7F655629C197B6EA0CD94",
+   "nota": "[Cancelado] [Cancelado pela federeção.]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "2000-06-18",
+   "mandante": "Vitória",
+   "placar": "6-1",
+   "visitante": "Linhares EC",
+   "code": "BB3B705B05B1FCD6C049D21D95F37C9C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2000-06-22",
+   "mandante": "Estrela do Norte",
+   "placar": "0-0",
+   "visitante": "Desportiva",
+   "code": "1F17DAB9696AB69EF5FAE49819C34565",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "2000-06-22",
+   "mandante": "Riachuelo",
+   "placar": "1-0",
+   "visitante": "Serra",
+   "code": "512E6A6C19A47D703FC40EABAD2F4D4D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "2000-06-25",
+   "mandante": "Estrela do Norte",
+   "placar": "2-0",
+   "visitante": "Riachuelo",
+   "code": "B1B9EF0E9FBE6F54F3251337D254FF0A",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A684FB4D94C631B21E82B44ABECDC8F4&lang=pt-br",
+ "campeao": "Desportiva",
+ "vice": "-"
+}

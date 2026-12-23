@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; seção 3, item 1).
+Última atualização: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -131,13 +131,13 @@ As 27 posições foram conferidas no PDF.
 | 18 | SE | 5.082 | `bra-se-1` Sergipano | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 19 | DF | 3.633 | `bra-df-1` Brasiliense | **pronto** (22/12; falta o agente 1 carregar) |
 | 20 | PI | 3.545 | `bra-pi-1` Piauiense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
-| 21 | ES | 2.623 | `bra-es-1` Capixaba | falta |
-| 22 | TO | 2.435 | `bra-to-1` Tocantinense | falta |
+| 21 | ES | 2.623 | `bra-es-1` Capixaba | **pronto** (23/12; falta o agente 1 carregar) |
+| 22 | TO | 2.435 | `bra-to-1` Tocantinense | **pronto** (23/12; falta o agente 1 carregar) |
 | 23 | AC | 2.306 | `bra-ac-1` Acreano | **pronto** (22/12; falta o agente 1 carregar; 42 páginas do Internet Archive) |
 | 24 | RO | 1.648 | `bra-ro-1` Rondoniense | **pronto** (22/12; falta o agente 1 carregar) |
 | 25 | RR | 1.598 | `bra-rr-1` Roraimense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
 | 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
-| 27 | AP | 1.375 | `bra-ap-1` Amapaense | falta |
+| 27 | AP | 1.375 | `bra-ap-1` Amapaense | **pronto** (23/12; falta o agente 1 carregar) |
 
 Já prontos fora dos estaduais de 1ª divisão: Séries C e D, Copa do Brasil e Paulista A2 (`bra-sp-2`, que pela ordem nova
 seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta — <slug> — <data>" no fim de
@@ -312,6 +312,83 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      Flamengo "(Parnaíba)") só pela RSSSF, à parte dos de mesmo nome de hoje; o "4 de Julho" das páginas é lido como
      "Quatro de Julho" (o nome que começa por número não era lido nas tabelas).
    - Ficam para a etapa 4: a 2ª divisão, o Torneio Início, a Copa Piauí e as taças de turno.
+   **Tocantinense (`bra-to-1`, 22º) feito em 23/12** numa cópia separada (registro "Tocantinense" no fim de
+   `pedidos.md`; as páginas da RSSSF vieram do site em 22/12, na pesquisa do escopo; a lista de artilheiros, `totops.htm`,
+   é a cópia do Internet Archive, com o site fora do ar em 23/12, `rsssfbrasil/origem.json`).
+   **Escopo do Tocantinense (`bra-to-1`, 22º do RNF), aprovado pelo Guilherme em 22/12 (versão 2, refeita com a RSSSF):**
+   - 1993 a 2026, 34 edições, as profissionais, que a Federação Tocantinense reconhece. Ficam de fora as 4 amadoras de
+     1989-1992 (as três fontes dizem que a federação não as reconhece), o Torneio da Integração do Norte (anos 1970), a
+     "Tocantins Cup" de 1997 (outro torneio, na mesma página da RSSSF) e 2027. Nenhum título dividido.
+   - Campeão: RSSSF (`tablessz/tocamp.htm`), Wikipédia ("Predefinição:Campeões do Campeonato Tocantinense de Futebol") e
+     Futebol Nacional concordam em todos os anos; 2025 (Araguaína) e 2026 (Tocantinópolis) pela Wikipédia e pelo Futebol
+     Nacional (a lista da RSSSF vai até 2024; a página de 2026 também dá o Tocantinópolis). Vice por duas das três fontes
+     (Wikipédia, Futebol Nacional e a tabela ou a final da página): 1993 Intercap (a página e o Futebol Nacional; a
+     Wikipédia dá o Gurupi); nos outros anos as três concordam.
+   - Jogos: RSSSF (`tablessz/to{ano}.htm`: 1993-2008, 2010-2023 e 2026); ogol de 2008 a 2026 (2010 vazio); Futebol
+     Nacional em 2009 e 2024 (D-60: a página para no fim da 1ª fase e só tem a tabela sem placares) e 2025 (sem página).
+     Nenhuma edição só com o pódio. Os resultados dados fora de campo entram como W.O. sem gols (D-15): 1999 (os 4 jogos
+     contra o Paraíso excluído), 2009 (os 18 do Ipiranga), 2018 (os 5 do Paraíso) e 2023 (os 7 do Palmas).
+   - Clubes: o Intercap (1993-2006) à parte do Paraíso EC do ogol (3293, o "antigo Intercap" de 2007 em diante); o Paraíso
+     EC de 1999 é clube próprio, "Paraíso EC (1999)" (decisão do Guilherme); o Clube Atlético Tocantinense (2002-2005) é o
+     Tocantins FC de Palmas (15739, troca de nome; a ficha do ogol dá a fundação em 1999, sem contradição; decisão do
+     Guilherme); "Tocantins" é o Tocantins EC de Miracema (94479), menos em 2008-2013 (o Tocantins FC); o Miracema EC é
+     outro clube; União Araguainense (1993-1996) = União Atlético (276477); Ricanato (2016) = Capital FC e NC Paraíso
+     (2021-2022) = Nova Conquista, como no ogol; o Clube dos XXX (Araguaína) e o Miranorte só pela RSSSF (`rs-to1-`).
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças de turno.
+   **Amapaense (`bra-ap-1`, 27º) feito em 23/12** numa cópia separada (registro "Amapaense" no fim de `pedidos.md`; as
+   páginas da RSSSF vieram do site, baixadas pela pesquisa em 22/12; as de 1945, 1955, 1958, 1984 e 1986, ligadas nas
+   páginas vizinhas, dão 404).
+   **Escopo do Amapaense (`bra-ap-1`, 27º do RNF), aprovado pelo Guilherme em 22/12 (versão 2, com a RSSSF):**
+   - 1944 a 2026, 81 edições. 1944-1990 é a era amadora (46 edições); profissional desde 1991 (35). Uma competição só, com
+     a era na observação de cada edição. Ficam de fora 1949 (a Wikipédia, pelo site da federação, diz "Não disputado"; a
+     RSSSF e o Futebol Nacional dão o Macapá, o Futebol Nacional como "Desconhecido"; decisão do Guilherme), 1996 (não
+     disputado nas três fontes) e 2027.
+   - Campeão: RSSSF (`tablesae/apcamp.htm`), Wikipédia (tabelas "Fase amadora" e "Fase profissional") e Futebol Nacional
+     concordam em 1944-2024, menos 1972: Santana campeão e São José vice (Wikipédia e Futebol Nacional, com a história dos
+     3 jogos novos; a RSSSF dá título dividido; decisão do Guilherme, com nota); 2025 (Trem) e 2026 (Santos) pela
+     Wikipédia e pelo Futebol Nacional (2026 também pela página da RSSSF). Panair (1944) = Macapá; Trem Beneficente = Trem.
+     2015: Santos (a última linha da página da RSSSF diz "Trem are champions", por erro). Vice por duas das três fontes
+     (Wikipédia, Futebol Nacional e a tabela ou a final da página): sem vice em 33 edições (16 só com a Wikipédia, 17 sem
+     nenhuma lista).
+   - Jogos: RSSSF (`tablesae/ap{ano}.htm`: 1944, 1973, 1975, 1976, 1985 (só as finais), 1991-1995, 1997-2009, 2011,
+     2013-2020, 2022, 2023 e 2026); ogol de 2012 a 2026 (antes, o calendário do ogol é vazio); Futebol Nacional em 1962,
+     1964 e 2025 (sem página) e em 1965, 1974, 2010, 2012, 2021 e 2024 (D-60). Sem jogos (só pódio): 37 edições (as 32 sem
+     jogos em nenhuma fonte, 1945-1948, 1950-1961, 1966-1971, 1978-1984, 1986, 1987 e 1990, e as de 3 a 9 jogos no Futebol
+     Nacional sem a final: 1963, 1972, 1977, 1988 e 1989; decisão do Guilherme).
+   - Clubes: os 10 do cadastro comum (Macapá, Amapá, Cristal, Independente-AP de Santana, Santana, Oratório, Santos-AP,
+     Trem, Ypiranga-AP, São José-AP); pelo ogol, o São Paulo-AP (3467, de 1988) e a Portuguesa-AP (270734, de 2014); só pela
+     RSSSF ou pelo Futebol Nacional (`rs-ap1-`): Construção e Cumaú (1944), Juventus, CEA Clube, América, Atlético Latitude
+     Zero e Municipal (1962-1967), Guarany ("Guarani" nos jogos das páginas), Treze de Setembro, União, Londrina, Aliança
+     (Santana), Mazagão e Ruy Barbosa (Ferreira Gomes).
+   - Ficam para a etapa 4: a 2ª divisão (`ap2004l2` e outras), o sub-20, o Torneio Início e as taças/turnos.
+   **Capixaba (`bra-es-1`, 21º) feito em 23/12** numa cópia separada (registro "Capixaba" no fim de `pedidos.md`; as 74
+   páginas da RSSSF vieram do site, baixadas pela pesquisa do escopo em 22/12; o ogol tem jogos de 2006 em diante).
+   **Escopo do Capixaba (`bra-es-1`, 21º do RNF), aprovado pelo Guilherme em 22/12 (versão 2, com as páginas da RSSSF):**
+   - 1917 a 2026, 110 edições. 1917-1929 é a Taça Cidade de Vitória (só clubes da capital), que a federação (FES)
+     reconhece como estadual (as três fontes contam); 1930-1961, o campeão da capital (em 1930, 1936, 1944 e 1950-1953, a
+     Taça Estadual, contra o campeão do Sul); campeonato único desde 1962. Fica de fora 2027. Nenhum título dividido.
+   - Campeão: RSSSF (`tablesae/escamp.htm`, até 2024), Wikipédia e Futebol Nacional concordam em todos os anos; 2025 (Rio
+     Branco) e 2026 (Porto Vitória) pela página da RSSSF, pela Wikipédia e pelo Futebol Nacional. Vice por duas das três
+     fontes (Wikipédia, Futebol Nacional e a tabela ou a final da página); 1951: Comercial (Futebol Nacional, com os jogos da
+     final; decisão do Guilherme); só a Wikipédia dá o vice (1918, 1924, 1928, 1929, 1931, 1937, 1939, 1940, 1946, 1949,
+     1954, 1956-1959) ou nenhuma fonte: indefinido (decisão do Guilherme).
+   - Jogos: RSSSF (`tablesae/es{ano}.htm`, 69 edições: 1932, 1936, 1940, 1942, 1944, 1945, 1947, 1948, 1950, 1953, 1954,
+     1958-1960, 1970, 1972-1989 e 1991-2026; 2014 sem os 18 W.O. do Aracruz, que desistiu depois da divulgação da tabela,
+     com nota: decisão do Guilherme); ogol de 2006 a 2026 (completa as páginas de 2015, 2022 e 2024-2026); Futebol Nacional
+     em 1921, 1926, 1955 e 1964 (sem página), 1917, 1919, 1927, 1929, 1951, 1956, 1969 e 1971 (3 a 9 jogos; decisão do
+     Guilherme) e 1957 e 1990 (D-60), e os jogos que a página não traz em 1958 e 1975 (`importar.JOGOS_DO_FN`). Sem jogos
+     (só pódio): 27 edições (1918, 1920, 1922-1925, 1928, 1930, 1931, 1933-1935, 1937-1939, 1941, 1943, 1946, 1949, 1952,
+     1961-1963 e 1965-1968).
+   - Clubes: o Rio Branco AC (3426; "Rio Branco FC" até 1941, "(Cariacica)" e "Rio Branco/C") e o Rio Branco FC de Venda
+     Nova (208784; "/VN", "VNI"); o Linhares EC (20122) em 1991-2002 e o Linhares FC (9783) de 2006 em diante; a AA Colatina
+     (18516) em 1978-1996 e o Colatina SE (43251) em 2011-2014; o Vilavelhense dos anos 1940 ("Vilavelhense 1940") à parte do
+     de hoje (3534, de 2002); o América de Vitória à parte do de Linhares (1973-1982); os Comerciais de Castelo, Alegre e
+     Muqui e o de 1951 (sem cidade); os Santos de Vitória (1942), de Aribiri (1963-1964) e de Barra de São Francisco; o
+     "Nova Venécia" de 2002-2003 é o SE Veneciano (nota das páginas); Conilon = Botafogo de Jaguaré (56557); o Capixaba de
+     1997 e de 2025-2026 é o Capixaba Sport Club de Guaçuí (43253, de 1917); os clubes antigos de Vitória (América,
+     Americano, Caxias, Santo Antônio, Vale do Rio Doce, Ferroviário...) só pela RSSSF (`rs-es1-`).
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início, a Copa Espírito Santo, a Taça Cidade de Vitória depois de 1961 e
+     os campeonatos do Sul.
    **Escopo do Sergipano (`bra-se-1`, 18º do RNF), aprovado pelo Guilherme em 22/12:**
    - 1918 a 2026, 103 edições. Ficam de fora 1919, 1925, 1926, 1930, 1931 e 1938 (não disputados; as três fontes
      concordam) e 2027.

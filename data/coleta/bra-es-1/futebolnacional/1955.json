@@ -1,0 +1,121 @@
+{
+ "jogos_registrados": "12",
+ "jogos_com_resultado": "12",
+ "gols": "37",
+ "completude": "57.33",
+ "artilheiro": null,
+ "observacoes": "Santo Antônio conquistou a Taça Cidade Vitória Pesquisa: Julio Bovi Diogo (RSSSF Brasil, Blog História do Futebol)",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1955-07-17",
+   "mandante": "Vale",
+   "placar": "1-1",
+   "visitante": "Santo Antônio",
+   "code": "7D536B2513E2F135798EF4FEEC94ABAC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1955-07-31",
+   "mandante": "Santo Antônio",
+   "placar": "4-2",
+   "visitante": "Caxias",
+   "code": "709E59E4C60CA5BB1403657C858E022E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1955-08-07",
+   "mandante": "Santo Antônio",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "code": "DE3EF9FC8EE4D64B01E5AD8FB8AB925C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1955-08-21",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Santo Antônio",
+   "code": "45CCC45617E7AE60F0FFC71CC5199FD2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1955-08-27",
+   "mandante": "Santo Antônio",
+   "placar": "0-0",
+   "visitante": "Americano",
+   "code": "487C0CCCDCA2B0D9FA9A35F10BFB7755",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1955-09-11",
+   "mandante": "Santo Antônio",
+   "placar": "1-1",
+   "visitante": "Vale",
+   "code": "687F72723ED76300F1CA79AFE34845D4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1955-10-16",
+   "mandante": "Santo Antônio",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "92971F2332278812758121CFF6B7E840",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1955-10-30",
+   "mandante": "Santo Antônio",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "E4D18C626880ACBB7CA53E3976B62AA2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1955-11-27",
+   "mandante": "Santo Antônio",
+   "placar": "6-2",
+   "visitante": "Americano",
+   "code": "6C5C64F3BF72FFE01F775EB44E4D405D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1955-12-11",
+   "mandante": "Santo Antônio",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "C3501236CECED47236E67E205CC9F2F1",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1956-01-22",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Santo Antônio",
+   "code": "CB92E60F4A5D8532CCBC189359E8AB38",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1956-01-29",
+   "mandante": "Santo Antônio",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "code": "E8AB3A688F5D7CC3421BF1B6EFE62B9D",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F92A66D84534ECCFE64281AEE94C9D89&lang=pt-br",
+ "campeao": "Santo Antônio",
+ "vice": "Caxias"
+}

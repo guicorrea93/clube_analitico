@@ -1,0 +1,1819 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2004-0001,Gurupi,Tozim,16,,normal,RSSSF
+2004-0001,Gurupi,Daniel Gibi,34,,normal,RSSSF
+2004-0002,Colinas,Douglas,62,,normal,RSSSF
+2004-0004,Palmas,Leandro César,8,,normal,RSSSF
+2004-0005,Intercap,Diná,,,normal,RSSSF
+2004-0005,Intercap,Diná,,,normal,RSSSF
+2004-0005,Intercap,Vivaldo,,,normal,RSSSF
+2004-0005,Intercap,Ronaldo,,,normal,RSSSF
+2004-0005,Intercap,Lourival,,,normal,RSSSF
+2004-0006,Gurupi,Jaison,31,,normal,RSSSF
+2004-0006,Gurupi,Daniel Gibi,74,,normal,RSSSF
+2004-0006,Intercap,Lourival,73,,normal,RSSSF
+2004-0007,Araguaína,Gelo,,,normal,RSSSF
+2004-0007,Araguaína,Dinho,,,normal,RSSSF
+2004-0007,Araguaína,Wrias,,,normal,RSSSF
+2004-0007,Tocantins-TO,Elias,,,normal,RSSSF
+2004-0007,Tocantins-TO,Queiroz,,,normal,RSSSF
+2004-0007,Tocantins-TO,Diniz,,,normal,RSSSF
+2004-0008,Tocantinópolis,Juca,,,normal,RSSSF
+2004-0008,Tocantinópolis,Juca,,,normal,RSSSF
+2004-0008,Tocantinópolis,Wagner,,,normal,RSSSF
+2004-0008,Colinas,Leyslan,,,normal,RSSSF
+2004-0008,Colinas,Leandro,,,normal,RSSSF
+2004-0009,Tocantins Miracema,Cleomar/OG,,,normal,RSSSF
+2004-0010,Alvorada-TO,Rafael,63,,normal,RSSSF
+2004-0010,Palmas,Núbio,10,,normal,RSSSF
+2004-0010,Palmas,Alisson,29,,penalti,RSSSF
+2004-0010,Palmas,Jócion,90,2,normal,RSSSF
+2004-0011,Araguaína,Wrias,90,5,normal,RSSSF
+2004-0012,Tocantinópolis,Leivinha,,,normal,RSSSF
+2004-0012,Tocantinópolis,Wagner,,,normal,RSSSF
+2004-0012,Tocantinópolis,Juca,,,normal,RSSSF
+2004-0012,Interporto,Marcelo Henrique,,,penalti,RSSSF
+2004-0013,Tocantins-TO,Uenus,40,,penalti,RSSSF
+2004-0013,Tocantins-TO,Giba,84,,normal,RSSSF
+2004-0013,Tocantins Miracema,Ronaldinho,56,,penalti,RSSSF
+2004-0014,Intercap,Vivaldo,28,,normal,RSSSF
+2004-0014,Palmas,Alisson,73,,normal,RSSSF
+2004-0015,Colinas,Fábio Canela,,,normal,RSSSF
+2004-0015,Colinas,Alex Chinês,,,normal,RSSSF
+2004-0015,Alvorada-TO,Rafael Gonçalves,,,normal,RSSSF
+2004-0015,Alvorada-TO,Samuel,,,normal,RSSSF
+2004-0016,Interporto,Marcelo Henrique,,,normal,RSSSF
+2004-0016,Interporto,Marcelo Henrique,,,normal,RSSSF
+2004-0016,Interporto,Sampaio,,,normal,RSSSF
+2004-0016,Gurupi,Tozim,,,normal,RSSSF
+2004-0016,Gurupi,Daniel Gibi,,,normal,RSSSF
+2004-0017,Alvorada-TO,Rafael,15,,normal,RSSSF
+2004-0017,Tocantinópolis,Wagner,4,,normal,RSSSF
+2004-0017,Tocantinópolis,Wagner,40,,normal,RSSSF
+2004-0018,Palmas,Núbio,7,,normal,RSSSF
+2004-0018,Palmas,Marraquete,24,,normal,RSSSF
+2004-0018,Palmas,Joãozinho,77,,penalti,RSSSF
+2004-0019,Colinas,Alex Chinês,,,normal,RSSSF
+2004-0019,Tocantins-TO,Giba,,,normal,RSSSF
+2004-0021,Palmas,Alisson,67,,normal,RSSSF
+2004-0022,Gurupi,Ramón,16,,normal,RSSSF
+2004-0022,Gurupi,Daniel Gibi,44,,normal,RSSSF
+2004-0022,Alvorada-TO,Warley,23,,normal,RSSSF
+2004-0022,Alvorada-TO,Warley,70,,normal,RSSSF
+2004-0022,Alvorada-TO,Warley,81,,normal,RSSSF
+2004-0023,Tocantins Miracema,Chupinha,,,normal,RSSSF
+2004-0023,Colinas,Rafael,15,,normal,RSSSF
+2004-0024,Araguaína,Wrias,,,normal,RSSSF
+2004-0024,Araguaína,Tiba,,,normal,RSSSF
+2004-0024,Interporto,Cebola,,,normal,RSSSF
+2004-0025,Tocantinópolis,Juca,,,normal,RSSSF
+2004-0025,Tocantinópolis,Juca,,,normal,RSSSF
+2004-0026,Araguaína,Ivo,,,normal,RSSSF
+2004-0026,Araguaína,Wrias,,,normal,RSSSF
+2004-0027,Tocantinópolis,Juca,,,normal,RSSSF
+2004-0027,Gurupi,Jaison,,,normal,RSSSF
+2004-0027,Gurupi,Ramón,,,normal,RSSSF
+2004-0028,Interporto,Da Silva,,,normal,RSSSF
+2004-0028,Interporto,Marquinhos,,,normal,RSSSF
+2004-0028,Tocantins-TO,Denílson,,,normal,RSSSF
+2004-0029,Colinas,Leandro,,,normal,RSSSF
+2004-0030,Palmas,Joãozinho,26,,normal,RSSSF
+2004-0030,Tocantins Miracema,Chupinha,70,,normal,RSSSF
+2004-0031,Palmas,Núbio,12,,normal,RSSSF
+2004-0031,Palmas,Bugrão,69,,normal,RSSSF
+2004-0032,Interporto,Claudinho,,,normal,RSSSF
+2004-0032,Interporto,Creomar,,,normal,RSSSF
+2004-0032,Interporto,Sampaio,,,normal,RSSSF
+2004-0032,Interporto,Taúgo,,,normal,RSSSF
+2004-0033,Araguaína,Wrias,,,normal,RSSSF
+2004-0033,Tocantinópolis,Wagner,,,normal,RSSSF
+2004-0034,Gurupi,Daniel Lopes,50,,normal,RSSSF
+2004-0034,Gurupi,Diógenes,68,,normal,RSSSF
+2004-0034,Tocantins Miracema,Ronaldo,51,,penalti,RSSSF
+2004-0034,Tocantins Miracema,Marcelo,87,,normal,RSSSF
+2004-0035,Intercap,Vinícius,1,,normal,RSSSF
+2004-0035,Intercap,Lourival,6,,normal,RSSSF
+2004-0035,Intercap,Lourival,15,,normal,RSSSF
+2004-0035,Intercap,Vivaldo,69,,penalti,RSSSF
+2004-0035,Intercap,Toni,90,1,normal,RSSSF
+2004-0036,Tocantins-TO,Elias,13,,normal,RSSSF
+2004-0036,Tocantins-TO,Giba,61,,normal,RSSSF
+2004-0036,Tocantins-TO,Giba,67,,normal,RSSSF
+2004-0036,Tocantinópolis,Douglas/OG,1,,normal,RSSSF
+2004-0036,Tocantinópolis,Wagner,17,,normal,RSSSF
+2004-0036,Tocantinópolis,Mael,33,,normal,RSSSF
+2004-0036,Tocantinópolis,Mael,40,,normal,RSSSF
+2004-0036,Tocantinópolis,Mael,56,,normal,RSSSF
+2004-0036,Tocantinópolis,Rubão,89,,normal,RSSSF
+2004-0037,Palmas,Ferdinando,50,,normal,RSSSF
+2004-0037,Palmas,Marraquete,76,,normal,RSSSF
+2004-0037,Gurupi,Tozim,35,,normal,RSSSF
+2004-0038,Intercap,Lourival,,,normal,RSSSF
+2004-0038,Intercap,Lourival,,,normal,RSSSF
+2004-0038,Araguaína,Gelo,,,normal,RSSSF
+2004-0038,Araguaína,Dinho,,,normal,RSSSF
+2004-0038,Araguaína,Anilton,,,normal,RSSSF
+2004-0039,Colinas,Leyslan,,,normal,RSSSF
+2004-0039,Colinas,Ricardo,,,normal,RSSSF
+2004-0041,Gurupi,Janaí,,,normal,RSSSF
+2004-0041,Gurupi,Daniel Gibi,,,normal,RSSSF
+2004-0041,Colinas,Rafael,,,normal,RSSSF
+2004-0041,Colinas,Amarildo,,,normal,RSSSF
+2004-0041,Colinas,Ricardo,,,normal,RSSSF
+2004-0042,Araguaína,Dinho,,,normal,RSSSF
+2004-0042,Araguaína,Wrias,,,normal,RSSSF
+2004-0042,Araguaína,Ivo,,,normal,RSSSF
+2004-0042,Araguaína,Jessé,,,normal,RSSSF
+2004-0042,Araguaína,Jessé,,,normal,RSSSF
+2004-0042,Tocantins Miracema,Tiago,,,normal,RSSSF
+2004-0042,Tocantins Miracema,Evandro,,,normal,RSSSF
+2004-0043,Tocantinópolis,Ronaldo,64,,normal,RSSSF
+2004-0043,Tocantinópolis,Ronaldo,86,,normal,RSSSF
+2004-0044,Intercap,Lourival,,,normal,RSSSF
+2004-0046,Colinas,Anderson,12,,normal,RSSSF
+2004-0047,Araguaína,Wrias,65,,normal,RSSSF
+2004-0047,Palmas,Joãozinho,53,,normal,RSSSF
+2004-0049,Palmas,Edson Bugrão,33,,normal,RSSSF
+2004-0049,Palmas,Moacri,66,,normal,RSSSF
+2004-0049,Palmas,Joãozinho,68,,normal,RSSSF
+2004-0049,Palmas,Ferdinando,74,,penalti,RSSSF
+2004-0050,Tocantinópolis,Gilmar,90,2,normal,RSSSF
+2004-0050,Palmas,Rubão/OG,51,,normal,RSSSF
+2004-0052,Palmas,Ferdinando,34,,penalti,RSSSF
+2004-0052,Palmas,Ferdinando,69,,penalti,RSSSF
+2004-0053,Colinas,Marcelo Quixabá,,,normal,RSSSF
+2004-0053,Araguaína,Gélo,35,,normal,RSSSF
+2004-0053,Araguaína,Jessé,,,normal,RSSSF
+2004-0053,Araguaína,Jessé,,,normal,RSSSF
+2004-0057,Palmas,Arismar,,,normal,RSSSF
+2004-0057,Palmas,Arismar,,,normal,RSSSF
+2004-0057,Palmas,Sousa,,,normal,RSSSF
+2004-0057,Palmas,Sousa,,,normal,RSSSF
+2004-0057,Palmas,Jócion,,,normal,RSSSF
+2004-0057,Palmas,Bugrão,,,normal,RSSSF
+2004-0057,Palmas,Leandro César,,,normal,RSSSF
+2004-0057,Palmas,Júnior,,,normal,RSSSF
+2004-0058,Araguaína,Assis,67,,normal,RSSSF
+2004-0058,Palmas,Mazinho,60,,normal,RSSSF
+2004-0059,Palmas,Valdo,20,,normal,RSSSF
+2004-0059,Palmas,Arismar,76,,normal,RSSSF
+2005-0001,Colinas,Guel,,,normal,RSSSF
+2005-0001,Colinas,Guel,,,normal,RSSSF
+2005-0001,Colinas,Wilsinho,,,normal,RSSSF
+2005-0002,Alvorada-TO,Sinésio,,,normal,RSSSF
+2005-0002,Alvorada-TO,Sinésio,,,normal,RSSSF
+2005-0002,Alvorada-TO,Sinésio,,,normal,RSSSF
+2005-0002,Interporto,Geovani,,,normal,RSSSF
+2005-0003,Araguaína,Preá,,,normal,RSSSF
+2005-0003,Araguaína,Fernandinho,,,normal,RSSSF
+2005-0003,Araguaína,Éder,,,normal,RSSSF
+2005-0003,Araguaína,Mário,,,normal,RSSSF
+2005-0004,Palmas,Giba,,,normal,RSSSF
+2005-0004,Palmas,Valdo,,,normal,RSSSF
+2005-0004,Gurupi,Hemerson,,,normal,RSSSF
+2005-0004,Gurupi,Valdenor,,,normal,RSSSF
+2005-0005,Intercap,Buiú,,,normal,RSSSF
+2005-0006,Palmas,Joãozinho,,,normal,RSSSF
+2005-0007,Interporto,Alexandre,,,normal,RSSSF
+2005-0007,Tocantins-TO,Renatinho,,,normal,RSSSF
+2005-0008,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0008,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0008,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0008,Tocantinópolis,Tomaz,,,normal,RSSSF
+2005-0009,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0009,Gurupi,Ricardo,,,normal,RSSSF
+2005-0009,Gurupi,Tonzim,,,normal,RSSSF
+2005-0012,Intercap,Vivaldo,,,penalti,RSSSF
+2005-0016,Miracema,Cleriston,,,normal,RSSSF
+2005-0016,Colinas,Wilsinho,,,normal,RSSSF
+2005-0016,Colinas,Thiago,,,normal,RSSSF
+2005-0017,Tocantins-TO,Eudes,,,normal,RSSSF
+2005-0018,Intercap,Vivaldo,,,normal,RSSSF
+2005-0018,Interporto,Guga,,,normal,RSSSF
+2005-0018,Interporto,Eric,,,normal,RSSSF
+2005-0019,Araguaína,Licuri,,,normal,RSSSF
+2005-0020,Gurupi,Tonzin,,,normal,RSSSF
+2005-0020,Gurupi,Tonzin,,,normal,RSSSF
+2005-0020,Gurupi,Hermeson,,,normal,RSSSF
+2005-0020,Gurupi,Heder,,,normal,RSSSF
+2005-0021,Colinas,Leyslan,,,normal,RSSSF
+2005-0022,Tocantins-TO,Eugênio,,,normal,RSSSF
+2005-0022,Intercap,Dorival,,,normal,RSSSF
+2005-0023,Interporto,Guga,,,normal,RSSSF
+2005-0023,Interporto,Erik,,,normal,RSSSF
+2005-0023,Interporto,Alexandre,,,normal,RSSSF
+2005-0023,Miracema,Thiago,,,normal,RSSSF
+2005-0024,Araguaína,Éder,,,normal,RSSSF
+2005-0024,Araguaína,Éder,,,normal,RSSSF
+2005-0024,Araguaína,Marraquete,,,normal,RSSSF
+2005-0024,Araguaína,Licuri,,,normal,RSSSF
+2005-0024,Araguaína,Fernandinho,,,normal,RSSSF
+2005-0025,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0025,Palmas,Joãozinho,,,penalti,RSSSF
+2005-0026,Palmas,Joãozinho,,,normal,RSSSF
+2005-0026,Palmas,Joãozinho,,,normal,RSSSF
+2005-0026,Palmas,Joãozinho,,,normal,RSSSF
+2005-0026,Palmas,Arismar,,,normal,RSSSF
+2005-0026,Palmas,Arismar,,,normal,RSSSF
+2005-0026,Palmas,Arismar,,,normal,RSSSF
+2005-0026,Palmas,Giba,,,normal,RSSSF
+2005-0027,Tocantins-TO,Renatinho,,,penalti,RSSSF
+2005-0027,Tocantins-TO,Evandro,,,normal,RSSSF
+2005-0027,Miracema,Ronaldinho,,,normal,RSSSF
+2005-0029,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0029,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0029,Tocantinópolis,Gélo,,,normal,RSSSF
+2005-0031,Araguaína,Mário,,,normal,RSSSF
+2005-0036,Palmas,Valdo,,,penalti,RSSSF
+2005-0037,Alvorada-TO,Sinésio,,,normal,RSSSF
+2005-0037,Alvorada-TO,Silvanito,,,normal,RSSSF
+2005-0037,Alvorada-TO,Didi,,,normal,RSSSF
+2005-0037,Miracema,Tiago,,,normal,RSSSF
+2005-0037,Miracema,Marabá,,,normal,RSSSF
+2005-0037,Miracema,Ronaldinho,,,normal,RSSSF
+2005-0038,Tocantins-TO,Renatinho,,,penalti,RSSSF
+2005-0038,Tocantinópolis,Wágner,,,normal,RSSSF
+2005-0039,Araguaína,Éder,,,normal,RSSSF
+2005-0039,Gurupi,Heder,,,normal,RSSSF
+2005-0040,Colinas,Wilsinho,,,normal,RSSSF
+2005-0040,Colinas,Ânderson,,,normal,RSSSF
+2005-0041,Colinas,Gleydson,,,normal,RSSSF
+2005-0041,Colinas,Wilsinho,,,normal,RSSSF
+2005-0041,Colinas,Gaúcho,,,normal,RSSSF
+2005-0042,Interporto,Lima,,,normal,RSSSF
+2005-0042,Araguaína,Éder,,,normal,RSSSF
+2005-0045,Gurupi,Ricardo,,,normal,RSSSF
+2005-0045,Gurupi,Tonzin,,,normal,RSSSF
+2005-0045,Gurupi,Núbio Júnior,,,normal,RSSSF
+2005-0045,Tocantins-TO,Eudes,,,normal,RSSSF
+2005-0045,Tocantins-TO,Evandro,,,normal,RSSSF
+2005-0049,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0049,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0049,Araguaína,Éder,,,normal,RSSSF
+2005-0050,Gurupi,Heder,,,normal,RSSSF
+2005-0050,Gurupi,Tonzin,,,normal,RSSSF
+2005-0051,Tocantins-TO,Miza,,,normal,RSSSF
+2005-0051,Tocantins-TO,Marksuel,,,normal,RSSSF
+2005-0051,Tocantins-TO,Everaldo,,,normal,RSSSF
+2005-0051,Interporto,Rivanilton,,,normal,RSSSF
+2005-0051,Interporto,Da Silva,,,normal,RSSSF
+2005-0051,Interporto,Lima,,,normal,RSSSF
+2005-0052,Palmas,Kássio,,,normal,RSSSF
+2005-0052,Colinas,Gaúcho,,,normal,RSSSF
+2005-0054,Araguaína,Éder,,,normal,RSSSF
+2005-0054,Araguaína,Éder,,,normal,RSSSF
+2005-0054,Miracema,Thiago,,,normal,RSSSF
+2005-0056,Colinas,Wilsinho,,,normal,RSSSF
+2005-0056,Colinas,Wilsinho,,,normal,RSSSF
+2005-0056,Colinas,Gleydson,,,normal,RSSSF
+2005-0056,Colinas,Jessé,,,normal,RSSSF
+2005-0056,Interporto,Cleber,,,normal,RSSSF
+2005-0056,Interporto,Rivanilton,,,normal,RSSSF
+2005-0057,Miracema,Alex,,,normal,RSSSF
+2005-0057,Tocantinópolis,Mael,,,normal,RSSSF
+2005-0058,Araguaína,Preá,,,normal,RSSSF
+2005-0058,Araguaína,Preá,,,normal,RSSSF
+2005-0058,Araguaína,Éder,,,normal,RSSSF
+2005-0058,Araguaína,Éder,,,normal,RSSSF
+2005-0058,Tocantins-TO,Adeíldo,,,normal,RSSSF
+2005-0059,Gurupi,Tonzin,,,normal,RSSSF
+2005-0059,Gurupi,Tonzin,,,normal,RSSSF
+2005-0059,Gurupi,Hermeson,,,normal,RSSSF
+2005-0059,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0060,Intercap,Vivaldo,,,normal,RSSSF
+2005-0061,Colinas,Vitor,,,normal,RSSSF
+2005-0061,Colinas,Vitor,,,normal,RSSSF
+2005-0061,Colinas,Wilsinho,,,normal,RSSSF
+2005-0061,Colinas,Alex,,,normal,RSSSF
+2005-0061,Colinas,Fábio Canela,,,normal,RSSSF
+2005-0061,Miracema,??,,,normal,RSSSF
+2005-0062,Interporto,Luciano,,,normal,RSSSF
+2005-0062,Interporto,Lima,,,normal,RSSSF
+2005-0062,Interporto,Da Silva,,,normal,RSSSF
+2005-0062,Interporto,Rivanilton,,,normal,RSSSF
+2005-0062,Intercap,Lorival,,,normal,RSSSF
+2005-0062,Intercap,Lorival,,,normal,RSSSF
+2005-0062,Intercap,Ronaldo,,,normal,RSSSF
+2005-0063,Palmas,Sandro,,,normal,RSSSF
+2005-0063,Palmas,Kássio,,,normal,RSSSF
+2005-0066,Palmas,Gílson,,,normal,RSSSF
+2005-0066,Palmas,Valdo,,,normal,RSSSF
+2005-0066,Tocantinópolis,Marquinhos,,,normal,RSSSF
+2005-0068,Araguaína,Mário,,,normal,RSSSF
+2005-0068,Araguaína,Éder,,,normal,RSSSF
+2005-0068,Araguaína,Washington,,,normal,RSSSF
+2005-0068,Araguaína,Preá,,,normal,RSSSF
+2005-0069,Gurupi,Hugo,,,normal,RSSSF
+2005-0069,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0069,Gurupi,Eduardo,,,normal,RSSSF
+2005-0069,Colinas,Gaúcho,,,normal,RSSSF
+2005-0071,Colinas,Gaúcho,,,penalti,RSSSF
+2005-0072,Interporto,Cléber,,,normal,RSSSF
+2005-0073,Miracema,Alexandre,,,normal,RSSSF
+2005-0073,Miracema,Alexandre,,,normal,RSSSF
+2005-0073,Miracema,Renatinho,,,normal,RSSSF
+2005-0073,Tocantins-TO,Everaldo,,,normal,RSSSF
+2005-0073,Tocantins-TO,Eudes,,,normal,RSSSF
+2005-0073,Tocantins-TO,Renatinho,,,normal,RSSSF
+2005-0073,Tocantins-TO,Raphael,,,normal,RSSSF
+2005-0074,Alvorada-TO,Dione,,,normal,RSSSF
+2005-0074,Palmas,Moacri,,,normal,RSSSF
+2005-0074,Palmas,Rafael Silva,,,normal,RSSSF
+2005-0075,Araguaína,Licuri,,,normal,RSSSF
+2005-0075,Araguaína,Licuri,,,normal,RSSSF
+2005-0075,Araguaína,Éder,,,normal,RSSSF
+2005-0075,Araguaína,Éder,,,normal,RSSSF
+2005-0075,Araguaína,Preá,,,normal,RSSSF
+2005-0075,Araguaína,Washington,,,normal,RSSSF
+2005-0076,Palmas,Joãozinho,,,normal,RSSSF
+2005-0076,Palmas,Marcelo Goianira,,,normal,RSSSF
+2005-0076,Palmas,Moacri,,,normal,RSSSF
+2005-0076,Tocantins-TO,Everaldo,,,penalti,RSSSF
+2005-0077,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0077,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0077,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0077,Gurupi,Tonzin,,,normal,RSSSF
+2005-0077,Gurupi,Jailson,,,normal,RSSSF
+2005-0077,Gurupi,Kelber,,,normal,RSSSF
+2005-0078,Interporto,Alexandre,,,normal,RSSSF
+2005-0079,Colinas,Marcone,,,normal,RSSSF
+2005-0082,Interporto,Gabriel,,,normal,RSSSF
+2005-0082,Palmas,Gil Bala,,,normal,RSSSF
+2005-0082,Palmas,Arismar,,,normal,RSSSF
+2005-0085,Araguaína,Mário,,,normal,RSSSF
+2005-0087,Interporto,Lima,,,normal,RSSSF
+2005-0087,Interporto,Da Silva,,,normal,RSSSF
+2005-0089,Palmas,Gil Bala,,,normal,RSSSF
+2005-0089,Palmas,Gil Bala,,,normal,RSSSF
+2005-0089,Palmas,Jardel,,,normal,RSSSF
+2005-0089,Palmas,Marcelo Goianira,,,normal,RSSSF
+2005-0089,Palmas,Joãozinho,,,normal,RSSSF
+2005-0089,Palmas,Neuran,,,normal,RSSSF
+2005-0089,Miracema,Juninho,,,normal,RSSSF
+2005-0089,Miracema,Sandro,,,penalti,RSSSF
+2005-0091,Colinas,Gaúcho,,,penalti,RSSSF
+2005-0092,Gurupi,Tonzim,,,normal,RSSSF
+2005-0092,Araguaína,Éder,2,,normal,RSSSF
+2005-0092,Araguaína,Éder,1,,penalti,RSSSF
+2005-0092,Araguaína,Wellington,,,normal,RSSSF
+2005-0092,Araguaína,Francisco Ivo,,,normal,RSSSF
+2005-0093,Colinas,Wilsinho,,,penalti,RSSSF
+2005-0093,Colinas,Guel,,,normal,RSSSF
+2005-0093,Gurupi,Leandro,,,normal,RSSSF
+2005-0093,Gurupi,Tonzim,,,normal,RSSSF
+2005-0095,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0095,Gurupi,Tonzim,,,normal,RSSSF
+2005-0095,Palmas,Joãozinho,,,penalti,RSSSF
+2005-0096,Colinas,Gleydson,,,normal,RSSSF
+2005-0096,Colinas,Anderson,,,normal,RSSSF
+2005-0096,Colinas,Jessé,,,normal,RSSSF
+2005-0096,Araguaína,Arthur,,,normal,RSSSF
+2005-0096,Araguaína,Éder,,,normal,RSSSF
+2005-0097,Araguaína,Guará,,,normal,RSSSF
+2005-0098,Palmas,Gílson,,,normal,RSSSF
+2005-0098,Palmas,Gílson,,,normal,RSSSF
+2005-0098,Palmas,Marcelo Goianira,,,normal,RSSSF
+2005-0098,Palmas,Arismar,,,normal,RSSSF
+2005-0099,Palmas,Rogério,,,normal,RSSSF
+2005-0099,Araguaína,Ivo,,,normal,RSSSF
+2005-0099,Araguaína,Mazinho,,,normal,RSSSF
+2005-0101,Colinas,Wilsinho,,,normal,RSSSF
+2005-0101,Colinas,Alan,,,normal,RSSSF
+2005-0102,Araguaína,Joanito,,,normal,RSSSF
+2005-0102,Araguaína,Joanito,,,normal,RSSSF
+2005-0102,Gurupi,Kelber,,,normal,RSSSF
+2005-0102,Gurupi,Kelber,,,normal,RSSSF
+2005-0102,Gurupi,Daniel Gibi,,,normal,RSSSF
+2005-0102,Gurupi,Heder,,,normal,RSSSF
+2005-0103,Araguaína,Éder,,,normal,RSSSF
+2005-0103,Araguaína,Tita,,,normal,RSSSF
+2005-0103,Colinas,Gleydson,,,normal,RSSSF
+2005-0103,Colinas,Leonardo,,,normal,RSSSF
+2005-0104,Colinas,Fábio Canela,,,normal,RSSSF
+2005-0104,Colinas,Wilsinho,,,penalti,RSSSF
+2005-0104,Araguaína,Éder,,,normal,RSSSF
+2009-0001,Araguaína,Mauricio,25,,normal,RSSSF
+2009-0001,Araguaína,Godói,42,,normal,RSSSF
+2009-0004,Tocantins-TO,Bruno,45,1,normal,RSSSF
+2009-0004,Tocantins-TO,Martoni,47,,normal,RSSSF
+2009-0004,Gurupi,Alisson,33,,normal,RSSSF
+2009-0004,Gurupi,Alisson,38,,normal,RSSSF
+2009-0004,Gurupi,Paulo,73,,normal,RSSSF
+2009-0004,Gurupi,Rodrigo,82,,normal,RSSSF
+2009-0004,Gurupi,Rodrigo,89,,normal,RSSSF
+2009-0011,Juventude-TO,Warley,15,,normal,RSSSF
+2009-0011,Juventude-TO,Warley,50,,normal,RSSSF
+2009-0011,Juventude-TO,Biocione,87,,normal,RSSSF
+2009-0011,Kaburé,Ricardo,40,,normal,RSSSF
+2009-0012,Araguaína,Mauricinho,,,normal,RSSSF
+2009-0012,Araguaína,Mauricinho,,,normal,RSSSF
+2009-0012,Araguaína,Ernando,,,normal,RSSSF
+2009-0012,Araguaína,Andrezinho,,,normal,RSSSF
+2009-0012,Araguaína,Dieguinho,,,normal,RSSSF
+2009-0017,Tubarão-TO,Layslan,49,,normal,RSSSF
+2009-0017,Tubarão-TO,Jocion,72,,normal,RSSSF
+2009-0018,Gurupi,Héder,61,,normal,RSSSF
+2009-0018,Palmas,Éderson,66,,normal,RSSSF
+2009-0020,Paraíso,Oliveira,43,,normal,RSSSF
+2009-0020,Paraíso,Leandro Fonseca,53,,normal,RSSSF
+2009-0020,Paraíso,Araújo,60,,normal,RSSSF
+2009-0020,Paraíso,Vivaldo,76,,normal,RSSSF
+2009-0022,Tubarão-TO,Niltinho,9,,normal,RSSSF
+2009-0022,Tubarão-TO,Niltinho,23,,normal,RSSSF
+2009-0022,Tubarão-TO,Israel,72,,normal,RSSSF
+2009-0024,Palmas,Lucca,16,,normal,RSSSF
+2009-0024,Palmas,Lucca,30,,normal,RSSSF
+2009-0024,Palmas,Éderson,78,,normal,RSSSF
+2009-0024,Tocantins-TO,Martoni,37,,penalti,RSSSF
+2009-0025,Tocantinópolis,Mateus,5,,normal,RSSSF
+2009-0025,Tocantinópolis,Rocha,44,,normal,RSSSF
+2009-0025,Gurupi,Jales,33,,normal,RSSSF
+2009-0031,Juventude-TO,Warley,1,,normal,RSSSF
+2009-0031,Juventude-TO,Warley,58,,normal,RSSSF
+2009-0031,Juventude-TO,Niltinho Goiano,43,,normal,RSSSF
+2009-0031,Tocantins-TO,Rêmulo,70,,normal,RSSSF
+2009-0033,Araguaína,Mauricinho,8,,normal,RSSSF
+2009-0033,Araguaína,Mauricinho,27,,normal,RSSSF
+2009-0033,Araguaína,Fernando,71,,normal,RSSSF
+2009-0035,Paraíso,Ricardo,78,,normal,RSSSF
+2009-0036,Tubarão-TO,Israel,22,,normal,RSSSF
+2009-0036,Tubarão-TO,Renan,54,,normal,RSSSF
+2009-0036,Tubarão-TO,Niltinho,57,,normal,RSSSF
+2009-0036,Paraíso,Oliveira,9,,normal,RSSSF
+2009-0036,Paraíso,Oliveira,10,,normal,RSSSF
+2009-0036,Paraíso,Oliveira,34,,normal,RSSSF
+2009-0037,Palmas,Lucca,26,,normal,RSSSF
+2009-0040,Tocantins-TO,Bruno Moreira,53,,normal,RSSSF
+2009-0040,Araguaína,Mauricinho,82,,normal,RSSSF
+2009-0043,Araguaína,Mauricinho,32,,normal,RSSSF
+2009-0043,Araguaína,Mauricinho,73,,normal,RSSSF
+2009-0043,Araguaína,Fernando Gabriel,76,,normal,RSSSF
+2009-0043,Kaburé,Thiago,9,,normal,RSSSF
+2009-0051,Juventude-TO,Jáder,11,,normal,RSSSF
+2009-0054,Tubarão-TO,Israel,68,,normal,RSSSF
+2009-0054,Tubarão-TO,Jocion,80,,normal,RSSSF
+2009-0054,Palmas,Lucca,81,,normal,RSSSF
+2009-0054,Palmas,Lucca,85,,normal,RSSSF
+2009-0057,Araguaína,Marcinho,45,,penalti,RSSSF
+2009-0058,Gurupi,Hevandro,6,,normal,RSSSF
+2009-0058,Gurupi,Rbson,90,2,normal,RSSSF
+2009-0058,Tubarão-TO,Niltinho,15,,normal,RSSSF
+2009-0060,Kaburé,Galizé,45,,normal,RSSSF
+2009-0060,Kaburé,Thiaguinho Bahia,57,,normal,RSSSF
+2009-0060,Kaburé,Rafael,78,,normal,RSSSF
+2009-0060,Juventude-TO,Cleidson,61,,normal,RSSSF
+2009-0060,Juventude-TO,Cleidson,83,,normal,RSSSF
+2009-0060,Juventude-TO,Warley,71,,normal,RSSSF
+2009-0060,Juventude-TO,Diego,81,,normal,RSSSF
+2009-0060,Juventude-TO,Jáder,89,,normal,RSSSF
+2009-0065,Tocantins-TO,Bruno,15,,normal,RSSSF
+2009-0065,Kaburé,Tiago,31,,normal,RSSSF
+2009-0066,Tubarão-TO,Israel,42,,normal,RSSSF
+2009-0066,Tubarão-TO,Jocion,45,1,normal,RSSSF
+2009-0066,Tubarão-TO,Jocion,78,,penalti,RSSSF
+2009-0066,Tubarão-TO,Weslei,87,,normal,RSSSF
+2009-0066,Kaburé,Renato Xavier,84,,normal,RSSSF
+2009-0068,Gurupi,Matera,9,,normal,RSSSF
+2009-0068,Gurupi,Matera,35,,normal,RSSSF
+2009-0068,Gurupi,Romarino,45,2,normal,RSSSF
+2009-0068,Gurupi,Wilis,73,,normal,RSSSF
+2009-0069,Palmas,Lucca,44,,normal,RSSSF
+2009-0069,Palmas,Lucca,54,,normal,RSSSF
+2009-0069,Palmas,Demir,50,,normal,RSSSF
+2009-0069,Palmas,Demir,63,,normal,RSSSF
+2009-0069,Palmas,Demir,83,,normal,RSSSF
+2009-0069,Palmas,Diogo,89,,normal,RSSSF
+2009-0070,Paraíso,Alisson,27,,penalti,RSSSF
+2009-0070,Araguaína,Fernando Gabriel,47,,normal,RSSSF
+2009-0070,Araguaína,Cleiton,51,,normal,RSSSF
+2009-0080,Palmas,Valença,12,,normal,RSSSF
+2009-0080,Palmas,Buiu,65,,normal,RSSSF
+2009-0080,Palmas,Buiu,68,,normal,RSSSF
+2009-0080,Palmas,Lucca,90,2,normal,RSSSF
+2009-0080,Araguaína,Cris,77,,normal,RSSSF
+2009-0081,Palmas,Buiu,68,,normal,RSSSF
+2009-0081,Juventude-TO,Niltinho,44,,normal,RSSSF
+2009-0081,Juventude-TO,Niltinho,60,,normal,RSSSF
+2009-0081,Juventude-TO,Warley,56,,normal,RSSSF
+2009-0083,Gurupi,Ramon,2,,normal,RSSSF
+2009-0083,Gurupi,Rodrigo Ayres,12,,normal,RSSSF
+2009-0083,Gurupi,Rodrigo Ayres,80,,normal,RSSSF
+2009-0083,Gurupi,Rodrigo Ayres,86,,normal,RSSSF
+2009-0083,Gurupi,Alisson,75,,normal,RSSSF
+2009-0083,Kaburé,Douglas,40,,normal,RSSSF
+2009-0084,Araguaína,Sandro Goiano,32,,normal,RSSSF
+2009-0084,Araguaína,Fernando,90,1,normal,RSSSF
+2009-0084,Tocantins-TO,Dudu,19,,normal,RSSSF
+2009-0084,Tocantins-TO,Carlinhos,40,,normal,RSSSF
+2009-0085,Paraíso,Oliveira,38,,normal,RSSSF
+2009-0085,Tubarão-TO,Israel,10,,normal,RSSSF
+2009-0085,Tubarão-TO,Israel,70,,penalti,RSSSF
+2009-0091,Tocantinópolis,Rocha,9,,normal,RSSSF
+2009-0091,Araguaína,Marquinhos,47,,normal,RSSSF
+2009-0091,Araguaína,Cristiano,90,,contra,RSSSF
+2009-0098,Gurupi,Androvane,25,,penalti,RSSSF
+2009-0098,Gurupi,Androvane,32,,normal,RSSSF
+2009-0098,Gurupi,Paulo Roberto,87,,normal,RSSSF
+2009-0098,Araguaína,Rondineli,49,,normal,RSSSF
+2009-0099,Araguaína,Fernando,,,normal,RSSSF
+2009-0099,Araguaína,Fernando Gabriel,18,,normal,RSSSF
+2009-0099,Araguaína,?,,,normal,RSSSF
+2009-0099,Araguaína,Sandro Goiano,20,,normal,RSSSF
+2009-0099,Gurupi,Aldrovane,80,,normal,RSSSF
+2009-0099,Gurupi,Aldrovane,87,,normal,RSSSF
+2009-0100,Palmas,Leandro Cesar,35,,normal,RSSSF
+2009-0100,Palmas,Lucca,90,7,normal,RSSSF
+2009-0100,Tubarão-TO,Israel,40,,normal,RSSSF
+2009-0101,Palmas,Lucca,15,,penalti,RSSSF
+2009-0101,Araguaína,Mauricinho,69,,penalti,RSSSF
+2009-0102,Araguaína,Fernando Gabriel,17,,penalti,RSSSF
+2009-0102,Araguaína,Mauricinho,83,,penalti,RSSSF
+2009-0102,Palmas,Lucca,58,,penalti,RSSSF
+2009-0102,Palmas,Júnior,90,13,normal,RSSSF
+2010-0041,Araguaína,Mauricinho,,,normal,RSSSF
+2010-0042,Gurupi,Everton,,,normal,RSSSF
+2010-0042,Gurupi,Everton,,,normal,RSSSF
+2010-0042,Gurupi,China,,,normal,RSSSF
+2010-0042,Araguaína,Dieguinho,,,normal,RSSSF
+2011-0041,Interporto,Giba,4,,normal,RSSSF
+2011-0041,Gurupi,Héder,44,,normal,RSSSF
+2011-0041,Gurupi,Alberto,62,,normal,RSSSF
+2011-0042,Interporto,Ricardo Urubu,54,,normal,RSSSF
+2013-0023,Tocantinópolis,Bill,,,normal,RSSSF
+2013-0023,Tocantinópolis,Bill,,,normal,RSSSF
+2013-0023,Tocantinópolis,Fabinho,,,normal,RSSSF
+2013-0023,Tocantins-TO,Renatinho,,,normal,RSSSF
+2013-0023,Tocantins-TO,Renatinho,,,normal,RSSSF
+2013-0023,Tocantins-TO,Jocion,,,normal,RSSSF
+2013-0024,Interporto,Edson Sá,,,normal,RSSSF
+2013-0025,Tocantinópolis,Yanzinho,73,,normal,RSSSF
+2013-0025,Tocantinópolis,Fabinho,75,,normal,RSSSF
+2013-0026,Guaraí,Marabá,42,,normal,RSSSF
+2013-0026,Guaraí,Pelezinho,60,,normal,RSSSF
+2013-0026,Colinas,Vanilson,68,,normal,RSSSF
+2013-0027,Gurupi,Heder,22,,normal,RSSSF
+2013-0027,Gurupi,Thiago Campos,58,,normal,RSSSF
+2013-0028,Palmas,Rafamar,23,,normal,RSSSF
+2013-0029,Gurupi,Fernando,12,,normal,RSSSF
+2013-0029,Interporto,Éverson,33,,normal,RSSSF
+2013-0029,Interporto,Fábio Bala,63,,normal,RSSSF
+2013-0029,Interporto,Isac,68,,normal,RSSSF
+2013-0031,Guaraí,Armando Recife,79,,normal,RSSSF
+2013-0031,Tocantinópolis,Gerbs,52,,normal,RSSSF
+2013-0032,Araguaína,Jeferson Tavares,2,,normal,RSSSF
+2013-0032,Palmas,Narcisio,38,,normal,RSSSF
+2013-0034,Palmas,Narcísio,30,,normal,RSSSF
+2013-0034,Palmas,Diogo,89,,normal,RSSSF
+2013-0034,Guaraí,Alisson,82,,normal,RSSSF
+2013-0035,Gurupi,Heder,34,,normal,RSSSF
+2013-0035,Gurupi,Heder,48,,normal,RSSSF
+2013-0035,Gurupi,Ricardo Urubu,60,,normal,RSSSF
+2013-0035,Gurupi,Leonardo,84,,normal,RSSSF
+2013-0035,Araguaína,Vinicius,44,,normal,RSSSF
+2013-0036,Tocantinópolis,Bill,27,,normal,RSSSF
+2013-0036,Interporto,Edson Sá,8,,normal,RSSSF
+2013-0036,Interporto,Araújo,38,,normal,RSSSF
+2013-0037,Interporto,Marcos Paulo,18,,normal,RSSSF
+2013-0037,Interporto,Romério,88,,normal,RSSSF
+2013-0039,Palmas,Nona,66,,normal,RSSSF
+2013-0040,Tocantinópolis,Mikael,10,,normal,RSSSF
+2013-0040,Tocantinópolis,Fabinho,45,,normal,RSSSF
+2013-0040,Colinas,Vanilson,50,,normal,RSSSF
+2013-0041,Guaraí,Marabá,53,,normal,RSSSF
+2013-0042,Colinas,Rafael,63,,normal,RSSSF
+2013-0043,Araguaína,Zezé,35,,normal,RSSSF
+2013-0043,Araguaína,Jeferson Tavares,68,,normal,RSSSF
+2013-0043,Araguaína,Jeferson Tavares,90,4,normal,RSSSF
+2013-0043,Tocantins-TO,Juninho,47,,normal,RSSSF
+2013-0044,Palmas,Narcisio,21,,normal,RSSSF
+2013-0044,Palmas,André Leonel,85,,normal,RSSSF
+2013-0045,Interporto,Thiago,14,,normal,RSSSF
+2013-0045,Interporto,Thiago,55,,normal,RSSSF
+2013-0045,Interporto,Marcos Paulo,22,,normal,RSSSF
+2013-0045,Interporto,Marcos Paulo,28,,normal,RSSSF
+2013-0045,Interporto,Marcos Paulo,54,,normal,RSSSF
+2013-0045,Interporto,Fábio Bala,60,,normal,RSSSF
+2013-0045,Araguaína,Zezé,8,,normal,RSSSF
+2013-0045,Araguaína,Kilzer,84,,normal,RSSSF
+2013-0046,Tocantins-TO,Jocion,20,,normal,RSSSF
+2013-0046,Tocantins-TO,Jocion,22,,normal,RSSSF
+2013-0046,Tocantins-TO,Renê,61,,normal,RSSSF
+2013-0046,Guaraí,Djair,67,,normal,RSSSF
+2013-0047,Gurupi,Lourival,57,,normal,RSSSF
+2013-0047,Gurupi,Lourival,85,,normal,RSSSF
+2013-0047,Gurupi,Ricardo Urubu,78,,normal,RSSSF
+2013-0049,Interporto,Fábio Bala,71,,normal,RSSSF
+2013-0049,Interporto,Edenilson,80,,normal,RSSSF
+2013-0051,Gurupi,Lourival,72,,normal,RSSSF
+2013-0051,Gurupi,Lourival,88,,normal,RSSSF
+2013-0052,Interporto,Fábio Bala,16,,normal,RSSSF
+2013-0052,Interporto,Fábio Bala,72,,normal,RSSSF
+2013-0052,Interporto,Marcos Paulo,84,,normal,RSSSF
+2013-0052,Palmas,André Leonel,9,,normal,RSSSF
+2013-0052,Palmas,André Leonel,44,,normal,RSSSF
+2013-0052,Palmas,André Leonel,70,,normal,RSSSF
+2013-0053,Tocantinópolis,Fabinho,5,,normal,RSSSF
+2013-0053,Tocantinópolis,Yanzinho,68,,normal,RSSSF
+2013-0054,Araguaína,Ederson,7,,normal,RSSSF
+2013-0054,Araguaína,Ederson,39,,normal,RSSSF
+2013-0054,Colinas,Ricardo Colina,35,,normal,RSSSF
+2013-0056,Palmas,Jonathan,47,,normal,RSSSF
+2013-0056,Palmas,Rafamar,78,,normal,RSSSF
+2013-0059,Gurupi,Lúcio,11,,normal,RSSSF
+2013-0059,Palmas,Nona,43,,normal,RSSSF
+2013-0060,Palmas,André Leonel,22,,normal,RSSSF
+2013-0060,Palmas,André Leonel,60,,penalti,RSSSF
+2013-0060,Gurupi,Lourival,6,,normal,RSSSF
+2013-0060,Gurupi,Lourival,88,,normal,RSSSF
+2013-0060,Gurupi,Lúcio,76,,normal,RSSSF
+2013-0061,Gurupi,Lúcio Bala,7,,normal,RSSSF
+2013-0061,Interporto,Éverson,58,,normal,RSSSF
+2013-0062,Interporto,Fábio Bala,74,,normal,RSSSF
+2014-0001,Gurupi,Fernando,63,,normal,RSSSF
+2014-0002,Palmas,Rubens,53,,normal,RSSSF
+2014-0002,Palmas,Régis Wenzel,54,,normal,RSSSF
+2014-0002,Araguaína,Léo Mineiro,40,,normal,RSSSF
+2014-0002,Araguaína,Luan,90,1,normal,RSSSF
+2014-0004,Tocantinópolis,Têti,57,,normal,RSSSF
+2014-0005,Interporto,Marcos Paulo,3,,penalti,RSSSF
+2014-0006,Guaraí,Rafael Gago,58,,normal,RSSSF
+2014-0006,Palmas,Claudio André,47,,normal,RSSSF
+2014-0006,Palmas,Kelson,62,,normal,RSSSF
+2014-0007,Gurupi,Hemerson,43,,normal,RSSSF
+2014-0007,Gurupi,Helder,51,,normal,RSSSF
+2014-0007,Gurupi,Jocion,70,,normal,RSSSF
+2014-0009,Colinas,Evair,,,normal,RSSSF
+2014-0009,Colinas,Rafael,20,,normal,RSSSF
+2014-0009,Tocantinópolis,Têti,35,,normal,RSSSF
+2014-0009,Tocantinópolis,Têti,38,,normal,RSSSF
+2014-0009,Tocantinópolis,Têti,45,,normal,RSSSF
+2014-0009,Tocantinópolis,Têti,72,,normal,RSSSF
+2014-0009,Tocantinópolis,Têti,82,,normal,RSSSF
+2014-0009,Tocantinópolis,Filho,41,,normal,RSSSF
+2014-0010,Palmas,Rubens,45,7,penalti,RSSSF
+2014-0010,Palmas,Régis Wenzel,63,,normal,RSSSF
+2014-0011,Araguaína,Matheus,18,,normal,RSSSF
+2014-0011,Araguaína,Léo Mineiro,42,,normal,RSSSF
+2014-0012,Tocantins Miracema,Alan,49,,normal,RSSSF
+2014-0012,Interporto,Marcos Paulo,10,,normal,RSSSF
+2014-0012,Interporto,Lourival,16,,normal,RSSSF
+2014-0012,Interporto,Lourival,41,,normal,RSSSF
+2014-0012,Interporto,Fábio Bala,66,,normal,RSSSF
+2014-0014,Gurupi,Fernando,13,,normal,RSSSF
+2014-0014,Gurupi,Helder,24,,normal,RSSSF
+2014-0014,Gurupi,Helder,47,,normal,RSSSF
+2014-0014,Gurupi,Neguinho,79,,normal,RSSSF
+2014-0014,Colinas,Evair,40,,normal,RSSSF
+2014-0015,Tocantinópolis,Nildo Junior,12,,normal,RSSSF
+2014-0015,Tocantinópolis,Nildo Junior,63,,normal,RSSSF
+2014-0015,Tocantinópolis,Têti,45,2,normal,RSSSF
+2014-0015,Palmas,André Leonel,55,,normal,RSSSF
+2014-0015,Palmas,André Leonel,90,5,normal,RSSSF
+2014-0016,Tocantins Miracema,Alan,42,,normal,RSSSF
+2014-0016,Tocantins Miracema,Samuel,79,,normal,RSSSF
+2014-0017,Guaraí,Stanley,18,,normal,RSSSF
+2014-0017,Guaraí,Stanley,61,,normal,RSSSF
+2014-0018,Gurupi,Helder,23,,normal,RSSSF
+2014-0018,Gurupi,Fernando,75,,normal,RSSSF
+2014-0018,Gurupi,Wellington,88,,normal,RSSSF
+2014-0018,Tocantinópolis,Leomar,83,,normal,RSSSF
+2014-0018,Tocantinópolis,Yan,85,,normal,RSSSF
+2014-0019,Colinas,Leivan,45,4,normal,RSSSF
+2014-0019,Colinas,Evair,51,,normal,RSSSF
+2014-0019,Palmas,Claudio André,45,1,normal,RSSSF
+2014-0019,Palmas,André Leonel,55,,normal,RSSSF
+2014-0020,Interporto,Rodrigo,4,,normal,RSSSF
+2014-0020,Interporto,Lourival,54,,normal,RSSSF
+2014-0020,Interporto,Lourival,90,,normal,RSSSF
+2014-0021,Gurupi,Wellington,33,,normal,RSSSF
+2014-0021,Gurupi,Uranio,45,,normal,RSSSF
+2014-0021,Gurupi,Heder Alves,78,,normal,RSSSF
+2014-0021,Guaraí,Kassio,77,,normal,RSSSF
+2014-0022,Palmas,Rubens,48,,normal,RSSSF
+2014-0023,Colinas,Mário Júnior,26,,normal,RSSSF
+2014-0023,Colinas,Rafael,90,,normal,RSSSF
+2014-0023,Araguaína,Chocolate,3,,normal,RSSSF
+2014-0023,Araguaína,Manoel,88,,normal,RSSSF
+2014-0024,Tocantinópolis,Têti,42,,normal,RSSSF
+2014-0024,Tocantinópolis,Têti,71,,normal,RSSSF
+2014-0024,Tocantinópolis,Leomar,55,,normal,RSSSF
+2014-0024,Tocantinópolis,Renatinho,57,,normal,RSSSF
+2014-0024,Tocantins Miracema,Yuri,83,,normal,RSSSF
+2014-0025,Interporto,Lourival,19,,normal,RSSSF
+2014-0025,Gurupi,Wellington,24,,normal,RSSSF
+2014-0025,Gurupi,Fernando,76,,normal,RSSSF
+2014-0026,Colinas,Mário Júnior,8,,normal,RSSSF
+2014-0026,Colinas,Rodrigo Augusto,31,,normal,RSSSF
+2014-0026,Colinas,Rodrigo Augusto,40,,normal,RSSSF
+2014-0027,Araguaína,Felipe da Maia,49,,normal,RSSSF
+2014-0027,Araguaína,Gean,78,,normal,RSSSF
+2014-0027,Tocantinópolis,Geovani,2,,normal,RSSSF
+2014-0027,Tocantinópolis,Renatinho,44,,normal,RSSSF
+2014-0027,Tocantinópolis,Leomar,57,,normal,RSSSF
+2014-0028,Tocantins Miracema,Cledir,6,,normal,RSSSF
+2014-0028,Tocantins Miracema,Chocolate,50,,normal,RSSSF
+2014-0028,Palmas,Rubens,20,,normal,RSSSF
+2014-0028,Palmas,André Leonel,78,,normal,RSSSF
+2014-0029,Guaraí,Juninho,83,,normal,RSSSF
+2014-0029,Tocantinópolis,Gênesis,73,,normal,RSSSF
+2014-0030,Araguaína,Darlan,41,,normal,RSSSF
+2014-0030,Araguaína,Jean,90,2,normal,RSSSF
+2014-0030,Palmas,André Leonel,23,,normal,RSSSF
+2014-0030,Palmas,Régis Wenzel,33,,normal,RSSSF
+2014-0031,Tocantins Miracema,Whatthimen,64,,normal,RSSSF
+2014-0032,Interporto,Gil Mineiro,22,,normal,RSSSF
+2014-0032,Interporto,Gil Mineiro,68,,normal,RSSSF
+2014-0032,Interporto,Fábio Bala,76,,normal,RSSSF
+2014-0032,Colinas,Mário Júnior,13,,normal,RSSSF
+2014-0033,Interporto,Pedrinho,34,,normal,RSSSF
+2014-0034,Gurupi,Jocion,42,,normal,RSSSF
+2014-0034,Gurupi,Heder Alves,82,,normal,RSSSF
+2014-0034,Araguaína,Manoel Júnior,35,,normal,RSSSF
+2014-0035,Colinas,Rafael,49,,normal,RSSSF
+2014-0035,Colinas,Gil Mineiro,85,,normal,RSSSF
+2014-0035,Tocantins Miracema,Willian Bala,51,,normal,RSSSF
+2014-0035,Tocantins Miracema,Alisson Chupeta,65,,normal,RSSSF
+2014-0036,Gurupi,Wellington,75,,normal,RSSSF
+2014-0036,Palmas,Kelson,40,,normal,RSSSF
+2014-0036,Palmas,Lucas,77,,normal,RSSSF
+2014-0038,Tocantinópolis,Têti,11,,normal,RSSSF
+2014-0038,Tocantinópolis,Têti,66,,normal,RSSSF
+2014-0038,Tocantinópolis,Carlinhos,20,,normal,RSSSF
+2014-0038,Tocantinópolis,Gênesis,69,,normal,RSSSF
+2014-0038,Tocantinópolis,Evaldo,87,,normal,RSSSF
+2014-0038,Colinas,Rodriguinho,75,,falta,RSSSF
+2014-0039,Guaraí,Júnior Lemes,83,,normal,RSSSF
+2014-0039,Araguaína,Manoel Júnior,40,,normal,RSSSF
+2014-0039,Araguaína,Jean,30,,normal,RSSSF
+2014-0040,Guaraí,Kassio,65,,penalti,RSSSF
+2014-0040,Interporto,Gustavo,60,,contra,RSSSF
+2014-0040,Interporto,Eraldo,17,,normal,RSSSF
+2014-0041,Colinas,Rafael Silva,62,,penalti,RSSSF
+2014-0042,Araguaína,Manoel,70,,normal,RSSSF
+2014-0042,Araguaína,Felipe da Maia,84,,normal,RSSSF
+2014-0042,Tocantins Miracema,Jefferson,20,,penalti,RSSSF
+2014-0043,Palmas,André Leonel,15,,normal,RSSSF
+2014-0043,Palmas,Rogerinho,30,,normal,RSSSF
+2014-0043,Tocantinópolis,Nildo Junior,37,,normal,RSSSF
+2014-0043,Tocantinópolis,Gênesis,52,,normal,RSSSF
+2014-0044,Tocantinópolis,Gênesis,37,,normal,RSSSF
+2014-0045,Araguaína,Chocolate,53,,normal,RSSSF
+2014-0047,Palmas,André Leonel,9,,normal,RSSSF
+2014-0047,Palmas,André Leonel,87,,normal,RSSSF
+2014-0047,Palmas,Régis Wenzel,67,,normal,RSSSF
+2014-0047,Palmas,Régis Wenzel,71,,normal,RSSSF
+2014-0047,Palmas,Lúcio Bala,88,,normal,RSSSF
+2014-0047,Colinas,Rafael Silva,42,,normal,RSSSF
+2014-0049,Interporto,Jadão,14,,contra,RSSSF
+2014-0049,Interporto,Marcos Paulo,24,,normal,RSSSF
+2014-0049,Palmas,Regis,,,normal,RSSSF
+2014-0049,Palmas,Carlinhos,59,,normal,RSSSF
+2014-0050,Araguaína,Cacá,,,normal,RSSSF
+2014-0050,Araguaína,Léo Mineiro,9,,penalti,RSSSF
+2014-0051,Tocantins Miracema,Gomes,,,normal,RSSSF
+2014-0051,Tocantins Miracema,Santiago,,,normal,RSSSF
+2014-0051,Tocantins Miracema,Jefferson,44,,normal,RSSSF
+2014-0051,Tocantinópolis,Gênesis,,,normal,RSSSF
+2014-0051,Tocantinópolis,Gênesis,,,normal,RSSSF
+2014-0052,Palmas,Régis Wenzel,4,,normal,RSSSF
+2014-0052,Palmas,Carlinhos,9,,normal,RSSSF
+2014-0052,Palmas,André Leonel,48,,normal,RSSSF
+2014-0052,Palmas,André Leonel,79,,normal,RSSSF
+2014-0053,Palmas,Neuran,13,,normal,RSSSF
+2014-0053,Tocantins Miracema,Santiago,8,,normal,RSSSF
+2014-0053,Tocantins Miracema,Santiago,68,,normal,RSSSF
+2014-0053,Tocantins Miracema,Whatthimen,80,,normal,RSSSF
+2014-0053,Tocantins Miracema,Whatthimen,82,,normal,RSSSF
+2014-0053,Tocantins Miracema,Jefferson,87,,normal,RSSSF
+2014-0055,Gurupi,Emerson,38,,normal,RSSSF
+2014-0055,Gurupi,Neguinho,90,2,normal,RSSSF
+2014-0055,Interporto,Marquinhos,15,,normal,RSSSF
+2014-0056,Colinas,Juliano,,,normal,RSSSF
+2014-0056,Colinas,Juliano,,,normal,RSSSF
+2014-0056,Colinas,Douglinhas,,,normal,RSSSF
+2014-0056,Guaraí,Henrique,,,normal,RSSSF
+2014-0056,Guaraí,Douglinhas,,,contra,RSSSF
+2014-0056,Guaraí,Deusivan ?p,,,normal,RSSSF
+2014-0057,Interporto,Ricardo Urubu,15,,normal,RSSSF
+2014-0057,Interporto,Marcos Paulo,60,,normal,RSSSF
+2014-0059,Gurupi,Wellington,26,,normal,RSSSF
+2014-0059,Interporto,Roger,45,1,normal,RSSSF
+2014-0060,Tocantinópolis,Nildo Junior,33,,normal,RSSSF
+2014-0060,Tocantinópolis,Têti,90,1,normal,RSSSF
+2014-0060,Palmas,André Leonel,83,,normal,RSSSF
+2014-0061,Interporto,Marcos Paulo,82,,normal,RSSSF
+2014-0062,Interporto,Lourival,59,,normal,RSSSF
+2016-0001,Capital FC,Henrique Café,39,,normal,RSSSF
+2016-0002,Paraíso,Hugo,36,,normal,RSSSF
+2016-0002,Paraíso,Tião,46,,normal,RSSSF
+2016-0002,Paraíso,Célio Mata Boi,49,,normal,RSSSF
+2016-0002,Palmas,Caio,49,,normal,RSSSF
+2016-0003,Tocantins Miracema,Palhinha,36,,normal,RSSSF
+2016-0003,Tocantins Miracema,Edycarlos,39,,penalti,RSSSF
+2016-0003,Tocantins Miracema,Edycarlos,75,,normal,RSSSF
+2016-0003,Araguaína,Kássio,18,,normal,RSSSF
+2016-0003,Araguaína,Leto,50,,normal,RSSSF
+2016-0005,Araguaína,Willian,75,,penalti,RSSSF
+2016-0006,Palmas,Caio,51,,normal,RSSSF
+2016-0006,Capital FC,Patrick,46,,normal,RSSSF
+2016-0006,Capital FC,Patrick,64,,normal,RSSSF
+2016-0006,Capital FC,Patrick,87,,normal,RSSSF
+2016-0007,Tocantinópolis,Sávio,16,,normal,RSSSF
+2016-0007,Tocantinópolis,Renato,81,,normal,RSSSF
+2016-0008,Interporto,Pedrinho,35,,normal,RSSSF
+2016-0008,Tocantins Miracema,Gerbs,11,,normal,RSSSF
+2016-0008,Tocantins Miracema,Gean,23,,normal,RSSSF
+2016-0009,Interporto,Pedrinho,11,,penalti,RSSSF
+2016-0009,Interporto,João Paulo,66,,normal,RSSSF
+2016-0010,Capital FC,Juninho Paulista,69,,normal,RSSSF
+2016-0010,Tocantinópolis,Renato,29,,normal,RSSSF
+2016-0011,Paraíso,Joãozinho,17,,normal,RSSSF
+2016-0012,Gurupi,Wellington Cabeça,35,,normal,RSSSF
+2016-0013,Paraíso,João Grilo,25,,normal,RSSSF
+2016-0013,Paraíso,João Grilo,71,,normal,RSSSF
+2016-0013,Paraíso,André,54,,normal,RSSSF
+2016-0013,Capital FC,Henrique Café,35,,contra,RSSSF
+2016-0014,Interporto,Jaílton,3,,normal,RSSSF
+2016-0014,Interporto,Israel,83,,normal,RSSSF
+2016-0015,Gurupi,Régis Wenzel,57,,normal,RSSSF
+2016-0015,Gurupi,Davi Ceará,66,,normal,RSSSF
+2016-0015,Araguaína,Jorginho,43,,normal,RSSSF
+2016-0015,Araguaína,Jorginho,87,,normal,RSSSF
+2016-0016,Tocantins Miracema,Edycarlos,55,,normal,RSSSF
+2016-0017,Interporto,Israel,9,,normal,RSSSF
+2016-0017,Interporto,Jaílton,51,,normal,RSSSF
+2016-0017,Gurupi,Régis Wenzel,40,,penalti,RSSSF
+2016-0018,Araguaína,Jorginho,47,,penalti,RSSSF
+2016-0018,Araguaína,Caio,90,,normal,RSSSF
+2016-0019,Tocantins Miracema,Edycarlos,10,,normal,RSSSF
+2016-0019,Tocantins Miracema,Edycarlos,77,,normal,RSSSF
+2016-0019,Tocantins Miracema,Palhinha,90,4,normal,RSSSF
+2016-0019,Capital FC,Henrique,35,,normal,RSSSF
+2016-0019,Capital FC,Henrique,62,,normal,RSSSF
+2016-0019,Capital FC,Henrique Café,71,,normal,RSSSF
+2016-0020,Tocantinópolis,Renato,12,,normal,RSSSF
+2016-0020,Tocantinópolis,Pedro Panca,70,,normal,RSSSF
+2016-0021,Interporto,Dentinho,26,,normal,RSSSF
+2016-0022,Gurupi,João Pedro,26,,normal,RSSSF
+2016-0022,Gurupi,Davi Ceará,64,,normal,RSSSF
+2016-0023,Tocantins Miracema,Luiz Bahia,30,,normal,RSSSF
+2016-0023,Tocantins Miracema,Palhinha,50,,normal,RSSSF
+2016-0023,Palmas,Italo,59,,penalti,RSSSF
+2016-0024,Gurupi,Régis Wenzel,35,,normal,RSSSF
+2016-0024,Gurupi,Régis Wenzel,64,,normal,RSSSF
+2016-0024,Tocantins Miracema,Luiz Bahia,82,,normal,RSSSF
+2016-0025,Interporto,Amaral,1,,normal,RSSSF
+2016-0025,Interporto,Marquinhos,61,,normal,RSSSF
+2016-0025,Interporto,João Paulo,76,,normal,RSSSF
+2016-0025,Paraíso,Célio Mata Boi,75,,normal,RSSSF
+2016-0026,Araguaína,Marcos Alagoano,31,,normal,RSSSF
+2016-0026,Capital FC,Ronaldo,52,,penalti,RSSSF
+2016-0027,Palmas,Vaguinho,39,,normal,RSSSF
+2016-0028,Interporto,Rodrigo,74,,normal,RSSSF
+2016-0028,Tocantinópolis,Ueslei,7,,normal,RSSSF
+2016-0029,Gurupi,João Pedro,40,,normal,RSSSF
+2016-0030,Tocantins Miracema,Gean,33,,normal,RSSSF
+2016-0030,Tocantins Miracema,Tedy,90,2,normal,RSSSF
+2016-0031,Palmas,Washington,3,,normal,RSSSF
+2016-0031,Palmas,Grafite,45,4,normal,RSSSF
+2016-0032,Capital FC,Patrick,54,,normal,RSSSF
+2016-0032,Palmas,Jackson,48,,normal,RSSSF
+2016-0033,Tocantins Miracema,Gamarra,25,,normal,RSSSF
+2016-0033,Tocantins Miracema,Léo Mineiro,75,,normal,RSSSF
+2016-0033,Interporto,Dentinho,89,,normal,RSSSF
+2016-0034,Paraíso,João Grilo,55,,normal,RSSSF
+2016-0034,Paraíso,Lourival,80,,normal,RSSSF
+2016-0034,Paraíso,Renatinho,85,,normal,RSSSF
+2016-0034,Araguaína,Batata,3,,normal,RSSSF
+2016-0034,Araguaína,Batata,20,,normal,RSSSF
+2016-0035,Tocantinópolis,Sorriso,63,,normal,RSSSF
+2016-0035,Tocantinópolis,Pedro Panca,83,,normal,RSSSF
+2016-0035,Gurupi,Régis Wenzel,40,,normal,RSSSF
+2016-0036,Araguaína,Joãozinho,25,,normal,RSSSF
+2016-0036,Araguaína,Santos,58,,normal,RSSSF
+2016-0036,Interporto,Renan,11,,normal,RSSSF
+2016-0036,Interporto,Caíque,72,,normal,RSSSF
+2016-0037,Gurupi,Paulo Roberto,10,,normal,RSSSF
+2016-0037,Gurupi,Iran,22,,normal,RSSSF
+2016-0037,Gurupi,Iran,71,,normal,RSSSF
+2016-0037,Palmas,Grafite,6,,normal,RSSSF
+2016-0038,Capital FC,Rodrigo Buiu,89,,normal,RSSSF
+2016-0039,Paraíso,Celio,5,,normal,RSSSF
+2016-0039,Tocantins Miracema,Tedy,3,,normal,RSSSF
+2016-0039,Tocantins Miracema,Peixoto,85,,normal,RSSSF
+2016-0040,Interporto,Marquinhos,,,normal,RSSSF
+2016-0040,Interporto,Pedrinho,6,,normal,RSSSF
+2016-0040,Interporto,João Paulo,18,,normal,RSSSF
+2016-0040,Palmas,Nikolas,,,normal,RSSSF
+2016-0041,Araguaína,Batata,72,,penalti,RSSSF
+2016-0041,Gurupi,Régis Wenzel,19,,normal,RSSSF
+2016-0042,Capital FC,Henrique,65,,normal,RSSSF
+2016-0042,Paraíso,Hugo,38,,normal,RSSSF
+2016-0042,Paraíso,Célio Mata Boi,54,,normal,RSSSF
+2016-0043,Tocantins Miracema,Gean,11,,normal,RSSSF
+2016-0043,Tocantins Miracema,Gamarra,61,,normal,RSSSF
+2016-0043,Tocantins Miracema,Léo Mineiro,70,,normal,RSSSF
+2016-0043,Tocantins Miracema,Edycarlos,83,,normal,RSSSF
+2016-0043,Tocantins Miracema,Edycarlos,88,,penalti,RSSSF
+2016-0043,Tocantinópolis,Ueslei,43,,normal,RSSSF
+2016-0043,Tocantinópolis,Ueslei,50,,normal,RSSSF
+2016-0044,Araguaína,Da Silva,23,,normal,RSSSF
+2016-0045,Gurupi,Régis Wenzel,18,,normal,RSSSF
+2016-0045,Gurupi,Régis Wenzel,69,,normal,RSSSF
+2016-0045,Gurupi,Davi Ceará,64,,normal,RSSSF
+2016-0046,Capital FC,Leandro,14,,normal,RSSSF
+2016-0046,Capital FC,Henrique,73,,normal,RSSSF
+2016-0046,Tocantins Miracema,Tedy,76,,normal,RSSSF
+2016-0047,Paraíso,Tião Bahia,44,,normal,RSSSF
+2016-0047,Paraíso,Lourival,50,,normal,RSSSF
+2016-0047,Paraíso,Lourival,57,,normal,RSSSF
+2016-0047,Paraíso,Diego,70,,normal,RSSSF
+2016-0047,Paraíso,João Grilo,72,,normal,RSSSF
+2016-0047,Tocantinópolis,Hugo,87,,contra,RSSSF
+2016-0047,Tocantinópolis,Ueslei,77,,normal,RSSSF
+2016-0048,Araguaína,Joãozinho,75,,normal,RSSSF
+2016-0049,Capital FC,Ceará,64,,normal,RSSSF
+2016-0049,Araguaína,Batata,5,,normal,RSSSF
+2016-0049,Araguaína,Batata,48,,normal,RSSSF
+2016-0050,Paraíso,Hugo,33,,normal,RSSSF
+2016-0050,Paraíso,João Grilo,54,,normal,RSSSF
+2016-0050,Interporto,Jean Carlos,8,,normal,RSSSF
+2016-0050,Interporto,Jaílton,68,,normal,RSSSF
+2016-0051,Tocantins Miracema,Edycarlos,47,,normal,RSSSF
+2016-0051,Tocantins Miracema,Luiz Bahia,85,,normal,RSSSF
+2016-0051,Gurupi,Cabeça,42,,normal,RSSSF
+2016-0053,Araguaína,Batata,53,,penalti,RSSSF
+2016-0053,Tocantinópolis,Gama,41,,normal,RSSSF
+2016-0053,Tocantinópolis,Guilherme,56,,normal,RSSSF
+2016-0054,Gurupi,Régis Wenzel,8,,normal,RSSSF
+2016-0055,Interporto,Jean Carlos,20,,normal,RSSSF
+2016-0056,Tocantins Miracema,Tenilson,64,,normal,RSSSF
+2016-0056,Tocantins Miracema,João Paulo,81,,normal,RSSSF
+2016-0057,Gurupi,Régis Wenzel,72,,normal,RSSSF
+2016-0060,Tocantins Miracema,Edycarlos,37,,normal,RSSSF
+2016-0060,Paraíso,Santiago,27,,normal,RSSSF
+2016-0062,Tocantins Miracema,Palhinha,30,,normal,RSSSF
+2016-0062,Tocantins Miracema,Gean,41,,normal,RSSSF
+2016-0062,Gurupi,Davi Ceará,44,,falta,RSSSF
+2016-0062,Gurupi,Davi Ceará,87,,penalti,RSSSF
+2016-0062,Gurupi,Régis Wenzel,46,,normal,RSSSF
+2017-0001,Capital FC,Moacri,42,,normal,RSSSF
+2017-0001,Paraíso,Lourival,75,,normal,RSSSF
+2017-0002,Interporto,Eduardo,18,,falta,RSSSF
+2017-0002,Capital FC,Reinaldo,9,,penalti,RSSSF
+2017-0004,Interporto,Bruno Morais,67,,normal,RSSSF
+2017-0004,Interporto,João Victor,90,3,normal,RSSSF
+2017-0004,Paraíso,Kênia,47,,normal,RSSSF
+2017-0005,Capital FC,Rinaldo,1,,normal,RSSSF
+2017-0005,Capital FC,Matheus,34,,normal,RSSSF
+2017-0005,Gurupi,Jailton,38,,normal,RSSSF
+2017-0005,Gurupi,Patrick,55,,normal,RSSSF
+2017-0005,Gurupi,Ederson,57,,normal,RSSSF
+2017-0006,Gurupi,Patrick,4,,normal,RSSSF
+2017-0007,Gurupi,Patrick,18,,normal,RSSSF
+2017-0007,Gurupi,Ederson,29,,penalti,RSSSF
+2017-0007,Gurupi,Ederson,45,3,falta,RSSSF
+2017-0007,Capital FC,Rodrigo Buiu,66,,normal,RSSSF
+2017-0007,Capital FC,Richardson,69,,normal,RSSSF
+2017-0009,Paraíso,Kênia,64,,normal,RSSSF
+2017-0010,Interporto,Bruno Morais,40,,penalti,RSSSF
+2017-0010,Interporto,Guilherme,57,,normal,RSSSF
+2017-0011,Interporto,Antônio Flávio,55,,normal,RSSSF
+2017-0011,Interporto,Américo,89,,normal,RSSSF
+2017-0012,Paraíso,Cristiano,64,,normal,RSSSF
+2017-0012,Paraíso,Tata,82,,normal,RSSSF
+2017-0012,Capital FC,Lucas,71,,normal,RSSSF
+2017-0013,Colinas,Tatá,26,,normal,RSSSF
+2017-0013,Tocantins Miracema,Gean,21,,normal,RSSSF
+2017-0013,Tocantins Miracema,Rafael,31,,normal,RSSSF
+2017-0013,Tocantins Miracema,Edycarlos,83,,penalti,RSSSF
+2017-0014,Tocantinópolis,Jessuí,19,,normal,RSSSF
+2017-0014,Tocantinópolis,Jessuí,40,,normal,RSSSF
+2017-0014,Sparta-TO,Léo,14,,normal,RSSSF
+2017-0014,Sparta-TO,Marcelinho,38,,normal,RSSSF
+2017-0015,Sparta-TO,Léo,5,,normal,RSSSF
+2017-0016,Tocantins Miracema,Emerson,30,,normal,RSSSF
+2017-0016,Tocantins Miracema,Edycarlos,85,,normal,RSSSF
+2017-0016,Tocantinópolis,Gaúcho,90,1,normal,RSSSF
+2017-0017,Colinas,Douglas,20,,normal,RSSSF
+2017-0017,Colinas,Evair,65,,normal,RSSSF
+2017-0017,Tocantinópolis,Jessuí,29,,normal,RSSSF
+2017-0017,Tocantinópolis,Jessuí,75,,normal,RSSSF
+2017-0017,Tocantinópolis,Jessuí,83,,normal,RSSSF
+2017-0017,Tocantinópolis,Israel,60,,normal,RSSSF
+2017-0018,Sparta-TO,Léo,29,,normal,RSSSF
+2017-0018,Sparta-TO,Léo,70,,normal,RSSSF
+2017-0018,Sparta-TO,Fabio Bahia,40,,normal,RSSSF
+2017-0018,Tocantins Miracema,Edycarlos,75,,normal,RSSSF
+2017-0019,Tocantinópolis,Gama,57,,normal,RSSSF
+2017-0020,Sparta-TO,Tardelli,84,,normal,RSSSF
+2017-0021,Sparta-TO,Jean,27,,normal,RSSSF
+2017-0021,Sparta-TO,Tardelli,67,,normal,RSSSF
+2017-0021,Sparta-TO,Léo,69,,normal,RSSSF
+2017-0021,Sparta-TO,Fabio Bahia,83,,normal,RSSSF
+2017-0021,Sparta-TO,Marcelinho,86,,normal,RSSSF
+2017-0022,Tocantinópolis,Jessuí,26,,normal,RSSSF
+2017-0025,Sparta-TO,Tardelli,3,,normal,RSSSF
+2017-0025,Sparta-TO,Marcelinho,24,,normal,RSSSF
+2017-0025,Sparta-TO,Douglinhas,41,,normal,RSSSF
+2017-0025,Sparta-TO,Léo,67,,normal,RSSSF
+2017-0028,Sparta-TO,China,84,,normal,RSSSF
+2017-0028,Gurupi,Héder,42,,normal,RSSSF
+2017-0029,Interporto,Eduardo,85,,normal,RSSSF
+2017-0029,Interporto,Antônio Flávio,88,,normal,RSSSF
+2017-0030,Interporto,Guilherme,21,,normal,RSSSF
+2017-0030,Interporto,Geilson,63,,normal,RSSSF
+2018-0001,Interporto,Afonso,67,,normal,RSSSF
+2018-0002,Gurupi,Tozin,32,,normal,RSSSF
+2018-0002,Gurupi,Lucas Cassiano,52,,normal,RSSSF
+2018-0002,Paraíso,Lourival,72,,penalti,RSSSF
+2018-0003,Araguaína,Marcelo Kênia,39,,penalti,RSSSF
+2018-0003,Palmas,Felipe Boró,9,,normal,RSSSF
+2018-0004,Paraíso,Paganelli,57,,contra,RSSSF
+2018-0004,Interporto,Rafael Pasa,51,,normal,RSSSF
+2018-0004,Interporto,Ítalo,85,,normal,RSSSF
+2018-0005,Sparta-TO,Alex Júnior,10,,normal,RSSSF
+2018-0005,Sparta-TO,Alex Júnior,22,,normal,RSSSF
+2018-0005,Sparta-TO,Jean,61,,normal,RSSSF
+2018-0005,Gurupi,Tozin,79,,falta,RSSSF
+2018-0005,Gurupi,Tozin,90,1,normal,RSSSF
+2018-0005,Gurupi,Tozin,90,2,normal,RSSSF
+2018-0006,Tocantinópolis,Léo Paraíba,26,,normal,RSSSF
+2018-0006,Tocantinópolis,Jessuí,69,,normal,RSSSF
+2018-0006,Tocantinópolis,Jessuí,88,,normal,RSSSF
+2018-0006,Araguaína,Gerlem Willian,6,,normal,RSSSF
+2018-0007,Interporto,Alisson,47,,normal,RSSSF
+2018-0007,Araguaína,Gerlem Willian,18,,normal,RSSSF
+2018-0008,Palmas,Diniz,39,,normal,RSSSF
+2018-0009,Paraíso,Lourival,33,,normal,RSSSF
+2018-0009,Paraíso,Clésio,59,,normal,RSSSF
+2018-0011,Tocantinópolis,Flamel,54,,normal,RSSSF
+2018-0011,Tocantinópolis,Léo Paraíba,77,,normal,RSSSF
+2018-0013,Palmas,Chaveirinho,6,,normal,RSSSF
+2018-0013,Palmas,Cabeludo,19,,normal,RSSSF
+2018-0013,Palmas,Rogério Tenente,41,,normal,RSSSF
+2018-0013,Palmas,Almir,79,,normal,RSSSF
+2018-0013,Tocantinópolis,Léo Paraíba,63,,normal,RSSSF
+2018-0014,Araguaína,Diego,90,3,falta,RSSSF
+2018-0015,Sparta-TO,Renatinho Goiano,38,,normal,RSSSF
+2018-0015,Sparta-TO,Tardelly,76,,normal,RSSSF
+2018-0017,Gurupi,Tozin,3,,normal,RSSSF
+2018-0017,Gurupi,Tozin,78,,normal,RSSSF
+2018-0017,Tocantinópolis,Éder,29,,contra,RSSSF
+2018-0017,Tocantinópolis,Roberto,67,,normal,RSSSF
+2018-0017,Tocantinópolis,Bernardo,86,,normal,RSSSF
+2018-0018,Araguaína,Marcelo Kênia,2,,normal,RSSSF
+2018-0018,Sparta-TO,Gerb,60,,normal,RSSSF
+2018-0019,Gurupi,Alex,65,,normal,RSSSF
+2018-0019,Gurupi,Tozin,72,,normal,RSSSF
+2018-0020,Araguaína,Clésio,90,4,normal,RSSSF
+2018-0021,Sparta-TO,Jean,15,,normal,RSSSF
+2018-0021,Interporto,Warlei,60,,normal,RSSSF
+2018-0021,Interporto,Warlei,83,,normal,RSSSF
+2018-0022,Palmas,Diniz,11,,normal,RSSSF
+2018-0022,Palmas,Diniz,45,4,penalti,RSSSF
+2018-0022,Palmas,João Vitor,56,,normal,RSSSF
+2018-0024,Tocantinópolis,Felipinho,79,,normal,RSSSF
+2018-0024,Interporto,Afonso,4,,normal,RSSSF
+2018-0025,Araguaína,Célio Mata-Boi,4,,normal,RSSSF
+2018-0025,Tocantinópolis,Bernardo,37,,normal,RSSSF
+2018-0027,Gurupi,Tozin,19,,normal,RSSSF
+2018-0027,Sparta-TO,Bruno,56,,penalti,RSSSF
+2018-0027,Sparta-TO,Jean,81,,normal,RSSSF
+2018-0029,Araguaína,Marcelo Kênia,10,,normal,RSSSF
+2018-0029,Interporto,Roni,90,1,normal,RSSSF
+2018-0030,Sparta-TO,Jean,29,,normal,RSSSF
+2018-0030,Sparta-TO,Jô,85,,normal,RSSSF
+2018-0030,Palmas,Diniz,36,,normal,RSSSF
+2018-0030,Palmas,Diniz,65,,normal,RSSSF
+2018-0032,Tocantinópolis,Bideli,76,,normal,RSSSF
+2018-0032,Tocantinópolis,Jessuí,90,6,normal,RSSSF
+2018-0033,Interporto,Antônio Flávio,28,,normal,RSSSF
+2018-0033,Gurupi,Tozin,35,,penalti,RSSSF
+2018-0037,Palmas,Nikson,64,,normal,RSSSF
+2018-0037,Interporto,Ederson,50,,normal,RSSSF
+2018-0038,Sparta-TO,Valtenis,46,,normal,RSSSF
+2018-0038,Sparta-TO,Paulão,68,,normal,RSSSF
+2018-0039,Gurupi,Tozin,32,,penalti,RSSSF
+2018-0039,Gurupi,Paulinho,47,,normal,RSSSF
+2018-0039,Gurupi,Alex,64,,normal,RSSSF
+2018-0039,Gurupi,Lucas Cassiano,90,2,normal,RSSSF
+2018-0041,Gurupi,Tozin,15,,penalti,RSSSF
+2018-0041,Gurupi,Tozin,30,,penalti,RSSSF
+2018-0041,Gurupi,Hicaro,21,,normal,RSSSF
+2018-0041,Gurupi,Lucas Cassiano,56,,normal,RSSSF
+2018-0042,Interporto,Jean Carlos,20,,normal,RSSSF
+2018-0042,Interporto,Warlei,23,,normal,RSSSF
+2018-0042,Interporto,Ederson,52,,normal,RSSSF
+2018-0042,Sparta-TO,Di Menor,90,1,normal,RSSSF
+2018-0043,Gurupi,Adriano,24,,normal,RSSSF
+2018-0043,Gurupi,Tozin,64,,normal,RSSSF
+2018-0043,Gurupi,Washington,86,,normal,RSSSF
+2018-0043,Interporto,Antônio Flávio,15,,normal,RSSSF
+2018-0044,Palmas,Diniz,42,,normal,RSSSF
+2018-0045,Palmas,Cleiton,40,,normal,RSSSF
+2018-0046,Interporto,Ítalo,24,,normal,RSSSF
+2018-0047,Gurupi,Washington,20,,normal,RSSSF
+2018-0047,Gurupi,Adriano,78,,normal,RSSSF
+2018-0047,Palmas,Diniz,87,,penalti,RSSSF
+2018-0047,Palmas,Wesley,90,3,normal,RSSSF
+2018-0048,Palmas,Diniz,20,,normal,RSSSF
+2018-0048,Palmas,Cleiton,66,,normal,RSSSF
+2018-0048,Gurupi,Gean,83,,normal,RSSSF
+2019-0001,Palmas,Tozin,17,,normal,RSSSF
+2019-0001,Palmas,Tozin,33,,normal,RSSSF
+2019-0001,Palmas,Hugo,39,,normal,RSSSF
+2019-0002,Palmas,Tozin,25,,normal,RSSSF
+2019-0002,Palmas,Tozin,58,,penalti,RSSSF
+2019-0002,Palmas,Max,80,,normal,RSSSF
+2019-0002,Interporto,Barros,18,,normal,RSSSF
+2019-0002,Interporto,Damião,75,,penalti,RSSSF
+2019-0003,Alvorada-TO,Lucas,14,,normal,RSSSF
+2019-0003,Força Jovem-TO,Rafael Baiano,48,,normal,RSSSF
+2019-0004,Interporto,Barros,43,,normal,RSSSF
+2019-0004,Alvorada-TO,Lourival,51,,normal,RSSSF
+2019-0004,Alvorada-TO,Lourival,64,,normal,RSSSF
+2019-0005,Alvorada-TO,Lourival,79,,penalti,RSSSF
+2019-0005,Palmas,Bruninho,51,,normal,RSSSF
+2019-0005,Palmas,Bruninho,55,,normal,RSSSF
+2019-0007,Interporto,Kênia,32,,normal,RSSSF
+2019-0007,Interporto,Bagagem,36,,normal,RSSSF
+2019-0007,Força Jovem-TO,Marcelo,70,,penalti,RSSSF
+2019-0008,Palmas,Bruninho,3,,normal,RSSSF
+2019-0009,Palmas,Bruninho,86,,normal,RSSSF
+2019-0009,Força Jovem-TO,Wanderson,20,,normal,RSSSF
+2019-0009,Força Jovem-TO,Marcelo,69,,normal,RSSSF
+2019-0010,Alvorada-TO,Natan,,,normal,RSSSF
+2019-0010,Alvorada-TO,Lucas,,,normal,RSSSF
+2019-0010,Interporto,Thiago Bagagem,,,normal,RSSSF
+2019-0011,Interporto,Damião,25,,normal,RSSSF
+2019-0011,Interporto,Tony Love,40,,penalti,RSSSF
+2019-0012,Força Jovem-TO,Wanderson,18,,penalti,RSSSF
+2019-0012,Força Jovem-TO,Wanderson,47,,normal,RSSSF
+2019-0012,Força Jovem-TO,Dé,25,,normal,RSSSF
+2019-0012,Força Jovem-TO,Dé,34,,normal,RSSSF
+2019-0012,Força Jovem-TO,Foguinho,45,5,normal,RSSSF
+2019-0012,Alvorada-TO,Lourival,87,,normal,RSSSF
+2019-0014,Tocantinópolis,Dutra,,,normal,RSSSF
+2019-0014,Tocantinópolis,Marquinhos Bala,,,normal,RSSSF
+2019-0014,Sparta-TO,Bruno Bahia,,,normal,RSSSF
+2019-0015,Arsenal-TO,Dudu,65,,normal,RSSSF
+2019-0015,Arsenal-TO,Karu,70,,normal,RSSSF
+2019-0015,Arsenal-TO,Karu,78,,normal,RSSSF
+2019-0015,Atlético Cerrado,Tarcísio,14,,normal,RSSSF
+2019-0015,Atlético Cerrado,Rodrigo,87,,normal,RSSSF
+2019-0016,Tocantinópolis,Alan,44,,normal,RSSSF
+2019-0016,Tocantinópolis,Guilherme,53,,penalti,RSSSF
+2019-0017,Sparta-TO,Tardelli,50,,normal,RSSSF
+2019-0019,Atlético Cerrado,Claudinho,41,,normal,RSSSF
+2019-0020,Arsenal-TO,Dudu,18,,normal,RSSSF
+2019-0020,Sparta-TO,Rodrigo,72,,falta,RSSSF
+2019-0020,Sparta-TO,Barata,85,,normal,RSSSF
+2019-0021,Sparta-TO,Bruno Bahia,22,,normal,RSSSF
+2019-0021,Atlético Cerrado,Malachias,31,,penalti,RSSSF
+2019-0022,Araguaína,Eliaby,8,,normal,RSSSF
+2019-0022,Araguaína,Henrique,26,,normal,RSSSF
+2019-0022,Arsenal-TO,Silas,12,,normal,RSSSF
+2019-0022,Arsenal-TO,Dudu,51,,normal,RSSSF
+2019-0024,Sparta-TO,Bruno Carmolândia,31,,normal,RSSSF
+2019-0024,Sparta-TO,Alex Júnior,90,1,normal,RSSSF
+2019-0025,Araguaína,Matheus Santos,65,,normal,RSSSF
+2019-0025,Tocantinópolis,Júnior,84,,normal,RSSSF
+2019-0026,Atlético Cerrado,Marlon,5,,normal,RSSSF
+2019-0026,Atlético Cerrado,Claudinho,31,,normal,RSSSF
+2019-0026,Arsenal-TO,Karu,32,,normal,RSSSF
+2019-0027,Araguaína,Balotelli,88,,normal,RSSSF
+2019-0027,Sparta-TO,Rael,38,,normal,RSSSF
+2019-0027,Sparta-TO,Jean,80,,normal,RSSSF
+2019-0028,Tocantinópolis,Felipinho,12,,normal,RSSSF
+2019-0028,Tocantinópolis,Vair,50,,normal,RSSSF
+2019-0028,Tocantinópolis,Vair,63,,normal,RSSSF
+2019-0028,Arsenal-TO,Dominguinhos,17,,normal,RSSSF
+2019-0028,Arsenal-TO,Feltre,53,,normal,RSSSF
+2019-0028,Arsenal-TO,Dudu,80,,normal,RSSSF
+2019-0029,Sparta-TO,Tardelli,3,,normal,RSSSF
+2019-0029,Arsenal-TO,Silas,33,,normal,RSSSF
+2019-0030,Tocantinópolis,Alan,68,,normal,RSSSF
+2019-0030,Tocantinópolis,Felipinho,88,,penalti,RSSSF
+2019-0031,Arsenal-TO,Raylson,22,,normal,RSSSF
+2019-0031,Araguaína,Eliaby,38,,normal,RSSSF
+2019-0031,Araguaína,Carlos Henrique,72,,normal,RSSSF
+2019-0032,Atlético Cerrado,Marlon,10,,normal,RSSSF
+2019-0032,Atlético Cerrado,Marlon,50,,normal,RSSSF
+2019-0032,Atlético Cerrado,Claudinho,59,,normal,RSSSF
+2019-0032,Sparta-TO,Nicolas,75,,falta,RSSSF
+2019-0033,Palmas,Marcel,9,,penalti,RSSSF
+2019-0033,Palmas,Caihame,18,,normal,RSSSF
+2019-0033,Palmas,Max,53,,normal,RSSSF
+2019-0033,Palmas,Elenílson,72,,normal,RSSSF
+2019-0034,Força Jovem-TO,Dé,23,,normal,RSSSF
+2019-0034,Força Jovem-TO,Wanderson,68,,normal,RSSSF
+2019-0034,Força Jovem-TO,Foguinho,90,4,normal,RSSSF
+2019-0035,Interporto,Tony Love,24,,penalti,RSSSF
+2019-0035,Interporto,Tony Love,83,,normal,RSSSF
+2019-0035,Tocantinópolis,Felipinho,41,,normal,RSSSF
+2019-0035,Tocantinópolis,Daivison,61,,normal,RSSSF
+2019-0035,Tocantinópolis,Vinícius,88,,normal,RSSSF
+2019-0037,Sparta-TO,Jean,82,,falta,RSSSF
+2019-0037,Força Jovem-TO,Foguinho,17,,normal,RSSSF
+2019-0037,Força Jovem-TO,Gordo,58,,normal,RSSSF
+2019-0038,Palmas,Tozin,90,1,normal,RSSSF
+2019-0039,Interporto,Thiago Bagagem,17,,normal,RSSSF
+2019-0039,Interporto,Kênia,21,,normal,RSSSF
+2019-0039,Palmas,Alan,33,,normal,RSSSF
+2019-0039,Palmas,Elenílson,58,,normal,RSSSF
+2019-0040,Tocantinópolis,Alan,40,,normal,RSSSF
+2019-0041,Força Jovem-TO,Wanderson,80,,penalti,RSSSF
+2019-0041,Tocantinópolis,Júnior,31,,normal,RSSSF
+2019-0042,Palmas,Vitor Pio,14,,normal,RSSSF
+2019-0042,Palmas,Edson,52,,normal,RSSSF
+2019-0042,Interporto,Elson,2,,normal,RSSSF
+2019-0043,Palmas,Elenílson,90,1,penalti,RSSSF
+2019-0044,Palmas,Marcel,7,,normal,RSSSF
+2019-0044,Palmas,Tozin,62,,normal,RSSSF
+2019-0044,Palmas,Alan,75,,normal,RSSSF
+2019-0044,Tocantinópolis,Roni,76,,normal,RSSSF
+2020-0002,Palmas,Accioli,56,,normal,RSSSF
+2020-0002,Palmas,Accioli,68,,normal,RSSSF
+2020-0002,Palmas,Felipinho,77,,normal,RSSSF
+2020-0003,Palmas,Bruninho,44,,normal,RSSSF
+2020-0003,Palmas,João Grilo,84,,normal,RSSSF
+2020-0004,Interporto,Telo,7,,normal,RSSSF
+2020-0004,Interporto,Afonso,9,,normal,RSSSF
+2020-0004,Interporto,Allan,59,,normal,RSSSF
+2020-0004,Nova Conquista,Ramon Silva,56,,normal,RSSSF
+2020-0005,Araguacema,Edcarlos,5,,normal,RSSSF
+2020-0005,Araguacema,Edcarlos,74,,normal,RSSSF
+2020-0005,Araguacema,Alan,40,,normal,RSSSF
+2020-0005,Araguacema,Wellington,42,,normal,RSSSF
+2020-0005,Araguacema,Patrick,73,,normal,RSSSF
+2020-0006,Tocantinópolis,Leandro Amaral,15,,normal,RSSSF
+2020-0007,Palmas,Thiago Monteiro,15,,normal,RSSSF
+2020-0008,Nova Conquista,Erik,64,,penalti,RSSSF
+2020-0008,Sparta-TO,Rael,27,,normal,RSSSF
+2020-0009,Interporto,Afonso,11,,normal,RSSSF
+2020-0009,Interporto,Afonso,44,,normal,RSSSF
+2020-0009,Interporto,Afonso,74,,normal,RSSSF
+2020-0009,Interporto,Victor,16,,normal,RSSSF
+2020-0009,Interporto,Igor Pato,45,1,normal,RSSSF
+2020-0009,Interporto,Igor Pato,61,,normal,RSSSF
+2020-0010,Nova Conquista,Claudeci,20,,normal,RSSSF
+2020-0011,Atlético Cerrado,Lucas Júnior,60,,penalti,RSSSF
+2020-0012,Interporto,Afonso,69,,normal,RSSSF
+2020-0013,Capital FC,Wevertinho,24,,normal,RSSSF
+2020-0013,Capital FC,Wevertinho,37,,normal,RSSSF
+2020-0013,Capital FC,Itamar,43,,normal,RSSSF
+2020-0013,Capital FC,Itamar,73,,normal,RSSSF
+2020-0013,Atlético Cerrado,Lucas Júnior,34,,normal,RSSSF
+2020-0014,Araguacema,Wellington,31,,normal,RSSSF
+2020-0014,Araguacema,Ernandes,52,,normal,RSSSF
+2020-0016,Interporto,Lelo,22,,penalti,RSSSF
+2020-0016,Interporto,Acerola,57,,normal,RSSSF
+2020-0016,Interporto,Afonso,70,,normal,RSSSF
+2020-0017,Palmas,Accioli,29,,normal,RSSSF
+2020-0017,Palmas,Ryan,53,,normal,RSSSF
+2020-0017,Palmas,Tiaguinho,59,,normal,RSSSF
+2020-0017,Palmas,Walney,63,,penalti,RSSSF
+2020-0017,Atlético Cerrado,Léo,37,,normal,RSSSF
+2020-0018,Nova Conquista,Ronaldo,56,,normal,RSSSF
+2020-0018,Tocantinópolis,Jean,2,,normal,RSSSF
+2020-0018,Tocantinópolis,Karu,77,,normal,RSSSF
+2020-0019,Sparta-TO,Raykar,3,,normal,RSSSF
+2020-0019,Capital FC,Itamar,90,3,normal,RSSSF
+2020-0019,Capital FC,Wevertinho,90,4,normal,RSSSF
+2020-0020,Tocantinópolis,Daniel Barros,28,,normal,RSSSF
+2020-0020,Tocantinópolis,Dudu,76,,normal,RSSSF
+2020-0020,Tocantinópolis,Maranhão,88,,normal,RSSSF
+2020-0021,Palmas,Gustavo Negão,42,,normal,RSSSF
+2020-0023,Sparta-TO,Raykar,31,,normal,RSSSF
+2020-0024,Tocantinópolis,Sávio,14,,normal,RSSSF
+2020-0024,Tocantinópolis,Wanderson Silas,89,,normal,RSSSF
+2020-0024,Tocantinópolis,Silas,90,3,normal,RSSSF
+2020-0024,Araguacema,Lourival,44,,normal,RSSSF
+2020-0024,Araguacema,Lourival,46,,normal,RSSSF
+2020-0024,Araguacema,Marcelo,84,,normal,RSSSF
+2020-0025,Interporto,Tozin,33,,penalti,RSSSF
+2020-0025,Interporto,Tozin,62,,normal,RSSSF
+2020-0025,Interporto,Marcilio,39,,normal,RSSSF
+2020-0025,Interporto,Felipe,56,,normal,RSSSF
+2020-0025,Interporto,Soares,67,,normal,RSSSF
+2020-0025,Atlético Cerrado,Léo,14,,normal,RSSSF
+2020-0026,Araguacema,Anderson Cavalo,12,,normal,RSSSF
+2020-0026,Araguacema,Dioguinho,81,,normal,RSSSF
+2020-0027,Palmas,Elenílson,39,,normal,RSSSF
+2020-0027,Palmas,Marlon,59,,normal,RSSSF
+2020-0027,Palmas,Marlon,76,,normal,RSSSF
+2020-0027,Palmas,Marlon,87,,normal,RSSSF
+2020-0027,Palmas,Felipinho,79,,normal,RSSSF
+2020-0028,Tocantinópolis,Carlos Leandro,8,,normal,RSSSF
+2020-0028,Tocantinópolis,Anderson,85,,normal,RSSSF
+2020-0028,Sparta-TO,Paulo Henrique,84,,normal,RSSSF
+2020-0029,Palmas,Marlon,64,,penalti,RSSSF
+2020-0031,Interporto,Tozin,9,,normal,RSSSF
+2020-0031,Interporto,Lelo,43,,normal,RSSSF
+2020-0031,Tocantinópolis,Jheimy,83,,normal,RSSSF
+2020-0031,Tocantinópolis,Jheimy,90,1,penalti,RSSSF
+2020-0033,Tocantinópolis,Dhonata,22,,falta,RSSSF
+2020-0033,Tocantinópolis,Léo Amaral,36,,normal,RSSSF
+2020-0033,Tocantinópolis,Tety,77,,normal,RSSSF
+2020-0033,Palmas,Rafael Gladiador,51,,penalti,RSSSF
+2020-0033,Palmas,Rafael Gladiador,63,,penalti,RSSSF
+2020-0033,Palmas,Bruninho,90,7,normal,RSSSF
+2020-0034,Palmas,Rafael Gladiador,84,,normal,RSSSF
+2021-0001,Nova Conquista,Robinho,42,,normal,RSSSF
+2021-0001,Nova Conquista,Lorigol,47,,normal,RSSSF
+2021-0002,Araguacema,Tiago,5,,normal,RSSSF
+2021-0002,Araguacema,Tiago,55,,normal,RSSSF
+2021-0002,Araguacema,Tiago,70,,normal,RSSSF
+2021-0002,Araguacema,Matheuzinho,57,,normal,RSSSF
+2021-0002,Araguacema,Ernandez,78,,normal,RSSSF
+2021-0003,Tocantinópolis,Jheimy,33,,normal,RSSSF
+2021-0003,Tocantinópolis,Jheimy,53,,normal,RSSSF
+2021-0003,Tocantinópolis,Jheimy,88,,normal,RSSSF
+2021-0003,Tocantinópolis,Tety,83,,normal,RSSSF
+2021-0003,Tocantins Miracema,Célio Mata Boi,18,,normal,RSSSF
+2021-0004,Palmas,Bruninho,65,,normal,RSSSF
+2021-0004,Interporto,Tozin,20,,normal,RSSSF
+2021-0004,Interporto,Tozin,45,2,penalti,RSSSF
+2021-0005,Interporto,Tozin,23,,normal,RSSSF
+2021-0005,Interporto,Tozin,51,,normal,RSSSF
+2021-0005,Interporto,Douglas Bomba,66,,normal,RSSSF
+2021-0005,Interporto,Breno Lima,81,,normal,RSSSF
+2021-0006,Gurupi,Fred,44,,normal,RSSSF
+2021-0006,Nova Conquista,Lorigol,35,,normal,RSSSF
+2021-0006,Nova Conquista,Lorigol,61,,normal,RSSSF
+2021-0006,Nova Conquista,Murilo,57,,normal,RSSSF
+2021-0008,Palmas,Marquinhos,8,,normal,RSSSF
+2021-0008,Palmas,Rafael Gladiador,32,,normal,RSSSF
+2021-0008,Palmas,Bruninho,53,,normal,RSSSF
+2021-0009,Araguacema,Matheuzinho,10,,normal,RSSSF
+2021-0009,Nova Conquista,Lorigol,27,,normal,RSSSF
+2021-0010,Tocantins Miracema,Edicarlos,90,5,normal,RSSSF
+2021-0010,Capital FC,Edton Pepi,90,4,normal,RSSSF
+2021-0011,Interporto,Guilherme,43,,normal,RSSSF
+2021-0012,Gurupi,Vitinho,3,,normal,RSSSF
+2021-0012,Palmas,Rafael Gladiador,32,,normal,RSSSF
+2021-0012,Palmas,Rafael Gladiador,86,,normal,RSSSF
+2021-0012,Palmas,Rafael Gladiador,90,2,normal,RSSSF
+2021-0012,Palmas,Luís Felipe,47,,normal,RSSSF
+2021-0012,Palmas,Marquinhos,80,,normal,RSSSF
+2021-0013,Tocantinópolis,Gully,28,,normal,RSSSF
+2021-0013,Tocantinópolis,Jheimy,50,,normal,RSSSF
+2021-0013,Tocantinópolis,Silas,90,3,normal,RSSSF
+2021-0014,Tocantins Miracema,Neném Apeú,4,,normal,RSSSF
+2021-0014,Tocantins Miracema,Max,76,,normal,RSSSF
+2021-0014,Tocantins Miracema,Max,85,,normal,RSSSF
+2021-0014,Interporto,Marquinhos,54,,normal,RSSSF
+2021-0015,Tocantinópolis,Pajé,6,,contra,RSSSF
+2021-0015,Tocantinópolis,Léo Amaral,21,,normal,RSSSF
+2021-0015,Tocantinópolis,Jheimy,23,,normal,RSSSF
+2021-0015,Tocantinópolis,Jheimy,27,,normal,RSSSF
+2021-0015,Gurupi,Matheus,71,,penalti,RSSSF
+2021-0016,Interporto,Tozin,4,,normal,RSSSF
+2021-0016,Interporto,Rossini,74,,normal,RSSSF
+2021-0017,Araguacema,Allan,22,,normal,RSSSF
+2021-0017,Araguacema,Gabriel,38,,normal,RSSSF
+2021-0017,Araguacema,Tiago,45,4,normal,RSSSF
+2021-0017,Tocantins Miracema,Maranhão,30,,normal,RSSSF
+2021-0017,Tocantins Miracema,Maranhão,46,,normal,RSSSF
+2021-0018,Nova Conquista,Heitor,62,,normal,RSSSF
+2021-0018,Nova Conquista,Murilo,90,2,normal,RSSSF
+2021-0018,Palmas,Rafael Gladiador,30,,normal,RSSSF
+2021-0018,Palmas,Rafael Gladiador,44,,normal,RSSSF
+2021-0019,Nova Conquista,Thiago Miracema,68,,normal,RSSSF
+2021-0019,Tocantins Miracema,Neném Apéu,79,,penalti,RSSSF
+2021-0020,Araguacema,Gabriel,56,,penalti,RSSSF
+2021-0021,Capital FC,Talles,76,,normal,RSSSF
+2021-0021,Gurupi,Bruno Cunha,45,1,normal,RSSSF
+2021-0022,Palmas,Igor Pupinski,19,,normal,RSSSF
+2021-0022,Palmas,Tchô,22,,normal,RSSSF
+2021-0022,Palmas,Rafael Gladiador,58,,normal,RSSSF
+2021-0022,Palmas,Ryan,77,,normal,RSSSF
+2021-0022,Palmas,Bombado,90,3,normal,RSSSF
+2021-0022,Araguacema,Wanderson,27,,normal,RSSSF
+2022-0001,Capital FC,Bombado,33,,normal,RSSSF
+2022-0001,Capital FC,Fábio Júnior,62,,normal,RSSSF
+2022-0001,Tocantinópolis,Alan Maia,45,,normal,RSSSF
+2022-0002,Interporto,Tozim,62,,normal,RSSSF
+2022-0003,Bela Vista-TO,Arnaldo,12,,normal,RSSSF
+2022-0003,Bela Vista-TO,Maelson Neves,24,,normal,RSSSF
+2022-0003,Araguacema,Bahia,80,,normal,RSSSF
+2022-0004,Nova Conquista,Robinho,29,,normal,RSSSF
+2022-0004,Nova Conquista,Felipe,48,,normal,RSSSF
+2022-0004,Nova Conquista,Carlinhos,69,,normal,RSSSF
+2022-0004,Gurupi,Bruno Cunha,56,,normal,RSSSF
+2022-0006,Palmas,Luiz Fernando,33,,normal,RSSSF
+2022-0006,Nova Conquista,Lourival,71,,penalti,RSSSF
+2022-0007,União Atlético,Sandro,90,1,normal,RSSSF
+2022-0008,Araguacema,Barba,11,,normal,RSSSF
+2022-0008,Araguacema,Lopes,73,,normal,RSSSF
+2022-0008,Araguacema,Fernando,79,,normal,RSSSF
+2022-0008,Araguacema,Fernando,85,,normal,RSSSF
+2022-0008,Tocantins Miracema,Índio,63,,normal,RSSSF
+2022-0010,Tocantins Miracema,Tavares,62,,normal,RSSSF
+2022-0010,União Atlético,Gustavo Gomes,90,1,penalti,RSSSF
+2022-0013,Nova Conquista,Patrick,31,,penalti,RSSSF
+2022-0013,Nova Conquista,Cléber,33,,contra,RSSSF
+2022-0013,União Atlético,Jardel,8,,normal,RSSSF
+2022-0013,União Atlético,Gustavo Gomes,59,,normal,RSSSF
+2022-0014,Palmas,Vítor Lima,45,1,normal,RSSSF
+2022-0014,Tocantinópolis,Raí,71,,normal,RSSSF
+2022-0014,Tocantinópolis,Betão,89,,normal,RSSSF
+2022-0015,Capital FC,Helsinho,37,,normal,RSSSF
+2022-0015,Capital FC,Diego Torres,59,,penalti,RSSSF
+2022-0016,Tocantinópolis,Betão,16,,normal,RSSSF
+2022-0016,Tocantinópolis,Éverson Bilau,21,,normal,RSSSF
+2022-0016,Araguacema,Fernando,68,,penalti,RSSSF
+2022-0017,Interporto,Mendes,45,,normal,RSSSF
+2022-0017,Interporto,Mendes,49,,normal,RSSSF
+2022-0017,Interporto,Mendes,69,,normal,RSSSF
+2022-0017,Interporto,Rodrigo Tocantins,85,,normal,RSSSF
+2022-0017,Interporto,Bruno Humberto,88,,normal,RSSSF
+2022-0018,Capital FC,Fábio Júnior,14,,normal,RSSSF
+2022-0018,Capital FC,Diego Torres,51,,normal,RSSSF
+2022-0018,Capital FC,Helder,54,,normal,RSSSF
+2022-0019,União Atlético,Gabriel,28,,normal,RSSSF
+2022-0019,União Atlético,LudGol,79,,normal,RSSSF
+2022-0019,Palmas,Kanon,13,,normal,RSSSF
+2022-0021,Bela Vista-TO,Gleydson,51,,normal,RSSSF
+2022-0021,Bela Vista-TO,Otávio,78,,normal,RSSSF
+2022-0021,Capital FC,Nonna,5,,normal,RSSSF
+2022-0021,Capital FC,Helsinho,45,,normal,RSSSF
+2022-0021,Capital FC,Léo Paulista,85,,normal,RSSSF
+2022-0022,União Atlético,LudGol,36,,normal,RSSSF
+2022-0023,Palmas,Andrei,1,,normal,RSSSF
+2022-0023,Palmas,Andrei,56,,normal,RSSSF
+2022-0023,Palmas,Grilo,41,,normal,RSSSF
+2022-0023,Palmas,Grilo,52,,normal,RSSSF
+2022-0023,Palmas,Ryan,45,,penalti,RSSSF
+2022-0023,Palmas,Camilo,74,,normal,RSSSF
+2022-0023,Palmas,Yuri,76,,normal,RSSSF
+2022-0024,Interporto,Mendes,9,,normal,RSSSF
+2022-0024,Interporto,Mendes,14,,normal,RSSSF
+2022-0024,Interporto,Afonso,62,,normal,RSSSF
+2022-0025,Tocantinópolis,Jheimy,9,,penalti,RSSSF
+2022-0025,Tocantinópolis,Éverson Bilau,24,,normal,RSSSF
+2022-0027,Palmas,Andrei,16,,normal,RSSSF
+2022-0027,Araguacema,João,26,,normal,RSSSF
+2022-0028,União Atlético,Gustavo Goiano,57,,normal,RSSSF
+2022-0028,União Atlético,Gustavo Goiano,60,,normal,RSSSF
+2022-0028,Gurupi,Rafael Coura,68,,normal,RSSSF
+2022-0029,Tocantinópolis,Tony Love,57,,normal,RSSSF
+2022-0029,Tocantinópolis,Jheimy,75,,normal,RSSSF
+2022-0029,Tocantinópolis,Chico Bala,85,,normal,RSSSF
+2022-0029,Bela Vista-TO,Otávio,72,,normal,RSSSF
+2022-0030,Nova Conquista,Lourival,47,,penalti,RSSSF
+2022-0030,Nova Conquista,Lourival,79,,penalti,RSSSF
+2022-0031,Araguacema,Fernando,52,,normal,RSSSF
+2022-0031,Interporto,João,45,,contra,RSSSF
+2022-0031,Interporto,Memo,57,,normal,RSSSF
+2022-0032,Bela Vista-TO,Paulo Henrique,21,,penalti,RSSSF
+2022-0032,Bela Vista-TO,Paulo Henrique,23,,penalti,RSSSF
+2022-0032,Bela Vista-TO,Gleydson,40,,normal,RSSSF
+2022-0032,Bela Vista-TO,André Cunha,77,,normal,RSSSF
+2022-0033,Gurupi,Vitinho,39,,normal,RSSSF
+2022-0033,Palmas,Camilo,21,,normal,RSSSF
+2022-0033,Palmas,Andrei,66,,normal,RSSSF
+2022-0033,Palmas,Phedro Lucas,70,,normal,RSSSF
+2022-0034,Tocantinópolis,Alan Maia,56,,normal,RSSSF
+2022-0034,Tocantinópolis,Jheimy,66,,normal,RSSSF
+2022-0035,Capital FC,Nonna,47,,normal,RSSSF
+2022-0036,Capital FC,Nonna,45,,normal,RSSSF
+2022-0036,Capital FC,Júnior Goiano,66,,normal,RSSSF
+2022-0036,Capital FC,Diego Torres,70,,normal,RSSSF
+2022-0036,Capital FC,Victor Hugo,90,,normal,RSSSF
+2022-0036,Araguacema,Pepeu,35,,normal,RSSSF
+2022-0037,Interporto,Rodrigo,43,,normal,RSSSF
+2022-0037,União Atlético,Adriano Michael Jackson,39,,normal,RSSSF
+2022-0038,Bela Vista-TO,Arnaldo,16,,normal,RSSSF
+2022-0038,Bela Vista-TO,George,22,,normal,RSSSF
+2022-0038,Palmas,Felipe,66,,normal,RSSSF
+2022-0039,Tocantins Miracema,Wellington,12,,normal,RSSSF
+2022-0039,Gurupi,Felipe Hulk,10,,normal,RSSSF
+2022-0039,Gurupi,Tety,62,,normal,RSSSF
+2022-0039,Gurupi,Tety,69,,normal,RSSSF
+2022-0040,Nova Conquista,Robinho,54,,normal,RSSSF
+2022-0040,Nova Conquista,Patrick,74,,normal,RSSSF
+2022-0040,Tocantinópolis,Wanderson,64,,normal,RSSSF
+2022-0040,Tocantinópolis,Chico Bala,81,,normal,RSSSF
+2022-0040,Tocantinópolis,Chico Bala,90,1,normal,RSSSF
+2022-0041,Palmas,Gio,60,,normal,RSSSF
+2022-0041,Capital FC,Fábio Júnior,32,,normal,RSSSF
+2022-0042,Tocantinópolis,Jheimy,8,,penalti,RSSSF
+2022-0042,Tocantinópolis,Jheimy,23,,normal,RSSSF
+2022-0042,Tocantinópolis,Jheimy,31,,normal,RSSSF
+2022-0042,Tocantinópolis,Jheimy,56,,normal,RSSSF
+2022-0042,Tocantinópolis,Jheimy,65,,penalti,RSSSF
+2022-0042,Tocantinópolis,Tiago Bagagem,15,,normal,RSSSF
+2022-0042,Tocantinópolis,Éverson Bilau,38,,normal,RSSSF
+2022-0042,Tocantinópolis,Éverson Bilau,50,,normal,RSSSF
+2022-0042,Tocantinópolis,Éverson Bilau,53,,normal,RSSSF
+2022-0042,Tocantinópolis,Wanderson,41,,normal,RSSSF
+2022-0042,Tocantinópolis,Tony Love,71,,normal,RSSSF
+2022-0042,Tocantinópolis,Tony Love,84,,normal,RSSSF
+2022-0042,Tocantinópolis,Elenílson,90,1,normal,RSSSF
+2022-0042,Tocantins Miracema,Café,59,,normal,RSSSF
+2022-0043,União Atlético,Martony,45,1,normal,RSSSF
+2022-0044,Araguacema,Jackson Mendes,41,,normal,RSSSF
+2022-0044,Araguacema,Jackson Mendes,84,,normal,RSSSF
+2022-0044,Araguacema,Lopes Careca,65,,normal,RSSSF
+2022-0044,Nova Conquista,Patrick,42,,normal,RSSSF
+2022-0045,Gurupi,Felipe Hulk,24,,normal,RSSSF
+2022-0045,Gurupi,Lineker,44,,penalti,RSSSF
+2022-0045,Interporto,Maikon Leite,45,1,normal,RSSSF
+2022-0045,Interporto,Bruno Humberto,68,,normal,RSSSF
+2022-0045,Interporto,Mendes,75,,normal,RSSSF
+2022-0046,Interporto,Vinícius,58,,normal,RSSSF
+2022-0047,Tocantinópolis,Jheimy,13,,penalti,RSSSF
+2022-0048,Tocantinópolis,Betão,23,,normal,RSSSF
+2022-0048,União Atlético,Jardisson,29,,normal,RSSSF
+2022-0048,União Atlético,Adriano Michael Jackson,73,,normal,RSSSF
+2022-0051,Tocantinópolis,Jheimy,16,,normal,RSSSF
+2022-0051,Tocantinópolis,Jheimy,43,,normal,RSSSF
+2022-0051,Tocantinópolis,Pedro Dias,85,,normal,RSSSF
+2023-0001,União Atlético,Jardisson,59,,normal,RSSSF
+2023-0001,Capital FC,Elenílson,37,,normal,RSSSF
+2023-0003,Tocantinópolis,Welligton Júnior,2,,normal,RSSSF
+2023-0003,Tocantinópolis,William,51,,normal,RSSSF
+2023-0004,Tocantins Miracema,Renatinho,82,,normal,RSSSF
+2023-0006,Tocantinópolis,Andrezinho,62,,normal,RSSSF
+2023-0006,Tocantinópolis,Everson Bilau,75,,normal,RSSSF
+2023-0007,Tocantins Miracema,Marinho,90,,normal,RSSSF
+2023-0008,Bela Vista-TO,Alemão,22,,normal,RSSSF
+2023-0008,Bela Vista-TO,Vinícius Eduardo,50,,normal,RSSSF
+2023-0009,Capital FC,Tony Love,87,,normal,RSSSF
+2023-0009,Bela Vista-TO,Luís Eduardo,60,,normal,RSSSF
+2023-0010,Gurupi,Igor Pato,36,,normal,RSSSF
+2023-0012,Tocantinópolis,Everson Bilau,6,,normal,RSSSF
+2023-0012,Tocantinópolis,Everson Bilau,24,,normal,RSSSF
+2023-0012,Tocantinópolis,Tiago Bagagem,10,,normal,RSSSF
+2023-0012,Tocantinópolis,Tiago Bagagem,59,,normal,RSSSF
+2023-0012,Tocantinópolis,Joel,31,,normal,RSSSF
+2023-0012,Tocantinópolis,Joel,81,,normal,RSSSF
+2023-0014,Gurupi,Igor Pato,40,,normal,RSSSF
+2023-0014,Capital FC,Tony Love,45,9,penalti,RSSSF
+2023-0015,União Atlético,Rick Sena,9,,normal,RSSSF
+2023-0015,União Atlético,Jardisson,63,,penalti,RSSSF
+2023-0016,Bela Vista-TO,Otávio,3,,normal,RSSSF
+2023-0018,Capital FC,Tony Love,24,,normal,RSSSF
+2023-0018,Interporto,Ronaldinho,8,,penalti,RSSSF
+2023-0018,Interporto,Carioca,75,,normal,RSSSF
+2023-0020,Gurupi,João Marcelo,12,,normal,RSSSF
+2023-0020,Bela Vista-TO,Douglas Dias,19,,normal,RSSSF
+2023-0021,Capital FC,Juninho,14,,normal,RSSSF
+2023-0021,Capital FC,Tony Love,48,,normal,RSSSF
+2023-0024,Tocantinópolis,Marcos Arthur,78,,normal,RSSSF
+2023-0024,Bela Vista-TO,George,72,,normal,RSSSF
+2023-0029,Capital FC,Kariri,20,,normal,RSSSF
+2023-0029,Bela Vista-TO,Douglas Dias,25,,penalti,RSSSF
+2023-0031,Bela Vista-TO,Diogo,17,,normal,RSSSF
+2023-0031,Capital FC,Zazá,90,9,normal,RSSSF
+2023-0033,Capital FC,Tony Love,16,,penalti,RSSSF
+2023-0033,Tocantinópolis,Joel,55,,normal,RSSSF
+2023-0033,Tocantinópolis,William,83,,normal,RSSSF
+2023-0034,Tocantinópolis,Gustavo Santos,15,,normal,RSSSF
+2023-0034,Tocantinópolis,Tiago Bagagem,59,,normal,RSSSF
+2023-0034,Tocantinópolis,William,68,,normal,RSSSF
+2023-0034,Tocantinópolis,Gabriel Caju,78,,normal,RSSSF
+2023-0034,Capital FC,Ibson,45,9,normal,RSSSF
+2023-0034,Capital FC,Marquinhos Bala,47,,normal,RSSSF
+2023-0034,Capital FC,Zazá,85,,normal,RSSSF
+2024-0001,Batalhão,Maikon Leite,36,,normal,RSSSF
+2024-0001,Tocantinópolis,Everson Bilau,4,,normal,RSSSF
+2024-0001,Tocantinópolis,Wanderson,50,,normal,RSSSF
+2024-0002,União Atlético,Bruno Moraes,28,,normal,RSSSF
+2024-0003,Araguaína,Márcio Júnior,44,,contra,RSSSF
+2024-0003,Capital FC,Cairo,55,,normal,RSSSF
+2024-0003,Capital FC,Wesley,60,,normal,RSSSF
+2024-0006,União Atlético,Bruno Moraes,6,,normal,RSSSF
+2024-0006,União Atlético,Matheus Morais,45,4,normal,RSSSF
+2024-0007,Bela Vista-TO,Murylo,37,,normal,RSSSF
+2024-0007,Bela Vista-TO,Edno,45,3,normal,RSSSF
+2024-0008,Araguaína,Igor Pato,44,,normal,RSSSF
+2024-0009,Tocantinópolis,Igor,49,,normal,RSSSF
+2024-0009,Tocantinópolis,Gustavo,66,,normal,RSSSF
+2024-0009,Bela Vista-TO,Célio,20,,normal,RSSSF
+2024-0010,União Atlético,Gabriel Vinícius,53,,normal,RSSSF
+2024-0011,Araguaína,Igor Pato,44,,normal,RSSSF
+2024-0011,Araguaína,Igor Pato,69,,normal,RSSSF
+2024-0012,Capital FC,Márcio Júnior,3,,normal,RSSSF
+2024-0012,Capital FC,Romário,43,,normal,RSSSF
+2024-0012,Capital FC,Hugo Moreno,79,,normal,RSSSF
+2024-0013,Tocantinópolis,Pedro Igor,56,,normal,RSSSF
+2024-0014,Bela Vista-TO,Carioca,34,,normal,RSSSF
+2024-0014,Bela Vista-TO,Célio,45,3,normal,RSSSF
+2024-0014,Tocantins Miracema,Maicon,48,,normal,RSSSF
+2024-0014,Tocantins Miracema,Anderson,55,,normal,RSSSF
+2024-0014,Tocantins Miracema,Júlio,80,,normal,RSSSF
+2024-0015,União Atlético,Bruno Moraes,55,,normal,RSSSF
+2024-0016,Araguaína,Clau,90,,normal,RSSSF
+2024-0016,Araguaína,Rafael Leandro,90,13,normal,RSSSF
+2024-0016,Gurupi,João Marcelo,65,,normal,RSSSF
+2024-0017,Batalhão,Maikon Leite,34,,normal,RSSSF
+2024-0017,Batalhão,Leonardo,56,,normal,RSSSF
+2024-0017,Tocantins Miracema,Maikon,31,,normal,RSSSF
+2024-0017,Tocantins Miracema,Danilo,48,,normal,RSSSF
+2024-0017,Tocantins Miracema,Júlio,90,2,normal,RSSSF
+2024-0018,União Atlético,Clau,42,,contra,RSSSF
+2024-0020,Capital FC,Arthurzinho,55,,normal,RSSSF
+2024-0020,Capital FC,Wesley,64,,normal,RSSSF
+2024-0021,Gurupi,Marcão,61,,normal,RSSSF
+2024-0021,Gurupi,Arian,90,1,normal,RSSSF
+2024-0021,Gurupi,Roniel,90,3,normal,RSSSF
+2024-0021,Batalhão,Rhaillan,71,,normal,RSSSF
+2024-0021,Batalhão,Cristiano,76,,normal,RSSSF
+2024-0023,Capital FC,Cairo,49,,normal,RSSSF
+2024-0023,Capital FC,Giancarlo,62,,normal,RSSSF
+2024-0024,Araguaína,Mateus Café,73,,normal,RSSSF
+2024-0024,Bela Vista-TO,Gilberto Macena,90,7,normal,RSSSF
+2024-0025,Bela Vista-TO,Diogo,2,,normal,RSSSF
+2024-0025,Gurupi,João Marcelo,20,,normal,RSSSF
+2024-0025,Gurupi,Marcão,45,1,normal,RSSSF
+2024-0026,Capital FC,Arturzinho,62,,normal,RSSSF
+2024-0026,União Atlético,Johan Arango,15,,normal,RSSSF
+2024-0026,União Atlético,Gabriel Vinícius,32,,normal,RSSSF
+2024-0026,União Atlético,Frank,51,,normal,RSSSF
+2024-0026,União Atlético,Frank,64,,normal,RSSSF
+2024-0027,Tocantinópolis,Everson Bilau,3,,normal,RSSSF
+2024-0027,Tocantinópolis,Gustavo,60,,normal,RSSSF
+2024-0027,Tocantinópolis,Pedro Igor,76,,normal,RSSSF
+2024-0028,Araguaína,Ítalo,32,,normal,RSSSF
+2024-0028,Araguaína,Café,39,,normal,RSSSF
+2024-0029,Araguaína,João Pedro,10,,normal,RSSSF
+2024-0029,União Atlético,Jean,57,,normal,RSSSF
+2024-0030,Capital FC,Giancarlo,17,,normal,RSSSF
+2024-0030,Capital FC,William,68,,normal,RSSSF
+2024-0030,Tocantinópolis,Pedro Igor,13,,normal,RSSSF
+2024-0030,Tocantinópolis,Gustavo Santos,38,,normal,RSSSF
+2024-0030,Tocantinópolis,Wanderson,85,,normal,RSSSF
+2024-0031,União Atlético,Bruno Moraes,88,,normal,RSSSF
+2024-0031,Araguaína,Giovani,45,4,normal,RSSSF
+2024-0032,Tocantinópolis,Wanderson,76,,normal,RSSSF
+2024-0033,Tocantinópolis,Robinho,28,,normal,RSSSF
+2024-0033,União Atlético,Gustavo Costa,13,,contra,RSSSF
+2024-0033,União Atlético,Jean Bala,45,3,normal,RSSSF
+2024-0034,União Atlético,Matheus Morais,47,,normal,RSSSF
+2024-0034,União Atlético,Felipe,79,,normal,RSSSF
+2024-0034,Tocantinópolis,Daniel Barros,45,5,normal,RSSSF
+2025-0001,Araguaína,Marcos Paulo,14,,normal,RSSSF
+2025-0001,Araguaína,Clau,90,6,normal,RSSSF
+2025-0001,Batalhão,Aislan,81,,normal,RSSSF
+2025-0002,Gurupi,Felipe,50,,normal,RSSSF
+2025-0002,Gurupi,Carlos Alfredo,55,,normal,RSSSF
+2025-0003,União Atlético,Gabriel Vinícius,82,,normal,RSSSF
+2025-0004,Batalhão,Allan Alencar,6,,normal,RSSSF
+2025-0004,Gurupi,Richard,40,,normal,RSSSF
+2025-0005,Bela Vista-TO,Rômulo,67,,normal,RSSSF
+2025-0005,Araguaína,Rafael Leandro,45,,normal,RSSSF
+2025-0005,Araguaína,Gabriel Cassimiro,45,2,normal,RSSSF
+2025-0005,Araguaína,Gabriel Cassimiro,68,,normal,RSSSF
+2025-0005,Araguaína,Matheus Paulista,90,,normal,RSSSF
+2025-0006,Capital FC,Wanderson,59,,normal,RSSSF
+2025-0007,Tocantinópolis,Kamdem,12,,normal,RSSSF
+2025-0007,Tocantinópolis,Alan Maia,85,,normal,RSSSF
+2025-0007,Tocantinópolis,Marquinhos Bala,90,5,normal,RSSSF
+2025-0008,Bela Vista-TO,Elves,25,,normal,RSSSF
+2025-0009,Capital FC,Cairo,37,,normal,RSSSF
+2025-0010,Gurupi,Carlos Alfredo,24,,normal,RSSSF
+2025-0010,Gurupi,Americano,83,,normal,RSSSF
+2025-0010,Gurupi,Americano,85,,normal,RSSSF
+2025-0011,Araguaína,Rivaldo,3,,normal,RSSSF
+2025-0011,Araguaína,Marcos Paulo,28,,normal,RSSSF
+2025-0012,Gurupi,Douglas Lima,39,,normal,RSSSF
+2025-0012,Araguaína,Gabriel Cassimiro,37,,normal,RSSSF
+2025-0014,Capital FC,Wanderson,11,,normal,RSSSF
+2025-0014,Capital FC,Ítalo Cauã,79,,normal,RSSSF
+2025-0014,Tocantinópolis,Marquinhos Bala,39,,normal,RSSSF
+2025-0014,Tocantinópolis,Marquinhos Bala,46,,normal,RSSSF
+2025-0014,Tocantinópolis,Rian,45,,normal,RSSSF
+2025-0015,Batalhão,Robinho,2,,normal,RSSSF
+2025-0015,Batalhão,Lucas,88,,normal,RSSSF
+2025-0015,União Atlético,Felipe Afonso,52,,normal,RSSSF
+2025-0015,União Atlético,Bruno Morais,75,,normal,RSSSF
+2025-0016,União Atlético,Gustavo Gomes,30,,normal,RSSSF
+2025-0016,União Atlético,Jean Mineiro,55,,normal,RSSSF
+2025-0017,Capital FC,Wanderson,47,,normal,RSSSF
+2025-0017,Capital FC,Vitinho,77,,normal,RSSSF
+2025-0018,Tocantinópolis,Marquinhos Bala,45,3,normal,RSSSF
+2025-0018,Gurupi,Mineiro,78,,normal,RSSSF
+2025-0019,Batalhão,Thiago Jhuan,25,,normal,RSSSF
+2025-0019,Batalhão,Thiago Jhuan,27,,normal,RSSSF
+2025-0019,Batalhão,Robinho,29,,normal,RSSSF
+2025-0019,Batalhão,Allan,45,,normal,RSSSF
+2025-0019,Batalhão,Allan,45,2,normal,RSSSF
+2025-0020,Capital FC,Vitinho,90,9,normal,RSSSF
+2025-0021,Batalhão,Julio Vitor,79,,normal,RSSSF
+2025-0021,Bela Vista-TO,Arnaldo,16,,normal,RSSSF
+2025-0022,Tocantinópolis,Rian,50,,normal,RSSSF
+2025-0023,União Atlético,Jhonattas Brasileiro,48,,normal,RSSSF
+2025-0023,União Atlético,Jhonattas Brasileiro,60,,normal,RSSSF
+2025-0023,Tocantins Miracema,Denílson Piauí,72,,normal,RSSSF
+2025-0024,Tocantinópolis,Marquinhos Bala,26,,normal,RSSSF
+2025-0024,Tocantinópolis,Rian,55,,normal,RSSSF
+2025-0024,Tocantinópolis,Eduardo,72,,normal,RSSSF
+2025-0025,Tocantins Miracema,Laerth,6,,normal,RSSSF
+2025-0025,Gurupi,Felype Hebert,22,,normal,RSSSF
+2025-0026,Capital FC,Tibúrcio,39,,contra,RSSSF
+2025-0027,Tocantinópolis,Alan Maia,22,,normal,RSSSF
+2025-0027,Tocantinópolis,Marcus Vinícius,56,,normal,RSSSF
+2025-0027,Tocantinópolis,Pedrão,81,,normal,RSSSF
+2025-0027,Tocantinópolis,Pedrinho,90,4,normal,RSSSF
+2025-0027,Batalhão,Allan Alencar,4,,normal,RSSSF
+2025-0027,Batalhão,Allan Alencar,20,,penalti,RSSSF
+2025-0028,Bela Vista-TO,Rômulo,4,,normal,RSSSF
+2025-0028,Bela Vista-TO,Arnaldo,78,,normal,RSSSF
+2025-0028,Bela Vista-TO,Marquinhos,90,4,normal,RSSSF
+2025-0029,Araguaína,Gabriel Cassimiro,34,,normal,RSSSF
+2025-0029,Capital FC,Cairo Muniz,82,,normal,RSSSF
+2025-0029,Capital FC,Jhonata Lima,90,4,normal,RSSSF
+2025-0030,Araguaína,Marcos Paulo,43,,normal,RSSSF
+2025-0030,Araguaína,Marcos Paulo,84,,normal,RSSSF
+2025-0030,Araguaína,Kevin Freitas,46,,normal,RSSSF
+2025-0031,Gurupi,Vinicius Silva,59,,normal,RSSSF
+2025-0031,Tocantinópolis,Emerson,14,,normal,RSSSF
+2025-0031,Tocantinópolis,Allan,90,2,normal,RSSSF
+2025-0032,Gurupi,Raphael Luz,89,,normal,RSSSF
+2025-0033,Araguaína,Clau,1,,normal,RSSSF
+2025-0033,Araguaína,Rafael Leandro,51,,normal,RSSSF
+2025-0033,Tocantinópolis,Emerson,55,,normal,RSSSF
+2025-0034,Tocantinópolis,Marcos,76,,normal,RSSSF
+2025-0034,Araguaína,Ailton Jr.,16,,normal,RSSSF
+2026-0001,Capital FC,Douglas,76,,normal,RSSSF
+2026-0001,Araguaína,Gabriel Cassimiro,6,,normal,RSSSF
+2026-0002,Gurupi,Maycon,43,,normal,RSSSF
+2026-0004,Bela Vista-TO,Deivisson,90,4,normal,RSSSF
+2026-0004,Guaraí,Kelvyn,81,,normal,RSSSF
+2026-0005,União Atlético,Jhonattas Brasileiro,5,,normal,RSSSF
+2026-0005,União Atlético,Thalyson Coimbra,49,,normal,RSSSF
+2026-0006,Tocantinópolis,Samuel,26,,normal,RSSSF
+2026-0006,Tocantinópolis,Pedrinho,85,,normal,RSSSF
+2026-0007,Guaraí,Kelvyn,81,,normal,RSSSF
+2026-0007,Capital FC,Pedro Testa,32,,normal,RSSSF
+2026-0007,Capital FC,Ítalo Cauã,45,4,normal,RSSSF
+2026-0007,Capital FC,Rhaillam,73,,normal,RSSSF
+2026-0008,Araguaína,Aílton,61,,normal,RSSSF
+2026-0008,Araguaína,Aílton,82,,normal,RSSSF
+2026-0009,Tocantinópolis,Hitalo,50,,normal,RSSSF
+2026-0009,Tocantinópolis,Dhonata,80,,normal,RSSSF
+2026-0010,Gurupi,Alfredo,5,,normal,RSSSF
+2026-0010,Gurupi,Igor Gomes,57,,normal,RSSSF
+2026-0010,União Atlético,Pedrão,45,5,normal,RSSSF
+2026-0011,Palmas,Danielzinho,5,,normal,RSSSF
+2026-0012,Bela Vista-TO,Arnaldo,88,,normal,RSSSF
+2026-0013,Tocantinópolis,Pedrinho,90,1,normal,RSSSF
+2026-0015,União Atlético,Thalyson Coimbra,35,,normal,RSSSF
+2026-0015,União Atlético,Jean Bala,53,,normal,RSSSF
+2026-0015,União Atlético,Nailson,85,,normal,RSSSF
+2026-0016,Capital FC,Pedro Testa,45,5,normal,RSSSF
+2026-0016,Gurupi,Souza,33,,normal,RSSSF
+2026-0017,Capital FC,Lucas Luiz,20,,normal,RSSSF
+2026-0017,Capital FC,Rhaillam,25,,normal,RSSSF
+2026-0017,Capital FC,Mindinho,34,,normal,RSSSF
+2026-0017,União Atlético,Jean Bala,15,,normal,RSSSF
+2026-0017,União Atlético,Jhonattas Brasileiro,76,,normal,RSSSF
+2026-0018,Gurupi,Souza,6,,normal,RSSSF
+2026-0018,Gurupi,Igor Gomes,26,,normal,RSSSF
+2026-0018,Gurupi,Alfredo,36,,normal,RSSSF
+2026-0018,Gurupi,Cledson,69,,normal,RSSSF
+2026-0018,Gurupi,Luis Antonio,89,,normal,RSSSF
+2026-0019,Araguaína,Vitão,1,,contra,RSSSF
+2026-0019,Araguaína,Marcos Paulo,54,,normal,RSSSF
+2026-0019,Araguaína,Gabriel Viana,63,,normal,RSSSF
+2026-0019,Guaraí,Tiago,81,,normal,RSSSF
+2026-0020,Tocantinópolis,Daniel,16,,normal,RSSSF
+2026-0021,Tocantinópolis,Ramos,25,,normal,RSSSF
+2026-0021,Tocantinópolis,Dhonatan,26,,normal,RSSSF
+2026-0022,Capital FC,Felipe Borges,49,,normal,RSSSF
+2026-0022,Palmas,Felipe Alves,47,,normal,RSSSF
+2026-0023,União Atlético,Willian Goiano,15,,normal,RSSSF
+2026-0023,União Atlético,Jardisson,28,,normal,RSSSF
+2026-0024,Bela Vista-TO,Diogo,44,,normal,RSSSF
+2026-0024,Araguaína,Gabriel Viana,10,,normal,RSSSF
+2026-0025,União Atlético,Douglas Pantera,35,,normal,RSSSF
+2026-0025,União Atlético,Thalyson Coimbra,57,,normal,RSSSF
+2026-0026,Palmas,Felipe Ferreira,48,,normal,RSSSF
+2026-0026,Palmas,Caio Marques,90,2,normal,RSSSF
+2026-0026,Bela Vista-TO,Diogo,7,,normal,RSSSF
+2026-0026,Bela Vista-TO,Diogo,45,5,normal,RSSSF
+2026-0026,Bela Vista-TO,Adalgísio Pitbull,22,,normal,RSSSF
+2026-0026,Bela Vista-TO,Caio,29,,normal,RSSSF
+2026-0026,Bela Vista-TO,Caio,90,1,normal,RSSSF
+2026-0027,Gurupi,Luis Fernando,79,,normal,RSSSF
+2026-0028,Tocantinópolis,Pedrinho,32,,normal,RSSSF
+2026-0028,Tocantinópolis,Hitalo Sousa,48,,normal,RSSSF
+2026-0028,Capital FC,Mindinho,65,,normal,RSSSF
+2026-0029,Gurupi,Lopeu,90,1,normal,RSSSF
+2026-0029,União Atlético,Jean Bala,17,,normal,RSSSF
+2026-0029,União Atlético,Pedrão,26,,normal,RSSSF
+2026-0030,Capital FC,Luquinhas,75,,normal,RSSSF
+2026-0030,Tocantinópolis,Rogério,23,,normal,RSSSF
+2026-0030,Tocantinópolis,Alemão,45,6,normal,RSSSF
+2026-0031,Tocantinópolis,Rômulo,90,3,normal,RSSSF
+2026-0031,Tocantinópolis,Rogério,90,6,normal,RSSSF
+2026-0031,Capital FC,João Monteiro,1,,normal,RSSSF
+2026-0031,Capital FC,Rhaillam,54,,normal,RSSSF
+2026-0032,Gurupi,Lopeu,21,,normal,RSSSF
+2026-0033,União Atlético,Willian Goiano,74,,normal,RSSSF
+2026-0033,Tocantinópolis,Emerson,33,,normal,RSSSF
+2026-0034,Tocantinópolis,Rômulo,45,,normal,RSSSF
+2026-0034,Tocantinópolis,Rômulo,63,,normal,RSSSF
+2026-0034,União Atlético,Thalyson Coimbra,44,,normal,RSSSF

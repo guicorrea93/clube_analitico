@@ -39,7 +39,8 @@
   "cidade": "Vitória",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "102079": {
@@ -68,6 +69,14 @@
    "bra-rs-1"
   ]
  },
+ "102573": {
+  "clube": "Atlético Cerrado",
+  "uf": "TO",
+  "cidade": "Paraíso do Tocantins",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
  "102877": {
   "clube": "Juara",
   "uf": "MT",
@@ -93,6 +102,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-pi-1"
+  ]
+ },
+ "104794": {
+  "clube": "Nova Conquista",
+  "uf": "TO",
+  "cidade": "Santa Fé do Araguaia",
+  "competicoes": [
+   "bra-to-1"
   ]
  },
  "106161": {
@@ -286,7 +303,8 @@
   "cidade": "Jaguaré",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "13253": {
@@ -538,7 +556,8 @@
   "cidade": "Macapá",
   "competicoes": [
    "bra-serie-c",
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-ap-1"
   ]
  },
  "15310": {
@@ -591,6 +610,30 @@
   "cidade": "Igaci",
   "competicoes": [
    "bra-al-1"
+  ]
+ },
+ "15359": {
+  "clube": "Colatinense",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "15361": {
+  "clube": "Rio Bananal",
+  "uf": "ES",
+  "cidade": "Rio Bananal",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "15362": {
+  "clube": "Pinheiros-ES",
+  "uf": "ES",
+  "cidade": "Pinheiros",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "15367": {
@@ -937,13 +980,46 @@
    "bra-se-1"
   ]
  },
+ "15733": {
+  "clube": "Juventude-TO",
+  "uf": "TO",
+  "cidade": "Dianópolis",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
+ "15735": {
+  "clube": "Ipiranga-TO",
+  "uf": "TO",
+  "cidade": "Aliança do Tocantins",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
+ "15736": {
+  "clube": "São José-TO",
+  "uf": "TO",
+  "cidade": "Palmas",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
  "15737": {
   "clube": "Kaburé",
   "uf": "TO",
   "cidade": "Colinas do Tocantins",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
+  ]
+ },
+ "15738": {
+  "clube": "Tubarão-TO",
+  "uf": "TO",
+  "cidade": "Palmas",
+  "competicoes": [
+   "bra-to-1"
   ]
  },
  "15739": {
@@ -952,7 +1028,8 @@
   "cidade": "Palmas",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "15766": {
@@ -1176,13 +1253,22 @@
    "bra-df-1"
   ]
  },
+ "18507": {
+  "clube": "GEL",
+  "uf": "ES",
+  "cidade": "Serra",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
  "18516": {
   "clube": "Colatina",
   "uf": "ES",
   "cidade": "Colatina",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "18622": {
@@ -1282,7 +1368,8 @@
   "uf": "ES",
   "cidade": "Ibiraçu",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "20121": {
@@ -1301,7 +1388,8 @@
   "cidade": "Linhares",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "20123": {
@@ -1320,7 +1408,8 @@
   "uf": "ES",
   "cidade": "Muniz Freire",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "20533": {
@@ -1356,7 +1445,8 @@
   "cidade": "Venda Nova do Imigrante",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "208880": {
@@ -1529,6 +1619,14 @@
   "cidade": "Fortaleza",
   "competicoes": [
    "bra-ce-1"
+  ]
+ },
+ "222466": {
+  "clube": "Batalhão",
+  "uf": "TO",
+  "cidade": "Palmas",
+  "competicoes": [
+   "bra-to-1"
   ]
  },
  "2228": {
@@ -1876,6 +1974,14 @@
   "cidade": "Batatais",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "232622": {
+  "clube": "Arsenal-TO",
+  "uf": "TO",
+  "cidade": "Tocantinópolis",
+  "competicoes": [
+   "bra-to-1"
   ]
  },
  "232684": {
@@ -2378,6 +2484,14 @@
    "bra-pa-1"
   ]
  },
+ "246927": {
+  "clube": "Araguacema",
+  "uf": "TO",
+  "cidade": "Araguacema",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
  "24836": {
   "clube": "Novorizontino",
   "uf": "SP",
@@ -2714,7 +2828,8 @@
   "cidade": "Nova Venécia",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "263296": {
@@ -2778,12 +2893,28 @@
    "bra-copa-do-brasil"
   ]
  },
+ "267801": {
+  "clube": "Bela Vista-TO",
+  "uf": "TO",
+  "cidade": "Cachoeirinha",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
  "270616": {
   "clube": "Teresina EC",
   "uf": "PI",
   "cidade": "Teresina",
   "competicoes": [
    "bra-pi-1"
+  ]
+ },
+ "270734": {
+  "clube": "Portuguesa-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
   ]
  },
  "270888": {
@@ -2944,7 +3075,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "288409": {
@@ -3176,7 +3308,8 @@
   "uf": "ES",
   "cidade": "Alegre",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3094": {
@@ -3185,7 +3318,8 @@
   "cidade": "Alvorada",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3095": {
@@ -3203,7 +3337,8 @@
   "cidade": "Macapá",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
   ]
  },
  "30992": {
@@ -3330,7 +3465,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3115": {
@@ -3678,7 +3814,8 @@
   "cidade": "Cachoeiro de Itapemirim",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3164": {
@@ -3956,7 +4093,8 @@
   "uf": "TO",
   "cidade": "Colinas do Tocantins",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3199": {
@@ -4129,7 +4267,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
   ]
  },
  "3215": {
@@ -4213,7 +4352,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "322400": {
@@ -4296,7 +4436,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3237": {
@@ -4644,7 +4785,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3283": {
@@ -4701,7 +4843,8 @@
   "uf": "AP",
   "cidade": "Santana",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
   ]
  },
  "3289": {
@@ -4740,7 +4883,8 @@
   "uf": "TO",
   "cidade": "Paraíso",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-to-1"
   ]
  },
  "3294": {
@@ -4757,7 +4901,8 @@
   "cidade": "Porto Nacional",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3297": {
@@ -4795,7 +4940,8 @@
   "uf": "AP",
   "cidade": "Santana",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-ap-1"
   ]
  },
  "32994": {
@@ -4804,7 +4950,8 @@
   "cidade": "Macapá",
   "competicoes": [
    "bra-copa-do-brasil",
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-ap-1"
   ]
  },
  "3300": {
@@ -5445,7 +5592,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3378": {
@@ -5854,7 +6002,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3427": {
@@ -6066,7 +6215,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
   ]
  },
  "3455": {
@@ -6165,7 +6315,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
+  ]
+ },
+ "3467": {
+  "clube": "São Paulo-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
   ]
  },
  "3468": {
@@ -6228,7 +6387,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3475": {
@@ -6374,7 +6534,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "3496": {
@@ -6404,7 +6565,16 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
+  ]
+ },
+ "34981": {
+  "clube": "Guaraí",
+  "uf": "TO",
+  "cidade": "Guaraí",
+  "competicoes": [
+   "bra-to-1"
   ]
  },
  "3499": {
@@ -6457,6 +6627,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-mg-1"
+  ]
+ },
+ "3503": {
+  "clube": "Tupy-ES",
+  "uf": "ES",
+  "cidade": "Vila Velha",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "3504": {
@@ -6572,7 +6750,8 @@
   "uf": "ES",
   "cidade": "Anchieta",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-es-1"
   ]
  },
  "3518": {
@@ -6696,7 +6875,8 @@
   "uf": "ES",
   "cidade": "Vila Velha",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3535": {
@@ -6727,7 +6907,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "3538": {
@@ -6748,7 +6929,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
   ]
  },
  "3540": {
@@ -7248,7 +7430,32 @@
   "cidade": "Aracruz",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
+  ]
+ },
+ "43251": {
+  "clube": "Colatina SE",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "43252": {
+  "clube": "Forte FC",
+  "uf": "ES",
+  "cidade": "Castelo",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "43253": {
+  "clube": "Capixaba",
+  "uf": "ES",
+  "cidade": "Guaçuí",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "43319": {
@@ -7318,7 +7525,8 @@
   "cidade": "Águia Branca",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "44197": {
@@ -7424,7 +7632,8 @@
   "uf": "ES",
   "cidade": "Iúna",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-es-1"
   ]
  },
  "48373": {
@@ -7449,7 +7658,8 @@
   "cidade": "Macapá",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-ap-1"
   ]
  },
  "50292": {
@@ -7607,7 +7817,16 @@
   "cidade": "Itapemirim",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
+  ]
+ },
+ "56557": {
+  "clube": "Conilon",
+  "uf": "ES",
+  "cidade": "Jaguaré",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "57013": {
@@ -7659,6 +7878,14 @@
   "cidade": "Fortaleza",
   "competicoes": [
    "bra-ce-1"
+  ]
+ },
+ "58752": {
+  "clube": "Castelo",
+  "uf": "ES",
+  "cidade": "Castelo",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "59058": {
@@ -8567,12 +8794,21 @@
    "bra-rn-1"
   ]
  },
+ "83527": {
+  "clube": "Força Jovem-TO",
+  "uf": "TO",
+  "cidade": "Lavandeira",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
  "8451": {
   "clube": "CTE Colatina",
   "uf": "ES",
   "cidade": "Colatina",
   "competicoes": [
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "84579": {
@@ -8639,7 +8875,8 @@
   "cidade": "Palmas",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-to-1"
   ]
  },
  "85473": {
@@ -8744,7 +8981,8 @@
   "uf": "TO",
   "cidade": "Araguaína",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-to-1"
   ]
  },
  "8920": {
@@ -8922,7 +9160,8 @@
   "uf": "TO",
   "cidade": "Miracema do Tocantins",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-to-1"
   ]
  },
  "94626": {
@@ -8950,6 +9189,14 @@
   "competicoes": [
    "bra-serie-d",
    "bra-ba-1"
+  ]
+ },
+ "95461": {
+  "clube": "Sport Capixaba",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "95529": {
@@ -9033,7 +9280,8 @@
   "cidade": "Linhares",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-es-1"
   ]
  },
  "9784": {
@@ -9055,6 +9303,14 @@
    "bra-serie-d",
    "bra-copa-do-brasil",
    "bra-pb-1"
+  ]
+ },
+ "98136": {
+  "clube": "Doze",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "98375": {
@@ -10013,6 +10269,118 @@
   "cidade": "Andradina",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-ap1-alianca": {
+  "clube": "Aliança-AP",
+  "uf": "AP",
+  "cidade": "Santana",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-america": {
+  "clube": "América-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-atletico-latitude-zero": {
+  "clube": "Atlético Latitude Zero",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-cea-clube": {
+  "clube": "CEA Clube",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-construcao": {
+  "clube": "Construção",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-cumau": {
+  "clube": "Cumaú",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-guarany": {
+  "clube": "Guarany-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-juventus": {
+  "clube": "Juventus-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-londrina": {
+  "clube": "Londrina-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-mazagao": {
+  "clube": "Mazagão",
+  "uf": "AP",
+  "cidade": "Mazagão",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-municipal": {
+  "clube": "Municipal-AP",
+  "uf": "AP",
+  "cidade": null,
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-ruy-barbosa": {
+  "clube": "Ruy Barbosa",
+  "uf": "AP",
+  "cidade": "Ferreira Gomes",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-treze-de-setembro": {
+  "clube": "Treze de Setembro",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
+  ]
+ },
+ "rs-ap1-uniao": {
+  "clube": "União-AP",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "competicoes": [
+   "bra-ap-1"
   ]
  },
  "rs-aparecida": {
@@ -11061,6 +11429,454 @@
   "cidade": "Jacareí",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-es1-aa-nova-venecia": {
+  "clube": "AA Nova Venécia",
+  "uf": "ES",
+  "cidade": "Nova Venécia",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-ac-colatinense": {
+  "clube": "AC Colatinense",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-alfredo-chaves": {
+  "clube": "Alfredo Chaves",
+  "uf": "ES",
+  "cidade": "Alfredo Chaves",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-america": {
+  "clube": "América-ES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-america-de-linhares": {
+  "clube": "América de Linhares",
+  "uf": "ES",
+  "cidade": "Linhares",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-americano": {
+  "clube": "Americano-ES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-atletico-de-jeronimo-monteiro": {
+  "clube": "Atlético de Jerônimo Monteiro",
+  "uf": "ES",
+  "cidade": "Jerônimo Monteiro",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-atletico-de-vila-velha": {
+  "clube": "Atlético de Vila Velha",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-bangu": {
+  "clube": "Bangu-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-barrense": {
+  "clube": "Barrense",
+  "uf": "ES",
+  "cidade": "Barra de São Francisco",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-barroso": {
+  "clube": "Barroso-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-botafogo-de-vitoria": {
+  "clube": "Botafogo de Vitória",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-caxias": {
+  "clube": "Caxias-ES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-centenario": {
+  "clube": "Centenário-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-ceunes": {
+  "clube": "CEUNES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-comercial": {
+  "clube": "Comercial-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-comercial-de-alegre": {
+  "clube": "Comercial de Alegre",
+  "uf": "ES",
+  "cidade": "Alegre",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-comercial-de-castelo": {
+  "clube": "Comercial de Castelo",
+  "uf": "ES",
+  "cidade": "Castelo",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-comercial-de-muqui": {
+  "clube": "Comercial de Muqui",
+  "uf": "ES",
+  "cidade": "Muqui",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-ferroviaria-de-joao-neiva": {
+  "clube": "Ferroviária de João Neiva",
+  "uf": "ES",
+  "cidade": "João Neiva",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-ferroviario": {
+  "clube": "Ferroviário-ES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-floriano": {
+  "clube": "Floriano",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-gremio-santo-agostinho": {
+  "clube": "Grêmio Santo Agostinho",
+  "uf": "ES",
+  "cidade": "Cachoeiro de Itapemirim",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-guarapari": {
+  "clube": "Guarapari",
+  "uf": "ES",
+  "cidade": "Guarapari",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-iii-de-maio": {
+  "clube": "III de Maio",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-industrial": {
+  "clube": "Industrial-ES",
+  "uf": "ES",
+  "cidade": "Linhares",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-ipiranga-de-afonso-claudio": {
+  "clube": "Ipiranga de Afonso Cláudio",
+  "uf": "ES",
+  "cidade": "Afonso Cláudio",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-leao-de-sao-marcos": {
+  "clube": "Leão de São Marcos",
+  "uf": "ES",
+  "cidade": "Nova Venécia",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-leopoldina-railway": {
+  "clube": "Leopoldina Railway",
+  "uf": "ES",
+  "cidade": "Vila Velha",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-mariano": {
+  "clube": "Mariano",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-mimosense": {
+  "clube": "Mimosense",
+  "uf": "ES",
+  "cidade": "Mimoso do Sul",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-moscoso": {
+  "clube": "Moscoso",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-nacional": {
+  "clube": "Nacional-ES",
+  "uf": "ES",
+  "cidade": "Itaguaçu",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-ordem-e-progresso": {
+  "clube": "Ordem e Progresso-ES",
+  "uf": "ES",
+  "cidade": "Bom Jesus do Norte",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-riachuelo": {
+  "clube": "Riachuelo-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-santa-maria": {
+  "clube": "Santa Maria-ES",
+  "uf": "ES",
+  "cidade": "Santa Maria de Jetibá",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-santa-tereza": {
+  "clube": "Santa Tereza",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-santo-antonio": {
+  "clube": "Santo Antônio-ES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-santos-de-aribiri": {
+  "clube": "Santos de Aribiri",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-santos-de-barra-de-sao-francisco": {
+  "clube": "Santos de Barra de São Francisco",
+  "uf": "ES",
+  "cidade": "Barra de São Francisco",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-santos-de-vitoria": {
+  "clube": "Santos de Vitória",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-sao-cristovao": {
+  "clube": "São Cristóvão-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-sao-gabriel": {
+  "clube": "São Gabriel-ES",
+  "uf": "ES",
+  "cidade": "São Gabriel da Palha",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-sao-joao": {
+  "clube": "São João",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-sao-silvano": {
+  "clube": "São Silvano",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-tiradentes": {
+  "clube": "Tiradentes-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-uniao": {
+  "clube": "União-ES",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-uniao-colatinense": {
+  "clube": "União Colatinense",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-uruguaiano": {
+  "clube": "Uruguaiano",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-vale-do-rio-doce": {
+  "clube": "Vale do Rio Doce",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-vasco-da-gama": {
+  "clube": "Vasco da Gama-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-veneciano": {
+  "clube": "Veneciano",
+  "uf": "ES",
+  "cidade": "Nova Venécia",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-vila-nova": {
+  "clube": "Vila Nova-ES",
+  "uf": "ES",
+  "cidade": null,
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-vilavelhense-1940": {
+  "clube": "Vilavelhense 1940",
+  "uf": "ES",
+  "cidade": "Vila Velha",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-viminas": {
+  "clube": "Viminas",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
+  ]
+ },
+ "rs-es1-vinte-de-novembro": {
+  "clube": "Vinte de Novembro",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "competicoes": [
+   "bra-es-1"
   ]
  },
  "rs-estrada-de-ferro-sorocaba": {
@@ -16488,6 +17304,46 @@
   "cidade": "Araçatuba",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-to1-clube-dos-xxx": {
+  "clube": "Clube dos XXX",
+  "uf": "TO",
+  "cidade": "Araguaína",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
+ "rs-to1-intercap": {
+  "clube": "Intercap",
+  "uf": "TO",
+  "cidade": "Paraíso do Tocantins",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
+ "rs-to1-miracema": {
+  "clube": "Miracema",
+  "uf": "TO",
+  "cidade": "Miracema do Tocantins",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
+ "rs-to1-miranorte": {
+  "clube": "Miranorte",
+  "uf": "TO",
+  "cidade": "Miranorte",
+  "competicoes": [
+   "bra-to-1"
+  ]
+ },
+ "rs-to1-paraiso-ec-1999": {
+  "clube": "Paraíso EC (1999)",
+  "uf": "TO",
+  "cidade": "Paraíso do Tocantins",
+  "competicoes": [
+   "bra-to-1"
   ]
  },
  "rs-tupa": {

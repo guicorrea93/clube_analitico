@@ -1,0 +1,346 @@
+{
+ "jogos_registrados": "37",
+ "jogos_com_resultado": "34",
+ "gols": null,
+ "completude": "86.97",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-04",
+   "mandante": "Independente",
+   "placar": "4-1",
+   "visitante": "São Paulo",
+   "code": "5D15CB1C58FDE23D5FFFED5E0C808368",
+   "nota": "[Fabinho 14f, Higo Calçoene 21, Marcus Bastos 68, Gustavo 82 | Nilson 40p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-07",
+   "mandante": "Santana",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "3BD1280FDCC5DB78E6D5EE963F88EEDC",
+   "nota": "[Lucas Victor 62f | Mauricio Feijão 90+1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-08",
+   "mandante": "Trem",
+   "placar": "1-0",
+   "visitante": "Macapá",
+   "code": "FEA3662F96B3CC30BB19C42170101691",
+   "nota": "[Michael 90+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-15",
+   "mandante": "Trem",
+   "placar": "5-0",
+   "visitante": "Santana",
+   "code": "A49A78865E5355DD2D19113395F6F04F",
+   "nota": "[Rogério Feijão 12, Alexandre Pinho 56, Gerson (2) 75p, 90+2, Pedro Foguete 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-17",
+   "mandante": "Macapá",
+   "placar": "1-2",
+   "visitante": "Oratório",
+   "code": "6232A690C81D37874286E2D21BB1B738",
+   "nota": "[Sávio 87 | Néverton 33, Abuda 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-18",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "E49F5D801B75401767D97BF7D64EA19B",
+   "nota": "[Cauã Guilherme 26]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-24",
+   "mandante": "Oratório",
+   "placar": "2-0",
+   "visitante": "Santana",
+   "code": "683B399C65BA1B96C1BE6125F6D2F799",
+   "nota": "[Abuda (2) 17, 39]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-02-25",
+   "mandante": "Independente",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "code": "7769290FE5170E257BBD739DDC2C751E",
+   "nota": "[Fabinho (2) 44f, 52, Aldair 47]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-01",
+   "mandante": "São Paulo",
+   "placar": "1-2",
+   "visitante": "Oratório",
+   "code": "7CBEED8FEEBA38E2F3CB0C9B6564E6E3",
+   "nota": "[Wandinho 50f | Ricardo 44, Abuda 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-02",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Trem",
+   "code": "3FC0BEC399ED26EFA8F3BE1BDCFA7D81",
+   "nota": "[Polaco 80]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-03",
+   "mandante": "Macapá",
+   "placar": "1-2",
+   "visitante": "Independente",
+   "code": "518522471804DC45C4C53BBAAD45453A",
+   "nota": "[Dayverson 83f | Fabinho 15, Maranhão 72]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-06",
+   "mandante": "Macapá",
+   "placar": "1-2",
+   "visitante": "Santana",
+   "code": "EE4D0F8379C3C5BCBD02D9DA40DEB1CA",
+   "nota": "[Felipe Gabriel 87 | Heuler (2) 58, 90+8]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-07",
+   "mandante": "Oratório",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "code": "A74C4A2BD64546234D47BBE0480A9949",
+   "nota": "[Joilson Lukaku 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-11",
+   "mandante": "Independente",
+   "placar": "1-0",
+   "visitante": "Trem",
+   "code": "5C3D2B640638046265967AC89774BD2A",
+   "nota": "[Balão Marabá 28f]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-15",
+   "mandante": "Santos",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "C33C99266DE9C3EA36D272D957621687",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-18",
+   "mandante": "Oratório",
+   "placar": "1-1",
+   "visitante": "Santos",
+   "code": "7FA485C54AF0386896AFF5BDAEFEDEE9",
+   "nota": "[Igor 69 | Jimmy Fazendinha 79]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-19",
+   "mandante": "São Paulo",
+   "placar": "2-3",
+   "visitante": "Macapá",
+   "code": "0F1A62BA648E0B3DD9209E34F23904F7",
+   "nota": "[Matheus 07, Ere 27 | Jônatas 11, Rian (2) 73, 81]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-21",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "C7657C8ABDD0A3905601D2B45C8B3173",
+   "nota": "[Davi 13]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-22",
+   "mandante": "Trem",
+   "placar": "2-0",
+   "visitante": "Oratório",
+   "code": "897896B4909DCE8B3D027F5222ED21F7",
+   "nota": "[Pedro Foguete (2) 25, 45+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-26",
+   "mandante": "Santana",
+   "placar": "1-1",
+   "visitante": "Independente",
+   "code": "204F83B5B2CDB690E0594A0102189EA5",
+   "nota": "[Lucas Victor 17 | Lucas Ray 10 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-27",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Macapá",
+   "code": "1D7140FBF2F7040534B92EA5021B6BFE",
+   "nota": "[Leandrinho 61 | Felipe Gabriel 41, Jeremias 90+7, Sanderson 90p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-28",
+   "mandante": "São Paulo",
+   "placar": "1-3",
+   "visitante": "Trem",
+   "code": "C7F64FFE2EF2115B70EE912CDE8A4CBB",
+   "nota": "[Bobô 89 | Pedro Foguete (2) 45, 72, Neto 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-03-31",
+   "mandante": "Santos",
+   "placar": "1-1",
+   "visitante": "Independente",
+   "code": "0BDB51837C89DE65C2C644D46EF84F14",
+   "nota": "[Dock 53 | Eduardo 03 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-04-03",
+   "mandante": "Santana",
+   "placar": "1-3",
+   "visitante": "Santos",
+   "code": "4378E4CD341B3A965FB6785AAFE0341C",
+   "nota": "[Lucas Victor 65 | Luciano Marba 48, Davi 72, Danilo 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-04-05",
+   "mandante": "Macapá",
+   "placar": "0-3",
+   "visitante": "Ypiranga",
+   "code": "747333223CFF77FE380FC179F2439544",
+   "nota": "[Enzo Ritacco (2) 09, 47, Douglas 50f]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-04-06",
+   "mandante": "Santana",
+   "placar": "7-1",
+   "visitante": "São Paulo",
+   "code": "11F120FD46A18F77FB4AC04677301935",
+   "nota": "[Lucas Victor (2) 24, 59, Luiz Guilherme 32f, Carlos Henrique 57, Ebube 62, Heuler 66, André 77 (contra) | Ere 53] [ Macapá rebaixado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-04-07",
+   "mandante": "Santos",
+   "placar": "2-0",
+   "visitante": "Trem",
+   "code": "62471BB47A7D1F390662E23D3BB4C566",
+   "nota": "[Luciano Marba 23, Michel 45+4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "2024-04-08",
+   "mandante": "Independente",
+   "placar": "2-1",
+   "visitante": "Oratório",
+   "code": "2A3BF1BF097A61170EABED188346FF7E",
+   "nota": "[Maruda 18, Balão Marabá 85 | Abuda 74]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-04-12",
+   "mandante": "Oratório",
+   "placar": "1-0",
+   "visitante": "Independente",
+   "code": "ACB648755194DD89DBBBCE57E3700FC9",
+   "nota": "[Cancelado] [Abuda 74]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-04-15",
+   "mandante": "Santos",
+   "placar": "1-1",
+   "visitante": "Trem",
+   "code": "BBF96C7B22F11A9BC08A80501D7C9BF7",
+   "nota": "[Dock 90+1p | Silvio 13p]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-04-18",
+   "mandante": "Independente",
+   "placar": "2-2",
+   "visitante": "Oratório",
+   "code": "938EB0C10F238363AA8AAB87DB4DFF97",
+   "nota": "[Cancelado] [Balão Marabá 21p, Elielton 38 | Abuda 56p, Néverton 83]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-04-20",
+   "mandante": "Trem",
+   "placar": "1-1",
+   "visitante": "Santos",
+   "code": "22FE9FD4DC2918024E20D3C12064C427",
+   "nota": "[Cancelado] [Tácio 40 | Dock 45+2]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-07-03",
+   "mandante": "Oratório",
+   "placar": "0-0",
+   "visitante": "Independente",
+   "code": "B595113481C9F8D8924B92B80D065A55",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-07-09",
+   "mandante": "Independente",
+   "placar": "2-3",
+   "visitante": "Oratório",
+   "code": "98784E50690ACF151747368C4B5CAC17",
+   "nota": "[Edlcleber 49, Lucas Rondineles 81 | Magno (2) 38, 89, Néverton 52]"
+  },
+  {
+   "fase": "2ª Fase - Semifinal",
+   "data": "2024-07-11",
+   "mandante": "Trem",
+   "placar": "WO-0",
+   "visitante": "Santos",
+   "code": "99E3C036308C7F0A00464348E225AAD2",
+   "nota": "[Santos desistiu de disputar a partida de volta]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2024-07-17",
+   "mandante": "Oratório",
+   "placar": "0-1",
+   "visitante": "Trem",
+   "code": "20E2AE73DEADA298676CED2664AF6FE9",
+   "nota": "[Gilmar 20]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "2024-07-24",
+   "mandante": "Trem",
+   "placar": "2-1",
+   "visitante": "Oratório",
+   "code": "CF4C11090B873A6C3EE4221DFE7E5342",
+   "nota": "[Aleílson 32, Mauro Ajuruteua 73 | Abuda 62]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=12FA227B89D2400AE640B2F48353714A&lang=pt-br",
+ "campeao": "Trem",
+ "vice": "Oratório"
+}

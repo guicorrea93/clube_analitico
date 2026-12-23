@@ -1,0 +1,406 @@
+{
+ "102019": {
+  "id": "102019",
+  "nome_completo": "Porto Vitória Futebol Clube",
+  "cidade": "Vitória",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2014-10-16",
+  "titulo": "Porto Vitória - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Porto Vitória"
+  ]
+ },
+ "13252": {
+  "id": "13252",
+  "nome_completo": "Associação Jaguaré Esporte Clube",
+  "cidade": "Jaguaré",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2001-08-18",
+  "titulo": "Jaguaré - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Jaguaré"
+  ]
+ },
+ "15359": {
+  "id": "15359",
+  "nome_completo": "Clube Atlético Colatinense",
+  "cidade": "Colatina",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2005-10-17",
+  "titulo": "Colatinense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Colatinense"
+  ]
+ },
+ "15361": {
+  "id": "15361",
+  "nome_completo": "Rio Bananal Futebol Clube",
+  "cidade": "Rio Bananal",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2007-01-17",
+  "titulo": "Rio Bananal - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rio Bananal"
+  ]
+ },
+ "15362": {
+  "id": "15362",
+  "nome_completo": "Pinheiros Futebol Clube",
+  "cidade": "Pinheiros",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1993-00-00",
+  "titulo": "Pinheiros-ES - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Pinheiros-ES"
+  ]
+ },
+ "18507": {
+  "id": "18507",
+  "nome_completo": "Grêmio Esportivo Laranjeiras",
+  "cidade": "Serra",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1980-05-14",
+  "titulo": "GEL - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "GEL"
+  ]
+ },
+ "20122": {
+  "id": "20122",
+  "nome_completo": "Linhares Esporte Clube",
+  "cidade": "Linhares",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "1991-03-15",
+  "titulo": "Linhares EC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Linhares EC"
+  ]
+ },
+ "208784": {
+  "id": "208784",
+  "nome_completo": "Rio Branco Futebol Clube",
+  "cidade": "Venda Nova do Imigrante",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1945-06-29",
+  "titulo": "Rio Branco de Venda Nova - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rio Branco de Venda Nova"
+  ]
+ },
+ "262496": {
+  "id": "262496",
+  "nome_completo": "Nova Venécia Futebol Clube",
+  "cidade": "Nova Venécia",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2021-04-27",
+  "titulo": "Nova Venécia FC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Nova Venécia FC"
+  ]
+ },
+ "3163": {
+  "id": "3163",
+  "nome_completo": "Cachoeiro Futebol Clube",
+  "cidade": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "1916-01-09",
+  "titulo": "Cachoeiro - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Cachoeiro"
+  ]
+ },
+ "3224": {
+  "id": "3224",
+  "nome_completo": "Associação Desportiva Ferroviária",
+  "cidade": "Cariacica",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1963-06-17",
+  "titulo": "Desportiva Ferroviária - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Desportiva Capixaba",
+   "Desportiva Ferroviária"
+  ]
+ },
+ "3236": {
+  "id": "3236",
+  "nome_completo": "Estrela do Norte Futebol Clube",
+  "cidade": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1916-01-16",
+  "titulo": "Estrela do Norte - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Estrela do Norte"
+  ]
+ },
+ "3426": {
+  "id": "3426",
+  "nome_completo": "Rio Branco Atlético Clube",
+  "cidade": "Vitória",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1913-06-21",
+  "titulo": "Rio Branco-ES - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Rio Branco-ES"
+  ]
+ },
+ "3466": {
+  "id": "3466",
+  "nome_completo": "Centro Esportivo e Recreativo Associação Atlética São Mateus",
+  "cidade": "São Mateus",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "1963-12-13",
+  "titulo": "São Mateus - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "São Mateus"
+  ]
+ },
+ "3474": {
+  "id": "3474",
+  "nome_completo": "Sociedade Desportiva Serra Futebol Clube",
+  "cidade": "Serra",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1930-06-24",
+  "titulo": "Serra - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Serra"
+  ]
+ },
+ "3503": {
+  "id": "3503",
+  "nome_completo": "Esporte Clube Tupy",
+  "cidade": "Vila Velha",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1938-10-16",
+  "titulo": "EC Tupy - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "EC Tupy"
+  ]
+ },
+ "35176": {
+  "id": "35176",
+  "nome_completo": "Rive Atlético Clube",
+  "cidade": "Alegre",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2025-05-08",
+  "titulo": "Rive A.C. - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Espírito Santo FC"
+  ]
+ },
+ "3534": {
+  "id": "3534",
+  "nome_completo": "Vilavelhense Futebol Clube",
+  "cidade": "Vila Velha",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2002-08-26",
+  "titulo": "Vilavelhense - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Vilavelhense"
+  ]
+ },
+ "3537": {
+  "id": "3537",
+  "nome_completo": "Vitória Futebol Clube",
+  "cidade": "Vitória",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1912-01-01",
+  "titulo": "Vitória-ES - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Vitória-ES"
+  ]
+ },
+ "43250": {
+  "id": "43250",
+  "nome_completo": "Esporte Clube Aracruz",
+  "cidade": "Aracruz",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "1954-06-12",
+  "titulo": "Aracruz - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Aracruz"
+  ]
+ },
+ "43251": {
+  "id": "43251",
+  "nome_completo": "Colatina Sociedade Esportiva",
+  "cidade": "Colatina",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2010-01-01",
+  "titulo": "Colatina SE - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Colatina SE"
+  ]
+ },
+ "43252": {
+  "id": "43252",
+  "nome_completo": "Forte Futebol Clube",
+  "cidade": "Castelo",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2006-08-15",
+  "titulo": "Forte FC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Forte FC"
+  ]
+ },
+ "43253": {
+  "id": "43253",
+  "nome_completo": "Capixaba Sport Club",
+  "cidade": "Guaçui",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1917-09-30",
+  "titulo": "Capixaba - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Capixaba"
+  ]
+ },
+ "44192": {
+  "id": "44192",
+  "nome_completo": "Real Noroeste Capixaba Futebol Clube",
+  "cidade": "Águia Branca",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2008-04-09",
+  "titulo": "Real Noroeste - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Real Noroeste"
+  ]
+ },
+ "56556": {
+  "id": "56556",
+  "nome_completo": "Clube Atlético Itapemirim",
+  "cidade": "Itapemirim",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "1965-12-05",
+  "titulo": "At. Itapemirim - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "At. Itapemirim"
+  ]
+ },
+ "56557": {
+  "id": "56557",
+  "nome_completo": "Conilon Futebol Clube de Jaguaré",
+  "cidade": "Jaguaré",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "2011-01-01",
+  "titulo": "Conilon - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Conilon"
+  ]
+ },
+ "58752": {
+  "id": "58752",
+  "nome_completo": "Castelo Futebol Clube",
+  "cidade": "Castelo",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": "Brasil",
+  "fundacao": "1939-01-01",
+  "titulo": "Castelo - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Castelo"
+  ]
+ },
+ "8451": {
+  "id": "8451",
+  "nome_completo": "CTE Colatina ESSE",
+  "cidade": "Colatina",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "1998-06-05",
+  "titulo": "CTE Colatina - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "CTE Colatina"
+  ]
+ },
+ "95461": {
+  "id": "95461",
+  "nome_completo": "Sport Clube Brasil Capixaba Ltda",
+  "cidade": "Colatina",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2013-00-00",
+  "titulo": "Sport Capixaba - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Sport Club Brasil Capixaba Ltd"
+  ]
+ },
+ "9783": {
+  "id": "9783",
+  "nome_completo": "Linhares Futebol Clube",
+  "cidade": "Linhares",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2001-08-16",
+  "titulo": "Linhares FC - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Linhares FC"
+  ]
+ },
+ "98136": {
+  "id": "98136",
+  "nome_completo": "Doze Futebol Clube",
+  "cidade": "Vitória",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "pais": null,
+  "fundacao": "2014-11-15",
+  "titulo": "Doze - Brasil - Jogos, Classificações, Elenco e Estatísticas",
+  "nomes_ogol": [
+   "Doze"
+  ]
+ }
+}

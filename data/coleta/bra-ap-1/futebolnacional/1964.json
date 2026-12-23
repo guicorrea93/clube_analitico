@@ -1,0 +1,193 @@
+{
+ "jogos_registrados": "20",
+ "jogos_com_resultado": "17",
+ "gols": "79",
+ "completude": "67.72",
+ "artilheiro": null,
+ "observacoes": "Há notícias que o Trem conquistou este título",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-06",
+   "mandante": "Macapá",
+   "placar": "7-1",
+   "visitante": "Trem",
+   "code": "BFC4B8DC4A7486DBC433BE50B9F4FBA5",
+   "nota": "[Avelino (3), Quarentinha, Cecílio (2), Pelé | Francisco]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-07",
+   "mandante": "Juventus EC",
+   "placar": "2-0",
+   "visitante": "Municipal",
+   "code": "2CC09841E0EA7C363DFC030E3CA0229C",
+   "nota": "[Macaco 1T, Enildo 2T]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-13",
+   "mandante": "Atlético Latitude Zero",
+   "placar": "1-9",
+   "visitante": "Santana",
+   "code": "0F97F3254C066B72C50116B778F7B8DC",
+   "nota": "[Zé Maria ?p | Antônio (contra), Côco, Palito, Pereira, Acemir, Rui, Moacir, Coroca, Sabá]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-14",
+   "mandante": "Macapá",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "F7942D61F8A4775972B65E8B29DFD06A",
+   "nota": "[Avertino, Ataíde | Alexandre, Gurjão]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-20",
+   "mandante": "Amapá",
+   "placar": "7-0",
+   "visitante": "Trem",
+   "code": "DDFB9EEEA6B09198D75A9AE1D669CAC4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-21",
+   "mandante": "Municipal",
+   "placar": "2-2",
+   "visitante": "CEA Clube",
+   "code": "31D4E5503F9B8B7F141864E20452585E",
+   "nota": "[Tico-Tico (2) | Juvenal, Maximino]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-27",
+   "mandante": "Atlético Latitude Zero",
+   "placar": "0-2",
+   "visitante": "Amapá",
+   "code": "7A4F49A9E74E172FC20973D17A551B3A",
+   "nota": "[Timbó (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-06-28",
+   "mandante": "Santana",
+   "placar": "2-1",
+   "visitante": "Juventus EC",
+   "code": "83E20B32CC4B6CCF4B5835AA2C7D52D3",
+   "nota": "[Castanhal (2) | Penafort]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-04",
+   "mandante": "Trem",
+   "placar": "2-3",
+   "visitante": "América",
+   "code": "FD4262B563A70EEE1E36A89EAF38BF72",
+   "nota": "[Zeca 1T]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-05",
+   "mandante": "Municipal",
+   "placar": "1-2",
+   "visitante": "Macapá",
+   "code": "8EC73A567CFF11D575FC159E163825D2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-11",
+   "mandante": "Juventus EC",
+   "placar": "5-0",
+   "visitante": "Atlético Latitude Zero",
+   "code": "CB6FBCCE59A35B76F49C8E5F4DF1DD5E",
+   "nota": "[Enildo (3), Américo (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-12",
+   "mandante": "América",
+   "placar": "3-3",
+   "visitante": "Municipal",
+   "code": "EE10F81C755CA8A21A913F0C06289DCE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-19",
+   "mandante": "CEA Clube",
+   "placar": "2-0",
+   "visitante": "Macapá",
+   "code": "EA5185378AB361F7BB2B395EC3989AF9",
+   "nota": "[Janguito (2) 2T, 2T]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-20",
+   "mandante": "Santana",
+   "placar": "7-0",
+   "visitante": "Trem",
+   "code": "C753837DD8ABC3BC9C3A1DB534F1C999",
+   "nota": "[Palito (3), Côco (2), Pereira, Coroca] [O jogo foi encerrado por falta de jogadores do Trem (apenas 6 em campo)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-25",
+   "mandante": "Santana",
+   "placar": "-",
+   "visitante": "Macapá",
+   "code": "CAC7D488966E9E2C30CF7B5C76CF1631",
+   "nota": "[Adiado pois o Santana foi jogar um amistoso em Soure/PA conra o Reação EC (time local)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-26",
+   "mandante": "Amapá",
+   "placar": "2-1",
+   "visitante": "Municipal",
+   "code": "64F36639A88BC2790856A5CBD40F645E",
+   "nota": "[Bereco, Biroba | Sousa]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-01",
+   "mandante": "CEA Clube",
+   "placar": "-",
+   "visitante": "América",
+   "code": "08078487389DD44BF443816B09FD5EE9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-02",
+   "mandante": "Trem",
+   "placar": "-",
+   "visitante": "Juventus EC",
+   "code": "D38633381FB275A998F3A77C4490BA08",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-22",
+   "mandante": "Juventus EC",
+   "placar": "2-1",
+   "visitante": "Santana",
+   "code": "F4A201E50262744A884F90FADFB8FBF7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-17",
+   "mandante": "Juventus EC",
+   "placar": "4-1",
+   "visitante": "Trem",
+   "code": "D6150263C9C777272B1597601FA2A6DC",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8AA34214B169C5F135860EB8CB1FF84A&lang=pt-br",
+ "campeao": "Juventus EC",
+ "vice": "-"
+}

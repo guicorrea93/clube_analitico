@@ -1,0 +1,373 @@
+{
+ "jogos_registrados": "40",
+ "jogos_com_resultado": "19",
+ "gols": "94",
+ "completude": "51.93",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1926-04-25",
+   "mandante": "Uruguayano",
+   "placar": "5-3",
+   "visitante": "Santo Antônio",
+   "code": "665A9636CB82F52FFE79BA9EF8D229F6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-04-25",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "code": "40C0CBB4EF35F224A2F64B0FC56D7E5F",
+   "nota": "[Bezerra 2T, Deca 90 | L. Marques 1Tp]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-02",
+   "mandante": "Moscoso",
+   "placar": "2-11",
+   "visitante": "Rio Branco FC",
+   "code": "2C63FA3F4E04DB7CF5326162620876FE",
+   "nota": "[Coronel 1T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-02",
+   "mandante": "Floriano",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "F483D307A9B872077885DFD41616205A",
+   "nota": "[Neneu 2T | Bezerra 1T, Ventura 2T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-16",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Uruguayano",
+   "code": "8C31C477C0C5C9031B13E82CC50A8A7D",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-16",
+   "mandante": "Santo Antônio",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "502192D46A6A48626CD58EAFFF921C31",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-23",
+   "mandante": "Moscoso",
+   "placar": "-",
+   "visitante": "América",
+   "code": "7B39A21E1D257CD129549E806EC2AB4F",
+   "nota": "[Dúvida] [Adiado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-23",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "8C249BF6A28C28B9BEBF45104FE5C493",
+   "nota": "[Dúvida] [Adiado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-30",
+   "mandante": "Santo Antônio",
+   "placar": "1-5",
+   "visitante": "Floriano",
+   "code": "3547C926245882C2E2D6A3FAF20FA1E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-30",
+   "mandante": "América",
+   "placar": "4-0",
+   "visitante": "Uruguayano",
+   "code": "3651CEA9F8710019A45E11B6656A23B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-06",
+   "mandante": "Uruguayano",
+   "placar": "1-2",
+   "visitante": "Moscoso",
+   "code": "C6920E8DB9D0855A653C14CF78A95132",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-06",
+   "mandante": "Victoria",
+   "placar": "4-1",
+   "visitante": "Rio Branco FC",
+   "code": "BE57B268DEBC23C486497FAE03B429E6",
+   "nota": "[Eugenilio 2Tp] [O Rio Branco FC abandonou o campo no 2º Tempo]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-13",
+   "mandante": "Moscoso",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "D1926862C76DD8FC2B50BDFA3543822D",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-13",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Santo Antônio",
+   "code": "038BF0461F37731D463A3A8EE55049A7",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-20",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Santo Antônio",
+   "code": "58A84BFE9F857A37390EE3916E621F7D",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-20",
+   "mandante": "Uruguayano",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "8828D30AB84ADA5F8BE494DAA45B3E16",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-27",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "Moscoso",
+   "code": "E76137A002F14916E597F7C46B3897A7",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-27",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "América",
+   "code": "8E69374E4C0AA515E5C9EA18D4D1C15A",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-04",
+   "mandante": "Floriano",
+   "placar": "1-2",
+   "visitante": "Victoria",
+   "code": "3F3F412B04457D9F5AE37211D6BCFF62",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-18",
+   "mandante": "Santo Antônio",
+   "placar": "6-2",
+   "visitante": "Uruguayano",
+   "code": "B9D270C11DE20C3EB0E246AAE2BCE7D6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-18",
+   "mandante": "Victoria",
+   "placar": "2-2",
+   "visitante": "América",
+   "code": "71649A8DE135C004E53EB5740C72E9BF",
+   "nota": "[Houve invasão de campo após o gol de empate do Vitória.O América foi considerado responsável] [Victoria ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-25",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "488532229EEF12F76BF560D1F6982B43",
+   "nota": "[Dúvida] [América não compareceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-25",
+   "mandante": "Rio Branco FC",
+   "placar": "2-0",
+   "visitante": "Moscoso",
+   "code": "13C98E95EEDCA020FA8A06A48DFB1BC5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-08-01",
+   "mandante": "Moscoso",
+   "placar": "3-4",
+   "visitante": "Santo Antônio",
+   "code": "C243958F3288971693BE89E5D49DA2BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-08-01",
+   "mandante": "Uruguayano",
+   "placar": "1-2",
+   "visitante": "Victoria",
+   "code": "527200D4FA58C70D7D40A0F844EBA6B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-08-08",
+   "mandante": "Victoria",
+   "placar": "2-3",
+   "visitante": "Santo Antônio",
+   "code": "A234D5C06F4C81895E1840E855EB2563",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-08-08",
+   "mandante": "Uruguayano",
+   "placar": "2-4",
+   "visitante": "Rio Branco FC",
+   "code": "694F0D6687E04C08407D668AD0AA9A7E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-08-15",
+   "mandante": "Rio Branco FC",
+   "placar": "2-2",
+   "visitante": "Floriano",
+   "code": "B13029654B465E16CCB1EBB5BC222EB6",
+   "nota": "[Octacilio 1T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-08-15",
+   "mandante": "América",
+   "placar": "5-0",
+   "visitante": "Moscoso",
+   "code": "0CA13615BB6671E8D6FD97DFCA391B0D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-10-24",
+   "mandante": "Uruguayano",
+   "placar": "-",
+   "visitante": "América",
+   "code": "F7CB00C805BDF3C511E6F99B5D783C8B",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-10-24",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Santo Antônio",
+   "code": "B6E0E192DED51109AC3CC34E2FD712C8",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-10-31",
+   "mandante": "Moscoso",
+   "placar": "-",
+   "visitante": "Uruguayano",
+   "code": "62A8096ABE2CF2932E20CE15D150E2AB",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-10-31",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "8B53062DFBA40C2D6AF374813547CD0A",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-07",
+   "mandante": "Santo Antônio",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "1F5EA60D0003646802CED15B8F96FCC0",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-07",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Moscoso",
+   "code": "73187B7160EEDE0352C11D9F70B46A69",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-14",
+   "mandante": "Santo Antônio",
+   "placar": "-",
+   "visitante": "América",
+   "code": "9A1D81951AE5DABE3257025BC07EE1B5",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-14",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Uruguayano",
+   "code": "8BCA4C6C5F2236CBE278A3945FEA0D7C",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-21",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Rio Branco FC",
+   "code": "865269B31927710162F01572964BAF11",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-21",
+   "mandante": "Moscoso",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "4795A22B85CEB3370B53767F4B54D934",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-28",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "9FD04058B8CB2444C8BDB711967AED7C",
+   "nota": "[Dúvida]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1754BADF39F5DA7FF7010EC8FE6020B5&lang=pt-br",
+ "campeao": "Floriano",
+ "vice": "-"
+}

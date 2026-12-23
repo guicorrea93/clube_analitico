@@ -1,0 +1,103 @@
+{
+ "jogos_registrados": "10",
+ "jogos_com_resultado": "10",
+ "gols": "30",
+ "completude": "56.80",
+ "artilheiro": null,
+ "observacoes": "Rio Branco conquistou a Taça Cidade Vitória Pesquisa: Julio Bovi Diogo",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1957-10-06",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "code": "7F82404BB98D3BFFC936B7B201FE4F73",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-10-13",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Vale",
+   "code": "C3828820E68E73B5123B3563113E4D99",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-10-13",
+   "mandante": "Americano",
+   "placar": "1-2",
+   "visitante": "Santo Antônio",
+   "code": "F6CD619DFFCC7B1DF48F1179288DF3CA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-10-20",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Vale",
+   "code": "7D57ABF0EB1109169D0289A8C229E4C5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-11-03",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Santo Antônio",
+   "code": "2ADCF57C563101FBA93321F8C2D314D1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-11-03",
+   "mandante": "Rio Branco",
+   "placar": "3-0",
+   "visitante": "Caxias",
+   "code": "295C4910E194823C2AD192699D8B4F01",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-11-17",
+   "mandante": "Vitória",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "81A9CD13463278C0FAF92CD6FBB1F56D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-11-24",
+   "mandante": "Vitória",
+   "placar": "2-3",
+   "visitante": "Caxias",
+   "code": "39775B7C995B0E99E14887F6FD448B03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1957-12-01",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "EEF4DADDEF86089365010AA60AA05B64",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1957-12-22",
+   "mandante": "Santo Antônio",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "08EF42ACD0D8B1FF72FD61D55635820A",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0B70FC5DE4B5302EA5FF2EE545353F2C&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "-"
+}

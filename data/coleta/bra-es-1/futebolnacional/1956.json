@@ -1,0 +1,58 @@
+{
+ "jogos_registrados": "5",
+ "jogos_com_resultado": "4",
+ "gols": "9",
+ "completude": "56.87",
+ "artilheiro": null,
+ "observacoes": "Vitória conquistou a Taça Cidade Vitória Pesquisa: Gerson Rodrigues Fonte: Jornal dos Sports",
+ "jogos": [
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1956-07-08",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Vale",
+   "code": "B4353FDE2E5D4157D5A2DDB9A4030480",
+   "nota": "[Roberto 87]"
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1956-07-22",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "A220A55B9FBDA1DEEC79C15098DF9718",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1956-09-02",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "604C14D6538EA88CF1B724EAC7FB5297",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1956-09-08",
+   "mandante": "Americano",
+   "placar": "-",
+   "visitante": "Vale",
+   "code": "C41A77F5969BC105B4F47C166305B5EE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1956-09-16",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Santo Antônio",
+   "code": "43F9329B93FE33FAA5B4E2E74803DE83",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=588E6997B18FDA1D4572BEE8DC59D4D5&lang=pt-br",
+ "campeao": "Vitória",
+ "vice": "-"
+}

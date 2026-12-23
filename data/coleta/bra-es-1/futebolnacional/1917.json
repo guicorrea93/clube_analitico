@@ -1,0 +1,121 @@
+{
+ "jogos_registrados": "12",
+ "jogos_com_resultado": "6",
+ "gols": "27",
+ "completude": "73.89",
+ "artilheiro": null,
+ "observacoes": "Em disputa a Taça Bernardino Monteiro. Vitória e Moscoso abandonaram a Liga em função da partida de 15/07 e criaram, juntamente com outros clubes menores (Chistovam Colombo, p.ex.) a Confederação Espirito-Santense de Sports Athleticos (CESSA) Obs: As partidas eram disputadas em 80min Pesquisa: Gerson Rodrigues Fonte: Jornal \"Diário da Manhã\"",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1917-06-03",
+   "mandante": "Rio Branco FC",
+   "placar": "3-0",
+   "visitante": "América",
+   "code": "E8E24A887E4B6C02D5BD3AEFE4CDA955",
+   "nota": "[Argeu 41, Pires 71, Pavão 85]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-06-10",
+   "mandante": "Victoria",
+   "placar": "19-0",
+   "visitante": "Moscoso FC",
+   "code": "13862C6ED6AC154E2F34D09D4220545F",
+   "nota": "[Cancelado] [Nelson (7), Jair (7), Carlos (3), Luiz, Constancio]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-06-17",
+   "mandante": "Barroso",
+   "placar": "0-8",
+   "visitante": "Rio Branco FC",
+   "code": "EDD1029DC46358DDFE2AFE2B1C458BDD",
+   "nota": "[Odilon (2), Pavão (2), Paixão (2), Argeu (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-06-24",
+   "mandante": "América",
+   "placar": "0-4",
+   "visitante": "Victoria",
+   "code": "959EAF62E2EA978C62E2EEB58098043A",
+   "nota": "[Cancelado] [Nelson 11, Luiz 18, Adroaldo 30, Pradinho 58]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-07-01",
+   "mandante": "Moscoso FC",
+   "placar": "2-1",
+   "visitante": "Barroso",
+   "code": "43B9C38C847811AAA71777C5569012E5",
+   "nota": "[Cancelado] [Castillani (2) | Laurindo]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-07-08",
+   "mandante": "Rio Branco FC",
+   "placar": "3-1",
+   "visitante": "Victoria",
+   "code": "6FC61039C2DE8BBC6591FFA98D23D17C",
+   "nota": "[Cancelado] [Pavão (2) 38, 65, Salema 64 | Lawrence 54]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-07-15",
+   "mandante": "América",
+   "placar": "3-3",
+   "visitante": "Moscoso FC",
+   "code": "560BD9B76D561D6A1FD9177363390DF9",
+   "nota": "[Cancelado] [Adroaldo 41, Samprini (2) 67, 70 | Albino, Duca, Lulu 73] [O Juiz colocou na súmula 3-2 para o América. O Moscoso e o Vitória questionaram e mesmo o placar sendo confirmado 3-3, abandonaram a LSES]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-08-19",
+   "mandante": "Barroso",
+   "placar": "1-4",
+   "visitante": "América",
+   "code": "6AFC1125F6EFC7910D04377F91302311",
+   "nota": "[Álvaro | Dadinho, Adroaldo, Sarlo, Homero I]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-09-09",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Rio Branco FC",
+   "code": "5F56535422F70F62CAAAA8A06D6989DB",
+   "nota": "[Agnaldo, Luiz | Paixão]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-09-30",
+   "mandante": "Rio Branco FC",
+   "placar": "4-0",
+   "visitante": "Barroso",
+   "code": "54BE468BF05C2151241425006049AED7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1917-10-28",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Barroso",
+   "code": "62279FE4ABC486E5B53D3E2E4B428702",
+   "nota": "[Semprini (2), Pedro | Airton]"
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1917-11-15",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "C26CF1BE67BD23C0C87BF6A7F07EA183",
+   "nota": "[Dúvida] [América venceu]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6737DA82C57709A5BF5A5E804F779E95&lang=pt-br",
+ "campeao": "América",
+ "vice": "Rio Branco FC"
+}

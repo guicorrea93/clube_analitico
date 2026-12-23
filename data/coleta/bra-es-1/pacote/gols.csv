@@ -1,0 +1,3336 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1917-0001,Rio Branco-ES,Argeu,41,,normal,RSSSF
+1917-0001,Rio Branco-ES,Pires,71,,normal,RSSSF
+1917-0001,Rio Branco-ES,Pavão,85,,normal,RSSSF
+1917-0002,Rio Branco-ES,Odilon,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Odilon,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Pavão,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Pavão,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Paixão,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Paixão,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Argeu,,,normal,RSSSF
+1917-0002,Rio Branco-ES,Argeu,,,normal,RSSSF
+1917-0006,América-ES,Semprini,,,normal,RSSSF
+1917-0006,América-ES,Semprini,,,normal,RSSSF
+1917-0006,América-ES,Pedro,,,normal,RSSSF
+1917-0006,Barroso-ES,Airton,,,normal,RSSSF
+1919-0002,São Cristóvão-ES,Lofego,,,normal,RSSSF
+1921-0010,Vitória-ES,Costancio,,,normal,RSSSF
+1921-0010,Vitória-ES,Ivan,,,normal,RSSSF
+1921-0010,Vitória-ES,Pedro,,,normal,RSSSF
+1921-0010,Moscoso,Argeu,,,normal,RSSSF
+1926-0002,América-ES,Bezerra,,,normal,RSSSF
+1926-0002,América-ES,Deca,90,,normal,RSSSF
+1926-0002,Vitória-ES,L. Marques,,,normal,RSSSF
+1932-0001,Vitória-ES,Gerson,72,,normal,RSSSF
+1932-0001,Vitória-ES,Heitor 'Tanque',74,,normal,RSSSF
+1932-0002,Rio Branco-ES,Eusiquio,1,,normal,RSSSF
+1932-0002,Rio Branco-ES,Eusiquio,2,,normal,RSSSF
+1932-0002,Rio Branco-ES,Cícero,3,,normal,RSSSF
+1932-0002,Rio Branco-ES,Otacílio,4,,normal,RSSSF
+1932-0012,São João,Romualdo,55,,normal,RSSSF
+1932-0015,Vitória-ES,Heitor 'Tanque',1,,normal,RSSSF
+1932-0015,Vitória-ES,Irineu,2,,normal,RSSSF
+1932-0015,Vitória-ES,Alci,3,,normal,RSSSF
+1932-0015,Vitória-ES,Alci,4,,normal,RSSSF
+1932-0016,Viminas,Horácio,58,,normal,RSSSF
+1932-0021,Santo Antônio-ES,Boca Azul,,,normal,RSSSF
+1932-0021,Santo Antônio-ES,Valfredo,,,normal,RSSSF
+1932-0021,Rio Branco-ES,Lacinio,,,normal,RSSSF
+1932-0021,Rio Branco-ES,Lacinio,,,normal,RSSSF
+1932-0022,Vitória-ES,Alci,,,normal,RSSSF
+1932-0022,Vitória-ES,Abreu,,,normal,RSSSF
+1932-0022,Vitória-ES,Cecê,,,normal,RSSSF
+1932-0022,Vitória-ES,Heitor 'Tanque',,,normal,RSSSF
+1932-0022,Vitória-ES,Heitor 'Tanque',,,normal,RSSSF
+1932-0024,Rio Branco-ES,Eusiquio,1,,normal,RSSSF
+1932-0024,Rio Branco-ES,Lacinio,2,,normal,RSSSF
+1932-0024,Vitória-ES,Heitor 'Tanque',1,,normal,RSSSF
+1932-0024,Vitória-ES,Cecê,2,,normal,RSSSF
+1932-0024,Vitória-ES,Amauri,3,,normal,RSSSF
+1932-0028,Vitória-ES,Alci,10,,normal,RSSSF
+1974-0001,Ferroviária de João Neiva,Padre Carlos,33,,normal,RSSSF
+1974-0001,Desportiva-ES,Jaldemir,53,,normal,RSSSF
+1974-0001,Desportiva-ES,Jaldemir,60,,normal,RSSSF
+1974-0001,Desportiva-ES,Zezinho,80,,normal,RSSSF
+1974-0003,Santo Antônio-ES,Jorginho,11,,normal,RSSSF
+1974-0003,Rio Branco-ES,Baiano,33,,normal,RSSSF
+1974-0004,Rio Branco-ES,Baiano,24,,normal,RSSSF
+1974-0004,Rio Branco-ES,Baiano,83,,normal,RSSSF
+1974-0004,Ferroviária de João Neiva,Helinho,60,,normal,RSSSF
+1974-0005,Desportiva-ES,Zezinho,29,,normal,RSSSF
+1974-0005,Desportiva-ES,Zezinho,87,,normal,RSSSF
+1974-0005,Desportiva-ES,Evandro,85,,normal,RSSSF
+1974-0006,América de Linhares,Orlando,4,,normal,RSSSF
+1974-0006,Santo Antônio-ES,Ziza,24,,normal,RSSSF
+1974-0007,Vitória-ES,Morango,32,,normal,RSSSF
+1974-0007,Vitória-ES,Amadeu,56,,normal,RSSSF
+1974-0007,Vitória-ES,Cláudio,89,,normal,RSSSF
+1974-0008,Rio Branco-ES,Baiano,3,,normal,RSSSF
+1974-0008,Rio Branco-ES,João Francisco,40,,normal,RSSSF
+1974-0008,América de Linhares,Ciro,66,,normal,RSSSF
+1974-0009,Desportiva-ES,Bira,24,,normal,RSSSF
+1974-0009,Desportiva-ES,Land,57,,normal,RSSSF
+1974-0009,Desportiva-ES,Land,65,,normal,RSSSF
+1974-0011,Vitória-ES,Morango,47,,normal,RSSSF
+1974-0012,Desportiva-ES,Zezinho,20,,normal,RSSSF
+1974-0013,Ferroviária de João Neiva,Batata,5,,normal,RSSSF
+1974-0013,Ferroviária de João Neiva,Carlinhos,78,,normal,RSSSF
+1974-0013,América de Linhares,Catu,67,,normal,RSSSF
+1974-0014,Vitória-ES,Noquinha,75,,normal,RSSSF
+1974-0017,América de Linhares,Pancho,73,,normal,RSSSF
+1974-0018,Desportiva-ES,Bira,54,,normal,RSSSF
+1974-0019,Rio Branco-ES,Rogério,36,,normal,RSSSF
+1974-0019,Rio Branco-ES,Baiano,73,,normal,RSSSF
+1974-0020,Santo Antônio-ES,Eli,39,,penalti,RSSSF
+1974-0021,Desportiva-ES,Zezinho,88,,normal,RSSSF
+1974-0021,Vitória-ES,Paulo Roberto,6,,penalti,RSSSF
+1974-0022,Vitória-ES,Paulo Roberto,16,,normal,RSSSF
+1974-0022,Vitória-ES,Noquinha,33,,normal,RSSSF
+1974-0022,Ferroviária de João Neiva,Lula,85,,normal,RSSSF
+1974-0023,América de Linhares,Osvaldir,48,,normal,RSSSF
+1974-0023,América de Linhares,Puri,86,,normal,RSSSF
+1974-0023,Rio Branco-ES,Rogério,64,,normal,RSSSF
+1974-0023,Rio Branco-ES,Zezé,71,,normal,RSSSF
+1974-0024,Santo Antônio-ES,Arnaldo,58,,normal,RSSSF
+1974-0025,Vitória-ES,Kiko,70,,normal,RSSSF
+1974-0025,Rio Branco-ES,Kolisek,44,,normal,RSSSF
+1974-0025,Rio Branco-ES,Kolisek,77,,normal,RSSSF
+1974-0026,Desportiva-ES,Zezinho,,,normal,RSSSF
+1974-0026,Desportiva-ES,Zezinho,,,normal,RSSSF
+1974-0026,Desportiva-ES,Sérgio,,,normal,RSSSF
+1974-0026,América de Linhares,Orlando,,,normal,RSSSF
+1974-0026,América de Linhares,Orlando,,,normal,RSSSF
+1974-0027,Ferroviária de João Neiva,Ferreira,,,normal,RSSSF
+1974-0027,Santo Antônio-ES,João Viana,,,normal,RSSSF
+1974-0028,Desportiva-ES,Zezinho,43,,normal,RSSSF
+1974-0028,Desportiva-ES,Zezinho,44,,normal,RSSSF
+1974-0028,Rio Branco-ES,Kolisek,70,,normal,RSSSF
+1974-0029,Santo Antônio-ES,Eli,31,,normal,RSSSF
+1974-0030,América de Linhares,Orlando,64,,normal,RSSSF
+1974-0031,Desportiva-ES,Zezinho,3,,normal,RSSSF
+1974-0031,Desportiva-ES,Jaldemir,76,,normal,RSSSF
+1974-0031,Desportiva-ES,Deco,77,,normal,RSSSF
+1974-0032,Rio Branco-ES,Baiano,8,,normal,RSSSF
+1974-0032,Rio Branco-ES,João Francisco,42,,normal,RSSSF
+1974-0032,Rio Branco-ES,Neguinho,72,,normal,RSSSF
+1974-0032,Vitória-ES,Dico,50,,normal,RSSSF
+1974-0034,Desportiva-ES,Sérgio,56,,normal,RSSSF
+1974-0035,Desportiva-ES,Evandro,67,,normal,RSSSF
+1974-0036,Vitória-ES,Firmino,57,,normal,RSSSF
+1975-0024,Vitória-ES,Moreira,27,,normal,RSSSF
+1980-0002,Desportiva-ES,Gilberto,33,,normal,RSSSF
+1980-0003,Colatina,Quincas,3,,normal,RSSSF
+1980-0003,Colatina,Quincas,9,,normal,RSSSF
+1980-0004,São Mateus,Melito,82,,normal,RSSSF
+1980-0004,Barrense,Hélio,71,,normal,RSSSF
+1980-0004,Barrense,Zezinho,88,,normal,RSSSF
+1980-0005,Colatina,Adwalter,43,,normal,RSSSF
+1980-0005,Colatina,Quincas,88,,normal,RSSSF
+1980-0006,São Mateus,Domingos,11,,normal,RSSSF
+1980-0006,São Mateus,Edílson de Souza Pereira,85,,normal,RSSSF
+1980-0007,Barrense,Carlos Eduardo,10,,normal,RSSSF
+1980-0007,Barrense,Zezinho,72,,normal,RSSSF
+1980-0007,Barrense,Zezinho,88,,normal,RSSSF
+1980-0008,Desportiva-ES,Dario,3,,normal,RSSSF
+1980-0008,Desportiva-ES,Dario,43,,normal,RSSSF
+1980-0009,Colatina,Flecha,8,,normal,RSSSF
+1980-0009,Colatina,Quincas,58,,normal,RSSSF
+1980-0009,Colatina,Carlinhos,85,,normal,RSSSF
+1980-0010,América de Linhares,Orlando,6,,penalti,RSSSF
+1980-0010,América de Linhares,Serginho,57,,normal,RSSSF
+1980-0011,Leão de São Marcos,Bina,5,,normal,RSSSF
+1980-0011,Leão de São Marcos,Bina,75,,normal,RSSSF
+1980-0011,Leão de São Marcos,Evanir,85,,normal,RSSSF
+1980-0011,Ibiraçu,Jairzinho,67,,normal,RSSSF
+1980-0011,Ibiraçu,Rangel,80,,normal,RSSSF
+1980-0012,Desportiva-ES,Zuza,32,,normal,RSSSF
+1980-0012,Desportiva-ES,Paulistinha,47,,normal,RSSSF
+1980-0013,Ibiraçu,Jairzinho,12,,normal,RSSSF
+1980-0013,Barrense,Zezinho,35,,normal,RSSSF
+1980-0014,Colatina,Quincas,5,,normal,RSSSF
+1980-0014,Colatina,Quincas,34,,normal,RSSSF
+1980-0015,Leão de São Marcos,Luiz Antonio Carraro,54,,normal,RSSSF
+1980-0015,Leão de São Marcos,Almir,60,,normal,RSSSF
+1980-0015,Nacional-ES,José Evanílton S. Moreira,70,,normal,RSSSF
+1980-0018,Colatina,Carlinhos,8,,normal,RSSSF
+1980-0019,Nacional-ES,Sidney,22,,normal,RSSSF
+1980-0019,Nacional-ES,Sidney,47,,normal,RSSSF
+1980-0019,Ibiraçu,Rangel,62,,normal,RSSSF
+1980-0019,Ibiraçu,Rangel,84,,normal,RSSSF
+1980-0020,Desportiva-ES,Edu,11,,normal,RSSSF
+1980-0020,Desportiva-ES,Botelho,40,,normal,RSSSF
+1980-0020,São Mateus,Helton,22,,normal,RSSSF
+1980-0020,São Mateus,Domingos,66,,normal,RSSSF
+1980-0021,Barrense,Zezinho,38,,normal,RSSSF
+1980-0021,Barrense,Zezinho,64,,normal,RSSSF
+1980-0021,Barrense,Paulo Souza,49,,normal,RSSSF
+1980-0021,Barrense,Japonês,56,,normal,RSSSF
+1980-0021,Barrense,Carlos Eduardo,83,,normal,RSSSF
+1980-0022,América de Linhares,José Santana,24,,normal,RSSSF
+1980-0022,América de Linhares,Orlando,27,,normal,RSSSF
+1980-0022,América de Linhares,Orlando,87,,normal,RSSSF
+1980-0022,América de Linhares,Lulinha,75,,normal,RSSSF
+1980-0023,São Mateus,Melito,12,,normal,RSSSF
+1980-0023,São Mateus,Domingos,13,,normal,RSSSF
+1980-0023,Ibiraçu,Chico Gianizelli,65,,normal,RSSSF
+1980-0024,Colatina,Carlinhos,55,,normal,RSSSF
+1980-0025,Desportiva-ES,Botelho,49,,normal,RSSSF
+1980-0025,Barrense,Zezinho,40,,normal,RSSSF
+1980-0025,Barrense,Zezinho,57,,normal,RSSSF
+1980-0026,Leão de São Marcos,Paulo Sérgio,58,,normal,RSSSF
+1980-0029,América de Linhares,Orlando,31,,normal,RSSSF
+1980-0029,América de Linhares,Orlando,44,,normal,RSSSF
+1980-0030,Barrense,Zezinho,23,,normal,RSSSF
+1980-0030,Barrense,Zezinho,60,,normal,RSSSF
+1980-0030,Barrense,Paulo Souza,82,,normal,RSSSF
+1980-0031,Colatina,Quincas,75,,normal,RSSSF
+1980-0032,Desportiva-ES,Geovani,10,,normal,RSSSF
+1980-0032,Desportiva-ES,Paulistinha,13,,normal,RSSSF
+1980-0032,Desportiva-ES,Zuza,30,,normal,RSSSF
+1980-0032,Desportiva-ES,Zuza,55,,normal,RSSSF
+1980-0032,Desportiva-ES,Botelho,48,,normal,RSSSF
+1980-0032,Desportiva-ES,Kléber,80,,normal,RSSSF
+1980-0032,Desportiva-ES,Dario,85,,normal,RSSSF
+1980-0033,Barrense,Zezinho,19,,normal,RSSSF
+1980-0033,Barrense,Zezinho,61,,normal,RSSSF
+1980-0033,Ibiraçu,Rangel,56,,normal,RSSSF
+1980-0034,Colatina,César,46,,normal,RSSSF
+1980-0034,Colatina,Quincas,85,,normal,RSSSF
+1980-0034,Colatina,Quincas,87,,normal,RSSSF
+1980-0034,São Mateus,Melito,11,,normal,RSSSF
+1980-0035,Leão de São Marcos,José Carlos Leal,15,,normal,RSSSF
+1980-0036,Desportiva-ES,Zuza,73,,normal,RSSSF
+1980-0036,Desportiva-ES,Geovani,83,,normal,RSSSF
+1980-0037,Ibiraçu,Dezinho,82,,normal,RSSSF
+1980-0037,Ibiraçu,Rangel,85,,normal,RSSSF
+1980-0037,Ibiraçu,Josias Pignaton,86,,normal,RSSSF
+1980-0038,Colatina,Flecha,78,,normal,RSSSF
+1980-0039,São Mateus,Sérgio,14,,normal,RSSSF
+1980-0039,São Mateus,Melito,32,,normal,RSSSF
+1980-0039,São Mateus,Hércules,45,,normal,RSSSF
+1980-0039,São Mateus,Benedito Passos,86,,normal,RSSSF
+1980-0040,América de Linhares,Zé Carlos,22,,normal,RSSSF
+1980-0040,América de Linhares,Orlando,67,,normal,RSSSF
+1980-0041,Ibiraçu,Peixinho,30,,normal,RSSSF
+1980-0041,Desportiva-ES,Geovani,2,,normal,RSSSF
+1980-0041,Desportiva-ES,Dario,81,,normal,RSSSF
+1980-0058,Ordem e Progresso-ES,Arthur,35,,normal,RSSSF
+1980-0058,Ordem e Progresso-ES,Arthur,65,,normal,RSSSF
+1980-0058,Castelo,Aor?,57,,contra,RSSSF
+1980-0059,Guarapari,Luiz Antônio,70,,normal,RSSSF
+1980-0059,Vitória-ES,Wedson,8,,contra,RSSSF
+1980-0059,Vitória-ES,Joadir,12,,normal,RSSSF
+1980-0060,Rio Branco-ES,Da Silva,70,,normal,RSSSF
+1980-0060,Rio Branco-ES,Da Silva,89,,normal,RSSSF
+1980-0061,Vitória-ES,João Francisco,75,,normal,RSSSF
+1980-0062,Guarapari,Roberto,46,,normal,RSSSF
+1980-0063,Estrela do Norte,Aurê,23,,normal,RSSSF
+1980-0064,Santo Antônio-ES,Coradini,31,,normal,RSSSF
+1980-0064,Santo Antônio-ES,Coradini,57,,normal,RSSSF
+1980-0064,Santo Antônio-ES,Saldanha,52,,normal,RSSSF
+1980-0064,Grêmio Santo Agostinho,Farley,36,,normal,RSSSF
+1980-0065,Rio Branco-ES,Parraro,59,,normal,RSSSF
+1980-0065,Rio Branco-ES,Parraro,79,,normal,RSSSF
+1980-0065,Rio Branco-ES,Da Silva,62,,normal,RSSSF
+1980-0065,Ordem e Progresso-ES,Arthur,21,,normal,RSSSF
+1980-0066,Vitória-ES,Rubão,55,,normal,RSSSF
+1980-0066,Vitória-ES,Alípio,90,17,penalti,RSSSF
+1980-0066,Grêmio Santo Agostinho,Carone,72,,normal,RSSSF
+1980-0067,Estrela do Norte,Mangueira,29,,normal,RSSSF
+1980-0067,Estrela do Norte,Alexandre,54,,normal,RSSSF
+1980-0067,Estrela do Norte,Aurê,60,,normal,RSSSF
+1980-0067,Estrela do Norte,João Carlos,88,,normal,RSSSF
+1980-0070,Grêmio Santo Agostinho,Carone,11,,normal,RSSSF
+1980-0070,Grêmio Santo Agostinho,Gilmar,75,,normal,RSSSF
+1980-0070,Ordem e Progresso-ES,Três Rios,4,,normal,RSSSF
+1980-0070,Ordem e Progresso-ES,Admílson,10,,normal,RSSSF
+1980-0070,Ordem e Progresso-ES,Arthur,32,,normal,RSSSF
+1980-0071,Guarapari,Ricardo,32,,normal,RSSSF
+1980-0072,Vitória-ES,João Francisco,89,,normal,RSSSF
+1980-0073,Rio Branco-ES,Parraro,75,,normal,RSSSF
+1980-0076,Castelo,Carlos Augusto,21,,normal,RSSSF
+1980-0077,Estrela do Norte,Barata,5,,normal,RSSSF
+1980-0078,Ordem e Progresso-ES,Arthur,35,,normal,RSSSF
+1980-0078,Vitória-ES,Naldo,34,,normal,RSSSF
+1980-0078,Vitória-ES,Luiz Carlos,59,,normal,RSSSF
+1980-0080,Rio Branco-ES,Carlinhos Bourguignon,11,,normal,RSSSF
+1980-0081,Ordem e Progresso-ES,Três Rios,65,,normal,RSSSF
+1980-0081,Ordem e Progresso-ES,Arthur,75,,normal,RSSSF
+1980-0081,Ordem e Progresso-ES,Arthur,77,,normal,RSSSF
+1980-0081,Santo Antônio-ES,Wilson,36,,normal,RSSSF
+1980-0081,Santo Antônio-ES,Lamparina,80,,normal,RSSSF
+1980-0081,Santo Antônio-ES,Lamparina,84,,normal,RSSSF
+1980-0082,Guarapari,Luiz Antônio,22,,normal,RSSSF
+1980-0083,Estrela do Norte,Aurê,7,,normal,RSSSF
+1980-0083,Vitória-ES,Rubérico ??,,,normal,RSSSF
+1980-0083,Vitória-ES,Naldo,21,,normal,RSSSF
+1980-0084,Rio Branco-ES,Carlinhos Bourguignon,28,,normal,RSSSF
+1980-0084,Rio Branco-ES,Parraro,73,,normal,RSSSF
+1980-0085,Rio Branco-ES,Ivanildo,21,,normal,RSSSF
+1980-0085,Rio Branco-ES,Parraro,88,,normal,RSSSF
+1980-0086,Vitória-ES,Rubão,18,,normal,RSSSF
+1980-0086,Vitória-ES,Elizeu,40,,normal,RSSSF
+1980-0086,Guarapari,Luiz Antônio,69,,normal,RSSSF
+1980-0087,Estrela do Norte,Aurê,57,,normal,RSSSF
+1980-0088,Castelo,Sérgio Roberto,7,,normal,RSSSF
+1980-0088,Castelo,Sérgio Roberto,22,,normal,RSSSF
+1980-0088,Castelo,Abílio,21,,normal,RSSSF
+1980-0088,Castelo,Fausto,51,,normal,RSSSF
+1980-0088,Ordem e Progresso-ES,Gílson,1,,normal,RSSSF
+1980-0088,Ordem e Progresso-ES,Jorge/OG,,,normal,RSSSF
+1980-0089,Rio Branco-ES,Vicente,4,,normal,RSSSF
+1980-0089,Rio Branco-ES,Vicente,32,,normal,RSSSF
+1980-0089,Rio Branco-ES,Ivanildo,31,,normal,RSSSF
+1980-0089,Rio Branco-ES,Ivanildo,65,,normal,RSSSF
+1980-0089,Rio Branco-ES,Serginho,68,,normal,RSSSF
+1980-0089,Rio Branco-ES,Parraro,72,,normal,RSSSF
+1980-0089,Rio Branco-ES,Carlinhos Bourguignon,90,,normal,RSSSF
+1980-0089,Grêmio Santo Agostinho,Carone,85,,normal,RSSSF
+1980-0090,Estrela do Norte,João Carlos,25,,normal,RSSSF
+1980-0090,Guarapari,Roberto,60,,normal,RSSSF
+1980-0091,Castelo,Abílio,30,,normal,RSSSF
+1980-0091,Castelo,Ubiratan Rosa Passos,58,,normal,RSSSF
+1980-0091,Santo Antônio-ES,Coradini,42,,normal,RSSSF
+1980-0092,Vitória-ES,Luiz Carlos,10,,normal,RSSSF
+1980-0092,Vitória-ES,Luiz Carlos,82,,normal,RSSSF
+1980-0092,Vitória-ES,Rubérico,50,,normal,RSSSF
+1980-0092,Vitória-ES,Naldo,59,,normal,RSSSF
+1980-0092,Vitória-ES,Naldo,85,,normal,RSSSF
+1980-0093,Guarapari,Luiz Antônio,2,,normal,RSSSF
+1980-0093,Castelo,Abílio,35,,normal,RSSSF
+1980-0094,Vitória-ES,João Francisco,21,,normal,RSSSF
+1980-0095,Ordem e Progresso-ES,Arthur,32,,penalti,RSSSF
+1980-0095,Ordem e Progresso-ES,Gílson,42,,normal,RSSSF
+1980-0095,Ordem e Progresso-ES,Gílson,61,,normal,RSSSF
+1980-0095,Ordem e Progresso-ES,Leão,80,,normal,RSSSF
+1980-0095,Rio Branco-ES,Carlinhos Bourguignon,41,,normal,RSSSF
+1980-0095,Rio Branco-ES,Parraro,70,,normal,RSSSF
+1980-0095,Rio Branco-ES,Sidnei,83,,normal,RSSSF
+1980-0096,Estrela do Norte,Barata,65,,normal,RSSSF
+1980-0096,Estrela do Norte,João Carlos,80,,normal,RSSSF
+1980-0097,Santo Antônio-ES,Da Silva,10,,normal,RSSSF
+1980-0097,Ordem e Progresso-ES,Arthur,85,,normal,RSSSF
+1980-0098,Vitória-ES,Pedrinho,52,,contra,RSSSF
+1980-0098,Vitória-ES,João Francisco,54,,normal,RSSSF
+1980-0098,Vitória-ES,Alípio,57,,normal,RSSSF
+1980-0098,Estrela do Norte,João Carlos,16,,normal,RSSSF
+1980-0098,Estrela do Norte,Quico,84,,normal,RSSSF
+1980-0099,Grêmio Santo Agostinho,Carone,54,,normal,RSSSF
+1980-0099,Grêmio Santo Agostinho,Carone,56,,normal,RSSSF
+1980-0099,Guarapari,Ricardo,25,,normal,RSSSF
+1980-0099,Guarapari,Ricardo,34,,normal,RSSSF
+1980-0099,Guarapari,Roberto,57,,normal,RSSSF
+1980-0100,Castelo,Corinto,63,,normal,RSSSF
+1980-0100,Rio Branco-ES,Da Silva,15,,normal,RSSSF
+1980-0100,Rio Branco-ES,Parraro,88,,normal,RSSSF
+1990-0088,Guarapari,Cacau,88,,contra,RSSSF
+1990-0088,Colatina,Arildo,31,,normal,RSSSF
+2001-0001,Estrela do Norte,Carlinhos,,,normal,RSSSF
+2001-0001,Estrela do Norte,Boiadeiro,,,normal,RSSSF
+2001-0004,Cachoeiro,Valério,,,normal,RSSSF
+2001-0013,Alegrense,Paulo Renato,,,normal,RSSSF
+2001-0015,Alegrense,Amarildo,,,normal,RSSSF
+2001-0016,Estrela do Norte,Carlinhos,,,normal,RSSSF
+2001-0016,Estrela do Norte,Lira,,,normal,RSSSF
+2001-0016,Estrela do Norte,Luís Fabiano,,,normal,RSSSF
+2001-0017,Serra,Lala,,,normal,RSSSF
+2001-0017,Serra,Lala,,,normal,RSSSF
+2001-0017,Serra,Rigoberto,,,normal,RSSSF
+2001-0017,Serra,Rodrigo,,,normal,RSSSF
+2001-0017,Serra,Evaldo,,,normal,RSSSF
+2001-0018,Rio Branco-ES,Índio,,,normal,RSSSF
+2001-0018,Rio Branco-ES,Índio,,,normal,RSSSF
+2001-0018,Rio Branco-ES,Flávio,,,normal,RSSSF
+2001-0018,Rio Branco-ES,Álvaro,,,normal,RSSSF
+2001-0018,Rio Branco-ES,Márcio Paiva,,,normal,RSSSF
+2001-0018,Rio Branco-ES,Michel,,,normal,RSSSF
+2001-0022,Alegrense,Vinícius,,,normal,RSSSF
+2001-0023,Serra,Rigoberto,,,normal,RSSSF
+2001-0023,Serra,Lala,,,normal,RSSSF
+2001-0024,Alegrense,Admilson,,,normal,RSSSF
+2001-0024,Alegrense,Amarildo,,,normal,RSSSF
+2001-0024,Alegrense,Eduardo,,,normal,RSSSF
+2001-0026,São Mateus,Robinho,,,normal,RSSSF
+2001-0028,Cachoeiro,Valério,,,normal,RSSSF
+2001-0029,São Mateus,Pedro Paulo,,,normal,RSSSF
+2001-0030,Cachoeiro,André Biquinho,,,normal,RSSSF
+2001-0030,Cachoeiro,Valério,,,normal,RSSSF
+2001-0031,Rio Branco-ES,Flávio,,,normal,RSSSF
+2001-0031,Rio Branco-ES,Flávio,,,normal,RSSSF
+2001-0032,Alegrense,Amarildo,,,normal,RSSSF
+2001-0040,Serra,Lala,,,normal,RSSSF
+2001-0041,Riachuelo-ES,Cosme,,,normal,RSSSF
+2001-0041,Riachuelo-ES,Elias,,,normal,RSSSF
+2001-0043,São Mateus,Fábio,,,normal,RSSSF
+2001-0044,Serra,Ricardo Alemão,,,normal,RSSSF
+2001-0049,Linhares EC,Evilmar,,,normal,RSSSF
+2001-0049,Linhares EC,Evilmar,,,normal,RSSSF
+2001-0049,Linhares EC,Evilmar,,,normal,RSSSF
+2001-0055,Cachoeiro,Valério,,,normal,RSSSF
+2001-0055,Cachoeiro,Fábio Vigo,,,normal,RSSSF
+2001-0056,Linhares EC,Evilmar,,,normal,RSSSF
+2001-0067,Alegrense,Alexandre Baby,,,normal,RSSSF
+2001-0067,Alegrense,Nenzão,,,normal,RSSSF
+2001-0067,Alegrense,Paulo Renato,,,normal,RSSSF
+2001-0072,Linhares EC,Keper,,,normal,RSSSF
+2001-0074,Cachoeiro,Edinho,,,normal,RSSSF
+2001-0074,Cachoeiro,Fábio Vigo,,,normal,RSSSF
+2001-0075,Serra,Evaldo,,,normal,RSSSF
+2001-0077,Cachoeiro,Valério,,,normal,RSSSF
+2001-0082,Desportiva-ES,Douglas,,,normal,RSSSF
+2001-0084,Rio Branco-ES,César,,,normal,RSSSF
+2001-0088,Estrela do Norte,Marcos Roberto,,,normal,RSSSF
+2001-0088,Estrela do Norte,Marcos Roberto,,,normal,RSSSF
+2001-0088,Estrela do Norte,Marco Antônio/OG,,,normal,RSSSF
+2001-0088,Estrela do Norte,Boiadeiro,,,normal,RSSSF
+2001-0089,Serra,Rodrigo,,,normal,RSSSF
+2001-0089,Serra,Amaral,,,normal,RSSSF
+2001-0099,Cachoeiro,Valério,,,normal,RSSSF
+2001-0099,Cachoeiro,Joãozinho,,,normal,RSSSF
+2001-0099,Cachoeiro,Samarone,,,normal,RSSSF
+2001-0099,Cachoeiro,Fábio Vigo,,,normal,RSSSF
+2001-0100,Estrela do Norte,Betinho,,,normal,RSSSF
+2001-0100,Estrela do Norte,Boiadeiro,,,normal,RSSSF
+2001-0100,Estrela do Norte,Marcos Roberto,,,normal,RSSSF
+2001-0101,Alegrense,Amarildo,,,normal,RSSSF
+2001-0102,Serra,Amaral,,,normal,RSSSF
+2001-0102,Serra,Aílson,,,normal,RSSSF
+2002-0002,Tupy-ES,Júnior,,,normal,RSSSF
+2002-0002,Tupy-ES,Índio,,,normal,RSSSF
+2002-0002,Linhares EC,Paulinho Pimentel,,,normal,RSSSF
+2002-0002,Linhares EC,Alessandro,,,normal,RSSSF
+2002-0003,Rio Branco-ES,Osni,,,normal,RSSSF
+2002-0004,Tupy-ES,Índio,,,normal,RSSSF
+2002-0004,Tupy-ES,Índio,,,normal,RSSSF
+2002-0004,Tupy-ES,Flavinho,,,normal,RSSSF
+2002-0004,Tupy-ES,Cristiano,,,normal,RSSSF
+2002-0004,Desportiva-ES,Léo Gonçalves,,,normal,RSSSF
+2002-0004,Desportiva-ES,Nielsen,,,normal,RSSSF
+2002-0005,Veneciano,Ronald,,,normal,RSSSF
+2002-0005,Veneciano,Viola,,,normal,RSSSF
+2002-0005,Veneciano,Fabinho,,,normal,RSSSF
+2002-0005,São Mateus,Roniclay,,,normal,RSSSF
+2002-0006,Serra,Kalil,,,normal,RSSSF
+2002-0006,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0006,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0007,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
+2002-0007,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2002-0008,Cachoeiro,Felipe,,,normal,RSSSF
+2002-0009,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0009,Linhares EC,Alexandre,,,normal,RSSSF
+2002-0009,Veneciano,Binha,,,normal,RSSSF
+2002-0011,Serra,Mozart,,,normal,RSSSF
+2002-0011,Serra,Kalil,,,normal,RSSSF
+2002-0012,São Mateus,Marcelo,,,normal,RSSSF
+2002-0012,São Mateus,Marcelinho,,,normal,RSSSF
+2002-0012,Linhares EC,Paulinho,,,normal,RSSSF
+2002-0013,Veneciano,Binha,,,normal,RSSSF
+2002-0013,Veneciano,Ronald,,,normal,RSSSF
+2002-0013,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2002-0014,Tupy-ES,Alex Passos,,,normal,RSSSF
+2002-0014,Tupy-ES,Júnior,,,normal,RSSSF
+2002-0014,Alegrense,Ronaldo,,,normal,RSSSF
+2002-0014,Alegrense,Ronaldo,,,normal,RSSSF
+2002-0014,Alegrense,Eduardo,,,normal,RSSSF
+2002-0015,Estrela do Norte,Flávio,,,normal,RSSSF
+2002-0015,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0015,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0015,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0015,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0015,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
+2002-0015,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2002-0017,Cachoeiro,Joãozinho,,,normal,RSSSF
+2002-0018,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2002-0018,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
+2002-0018,Rio Branco-ES,Vinícius,,,normal,RSSSF
+2002-0018,Rio Branco-ES,Osni,,,normal,RSSSF
+2002-0018,Tupy-ES,Richard,,,normal,RSSSF
+2002-0018,Tupy-ES,Flavinho,,,normal,RSSSF
+2002-0019,Desportiva-ES,Rogerinho,,,normal,RSSSF
+2002-0019,Desportiva-ES,Rogerinho,,,normal,RSSSF
+2002-0019,Desportiva-ES,Dênis,,,normal,RSSSF
+2002-0019,Desportiva-ES,Nielsen,,,normal,RSSSF
+2002-0019,São Mateus,Ronicley,,,normal,RSSSF
+2002-0019,São Mateus,Ronicley,,,normal,RSSSF
+2002-0019,São Mateus,Marcelinho Bambam,,,normal,RSSSF
+2002-0019,São Mateus,Marcelinho Bambam,,,normal,RSSSF
+2002-0019,São Mateus,Walmir,,,normal,RSSSF
+2002-0020,Linhares EC,Paulinho Pimentel,,,normal,RSSSF
+2002-0020,Linhares EC,Paulinho Pimentel,,,normal,RSSSF
+2002-0020,Linhares EC,Keper,,,normal,RSSSF
+2002-0022,São Mateus,Ronicley,,,normal,RSSSF
+2002-0022,Cachoeiro,Fábio Vigo,,,normal,RSSSF
+2002-0022,Cachoeiro,Amarildo,,,normal,RSSSF
+2002-0023,Veneciano,Ronald,,,normal,RSSSF
+2002-0023,Veneciano,Chiquinho,,,normal,RSSSF
+2002-0023,Veneciano,Binha,,,normal,RSSSF
+2002-0023,Veneciano,Mário Matador,,,normal,RSSSF
+2002-0023,Alegrense,Rossi,,,normal,RSSSF
+2002-0023,Alegrense,Didinho,,,normal,RSSSF
+2002-0024,Linhares EC,Paulinho Pimentel,,,normal,RSSSF
+2002-0024,Desportiva-ES,Rogerinho,,,normal,RSSSF
+2002-0026,Serra,Kalil,,,normal,RSSSF
+2002-0026,Rio Branco-ES,Osni,,,normal,RSSSF
+2002-0028,Cachoeiro,Fábio Vigo,,,normal,RSSSF
+2002-0028,Cachoeiro,Fábio Vigo,,,normal,RSSSF
+2002-0028,Linhares EC,Paulinho Pimentel,,,normal,RSSSF
+2002-0029,Veneciano,Binha,,,normal,RSSSF
+2002-0030,Estrela do Norte,Flávio,,,normal,RSSSF
+2002-0031,Alegrense,Josemar,,,normal,RSSSF
+2002-0032,Rio Branco-ES,Rigoberto,,,normal,RSSSF
+2002-0032,Rio Branco-ES,Osni,,,normal,RSSSF
+2002-0033,Veneciano,Viola,,,normal,RSSSF
+2002-0033,Tupy-ES,Geovane,,,normal,RSSSF
+2002-0033,Tupy-ES,Geovane,,,normal,RSSSF
+2002-0033,Tupy-ES,Índio,,,normal,RSSSF
+2002-0034,Linhares EC,Willian,,,normal,RSSSF
+2002-0034,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0034,Alegrense,Reiger,,,normal,RSSSF
+2002-0034,Alegrense,Reiger,,,normal,RSSSF
+2002-0034,Alegrense,Bugica,,,normal,RSSSF
+2002-0036,Cachoeiro,Carlos André,,,normal,RSSSF
+2002-0036,Cachoeiro,Joãozinho,,,normal,RSSSF
+2002-0036,Estrela do Norte,Flávio,,,normal,RSSSF
+2002-0036,Estrela do Norte,Boiadeiro,,,normal,RSSSF
+2002-0037,São Mateus,Gilciney,,,normal,RSSSF
+2002-0038,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0038,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0038,Rio Branco-ES,Rigoberto,,,normal,RSSSF
+2002-0038,Rio Branco-ES,Rigoberto,,,normal,RSSSF
+2002-0038,Rio Branco-ES,Osni,,,normal,RSSSF
+2002-0038,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
+2002-0039,Alegrense,Cley,,,normal,RSSSF
+2002-0039,Alegrense,Reiger,,,normal,RSSSF
+2002-0040,Estrela do Norte,Valério,,,normal,RSSSF
+2002-0040,Serra,Rodrigo,,,normal,RSSSF
+2002-0041,Cachoeiro,Vitinho,,,normal,RSSSF
+2002-0041,Alegrense,Reiger,,,normal,RSSSF
+2002-0041,Alegrense,Reiger,,,normal,RSSSF
+2002-0041,Alegrense,Bujica,,,normal,RSSSF
+2002-0041,Alegrense,Carlos,,,normal,RSSSF
+2002-0042,Desportiva-ES,Jorge,,,normal,RSSSF
+2002-0044,Serra,Amaral,,,normal,RSSSF
+2002-0044,Serra,Amaral,,,normal,RSSSF
+2002-0044,Serra,Amaral,,,normal,RSSSF
+2002-0044,Serra,Amaral,,,normal,RSSSF
+2002-0044,Serra,Érich,,,normal,RSSSF
+2002-0044,Veneciano,Mário Matador,,,normal,RSSSF
+2002-0045,Serra,Mário Luís,,,normal,RSSSF
+2002-0045,Serra,Amaral,,,normal,RSSSF
+2002-0045,Serra,Biro-Biro,,,normal,RSSSF
+2002-0045,São Mateus,Walmir,,,normal,RSSSF
+2002-0045,São Mateus,Marcelo Bambam,,,normal,RSSSF
+2002-0046,Alegrense,Reiger,,,normal,RSSSF
+2002-0047,Cachoeiro,Eliomar/OG,,,normal,RSSSF
+2002-0047,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
+2002-0048,São Mateus,Marcelo Bambam,,,normal,RSSSF
+2002-0048,São Mateus,Gedenílson,,,normal,RSSSF
+2002-0048,Veneciano,Ronald,,,normal,RSSSF
+2002-0049,Tupy-ES,Júnior,,,normal,RSSSF
+2002-0049,Tupy-ES,Vandir,,,normal,RSSSF
+2002-0050,Linhares EC,Adriano,,,normal,RSSSF
+2002-0050,Linhares EC,Paulinho Pimentel,,,normal,RSSSF
+2002-0050,Serra,Amaral,,,normal,RSSSF
+2002-0050,Serra,Amaral,,,normal,RSSSF
+2002-0050,Serra,Dedé,,,normal,RSSSF
+2002-0051,Rio Branco-ES,Marcelo Cabeção,,,normal,RSSSF
+2002-0052,Tupy-ES,Índio,,,normal,RSSSF
+2002-0052,Tupy-ES,Marquinhos,,,normal,RSSSF
+2002-0052,Cachoeiro,Vitinho,,,normal,RSSSF
+2002-0052,Cachoeiro,Douglas,,,normal,RSSSF
+2002-0053,Veneciano,Binha,,,normal,RSSSF
+2002-0053,Linhares EC,Igor,,,normal,RSSSF
+2002-0054,Serra,Mário Luís,,,normal,RSSSF
+2002-0055,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0055,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0055,São Mateus,Marquinhos,,,normal,RSSSF
+2002-0056,Cachoeiro,Amarildo,,,normal,RSSSF
+2002-0056,Serra,Evaldo,,,normal,RSSSF
+2002-0056,Serra,Érick,,,normal,RSSSF
+2002-0057,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2002-0057,Estrela do Norte,Fábio Alexandre,,,normal,RSSSF
+2002-0057,Estrela do Norte,Boiadeiro,,,normal,RSSSF
+2002-0058,Alegrense,Alexandre Baby,,,normal,RSSSF
+2002-0058,Alegrense,Eduardo,,,normal,RSSSF
+2002-0058,Tupy-ES,Tetê,,,normal,RSSSF
+2002-0059,Veneciano,Coco,,,normal,RSSSF
+2002-0059,Veneciano,Binha,,,normal,RSSSF
+2002-0060,São Mateus,Walmir,,,normal,RSSSF
+2002-0061,Serra,Beto,,,normal,RSSSF
+2002-0061,Alegrense,Reiger,,,normal,RSSSF
+2002-0062,Veneciano,Viola,,,normal,RSSSF
+2002-0062,Cachoeiro,Amarildo,,,normal,RSSSF
+2002-0064,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0064,Linhares EC,Fabiano,,,normal,RSSSF
+2002-0065,Tupy-ES,Índio,,,normal,RSSSF
+2002-0065,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2002-0066,Alegrense,Alexandre Baby,,,normal,RSSSF
+2002-0066,Alegrense,Eduardo,,,normal,RSSSF
+2002-0067,Cachoeiro,Amarildo,,,normal,RSSSF
+2002-0067,São Mateus,Valmir,,,normal,RSSSF
+2002-0068,Estrela do Norte,Flávio,,,normal,RSSSF
+2002-0069,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2002-0069,Linhares EC,Jonathan,,,normal,RSSSF
+2002-0070,Rio Branco-ES,Djalma,,,normal,RSSSF
+2002-0070,Serra,Evaldo,,,normal,RSSSF
+2002-0070,Serra,Amaral,,,normal,RSSSF
+2002-0071,Estrela do Norte,Leandro,,,normal,RSSSF
+2002-0071,Estrela do Norte,Ronaldo,,,normal,RSSSF
+2002-0071,Desportiva-ES,Bruno,,,normal,RSSSF
+2002-0072,Alegrense,Alexandre Baby,,,normal,RSSSF
+2002-0074,Rio Branco-ES,Rigoberto,,,normal,RSSSF
+2002-0075,Serra,Evaldo,,,normal,RSSSF
+2002-0075,Serra,Dedé,,,normal,RSSSF
+2002-0075,Serra,Érich,,,normal,RSSSF
+2002-0075,Tupy-ES,Marquinhos Capixaba,,,normal,RSSSF
+2002-0075,Tupy-ES,Germano,,,normal,RSSSF
+2002-0075,Tupy-ES,Maurão,,,normal,RSSSF
+2002-0076,Alegrense,Reiger,,,normal,RSSSF
+2002-0076,Alegrense,Reiger,,,normal,RSSSF
+2002-0076,Alegrense,Eduardo,,,normal,RSSSF
+2002-0077,Cachoeiro,Flávio,,,normal,RSSSF
+2002-0077,Cachoeiro,Márcio,,,normal,RSSSF
+2002-0077,Desportiva-ES,Rogerinho,,,normal,RSSSF
+2002-0078,Serra,Evaldo,,,normal,RSSSF
+2002-0078,Estrela do Norte,Stephan/OG,,,normal,RSSSF
+2002-0079,São Mateus,Gedenílson,,,normal,RSSSF
+2002-0079,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2002-0080,Tupy-ES,Júnior,,,normal,RSSSF
+2002-0080,Veneciano,Ronald,,,normal,RSSSF
+2002-0080,Veneciano,Coco,,,normal,RSSSF
+2002-0081,Alegrense,Tião/OG,,,normal,RSSSF
+2002-0081,Alegrense,Tião,,,normal,RSSSF
+2002-0082,Estrela do Norte,Alexandre,,,normal,RSSSF
+2002-0083,Rio Branco-ES,Marcos Roberto,,,normal,RSSSF
+2002-0083,Rio Branco-ES,Marcos Roberto,,,normal,RSSSF
+2002-0083,Rio Branco-ES,Wladimir/OG,,,normal,RSSSF
+2002-0083,Linhares EC,Igor,,,normal,RSSSF
+2002-0083,Linhares EC,Tarcísio,,,normal,RSSSF
+2002-0084,Serra,Dedé,,,normal,RSSSF
+2002-0085,Tupy-ES,Arildo Peçanha,,,normal,RSSSF
+2002-0085,Tupy-ES,Cristiano,,,normal,RSSSF
+2002-0086,Alegrense,Reiger,,,normal,RSSSF
+2002-0086,Alegrense,Reiger,,,normal,RSSSF
+2002-0086,Alegrense,Cley,,,normal,RSSSF
+2002-0087,Estrela do Norte,André Biquinho,,,normal,RSSSF
+2002-0087,Estrela do Norte,Flávio,,,normal,RSSSF
+2002-0087,Veneciano,Viola,,,normal,RSSSF
+2002-0088,Rio Branco-ES,Juninho,,,normal,RSSSF
+2002-0089,São Mateus,Marcelinho Bambam,,,normal,RSSSF
+2002-0090,Linhares EC,William,,,normal,RSSSF
+2002-0090,Tupy-ES,Júnior,,,normal,RSSSF
+2002-0091,Estrela do Norte,Canela,,,normal,RSSSF
+2002-0096,Alegrense,Bujica,,,normal,RSSSF
+2002-0096,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2003-0001,Rio Branco-ES,Alcer,,,normal,RSSSF
+2003-0001,Rio Branco-ES,Alcer,,,normal,RSSSF
+2003-0001,Tupy-ES,Alex,,,normal,RSSSF
+2003-0001,Tupy-ES,Alex,,,normal,RSSSF
+2003-0001,Tupy-ES,João Francisco,,,normal,RSSSF
+2003-0002,Serra,Mílson,,,normal,RSSSF
+2003-0002,Serra,Amaral,,,normal,RSSSF
+2003-0003,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0003,São Mateus,Marcelo Cabeção,,,normal,RSSSF
+2003-0003,São Mateus,Maurício,,,normal,RSSSF
+2003-0004,Veneciano,Marcelinho Bambam,,,normal,RSSSF
+2003-0004,Veneciano,Xande,,,normal,RSSSF
+2003-0004,Veneciano,Fabrício,,,normal,RSSSF
+2003-0005,Estrela do Norte,Marcelo Efigênio,,,normal,RSSSF
+2003-0005,Estrela do Norte,Felipe,,,normal,RSSSF
+2003-0005,CTE Colatina,Válber,,,normal,RSSSF
+2003-0005,CTE Colatina,Adans,,,normal,RSSSF
+2003-0006,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0007,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0007,Rio Branco-ES,Jorge Júnior,,,normal,RSSSF
+2003-0007,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0007,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0007,Rio Branco-ES,Rodrigo Cruz,,,normal,RSSSF
+2003-0007,Rio Branco-ES,Betinho,,,normal,RSSSF
+2003-0008,CTE Colatina,Edinho,,,normal,RSSSF
+2003-0008,CTE Colatina,Edinho,,,normal,RSSSF
+2003-0009,Alegrense,Maurício,,,normal,RSSSF
+2003-0009,Alegrense,Eduardo,,,normal,RSSSF
+2003-0010,CTE Colatina,Fábio,,,normal,RSSSF
+2003-0011,Alegrense,Binha,,,normal,RSSSF
+2003-0011,Alegrense,Luís Cláudio,,,normal,RSSSF
+2003-0012,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0012,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0012,Cachoeiro,Humberto,,,normal,RSSSF
+2003-0013,Serra,Mílson,,,normal,RSSSF
+2003-0013,São Mateus,Beto,,,normal,RSSSF
+2003-0014,Estrela do Norte,Felipe,,,normal,RSSSF
+2003-0014,Estrela do Norte,Rigoberto,,,normal,RSSSF
+2003-0015,CTE Colatina,Dedé,,,normal,RSSSF
+2003-0015,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0015,CTE Colatina,Igor,,,normal,RSSSF
+2003-0015,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0017,Veneciano,Marcelinho Bambam,,,normal,RSSSF
+2003-0017,Rio Branco-ES,Claudinho,,,normal,RSSSF
+2003-0017,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0018,Serra,Bilu,,,normal,RSSSF
+2003-0019,Cachoeiro,Humberto,,,normal,RSSSF
+2003-0019,Cachoeiro,Humberto,,,normal,RSSSF
+2003-0019,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0019,Alegrense,Tico Capixaba,,,normal,RSSSF
+2003-0021,Alegrense,Luís Cláudio,,,normal,RSSSF
+2003-0021,Alegrense,Morelato,,,normal,RSSSF
+2003-0021,Alegrense,Morelato,,,normal,RSSSF
+2003-0021,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0021,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0021,CTE Colatina,Gláuber,,,normal,RSSSF
+2003-0021,CTE Colatina,Edinho,,,normal,RSSSF
+2003-0022,São Mateus,Tarcísio,,,normal,RSSSF
+2003-0022,São Mateus,Ronicley,,,normal,RSSSF
+2003-0022,São Mateus,Marcelo Cabeção),,,normal,RSSSF
+2003-0022,Tupy-ES,Erivan,,,normal,RSSSF
+2003-0023,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0023,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0023,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0024,Serra,Amaral,,,normal,RSSSF
+2003-0024,Serra,Aílson,,,normal,RSSSF
+2003-0024,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0025,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0025,Estrela do Norte,Carlinhos,,,normal,RSSSF
+2003-0025,Rio Branco-ES,Flávio,,,normal,RSSSF
+2003-0025,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0026,Estrela do Norte,Bujica,,,normal,RSSSF
+2003-0027,CTE Colatina,Válber,,,normal,RSSSF
+2003-0027,CTE Colatina,Weldon,,,normal,RSSSF
+2003-0027,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0027,Serra,Preto,,,normal,RSSSF
+2003-0028,Veneciano,Régis,,,normal,RSSSF
+2003-0028,Alegrense,Eduardo,,,normal,RSSSF
+2003-0028,Alegrense,Alexandre Baby,,,normal,RSSSF
+2003-0028,Alegrense,Alexandre Baby,,,normal,RSSSF
+2003-0028,Alegrense,Binha,,,normal,RSSSF
+2003-0029,Rio Branco-ES,Nem,,,normal,RSSSF
+2003-0029,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0029,Vitória-ES,Ângelo,,,normal,RSSSF
+2003-0030,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0030,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0030,São Mateus,Ronicley,,,normal,RSSSF
+2003-0031,Veneciano,Lala,,,normal,RSSSF
+2003-0032,Alegrense,Eduardo,,,normal,RSSSF
+2003-0032,Alegrense,Josimar,,,normal,RSSSF
+2003-0032,Alegrense,Josimar,,,normal,RSSSF
+2003-0032,Rio Branco-ES,Juninho,,,normal,RSSSF
+2003-0033,São Mateus,Anselmo,,,normal,RSSSF
+2003-0034,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0034,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0034,Vitória-ES,Lira,,,normal,RSSSF
+2003-0034,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0034,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0035,Tupy-ES,Beto,,,normal,RSSSF
+2003-0036,Alegrense,Josemar,,,normal,RSSSF
+2003-0037,Veneciano,Marcelinho Bambam,,,normal,RSSSF
+2003-0037,Veneciano,Lala,,,normal,RSSSF
+2003-0037,Veneciano,Josicler,,,normal,RSSSF
+2003-0038,Rio Branco-ES,Flávio,,,normal,RSSSF
+2003-0038,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0038,Serra,Evaldo,,,normal,RSSSF
+2003-0039,CTE Colatina,Edinho,,,normal,RSSSF
+2003-0040,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0040,Estrela do Norte,Bujica,,,normal,RSSSF
+2003-0040,Estrela do Norte,Mozart,,,normal,RSSSF
+2003-0041,Vitória-ES,Fofão,,,normal,RSSSF
+2003-0043,São Mateus,Alemão,,,normal,RSSSF
+2003-0043,Rio Branco-ES,Rodrigo,,,normal,RSSSF
+2003-0043,Rio Branco-ES,Nem,,,normal,RSSSF
+2003-0044,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0044,Cachoeiro,Baiano,,,normal,RSSSF
+2003-0044,CTE Colatina,Weldon,,,normal,RSSSF
+2003-0044,CTE Colatina,Weldon,,,normal,RSSSF
+2003-0044,CTE Colatina,Edinho,,,normal,RSSSF
+2003-0044,CTE Colatina,Igor,,,normal,RSSSF
+2003-0044,CTE Colatina,Jonathan,,,normal,RSSSF
+2003-0044,CTE Colatina,Wesley,,,normal,RSSSF
+2003-0045,Tupy-ES,Beto,,,normal,RSSSF
+2003-0045,Tupy-ES,Flávio,,,normal,RSSSF
+2003-0046,Serra,Evaldo,,,normal,RSSSF
+2003-0046,Serra,Preto,,,normal,RSSSF
+2003-0047,São Mateus,Ronicley,,,normal,RSSSF
+2003-0047,São Mateus,Wesley,,,normal,RSSSF
+2003-0047,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0048,Cachoeiro,Canela,,,normal,RSSSF
+2003-0048,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0048,Cachoeiro,João Rodrigo,,,normal,RSSSF
+2003-0048,Veneciano,Marquinhos,,,normal,RSSSF
+2003-0050,Tupy-ES,Jorginho,,,normal,RSSSF
+2003-0050,Tupy-ES,Flavinho,,,normal,RSSSF
+2003-0050,Rio Branco-ES,Betinho,,,normal,RSSSF
+2003-0051,Estrela do Norte,Joílson,,,normal,RSSSF
+2003-0052,Rio Branco-ES,Jorge Júnior,,,normal,RSSSF
+2003-0052,Veneciano,Régis,,,normal,RSSSF
+2003-0053,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0053,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0054,Alegrense,André Biquinho,,,normal,RSSSF
+2003-0054,São Mateus,Cristiano,,,normal,RSSSF
+2003-0055,Veneciano,Éverton,,,normal,RSSSF
+2003-0055,Veneciano,Éverton,,,normal,RSSSF
+2003-0055,CTE Colatina,Dedé,,,normal,RSSSF
+2003-0056,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0056,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0056,Rio Branco-ES,Rodrigo Cruz,,,normal,RSSSF
+2003-0056,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2003-0056,Rio Branco-ES,Lido,,,normal,RSSSF
+2003-0056,Cachoeiro,Vítor,,,normal,RSSSF
+2003-0056,Cachoeiro,Vítor,,,normal,RSSSF
+2003-0057,Estrela do Norte,Marcelo Carioca,,,normal,RSSSF
+2003-0057,Estrela do Norte,Marcelo Carioca,,,normal,RSSSF
+2003-0058,São Mateus,Ronicley,,,normal,RSSSF
+2003-0058,Serra,Evaldo,,,normal,RSSSF
+2003-0058,Serra,Amaral,,,normal,RSSSF
+2003-0058,Serra,Sharley,,,normal,RSSSF
+2003-0059,CTE Colatina,Dedé,,,normal,RSSSF
+2003-0059,CTE Colatina,Edinho,,,normal,RSSSF
+2003-0059,CTE Colatina,Augusto,,,normal,RSSSF
+2003-0059,Rio Branco-ES,Rodrigo Cruz,,,normal,RSSSF
+2003-0060,Cachoeiro,Ronaldo,,,normal,RSSSF
+2003-0060,Cachoeiro,Baiano,,,normal,RSSSF
+2003-0060,Cachoeiro,Canela,,,normal,RSSSF
+2003-0060,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0060,Vitória-ES,Fofão,,,normal,RSSSF
+2003-0060,Vitória-ES,Carlinhos,,,normal,RSSSF
+2003-0061,Estrela do Norte,Boiadeiro,,,normal,RSSSF
+2003-0061,Estrela do Norte,Yomísio,,,normal,RSSSF
+2003-0061,Estrela do Norte,Joílson,,,normal,RSSSF
+2003-0062,Tupy-ES,Jorginho,,,normal,RSSSF
+2003-0062,Tupy-ES,Flavinho,,,normal,RSSSF
+2003-0062,Alegrense,Alexandre Baby,,,normal,RSSSF
+2003-0062,Alegrense,Eduardo,,,normal,RSSSF
+2003-0062,Alegrense,André Biquinho,,,normal,RSSSF
+2003-0063,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0063,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0063,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0063,CTE Colatina,Dedé,,,normal,RSSSF
+2003-0064,Serra,Amaral,,,normal,RSSSF
+2003-0064,Serra,Washington,,,normal,RSSSF
+2003-0064,Serra,Mílton,,,normal,RSSSF
+2003-0064,Serra,Wellington,,,normal,RSSSF
+2003-0064,Serra,Wellington,,,normal,RSSSF
+2003-0064,Tupy-ES,Leandro,,,normal,RSSSF
+2003-0065,Alegrense,Carlos,,,normal,RSSSF
+2003-0066,Tupy-ES,Mário,,,normal,RSSSF
+2003-0066,Tupy-ES,Parú,,,normal,RSSSF
+2003-0066,Tupy-ES,Parú,,,normal,RSSSF
+2003-0066,Tupy-ES,Flavinho,,,normal,RSSSF
+2003-0066,Tupy-ES,Rodrigo,,,normal,RSSSF
+2003-0067,CTE Colatina,Válber,,,normal,RSSSF
+2003-0067,Alegrense,Alexandre Baby,,,normal,RSSSF
+2003-0067,Alegrense,Luís Cláudio,,,normal,RSSSF
+2003-0068,Veneciano,Ângelo,,,normal,RSSSF
+2003-0068,Vitória-ES,Marquinhos,,,normal,RSSSF
+2003-0069,Estrela do Norte,Marquinhos,,,normal,RSSSF
+2003-0070,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0070,Cachoeiro,Flavinho,,,normal,RSSSF
+2003-0070,Serra,Evaldo,,,normal,RSSSF
+2003-0070,Serra,Washington,,,normal,RSSSF
+2003-0071,Serra,Evaldo,,,normal,RSSSF
+2003-0071,Serra,Sharlei,,,normal,RSSSF
+2003-0071,CTE Colatina,Igor,,,normal,RSSSF
+2003-0072,Vitória-ES,Andrade,,,normal,RSSSF
+2003-0072,Vitória-ES,Lira,,,normal,RSSSF
+2003-0072,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2003-0072,Rio Branco-ES,Betinho,,,normal,RSSSF
+2003-0073,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0073,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0073,Tupy-ES,Erivan,,,normal,RSSSF
+2003-0074,Alegrense,Gláucio,,,normal,RSSSF
+2003-0075,São Mateus,Marcelo Cabeção,,,normal,RSSSF
+2003-0075,Cachoeiro,Vitinho,,,normal,RSSSF
+2003-0076,Serra,Carciano,,,normal,RSSSF
+2003-0076,Serra,Amaral,,,normal,RSSSF
+2003-0076,Serra,Sharlei,,,normal,RSSSF
+2003-0076,Vitória-ES,Hércules,,,normal,RSSSF
+2003-0076,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0077,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0077,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0077,CTE Colatina,Adans,,,normal,RSSSF
+2003-0077,CTE Colatina,Adans,,,normal,RSSSF
+2003-0077,CTE Colatina,Edmílson Ratinho,,,normal,RSSSF
+2003-0077,CTE Colatina,Veloso,,,normal,RSSSF
+2003-0077,Cachoeiro,Colméia,,,normal,RSSSF
+2003-0079,Tupy-ES,Flavinho,,,normal,RSSSF
+2003-0079,Tupy-ES,Flavinho,,,normal,RSSSF
+2003-0079,Veneciano,Kill,,,normal,RSSSF
+2003-0079,Veneciano,Luciano Canela,,,contra,RSSSF
+2003-0080,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0080,São Mateus,Wesley,,,normal,RSSSF
+2003-0081,Cachoeiro,Rincón,,,normal,RSSSF
+2003-0081,Tupy-ES,Flavinho,,,normal,RSSSF
+2003-0081,Tupy-ES,Paru,,,normal,RSSSF
+2003-0082,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2003-0082,Estrela do Norte,Quirino,,,normal,RSSSF
+2003-0084,Rio Branco-ES,Betinho,,,normal,RSSSF
+2003-0084,Rio Branco-ES,Betinho,,,normal,RSSSF
+2003-0084,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2003-0084,Alegrense,Fabinho,,,normal,RSSSF
+2003-0085,CTE Colatina,Válber,,,normal,RSSSF
+2003-0085,São Mateus,Marcelo Cabeção,,,normal,RSSSF
+2003-0086,São Mateus,Ronicley,,,normal,RSSSF
+2003-0086,Veneciano,Régis,,,normal,RSSSF
+2003-0086,Veneciano,Marquinhos,,,normal,RSSSF
+2003-0088,Serra,Washington,,,normal,RSSSF
+2003-0088,Serra,Amaral,,,normal,RSSSF
+2003-0088,Serra,Sharlei,,,normal,RSSSF
+2003-0088,Serra,?,,,normal,RSSSF
+2003-0088,Rio Branco-ES,Índio,,,normal,RSSSF
+2003-0089,Estrela do Norte,Reiger,,,normal,RSSSF
+2003-0090,Tupy-ES,Tony,,,normal,RSSSF
+2003-0090,CTE Colatina,José Augusto,,,normal,RSSSF
+2003-0091,CTE Colatina,Válber,,,normal,RSSSF
+2003-0091,CTE Colatina,Edmílson Ratinho,,,normal,RSSSF
+2003-0091,Alegrense,Eduardo,,,normal,RSSSF
+2003-0092,Estrela do Norte,Felipe,,,normal,RSSSF
+2003-0092,Estrela do Norte,Marcelo Carioca,,,normal,RSSSF
+2003-0092,Serra,Wellington,,,normal,RSSSF
+2003-0092,Serra,Amaral,,,normal,RSSSF
+2003-0094,Alegrense,Aguinaldo,,,normal,RSSSF
+2003-0095,CTE Colatina,Júnior,,,normal,RSSSF
+2003-0095,Estrela do Norte,Quirino,,,normal,RSSSF
+2003-0096,Serra,Washington,,,normal,RSSSF
+2003-0097,Serra,Wellington,,,normal,RSSSF
+2003-0097,Serra,Cavalini,,,normal,RSSSF
+2003-0098,Estrela do Norte,Quirino,,,normal,RSSSF
+2003-0098,CTE Colatina,Weldon,,,normal,RSSSF
+2003-0099,Alegrense,Alexandre Baby,,,normal,RSSSF
+2003-0099,Alegrense,Alexandre Baby,,,normal,RSSSF
+2003-0099,Alegrense,Eduardo,,,normal,RSSSF
+2003-0099,Alegrense,Binho,,,normal,RSSSF
+2003-0100,Serra,Preto,,,normal,RSSSF
+2003-0100,Serra,Evaldo,,,normal,RSSSF
+2003-0100,Estrela do Norte,Joílson,,,normal,RSSSF
+2003-0102,Estrela do Norte,Marcelo Carioca,,,normal,RSSSF
+2004-0002,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
+2004-0002,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0002,Estrela do Norte,Fernando,,,normal,RSSSF
+2004-0004,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2004-0004,Serra,Amaral,,,normal,RSSSF
+2004-0005,São Mateus,Marquinhos,,,normal,RSSSF
+2004-0005,São Mateus,Kalil,,,normal,RSSSF
+2004-0005,Vitória-ES,Hércules,,,normal,RSSSF
+2004-0005,Vitória-ES,Felipe Perninha,,,normal,RSSSF
+2004-0007,Serra,Alex Gomes,,,normal,RSSSF
+2004-0007,Serra,Aílson,,,normal,RSSSF
+2004-0007,Serra,Fábio Vigo,,,normal,RSSSF
+2004-0007,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0007,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0008,Tupy-ES,Paru,,,normal,RSSSF
+2004-0008,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0008,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0008,Rio Branco-ES,Ademar,,,normal,RSSSF
+2004-0009,Estrela do Norte,Teco,,,normal,RSSSF
+2004-0009,Estrela do Norte,Teco,,,normal,RSSSF
+2004-0009,Estrela do Norte,Tatu,,,normal,RSSSF
+2004-0009,Estrela do Norte,Tatu,,,normal,RSSSF
+2004-0009,Estrela do Norte,Fernando,,,normal,RSSSF
+2004-0009,Estrela do Norte,Fernando,,,normal,RSSSF
+2004-0009,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0010,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0010,Rio Branco-ES,Djalma,,,normal,RSSSF
+2004-0010,Serra,Índio,,,normal,RSSSF
+2004-0010,Serra,Fábio Vigo,,,normal,RSSSF
+2004-0013,São Mateus,Ronald,,,normal,RSSSF
+2004-0013,São Mateus,Mozart,,,normal,RSSSF
+2004-0013,São Mateus,Kalil,,,normal,RSSSF
+2004-0013,São Mateus,Kalil,,,normal,RSSSF
+2004-0013,São Mateus,Adriano,,,normal,RSSSF
+2004-0014,Vilavelhense,Gustavo,,,normal,RSSSF
+2004-0014,Vilavelhense,Gustavo,,,normal,RSSSF
+2004-0014,Vilavelhense,Pacholinha,,,normal,RSSSF
+2004-0014,Estrela do Norte,Danilo,,,normal,RSSSF
+2004-0014,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
+2004-0014,Estrela do Norte,Alex,,,normal,RSSSF
+2004-0015,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2004-0015,Desportiva-ES,Leozinho,,,normal,RSSSF
+2004-0015,Desportiva-ES,Leozinho,,,normal,RSSSF
+2004-0015,Desportiva-ES,Everson,,,normal,RSSSF
+2004-0015,Desportiva-ES,Rogerinho,,,normal,RSSSF
+2004-0015,Tupy-ES,Fabrício,,,normal,RSSSF
+2004-0015,Tupy-ES,Paru,,,normal,RSSSF
+2004-0015,Tupy-ES,Tico Capixaba,,,normal,RSSSF
+2004-0016,CTE Colatina,Wésley,,,normal,RSSSF
+2004-0016,CTE Colatina,Marcelo Cabeção,,,normal,RSSSF
+2004-0017,Rio Branco-ES,Vinícius Zaqui,,,normal,RSSSF
+2004-0018,CTE Colatina,Kanu,,,normal,RSSSF
+2004-0018,Estrela do Norte,Canuto,,,normal,RSSSF
+2004-0019,Serra,Dedé,,,normal,RSSSF
+2004-0019,Serra,Amaral,,,normal,RSSSF
+2004-0020,Desportiva-ES,Heverson,,,normal,RSSSF
+2004-0020,Desportiva-ES,Rogerinho,,,normal,RSSSF
+2004-0020,Desportiva-ES,Carlos André,,,normal,RSSSF
+2004-0020,Vitória-ES,Maykel,,,normal,RSSSF
+2004-0021,São Mateus,Ronald,,,normal,RSSSF
+2004-0021,São Mateus,Marcelinho Bambam,,,normal,RSSSF
+2004-0021,São Mateus,Marcelinho Bambam,,,normal,RSSSF
+2004-0022,Rio Branco-ES,Vinícius Zaqui,,,normal,RSSSF
+2004-0022,Rio Branco-ES,Djalma,,,normal,RSSSF
+2004-0024,Serra,Amaral,,,normal,RSSSF
+2004-0025,Serra,Índio,,,normal,RSSSF
+2004-0026,Tupy-ES,Lira,,,normal,RSSSF
+2004-0026,Tupy-ES,Macula,,,normal,RSSSF
+2004-0026,Vilavelhense,Gil,,,normal,RSSSF
+2004-0026,Vilavelhense,Miguel,,,normal,RSSSF
+2004-0026,Vilavelhense,Miguel,,,normal,RSSSF
+2004-0026,Vilavelhense,Júlio César,,,normal,RSSSF
+2004-0026,Vilavelhense,Tarciso,,,normal,RSSSF
+2004-0027,Desportiva-ES,Barão,,,normal,RSSSF
+2004-0027,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
+2004-0027,Estrela do Norte,Luciano,,,normal,RSSSF
+2004-0027,Estrela do Norte,Luciano,,,normal,RSSSF
+2004-0028,Rio Branco-ES,Marquinhos Capixaba,,,normal,RSSSF
+2004-0029,São Mateus,Marquinhos Capixaba,,,normal,RSSSF
+2004-0029,São Mateus,Kalil,,,normal,RSSSF
+2004-0030,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0030,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0031,Vilavelhense,Miguel,,,normal,RSSSF
+2004-0031,Vilavelhense,Júlio César,,,normal,RSSSF
+2004-0031,Serra,Ailson,,,normal,RSSSF
+2004-0031,Serra,Índio,,,normal,RSSSF
+2004-0031,Serra,Índio,,,normal,RSSSF
+2004-0031,Serra,Reiger,,,normal,RSSSF
+2004-0032,Tupy-ES,Tico Capixaba,,,normal,RSSSF
+2004-0032,Tupy-ES,Ayrton,,,normal,RSSSF
+2004-0032,CTE Colatina,Hélio,,,normal,RSSSF
+2004-0032,CTE Colatina,W�ldon,,,normal,RSSSF
+2004-0034,Desportiva-ES,Leozinho,,,normal,RSSSF
+2004-0036,Vitória-ES,Marcos Roberto,,,normal,RSSSF
+2004-0038,Tupy-ES,Betinho,,,normal,RSSSF
+2004-0038,Tupy-ES,Betinho,,,normal,RSSSF
+2004-0038,Tupy-ES,Betinho,,,normal,RSSSF
+2004-0038,Estrela do Norte,Danilo,,,normal,RSSSF
+2004-0038,Estrela do Norte,Quirinho,,,normal,RSSSF
+2004-0038,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0039,Vilavelhense,Pacholinha,,,normal,RSSSF
+2004-0039,Vilavelhense,Gustavo,,,normal,RSSSF
+2004-0039,Vilavelhense,Gil,,,normal,RSSSF
+2004-0039,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2004-0040,Serra,Índio,,,normal,RSSSF
+2004-0044,Vitória-ES,Andrade,,,normal,RSSSF
+2004-0044,Vitória-ES,Luciano Carioca,,,normal,RSSSF
+2004-0044,São Mateus,Kalil,,,normal,RSSSF
+2004-0044,São Mateus,Marcinho,,,normal,RSSSF
+2004-0045,Estrela do Norte,Bruno,,,normal,RSSSF
+2004-0045,Estrela do Norte,Eraldo,,,normal,RSSSF
+2004-0046,Serra,Reiger,,,normal,RSSSF
+2004-0046,Rio Branco-ES,Jordani,,,normal,RSSSF
+2004-0047,Desportiva-ES,Morelato,,,normal,RSSSF
+2004-0047,CTE Colatina,Edmílson,,,normal,RSSSF
+2004-0048,Vilavelhense,Miguel,,,normal,RSSSF
+2004-0048,Vitória-ES,Hércules,,,normal,RSSSF
+2004-0048,Vitória-ES,Hércules,,,normal,RSSSF
+2004-0049,Rio Branco-ES,Flávio,,,normal,RSSSF
+2004-0049,Rio Branco-ES,Edmílson,,,normal,RSSSF
+2004-0049,São Mateus,Bruno,,,normal,RSSSF
+2004-0050,Estrela do Norte,Eraldo,,,normal,RSSSF
+2004-0050,Estrela do Norte,Eraldo,,,normal,RSSSF
+2004-0051,CTE Colatina,Edmílson,,,normal,RSSSF
+2004-0051,CTE Colatina,Wesley,,,normal,RSSSF
+2004-0051,CTE Colatina,Juninho,,,normal,RSSSF
+2004-0051,Vitória-ES,Hércules,,,normal,RSSSF
+2004-0052,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2004-0052,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2004-0053,Estrela do Norte,Eraldo,,,normal,RSSSF
+2004-0053,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
+2004-0053,Estrela do Norte,Luciano,,,normal,RSSSF
+2004-0054,Rio Branco-ES,Carlinhos,,,normal,RSSSF
+2004-0054,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0054,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0055,Serra,Preto,,,normal,RSSSF
+2004-0055,Serra,Aílson,,,normal,RSSSF
+2004-0055,Serra,Índio,,,normal,RSSSF
+2004-0055,Serra,Uarlen,,,normal,RSSSF
+2004-0055,Tupy-ES,Washington,,,normal,RSSSF
+2004-0055,Tupy-ES,Betinho,,,normal,RSSSF
+2004-0056,Vitória-ES,Alex Passos,,,normal,RSSSF
+2004-0056,Vitória-ES,Hércules,,,normal,RSSSF
+2004-0056,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2004-0056,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2004-0056,Desportiva-ES,Léo Pereira,,,normal,RSSSF
+2004-0057,Tupy-ES,Washington,,,normal,RSSSF
+2004-0057,Tupy-ES,Paru,,,normal,RSSSF
+2004-0057,Tupy-ES,Lira,,,normal,RSSSF
+2004-0057,Tupy-ES,Enoque,,,normal,RSSSF
+2004-0058,Rio Branco-ES,Stefano,,,normal,RSSSF
+2004-0058,Rio Branco-ES,Rodrigo Calixto,,,normal,RSSSF
+2004-0059,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0060,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2004-0060,Serra,Preto,,,normal,RSSSF
+2004-0060,Serra,Preto,,,normal,RSSSF
+2004-0061,Serra,Amaral,,,normal,RSSSF
+2004-0061,Serra,Amaral,,,normal,RSSSF
+2004-0062,Estrela do Norte,Yom�sio,,,normal,RSSSF
+2004-0062,Estrela do Norte,Kanu,,,normal,RSSSF
+2004-0062,Estrela do Norte,Quirino,,,normal,RSSSF
+2004-0062,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
+2004-0062,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2004-0063,Vilavelhense,Fernando,,,normal,RSSSF
+2004-0063,Vilavelhense,Waguinho,,,normal,RSSSF
+2004-0063,Tupy-ES,Marcelo Teodoro,,,normal,RSSSF
+2004-0063,Tupy-ES,Jorginho,,,normal,RSSSF
+2004-0064,Rio Branco-ES,Flávio,,,normal,RSSSF
+2004-0064,Vitória-ES,Andrade,,,normal,RSSSF
+2004-0065,Estrela do Norte,Teco,,,normal,RSSSF
+2004-0065,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
+2004-0068,Serra,Alex Gomes,,,normal,RSSSF
+2004-0068,Serra,Preto,,,normal,RSSSF
+2004-0068,Serra,Dedé,,,normal,RSSSF
+2004-0068,Serra,Tiago,,,normal,RSSSF
+2004-0068,Vilavelhense,Miguel,,,normal,RSSSF
+2004-0070,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2004-0070,Desportiva-ES,Ronaldo,,,normal,RSSSF
+2004-0071,Serra,Dedé,,,normal,RSSSF
+2004-0071,Serra,Alex Gomes,,,normal,RSSSF
+2004-0071,Serra,Reiger,,,normal,RSSSF
+2004-0071,Serra,Reiger,,,normal,RSSSF
+2004-0072,Vitória-ES,Fofão,,,normal,RSSSF
+2004-0072,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0001,Estrela do Norte,Terceirinho,,,normal,RSSSF
+2005-0001,Estrela do Norte,Terceirinho,,,normal,RSSSF
+2005-0001,Estrela do Norte,Martine,,,normal,RSSSF
+2005-0001,Cachoeiro,Edinho,,,normal,RSSSF
+2005-0002,Serra,Índio,,,normal,RSSSF
+2005-0002,Serra,Índio,,,normal,RSSSF
+2005-0002,Serra,Betinho,,,normal,RSSSF
+2005-0002,Serra,Betinho,,,normal,RSSSF
+2005-0002,Vitória-ES,Leandro,,,normal,RSSSF
+2005-0003,São Mateus,Marcos Roberto,,,normal,RSSSF
+2005-0003,São Mateus,Marcelinho Bambam,,,normal,RSSSF
+2005-0003,São Mateus,Ronie,,,normal,RSSSF
+2005-0003,Veneciano,Amaral,,,normal,RSSSF
+2005-0004,Jaguaré,Jonathan,,,normal,RSSSF
+2005-0005,Estrela do Norte,Roubert,,,normal,RSSSF
+2005-0005,Estrela do Norte,Marcelo Pelé,,,normal,RSSSF
+2005-0006,Veneciano,Pardal,,,normal,RSSSF
+2005-0006,Veneciano,Preto,,,normal,RSSSF
+2005-0006,Jaguaré,Abílio,,,normal,RSSSF
+2005-0006,Jaguaré,Reginho,,,normal,RSSSF
+2005-0006,Jaguaré,Reginho,,,normal,RSSSF
+2005-0007,Serra,Andrezinho,,,normal,RSSSF
+2005-0008,Vilavelhense,Pacholinha,,,normal,RSSSF
+2005-0008,Vilavelhense,Bruno Oliveira,,,normal,RSSSF
+2005-0009,Serra,Faioli,,,normal,RSSSF
+2005-0009,Serra,Índio,,,normal,RSSSF
+2005-0009,Serra,Alex Gomes,,,normal,RSSSF
+2005-0009,CTE Colatina,Sidney,,,normal,RSSSF
+2005-0009,CTE Colatina,Augusto,,,normal,RSSSF
+2005-0009,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0010,Estrela do Norte,Edu,,,normal,RSSSF
+2005-0010,Estrela do Norte,Mário Neto/OG,,,normal,RSSSF
+2005-0010,Veneciano,Amaral,,,normal,RSSSF
+2005-0012,Vilavelhense,Bruno Oliveira,,,normal,RSSSF
+2005-0012,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0013,CTE Colatina,Oliveira,,,normal,RSSSF
+2005-0013,CTE Colatina,Augusto,,,normal,RSSSF
+2005-0013,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0013,Vilavelhense,Bruno Oliveira,,,normal,RSSSF
+2005-0014,Veneciano,Damião,,,normal,RSSSF
+2005-0014,Veneciano,Juninho,,,normal,RSSSF
+2005-0014,Serra,Faioli,,,normal,RSSSF
+2005-0014,Serra,Betinho,,,normal,RSSSF
+2005-0014,Serra,Marquinhos,,,normal,RSSSF
+2005-0014,Serra,Tiago,,,normal,RSSSF
+2005-0015,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0015,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0015,São Mateus,Marcos Roberto,,,normal,RSSSF
+2005-0016,Jaguaré,Carlinhos,,,normal,RSSSF
+2005-0016,Jaguaré,Carlinhos,,,normal,RSSSF
+2005-0016,Estrela do Norte,Roubert,,,normal,RSSSF
+2005-0017,Estrela do Norte,Roubert,,,normal,RSSSF
+2005-0017,Estrela do Norte,Vinicius,,,normal,RSSSF
+2005-0017,São Mateus,Stéfano,,,normal,RSSSF
+2005-0018,Vilavelhense,Morelato,,,normal,RSSSF
+2005-0018,Veneciano,Amaral,,,normal,RSSSF
+2005-0019,Vitória-ES,Paulinho,,,normal,RSSSF
+2005-0020,Serra,Índio,,,normal,RSSSF
+2005-0020,Serra,Índio,,,normal,RSSSF
+2005-0020,Serra,Índio,,,normal,RSSSF
+2005-0021,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0021,CTE Colatina,Rincón,,,normal,RSSSF
+2005-0021,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0022,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0022,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0022,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0023,Jaguaré,André Biquinho,,,normal,RSSSF
+2005-0024,Serra,Índio,,,normal,RSSSF
+2005-0025,Serra,Alex Gomes,,,normal,RSSSF
+2005-0025,Serra,Índio,,,normal,RSSSF
+2005-0026,Estrela do Norte,Quirino,,,normal,RSSSF
+2005-0026,Estrela do Norte,Quirino,,,normal,RSSSF
+2005-0026,Estrela do Norte,Roubert,,,normal,RSSSF
+2005-0026,Estrela do Norte,Fernando,,,normal,RSSSF
+2005-0026,Vilavelhense,Bruno Oliveira,,,normal,RSSSF
+2005-0027,Veneciano,Preto,,,normal,RSSSF
+2005-0027,Veneciano,Amaral,,,normal,RSSSF
+2005-0027,Veneciano,Pardal,,,normal,RSSSF
+2005-0027,Vitória-ES,Helinho,,,normal,RSSSF
+2005-0027,Vitória-ES,Leandro,,,normal,RSSSF
+2005-0027,Vitória-ES,Jorge Luís,,,normal,RSSSF
+2005-0028,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0028,CTE Colatina,Jéferson,,,normal,RSSSF
+2005-0028,CTE Colatina,Jéferson,,,normal,RSSSF
+2005-0029,CTE Colatina,Rincón,,,normal,RSSSF
+2005-0029,São Mateus,Ronie,,,normal,RSSSF
+2005-0029,São Mateus,Ronie,,,normal,RSSSF
+2005-0030,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0030,Jaguaré,Reginho,,,normal,RSSSF
+2005-0032,Vilavelhense,Bruno Oliveira,,,normal,RSSSF
+2005-0032,Serra,Índio,,,normal,RSSSF
+2005-0032,Serra,Índio,,,normal,RSSSF
+2005-0032,Serra,Betinho,,,normal,RSSSF
+2005-0033,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0033,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0033,CTE Colatina,Oliveira,,,normal,RSSSF
+2005-0034,São Mateus,Niemar,,,normal,RSSSF
+2005-0034,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0035,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0035,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0035,Jaguaré,Kalil,,,normal,RSSSF
+2005-0035,Jaguaré,Kalil,,,normal,RSSSF
+2005-0035,Jaguaré,André Biquinho,,,normal,RSSSF
+2005-0036,Estrela do Norte,Vinícius,,,normal,RSSSF
+2005-0036,Estrela do Norte,Edu,,,normal,RSSSF
+2005-0036,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0037,CTE Colatina,Rincón,,,normal,RSSSF
+2005-0037,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0037,CTE Colatina,Oliveira,,,normal,RSSSF
+2005-0037,Jaguaré,Kalil,,,normal,RSSSF
+2005-0037,Jaguaré,Kalil,,,normal,RSSSF
+2005-0038,Veneciano,Amaral,,,normal,RSSSF
+2005-0038,Veneciano,Juninho,,,normal,RSSSF
+2005-0038,São Mateus,Eduardo,,,normal,RSSSF
+2005-0039,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0039,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0039,Vitória-ES,Edivaldo,,,normal,RSSSF
+2005-0039,Vitória-ES,Helinho,,,normal,RSSSF
+2005-0040,Cachoeiro,�lcio,,,normal,RSSSF
+2005-0040,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0040,Estrela do Norte,Quirino,,,normal,RSSSF
+2005-0040,Estrela do Norte,Martins,,,normal,RSSSF
+2005-0041,Serra,Paulo Roberto,,,normal,RSSSF
+2005-0041,Serra,Betinho,,,normal,RSSSF
+2005-0041,Cachoeiro,Ramón,,,normal,RSSSF
+2005-0042,Jaguaré,Kalil,,,normal,RSSSF
+2005-0042,Jaguaré,Kalil,,,normal,RSSSF
+2005-0042,Jaguaré,Kalil,,,normal,RSSSF
+2005-0042,Jaguaré,Reginho,,,normal,RSSSF
+2005-0042,Jaguaré,Reginho,,,normal,RSSSF
+2005-0043,Vilavelhense,Dinho,,,normal,RSSSF
+2005-0043,Vilavelhense,Gustavo,,,normal,RSSSF
+2005-0043,Vilavelhense,Douglas,,,normal,RSSSF
+2005-0043,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0043,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0044,Veneciano,Preto,,,normal,RSSSF
+2005-0044,Estrela do Norte,Terceirinho,,,normal,RSSSF
+2005-0044,Estrela do Norte,Terceirinho,,,normal,RSSSF
+2005-0044,Estrela do Norte,William,,,normal,RSSSF
+2005-0044,Estrela do Norte,Everton,,,normal,RSSSF
+2005-0045,CTE Colatina,Stivione,,,normal,RSSSF
+2005-0045,Serra,Paulo Roberto,,,normal,RSSSF
+2005-0045,Serra,Índio,,,normal,RSSSF
+2005-0046,Vilavelhense,Dinho,,,normal,RSSSF
+2005-0046,Vilavelhense,Dinho,,,normal,RSSSF
+2005-0047,Jaguaré,André Biquinho,,,normal,RSSSF
+2005-0047,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0047,São Mateus,Roni�,,,normal,RSSSF
+2005-0049,São Mateus,Eduardo,,,normal,RSSSF
+2005-0049,São Mateus,Ronni�,,,normal,RSSSF
+2005-0049,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0052,Estrela do Norte,Estevão,,,normal,RSSSF
+2005-0052,CTE Colatina,Franklin,,,normal,RSSSF
+2005-0053,São Mateus,Ferreira,,,normal,RSSSF
+2005-0053,São Mateus,Marquinhos,,,normal,RSSSF
+2005-0053,Estrela do Norte,Estevão,,,normal,RSSSF
+2005-0054,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0054,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0054,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0054,Vitória-ES,Érick,,,normal,RSSSF
+2005-0054,Vitória-ES,Helinho,,,normal,RSSSF
+2005-0055,Jaguaré,Reginho,,,normal,RSSSF
+2005-0055,Jaguaré,Calil,,,normal,RSSSF
+2005-0055,Jaguaré,Abílio,,,normal,RSSSF
+2005-0055,Serra,Fai�li,,,normal,RSSSF
+2005-0055,Serra,Rodrigo Paulista,,,normal,RSSSF
+2005-0056,Veneciano,Amaral,,,normal,RSSSF
+2005-0056,Vilavelhense,Careca,,,normal,RSSSF
+2005-0056,Vilavelhense,Samarone,,,normal,RSSSF
+2005-0057,Estrela do Norte,William,,,normal,RSSSF
+2005-0057,Serra,Betinho,,,normal,RSSSF
+2005-0057,Serra,Alex Gomes,,,normal,RSSSF
+2005-0058,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0058,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0058,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0058,Vitória-ES,Jorge Luís,,,normal,RSSSF
+2005-0058,Vitória-ES,Paulinho,,,normal,RSSSF
+2005-0058,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0059,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0060,Vilavelhense,Dinho,,,normal,RSSSF
+2005-0060,Vilavelhense,Dinho,,,normal,RSSSF
+2005-0061,Serra,Eraldo,,,normal,RSSSF
+2005-0061,Serra,Betinho,,,normal,RSSSF
+2005-0061,Serra,Tiago,,,normal,RSSSF
+2005-0061,São Mateus,Giuliano,,,normal,RSSSF
+2005-0061,São Mateus,Roni�,,,normal,RSSSF
+2005-0061,São Mateus,Roni�,,,normal,RSSSF
+2005-0061,São Mateus,Marquinhos,,,normal,RSSSF
+2005-0062,CTE Colatina,Rincón,,,normal,RSSSF
+2005-0062,CTE Colatina,Augusto,,,normal,RSSSF
+2005-0062,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0063,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0063,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0063,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0063,Vitória-ES,Paulinho,,,normal,RSSSF
+2005-0063,Vitória-ES,Paulinho,,,normal,RSSSF
+2005-0063,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0063,Vitória-ES,Helinho,,,normal,RSSSF
+2005-0063,Vitória-ES,Fofão,,,normal,RSSSF
+2005-0063,Veneciano,Binha,,,normal,RSSSF
+2005-0064,Vilavelhense,Douglas,,,normal,RSSSF
+2005-0064,Vilavelhense,Marquinhos Capixaba,,,normal,RSSSF
+2005-0064,Vilavelhense,Fernando,,,normal,RSSSF
+2005-0064,Estrela do Norte,Terceirinho,,,normal,RSSSF
+2005-0064,Estrela do Norte,Terceirinho,,,normal,RSSSF
+2005-0064,Estrela do Norte,Bill,,,normal,RSSSF
+2005-0064,Estrela do Norte,Quirino,,,normal,RSSSF
+2005-0065,Cachoeiro,Edinho,,,normal,RSSSF
+2005-0065,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0065,Cachoeiro,Ernani,,,normal,RSSSF
+2005-0065,Veneciano,Binha,,,normal,RSSSF
+2005-0066,Jaguaré,Fabrício Santos,,,normal,RSSSF
+2005-0067,São Mateus,Marcos Roberto,,,normal,RSSSF
+2005-0067,São Mateus,Rônnie,,,normal,RSSSF
+2005-0067,CTE Colatina,Augusto,,,normal,RSSSF
+2005-0067,CTE Colatina,Gener,,,normal,RSSSF
+2005-0068,Serra,Betinho,,,normal,RSSSF
+2005-0068,Serra,Betinho,,,normal,RSSSF
+2005-0068,Serra,Eraldo,,,normal,RSSSF
+2005-0068,Vilavelhense,Careca,,,normal,RSSSF
+2005-0068,Vilavelhense,Douglas,,,normal,RSSSF
+2005-0069,Veneciano,Juninho,,,normal,RSSSF
+2005-0069,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0070,Vilavelhense,Marquinhos Capixaba,,,normal,RSSSF
+2005-0070,São Mateus,Marciano,,,normal,RSSSF
+2005-0070,São Mateus,Eduardo,,,normal,RSSSF
+2005-0070,São Mateus,Roniclay,,,normal,RSSSF
+2005-0071,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0071,Vitória-ES,Hércules,,,normal,RSSSF
+2005-0072,Jaguaré,Carlos,,,normal,RSSSF
+2005-0072,Cachoeiro,Edinho,,,normal,RSSSF
+2005-0073,São Mateus,Fernando,,,normal,RSSSF
+2005-0073,Estrela do Norte,William,,,normal,RSSSF
+2005-0074,Jaguaré,Kalil,,,normal,RSSSF
+2005-0074,Serra,Eduardo,,,normal,RSSSF
+2005-0074,Serra,Alex Gomes,,,normal,RSSSF
+2005-0074,Serra,Fai�li,,,normal,RSSSF
+2005-0075,Serra,Betinho,,,normal,RSSSF
+2005-0075,Serra,Betinho,,,normal,RSSSF
+2005-0075,Serra,Alex Gomes,,,normal,RSSSF
+2005-0075,Jaguaré,Bombom,,,normal,RSSSF
+2005-0077,Estrela do Norte,Fernando,,,normal,RSSSF
+2005-0077,Estrela do Norte,Vinícius,,,normal,RSSSF
+2005-0077,Estrela do Norte,Éwerton,,,normal,RSSSF
+2005-0077,Serra,Betinho,,,normal,RSSSF
+2005-0077,Serra,Cavaline,,,normal,RSSSF
+2005-0078,Serra,Alex Gomes,,,normal,RSSSF
+2005-0078,Serra,Índio,,,normal,RSSSF
+2005-0078,Serra,Alex Passos,,,normal,RSSSF
+2005-0078,Serra,Betinho,,,normal,RSSSF
+2005-0078,Estrela do Norte,Quirino,,,normal,RSSSF
+2005-0078,Estrela do Norte,Quirino,,,normal,RSSSF
+2006-0001,Cachoeiro,Eguinho,,,normal,RSSSF
+2006-0001,Cachoeiro,Vitinho,,,normal,RSSSF
+2006-0001,Cachoeiro,Cristiano,,,normal,RSSSF
+2006-0001,Cachoeiro,Leandro,,,normal,RSSSF
+2006-0001,Rio Branco-ES,Richard,,,normal,RSSSF
+2006-0001,Rio Branco-ES,Márcio,,,normal,RSSSF
+2006-0001,Rio Branco-ES,Kill,,,normal,RSSSF
+2006-0001,Rio Branco-ES,Gildiney,,,normal,RSSSF
+2006-0001,Rio Branco-ES,Jean,,,normal,RSSSF
+2006-0001,Rio Branco-ES,Jean,,,normal,RSSSF
+2006-0002,Vilavelhense,Fernando,,,normal,RSSSF
+2006-0002,Estrela do Norte,Quirino,,,normal,RSSSF
+2006-0002,Estrela do Norte,Martins,,,normal,RSSSF
+2006-0003,Rio Branco-ES,Rodrigo,,,normal,RSSSF
+2006-0003,Rio Branco-ES,Carlinhos,,,normal,RSSSF
+2006-0003,Rio Branco-ES,Genílson,,,normal,RSSSF
+2006-0003,Vilavelhense,Boca,,,normal,RSSSF
+2006-0005,Vitória-ES,Edvaldo,,,normal,RSSSF
+2006-0006,Estrela do Norte,Kanu,,,normal,RSSSF
+2006-0007,Estrela do Norte,Nado,,,normal,RSSSF
+2006-0008,Vitória-ES,Leandro,,,normal,RSSSF
+2006-0009,Vitória-ES,Samuel,,,normal,RSSSF
+2006-0009,Rio Branco-ES,G�,,,normal,RSSSF
+2006-0009,Rio Branco-ES,Flávio,,,normal,RSSSF
+2006-0010,Cachoeiro,Frank,,,normal,RSSSF
+2006-0010,Cachoeiro,Vitinho,,,normal,RSSSF
+2006-0010,Vilavelhense,Betinho,,,normal,RSSSF
+2006-0010,Vilavelhense,Betinho,,,normal,RSSSF
+2006-0010,Vilavelhense,Betinho,,,normal,RSSSF
+2006-0011,Linhares FC,José Augusto,,,normal,RSSSF
+2006-0012,Jaguaré,Ronier,,,normal,RSSSF
+2006-0012,Jaguaré,Kalil,,,normal,RSSSF
+2006-0012,CTE Colatina,Augusto,,,normal,RSSSF
+2006-0013,Serra,Preto,,,normal,RSSSF
+2006-0014,CTE Colatina,Augusto,,,normal,RSSSF
+2006-0014,CTE Colatina,Augusto,,,normal,RSSSF
+2006-0014,CTE Colatina,Boiadeiro,,,normal,RSSSF
+2006-0014,CTE Colatina,Wesley,,,normal,RSSSF
+2006-0014,São Mateus,Big�,,,normal,RSSSF
+2006-0015,Serra,Índio,,,normal,RSSSF
+2006-0015,Serra,Helinho,,,normal,RSSSF
+2006-0015,Serra,Rogerinho,,,normal,RSSSF
+2006-0016,Linhares FC,Mozart,,,normal,RSSSF
+2006-0017,Serra,Márcio Paiva,,,normal,RSSSF
+2006-0018,Jaguaré,Ronicley,,,normal,RSSSF
+2006-0018,Jaguaré,Ronicley,,,normal,RSSSF
+2006-0018,Jaguaré,Ronicley,,,normal,RSSSF
+2006-0018,São Mateus,Bruno,,,normal,RSSSF
+2006-0018,São Mateus,Marcos,,,normal,RSSSF
+2006-0019,Linhares FC,Rodrigo Calisto,,,normal,RSSSF
+2006-0019,Linhares FC,Rodrigo Calisto,,,normal,RSSSF
+2006-0019,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2006-0019,Linhares FC,Djalma,,,normal,RSSSF
+2006-0020,CTE Colatina,Dedé,,,normal,RSSSF
+2006-0020,CTE Colatina,Oliveira,,,normal,RSSSF
+2006-0020,Serra,Índio,,,normal,RSSSF
+2006-0021,Linhares FC,Kesley,,,normal,RSSSF
+2006-0021,Estrela do Norte,Gustavo,,,normal,RSSSF
+2006-0021,Estrela do Norte,Kanu,,,normal,RSSSF
+2006-0022,Estrela do Norte,Ronei,,,normal,RSSSF
+2006-0022,Estrela do Norte,Ronei,,,normal,RSSSF
+2006-0022,Linhares FC,Rogério Tatu,,,normal,RSSSF
+2006-0023,Estrela do Norte,Kanu,,,normal,RSSSF
+2006-0023,Estrela do Norte,Vinícius Grillo,,,normal,RSSSF
+2006-0023,Estrela do Norte,Zé Afonso,,,normal,RSSSF
+2006-0024,Cachoeiro,Eguinho,,,normal,RSSSF
+2006-0024,Cachoeiro,Eguinho,,,normal,RSSSF
+2006-0024,Cachoeiro,Marcelinho,,,normal,RSSSF
+2006-0025,São Mateus,Frankley,,,normal,RSSSF
+2006-0025,São Mateus,Diogo,,,normal,RSSSF
+2006-0025,Vitória-ES,Everton Kempes,,,normal,RSSSF
+2006-0025,Vitória-ES,Everton Kempes,,,normal,RSSSF
+2006-0025,Vitória-ES,Edivaldo,,,normal,RSSSF
+2006-0025,Vitória-ES,Edivaldo,,,normal,RSSSF
+2006-0025,Vitória-ES,Edivaldo,,,normal,RSSSF
+2006-0025,Vitória-ES,Hércules,,,normal,RSSSF
+2006-0026,Linhares FC,Mozart,,,normal,RSSSF
+2006-0027,Jaguaré,André Biquinho,,,normal,RSSSF
+2006-0027,Rio Branco-ES,G�,,,normal,RSSSF
+2006-0028,Estrela do Norte,Quirino,,,normal,RSSSF
+2006-0028,CTE Colatina,Martins,,,normal,RSSSF
+2006-0028,CTE Colatina,Jonatas,,,normal,RSSSF
+2006-0029,Cachoeiro,Vitinho,,,normal,RSSSF
+2006-0029,Cachoeiro,Vitinho,,,normal,RSSSF
+2006-0029,Cachoeiro,Vitinho,,,normal,RSSSF
+2006-0029,São Mateus,Fabrício,,,normal,RSSSF
+2006-0029,São Mateus,Emerson,,,normal,RSSSF
+2006-0030,Vitória-ES,Mineiro,,,normal,RSSSF
+2006-0030,Vitória-ES,Edvaldo,,,normal,RSSSF
+2006-0030,Serra,Índio,,,normal,RSSSF
+2006-0031,Rio Branco-ES,Rodrigo,,,normal,RSSSF
+2006-0031,Rio Branco-ES,Flávio,,,normal,RSSSF
+2006-0031,Linhares FC,Abílio,,,normal,RSSSF
+2006-0031,Linhares FC,Rodrigo Calixto,,,normal,RSSSF
+2006-0032,Vilavelhense,Ferrari,,,normal,RSSSF
+2006-0032,Vilavelhense,Alonso,,,normal,RSSSF
+2006-0032,Jaguaré,Fábio Santos,,,normal,RSSSF
+2006-0033,Serra,Índio,,,normal,RSSSF
+2006-0033,Serra,Índio,,,normal,RSSSF
+2006-0033,Serra,Índio,,,normal,RSSSF
+2006-0033,Serra,Alex Gomes,,,normal,RSSSF
+2006-0033,Serra,Paulo Roberto,,,normal,RSSSF
+2006-0033,Serra,Paulo Roberto,,,normal,RSSSF
+2006-0033,Cachoeiro,Eguinho,,,normal,RSSSF
+2006-0033,Cachoeiro,Mílson,,,normal,RSSSF
+2006-0034,São Mateus,Emerson,,,normal,RSSSF
+2006-0034,Vilavelhense,Alonso,,,normal,RSSSF
+2006-0035,Rio Branco-ES,Richard,,,normal,RSSSF
+2006-0035,Rio Branco-ES,Tililiu,,,normal,RSSSF
+2006-0036,Linhares FC,Zé Augusto,,,normal,RSSSF
+2006-0036,Vitória-ES,Hércules,,,normal,RSSSF
+2006-0036,Vitória-ES,Hércules,,,normal,RSSSF
+2006-0036,Vitória-ES,Hércules,,,normal,RSSSF
+2006-0036,Vitória-ES,Mineiro,,,normal,RSSSF
+2006-0036,Vitória-ES,Paulinho,,,normal,RSSSF
+2006-0037,Jaguaré,André Biquinho,,,normal,RSSSF
+2006-0037,Estrela do Norte,Gustavo,,,normal,RSSSF
+2006-0038,Jaguaré,André Biquinho,,,normal,RSSSF
+2006-0038,Jaguaré,Roniclay,,,normal,RSSSF
+2006-0039,Rio Branco-ES,Denílson,,,normal,RSSSF
+2006-0039,Rio Branco-ES,G�,,,normal,RSSSF
+2006-0040,Vilavelhense,Betinho,,,normal,RSSSF
+2006-0040,Vilavelhense,Alonso,,,normal,RSSSF
+2006-0040,Vilavelhense,Alonso,,,normal,RSSSF
+2006-0040,Serra,Luciano,,,normal,RSSSF
+2006-0040,Serra,Índio,,,normal,RSSSF
+2006-0041,Vitória-ES,Mineiro,,,normal,RSSSF
+2006-0041,Vitória-ES,Mineiro,,,normal,RSSSF
+2006-0041,Vitória-ES,Everton Kempes,,,normal,RSSSF
+2006-0041,CTE Colatina,Boiadeiro,,,normal,RSSSF
+2006-0041,CTE Colatina,F�,,,normal,RSSSF
+2006-0042,Estrela do Norte,Nei,,,normal,RSSSF
+2006-0042,Linhares FC,Eduardo,,,normal,RSSSF
+2006-0043,Jaguaré,Humberto,,,normal,RSSSF
+2006-0044,Rio Branco-ES,Maicon,,,normal,RSSSF
+2006-0046,Estrela do Norte,Vinícius,,,normal,RSSSF
+2006-0046,Estrela do Norte,Glaucivan,,,normal,RSSSF
+2006-0046,Estrela do Norte,Glaucivan,,,normal,RSSSF
+2006-0046,Estrela do Norte,Glaucivan,,,normal,RSSSF
+2006-0046,Estrela do Norte,Eduardo Farah,,,normal,RSSSF
+2006-0047,CTE Colatina,Boiadeiro,,,normal,RSSSF
+2006-0047,CTE Colatina,Boiadeiro,,,normal,RSSSF
+2006-0048,Jaguaré,Flavinho,24,,normal,RSSSF
+2006-0048,Jaguaré,Humberto,71,,normal,RSSSF
+2006-0048,Vitória-ES,Mineiro,23,,normal,RSSSF
+2006-0048,Vitória-ES,Edinho,59,,normal,RSSSF
+2006-0050,Estrela do Norte,Eduardo Farah,,,normal,RSSSF
+2006-0050,Vitória-ES,Elivélton,,,normal,RSSSF
+2007-0002,Pinheiros-ES,Marcelinho Bambam,,,normal,RSSSF
+2007-0003,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0003,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0003,Pinheiros-ES,Marcelinho Bambam,,,normal,RSSSF
+2007-0004,CTE Colatina,Vinícius,,,normal,RSSSF
+2007-0006,Estrela do Norte,Pelica,,,normal,RSSSF
+2007-0006,CTE Colatina,Careca,,,normal,RSSSF
+2007-0007,Jaguaré,Nado,,,normal,RSSSF
+2007-0007,Jaguaré,Moisés,,,normal,RSSSF
+2007-0008,Pinheiros-ES,Marcos Roberto,,,normal,RSSSF
+2007-0008,Linhares FC,Rigoberto,,,normal,RSSSF
+2007-0009,Estrela do Norte,Wesley,,,normal,RSSSF
+2007-0010,CTE Colatina,Vinicius,,,normal,RSSSF
+2007-0010,CTE Colatina,Vinicius,,,normal,RSSSF
+2007-0010,CTE Colatina,Wesley,,,normal,RSSSF
+2007-0010,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0011,Vitória-ES,Nilson,,,normal,RSSSF
+2007-0011,Vitória-ES,Nilson,,,normal,RSSSF
+2007-0011,Vitória-ES,Ânderson Carioca,,,normal,RSSSF
+2007-0011,Vilavelhense,Tiago,,,normal,RSSSF
+2007-0011,Vilavelhense,Helinho,,,normal,RSSSF
+2007-0011,Vilavelhense,Helinho,,,normal,RSSSF
+2007-0011,Vilavelhense,Lei,,,normal,RSSSF
+2007-0011,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0012,Colatinense,Alex Gomes,,,normal,RSSSF
+2007-0012,Serra,Agnaldo,,,normal,RSSSF
+2007-0013,Rio Branco-ES,Valtinho,,,normal,RSSSF
+2007-0013,Colatinense,Dedé,,,normal,RSSSF
+2007-0013,Colatinense,Paulo Roberto,,,normal,RSSSF
+2007-0014,Serra,Espanhol,,,normal,RSSSF
+2007-0014,Serra,Kalil,,,normal,RSSSF
+2007-0014,Serra,Agnaldo,,,normal,RSSSF
+2007-0015,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0015,Serra,Espanhol,,,normal,RSSSF
+2007-0016,Rio Branco-ES,Evandro,,,normal,RSSSF
+2007-0017,Rio Branco-ES,George,,,normal,RSSSF
+2007-0017,Vilavelhense,Lei,,,normal,RSSSF
+2007-0018,Colatinense,Índio,,,normal,RSSSF
+2007-0019,Serra,Alex Passos,,,normal,RSSSF
+2007-0019,Serra,Kieza,,,normal,RSSSF
+2007-0019,Rio Branco-ES,Nino,,,normal,RSSSF
+2007-0019,Rio Branco-ES,Alonso,,,normal,RSSSF
+2007-0020,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0023,Linhares FC,Rodrigo Calisto,,,normal,RSSSF
+2007-0023,Linhares FC,Rodrigo Calisto,,,normal,RSSSF
+2007-0024,Vilavelhense,Mineiro,,,normal,RSSSF
+2007-0024,Vilavelhense,Serginho,,,normal,RSSSF
+2007-0024,Estrela do Norte,Renato,,,normal,RSSSF
+2007-0025,Rio Branco-ES,Wanderson,,,normal,RSSSF
+2007-0025,Rio Branco-ES,Wanderson,,,normal,RSSSF
+2007-0025,Rio Branco-ES,Nino,,,normal,RSSSF
+2007-0026,Colatinense,Paulo Roberto,,,normal,RSSSF
+2007-0027,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0027,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0027,Vitória-ES,Domício,,,normal,RSSSF
+2007-0027,Vitória-ES,Paulinho,,,normal,RSSSF
+2007-0029,Estrela do Norte,Esley,,,normal,RSSSF
+2007-0029,Rio Branco-ES,Wanderson,,,normal,RSSSF
+2007-0029,Rio Branco-ES,George,,,normal,RSSSF
+2007-0031,Colatinense,Paulo Roberto,,,normal,RSSSF
+2007-0031,Colatinense,Júlio César,,,normal,RSSSF
+2007-0031,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0032,Pinheiros-ES,Marcos Roberto,,,normal,RSSSF
+2007-0032,Serra,Rodrigo Oliveira,,,normal,RSSSF
+2007-0032,Serra,Clodoaldo,,,normal,RSSSF
+2007-0032,Serra,Kiesa,,,normal,RSSSF
+2007-0033,Serra,Rodrigo Oliveira,,,normal,RSSSF
+2007-0033,Estrela do Norte,Bruno,,,normal,RSSSF
+2007-0035,Rio Branco-ES,Nino,,,normal,RSSSF
+2007-0035,Rio Branco-ES,Wanderson,,,normal,RSSSF
+2007-0035,Jaguaré,Ricardo,,,normal,RSSSF
+2007-0035,Jaguaré,Ricardo,,,normal,RSSSF
+2007-0036,Vilavelhense,Mineiro,,,normal,RSSSF
+2007-0036,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0036,Vilavelhense,Edinho,,,normal,RSSSF
+2007-0036,Vilavelhense,Edinho,,,normal,RSSSF
+2007-0037,Colatinense,Paulo Roberto,,,normal,RSSSF
+2007-0038,Estrela do Norte,Giba,,,normal,RSSSF
+2007-0038,Estrela do Norte,Vitor,,,normal,RSSSF
+2007-0038,Estrela do Norte,Bruno,,,normal,RSSSF
+2007-0038,Estrela do Norte,Robert,,,normal,RSSSF
+2007-0038,Estrela do Norte,Aloísio,,,normal,RSSSF
+2007-0038,Colatinense,Paulo Roberto,,,normal,RSSSF
+2007-0038,Colatinense,Índio,,,normal,RSSSF
+2007-0039,Jaguaré,Nei,,,normal,RSSSF
+2007-0039,Jaguaré,Mo�ses,,,normal,RSSSF
+2007-0039,Jaguaré,Bidane,,,normal,RSSSF
+2007-0039,Serra,Émerson,,,normal,RSSSF
+2007-0039,Serra,Espanhol,,,normal,RSSSF
+2007-0040,Pinheiros-ES,Franklin,,,normal,RSSSF
+2007-0040,Pinheiros-ES,Franklin,,,normal,RSSSF
+2007-0040,Pinheiros-ES,Pavão,,,normal,RSSSF
+2007-0040,Vilavelhense,Mineiro,,,normal,RSSSF
+2007-0041,CTE Colatina,Oliveira,,,normal,RSSSF
+2007-0041,CTE Colatina,Vinicius,,,normal,RSSSF
+2007-0041,CTE Colatina,Vinicius,,,normal,RSSSF
+2007-0041,CTE Colatina,Vinicius,,,normal,RSSSF
+2007-0041,Rio Branco-ES,Nino,,,normal,RSSSF
+2007-0041,Rio Branco-ES,Nino,,,normal,RSSSF
+2007-0042,Linhares FC,Abílio,,,normal,RSSSF
+2007-0042,Linhares FC,Rafael Zar�,,,normal,RSSSF
+2007-0042,Vitória-ES,Zé Afonso,,,normal,RSSSF
+2007-0043,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0043,Jaguaré,Marcelo Pelé,,,normal,RSSSF
+2007-0043,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0043,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0043,Vilavelhense,Paulinho Pimentel,,,normal,RSSSF
+2007-0043,Vilavelhense,Walace,,,normal,RSSSF
+2007-0043,Vilavelhense,Mineiro,,,normal,RSSSF
+2007-0043,Vilavelhense,Mineiro,,,normal,RSSSF
+2007-0044,Vitória-ES,Domício,,,normal,RSSSF
+2007-0044,Vitória-ES,Paulinho,,,normal,RSSSF
+2007-0044,Estrela do Norte,Vitor,,,normal,RSSSF
+2007-0045,Rio Branco-ES,Eguimar,,,normal,RSSSF
+2007-0045,Linhares FC,André Biquinho,,,normal,RSSSF
+2007-0046,Colatinense,Dedé,,,normal,RSSSF
+2007-0046,Colatinense,Índio,,,normal,RSSSF
+2007-0046,Colatinense,Índio,,,normal,RSSSF
+2007-0047,CTE Colatina,Oliveira,,,normal,RSSSF
+2007-0047,Serra,Espanhol,,,normal,RSSSF
+2010-0001,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0001,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0001,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0001,Rio Branco-ES,Hélder,,,normal,RSSSF
+2010-0001,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0001,Desportiva-ES,Hudson,,,normal,RSSSF
+2010-0002,Jaguaré,Marcelo,,,normal,RSSSF
+2010-0003,São Mateus,Danilo,,,normal,RSSSF
+2010-0003,São Mateus,Moisés,,,normal,RSSSF
+2010-0003,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0003,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0004,Vitória-ES,Euller,,,normal,RSSSF
+2010-0004,Vitória-ES,Nem,,,normal,RSSSF
+2010-0004,Rio Bananal,Fafá,,,normal,RSSSF
+2010-0004,Rio Bananal,Nino,,,normal,RSSSF
+2010-0005,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0005,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0005,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0005,Vilavelhense,Rodrigo Cruz,,,normal,RSSSF
+2010-0005,Vilavelhense,Rodrigo Cruz,,,normal,RSSSF
+2010-0005,Vilavelhense,Magno,,,normal,RSSSF
+2010-0005,Vilavelhense,Pavão,,,normal,RSSSF
+2010-0006,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0006,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0006,Linhares FC,Washington,,,normal,RSSSF
+2010-0006,Linhares FC,Ratinho,,,normal,RSSSF
+2010-0006,Jaguaré,Émerson,,,normal,RSSSF
+2010-0007,Vilavelhense,Magno,,,normal,RSSSF
+2010-0007,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0008,Espírito Santo FC,Geovani,,,normal,RSSSF
+2010-0008,Espírito Santo FC,Luiz Mazioli,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Humberto,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Humberto,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Hélder,,,normal,RSSSF
+2010-0008,Rio Branco-ES,Jonathan,,,normal,RSSSF
+2010-0009,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0011,Rio Branco-ES,Rincón/OG,,,normal,RSSSF
+2010-0011,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0011,São Mateus,Tijolo,,,normal,RSSSF
+2010-0012,Jaguaré,Badinho,,,normal,RSSSF
+2010-0012,Jaguaré,Badinho,,,normal,RSSSF
+2010-0012,Vilavelhense,Pavão,,,normal,RSSSF
+2010-0012,Vilavelhense,Rodrigo Calixto,,,normal,RSSSF
+2010-0013,Serra,Rodolfo,,,normal,RSSSF
+2010-0013,Espírito Santo FC,Marcelo,,,normal,RSSSF
+2010-0013,Espírito Santo FC,Jonathan,,,normal,RSSSF
+2010-0014,Vitória-ES,Luciano,,,normal,RSSSF
+2010-0014,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0015,Rio Bananal,Élton,,,normal,RSSSF
+2010-0015,Rio Bananal,David,,,normal,RSSSF
+2010-0016,Vilavelhense,Rodrigo Calisto,,,normal,RSSSF
+2010-0016,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0016,Linhares FC,Washington,,,normal,RSSSF
+2010-0017,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0018,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0018,Vitória-ES,Oliveira,,,normal,RSSSF
+2010-0019,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0019,São Mateus,Bombom,,,normal,RSSSF
+2010-0019,Serra,Diego,,,normal,RSSSF
+2010-0019,Serra,Diego,,,normal,RSSSF
+2010-0019,Serra,Cristiano,,,normal,RSSSF
+2010-0020,Rio Bananal,David,,,normal,RSSSF
+2010-0021,Serra,Alan,,,normal,RSSSF
+2010-0021,Serra,Rodolfo,,,normal,RSSSF
+2010-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0021,Linhares FC,Alan,,,normal,RSSSF
+2010-0022,Jaguaré,Alex Passos/OG,,,normal,RSSSF
+2010-0022,Jaguaré,Juliano,,,normal,RSSSF
+2010-0022,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0023,Rio Bananal,Luciano,,,normal,RSSSF
+2010-0023,Rio Bananal,David,,,normal,RSSSF
+2010-0024,Desportiva-ES,Kill,,,normal,RSSSF
+2010-0024,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0024,Linhares FC,Zé Augusto,,,normal,RSSSF
+2010-0024,Linhares FC,Zé Augusto,,,normal,RSSSF
+2010-0025,Jaguaré,Max,,,normal,RSSSF
+2010-0025,Espírito Santo FC,Diego,,,normal,RSSSF
+2010-0026,Rio Branco-ES,Caio,,,normal,RSSSF
+2010-0026,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0026,Vitória-ES,Gugu,,,normal,RSSSF
+2010-0027,Serra,Douglas,,,normal,RSSSF
+2010-0027,Serra,Robinho,,,normal,RSSSF
+2010-0028,Linhares FC,Ratinho,,,normal,RSSSF
+2010-0028,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2010-0029,Serra,Johnny,,,normal,RSSSF
+2010-0029,Rio Bananal,Careca,,,normal,RSSSF
+2010-0029,Rio Bananal,Careca,,,normal,RSSSF
+2010-0030,Vilavelhense,Cleiton,,,normal,RSSSF
+2010-0030,Desportiva-ES,Douglas,,,normal,RSSSF
+2010-0032,Espírito Santo FC,Welington,,,normal,RSSSF
+2010-0032,Espírito Santo FC,Léo Maziole,,,normal,RSSSF
+2010-0032,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0032,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0032,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0032,Vitória-ES,Oliveira,,,normal,RSSSF
+2010-0032,Vitória-ES,Rodrigo,,,normal,RSSSF
+2010-0033,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0034,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0034,Desportiva-ES,Ygor,,,normal,RSSSF
+2010-0034,Serra,Diego,,,normal,RSSSF
+2010-0034,Serra,Diego,,,normal,RSSSF
+2010-0034,Serra,Cristiano,,,normal,RSSSF
+2010-0034,Serra,Fábio,,,normal,RSSSF
+2010-0035,Linhares FC,Rafael,,,normal,RSSSF
+2010-0036,Jaguaré,Mádson,,,normal,RSSSF
+2010-0036,Jaguaré,Badinho,,,normal,RSSSF
+2010-0036,Rio Bananal,Sidnei,,,normal,RSSSF
+2010-0037,Rio Branco-ES,Guaçuí,,,normal,RSSSF
+2010-0037,Rio Branco-ES,Hélder,,,normal,RSSSF
+2010-0037,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0037,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0037,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0038,Serra,Diego,,,normal,RSSSF
+2010-0038,Serra,Diego,,,normal,RSSSF
+2010-0038,Serra,Diego,,,normal,RSSSF
+2010-0038,Serra,Taylan,,,normal,RSSSF
+2010-0038,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0038,Rio Branco-ES,Johnatan,,,normal,RSSSF
+2010-0038,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0039,Vitória-ES,Gugu,,,normal,RSSSF
+2010-0039,Vitória-ES,Leandro,,,normal,RSSSF
+2010-0039,Jaguaré,Emerson,,,normal,RSSSF
+2010-0040,Rio Bananal,Élton,,,normal,RSSSF
+2010-0040,Rio Bananal,Felipe,,,normal,RSSSF
+2010-0040,Linhares FC,Dentinho,,,normal,RSSSF
+2010-0041,Espírito Santo FC,Ramón,,,normal,RSSSF
+2010-0041,Espírito Santo FC,Ramón,,,normal,RSSSF
+2010-0041,Espírito Santo FC,Ramón II,,,normal,RSSSF
+2010-0041,Espírito Santo FC,Vanílson,,,normal,RSSSF
+2010-0041,Espírito Santo FC,Hélio Ricardo,,,normal,RSSSF
+2010-0041,Desportiva-ES,Raul,,,normal,RSSSF
+2010-0041,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0042,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0042,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0043,Rio Bananal,David,,,normal,RSSSF
+2010-0043,Rio Bananal,Róbson,,,normal,RSSSF
+2010-0043,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0044,Serra,Fábio,,,normal,RSSSF
+2010-0044,Jaguaré,Fabinho,,,normal,RSSSF
+2010-0044,Jaguaré,Fabinho,,,normal,RSSSF
+2010-0045,Linhares FC,Geovanni,,,normal,RSSSF
+2010-0045,Linhares FC,Zé Augusto,,,normal,RSSSF
+2010-0046,Vitória-ES,Jean,,,normal,RSSSF
+2010-0047,Desportiva-ES,Kill,,,normal,RSSSF
+2010-0048,Espírito Santo FC,Leo Maziolli,,,normal,RSSSF
+2010-0048,Vilavelhense,Clayton,,,normal,RSSSF
+2010-0048,Vilavelhense,Clayton,,,normal,RSSSF
+2010-0049,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0049,Espírito Santo FC,Léo Mazioli,,,normal,RSSSF
+2010-0049,Espírito Santo FC,Léo Mazioli,,,normal,RSSSF
+2010-0049,Espírito Santo FC,Guígui,,,normal,RSSSF
+2010-0050,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0050,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0050,Vitória-ES,Thiago Keller,,,normal,RSSSF
+2010-0050,Vitória-ES,Gugu,,,normal,RSSSF
+2010-0050,Vilavelhense,Rodrigo Calixto,,,normal,RSSSF
+2010-0050,Vilavelhense,Pavão,,,normal,RSSSF
+2010-0050,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0051,Jaguaré,Fabinho,,,normal,RSSSF
+2010-0051,Jaguaré,Emerson,,,normal,RSSSF
+2010-0051,Linhares FC,Dentinho,,,normal,RSSSF
+2010-0052,Vitória-ES,Jocimar,,,normal,RSSSF
+2010-0053,Rio Bananal,David,,,normal,RSSSF
+2010-0053,Vilavelhense,David,,,normal,RSSSF
+2010-0054,Rio Branco-ES,Gil Baiano,,,normal,RSSSF
+2010-0054,Rio Branco-ES,Washington,,,normal,RSSSF
+2010-0054,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0054,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2010-0055,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0056,Linhares FC,Zé Augusto,,,normal,RSSSF
+2010-0057,Rio Bananal,Magalhães,,,normal,RSSSF
+2010-0057,Rio Bananal,Magalhães,,,normal,RSSSF
+2010-0058,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0058,São Mateus,Bombom,,,normal,RSSSF
+2010-0058,Rio Branco-ES,Eduardo Cadu,,,normal,RSSSF
+2010-0058,Rio Branco-ES,Eduardo Cadu,,,normal,RSSSF
+2010-0059,Vilavelhense,Rodrigo Cruz,,,normal,RSSSF
+2010-0059,Jaguaré,Rodrigo,,,normal,RSSSF
+2010-0060,Serra,Diego,,,normal,RSSSF
+2010-0061,Serra,Diego,,,normal,RSSSF
+2010-0061,Serra,Fábio,,,normal,RSSSF
+2010-0061,Serra,Fábio,,,normal,RSSSF
+2010-0061,Serra,Fábio,,,normal,RSSSF
+2010-0061,São Mateus,Ciélio,,,normal,RSSSF
+2010-0062,Rio Bananal,David,,,normal,RSSSF
+2010-0063,Vitória-ES,Diogo,,,normal,RSSSF
+2010-0063,Vitória-ES,Siller,,,normal,RSSSF
+2010-0065,Jaguaré,Marcelo,,,normal,RSSSF
+2010-0065,Rio Branco-ES,Hélder,,,normal,RSSSF
+2010-0065,Rio Branco-ES,Evandro,,,normal,RSSSF
+2010-0066,Rio Branco-ES,Juca,,,normal,RSSSF
+2010-0066,Rio Bananal,Luciano,,,normal,RSSSF
+2010-0066,Rio Bananal,Joílson,,,normal,RSSSF
+2010-0066,Rio Bananal,David,,,normal,RSSSF
+2010-0067,Desportiva-ES,Marcos Aurélio,,,normal,RSSSF
+2010-0067,Jaguaré,André,,,normal,RSSSF
+2010-0067,Jaguaré,Fusquinha,,,normal,RSSSF
+2010-0068,Espírito Santo FC,Léo Mazioli,,,normal,RSSSF
+2010-0069,Linhares FC,Zé Augusto,,,normal,RSSSF
+2010-0069,Linhares FC,Emerson,,,normal,RSSSF
+2010-0069,Linhares FC,Emerson,,,normal,RSSSF
+2010-0069,Serra,Alonso,,,normal,RSSSF
+2010-0069,Serra,Agnaldo/OG,,,normal,RSSSF
+2010-0069,Serra,Diego,,,normal,RSSSF
+2010-0069,Serra,Diego,,,normal,RSSSF
+2010-0069,Serra,Fábio,,,normal,RSSSF
+2010-0070,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0070,Vilavelhense,Rodrigo Cruz,,,normal,RSSSF
+2010-0070,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0070,Vitória-ES,Tiago Keller,,,normal,RSSSF
+2010-0071,Serra,Fábio,,,normal,RSSSF
+2010-0071,Vilavelhense,Wanderson,,,normal,RSSSF
+2010-0071,Vilavelhense,Wanderson,,,normal,RSSSF
+2010-0071,Vilavelhense,Rodrigo Cruz,,,normal,RSSSF
+2010-0072,Linhares FC,Abílio,,,normal,RSSSF
+2010-0072,Desportiva-ES,Fábio Augusto,,,normal,RSSSF
+2010-0072,Desportiva-ES,Fábio Augusto,,,normal,RSSSF
+2010-0073,Espírito Santo FC,Assis,,,normal,RSSSF
+2010-0073,Jaguaré,Regílson,,,normal,RSSSF
+2010-0073,Jaguaré,Regílson,,,normal,RSSSF
+2010-0073,Jaguaré,Regílson,,,normal,RSSSF
+2010-0073,Jaguaré,Badinho,,,normal,RSSSF
+2010-0075,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0075,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2010-0075,São Mateus,Moisés,,,normal,RSSSF
+2010-0075,São Mateus,Bombom,,,normal,RSSSF
+2010-0075,São Mateus,Tijolo,,,normal,RSSSF
+2010-0076,Desportiva-ES,Fábio Augusto,,,normal,RSSSF
+2010-0076,Desportiva-ES,Nino,,,normal,RSSSF
+2010-0076,Desportiva-ES,Rafael,,,normal,RSSSF
+2010-0076,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0076,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0077,Rio Bananal,Sharley,,,normal,RSSSF
+2010-0077,Rio Bananal,Richards,,,normal,RSSSF
+2010-0077,Serra,Rodolfo,,,normal,RSSSF
+2010-0077,Serra,Cristiano,,,normal,RSSSF
+2010-0077,Serra,Jackson,,,normal,RSSSF
+2010-0078,Vitória-ES,Jean,,,normal,RSSSF
+2010-0078,Vitória-ES,Thiago Keller,,,normal,RSSSF
+2010-0078,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0078,Vitória-ES,Vitinho,,,normal,RSSSF
+2010-0078,Vitória-ES,Leandro,,,normal,RSSSF
+2010-0078,Espírito Santo FC,Léo Mazioli,,,normal,RSSSF
+2010-0079,Jaguaré,Madson,,,normal,RSSSF
+2010-0080,Linhares FC,Tiago Carioca,,,normal,RSSSF
+2010-0080,Linhares FC,Lei,,,normal,RSSSF
+2010-0081,Serra,Fábio,,,normal,RSSSF
+2010-0081,Serra,Diego,,,normal,RSSSF
+2010-0081,Serra,Diego,,,normal,RSSSF
+2010-0081,Desportiva-ES,Zé Afonso,,,normal,RSSSF
+2010-0081,Desportiva-ES,George,,,normal,RSSSF
+2010-0082,Linhares FC,Wilker,,,normal,RSSSF
+2010-0082,Linhares FC,Helinho,,,normal,RSSSF
+2010-0082,Linhares FC,Tiago Carioca,,,normal,RSSSF
+2010-0082,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0082,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2010-0083,Rio Branco-ES,Evandro,,,normal,RSSSF
+2010-0083,Rio Branco-ES,Evandro,,,normal,RSSSF
+2010-0083,Rio Branco-ES,Jonathan,,,normal,RSSSF
+2010-0083,Rio Branco-ES,Washington,,,normal,RSSSF
+2010-0083,Rio Branco-ES,Washington,,,normal,RSSSF
+2010-0083,Rio Branco-ES,Hélder,,,normal,RSSSF
+2010-0084,Rio Bananal,Joílson,,,normal,RSSSF
+2010-0084,Rio Bananal,Joílson,,,normal,RSSSF
+2010-0084,Jaguaré,Emerson,,,normal,RSSSF
+2010-0084,Jaguaré,Emerson,,,normal,RSSSF
+2010-0085,Vitória-ES,Jean,,,normal,RSSSF
+2010-0085,Vitória-ES,Luciano,,,normal,RSSSF
+2010-0085,Vitória-ES,Gugu,,,normal,RSSSF
+2010-0086,Rio Branco-ES,Emílio,,,normal,RSSSF
+2010-0086,Rio Branco-ES,Humberto,,,normal,RSSSF
+2010-0086,Serra,Robinho,,,normal,RSSSF
+2010-0086,Serra,Fábio,,,normal,RSSSF
+2010-0087,Linhares FC,Diego,,,normal,RSSSF
+2010-0087,Rio Bananal,Joílson,,,normal,RSSSF
+2010-0088,Desportiva-ES,Fábio Augusto,,,normal,RSSSF
+2010-0088,Espírito Santo FC,Léo Mazioli,,,normal,RSSSF
+2010-0089,São Mateus,Rincón,,,normal,RSSSF
+2010-0089,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0089,Vilavelhense,Cleyton,,,normal,RSSSF
+2010-0089,Vilavelhense,Antônio Carlos,,,normal,RSSSF
+2010-0090,Jaguaré,Badinho,,,normal,RSSSF
+2010-0091,Rio Bananal,Luciano,,,normal,RSSSF
+2010-0091,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2010-0091,Rio Branco-ES,Guaçuí,,,normal,RSSSF
+2010-0092,Jaguaré,Regílson,,,normal,RSSSF
+2010-0092,Vitória-ES,Thaigo Keller,,,normal,RSSSF
+2010-0093,Vitória-ES,Vitinho,78,,normal,RSSSF
+2010-0093,Vitória-ES,Diogo,90,1,normal,RSSSF
+2010-0093,Jaguaré,Mádisson,42,,normal,RSSSF
+2010-0093,Jaguaré,Regílson,47,,normal,RSSSF
+2010-0094,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2010-0094,Rio Bananal,David,,,normal,RSSSF
+2010-0094,Rio Bananal,Sharley,,,normal,RSSSF
+2010-0095,Rio Branco-ES,Humberto,,,normal,RSSSF
+2011-0001,Rio Branco-ES,David,,,normal,RSSSF
+2011-0001,Rio Branco-ES,David,,,normal,RSSSF
+2011-0001,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0002,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0002,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0002,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0002,Vitória-ES,Ricardo Paraíba,,,normal,RSSSF
+2011-0002,Vitória-ES,Ricardo Paraíba,,,normal,RSSSF
+2011-0002,Vitória-ES,Sidney,,,normal,RSSSF
+2011-0002,Espírito Santo FC,Diogo/OG,,,normal,RSSSF
+2011-0003,Aracruz,Euller,,,normal,RSSSF
+2011-0004,Colatina SE,Jefferson,,,normal,RSSSF
+2011-0004,Serra,Rodrigo Cruz,,,normal,RSSSF
+2011-0005,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0005,Vitória-ES,Wédson Pipoca/OG,,,normal,RSSSF
+2011-0005,Rio Branco-ES,David,,,normal,RSSSF
+2011-0006,Serra,Robinho,,,normal,RSSSF
+2011-0006,Serra,Magalhães,,,normal,RSSSF
+2011-0006,São Mateus,Luciano,,,normal,RSSSF
+2011-0006,São Mateus,Luciano,,,normal,RSSSF
+2011-0006,São Mateus,Juninho Baiano,,,normal,RSSSF
+2011-0007,Espírito Santo FC,Rafinha,,,normal,RSSSF
+2011-0007,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2011-0008,Aracruz,Léo Oliveira,,,normal,RSSSF
+2011-0009,Serra,Piter,,,normal,RSSSF
+2011-0009,Serra,Robinho,,,normal,RSSSF
+2011-0009,Serra,Robinho,,,normal,RSSSF
+2011-0010,Linhares FC,Ratinho,,,normal,RSSSF
+2011-0011,São Mateus,Regílson,,,normal,RSSSF
+2011-0011,Aracruz,Zé Hélder,,,normal,RSSSF
+2011-0012,Colatina SE,Fabrício,,,normal,RSSSF
+2011-0012,Colatina SE,Kalu,,,normal,RSSSF
+2011-0012,Espírito Santo FC,Evandro,,,normal,RSSSF
+2011-0013,Linhares FC,Giovanny,,,normal,RSSSF
+2011-0013,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2011-0013,Rio Branco-ES,Rodolfo,,,normal,RSSSF
+2011-0013,Rio Branco-ES,Wédson Pipoca,,,normal,RSSSF
+2011-0013,Rio Branco-ES,Gil Baiano,,,normal,RSSSF
+2011-0014,Vitória-ES,Ernandes,,,normal,RSSSF
+2011-0014,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0015,Aracruz,Parley,,,normal,RSSSF
+2011-0015,Serra,Robinho,,,normal,RSSSF
+2011-0016,Espírito Santo FC,Laílson,,,normal,RSSSF
+2011-0016,Espírito Santo FC,Marlon,,,normal,RSSSF
+2011-0016,São Mateus,Regílson,,,normal,RSSSF
+2011-0016,São Mateus,Luciano,,,normal,RSSSF
+2011-0017,Rio Branco-ES,Rodolfo,,,normal,RSSSF
+2011-0017,Aracruz,Léo Oliveira,,,normal,RSSSF
+2011-0018,São Mateus,Kennio,,,normal,RSSSF
+2011-0018,São Mateus,Kennio,,,normal,RSSSF
+2011-0018,Vitória-ES,Wanderson,,,normal,RSSSF
+2011-0019,Serra,Richard,,,normal,RSSSF
+2011-0019,Espírito Santo FC,Patrick/OG,,,normal,RSSSF
+2011-0019,Espírito Santo FC,Wallace,,,normal,RSSSF
+2011-0020,Colatina SE,Kalu,,,normal,RSSSF
+2011-0020,Colatina SE,Gabriel,,,normal,RSSSF
+2011-0020,Linhares FC,Ratinho,,,normal,RSSSF
+2011-0020,Linhares FC,Henrique,,,normal,RSSSF
+2011-0020,Linhares FC,Bombom,,,normal,RSSSF
+2011-0021,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2011-0021,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2011-0021,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0022,Espírito Santo FC,Laílson,,,normal,RSSSF
+2011-0022,Espírito Santo FC,Wallace,,,normal,RSSSF
+2011-0022,Aracruz,Élton,,,normal,RSSSF
+2011-0022,Aracruz,Élder,,,normal,RSSSF
+2011-0022,Aracruz,Cleidson,,,normal,RSSSF
+2011-0022,Aracruz,Kléber,,,normal,RSSSF
+2011-0022,Aracruz,Euller,,,normal,RSSSF
+2011-0024,Colatina SE,Gabriel,,,normal,RSSSF
+2011-0024,Rio Branco-ES,Emílio,,,normal,RSSSF
+2011-0024,Rio Branco-ES,Emílio,,,normal,RSSSF
+2011-0026,Aracruz,Nei,,,normal,RSSSF
+2011-0026,Aracruz,Cléber,,,normal,RSSSF
+2011-0026,Aracruz,Euller,,,normal,RSSSF
+2011-0026,Vitória-ES,Hércules,,,normal,RSSSF
+2011-0026,Vitória-ES,Hércules,,,normal,RSSSF
+2011-0027,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0027,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0027,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0027,São Mateus,Badinho,,,normal,RSSSF
+2011-0028,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0028,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0028,São Mateus,Badinho,,,normal,RSSSF
+2011-0028,São Mateus,Jânio Baiano,,,normal,RSSSF
+2011-0028,São Mateus,Regílson,,,normal,RSSSF
+2011-0029,Colatina SE,Gean,,,normal,RSSSF
+2011-0030,Aracruz,Nei,,,normal,RSSSF
+2011-0030,Aracruz,Nei,,,normal,RSSSF
+2011-0030,Aracruz,Euller,,,normal,RSSSF
+2011-0030,Aracruz,Euller,,,normal,RSSSF
+2011-0030,Linhares FC,Washington,,,normal,RSSSF
+2011-0031,Vitória-ES,Wanderson,,,normal,RSSSF
+2011-0032,Rio Branco-ES,Evandro,,,normal,RSSSF
+2011-0032,Rio Branco-ES,Marcelo,,,normal,RSSSF
+2011-0033,São Mateus,Paru,,,normal,RSSSF
+2011-0034,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2011-0034,Linhares FC,Bombom,,,normal,RSSSF
+2011-0034,Linhares FC,Ratinho,,,normal,RSSSF
+2011-0034,Espírito Santo FC,Romário,,,normal,RSSSF
+2011-0034,Espírito Santo FC,Wallace,,,normal,RSSSF
+2011-0034,Espírito Santo FC,Wallace,,,normal,RSSSF
+2011-0034,Espírito Santo FC,Maxwell,,,normal,RSSSF
+2011-0035,Colatina SE,Fabrício,,,normal,RSSSF
+2011-0035,Colatina SE,Gabriel,,,normal,RSSSF
+2011-0035,Aracruz,Euller,,,normal,RSSSF
+2011-0035,Aracruz,Elder,,,normal,RSSSF
+2011-0036,Rio Branco-ES,Evandro,,,normal,RSSSF
+2011-0036,Rio Branco-ES,David,,,normal,RSSSF
+2011-0036,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2011-0037,Aracruz,Maycom,,,normal,RSSSF
+2011-0037,Aracruz,Maycom,,,normal,RSSSF
+2011-0037,Aracruz,Zé Williams,,,normal,RSSSF
+2011-0037,São Mateus,Regílson,,,normal,RSSSF
+2011-0037,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0038,Serra,Richard,,,normal,RSSSF
+2011-0038,Serra,Piter,,,normal,RSSSF
+2011-0038,Rio Branco-ES,Evandro,,,normal,RSSSF
+2011-0038,Rio Branco-ES,Evandro,,,normal,RSSSF
+2011-0038,Rio Branco-ES,Eduardo,,,normal,RSSSF
+2011-0039,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2011-0039,Linhares FC,Wilker,,,normal,RSSSF
+2011-0040,Colatina SE,Jorge Alberto,,,normal,RSSSF
+2011-0041,Rio Branco-ES,Evandro,,,normal,RSSSF
+2011-0042,Serra,Andrei,,,normal,RSSSF
+2011-0042,Aracruz,Euller,,,normal,RSSSF
+2011-0044,Colatina SE,Fabrício,,,normal,RSSSF
+2011-0044,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0045,Linhares FC,Patrick,,,normal,RSSSF
+2011-0045,Linhares FC,Patrick,,,normal,RSSSF
+2011-0045,Linhares FC,Wilker,,,normal,RSSSF
+2011-0045,Colatina SE,Vítor,,,normal,RSSSF
+2011-0048,Espírito Santo FC,Romário,,,normal,RSSSF
+2011-0048,Serra,Piter,,,normal,RSSSF
+2011-0049,Rio Branco-ES,Evandro,,,normal,RSSSF
+2011-0049,Rio Branco-ES,David,,,normal,RSSSF
+2011-0049,Colatina SE,Emerson,,,normal,RSSSF
+2011-0050,São Mateus,Badinho,,,normal,RSSSF
+2011-0050,São Mateus,Badinho,,,normal,RSSSF
+2011-0050,São Mateus,Jânio Baiano,,,normal,RSSSF
+2011-0050,São Mateus,Jânio Baiano,,,normal,RSSSF
+2011-0050,Linhares FC,Zé Augusto,,,normal,RSSSF
+2011-0050,Linhares FC,Zé Augusto,,,normal,RSSSF
+2011-0050,Linhares FC,Bombom,,,normal,RSSSF
+2011-0051,Espírito Santo FC,Niel,,,normal,RSSSF
+2011-0052,Vitória-ES,Adriano da Matta,,,normal,RSSSF
+2011-0052,Vitória-ES,Adriano da Matta,,,normal,RSSSF
+2011-0052,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0052,Vitória-ES,Wallace,,,normal,RSSSF
+2011-0053,Colatina SE,Jorge Alberto,,,normal,RSSSF
+2011-0053,Colatina SE,Fabrício,,,normal,RSSSF
+2011-0053,Colatina SE,Gabriel,,,normal,RSSSF
+2011-0053,São Mateus,Jânio Baiano,,,normal,RSSSF
+2011-0053,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0054,Espírito Santo FC,Romário,,,normal,RSSSF
+2011-0054,Espírito Santo FC,Maxwell,,,normal,RSSSF
+2011-0054,Espírito Santo FC,Rogerinho,,,normal,RSSSF
+2011-0054,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2011-0054,Rio Branco-ES,Bruno Barbosa,,,normal,RSSSF
+2011-0054,Rio Branco-ES,Bruno Barbosa,,,normal,RSSSF
+2011-0055,Linhares FC,Ratinho,,,normal,RSSSF
+2011-0056,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0057,Linhares FC,Ratinho,,,normal,RSSSF
+2011-0057,Linhares FC,Zé Augusto,,,normal,RSSSF
+2011-0057,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0058,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0058,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2011-0059,Vitória-ES,Vitinho,,,normal,RSSSF
+2011-0059,Linhares FC,Hiran,,,normal,RSSSF
+2011-0060,Rio Branco-ES,Emílio,,,normal,RSSSF
+2011-0060,São Mateus,Jânio Baiano,,,normal,RSSSF
+2011-0060,São Mateus,Regílson,,,normal,RSSSF
+2011-0061,São Mateus,Jânio Baiano,27,,normal,RSSSF
+2011-0061,Linhares FC,Carioca,46,,normal,RSSSF
+2011-0062,São Mateus,Regílson,38,,normal,RSSSF
+2011-0062,São Mateus,Jânio Baiano,61,,normal,RSSSF
+2012-0001,Vitória-ES,Feijão,,,normal,RSSSF
+2012-0001,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0002,Linhares FC,Jean Santiago,,,normal,RSSSF
+2012-0003,São Mateus,Diego Higino,,,normal,RSSSF
+2012-0004,Rio Branco-ES,André,,,normal,RSSSF
+2012-0004,Rio Branco-ES,Walax,,,normal,RSSSF
+2012-0004,Rio Branco-ES,Ênio,,,normal,RSSSF
+2012-0004,Aracruz,Ney,,,normal,RSSSF
+2012-0004,Aracruz,Ney,,,normal,RSSSF
+2012-0004,Aracruz,Ciélio,,,normal,RSSSF
+2012-0005,Real Noroeste,Danilo Freire,,,normal,RSSSF
+2012-0005,Real Noroeste,Rivelino,,,normal,RSSSF
+2012-0005,Real Noroeste,Casagrande,,,normal,RSSSF
+2012-0005,Serra,Renan,,,normal,RSSSF
+2012-0006,Vitória-ES,Ramires,,,normal,RSSSF
+2012-0006,Vitória-ES,Ernandes,,,normal,RSSSF
+2012-0007,Real Noroeste,Cristian,,,normal,RSSSF
+2012-0009,Conilon,Eduardo,,,normal,RSSSF
+2012-0009,Conilon,Edu,,,normal,RSSSF
+2012-0009,Rio Branco-ES,Pablo,,,normal,RSSSF
+2012-0009,Rio Branco-ES,Pablo,,,normal,RSSSF
+2012-0009,Rio Branco-ES,Pablo,,,normal,RSSSF
+2012-0010,Aracruz,Rogerinho,,,normal,RSSSF
+2012-0011,Espírito Santo FC,Joãozinho,,,normal,RSSSF
+2012-0011,Espírito Santo FC,Rodolfo,,,normal,RSSSF
+2012-0012,Vitória-ES,Ernandes,,,normal,RSSSF
+2012-0012,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0013,Real Noroeste,Pedrinho,,,normal,RSSSF
+2012-0013,Real Noroeste,Rivelino,,,normal,RSSSF
+2012-0013,Colatina SE,Bruno,,,normal,RSSSF
+2012-0015,Rio Branco-ES,Leandro Souza,,,normal,RSSSF
+2012-0015,Serra,Richard,,,normal,RSSSF
+2012-0015,Serra,Rodolfo,,,normal,RSSSF
+2012-0017,Serra,Rodolfo,,,penalti,RSSSF
+2012-0017,Serra,Fernando Paulista,,,normal,RSSSF
+2012-0017,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0017,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0017,Conilon,Edu,,,normal,RSSSF
+2012-0017,Conilon,Edu,,,normal,RSSSF
+2012-0017,Conilon,Emílio,,,normal,RSSSF
+2012-0018,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0019,Colatina SE,Bruno,,,normal,RSSSF
+2012-0020,Espírito Santo FC,Gil Guedes,,,normal,RSSSF
+2012-0020,Espírito Santo FC,Joãozinho,,,normal,RSSSF
+2012-0022,Conilon,Tililiu,,,normal,RSSSF
+2012-0022,Conilon,Fábio Santos,,,normal,RSSSF
+2012-0022,Conilon,Eduardo,,,normal,RSSSF
+2012-0023,Linhares FC,Dentinho,,,normal,RSSSF
+2012-0024,Aracruz,Santos,,,normal,RSSSF
+2012-0025,Real Noroeste,Wanderson,,,normal,RSSSF
+2012-0025,Real Noroeste,Rivelino,,,normal,RSSSF
+2012-0025,Espírito Santo FC,Rogerinho,,,normal,RSSSF
+2012-0026,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2012-0026,Rio Branco-ES,Mendes,,,normal,RSSSF
+2012-0027,São Mateus,Jânio Baiano,,,normal,RSSSF
+2012-0028,Real Noroeste,Gilmar,,,normal,RSSSF
+2012-0028,Aracruz,Edmar Chazinho,,,normal,RSSSF
+2012-0029,Colatina SE,Anderson,,,normal,RSSSF
+2012-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0030,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0030,Vitória-ES,Adriano,,,normal,RSSSF
+2012-0031,Serra,Richard,,,normal,RSSSF
+2012-0031,Colatina SE,Bruno,,,normal,RSSSF
+2012-0031,Colatina SE,Bruno,,,normal,RSSSF
+2012-0032,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0032,Linhares FC,Arthur,,,normal,RSSSF
+2012-0033,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0033,Vitória-ES,Ramires,,,normal,RSSSF
+2012-0033,Real Noroeste,Pedrinho,,,normal,RSSSF
+2012-0034,Aracruz,David Dener,,,normal,RSSSF
+2012-0035,Rio Branco-ES,Louro/OG,,,normal,RSSSF
+2012-0035,Rio Branco-ES,Leandro,,,normal,RSSSF
+2012-0035,Espírito Santo FC,Rodolfo,,,normal,RSSSF
+2012-0036,Vitória-ES,Maurício,,,normal,RSSSF
+2012-0036,Vitória-ES,Ramires,,,normal,RSSSF
+2012-0036,Aracruz,David,,,normal,RSSSF
+2012-0037,Linhares FC,Dentinho,,,normal,RSSSF
+2012-0037,Linhares FC,Zé Augusto,,,normal,RSSSF
+2012-0037,Linhares FC,Wilker,,,normal,RSSSF
+2012-0037,Linhares FC,Ratinho,,,normal,RSSSF
+2012-0037,Linhares FC,Regílson,,,normal,RSSSF
+2012-0038,Colatina SE,Ânderson,,,normal,RSSSF
+2012-0038,Colatina SE,Bruno,,,normal,RSSSF
+2012-0039,Real Noroeste,Pedrinho,,,normal,RSSSF
+2012-0039,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2012-0039,Rio Branco-ES,Rhômulo,,,normal,RSSSF
+2012-0040,Conilon,Flávio,,,normal,RSSSF
+2012-0040,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0040,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0041,Aracruz,Euller,,,normal,RSSSF
+2012-0041,Aracruz,Maicon,,,normal,RSSSF
+2012-0041,Colatina SE,Marco Antônio og,,,normal,RSSSF
+2012-0041,Colatina SE,Marco Antônio og,,,normal,RSSSF
+2012-0042,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0042,São Mateus,Diego Higino,,,normal,RSSSF
+2012-0042,Linhares FC,Zé Augusto,,,normal,RSSSF
+2012-0043,Serra,Magalhães,,,normal,RSSSF
+2012-0043,Serra,Alan,,,normal,RSSSF
+2012-0043,Espírito Santo FC,Rodolfo,,,normal,RSSSF
+2012-0043,Espírito Santo FC,Rodolfo,,,normal,RSSSF
+2012-0043,Espírito Santo FC,Gil Guedes,,,normal,RSSSF
+2012-0044,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2012-0045,Conilon,Emílio,,,normal,RSSSF
+2012-0045,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0045,Real Noroeste,Casagrande,,,normal,RSSSF
+2012-0046,Serra,Val,,,normal,RSSSF
+2012-0046,Serra,Magalhães,,,normal,RSSSF
+2012-0047,Conilon,Edu,,,normal,RSSSF
+2012-0047,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0048,Aracruz,David,,,normal,RSSSF
+2012-0048,Aracruz,Gilmar,,,normal,RSSSF
+2012-0048,Rio Branco-ES,Ramon,,,normal,RSSSF
+2012-0050,Colatina SE,Willian,,,normal,RSSSF
+2012-0050,Linhares FC,Kesley,,,normal,RSSSF
+2012-0051,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0051,São Mateus,Fabiano,,,normal,RSSSF
+2012-0051,Vitória-ES,Silas,,,normal,RSSSF
+2012-0053,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2012-0053,Linhares FC,Zé Augusto,,,normal,RSSSF
+2012-0053,Aracruz,David,,,normal,RSSSF
+2012-0053,Aracruz,David,,,normal,RSSSF
+2012-0053,Aracruz,Helinho,,,normal,RSSSF
+2012-0054,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2012-0054,Rio Branco-ES,Marcelo,,,normal,RSSSF
+2012-0054,Rio Branco-ES,Walax,,,normal,RSSSF
+2012-0054,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2012-0054,Rio Branco-ES,Celin,,,normal,RSSSF
+2012-0054,Conilon,Flávio,,,normal,RSSSF
+2012-0055,Real Noroeste,Washington,,,normal,RSSSF
+2012-0055,Real Noroeste,Pedrinho,,,normal,RSSSF
+2012-0056,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0056,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0056,Vitória-ES,Maurício,,,normal,RSSSF
+2012-0057,Conilon,Edu,,,normal,RSSSF
+2012-0057,Aracruz,David Dener,,,normal,RSSSF
+2012-0058,Linhares FC,Xandy,,,normal,RSSSF
+2012-0059,Serra,Val,,,normal,RSSSF
+2012-0059,Rio Branco-ES,Celin,,,normal,RSSSF
+2012-0059,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2012-0059,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2012-0059,Rio Branco-ES,Ramón,,,normal,RSSSF
+2012-0059,Rio Branco-ES,Ênio,,,normal,RSSSF
+2012-0060,Colatina SE,Kênio,,,normal,RSSSF
+2012-0060,Real Noroeste,Pedrinho,,,normal,RSSSF
+2012-0061,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0061,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0061,Colatina SE,Anderson,,,normal,RSSSF
+2012-0062,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0062,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0062,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0062,Conilon,Eduardo,,,normal,RSSSF
+2012-0063,Aracruz,Euller,,,normal,RSSSF
+2012-0063,Aracruz,Tabata,,,normal,RSSSF
+2012-0063,Aracruz,Tabata,,,normal,RSSSF
+2012-0063,Aracruz,Ney,,,normal,RSSSF
+2012-0064,Real Noroeste,Michael,,,normal,RSSSF
+2012-0064,Linhares FC,Diego,,,normal,RSSSF
+2012-0064,Linhares FC,Zé Augusto,,,normal,RSSSF
+2012-0065,Rio Branco-ES,Leandro Souza,,,normal,RSSSF
+2012-0065,São Mateus,Bombom,,,normal,RSSSF
+2012-0065,São Mateus,Paru,,,normal,RSSSF
+2012-0066,Espírito Santo FC,Bruno Bosi,,,normal,RSSSF
+2012-0066,Espírito Santo FC,Rodolfo,,,normal,RSSSF
+2012-0066,Espírito Santo FC,Rogerinho,,,normal,RSSSF
+2012-0066,Real Noroeste,dos Santos,,,normal,RSSSF
+2012-0067,Linhares FC,Zé Augusto,,,normal,RSSSF
+2012-0068,Serra,Rodolfo,,,normal,RSSSF
+2012-0068,Serra,Júnior,,,normal,RSSSF
+2012-0068,Aracruz,Rogerinho,,,normal,RSSSF
+2012-0068,Aracruz,Aírton,,,normal,RSSSF
+2012-0069,Colatina SE,Juninho,,,normal,RSSSF
+2012-0069,Colatina SE,Anderson,,,normal,RSSSF
+2012-0069,Rio Branco-ES,Rhômulo,,,normal,RSSSF
+2012-0069,Rio Branco-ES,Guaçuí,,,normal,RSSSF
+2012-0070,Serra,Ralf,,,normal,RSSSF
+2012-0070,Serra,Rodolfo,,,normal,RSSSF
+2012-0070,Serra,Alberto,,,normal,RSSSF
+2012-0070,São Mateus,Fabiano,,,normal,RSSSF
+2012-0070,São Mateus,Kiko,,,normal,RSSSF
+2012-0070,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0070,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0071,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0072,Conilon,Edu,,,normal,RSSSF
+2012-0072,Conilon,Emílio,,,normal,RSSSF
+2012-0072,Conilon,Emílio,,,normal,RSSSF
+2012-0072,Conilon,Fernando,,,normal,RSSSF
+2012-0072,Conilon,Laílson,,,normal,RSSSF
+2012-0072,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0072,Colatina SE,Willian,,,normal,RSSSF
+2012-0072,Colatina SE,Kênio,,,normal,RSSSF
+2012-0072,Colatina SE,Anderson,,,normal,RSSSF
+2012-0073,Aracruz,Nei,,,normal,RSSSF
+2012-0073,Aracruz,Marco Antônio,,,normal,RSSSF
+2012-0073,Real Noroeste,Edmar,,,normal,RSSSF
+2012-0074,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2012-0074,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2012-0074,Rio Branco-ES,Caio Camelo,,,normal,RSSSF
+2012-0074,Linhares FC,Dentinho,,,normal,RSSSF
+2012-0074,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2012-0075,Colatina SE,Nei,,,normal,RSSSF
+2012-0075,Colatina SE,Nei,,,normal,RSSSF
+2012-0075,Serra,Maurício,,,normal,RSSSF
+2012-0075,Serra,Maurício,,,normal,RSSSF
+2012-0075,Serra,Ralf,,,normal,RSSSF
+2012-0076,Rio Branco-ES,Ramón,,,normal,RSSSF
+2012-0076,Rio Branco-ES,André Luís,,,normal,RSSSF
+2012-0077,Linhares FC,Zé Augusto,,,normal,RSSSF
+2012-0077,Linhares FC,Léo Dias,,,normal,RSSSF
+2012-0077,Conilon,Eduardo,,,normal,RSSSF
+2012-0078,Aracruz,Rogerinho,,,normal,RSSSF
+2012-0079,Real Noroeste,Cristian,,,normal,RSSSF
+2012-0079,Vitória-ES,Mineiro,,,normal,RSSSF
+2012-0080,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0080,São Mateus,Diego Higino,,,normal,RSSSF
+2012-0081,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0081,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0081,Conilon,Edu,,,normal,RSSSF
+2012-0081,Conilon,Edu,,,normal,RSSSF
+2012-0081,Conilon,Emílio,,,normal,RSSSF
+2012-0082,Vitória-ES,Silas,,,normal,RSSSF
+2012-0083,Serra,Renan,,,normal,RSSSF
+2012-0083,Linhares FC,Léo Dias,,,normal,RSSSF
+2012-0083,Linhares FC,Léo Dias,,,normal,RSSSF
+2012-0083,Linhares FC,Dentinho,,,normal,RSSSF
+2012-0084,Rio Branco-ES,Pablo,,,normal,RSSSF
+2012-0085,Conilon,Johnny Sassá,,,normal,RSSSF
+2012-0085,Conilon,Emílio,,,normal,RSSSF
+2012-0086,Real Noroeste,Johnny Sassá/OG,,,normal,RSSSF
+2012-0086,Real Noroeste,Cristian,,,normal,RSSSF
+2012-0086,Conilon,Edu,,,normal,RSSSF
+2012-0087,Espírito Santo FC,Bruno Bosi,,,normal,RSSSF
+2012-0087,Espírito Santo FC,Bruno Bosi,,,normal,RSSSF
+2012-0087,Espírito Santo FC,Rodolfo,,,normal,RSSSF
+2012-0088,Linhares FC,Xandy,,,normal,RSSSF
+2012-0088,Linhares FC,Igor,,,normal,RSSSF
+2012-0088,Linhares FC,Léo Dias,,,normal,RSSSF
+2012-0088,Linhares FC,Léo Dias,,,normal,RSSSF
+2012-0088,São Mateus,Marcelo Pelé,,,normal,RSSSF
+2012-0089,Colatina SE,Anderson,,,normal,RSSSF
+2012-0089,Colatina SE,Joãozinho,,,normal,RSSSF
+2012-0089,Aracruz,Robson,,,normal,RSSSF
+2012-0089,Aracruz,Nei,,,normal,RSSSF
+2012-0089,Aracruz,Euller,,,normal,RSSSF
+2012-0090,Vitória-ES,Vitinho,,,normal,RSSSF
+2012-0090,Vitória-ES,Ernandes,,,normal,RSSSF
+2012-0090,Vitória-ES,Mineiro,,,normal,RSSSF
+2012-0090,Rio Branco-ES,Ailson,,,contra,RSSSF
+2012-0090,Rio Branco-ES,Marcelo,,,normal,RSSSF
+2012-0091,Vitória-ES,Mineiro,,,normal,RSSSF
+2012-0091,Aracruz,Euler,,,normal,RSSSF
+2012-0092,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0092,Conilon,Edu,,,normal,RSSSF
+2012-0092,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2012-0093,Aracruz,David,,,normal,RSSSF
+2012-0093,Vitória-ES,Mineiro,,,normal,RSSSF
+2012-0094,Rio Branco-ES,Leandro Souza,,,normal,RSSSF
+2012-0094,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2012-0094,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0094,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2012-0094,Conilon,Ricardo Paraíba,,,normal,RSSSF
+2012-0094,Conilon,Marco Alagoano,,,normal,RSSSF
+2012-0095,Conilon,Edu,,,normal,RSSSF
+2012-0095,Conilon,Léo,,,normal,RSSSF
+2012-0095,Aracruz,Euller,,,normal,RSSSF
+2012-0096,Aracruz,Cal Santos,,,normal,RSSSF
+2012-0096,Aracruz,Nei,,,normal,RSSSF
+2012-0096,Aracruz,Gilmar,,,normal,RSSSF
+2012-0096,Aracruz,David,,,normal,RSSSF
+2012-0096,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0001,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0001,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0001,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0002,Aracruz,Bombom,,,normal,RSSSF
+2013-0003,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0003,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0003,São Mateus,Flávio,,,normal,RSSSF
+2013-0003,São Mateus,Weltinho,,,normal,RSSSF
+2013-0004,Vitória-ES,Léo Breno,,,normal,RSSSF
+2013-0004,Estrela do Norte,Marcelo Pelé,,,normal,RSSSF
+2013-0005,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0005,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0005,Rio Branco-ES,Andrézinho,,,normal,RSSSF
+2013-0006,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2013-0006,Desportiva-ES,Thiago,,,normal,RSSSF
+2013-0007,Rio Branco-ES,Leandro Morais,,,normal,RSSSF
+2013-0007,São Mateus,Kiko,,,normal,RSSSF
+2013-0008,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0009,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0009,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0009,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0009,Real Noroeste,Edu,,,normal,RSSSF
+2013-0009,Real Noroeste,Pedrinho,,,normal,RSSSF
+2013-0010,Estrela do Norte,Marcelo Pelé,,,normal,RSSSF
+2013-0010,Estrela do Norte,Fernando Paulista,,,normal,RSSSF
+2013-0011,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0011,Estrela do Norte,Eduardo,,,normal,RSSSF
+2013-0012,Real Noroeste,Cristian,,,normal,RSSSF
+2013-0012,Conilon,Pavão,,,normal,RSSSF
+2013-0012,Conilon,Ramires,,,normal,RSSSF
+2013-0012,Conilon,Flávio,,,normal,RSSSF
+2013-0012,Conilon,Jeffinho,,,normal,RSSSF
+2013-0013,Linhares FC,Tarlyson,,,normal,RSSSF
+2013-0014,Aracruz,Madison,,,normal,RSSSF
+2013-0014,Vitória-ES,Jean Santiago,,,normal,RSSSF
+2013-0015,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0015,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0015,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
+2013-0015,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
+2013-0015,Desportiva-ES,Ícaro/OG,,,normal,RSSSF
+2013-0015,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0016,Linhares FC,Frank,,,normal,RSSSF
+2013-0016,Real Noroeste,Jonathan,,,normal,RSSSF
+2013-0016,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0016,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0018,Espírito Santo FC,Vinícius,,,normal,RSSSF
+2013-0018,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0019,Conilon,Jeffinho,,,normal,RSSSF
+2013-0019,Aracruz,Bruno,,,normal,RSSSF
+2013-0019,Aracruz,Bombom,,,normal,RSSSF
+2013-0019,Aracruz,Émerson,,,normal,RSSSF
+2013-0020,Estrela do Norte,Ciélio,,,normal,RSSSF
+2013-0020,Estrela do Norte,Marcelo,,,normal,RSSSF
+2013-0020,Estrela do Norte,Nei,,,normal,RSSSF
+2013-0020,Estrela do Norte,Eduardo,,,normal,RSSSF
+2013-0020,São Mateus,Dênis,,,normal,RSSSF
+2013-0020,São Mateus,Fábio Capixaba,,,normal,RSSSF
+2013-0021,Aracruz,Sidinei,,,normal,RSSSF
+2013-0021,Aracruz,Sidinei,,,normal,RSSSF
+2013-0021,Aracruz,Bombom,,,normal,RSSSF
+2013-0022,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2013-0022,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
+2013-0022,Rio Branco-ES,Tiago Moura,,,normal,RSSSF
+2013-0023,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0024,Real Noroeste,Edu,,,normal,RSSSF
+2013-0025,São Mateus,Kiko,,,normal,RSSSF
+2013-0025,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0026,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0026,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0027,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0027,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0028,Estrela do Norte,Moisés,,,normal,RSSSF
+2013-0028,Estrela do Norte,Kennio,,,normal,RSSSF
+2013-0028,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0029,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0029,Conilon,Fabiano/OG,,,normal,RSSSF
+2013-0030,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0030,Conilon,Ramires,,,normal,RSSSF
+2013-0030,Conilon,Jeffinho,,,normal,RSSSF
+2013-0032,São Mateus,Dênis,,,normal,RSSSF
+2013-0032,São Mateus,Jean,,,normal,RSSSF
+2013-0032,São Mateus,Weltinho,,,normal,RSSSF
+2013-0032,São Mateus,Breno,,,normal,RSSSF
+2013-0032,Vitória-ES,Jonathan,,,normal,RSSSF
+2013-0033,Desportiva-ES,Flávio Santos,,,normal,RSSSF
+2013-0033,Desportiva-ES,Carlos Vitor,,,normal,RSSSF
+2013-0033,Estrela do Norte,Éverton,,,normal,RSSSF
+2013-0034,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0034,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0034,Linhares FC,Igor,,,normal,RSSSF
+2013-0034,Linhares FC,Nairo,,,normal,RSSSF
+2013-0035,Aracruz,Bruno,,,normal,RSSSF
+2013-0035,Aracruz,Badinho,,,normal,RSSSF
+2013-0035,Desportiva-ES,David Denner,,,normal,RSSSF
+2013-0036,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0036,Conilon,Johnatan,,,normal,RSSSF
+2013-0036,Conilon,Pavão,,,normal,RSSSF
+2013-0037,Estrela do Norte,Ewerthon,,,normal,RSSSF
+2013-0038,Vitória-ES,Jean Santiago,,,normal,RSSSF
+2013-0038,Vitória-ES,Jean Santiago,,,normal,RSSSF
+2013-0039,Aracruz,Badinho,,,normal,RSSSF
+2013-0040,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0041,Rio Branco-ES,Victor Juffo,,,normal,RSSSF
+2013-0041,Aracruz,Douglas,,,normal,RSSSF
+2013-0041,Aracruz,Tales,,,normal,RSSSF
+2013-0042,Estrela do Norte,Ronicley,,,normal,RSSSF
+2013-0042,Conilon,Pavão,,,normal,RSSSF
+2013-0043,São Mateus,Flávio,,,normal,RSSSF
+2013-0043,São Mateus,Eltinho,,,normal,RSSSF
+2013-0044,Linhares FC,Alan,,,normal,RSSSF
+2013-0045,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0045,Rio Branco-ES,Ernandes,,,normal,RSSSF
+2013-0045,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0045,Real Noroeste,Willy,,,normal,RSSSF
+2013-0045,Real Noroeste,Cristian,,,normal,RSSSF
+2013-0046,Aracruz,Regílson,,,normal,RSSSF
+2013-0046,Aracruz,Tales,,,normal,RSSSF
+2013-0047,Estrela do Norte,Moisés,,,normal,RSSSF
+2013-0047,Vitória-ES,Caetano,,,normal,RSSSF
+2013-0047,Vitória-ES,Gustavinho,,,normal,RSSSF
+2013-0047,Vitória-ES,Gustavinho,,,normal,RSSSF
+2013-0047,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0048,São Mateus,Erivélton,,,normal,RSSSF
+2013-0048,São Mateus,Erivélton,,,normal,RSSSF
+2013-0048,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0048,Desportiva-ES,Evandro,,,normal,RSSSF
+2013-0050,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2013-0050,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0050,Conilon,Darci,,,normal,RSSSF
+2013-0051,São Mateus,Fabiano,,,normal,RSSSF
+2013-0051,São Mateus,Élder Baiano,,,normal,RSSSF
+2013-0051,São Mateus,Élder Baiano,,,normal,RSSSF
+2013-0051,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0053,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0053,Espírito Santo FC,Rato,,,normal,RSSSF
+2013-0053,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0053,Desportiva-ES,Woshinton,,,normal,RSSSF
+2013-0054,Linhares FC,Willian,,,normal,RSSSF
+2013-0055,Vitória-ES,Jean Santiago,,,normal,RSSSF
+2013-0055,Aracruz,Regílson,,,normal,RSSSF
+2013-0055,Aracruz,Regílson,,,normal,RSSSF
+2013-0056,Conilon,Jânio Baiano,,,normal,RSSSF
+2013-0056,Conilon,Jonathan,,,normal,RSSSF
+2013-0056,Conilon,Nado,,,normal,RSSSF
+2013-0056,Real Noroeste,Willy,,,normal,RSSSF
+2013-0057,Estrela do Norte,Moisés,,,normal,RSSSF
+2013-0057,Estrela do Norte,Moisés,,,normal,RSSSF
+2013-0057,Rio Branco-ES,Ernandes,,,normal,RSSSF
+2013-0057,Rio Branco-ES,Humberto,,,normal,RSSSF
+2013-0057,Rio Branco-ES,Tiago Moura,,,normal,RSSSF
+2013-0058,Espírito Santo FC,Maicon,,,normal,RSSSF
+2013-0058,Vitória-ES,Gustavinho,,,normal,RSSSF
+2013-0059,Desportiva-ES,Johnatan,,,normal,RSSSF
+2013-0059,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0059,Desportiva-ES,Evandro,,,normal,RSSSF
+2013-0059,Linhares FC,Diego Brum,,,normal,RSSSF
+2013-0060,Aracruz,Bombom,,,normal,RSSSF
+2013-0061,Rio Branco-ES,Guga,,,normal,RSSSF
+2013-0061,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0061,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0061,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0062,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0063,Real Noroeste,Willy,,,normal,RSSSF
+2013-0063,Real Noroeste,Willy,,,normal,RSSSF
+2013-0063,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0063,Linhares FC,Arthur,,,normal,RSSSF
+2013-0064,São Mateus,Jean,,,normal,RSSSF
+2013-0064,Estrela do Norte,Rincón,,,normal,RSSSF
+2013-0065,Espírito Santo FC,Dieguinho,,,normal,RSSSF
+2013-0065,São Mateus,Erivélton,,,normal,RSSSF
+2013-0065,São Mateus,Erivélton,,,normal,RSSSF
+2013-0066,Linhares FC,Kesley,,,normal,RSSSF
+2013-0066,Aracruz,Bombom,,,normal,RSSSF
+2013-0066,Aracruz,Tales,,,normal,RSSSF
+2013-0067,Estrela do Norte,Ronicley,,,normal,RSSSF
+2013-0067,Estrela do Norte,Moisés,,,normal,RSSSF
+2013-0067,Real Noroeste,Willy,,,normal,RSSSF
+2013-0067,Real Noroeste,Élder,,,normal,RSSSF
+2013-0068,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0068,Rio Branco-ES,Ernandes,,,normal,RSSSF
+2013-0068,Desportiva-ES,Gilmar,,,normal,RSSSF
+2013-0068,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
+2013-0068,Desportiva-ES,Leandro Moraes/OG,,,normal,RSSSF
+2013-0069,Conilon,Ronis,,,normal,RSSSF
+2013-0069,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0069,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0069,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0070,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0070,Desportiva-ES,Flávio Santos,,,normal,RSSSF
+2013-0070,Aracruz,Luciano,,,normal,RSSSF
+2013-0071,Linhares FC,Kesley,,,normal,RSSSF
+2013-0071,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0071,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0071,Rio Branco-ES,Guga,,,normal,RSSSF
+2013-0072,Real Noroeste,Willy,,,normal,RSSSF
+2013-0072,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0072,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0072,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0072,Vitória-ES,Robinho,,,normal,RSSSF
+2013-0073,São Mateus,Fabiano,,,normal,RSSSF
+2013-0073,Conilon,Jonathan,,,normal,RSSSF
+2013-0074,Espírito Santo FC,Bernardes,,,normal,RSSSF
+2013-0074,Espírito Santo FC,Maicon,,,normal,RSSSF
+2013-0074,Estrela do Norte,Fernando Paulista,,,normal,RSSSF
+2013-0074,Estrela do Norte,Bruno Bosi,,,normal,RSSSF
+2013-0074,Estrela do Norte,Moisés,,,normal,RSSSF
+2013-0075,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0075,Vitória-ES,Estefan,,,normal,RSSSF
+2013-0076,Conilon,Ramires,,,normal,RSSSF
+2013-0076,Conilon,Johnatan,,,normal,RSSSF
+2013-0077,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0077,São Mateus,Breno,,,normal,RSSSF
+2013-0078,Linhares FC,Willian,,,normal,RSSSF
+2013-0078,Linhares FC,Willian,,,normal,RSSSF
+2013-0078,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2013-0078,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2013-0078,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2013-0078,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0079,Estrela do Norte,Juca,,,normal,RSSSF
+2013-0079,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0080,Aracruz,Tales,,,normal,RSSSF
+2013-0080,Aracruz,Tales,,,normal,RSSSF
+2013-0080,Aracruz,Bruno,,,normal,RSSSF
+2013-0080,Real Noroeste,Vitinho,,,normal,RSSSF
+2013-0080,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0081,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0081,Real Noroeste,Pedrinho,,,normal,RSSSF
+2013-0082,São Mateus,Marcinho,,,normal,RSSSF
+2013-0083,Vitória-ES,Estefan,,,normal,RSSSF
+2013-0084,Espírito Santo FC,Maicon,,,normal,RSSSF
+2013-0084,Conilon,Ramires,,,normal,RSSSF
+2013-0084,Conilon,Ramires,,,normal,RSSSF
+2013-0084,Conilon,Nado,,,normal,RSSSF
+2013-0085,Estrela do Norte,Ronicley,,,normal,RSSSF
+2013-0085,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0085,Linhares FC,Fernando Paulista/OG,,,normal,RSSSF
+2013-0086,Aracruz,Badinho,,,normal,RSSSF
+2013-0086,Aracruz,Tales,,,normal,RSSSF
+2013-0086,Aracruz,Tales,,,normal,RSSSF
+2013-0086,Aracruz,Tales,,,normal,RSSSF
+2013-0086,Rio Branco-ES,Joãozinho,,,normal,RSSSF
+2013-0087,Conilon,Ramires,,,normal,RSSSF
+2013-0087,Conilon,Pavão,,,normal,RSSSF
+2013-0088,Linhares FC,Léo Dias,,,normal,RSSSF
+2013-0088,Linhares FC,Willian pen,,,normal,RSSSF
+2013-0089,Real Noroeste,Washington,,,normal,RSSSF
+2013-0089,Real Noroeste,Jadyr Balotelli,,,normal,RSSSF
+2013-0089,Real Noroeste,Jadyr Balotelli,,,normal,RSSSF
+2013-0089,São Mateus,Felipe Almeida,,,normal,RSSSF
+2013-0089,São Mateus,Wander,,,normal,RSSSF
+2013-0089,São Mateus,Wander,,,normal,RSSSF
+2013-0090,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0090,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0090,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0090,Vitória-ES,Hércules,,,normal,RSSSF
+2013-0090,Vitória-ES,Robinho,,,normal,RSSSF
+2013-0090,Vitória-ES,Émerson,,,normal,RSSSF
+2013-0091,Conilon,Darci,,,normal,RSSSF
+2013-0091,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0092,Desportiva-ES,Evandro,,,normal,RSSSF
+2013-0092,Desportiva-ES,Ronis/OG,,,normal,RSSSF
+2013-0092,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0092,Conilon,Paulinho Pimentel,,,normal,RSSSF
+2013-0092,Conilon,Ramires,,,normal,RSSSF
+2013-0093,Real Noroeste,Vinícius,,,normal,RSSSF
+2013-0093,Real Noroeste,Robert,,,normal,RSSSF
+2013-0094,Aracruz,Sidinei,,,normal,RSSSF
+2013-0094,Aracruz,Sidinei,,,normal,RSSSF
+2013-0094,Aracruz,Marco Antônio,,,normal,RSSSF
+2013-0094,Aracruz,Leandro,,,normal,RSSSF
+2013-0094,Real Noroeste,Vinícius,,,normal,RSSSF
+2013-0094,Real Noroeste,Willy,,,normal,RSSSF
+2013-0095,Desportiva-ES,Hélder,,,normal,RSSSF
+2013-0095,Aracruz,Regílson,,,normal,RSSSF
+2013-0096,Aracruz,Regílson,,,normal,RSSSF
+2013-0096,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2013-0096,Desportiva-ES,Sorriso,,,normal,RSSSF
+2014-0002,Real Noroeste,Vitinho,,,normal,RSSSF
+2014-0002,São Mateus,Erivelton,,,normal,RSSSF
+2014-0003,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0004,Real Noroeste,Teco,,,normal,RSSSF
+2014-0005,Linhares FC,Wilker,,,normal,RSSSF
+2014-0005,Castelo,Montebeler,,,normal,RSSSF
+2014-0006,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0006,Estrela do Norte,Renan Alves,,,normal,RSSSF
+2014-0007,Colatina SE,Hítalo,,,normal,RSSSF
+2014-0007,São Mateus,Itamar,,,normal,RSSSF
+2014-0009,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0009,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0010,Desportiva-ES,David,,,normal,RSSSF
+2014-0010,Desportiva-ES,Hércules,,,normal,RSSSF
+2014-0011,Castelo,Luciano Beré,,,normal,RSSSF
+2014-0011,Castelo,Rodolfo,,,normal,RSSSF
+2014-0011,Colatina SE,Madison,,,normal,RSSSF
+2014-0011,Colatina SE,Vítor Hugo,,,normal,RSSSF
+2014-0012,Real Noroeste,Cristian Almas,,,normal,RSSSF
+2014-0012,Estrela do Norte,Preto,,,normal,RSSSF
+2014-0012,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0013,São Mateus,Hítalo,,,normal,RSSSF
+2014-0013,São Mateus,Leleu,,,normal,RSSSF
+2014-0014,Desportiva-ES,David,,,normal,RSSSF
+2014-0014,Desportiva-ES,Hércules,,,normal,RSSSF
+2014-0014,Desportiva-ES,Hércules,,,normal,RSSSF
+2014-0014,Desportiva-ES,Sorriso,,,normal,RSSSF
+2014-0015,Castelo,Madison,,,normal,RSSSF
+2014-0015,Vitória-ES,Humberto,,,normal,RSSSF
+2014-0016,Colatina SE,João Pedro,,,normal,RSSSF
+2014-0016,Vitória-ES,Estevão,,,normal,RSSSF
+2014-0016,Vitória-ES,Estevão,,,normal,RSSSF
+2014-0018,Linhares FC,Eduardo,,,normal,RSSSF
+2014-0019,Estrela do Norte,Moreira,,,normal,RSSSF
+2014-0019,Estrela do Norte,Preto,,,normal,RSSSF
+2014-0019,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0020,Colatina SE,Leo Dias,,,normal,RSSSF
+2014-0021,Conilon,Landu,,,normal,RSSSF
+2014-0021,Conilon,Clayton,,,normal,RSSSF
+2014-0021,Linhares FC,Leo Dias,,,normal,RSSSF
+2014-0021,Linhares FC,Ratinho,,,normal,RSSSF
+2014-0021,Linhares FC,Bruninho,,,normal,RSSSF
+2014-0021,Linhares FC,Arthur,,,normal,RSSSF
+2014-0024,Vitória-ES,Humberto,,,normal,RSSSF
+2014-0024,Vitória-ES,Jaílson,,,normal,RSSSF
+2014-0024,Vitória-ES,Robinho,,,normal,RSSSF
+2014-0024,Conilon,Sertão,,,normal,RSSSF
+2014-0025,São Mateus,Julio Cesar,,,normal,RSSSF
+2014-0026,Castelo,Mário,,,normal,RSSSF
+2014-0026,Castelo,Madison,,,normal,RSSSF
+2014-0026,Castelo,Marcio Leandro,,,normal,RSSSF
+2014-0026,Castelo,Vitor Babu,,,normal,RSSSF
+2014-0026,Desportiva-ES,David,,,normal,RSSSF
+2014-0027,Conilon,Tuta,,,normal,RSSSF
+2014-0027,Conilon,Tuta,,,normal,RSSSF
+2014-0027,Conilon,Rosinei,,,normal,RSSSF
+2014-0027,Castelo,Fim Tiengo,,,normal,RSSSF
+2014-0027,Castelo,Fim Tiengo,,,normal,RSSSF
+2014-0027,Castelo,Fim Tiengo,,,normal,RSSSF
+2014-0028,Real Noroeste,Luan,,,normal,RSSSF
+2014-0028,Real Noroeste,Teco,,,normal,RSSSF
+2014-0028,Vitória-ES,Humberto,,,normal,RSSSF
+2014-0029,Desportiva-ES,Leo Oliveira,,,normal,RSSSF
+2014-0029,São Mateus,Juninho,,,normal,RSSSF
+2014-0029,São Mateus,Leleu,,,normal,RSSSF
+2014-0029,São Mateus,Leleu,,,normal,RSSSF
+2014-0030,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0031,São Mateus,Erivelton,,,normal,RSSSF
+2014-0033,Castelo,Montebeller,,,normal,RSSSF
+2014-0033,Castelo,Zé Augusto,,,normal,RSSSF
+2014-0033,Castelo,Madison,,,normal,RSSSF
+2014-0033,Real Noroeste,Teco,,,normal,RSSSF
+2014-0033,Real Noroeste,Lucas,,,normal,RSSSF
+2014-0034,Linhares FC,Eduardo,,,normal,RSSSF
+2014-0034,Linhares FC,Ratinho,,,normal,RSSSF
+2014-0034,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0034,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0034,Colatina SE,Rodolfo,,,normal,RSSSF
+2014-0034,Colatina SE,Rodolfo,,,normal,RSSSF
+2014-0036,Linhares FC,Ratinho,,,normal,RSSSF
+2014-0036,Estrela do Norte,Alex,,,normal,RSSSF
+2014-0038,Vitória-ES,Carlos Felipe,,,normal,RSSSF
+2014-0038,Vitória-ES,Ronaldo Capixaba,,,normal,RSSSF
+2014-0038,Vitória-ES,Thiago Almeida,,,normal,RSSSF
+2014-0038,Vitória-ES,Estevão Toniato,,,normal,RSSSF
+2014-0039,Desportiva-ES,Badinho,,,normal,RSSSF
+2014-0039,Desportiva-ES,David,,,normal,RSSSF
+2014-0039,Desportiva-ES,Thiago,,,normal,RSSSF
+2014-0039,Conilon,Tuta,,,normal,RSSSF
+2014-0040,Desportiva-ES,Tabata,,,normal,RSSSF
+2014-0040,Desportiva-ES,Jefferson,,,normal,RSSSF
+2014-0041,Conilon,Tuta,,,normal,RSSSF
+2014-0041,Real Noroeste,Morotó,,,normal,RSSSF
+2014-0041,Real Noroeste,Teco,,,normal,RSSSF
+2014-0042,Vitória-ES,Jandyr Balotelli,,,normal,RSSSF
+2014-0042,Vitória-ES,Diogo,,,normal,RSSSF
+2014-0042,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0042,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0044,Castelo,Augusto,,,normal,RSSSF
+2014-0045,Real Noroeste,Luan,,,normal,RSSSF
+2014-0045,Real Noroeste,Teco,,,normal,RSSSF
+2014-0045,Real Noroeste,Pedrinho,,,normal,RSSSF
+2014-0045,Real Noroeste,Morotó,,,normal,RSSSF
+2014-0045,Real Noroeste,Robert,,,normal,RSSSF
+2014-0045,Desportiva-ES,Tiago,,,normal,RSSSF
+2014-0047,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0047,Linhares FC,Jaílson,,,normal,RSSSF
+2014-0047,Linhares FC,Léo Dias,,,normal,RSSSF
+2014-0047,Vitória-ES,Estevão,,,normal,RSSSF
+2014-0047,Vitória-ES,Ronaldo Capixaba,,,normal,RSSSF
+2014-0048,Castelo,Zé Augusto,,,normal,RSSSF
+2014-0048,Castelo,Montbeller,,,normal,RSSSF
+2014-0048,Castelo,Madison,,,normal,RSSSF
+2014-0049,Vitória-ES,Estevão,,,normal,RSSSF
+2014-0049,Vitória-ES,Ronaldo Capixaba,,,normal,RSSSF
+2014-0049,Castelo,Léo Gonçalves,,,normal,RSSSF
+2014-0051,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0054,São Mateus,Hítalo,,,normal,RSSSF
+2014-0054,São Mateus,Erivelton,,,normal,RSSSF
+2014-0054,São Mateus,Diego,,,normal,RSSSF
+2014-0054,Vitória-ES,Wesley Carioca,,,normal,RSSSF
+2014-0054,Vitória-ES,Jandyr Balotelli,,,normal,RSSSF
+2014-0054,Vitória-ES,Pablo,,,normal,RSSSF
+2014-0055,Desportiva-ES,Hércules,,,normal,RSSSF
+2014-0055,Desportiva-ES,badinho,,,normal,RSSSF
+2014-0055,Linhares FC,Leo Dias,,,normal,RSSSF
+2014-0056,Castelo,Jefinho,,,normal,RSSSF
+2014-0056,Castelo,Madison,,,normal,RSSSF
+2014-0057,Vitória-ES,Wesley Carioca,,,normal,RSSSF
+2014-0057,Vitória-ES,Estevão,,,normal,RSSSF
+2014-0057,Desportiva-ES,Tiago Bastos,,,normal,RSSSF
+2014-0059,Colatina SE,Rodrigo,,,normal,RSSSF
+2014-0059,Colatina SE,Rodrigo,,,normal,RSSSF
+2014-0059,Colatina SE,Delei,,,normal,RSSSF
+2014-0059,Colatina SE,Parley,,,normal,RSSSF
+2014-0059,Real Noroeste,Vitinho,,,normal,RSSSF
+2014-0059,Real Noroeste,Nill,,,normal,RSSSF
+2014-0061,São Mateus,Juninho,,,normal,RSSSF
+2014-0061,São Mateus,Júlio Cesar,,,normal,RSSSF
+2014-0061,São Mateus,Ivan,,,normal,RSSSF
+2014-0061,São Mateus,Hítalo,,,normal,RSSSF
+2014-0062,Real Noroeste,Paulinho,,,normal,RSSSF
+2014-0062,Linhares FC,Breda,,,normal,RSSSF
+2014-0062,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0064,Desportiva-ES,Jeferson,,,normal,RSSSF
+2014-0064,Desportiva-ES,Léo Oliveira,,,normal,RSSSF
+2014-0065,Vitória-ES,Estevão,,,normal,RSSSF
+2014-0065,Real Noroeste,Manu,,,normal,RSSSF
+2014-0065,Real Noroeste,Morotó,,,normal,RSSSF
+2014-0066,Estrela do Norte,Geraldo,,,normal,RSSSF
+2014-0066,Estrela do Norte,Paulo Matos,,,normal,RSSSF
+2014-0066,Estrela do Norte,Paulo Matos,,,normal,RSSSF
+2014-0067,São Mateus,Júlio César,,,normal,RSSSF
+2014-0067,São Mateus,Júlio César,,,normal,RSSSF
+2014-0067,São Mateus,Elivélton,,,normal,RSSSF
+2014-0067,Desportiva-ES,Vitinho,,,normal,RSSSF
+2014-0070,Real Noroeste,Vinícius Leandro,,,normal,RSSSF
+2014-0070,Castelo,Montebeller,,,normal,RSSSF
+2014-0071,Colatina SE,Parley,,,normal,RSSSF
+2014-0071,Colatina SE,Augusto,,,normal,RSSSF
+2014-0071,Linhares FC,Cícero,,,normal,RSSSF
+2014-0071,Linhares FC,Cícero,,,normal,RSSSF
+2014-0071,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0071,Linhares FC,Eduardo,,,normal,RSSSF
+2014-0071,Linhares FC,Breda,,,normal,RSSSF
+2014-0073,Estrela do Norte,Preto,,,normal,RSSSF
+2014-0073,São Mateus,Hytalo,,,normal,RSSSF
+2014-0073,São Mateus,Ivan,,,normal,RSSSF
+2014-0074,Castelo,Madison,,,normal,RSSSF
+2014-0074,Castelo,Madison,,,normal,RSSSF
+2014-0075,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0075,Linhares FC,Paulinho Pimentel,,,normal,RSSSF
+2014-0075,Linhares FC,Eduardo,,,normal,RSSSF
+2014-0075,Castelo,João Paulo,,,normal,RSSSF
+2014-0078,Estrela do Norte,Geraldo,,,normal,RSSSF
+2015-0084,Rio Branco-ES,Ratinho,41,,normal,RSSSF
+2015-0084,Desportiva-ES,Bruninho,33,,normal,RSSSF
+2016-0001,Rio Branco-ES,Cleiton Gladiador,,,normal,RSSSF
+2016-0002,Real Noroeste,Adriano,,,normal,RSSSF
+2016-0002,Real Noroeste,Igor,,,normal,RSSSF
+2016-0002,São Mateus,Feijão,,,normal,RSSSF
+2016-0004,Sport Capixaba,Júlio Cesar,,,normal,RSSSF
+2016-0004,Sport Capixaba,Júlio Cesar,,,normal,RSSSF
+2016-0004,Linhares FC,Jaílson,,,normal,RSSSF
+2016-0004,Linhares FC,Jaílson,,,normal,RSSSF
+2016-0004,Linhares FC,Flávio,,,normal,RSSSF
+2016-0005,Linhares FC,Flávio,,,normal,RSSSF
+2016-0006,Rio Branco-ES,Felipe Capixaba,,,normal,RSSSF
+2016-0006,Rio Branco-ES,Ratinho,,,normal,RSSSF
+2016-0006,Sport Capixaba,Júlio Cesar,,,normal,RSSSF
+2016-0007,São Mateus,Bombom,,,normal,RSSSF
+2016-0007,São Mateus,Erivélton,,,normal,RSSSF
+2016-0007,Rio Branco-ES,Felipe Capixaba,,,normal,RSSSF
+2016-0009,Linhares FC,Flávio,,,normal,RSSSF
+2016-0011,Real Noroeste,Uanderson,,,normal,RSSSF
+2016-0012,Linhares FC,Adriano,,,normal,RSSSF
+2016-0012,Rio Branco-ES,Felipe Capixaba,,,normal,RSSSF
+2016-0012,Rio Branco-ES,Willy,,,normal,RSSSF
+2016-0013,Sport Capixaba,Júlio César,,,normal,RSSSF
+2016-0014,Real Noroeste,Pablo,,,normal,RSSSF
+2016-0015,Linhares FC,Zé Augusto,,,normal,RSSSF
+2016-0016,Rio Branco-ES,Willy,,,normal,RSSSF
+2016-0016,Real Noroeste,Marcinho,,,normal,RSSSF
+2016-0017,Rio Branco-ES,Cleiton Gladiador,,,normal,RSSSF
+2016-0018,São Mateus,Eron,,,normal,RSSSF
+2016-0018,São Mateus,Badinho,,,normal,RSSSF
+2016-0019,Real Noroeste,Igor,,,normal,RSSSF
+2016-0019,Real Noroeste,Márcio Bambu,,,normal,RSSSF
+2016-0019,Sport Capixaba,Gaúcho,,,normal,RSSSF
+2016-0020,Rio Branco-ES,Ratinho,,,normal,RSSSF
+2016-0020,Rio Branco-ES,Ratinho,,,normal,RSSSF
+2016-0021,At. Itapemirim,Rodrigo Lacraia,,,normal,RSSSF
+2016-0021,At. Itapemirim,Douglas Bessa,,,normal,RSSSF
+2016-0023,At. Itapemirim,Rodrigo Pardal,,,normal,RSSSF
+2016-0023,Desportiva-ES,Matheus,,,normal,RSSSF
+2016-0024,Estrela do Norte,Washington Baiano,,,normal,RSSSF
+2016-0024,Estrela do Norte,Jhymmy,,,normal,RSSSF
+2016-0025,Desportiva-ES,Madison,,,normal,RSSSF
+2016-0025,Desportiva-ES,Sorriso,,,normal,RSSSF
+2016-0025,Desportiva-ES,Ivan,,,normal,RSSSF
+2016-0027,Desportiva-ES,Sorriso,,,normal,RSSSF
+2016-0028,At. Itapemirim,Eraldo,,,normal,RSSSF
+2016-0030,Desportiva-ES,Edinho,,,normal,RSSSF
+2016-0032,Estrela do Norte,Alex,,,normal,RSSSF
+2016-0033,Doze,Deivisson,,,normal,RSSSF
+2016-0034,Desportiva-ES,Thiago,,,normal,RSSSF
+2016-0034,At. Itapemirim,Eraldo,,,normal,RSSSF
+2016-0036,Desportiva-ES,Thiago,,,normal,RSSSF
+2016-0037,Espírito Santo FC,Deco,,,normal,RSSSF
+2016-0037,Espírito Santo FC,Vitinho,,,normal,RSSSF
+2016-0040,Espírito Santo FC,Vitinho,,,normal,RSSSF
+2016-0041,Desportiva-ES,Rael,,,normal,RSSSF
+2016-0041,Desportiva-ES,Paulo Vitor,,,normal,RSSSF
+2016-0043,Rio Branco-ES,Clayton Gladiador,,,normal,RSSSF
+2016-0043,Rio Branco-ES,Felipe Capixaba,,,normal,RSSSF
+2016-0044,Linhares FC,Thiago Carioca,,,normal,RSSSF
+2016-0045,Espírito Santo FC,Emílio,,,normal,RSSSF
+2016-0046,At. Itapemirim,Eraldo,,,normal,RSSSF
+2016-0046,Desportiva-ES,Acerola,,,normal,RSSSF
+2016-0047,Linhares FC,Paulo Roberto,,,normal,RSSSF
+2016-0047,Linhares FC,Paulo Roberto,,,normal,RSSSF
+2016-0047,Linhares FC,Flávio,,,normal,RSSSF
+2016-0047,Espírito Santo FC,Márcio/OG,,,normal,RSSSF
+2016-0047,Espírito Santo FC,Vitinho,,,normal,RSSSF
+2016-0047,Espírito Santo FC,João,,,normal,RSSSF
+2016-0048,Real Noroeste,Ronaldo Kalu,,,normal,RSSSF
+2016-0048,Real Noroeste,Júnior Fuskinha,,,normal,RSSSF
+2016-0048,Real Noroeste,Marcinho,,,normal,RSSSF
+2016-0048,Real Noroeste,Mateus,,,normal,RSSSF
+2016-0048,At. Itapemirim,Pardal,,,normal,RSSSF
+2016-0048,At. Itapemirim,Eraldo,,,normal,RSSSF
+2016-0049,Desportiva-ES,Sorriso,,,normal,RSSSF
+2016-0050,Rio Branco-ES,Felipe Capixaba,,,normal,RSSSF
+2016-0050,Real Noroeste,Marcinho,,,normal,RSSSF
+2016-0050,Real Noroeste,Matheus,,,normal,RSSSF
+2016-0051,At. Itapemirim,Valker,,,normal,RSSSF
+2016-0053,Linhares FC,Zé Augusto,,,normal,RSSSF
+2016-0053,Linhares FC,Igor,,,normal,RSSSF
+2016-0053,Linhares FC,Flávio,,,normal,RSSSF
+2016-0053,Rio Branco-ES,Ratinho,,,normal,RSSSF
+2016-0053,Rio Branco-ES,Felipe Capixaba,,,normal,RSSSF
+2016-0055,Real Noroeste,Pablo,,,normal,RSSSF
+2016-0056,Linhares FC,Adriano,,,normal,RSSSF
+2016-0057,Espírito Santo FC,Joelson,,,normal,RSSSF
+2016-0057,Espírito Santo FC,João Paulo,,,normal,RSSSF
+2016-0058,At. Itapemirim,Zizu,,,normal,RSSSF
+2016-0058,Rio Branco-ES,Clayton Gladiador,,,normal,RSSSF
+2016-0058,Rio Branco-ES,Santiago,,,normal,RSSSF
+2016-0059,Real Noroeste,Morotó,,,normal,RSSSF
+2016-0059,Real Noroeste,Morotó,,,normal,RSSSF
+2016-0060,Rio Branco-ES,Ramón,,,normal,RSSSF
+2016-0061,Desportiva-ES,Edinho,,,normal,RSSSF
+2016-0061,Desportiva-ES,Rael,,,normal,RSSSF
+2016-0061,Desportiva-ES,Acerola,,,normal,RSSSF
+2016-0061,At. Itapemirim,Eraldo,,,normal,RSSSF
+2016-0062,Espírito Santo FC,Vitinho,,,normal,RSSSF
+2016-0062,Espírito Santo FC,Vitinho,,,normal,RSSSF
+2016-0062,Linhares FC,Paulo Roberto,,,normal,RSSSF
+2016-0063,Rio Branco-ES,Rodriguinho,,,normal,RSSSF
+2016-0063,Desportiva-ES,Alexandre Hans/OG,,,normal,RSSSF
+2016-0063,Desportiva-ES,Edinho,,,normal,RSSSF
+2016-0063,Desportiva-ES,Acerola,,,normal,RSSSF
+2016-0063,Desportiva-ES,David,,,normal,RSSSF
+2016-0064,At. Itapemirim,Michel,,,normal,RSSSF
+2016-0064,At. Itapemirim,Zizu,,,normal,RSSSF
+2016-0065,Linhares FC,Flávio,,,normal,RSSSF
+2016-0065,Linhares FC,Adriano,,,normal,RSSSF
+2016-0065,Linhares FC,Zé Augusto,,,normal,RSSSF
+2016-0065,At. Itapemirim,Jackson,,,normal,RSSSF
+2016-0065,At. Itapemirim,Ronicley,,,normal,RSSSF
+2016-0066,Real Noroeste,Mateus,,,normal,RSSSF
+2016-0067,Espírito Santo FC,João Paulo,,,normal,RSSSF
+2016-0067,Desportiva-ES,Acerola,,,normal,RSSSF
+2016-0068,At. Itapemirim,Michel,,,normal,RSSSF
+2016-0068,Espírito Santo FC,Joélson,,,normal,RSSSF
+2016-0069,Desportiva-ES,Rael,,,normal,RSSSF
+2016-0069,Desportiva-ES,Jefinho,,,normal,RSSSF
+2016-0070,Rio Branco-ES,Clayton Gladiador,,,normal,RSSSF
+2016-0070,Rio Branco-ES,Clayton Gladiador,,,normal,RSSSF
+2016-0070,Linhares FC,Paulo Roberto,,,normal,RSSSF
+2016-0071,São Mateus,Paulinho Pimentel,,,normal,RSSSF
+2016-0071,São Mateus,Paulinho Pimentel,,,normal,RSSSF
+2016-0071,São Mateus,Rafael Dentinho,,,normal,RSSSF
+2016-0071,São Mateus,Erivélton,,,normal,RSSSF
+2016-0072,Doze,Andinho,,,normal,RSSSF
+2016-0072,Doze,Gabriel Fernandes,,,normal,RSSSF
+2016-0072,Doze,Charles,,,normal,RSSSF
+2016-0072,Doze,Alex Bahia,,,normal,RSSSF
+2016-0073,Estrela do Norte,Renatinho,,,normal,RSSSF
+2016-0073,Estrela do Norte,Alex,,,normal,RSSSF
+2016-0074,Doze,Alex Bahia,,,normal,RSSSF
+2016-0074,Doze,Charles,,,normal,RSSSF
+2016-0074,São Mateus,Paulinho Pimentel,,,normal,RSSSF
+2016-0074,São Mateus,Pigmeu,,,normal,RSSSF
+2016-0074,São Mateus,Erivélton,,,normal,RSSSF
+2016-0075,São Mateus,Paulinho Pimentel,,,normal,RSSSF
+2016-0075,São Mateus,Caio/OG,,,normal,RSSSF
+2016-0075,São Mateus,Erivélton,,,normal,RSSSF
+2016-0075,São Mateus,Feijão,,,normal,RSSSF
+2016-0075,Sport Capixaba,Júlio César,,,normal,RSSSF
+2016-0075,Sport Capixaba,Gema,,,normal,RSSSF
+2016-0075,Sport Capixaba,Dan,,,normal,RSSSF
+2016-0076,Doze,Charles,,,normal,RSSSF
+2016-0076,Doze,Charles,,,normal,RSSSF
+2016-0076,Estrela do Norte,Robson,,,normal,RSSSF
+2016-0077,Sport Capixaba,Júlio Cézar,,,normal,RSSSF
+2016-0077,Sport Capixaba,Ismael,,,normal,RSSSF
+2016-0077,São Mateus,Erivélton,,,normal,RSSSF
+2016-0078,Doze,Charles,,,normal,RSSSF
+2016-0079,São Mateus,Erivélton,,,normal,RSSSF
+2016-0079,Doze,Wagner,,,normal,RSSSF
+2016-0081,Desportiva-ES,Ramires,,,normal,RSSSF
+2016-0082,Desportiva-ES,Edinho,,,normal,RSSSF
+2017-0001,Vitória-ES,Acerola,14,,normal,RSSSF
+2017-0002,Espírito Santo FC,Vitinho,74,,normal,RSSSF
+2017-0002,São Mateus,Paulo Roberto,73,,normal,RSSSF
+2017-0002,São Mateus,Ronicley,90,4,normal,RSSSF
+2017-0003,Real Noroeste,Gugu,1,,normal,RSSSF
+2017-0003,Doze,Zé Carlos,20,,normal,RSSSF
+2017-0003,Doze,Nilo,54,,normal,RSSSF
+2017-0004,At. Itapemirim,Rodolfo,45,,normal,RSSSF
+2017-0004,Desportiva-ES,Madison,22,,normal,RSSSF
+2017-0005,Rio Branco-ES,Márcio Carioca,82,,normal,RSSSF
+2017-0005,Tupy-ES,Lambiru,20,,normal,RSSSF
+2017-0006,Tupy-ES,Lambiru,7,,normal,RSSSF
+2017-0006,Tupy-ES,Keké,82,,normal,RSSSF
+2017-0007,Doze,Léo Breno,35,,normal,RSSSF
+2017-0007,Doze,Nilo,46,,normal,RSSSF
+2017-0007,Doze,Chiquinho,58,,normal,RSSSF
+2017-0007,Rio Branco-ES,Santiago,88,,normal,RSSSF
+2017-0008,At. Itapemirim,Zizu,11,,normal,RSSSF
+2017-0009,São Mateus,Maranhão,25,,normal,RSSSF
+2017-0009,São Mateus,Eron,46,,normal,RSSSF
+2017-0009,São Mateus,Paulinho Pimentel,90,8,normal,RSSSF
+2017-0009,São Mateus,Paulinho Pimentel,90,11,normal,RSSSF
+2017-0009,Vitória-ES,Hércules,54,,normal,RSSSF
+2017-0009,Vitória-ES,Hércules,90,14,normal,RSSSF
+2017-0010,At. Itapemirim,Welinton,48,,normal,RSSSF
+2017-0010,At. Itapemirim,Wendell,72,,normal,RSSSF
+2017-0011,Espírito Santo FC,Nicolás Giraldo,90,2,normal,RSSSF
+2017-0012,At. Itapemirim,Kleber Viana,17,,normal,RSSSF
+2017-0012,At. Itapemirim,Wendell,82,,normal,RSSSF
+2017-0013,São Mateus,Paulinho Pimentel,65,,normal,RSSSF
+2017-0013,Tupy-ES,Lambiru,27,,normal,RSSSF
+2017-0014,Linhares FC,Gagai,45,2,normal,RSSSF
+2017-0014,Espírito Santo FC,Leandro Morais,18,,normal,RSSSF
+2017-0015,Vitória-ES,Morotó,47,,normal,RSSSF
+2017-0015,Real Noroeste,Teco,55,,normal,RSSSF
+2017-0016,Rio Branco-ES,Márcio Carioca,19,,normal,RSSSF
+2017-0016,Rio Branco-ES,Márcio Carioca,48,,normal,RSSSF
+2017-0016,Desportiva-ES,Rael Cruel,64,,normal,RSSSF
+2017-0016,Desportiva-ES,Rael Cruel,88,,normal,RSSSF
+2017-0017,Real Noroeste,Teco,89,,normal,RSSSF
+2017-0017,Rio Branco-ES,Anderson,40,,normal,RSSSF
+2017-0017,Rio Branco-ES,Márcio Carioca,58,,normal,RSSSF
+2017-0018,Desportiva-ES,Rael Cruel,36,,normal,RSSSF
+2017-0018,São Mateus,Bombom,84,,falta,RSSSF
+2017-0020,Real Noroeste,Jeferson Lopes,37,,normal,RSSSF
+2017-0020,Real Noroeste,Mateus,84,,normal,RSSSF
+2017-0020,Linhares FC,Willian Pires,85,,normal,RSSSF
+2017-0022,Doze,Cássio,69,,normal,RSSSF
+2017-0023,São Mateus,Bismark,7,,normal,RSSSF
+2017-0023,São Mateus,Júlio César,77,,normal,RSSSF
+2017-0024,Real Noroeste,Gugu,90,2,normal,RSSSF
+2017-0024,Espírito Santo FC,João Paulo,52,,normal,RSSSF
+2017-0024,Espírito Santo FC,Thiago,73,,normal,RSSSF
+2017-0024,Espírito Santo FC,Eric,81,,normal,RSSSF
+2017-0026,At. Itapemirim,Rodolfo,12,,normal,RSSSF
+2017-0026,At. Itapemirim,Welinton,29,,normal,RSSSF
+2017-0026,At. Itapemirim,Ferraz,43,,normal,RSSSF
+2017-0026,At. Itapemirim,Zizu,62,,normal,RSSSF
+2017-0027,Vitória-ES,Erivelton,27,,normal,RSSSF
+2017-0027,Vitória-ES,Hércules,71,,normal,RSSSF
+2017-0027,Doze,Nilo,21,,penalti,RSSSF
+2017-0027,Doze,Nilo,69,,normal,RSSSF
+2017-0027,Doze,Chiquinho,61,,normal,RSSSF
+2017-0027,Doze,Chiquinho,79,,normal,RSSSF
+2017-0028,Real Noroeste,Ferrugem,69,,normal,RSSSF
+2017-0028,Real Noroeste,Jeferson Freitas,90,1,normal,RSSSF
+2017-0029,Linhares FC,Danrley Ferrugem,64,,normal,RSSSF
+2017-0029,Linhares FC,Willian Silva,83,,normal,RSSSF
+2017-0029,Rio Branco-ES,Márcio Carioca,32,,normal,RSSSF
+2017-0029,Rio Branco-ES,Felipe Capixaba,36,,normal,RSSSF
+2017-0030,Desportiva-ES,Rodrigo Lacraia,34,,normal,RSSSF
+2017-0030,Desportiva-ES,Rodrigo Lacraia,82,,normal,RSSSF
+2017-0030,Desportiva-ES,Rael Cruel,46,,normal,RSSSF
+2017-0030,Desportiva-ES,Marques,73,,normal,RSSSF
+2017-0031,Espírito Santo FC,Thiago,24,,normal,RSSSF
+2017-0031,Espírito Santo FC,Nicolás Giraldo,73,,normal,RSSSF
+2017-0031,At. Itapemirim,Adrianinho,12,,normal,RSSSF
+2017-0031,At. Itapemirim,Kaio,88,,normal,RSSSF
+2017-0032,São Mateus,Bismark,31,,normal,RSSSF
+2017-0032,At. Itapemirim,Lazio,70,,normal,RSSSF
+2017-0032,At. Itapemirim,Zizu,79,,normal,RSSSF
+2017-0033,Tupy-ES,Lambiru,56,,normal,RSSSF
+2017-0033,Tupy-ES,Lambiru,90,4,normal,RSSSF
+2017-0033,Espírito Santo FC,Eric,54,,normal,RSSSF
+2017-0035,Doze,Nilo,49,,penalti,RSSSF
+2017-0035,Doze,Cássio,90,3,normal,RSSSF
+2017-0035,Linhares FC,Rogerinho,42,,normal,RSSSF
+2017-0037,Vitória-ES,Hércules,83,,normal,RSSSF
+2017-0037,At. Itapemirim,Zizu,4,,normal,RSSSF
+2017-0039,Real Noroeste,Pablo,64,,normal,RSSSF
+2017-0040,Rio Branco-ES,Márcio Carioca,40,,normal,RSSSF
+2017-0040,Rio Branco-ES,Anderson,54,,normal,RSSSF
+2017-0040,São Mateus,Leleu,86,,normal,RSSSF
+2017-0041,São Mateus,Adriano,71,,normal,RSSSF
+2017-0041,Doze,Vitor,40,,normal,RSSSF
+2017-0041,Doze,Nilo,43,,normal,RSSSF
+2017-0041,Doze,Chiquinho,65,,normal,RSSSF
+2017-0042,Desportiva-ES,Rael Cruel,61,,penalti,RSSSF
+2017-0042,Desportiva-ES,João Victor,87,,normal,RSSSF
+2017-0043,At. Itapemirim,Michel,41,,normal,RSSSF
+2017-0043,At. Itapemirim,Michel,79,,normal,RSSSF
+2017-0043,At. Itapemirim,Luan,62,,normal,RSSSF
+2017-0043,Real Noroeste,Gugu,87,,normal,RSSSF
+2017-0044,Vitória-ES,Hércules,39,,normal,RSSSF
+2017-0045,Espírito Santo FC,Vitinho,20,,normal,RSSSF
+2017-0046,At. Itapemirim,Welinton,2,,normal,RSSSF
+2017-0046,At. Itapemirim,Wendell,71,,normal,RSSSF
+2017-0048,At. Itapemirim,Giovani Pedrini,42,,contra,RSSSF
+2017-0048,Tupy-ES,Giovani Pedrini,87,,normal,RSSSF
+2017-0050,Doze,Marcone,66,,normal,RSSSF
+2017-0050,Doze,Lucas Balbino,79,,normal,RSSSF
+2017-0050,At. Itapemirim,Marcone,89,,contra,RSSSF
+2017-0050,At. Itapemirim,Wendell,90,2,penalti,RSSSF
+2017-0051,At. Itapemirim,Marcos Felipe,67,,normal,RSSSF
+2017-0051,At. Itapemirim,Wendell,76,,penalti,RSSSF
+2017-0051,Doze,Cássio,57,,normal,RSSSF
+2018-0001,At. Itapemirim,Eraldo,,,normal,RSSSF
+2018-0001,Desportiva-ES,Edinho,,,normal,RSSSF
+2018-0002,Rio Branco de Venda Nova,Negueti,,,normal,RSSSF
+2018-0002,Rio Branco de Venda Nova,Weltinho,,,normal,RSSSF
+2018-0002,Desportiva-ES,Edinho,,,normal,RSSSF
+2018-0003,Vitória-ES,Ramon,,,normal,RSSSF
+2018-0003,Vitória-ES,Wilker,,,normal,RSSSF
+2018-0004,São Mateus,Fabiano,,,normal,RSSSF
+2018-0004,Real Noroeste,Mateus,,,normal,RSSSF
+2018-0004,Real Noroeste,Madison,,,normal,RSSSF
+2018-0004,Real Noroeste,Warley,,,normal,RSSSF
+2018-0004,Real Noroeste,Warley,,,normal,RSSSF
+2018-0005,Espírito Santo FC,Rafael Serran,,,normal,RSSSF
+2018-0005,Serra,Diego Alves,,,normal,RSSSF
+2018-0005,Serra,Diego Alves,,,normal,RSSSF
+2018-0006,At. Itapemirim,Eraldo,,,normal,RSSSF
+2018-0006,At. Itapemirim,Zizu,,,normal,RSSSF
+2018-0006,At. Itapemirim,Zizu,,,normal,RSSSF
+2018-0008,Serra,Rael,,,normal,RSSSF
+2018-0008,Serra,Emílio,,,normal,RSSSF
+2018-0008,Serra,Paulo Ricardo,,,normal,RSSSF
+2018-0009,Espírito Santo FC,Lucas Piasentin,,,normal,RSSSF
+2018-0009,Espírito Santo FC,Ranieri,,,normal,RSSSF
+2018-0010,At. Itapemirim,Eraldo,,,normal,RSSSF
+2018-0010,At. Itapemirim,Giovani Perim/OG,,,normal,RSSSF
+2018-0010,Rio Branco de Venda Nova,Weltinho,,,normal,RSSSF
+2018-0010,Rio Branco de Venda Nova,Gabriel Fernandes,,,normal,RSSSF
+2018-0011,Desportiva-ES,Edinho,,,normal,RSSSF
+2018-0011,Desportiva-ES,David,,,normal,RSSSF
+2018-0011,Desportiva-ES,João Vítor,,,normal,RSSSF
+2018-0012,Doze,Duroc,,,normal,RSSSF
+2018-0014,Desportiva-ES,Edinho,,,normal,RSSSF
+2018-0014,Real Noroeste,Monar,,,normal,RSSSF
+2018-0016,Espírito Santo FC,Ranieri,,,normal,RSSSF
+2018-0016,Rio Branco de Venda Nova,Cleyton Gladiador,,,normal,RSSSF
+2018-0017,Tupy-ES,Dedé,,,normal,RSSSF
+2018-0017,Tupy-ES,Emerson Balotelli,,,normal,RSSSF
+2018-0017,Doze,Lucácio,,,normal,RSSSF
+2018-0019,Serra,Rael,,,normal,RSSSF
+2018-0019,Serra,Diego Alves,,,normal,RSSSF
+2018-0019,Tupy-ES,Fabinho,,,normal,RSSSF
+2018-0020,Rio Branco de Venda Nova,Weltinho,,,normal,RSSSF
+2018-0020,Rio Branco de Venda Nova,Ratinho,,,normal,RSSSF
+2018-0020,Rio Branco de Venda Nova,Diogo,,,normal,RSSSF
+2018-0020,São Mateus,Julio Cesar,,,normal,RSSSF
+2018-0022,Vitória-ES,Wilker,,,normal,RSSSF
+2018-0025,Espírito Santo FC,Marcone,,,normal,RSSSF
+2018-0025,Espírito Santo FC,Zé Gatinha,,,normal,RSSSF
+2018-0026,Serra,Joelson,,,normal,RSSSF
+2018-0026,Serra,Espinho,,,normal,RSSSF
+2018-0026,At. Itapemirim,Vitor,,,normal,RSSSF
+2018-0027,São Mateus,Júlio César,,,normal,RSSSF
+2018-0027,São Mateus,Gerlem William,,,normal,RSSSF
+2018-0027,Tupy-ES,Lambiru,,,normal,RSSSF
+2018-0027,Tupy-ES,Fabinho Capixaba,,,normal,RSSSF
+2018-0030,Espírito Santo FC,Erick Foca,,,normal,RSSSF
+2018-0030,Desportiva-ES,Gean Miller,,,normal,RSSSF
+2018-0031,Serra,Joelson,,,normal,RSSSF
+2018-0033,Rio Branco de Venda Nova,Bruninho Araújo,,,normal,RSSSF
+2018-0033,Rio Branco de Venda Nova,Marco Antônio,,,normal,RSSSF
+2018-0033,Rio Branco de Venda Nova,Weltinho,,,normal,RSSSF
+2018-0034,Real Noroeste,Igor Santos,,,normal,RSSSF
+2018-0034,Real Noroeste,Jean,,,normal,RSSSF
+2018-0035,Doze,Rodrigo,,,normal,RSSSF
+2018-0035,Desportiva-ES,Tatá,,,normal,RSSSF
+2018-0035,Desportiva-ES,Carlos Vitor,,,normal,RSSSF
+2018-0035,Desportiva-ES,Rafael Olioza,,,normal,RSSSF
+2018-0036,Tupy-ES,Douglas,,,normal,RSSSF
+2018-0036,Real Noroeste,Gian,,,normal,RSSSF
+2018-0037,Vitória-ES,Baiano,,,normal,RSSSF
+2018-0037,Vitória-ES,Hércules,,,normal,RSSSF
+2018-0038,Desportiva-ES,Diniz,,,normal,RSSSF
+2018-0038,Serra,Rafinha,,,normal,RSSSF
+2018-0039,At. Itapemirim,Vitor,,,normal,RSSSF
+2018-0040,Doze,Kaquinho,,,normal,RSSSF
+2018-0040,Doze,Duroc,,,normal,RSSSF
+2018-0040,Rio Branco de Venda Nova,Ratinho,,,normal,RSSSF
+2018-0040,Rio Branco de Venda Nova,Joel,,,normal,RSSSF
+2018-0042,Rio Branco de Venda Nova,Joel,,,normal,RSSSF
+2018-0042,Rio Branco de Venda Nova,Ratinho,,,normal,RSSSF
+2018-0043,Serra,Paulo Ricardo,,,normal,RSSSF
+2018-0043,Serra,Joelson,,,normal,RSSSF
+2018-0043,Serra,Diego Alves,,,normal,RSSSF
+2018-0043,Doze,Yuri,,,normal,RSSSF
+2018-0044,Espírito Santo FC,Erick Foca,,,normal,RSSSF
+2018-0044,Espírito Santo FC,Ranieri,,,normal,RSSSF
+2018-0044,Espírito Santo FC,Zé Gatinha,,,normal,RSSSF
+2018-0044,Espírito Santo FC,Paulo,,,normal,RSSSF
+2018-0044,São Mateus,Júlio César,,,normal,RSSSF
+2018-0045,Desportiva-ES,Léo Alves,,,normal,RSSSF
+2018-0045,Vitória-ES,Tatá,,,normal,RSSSF
+2018-0046,Espírito Santo FC,Erick Foca,,,normal,RSSSF
+2018-0046,Real Noroeste,Madison,,,normal,RSSSF
+2018-0046,Real Noroeste,Matheus Bidick,,,normal,RSSSF
+2018-0047,Rio Branco de Venda Nova,Weltinho,,,normal,RSSSF
+2018-0048,Real Noroeste,Monar,,,normal,RSSSF
+2018-0048,Real Noroeste,Warley,,,normal,RSSSF
+2018-0048,Real Noroeste,Gian,,,normal,RSSSF
+2018-0048,Real Noroeste,Madison,,,normal,RSSSF
+2018-0048,Espírito Santo FC,Erick Foca,,,normal,RSSSF
+2018-0048,Espírito Santo FC,Vitinho,,,normal,RSSSF
+2018-0049,Serra,Joelson,,,normal,RSSSF
+2018-0050,Serra,Rael,,,normal,RSSSF
+2019-0002,Desportiva-ES,Marcos Vinicius,,,normal,RSSSF
+2019-0003,Serra,Rael,,,normal,RSSSF
+2019-0003,Serra,Diego Noronha,,,normal,RSSSF
+2019-0003,Real Noroeste,Leandro Teixeira,,,normal,RSSSF
+2019-0003,Real Noroeste,Felipe Linhares,,,normal,RSSSF
+2019-0003,Real Noroeste,Yuri,,,normal,RSSSF
+2019-0005,Vitória-ES,Vitinho,,,normal,RSSSF
+2019-0006,Tupy-ES,Dhiogo,,,normal,RSSSF
+2019-0006,Estrela do Norte,Luã Lúcio,,,normal,RSSSF
+2019-0006,Estrela do Norte,Gianlucas,,,normal,RSSSF
+2019-0007,Real Noroeste,Geisandro,,,normal,RSSSF
+2019-0007,Real Noroeste,Robert,,,normal,RSSSF
+2019-0007,Real Noroeste,Robert,,,normal,RSSSF
+2019-0007,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0007,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0008,Serra,Lessinho,,,normal,RSSSF
+2019-0009,Desportiva-ES,Matheus Bidick,,,normal,RSSSF
+2019-0009,Vitória-ES,Keverson,,,normal,RSSSF
+2019-0012,At. Itapemirim,Keven,,,normal,RSSSF
+2019-0013,Castelo,Vitor,,,normal,RSSSF
+2019-0013,Rio Branco de Venda Nova,Gean Miller,,,normal,RSSSF
+2019-0013,Rio Branco de Venda Nova,Leomir,,,normal,RSSSF
+2019-0013,Rio Branco de Venda Nova,Edinho,,,normal,RSSSF
+2019-0013,Rio Branco de Venda Nova,Russo,,,normal,RSSSF
+2019-0014,Real Noroeste,Felipe Linhares,,,normal,RSSSF
+2019-0015,At. Itapemirim,Flávio Caça-Rato,,,normal,RSSSF
+2019-0015,Rio Branco-ES,Ronicley,,,normal,RSSSF
+2019-0015,Rio Branco-ES,Canário,,,normal,RSSSF
+2019-0015,Rio Branco-ES,Edu Capetinha,,,normal,RSSSF
+2019-0018,Desportiva-ES,Alessandro,,,normal,RSSSF
+2019-0018,Desportiva-ES,Marcos Vinícius,,,normal,RSSSF
+2019-0018,Desportiva-ES,Dodô,,,normal,RSSSF
+2019-0018,Serra,Diego Alves,,,normal,RSSSF
+2019-0019,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2019-0019,Rio Branco-ES,Edu Capetinha,,,normal,RSSSF
+2019-0019,Rio Branco-ES,Petróleo,,,normal,RSSSF
+2019-0020,Rio Branco de Venda Nova,Sorriso,,,normal,RSSSF
+2019-0020,Rio Branco de Venda Nova,David,,,normal,RSSSF
+2019-0020,Real Noroeste,Robert,,,normal,RSSSF
+2019-0021,Estrela do Norte,Thiago,,,normal,RSSSF
+2019-0021,Rio Branco de Venda Nova,Gean Miller,,,normal,RSSSF
+2019-0021,Rio Branco de Venda Nova,Sorriso,,,normal,RSSSF
+2019-0022,Serra,Rodrigo Pardal,,,normal,RSSSF
+2019-0022,Serra,Lessinho,,,normal,RSSSF
+2019-0022,Serra,Renato,,,normal,RSSSF
+2019-0022,Tupy-ES,Douglas,,,normal,RSSSF
+2019-0022,Tupy-ES,Paulo Vitor,,,normal,RSSSF
+2019-0023,Real Noroeste,Robert,,,normal,RSSSF
+2019-0023,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0023,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0023,Real Noroeste,Leandro Teixeira,,,normal,RSSSF
+2019-0025,Castelo,Vitor,,,normal,RSSSF
+2019-0025,Desportiva-ES,Matheus Bidick,,,normal,RSSSF
+2019-0027,Real Noroeste,Robert,,,normal,RSSSF
+2019-0027,Real Noroeste,Robert,,,normal,RSSSF
+2019-0028,Vitória-ES,Baiano,,,normal,RSSSF
+2019-0031,Estrela do Norte,Luã,,,normal,RSSSF
+2019-0031,At. Itapemirim,Allan Miguel,,,normal,RSSSF
+2019-0031,At. Itapemirim,Keven,,,normal,RSSSF
+2019-0032,Serra,Lessinho,,,normal,RSSSF
+2019-0033,Vitória-ES,Thiago,,,normal,RSSSF
+2019-0033,Vitória-ES,Baiano,,,normal,RSSSF
+2019-0033,Vitória-ES,Cássio,,,normal,RSSSF
+2019-0033,Vitória-ES,Cássio,,,normal,RSSSF
+2019-0034,Real Noroeste,Leandro Teixeira,,,normal,RSSSF
+2019-0034,Real Noroeste,Robert,,,normal,RSSSF
+2019-0034,Tupy-ES,Júnior Gaúcho,,,normal,RSSSF
+2019-0034,Tupy-ES,Douglas,,,normal,RSSSF
+2019-0036,Desportiva-ES,Deyvison,,,normal,RSSSF
+2019-0036,Desportiva-ES,Max,,,normal,RSSSF
+2019-0036,Desportiva-ES,Matheus Bidick,,,normal,RSSSF
+2019-0036,At. Itapemirim,Keven,,,normal,RSSSF
+2019-0036,At. Itapemirim,Pirão,,,normal,RSSSF
+2019-0036,At. Itapemirim,Marcelo Cabral,,,normal,RSSSF
+2019-0037,Tupy-ES,Lucas Porto,,,normal,RSSSF
+2019-0037,Rio Branco de Venda Nova,Christian,,,normal,RSSSF
+2019-0038,Vitória-ES,Vitinho,,,normal,RSSSF
+2019-0038,Vitória-ES,Vitinho,,,normal,RSSSF
+2019-0038,Vitória-ES,Keverson,,,normal,RSSSF
+2019-0038,Real Noroeste,Robert,,,normal,RSSSF
+2019-0038,Real Noroeste,Robert,,,normal,RSSSF
+2019-0039,Serra,Diego Alves,,,normal,RSSSF
+2019-0039,Estrela do Norte,Thiago,,,normal,RSSSF
+2019-0040,Rio Branco-ES,Loco Abreu,,,normal,RSSSF
+2019-0040,Rio Branco-ES,Loco Abreu,,,normal,RSSSF
+2019-0040,Rio Branco-ES,Loco Abreu,,,normal,RSSSF
+2019-0040,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2019-0040,Rio Branco-ES,Canário,,,normal,RSSSF
+2019-0040,Rio Branco-ES,Danilo Mariotto,,,normal,RSSSF
+2019-0040,Castelo,Wagner,,,normal,RSSSF
+2019-0042,Real Noroeste,Felipe Linhares,,,normal,RSSSF
+2019-0042,Real Noroeste,Robert,,,normal,RSSSF
+2019-0042,Real Noroeste,Robert,,,normal,RSSSF
+2019-0042,Rio Branco-ES,Loco Abreu,,,normal,RSSSF
+2019-0042,Rio Branco-ES,Danilo Mariotto,,,normal,RSSSF
+2019-0043,Rio Branco de Venda Nova,Sorriso,,,normal,RSSSF
+2019-0043,Rio Branco de Venda Nova,Sorriso,,,normal,RSSSF
+2019-0043,Rio Branco de Venda Nova,Sorriso,,,normal,RSSSF
+2019-0043,Vitória-ES,Vitinho,,,normal,RSSSF
+2019-0044,Castelo,Wagner,,,normal,RSSSF
+2019-0044,Serra,Guilherme Pitty,,,normal,RSSSF
+2019-0044,Serra,Rodrigo Lacraia,,,normal,RSSSF
+2019-0044,Serra,Diego Alves,,,normal,RSSSF
+2019-0044,Serra,Diego Alves,,,normal,RSSSF
+2019-0044,Serra,Lessinho,,,normal,RSSSF
+2019-0045,Rio Branco-ES,Danilo Mariotto,,,normal,RSSSF
+2019-0046,Desportiva-ES,Max,,,normal,RSSSF
+2019-0047,Estrela do Norte,Thiago Rômulo,,,normal,RSSSF
+2019-0047,Estrela do Norte,Gianlucas,,,normal,RSSSF
+2019-0047,Rio Branco de Venda Nova,Gian,,,normal,RSSSF
+2019-0048,At. Itapemirim,Allan Miguel,,,normal,RSSSF
+2019-0048,At. Itapemirim,Leandro Sardinha,,,normal,RSSSF
+2019-0048,Vitória-ES,Thiago,,,normal,RSSSF
+2019-0048,Vitória-ES,Thiago,,,normal,RSSSF
+2019-0049,Rio Branco de Venda Nova,Edinho,,,normal,RSSSF
+2019-0049,Rio Branco de Venda Nova,Cleyton Gladiador,,,normal,RSSSF
+2019-0049,Estrela do Norte,Guará,,,normal,RSSSF
+2019-0049,Estrela do Norte,Luã,,,normal,RSSSF
+2019-0050,Vitória-ES,Carlos Vitor,,,normal,RSSSF
+2019-0050,Vitória-ES,Carlos Vitor,,,normal,RSSSF
+2019-0050,At. Itapemirim,Thiago Bahia,,,normal,RSSSF
+2019-0051,Real Noroeste,Felipe Linhares,,,normal,RSSSF
+2019-0052,Rio Branco-ES,Wesley,,,normal,RSSSF
+2019-0052,Serra,Rodrigo Lacraia,,,normal,RSSSF
+2019-0053,Rio Branco-ES,Loco Abreu,,,normal,RSSSF
+2019-0053,Rio Branco-ES,Danilo Mariotto,,,normal,RSSSF
+2019-0053,Rio Branco-ES,João Paulo,,,normal,RSSSF
+2019-0053,Rio Branco-ES,Petróleo,,,normal,RSSSF
+2019-0053,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0053,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0053,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0054,Estrela do Norte,Luã Lúcio,,,normal,RSSSF
+2019-0054,Estrela do Norte,Henrique,,,normal,RSSSF
+2019-0054,Estrela do Norte,Thiago Rômulo,,,normal,RSSSF
+2019-0054,Vitória-ES,Vitinho,,,normal,RSSSF
+2019-0054,Vitória-ES,Cássio,,,normal,RSSSF
+2019-0055,Vitória-ES,Rodrigo César,,,normal,RSSSF
+2019-0055,Vitória-ES,Keverson,,,normal,RSSSF
+2019-0056,Real Noroeste,Mailson,,,normal,RSSSF
+2019-0056,Real Noroeste,Robert,,,normal,RSSSF
+2019-0057,Vitória-ES,Carlos Vítor,,,normal,RSSSF
+2019-0057,Real Noroeste,Iuri Pimentel,,,normal,RSSSF
+2019-0058,Real Noroeste,Vitinho,,,normal,RSSSF
+2019-0058,Vitória-ES,Thiago,,,normal,RSSSF

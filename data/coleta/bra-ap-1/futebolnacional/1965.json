@@ -1,0 +1,220 @@
+{
+ "jogos_registrados": "23",
+ "jogos_com_resultado": "16",
+ "gols": "49",
+ "completude": "46.80",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-05",
+   "mandante": "Municipal",
+   "placar": "-",
+   "visitante": "América",
+   "code": "32271F69B0172BD7C0CAA6F8D8522611",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-06",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Santana",
+   "code": "A5A7E3634826FBC1FC4FC5746FD678DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-12",
+   "mandante": "Macapá",
+   "placar": "3-1",
+   "visitante": "América",
+   "code": "C2CE1005D0E5AE3D593761E5C5217CD4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-13",
+   "mandante": "Municipal",
+   "placar": "1-3",
+   "visitante": "Trem",
+   "code": "ADB414AE84AE49FD8C96C740C6584256",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-19",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Juventus EC",
+   "code": "1BC084EB894F3124F81D5B46981A0620",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-20",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Municipal",
+   "code": "2635253E6CD332165807BF4E815F92C2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-26",
+   "mandante": "Macapá",
+   "placar": "-",
+   "visitante": "Trem",
+   "code": "B681E2BAC99375AF8700AD85253886AB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-06-27",
+   "mandante": "Santana",
+   "placar": "3-1",
+   "visitante": "Municipal",
+   "code": "05ED1ECF5319FDDA78529CB64FE07129",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-03",
+   "mandante": "Macapá",
+   "placar": "4-1",
+   "visitante": "Juventus EC",
+   "code": "2A149B2104ACF411E9BDAB3F176C8F24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-04",
+   "mandante": "Trem",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "code": "CFF8E1333BC3149D595F80D0DB90D111",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-10",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Santana",
+   "code": "7FC22055CC828E0A9F8F4544A10C0BE2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-11",
+   "mandante": "Trem",
+   "placar": "-",
+   "visitante": "Juventus EC",
+   "code": "A8CF70C1A3009418B6139A4F888C8797",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-18",
+   "mandante": "Municipal",
+   "placar": "-",
+   "visitante": "Macapá",
+   "code": "19F5D1401CFE299BA22AA61216287B3B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-24",
+   "mandante": "Ypiranga",
+   "placar": "2-3",
+   "visitante": "Macapá",
+   "code": "C5DD5116F3876A75B966CCEFCB668C2E",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-25",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Trem",
+   "code": "050C242547B6ABB3CD18E0A5765FD176",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-07-31",
+   "mandante": "Juventus EC",
+   "placar": "-",
+   "visitante": "Santana",
+   "code": "11967E6387A8036E023CC09E3A9FF890",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-08-01",
+   "mandante": "Amapá",
+   "placar": "2-0",
+   "visitante": "Macapá",
+   "code": "4E79BB2CCA5AD3BF8AD8A151E893EA9B",
+   "nota": "[Dúvida] [2-? (Ilegível na fonte)]"
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-08-07",
+   "mandante": "Ypiranga",
+   "placar": "-",
+   "visitante": "América",
+   "code": "711B5D1829FC1B881A99FD515E2B4DDE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-08-08",
+   "mandante": "Juventus EC",
+   "placar": "3-1",
+   "visitante": "Municipal",
+   "code": "C11EB07AB5A93C04282F32A4F15C1FDB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-08-15",
+   "mandante": "Macapá",
+   "placar": "2-1",
+   "visitante": "Municipal",
+   "code": "62A47A49C4C97F05CF0C39D329381839",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-11-05",
+   "mandante": "Municipal",
+   "placar": "2-2",
+   "visitante": "Macapá",
+   "code": "3F2B9E82B1B4DD01E886EE287864E433",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Desconhecida",
+   "data": "1965-12-05",
+   "mandante": "Juventus EC",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "code": "9EC73CBB0AE602D26E2D83E8AEA2763C",
+   "nota": "[Há fontes que informam que este jogo foi realizado no dia 03/12/65]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Macapá",
+   "code": "3B41B83E6491361FDDC777E53B518D82",
+   "nota": "[Dúvida]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8D697724985E05F91638D0AC627743B5&lang=pt-br",
+ "campeao": "Santana",
+ "vice": "-"
+}

@@ -1,0 +1,211 @@
+{
+ "jogos_registrados": "22",
+ "jogos_com_resultado": "17",
+ "gols": "91",
+ "completude": "56.89",
+ "artilheiro": null,
+ "observacoes": "Rio Branco FC campeão e Vitória vice",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1921-04-24",
+   "mandante": "Tiradentes",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "8923C793ABADF1FC256E45EC7AB57FE4",
+   "nota": "[Dúvida] [Vitória venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-05-01",
+   "mandante": "América",
+   "placar": "2-6",
+   "visitante": "Moscoso FC",
+   "code": "A43A7142E75A9B7CFB9FFBAC1D7CC278",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-05-08",
+   "mandante": "Rio Branco FC",
+   "placar": "2-1",
+   "visitante": "Floriano",
+   "code": "8395A6798716C7C3FB9B1C89E1ADB086",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-05-22",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "América",
+   "code": "78DB26E8A381573EBF9757B0D31257E8",
+   "nota": "[Dúvida] [Floriano venceu]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-05-29",
+   "mandante": "Victoria",
+   "placar": "3-5",
+   "visitante": "Rio Branco FC",
+   "code": "02C78352D85E676C0EC9E8D322214E26",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-06-19",
+   "mandante": "Moscoso FC",
+   "placar": "1-6",
+   "visitante": "Rio Branco FC",
+   "code": "A02036ECCA612F0944CFBA4E7FAE5B4D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-06-19",
+   "mandante": "América",
+   "placar": "7-1",
+   "visitante": "Tiradentes",
+   "code": "C2C7F7CCAC5717ACF2EB6AF9136B337B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-06-26",
+   "mandante": "Floriano",
+   "placar": "2-2",
+   "visitante": "Victoria",
+   "code": "B169C68F03B65A3F83CE966C00FE72D4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-07-03",
+   "mandante": "Rio Branco FC",
+   "placar": "8-0",
+   "visitante": "Tiradentes",
+   "code": "DA5FBD16F7970831BDC867BDF35B8019",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-07-10",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Rio Branco FC",
+   "code": "A190AC79C529EB78C9405E8C0B182A4B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-07-10",
+   "mandante": "Moscoso FC",
+   "placar": "6-0",
+   "visitante": "Floriano",
+   "code": "EDEC203BFC990807C747DEC1B6932DC4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-07-17",
+   "mandante": "Victoria",
+   "placar": "3-1",
+   "visitante": "Moscoso FC",
+   "code": "2BF25B1849D4B07A4B2C129255102B4A",
+   "nota": "[Costancio 1Tp, Ivan 2T, Pedro 2T | Argeu 1T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-10-09",
+   "mandante": "Moscoso FC",
+   "placar": "-",
+   "visitante": "América",
+   "code": "2C11889F570B3D49FAC84B3B6B0CAF35",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-10-12",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "A3119584F38CCC16DDADA203A0380A73",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-10-16",
+   "mandante": "América",
+   "placar": "4-1",
+   "visitante": "Victoria",
+   "code": "35C464A75305114C4C236CB957B81CB0",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-11-13",
+   "mandante": "Rio Branco FC",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "code": "C5F75342849319B80A89E31572682826",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-11-20",
+   "mandante": "Rio Branco FC",
+   "placar": "1-3",
+   "visitante": "Moscoso FC",
+   "code": "BD0FCBB130BC63F97F447CB52E49621F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-12-11",
+   "mandante": "Rio Branco FC",
+   "placar": "2-5",
+   "visitante": "América",
+   "code": "F2754D4595649D2240877B43B206FEA4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1921-12-18",
+   "mandante": "Moscoso FC",
+   "placar": "2-5",
+   "visitante": "Victoria",
+   "code": "C8E9D68641076F90D98C21D19337A966",
+   "nota": ""
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1922-01-15",
+   "mandante": "Rio Branco FC",
+   "placar": "1-1",
+   "visitante": "Victoria",
+   "code": "01AC4248CB4B51F7B45BBA099E28D0FF",
+   "nota": ""
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1922-01-22",
+   "mandante": "Rio Branco FC",
+   "placar": "1-1",
+   "visitante": "Victoria",
+   "code": "1CF5FB657E25D808889AD9164E51A684",
+   "nota": ""
+  },
+  {
+   "fase": "Final - Desempate",
+   "data": "1922-01-29",
+   "mandante": "Rio Branco FC",
+   "placar": "3-0",
+   "visitante": "Victoria",
+   "code": "B3B43238CD45E57A9C9FD6E17DF8A98D",
+   "nota": "[Rio Branco campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D706AB652C2657CABCE71D3DF26C48D3&lang=pt-br",
+ "campeao": "Rio Branco FC",
+ "vice": "Vitória"
+}

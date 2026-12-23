@@ -1,0 +1,301 @@
+{
+ "jogos_registrados": "32",
+ "jogos_com_resultado": "6",
+ "gols": "19",
+ "completude": "44.16",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Gerson Rodrigues, Júlio Bovi Diogo Fonte: Jornal \"Diário da Manhã\"",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1919-05-04",
+   "mandante": "América",
+   "placar": "1-4",
+   "visitante": "Moscoso FC",
+   "code": "78122169C4E370CB079D5B745AFBF5B1",
+   "nota": "[Argeu (2) 1T, 2T, Mirabean (contra)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-05-11",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "70233107FC6E178A9EDA6F9C544007BA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-05-18",
+   "mandante": "São Christovão",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "EDD535CEE996AC5F1F69A9707EC42681",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-05-18",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "3DBCAFB0DB3B190E9344F0B8B2E154B3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-05-25",
+   "mandante": "Moscoso FC",
+   "placar": "-",
+   "visitante": "São Christovão",
+   "code": "FCF9731EE8A161D196323431BC28C61F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-06-01",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "B8CE98FAB8AA36FE878C43DFF0D69E24",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-06-08",
+   "mandante": "São Christovão",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "F214105DCB87F4E73E7404843CD1F114",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-06-15",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "América",
+   "code": "8E37A99792E5B679D9CDBEE319DA1E72",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-06-22",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Moscoso FC",
+   "code": "9E830429094628A8E0457C79398A7533",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-06-29",
+   "mandante": "São Christovão",
+   "placar": "-",
+   "visitante": "América",
+   "code": "BFE42D80F6C99655973DED280610EF9F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-07-06",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "7459FD87F34C073FA9738D0CF8988978",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-07-13",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "América",
+   "code": "B5DB14B91B7B3BDB0768B942A1C1FF76",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-07-14",
+   "mandante": "Moscoso FC",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "BD335B325C9E459DF74047BD1BCE70EB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-07-20",
+   "mandante": "São Christovão",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "D20073C8656839CF8992F4B57667B12B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-07-27",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "Victoria",
+   "code": "4387C67C5A158D9110EDD136F8A3C928",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-03",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "São Christovão",
+   "code": "A52120ED39F1C05D9984C2EBA4134083",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-10",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "América",
+   "code": "D44D92F3F2C13993DAEF96025BD505B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-17",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "São Christovão",
+   "code": "F6F53A313032482C42AB5762C24A6498",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-24",
+   "mandante": "Moscoso FC",
+   "placar": "-",
+   "visitante": "América",
+   "code": "F42E42731B3AA994E0588C1C779629CB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-08-31",
+   "mandante": "Rio Branco FC",
+   "placar": "-",
+   "visitante": "Floriano",
+   "code": "DD52A6239A43DA0FE422250C0664F365",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-09-07",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "São Christovão",
+   "code": "D7ECC01FE26BE1C80D5F1EA4A7171156",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-09-14",
+   "mandante": "Victoria",
+   "placar": "-",
+   "visitante": "Moscoso FC",
+   "code": "22575DA30FB73326398CAEFFF7B287E9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-09-21",
+   "mandante": "Floriano",
+   "placar": "-",
+   "visitante": "São Christovão",
+   "code": "26D980E4BE6AD2029020163045AE9EE6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-09-28",
+   "mandante": "América",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "D3421400F467A2B5B3280729BD77CD77",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-10-05",
+   "mandante": "São Christovão",
+   "placar": "1-0",
+   "visitante": "Moscoso FC",
+   "code": "C2C6DEB94F6AAD1C82239821DFD4DFB0",
+   "nota": "[Lofego 2T]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-10-12",
+   "mandante": "Floriano",
+   "placar": "2-3",
+   "visitante": "Victoria",
+   "code": "6E8EBC968064E0B3EBC5D3D33EC5A507",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-10-19",
+   "mandante": "Moscoso FC",
+   "placar": "1-2",
+   "visitante": "Rio Branco FC",
+   "code": "B493ED298435859C274B58689AD97994",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-10-26",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Victoria",
+   "code": "E9F470A280A4E956C77D8A3AC97845EA",
+   "nota": "[Pedro Santos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-11-09",
+   "mandante": "Moscoso FC",
+   "placar": "-",
+   "visitante": "Rio Branco FC",
+   "code": "0B28B768A3B4FE88D34939F46404DB0C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-11-15",
+   "mandante": "Victoria",
+   "placar": "1-1",
+   "visitante": "Rio Branco FC",
+   "code": "07A7143DB2F37B45F53341BE48874966",
+   "nota": "[Cancelado] [Julinho 1T] [Este jogo foi anulado por irregularidades nas duas equipes]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1919-11-22",
+   "mandante": "Victoria",
+   "placar": "1-2",
+   "visitante": "Rio Branco FC",
+   "code": "169EB53F1D88B9BF7E9B4BE4302F12E2",
+   "nota": "[Cancelado] [Esta partida foi novamente cancelada]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1920-04-18",
+   "mandante": "Victoria",
+   "placar": "1-3",
+   "visitante": "Rio Branco FC",
+   "code": "5F143242B4813C933E0264B4E49E0963",
+   "nota": "[Rio Branco campão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C5C48C79534330EF8E4BE9A795AA1126&lang=pt-br",
+ "campeao": "Rio Branco FC",
+ "vice": "Vitória"
+}

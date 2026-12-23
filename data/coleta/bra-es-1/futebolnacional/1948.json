@@ -1,0 +1,40 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "gols": "21",
+ "completude": "46.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Carlos Alberto Franco Jr.",
+ "jogos": [
+  {
+   "fase": "__/__/____ - Ida",
+   "data": null,
+   "mandante": "Cachoeiro",
+   "placar": "4-3",
+   "visitante": "Vale",
+   "code": "99FB395E89081C7AFE29EEE45D01BEF0",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Volta",
+   "data": null,
+   "mandante": "Vale",
+   "placar": "4-1",
+   "visitante": "Cachoeiro",
+   "code": "DD153F067F05CC9AAF4617733A9AF1C3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 3º Jogo",
+   "data": null,
+   "mandante": "Vale",
+   "placar": "2-7",
+   "visitante": "Cachoeiro",
+   "code": "623D14CB5FAAC4E087676B1A9A831398",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7927E15E0E27D1D10D6ED2D832EE2803&lang=pt-br",
+ "campeao": "Cachoeiro",
+ "vice": "Vale"
+}

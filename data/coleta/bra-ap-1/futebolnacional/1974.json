@@ -1,0 +1,148 @@
+{
+ "jogos_registrados": "15",
+ "jogos_com_resultado": "15",
+ "gols": "45",
+ "completude": "48.00",
+ "artilheiro": null,
+ "observacoes": "Fonte: RSSSF Brasil",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Macapá",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "8388D1112BCA85305585CEDCFD64CE02",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guarany",
+   "placar": "1-0",
+   "visitante": "Amapá",
+   "code": "389238FBE352B01DEB79AF795B0235D5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-10-06",
+   "mandante": "Amapá",
+   "placar": "2-2",
+   "visitante": "Santana",
+   "code": "5EFC20154F41C1B5251C16B2C06C756A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-10-06",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "13 de Setembro",
+   "code": "93B309F86596529CCFFCBC87B46991A2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-10-20",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Guarany",
+   "code": "A97210FA5598FC6A674836EECB46B90A",
+   "nota": "[Dúvida] [2-1 ou 1-2?]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-10-27",
+   "mandante": "Amapá",
+   "placar": "7-1",
+   "visitante": "Independente",
+   "code": "694324734B7CBFFD6DEEFD300BF45461",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-11-03",
+   "mandante": "São José",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "code": "457AC424D91BE7482C4C2002323EA1D2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-11-17",
+   "mandante": "Guarany",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "FCFE9969EB50CF5321179F2707318AA8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-11-24",
+   "mandante": "Macapá",
+   "placar": "1-0",
+   "visitante": "Amapá",
+   "code": "ED18172D7407B1FDFD07D48C3E7CC008",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-11-30",
+   "mandante": "Macapá",
+   "placar": "1-0",
+   "visitante": "Amapá",
+   "code": "171F749FA396F51584CCDFA9619BB6AD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-12-06",
+   "mandante": "Macapá",
+   "placar": "3-0",
+   "visitante": "São José",
+   "code": "75F837E1AE2F1C8F94A2E36F83D70A00",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-12-08",
+   "mandante": "Guarany",
+   "placar": "2-1",
+   "visitante": "São José",
+   "code": "A18FE89E39C313C06A2F2598BC9CEB98",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1974-12-15",
+   "mandante": "Macapá",
+   "placar": "3-2",
+   "visitante": "Guarany",
+   "code": "D5D6C3370DAF6426A7C2478590A14F54",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Macapá",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "code": "2A9365885A834A5664BB614C54945B65",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Guarany",
+   "placar": "3-2",
+   "visitante": "Amapá",
+   "code": "691A2BDDABCE5D4DBFA68131CC94D816",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EE771106F3A7095910B228D77C370167&lang=pt-br",
+ "campeao": "Macapá",
+ "vice": "-"
+}

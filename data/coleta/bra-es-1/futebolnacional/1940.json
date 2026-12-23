@@ -1,0 +1,139 @@
+{
+ "jogos_registrados": "14",
+ "jogos_com_resultado": "14",
+ "gols": "58",
+ "completude": "46.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Julio Diogo, Felipe Feitosa, André Martins, Gerson Rodrigues Fonte: Folha Capixaba, Arquivos pessoais dos pesquisadores",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "5-2",
+   "visitante": "Vilavelhense FC",
+   "code": "A3663859F86A2D185657B471E1377B1C",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "1-0",
+   "visitante": "Centenário",
+   "code": "E18FD05C5EAFB25D9E103097E8512AB7",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "3-1",
+   "visitante": "Vitória",
+   "code": "E01C139065D035D5809F5F1D6C0D91A3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "2-0",
+   "visitante": "Vasco da Gama",
+   "code": "77F1F042C6D68890083DE5A5FD5D0D27",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "2-1",
+   "visitante": "Rio Branco FC",
+   "code": "B7258604C4CDDD8EEC5F26A8A8CC5F58",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "3-1",
+   "visitante": "Santo Antônio",
+   "code": "2A2AC70E7122AF5B7603A4D06E14E730",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "6-4",
+   "visitante": "América",
+   "code": "47F87DC961B8D2D557B2DF73C8524A61",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "2-2",
+   "visitante": "Vilavelhense FC",
+   "code": "E624B1575F1B5C7D3B7F99F6D3B0CE7F",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "2-4",
+   "visitante": "Centenário",
+   "code": "9DBD0F037EE6225CFF55D7B8B5F94AE8",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "code": "793A17BB9C34C3FAD36653980F101A01",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "1-2",
+   "visitante": "Vasco da Gama",
+   "code": "7C5F072D655CDC48BC329043E1D1FA6A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "3-1",
+   "visitante": "Rio Branco FC",
+   "code": "956ADB14D37B165CBE829DE04C96A866",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "3-2",
+   "visitante": "Santo Antônio",
+   "code": "B83A386E6D947C7CA439879452B9ED51",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Americano",
+   "placar": "3-0",
+   "visitante": "América",
+   "code": "ED0FF98CD0054F13A2FBD05EB0C46CFB",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5C4829365D925A860F39F08F90F30A05&lang=pt-br",
+ "campeao": "Americano",
+ "vice": "-"
+}

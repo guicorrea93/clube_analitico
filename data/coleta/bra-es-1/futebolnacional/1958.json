@@ -1,0 +1,166 @@
+{
+ "jogos_registrados": "17",
+ "jogos_com_resultado": "15",
+ "gols": "45",
+ "completude": "54.74",
+ "artilheiro": null,
+ "observacoes": "Rio Branco conquistou a Taça Cidade Vitória Pesquisa: Julio Bovi Diogo, Gerson Rodrigues",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1958-05-18",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Atlético(VV)",
+   "code": "CF2282C29DDCC31E02B30D0504BBA558",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-05-29",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "code": "F7E24CF3B8E02D5102D3067FA5129A3A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-06-14",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Vale",
+   "code": "4D6DB2691DC19FBA17726FE5227795C5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-06-28",
+   "mandante": "Vitória",
+   "placar": "4-2",
+   "visitante": "Americano",
+   "code": "93B0107EC1DA316CC6912D67DB47EBF6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-07-13",
+   "mandante": "Vitória",
+   "placar": "5-1",
+   "visitante": "Caxias",
+   "code": "0AED38BC67C28A550254EB2ADAF3B620",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-08-02",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Santo Antônio",
+   "code": "3E779217D85AE4200084A34DF7AB695B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-08-03",
+   "mandante": "Ferroviário",
+   "placar": "-",
+   "visitante": "Americano",
+   "code": "4D970FC20457BADABC38ABD366FF9466",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1958-08-10",
+   "mandante": "Vitória",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "04D7EDBAB0535713917C8E67605084EB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-10-12",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "code": "44830E92D20F07181E22BD10CD683C71",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-11-09",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "17CD7F5CE9A55E5B040A96EE49467626",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-11-15",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Atlético(VV)",
+   "code": "484C5C39EDD72F76ABF73B5BCF62E4AD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-11-16",
+   "mandante": "Americano",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "code": "7FA3029D40BD0C481E7D27B01684C5CE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-11-16",
+   "mandante": "Santo Antônio",
+   "placar": "-",
+   "visitante": "Vale",
+   "code": "3DB662D99457A16063C53DC51701F10C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-11-30",
+   "mandante": "Vitória",
+   "placar": "2-3",
+   "visitante": "Caxias",
+   "code": "A0193209542C5799976CADF737E30822",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-12-14",
+   "mandante": "Vitória",
+   "placar": "2-4",
+   "visitante": "Rio Branco",
+   "code": "7D6AED68175D8D1D685DC09BB88D1617",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1958-12-28",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Vale",
+   "code": "F358F0B33DA24D9F1E5F4444F965514B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1959-03-01",
+   "mandante": "Vitória",
+   "placar": "4-2",
+   "visitante": "Atlético(VV)",
+   "code": "6478952C76DAC8B8ECF485E4F99E5479",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=215B12200A803C469EAF757A96C3283C&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "-"
+}

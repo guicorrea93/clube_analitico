@@ -1,0 +1,148 @@
+{
+ "jogos_registrados": "15",
+ "jogos_com_resultado": "15",
+ "gols": "72",
+ "completude": "48.83",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Julio Bovi Diogo Fonte: Icomi Notícias",
+ "jogos": [
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "4-0",
+   "visitante": "Juventus EC",
+   "code": "17F18914FA0245A1CCB026436C32D4A1",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "7-0",
+   "visitante": "Atlético Latitude Zero",
+   "code": "723D3BF708A71339BC6FD3A42DB33DB9",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "7-2",
+   "visitante": "América",
+   "code": "DE88512BF0B34B5F5BA8961E4FFD9A42",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "2-3",
+   "visitante": "Macapá",
+   "code": "E1AF7B0BF638833973A7C9FDD99DD1C3",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-04-08",
+   "mandante": "Amapá",
+   "placar": "2-10",
+   "visitante": "Santana",
+   "code": "A1E64480842E6B9E2D35BB35AE6DDD71",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "0-0",
+   "visitante": "CEA Clube",
+   "code": "7AFAC3EF4D2E4CDE98836B9EC37CD750",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "2-0",
+   "visitante": "Macapá",
+   "code": "8CA0F31EA7E17262C0DCCF9F9F7A9640",
+   "nota": "[Santana conquistou o 1º Turno]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "4-2",
+   "visitante": "Juventus EC",
+   "code": "805DDB18D8BF2184D3BF14DA1D5E04B6",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "6-4",
+   "visitante": "Atlético Latitude Zero",
+   "code": "AAB65CDD7F0E2E424A0AB808C61522F4",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "3-0",
+   "visitante": "América",
+   "code": "90B6AE2DF8B3A76562B88CE3F7A1697A",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "3-2",
+   "visitante": "Macapá",
+   "code": "5D3EDFC2264DABCAFAD269EF623E5B09",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "2-1",
+   "visitante": "Amapá",
+   "code": "C011346E7369080692D6C82AF653A1AB",
+   "nota": "[Santana conquistou o 2º Turno e sagrou-se campeão Amapaense]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Santana",
+   "placar": "1-2",
+   "visitante": "CEA Clube",
+   "code": "6A944EA94DC514765EA1512D266188D6",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-10-21",
+   "mandante": "Santana",
+   "placar": "0-0",
+   "visitante": "Trem",
+   "code": "3728F8951E7EA591B060BAC6F8150477",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1962-12-16",
+   "mandante": "Amapá",
+   "placar": "2-1",
+   "visitante": "Juventus EC",
+   "code": "C8F14080FC9E2A407B38E599D78DD1B1",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=98BF2D29AAE0A4F35DE7E064F9D37B74&lang=pt-br",
+ "campeao": "Santana",
+ "vice": "-"
+}

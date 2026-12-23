@@ -1,0 +1,301 @@
+{
+ "jogos_registrados": "32",
+ "jogos_com_resultado": "32",
+ "gols": "76",
+ "completude": "71.88",
+ "artilheiro": "Kosilek (Rio Branco) 7 gols",
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Gerson Rodrigues Fonte: Revista Placar",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-03",
+   "mandante": "São Silvano",
+   "placar": "0-2",
+   "visitante": "Rio Branco",
+   "code": "A43AEE148E3C847BF74F76E41A4D1286",
+   "nota": "[Carlinhos 32, Kosilek 83]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-03",
+   "mandante": "Desportiva",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "E788AE388262ED22F2789D8B76E18C27",
+   "nota": "[Arnaldo 12]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-11",
+   "mandante": "São Silvano",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "code": "942987543F7E22CA366795A933179298",
+   "nota": "[Ademar 08 | Paulo Roberto 70]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-11",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "3215F71A287DE3E1CF6EBF904979DB52",
+   "nota": "[Eli 40]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-18",
+   "mandante": "Santo Antônio",
+   "placar": "2-0",
+   "visitante": "São Silvano",
+   "code": "4F7C1D3705F1CA5B74D574D8CC6BD648",
+   "nota": "[Paulinho 10, Magno 33]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-18",
+   "mandante": "Desportiva",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "code": "F5DCE905383C53B04075F4B9A25B3C43",
+   "nota": "[Arnaldo 89 | Moreira 34]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-24",
+   "mandante": "São Silvano",
+   "placar": "0-1",
+   "visitante": "Desportiva",
+   "code": "9C1C64A4F89BD37D384E18AC4064A4DB",
+   "nota": "[Edmar 75]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-05-27",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "code": "870CFA89DDAA44959BC5EF57E58C78F0",
+   "nota": "[Beto 51, Neguinho 68 | Moreira 53] [Adiado do dia 25/05 devido Ã s chuvas]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-01",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Santo Antônio",
+   "code": "CFE1C120EB9938BB0254C7872198E69B",
+   "nota": "[Morango (2) 03, 55, Paulo Roberto 16 | Didi 01]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1975-06-01",
+   "mandante": "Desportiva",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "985A3BCDA9BAB0CD2EE7F3ED63FE7F3C",
+   "nota": "[Evandro 51]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-08",
+   "mandante": "Rio Branco",
+   "placar": "5-2",
+   "visitante": "São Silvano",
+   "code": "B86518E1B5460961CE08D68B150F8DFD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-08",
+   "mandante": "Desportiva",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "3085F05C1B576AD5FDEA331424D85764",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-15",
+   "mandante": "Vitória",
+   "placar": "4-0",
+   "visitante": "São Silvano",
+   "code": "D47F49A3856F976F484FEA5CD77D9D48",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-15",
+   "mandante": "Santo Antônio",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "A0F85095533F58683A12F452024653D2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-21",
+   "mandante": "São Silvano",
+   "placar": "1-1",
+   "visitante": "Santo Antônio",
+   "code": "2A1E0CD05A49D62724F81BADEDF81877",
+   "nota": "[Jorginho 83 | Ciro 26]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-22",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "DCC3822F08DDAE19324E79869AD607BB",
+   "nota": "[Moreira 89]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-29",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "code": "DB14CF98AAC81DDB37B5F6861BD6734D",
+   "nota": "[Kosilek 10, Rogério 90 | Morango 53]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-06-29",
+   "mandante": "Desportiva",
+   "placar": "11-0",
+   "visitante": "São Silvano",
+   "code": "7A6CBEBA835A216338B438EF22F1E376",
+   "nota": "[Guará (3) 07, 37, 79, Evandro (2) 20, 52p, Deo 26, Arnaldo (2) 34, 60, Euci (2) 55, 83, Zé Pretinho 75 (contra)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-06",
+   "mandante": "Santo Antônio",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "1C280944E37886A7024F789708E69673",
+   "nota": "[Ciro 80]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1975-07-06",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Desportiva",
+   "code": "5F70A03491B3F8B926729EA0F803C812",
+   "nota": "[Rogério 19, Baiano 34]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-12",
+   "mandante": "Desportiva",
+   "placar": "3-0",
+   "visitante": "Santo Antônio",
+   "code": "D7F69398B094F26784A6363337DE82FD",
+   "nota": "[Sérgio (2) 04, 79, Guará 35]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-12",
+   "mandante": "São Silvano",
+   "placar": "0-4",
+   "visitante": "Rio Branco",
+   "code": "1643AE639F32C362AD0221015136868B",
+   "nota": "[Baiano 06, Kosilek (2) 19, 42, Carlinhos 47]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-16",
+   "mandante": "São Silvano",
+   "placar": "0-2",
+   "visitante": "Desportiva",
+   "code": "373D8E5E5B39BAF06D4C9FDCEE065567",
+   "nota": "[Zezinho 69, Juci 81]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-16",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "B9445720061ADFC4D6A5BAF2146D853A",
+   "nota": "[Moreira 27]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-20",
+   "mandante": "Santo Antônio",
+   "placar": "4-0",
+   "visitante": "São Silvano",
+   "code": "66D648411162D056365D8F248E176D54",
+   "nota": "[Ciro 01, Didi 07, Zé Mauro 72, Paulinho 81]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-20",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "FECEB756289D40DED9A42A2F2468CAA0",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-23",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Santo Antônio",
+   "code": "0DFF9E8B3F078BC5E73781B43DE7E376",
+   "nota": "[Kosilek 40]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-23",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "53A0B067DDE852DD01CFFAC0390B2641",
+   "nota": "[Paulo Roberto 40]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-27",
+   "mandante": "Vitória",
+   "placar": "4-0",
+   "visitante": "São Silvano",
+   "code": "66803D889E41028B408589074D25D299",
+   "nota": "[Morango 09, Russo 44, Luís Carlos 79, Moreira 85]"
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1975-07-27",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "602D7ED2BB56923604ACF8C9A25E1AB6",
+   "nota": "[Kosilek 90]"
+  },
+  {
+   "fase": "3º Turno - Desempate",
+   "data": "1975-07-30",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "code": "BCBE7600BF21F289C50BEEB08C53CE9A",
+   "nota": "[Kosilek 10]"
+  },
+  {
+   "fase": "Final",
+   "data": "1975-08-03",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Desportiva",
+   "code": "3193C284C7CD9811943DB6FBC899E834",
+   "nota": "[Rogério 32]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B032C8418051CB1AD55DC607CC99332C&lang=pt-br",
+ "campeao": "Rio Branco",
+ "vice": "Desportiva"
+}

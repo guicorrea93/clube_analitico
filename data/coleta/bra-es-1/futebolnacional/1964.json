@@ -1,0 +1,211 @@
+{
+ "jogos_registrados": "22",
+ "jogos_com_resultado": "22",
+ "gols": "78",
+ "completude": "56.05",
+ "artilheiro": null,
+ "observacoes": "A competição foi disputada em 1965. Pesquisa: Leandro Vieira Carlini, Gerson Rodrigues Fonte: Blog História do Futebol, Diário da Tarde(PR)",
+ "jogos": [
+  {
+   "fase": "Turno",
+   "data": "1965-01-26",
+   "mandante": "Desportiva",
+   "placar": "4-0",
+   "visitante": "Santos de Aribiri",
+   "code": "2CC027AC7C05739FE073FA1ECB01D9CC",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-01-31",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Desportiva",
+   "code": "F9658BECA8C039DEDCD6BB60BD03F332",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-02-13",
+   "mandante": "Estrela do Norte",
+   "placar": "3-3",
+   "visitante": "Desportiva",
+   "code": "F1BCAE9DB6096842A824F1F71BC34A91",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-02-21",
+   "mandante": "Desportiva",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "A188EA06C5504CF676AEE623FB2DD407",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-03-13",
+   "mandante": "Desportiva",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "code": "C06B9D8AB7C7E0147214CD23FBAAF794",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-03-20",
+   "mandante": "Desportiva",
+   "placar": "5-0",
+   "visitante": "AA São Silvano",
+   "code": "3DAC85B27461E02B37F2F6A942FAE608",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-03-27",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Desportiva",
+   "code": "032EC0350A6A95816C1B1C3845677477",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1965-04-04",
+   "mandante": "Vila Nova",
+   "placar": "1-2",
+   "visitante": "Desportiva",
+   "code": "DF9BB66A84C1AAA27247484C3470B77F",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-04-10",
+   "mandante": "Americano",
+   "placar": "1-2",
+   "visitante": "Estrela do Norte",
+   "code": "3F399371B8E2844F80B194C629D11151",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-04-10",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "996D291CBC8021238C3BA81165A7D125",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-04-11",
+   "mandante": "AA São Silvano",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "code": "A80DB88164E7B4D09E4BBD2B38AEB137",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-04-11",
+   "mandante": "Desportiva",
+   "placar": "1-3",
+   "visitante": "Santos de Aribiri",
+   "code": "D02FB00AEB80798FD82002691807FFB3",
+   "nota": "[Dúvida] [1-3 ou 0-1?]"
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-04-20",
+   "mandante": "Americano",
+   "placar": "0-3",
+   "visitante": "Desportiva",
+   "code": "FFF640AB9927E3CCB6BFC286710DDA89",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-05-02",
+   "mandante": "Estrela do Norte",
+   "placar": "1-4",
+   "visitante": "Desportiva",
+   "code": "A926AC66901135390FB575375F78B624",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-05-09",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Desportiva",
+   "code": "B65AE23BE61B2BAAFE55FEAACF4B66DD",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-05-12",
+   "mandante": "Desportiva",
+   "placar": "10-1",
+   "visitante": "Vila Nova",
+   "code": "50435D027B81B4D8EB67F5F4DD09591D",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-05-23",
+   "mandante": "Vitória",
+   "placar": "0-2",
+   "visitante": "Desportiva",
+   "code": "DD65FC4100271D68A2DA3700DB26B38F",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-05-29",
+   "mandante": "AA São Silvano",
+   "placar": "1-2",
+   "visitante": "Desportiva",
+   "code": "23662CBB9AF6D555C03E569D352641B4",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1965-06-06",
+   "mandante": "Desportiva",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "8A0D5109F973C8CB5737D0286D44AA55",
+   "nota": ""
+  },
+  {
+   "fase": "Returno - Jogo Extra",
+   "data": "1965-06-12",
+   "mandante": "Desportiva",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "75258FA90AED8B861A1C813EA4E1CD22",
+   "nota": "[Pro 1-1] [Pen 2-1]"
+  },
+  {
+   "fase": "Final",
+   "data": "1965-06-27",
+   "mandante": "Desportiva",
+   "placar": "3-1",
+   "visitante": "Rio Branco",
+   "code": "529C9E2EAB2C2029EDB5339319C202E6",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1965-07-04",
+   "mandante": "Rio Branco",
+   "placar": "2-3",
+   "visitante": "Desportiva",
+   "code": "52BA5685EE34072CFC8332EE035ECE59",
+   "nota": "[Desportiva campeã capixaba]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5739D50F1953584206867CBCEE53E2B2&lang=pt-br",
+ "campeao": "Desportiva",
+ "vice": "Rio Branco"
+}
