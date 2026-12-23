@@ -1,0 +1,16 @@
+{
+ "slug": "cpv-1",
+ "nome": "Campeonato Cabo-Verdiano",
+ "nome_curto": "Cabo-Verdiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CPV",
+ "pais_nome": "Cabo Verde",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Cabo-Verdiano",
+ "menu_painel": "Cabo Verde · 1ª divisão",
+ "do_painel": "do Campeonato Cabo-Verdiano",
+ "o_painel": "o Campeonato Cabo-Verdiano",
+ "observacao": "Campeonato nacional de Cabo Verde (a fase nacional, o torneio entre os campeões das ilhas) de 1976 a 2026, como a lista de campeões da RSSSF depois da independência e a federação: 45 campeões. A era colonial (1953 a 1974), 1975, 1978 (final não jogada), 1979, 1982, 1986 e 2020 e 2021 (canceladas) ficam de fora, e também os campeonatos das ilhas. Até 1998, só parte dos jogos (às vezes só a final)."
+}

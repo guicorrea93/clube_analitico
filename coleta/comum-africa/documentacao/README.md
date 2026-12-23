@@ -33,7 +33,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Togolês | 56 (1961–2025/26) | 36 | 3593 | 5 | 0 | 41 | 17 / 1 | não | e213ead4 | 0 | [tog-1](tog-1.md) |
 | Campeonato Nigerino | 56 (1966–2025/26) | 28 | 3808 | 0 | 0 | 46 | 21 / 0 | não | 6646090e | 0 | [nig-1](nig-1.md) |
 | Campeonato Essuatiniano | 51 (1971–2025/26) | 23 | 4322 | 2174 | 0 | 58 | 25 / 2 | não | aebb21fd | 0 | [swz-1](swz-1.md) |
-| Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | — | 0 | [bfa-1](bfa-1.md) |
+| Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | 18006a11 | 0 | [bfa-1](bfa-1.md) |
+| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | — | 0 | [cpv-1](cpv-1.md) |
 
 ## Pendências de todas as competições
 
@@ -185,6 +186,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **bfa-1:** 2004/05 com uma linha da tabela que não fecha (ASEC Koudougou, 2 gols contra a mais; a tabela não fecha nos gols); 2007/08 com as colunas de duas linhas trocadas (os pontos fecham com os jogos, e a classificação usa os jogos). Os rebaixamentos pela cota de cidade e pelos play-offs estão no SITUACAO_FIXA (o do USFRAN em 2005/06 sai da página de 2007). O ogol de 2025/26 diverge em boa parte do returno; o de 2021/22 e o de 2022/23 trocam o mando ou os clubes em jogos do turno e da última rodada.
 - **bfa-1:** Artilheiros com duas fontes em 7 anos (a RSSSF e a caixa do artigo fr; COD1-009; 2003/04 diverge); autores dos gols só em uns poucos jogos (2007/08 a 2009/10); cartões, nenhum.
 - **bfa-1:** Identidade a conferir: ASFA-Yennenga = Jeanne d'Arc; US Forces Armées = ASFAN = USFAN = AS Forces Armées; Rail Club du Kadiogo = ASRAN (1988/89); Bouloumpoukou FC = BPS; US Comoé = USM Banfora = o "USC Ouagadougou" de 1998/99; Bobo Sport = o "Bongo Sports" de 1997/98; o JCB de 1997/98 é o JC Boulkiende; AS Koupèla = AS Kouritenga; Commune FC = CF Ouagadougou; Majestic SC de Pô = Majestic SC de Saponé; Sanmatenga FC = SFC Kaya (o Espoirs de Sanmatenga separado); Stade Yatenga x US Yatenga (fusão, separados). Nomes com a cidade: AS Douanes de Ouagadougou e AS Police de Ouagadougou.
+- **cpv-1:** 1976 a 1997 pela fase nacional da página de cada temporada da RSSSF, com parte dos jogos: em vários anos só a final (1980, 1981, 1990, 1991, 1992), uma semifinal e a final (1987, 1993, 1997) ou poucos jogos (1983, 1985, 1988, 1989); 1977 sem página (só o campeão e o vice da lista); 1995 sem vice (o triangular final só tem um resultado). Fonte que resolveria: o arquivo da Federação Cabo-Verdiana de Futebol (fcf.cv) ou a imprensa (Inforpress, A Semana).
+- **cpv-1:** Decisões do Guilherme (23/12, opção A em todas): a era colonial (1952/53 a 1973/74) fora; só a fase nacional, sem os campeonatos das ilhas; ano civil; 1978 (final não jogada) fora; 2020 e 2021 (canceladas) fora; 1993 com a 2ª mão da final abandonada e a Académica do Sal campeã; quatro clubes distintos (Académica Operária, Sal-Rei FC, Académica do Sal e Académico do Aeroporto).
+- **cpv-1:** 2003 com uma divergência pequena (Batuque FC 1-1 Cutelinho FC: a tabela fecha com 0-0; a Wikipédia en copia os dois; sem terceira fonte); 1976 com o placar da volta da final (0-3) pela lista da RSSSF e pela Wikipédia en (a página só diz "lt"); 1994 com a classificação calculada (as tabelas da página são as da 2ª rodada).
+- **cpv-1:** Artilheiros com duas fontes em 10 anos (COD1-009; 2001, 2012, 2015 e 2018 só numa fonte); autores dos gols só em uns 250 gols (2001, 2005 e finais); cartões, nenhum.
+- **cpv-1:** Identidade a conferir: a "Académica [Santo Antão]" de 1997 = Académica do Porto Novo; Desportivo da Praia = GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = "Sanjoanense" de 2002; Juventude do Sal (1976, 1999, 2012). O ogol troca o mando em 13 jogos de 2010 a 2018 e em 2010 põe a "Académica Boa Vista" nos 7 jogos do Académico do Aeroporto.
 
 ## Próximas competições
 

@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -531,6 +531,26 @@ PENDENCIAS: dict[str, list[str]] = {
         "Kouritenga; Commune FC = CF Ouagadougou; Majestic SC de Pô = Majestic SC de Saponé; Sanmatenga FC = SFC Kaya"
         " (o Espoirs de Sanmatenga separado); Stade Yatenga x US Yatenga (fusão, separados). Nomes com a cidade: AS "
         "Douanes de Ouagadougou e AS Police de Ouagadougou.",
+    ],
+    "cpv-1": [
+        "1976 a 1997 pela fase nacional da página de cada temporada da RSSSF, com parte dos jogos: em vários anos só "
+        "a final (1980, 1981, 1990, 1991, 1992), uma semifinal e a final (1987, 1993, 1997) ou poucos jogos (1983, "
+        "1985, 1988, 1989); 1977 sem página (só o campeão e o vice da lista); 1995 sem vice (o triangular final só "
+        "tem um resultado). Fonte que resolveria: o arquivo da Federação Cabo-Verdiana de Futebol (fcf.cv) ou a "
+        "imprensa (Inforpress, A Semana).",
+        "Decisões do Guilherme (23/12, opção A em todas): a era colonial (1952/53 a 1973/74) fora; só a fase "
+        "nacional, sem os campeonatos das ilhas; ano civil; 1978 (final não jogada) fora; 2020 e 2021 (canceladas) "
+        "fora; 1993 com a 2ª mão da final abandonada e a Académica do Sal campeã; quatro clubes distintos (Académica "
+        "Operária, Sal-Rei FC, Académica do Sal e Académico do Aeroporto).",
+        "2003 com uma divergência pequena (Batuque FC 1-1 Cutelinho FC: a tabela fecha com 0-0; a Wikipédia en copia "
+        "os dois; sem terceira fonte); 1976 com o placar da volta da final (0-3) pela lista da RSSSF e pela Wikipédia"
+        " en (a página só diz \"lt\"); 1994 com a classificação calculada (as tabelas da página são as da 2ª rodada).",
+        "Artilheiros com duas fontes em 10 anos (COD1-009; 2001, 2012, 2015 e 2018 só numa fonte); autores dos gols "
+        "só em uns 250 gols (2001, 2005 e finais); cartões, nenhum.",
+        "Identidade a conferir: a \"Académica [Santo Antão]\" de 1997 = Académica do Porto Novo; Desportivo da Praia = "
+        "GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = \"Sanjoanense\" de 2002; "
+        "Juventude do Sal (1976, 1999, 2012). O ogol troca o mando em 13 jogos de 2010 a 2018 e em 2010 põe a "
+        "\"Académica Boa Vista\" nos 7 jogos do Académico do Aeroporto.",
     ],
 }
 

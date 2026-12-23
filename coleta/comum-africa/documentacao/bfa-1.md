@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5502 (5451 com placar); **gols:** 10282; **gols com autor:** 189 (2%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 7 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 450 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 18006a11.
 - **Observação da competição:** Campeonato nacional de Burkina Faso (Alto Volta até 1984; Championnat National, Première Division, Ligue 1) de 1960/61 a 2025/26, como a lista de campeões da RSSSF: 63 campeões e a 2019/20, abandonada pela Covid-19, sem campeão. 1981 e 1982 não tiveram campeonato; a era colonial (1956/57) fica de fora. Até 1997 quase só o campeão (e a tabela de alguns anos).
 
 ## 2. Edições, fontes e regras

@@ -1967,3 +1967,53 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Burkina Faso (BFA).
+
+## Recado de fim de coleta — cpv-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `cpv-1` (Campeonato Cabo-Verdiano), 45 edições de 1976 a 2026, todas com campeão; 989 jogos
+   (todos da RSSSF; 7 decididos fora de campo, 8 só com o vencedor, 1 W.O., 5 não jogados, 1 anulado, 3 abandonados, 4
+   empates sem placar); 2.526 gols, 252 com autor; 0 cartões; 68 clubes, todos novos; artilheiros em 10 anos (os de duas
+   fontes, como no COD1-009). Fontes: RSSSF (lista de campeões depois da independência, com o vice; a fase nacional das
+   páginas de temporada de 1976 a 2026: até 1998 só parte dos jogos, às vezes só a final; 1977 sem página), ogol (Liga
+   Cabo Verde: os jogos de 2009 a 2026, para conferir; 585 casados), Wikipédia (a lista de campeões e finalistas do artigo
+   en, a de artilheiros do en, artigos de temporada en de 1999 a 2023 como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Cabo Verde (cpv-1): 45 edições, 989 jogos`).
+3. **Teste de carga:** `cpv-1: 45 edições, 989 jogos, 68 clubes novos -> OK` (numa cópia do banco base).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `cpv-1`; **país novo: CPV (Cabo Verde, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas em ano civil** (1976 ... 2026; a lista da RSSSF usa duas metades, "1975/76" = 1976); não há edição de
+     1975, 1978, 1979, 1982, 1986, 2020 nem 2021;
+   - **2 pontos por vitória até 1996**, 3 de 1997 em diante (1997 só tem mata-mata);
+   - é só a **fase nacional** (o torneio entre os campeões das ilhas): até 1993 mata-mata (às vezes só a final), de 1994 a
+     1999 grupos e final ou triangular final, 2001 e 2002 turno único, 2003 a 2016 dois grupos + semifinais e final, 2017
+     a 2024 três grupos de 4, 2025 e 2026 grupo único de 6 rodadas (sem todos contra todos) + semifinais e final;
+   - **17 edições com "jogos incompletos"** (1976 a 1997); 1977 sem jogos (só o campeão e o vice); 1995 sem vice (o
+     triangular final só tem um resultado);
+   - a coluna `regiao` dos clubes é a ilha;
+   - 2003 (Cutelinho desclassificado na semifinal) e 2017 (Mindelense desclassificado na semifinal, W.O. para o
+     Ultramarina): os jogos especiais estão no pacote com a observação.
+5. **Decisões tomadas:** escopo e as decisões do Guilherme (23/12, opção A em todas): a era colonial fora, só a fase
+   nacional, rótulo em ano civil, 1978 fora, 1976 a 1998 com os jogos que a RSSSF tem, 1993 com a 2ª mão da final
+   abandonada (2-2) e a Académica do Sal campeã, quatro clubes distintos (Académica Operária, Sal-Rei FC, Académica do Sal,
+   Académico do Aeroporto). Identidade pela ilha que a RSSSF põe entre colchetes; "Académica" sozinha pela tabela da
+   página (1999 e 2000 a Operária, 2001 a do Sal); a "Académica [Santo Antão]" de 1997 = Académica do Porto Novo;
+   Desportivo da Praia = GDC Praia; Desportivo Ribeira Brava = CD/GD Ribeira Brava; Os Sanjoanenses = "Sanjoanense"
+   (2002); Juventude do Sal = "Juventude" (1976) = "FC Juventude" (2012); separados os dois Beira-Mar (Ribeira Grande,
+   2006; Tarrafal, 2015) e os dois Benfica (Santa Cruz, 2011; Brava, 2026). Nomes com a cidade por colisão com outros
+   pacotes: "Barreirense do Maio" (por-1) e "CS Marítimo do Porto Novo" (ven-1). 1976: o 0-3 da volta da final pela lista
+   da RSSSF e pela Wikipédia en (a página só diz "lt"); 1994: as tabelas da página (depois da 2ª rodada) ficam fora e a
+   classificação é calculada. Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** a maior parte dos jogos de 1976 a 1998 (a RSSSF só tem as finais ou parte das fases;
+   1977 nenhum; as semifinais de 1988 e dois jogos de 1995 e três de 1996 sem resultado; as idas das finais de 1989 e
+   1991); fonte que resolveria: o arquivo da Federação Cabo-Verdiana de Futebol (fcf.cv tem uma página por ano, com a
+   final) ou a imprensa (Inforpress, A Semana, Expresso das Ilhas); quase todos os autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 1976 (o placar da volta da final, da lista); 1984 (um jogo sem resultado e
+   três só com o vencedor); 1994 (classificação calculada); 1995 (triangular sem vice); 2003 (Batuque 1-1 Cutelinho: a
+   tabela fecha com 0-0); 2010 (o ogol põe a "Académica Boa Vista" nos 7 jogos do Académico do Aeroporto); 2017 (a
+   semifinal Ultramarina x Mindelense); a identidade das Académicas (Operária x Sal-Rei FC; do Sal x Académico do
+   Aeroporto; a de Santo Antão de 1997), do Desportivo Ribeira Brava, de Os Sanjoanenses e da Juventude do Sal.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Cabo Verde (CPV).

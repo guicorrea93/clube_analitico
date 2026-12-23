@@ -1,0 +1,253 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1980-0001,Botafogo de São Filipe,Ramiro,,,normal,RSSSF
+1980-0001,Botafogo de São Filipe,Balalam,,,normal,RSSSF
+1980-0001,CS Mindelense,Ducha,,,normal,RSSSF
+1981-0002,CS Mindelense,Cadino,5,,normal,RSSSF
+1981-0002,CS Mindelense,Baessa,31,,normal,RSSSF
+1983-0004,Académica Operária,Chana,59,,normal,RSSSF
+1983-0004,Académica Operária,Djonsa,73,,normal,RSSSF
+1985-0004,Sporting da Praia,Hopffer,,,normal,RSSSF
+1985-0004,Sporting da Praia,Mocho,,,normal,RSSSF
+1987-0002,Boavista da Praia,Nelito,,,normal,RSSSF
+1987-0002,Boavista da Praia,Mino,,,normal,RSSSF
+1987-0002,Boavista da Praia,Júlio,,,normal,RSSSF
+1987-0002,SC Atlético,Bongolón,,,normal,RSSSF
+1988-0004,Sporting da Praia,Martin,,,normal,RSSSF
+1990-0002,CS Mindelense,Gute,,,normal,RSSSF
+1991-0001,Sporting da Praia,Isaias,,,contra,RSSSF
+1992-0002,CD Travadores,Tchoriss,,,normal,RSSSF
+1992-0002,CS Mindelense,Rui Aranha,1,,normal,RSSSF
+1993-0001,Académica do Sal,Lúcio,,,normal,RSSSF
+1993-0001,Académica do Sal,Zé di Letcha,,,normal,RSSSF
+1993-0002,Académica do Sal,Guto,,,normal,RSSSF
+1994-0013,CD Travadores,Né,,,normal,RSSSF
+1994-0013,CD Travadores,Tony,,,normal,RSSSF
+1994-0013,SC Atlético,Ima,,,normal,RSSSF
+1994-0014,CD Travadores,Zé di Loja,,,normal,RSSSF
+1994-0014,CD Travadores,Tony,,,normal,RSSSF
+1997-0004,CS Mindelense,Punês,,,normal,RSSSF
+1997-0004,Sporting da Praia,Sconja,,,normal,RSSSF
+2000-0009,FC Derby,Colega,45,,normal,RSSSF
+2000-0009,Académica Operária,Eli,31,,normal,RSSSF
+2000-0010,FC Derby,Ica,70,,normal,RSSSF
+2001-0001,Onze Unidos,Odaír,83,,normal,RSSSF
+2001-0002,Nô Pintcha,Chi,39,,normal,RSSSF
+2001-0002,Solpontense,Didino,35,,normal,RSSSF
+2001-0002,Solpontense,Pedro,58,,normal,RSSSF
+2001-0002,Solpontense,Pedro,76,,normal,RSSSF
+2001-0003,Académica do Sal,Mendes,,,normal,RSSSF
+2001-0003,Académica do Sal,Pitcha,,,normal,RSSSF
+2001-0004,Botafogo de São Filipe,Natalin,82,,penalti,RSSSF
+2001-0004,Onze Unidos,Djote,9,,contra,RSSSF
+2001-0006,FC Ultramarina,Netcha,,,normal,RSSSF
+2001-0006,Nô Pintcha,Lu,,,normal,RSSSF
+2001-0008,FC Derby,Bafa,20,,normal,RSSSF
+2001-0008,FC Derby,Riu Boaventura,68,,normal,RSSSF
+2001-0009,Académica do Sal,Lúcio,56,,normal,RSSSF
+2001-0010,Onze Unidos,Doli,,,normal,RSSSF
+2001-0010,Onze Unidos,Cruz,78,,normal,RSSSF
+2001-0010,Académica do Sal,Cunitcha,,,normal,RSSSF
+2001-0012,FC Derby,Bafa,13,,normal,RSSSF
+2001-0012,FC Derby,Di,64,,normal,RSSSF
+2001-0012,Solpontense,Titino,51,,normal,RSSSF
+2001-0012,Solpontense,Didi,60,,normal,RSSSF
+2001-0013,FC Ultramarina,Lando,9,,normal,RSSSF
+2001-0013,FC Derby,Bafa,,,normal,RSSSF
+2001-0013,FC Derby,Pumba,,,normal,RSSSF
+2001-0014,Solpontense,Didi,28,,penalti,RSSSF
+2001-0014,Solpontense,Aníbal,90,,normal,RSSSF
+2001-0014,Botafogo de São Filipe,Tupala,30,,normal,RSSSF
+2001-0014,Botafogo de São Filipe,Yekini,45,,normal,RSSSF
+2001-0020,Onze Unidos,Brito,3,,normal,RSSSF
+2003-0030,FC Ultramarina,Páscoa,5,,normal,RSSSF
+2003-0030,Académico do Aeroporto,Pu,10,,normal,RSSSF
+2003-0030,Académico do Aeroporto,Pu,32,,normal,RSSSF
+2003-0030,Académico do Aeroporto,Nhuca,53,,normal,RSSSF
+2003-0031,Académico do Aeroporto,Dixa,,,normal,RSSSF
+2003-0031,Académico do Aeroporto,Dixa,,,normal,RSSSF
+2003-0031,Académico do Aeroporto,Dixa,,,normal,RSSSF
+2003-0031,FC Ultramarina,Vítor,,,normal,RSSSF
+2003-0031,FC Ultramarina,Vítor,,,normal,RSSSF
+2004-0030,Sal-Rei FC,Kai,37,,normal,RSSSF
+2004-0030,Sal-Rei FC,Ravs,83,,normal,RSSSF
+2004-0031,Sal-Rei FC,Ravs,68,,normal,RSSSF
+2004-0031,Académica da Praia,Décio,6,,normal,RSSSF
+2004-0031,Académica da Praia,Yuri,93,,normal,RSSSF
+2005-0002,Sal-Rei FC,Romy,,,normal,RSSSF
+2005-0003,Flor Jovem da Calheta,Rivaldo,,,normal,RSSSF
+2005-0003,Académica do Sal,Beto,,,normal,RSSSF
+2005-0003,Académica do Sal,Niuca,,,normal,RSSSF
+2005-0005,Académica do Porto Novo,Nanak,47,,normal,RSSSF
+2005-0005,Académica do Porto Novo,Dimanda,63,,normal,RSSSF
+2005-0005,Académica do Porto Novo,Bak,82,,normal,RSSSF
+2005-0005,SC Morabeza,Roberto,38,,normal,RSSSF
+2005-0006,Sporting da Praia,João di Lélé,80,,normal,RSSSF
+2005-0006,Sporting da Praia,Zé di Tchetcha,85,,normal,RSSSF
+2005-0007,Paulense,Paulo,29,,penalti,RSSSF
+2005-0007,Paulense,Eduino,45,1,normal,RSSSF
+2005-0007,Académica do Fogo,Keven,34,,normal,RSSSF
+2005-0007,Académica do Fogo,Yekeni,37,,penalti,RSSSF
+2005-0008,Académica do Sal,Bento,74,,normal,RSSSF
+2005-0008,Desportivo Ribeira Brava,Clayton,48,,normal,RSSSF
+2005-0009,Sal-Rei FC,Romy,45,,normal,RSSSF
+2005-0009,Sal-Rei FC,Raste,71,,normal,RSSSF
+2005-0009,Sal-Rei FC,Tuga,73,,normal,RSSSF
+2005-0009,Flor Jovem da Calheta,Nivaldo,67,,penalti,RSSSF
+2005-0010,FC Derby,Bate,3,,normal,RSSSF
+2005-0010,FC Derby,Bate,15,,normal,RSSSF
+2005-0010,FC Derby,Bate,68,,normal,RSSSF
+2005-0010,FC Derby,Neu,11,,normal,RSSSF
+2005-0010,FC Derby,Kelly,27,,normal,RSSSF
+2005-0010,FC Derby,Kelly,51,,normal,RSSSF
+2005-0010,FC Derby,Kelly,54,,normal,RSSSF
+2005-0010,FC Derby,Amadeu,42,,normal,RSSSF
+2005-0010,FC Derby,Kuki,74,,normal,RSSSF
+2005-0010,FC Derby,Kuki,80,,normal,RSSSF
+2005-0010,Académica do Porto Novo,Tusuk,83,,normal,RSSSF
+2005-0011,Onze Unidos,Baiaia,27,,normal,RSSSF
+2005-0011,Onze Unidos,Ailton,29,,normal,RSSSF
+2005-0011,Onze Unidos,Neca,,,normal,RSSSF
+2005-0011,Onze Unidos,Odair,,,normal,RSSSF
+2005-0011,Onze Unidos,Baiaia,,,normal,RSSSF
+2005-0011,Desportivo Estância Baixo,Sassá,43,,normal,RSSSF
+2005-0012,SC Morabeza,Carlitos,71,,normal,RSSSF
+2005-0012,Sporting da Praia,Zé de Tchetcha,1,,normal,RSSSF
+2005-0012,Sporting da Praia,Zé de Tchetcha,18,,normal,RSSSF
+2005-0012,Sporting da Praia,Zé de Tchetcha,41,,penalti,RSSSF
+2005-0012,Sporting da Praia,João de Lelé,69,,normal,RSSSF
+2005-0012,Sporting da Praia,João de Lelé,90,1,normal,RSSSF
+2005-0012,Sporting da Praia,Di I,71,,normal,RSSSF
+2005-0013,Paulense,Ary,39,,normal,RSSSF
+2005-0013,Académica do Sal,Bento,56,,penalti,RSSSF
+2005-0013,Académica do Sal,Hermes,90,3,normal,RSSSF
+2005-0014,Desportivo Ribeira Brava,Dane,41,,normal,RSSSF
+2005-0014,Desportivo Ribeira Brava,Dane,89,,normal,RSSSF
+2005-0014,Sal-Rei FC,Raff,18,,normal,RSSSF
+2005-0014,Sal-Rei FC,Romy,42,,normal,RSSSF
+2005-0015,Académica do Fogo,Tozim,4,,normal,RSSSF
+2005-0015,Académica do Fogo,Tozim,36,,normal,RSSSF
+2005-0015,Académica do Fogo,Yekiny,16,,normal,RSSSF
+2005-0015,Académica do Fogo,Yekiny,65,,normal,RSSSF
+2005-0015,Académica do Fogo,Adérito,28,,normal,RSSSF
+2005-0015,Académica do Fogo,Keven,80,,normal,RSSSF
+2005-0015,Flor Jovem da Calheta,Nivaldo,85,,normal,RSSSF
+2005-0017,Desportivo Estância Baixo,Ramy,22,,normal,RSSSF
+2005-0017,Desportivo Estância Baixo,Sassá,70,,normal,RSSSF
+2005-0017,Desportivo Estância Baixo,Sassá,74,,normal,RSSSF
+2005-0017,SC Morabeza,Carlitos,52,,normal,RSSSF
+2005-0017,SC Morabeza,Pedrito,69,,normal,RSSSF
+2005-0018,Sporting da Praia,João de Lelé,46,,normal,RSSSF
+2005-0018,Sporting da Praia,Zé di Tchetcha,68,,penalti,RSSSF
+2005-0019,Académica do Sal,Queita,80,,normal,RSSSF
+2005-0019,Académica do Sal,Bento,90,,penalti,RSSSF
+2005-0019,Académica do Sal,Bento,90,9,normal,RSSSF
+2005-0020,Sal-Rei FC,Romy,,,normal,RSSSF
+2005-0020,Sal-Rei FC,Silvino,,,normal,RSSSF
+2005-0020,Paulense,Totone,,,normal,RSSSF
+2005-0021,Flor Jovem da Calheta,Rivaldo,38,,penalti,RSSSF
+2005-0021,Desportivo Ribeira Brava,Nixon,85,,normal,RSSSF
+2005-0022,Onze Unidos,Nema,,,normal,RSSSF
+2005-0022,Onze Unidos,Djassy,,,normal,RSSSF
+2005-0022,Onze Unidos,Ailton,,,normal,RSSSF
+2005-0022,Académica do Porto Novo,Adilson,,,normal,RSSSF
+2005-0023,Sporting da Praia,Di II,10,,normal,RSSSF
+2005-0023,Sporting da Praia,Di II,35,,normal,RSSSF
+2005-0023,Sporting da Praia,Zé di Tchetcha,19,,normal,RSSSF
+2005-0023,Sporting da Praia,Zé di Tchetcha,43,,normal,RSSSF
+2005-0023,Sporting da Praia,Zé di Tchetcha,47,,normal,RSSSF
+2005-0023,Sporting da Praia,Zé di Tchetcha,63,,normal,RSSSF
+2005-0023,Sporting da Praia,Zé di Tchetcha,68,,normal,RSSSF
+2005-0023,Sporting da Praia,Quiroga,55,,normal,RSSSF
+2005-0023,Sporting da Praia,Quiroga,70,,normal,RSSSF
+2005-0023,Sporting da Praia,Quiroga,88,,normal,RSSSF
+2005-0023,Sporting da Praia,Di I,77,,normal,RSSSF
+2005-0023,Sporting da Praia,Dio,83,,normal,RSSSF
+2005-0023,Sporting da Praia,João di Lelé,86,,normal,RSSSF
+2005-0025,Académica do Sal,Bento,34,,normal,RSSSF
+2005-0025,Académica do Sal,Bento,67,,normal,RSSSF
+2005-0025,Sal-Rei FC,Caxarama,9,,normal,RSSSF
+2005-0026,Académica do Fogo,Yekiny,50,,normal,RSSSF
+2005-0026,Académica do Fogo,Yekiny,65,,normal,RSSSF
+2005-0029,Sporting da Praia,João Tigana,60,,normal,RSSSF
+2005-0029,FC Derby,Pati,54,,normal,RSSSF
+2005-0030,Académica do Porto Novo,Di Golon,,,normal,RSSSF
+2005-0030,Académica do Porto Novo,Dimanda,,,normal,RSSSF
+2005-0030,Académica do Porto Novo,Dimanda,,,normal,RSSSF
+2005-0030,Académica do Porto Novo,Bak,,,normal,RSSSF
+2005-0030,Desportivo Estância Baixo,Nuno,,,normal,RSSSF
+2005-0030,Desportivo Estância Baixo,Deky,,,normal,RSSSF
+2005-0032,FC Derby,Neu,12,,normal,RSSSF
+2005-0032,FC Derby,Amadeu,29,,normal,RSSSF
+2005-0032,FC Derby,Pate,78,,penalti,RSSSF
+2005-0032,FC Derby,Bafa,81,,normal,RSSSF
+2005-0032,Académica do Sal,Bento,34,,normal,RSSSF
+2005-0033,Sporting da Praia,Zé di Tchetcha,,,normal,RSSSF
+2005-0033,Sporting da Praia,Zé di Tchetcha,,,normal,RSSSF
+2005-0033,Sporting da Praia,Zé di Tchetcha,,,normal,RSSSF
+2005-0033,Sporting da Praia,João di Lele,,,normal,RSSSF
+2005-0033,Sporting da Praia,Gerson,,,normal,RSSSF
+2005-0033,Sporting da Praia,Di II,,,normal,RSSSF
+2005-0033,Sal-Rei FC,Ravs,,,normal,RSSSF
+2005-0035,Sporting da Praia,Di I,43,,normal,RSSSF
+2005-0035,FC Derby,Kely,56,,normal,RSSSF
+2005-0036,FC Derby,Paty,15,,normal,RSSSF
+2005-0036,FC Derby,Paty,48,,normal,RSSSF
+2005-0036,FC Derby,Tubola,41,,normal,RSSSF
+2005-0036,FC Derby,Djica,80,,normal,RSSSF
+2005-0036,Sporting da Praia,Kula,85,,contra,RSSSF
+2005-0036,Sporting da Praia,Dí I,87,,normal,RSSSF
+2005-0036,Sporting da Praia,Zé di Tchetcha,90,,normal,RSSSF
+2006-0030,Sporting da Praia,Gerson,3,,normal,RSSSF
+2006-0031,Sporting da Praia,Dário,43,,penalti,RSSSF
+2006-0031,Sporting da Praia,Quiroga,90,,normal,RSSSF
+2006-0031,Académico do Aeroporto,Mendes,62,,normal,RSSSF
+2006-0031,Académico do Aeroporto,Hernâni,90,3,normal,RSSSF
+2007-0036,Académica do Mindelo,Kelly,70,,normal,RSSSF
+2007-0036,Sporting da Praia,Dário,90,,penalti,RSSSF
+2008-0035,FC Derby,Nélson,36,,normal,RSSSF
+2008-0036,Sporting da Praia,Zé di Tchetcha,1,,normal,RSSSF
+2008-0036,Sporting da Praia,Zé di Tchetcha,21,,normal,RSSSF
+2008-0036,Sporting da Praia,Platini,64,,normal,RSSSF
+2009-0035,Sporting da Praia,Nuna,48,,normal,RSSSF
+2009-0035,Sporting da Praia,Nuna,52,,normal,RSSSF
+2009-0036,Académica da Praia,Body,40,,normal,RSSSF
+2009-0036,Sporting da Praia,Nuna,49,,normal,RSSSF
+2010-0001,Batuque FC,Delmiro,73,,normal,RSSSF
+2010-0001,Batuque FC,Day,78,,normal,RSSSF
+2010-0004,Sporting da Praia,Theodore,11,,normal,RSSSF
+2010-0004,Sporting da Praia,Tom,31,,normal,RSSSF
+2010-0004,Sporting da Praia,Tom,47,,normal,RSSSF
+2010-0004,Sporting da Praia,Gamarra,45,,normal,RSSSF
+2010-0004,Sporting da Praia,Félix,87,,normal,RSSSF
+2010-0004,Barreirense do Maio,Tatino,48,,normal,RSSSF
+2010-0004,Barreirense do Maio,Tó,51,,normal,RSSSF
+2011-0030,CS Mindelense,Adelino,58,,normal,RSSSF
+2014-0036,CS Mindelense,Lalo,36,,contra,RSSSF
+2014-0036,CS Mindelense,Sidney,82,,normal,RSSSF
+2014-0036,Académica do Fogo,Victor,29,,normal,RSSSF
+2016-0035,Académica do Porto Novo,Scholot,89,,normal,RSSSF
+2016-0036,CS Mindelense,Djinkély,38,,normal,RSSSF
+2017-0043,FC Ultramarina,Patchico,89,,penalti,RSSSF
+2017-0043,Sporting da Praia,Blasse,,,normal,RSSSF
+2017-0043,Sporting da Praia,Panduru,,,normal,RSSSF
+2017-0044,Sporting da Praia,Nido,10,,normal,RSSSF
+2017-0044,Sporting da Praia,Sunday,67,,normal,RSSSF
+2017-0044,Sporting da Praia,Sunday,70,,normal,RSSSF
+2017-0044,FC Ultramarina,Adyr,55,,penalti,RSSSF
+2017-0044,FC Ultramarina,Augusto,72,,normal,RSSSF
+2018-0041,Académica da Praia,Ró,112,,normal,RSSSF
+2018-0041,Académica da Praia,Mike,119,,normal,RSSSF
+2019-0041,CS Mindelense,Pibip,53,,normal,RSSSF
+2019-0041,CS Mindelense,Papalele,57,,normal,RSSSF
+2019-0041,CS Mindelense,Papalele,87,,normal,RSSSF
+2019-0041,GD Oásis Atlântico,Katxupa,49,,normal,RSSSF
+2022-0041,Académica do Mindelo,Tchukim,76,,normal,RSSSF
+2023-0041,GD Palmeira,Latche,89,,normal,RSSSF
+2023-0041,Académica do Mindelo,Aí,48,,normal,RSSSF
+2024-0041,Boavista da Praia,Sunday Matthew,20,,normal,RSSSF
+2024-0041,Boavista da Praia,"Ianique Tavares ""Stopira""",83,,normal,RSSSF
+2024-0041,FC Derby,"Evandro Monteiro ""Chibinho""",64,,contra,RSSSF
+2026-0041,GD Palmeira,Tatau,6,,normal,RSSSF
+2026-0041,GD Palmeira,Kichon,90,6,normal,RSSSF
+2026-0041,CS Mindelense,Biss,45,3,normal,RSSSF
+2026-0041,CS Mindelense,Erick,65,,normal,RSSSF

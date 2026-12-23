@@ -103,7 +103,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` | pronto |
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` | pronto |
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` | pronto |
-| 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` |  |
+| 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` | pronto |
 | 30 | — | 85 | Benin (BEN) | `ben-1` |  |
 | 31 | — | 87 | Gabão (GAB) | `gab-1` |  |
 | 32 | — | 105 | Comores (COM) | `com-1` |  |
@@ -159,7 +159,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `tog-1` Togolês | 56 (1961–2025/26) | 3.593 | 41 | "Coleta Togo (tog-1)..." (23/12; teste OK) | sim (23/12) |
 | `nig-1` Nigerino | 56 (1966–2025/26) | 3.808 | 46 | "Coleta Níger (nig-1)..." (23/12; teste OK) | sim (23/12) |
 | `swz-1` Essuatiniano | 51 (1971–2025/26) | 4.322 | 58 | "Coleta Essuatíni (swz-1)..." (23/12; teste OK) | sim (23/12) |
-| `bfa-1` Burquinense | 64 (1960/61–2025/26) | 5.502 | 48 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `bfa-1` Burquinense | 64 (1960/61–2025/26) | 5.502 | 48 | "Coleta Burkina Faso (bfa-1)..." (23/12; teste OK) | sim (23/12) |
+| `cpv-1` Cabo-Verdiano | 45 (1976–2026) | 989 | 68 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -237,7 +238,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13o. `bfa-1` (Burkina Faso): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 1960/61 a
     2025/26, 64 edições: 63 campeões e a 2019/20 sem campeão. Ficam fora 1956/57, 1981, 1982 e 2026/27; os rótulos
     seguem a temporada real das páginas da RSSSF; 2011/12 entra com os grupos e a Super Division. Pacote pronto em 23/12
-    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (18006a11).
+13p. `cpv-1` (Cabo Verde): escopo aprovado pelo Guilherme em 23/12 (1976 a 2026, 45 edições, todas com campeão; opção A
+    em todas as decisões: a era colonial, 1978, 2020 e 2021 fora; só a fase nacional, sem os campeonatos das ilhas; ano
+    civil). Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
+    com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -495,6 +500,39 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Cabo Verde (`cpv-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a fase nacional do
+  campeonato (o torneio entre os campeões das ilhas) desde a independência, como a lista da RSSSF
+  (`tablesk/kaapvchamp.html`, "after independence": 45 títulos) e a federação (fcf.cv, palmarés desde 1976): 45 edições,
+  de 1976 a 2026, todas com campeão. Rótulo em ano civil (a lista usa duas metades: "1975/76" = 1976; "1990/00" é erro de
+  digitação de 1999/00, a de 2000: `ROTULO_LISTA`). Fora: a era colonial (1952/53 a 1973/74) e os títulos não oficiais de
+  1938/39 a 1950; 1975, 1979, 1982 e 1986 (sem disputa); 1978 (final nacional não jogada, "not awarded"); 2020 e 2021
+  (canceladas sem jogos); 2026/27 (em andamento); os campeonatos das ilhas, a Taça Nacional, a Supertaça e os torneios.
+- **Decisões do Guilherme (23/12, opção A em todas):** a era colonial fica de fora; só a fase nacional; ano civil; 1978
+  fora; 1976 a 1998 com os jogos que a RSSSF tem; 1993 com a 2ª mão da final abandonada a 2-2 (entra como "abd"; o placar
+  da interrupção fica no jogo) e a Académica do Sal campeã; Académica Operária, Sal-Rei FC, Académica do Sal e Académico
+  do Aeroporto são quatro clubes.
+- Trechos pela seção da página (`ler_rsssf.secao` e `FIM_SEMPRE`: começa no último "Campeonato Nacional" / "National
+  Championship" dos 45 primeiros; 1997 e 1998 depois da frase "Championship played out ..."; acaba nos campeonatos das
+  ilhas, na Taça ou num torneio). 1977 sem página (só o campeão e o vice: `SO_CAMPEAO`). 17 anos com só parte dos jogos
+  (`incompleta`, 1976 a 1997); 1995 sem vice (`SEM_VICE` no `importar.py`); as tabelas de 1994 (depois da 2ª rodada) fora
+  (`TABELAS_FORA`). 2 pontos por vitória até 1996; 3 de 1997 em diante. A regra das outras ligas "tabela com até 60%
+  dos jogos é parcial" fica desligada no `conferir.py` (os grupos têm 5 ou 6 jogos e os finalistas jogam mais 4).
+- Casos especiais (`explicacoes.py`): 1976 (o 0-3 da volta da final pela lista e pela Wikipédia en: `CORRIGE`); 2003 (a
+  semifinal do Cutelinho, abandonada e dada 0-3: `CORRIGE`; Batuque 1-1 Cutelinho diverge da tabela, sem 3ª fonte);
+  2017 (semifinal Ultramarina x Mindelense: ida não jogada com o 0-3 revogado, volta anulada, W.O. de 13/8 pelo
+  `CORRIGE`, "[tba]" pelo `CONSERTA_TEXTO`).
+- Identidade pela ilha que a RSSSF põe entre colchetes (vira parênteses no `linhas()`; ver `clubes_cpv.py`); "Académica"
+  sozinha por edição (`Edicao.nomes`). Nomes com a cidade por colisão: "Barreirense do Maio" e "CS Marítimo do Porto
+  Novo".
+- ogol ("Liga Cabo Verde", `ogol.com.br/competicao/liga-cabo-verde/762`; o seletor vem da página da competição): as
+  edições de 1976 a 2026 pelo ano civil, mas só com jogos de 2009 em diante. Troca o mando em 13 jogos (o
+  `outras_fontes.ogol` os tira do casamento e o relatório os lista); em 2010 põe a "Académica Boa Vista" nos 7 jogos do
+  Académico do Aeroporto (sem par); 11 placares diferentes (fica a RSSSF, que fecha com as tabelas). Wikipédia: a lista
+  de campeões e finalistas do artigo en "Cape Verdean Football Championship" (2ª fonte do campeão: bate em 45; a linha de
+  2026 vem com o rótulo "2025", vale o ano do link), os artigos de temporada en de 1999 a 2023 (3ª fonte da tabela) e a
+  "List of Cape Verdean league top scorers" (artilheiros com duas fontes em 10 anos).
 
 **Burkina Faso (`bfa-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12):** o campeonato nacional desde a independência (Alto Volta
@@ -1115,6 +1153,20 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Cabo Verde):**
+- Cada página de temporada traz a fase nacional e, depois, os campeonatos das ilhas, a Taça e outros torneios: a fase
+  nacional começa em "Campeonato Nacional" (de 2010 em diante o título se repete no índice do topo: vale o último dos 45
+  primeiros), "National Championship" (2000 a 2002) ou "Cape Verde National Championship" (1999); 1997 e 1998 não têm
+  título (começa depois da frase "Championship played out in a tournament between the champions of the nine islands").
+  Acaba em "Islands Championships", "Island Competitions", "Taça ...", "Torneio ..." ou "About this document".
+- A ilha vem entre colchetes depois do nome ("Académica [Sal]", "CS Mindelense [São Vicente]", "[Santo Antão North Zone]",
+  "[S. Vicente]", e "[Sal)" com erro na lista): `linhas()` a troca por parênteses, porque o `_separa_b` do leitor comum a
+  tomava por nota do jogo e as tabelas com a ilha depois dos números não eram lidas.
+- "1t" é o "lt" digitado com o número 1 (1995); "draw" (1998) é empate sem placar; "Poule A" (2003) vira "Group A";
+  "Académico 83" no fim do nome quebrava a linha da tabela (2015); "[3-0, awarded" com vírgula (2002); ida e volta na
+  mesma linha ("0-0 1-1", "--- ---") em 1988 e 1997; "[2-2 abd]" e "[0-0, abd aet ...]" dão o placar do abandono; a
+  escalação na linha de baixo dos autores (finais de 2018, 2023 e 2026) era juntada aos autores e sai.
 
 **RSSSF (Burkina Faso):**
 - A lista é `tablesb/burkfchamp.html`, pelo ano do fim, e liga todas as páginas de temporada. As páginas são `burkf61`,
