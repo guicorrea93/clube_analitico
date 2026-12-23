@@ -1,0 +1,16 @@
+{
+ "slug": "lao-1",
+ "nome": "Campeonato Laosiano",
+ "nome_curto": "Laosiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "LAO",
+ "pais_nome": "Laos",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Laosiano",
+ "menu_painel": "Laos · 1ª divisão",
+ "do_painel": "do Campeonato Laosiano",
+ "o_painel": "o Campeonato Laosiano",
+ "observacao": "a lista de campeões da RSSSF inteira, de 1990 a 2025/26 (L-League, Lao League, Lao Premier League e Lao League 1); de 1990 a 2003 só o campeão ou dados parciais (em 1993, 1995 e 1997 dois campeões, D-07); 2021 sem campeão (abandonada); 1999 e 2009 sem edição"
+}

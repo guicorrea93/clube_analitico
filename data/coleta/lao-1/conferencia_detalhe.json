@@ -1,0 +1,629 @@
+[
+{
+"temporada": "1990",
+"difs": [],
+"obs": [
+"só o campeão (a RSSSF não tem a página do ano)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1991",
+"difs": [],
+"obs": [
+"só o campeão e o vice (RSSSF laos91: \"Champions: Lao Army\", \"Runners-Up: Public Health Ministry (best ever league finish)\")"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1992",
+"difs": [],
+"obs": [
+"só o campeão (a RSSSF não tem a página do ano)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1993",
+"difs": [],
+"obs": [
+"dois torneios no ano (D-07, decisão do Guilherme de 23/12/2026): o Lao Army ganhou o de Vientiane e o Savannakhet (a seleção da província) o outro, jogado em Thakhek; a RSSSF: \"the tournaments won 1993 by Savannakhet and 1995 by Pakse were held without Vientiane teams, who were excluded, and apparently organised a second championship\"",
+"só os dois campeões (a RSSSF não tem a página do ano)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só os dois campeões, de dois torneios no ano (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1994",
+"difs": [],
+"obs": [
+"só o campeão (a RSSSF não tem a página do ano)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1995",
+"difs": [],
+"obs": [
+"dois torneios no ano (D-07, decisão do Guilherme de 23/12/2026): o Education Team ganhou o de Vientiane e o Pakse (a seleção da cidade) o outro, sem os times de Vientiane, que foram excluídos (RSSSF)",
+"só os dois campeões (a RSSSF não tem a página do ano)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só os dois campeões, de dois torneios no ano (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1996",
+"difs": [],
+"obs": [
+"só o campeão (RSSSF laos96: \"Champions: Lao Army\")"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1997",
+"difs": [],
+"obs": [
+"dois torneios no ano (D-07, decisão do Guilherme de 23/12/2026): o Lao Army ganhou o de Vientiane, que a RSSSF diz ter sido \"the first official championship, played by 4 teams from Vientiane and 4 from the provinces\"; o Sayaboury (a seleção da província) ganhou o outro, jogado em Luang Prabang",
+"só os dois campeões (a RSSSF não tem a página do ano)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só os dois campeões, de dois torneios no ano (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "1998",
+"difs": [],
+"obs": [
+"a RSSSF não sabe se o título do Khammouan Province Team foi de liga (\"unclear whether league championship\"); entra como na lista (decisão do Guilherme de 23/12/2026, (3)); o Public Health Ministry deixou a liga, onde estava sem interrupção desde pelo menos 1982",
+"só o campeão (RSSSF laos98)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "2000",
+"difs": [],
+"obs": [
+"o campeão da lista é o vencedor dos 6º Jogos Nacionais (Vientiane, novembro de 2000), \"Vientiane Municipality bt Champassak Province\" na final, sem o placar; pode não ser a liga (decisão do Guilherme de 23/12/2026, (3)); a RSSSF diz ainda que o National Bank jogou a A-Division (campeão não conhecido) e ganhou o \"National Trophy\" (\"presumably a cup competition, maybe the league title\")",
+"só o campeão e o vice, sem o placar da final"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem a tabela)"
+},
+{
+"temporada": "2001",
+"difs": [],
+"obs": [
+"a National Club Championship de 2001 (o campeão da lista é o Banks, que ganhou a final de 22/03): dois grupos (Pool 1: Banks, Interior Ministry, Luang Prabang Province, Education Ministry e Army; Pool 2: Champassak Province, Vientiane Municipality, Industry Ministry, Khammuan Province e Savannakhet Province), dos quais a RSSSF só tem os dois primeiros de cada, sem números; semifinais \"Banks bt Vientiance Municipality\" e \"Ministry of the Interior bt Champassak Province\", sem o placar; a \"Championship League 2001\" de outubro a dezembro (grupos de 4, sem resultados; \"National Bank apparently finished second\") fica fora",
+"sem placar na RSSSF, fora dos jogos: Bank of Laos \"bt\" Vientiane Municipality",
+"sem placar na RSSSF, fora dos jogos: Ministry of the Interior \"bt\" Champasak Province",
+"sem placar na RSSSF, fora dos jogos: Champasak Province \"lt\" Vientiane Municipality"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "só o pódio e a final (a RSSSF não tem os números dos grupos)"
+},
+{
+"temporada": "2002",
+"difs": [],
+"obs": [
+"a RSSSF só tem 3 jogos com placar da \"L League (First Division) 2002\", o campeão e o vice; não há tabela",
+"sem placar na RSSSF, fora dos jogos: Yotha \"bt\" Vientiane Municipality ([date?])",
+"sem placar na RSSSF, fora dos jogos: Ministry of Information and Culture \"-\" Lao Army (2002-11-09)",
+"sem placar na RSSSF, fora dos jogos: Vientiane Municipality \"lt\" Yotha (2002-11-09)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" National University of Laos (2002-11-20)",
+"sem placar na RSSSF, fora dos jogos: Yotha \"-\" Ministry of the Interior (2002-11-20)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (sem a tabela final: só o campeão e o vice e parte dos jogos)"
+},
+{
+"temporada": "2003",
+"difs": [],
+"obs": [
+"a RSSSF tem 11 jogos (rodadas 1, 2, 5? e a última, 7?) e a tabela depois da 2ª rodada (em tabelas_publicadas); a classificação final só tem o campeão; caíram o National Radio (hoje Ministry of Information and Culture) e o Education Ministry",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Lao Army (2003-05-11)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (sem a tabela final: só o campeão e parte dos jogos)"
+},
+{
+"temporada": "2004",
+"difs": [
+"matriz da Wikipédia Bank of Laos 1-5 Lao Police sem igual na RSSSF (3-2)",
+"matriz da Wikipédia Bank of Laos 1-1 Public Health Ministry sem igual na RSSSF (1-0)",
+"matriz da Wikipédia Lao Army 1-0 Bank of Laos sem igual na RSSSF (4-1)",
+"matriz da Wikipédia Lao Army 0-4 Yotha sem igual na RSSSF (1-5)",
+"matriz da Wikipédia Lao-American College 7-1 Public Health Ministry sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia National University of Laos 0-1 Kanlagna sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia National University of Laos 0-3 Lao-American College sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia National University of Laos 1-0 Lao Police sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia Public Health Ministry 1-1 Lao Army sem igual na RSSSF (1-2)",
+"matriz da Wikipédia Public Health Ministry 1-2 National University of Laos sem igual na RSSSF (1-1)",
+"matriz da Wikipédia Vientiane FC 0-3 Lao Army sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia Vientiane FC 1-6 National University of Laos sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia Vientiane FC 3-0 Public Health Ministry sem igual na RSSSF (par sem jogo)",
+"matriz da Wikipédia Yotha 4-2 Net-Tech sem igual na RSSSF (6-1)",
+"matriz da Wikipédia Yotha 3-0 Public Health Ministry sem igual na RSSSF (par sem jogo)"
+],
+"obs": [
+"11 clubes, dois turnos (o National Radio desistiu antes do começo); o Thongkahnkham South perdeu a repescagem para o Na Video FC (3-2)",
+"a matriz de resultados do artigo da Wikipédia tem 15 casas diferentes da RSSSF e não fecha com a tabela do próprio artigo (que é a da RSSSF, igual nos 11 clubes): fica a RSSSF; o Bank 3-0 National University de 16/06 tem a nota \"earlier reported 2-3; awarded?\" (com o 3-0 a tabela fecha)",
+"a lista da RSSSF põe o mesmo clube na frente nos jogos de 8 pares, e nenhuma outra fonte dá o mando (Kanlagna x ?; Lao Army x ?; Lao Police x ?; Lao-American College x ?; National University of Laos x ?; Public Health Ministry x ?; Public Health Ministry x ?; Public Health Ministry x ?): fica a ordem da RSSSF",
+"correção na página da RSSSF: a nota \"[earlier reported 2-3; awarded?]\" do Bank 3-0 National University (16/06) continua na linha de baixo, na coluna da direita do Public Health Ministry 0-1 National Public Security: juntada na linha do jogo a que pertence"
+],
+"conf": {
+"matriz Wikipédia": {
+"iguais": 95,
+"casas": 110,
+"sem_igual": 15
+},
+"Wikipédia": 11
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes"
+},
+{
+"temporada": "2005",
+"difs": [
+"tabela RSSSF x Wikipédia, Bank of Laos: (20, 9, 6, 5, 35, 16) x (20, 9, 6, 5, 16, 33)"
+],
+"obs": [
+"11 clubes, dois turnos; a RSSSF anota entre colchetes os gols da tabela do site do Kanlagna FC, que dão \"a total goal difference of +5\" (National Public Security 41-25, Lao-American College 47-18, No. 8 Road Construction 9-68); 8 resultados (7 de 6 a 14/06 e um sem data) são inferidos pela RSSSF (\"Inferred Results\"); o Prime Minister's Office ganhou a repescagem do Trio FC (sem placar)",
+"nenhuma outra fonte tem os jogos; a tabela da Wikipédia (copiada da RSSSF) troca os gols do Bank (16-33; a RSSSF 35-16, que os jogos confirmam)",
+"a lista da RSSSF põe o mesmo clube na frente nos jogos de 28 pares, e nenhuma outra fonte dá o mando (Bank of Laos x ?; Bank of Laos x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; National University of Laos x ?; National University of Laos x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?): fica a ordem da RSSSF",
+"correção na página da RSSSF: a nota do jogo dado National University awd Na Video (13/02, \"[awarded 0-3, University dns]\") continua na linha de baixo, na coluna da direita do Vientiane FC 2-2 MCTPC: juntada na linha do jogo dado"
+],
+"conf": {
+"Wikipédia": 10
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [
+"12 clubes (a lista \"(Known) Participants\" da RSSSF: Vientiane FC, MCTPC, Ministry of Public Security, Lao-American College, Army, Bank, National University, Lao Journalists' Association, Vilakone, Kavin College, Prime Minister's Office e Vientiane Province); a RSSSF só tem 9 jogos com placar; o Prime Minister's Office desistiu por volta de 18/05; caiu o Vilakone; a classificação final só tem o campeão",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Yotha (2005-10-01)",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Lao-American College (2005-10-01)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Bank of Laos (2005-10-02)",
+"sem placar na RSSSF, fora dos jogos: Ministry of Information and Culture \"-\" National University of Laos (2005-10-02)",
+"sem placar na RSSSF, fora dos jogos: Ministry of Information and Culture \"-\" Kavin College ([Nov 5 or 12?])",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Vientiane FC ([Nov 6 or 13?])",
+"sem placar na RSSSF, fora dos jogos: (desconhecido) \"bt\" Lao Police ([Nov 5,6])",
+"sem placar na RSSSF, fora dos jogos: (desconhecido) \"bt\" Prime Minister's Office ([Nov 5,6])",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Lao-American College ([Jan 14?])",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Prime Minister's Office (2006-01-22)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Lao-American College (2006-04-27)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Kavin College (2006-04-29)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Lao Army (2006-06-07)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (sem a tabela final: só o campeão e parte dos jogos)"
+},
+{
+"temporada": "2006/07",
+"difs": [],
+"obs": [
+"10 clubes no começo; o Kavin College e a Vientiane Province desistiram ou foram excluídos (\"the league is played with 8 clubs\"); a RSSSF só tem 13 jogos com placar, o topo da tabela depois de 11 e de 12 rodadas (o Lao-American College campeão, o Vientiane FC em 2º, 7 pontos atrás, com duas rodadas por jogar) e os dois últimos da tabela final (Ministry of Public Security 7º, à repescagem, e National University 8º, \"Relegated\", em tabelas_publicadas; \"possibly not held as top level extended to 10 clubs\")",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"-\" Kavin College (2006-12-09)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Bank of Laos (2006-12-09)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" National University of Laos (2006-12-10)",
+"sem placar na RSSSF, fora dos jogos: Yotha \"-\" Vientiane Province (2006-12-10)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Lao Army (2007-03-24)",
+"sem placar na RSSSF, fora dos jogos: Yotha \"-\" Bank of Laos (2007-03-24)",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"bt\" Lao Police (2007-03-25)",
+"sem placar na RSSSF, fora dos jogos: Ministry of Information and Culture \"bt\" National University of Laos (2007-03-25)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (sem a tabela final: só o campeão e parte dos jogos)"
+},
+{
+"temporada": "2008",
+"difs": [],
+"obs": [
+"a \"League 2008\" (página \"Laos 2007/08\" da RSSSF), de janeiro a junho de 2008, com 10 clubes; a RSSSF só tem 11 jogos com placar (3 deles da 2ª rodada sem o adversário certo, \"MIC/Ezra\", fora) e a tabela depois da 3ª rodada (em tabelas_publicadas); a classificação final só tem o campeão (\"Army\", o Lao Army, decisão do Guilherme de 23/12/2026)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"1-0\" MIC/Ezra ([Jan 12,13])",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"1-0\" Banks/MIC/Ezra ([Jan 12,13])",
+"sem placar na RSSSF, fora dos jogos: Moon the Night \"1-0\" Banks/MIC/Ezra ([Jan 12,13])",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Ministry of Information and Culture (2008-01-20)",
+"sem placar na RSSSF, fora dos jogos: Moon the Night \"-\" National University of Laos ([tba])",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Yotha (2008-06-15)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (sem a tabela final: só o campeão e parte dos jogos)"
+},
+{
+"temporada": "2010",
+"difs": [],
+"obs": [
+"8 clubes, dois turnos (14 rodadas); a RSSSF tem as rodadas 1 a 4, um jogo da 5ª e um da 14ª, a tabela de 28/05 depois de 10 rodadas (\"2 mores losses than wins; total goal difference +10\", em tabelas_publicadas) e a ordem final (\"Final Ranking\") com os números só do campeão (14 jogos, 9-2-3, 29 pontos, sem os gols); caiu o City Copy Centre",
+"sem placar na RSSSF, fora dos jogos: Ezra \"-\" Yotha (2010-03-27)",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" City Copy Centre (2010-03-27)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Bank of Laos (2010-03-28)",
+"sem placar na RSSSF, fora dos jogos: Ezra \"-\" Lao Police (2010-04-03)",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"-\" Yotha (2010-04-03)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" City Copy Centre (2010-04-04)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Bank of Laos (2010-04-04)",
+"sem placar na RSSSF, fora dos jogos: Bank of Laos \"-\" City Copy Centre (2010-04-10)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Yotha (2010-04-10)",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"-\" Lao Police (2010-04-11)",
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Ezra (2010-04-11)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes (só a ordem final, os números do campeão e parte dos jogos)"
+},
+{
+"temporada": "2011",
+"difs": [],
+"obs": [
+"10 clubes, dois turnos; a RSSSF tem a tabela final sem os gols (só o saldo do Ezra, +55, e do Army, +36, empatados em pontos) e 11 jogos com placar",
+"sem placar na RSSSF, fora dos jogos: Bank of Laos \"-\" Vientiane FC (2011-03-26)",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Lao-American College (2011-03-26)",
+"sem placar na RSSSF, fora dos jogos: Lanexang United \"-\" Lao Army (2011-03-27)",
+"sem placar na RSSSF, fora dos jogos: Eastern Star (Laos) \"-\" Yotha (2011-03-27)",
+"sem placar na RSSSF, fora dos jogos: Bank of Laos \"-\" Lanexang United (2011-04-02)",
+"sem placar na RSSSF, fora dos jogos: Yotha \"-\" Vientiane FC (2011-04-02)",
+"sem placar na RSSSF, fora dos jogos: Eastern Star (Laos) \"-\" Lao Army (2011-04-03)",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"-\" Pheuanphatthana (2011-04-03)",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Lao Army (2011-05-01)",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Ezra",
+"sem placar na RSSSF, fora dos jogos: Lao-American College \"-\" Yotha (2011-06-18)",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Vientiane FC (2011-06-18)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes (tabela sem os gols e parte dos jogos)"
+},
+{
+"temporada": "2012",
+"difs": [],
+"obs": [
+"10 clubes, dois turnos; a RSSSF tem a tabela final publicada (\"Reported Final Table\", \"total goal difference -12\") e só 8 jogos"
+],
+"conf": {
+"Wikipédia": 10
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes (jogos incompletos)"
+},
+{
+"temporada": "2013",
+"difs": [
+"2013-06-12 Hoang Anh Attapeu 6-2 Eastern Star (Laos) (ogol 2-1)",
+"2013-06-12 Lao Police 19-3 Pheuanphatthana (ogol 10-0)"
+],
+"obs": [
+"o ogol dá Hoang Anh Attapeu 2-1 Eastern Star (a RSSSF 6-2) e Lao Police 10-0 Pheuanphatthana (a RSSSF 19-3), os dois em 12/06; com os placares da RSSSF a tabela dela fecha; fica a RSSSF",
+"SHB Vientiane 1-0 Hoang Anh Attapeu (2013-05-05): mando do ogol (a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par)"
+],
+"conf": {
+"ogol": {
+"iguais": 53,
+"diferentes": 2,
+"mando_trocado": 1,
+"datas_diferentes": 2,
+"sem_par": 0,
+"jogos_ogol": 56
+},
+"Wikipédia": 8
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2014",
+"difs": [
+"2014-03-09 FC Chanthabouly 2-1 SHB Vientiane (ogol 4-1)",
+"2014-04-27 Savan United 1-3 FC Chanthabouly (ogol 3-1)",
+"2014-05-03 Yotha 1-5 SHB Vientiane (ogol 0-5)",
+"2014-05-11 Lanexang United 5-1 Yotha (ogol 5-0)",
+"2014-05-11 SHB Vientiane 4-1 Savan United (ogol 4-0)",
+"2014-06-01 FC Chanthabouly 2-0 Lao Police (ogol 0-2)",
+"tabela RSSSF x Wikipédia, Lao Police: (18, 10, 3, 5, 45, 24) x (18, 10, 3, 5, 45, 25)",
+"tabela RSSSF x Wikipédia, Lanexang United: (18, 10, 3, 5, 28, 23) x (18, 10, 3, 5, 28, 22)",
+"tabela RSSSF x Wikipédia, Ezra: (18, 8, 3, 7, 30, 31) x (18, 8, 3, 7, 31, 31)",
+"tabela RSSSF x Wikipédia, Yotha: (18, 3, 1, 14, 28, 72) x (18, 3, 1, 14, 28, 73)"
+],
+"obs": [
+"o ogol dá outro placar em 6 jogos, não tem 2 e dá outras datas em 55 (quase sempre um dia antes); a tabela da Wikipédia tem um gol a mais ou a menos em 4 clubes; com os placares da RSSSF a tabela dela fecha; fica a RSSSF; o SHB Champasak x Hoang Anh Attapeu de 27/04 foi abandonado com 0-0 e jogado de novo em 08/05 (0-3, \"replay\")",
+"sem placar na RSSSF, fora dos jogos: SHB Vientiane \"abd\" Hoang Anh Attapeu (2014-04-27) [abandoned at 0-0]",
+"a lista da RSSSF põe o mesmo clube na frente nos jogos de 1 pares, e nenhuma outra fonte dá o mando (Hoang Anh Attapeu x ?): fica a ordem da RSSSF"
+],
+"conf": {
+"ogol": {
+"iguais": 81,
+"diferentes": 6,
+"mando_trocado": 1,
+"datas_diferentes": 55,
+"sem_par": 2,
+"jogos_ogol": 90
+},
+"Wikipédia": 6
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2015",
+"difs": [
+"2015-09-16 EDL 5-0 Ezra (ogol 3-0)",
+"2015-09-20 EDL 3-3 Hoang Anh Attapeu (ogol 0-4)",
+"2015-10-04 EDL 0-0 Savan United (ogol, com o mando trocado: Savan United 1-1 EDL)",
+"2015-10-18 Eastern Star (Laos) 0-0 Savan United (ogol 0-6)",
+"tabela RSSSF x Wikipédia, SHB Vientiane: (20, 13, 5, 2, 50, 23) x (20, 13, 5, 2, 51, 23)",
+"tabela RSSSF x Wikipédia, EDL: (20, 5, 9, 6, 30, 41) x (20, 5, 9, 6, 31, 42)"
+],
+"obs": [
+"o ogol dá ao IDSEA Champasak United o nome do SHB Vientiane (os 20 jogos dele e 4 do SHB ficam sem par) e outro placar em 3 jogos; a tabela da Wikipédia tem um gol a mais no SHB Vientiane e no EDL; com os placares da RSSSF a tabela dela fecha; fica a RSSSF; Lao Toyota e Lanexang United empataram em pontos (48), e o título foi pelo confronto direto (\"[2 1 1 0 3-1 4]\", RSSSF)",
+"Savan United 2-1 Eastern Star (Laos) (2015-05-24): mando do ogol (a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par)",
+"FC Chanthabouly 3-1 EDL (2015-06-24): mando do ogol (a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par)",
+"a lista da RSSSF põe o mesmo clube na frente nos jogos de 1 pares, e nenhuma outra fonte dá o mando (Lanexang United x ?): fica a ordem da RSSSF"
+],
+"conf": {
+"ogol": {
+"iguais": 77,
+"diferentes": 3,
+"mando_trocado": 6,
+"datas_diferentes": 6,
+"sem_par": 24,
+"jogos_ogol": 110
+},
+"Wikipédia": 9
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes"
+},
+{
+"temporada": "2016",
+"difs": [
+"tabela RSSSF x Wikipédia, Champasak Avenir: (26, 2, 8, 16, 19, 60) x (26, 2, 8, 16, 60, 83)"
+],
+"obs": [
+"o ogol não tem jogos; a tabela da Wikipédia dá 60-83 de gols ao IDSEA Champasak United (a RSSSF 19-60, que os jogos confirmam)"
+],
+"conf": {
+"Wikipédia": 13
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2017",
+"difs": [
+"tabela RSSSF x Wikipédia, FC Chanthabouly: (14, 12, 1, 1, 48, 12) x (14, 12, 1, 1, 46, 10)",
+"tabela RSSSF x Wikipédia, Vientiane United: (14, 3, 1, 10, 21, 39) x (14, 3, 1, 10, 21, 31)"
+],
+"obs": [
+"nove clubes, entre eles o campeão de 2016, Lanexang United, desistiram antes do começo pelo escândalo de manipulação de resultados; 8 clubes, dois turnos",
+"a tabela da Wikipédia dá 46-10 ao Lao Toyota e 21-31 ao Vientiane United (a RSSSF 48-12 e 21-39, que os jogos da RSSSF e do ogol confirmam); o Police x TIP Savan de 01/07 foi abandonado (\"at 1-1?\") e jogado de novo em 02/08 (3-2, \"replay\")",
+"sem placar na RSSSF, fora dos jogos: Lao Police \"abd\" TIP Savan (2017-07-01) [abandoned (at 1-1?) in second half]"
+],
+"conf": {
+"ogol": {
+"iguais": 54,
+"diferentes": 0,
+"mando_trocado": 2,
+"datas_diferentes": 0,
+"sem_par": 0,
+"jogos_ogol": 56
+},
+"Wikipédia": 6
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2018",
+"difs": [],
+"obs": [
+"o Luang Prabang United 2-2 Police (17/05, \"postponed from Mar 11 due to crash Police bus on way to Luang Prabang on Mar 8\", RSSSF) e o Lao Army 3-2 Police (09/05) o ogol dá em 10/03, sem par na conferência",
+"correção na página da RSSSF: a nota do Luang Prabang United 2-2 Police (17/05, adiado de 11/03) continua em duas linhas, a última na linha do título da 4ª rodada: juntada na linha do jogo"
+],
+"conf": {
+"ogol": {
+"iguais": 54,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 33,
+"sem_par": 2,
+"jogos_ogol": 56
+},
+"Wikipédia": 8
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2019",
+"difs": [],
+"obs": [
+"6 clubes, três turnos (15 rodadas)",
+"o Young Elephant x Lao Army de 17/08 foi interrompido pela chuva aos 81 minutos, com 3-1, e os 9 minutos restantes foram jogados em 18/08 (4-1, o placar final, como a RSSSF e o ogol); o ogol dá 4 jogos do Lao Toyota de março a maio, e a RSSSF de junho a julho (adiados, ao que parece), sem par na conferência",
+"sem placar na RSSSF, fora dos jogos: Young Elephant \"abd\" Lao Army (2019-08-17) [abandoned at 3-1 in 81']"
+],
+"conf": {
+"ogol": {
+"iguais": 41,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 11,
+"sem_par": 4,
+"jogos_ogol": 45
+},
+"matriz Wikipédia": {
+"iguais": 10,
+"casas": 10,
+"sem_igual": 0
+},
+"Wikipédia": 6
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 6 clubes, três turnos"
+},
+{
+"temporada": "2020",
+"difs": [],
+"obs": [],
+"conf": {
+"ogol": {
+"iguais": 42,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 17,
+"sem_par": 0,
+"jogos_ogol": 42
+},
+"matriz Wikipédia": {
+"iguais": 42,
+"casas": 42,
+"sem_igual": 0
+},
+"Wikipédia": 7
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 7 clubes"
+},
+{
+"temporada": "2021",
+"difs": [],
+"obs": [
+"abandonada pela covid-19 depois de 3 rodadas, sem campeão; a classificação é a tabela do abandono (\"Table at abandonment\", 6 jogos; 4 jogos da 3ª rodada não foram jogados)",
+"sem placar na RSSSF, fora dos jogos: FC Chanthabouly \"-\" Ezra ([not played])",
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Young Elephant ([not played])",
+"sem placar na RSSSF, fora dos jogos: Viengchanh \"-\" Ezra ([not played])",
+"sem placar na RSSSF, fora dos jogos: Young Elephant \"-\" FC Chanthabouly ([not played])"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 5 clubes (abandonada depois de 3 rodadas)"
+},
+{
+"temporada": "2022",
+"difs": [
+"tabela RSSSF x Wikipédia, Young Elephant: (18, 13, 5, 0, 44, 12) x (18, 13, 5, 0, 41, 9)",
+"tabela RSSSF x Wikipédia, Master 7: (18, 9, 6, 3, 36, 22) x (18, 9, 6, 3, 31, 17)",
+"tabela RSSSF x Wikipédia, Ezra: (18, 8, 5, 5, 28, 24) x (18, 8, 5, 5, 25, 21)",
+"tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 4, 9, 27, 31) x (18, 5, 4, 9, 21, 25)",
+"tabela RSSSF x Wikipédia, Lao Army: (18, 5, 4, 9, 19, 25) x (18, 5, 4, 9, 15, 21)",
+"tabela RSSSF x Wikipédia, Viengchanh: (18, 3, 6, 9, 20, 47) x (18, 3, 6, 9, 17, 44)",
+"tabela RSSSF x Wikipédia, Champasak Avenir: (18, 3, 4, 11, 23, 36) x (18, 3, 4, 11, 21, 34)"
+],
+"obs": [
+"7 clubes, três turnos (21 rodadas)",
+"o ogol não tem jogos; a tabela da Wikipédia (\"update=20 August 2022\") tem outros gols em todos os 7 clubes, com as mesmas vitórias, empates e derrotas; com os placares da RSSSF a tabela dela fecha; fica a RSSSF",
+"correção na página da RSSSF: o índice do topo da página escreve \"LFF Lao Ford Cup Cup 2022\" (\"Cup\" repetido) e o título da copa é \"LFF Lao Ford Cup 2022\": sem a correção, os jogos da copa entravam na liga",
+"correção na página da RSSSF: \"Rouund 17\" é a 17ª rodada"
+],
+"conf": {
+"Wikipédia": 0
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 7 clubes, três turnos"
+},
+{
+"temporada": "2023",
+"difs": [],
+"obs": [
+"correção na página da RSSSF: a 14ª rodada (a última) foi em 2 de julho, e não em 2 de abril (\"Round 14 [Apr 2]\"; com 2 de abril o Namtha United e o Champasak jogavam duas vezes no mesmo dia, também na 6ª rodada): o artigo da temporada na Wikipédia (\"Viengchanh 0–18 Luang Prabang (2 July 2023)\") e os do Luang Prabang FC e do Mazda GB (\"On 2 July 2023, Luang Prabang defeated Viengchanh FC 18–0\"); o ogol copia o 2 de abril"
+],
+"conf": {
+"ogol": {
+"iguais": 52,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 4,
+"jogos_ogol": 56
+},
+"Wikipédia": 8
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [
+"2024-09-21 Viengchanh 1-1 Lao Army (ogol 0-0)",
+"2024-10-02 Young Elephant 3-0 Champasak Avenir (ogol 0-0)",
+"2024-11-06 Namtha United 1-2 Luang Prabang FC (ogol 2-2)",
+"2024-10-05 Young Elephant 6-2 Lao Army (ogol 3-0)",
+"2024-10-20 Viengchanh 0-5 Master 7 (ogol 0-0)",
+"2024-11-03 Ezra 12-0 Viengchanh (ogol 0-12)",
+"2025-02-01 Viengchanh 1-6 Luang Prabang FC (ogol 1-2)",
+"2025-02-02 Young Elephant 0-1 Ezra (ogol 0-0)",
+"2025-02-08 Ezra 1-1 Master 7 (ogol 0-1)",
+"2025-02-08 Champasak Avenir 0-3 Young Elephant (ogol 0-0)",
+"tabela RSSSF x Wikipédia, Lao Army: (14, 5, 1, 8, 28, 38) x (14, 5, 1, 8, 27, 32)",
+"tabela RSSSF x Wikipédia, Namtha United: (14, 3, 3, 8, 23, 24) x (14, 3, 3, 8, 24, 30)"
+],
+"obs": [
+"o ogol dá outro placar em 10 jogos (6 deles 0-0, que parecem jogos sem o placar lançado, e o Ezra 12-0 Viengchanh de 03/11 invertido); a tabela da Wikipédia tem outros gols no Lao Army e no Namtha United; com os placares da RSSSF a tabela dela fecha; fica a RSSSF"
+],
+"conf": {
+"ogol": {
+"iguais": 46,
+"diferentes": 10,
+"mando_trocado": 0,
+"datas_diferentes": 0,
+"sem_par": 0,
+"jogos_ogol": 56
+},
+"Wikipédia": 6
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [
+"matriz da Wikipédia Master 7 1-2 Namtha United sem igual na RSSSF (0-2)",
+"tabela RSSSF x Wikipédia, Champasak Avenir: (18, 8, 4, 6, 34, 20) x (18, 8, 4, 6, 34, 19)",
+"tabela RSSSF x Wikipédia, Lao Army: (18, 8, 3, 7, 25, 32) x (18, 8, 3, 7, 24, 32)",
+"tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 5, 8, 26, 30) x (18, 5, 5, 8, 25, 30)",
+"tabela RSSSF x Wikipédia, Savannakhet FC: (18, 0, 1, 17, 10, 86) x (18, 0, 1, 17, 10, 85)"
+],
+"obs": [
+"o ogol não tem o Savannakhet FC 0-4 Lao Army de 14/02/2026; a matriz da Wikipédia dá Master 7 1-2 Namtha United (a RSSSF e o ogol 0-2); a tabela da Wikipédia tem um gol a mais ou a menos em 4 clubes; com os placares da RSSSF a tabela dela fecha; fica a RSSSF"
+],
+"conf": {
+"ogol": {
+"iguais": 89,
+"diferentes": 0,
+"mando_trocado": 0,
+"datas_diferentes": 5,
+"sem_par": 1,
+"jogos_ogol": 89
+},
+"matriz Wikipédia": {
+"iguais": 71,
+"casas": 72,
+"sem_igual": 1
+},
+"Wikipédia": 6
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+}
+]
