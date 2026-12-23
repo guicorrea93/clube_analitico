@@ -1,0 +1,16 @@
+{
+ "slug": "mya-1",
+ "nome": "Campeonato Birmanês",
+ "nome_curto": "Birmanês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MYA",
+ "pais_nome": "Mianmar",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Birmanês",
+ "menu_painel": "Mianmar · 1ª divisão",
+ "do_painel": "do Campeonato Birmanês",
+ "o_painel": "o Campeonato Birmanês",
+ "observacao": "a Premier League de Rangum (1995/96 a 2008/09, liga dos clubes dos ministérios, a 1ª divisão do país) e a Myanmar National League (2009/10 em diante, profissional); 2021 não foi disputada (o golpe militar); de 1995/96 a 2001/02 e em 2006/07 só o campeão"
+}

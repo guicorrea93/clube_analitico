@@ -1,0 +1,130 @@
+[
+{
+"id": 73476,
+"rotulo": "2009",
+"temporada": "2009/10",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 37741,
+"rotulo": "2010",
+"temporada": "2010",
+"jogos": 110,
+"primeira": "2010-03-13",
+"ultima": "2010-11-10"
+},
+{
+"id": 37739,
+"rotulo": "2011",
+"temporada": "2011",
+"jogos": 132,
+"primeira": "2011-01-15",
+"ultima": "2011-10-05"
+},
+{
+"id": 54589,
+"rotulo": "2012",
+"temporada": "2012",
+"jogos": 182,
+"primeira": "2012-01-07",
+"ultima": "2012-09-09"
+},
+{
+"id": 54587,
+"rotulo": "2013",
+"temporada": "2013",
+"jogos": 132,
+"primeira": "2013-01-05",
+"ultima": "2013-08-05"
+},
+{
+"id": 73459,
+"rotulo": "2014",
+"temporada": "2014",
+"jogos": 132,
+"primeira": "2014-02-01",
+"ultima": "2014-09-27"
+},
+{
+"id": 87555,
+"rotulo": "2015",
+"temporada": "2015",
+"jogos": 132,
+"primeira": "2015-01-10",
+"ultima": "2015-10-31"
+},
+{
+"id": 95574,
+"rotulo": "2016",
+"temporada": "2016",
+"jogos": 132,
+"primeira": "2016-01-09",
+"ultima": "2016-08-24"
+},
+{
+"id": 104855,
+"rotulo": "2017",
+"temporada": "2017",
+"jogos": 132,
+"primeira": "2017-01-14",
+"ultima": "2017-10-29"
+},
+{
+"id": 122393,
+"rotulo": "2018",
+"temporada": "2018",
+"jogos": 132,
+"primeira": "2018-01-11",
+"ultima": "2018-09-23"
+},
+{
+"id": 132316,
+"rotulo": "2019",
+"temporada": "2019",
+"jogos": 132,
+"primeira": "2019-01-12",
+"ultima": "2019-09-15"
+},
+{
+"id": 150893,
+"rotulo": "2020",
+"temporada": "2020",
+"jogos": 90,
+"primeira": "2020-01-10",
+"ultima": "2020-10-01"
+},
+{
+"id": 174006,
+"rotulo": "2022",
+"temporada": "2022",
+"jogos": 90,
+"primeira": "2022-06-25",
+"ultima": "2022-11-16"
+},
+{
+"id": 174007,
+"rotulo": "2024",
+"temporada": "2023",
+"jogos": 132,
+"primeira": "2023-02-21",
+"ultima": "2023-12-18"
+},
+{
+"id": 187500,
+"rotulo": "2025",
+"temporada": "2024/25",
+"jogos": 132,
+"primeira": "2024-07-06",
+"ultima": "2025-03-01"
+},
+{
+"id": 203732,
+"rotulo": "2025/26",
+"temporada": "2025/26",
+"jogos": 132,
+"primeira": "2025-08-15",
+"ultima": "2026-03-18"
+}
+]

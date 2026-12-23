@@ -1,0 +1,595 @@
+[
+{
+"temporada": "1995/96",
+"difs": [],
+"obs": [
+"a RSSSF e a Wikipédia (\"1996\") só têm o campeão"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1996/97",
+"difs": [],
+"obs": [
+"a RSSSF e a Wikipédia (\"1997\") só têm o campeão"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1997/98",
+"difs": [],
+"obs": [
+"a RSSSF e a Wikipédia (\"1998\") só têm o campeão (\"Champions 1998: Yangon City Development\")"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1998/99",
+"difs": [],
+"obs": [
+"a RSSSF e a Wikipédia (\"1999\") só têm o campeão"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1999/00",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final, sem os jogos (Wikipédia: \"2000\", a mesma tabela)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "2000/01",
+"difs": [],
+"obs": [
+"a RSSSF e a Wikipédia (\"2001\") só têm o campeão"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2001/02",
+"difs": [],
+"obs": [
+"a RSSSF só tem o campeão (\"Champions 2002\") e um jogo da fase eliminatória (\"Final match of elimination round\": Ministry of Finance and Revenue 3-2 Ministry of Forestry), que fica fora; a Wikipédia (\"2002\") só tem o campeão"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2002/03",
+"difs": [],
+"obs": [
+"a RSSSF tem a tabela final e 44 dos 91 jogos (\"Known Results\"), alguns com os autores; os 2 jogos do \"Infantry\", que não está na tabela, ficam fora (fontes.FORA_DA_TABELA); a Wikipédia (\"2003\") copia a tabela"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (jogos incompletos)"
+},
+{
+"temporada": "2003/04",
+"difs": [],
+"obs": [
+"a RSSSF tem a tabela final e só 7 jogos (a Wikipédia, \"2004\", copia a tabela)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (jogos incompletos)"
+},
+{
+"temporada": "2004/05",
+"difs": [],
+"obs": [
+"turno único com 16 clubes: a RSSSF tem a tabela de 15 (o Padamya Naga, = Ruby Dragon, sem os números: \"?\"; a nota \"12 more wins than losses, overall goal difference 48\" diz que ele teve 12 derrotas a mais que vitórias e saldo de -48) e 41 dos 120 jogos, de março a maio de 2005; os jogos de junho e julho de 2004 da página ficam fora (\"2004 matches probably not part of season\", fontes.ANTES); a Wikipédia (\"2005\") copia a tabela"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (jogos incompletos)"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [
+"turno único com 16 clubes, todos os 120 jogos com a data e a rodada (RSSSF); a Wikipédia (\"2006\") copia a tabela"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2006/07",
+"difs": [],
+"obs": [
+"a RSSSF só tem os 14 participantes e o campeão (\"Champions: Finance and Revenue [aka Customs]\"); a lista dos participantes marca o Kanbawza com \"(champions)\", que não bate com a lista de campeões da RSSSF nem com a Wikipédia (\"2007\": Finance and Revenue); o Ministry of Electric Power e o Ministry of Communications, Post and Telephone caíram"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes (só a lista dos clubes e o campeão)"
+},
+{
+"temporada": "2007/08",
+"difs": [],
+"obs": [
+"a tabela da RSSSF é incoerente e entra como publicada (decisão do Guilherme de 23/12/2026): os clubes têm de 9 a 13 jogos, o total de jogos é ímpar (151 participações), e a própria RSSSF avisa \"1 more win than loss; odd number of matches; total goal difference +1\"; o Ministry of Commerce aparece com 5 pontos a menos (\"[-5]\"); o campeão é o Finance and Revenue, como na lista de campeões",
+"Ministry of Commerce (Mianmar): -5 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "2008/09",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela de março (8 rodadas, \"Table (Mar)\", em tabelas_publicadas, com o Air Bagan com \"[-3?]\"), a ordem dos 5 primeiros da tabela final (\"Top Final Table\": a classificação) e 2 jogos da 1ª rodada; a Wikipédia (\"2009\") só tem o campeão"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (só a tabela de março, a ordem dos 5 primeiros da tabela final e 2 jogos)"
+},
+{
+"temporada": "2009/10",
+"difs": [],
+"obs": [
+"primeira temporada da Myanmar National League (a liga profissional, de setembro de 2009 a janeiro de 2010); a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 20 dos 28 pares, e não há outra fonte do mando (o ogol não tem os jogos; a Wikipédia não tem a matriz): fica o mando da lista"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes"
+},
+{
+"temporada": "2010",
+"difs": [
+"tabela RSSSF x Wikipédia, Yangon United: 20 11-6-3 44-12 x 20 11-6-3 44-13",
+"tabela RSSSF x Wikipédia, Southern Myanmar: 20 6-7-7 32-29 x 20 6-7-7 30-27",
+"tabela RSSSF x Wikipédia, Zwekapin United: 20 1-0-19 13-74 x 20 1-0-19 13-73"
+],
+"obs": [
+"a lista da RSSSF e o ogol põem o mesmo clube na frente nos dois jogos de 12 pares (11 no ogol, os mesmos), e a Wikipédia não tem a matriz: fica o mando da lista",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+109,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes"
+},
+{
+"temporada": "2011",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final; os jogos são os do ogol (o ogol põe o Yangon United em casa nos dois jogos com o Ayeyawady United, 29/05 e 28/09; sem outra fonte do mando)"
+],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2012",
+"difs": [
+"tabela RSSSF x Wikipédia, Zeyar Shwe Myay: 26 16-3-7 52-26 x 26 16-3-7 51-26",
+"tabela RSSSF x Wikipédia, Magwe: 26 12-7-7 39-21 x 26 12-8-6 39-21",
+"tabela RSSSF x Wikipédia, Mawyawadi: 26 1-5-20 8-74 x 26 1-6-19 8-74",
+"tabela RSSSF x Wikipédia, Chin United: 26 1-3-22 17-78 x 26 1-3-22 17-77"
+],
+"obs": [
+"a RSSSF só tem a tabela final; os jogos são os do ogol"
+],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2013",
+"difs": [
+"2013-05-04 Rakhine United 0-2 Shan United (ogol 0-3)",
+"2013-06-20 Hantharwady United 2-2 Magwe (Wikipédia 1-1)",
+"2013-07-23 Nay Pyi Taw 1-0 Rakhine United (Wikipédia 3-0)",
+"2013-08-04 Rakhine United 0-3 Ayeyawady United (Wikipédia 2-3)",
+"2013-08-05 Shan United 3-4 Hantharwady United (Wikipédia 4-3)",
+"2013-06-20 Hantharwady United 2-2 Magwe (caixa da Wikipédia 1-1)",
+"2013-07-23 Nay Pyi Taw 1-0 Rakhine United (caixa da Wikipédia 3-0)",
+"2013-08-04 Rakhine United 0-3 Ayeyawady United (caixa da Wikipédia 2-3)",
+"2013-08-05 Shan United 3-4 Hantharwady United (caixa da Wikipédia 4-3)",
+"tabela RSSSF x Wikipédia, Nay Pyi Taw: 22 12-6-4 34-21 x 22 12-6-4 36-21",
+"tabela RSSSF x Wikipédia, Shan United: 22 10-8-4 46-24 x 22 11-8-3 47-23",
+"tabela RSSSF x Wikipédia, Magwe: 22 7-11-4 32-27 x 22 7-11-4 31-26",
+"tabela RSSSF x Wikipédia, Ayeyawady United: 22 6-11-5 36-31 x 22 6-11-5 36-33",
+"tabela RSSSF x Wikipédia, Hantharwady United: 22 3-8-11 23-39 x 22 2-8-12 21-39",
+"tabela RSSSF x Wikipédia, Rakhine United: 22 2-5-15 21-46 x 22 2-5-15 23-48"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 117 jogo(s) pelas caixas de jogo do artigo da Wikipédia (333 gols)"
+],
+"conf": {
+"ogol": [
+131,
+1
+],
+"Wikipédia": [
+128,
+4
+],
+"caixas da Wikipédia": [
+126,
+4
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2014",
+"difs": [
+"2014-02-22 Zeyar Shwe Myay 2-1 Chinland (ogol 3-1)",
+"2014-08-27 Yadanarbon 2-0 Ayeyawady United (Wikipédia 1-0)",
+"tabela RSSSF x Wikipédia, Yadanarbon: 22 15-6-1 43-16 x 21 15-5-1 40-14",
+"tabela RSSSF x Wikipédia, Yangon United: 22 15-4-3 63-23 x 21 14-4-3 60-22",
+"tabela RSSSF x Wikipédia, Shan United: 22 12-4-6 37-27 x 21 11-4-6 35-27",
+"tabela RSSSF x Wikipédia, Magwe: 22 11-3-8 37-29 x 21 11-3-7 36-26",
+"tabela RSSSF x Wikipédia, Ayeyawady United: 22 10-6-6 41-34 x 21 9-6-6 37-30",
+"tabela RSSSF x Wikipédia, Nay Pyi Taw: 22 10-3-9 36-34 x 21 10-2-9 33-31",
+"tabela RSSSF x Wikipédia, Manaw Myay: 22 8-5-9 28-27 x 21 8-5-8 27-25",
+"tabela RSSSF x Wikipédia, Zeyar Shwe Myay: 22 7-5-10 36-47 x 21 7-4-10 33-44",
+"tabela RSSSF x Wikipédia, Zwekapin United: 22 6-6-10 34-31 x 21 6-6-9 34-29",
+"tabela RSSSF x Wikipédia, Chin United: 22 6-2-14 42-58 x 21 6-2-13 39-54",
+"tabela RSSSF x Wikipédia, Chinland: 22 3-4-15 15-46 x 21 2-4-15 13-45",
+"tabela RSSSF x Wikipédia, Southern Myanmar: 22 3-4-15 18-58 x 21 3-3-15 16-56"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"autores dos gols de 108 jogo(s) pelas caixas de jogo do artigo da Wikipédia (353 gols)",
+"correção na página da RSSSF: rodada 20 (14/09/2014): a RSSSF dá \"GFA 0-1 Magwe\", o mesmo mando e o mesmo placar do jogo da rodada 8 (23/03); a caixa de jogo da Wikipédia e o ogol dão Magwe 1-0 GFA, e a tabela da RSSSF fecha igual"
+],
+"conf": {
+"ogol": [
+131,
+1
+],
+"Wikipédia": [
+125,
+1
+],
+"caixas da Wikipédia": [
+119,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2015",
+"difs": [
+"2015-10-21 Zeyar Shwe Myay 1-1 Yadanarbon (ogol 3-1)",
+"2015-10-31 Ayeyawady United 2-2 Zeyar Shwe Myay (ogol 3-2)",
+"2015-10-31 Yadanarbon 3-0 Manaw Myay (ogol 2-0)",
+"2015-03-08 Nay Pyi Taw 2-1 Chin United (Wikipédia 2-0)",
+"2015-03-08 Nay Pyi Taw 2-1 Chin United (caixa da Wikipédia 2-0)",
+"2015-07-05 Magwe 2-1 Shan United (caixa da Wikipédia 2-0)",
+"tabela RSSSF x Wikipédia, Yangon United: 22 17-3-2 61-28 x 22 17-3-2 61-27",
+"tabela RSSSF x Wikipédia, Manaw Myay: 22 5-4-13 21-41 x 22 5-5-12 21-41"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 42 jogo(s) pelas caixas de jogo do artigo da Wikipédia (152 gols)"
+],
+"conf": {
+"ogol": [
+129,
+3
+],
+"Wikipédia": [
+127,
+1
+],
+"caixas da Wikipédia": [
+125,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2016",
+"difs": [
+"2016-01-16 Zwekapin United 2-3 City Yangon (ogol 1-3)",
+"2016-06-26 Hantharwady United 3-2 Chin United (ogol 2-2)",
+"2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay (ogol 2-1)",
+"2016-01-31 Zeyar Shwe Myay 0-0 Shan United (Wikipédia 1-1)",
+"2016-06-12 Zeyar Shwe Myay 5-0 Chin United (Wikipédia 4-0)",
+"2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay (Wikipédia 2-1)",
+"2016-08-21 Rakhine United 2-2 Zeyar Shwe Myay (Wikipédia 1-2)",
+"2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay (caixa da Wikipédia 2-1)",
+"2016-08-21 Rakhine United 2-2 Zeyar Shwe Myay (caixa da Wikipédia 1-2)",
+"tabela RSSSF x Wikipédia, Yadanarbon: 22 17-3-2 52-18 x 22 17-3-2 52-12",
+"tabela RSSSF x Wikipédia, Ayeyawady United: 22 10-7-5 40-29 x 22 10-7-5 39-29",
+"tabela RSSSF x Wikipédia, Zeyar Shwe Myay: 22 9-7-6 29-24 x 21 10-6-5 29-20",
+"tabela RSSSF x Wikipédia, Rakhine United: 22 3-9-10 19-29 x 22 3-8-11 18-29",
+"tabela RSSSF x Wikipédia, City Yangon: 22 1-4-17 19-59 x 21 1-4-16 19-59"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 114 jogo(s) pelas caixas de jogo do artigo da Wikipédia (339 gols)"
+],
+"conf": {
+"ogol": [
+129,
+3
+],
+"Wikipédia": [
+126,
+4
+],
+"caixas da Wikipédia": [
+127,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2017",
+"difs": [
+"tabela RSSSF x Wikipédia, Rakhine United: 22 9-7-6 25-26 x 22 9-7-6 25-25",
+"tabela RSSSF x Wikipédia, Southern Myanmar: 22 5-8-9 19-25 x 22 5-8-9 19-24",
+"tabela RSSSF x Wikipédia, Hantharwady United: 22 5-8-9 30-38 x 22 5-8-9 30-37"
+],
+"obs": [
+"o Nay Pyi Taw abandonou a liga no 2º turno: os 5 jogos que faltavam dele foram dados ao adversário por 3-0 (RSSSF: \"awarded 0-3, Nay Pyi Taw forfeited\"); o GFA x Yadanarbon também foi dado (0-3)",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 108 jogo(s) pelas caixas de jogo do artigo da Wikipédia (306 gols)"
+],
+"conf": {
+"ogol": [
+124,
+0
+],
+"Wikipédia": [
+126,
+0
+],
+"caixas da Wikipédia": [
+125,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2018",
+"difs": [
+"2018-03-04 Zwekapin United 3-2 Sagaing United (ogol 1-0)",
+"2018-07-01 Sagaing United 0-1 Zwekapin United (ogol 2-3)",
+"tabela RSSSF x Wikipédia, Zwekapin United: 22 11-4-7 30-21 x 22 12-4-6 30-21",
+"tabela RSSSF x Wikipédia, Yadanarbon: 22 9-7-6 47-30 x 22 9-7-6 37-30",
+"tabela RSSSF x Wikipédia, Ayeyawady United: 22 8-5-9 38-45 x 22 8-6-8 38-45",
+"tabela RSSSF x Wikipédia, Rakhine United: 22 8-4-10 34-36 x 22 8-4-10 34-30",
+"tabela RSSSF x Wikipédia, Myawady: 22 0-2-20 12-68 x 22 0-2-20 12-66"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"autores dos gols de 123 jogo(s) pelas caixas de jogo do artigo da Wikipédia (387 gols)"
+],
+"conf": {
+"ogol": [
+130,
+2
+],
+"Wikipédia": [
+132,
+0
+],
+"caixas da Wikipédia": [
+131,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2019",
+"difs": [
+"2019-05-12 Southern Myanmar 1-1 Hantharwady United (Wikipédia 0-0)",
+"2019-05-12 Zwekapin United 1-2 Magwe (Wikipédia 1-1)",
+"2019-08-17 Dagon Star United 5-3 Sagaing United (Wikipédia 5-2)",
+"2019-05-12 Southern Myanmar 1-1 Hantharwady United (caixa da Wikipédia 0-0)",
+"2019-05-12 Zwekapin United 1-2 Magwe (caixa da Wikipédia 1-1)",
+"2019-08-17 Dagon Star United 5-3 Sagaing United (caixa da Wikipédia 5-2)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 117 jogo(s) pelas caixas de jogo do artigo da Wikipédia (372 gols)"
+],
+"conf": {
+"ogol": [
+132,
+0
+],
+"Wikipédia": [
+129,
+3
+],
+"caixas da Wikipédia": [
+129,
+3
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2020",
+"difs": [
+"2020-03-08 Hantharwady United 5-0 ISPE (Wikipédia 4-0)",
+"2020-09-19 Rakhine United 1-2 Ayeyawady United (Wikipédia 1-3)"
+],
+"obs": [
+"a liga parou de 24/03 a 21/08/2020 pela covid-19; na parada, o Chin United e o Zwekapin United desistiram e os jogos deles foram anulados (RSSSF: \"withdrew; all results annulled\", 21 jogos): a tabela válida tem 10 clubes e 90 jogos, e o Shan United é o campeão (decisão do Guilherme de 23/12/2026); os jogos anulados ficam fora",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols)"
+],
+"conf": {
+"ogol": [
+90,
+0
+],
+"Wikipédia": [
+88,
+2
+],
+"caixas da Wikipédia": [
+90,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2022",
+"difs": [
+"2022-11-12 Yadanarbon 2-1 Hantharwady United (caixa da Wikipédia 1-2)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 80 jogo(s) pelas caixas de jogo do artigo da Wikipédia (264 gols)"
+],
+"conf": {
+"ogol": [
+90,
+0
+],
+"Wikipédia": [
+90,
+0
+],
+"caixas da Wikipédia": [
+88,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2023",
+"difs": [
+"2023-08-07 Yangon United 2-1 Kachin United (Wikipédia 1-0)",
+"2023-02-23 Chinland 0-5 Yangon United (caixa da Wikipédia 0-4)",
+"2023-02-27 Yangon United 3-1 Myawady (caixa da Wikipédia 2-1)",
+"tabela RSSSF x Wikipédia, Sagaing United: 22 8-6-8 28-37 x 22 8-6-8 27-37",
+"tabela RSSSF x Wikipédia, Rakhine United: 22 7-6-9 32-38 x 22 7-6-9 31-37",
+"tabela RSSSF x Wikipédia, Ayeyawady United: 22 7-5-10 35-44 x 22 7-5-10 34-42"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 116 jogo(s) pelas caixas de jogo do artigo da Wikipédia (397 gols)"
+],
+"conf": {
+"ogol": [
+132,
+0
+],
+"Wikipédia": [
+131,
+1
+],
+"caixas da Wikipédia": [
+127,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [
+"2024-08-02 Myawady 0-2 ISPE (ogol 0-0)",
+"2025-01-19 ISPE 0-0 Myawady (ogol 2-0)",
+"2025-01-13 Ayeyawady United 0-2 ISPE (Wikipédia 0-1)",
+"2024-10-21 ISPE 2-0 Yadanarbon (caixa da Wikipédia 0-0)",
+"2025-02-08 Yangon United 1-1 Yadanarbon (caixa da Wikipédia 1-4)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 115 jogo(s) pelas caixas de jogo do artigo da Wikipédia (416 gols)"
+],
+"conf": {
+"ogol": [
+130,
+2
+],
+"Wikipédia": [
+131,
+1
+],
+"caixas da Wikipédia": [
+128,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [
+"2025-09-16 Yangon United 3-0 ISPE (ogol 0-0)",
+"2025-10-27 Sagaing United 2-2 Dagon Star United (ogol 0-1)",
+"2026-03-03 Dagon Star United 1-0 Sagaing United (ogol 2-2)",
+"2025-09-22 Sagaing United 3-2 Rakhine United (Wikipédia 2-2)",
+"2025-09-29 Yadanarbon 7-3 Rakhine United (Wikipédia 7-2)",
+"2025-10-20 Thitsar Arman 0-3 Rakhine United (Wikipédia 0-0)",
+"2026-03-06 Dagon Port 5-3 Rakhine United (Wikipédia 5-2)",
+"2025-09-29 Yadanarbon 7-3 Rakhine United (caixa da Wikipédia 7-2)",
+"tabela RSSSF x Wikipédia, Yangon United: 22 18-3-1 70-7 x 22 18-3-1 69-7",
+"tabela RSSSF x Wikipédia, Yarmanya United: 22 1-3-18 17-80 x 22 1-3-18 17-79"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"autores dos gols de 110 jogo(s) pelas caixas de jogo do artigo da Wikipédia (423 gols)"
+],
+"conf": {
+"ogol": [
+128,
+3
+],
+"Wikipédia": [
+128,
+4
+],
+"caixas da Wikipédia": [
+125,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+}
+]
