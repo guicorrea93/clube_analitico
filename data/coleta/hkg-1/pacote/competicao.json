@@ -1,0 +1,16 @@
+{
+ "slug": "hkg-1",
+ "nome": "Campeonato Honconguês",
+ "nome_curto": "Honconguês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "HKG",
+ "pais_nome": "Hong Kong",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Honconguês",
+ "menu_painel": "Hong Kong · 1ª divisão",
+ "do_painel": "do Campeonato Honconguês",
+ "o_painel": "o Campeonato Honconguês",
+ "observacao": "liga desde 1908/09 (Hong Kong First Division League até 2013/14; Hong Kong Premier League de 2014/15 em diante); de 1942 a 1945 não houve campeonato (a guerra); antes de 1995/96 só as tabelas (e o campeão nos anos sem tabela); a federação só reconhece os títulos desde 1945 (RSSSF), mas os de antes da guerra entram, como na Wikipédia e no South China"
+}

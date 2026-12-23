@@ -1,0 +1,205 @@
+[
+{
+"id": 29198,
+"rotulo": "1960/61",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29171,
+"rotulo": "1987/88",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29159,
+"rotulo": "1999/00",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29158,
+"rotulo": "2000/01",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29157,
+"rotulo": "2001/02",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29156,
+"rotulo": "2002/03",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29155,
+"rotulo": "2003/04",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29154,
+"rotulo": "2004/05",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29153,
+"rotulo": "2005/06",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29152,
+"rotulo": "2006/07",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 29151,
+"rotulo": "2007/08",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 5166,
+"rotulo": "2008/09",
+"jogos": 150,
+"primeira": "2008-09-06",
+"ultima": "2009-05-03"
+},
+{
+"id": 14789,
+"rotulo": "2009/10",
+"jogos": 90,
+"primeira": "2009-09-06",
+"ultima": "2010-05-25"
+},
+{
+"id": 29150,
+"rotulo": "2010/11",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 27606,
+"rotulo": "2011/12",
+"jogos": 90,
+"primeira": "2011-09-03",
+"ultima": "2012-05-20"
+},
+{
+"id": 52018,
+"rotulo": "2012/13",
+"jogos": 90,
+"primeira": "2012-08-31",
+"ultima": "2013-05-05"
+},
+{
+"id": 63354,
+"rotulo": "2013/14",
+"jogos": 90,
+"primeira": "2013-08-31",
+"ultima": "2014-05-11"
+},
+{
+"id": 72683,
+"rotulo": "2014/15",
+"jogos": 72,
+"primeira": "2014-09-12",
+"ultima": "2015-05-09"
+},
+{
+"id": 89233,
+"rotulo": "2015/16",
+"jogos": 50,
+"primeira": "2015-09-12",
+"ultima": "2016-03-02"
+},
+{
+"id": 100294,
+"rotulo": "2016/17",
+"jogos": 110,
+"primeira": "2016-08-26",
+"ultima": "2017-05-06"
+},
+{
+"id": 113174,
+"rotulo": "2017/18",
+"jogos": 90,
+"primeira": "2017-08-25",
+"ultima": "2018-05-13"
+},
+{
+"id": 125800,
+"rotulo": "2018/19",
+"jogos": 90,
+"primeira": "2018-08-31",
+"ultima": "2019-05-19"
+},
+{
+"id": 136657,
+"rotulo": "2019/20",
+"jogos": 90,
+"primeira": "2019-08-30",
+"ultima": "2020-10-11"
+},
+{
+"id": 149011,
+"rotulo": "2020/21",
+"jogos": 68,
+"primeira": "2020-11-21",
+"ultima": "2021-05-30"
+},
+{
+"id": 159477,
+"rotulo": "2021/22",
+"jogos": 56,
+"primeira": "2021-10-23",
+"ultima": "2022-05-01"
+},
+{
+"id": 168321,
+"rotulo": "2022/23",
+"jogos": 90,
+"primeira": "2022-08-27",
+"ultima": "2023-05-14"
+},
+{
+"id": 177166,
+"rotulo": "2023/24",
+"jogos": 110,
+"primeira": "2023-08-19",
+"ultima": "2024-05-26"
+},
+{
+"id": 189164,
+"rotulo": "2024/25",
+"jogos": 108,
+"primeira": "2024-08-30",
+"ultima": "2025-05-25"
+},
+{
+"id": 217396,
+"rotulo": "2025/26",
+"jogos": 109,
+"primeira": "2025-08-29",
+"ultima": "2026-05-17"
+}
+]
