@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -696,6 +696,25 @@ PENDENCIAS: dict[str, list[str]] = {
         "separados (o ogol e a Wikipédia fr os juntam). Fusões fazem clube novo: A Dato FC, Mama FCA, AS JET-Kintana "
         "FC, AS Avenir Sainte-Anne, CS-DFC (= Disciples FC). O ogol chama a Disciples FC de \"CNaPS Sport\" de 2021/22 "
         "em diante e troca o mando em 4 jogos.",
+    ],
+    "gnb-1": [
+        "1974/75 a 1997 e 2006/07 a 2010/11 pela página de cada temporada da RSSSF, muitos anos só com parte dos "
+        "jogos (20 edições com \"jogos incompletos\"). Classificação incompleta da página em 1990/91, 1991/92, 1993, "
+        "1995, 2006/07, 2007/08, 2008/09 e 2010/11. Só o campeão em 1988/89 e 1998; campeão e vice em 1997 e 2009/10."
+        " 1996 tem os três grupos e o playoff do título, sem placares. Fonte que resolveria: o arquivo da Federação "
+        "de Futebol da Guiné-Bissau (FFGB) ou o jornal Nô Pintcha.",
+        "Decisões do Guilherme (23/12, opção A em todas): a era colonial (1960 a 1972) fica fora. 1977/78 fica sem "
+        "campeão (anulada) e 1978/79 com o Benfica (a Wikipédia en e a pt trocam os dois anos). 2011/12 entra sem "
+        "campeão, com os 5 jogos; 1998 só com o campeão; 1995 com o topo da tabela da interrupção; 1996 numa edição "
+        "só. Os jogos dos clubes excluídos (1993/94, 2003/04, 2010/11) saem da tabela. Fora também o play-off de "
+        "acesso de 2014.",
+        "Jogos sem os gols: 121 só com o vencedor (\"bt\", \"lt\") e 33 empates sem placar (\"drw\"). Por causa deles, as "
+        "tabelas de 1977/78 e 1987/88 só fecham em vitórias, empates e derrotas. Em 1979/80 faltam dois jogos que a "
+        "página não traz. 1981/82, 1985/86 e 2000 têm diferenças pequenas de gols, sem terceira fonte. As 5 derrotas "
+        "dadas aos dois clubes entram sem placar, e as tabelas contam 0-3 para cada um.",
+        "O ogol só tem os jogos de 2014/15, de 2016/17 a 2018/19, de 2020/21 a 2022/23 e de 2025/26 (2019/20, 2023/24"
+        " e 2024/25 sem jogos). Quase não há autores de gol (51) e não há nenhum cartão. Artilheiros só em 5 anos (os"
+        " de duas fontes, RSSSF e Wikipédia en).",
     ],
 }
 

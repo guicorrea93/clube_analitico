@@ -2392,3 +2392,65 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Madagascar (MAD).
+
+## Recado de fim de coleta — gnb-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `gnb-1` (Campeonato Bissau-Guineense), 50 edições de 1974/75 a 2025/26, 45 com campeão. Ficam sem campeão 1977/78 (anulada), 1995 (cancelada), 2011/12 (anulada depois da 1ª rodada), 2016 e 2019/20 (abandonadas).
+   - **Jogos:** 6.471, todos da RSSSF. Desses, 258 foram decididos fora de campo (5 deles derrota dada aos dois), 121 só têm o vencedor, 10 são W.O. sem placar, 97 não foram jogados, 50 foram anulados (de clubes excluídos), 18 foram abandonados e 33 são empates sem placar.
+   - **Gols:** 16.225, 51 com autor; 0 cartões.
+   - **Clubes:** 41, todos novos.
+   - **Artilheiros:** em 5 anos (os de duas fontes, como no COD1-009).
+   - **Fontes:**
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada de 1974/75 a 2025/26; muitos anos só têm parte dos jogos.
+     - ogol (Liga Guiné-Bissau): 1.499 jogos casados de 2014/15 a 2025/26, para conferir data e placar.
+     - Wikipédia en: a lista de campeões (2ª fonte), a de artilheiros e cinco artigos de temporada como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Guiné-Bissau (gnb-1): 50 edições, 6.471 jogos`).
+3. **Teste de carga:** `gnb-1: 50 edições, 6471 jogos, 41 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - **Carga:** carregar o `gnb-1`. **País novo: GNB (Guiné-Bissau, CAF)**, criado pelo `competicao.json` (conferir a bandeira). O nome é "Campeonato Bissau-Guineense", porque "Guineense" já é o `gui-1`.
+   - **Temporadas:** os rótulos são mistos, como as páginas da RSSSF.
+     - Em duas metades: de 1974/75 a 1991/92, de 2002/03 a 2011/12 e de 2016/17 em diante.
+     - Em ano civil: 1993, de 1995 a 1998, 2000, 2002 e de 2013 a 2016.
+     - 2002 e 2002/03 são edições diferentes, assim como 1993 e 1993/94.
+     - Não há edição de 1999 nem de 2001.
+   - **Pontos:** 2 por vitória até 1995 e 3 de 1996 em diante.
+   - **Formatos:**
+     - 1986/87: dois grupos de 8 e a final (decidida na prorrogação).
+     - 1996: os 24 clubes em três grupos de 8 e o playoff do título sem placares; o pódio vem da página (`ORDEM_FINAL`).
+     - 2020/21: duas séries de 7 e a final.
+   - **Edições com pouca informação:**
+     - 20 edições com "jogos incompletos".
+     - Classificação incompleta da página em 1990/91, 1991/92, 1993, 1995, 2006/07, 2007/08, 2008/09 e 2010/11.
+     - Só o campeão em 1988/89 e 1998.
+     - Campeão e vice em 1997 e 2009/10.
+   - **Clubes excluídos:** em 1993/94 (Ajuda), 2003/04 (UDIB e Bijagós) e 2010/11 (Canchungo), os jogos deles ficam com o resultado especial "n/p" e o motivo, fora da tabela.
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas).
+   - Pela mesma regra da moz-1 (2006), o play-off de acesso de 2014 fica fora; o Mavegro aparece rebaixado.
+   - Identidade pelas notas das listas de participantes: Sporting da Guiné-Bissau = Sporting Clube de Bissau; Mavegro = Ténis Clube de Bissau; Nuno Tristão de Bula = Bula FC; Estrela Negra de Bolama = Bombeiros de Bolama; Estrela Negra de Bissau = FARP; FC Quínara = FC Buba; FC Cuntum = Cavalos Brancos; Tigres de Fronteira = Tigres de São Domingos; Bijagós FC = Tubarões de Bubaque.
+   - O Ingoré de 1995 a 1997 e a Académica de Ingoré ficam separados.
+   - "[0-0 awarded; X dns]" é a vitória do adversário, sem gols.
+   - "[0-3 awarded; both teams dns]" e "to both" são derrota dada aos dois.
+   - As notas em duas colunas de 2003/04 vão pelo `CORRIGE`.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - A maior parte dos jogos de 1974/75 a 1997 e de 2006/07 a 2010/11; 1998 não tem nenhum dado.
+   - Os gols dos 121 jogos só com o vencedor e dos 33 empates sem placar.
+   - Quase todos os autores dos gols e os cartões.
+   - Os jogos do ogol de 2019/20, 2023/24 e 2024/25, que o ogol não tem.
+   - Fonte que resolveria: o arquivo da Federação de Futebol da Guiné-Bissau (FFGB) ou o jornal Nô Pintcha.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1977/78 x 1978/79: a Wikipédia en e a pt trocam os dois anos.
+   - 1977/78 e 1987/88: só fecham nos gols com os jogos "bt", "lt" e "drw".
+   - 1979/80: faltam dois jogos na página.
+   - 1981/82, 1985/86 e 2000: diferenças de gols.
+   - 1996: a classificação pelos grupos e o playoff.
+   - 1993 e 1995: classificações incompletas.
+   - O "Buba" de 1996, ligado ao FC Quínara.
+   - 2015: cinco jogos 0-0 da 26ª rodada só no ogol.
+   - Os 4 jogos com o mando trocado no ogol (2020/21 e 2025/26).
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Guiné-Bissau (GNB).

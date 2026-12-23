@@ -40,7 +40,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | 777c73d9 | 0 | [com-1](com-1.md) |
 | Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | 843f3d65 | 0 | [gam-1](gam-1.md) |
 | Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | f670e0d5 | 0 | [eqg-1](eqg-1.md) |
-| Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | — | 0 | [mad-1](mad-1.md) |
+| Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | f47535e8 | 0 | [mad-1](mad-1.md) |
+| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | — | 0 | [gnb-1](gnb-1.md) |
 
 ## Pendências de todas as competições
 
@@ -228,6 +229,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **mad-1:** Tabelas que faltam nas páginas: a 1ª fase de 2005, de 2006 em parte e de 2009 não traz tabelas com números (os clubes que pararam ali ficam com a campanha calculada). 2011 com uma divergência pequena (Académie Ny Antsika: a tabela dá 2-2 nos gols, os jogos 3-3; a Wikipédia fr copia a RSSSF). Tabelas que a página erra e ficam como publicadas: 8 pontos do FC Jirama de Antsirabe em 2003 (os jogos dão 7) e 1 ponto do FC JEM em 2007.
 - **mad-1:** Artilheiro com duas fontes só em 2015 (Elvi Brunat Baritoa, FC Prescoi, 11: Wikipédia en e fr; COD1-009); a RSSSF não dá artilheiro em nenhum ano. Autores dos gols só em 96 dos 6.101 gols (alguns jogos das fases finais); cartões, nenhum.
 - **mad-1:** Identidade a conferir: AS Fortior = AS Fortior de la Côte Est (Toamasina); Fortior Club de la Côte Ouest = FCO (Mahajanga); Olympique de Menabe = FC Grand Olympique; AS Andry = RFM Mahasolo = RFM/AS Andry; AS JET Mada = RTS-Jet Mada; JSA Antalaha = o "Antalaha" campeão de 1973; Racing Club de Nosy Be de 1967 = o de 2010; ASJF Capricorne = AS JFC Capricorne; Ajesaia de Analamanga e de Bongolava; COSFAP (1988) e COSFA separados (o ogol e a Wikipédia fr os juntam). Fusões fazem clube novo: A Dato FC, Mama FCA, AS JET-Kintana FC, AS Avenir Sainte-Anne, CS-DFC (= Disciples FC). O ogol chama a Disciples FC de "CNaPS Sport" de 2021/22 em diante e troca o mando em 4 jogos.
+- **gnb-1:** 1974/75 a 1997 e 2006/07 a 2010/11 pela página de cada temporada da RSSSF, muitos anos só com parte dos jogos (20 edições com "jogos incompletos"). Classificação incompleta da página em 1990/91, 1991/92, 1993, 1995, 2006/07, 2007/08, 2008/09 e 2010/11. Só o campeão em 1988/89 e 1998; campeão e vice em 1997 e 2009/10. 1996 tem os três grupos e o playoff do título, sem placares. Fonte que resolveria: o arquivo da Federação de Futebol da Guiné-Bissau (FFGB) ou o jornal Nô Pintcha.
+- **gnb-1:** Decisões do Guilherme (23/12, opção A em todas): a era colonial (1960 a 1972) fica fora. 1977/78 fica sem campeão (anulada) e 1978/79 com o Benfica (a Wikipédia en e a pt trocam os dois anos). 2011/12 entra sem campeão, com os 5 jogos; 1998 só com o campeão; 1995 com o topo da tabela da interrupção; 1996 numa edição só. Os jogos dos clubes excluídos (1993/94, 2003/04, 2010/11) saem da tabela. Fora também o play-off de acesso de 2014.
+- **gnb-1:** Jogos sem os gols: 121 só com o vencedor ("bt", "lt") e 33 empates sem placar ("drw"). Por causa deles, as tabelas de 1977/78 e 1987/88 só fecham em vitórias, empates e derrotas. Em 1979/80 faltam dois jogos que a página não traz. 1981/82, 1985/86 e 2000 têm diferenças pequenas de gols, sem terceira fonte. As 5 derrotas dadas aos dois clubes entram sem placar, e as tabelas contam 0-3 para cada um.
+- **gnb-1:** O ogol só tem os jogos de 2014/15, de 2016/17 a 2018/19, de 2020/21 a 2022/23 e de 2025/26 (2019/20, 2023/24 e 2024/25 sem jogos). Quase não há autores de gol (51) e não há nenhum cartão. Artilheiros só em 5 anos (os de duas fontes, RSSSF e Wikipédia en).
 
 ## Próximas competições
 

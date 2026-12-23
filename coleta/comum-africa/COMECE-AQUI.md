@@ -110,7 +110,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 33 | — | 107 | Gâmbia (GAM) | `gam-1` | pronto |
 | 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` | pronto |
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` | pronto |
-| 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` |  |
+| 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` | pronto |
 | 37 | — | 125 | Ruanda (RWA) | `rwa-1` |  |
 | 38 | — | 126 | Zimbábue (ZIM) | `zim-1` |  |
 | 39 | — | 129 | Namíbia (NAM) | `nam-1` |  |
@@ -166,7 +166,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `com-1` Comorense | 34 (1979/80–2025/26) | 89 | 24 | "Coleta Comores (com-1)..." (23/12; teste OK) | sim (23/12) |
 | `gam-1` Gambiano | 60 (1965/66–2025/26) | 3.604 | 43 | "Coleta Gâmbia (gam-1)..." (23/12; teste OK) | sim (23/12) |
 | `eqg-1` Equato-Guineense | 44 (1979–2026) | 1.529 | 74 | "Coleta Guiné Equatorial (eqg-1)..." (23/12; teste OK) | sim (23/12) |
-| `mad-1` Malgaxe | 62 (1960–2025/26) | 2.119 | 228 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `mad-1` Malgaxe | 62 (1960–2025/26) | 2.119 | 228 | "Coleta Madagascar (mad-1)..." (23/12; teste OK) | sim (23/12) |
+| `gnb-1` Bissau-Guineense | 50 (1974/75–2025/26) | 6.471 | 41 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -274,6 +275,10 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     1960 a 2025/26: 61 com campeão e a 2019/20 sem campeão (abandonada pela Covid-19). Ficam fora 1956 e o regional de
     Antananarivo, 1957 a 1959 e 1964 a 1966 (campeão desconhecido), 1976 e 1984. De 1960 a 1997 só o campeão; até 2019
     só a fase nacional entre os campeões regionais; a 2024/25 com o grupo nacional e o playoff. Pacote pronto em 23/12
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (f47535e8).
+13w. `gnb-1` (Guiné-Bissau): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1974/75 a 2025/26,
+    50 edições: 45 campeões e 1977/78, 1995, 2011/12, 2016 e 2019/20 sem campeão; a era colonial, 1999, 2001 e 2026/27
+    fora; 1998 só com o campeão dado pela federação; rótulos mistos como as páginas da RSSSF). Pacote pronto em 23/12
     (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -532,6 +537,40 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Guiné-Bissau (`gnb-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência (Campeonato Nacional da 1ª Divisão, I Divisão), como a lista da RSSSF (`tablesg/gbischamp.html`, "Championships (45; since independence)"). São 50 edições de 1974/75 a 2025/26: 45 com campeão e 1977/78, 1995, 2011/12, 2016 e 2019/20 sem campeão. Fora: a era colonial (1960 a 1972), 1999 e 2001 (sem competição), 2026/27, as copas, a 2ª e a 3ª divisões e os torneios.
+- **Rótulos:** como as páginas da RSSSF (mistos). Duas metades de 1974/75 a 1991/92, de 2002/03 a 2011/12 e de 2016/17 em diante; ano civil em 1993, de 1995 a 1998, 2000, 2002 e de 2013 a 2016. A lista rotula pelo ano do fim (`ROTULO_LISTA`).
+- **Decisões do Guilherme (23/12, opção A):**
+  - 1977/78 fica sem campeão (anulada em 24/07/1978) e 1978/79 com o Benfica, como as páginas da RSSSF e a Wikipédia fr; a en e a pt trocam os dois anos.
+  - 2011/12 entra sem campeão, com os 5 jogos.
+  - 1998 entra só com o campeão dado pela federação.
+  - 1995 entra com o topo da tabela da interrupção (`parcial`).
+  - 1996 é uma edição só: os três grupos e o playoff do título sem placares (`ORDEM_FINAL`).
+  - Os jogos dos clubes excluídos saem da tabela (`ANULA_CLUBE`: 1993/94, 2003/04 e 2010/11).
+  - Pela regra da moz-1, o play-off de acesso de 2014 fica fora (trecho até a linha 244; o Mavegro rebaixado por `SITUACAO_FIXA`).
+- **Edições com pouca informação:**
+  - Parte dos jogos (`incompleta`) em 20 edições.
+  - Classificação incompleta da página (`parcial`) em 1990/91, 1991/92, 1993, 1995, 2006/07, 2007/08, 2008/09 e 2010/11.
+  - Só o campeão (`SO_CAMPEAO`) em 1988/89 e 1998; com o vice da página (`VICE_PAGINA`) em 1997 e 2009/10.
+  - Tabelas do meio do campeonato só com "Table:" vão por `TABELAS_FORA`.
+- **Formatos e pontos:** 1986/87 tem dois grupos e a final (3-2 na prorrogação, `CORRIGE`); 2020/21 tem duas séries ("Série A/B" viram grupos) e a final. 2 pontos por vitória até 1995 e 3 de 1996 em diante.
+- **Casos especiais (`CORRIGE`):**
+  - 1979/80: um resultado revogado e repetido, e um jogo escrito duas vezes.
+  - 2000 e 2005/06: W.O. lidos como "n/p" ou "awd" sem placar, e uma vitória revogada.
+  - 2003/04: as notas em duas colunas ("annulled after exclusion") ficavam no jogo de baixo.
+  - 2008/09: um jogo abandonado e dado aos Balantas.
+- **Identidade:** pelas notas da lista de participantes ("later renamed", "renamed", "older name"; ver `clubes_gnb.py`). Sporting da Guiné-Bissau = Sporting Clube de Bissau; Mavegro = Ténis Clube; Nuno Tristão = Bula FC; Estrela Negra de Bolama = Bombeiros; Estrela Negra de Bissau = FARP; FC Quínara = FC Buba; FC Cuntum = Cavalos Brancos; Tigres de Fronteira = Tigres de São Domingos; Bijagós FC = Tubarões de Bubaque.
+- **ogol** ("Liga Guiné-Bissau", `ogol.com.br/competicao/liga-guine-bissau/2733`; o menu vem da página da edição 2025/26, 207880):
+  - Tudo em duas metades; o "2014/15" é a "2015" da RSSSF.
+  - Tem jogos de 2014/15, 2016/17 a 2018/19, 2020/21 a 2022/23 e 2025/26 (1.499 casados).
+  - O endereço curto do calendário às vezes devolve "Competições": o `baixar_ogol.pre_cache` baixa antes pelo endereço com o nome.
+  - O `outras_fontes` casa num 3º passo pelo par e pelo placar, porque o ogol põe a data prevista da rodada.
+  - Troca o mando em 4 jogos (`EXPLICACOES`).
+- **Wikipédia:**
+  - A lista "Previous champions" do artigo en "Campeonato Nacional da Guiné-Bissau" é a 2ª fonte do campeão: bate em 44 anos, e a 1978/79 falta.
+  - Os artigos de temporada en de 2003/04, 2004/05, 2005/06, 2017/18 e 2018/19 são a 3ª fonte da tabela.
+  - Artilheiros com duas fontes em 5 anos.
 
 **Madagascar (`mad-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência, pela lista da RSSSF (`tablesm/madagchamp.html`, "National Championship"). Teve vários nomes: Championnat National, Ligue des Champions, THB Champions League, Pro League e Pureplay Football League. São 62 edições, de 1960 a 2025/26: 61 com campeão e a 2019/20 sem campeão (Pro League abandonada pela Covid-19, com a tabela da interrupção). Os rótulos são os da lista: ano civil até 2019 (1999 e 2000 separados), depois 2019/20, 2021, 2021/22, 2022/23, 2024 (a página se chama 2023/24), 2024/25 e 2025/26. Ficam fora:
@@ -1387,6 +1426,27 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Guiné-Bissau):**
+- **Onde começa e onde acaba a 1ª divisão:**
+  - Começa em "Campeonato Nacional da 1ª Divisão" (1974/75 a 1989/90 e 2000 a 2008/09, às vezes com "[National Championship]"), em "Campeonato Nacional" (1990/91 a 1997) e em "I Divisão" (de 2009/10 em diante).
+  - De 2016/17 em diante, o índice do topo repete o título: vale o último dos 40 primeiros.
+  - Acaba em "Cup Tournaments", "Taça Nacional", na Supertaça, em "Other cup tournaments" ou "Other Tournaments", na 2ª divisão ("Campeonato Nacional da 2ª Divisão", "II Divisão") e em "Campeonato Provincial".
+  - Em 2014, o "Promotion/Relegation Playoff" do fim é o acesso e fica fora.
+- **Tabelas:**
+  - Algumas vêm sem o ponto depois da posição: " 1 Sporting  24 15 6 3 47-19 36" (1993/94), "  1 Benfica  6 6 0 0 22 4 12" (1995, gols separados) e "  1 Mansabá  27 pts".
+  - Em 2010/11, a tabela sem gols traz um traço ("7 4 2 1 - 14").
+  - As tabelas do meio do campeonato vêm só com "Table:". A tabela final aparece repetida no topo e no fim.
+- **Resultados:**
+  - "1t" é o "lt" digitado com o número 1.
+  - "[0-0 awarded; X dns]" é a vitória do adversário sem gols, e o leitor lia empate.
+  - "[0-3 awarded; both teams dns]" e "[0-3 awarded to both]" são derrota dada aos dois.
+  - Os placares dados também vêm como "[awd 3-0; ...]" e "[2-0, awarded; ...]".
+- **Outras armadilhas:**
+  - Em 2003/04, a nota em duas colunas continua ao lado do jogo de baixo ("annulled after exclusion").
+  - Em 1977/78, a nota da anulação repete dois placares ("Bula FC 0-6 UDIB and FC Tombali 4-12 Benfica Bissau."): vai para `IGNORAR`.
+  - Em 2020/21, "Série A" e "Série B" são os grupos.
+  - Na 24ª rodada de 1979/80, o mesmo jogo aparece em duas linhas.
 
 **RSSSF (Madagascar):**
 - **Páginas:**
