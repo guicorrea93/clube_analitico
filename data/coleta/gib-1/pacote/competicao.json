@@ -1,0 +1,16 @@
+{
+ "slug": "gib-1",
+ "nome": "Campeonato Gibraltino",
+ "nome_curto": "Gibraltino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "GIB",
+ "pais_nome": "Gibraltar",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Gibraltino",
+ "menu_painel": "Gibraltar · 1ª divisão",
+ "do_painel": "do Campeonato Gibraltino",
+ "o_painel": "o Campeonato Gibraltino",
+ "observacao": "Os 112 títulos da lista de campeões da RSSSF, de 1907/08 a 2025/26 (113 títulos: o de 1984/85 foi dividido). Até 1998/99, quase só o campeão; desde 1999/00, os jogos. Ficam de fora 1915/16, 1941/42 a 1944/45 e 1977/78 (sem competição), 2019/20 (anulada pela covid) e os \"campeões\" de 1895/96 a 1905/06 da Wikipédia (para a RSSSF, a 1ª liga é de 1907)."
+}

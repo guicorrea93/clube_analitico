@@ -1,0 +1,608 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1991,1,Žalgiris,14,11,2,1,31,8,24,0,campeao,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,2,Neris Vilnius,14,8,5,1,17,5,21,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,3,FBK Kaunas,14,9,4,1,24,10,22,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,4,Ekranas,14,10,1,3,24,10,21,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,5,Sirijus Klaipėda,14,8,4,2,24,10,20,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,6,Vilija Kaunas,14,5,4,5,23,21,14,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)","não caiu: fundiu-se com o Banga Kaunas (o FBK Kaunas) no verão de 1991 (Wikipédia, artigo do FBK Kaunas: ""Banga Kaunas was merged with FK Vilija Kaunas in the summer of 1991"")"
+1991,7,Atlantas,14,5,4,5,15,14,14,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,8,Panerys Vilnius,14,6,2,6,20,13,14,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,9,Kareda Kaunas,14,5,3,6,13,16,13,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,10,Tauras Tauragė,14,4,2,8,15,23,10,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,11,Vienybė Ukmergė,14,3,4,7,9,16,10,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,12,Mažeikiai,14,3,3,8,13,18,9,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,13,Tauras Šiauliai,14,3,2,9,9,26,8,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,14,Inkaras Kaunas,14,2,4,8,7,15,8,0,,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991,15,Sūduva,14,0,2,12,5,44,2,0,rebaixado,"RSSSF (o mata-mata: o campeão, o vice, o 3º e o 4º) + Wikipédia (os outros, pela ordem da liga)",
+1991/92,1,Žalgiris,25,17,5,3,39,11,39,0,campeao,Wikipédia (ordem oficial),
+1991/92,2,Panerys Vilnius,25,16,6,3,47,10,38,0,,Wikipédia (ordem oficial),
+1991/92,3,Sirijus Klaipėda,25,11,11,3,32,14,33,0,,Wikipédia (ordem oficial),
+1991/92,4,FBK Kaunas,25,11,10,4,26,15,32,0,,Wikipédia (ordem oficial),
+1991/92,5,Ekranas,25,12,8,5,45,21,32,0,,Wikipédia (ordem oficial),
+1991/92,6,Neris Vilnius,25,10,11,4,31,18,31,0,,Wikipédia (ordem oficial),
+1991/92,7,Atlantas,25,11,8,6,37,23,30,0,,Wikipédia (ordem oficial),
+1991/92,8,Kareda Kaunas,25,7,9,9,26,31,23,0,,Wikipédia (ordem oficial),
+1991/92,9,Mažeikiai,25,8,5,12,23,32,21,0,,Wikipédia (ordem oficial),"não caiu: jogou 1992/93 com o nome de ROMAR Mažeikiai (RSSSF, lito92.html: ""Atmosfera -> Yovaras -> FK -> Romar Mazeikiai""); o ROMAR tem artigo próprio na Wikipédia e fica separado (identidade 1), mas não houve queda"
+1991/92,10,Inkaras Kaunas,25,6,6,13,23,38,18,0,,Wikipédia (ordem oficial),
+1991/92,11,Dainava Alytus,25,6,5,14,17,47,17,0,,Wikipédia (ordem oficial),
+1991/92,12,Tauras Tauragė,25,3,6,16,10,42,12,0,,Wikipédia (ordem oficial),
+1991/92,13,Tauras Šiauliai,25,3,1,21,14,49,7,0,rebaixado,Wikipédia (ordem oficial),
+1991/92,14,Vienybė Ukmergė,13,1,3,9,8,27,5,0,rebaixado,Wikipédia (ordem oficial),
+1992/93,1,Ekranas,27,20,6,1,50,8,46,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,2,Žalgiris,27,18,7,2,54,13,43,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,3,Panerys Vilnius,27,16,4,7,53,29,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,4,Sirijus Klaipėda,27,11,9,7,36,29,31,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,5,FBK Kaunas,27,11,5,11,36,29,27,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,6,ROMAR Mažeikiai,27,11,4,12,27,27,26,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,7,Atlantas,27,8,8,11,26,33,24,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,8,Geležinis Vilkas,27,5,8,14,25,43,18,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,9,Inkaras Kaunas,23,8,6,9,28,28,22,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,10,Kareda Kaunas,23,9,4,10,23,29,21,-1,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,11,Neris Vilnius,23,6,6,11,26,31,19,1,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,12,Tauras Tauragė,23,6,6,11,14,33,18,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,13,Dainava Alytus,23,6,3,14,14,36,15,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992/93,14,Minija Kretinga,23,2,4,17,12,56,8,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1993/94,1,ROMAR Mažeikiai,22,17,4,1,53,10,38,0,campeao,Wikipédia (ordem oficial),
+1993/94,2,Žalgiris,22,17,3,2,57,13,37,0,,Wikipédia (ordem oficial),
+1993/94,3,Ekranas,22,13,5,4,48,12,31,0,,Wikipédia (ordem oficial),
+1993/94,4,Panerys Vilnius,22,12,5,5,35,17,29,0,,Wikipédia (ordem oficial),
+1993/94,5,FBK Kaunas,22,12,4,6,31,18,28,0,,Wikipédia (ordem oficial),
+1993/94,6,Atlantas,22,6,9,7,31,27,21,0,,Wikipédia (ordem oficial),
+1993/94,7,Sirijus Klaipėda,22,7,5,10,25,31,19,0,,Wikipédia (ordem oficial),
+1993/94,8,Inkaras Kaunas,22,4,8,10,22,34,16,0,,Wikipédia (ordem oficial),
+1993/94,9,Kareda Kaunas,22,6,3,13,22,50,15,0,,Wikipédia (ordem oficial),
+1993/94,10,Geležinis Vilkas,22,3,7,12,14,50,13,0,rebaixado,Wikipédia (ordem oficial),
+1993/94,11,Žydrius Marijampolė,22,1,7,14,12,46,9,0,rebaixado,Wikipédia (ordem oficial),
+1993/94,12,Tauras Tauragė,22,2,4,16,13,55,8,0,rebaixado,Wikipédia (ordem oficial),
+1994/95,1,Inkaras Kaunas,22,16,4,2,50,12,36,0,campeao,Wikipédia (ordem oficial),
+1994/95,2,Žalgiris,22,17,2,3,61,14,36,0,,Wikipédia (ordem oficial),
+1994/95,3,ROMAR Mažeikiai,22,15,4,3,51,14,34,0,,Wikipédia (ordem oficial),"não caiu: começou 1995/96 e saiu depois de 4 rodadas, com os jogos anulados (RSSSF, lito96.html: ""The Lithuanian FA threw ROMAR out of the league""; a Wikipédia de 1994/95: ""Defunct after end of season""): não caiu em campo (D-18)"
+1994/95,4,Panerys Vilnius,22,11,6,5,35,25,28,0,,Wikipédia (ordem oficial),
+1994/95,5,Atlantas,22,13,1,8,41,28,27,0,,Wikipédia (ordem oficial),
+1994/95,6,FBK Kaunas,22,8,8,6,25,22,24,0,,Wikipédia (ordem oficial),
+1994/95,7,Kareda Kaunas,22,9,4,9,37,23,22,0,,Wikipédia (ordem oficial),
+1994/95,8,Ekranas,22,7,8,7,21,18,22,0,,Wikipédia (ordem oficial),
+1994/95,9,Banga Gargždai,22,3,6,13,19,56,12,0,,Wikipédia (ordem oficial),
+1994/95,10,FK Ukmergė,22,3,5,14,12,58,11,0,,Wikipédia (ordem oficial),
+1994/95,11,Sirijus Klaipėda,22,2,3,17,12,39,7,0,,Wikipédia (ordem oficial),
+1994/95,12,Interas Visaginas,22,1,3,18,8,63,5,0,rebaixado,Wikipédia (ordem oficial),
+1995/96,1,Inkaras Kaunas,28,24,3,1,67,9,56,-19,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,2,Kareda Kaunas,28,22,2,4,67,17,52,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,3,Žalgiris,28,22,4,2,106,22,50,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,4,FBK Kaunas,28,14,3,11,48,35,31,-14,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,5,Panerys Vilnius,28,13,2,13,40,47,29,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,6,Atlantas,28,12,4,12,42,34,25,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,7,Ekranas,28,7,8,13,39,46,19,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,8,Žalgiris-2 Vilnius,28,5,6,17,28,60,12,-9,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: ganhou a barragem pela vaga no grupo A de 1996/97 (RSSSF, lito96.html: ""To Group A: Zalgiris 2 Vilnius - Banga Gargzdai 1-1 2-1"") e o jogou como Žalgiris-Volmeta (a RSSSF de 1996/97 chama o clube de ""Zalgiris 2 Vilnius"" nas primeiras rodadas); na Wikipédia, os dois nomes são links vermelhos diferentes (identidade 1)"
+1995/96,9,Banga Gargždai,26,11,5,10,31,44,32,-6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,10,Lokomotyvas Vilnius,26,11,3,12,37,36,30,-6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,11,Tauras Tauragė,26,8,7,11,17,48,26,-5,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,12,FK Ukmergė,26,7,5,14,25,49,22,-4,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,13,Mastis Telšiai,26,4,8,14,28,54,16,-4,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,14,Alsa Vilnius,26,3,6,17,13,48,14,-1,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,15,Sirijus Klaipėda,26,5,4,17,15,54,11,-8,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995/96,16,ROMAR Mažeikiai,0,0,0,0,0,0,0,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: tirado da liga depois de 4 rodadas, com os jogos anulados (RSSSF, lito96.html): não caiu em campo (D-18); sem números (resultados anulados): o ROMAR, campeão de 1993/94, recusou-se a seguir no campeonato depois de 4 rodadas, por falta de jogadores e com problemas financeiros, e a federação o tirou da liga, com os jogos anulados (RSSSF, lito96.html: ""ROMAR refused to take part ... The Lithuanian FA threw ROMAR out of the league and replaced them by LJR Alsa Vilnius""; os anulados entre parênteses); fica fora da tabela, como na Wikipédia"
+1996/97,1,Kareda Kaunas,28,19,7,2,61,12,64,0,campeao,Wikipédia (ordem oficial),
+1996/97,2,Žalgiris,28,17,5,6,56,19,56,0,,Wikipédia (ordem oficial),
+1996/97,3,Inkaras Kaunas,28,15,8,5,41,19,53,0,,Wikipédia (ordem oficial),
+1996/97,4,FBK Kaunas,28,12,5,11,33,31,41,0,,Wikipédia (ordem oficial),
+1996/97,5,Ekranas,28,8,10,10,28,32,34,0,,Wikipédia (ordem oficial),
+1996/97,6,Panerys Vilnius,28,6,8,14,20,40,26,0,,Wikipédia (ordem oficial),
+1996/97,7,Atlantas,28,4,6,18,21,66,18,0,,Wikipédia (ordem oficial),
+1996/97,8,Žalgiris-Volmeta Vilnius,28,3,7,18,19,60,16,0,,Wikipédia (ordem oficial),"não caiu: jogou 1997/98 com o nome de Geležinis Vilkas (RSSSF, lito97.html: ""Zalgiris-Volmeta Vilnius renamed Gelezinis Vilkas Vilnius""), que a Wikipédia liga ao artigo FK Geležinis Vilkas (identidade 1): não caiu"
+1997/98,1,Kareda Kaunas,30,25,4,1,106,14,79,0,campeao,Wikipédia (ordem oficial),
+1997/98,2,Žalgiris,30,24,5,1,84,10,77,0,,Wikipédia (ordem oficial),
+1997/98,3,Ekranas,30,22,2,6,53,25,68,0,,Wikipédia (ordem oficial),
+1997/98,4,Inkaras Kaunas,30,19,4,7,60,22,61,0,,Wikipédia (ordem oficial),
+1997/98,5,FBK Kaunas,30,18,4,8,63,19,58,0,,Wikipédia (ordem oficial),
+1997/98,6,Atlantas,30,15,7,8,47,21,52,0,,Wikipédia (ordem oficial),
+1997/98,7,Lokomotyvas Vilnius,30,14,4,12,35,29,46,0,,Wikipédia (ordem oficial),
+1997/98,8,Ranga-Politechnika Kaunas,30,12,8,10,42,36,44,0,,Wikipédia (ordem oficial),"não caiu: 8º; abandonou a 1ª divisão antes de 1998/99 (RSSSF, lito99.html: ""Before season: ... Ranga-Politechnika Kaunas retired""); a saída não é queda em campo (D-18)"
+1997/98,9,Panerys Vilnius,30,10,9,11,36,39,39,0,,Wikipédia (ordem oficial),
+1997/98,10,Nevėžis,30,9,4,17,25,52,31,0,,Wikipédia (ordem oficial),
+1997/98,11,Mastis Telšiai,30,9,4,17,29,62,31,0,,Wikipédia (ordem oficial),
+1997/98,12,Geležinis Vilkas,30,7,6,17,31,44,27,0,,Wikipédia (ordem oficial),"não caiu: jogou 1998/99 e passou a se chamar Žalgiris-2 na pausa de inverno (RSSSF, lito99.html: ""Gelezinis Vilkas Vilnius -> Zalgiris-2 Vilnius""); a Wikipédia de 1998/99 só tem o Žalgiris-2 (identidade 1): não caiu"
+1997/98,13,Banga Gargždai,30,7,3,20,34,57,24,0,,Wikipédia (ordem oficial),
+1997/98,14,Interas Visaginas,30,5,5,20,28,68,20,0,rebaixado,Wikipédia (ordem oficial),
+1997/98,15,Tauras Tauragė,30,5,4,21,28,93,19,0,rebaixado,Wikipédia (ordem oficial),
+1997/98,16,Vienybė Ukmergė,30,2,1,27,15,125,7,0,rebaixado,Wikipédia (ordem oficial),
+1998/99,1,Žalgiris,23,18,5,0,68,8,59,0,campeao,Wikipédia (ordem oficial),
+1998/99,2,Kareda Kaunas,23,18,4,1,67,11,58,0,,Wikipédia (ordem oficial),
+1998/99,3,FBK Kaunas,23,18,3,2,57,14,57,0,,Wikipédia (ordem oficial),
+1998/99,4,Ekranas,23,12,5,6,45,20,41,0,,Wikipédia (ordem oficial),
+1998/99,5,Inkaras Kaunas,23,11,4,8,34,27,37,0,,Wikipédia (ordem oficial),
+1998/99,6,Atlantas,23,8,4,11,34,33,28,0,,Wikipédia (ordem oficial),
+1998/99,7,Banga Gargždai,23,7,5,11,18,30,26,0,,Wikipédia (ordem oficial),
+1998/99,8,Nevėžis,23,7,4,12,17,36,25,0,,Wikipédia (ordem oficial),
+1998/99,9,Dainava Alytus,23,8,1,14,24,53,25,0,,Wikipédia (ordem oficial),
+1998/99,10,Žalgiris-2 Vilnius,23,6,3,14,25,60,21,0,,Wikipédia (ordem oficial),"Žalgiris-2: rebaixado à divisão de baixo pelo regulamento da federação (LFF), por ser time reserva do Žalgiris; não caiu: rebaixado porque os times-satélite (farm clubs) não podiam mais jogar a 1ª divisão (RSSSF, lito99.html: ""Zalgiris-2 Vilnius and Kauno Jegeriai Kaunas are relegated because next season farm clubs are not allowed to play in the 1st division""); a regra não é queda em campo (D-18)"
+1998/99,11,Kauno Jėgeriai,23,6,2,15,22,48,20,0,,Wikipédia (ordem oficial),"Jėgeriai: rebaixado à divisão de baixo pelo regulamento da federação (LFF), por ser time reserva do FBK Kaunas; não caiu: rebaixado porque os times-satélite (farm clubs) não podiam mais jogar a 1ª divisão (RSSSF, lito99.html: ""Zalgiris-2 Vilnius and Kauno Jegeriai Kaunas are relegated because next season farm clubs are not allowed to play in the 1st division""); a regra não é queda em campo (D-18)"
+1998/99,12,Lokomotyvas Vilnius,23,4,0,19,12,47,12,0,,Wikipédia (ordem oficial),"Lokomotyvas: ganhou a barragem, mas depois saiu da liga e foi dissolvido; não caiu: ganhou a barragem com o Lietava Jonava (RSSSF, lito99.html: 3-0 e 5-1) e jogou 1999 com o nome de Ardena Vilnius (lito99b.html: ""After 3rd Round Lokomotyvas Vilnius change name to Ardena Vilnius""), que a Wikipédia liga ao KS Polonia Wilno (identidade 1); a nota da Wikipédia (""later were withdrew from the league and dissolved"") contradiz a RSSSF: não caiu em campo"
+1998/99,13,Mastis Telšiai,12,1,0,11,4,40,3,0,,Wikipédia (ordem oficial),"não caiu: desistiu depois de 13 rodadas, e só os jogos do 1º turno contam (RSSSF, lito99.html: ""After 13 rounds, Mastis Telsiai withdrew; its first round matches count""); a desistência não é queda em campo (D-18)"
+1998/99,14,Panerys Vilnius,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"não caiu: desistiu depois de 6 rodadas, com os jogos anulados (RSSSF, lito99.html): não caiu em campo (D-18); sem números (resultados anulados): o Panerys desistiu depois de 6 rodadas, e todos os jogos dele foram anulados (RSSSF, lito99.html: ""After 6 rounds, Panerys Vilnius withdrew; all its matches were annulled""); fica fora da tabela, como na Wikipédia"
+1999,1,FBK Kaunas,18,12,5,1,36,10,41,0,campeao,Wikipédia (ordem oficial),
+1999,2,Žalgiris,18,10,6,2,33,9,36,0,,Wikipédia (ordem oficial),
+1999,3,Atlantas,18,9,6,3,34,24,33,0,,Wikipédia (ordem oficial),
+1999,4,Kareda Kaunas,18,9,3,6,31,18,30,0,,Wikipédia (ordem oficial),
+1999,5,Ekranas,18,7,8,3,22,11,29,0,,Wikipédia (ordem oficial),
+1999,6,Inkaras Kaunas,18,8,5,5,25,18,29,0,,Wikipédia (ordem oficial),
+1999,7,Nevėžis,18,3,7,8,10,22,16,0,,Wikipédia (ordem oficial),
+1999,8,Banga Gargždai,18,2,6,10,12,40,12,0,,Wikipédia (ordem oficial),
+1999,9,Polonia Wilno,18,2,5,11,10,26,11,0,,Wikipédia (ordem oficial),
+1999,10,Dainava Alytus,18,1,3,14,9,44,6,0,,Wikipédia (ordem oficial),"Dainava: rebaixado de início, mas readmitido depois pela federação (LFF)"
+2000,1,FBK Kaunas,36,26,8,2,115,24,86,0,campeao,Wikipédia (ordem oficial),
+2000,2,Žalgiris,36,25,8,3,108,28,83,0,,Wikipédia (ordem oficial),
+2000,3,Atlantas,36,21,4,11,70,45,67,0,,Wikipédia (ordem oficial),
+2000,4,Ekranas,36,18,8,10,57,31,62,0,,Wikipédia (ordem oficial),
+2000,5,Kareda Kaunas,36,17,9,10,56,49,60,0,,Wikipédia (ordem oficial),
+2000,6,Nevėžis,36,11,14,11,31,44,47,0,,Wikipédia (ordem oficial),
+2000,7,Dainava Alytus,36,8,9,19,34,66,33,0,,Wikipédia (ordem oficial),
+2000,8,Polonia Wilno,36,6,7,23,27,82,25,0,,Wikipédia (ordem oficial),"Polonija: ganhou a barragem, mas foi rebaixado à divisão de baixo pelo regulamento da federação (LFF), por ser time reserva do Žalgiris; não caiu: ganhou a barragem para ficar na 1ª divisão (RSSSF, lito00.html: ""Inkaras and Polonija remain at 1st level""), mas foi excluído por ser time-satélite do Žalgiris (lito01.html: ""Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius""); não caiu em campo (D-18)"
+2000,9,Inkaras Kaunas,36,5,6,25,28,95,21,0,,Wikipédia (ordem oficial),
+2000,10,Banga Gargždai,36,3,7,26,19,81,16,0,rebaixado,Wikipédia (ordem oficial),
+2001,1,FBK Kaunas,36,26,7,3,76,13,85,0,campeao,Wikipédia (ordem oficial),
+2001,2,Atlantas,36,19,12,5,66,29,69,0,,Wikipédia (ordem oficial),
+2001,3,Žalgiris,36,20,9,7,64,39,69,0,,Wikipédia (ordem oficial),
+2001,4,Ekranas,36,15,10,11,58,38,55,0,,Wikipédia (ordem oficial),
+2001,5,Inkaras Kaunas,36,11,12,13,50,44,45,0,,Wikipédia (ordem oficial),
+2001,6,Geležinis Vilkas,36,10,6,20,42,69,36,0,,Wikipédia (ordem oficial),
+2001,7,Nevėžis,36,8,11,17,33,54,35,0,,Wikipédia (ordem oficial),
+2001,8,Kareda Kaunas,36,7,13,16,32,61,34,0,,Wikipédia (ordem oficial),
+2001,9,Vėtra,36,7,11,18,32,57,32,0,rebaixado,Wikipédia (ordem oficial),
+2001,10,Dainava Alytus,36,7,9,20,34,83,30,0,rebaixado,Wikipédia (ordem oficial),
+2002,1,FBK Kaunas,32,24,6,2,85,20,78,0,campeao,Wikipédia (ordem oficial),
+2002,2,Atlantas,32,20,7,5,58,23,67,0,,Wikipédia (ordem oficial),
+2002,3,Ekranas,32,16,7,9,43,25,55,0,,Wikipédia (ordem oficial),
+2002,4,Žalgiris,32,12,11,9,46,37,47,0,,Wikipédia (ordem oficial),
+2002,5,Inkaras Kaunas,32,13,7,12,34,29,46,0,,Wikipédia (ordem oficial),"não caiu: 5º; desistiu antes de 2003 (RSSSF, lito03.html: ""Inkaras Kaunas apparently withdrew""); a saída não é queda em campo (D-18)"
+2002,6,Sūduva,32,11,8,13,44,50,41,0,,Wikipédia (ordem oficial),
+2002,7,Kareda Kaunas,32,8,10,14,30,56,34,0,,Wikipédia (ordem oficial),
+2002,8,Geležinis Vilkas,32,4,6,22,26,75,18,0,rebaixado,Wikipédia (ordem oficial),
+2002,9,Nevėžis,32,2,6,24,19,70,12,0,rebaixado,Wikipédia (ordem oficial),
+2003,1,FBK Kaunas,28,21,5,2,64,20,68,0,campeao,Wikipédia (ordem oficial),
+2003,2,Ekranas,28,18,8,2,50,19,62,0,,Wikipédia (ordem oficial),
+2003,3,Vėtra,28,13,8,7,42,22,47,0,,Wikipédia (ordem oficial),
+2003,4,Žalgiris,28,9,7,12,37,37,34,0,,Wikipédia (ordem oficial),
+2003,5,Atlantas,28,9,6,13,27,30,33,0,,Wikipédia (ordem oficial),
+2003,6,Sūduva,28,8,8,12,39,45,32,0,,Wikipédia (ordem oficial),
+2003,7,FC Vilnius,28,7,5,16,25,38,26,0,,Wikipédia (ordem oficial),
+2003,8,Kareda Kaunas,28,1,5,22,13,86,8,0,rebaixado,Wikipédia (ordem oficial),
+2004,1,FBK Kaunas,28,20,5,3,49,19,65,0,campeao,Wikipédia (ordem oficial),
+2004,2,Ekranas,28,20,2,6,59,22,62,0,,Wikipédia (ordem oficial),
+2004,3,Atlantas,28,15,5,8,36,29,50,0,,Wikipédia (ordem oficial),
+2004,4,Žalgiris,28,10,7,11,32,38,37,0,,Wikipédia (ordem oficial),
+2004,5,Vėtra,28,9,8,11,29,33,35,0,,Wikipédia (ordem oficial),
+2004,6,Šilutė,28,6,7,15,34,44,25,0,,Wikipédia (ordem oficial),
+2004,7,Sūduva,28,5,7,16,31,55,22,0,,Wikipédia (ordem oficial),
+2004,8,FC Vilnius,28,4,5,19,19,49,17,0,,Wikipédia (ordem oficial),
+2005,1,Ekranas,36,29,5,2,87,23,92,0,campeao,Wikipédia (ordem oficial),
+2005,2,FBK Kaunas,36,26,4,6,89,25,82,0,,Wikipédia (ordem oficial),
+2005,3,Sūduva,36,16,11,9,67,43,59,0,,Wikipédia (ordem oficial),
+2005,4,Vėtra,36,17,6,13,45,45,57,0,,Wikipédia (ordem oficial),
+2005,5,FC Vilnius,36,11,14,11,36,29,47,0,,Wikipédia (ordem oficial),
+2005,6,Šilutė,36,12,8,16,44,61,44,0,,Wikipédia (ordem oficial),
+2005,7,Atlantas,36,11,8,17,40,52,41,0,,Wikipédia (ordem oficial),
+2005,8,Žalgiris,36,11,8,17,40,52,41,0,,Wikipédia (ordem oficial),
+2005,9,FC Šiauliai,36,8,9,19,40,61,33,0,,Wikipédia (ordem oficial),
+2005,10,Nevėžis,36,0,5,31,18,115,5,0,,Wikipédia (ordem oficial),
+2006,1,FBK Kaunas,36,28,4,4,85,30,88,0,campeao,Wikipédia (ordem oficial),
+2006,2,Ekranas,36,20,7,9,63,39,67,0,,Wikipédia (ordem oficial),
+2006,3,Vėtra,36,17,10,9,49,35,61,0,,Wikipédia (ordem oficial),
+2006,4,Žalgiris,36,14,12,10,52,39,54,0,,Wikipédia (ordem oficial),
+2006,5,Sūduva,36,15,8,13,48,44,53,0,,Wikipédia (ordem oficial),
+2006,6,Atlantas,36,14,10,12,46,41,52,0,,Wikipédia (ordem oficial),
+2006,7,FC Vilnius,36,11,14,11,46,40,47,0,,Wikipédia (ordem oficial),
+2006,8,FC Šiauliai,36,10,11,15,42,46,41,0,,Wikipédia (ordem oficial),
+2006,9,Šilutė,36,5,3,28,25,77,18,0,,Wikipédia (ordem oficial),
+2006,10,Nevėžis,36,4,5,27,35,100,17,0,rebaixado,Wikipédia (ordem oficial),
+2007,1,FBK Kaunas,36,25,8,3,91,26,83,0,campeao,Wikipédia (ordem oficial),
+2007,2,Sūduva,36,20,8,8,66,34,68,0,,Wikipédia (ordem oficial),
+2007,3,Ekranas,36,19,9,8,83,36,66,0,,Wikipédia (ordem oficial),
+2007,4,Žalgiris,36,18,10,8,64,34,64,0,,Wikipédia (ordem oficial),
+2007,5,Vėtra,36,18,7,11,55,30,61,0,,Wikipédia (ordem oficial),
+2007,6,Atlantas,36,13,6,17,54,45,45,0,,Wikipédia (ordem oficial),
+2007,7,FC Vilnius,36,13,6,17,54,63,45,0,,Wikipédia (ordem oficial),"não caiu: 7º; excluído ou desistente pouco antes de 2008 (RSSSF, lito08.html: ""FK Vilnius excluded or withdrawn shortly before start season""); a saída não é queda em campo (D-18)"
+2007,8,FC Šiauliai,36,13,6,17,47,50,45,0,,Wikipédia (ordem oficial),
+2007,9,Šilutė,36,6,4,26,28,86,22,0,,Wikipédia (ordem oficial),
+2007,10,Interas Visaginas,36,2,2,32,16,154,8,0,rebaixado,Wikipédia (ordem oficial),
+2008,1,Ekranas,28,20,5,3,46,12,65,0,campeao,Wikipédia (ordem oficial),
+2008,2,FBK Kaunas,28,16,7,5,51,17,55,0,,Wikipédia (ordem oficial),"não caiu: 2º; saiu da liga em 20/03/2009 e foi rebaixado à 3ª divisão por ""conduta antiética"" (RSSSF, lito09.html: ""FBK Kaunas and Atlantas (Klaipėda) withdrew from the league on Mar 20, 2009""); a saída não é queda em campo (D-18)"
+2008,3,Vėtra,28,14,6,8,33,24,48,0,,Wikipédia (ordem oficial),"confronto direto: VET: 7, 5-3; SUD: 4, 3-5"
+2008,4,Sūduva,28,14,6,8,35,25,48,0,,Wikipédia (ordem oficial),"confronto direto: VET: 7, 5-3; SUD: 4, 3-5"
+2008,5,Žalgiris,28,6,10,12,27,41,28,0,,Wikipédia (ordem oficial),"confronto direto: Žalgiris 5 pontos, 7-6; Atlantas 5 pontos, 6-7; não caiu: 5º; teve a licença negada e foi rebaixado à 2ª divisão em 06/03/2009 (RSSSF, lito09.html: ""Žalgiris (Vilnius) were denied a license and demoted to the second level on Mar 6, 2009""); a saída não é queda em campo (D-18)"
+2008,6,Atlantas,28,7,7,14,31,44,28,0,,Wikipédia (ordem oficial),"confronto direto: Žalgiris 5 pontos, 7-6; Atlantas 5 pontos, 6-7; não caiu: 6º; saiu da liga em 20/03/2009 e foi rebaixado à 3ª divisão por ""conduta antiética"" (RSSSF, lito09.html: ""FBK Kaunas and Atlantas (Klaipėda) withdrew from the league on Mar 20, 2009""); a saída não é queda em campo (D-18)"
+2008,7,FC Šiauliai,28,5,9,14,24,41,24,0,,Wikipédia (ordem oficial),
+2008,8,Šilutė,28,3,4,21,19,62,13,0,rebaixado,Wikipédia (ordem oficial),
+2009,1,Ekranas,28,18,9,1,58,20,63,0,campeao,Wikipédia (ordem oficial),
+2009,2,Vėtra,28,16,9,3,55,22,57,0,,Wikipédia (ordem oficial),
+2009,3,Sūduva,28,14,11,3,55,22,53,0,,Wikipédia (ordem oficial),
+2009,4,FC Šiauliai,28,13,3,12,40,34,42,0,,Wikipédia (ordem oficial),
+2009,5,Tauras Tauragė,28,10,8,10,26,22,38,0,,Wikipédia (ordem oficial),
+2009,6,Banga Gargždai,28,7,6,15,25,49,27,0,,Wikipédia (ordem oficial),
+2009,7,Atletas Kaunas,28,4,3,21,19,63,15,0,,Wikipédia (ordem oficial),
+2009,8,Kruoja Pakruojis,28,2,7,19,24,70,13,0,,Wikipédia (ordem oficial),
+2010,1,Ekranas,27,20,3,4,64,19,63,0,campeao,Wikipédia (ordem oficial),
+2010,2,Sūduva,27,16,8,3,56,16,56,0,,Wikipédia (ordem oficial),"confronto direto: Sūduva 3 pontos, 1-1; Žalgiris 3 pontos, 1-1"
+2010,3,Žalgiris,27,16,8,3,47,16,56,0,,Wikipédia (ordem oficial),"confronto direto: Sūduva 3 pontos, 1-1; Žalgiris 3 pontos, 1-1"
+2010,4,Tauras Tauragė,27,14,5,8,41,27,47,0,,Wikipédia (ordem oficial),
+2010,5,FC Šiauliai,27,11,8,8,37,28,41,0,,Wikipédia (ordem oficial),
+2010,6,Banga Gargždai,27,10,9,8,34,30,39,0,,Wikipédia (ordem oficial),
+2010,7,Kruoja Pakruojis,27,8,11,8,41,45,35,0,,Wikipédia (ordem oficial),
+2010,8,FC Klaipėda,27,3,6,18,19,74,15,0,,Wikipédia (ordem oficial),
+2010,9,Mažeikiai,27,2,6,19,17,59,12,0,,Wikipédia (ordem oficial),
+2010,10,Atletas Kaunas,27,0,6,21,14,56,0,-6,rebaixado,Wikipédia (ordem oficial),Atletas: 6 pontos a menos no início da temporada por irregularidades no processo de licenciamento
+2010,11,Vėtra,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"não caiu: desistiu depois da 17ª rodada, com os resultados anulados (RSSSF, lito2010.html): não caiu em campo (D-18); sem números (resultados anulados): o Vėtra desistiu depois da 17ª rodada (16 jogos) e teve todos os resultados anulados (RSSSF, lito2010.html: ""withdrew after round 17; all results annulled""; a Wikipédia tira o clube da tabela e deixa os jogos na matriz)"
+2011,1,Ekranas,33,24,8,1,68,14,80,0,campeao,Wikipédia (ordem oficial),
+2011,2,Žalgiris,33,22,6,5,56,17,72,0,,Wikipédia (ordem oficial),
+2011,3,Sūduva,33,19,8,6,70,19,65,0,,Wikipédia (ordem oficial),
+2011,4,FC Šiauliai,33,16,11,6,45,30,59,0,,Wikipédia (ordem oficial),
+2011,5,Kruoja Pakruojis,33,13,10,10,43,34,49,0,,Wikipédia (ordem oficial),
+2011,6,Banga Gargždai,33,13,7,13,51,37,46,0,,Wikipédia (ordem oficial),
+2011,7,Tauras Tauragė,33,11,12,10,50,38,45,0,,Wikipédia (ordem oficial),confronto direto: TAU: 7; DAI: 1
+2011,8,Dainava Alytus,33,13,6,14,53,54,45,0,,Wikipédia (ordem oficial),confronto direto: TAU: 7; DAI: 1
+2011,9,Mažeikiai,33,9,9,15,36,54,36,0,,Wikipédia (ordem oficial),"não caiu: não pediu a licença para 2012 (RSSSF, lito2011.html: ""FK Mažeikiai and FC Klaipėda did not apply for a license for the 2012 season""); a saída não é queda em campo (D-18)"
+2011,10,FBK Kaunas,33,8,8,17,41,53,26,-6,,Wikipédia (ordem oficial),"FBK Kaunas: 6 pontos a menos antes do início da temporada por dívidas com um ex-jogador; não caiu: só teve a licença para a 2ª divisão, e o clube foi refundado como Kauno FBK, na 4ª (RSSSF, lito2011.html: ""FBK Kaunas were only granted a license for the second level""); a saída não é queda em campo (D-18)"
+2011,11,Atlantas,33,3,2,28,28,121,11,0,,Wikipédia (ordem oficial),
+2011,12,FC Klaipėda,33,2,3,28,19,89,9,0,,Wikipédia (ordem oficial),"não caiu: não pediu a licença para 2012 (RSSSF, lito2011.html: ""FK Mažeikiai and FC Klaipėda did not apply for a license for the 2012 season""); a saída não é queda em campo (D-18)"
+2012,1,Ekranas,36,27,7,2,83,25,88,0,campeao,Wikipédia (ordem oficial),
+2012,2,Žalgiris,36,27,6,3,80,22,87,0,,Wikipédia (ordem oficial),
+2012,3,Sūduva,36,21,7,8,77,37,70,0,,Wikipédia (ordem oficial),
+2012,4,Kruoja Pakruojis,36,20,5,11,56,31,65,0,,Wikipédia (ordem oficial),
+2012,5,FC Šiauliai,36,17,4,15,79,57,55,0,,Wikipédia (ordem oficial),
+2012,6,Banga Gargždai,36,13,8,15,43,41,47,0,,Wikipédia (ordem oficial),
+2012,7,Dainava Alytus,36,9,5,22,42,71,32,0,,Wikipédia (ordem oficial),
+2012,8,Atlantas,36,7,6,23,33,92,27,0,,Wikipédia (ordem oficial),
+2012,9,Tauras Tauragė,36,7,2,27,35,97,23,0,,Wikipédia (ordem oficial),
+2012,10,REO Vilnius,36,5,4,27,26,81,19,0,,Wikipédia (ordem oficial),"não caiu: desistiu em agosto, com os jogos que faltavam dados por W.O. de 0-3 (RSSSF, lito2012.html: ""REO Vilnius withdrew in August 2012 and had all remaining matches awarded 0-3 losses against them""); a saída não é queda em campo (D-18)"
+2013,1,Žalgiris,32,22,7,3,77,19,73,0,campeao,Wikipédia (ordem oficial),
+2013,2,Atlantas,32,22,5,5,64,23,71,0,,Wikipédia (ordem oficial),
+2013,3,Ekranas,32,20,4,8,58,34,64,0,,Wikipédia (ordem oficial),
+2013,4,Sūduva,32,18,8,6,73,33,62,0,,Wikipédia (ordem oficial),
+2013,5,Kruoja Pakruojis,32,13,9,10,46,47,48,0,,Wikipédia (ordem oficial),
+2013,6,Banga Gargždai,32,10,5,17,39,56,35,0,,Wikipédia (ordem oficial),
+2013,7,FC Šiauliai,32,6,7,19,34,65,25,0,,Wikipédia (ordem oficial),
+2013,8,Dainava Alytus,32,4,5,23,27,74,17,0,,Wikipédia (ordem oficial),
+2013,9,Tauras Tauragė,32,3,2,27,25,92,11,0,rebaixado,Wikipédia (ordem oficial),
+2014,1,Žalgiris,36,25,9,2,92,17,84,0,campeao,Wikipédia (ordem oficial),
+2014,2,Kruoja Pakruojis,36,19,9,8,67,34,66,0,,Wikipédia (ordem oficial),
+2014,3,Atlantas,36,19,8,9,76,36,65,0,,Wikipédia (ordem oficial),
+2014,4,Riteriai,36,18,9,9,65,38,63,0,,Wikipédia (ordem oficial),
+2014,5,Sūduva,36,17,11,8,70,38,62,0,,Wikipédia (ordem oficial),
+2014,6,Ekranas,36,12,9,15,51,58,45,0,,Wikipédia (ordem oficial),"não caiu: 6º; rebaixado à força (""Demoted""), sem a licença para 2015 (RSSSF, lito2014.html: ""Demoted""); a saída não é queda em campo (D-18)"
+2014,7,FC Šiauliai,36,12,4,20,50,63,40,0,,Wikipédia (ordem oficial),
+2014,8,Klaipėdos Granitas,36,9,10,17,47,67,37,0,,Wikipédia (ordem oficial),
+2014,9,Banga Gargždai,36,8,6,22,29,65,30,0,rebaixado,Wikipédia (ordem oficial),
+2014,10,Dainava Alytus,36,2,3,31,12,143,9,0,rebaixado,Wikipédia (ordem oficial),
+2015,1,Žalgiris,36,31,1,4,104,25,94,0,campeao,Wikipédia (ordem oficial),
+2015,2,Riteriai,36,27,3,6,92,33,84,0,,Wikipédia (ordem oficial),
+2015,3,Atlantas,36,21,7,8,65,34,70,0,,Wikipédia (ordem oficial),
+2015,4,Sūduva,36,21,4,11,76,34,67,0,,Wikipédia (ordem oficial),
+2015,5,Kauno Žalgiris,36,13,6,17,47,74,45,0,,Wikipédia (ordem oficial),
+2015,6,Utenis Utena,36,11,9,16,41,50,42,0,,Wikipédia (ordem oficial),
+2015,7,Stumbras,36,11,8,17,51,74,41,0,,Wikipédia (ordem oficial),
+2015,8,Klaipėdos Granitas,36,6,9,21,37,83,27,0,,Wikipédia (ordem oficial),"não caiu: desclassificado depois da 34ª rodada, com os jogos que faltavam dados por W.O. de 0-3 (RSSSF, lito2015.html: ""Klaipėdos Granitas disqualified after round 34""); a saída não é queda em campo (D-18)"
+2015,9,FC Šiauliai,36,5,5,26,37,94,20,0,rebaixado,Wikipédia (ordem oficial),"pontos no confronto direto: Kruoja Pakruojis–Šiauliai 2–2, Šiauliai–Kruoja Pakruojis 1–0, Kruoja Pakruojis–Šiauliai 2–3, Šiauliai–Kruoja Pakruojis 3–0"
+2015,10,Kruoja Pakruojis,36,4,8,24,23,72,20,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Kruoja Pakruojis–Šiauliai 2–2, Šiauliai–Kruoja Pakruojis 1–0, Kruoja Pakruojis–Šiauliai 2–3, Šiauliai–Kruoja Pakruojis 3–0; não caiu: desistiu depois da 24ª rodada, com os jogos que faltavam dados por W.O. de 0-3 (RSSSF, lito2015.html: ""Kruoja (Pakruojis) withdrew after round 24""); a saída não é queda em campo (D-18)"
+2016,1,Žalgiris,33,24,4,5,74,29,76,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2016,2,Riteriai,33,20,7,6,55,26,67,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2016,3,Sūduva,33,17,7,9,55,41,58,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Sūduva–Atlantas 1–0, Atlantas–Sūduva 1–2, Sūduva–Atlantas 3–3, Atlantas–Sūduva 2–1"
+2016,4,Atlantas,33,16,8,9,42,32,56,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Sūduva–Atlantas 1–0, Atlantas–Sūduva 1–2, Sūduva–Atlantas 3–3, Atlantas–Sūduva 2–1"
+2016,5,Stumbras,33,8,9,16,43,63,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2016,6,Jonava,33,8,8,17,35,58,32,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2016,7,Utenis Utena,28,4,4,20,24,47,16,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2016,8,Kauno Žalgiris,28,2,9,17,23,55,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,1,Sūduva,33,21,8,4,73,31,71,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,2,Žalgiris,33,20,7,6,62,31,67,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,3,Riteriai,33,18,10,5,53,27,64,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,4,Jonava,33,10,8,15,40,53,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,5,Atlantas,33,8,12,13,39,43,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,6,Utenis Utena,33,8,9,16,30,56,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","não caiu: desistiu antes de 2018 (RSSSF, lito2017.html: ""Kauno Žalgiris were reprieved from relegation after Utenis withdrew for the 2018 season""); a saída não é queda em campo (D-18)"
+2017,7,Stumbras,28,4,10,14,23,42,22,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2017,8,Kauno Žalgiris,28,3,6,19,19,56,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2018,1,Sūduva,33,24,5,4,72,20,77,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2018,2,Žalgiris,33,23,6,4,70,23,75,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2018,3,Riteriai,33,14,9,10,46,29,51,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","Trakai à frente de Stumbras pelo confronto direto: record, Trakai 8, Stumbras 5"
+2018,4,Stumbras,33,15,6,12,45,35,51,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","Trakai à frente de Stumbras pelo confronto direto: record, Trakai 8, Stumbras 5"
+2018,5,Kauno Žalgiris,33,11,6,16,29,41,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2018,6,Atlantas,33,6,6,21,28,75,24,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2018,7,Palanga,28,5,5,18,17,58,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2018,8,Jonava,28,4,7,17,24,50,19,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019,1,Sūduva,33,29,0,4,95,24,87,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019,2,Žalgiris,33,24,2,7,79,29,74,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019,3,Riteriai,33,16,7,10,57,36,55,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019,4,Kauno Žalgiris,33,16,5,12,54,45,53,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019,5,Panevėžys,33,10,7,16,49,63,37,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019,6,Atlantas,33,7,5,21,30,78,26,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","não caiu: excluído da liga e rebaixado à II Lyga por manipulação de resultados (Wikipédia, temporada de 2019: ""FK Atlantas Klaipėda and FK Palanga have been excluded from the A Lyga due to manipulation of the match results""); a exclusão não é queda em campo (D-18)"
+2019,7,Palanga,28,6,1,21,29,70,19,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","não caiu: excluído da liga e rebaixado à II Lyga por manipulação de resultados (Wikipédia, temporada de 2019: ""FK Atlantas Klaipėda and FK Palanga have been excluded from the A Lyga due to manipulation of the match results""); a exclusão não é queda em campo (D-18)"
+2019,8,Stumbras,28,4,3,21,12,60,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","não caiu: teve a licença cassada em 28/06/2019, com os jogos que faltavam dados por W.O. de 0-3 (RSSSF, lito2019.html: ""on Jun 28, Stumbras' license to play in the A Lyga was cancelled""); a saída não é queda em campo (D-18)"
+2020,1,Žalgiris,20,14,3,3,42,14,45,0,campeao,Wikipédia (ordem oficial),
+2020,2,Sūduva,20,13,4,3,32,18,43,0,,Wikipédia (ordem oficial),
+2020,3,Kauno Žalgiris,20,12,2,6,30,18,38,0,,Wikipédia (ordem oficial),
+2020,4,Banga Gargždai,20,3,7,10,16,30,16,0,,Wikipédia (ordem oficial),
+2020,5,Panevėžys,20,2,6,12,19,38,12,0,,Wikipédia (ordem oficial),
+2020,6,Riteriai,20,2,6,12,17,38,12,0,,Wikipédia (ordem oficial),
+2021,1,Žalgiris,36,23,10,3,76,28,79,0,campeao,Wikipédia (ordem oficial),
+2021,2,Sūduva,36,21,7,8,64,33,70,0,,Wikipédia (ordem oficial),
+2021,3,Kauno Žalgiris,36,18,9,9,55,39,63,0,,Wikipédia (ordem oficial),
+2021,4,Panevėžys,36,16,12,8,55,40,60,0,,Wikipédia (ordem oficial),
+2021,5,Hegelmann,36,14,11,11,53,38,53,0,,Wikipédia (ordem oficial),
+2021,6,Riteriai,36,10,16,10,49,37,46,0,,Wikipédia (ordem oficial),
+2021,7,Banga Gargždai,36,10,6,20,40,71,36,0,,Wikipédia (ordem oficial),
+2021,8,Džiugas Telšiai,36,8,12,16,47,60,36,0,,Wikipédia (ordem oficial),
+2021,9,Dainava,36,9,11,16,39,56,35,-3,rebaixado,Wikipédia (ordem oficial),"DFK Dainava: começou a temporada com 3 pontos a menos por não cumprir os critérios de licenciamento, mas foi admitido pela regra de exceção"
+2021,10,Nevėžis,36,2,4,30,15,91,10,0,rebaixado,Wikipédia (ordem oficial),
+2022,1,Žalgiris,36,26,6,4,85,27,84,0,campeao,Wikipédia (ordem oficial),
+2022,2,Kauno Žalgiris,36,18,9,9,55,37,63,0,,Wikipédia (ordem oficial),
+2022,3,Panevėžys,36,18,8,10,50,31,62,0,,Wikipédia (ordem oficial),
+2022,4,Hegelmann,36,16,13,7,62,32,61,0,,Wikipédia (ordem oficial),
+2022,5,Riteriai,36,17,8,11,53,41,59,0,,Wikipédia (ordem oficial),
+2022,6,Sūduva,36,15,10,11,48,40,55,0,,Wikipédia (ordem oficial),
+2022,7,FA Šiauliai,36,13,11,12,39,39,50,0,,Wikipédia (ordem oficial),
+2022,8,Banga Gargždai,36,6,12,18,33,54,30,0,,Wikipédia (ordem oficial),
+2022,9,Džiugas Telšiai,36,5,12,19,34,67,27,0,,Wikipédia (ordem oficial),
+2022,10,Jonava,36,0,3,33,12,103,3,0,rebaixado,Wikipédia (ordem oficial),
+2023,1,Panevėžys,36,26,9,1,64,14,87,0,campeao,Wikipédia (ordem oficial),
+2023,2,Žalgiris,36,23,6,7,67,28,75,0,,Wikipédia (ordem oficial),
+2023,3,FA Šiauliai,36,16,14,6,51,35,62,0,,Wikipédia (ordem oficial),
+2023,4,Kauno Žalgiris,36,15,14,7,61,40,59,0,,Wikipédia (ordem oficial),
+2023,5,Hegelmann,36,18,5,13,62,43,59,0,,Wikipédia (ordem oficial),
+2023,6,Banga Gargždai,36,10,6,20,22,52,36,0,,Wikipédia (ordem oficial),
+2023,7,Sūduva,36,10,5,21,28,60,35,0,,Wikipédia (ordem oficial),
+2023,8,Dainava,36,7,10,19,25,40,31,0,,Wikipédia (ordem oficial),
+2023,9,Džiugas Telšiai,36,4,13,19,25,57,25,0,,Wikipédia (ordem oficial),
+2023,10,Riteriai,36,5,10,21,26,62,25,0,rebaixado,Wikipédia (ordem oficial),
+2024,1,Žalgiris,36,24,7,5,76,31,79,0,campeao,Wikipédia (ordem oficial),
+2024,2,Hegelmann,36,19,10,7,60,40,67,0,,Wikipédia (ordem oficial),
+2024,3,Kauno Žalgiris,36,15,9,12,43,40,54,0,,Wikipédia (ordem oficial),
+2024,4,Dainava,36,12,9,15,33,40,45,0,,Wikipédia (ordem oficial),
+2024,5,Banga Gargždai,36,10,13,13,37,46,43,0,,Wikipédia (ordem oficial),
+2024,6,Džiugas Telšiai,36,11,9,16,33,48,42,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Džiugas 8, Šiauliai 2"
+2024,7,FA Šiauliai,36,10,12,14,39,50,42,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Džiugas 8, Šiauliai 2"
+2024,8,Panevėžys,36,9,14,13,34,40,41,0,,Wikipédia (ordem oficial),
+2024,9,Sūduva,36,9,12,15,33,38,39,0,,Wikipédia (ordem oficial),
+2024,10,TransINVEST,36,11,5,20,35,50,38,0,rebaixado,Wikipédia (ordem oficial),
+2025,1,Kauno Žalgiris,36,22,9,5,67,26,75,0,campeao,Wikipédia (ordem oficial),
+2025,2,Hegelmann,36,21,4,11,56,43,67,0,,Wikipédia (ordem oficial),
+2025,3,Žalgiris,36,17,11,8,54,41,62,0,,Wikipédia (ordem oficial),
+2025,4,Sūduva,36,15,14,7,48,36,59,0,,Wikipédia (ordem oficial),
+2025,5,FA Šiauliai,36,14,10,12,59,53,52,0,,Wikipédia (ordem oficial),
+2025,6,Panevėžys,36,14,7,15,56,49,49,0,,Wikipédia (ordem oficial),
+2025,7,Džiugas Telšiai,36,13,7,16,37,45,46,0,,Wikipédia (ordem oficial),
+2025,8,Banga Gargždai,36,11,9,16,38,36,42,0,,Wikipédia (ordem oficial),
+2025,9,Riteriai,36,6,8,22,37,74,26,0,,Wikipédia (ordem oficial),
+2025,10,Dainava,36,3,9,24,27,76,18,0,rebaixado,Wikipédia (ordem oficial),
+2026,1,Kauno Žalgiris,32,16,10,6,62,25,58,0,campeao,Wikipédia (ordem oficial),
+2026,2,Sūduva,32,15,11,6,43,32,56,0,,Wikipédia (ordem oficial),
+2026,3,Žalgiris,32,16,6,10,51,36,54,0,,Wikipédia (ordem oficial),
+2026,4,TransINVEST,32,15,7,10,52,40,52,0,,Wikipédia (ordem oficial),
+2026,5,Banga Gargždai,32,11,9,12,35,34,42,0,,Wikipédia (ordem oficial),"saldo de gols no confronto direto: Banga +1, Džiugas -1"
+2026,6,Džiugas Telšiai,32,11,9,12,43,48,42,0,,Wikipédia (ordem oficial),"saldo de gols no confronto direto: Banga +1, Džiugas -1"
+2026,7,Panevėžys,32,11,5,16,34,48,38,0,,Wikipédia (ordem oficial),
+2026,8,Hegelmann,32,4,14,14,33,58,26,0,,Wikipédia (ordem oficial),
+2026,9,FA Šiauliai,32,5,9,18,28,60,24,0,,Wikipédia (ordem oficial),
+2026,10,Riteriai,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números (resultados anulados): a federação cassou a licença do Riteriai depois da 17ª rodada e o expulsou; como ele jogou menos da metade dos jogos, os resultados saíram da tabela (RSSSF, lito2026.html: ""After Round 17, the LFF revoked the Riteriai's Toplyga license and expelled them from the league. Because they played less than half their games, their results were removed from the table""; Wikipédia: ""DR"")"
+1922,1,LFLS Kaunas,9,9,0,0,48,4,18,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1922,2,Kovas Kaunas,9,4,2,3,20,7,10,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1922,3,LFLS Kaunas II,9,4,0,5,3,29,8,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1922,4,Aviacija Kaunas,5,3,1,1,7,5,7,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1922,5,Makabi Kaunas,9,3,1,5,5,10,7,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1922,6,BAB,9,0,0,9,1,29,0,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1923,1,LFLS Kaunas,5,3,1,1,12,4,7,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1923,2,KSK Kaunas,5,2,1,2,10,13,5,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1923,3,Kovas Kaunas,5,1,2,2,6,9,4,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1923,4,Makabi Kaunas,3,1,0,2,1,3,2,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1924,1,Kovas Kaunas,6,4,1,1,15,5,9,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final Kovas Kaunas 2-1 Sportverein Klaipėda
+1924,2,Sportverein Klaipėda,5,4,0,1,16,7,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1924,3,LFLS Kaunas,6,3,2,1,17,8,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,4,MTV Klaipėda,5,3,0,2,14,10,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,5,MTV Šilutė,5,3,0,2,7,8,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,6,KSK Kaunas,6,2,0,4,12,17,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,7,Freya Klaipėda,5,3,0,2,11,15,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,8,Makabi Kaunas,6,1,1,4,5,19,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,9,Spielvereinigung Klaipėda,5,2,0,3,17,12,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1924,10,Šarūnas Klaipėda,5,0,0,5,6,19,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,1,Kovas Kaunas,6,5,0,1,13,4,10,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final Kovas Kaunas 2-0 LFLS Šiauliai
+1925,2,LFLS Šiauliai,4,4,0,0,15,3,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1925,3,Freya Klaipėda,10,8,1,1,27,13,17,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,4,Spielvereinigung Klaipėda,10,7,1,2,36,15,15,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,5,LFLS Kaunas,6,3,0,3,11,11,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,6,Žiežirba Šiauliai,4,2,0,2,4,10,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,7,MTV Klaipėda,10,5,1,4,26,22,11,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,8,KSK Kaunas,6,2,1,3,10,13,5,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,9,Makabi Šiauliai,4,0,0,4,2,8,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,10,Vorwarts Šilutė,10,3,2,5,14,18,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,11,Makabi Kaunas,6,1,1,4,5,11,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,12,VfR Klaipėda,10,3,0,7,9,30,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1925,13,Sportverein Klaipėda,10,1,1,8,8,22,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,1,Kovas Kaunas,6,4,1,1,24,12,9,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final Kovas Kaunas 2-0 LFLS Šiauliai; final Kovas Kaunas 3-2 KSS Klaipėda
+1926,2,KSS Klaipėda,10,9,0,1,31,17,18,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1926,3,LFLS Šiauliai,6,5,1,0,19,2,11,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1926,4,Sportverein Pagėgiai,4,3,1,0,10,3,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1926,5,Freya Klaipėda,10,7,0,3,21,18,14,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,6,LFLS Kaunas,6,3,1,2,10,9,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,7,Žiežirba Šiauliai,6,3,1,2,5,9,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,8,SV Juknaičiai,4,1,1,2,12,5,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,9,Spielvereinigung Klaipėda,10,6,1,3,22,16,13,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,10,Makabi Kaunas,6,2,1,3,6,14,5,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,11,Makabi Šiauliai,6,2,0,4,3,1,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,12,Rembyno Sportverein,4,1,0,3,1,15,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,13,MTV Klaipėda,10,4,0,6,15,13,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,14,KSK Kaunas,6,1,1,4,13,18,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,15,ZAK Šiauliai,6,1,0,5,1,16,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,16,Vorwarts Šilutė,10,1,3,6,18,36,5,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1926,17,VfR Klaipėda,10,0,2,8,5,12,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,1,LFLS Kaunas,8,8,0,0,26,4,16,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final LFLS Kaunas 3-1 Sportverein Pagėgiai
+1927,2,Sportverein Pagėgiai,6,6,0,0,31,4,12,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1927,3,Spielvereinigung Klaipėda,8,6,1,1,30,18,13,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1927,4,LFLS Šiauliai,,,,,,,,,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",sem números (a RSSSF só dá a ordem do grupo)
+1927,5,KSS Klaipėda,8,6,0,2,40,14,12,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,6,KSK Kaunas,8,4,1,3,18,15,9,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,7,Sportverein Gudai,6,3,0,3,15,12,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,8,Makabi Šiauliai,,,,,,,,,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",sem números (a RSSSF só dá a ordem do grupo)
+1927,9,Freya Klaipėda,8,3,1,4,21,23,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,10,Kovas Kaunas,8,3,0,5,8,9,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,11,Natkiskiu Sportverein,6,2,0,4,9,23,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,12,Spielvereinigung Klaipėda II,8,3,1,4,16,27,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,13,Makabi Kaunas,8,2,1,5,10,20,5,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,14,Sportverein Stoniškiai,6,1,0,5,13,29,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,15,Sparta Kowno,8,1,2,5,4,18,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1927,16,Vorwarts Šilutė,8,0,1,7,13,38,1,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,1,KSS Klaipėda,8,7,0,1,29,15,14,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final KSS Klaipėda 3-1 LFLS Kaunas
+1928,2,LFLS Kaunas,10,9,1,0,26,8,19,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1928,3,Sportverein Pagėgiai,4,4,0,0,25,5,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,4,LDS Šiauliai,2,2,0,0,11,1,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1928,5,KSK Kaunas,10,6,3,1,21,8,15,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,6,Spielvereinigung Klaipėda,8,4,0,4,21,22,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,7,Sportverein Stoniškiai,4,3,0,1,17,11,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,8,ŠSK Šiauliai,2,1,0,1,1,5,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1928,9,Kovas Kaunas,10,4,2,4,20,19,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,10,SSK Klaipėda,8,4,0,4,16,19,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,11,Sportverein Pagėgiai-2,4,1,0,3,12,16,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,12,Makabi Šiauliai,1,0,0,1,0,0,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1928,13,Sparta Kowno,10,3,1,6,20,20,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,14,Freya Klaipėda,8,3,0,5,15,19,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,15,Sportverein Stoniškiai-2,4,1,0,3,7,16,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,16,Kraft Šiauliai,1,0,0,1,0,6,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1928,17,Makabi Kaunas,10,2,2,6,10,19,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,18,Vorwarts Šilutė,8,2,0,6,16,22,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,19,Sportverein Gudai,4,1,0,3,4,17,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1928,20,Kultus Kaunas,10,1,1,8,7,30,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,1,KSS Klaipėda,8,7,1,0,43,3,15,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final KSS Klaipėda 4-2 LFLS Kaunas
+1929,2,LFLS Kaunas,10,8,0,2,35,6,16,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1929,3,Kultus Kaunas,10,7,1,2,27,17,15,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,4,Freya Klaipėda,8,5,0,3,16,15,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,5,Tauras Kaunas,10,5,2,3,27,22,12,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,6,Spielvereinigung Klaipėda,8,3,2,3,13,9,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,7,Kovas Kaunas,10,4,2,4,22,21,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,8,SSK Klaipėda,8,3,1,4,18,21,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,9,Sparta Kowno,10,2,2,6,11,35,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,10,Vorwarts Šilutė,8,0,0,8,6,48,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1929,11,Makabi Kaunas,10,0,1,9,3,24,1,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,1,KSS Klaipėda,6,5,1,0,23,6,11,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: semifinal KSS Klaipėda 9-0 Makabi Šiauliai; final KSS Klaipėda 1-1 LFLS Kaunas; final KSS Klaipėda 3-1 LFLS Kaunas
+1930,2,LFLS Kaunas,6,5,1,0,25,11,11,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1930,3,Makabi Šiauliai,6,4,1,1,18,4,9,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1930,4,Sveikata Kybartai,2,2,0,0,17,1,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1930,5,Spielvereinigung Klaipėda,6,4,0,2,14,12,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,6,Tauras Kaunas,6,3,1,2,15,14,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,7,ŠSK Šiauliai,3,2,1,0,4,2,5,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,8,LFLS Marijampolė,2,1,0,1,1,8,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,9,Kovas Kaunas,6,3,0,3,23,15,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,10,Tempo Šiauliai,3,2,0,1,2,4,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,11,Freya Klaipėda,6,1,1,4,9,16,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,12,Tauras Vilkaviškis,2,0,0,2,0,9,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,13,LGSF Kaunas,6,3,0,3,12,14,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,14,LDS Šiauliai,6,2,0,4,4,14,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,15,MTV Klaipėda,6,1,0,5,3,15,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,16,Makabi Kaunas,6,2,1,3,10,19,5,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,17,Žinia Šiauliai,6,0,2,4,6,10,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,18,Sparta Kowno,6,2,0,4,11,18,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1930,19,Kultus Kaunas,6,1,1,4,6,11,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1931,1,KSS Klaipėda,6,4,2,0,24,7,10,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1931,2,Kovas Kaunas,6,4,0,2,22,14,8,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1931,3,Freya Klaipėda,6,3,1,2,7,16,7,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1931,4,Sveikata Kybartai,6,2,2,2,14,14,6,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1931,5,LGSF Kaunas,6,3,0,3,12,12,6,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1931,6,LFLS Kaunas,6,2,1,3,11,10,5,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1931,7,Tauras Kaunas,6,0,0,6,1,18,0,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,1,LFLS Kaunas,7,6,0,1,20,6,12,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos); campeão: desempate LFLS Kaunas 6-1 KSS Klaipėda
+1932,2,KSS Klaipėda,7,5,2,0,29,7,12,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,3,LGSF Kaunas,7,3,2,2,18,9,8,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,4,Sveikata Kybartai,7,4,0,3,12,9,8,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,5,Kovas Kaunas,7,2,3,2,18,9,7,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,6,Makabi Kaunas,7,2,1,4,9,29,5,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,7,Freya VfR Klaipėda,7,1,1,5,5,10,3,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1932,8,Makabi Šiauliai,7,0,1,6,2,34,1,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,1,Kovas Kaunas,12,8,3,1,33,13,19,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,2,LFLS Kaunas,12,7,4,1,23,16,18,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,3,LGSF Kaunas,12,5,2,5,37,27,12,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,4,KSS Klaipėda,12,5,1,6,28,24,11,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,5,Spielvereinigung Klaipėda,12,5,1,6,11,15,11,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,6,Makabi Kaunas,12,1,4,7,13,36,6,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1933,7,Sveikata Kybartai,12,0,5,7,10,24,5,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1934,1,MSK Kaunas,11,6,2,3,30,14,14,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos); campeão: desempate MSK Kaunas 2-2 LFLS Kaunas; desempate MSK Kaunas 5-1 LFLS Kaunas
+1934,2,LFLS Kaunas,11,6,2,3,28,12,14,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1934,3,LGSF Kaunas,11,6,2,3,31,18,14,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1934,4,Kovas Kaunas,11,5,3,3,34,15,13,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1934,5,KSS Klaipėda,11,4,2,5,22,33,10,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1934,6,Sveikata Kybartai,11,2,3,6,19,36,7,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1934,7,Makabi Panevėžys,6,0,0,6,2,38,0,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1935,1,Kovas Kaunas,10,6,1,3,24,15,13,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final regional Kovas Kaunas 3-0 MSK Kaunas; semifinal Kovas Kaunas 6-2 Šaulys Ukmergė; final Kovas Kaunas 3-2 KSS Klaipėda
+1935,2,KSS Klaipėda,4,4,0,0,24,1,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1935,3,Kareda Kaunas,5,5,0,0,25,1,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1935,4,Šaulys Ukmergė,1,1,0,0,4,0,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada); o mata-mata fica fora dos números
+1935,5,Šaulys Panevėžys,2,2,0,0,9,1,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1935,6,Orija Kalvarija,1,1,0,0,2,1,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada); o mata-mata fica fora dos números
+1935,7,Džiugas Telšiai,1,1,0,0,3,1,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada); o mata-mata fica fora dos números
+1935,8,MSK Kaunas,10,5,3,2,21,8,13,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1935,9,VIII PP Šiauliai,5,3,1,1,18,14,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,10,Šaulys Klaipėda,4,2,0,2,6,11,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,11,MSK Panevėžys,2,1,0,1,6,4,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,12,Sveikata Kybartai,1,0,0,1,1,2,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1935,13,Šaulys Seda,1,0,0,1,1,3,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1935,14,Sparta Ukmergė,1,0,0,1,0,4,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada)
+1935,15,LFLS Kaunas,10,4,3,3,23,18,11,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,16,ŠSK Šiauliai,5,3,1,1,16,13,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,17,MSK Klaipėda,3,1,0,2,5,13,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,18,JSO Panevėžys,2,0,0,2,1,11,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,19,LGSF Kaunas,10,3,4,3,18,24,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,20,Makabi Šiauliai,5,1,1,3,11,18,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,21,KDS Klaipėda,3,0,0,3,1,11,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,22,Tauras Kaunas,10,2,3,5,10,18,7,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,23,LGSF Šiauliai,5,1,1,3,7,18,3,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,24,CJSO Kaunas,10,2,2,6,10,23,6,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1935,25,JSO Šiauliai,5,0,0,5,3,16,0,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos)
+1936,1,Kovas Kaunas,7,7,0,0,25,3,14,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,2,LFLS Kaunas,7,5,0,2,15,13,10,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,3,LGSF Kaunas,7,4,0,3,12,12,8,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,4,MSK Kaunas,7,3,1,3,13,7,7,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,5,Tauras Kaunas,7,3,0,4,11,16,6,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,6,CJSO Kaunas,7,3,0,4,7,15,6,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,7,KSS Klaipėda,7,2,1,4,18,15,5,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1936,8,Šaulys Klaipėda,7,0,0,7,5,25,0,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,1,KSS Klaipėda,16,13,2,1,61,17,28,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,2,Kovas Kaunas,16,8,5,3,33,19,21,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,3,LFLS Kaunas,16,8,5,3,28,15,21,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,4,MSK Kaunas,16,8,4,4,17,12,20,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,5,CJSO Kaunas,16,6,6,4,16,17,18,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,6,LGSF Kaunas,16,6,1,9,23,24,13,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,7,Švyturys Klaipėda,16,4,2,10,18,30,10,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,8,Tauras Kaunas,16,3,2,11,20,37,8,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937,9,Šaulys Marijampolė,16,0,5,11,10,55,5,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,1,KSS Klaipėda,18,12,2,4,54,20,26,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos); campeão: desempate KSS Klaipėda 3-1 LGSF Kaunas
+1937/38,2,LGSF Kaunas,18,12,2,4,43,18,26,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,3,Švyturys Klaipėda,18,11,2,5,34,20,24,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,4,Kovas Kaunas,18,9,5,4,44,24,23,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,5,MSK Kaunas,18,7,7,4,36,25,21,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,6,LFLS Kaunas,18,8,4,6,34,22,20,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,7,CJSO Kaunas,18,7,2,9,30,30,16,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,8,Makabi Kaunas,18,5,3,10,25,45,13,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,9,JSO Kybartai,18,2,2,14,15,60,6,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,10,Kareda Kaunas,18,2,1,15,15,66,5,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,1,LGSF Kaunas,13,8,1,4,31,20,17,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,2,Kovas Kaunas,13,8,0,5,28,18,16,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,3,KSS Klaipėda,13,8,0,5,34,31,16,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,4,Tauras Kaunas,13,5,3,5,21,17,13,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,5,CJSO Kaunas,13,5,3,5,23,24,13,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,6,LFLS Kaunas,13,4,3,6,20,25,11,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,7,MSK Kaunas,13,4,1,8,15,26,9,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1938/39,8,Švyturys Klaipėda,7,1,1,5,9,20,3,0,,"RSSSF (litohist.html, tabela final)","números da tabela publicada (sem os jogos); não caiu: saiu no meio da temporada, com a anexação de Klaipėda pela Alemanha em março de 1939 (RSSSF, litohist.html: ""Germany Invasion in Klaipeda""; 7 jogos): não caiu em campo"
+1990,1,Sirijus Klaipėda,,,,,,,,,campeao,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)","jogou a Liga Báltica na 1ª fase (fora do escopo, só citada): sem números; o mata-mata fica fora dos números"
+1990,2,Ekranas,,,,,,,,,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)","jogou a Liga Báltica na 1ª fase (fora do escopo, só citada): sem números; o mata-mata fica fora dos números"
+1990,3,Žalgiris,,,,,,,,,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)","jogou a Liga Báltica na 1ª fase (fora do escopo, só citada): sem números; o mata-mata fica fora dos números"
+1990,4,Panerys Vilnius,30,20,6,4,48,18,46,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos); o mata-mata fica fora dos números
+1990,5,Sirijietis Klaipėda,30,14,9,7,38,27,37,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)","números da tabela da Aukščiausioji lyga (sem os jogos); o mata-mata fica fora dos números; não caiu: 3º da Aukščiausioji lyga, classificado para a liga de 1991 (Wikipédia en: ""Qualification to ... the 1991 LFF Lyga""), que ele não jogou; as fontes não dizem por quê: não caiu em campo"
+1990,6,Mažeikiai,,,,,,,,,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)","jogou a Liga Báltica na 1ª fase (fora do escopo, só citada): sem números; o mata-mata fica fora dos números"
+1990,7,Atlantas,30,20,6,4,57,16,46,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos); o mata-mata fica fora dos números
+1990,8,Tauras Tauragė,30,15,6,9,35,29,36,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos); o mata-mata fica fora dos números
+1990,9,Vienybė Ukmergė,30,14,8,8,51,32,36,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,10,Vilija Kaunas,30,14,7,9,64,39,35,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,11,Atletas Kaunas,30,11,11,8,30,22,33,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,12,Tauras Šiauliai,30,13,6,11,53,41,32,0,,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,13,Viltis Vilnius,30,10,10,10,50,32,30,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,14,Dainava,30,11,7,12,33,46,29,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,15,Nevėžis,30,10,7,13,40,40,27,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,16,Geležinis Vilkas,30,10,7,13,39,41,27,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,17,Politechnika Kaunas,30,8,6,16,27,56,22,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,18,Mastis Telšiai,30,5,10,15,28,55,20,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,19,Sveikata Kybartai,30,5,6,19,20,61,16,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)
+1990,20,Širvinta Vilkaviškis,30,2,4,24,19,77,8,0,rebaixado,"Wikipédia lt (o mata-mata: o campeão, o vice, o 3º e o 4º e os eliminados nas quartas, pelo saldo no confronto) + Wikipédia en (a ordem e os números da Aukščiausioji lyga)",números da tabela da Aukščiausioji lyga (sem os jogos)

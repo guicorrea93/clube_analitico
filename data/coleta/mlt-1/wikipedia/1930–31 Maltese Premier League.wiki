@@ -1,0 +1,92 @@
+{{Infobox football league season
+|season           = 1930–31
+|dates            = 
+|name             = [[Maltese Premier League|Maltese First Division]]
+|champions        = [[Floriana F.C.]]<br />(10th title)
+|relegated        = 
+|continental_cup1 = 
+|continental_cup1_qualifiers = 
+|continental_cup2 = 
+|continental_cup2_qualifiers = 
+|continental_cup3 = 
+|continental_cup3_qualifiers = 
+|top_goalscorer   = 
+|biggest_home_win = 
+|biggest_away_win = 
+|highest_scoring  = 
+|matches          = 12
+|goals            = 36
+|prev_season = [[1929–30 Maltese Premier League|1929–30]]
+|next_season = [[1931–32 Maltese Premier League|1931–32]]
+|updated    = 
+}}
+The '''1930–31 [[Maltese Premier League|Maltese First Division]]''' was the 20th season of top-tier football in Malta.  It was contested by 4 teams, and [[Floriana F.C.]] won the championship.
+
+== Teams ==
+
+{{Location map+ |Malta |width=300|float=right |caption=Locations of the 1930–31 Maltese First Division teams |places=
+{{location map~ |Malta |lat=35.893333 |long=14.505833 |label=[[Floriana F.C.|Floriana]] |label_size=80 |position=left}}
+{{Location map~ |Malta |lat=35.886111 |long=14.489444 |label=[[Ħamrun Spartans F.C.|Ħamrun]]|label_size=80 |position=bottom}}
+{{Location map~ |Malta |lat=35.912222 |long=14.504167 |label=[[Sliema Wanderers F.C.|Sliema W.]] |label_size=80 |position=right}}
+{{location map~ |Malta |lat=35.898373 |long=14.512216 |label=[[Valletta F.C.|Valletta United]]|label_size=80 |position=right}}
+}}
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=FLO|name_FLO=[[Floriana F.C.]]
+|team2=SLW|name_SLW=[[Sliema Wanderers F.C.]]
+|team3=VAL|name_VAL=[[Valletta F.C.|Valletta United]]
+|team4=HAM|name_HAM=[[Ħamrun Spartans F.C.]]
+|win_FLO=6|draw_FLO=0|loss_FLO=0|gf_FLO=13|ga_FLO=1
+|win_SLW=2|draw_SLW=2|loss_SLW=2|gf_SLW=10|ga_SLW=9
+|win_VAL=1|draw_VAL=2|loss_VAL=3|gf_VAL=8|ga_VAL=11
+|win_HAM=0|draw_HAM=2|loss_HAM=4|gf_HAM=5|ga_HAM=15
+|status_FLO=C
+|result1=C
+|col_C=green1 |text_C=
+|update=complete|source=[https://www.rsssf.org/tablesm/malthist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR
+|team1=FLO|team2=ĦAM|team3=SLI|team4=VAL
+
+|name_FLO=[[Floriana F.C.|Floriana]]
+|match_FLO_SLI=1–0
+|match_FLO_VAL=2–1
+|match_FLO_ĦAM=2–0
+
+|name_SLI=[[Sliema Wanderers F.C.|Sliema Wanderers]]
+|match_SLI_FLO=0–2
+|match_SLI_VAL=1–1
+|match_SLI_ĦAM=2–2
+
+|name_VAL=[[Valletta F.C.|Valletta United]]
+|match_VAL_FLO=0–3
+|match_VAL_SLI=2–3
+|match_VAL_ĦAM=3–1
+
+|name_ĦAM=[[Ħamrun Spartans F.C.|Ħamrun Spartans]]
+|match_ĦAM_FLO=0–3
+|match_ĦAM_SLI=1–4
+|match_ĦAM_VAL=1–1
+
+|update=complete|source=
+}}
+
+==References==
+*[https://www.rsssf.org/tablesm/malthist.html Malta - List of final tables (RSSSF)]
+
+{{Maltese Premier League seasons}}
+{{1930–31 in European football (UEFA)}}
+
+{{DEFAULTSORT:1930-31 Maltese Premier League}}
+[[Category:Maltese Premier League seasons]]
+[[Category:1930–31 in European association football leagues|Malta]]
+[[Category:1930 in Malta|Football]]
+[[Category:1931 in Malta|Football]]

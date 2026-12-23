@@ -1348,6 +1348,236 @@ MANUAL: dict[str, str | None] = {
         "campeonato e, por não ir ao jogo pela segunda vez seguida, perdeu mais 9 pontos",
     "Pobeda were suspended and expelled from Prva Liga. All their matches were expunged":
         "suspenso e excluído da Prva Liga; todos os jogos dele foram anulados",
+    # Belarus (blr-1)
+    "Dinamo Minsk placed above Gomel by better head-to-head record (1–0, 2–1)":
+        "Dinamo Minsk à frente do Gomel pelo confronto direto (1-0 e 2-1)",
+    "Winners of 2013–14 Belarusian Cup":
+        "campeão da Copa da Bielorrússia de 2013/14",
+    "Gomel placed above Shakhtyor Soligorsk by better head-to-head record (1–0, 1–0)":
+        "Gomel à frente do Shakhtyor Soligorsk pelo confronto direto (1-0 e 1-0)",
+    "Shakhtyor Soligorsk placed above Torpedo-BelAZ Zhodino by better head-to-head record (3 wins, 1 draw)":
+        "Shakhtyor Soligorsk à frente do Torpedo-BelAZ Zhodino pelo confronto direto (3 vitórias e 1 empate)",
+    "Head-to-head record; Naftan Novopolotsk–Neman Grodno 2–0, Neman Grodno–Naftan Novopolotsk 0–1":
+        "confronto direto: Naftan Novopolotsk 2-0 Neman Grodno; Neman Grodno 0-1 Naftan Novopolotsk",
+    "Head-to-head record; Granit Mikashevichi–Belshina Bobruisk 0–4, Belshina Bobruisk–Granit Mikashevichi 1–1":
+        "confronto direto: Granit Mikashevichi 0-4 Belshina Bobruisk; Belshina Bobruisk 1-1 Granit Mikashevichi",
+    "Slutsk was awarded a 3–0 win over BATE Borisov, which originally won 6-0. However the BFF canceled the "
+    "decision of the Disciplinary Committee on October 12 following BATE appeal":
+        "o Slutsk ganhou no tribunal o jogo com o BATE (6-0 para o BATE em campo), mas a federação anulou a "
+        "decisão em 12/10, depois do recurso do BATE",
+    "Krumkachy Minsk were excluded from the Premier League before the start of 2018 season after failing to "
+    "provide necessary licensing documents and pay off the salary debts to the players. After a rejected appeal, "
+    "the decision was made final on 19 March 2018":
+        "excluído da 1ª divisão antes da temporada de 2018 por não entregar os documentos da licença e não pagar "
+        "os salários dos jogadores; o recurso foi negado e a decisão ficou definitiva em 19/03/2018",
+    "Torpedo Minsk folded after 15 games due to lack of funds. Their remaining matches were awarded to their "
+    "opponents by 3-0":
+        "desistiu depois de 15 jogos, por falta de dinheiro; os jogos restantes foram dados por 3-0 aos "
+        "adversários",
+    "Head-to-head goals scored: Energetik-BGU Minsk 3, Minsk 2":
+        "gols no confronto direto: Energetik-BGU Minsk 3, Minsk 2",
+    "Gorodeya withdrew from the league after the end of the season":
+        "desistiu da liga depois da temporada",
+    "Shakhtyor Soligorsk were deducted 35 points for match-fixing":
+        "35 pontos a menos por manipulação de resultados",
+    "Energetik-BGU Minsk were deducted 23 points for match-fixing":
+        "23 pontos a menos por manipulação de resultados",
+    "Belshina Bobruisk were deducted 11 points for match-fixing":
+        "11 pontos a menos por manipulação de resultados",
+    "After the season, Shakhtyor Soligorsk folded after being excluded due to financial issues":
+        "depois da temporada, o Shakhtyor Soligorsk acabou, excluído por problemas financeiros",
+    "Decision of the ABFF Control and Disciplinary and Ethics Committee dated 12.11.2025, football club "
+    "\"Vitebsk\" was deprived of 3 tournament points in the Football Championship of the Republic of Belarus "
+    "2025 among the top league teams":
+        "3 pontos a menos, por decisão do Comitê Disciplinar e de Ética da federação de 12/11/2025",
+    # Lituânia (ltu-1)
+    "Atletas were docked 6 points at the start of the season due to irregularities in the licensing process":
+        "Atletas: 6 pontos a menos no início da temporada por irregularidades no processo de licenciamento",
+    "DFK Dainava started the season with 3 points deducted as the club had not met licensing criteria but were "
+    "granted participation under the rule of exception":
+        "DFK Dainava: começou a temporada com 3 pontos a menos por não cumprir os critérios de licenciamento, "
+        "mas foi admitido pela regra de exceção",
+    "Dainava were initially relegated, but were later readmitted by LFF":
+        "Dainava: rebaixado de início, mas readmitido depois pela federação (LFF)",
+    "FBK Kaunas were deducted six points before the start of the season because of outstanding debts to a former "
+    "player":
+        "FBK Kaunas: 6 pontos a menos antes do início da temporada por dívidas com um ex-jogador",
+    "Head-to-head goal difference: Banga +1, Džiugas -1":
+        "saldo de gols no confronto direto: Banga +1, Džiugas -1",
+    "Jėgeriai were demoted to the lower league due to the regulations of LFF, as were a reserve team of FBK "
+    "Kaunas":
+        "Jėgeriai: rebaixado à divisão de baixo pelo regulamento da federação (LFF), por ser time reserva do FBK "
+        "Kaunas",
+    "Lokomotyvas were won the play-off, but later were withdrew from the league and dissolved":
+        "Lokomotyvas: ganhou a barragem, mas depois saiu da liga e foi dissolvido",
+    "Polonija were won the play-off, but were demoted to the lower league due to the regulations of LFF, as were "
+    "a reserve team of Žalgiris":
+        "Polonija: ganhou a barragem, mas foi rebaixado à divisão de baixo pelo regulamento da federação (LFF), "
+        "por ser time reserva do Žalgiris",
+    "SŪD: 3 pts, 1-1; ŽAL: 3 pts, 1–1":
+        "confronto direto: Sūduva 3 pontos, 1-1; Žalgiris 3 pontos, 1-1",
+    "ŽAL: 5 pts, 7–6; ATL: 5 pts, 6–7":
+        "confronto direto: Žalgiris 5 pontos, 7-6; Atlantas 5 pontos, 6-7",
+    "Žalgiris-2 were demoted to the lower league due to the regulations of LFF, as were a reserve team of "
+    "Žalgiris":
+        "Žalgiris-2: rebaixado à divisão de baixo pelo regulamento da federação (LFF), por ser time reserva do "
+        "Žalgiris",
+    # Gibraltar (gib-1)
+    "Ranked by goal difference, head-to-head points: Mons Calpe 3, Europa FC 3.Head-to-head goal difference: "
+    "Mons Calpe 0, Europa FC 0":
+        "empate em pontos decidido pelo saldo de gols; confronto direto empatado (pontos: Mons Calpe 3, Europa "
+        "3; saldo: Mons Calpe 0, Europa 0)",
+    "Manchester 62 were deducted six points due to failure to comply with licensing requirements. A further six "
+    "points were deducted on 6 February 2026":
+        "12 pontos a menos por descumprir as regras de licenciamento (6 e mais 6 em 06/02/2026)",
+    # Andorra (and-1)
+    "FC Lusitanos were deducted 1 point due illegal lineup in match against UE Santa Coloma, compensated with 2 "
+    "points":
+        "FC Lusitanos: 1 ponto a menos por escalação irregular no jogo contra a UE Santa Coloma, que ganhou 2 "
+        "pontos",
+    "UE Engordany were deducted 3 points due illegal lineup in match against FC Encamp, compensated with 3 points":
+        "UE Engordany: 3 pontos a menos por escalação irregular no jogo contra o FC Encamp, que ganhou 3 pontos",
+    "Jenlai were deducted three points for failing to appear in a match against FC Santa Coloma":
+        "Jenlai: 3 pontos a menos por não comparecer ao jogo contra o FC Santa Coloma",
+    "FC Santa Coloma ahead on overall goal difference":
+        "FC Santa Coloma à frente pelo saldo de gols geral",
+    # Malta (mlt-1)
+    "A decider was due to be played the following season but since St. George's did not form a team, Sliema were "
+    "awarded a walk-over":
+        "o desempate ficou para a temporada seguinte e foi dado ao Sliema por W.O., porque o St. George's não "
+        "formou time",
+    "St. George's and Sliema Wanderers finished equal on points, and a Championship tie-breaker to determine the "
+    "winner was won by St. George's":
+        "empatados em pontos com o Sliema Wanderers; o St. George's venceu o desempate pelo título",
+    "1 bonus point awarded":
+        "1 ponto de bônus",
+    "1 point deducted":
+        "1 ponto a menos",
+    "2 bonus points awarded":
+        "2 pontos de bônus",
+    "A decider was due to be played but since Hibernians did not show, Sliema were awarded a walk-over":
+        "o desempate foi dado ao Sliema por W.O., porque o Hibernians não apareceu",
+    "Birkirkara and Hibernians finished equal on points, and a Championship play-off to determine the winner was "
+    "won by Birkirkara":
+        "empatados em pontos com o Hibernians; o Birkirkara venceu o desempate pelo título",
+    "Deciding game":
+        "jogo de desempate",
+    "Floriana deducted 6 points":
+        "6 pontos a menos",
+    "Floriana won the sixth-place play-off against Marsa, played on 26 February 2002, 4–3 via a penalty "
+    "shoot-out after the game had finished 0–0 after extra time":
+        "o Floriana venceu o Marsa no desempate pelo 6º lugar (26/02/2002), 0-0 na prorrogação e 4-3 nos pênaltis",
+    "Head-to-head goal difference: Naxxar Lions 1; Gżira United -1":
+        "saldo no confronto direto: Naxxar Lions 1; Gżira United -1",
+    "Marsaxlokk has 9 points deducted":
+        "9 pontos a menos na tabela da 2ª fase: a metade dos pontos da 1ª fase (5) e a punição de 4 (RSSSF, "
+        "malt2012.html: \"Marsaxlokk 4 points deducted\")",
+    "Mosta were deducted five points for making illegal payments to a player registered as an amateur":
+        "5 pontos a menos por pagamentos ilegais a um jogador registrado como amador",
+    "Msida Saint-Joseph has 2 points deducted":
+        "2 pontos a menos",
+    "Msida Saint-Joseph were docked 10 points for failing to honour payments to their former coach and a number "
+    "of former players":
+        "10 pontos a menos por não pagar o ex-técnico e vários ex-jogadores",
+    "Santa Lucia were originally relegated to 2022–23 Maltese Challenge League. On 16 June 2022 the Malta "
+    "Football Association decide that they will play in the Premier League instead of Pembroke Athleta "
+    "(originally Promoted) due to Financing Problems":
+        "caiu em campo para a Challenge League de 2022/23, mas em 16/06/2022 a federação o manteve na Premier "
+        "League no lugar do Pembroke Athleta (que tinha subido), por problemas financeiros deste",
+    "Senglea Athletic and Tarxien Rainbows kept their place in the top-flight as relegations were scrapped for "
+    "the league season":
+        "o Senglea Athletic e o Tarxien Rainbows ficaram na 1ª divisão: o rebaixamento foi cancelado na temporada",
+    "St. Andrews Relegated to the Third Division due to the refresh the team":
+        "o St. Andrews foi para a 3ª divisão ao refazer o time",
+    "The winners of the 2012–13 Maltese FA Trophy":
+        "o campeão da Copa de Malta (FA Trophy) de 2012/13",
+    "Valletta and Hibernians finished equal on points, and a championship play-off to determine the winner was "
+    "won by Valletta":
+        "empatados em pontos com o Hibernians; o Valletta venceu o desempate pelo título",
+    "While Msida Saint-Joseph and Hamrun Spartans were relegated, they were returned to the Premier League in "
+    "the wake of corruption scandals involving Vittoriosa Stars and Marsaxlokk":
+        "o Msida Saint-Joseph e o Ħamrun Spartans caíram, mas voltaram à Premier League depois dos casos de "
+        "corrupção do Vittoriosa Stars e do Marsaxlokk",
+    "Ħamrun Spartans were banned from competing in European competitions for a match fixing case dating back to "
+    "2013":
+        "o Ħamrun Spartans foi impedido de jogar as copas europeias por um caso de manipulação de resultados de "
+        "2013",
+    # Estônia (est-1)
+    "Viljandi stayed in the Meistriliiga as Pärnu JK withdrew from the 1992-93 Meistriliiga, changed their name "
+    "to Viljandi Tulevik":
+        "ficou na Meistriliiga porque o Pärnu JK desistiu da de 1992/93; mudou o nome para Viljandi Tulevik",
+    "Sillamäe Kalev retained their Meistriliiga spot as Kohtla-Järve Keemik were disbanded after the season":
+        "manteve a vaga na Meistriliiga porque o Kohtla-Järve Keemik foi dissolvido depois da temporada",
+    "Champion was decided in a play-off match":
+        "o título foi decidido num jogo de desempate",
+    "Sillamäe Kalev withdrew after 18 matches. The remaining games were awarded to opponents with 0-0":
+        "desistiu depois de 18 jogos; os jogos restantes foram dados aos adversários, com 0-0",
+    "Club changed their name to Levadia Tallinn in 2004":
+        "o clube passou a se chamar Levadia Tallinn em 2004",
+    "Club changed their name to Levadia II Tallinn in 2004":
+        "o clube passou a se chamar Levadia II Tallinn em 2004",
+    "Levadia Maardu changed their name to Levadia Tallinn in 2004":
+        "o Levadia Maardu passou a se chamar Levadia Tallinn em 2004",
+    "Levadia Tallinn changed their name to Levadia II Tallinn in 2004":
+        "o Levadia Tallinn passou a se chamar Levadia II Tallinn em 2004",
+    "Relegation play-offs were not held as a league spot was vacated by the merger of FCI Tallinn and Levadia":
+        "não houve a barragem de rebaixamento: uma vaga ficou livre com a fusão do FCI Tallinn e do Levadia",
+    "Legion were deducted four points for failing to comply with club licensing procedures":
+        "4 pontos a menos por não cumprir as regras de licenciamento de clubes",
+    # Geórgia (geo-1)
+    "Liakhvi Tskhinvali withdrew after Round 24 due to South Ossetia War":
+        "o Liakhvi Tskhinvali desistiu depois da 24ª rodada, pela guerra da Ossétia do Sul",
+    "Apparently withdrew due to War in Abkhazia":
+        "desistiu, ao que parece, pela guerra da Abecásia",
+    "Apparently withdrew":
+        "desistiu, ao que parece",
+    "Apparently withdrew due to Abkhazia status":
+        "desistiu, ao que parece, pela situação da Abecásia",
+    "Shevardeni were merged with Universiteti Tbilisi and from the following season played as TSU Tbilisi":
+        "o Shevardeni fundiu-se com o Universiteti Tbilisi e, desde a temporada seguinte, jogou como TSU Tbilisi",
+    "5 points deducted for fan violence; 2 points deducted later":
+        "5 pontos a menos pela violência da torcida; depois, mais 2 pontos a menos",
+    "WIT Georgia were docked 3 points for the Giorgi Chankotadze's assault on the referee in the round 10 match "
+    "against Merani":
+        "3 pontos a menos ao WIT Georgia pela agressão de Giorgi Chankotadze ao árbitro no jogo da 10ª rodada "
+        "contra o Merani",
+    "FC Tbilisi were previously called Dinamo-2 Tbilisi":
+        "o FC Tbilisi se chamava Dinamo-2 Tbilisi",
+    "FC Tbilisi was previously called Dinamo-2 Tbilisi":
+        "o FC Tbilisi se chamava Dinamo-2 Tbilisi",
+    "Merani were docked 3 points due to match fixing accusations for the match against Kolkheti":
+        "3 pontos a menos ao Merani por suspeita de manipulação do jogo contra o Kolkheti",
+    "Sioni were docked 3 points due to match fixing accusations for the match against Gorda":
+        "3 pontos a menos ao Sioni por suspeita de manipulação do jogo contra o Gorda",
+    "Head-to-head goal difference: Locomotive Tbilisi 6–5 (+1), Dila Gori 3–3 (0), Torpedo Kutaisi 4–5 (–1)":
+        "saldo de gols no confronto direto: Locomotive Tbilisi 6–5 (+1), Dila Gori 3–3 (0), Torpedo Kutaisi 4–5 "
+        "(–1)",
+    "The championship was decided in a champions playoff":
+        "o título foi decidido num jogo de desempate",
+    "After the season, FC Tbilisi were merged with FC Rustavi and in the following season they were competed as "
+    "Olimpi Rustavi":
+        "depois da temporada, o FC Tbilisi fundiu-se com o FC Rustavi e, na temporada seguinte, jogou como "
+        "Olimpi Rustavi",
+    "Dinamo Sokhumi have like, a terrible financial situation. So, they were relegated to the lower divisions "
+    "for bankruptcy":
+        "o Dinamo Sokhumi, numa situação financeira muito ruim, foi rebaixado às divisões de baixo por falência",
+    "Kolkheti-1913 Poti were originally staying up, but were relegated due to financial irregularities":
+        "o Kolkheti-1913 Poti tinha escapado do rebaixamento, mas foi rebaixado por irregularidades financeiras",
+    "Tskhinvali were relegated due to financial reasons despite winning the relegation playoffs":
+        "o Tskhinvali foi rebaixado por razões financeiras, apesar de vencer a barragem",
+    "Mglebi withdrew from the league. The club was merged with FC Baia Zugdidi":
+        "o Mglebi desistiu da liga e fundiu-se com o FC Baia Zugdidi",
+    "Meskheti withdrew from the league after the season concluded due to financial reasons. Therefore, Gagra and "
+    "Spartaki Tskhinvali, who originally were to be demoted, were spared from relegation and play in the 2009–10 "
+    "season of Umaglesi Liga":
+        "o Meskheti desistiu da liga depois da temporada, por razões financeiras; com isso, o Gagra e o Spartaki "
+        "Tskhinvali, que seriam rebaixados, ficaram na Umaglesi Liga de 2009/10",
+    "Olimpi were docked 3 points due to the incidents that happened in the match against Zestaponi":
+        "3 pontos a menos ao Olimpi pelos incidentes no jogo contra o Zestaponi",
+    "Zestaponi were officially withdrawn from the league on 20 April 2015":
+        "o Zestaponi foi retirado oficialmente da liga em 20/04/2015",
+    "Shukura deducted 6 points due to violating the league's financial rules":
+        "6 pontos a menos ao Shukura por violar as regras financeiras da liga",
 }
 
 

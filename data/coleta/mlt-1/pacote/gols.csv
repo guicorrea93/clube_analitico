@@ -1,0 +1,412 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2004-05-0001,Msida Saint-Joseph,Kevin Sammut,63,,normal,RSSSF
+2004-05-0001,Sliema Wanderers,Patrick Giua,14,,contra,RSSSF
+2004-05-0001,Sliema Wanderers,Daniel Rheuma,43,,contra,RSSSF
+2004-05-0002,Valletta,Massimo Grima,26,,penalti,RSSSF
+2004-05-0002,Valletta,Ian Zammit,69,,normal,RSSSF
+2004-05-0002,Valletta,Mark Galea,88,,normal,RSSSF
+2004-05-0002,Floriana,Stephen Wellman,3,,normal,RSSSF
+2004-05-0002,Floriana,Stephen Wellman,6,,normal,RSSSF
+2004-05-0003,Marsaxlokk,Etienne Barbara,57,,normal,RSSSF
+2004-05-0003,Birkirkara,Haruna Doda,12,,normal,RSSSF
+2004-05-0004,Hibernians,Essien Mbong,77,,normal,RSSSF
+2004-05-0005,Pietà Hotspurs,Ivan Woods,49,,normal,RSSSF
+2004-05-0005,Pietà Hotspurs,Ivan Woods,53,,normal,RSSSF
+2004-05-0005,Pietà Hotspurs,Ivan Woods,62,,normal,RSSSF
+2004-05-0005,Pietà Hotspurs,Ivan Woods,73,,normal,RSSSF
+2004-05-0006,Sliema Wanderers,Noel Turner,61,,normal,RSSSF
+2004-05-0006,Sliema Wanderers,Sharlon Pace,64,,contra,RSSSF
+2004-05-0006,Sliema Wanderers,Danilo Doncic,70,,normal,RSSSF
+2004-05-0006,Valletta,Jaroslav Marx,75,,normal,RSSSF
+2004-05-0007,Birkirkara,Haruna Doda,14,,normal,RSSSF
+2004-05-0007,Birkirkara,Michael Galea,20,,normal,RSSSF
+2004-05-0007,Birkirkara,Michael Galea,33,,normal,RSSSF
+2004-05-0007,Birkirkara,Michael Galea,53,,normal,RSSSF
+2004-05-0007,Birkirkara,Michael Galea,90,,normal,RSSSF
+2004-05-0007,Msida Saint-Joseph,Manrico Porceddu,26,,penalti,RSSSF
+2004-05-0007,Msida Saint-Joseph,Johann Zammit,29,,normal,RSSSF
+2004-05-0007,Msida Saint-Joseph,Kevin Sammut,48,,normal,RSSSF
+2004-05-0008,Hibernians,Terence Scerri,36,,normal,RSSSF
+2004-05-0008,Hibernians,Andre Schembri,40,,normal,RSSSF
+2004-05-0008,Hibernians,Andrew Cohen,51,,normal,RSSSF
+2004-05-0008,Marsaxlokk,David Carabott,45,,normal,RSSSF
+2004-05-0008,Marsaxlokk,David Carabott,56,,normal,RSSSF
+2004-05-0008,Marsaxlokk,Trevor Templeman,90,,normal,RSSSF
+2004-05-0009,Floriana,Stephen Wellman,20,,normal,RSSSF
+2004-05-0009,Floriana,Nicoló Baldacchino,37,,normal,RSSSF
+2004-05-0009,Floriana,Ian Ciantar,41,,normal,RSSSF
+2004-05-0009,Floriana,Shaun Bajada,68,,normal,RSSSF
+2004-05-0010,Pietà Hotspurs,Ivan Woods,17,,normal,RSSSF
+2004-05-0010,Pietà Hotspurs,Ivan Woods,48,,normal,RSSSF
+2004-05-0010,Pietà Hotspurs,Cleaven Frendo,67,,normal,RSSSF
+2004-05-0010,Pietà Hotspurs,Stefan Zahra,79,,normal,RSSSF
+2004-05-0011,Birkirkara,Michael Galea,22,,normal,RSSSF
+2004-05-0011,Birkirkara,Chucks Nwoko,77,,normal,RSSSF
+2004-05-0011,Hibernians,Andre Schembri,36,,normal,RSSSF
+2004-05-0012,Marsaxlokk,Daniel Bogdanovic,32,,normal,RSSSF
+2004-05-0012,Marsaxlokk,Daniel Bogdanovic,77,,normal,RSSSF
+2004-05-0012,Marsaxlokk,Etienne Barbara,69,,penalti,RSSSF
+2004-05-0012,Marsaxlokk,Ivan Zammit,81,,normal,RSSSF
+2004-05-0012,Pietà Hotspurs,Ivan Woods,10,,penalti,RSSSF
+2004-05-0013,Msida Saint-Joseph,Manrico Porceddu,53,,penalti,RSSSF
+2004-05-0013,Msida Saint-Joseph,Manrico Porceddu,55,,penalti,RSSSF
+2004-05-0013,Msida Saint-Joseph,Adrian Farrugia,85,,normal,RSSSF
+2004-05-0013,Msida Saint-Joseph,Daniel Nwoke,90,,normal,RSSSF
+2004-05-0013,Valletta,Massimo Grima,90,,normal,RSSSF
+2004-05-0014,Sliema Wanderers,Danilo Doncic,16,,normal,RSSSF
+2004-05-0014,Sliema Wanderers,Danilo Doncic,53,,penalti,RSSSF
+2004-05-0014,Sliema Wanderers,Stefan Giglio,19,,normal,RSSSF
+2004-05-0014,Sliema Wanderers,Clsude Mattocks,64,,normal,RSSSF
+2004-05-0015,Floriana,Nicoló Baldacchino,34,,normal,RSSSF
+2004-05-0015,Floriana,Nicoló Baldacchino,76,,normal,RSSSF
+2004-05-0016,Hibernians,Roderick Baldacchino,88,,normal,RSSSF
+2004-05-0016,Msida Saint-Joseph,Roderick Bajada,58,,normal,RSSSF
+2004-05-0017,Pietà Hotspurs,Branko Nisevic,76,,normal,RSSSF
+2004-05-0017,Birkirkara,Chucks Nwoko,5,,normal,RSSSF
+2004-05-0018,Floriana,Nicoló Baldacchino,45,,normal,RSSSF
+2004-05-0019,Valletta,Mark Galea,10,,normal,RSSSF
+2004-05-0019,Valletta,Nemanja Vukasinovic,78,,normal,RSSSF
+2004-05-0019,Valletta,Massimo Grima,78,,penalti,RSSSF
+2004-05-0019,Valletta,Gilbert Agius,82,,normal,RSSSF
+2004-05-0019,Lija Athletic,Glenn Barry,89,,normal,RSSSF
+2004-05-0020,Sliema Wanderers,Stefan Giglio,16,,normal,RSSSF
+2004-05-0020,Sliema Wanderers,Darren Debono,79,,normal,RSSSF
+2004-05-0020,Żabbar St. Patrick,Mark Tanti,53,,normal,RSSSF
+2004-05-0021,Hibernians,Andrew Cohen,52,,penalti,RSSSF
+2004-05-0021,Hibernians,Terence Scerri,55,,normal,RSSSF
+2004-05-0021,Pietà Hotspurs,Sanin Ortas,47,,normal,RSSSF
+2004-05-0022,Birkirkara,Antoine Zahra,2,,normal,RSSSF
+2004-05-0022,Birkirkara,Michael Galea,74,,normal,RSSSF
+2004-05-0022,Birkirkara,Michael Galea,87,,normal,RSSSF
+2004-05-0023,Msida Saint-Joseph,Johann Zammit,14,,normal,RSSSF
+2004-05-0023,Msida Saint-Joseph,Kevin Sammut,50,,normal,RSSSF
+2004-05-0023,Lija Athletic,Michael Gatt,89,,normal,RSSSF
+2004-05-0024,Marsaxlokk,Cesar Paiber,38,,penalti,RSSSF
+2004-05-0024,Sliema Wanderers,Danilo Doncic,36,,penalti,RSSSF
+2004-05-0024,Sliema Wanderers,Claude Mattocks,82,,normal,RSSSF
+2004-05-0024,Sliema Wanderers,Stefan Giglio,84,,normal,RSSSF
+2004-05-0025,Żabbar St. Patrick,Thomas Caruana,80,,normal,RSSSF
+2004-05-0025,Valletta,Massimo Grima,82,,normal,RSSSF
+2004-05-0025,Valletta,Gilbert Agius,90,,normal,RSSSF
+2004-05-0026,Pietà Hotspurs,Cleaven Frendo,4,,normal,RSSSF
+2004-05-0026,Pietà Hotspurs,Ivan Woods,29,,penalti,RSSSF
+2004-05-0026,Msida Saint-Joseph,Manrico Porceddu,81,,normal,RSSSF
+2004-05-0026,Msida Saint-Joseph,Daniel Nwoke,88,,normal,RSSSF
+2004-05-0027,Lija Athletic,Michael Gatt,63,,normal,RSSSF
+2004-05-0029,Sliema Wanderers,Claude Mattocks,5,,normal,RSSSF
+2004-05-0029,Sliema Wanderers,Danilo Doncic,50,,normal,RSSSF
+2004-05-0030,Msida Saint-Joseph,Daniel Nwoke,24,,normal,RSSSF
+2004-05-0030,Marsaxlokk,Cesar Paiber,2,,normal,RSSSF
+2004-05-0030,Marsaxlokk,Minabo Asechemie,87,,normal,RSSSF
+2004-05-0031,Hibernians,Andre Schembri,62,,normal,RSSSF
+2004-05-0031,Hibernians,Essien Mbong,79,,normal,RSSSF
+2004-05-0031,Lija Athletic,Michael Gatt,21,,normal,RSSSF
+2004-05-0032,Pietà Hotspurs,Ivan Woods,44,,normal,RSSSF
+2004-05-0032,Pietà Hotspurs,Cleaven Frendo,45,,normal,RSSSF
+2004-05-0032,Valletta,Nemanja Vukanisovic,33,,normal,RSSSF
+2004-05-0032,Valletta,Massimo Grima,61,,penalti,RSSSF
+2004-05-0032,Valletta,Gilbert Agius,74,,normal,RSSSF
+2004-05-0033,Floriana,Andre Rocha da Silva,67,,penalti,RSSSF
+2004-05-0033,Hibernians,Andrew Cohen,39,,penalti,RSSSF
+2004-05-0034,Valletta,Rennie Forace,12,,normal,RSSSF
+2004-05-0034,Valletta,Keith Fenech,51,,normal,RSSSF
+2004-05-0034,Valletta,Ian Zammit,87,,normal,RSSSF
+2004-05-0034,Marsaxlokk,Cesar Paiber,68,,penalti,RSSSF
+2004-05-0035,Birkirkara,George Mallia,24,,normal,RSSSF
+2004-05-0035,Birkirkara,Lucian Dronca,39,,normal,RSSSF
+2004-05-0035,Birkirkara,Haruna Doda,51,,normal,RSSSF
+2004-05-0035,Birkirkara,Michael Galea,72,,normal,RSSSF
+2004-05-0035,Birkirkara,Alan Tabone,77,,normal,RSSSF
+2004-05-0035,Birkirkara,Alan Tabone,78,,normal,RSSSF
+2004-05-0035,Birkirkara,Antoine Zahra,88,,normal,RSSSF
+2004-05-0035,Żabbar St. Patrick,Thomas Caruana,65,,normal,RSSSF
+2004-05-0035,Żabbar St. Patrick,Mark Tanti,90,,normal,RSSSF
+2004-05-0036,Marsaxlokk,Dragomir Draganov,41,,normal,RSSSF
+2004-05-0036,Marsaxlokk,Charlo Magro,45,,normal,RSSSF
+2004-05-0036,Marsaxlokk,Trevor Templeman,77,,normal,RSSSF
+2004-05-0036,Marsaxlokk,Carlo Mamo,85,,normal,RSSSF
+2004-05-0036,Marsaxlokk,Etienne Barbara,90,,normal,RSSSF
+2004-05-0036,Lija Athletic,Anastas Kristo,3,,normal,RSSSF
+2004-05-0037,Birkirkara,Jean Pierre Mifsud Triganza,63,,normal,RSSSF
+2004-05-0037,Valletta,Gilbert Agius,57,,normal,RSSSF
+2004-05-0037,Valletta,Massimo Grima,89,,penalti,RSSSF
+2004-05-0038,Hibernians,Andrew Cohen,39,,penalti,RSSSF
+2004-05-0038,Hibernians,Andrew Cohen,47,,penalti,RSSSF
+2004-05-0038,Sliema Wanderers,Orosco Anonam,33,,normal,RSSSF
+2004-05-0038,Sliema Wanderers,Roderick Baldacchino,45,,normal,RSSSF
+2004-05-0038,Sliema Wanderers,Stefan Giglio,71,,normal,RSSSF
+2004-05-0039,Msida Saint-Joseph,Manrico Porceddu,13,,normal,RSSSF
+2004-05-0039,Msida Saint-Joseph,Daniel Nwoke,45,,normal,RSSSF
+2004-05-0039,Msida Saint-Joseph,Daniel Nwoke,90,,normal,RSSSF
+2004-05-0039,Żabbar St. Patrick,Peter Anizoba,73,,normal,RSSSF
+2004-05-0040,Pietà Hotspurs,Sanin Ortas,10,,normal,RSSSF
+2004-05-0040,Pietà Hotspurs,Cleaven Frendo,45,,normal,RSSSF
+2004-05-0040,Floriana,Stephen Wellman,71,,normal,RSSSF
+2004-05-0040,Floriana,Stephen Wellman,90,,normal,RSSSF
+2004-05-0040,Floriana,Trevor Cilia,90,,normal,RSSSF
+2004-05-0041,Sliema Wanderers,Orosco Anonam,40,,normal,RSSSF
+2004-05-0042,Lija Athletic,Giles Lanzon,90,,penalti,RSSSF
+2004-05-0042,Birkirkara,Jean Pierre Mifsud Triganza,3,,normal,RSSSF
+2004-05-0042,Birkirkara,Michael Galea,19,,normal,RSSSF
+2004-05-0042,Birkirkara,Michael Galea,64,,normal,RSSSF
+2004-05-0042,Birkirkara,Michael Galea,84,,penalti,RSSSF
+2004-05-0042,Birkirkara,Adrian Ciantar,57,,normal,RSSSF
+2004-05-0042,Birkirkara,Adrian Ciantar,73,,normal,RSSSF
+2004-05-0043,Valletta,Chris Camilleri,85,,normal,RSSSF
+2004-05-0043,Valletta,Gilbert Agius,90,,normal,RSSSF
+2004-05-0043,Hibernians,Andre Schembri,58,,normal,RSSSF
+2004-05-0043,Hibernians,Andrew Cohen,90,,normal,RSSSF
+2004-05-0044,Floriana,Manolito Micallef,9,,normal,RSSSF
+2004-05-0044,Msida Saint-Joseph,Manrico Porceddu,11,,normal,RSSSF
+2004-05-0046,Pietà Hotspurs,Sanin Ortas,21,,normal,RSSSF
+2004-05-0046,Pietà Hotspurs,Ivan Woods,53,,normal,RSSSF
+2004-05-0046,Pietà Hotspurs,Ivan Woods,90,,normal,RSSSF
+2004-05-0047,Birkirkara,William Camenzuli,90,,normal,RSSSF
+2004-05-0047,Marsaxlokk,Carlo Mamo,77,,normal,RSSSF
+2004-05-0049,Hibernians,Andrew Cohen,29,,normal,RSSSF
+2004-05-0049,Hibernians,Ndubisi Chukunyere,76,,normal,RSSSF
+2004-05-0049,Żabbar St. Patrick,Clayton Failla,48,,normal,RSSSF
+2004-05-0049,Żabbar St. Patrick,Chima Dozie,90,,normal,RSSSF
+2004-05-0050,Sliema Wanderers,Rupert Mangion,31,,normal,RSSSF
+2004-05-0050,Msida Saint-Joseph,Daniel Theuma,90,,normal,RSSSF
+2004-05-0051,Lija Athletic,Glenn Barry,67,,normal,RSSSF
+2004-05-0051,Floriana,Manolito Micallef,26,,normal,RSSSF
+2004-05-0052,Birkirkara,Precious Monye,27,,normal,RSSSF
+2004-05-0052,Birkirkara,Charles Sciberras,90,,normal,RSSSF
+2004-05-0053,Pietà Hotspurs,Branko Nisevic,20,,normal,RSSSF
+2004-05-0053,Pietà Hotspurs,Claudio Calleja,23,,normal,RSSSF
+2004-05-0053,Pietà Hotspurs,Claudio Calleja,76,,normal,RSSSF
+2004-05-0053,Pietà Hotspurs,David Gauci,42,,contra,RSSSF
+2004-05-0053,Pietà Hotspurs,Cleaven Frendo,67,,normal,RSSSF
+2004-05-0054,Marsaxlokk,Jamie Pace,36,,normal,RSSSF
+2004-05-0054,Hibernians,Andre Schembri,17,,normal,RSSSF
+2004-05-0054,Hibernians,Adrian Pulis,90,,normal,RSSSF
+2004-05-0055,Valletta,Mark Galea,4,,normal,RSSSF
+2004-05-0055,Valletta,Gilbert Agius,61,,normal,RSSSF
+2004-05-0055,Valletta,Massimo Grima,86,,normal,RSSSF
+2004-05-0055,Sliema Wanderers,Brian Said,1,,normal,RSSSF
+2004-05-0055,Sliema Wanderers,Brian Said,70,,normal,RSSSF
+2004-05-0056,Floriana,Nicoló Baldacchino,55,,normal,RSSSF
+2004-05-0056,Floriana,Nicoló Baldacchino,88,,normal,RSSSF
+2004-05-0056,Żabbar St. Patrick,Benoir Fenech,40,,normal,RSSSF
+2004-05-0057,Hibernians,Terence Scerri,28,,normal,RSSSF
+2004-05-0057,Hibernians,Terence Scerri,86,,normal,RSSSF
+2004-05-0057,Hibernians,Andrew Cohen,74,,normal,RSSSF
+2004-05-0057,Hibernians,Ndubisi Chukunyere,89,,normal,RSSSF
+2004-05-0057,Birkirkara,Haruna Doda,27,,normal,RSSSF
+2004-05-0057,Birkirkara,Haruna Doda,27,,normal,RSSSF
+2004-05-0058,Valletta,Nemanja Vukasinovic,5,,normal,RSSSF
+2004-05-0058,Valletta,Gilbert Agius,11,,normal,RSSSF
+2004-05-0058,Valletta,Gilbert Agius,85,,normal,RSSSF
+2004-05-0058,Valletta,Milen Penchev,61,,normal,RSSSF
+2004-05-0058,Valletta,Christopher Camilleri,76,,normal,RSSSF
+2004-05-0058,Msida Saint-Joseph,Daniel Nwoke,38,,normal,RSSSF
+2004-05-0059,Birkirkara,Jean Pierre Mifsud Triganza,28,,normal,RSSSF
+2004-05-0059,Birkirkara,William Camenzuli,81,,penalti,RSSSF
+2004-05-0059,Pietà Hotspurs,Chris Okoh,5,,normal,RSSSF
+2004-05-0059,Pietà Hotspurs,Sanin Ortas,9,,normal,RSSSF
+2004-05-0059,Pietà Hotspurs,Ivan Woods,58,,normal,RSSSF
+2004-05-0060,Lija Athletic,Glenn Barry,7,,normal,RSSSF
+2004-05-0060,Valletta,Mark Galea,6,,normal,RSSSF
+2004-05-0060,Valletta,Ian Zammit,38,,normal,RSSSF
+2004-05-0061,Hibernians,Terence Scerri,20,,normal,RSSSF
+2004-05-0061,Hibernians,Andrew Cohen,85,,normal,RSSSF
+2004-05-0062,Marsaxlokk,Malcolm Licari,13,,normal,RSSSF
+2004-05-0062,Marsaxlokk,Mitko Trendafilov,44,,normal,RSSSF
+2004-05-0062,Marsaxlokk,Etienne Barbara,64,,normal,RSSSF
+2004-05-0063,Lija Athletic,Elton Azzopardi,89,,normal,RSSSF
+2004-05-0064,Valletta,Massimo Grima,31,,normal,RSSSF
+2004-05-0064,Valletta,Massimo Grima,36,,penalti,RSSSF
+2004-05-0064,Valletta,Ian Zammit,55,,normal,RSSSF
+2004-05-0064,Valletta,Ian Zammit,61,,normal,RSSSF
+2004-05-0064,Valletta,Chris Camilleri,78,,normal,RSSSF
+2004-05-0065,Floriana,Trevor Cilia,61,,normal,RSSSF
+2004-05-0065,Birkirkara,William Camenzuli,24,,normal,RSSSF
+2004-05-0065,Birkirkara,William Camenzuli,76,,normal,RSSSF
+2004-05-0065,Birkirkara,Lucian Dronca,86,,penalti,RSSSF
+2004-05-0066,Sliema Wanderers,Danilo Doncic,20,,normal,RSSSF
+2004-05-0066,Sliema Wanderers,Danilo Doncic,38,,normal,RSSSF
+2004-05-0066,Marsaxlokk,Mitko Trendafilov,30,,normal,RSSSF
+2004-05-0067,Lija Athletic,Giles Lanzon,90,,penalti,RSSSF
+2004-05-0067,Msida Saint-Joseph,Johann Zammit,62,,normal,RSSSF
+2004-05-0067,Msida Saint-Joseph,Clint Micallef,86,,normal,RSSSF
+2004-05-0068,Pietà Hotspurs,Gareth Sciberras,14,,normal,RSSSF
+2004-05-0068,Hibernians,Terence Scerri,33,,normal,RSSSF
+2004-05-0068,Hibernians,Andrew Cohen,76,,penalti,RSSSF
+2004-05-0068,Hibernians,Malcolm Abdilla,89,,contra,RSSSF
+2004-05-0069,Floriana,Andre Rocha da Silva,76,,normal,RSSSF
+2004-05-0070,Sliema Wanderers,Ivan Woods,44,,normal,RSSSF
+2004-05-0071,Hibernians,Peter Pullicino,36,,normal,RSSSF
+2004-05-0071,Hibernians,Terence Scerri,88,,normal,RSSSF
+2004-05-0072,Msida Saint-Joseph,Daniel Nwoke,79,,normal,RSSSF
+2004-05-0072,Pietà Hotspurs,Cleaven Frendo,90,,penalti,RSSSF
+2004-05-0073,Marsaxlokk,Richard Buhagiar,90,,normal,RSSSF
+2004-05-0073,Valletta,Mark Galea,57,,normal,RSSSF
+2004-05-0074,Żabbar St. Patrick,Thomas Caruana,48,,normal,RSSSF
+2004-05-0074,Żabbar St. Patrick,Peter Anizoba,55,,normal,RSSSF
+2004-05-0075,Sliema Wanderers,Danilo Doncic,13,,normal,RSSSF
+2004-05-0075,Sliema Wanderers,Stefan Giglio,64,,normal,RSSSF
+2004-05-0076,Marsaxlokk,Jamie Pace,6,,normal,RSSSF
+2004-05-0076,Marsaxlokk,Malcolm Licari,49,,penalti,RSSSF
+2004-05-0076,Marsaxlokk,Malcolm Licari,68,,normal,RSSSF
+2004-05-0077,Floriana,Trevor Cilia,2,,normal,RSSSF
+2004-05-0077,Pietà Hotspurs,Cleaven Frendo,78,,normal,RSSSF
+2004-05-0078,Żabbar St. Patrick,Mark Pullicino,41,,normal,RSSSF
+2004-05-0078,Żabbar St. Patrick,Mark Tanti,64,,normal,RSSSF
+2004-05-0078,Żabbar St. Patrick,Mark Tanti,90,,normal,RSSSF
+2004-05-0078,Msida Saint-Joseph,Manrico Porceddu,74,,normal,RSSSF
+2004-05-0078,Msida Saint-Joseph,Manrico Porceddu,83,,penalti,RSSSF
+2004-05-0079,Marsaxlokk,Cleaven Frendo,31,,normal,RSSSF
+2004-05-0079,Marsaxlokk,Cleaven Frendo,72,,normal,RSSSF
+2004-05-0079,Marsaxlokk,Malcolm Licari,54,,normal,RSSSF
+2004-05-0079,Żabbar St. Patrick,Mark Tanti,45,,normal,RSSSF
+2004-05-0080,Msida Saint-Joseph,Johann Zammit,41,,normal,RSSSF
+2004-05-0080,Floriana,Andre Rocha da Silva,34,,penalti,RSSSF
+2004-05-0081,Sliema Wanderers,Ivan Woods,35,,normal,RSSSF
+2004-05-0081,Hibernians,Andrew Cohen,45,,penalti,RSSSF
+2004-05-0082,Birkirkara,Michael Galea,46,,normal,RSSSF
+2004-05-0083,Hibernians,Andrew Cohen,48,,normal,RSSSF
+2004-05-0083,Hibernians,Andrew Cohen,71,,normal,RSSSF
+2004-05-0083,Valletta,Mark Galea,11,,normal,RSSSF
+2004-05-0084,Pietà Hotspurs,Silvan Ciscaldi,39,,normal,RSSSF
+2004-05-0084,Pietà Hotspurs,Carl Sammut,45,,normal,RSSSF
+2004-05-0084,Sliema Wanderers,Danilo Doncic,30,,penalti,RSSSF
+2004-05-0084,Sliema Wanderers,Danilo Doncic,38,,normal,RSSSF
+2004-05-0084,Sliema Wanderers,Joseph Farrugia,45,,normal,RSSSF
+2004-05-0085,Marsaxlokk,Andre Schembri,22,,normal,RSSSF
+2004-05-0085,Marsaxlokk,Shawn Tellus,65,,normal,RSSSF
+2004-05-0085,Msida Saint-Joseph,Daniel Nwoke,20,,normal,RSSSF
+2004-05-0086,Sliema Wanderers,Lubos Pernis,58,,normal,RSSSF
+2004-05-0087,Żabbar St. Patrick,Peter Anizoba,5,,normal,RSSSF
+2004-05-0087,Żabbar St. Patrick,Peter Anizoba,68,,normal,RSSSF
+2004-05-0087,Żabbar St. Patrick,Mark Tanti,38,,penalti,RSSSF
+2004-05-0087,Birkirkara,Jean Pierre Mifsud Triganza,27,,normal,RSSSF
+2004-05-0087,Birkirkara,Jean Pierre Mifsud Triganza,32,,normal,RSSSF
+2004-05-0087,Birkirkara,Etienne Barbara,76,,normal,RSSSF
+2004-05-0088,Hibernians,Andrew Cohen,64,,normal,RSSSF
+2004-05-0089,Valletta,Chris Oretan,9,,normal,RSSSF
+2004-05-0089,Valletta,Mark Galea,51,,normal,RSSSF
+2004-05-0089,Valletta,Chris Camilleri,56,,normal,RSSSF
+2004-05-0089,Valletta,Gilbert Agius,85,,normal,RSSSF
+2004-05-0089,Pietà Hotspurs,Isse Adan Abshir,89,,normal,RSSSF
+2004-05-0090,Birkirkara,Haruna Doda,10,,normal,RSSSF
+2004-05-0090,Birkirkara,Michael Galea,64,,normal,RSSSF
+2004-05-0090,Birkirkara,Chucks Nwoko,66,,normal,RSSSF
+2004-05-0090,Birkirkara,Jean Pierre Mifsud Triganza,87,,normal,RSSSF
+2004-05-0091,Sliema Wanderers,Orosco Anonam,15,,normal,RSSSF
+2004-05-0091,Sliema Wanderers,Ivan Woods,74,,normal,RSSSF
+2004-05-0091,Floriana,Ian Azzopardi,65,,normal,RSSSF
+2004-05-0092,Birkirkara,Jean Pierre Mifsud Triganza,84,,normal,RSSSF
+2004-05-0092,Hibernians,Andrew Cohen,72,,normal,RSSSF
+2004-05-0093,Valletta,Anatole Debono,26,,normal,RSSSF
+2004-05-0093,Valletta,Chris Oretan,42,,normal,RSSSF
+2004-05-0093,Valletta,Chris Oretan,73,,normal,RSSSF
+2004-05-0093,Valletta,Chris Oretan,84,,normal,RSSSF
+2004-05-0093,Marsaxlokk,Trevor Templeman,45,,normal,RSSSF
+2004-05-0094,Birkirkara,Jean Pierre Mifsud Triganza,50,,normal,RSSSF
+2004-05-0094,Birkirkara,Jean Pierre Mifsud Triganza,90,,normal,RSSSF
+2004-05-0094,Birkirkara,Michael Galea,64,,normal,RSSSF
+2004-05-0095,Valletta,Gilbert Agius,41,,normal,RSSSF
+2004-05-0095,Valletta,Chris Camilleri,60,,normal,RSSSF
+2004-05-0095,Valletta,Ian Zammit,90,,normal,RSSSF
+2004-05-0096,Marsaxlokk,Michael Ochei,28,,normal,RSSSF
+2004-05-0096,Sliema Wanderers,Orosco Anonam,67,,normal,RSSSF
+2004-05-0096,Sliema Wanderers,Danilo Doncic,76,,normal,RSSSF
+2004-05-0097,Valletta,Massimo Grima,90,,normal,RSSSF
+2004-05-0098,Sliema Wanderers,Ivan Woods,90,,penalti,RSSSF
+2004-05-0098,Birkirkara,Jean Pierre Mifsud Triganza,60,,normal,RSSSF
+2004-05-0099,Marsaxlokk,Andre Schembri,41,,normal,RSSSF
+2004-05-0099,Hibernians,Clayton Failla,9,,normal,RSSSF
+2004-05-0099,Hibernians,Terence Scerri,14,,normal,RSSSF
+2004-05-0099,Hibernians,Terence Scerri,90,,normal,RSSSF
+2004-05-0100,Birkirkara,Etienne Barbara,55,,normal,RSSSF
+2004-05-0100,Birkirkara,Chucks Nwoko,84,,normal,RSSSF
+2004-05-0100,Marsaxlokk,Shaun Bajada,53,,normal,RSSSF
+2004-05-0100,Marsaxlokk,Jamie Pace,89,,normal,RSSSF
+2004-05-0101,Sliema Wanderers,Ivan Woods,13,,normal,RSSSF
+2004-05-0101,Sliema Wanderers,Ivan Woods,86,,normal,RSSSF
+2004-05-0101,Sliema Wanderers,Stefan Giglio,80,,normal,RSSSF
+2004-05-0102,Hibernians,Andrew Cohen,3,,normal,RSSSF
+2004-05-0102,Floriana,Anthony Evi Parker,25,,normal,RSSSF
+2004-05-0103,Sliema Wanderers,Alex Muscat,90,,normal,RSSSF
+2004-05-0103,Hibernians,Andrew Cohen,74,,penalti,RSSSF
+2004-05-0104,Valletta,Milen Penchev,61,,normal,RSSSF
+2004-05-0104,Birkirkara,Jean Pierre Mifsud Triganza,66,,normal,RSSSF
+2004-05-0104,Birkirkara,William Camenzuli,84,,normal,RSSSF
+2004-05-0105,Marsaxlokk,Shaun Bajada,45,,normal,RSSSF
+2004-05-0106,Sliema Wanderers,Ivan Woods,17,,normal,RSSSF
+2004-05-0107,Valletta,Gilbert Agius,84,,normal,RSSSF
+2004-05-0108,Hibernians,Andrew Cohen,25,,normal,RSSSF
+2004-05-0108,Hibernians,Andrew Cohen,30,,normal,RSSSF
+2004-05-0108,Birkirkara,Haruna Doda,8,,normal,RSSSF
+2004-05-0108,Birkirkara,Lino Galea,47,,normal,RSSSF
+2004-05-0110,Birkirkara,Chucks Nwoko,82,,normal,RSSSF
+2004-05-0110,Birkirkara,Lucian Dronca,87,,penalti,RSSSF
+2004-05-0111,Hibernians,David Camileri,30,,penalti,RSSSF
+2004-05-0111,Hibernians,Terence Scerri,87,,normal,RSSSF
+2004-05-0112,Hibernians,Terence Scerri,17,,normal,RSSSF
+2004-05-0112,Hibernians,Peter Pullicino,23,,normal,RSSSF
+2004-05-0112,Hibernians,Andrew Cohen,90,,normal,RSSSF
+2004-05-0113,Birkirkara,Haruna Doda,8,,normal,RSSSF
+2004-05-0113,Birkirkara,Lucian Dronca,68,,penalti,RSSSF
+2004-05-0113,Birkirkara,Jean Pierre Mifsud Triganza,80,,normal,RSSSF
+2004-05-0113,Sliema Wanderers,Ivan Woods,50,,normal,RSSSF
+2004-05-0114,Valletta,Mark Galea,3,,normal,RSSSF
+2004-05-0114,Valletta,Ian Zammit,18,,normal,RSSSF
+2004-05-0114,Floriana,Anthony Evi Parker,81,,normal,RSSSF
+2004-05-0115,Birkirkara,Adrian Ciantar,49,,normal,RSSSF
+2004-05-0115,Birkirkara,Etienne Barbara,67,,normal,RSSSF
+2004-05-0115,Birkirkara,Etienne Barbara,90,,normal,RSSSF
+2004-05-0116,Hibernians,Andrew Cohen,90,,normal,RSSSF
+2004-05-0118,Floriana,Craig Schembri,23,,normal,RSSSF
+2004-05-0118,Floriana,Anthony Evi Parker,31,,normal,RSSSF
+2004-05-0118,Floriana,Ryan Darmanin,36,,normal,RSSSF
+2004-05-0118,Floriana,Manolito Micallef,46,,normal,RSSSF
+2004-05-0118,Marsaxlokk,Cleaven Frendo,7,,normal,RSSSF
+2004-05-0118,Marsaxlokk,Brian Caruana,10,,normal,RSSSF
+2004-05-0118,Marsaxlokk,Edmond Thornton,25,,normal,RSSSF
+2004-05-0119,Birkirkara,George Mallia,2,,normal,RSSSF
+2004-05-0119,Birkirkara,Haruna Doda,10,,normal,RSSSF
+2004-05-0119,Birkirkara,Haruna Doda,29,,normal,RSSSF
+2004-05-0119,Birkirkara,Lucian Dronca,74,,penalti,RSSSF
+2004-05-0119,Birkirkara,Etienne Barbara,84,,normal,RSSSF
+2004-05-0119,Birkirkara,Etienne Barbara,90,,normal,RSSSF
+2004-05-0119,Valletta,Branko Nisevic,25,,normal,RSSSF
+2004-05-0119,Valletta,Branko Nisevic,51,,normal,RSSSF
+2004-05-0119,Valletta,Mark Galea,28,,normal,RSSSF
+2004-05-0120,Hibernians,Terence Scerri,21,,normal,RSSSF
+2004-05-0120,Sliema Wanderers,Stefan Giglio,57,,normal,RSSSF
+2004-05-0121,Lija Athletic,Elton Azzopardi,49,,normal,RSSSF
+2004-05-0122,Pietà Hotspurs,Gareth Sciberras,90,,normal,RSSSF
+2004-05-0122,Msida Saint-Joseph,Johann Zammit,80,,normal,RSSSF
+2004-05-0123,Żabbar St. Patrick,Chima Dozie,70,,normal,RSSSF
+2004-05-0123,Żabbar St. Patrick,Thomas Caruana,77,,normal,RSSSF
+2004-05-0124,Msida Saint-Joseph,Daniel Nwoke,22,,normal,RSSSF
+2004-05-0124,Msida Saint-Joseph,Roderick Bajada,75,,normal,RSSSF
+2004-05-0125,Pietà Hotspurs,Stefan Zahra,44,,normal,RSSSF
+2004-05-0126,Msida Saint-Joseph,Manuel Boni,14,,normal,RSSSF
+2004-05-0126,Msida Saint-Joseph,Paul Fenech,34,,normal,RSSSF
+2004-05-0126,Msida Saint-Joseph,Daniel Nwoke,59,,normal,RSSSF
+2004-05-0127,Msida Saint-Joseph,Dino Cachia,22,,normal,RSSSF
+2004-05-0127,Msida Saint-Joseph,Daniel Nwoke,73,,normal,RSSSF
+2004-05-0127,Pietà Hotspurs,Sanin Ortas,20,,normal,RSSSF
+2004-05-0128,Żabbar St. Patrick,Chima Dozie,6,,normal,RSSSF
+2004-05-0128,Żabbar St. Patrick,Chima Dozie,67,,normal,RSSSF
+2004-05-0128,Żabbar St. Patrick,Mark Tanti,7,,normal,RSSSF
+2004-05-0128,Żabbar St. Patrick,Mark Tanti,87,,penalti,RSSSF
+2004-05-0128,Lija Athletic,Glenn Barry,75,,normal,RSSSF
+2004-05-0129,Lija Athletic,Glenn Barry,90,,normal,RSSSF
+2004-05-0129,Msida Saint-Joseph,Daniel Nwoke,31,,normal,RSSSF
+2004-05-0130,Pietà Hotspurs,Senad Repuh,43,,normal,RSSSF
+2004-05-0130,Pietà Hotspurs,Stefan Zahra,45,,normal,RSSSF
+2004-05-0130,Pietà Hotspurs,Sanin Ortas,85,,penalti,RSSSF
+2004-05-0130,Pietà Hotspurs,Sanin Ortas,90,,normal,RSSSF
+2004-05-0131,Pietà Hotspurs,Isse Adan Abshir,9,,normal,RSSSF
+2004-05-0131,Pietà Hotspurs,Isse Adan Abshir,25,,normal,RSSSF
+2004-05-0131,Pietà Hotspurs,Stefan Zahra,44,,normal,RSSSF
+2004-05-0132,Żabbar St. Patrick,Mark Tanti,49,,normal,RSSSF
+2004-05-0132,Żabbar St. Patrick,Peter Anizoba,65,,normal,RSSSF
+2004-05-0132,Żabbar St. Patrick,Thomas Caruana,71,,normal,RSSSF
+2004-05-0132,Żabbar St. Patrick,Chima Dozie,78,,normal,RSSSF
+2004-05-0132,Msida Saint-Joseph,Daniel Nwoke,8,,normal,RSSSF
+2004-05-0132,Msida Saint-Joseph,Daniel Nwoke,56,,normal,RSSSF

@@ -1,0 +1,3491 @@
+temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1995/96,1,Sliema Wanderers,1,3,1,1,0,0,5,1,titulo
+1995/96,1,Żabbar St. Patrick,2,3,1,1,0,0,2,1,meio
+1995/96,1,Floriana,3,3,1,1,0,0,1,0,meio
+1995/96,1,Valletta,4,3,1,1,0,0,1,0,meio
+1995/96,1,Hibernians,5,1,1,0,1,0,1,1,meio
+1995/96,1,Naxxar Lions,6,1,1,0,1,0,1,1,meio
+1995/96,1,Żurrieq,7,0,1,0,0,1,1,2,meio
+1995/96,1,Birkirkara,8,0,1,0,0,1,0,1,meio
+1995/96,1,Hamrun Spartans,9,0,1,0,0,1,0,1,rebaixamento
+1995/96,1,Rabat Ajax,10,0,1,0,0,1,1,5,rebaixamento
+1995/96,2,Sliema Wanderers,1,6,2,2,0,0,6,1,titulo
+1995/96,2,Valletta,2,6,2,2,0,0,4,1,meio
+1995/96,2,Hibernians,3,4,2,1,1,0,5,2,meio
+1995/96,2,Hamrun Spartans,4,3,2,1,0,1,3,1,meio
+1995/96,2,Birkirkara,5,3,2,1,0,1,2,1,meio
+1995/96,2,Floriana,6,3,2,1,0,1,1,1,meio
+1995/96,2,Żabbar St. Patrick,7,3,2,1,0,1,3,4,meio
+1995/96,2,Naxxar Lions,8,1,2,0,1,1,1,4,meio
+1995/96,2,Żurrieq,9,0,2,0,0,2,1,4,rebaixamento
+1995/96,2,Rabat Ajax,10,0,2,0,0,2,2,9,rebaixamento
+1995/96,3,Sliema Wanderers,1,9,3,3,0,0,13,2,titulo
+1995/96,3,Valletta,2,9,3,3,0,0,8,1,meio
+1995/96,3,Floriana,3,6,3,2,0,1,3,2,meio
+1995/96,3,Żabbar St. Patrick,4,6,3,2,0,1,6,6,meio
+1995/96,3,Hibernians,5,5,3,1,2,0,5,2,meio
+1995/96,3,Hamrun Spartans,6,4,3,1,1,1,3,1,meio
+1995/96,3,Birkirkara,7,3,3,1,0,2,2,5,meio
+1995/96,3,Naxxar Lions,8,1,3,0,1,2,3,7,meio
+1995/96,3,Rabat Ajax,9,0,3,0,0,3,3,11,rebaixamento
+1995/96,3,Żurrieq,10,0,3,0,0,3,2,11,rebaixamento
+1995/96,4,Valletta,1,12,4,4,0,0,10,2,titulo
+1995/96,4,Sliema Wanderers,2,9,4,3,0,1,14,4,meio
+1995/96,4,Floriana,3,9,4,3,0,1,8,2,meio
+1995/96,4,Hibernians,4,8,4,2,2,0,9,2,meio
+1995/96,4,Hamrun Spartans,5,7,4,2,1,1,6,1,meio
+1995/96,4,Żabbar St. Patrick,6,6,4,2,0,2,6,10,meio
+1995/96,4,Naxxar Lions,7,4,4,1,1,2,5,8,meio
+1995/96,4,Birkirkara,8,3,4,1,0,3,3,7,meio
+1995/96,4,Rabat Ajax,9,0,4,0,0,4,3,14,rebaixamento
+1995/96,4,Żurrieq,10,0,4,0,0,4,2,16,rebaixamento
+1995/96,5,Valletta,1,15,5,5,0,0,12,3,titulo
+1995/96,5,Sliema Wanderers,2,12,5,4,0,1,16,5,meio
+1995/96,5,Hibernians,3,9,5,2,3,0,10,3,meio
+1995/96,5,Floriana,4,9,5,3,0,2,9,4,meio
+1995/96,5,Żabbar St. Patrick,5,9,5,3,0,2,8,11,meio
+1995/96,5,Hamrun Spartans,6,7,5,2,1,2,7,3,meio
+1995/96,5,Naxxar Lions,7,4,5,1,1,3,6,10,meio
+1995/96,5,Birkirkara,8,4,5,1,1,3,4,8,meio
+1995/96,5,Rabat Ajax,9,1,5,0,1,4,5,16,rebaixamento
+1995/96,5,Żurrieq,10,1,5,0,1,4,4,18,rebaixamento
+1995/96,6,Valletta,1,18,6,6,0,0,16,4,titulo
+1995/96,6,Sliema Wanderers,2,15,6,5,0,1,20,7,meio
+1995/96,6,Floriana,3,12,6,4,0,2,12,5,meio
+1995/96,6,Hibernians,4,9,6,2,3,1,12,7,meio
+1995/96,6,Żabbar St. Patrick,5,9,6,3,0,3,9,15,meio
+1995/96,6,Hamrun Spartans,6,7,6,2,1,3,8,5,meio
+1995/96,6,Birkirkara,7,7,6,2,1,3,6,9,meio
+1995/96,6,Naxxar Lions,8,4,6,1,1,4,7,13,meio
+1995/96,6,Rabat Ajax,9,4,6,1,1,4,9,17,rebaixamento
+1995/96,6,Żurrieq,10,1,6,0,1,5,5,22,rebaixamento
+1995/96,7,Valletta,1,21,7,7,0,0,19,5,titulo
+1995/96,7,Sliema Wanderers,2,16,7,5,1,1,21,8,meio
+1995/96,7,Hibernians,3,12,7,3,3,1,14,8,meio
+1995/96,7,Floriana,4,12,7,4,0,3,13,7,meio
+1995/96,7,Birkirkara,5,10,7,3,1,3,7,9,meio
+1995/96,7,Żabbar St. Patrick,6,9,7,3,0,4,9,16,meio
+1995/96,7,Hamrun Spartans,7,8,7,2,2,3,9,6,meio
+1995/96,7,Naxxar Lions,8,7,7,2,1,4,9,14,meio
+1995/96,7,Rabat Ajax,9,4,7,1,1,5,10,20,rebaixamento
+1995/96,7,Żurrieq,10,1,7,0,1,6,6,24,rebaixamento
+1995/96,8,Valletta,1,22,8,7,1,0,20,6,titulo
+1995/96,8,Sliema Wanderers,2,19,8,6,1,1,24,8,meio
+1995/96,8,Hibernians,3,15,8,4,3,1,16,8,meio
+1995/96,8,Floriana,4,13,8,4,1,3,14,8,meio
+1995/96,8,Birkirkara,5,10,8,3,1,4,7,11,meio
+1995/96,8,Hamrun Spartans,6,9,8,2,3,3,10,7,meio
+1995/96,8,Żabbar St. Patrick,7,9,8,3,0,5,9,19,meio
+1995/96,8,Naxxar Lions,8,8,8,2,2,4,10,15,meio
+1995/96,8,Rabat Ajax,9,7,8,2,1,5,12,20,rebaixamento
+1995/96,8,Żurrieq,10,1,8,0,1,7,6,26,rebaixamento
+1995/96,9,Valletta,1,23,9,7,2,0,21,7,titulo
+1995/96,9,Sliema Wanderers,2,22,9,7,1,1,28,9,meio
+1995/96,9,Hibernians,3,16,9,4,4,1,17,9,meio
+1995/96,9,Floriana,4,16,9,5,1,3,17,10,meio
+1995/96,9,Hamrun Spartans,5,12,9,3,3,3,13,9,meio
+1995/96,9,Naxxar Lions,6,11,9,3,2,4,12,15,meio
+1995/96,9,Birkirkara,7,10,9,3,1,5,8,15,meio
+1995/96,9,Żabbar St. Patrick,8,9,9,3,0,6,11,22,meio
+1995/96,9,Rabat Ajax,9,7,9,2,1,6,12,22,rebaixamento
+1995/96,9,Żurrieq,10,1,9,0,1,8,8,29,rebaixamento
+1995/96,10,Sliema Wanderers,1,25,10,8,1,1,35,11,titulo
+1995/96,10,Valletta,2,23,10,7,2,1,22,9,meio
+1995/96,10,Hibernians,3,19,10,5,4,1,18,9,meio
+1995/96,10,Floriana,4,17,10,5,2,3,17,10,meio
+1995/96,10,Hamrun Spartans,5,15,10,4,3,3,15,10,meio
+1995/96,10,Naxxar Lions,6,11,10,3,2,5,12,16,meio
+1995/96,10,Birkirkara,7,11,10,3,2,5,8,15,meio
+1995/96,10,Żabbar St. Patrick,8,9,10,3,0,7,12,24,meio
+1995/96,10,Rabat Ajax,9,7,10,2,1,7,14,29,rebaixamento
+1995/96,10,Żurrieq,10,4,10,1,1,8,10,30,rebaixamento
+1995/96,11,Valletta,1,26,11,8,2,1,30,9,titulo
+1995/96,11,Sliema Wanderers,2,25,11,8,1,2,35,12,meio
+1995/96,11,Hibernians,3,22,11,6,4,1,22,10,meio
+1995/96,11,Floriana,4,20,11,6,2,3,18,10,meio
+1995/96,11,Hamrun Spartans,5,16,11,4,4,3,16,11,meio
+1995/96,11,Birkirkara,6,14,11,4,2,5,13,16,meio
+1995/96,11,Naxxar Lions,7,12,11,3,3,5,13,17,meio
+1995/96,11,Żabbar St. Patrick,8,9,11,3,0,8,12,32,meio
+1995/96,11,Rabat Ajax,9,7,11,2,1,8,15,33,rebaixamento
+1995/96,11,Żurrieq,10,4,11,1,1,9,11,35,rebaixamento
+1995/96,12,Valletta,1,29,12,9,2,1,31,9,titulo
+1995/96,12,Sliema Wanderers,2,28,12,9,1,2,36,12,meio
+1995/96,12,Hibernians,3,23,12,6,5,1,23,11,meio
+1995/96,12,Floriana,4,23,12,7,2,3,20,11,meio
+1995/96,12,Hamrun Spartans,5,17,12,4,5,3,17,12,meio
+1995/96,12,Naxxar Lions,6,15,12,4,3,5,15,18,meio
+1995/96,12,Birkirkara,7,14,12,4,2,6,13,17,meio
+1995/96,12,Żabbar St. Patrick,8,9,12,3,0,9,13,34,meio
+1995/96,12,Rabat Ajax,9,7,12,2,1,9,16,35,rebaixamento
+1995/96,12,Żurrieq,10,4,12,1,1,10,11,36,rebaixamento
+1995/96,13,Sliema Wanderers,1,31,13,10,1,2,38,13,titulo
+1995/96,13,Valletta,2,29,13,9,2,2,32,11,meio
+1995/96,13,Hibernians,3,26,13,7,5,1,25,11,meio
+1995/96,13,Floriana,4,26,13,8,2,3,24,11,meio
+1995/96,13,Hamrun Spartans,5,20,13,5,5,3,21,14,meio
+1995/96,13,Birkirkara,6,17,13,5,2,6,14,17,meio
+1995/96,13,Naxxar Lions,7,15,13,4,3,6,15,19,meio
+1995/96,13,Żabbar St. Patrick,8,9,13,3,0,10,13,36,meio
+1995/96,13,Rabat Ajax,9,7,13,2,1,10,18,39,rebaixamento
+1995/96,13,Żurrieq,10,4,13,1,1,11,11,40,rebaixamento
+1995/96,14,Sliema Wanderers,1,34,14,11,1,2,45,14,titulo
+1995/96,14,Valletta,2,30,14,9,3,2,32,11,meio
+1995/96,14,Hibernians,3,29,14,8,5,1,28,12,meio
+1995/96,14,Floriana,4,27,14,8,3,3,24,11,meio
+1995/96,14,Hamrun Spartans,5,23,14,6,5,3,23,14,meio
+1995/96,14,Birkirkara,6,17,14,5,2,7,15,20,meio
+1995/96,14,Naxxar Lions,7,15,14,4,3,7,16,26,meio
+1995/96,14,Rabat Ajax,8,10,14,3,1,10,20,39,meio
+1995/96,14,Żabbar St. Patrick,9,9,14,3,0,11,13,38,rebaixamento
+1995/96,14,Żurrieq,10,4,14,1,1,12,11,42,rebaixamento
+1995/96,15,Sliema Wanderers,1,37,15,12,1,2,47,14,titulo
+1995/96,15,Valletta,2,33,15,10,3,2,39,11,meio
+1995/96,15,Floriana,3,30,15,9,3,3,26,11,meio
+1995/96,15,Hibernians,4,29,15,8,5,2,28,14,meio
+1995/96,15,Hamrun Spartans,5,26,15,7,5,3,24,14,meio
+1995/96,15,Birkirkara,6,17,15,5,2,8,15,21,meio
+1995/96,15,Naxxar Lions,7,15,15,4,3,8,16,28,meio
+1995/96,15,Rabat Ajax,8,13,15,4,1,10,24,41,meio
+1995/96,15,Żabbar St. Patrick,9,9,15,3,0,12,15,42,rebaixamento
+1995/96,15,Żurrieq,10,4,15,1,1,13,11,49,rebaixamento
+1995/96,16,Sliema Wanderers,1,40,16,13,1,2,49,15,titulo
+1995/96,16,Valletta,2,36,16,11,3,2,43,11,meio
+1995/96,16,Floriana,3,31,16,9,4,3,27,12,meio
+1995/96,16,Hibernians,4,30,16,8,6,2,29,15,meio
+1995/96,16,Hamrun Spartans,5,26,16,7,5,4,25,16,meio
+1995/96,16,Birkirkara,6,20,16,6,2,8,20,21,meio
+1995/96,16,Naxxar Lions,7,18,16,5,3,8,19,28,meio
+1995/96,16,Rabat Ajax,8,13,16,4,1,11,24,45,meio
+1995/96,16,Żabbar St. Patrick,9,9,16,3,0,13,15,47,rebaixamento
+1995/96,16,Żurrieq,10,4,16,1,1,14,11,52,rebaixamento
+1995/96,17,Sliema Wanderers,1,43,17,14,1,2,52,15,titulo
+1995/96,17,Valletta,2,39,17,12,3,2,46,11,meio
+1995/96,17,Floriana,3,34,17,10,4,3,30,12,meio
+1995/96,17,Hibernians,4,33,17,9,6,2,35,15,meio
+1995/96,17,Hamrun Spartans,5,26,17,7,5,5,25,19,meio
+1995/96,17,Birkirkara,6,21,17,6,3,8,22,23,meio
+1995/96,17,Naxxar Lions,7,18,17,5,3,9,19,31,meio
+1995/96,17,Rabat Ajax,8,14,17,4,2,11,26,47,meio
+1995/96,17,Żabbar St. Patrick,9,9,17,3,0,14,15,50,rebaixamento
+1995/96,17,Żurrieq,10,4,17,1,1,15,11,58,rebaixamento
+1995/96,18,Sliema Wanderers,1,46,18,15,1,2,55,16,titulo
+1995/96,18,Valletta,2,42,18,13,3,2,49,11,meio
+1995/96,18,Floriana,3,37,18,11,4,3,32,12,meio
+1995/96,18,Hibernians,4,33,18,9,6,3,35,18,meio
+1995/96,18,Hamrun Spartans,5,29,18,8,5,5,29,21,meio
+1995/96,18,Birkirkara,6,21,18,6,3,9,23,26,meio
+1995/96,18,Naxxar Lions,7,21,18,6,3,9,22,33,meio
+1995/96,18,Rabat Ajax,8,14,18,4,2,12,28,50,meio
+1995/96,18,Żabbar St. Patrick,9,9,18,3,0,15,15,52,rebaixamento
+1995/96,18,Żurrieq,10,4,18,1,1,16,13,62,rebaixamento
+1996/97,1,Hamrun Spartans,1,3,1,1,0,0,6,1,titulo
+1996/97,1,Birkirkara,2,3,1,1,0,0,3,2,meio
+1996/97,1,Hibernians,3,3,1,1,0,0,3,2,meio
+1996/97,1,Floriana,4,3,1,1,0,0,2,1,meio
+1996/97,1,Naxxar Lions,5,1,1,0,1,0,0,0,meio
+1996/97,1,Pietà Hotspurs,6,1,1,0,1,0,0,0,meio
+1996/97,1,Rabat Ajax,7,0,1,0,0,1,2,3,meio
+1996/97,1,Sliema Wanderers,8,0,1,0,0,1,2,3,meio
+1996/97,1,Valletta,9,0,1,0,0,1,1,2,rebaixamento
+1996/97,1,Lija Athletic,10,0,1,0,0,1,1,6,rebaixamento
+1996/97,2,Birkirkara,1,6,2,2,0,0,6,2,titulo
+1996/97,2,Floriana,2,6,2,2,0,0,3,1,meio
+1996/97,2,Pietà Hotspurs,3,4,2,1,1,0,3,0,meio
+1996/97,2,Hamrun Spartans,4,3,2,1,0,1,6,4,meio
+1996/97,2,Rabat Ajax,5,3,2,1,0,1,4,3,meio
+1996/97,2,Hibernians,6,3,2,1,0,1,3,3,meio
+1996/97,2,Sliema Wanderers,7,1,2,0,1,1,3,4,meio
+1996/97,2,Valletta,8,1,2,0,1,1,2,3,meio
+1996/97,2,Naxxar Lions,9,1,2,0,1,1,0,2,rebaixamento
+1996/97,2,Lija Athletic,10,0,2,0,0,2,1,9,rebaixamento
+1996/97,3,Floriana,1,9,3,3,0,0,7,1,titulo
+1996/97,3,Birkirkara,2,9,3,3,0,0,8,3,meio
+1996/97,3,Pietà Hotspurs,3,7,3,2,1,0,6,1,meio
+1996/97,3,Hibernians,4,6,3,2,0,1,4,3,meio
+1996/97,3,Valletta,5,4,3,1,1,1,7,5,meio
+1996/97,3,Hamrun Spartans,6,3,3,1,0,2,7,6,meio
+1996/97,3,Rabat Ajax,7,3,3,1,0,2,5,6,meio
+1996/97,3,Sliema Wanderers,8,1,3,0,1,2,3,5,meio
+1996/97,3,Naxxar Lions,9,1,3,0,1,2,0,6,rebaixamento
+1996/97,3,Lija Athletic,10,0,3,0,0,3,3,14,rebaixamento
+1996/97,4,Floriana,1,12,4,4,0,0,8,1,titulo
+1996/97,4,Hibernians,2,9,4,3,0,1,8,3,meio
+1996/97,4,Birkirkara,3,9,4,3,0,1,8,5,meio
+1996/97,4,Valletta,4,7,4,2,1,1,9,5,meio
+1996/97,4,Pietà Hotspurs,5,7,4,2,1,1,6,2,meio
+1996/97,4,Hamrun Spartans,6,6,4,2,0,2,10,7,meio
+1996/97,4,Sliema Wanderers,7,4,4,1,1,2,6,5,meio
+1996/97,4,Rabat Ajax,8,3,4,1,0,3,6,9,meio
+1996/97,4,Naxxar Lions,9,1,4,0,1,3,0,9,rebaixamento
+1996/97,4,Lija Athletic,10,0,4,0,0,4,3,18,rebaixamento
+1996/97,5,Floriana,1,15,5,5,0,0,11,1,titulo
+1996/97,5,Valletta,2,10,5,3,1,1,12,5,meio
+1996/97,5,Hibernians,3,10,5,3,1,1,9,4,meio
+1996/97,5,Birkirkara,4,10,5,3,1,1,9,6,meio
+1996/97,5,Pietà Hotspurs,5,7,5,2,1,2,7,4,meio
+1996/97,5,Sliema Wanderers,6,7,5,2,1,2,8,6,meio
+1996/97,5,Hamrun Spartans,7,6,5,2,0,3,10,10,meio
+1996/97,5,Naxxar Lions,8,4,5,1,1,3,2,9,meio
+1996/97,5,Rabat Ajax,9,3,5,1,0,4,6,12,rebaixamento
+1996/97,5,Lija Athletic,10,0,5,0,0,5,3,20,rebaixamento
+1996/97,6,Floriana,1,16,6,5,1,0,13,3,titulo
+1996/97,6,Valletta,2,13,6,4,1,1,15,5,meio
+1996/97,6,Birkirkara,3,13,6,4,1,1,10,6,meio
+1996/97,6,Sliema Wanderers,4,10,6,3,1,2,15,6,meio
+1996/97,6,Hibernians,5,10,6,3,1,2,9,7,meio
+1996/97,6,Pietà Hotspurs,6,7,6,2,1,3,8,6,meio
+1996/97,6,Hamrun Spartans,7,7,6,2,1,3,12,12,meio
+1996/97,6,Naxxar Lions,8,4,6,1,1,4,2,10,meio
+1996/97,6,Rabat Ajax,9,3,6,1,0,5,6,19,rebaixamento
+1996/97,6,Lija Athletic,10,3,6,1,0,5,5,21,rebaixamento
+1996/97,7,Floriana,1,16,7,5,1,1,13,6,titulo
+1996/97,7,Birkirkara,2,16,7,5,1,1,11,6,meio
+1996/97,7,Valletta,3,14,7,4,2,1,16,6,meio
+1996/97,7,Sliema Wanderers,4,13,7,4,1,2,18,6,meio
+1996/97,7,Hibernians,5,11,7,3,2,2,10,8,meio
+1996/97,7,Hamrun Spartans,6,8,7,2,2,3,13,13,meio
+1996/97,7,Pietà Hotspurs,7,7,7,2,1,4,8,7,meio
+1996/97,7,Lija Athletic,8,6,7,2,0,5,9,22,meio
+1996/97,7,Naxxar Lions,9,5,7,1,2,4,3,11,rebaixamento
+1996/97,7,Rabat Ajax,10,3,7,1,0,6,7,23,rebaixamento
+1996/97,8,Floriana,1,19,8,6,1,1,15,6,titulo
+1996/97,8,Valletta,2,17,8,5,2,1,22,8,meio
+1996/97,8,Birkirkara,3,17,8,5,2,1,11,6,meio
+1996/97,8,Sliema Wanderers,4,16,8,5,1,2,21,6,meio
+1996/97,8,Hibernians,5,12,8,3,3,2,10,8,meio
+1996/97,8,Hamrun Spartans,6,8,8,2,2,4,13,16,meio
+1996/97,8,Pietà Hotspurs,7,7,8,2,1,5,10,13,meio
+1996/97,8,Naxxar Lions,8,6,8,1,3,4,3,11,meio
+1996/97,8,Lija Athletic,9,6,8,2,0,6,9,24,rebaixamento
+1996/97,8,Rabat Ajax,10,4,8,1,1,6,7,23,rebaixamento
+1996/97,9,Valletta,1,20,9,6,2,1,24,8,titulo
+1996/97,9,Birkirkara,2,20,9,6,2,1,13,7,meio
+1996/97,9,Sliema Wanderers,3,19,9,6,1,2,25,8,meio
+1996/97,9,Floriana,4,19,9,6,1,2,16,8,meio
+1996/97,9,Hibernians,5,12,9,3,3,3,10,10,meio
+1996/97,9,Hamrun Spartans,6,11,9,3,2,4,17,16,meio
+1996/97,9,Pietà Hotspurs,7,10,9,3,1,5,12,13,meio
+1996/97,9,Naxxar Lions,8,6,9,1,3,5,3,15,meio
+1996/97,9,Lija Athletic,9,6,9,2,0,7,11,28,rebaixamento
+1996/97,9,Rabat Ajax,10,4,9,1,1,7,7,25,rebaixamento
+1996/97,10,Birkirkara,1,23,10,7,2,1,15,7,titulo
+1996/97,10,Valletta,2,21,10,6,3,1,24,8,meio
+1996/97,10,Floriana,3,20,10,6,2,2,16,8,meio
+1996/97,10,Sliema Wanderers,4,19,10,6,1,3,25,10,meio
+1996/97,10,Hibernians,5,15,10,4,3,3,16,10,meio
+1996/97,10,Hamrun Spartans,6,14,10,4,2,4,20,16,meio
+1996/97,10,Pietà Hotspurs,7,13,10,4,1,5,13,13,meio
+1996/97,10,Naxxar Lions,8,6,10,1,3,6,3,16,meio
+1996/97,10,Lija Athletic,9,6,10,2,0,8,11,31,rebaixamento
+1996/97,10,Rabat Ajax,10,4,10,1,1,8,7,31,rebaixamento
+1996/97,11,Birkirkara,1,26,11,8,2,1,17,8,titulo
+1996/97,11,Valletta,2,24,11,7,3,1,27,10,meio
+1996/97,11,Floriana,3,23,11,7,2,2,17,8,meio
+1996/97,11,Sliema Wanderers,4,19,11,6,1,4,27,13,meio
+1996/97,11,Hamrun Spartans,5,17,11,5,2,4,22,17,meio
+1996/97,11,Hibernians,6,15,11,4,3,4,16,11,meio
+1996/97,11,Pietà Hotspurs,7,13,11,4,1,6,14,15,meio
+1996/97,11,Naxxar Lions,8,7,11,1,4,6,5,18,meio
+1996/97,11,Lija Athletic,9,6,11,2,0,9,12,33,rebaixamento
+1996/97,11,Rabat Ajax,10,5,11,1,2,8,9,33,rebaixamento
+1996/97,12,Valletta,1,27,12,8,3,1,35,10,titulo
+1996/97,12,Birkirkara,2,27,12,8,3,1,17,8,meio
+1996/97,12,Floriana,3,26,12,8,2,2,21,9,meio
+1996/97,12,Sliema Wanderers,4,22,12,7,1,4,30,13,meio
+1996/97,12,Hamrun Spartans,5,18,12,5,3,4,22,17,meio
+1996/97,12,Pietà Hotspurs,6,16,12,5,1,6,16,16,meio
+1996/97,12,Hibernians,7,15,12,4,3,5,16,14,meio
+1996/97,12,Naxxar Lions,8,7,12,1,4,7,6,22,meio
+1996/97,12,Lija Athletic,9,6,12,2,0,10,12,41,rebaixamento
+1996/97,12,Rabat Ajax,10,5,12,1,2,9,10,35,rebaixamento
+1996/97,13,Birkirkara,1,30,13,9,3,1,18,8,titulo
+1996/97,13,Floriana,2,29,13,9,2,2,26,9,meio
+1996/97,13,Valletta,3,27,13,8,3,2,35,11,meio
+1996/97,13,Sliema Wanderers,4,23,13,7,2,4,31,14,meio
+1996/97,13,Hamrun Spartans,5,21,13,6,3,4,24,18,meio
+1996/97,13,Hibernians,6,18,13,5,3,5,19,14,meio
+1996/97,13,Pietà Hotspurs,7,16,13,5,1,7,16,21,meio
+1996/97,13,Naxxar Lions,8,8,13,1,5,7,7,23,meio
+1996/97,13,Lija Athletic,9,6,13,2,0,11,12,44,rebaixamento
+1996/97,13,Rabat Ajax,10,5,13,1,2,10,11,37,rebaixamento
+1996/97,14,Birkirkara,1,31,14,9,4,1,19,9,titulo
+1996/97,14,Valletta,2,30,14,9,3,2,39,13,meio
+1996/97,14,Floriana,3,30,14,9,3,2,27,10,meio
+1996/97,14,Sliema Wanderers,4,23,14,7,2,5,32,17,meio
+1996/97,14,Hamrun Spartans,5,21,14,6,3,5,26,22,meio
+1996/97,14,Hibernians,6,19,14,5,4,5,20,15,meio
+1996/97,14,Pietà Hotspurs,7,19,14,6,1,7,19,22,meio
+1996/97,14,Naxxar Lions,8,11,14,2,5,7,9,23,meio
+1996/97,14,Rabat Ajax,9,6,14,1,3,10,12,38,rebaixamento
+1996/97,14,Lija Athletic,10,6,14,2,0,12,12,46,rebaixamento
+1996/97,15,Birkirkara,1,34,15,10,4,1,22,10,titulo
+1996/97,15,Valletta,2,33,15,10,3,2,43,14,meio
+1996/97,15,Floriana,3,33,15,10,3,2,30,11,meio
+1996/97,15,Sliema Wanderers,4,23,15,7,2,6,32,19,meio
+1996/97,15,Pietà Hotspurs,5,22,15,7,1,7,21,23,meio
+1996/97,15,Hamrun Spartans,6,21,15,6,3,6,27,25,meio
+1996/97,15,Hibernians,7,19,15,5,4,6,21,19,meio
+1996/97,15,Naxxar Lions,8,11,15,2,5,8,10,26,meio
+1996/97,15,Rabat Ajax,9,9,15,2,3,10,14,38,rebaixamento
+1996/97,15,Lija Athletic,10,6,15,2,0,13,13,48,rebaixamento
+1996/97,16,Birkirkara,1,37,16,11,4,1,23,10,titulo
+1996/97,16,Valletta,2,36,16,11,3,2,48,15,meio
+1996/97,16,Floriana,3,33,16,10,3,3,31,14,meio
+1996/97,16,Sliema Wanderers,4,26,16,8,2,6,35,20,meio
+1996/97,16,Hibernians,5,22,16,6,4,6,24,20,meio
+1996/97,16,Pietà Hotspurs,6,22,16,7,1,8,21,24,meio
+1996/97,16,Hamrun Spartans,7,21,16,6,3,7,28,28,meio
+1996/97,16,Rabat Ajax,8,12,16,3,3,10,19,39,meio
+1996/97,16,Naxxar Lions,9,11,16,2,5,9,11,31,rebaixamento
+1996/97,16,Lija Athletic,10,6,16,2,0,14,14,53,rebaixamento
+1996/97,17,Birkirkara,1,40,17,12,4,1,27,11,titulo
+1996/97,17,Valletta,2,39,17,12,3,2,51,15,meio
+1996/97,17,Floriana,3,36,17,11,3,3,38,14,meio
+1996/97,17,Sliema Wanderers,4,26,17,8,2,7,36,22,meio
+1996/97,17,Hamrun Spartans,5,24,17,7,3,7,30,29,meio
+1996/97,17,Hibernians,6,23,17,6,5,6,24,20,meio
+1996/97,17,Pietà Hotspurs,7,22,17,7,1,9,21,27,meio
+1996/97,17,Naxxar Lions,8,12,17,2,6,9,11,31,meio
+1996/97,17,Rabat Ajax,9,12,17,3,3,11,20,43,rebaixamento
+1996/97,17,Lija Athletic,10,6,17,2,0,15,14,60,rebaixamento
+1996/97,18,Birkirkara,1,43,18,13,4,1,30,12,titulo
+1996/97,18,Valletta,2,42,18,13,3,2,55,16,meio
+1996/97,18,Floriana,3,36,18,11,3,4,39,17,meio
+1996/97,18,Sliema Wanderers,4,29,18,9,2,7,40,24,meio
+1996/97,18,Hamrun Spartans,5,27,18,8,3,7,31,29,meio
+1996/97,18,Hibernians,6,26,18,7,5,6,26,20,meio
+1996/97,18,Pietà Hotspurs,7,22,18,7,1,10,21,29,meio
+1996/97,18,Naxxar Lions,8,12,18,2,6,10,11,32,meio
+1996/97,18,Rabat Ajax,9,12,18,3,3,12,21,47,rebaixamento
+1996/97,18,Lija Athletic,10,6,18,2,0,16,16,64,rebaixamento
+1996/97,19,Birkirkara,1,46,19,14,4,1,31,12,titulo
+1996/97,19,Valletta,2,43,19,13,4,2,55,16,meio
+1996/97,19,Floriana,3,37,19,11,4,4,39,17,meio
+1996/97,19,Hamrun Spartans,4,30,19,9,3,7,35,29,meio
+1996/97,19,Sliema Wanderers,5,29,19,9,2,8,40,25,meio
+1996/97,19,Hibernians,6,29,19,8,5,6,32,23,meio
+1996/97,19,Pietà Hotspurs,7,25,19,8,1,10,24,30,meio
+1996/97,19,Naxxar Lions,8,12,19,2,6,11,12,35,meio
+1996/97,19,Rabat Ajax,9,12,19,3,3,13,24,53,rebaixamento
+1996/97,19,Lija Athletic,10,6,19,2,0,17,16,68,rebaixamento
+1996/97,20,Birkirkara,1,49,20,15,4,1,33,12,titulo
+1996/97,20,Valletta,2,46,20,14,4,2,57,17,meio
+1996/97,20,Floriana,3,38,20,11,5,4,39,17,meio
+1996/97,20,Hibernians,4,30,20,8,6,6,32,23,meio
+1996/97,20,Hamrun Spartans,5,30,20,9,3,8,35,30,meio
+1996/97,20,Sliema Wanderers,6,29,20,9,2,9,41,27,meio
+1996/97,20,Pietà Hotspurs,7,28,20,9,1,10,25,30,meio
+1996/97,20,Naxxar Lions,8,15,20,3,6,11,13,35,meio
+1996/97,20,Rabat Ajax,9,12,20,3,3,14,24,54,rebaixamento
+1996/97,20,Lija Athletic,10,6,20,2,0,18,16,70,rebaixamento
+1996/97,21,Birkirkara,1,52,21,16,4,1,36,12,titulo
+1996/97,21,Valletta,2,49,21,15,4,2,60,17,meio
+1996/97,21,Floriana,3,41,21,12,5,4,40,17,meio
+1996/97,21,Sliema Wanderers,4,32,21,10,2,9,43,27,meio
+1996/97,21,Hibernians,5,30,21,8,6,7,32,25,meio
+1996/97,21,Hamrun Spartans,6,30,21,9,3,9,35,33,meio
+1996/97,21,Pietà Hotspurs,7,28,21,9,1,11,25,31,meio
+1996/97,21,Naxxar Lions,8,15,21,3,6,12,13,36,meio
+1996/97,21,Rabat Ajax,9,15,21,4,3,14,25,54,rebaixamento
+1996/97,21,Lija Athletic,10,6,21,2,0,19,16,73,rebaixamento
+1996/97,22,Valletta,1,52,22,16,4,2,63,18,titulo
+1996/97,22,Birkirkara,2,52,22,16,4,2,37,15,meio
+1996/97,22,Floriana,3,44,22,13,5,4,43,18,meio
+1996/97,22,Sliema Wanderers,4,33,22,10,3,9,43,27,meio
+1996/97,22,Hibernians,5,33,22,9,6,7,35,27,meio
+1996/97,22,Hamrun Spartans,6,33,22,10,3,9,37,33,meio
+1996/97,22,Pietà Hotspurs,7,28,22,9,1,12,26,34,meio
+1996/97,22,Naxxar Lions,8,16,22,3,7,12,13,36,meio
+1996/97,22,Rabat Ajax,9,15,22,4,3,15,25,56,rebaixamento
+1996/97,22,Lija Athletic,10,6,22,2,0,20,18,76,rebaixamento
+1996/97,23,Valletta,1,55,23,17,4,2,65,19,titulo
+1996/97,23,Birkirkara,2,53,23,16,5,2,38,16,meio
+1996/97,23,Floriana,3,47,23,14,5,4,47,20,meio
+1996/97,23,Sliema Wanderers,4,34,23,10,4,9,44,28,meio
+1996/97,23,Hibernians,5,34,23,9,7,7,36,28,meio
+1996/97,23,Hamrun Spartans,6,33,23,10,3,10,38,35,meio
+1996/97,23,Pietà Hotspurs,7,29,23,9,2,12,27,35,meio
+1996/97,23,Naxxar Lions,8,19,23,4,7,12,14,36,meio
+1996/97,23,Rabat Ajax,9,15,23,4,3,16,27,60,rebaixamento
+1996/97,23,Lija Athletic,10,6,23,2,0,21,18,77,rebaixamento
+1996/97,24,Valletta,1,58,24,18,4,2,69,19,titulo
+1996/97,24,Birkirkara,2,56,24,17,5,2,42,18,meio
+1996/97,24,Floriana,3,47,24,14,5,5,48,24,meio
+1996/97,24,Sliema Wanderers,4,37,24,11,4,9,47,28,meio
+1996/97,24,Hamrun Spartans,5,36,24,11,3,10,42,36,meio
+1996/97,24,Hibernians,6,34,24,9,7,8,36,32,meio
+1996/97,24,Pietà Hotspurs,7,32,24,10,2,12,32,37,meio
+1996/97,24,Naxxar Lions,8,19,24,4,7,13,16,40,meio
+1996/97,24,Rabat Ajax,9,15,24,4,3,17,27,63,rebaixamento
+1996/97,24,Lija Athletic,10,6,24,2,0,22,20,82,rebaixamento
+1996/97,25,Valletta,1,61,25,19,4,2,72,19,titulo
+1996/97,25,Birkirkara,2,57,25,17,6,2,42,18,meio
+1996/97,25,Floriana,3,47,25,14,5,6,49,27,meio
+1996/97,25,Sliema Wanderers,4,40,25,12,4,9,50,29,meio
+1996/97,25,Hamrun Spartans,5,39,25,12,3,10,45,36,meio
+1996/97,25,Hibernians,6,34,25,9,7,9,36,35,meio
+1996/97,25,Pietà Hotspurs,7,33,25,10,3,12,32,37,meio
+1996/97,25,Naxxar Lions,8,19,25,4,7,14,16,43,meio
+1996/97,25,Rabat Ajax,9,18,25,5,3,17,29,64,rebaixamento
+1996/97,25,Lija Athletic,10,6,25,2,0,23,21,84,rebaixamento
+1996/97,26,Valletta,1,64,26,20,4,2,75,20,titulo
+1996/97,26,Birkirkara,2,60,26,18,6,2,46,19,meio
+1996/97,26,Floriana,3,50,26,15,5,6,54,28,meio
+1996/97,26,Sliema Wanderers,4,43,26,13,4,9,53,30,meio
+1996/97,26,Hamrun Spartans,5,39,26,12,3,11,46,39,meio
+1996/97,26,Hibernians,6,37,26,10,7,9,38,36,meio
+1996/97,26,Pietà Hotspurs,7,33,26,10,3,13,33,40,meio
+1996/97,26,Naxxar Lions,8,19,26,4,7,15,17,45,meio
+1996/97,26,Rabat Ajax,9,18,26,5,3,18,30,68,rebaixamento
+1996/97,26,Lija Athletic,10,6,26,2,0,24,22,89,rebaixamento
+1996/97,27,Valletta,1,67,27,21,4,2,80,22,titulo
+1996/97,27,Birkirkara,2,60,27,18,6,3,46,21,meio
+1996/97,27,Floriana,3,53,27,16,5,6,56,28,meio
+1996/97,27,Sliema Wanderers,4,46,27,14,4,9,58,30,meio
+1996/97,27,Hamrun Spartans,5,39,27,12,3,12,46,40,meio
+1996/97,27,Hibernians,6,37,27,10,7,10,39,38,meio
+1996/97,27,Pietà Hotspurs,7,36,27,11,3,13,35,41,meio
+1996/97,27,Naxxar Lions,8,22,27,5,7,15,18,45,meio
+1996/97,27,Rabat Ajax,9,18,27,5,3,19,32,73,rebaixamento
+1996/97,27,Lija Athletic,10,6,27,2,0,25,22,94,rebaixamento
+1997/98,1,Naxxar Lions,1,3,1,1,0,0,5,0,titulo
+1997/98,1,Hibernians,2,3,1,1,0,0,4,1,meio
+1997/98,1,Birkirkara,3,3,1,1,0,0,2,1,meio
+1997/98,1,Floriana,4,3,1,1,0,0,1,0,meio
+1997/98,1,Sliema Wanderers,5,3,1,1,0,0,1,0,meio
+1997/98,1,Hamrun Spartans,6,0,1,0,0,1,1,2,meio
+1997/98,1,Valletta,7,0,1,0,0,1,0,1,meio
+1997/98,1,Xgħajra Tornados,8,0,1,0,0,1,0,1,meio
+1997/98,1,Pietà Hotspurs,9,0,1,0,0,1,1,4,rebaixamento
+1997/98,1,Tarxien Rainbows,10,0,1,0,0,1,0,5,rebaixamento
+1997/98,2,Hibernians,1,6,2,2,0,0,7,3,titulo
+1997/98,2,Birkirkara,2,6,2,2,0,0,5,1,meio
+1997/98,2,Sliema Wanderers,3,6,2,2,0,0,4,0,meio
+1997/98,2,Floriana,4,6,2,2,0,0,2,0,meio
+1997/98,2,Naxxar Lions,5,3,2,1,0,1,5,3,meio
+1997/98,2,Valletta,6,3,2,1,0,1,3,1,meio
+1997/98,2,Hamrun Spartans,7,0,2,0,0,2,1,5,meio
+1997/98,2,Pietà Hotspurs,8,0,2,0,0,2,1,5,meio
+1997/98,2,Xgħajra Tornados,9,0,2,0,0,2,0,4,rebaixamento
+1997/98,2,Tarxien Rainbows,10,0,2,0,0,2,2,8,rebaixamento
+1997/98,3,Hibernians,1,9,3,3,0,0,9,3,titulo
+1997/98,3,Floriana,2,9,3,3,0,0,7,1,meio
+1997/98,3,Sliema Wanderers,3,9,3,3,0,0,7,1,meio
+1997/98,3,Valletta,4,6,3,2,0,1,7,2,meio
+1997/98,3,Birkirkara,5,6,3,2,0,1,6,4,meio
+1997/98,3,Hamrun Spartans,6,3,3,1,0,2,5,5,meio
+1997/98,3,Naxxar Lions,7,3,3,1,0,2,5,5,meio
+1997/98,3,Pietà Hotspurs,8,0,3,0,0,3,2,9,meio
+1997/98,3,Xgħajra Tornados,9,0,3,0,0,3,0,8,rebaixamento
+1997/98,3,Tarxien Rainbows,10,0,3,0,0,3,3,13,rebaixamento
+1997/98,4,Hibernians,1,10,4,3,1,0,10,4,titulo
+1997/98,4,Floriana,2,10,4,3,1,0,8,2,meio
+1997/98,4,Valletta,3,9,4,3,0,1,13,2,meio
+1997/98,4,Birkirkara,4,9,4,3,0,1,9,4,meio
+1997/98,4,Sliema Wanderers,5,9,4,3,0,1,7,2,meio
+1997/98,4,Naxxar Lions,6,6,4,2,0,2,6,5,meio
+1997/98,4,Pietà Hotspurs,7,3,4,1,0,3,7,10,meio
+1997/98,4,Hamrun Spartans,8,3,4,1,0,3,6,10,meio
+1997/98,4,Xgħajra Tornados,9,0,4,0,0,4,0,11,rebaixamento
+1997/98,4,Tarxien Rainbows,10,0,4,0,0,4,3,19,rebaixamento
+1997/98,5,Floriana,1,13,5,4,1,0,13,3,titulo
+1997/98,5,Valletta,2,12,5,4,0,1,14,2,meio
+1997/98,5,Sliema Wanderers,3,12,5,4,0,1,11,3,meio
+1997/98,5,Birkirkara,4,12,5,4,0,1,12,6,meio
+1997/98,5,Hibernians,5,10,5,3,1,1,10,5,meio
+1997/98,5,Naxxar Lions,6,6,5,2,0,3,7,10,meio
+1997/98,5,Hamrun Spartans,7,4,5,1,1,3,6,10,meio
+1997/98,5,Pietà Hotspurs,8,3,5,1,0,4,9,13,meio
+1997/98,5,Tarxien Rainbows,9,1,5,0,1,4,3,19,rebaixamento
+1997/98,5,Xgħajra Tornados,10,0,5,0,0,5,1,15,rebaixamento
+1997/98,6,Valletta,1,15,6,5,0,1,16,3,titulo
+1997/98,6,Sliema Wanderers,2,15,6,5,0,1,14,3,meio
+1997/98,6,Floriana,3,14,6,4,2,0,13,3,meio
+1997/98,6,Birkirkara,4,13,6,4,1,1,12,6,meio
+1997/98,6,Hibernians,5,10,6,3,1,2,10,8,meio
+1997/98,6,Naxxar Lions,6,9,6,3,0,3,8,10,meio
+1997/98,6,Hamrun Spartans,7,4,6,1,1,4,7,12,meio
+1997/98,6,Pietà Hotspurs,8,3,6,1,0,5,9,14,meio
+1997/98,6,Tarxien Rainbows,9,2,6,0,2,4,3,19,rebaixamento
+1997/98,6,Xgħajra Tornados,10,1,6,0,1,5,1,15,rebaixamento
+1997/98,7,Sliema Wanderers,1,18,7,6,0,1,17,5,titulo
+1997/98,7,Valletta,2,16,7,5,1,1,17,4,meio
+1997/98,7,Birkirkara,3,16,7,5,1,1,13,6,meio
+1997/98,7,Floriana,4,15,7,4,3,0,14,4,meio
+1997/98,7,Hibernians,5,13,7,4,1,2,12,9,meio
+1997/98,7,Naxxar Lions,6,12,7,4,0,3,16,12,meio
+1997/98,7,Hamrun Spartans,7,4,7,1,1,5,8,14,meio
+1997/98,7,Pietà Hotspurs,8,3,7,1,0,6,11,17,meio
+1997/98,7,Tarxien Rainbows,9,2,7,0,2,5,3,20,rebaixamento
+1997/98,7,Xgħajra Tornados,10,1,7,0,1,6,3,23,rebaixamento
+1997/98,8,Sliema Wanderers,1,21,8,7,0,1,23,5,titulo
+1997/98,8,Valletta,2,19,8,6,1,1,19,4,meio
+1997/98,8,Birkirkara,3,19,8,6,1,1,15,7,meio
+1997/98,8,Floriana,4,18,8,5,3,0,21,5,meio
+1997/98,8,Hibernians,5,13,8,4,1,3,13,11,meio
+1997/98,8,Naxxar Lions,6,12,8,4,0,4,16,14,meio
+1997/98,8,Hamrun Spartans,7,4,8,1,1,6,9,21,meio
+1997/98,8,Xgħajra Tornados,8,4,8,1,1,6,4,23,meio
+1997/98,8,Pietà Hotspurs,9,3,8,1,0,7,11,18,rebaixamento
+1997/98,8,Tarxien Rainbows,10,2,8,0,2,6,3,26,rebaixamento
+1997/98,9,Sliema Wanderers,1,24,9,8,0,1,25,6,titulo
+1997/98,9,Valletta,2,20,9,6,2,1,19,4,meio
+1997/98,9,Birkirkara,3,20,9,6,2,1,15,7,meio
+1997/98,9,Floriana,4,18,9,5,3,1,22,7,meio
+1997/98,9,Hibernians,5,16,9,5,1,3,18,11,meio
+1997/98,9,Naxxar Lions,6,13,9,4,1,4,17,15,meio
+1997/98,9,Pietà Hotspurs,7,6,9,2,0,7,14,18,meio
+1997/98,9,Hamrun Spartans,8,5,9,1,2,6,10,22,meio
+1997/98,9,Xgħajra Tornados,9,4,9,1,1,7,4,28,rebaixamento
+1997/98,9,Tarxien Rainbows,10,2,9,0,2,7,3,29,rebaixamento
+1997/98,10,Sliema Wanderers,1,25,10,8,1,1,27,8,titulo
+1997/98,10,Birkirkara,2,23,10,7,2,1,17,7,meio
+1997/98,10,Floriana,3,21,10,6,3,1,26,7,meio
+1997/98,10,Valletta,4,21,10,6,3,1,21,6,meio
+1997/98,10,Hibernians,5,17,10,5,2,3,19,12,meio
+1997/98,10,Naxxar Lions,6,16,10,5,1,4,20,15,meio
+1997/98,10,Pietà Hotspurs,7,7,10,2,1,7,15,19,meio
+1997/98,10,Hamrun Spartans,8,5,10,1,2,7,10,24,meio
+1997/98,10,Xgħajra Tornados,9,4,10,1,1,8,4,32,rebaixamento
+1997/98,10,Tarxien Rainbows,10,2,10,0,2,8,3,32,rebaixamento
+1997/98,11,Sliema Wanderers,1,28,11,9,1,1,30,8,titulo
+1997/98,11,Birkirkara,2,26,11,8,2,1,19,7,meio
+1997/98,11,Valletta,3,24,11,7,3,1,22,6,meio
+1997/98,11,Floriana,4,21,11,6,3,2,26,8,meio
+1997/98,11,Hibernians,5,20,11,6,2,3,22,12,meio
+1997/98,11,Naxxar Lions,6,16,11,5,1,5,20,17,meio
+1997/98,11,Pietà Hotspurs,7,10,11,3,1,7,16,19,meio
+1997/98,11,Hamrun Spartans,8,5,11,1,2,8,10,27,meio
+1997/98,11,Xgħajra Tornados,9,4,11,1,1,9,4,33,rebaixamento
+1997/98,11,Tarxien Rainbows,10,2,11,0,2,9,3,35,rebaixamento
+1997/98,12,Birkirkara,1,29,12,9,2,1,20,7,titulo
+1997/98,12,Sliema Wanderers,2,28,12,9,1,2,30,9,meio
+1997/98,12,Valletta,3,27,12,8,3,1,24,7,meio
+1997/98,12,Floriana,4,24,12,7,3,2,28,8,meio
+1997/98,12,Hibernians,5,23,12,7,2,3,27,12,meio
+1997/98,12,Naxxar Lions,6,16,12,5,1,6,20,22,meio
+1997/98,12,Pietà Hotspurs,7,10,12,3,1,8,17,21,meio
+1997/98,12,Hamrun Spartans,8,6,12,1,3,8,12,29,meio
+1997/98,12,Xgħajra Tornados,9,5,12,1,2,9,6,35,rebaixamento
+1997/98,12,Tarxien Rainbows,10,2,12,0,2,10,3,37,rebaixamento
+1997/98,13,Birkirkara,1,32,13,10,2,1,26,8,titulo
+1997/98,13,Sliema Wanderers,2,31,13,10,1,2,32,9,meio
+1997/98,13,Valletta,3,30,13,9,3,1,29,7,meio
+1997/98,13,Floriana,4,25,13,7,4,2,28,8,meio
+1997/98,13,Hibernians,5,24,13,7,3,3,27,12,meio
+1997/98,13,Naxxar Lions,6,16,13,5,1,7,20,24,meio
+1997/98,13,Pietà Hotspurs,7,10,13,3,1,9,17,22,meio
+1997/98,13,Hamrun Spartans,8,9,13,2,3,8,13,29,meio
+1997/98,13,Xgħajra Tornados,9,5,13,1,2,10,7,41,rebaixamento
+1997/98,13,Tarxien Rainbows,10,2,13,0,2,11,3,42,rebaixamento
+1997/98,14,Birkirkara,1,35,14,11,2,1,27,8,titulo
+1997/98,14,Sliema Wanderers,2,34,14,11,1,2,34,9,meio
+1997/98,14,Valletta,3,33,14,10,3,1,33,7,meio
+1997/98,14,Floriana,4,28,14,8,4,2,31,9,meio
+1997/98,14,Hibernians,5,24,14,7,3,4,27,16,meio
+1997/98,14,Naxxar Lions,6,16,14,5,1,8,21,27,meio
+1997/98,14,Hamrun Spartans,7,12,14,3,3,8,15,30,meio
+1997/98,14,Pietà Hotspurs,8,10,14,3,1,10,17,23,meio
+1997/98,14,Xgħajra Tornados,9,5,14,1,2,11,7,43,rebaixamento
+1997/98,14,Tarxien Rainbows,10,2,14,0,2,12,4,44,rebaixamento
+1997/98,15,Birkirkara,1,38,15,12,2,1,28,8,titulo
+1997/98,15,Sliema Wanderers,2,37,15,12,1,2,36,10,meio
+1997/98,15,Valletta,3,33,15,10,3,2,35,10,meio
+1997/98,15,Floriana,4,31,15,9,4,2,34,11,meio
+1997/98,15,Hibernians,5,27,15,8,3,4,30,18,meio
+1997/98,15,Naxxar Lions,6,17,15,5,2,8,22,28,meio
+1997/98,15,Hamrun Spartans,7,12,15,3,3,9,17,33,meio
+1997/98,15,Pietà Hotspurs,8,10,15,3,1,11,18,25,meio
+1997/98,15,Xgħajra Tornados,9,6,15,1,3,11,8,44,rebaixamento
+1997/98,15,Tarxien Rainbows,10,2,15,0,2,13,4,45,rebaixamento
+1997/98,16,Birkirkara,1,41,16,13,2,1,33,9,titulo
+1997/98,16,Sliema Wanderers,2,40,16,13,1,2,41,11,meio
+1997/98,16,Valletta,3,34,16,10,4,2,36,11,meio
+1997/98,16,Floriana,4,34,16,10,4,2,35,11,meio
+1997/98,16,Hibernians,5,27,16,8,3,5,31,23,meio
+1997/98,16,Naxxar Lions,6,18,16,5,3,8,23,29,meio
+1997/98,16,Hamrun Spartans,7,12,16,3,3,10,17,34,meio
+1997/98,16,Pietà Hotspurs,8,11,16,3,2,11,19,26,meio
+1997/98,16,Xgħajra Tornados,9,7,16,1,4,11,9,45,rebaixamento
+1997/98,16,Tarxien Rainbows,10,2,16,0,2,14,5,50,rebaixamento
+1997/98,17,Birkirkara,1,42,17,13,3,1,34,10,titulo
+1997/98,17,Sliema Wanderers,2,40,17,13,1,3,41,12,meio
+1997/98,17,Valletta,3,37,17,11,4,2,39,12,meio
+1997/98,17,Floriana,4,35,17,10,5,2,36,12,meio
+1997/98,17,Hibernians,5,30,17,9,3,5,32,23,meio
+1997/98,17,Naxxar Lions,6,18,17,5,3,9,24,32,meio
+1997/98,17,Pietà Hotspurs,7,14,17,4,2,11,22,27,meio
+1997/98,17,Hamrun Spartans,8,12,17,3,3,11,18,37,meio
+1997/98,17,Xgħajra Tornados,9,10,17,2,4,11,12,45,rebaixamento
+1997/98,17,Tarxien Rainbows,10,2,17,0,2,15,5,53,rebaixamento
+1997/98,18,Birkirkara,1,42,18,13,3,2,35,14,titulo
+1997/98,18,Valletta,2,40,18,12,4,2,43,13,meio
+1997/98,18,Sliema Wanderers,3,40,18,13,1,4,41,15,meio
+1997/98,18,Floriana,4,38,18,11,5,2,39,12,meio
+1997/98,18,Hibernians,5,33,18,10,3,5,35,23,meio
+1997/98,18,Naxxar Lions,6,19,18,5,4,9,24,32,meio
+1997/98,18,Pietà Hotspurs,7,17,18,5,2,11,24,27,meio
+1997/98,18,Hamrun Spartans,8,13,18,3,4,11,18,37,meio
+1997/98,18,Xgħajra Tornados,9,10,18,2,4,12,12,48,rebaixamento
+1997/98,18,Tarxien Rainbows,10,2,18,0,2,16,5,55,rebaixamento
+1997/98,19,Valletta,1,43,19,13,4,2,45,14,titulo
+1997/98,19,Birkirkara,2,42,19,13,3,3,36,16,meio
+1997/98,19,Floriana,3,41,19,12,5,2,41,13,meio
+1997/98,19,Sliema Wanderers,4,40,19,13,1,5,42,17,meio
+1997/98,19,Hibernians,5,33,19,10,3,6,35,26,meio
+1997/98,19,Pietà Hotspurs,6,20,19,6,2,11,27,27,meio
+1997/98,19,Naxxar Lions,7,20,19,5,5,9,25,33,meio
+1997/98,19,Hamrun Spartans,8,16,19,4,4,11,20,38,meio
+1997/98,19,Xgħajra Tornados,9,10,19,2,4,13,13,50,rebaixamento
+1997/98,19,Tarxien Rainbows,10,3,19,0,3,16,6,56,rebaixamento
+1997/98,20,Birkirkara,1,45,20,14,3,3,41,16,titulo
+1997/98,20,Valletta,2,44,20,13,5,2,45,14,meio
+1997/98,20,Floriana,3,41,20,12,5,3,41,14,meio
+1997/98,20,Sliema Wanderers,4,41,20,13,2,5,42,17,meio
+1997/98,20,Hibernians,5,36,20,11,3,6,39,26,meio
+1997/98,20,Pietà Hotspurs,6,23,20,7,2,11,28,27,meio
+1997/98,20,Naxxar Lions,7,20,20,5,5,10,25,38,meio
+1997/98,20,Hamrun Spartans,8,17,20,4,5,11,20,38,meio
+1997/98,20,Xgħajra Tornados,9,11,20,2,5,13,13,50,rebaixamento
+1997/98,20,Tarxien Rainbows,10,3,20,0,3,17,6,60,rebaixamento
+1997/98,21,Birkirkara,1,48,21,15,3,3,43,17,titulo
+1997/98,21,Valletta,2,47,21,14,5,2,50,15,meio
+1997/98,21,Floriana,3,44,21,13,5,3,42,14,meio
+1997/98,21,Sliema Wanderers,4,41,21,13,2,6,43,19,meio
+1997/98,21,Hibernians,5,37,21,11,4,6,39,26,meio
+1997/98,21,Pietà Hotspurs,6,23,21,7,2,12,29,32,meio
+1997/98,21,Naxxar Lions,7,21,21,5,6,10,25,38,meio
+1997/98,21,Hamrun Spartans,8,20,21,5,5,11,22,39,meio
+1997/98,21,Xgħajra Tornados,9,11,21,2,5,14,14,52,rebaixamento
+1997/98,21,Tarxien Rainbows,10,3,21,0,3,18,6,61,rebaixamento
+1997/98,22,Birkirkara,1,51,22,16,3,3,48,17,titulo
+1997/98,22,Valletta,2,50,22,15,5,2,55,16,meio
+1997/98,22,Floriana,3,44,22,13,5,4,44,17,meio
+1997/98,22,Sliema Wanderers,4,44,22,14,2,6,45,20,meio
+1997/98,22,Hibernians,5,40,22,12,4,6,42,28,meio
+1997/98,22,Pietà Hotspurs,6,26,22,8,2,12,33,32,meio
+1997/98,22,Naxxar Lions,7,21,22,5,6,11,26,40,meio
+1997/98,22,Hamrun Spartans,8,20,22,5,5,12,22,43,meio
+1997/98,22,Xgħajra Tornados,9,11,22,2,5,15,14,57,rebaixamento
+1997/98,22,Tarxien Rainbows,10,3,22,0,3,19,7,66,rebaixamento
+1997/98,23,Birkirkara,1,54,23,17,3,3,50,17,titulo
+1997/98,23,Valletta,2,53,23,16,5,2,57,16,meio
+1997/98,23,Sliema Wanderers,3,47,23,15,2,6,48,21,meio
+1997/98,23,Floriana,4,44,23,13,5,5,45,19,meio
+1997/98,23,Hibernians,5,40,23,12,4,7,42,30,meio
+1997/98,23,Pietà Hotspurs,6,26,23,8,2,13,33,34,meio
+1997/98,23,Naxxar Lions,7,24,23,6,6,11,28,41,meio
+1997/98,23,Hamrun Spartans,8,23,23,6,5,12,23,43,meio
+1997/98,23,Xgħajra Tornados,9,11,23,2,5,16,15,60,rebaixamento
+1997/98,23,Tarxien Rainbows,10,3,23,0,3,20,7,67,rebaixamento
+1997/98,24,Birkirkara,1,57,24,18,3,3,54,18,titulo
+1997/98,24,Valletta,2,56,24,17,5,2,59,17,meio
+1997/98,24,Sliema Wanderers,3,50,24,16,2,6,54,23,meio
+1997/98,24,Floriana,4,44,24,13,5,6,46,21,meio
+1997/98,24,Hibernians,5,43,24,13,4,7,45,31,meio
+1997/98,24,Pietà Hotspurs,6,26,24,8,2,14,35,40,meio
+1997/98,24,Naxxar Lions,7,25,24,6,7,11,30,43,meio
+1997/98,24,Hamrun Spartans,8,23,24,6,5,13,24,46,meio
+1997/98,24,Xgħajra Tornados,9,12,24,2,6,16,17,62,rebaixamento
+1997/98,24,Tarxien Rainbows,10,3,24,0,3,21,8,71,rebaixamento
+1997/98,25,Birkirkara,1,60,25,19,3,3,56,19,titulo
+1997/98,25,Valletta,2,59,25,18,5,2,61,18,meio
+1997/98,25,Sliema Wanderers,3,53,25,17,2,6,60,24,meio
+1997/98,25,Floriana,4,45,25,13,6,6,46,21,meio
+1997/98,25,Hibernians,5,43,25,13,4,8,46,33,meio
+1997/98,25,Pietà Hotspurs,6,29,25,9,2,14,37,40,meio
+1997/98,25,Naxxar Lions,7,25,25,6,7,12,31,45,meio
+1997/98,25,Hamrun Spartans,8,24,25,6,6,13,24,46,meio
+1997/98,25,Xgħajra Tornados,9,12,25,2,6,17,17,64,rebaixamento
+1997/98,25,Tarxien Rainbows,10,3,25,0,3,22,9,77,rebaixamento
+1997/98,26,Birkirkara,1,63,26,20,3,3,58,20,titulo
+1997/98,26,Valletta,2,62,26,19,5,2,64,18,meio
+1997/98,26,Sliema Wanderers,3,53,26,17,2,7,60,25,meio
+1997/98,26,Hibernians,4,46,26,14,4,8,47,33,meio
+1997/98,26,Floriana,5,45,26,13,6,7,47,23,meio
+1997/98,26,Pietà Hotspurs,6,29,26,9,2,15,37,43,meio
+1997/98,26,Naxxar Lions,7,28,26,7,7,12,34,45,meio
+1997/98,26,Hamrun Spartans,8,24,26,6,6,14,24,49,meio
+1997/98,26,Xgħajra Tornados,9,12,26,2,6,18,18,68,rebaixamento
+1997/98,26,Tarxien Rainbows,10,6,26,1,3,22,13,78,rebaixamento
+1997/98,27,Valletta,1,65,27,20,5,2,66,19,titulo
+1997/98,27,Birkirkara,2,63,27,20,3,4,59,22,meio
+1997/98,27,Sliema Wanderers,3,56,27,18,2,7,64,26,meio
+1997/98,27,Hibernians,4,49,27,15,4,8,50,33,meio
+1997/98,27,Floriana,5,45,27,13,6,8,48,27,meio
+1997/98,27,Pietà Hotspurs,6,32,27,10,2,15,40,44,meio
+1997/98,27,Naxxar Lions,7,28,27,7,7,13,34,47,meio
+1997/98,27,Hamrun Spartans,8,27,27,7,6,14,26,49,meio
+1997/98,27,Xgħajra Tornados,9,12,27,2,6,19,18,71,rebaixamento
+1997/98,27,Tarxien Rainbows,10,6,27,1,3,23,14,81,rebaixamento
+1998/99,1,Sliema Wanderers,1,3,1,1,0,0,5,0,titulo
+1998/99,1,Pietà Hotspurs,2,3,1,1,0,0,4,0,meio
+1998/99,1,Birkirkara,3,3,1,1,0,0,3,0,meio
+1998/99,1,Valletta,4,3,1,1,0,0,3,1,meio
+1998/99,1,Floriana,5,1,1,0,1,0,0,0,meio
+1998/99,1,Naxxar Lions,6,1,1,0,1,0,0,0,meio
+1998/99,1,Hamrun Spartans,7,0,1,0,0,1,1,3,meio
+1998/99,1,Hibernians,8,0,1,0,0,1,0,3,meio
+1998/99,1,Rabat Ajax,9,0,1,0,0,1,0,4,rebaixamento
+1998/99,1,Żabbar St. Patrick,10,0,1,0,0,1,0,5,rebaixamento
+1998/99,2,Sliema Wanderers,1,6,2,2,0,0,8,1,titulo
+1998/99,2,Valletta,2,6,2,2,0,0,7,1,meio
+1998/99,2,Birkirkara,3,6,2,2,0,0,5,0,meio
+1998/99,2,Naxxar Lions,4,4,2,1,1,0,3,0,meio
+1998/99,2,Pietà Hotspurs,5,3,2,1,0,1,4,2,meio
+1998/99,2,Żabbar St. Patrick,6,3,2,1,0,1,4,8,meio
+1998/99,2,Floriana,7,1,2,0,1,1,0,4,meio
+1998/99,2,Hamrun Spartans,8,0,2,0,0,2,4,7,meio
+1998/99,2,Hibernians,9,0,2,0,0,2,1,6,rebaixamento
+1998/99,2,Rabat Ajax,10,0,2,0,0,2,0,7,rebaixamento
+1998/99,3,Valletta,1,9,3,3,0,0,12,1,titulo
+1998/99,3,Sliema Wanderers,2,9,3,3,0,0,10,1,meio
+1998/99,3,Naxxar Lions,3,7,3,2,1,0,5,1,meio
+1998/99,3,Birkirkara,4,6,3,2,0,1,6,2,meio
+1998/99,3,Floriana,5,4,3,1,1,1,5,5,meio
+1998/99,3,Hibernians,6,3,3,1,0,2,6,6,meio
+1998/99,3,Pietà Hotspurs,7,3,3,1,0,2,4,4,meio
+1998/99,3,Żabbar St. Patrick,8,3,3,1,0,2,4,13,meio
+1998/99,3,Hamrun Spartans,9,0,3,0,0,3,4,12,rebaixamento
+1998/99,3,Rabat Ajax,10,0,3,0,0,3,1,12,rebaixamento
+1998/99,4,Valletta,1,12,4,4,0,0,19,2,titulo
+1998/99,4,Naxxar Lions,2,10,4,3,1,0,7,2,meio
+1998/99,4,Sliema Wanderers,3,9,4,3,0,1,11,3,meio
+1998/99,4,Birkirkara,4,7,4,2,1,1,8,4,meio
+1998/99,4,Hibernians,5,6,4,2,0,2,12,6,meio
+1998/99,4,Pietà Hotspurs,6,6,4,2,0,2,8,4,meio
+1998/99,4,Floriana,7,5,4,1,2,1,7,7,meio
+1998/99,4,Żabbar St. Patrick,8,3,4,1,0,3,4,19,meio
+1998/99,4,Hamrun Spartans,9,0,4,0,0,4,4,16,rebaixamento
+1998/99,4,Rabat Ajax,10,0,4,0,0,4,2,19,rebaixamento
+1998/99,5,Valletta,1,15,5,5,0,0,20,2,titulo
+1998/99,5,Naxxar Lions,2,11,5,3,2,0,8,3,meio
+1998/99,5,Sliema Wanderers,3,10,5,3,1,1,12,4,meio
+1998/99,5,Birkirkara,4,10,5,3,1,1,13,7,meio
+1998/99,5,Pietà Hotspurs,5,7,5,2,1,2,9,5,meio
+1998/99,5,Hibernians,6,6,5,2,0,3,12,7,meio
+1998/99,5,Floriana,7,6,5,1,3,1,8,8,meio
+1998/99,5,Żabbar St. Patrick,8,4,5,1,1,3,5,20,meio
+1998/99,5,Hamrun Spartans,9,1,5,0,1,4,5,17,rebaixamento
+1998/99,5,Rabat Ajax,10,0,5,0,0,5,5,24,rebaixamento
+1998/99,6,Valletta,1,15,6,5,0,1,21,6,titulo
+1998/99,6,Naxxar Lions,2,14,6,4,2,0,11,4,meio
+1998/99,6,Sliema Wanderers,3,13,6,4,1,1,14,4,meio
+1998/99,6,Birkirkara,4,13,6,4,1,1,17,8,meio
+1998/99,6,Floriana,5,9,6,2,3,1,10,9,meio
+1998/99,6,Pietà Hotspurs,6,8,6,2,2,2,10,6,meio
+1998/99,6,Hibernians,7,7,6,2,1,3,13,8,meio
+1998/99,6,Żabbar St. Patrick,8,4,6,1,1,4,6,23,meio
+1998/99,6,Hamrun Spartans,9,1,6,0,1,5,6,19,rebaixamento
+1998/99,6,Rabat Ajax,10,0,6,0,0,6,5,26,rebaixamento
+1998/99,7,Valletta,1,18,7,6,0,1,22,6,titulo
+1998/99,7,Naxxar Lions,2,15,7,4,3,0,12,5,meio
+1998/99,7,Sliema Wanderers,3,14,7,4,2,1,14,4,meio
+1998/99,7,Birkirkara,4,14,7,4,2,1,17,8,meio
+1998/99,7,Floriana,5,12,7,3,3,1,15,10,meio
+1998/99,7,Hibernians,6,8,7,2,2,3,14,9,meio
+1998/99,7,Pietà Hotspurs,7,8,7,2,2,3,10,7,meio
+1998/99,7,Żabbar St. Patrick,8,4,7,1,1,5,7,28,meio
+1998/99,7,Rabat Ajax,9,3,7,1,0,6,9,28,rebaixamento
+1998/99,7,Hamrun Spartans,10,1,7,0,1,6,8,23,rebaixamento
+1998/99,8,Valletta,1,21,8,7,0,1,25,7,titulo
+1998/99,8,Naxxar Lions,2,18,8,5,3,0,17,8,meio
+1998/99,8,Birkirkara,3,17,8,5,2,1,20,8,meio
+1998/99,8,Sliema Wanderers,4,14,8,4,2,2,15,7,meio
+1998/99,8,Floriana,5,12,8,3,3,2,17,13,meio
+1998/99,8,Hibernians,6,11,8,3,2,3,17,11,meio
+1998/99,8,Pietà Hotspurs,7,8,8,2,2,4,13,12,meio
+1998/99,8,Żabbar St. Patrick,8,5,8,1,2,5,8,29,meio
+1998/99,8,Rabat Ajax,9,4,8,1,1,6,10,29,rebaixamento
+1998/99,8,Hamrun Spartans,10,1,8,0,1,7,8,26,rebaixamento
+1998/99,9,Valletta,1,24,9,8,0,1,26,7,titulo
+1998/99,9,Birkirkara,2,20,9,6,2,1,21,8,meio
+1998/99,9,Naxxar Lions,3,18,9,5,3,1,17,9,meio
+1998/99,9,Sliema Wanderers,4,17,9,5,2,2,18,7,meio
+1998/99,9,Floriana,5,15,9,4,3,2,19,14,meio
+1998/99,9,Hibernians,6,11,9,3,2,4,17,13,meio
+1998/99,9,Pietà Hotspurs,7,8,9,2,2,5,14,14,meio
+1998/99,9,Rabat Ajax,8,7,9,2,1,6,12,29,meio
+1998/99,9,Żabbar St. Patrick,9,5,9,1,2,6,8,30,rebaixamento
+1998/99,9,Hamrun Spartans,10,1,9,0,1,8,8,29,rebaixamento
+1998/99,10,Valletta,1,27,10,9,0,1,30,8,titulo
+1998/99,10,Birkirkara,2,21,10,6,3,1,22,9,meio
+1998/99,10,Sliema Wanderers,3,20,10,6,2,2,25,7,meio
+1998/99,10,Naxxar Lions,4,18,10,5,3,2,18,11,meio
+1998/99,10,Floriana,5,18,10,5,3,2,21,15,meio
+1998/99,10,Hibernians,6,12,10,3,3,4,18,14,meio
+1998/99,10,Rabat Ajax,7,10,10,3,1,6,14,30,meio
+1998/99,10,Pietà Hotspurs,8,8,10,2,2,6,15,16,meio
+1998/99,10,Żabbar St. Patrick,9,5,10,1,2,7,8,37,rebaixamento
+1998/99,10,Hamrun Spartans,10,1,10,0,1,9,9,33,rebaixamento
+1998/99,11,Valletta,1,30,11,10,0,1,34,9,titulo
+1998/99,11,Birkirkara,2,24,11,7,3,1,24,9,meio
+1998/99,11,Sliema Wanderers,3,21,11,6,3,2,25,7,meio
+1998/99,11,Naxxar Lions,4,18,11,5,3,3,19,13,meio
+1998/99,11,Floriana,5,18,11,5,3,3,22,19,meio
+1998/99,11,Hibernians,6,13,11,3,4,4,18,14,meio
+1998/99,11,Rabat Ajax,7,13,11,4,1,6,16,31,meio
+1998/99,11,Pietà Hotspurs,8,8,11,2,2,7,15,18,meio
+1998/99,11,Żabbar St. Patrick,9,6,11,1,3,7,9,38,rebaixamento
+1998/99,11,Hamrun Spartans,10,2,11,0,2,9,10,34,rebaixamento
+1998/99,12,Valletta,1,33,12,11,0,1,38,12,titulo
+1998/99,12,Birkirkara,2,27,12,8,3,1,29,10,meio
+1998/99,12,Sliema Wanderers,3,24,12,7,3,2,29,9,meio
+1998/99,12,Floriana,4,19,12,5,4,3,23,20,meio
+1998/99,12,Naxxar Lions,5,18,12,5,3,4,20,18,meio
+1998/99,12,Hibernians,6,16,12,4,4,4,21,15,meio
+1998/99,12,Rabat Ajax,7,14,12,4,2,6,17,32,meio
+1998/99,12,Pietà Hotspurs,8,8,12,2,2,8,17,22,meio
+1998/99,12,Żabbar St. Patrick,9,6,12,1,3,8,12,42,rebaixamento
+1998/99,12,Hamrun Spartans,10,2,12,0,2,10,11,37,rebaixamento
+1998/99,13,Valletta,1,36,13,12,0,1,42,12,titulo
+1998/99,13,Birkirkara,2,30,13,9,3,1,33,10,meio
+1998/99,13,Sliema Wanderers,3,24,13,7,3,3,29,11,meio
+1998/99,13,Naxxar Lions,4,21,13,6,3,4,22,18,meio
+1998/99,13,Hibernians,5,19,13,5,4,4,24,16,meio
+1998/99,13,Floriana,6,19,13,5,4,4,23,24,meio
+1998/99,13,Rabat Ajax,7,14,13,4,2,7,17,36,meio
+1998/99,13,Pietà Hotspurs,8,11,13,3,2,8,20,22,meio
+1998/99,13,Żabbar St. Patrick,9,6,13,1,3,9,13,45,rebaixamento
+1998/99,13,Hamrun Spartans,10,2,13,0,2,11,11,40,rebaixamento
+1998/99,14,Valletta,1,39,14,13,0,1,45,13,titulo
+1998/99,14,Birkirkara,2,31,14,9,4,1,35,12,meio
+1998/99,14,Sliema Wanderers,3,27,14,8,3,3,30,11,meio
+1998/99,14,Naxxar Lions,4,22,14,6,4,4,22,18,meio
+1998/99,14,Hibernians,5,19,14,5,4,5,25,19,meio
+1998/99,14,Floriana,6,19,14,5,4,5,23,25,meio
+1998/99,14,Rabat Ajax,7,15,14,4,3,7,19,38,meio
+1998/99,14,Pietà Hotspurs,8,12,14,3,3,8,20,22,meio
+1998/99,14,Żabbar St. Patrick,9,7,14,1,4,9,13,45,rebaixamento
+1998/99,14,Hamrun Spartans,10,3,14,0,3,11,11,40,rebaixamento
+1998/99,15,Valletta,1,39,15,13,0,2,45,14,titulo
+1998/99,15,Birkirkara,2,34,15,10,4,1,36,12,meio
+1998/99,15,Sliema Wanderers,3,30,15,9,3,3,34,13,meio
+1998/99,15,Naxxar Lions,4,23,15,6,5,4,24,20,meio
+1998/99,15,Hibernians,5,22,15,6,4,5,27,19,meio
+1998/99,15,Floriana,6,22,15,6,4,5,25,25,meio
+1998/99,15,Rabat Ajax,7,15,15,4,3,8,21,42,meio
+1998/99,15,Pietà Hotspurs,8,12,15,3,3,9,20,24,meio
+1998/99,15,Żabbar St. Patrick,9,8,15,1,5,9,15,47,rebaixamento
+1998/99,15,Hamrun Spartans,10,3,15,0,3,12,11,42,rebaixamento
+1998/99,16,Valletta,1,42,16,14,0,2,46,14,titulo
+1998/99,16,Birkirkara,2,37,16,11,4,1,39,14,meio
+1998/99,16,Sliema Wanderers,3,30,16,9,3,4,36,16,meio
+1998/99,16,Naxxar Lions,4,24,16,6,6,4,24,20,meio
+1998/99,16,Hibernians,5,23,16,6,5,5,27,19,meio
+1998/99,16,Floriana,6,23,16,6,5,5,27,27,meio
+1998/99,16,Rabat Ajax,7,15,16,4,3,9,23,46,meio
+1998/99,16,Pietà Hotspurs,8,12,16,3,3,10,20,25,meio
+1998/99,16,Żabbar St. Patrick,9,9,16,1,6,9,17,49,rebaixamento
+1998/99,16,Hamrun Spartans,10,6,16,1,3,12,15,44,rebaixamento
+1998/99,17,Valletta,1,45,17,15,0,2,50,14,titulo
+1998/99,17,Birkirkara,2,40,17,12,4,1,42,14,meio
+1998/99,17,Sliema Wanderers,3,30,17,9,3,5,36,20,meio
+1998/99,17,Hibernians,4,26,17,7,5,5,29,19,meio
+1998/99,17,Naxxar Lions,5,25,17,6,7,4,25,21,meio
+1998/99,17,Floriana,6,23,17,6,5,6,27,29,meio
+1998/99,17,Rabat Ajax,7,16,17,4,4,9,24,47,meio
+1998/99,17,Pietà Hotspurs,8,13,17,3,4,10,21,26,meio
+1998/99,17,Żabbar St. Patrick,9,10,17,1,7,9,18,50,rebaixamento
+1998/99,17,Hamrun Spartans,10,6,17,1,3,13,15,47,rebaixamento
+1998/99,18,Valletta,1,48,18,16,0,2,53,14,titulo
+1998/99,18,Birkirkara,2,43,18,13,4,1,45,16,meio
+1998/99,18,Sliema Wanderers,3,33,18,10,3,5,38,21,meio
+1998/99,18,Hibernians,4,29,18,8,5,5,31,20,meio
+1998/99,18,Floriana,5,26,18,7,5,6,29,30,meio
+1998/99,18,Naxxar Lions,6,25,18,6,7,5,25,24,meio
+1998/99,18,Rabat Ajax,7,16,18,4,4,10,25,49,meio
+1998/99,18,Pietà Hotspurs,8,13,18,3,4,11,22,28,meio
+1998/99,18,Żabbar St. Patrick,9,10,18,1,7,10,20,53,rebaixamento
+1998/99,18,Hamrun Spartans,10,6,18,1,3,14,16,49,rebaixamento
+1998/99,19,Valletta,1,51,19,17,0,2,55,15,titulo
+1998/99,19,Birkirkara,2,44,19,13,5,1,46,17,meio
+1998/99,19,Sliema Wanderers,3,36,19,11,3,5,41,22,meio
+1998/99,19,Hibernians,4,30,19,8,6,5,32,21,meio
+1998/99,19,Floriana,5,29,19,8,5,6,35,32,meio
+1998/99,19,Naxxar Lions,6,25,19,6,7,6,27,30,meio
+1998/99,19,Rabat Ajax,7,17,19,4,5,10,26,50,meio
+1998/99,19,Pietà Hotspurs,8,14,19,3,5,11,23,29,meio
+1998/99,19,Żabbar St. Patrick,9,10,19,1,7,11,21,56,rebaixamento
+1998/99,19,Hamrun Spartans,10,6,19,1,3,15,17,51,rebaixamento
+1998/99,20,Valletta,1,54,20,18,0,2,58,16,titulo
+1998/99,20,Birkirkara,2,47,20,14,5,1,48,18,meio
+1998/99,20,Sliema Wanderers,3,39,20,12,3,5,43,23,meio
+1998/99,20,Hibernians,4,30,20,8,6,6,33,23,meio
+1998/99,20,Floriana,5,29,20,8,5,7,36,35,meio
+1998/99,20,Naxxar Lions,6,25,20,6,7,7,27,32,meio
+1998/99,20,Rabat Ajax,7,20,20,5,5,10,28,50,meio
+1998/99,20,Pietà Hotspurs,8,14,20,3,5,12,24,31,meio
+1998/99,20,Żabbar St. Patrick,9,13,20,2,7,11,23,57,rebaixamento
+1998/99,20,Hamrun Spartans,10,6,20,1,3,16,18,53,rebaixamento
+1998/99,21,Valletta,1,57,21,19,0,2,61,18,titulo
+1998/99,21,Birkirkara,2,50,21,15,5,1,49,18,meio
+1998/99,21,Sliema Wanderers,3,40,21,12,4,5,44,24,meio
+1998/99,21,Hibernians,4,33,21,9,6,6,35,24,meio
+1998/99,21,Floriana,5,29,21,8,5,8,36,39,meio
+1998/99,21,Naxxar Lions,6,25,21,6,7,8,27,33,meio
+1998/99,21,Rabat Ajax,7,23,21,6,5,10,32,50,meio
+1998/99,21,Pietà Hotspurs,8,15,21,3,6,12,25,32,meio
+1998/99,21,Żabbar St. Patrick,9,13,21,2,7,12,25,60,rebaixamento
+1998/99,21,Hamrun Spartans,10,6,21,1,3,17,19,55,rebaixamento
+1998/99,22,Valletta,1,58,22,19,1,2,61,18,titulo
+1998/99,22,Birkirkara,2,53,22,16,5,1,52,18,meio
+1998/99,22,Sliema Wanderers,3,43,22,13,4,5,47,24,meio
+1998/99,22,Hibernians,4,36,22,10,6,6,37,25,meio
+1998/99,22,Floriana,5,29,22,8,5,9,36,42,meio
+1998/99,22,Naxxar Lions,6,25,22,6,7,9,27,36,meio
+1998/99,22,Rabat Ajax,7,24,22,6,6,10,32,50,meio
+1998/99,22,Pietà Hotspurs,8,18,22,4,6,12,29,33,meio
+1998/99,22,Żabbar St. Patrick,9,13,22,2,7,13,26,62,rebaixamento
+1998/99,22,Hamrun Spartans,10,6,22,1,3,18,20,59,rebaixamento
+1998/99,23,Valletta,1,61,23,20,1,2,63,18,titulo
+1998/99,23,Birkirkara,2,56,23,17,5,1,57,19,meio
+1998/99,23,Sliema Wanderers,3,44,23,13,5,5,48,25,meio
+1998/99,23,Hibernians,4,36,23,10,6,7,37,27,meio
+1998/99,23,Floriana,5,30,23,8,6,9,37,43,meio
+1998/99,23,Naxxar Lions,6,25,23,6,7,10,28,38,meio
+1998/99,23,Rabat Ajax,7,24,23,6,6,11,33,55,meio
+1998/99,23,Pietà Hotspurs,8,21,23,5,6,12,30,33,meio
+1998/99,23,Żabbar St. Patrick,9,13,23,2,7,14,26,63,rebaixamento
+1998/99,23,Hamrun Spartans,10,9,23,2,3,18,22,60,rebaixamento
+1998/99,24,Valletta,1,61,24,20,1,3,64,20,titulo
+1998/99,24,Birkirkara,2,59,24,18,5,1,59,20,meio
+1998/99,24,Sliema Wanderers,3,47,24,14,5,5,51,25,meio
+1998/99,24,Hibernians,4,39,24,11,6,7,38,27,meio
+1998/99,24,Floriana,5,30,24,8,6,10,37,44,meio
+1998/99,24,Naxxar Lions,6,26,24,6,8,10,29,39,meio
+1998/99,24,Rabat Ajax,7,24,24,6,6,12,33,58,meio
+1998/99,24,Pietà Hotspurs,8,21,24,5,6,13,30,34,meio
+1998/99,24,Żabbar St. Patrick,9,14,24,2,8,14,27,64,rebaixamento
+1998/99,24,Hamrun Spartans,10,12,24,3,3,18,23,60,rebaixamento
+1998/99,25,Valletta,1,64,25,21,1,3,66,21,titulo
+1998/99,25,Birkirkara,2,62,25,19,5,1,61,20,meio
+1998/99,25,Sliema Wanderers,3,47,25,14,5,6,51,27,meio
+1998/99,25,Hibernians,4,39,25,11,6,8,39,29,meio
+1998/99,25,Floriana,5,33,25,9,6,10,42,44,meio
+1998/99,25,Naxxar Lions,6,29,25,7,8,10,31,40,meio
+1998/99,25,Rabat Ajax,7,27,25,7,6,12,35,59,meio
+1998/99,25,Pietà Hotspurs,8,21,25,5,6,14,31,36,meio
+1998/99,25,Żabbar St. Patrick,9,14,25,2,8,15,27,69,rebaixamento
+1998/99,25,Hamrun Spartans,10,12,25,3,3,19,24,62,rebaixamento
+1998/99,26,Valletta,1,67,26,22,1,3,69,23,titulo
+1998/99,26,Birkirkara,2,65,26,20,5,1,68,20,meio
+1998/99,26,Sliema Wanderers,3,47,26,14,5,7,53,30,meio
+1998/99,26,Hibernians,4,39,26,11,6,9,41,32,meio
+1998/99,26,Floriana,5,36,26,10,6,10,45,46,meio
+1998/99,26,Naxxar Lions,6,29,26,7,8,11,32,44,meio
+1998/99,26,Rabat Ajax,7,27,26,7,6,13,36,61,meio
+1998/99,26,Pietà Hotspurs,8,24,26,6,6,14,35,37,meio
+1998/99,26,Żabbar St. Patrick,9,17,26,3,8,15,29,70,rebaixamento
+1998/99,26,Hamrun Spartans,10,12,26,3,3,20,24,69,rebaixamento
+1998/99,27,Valletta,1,70,27,23,1,3,71,23,titulo
+1998/99,27,Birkirkara,2,68,27,21,5,1,69,20,meio
+1998/99,27,Sliema Wanderers,3,47,27,14,5,8,54,32,meio
+1998/99,27,Hibernians,4,42,27,12,6,9,47,33,meio
+1998/99,27,Floriana,5,36,27,10,6,11,47,50,meio
+1998/99,27,Naxxar Lions,6,29,27,7,8,12,32,46,meio
+1998/99,27,Pietà Hotspurs,7,27,27,7,6,14,39,39,meio
+1998/99,27,Rabat Ajax,8,27,27,7,6,14,37,67,meio
+1998/99,27,Żabbar St. Patrick,9,17,27,3,8,16,29,71,rebaixamento
+1998/99,27,Hamrun Spartans,10,15,27,4,3,20,26,70,rebaixamento
+2016/17,1,Birkirkara,1,3,1,1,0,0,4,0,titulo
+2016/17,1,Hamrun Spartans,2,3,1,1,0,0,3,1,meio
+2016/17,1,Balzan,3,3,1,1,0,0,3,2,meio
+2016/17,1,Floriana,4,3,1,1,0,0,2,1,meio
+2016/17,1,Valletta,5,3,1,1,0,0,2,1,meio
+2016/17,1,Gżira United,6,1,1,0,1,0,1,1,meio
+2016/17,1,Tarxien Rainbows,7,1,1,0,1,0,1,1,meio
+2016/17,1,Pembroke Athleta,8,0,1,0,0,1,1,2,meio
+2016/17,1,Sliema Wanderers,9,0,1,0,0,1,1,2,meio
+2016/17,1,Hibernians,10,0,1,0,0,1,1,3,meio
+2016/17,1,St. Andrews,11,0,1,0,0,1,0,4,meio
+2016/17,1,Mosta,12,-5,1,0,0,1,2,3,rebaixamento
+2016/17,2,Birkirkara,1,6,2,2,0,0,8,0,titulo
+2016/17,2,Floriana,2,6,2,2,0,0,5,2,meio
+2016/17,2,Balzan,3,6,2,2,0,0,5,3,meio
+2016/17,2,Valletta,4,6,2,2,0,0,3,1,meio
+2016/17,2,Hamrun Spartans,5,4,2,1,1,0,4,2,meio
+2016/17,2,Hibernians,6,3,2,1,0,1,2,3,meio
+2016/17,2,Gżira United,7,2,2,0,2,0,2,2,meio
+2016/17,2,Tarxien Rainbows,8,1,2,0,1,1,1,5,meio
+2016/17,2,Pembroke Athleta,9,0,2,0,0,2,2,4,meio
+2016/17,2,Sliema Wanderers,10,0,2,0,0,2,1,3,meio
+2016/17,2,St. Andrews,11,0,2,0,0,2,1,7,meio
+2016/17,2,Mosta,12,-5,2,0,0,2,2,4,rebaixamento
+2016/17,3,Birkirkara,1,9,3,3,0,0,10,1,titulo
+2016/17,3,Valletta,2,9,3,3,0,0,8,2,meio
+2016/17,3,Balzan,3,9,3,3,0,0,6,3,meio
+2016/17,3,Floriana,4,6,3,2,0,1,5,3,meio
+2016/17,3,Hibernians,5,6,3,2,0,1,5,4,meio
+2016/17,3,Gżira United,6,5,3,1,2,0,3,2,meio
+2016/17,3,Hamrun Spartans,7,4,3,1,1,1,5,4,meio
+2016/17,3,St. Andrews,8,3,3,1,0,2,2,7,meio
+2016/17,3,Tarxien Rainbows,9,1,3,0,1,2,1,6,meio
+2016/17,3,Sliema Wanderers,10,0,3,0,0,3,1,4,meio
+2016/17,3,Pembroke Athleta,11,0,3,0,0,3,3,9,meio
+2016/17,3,Mosta,12,-5,3,0,0,3,3,7,rebaixamento
+2016/17,4,Valletta,1,10,4,3,1,0,10,4,titulo
+2016/17,4,Balzan,2,10,4,3,1,0,8,5,meio
+2016/17,4,Birkirkara,3,9,4,3,0,1,11,3,meio
+2016/17,4,Hibernians,4,9,4,3,0,1,7,5,meio
+2016/17,4,Hamrun Spartans,5,7,4,2,1,1,8,5,meio
+2016/17,4,Floriana,6,6,4,2,0,2,5,4,meio
+2016/17,4,Gżira United,7,5,4,1,2,1,4,4,meio
+2016/17,4,Tarxien Rainbows,8,4,4,1,1,2,2,6,meio
+2016/17,4,Sliema Wanderers,9,3,4,1,0,3,3,5,meio
+2016/17,4,St. Andrews,10,3,4,1,0,3,3,10,meio
+2016/17,4,Pembroke Athleta,11,0,4,0,0,4,4,11,meio
+2016/17,4,Mosta,12,-2,4,1,0,3,5,8,rebaixamento
+2016/17,5,Balzan,1,13,5,4,1,0,10,5,titulo
+2016/17,5,Birkirkara,2,12,5,4,0,1,13,3,meio
+2016/17,5,Valletta,3,10,5,3,1,1,10,6,meio
+2016/17,5,Floriana,4,9,5,3,0,2,7,4,meio
+2016/17,5,Hibernians,5,9,5,3,0,2,7,7,meio
+2016/17,5,Gżira United,6,8,5,2,2,1,7,4,meio
+2016/17,5,Tarxien Rainbows,7,7,5,2,1,2,4,7,meio
+2016/17,5,Hamrun Spartans,8,7,5,2,1,2,9,7,meio
+2016/17,5,St. Andrews,9,6,5,2,0,3,6,10,meio
+2016/17,5,Sliema Wanderers,10,3,5,1,0,4,3,8,meio
+2016/17,5,Pembroke Athleta,11,0,5,0,0,5,4,14,meio
+2016/17,5,Mosta,12,-2,5,1,0,4,5,10,rebaixamento
+2016/17,6,Balzan,1,16,6,5,1,0,13,6,titulo
+2016/17,6,Birkirkara,2,12,6,4,0,2,14,5,meio
+2016/17,6,Hibernians,3,12,6,4,0,2,9,7,meio
+2016/17,6,Floriana,4,10,6,3,1,2,8,5,meio
+2016/17,6,Valletta,5,10,6,3,1,2,10,8,meio
+2016/17,6,Hamrun Spartans,6,8,6,2,2,2,10,8,meio
+2016/17,6,Gżira United,7,8,6,2,2,2,8,7,meio
+2016/17,6,Tarxien Rainbows,8,7,6,2,1,3,5,9,meio
+2016/17,6,St. Andrews,9,6,6,2,0,4,6,11,meio
+2016/17,6,Sliema Wanderers,10,6,6,2,0,4,5,9,meio
+2016/17,6,Pembroke Athleta,11,3,6,1,0,5,6,15,meio
+2016/17,6,Mosta,12,1,6,2,0,4,6,10,rebaixamento
+2016/17,7,Balzan,1,19,7,6,1,0,16,6,titulo
+2016/17,7,Birkirkara,2,13,7,4,1,2,15,6,meio
+2016/17,7,Hibernians,3,13,7,4,1,2,10,8,meio
+2016/17,7,Hamrun Spartans,4,11,7,3,2,2,15,10,meio
+2016/17,7,Valletta,5,11,7,3,2,2,11,9,meio
+2016/17,7,Floriana,6,10,7,3,1,3,9,8,meio
+2016/17,7,Gżira United,7,9,7,2,3,2,9,8,meio
+2016/17,7,Sliema Wanderers,8,9,7,3,0,4,8,10,meio
+2016/17,7,Tarxien Rainbows,9,8,7,2,2,3,7,11,meio
+2016/17,7,St. Andrews,10,6,7,2,0,5,6,14,meio
+2016/17,7,Pembroke Athleta,11,4,7,1,1,5,8,17,meio
+2016/17,7,Mosta,12,1,7,2,0,5,8,15,rebaixamento
+2016/17,8,Balzan,1,19,8,6,1,1,16,9,titulo
+2016/17,8,Birkirkara,2,16,8,5,1,2,18,6,meio
+2016/17,8,Hibernians,3,14,8,4,2,2,10,8,meio
+2016/17,8,Valletta,4,14,8,4,2,2,14,10,meio
+2016/17,8,Sliema Wanderers,5,12,8,4,0,4,11,10,meio
+2016/17,8,Hamrun Spartans,6,11,8,3,2,3,15,13,meio
+2016/17,8,Floriana,7,11,8,3,2,3,9,8,meio
+2016/17,8,St. Andrews,8,9,8,3,0,5,10,15,meio
+2016/17,8,Gżira United,9,9,8,2,3,3,10,11,meio
+2016/17,8,Tarxien Rainbows,10,9,8,2,3,3,8,12,meio
+2016/17,8,Pembroke Athleta,11,4,8,1,1,6,9,21,meio
+2016/17,8,Mosta,12,2,8,2,1,5,9,16,rebaixamento
+2016/17,9,Balzan,1,22,9,7,1,1,19,10,titulo
+2016/17,9,Birkirkara,2,19,9,6,1,2,25,7,meio
+2016/17,9,Hibernians,3,17,9,5,2,2,11,8,meio
+2016/17,9,Valletta,4,17,9,5,2,2,15,10,meio
+2016/17,9,Sliema Wanderers,5,15,9,5,0,4,12,10,meio
+2016/17,9,Floriana,6,14,9,4,2,3,10,8,meio
+2016/17,9,Hamrun Spartans,7,11,9,3,2,4,16,16,meio
+2016/17,9,St. Andrews,8,9,9,3,0,6,10,16,meio
+2016/17,9,Gżira United,9,9,9,2,3,4,11,18,meio
+2016/17,9,Tarxien Rainbows,10,9,9,2,3,4,8,13,meio
+2016/17,9,Pembroke Athleta,11,4,9,1,1,7,9,22,meio
+2016/17,9,Mosta,12,2,9,2,1,6,9,17,rebaixamento
+2016/17,10,Balzan,1,23,10,7,2,1,21,12,titulo
+2016/17,10,Hibernians,2,20,10,6,2,2,12,8,meio
+2016/17,10,Birkirkara,3,19,10,6,1,3,25,8,meio
+2016/17,10,Valletta,4,18,10,5,3,2,15,10,meio
+2016/17,10,Floriana,5,17,10,5,2,3,11,8,meio
+2016/17,10,Sliema Wanderers,6,16,10,5,1,4,13,11,meio
+2016/17,10,Hamrun Spartans,7,14,10,4,2,4,18,17,meio
+2016/17,10,St. Andrews,8,10,10,3,1,6,10,16,meio
+2016/17,10,Tarxien Rainbows,9,10,10,2,4,4,10,15,meio
+2016/17,10,Gżira United,10,9,10,2,3,5,11,19,meio
+2016/17,10,Pembroke Athleta,11,4,10,1,1,8,10,24,meio
+2016/17,10,Mosta,12,3,10,2,2,6,10,18,rebaixamento
+2016/17,11,Balzan,1,24,11,7,3,1,22,13,titulo
+2016/17,11,Hibernians,2,23,11,7,2,2,14,9,meio
+2016/17,11,Valletta,3,21,11,6,3,2,18,10,meio
+2016/17,11,Birkirkara,4,20,11,6,2,3,26,9,meio
+2016/17,11,Floriana,5,18,11,5,3,3,12,9,meio
+2016/17,11,Sliema Wanderers,6,17,11,5,2,4,14,12,meio
+2016/17,11,Hamrun Spartans,7,14,11,4,2,5,18,20,meio
+2016/17,11,St. Andrews,8,13,11,4,1,6,11,16,meio
+2016/17,11,Tarxien Rainbows,9,10,11,2,4,5,11,17,meio
+2016/17,11,Gżira United,10,9,11,2,3,6,11,20,meio
+2016/17,11,Pembroke Athleta,11,7,11,2,1,8,13,24,meio
+2016/17,11,Mosta,12,3,11,2,2,7,10,21,rebaixamento
+2016/17,12,Balzan,1,27,12,8,3,1,23,13,titulo
+2016/17,12,Hibernians,2,26,12,8,2,2,18,10,meio
+2016/17,12,Valletta,3,24,12,7,3,2,20,11,meio
+2016/17,12,Birkirkara,4,21,12,6,3,3,27,10,meio
+2016/17,12,Floriana,5,21,12,6,3,3,14,10,meio
+2016/17,12,Sliema Wanderers,6,17,12,5,2,5,15,14,meio
+2016/17,12,Hamrun Spartans,7,14,12,4,2,6,19,24,meio
+2016/17,12,St. Andrews,8,14,12,4,2,6,12,17,meio
+2016/17,12,Tarxien Rainbows,9,13,12,3,4,5,12,17,meio
+2016/17,12,Gżira United,10,9,12,2,3,7,11,21,meio
+2016/17,12,Pembroke Athleta,11,7,12,2,1,9,14,26,meio
+2016/17,12,Mosta,12,3,12,2,2,8,10,22,rebaixamento
+2016/17,13,Balzan,1,30,13,9,3,1,27,13,titulo
+2016/17,13,Hibernians,2,29,13,9,2,2,21,11,meio
+2016/17,13,Valletta,3,25,13,7,4,2,20,11,meio
+2016/17,13,Birkirkara,4,24,13,7,3,3,30,11,meio
+2016/17,13,Floriana,5,24,13,7,3,3,18,11,meio
+2016/17,13,Sliema Wanderers,6,17,13,5,2,6,16,17,meio
+2016/17,13,Hamrun Spartans,7,17,13,5,2,6,21,24,meio
+2016/17,13,St. Andrews,8,14,13,4,2,7,13,21,meio
+2016/17,13,Tarxien Rainbows,9,13,13,3,4,6,13,20,meio
+2016/17,13,Gżira United,10,9,13,2,3,8,11,23,meio
+2016/17,13,Pembroke Athleta,11,7,13,2,1,10,14,30,meio
+2016/17,13,Mosta,12,4,13,2,3,8,10,22,rebaixamento
+2016/17,14,Hibernians,1,32,14,10,2,2,23,11,titulo
+2016/17,14,Balzan,2,30,14,9,3,2,28,16,meio
+2016/17,14,Valletta,3,28,14,8,4,2,23,11,meio
+2016/17,14,Floriana,4,27,14,8,3,3,21,12,meio
+2016/17,14,Birkirkara,5,24,14,7,3,4,30,13,meio
+2016/17,14,Sliema Wanderers,6,20,14,6,2,6,17,17,meio
+2016/17,14,Hamrun Spartans,7,20,14,6,2,6,23,24,meio
+2016/17,14,St. Andrews,8,15,14,4,3,7,14,22,meio
+2016/17,14,Tarxien Rainbows,9,14,14,3,5,6,14,21,meio
+2016/17,14,Gżira United,10,9,14,2,3,9,11,24,meio
+2016/17,14,Pembroke Athleta,11,7,14,2,1,11,14,33,meio
+2016/17,14,Mosta,12,4,14,2,3,9,10,24,rebaixamento
+2016/17,15,Hibernians,1,33,15,10,3,2,24,12,titulo
+2016/17,15,Balzan,2,31,15,9,4,2,30,18,meio
+2016/17,15,Valletta,3,29,15,8,5,2,25,13,meio
+2016/17,15,Floriana,4,28,15,8,4,3,22,13,meio
+2016/17,15,Birkirkara,5,24,15,7,3,5,31,15,meio
+2016/17,15,Sliema Wanderers,6,23,15,7,2,6,19,18,meio
+2016/17,15,Hamrun Spartans,7,20,15,6,2,7,24,27,meio
+2016/17,15,St. Andrews,8,18,15,5,3,7,17,23,meio
+2016/17,15,Tarxien Rainbows,9,15,15,3,6,6,15,22,meio
+2016/17,15,Gżira United,10,12,15,3,3,9,14,24,meio
+2016/17,15,Pembroke Athleta,11,8,15,2,2,11,15,34,meio
+2016/17,15,Mosta,12,4,15,2,3,10,10,27,rebaixamento
+2016/17,16,Balzan,1,34,16,10,4,2,32,19,titulo
+2016/17,16,Hibernians,2,33,16,10,3,3,25,14,meio
+2016/17,16,Valletta,3,30,16,8,6,2,25,13,meio
+2016/17,16,Floriana,4,29,16,8,5,3,22,13,meio
+2016/17,16,Birkirkara,5,27,16,8,3,5,33,15,meio
+2016/17,16,Sliema Wanderers,6,24,16,7,3,6,20,19,meio
+2016/17,16,Hamrun Spartans,7,20,16,6,2,8,26,30,meio
+2016/17,16,St. Andrews,8,19,16,5,4,7,18,24,meio
+2016/17,16,Tarxien Rainbows,9,18,16,4,6,6,18,24,meio
+2016/17,16,Gżira United,10,13,16,3,4,9,14,24,meio
+2016/17,16,Pembroke Athleta,11,9,16,2,3,11,15,34,meio
+2016/17,16,Mosta,12,4,16,2,3,11,10,29,rebaixamento
+2016/17,17,Balzan,1,37,17,11,4,2,34,20,titulo
+2016/17,17,Hibernians,2,36,17,11,3,3,26,14,meio
+2016/17,17,Floriana,3,32,17,9,5,3,27,14,meio
+2016/17,17,Birkirkara,4,30,17,9,3,5,35,15,meio
+2016/17,17,Valletta,5,30,17,8,6,3,25,14,meio
+2016/17,17,Sliema Wanderers,6,24,17,7,3,7,20,20,meio
+2016/17,17,Tarxien Rainbows,7,21,17,5,6,6,19,24,meio
+2016/17,17,St. Andrews,8,20,17,5,5,7,19,25,meio
+2016/17,17,Hamrun Spartans,9,20,17,6,2,9,27,35,meio
+2016/17,17,Gżira United,10,13,17,3,4,10,15,26,meio
+2016/17,17,Pembroke Athleta,11,9,17,2,3,12,15,36,meio
+2016/17,17,Mosta,12,5,17,2,4,11,11,30,rebaixamento
+2016/17,18,Balzan,1,38,18,11,5,2,35,21,titulo
+2016/17,18,Hibernians,2,37,18,11,4,3,28,16,meio
+2016/17,18,Floriana,3,33,18,9,6,3,29,16,meio
+2016/17,18,Valletta,4,33,18,9,6,3,26,14,meio
+2016/17,18,Birkirkara,5,31,18,9,4,5,36,16,meio
+2016/17,18,Sliema Wanderers,6,24,18,7,3,8,21,22,meio
+2016/17,18,Tarxien Rainbows,7,24,18,6,6,6,21,24,meio
+2016/17,18,Hamrun Spartans,8,23,18,7,2,9,29,36,meio
+2016/17,18,St. Andrews,9,21,18,5,6,7,21,27,meio
+2016/17,18,Gżira United,10,13,18,3,4,11,15,27,meio
+2016/17,18,Pembroke Athleta,11,10,18,2,4,12,17,38,meio
+2016/17,18,Mosta,12,5,18,2,4,12,11,32,rebaixamento
+2016/17,19,Balzan,1,41,19,12,5,2,36,21,titulo
+2016/17,19,Hibernians,2,40,19,12,4,3,31,16,meio
+2016/17,19,Valletta,3,36,19,10,6,3,27,14,meio
+2016/17,19,Floriana,4,33,19,9,6,4,30,19,meio
+2016/17,19,Birkirkara,5,31,19,9,4,6,36,17,meio
+2016/17,19,Tarxien Rainbows,6,27,19,7,6,6,28,25,meio
+2016/17,19,Sliema Wanderers,7,27,19,8,3,8,24,23,meio
+2016/17,19,Hamrun Spartans,8,26,19,8,2,9,32,36,meio
+2016/17,19,St. Andrews,9,21,19,5,6,8,21,28,meio
+2016/17,19,Gżira United,10,13,19,3,4,12,15,30,meio
+2016/17,19,Pembroke Athleta,11,10,19,2,4,13,18,45,meio
+2016/17,19,Mosta,12,5,19,2,4,13,11,35,rebaixamento
+2016/17,20,Balzan,1,42,20,12,6,2,38,23,titulo
+2016/17,20,Hibernians,2,40,20,12,4,4,32,18,meio
+2016/17,20,Valletta,3,37,20,10,7,3,28,15,meio
+2016/17,20,Birkirkara,4,34,20,10,4,6,38,18,meio
+2016/17,20,Floriana,5,33,20,9,6,5,33,23,meio
+2016/17,20,Tarxien Rainbows,6,28,20,7,7,6,30,27,meio
+2016/17,20,Sliema Wanderers,7,27,20,8,3,9,25,25,meio
+2016/17,20,Hamrun Spartans,8,26,20,8,2,10,32,37,meio
+2016/17,20,St. Andrews,9,22,20,5,7,8,22,29,meio
+2016/17,20,Gżira United,10,16,20,4,4,12,19,33,meio
+2016/17,20,Pembroke Athleta,11,13,20,3,4,13,19,45,meio
+2016/17,20,Mosta,12,8,20,3,4,13,13,36,rebaixamento
+2016/17,21,Balzan,1,45,21,13,6,2,39,23,titulo
+2016/17,21,Hibernians,2,43,21,13,4,4,34,19,meio
+2016/17,21,Valletta,3,38,21,10,8,3,29,16,meio
+2016/17,21,Birkirkara,4,37,21,11,4,6,40,19,meio
+2016/17,21,Floriana,5,36,21,10,6,5,37,23,meio
+2016/17,21,Tarxien Rainbows,6,29,21,7,8,6,31,28,meio
+2016/17,21,Sliema Wanderers,7,28,21,8,4,9,26,26,meio
+2016/17,21,Hamrun Spartans,8,26,21,8,2,11,32,38,meio
+2016/17,21,St. Andrews,9,22,21,5,7,9,23,31,meio
+2016/17,21,Gżira United,10,16,21,4,4,13,20,35,meio
+2016/17,21,Pembroke Athleta,11,14,21,3,5,13,20,46,meio
+2016/17,21,Mosta,12,8,21,3,4,14,13,40,rebaixamento
+2016/17,22,Hibernians,1,46,22,14,4,4,35,19,titulo
+2016/17,22,Balzan,2,45,22,13,6,3,40,25,meio
+2016/17,22,Valletta,3,41,22,11,8,3,31,16,meio
+2016/17,22,Floriana,4,39,22,11,6,5,39,24,meio
+2016/17,22,Birkirkara,5,37,22,11,4,7,41,21,meio
+2016/17,22,Sliema Wanderers,6,31,22,9,4,9,28,27,meio
+2016/17,22,Tarxien Rainbows,7,29,22,7,8,7,31,29,meio
+2016/17,22,Hamrun Spartans,8,26,22,8,2,12,32,40,meio
+2016/17,22,St. Andrews,9,22,22,5,7,10,25,34,meio
+2016/17,22,Gżira United,10,19,22,5,4,13,23,37,meio
+2016/17,22,Pembroke Athleta,11,14,22,3,5,14,20,49,meio
+2016/17,22,Mosta,12,11,22,4,4,14,16,40,rebaixamento
+2016/17,23,Balzan,1,48,23,14,6,3,47,26,titulo
+2016/17,23,Hibernians,2,47,23,14,5,4,38,22,meio
+2016/17,23,Valletta,3,44,23,12,8,3,34,17,meio
+2016/17,23,Floriana,4,42,23,12,6,5,41,24,meio
+2016/17,23,Birkirkara,5,38,23,11,5,7,43,23,meio
+2016/17,23,Sliema Wanderers,6,31,23,9,4,10,29,30,meio
+2016/17,23,Tarxien Rainbows,7,29,23,7,8,8,31,30,meio
+2016/17,23,Hamrun Spartans,8,27,23,8,3,12,35,43,meio
+2016/17,23,St. Andrews,9,23,23,5,8,10,27,36,meio
+2016/17,23,Gżira United,10,22,23,6,4,13,24,37,meio
+2016/17,23,Pembroke Athleta,11,14,23,3,5,15,20,51,meio
+2016/17,23,Mosta,12,11,23,4,4,15,17,47,rebaixamento
+2016/17,24,Balzan,1,51,24,15,6,3,52,28,titulo
+2016/17,24,Hibernians,2,50,24,15,5,4,40,23,meio
+2016/17,24,Valletta,3,47,24,13,8,3,38,17,meio
+2016/17,24,Floriana,4,43,24,12,7,5,41,24,meio
+2016/17,24,Birkirkara,5,41,24,12,5,7,44,23,meio
+2016/17,24,Sliema Wanderers,6,31,24,9,4,11,30,32,meio
+2016/17,24,Tarxien Rainbows,7,29,24,7,8,9,31,31,meio
+2016/17,24,Hamrun Spartans,8,27,24,8,3,13,36,46,meio
+2016/17,24,Gżira United,9,25,24,7,4,13,27,38,meio
+2016/17,24,St. Andrews,10,24,24,5,9,10,27,36,meio
+2016/17,24,Pembroke Athleta,11,14,24,3,5,16,22,56,meio
+2016/17,24,Mosta,12,11,24,4,4,16,17,51,rebaixamento
+2016/17,25,Balzan,1,54,25,16,6,3,54,28,titulo
+2016/17,25,Hibernians,2,53,25,16,5,4,44,23,meio
+2016/17,25,Valletta,3,50,25,14,8,3,42,17,meio
+2016/17,25,Birkirkara,4,44,25,13,5,7,47,23,meio
+2016/17,25,Floriana,5,43,25,12,7,6,41,26,meio
+2016/17,25,Sliema Wanderers,6,34,25,10,4,11,31,32,meio
+2016/17,25,Tarxien Rainbows,7,29,25,7,8,10,31,32,meio
+2016/17,25,St. Andrews,8,27,25,6,9,10,28,36,meio
+2016/17,25,Hamrun Spartans,9,27,25,8,3,14,36,49,meio
+2016/17,25,Gżira United,10,25,25,7,4,14,27,39,meio
+2016/17,25,Pembroke Athleta,11,14,25,3,5,17,22,60,meio
+2016/17,25,Mosta,12,11,25,4,4,17,17,55,rebaixamento
+2016/17,26,Hibernians,1,56,26,17,5,4,47,23,titulo
+2016/17,26,Balzan,2,54,26,16,6,4,54,29,meio
+2016/17,26,Valletta,3,53,26,15,8,3,43,17,meio
+2016/17,26,Floriana,4,46,26,13,7,6,42,26,meio
+2016/17,26,Birkirkara,5,45,26,13,6,7,48,24,meio
+2016/17,26,Sliema Wanderers,6,35,26,10,5,11,32,33,meio
+2016/17,26,Tarxien Rainbows,7,29,26,7,8,11,31,33,meio
+2016/17,26,Hamrun Spartans,8,28,26,8,4,14,37,50,meio
+2016/17,26,St. Andrews,9,28,26,6,10,10,29,37,meio
+2016/17,26,Gżira United,10,28,26,8,4,14,31,40,meio
+2016/17,26,Pembroke Athleta,11,14,26,3,5,18,22,63,meio
+2016/17,26,Mosta,12,11,26,4,4,18,18,59,rebaixamento
+2016/17,27,Hibernians,1,59,27,18,5,4,50,24,titulo
+2016/17,27,Valletta,2,54,27,15,9,3,44,18,meio
+2016/17,27,Balzan,3,54,27,16,6,5,55,32,meio
+2016/17,27,Birkirkara,4,48,27,14,6,7,51,24,meio
+2016/17,27,Floriana,5,47,27,13,8,6,43,27,meio
+2016/17,27,Sliema Wanderers,6,38,27,11,5,11,36,34,meio
+2016/17,27,Gżira United,7,31,27,9,4,14,36,41,meio
+2016/17,27,Tarxien Rainbows,8,30,27,7,9,11,32,34,meio
+2016/17,27,Hamrun Spartans,9,29,27,8,5,14,38,51,meio
+2016/17,27,St. Andrews,10,28,27,6,10,11,30,41,meio
+2016/17,27,Pembroke Athleta,11,14,27,3,5,19,23,68,meio
+2016/17,27,Mosta,12,11,27,4,4,19,18,62,rebaixamento
+2016/17,28,Hibernians,1,59,28,18,5,5,50,25,titulo
+2016/17,28,Valletta,2,57,28,16,9,3,45,18,meio
+2016/17,28,Balzan,3,57,28,17,6,5,58,33,meio
+2016/17,28,Birkirkara,4,51,28,15,6,7,53,24,meio
+2016/17,28,Floriana,5,50,28,14,8,6,45,28,meio
+2016/17,28,Sliema Wanderers,6,39,28,11,6,11,37,35,meio
+2016/17,28,St. Andrews,7,31,28,7,10,11,32,42,meio
+2016/17,28,Gżira United,8,31,28,9,4,15,37,44,meio
+2016/17,28,Tarxien Rainbows,9,31,28,7,10,11,33,35,meio
+2016/17,28,Hamrun Spartans,10,29,28,8,5,15,39,53,meio
+2016/17,28,Pembroke Athleta,11,14,28,3,5,20,23,70,meio
+2016/17,28,Mosta,12,11,28,4,4,20,19,64,rebaixamento
+2016/17,29,Hibernians,1,62,29,19,5,5,53,27,titulo
+2016/17,29,Valletta,2,58,29,16,10,3,46,19,meio
+2016/17,29,Balzan,3,57,29,17,6,6,59,36,meio
+2016/17,29,Birkirkara,4,54,29,16,6,7,56,25,meio
+2016/17,29,Floriana,5,50,29,14,8,7,47,31,meio
+2016/17,29,Sliema Wanderers,6,42,29,12,6,11,39,35,meio
+2016/17,29,St. Andrews,7,34,29,8,10,11,38,42,meio
+2016/17,29,Gżira United,8,32,29,9,5,15,38,45,meio
+2016/17,29,Tarxien Rainbows,9,31,29,7,10,12,34,38,meio
+2016/17,29,Hamrun Spartans,10,29,29,8,5,16,39,55,meio
+2016/17,29,Mosta,11,14,29,5,4,20,22,65,meio
+2016/17,29,Pembroke Athleta,12,14,29,3,5,21,23,76,rebaixamento
+2016/17,30,Hibernians,1,65,30,20,5,5,55,27,titulo
+2016/17,30,Balzan,2,60,30,18,6,6,61,37,meio
+2016/17,30,Valletta,3,59,30,16,11,3,49,22,meio
+2016/17,30,Birkirkara,4,55,30,16,7,7,59,28,meio
+2016/17,30,Floriana,5,50,30,14,8,8,47,34,meio
+2016/17,30,Sliema Wanderers,6,45,30,13,6,11,42,35,meio
+2016/17,30,St. Andrews,7,34,30,8,10,12,39,44,meio
+2016/17,30,Tarxien Rainbows,8,32,30,7,11,12,35,39,meio
+2016/17,30,Gżira United,9,32,30,9,5,16,38,47,meio
+2016/17,30,Hamrun Spartans,10,29,30,8,5,17,40,57,meio
+2016/17,30,Mosta,11,17,30,6,4,20,24,66,meio
+2016/17,30,Pembroke Athleta,12,15,30,3,6,21,24,77,rebaixamento
+2016/17,31,Hibernians,1,65,31,20,5,6,55,29,titulo
+2016/17,31,Balzan,2,63,31,19,6,6,64,37,meio
+2016/17,31,Valletta,3,59,31,16,11,4,50,25,meio
+2016/17,31,Birkirkara,4,58,31,17,7,7,61,28,meio
+2016/17,31,Floriana,5,51,31,14,9,8,48,35,meio
+2016/17,31,Sliema Wanderers,6,46,31,13,7,11,43,36,meio
+2016/17,31,St. Andrews,7,37,31,9,10,12,42,45,meio
+2016/17,31,Gżira United,8,33,31,9,6,16,39,48,meio
+2016/17,31,Tarxien Rainbows,9,32,31,7,11,13,35,42,meio
+2016/17,31,Hamrun Spartans,10,29,31,8,5,18,41,59,meio
+2016/17,31,Mosta,11,18,31,6,5,20,25,67,meio
+2016/17,31,Pembroke Athleta,12,18,31,4,6,21,26,78,rebaixamento
+2016/17,32,Hibernians,1,68,32,21,5,6,58,30,titulo
+2016/17,32,Balzan,2,64,32,19,7,6,65,38,meio
+2016/17,32,Valletta,3,59,32,16,11,5,50,27,meio
+2016/17,32,Birkirkara,4,59,32,17,8,7,62,29,meio
+2016/17,32,Floriana,5,54,32,15,9,8,50,35,meio
+2016/17,32,Sliema Wanderers,6,49,32,14,7,11,45,36,meio
+2016/17,32,St. Andrews,7,37,32,9,10,13,43,48,meio
+2016/17,32,Tarxien Rainbows,8,35,32,8,11,13,37,42,meio
+2016/17,32,Gżira United,9,34,32,9,7,16,40,49,meio
+2016/17,32,Hamrun Spartans,10,30,32,8,6,18,42,60,meio
+2016/17,32,Mosta,11,18,32,6,5,21,25,69,meio
+2016/17,32,Pembroke Athleta,12,18,32,4,6,22,26,80,rebaixamento
+2016/17,33,Hibernians,1,71,33,22,5,6,64,31,titulo
+2016/17,33,Balzan,2,64,33,19,7,7,66,40,meio
+2016/17,33,Birkirkara,3,62,33,18,8,7,64,30,meio
+2016/17,33,Valletta,4,59,33,16,11,6,51,29,meio
+2016/17,33,Floriana,5,54,33,15,9,9,51,37,meio
+2016/17,33,Sliema Wanderers,6,52,33,15,7,11,47,37,meio
+2016/17,33,Gżira United,7,37,33,10,7,16,43,51,meio
+2016/17,33,St. Andrews,8,37,33,9,10,14,45,51,meio
+2016/17,33,Tarxien Rainbows,9,35,33,8,11,14,38,48,meio
+2016/17,33,Hamrun Spartans,10,33,33,9,6,18,44,61,meio
+2016/17,33,Mosta,11,21,33,7,5,21,29,71,meio
+2016/17,33,Pembroke Athleta,12,18,33,4,6,23,28,84,rebaixamento
+2017/18,1,Gżira United,1,3,1,1,0,0,4,0,titulo
+2017/18,1,Hibernians,2,3,1,1,0,0,4,0,meio
+2017/18,1,Hamrun Spartans,3,3,1,1,0,0,4,1,meio
+2017/18,1,Balzan,4,3,1,1,0,0,2,0,meio
+2017/18,1,Valletta,5,3,1,1,0,0,1,0,meio
+2017/18,1,Senglea Athletic,6,1,1,0,1,0,2,2,meio
+2017/18,1,Sliema Wanderers,7,1,1,0,1,0,2,2,meio
+2017/18,1,Birkirkara,8,1,1,0,1,0,1,1,meio
+2017/18,1,Floriana,9,1,1,0,1,0,1,1,meio
+2017/18,1,Mosta,10,0,1,0,0,1,0,1,meio
+2017/18,1,Naxxar Lions,11,0,1,0,0,1,0,2,meio
+2017/18,1,Tarxien Rainbows,12,0,1,0,0,1,1,4,meio
+2017/18,1,Lija Athletic,13,0,1,0,0,1,0,4,rebaixamento
+2017/18,1,St. Andrews,14,0,1,0,0,1,0,4,rebaixamento
+2017/18,2,Gżira United,1,6,2,2,0,0,6,0,titulo
+2017/18,2,Hibernians,2,6,2,2,0,0,5,0,meio
+2017/18,2,Valletta,3,6,2,2,0,0,2,0,meio
+2017/18,2,Floriana,4,4,2,1,1,0,6,1,meio
+2017/18,2,Sliema Wanderers,5,4,2,1,1,0,7,3,meio
+2017/18,2,St. Andrews,6,3,2,1,0,1,3,6,meio
+2017/18,2,Hamrun Spartans,7,3,2,1,0,1,4,2,meio
+2017/18,2,Mosta,8,3,2,1,0,1,3,2,meio
+2017/18,2,Balzan,9,3,2,1,0,1,4,3,meio
+2017/18,2,Senglea Athletic,10,1,2,0,1,1,2,3,meio
+2017/18,2,Birkirkara,11,1,2,0,1,1,1,3,meio
+2017/18,2,Lija Athletic,12,0,2,0,0,2,1,7,meio
+2017/18,2,Naxxar Lions,13,0,2,0,0,2,1,7,rebaixamento
+2017/18,2,Tarxien Rainbows,14,0,2,0,0,2,1,9,rebaixamento
+2017/18,3,Gżira United,1,9,3,3,0,0,8,1,titulo
+2017/18,3,Hibernians,2,7,3,2,1,0,6,1,meio
+2017/18,3,Valletta,3,7,3,2,1,0,2,0,meio
+2017/18,3,Hamrun Spartans,4,6,3,2,0,1,6,3,meio
+2017/18,3,Floriana,5,5,3,1,2,0,7,2,meio
+2017/18,3,Sliema Wanderers,6,5,3,1,2,0,7,3,meio
+2017/18,3,Balzan,7,4,3,1,1,1,4,3,meio
+2017/18,3,Senglea Athletic,8,4,3,1,1,1,5,5,meio
+2017/18,3,Birkirkara,9,4,3,1,1,1,3,3,meio
+2017/18,3,Mosta,10,3,3,1,0,2,3,4,meio
+2017/18,3,St. Andrews,11,3,3,1,0,2,4,8,meio
+2017/18,3,Naxxar Lions,12,1,3,0,1,2,1,7,meio
+2017/18,3,Lija Athletic,13,0,3,0,0,3,3,10,rebaixamento
+2017/18,3,Tarxien Rainbows,14,0,3,0,0,3,2,11,rebaixamento
+2017/18,4,Gżira United,1,12,4,4,0,0,11,3,titulo
+2017/18,4,Valletta,2,10,4,3,1,0,3,0,meio
+2017/18,4,Floriana,3,8,4,2,2,0,11,2,meio
+2017/18,4,Hibernians,4,7,4,2,1,1,8,4,meio
+2017/18,4,Senglea Athletic,5,7,4,2,1,1,6,5,meio
+2017/18,4,Hamrun Spartans,6,7,4,2,1,1,6,3,meio
+2017/18,4,Mosta,7,6,4,2,0,2,6,5,meio
+2017/18,4,Sliema Wanderers,8,5,4,1,2,1,7,4,meio
+2017/18,4,Balzan,9,5,4,1,2,1,4,3,meio
+2017/18,4,Birkirkara,10,4,4,1,1,2,3,4,meio
+2017/18,4,St. Andrews,11,3,4,1,0,3,4,12,meio
+2017/18,4,Naxxar Lions,12,2,4,0,2,2,2,8,meio
+2017/18,4,Lija Athletic,13,1,4,0,1,3,4,11,rebaixamento
+2017/18,4,Tarxien Rainbows,14,0,4,0,0,4,3,14,rebaixamento
+2017/18,5,Gżira United,1,15,5,5,0,0,14,5,titulo
+2017/18,5,Floriana,2,11,5,3,2,0,12,2,meio
+2017/18,5,Hibernians,3,10,5,3,1,1,11,4,meio
+2017/18,5,Valletta,4,10,5,3,1,1,4,2,meio
+2017/18,5,Sliema Wanderers,5,8,5,2,2,1,9,4,meio
+2017/18,5,Senglea Athletic,6,8,5,2,2,1,7,6,meio
+2017/18,5,Balzan,7,8,5,2,2,1,6,4,meio
+2017/18,5,Hamrun Spartans,8,7,5,2,1,2,6,4,meio
+2017/18,5,Birkirkara,9,7,5,2,1,2,6,6,meio
+2017/18,5,Mosta,10,6,5,2,0,3,6,8,meio
+2017/18,5,St. Andrews,11,3,5,1,0,4,6,15,meio
+2017/18,5,Naxxar Lions,12,2,5,0,2,3,4,11,meio
+2017/18,5,Lija Athletic,13,1,5,0,1,4,4,13,rebaixamento
+2017/18,5,Tarxien Rainbows,14,1,5,0,1,4,4,15,rebaixamento
+2017/18,6,Gżira United,1,16,6,5,1,0,15,6,titulo
+2017/18,6,Valletta,2,13,6,4,1,1,7,2,meio
+2017/18,6,Floriana,3,12,6,3,3,0,13,3,meio
+2017/18,6,Hibernians,4,11,6,3,2,1,12,5,meio
+2017/18,6,Balzan,5,11,6,3,2,1,10,7,meio
+2017/18,6,Hamrun Spartans,6,10,6,3,1,2,11,6,meio
+2017/18,6,Sliema Wanderers,7,8,6,2,2,2,10,6,meio
+2017/18,6,Senglea Athletic,8,8,6,2,2,2,7,7,meio
+2017/18,6,Birkirkara,9,7,6,2,1,3,6,9,meio
+2017/18,6,Mosta,10,6,6,2,0,4,8,13,meio
+2017/18,6,St. Andrews,11,6,6,2,0,4,7,15,meio
+2017/18,6,Tarxien Rainbows,12,4,6,1,1,4,6,16,meio
+2017/18,6,Naxxar Lions,13,3,6,0,3,3,5,12,rebaixamento
+2017/18,6,Lija Athletic,14,1,6,0,1,5,7,17,rebaixamento
+2017/18,7,Gżira United,1,19,7,6,1,0,19,6,titulo
+2017/18,7,Valletta,2,16,7,5,1,1,11,4,meio
+2017/18,7,Hibernians,3,14,7,4,2,1,13,5,meio
+2017/18,7,Floriana,4,13,7,3,4,0,14,4,meio
+2017/18,7,Balzan,5,12,7,3,3,1,11,8,meio
+2017/18,7,Sliema Wanderers,6,11,7,3,2,2,13,6,meio
+2017/18,7,Hamrun Spartans,7,10,7,3,1,3,11,10,meio
+2017/18,7,Mosta,8,9,7,3,0,4,9,13,meio
+2017/18,7,Senglea Athletic,9,8,7,2,2,3,7,8,meio
+2017/18,7,Birkirkara,10,7,7,2,1,4,6,12,meio
+2017/18,7,Tarxien Rainbows,11,7,7,2,1,4,8,17,meio
+2017/18,7,St. Andrews,12,6,7,2,0,5,7,16,meio
+2017/18,7,Naxxar Lions,13,3,7,0,3,4,6,14,rebaixamento
+2017/18,7,Lija Athletic,14,1,7,0,1,6,9,21,rebaixamento
+2017/18,8,Valletta,1,19,8,6,1,1,17,4,titulo
+2017/18,8,Gżira United,2,19,8,6,1,1,20,8,meio
+2017/18,8,Balzan,3,15,8,4,3,1,13,9,meio
+2017/18,8,Sliema Wanderers,4,14,8,4,2,2,14,6,meio
+2017/18,8,Floriana,5,14,8,3,5,0,16,6,meio
+2017/18,8,Hibernians,6,14,8,4,2,2,13,6,meio
+2017/18,8,Hamrun Spartans,7,13,8,4,1,3,14,11,meio
+2017/18,8,Birkirkara,8,10,8,3,1,4,8,12,meio
+2017/18,8,Mosta,9,10,8,3,1,4,11,15,meio
+2017/18,8,Senglea Athletic,10,8,8,2,2,4,8,11,meio
+2017/18,8,Tarxien Rainbows,11,7,8,2,1,5,8,23,meio
+2017/18,8,Naxxar Lions,12,6,8,1,3,4,9,15,meio
+2017/18,8,St. Andrews,13,6,8,2,0,6,8,19,rebaixamento
+2017/18,8,Lija Athletic,14,1,8,0,1,7,9,23,rebaixamento
+2017/18,9,Valletta,1,22,9,7,1,1,20,4,titulo
+2017/18,9,Gżira United,2,20,9,6,2,1,21,9,meio
+2017/18,9,Balzan,3,18,9,5,3,1,18,9,meio
+2017/18,9,Sliema Wanderers,4,17,9,5,2,2,15,6,meio
+2017/18,9,Floriana,5,17,9,4,5,0,18,7,meio
+2017/18,9,Hibernians,6,17,9,5,2,2,16,6,meio
+2017/18,9,Hamrun Spartans,7,13,9,4,1,4,14,12,meio
+2017/18,9,Birkirkara,8,13,9,4,1,4,11,13,meio
+2017/18,9,Mosta,9,10,9,3,1,5,11,20,meio
+2017/18,9,Senglea Athletic,10,9,9,2,3,4,9,12,meio
+2017/18,9,Tarxien Rainbows,11,7,9,2,1,6,9,26,meio
+2017/18,9,Naxxar Lions,12,6,9,1,3,5,10,17,meio
+2017/18,9,St. Andrews,13,6,9,2,0,7,8,22,rebaixamento
+2017/18,9,Lija Athletic,14,1,9,0,1,8,9,26,rebaixamento
+2017/18,10,Valletta,1,23,10,7,2,1,20,4,titulo
+2017/18,10,Balzan,2,21,10,6,3,1,20,10,meio
+2017/18,10,Gżira United,3,21,10,6,3,1,23,11,meio
+2017/18,10,Floriana,4,20,10,5,5,0,21,7,meio
+2017/18,10,Sliema Wanderers,5,20,10,6,2,2,17,6,meio
+2017/18,10,Hibernians,6,18,10,5,3,2,16,6,meio
+2017/18,10,Hamrun Spartans,7,16,10,5,1,4,16,12,meio
+2017/18,10,Birkirkara,8,13,10,4,1,5,12,15,meio
+2017/18,10,Mosta,9,11,10,3,2,5,13,22,meio
+2017/18,10,Senglea Athletic,10,9,10,2,3,5,9,15,meio
+2017/18,10,Tarxien Rainbows,11,7,10,2,1,7,11,29,meio
+2017/18,10,Naxxar Lions,12,6,10,1,3,6,10,19,meio
+2017/18,10,St. Andrews,13,6,10,2,0,8,8,24,rebaixamento
+2017/18,10,Lija Athletic,14,4,10,1,1,8,12,28,rebaixamento
+2017/18,11,Balzan,1,24,11,7,3,1,21,10,titulo
+2017/18,11,Valletta,2,24,11,7,3,1,20,4,meio
+2017/18,11,Gżira United,3,24,11,7,3,1,26,12,meio
+2017/18,11,Floriana,4,23,11,6,5,0,22,7,meio
+2017/18,11,Hibernians,5,21,11,6,3,2,17,6,meio
+2017/18,11,Sliema Wanderers,6,20,11,6,2,3,17,7,meio
+2017/18,11,Hamrun Spartans,7,17,11,5,2,4,16,12,meio
+2017/18,11,Mosta,8,14,11,4,2,5,15,23,meio
+2017/18,11,Birkirkara,9,13,11,4,1,6,12,16,meio
+2017/18,11,Senglea Athletic,10,9,11,2,3,6,10,17,meio
+2017/18,11,St. Andrews,11,7,11,2,1,8,9,25,meio
+2017/18,11,Tarxien Rainbows,12,7,11,2,1,8,11,30,meio
+2017/18,11,Naxxar Lions,13,6,11,1,3,7,11,22,rebaixamento
+2017/18,11,Lija Athletic,14,5,11,1,2,8,13,29,rebaixamento
+2017/18,12,Balzan,1,27,12,8,3,1,22,10,titulo
+2017/18,12,Valletta,2,27,12,8,3,1,21,4,meio
+2017/18,12,Gżira United,3,24,12,7,3,2,27,14,meio
+2017/18,12,Hibernians,4,24,12,7,3,2,20,6,meio
+2017/18,12,Floriana,5,23,12,6,5,1,22,8,meio
+2017/18,12,Sliema Wanderers,6,23,12,7,2,3,19,8,meio
+2017/18,12,Hamrun Spartans,7,20,12,6,2,4,21,13,meio
+2017/18,12,Birkirkara,8,16,12,5,1,6,14,16,meio
+2017/18,12,Mosta,9,14,12,4,2,6,15,25,meio
+2017/18,12,Senglea Athletic,10,9,12,2,3,7,10,18,meio
+2017/18,12,Naxxar Lions,11,9,12,2,3,7,13,22,meio
+2017/18,12,St. Andrews,12,7,12,2,1,9,9,27,meio
+2017/18,12,Tarxien Rainbows,13,7,12,2,1,9,11,33,rebaixamento
+2017/18,12,Lija Athletic,14,5,12,1,2,9,14,34,rebaixamento
+2017/18,13,Balzan,1,30,13,9,3,1,23,10,titulo
+2017/18,13,Gżira United,2,27,13,8,3,2,29,15,meio
+2017/18,13,Valletta,3,27,13,8,3,2,22,6,meio
+2017/18,13,Floriana,4,26,13,7,5,1,28,8,meio
+2017/18,13,Sliema Wanderers,5,24,13,7,3,3,20,9,meio
+2017/18,13,Hibernians,6,24,13,7,3,3,20,7,meio
+2017/18,13,Hamrun Spartans,7,20,13,6,2,5,21,14,meio
+2017/18,13,Birkirkara,8,19,13,6,1,6,15,16,meio
+2017/18,13,Mosta,9,15,13,4,3,6,16,26,meio
+2017/18,13,Senglea Athletic,10,12,13,3,3,7,12,19,meio
+2017/18,13,Tarxien Rainbows,11,10,13,3,1,9,14,35,meio
+2017/18,13,Naxxar Lions,12,9,13,2,3,8,14,24,meio
+2017/18,13,St. Andrews,13,7,13,2,1,10,11,30,rebaixamento
+2017/18,13,Lija Athletic,14,5,13,1,2,10,14,40,rebaixamento
+2017/18,14,Balzan,1,31,14,9,4,1,23,10,titulo
+2017/18,14,Gżira United,2,30,14,9,3,2,32,17,meio
+2017/18,14,Valletta,3,30,14,9,3,2,23,6,meio
+2017/18,14,Floriana,4,26,14,7,5,2,28,10,meio
+2017/18,14,Sliema Wanderers,5,24,14,7,3,4,20,12,meio
+2017/18,14,Hibernians,6,24,14,7,3,4,21,9,meio
+2017/18,14,Hamrun Spartans,7,23,14,7,2,5,23,15,meio
+2017/18,14,Birkirkara,8,22,14,7,1,6,17,16,meio
+2017/18,14,Mosta,9,15,14,4,3,7,16,27,meio
+2017/18,14,Senglea Athletic,10,15,14,4,3,7,15,19,meio
+2017/18,14,Tarxien Rainbows,11,10,14,3,1,10,15,37,meio
+2017/18,14,Naxxar Lions,12,10,14,2,4,8,14,24,meio
+2017/18,14,St. Andrews,13,10,14,3,1,10,13,31,rebaixamento
+2017/18,14,Lija Athletic,14,5,14,1,2,11,16,43,rebaixamento
+2017/18,15,Balzan,1,34,15,10,4,1,26,11,titulo
+2017/18,15,Valletta,2,33,15,10,3,2,24,6,meio
+2017/18,15,Gżira United,3,30,15,9,3,3,32,21,meio
+2017/18,15,Floriana,4,29,15,8,5,2,30,10,meio
+2017/18,15,Sliema Wanderers,5,25,15,7,4,4,21,13,meio
+2017/18,15,Hibernians,6,25,15,7,4,4,21,9,meio
+2017/18,15,Birkirkara,7,25,15,8,1,6,21,16,meio
+2017/18,15,Hamrun Spartans,8,24,15,7,3,5,23,15,meio
+2017/18,15,Mosta,9,18,15,5,3,7,21,28,meio
+2017/18,15,Senglea Athletic,10,15,15,4,3,8,15,20,meio
+2017/18,15,Naxxar Lions,11,11,15,2,5,8,15,25,meio
+2017/18,15,Tarxien Rainbows,12,10,15,3,1,11,15,39,meio
+2017/18,15,St. Andrews,13,10,15,3,1,11,14,34,rebaixamento
+2017/18,15,Lija Athletic,14,5,15,1,2,12,17,48,rebaixamento
+2017/18,16,Balzan,1,37,16,11,4,1,28,12,titulo
+2017/18,16,Valletta,2,36,16,11,3,2,25,6,meio
+2017/18,16,Gżira United,3,33,16,10,3,3,35,22,meio
+2017/18,16,Floriana,4,29,16,8,5,3,30,11,meio
+2017/18,16,Hibernians,5,28,16,8,4,4,22,9,meio
+2017/18,16,Birkirkara,6,28,16,9,1,6,24,16,meio
+2017/18,16,Sliema Wanderers,7,25,16,7,4,5,22,15,meio
+2017/18,16,Hamrun Spartans,8,25,16,7,4,5,24,16,meio
+2017/18,16,Mosta,9,18,16,5,3,8,21,31,meio
+2017/18,16,Senglea Athletic,10,18,16,5,3,8,17,20,meio
+2017/18,16,Naxxar Lions,11,11,16,2,5,9,15,26,meio
+2017/18,16,St. Andrews,12,11,16,3,2,11,15,35,meio
+2017/18,16,Tarxien Rainbows,13,10,16,3,1,12,16,42,rebaixamento
+2017/18,16,Lija Athletic,14,5,16,1,2,13,17,50,rebaixamento
+2017/18,17,Balzan,1,40,17,12,4,1,30,12,titulo
+2017/18,17,Valletta,2,37,17,11,4,2,26,7,meio
+2017/18,17,Gżira United,3,33,17,10,3,4,35,24,meio
+2017/18,17,Hibernians,4,31,17,9,4,4,24,9,meio
+2017/18,17,Birkirkara,5,31,17,10,1,6,29,16,meio
+2017/18,17,Floriana,6,29,17,8,5,4,30,12,meio
+2017/18,17,Sliema Wanderers,7,26,17,7,5,5,23,16,meio
+2017/18,17,Hamrun Spartans,8,25,17,7,4,6,24,18,meio
+2017/18,17,Mosta,9,21,17,6,3,8,22,31,meio
+2017/18,17,Senglea Athletic,10,18,17,5,3,9,17,25,meio
+2017/18,17,Naxxar Lions,11,14,17,3,5,9,19,26,meio
+2017/18,17,St. Andrews,12,14,17,4,2,11,16,35,meio
+2017/18,17,Tarxien Rainbows,13,10,17,3,1,13,16,43,rebaixamento
+2017/18,17,Lija Athletic,14,5,17,1,2,14,17,54,rebaixamento
+2017/18,18,Balzan,1,41,18,12,5,1,30,12,titulo
+2017/18,18,Valletta,2,38,18,11,5,2,26,7,meio
+2017/18,18,Birkirkara,3,34,18,11,1,6,31,16,meio
+2017/18,18,Gżira United,4,34,18,10,4,4,36,25,meio
+2017/18,18,Hibernians,5,32,18,9,5,4,24,9,meio
+2017/18,18,Floriana,6,32,18,9,5,4,31,12,meio
+2017/18,18,Sliema Wanderers,7,29,18,8,5,5,25,16,meio
+2017/18,18,Hamrun Spartans,8,25,18,7,4,7,24,19,meio
+2017/18,18,Mosta,9,22,18,6,4,8,22,31,meio
+2017/18,18,Senglea Athletic,10,19,18,5,4,9,19,27,meio
+2017/18,18,St. Andrews,11,15,18,4,3,11,17,36,meio
+2017/18,18,Naxxar Lions,12,14,18,3,5,10,19,28,meio
+2017/18,18,Tarxien Rainbows,13,11,18,3,2,13,18,45,rebaixamento
+2017/18,18,Lija Athletic,14,5,18,1,2,15,17,56,rebaixamento
+2017/18,19,Balzan,1,42,19,12,6,1,31,13,titulo
+2017/18,19,Valletta,2,41,19,12,5,2,29,8,meio
+2017/18,19,Birkirkara,3,37,19,12,1,6,33,17,meio
+2017/18,19,Gżira United,4,37,19,11,4,4,38,26,meio
+2017/18,19,Hibernians,5,35,19,10,5,4,29,10,meio
+2017/18,19,Floriana,6,33,19,9,6,4,32,13,meio
+2017/18,19,Sliema Wanderers,7,29,19,8,5,6,26,18,meio
+2017/18,19,Hamrun Spartans,8,25,19,7,4,8,25,21,meio
+2017/18,19,Mosta,9,23,19,6,5,8,22,31,meio
+2017/18,19,Senglea Athletic,10,19,19,5,4,10,20,32,meio
+2017/18,19,St. Andrews,11,16,19,4,4,11,17,36,meio
+2017/18,19,Tarxien Rainbows,12,14,19,4,2,13,23,47,meio
+2017/18,19,Naxxar Lions,13,14,19,3,5,11,21,33,rebaixamento
+2017/18,19,Lija Athletic,14,5,19,1,2,16,18,59,rebaixamento
+2017/18,20,Balzan,1,45,20,13,6,1,34,13,titulo
+2017/18,20,Valletta,2,42,20,12,6,2,29,8,meio
+2017/18,20,Birkirkara,3,38,20,12,2,6,33,17,meio
+2017/18,20,Gżira United,4,38,20,11,5,4,38,26,meio
+2017/18,20,Hibernians,5,36,20,10,6,4,29,10,meio
+2017/18,20,Floriana,6,34,20,9,7,4,32,13,meio
+2017/18,20,Sliema Wanderers,7,30,20,8,6,6,27,19,meio
+2017/18,20,Hamrun Spartans,8,28,20,8,4,8,27,21,meio
+2017/18,20,Mosta,9,23,20,6,5,9,22,33,meio
+2017/18,20,Senglea Athletic,10,22,20,6,4,10,22,33,meio
+2017/18,20,St. Andrews,11,16,20,4,4,12,18,38,meio
+2017/18,20,Tarxien Rainbows,12,15,20,4,3,13,24,48,meio
+2017/18,20,Naxxar Lions,13,15,20,3,6,11,21,33,rebaixamento
+2017/18,20,Lija Athletic,14,5,20,1,2,17,18,62,rebaixamento
+2017/18,21,Balzan,1,46,21,13,7,1,34,13,titulo
+2017/18,21,Valletta,2,45,21,13,6,2,31,8,meio
+2017/18,21,Birkirkara,3,41,21,13,2,6,35,18,meio
+2017/18,21,Gżira United,4,39,21,11,6,4,38,26,meio
+2017/18,21,Floriana,5,37,21,10,7,4,37,13,meio
+2017/18,21,Hibernians,6,36,21,10,6,5,29,11,meio
+2017/18,21,Sliema Wanderers,7,33,21,9,6,6,28,19,meio
+2017/18,21,Hamrun Spartans,8,31,21,9,4,8,30,21,meio
+2017/18,21,Mosta,9,23,21,6,5,10,22,38,meio
+2017/18,21,Senglea Athletic,10,22,21,6,4,11,22,36,meio
+2017/18,21,St. Andrews,11,17,21,4,5,12,18,38,meio
+2017/18,21,Naxxar Lions,12,16,21,3,7,11,21,33,meio
+2017/18,21,Tarxien Rainbows,13,15,21,4,3,14,24,50,rebaixamento
+2017/18,21,Lija Athletic,14,5,21,1,2,18,19,64,rebaixamento
+2017/18,22,Balzan,1,49,22,14,7,1,37,14,titulo
+2017/18,22,Valletta,2,48,22,14,6,2,33,9,meio
+2017/18,22,Gżira United,3,42,22,12,6,4,43,29,meio
+2017/18,22,Birkirkara,4,41,22,13,2,7,36,21,meio
+2017/18,22,Floriana,5,38,22,10,8,4,37,13,meio
+2017/18,22,Sliema Wanderers,6,36,22,10,6,6,29,19,meio
+2017/18,22,Hibernians,7,36,22,10,6,6,30,13,meio
+2017/18,22,Hamrun Spartans,8,34,22,10,4,8,34,22,meio
+2017/18,22,Mosta,9,23,22,6,5,11,25,43,meio
+2017/18,22,Senglea Athletic,10,23,22,6,5,11,22,36,meio
+2017/18,22,Tarxien Rainbows,11,18,22,5,3,14,28,50,meio
+2017/18,22,St. Andrews,12,17,22,4,5,13,18,39,meio
+2017/18,22,Naxxar Lions,13,16,22,3,7,12,22,37,rebaixamento
+2017/18,22,Lija Athletic,14,5,22,1,2,19,19,68,rebaixamento
+2017/18,23,Balzan,1,52,23,15,7,1,39,14,titulo
+2017/18,23,Valletta,2,51,23,15,6,2,34,9,meio
+2017/18,23,Gżira United,3,45,23,13,6,4,47,30,meio
+2017/18,23,Birkirkara,4,44,23,14,2,7,39,22,meio
+2017/18,23,Floriana,5,41,23,11,8,4,39,13,meio
+2017/18,23,Sliema Wanderers,6,39,23,11,6,6,32,21,meio
+2017/18,23,Hibernians,7,39,23,11,6,6,37,13,meio
+2017/18,23,Hamrun Spartans,8,34,23,10,4,9,36,25,meio
+2017/18,23,Mosta,9,23,23,6,5,12,25,45,meio
+2017/18,23,Senglea Athletic,10,23,23,6,5,12,23,40,meio
+2017/18,23,Tarxien Rainbows,11,18,23,5,3,15,29,53,meio
+2017/18,23,St. Andrews,12,17,23,4,5,14,18,40,meio
+2017/18,23,Naxxar Lions,13,16,23,3,7,13,22,39,rebaixamento
+2017/18,23,Lija Athletic,14,5,23,1,2,20,19,75,rebaixamento
+2017/18,24,Valletta,1,54,24,16,6,2,37,9,titulo
+2017/18,24,Balzan,2,52,24,15,7,2,40,17,meio
+2017/18,24,Gżira United,3,48,24,14,6,4,49,30,meio
+2017/18,24,Birkirkara,4,44,24,14,2,8,40,25,meio
+2017/18,24,Hibernians,5,42,24,12,6,6,40,14,meio
+2017/18,24,Floriana,6,42,24,11,9,4,41,15,meio
+2017/18,24,Sliema Wanderers,7,40,24,11,7,6,34,23,meio
+2017/18,24,Hamrun Spartans,8,34,24,10,4,10,36,28,meio
+2017/18,24,Senglea Athletic,9,26,24,7,5,12,28,42,meio
+2017/18,24,Mosta,10,23,24,6,5,13,27,50,meio
+2017/18,24,Tarxien Rainbows,11,21,24,6,3,15,32,54,meio
+2017/18,24,St. Andrews,12,20,24,5,5,14,20,41,meio
+2017/18,24,Naxxar Lions,13,16,24,3,7,14,22,41,rebaixamento
+2017/18,24,Lija Athletic,14,5,24,1,2,21,20,77,rebaixamento
+2017/18,25,Balzan,1,55,25,16,7,2,42,18,titulo
+2017/18,25,Valletta,2,55,25,16,7,2,38,10,meio
+2017/18,25,Gżira United,3,51,25,15,6,4,51,31,meio
+2017/18,25,Birkirkara,4,44,25,14,2,9,40,26,meio
+2017/18,25,Hibernians,5,43,25,12,7,6,42,16,meio
+2017/18,25,Floriana,6,43,25,11,10,4,42,16,meio
+2017/18,25,Sliema Wanderers,7,40,25,11,7,7,35,25,meio
+2017/18,25,Hamrun Spartans,8,35,25,10,5,10,37,29,meio
+2017/18,25,Senglea Athletic,9,26,25,7,5,13,29,44,meio
+2017/18,25,Mosta,10,23,25,6,5,14,27,52,meio
+2017/18,25,St. Andrews,11,23,25,6,5,14,21,41,meio
+2017/18,25,Tarxien Rainbows,12,22,25,6,4,15,34,56,meio
+2017/18,25,Naxxar Lions,13,19,25,4,7,14,24,41,rebaixamento
+2017/18,25,Lija Athletic,14,6,25,1,3,21,21,78,rebaixamento
+2017/18,26,Valletta,1,58,26,17,7,2,40,11,titulo
+2017/18,26,Balzan,2,55,26,16,7,3,42,19,meio
+2017/18,26,Gżira United,3,51,26,15,6,5,52,33,meio
+2017/18,26,Birkirkara,4,47,26,15,2,9,44,28,meio
+2017/18,26,Hibernians,5,46,26,13,7,6,43,16,meio
+2017/18,26,Floriana,6,46,26,12,10,4,48,18,meio
+2017/18,26,Sliema Wanderers,7,40,26,11,7,8,35,26,meio
+2017/18,26,Hamrun Spartans,8,35,26,10,5,11,39,33,meio
+2017/18,26,Senglea Athletic,9,26,26,7,5,14,29,47,meio
+2017/18,26,Mosta,10,26,26,7,5,14,28,52,meio
+2017/18,26,St. Andrews,11,24,26,6,6,14,21,41,meio
+2017/18,26,Tarxien Rainbows,12,23,26,6,5,15,34,56,meio
+2017/18,26,Naxxar Lions,13,22,26,5,7,14,27,41,rebaixamento
+2017/18,26,Lija Athletic,14,6,26,1,3,22,23,84,rebaixamento
+2018/19,1,Gżira United,1,3,1,1,0,0,4,1,titulo
+2018/19,1,Sliema Wanderers,2,3,1,1,0,0,3,0,meio
+2018/19,1,St. Andrews,3,3,1,1,0,0,3,1,meio
+2018/19,1,Hamrun Spartans,4,3,1,1,0,0,2,0,meio
+2018/19,1,Hibernians,5,3,1,1,0,0,2,1,meio
+2018/19,1,Birkirkara,6,3,1,1,0,0,1,0,meio
+2018/19,1,Qormi,7,3,1,1,0,0,1,0,meio
+2018/19,1,Pietà Hotspurs,8,0,1,0,0,1,1,2,meio
+2018/19,1,Balzan,9,0,1,0,0,1,0,1,meio
+2018/19,1,Senglea Athletic,10,0,1,0,0,1,0,1,meio
+2018/19,1,Mosta,11,0,1,0,0,1,1,3,meio
+2018/19,1,Floriana,12,0,1,0,0,1,0,2,rebaixamento
+2018/19,1,Tarxien Rainbows,13,0,1,0,0,1,1,4,rebaixamento
+2018/19,1,Valletta,14,0,1,0,0,1,0,3,rebaixamento
+2018/19,2,Sliema Wanderers,1,6,2,2,0,0,4,0,titulo
+2018/19,2,Hibernians,2,6,2,2,0,0,4,2,meio
+2018/19,2,Birkirkara,3,6,2,2,0,0,3,1,meio
+2018/19,2,Gżira United,4,4,2,1,1,0,4,1,meio
+2018/19,2,Hamrun Spartans,5,4,2,1,1,0,2,0,meio
+2018/19,2,Tarxien Rainbows,6,3,2,1,0,1,6,5,meio
+2018/19,2,Balzan,7,3,2,1,0,1,4,3,meio
+2018/19,2,St. Andrews,8,3,2,1,0,1,4,6,meio
+2018/19,2,Qormi,9,3,2,1,0,1,3,4,meio
+2018/19,2,Mosta,10,3,2,1,0,1,3,3,meio
+2018/19,2,Pietà Hotspurs,11,0,2,0,0,2,2,4,meio
+2018/19,2,Floriana,12,0,2,0,0,2,0,3,rebaixamento
+2018/19,2,Senglea Athletic,13,0,2,0,0,2,0,3,rebaixamento
+2018/19,2,Valletta,14,0,2,0,0,2,1,5,rebaixamento
+2018/19,3,Gżira United,1,7,3,2,1,0,6,1,titulo
+2018/19,3,Hamrun Spartans,2,7,3,2,1,0,3,0,meio
+2018/19,3,Birkirkara,3,6,3,2,0,1,3,4,meio
+2018/19,3,Mosta,4,6,3,2,0,1,6,4,meio
+2018/19,3,Sliema Wanderers,5,6,3,2,0,1,4,2,meio
+2018/19,3,Hibernians,6,6,3,2,0,1,4,4,meio
+2018/19,3,Balzan,7,6,3,2,0,1,9,3,meio
+2018/19,3,Qormi,8,4,3,1,1,1,5,6,meio
+2018/19,3,Tarxien Rainbows,9,3,3,1,0,2,7,8,meio
+2018/19,3,Valletta,10,3,3,1,0,2,4,5,meio
+2018/19,3,Floriana,11,3,3,1,0,2,2,3,meio
+2018/19,3,St. Andrews,12,3,3,1,0,2,4,7,rebaixamento
+2018/19,3,Pietà Hotspurs,13,1,3,0,1,2,4,6,rebaixamento
+2018/19,3,Senglea Athletic,14,0,3,0,0,3,0,8,rebaixamento
+2018/19,4,Gżira United,1,10,4,3,1,0,9,3,titulo
+2018/19,4,Birkirkara,2,9,4,3,0,1,5,4,meio
+2018/19,4,Sliema Wanderers,3,9,4,3,0,1,6,2,meio
+2018/19,4,Balzan,4,9,4,3,0,1,12,4,meio
+2018/19,4,Hamrun Spartans,5,7,4,2,1,1,4,2,meio
+2018/19,4,Mosta,6,6,4,2,0,2,7,7,meio
+2018/19,4,Hibernians,7,6,4,2,0,2,6,7,meio
+2018/19,4,Valletta,8,6,4,2,0,2,10,5,meio
+2018/19,4,Tarxien Rainbows,9,6,4,2,0,2,9,9,meio
+2018/19,4,Qormi,10,4,4,1,1,2,5,12,meio
+2018/19,4,Floriana,11,3,4,1,0,3,2,5,meio
+2018/19,4,St. Andrews,12,3,4,1,0,3,4,9,rebaixamento
+2018/19,4,Pietà Hotspurs,13,2,4,0,2,2,5,7,rebaixamento
+2018/19,4,Senglea Athletic,14,1,4,0,1,3,1,9,rebaixamento
+2018/19,5,Gżira United,1,13,5,4,1,0,11,4,titulo
+2018/19,5,Balzan,2,12,5,4,0,1,13,4,meio
+2018/19,5,Sliema Wanderers,3,12,5,4,0,1,9,3,meio
+2018/19,5,Valletta,4,9,5,3,0,2,15,6,meio
+2018/19,5,Hibernians,5,9,5,3,0,2,8,7,meio
+2018/19,5,Birkirkara,6,9,5,3,0,2,6,6,meio
+2018/19,5,Hamrun Spartans,7,8,5,2,2,1,4,2,meio
+2018/19,5,Mosta,8,7,5,2,1,2,7,7,meio
+2018/19,5,Floriana,9,6,5,2,0,3,5,6,meio
+2018/19,5,Tarxien Rainbows,10,6,5,2,0,3,10,12,meio
+2018/19,5,Qormi,11,4,5,1,1,3,6,15,meio
+2018/19,5,St. Andrews,12,3,5,1,0,4,4,11,rebaixamento
+2018/19,5,Pietà Hotspurs,13,2,5,0,2,3,5,8,rebaixamento
+2018/19,5,Senglea Athletic,14,1,5,0,1,4,2,14,rebaixamento
+2018/19,6,Gżira United,1,16,6,5,1,0,12,4,titulo
+2018/19,6,Sliema Wanderers,2,13,6,4,1,1,9,3,meio
+2018/19,6,Valletta,3,12,6,4,0,2,19,7,meio
+2018/19,6,Hibernians,4,12,6,4,0,2,12,9,meio
+2018/19,6,Balzan,5,12,6,4,0,2,14,8,meio
+2018/19,6,Hamrun Spartans,6,9,6,2,3,1,4,2,meio
+2018/19,6,Birkirkara,7,9,6,3,0,3,6,8,meio
+2018/19,6,Floriana,8,9,6,3,0,3,9,7,meio
+2018/19,6,Mosta,9,7,6,2,1,3,8,10,meio
+2018/19,6,Tarxien Rainbows,10,6,6,2,0,4,12,16,meio
+2018/19,6,St. Andrews,11,6,6,2,0,4,6,11,meio
+2018/19,6,Pietà Hotspurs,12,5,6,1,2,3,8,9,rebaixamento
+2018/19,6,Qormi,13,4,6,1,1,4,6,16,rebaixamento
+2018/19,6,Senglea Athletic,14,1,6,0,1,5,3,18,rebaixamento
+2018/19,7,Gżira United,1,19,7,6,1,0,13,4,titulo
+2018/19,7,Sliema Wanderers,2,16,7,5,1,1,11,4,meio
+2018/19,7,Valletta,3,15,7,5,0,2,23,7,meio
+2018/19,7,Hibernians,4,15,7,5,0,2,14,10,meio
+2018/19,7,Balzan,5,15,7,5,0,2,16,8,meio
+2018/19,7,Birkirkara,6,12,7,4,0,3,8,8,meio
+2018/19,7,Hamrun Spartans,7,9,7,2,3,2,5,4,meio
+2018/19,7,St. Andrews,8,9,7,3,0,4,8,11,meio
+2018/19,7,Floriana,9,9,7,3,0,4,9,9,meio
+2018/19,7,Mosta,10,7,7,2,1,4,9,12,meio
+2018/19,7,Tarxien Rainbows,11,6,7,2,0,5,12,18,meio
+2018/19,7,Pietà Hotspurs,12,5,7,1,2,4,8,13,rebaixamento
+2018/19,7,Qormi,13,4,7,1,1,5,6,18,rebaixamento
+2018/19,7,Senglea Athletic,14,1,7,0,1,6,3,19,rebaixamento
+2018/19,8,Gżira United,1,22,8,7,1,0,16,4,titulo
+2018/19,8,Hibernians,2,18,8,6,0,2,15,10,meio
+2018/19,8,Valletta,3,18,8,6,0,2,28,7,meio
+2018/19,8,Sliema Wanderers,4,16,8,5,1,2,11,5,meio
+2018/19,8,Balzan,5,15,8,5,0,3,16,11,meio
+2018/19,8,Hamrun Spartans,6,12,8,3,3,2,7,5,meio
+2018/19,8,Birkirkara,7,12,8,4,0,4,9,10,meio
+2018/19,8,Tarxien Rainbows,8,9,8,3,0,5,13,18,meio
+2018/19,8,Floriana,9,9,8,3,0,5,10,11,meio
+2018/19,8,St. Andrews,10,9,8,3,0,5,9,13,meio
+2018/19,8,Pietà Hotspurs,11,8,8,2,2,4,10,14,meio
+2018/19,8,Mosta,12,7,8,2,1,5,9,17,rebaixamento
+2018/19,8,Qormi,13,4,8,1,1,6,6,19,rebaixamento
+2018/19,8,Senglea Athletic,14,4,8,1,1,6,5,20,rebaixamento
+2018/19,9,Gżira United,1,23,9,7,2,0,17,5,titulo
+2018/19,9,Hibernians,2,21,9,7,0,2,19,10,meio
+2018/19,9,Valletta,3,21,9,7,0,2,29,7,meio
+2018/19,9,Sliema Wanderers,4,16,9,5,1,3,11,7,meio
+2018/19,9,Hamrun Spartans,5,15,9,4,3,2,9,5,meio
+2018/19,9,Birkirkara,6,15,9,5,0,4,11,10,meio
+2018/19,9,Balzan,7,15,9,5,0,4,16,13,meio
+2018/19,9,Tarxien Rainbows,8,12,9,4,0,5,15,19,meio
+2018/19,9,St. Andrews,9,12,9,4,0,5,11,13,meio
+2018/19,9,Pietà Hotspurs,10,9,9,2,3,4,11,15,meio
+2018/19,9,Floriana,11,9,9,3,0,6,10,12,meio
+2018/19,9,Mosta,12,7,9,2,1,6,9,21,rebaixamento
+2018/19,9,Qormi,13,4,9,1,1,7,6,21,rebaixamento
+2018/19,9,Senglea Athletic,14,4,9,1,1,7,6,22,rebaixamento
+2018/19,10,Gżira United,1,24,10,7,3,0,17,5,titulo
+2018/19,10,Hibernians,2,24,10,8,0,2,21,11,meio
+2018/19,10,Valletta,3,22,10,7,1,2,29,7,meio
+2018/19,10,Sliema Wanderers,4,19,10,6,1,3,13,7,meio
+2018/19,10,Balzan,5,18,10,6,0,4,19,14,meio
+2018/19,10,Hamrun Spartans,6,18,10,5,3,2,10,5,meio
+2018/19,10,Birkirkara,7,15,10,5,0,5,12,12,meio
+2018/19,10,St. Andrews,8,13,10,4,1,5,14,16,meio
+2018/19,10,Floriana,9,12,10,4,0,6,11,12,meio
+2018/19,10,Tarxien Rainbows,10,12,10,4,0,6,16,22,meio
+2018/19,10,Pietà Hotspurs,11,10,10,2,4,4,14,18,meio
+2018/19,10,Mosta,12,7,10,2,1,7,9,22,rebaixamento
+2018/19,10,Qormi,13,4,10,1,1,8,6,23,rebaixamento
+2018/19,10,Senglea Athletic,14,4,10,1,1,8,6,23,rebaixamento
+2018/19,11,Gżira United,1,27,11,8,3,0,18,5,titulo
+2018/19,11,Hibernians,2,27,11,9,0,2,23,12,meio
+2018/19,11,Valletta,3,25,11,8,1,2,30,7,meio
+2018/19,11,Sliema Wanderers,4,22,11,7,1,3,15,7,meio
+2018/19,11,Balzan,5,19,11,6,1,4,21,16,meio
+2018/19,11,Hamrun Spartans,6,19,11,5,4,2,12,7,meio
+2018/19,11,Birkirkara,7,18,11,6,0,5,15,12,meio
+2018/19,11,Tarxien Rainbows,8,15,11,5,0,6,19,22,meio
+2018/19,11,St. Andrews,9,13,11,4,1,6,14,17,meio
+2018/19,11,Floriana,10,12,11,4,0,7,11,13,meio
+2018/19,11,Pietà Hotspurs,11,10,11,2,4,5,14,21,meio
+2018/19,11,Mosta,12,7,11,2,1,8,9,25,rebaixamento
+2018/19,11,Qormi,13,4,11,1,1,9,7,25,rebaixamento
+2018/19,11,Senglea Athletic,14,4,11,1,1,9,6,25,rebaixamento
+2018/19,12,Hibernians,1,30,12,10,0,2,25,12,titulo
+2018/19,12,Valletta,2,28,12,9,1,2,37,7,meio
+2018/19,12,Gżira United,3,28,12,8,4,0,21,8,meio
+2018/19,12,Balzan,4,22,12,7,1,4,24,17,meio
+2018/19,12,Hamrun Spartans,5,22,12,6,4,2,15,9,meio
+2018/19,12,Sliema Wanderers,6,22,12,7,1,4,16,10,meio
+2018/19,12,Birkirkara,7,21,12,7,0,5,17,13,meio
+2018/19,12,St. Andrews,8,16,12,5,1,6,17,17,meio
+2018/19,12,Tarxien Rainbows,9,15,12,5,0,7,19,29,meio
+2018/19,12,Floriana,10,12,12,4,0,8,11,16,meio
+2018/19,12,Pietà Hotspurs,11,10,12,2,4,6,16,24,meio
+2018/19,12,Mosta,12,8,12,2,2,8,12,28,rebaixamento
+2018/19,12,Qormi,13,4,12,1,1,10,8,27,rebaixamento
+2018/19,12,Senglea Athletic,14,4,12,1,1,10,6,27,rebaixamento
+2018/19,13,Gżira United,1,31,13,9,4,0,23,9,titulo
+2018/19,13,Hibernians,2,31,13,10,1,2,27,14,meio
+2018/19,13,Valletta,3,28,13,9,1,3,37,8,meio
+2018/19,13,Sliema Wanderers,4,25,13,8,1,4,19,10,meio
+2018/19,13,Hamrun Spartans,5,25,13,7,4,2,16,9,meio
+2018/19,13,Birkirkara,6,24,13,8,0,5,19,13,meio
+2018/19,13,Balzan,7,23,13,7,2,4,26,19,meio
+2018/19,13,St. Andrews,8,16,13,5,1,7,18,19,meio
+2018/19,13,Floriana,9,15,13,5,0,8,15,16,meio
+2018/19,13,Tarxien Rainbows,10,15,13,5,0,8,19,33,meio
+2018/19,13,Mosta,11,11,13,3,2,8,14,28,meio
+2018/19,13,Pietà Hotspurs,12,10,13,2,4,7,16,27,rebaixamento
+2018/19,13,Qormi,13,4,13,1,1,11,8,29,rebaixamento
+2018/19,13,Senglea Athletic,14,4,13,1,1,11,6,29,rebaixamento
+2018/19,14,Hibernians,1,34,14,11,1,2,29,14,titulo
+2018/19,14,Gżira United,2,32,14,9,5,0,24,10,meio
+2018/19,14,Valletta,3,31,14,10,1,3,39,8,meio
+2018/19,14,Hamrun Spartans,4,26,14,7,5,2,17,10,meio
+2018/19,14,Birkirkara,5,25,14,8,1,5,19,13,meio
+2018/19,14,Sliema Wanderers,6,25,14,8,1,5,19,12,meio
+2018/19,14,Balzan,7,24,14,7,3,4,26,19,meio
+2018/19,14,St. Andrews,8,17,14,5,2,7,19,20,meio
+2018/19,14,Floriana,9,16,14,5,1,8,16,17,meio
+2018/19,14,Tarxien Rainbows,10,16,14,5,1,8,20,34,meio
+2018/19,14,Mosta,11,12,14,3,3,8,15,29,meio
+2018/19,14,Pietà Hotspurs,12,10,14,2,4,8,16,29,rebaixamento
+2018/19,14,Senglea Athletic,13,7,14,2,1,11,10,29,rebaixamento
+2018/19,14,Qormi,14,4,14,1,1,12,8,33,rebaixamento
+2018/19,15,Valletta,1,34,15,11,1,3,41,9,titulo
+2018/19,15,Hibernians,2,34,15,11,1,3,30,16,meio
+2018/19,15,Gżira United,3,33,15,9,6,0,25,11,meio
+2018/19,15,Birkirkara,4,28,15,9,1,5,22,13,meio
+2018/19,15,Balzan,5,27,15,8,3,4,29,20,meio
+2018/19,15,Hamrun Spartans,6,27,15,7,6,2,18,11,meio
+2018/19,15,Sliema Wanderers,7,26,15,8,2,5,20,13,meio
+2018/19,15,Tarxien Rainbows,8,19,15,6,1,8,22,35,meio
+2018/19,15,St. Andrews,9,17,15,5,2,8,20,22,meio
+2018/19,15,Floriana,10,17,15,5,2,8,17,18,meio
+2018/19,15,Mosta,11,12,15,3,3,9,15,32,meio
+2018/19,15,Pietà Hotspurs,12,10,15,2,4,9,16,32,rebaixamento
+2018/19,15,Senglea Athletic,13,10,15,3,1,11,13,29,rebaixamento
+2018/19,15,Qormi,14,4,15,1,1,13,9,36,rebaixamento
+2018/19,16,Valletta,1,37,16,12,1,3,43,9,titulo
+2018/19,16,Hibernians,2,37,16,12,1,3,31,16,meio
+2018/19,16,Gżira United,3,34,16,9,7,0,26,12,meio
+2018/19,16,Hamrun Spartans,4,30,16,8,6,2,21,11,meio
+2018/19,16,Birkirkara,5,28,16,9,1,6,22,15,meio
+2018/19,16,Balzan,6,27,16,8,3,5,30,22,meio
+2018/19,16,Sliema Wanderers,7,27,16,8,3,5,21,14,meio
+2018/19,16,Tarxien Rainbows,8,19,16,6,1,9,22,37,meio
+2018/19,16,St. Andrews,9,17,16,5,2,9,20,25,meio
+2018/19,16,Floriana,10,17,16,5,2,9,17,19,meio
+2018/19,16,Mosta,11,15,16,4,3,9,17,32,meio
+2018/19,16,Senglea Athletic,12,13,16,4,1,11,15,30,rebaixamento
+2018/19,16,Pietà Hotspurs,13,10,16,2,4,10,16,34,rebaixamento
+2018/19,16,Qormi,14,7,16,2,1,13,11,36,rebaixamento
+2018/19,17,Valletta,1,40,17,13,1,3,45,10,titulo
+2018/19,17,Hibernians,2,40,17,13,1,3,32,16,meio
+2018/19,17,Gżira United,3,34,17,9,7,1,26,13,meio
+2018/19,17,Hamrun Spartans,4,33,17,9,6,2,24,11,meio
+2018/19,17,Birkirkara,5,29,17,9,2,6,22,15,meio
+2018/19,17,Balzan,6,28,17,8,4,5,30,22,meio
+2018/19,17,Sliema Wanderers,7,28,17,8,4,5,22,15,meio
+2018/19,17,Tarxien Rainbows,8,19,17,6,1,10,22,40,meio
+2018/19,17,St. Andrews,9,18,17,5,3,9,21,26,meio
+2018/19,17,Floriana,10,18,17,5,3,9,17,19,meio
+2018/19,17,Senglea Athletic,11,16,17,5,1,11,17,31,meio
+2018/19,17,Mosta,12,16,17,4,4,9,17,32,rebaixamento
+2018/19,17,Pietà Hotspurs,13,10,17,2,4,11,17,36,rebaixamento
+2018/19,17,Qormi,14,7,17,2,1,14,12,38,rebaixamento
+2018/19,18,Hibernians,1,43,18,14,1,3,34,17,titulo
+2018/19,18,Valletta,2,41,18,13,2,3,48,13,meio
+2018/19,18,Gżira United,3,35,18,9,8,1,27,14,meio
+2018/19,18,Hamrun Spartans,4,33,18,9,6,3,24,12,meio
+2018/19,18,Balzan,5,31,18,9,4,5,33,22,meio
+2018/19,18,Sliema Wanderers,6,31,18,9,4,5,24,16,meio
+2018/19,18,Birkirkara,7,30,18,9,3,6,23,16,meio
+2018/19,18,Mosta,8,19,18,5,4,9,18,32,meio
+2018/19,18,Tarxien Rainbows,9,19,18,6,1,11,23,42,meio
+2018/19,18,St. Andrews,10,18,18,5,3,10,22,28,meio
+2018/19,18,Floriana,11,18,18,5,3,10,17,20,meio
+2018/19,18,Senglea Athletic,12,17,18,5,2,11,20,34,rebaixamento
+2018/19,18,Qormi,13,10,18,3,1,14,13,38,rebaixamento
+2018/19,18,Pietà Hotspurs,14,10,18,2,4,12,17,39,rebaixamento
+2018/19,19,Hibernians,1,46,19,15,1,3,39,17,titulo
+2018/19,19,Valletta,2,44,19,14,2,3,50,14,meio
+2018/19,19,Gżira United,3,38,19,10,8,1,31,15,meio
+2018/19,19,Sliema Wanderers,4,34,19,10,4,5,26,17,meio
+2018/19,19,Hamrun Spartans,5,33,19,9,6,4,25,14,meio
+2018/19,19,Birkirkara,6,33,19,10,3,6,25,16,meio
+2018/19,19,Balzan,7,31,19,9,4,6,34,24,meio
+2018/19,19,Mosta,8,22,19,6,4,9,21,34,meio
+2018/19,19,Floriana,9,21,19,6,3,10,18,20,meio
+2018/19,19,Tarxien Rainbows,10,19,19,6,1,12,23,47,meio
+2018/19,19,St. Andrews,11,18,19,5,3,11,22,30,meio
+2018/19,19,Senglea Athletic,12,17,19,5,2,12,20,35,rebaixamento
+2018/19,19,Qormi,13,10,19,3,1,15,14,42,rebaixamento
+2018/19,19,Pietà Hotspurs,14,10,19,2,4,13,19,42,rebaixamento
+2018/19,20,Valletta,1,47,20,15,2,3,53,14,titulo
+2018/19,20,Hibernians,2,47,20,15,2,3,40,18,meio
+2018/19,20,Gżira United,3,41,20,11,8,1,34,16,meio
+2018/19,20,Sliema Wanderers,4,37,20,11,4,5,29,18,meio
+2018/19,20,Birkirkara,5,36,20,11,3,6,27,16,meio
+2018/19,20,Hamrun Spartans,6,34,20,9,7,4,26,15,meio
+2018/19,20,Balzan,7,32,20,9,5,6,34,24,meio
+2018/19,20,Floriana,8,22,20,6,4,10,18,20,meio
+2018/19,20,Mosta,9,22,20,6,4,10,22,37,meio
+2018/19,20,Tarxien Rainbows,10,19,20,6,1,13,23,49,meio
+2018/19,20,St. Andrews,11,18,20,5,3,12,22,32,meio
+2018/19,20,Senglea Athletic,12,17,20,5,2,13,21,38,rebaixamento
+2018/19,20,Qormi,13,13,20,4,1,15,16,42,rebaixamento
+2018/19,20,Pietà Hotspurs,14,10,20,2,4,14,19,45,rebaixamento
+2018/19,21,Valletta,1,50,21,16,2,3,54,14,titulo
+2018/19,21,Hibernians,2,48,21,15,3,3,42,20,meio
+2018/19,21,Gżira United,3,42,21,11,9,1,34,16,meio
+2018/19,21,Sliema Wanderers,4,38,21,11,5,5,31,20,meio
+2018/19,21,Hamrun Spartans,5,37,21,10,7,4,27,15,meio
+2018/19,21,Birkirkara,6,36,21,11,3,7,27,17,meio
+2018/19,21,Balzan,7,33,21,9,6,6,34,24,meio
+2018/19,21,Floriana,8,25,21,7,4,10,20,20,meio
+2018/19,21,Mosta,9,22,21,6,4,11,22,38,meio
+2018/19,21,Tarxien Rainbows,10,22,21,7,1,13,25,50,meio
+2018/19,21,Senglea Athletic,11,20,21,6,2,13,26,38,meio
+2018/19,21,St. Andrews,12,18,21,5,3,13,22,37,rebaixamento
+2018/19,21,Qormi,13,13,21,4,1,16,17,44,rebaixamento
+2018/19,21,Pietà Hotspurs,14,10,21,2,4,15,19,47,rebaixamento
+2018/19,22,Valletta,1,50,22,16,2,4,54,16,titulo
+2018/19,22,Hibernians,2,49,22,15,4,3,43,21,meio
+2018/19,22,Gżira United,3,45,22,12,9,1,39,18,meio
+2018/19,22,Hamrun Spartans,4,40,22,11,7,4,29,16,meio
+2018/19,22,Birkirkara,5,39,22,12,3,7,28,17,meio
+2018/19,22,Sliema Wanderers,6,38,22,11,5,6,31,21,meio
+2018/19,22,Balzan,7,36,22,10,6,6,35,24,meio
+2018/19,22,Floriana,8,28,22,8,4,10,22,20,meio
+2018/19,22,Mosta,9,23,22,6,5,11,23,39,meio
+2018/19,22,Tarxien Rainbows,10,23,22,7,2,13,27,52,meio
+2018/19,22,Senglea Athletic,11,21,22,6,3,13,28,40,meio
+2018/19,22,St. Andrews,12,18,22,5,3,14,22,38,rebaixamento
+2018/19,22,Qormi,13,13,22,4,1,17,18,46,rebaixamento
+2018/19,22,Pietà Hotspurs,14,10,22,2,4,16,21,52,rebaixamento
+2018/19,23,Hibernians,1,52,23,16,4,3,46,23,titulo
+2018/19,23,Valletta,2,51,23,16,3,4,55,17,meio
+2018/19,23,Gżira United,3,46,23,12,10,1,40,19,meio
+2018/19,23,Sliema Wanderers,4,41,23,12,5,6,34,23,meio
+2018/19,23,Hamrun Spartans,5,41,23,11,8,4,31,18,meio
+2018/19,23,Birkirkara,6,39,23,12,3,8,30,20,meio
+2018/19,23,Balzan,7,39,23,11,6,6,37,24,meio
+2018/19,23,Floriana,8,29,23,8,5,10,25,23,meio
+2018/19,23,Mosta,9,24,23,6,6,11,26,42,meio
+2018/19,23,Tarxien Rainbows,10,23,23,7,2,14,27,54,meio
+2018/19,23,Senglea Athletic,11,22,23,6,4,13,30,42,meio
+2018/19,23,St. Andrews,12,18,23,5,3,15,23,41,rebaixamento
+2018/19,23,Qormi,13,13,23,4,1,18,20,49,rebaixamento
+2018/19,23,Pietà Hotspurs,14,13,23,3,4,16,24,53,rebaixamento
+2018/19,24,Valletta,1,54,24,17,3,4,59,17,titulo
+2018/19,24,Hibernians,2,52,24,16,4,4,47,26,meio
+2018/19,24,Gżira United,3,49,24,13,10,1,41,19,meio
+2018/19,24,Sliema Wanderers,4,42,24,12,6,6,34,23,meio
+2018/19,24,Hamrun Spartans,5,42,24,11,9,4,32,19,meio
+2018/19,24,Balzan,6,40,24,11,7,6,38,25,meio
+2018/19,24,Birkirkara,7,39,24,12,3,9,31,22,meio
+2018/19,24,Floriana,8,29,24,8,5,11,25,24,meio
+2018/19,24,Mosta,9,27,24,7,6,11,28,43,meio
+2018/19,24,Tarxien Rainbows,10,26,24,8,2,14,29,54,meio
+2018/19,24,Senglea Athletic,11,23,24,6,5,13,30,42,meio
+2018/19,24,St. Andrews,12,18,24,5,3,16,23,45,rebaixamento
+2018/19,24,Qormi,13,16,24,5,1,18,23,50,rebaixamento
+2018/19,24,Pietà Hotspurs,14,13,24,3,4,17,24,55,rebaixamento
+2018/19,25,Valletta,1,57,25,18,3,4,60,17,titulo
+2018/19,25,Hibernians,2,55,25,17,4,4,49,26,meio
+2018/19,25,Gżira United,3,50,25,13,11,1,42,20,meio
+2018/19,25,Hamrun Spartans,4,45,25,12,9,4,34,19,meio
+2018/19,25,Balzan,5,43,25,12,7,6,40,26,meio
+2018/19,25,Sliema Wanderers,6,42,25,12,6,7,35,25,meio
+2018/19,25,Birkirkara,7,39,25,12,3,10,31,23,meio
+2018/19,25,Floriana,8,29,25,8,5,12,25,25,meio
+2018/19,25,Mosta,9,28,25,7,7,11,29,44,meio
+2018/19,25,Tarxien Rainbows,10,26,25,8,2,15,29,55,meio
+2018/19,25,Senglea Athletic,11,23,25,6,5,14,30,44,meio
+2018/19,25,St. Andrews,12,21,25,6,3,16,24,45,rebaixamento
+2018/19,25,Qormi,13,19,25,6,1,18,24,50,rebaixamento
+2018/19,25,Pietà Hotspurs,14,13,25,3,4,18,24,57,rebaixamento
+2018/19,26,Valletta,1,58,26,18,4,4,61,18,titulo
+2018/19,26,Hibernians,2,58,26,18,4,4,54,27,meio
+2018/19,26,Gżira United,3,50,26,13,11,2,42,21,meio
+2018/19,26,Hamrun Spartans,4,46,26,12,10,4,35,20,meio
+2018/19,26,Sliema Wanderers,5,45,26,13,6,7,37,26,meio
+2018/19,26,Balzan,6,43,26,12,7,7,41,31,meio
+2018/19,26,Birkirkara,7,39,26,12,3,11,33,26,meio
+2018/19,26,Floriana,8,32,26,9,5,12,28,25,meio
+2018/19,26,Mosta,9,29,26,7,8,11,30,45,meio
+2018/19,26,Tarxien Rainbows,10,26,26,8,2,16,29,58,meio
+2018/19,26,Senglea Athletic,11,26,26,7,5,14,33,46,meio
+2018/19,26,St. Andrews,12,24,26,7,3,16,25,45,rebaixamento
+2018/19,26,Qormi,13,20,26,6,2,18,25,51,rebaixamento
+2018/19,26,Pietà Hotspurs,14,13,26,3,4,19,25,59,rebaixamento
+2019/20,1,Mosta,1,3,1,1,0,0,4,0,titulo
+2019/20,1,St. Lucia,2,3,1,1,0,0,3,2,meio
+2019/20,1,Balzan,3,3,1,1,0,0,2,1,meio
+2019/20,1,Floriana,4,3,1,1,0,0,1,0,meio
+2019/20,1,Gudja United,5,1,1,0,1,0,1,1,meio
+2019/20,1,Hibernians,6,1,1,0,1,0,1,1,meio
+2019/20,1,Senglea Athletic,7,1,1,0,1,0,1,1,meio
+2019/20,1,Sirens,8,1,1,0,1,0,1,1,meio
+2019/20,1,Gżira United,9,1,1,0,1,0,0,0,meio
+2019/20,1,Hamrun Spartans,10,1,1,0,1,0,0,0,meio
+2019/20,1,Valletta,11,0,1,0,0,1,2,3,meio
+2019/20,1,Sliema Wanderers,12,0,1,0,0,1,1,2,meio
+2019/20,1,Birkirkara,13,0,1,0,0,1,0,1,meio
+2019/20,1,Tarxien Rainbows,14,0,1,0,0,1,0,4,meio
+2019/20,2,Floriana,1,6,2,2,0,0,2,0,titulo
+2019/20,2,Hibernians,2,4,2,1,1,0,5,2,meio
+2019/20,2,Sirens,3,4,2,1,1,0,5,4,meio
+2019/20,2,St. Lucia,4,4,2,1,1,0,3,2,meio
+2019/20,2,Senglea Athletic,5,4,2,1,1,0,2,1,meio
+2019/20,2,Mosta,6,3,2,1,0,1,7,4,meio
+2019/20,2,Valletta,7,3,2,1,0,1,5,4,meio
+2019/20,2,Balzan,8,3,2,1,0,1,2,2,meio
+2019/20,2,Gudja United,9,2,2,0,2,0,3,3,meio
+2019/20,2,Hamrun Spartans,10,2,2,0,2,0,2,2,meio
+2019/20,2,Gżira United,11,2,2,0,2,0,0,0,meio
+2019/20,2,Birkirkara,12,0,2,0,0,2,0,2,meio
+2019/20,2,Sliema Wanderers,13,0,2,0,0,2,2,5,meio
+2019/20,2,Tarxien Rainbows,14,0,2,0,0,2,1,8,meio
+2019/20,3,Sirens,1,7,3,2,1,0,7,5,titulo
+2019/20,3,Senglea Athletic,2,7,3,2,1,0,4,2,meio
+2019/20,3,Floriana,3,7,3,2,1,0,3,1,meio
+2019/20,3,Hamrun Spartans,4,5,3,1,2,0,5,4,meio
+2019/20,3,St. Lucia,5,5,3,1,2,0,4,3,meio
+2019/20,3,Hibernians,6,4,3,1,1,1,6,4,meio
+2019/20,3,Valletta,7,4,3,1,1,1,6,5,meio
+2019/20,3,Balzan,8,4,3,1,1,1,5,5,meio
+2019/20,3,Mosta,9,3,3,1,0,2,8,6,meio
+2019/20,3,Gudja United,10,3,3,0,3,0,4,4,meio
+2019/20,3,Gżira United,11,3,3,0,3,0,1,1,meio
+2019/20,3,Birkirkara,12,1,3,0,1,2,3,5,meio
+2019/20,3,Sliema Wanderers,13,1,3,0,1,2,3,6,meio
+2019/20,3,Tarxien Rainbows,14,0,3,0,0,3,3,11,meio
+2019/20,4,Hamrun Spartans,1,8,4,2,2,0,9,4,titulo
+2019/20,4,St. Lucia,2,8,4,2,2,0,6,4,meio
+2019/20,4,Floriana,3,8,4,2,2,0,3,1,meio
+2019/20,4,Hibernians,4,7,4,2,1,1,8,5,meio
+2019/20,4,Valletta,5,7,4,2,1,1,8,5,meio
+2019/20,4,Senglea Athletic,6,7,4,2,1,1,5,4,meio
+2019/20,4,Sirens,7,7,4,2,1,1,7,9,meio
+2019/20,4,Mosta,8,4,4,1,1,2,9,7,meio
+2019/20,4,Gudja United,9,4,4,0,4,0,5,5,meio
+2019/20,4,Gżira United,10,4,4,0,4,0,1,1,meio
+2019/20,4,Balzan,11,4,4,1,1,2,5,7,meio
+2019/20,4,Birkirkara,12,2,4,0,2,2,4,6,meio
+2019/20,4,Sliema Wanderers,13,2,4,0,2,2,4,7,meio
+2019/20,4,Tarxien Rainbows,14,0,4,0,0,4,4,13,meio
+2019/20,5,Hamrun Spartans,1,11,5,3,2,0,12,5,titulo
+2019/20,5,Floriana,2,11,5,3,2,0,5,1,meio
+2019/20,5,Hibernians,3,10,5,3,1,1,10,6,meio
+2019/20,5,Sirens,4,10,5,3,1,1,10,10,meio
+2019/20,5,Valletta,5,8,5,2,2,1,10,7,meio
+2019/20,5,St. Lucia,6,8,5,2,2,1,7,7,meio
+2019/20,5,Gżira United,7,7,5,1,4,0,3,1,meio
+2019/20,5,Senglea Athletic,8,7,5,2,1,2,6,7,meio
+2019/20,5,Sliema Wanderers,9,5,5,1,2,2,6,8,meio
+2019/20,5,Mosta,10,4,5,1,1,3,10,9,meio
+2019/20,5,Gudja United,11,4,5,0,4,1,5,7,meio
+2019/20,5,Balzan,12,4,5,1,1,3,5,9,meio
+2019/20,5,Birkirkara,13,3,5,0,3,2,6,8,meio
+2019/20,5,Tarxien Rainbows,14,0,5,0,0,5,5,15,meio
+2019/20,6,Floriana,1,14,6,4,2,0,7,2,titulo
+2019/20,6,Sirens,2,13,6,4,1,1,11,10,meio
+2019/20,6,Hamrun Spartans,3,11,6,3,2,1,12,7,meio
+2019/20,6,Gżira United,4,10,6,2,4,0,6,2,meio
+2019/20,6,Hibernians,5,10,6,3,1,2,10,7,meio
+2019/20,6,St. Lucia,6,9,6,2,3,1,7,7,meio
+2019/20,6,Valletta,7,8,6,2,2,2,11,10,meio
+2019/20,6,Senglea Athletic,8,8,6,2,2,2,6,7,meio
+2019/20,6,Mosta,9,7,6,2,1,3,12,9,meio
+2019/20,6,Balzan,10,7,6,2,1,3,6,9,meio
+2019/20,6,Birkirkara,11,6,6,1,3,2,7,8,meio
+2019/20,6,Sliema Wanderers,12,5,6,1,2,3,6,9,meio
+2019/20,6,Gudja United,13,4,6,0,4,2,5,8,meio
+2019/20,6,Tarxien Rainbows,14,0,6,0,0,6,6,17,meio
+2019/20,7,Floriana,1,17,7,5,2,0,11,3,titulo
+2019/20,7,Hamrun Spartans,2,14,7,4,2,1,14,8,meio
+2019/20,7,Gżira United,3,13,7,3,4,0,9,3,meio
+2019/20,7,Sirens,4,13,7,4,1,2,12,14,meio
+2019/20,7,Valletta,5,11,7,3,2,2,12,10,meio
+2019/20,7,Senglea Athletic,6,11,7,3,2,2,8,7,meio
+2019/20,7,Mosta,7,10,7,3,1,3,13,9,meio
+2019/20,7,Hibernians,8,10,7,3,1,3,11,9,meio
+2019/20,7,Balzan,9,10,7,3,1,3,9,10,meio
+2019/20,7,St. Lucia,10,9,7,2,3,2,7,8,meio
+2019/20,7,Birkirkara,11,6,7,1,3,3,8,11,meio
+2019/20,7,Sliema Wanderers,12,5,7,1,2,4,6,11,meio
+2019/20,7,Gudja United,13,4,7,0,4,3,5,9,meio
+2019/20,7,Tarxien Rainbows,14,0,7,0,0,7,7,20,meio
+2019/20,8,Floriana,1,20,8,6,2,0,16,3,titulo
+2019/20,8,Gżira United,2,16,8,4,4,0,15,4,meio
+2019/20,8,Sirens,3,16,8,5,1,2,16,16,meio
+2019/20,8,Hamrun Spartans,4,15,8,4,3,1,14,8,meio
+2019/20,8,Valletta,5,14,8,4,2,2,15,11,meio
+2019/20,8,Mosta,6,13,8,4,1,3,14,9,meio
+2019/20,8,Hibernians,7,13,8,4,1,3,13,9,meio
+2019/20,8,Senglea Athletic,8,11,8,3,2,3,8,12,meio
+2019/20,8,Balzan,9,10,8,3,1,4,11,14,meio
+2019/20,8,St. Lucia,10,9,8,2,3,3,7,10,meio
+2019/20,8,Birkirkara,11,7,8,1,4,3,8,11,meio
+2019/20,8,Sliema Wanderers,12,5,8,1,2,5,6,12,meio
+2019/20,8,Gudja United,13,4,8,0,4,4,6,15,meio
+2019/20,8,Tarxien Rainbows,14,0,8,0,0,8,8,23,meio
+2019/20,9,Floriana,1,23,9,7,2,0,19,4,titulo
+2019/20,9,Gżira United,2,19,9,5,4,0,20,4,meio
+2019/20,9,Sirens,3,17,9,5,2,2,16,16,meio
+2019/20,9,Hamrun Spartans,4,16,9,4,4,1,15,9,meio
+2019/20,9,Hibernians,5,16,9,5,1,3,14,9,meio
+2019/20,9,Valletta,6,15,9,4,3,2,15,11,meio
+2019/20,9,Mosta,7,13,9,4,1,4,15,12,meio
+2019/20,9,Senglea Athletic,8,12,9,3,3,3,10,14,meio
+2019/20,9,Balzan,9,11,9,3,2,4,13,16,meio
+2019/20,9,St. Lucia,10,10,9,2,4,3,8,11,meio
+2019/20,9,Birkirkara,11,7,9,1,4,4,10,14,meio
+2019/20,9,Gudja United,12,7,9,1,4,4,9,17,meio
+2019/20,9,Sliema Wanderers,13,5,9,1,2,6,6,13,meio
+2019/20,9,Tarxien Rainbows,14,0,9,0,0,9,8,28,meio
+2019/20,10,Floriana,1,24,10,7,3,0,21,6,titulo
+2019/20,10,Sirens,2,20,10,6,2,2,17,16,meio
+2019/20,10,Gżira United,3,19,10,5,4,1,20,5,meio
+2019/20,10,Valletta,4,18,10,5,3,2,16,11,meio
+2019/20,10,Hibernians,5,17,10,5,2,3,16,11,meio
+2019/20,10,Hamrun Spartans,6,16,10,4,4,2,15,11,meio
+2019/20,10,Balzan,7,14,10,4,2,4,18,16,meio
+2019/20,10,Mosta,8,13,10,4,1,5,15,17,meio
+2019/20,10,Senglea Athletic,9,12,10,3,3,4,10,15,meio
+2019/20,10,Birkirkara,10,10,10,2,4,4,12,14,meio
+2019/20,10,St. Lucia,11,10,10,2,4,4,8,13,meio
+2019/20,10,Gudja United,12,10,10,2,4,4,12,19,meio
+2019/20,10,Sliema Wanderers,13,8,10,2,2,6,8,13,meio
+2019/20,10,Tarxien Rainbows,14,0,10,0,0,10,10,31,meio
+2019/20,11,Floriana,1,25,11,7,4,0,21,6,titulo
+2019/20,11,Gżira United,2,22,11,6,4,1,23,6,meio
+2019/20,11,Valletta,3,21,11,6,3,2,20,11,meio
+2019/20,11,Sirens,4,21,11,6,3,2,18,17,meio
+2019/20,11,Hibernians,5,20,11,6,2,3,18,12,meio
+2019/20,11,Hamrun Spartans,6,17,11,4,5,2,15,11,meio
+2019/20,11,Balzan,7,14,11,4,2,5,19,18,meio
+2019/20,11,Birkirkara,8,13,11,3,4,4,15,14,meio
+2019/20,11,Mosta,9,13,11,4,1,6,15,21,meio
+2019/20,11,Senglea Athletic,10,12,11,3,3,5,11,18,meio
+2019/20,11,Sliema Wanderers,11,11,11,3,2,6,12,13,meio
+2019/20,11,Gudja United,12,11,11,2,5,4,13,20,meio
+2019/20,11,St. Lucia,13,10,11,2,4,5,8,17,meio
+2019/20,11,Tarxien Rainbows,14,0,11,0,0,11,10,34,meio
+2019/20,12,Floriana,1,28,12,8,4,0,23,7,titulo
+2019/20,12,Gżira United,2,25,12,7,4,1,26,7,meio
+2019/20,12,Sirens,3,24,12,7,3,2,21,17,meio
+2019/20,12,Valletta,4,22,12,6,4,2,21,12,meio
+2019/20,12,Hibernians,5,21,12,6,3,3,19,13,meio
+2019/20,12,Hamrun Spartans,6,18,12,4,6,2,16,12,meio
+2019/20,12,Balzan,7,15,12,4,3,5,20,19,meio
+2019/20,12,Sliema Wanderers,8,14,12,4,2,6,14,14,meio
+2019/20,12,Gudja United,9,14,12,3,5,4,17,21,meio
+2019/20,12,Birkirkara,10,13,12,3,4,5,16,16,meio
+2019/20,12,Mosta,11,13,12,4,1,7,16,24,meio
+2019/20,12,Senglea Athletic,12,12,12,3,3,6,12,22,meio
+2019/20,12,St. Lucia,13,10,12,2,4,6,9,19,meio
+2019/20,12,Tarxien Rainbows,14,0,12,0,0,12,10,37,meio
+2019/20,13,Floriana,1,31,13,9,4,0,25,8,titulo
+2019/20,13,Gżira United,2,25,13,7,4,2,26,9,meio
+2019/20,13,Valletta,3,25,13,7,4,2,22,12,meio
+2019/20,13,Hibernians,4,24,13,7,3,3,21,13,meio
+2019/20,13,Sirens,5,24,13,7,3,3,21,19,meio
+2019/20,13,Balzan,6,18,13,5,3,5,23,19,meio
+2019/20,13,Hamrun Spartans,7,18,13,4,6,3,16,13,meio
+2019/20,13,Birkirkara,8,16,13,4,4,5,18,16,meio
+2019/20,13,Mosta,9,16,13,5,1,7,17,24,meio
+2019/20,13,Sliema Wanderers,10,14,13,4,2,7,15,16,meio
+2019/20,13,Gudja United,11,14,13,3,5,5,17,22,meio
+2019/20,13,Senglea Athletic,12,13,13,3,4,6,14,24,meio
+2019/20,13,St. Lucia,13,10,13,2,4,7,9,22,meio
+2019/20,13,Tarxien Rainbows,14,1,13,0,1,12,12,39,meio
+2019/20,14,Floriana,1,31,14,9,4,1,25,9,titulo
+2019/20,14,Gżira United,2,28,14,8,4,2,29,9,meio
+2019/20,14,Hibernians,3,27,14,8,3,3,23,13,meio
+2019/20,14,Valletta,4,26,14,7,5,2,24,14,meio
+2019/20,14,Sirens,5,25,14,7,4,3,23,21,meio
+2019/20,14,Balzan,6,21,14,6,3,5,25,20,meio
+2019/20,14,Birkirkara,7,19,14,5,4,5,19,16,meio
+2019/20,14,Mosta,8,19,14,6,1,7,22,26,meio
+2019/20,14,Hamrun Spartans,9,18,14,4,6,4,16,16,meio
+2019/20,14,Sliema Wanderers,10,14,14,4,2,8,16,18,meio
+2019/20,14,Gudja United,11,14,14,3,5,6,17,24,meio
+2019/20,14,Senglea Athletic,12,14,14,3,5,6,16,26,meio
+2019/20,14,St. Lucia,13,11,14,2,5,7,11,24,meio
+2019/20,14,Tarxien Rainbows,14,1,14,0,1,13,14,44,meio
+2019/20,15,Floriana,1,34,15,10,4,1,28,10,titulo
+2019/20,15,Hibernians,2,30,15,9,3,3,27,13,meio
+2019/20,15,Valletta,3,29,15,8,5,2,26,15,meio
+2019/20,15,Gżira United,4,28,15,8,4,3,30,11,meio
+2019/20,15,Sirens,5,28,15,8,4,3,25,21,meio
+2019/20,15,Balzan,6,21,15,6,3,6,26,23,meio
+2019/20,15,Birkirkara,7,20,15,5,5,5,20,17,meio
+2019/20,15,Hamrun Spartans,8,19,15,4,7,4,17,17,meio
+2019/20,15,Mosta,9,19,15,6,1,8,22,28,meio
+2019/20,15,Gudja United,10,15,15,3,6,6,18,25,meio
+2019/20,15,Senglea Athletic,11,15,15,3,6,6,17,27,meio
+2019/20,15,Sliema Wanderers,12,14,15,4,2,9,17,20,meio
+2019/20,15,St. Lucia,13,14,15,3,5,7,13,25,meio
+2019/20,15,Tarxien Rainbows,14,1,15,0,1,14,14,48,meio
+2019/20,16,Floriana,1,34,16,10,4,2,28,11,titulo
+2019/20,16,Valletta,2,32,16,9,5,2,27,15,meio
+2019/20,16,Sirens,3,31,16,9,4,3,27,21,meio
+2019/20,16,Hibernians,4,30,16,9,3,4,27,15,meio
+2019/20,16,Gżira United,5,28,16,8,4,4,30,13,meio
+2019/20,16,Balzan,6,22,16,6,4,6,26,23,meio
+2019/20,16,Mosta,7,22,16,7,1,8,23,28,meio
+2019/20,16,Birkirkara,8,21,16,5,6,5,20,17,meio
+2019/20,16,Hamrun Spartans,9,19,16,4,7,5,19,20,meio
+2019/20,16,Sliema Wanderers,10,17,16,5,2,9,19,20,meio
+2019/20,16,St. Lucia,11,17,16,4,5,7,15,26,meio
+2019/20,16,Gudja United,12,15,16,3,6,7,19,27,meio
+2019/20,16,Senglea Athletic,13,15,16,3,6,7,17,28,meio
+2019/20,16,Tarxien Rainbows,14,4,16,1,1,14,17,50,meio
+2019/20,17,Floriana,1,35,17,10,5,2,30,13,titulo
+2019/20,17,Valletta,2,35,17,10,5,2,30,16,meio
+2019/20,17,Hibernians,3,31,17,9,4,4,28,16,meio
+2019/20,17,Sirens,4,31,17,9,4,4,28,23,meio
+2019/20,17,Gżira United,5,29,17,8,5,4,32,15,meio
+2019/20,17,Birkirkara,6,24,17,6,6,5,22,18,meio
+2019/20,17,Balzan,7,22,17,6,4,7,27,26,meio
+2019/20,17,Hamrun Spartans,8,22,17,5,7,5,21,21,meio
+2019/20,17,Mosta,9,22,17,7,1,9,24,30,meio
+2019/20,17,St. Lucia,10,20,17,5,5,7,18,27,meio
+2019/20,17,Gudja United,11,18,17,4,6,7,20,27,meio
+2019/20,17,Sliema Wanderers,12,17,17,5,2,10,19,21,meio
+2019/20,17,Senglea Athletic,13,16,17,3,7,7,18,29,meio
+2019/20,17,Tarxien Rainbows,14,4,17,1,1,15,18,53,meio
+2019/20,18,Floriana,1,35,18,10,5,3,31,15,titulo
+2019/20,18,Valletta,2,35,18,10,5,3,31,20,meio
+2019/20,18,Hibernians,3,34,18,10,4,4,31,17,meio
+2019/20,18,Sirens,4,34,18,10,4,4,30,23,meio
+2019/20,18,Gżira United,5,32,18,9,5,4,35,16,meio
+2019/20,18,Birkirkara,6,27,18,7,6,5,26,19,meio
+2019/20,18,Hamrun Spartans,7,25,18,6,7,5,22,21,meio
+2019/20,18,Balzan,8,22,18,6,4,8,28,29,meio
+2019/20,18,Mosta,9,22,18,7,1,10,25,33,meio
+2019/20,18,Gudja United,10,21,18,5,6,7,22,28,meio
+2019/20,18,Sliema Wanderers,11,20,18,6,2,10,20,21,meio
+2019/20,18,St. Lucia,12,20,18,5,5,8,18,29,meio
+2019/20,18,Senglea Athletic,13,16,18,3,7,8,18,30,meio
+2019/20,18,Tarxien Rainbows,14,4,18,1,1,16,18,54,meio
+2019/20,19,Floriana,1,38,19,11,5,3,35,15,titulo
+2019/20,19,Valletta,2,38,19,11,5,3,32,20,meio
+2019/20,19,Sirens,3,35,19,10,5,4,30,23,meio
+2019/20,19,Hibernians,4,34,19,10,4,5,32,19,meio
+2019/20,19,Gżira United,5,32,19,9,5,5,35,17,meio
+2019/20,19,Birkirkara,6,30,19,8,6,5,28,20,meio
+2019/20,19,Balzan,7,25,19,7,4,8,30,29,meio
+2019/20,19,Hamrun Spartans,8,25,19,6,7,6,23,23,meio
+2019/20,19,Mosta,9,25,19,8,1,10,27,34,meio
+2019/20,19,St. Lucia,10,23,19,6,5,8,23,31,meio
+2019/20,19,Sliema Wanderers,11,21,19,6,3,10,20,21,meio
+2019/20,19,Gudja United,12,21,19,5,6,8,22,30,meio
+2019/20,19,Senglea Athletic,13,16,19,3,7,9,20,35,meio
+2019/20,19,Tarxien Rainbows,14,4,19,1,1,17,18,58,meio
+2019/20,20,Floriana,1,41,20,12,5,3,38,15,titulo
+2019/20,20,Valletta,2,38,20,11,5,4,32,22,meio
+2019/20,20,Hibernians,3,37,20,11,4,5,34,20,meio
+2019/20,20,Sirens,4,35,20,10,5,5,30,26,meio
+2019/20,20,Birkirkara,5,33,20,9,6,5,30,20,meio
+2019/20,20,Gżira United,6,32,20,9,5,6,35,19,meio
+2019/20,20,Balzan,7,28,20,8,4,8,33,29,meio
+2019/20,20,Mosta,8,28,20,9,1,10,29,35,meio
+2019/20,20,Hamrun Spartans,9,25,20,6,7,7,24,25,meio
+2019/20,20,Sliema Wanderers,10,24,20,7,3,10,24,22,meio
+2019/20,20,Gudja United,11,24,20,6,6,8,24,30,meio
+2019/20,20,St. Lucia,12,23,20,6,5,9,24,33,meio
+2019/20,20,Senglea Athletic,13,16,20,3,7,10,21,39,meio
+2019/20,20,Tarxien Rainbows,14,4,20,1,1,18,18,61,meio
+2020/21,1,Hamrun Spartans,1,3,1,1,0,0,5,1,titulo
+2020/21,1,Lija Athletic,2,3,1,1,0,0,4,0,meio
+2020/21,1,Valletta,3,3,1,1,0,0,4,2,meio
+2020/21,1,Sliema Wanderers,4,3,1,1,0,0,3,1,meio
+2020/21,1,Floriana,5,3,1,1,0,0,2,1,meio
+2020/21,1,Balzan,6,3,1,1,0,0,1,0,meio
+2020/21,1,Gudja United,7,1,1,0,1,0,2,2,meio
+2020/21,1,Mosta,8,1,1,0,1,0,2,2,meio
+2020/21,1,St. Lucia,9,1,1,0,1,0,2,2,meio
+2020/21,1,Żejtun Corinthians,10,1,1,0,1,0,2,2,meio
+2020/21,1,Gżira United,11,0,1,0,0,1,1,2,meio
+2020/21,1,Tarxien Rainbows,12,0,1,0,0,1,0,1,meio
+2020/21,1,Birkirkara,13,0,1,0,0,1,2,4,rebaixamento
+2020/21,1,Hibernians,14,0,1,0,0,1,1,3,rebaixamento
+2020/21,1,Sirens,15,0,1,0,0,1,1,5,rebaixamento
+2020/21,1,Senglea Athletic,16,0,1,0,0,1,0,4,rebaixamento
+2020/21,2,Hamrun Spartans,1,6,2,2,0,0,9,2,titulo
+2020/21,2,Valletta,2,6,2,2,0,0,5,2,meio
+2020/21,2,Mosta,3,4,2,1,1,0,5,2,meio
+2020/21,2,Gudja United,4,4,2,1,1,0,4,2,meio
+2020/21,2,Sliema Wanderers,5,4,2,1,1,0,3,1,meio
+2020/21,2,Lija Athletic,6,3,2,1,0,1,4,2,meio
+2020/21,2,Hibernians,7,3,2,1,0,1,4,4,meio
+2020/21,2,Balzan,8,3,2,1,0,1,1,1,meio
+2020/21,2,Floriana,9,3,2,1,0,1,3,4,meio
+2020/21,2,Żejtun Corinthians,10,2,2,0,2,0,3,3,meio
+2020/21,2,Gżira United,11,1,2,0,1,1,2,3,meio
+2020/21,2,Tarxien Rainbows,12,1,2,0,1,1,1,2,meio
+2020/21,2,St. Lucia,13,1,2,0,1,1,3,6,rebaixamento
+2020/21,2,Senglea Athletic,14,1,2,0,1,1,1,5,rebaixamento
+2020/21,2,Sirens,15,1,2,0,1,1,1,5,rebaixamento
+2020/21,2,Birkirkara,16,0,2,0,0,2,2,7,rebaixamento
+2020/21,3,Hamrun Spartans,1,9,3,3,0,0,12,2,titulo
+2020/21,3,Sliema Wanderers,2,7,3,2,1,0,6,2,meio
+2020/21,3,Gudja United,3,7,3,2,1,0,5,2,meio
+2020/21,3,Valletta,4,6,3,2,0,1,6,5,meio
+2020/21,3,Hibernians,5,6,3,2,0,1,5,4,meio
+2020/21,3,Floriana,6,6,3,2,0,1,6,6,meio
+2020/21,3,Mosta,7,5,3,1,2,0,8,5,meio
+2020/21,3,Lija Athletic,8,4,3,1,1,1,4,2,meio
+2020/21,3,Gżira United,9,4,3,1,1,1,5,4,meio
+2020/21,3,Balzan,10,4,3,1,1,1,4,4,meio
+2020/21,3,Żejtun Corinthians,11,2,3,0,2,1,3,4,meio
+2020/21,3,Tarxien Rainbows,12,1,3,0,1,2,1,3,meio
+2020/21,3,St. Lucia,13,1,3,0,1,2,4,9,rebaixamento
+2020/21,3,Sirens,14,1,3,0,1,2,3,8,rebaixamento
+2020/21,3,Birkirkara,15,1,3,0,1,2,2,7,rebaixamento
+2020/21,3,Senglea Athletic,16,1,3,0,1,2,1,8,rebaixamento
+2020/21,4,Hamrun Spartans,1,12,4,4,0,0,13,2,titulo
+2020/21,4,Sliema Wanderers,2,10,4,3,1,0,8,2,meio
+2020/21,4,Gżira United,3,7,4,2,1,1,11,5,meio
+2020/21,4,Gudja United,4,7,4,2,1,1,5,3,meio
+2020/21,4,Valletta,5,7,4,2,1,1,7,6,meio
+2020/21,4,Hibernians,6,7,4,2,1,1,6,5,meio
+2020/21,4,Balzan,7,7,4,2,1,1,5,4,meio
+2020/21,4,Floriana,8,6,4,2,0,2,7,8,meio
+2020/21,4,Żejtun Corinthians,9,5,4,1,2,1,6,6,meio
+2020/21,4,Mosta,10,5,4,1,2,1,9,11,meio
+2020/21,4,Lija Athletic,11,4,4,1,1,2,4,3,meio
+2020/21,4,St. Lucia,12,4,4,1,1,2,6,10,meio
+2020/21,4,Tarxien Rainbows,13,2,4,0,2,2,3,5,rebaixamento
+2020/21,4,Sirens,14,2,4,0,2,2,5,10,rebaixamento
+2020/21,4,Birkirkara,15,1,4,0,1,3,4,10,rebaixamento
+2020/21,4,Senglea Athletic,16,1,4,0,1,3,1,10,rebaixamento
+2020/21,5,Hamrun Spartans,1,12,5,4,0,1,13,4,titulo
+2020/21,5,Gżira United,2,10,5,3,1,1,14,5,meio
+2020/21,5,Sliema Wanderers,3,10,5,3,1,1,9,4,meio
+2020/21,5,Gudja United,4,10,5,3,1,1,7,4,meio
+2020/21,5,Hibernians,5,10,5,3,1,1,9,7,meio
+2020/21,5,Floriana,6,9,5,3,0,2,8,8,meio
+2020/21,5,Valletta,7,8,5,2,2,1,8,7,meio
+2020/21,5,Balzan,8,8,5,2,2,1,5,4,meio
+2020/21,5,St. Lucia,9,7,5,2,1,2,8,10,meio
+2020/21,5,Żejtun Corinthians,10,6,5,1,3,1,6,6,meio
+2020/21,5,Mosta,11,5,5,1,2,2,11,14,meio
+2020/21,5,Lija Athletic,12,4,5,1,1,3,4,6,meio
+2020/21,5,Birkirkara,13,4,5,1,1,3,6,10,rebaixamento
+2020/21,5,Sirens,14,3,5,0,3,2,6,11,rebaixamento
+2020/21,5,Tarxien Rainbows,15,2,5,0,2,3,3,7,rebaixamento
+2020/21,5,Senglea Athletic,16,1,5,0,1,4,1,11,rebaixamento
+2020/21,6,Gżira United,1,13,6,4,1,1,16,6,titulo
+2020/21,6,Hibernians,2,13,6,4,1,1,17,8,meio
+2020/21,6,Hamrun Spartans,3,13,6,4,1,1,15,6,meio
+2020/21,6,Sliema Wanderers,4,13,6,4,1,1,11,5,meio
+2020/21,6,Floriana,5,12,6,4,0,2,10,9,meio
+2020/21,6,Gudja United,6,10,6,3,1,2,8,6,meio
+2020/21,6,Valletta,7,9,6,2,3,1,9,8,meio
+2020/21,6,Balzan,8,9,6,2,3,1,7,6,meio
+2020/21,6,St. Lucia,9,8,6,2,2,2,9,11,meio
+2020/21,6,Żejtun Corinthians,10,6,6,1,3,2,7,8,meio
+2020/21,6,Mosta,11,6,6,1,3,2,13,16,meio
+2020/21,6,Tarxien Rainbows,12,5,6,1,2,3,8,7,meio
+2020/21,6,Sirens,13,4,6,0,4,2,8,13,rebaixamento
+2020/21,6,Birkirkara,14,4,6,1,1,4,7,12,rebaixamento
+2020/21,6,Lija Athletic,15,4,6,1,1,4,5,14,rebaixamento
+2020/21,6,Senglea Athletic,16,1,6,0,1,5,1,16,rebaixamento
+2020/21,7,Hibernians,1,16,7,5,1,1,20,10,titulo
+2020/21,7,Sliema Wanderers,2,16,7,5,1,1,14,6,meio
+2020/21,7,Gżira United,3,14,7,4,2,1,18,8,meio
+2020/21,7,Hamrun Spartans,4,14,7,4,2,1,17,8,meio
+2020/21,7,Gudja United,5,13,7,4,1,2,13,6,meio
+2020/21,7,Valletta,6,12,7,3,3,1,11,9,meio
+2020/21,7,Floriana,7,12,7,4,0,3,12,14,meio
+2020/21,7,Balzan,8,9,7,2,3,2,8,9,meio
+2020/21,7,Mosta,9,9,7,2,3,2,14,16,meio
+2020/21,7,St. Lucia,10,8,7,2,2,3,9,12,meio
+2020/21,7,Birkirkara,11,7,7,2,1,4,12,14,meio
+2020/21,7,Sirens,12,7,7,1,4,2,10,13,meio
+2020/21,7,Żejtun Corinthians,13,6,7,1,3,3,9,11,rebaixamento
+2020/21,7,Tarxien Rainbows,14,5,7,1,2,4,8,12,rebaixamento
+2020/21,7,Lija Athletic,15,4,7,1,1,5,5,16,rebaixamento
+2020/21,7,Senglea Athletic,16,1,7,0,1,6,2,18,rebaixamento
+2020/21,8,Gżira United,1,17,8,5,2,1,21,10,titulo
+2020/21,8,Hibernians,2,17,8,5,2,1,22,12,meio
+2020/21,8,Sliema Wanderers,3,16,8,5,1,2,16,9,meio
+2020/21,8,Hamrun Spartans,4,15,8,4,3,1,19,10,meio
+2020/21,8,Gudja United,5,14,8,4,2,2,13,6,meio
+2020/21,8,Valletta,6,13,8,3,4,1,11,9,meio
+2020/21,8,Floriana,7,13,8,4,1,3,12,14,meio
+2020/21,8,Mosta,8,12,8,3,3,2,17,17,meio
+2020/21,8,St. Lucia,9,11,8,3,2,3,12,14,meio
+2020/21,8,Birkirkara,10,10,8,3,1,4,15,14,meio
+2020/21,8,Balzan,11,10,8,2,4,2,8,9,meio
+2020/21,8,Żejtun Corinthians,12,9,8,2,3,3,13,11,meio
+2020/21,8,Sirens,13,7,8,1,4,3,10,17,rebaixamento
+2020/21,8,Tarxien Rainbows,14,5,8,1,2,5,8,15,rebaixamento
+2020/21,8,Lija Athletic,15,4,8,1,1,6,7,19,rebaixamento
+2020/21,8,Senglea Athletic,16,1,8,0,1,7,3,21,rebaixamento
+2020/21,9,Sliema Wanderers,1,19,9,6,1,2,20,10,titulo
+2020/21,9,Hamrun Spartans,2,18,9,5,3,1,23,10,meio
+2020/21,9,Gżira United,3,18,9,5,3,1,23,12,meio
+2020/21,9,Hibernians,4,17,9,5,2,2,23,14,meio
+2020/21,9,Mosta,5,15,9,4,3,2,19,17,meio
+2020/21,9,Gudja United,6,14,9,4,2,3,13,9,meio
+2020/21,9,Birkirkara,7,13,9,4,1,4,18,14,meio
+2020/21,9,Valletta,8,13,9,3,4,2,12,12,meio
+2020/21,9,Floriana,9,13,9,4,1,4,12,16,meio
+2020/21,9,St. Lucia,10,12,9,3,3,3,14,16,meio
+2020/21,9,Balzan,11,11,9,2,5,2,9,10,meio
+2020/21,9,Sirens,12,10,9,2,4,3,12,18,meio
+2020/21,9,Żejtun Corinthians,13,9,9,2,3,4,13,15,rebaixamento
+2020/21,9,Tarxien Rainbows,14,8,9,2,2,5,11,16,rebaixamento
+2020/21,9,Lija Athletic,15,4,9,1,1,7,8,23,rebaixamento
+2020/21,9,Senglea Athletic,16,2,9,0,2,7,4,22,rebaixamento
+2020/21,10,Sliema Wanderers,1,22,10,7,1,2,24,12,titulo
+2020/21,10,Hibernians,2,20,10,6,2,2,26,14,meio
+2020/21,10,Hamrun Spartans,3,19,10,5,4,1,25,12,meio
+2020/21,10,Gżira United,4,18,10,5,3,2,23,13,meio
+2020/21,10,Mosta,5,18,10,5,3,2,20,17,meio
+2020/21,10,Gudja United,6,17,10,5,2,3,16,11,meio
+2020/21,10,Birkirkara,7,16,10,5,1,4,20,15,meio
+2020/21,10,Floriana,8,16,10,5,1,4,15,16,meio
+2020/21,10,Valletta,9,13,10,3,4,3,12,15,meio
+2020/21,10,Sirens,10,13,10,3,4,3,13,18,meio
+2020/21,10,St. Lucia,11,12,10,3,3,4,14,19,meio
+2020/21,10,Balzan,12,11,10,2,5,3,11,13,meio
+2020/21,10,Żejtun Corinthians,13,9,10,2,3,5,15,19,rebaixamento
+2020/21,10,Tarxien Rainbows,14,8,10,2,2,6,11,17,rebaixamento
+2020/21,10,Lija Athletic,15,5,10,1,2,7,10,25,rebaixamento
+2020/21,10,Senglea Athletic,16,2,10,0,2,8,5,24,rebaixamento
+2020/21,11,Hibernians,1,23,11,7,2,2,27,14,titulo
+2020/21,11,Hamrun Spartans,2,22,11,6,4,1,27,12,meio
+2020/21,11,Sliema Wanderers,3,22,11,7,1,3,24,14,meio
+2020/21,11,Gudja United,4,20,11,6,2,3,18,11,meio
+2020/21,11,Mosta,5,19,11,5,4,2,22,19,meio
+2020/21,11,Gżira United,6,18,11,5,3,3,23,14,meio
+2020/21,11,Birkirkara,7,17,11,5,2,4,22,17,meio
+2020/21,11,Floriana,8,17,11,5,2,4,17,18,meio
+2020/21,11,St. Lucia,9,15,11,4,3,4,16,19,meio
+2020/21,11,Valletta,10,14,11,3,5,3,14,17,meio
+2020/21,11,Sirens,11,13,11,3,4,4,13,20,meio
+2020/21,11,Żejtun Corinthians,12,12,11,3,3,5,17,19,meio
+2020/21,11,Balzan,13,12,11,2,6,3,13,15,rebaixamento
+2020/21,11,Tarxien Rainbows,14,9,11,2,3,6,13,19,rebaixamento
+2020/21,11,Lija Athletic,15,5,11,1,2,8,10,27,rebaixamento
+2020/21,11,Senglea Athletic,16,2,11,0,2,9,5,26,rebaixamento
+2020/21,12,Hamrun Spartans,1,25,12,7,4,1,32,12,titulo
+2020/21,12,Sliema Wanderers,2,25,12,8,1,3,25,14,meio
+2020/21,12,Hibernians,3,23,12,7,2,3,27,15,meio
+2020/21,12,Gżira United,4,21,12,6,3,3,25,14,meio
+2020/21,12,Birkirkara,5,20,12,6,2,4,23,17,meio
+2020/21,12,Gudja United,6,20,12,6,2,4,19,14,meio
+2020/21,12,Mosta,7,20,12,5,5,2,23,20,meio
+2020/21,12,St. Lucia,8,18,12,5,3,4,20,20,meio
+2020/21,12,Floriana,9,17,12,5,2,5,17,19,meio
+2020/21,12,Valletta,10,17,12,4,5,3,16,18,meio
+2020/21,12,Sirens,11,16,12,4,4,4,16,21,meio
+2020/21,12,Żejtun Corinthians,12,12,12,3,3,6,18,21,meio
+2020/21,12,Balzan,13,12,12,2,6,4,13,17,rebaixamento
+2020/21,12,Tarxien Rainbows,14,9,12,2,3,7,13,24,rebaixamento
+2020/21,12,Lija Athletic,15,6,12,1,3,8,11,28,rebaixamento
+2020/21,12,Senglea Athletic,16,2,12,0,2,10,6,30,rebaixamento
+2020/21,13,Hamrun Spartans,1,28,13,8,4,1,35,13,titulo
+2020/21,13,Sliema Wanderers,2,28,13,9,1,3,27,15,meio
+2020/21,13,Hibernians,3,26,13,8,2,3,29,16,meio
+2020/21,13,Mosta,4,23,13,6,5,2,26,20,meio
+2020/21,13,Gżira United,5,22,13,6,4,3,26,15,meio
+2020/21,13,Birkirkara,6,21,13,6,3,4,24,18,meio
+2020/21,13,St. Lucia,7,21,13,6,3,4,23,22,meio
+2020/21,13,Gudja United,8,20,13,6,2,5,21,17,meio
+2020/21,13,Valletta,9,20,13,5,5,3,18,19,meio
+2020/21,13,Sirens,10,19,13,5,4,4,17,21,meio
+2020/21,13,Floriana,11,17,13,5,2,6,18,22,meio
+2020/21,13,Balzan,12,12,13,2,6,5,14,19,meio
+2020/21,13,Żejtun Corinthians,13,12,13,3,3,7,18,24,rebaixamento
+2020/21,13,Tarxien Rainbows,14,9,13,2,3,8,14,26,rebaixamento
+2020/21,13,Lija Athletic,15,6,13,1,3,9,12,30,rebaixamento
+2020/21,13,Senglea Athletic,16,2,13,0,2,11,6,31,rebaixamento
+2020/21,14,Hamrun Spartans,1,31,14,9,4,1,38,13,titulo
+2020/21,14,Hibernians,2,29,14,9,2,3,33,17,meio
+2020/21,14,Sliema Wanderers,3,28,14,9,1,4,28,18,meio
+2020/21,14,Mosta,4,26,14,7,5,2,29,21,meio
+2020/21,14,Gżira United,5,25,14,7,4,3,30,15,meio
+2020/21,14,Birkirkara,6,24,14,7,3,4,28,20,meio
+2020/21,14,St. Lucia,7,22,14,6,4,4,24,23,meio
+2020/21,14,Gudja United,8,20,14,6,2,6,22,21,meio
+2020/21,14,Valletta,9,20,14,5,5,4,18,22,meio
+2020/21,14,Sirens,10,19,14,5,4,5,19,25,meio
+2020/21,14,Floriana,11,17,14,5,2,7,19,24,meio
+2020/21,14,Żejtun Corinthians,12,15,14,4,3,7,21,25,meio
+2020/21,14,Balzan,13,13,14,2,7,5,15,20,rebaixamento
+2020/21,14,Tarxien Rainbows,14,9,14,2,3,9,15,29,rebaixamento
+2020/21,14,Lija Athletic,15,9,14,2,3,9,14,31,rebaixamento
+2020/21,14,Senglea Athletic,16,2,14,0,2,12,6,35,rebaixamento
+2020/21,15,Hamrun Spartans,1,34,15,10,4,1,41,14,titulo
+2020/21,15,Hibernians,2,32,15,10,2,3,36,17,meio
+2020/21,15,Sliema Wanderers,3,29,15,9,2,4,28,18,meio
+2020/21,15,Gżira United,4,28,15,8,4,3,33,15,meio
+2020/21,15,Mosta,5,26,15,7,5,3,30,24,meio
+2020/21,15,Birkirkara,6,25,15,7,4,4,28,20,meio
+2020/21,15,St. Lucia,7,23,15,6,5,4,24,23,meio
+2020/21,15,Valletta,8,21,15,5,6,4,18,22,meio
+2020/21,15,Gudja United,9,20,15,6,2,7,22,24,meio
+2020/21,15,Sirens,10,19,15,5,4,6,19,26,meio
+2020/21,15,Floriana,11,18,15,5,3,7,19,24,meio
+2020/21,15,Żejtun Corinthians,12,16,15,4,4,7,21,25,meio
+2020/21,15,Balzan,13,16,15,3,7,5,16,20,rebaixamento
+2020/21,15,Lija Athletic,14,12,15,3,3,9,16,31,rebaixamento
+2020/21,15,Tarxien Rainbows,15,9,15,2,3,10,15,31,rebaixamento
+2020/21,15,Senglea Athletic,16,2,15,0,2,13,6,38,rebaixamento
+2020/21,16,Hamrun Spartans,1,37,16,11,4,1,42,14,titulo
+2020/21,16,Hibernians,2,35,16,11,2,3,37,17,meio
+2020/21,16,Gżira United,3,31,16,9,4,3,37,16,meio
+2020/21,16,Sliema Wanderers,4,29,16,9,2,5,28,19,meio
+2020/21,16,Mosta,5,29,16,8,5,3,31,24,meio
+2020/21,16,Birkirkara,6,28,16,8,4,4,30,20,meio
+2020/21,16,St. Lucia,7,24,16,6,6,4,25,24,meio
+2020/21,16,Valletta,8,21,16,5,6,5,18,24,meio
+2020/21,16,Gudja United,9,20,16,6,2,8,22,25,meio
+2020/21,16,Sirens,10,19,16,5,4,7,19,27,meio
+2020/21,16,Floriana,11,18,16,5,3,8,20,28,meio
+2020/21,16,Żejtun Corinthians,12,17,16,4,5,7,22,26,meio
+2020/21,16,Balzan,13,16,16,3,7,6,16,21,rebaixamento
+2020/21,16,Lija Athletic,14,15,16,4,3,9,19,32,rebaixamento
+2020/21,16,Tarxien Rainbows,15,12,16,3,3,10,16,31,rebaixamento
+2020/21,16,Senglea Athletic,16,2,16,0,2,14,7,41,rebaixamento
+2020/21,17,Hamrun Spartans,1,38,17,11,5,1,44,16,titulo
+2020/21,17,Hibernians,2,36,17,11,3,3,38,18,meio
+2020/21,17,Gżira United,3,34,17,10,4,3,39,16,meio
+2020/21,17,Birkirkara,4,31,17,9,4,4,31,20,meio
+2020/21,17,Sliema Wanderers,5,29,17,9,2,6,29,22,meio
+2020/21,17,Mosta,6,29,17,8,5,4,31,25,meio
+2020/21,17,St. Lucia,7,25,17,6,7,4,27,26,meio
+2020/21,17,Valletta,8,24,17,6,6,5,19,24,meio
+2020/21,17,Gudja United,9,23,17,7,2,8,23,25,meio
+2020/21,17,Sirens,10,22,17,6,4,7,22,28,meio
+2020/21,17,Żejtun Corinthians,11,20,17,5,5,7,25,27,meio
+2020/21,17,Floriana,12,19,17,5,4,8,21,29,meio
+2020/21,17,Balzan,13,16,17,3,7,7,16,22,rebaixamento
+2020/21,17,Lija Athletic,14,15,17,4,3,10,19,33,rebaixamento
+2020/21,17,Tarxien Rainbows,15,12,17,3,3,11,16,33,rebaixamento
+2020/21,17,Senglea Athletic,16,2,17,0,2,15,8,44,rebaixamento
+2020/21,18,Hamrun Spartans,1,41,18,12,5,1,45,16,titulo
+2020/21,18,Hibernians,2,39,18,12,3,3,40,18,meio
+2020/21,18,Gżira United,3,37,18,11,4,3,41,16,meio
+2020/21,18,Birkirkara,4,34,18,10,4,4,35,21,meio
+2020/21,18,Sliema Wanderers,5,32,18,10,2,6,30,22,meio
+2020/21,18,Mosta,6,29,18,8,5,5,32,29,meio
+2020/21,18,St. Lucia,7,25,18,6,7,5,27,27,meio
+2020/21,18,Sirens,8,25,18,7,4,7,24,29,meio
+2020/21,18,Valletta,9,24,18,6,6,6,19,26,meio
+2020/21,18,Żejtun Corinthians,10,23,18,6,5,7,26,27,meio
+2020/21,18,Gudja United,11,23,18,7,2,9,23,26,meio
+2020/21,18,Balzan,12,19,18,4,7,7,20,23,meio
+2020/21,18,Floriana,13,19,18,5,4,9,22,31,rebaixamento
+2020/21,18,Lija Athletic,14,15,18,4,3,11,20,37,rebaixamento
+2020/21,18,Tarxien Rainbows,15,12,18,3,3,12,16,35,rebaixamento
+2020/21,18,Senglea Athletic,16,2,18,0,2,16,8,45,rebaixamento
+2020/21,19,Hamrun Spartans,1,44,19,13,5,1,48,17,titulo
+2020/21,19,Hibernians,2,42,19,13,3,3,44,19,meio
+2020/21,19,Gżira United,3,40,19,12,4,3,43,17,meio
+2020/21,19,Birkirkara,4,37,19,11,4,4,38,21,meio
+2020/21,19,Sliema Wanderers,5,35,19,11,2,6,33,23,meio
+2020/21,19,Mosta,6,29,19,8,5,6,33,31,meio
+2020/21,19,St. Lucia,7,26,19,6,8,5,28,28,meio
+2020/21,19,Sirens,8,25,19,7,4,8,25,32,meio
+2020/21,19,Valletta,9,24,19,6,6,7,20,30,meio
+2020/21,19,Żejtun Corinthians,10,23,19,6,5,8,26,30,meio
+2020/21,19,Gudja United,11,23,19,7,2,10,24,29,meio
+2020/21,19,Balzan,12,20,19,4,8,7,21,24,meio
+2020/21,19,Floriana,13,20,19,5,5,9,23,32,rebaixamento
+2020/21,19,Lija Athletic,14,16,19,4,4,11,21,38,rebaixamento
+2020/21,19,Tarxien Rainbows,15,15,19,4,3,12,19,36,rebaixamento
+2020/21,19,Senglea Athletic,16,2,19,0,2,17,9,48,rebaixamento
+2020/21,20,Hamrun Spartans,1,47,20,14,5,1,50,17,titulo
+2020/21,20,Hibernians,2,45,20,14,3,3,46,19,meio
+2020/21,20,Gżira United,3,43,20,13,4,3,44,17,meio
+2020/21,20,Birkirkara,4,37,20,11,4,5,38,23,meio
+2020/21,20,Sliema Wanderers,5,36,20,11,3,6,34,24,meio
+2020/21,20,St. Lucia,6,29,20,7,8,5,35,28,meio
+2020/21,20,Mosta,7,29,20,8,5,7,33,33,meio
+2020/21,20,Valletta,8,27,20,7,6,7,21,30,meio
+2020/21,20,Sirens,9,25,20,7,4,9,25,33,meio
+2020/21,20,Gudja United,10,24,20,7,3,10,25,30,meio
+2020/21,20,Balzan,11,23,20,5,8,7,24,25,meio
+2020/21,20,Żejtun Corinthians,12,23,20,6,5,9,27,33,meio
+2020/21,20,Floriana,13,23,20,6,5,9,25,32,rebaixamento
+2020/21,20,Lija Athletic,14,16,20,4,4,12,21,39,rebaixamento
+2020/21,20,Tarxien Rainbows,15,15,20,4,3,13,19,43,rebaixamento
+2020/21,20,Senglea Athletic,16,2,20,0,2,18,9,50,rebaixamento
+2020/21,21,Hamrun Spartans,1,50,21,15,5,1,53,19,titulo
+2020/21,21,Hibernians,2,48,21,15,3,3,51,19,meio
+2020/21,21,Gżira United,3,46,21,14,4,3,48,17,meio
+2020/21,21,Birkirkara,4,38,21,11,5,5,40,25,meio
+2020/21,21,Sliema Wanderers,5,37,21,11,4,6,36,26,meio
+2020/21,21,Mosta,6,30,21,8,6,7,33,33,meio
+2020/21,21,Valletta,7,30,21,8,6,7,22,30,meio
+2020/21,21,St. Lucia,8,29,21,7,8,6,35,29,meio
+2020/21,21,Floriana,9,26,21,7,5,9,26,32,meio
+2020/21,21,Sirens,10,26,21,7,5,9,25,33,meio
+2020/21,21,Gudja United,11,24,21,7,3,11,25,31,meio
+2020/21,21,Balzan,12,23,21,5,8,8,26,28,meio
+2020/21,21,Żejtun Corinthians,13,23,21,6,5,10,27,37,rebaixamento
+2020/21,21,Tarxien Rainbows,14,18,21,5,3,13,23,45,rebaixamento
+2020/21,21,Lija Athletic,15,16,21,4,4,13,21,44,rebaixamento
+2020/21,21,Senglea Athletic,16,2,21,0,2,19,11,54,rebaixamento
+2020/21,22,Hamrun Spartans,1,53,22,16,5,1,55,20,titulo
+2020/21,22,Hibernians,2,51,22,16,3,3,53,19,meio
+2020/21,22,Gżira United,3,46,22,14,4,4,49,19,meio
+2020/21,22,Birkirkara,4,41,22,12,5,5,42,25,meio
+2020/21,22,Sliema Wanderers,5,37,22,11,4,7,37,31,meio
+2020/21,22,Mosta,6,33,22,9,6,7,36,35,meio
+2020/21,22,Valletta,7,33,22,9,6,7,25,31,meio
+2020/21,22,St. Lucia,8,29,22,7,8,7,37,32,meio
+2020/21,22,Sirens,9,27,22,7,6,9,26,34,meio
+2020/21,22,Balzan,10,26,22,6,8,8,31,29,meio
+2020/21,22,Floriana,11,26,22,7,5,10,26,34,meio
+2020/21,22,Gudja United,12,24,22,7,3,12,25,33,meio
+2020/21,22,Żejtun Corinthians,13,23,22,6,5,11,27,39,rebaixamento
+2020/21,22,Tarxien Rainbows,14,21,22,6,3,13,25,45,rebaixamento
+2020/21,22,Lija Athletic,15,17,22,4,5,13,22,45,rebaixamento
+2020/21,22,Senglea Athletic,16,2,22,0,2,20,12,57,rebaixamento
+2020/21,23,Hamrun Spartans,1,56,23,17,5,1,56,20,titulo
+2020/21,23,Hibernians,2,51,23,16,3,4,53,20,meio
+2020/21,23,Gżira United,3,46,23,14,4,5,49,21,meio
+2020/21,23,Birkirkara,4,44,23,13,5,5,45,25,meio
+2020/21,23,Sliema Wanderers,5,40,23,12,4,7,39,31,meio
+2020/21,23,Mosta,6,36,23,10,6,7,41,36,meio
+2020/21,23,Valletta,7,33,23,9,6,8,27,35,meio
+2020/21,23,St. Lucia,8,29,23,7,8,8,38,35,meio
+2020/21,23,Sirens,9,28,23,7,7,9,27,35,meio
+2020/21,23,Balzan,10,27,23,6,9,8,31,29,meio
+2020/21,23,Gudja United,11,27,23,8,3,12,29,35,meio
+2020/21,23,Floriana,12,27,23,7,6,10,26,34,meio
+2020/21,23,Żejtun Corinthians,13,24,23,6,6,11,28,40,rebaixamento
+2020/21,23,Tarxien Rainbows,14,21,23,6,3,14,25,48,rebaixamento
+2020/21,23,Lija Athletic,15,20,23,5,5,13,25,46,rebaixamento
+2020/21,23,Senglea Athletic,16,2,23,0,2,21,13,62,rebaixamento
+2022/23,1,Balzan,1,3,1,1,0,0,3,1,titulo
+2022/23,1,Gżira United,2,3,1,1,0,0,3,1,meio
+2022/23,1,Birkirkara,3,3,1,1,0,0,2,0,meio
+2022/23,1,Floriana,4,3,1,1,0,0,2,0,meio
+2022/23,1,Gudja United,5,3,1,1,0,0,2,1,meio
+2022/23,1,Hamrun Spartans,6,3,1,1,0,0,1,0,meio
+2022/23,1,Hibernians,7,1,1,0,1,0,1,1,meio
+2022/23,1,Valletta,8,1,1,0,1,0,1,1,meio
+2022/23,1,Mosta,9,0,1,0,0,1,1,2,meio
+2022/23,1,Marsaxlokk,10,0,1,0,0,1,0,1,meio
+2022/23,1,St. Lucia,11,0,1,0,0,1,1,3,meio
+2022/23,1,Żebbuġ Rangers,12,0,1,0,0,1,1,3,meio
+2022/23,1,Pietà Hotspurs,13,0,1,0,0,1,0,2,rebaixamento
+2022/23,1,Sirens,14,0,1,0,0,1,0,2,rebaixamento
+2022/23,2,Balzan,1,6,2,2,0,0,5,1,titulo
+2022/23,2,Hamrun Spartans,2,6,2,2,0,0,5,1,meio
+2022/23,2,Birkirkara,3,6,2,2,0,0,4,1,meio
+2022/23,2,Gżira United,4,4,2,1,1,0,6,4,meio
+2022/23,2,Gudja United,5,4,2,1,1,0,5,4,meio
+2022/23,2,Valletta,6,4,2,1,1,0,7,1,meio
+2022/23,2,Floriana,7,4,2,1,1,0,4,2,meio
+2022/23,2,Mosta,8,3,2,1,0,1,5,3,meio
+2022/23,2,Sirens,9,1,2,0,1,1,2,4,meio
+2022/23,2,Hibernians,10,1,2,0,1,1,2,5,meio
+2022/23,2,Żebbuġ Rangers,11,0,2,0,0,2,2,5,meio
+2022/23,2,Marsaxlokk,12,0,2,0,0,2,1,5,meio
+2022/23,2,St. Lucia,13,0,2,0,0,2,1,5,rebaixamento
+2022/23,2,Pietà Hotspurs,14,0,2,0,0,2,0,8,rebaixamento
+2022/23,3,Hamrun Spartans,1,9,3,3,0,0,7,1,titulo
+2022/23,3,Birkirkara,2,9,3,3,0,0,5,1,meio
+2022/23,3,Gudja United,3,7,3,2,1,0,6,4,meio
+2022/23,3,Balzan,4,6,3,2,0,1,5,2,meio
+2022/23,3,Valletta,5,5,3,1,2,0,7,1,meio
+2022/23,3,Gżira United,6,5,3,1,2,0,6,4,meio
+2022/23,3,Hibernians,7,4,3,1,1,1,7,5,meio
+2022/23,3,Floriana,8,4,3,1,1,1,4,3,meio
+2022/23,3,Żebbuġ Rangers,9,3,3,1,0,2,4,5,meio
+2022/23,3,Mosta,10,3,3,1,0,2,5,8,meio
+2022/23,3,Sirens,11,2,3,0,2,1,2,4,meio
+2022/23,3,Marsaxlokk,12,1,3,0,1,2,1,5,meio
+2022/23,3,St. Lucia,13,0,3,0,0,3,1,7,rebaixamento
+2022/23,3,Pietà Hotspurs,14,0,3,0,0,3,0,10,rebaixamento
+2022/23,4,Birkirkara,1,12,4,4,0,0,9,1,titulo
+2022/23,4,Hamrun Spartans,2,12,4,4,0,0,9,1,meio
+2022/23,4,Gudja United,3,10,4,3,1,0,8,5,meio
+2022/23,4,Balzan,4,9,4,3,0,1,7,3,meio
+2022/23,4,Gżira United,5,8,4,2,2,0,8,5,meio
+2022/23,4,Floriana,6,7,4,2,1,1,5,3,meio
+2022/23,4,Mosta,7,6,4,2,0,2,9,9,meio
+2022/23,4,Valletta,8,5,4,1,2,1,7,2,meio
+2022/23,4,Hibernians,9,4,4,1,1,2,8,7,meio
+2022/23,4,Żebbuġ Rangers,10,3,4,1,0,3,5,7,meio
+2022/23,4,Sirens,11,2,4,0,2,2,2,6,meio
+2022/23,4,Marsaxlokk,12,1,4,0,1,3,2,7,meio
+2022/23,4,St. Lucia,13,0,4,0,0,4,1,11,rebaixamento
+2022/23,4,Pietà Hotspurs,14,0,4,0,0,4,1,14,rebaixamento
+2022/23,5,Birkirkara,1,15,5,5,0,0,12,1,titulo
+2022/23,5,Hamrun Spartans,2,15,5,5,0,0,11,1,meio
+2022/23,5,Gudja United,3,13,5,4,1,0,11,6,meio
+2022/23,5,Gżira United,4,11,5,3,2,0,12,5,meio
+2022/23,5,Balzan,5,9,5,3,0,2,7,5,meio
+2022/23,5,Hibernians,6,7,5,2,1,2,10,7,meio
+2022/23,5,Floriana,7,7,5,2,1,2,5,5,meio
+2022/23,5,Mosta,8,7,5,2,1,2,10,10,meio
+2022/23,5,Valletta,9,5,5,1,2,2,7,5,meio
+2022/23,5,Marsaxlokk,10,4,5,1,1,3,5,7,meio
+2022/23,5,Sirens,11,3,5,0,3,2,3,7,meio
+2022/23,5,Żebbuġ Rangers,12,3,5,1,0,4,5,10,meio
+2022/23,5,St. Lucia,13,0,5,0,0,5,2,14,rebaixamento
+2022/23,5,Pietà Hotspurs,14,0,5,0,0,5,1,18,rebaixamento
+2022/23,6,Hamrun Spartans,1,18,6,6,0,0,12,1,titulo
+2022/23,6,Birkirkara,2,16,6,5,1,0,13,2,meio
+2022/23,6,Gżira United,3,14,6,4,2,0,15,5,meio
+2022/23,6,Gudja United,4,14,6,4,2,0,12,7,meio
+2022/23,6,Balzan,5,12,6,4,0,2,10,7,meio
+2022/23,6,Hibernians,6,10,6,3,1,2,11,7,meio
+2022/23,6,Mosta,7,8,6,2,2,2,11,11,meio
+2022/23,6,Floriana,8,8,6,2,2,2,6,6,meio
+2022/23,6,Valletta,9,5,6,1,2,3,7,6,meio
+2022/23,6,Marsaxlokk,10,5,6,1,2,3,7,9,meio
+2022/23,6,Żebbuġ Rangers,11,3,6,1,0,5,5,11,meio
+2022/23,6,Sirens,12,3,6,0,3,3,3,10,meio
+2022/23,6,St. Lucia,13,1,6,0,1,5,4,16,rebaixamento
+2022/23,6,Pietà Hotspurs,14,0,6,0,0,6,3,21,rebaixamento
+2022/23,7,Hamrun Spartans,1,19,7,6,1,0,12,1,titulo
+2022/23,7,Gżira United,2,17,7,5,2,0,16,5,meio
+2022/23,7,Birkirkara,3,17,7,5,2,0,13,2,meio
+2022/23,7,Gudja United,4,14,7,4,2,1,13,9,meio
+2022/23,7,Hibernians,5,13,7,4,1,2,14,9,meio
+2022/23,7,Balzan,6,13,7,4,1,2,10,7,meio
+2022/23,7,Mosta,7,11,7,3,2,2,14,12,meio
+2022/23,7,Marsaxlokk,8,8,7,2,2,3,9,10,meio
+2022/23,7,Floriana,9,8,7,2,2,3,6,7,meio
+2022/23,7,Valletta,10,5,7,1,2,4,8,9,meio
+2022/23,7,Sirens,11,4,7,0,4,3,3,10,meio
+2022/23,7,Pietà Hotspurs,12,3,7,1,0,6,4,21,meio
+2022/23,7,Żebbuġ Rangers,13,3,7,1,0,6,5,12,rebaixamento
+2022/23,7,St. Lucia,14,1,7,0,1,6,6,19,rebaixamento
+2022/23,8,Hamrun Spartans,1,22,8,7,1,0,14,2,titulo
+2022/23,8,Gżira United,2,18,8,5,3,0,16,5,meio
+2022/23,8,Birkirkara,3,17,8,5,2,1,13,3,meio
+2022/23,8,Hibernians,4,16,8,5,1,2,16,10,meio
+2022/23,8,Gudja United,5,14,8,4,2,2,14,11,meio
+2022/23,8,Balzan,6,14,8,4,2,2,10,7,meio
+2022/23,8,Mosta,7,11,8,3,2,3,15,14,meio
+2022/23,8,Marsaxlokk,8,11,8,3,2,3,10,10,meio
+2022/23,8,Floriana,9,9,8,2,3,3,6,7,meio
+2022/23,8,Valletta,10,6,8,1,3,4,8,9,meio
+2022/23,8,Sirens,11,5,8,0,5,3,6,13,meio
+2022/23,8,Żebbuġ Rangers,12,4,8,1,1,6,8,15,meio
+2022/23,8,St. Lucia,13,4,8,1,1,6,8,20,rebaixamento
+2022/23,8,Pietà Hotspurs,14,3,8,1,0,7,5,23,rebaixamento
+2022/23,9,Hamrun Spartans,1,25,9,8,1,0,16,3,titulo
+2022/23,9,Gżira United,2,18,9,5,3,1,17,7,meio
+2022/23,9,Hibernians,3,17,9,5,2,2,17,11,meio
+2022/23,9,Birkirkara,4,17,9,5,2,2,14,5,meio
+2022/23,9,Gudja United,5,17,9,5,2,2,15,11,meio
+2022/23,9,Mosta,6,14,9,4,2,3,17,15,meio
+2022/23,9,Balzan,7,14,9,4,2,3,11,10,meio
+2022/23,9,Marsaxlokk,8,12,9,3,3,3,11,11,meio
+2022/23,9,Floriana,9,12,9,3,3,3,7,7,meio
+2022/23,9,Valletta,10,9,9,2,3,4,11,10,meio
+2022/23,9,Sirens,11,6,9,0,6,3,6,13,meio
+2022/23,9,St. Lucia,12,5,9,1,2,6,8,20,meio
+2022/23,9,Żebbuġ Rangers,13,4,9,1,1,7,8,16,rebaixamento
+2022/23,9,Pietà Hotspurs,14,3,9,1,0,8,5,24,rebaixamento
+2022/23,10,Hamrun Spartans,1,28,10,9,1,0,17,3,titulo
+2022/23,10,Gżira United,2,21,10,6,3,1,19,7,meio
+2022/23,10,Birkirkara,3,18,10,5,3,2,15,6,meio
+2022/23,10,Hibernians,4,18,10,5,3,2,18,12,meio
+2022/23,10,Gudja United,5,17,10,5,2,3,15,13,meio
+2022/23,10,Floriana,6,15,10,4,3,3,8,7,meio
+2022/23,10,Mosta,7,14,10,4,2,4,17,17,meio
+2022/23,10,Balzan,8,14,10,4,2,4,11,11,meio
+2022/23,10,Marsaxlokk,9,13,10,3,4,3,12,12,meio
+2022/23,10,Valletta,10,12,10,3,3,4,14,10,meio
+2022/23,10,Sirens,11,9,10,1,6,3,8,13,meio
+2022/23,10,St. Lucia,12,5,10,1,2,7,8,21,meio
+2022/23,10,Pietà Hotspurs,13,4,10,1,1,8,6,25,rebaixamento
+2022/23,10,Żebbuġ Rangers,14,4,10,1,1,8,8,19,rebaixamento
+2022/23,11,Hamrun Spartans,1,28,11,9,1,1,19,7,titulo
+2022/23,11,Gżira United,2,22,11,6,4,1,20,8,meio
+2022/23,11,Hibernians,3,21,11,6,3,2,20,13,meio
+2022/23,11,Birkirkara,4,19,11,5,4,2,16,7,meio
+2022/23,11,Floriana,5,18,11,5,3,3,11,7,meio
+2022/23,11,Gudja United,6,17,11,5,2,4,15,16,meio
+2022/23,11,Mosta,7,17,11,5,2,4,19,18,meio
+2022/23,11,Valletta,8,15,11,4,3,4,16,10,meio
+2022/23,11,Balzan,9,14,11,4,2,5,12,13,meio
+2022/23,11,Marsaxlokk,10,13,11,3,4,4,13,14,meio
+2022/23,11,Sirens,11,12,11,2,6,3,10,14,meio
+2022/23,11,Żebbuġ Rangers,12,7,11,2,1,8,12,21,meio
+2022/23,11,St. Lucia,13,5,11,1,2,8,8,23,rebaixamento
+2022/23,11,Pietà Hotspurs,14,4,11,1,1,9,7,27,rebaixamento
+2022/23,12,Hamrun Spartans,1,31,12,10,1,1,21,7,titulo
+2022/23,12,Hibernians,2,24,12,7,3,2,21,13,meio
+2022/23,12,Birkirkara,3,22,12,6,4,2,21,8,meio
+2022/23,12,Gżira United,4,22,12,6,4,2,20,9,meio
+2022/23,12,Gudja United,5,20,12,6,2,4,16,16,meio
+2022/23,12,Mosta,6,20,12,6,2,4,21,18,meio
+2022/23,12,Floriana,7,19,12,5,4,3,12,8,meio
+2022/23,12,Balzan,8,17,12,5,2,5,13,13,meio
+2022/23,12,Valletta,9,15,12,4,3,5,16,11,meio
+2022/23,12,Marsaxlokk,10,14,12,3,5,4,14,15,meio
+2022/23,12,Sirens,11,12,12,2,6,4,10,15,meio
+2022/23,12,Żebbuġ Rangers,12,7,12,2,1,9,12,23,meio
+2022/23,12,St. Lucia,13,5,12,1,2,9,8,25,rebaixamento
+2022/23,12,Pietà Hotspurs,14,4,12,1,1,10,8,32,rebaixamento
+2022/23,13,Hamrun Spartans,1,34,13,11,1,1,22,7,titulo
+2022/23,13,Hibernians,2,27,13,8,3,2,22,13,meio
+2022/23,13,Birkirkara,3,25,13,7,4,2,23,9,meio
+2022/23,13,Gżira United,4,25,13,7,4,2,22,9,meio
+2022/23,13,Mosta,5,23,13,7,2,4,23,19,meio
+2022/23,13,Gudja United,6,20,13,6,2,5,16,17,meio
+2022/23,13,Floriana,7,19,13,5,4,4,12,9,meio
+2022/23,13,Valletta,8,18,13,5,3,5,18,12,meio
+2022/23,13,Balzan,9,17,13,5,2,6,14,15,meio
+2022/23,13,Sirens,10,15,13,3,6,4,11,15,meio
+2022/23,13,Marsaxlokk,11,14,13,3,5,5,15,17,meio
+2022/23,13,Żebbuġ Rangers,12,7,13,2,1,10,12,25,meio
+2022/23,13,St. Lucia,13,5,13,1,2,10,9,27,rebaixamento
+2022/23,13,Pietà Hotspurs,14,4,13,1,1,11,8,33,rebaixamento
+2022/23,14,Hamrun Spartans,1,37,14,12,1,1,23,7,titulo
+2022/23,14,Gżira United,2,28,14,8,4,2,23,9,meio
+2022/23,14,Hibernians,3,27,14,8,3,3,22,17,meio
+2022/23,14,Birkirkara,4,25,14,7,4,3,23,10,meio
+2022/23,14,Gudja United,5,23,14,7,2,5,18,18,meio
+2022/23,14,Mosta,6,23,14,7,2,5,24,21,meio
+2022/23,14,Floriana,7,22,14,6,4,4,15,10,meio
+2022/23,14,Valletta,8,21,14,6,3,5,22,12,meio
+2022/23,14,Balzan,9,20,14,6,2,6,17,17,meio
+2022/23,14,Sirens,10,18,14,4,6,4,12,15,meio
+2022/23,14,Marsaxlokk,11,14,14,3,5,6,15,18,meio
+2022/23,14,Żebbuġ Rangers,12,7,14,2,1,11,14,28,meio
+2022/23,14,St. Lucia,13,5,14,1,2,11,9,28,rebaixamento
+2022/23,14,Pietà Hotspurs,14,4,14,1,1,12,9,36,rebaixamento
+2022/23,15,Hamrun Spartans,1,40,15,13,1,1,24,7,titulo
+2022/23,15,Gżira United,2,29,15,8,5,2,24,10,meio
+2022/23,15,Birkirkara,3,28,15,8,4,3,28,10,meio
+2022/23,15,Hibernians,4,27,15,8,3,4,22,18,meio
+2022/23,15,Mosta,5,26,15,8,2,5,26,22,meio
+2022/23,15,Floriana,6,25,15,7,4,4,16,10,meio
+2022/23,15,Gudja United,7,24,15,7,3,5,19,19,meio
+2022/23,15,Balzan,8,23,15,7,2,6,20,18,meio
+2022/23,15,Valletta,9,22,15,6,4,5,23,13,meio
+2022/23,15,Sirens,10,18,15,4,6,5,12,16,meio
+2022/23,15,Marsaxlokk,11,14,15,3,5,7,16,20,meio
+2022/23,15,Żebbuġ Rangers,12,7,15,2,1,12,14,33,meio
+2022/23,15,St. Lucia,13,5,15,1,2,12,10,31,rebaixamento
+2022/23,15,Pietà Hotspurs,14,5,15,1,2,12,10,37,rebaixamento
+2022/23,16,Hamrun Spartans,1,43,16,14,1,1,26,8,titulo
+2022/23,16,Gżira United,2,32,16,9,5,2,27,10,meio
+2022/23,16,Birkirkara,3,31,16,9,4,3,30,11,meio
+2022/23,16,Hibernians,4,30,16,9,3,4,24,18,meio
+2022/23,16,Mosta,5,26,16,8,2,6,26,24,meio
+2022/23,16,Balzan,6,26,16,8,2,6,21,18,meio
+2022/23,16,Floriana,7,25,16,7,4,5,17,12,meio
+2022/23,16,Gudja United,8,24,16,7,3,6,19,20,meio
+2022/23,16,Valletta,9,23,16,6,5,5,26,16,meio
+2022/23,16,Sirens,10,19,16,4,7,5,15,19,meio
+2022/23,16,Marsaxlokk,11,14,16,3,5,8,16,23,meio
+2022/23,16,St. Lucia,12,8,16,2,2,12,12,32,meio
+2022/23,16,Żebbuġ Rangers,13,7,16,2,1,13,15,35,rebaixamento
+2022/23,16,Pietà Hotspurs,14,5,16,1,2,13,11,39,rebaixamento
+2022/23,17,Hamrun Spartans,1,46,17,15,1,1,29,8,titulo
+2022/23,17,Gżira United,2,35,17,10,5,2,29,10,meio
+2022/23,17,Birkirkara,3,34,17,10,4,3,32,11,meio
+2022/23,17,Hibernians,4,30,17,9,3,5,24,20,meio
+2022/23,17,Mosta,5,29,17,9,2,6,30,24,meio
+2022/23,17,Balzan,6,27,17,8,3,6,21,18,meio
+2022/23,17,Floriana,7,26,17,7,5,5,17,12,meio
+2022/23,17,Gudja United,8,24,17,7,3,7,19,22,meio
+2022/23,17,Valletta,9,24,17,6,6,5,26,16,meio
+2022/23,17,Sirens,10,19,17,4,7,6,15,22,meio
+2022/23,17,Marsaxlokk,11,15,17,3,6,8,16,23,meio
+2022/23,17,Żebbuġ Rangers,12,10,17,3,1,13,17,35,meio
+2022/23,17,St. Lucia,13,8,17,2,2,13,12,34,rebaixamento
+2022/23,17,Pietà Hotspurs,14,5,17,1,2,14,11,43,rebaixamento
+2022/23,18,Hamrun Spartans,1,49,18,16,1,1,30,8,titulo
+2022/23,18,Gżira United,2,38,18,11,5,2,35,10,meio
+2022/23,18,Birkirkara,3,35,18,10,5,3,33,12,meio
+2022/23,18,Mosta,4,32,18,10,2,6,32,25,meio
+2022/23,18,Hibernians,5,30,18,9,3,6,25,22,meio
+2022/23,18,Balzan,6,30,18,9,3,6,23,19,meio
+2022/23,18,Gudja United,7,27,18,8,3,7,22,22,meio
+2022/23,18,Floriana,8,26,18,7,5,6,17,13,meio
+2022/23,18,Valletta,9,25,18,6,7,5,27,17,meio
+2022/23,18,Sirens,10,19,18,4,7,7,16,24,meio
+2022/23,18,Marsaxlokk,11,16,18,3,7,8,17,24,meio
+2022/23,18,Żebbuġ Rangers,12,11,18,3,2,13,18,36,meio
+2022/23,18,St. Lucia,13,8,18,2,2,14,12,37,rebaixamento
+2022/23,18,Pietà Hotspurs,14,5,18,1,2,15,11,49,rebaixamento
+2022/23,19,Hamrun Spartans,1,52,19,17,1,1,31,8,titulo
+2022/23,19,Gżira United,2,41,19,12,5,2,36,10,meio
+2022/23,19,Birkirkara,3,38,19,11,5,3,36,13,meio
+2022/23,19,Mosta,4,35,19,11,2,6,34,25,meio
+2022/23,19,Hibernians,5,33,19,10,3,6,27,22,meio
+2022/23,19,Balzan,6,33,19,10,3,6,26,21,meio
+2022/23,19,Gudja United,7,27,19,8,3,8,23,25,meio
+2022/23,19,Floriana,8,26,19,7,5,7,17,15,meio
+2022/23,19,Valletta,9,25,19,6,7,6,27,18,meio
+2022/23,19,Sirens,10,19,19,4,7,8,16,25,meio
+2022/23,19,Marsaxlokk,11,19,19,4,7,8,18,24,meio
+2022/23,19,Żebbuġ Rangers,12,11,19,3,2,14,18,38,meio
+2022/23,19,St. Lucia,13,8,19,2,2,15,12,38,rebaixamento
+2022/23,19,Pietà Hotspurs,14,5,19,1,2,16,13,52,rebaixamento
+2022/23,20,Hamrun Spartans,1,53,20,17,2,1,31,8,titulo
+2022/23,20,Gżira United,2,42,20,12,6,2,37,11,meio
+2022/23,20,Birkirkara,3,39,20,11,6,3,36,13,meio
+2022/23,20,Hibernians,4,36,20,11,3,6,30,24,meio
+2022/23,20,Balzan,5,36,20,11,3,6,29,22,meio
+2022/23,20,Mosta,6,36,20,11,3,6,34,25,meio
+2022/23,20,Gudja United,7,28,20,8,4,8,24,26,meio
+2022/23,20,Floriana,8,27,20,7,6,7,18,16,meio
+2022/23,20,Valletta,9,26,20,6,8,6,27,18,meio
+2022/23,20,Marsaxlokk,10,20,20,4,8,8,19,25,meio
+2022/23,20,Sirens,11,19,20,4,7,9,17,28,meio
+2022/23,20,Żebbuġ Rangers,12,14,20,4,2,14,20,38,meio
+2022/23,20,St. Lucia,13,8,20,2,2,16,14,41,rebaixamento
+2022/23,20,Pietà Hotspurs,14,5,20,1,2,17,13,54,rebaixamento
+2022/23,21,Hamrun Spartans,1,56,21,18,2,1,33,9,titulo
+2022/23,21,Gżira United,2,42,21,12,6,3,38,13,meio
+2022/23,21,Birkirkara,3,40,21,11,7,3,37,14,meio
+2022/23,21,Hibernians,4,39,21,12,3,6,34,25,meio
+2022/23,21,Balzan,5,39,21,12,3,6,32,23,meio
+2022/23,21,Mosta,6,36,21,11,3,7,35,27,meio
+2022/23,21,Valletta,7,29,21,7,8,6,29,19,meio
+2022/23,21,Gudja United,8,28,21,8,4,9,25,30,meio
+2022/23,21,Floriana,9,27,21,7,6,8,19,19,meio
+2022/23,21,Sirens,10,22,21,5,7,9,18,28,meio
+2022/23,21,Marsaxlokk,11,21,21,4,9,8,20,26,meio
+2022/23,21,Żebbuġ Rangers,12,14,21,4,2,15,20,39,meio
+2022/23,21,St. Lucia,13,11,21,3,2,16,16,42,rebaixamento
+2022/23,21,Pietà Hotspurs,14,5,21,1,2,18,14,56,rebaixamento
+2022/23,22,Hamrun Spartans,1,59,22,19,2,1,34,9,titulo
+2022/23,22,Gżira United,2,42,22,12,6,4,38,14,meio
+2022/23,22,Birkirkara,3,41,22,11,8,3,38,15,meio
+2022/23,22,Balzan,4,40,22,12,4,6,32,23,meio
+2022/23,22,Hibernians,5,39,22,12,3,7,35,28,meio
+2022/23,22,Mosta,6,37,22,11,4,7,36,28,meio
+2022/23,22,Floriana,7,30,22,8,6,8,20,19,meio
+2022/23,22,Valletta,8,30,22,7,9,6,29,19,meio
+2022/23,22,Gudja United,9,28,22,8,4,10,26,33,meio
+2022/23,22,Sirens,10,25,22,6,7,9,20,29,meio
+2022/23,22,Marsaxlokk,11,24,22,5,9,8,23,27,meio
+2022/23,22,Żebbuġ Rangers,12,14,22,4,2,16,20,40,meio
+2022/23,22,St. Lucia,13,11,22,3,2,17,17,44,rebaixamento
+2022/23,22,Pietà Hotspurs,14,8,22,2,2,18,17,57,rebaixamento
+2022/23,23,Hamrun Spartans,1,62,23,20,2,1,38,9,titulo
+2022/23,23,Birkirkara,2,44,23,12,8,3,43,15,meio
+2022/23,23,Gżira United,3,42,23,12,6,5,39,16,meio
+2022/23,23,Mosta,4,40,23,12,4,7,38,29,meio
+2022/23,23,Balzan,5,40,23,12,4,7,32,27,meio
+2022/23,23,Hibernians,6,39,23,12,3,8,35,33,meio
+2022/23,23,Floriana,7,33,23,9,6,8,22,19,meio
+2022/23,23,Valletta,8,33,23,8,9,6,34,20,meio
+2022/23,23,Sirens,9,28,23,7,7,9,21,29,meio
+2022/23,23,Gudja United,10,28,23,8,4,11,26,34,meio
+2022/23,23,Marsaxlokk,11,24,23,5,9,9,24,29,meio
+2022/23,23,Żebbuġ Rangers,12,14,23,4,2,17,21,45,meio
+2022/23,23,St. Lucia,13,11,23,3,2,18,17,46,rebaixamento
+2022/23,23,Pietà Hotspurs,14,11,23,3,2,18,19,58,rebaixamento
+2022/23,24,Hamrun Spartans,1,65,24,21,2,1,42,9,titulo
+2022/23,24,Birkirkara,2,47,24,13,8,3,46,16,meio
+2022/23,24,Balzan,3,43,24,13,4,7,35,29,meio
+2022/23,24,Gżira United,4,42,24,12,6,6,40,19,meio
+2022/23,24,Hibernians,5,42,24,13,3,8,39,34,meio
+2022/23,24,Mosta,6,40,24,12,4,8,40,32,meio
+2022/23,24,Floriana,7,34,24,9,7,8,23,20,meio
+2022/23,24,Valletta,8,33,24,8,9,7,34,21,meio
+2022/23,24,Sirens,9,31,24,8,7,9,24,31,meio
+2022/23,24,Gudja United,10,29,24,8,5,11,27,35,meio
+2022/23,24,Marsaxlokk,11,24,24,5,9,10,26,32,meio
+2022/23,24,Żebbuġ Rangers,12,14,24,4,2,18,21,49,meio
+2022/23,24,St. Lucia,13,14,24,4,2,18,18,46,rebaixamento
+2022/23,24,Pietà Hotspurs,14,11,24,3,2,19,20,62,rebaixamento
+2022/23,25,Hamrun Spartans,1,66,25,21,3,1,43,10,titulo
+2022/23,25,Birkirkara,2,50,25,14,8,3,49,18,meio
+2022/23,25,Gżira United,3,45,25,13,6,6,42,19,meio
+2022/23,25,Hibernians,4,43,25,13,4,8,40,35,meio
+2022/23,25,Balzan,5,43,25,13,4,8,35,31,meio
+2022/23,25,Mosta,6,43,25,13,4,8,45,32,meio
+2022/23,25,Floriana,7,37,25,10,7,8,28,21,meio
+2022/23,25,Valletta,8,36,25,9,9,7,36,22,meio
+2022/23,25,Sirens,9,32,25,8,8,9,25,32,meio
+2022/23,25,Gudja United,10,29,25,8,5,12,28,37,meio
+2022/23,25,Marsaxlokk,11,24,25,5,9,11,27,37,meio
+2022/23,25,St. Lucia,12,15,25,4,3,18,19,47,meio
+2022/23,25,Żebbuġ Rangers,13,14,25,4,2,19,21,54,rebaixamento
+2022/23,25,Pietà Hotspurs,14,11,25,3,2,20,22,65,rebaixamento
+2022/23,26,Hamrun Spartans,1,69,26,22,3,1,45,10,titulo
+2022/23,26,Birkirkara,2,50,26,14,8,4,50,20,meio
+2022/23,26,Gżira United,3,48,26,14,6,6,46,19,meio
+2022/23,26,Hibernians,4,46,26,14,4,8,45,37,meio
+2022/23,26,Balzan,5,46,26,14,4,8,37,32,meio
+2022/23,26,Mosta,6,46,26,14,4,8,47,33,meio
+2022/23,26,Floriana,7,37,26,10,7,9,30,26,meio
+2022/23,26,Valletta,8,37,26,9,10,7,37,23,meio
+2022/23,26,Sirens,9,33,26,8,9,9,25,32,meio
+2022/23,26,Gudja United,10,29,26,8,5,13,28,39,meio
+2022/23,26,Marsaxlokk,11,25,26,5,10,11,28,38,meio
+2022/23,26,St. Lucia,12,15,26,4,3,19,20,49,meio
+2022/23,26,Żebbuġ Rangers,13,14,26,4,2,20,21,58,rebaixamento
+2022/23,26,Pietà Hotspurs,14,12,26,3,3,20,22,65,rebaixamento
+2023/24,1,Marsaxlokk,1,3,1,1,0,0,5,1,titulo
+2023/24,1,Floriana,2,3,1,1,0,0,4,0,meio
+2023/24,1,Hibernians,3,3,1,1,0,0,4,0,meio
+2023/24,1,Valletta,4,3,1,1,0,0,2,0,meio
+2023/24,1,Birkirkara,5,3,1,1,0,0,1,0,meio
+2023/24,1,Hamrun Spartans,6,3,1,1,0,0,1,0,meio
+2023/24,1,Gudja United,7,1,1,0,1,0,0,0,meio
+2023/24,1,Mosta,8,1,1,0,1,0,0,0,meio
+2023/24,1,Balzan,9,0,1,0,0,1,0,1,meio
+2023/24,1,Sliema Wanderers,10,0,1,0,0,1,0,1,meio
+2023/24,1,Sirens,11,0,1,0,0,1,0,2,rebaixamento
+2023/24,1,Naxxar Lions,12,0,1,0,0,1,1,5,rebaixamento
+2023/24,1,Gżira United,13,0,1,0,0,1,0,4,rebaixamento
+2023/24,1,St. Lucia,14,0,1,0,0,1,0,4,rebaixamento
+2023/24,2,Floriana,1,6,2,2,0,0,6,0,titulo
+2023/24,2,Hibernians,2,6,2,2,0,0,7,2,meio
+2023/24,2,Hamrun Spartans,3,6,2,2,0,0,5,0,meio
+2023/24,2,Marsaxlokk,4,4,2,1,1,0,6,2,meio
+2023/24,2,Birkirkara,5,3,2,1,0,1,1,2,meio
+2023/24,2,Sliema Wanderers,6,3,2,1,0,1,1,1,meio
+2023/24,2,Balzan,7,3,2,1,0,1,1,1,meio
+2023/24,2,Valletta,8,3,2,1,0,1,2,1,meio
+2023/24,2,Gudja United,9,2,2,0,2,0,1,1,meio
+2023/24,2,Mosta,10,2,2,0,2,0,1,1,meio
+2023/24,2,Sirens,11,1,2,0,1,1,1,3,rebaixamento
+2023/24,2,St. Lucia,12,0,2,0,0,2,2,7,rebaixamento
+2023/24,2,Gżira United,13,0,2,0,0,2,0,5,rebaixamento
+2023/24,2,Naxxar Lions,14,0,2,0,0,2,1,9,rebaixamento
+2023/24,3,Floriana,1,9,3,3,0,0,8,0,titulo
+2023/24,3,Hamrun Spartans,2,9,3,3,0,0,8,0,meio
+2023/24,3,Marsaxlokk,3,7,3,2,1,0,9,3,meio
+2023/24,3,Hibernians,4,6,3,2,0,1,7,4,meio
+2023/24,3,Sliema Wanderers,5,6,3,2,0,1,4,1,meio
+2023/24,3,Balzan,6,6,3,2,0,1,2,1,meio
+2023/24,3,Valletta,7,4,3,1,1,1,3,2,meio
+2023/24,3,Birkirkara,8,4,3,1,1,1,2,3,meio
+2023/24,3,Gudja United,9,2,3,0,2,1,1,4,meio
+2023/24,3,Mosta,10,2,3,0,2,1,1,4,meio
+2023/24,3,Gżira United,11,1,3,0,1,2,1,6,rebaixamento
+2023/24,3,Naxxar Lions,12,1,3,0,1,2,2,10,rebaixamento
+2023/24,3,Sirens,13,1,3,0,1,2,2,6,rebaixamento
+2023/24,3,St. Lucia,14,0,3,0,0,3,2,8,rebaixamento
+2023/24,4,Hamrun Spartans,1,12,4,4,0,0,12,0,titulo
+2023/24,4,Floriana,2,12,4,4,0,0,11,0,meio
+2023/24,4,Marsaxlokk,3,10,4,3,1,0,10,3,meio
+2023/24,4,Birkirkara,4,7,4,2,1,1,3,3,meio
+2023/24,4,Hibernians,5,6,4,2,0,2,7,5,meio
+2023/24,4,Sliema Wanderers,6,6,4,2,0,2,4,2,meio
+2023/24,4,Balzan,7,6,4,2,0,2,2,4,meio
+2023/24,4,Valletta,8,5,4,1,2,1,4,3,meio
+2023/24,4,Gżira United,9,4,4,1,1,2,7,7,meio
+2023/24,4,Naxxar Lions,10,4,4,1,1,2,6,10,meio
+2023/24,4,Mosta,11,3,4,0,3,1,2,5,rebaixamento
+2023/24,4,Gudja United,12,2,4,0,2,2,2,10,rebaixamento
+2023/24,4,Sirens,13,1,4,0,1,3,2,10,rebaixamento
+2023/24,4,St. Lucia,14,0,4,0,0,4,2,12,rebaixamento
+2023/24,5,Hamrun Spartans,1,13,5,4,1,0,13,1,titulo
+2023/24,5,Floriana,2,13,5,4,1,0,12,1,meio
+2023/24,5,Marsaxlokk,3,10,5,3,1,1,10,4,meio
+2023/24,5,Balzan,4,9,5,3,0,2,4,4,meio
+2023/24,5,Valletta,5,8,5,2,2,1,5,3,meio
+2023/24,5,Birkirkara,6,7,5,2,1,2,3,5,meio
+2023/24,5,Gżira United,7,7,5,2,1,2,8,7,meio
+2023/24,5,Sliema Wanderers,8,7,5,2,1,2,5,3,meio
+2023/24,5,Hibernians,9,6,5,2,0,3,7,7,meio
+2023/24,5,Mosta,10,6,5,1,3,1,4,5,meio
+2023/24,5,Naxxar Lions,11,5,5,1,2,2,7,11,rebaixamento
+2023/24,5,Gudja United,12,3,5,0,3,2,2,10,rebaixamento
+2023/24,5,Sirens,13,1,5,0,1,4,2,11,rebaixamento
+2023/24,5,St. Lucia,14,1,5,0,1,4,2,12,rebaixamento
+2023/24,6,Hamrun Spartans,1,16,6,5,1,0,15,2,titulo
+2023/24,6,Floriana,2,14,6,4,2,0,13,2,meio
+2023/24,6,Marsaxlokk,3,10,6,3,1,2,12,7,meio
+2023/24,6,Birkirkara,4,10,6,3,1,2,6,5,meio
+2023/24,6,Sliema Wanderers,5,10,6,3,1,2,6,3,meio
+2023/24,6,Mosta,6,9,6,2,3,1,7,7,meio
+2023/24,6,Balzan,7,9,6,3,0,3,4,7,meio
+2023/24,6,Valletta,8,8,6,2,2,2,6,5,meio
+2023/24,6,Hibernians,9,7,6,2,1,3,7,7,meio
+2023/24,6,Gżira United,10,7,6,2,1,3,8,8,meio
+2023/24,6,Naxxar Lions,11,6,6,1,3,2,7,11,rebaixamento
+2023/24,6,Gudja United,12,4,6,0,4,2,3,11,rebaixamento
+2023/24,6,Sirens,13,2,6,0,2,4,2,11,rebaixamento
+2023/24,6,St. Lucia,14,2,6,0,2,4,2,12,rebaixamento
+2023/24,7,Floriana,1,17,7,5,2,0,16,2,titulo
+2023/24,7,Hamrun Spartans,2,17,7,5,2,0,16,3,meio
+2023/24,7,Marsaxlokk,3,13,7,4,1,2,14,7,meio
+2023/24,7,Sliema Wanderers,4,13,7,4,1,2,7,3,meio
+2023/24,7,Mosta,5,10,7,2,4,1,8,8,meio
+2023/24,7,Birkirkara,6,10,7,3,1,3,6,7,meio
+2023/24,7,Hibernians,7,10,7,3,1,3,8,7,meio
+2023/24,7,Naxxar Lions,8,9,7,2,3,2,9,12,meio
+2023/24,7,Valletta,9,9,7,2,3,2,7,6,meio
+2023/24,7,Balzan,10,9,7,3,0,4,5,9,meio
+2023/24,7,Gżira United,11,8,7,2,2,3,9,9,rebaixamento
+2023/24,7,Gudja United,12,4,7,0,4,3,3,12,rebaixamento
+2023/24,7,St. Lucia,13,2,7,0,2,5,2,13,rebaixamento
+2023/24,7,Sirens,14,2,7,0,2,5,2,14,rebaixamento
+2023/24,8,Floriana,1,20,8,6,2,0,18,2,titulo
+2023/24,8,Hamrun Spartans,2,20,8,6,2,0,17,3,meio
+2023/24,8,Marsaxlokk,3,13,8,4,1,3,14,8,meio
+2023/24,8,Hibernians,4,13,8,4,1,3,10,8,meio
+2023/24,8,Sliema Wanderers,5,13,8,4,1,3,7,5,meio
+2023/24,8,Naxxar Lions,6,12,8,3,3,2,11,12,meio
+2023/24,8,Gżira United,7,11,8,3,2,3,12,9,meio
+2023/24,8,Mosta,8,10,8,2,4,2,8,11,meio
+2023/24,8,Birkirkara,9,10,8,3,1,4,6,9,meio
+2023/24,8,Valletta,10,10,8,2,4,2,8,7,meio
+2023/24,8,Balzan,11,10,8,3,1,4,7,11,rebaixamento
+2023/24,8,Gudja United,12,5,8,0,5,3,5,14,rebaixamento
+2023/24,8,St. Lucia,13,3,8,0,3,5,3,14,rebaixamento
+2023/24,8,Sirens,14,2,8,0,2,6,3,16,rebaixamento
+2023/24,9,Floriana,1,23,9,7,2,0,19,2,titulo
+2023/24,9,Hamrun Spartans,2,20,9,6,2,1,17,6,meio
+2023/24,9,Marsaxlokk,3,16,9,5,1,3,18,10,meio
+2023/24,9,Sliema Wanderers,4,16,9,5,1,3,8,5,meio
+2023/24,9,Naxxar Lions,5,15,9,4,3,2,13,13,meio
+2023/24,9,Birkirkara,6,13,9,4,1,4,9,9,meio
+2023/24,9,Balzan,7,13,9,4,1,4,10,11,meio
+2023/24,9,Hibernians,8,13,9,4,1,4,10,9,meio
+2023/24,9,Gżira United,9,11,9,3,2,4,14,13,meio
+2023/24,9,Valletta,10,10,9,2,4,3,8,8,meio
+2023/24,9,Mosta,11,10,9,2,4,3,8,12,rebaixamento
+2023/24,9,St. Lucia,12,6,9,1,3,5,4,14,rebaixamento
+2023/24,9,Gudja United,13,5,9,0,5,4,6,16,rebaixamento
+2023/24,9,Sirens,14,2,9,0,2,7,3,19,rebaixamento
+2023/24,10,Floriana,1,26,10,8,2,0,22,2,titulo
+2023/24,10,Hamrun Spartans,2,23,10,7,2,1,19,7,meio
+2023/24,10,Marsaxlokk,3,19,10,6,1,3,21,10,meio
+2023/24,10,Sliema Wanderers,4,19,10,6,1,3,9,5,meio
+2023/24,10,Hibernians,5,16,10,5,1,4,12,9,meio
+2023/24,10,Naxxar Lions,6,16,10,4,4,2,14,14,meio
+2023/24,10,Birkirkara,7,14,10,4,2,4,10,10,meio
+2023/24,10,Balzan,8,13,10,4,1,5,10,12,meio
+2023/24,10,Gżira United,9,11,10,3,2,5,15,15,meio
+2023/24,10,Valletta,10,10,10,2,4,4,8,10,meio
+2023/24,10,Mosta,11,10,10,2,4,4,8,15,rebaixamento
+2023/24,10,Gudja United,12,6,10,0,6,4,7,17,rebaixamento
+2023/24,10,St. Lucia,13,6,10,1,3,6,4,17,rebaixamento
+2023/24,10,Sirens,14,3,10,0,3,7,4,20,rebaixamento
+2023/24,11,Floriana,1,29,11,9,2,0,25,4,titulo
+2023/24,11,Hamrun Spartans,2,26,11,8,2,1,22,8,meio
+2023/24,11,Sliema Wanderers,3,22,11,7,1,3,13,6,meio
+2023/24,11,Marsaxlokk,4,19,11,6,1,4,23,13,meio
+2023/24,11,Birkirkara,5,17,11,5,2,4,13,12,meio
+2023/24,11,Hibernians,6,17,11,5,2,4,12,9,meio
+2023/24,11,Naxxar Lions,7,16,11,4,4,3,15,18,meio
+2023/24,11,Balzan,8,14,11,4,2,5,10,12,meio
+2023/24,11,Gżira United,9,11,11,3,2,6,17,18,meio
+2023/24,11,Valletta,10,11,11,2,5,4,8,10,meio
+2023/24,11,Mosta,11,11,11,2,5,4,8,15,rebaixamento
+2023/24,11,Sirens,12,6,11,1,3,7,6,21,rebaixamento
+2023/24,11,St. Lucia,13,6,11,1,3,7,5,20,rebaixamento
+2023/24,11,Gudja United,14,6,11,0,6,5,8,19,rebaixamento
+2023/24,12,Hamrun Spartans,1,29,12,9,2,1,23,8,titulo
+2023/24,12,Floriana,2,29,12,9,2,1,25,5,meio
+2023/24,12,Sliema Wanderers,3,25,12,8,1,3,15,6,meio
+2023/24,12,Marsaxlokk,4,20,12,6,2,4,24,14,meio
+2023/24,12,Birkirkara,5,20,12,6,2,4,15,13,meio
+2023/24,12,Naxxar Lions,6,19,12,5,4,3,17,19,meio
+2023/24,12,Hibernians,7,18,12,5,3,4,13,10,meio
+2023/24,12,Balzan,8,17,12,5,2,5,12,12,meio
+2023/24,12,Gżira United,9,11,12,3,2,7,18,20,meio
+2023/24,12,Valletta,10,11,12,2,5,5,9,12,meio
+2023/24,12,Mosta,11,11,12,2,5,5,8,17,rebaixamento
+2023/24,12,St. Lucia,12,9,12,2,3,7,7,21,rebaixamento
+2023/24,12,Sirens,13,6,12,1,3,8,7,23,rebaixamento
+2023/24,12,Gudja United,14,6,12,0,6,6,8,21,rebaixamento
+2023/24,13,Hamrun Spartans,1,32,13,10,2,1,25,9,titulo
+2023/24,13,Floriana,2,29,13,9,2,2,25,6,meio
+2023/24,13,Sliema Wanderers,3,28,13,9,1,3,16,6,meio
+2023/24,13,Marsaxlokk,4,21,13,6,3,4,24,14,meio
+2023/24,13,Naxxar Lions,5,20,13,5,5,3,17,19,meio
+2023/24,13,Birkirkara,6,20,13,6,2,5,16,15,meio
+2023/24,13,Balzan,7,18,13,5,3,5,12,12,meio
+2023/24,13,Hibernians,8,18,13,5,3,5,14,12,meio
+2023/24,13,Valletta,9,14,13,3,5,5,12,12,meio
+2023/24,13,Gżira United,10,14,13,4,2,7,19,20,meio
+2023/24,13,St. Lucia,11,12,13,3,3,7,9,22,rebaixamento
+2023/24,13,Mosta,12,12,13,2,6,5,8,17,rebaixamento
+2023/24,13,Sirens,13,6,13,1,3,9,7,24,rebaixamento
+2023/24,13,Gudja United,14,6,13,0,6,7,8,24,rebaixamento
+2023/24,14,Hamrun Spartans,1,35,14,11,2,1,32,10,titulo
+2023/24,14,Floriana,2,32,14,10,2,2,27,6,meio
+2023/24,14,Sliema Wanderers,3,29,14,9,2,3,16,6,meio
+2023/24,14,Marsaxlokk,4,22,14,6,4,4,24,14,meio
+2023/24,14,Naxxar Lions,5,21,14,5,6,3,17,19,meio
+2023/24,14,Birkirkara,6,21,14,6,3,5,16,15,meio
+2023/24,14,Hibernians,7,21,14,6,3,5,17,14,meio
+2023/24,14,Balzan,8,18,14,5,3,6,13,19,meio
+2023/24,14,Valletta,9,17,14,4,5,5,15,12,meio
+2023/24,14,Mosta,10,15,14,3,6,5,9,17,meio
+2023/24,14,Gżira United,11,14,14,4,2,8,21,23,rebaixamento
+2023/24,14,St. Lucia,12,12,14,3,3,8,9,24,rebaixamento
+2023/24,14,Sirens,13,6,14,1,3,10,7,27,rebaixamento
+2023/24,14,Gudja United,14,6,14,0,6,8,8,25,rebaixamento
+2023/24,15,Hamrun Spartans,1,38,15,12,2,1,36,11,titulo
+2023/24,15,Floriana,2,35,15,11,2,2,29,7,meio
+2023/24,15,Sliema Wanderers,3,30,15,9,3,3,17,7,meio
+2023/24,15,Marsaxlokk,4,25,15,7,4,4,26,15,meio
+2023/24,15,Hibernians,5,24,15,7,3,5,19,14,meio
+2023/24,15,Naxxar Lions,6,21,15,5,6,4,18,23,meio
+2023/24,15,Birkirkara,7,21,15,6,3,6,17,17,meio
+2023/24,15,Balzan,8,19,15,5,4,6,14,20,meio
+2023/24,15,Valletta,9,18,15,4,6,5,16,13,meio
+2023/24,15,Mosta,10,16,15,3,7,5,9,17,meio
+2023/24,15,Gżira United,11,15,15,4,3,8,22,24,rebaixamento
+2023/24,15,St. Lucia,12,12,15,3,3,9,9,26,rebaixamento
+2023/24,15,Sirens,13,7,15,1,4,10,7,27,rebaixamento
+2023/24,15,Gudja United,14,6,15,0,6,9,9,27,rebaixamento
+2023/24,16,Hamrun Spartans,1,41,16,13,2,1,40,11,titulo
+2023/24,16,Floriana,2,38,16,12,2,2,31,7,meio
+2023/24,16,Sliema Wanderers,3,31,16,9,4,3,17,7,meio
+2023/24,16,Marsaxlokk,4,26,16,7,5,4,27,16,meio
+2023/24,16,Birkirkara,5,24,16,7,3,6,18,17,meio
+2023/24,16,Hibernians,6,24,16,7,3,6,19,16,meio
+2023/24,16,Naxxar Lions,7,21,16,5,6,5,18,24,meio
+2023/24,16,Balzan,8,19,16,5,4,7,14,21,meio
+2023/24,16,Valletta,9,18,16,4,6,6,16,14,meio
+2023/24,16,Gżira United,10,18,16,5,3,8,23,24,meio
+2023/24,16,Mosta,11,17,16,3,8,5,9,17,rebaixamento
+2023/24,16,St. Lucia,12,15,16,4,3,9,10,26,rebaixamento
+2023/24,16,Sirens,13,8,16,1,5,10,8,28,rebaixamento
+2023/24,16,Gudja United,14,6,16,0,6,10,9,31,rebaixamento
+2023/24,17,Hamrun Spartans,1,44,17,14,2,1,42,11,titulo
+2023/24,17,Floriana,2,39,17,12,3,2,33,9,meio
+2023/24,17,Sliema Wanderers,3,34,17,10,4,3,19,8,meio
+2023/24,17,Marsaxlokk,4,26,17,7,5,5,28,18,meio
+2023/24,17,Birkirkara,5,25,17,7,4,6,19,18,meio
+2023/24,17,Hibernians,6,25,17,7,4,6,20,17,meio
+2023/24,17,Gżira United,7,21,17,6,3,8,26,24,meio
+2023/24,17,Naxxar Lions,8,21,17,5,6,6,18,25,meio
+2023/24,17,Balzan,9,20,17,5,5,7,16,23,meio
+2023/24,17,Mosta,10,20,17,4,8,5,10,17,meio
+2023/24,17,Valletta,11,18,17,4,6,7,16,15,rebaixamento
+2023/24,17,St. Lucia,12,18,17,5,3,9,11,26,rebaixamento
+2023/24,17,Sirens,13,8,17,1,5,11,8,30,rebaixamento
+2023/24,17,Gudja United,14,6,17,0,6,11,9,34,rebaixamento
+2023/24,18,Hamrun Spartans,1,45,18,14,3,1,42,11,titulo
+2023/24,18,Floriana,2,42,18,13,3,2,36,9,meio
+2023/24,18,Sliema Wanderers,3,35,18,10,5,3,19,8,meio
+2023/24,18,Marsaxlokk,4,29,18,8,5,5,30,18,meio
+2023/24,18,Birkirkara,5,28,18,8,4,6,21,18,meio
+2023/24,18,Hibernians,6,26,18,7,5,6,20,17,meio
+2023/24,18,Gżira United,7,24,18,7,3,8,30,24,meio
+2023/24,18,Naxxar Lions,8,21,18,5,6,7,18,28,meio
+2023/24,18,St. Lucia,9,21,18,6,3,9,15,26,meio
+2023/24,18,Balzan,10,21,18,5,6,7,16,23,meio
+2023/24,18,Mosta,11,20,18,4,8,6,10,19,rebaixamento
+2023/24,18,Valletta,12,18,18,4,6,8,16,17,rebaixamento
+2023/24,18,Sirens,13,8,18,1,5,12,8,34,rebaixamento
+2023/24,18,Gudja United,14,6,18,0,6,12,9,38,rebaixamento
+2023/24,19,Hamrun Spartans,1,46,19,14,4,1,43,12,titulo
+2023/24,19,Floriana,2,45,19,14,3,2,41,10,meio
+2023/24,19,Sliema Wanderers,3,38,19,11,5,3,21,8,meio
+2023/24,19,Marsaxlokk,4,29,19,8,5,6,31,20,meio
+2023/24,19,Birkirkara,5,29,19,8,5,6,22,19,meio
+2023/24,19,Hibernians,6,26,19,7,5,7,20,19,meio
+2023/24,19,Gżira United,7,24,19,7,3,9,30,26,meio
+2023/24,19,Naxxar Lions,8,24,19,6,6,7,20,28,meio
+2023/24,19,Mosta,9,23,19,5,8,6,12,20,meio
+2023/24,19,Balzan,10,22,19,5,7,7,17,24,meio
+2023/24,19,St. Lucia,11,22,19,6,4,9,16,27,rebaixamento
+2023/24,19,Valletta,12,19,19,4,7,8,17,18,rebaixamento
+2023/24,19,Sirens,13,9,19,1,6,12,9,35,rebaixamento
+2023/24,19,Gudja United,14,6,19,0,6,13,10,43,rebaixamento
+2023/24,20,Hamrun Spartans,1,49,20,15,4,1,47,12,titulo
+2023/24,20,Floriana,2,48,20,15,3,2,44,10,meio
+2023/24,20,Sliema Wanderers,3,41,20,12,5,3,24,9,meio
+2023/24,20,Marsaxlokk,4,30,20,8,6,6,31,20,meio
+2023/24,20,Birkirkara,5,30,20,8,6,6,22,19,meio
+2023/24,20,Hibernians,6,29,20,8,5,7,23,19,meio
+2023/24,20,Gżira United,7,25,20,7,4,9,31,27,meio
+2023/24,20,Naxxar Lions,8,25,20,6,7,7,21,29,meio
+2023/24,20,Balzan,9,23,20,5,8,7,18,25,meio
+2023/24,20,Mosta,10,23,20,5,8,7,12,24,meio
+2023/24,20,St. Lucia,11,22,20,6,4,10,17,30,rebaixamento
+2023/24,20,Valletta,12,20,20,4,8,8,18,19,rebaixamento
+2023/24,20,Sirens,13,9,20,1,6,13,9,38,rebaixamento
+2023/24,20,Gudja United,14,6,20,0,6,14,10,46,rebaixamento
+2023/24,21,Floriana,1,51,21,16,3,2,46,10,titulo
+2023/24,21,Hamrun Spartans,2,49,21,15,4,2,48,14,meio
+2023/24,21,Sliema Wanderers,3,41,21,12,5,4,24,11,meio
+2023/24,21,Marsaxlokk,4,33,21,9,6,6,33,21,meio
+2023/24,21,Hibernians,5,32,21,9,5,7,25,20,meio
+2023/24,21,Birkirkara,6,30,21,8,6,7,22,21,meio
+2023/24,21,Gżira United,7,28,21,8,4,9,33,28,meio
+2023/24,21,Naxxar Lions,8,28,21,7,7,7,23,29,meio
+2023/24,21,Balzan,9,26,21,6,8,7,20,25,meio
+2023/24,21,St. Lucia,10,25,21,7,4,10,19,30,meio
+2023/24,21,Mosta,11,23,21,5,8,8,13,26,rebaixamento
+2023/24,21,Valletta,12,20,21,4,8,9,18,21,rebaixamento
+2023/24,21,Sirens,13,9,21,1,6,14,10,40,rebaixamento
+2023/24,21,Gudja United,14,6,21,0,6,15,10,48,rebaixamento
+2023/24,22,Floriana,1,54,22,17,3,2,48,10,titulo
+2023/24,22,Hamrun Spartans,2,52,22,16,4,2,50,14,meio
+2023/24,22,Sliema Wanderers,3,42,22,12,6,4,24,11,meio
+2023/24,22,Marsaxlokk,4,34,22,9,7,6,34,22,meio
+2023/24,22,Hibernians,5,33,22,9,6,7,25,20,meio
+2023/24,22,Naxxar Lions,6,31,22,8,7,7,27,31,meio
+2023/24,22,Birkirkara,7,30,22,8,6,8,22,23,meio
+2023/24,22,Balzan,8,29,22,7,8,7,24,26,meio
+2023/24,22,Gżira United,9,29,22,8,5,9,34,29,meio
+2023/24,22,St. Lucia,10,26,22,7,5,10,20,31,meio
+2023/24,22,Mosta,11,24,22,5,9,8,14,27,rebaixamento
+2023/24,22,Valletta,12,20,22,4,8,10,18,23,rebaixamento
+2023/24,22,Sirens,13,9,22,1,6,15,11,44,rebaixamento
+2023/24,22,Gudja United,14,6,22,0,6,16,12,52,rebaixamento
+2023/24,23,Floriana,1,57,23,18,3,2,52,10,titulo
+2023/24,23,Hamrun Spartans,2,55,23,17,4,2,51,14,meio
+2023/24,23,Sliema Wanderers,3,43,23,12,7,4,25,12,meio
+2023/24,23,Marsaxlokk,4,37,23,10,7,6,37,22,meio
+2023/24,23,Hibernians,5,34,23,9,7,7,27,22,meio
+2023/24,23,Birkirkara,6,33,23,9,6,8,24,23,meio
+2023/24,23,Naxxar Lions,7,31,23,8,7,8,28,33,meio
+2023/24,23,Balzan,8,30,23,7,9,7,25,27,meio
+2023/24,23,Gżira United,9,29,23,8,5,10,34,30,meio
+2023/24,23,St. Lucia,10,26,23,7,5,11,20,34,meio
+2023/24,23,Mosta,11,24,23,5,9,9,14,31,rebaixamento
+2023/24,23,Valletta,12,21,23,4,9,10,20,25,rebaixamento
+2023/24,23,Sirens,13,12,23,2,6,15,13,45,rebaixamento
+2023/24,23,Gudja United,14,6,23,0,6,17,12,54,rebaixamento
+2023/24,24,Hamrun Spartans,1,58,24,18,4,2,55,15,titulo
+2023/24,24,Floriana,2,57,24,18,3,3,52,11,meio
+2023/24,24,Sliema Wanderers,3,44,24,12,8,4,25,12,meio
+2023/24,24,Marsaxlokk,4,40,24,11,7,6,38,22,meio
+2023/24,24,Birkirkara,5,34,24,9,7,8,24,23,meio
+2023/24,24,Hibernians,6,34,24,9,7,8,28,25,meio
+2023/24,24,Naxxar Lions,7,32,24,8,8,8,28,33,meio
+2023/24,24,Balzan,8,30,24,7,9,8,25,28,meio
+2023/24,24,Gżira United,9,30,24,8,6,10,34,30,meio
+2023/24,24,Mosta,10,27,24,6,9,9,17,32,meio
+2023/24,24,St. Lucia,11,26,24,7,5,12,21,38,rebaixamento
+2023/24,24,Valletta,12,24,24,5,9,10,21,25,rebaixamento
+2023/24,24,Sirens,13,15,24,3,6,15,15,45,rebaixamento
+2023/24,24,Gudja United,14,6,24,0,6,18,12,56,rebaixamento
+2023/24,25,Hamrun Spartans,1,61,25,19,4,2,60,15,titulo
+2023/24,25,Floriana,2,57,25,18,3,4,52,16,meio
+2023/24,25,Sliema Wanderers,3,47,25,13,8,4,31,12,meio
+2023/24,25,Marsaxlokk,4,43,25,12,7,6,40,22,meio
+2023/24,25,Naxxar Lions,5,35,25,9,8,8,32,33,meio
+2023/24,25,Birkirkara,6,35,25,9,8,8,26,25,meio
+2023/24,25,Hibernians,7,34,25,9,7,9,28,27,meio
+2023/24,25,Balzan,8,31,25,7,10,8,25,28,meio
+2023/24,25,Gżira United,9,30,25,8,6,11,35,32,meio
+2023/24,25,St. Lucia,10,29,25,8,5,12,23,39,meio
+2023/24,25,Mosta,11,28,25,6,10,9,17,32,rebaixamento
+2023/24,25,Valletta,12,24,25,5,9,11,21,29,rebaixamento
+2023/24,25,Sirens,13,16,25,3,7,15,17,47,rebaixamento
+2023/24,25,Gudja United,14,6,25,0,6,19,12,62,rebaixamento
+2023/24,26,Hamrun Spartans,1,62,26,19,5,2,61,16,titulo
+2023/24,26,Floriana,2,57,26,18,3,5,53,19,meio
+2023/24,26,Sliema Wanderers,3,50,26,14,8,4,34,12,meio
+2023/24,26,Marsaxlokk,4,43,26,12,7,7,40,23,meio
+2023/24,26,Birkirkara,5,36,26,9,9,8,28,27,meio
+2023/24,26,Naxxar Lions,6,35,26,9,8,9,32,35,meio
+2023/24,26,Hibernians,7,35,26,9,8,9,29,28,meio
+2023/24,26,Balzan,8,34,26,8,10,8,26,28,meio
+2023/24,26,Gżira United,9,33,26,9,6,11,38,33,meio
+2023/24,26,Mosta,10,31,26,7,10,9,19,32,meio
+2023/24,26,St. Lucia,11,30,26,8,6,12,25,41,rebaixamento
+2023/24,26,Valletta,12,27,26,6,9,11,26,31,rebaixamento
+2023/24,26,Sirens,13,16,26,3,7,16,17,50,rebaixamento
+2023/24,26,Gudja United,14,6,26,0,6,20,14,67,rebaixamento

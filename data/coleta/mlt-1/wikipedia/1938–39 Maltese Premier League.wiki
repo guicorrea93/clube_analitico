@@ -1,0 +1,92 @@
+{{Infobox football league season
+|season           = 1938–39
+|dates            = 
+|name             = [[Maltese Premier League|Maltese First Division]]
+|champions        = [[Sliema Wanderers F.C.]]<br />(10th title)
+|relegated        = 
+|continental_cup1 = 
+|continental_cup1_qualifiers = 
+|continental_cup2 = 
+|continental_cup2_qualifiers = 
+|continental_cup3 = 
+|continental_cup3_qualifiers = 
+|top_goalscorer   = 
+|biggest_home_win = 
+|biggest_away_win = 
+|highest_scoring  = 
+|matches          = 12
+|goals            = 35
+|prev_season = [[1937–38 Maltese Premier League|1937–38]]
+|next_season = [[1939–40 Maltese Premier League|1939–40]]
+|updated    = 
+}}
+The '''1938–39 [[Maltese Premier League|Maltese First Division]]''' was the 28th season of top-tier football in Malta.  It was contested by 4 teams, and [[Sliema Wanderers F.C.]] won the championship.
+
+== Teams ==
+
+{{Location map+ |Malta |width=300|float=right |caption=Locations of the 1938–39 Maltese First Division teams |places=
+{{Location map~ |Malta |lat=35.914    |long=14.4896   |label=[[Melita F.C.|Melita]]|label_size=80 |position=top}}
+{{Location map~ |Malta |lat=35.881607 |long=14.521124 |label=[[St. George's F.C.|St. George's]]|label_size=80 |position=bottom}}
+{{Location map~ |Malta |lat=35.912222 |long=14.504167 |label=[[Sliema Wanderers F.C.|Sliema W.]] |label_size=80 |position=right}}
+{{location map~ |Malta |lat=35.898373 |long=14.512216 |label=[[Valletta F.C.|Valletta City]] |label_size=80 |position=left}}
+}}
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=SLI|name_SLI=[[Sliema Wanderers F.C.]]
+|team2=MEL|name_MEL=[[Melita F.C.]]
+|team3=STG|name_STG=[[St. George's F.C.]]
+|team4=VAL|name_VAL=[[Valletta F.C.|Valletta City]]
+|win_SLI=5|draw_SLI=1|loss_SLI=0|gf_SLI=17|ga_SLI=4
+|win_MEL=2|draw_MEL=1|loss_MEL=3|gf_MEL=9|ga_MEL=12
+|win_STG=1|draw_STG=2|loss_STG=3|gf_STG=5|ga_STG=10
+|win_VAL=1|draw_VAL=2|loss_VAL=3|gf_VAL=4|ga_VAL=9
+|status_SLI=C
+|result1=C
+|col_C=green1 |text_C=
+|update=complete|source=[https://www.rsssf.org/tablesm/malthist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR
+|team1=MLT|team2=SLM|team3=STG|team4=VAL
+
+|name_SLM=[[Sliema Wanderers F.C.|Sliema Wanderers]]
+|match_SLM_MLT=3–0
+|match_SLM_STG=2–2
+|match_SLM_VAL=1–0
+
+|name_MLT=[[Melita F.C.|Melita]]
+|match_MLT_SLM=2–3
+|match_MLT_STG=2–0
+|match_MLT_VAL=5–3
+
+|name_STG=[[St. George's F.C.|St. George's]]
+|match_STG_SLM=0–5
+|match_STG_MLT=3–0
+|match_STG_VAL=0–1
+
+|name_VAL=[[Valletta F.C.|Valletta City]]
+|match_VAL_SLM=0–3
+|match_VAL_MLT=0–0
+|match_VAL_STG=0–0
+
+|update=complete|source=
+}}
+
+==References==
+*[https://www.rsssf.org/tablesm/malthist.html Malta - List of final tables (RSSSF)]
+
+{{Maltese Premier League seasons}}
+{{1938–39 in European football (UEFA)}}
+
+{{DEFAULTSORT:1938-39 Maltese Premier League}}
+[[Category:Maltese Premier League seasons]]
+[[Category:1938–39 in European men's top-tier association football leagues|Malta]]
+[[Category:1938 in Malta|Football]]
+[[Category:1939 in Malta|Football]]

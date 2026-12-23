@@ -1,0 +1,16 @@
+{
+ "slug": "geo-1",
+ "nome": "Campeonato Georgiano",
+ "nome_curto": "Georgiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "GEO",
+ "pais_nome": "Geórgia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Georgiano",
+ "menu_painel": "Geórgia · 1ª divisão",
+ "do_painel": "do Campeonato Georgiano",
+ "o_painel": "o Campeonato Georgiano",
+ "observacao": "A liga da Geórgia, desde 1990 (Umaglesi Liga até 2016, Erovnuli Liga desde 2017): ano civil em 1990 e na primavera de transição de 1991, outono-primavera de 1991/92 a 2015/16, a temporada curta de transição de 2016 (agosto a dezembro) e ano civil desde 2017."
+}

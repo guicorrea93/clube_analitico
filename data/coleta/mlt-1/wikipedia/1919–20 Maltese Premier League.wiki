@@ -1,0 +1,106 @@
+{{Infobox football league season
+ | name               = [[Maltese Premier League|Maltese First Division]]
+ | season             = 1919–20
+ | champions          = [[Sliema Wanderers F.C.|Sliema Wanderers]]<br />(1st title)
+ | relegated          = 
+ | top_goalscorer     = 
+ | continental_cup1   = 
+ | continental_cup1_qualifiers = 
+ | biggest_home_win   = 
+ | biggest_away_win   =
+ | highest_scoring    = 
+ | matches            = 15
+ | goals              = 42
+ | longest_winning_run = 
+ | longest_unbeaten_run = 
+ | longest_losing_run = 
+ | highest_attendance = 
+ | lowest_attendance  = 
+ | average_attendance = 
+ | prev_season        = [[1918–19 Maltese Premier League|1918–19]]
+ | next_season        = [[1920–21 Maltese Premier League|1920–21]]
+}}
+The '''1919–20 Maltese First Division''' was the ninth season of the [[Maltese Premier League|Maltese First Division]] and was won for the first time by [[Sliema Wanderers F.C.|Sliema Wanderers]].
+
+== League table ==
+
+{{Location map+ |Malta |width=300|float=right |caption=Locations of the 1919–20 Maltese First Division teams |places=
+{{location map~ |Malta |lat=35.888056 |long=14.5225   |label=[[Three Cities (Malta)|Cottonera United]] |label_size=90 |position=right}}
+{{location map~ |Malta |lat=35.886111 |long=14.489444 |label=[[Ħamrun Spartans F.C.|Ħamrun S.]] |label_size=90 |position=left}}
+{{Location map~ |Malta |lat=35.883333 |long=14.494722 |label=[[Marsa F.C.|Marsa U.]] |label_size=90 |position=bottom}}
+{{location map~ |Malta |lat=35.872778 |long=14.5075   |label=Paola U. |label_size=90 |position=bottom}}
+{{Location map~ |Malta |lat=35.912222 |long=14.504167 |label=[[Sliema Wanderers F.C.|Sliema W.]] |label_size=90 |position=right}}
+{{location map~ |Malta |lat=35.898373 |long=14.512216 |label=[[Valletta F.C.|Valletta U.]] |label_size=90 |position=right}}
+}}
+
+{{#invoke:sports table|main|style=WDL
+|team1=SLM|name_SLM=[[Sliema Wanderers F.C.|Sliema Wanderers]]
+|team2=ĦMR|name_ĦMR=[[Ħamrun Spartans F.C.|Ħamrun Spartans]]
+|team3=VLT|name_VLT=[[Valletta F.C.|Valletta United]]
+|team4=COT|name_COT=[[Three Cities (Malta)|Cottonera United]]
+|team5=MRS|name_MRS=[[Marsa F.C.|Marsa United]]
+|team6=PAO|name_PAO=Paola United
+|win_SLM=3|draw_SLM=2|loss_SLM=0|gf_SLM=10|ga_SLM=2|status_SLM=C
+|win_ĦMR=3|draw_ĦMR=1|loss_ĦMR=1|gf_ĦMR=10|ga_ĦMR=5
+|win_VLT=2|draw_VLT=2|loss_VLT=1|gf_VLT=9 |ga_VLT=3
+|win_COT=1|draw_COT=3|loss_COT=1|gf_COT=5 |ga_COT=8
+|win_MRS=1|draw_MRS=1|loss_MRS=3|gf_MRS=4 |ga_MRS=5
+|win_PAO=0|draw_PAO=1|loss_PAO=4|gf_PAO=4 |ga_PAO=19
+
+|result1=C
+|col_C=green1 |text_C=
+|update=complete
+|winpoints=2
+|class_rules=1) points
+|source=[https://www.rsssf.org/tablesm/malthist.html RSSSF]
+}}
+
+== Results ==
+
+{{#invoke:sports results|main
+| source = [https://eu-football.info/_tournament.php?id=2373 EU-Football.info]
+| update = complete
+| a_note = 
+| team1=SLI |name_SLI=[[Sliema Wanderers F.C.|Sliema Wanderers]]
+| team2=ĦAM |name_ĦAM=[[Ħamrun Spartans F.C.|Ħamrun Spartans]]
+| team3=VAL |name_VAL=[[Valletta F.C.|Valletta United]]
+| team4=COT |name_COT=[[Three Cities (Malta)|Cottonera United]]
+| team5=MRS |name_MRS=[[Marsa F.C.|Marsa United]]
+| team6=PAO |name_PAO=Paola United
+
+| match_SLI_ĦAM = 3–0
+| match_SLI_VAL = 2–1
+| match_SLI_COT = 1–1
+| match_SLI_MRS = 0–0
+| match_SLI_PAO = 4–0
+
+| match_ĦAM_VAL = 1–1
+| match_ĦAM_COT = 4–0
+| match_ĦAM_MRS = 3–0
+| match_ĦAM_PAO = 2–1
+
+| match_VAL_COT = 0–0
+| match_VAL_MRS = 1–0
+| match_VAL_PAO = 6–0
+
+| match_COT_MRS = 1–0
+| match_COT_PAO = 3–3
+
+| match_MRS_PAO = 4–0
+}}
+
+== See also ==
+* [[1919 in association football]]
+* [[1920 in association football]]
+
+{{Maltese Premier League seasons}}
+{{1919–20 in European football (UEFA)}}
+{{Portal bar|Association football|Malta}}
+
+{{DEFAULTSORT:Maltese Premier League 1919-20}}
+[[Category:Maltese Premier League seasons|1919-20]]
+[[Category:1919–20 in European association football leagues]]
+[[Category:1919 in Malta]]
+[[Category:1920 in Malta]]
+
+{{Malta-footy-competition-stub}}

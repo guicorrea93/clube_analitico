@@ -1,0 +1,940 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1909/10,1,Floriana,4,4,0,0,6,0,8,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 3 jogos, 3-0-0 e 6-0 gols"
+1909/10,2,Sliema Wanderers,4,2,1,1,5,2,5,0,,Wikipédia (ordem oficial),
+1909/10,3,St. Joseph's United,4,2,0,2,4,4,4,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 2 jogos, 1-0-1 e 4-4 gols"
+1909/10,4,Boys Empire League,4,1,1,2,7,4,3,0,,Wikipédia (ordem oficial),
+1909/10,5,Malta University,4,0,0,4,0,12,0,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 3 jogos, 0-0-3 e 0-12 gols"
+1911/12,1,Floriana,4,4,0,0,7,0,8,0,campeao,Wikipédia (ordem oficial),
+1911/12,2,Hamrun Spartans,4,1,2,1,4,3,4,0,,Wikipédia (ordem oficial),
+1911/12,3,St. George's,4,1,1,2,2,3,3,0,,Wikipédia (ordem oficial),
+1911/12,4,Valletta,4,1,1,2,2,4,3,0,,Wikipédia (ordem oficial),
+1911/12,5,Sliema Wanderers,4,0,2,2,1,6,2,0,,Wikipédia (ordem oficial),
+1912/13,1,Floriana,6,6,0,0,21,0,12,0,campeao,Wikipédia (ordem oficial),
+1912/13,2,Hamrun Spartans,6,5,0,1,27,5,10,0,,Wikipédia (ordem oficial),
+1912/13,3,Sliema Wanderers,6,4,0,2,14,11,8,0,,Wikipédia (ordem oficial),
+1912/13,4,Vittoriosa Stars,6,3,0,3,7,16,6,0,,Wikipédia (ordem oficial),
+1912/13,5,Msida Saint-Joseph,6,2,0,4,3,10,4,0,,Wikipédia (ordem oficial),
+1912/13,6,St. George's,6,1,0,5,3,9,2,0,,Wikipédia (ordem oficial),
+1912/13,7,Senglea Athletic,6,0,0,6,2,26,0,0,,Wikipédia (ordem oficial),
+1913/14,1,Hamrun Spartans,6,5,0,1,22,1,10,0,campeao,Wikipédia (ordem oficial),
+1913/14,2,St. George's,6,5,0,1,15,2,10,0,,Wikipédia (ordem oficial),
+1913/14,3,Valletta,6,4,0,2,7,5,8,0,,Wikipédia (ordem oficial),
+1913/14,4,Floriana,6,3,0,3,10,16,6,0,,Wikipédia (ordem oficial),
+1913/14,5,Msida Saint-Joseph,6,2,1,3,6,7,5,0,,Wikipédia (ordem oficial),
+1913/14,6,Senglea Athletic,6,1,1,4,6,19,3,0,,Wikipédia (ordem oficial),
+1913/14,7,Vittoriosa Stars,6,0,0,6,1,17,0,0,,Wikipédia (ordem oficial),
+1914/15,1,Valletta,5,4,1,0,15,0,9,0,campeao,Wikipédia (ordem oficial),
+1914/15,2,Hamrun Spartans,5,3,1,1,11,1,7,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 4 jogos, 2-1-1 e 11-1 gols"
+1914/15,3,Sliema Wanderers,5,3,0,2,10,6,6,0,,Wikipédia (ordem oficial),
+1914/15,4,Cottonera,5,2,1,2,7,2,5,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 4 jogos, 2-1-1 e 7-2 gols"
+1914/15,5,Msida Saint-Joseph,5,1,1,3,4,3,3,0,,Wikipédia (ordem oficial),
+1914/15,6,Vittoriosa Stars,5,0,0,5,0,35,0,0,,Wikipédia (ordem oficial),
+1916/17,1,St. George's,5,4,0,1,5,1,8,0,campeao,Wikipédia (ordem oficial),empatados em pontos com o Sliema Wanderers; o St. George's venceu o desempate pelo título
+1916/17,2,Sliema Wanderers,5,4,0,1,16,5,8,0,,Wikipédia (ordem oficial),
+1916/17,3,Hamrun Spartans,5,3,1,1,13,6,7,0,,Wikipédia (ordem oficial),
+1916/17,4,Valletta,5,2,1,2,8,6,5,0,,Wikipédia (ordem oficial),
+1916/17,5,Floriana Liberty,5,1,0,4,4,12,2,0,,Wikipédia (ordem oficial),
+1916/17,6,Vittoriosa Stars,5,0,0,5,1,17,0,0,,Wikipédia (ordem oficial),
+1917/18,1,Hamrun Spartans,7,5,2,0,22,3,12,0,campeao,Wikipédia (ordem oficial),
+1917/18,2,St. George's,7,6,0,1,18,7,12,0,,Wikipédia (ordem oficial),
+1917/18,3,Sliema Wanderers,7,5,1,1,16,3,11,0,,Wikipédia (ordem oficial),
+1917/18,4,Valletta,7,3,1,3,14,9,7,0,,Wikipédia (ordem oficial),
+1917/18,5,Floriana,7,2,3,2,10,7,7,0,,Wikipédia (ordem oficial),
+1917/18,6,Hibernians,7,1,2,4,5,11,4,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 7 jogos, 2-1-4 e 5-10 gols"
+1917/18,7,Cottonera,7,1,1,5,4,19,3,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 7 jogos, 1-0-6 e 3-19 gols"
+1917/18,8,Floriana Liberty,7,0,0,7,5,35,0,0,,Wikipédia (ordem oficial),
+1918/19,1,King's Own Malta Regiment,4,4,0,0,9,0,8,0,campeao,Wikipédia (ordem oficial),
+1918/19,2,Hamrun Spartans,4,3,0,1,6,4,6,0,,Wikipédia (ordem oficial),
+1918/19,3,Army Service Corps,4,1,0,3,4,6,2,0,,Wikipédia (ordem oficial),
+1918/19,4,Sliema Wanderers,4,1,0,3,5,8,2,0,,Wikipédia (ordem oficial),
+1918/19,5,Cospicua Rangers,4,1,0,3,4,10,2,0,,Wikipédia (ordem oficial),
+1919/20,1,Sliema Wanderers,5,3,2,0,10,2,8,0,campeao,Wikipédia (ordem oficial),
+1919/20,2,Hamrun Spartans,5,3,1,1,10,5,7,0,,Wikipédia (ordem oficial),
+1919/20,3,Valletta,5,2,2,1,9,3,6,0,,Wikipédia (ordem oficial),
+1919/20,4,Cottonera,5,1,3,1,5,8,5,0,,Wikipédia (ordem oficial),
+1919/20,5,Marsa,5,1,1,3,4,5,3,0,,Wikipédia (ordem oficial),
+1919/20,6,Paola United,5,0,1,4,4,19,1,0,,Wikipédia (ordem oficial),
+1920/21,1,Floriana,8,8,0,0,26,1,16,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 8-0-0 e 29-1 gols"
+1920/21,2,Marsa,8,6,1,1,19,2,13,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 6-1-1 e 25-2 gols"
+1920/21,3,Hamrun Spartans,8,6,1,1,14,6,13,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 6-1-1 e 23-6 gols"
+1920/21,4,Valletta,7,4,0,3,9,6,8,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 7 jogos, 4-0-3 e 15-6 gols"
+1920/21,5,Paola United,8,2,2,4,8,11,6,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 2-2-4 e 8-17 gols"
+1920/21,6,Sliema Rangers,7,2,1,4,12,13,5,0,,Wikipédia (ordem oficial),
+1920/21,7,Qormi United,8,2,1,5,5,26,5,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 2-1-5 e 5-32 gols"
+1920/21,8,Msida Saint-Joseph,8,1,0,7,4,18,2,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 1-0-7 e 4-24 gols"
+1920/21,9,Dockyard Police,8,1,0,7,6,20,2,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 8 jogos, 1-0-7 e 6-26 gols"
+1921/22,1,Floriana,6,4,2,0,8,1,10,0,campeao,Wikipédia (ordem oficial),
+1921/22,2,Sliema Wanderers,6,4,1,1,13,7,9,0,,Wikipédia (ordem oficial),
+1921/22,3,Malta Police,6,3,2,1,10,3,8,0,,Wikipédia (ordem oficial),
+1921/22,4,Valletta,6,3,1,2,10,10,7,0,,Wikipédia (ordem oficial),
+1921/22,5,St. George's,6,0,4,2,2,6,4,0,,Wikipédia (ordem oficial),
+1921/22,6,Sliema Rangers,6,1,1,4,3,9,3,0,,Wikipédia (ordem oficial),
+1921/22,7,Old Lions,6,0,1,5,4,14,1,0,,Wikipédia (ordem oficial),
+1922/23,1,Sliema Wanderers,5,5,0,0,10,1,10,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 5 jogos, 5-0-0 e 13-1 gols"
+1922/23,2,Floriana,5,4,0,1,13,1,8,0,,Wikipédia (ordem oficial),
+1922/23,3,Sliema Rangers,5,2,1,2,3,5,5,0,,Wikipédia (ordem oficial),
+1922/23,4,Hamrun Spartans,5,2,0,3,2,6,4,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 5 jogos, 2-0-3 e 5-6 gols"
+1922/23,5,Vittoriosa Stars,5,1,1,3,3,9,3,0,,Wikipédia (ordem oficial),
+1922/23,6,Valletta,5,0,0,5,1,10,0,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 5 jogos, 0-0-5 e 1-16 gols"
+1923/24,1,Sliema Wanderers,4,4,0,0,9,1,8,0,campeao,Wikipédia (ordem oficial),
+1923/24,2,Vittoriosa Stars,4,2,0,2,5,4,4,0,,Wikipédia (ordem oficial),
+1923/24,3,Valletta,4,2,0,2,4,4,4,0,,Wikipédia (ordem oficial),
+1923/24,4,Sliema Rangers,4,1,0,3,5,8,2,0,,Wikipédia (ordem oficial),
+1923/24,5,Msida Saint-Joseph,4,1,0,3,3,9,2,0,,Wikipédia (ordem oficial),
+1924/25,1,Floriana,7,6,1,0,12,2,13,0,campeao,Wikipédia (ordem oficial),
+1924/25,2,Sliema Wanderers,7,5,1,1,14,1,11,0,,Wikipédia (ordem oficial),
+1924/25,3,Valletta,6,3,2,1,12,2,8,0,,Wikipédia (ordem oficial),
+1924/25,4,Valletta Rovers,7,2,2,3,8,6,6,0,,Wikipédia (ordem oficial),
+1924/25,5,Vittoriosa Stars,6,3,0,3,6,8,6,0,,Wikipédia (ordem oficial),
+1924/25,6,Sliema Rangers,6,1,2,3,7,12,4,0,,Wikipédia (ordem oficial),
+1924/25,7,Hamrun Spartans,7,1,1,5,3,18,3,0,,Wikipédia (ordem oficial),
+1924/25,8,Msida Saint-Joseph,6,0,1,5,2,15,1,0,,Wikipédia (ordem oficial),
+1925/26,1,Sliema Wanderers,6,6,0,0,27,2,12,0,campeao,Wikipédia (ordem oficial),
+1925/26,2,Floriana,6,4,1,1,15,7,9,0,,Wikipédia (ordem oficial),
+1925/26,3,Valletta,6,3,0,3,16,8,6,0,,Wikipédia (ordem oficial),
+1925/26,4,Valletta Rovers,6,2,1,3,5,23,5,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 3-0-3 e 6-23 gols"
+1925/26,5,Msida Saint-Joseph,6,2,0,4,3,7,4,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 2-0-4 e 3-10 gols"
+1925/26,6,St. George's,6,0,3,3,3,10,3,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 1-1-4 e 5-14 gols"
+1925/26,7,Sliema Rangers,6,1,1,4,2,14,3,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 0-2-4 e 3-11 gols"
+1926/27,1,Floriana,3,2,1,0,3,1,5,0,campeao,Wikipédia (ordem oficial),
+1926/27,2,Sliema Wanderers,3,1,1,1,3,2,3,0,,Wikipédia (ordem oficial),
+1926/27,3,St. George's,3,0,2,1,1,2,2,0,,Wikipédia (ordem oficial),
+1926/27,4,Valletta Rovers,3,0,2,1,1,3,2,0,,Wikipédia (ordem oficial),
+1927/28,1,Floriana,6,5,0,1,16,4,10,0,campeao,Wikipédia (ordem oficial),
+1927/28,2,Valletta,6,4,1,1,16,4,9,0,,Wikipédia (ordem oficial),
+1927/28,3,St. George's,6,2,2,2,13,4,6,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 2-2-2 e 13-7 gols"
+1927/28,4,Cottonera,6,3,0,3,8,15,6,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 3-0-3 e 11-15 gols"
+1927/28,5,Sliema Wanderers,6,2,1,3,6,6,5,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 2-1-3 e 6-9 gols"
+1927/28,6,Marsa,6,2,0,4,4,12,4,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 2-0-4 e 7-12 gols"
+1927/28,7,Sliema Rangers,6,1,0,5,5,23,2,0,,Wikipédia (ordem oficial),
+1928/29,1,Floriana,4,3,1,0,9,4,7,0,campeao,Wikipédia (ordem oficial),
+1928/29,2,Sliema Wanderers,4,1,2,1,5,6,4,0,,Wikipédia (ordem oficial),
+1928/29,3,Valletta,4,0,1,3,1,5,1,0,,Wikipédia (ordem oficial),
+1929/30,1,Sliema Wanderers,4,3,1,0,14,5,7,0,campeao,Wikipédia (ordem oficial),"o desempate ficou para a temporada seguinte e foi dado ao Sliema por W.O., porque o St. George's não formou time"
+1929/30,2,St. George's,4,3,1,0,15,4,7,0,,Wikipédia (ordem oficial),
+1929/30,3,Valletta,4,1,1,2,8,12,3,0,,Wikipédia (ordem oficial),
+1929/30,4,Sliema Rangers,4,0,2,2,3,10,2,0,,Wikipédia (ordem oficial),
+1929/30,5,Cottonera,4,0,1,3,3,12,1,0,,Wikipédia (ordem oficial),
+1930/31,1,Floriana,6,6,0,0,13,1,12,0,campeao,Wikipédia (ordem oficial),
+1930/31,2,Sliema Wanderers,6,2,2,2,10,9,6,0,,Wikipédia (ordem oficial),
+1930/31,3,Valletta,6,1,2,3,8,11,4,0,,Wikipédia (ordem oficial),
+1930/31,4,Hamrun Spartans,6,0,2,4,5,15,2,0,,Wikipédia (ordem oficial),
+1931/32,1,Valletta,3,2,1,0,6,1,5,0,campeao,Wikipédia (ordem oficial),
+1931/32,2,Sliema Wanderers,3,2,0,1,13,3,4,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 3 jogos, 2-0-1 e 14-3 gols"
+1931/32,3,Sliema Hotspurs,3,1,0,2,4,11,2,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 3 jogos, 1-0-2 e 4-12 gols"
+1931/32,4,Hamrun Spartans,3,0,1,2,2,10,1,0,,Wikipédia (ordem oficial),
+1932/33,1,Sliema Wanderers,3,2,1,0,9,2,5,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 3 jogos, 2-1-0 e 10-2 gols; o desempate foi dado ao Sliema por W.O., porque o Hibernians não apareceu"
+1932/33,2,Hibernians,3,2,1,0,7,2,5,0,,Wikipédia (ordem oficial),
+1932/33,3,Sliema Rangers,3,1,0,2,4,10,2,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 3 jogos, 1-0-2 e 4-11 gols"
+1932/33,4,Hamrun Spartans,3,0,0,3,1,7,0,0,,Wikipédia (ordem oficial),
+1933/34,1,Sliema Wanderers,4,2,1,1,6,4,5,0,campeao,Wikipédia (ordem oficial),
+1933/34,2,Hibernians,4,1,1,2,4,6,3,0,,Wikipédia (ordem oficial),
+1934/35,1,Floriana,6,5,1,0,15,1,11,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 5-1-0 e 18-1 gols"
+1934/35,2,Sliema Wanderers,6,5,0,1,28,4,10,0,,Wikipédia (ordem oficial),
+1934/35,3,Hibernians,6,4,1,1,15,3,9,0,,Wikipédia (ordem oficial),
+1934/35,4,Sliema Rangers,6,2,1,3,11,15,5,0,,Wikipédia (ordem oficial),
+1934/35,5,St. George's,6,1,2,3,2,10,4,0,,Wikipédia (ordem oficial),
+1934/35,6,Marsa,6,1,1,4,4,20,3,0,,Wikipédia (ordem oficial),
+1934/35,7,Hamrun Spartans,6,0,0,6,3,25,0,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 6 jogos, 0-0-6 e 3-28 gols"
+1935/36,1,Sliema Wanderers,4,3,0,1,10,3,6,0,campeao,Wikipédia (ordem oficial),
+1935/36,2,Floriana,4,2,1,1,9,4,5,0,,Wikipédia (ordem oficial),
+1935/36,3,Hibernians,4,0,1,3,2,14,1,0,,Wikipédia (ordem oficial),
+1936/37,1,Floriana,6,3,2,1,10,6,8,0,campeao,Wikipédia (ordem oficial),
+1936/37,2,Hibernians,6,2,2,2,5,6,6,0,,Wikipédia (ordem oficial),
+1936/37,3,Sliema Wanderers,6,1,3,2,7,5,5,0,,Wikipédia (ordem oficial),
+1936/37,4,St. George's,6,2,1,3,5,10,5,0,,Wikipédia (ordem oficial),
+1937/38,1,Sliema Wanderers,6,4,2,0,13,4,10,0,campeao,Wikipédia (ordem oficial),
+1937/38,2,Floriana,6,3,2,1,11,5,8,0,,Wikipédia (ordem oficial),
+1937/38,3,Valletta,6,0,3,3,4,9,3,0,,Wikipédia (ordem oficial),
+1937/38,4,St. George's,6,1,1,4,3,13,3,0,,Wikipédia (ordem oficial),
+1938/39,1,Sliema Wanderers,6,5,1,0,17,4,11,0,campeao,Wikipédia (ordem oficial),
+1938/39,2,Melita,6,2,1,3,9,12,5,0,,Wikipédia (ordem oficial),
+1938/39,3,St. George's,6,1,2,3,5,10,4,0,,Wikipédia (ordem oficial),
+1938/39,4,Valletta,6,1,2,3,4,9,4,0,,Wikipédia (ordem oficial),
+1939/40,1,Sliema Wanderers,10,7,2,1,39,16,16,0,campeao,Wikipédia (ordem oficial),
+1939/40,2,St. George's,10,7,2,1,22,7,16,0,,Wikipédia (ordem oficial),
+1939/40,3,Melita,10,5,0,5,17,20,10,0,,Wikipédia (ordem oficial),
+1939/40,4,Xewkija Tigers,10,3,3,4,15,14,9,0,,Wikipédia (ordem oficial),
+1939/40,5,Msida Saint-Joseph,10,2,1,7,10,32,5,0,,Wikipédia (ordem oficial),
+1939/40,6,Valletta,10,1,2,7,11,25,4,0,,Wikipédia (ordem oficial),
+1944/45,1,Valletta,3,2,0,1,7,3,4,0,campeao,Wikipédia (ordem oficial),
+1944/45,2,Sliema Wanderers,3,1,1,1,10,5,3,0,,Wikipédia (ordem oficial),
+1944/45,3,Floriana,3,1,1,1,3,5,3,0,,Wikipédia (ordem oficial),
+1944/45,4,Melita,3,1,0,2,4,11,2,0,,Wikipédia (ordem oficial),
+1945/46,1,Valletta,12,8,3,1,32,13,19,0,campeao,Wikipédia (ordem oficial),
+1945/46,2,Sliema Wanderers,12,8,1,3,39,15,17,0,,Wikipédia (ordem oficial),
+1945/46,3,Floriana,12,6,4,2,31,9,16,0,,Wikipédia (ordem oficial),
+1945/46,4,Hibernians,12,6,1,5,25,17,13,0,,Wikipédia (ordem oficial),
+1945/46,5,Melita,12,3,2,7,20,25,8,0,,Wikipédia (ordem oficial),
+1945/46,6,St. George's,12,2,3,7,17,41,7,0,,Wikipédia (ordem oficial),
+1945/46,7,Msida Saint-Joseph,12,1,2,9,17,61,4,0,rebaixado,Wikipédia (ordem oficial),
+1946/47,1,Hamrun Spartans,14,10,1,3,29,13,21,0,campeao,Wikipédia (ordem oficial),
+1946/47,2,Valletta,14,8,4,2,30,18,20,0,,Wikipédia (ordem oficial),
+1946/47,3,Floriana,14,7,3,4,30,17,17,0,,Wikipédia (ordem oficial),
+1946/47,4,Sliema Wanderers,14,6,2,6,30,25,14,0,,Wikipédia (ordem oficial),
+1946/47,5,Hibernians,14,5,2,7,25,34,12,0,,Wikipédia (ordem oficial),
+1946/47,6,Melita,14,4,3,7,29,39,11,0,,Wikipédia (ordem oficial),
+1946/47,7,St. George's,14,4,1,9,27,38,9,0,,Wikipédia (ordem oficial),
+1946/47,8,Naxxar Lions,14,2,4,8,20,36,8,0,,Wikipédia (ordem oficial),
+1947/48,1,Valletta,14,10,3,1,44,16,23,0,campeao,Wikipédia (ordem oficial),
+1947/48,2,Hamrun Spartans,14,10,1,3,43,27,21,0,,Wikipédia (ordem oficial),
+1947/48,3,Sliema Wanderers,14,7,5,2,35,23,19,0,,Wikipédia (ordem oficial),
+1947/48,4,Floriana,14,6,3,5,31,23,15,0,,Wikipédia (ordem oficial),
+1947/48,5,St. George's,14,6,2,6,31,40,14,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 5-3-6 e 31-40 gols"
+1947/48,6,Hibernians,14,4,3,7,29,35,11,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 4-4-6 e 29-35 gols"
+1947/48,7,Naxxar Lions,14,2,4,8,16,29,8,0,,Wikipédia (ordem oficial),
+1947/48,8,Melita,14,0,1,13,13,49,1,0,rebaixado,Wikipédia (ordem oficial),
+1948/49,1,Sliema Wanderers,14,11,0,3,33,15,22,0,campeao,Wikipédia (ordem oficial),
+1948/49,2,Hamrun Spartans,14,9,2,3,38,22,20,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 9-2-3 e 38-20 gols"
+1948/49,3,Valletta,14,9,1,4,40,20,19,0,,Wikipédia (ordem oficial),
+1948/49,4,Floriana,14,6,5,3,24,19,17,0,,Wikipédia (ordem oficial),
+1948/49,5,Hibernians,14,5,5,4,24,20,15,0,,Wikipédia (ordem oficial),
+1948/49,6,St. Andrews,14,3,1,10,13,33,7,0,,Wikipédia (ordem oficial),
+1948/49,7,St. George's,14,1,4,9,19,42,6,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 1-4-9 e 17-42 gols"
+1948/49,8,Naxxar Lions,14,2,2,10,13,33,6,0,rebaixado,Wikipédia (ordem oficial),
+1949/50,1,Floriana,14,11,1,2,42,8,23,0,campeao,Wikipédia (ordem oficial),
+1949/50,2,Hamrun Spartans,14,10,2,2,37,14,22,0,,Wikipédia (ordem oficial),
+1949/50,3,Sliema Wanderers,14,8,3,3,31,15,19,0,,Wikipédia (ordem oficial),
+1949/50,4,Valletta,14,7,2,5,30,14,16,0,,Wikipédia (ordem oficial),
+1949/50,5,St. George's,14,6,2,6,23,34,14,0,,Wikipédia (ordem oficial),
+1949/50,6,Hibernians,14,2,4,8,10,26,8,0,,Wikipédia (ordem oficial),
+1949/50,7,St. Andrews,14,2,2,10,15,42,6,0,,Wikipédia (ordem oficial),
+1949/50,8,Birkirkara,14,0,4,10,6,41,4,0,rebaixado,Wikipédia (ordem oficial),
+1950/51,1,Floriana,14,10,3,1,37,12,23,0,campeao,Wikipédia (ordem oficial),
+1950/51,2,Hibernians,14,9,2,3,21,12,20,0,,Wikipédia (ordem oficial),
+1950/51,3,Valletta,14,8,2,4,38,13,18,0,,Wikipédia (ordem oficial),
+1950/51,4,Sliema Wanderers,14,8,2,4,25,11,18,0,,Wikipédia (ordem oficial),
+1950/51,5,Hamrun Spartans,14,7,1,6,30,14,15,0,,Wikipédia (ordem oficial),
+1950/51,6,St. George's,14,5,1,8,18,32,11,0,,Wikipédia (ordem oficial),
+1950/51,7,Żabbar St. Patrick,14,3,0,11,12,50,6,0,,Wikipédia (ordem oficial),
+1950/51,8,St. Andrews,14,0,1,13,8,45,1,0,rebaixado,Wikipédia (ordem oficial),
+1951/52,1,Floriana,14,11,2,1,48,12,24,0,campeao,Wikipédia (ordem oficial),
+1951/52,2,Hamrun Spartans,14,9,2,3,32,16,20,0,,Wikipédia (ordem oficial),
+1951/52,3,Sliema Wanderers,14,7,5,2,27,15,19,0,,Wikipédia (ordem oficial),
+1951/52,4,Valletta,14,7,2,5,34,19,16,0,,Wikipédia (ordem oficial),
+1951/52,5,Hibernians,14,5,5,4,33,22,13,-2,,Wikipédia (ordem oficial),2 pontos a menos
+1951/52,6,St. George's,14,5,1,8,18,28,11,0,,Wikipédia (ordem oficial),
+1951/52,7,Rabat Ajax,14,1,3,10,10,37,5,0,,Wikipédia (ordem oficial),
+1951/52,8,Żabbar St. Patrick,14,0,2,12,10,63,4,2,rebaixado,Wikipédia (ordem oficial),2 pontos de bônus
+1952/53,1,Floriana,14,9,3,2,27,12,21,0,campeao,Wikipédia (ordem oficial),
+1952/53,2,Birkirkara,14,9,2,3,19,10,20,0,,Wikipédia (ordem oficial),
+1952/53,3,Valletta,14,7,5,2,26,17,19,0,,Wikipédia (ordem oficial),
+1952/53,4,Sliema Wanderers,14,4,5,5,20,16,13,0,,Wikipédia (ordem oficial),
+1952/53,5,Hibernians,14,4,4,6,22,25,12,0,,Wikipédia (ordem oficial),
+1952/53,6,Rabat Ajax,14,4,3,7,13,18,11,0,,Wikipédia (ordem oficial),
+1952/53,7,Hamrun Spartans,14,3,3,8,14,19,9,0,,Wikipédia (ordem oficial),
+1952/53,8,St. George's,14,2,3,9,10,34,7,0,rebaixado,Wikipédia (ordem oficial),
+1953/54,1,Sliema Wanderers,14,9,2,3,31,16,20,0,campeao,Wikipédia (ordem oficial),
+1953/54,2,Floriana,14,8,3,3,26,17,19,0,,Wikipédia (ordem oficial),
+1953/54,3,Hamrun Spartans,14,6,4,4,25,17,16,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 6-4-4 e 26-18 gols"
+1953/54,4,Rabat Ajax,14,6,4,4,25,18,16,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 6-4-4 e 26-20 gols"
+1953/54,5,Valletta,14,5,3,6,17,20,13,0,,Wikipédia (ordem oficial),
+1953/54,6,Hibernians,14,5,2,7,16,23,12,0,,Wikipédia (ordem oficial),
+1953/54,7,Birkirkara,14,3,4,7,11,16,10,0,,Wikipédia (ordem oficial),
+1953/54,8,Melita,14,3,0,11,9,33,6,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 3-0-11 e 10-33 gols"
+1954/55,1,Floriana,14,13,0,1,40,7,26,0,campeao,Wikipédia (ordem oficial),
+1954/55,2,Sliema Wanderers,14,10,1,3,33,16,21,0,,Wikipédia (ordem oficial),
+1954/55,3,Hamrun Spartans,14,7,4,3,23,8,18,0,,Wikipédia (ordem oficial),
+1954/55,4,Valletta,14,5,3,6,18,22,13,0,,Wikipédia (ordem oficial),
+1954/55,5,Birkirkara,14,4,2,8,17,23,10,0,,Wikipédia (ordem oficial),
+1954/55,6,Hibernians,14,4,2,8,18,32,10,0,,Wikipédia (ordem oficial),
+1954/55,7,Rabat Ajax,14,2,5,7,12,28,9,0,,Wikipédia (ordem oficial),
+1954/55,8,St. George's,14,1,3,10,15,40,5,0,rebaixado,Wikipédia (ordem oficial),
+1955/56,1,Sliema Wanderers,14,12,0,2,48,12,24,0,campeao,Wikipédia (ordem oficial),
+1955/56,2,Floriana,14,8,3,3,30,15,19,0,,Wikipédia (ordem oficial),
+1955/56,3,Hamrun Spartans,14,5,4,5,19,19,14,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 5-4-5 e 18-20 gols"
+1955/56,4,Birkirkara,14,4,5,5,16,22,13,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 4-5-5 e 17-21 gols"
+1955/56,5,Hibernians,14,5,3,6,13,23,13,0,,Wikipédia (ordem oficial),
+1955/56,6,Valletta,14,3,5,6,14,25,11,0,,Wikipédia (ordem oficial),
+1955/56,7,Rabat Ajax,14,2,6,6,16,25,10,0,,Wikipédia (ordem oficial),
+1955/56,8,Vittoriosa Stars,14,3,2,9,11,26,8,0,rebaixado,Wikipédia (ordem oficial),
+1956/57,1,Sliema Wanderers,14,12,2,0,43,6,26,0,campeao,Wikipédia (ordem oficial),
+1956/57,2,Valletta,14,9,2,3,29,15,20,0,,Wikipédia (ordem oficial),
+1956/57,3,Floriana,14,9,1,4,31,17,19,0,,Wikipédia (ordem oficial),
+1956/57,4,Hamrun Spartans,14,5,3,6,14,16,13,0,,Wikipédia (ordem oficial),
+1956/57,5,Rabat Ajax,14,4,2,8,17,34,10,0,,Wikipédia (ordem oficial),
+1956/57,6,Birkirkara,14,2,5,7,17,26,9,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 1-7-6 e 17-28 gols"
+1956/57,7,Hibernians,14,3,3,8,13,21,9,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 3-3-8 e 16-22 gols"
+1956/57,8,Marsa,14,1,4,9,14,43,6,0,rebaixado,Wikipédia (ordem oficial),
+1957/58,1,Floriana,14,12,0,2,43,7,24,0,campeao,Wikipédia (ordem oficial),
+1957/58,2,Sliema Wanderers,14,10,1,3,32,11,21,0,,Wikipédia (ordem oficial),
+1957/58,3,Hamrun Spartans,14,9,1,4,18,15,19,0,,Wikipédia (ordem oficial),
+1957/58,4,Valletta,14,6,3,5,23,18,15,0,,Wikipédia (ordem oficial),
+1957/58,5,Hibernians,14,5,2,7,16,26,12,0,,Wikipédia (ordem oficial),
+1957/58,6,Birkirkara,14,4,1,9,14,31,9,0,,Wikipédia (ordem oficial),
+1957/58,7,Rabat Ajax,14,3,2,9,16,32,8,0,,Wikipédia (ordem oficial),
+1957/58,8,St. George's,14,1,2,11,11,33,4,0,rebaixado,Wikipédia (ordem oficial),
+1958/59,1,Valletta,14,10,3,1,39,11,23,0,campeao,Wikipédia (ordem oficial),
+1958/59,2,Sliema Wanderers,14,9,0,5,31,21,18,0,,Wikipédia (ordem oficial),
+1958/59,3,Hamrun Spartans,14,7,1,6,30,26,15,0,,Wikipédia (ordem oficial),
+1958/59,4,Floriana,14,5,2,7,21,26,12,0,,Wikipédia (ordem oficial),
+1958/59,5,Hibernians,14,5,2,7,15,22,12,0,,Wikipédia (ordem oficial),
+1958/59,6,Birkirkara,14,5,2,7,22,30,12,0,,Wikipédia (ordem oficial),
+1958/59,7,Marsa,14,4,4,6,17,25,12,0,,Wikipédia (ordem oficial),
+1958/59,8,Rabat Ajax,14,3,2,9,19,33,8,0,rebaixado,Wikipédia (ordem oficial),
+1959/60,1,Valletta,14,11,2,1,40,8,24,0,campeao,Wikipédia (ordem oficial),
+1959/60,2,Hibernians,14,9,2,3,31,9,20,0,,Wikipédia (ordem oficial),
+1959/60,3,Floriana,14,5,6,3,25,15,16,0,,Wikipédia (ordem oficial),
+1959/60,4,St. George's,14,6,3,5,25,26,15,0,,Wikipédia (ordem oficial),
+1959/60,5,Sliema Wanderers,14,5,5,4,19,20,15,0,,Wikipédia (ordem oficial),
+1959/60,6,Marsa,14,2,5,7,17,42,9,0,,Wikipédia (ordem oficial),
+1959/60,7,Hamrun Spartans,14,0,7,7,15,31,7,0,,Wikipédia (ordem oficial),
+1959/60,8,Birkirkara,14,2,2,10,11,32,6,0,rebaixado,Wikipédia (ordem oficial),
+1960/61,1,Hibernians,14,12,1,1,34,13,25,0,campeao,Wikipédia (ordem oficial),
+1960/61,2,Valletta,14,10,2,2,38,10,22,0,,Wikipédia (ordem oficial),
+1960/61,3,Sliema Wanderers,14,9,2,3,31,16,20,0,,Wikipédia (ordem oficial),
+1960/61,4,Floriana,14,6,2,6,32,27,14,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 6-1-7 e 31-27 gols"
+1960/61,5,St. George's,14,4,3,7,23,31,11,0,,Wikipédia (ordem oficial),
+1960/61,6,Hamrun Spartans,14,2,4,8,16,25,8,0,,Wikipédia (ordem oficial),
+1960/61,7,Żabbar St. Patrick,14,4,0,10,12,37,8,0,,Wikipédia (ordem oficial),
+1960/61,8,Marsa,14,1,2,11,9,36,4,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 1-3-10 e 9-35 gols"
+1961/62,1,Floriana,14,14,0,0,43,10,28,0,campeao,Wikipédia (ordem oficial),
+1961/62,2,Valletta,14,12,0,2,38,10,24,0,,Wikipédia (ordem oficial),
+1961/62,3,Sliema Wanderers,14,7,3,4,25,20,17,0,,Wikipédia (ordem oficial),
+1961/62,4,Hibernians,14,5,3,6,27,21,13,0,,Wikipédia (ordem oficial),
+1961/62,5,Hamrun Spartans,14,3,4,7,21,28,10,0,,Wikipédia (ordem oficial),
+1961/62,6,Birkirkara,14,4,1,9,19,40,9,0,,Wikipédia (ordem oficial),
+1961/62,7,St. George's,14,3,1,10,15,28,7,0,,Wikipédia (ordem oficial),
+1961/62,8,Żabbar St. Patrick,14,1,2,11,13,44,4,0,rebaixado,Wikipédia (ordem oficial),
+1962/63,1,Valletta,14,11,2,1,46,9,24,0,campeao,Wikipédia (ordem oficial),
+1962/63,2,Hibernians,14,10,1,3,35,11,21,0,,Wikipédia (ordem oficial),
+1962/63,3,Sliema Wanderers,14,9,3,2,26,13,21,0,,Wikipédia (ordem oficial),
+1962/63,4,Floriana,14,7,2,5,30,22,16,0,,Wikipédia (ordem oficial),
+1962/63,5,Hamrun Spartans,14,5,4,5,21,19,14,0,,Wikipédia (ordem oficial),
+1962/63,6,St. George's,14,3,3,8,17,28,9,0,,Wikipédia (ordem oficial),
+1962/63,7,Rabat Ajax,14,3,0,11,14,37,6,0,,Wikipédia (ordem oficial),
+1962/63,8,Birkirkara,14,0,1,13,8,58,1,0,rebaixado,Wikipédia (ordem oficial),
+1963/64,1,Sliema Wanderers,14,13,0,1,39,9,26,0,campeao,Wikipédia (ordem oficial),
+1963/64,2,Valletta,14,10,2,2,44,8,22,0,,Wikipédia (ordem oficial),
+1963/64,3,Hibernians,14,7,3,4,26,16,17,0,,Wikipédia (ordem oficial),
+1963/64,4,Floriana,14,7,3,4,22,18,17,0,,Wikipédia (ordem oficial),
+1963/64,5,Hamrun Spartans,14,4,3,7,14,26,11,0,,Wikipédia (ordem oficial),
+1963/64,6,Rabat Ajax,14,4,2,8,24,37,10,0,,Wikipédia (ordem oficial),
+1963/64,7,Melita,14,3,2,9,9,26,8,0,rebaixado,Wikipédia (ordem oficial),
+1963/64,8,St. George's,14,0,1,13,8,46,1,0,rebaixado,Wikipédia (ordem oficial),
+1964/65,1,Sliema Wanderers,12,9,2,1,36,9,20,0,campeao,Wikipédia (ordem oficial),
+1964/65,2,Valletta,12,8,2,2,42,6,18,0,,Wikipédia (ordem oficial),
+1964/65,3,Hibernians,12,7,2,3,31,13,16,0,,Wikipédia (ordem oficial),
+1964/65,4,Floriana,12,5,3,4,27,18,13,0,,Wikipédia (ordem oficial),
+1964/65,5,Hamrun Spartans,12,3,3,6,17,24,9,0,,Wikipédia (ordem oficial),
+1964/65,6,Gżira United,12,3,0,9,12,30,6,0,rebaixado,Wikipédia (ordem oficial),
+1964/65,7,Rabat Ajax,12,1,0,11,3,68,2,0,rebaixado,Wikipédia (ordem oficial),
+1965/66,1,Sliema Wanderers,10,7,3,0,24,7,17,0,campeao,Wikipédia (ordem oficial),
+1965/66,2,Floriana,10,5,1,4,16,11,11,0,,Wikipédia (ordem oficial),
+1965/66,3,Hibernians,10,2,6,2,10,8,10,0,,Wikipédia (ordem oficial),
+1965/66,4,Valletta,10,2,5,3,11,13,9,0,,Wikipédia (ordem oficial),
+1965/66,5,Hamrun Spartans,10,2,4,4,6,14,8,0,,Wikipédia (ordem oficial),
+1965/66,6,Birkirkara,10,0,5,5,8,22,5,0,rebaixado,Wikipédia (ordem oficial),
+1966/67,1,Hibernians,10,6,4,0,15,2,16,0,campeao,Wikipédia (ordem oficial),
+1966/67,2,Sliema Wanderers,10,7,2,1,25,7,16,0,,Wikipédia (ordem oficial),
+1966/67,3,Floriana,10,4,2,4,13,12,10,0,,Wikipédia (ordem oficial),
+1966/67,4,Valletta,10,4,3,3,14,11,9,-2,,Wikipédia (ordem oficial),2 pontos a menos
+1966/67,5,Hamrun Spartans,10,1,2,7,12,28,4,0,,Wikipédia (ordem oficial),
+1966/67,6,St. George's,10,0,3,7,9,28,3,0,,Wikipédia (ordem oficial),
+1967/68,1,Floriana,14,11,3,0,25,3,25,0,campeao,Wikipédia (ordem oficial),
+1967/68,2,Sliema Wanderers,14,9,2,3,36,11,20,0,,Wikipédia (ordem oficial),
+1967/68,3,Hibernians,14,8,2,4,17,8,18,0,,Wikipédia (ordem oficial),
+1967/68,4,Valletta,14,6,1,7,14,16,13,0,,Wikipédia (ordem oficial),
+1967/68,5,Hamrun Spartans,14,4,4,6,15,24,12,0,,Wikipédia (ordem oficial),
+1967/68,6,St. George's,14,3,4,7,13,25,10,0,,Wikipédia (ordem oficial),
+1967/68,7,Msida Saint-Joseph,14,4,0,10,11,23,8,0,rebaixado,Wikipédia (ordem oficial),
+1967/68,8,Qormi,14,2,2,10,10,31,6,0,rebaixado,Wikipédia (ordem oficial),
+1968/69,1,Hibernians,14,9,3,2,28,11,21,0,campeao,Wikipédia (ordem oficial),
+1968/69,2,Floriana,14,7,4,3,19,10,18,0,,Wikipédia (ordem oficial),
+1968/69,3,Valletta,14,8,2,4,23,9,18,0,,Wikipédia (ordem oficial),
+1968/69,4,Sliema Wanderers,14,6,5,3,14,8,17,0,,Wikipédia (ordem oficial),
+1968/69,5,Gżira United,14,8,0,6,21,17,16,0,,Wikipédia (ordem oficial),
+1968/69,6,Hamrun Spartans,14,3,4,7,10,17,10,0,,Wikipédia (ordem oficial),
+1968/69,7,Birkirkara,14,3,1,10,13,29,7,0,rebaixado,Wikipédia (ordem oficial),
+1968/69,8,St. George's,14,2,1,11,9,36,5,0,rebaixado,Wikipédia (ordem oficial),
+1969/70,1,Floriana,14,9,4,1,19,7,22,0,campeao,Wikipédia (ordem oficial),
+1969/70,2,Sliema Wanderers,14,7,5,2,24,9,19,0,,Wikipédia (ordem oficial),
+1969/70,3,Hibernians,14,7,3,4,19,10,17,0,,Wikipédia (ordem oficial),
+1969/70,4,Valletta,14,6,5,3,13,6,17,0,,Wikipédia (ordem oficial),
+1969/70,5,Gżira United,14,6,1,7,13,18,13,0,,Wikipédia (ordem oficial),
+1969/70,6,Qormi,14,4,4,6,12,16,12,0,,Wikipédia (ordem oficial),
+1969/70,7,Hamrun Spartans,14,3,5,6,11,19,11,0,rebaixado,Wikipédia (ordem oficial),
+1969/70,8,Msida Saint-Joseph,14,0,1,13,8,34,1,0,rebaixado,Wikipédia (ordem oficial),
+1970/71,1,Sliema Wanderers,14,7,6,1,17,5,20,0,campeao,Wikipédia (ordem oficial),
+1970/71,2,Marsa,14,7,6,1,15,6,20,0,,Wikipédia (ordem oficial),
+1970/71,3,Gżira United,14,6,5,3,16,11,17,0,,Wikipédia (ordem oficial),
+1970/71,4,Hibernians,14,6,4,4,12,8,16,0,,Wikipédia (ordem oficial),
+1970/71,5,Valletta,14,6,3,5,11,9,15,0,,Wikipédia (ordem oficial),
+1970/71,6,Floriana,14,4,5,5,17,15,13,0,,Wikipédia (ordem oficial),
+1970/71,7,Qormi,14,2,2,10,7,23,6,0,,Wikipédia (ordem oficial),
+1970/71,8,Żebbuġ Rangers,14,2,1,11,11,29,5,0,,Wikipédia (ordem oficial),
+1971/72,1,Sliema Wanderers,18,10,6,2,28,7,26,0,campeao,Wikipédia (ordem oficial),
+1971/72,2,Floriana,18,10,6,2,17,7,26,0,,Wikipédia (ordem oficial),
+1971/72,3,Valletta,18,10,4,4,18,13,24,0,,Wikipédia (ordem oficial),
+1971/72,4,Hibernians,18,5,8,5,11,11,18,0,,Wikipédia (ordem oficial),
+1971/72,5,Birkirkara,18,4,9,5,17,12,17,0,,Wikipédia (ordem oficial),
+1971/72,6,Gżira United,18,5,7,6,12,12,17,0,,Wikipédia (ordem oficial),
+1971/72,7,Marsa,18,5,6,7,17,22,16,0,,Wikipédia (ordem oficial),
+1971/72,8,Hamrun Spartans,18,4,7,7,13,13,15,0,,Wikipédia (ordem oficial),
+1971/72,9,Żebbuġ Rangers,18,3,7,8,16,32,13,0,rebaixado,Wikipédia (ordem oficial),
+1971/72,10,Qormi,18,1,6,11,6,26,8,0,rebaixado,Wikipédia (ordem oficial),
+1972/73,1,Floriana,18,12,2,4,31,10,26,0,campeao,Wikipédia (ordem oficial),
+1972/73,2,Sliema Wanderers,18,10,5,3,34,14,25,0,,Wikipédia (ordem oficial),
+1972/73,3,Hamrun Spartans,18,10,5,3,25,10,25,0,,Wikipédia (ordem oficial),
+1972/73,4,Valletta,18,9,6,3,29,14,24,0,,Wikipédia (ordem oficial),
+1972/73,5,Birkirkara,18,8,8,2,17,9,24,0,,Wikipédia (ordem oficial),
+1972/73,6,Hibernians,18,5,5,8,15,15,15,0,,Wikipédia (ordem oficial),
+1972/73,7,Gżira United,18,5,5,8,13,20,15,0,,Wikipédia (ordem oficial),
+1972/73,8,Marsa,18,4,6,8,15,22,14,0,,Wikipédia (ordem oficial),
+1972/73,9,St. George's,18,2,5,11,7,25,9,0,rebaixado,Wikipédia (ordem oficial),
+1972/73,10,Żabbar St. Patrick,18,1,1,16,11,58,3,0,rebaixado,Wikipédia (ordem oficial),
+1973/74,1,Valletta,18,12,4,2,23,8,28,0,campeao,Wikipédia (ordem oficial),
+1973/74,2,Hibernians,18,10,4,4,21,9,24,0,,Wikipédia (ordem oficial),
+1973/74,3,Floriana,18,7,7,4,32,21,21,0,,Wikipédia (ordem oficial),
+1973/74,4,Sliema Wanderers,18,8,5,5,25,14,21,0,,Wikipédia (ordem oficial),
+1973/74,5,Żebbuġ Rangers,18,4,7,7,8,13,15,0,,Wikipédia (ordem oficial),
+1973/74,6,Marsa,18,5,5,8,19,25,15,0,,Wikipédia (ordem oficial),
+1973/74,7,Gżira United,18,5,5,8,16,23,15,0,,Wikipédia (ordem oficial),
+1973/74,8,Birkirkara,18,3,8,7,12,19,14,0,,Wikipédia (ordem oficial),
+1973/74,9,Qormi,18,5,4,9,10,23,14,0,rebaixado,Wikipédia (ordem oficial),
+1973/74,10,Hamrun Spartans,18,2,9,7,11,22,13,0,rebaixado,Wikipédia (ordem oficial),
+1974/75,1,Floriana,18,14,3,1,36,9,31,0,campeao,Wikipédia (ordem oficial),
+1974/75,2,Sliema Wanderers,18,11,2,5,30,20,24,0,,Wikipédia (ordem oficial),
+1974/75,3,St. George's,18,8,7,3,21,12,23,0,,Wikipédia (ordem oficial),
+1974/75,4,Birkirkara,18,8,4,6,17,21,20,0,,Wikipédia (ordem oficial),
+1974/75,5,Valletta,18,8,3,7,21,15,19,0,,Wikipédia (ordem oficial),
+1974/75,6,Żebbuġ Rangers,18,4,8,6,16,16,16,0,,Wikipédia (ordem oficial),
+1974/75,7,Marsa,18,6,3,9,16,17,15,0,,Wikipédia (ordem oficial),
+1974/75,8,Hibernians,18,5,5,8,16,19,15,0,,Wikipédia (ordem oficial),
+1974/75,9,Gżira United,18,5,4,9,14,28,14,0,rebaixado,Wikipédia (ordem oficial),
+1974/75,10,Mosta,18,1,1,16,10,40,3,0,rebaixado,Wikipédia (ordem oficial),
+1975/76,1,Sliema Wanderers,18,11,4,3,35,13,26,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 11-4-3 e 34-13 gols"
+1975/76,2,Floriana,18,9,7,2,27,12,25,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 9-7-2 e 27-14 gols"
+1975/76,3,Hibernians,18,7,6,5,17,17,20,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 7-6-5 e 17-18 gols"
+1975/76,4,Żebbuġ Rangers,18,7,6,5,20,25,20,0,,Wikipédia (ordem oficial),
+1975/76,5,Valletta,18,6,6,6,34,26,18,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 6-6-6 e 34-27 gols"
+1975/76,6,Msida Saint-Joseph,18,7,4,7,21,24,18,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 7-4-7 e 22-23 gols"
+1975/76,7,Senglea Athletic,18,4,8,6,16,22,16,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 4-8-6 e 16-21 gols"
+1975/76,8,St. George's,18,4,6,8,17,25,14,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 4-6-8 e 18-25 gols"
+1975/76,9,Marsa,18,3,6,9,20,35,12,0,rebaixado,Wikipédia (ordem oficial),
+1975/76,10,Birkirkara,18,1,9,8,10,18,11,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 1-9-8 e 11-18 gols"
+1976/77,1,Floriana,18,15,3,0,53,12,33,0,campeao,Wikipédia (ordem oficial),
+1976/77,2,Sliema Wanderers,18,10,7,1,34,14,27,0,,Wikipédia (ordem oficial),
+1976/77,3,Valletta,18,10,5,3,43,19,25,0,,Wikipédia (ordem oficial),
+1976/77,4,Hibernians,18,9,5,4,34,28,23,0,,Wikipédia (ordem oficial),
+1976/77,5,Hamrun Spartans,18,6,3,9,24,20,15,0,,Wikipédia (ordem oficial),
+1976/77,6,Vittoriosa Stars,18,5,4,9,19,35,14,0,,Wikipédia (ordem oficial),
+1976/77,7,St. George's,18,4,6,8,20,42,14,0,,Wikipédia (ordem oficial),
+1976/77,8,Msida Saint-Joseph,18,4,5,9,23,36,13,0,,Wikipédia (ordem oficial),
+1976/77,9,Żebbuġ Rangers,18,5,3,10,20,27,13,0,rebaixado,Wikipédia (ordem oficial),
+1976/77,10,Senglea Athletic,18,0,3,15,14,51,3,0,rebaixado,Wikipédia (ordem oficial),
+1977/78,1,Valletta,18,12,4,2,44,6,28,0,campeao,Wikipédia (ordem oficial),
+1977/78,2,Hibernians,18,11,4,3,39,14,26,0,,Wikipédia (ordem oficial),
+1977/78,3,Sliema Wanderers,18,8,8,2,28,14,24,0,,Wikipédia (ordem oficial),
+1977/78,4,Floriana,18,9,6,3,34,13,23,-1,,Wikipédia (ordem oficial),1 ponto a menos
+1977/78,5,Hamrun Spartans,18,7,7,4,27,13,22,1,,Wikipédia (ordem oficial),1 ponto de bônus
+1977/78,6,Msida Saint-Joseph,18,5,7,6,19,34,17,0,,Wikipédia (ordem oficial),
+1977/78,7,Marsa,18,5,5,8,20,27,15,0,,Wikipédia (ordem oficial),
+1977/78,8,St. George's,18,3,7,8,17,31,13,0,,Wikipédia (ordem oficial),
+1977/78,9,Birkirkara,18,3,2,13,11,38,8,0,rebaixado,Wikipédia (ordem oficial),
+1977/78,10,Vittoriosa Stars,18,1,2,15,9,58,4,0,rebaixado,Wikipédia (ordem oficial),
+1978/79,1,Hibernians,14,10,2,2,23,11,22,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,2,Valletta,14,8,4,2,25,9,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,3,Sliema Wanderers,14,9,0,5,23,14,18,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,4,Floriana,14,7,3,4,24,13,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,5,Hamrun Spartans,18,9,4,5,27,17,23,1,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,6,Marsa,18,8,5,5,30,16,23,2,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,7,St. George's,18,6,3,9,23,36,17,2,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,8,Qormi,18,4,5,9,24,27,13,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,9,Għaxaq,18,4,2,12,18,37,11,1,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1978/79,10,Msida Saint-Joseph,18,2,2,14,9,46,6,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1979/80,1,Valletta,18,14,3,1,59,8,31,0,campeao,Wikipédia (ordem oficial),
+1979/80,2,Sliema Wanderers,18,13,2,3,47,11,28,0,,Wikipédia (ordem oficial),
+1979/80,3,Floriana,18,12,4,2,35,6,28,0,,Wikipédia (ordem oficial),
+1979/80,4,Hibernians,18,11,4,3,46,11,26,0,,Wikipédia (ordem oficial),
+1979/80,5,Hamrun Spartans,18,9,2,7,28,24,20,0,,Wikipédia (ordem oficial),
+1979/80,6,Birkirkara,18,6,2,10,23,38,14,0,,Wikipédia (ordem oficial),
+1979/80,7,Marsa,18,6,1,11,14,40,13,0,,Wikipédia (ordem oficial),
+1979/80,8,Żebbuġ Rangers,18,2,4,12,9,31,8,0,rebaixado,Wikipédia (ordem oficial),
+1979/80,9,Qormi,18,3,1,14,13,65,7,0,rebaixado,Wikipédia (ordem oficial),
+1979/80,10,St. George's,18,1,3,14,9,49,5,0,rebaixado,Wikipédia (ordem oficial),
+1980/81,1,Hibernians,14,12,2,0,34,10,26,0,campeao,Wikipédia (ordem oficial),
+1980/81,2,Sliema Wanderers,14,10,3,1,27,8,23,0,,Wikipédia (ordem oficial),
+1980/81,3,Hamrun Spartans,14,7,1,6,19,16,15,0,,Wikipédia (ordem oficial),
+1980/81,4,Floriana,14,5,5,4,17,13,15,0,,Wikipédia (ordem oficial),
+1980/81,5,Valletta,14,6,1,7,25,17,13,0,,Wikipédia (ordem oficial),
+1980/81,6,Żurrieq,14,4,4,6,15,17,12,0,,Wikipédia (ordem oficial),
+1980/81,7,Birkirkara,14,2,1,11,9,35,5,0,rebaixado,Wikipédia (ordem oficial),
+1980/81,8,Marsa,14,1,1,12,5,35,3,0,rebaixado,Wikipédia (ordem oficial),
+1981/82,1,Hibernians,14,12,2,0,36,7,26,0,campeao,Wikipédia (ordem oficial),
+1981/82,2,Sliema Wanderers,14,8,2,4,24,20,18,0,,Wikipédia (ordem oficial),
+1981/82,3,Żurrieq,14,7,2,5,19,13,16,0,,Wikipédia (ordem oficial),
+1981/82,4,Floriana,14,7,2,5,22,15,16,0,,Wikipédia (ordem oficial),
+1981/82,5,Valletta,14,5,3,6,17,18,13,0,,Wikipédia (ordem oficial),
+1981/82,6,Hamrun Spartans,14,5,2,7,19,23,12,0,,Wikipédia (ordem oficial),
+1981/82,7,Senglea Athletic,14,4,2,8,13,27,10,0,rebaixado,Wikipédia (ordem oficial),
+1981/82,8,Gżira United,14,0,1,13,7,34,1,0,rebaixado,Wikipédia (ordem oficial),
+1982/83,1,Hamrun Spartans,14,10,4,0,24,4,24,0,campeao,Wikipédia (ordem oficial),
+1982/83,2,Valletta,14,7,2,5,15,13,16,0,,Wikipédia (ordem oficial),
+1982/83,3,Rabat Ajax,14,6,4,4,20,19,16,0,,Wikipédia (ordem oficial),
+1982/83,4,Hibernians,14,4,7,3,16,14,15,0,,Wikipédia (ordem oficial),
+1982/83,5,Żurrieq,14,4,6,4,7,8,14,0,,Wikipédia (ordem oficial),
+1982/83,6,Floriana,14,3,7,4,8,7,13,0,,Wikipédia (ordem oficial),
+1982/83,7,Sliema Wanderers,14,4,4,6,14,11,12,0,rebaixado,Wikipédia (ordem oficial),
+1982/83,8,Żebbuġ Rangers,14,0,2,12,5,33,2,0,rebaixado,Wikipédia (ordem oficial),
+1983/84,1,Valletta,13,7,4,2,12,6,17,-1,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",1 ponto a menos
+1983/84,2,Rabat Ajax,13,5,6,2,12,6,16,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1983/84,3,Hamrun Spartans,13,6,4,3,15,8,16,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1983/84,4,Hibernians,13,3,4,6,9,14,10,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1983/84,5,Żurrieq,13,6,6,1,13,4,18,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1983/84,6,Floriana,13,5,3,5,11,10,13,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1983/84,7,Żabbar St. Patrick,13,2,3,8,6,20,7,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1983/84,8,Birkirkara,13,1,4,8,3,13,6,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1984/85,1,Rabat Ajax,13,5,7,1,19,12,17,0,campeao,Wikipédia (ordem oficial),
+1984/85,2,Hamrun Spartans,13,4,8,1,18,8,16,0,,Wikipédia (ordem oficial),
+1984/85,3,Sliema Wanderers,13,5,5,3,13,10,15,0,,Wikipédia (ordem oficial),
+1984/85,4,Valletta,13,6,2,5,18,15,14,0,,Wikipédia (ordem oficial),
+1984/85,5,Żurrieq,13,5,4,4,18,14,14,0,,Wikipédia (ordem oficial),
+1984/85,6,Hibernians,13,5,4,4,14,12,14,0,,Wikipédia (ordem oficial),
+1984/85,7,Floriana,13,4,5,4,11,11,13,0,rebaixado,Wikipédia (ordem oficial),
+1984/85,8,Marsa,13,0,1,12,6,35,1,0,rebaixado,Wikipédia (ordem oficial),
+1985/86,1,Rabat Ajax,14,9,5,0,20,5,23,0,campeao,Wikipédia (ordem oficial),
+1985/86,2,Hibernians,14,5,8,1,18,10,18,0,,Wikipédia (ordem oficial),
+1985/86,3,Hamrun Spartans,14,5,7,2,12,7,17,0,,Wikipédia (ordem oficial),
+1985/86,4,Valletta,14,7,3,4,19,16,17,0,,Wikipédia (ordem oficial),
+1985/86,5,Żurrieq,14,5,4,5,25,14,14,0,,Wikipédia (ordem oficial),
+1985/86,6,Sliema Wanderers,14,4,3,7,19,22,11,0,,Wikipédia (ordem oficial),
+1985/86,7,Birkirkara,14,1,4,9,9,25,6,0,rebaixado,Wikipédia (ordem oficial),
+1985/86,8,Mqabba,14,1,4,9,9,32,6,0,rebaixado,Wikipédia (ordem oficial),
+1986/87,1,Hamrun Spartans,14,11,3,0,25,6,25,0,campeao,Wikipédia (ordem oficial),
+1986/87,2,Valletta,14,4,8,2,17,12,16,0,,Wikipédia (ordem oficial),
+1986/87,3,Żurrieq,14,7,2,5,24,11,16,0,,Wikipédia (ordem oficial),
+1986/87,4,Sliema Wanderers,14,5,4,5,12,16,14,0,,Wikipédia (ordem oficial),
+1986/87,5,Floriana,14,4,5,5,11,12,13,0,,Wikipédia (ordem oficial),
+1986/87,6,Hibernians,14,5,3,6,12,17,13,0,,Wikipédia (ordem oficial),
+1986/87,7,Rabat Ajax,14,4,4,6,21,13,12,0,rebaixado,Wikipédia (ordem oficial),
+1986/87,8,Tarxien Rainbows,14,1,1,12,6,41,3,0,rebaixado,Wikipédia (ordem oficial),
+1987/88,1,Hamrun Spartans,14,9,4,1,21,5,22,0,campeao,Wikipédia (ordem oficial),
+1987/88,2,Sliema Wanderers,14,8,3,3,19,7,19,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 8-3-3 e 19-8 gols"
+1987/88,3,Żurrieq,14,6,6,2,17,10,18,0,,Wikipédia (ordem oficial),
+1987/88,4,Valletta,14,4,5,5,9,16,13,0,,Wikipédia (ordem oficial),
+1987/88,5,Hibernians,14,4,3,7,11,15,11,0,,Wikipédia (ordem oficial),
+1987/88,6,Floriana,14,2,6,6,8,13,10,0,,Wikipédia (ordem oficial),
+1987/88,7,Birkirkara,14,2,6,6,8,17,10,0,,Wikipédia (ordem oficial),
+1987/88,8,Mosta,14,4,1,9,13,23,9,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 14 jogos, 4-1-9 e 14-23 gols"
+1988/89,1,Sliema Wanderers,16,11,4,1,32,16,26,0,campeao,Wikipédia (ordem oficial),
+1988/89,2,Valletta,16,9,5,2,24,9,23,0,,Wikipédia (ordem oficial),
+1988/89,3,Hamrun Spartans,16,8,4,4,31,15,20,0,,Wikipédia (ordem oficial),
+1988/89,4,Floriana,16,6,6,4,20,15,18,0,,Wikipédia (ordem oficial),
+1988/89,5,Żurrieq,16,5,4,7,14,21,14,0,,Wikipédia (ordem oficial),
+1988/89,6,Naxxar Lions,16,3,6,7,10,22,12,0,,Wikipédia (ordem oficial),
+1988/89,7,Hibernians,16,2,8,6,16,21,12,0,,Wikipédia (ordem oficial),
+1988/89,8,Rabat Ajax,16,2,8,6,14,26,12,0,rebaixado,Wikipédia (ordem oficial),
+1988/89,9,Birkirkara,16,1,5,10,14,30,7,0,rebaixado,Wikipédia (ordem oficial),
+1989/90,1,Valletta,16,13,2,1,31,6,26,-2,campeao,Wikipédia (ordem oficial),2 pontos a menos
+1989/90,2,Sliema Wanderers,16,11,2,3,36,11,24,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 16 jogos, 11-2-3 e 35-11 gols"
+1989/90,3,Hibernians,16,10,3,3,30,12,23,0,,Wikipédia (ordem oficial),
+1989/90,4,Hamrun Spartans,16,10,3,3,37,13,23,0,,Wikipédia (ordem oficial),
+1989/90,5,Floriana,16,8,1,7,24,17,17,0,,Wikipédia (ordem oficial),
+1989/90,6,Naxxar Lions,16,2,7,7,17,27,11,0,,Wikipédia (ordem oficial),
+1989/90,7,Żurrieq,16,3,5,8,15,30,11,0,,Wikipédia (ordem oficial),
+1989/90,8,Tarxien Rainbows,16,1,2,13,9,40,4,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 16 jogos, 1-2-13 e 9-39 gols"
+1989/90,9,Żebbuġ Rangers,16,1,1,14,6,49,3,0,rebaixado,Wikipédia (ordem oficial),
+1990/91,1,Hamrun Spartans,16,10,4,2,31,18,24,0,campeao,Wikipédia (ordem oficial),
+1990/91,2,Valletta,16,8,3,5,28,17,19,0,,Wikipédia (ordem oficial),
+1990/91,3,Floriana,16,6,6,4,15,11,18,0,,Wikipédia (ordem oficial),
+1990/91,4,Hibernians,16,5,7,4,18,15,17,0,,Wikipédia (ordem oficial),
+1990/91,5,Sliema Wanderers,16,4,7,5,24,20,15,0,,Wikipédia (ordem oficial),
+1990/91,6,Rabat Ajax,16,4,6,6,18,19,14,0,,Wikipédia (ordem oficial),
+1990/91,7,Żurrieq,16,4,6,6,12,19,14,0,,Wikipédia (ordem oficial),
+1990/91,8,Birkirkara,16,3,7,6,13,22,13,0,,Wikipédia (ordem oficial),
+1990/91,9,Naxxar Lions,16,3,4,9,11,29,10,0,rebaixado,Wikipédia (ordem oficial),
+1991/92,1,Valletta,18,15,3,0,45,7,33,0,campeao,Wikipédia (ordem oficial),
+1991/92,2,Floriana,18,10,5,3,26,10,25,0,,Wikipédia (ordem oficial),
+1991/92,3,Sliema Wanderers,18,10,4,4,37,20,24,0,,Wikipédia (ordem oficial),
+1991/92,4,Hamrun Spartans,18,10,3,5,52,28,23,0,,Wikipédia (ordem oficial),
+1991/92,5,Rabat Ajax,18,6,7,5,31,24,19,0,,Wikipédia (ordem oficial),
+1991/92,6,Hibernians,18,5,7,6,19,23,17,0,,Wikipédia (ordem oficial),
+1991/92,7,Birkirkara,18,4,8,6,18,26,16,0,,Wikipédia (ordem oficial),
+1991/92,8,St. Andrews,18,4,1,13,14,44,9,0,,Wikipédia (ordem oficial),
+1991/92,9,Żurrieq,18,2,5,11,20,47,9,0,rebaixado,Wikipédia (ordem oficial),
+1991/92,10,Mqabba,18,1,3,14,11,44,5,0,rebaixado,Wikipédia (ordem oficial),
+1992/93,1,Floriana,18,13,3,2,35,13,29,0,campeao,Wikipédia (ordem oficial),
+1992/93,2,Hamrun Spartans,18,11,2,5,46,23,24,0,,Wikipédia (ordem oficial),
+1992/93,3,Valletta,18,10,4,4,32,23,24,0,,Wikipédia (ordem oficial),
+1992/93,4,St. Andrews,18,9,4,5,43,30,22,0,,Wikipédia (ordem oficial),
+1992/93,5,Hibernians,18,9,3,6,45,30,21,0,,Wikipédia (ordem oficial),
+1992/93,6,Rabat Ajax,18,6,3,9,30,38,15,0,,Wikipédia (ordem oficial),
+1992/93,7,Sliema Wanderers,18,6,3,9,26,31,15,0,,Wikipédia (ordem oficial),
+1992/93,8,Birkirkara,18,5,3,10,22,37,13,0,,Wikipédia (ordem oficial),
+1992/93,9,St. George's,18,3,4,11,18,44,10,0,rebaixado,Wikipédia (ordem oficial),
+1992/93,10,Mellieħa,18,2,3,13,14,42,7,0,rebaixado,Wikipédia (ordem oficial),
+1993/94,1,Hibernians,18,14,3,1,48,15,31,0,campeao,Wikipédia (ordem oficial),
+1993/94,2,Floriana,18,12,4,2,29,7,28,0,,Wikipédia (ordem oficial),
+1993/94,3,Valletta,18,12,3,3,42,17,27,0,,Wikipédia (ordem oficial),
+1993/94,4,Hamrun Spartans,18,8,9,1,35,10,25,0,,Wikipédia (ordem oficial),
+1993/94,5,Sliema Wanderers,18,7,5,6,23,14,19,0,,Wikipédia (ordem oficial),
+1993/94,6,Żurrieq,18,5,4,9,18,29,14,0,,Wikipédia (ordem oficial),
+1993/94,7,St. Andrews,18,5,3,10,18,30,13,0,rebaixado,Wikipédia (ordem oficial),o St. Andrews foi para a 3ª divisão ao refazer o time
+1993/94,8,Birkirkara,18,6,0,12,19,36,12,0,,Wikipédia (ordem oficial),
+1993/94,9,Rabat Ajax,18,2,6,10,16,38,10,0,rebaixado,Wikipédia (ordem oficial),
+1993/94,10,Mqabba,18,0,1,17,3,55,1,0,rebaixado,Wikipédia (ordem oficial),
+1994/95,1,Hibernians,18,13,4,1,42,11,43,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 13-4-1 e 43-11 gols"
+1994/95,2,Sliema Wanderers,18,12,3,3,55,22,39,0,,Wikipédia (ordem oficial),
+1994/95,3,Valletta,18,11,4,3,45,12,37,0,,Wikipédia (ordem oficial),
+1994/95,4,Floriana,18,10,5,3,33,13,35,0,,Wikipédia (ordem oficial),
+1994/95,5,Hamrun Spartans,18,10,2,6,34,23,32,0,,Wikipédia (ordem oficial),
+1994/95,6,Birkirkara,18,5,6,7,17,24,21,0,,Wikipédia (ordem oficial),
+1994/95,7,Żurrieq,18,6,2,10,18,36,20,0,,Wikipédia (ordem oficial),
+1994/95,8,Naxxar Lions,18,4,3,11,15,37,15,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 4-3-11 e 15-38 gols"
+1994/95,9,Pietà Hotspurs,18,2,3,13,11,40,9,0,rebaixado,Wikipédia (ordem oficial),
+1994/95,10,St. George's,18,0,2,16,4,56,2,0,rebaixado,Wikipédia (ordem oficial),
+1995/96,1,Sliema Wanderers,18,15,1,2,55,16,46,0,campeao,Wikipédia (ordem oficial),
+1995/96,2,Valletta,18,13,3,2,49,11,42,0,,Wikipédia (ordem oficial),
+1995/96,3,Floriana,18,11,4,3,32,12,37,0,,Wikipédia (ordem oficial),
+1995/96,4,Hibernians,18,9,6,3,35,18,33,0,,Wikipédia (ordem oficial),
+1995/96,5,Hamrun Spartans,18,8,5,5,29,21,29,0,,Wikipédia (ordem oficial),
+1995/96,6,Birkirkara,18,6,3,9,23,26,21,0,,Wikipédia (ordem oficial),
+1995/96,7,Naxxar Lions,18,6,3,9,22,33,21,0,,Wikipédia (ordem oficial),
+1995/96,8,Rabat Ajax,18,4,2,12,28,50,14,0,,Wikipédia (ordem oficial),
+1995/96,9,Żabbar St. Patrick,18,3,0,15,15,52,9,0,rebaixado,Wikipédia (ordem oficial),
+1995/96,10,Żurrieq,18,1,1,16,13,62,4,0,rebaixado,Wikipédia (ordem oficial),
+1996/97,1,Valletta,27,21,4,2,80,22,67,0,campeao,Wikipédia (ordem oficial),
+1996/97,2,Birkirkara,27,18,6,3,46,21,60,0,,Wikipédia (ordem oficial),
+1996/97,3,Floriana,27,16,5,6,56,28,53,0,,Wikipédia (ordem oficial),
+1996/97,4,Sliema Wanderers,27,14,4,9,58,30,46,0,,Wikipédia (ordem oficial),
+1996/97,5,Hamrun Spartans,27,12,3,12,46,40,39,0,,Wikipédia (ordem oficial),
+1996/97,6,Hibernians,27,10,7,10,39,38,37,0,,Wikipédia (ordem oficial),
+1996/97,7,Pietà Hotspurs,27,11,3,13,35,41,36,0,,Wikipédia (ordem oficial),
+1996/97,8,Naxxar Lions,27,5,7,15,18,45,22,0,,Wikipédia (ordem oficial),
+1996/97,9,Rabat Ajax,27,5,3,19,32,73,18,0,rebaixado,Wikipédia (ordem oficial),
+1996/97,10,Lija Athletic,27,2,0,25,22,94,6,0,rebaixado,Wikipédia (ordem oficial),
+1997/98,1,Valletta,27,20,5,2,66,19,65,0,campeao,Wikipédia (ordem oficial),
+1997/98,2,Birkirkara,27,20,3,4,59,22,63,0,,Wikipédia (ordem oficial),
+1997/98,3,Sliema Wanderers,27,18,2,7,64,26,56,0,,Wikipédia (ordem oficial),
+1997/98,4,Hibernians,27,15,4,8,50,33,49,0,,Wikipédia (ordem oficial),
+1997/98,5,Floriana,27,13,6,8,48,27,45,0,,Wikipédia (ordem oficial),
+1997/98,6,Pietà Hotspurs,27,10,2,15,40,44,32,0,,Wikipédia (ordem oficial),
+1997/98,7,Naxxar Lions,27,7,7,13,34,47,28,0,,Wikipédia (ordem oficial),
+1997/98,8,Hamrun Spartans,27,7,6,14,26,49,27,0,,Wikipédia (ordem oficial),
+1997/98,9,Xgħajra Tornados,27,2,6,19,18,71,12,0,rebaixado,Wikipédia (ordem oficial),
+1997/98,10,Tarxien Rainbows,27,1,3,23,14,81,6,0,rebaixado,Wikipédia (ordem oficial),
+1998/99,1,Valletta,27,23,1,3,71,23,70,0,campeao,Wikipédia (ordem oficial),
+1998/99,2,Birkirkara,27,21,5,1,69,20,68,0,,Wikipédia (ordem oficial),
+1998/99,3,Sliema Wanderers,27,14,5,8,54,32,47,0,,Wikipédia (ordem oficial),
+1998/99,4,Hibernians,27,12,6,9,47,33,42,0,,Wikipédia (ordem oficial),
+1998/99,5,Floriana,27,10,6,11,47,50,36,0,,Wikipédia (ordem oficial),
+1998/99,6,Naxxar Lions,27,7,8,12,32,46,29,0,,Wikipédia (ordem oficial),
+1998/99,7,Pietà Hotspurs,27,7,6,14,39,39,27,0,,Wikipédia (ordem oficial),
+1998/99,8,Rabat Ajax,27,7,6,14,37,67,27,0,,Wikipédia (ordem oficial),
+1998/99,9,Żabbar St. Patrick,27,3,8,16,29,71,17,0,rebaixado,Wikipédia (ordem oficial),
+1998/99,10,Hamrun Spartans,27,4,3,20,26,70,15,0,rebaixado,Wikipédia (ordem oficial),
+1999/00,1,Birkirkara,28,22,3,3,61,14,46,-23,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,2,Sliema Wanderers,28,17,4,7,62,36,39,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,3,Valletta,28,18,2,8,75,36,36,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,4,Floriana,28,14,2,12,50,44,27,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,5,Pietà Hotspurs,28,10,5,13,45,57,22,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,6,Hibernians,28,8,7,13,37,48,20,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,7,Naxxar Lions,24,8,5,11,44,49,21,-8,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,8,Rabat Ajax,24,5,6,13,34,62,17,-4,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,9,Gozo,24,4,7,13,22,39,12,-7,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+1999/00,10,Żurrieq,24,4,3,17,32,77,9,-6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,1,Valletta,28,21,4,3,76,38,46,-21,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,2,Sliema Wanderers,28,18,5,5,96,37,40,-19,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,3,Birkirkara,28,16,6,6,50,27,36,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,4,Hibernians,28,14,7,7,60,40,32,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,5,Floriana,28,13,4,11,54,48,27,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,6,Hamrun Spartans,28,7,4,17,28,56,13,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,7,Pietà Hotspurs,24,7,7,10,56,49,20,-8,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,8,Naxxar Lions,24,6,5,13,40,55,17,-6,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,9,Rabat Ajax,24,5,6,13,35,63,16,-5,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2000/01,10,Xgħajra Tornados,24,0,2,22,11,93,1,-1,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,1,Hibernians,28,19,6,3,67,34,43,-20,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,2,Sliema Wanderers,28,17,4,7,67,30,36,-19,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,3,Birkirkara,28,14,9,5,60,29,31,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,4,Valletta,28,13,8,7,52,33,30,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,5,Floriana,28,10,6,12,39,38,25,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,6,Hamrun Spartans,28,8,4,16,26,54,17,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,7,Pietà Hotspurs,24,8,3,13,29,42,20,-7,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,8,Marsa,24,8,5,11,42,48,18,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,9,Naxxar Lions,24,6,2,16,37,62,14,-6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2001/02,10,Lija Athletic,24,4,3,17,21,70,11,-4,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,1,Sliema Wanderers,28,20,4,4,70,28,42,-22,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,2,Birkirkara,28,18,3,7,64,34,37,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,3,Valletta,28,16,5,7,57,31,35,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,4,Hibernians,28,14,5,9,53,36,32,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,5,Pietà Hotspurs,28,7,9,12,27,43,19,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,6,Marsaxlokk,28,8,2,18,34,57,16,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,7,Hamrun Spartans,24,8,5,11,32,43,21,-8,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,8,Floriana,24,8,6,10,32,34,20,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,9,Marsa,24,6,6,12,33,53,16,-8,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2002/03,10,Mosta,24,2,5,17,17,60,6,-5,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,1,Sliema Wanderers,28,20,3,5,61,27,43,-20,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,2,Birkirkara,28,17,5,6,59,30,39,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,3,Hibernians,28,16,4,8,47,38,35,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,4,Marsaxlokk,28,12,6,10,46,39,27,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,5,Pietà Hotspurs,28,9,9,10,40,40,23,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,6,Floriana,28,8,7,13,41,51,18,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,7,Valletta,24,11,5,8,41,33,27,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,8,Msida Saint-Joseph,24,6,5,13,32,42,18,-5,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,9,Balzan,24,7,3,14,28,51,15,-9,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2003/04,10,Hamrun Spartans,24,0,5,19,16,60,3,-2,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,1,Sliema Wanderers,28,18,7,3,47,23,40,-21,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,2,Birkirkara,28,15,9,4,69,36,38,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,3,Hibernians,28,14,11,3,49,32,35,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,4,Valletta,28,16,4,8,57,41,34,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,5,Marsaxlokk,28,8,6,14,41,47,17,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,6,Floriana,28,7,7,14,28,39,16,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,7,Pietà Hotspurs,24,8,5,11,44,38,20,-9,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,8,Msida Saint-Joseph,24,7,8,9,38,41,19,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","2 pontos a menos; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª, com a punição)"
+2004/05,9,Żabbar St. Patrick,24,5,3,16,27,56,14,-4,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2004/05,10,Lija Athletic,24,3,2,19,13,60,8,-3,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,1,Birkirkara,28,19,5,4,68,27,42,-20,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,2,Sliema Wanderers,28,17,5,6,58,27,37,-19,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,3,Marsaxlokk,28,16,5,7,52,36,36,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,4,Hibernians,28,14,4,10,49,37,28,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,5,Valletta,28,10,5,13,37,49,24,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,6,Msida Saint-Joseph,28,6,7,15,40,59,15,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,7,Floriana,24,6,9,9,36,37,18,-9,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,8,Pietà Hotspurs,24,6,6,12,31,47,17,-7,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,9,Mosta,24,5,5,14,34,65,16,-4,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2005/06,10,Hamrun Spartans,24,6,3,15,35,56,12,-9,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,1,Marsaxlokk,28,22,3,3,74,28,47,-22,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,2,Sliema Wanderers,28,15,7,6,50,34,35,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,3,Birkirkara,28,15,4,9,48,44,34,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,4,Valletta,28,13,7,8,55,31,30,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,5,Hibernians,28,10,3,15,45,52,21,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,6,Msida Saint-Joseph,28,9,8,11,40,40,19,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,7,Floriana,24,9,7,8,41,30,22,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,8,Pietà Hotspurs,24,6,5,13,29,56,18,-5,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,9,St. George's,24,3,7,14,23,52,10,-6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2006/07,10,Marsa,24,2,5,17,20,58,10,-1,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,1,Valletta,28,17,7,4,58,27,40,-18,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,2,Marsaxlokk,28,16,3,9,56,40,35,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,3,Birkirkara,28,13,8,7,46,26,34,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,4,Sliema Wanderers,28,15,5,8,47,33,34,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,5,Floriana,28,10,6,12,40,42,22,-14,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,6,Hamrun Spartans,28,7,7,14,42,60,15,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,7,Hibernians,24,10,8,6,35,27,26,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,8,Msida Saint-Joseph,24,10,4,10,41,46,24,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,9,Pietà Hotspurs,24,6,0,18,27,53,11,-7,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2007/08,10,Mqabba,24,3,2,19,24,62,8,-3,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,1,Hibernians,28,19,5,4,73,25,42,-20,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,2,Valletta,28,17,9,2,50,18,40,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,3,Birkirkara,28,12,7,9,43,45,27,-16,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,4,Sliema Wanderers,28,10,8,10,33,41,25,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,5,Marsaxlokk,28,10,6,12,46,52,25,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: começou a temporada de 2009/10 na 1ª divisão e foi rebaixado em 11/09/2009, com os resultados anulados, por suborno num jogo de 23/11/2008 contra o Msida St. Joseph (RSSSF, malt2010.html): exclusão, não queda em campo (D-18); pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,6,Floriana,28,7,6,15,25,44,16,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,7,Qormi,24,7,6,11,30,31,20,-7,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,8,Tarxien Rainbows,24,6,5,13,32,44,16,-7,,"Wikipédia (grupo do título, depois o de rebaixamento)","jogo de desempate; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,9,Msida Saint-Joseph,24,7,5,12,25,40,16,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","o Msida Saint-Joseph e o Ħamrun Spartans caíram, mas voltaram à Premier League depois dos casos de corrupção do Vittoriosa Stars e do Marsaxlokk; perdeu a barragem de rebaixamento (RSSSF, malt09.html: ""Msida St. Joseph relegated""), mas foi readmitido em 2009/10, depois da exclusão do Vittoriosa Stars e do Marsaxlokk (RSSSF, malt2010.html); pela regra do projeto (rebaixado = quem não está na seguinte), não caiu; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2008/09,10,Hamrun Spartans,24,7,3,14,31,48,16,-8,,"Wikipédia (grupo do título, depois o de rebaixamento)","o Msida Saint-Joseph e o Ħamrun Spartans caíram, mas voltaram à Premier League depois dos casos de corrupção do Vittoriosa Stars e do Marsaxlokk; terminou em último (RSSSF, malt09.html: ""Relegated""), mas foi readmitido em 2009/10, depois da exclusão do Vittoriosa Stars e do Marsaxlokk (RSSSF, malt2010.html); pela regra do projeto (rebaixado = quem não está na seguinte), não caiu; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,1,Birkirkara,28,20,4,4,64,32,45,-19,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,2,Valletta,28,20,4,4,71,25,44,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,3,Sliema Wanderers,28,14,2,12,41,37,30,-14,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,4,Qormi,28,15,2,11,53,36,30,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,5,Tarxien Rainbows,28,10,6,12,41,50,23,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,6,Hibernians,28,8,6,14,40,51,17,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,7,Floriana,24,10,6,8,35,41,25,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,8,Hamrun Spartans,24,10,4,10,41,39,24,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,9,Dingli Swallows,24,2,0,22,23,71,5,-1,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2009/10,10,Msida Saint-Joseph,24,4,4,16,24,51,1,-15,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","10 pontos a menos por não pagar o ex-técnico e vários ex-jogadores; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª, com a punição)"
+2010/11,1,Valletta,28,18,10,0,59,17,42,-22,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,2,Floriana,28,14,5,9,46,32,34,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,3,Birkirkara,28,11,9,8,42,40,29,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,4,Marsaxlokk,28,9,11,8,45,43,26,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,5,Tarxien Rainbows,28,10,7,11,41,45,23,-14,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,6,Hamrun Spartans,28,7,6,15,44,66,16,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,7,Sliema Wanderers,24,10,7,7,37,31,26,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,8,Qormi,24,7,7,10,37,43,18,-10,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,9,Hibernians,24,6,6,12,34,46,17,-7,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2010/11,10,Vittoriosa Stars,24,3,6,15,26,48,10,-5,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,1,Valletta,32,25,5,2,75,24,53,-27,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,2,Hibernians,32,22,6,4,74,26,47,-25,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,3,Birkirkara,32,17,4,11,55,37,38,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,4,Floriana,32,16,6,10,47,35,33,-21,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,5,Sliema Wanderers,32,9,14,9,47,47,24,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,6,Balzan,32,9,6,17,36,67,18,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,7,Qormi,32,15,2,15,54,48,33,-14,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,8,Mosta,32,10,8,14,45,47,27,-11,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,9,Tarxien Rainbows,32,10,4,18,45,56,27,-7,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,10,Hamrun Spartans,32,9,7,16,47,71,25,-9,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,11,Mqabba,32,9,7,16,40,55,24,-10,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2011/12,12,Marsaxlokk,32,5,3,24,36,88,8,-10,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","9 pontos a menos na tabela da 2ª fase: a metade dos pontos da 1ª fase (5) e a punição de 4 (RSSSF, malt2012.html: ""Marsaxlokk 4 points deducted""); pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª, com a punição)"
+2012/13,1,Birkirkara,32,19,9,4,62,22,45,-21,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","empatados em pontos com o Hibernians; o Birkirkara venceu o desempate pelo título; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,2,Hibernians,32,21,4,7,72,34,45,-22,,"Wikipédia (grupo do título, depois o de rebaixamento)","o campeão da Copa de Malta (FA Trophy) de 2012/13; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,3,Valletta,32,17,8,7,70,29,36,-23,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,4,Sliema Wanderers,32,16,6,10,48,32,36,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,5,Tarxien Rainbows,32,14,6,12,53,51,29,-19,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,6,Mosta,32,11,2,19,45,72,18,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,7,Floriana,32,14,10,8,48,38,40,-12,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,8,Qormi,32,15,4,13,61,50,34,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,9,Balzan,32,9,9,14,48,61,23,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,10,Rabat Ajax,32,6,9,17,38,60,22,-5,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,11,Hamrun Spartans,32,6,5,21,39,88,15,-8,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2012/13,12,Melita,32,4,8,20,31,78,13,-7,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,1,Valletta,32,24,5,3,74,21,51,-26,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,2,Birkirkara,32,25,3,4,76,25,50,-28,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,3,Hibernians,32,18,4,10,77,51,35,-23,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,4,Mosta,32,15,6,11,58,57,32,-19,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,5,Sliema Wanderers,32,14,10,8,54,42,31,-21,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,6,Balzan,32,9,5,18,36,58,18,-14,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,7,Floriana,32,14,5,13,50,48,30,-17,,"Wikipédia (grupo do título, depois o de rebaixamento)","6 pontos a menos; pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª, com a punição)"
+2013/14,8,Tarxien Rainbows,32,10,6,16,51,55,28,-8,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,9,Qormi,32,10,4,18,51,62,26,-8,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,10,Naxxar Lions,32,11,6,15,40,55,26,-13,,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,11,Vittoriosa Stars,32,9,6,17,41,66,24,-9,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2013/14,12,Rabat Ajax,32,1,4,27,23,91,4,-3,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,1,Hibernians,33,27,5,1,97,24,56,-30,campeao,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,2,Valletta,33,22,3,8,74,30,47,-22,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,3,Birkirkara,33,19,7,7,59,31,43,-21,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,4,Balzan,33,17,8,8,59,45,42,-17,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,5,Floriana,33,13,11,9,58,51,36,-14,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,6,Sliema Wanderers,33,10,9,14,50,56,26,-13,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,7,Naxxar Lions,33,9,9,15,40,51,25,-11,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,8,Qormi,33,8,9,16,40,55,24,-9,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,9,Tarxien Rainbows,33,8,9,16,35,60,23,-10,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,10,Mosta,33,9,6,18,38,72,21,-12,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,11,Pietà Hotspurs,33,6,8,19,30,58,16,-10,rebaixado,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2014/15,12,Żebbuġ Rangers,33,5,6,22,37,84,12,-9,rebaixado,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,1,Valletta,33,25,4,4,69,27,53,-26,campeao,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,2,Hibernians,33,22,8,3,85,33,49,-25,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,3,Birkirkara,33,20,8,5,64,29,47,-21,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,4,Balzan,33,20,6,7,69,33,44,-22,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,5,Floriana,33,18,4,11,60,42,39,-19,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,6,Tarxien Rainbows,33,15,8,10,59,31,35,-18,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,7,Sliema Wanderers,33,12,6,15,49,51,30,-12,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,8,Pembroke Athleta,33,10,6,17,48,61,24,-12,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,9,Mosta,33,10,7,16,42,60,22,-15,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,10,St. Andrews,33,4,3,26,32,90,13,-2,,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,11,Naxxar Lions,33,5,4,24,29,95,12,-7,rebaixado,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2015/16,12,Qormi,33,3,4,26,26,80,9,-4,rebaixado,"Wikipédia (a tabela da 2ª fase, acumulada)","pontos oficiais da tabela da última fase (a metade dos pontos da 1ª fase, arredondada para cima, mais os da 2ª)"
+2016/17,1,Hibernians,33,22,5,6,64,31,71,0,campeao,Wikipédia (ordem oficial),
+2016/17,2,Balzan,33,19,7,7,66,40,64,0,,Wikipédia (ordem oficial),
+2016/17,3,Birkirkara,33,18,8,7,64,30,62,0,,Wikipédia (ordem oficial),
+2016/17,4,Valletta,33,16,11,6,51,29,59,0,,Wikipédia (ordem oficial),
+2016/17,5,Floriana,33,15,9,9,51,37,54,0,,Wikipédia (ordem oficial),
+2016/17,6,Sliema Wanderers,33,15,7,11,47,37,52,0,,Wikipédia (ordem oficial),
+2016/17,7,Gżira United,33,10,7,16,43,51,37,0,,Wikipédia (ordem oficial),
+2016/17,8,St. Andrews,33,9,10,14,45,51,37,0,,Wikipédia (ordem oficial),
+2016/17,9,Tarxien Rainbows,33,8,11,14,38,48,35,0,,Wikipédia (ordem oficial),
+2016/17,10,Hamrun Spartans,33,9,6,18,44,61,33,0,,Wikipédia (ordem oficial),
+2016/17,11,Mosta,33,7,5,21,29,71,21,-5,,Wikipédia (ordem oficial),5 pontos a menos por pagamentos ilegais a um jogador registrado como amador
+2016/17,12,Pembroke Athleta,33,4,6,23,28,84,18,0,rebaixado,Wikipédia (ordem oficial),
+2017/18,1,Valletta,26,17,7,2,40,11,58,0,campeao,Wikipédia (ordem oficial),
+2017/18,2,Balzan,26,16,7,3,42,19,55,0,,Wikipédia (ordem oficial),
+2017/18,3,Gżira United,26,15,6,5,52,33,51,0,,Wikipédia (ordem oficial),
+2017/18,4,Birkirkara,26,15,2,9,44,28,47,0,,Wikipédia (ordem oficial),
+2017/18,5,Hibernians,26,13,7,6,43,16,46,0,,Wikipédia (ordem oficial),
+2017/18,6,Floriana,26,12,10,4,48,18,46,0,,Wikipédia (ordem oficial),
+2017/18,7,Sliema Wanderers,26,11,7,8,35,26,40,0,,Wikipédia (ordem oficial),
+2017/18,8,Hamrun Spartans,26,10,5,11,39,33,35,0,,Wikipédia (ordem oficial),
+2017/18,9,Senglea Athletic,26,7,5,14,29,47,26,0,,Wikipédia (ordem oficial),
+2017/18,10,Mosta,26,7,5,14,28,52,26,0,,Wikipédia (ordem oficial),
+2017/18,11,St. Andrews,26,6,6,14,21,41,24,0,,Wikipédia (ordem oficial),
+2017/18,12,Tarxien Rainbows,26,6,5,15,34,56,23,0,,Wikipédia (ordem oficial),
+2017/18,13,Naxxar Lions,26,5,7,14,27,41,22,0,rebaixado,Wikipédia (ordem oficial),
+2017/18,14,Lija Athletic,26,1,3,22,23,84,6,0,rebaixado,Wikipédia (ordem oficial),
+2018/19,1,Valletta,26,18,4,4,61,18,58,0,campeao,Wikipédia (ordem oficial),empatados em pontos com o Hibernians; o Valletta venceu o desempate pelo título
+2018/19,2,Hibernians,26,18,4,4,54,27,58,0,,Wikipédia (ordem oficial),empatados em pontos com o Hibernians; o Valletta venceu o desempate pelo título
+2018/19,3,Gżira United,26,13,11,2,42,21,50,0,,Wikipédia (ordem oficial),
+2018/19,4,Hamrun Spartans,26,12,10,4,35,20,46,0,,Wikipédia (ordem oficial),
+2018/19,5,Sliema Wanderers,26,13,6,7,37,26,45,0,,Wikipédia (ordem oficial),
+2018/19,6,Balzan,26,12,7,7,41,31,43,0,,Wikipédia (ordem oficial),
+2018/19,7,Birkirkara,26,12,3,11,33,26,39,0,,Wikipédia (ordem oficial),
+2018/19,8,Floriana,26,9,5,12,28,25,32,0,,Wikipédia (ordem oficial),
+2018/19,9,Mosta,26,7,8,11,30,45,29,0,,Wikipédia (ordem oficial),
+2018/19,10,Tarxien Rainbows,26,8,2,16,29,58,26,0,,Wikipédia (ordem oficial),
+2018/19,11,Senglea Athletic,26,7,5,14,33,46,26,0,,Wikipédia (ordem oficial),
+2018/19,12,St. Andrews,26,7,3,16,25,45,24,0,rebaixado,Wikipédia (ordem oficial),
+2018/19,13,Qormi,26,6,2,18,25,51,20,0,rebaixado,Wikipédia (ordem oficial),
+2018/19,14,Pietà Hotspurs,26,3,4,19,25,59,13,0,rebaixado,Wikipédia (ordem oficial),
+2019/20,1,Floriana,20,12,5,3,38,15,41,0,campeao,Wikipédia (ordem oficial),
+2019/20,2,Valletta,20,11,5,4,32,22,38,0,,Wikipédia (ordem oficial),
+2019/20,3,Hibernians,20,11,4,5,34,20,37,0,,Wikipédia (ordem oficial),
+2019/20,4,Sirens,20,10,5,5,30,26,35,0,,Wikipédia (ordem oficial),
+2019/20,5,Birkirkara,20,9,6,5,30,20,33,0,,Wikipédia (ordem oficial),
+2019/20,6,Gżira United,20,9,5,6,35,19,32,0,,Wikipédia (ordem oficial),
+2019/20,7,Balzan,20,8,4,8,33,29,28,0,,Wikipédia (ordem oficial),
+2019/20,8,Mosta,20,9,1,10,29,35,28,0,,Wikipédia (ordem oficial),
+2019/20,9,Hamrun Spartans,20,6,7,7,24,25,25,0,,Wikipédia (ordem oficial),
+2019/20,10,Sliema Wanderers,20,7,3,10,24,22,24,0,,Wikipédia (ordem oficial),
+2019/20,11,Gudja United,20,6,6,8,24,30,24,0,,Wikipédia (ordem oficial),
+2019/20,12,St. Lucia,20,6,5,9,24,33,23,0,,Wikipédia (ordem oficial),
+2019/20,13,Senglea Athletic,20,3,7,10,21,39,16,0,,Wikipédia (ordem oficial),o Senglea Athletic e o Tarxien Rainbows ficaram na 1ª divisão: o rebaixamento foi cancelado na temporada
+2019/20,14,Tarxien Rainbows,20,1,1,18,18,61,4,0,,Wikipédia (ordem oficial),o Senglea Athletic e o Tarxien Rainbows ficaram na 1ª divisão: o rebaixamento foi cancelado na temporada
+2020/21,1,Hamrun Spartans,23,17,5,1,56,20,56,0,campeao,Wikipédia (ordem oficial),o Ħamrun Spartans foi impedido de jogar as copas europeias por um caso de manipulação de resultados de 2013
+2020/21,2,Hibernians,23,16,3,4,53,20,51,0,,Wikipédia (ordem oficial),
+2020/21,3,Gżira United,23,14,4,5,49,21,46,0,,Wikipédia (ordem oficial),
+2020/21,4,Birkirkara,23,13,5,5,45,25,44,0,,Wikipédia (ordem oficial),
+2020/21,5,Sliema Wanderers,23,12,4,7,39,31,40,0,,Wikipédia (ordem oficial),
+2020/21,6,Mosta,23,10,6,7,41,36,36,0,,Wikipédia (ordem oficial),
+2020/21,7,Valletta,23,9,6,8,27,35,33,0,,Wikipédia (ordem oficial),
+2020/21,8,St. Lucia,23,7,8,8,38,35,29,0,,Wikipédia (ordem oficial),
+2020/21,9,Sirens,23,7,7,9,27,35,28,0,,Wikipédia (ordem oficial),
+2020/21,10,Balzan,23,6,9,8,31,29,27,0,,Wikipédia (ordem oficial),
+2020/21,11,Gudja United,23,8,3,12,29,35,27,0,,Wikipédia (ordem oficial),
+2020/21,12,Floriana,23,7,6,10,26,34,27,0,,Wikipédia (ordem oficial),
+2020/21,13,Żejtun Corinthians,23,6,6,11,28,40,24,0,rebaixado,Wikipédia (ordem oficial),
+2020/21,14,Tarxien Rainbows,23,6,3,14,25,48,21,0,rebaixado,Wikipédia (ordem oficial),
+2020/21,15,Lija Athletic,23,5,5,13,25,46,20,0,rebaixado,Wikipédia (ordem oficial),
+2020/21,16,Senglea Athletic,23,0,2,21,13,62,2,0,rebaixado,Wikipédia (ordem oficial),
+2021/22,1,Hibernians,27,15,9,3,46,23,54,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,2,Floriana,27,14,9,4,38,21,51,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,3,Hamrun Spartans,27,13,6,8,33,24,45,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,4,Gżira United,27,12,7,8,46,38,43,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,5,Birkirkara,27,10,11,6,35,27,41,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,6,Gudja United,27,10,2,15,29,35,32,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,7,Valletta,27,10,6,11,39,40,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,8,Sirens,27,9,7,11,40,48,34,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,9,Mosta,27,8,8,11,41,50,32,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,10,Balzan,27,9,3,15,37,42,30,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2021/22,11,St. Lucia,27,5,12,10,36,45,27,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","caiu em campo para a Challenge League de 2022/23, mas em 16/06/2022 a federação o manteve na Premier League no lugar do Pembroke Athleta (que tinha subido), por problemas financeiros deste"
+2021/22,12,Sliema Wanderers,27,4,6,17,16,43,18,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2022/23,1,Hamrun Spartans,26,22,3,1,45,10,69,0,campeao,Wikipédia (ordem oficial),
+2022/23,2,Birkirkara,26,14,8,4,50,20,50,0,,Wikipédia (ordem oficial),
+2022/23,3,Gżira United,26,14,6,6,46,19,48,0,,Wikipédia (ordem oficial),
+2022/23,4,Balzan,26,14,4,8,37,32,46,0,,Wikipédia (ordem oficial),
+2022/23,5,Hibernians,26,14,4,8,45,37,46,0,,Wikipédia (ordem oficial),
+2022/23,6,Mosta,26,14,4,8,47,33,46,0,,Wikipédia (ordem oficial),
+2022/23,7,Floriana,26,10,7,9,30,26,37,0,,Wikipédia (ordem oficial),
+2022/23,8,Valletta,26,9,10,7,37,23,37,0,,Wikipédia (ordem oficial),
+2022/23,9,Sirens,26,8,9,9,25,32,33,0,,Wikipédia (ordem oficial),
+2022/23,10,Gudja United,26,8,5,13,28,39,29,0,,Wikipédia (ordem oficial),
+2022/23,11,Marsaxlokk,26,5,10,11,28,38,25,0,,Wikipédia (ordem oficial),
+2022/23,12,St. Lucia,26,4,3,19,20,49,15,0,,Wikipédia (ordem oficial),
+2022/23,13,Żebbuġ Rangers,26,4,2,20,21,58,14,0,rebaixado,Wikipédia (ordem oficial),
+2022/23,14,Pietà Hotspurs,26,3,3,20,22,65,12,0,rebaixado,Wikipédia (ordem oficial),
+2023/24,1,Hamrun Spartans,26,19,5,2,61,16,62,0,campeao,Wikipédia (ordem oficial),
+2023/24,2,Floriana,26,18,3,5,53,19,57,0,,Wikipédia (ordem oficial),
+2023/24,3,Sliema Wanderers,26,14,8,4,34,12,50,0,,Wikipédia (ordem oficial),
+2023/24,4,Marsaxlokk,26,12,7,7,40,23,43,0,,Wikipédia (ordem oficial),
+2023/24,5,Birkirkara,26,9,9,8,28,27,36,0,,Wikipédia (ordem oficial),
+2023/24,6,Naxxar Lions,26,9,8,9,32,35,35,0,,Wikipédia (ordem oficial),
+2023/24,7,Hibernians,26,9,8,9,29,28,35,0,,Wikipédia (ordem oficial),
+2023/24,8,Balzan,26,8,10,8,26,28,34,0,,Wikipédia (ordem oficial),
+2023/24,9,Gżira United,26,9,6,11,38,33,33,0,,Wikipédia (ordem oficial),
+2023/24,10,Mosta,26,7,10,9,19,32,31,0,,Wikipédia (ordem oficial),
+2023/24,11,St. Lucia,26,8,6,12,25,41,30,0,rebaixado,Wikipédia (ordem oficial),
+2023/24,12,Valletta,26,6,9,11,26,31,27,0,rebaixado,Wikipédia (ordem oficial),
+2023/24,13,Sirens,26,3,7,16,17,50,16,0,rebaixado,Wikipédia (ordem oficial),
+2023/24,14,Gudja United,26,0,6,20,14,67,6,0,rebaixado,Wikipédia (ordem oficial),
+2024/25,1,Hamrun Spartans,32,15,7,10,48,28,52,0,campeao,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,2,Birkirkara,32,16,8,8,45,28,56,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,3,Floriana,32,17,11,4,48,23,62,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,4,Sliema Wanderers,32,17,7,8,50,27,58,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,5,Hibernians,32,14,7,11,43,40,49,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,6,Marsaxlokk,32,13,8,11,47,39,47,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,7,Gżira United,32,11,9,12,34,42,42,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,8,Mosta,32,12,2,18,35,53,38,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,9,Żabbar St. Patrick,32,10,6,16,45,50,36,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,10,Naxxar Lions,32,8,8,16,30,55,32,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2024/25,11,Melita,32,7,8,17,38,62,29,0,rebaixado,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)","pontos no confronto direto: Melita 7, Balzan 4"
+2024/25,12,Balzan,32,6,11,15,34,50,29,0,rebaixado,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)","pontos no confronto direto: Melita 7, Balzan 4"
+2025/26,1,Floriana,32,21,7,4,51,27,70,0,campeao,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,2,Marsaxlokk,32,16,8,8,42,36,56,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,3,Hamrun Spartans,32,18,8,6,52,21,62,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,4,Valletta,32,14,11,7,41,24,53,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,5,Sliema Wanderers,32,12,12,8,37,36,48,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,6,Gżira United,32,12,7,13,38,43,43,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,7,Hibernians,32,10,9,13,45,49,39,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,8,Birkirkara,32,8,11,13,29,36,35,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)","pontos no confronto direto: Birkirkara 4, Naxxar Lions 1"
+2025/26,9,Naxxar Lions,32,9,8,15,41,51,35,0,rebaixado,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)","pontos no confronto direto: Birkirkara 4, Naxxar Lions 1"
+2025/26,10,Żabbar St. Patrick,32,6,13,13,41,44,31,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,11,Mosta,32,6,8,18,34,58,26,0,,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",
+2025/26,12,Tarxien Rainbows,32,4,10,18,32,58,22,0,rebaixado,"RSSSF e Wikipédia (o campeão e o vice pela final da Final Four, o 3º e o 4º pela disputa do 3º lugar, os outros pela classificação agregada dos dois turnos)",

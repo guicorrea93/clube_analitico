@@ -1,0 +1,16 @@
+{
+ "slug": "and-1",
+ "nome": "Campeonato Andorrano",
+ "nome_curto": "Andorrano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "AND",
+ "pais_nome": "Andorra",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Andorrano",
+ "menu_painel": "Andorra · 1ª divisão",
+ "do_painel": "do Campeonato Andorrano",
+ "o_painel": "o Campeonato Andorrano",
+ "observacao": "A Primera Divisió, a liga da federação andorrana (FAF), desde 1995/96, e o título amador de 1994/95 que a FAF reconhece (a lista de campeões da RSSSF): outono-primavera, com a fase regular e, de 2000/01 a 2021/22, os grupos do título e do rebaixamento."
+}

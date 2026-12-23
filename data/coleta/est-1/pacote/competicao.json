@@ -1,0 +1,16 @@
+{
+ "slug": "est-1",
+ "nome": "Campeonato Estoniano",
+ "nome_curto": "Estoniano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "EST",
+ "pais_nome": "Estônia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Estoniano",
+ "menu_painel": "Estônia · 1ª divisão",
+ "do_painel": "do Campeonato Estoniano",
+ "o_painel": "o Campeonato Estoniano",
+ "observacao": "Os títulos da Estônia independente: o campeonato do entreguerras (mata-mata de 1921 a 1928, liga de 1929 a 1939/40) e a Meistriliiga desde 1992 (a primavera de 1992, outono-primavera de 1992/93 a 1997/98, o outono de transição de 1998 e ano civil desde 1999). Fora a guerra e a liga da RSS da Estônia (1941-1991)."
+}

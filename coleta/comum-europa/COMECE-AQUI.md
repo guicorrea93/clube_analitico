@@ -254,13 +254,13 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 41 | Ilhas Faroé | **pronta** `fro-1` (23/12) |
    | 42 | Albânia | **pronta** `alb-1` (23/12) |
    | 43 | Macedônia do Norte | **pronta** `mkd-1` (23/12) |
-   | 44 | Belarus |  |
-   | 45 | Lituânia |  |
-   | 46 | Gibraltar |  |
-   | 47 | Andorra |  |
-   | 48 | Malta |  |
-   | 49 | Estônia |  |
-   | 50 | Geórgia |  |
+   | 44 | Belarus | **pronta** `blr-1` (23/12) |
+   | 45 | Lituânia | **pronta** `ltu-1` (23/12) |
+   | 46 | Gibraltar | **pronta** `gib-1` (23/12) |
+   | 47 | Andorra | **pronta** `and-1` (23/12) |
+   | 48 | Malta | **pronta** `mlt-1` (23/12) |
+   | 49 | Estônia | **pronta** `est-1` (23/12) |
+   | 50 | Geórgia | **pronta** `geo-1` (23/12) |
    | 51 | Irlanda do Norte |  |
    | 52 | Luxemburgo |  |
    | 53 | Montenegro |  |
@@ -583,7 +583,102 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    Pelister, Rabotnički e Teteks. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da
    bih-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: Belarus** (rank 44; depois a Lituânia, 45; o Liechtenstein, 39, não tem liga própria; a URSS, antes da
+   **Coleta em paralelo, 3º lote (23/12/2026):** mais 7 ligas, do mesmo jeito do 1º e do 2º lote (um agente por liga; o
+   agente principal juntou os arquivos comuns e refez os testes de carga e as varreduras antes do commit).
+
+   **Bielorrússia (`blr-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 36
+   temporadas da liga independente, de 1992 a 2026: a primavera de 1992, 1992/93 a 1994/95 (outono-primavera), o outono
+   de transição de 1995 e o ano civil desde 1996. A de 2022 fica sem campeão, porque o título do Shakhtyor foi cassado.
+   O ogol tem os jogos desde 1999, e o baixador usa os ids das edições (`OGOL_ID` em edicoes.py), porque numa das vezes
+   o ogol devolveu a página de outra competição. De 1992 a 1998, a base é a matriz da Wikipédia, com a rodada, a data,
+   os autores e o 3º placar das rodadas da RSSSF (`rodadas_rsssf`, `casar_rsssf`). A RSSSF vem em ASCII, cp1252, UTF-16
+   e UTF-8 com o BOM (`texto_rsssf`) e escreve os nomes em russo, em bielorrusso e no alfabeto latino bielorrusso
+   ("Šachcior", "Pramień" = Luch). As várias formas dos autores dos gols estão em `autores_rs` e `_minutos_1997`. O
+   importador veio do da mda-1 e ganhou o critério pontos-vitórias-confronto (`vitorias_confronto`), a derrota para os
+   dois no ogol (`DERROTA_DOIS_OGOL`) e os W.O. que a matriz mostra com placar (`WO_MATRIZ`). As notas novas das tabelas
+   foram para o MANUAL do notas_wiki.py. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Lituânia (`ltu-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 56 edições
+   dos títulos da Lituânia independente na RSSSF: 18 do entreguerras (1922 a 1936, "1937", que é a 1ª temporada de
+   outono a primavera e fica com a chave da RSSSF, 1937/38 e 1938/39) e 38 desde 1990 (1990, 1991, 1991/92 a 1998/99, o
+   outono de transição de 1999 e 2000 a 2026). O ogol ("liga-lituana") tem os jogos desde 2005, com 2007 sem rodada. De
+   1991 a 2004 a base é a matriz da Wikipédia, com as rodadas da RSSSF lidas por um leitor novo para os formatos
+   lituanos (`rodadas_rsssf`, `_jogo_rs`, `_linha_data`). As páginas lito03 e lito04 misturam o Windows-1252 com o
+   Windows-1257 (`texto_rsssf`). O entreguerras sai da litohist.html (`montar_antigas`: tabelas, finais, desempates e o
+   mata-mata de 1930 e de 1935). 1990 sai da tabela da Aukščiausioji lyga e das fichas do mata-mata na Wikipédia em
+   lituano (`montar_1990`, com os autores dos gols). O importador veio do da lva-1, e as notas novas das tabelas foram
+   para o MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Gibraltar (`gib-1`), pronto em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são 112 edições,
+   de 1907/08 a 2025/26, e 113 títulos contando o de 1984/85, dividido entre o Glacis United e o Lincoln (co_campeao).
+   São os títulos da lista da RSSSF (gibchamp.html), sem as 7 temporadas sem campeão e sem os "campeões" de 1895/96 a
+   1905/06 da Wikipédia. Até 1998/99, a base é `montar_antigas`: em 81 edições, só o campeão; em 1952/53, também os 2
+   jogos da RSSSF; em 1950/51, 1951/52, 1993/94, 1994/95 e 1998/99, a tabela da RSSSF, e em 1950/51 também o desempate
+   do título. De 1999/00 a 2010/11, sem artigo na Wikipédia, a base são as rodadas da RSSSF, lidas por
+   `coleta/gib-1/rsssf_gib.py` (`liga_rsssf`). Em 2011/12 e 2012/13, a matriz da Wikipédia, com `casar_rsssf`. Desde
+   2013/14, o ogol ("liga-gibraltina/2631", pelo `OGOL_ID` de edicoes.py), com os grupos "Grupo do título" e "Grupo
+   inferior" desde 2020/21 e os autores dos gols das fichas do ogol desde 2017/18 (`baixar.py fichas`). O cadastro é o
+   `coleta/comum-europa/clubes_gib.py`: o Europa é um clube só desde 1925, o Lions FC é o Lions Gibraltar, e ficam
+   "Europa (Gibraltar)", "Sheffield (Gibraltar)" e "Gibraltar FC". As notas novas das tabelas foram para o MANUAL do
+   notas_wiki.py. O importador veio do da kvx-1. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Andorra (`and-1`), pronta em 23/12/2026 (opção B e identidade 1, aprovadas pelo Guilherme):** são as 32 edições da
+   lista de campeões da RSSSF (andochamp.html), de 1994/95 a 2025/26. 1994/95 é o título amador que a FAF reconhece e
+   entra só com o campeão; 1995/96 entra só com a tabela final (`montar_antigas`, como no kvx-1). Nas 30 temporadas com
+   jogos, a base é a matriz da Wikipédia, fase a fase (a fase regular e os grupos do título e do rebaixamento de 2000/01
+   a 2021/22). A rodada e a data vêm das rodadas da RSSSF (`rodadas_rsssf`, que lê os formatos "A 0-4 B" e "A - B 4-2" e
+   as notas em várias linhas; `casar_rsssf`). Desde 2008/09, a data, a hora e a rodada vêm do ogol pelo par e pelo
+   placar (`casar_ogol`), e o placar do ogol só fica quando fecha melhor com as tabelas (`testar_ogol`). O mando
+   invertido na matriz fica com o do ogol quando a RSSSF o confirma. Os jogos repetidos na matriz de 2025/26 saem, e os
+   grupos de 2017/18, que o artigo não tem, vêm do ogol. Os anulados (`FORA_ANULADOS`: Benito 1999/2000, Pas de la Casa
+   2025/26) ficam fora, e a derrota para os dois de 2024/25 está em `DERROTA_DOIS`. O cadastro `clubes_and.py` traz os
+   padrões com faixa de temporadas para os nomes curtos que mudam de clube. As páginas da RSSSF vêm em cp1252 ou UTF-8.
+   As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O importador veio do do mda-1. Recado no fim de
+   `docs/coleta/pedidos-europa.md`.
+
+   **Malta (`mlt-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 111 edições de
+   1909/10 a 2025/26, os títulos da RSSSF (maltchamp.html), sem 1910/11, 1915/16 e 1940/41 a 1943/44, que não foram
+   disputados. A base é a matriz da Wikipédia de cada fase, com as tabelas com `show_matches` nas fases finais. A data,
+   a hora e a rodada vêm do ogol desde 2008/09 e das rodadas da RSSSF de 1995/96 a 2007/08, casadas par a par (`casar`,
+   `aplicar_externo` e `resolver_placares` no importador). No ogol, a liga é a `liga-maltesa/513`, e as edições vão pelo
+   id (`OGOL_ID` em edicoes.py), porque a página não tem o seletor. O mando das rodadas da RSSSF vale sobre o da matriz.
+   As páginas da RSSSF usam o ano do fim (malt2025.html = 2024/25) e são lidas por `coleta/mlt-1/rsssf_mlt.py`, que
+   cobre a malthist, as rodadas, a matriz de 1993/94 e as datas sem mando de 1992/93. A metade dos pontos de 1999/2000 a
+   2015/16 é regulamento (`METADE`, com os pontos oficiais da última fase). Os dois turnos de 2024/25 e 2025/26 viram as
+   fases "1º Turno - ..." e "2º Turno - ...", com a Final Four e a classificação agregada. O importador é novo, com
+   funções copiadas do alb-1. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O recado está no fim de
+   `docs/coleta/pedidos-europa.md`.
+
+   **Estônia (`est-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 55 edições
+   "Republic of Estonia" da RSSSF, de 1921 a 2026: o mata-mata de 1921 a 1928 (em 1928, só a final do Liiduklass), a
+   liga de 1929 a 1939/40, a primavera de 1992, o outono-primavera de 1992/93 a 1997/98, o outono de transição de 1998 e
+   a Meistriliiga desde 1999. O mata-mata vem da Wikipédia em estoniano, pelo interlink do artigo em inglês, lida por
+   `coleta/est-1/wiki_et.py` (montar_mata_mata, com a classificação de copa da fin-1, D-02). De 1929 a 1998, a base é a
+   matriz da Wikipédia, com o 3º placar das tabelas de resultados da RSSSF (`tabelas_resultados_rsssf`,
+   `cruzamentos_rs`) e as rodadas da RSSSF em 1997/98 e 1998. 1992 sai das tabelas de resultados da RSSSF, com cada jogo
+   uma vez e os jogos levados para os torneios finais (`liga_1992`). Desde 1999, a base é o ogol ("liga-estoniana");
+   2020 e 2021 têm as fases separadas pelas tabelas da RSSSF (`liga_playoffs`). Os autores dos gols vêm das rodadas da
+   RSSSF, em vários formatos (`autores_rs`, `_lado`). As páginas da RSSSF misturam UTF-16, UTF-8 e cp1252
+   (`texto_rsssf`). O Tevalte de 1993/94 está em `DESCLASSIFICADO` e o desempate Flora 5-2 Norma em `DESEMPATE_FICHA`. O
+   cadastro é `coleta/comum-europa/clubes_est.py`: os clubes do entreguerras ficam com o nome da época
+   (`por_temporada`), o Levadia II e os Lelle SK estão no mapa à mão, e o Tartu Kalev, o EsDAG e o DAG estão juntos pelo
+   artigo em estoniano. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O importador veio do da mda-1,
+   e o mata-mata do da fin-1. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Geórgia (`geo-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 38 edições de
+   1990 a 2026 (Umaglesi Liga até 2016, Erovnuli Liga desde 2017): 1990, a primavera de transição de 1991, 1991/92 a
+   2015/16, a temporada curta de 2016 e 2017 a 2026. As chaves "1991" e "1991/92", "2015/16" e "2016" não são únicas
+   pelo ano. O ogol ("liga-georgiana", `OGOL_ID` em edicoes.py) só tem os jogos desde 2005/06 e não tem 2016. Antes
+   disso, e em 2016, a base é a matriz da Wikipédia, com as rodadas da RSSSF (`casar_rsssf`, que agora testa também a
+   fase inteira) e, de 1990 a 1995/96, com as matrizes da RSSSF (`casar_cruzada`, lidas pela coluna do cabeçalho, com
+   "3-0*" e o turno único de 1991). O desempate de 2003/04 e os play-offs de 2016 vêm das fichas da Wikipédia
+   (`fichas_wiki`, `ordem_playoffs`). A metade dos pontos vale de 1999/2000 a 2003/04, e o W.O. duplo conta os 3 gols
+   nas tabelas (`DOIS_SEM_GOLS`, `DOIS_OGOL`). O cadastro está em `coleta/comum-europa/clubes_geo.py`, com o FC Rustavi
+   à parte do Metalurgi Rustavi e o Merani Martvili, que o ogol dá com o código do Merani Tbilisi, em
+   `OGOL_CLUBE_ERRADO`. O importador veio do do kaz-1. As notas novas das tabelas foram para o MANUAL do notas_wiki.py.
+   O recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: a Irlanda do Norte** (rank 51; depois Luxemburgo, Montenegro, País de Gales e San Marino; a URSS, antes da
    Rússia, também falta). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**

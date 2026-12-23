@@ -1,0 +1,91 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1991,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+1991,2,Semifinal,mata_mata,,ida_volta,"soma dos placares; empate, jogo extra ou sorteio"
+1991,3,Disputa do 3º lugar,mata_mata,,jogo_unico,"jogo único; empate, jogo extra"
+1991,4,Final,mata_mata,,jogo_unico,"jogo único; empate, jogo extra"
+1991/92,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+1992/93,1,Fase regular,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+1992/93,2,Grupo do título,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados; pontos acumulados com a fase regular"
+1992/93,3,Grupo de rebaixamento,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados; pontos acumulados com a fase regular"
+1993/94,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1994/95,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1994/95,2,Desempate,mata_mata,,jogo_unico,"jogo único; empate, jogo extra"
+1995/96,1,Fase regular,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+1995/96,2,Grupo do título,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1995/96,3,Grupo de rebaixamento,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1996/97,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1997/98,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1998/99,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1999,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2000,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2001,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2002,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2003,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2004,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2005,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2006,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2007,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+2008,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+2009,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2010,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2011,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2012,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2013,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2014,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2015,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+2016,1,Fase regular,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+2016,2,Grupo do título,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados; pontos acumulados com a fase regular"
+2017,1,Fase regular,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2017,2,Grupo do título,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados; pontos acumulados com a fase regular"
+2018,1,Fase regular,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2018,2,Grupo do título,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados; pontos acumulados com a fase regular"
+2019,1,Fase regular,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2019,2,Grupo do título,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados; pontos acumulados com a fase regular"
+2020,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2021,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+2022,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2023,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2024,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
+2025,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+2026,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1922,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1923,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1924,1,Fase regional,grupos,2,pontos_corridos,pontos (a ordem da tabela publicada)
+1924,2,Final,mata_mata,,jogo_unico,jogo único
+1925,1,Fase regional,grupos,3,pontos_corridos,pontos (a ordem da tabela publicada)
+1925,2,Final,mata_mata,,jogo_unico,jogo único
+1926,1,Fase regional,grupos,4,pontos_corridos,pontos (a ordem da tabela publicada)
+1926,2,Final regional,mata_mata,,jogo_unico,jogo único
+1926,3,Final,mata_mata,,jogo_unico,jogo único
+1927,1,Fase regional,grupos,4,pontos_corridos,pontos (a ordem da tabela publicada)
+1927,2,Final regional,mata_mata,,jogo_unico,jogo único
+1927,3,Final,mata_mata,,jogo_unico,jogo único
+1928,1,Fase regional,grupos,4,pontos_corridos,pontos (a ordem da tabela publicada)
+1928,2,Final,mata_mata,,jogo_unico,jogo único
+1929,1,Fase regional,grupos,2,pontos_corridos,pontos (a ordem da tabela publicada)
+1929,2,Final,mata_mata,,jogo_unico,jogo único
+1930,1,Fase regional,grupos,4,pontos_corridos,pontos (a ordem da tabela publicada)
+1930,2,Semifinal,mata_mata,,jogo_unico,jogo único
+1930,3,Final,mata_mata,,ida_volta,dois jogos (o 2º desempata)
+1931,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1932,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1932,2,Desempate,mata_mata,,jogo_unico,jogo único
+1933,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1934,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1934,2,Desempate,mata_mata,,ida_volta,dois jogos (o 2º desempata)
+1935,1,Fase regional,grupos,7,pontos_corridos,pontos (a ordem da tabela publicada)
+1935,2,Final regional,mata_mata,,jogo_unico,jogo único
+1935,3,Oitavas de final,mata_mata,,jogo_unico,jogo único
+1935,4,Quartas de final,mata_mata,,jogo_unico,jogo único
+1935,5,Semifinal,mata_mata,,jogo_unico,jogo único
+1935,6,Final,mata_mata,,jogo_unico,jogo único
+1936,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1937,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1937/38,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1937/38,2,Desempate,mata_mata,,jogo_unico,jogo único
+1938/39,1,Liga,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1990,1,Primeira fase,liga,,pontos_corridos,pontos (a ordem da tabela publicada)
+1990,2,Quartas de final,mata_mata,,ida_volta,"soma dos placares; empate, prorrogação"
+1990,3,Semifinal,mata_mata,,ida_volta,"soma dos placares; empate, prorrogação"
+1990,4,Disputa do 3º lugar,mata_mata,,jogo_unico,"jogo único; empate, prorrogação e pênaltis"
+1990,5,Final,mata_mata,,jogo_unico,"jogo único; empate, prorrogação e pênaltis"

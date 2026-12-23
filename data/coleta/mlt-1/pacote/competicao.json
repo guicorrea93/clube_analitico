@@ -1,0 +1,16 @@
+{
+ "slug": "mlt-1",
+ "nome": "Campeonato Maltês",
+ "nome_curto": "Maltês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MLT",
+ "pais_nome": "Malta",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Maltês",
+ "menu_painel": "Malta · 1ª divisão",
+ "do_painel": "do Campeonato Maltês",
+ "o_painel": "o Campeonato Maltês",
+ "observacao": "A 1ª divisão de Malta desde 1909/10: a First Division (até 1979/80) e a Premier League (desde 1980/81). Os 111 títulos da RSSSF, sem as temporadas não disputadas (1910/11, 1915/16 e 1940/41 a 1943/44); até 1991/92 os jogos só têm o placar."
+}

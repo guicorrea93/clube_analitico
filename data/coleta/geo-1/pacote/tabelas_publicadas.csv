@@ -1,0 +1,1241 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1990,Liga,,1,Iberia Tbilisi,Dinamo Tbilisi,34,24,6,4,91,23,78,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,2,Guria Lanchkhuti,Guria Lanchkhuti,34,22,6,6,73,20,72,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,3,Gorda Rustavi,Metalurgi Rustavi,34,22,3,9,63,33,69,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,4,Kutaisi,Torpedo Kutaisi,34,20,5,9,62,33,65,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,5,Kolkheti-1913 Poti,Kolkheti-1913 Poti,34,19,5,10,53,31,62,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,6,Batumi,Dinamo Batumi,34,18,7,9,56,28,61,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,7,Tskhumi Sokhumi,Tskhumi Sokhumi,34,13,10,11,50,36,49,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,8,Odishi Zugdidi,Dinamo Zugdidi,34,12,10,12,47,38,46,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,9,Mertskhali Ozurgeti,Mertskhali,34,11,10,13,49,47,43,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,10,Dila Gori,Dila Gori,34,12,6,16,52,58,42,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,11,Kolkheti Khobi,Kolkheti Khobi,34,11,8,15,42,43,41,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,12,Sanavardo Samtredia,Samtredia,34,11,7,16,35,50,40,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,13,Mziuri Gali,Mziuri Gali,34,11,7,16,47,69,40,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,14,Samgurali Tskaltubo,Samgurali Tskaltubo,34,11,6,17,42,57,39,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,15,Iveria Khashuri,Iveria Khashuri,34,11,5,18,33,61,38,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,16,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,34,10,8,16,39,64,38,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,17,Amirani Ochamchire,Amirani Ochamchire,34,10,7,17,36,55,37,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,18,Liakhvi Tskhinvali,Tskhinvali,34,0,0,34,11,135,0,https://en.wikipedia.org/wiki/1990_Umaglesi_Liga
+1990,Liga,,1,Iberia Tbilisi,Dinamo Tbilisi,34,24,6,4,91,23,78,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,2,Guria Lanchkhuti,Guria Lanchkhuti,34,22,6,6,73,20,72,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,3,Gorda Rustavi,Metalurgi Rustavi,34,22,3,9,63,33,69,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,4,FC Kutaisi,Torpedo Kutaisi,34,20,5,9,62,33,65,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,5,Kolkheti 1913 Poti,Kolkheti-1913 Poti,34,19,5,10,53,31,62,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,6,FC Batumi,Dinamo Batumi,34,18,7,9,56,28,61,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,7,Tskhumi Sukhumi,Tskhumi Sokhumi,34,13,10,11,50,36,49,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,8,Odishi Zugdidi,Dinamo Zugdidi,34,12,10,12,47,38,46,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,9,Merzhali Osurgeti,Mertskhali,34,11,10,13,49,47,43,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,10,Dila Gori,Dila Gori,34,12,6,16,52,58,42,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,11,Kolheti Hobi,Kolkheti Khobi,34,11,8,15,42,43,41,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,12,Sanavardo Samtredia,Samtredia,34,11,7,16,35,50,40,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,13,Mziuri Gali,Mziuri Gali,34,11,7,16,47,69,40,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,14,Samgurali Tskhaltubo,Samgurali Tskaltubo,34,11,6,17,42,57,39,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,15,Iveria Khashuri,Iveria Khashuri,34,11,5,18,33,61,38,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,16,Shevardeni 1906 Tbilisi,Shevardeni-1906 Tbilisi,34,10,8,16,39,64,38,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,17,Amirani Ochamchira,Amirani Ochamchire,34,10,7,17,36,55,37,https://www.rsssf.org/tablesg/geor90.html
+1990,Liga,,18,Liahvi Tskhinvali,Tskhinvali,34,0,0,34,11,135,0,https://www.rsssf.org/tablesg/geor90.html
+1991,Liga,,1,Iberia Tbilisi,Dinamo Tbilisi,19,14,5,0,45,9,47,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,2,Guria Lanchkhuti,Guria Lanchkhuti,19,14,4,1,38,15,46,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,3,Kutaisi,Torpedo Kutaisi,19,11,2,6,34,30,35,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,4,Kolkheti-1913 Poti,Kolkheti-1913 Poti,19,10,3,6,30,19,33,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,5,Batumi,Dinamo Batumi,19,10,2,7,28,21,32,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,6,Tskhumi Sokhumi,Tskhumi Sokhumi,19,9,4,6,34,26,31,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,7,Odishi Zugdidi,Dinamo Zugdidi,19,8,3,8,33,27,27,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,8,Margveti Zestaponi,Margveti Zestaponi,19,8,3,8,32,32,27,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,9,Gorda Rustavi,Metalurgi Rustavi,19,7,5,7,34,22,26,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,10,Alazani Gurjaani,Alazani Gurjaani,19,8,1,10,28,36,25,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,11,Samgurali Tskaltubo,Samgurali Tskaltubo,19,7,3,9,21,34,24,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,12,Dila Gori,Dila Gori,19,7,3,9,29,32,24,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,13,Mertskhali Ozurgeti,Mertskhali,19,7,1,11,22,31,22,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,14,Mziuri Gali,Mziuri Gali,19,6,4,9,25,28,22,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,15,Kolkheti Khobi,Kolkheti Khobi,19,6,4,9,27,30,22,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,16,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,19,6,4,9,30,26,22,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,17,Sulori Vani,Sulori Vani,19,6,3,10,29,41,21,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,18,Sanavardo Samtredia,Samtredia,19,4,6,9,19,42,18,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,19,Amirani Ochamchire,Amirani Ochamchire,19,4,6,9,27,37,18,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,20,Iveria Khashuri,Iveria Khashuri,19,4,2,13,12,39,14,https://en.wikipedia.org/wiki/1991_Umaglesi_Liga
+1991,Liga,,1,Iberia Tbilisi,Dinamo Tbilisi,19,14,5,0,45,9,47,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,2,Guria Lanchkhuti,Guria Lanchkhuti,19,14,4,1,38,15,46,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,3,FC Kutaisi,Torpedo Kutaisi,19,11,2,6,34,30,35,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,4,Kolkheti 1913 Poti,Kolkheti-1913 Poti,19,10,3,6,30,19,33,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,5,FC Batumi,Dinamo Batumi,19,10,2,7,28,21,32,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,6,Tskhumi Sukhumi,Tskhumi Sokhumi,19,9,4,6,34,26,31,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,7,Odishi Zugdidi,Dinamo Zugdidi,19,8,3,8,33,27,27,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,8,Margveti Zestafoni,Margveti Zestaponi,19,8,3,8,32,32,27,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,9,Gorda Rustavi,Metalurgi Rustavi,19,7,5,7,34,22,26,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,10,Alazani Gurdzhaani,Alazani Gurjaani,19,8,1,10,28,36,25,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,11,Samgulari Tskhaltubo,Samgurali Tskaltubo,19,7,3,9,21,34,24,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,12,Dila Gori,Dila Gori,19,7,3,9,29,32,24,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,13,Merzhali Osurgeti,Mertskhali,19,7,1,11,22,31,22,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,14,Mziuri Gali,Mziuri Gali,19,6,4,9,25,28,22,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,15,Kolkheti Hobi,Kolkheti Khobi,19,6,4,9,27,30,22,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,16,Shevardeni 1906,Shevardeni-1906 Tbilisi,19,6,4,9,30,26,22,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,17,Sulori Vani,Sulori Vani,19,6,3,10,29,41,21,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,18,Sanavardo Samtredia,Samtredia,19,4,6,9,19,42,18,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,19,Amirani Ochamchira,Amirani Ochamchire,19,4,6,9,27,37,18,https://www.rsssf.org/tablesg/geor91.html
+1991,Liga,,20,Iveria Khashuri,Iveria Khashuri,19,4,2,13,12,39,14,https://www.rsssf.org/tablesg/geor91.html
+1991/92,Liga,,1,Iberia-Dinamo Tbilisi,Dinamo Tbilisi,38,27,6,5,115,41,87,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,2,Tskhumi Sokhumi,Tskhumi Sokhumi,38,24,4,10,96,53,76,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,3,Gorda Rustavi,Metalurgi Rustavi,38,22,9,7,71,38,75,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,4,Guria Lanchkhuti,Guria Lanchkhuti,38,22,3,13,89,56,69,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,5,Kolkheti-1913 Poti,Kolkheti-1913 Poti,38,15,11,12,49,45,56,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,6,Odishi Zugdidi,Dinamo Zugdidi,38,16,6,16,56,56,54,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,7,Mziuri Gali,Mziuri Gali,38,16,5,17,53,65,53,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,8,Margveti Zestaponi,Margveti Zestaponi,38,14,11,13,60,58,53,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,9,Batumi,Dinamo Batumi,38,15,6,17,55,58,51,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,10,Dila Gori,Dila Gori,38,14,8,16,64,64,50,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,11,Kutaisi,Torpedo Kutaisi,38,15,4,19,66,60,49,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,12,Samgurali Tskaltubo,Samgurali Tskaltubo,38,14,6,18,41,55,48,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,13,Mretebi Tbilisi,Mretebi Tbilisi,38,13,9,16,48,51,48,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,14,Kolkheti Khobi,Kolkheti Khobi,38,13,9,16,57,66,48,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,15,Samtredia,Samtredia,38,13,9,16,55,62,48,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,16,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,38,14,5,19,56,72,47,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,17,Amirani Ochamchire,Amirani Ochamchire,38,13,8,17,48,56,47,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,18,Alazani Gurjaani,Alazani Gurjaani,38,13,8,17,45,70,47,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,19,Sulori Vani,Sulori Vani,38,13,7,18,53,82,46,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,20,Mertskhali Ozurgeti,Mertskhali,38,4,6,28,29,98,18,https://en.wikipedia.org/wiki/1991–92_Umaglesi_Liga
+1991/92,Liga,,1,Iberia-Dinamo Tbilisi,Dinamo Tbilisi,38,27,6,5,115,41,87,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,2,Tskhumi Sukhumi,Tskhumi Sokhumi,38,24,4,10,96,53,76,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,3,Gorda Rustavi,Metalurgi Rustavi,38,22,9,7,71,38,75,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,4,Guria Lanchkhuti,Guria Lanchkhuti,38,22,3,13,89,56,69,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,5,Kolkheti 1913 Poti,Kolkheti-1913 Poti,38,15,11,12,49,45,56,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,6,Odishi Zugdidi,Dinamo Zugdidi,38,16,6,16,56,56,54,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,7,Mziuri Gali,Mziuri Gali,38,16,5,17,53,65,53,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,8,Margveti Zestafoni,Margveti Zestaponi,38,14,11,13,60,58,53,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,9,FC Batumi,Dinamo Batumi,38,15,6,17,55,58,51,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,10,Dila Gori,Dila Gori,38,14,8,16,64,64,50,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,11,FC Kutaisi,Torpedo Kutaisi,38,15,4,19,66,60,49,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,12,Samgurali Tskhaltubo,Samgurali Tskaltubo,38,14,6,18,41,55,48,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,13,Mretebi Tbilisi,Mretebi Tbilisi,38,13,9,16,48,51,48,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,14,Kolheti Hobi,Kolkheti Khobi,38,13,9,16,57,66,48,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,15,FC Samtredia,Samtredia,38,13,9,16,55,62,48,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,16,Shevardeni 1906 Tbilisi,Shevardeni-1906 Tbilisi,38,14,5,19,56,72,47,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,17,Amirani Ochamchira,Amirani Ochamchire,38,13,8,17,48,56,47,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,18,Alazani Gurdzhaani,Alazani Gurjaani,38,13,8,17,45,70,47,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,19,Sulori Vani,Sulori Vani,38,13,7,18,53,82,46,https://www.rsssf.org/tablesg/geor92.html
+1991/92,Liga,,20,Merskhali Osurgeti,Mertskhali,38,4,6,28,29,98,18,https://www.rsssf.org/tablesg/geor92.html
+1992/93,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,32,25,2,5,92,35,77,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,2,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,32,20,4,8,66,39,64,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,3,Alazani Gurjaani,Alazani Gurjaani,32,20,3,9,70,47,63,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,4,Samgurali Tskaltubo,Samgurali Tskaltubo,32,18,4,10,73,51,58,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,5,Torpedo Kutaisi,Torpedo Kutaisi,32,16,4,12,66,53,52,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,6,Margveti Zestaponi,Margveti Zestaponi,32,15,5,12,49,54,50,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,7,Metalurgi Rustavi,Metalurgi Rustavi,32,14,7,11,73,69,49,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,8,Kakheti Telavi,Kakheti Telavi,32,14,3,15,50,59,45,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,9,Kolkheti-1913 Poti,Kolkheti-1913 Poti,32,12,6,14,47,45,42,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,10,Lokomotivi Samtredia,Samtredia,32,12,4,16,33,49,40,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,11,Batumi,Dinamo Batumi,32,11,6,15,56,56,39,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,12,Guria Lanchkhuti,Guria Lanchkhuti,32,12,2,18,37,57,38,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,13,Dila Gori,Dila Gori,32,11,5,16,39,49,38,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,14,Odishi Zugdidi,Dinamo Zugdidi,32,11,3,18,52,64,36,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,15,Iveria Khashuri,Iveria Khashuri,32,10,4,18,38,63,34,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,16,Mretebi Tbilisi,Mretebi Tbilisi,32,10,3,19,38,64,33,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,17,Tskhumi Sokhumi,Tskhumi Sokhumi,32,8,1,23,59,84,25,https://en.wikipedia.org/wiki/1992–93_Umaglesi_Liga
+1992/93,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,32,25,2,5,92,35,77,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,2,Shevardeni 1906 Tbilisi,Shevardeni-1906 Tbilisi,32,20,4,8,66,39,64,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,3,Alazani Gurdzhaani,Alazani Gurjaani,32,20,3,9,70,47,63,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,4,Samgurali Tskhaltubo,Samgurali Tskaltubo,32,18,4,10,73,51,58,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,5,Torpedo Kutaisi,Torpedo Kutaisi,32,16,4,12,66,53,52,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,6,Margveti Zestafoni,Margveti Zestaponi,32,15,5,12,49,54,50,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,7,Metalurgi Rustavi,Metalurgi Rustavi,32,14,7,11,73,69,49,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,8,Kakheti Telavi,Kakheti Telavi,32,14,3,15,50,59,45,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,9,Kolheti 1913 Poti,Kolkheti-1913 Poti,32,12,6,14,47,45,42,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,10,Lokomotiv Samtredia,Samtredia,32,12,4,16,33,49,40,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,11,FC Batumi,Dinamo Batumi,32,11,6,15,56,56,39,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,12,Guria Lanchkhuti,Guria Lanchkhuti,32,12,2,18,37,57,38,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,13,Dila Gori,Dila Gori,32,11,5,16,39,49,38,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,14,Odishi Zugdidi,Dinamo Zugdidi,32,11,3,18,52,64,36,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,15,Iveria Khashuri,Iveria Khashuri,32,10,4,18,38,63,34,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,16,Mretebi Tbilisi,Mretebi Tbilisi,32,10,3,19,38,64,33,https://www.rsssf.org/tablesg/geor93.html
+1992/93,Liga,,17,Tskhumi Sukhumi,Tskhumi Sokhumi,32,8,1,23,59,84,25,https://www.rsssf.org/tablesg/geor93.html
+1993/94,Primeira fase,Leste,1,Dinamo Tbilisi,Dinamo Tbilisi,20,15,1,4,79,29,46,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,2,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,20,13,1,6,44,27,40,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,3,Margveti Zestaponi,Margveti Zestaponi,20,11,4,5,49,27,37,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,4,Dila Gori,Dila Gori,20,11,2,7,34,32,35,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,5,Iveria Khashuri,Iveria Khashuri,20,10,5,5,38,30,35,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,6,Sapovnela Terjola,Sapovnela Terjola,20,10,3,7,36,23,33,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,7,Magharoeli Chiatura,Chiatura,20,7,4,9,29,39,25,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,8,Alazani Gurjaani,Alazani Gurjaani,20,6,5,9,29,46,23,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,9,Metalurgi Rustavi,Metalurgi Rustavi,20,5,1,14,32,46,16,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,10,Kakheti Telavi,Kakheti Telavi,20,4,3,13,25,57,15,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,11,Mretebi Tbilisi,Mretebi Tbilisi,20,3,1,16,17,56,10,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Leste,1,Dinamo Tbilisi,Dinamo Tbilisi,20,15,1,4,79,29,46,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,2,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,20,13,1,6,44,27,40,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,3,Margveti Zestafoni,Margveti Zestaponi,20,11,4,5,49,27,37,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,4,Dila Gori,Dila Gori,20,11,2,7,34,32,35,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,5,Iveria Khashuri,Iveria Khashuri,20,10,5,5,38,30,35,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,6,Sapovnela Terdzhola,Sapovnela Terjola,20,10,3,7,36,23,33,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,7,Magaroeli Chiatura,Chiatura,20,7,4,9,29,39,25,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,8,Alazani Gurdzhaani,Alazani Gurjaani,20,6,5,9,29,46,23,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,9,Metalurgi Rustavi,Metalurgi Rustavi,20,5,1,14,32,46,16,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,10,Kakheti Telavi,Kakheti Telavi,20,4,3,13,25,57,15,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Leste,11,Mretebi Tbilisi,Mretebi Tbilisi,20,3,1,16,17,56,10,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,1,Kolkheti-1913 Poti,Kolkheti-1913 Poti,14,9,2,3,36,21,29,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,2,Guria Lanchkhuti,Guria Lanchkhuti,14,9,0,5,36,22,27,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,3,FC Batumi,Dinamo Batumi,14,8,1,5,31,22,25,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,4,Samtredia,Samtredia,14,7,2,5,29,23,23,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,5,Torpedo Kutaisi,Torpedo Kutaisi,14,6,3,5,23,27,21,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,6,Shukura Kobuleti,Shukura Kobuleti,14,6,2,6,26,28,20,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,7,Odishi Zugdidi,Dinamo Zugdidi,14,4,1,9,29,37,13,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,8,Samgurali Tskaltubo,Samgurali Tskaltubo,14,1,1,12,12,42,4,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Primeira fase,Oeste,1,Kolkheti-1913 Poti,Kolkheti-1913 Poti,14,9,2,3,36,21,29,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,2,Guria Lanchkhuti,Guria Lanchkhuti,14,9,0,5,36,22,27,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,3,Batumi,Dinamo Batumi,14,8,1,5,31,22,25,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,4,Samtredia,Samtredia,14,7,2,5,29,23,23,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,5,Torpedo Kutaisi,Torpedo Kutaisi,14,6,3,5,23,27,21,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,6,Shukura Kobuleti,Shukura Kobuleti,14,6,2,6,26,28,20,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,7,Odishi Zugdidi,Dinamo Zugdidi,14,4,1,9,29,37,13,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Primeira fase,Oeste,8,Samgurali Tskhaltubo,Samgurali Tskaltubo,14,1,1,12,12,42,4,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,1,Dinamo Tbilisi,Dinamo Tbilisi,18,16,0,2,51,16,48,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,2,Kolkheti-1913 Poti,Kolkheti-1913 Poti,18,14,2,2,51,20,44,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,3,Torpedo Kutaisi,Torpedo Kutaisi,18,9,4,5,33,22,31,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,4,Samtredia,Samtredia,18,9,2,7,31,23,29,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,5,FC Batumi,Dinamo Batumi,18,8,4,6,32,24,28,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,6,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,18,6,3,9,28,26,21,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,7,Guria Lanchkhuti,Guria Lanchkhuti,18,5,2,11,30,50,17,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,8,Margveti Zestaponi,Margveti Zestaponi,18,4,3,11,22,41,15,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,9,Dila Gori,Dila Gori,18,4,2,12,12,35,14,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,10,Iveria Khashuri,Iveria Khashuri,18,3,2,13,14,47,11,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo do título,,1,Dinamo Tbilisi,Dinamo Tbilisi,18,16,0,2,51,16,48,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,2,Kolkheti-1913 Poti,Kolkheti-1913 Poti,18,14,2,2,51,20,44,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,3,Torpedo Kutaisi,Torpedo Kutaisi,18,9,4,5,33,22,31,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,4,Samtredia,Samtredia,18,9,2,7,31,23,29,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,5,Batumi,Dinamo Batumi,18,8,4,6,32,24,28,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,6,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,18,6,3,9,28,26,21,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,7,Guria Lanchkhuti,Guria Lanchkhuti,18,5,2,11,30,50,17,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,8,Margveti Zestafoni,Margveti Zestaponi,18,4,3,11,22,41,15,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,9,Dila Gori,Dila Gori,18,4,2,12,12,35,14,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo do título,,10,Iveria Khashuri,Iveria Khashuri,18,3,2,13,14,47,11,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,1,Metalurgi Rustavi,Metalurgi Rustavi,16,10,0,6,43,19,30,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,2,Odishi Zugdidi,Dinamo Zugdidi,16,9,2,5,38,19,29,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,3,Sapovnela Terjola,Sapovnela Terjola,16,9,2,5,28,23,29,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,4,Samgurali Tskaltubo,Samgurali Tskaltubo,16,9,1,6,27,29,28,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,5,Kakheti Telavi,Kakheti Telavi,16,9,1,6,45,32,28,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,6,Alazani Gurjaani,Alazani Gurjaani,16,8,3,5,25,25,27,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,7,Shukura Kobuleti,Shukura Kobuleti,16,7,1,8,18,29,22,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,8,Magharoeli Chiatura,Chiatura,16,4,2,10,27,47,14,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,9,Mretebi Tbilisi,Mretebi Tbilisi,16,0,2,14,11,39,2,https://en.wikipedia.org/wiki/1993–94_Umaglesi_Liga
+1993/94,Grupo de rebaixamento,,11,Metalurgi Rustavi,Metalurgi Rustavi,16,10,0,6,43,19,30,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,12,Odishi Zugdidi,Dinamo Zugdidi,16,9,2,5,38,19,29,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,13,Sapovnela Terdzhola,Sapovnela Terjola,16,9,2,5,28,23,29,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,14,Samgurali Tskhaltubo,Samgurali Tskaltubo,16,9,1,6,27,29,28,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,15,Kakheti Telavi,Kakheti Telavi,16,9,1,6,45,32,28,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,16,Alazani Gurdzhaani,Alazani Gurjaani,16,8,3,5,25,25,27,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,17,Shukura Kobuleti,Shukura Kobuleti,16,7,1,8,18,29,22,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,18,Magaroeli Chiatura,Chiatura,16,4,2,10,27,47,14,https://www.rsssf.org/tablesg/geor94.html
+1993/94,Grupo de rebaixamento,,19,Mretebi Tbilisi,Mretebi Tbilisi,16,0,2,14,11,39,2,https://www.rsssf.org/tablesg/geor94.html
+1994/95,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,25,3,2,125,33,78,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,2,Samtredia,Samtredia,30,24,2,4,75,25,74,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,3,Kolkheti-1913 Poti,Kolkheti-1913 Poti,30,20,3,7,72,28,63,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,4,Dinamo Batumi,Dinamo Batumi,30,16,6,8,69,40,54,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,5,Dinamo Zugdidi,Dinamo Zugdidi,30,14,4,12,58,54,46,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,6,Torpedo Kutaisi,Torpedo Kutaisi,30,14,2,14,58,47,44,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,7,Metalurgi Rustavi,Metalurgi Rustavi,30,12,8,10,48,37,44,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,8,Dila Gori,Dila Gori,30,10,7,13,25,35,37,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,9,Margveti Zestaponi,Margveti Zestaponi,30,10,6,14,35,53,36,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,10,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,30,8,8,14,35,48,32,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,11,Iveria Khashuri,Iveria Khashuri,30,9,4,17,31,58,31,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,12,Kakheti Telavi,Kakheti Telavi,30,7,10,13,37,59,31,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,13,Guria Lanchkhuti,Guria Lanchkhuti,30,8,6,16,36,81,30,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,14,Duruji Kvareli,Duruji Kvareli,30,8,3,19,28,65,27,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,15,Sapovnela Terjola,Sapovnela Terjola,30,6,6,18,34,76,24,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,16,Samgurali Tskaltubo,Samgurali Tskaltubo,30,5,6,19,30,68,21,https://en.wikipedia.org/wiki/1994–95_Umaglesi_Liga
+1994/95,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,25,3,2,125,33,78,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,2,Samtredia,Samtredia,30,24,2,4,75,25,74,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,3,Kolkheti Poti,Kolkheti-1913 Poti,30,20,3,7,72,28,63,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,4,Dinamo Batumi,Dinamo Batumi,30,16,6,8,69,40,54,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,5,Dinamo Zugdidi,Dinamo Zugdidi,30,14,4,12,58,54,46,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,6,Torpedo Kutaisi,Torpedo Kutaisi,30,14,2,14,58,47,44,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,7,Metalurgi Rustavi,Metalurgi Rustavi,30,12,8,10,48,37,44,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,8,Dila Gori,Dila Gori,30,10,7,13,25,35,37,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,9,Margveti Zestafoni,Margveti Zestaponi,30,10,6,14,35,53,36,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,10,Shevardeni Tbilisi,Shevardeni-1906 Tbilisi,30,8,8,14,35,48,32,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,11,Iveria Khashuri,Iveria Khashuri,30,9,4,17,42,58,31,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,12,Kakheti Telavi,Kakheti Telavi,30,7,10,13,37,59,31,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,13,Guria Lanchkhuti,Guria Lanchkhuti,30,8,6,16,36,81,30,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,14,Duruji Kvareli,Duruji Kvareli,30,8,3,19,28,65,27,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,15,Sapovnela Terdzhola,Sapovnela Terjola,30,6,6,18,34,76,24,https://www.rsssf.org/tablesg/geor95.html
+1994/95,Liga,,16,Samgurali Tskhaltubo,Samgurali Tskaltubo,30,5,6,19,30,68,21,https://www.rsssf.org/tablesg/geor95.html
+1995/96,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,25,4,1,109,16,79,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,2,Margveti Zestafoni,Margveti Zestaponi,30,22,2,6,85,37,68,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,3,Kolkheti-1913 Poti,Kolkheti-1913 Poti,30,22,2,6,69,38,68,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,4,Samtredia,Samtredia,30,20,8,2,96,38,68,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,5,Metalurgi Rustavi,Metalurgi Rustavi,30,22,0,8,70,36,66,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,6,Dinamo Batumi,Dinamo Batumi,30,16,6,8,68,28,54,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,7,Torpedo Kutaisi,Torpedo Kutaisi,30,15,7,8,69,49,52,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,8,Dila Gori,Dila Gori,30,12,4,14,53,55,40,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,9,Sioni Bolnisi,Sioni Bolnisi,30,11,0,19,38,64,33,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,10,Iveria Khashuri,Iveria Khashuri,30,10,3,17,33,57,33,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,11,Dinamo Odishi Zugdidi,Dinamo Zugdidi,30,9,3,18,42,63,30,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,12,Shevardeni-1906 Tbilisi,Shevardeni-1906 Tbilisi,30,9,3,18,40,61,30,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,13,Guria Lanchkhuti,Guria Lanchkhuti,30,9,0,21,35,74,27,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,14,Kakheti Telavi,Kakheti Telavi,30,8,3,19,29,68,27,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,15,Egrisi Senaki,Egrisi Senaki,30,5,2,23,42,90,17,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,16,Duruji Kvareli,Duruji Kvareli,30,1,1,28,23,127,4,https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga
+1995/96,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,25,4,1,109,16,79,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,2,Margveti Zestafoni,Margveti Zestaponi,30,22,2,6,85,37,68,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,3,Kolkheti Poti,Kolkheti-1913 Poti,30,22,2,6,69,38,68,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,4,Samtredia,Samtredia,30,20,8,2,96,38,68,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,5,Metalurgi Rustavi,Metalurgi Rustavi,30,22,0,8,70,36,66,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,6,Dinamo Batumi,Dinamo Batumi,30,16,6,8,68,28,54,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,7,Torpedo Kutaisi,Torpedo Kutaisi,30,15,7,8,69,49,52,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,8,Dila Gori,Dila Gori,30,12,4,14,53,55,40,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,9,Sioni Bolnisi,Sioni Bolnisi,30,11,0,19,38,64,33,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,10,Iveria Khashuri,Iveria Khashuri,30,10,3,17,33,57,33,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,11,Dinamo Odishi Zugdidi,Dinamo Zugdidi,30,9,3,18,42,63,30,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,12,Shevardeni Tbilisi,Shevardeni-1906 Tbilisi,30,9,3,18,40,61,30,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,13,Guria Lanchkhuti,Guria Lanchkhuti,30,9,0,21,35,74,27,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,14,Kakheti Telavi,Kakheti Telavi,30,8,3,19,29,68,27,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,15,Egrisi Senaki,Egrisi Senaki,30,5,2,23,42,90,17,https://www.rsssf.org/tablesg/geor96.html
+1995/96,Liga,,16,Duruji Kvareli,Duruji Kvareli,30,1,1,28,23,127,4,https://www.rsssf.org/tablesg/geor96.html
+1996/97,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,26,3,1,101,23,81,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,2,Kolkheti-1913 Poti,Kolkheti-1913 Poti,30,20,4,6,75,28,64,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,3,Dinamo Batumi,Dinamo Batumi,30,18,8,4,71,22,62,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,4,Merani-91 Tbilisi,Merani Tbilisi,30,18,6,6,53,28,60,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,5,Torpedo Kutaisi,Torpedo Kutaisi,30,14,4,12,70,58,46,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,6,Odishi Zugdidi,Dinamo Zugdidi,30,13,1,16,51,57,40,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,7,Margveti Zestaponi,Margveti Zestaponi,30,12,2,16,44,66,38,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,8,Dila Gori,Dila Gori,30,10,7,13,30,39,37,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,9,Sioni Bolnisi,Sioni Bolnisi,30,10,6,14,30,39,36,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,10,Metalurgi Rustavi,Metalurgi Rustavi,30,11,2,17,44,57,35,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,11,Samgurali Tskaltubo,Samgurali Tskaltubo,30,10,5,15,35,54,35,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,12,TSU Tbilisi,TSU Tbilisi,30,8,10,12,37,40,34,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,13,Guria Lanchkhuti,Guria Lanchkhuti,30,10,3,17,33,63,33,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,14,Samtredia,Samtredia,30,9,4,17,31,57,26,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,15,Kakheti Telavi,Kakheti Telavi,30,10,1,19,29,66,26,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,16,Iveria Khashuri,Iveria Khashuri,30,5,6,19,24,61,21,https://en.wikipedia.org/wiki/1996–97_Umaglesi_Liga
+1996/97,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,26,3,1,101,23,81,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,2,Kolkheti 1913 Poti,Kolkheti-1913 Poti,30,20,4,6,75,28,64,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,3,Dinamo Batumi,Dinamo Batumi,30,18,8,4,71,22,62,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,4,Merani 91 Tbilisi,Merani Tbilisi,30,18,6,6,53,28,60,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,5,Torpedo Kutaisi,Torpedo Kutaisi,30,14,4,12,70,58,46,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,6,Odishi Zugdidi,Dinamo Zugdidi,30,13,1,16,51,57,40,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,7,Margveti Zestafoni,Margveti Zestaponi,30,12,2,16,44,66,38,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,8,Dila Gori,Dila Gori,30,10,7,13,30,39,37,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,9,Sioni Bolnisi,Sioni Bolnisi,30,10,6,14,30,39,36,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,10,Metalurgi Rustavi,Metalurgi Rustavi,30,11,2,17,44,57,35,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,11,Samgurali Tskhaltubo,Samgurali Tskaltubo,30,10,5,15,35,54,35,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,12,TSU Tbilisi,TSU Tbilisi,30,8,10,12,37,40,34,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,13,Guria Lanchkhuti,Guria Lanchkhuti,30,10,3,17,33,63,33,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,15,Kakheti Telavi,Kakheti Telavi,30,10,1,19,29,66,26,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,14,Samtredia,Samtredia,30,9,4,17,31,57,26,https://www.rsssf.org/tablesg/geor97.html
+1996/97,Liga,,16,Iveria Khashuri,Iveria Khashuri,30,5,6,19,24,61,21,https://www.rsssf.org/tablesg/geor97.html
+1997/98,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,24,4,2,86,15,71,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,2,Dinamo Batumi,Dinamo Batumi,30,18,7,5,58,19,61,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,3,Kolkheti-1913 Poti,Kolkheti-1913 Poti,30,17,6,7,56,27,57,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,4,Torpedo Kutaisi,Torpedo Kutaisi,30,15,9,6,51,30,54,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,5,Odishi Zugdidi,Dinamo Zugdidi,30,15,4,11,43,51,49,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,6,Locomotive Tbilisi,Locomotive Tbilisi,30,12,8,10,34,37,44,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,7,Merani-91 Tbilisi,Merani Tbilisi,30,13,7,10,39,33,39,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,8,TSU Tbilisi,TSU Tbilisi,30,11,6,13,35,33,39,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,9,Dila Gori,Dila Gori,30,11,4,15,31,36,37,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,10,WIT Georgia,WIT Georgia,30,9,9,12,27,37,36,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,11,Metalurgi Rustavi,Metalurgi Rustavi,30,10,4,16,32,41,34,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,12,Samgurali Tskaltubo,Samgurali Tskaltubo,30,9,7,14,31,50,34,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,13,Sioni Bolnisi,Sioni Bolnisi,30,10,6,14,49,47,31,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,14,Guria Lanchkhuti,Guria Lanchkhuti,30,6,9,15,30,58,27,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,15,Magharoeli Chiatura,Chiatura,30,7,5,18,25,59,26,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,16,Margveti Zestaponi,Margveti Zestaponi,30,2,7,21,21,75,13,https://en.wikipedia.org/wiki/1997–98_Umaglesi_Liga
+1997/98,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,24,4,2,86,15,71,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,2,Dinamo Batumi,Dinamo Batumi,30,18,7,5,58,19,61,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,3,Kolkheti 1913 Poti,Kolkheti-1913 Poti,30,17,6,7,56,27,57,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,4,Torpedo Kutaisi,Torpedo Kutaisi,30,15,9,6,51,30,54,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,5,Odishi Zugdidi,Dinamo Zugdidi,30,15,4,11,43,51,49,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,6,Lokomotive Tbilisi,Locomotive Tbilisi,30,12,8,10,34,37,44,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,7,Merani 91 Tbilisi,Merani Tbilisi,30,13,7,10,39,33,39,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,8,TSU Tbilisi,TSU Tbilisi,30,11,6,13,35,33,39,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,9,Dila Gori,Dila Gori,30,11,4,15,31,36,37,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,10,WIT Georgia Tbilisi,WIT Georgia,30,9,9,12,27,37,36,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,11,Metalurgi Rustavi,Metalurgi Rustavi,30,10,4,16,32,41,34,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,12,Samgurali Tskhaltubo,Samgurali Tskaltubo,30,9,7,14,31,50,34,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,13,Sioni Bolnisi,Sioni Bolnisi,30,10,6,14,49,47,31,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,14,Guria Lanchkhuti,Guria Lanchkhuti,30,6,9,15,30,58,27,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,15,Magaroeli Chiatura,Chiatura,30,7,5,18,25,59,26,https://www.rsssf.org/tablesg/geor98.html
+1997/98,Liga,,16,Margveti Zestafoni,Margveti Zestaponi,30,2,7,21,21,75,13,https://www.rsssf.org/tablesg/geor98.html
+1998/99,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,24,5,1,91,17,77,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,2,Torpedo Kutaisi,Torpedo Kutaisi,30,21,4,5,73,27,67,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,3,Locomotive Tbilisi,Locomotive Tbilisi,30,18,10,2,43,14,64,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,4,Kolkheti-1913 Poti,Kolkheti-1913 Poti,30,15,7,8,57,36,52,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,5,Dinamo Batumi,Dinamo Batumi,30,13,11,6,49,22,50,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,6,Merani-91 Tbilisi,Merani Tbilisi,30,12,9,9,37,29,45,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,7,WIT Georgia,WIT Georgia,30,14,5,11,42,29,44,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,8,Iberia Samtredia,Samtredia,30,11,5,14,45,48,38,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,9,Arsenali Tbilisi,Arsenali Tbilisi,30,9,11,10,34,44,38,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,10,Dila Gori,Dila Gori,30,10,5,15,37,54,35,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,11,Samgurali Tskaltubo,Samgurali Tskaltubo,30,10,3,17,32,57,33,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,12,Gorda Rustavi,Metalurgi Rustavi,30,7,11,12,28,46,32,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,13,Sioni Bolnisi,Sioni Bolnisi,30,7,7,16,27,52,28,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,14,TSU Tbilisi,TSU Tbilisi,30,6,9,15,28,46,27,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,15,Odishi Zugdidi,Dinamo Zugdidi,30,6,2,22,21,70,20,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,16,Guria Lanchkhuti,Guria Lanchkhuti,30,3,4,23,34,87,13,https://en.wikipedia.org/wiki/1998–99_Umaglesi_Liga
+1998/99,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,24,5,1,91,17,77,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,2,Torpedo Kutaisi,Torpedo Kutaisi,30,21,4,5,73,27,67,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,3,Lokomotive Tbilisi,Locomotive Tbilisi,30,18,10,2,43,14,64,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,4,Kolkheti 1913 Poti,Kolkheti-1913 Poti,30,15,7,8,57,36,52,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,5,Dinamo Batumi,Dinamo Batumi,30,13,11,6,49,22,50,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,6,Merani 91 Tbilisi,Merani Tbilisi,30,12,9,9,37,29,45,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,7,WIT Georgia Tbilisi,WIT Georgia,30,14,5,11,42,29,44,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,8,Iberia Samtredia,Samtredia,30,11,5,14,45,48,38,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,9,Arsenali Tbilisi,Arsenali Tbilisi,30,9,11,10,34,44,38,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,10,Dila Gori,Dila Gori,30,10,5,15,37,54,35,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,11,Samgurali Tskhaltubo,Samgurali Tskaltubo,30,10,3,17,32,57,33,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,12,Gorda Rustavi,Metalurgi Rustavi,30,7,11,12,28,46,32,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,13,Sioni Bolnisi,Sioni Bolnisi,30,7,7,16,27,52,28,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,14,TSU Tbilisi,TSU Tbilisi,30,6,9,15,28,46,27,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,15,Odishi Zugdidi,Dinamo Zugdidi,30,6,2,22,21,70,20,https://www.rsssf.org/tablesg/geor99.html
+1998/99,Liga,,16,Guria Lanchkhuti,Guria Lanchkhuti,30,3,4,23,34,87,13,https://www.rsssf.org/tablesg/geor99.html
+1999/00,Primeira fase,A,1,Dinamo Tbilisi,Dinamo Tbilisi,14,11,1,2,38,12,34,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,2,Dinamo Batumi,Dinamo Batumi,14,6,7,1,15,4,25,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,3,WIT Georgia,WIT Georgia,14,6,5,3,20,12,23,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,4,Sioni Bolnisi,Sioni Bolnisi,14,6,3,5,13,19,21,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,5,Locomotive Tbilisi,Locomotive Tbilisi,14,5,3,6,21,19,18,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,6,FC Tbilisi,Norchi Dinamoeli,14,3,4,7,21,31,13,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,7,Samgurali Tskaltubo,Samgurali Tskaltubo,14,3,2,9,9,27,11,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,8,Arsenali Tbilisi,Arsenali Tbilisi,14,2,3,9,10,23,9,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,A,1,Dinamo Tbilisi,Dinamo Tbilisi,14,11,1,2,38,12,34,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,2,Dinamo Batumi,Dinamo Batumi,14,6,7,1,15,4,25,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,3,WIT Georgia Tbilisi,WIT Georgia,14,6,5,3,20,12,23,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,4,Sioni Bolnisi,Sioni Bolnisi,14,6,3,5,13,19,21,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,5,Lokomotive Tbilisi,Locomotive Tbilisi,14,5,3,6,21,19,18,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,6,FC Tbilisi,Norchi Dinamoeli,14,3,3,8,21,31,13,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,7,Samgurali Tskhaltubo,Samgurali Tskaltubo,14,3,2,9,9,27,11,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,A,8,Arsenali Tbilisi,Arsenali Tbilisi,14,2,3,9,10,23,9,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,1,Torpedo Kutaisi,Torpedo Kutaisi,14,11,3,0,33,5,36,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,2,Kolkheti-1913 Poti,Kolkheti-1913 Poti,14,8,1,5,19,15,25,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,3,Dila Gori,Dila Gori,14,6,2,6,19,24,20,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,4,Iberia Samtredia,Samtredia,14,5,3,6,9,20,18,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,5,Gorda Rustavi,Metalurgi Rustavi,14,5,1,8,17,18,16,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,6,TSU Tbilisi,TSU Tbilisi,14,4,4,6,13,18,16,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,7,Merani-91 Tbilisi,Merani Tbilisi,14,3,6,5,14,15,15,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,8,Kolkheti Khobi,Kolkheti Khobi,14,2,4,8,15,24,10,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Primeira fase,B,1,Torpedo Kutaisi,Torpedo Kutaisi,14,11,3,0,33,5,36,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,2,Kolkheti 1913 Poti,Kolkheti-1913 Poti,14,8,1,5,19,15,25,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,3,Dila Gori,Dila Gori,14,6,2,6,19,24,20,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,4,Iberia Samtredia,Samtredia,14,5,3,6,9,20,18,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,5,Gorda Rustavi,Metalurgi Rustavi,14,5,1,8,17,18,16,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,6,TSU Tbilisi,TSU Tbilisi,14,4,4,6,13,18,16,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,7,Merani 91 Tbilisi,Merani Tbilisi,14,3,6,5,14,15,15,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Primeira fase,B,8,Kolkheti Khobi,Kolkheti Khobi,14,2,4,8,15,24,10,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,1,Torpedo Kutaisi,Torpedo Kutaisi,14,8,4,2,37,11,46,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,2,WIT Georgia,WIT Georgia,14,8,5,1,15,7,41,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,14,5,9,0,19,4,41,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,4,Dinamo Batumi,Dinamo Batumi,14,8,2,4,22,10,39,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,5,Kolkheti-1913 Poti,Kolkheti-1913 Poti,14,7,3,4,18,10,37,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,6,Sioni Bolnisi,Sioni Bolnisi,14,3,1,10,14,31,21,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,7,Iberia Samtredia,Samtredia,14,2,2,10,6,29,17,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,8,Dila Gori,Dila Gori,14,2,0,12,9,38,16,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo do título,,1,Torpedo Kutaisi,Torpedo Kutaisi,14,8,4,2,37,11,46,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,2,WIT Georgia Tbilisi,WIT Georgia,14,8,5,1,15,7,41,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,14,5,9,0,19,4,41,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,4,Dinamo Batumi,Dinamo Batumi,14,8,2,4,22,10,39,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,5,Kolkheti 1913 Poti,Kolkheti-1913 Poti,14,7,3,4,18,10,37,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,6,Sioni Bolnisi,Sioni Bolnisi,14,3,1,10,14,31,21,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,7,Iberia Samtredia,Samtredia,14,2,2,10,6,29,17,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo do título,,8,Dila Gori,Dila Gori,14,2,0,12,9,38,16,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,1,Merani-91 Tbilisi,Merani Tbilisi,14,9,4,1,18,5,39,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,2,Locomotive Tbilisi,Locomotive Tbilisi,14,8,3,3,22,8,36,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,3,TSU Tbilisi,TSU Tbilisi,14,9,0,5,26,15,35,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,4,Gorda Rustavi,Metalurgi Rustavi,14,8,2,4,25,10,34,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,5,Samgurali Tskaltubo,Samgurali Tskaltubo,14,8,3,3,17,8,33,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,6,FC Tbilisi,Norchi Dinamoeli,14,3,2,9,12,26,18,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,7,Arsenali Tbilisi,Arsenali Tbilisi,14,3,0,11,11,27,14,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,8,Kolkheti Khobi,Kolkheti Khobi,14,1,0,13,13,45,8,https://en.wikipedia.org/wiki/1999–2000_Umaglesi_Liga
+1999/00,Grupo de rebaixamento,,9,Merani 91 Tbilisi,Merani Tbilisi,14,9,4,1,18,5,39,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,10,Lokomotivi Tbilisi,Locomotive Tbilisi,14,8,3,3,22,8,36,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,11,TSU Tbilisi,TSU Tbilisi,14,9,0,5,26,15,35,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,12,Gorda Rustavi,Metalurgi Rustavi,14,8,2,4,25,10,34,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,13,Samgurali Tskhaltubo,Samgurali Tskaltubo,14,8,3,3,17,8,33,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,14,FC Tbilisi,Norchi Dinamoeli,14,3,2,9,12,26,18,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,15,Arsenali Tbilisi,Arsenali Tbilisi,14,3,0,11,11,27,14,https://www.rsssf.org/tablesg/geor00.html
+1999/00,Grupo de rebaixamento,,16,Kolkheti Khobi,Kolkheti Khobi,14,1,0,13,13,45,8,https://www.rsssf.org/tablesg/geor00.html
+2000/01,Fase regular,,1,Locomotive Tbilisi,Locomotive Tbilisi,22,18,2,2,41,7,56,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,2,Dinamo Tbilisi,Dinamo Tbilisi,22,15,3,4,52,20,48,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,3,Torpedo Kutaisi,Torpedo Kutaisi,22,14,6,2,33,7,48,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,4,WIT Georgia,WIT Georgia,22,10,8,4,29,15,38,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,5,Merani-91 Tbilisi,Merani Tbilisi,22,8,8,6,22,21,32,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,6,Kolkheti-1913 Poti,Kolkheti-1913 Poti,22,8,7,7,22,18,31,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,7,Dinamo Batumi,Dinamo Batumi,22,8,4,10,34,29,28,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,8,Sioni Bolnisi,Sioni Bolnisi,22,7,5,10,17,28,26,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,9,TSU Armazi Tbilisi,TSU Tbilisi,22,5,4,13,19,37,19,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,10,Dila Gori,Dila Gori,22,5,3,14,14,44,18,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,11,Gorda Rustavi,Metalurgi Rustavi,22,3,9,10,16,29,18,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,12,Iberia Samtredia,Samtredia,22,0,3,19,3,47,3,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Fase regular,,1,Lokomotivi Tbilisi,Locomotive Tbilisi,22,18,2,2,41,7,56,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,2,Dinamo Tbilisi,Dinamo Tbilisi,22,15,3,4,52,20,48,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,3,Torpedo Kutaisi,Torpedo Kutaisi,22,14,6,2,33,7,48,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,4,WIT Georgia Tbilisi,WIT Georgia,22,10,8,4,29,15,38,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,5,Merani-91 Tbilisi,Merani Tbilisi,22,8,8,6,22,21,32,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,6,Kolkheti 1913 Poti,Kolkheti-1913 Poti,22,8,7,7,22,18,31,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,7,Dinamo Batumi,Dinamo Batumi,22,8,4,10,34,29,28,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,8,Sioni Bolnisi,Sioni Bolnisi,22,7,5,10,17,28,26,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,9,TSU Armazi Tbilisi,TSU Tbilisi,22,5,4,13,19,37,19,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,10,Dila Gori,Dila Gori,22,5,3,14,14,44,18,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,11,Gorda Rustavi,Metalurgi Rustavi,22,3,9,10,16,29,18,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Fase regular,,12,Iberia Samtredia,Samtredia,22,0,3,19,3,47,3,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo do título,,1,Torpedo Kutaisi,Torpedo Kutaisi,10,6,2,2,15,7,44,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo do título,,2,Locomotive Tbilisi,Locomotive Tbilisi,10,3,4,3,8,9,41,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,10,3,5,2,13,9,38,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo do título,,4,WIT Georgia,WIT Georgia,10,4,4,2,14,9,35,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo do título,,5,Kolkheti-1913 Poti,Kolkheti-1913 Poti,10,2,2,6,10,19,24,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo do título,,6,Merani-91 Tbilisi,Merani Tbilisi,10,1,3,6,2,15,19,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo do título,,1,Torpedo Kutaisi,Torpedo Kutaisi,10,6,2,2,15,7,44,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo do título,,2,Lokomotivi Tbilisi,Locomotive Tbilisi,10,3,4,3,8,9,41,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,10,3,5,2,13,9,38,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo do título,,4,WIT Georgia Tbilisi,WIT Georgia,10,4,4,2,14,9,35,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo do título,,5,Kolkheti 1913 Poti,Kolkheti-1913 Poti,10,2,2,6,10,19,24,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo do título,,6,Merani-91 Tbilisi,Merani Tbilisi,10,1,3,6,2,15,19,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo de rebaixamento,,1,Dinamo Batumi,Dinamo Batumi,10,5,3,2,13,7,32,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo de rebaixamento,,2,Sioni Bolnisi,Sioni Bolnisi,10,5,2,3,14,12,27,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo de rebaixamento,,3,Gorda Rustavi,Metalurgi Rustavi,10,5,2,3,16,13,26,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo de rebaixamento,,4,Dila Gori,Dila Gori,10,5,1,4,19,11,25,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo de rebaixamento,,5,TSU Armazi Tbilisi,TSU Tbilisi,10,4,1,5,11,17,23,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo de rebaixamento,,6,Iberia Samtredia,Samtredia,10,0,1,9,7,26,3,https://en.wikipedia.org/wiki/2000–01_Umaglesi_Liga
+2000/01,Grupo de rebaixamento,,7,Dinamo Batumi,Dinamo Batumi,10,5,3,2,13,7,32,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo de rebaixamento,,8,Sioni Bolnisi,Sioni Bolnisi,10,5,2,3,14,12,27,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo de rebaixamento,,9,Gorda Rustavi,Metalurgi Rustavi,10,5,2,3,16,13,26,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo de rebaixamento,,10,Dila Gori,Dila Gori,10,5,1,4,19,11,25,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo de rebaixamento,,11,TSU Armazi Tbilisi,TSU Tbilisi,10,4,1,5,11,17,23,https://www.rsssf.org/tablesg/geor01.html
+2000/01,Grupo de rebaixamento,,12,Iberia Samtredia,Samtredia,10,0,1,9,7,26,3,https://www.rsssf.org/tablesg/geor01.html
+2001/02,Fase regular,,1,Torpedo Kutaisi,Torpedo Kutaisi,22,16,4,2,52,13,52,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,2,Locomotive Tbilisi,Locomotive Tbilisi,22,15,4,3,38,12,49,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,3,Dinamo Tbilisi,Dinamo Tbilisi,22,11,5,6,37,19,38,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,4,Dinamo Batumi,Dinamo Batumi,22,11,4,7,31,19,37,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,5,Kolkheti-1913 Poti,Kolkheti-1913 Poti,22,10,5,7,32,29,35,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,6,Merani-91 Tbilisi,Merani Tbilisi,22,10,4,8,34,28,34,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,7,WIT Georgia,WIT Georgia,22,9,6,7,33,29,33,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,8,Sioni Bolnisi,Sioni Bolnisi,22,7,4,11,17,30,25,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,9,Metalurgi Zestaponi,Metalurgi Zestafoni,22,4,8,10,17,34,20,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,10,Guria Lanchkhuti,Guria Lanchkhuti,22,3,6,13,14,44,15,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,11,Gorda Rustavi,Metalurgi Rustavi,22,3,5,14,16,37,14,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,12,Samgurali Tskaltubo,Samgurali Tskaltubo,22,3,5,14,15,42,14,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Fase regular,,1,Torpedo Kutaisi,Torpedo Kutaisi,22,16,4,2,52,13,52,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,2,Lokomotivi Tbilisi,Locomotive Tbilisi,22,15,4,3,38,12,49,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,3,Dinamo Tbilisi,Dinamo Tbilisi,22,11,5,6,37,19,38,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,4,Dinamo Batumi,Dinamo Batumi,22,11,4,7,31,19,37,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,5,Kolkheti 1913 Poti,Kolkheti-1913 Poti,22,10,5,7,32,29,35,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,6,Merani 91 Tbilisi,Merani Tbilisi,22,10,4,8,34,28,34,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,7,WIT Georgia Tbilisi,WIT Georgia,22,9,6,7,33,29,33,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,8,Sioni Bolnisi,Sioni Bolnisi,22,7,4,11,17,30,25,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,9,Metalurgi Zestaponi,Metalurgi Zestafoni,22,4,8,10,17,34,20,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,10,Guria Lanchkhuti,Guria Lanchkhuti,22,3,6,13,14,44,15,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,11,Gorda 2000 Rustavi,Metalurgi Rustavi,22,3,5,14,16,37,14,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Fase regular,,12,Samgurali Tskhaltubo,Samgurali Tskaltubo,22,3,5,14,15,42,14,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo do título,,1,Torpedo Kutaisi,Torpedo Kutaisi,10,7,1,2,12,5,48,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo do título,,2,Locomotive Tbilisi,Locomotive Tbilisi,10,7,1,2,18,6,47,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,10,8,1,1,20,1,44,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo do título,,4,Kolkheti-1913 Poti,Kolkheti-1913 Poti,10,2,2,6,9,16,26,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo do título,,5,Dinamo Batumi,Dinamo Batumi,10,1,1,8,5,19,23,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo do título,,6,Merani-91 Tbilisi,Merani Tbilisi,10,2,0,8,7,24,23,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo do título,,1,Torpedo Kutaisi,Torpedo Kutaisi,10,7,1,2,12,5,48,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo do título,,2,Lokomotivi Tbilisi,Locomotive Tbilisi,10,7,1,2,18,6,47,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,10,8,1,1,20,1,44,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo do título,,4,Kolkheti 1913 Poti,Kolkheti-1913 Poti,10,2,2,6,9,16,26,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo do título,,5,Dinamo Batumi,Dinamo Batumi,10,1,1,8,5,19,23,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo do título,,6,Merani 91 Tbilisi,Merani Tbilisi,10,2,0,8,7,24,23,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo de rebaixamento,,1,WIT Georgia,WIT Georgia,10,5,3,2,12,8,35,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo de rebaixamento,,2,Sioni Bolnisi,Sioni Bolnisi,10,5,1,4,18,13,29,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo de rebaixamento,,3,Metalurgi Zestaponi,Metalurgi Zestafoni,10,5,2,3,16,10,27,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo de rebaixamento,,4,Gorda Rustavi,Metalurgi Rustavi,10,5,3,2,20,11,25,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo de rebaixamento,,5,Samgurali Tskaltubo,Samgurali Tskaltubo,10,5,1,4,11,10,23,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo de rebaixamento,,6,Guria Lanchkhuti,Guria Lanchkhuti,10,0,0,10,4,29,8,https://en.wikipedia.org/wiki/2001–02_Umaglesi_Liga
+2001/02,Grupo de rebaixamento,,9,WIT Georgia Tbilisi,WIT Georgia,10,5,3,2,12,8,35,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo de rebaixamento,,10,Sioni Bolnisi,Sioni Bolnisi,10,5,1,4,18,13,29,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo de rebaixamento,,11,Metalurgi Zestaponi,Metalurgi Zestafoni,10,5,2,3,16,10,27,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo de rebaixamento,,12,Gorda Rustavi,Metalurgi Rustavi,10,5,3,2,20,11,25,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo de rebaixamento,,13,Samgurali Tskhaltubo,Samgurali Tskaltubo,10,5,1,4,11,10,23,https://www.rsssf.org/tablesg/geor02.html
+2001/02,Grupo de rebaixamento,,14,Guria Lanchkhuti,Guria Lanchkhuti,10,0,0,10,4,29,8,https://www.rsssf.org/tablesg/geor02.html
+2002/03,Fase regular,,1,Dinamo Tbilisi,Dinamo Tbilisi,22,18,2,2,50,8,56,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,2,Torpedo Kutaisi,Torpedo Kutaisi,22,16,4,2,50,15,52,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,3,Locomotive Tbilisi,Locomotive Tbilisi,22,16,2,4,35,10,50,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,4,WIT Georgia,WIT Georgia,22,16,1,5,40,15,49,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,5,Sioni Bolnisi,Sioni Bolnisi,22,9,3,10,26,27,30,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,6,Kolkheti-1913 Poti,Kolkheti-1913 Poti,22,9,3,10,28,33,30,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,7,Merani-91 Tbilisi,Merani Tbilisi,22,6,5,11,25,37,23,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,8,Dila Gori,Dila Gori,22,6,3,13,17,29,21,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,9,Dinamo Batumi,Dinamo Batumi,22,5,5,12,16,27,20,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,10,Metalurgi Zestaponi,Metalurgi Zestafoni,22,6,1,15,17,50,19,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,11,Gorda Rustavi,Metalurgi Rustavi,22,4,1,17,22,45,13,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,12,Milani Tsnori,Milani Tsnori,22,3,4,15,11,47,13,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Fase regular,,1,Dinamo Tbilisi,Dinamo Tbilisi,22,18,2,2,50,8,56,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,2,Torpedo Kutaisi,Torpedo Kutaisi,22,16,4,2,50,15,52,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,3,Lokomotivi Tbilisi,Locomotive Tbilisi,22,16,2,4,35,10,50,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,4,WIT Georgia Tbilisi,WIT Georgia,22,16,1,5,40,15,49,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,5,Sioni Bolnisi,Sioni Bolnisi,22,9,3,10,26,27,30,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,6,Kolkheti 1913 Poti,Kolkheti-1913 Poti,22,9,3,10,28,33,30,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,7,Merani 91 Tbilisi,Merani Tbilisi,22,6,5,11,25,37,23,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,8,Dila Gori,Dila Gori,22,6,3,13,17,29,21,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,9,Dinamo Batumi,Dinamo Batumi,22,5,5,12,16,27,20,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,10,Metalurgi Zestaponi,Metalurgi Zestafoni,22,6,1,15,17,50,19,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,11,Gorda Rustavi,Metalurgi Rustavi,22,4,1,17,22,45,13,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Fase regular,,12,Milani Tsnori,Milani Tsnori,22,3,4,15,11,47,13,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo do título,,1,Dinamo Tbilisi,Dinamo Tbilisi,10,6,2,2,17,7,48,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo do título,,2,Torpedo Kutaisi,Torpedo Kutaisi,10,6,2,2,15,5,46,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo do título,,3,WIT Georgia,WIT Georgia,10,4,4,2,10,7,41,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo do título,,4,Locomotive Tbilisi,Locomotive Tbilisi,10,4,1,5,16,10,38,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo do título,,5,Sioni Bolnisi,Sioni Bolnisi,10,2,2,6,9,20,23,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo do título,,6,Kolkheti-1913 Poti,Kolkheti-1913 Poti,10,0,5,5,5,23,20,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo do título,,1,Dinamo Tbilisi,Dinamo Tbilisi,10,6,2,2,17,7,48,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo do título,,2,Torpedo Kutaisi,Torpedo Kutaisi,10,6,2,2,15,5,46,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo do título,,3,WIT Georgia Tbilisi,WIT Georgia,10,4,4,2,10,7,41,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo do título,,4,Lokomotivi Tbilisi,Locomotive Tbilisi,10,4,1,5,16,10,38,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo do título,,5,Sioni Bolnisi,Sioni Bolnisi,10,2,2,6,9,20,23,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo do título,,6,Kolkheti 1913 Poti,Kolkheti-1913 Poti,10,0,5,5,5,23,20,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo de rebaixamento,,1,Dila Gori,Dila Gori,10,5,3,2,15,8,29,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo de rebaixamento,,2,Dinamo Batumi,Dinamo Batumi,10,5,3,2,12,5,28,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo de rebaixamento,,3,Merani-Olimpi Tbilisi,Merani Tbilisi,10,4,3,3,15,5,27,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo de rebaixamento,,4,Gorda Rustavi,Metalurgi Rustavi,10,5,3,2,8,3,25,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo de rebaixamento,,5,Milani Tsnori,Milani Tsnori,10,3,4,3,7,7,20,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo de rebaixamento,,6,Metalurgi Zestaponi,Metalurgi Zestafoni,10,0,0,10,0,29,10,https://en.wikipedia.org/wiki/2002–03_Umaglesi_Liga
+2002/03,Grupo de rebaixamento,,7,Dila Gori,Dila Gori,10,5,3,2,15,8,29,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo de rebaixamento,,8,Dinamo Batumi,Dinamo Batumi,10,5,3,2,12,5,28,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo de rebaixamento,,9,Merani-Olimpi Tbilisi,Merani Tbilisi,10,4,3,3,15,5,27,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo de rebaixamento,,10,Gorda Rustavi,Metalurgi Rustavi,10,5,3,2,8,3,25,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo de rebaixamento,,11,Milani Tsnori,Milani Tsnori,10,3,4,3,7,7,20,https://www.rsssf.org/tablesg/geor03.html
+2002/03,Grupo de rebaixamento,,12,Metalurgi Zestaponi,Metalurgi Zestafoni,10,0,0,10,0,29,10,https://www.rsssf.org/tablesg/geor03.html
+2003/04,Fase regular,,1,Dinamo Tbilisi,Dinamo Tbilisi,22,15,5,2,49,8,50,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,2,WIT Georgia,WIT Georgia,22,12,6,4,38,15,42,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,3,Sioni Bolnisi,Sioni Bolnisi,22,11,7,4,31,18,40,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,4,FC Tbilisi,Tbilisi,22,10,5,7,41,26,35,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,5,Locomotive Tbilisi,Locomotive Tbilisi,22,10,4,8,32,24,34,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,6,Dila Gori,Dila Gori,22,10,4,8,28,20,34,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,7,Torpedo Kutaisi,Torpedo Kutaisi,22,10,4,8,27,26,34,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,8,Dinamo Batumi,Dinamo Batumi,22,10,2,10,26,28,32,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,9,Kolkheti-1913 Poti,Kolkheti-1913 Poti,22,7,3,12,18,35,24,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,10,Mtskheta-Urioni,Mtskheta,22,6,2,14,25,55,20,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,11,Spartaki-Lazika Zugdidi,Spartaki Tbilisi,22,4,4,14,14,47,16,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,12,Mertskhali Ozurgeti,Mertskhali,22,2,4,16,18,45,10,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Fase regular,,1,Dinamo Tbilisi,Dinamo Tbilisi,22,15,5,2,49,8,50,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,2,WIT Georgia Tbilisi,WIT Georgia,22,12,6,4,38,15,42,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,3,Sioni Bolnisi,Sioni Bolnisi,22,11,7,4,31,18,40,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,4,FC Tbilisi,Tbilisi,22,10,5,7,41,26,35,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,5,Lokomotivi Tbilisi,Locomotive Tbilisi,22,10,4,8,32,24,34,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,6,Dila Gori,Dila Gori,22,10,4,8,28,20,34,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,7,Torpedo Kutaisi,Torpedo Kutaisi,22,10,4,8,27,26,34,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,8,Dinamo Batumi,Dinamo Batumi,22,10,2,10,26,28,32,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,9,Kolkheti 1913 Poti,Kolkheti-1913 Poti,22,7,3,12,18,35,24,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,10,FK Mtskheta,Mtskheta,22,6,2,14,25,55,20,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,11,Spartak-Lazika Zugdidi,Spartaki Tbilisi,22,4,4,14,14,47,16,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Fase regular,,12,Mertskhali Ozurgeti,Mertskhali,22,2,4,16,18,45,10,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo do título,,1,WIT Georgia,WIT Georgia,10,6,2,2,10,3,41,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo do título,,2,Sioni Bolnisi,Sioni Bolnisi,10,6,3,1,14,5,41,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,10,4,3,3,15,10,40,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo do título,,4,FC Tbilisi,Tbilisi,10,3,5,2,12,8,32,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo do título,,5,Locomotive Tbilisi,Locomotive Tbilisi,10,1,5,4,6,11,25,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo do título,,6,Dila Gori,Dila Gori,10,0,2,8,2,22,19,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo do título,,1,Sioni Bolnisi,Sioni Bolnisi,10,6,3,1,14,5,41,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo do título,,2,WIT Georgia Tbilisi,WIT Georgia,10,6,2,2,10,3,41,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo do título,,3,Dinamo Tbilisi,Dinamo Tbilisi,10,4,3,3,15,10,40,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo do título,,4,FC Tbilisi,Tbilisi,10,3,5,2,12,8,32,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo do título,,5,Lokomotivi Tbilisi,Locomotive Tbilisi,10,1,5,4,6,11,25,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo do título,,6,Dila Gori,Dila Gori,10,0,2,8,2,22,19,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo de rebaixamento,,1,Torpedo Kutaisi,Torpedo Kutaisi,10,5,2,3,19,12,34,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo de rebaixamento,,2,Kolkheti-1913 Poti,Kolkheti-1913 Poti,10,6,3,1,14,6,33,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo de rebaixamento,,3,Mtskheta-Urioni,Mtskheta,10,6,3,1,14,5,31,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo de rebaixamento,,4,Dinamo Batumi,Dinamo Batumi,10,3,0,7,6,14,25,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo de rebaixamento,,5,Spartaki-Lazika Zugdidi,Spartaki Tbilisi,10,5,1,4,18,11,24,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo de rebaixamento,,6,Mertskhali Ozurgeti,Mertskhali,10,0,1,9,4,27,6,https://en.wikipedia.org/wiki/2003–04_Umaglesi_Liga
+2003/04,Grupo de rebaixamento,,7,Torpedo Kutaisi,Torpedo Kutaisi,10,5,2,3,19,12,34,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo de rebaixamento,,8,Kolkheti 1913 Poti,Kolkheti-1913 Poti,10,6,3,1,14,6,33,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo de rebaixamento,,9,FK Mtskheta Urioni,Mtskheta,10,6,3,1,14,5,31,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo de rebaixamento,,10,Dinamo Batumi,Dinamo Batumi,10,3,0,7,6,14,25,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo de rebaixamento,,11,Spartaki Tbilisi,Spartaki Tbilisi,10,5,1,4,18,11,24,https://www.rsssf.org/tablesg/geor04.html
+2003/04,Grupo de rebaixamento,,12,Mertskhali Ozurgeti,Mertskhali,10,0,1,9,4,27,6,https://www.rsssf.org/tablesg/geor04.html
+2004/05,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,36,23,6,7,73,27,75,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,2,Torpedo Kutaisi,Torpedo Kutaisi,36,20,10,6,56,31,70,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,3,FC Tbilisi,Tbilisi,36,21,6,9,60,40,69,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,4,Locomotive Tbilisi,Locomotive Tbilisi,36,16,15,5,42,24,63,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,5,Zestaponi,Zestaponi,36,16,5,15,38,48,53,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,6,WIT Georgia,WIT Georgia,36,13,9,14,54,41,48,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,7,Sioni Bolnisi,Sioni Bolnisi,36,12,4,20,35,56,40,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,8,Dinamo Batumi,Dinamo Batumi,36,9,12,15,35,33,39,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,9,Kolkheti-1913 Poti,Kolkheti-1913 Poti,36,9,5,22,32,63,32,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,10,Dila Gori,Dila Gori,36,2,4,30,20,88,10,https://en.wikipedia.org/wiki/2004–05_Umaglesi_Liga
+2004/05,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,36,23,6,7,73,27,75,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,2,Torpedo Kutaisi,Torpedo Kutaisi,36,20,10,6,56,31,70,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,3,FC Tbilisi,Tbilisi,36,21,6,9,60,40,69,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,4,Lokomotivi Tbilisi,Locomotive Tbilisi,36,16,15,5,42,24,63,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,5,FC Zestaponi,Zestaponi,36,16,5,15,38,48,53,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,6,WIT Georgia Tbilisi,WIT Georgia,36,13,9,14,54,41,48,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,7,Sioni Bolnisi,Sioni Bolnisi,36,12,4,20,35,56,40,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,8,Dinamo Batumi,Dinamo Batumi,36,9,12,15,35,33,39,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,9,Kolkheti 1913 Poti,Kolkheti-1913 Poti,36,9,5,22,32,63,32,https://www.rsssf.org/tablesg/geor05.html
+2004/05,Liga,,10,Dila Gori,Dila Gori,36,2,4,30,20,88,10,https://www.rsssf.org/tablesg/geor05.html
+2005/06,Liga,,1,Sioni Bolnisi,Sioni Bolnisi,30,23,4,3,57,17,73,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,2,WIT Georgia,WIT Georgia,30,21,5,4,53,17,68,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,3,Dinamo Tbilisi,Dinamo Tbilisi,30,20,4,6,61,22,64,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,4,Zestaponi,Zestaponi,30,18,7,5,44,22,61,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,5,Borjomi,Borjomi,30,19,2,9,50,26,59,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,6,Dinamo Batumi,Dinamo Batumi,30,17,7,6,42,21,58,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,7,Ameri Tbilisi,Ameri Tbilisi,30,15,4,11,32,26,49,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,8,Locomotive Tbilisi,Locomotive Tbilisi,30,11,4,15,41,48,37,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,9,Kakheti Telavi,Kakheti Telavi,30,10,4,16,33,46,34,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,10,Kolkheti-1913 Poti,Kolkheti-1913 Poti,30,9,5,16,26,36,32,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,11,Dila Gori,Dila Gori,30,9,4,17,35,44,31,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,12,Torpedo Kutaisi,Torpedo Kutaisi,30,8,6,16,28,42,30,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,13,FC Tbilisi,Tbilisi,30,9,2,19,29,44,29,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,14,Tskhinvali,Tskhinvali,30,8,3,19,30,61,27,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,15,Dinamo Sokhumi,Dinamo Sokhumi,30,5,3,22,26,70,18,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,16,Spartaki Tbilisi,Spartaki Tbilisi,30,3,6,21,12,57,15,https://en.wikipedia.org/wiki/2005–06_Umaglesi_Liga
+2005/06,Liga,,1,Sioni Bolnisi,Sioni Bolnisi,30,23,4,3,57,17,73,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,2,WIT Georgia Tbilisi,WIT Georgia,30,21,5,4,53,17,68,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,3,Dinamo Tbilisi,Dinamo Tbilisi,30,20,4,6,61,22,64,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,4,FC Zestaponi,Zestaponi,30,18,7,5,44,22,61,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,5,FC Borjomi,Borjomi,30,19,2,9,50,26,59,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,6,Dinamo Batumi,Dinamo Batumi,30,17,7,6,42,21,58,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,7,Ameri Tbilisi,Ameri Tbilisi,30,15,4,11,32,26,49,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,8,Lokomotivi Tbilisi,Locomotive Tbilisi,30,11,4,15,41,48,37,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,9,Kakheti Telavi,Kakheti Telavi,30,10,4,16,33,46,34,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,10,Kolkheti 1913 Poti,Kolkheti-1913 Poti,30,9,5,16,26,36,32,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,11,Dila Gori,Dila Gori,30,9,4,17,35,44,31,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,12,Torpedo Kutaisi,Torpedo Kutaisi,30,8,6,16,28,42,30,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,13,FC Tbilisi,Tbilisi,30,9,2,19,29,44,29,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,14,FC Tskhinvali,Tskhinvali,30,8,3,19,30,61,27,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,15,Dinamo Sokhumi,Dinamo Sokhumi,30,5,3,22,26,70,18,https://www.rsssf.org/tablesg/geor06.html
+2005/06,Liga,,16,Spartaki Tbilisi,Spartaki Tbilisi,30,3,6,21,12,57,15,https://www.rsssf.org/tablesg/geor06.html
+2006/07,Liga,,1,Olimpi Rustavi,Metalurgi Rustavi,26,19,6,1,57,9,63,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,26,20,2,4,57,19,62,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,3,Ameri Tbilisi,Ameri Tbilisi,26,17,6,3,53,14,57,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,4,Zestaponi,Zestaponi,26,16,9,1,55,11,57,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,5,WIT Georgia,WIT Georgia,26,12,9,5,40,28,45,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,6,Sioni Bolnisi,Sioni Bolnisi,26,11,4,11,28,26,37,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,7,Torpedo Kutaisi,Torpedo Kutaisi,26,9,4,13,24,35,31,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,8,Locomotive Tbilisi,Locomotive Tbilisi,26,8,6,12,25,34,30,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,9,Dinamo Batumi,Dinamo Batumi,26,8,6,12,27,30,30,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,10,Borjomi,Borjomi,26,8,6,12,29,35,30,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,11,Merani Tbilisi,Merani Tbilisi,26,6,8,12,20,41,26,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,12,Chikhura Sachkhere,Chikhura Sachkhere,26,5,6,15,13,46,21,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,13,Dila Gori,Dila Gori,26,3,6,17,21,56,15,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,14,Kakheti Telavi,Kakheti Telavi,26,0,2,24,21,86,2,https://en.wikipedia.org/wiki/2006–07_Umaglesi_Liga
+2006/07,Liga,,1,Olimpi Rustavi,Metalurgi Rustavi,26,19,6,1,57,9,63,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,26,20,2,4,57,19,62,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,3,Ameri Tbilisi,Ameri Tbilisi,26,17,6,3,53,14,57,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,4,FC Zestaponi,Zestaponi,26,16,9,1,55,11,57,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,5,WIT Georgia Tbilisi,WIT Georgia,26,12,9,5,40,28,45,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,6,Sioni Bolnisi,Sioni Bolnisi,26,11,4,11,28,26,37,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,7,Torpedo Kutaisi,Torpedo Kutaisi,26,9,4,13,24,35,31,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,8,Lokomotivi Tbilisi,Locomotive Tbilisi,26,8,6,12,25,34,30,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,9,Dinamo Batumi,Dinamo Batumi,26,8,6,12,27,30,30,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,10,FC Borjomi,Borjomi,26,8,6,12,29,35,30,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,11,Merani Tbilisi,Merani Tbilisi,26,6,8,12,20,41,26,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,12,Chikhura Sachkhere,Chikhura Sachkhere,26,5,6,15,13,46,21,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,13,Dila Gori,Dila Gori,26,3,6,17,21,56,15,https://www.rsssf.org/tablesg/geor07.html
+2006/07,Liga,,14,Kakheti Telavi,Kakheti Telavi,26,0,2,24,21,86,2,https://www.rsssf.org/tablesg/geor07.html
+2007/08,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,26,23,1,2,67,18,70,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,2,WIT Georgia,WIT Georgia,26,19,3,4,45,14,60,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,3,Zestaponi,Zestaponi,26,18,5,3,56,16,59,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,4,Olimpi Rustavi,Metalurgi Rustavi,26,16,4,6,26,16,52,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,5,Ameri Tbilisi,Ameri Tbilisi,26,15,3,8,48,27,48,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,6,Meskheti Akhaltsikhe,Meskheti Akhaltsikhe,26,11,6,9,29,30,39,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,7,Mglebi Zugdidi,Dinamo Zugdidi,26,10,3,13,27,33,33,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,8,Sioni Bolnisi,Sioni Bolnisi,26,9,5,12,34,35,32,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,9,Borjomi,Borjomi,26,9,4,13,32,39,31,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,10,Locomotive Tbilisi,Locomotive Tbilisi,26,7,6,13,27,35,27,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,11,Spartaki Tskhinvali,Tskhinvali,26,5,8,13,15,28,23,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,12,Merani Tbilisi,Merani Tbilisi,26,6,1,19,15,54,19,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,13,Dinamo Batumi,Dinamo Batumi,26,4,4,18,16,51,16,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,14,Dila Gori,Dila Gori,26,1,5,20,12,53,8,https://en.wikipedia.org/wiki/2007–08_Umaglesi_Liga
+2007/08,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,26,23,1,2,67,18,70,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,2,WIT Georgia Tbilisi,WIT Georgia,26,19,3,4,45,14,60,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,3,FC Zestafoni,Zestaponi,26,18,5,3,56,16,59,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,4,Olimpi Rustavi,Metalurgi Rustavi,26,16,4,6,26,16,52,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,5,Ameri Tbilisi,Ameri Tbilisi,26,15,3,8,48,27,48,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,6,Meskheti Akhaltsikhe,Meskheti Akhaltsikhe,26,11,6,9,29,30,39,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,7,Mglebi Zugdidi,Dinamo Zugdidi,26,10,3,13,27,33,33,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,8,Sioni Bolnisi,Sioni Bolnisi,26,9,5,12,34,35,32,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,9,FC Borjomi,Borjomi,26,9,4,13,32,39,31,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,10,Lokomotivi Tbilisi,Locomotive Tbilisi,26,7,6,13,27,35,27,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,11,Spartaki Tskhinvali,Tskhinvali,26,5,8,13,15,28,23,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,12,Merani Tbilisi,Merani Tbilisi,26,6,1,19,15,54,19,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,13,Dinamo Batumi,Dinamo Batumi,26,4,4,18,16,51,16,https://www.rsssf.org/tablesg/geor08.html
+2007/08,Liga,,14,Dila Gori,Dila Gori,26,1,5,20,12,53,8,https://www.rsssf.org/tablesg/geor08.html
+2008/09,Liga,,1,WIT Georgia,WIT Georgia,30,20,9,1,57,19,69,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,30,19,6,5,70,21,63,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,3,Olimpi Rustavi,Metalurgi Rustavi,30,16,9,5,40,20,57,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,4,Zestaponi,Zestaponi,30,16,4,10,43,27,52,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,5,Sioni Bolnisi,Sioni Bolnisi,30,11,11,8,35,29,44,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,6,Locomotive Tbilisi,Locomotive Tbilisi,30,10,8,12,35,33,38,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,7,Mglebi Zugdidi,Dinamo Zugdidi,30,10,6,14,36,41,36,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,8,Meskheti Akhaltsikhe,Meskheti Akhaltsikhe,30,7,8,15,23,42,29,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,9,Gagra,Gagra,30,7,7,16,23,48,28,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,10,Spartaki Tskhinvali,Tskhinvali,30,6,7,17,28,46,25,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,11,Borjomi,Borjomi,30,2,7,21,21,85,13,https://en.wikipedia.org/wiki/2008–09_Umaglesi_Liga
+2008/09,Liga,,1,WIT Georgia (Tbilisi),WIT Georgia,30,20,9,1,57,19,69,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,30,19,6,5,70,21,63,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,3,Olimpi (Rustavi),Metalurgi Rustavi,30,16,9,5,40,20,57,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,4,FC Zestaponi,Zestaponi,30,16,4,10,43,27,52,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,5,Sioni (Bolnisi),Sioni Bolnisi,30,11,11,8,35,29,44,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,6,Lokomotivi (Tbilisi),Locomotive Tbilisi,30,10,8,12,35,33,38,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,7,Mglebi (Zugdidi),Dinamo Zugdidi,30,10,6,14,36,41,36,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,8,Meskheti (Akhaltsikhe),Meskheti Akhaltsikhe,30,7,8,15,23,42,29,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,9,FC Gagra,Gagra,30,7,7,16,23,48,28,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,10,Spartaki (Tskhinvali),Tskhinvali,30,6,7,17,28,46,25,https://www.rsssf.org/tablesg/geor09.html
+2008/09,Liga,,11,FC Borjomi,Borjomi,30,2,7,21,21,85,13,https://www.rsssf.org/tablesg/geor09.html
+2009/10,Liga,,1,Olimpi Rustavi,Metalurgi Rustavi,36,25,7,4,69,26,79,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,22,8,6,62,19,74,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,3,Zestaponi,Zestaponi,36,19,10,7,58,33,67,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,4,WIT Georgia,WIT Georgia,36,17,13,6,48,31,64,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,5,Spartaki Tskhinvali,Tskhinvali,36,11,10,15,44,58,43,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,6,Sioni Bolnisi,Sioni Bolnisi,36,8,14,14,27,43,38,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,7,Samtredia,Samtredia,36,10,7,19,43,68,37,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,8,Baia Zugdidi,Dinamo Zugdidi,36,7,11,18,29,48,32,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,9,Locomotive Tbilisi,Locomotive Tbilisi,36,5,11,20,19,50,26,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,10,Gagra,Gagra,36,5,9,22,30,59,24,https://en.wikipedia.org/wiki/2009–10_Umaglesi_Liga
+2009/10,Liga,,1,Olimpi (Rustavi),Metalurgi Rustavi,36,25,7,4,69,26,79,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,22,8,6,62,19,74,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,3,FC Zestaponi,Zestaponi,36,19,10,7,58,33,67,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,4,WIT Georgia (Tbilisi),WIT Georgia,36,17,13,6,48,31,64,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,5,Spartaki (Tskhinvali),Tskhinvali,36,11,10,15,44,58,43,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,6,Sioni (Bolnisi),Sioni Bolnisi,36,8,14,14,27,43,38,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,7,Samtredia,Samtredia,36,10,7,19,43,68,37,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,8,Baia (Zugdidi),Dinamo Zugdidi,36,7,11,18,29,48,32,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,9,Lokomotivi (Tbilisi),Locomotive Tbilisi,36,5,11,20,19,50,26,https://www.rsssf.org/tablesg/geor2010.html
+2009/10,Liga,,10,FC Gagra,Gagra,36,5,9,22,30,59,24,https://www.rsssf.org/tablesg/geor2010.html
+2010/11,Liga,,1,Zestaponi,Zestaponi,36,24,6,6,72,19,78,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,21,9,6,55,22,72,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,3,Olimpi Rustavi,Metalurgi Rustavi,36,20,6,10,52,31,66,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,4,Torpedo Kutaisi,Torpedo Kutaisi,36,14,13,9,31,22,55,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,5,WIT Georgia,WIT Georgia,36,14,6,16,35,41,48,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,6,Baia Zugdidi,Dinamo Zugdidi,36,13,5,18,36,51,44,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,7,Kolkheti Poti,Kolkheti-1913 Poti,36,10,10,16,25,47,40,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,8,Sioni Bolnisi,Sioni Bolnisi,36,10,9,17,27,45,39,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,9,Spartaki Tskhinvali,Tskhinvali,36,7,11,18,32,42,32,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,10,Samtredia,Samtredia,36,6,7,23,27,72,25,https://en.wikipedia.org/wiki/2010–11_Umaglesi_Liga
+2010/11,Liga,,1,FC Zestaponi,Zestaponi,36,24,6,6,72,19,78,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,21,9,6,55,22,72,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,3,Olimpi (Rustavi),Metalurgi Rustavi,36,20,6,10,52,31,66,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,4,Torpedo (Kutaisi),Torpedo Kutaisi,36,14,13,9,31,22,55,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,5,WIT Georgia (Tbilisi),WIT Georgia,36,14,6,16,35,41,48,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,6,Baia (Zugdidi),Dinamo Zugdidi,36,13,5,18,36,51,44,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,7,Kolkheti (Poti),Kolkheti-1913 Poti,36,10,10,16,25,47,40,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,8,Sioni (Bolnisi),Sioni Bolnisi,36,10,9,17,27,45,39,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,9,Spartaki (Tskhinvali),Tskhinvali,36,7,11,18,32,42,32,https://www.rsssf.org/tablesg/geor2011.html
+2010/11,Liga,,10,Samtredia,Samtredia,36,6,7,23,27,72,25,https://www.rsssf.org/tablesg/geor2011.html
+2011/12,Fase regular,,1,Zestaponi,Zestaponi,22,17,3,2,45,17,54,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,2,Dinamo Tbilisi,Dinamo Tbilisi,22,14,3,5,44,24,45,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,3,Torpedo Kutaisi,Torpedo Kutaisi,22,13,4,5,33,19,43,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,4,Metalurgi Rustavi,Metalurgi Rustavi,22,9,6,7,25,26,33,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,5,Merani Martvili,Merani Martvili,22,9,3,10,23,26,30,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,6,Baia Zugdidi,Dinamo Zugdidi,22,8,4,10,21,26,28,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,7,Dila Gori,Dila Gori,22,7,5,10,29,28,26,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,8,Kolkheti Poti,Kolkheti-1913 Poti,22,6,8,8,19,24,26,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,9,WIT Georgia,WIT Georgia,22,6,7,9,23,27,25,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,10,Spartaki Tskhinvali,Tskhinvali,22,6,6,10,22,32,24,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,11,Gagra,Gagra,22,6,3,13,21,32,21,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,12,Sioni Bolnisi,Sioni Bolnisi,22,2,6,14,13,37,12,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Fase regular,,1,FC Zestaponi,Zestaponi,22,17,3,2,45,17,54,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,2,Dinamo (Tbilisi),Dinamo Tbilisi,22,14,3,5,44,24,45,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,3,Torpedo (Kutaisi),Torpedo Kutaisi,22,13,4,5,33,19,43,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,4,Metalurgi (Rustavi),Metalurgi Rustavi,22,9,6,7,25,26,33,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,5,Merani (Martvili),Merani Martvili,22,9,3,10,23,26,30,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,6,Baia (Zugdidi),Dinamo Zugdidi,22,8,4,10,21,26,28,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,7,Dila (Gori),Dila Gori,22,7,5,10,29,28,26,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,8,Kolkheti (Poti),Kolkheti-1913 Poti,22,6,8,8,19,24,26,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,9,WIT Georgia (Tbilisi),WIT Georgia,22,6,7,9,23,27,25,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,10,Spartaki (Tskhinvali),Tskhinvali,22,6,6,10,22,32,24,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,11,FC Gagra,Gagra,22,6,3,13,21,32,21,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Fase regular,,12,Sioni (Bolnisi),Sioni Bolnisi,22,2,6,14,13,37,12,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,1,Zestaponi,Zestaponi,28,16,7,5,52,28,55,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,2,Metalurgi Rustavi,Metalurgi Rustavi,28,17,4,7,39,28,55,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,3,Torpedo Kutaisi,Torpedo Kutaisi,28,14,6,8,33,25,48,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,4,Dinamo Tbilisi,Dinamo Tbilisi,28,10,10,8,47,35,40,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,5,Dila Gori,Dila Gori,28,10,7,11,38,32,37,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,6,Kolkheti Poti,Kolkheti-1913 Poti,28,7,8,13,25,39,29,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,7,Baia Zugdidi,Dinamo Zugdidi,28,5,7,16,25,48,22,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,8,Merani Martvili,Merani Martvili,28,6,3,19,31,55,21,https://en.wikipedia.org/wiki/2011–12_Umaglesi_Liga
+2011/12,Grupo do título,,1,FC Zestaponi,Zestaponi,28,16,7,5,52,28,55,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,2,Metalurgi (Rustavi),Metalurgi Rustavi,28,17,4,7,39,28,55,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,3,Torpedo (Kutaisi),Torpedo Kutaisi,28,14,6,8,34,25,48,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,4,Dinamo (Tbilisi),Dinamo Tbilisi,28,10,10,8,47,35,40,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,5,Dila (Gori),Dila Gori,28,10,7,11,38,32,37,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,6,Kolkheti (Poti),Kolkheti-1913 Poti,28,8,8,12,25,39,32,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,7,Baia (Zugdidi),Dinamo Zugdidi,28,5,7,16,25,49,22,https://www.rsssf.org/tablesg/geor2012.html
+2011/12,Grupo do título,,8,Merani (Martvili),Merani Martvili,28,6,3,19,31,55,21,https://www.rsssf.org/tablesg/geor2012.html
+2012/13,Fase regular,,1,Dinamo Tbilisi,Dinamo Tbilisi,22,16,4,2,63,19,52,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,2,Dila Gori,Dila Gori,22,16,1,5,36,15,49,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,3,Torpedo Kutaisi,Torpedo Kutaisi,22,14,3,5,41,18,45,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,4,Chikhura Sachkhere,Chikhura Sachkhere,22,13,4,5,35,21,43,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,5,Zestaponi,Zestaponi,22,11,4,7,30,20,37,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,6,Zugdidi,Dinamo Zugdidi,22,10,5,7,27,26,35,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,7,Metalurgi Rustavi,Metalurgi Rustavi,22,9,4,9,21,26,31,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,8,Merani Martvili,Merani Martvili,22,7,2,13,23,36,23,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,9,WIT Georgia,WIT Georgia,22,5,7,10,15,29,22,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,10,Sioni Bolnisi,Sioni Bolnisi,22,4,6,12,14,38,18,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,11,Dinamo Batumi,Dinamo Batumi,22,3,4,15,22,47,13,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,12,Kolkheti Poti,Kolkheti-1913 Poti,22,0,4,18,11,43,4,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Fase regular,,1,Dinamo (Tbilisi),Dinamo Tbilisi,22,16,4,2,63,19,52,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,2,Dila (Gori),Dila Gori,22,16,1,5,36,15,49,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,3,Torpedo (Kutaisi),Torpedo Kutaisi,22,14,3,5,41,18,45,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,4,Chikhura (Sachkere),Chikhura Sachkhere,22,13,4,5,35,21,43,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,5,FC Zestaponi,Zestaponi,22,11,4,7,30,20,37,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,6,Baia (Zugdidi),Dinamo Zugdidi,22,10,5,7,27,26,35,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,7,Metalurgi (Rustavi),Metalurgi Rustavi,22,9,4,9,21,26,31,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,8,Merani (Martvili),Merani Martvili,22,7,2,13,23,36,23,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,9,WIT Georgia (Tbilisi),WIT Georgia,22,5,7,10,15,29,22,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,10,Sioni (Bolnisi),Sioni Bolnisi,22,4,6,12,14,38,18,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,11,Dinamo (Batumi),Dinamo Batumi,22,3,4,15,22,47,13,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Fase regular,,12,Kolkheti (Poti),Kolkheti-1913 Poti,22,0,4,18,11,43,4,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo do título,,1,Dinamo Tbilisi,Dinamo Tbilisi,32,24,6,2,88,23,78,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo do título,,2,Dila Gori,Dila Gori,32,22,2,8,60,26,68,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo do título,,3,Torpedo Kutaisi,Torpedo Kutaisi,32,19,7,6,57,30,64,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo do título,,4,Chikhura Sachkhere,Chikhura Sachkhere,32,17,6,9,49,38,57,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo do título,,5,Zestaponi,Zestaponi,32,12,6,14,35,38,42,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo do título,,6,Zugdidi,Dinamo Zugdidi,32,10,6,16,31,52,36,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo do título,,1,Dinamo (Tbilisi),Dinamo Tbilisi,32,24,6,2,88,23,78,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo do título,,2,Dila (Gori),Dila Gori,32,22,2,8,60,26,68,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo do título,,3,Torpedo (Kutaisi),Torpedo Kutaisi,32,19,7,6,57,30,64,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo do título,,4,Chikhura (Sachkere),Chikhura Sachkhere,32,17,6,9,49,38,57,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo do título,,5,FC Zestaponi,Zestaponi,32,12,6,14,35,38,42,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo do título,,6,Baia (Zugdidi),Dinamo Zugdidi,32,10,6,16,31,52,36,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo de rebaixamento,,1,Metalurgi Rustavi,Metalurgi Rustavi,32,12,8,12,29,35,44,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo de rebaixamento,,2,Merani Martvili,Merani Martvili,32,10,4,18,31,51,34,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo de rebaixamento,,3,WIT Georgia,WIT Georgia,32,8,9,15,25,42,33,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo de rebaixamento,,4,Sioni Bolnisi,Sioni Bolnisi,32,8,9,15,31,51,33,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo de rebaixamento,,5,Dinamo Batumi,Dinamo Batumi,32,8,7,17,39,55,31,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo de rebaixamento,,6,Kolkheti Poti,Kolkheti-1913 Poti,32,3,8,21,22,56,17,https://en.wikipedia.org/wiki/2012–13_Umaglesi_Liga
+2012/13,Grupo de rebaixamento,,7,Metalurgi (Rustavi),Metalurgi Rustavi,32,12,8,12,29,35,44,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo de rebaixamento,,8,Merani (Martvili),Merani Martvili,32,10,4,18,31,51,34,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo de rebaixamento,,9,WIT Georgia (Tbilisi),WIT Georgia,32,8,9,15,25,42,33,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo de rebaixamento,,10,Sioni (Bolnisi),Sioni Bolnisi,32,8,9,15,31,51,33,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo de rebaixamento,,11,Dinamo (Batumi),Dinamo Batumi,32,8,7,17,39,55,31,https://www.rsssf.org/tablesg/geor2013.html
+2012/13,Grupo de rebaixamento,,12,Kolkheti (Poti),Kolkheti-1913 Poti,32,3,8,21,22,56,17,https://www.rsssf.org/tablesg/geor2013.html
+2013/14,Fase regular,,1,Dinamo Tbilisi,Dinamo Tbilisi,22,15,3,4,51,17,48,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,2,Zestaponi,Zestaponi,22,12,4,6,30,15,40,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,3,Chikhura Sachkhere,Chikhura Sachkhere,22,11,5,6,40,33,38,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,4,Sioni Bolnisi,Sioni Bolnisi,22,9,6,7,27,23,33,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,5,Metalurgi Rustavi,Metalurgi Rustavi,22,9,6,7,26,25,33,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,6,Guria Lanchkhuti,Guria Lanchkhuti,22,11,0,11,25,29,33,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,7,Dila Gori,Dila Gori,22,8,8,6,28,22,32,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,8,WIT Georgia,WIT Georgia,22,8,5,9,28,29,29,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,9,Torpedo Kutaisi,Torpedo Kutaisi,22,8,5,9,24,30,29,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,10,Spartaki-Tskhinvali,Tskhinvali,22,6,2,14,19,32,20,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,11,Zugdidi,Dinamo Zugdidi,22,5,5,12,12,30,20,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,12,Merani Martvili,Merani Martvili,22,4,3,15,16,41,15,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Fase regular,,1,Dinamo (Tbilisi),Dinamo Tbilisi,22,15,3,4,51,17,48,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,2,FC Zestaponi,Zestaponi,22,12,4,6,30,15,40,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,3,Chikhura (Sachkere),Chikhura Sachkhere,22,11,5,6,40,33,38,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,4,Sioni (Bolnisi),Sioni Bolnisi,22,9,6,7,27,23,33,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,5,Metalurgi (Rustavi),Metalurgi Rustavi,22,9,6,7,26,25,33,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,6,Guria (Lanchkuti),Guria Lanchkhuti,22,11,0,11,25,29,33,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,7,Dila (Gori),Dila Gori,22,8,8,6,28,22,32,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,8,WIT Georgia (Tbilisi),WIT Georgia,22,8,5,9,28,29,29,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,9,Torpedo (Kutaisi),Torpedo Kutaisi,22,8,5,9,24,30,29,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,10,Spartaki (Tskhinvali),Tskhinvali,22,6,2,14,19,32,20,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,11,FC Zugdidi,Dinamo Zugdidi,22,5,5,12,12,30,20,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Fase regular,,12,Merani (Martvili),Merani Martvili,22,4,3,15,16,41,15,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo do título,,1,Dinamo Tbilisi,Dinamo Tbilisi,32,21,5,6,67,23,68,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo do título,,2,Zestaponi,Zestaponi,32,19,5,8,48,23,62,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo do título,,3,Sioni Bolnisi,Sioni Bolnisi,32,16,7,9,41,33,55,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo do título,,4,Chikhura Sachkhere,Chikhura Sachkhere,32,13,7,12,56,50,46,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo do título,,5,Metalurgi Rustavi,Metalurgi Rustavi,32,13,6,13,35,39,45,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo do título,,6,Guria Lanchkhuti,Guria Lanchkhuti,32,12,0,20,31,53,36,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo do título,,1,Dinamo (Tbilisi),Dinamo Tbilisi,32,21,5,6,67,23,68,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo do título,,2,FC Zestaponi,Zestaponi,32,19,5,8,48,23,62,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo do título,,3,Sioni (Bolnisi),Sioni Bolnisi,32,16,7,9,41,33,55,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo do título,,4,Chikhura (Sachkere),Chikhura Sachkhere,32,13,7,12,56,50,46,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo do título,,5,Metalurgi (Rustavi),Metalurgi Rustavi,32,13,6,13,35,39,45,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo do título,,6,Guria (Lanchkuti),Guria Lanchkhuti,32,12,0,20,31,53,36,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo de rebaixamento,,1,Torpedo Kutaisi,Torpedo Kutaisi,32,14,6,12,43,44,48,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo de rebaixamento,,2,WIT Georgia,WIT Georgia,32,13,6,13,41,45,45,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo de rebaixamento,,3,Dila Gori,Dila Gori,32,11,8,13,44,36,41,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo de rebaixamento,,4,Spartaki-Tskhinvali,Tskhinvali,32,12,4,16,33,38,40,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo de rebaixamento,,5,Zugdidi,Dinamo Zugdidi,32,10,6,16,26,42,36,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo de rebaixamento,,6,Merani Martvili,Merani Martvili,32,6,4,22,21,60,22,https://en.wikipedia.org/wiki/2013–14_Umaglesi_Liga
+2013/14,Grupo de rebaixamento,,7,Torpedo (Kutaisi),Torpedo Kutaisi,32,14,6,12,43,44,48,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo de rebaixamento,,8,WIT Georgia (Tbilisi),WIT Georgia,32,13,6,13,41,45,45,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo de rebaixamento,,9,Dila (Gori),Dila Gori,32,11,8,13,44,36,41,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo de rebaixamento,,10,Spartaki (Tskhinvali),Tskhinvali,32,12,4,16,33,38,40,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo de rebaixamento,,11,FC Zugdidi,Dinamo Zugdidi,32,10,6,16,26,42,36,https://www.rsssf.org/tablesg/geor2014.html
+2013/14,Grupo de rebaixamento,,12,Merani (Martvili),Merani Martvili,32,6,4,22,21,60,22,https://www.rsssf.org/tablesg/geor2014.html
+2014/15,Liga,,1,Dila Gori,Dila Gori,30,19,7,4,50,23,64,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,2,Dinamo Batumi,Dinamo Batumi,30,18,4,8,40,24,58,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,3,Dinamo Tbilisi,Dinamo Tbilisi,30,17,7,6,56,28,58,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,4,Spartaki Tskhinvali,Tskhinvali,30,16,5,9,47,37,53,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,5,Chikhura Sachkhere,Chikhura Sachkhere,30,13,7,10,39,36,46,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,6,Samtredia,Samtredia,30,13,6,11,40,31,45,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,7,Shukura Kobuleti,Shukura Kobuleti,30,11,8,11,36,38,41,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,8,Torpedo Kutaisi,Torpedo Kutaisi,30,10,11,9,39,33,41,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,9,Guria Lanchkhuti,Guria Lanchkhuti,30,10,9,11,38,43,39,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,10,Kolkheti Poti,Kolkheti-1913 Poti,30,9,10,11,31,31,37,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,11,Merani Martvili,Merani Martvili,30,9,9,12,29,33,36,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,12,Zugdidi,Dinamo Zugdidi,30,8,9,13,24,45,33,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,13,Sioni Bolnisi,Sioni Bolnisi,30,9,5,16,32,46,32,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,14,Metalurgi Rustavi,Metalurgi Rustavi,30,6,8,16,25,46,26,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,15,WIT Georgia,WIT Georgia,30,7,5,18,29,40,26,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,16,Zestaponi,Zestaponi,30,6,8,16,40,61,26,https://en.wikipedia.org/wiki/2014–15_Umaglesi_Liga
+2014/15,Liga,,1,Dila (Gori),Dila Gori,30,19,7,4,50,21,64,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,2,Dinamo (Batumi),Dinamo Batumi,30,18,4,8,40,24,58,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,3,Dinamo (Tbilisi),Dinamo Tbilisi,30,17,7,6,56,28,58,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,4,Spartaki (Tskhinvali),Tskhinvali,30,16,5,9,47,37,53,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,5,Chikhura (Sachkere),Chikhura Sachkhere,30,13,7,10,39,36,46,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,6,Samtredia,Samtredia,30,13,6,11,40,31,45,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,7,Shukura (Kobuleti),Shukura Kobuleti,30,11,8,11,36,38,41,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,8,Torpedo (Kutaisi),Torpedo Kutaisi,30,10,11,9,39,33,41,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,9,Guria (Lanchkuti),Guria Lanchkhuti,30,10,9,11,38,43,39,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,10,Kolkheti (Poti),Kolkheti-1913 Poti,30,9,10,11,31,31,37,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,11,Merani (Martvili),Merani Martvili,30,9,9,12,29,33,36,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,12,Zugdidi,Dinamo Zugdidi,30,8,9,13,24,45,33,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,13,Sioni (Bolnisi),Sioni Bolnisi,30,9,5,16,32,46,32,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,14,Metalurgi (Rustavi),Metalurgi Rustavi,30,6,8,16,25,46,26,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,15,WIT Georgia (Tbilisi),WIT Georgia,30,7,5,18,27,40,26,https://www.rsssf.org/tablesg/geor2015.html
+2014/15,Liga,,16,-.FC Zestaponi,Zestaponi,30,6,8,16,40,61,26,https://www.rsssf.org/tablesg/geor2015.html
+2015/16,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,30,25,1,4,74,29,76,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,2,Samtredia,Samtredia,30,20,3,7,66,32,63,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,3,Dila Gori,Dila Gori,30,19,5,6,51,25,62,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,4,Chikhura Sachkhere,Chikhura Sachkhere,30,17,6,7,53,26,57,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,5,Sioni Bolnisi,Sioni Bolnisi,30,14,8,8,50,34,50,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,6,Torpedo Kutaisi,Torpedo Kutaisi,30,14,6,10,50,42,48,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,7,FC Tskhinvali,Tskhinvali,30,12,10,8,51,36,46,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,8,Dinamo Batumi,Dinamo Batumi,30,12,8,10,41,32,44,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,9,Saburtalo Tbilisi,Iberia 1999,30,11,6,13,47,61,39,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,10,Shukura Kobuleti,Shukura Kobuleti,30,9,8,13,28,39,35,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,11,Guria Lanchkhuti,Guria Lanchkhuti,30,6,9,15,28,49,27,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,12,Kolkheti Poti,Kolkheti-1913 Poti,30,7,6,17,21,41,27,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,13,Locomotive Tbilisi,Locomotive Tbilisi,30,5,10,15,26,37,25,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,14,Zugdidi,Dinamo Zugdidi,30,5,8,17,30,60,23,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,15,Merani Martvili,Merani Martvili,30,5,8,17,28,62,23,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,16,Sapovnela Terjola,Sapovnela Terjola,30,5,6,19,24,63,21,https://en.wikipedia.org/wiki/2015–16_Umaglesi_Liga
+2015/16,Liga,,1,Dinamo (Tbilisi),Dinamo Tbilisi,30,25,1,4,74,29,76,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,2,Samtredia,Samtredia,30,20,3,7,66,32,63,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,3,Dila (Gori),Dila Gori,30,19,5,6,51,25,62,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,4,Chikhura (Sachkere),Chikhura Sachkhere,30,17,6,7,53,26,57,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,5,Sioni (Bolnisi),Sioni Bolnisi,30,14,8,8,50,34,50,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,6,Torpedo (Kutaisi),Torpedo Kutaisi,30,14,6,10,50,42,48,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,7,Tskhinvali (Tskhinvali),Tskhinvali,30,12,10,8,51,36,46,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,8,Dinamo (Batumi),Dinamo Batumi,30,12,8,10,41,32,44,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,9,Saburtalo (Tbilisi),Iberia 1999,30,11,6,13,47,61,39,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,10,Shukura (Kobuleti),Shukura Kobuleti,30,9,8,13,28,39,35,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,11,Guria (Lanchkuti),Guria Lanchkhuti,30,6,9,15,28,49,27,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,12,Kolkheti (Poti),Kolkheti-1913 Poti,30,7,6,17,21,41,27,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,13,Lokomotivi (Tbilisi),Locomotive Tbilisi,30,5,10,15,26,37,25,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,14,Zugdidi (Zugdidi),Dinamo Zugdidi,30,5,8,17,30,60,23,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,15,Merani (Martvili),Merani Martvili,30,5,8,17,28,62,23,https://www.rsssf.org/tablesg/geor2016.html
+2015/16,Liga,,16,Sapovnela (Terdzhola),Sapovnela Terjola,30,5,6,19,24,63,21,https://www.rsssf.org/tablesg/geor2016.html
+2016,Primeira fase,Vermelho,1,Samtredia,Samtredia,12,8,3,1,27,9,27,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,2,Dinamo Batumi,Dinamo Batumi,12,5,5,2,20,5,20,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,3,Saburtalo Tbilisi,Iberia 1999,12,5,4,3,17,12,19,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,4,Kolkheti Poti,Kolkheti-1913 Poti,12,6,0,6,10,18,18,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,5,Dila Gori,Dila Gori,12,5,2,5,13,12,17,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,6,Sioni Bolnisi,Sioni Bolnisi,12,3,2,7,13,19,11,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,7,Zugdidi,Dinamo Zugdidi,12,2,0,10,5,30,6,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Vermelho,1,Samtredia,Samtredia,12,8,3,1,27,9,27,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Vermelho,2,Dinamo (Batumi),Dinamo Batumi,12,5,5,2,20,5,20,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Vermelho,3,Saburtalo (Tbilisi),Iberia 1999,12,5,4,3,17,12,19,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Vermelho,4,Kolkheti (Poti),Kolkheti-1913 Poti,12,6,0,6,10,18,18,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Vermelho,5,Dila (Gori),Dila Gori,12,5,2,5,13,12,17,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Vermelho,6,Sioni (Bolnisi),Sioni Bolnisi,12,3,2,7,13,19,11,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Vermelho,7,Zugdidi,Dinamo Zugdidi,12,2,0,10,5,30,6,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,1,Chikhura Sachkhere,Chikhura Sachkhere,12,9,2,1,27,11,29,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,2,Dinamo Tbilisi,Dinamo Tbilisi,12,6,5,1,17,5,23,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,3,Torpedo Kutaisi,Torpedo Kutaisi,12,4,3,5,16,12,15,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,4,Locomotive Tbilisi,Locomotive Tbilisi,12,4,3,5,11,18,15,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,5,Shukura Kobuleti,Shukura Kobuleti,12,2,6,4,10,13,12,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,6,Guria Lanchkhuti,Guria Lanchkhuti,12,3,2,7,8,21,11,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,7,Tskhinvali,Tskhinvali,12,2,3,7,12,21,9,https://en.wikipedia.org/wiki/2016_Umaglesi_Liga
+2016,Primeira fase,Branco,1,Chikhura (Sachkere),Chikhura Sachkhere,12,9,2,1,27,11,29,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,2,Dinamo (Tbilisi),Dinamo Tbilisi,12,6,5,1,17,5,23,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,3,Torpedo (Kutaisi),Torpedo Kutaisi,12,4,3,5,16,12,15,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,4,Lokomotivi (Tbilisi),Locomotive Tbilisi,12,4,3,5,11,18,15,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,5,Shukura (Kobuleti),Shukura Kobuleti,12,2,6,4,10,13,12,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,6,Guria (Lanchkuti),Guria Lanchkhuti,12,3,2,7,8,21,11,https://www.rsssf.org/tablesg/geor2016a.html
+2016,Primeira fase,Branco,7,Tskhinvali (Tskhinvali),Tskhinvali,12,2,3,7,12,21,9,https://www.rsssf.org/tablesg/geor2016a.html
+2017,Liga,,1,Torpedo Kutaisi,Torpedo Kutaisi,36,23,7,6,59,27,76,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,23,6,7,79,29,75,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,3,Samtredia,Samtredia,36,20,8,8,62,39,68,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,4,Saburtalo Tbilisi,Iberia 1999,36,18,6,12,61,42,60,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,5,Chikhura Sachkhere,Chikhura Sachkhere,36,17,4,15,47,54,55,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,6,Locomotive Tbilisi,Locomotive Tbilisi,36,16,5,15,63,53,53,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,7,Dila Gori,Dila Gori,36,11,8,17,41,51,41,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,8,Dinamo Batumi,Dinamo Batumi,36,10,3,23,28,60,33,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,9,Kolkheti Poti,Kolkheti-1913 Poti,36,6,8,22,31,73,26,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,10,Shukura Kobuleti,Shukura Kobuleti,36,4,9,23,35,78,21,https://en.wikipedia.org/wiki/2017_Erovnuli_Liga
+2017,Liga,,1,Torpedo (Kutaisi),Torpedo Kutaisi,36,23,7,6,59,27,76,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,23,6,7,79,29,75,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,3,Samtredia,Samtredia,36,20,8,8,62,39,68,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,4,Saburtalo (Tbilisi),Iberia 1999,36,18,6,12,61,42,60,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,5,Chikhura (Sachkere),Chikhura Sachkhere,36,17,4,15,47,54,55,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,6,Lokomotivi (Tbilisi),Locomotive Tbilisi,36,16,5,15,63,53,53,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,7,Dila (Gori),Dila Gori,36,11,8,17,41,51,41,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,8,Dinamo (Batumi),Dinamo Batumi,36,10,3,23,28,60,33,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,9,Kolkheti (Poti),Kolkheti-1913 Poti,36,6,8,22,31,73,26,https://www.rsssf.org/tablesg/geor2017.html
+2017,Liga,,10,Shukura (Kobuleti),Shukura Kobuleti,36,4,9,23,35,78,21,https://www.rsssf.org/tablesg/geor2017.html
+2018,Liga,,1,Saburtalo Tbilisi,Iberia 1999,36,24,7,5,64,29,79,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,21,6,9,73,38,69,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,3,Torpedo Kutaisi,Torpedo Kutaisi,36,20,9,7,66,25,69,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,4,Chikhura Sachkhere,Chikhura Sachkhere,36,19,7,10,54,33,64,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,5,Dila Gori,Dila Gori,36,17,12,7,60,40,63,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,6,Locomotive Tbilisi,Locomotive Tbilisi,36,12,8,16,43,55,44,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,7,Rustavi,Rustavi,36,8,13,15,33,44,37,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,8,Sioni Bolnisi,Sioni Bolnisi,36,8,7,21,39,65,31,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,9,Samtredia,Samtredia,36,4,9,23,28,81,21,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,10,Kolkheti Poti,Kolkheti-1913 Poti,36,4,8,24,26,76,14,https://en.wikipedia.org/wiki/2018_Erovnuli_Liga
+2018,Liga,,1,Saburtalo (Tbilisi),Iberia 1999,36,24,7,5,64,29,79,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,21,6,9,73,38,69,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,3,Torpedo (Kutaisi),Torpedo Kutaisi,36,20,9,7,66,25,69,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,4,Chikhura (Sachkere),Chikhura Sachkhere,36,19,7,10,54,33,64,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,5,Dila (Gori),Dila Gori,36,17,12,7,60,40,63,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,6,Lokomotivi (Tbilisi),Locomotive Tbilisi,36,12,8,16,43,55,44,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,7,Rustavi,Rustavi,36,8,13,15,33,44,37,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,8,Sioni (Bolnisi),Sioni Bolnisi,36,8,7,21,39,65,31,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,9,Samtredia,Samtredia,36,4,9,23,28,81,21,https://www.rsssf.org/tablesg/geor2018.html
+2018,Liga,,10,Kolkheti (Poti),Kolkheti-1913 Poti,36,4,8,24,26,76,14,https://www.rsssf.org/tablesg/geor2018.html
+2019,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,36,23,6,7,70,31,75,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,2,Dinamo Batumi,Dinamo Batumi,36,21,7,8,57,31,70,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,3,Saburtalo Tbilisi,Iberia 1999,36,21,7,8,67,36,70,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,4,Locomotive Tbilisi,Locomotive Tbilisi,36,17,4,15,44,46,55,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,5,Chikhura Sachkhere,Chikhura Sachkhere,36,12,11,13,48,44,47,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,6,Torpedo Kutaisi,Torpedo Kutaisi,36,12,8,16,53,54,44,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,7,Dila Gori,Dila Gori,36,11,10,15,40,44,43,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,8,Rustavi,Rustavi,36,9,11,16,40,56,38,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,9,Sioni Bolnisi,Sioni Bolnisi,36,10,8,18,38,80,38,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,10,WIT Georgia,WIT Georgia,36,4,8,24,15,50,20,https://en.wikipedia.org/wiki/2019_Erovnuli_Liga
+2019,Liga,,1,Dinamo (Tbilisi),Dinamo Tbilisi,36,23,6,7,70,31,75,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,2,Dinamo (Batumi),Dinamo Batumi,36,21,7,8,57,31,70,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,3,Saburtalo (Tbilisi),Iberia 1999,36,21,7,8,67,36,70,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,4,Lokomotivi (Tbilisi),Locomotive Tbilisi,36,17,4,15,44,46,55,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,5,Chikhura (Sachkere),Chikhura Sachkhere,36,12,11,13,48,44,47,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,6,Torpedo (Kutaisi),Torpedo Kutaisi,36,12,8,16,53,54,44,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,7,Dila (Gori),Dila Gori,36,11,10,15,40,44,43,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,8,Rustavi,Rustavi,36,9,11,16,40,56,38,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,9,Sioni (Bolnisi),Sioni Bolnisi,36,10,8,18,38,80,38,https://www.rsssf.org/tablesg/geor2019.html
+2019,Liga,,10,WIT Georgia (Tbilisi),WIT Georgia,36,4,8,24,15,50,20,https://www.rsssf.org/tablesg/geor2019.html
+2020,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,18,12,4,2,33,9,40,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,2,Dinamo Batumi,Dinamo Batumi,18,10,6,2,29,14,36,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,3,Dila Gori,Dila Gori,18,8,6,4,29,17,30,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,4,Locomotive Tbilisi,Locomotive Tbilisi,18,8,5,5,30,23,29,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,5,Saburtalo,Iberia 1999,18,7,6,5,28,21,27,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,6,Telavi,Telavi,18,4,12,2,21,14,24,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,7,Samtredia,Samtredia,18,5,4,9,14,23,19,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,8,Torpedo Kutaisi,Torpedo Kutaisi,18,4,5,9,17,30,17,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,9,Chikhura,Chikhura Sachkhere,18,3,4,11,18,40,13,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,10,Merani Tbilisi,Merani Tbilisi (2015),18,0,6,12,6,34,6,https://en.wikipedia.org/wiki/2020_Erovnuli_Liga
+2020,Liga,,1,Dinamo (Tbilisi),Dinamo Tbilisi,18,12,4,2,33,9,40,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,2,Dinamo (Batumi),Dinamo Batumi,18,10,6,2,29,14,36,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,3,Dila (Gori),Dila Gori,18,8,6,4,29,17,30,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,4,Lokomotivi (Tbilisi),Locomotive Tbilisi,18,8,5,5,30,23,29,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,5,Saburtalo (Tbilisi),Iberia 1999,18,7,6,5,28,21,27,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,6,Telavi,Telavi,18,4,12,2,21,14,24,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,7,Samtredia,Samtredia,18,5,4,9,14,23,19,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,8,Torpedo (Kutaisi),Torpedo Kutaisi,18,4,5,9,17,30,17,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,9,Chikhura (Sachkere),Chikhura Sachkhere,18,3,4,11,18,40,13,https://www.rsssf.org/tablesg/geor2020.html
+2020,Liga,,10,Merani (Tbilisi),Merani Tbilisi (2015),18,0,6,12,6,34,6,https://www.rsssf.org/tablesg/geor2020.html
+2021,Liga,,1,Dinamo Batumi,Dinamo Batumi,36,21,12,3,73,27,75,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,21,7,8,59,28,70,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,3,Dila Gori,Dila Gori,36,17,10,9,48,35,61,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,4,Saburtalo Tbilisi,Iberia 1999,36,15,12,9,52,40,57,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,5,Locomotive Tbilisi,Locomotive Tbilisi,36,15,8,13,57,59,53,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,6,Telavi,Telavi,36,12,8,16,35,53,44,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,7,Samgurali Tsqaltubo,Samgurali Tskaltubo,36,9,14,13,34,46,41,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,8,Torpedo Kutaisi,Torpedo Kutaisi,36,9,13,14,38,44,40,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,9,Shukura Kobuleti,Shukura Kobuleti,36,5,12,19,28,49,27,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,10,Samtredia,Samtredia,36,5,6,25,33,76,21,https://en.wikipedia.org/wiki/2021_Erovnuli_Liga
+2021,Liga,,1,Dinamo (Batumi),Dinamo Batumi,36,21,12,3,73,27,75,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,21,7,8,59,28,70,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,3,Dila (Gori),Dila Gori,36,17,10,9,48,35,61,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,4,Saburtalo (Tbilisi),Iberia 1999,36,15,12,9,52,40,57,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,5,Lokomotivi (Tbilisi),Locomotive Tbilisi,36,15,8,13,57,59,53,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,6,Telavi,Telavi,36,12,8,16,35,53,44,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,7,Samgurali (Tskhaltubo),Samgurali Tskaltubo,36,9,14,13,34,46,41,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,8,Torpedo (Kutaisi),Torpedo Kutaisi,36,9,13,14,38,44,40,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,9,Shukura (Kobuleti),Shukura Kobuleti,36,5,12,19,28,49,27,https://www.rsssf.org/tablesg/geor2021.html
+2021,Liga,,10,Samtredia,Samtredia,36,5,6,25,33,76,21,https://www.rsssf.org/tablesg/geor2021.html
+2022,Liga,,1,Dinamo Tbilisi,Dinamo Tbilisi,36,24,8,4,73,29,80,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,2,Dinamo Batumi,Dinamo Batumi,36,23,8,5,87,34,77,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,3,Dila Gori,Dila Gori,36,17,8,11,48,35,59,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,4,Samgurali Tsqaltubo,Samgurali Tskaltubo,36,15,12,9,55,44,57,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,5,Torpedo Kutaisi,Torpedo Kutaisi,36,15,9,12,48,48,54,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,6,Saburtalo Tbilisi,Iberia 1999,36,13,8,15,51,49,47,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,7,Telavi,Telavi,36,8,15,13,29,36,39,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,8,Sioni Bolnisi,Sioni Bolnisi,36,8,12,16,38,60,36,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,9,Gagra,Gagra,36,9,9,18,36,57,36,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,10,Locomotive Tbilisi,Locomotive Tbilisi,36,1,5,30,28,101,8,https://en.wikipedia.org/wiki/2022_Erovnuli_Liga
+2022,Liga,,1,Dinamo (Tbilisi),Dinamo Tbilisi,36,24,8,4,73,29,80,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,2,Dinamo (Batumi),Dinamo Batumi,36,23,8,5,87,34,77,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,3,Dila (Gori),Dila Gori,36,17,8,11,48,35,59,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,4,Samgurali (Tsqaltubo),Samgurali Tskaltubo,36,15,12,9,55,44,57,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,5,Torpedo (Kutaisi),Torpedo Kutaisi,36,15,9,12,48,48,54,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,6,Saburtalo (Tbilisi),Iberia 1999,36,13,8,15,51,49,47,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,7,FC Telavi,Telavi,36,8,15,13,29,36,39,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,8,Sioni (Bolnisi),Sioni Bolnisi,36,8,12,16,38,60,36,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,9,FC Gagra,Gagra,36,9,9,18,36,57,36,https://www.rsssf.org/tablesg/geor2022.html
+2022,Liga,,10,Lokomotivi (Tbilisi),Locomotive Tbilisi,36,1,5,30,28,101,8,https://www.rsssf.org/tablesg/geor2022.html
+2023,Liga,,1,Dinamo Batumi,Dinamo Batumi,36,21,11,4,83,41,74,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,21,8,7,93,49,71,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,3,Torpedo Kutaisi,Torpedo Kutaisi,36,16,12,8,55,37,60,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,4,Dila Gori,Dila Gori,36,17,9,10,56,39,60,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,5,Samgurali Tsqaltubo,Samgurali Tskaltubo,36,16,9,11,53,51,57,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,6,Saburtalo Tbilisi,Iberia 1999,36,14,9,13,58,49,51,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,7,Gagra,Gagra,36,10,8,18,47,65,38,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,8,Telavi,Telavi,36,10,7,19,34,62,37,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,9,Samtredia,Samtredia,36,9,6,21,50,62,33,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,10,Shukura Kobuleti,Shukura Kobuleti,36,4,5,27,38,112,11,https://en.wikipedia.org/wiki/2023_Erovnuli_Liga
+2023,Liga,,1,Dinamo (Batumi),Dinamo Batumi,36,21,11,4,83,41,74,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,21,8,7,93,49,71,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,3,Torpedo (Kutaisi),Torpedo Kutaisi,36,16,12,8,55,37,60,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,4,Dila (Gori),Dila Gori,36,17,9,10,56,39,60,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,5,Samgurali (Tsqaltubo),Samgurali Tskaltubo,36,16,9,11,53,51,57,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,6,Saburtalo (Tbilisi),Iberia 1999,36,14,9,13,58,49,51,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,7,Gagra GU (Tbilisi),Gagra,36,10,8,18,47,65,38,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,8,FC Telavi,Telavi,36,10,7,19,34,62,37,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,9,FC Samtredia,Samtredia,36,9,6,21,50,62,33,https://www.rsssf.org/tablesg/geor2023.html
+2023,Liga,,10,Shukura (Kobuleti),Shukura Kobuleti,36,4,5,27,38,112,11,https://www.rsssf.org/tablesg/geor2023.html
+2024,Liga,,1,Iberia 1999,Iberia 1999,36,23,6,7,74,46,75,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,2,Torpedo Kutaisi,Torpedo Kutaisi,36,21,7,8,58,40,70,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,3,Dila Gori,Dila Gori,36,19,11,6,58,30,68,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,4,Dinamo Batumi,Dinamo Batumi,36,15,10,11,42,41,55,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,5,Samgurali Tsqaltubo,Samgurali Tskaltubo,36,11,11,14,51,49,44,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,6,Kolkheti-1913,Kolkheti-1913 Poti,36,9,14,13,48,58,41,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,7,Dinamo Tbilisi,Dinamo Tbilisi,36,9,12,15,33,44,39,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,8,Gagra,Gagra,36,11,5,20,36,53,38,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,9,Telavi,Telavi,36,8,10,18,32,43,34,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,10,Samtredia,Samtredia,36,5,12,19,33,61,27,https://en.wikipedia.org/wiki/2024_Erovnuli_Liga
+2024,Liga,,1,Iberia 1999 (Tbilisi),Iberia 1999,36,23,6,7,74,46,75,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,2,Torpedo (Kutaisi),Torpedo Kutaisi,36,21,7,8,58,40,70,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,3,Dila (Gori),Dila Gori,36,19,11,6,58,30,68,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,4,Dinamo (Batumi),Dinamo Batumi,36,15,10,11,42,41,55,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,5,Samgurali (Cqaltubo),Samgurali Tskaltubo,36,11,11,14,51,49,44,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,6,Kolxeti 1913 (Photi),Kolkheti-1913 Poti,36,9,14,13,48,58,41,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,7,Dinamo (Tbilisi),Dinamo Tbilisi,36,9,12,15,33,44,39,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,8,Gagra GU (Tbilisi),Gagra,36,11,5,20,36,53,38,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,9,FC Telavi,Telavi,36,8,10,18,32,43,34,https://www.rsssf.org/tablesg/geor2024.html
+2024,Liga,,10,FC Samtredia,Samtredia,36,5,12,19,33,61,27,https://www.rsssf.org/tablesg/geor2024.html
+2025,Liga,,1,Iberia 1999,Iberia 1999,36,24,8,4,60,24,80,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,2,Dila Gori,Dila Gori,36,25,3,8,63,35,78,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,3,Torpedo Kutaisi,Torpedo Kutaisi,36,18,9,9,63,41,63,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,4,Dinamo Tbilisi,Dinamo Tbilisi,36,15,12,9,51,34,57,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,5,Gagra,Gagra,36,12,7,17,44,55,43,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,6,Dinamo Batumi,Dinamo Batumi,36,11,10,15,40,59,43,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,7,Samgurali Tskaltubo,Samgurali Tskaltubo,36,12,6,18,54,53,42,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,8,Telavi,Telavi,36,9,9,18,36,59,36,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,9,Gareji,Gareji Sagarejo,36,7,13,16,41,54,34,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,10,Kolkheti-1913,Kolkheti-1913 Poti,36,5,7,24,33,71,22,https://en.wikipedia.org/wiki/2025_Erovnuli_Liga
+2025,Liga,,1,Iberia 1999 (Tbilisi),Iberia 1999,36,24,8,4,60,24,80,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,2,Dila (Gori),Dila Gori,36,25,3,8,63,35,78,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,3,Torpedo (Kutaisi),Torpedo Kutaisi,36,18,9,9,63,41,63,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,4,Dinamo (Tbilisi),Dinamo Tbilisi,36,15,12,9,51,34,57,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,5,Gagra GU (Tbilisi),Gagra,36,12,7,17,44,55,43,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,6,Dinamo (Batumi),Dinamo Batumi,36,11,10,15,40,59,43,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,7,Samgurali (Cqaltubo),Samgurali Tskaltubo,36,12,6,18,54,53,42,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,8,FC Telavi,Telavi,36,9,9,18,36,59,36,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,9,Gareji 1960 (Sagarejo),Gareji Sagarejo,36,7,13,16,41,54,34,https://www.rsssf.org/tablesg/geor2025.html
+2025,Liga,,10,Kolxeti 1913 (Photi),Kolkheti-1913 Poti,36,5,7,24,33,71,22,https://www.rsssf.org/tablesg/geor2025.html
+2026,Liga,,1,Dinamo Batumi,Dinamo Batumi,36,20,9,7,62,41,69,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,36,18,11,7,57,38,65,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,3,Rustavi,Rustavi,36,19,8,9,48,32,65,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,4,Iberia 1999,Iberia 1999,36,19,7,10,49,38,64,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,5,Torpedo Kutaisi,Torpedo Kutaisi,36,12,12,12,59,51,48,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,6,Dila Gori,Dila Gori,36,14,5,17,48,47,47,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,7,Samgurali Tsqaltubo,Samgurali Tskaltubo,36,11,6,19,44,63,39,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,8,Spaeri,Spaeri,36,6,15,15,48,60,33,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,9,Gagra,Gagra,36,6,14,16,36,57,32,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,10,Meshakhte,Meshakhte Tkibuli,36,6,11,19,34,58,29,https://en.wikipedia.org/wiki/2026_Erovnuli_Liga
+2026,Liga,,1,Dinamo (Batumi),Dinamo Batumi,36,20,9,7,62,41,69,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,2,Dinamo (Tbilisi),Dinamo Tbilisi,36,18,11,7,57,38,65,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,3,FC Rustavi,Rustavi,36,19,8,9,48,32,65,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,4,Iberia 1999 (Tbilisi),Iberia 1999,36,19,7,10,49,38,64,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,5,Torpedo (Kutaisi),Torpedo Kutaisi,36,12,12,12,59,51,48,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,6,Dila (Gori),Dila Gori,36,14,5,17,48,47,47,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,7,Samgurali (Cqaltubo),Samgurali Tskaltubo,36,11,6,19,44,63,39,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,8,Spaeri (Tbilisi),Spaeri,36,6,15,15,48,60,33,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,9,Gagra GU (Tbilisi),Gagra,36,6,14,16,36,57,32,https://www.rsssf.org/tablesg/geor2026.html
+2026,Liga,,10,Meshaxte (Tqibuli),Meshakhte Tkibuli,36,6,11,19,34,58,29,https://www.rsssf.org/tablesg/geor2026.html

@@ -2986,7 +2986,7 @@ def main() -> None:
                                   "nomes_fonte": "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
                                                           + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}"
                                                              for n, a, b in EPOCAS.get(clubes.exibicao(c), [])])})
-    tab["paises"] = [{"codigo": "BIH", "nome": "Bósnia e Herzegovina", "confederacao": "UEFA"}]
+    tab["paises"] = [{"codigo": "KVX", "nome": "Kosovo", "confederacao": "UEFA"}]
     tab["artilheiros"] = ([a for t in sorted(ARTILHEIROS_RS, key=TEMPORADAS_ORDEM.get) for a in artilheiros_rs(t)] +
                           [a for t in LIGA for a in artilheiros_wiki(t, wikis[t], ocorr[t])])
     da_liga = defaultdict(set)

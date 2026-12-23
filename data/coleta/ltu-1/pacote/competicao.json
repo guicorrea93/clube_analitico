@@ -1,0 +1,16 @@
+{
+ "slug": "ltu-1",
+ "nome": "Campeonato Lituano",
+ "nome_curto": "Lituano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "LTU",
+ "pais_nome": "Lituânia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Lituano",
+ "menu_painel": "Lituânia · 1ª divisão",
+ "do_painel": "do Campeonato Lituano",
+ "o_painel": "o Campeonato Lituano",
+ "observacao": "Os títulos da Lituânia independente: o campeonato de 1922 a 1938/39 e o de desde 1990 (A Lyga; Toplyga desde 2026). Fora a guerra e a liga da RSS da Lituânia (1939/40-1989)."
+}

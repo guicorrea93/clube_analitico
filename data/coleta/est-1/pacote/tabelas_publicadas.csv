@@ -1,0 +1,955 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1929,Liga,,1,VS Sport Tallinn,Tallinna Sport,5,5,0,0,15,1,10,https://en.wikipedia.org/wiki/1929_Estonian_Football_Championship
+1929,Liga,,2,Tallinna Jalgpalliklubi,Tallinna JK,5,3,1,1,14,7,7,https://en.wikipedia.org/wiki/1929_Estonian_Football_Championship
+1929,Liga,,3,ESS Kalev Tallinn,ESS Kalev Tallinn,5,2,1,2,9,9,5,https://en.wikipedia.org/wiki/1929_Estonian_Football_Championship
+1929,Liga,,4,SK Estika Tallinn,Estika Tallinn,5,0,3,2,8,13,3,https://en.wikipedia.org/wiki/1929_Estonian_Football_Championship
+1929,Liga,,5,VK Merkur Tallinn,Merkur Tallinn,5,1,1,3,7,15,3,https://en.wikipedia.org/wiki/1929_Estonian_Football_Championship
+1929,Liga,,6,Tartu Jalgpalliklubi,Tartu JK,5,0,2,3,4,12,2,https://en.wikipedia.org/wiki/1929_Estonian_Football_Championship
+1929,Liga,,1,Sport (Tallinn),Tallinna Sport,5,5,0,0,15,1,10,https://www.rsssf.org/tablese/esthist.html
+1929,Liga,,2,TJK (Tallinn),Tallinna JK,5,3,1,1,14,7,7,https://www.rsssf.org/tablese/esthist.html
+1929,Liga,,3,Kalev (Tallinn),ESS Kalev Tallinn,5,2,1,2,9,9,5,https://www.rsssf.org/tablese/esthist.html
+1929,Liga,,4,Estika (Tallinn),Estika Tallinn,5,0,3,2,8,13,3,https://www.rsssf.org/tablese/esthist.html
+1929,Liga,,5,Merkur (Tallinn),Merkur Tallinn,5,1,1,3,7,15,3,https://www.rsssf.org/tablese/esthist.html
+1929,Liga,,6,TJK (Tartu),Tartu JK,5,0,2,3,4,12,2,https://www.rsssf.org/tablese/esthist.html
+1930,Liga,,1,ESS Kalev Tallinn,ESS Kalev Tallinn,3,2,1,0,13,1,5,https://en.wikipedia.org/wiki/1930_Estonian_Football_Championship
+1930,Liga,,2,VS Sport Tallinn,Tallinna Sport,3,2,1,0,9,1,5,https://en.wikipedia.org/wiki/1930_Estonian_Football_Championship
+1930,Liga,,3,Tallinna Jalgpalliklubi,Tallinna JK,3,1,0,2,7,6,2,https://en.wikipedia.org/wiki/1930_Estonian_Football_Championship
+1930,Liga,,4,KS Võitleja Narva,Võitleja Narva,3,0,0,3,2,23,0,https://en.wikipedia.org/wiki/1930_Estonian_Football_Championship
+1930,Liga,,1,Kalev (Tallinn),ESS Kalev Tallinn,3,2,1,0,13,1,5,https://www.rsssf.org/tablese/esthist.html
+1930,Liga,,2,Sport (Tallinn),Tallinna Sport,3,2,1,0,9,1,5,https://www.rsssf.org/tablese/esthist.html
+1930,Liga,,3,TJK (Tallinn),Tallinna JK,3,1,0,2,7,6,2,https://www.rsssf.org/tablese/esthist.html
+1930,Liga,,4,Võitleja (Narva),Võitleja Narva,3,0,0,3,2,23,0,https://www.rsssf.org/tablese/esthist.html
+1931,Liga,,1,VS Sport Tallinn,Tallinna Sport,5,4,1,0,14,2,9,https://en.wikipedia.org/wiki/1931_Estonian_Football_Championship
+1931,Liga,,2,ESS Kalev Tallinn,ESS Kalev Tallinn,5,3,1,1,9,2,7,https://en.wikipedia.org/wiki/1931_Estonian_Football_Championship
+1931,Liga,,3,Tallinna Jalgpalliklubi,Tallinna JK,5,3,1,1,9,5,7,https://en.wikipedia.org/wiki/1931_Estonian_Football_Championship
+1931,Liga,,4,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,5,1,1,3,10,10,3,https://en.wikipedia.org/wiki/1931_Estonian_Football_Championship
+1931,Liga,,5,KS Võitleja Narva,Võitleja Narva,5,1,0,4,9,18,2,https://en.wikipedia.org/wiki/1931_Estonian_Football_Championship
+1931,Liga,,6,Narva THK,Narva THK,5,1,0,4,4,18,2,https://en.wikipedia.org/wiki/1931_Estonian_Football_Championship
+1931,Liga,,1,Sport (Tallinn),Tallinna Sport,5,4,1,0,14,2,9,https://www.rsssf.org/tablese/esthist.html
+1931,Liga,,2,Kalev (Tallinn),ESS Kalev Tallinn,5,3,1,1,9,2,7,https://www.rsssf.org/tablese/esthist.html
+1931,Liga,,3,TJK (Tallinn),Tallinna JK,5,3,1,1,9,5,7,https://www.rsssf.org/tablese/esthist.html
+1931,Liga,,4,Puhkekodu (Tallinn),Puhkekodu Tallinn,5,1,1,3,10,10,3,https://www.rsssf.org/tablese/esthist.html
+1931,Liga,,5,Võitleja (Narva),Võitleja Narva,5,1,0,4,9,18,2,https://www.rsssf.org/tablese/esthist.html
+1931,Liga,,6,NHTK (Narva),Narva THK,5,1,0,4,4,18,2,https://www.rsssf.org/tablese/esthist.html
+1932,Liga,,1,VS Sport Tallinn,Tallinna Sport,10,9,0,1,42,9,18,https://en.wikipedia.org/wiki/1932_Estonian_Football_Championship
+1932,Liga,,2,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,10,6,1,3,18,17,13,https://en.wikipedia.org/wiki/1932_Estonian_Football_Championship
+1932,Liga,,3,ESS Kalev Tallinn,ESS Kalev Tallinn,10,5,1,4,16,15,11,https://en.wikipedia.org/wiki/1932_Estonian_Football_Championship
+1932,Liga,,4,Tallinna Jalgpalliklubi,Tallinna JK,10,4,1,5,22,21,9,https://en.wikipedia.org/wiki/1932_Estonian_Football_Championship
+1932,Liga,,5,Narva THK,Narva THK,10,3,1,6,14,21,7,https://en.wikipedia.org/wiki/1932_Estonian_Football_Championship
+1932,Liga,,6,KS Võitleja Narva,Võitleja Narva,10,0,2,8,6,35,2,https://en.wikipedia.org/wiki/1932_Estonian_Football_Championship
+1932,Liga,,1,Sport (Tallinn),Tallinna Sport,10,9,0,1,42,9,18,https://www.rsssf.org/tablese/esthist.html
+1932,Liga,,2,Puhkekodu (Tallinn),Puhkekodu Tallinn,10,6,1,3,18,17,13,https://www.rsssf.org/tablese/esthist.html
+1932,Liga,,3,Kalev (Tallinn),ESS Kalev Tallinn,10,5,1,4,16,15,11,https://www.rsssf.org/tablese/esthist.html
+1932,Liga,,4,TJK (Tallinn),Tallinna JK,10,4,1,5,22,21,9,https://www.rsssf.org/tablese/esthist.html
+1932,Liga,,5,NTHK (Narva),Narva THK,10,3,1,6,14,21,7,https://www.rsssf.org/tablese/esthist.html
+1932,Liga,,6,Võitleja (Narva),Võitleja Narva,10,0,2,8,6,35,2,https://www.rsssf.org/tablese/esthist.html
+1933,Liga,,1,VS Sport Tallinn,Tallinna Sport,10,8,0,2,26,7,16,https://en.wikipedia.org/wiki/1933_Estonian_Football_Championship
+1933,Liga,,2,JS Estonia Tallinn,Estonia Tallinn,10,7,1,2,35,10,15,https://en.wikipedia.org/wiki/1933_Estonian_Football_Championship
+1933,Liga,,3,Tallinna Jalgpalliklubi,Tallinna JK,10,7,0,3,28,15,14,https://en.wikipedia.org/wiki/1933_Estonian_Football_Championship
+1933,Liga,,4,ESS Kalev Tallinn,ESS Kalev Tallinn,10,4,0,6,15,30,8,https://en.wikipedia.org/wiki/1933_Estonian_Football_Championship
+1933,Liga,,5,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,10,2,1,7,12,27,5,https://en.wikipedia.org/wiki/1933_Estonian_Football_Championship
+1933,Liga,,6,Narva THK,Narva THK,10,1,0,9,10,37,2,https://en.wikipedia.org/wiki/1933_Estonian_Football_Championship
+1933,Liga,,1,Sport (Tallinn),Tallinna Sport,10,8,0,2,26,7,16,https://www.rsssf.org/tablese/esthist.html
+1933,Liga,,2,Estonia (Tallinn),Estonia Tallinn,10,7,1,3,35,10,15,https://www.rsssf.org/tablese/esthist.html
+1933,Liga,,3,TJK (Tallinn),Tallinna JK,10,7,0,3,28,15,14,https://www.rsssf.org/tablese/esthist.html
+1933,Liga,,4,Kalev (Tallinn),ESS Kalev Tallinn,10,4,0,6,15,30,8,https://www.rsssf.org/tablese/esthist.html
+1933,Liga,,5,Puhkekodu (Tallinn),Puhkekodu Tallinn,10,2,1,7,12,27,5,https://www.rsssf.org/tablese/esthist.html
+1933,Liga,,6,NTHK (Narva),Narva THK,10,1,0,9,10,37,2,https://www.rsssf.org/tablese/esthist.html
+1934,Liga,,1,JS Estonia Tallinn,Estonia Tallinn,10,7,3,0,22,3,17,https://en.wikipedia.org/wiki/1934_Estonian_Football_Championship
+1934,Liga,,2,VS Sport Tallinn,Tallinna Sport,10,7,1,2,23,5,15,https://en.wikipedia.org/wiki/1934_Estonian_Football_Championship
+1934,Liga,,3,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,10,4,3,3,19,11,11,https://en.wikipedia.org/wiki/1934_Estonian_Football_Championship
+1934,Liga,,4,Tallinna Jalgpalliklubi,Tallinna JK,10,4,3,3,19,13,11,https://en.wikipedia.org/wiki/1934_Estonian_Football_Championship
+1934,Liga,,5,ESS Kalev Tallinn,ESS Kalev Tallinn,10,1,1,8,9,35,3,https://en.wikipedia.org/wiki/1934_Estonian_Football_Championship
+1934,Liga,,6,PK Olümpia Tartu,Tartu Olümpia,10,1,1,8,7,32,3,https://en.wikipedia.org/wiki/1934_Estonian_Football_Championship
+1934,Liga,,1,Estonia (Tallinn),Estonia Tallinn,10,7,3,0,22,3,17,https://www.rsssf.org/tablese/esthist.html
+1934,Liga,,2,Sport (Tallinn),Tallinna Sport,10,7,1,2,23,5,15,https://www.rsssf.org/tablese/esthist.html
+1934,Liga,,3,Puhkekodu (Tallinn),Puhkekodu Tallinn,10,4,3,3,19,11,11,https://www.rsssf.org/tablese/esthist.html
+1934,Liga,,4,TJK (Tallinn),Tallinna JK,10,4,3,3,19,13,11,https://www.rsssf.org/tablese/esthist.html
+1934,Liga,,5,Kalev (Tallinn),ESS Kalev Tallinn,10,1,1,8,9,35,3,https://www.rsssf.org/tablese/esthist.html
+1934,Liga,,6,Olümpia (Tartu),Tartu Olümpia,10,1,1,8,7,32,3,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,1,JS Estonia Tallinn,Estonia Tallinn,7,6,1,0,26,3,13,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,2,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,7,4,1,2,11,14,9,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,3,Tallinna Jalgpalliklubi,Tallinna JK,7,3,2,2,15,8,8,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,4,VS Sport Tallinn,Tallinna Sport,7,3,2,2,7,8,8,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,5,ESS Kalev Tallinn,ESS Kalev Tallinn,7,2,2,3,16,13,6,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,6,SS Tervis Pärnu,SS Tervis Pärnu,7,2,2,3,10,15,6,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,7,KS Võitleja Narva,Võitleja Narva,7,2,0,5,10,15,4,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,8,PK Olümpia Tartu,Tartu Olümpia,7,0,2,5,5,24,2,https://en.wikipedia.org/wiki/1935_Estonian_Football_Championship
+1935,Liga,,1,Estonia (Tallinn),Estonia Tallinn,7,6,1,0,26,3,13,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,2,TJK (Tallinn),Tallinna JK,7,3,2,2,15,8,8,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,3,Sport (Tallinn),Tallinna Sport,7,3,2,2,7,8,8,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,4,Puhkekodu (Tallinn),Puhkekodu Tallinn,7,3,2,2,11,14,8,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,5,Kalev (Tallinn),ESS Kalev Tallinn,7,2,2,3,16,13,6,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,6,Tervis (Pärnu),SS Tervis Pärnu,7,2,2,3,10,15,6,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,7,Võitleja (Narva),Võitleja Narva,7,2,1,4,10,15,5,https://www.rsssf.org/tablese/esthist.html
+1935,Liga,,8,Olümpia (Tartu),Tartu Olümpia,7,0,2,5,5,24,2,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,1,JS Estonia Tallinn,Estonia Tallinn,14,11,1,2,60,15,23,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,2,VS Sport Tallinn,Tallinna Sport,14,7,4,3,36,19,18,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,3,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,14,7,3,4,34,21,17,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,4,SS Tervis Pärnu,SS Tervis Pärnu,14,6,3,5,34,49,15,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,5,ESS Kalev Tallinn,ESS Kalev Tallinn,14,7,0,7,28,27,14,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,6,SÜ Esta Tallinn,Esta Tallinn,14,4,3,7,23,25,11,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,7,Tallinna Jalgpalliklubi,Tallinna JK,14,4,1,9,19,34,9,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,8,KS Võitleja Narva,Võitleja Narva,14,1,3,10,14,58,5,https://en.wikipedia.org/wiki/1936_Estonian_Football_Championship
+1936,Liga,,1,Estonia (Tallinn),Estonia Tallinn,14,11,1,2,60,15,23,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,2,Sport (Tallinn),Tallinna Sport,14,7,4,3,36,19,18,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,3,Puhkekodu (Tallinn),Puhkekodu Tallinn,14,7,3,4,34,21,17,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,4,Tervis (Pärnu),SS Tervis Pärnu,14,6,3,5,34,49,15,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,5,Kalev (Tallinn),ESS Kalev Tallinn,14,7,0,7,28,27,14,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,6,Esta (Tallinn),Esta Tallinn,14,4,3,7,23,25,11,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,7,TJK (Tallinn),Tallinna JK,14,4,1,9,19,34,9,https://www.rsssf.org/tablese/esthist.html
+1936,Liga,,8,Võitleja (Narva),Võitleja Narva,14,1,3,10,14,58,5,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,1,JS Estonia Tallinn,Estonia Tallinn,14,10,2,2,51,17,22,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,2,SÜ Esta Tallinn,Esta Tallinn,14,8,3,3,32,22,19,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,3,ESS Kalev Tallinn,ESS Kalev Tallinn,14,8,2,4,43,26,18,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,4,VS Sport Tallinn,Tallinna Sport,14,8,1,5,48,25,17,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,5,Narva THK,Narva THK,14,4,3,7,30,44,11,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,6,SS Tervis Pärnu,SS Tervis Pärnu,14,4,1,9,29,54,9,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,7,ÜENÜTO,ÜENÜTO Tallinn,14,4,0,10,26,50,8,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,8,VVS Puhkekodu Tallinn,Puhkekodu Tallinn,14,3,2,9,18,39,8,https://en.wikipedia.org/wiki/1937–38_Estonian_Football_Championship
+1937/38,Liga,,1,Estonia (Tallinn),Estonia Tallinn,14,10,2,2,51,17,22,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,2,Esta (Tallinn),Esta Tallinn,14,8,3,3,32,22,19,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,3,Kalev (Tallinn),ESS Kalev Tallinn,14,8,2,4,43,26,18,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,4,Sport (Tallinn),Tallinna Sport,14,8,1,5,48,25,17,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,5,NTHK (Narva),Narva THK,14,4,3,7,30,44,11,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,6,Tervis (Pärnu),SS Tervis Pärnu,14,4,1,9,29,54,9,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,7,ÜENÜTO (Tallinn),ÜENÜTO Tallinn,14,4,0,10,26,50,8,https://www.rsssf.org/tablese/esthist.html
+1937/38,Liga,,8,Puhkekodu (Tallinn),Puhkekodu Tallinn,14,3,2,9,18,39,8,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,1,JS Estonia Tallinn,Estonia Tallinn,14,11,1,2,40,11,23,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,2,Tallinna Jalgpalliklubi,Tallinna JK,14,7,3,4,43,26,17,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,3,VS Sport Tallinn,Tallinna Sport,14,7,1,6,35,26,15,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,4,SÜ Esta Tallinn,Esta Tallinn,14,5,5,4,25,21,15,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,5,ESS Kalev Tallinn,ESS Kalev Tallinn,14,5,4,5,27,23,14,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,6,PK Olümpia Tartu,Tartu Olümpia,14,7,0,7,22,36,14,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,7,SS Tervis Pärnu,SS Tervis Pärnu,14,4,1,9,21,42,9,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,8,Narva THK,Narva THK,14,2,1,11,18,46,5,https://en.wikipedia.org/wiki/1938–39_Estonian_Football_Championship
+1938/39,Liga,,1,Estonia (Tallinn),Estonia Tallinn,14,11,1,2,40,11,23,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,2,TJK (Tallinn),Tallinna JK,14,7,3,4,36,26,17,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,3,Sport (Tallinn),Tallinna Sport,14,7,1,6,35,26,15,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,4,Esta (Tallinn),Esta Tallinn,14,5,5,4,25,21,15,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,5,Kalev (Tallinn),ESS Kalev Tallinn,14,5,4,5,27,23,14,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,6,Olümpia (Tartu),Tartu Olümpia,14,7,0,7,22,36,14,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,7,Tervis (Pärnu),SS Tervis Pärnu,14,4,1,9,21,35,9,https://www.rsssf.org/tablese/esthist.html
+1938/39,Liga,,8,NHTK (Narva),Narva THK,14,2,1,12,18,46,5,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,1,PK Olümpia Tartu,Tartu Olümpia,14,9,4,1,39,14,22,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,2,JS Estonia Tallinn,Estonia Tallinn,14,9,3,2,36,16,21,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,3,SÜ Esta Tallinn,Esta Tallinn,14,8,0,6,28,25,16,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,4,VS Sport Tallinn,Tallinna Sport,14,5,4,5,34,23,14,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,5,ESS Kalev Tallinn,ESS Kalev Tallinn,14,5,4,5,18,21,14,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,6,Tallinna Jalgpalliklubi,Tallinna JK,14,5,2,7,26,32,12,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,7,ÜENÜTO,ÜENÜTO Tallinn,14,3,2,9,22,38,8,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,8,SS Kalev Pärnu,SS Kalev Pärnu,14,1,3,10,18,52,5,https://en.wikipedia.org/wiki/1939–40_Estonian_Football_Championship
+1939/40,Liga,,1,Olümpia (Tartu),Tartu Olümpia,14,9,4,1,39,14,22,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,2,Estonia (Tallinn),Estonia Tallinn,14,9,3,2,36,16,21,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,3,Esta (Tallinn),Esta Tallinn,14,8,0,6,28,25,16,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,4,Sport (Tallinn),Tallinna Sport,14,5,4,5,34,23,14,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,5,Kalev (Tallinn),ESS Kalev Tallinn,14,5,4,5,18,21,14,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,6,TJK (Tallinn),Tallinna JK,14,4,3,7,26,32,11,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,7,ÜENÜTO (Tallinn),ÜENÜTO Tallinn,14,3,3,8,22,38,9,https://www.rsssf.org/tablese/esthist.html
+1939/40,Liga,,8,Kalev (Pärnu),SS Kalev Pärnu,14,1,3,10,18,52,5,https://www.rsssf.org/tablese/esthist.html
+1992,Primeira fase,Oeste,1,Norma,Norma Tallinn,6,6,0,0,29,3,12,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,2,TVMV,TVMK,6,4,1,1,21,6,9,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,3,Vigri,Vigri Tallinn,6,4,0,2,16,14,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,4,Pärnu,Pärnu JK,6,2,2,2,10,12,6,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,5,Dünamo,Tallinna Dünamo,6,2,1,3,7,12,5,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,6,Viljandi,Viljandi Tulevik,6,0,1,5,6,23,1,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,7,Merkuur,Tartu Merkuur,6,0,1,5,5,24,1,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Oeste,1,Norma Tallinn,Norma Tallinn,6,6,0,0,29,3,12,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Oeste,2,YVMV Tallinn,TVMK,6,4,1,1,21,6,9,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Oeste,3,Vigri Tallinn,Vigri Tallinn,6,4,0,2,16,14,8,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Oeste,4,Pärnu JK,Pärnu JK,6,2,2,2,10,12,6,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Oeste,5,JK Dünamo Tallinn,Tallinna Dünamo,6,2,1,3,7,12,5,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Oeste,6,Viljandi JK,Viljandi Tulevik,6,0,1,5,6,23,1,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Oeste,7,Merkuur Tartu,Tartu Merkuur,6,0,1,5,5,24,1,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,1,Flora,Flora (Tallinn),6,5,1,0,36,4,11,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,2,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,6,3,3,0,18,8,9,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,3,Tartu Kalev,Tartu DAG,6,3,2,1,22,14,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,4,Narva Trans,Narva Trans,6,3,2,1,14,9,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,5,Sillamäe Kalev,Sillamäe Kalev,6,1,1,4,4,10,3,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,6,Kohtla-Järve Keemik,Kohtla-Järve Keemik,6,1,1,4,5,13,3,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,7,Maardu,FK Maardu,6,0,0,6,3,44,0,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Primeira fase,Leste,1,FC Flora Tallinn,Flora (Tallinn),6,5,1,0,36,4,11,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,2,EP Jõhvi,Eesti Põlevkivi Jõhvi,6,3,3,0,18,8,9,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,3,Kalev Tartu,Tartu DAG,6,3,2,1,22,14,8,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,4,Trans Narva,Narva Trans,6,3,2,1,14,9,8,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,5,Kalev Sillamäe,Sillamäe Kalev,6,1,1,4,4,10,3,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,6,Keemik Kohtla-Järve,Kohtla-Järve Keemik,6,1,1,4,5,13,3,https://www.rsssf.org/tablese/est92.html
+1992,Primeira fase,Leste,7,FK Maardu,FK Maardu,6,0,0,6,3,44,0,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,1,Norma,Norma Tallinn,7,5,2,0,22,4,12,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,2,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,7,3,4,0,23,14,10,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,3,TVMV,TVMK,7,3,2,2,23,13,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,4,Flora,Flora (Tallinn),7,3,2,2,17,9,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,5,Vigri,Vigri Tallinn,7,3,0,4,9,16,6,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,6,Tartu Kalev,Tartu DAG,7,1,3,3,11,18,5,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,7,Narva Trans,Narva Trans,7,1,2,4,9,28,4,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,8,Pärnu,Pärnu JK,7,1,1,5,10,22,3,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo do título,,1,Norma Tallinn,Norma Tallinn,7,5,2,0,22,4,12,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,2,EP Jõhvi,Eesti Põlevkivi Jõhvi,7,3,4,0,23,14,10,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,3,TVMV Tallinn,TVMK,7,3,2,2,23,13,8,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,4,FC Flora Tallinn,Flora (Tallinn),7,3,2,2,17,9,8,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,5,Vigri Tallinn,Vigri Tallinn,7,3,0,4,9,16,6,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,6,Kalev Tartu,Tartu DAG,7,1,3,3,11,18,5,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,7,Trans Narva,Narva Trans,7,1,2,4,9,28,4,https://www.rsssf.org/tablese/est92.html
+1992,Grupo do título,,8,Pärnu JK,Pärnu JK,7,1,1,5,10,22,3,https://www.rsssf.org/tablese/est92.html
+1992,Grupo de rebaixamento,,1,Dünamo,Tallinna Dünamo,5,4,0,1,14,5,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo de rebaixamento,,2,Kohtla-Järve Keemik,Kohtla-Järve Keemik,5,3,2,0,10,4,8,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo de rebaixamento,,3,Sillamäe Kalev,Sillamäe Kalev,5,2,2,1,8,8,6,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo de rebaixamento,,4,Merkuur,Tartu Merkuur,5,1,2,2,8,7,4,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo de rebaixamento,,5,Viljandi,Viljandi Tulevik,5,1,2,2,11,11,4,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo de rebaixamento,,6,Maardu,FK Maardu,5,0,0,5,4,20,0,https://en.wikipedia.org/wiki/1992_Meistriliiga
+1992,Grupo de rebaixamento,,1,JK Dünamo Tallinn,Tallinna Dünamo,5,4,0,1,14,5,8,https://www.rsssf.org/tablese/est92.html
+1992,Grupo de rebaixamento,,2,Keemik Kohtla-Järve,Kohtla-Järve Keemik,5,3,2,0,10,4,8,https://www.rsssf.org/tablese/est92.html
+1992,Grupo de rebaixamento,,3,Kalev Sillamäe,Sillamäe Kalev,5,2,2,1,8,8,6,https://www.rsssf.org/tablese/est92.html
+1992,Grupo de rebaixamento,,4,Merkuur Tartu,Tartu Merkuur,5,1,2,2,8,7,4,https://www.rsssf.org/tablese/est92.html
+1992,Grupo de rebaixamento,,5,Viljandi JK,Viljandi Tulevik,5,1,2,2,11,11,4,https://www.rsssf.org/tablese/est92.html
+1992,Grupo de rebaixamento,,6,FK Maardu,FK Maardu,5,0,0,5,4,20,0,https://www.rsssf.org/tablese/est92.html
+1992/93,Liga,,1,Norma,Norma Tallinn,22,20,2,0,102,16,42,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,2,Flora,Flora (Tallinn),22,15,4,3,63,13,34,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,3,Nikol,TVMK,22,15,3,4,58,17,33,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,4,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,22,13,6,3,53,20,32,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,5,Vigri,Vigri Tallinn,22,10,7,5,61,33,27,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,6,Narva Trans,Narva Trans,22,11,2,9,51,34,24,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,7,Kohtla-Järve Keemik,Kohtla-Järve Keemik,22,7,4,11,30,56,18,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,8,EsDAG,Tartu DAG,22,5,3,14,30,75,13,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,9,Dünamo,Tallinna Dünamo,22,4,5,13,24,50,13,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,10,Merkuur,Tartu Merkuur,22,4,4,14,17,63,12,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,11,Sillamäe Kalev,Sillamäe Kalev,22,4,1,17,17,65,9,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,12,Tulevik,Viljandi Tulevik,22,3,1,18,24,88,7,https://en.wikipedia.org/wiki/1992–93_Meistriliiga
+1992/93,Liga,,1,Norma Tallinn,Norma Tallinn,22,20,2,0,102,16,42,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,2,FC Flora Tallinn,Flora (Tallinn),22,15,4,3,63,13,34,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,3,Nikol Tallinn,TVMK,22,15,3,4,58,17,33,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,4,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,22,13,6,3,53,20,32,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,5,Vigri Tallinn,Vigri Tallinn,22,10,7,5,61,33,27,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,6,Trans Narva,Narva Trans,22,11,2,9,51,34,24,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,7,Keemik Kohtla-Järve,Kohtla-Järve Keemik,22,7,4,11,30,56,18,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,8,Esdag Tartu,Tartu DAG,22,5,3,14,30,75,13,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,9,JK Dünamo Tallinn,Tallinna Dünamo,22,4,5,13,24,50,13,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,10,Merkuur Tartu,Tartu Merkuur,22,4,4,14,17,63,12,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,11,Kalev Sillamäe,Sillamäe Kalev,22,4,1,17,17,65,9,https://www.rsssf.org/tablese/est93.html
+1992/93,Liga,,12,JK Tulevik Viljandi,Viljandi Tulevik,22,3,1,18,24,88,7,https://www.rsssf.org/tablese/est93.html
+1993/94,Liga,,1,Flora,Flora (Tallinn),22,15,6,1,61,9,36,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,2,Norma,Norma Tallinn,22,17,2,3,69,11,36,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,3,Nikol,TVMK,22,15,3,4,49,19,33,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,4,Narva Trans,Narva Trans,22,12,6,4,50,16,30,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,5,Tallinna Sadam,Tallinna Sadam,22,11,3,8,38,26,25,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,6,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,22,9,6,7,39,16,24,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,7,EsDAG,Tartu DAG,22,6,2,14,22,59,14,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,8,Tervis,Pärnu Tervis,22,5,2,15,18,47,12,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,9,Dünamo,Tallinna Dünamo,22,5,2,15,25,54,12,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,10,Merkuur,Tartu Merkuur,22,2,1,19,12,101,5,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,11,Sillamäe Kalev,Sillamäe Kalev,22,1,1,20,11,97,3,https://en.wikipedia.org/wiki/1993–94_Meistriliiga
+1993/94,Liga,,1,FC Norma Tallinn,Norma Tallinn,22,17,2,3,69,11,36,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,2,FC Flora Tallinn,Flora (Tallinn),22,15,6,1,61,9,36,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,3,Nikol/Marlekor Tallinn,TVMK,22,15,3,4,49,19,33,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,4,Trans Narva,Narva Trans,22,12,6,4,50,16,30,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,5,Tallinna Sadam,Tallinna Sadam,22,11,3,8,38,26,25,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,6,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,22,9,6,7,39,16,24,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,7,Esdag Tartu,Tartu DAG,22,6,2,14,22,59,14,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,8,JK Tervis Pärnu,Pärnu Tervis,22,5,2,15,18,47,12,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,9,JK Dünamo Tallinn,Tallinna Dünamo,22,5,2,15,25,54,12,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,10,Merkuur Tartu,Tartu Merkuur,22,2,1,19,12,101,5,https://www.rsssf.org/tablese/est94.html
+1993/94,Liga,,11,Kalev Sillamäe,Sillamäe Kalev,22,1,1,20,11,97,3,https://www.rsssf.org/tablese/est94.html
+1994/95,Fase regular,,1,Flora,Flora (Tallinn),14,10,4,0,32,4,34,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,2,Lantana-Marlekor,Lantana Tallinn,14,10,3,1,44,7,33,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,3,Narva Trans,Narva Trans,14,7,5,2,23,9,26,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,4,Tallinna Sadam,Tallinna Sadam,14,7,4,3,29,11,25,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,5,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,5,3,6,25,16,18,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,6,Norma,Norma Tallinn,14,3,1,10,9,51,10,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,7,PJK Kalev,Pärnu JK,14,2,1,11,12,35,7,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,8,DAG,Tartu DAG,14,1,1,12,6,47,4,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Fase regular,,1,FC Flora Tallinn,Flora (Tallinn),14,10,4,0,32,4,34,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,2,FC Lantana/Marlekor Tallinn,Lantana Tallinn,14,10,3,1,44,7,31,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,3,Trans Narva,Narva Trans,14,7,5,2,23,9,26,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,4,Tallinna Sadam,Tallinna Sadam,14,7,4,3,29,11,25,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,5,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,5,3,6,25,16,18,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,6,FC Norma Tallinn,Norma Tallinn,14,3,1,10,9,51,10,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,7,JK/Kalev Pärnu,Pärnu JK,14,2,1,11,12,35,7,https://www.rsssf.org/tablese/est95.html
+1994/95,Fase regular,,8,DAG Tartu,Tartu DAG,14,1,1,12,6,47,4,https://www.rsssf.org/tablese/est95.html
+1994/95,Grupo do título,,1,Flora,Flora (Tallinn),10,7,3,0,27,6,41,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Grupo do título,,2,Lantana-Marlekor,Lantana Tallinn,10,7,2,1,26,9,40,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Grupo do título,,3,Narva Trans,Narva Trans,10,4,1,5,9,15,26,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Grupo do título,,4,Tallinna Sadam,Tallinna Sadam,10,4,0,6,11,14,25,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Grupo do título,,5,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,10,4,0,6,17,24,21,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Grupo do título,,6,Norma,Norma Tallinn,10,1,0,9,6,28,8,https://en.wikipedia.org/wiki/1994–95_Meistriliiga
+1994/95,Grupo do título,,1,FC Flora Tallinn,Flora (Tallinn),10,7,3,0,27,6,41,https://www.rsssf.org/tablese/est95.html
+1994/95,Grupo do título,,2,FC Lantana/Marlekor Tallinn,Lantana Tallinn,10,7,2,1,26,9,40,https://www.rsssf.org/tablese/est95.html
+1994/95,Grupo do título,,3,Trans Narva,Narva Trans,10,4,1,5,9,15,26,https://www.rsssf.org/tablese/est95.html
+1994/95,Grupo do título,,4,Tallinna Sadam,Tallinna Sadam,10,4,0,6,11,14,25,https://www.rsssf.org/tablese/est95.html
+1994/95,Grupo do título,,5,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,10,4,0,6,17,24,21,https://www.rsssf.org/tablese/est95.html
+1994/95,Grupo do título,,6,FC Norma Tallinn,Norma Tallinn,10,1,0,9,6,28,8,https://www.rsssf.org/tablese/est95.html
+1995/96,Fase regular,,1,Lantana,Lantana Tallinn,14,10,3,1,37,8,33,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,2,Narva Trans,Narva Trans,14,6,4,4,22,16,22,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,3,Flora,Flora (Tallinn),14,6,4,4,37,19,22,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,4,Tallinna Sadam,Tallinna Sadam,14,6,3,5,23,16,21,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,5,Tevalte-Marlekor,TVMK,14,6,2,6,20,19,20,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,6,Tervis,Pärnu Tervis,14,5,2,7,25,29,17,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,3,8,3,13,17,17,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,8,PJK Kalev,Pärnu JK,14,0,2,12,8,61,2,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Fase regular,,1,FC Lantana Tallinn,Lantana Tallinn,14,10,3,1,37,8,33,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,2,Trans Narva,Narva Trans,14,6,4,4,22,16,22,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,3,FC Flora Tallinn,Flora (Tallinn),14,6,4,4,37,19,22,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,4,Tallinna Sadam,Tallinna Sadam,14,6,3,5,23,16,21,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,5,FC Tevalte/Marlekor Tallinn,TVMK,14,6,2,6,20,19,20,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,6,JK Tervis Pärnu,Pärnu Tervis,14,5,2,7,25,29,17,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,3,8,3,13,17,17,https://www.rsssf.org/tablese/est96.html
+1995/96,Fase regular,,8,Pärnu JK,Pärnu JK,14,0,2,12,8,61,2,https://www.rsssf.org/tablese/est96.html
+1995/96,Grupo do título,,1,Lantana,Lantana Tallinn,10,6,2,2,21,7,37,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Grupo do título,,2,Flora,Flora (Tallinn),10,6,2,2,14,3,31,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Grupo do título,,3,Tevalte-Marlekor,TVMK,10,7,0,3,13,10,31,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Grupo do título,,4,Tallinna Sadam,Tallinna Sadam,10,4,1,5,17,19,24,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Grupo do título,,5,Narva Trans,Narva Trans,10,2,2,6,11,16,19,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Grupo do título,,6,Tervis,Pärnu Tervis,10,1,1,8,7,28,13,https://en.wikipedia.org/wiki/1995–96_Meistriliiga
+1995/96,Grupo do título,,1,FC Lantana Tallinn,Lantana Tallinn,10,6,2,2,21,7,37,https://www.rsssf.org/tablese/est96.html
+1995/96,Grupo do título,,2,FC Flora Tallinn,Flora (Tallinn),10,6,2,2,14,3,31,https://www.rsssf.org/tablese/est96.html
+1995/96,Grupo do título,,3,FC Tevalte/Marlekor Tallinn,TVMK,10,7,0,3,13,10,31,https://www.rsssf.org/tablese/est96.html
+1995/96,Grupo do título,,4,Tallinna Sadam,Tallinna Sadam,10,4,1,5,17,19,24,https://www.rsssf.org/tablese/est96.html
+1995/96,Grupo do título,,5,Trans Narva,Narva Trans,10,2,2,6,11,16,19,https://www.rsssf.org/tablese/est96.html
+1995/96,Grupo do título,,6,JK Tervis Pärnu,Pärnu Tervis,10,1,1,8,7,28,13,https://www.rsssf.org/tablese/est96.html
+1996/97,Fase regular,,1,Lantana,Lantana Tallinn,14,11,2,1,30,9,35,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,2,Flora,Flora (Tallinn),14,9,2,3,27,9,29,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,3,Marlekor,TVMK,14,6,4,4,20,17,22,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,4,Lelle,Pärnu Tervis,14,5,6,3,20,16,21,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,5,Narva Trans,Narva Trans,14,5,5,4,20,19,20,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,6,Tallinna Sadam,Tallinna Sadam,14,5,1,8,24,26,16,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,4,1,9,10,20,13,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,8,Vall,Vall Tallinn,14,0,1,13,9,44,1,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Fase regular,,1,FC Lantana Tallinn,Lantana Tallinn,14,11,2,1,30,9,35,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,2,FC Flora Tallinn,Flora (Tallinn),14,9,2,3,27,9,29,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,3,FC Marlekor Tallinn,TVMK,14,6,4,4,20,17,22,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,4,Lelle SK,Pärnu Tervis,14,5,6,3,20,16,21,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,5,Trans Narva,Narva Trans,14,5,5,4,20,19,20,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,6,Tallinna Sadam,Tallinna Sadam,14,5,1,8,24,26,16,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,4,1,9,10,20,13,https://www.rsssf.org/tablese/est97.html
+1996/97,Fase regular,,8,JK Vall Tallinn,Vall Tallinn,14,0,1,13,9,44,1,https://www.rsssf.org/tablese/est97.html
+1996/97,Grupo do título,,1,Lantana,Lantana Tallinn,10,7,2,1,22,6,41,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Grupo do título,,2,Flora,Flora (Tallinn),10,7,2,1,25,7,38,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Grupo do título,,3,Tallinna Sadam,Tallinna Sadam,10,5,1,4,13,9,24,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Grupo do título,,4,Lelle,Pärnu Tervis,10,3,0,7,6,21,20,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Grupo do título,,5,Marlekor,TVMK,10,2,2,6,7,19,19,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Grupo do título,,6,Narva Trans,Narva Trans,10,2,1,7,8,19,17,https://en.wikipedia.org/wiki/1996–97_Meistriliiga
+1996/97,Grupo do título,,1,FC Lantana Tallinn,Lantana Tallinn,10,7,2,1,22,6,41,https://www.rsssf.org/tablese/est97.html
+1996/97,Grupo do título,,2,FC Flora Tallinn,Flora (Tallinn),10,7,2,1,25,7,38,https://www.rsssf.org/tablese/est97.html
+1996/97,Grupo do título,,3,Tallinna Sadam,Tallinna Sadam,10,5,1,4,13,9,24,https://www.rsssf.org/tablese/est97.html
+1996/97,Grupo do título,,4,Lelle SK,Pärnu Tervis,10,3,0,7,6,21,20,https://www.rsssf.org/tablese/est97.html
+1996/97,Grupo do título,,5,FC Marlekor Tallinn,TVMK,10,2,2,6,7,19,19,https://www.rsssf.org/tablese/est97.html
+1996/97,Grupo do título,,6,Trans Narva,Narva Trans,10,2,1,7,8,19,17,https://www.rsssf.org/tablese/est97.html
+1997/98,Fase regular,,1,Flora,Flora (Tallinn),14,12,1,1,39,6,37,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,2,Tallinna Sadam,Tallinna Sadam,14,9,4,1,42,15,31,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,3,Tulevik,Viljandi Tulevik,14,6,2,6,21,20,20,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,4,Lantana,Lantana Tallinn,14,5,4,5,20,17,19,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,5,Narva Trans,Narva Trans,14,4,3,7,13,26,15,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,6,TVMK,TVMK,14,4,2,8,13,29,14,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,2,5,7,11,23,11,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,8,Lelle,Lelle,14,3,1,10,11,34,10,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Fase regular,,1,FC Flora Tallinn,Flora (Tallinn),14,12,1,1,39,6,37,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,2,Tallina Sadam,Tallinna Sadam,14,9,4,1,42,15,31,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,3,JK Tulevik Viljandi,Viljandi Tulevik,14,6,2,6,21,20,20,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,4,FC Lantana Tallinn,Lantana Tallinn,14,5,4,5,20,17,19,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,5,Trans Narva,Narva Trans,14,4,3,7,13,26,15,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,6,Tallina VMK,TVMK,14,4,2,8,13,29,14,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,7,Jõhvi EP,Eesti Põlevkivi Jõhvi,14,2,5,7,11,23,11,https://www.rsssf.org/tablese/est98.html
+1997/98,Fase regular,,8,Lelle SK,Lelle,14,3,1,10,11,34,10,https://www.rsssf.org/tablese/est98.html
+1997/98,Grupo do título,,1,Flora,Flora (Tallinn),10,7,2,1,34,10,42,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Grupo do título,,2,Tallinna Sadam,Tallinna Sadam,10,5,1,4,26,22,32,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Grupo do título,,3,Lantana,Lantana Tallinn,10,4,3,3,13,9,25,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Grupo do título,,4,Narva Trans,Narva Trans,10,5,1,4,14,19,24,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Grupo do título,,5,Tulevik,Viljandi Tulevik,10,2,3,5,11,15,19,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Grupo do título,,6,TVMK,TVMK,10,2,0,8,4,23,13,https://en.wikipedia.org/wiki/1997–98_Meistriliiga
+1997/98,Grupo do título,,1,FC Flora Tallinn,Flora (Tallinn),10,7,2,1,34,10,42,https://www.rsssf.org/tablese/est98.html
+1997/98,Grupo do título,,2,Tallina Sadam,Tallinna Sadam,10,5,1,4,26,22,32,https://www.rsssf.org/tablese/est98.html
+1997/98,Grupo do título,,3,FC Lantana Tallinn,Lantana Tallinn,10,4,3,3,17,17,25,https://www.rsssf.org/tablese/est98.html
+1997/98,Grupo do título,,4,Trans Narva,Narva Trans,10,5,1,4,14,19,24,https://www.rsssf.org/tablese/est98.html
+1997/98,Grupo do título,,5,JK Tulevik Viljandi,Viljandi Tulevik,10,2,3,5,11,15,19,https://www.rsssf.org/tablese/est98.html
+1997/98,Grupo do título,,6,Tallina VMK,TVMK,10,2,0,8,4,23,13,https://www.rsssf.org/tablese/est98.html
+1998,Liga,,1,Flora,Flora (Tallinn),14,11,2,1,46,14,35,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,2,Tallinna Sadam,Tallinna Sadam,14,11,1,2,48,10,34,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,3,Lantana,Lantana Tallinn,14,7,4,3,27,20,25,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,4,Narva Trans,Narva Trans,14,6,5,3,28,20,23,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,5,Tulevik,Viljandi Tulevik,14,5,3,6,15,25,18,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,6,TVMK,TVMK,14,3,4,7,15,27,13,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,2,0,12,10,44,6,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,8,Lelle,Lelle,14,0,3,11,10,39,3,https://en.wikipedia.org/wiki/1998_Meistriliiga
+1998,Liga,,1,FC Flora Tallinn,Flora (Tallinn),14,11,2,1,46,14,35,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,2,Tallina Sadam,Tallinna Sadam,14,11,1,2,48,10,34,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,3,FC Lantana Tallinn,Lantana Tallinn,14,7,4,3,27,20,25,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,4,Trans Narva,Narva Trans,14,6,5,3,28,20,23,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,5,JK Tulevik Viljandi,Viljandi Tulevik,14,5,3,6,15,25,18,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,6,Tallina VMK,TVMK,14,3,4,7,15,27,13,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,7,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,14,2,0,12,10,44,6,https://www.rsssf.org/tablese/est98b.html
+1998,Liga,,8,Lelle SK,Lelle,14,0,3,11,10,39,3,https://www.rsssf.org/tablese/est98b.html
+1999,Liga,,1,Levadia,Levadia Tallinn,28,23,4,1,77,12,73,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,2,Tulevik,Viljandi Tulevik,28,16,5,7,57,34,53,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,3,Flora,Flora (Tallinn),28,13,8,7,60,33,47,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,4,Narva Trans,Narva Trans,28,11,7,10,40,28,40,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,5,TVMK,TVMK,28,7,9,12,16,33,30,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,6,Lantana,Lantana Tallinn,28,6,9,13,31,52,27,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,7,Lelle,Lelle,28,5,9,14,25,45,24,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,8,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,28,2,7,19,12,81,13,https://en.wikipedia.org/wiki/1999_Meistriliiga
+1999,Liga,,1,FC Levadia Maardu,Levadia Tallinn,28,23,4,1,77,12,73,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,2,JK Tulevik Viljandi,Viljandi Tulevik,28,16,5,7,57,34,53,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,3,FC Flora Tallinn,Flora (Tallinn),28,13,8,7,60,33,47,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,4,JK Trans Narva,Narva Trans,28,11,7,10,40,28,40,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,5,TVMK Tallinn,TVMK,28,7,9,12,16,33,30,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,6,FC Lantana Tallinn,Lantana Tallinn,28,6,9,13,31,52,27,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,7,Lelle SK,Lelle,28,5,9,14,25,45,24,https://www.rsssf.org/tablese/est99.html
+1999,Liga,,8,Eesti Põlevkivi Jõhvi,Eesti Põlevkivi Jõhvi,28,2,7,19,12,81,13,https://www.rsssf.org/tablese/est99.html
+2000,Liga,,1,Levadia,Levadia Tallinn,28,23,5,0,88,20,74,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,2,Flora,Flora (Tallinn),28,16,7,5,51,25,55,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,3,TVMK,TVMK,28,14,6,8,54,29,48,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,4,Tulevik,Viljandi Tulevik,28,12,9,7,45,34,45,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,5,Narva Trans,Narva Trans,28,12,7,9,64,40,43,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,6,Lootus,Kohtla-Järve Lootus,28,6,4,18,26,54,22,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,7,Kuressaare,Kuressaare,28,5,4,19,25,68,19,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,8,Valga,Valga,28,2,2,24,11,94,8,https://en.wikipedia.org/wiki/2000_Meistriliiga
+2000,Liga,,1,FC Levadia Maardu,Levadia Tallinn,28,23,5,0,88,20,74,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,2,FC Flora Tallinn,Flora (Tallinn),28,16,7,5,51,25,55,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,3,Tallinna VMK,TVMK,28,14,6,8,54,29,48,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,4,JK Tulevik Viljandi,Viljandi Tulevik,28,12,9,7,45,34,45,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,5,JK Trans Narva,Narva Trans,28,12,7,9,64,40,43,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,6,FC Lootus Kohtla-Järve,Kohtla-Järve Lootus,28,6,4,18,26,54,22,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,7,FC Kuressaare,Kuressaare,28,5,4,19,25,68,19,https://www.rsssf.org/tablese/est00.html
+2000,Liga,,8,FC Valga,Valga,28,2,2,24,11,94,8,https://www.rsssf.org/tablese/est00.html
+2001,Liga,,1,Flora,Flora (Tallinn),28,21,5,2,62,18,68,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,2,TVMK,TVMK,28,16,8,4,77,30,56,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,3,Maardu Levadia,Levadia Tallinn,28,16,7,5,72,35,55,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,4,Narva Trans,Narva Trans,28,16,3,9,79,35,51,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,5,Tulevik,Viljandi Tulevik,28,11,6,11,41,37,39,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,6,Tallinna Levadia,Levadia II,28,6,5,17,30,78,23,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,7,Lootus,Kohtla-Järve Lootus,28,4,5,19,21,53,17,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,8,Kuressaare,Kuressaare,28,2,1,25,18,114,7,https://en.wikipedia.org/wiki/2001_Meistriliiga
+2001,Liga,,1,FC Flora Tallinn,Flora (Tallinn),28,21,5,2,62,18,68,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,2,Tallinna VMK,TVMK,28,16,8,4,77,30,56,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,3,FC Levadia Maardu,Levadia Tallinn,28,15,7,5,72,35,55,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,4,JK Trans Narva,Narva Trans,28,16,3,9,79,35,51,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,5,JK Tulevik Viljandi,Viljandi Tulevik,28,11,6,11,41,37,39,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,6,FC Levadia Tallinn,Levadia II,28,6,5,17,30,78,23,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,7,FC Lootus Kohtla-Järve,Kohtla-Järve Lootus,28,4,5,19,21,53,17,https://www.rsssf.org/tablese/est01.html
+2001,Liga,,8,FC Kuressaare,Kuressaare,28,2,1,25,18,114,7,https://www.rsssf.org/tablese/est01.html
+2002,Liga,,1,Flora,Flora (Tallinn),28,20,4,4,79,25,64,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,2,Maardu Levadia,Levadia Tallinn,28,18,8,2,70,25,62,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,3,TVMK,TVMK,28,16,5,7,90,35,53,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,4,Narva Trans,Narva Trans,28,14,5,9,54,49,47,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,5,Tulevik,Viljandi Tulevik,28,10,6,12,51,52,36,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,6,Tallinna Levadia,Levadia II,28,6,5,17,32,70,23,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,7,Lootus,Kohtla-Järve Lootus,28,5,6,17,24,67,21,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,8,Levadia Pärnu,Pärnu Linnameeskond,28,1,5,22,19,96,8,https://en.wikipedia.org/wiki/2002_Meistriliiga
+2002,Liga,,1,FC Flora Tallinn,Flora (Tallinn),28,20,4,4,79,25,64,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,2,FC Levadia Maardu,Levadia Tallinn,28,18,8,2,70,25,62,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,3,FC TVMK Tallinn,TVMK,28,16,5,7,90,35,53,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,4,JK Narva Trans,Narva Trans,28,14,5,9,54,49,47,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,5,JK Viljandi Tulevik,Viljandi Tulevik,28,10,6,12,51,52,36,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,6,FC Levadia Tallinn,Levadia II,28,6,5,17,32,70,23,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,7,FC Lootus Kohtla-Järve,Kohtla-Järve Lootus,28,5,6,17,24,67,21,https://www.rsssf.org/tablese/est02.html
+2002,Liga,,8,FC Levadia Pärnu,Pärnu Linnameeskond,28,1,5,22,19,96,8,https://www.rsssf.org/tablese/est02.html
+2003,Liga,,1,Flora,Flora (Tallinn),28,24,4,0,105,21,76,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,2,TVMK,TVMK,28,20,5,3,82,26,65,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,3,Levadia Maardu,Levadia Tallinn,28,15,4,9,54,30,49,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,4,Narva Trans,Narva Trans,28,14,5,9,58,43,47,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,5,Tulevik,Viljandi Tulevik,28,8,6,14,44,56,30,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,6,Levadia Tallinn,Levadia II,28,8,4,16,44,63,28,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,7,Valga,Valga,28,3,8,17,25,63,17,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,8,Kuressaare,Kuressaare,28,1,2,25,11,121,5,https://en.wikipedia.org/wiki/2003_Meistriliiga
+2003,Liga,,1,FC Flora Tallinn,Flora (Tallinn),28,24,4,0,105,21,76,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,2,FC TVMK Tallinn,TVMK,28,20,5,3,82,26,65,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,3,FC Levadia Maardu,Levadia Tallinn,28,15,4,9,54,30,49,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,4,JK Narva Trans,Narva Trans,28,14,5,9,58,43,47,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,5,JK Viljandi Tulevik,Viljandi Tulevik,28,8,6,14,44,56,30,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,6,FC Levadia Tallinn,Levadia II,28,8,4,16,44,63,28,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,7,FC Valga,Valga,28,3,8,17,25,63,17,https://www.rsssf.org/tablese/est03.html
+2003,Liga,,8,FC Kuressaare,Kuressaare,28,1,2,25,11,121,5,https://www.rsssf.org/tablese/est03.html
+2004,Liga,,1,Levadia,Levadia Tallinn,28,21,6,1,82,14,69,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,2,TVMK,TVMK,28,19,6,3,89,29,63,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,3,Flora,Flora (Tallinn),28,18,4,6,83,25,58,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,4,Narva Trans,Narva Trans,28,15,2,11,43,39,47,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,5,Merkuur,Tartu Merkuur,28,10,5,13,47,58,35,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,6,Tulevik,Viljandi Tulevik,28,6,7,15,30,53,25,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,7,Valga,Valga,28,5,2,21,30,80,17,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,8,Alutaguse Lootus,Kohtla-Järve Lootus,28,1,2,25,11,117,5,https://en.wikipedia.org/wiki/2004_Meistriliiga
+2004,Liga,,1,FC Levadia Tallinn,Levadia Tallinn,28,21,6,1,82,14,69,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,2,FC TVMK Tallinn,TVMK,28,19,6,3,89,29,63,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,3,FC Flora Tallinn,Flora (Tallinn),28,18,4,6,83,25,58,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,4,JK Narva Trans,Narva Trans,28,15,2,11,43,39,47,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,5,JK Merkuur Tartu,Tartu Merkuur,28,10,5,13,47,58,35,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,6,JK Viljandi Tulevik,Viljandi Tulevik,28,6,7,15,30,53,25,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,7,FC Valga,Valga,28,5,2,21,30,80,17,https://www.rsssf.org/tablese/est04.html
+2004,Liga,,8,FC Lootus Alutaguse,Kohtla-Järve Lootus,28,1,2,25,11,117,5,https://www.rsssf.org/tablese/est04.html
+2005,Liga,,1,TVMK,TVMK,36,30,5,1,138,21,95,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,2,Levadia,Levadia Tallinn,36,28,5,3,97,25,89,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,3,Narva Trans,Narva Trans,36,23,6,7,99,34,75,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,4,Flora,Flora (Tallinn),36,21,6,9,81,36,69,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,5,Tulevik,Viljandi Tulevik,36,12,11,13,46,48,47,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,6,Merkuur,Tartu Merkuur,36,11,7,18,52,86,40,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,7,Tammeka,Tartu Tammeka,36,8,5,23,50,88,29,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,8,Valga,Valga,36,8,4,24,38,78,28,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,9,Kuressaare,Kuressaare,36,7,6,23,40,96,27,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,10,Dünamo,Tallinna Dünamo,36,3,3,30,28,157,12,https://en.wikipedia.org/wiki/2005_Meistriliiga
+2005,Liga,,1,FC TVMK Tallinn,TVMK,36,30,5,1,138,21,95,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,2,FC Levadia Tallinn,Levadia Tallinn,36,28,5,3,97,25,89,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,3,JK Narva Trans,Narva Trans,36,23,6,7,99,34,75,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,4,FC Flora Tallinn,Flora (Tallinn),36,21,6,9,81,36,69,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,5,JK Viljandi Tulevik,Viljandi Tulevik,36,12,11,13,46,48,47,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,6,JK Merkuur Tartu,Tartu Merkuur,36,11,7,18,52,86,40,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,7,JK Tammeka Tartu,Tartu Tammeka,36,8,5,23,50,88,29,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,8,FC Valga,Valga,36,8,4,24,38,78,28,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,9,FC Kuressaare,Kuressaare,36,7,6,23,40,96,27,https://www.rsssf.org/tablese/est05.html
+2005,Liga,,10,JK Dünamo Tallinn,Tallinna Dünamo,36,3,3,30,28,157,12,https://www.rsssf.org/tablese/est05.html
+2006,Liga,,1,Levadia,Levadia Tallinn,36,30,4,2,114,29,94,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,2,Narva Trans,Narva Trans,36,25,8,3,106,36,83,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,3,Flora,Flora (Tallinn),36,26,4,6,93,34,82,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,4,TVMK,TVMK,36,22,6,8,83,37,72,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,5,Maag,Tartu Merkuur,36,13,9,14,65,68,48,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,6,Tammeka,Tartu Tammeka,36,12,7,17,45,57,43,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,7,Vaprus,Pärnu Vaprus,36,10,4,22,49,86,34,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,8,Lasnamäe Ajax,Ajax Lasnamäe,36,6,7,23,35,104,25,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,9,Tulevik,Viljandi Tulevik,36,5,5,26,29,74,20,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,10,Warrior,Warrior Valga,36,3,2,31,16,110,11,https://en.wikipedia.org/wiki/2006_Meistriliiga
+2006,Liga,,1,FC Levadia Tallinn,Levadia Tallinn,36,30,4,2,114,29,94,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,2,JK Trans Narva,Narva Trans,36,25,8,3,106,36,83,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,3,FC Flora Tallinn,Flora (Tallinn),36,26,4,6,93,34,82,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,4,FC TVMK Tallinn,TVMK,36,22,6,8,83,37,72,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,5,JK Maag Tartu,Tartu Merkuur,36,13,9,14,65,68,48,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,6,JK Tammeka Tartu,Tartu Tammeka,36,12,7,17,45,57,43,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,7,JK Vaprus Pärnu,Pärnu Vaprus,36,10,4,22,49,86,34,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,8,FC Ajax Lasnamäe,Ajax Lasnamäe,36,6,7,23,35,104,25,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,9,JK Tulevik Viljandi,Viljandi Tulevik,36,5,5,26,29,74,20,https://www.rsssf.org/tablese/est06.html
+2006,Liga,,10,FC Warrior Valga,Warrior Valga,36,3,2,31,16,110,11,https://www.rsssf.org/tablese/est06.html
+2007,Liga,,1,Levadia,Levadia Tallinn,36,29,4,3,126,20,91,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,2,Flora,Flora (Tallinn),36,26,5,5,108,30,83,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,3,TVMK,TVMK,36,25,4,7,116,36,79,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,4,Narva Trans,Narva Trans,36,25,3,8,89,28,78,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,5,Maag Tammeka,Tartu Tammeka,36,18,8,10,54,40,62,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,6,Tallinna Kalev,Tallinna Kalev,36,13,4,19,44,74,43,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,7,Tulevik,Viljandi Tulevik,36,11,4,21,43,80,37,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,8,Vaprus,Pärnu Vaprus,36,8,1,27,35,96,25,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,9,Kuressaare,Kuressaare,36,5,3,28,25,94,18,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,10,Lasnamäe Ajax,Ajax Lasnamäe,36,1,2,33,14,153,5,https://en.wikipedia.org/wiki/2007_Meistriliiga
+2007,Liga,,1,Tallinna FC Levadia,Levadia Tallinn,36,29,4,3,126,20,91,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,2,Tallinna FC Flora,Flora (Tallinn),36,26,5,5,108,30,83,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,3,Tallinna FC TVMK,TVMK,36,25,4,7,116,36,79,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,4,Narva JK Trans,Narva Trans,36,25,3,8,89,28,78,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,5,Tartu JK Maag Tammeka,Tartu Tammeka,36,18,8,10,54,40,62,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,6,JK Tallinna Kalev,Tallinna Kalev,36,13,4,19,44,77,43,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,7,Viljandi JK Tulevik,Viljandi Tulevik,36,11,4,21,43,80,37,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,8,Pärnu JK Vaprus,Pärnu Vaprus,36,8,1,27,35,96,25,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,9,FC Kuressaare,Kuressaare,36,5,3,28,25,94,18,https://www.rsssf.org/tablese/est07.html
+2007,Liga,,10,Lasnamäe FC Ajax,Ajax Lasnamäe,36,1,2,33,14,153,5,https://www.rsssf.org/tablese/est07.html
+2008,Liga,,1,Levadia,Levadia Tallinn,36,29,6,1,105,22,93,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,2,Flora,Flora (Tallinn),36,28,7,1,113,28,91,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,3,Narva Trans,Narva Trans,36,16,8,12,62,54,56,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,4,Kalju,Nõmme Kalju,36,16,7,13,65,64,55,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,5,Sillamäe Kalev,Sillamäe Kalev,36,13,6,17,49,79,45,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,6,Tulevik,Viljandi Tulevik,36,9,4,23,31,74,31,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,7,Maag Tammeka,Tartu Tammeka,36,9,4,23,45,76,31,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,8,Tallinna Kalev,Tallinna Kalev,36,6,8,22,37,70,26,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,9,Vaprus,Pärnu Vaprus,36,5,2,29,41,125,17,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,10,TVMK,TVMK,36,20,6,10,91,47,66,https://en.wikipedia.org/wiki/2008_Meistriliiga
+2008,Liga,,1,Tallinna FC Levadia,Levadia Tallinn,36,29,6,1,105,22,93,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,2,Tallinna FC Flora,Flora (Tallinn),36,28,7,1,113,28,91,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,3,Narva JK Trans,Narva Trans,36,16,8,12,62,54,56,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,4,JK Kalju Nõmme,Nõmme Kalju,36,16,7,13,65,64,55,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,5,JK Kalev Sillamäe,Sillamäe Kalev,36,13,6,17,49,79,45,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,6,Viljandi JK Tulevik,Viljandi Tulevik,36,9,4,23,31,74,31,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,7,Tartu JK Maag Tammeka,Tartu Tammeka,36,9,4,23,45,76,31,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,8,JK Tallinna Kalev,Tallinna Kalev,36,6,8,22,37,70,26,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,9,Pärnu JK Vaprus,Pärnu Vaprus,36,5,2,29,41,125,17,https://www.rsssf.org/tablese/est08.html
+2008,Liga,,10,Tallinna FC TVMK,TVMK,36,20,6,10,91,47,66,https://www.rsssf.org/tablese/est08.html
+2009,Liga,,1,Levadia,Levadia Tallinn,36,31,4,1,121,23,97,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,2,Sillamäe Kalev,Sillamäe Kalev,36,24,4,8,85,40,76,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,3,Trans,Narva Trans,36,23,7,6,82,29,76,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,4,Flora,Flora (Tallinn),36,22,6,8,79,31,72,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,5,Kalju,Nõmme Kalju,36,15,9,12,65,47,54,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,6,Tulevik,Viljandi Tulevik,36,15,6,15,55,49,51,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,7,Tammeka,Tartu Tammeka,36,7,3,26,29,86,24,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,8,Kuressaare,Kuressaare,36,7,3,26,21,99,24,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,9,Paide Linnameeskond,Paide Linnameeskond,36,6,4,26,21,97,22,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,10,Tallinna Kalev,Tallinna Kalev,36,4,4,28,32,89,16,https://en.wikipedia.org/wiki/2009_Meistriliiga
+2009,Liga,,1,Tallinna FC Levadia,Levadia Tallinn,36,31,4,1,121,23,97,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,2,JK Kalev Sillamäe,Sillamäe Kalev,36,24,4,8,85,40,76,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,3,Narva JK Trans,Narva Trans,36,23,7,6,82,29,76,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,4,Tallinna FC Flora,Flora (Tallinn),36,22,6,8,79,31,72,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,5,JK Kalju Nõmme,Nõmme Kalju,36,15,9,12,65,47,54,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,6,Viljandi JK Tulevik,Viljandi Tulevik,36,15,6,15,55,49,51,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,7,Tartu JK Tammeka,Tartu Tammeka,36,7,3,26,29,86,24,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,8,FC Kuressaare,Kuressaare,36,7,3,26,21,99,24,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,9,Paide linnameeskond,Paide Linnameeskond,36,6,4,26,21,97,22,https://www.rsssf.org/tablese/est09.html
+2009,Liga,,10,JK Tallinna Kalev,Tallinna Kalev,36,4,4,28,32,89,16,https://www.rsssf.org/tablese/est09.html
+2010,Liga,,1,Flora,Flora (Tallinn),36,29,4,3,104,32,91,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,2,Levadia,Levadia Tallinn,36,26,8,2,100,16,86,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,3,Narva Trans,Narva Trans,36,23,7,6,67,31,76,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,4,Kalju,Nõmme Kalju,36,18,8,10,59,42,62,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,5,Sillamäe Kalev,Sillamäe Kalev,36,18,5,13,79,52,59,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,6,Tammeka,Tartu Tammeka,36,11,7,18,50,66,40,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,7,Tulevik,Viljandi Tulevik,36,8,5,23,33,62,29,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,8,Paide Linnameeskond,Paide Linnameeskond,36,6,7,23,30,79,25,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,9,Kuressaare,Kuressaare,36,7,3,26,32,93,24,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,10,Lootus,Kohtla-Järve Lootus,36,6,2,28,22,103,20,https://en.wikipedia.org/wiki/2010_Meistriliiga
+2010,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,29,4,3,104,32,91,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,2,Tallinna FC Levadia,Levadia Tallinn,36,26,8,2,100,16,86,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,3,Narva JK Trans,Narva Trans,36,23,7,6,67,31,76,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,4,JK Kalju Nõmme,Nõmme Kalju,36,18,8,10,59,42,62,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,5,JK Kalev Sillamäe,Sillamäe Kalev,36,18,5,13,79,52,59,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,6,Tartu JK Tammeka,Tartu Tammeka,36,11,7,18,50,66,40,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,7,Viljandi JK Tulevik,Viljandi Tulevik,36,8,5,23,33,62,29,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,8,Paide linnameeskond,Paide Linnameeskond,36,6,7,23,30,79,25,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,9,FC Kuressaare,Kuressaare,36,7,3,26,32,93,24,https://www.rsssf.org/tablese/est2010.html
+2010,Liga,,10,Kohtla-Järve FC Lootus,Kohtla-Järve Lootus,36,6,2,28,22,103,20,https://www.rsssf.org/tablese/est2010.html
+2011,Liga,,1,Flora,Flora (Tallinn),36,26,8,2,100,24,86,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,2,Nõmme Kalju,Nõmme Kalju,36,24,7,5,82,23,79,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,3,Narva Trans,Narva Trans,36,22,7,7,107,29,73,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,4,Levadia,Levadia Tallinn,36,21,10,5,76,25,73,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,5,Sillamäe Kalev,Sillamäe Kalev,36,17,3,16,77,59,54,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,6,Paide,Paide Linnameeskond,36,13,6,17,40,51,45,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,7,Tammeka,Tartu Tammeka,36,11,6,19,57,75,39,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,8,Viljandi,Viljandi,36,8,6,22,37,69,30,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,9,Kuressaare,Kuressaare,36,7,5,24,28,68,26,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,10,Ajax,Ajax Lasnamäe,36,0,4,32,11,192,4,https://en.wikipedia.org/wiki/2011_Meistriliiga
+2011,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,26,8,2,100,24,86,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,2,JK Kalju Nõmme,Nõmme Kalju,36,24,7,5,82,23,79,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,3,Narva JK Trans,Narva Trans,36,22,7,7,107,29,73,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,4,Tallinna FC Levadia,Levadia Tallinn,36,21,10,5,76,25,73,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,5,JK Kalev Sillamäe,Sillamäe Kalev,36,17,3,16,77,59,54,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,6,Paide linnameeskond,Paide Linnameeskond,36,13,6,17,40,51,45,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,7,Tartu JK Tammeka,Tartu Tammeka,36,11,6,19,57,75,39,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,8,FC Viljandi,Viljandi,36,8,6,22,37,69,30,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,9,FC Kuressaare,Kuressaare,36,7,5,24,28,68,26,https://www.rsssf.org/tablese/est2011.html
+2011,Liga,,10,Lasnamäe FC Ajax,Ajax Lasnamäe,36,0,4,32,11,192,4,https://www.rsssf.org/tablese/est2011.html
+2012,Liga,,1,Nõmme Kalju,Nõmme Kalju,36,29,5,2,106,17,92,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,2,Levadia,Levadia Tallinn,36,25,8,3,85,22,83,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,3,Flora,Flora (Tallinn),36,26,3,7,87,24,81,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,4,Narva Trans,Narva Trans,36,16,7,13,52,44,55,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,5,Sillamäe Kalev,Sillamäe Kalev,36,15,10,11,51,43,55,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,6,Paide,Paide Linnameeskond,36,11,9,16,34,52,42,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,7,Viljandi,Viljandi,36,6,8,22,33,88,26,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,8,Kuressaare,Kuressaare,36,5,11,20,31,80,26,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,9,Tallinna Kalev,Tallinna Kalev,36,4,9,23,27,87,21,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,10,Tammeka,Tartu Tammeka,36,4,8,24,30,79,20,https://en.wikipedia.org/wiki/2012_Meistriliiga
+2012,Liga,,1,JK Kalju Nõmme,Nõmme Kalju,36,29,5,2,106,17,92,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,2,Tallinna FC Levadia,Levadia Tallinn,36,25,8,3,85,22,83,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,3,Tallinna FC Flora,Flora (Tallinn),36,26,3,7,87,24,81,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,4,Narva JK Trans,Narva Trans,36,16,7,13,52,44,55,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,5,JK Kalev Sillamäe,Sillamäe Kalev,36,15,10,11,51,43,55,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,6,Paide linnameeskond,Paide Linnameeskond,36,11,9,16,34,52,42,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,7,FC Viljandi,Viljandi,36,6,8,22,33,88,26,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,8,FC Kuressaare,Kuressaare,36,5,11,20,31,80,26,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,9,JK Tallinna Kalev,Tallinna Kalev,36,4,9,23,27,87,21,https://www.rsssf.org/tablese/est2012.html
+2012,Liga,,10,Tartu JK Tammeka,Tartu Tammeka,36,4,8,24,30,79,20,https://www.rsssf.org/tablese/est2012.html
+2013,Liga,,1,Levadia,Levadia Tallinn,36,30,1,5,69,24,91,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,2,Nõmme Kalju,Nõmme Kalju,36,26,6,4,78,23,84,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,3,Sillamäe Kalev,Sillamäe Kalev,36,23,6,7,75,22,75,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,4,Flora,Flora (Tallinn),36,21,5,10,83,40,68,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,5,Paide,Paide Linnameeskond,36,15,2,19,43,58,47,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,6,Infonet,FCI Tallinn,36,10,8,18,36,56,38,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,7,Narva Trans,Narva Trans,36,11,3,22,39,55,36,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,8,Tallinna Kalev,Tallinna Kalev,36,10,4,22,35,77,34,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,9,Tammeka,Tartu Tammeka,36,8,8,20,30,68,32,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,10,Kuressaare,Kuressaare,36,2,5,29,22,87,11,https://en.wikipedia.org/wiki/2013_Meistriliiga
+2013,Liga,,1,Tallinna FC Levadia,Levadia Tallinn,36,30,1,5,69,24,91,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,2,JK Kalju Nõmme,Nõmme Kalju,36,26,6,4,78,23,84,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,3,JK Kalev Sillamäe,Sillamäe Kalev,36,23,6,7,75,22,75,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,4,Tallinna FC Flora,Flora (Tallinn),36,21,5,10,83,40,68,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,5,Paide linnameeskond,Paide Linnameeskond,36,15,2,19,43,58,47,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,6,FC Infonet,FCI Tallinn,36,10,8,18,36,56,38,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,7,Narva JK Trans,Narva Trans,36,11,3,22,39,55,36,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,8,JK Tallinna Kalev,Tallinna Kalev,36,10,4,22,35,77,34,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,9,Tartu JK Tammeka,Tartu Tammeka,36,8,8,20,30,68,32,https://www.rsssf.org/tablese/est2013.html
+2013,Liga,,10,FC Kuressaare,Kuressaare,36,2,5,29,22,87,11,https://www.rsssf.org/tablese/est2013.html
+2014,Liga,,1,Levadia,Levadia Tallinn,36,26,6,4,112,19,84,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,2,Sillamäe Kalev,Sillamäe Kalev,36,25,4,7,108,34,79,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,3,Flora,Flora (Tallinn),36,24,7,5,88,36,79,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,4,Nõmme Kalju,Nõmme Kalju,36,24,6,6,85,19,78,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,5,Infonet,FCI Tallinn,36,19,9,8,80,44,66,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,6,Paide Linnameeskond,Paide Linnameeskond,36,9,8,19,39,67,35,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,7,Tammeka,Tartu Tammeka,36,7,7,22,37,83,28,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,8,Narva Trans,Narva Trans,36,6,10,20,37,79,28,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,9,Lokomotiv,Jõhvi Phoenix,36,4,6,26,35,115,18,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,10,Tallinna Kalev,Tallinna Kalev,36,3,3,30,21,146,12,https://en.wikipedia.org/wiki/2014_Meistriliiga
+2014,Liga,,1,Tallinna FC Levadia,Levadia Tallinn,36,26,6,4,112,19,84,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,2,JK Sillamäe Kalev,Sillamäe Kalev,36,25,4,7,108,34,79,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,3,Tallinna FC Flora,Flora (Tallinn),36,24,7,5,88,36,79,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,4,Nõmme Kalju FC,Nõmme Kalju,36,24,6,6,85,19,78,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,5,Tallinna FC Infonet,FCI Tallinn,36,19,9,8,80,44,66,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,6,Paide linnameeskond,Paide Linnameeskond,36,9,8,19,39,67,35,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,7,Tartu JK Tammeka,Tartu Tammeka,36,7,7,22,37,83,28,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,8,Narva JK Trans,Narva Trans,36,6,10,20,37,79,28,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,9,Jõhvi FC Lokomotiv,Jõhvi Phoenix,36,4,6,26,35,115,18,https://www.rsssf.org/tablese/est2014.html
+2014,Liga,,10,JK Tallinna Kalev,Tallinna Kalev,36,3,3,30,21,146,12,https://www.rsssf.org/tablese/est2014.html
+2015,Liga,,1,Flora,Flora (Tallinn),36,27,3,6,72,24,84,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,2,Levadia,Levadia Tallinn,36,22,10,4,78,32,76,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,3,Nõmme Kalju,Nõmme Kalju,36,22,5,9,69,36,71,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,4,Infonet,FCI Tallinn,36,17,11,8,50,32,62,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,5,Sillamäe Kalev,Sillamäe Kalev,36,17,8,11,63,43,59,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,6,Narva Trans,Narva Trans,36,14,7,15,50,46,49,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,7,Paide Linnameeskond,Paide Linnameeskond,36,9,6,21,50,73,33,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,8,Pärnu Linnameeskond,Pärnu Linnameeskond,36,6,8,22,38,87,26,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,9,Tammeka,Tartu Tammeka,36,7,4,25,39,96,25,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,10,Tulevik,Viljandi Tulevik,36,6,4,26,35,75,22,https://en.wikipedia.org/wiki/2015_Meistriliiga
+2015,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,27,3,6,72,24,84,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,2,Tallinna FC Levadia,Levadia Tallinn,36,22,10,4,78,32,76,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,3,Nõmme Kalju FC,Nõmme Kalju,36,22,5,9,69,36,71,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,4,Tallinna FC Infonet,FCI Tallinn,36,17,11,8,50,32,62,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,5,JK Sillamäe Kalev,Sillamäe Kalev,36,17,8,11,63,43,59,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,6,Narva JK Trans,Narva Trans,36,14,7,15,50,46,49,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,7,Paide linnameeskond,Paide Linnameeskond,36,9,6,21,50,73,33,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,8,Pärnu linnameeskond,Pärnu Linnameeskond,36,6,8,22,38,87,26,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,9,Tartu JK Tammeka,Tartu Tammeka,36,7,4,25,39,96,25,https://www.rsssf.org/tablese/est2015.html
+2015,Liga,,10,Viljandi JK Tulevik,Viljandi Tulevik,36,6,4,26,35,75,22,https://www.rsssf.org/tablese/est2015.html
+2016,Liga,,1,Infonet Tallinn,FCI Tallinn,36,24,8,4,74,33,80,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,2,Levadia Tallinn,Levadia Tallinn,36,24,6,6,77,30,78,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,3,Nõmme Kalju,Nõmme Kalju,36,22,9,5,70,28,75,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,4,Flora Tallinn,Flora (Tallinn),36,21,10,5,96,31,73,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,5,Sillamäe Kalev,Sillamäe Kalev,36,14,9,13,65,55,51,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,6,Paide Linnameeskond,Paide Linnameeskond,36,14,6,16,58,61,48,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,7,Tartu Tammeka,Tartu Tammeka,36,12,5,19,43,65,41,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,8,Narva Trans,Narva Trans,36,11,8,17,60,68,41,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,9,Pärnu Linnameeskond,Pärnu Linnameeskond,36,5,2,29,24,98,17,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,10,Rakvere Tarvas,Rakvere Tarvas,36,0,3,33,15,113,3,https://en.wikipedia.org/wiki/2016_Meistriliiga
+2016,Liga,,1,Tallinna FC Infonet,FCI Tallinn,36,24,8,4,74,33,80,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,2,Tallinna FC Levadia,Levadia Tallinn,36,24,6,6,77,30,78,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,3,Nõmme Kalju FC,Nõmme Kalju,36,22,9,5,70,28,75,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,4,Tallinna FC Flora,Flora (Tallinn),36,21,10,5,96,31,73,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,5,JK Sillamäe Kalev,Sillamäe Kalev,36,14,9,13,65,55,51,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,6,Paide linnameeskond,Paide Linnameeskond,36,14,6,16,58,61,48,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,7,Tartu JK Tammeka,Tartu Tammeka,36,12,5,19,43,65,41,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,8,Narva JK Trans,Narva Trans,36,11,8,17,60,68,41,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,9,Pärnu linnameeskond,Pärnu Linnameeskond,36,5,2,29,24,98,17,https://www.rsssf.org/tablese/est2016.html
+2016,Liga,,10,Rakvere JK Tarvas,Rakvere Tarvas,36,0,3,33,15,113,3,https://www.rsssf.org/tablese/est2016.html
+2017,Liga,,1,Flora,Flora (Tallinn),36,28,6,2,100,28,90,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,2,Levadia,Levadia Tallinn,36,25,9,2,106,20,84,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,3,Nõmme Kalju,Nõmme Kalju,36,24,6,6,101,32,78,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,4,FCI Tallinn,FCI Tallinn,36,20,5,11,103,47,65,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,5,Narva Trans,Narva Trans,36,13,6,17,46,63,45,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,6,Paide Linnameeskond,Paide Linnameeskond,36,10,8,18,47,88,38,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,7,Tammeka,Tartu Tammeka,36,9,10,17,40,63,37,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,8,Tulevik,Viljandi Tulevik,36,8,4,24,34,95,28,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,9,Vaprus,Pärnu Vaprus,36,2,2,32,29,146,8,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,10,Sillamäe Kalev,Sillamäe Kalev,36,10,6,20,52,76,36,https://en.wikipedia.org/wiki/2017_Meistriliiga
+2017,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,28,6,2,100,28,90,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,2,Tallinna FC Levadia,Levadia Tallinn,36,25,9,2,106,20,84,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,3,Nõmme Kalju FC,Nõmme Kalju,36,24,6,6,101,32,78,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,4,Tallinna FC Infonet,FCI Tallinn,36,20,5,11,103,47,65,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,5,Narva JK Trans,Narva Trans,36,13,6,17,46,63,45,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,6,Paide linnameeskond,Paide Linnameeskond,36,10,8,18,47,88,38,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,7,Tartu JK Tammeka,Tartu Tammeka,36,9,10,17,40,63,37,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,8,JK Sillamäe Kalev,Sillamäe Kalev,36,10,6,20,52,76,36,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,9,Viljandi JK Tulevik,Viljandi Tulevik,36,8,4,24,34,95,28,https://www.rsssf.org/tablese/est2017.html
+2017,Liga,,10,Pärnu JK Vaprus,Pärnu Vaprus,36,2,2,32,29,146,8,https://www.rsssf.org/tablese/est2017.html
+2018,Liga,,1,Nõmme Kalju,Nõmme Kalju,36,25,11,0,114,32,86,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,2,FCI Levadia,Levadia Tallinn,36,26,6,4,109,26,84,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,3,Flora,Flora (Tallinn),36,25,8,3,116,32,83,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,4,Narva Trans,Narva Trans,36,18,7,11,76,57,61,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,5,Paide Linnameeskond,Paide Linnameeskond,36,14,9,13,64,74,51,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,6,Tammeka,Tartu Tammeka,36,14,7,15,56,58,49,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,7,Tulevik,Viljandi Tulevik,36,8,5,23,37,100,29,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,8,Tallinna Kalev,Tallinna Kalev,36,7,7,22,54,68,28,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,9,Kuressaare,Kuressaare,36,6,3,27,34,115,21,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,10,Vaprus,Pärnu Vaprus,36,2,7,27,25,123,13,https://en.wikipedia.org/wiki/2018_Meistriliiga
+2018,Liga,,1,Nõmme Kalju FC,Nõmme Kalju,36,25,11,0,114,32,86,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,2,Tallinna FCI Levadia,Levadia Tallinn,36,26,6,4,109,26,84,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,3,Tallinna FC Flora,Flora (Tallinn),36,25,8,3,116,32,83,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,4,Narva JK Trans,Narva Trans,36,18,7,11,76,57,61,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,5,Paide linnameeskond,Paide Linnameeskond,36,14,9,13,64,74,51,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,6,Tartu JK Tammeka,Tartu Tammeka,36,14,7,15,56,58,49,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,7,Viljandi JK Tulevik,Viljandi Tulevik,36,8,5,23,37,100,29,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,8,JK Tallinna Kalev,Tallinna Kalev,36,7,7,22,54,68,28,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,9,FC Kuressaare,Kuressaare,36,6,3,27,34,115,21,https://www.rsssf.org/tablese/est2018.html
+2018,Liga,,10,Pärnu JK Vaprus,Pärnu Vaprus,36,2,7,27,25,123,13,https://www.rsssf.org/tablese/est2018.html
+2019,Liga,,1,Flora,Flora (Tallinn),36,29,3,4,110,21,90,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,2,FCI Levadia,Levadia Tallinn,36,24,6,6,98,32,78,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,3,Nõmme Kalju,Nõmme Kalju,36,22,11,3,79,34,77,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,4,Paide Linnameeskond,Paide Linnameeskond,36,23,5,8,78,30,74,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,5,Tammeka,Tartu Tammeka,36,14,7,15,57,62,49,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,6,Narva Trans,Narva Trans,36,13,9,14,57,49,48,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,7,Tulevik,Viljandi Tulevik,36,7,7,22,35,75,28,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,8,Tallinna Kalev,Tallinna Kalev,36,6,6,24,29,89,24,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,9,Kuressaare,Kuressaare,36,6,5,25,24,87,23,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,10,Maardu Linnameeskond,Maardu Linnameeskond,36,4,5,27,30,118,17,https://en.wikipedia.org/wiki/2019_Meistriliiga
+2019,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,29,3,4,110,21,90,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,2,Tallinna FCI Levadia,Levadia Tallinn,36,24,6,6,98,32,78,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,3,Nõmme Kalju FC,Nõmme Kalju,36,22,11,3,79,34,77,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,4,Paide linnameeskond,Paide Linnameeskond,36,23,5,8,78,30,74,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,5,Tartu JK Tammeka,Tartu Tammeka,36,14,7,15,57,62,49,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,6,Narva JK Trans,Narva Trans,36,13,9,14,57,49,48,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,7,Viljandi JK Tulevik,Viljandi Tulevik,36,7,7,22,35,75,28,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,8,JK Tallinna Kalev,Tallinna Kalev,36,6,6,24,29,89,24,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,9,FC Kuressaare,Kuressaare,36,6,5,25,24,87,23,https://www.rsssf.org/tablese/est2019.html
+2019,Liga,,10,Maardu linnameeskond,Maardu Linnameeskond,36,4,5,27,30,118,17,https://www.rsssf.org/tablese/est2019.html
+2020,Fase regular,,1,Tallinna FC Flora,Flora (Tallinn),27,24,2,1,66,16,74,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,2,Paide linnameeskond,Paide Linnameeskond,27,20,0,7,70,30,60,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,3,Tallinna FCI Levadia,Levadia Tallinn,27,16,5,6,62,35,53,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,4,Nõmme Kalju FC,Nõmme Kalju,27,14,7,6,48,19,49,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,5,Tartu JK Tammeka,Tartu Tammeka,27,8,7,12,30,41,31,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,6,Viljandi JK Tulevik,Viljandi Tulevik,27,9,3,15,27,43,30,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,7,Tallinna JK Legion,Tallinna Legion,27,6,7,14,21,42,25,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,8,Narva JK Trans,Narva Trans,27,5,6,16,26,45,21,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,9,FC Kuressaare,Kuressaare,27,4,8,15,26,59,20,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,10,JK Tallinna Kalev,Tallinna Kalev,27,5,3,19,18,64,18,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Fase regular,,1,Tallinna FC Flora,Flora (Tallinn),27,24,2,1,66,16,74,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,2,Paide linnameeskond,Paide Linnameeskond,27,20,0,7,70,30,60,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,3,Tallinna FCI Levadia,Levadia Tallinn,27,16,5,6,62,35,53,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,4,Nõmme Kalju FC,Nõmme Kalju,27,14,7,6,48,19,49,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,5,Tartu JK Tammeka,Tartu Tammeka,27,8,7,12,30,41,31,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,6,Viljandi JK Tulevik,Viljandi Tulevik,27,9,3,15,27,43,30,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,7,Tallinna JK Legion,Tallinna Legion,27,6,7,14,21,42,25,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,8,Narva JK Trans,Narva Trans,27,5,6,16,26,45,21,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,9,FC Kuressaare,Kuressaare,27,4,8,15,26,59,20,https://www.rsssf.org/tablese/est2020.html
+2020,Fase regular,,10,JK Tallinna Kalev,Tallinna Kalev,27,5,3,19,18,64,18,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo do título,,1,Tallinna FC Flora,Flora (Tallinn),29,26,2,1,76,17,80,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo do título,,2,Paide linnameeskond,Paide Linnameeskond,30,21,1,8,80,43,64,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo do título,,3,Tallinna FCI Levadia,Levadia Tallinn,29,17,6,6,66,37,57,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo do título,,4,Nõmme Kalju FC,Nõmme Kalju,30,14,7,9,52,31,49,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo do título,,1,Tallinna FC Flora,Flora (Tallinn),29,26,2,1,76,17,80,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo do título,,2,Paide linnameeskond,Paide Linnameeskond,30,21,1,8,80,43,64,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo do título,,3,Tallinna FCI Levadia,Levadia Tallinn,29,17,6,6,66,37,57,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo do título,,4,Nõmme Kalju FC,Nõmme Kalju,30,14,7,9,52,31,49,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo intermediário,,5,Tartu JK Tammeka,Tartu Tammeka,28,8,8,12,33,44,32,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo intermediário,,6,Viljandi JK Tulevik,Viljandi Tulevik,28,9,4,15,30,46,31,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo intermediário,,5,Tartu JK Tammeka,Tartu Tammeka,28,8,8,12,33,44,32,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo intermediário,,6,Viljandi JK Tulevik,Viljandi Tulevik,28,9,4,15,30,46,31,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo de rebaixamento,,7,Tallinna JK Legion,Tallinna Legion,30,8,7,15,26,44,31,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo de rebaixamento,,8,Narva JK Trans,Narva Trans,30,6,7,17,31,49,25,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo de rebaixamento,,9,FC Kuressaare,Kuressaare,30,5,9,16,28,63,24,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo de rebaixamento,,10,JK Tallinna Kalev,Tallinna Kalev,30,5,5,20,20,68,20,https://en.wikipedia.org/wiki/2020_Meistriliiga
+2020,Grupo de rebaixamento,,7,Tallinna JK Legion,Tallinna Legion,30,8,7,15,26,44,31,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo de rebaixamento,,8,Narva JK Trans,Narva Trans,30,6,7,17,31,49,25,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo de rebaixamento,,9,FC Kuressaare,Kuressaare,30,5,9,16,28,63,24,https://www.rsssf.org/tablese/est2020.html
+2020,Grupo de rebaixamento,,10,JK Tallinna Kalev,Tallinna Kalev,30,5,5,20,20,68,20,https://www.rsssf.org/tablese/est2020.html
+2021,Fase regular,,1,Tallinna FCI Levadia,Levadia Tallinn,27,22,1,4,75,33,67,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,2,Tallinna FC Flora,Flora (Tallinn),27,19,7,1,80,21,64,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,3,Paide linnameeskond,Paide Linnameeskond,27,15,8,4,52,27,53,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,4,Nõmme Kalju FC,Nõmme Kalju,27,13,4,10,51,34,43,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,5,Tallinna JK Legion,Tallinna Legion,27,11,5,11,45,36,38,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,6,Narva JK Trans,Narva Trans,27,8,5,14,33,52,29,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,7,FC Kuressaare,Kuressaare,27,8,4,15,33,46,28,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,8,Viljandi JK Tulevik,Viljandi Tulevik,27,8,3,16,37,57,27,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,9,Tartu JK Tammeka,Tartu Tammeka,27,5,4,18,29,69,19,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,10,Pärnu JK Vaprus,Pärnu Vaprus,27,4,3,20,20,80,15,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Fase regular,,1,Tallinna FCI Levadia,Levadia Tallinn,27,22,1,4,75,33,67,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,2,Tallinna FC Flora,Flora (Tallinn),27,19,7,1,80,21,64,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,3,Paide linnameeskond,Paide Linnameeskond,27,15,8,4,52,27,53,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,4,Nõmme Kalju FC,Nõmme Kalju,27,13,4,10,51,34,43,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,5,Tallinna JK Legion,Tallinna Legion,27,11,5,11,45,36,38,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,6,Narva JK Trans,Narva Trans,27,8,5,14,33,52,29,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,7,FC Kuressaare,Kuressaare,27,8,4,15,33,46,28,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,8,Viljandi JK Tulevik,Viljandi Tulevik,27,8,3,16,37,57,27,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,9,Tartu JK Tammeka,Tartu Tammeka,27,5,4,18,29,69,19,https://www.rsssf.org/tablese/est2021.html
+2021,Fase regular,,10,Pärnu JK Vaprus,Pärnu Vaprus,27,4,3,20,20,80,15,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo do título,,1,Tallinna FCI Levadia,Levadia Tallinn,32,25,3,4,84,38,78,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo do título,,2,Tallinna FC Flora,Flora (Tallinn),32,23,8,1,90,23,77,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo do título,,3,Paide linnameeskond,Paide Linnameeskond,32,18,8,6,66,35,62,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo do título,,4,Nõmme Kalju FC,Nõmme Kalju,32,13,6,13,57,44,45,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo do título,,5,Tallinna JK Legion,Tallinna Legion,32,11,7,14,49,48,40,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo do título,,6,Narva JK Trans,Narva Trans,32,9,6,17,36,61,33,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo do título,,1,Tallinna FCI Levadia,Levadia Tallinn,32,25,3,4,84,38,78,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo do título,,2,Tallinna FC Flora,Flora (Tallinn),32,23,8,1,90,23,77,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo do título,,3,Paide linnameeskond,Paide Linnameeskond,32,18,8,6,66,35,62,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo do título,,4,Nõmme Kalju FC,Nõmme Kalju,32,13,6,13,57,44,45,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo do título,,5,Tallinna JK Legion,Tallinna Legion,32,11,7,14,49,48,40,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo do título,,6,Narva JK Trans,Narva Trans,32,9,6,17,36,61,33,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo de rebaixamento,,7,FC Kuressaare,Kuressaare,30,10,4,16,39,47,34,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo de rebaixamento,,8,Viljandi JK Tulevik,Viljandi Tulevik,30,9,3,18,39,62,30,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo de rebaixamento,,9,Tartu JK Tammeka,Tartu Tammeka,30,7,4,19,34,72,25,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo de rebaixamento,,10,Pärnu JK Vaprus,Pärnu Vaprus,30,5,3,22,24,88,18,https://en.wikipedia.org/wiki/2021_Meistriliiga
+2021,Grupo de rebaixamento,,7,FC Kuressaare,Kuressaare,30,10,4,16,39,47,34,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo de rebaixamento,,8,Viljandi JK Tulevik,Viljandi Tulevik,30,9,3,18,39,62,30,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo de rebaixamento,,9,Tartu JK Tammeka,Tartu Tammeka,30,7,4,19,34,72,25,https://www.rsssf.org/tablese/est2021.html
+2021,Grupo de rebaixamento,,10,Pärnu JK Vaprus,Pärnu Vaprus,30,5,3,22,24,88,18,https://www.rsssf.org/tablese/est2021.html
+2022,Liga,,1,Flora,Flora (Tallinn),36,31,4,1,94,21,97,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,2,FCI Levadia,Levadia Tallinn,36,24,7,5,74,25,79,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,3,Paide Linnameeskond,Paide Linnameeskond,36,19,8,9,84,37,65,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,4,Nõmme Kalju,Nõmme Kalju,36,19,8,9,59,30,65,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,5,Kuressaare,Kuressaare,36,13,11,12,49,51,50,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,6,Tammeka,Tartu Tammeka,36,10,9,17,38,57,39,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,7,Narva Trans,Narva Trans,36,10,8,18,43,58,38,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,8,Tallinna Kalev,Tallinna Kalev,36,10,5,21,42,92,35,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,9,Legion,Tallinna Legion,36,6,8,22,34,82,22,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,10,Vaprus,Pärnu Vaprus,36,3,2,31,32,96,11,https://en.wikipedia.org/wiki/2022_Meistriliiga
+2022,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,31,4,1,94,21,97,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,2,Tallinna FCI Levadia,Levadia Tallinn,36,24,7,5,74,25,79,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,3,Paide linnameeskond,Paide Linnameeskond,36,19,8,9,84,37,65,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,4,Nõmme Kalju FC,Nõmme Kalju,36,19,8,9,59,30,65,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,5,FC Kuressaare,Kuressaare,36,13,11,12,49,51,50,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,6,Tartu JK Tammeka,Tartu Tammeka,36,10,9,17,38,57,39,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,7,Narva JK Trans,Narva Trans,36,10,8,18,43,58,38,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,8,JK Tallinna Kalev,Tallinna Kalev,36,10,5,21,42,92,35,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,9,Tallinna JK Legion,Tallinna Legion,36,6,8,22,34,82,22,https://www.rsssf.org/tablese/est2022.html
+2022,Liga,,10,Pärnu JK Vaprus,Pärnu Vaprus,36,3,2,31,32,96,11,https://www.rsssf.org/tablese/est2022.html
+2023,Liga,,1,Flora,Flora (Tallinn),36,23,10,3,74,24,79,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,2,FCI Levadia,Levadia Tallinn,36,22,11,3,67,24,77,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,3,Tallinna Kalev,Tallinna Kalev,36,14,11,11,49,41,53,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,4,Paide Linnameeskond,Paide Linnameeskond,36,13,14,9,50,34,53,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,5,Nõmme Kalju,Nõmme Kalju,36,12,13,11,50,42,49,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,6,Vaprus,Pärnu Vaprus,36,12,12,12,40,43,48,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,7,Kuressaare,Kuressaare,36,12,7,17,36,60,43,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,8,Narva Trans,Narva Trans,36,12,2,22,32,64,38,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,9,Tammeka,Tartu Tammeka,36,5,12,19,33,65,27,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,10,Harju,Harju Laagri,36,5,8,23,27,61,23,https://en.wikipedia.org/wiki/2023_Meistriliiga
+2023,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,23,10,3,74,24,79,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,2,Tallinna FCI Levadia,Levadia Tallinn,36,22,11,3,67,24,77,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,3,JK Tallinna Kalev,Tallinna Kalev,36,14,11,11,49,41,53,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,4,Paide linnameeskond,Paide Linnameeskond,36,13,14,9,50,34,53,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,5,Nõmme Kalju FC,Nõmme Kalju,36,12,13,11,50,42,49,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,6,Pärnu JK Vaprus,Pärnu Vaprus,36,12,12,12,40,43,48,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,7,FC Kuressaare,Kuressaare,36,12,7,17,36,60,43,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,8,Narva JK Trans,Narva Trans,36,12,2,22,32,64,38,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,9,Tartu JK Tammeka,Tartu Tammeka,36,5,12,19,33,65,27,https://www.rsssf.org/tablese/est2023.html
+2023,Liga,,10,Harju JK Laagri,Harju Laagri,36,5,8,23,27,61,23,https://www.rsssf.org/tablese/est2023.html
+2024,Liga,,1,FCI Levadia,Levadia Tallinn,36,27,6,3,82,19,87,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,2,Nõmme Kalju,Nõmme Kalju,36,21,9,6,79,44,72,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,3,Paide Linnameeskond,Paide Linnameeskond,36,23,3,10,74,39,72,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,4,Flora,Flora (Tallinn),36,21,7,8,69,43,70,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,5,Tammeka,Tartu Tammeka,36,11,9,16,47,54,42,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,6,Narva Trans,Narva Trans,36,10,12,14,48,63,42,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,7,Vaprus,Pärnu Vaprus,36,9,8,19,35,57,35,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,8,Kuressaare,Kuressaare,36,8,10,18,46,67,34,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,9,Tallinna Kalev,Tallinna Kalev,36,8,7,21,37,74,31,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,10,Nõmme United,Nõmme United,36,2,9,25,22,79,15,https://en.wikipedia.org/wiki/2024_Meistriliiga
+2024,Liga,,1,Tallinna FCI Levadia,Levadia Tallinn,36,27,6,3,82,19,87,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,2,Nõmme Kalju FC,Nõmme Kalju,36,21,9,6,79,44,72,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,3,Paide linnameeskond,Paide Linnameeskond,36,23,3,10,74,39,72,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,4,Tallinna FC Flora,Flora (Tallinn),36,21,7,8,69,43,70,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,5,Tartu JK Tammeka,Tartu Tammeka,36,11,9,16,47,54,42,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,6,Narva JK Trans,Narva Trans,36,10,12,14,48,63,42,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,7,Pärnu JK Vaprus,Pärnu Vaprus,36,9,8,19,35,57,35,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,8,FC Kuressaare,Kuressaare,36,8,10,18,46,67,34,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,9,JK Tallinna Kalev,Tallinna Kalev,36,8,7,21,37,74,31,https://www.rsssf.org/tablese/est2024.html
+2024,Liga,,10,FC Nõmme United,Nõmme United,36,2,9,25,22,79,15,https://www.rsssf.org/tablese/est2024.html
+2025,Liga,,1,Flora,Flora (Tallinn),36,26,4,6,84,31,82,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,2,FCI Levadia,Levadia Tallinn,36,25,4,7,89,36,79,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,3,Nõmme Kalju,Nõmme Kalju,36,23,5,8,69,37,74,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,4,Paide Linnameeskond,Paide Linnameeskond,36,21,7,8,63,32,70,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,5,Narva Trans,Narva Trans,36,15,6,15,53,52,51,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,6,Vaprus,Pärnu Vaprus,36,14,7,15,54,51,49,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,7,Harju,Harju Laagri,36,10,6,20,49,70,36,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,8,Tammeka,Tartu Tammeka,36,9,3,24,47,83,30,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,9,Kuressaare,Kuressaare,36,8,4,24,32,67,28,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,10,Tallinna Kalev,Tallinna Kalev,36,5,2,29,32,113,17,https://en.wikipedia.org/wiki/2025_Meistriliiga
+2025,Liga,,1,Tallinna FC Flora,Flora (Tallinn),36,26,4,6,84,31,82,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,2,Tallinna FCI Levadia,Levadia Tallinn,36,25,4,7,89,36,79,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,3,Nõmme Kalju FC,Nõmme Kalju,36,23,5,8,69,37,74,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,4,Paide linnameeskond,Paide Linnameeskond,36,21,7,8,63,32,70,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,5,Narva JK Trans,Narva Trans,36,15,6,15,53,52,51,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,6,Pärnu JK Vaprus,Pärnu Vaprus,36,14,7,15,54,51,49,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,7,Harju JK Laagri,Harju Laagri,36,10,6,20,49,70,36,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,8,Tartu JK Tammeka,Tartu Tammeka,36,9,3,24,47,83,30,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,9,FC Kuressaare,Kuressaare,36,8,4,24,32,67,28,https://www.rsssf.org/tablese/est2025.html
+2025,Liga,,10,JK Tallinna Kalev,Tallinna Kalev,36,5,2,29,32,113,17,https://www.rsssf.org/tablese/est2025.html
+2026,Liga,,1,FCI Levadia,Levadia Tallinn,36,28,7,1,97,29,91,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,2,Paide Linnameeskond,Paide Linnameeskond,36,19,7,10,56,43,64,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,3,Flora,Flora (Tallinn),36,20,2,14,68,51,62,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,4,Nõmme Kalju,Nõmme Kalju,36,18,7,11,61,36,61,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,5,Tammeka,Tartu Tammeka,36,17,2,17,50,60,53,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,6,Harju,Harju Laagri,36,15,2,19,51,55,47,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,7,Vaprus,Pärnu Vaprus,36,11,7,18,51,69,40,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,8,Nõmme United,Nõmme United,36,12,2,22,59,81,38,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,9,Kuressaare,Kuressaare,36,10,7,19,36,55,37,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,10,Narva Trans,Narva Trans,36,6,5,25,29,79,23,https://en.wikipedia.org/wiki/2026_Meistriliiga
+2026,Liga,,1,Levadia (Tallinn),Levadia Tallinn,36,28,7,1,97,29,91,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,2,Paide Linnameeskond,Paide Linnameeskond,36,19,7,10,56,43,64,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,3,Flora (Tallinn),Flora (Tallinn),36,20,2,14,68,51,62,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,4,Nõmme Kalju (Tallinn),Nõmme Kalju,36,18,7,11,61,36,61,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,5,Tammeka (Tartu),Tartu Tammeka,36,17,2,17,50,60,53,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,6,Harju (Laagri),Harju Laagri,36,15,2,19,51,55,47,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,7,Vaprus (Pärnu),Pärnu Vaprus,36,11,7,18,51,69,40,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,8,Nõmme United (Tallinn),Nõmme United,36,12,2,22,59,81,38,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,9,FC Kuressaare,Kuressaare,36,10,7,19,36,55,37,https://www.rsssf.org/tablese/est2026.html
+2026,Liga,,10,Trans (Narva),Narva Trans,36,6,5,25,29,79,23,https://www.rsssf.org/tablese/est2026.html

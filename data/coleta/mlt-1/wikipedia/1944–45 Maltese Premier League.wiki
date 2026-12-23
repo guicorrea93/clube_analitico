@@ -1,0 +1,82 @@
+{{Infobox football league season
+|season           = 1944–45
+|dates            = 
+|name             = [[Maltese Premier League|Maltese First Division]]
+|champions        = [[Valletta F.C.]]<br />(3rd title)
+|relegated        = 
+|continental_cup1 = 
+|continental_cup1_qualifiers = 
+|continental_cup2 = 
+|continental_cup2_qualifiers = 
+|continental_cup3 = 
+|continental_cup3_qualifiers = 
+|top_goalscorer   = 
+|biggest_home_win = 
+|biggest_away_win = 
+|highest_scoring  = 
+|matches          = 6
+|goals            = 24
+|prev_season = [[1939–40 Maltese Premier League|1939–40]]
+|next_season = [[1945–46 Maltese Premier League|1945–46]]
+|updated    = 
+}}
+The '''1944–45 [[Maltese Premier League|Maltese First Division]]''' was the 30th season of top-tier football in Malta. It was contested by 4 teams, and [[Valletta F.C.]] won the championship.
+
+== Teams ==
+
+{{Location map+ |Malta |width=300|float=right |caption=Locations of the 1944–45 Maltese First Division teams |places=
+{{location map~ |Malta |lat=35.893333 |long=14.505833 |label=[[Floriana F.C.|Floriana]] |label_size=80 |position=bottom}}
+{{Location map~ |Malta |lat=35.914    |long=14.4896   |label=[[Melita F.C.|Melita]]|label_size=80 |position=top}}
+{{Location map~ |Malta |lat=35.912222 |long=14.504167 |label=[[Sliema Wanderers F.C.|Sliema A.]] |label_size=80 |position=right}}
+{{location map~ |Malta |lat=35.898373 |long=14.512216 |label=[[Valletta F.C.]] |label_size=80 |position=right}}
+}}
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=VAL|name_VAL=[[Valletta F.C.]]
+|team2=SLI|name_SLI=[[Sliema Wanderers F.C.|Sliema Athletics]]
+|team3=FLO|name_FLO=[[Floriana F.C.]]
+|team4=MEL|name_MEL=[[Melita F.C.]]
+|win_VAL=2|draw_VAL=0|loss_VAL=1|gf_VAL=7|ga_VAL=3
+|win_SLI=1|draw_SLI=1|loss_SLI=1|gf_SLI=10|ga_SLI=5
+|win_FLO=1|draw_FLO=1|loss_FLO=1|gf_FLO=3|ga_FLO=5
+|win_MEL=1|draw_MEL=0|loss_MEL=2|gf_MEL=4|ga_MEL=11
+|status_VAL=C
+|result1=C
+|col_C=green1 |text_C=
+|update=complete|source=[https://www.rsssf.org/tablesm/malthist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|team1=VLT|name_VLT=[[Valletta F.C.|Valletta]]
+|team2=SLM|name_SLM=[[Sliema Wanderers F.C.|Sliema Athletics]]
+|team3=FRN|name_FRN=[[Floriana F.C.|Floriana]]
+|team4=MLT|name_MLT=[[Melita F.C.|Melita]]
+
+|match_VLT_SLM=3–1
+|match_VLT_FRN=3–0
+|match_VLT_MLT=1–2
+
+|match_SLM_FRN=1–1
+|match_SLM_MLT=8–1
+
+|match_FRN_MLT=2–1
+
+|update=complete|source=
+}}
+
+==References==
+*[https://www.rsssf.org/tablesm/malthist.html Malta - List of final tables (RSSSF)]
+
+{{Maltese Premier League seasons}}
+{{1944–45 in European football (UEFA)}}
+
+{{DEFAULTSORT:1944-45 Maltese Premier League}}
+[[Category:Maltese Premier League seasons]]
+[[Category:1944–45 in European association football leagues|Malta]]
+[[Category:1944–45 in Maltese football|Premier]]
