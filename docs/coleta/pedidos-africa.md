@@ -1830,3 +1830,60 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Níger (NIG).
+
+## Recado de fim de coleta — swz-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `swz-1` (Campeonato Essuatiniano), 51 edições de 1971 a 2025/26, todas com campeão.
+   - 4.322 jogos, todos da RSSSF: 25 decididos fora de campo, 3 só com o vencedor, 45 abandonados e 3 não jogados ou anulados.
+   - 10.419 gols, 2.174 com autor; 0 cartões; 58 clubes, todos novos.
+   - Artilheiros em 6 anos (os de duas fontes, como no COD1-009).
+   - Fontes:
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada. Elas trazem a tabela final em 1971, 1972, 1992, 1996 e 2011/12, a tabela de confrontos em 1997, a tabela final e um jogo em 1998/99 e os jogos rodada a rodada de 1999/00 em diante.
+     - ogol (Campeonato de Essuatini): os jogos de 2014/15 e de 2017/18 em diante, para conferir.
+     - Wikipédia: a lista de campeões do artigo en (conferida com a fr e a pt), a de artilheiros do en e os artigos de temporada en e fr como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Essuatíni (swz-1): 51 edições, 4.322 jogos`).
+3. **Teste de carga:** `swz-1: 51 edições, 4322 jogos, 58 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `swz-1`; **país novo: SWZ (Essuatíni, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas:** ano civil de 1971 a 1997 (com a 1975/76) e duas metades de 1998/99 em diante. Não há edição de 1973, 1975, 1976 (é a 1975/76), 1978, 1979 nem 1998;
+   - **2 pontos por vitória até 1993**, 3 de 1996 em diante (1994 e 1995 não têm tabela);
+   - **23 edições sem jogos:** 18 só com o campeão (1974, 1975/76, 1977, 1980 a 1991, 1993, 1994 e 1995) e 5 só com a tabela final (1971, 1972, 1992, 1996 e 2011/12);
+   - **1998/99** com a tabela final e um jogo só ("jogos incompletos");
+   - **1997:** os 240 jogos da tabela de confrontos, sem data e sem rodada; a página não sabe o mando;
+   - **2019/20:** abandonada pela Covid-19 depois de 18 das 26 rodadas, com o Young Buffaloes campeão declarado e a tabela da interrupção; ninguém caiu;
+   - **2002/03:** título decidido no play-off ("Desempate do título": Manzini Wanderers 1-0 Mhlambanyatsi Rovers, 1/4/2003, data do ogol).
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas).
+   - Pela regra das outras ligas, ficam fora os play-offs de acesso (2016/17, 2024/25, 2025/26). Os rebaixados de 2016/17 e 2024/25 vêm do resultado deles.
+   - 2009/10 fica sem rebaixado: "eventually no clubs were relegated".
+   - Identidade pelas notas da RSSSF ("renamed", "formerly", "reverted"):
+     - Manzini Sundowns = Denver Sundowns; Eleven Men in Flight = XI Men in Flight; Ubombo Sugar = Illovo; Sidvwashini United = Seven Dreams; Umbelebele = Umbelebele/Jomo Cosmos; Mhlume Peacemakers (2019/20) = Matsapha United.
+     - Fusão vira clube novo: Mhlume United e RSSC United; o Ubombo Flyers fica separado do Illovo.
+     - Vaga vendida não é o mesmo clube: Nsingizini Hotspurs e Ezulwini United.
+     - Nomes com a região: Hellenic (Mangwaneni), por causa do da rsa-1; Rangers (Shiselweni); Manchester United (Essuatíni).
+   - Correções pela tabela:
+     - 2002/03: a classificação é a tabela "based on known and inferred results", e a "Reported Final Table" fica fora, com os erros que a página marca.
+     - 2006/07: o "awarded 2-0" é a favor do Manzini Sundowns.
+     - 2016/17: vale o 0-1 de campo, e não o "possibly later awarded 0-3".
+     - 1999/00: um jogo listado duas vezes.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - Os jogos de 1971 a 1996: de 1974 a 1991 só há o campeão, e 1975/76, 1993, 1994 e 1995 ficaram só com o campeão.
+   - Os jogos de 1998/99, menos um, e os de 2011/12.
+   - 7 jogos de 1999/00 e 8 de 2000/01.
+   - Datas e mando de 1997.
+   - Fonte que resolveria: o Times of Swaziland, o Swazi Observer ou o arquivo da EFA/PLS.
+   - Os autores dos gols antes de 2003/04 e depois de 2010/11, e os cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1997: o mando desconhecido e os 3 resultados dados.
+   - 1999/00 e 2000/01: as tabelas finais não fecham com os jogos, e a própria página avisa.
+   - 2002/03: a tabela inferida no lugar da informada.
+   - 2006/07: o 0-2 dado.
+   - A identidade do Mbabane City de 1971, 1972 e 1992 (juntado ao Midas Mbabane City), do Callies de 1996 (Tambankulu Callies), do Buffaloes de 1996 (Young Buffaloes) e do Milling Hotspurs de 1971/72 (o mesmo de 2019 a 2021).
+   - Os dois Peacemakers, separados.
+   - O ogol: dá 0-0 em 35 jogos de 2024/25, põe a rodada de 23/12/2017 em 2018, troca o mando em 8 jogos e chama o Mhlume Peacemakers de "Mhlume United".
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Essuatíni (SWZ).

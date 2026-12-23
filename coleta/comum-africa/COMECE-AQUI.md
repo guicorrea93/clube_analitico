@@ -101,7 +101,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` | pronto |
 | 25 | 23 | 113 | Togo (TOG) | `tog-1` | pronto |
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` | pronto |
-| 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` |  |
+| 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` | pronto |
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` |  |
 | 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` |  |
 | 30 | — | 85 | Benin (BEN) | `ben-1` |  |
@@ -157,7 +157,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `uga-1` Ugandense | 59 (1968/69–2025/26) | 5.990 | 137 | "Coleta Uganda (uga-1)..." (22/12; teste OK) | sim (22/12) |
 | `moz-1` Moçambicano | 49 (1976–2026) | 5.164 | 89 | "Coleta Moçambique (moz-1)..." (22/12; teste OK) | sim (22/12) |
 | `tog-1` Togolês | 56 (1961–2025/26) | 3.593 | 41 | "Coleta Togo (tog-1)..." (23/12; teste OK) | sim (23/12) |
-| `nig-1` Nigerino | 56 (1966–2025/26) | 3.808 | 46 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `nig-1` Nigerino | 56 (1966–2025/26) | 3.808 | 46 | "Coleta Níger (nig-1)..." (23/12; teste OK) | sim (23/12) |
+| `swz-1` Essuatiniano | 51 (1971–2025/26) | 4.322 | 58 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -227,8 +228,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     GitHub (e213ead4).
 13m. `nig-1` (Níger): escopo aprovado pelo Guilherme em 23/12 (1966 a 2025/26, 56 edições: 55 campeões e 2019/20 sem
     campeão; a era colonial, 1972, 1979, 1995, 2002 e 2026/27 fora; de 1966 a 1987 e em 1990 só o campeão). Pacote
-    pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do
-    Guilherme.
+    pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (6646090e).
+13n. `swz-1` (Essuatíni): escopo aprovado pelo Guilherme em 23/12 (1971 a 2025/26, 51 edições, todas com campeão; ficam
+    fora 1969/70, 1973, 1978-79 e 1998; 2019/20 entra com o Young Buffaloes campeão declarado; 1975/76, 1993, 1994 e
+    1995 só com o campeão; 1997 pela tabela de confrontos). Pacote pronto em 23/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -486,6 +490,44 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Essuatíni (`swz-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a 1ª divisão nacional (Swaziland National Football League em 1971 e 1972, depois Premier League e, desde 2003/04, MTN Premier League), como a lista da RSSSF (`tabless/swazchamp.html`, "Number of Known Titles (51)"): 51 edições de 1971 a 2025/26, todas com campeão. Temporadas como a RSSSF: ano civil de 1971 a 1997 (com a exceção da 1975/76) e duas metades de 1998/99 em diante; em 1998 não houve campeonato (a troca de calendário). Ficam fora 1969/70 ("no information available"), 1973 e 1978-79 (campeão "not known"), 2026/27 (em andamento), as copas, a First Division, as ligas regionais e os play-offs de acesso ("Promotion/Relegation Playoff" de 2016/17, 2024/25 e 2025/26).
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - 2019/20 (abandonada pela Covid-19 depois de 18 das 26 rodadas) entra com o Young Buffaloes campeão e a tabela da interrupção.
+  - Os rótulos são os da RSSSF: o ogol rotula até 1996/97 um ano antes ("1996/97" é o 1997).
+  - 1975/76 e 1993 (tabelas do meio da temporada) e 1994 e 1995 (só os 3 primeiros) ficam só com o campeão.
+  - Os jogos soltos das notas da lista (1985, 1986, 1990) não entram.
+  - 1997 entra pela tabela de confrontos, com os 3 resultados dados: o Highlanders é campeão pelo replay dado 0-2.
+  - O Peacemakers (Mhlume), de 1981 e 1992, fica separado do Mhlume Peacemakers de 2019/20 (ex-Matsapha United).
+- **Por período:**
+  - Só o campeão: 1974, 1977, de 1980 a 1991 e as 4 edições da decisão. Nelas não há página ou ela não serve.
+  - Só a tabela final, em `Edicao.tabelas`: 1971, 1972, 1992, 1996 e 2011/12.
+  - 1998/99: a tabela final e um jogo só (`incompleta`).
+  - Os jogos rodada a rodada: de 1999/00 em diante.
+  - 2 pontos por vitória até 1993; 3 de 1996 em diante. 1994 e 1995 não têm tabela e ficam com 3.
+- **Casos especiais:**
+  - 1999/00: uma linha "[played later]" repete o "Moved Match" (sai pelo `CORRIGE`).
+  - 2002/03: a "Reported Final Table" tem erros que a página marca ("[??]") e fica fora (`TABELAS_FORA`). A classificação é a tabela "based on known and inferred results", e o título foi decidido no play-off "Desempate do título" (Wanderers 1-0 Rovers), sem data na página: a data vem do ogol (`CORRIGE` com `data` e `rodada`).
+  - 2006/07: o "awarded 2-0" é a favor do Sundowns (o `CORRIGE` põe 0-2).
+  - 2016/17: "possibly later awarded 0-3", mas a tabela conta o 0-1.
+  - 2009/10: a tabela diz "Relegated", mas ninguém caiu.
+  - 2016/17 e 2024/25: os rebaixados saem do play-off de acesso (`SITUACAO_FIXA`).
+  - 2013/14: a 1ª rodada foi adiada para outubro (`INICIO_TEMPORADA`).
+- **Identidade pelas notas da RSSSF** ("renamed", "formerly", "reverted"; ver `clubes_swz.py`):
+  - Manzini Sundowns = Denver Sundowns; Eleven Men in Flight = XI Men in Flight; Ubombo Sugar = Illovo; Sidvwashini United = Seven Dreams; Umbelebele = Umbelebele/Jomo Cosmos.
+  - Fusão vira clube novo: Mhlume United e RSSC United; o Ubombo Flyers fica à parte do Illovo.
+  - Vaga vendida não é o mesmo clube: Nsingizini Hotspurs e Ezulwini United.
+  - Nomes que repetem os de outros países: "Hellenic (Mangwaneni)" (o da rsa-1 é o da Cidade do Cabo), "Rangers (Shiselweni)" e "Manchester United (Essuatíni)".
+- **ogol** ("Campeonato de Essuatini", `ogol.com.br/edicao/premier-league-eswatini-2026-27/224836`):
+  - Tem jogos em 2014/15, de 2017/18 em diante e um em 2002/03 (o play-off), usados como 2ª fonte de data, placar e mando.
+  - O ogol devolveu a página de outra edição em 5 das 28: o json ficou parcial e foi baixado de novo.
+  - Troca o mando em 8 jogos (2014/15, 2022/23 e 2025/26), põe a rodada de 23/12/2017 em 2018 e dá 0-0 em 35 jogos de 2024/25 (`EXPLICACOES`).
+  - Chama o Mhlume Peacemakers de 2019/20 de "Mhlume United".
+- **Wikipédia:**
+  - A lista de campeões do artigo en é a 2ª fonte (51 de 51); a fr e a pt servem de conferência.
+  - A lista "Top goalscorers" do artigo en, cruzada com a página da RSSSF, dá artilheiros com duas fontes em 6 anos (COD1-009).
+  - Os artigos de temporada en (15) e fr (30) são a 3ª fonte das tabelas.
 
 **Níger (`nig-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12):** o campeonato nacional desde a independência
@@ -1028,6 +1070,29 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Essuatíni):**
+- **Onde começa a 1ª divisão:** no título "Premier League" (1992 a 2002/03) ou "MTN Premier League" (de 2003/04 em diante; em 2005/06 é "First Level (MTN Premier League)"). As páginas de 2005/06 e de 2009/10 em diante repetem os títulos num índice no topo: vale o último dos 40 primeiros.
+- **Onde acaba:**
+  - Nas copas: Trade Fair Cup, Swazi Bank Cup, Ingwenyama Cup, Telecom Charity Cup, Castle Premier Challenge e PLS Cup.
+  - Na First Division e no "Second Level".
+  - Nas Super Leagues regionais.
+  - No "Promotion/Relegation Playoff".
+  - Notas recuadas que citam a "First Division" (2009/10, 2010/11) cortavam a liga: o `fim_padrao` ignora as linhas recuadas antes do `FIM_SEMPRE`.
+- **1997:** é uma tabela de confrontos com siglas de 3 letras ("C&M"), nomes cortados em 10 letras ("Mbabane Sw", "Midas MbaC") e "xxx" na diagonal. As células "awd" têm o placar dado na lista de baixo ("Mbabane Swallows 0-2 Mbabane Highlanders awarded"): é a `matriz_1997`. A página diz que o mando não é conhecido, e os jogos da "Final Round" repetem a tabela.
+- **1993:** a página tem o nome `swazcup93`. Não há página de 1973 a 1975, de 1977 a 1991 (menos 1983, só com as copas) nem de 1998.
+- **2002/03:**
+  - Um "[??]" depois dos pontos quebrava a linha da tabela.
+  - Uma linha da "Reported Final Table" soma 23 jogos em 22.
+  - Três jogos são "inferred".
+  - O "Championship Playoff" vem sem data, logo depois da última rodada.
+- **Formatos da página:**
+  - Os autores dos gols (2003/04 a 2010/11) vêm em até 3 linhas: o `_limpa` junta.
+  - Em 2003/04, uma nota continua à direita da linha de outro jogo (`CONSERTA_TEXTO`).
+  - "awarded 2-0" às vezes vem do ponto de vista de quem ganhou o jogo, não do mandante (2006/07).
+  - "bt"/"lt" são vitórias sem placar (2001/02).
+- **Datas:** em 2013/14 a 1ª rodada foi adiada para outubro, e a página abre na 2ª, em 6/9 (`INICIO_TEMPORADA`).
+- **Tabelas que não fecham, avisadas pela própria página:** 1999/00 ("does not fit results") e 2000/01 ("cannot be reconciled with reported results"). Em 2000/01 a página traz também a tabela dos jogos conhecidos, que fecha.
 
 **RSSSF (Níger):**
 - **Lista e páginas:**

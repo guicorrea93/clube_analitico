@@ -1,0 +1,2175 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-01-0124,Mbabane Highlanders,Menzi Sibiya,16,,normal,RSSSF
+2003-04-0002,Mbabane Highlanders,Sifiso Masuku,,,normal,RSSSF
+2003-04-0002,Mbabane Highlanders,Manqoba Sambo,,,normal,RSSSF
+2003-04-0002,Mbabane Highlanders,Nana Dlamini,,,normal,RSSSF
+2003-04-0003,Mbabane Swallows,Bongiswa Nhlabatsi,,,normal,RSSSF
+2003-04-0004,Green Mamba,Simon Khumalo,,,normal,RSSSF
+2003-04-0004,Umbelebele,Sandile Ntshalinsthali,,,normal,RSSSF
+2003-04-0006,Young Buffaloes,Salebona Jele,10,,normal,RSSSF
+2003-04-0006,Young Buffaloes,Dingaan Maduma,37,,contra,RSSSF
+2003-04-0006,Young Buffaloes,Zweli “Stopper” Msibi,42,,normal,RSSSF
+2003-04-0006,Simunye FC,Petros “Dovololo” Dlamini,43,,normal,RSSSF
+2003-04-0007,Hub Sundowns,Muti Thwala,,,normal,RSSSF
+2003-04-0007,Green Mamba,Kelvin Mamba,,,normal,RSSSF
+2003-04-0008,Mbabane Swallows,Bongiswa,,,normal,RSSSF
+2003-04-0008,Mbabane Swallows,Bongiswa,,,normal,RSSSF
+2003-04-0008,Manzini Sundowns,Thabo Dlamini,,,penalti,RSSSF
+2003-04-0009,Young Buffaloes,Zweli Msibi,,,normal,RSSSF
+2003-04-0009,Mhlambanyatsi Rovers,Lwazi Maziya,,,normal,RSSSF
+2003-04-0010,Manzini Wanderers,Mduduzi Sibiya,,,normal,RSSSF
+2003-04-0011,Mbabane Highlanders,Statue Mbingo,,,penalti,RSSSF
+2003-04-0013,Mhlambanyatsi Rovers,Mfanzile Dlamini,,,normal,RSSSF
+2003-04-0013,Mhlambanyatsi Rovers,Lwazi Maziya,,,normal,RSSSF
+2003-04-0014,Manzini Wanderers,Nkola Mkhwanazi,,,normal,RSSSF
+2003-04-0015,Mbabane Highlanders,Statue,,,normal,RSSSF
+2003-04-0015,Mbabane Highlanders,Nana,,,normal,RSSSF
+2003-04-0015,Mbabane Highlanders,Celumusa,,,normal,RSSSF
+2003-04-0015,Mbabane Highlanders,Wandile Nxumalo,,,normal,RSSSF
+2003-04-0015,Mbabane Swallows,Mzwandile Mamba,,,normal,RSSSF
+2003-04-0016,Hub Sundowns,Sanele Nkambule,,,normal,RSSSF
+2003-04-0016,Hub Sundowns,Manqoba Tsabedze,,,normal,RSSSF
+2003-04-0016,Hub Sundowns,Muti,,,normal,RSSSF
+2003-04-0016,Umbelebele,Msizi Lukhele,,,normal,RSSSF
+2003-04-0017,Young Buffaloes,Mcebo Dlamini,,,normal,RSSSF
+2003-04-0017,Young Buffaloes,Zibuse Dlamini,,,normal,RSSSF
+2003-04-0019,Hub Sundowns,Muti,,,normal,RSSSF
+2003-04-0021,Mhlambanyatsi Rovers,Fash,,,normal,RSSSF
+2003-04-0021,Mhlambanyatsi Rovers,Mduduzi Mdluli,,,normal,RSSSF
+2003-04-0021,Mhlambanyatsi Rovers,Tony Tsabedze,,,normal,RSSSF
+2003-04-0022,Mhlume United,Civil Matsebula,,,normal,RSSSF
+2003-04-0023,Mbabane Highlanders,Celumusa,,,normal,RSSSF
+2003-04-0024,Simunye FC,Party Gumbi,4,,normal,RSSSF
+2003-04-0024,Simunye FC,Party Gumbi,84,,normal,RSSSF
+2003-04-0024,Green Mamba,Dominic Dlamini,48,,normal,RSSSF
+2003-04-0024,Green Mamba,Gideon Mahlalela,58,,contra,RSSSF
+2003-04-0025,Green Mamba,Kelvin Mamba,,,normal,RSSSF
+2003-04-0025,Green Mamba,Mfanzile Myeni,,,normal,RSSSF
+2003-04-0025,Green Mamba,Nyosi Tsabedze,,,normal,RSSSF
+2003-04-0026,Manzini Sundowns,Clement Sibandze,,,normal,RSSSF
+2003-04-0026,Manzini Sundowns,Clement Sibandze,,,normal,RSSSF
+2003-04-0026,Hub Sundowns,Vusi Thumbatha,,,penalti,RSSSF
+2003-04-0028,Mhlume United,Khayelihle Dlamini,,,normal,RSSSF
+2003-04-0029,Mbabane Swallows,Bheki Simelane,,,normal,RSSSF
+2003-04-0029,Mbabane Swallows,Mzwandile Mamba,,,normal,RSSSF
+2003-04-0029,Umbelebele,Chrispin Simwanza,,,normal,RSSSF
+2003-04-0029,Umbelebele,Melusi Dube,,,normal,RSSSF
+2003-04-0030,Simunye FC,Muzi Dlamini,,,normal,RSSSF
+2003-04-0030,Mhlambanyatsi Rovers,Tony,,,normal,RSSSF
+2003-04-0030,Mhlambanyatsi Rovers,Tony,,,normal,RSSSF
+2003-04-0030,Mhlambanyatsi Rovers,Fash,,,normal,RSSSF
+2003-04-0030,Mhlambanyatsi Rovers,Mxolisi Thole,,,normal,RSSSF
+2003-04-0031,Manzini Wanderers,Fana Dlamini,,,normal,RSSSF
+2003-04-0031,Manzini Wanderers,Manqoba Mahlindza,,,normal,RSSSF
+2003-04-0031,Green Mamba,Dumsani Makhanya,,,normal,RSSSF
+2003-04-0032,Umbelebele,Mxolisi Sigwane,,,normal,RSSSF
+2003-04-0032,Umbelebele,Harries Bulunga,,,normal,RSSSF
+2003-04-0032,Manzini Sundowns,Nsizwa Mkhatshwa,,,normal,RSSSF
+2003-04-0033,Mhlume United,Vincent Khathwane,,,normal,RSSSF
+2003-04-0033,Mhlume United,Vincent Khathwane,,,normal,RSSSF
+2003-04-0034,Mhlambanyatsi Rovers,Meje,,,normal,RSSSF
+2003-04-0034,Mhlambanyatsi Rovers,Tony,,,normal,RSSSF
+2003-04-0034,Mhlambanyatsi Rovers,Tony,,,normal,RSSSF
+2003-04-0034,Mhlambanyatsi Rovers,Mduduzi,,,normal,RSSSF
+2003-04-0034,Mhlambanyatsi Rovers,Mduduzi,,,normal,RSSSF
+2003-04-0035,Mbabane Highlanders,Celumusa,,,normal,RSSSF
+2003-04-0035,Mbabane Highlanders,Nana Dlamini,,,normal,RSSSF
+2003-04-0035,Young Buffaloes,Skhumbuzo Mabuza,,,normal,RSSSF
+2003-04-0036,Hub Sundowns,Manqoba Tsabedze,72,,normal,RSSSF
+2003-04-0036,Simunye FC,Muzi Dlamini,55,,normal,RSSSF
+2003-04-0037,Green Mamba,Simon Khumalo,,,normal,RSSSF
+2003-04-0037,Manzini Sundowns,Nsizwa Mkhatshwa,,,normal,RSSSF
+2003-04-0038,Mbabane Highlanders,Manqoba,,,normal,RSSSF
+2003-04-0038,Mbabane Highlanders,Celumusa,,,normal,RSSSF
+2003-04-0039,Moneni Pirates,Foster Vilakati,,,normal,RSSSF
+2003-04-0040,Umbelebele,Msizi Lukhele,,,normal,RSSSF
+2003-04-0040,Umbelebele,Celani Dlamini,,,normal,RSSSF
+2003-04-0040,Young Buffaloes,Nhlanhla Khumalo,,,normal,RSSSF
+2003-04-0040,Young Buffaloes,Salebona,,,normal,RSSSF
+2003-04-0041,Hub Sundowns,Mandla Vilakati,,,normal,RSSSF
+2003-04-0042,Young Buffaloes,Salebona,,,normal,RSSSF
+2003-04-0042,Young Buffaloes,Nhlanhla Khumalo,,,normal,RSSSF
+2003-04-0042,Manzini Sundowns,Reagan Steenkamp,,,normal,RSSSF
+2003-04-0043,Mbabane Highlanders,Manqoba Sambo,,,normal,RSSSF
+2003-04-0043,Mbabane Highlanders,Wandile Nxumalo,,,normal,RSSSF
+2003-04-0044,Manzini Wanderers,Nkola,,,normal,RSSSF
+2003-04-0046,Green Mamba,Simon Khumalo,,,normal,RSSSF
+2003-04-0046,Green Mamba,Mphushana Manyatsi,,,normal,RSSSF
+2003-04-0047,Mbabane Highlanders,Bongani ‘Rhee’ Ncongwane,25,,normal,RSSSF
+2003-04-0047,Mbabane Highlanders,Bongani ‘Rhee’ Ncongwane,40,,normal,RSSSF
+2003-04-0047,Mbabane Highlanders,Nana ‘Take-Me-Home’ Dlamini,81,,normal,RSSSF
+2003-04-0048,Mhlambanyatsi Rovers,Timothy ‘Timo’ Mathonsi,11,,normal,RSSSF
+2003-04-0048,Mhlambanyatsi Rovers,Sifiso ‘Mangweni’ Zwane,46,,normal,RSSSF
+2003-04-0048,Mhlambanyatsi Rovers,Mpendulo ‘Biano’ Kunene,55,,normal,RSSSF
+2003-04-0050,Moneni Pirates,Nhlanhla Khumalo,,,normal,RSSSF
+2003-04-0050,Moneni Pirates,Nhlanhla Khumalo,,,normal,RSSSF
+2003-04-0051,Mbabane Highlanders,Pat Nkambule,,,normal,RSSSF
+2003-04-0051,Mbabane Highlanders,Manqoba Sambo,,,normal,RSSSF
+2003-04-0052,Mhlambanyatsi Rovers,Mduduzi Mdluli,,,normal,RSSSF
+2003-04-0052,Mhlambanyatsi Rovers,Lwazi,,,normal,RSSSF
+2003-04-0052,Mhlambanyatsi Rovers,Mandla Vilakati,,,normal,RSSSF
+2003-04-0053,Manzini Wanderers,Stopper,,,normal,RSSSF
+2003-04-0054,Umbelebele,Harries ‘Madze’ Bulunga,22,,normal,RSSSF
+2003-04-0054,Simunye FC,Mduduzi ‘Dovi’ Mbowane,13,,normal,RSSSF
+2003-04-0054,Simunye FC,Bongani ‘Giggs’ Mabundza,30,,normal,RSSSF
+2003-04-0055,Green Mamba,Rounder Myeni,,,normal,RSSSF
+2003-04-0055,Green Mamba,Simon,,,normal,RSSSF
+2003-04-0057,Manzini Sundowns,Colleen Salelwako,,,normal,RSSSF
+2003-04-0057,Manzini Sundowns,Colleen Salelwako,,,normal,RSSSF
+2003-04-0057,Manzini Sundowns,Colleen Salelwako,,,normal,RSSSF
+2003-04-0057,Mhlume United,Sihle Dlamini,,,normal,RSSSF
+2003-04-0058,Manzini Wanderers,Doctor,,,normal,RSSSF
+2003-04-0059,Mbabane Highlanders,Wawa Nxumalo,,,normal,RSSSF
+2003-04-0060,Simunye FC,Bongani Mabundza,75,,normal,RSSSF
+2003-04-0060,Mbabane Swallows,Menzi Gamedze,85,,normal,RSSSF
+2003-04-0061,Manzini Wanderers,Stopper Mtsetfwa,,,normal,RSSSF
+2003-04-0061,Simunye FC,Vusi Mabundza,,,normal,RSSSF
+2003-04-0061,Simunye FC,Phila Dludlu,,,normal,RSSSF
+2003-04-0061,Simunye FC,Mpendulo Mnisi,,,normal,RSSSF
+2003-04-0062,Mbabane Swallows,Mfanafuthi Bhembe,,,normal,RSSSF
+2003-04-0062,Mbabane Swallows,Mfanafuthi Bhembe,,,normal,RSSSF
+2003-04-0062,Green Mamba,Maxwell Zikalala,,,normal,RSSSF
+2003-04-0062,Green Mamba,Maxwell Zikalala,,,normal,RSSSF
+2003-04-0062,Green Mamba,Simon Khumalo,,,normal,RSSSF
+2003-04-0063,Umbelebele,Mxolisi Sigwane,,,penalti,RSSSF
+2003-04-0063,Mhlambanyatsi Rovers,Fash Dlamini,,,normal,RSSSF
+2003-04-0063,Mhlambanyatsi Rovers,Timothy Mathonsi,,,normal,RSSSF
+2003-04-0064,Hub Sundowns,Mandla Vilakati,,,normal,RSSSF
+2003-04-0064,Hub Sundowns,Sandile Shabangu,,,normal,RSSSF
+2003-04-0064,Hub Sundowns,Sandile Shabangu,,,normal,RSSSF
+2003-04-0064,Mhlume United,Sihle Dlamini,,,normal,RSSSF
+2003-04-0064,Mhlume United,Fana Simelane,,,normal,RSSSF
+2003-04-0065,Manzini Sundowns,Colleen Salelwako,,,normal,RSSSF
+2003-04-0065,Simunye FC,Mduduzi Mbowane,,,normal,RSSSF
+2003-04-0065,Simunye FC,Mpendulo Mnisi,,,normal,RSSSF
+2003-04-0065,Simunye FC,Lawrence Lukhele,,,normal,RSSSF
+2003-04-0065,Simunye FC,Petros Dlamini,,,normal,RSSSF
+2003-04-0080,Umbelebele,Darren Christie,,,normal,RSSSF
+2003-04-0080,Umbelebele,Darren Christie,,,normal,RSSSF
+2003-04-0080,Umbelebele,Celani Dlamini,,,normal,RSSSF
+2003-04-0080,Mbabane Swallows,Mzwandile Mamba,,,normal,RSSSF
+2003-04-0080,Mbabane Swallows,Mfanafuthi ‘Taribo’ Bhembe,,,normal,RSSSF
+2003-04-0080,Mbabane Swallows,Menzi Gamedze,,,normal,RSSSF
+2003-04-0084,Hub Sundowns,Mbongiseni ‘Muti’ Thwala,75,,normal,RSSSF
+2003-04-0084,Manzini Wanderers,Patrick ‘Nkola’ Mkhwanazi,46,,normal,RSSSF
+2003-04-0084,Manzini Wanderers,Patrick ‘Nkola’ Mkhwanazi,66,,normal,RSSSF
+2003-04-0085,Young Buffaloes,Otto Nxumalo,35,,normal,RSSSF
+2003-04-0085,Green Mamba,Maxwell ‘Dunga’ Zikalala,5,,normal,RSSSF
+2003-04-0085,Green Mamba,Dumisani ‘End of the Road’ Makhanya,18,,normal,RSSSF
+2003-04-0085,Green Mamba,Nkambule Hoshoba,33,,normal,RSSSF
+2003-04-0086,Umbelebele,Winky Kenny,63,,contra,RSSSF
+2003-04-0087,Mhlume United,Civil Matsebula,77,,normal,RSSSF
+2003-04-0089,Simunye FC,Vusi ‘Giggs’ Mabundza,,,normal,RSSSF
+2003-04-0089,Manzini Sundowns,Bheki ‘Sbhera’ Ndzimandze,,,normal,RSSSF
+2003-04-0089,Manzini Sundowns,Smolly Shabalala,,,normal,RSSSF
+2003-04-0089,Manzini Sundowns,Clement Sibandze,,,normal,RSSSF
+2003-04-0090,Young Buffaloes,Salebona Jele,67,,normal,RSSSF
+2003-04-0091,Green Mamba,Sibusiso ‘Mphushana’ Manyatsi,32,,normal,RSSSF
+2003-04-0091,Green Mamba,Simon Khumalo,80,,normal,RSSSF
+2003-04-0091,Mbabane Swallows,Comfort ‘Zico’ Mkoko,57,,normal,RSSSF
+2003-04-0093,Hub Sundowns,Vusi Thumbatha,81,,penalti,RSSSF
+2003-04-0093,Young Buffaloes,Zweli ‘Stopper’ Msibi,41,,normal,RSSSF
+2003-04-0093,Young Buffaloes,Salebona ‘Salas’ Jele,44,,normal,RSSSF
+2003-04-0093,Young Buffaloes,Sanele Tsabedze,61,,contra,RSSSF
+2003-04-0094,Moneni Pirates,Goodwill Mazibuko,38,,normal,RSSSF
+2003-04-0094,Moneni Pirates,Celcolo ‘Talos’ Mmema,58,,normal,RSSSF
+2003-04-0094,Mhlambanyatsi Rovers,Sifiso ‘Mangweni’ Zwane,21,,normal,RSSSF
+2003-04-0094,Mhlambanyatsi Rovers,Timothy Mathonsi,82,,normal,RSSSF
+2003-04-0095,Mbabane Swallows,Mfanafuthi ‘Taribo’ Bhembe,25,,normal,RSSSF
+2003-04-0095,Mbabane Swallows,Zweli ‘Kaizer’ Zwane,49,,normal,RSSSF
+2003-04-0095,Mhlume United,Manqoba Dlamini,74,,normal,RSSSF
+2003-04-0096,Manzini Sundowns,Thabo Dlamini,46,,normal,RSSSF
+2003-04-0097,Green Mamba,Bongani Dlamini,39,,normal,RSSSF
+2003-04-0097,Manzini Wanderers,Mduduzi ‘Street’ Sibiya,17,,normal,RSSSF
+2003-04-0098,Umbelebele,Balindile Mabuza,48,,normal,RSSSF
+2003-04-0098,Green Mamba,Maxwell ‘King Dunga’ Zikalala,33,,normal,RSSSF
+2003-04-0099,Mbabane Swallows,Cosmo ‘Wall of Death’ Mthethwa,29,,penalti,RSSSF
+2003-04-0099,Mbabane Swallows,George Ajayi,37,,normal,RSSSF
+2003-04-0099,Mbabane Highlanders,Bongani “Rhee” Ncongwane,80,,normal,RSSSF
+2003-04-0100,Simunye FC,Sive Vilane,18,,normal,RSSSF
+2003-04-0100,Young Buffaloes,Mlondi Ndlela,48,,normal,RSSSF
+2003-04-0100,Young Buffaloes,Otto Dlamini,72,,normal,RSSSF
+2003-04-0100,Young Buffaloes,Otto Dlamini,86,,normal,RSSSF
+2003-04-0101,Manzini Wanderers,Wandile ‘Bin Laden’ Mdluli,84,,normal,RSSSF
+2003-04-0101,Mhlambanyatsi Rovers,Mfanzile ‘Fash’ Dlamini,10,,normal,RSSSF
+2003-04-0101,Mhlambanyatsi Rovers,Sifiso ‘Mangweni’ Zwane,15,,normal,RSSSF
+2003-04-0103,Moneni Pirates,Cel colo ‘Talos’ Mmema,59,,normal,RSSSF
+2003-04-0103,Manzini Sundowns,Collen Salelwako,5,,normal,RSSSF
+2003-04-0104,Manzini Sundowns,Zibuse Dlamini,28,,normal,RSSSF
+2003-04-0104,Young Buffaloes,Clement Sibandze,45,,normal,RSSSF
+2003-04-0104,Young Buffaloes,Salebona Jele,88,,normal,RSSSF
+2003-04-0106,Manzini Wanderers,Patrick ‘Nkola’ Mkhwanazi,62,,normal,RSSSF
+2003-04-0107,Mhlume United,Vincent ‘Ngwa’ Khathwane,35,,normal,RSSSF
+2003-04-0108,Mbabane Highlanders,Pat Nkambule,25,,normal,RSSSF
+2003-04-0108,Hub Sundowns,Zakhele Manyatsi,31,,normal,RSSSF
+2003-04-0109,Mhlambanyatsi Rovers,Lwazi ‘Zidane’ Maziya,4,,normal,RSSSF
+2003-04-0110,Umbelebele,Balindile Mabuza,20,,normal,RSSSF
+2003-04-0110,Umbelebele,Ma Ossu Soko,90,,penalti,RSSSF
+2003-04-0112,Mbabane Highlanders,Ayanda Mngometulu,55,,normal,RSSSF
+2003-04-0115,Mhlambanyatsi Rovers,Mfanzile ‘Fash’ Dlamini,28,,normal,RSSSF
+2003-04-0115,Mhlambanyatsi Rovers,Lwazi ‘Zidane’ Maziya,30,,penalti,RSSSF
+2003-04-0116,Manzini Wanderers,Patrick ‘Nkola’ Mkhwanazi,72,,normal,RSSSF
+2003-04-0116,Mbabane Swallows,Cosmo ‘Wall of Death’ Mthethwa,88,,penalti,RSSSF
+2003-04-0118,Green Mamba,Simon ‘Si’ Khumalo,45,,normal,RSSSF
+2003-04-0118,Green Mamba,Maxwell ‘Dunga’ Zikalala,81,,normal,RSSSF
+2003-04-0119,Young Buffaloes,Sabelo ‘Tso’ Hlatjwako,78,,normal,RSSSF
+2003-04-0119,Umbelebele,Salebona Jele,83,,normal,RSSSF
+2003-04-0120,Manzini Sundowns,Clement Sibandze,4,,normal,RSSSF
+2003-04-0120,Manzini Sundowns,Clement Sibandze,82,,normal,RSSSF
+2003-04-0120,Manzini Sundowns,Collen Salelwako,86,,normal,RSSSF
+2003-04-0120,Mbabane Highlanders,Bongani ‘Rhee’ Ncongwane,67,,penalti,RSSSF
+2003-04-0121,Mhlume United,Civil Matsebula,59,,normal,RSSSF
+2003-04-0121,Mhlambanyatsi Rovers,Gcina ‘Kwere’ Mazibuko,35,,normal,RSSSF
+2003-04-0121,Mhlambanyatsi Rovers,Gcina ‘Kwere’ Mazibuko,43,,normal,RSSSF
+2003-04-0121,Mhlambanyatsi Rovers,Mfanzile ‘Fash’ Dlamini,87,,normal,RSSSF
+2003-04-0122,Mhlambanyatsi Rovers,Norman ‘Meje’ Nkambule,54,,normal,RSSSF
+2003-04-0122,Mhlambanyatsi Rovers,Mfanzile ‘Fash’ Dlamini,57,,normal,RSSSF
+2003-04-0122,Umbelebele,Kennedy Simwanza,52,,normal,RSSSF
+2003-04-0123,Mbabane Highlanders,Maqoma Nkohlo,1,,normal,RSSSF
+2003-04-0123,Mbabane Highlanders,Maqoma Nkohlo,3,,normal,RSSSF
+2003-04-0123,Mbabane Highlanders,Nana ‘Take Me Home’ Dlamini,35,,normal,RSSSF
+2003-04-0123,Manzini Wanderers,Nkola Mkhwanazi,60,,normal,RSSSF
+2003-04-0123,Manzini Wanderers,Thulani Zwane,83,,normal,RSSSF
+2003-04-0124,Hub Sundowns,Vusi ‘Koshie’ Thumbathi,68,,penalti,RSSSF
+2003-04-0124,Moneni Pirates,Nhlanhla ‘Madida’ Mabuza,40,,normal,RSSSF
+2003-04-0124,Moneni Pirates,Goodwill Magagula,63,,normal,RSSSF
+2003-04-0125,Young Buffaloes,Nhlanhla Nkambule,71,,normal,RSSSF
+2003-04-0125,Mhlume United,Civil Matsebula,37,,normal,RSSSF
+2003-04-0125,Mhlume United,Civil Matsebula,65,,normal,RSSSF
+2003-04-0125,Mhlume United,Khayelihle ‘Khalas’ Dlamini,83,,normal,RSSSF
+2003-04-0125,Mhlume United,Khayelihle ‘Khalas’ Dlamini,90,,normal,RSSSF
+2003-04-0126,Manzini Sundowns,Bheki ‘Sbera’ Ndzimandze,19,,normal,RSSSF
+2003-04-0126,Manzini Sundowns,Bheki ‘Sbera’ Ndzimandze,45,,normal,RSSSF
+2003-04-0126,Mbabane Swallows,Mfanafuthi ‘Taribo’ Bhembe,86,,normal,RSSSF
+2003-04-0128,Mbabane Highlanders,Mxolisi ‘Tico Tico’ Dlamini,9,,normal,RSSSF
+2003-04-0128,Mhlambanyatsi Rovers,Gcina Mazibuko,72,,normal,RSSSF
+2004-05-0001,Mhlambanyatsi Rovers,Mduduzi 'Aghahowa' Mdluli,67,,normal,RSSSF
+2004-05-0001,Mhlambanyatsi Rovers,Sifiso 'Mangweni' Zwane,80,,normal,RSSSF
+2004-05-0001,Mhlambanyatsi Rovers,Gcina 'Kwere' Mazibuko,91,,normal,RSSSF
+2004-05-0003,Manzini Sundowns,Nsizwa Mkhatshwa,39,,normal,RSSSF
+2004-05-0004,Royal Leopards,Bongiswa 'Romario' Nhlabatsi,72,,normal,RSSSF
+2004-05-0004,Royal Leopards,Makhosi 'Cosmo' Dlamini,75,,normal,RSSSF
+2004-05-0004,Royal Leopards,Mcolisi 'Stopper' Mtsetfwa,91,,normal,RSSSF
+2004-05-0006,Green Mamba,Simon 'Si' Khumalo,21,,penalti,RSSSF
+2004-05-0006,Green Mamba,Mfanzile 'Rounder' Myeni,37,,normal,RSSSF
+2004-05-0007,Manzini Wanderers,Mduduzi 'Street Dance' Sibiya,73,,normal,RSSSF
+2004-05-0007,Manzini Sundowns,John Gama,39,,normal,RSSSF
+2004-05-0008,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,43,,normal,RSSSF
+2004-05-0009,Mhlume United,Themba Nkambule,2,,normal,RSSSF
+2004-05-0009,Mhlume United,Themba Nkambule,50,,normal,RSSSF
+2004-05-0010,Moneni Pirates,Clen Boy Dube,5,,normal,RSSSF
+2004-05-0010,Moneni Pirates,Agrippa Dlamini,9,,normal,RSSSF
+2004-05-0010,Moneni Pirates,Sanele Dlamini,32,,normal,RSSSF
+2004-05-0010,Moneni Pirates,Sanele Dlamini,34,,normal,RSSSF
+2004-05-0010,Moneni Pirates,Sebenele Dlamini,80,,normal,RSSSF
+2004-05-0010,Hub Sundowns,Themba Kunene,24,,normal,RSSSF
+2004-05-0011,Green Mamba,Mbuso Gina,4,,normal,RSSSF
+2004-05-0011,Green Mamba,Mbuso Gina,10,,normal,RSSSF
+2004-05-0011,Green Mamba,Danny Mumba,54,,normal,RSSSF
+2004-05-0012,Royal Leopards,Menzi 'Flying Ghost' Sibiya,42,,normal,RSSSF
+2004-05-0012,Royal Leopards,George Dlamini,86,,normal,RSSSF
+2004-05-0012,Mhlambanyatsi Rovers,Mphile Tsabedze,44,,normal,RSSSF
+2004-05-0013,Manzini Sundowns,Clement Mkhatjwa,79,,normal,RSSSF
+2004-05-0013,Green Mamba,Mbuso Gina,37,,normal,RSSSF
+2004-05-0015,Mhlume United,Khayelihle Dlamini,19,,normal,RSSSF
+2004-05-0016,Ubombo Sugar,Thobile Hlophe,19,,normal,RSSSF
+2004-05-0017,Young Buffaloes,Salebona Jele,44,,normal,RSSSF
+2004-05-0017,Royal Leopards,Bongiswa 'Romario' Nhlabatsi,10,,normal,RSSSF
+2004-05-0017,Royal Leopards,Sifiso 'Nuro' Ntibane,42,,normal,RSSSF
+2004-05-0017,Royal Leopards,Sifiso 'Nuro' Ntibane,61,,normal,RSSSF
+2004-05-0017,Royal Leopards,Sifiso 'Nuro' Ntibane,87,,normal,RSSSF
+2004-05-0018,Manzini Wanderers,Patrick 'Nkola' Mkhwanazi,35,,normal,RSSSF
+2004-05-0018,Manzini Wanderers,Patrick 'Nkola' Mkhwanazi,72,,normal,RSSSF
+2004-05-0018,Mbabane Highlanders,Charles Mamba,86,,normal,RSSSF
+2004-05-0020,Ubombo Sugar,Dumisani Nkambule,23,,normal,RSSSF
+2004-05-0021,Mhlume United,Themba Nkambule,85,,normal,RSSSF
+2004-05-0022,Green Mamba,Kelvin Mamba,16,,normal,RSSSF
+2004-05-0022,Green Mamba,Kelvin Mamba,50,,normal,RSSSF
+2004-05-0022,Green Mamba,Kelvin Mamba,60,,normal,RSSSF
+2004-05-0022,Green Mamba,Maxwell 'king Dunga' Zikalala,44,,normal,RSSSF
+2004-05-0022,Green Mamba,Mbuso Gina,87,,normal,RSSSF
+2004-05-0022,Moneni Pirates,Goodwill Magagula,25,,normal,RSSSF
+2004-05-0023,Royal Leopards,Menzi 'Flying Ghost' Sibiya,18,,normal,RSSSF
+2004-05-0023,Manzini Sundowns,Sandile Mdlovu,85,,normal,RSSSF
+2004-05-0023,Manzini Sundowns,Sandile Mdlovu,92,,normal,RSSSF
+2004-05-0024,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,36,,penalti,RSSSF
+2004-05-0024,Mbabane Swallows,Siboniso Made,39,,normal,RSSSF
+2004-05-0024,Mbabane Swallows,Zweli 'Kaizer' Zwane,76,,normal,RSSSF
+2004-05-0025,Manzini Sundowns,Sandile Mdlovu,4,,normal,RSSSF
+2004-05-0026,Mbabane Highlanders,Maqoma Nkohlo,47,,normal,RSSSF
+2004-05-0026,Mbabane Highlanders,Maqoma Nkohlo,81,,normal,RSSSF
+2004-05-0027,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,17,,normal,RSSSF
+2004-05-0027,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,52,,normal,RSSSF
+2004-05-0027,Mbabane Swallows,Mzwandile Mamba,80,,normal,RSSSF
+2004-05-0027,Mbabane Swallows,Bheki Hlophe,86,,normal,RSSSF
+2004-05-0028,Mhlambanyatsi Rovers,Sifiso 'Mangweni' Zwane,43,,normal,RSSSF
+2004-05-0028,Young Buffaloes,Zweli 'Stopper' Msibi,80,,normal,RSSSF
+2004-05-0029,Green Mamba,Danny Mumba,12,,normal,RSSSF
+2004-05-0029,Green Mamba,Sicelo 'Wire' Mazibuko,55,,normal,RSSSF
+2004-05-0029,Green Mamba,Kelvin Mamba,65,,normal,RSSSF
+2004-05-0030,Royal Leopards,Sifiso 'Nuro' Ntibane,40,,normal,RSSSF
+2004-05-0031,Mhlambanyatsi Rovers,Lwazi 'Zidane' Maziya,45,,normal,RSSSF
+2004-05-0031,Mhlambanyatsi Rovers,Mfanzile 'Fash' Dlamini,85,,normal,RSSSF
+2004-05-0031,Green Mamba,Mfanzile 'Rounder' Myeni,28,,penalti,RSSSF
+2004-05-0031,Green Mamba,Danny Mumba,65,,normal,RSSSF
+2004-05-0032,Young Buffaloes,Zibuse Dlamini,28,,normal,RSSSF
+2004-05-0033,Manzini Wanderers,Percy Dlamini,84,,normal,RSSSF
+2004-05-0034,Mhlume United,Nhlanhla Mamba,52,,normal,RSSSF
+2004-05-0034,Royal Leopards,Wonder Masuku,6,,normal,RSSSF
+2004-05-0034,Royal Leopards,Morris Dlamini,19,,normal,RSSSF
+2004-05-0034,Royal Leopards,Sifiso 'Nuro' Ntibane,73,,normal,RSSSF
+2004-05-0036,Moneni Pirates,Sanele Dlamini,39,,normal,RSSSF
+2004-05-0036,Moneni Pirates,Bongani 'Mthwalo' Dlamini,45,,normal,RSSSF
+2004-05-0037,Moneni Pirates,Bongani 'Mthwalo' Dlamini,5,,normal,RSSSF
+2004-05-0037,Mhlambanyatsi Rovers,Mfanzile 'Fash' Dlamini,41,,normal,RSSSF
+2004-05-0037,Mhlambanyatsi Rovers,Sifiso 'Mangweni' Zwane,67,,normal,RSSSF
+2004-05-0038,Mbabane Highlanders,Maqoma Nkhohlo,34,,normal,RSSSF
+2004-05-0039,Mhlume United,Ndumiso Sacolo,9,,normal,RSSSF
+2004-05-0039,Mhlume United,Sihle 'Lalas' Dlamini,34,,normal,RSSSF
+2004-05-0039,Mhlume United,Sihle 'Lalas' Dlamini,44,,normal,RSSSF
+2004-05-0039,Manzini Sundowns,Bheki 'Sbera' Ndzimandze,64,,normal,RSSSF
+2004-05-0043,Mbabane Swallows,Zweli 'Kaizer' Zwane,51,,normal,RSSSF
+2004-05-0043,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,87,,normal,RSSSF
+2004-05-0045,Moneni Pirates,Seluleko,50,,normal,RSSSF
+2004-05-0045,Moneni Pirates,Sanele Dlamini,85,,normal,RSSSF
+2004-05-0048,Green Mamba,Kelvin Mamba,43,,normal,RSSSF
+2004-05-0048,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,23,,normal,RSSSF
+2004-05-0048,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,90,,normal,RSSSF
+2004-05-0048,Mbabane Swallows,Zweli 'Kaizer' Zwane,62,,normal,RSSSF
+2004-05-0049,Royal Leopards,Makhosi 'Cosmo' Dlamini,61,,normal,RSSSF
+2004-05-0050,Moneni Pirates,Goodwill Magagula,33,,normal,RSSSF
+2004-05-0050,Moneni Pirates,Clenboy Dube,85,,normal,RSSSF
+2004-05-0050,Mbabane Swallows,Mfanafuthi 'Taribo' Bhembe,70,,normal,RSSSF
+2004-05-0053,Ubombo Sugar,Thobile Hlophe,25,,normal,RSSSF
+2004-05-0053,Ubombo Sugar,Thobile Hlophe,49,,normal,RSSSF
+2004-05-0053,Manzini Wanderers,Patrick 'Nkola' Mkhwanazi,54,,penalti,RSSSF
+2004-05-0054,Mhlambanyatsi Rovers,Sifiso 'Mangweni' Zwane,85,,normal,RSSSF
+2004-05-0056,Mbabane Highlanders,Pat Nkambule,20,,normal,RSSSF
+2004-05-0056,Mbabane Highlanders,Balindile Mabuza,62,,normal,RSSSF
+2004-05-0057,Mhlambanyatsi Rovers,Mxolisi 'Mkangiri' Thole,40,,normal,RSSSF
+2004-05-0057,Hub Sundowns,Ronnie du Pont,60,,normal,RSSSF
+2004-05-0058,Moneni Pirates,Sanele Dlamini,68,,normal,RSSSF
+2004-05-0058,Young Buffaloes,Salebona Jele,30,,normal,RSSSF
+2004-05-0059,Mbabane Highlanders,Sdira Dlamini,60,,penalti,RSSSF
+2004-05-0061,Ubombo Sugar,Mbongiseni Thwala,55,,normal,RSSSF
+2004-05-0062,Manzini Sundowns,Collen Salelwako,80,,normal,RSSSF
+2004-05-0062,Mbabane Swallows,Lunga 'Kanu' Nxumalo,35,,normal,RSSSF
+2004-05-0062,Mbabane Swallows,Lunga 'Kanu' Nxumalo,70,,normal,RSSSF
+2004-05-0062,Mbabane Swallows,Siphamndla Dlamini,59,,normal,RSSSF
+2004-05-0062,Mbabane Swallows,Mzwandile Mamba,82,,normal,RSSSF
+2004-05-0063,Moneni Pirates,Sanele Dlamini,58,,normal,RSSSF
+2004-05-0063,Manzini Sundowns,Smolly Tshabalala,36,,normal,RSSSF
+2004-05-0064,Mbabane Swallows,Mzwandile Mamba,75,,normal,RSSSF
+2004-05-0065,Hub Sundowns,Manqoba Tsabedze,28,,normal,RSSSF
+2004-05-0065,Hub Sundowns,Themba Kunene,67,,normal,RSSSF
+2004-05-0065,Royal Leopards,Bonkhe Dlamini,75,,normal,RSSSF
+2004-05-0066,Manzini Wanderers,Phumlani 'Botsotso' Jele,77,,normal,RSSSF
+2004-05-0066,Mhlambanyatsi Rovers,Gcina 'Kwere' Mazibuko,66,,normal,RSSSF
+2004-05-0068,Green Mamba,Simon 'Si' Khumalo,27,,normal,RSSSF
+2004-05-0069,Hub Sundowns,Mbongiseni 'Muti' Thwala,83,,normal,RSSSF
+2004-05-0071,Mhlambanyatsi Rovers,Mfanzile 'Fash' Dlamini,45,,normal,RSSSF
+2004-05-0071,Mhlambanyatsi Rovers,Gcina 'Kwere' Mazibuko,62,,normal,RSSSF
+2004-05-0071,Royal Leopards,Sihle Sukati,29,,normal,RSSSF
+2004-05-0071,Royal Leopards,Sihle Sukati,53,,normal,RSSSF
+2004-05-0072,Mbabane Highlanders,Brian 'Kosh' Dlamini,65,,normal,RSSSF
+2004-05-0072,Mbabane Highlanders,Balindile Mabuza,79,,normal,RSSSF
+2004-05-0072,Mbabane Swallows,Darren Christie,74,,normal,RSSSF
+2004-05-0073,Green Mamba,Simon Khumalo,18,,normal,RSSSF
+2004-05-0073,Green Mamba,Kelvin Mamba,79,,normal,RSSSF
+2004-05-0074,Manzini Sundowns,Collen Salelwako,28,,penalti,RSSSF
+2004-05-0074,Manzini Wanderers,Bheki Masina,5,,normal,RSSSF
+2004-05-0074,Manzini Wanderers,Sive 'Trompies' Dlamini,59,,normal,RSSSF
+2004-05-0074,Manzini Wanderers,Mduduzi 'Street' Sibiya,67,,penalti,RSSSF
+2004-05-0077,Mhlambanyatsi Rovers,Lwazi 'Zidane' Maziya,9,,normal,RSSSF
+2004-05-0077,Mhlambanyatsi Rovers,Sifiso 'Mangweni' Zwane,80,,normal,RSSSF
+2004-05-0078,Mbabane Swallows,Darren Christie,4,,normal,RSSSF
+2004-05-0078,Mbabane Swallows,Darren Christie,8,,normal,RSSSF
+2004-05-0078,Mbabane Swallows,Lunga 'Kanu' Nxumalo,28,,normal,RSSSF
+2004-05-0078,Mbabane Swallows,S phamandla Dlamini,38,,normal,RSSSF
+2004-05-0078,Mbabane Swallows,Bongani Mdaka,44,,contra,RSSSF
+2004-05-0078,Mbabane Swallows,Mzwandile Mamba,87,,normal,RSSSF
+2004-05-0078,Mbabane Swallows,Kaizer Zwane,89,,normal,RSSSF
+2004-05-0078,Mhlume United,Themba Simelane,10,,normal,RSSSF
+2004-05-0079,Ubombo Sugar,Mbongiseni Thwala,78,,normal,RSSSF
+2004-05-0079,Manzini Sundowns,Clement Mkhatshwa,24,,normal,RSSSF
+2004-05-0079,Manzini Sundowns,Clement Mkhatshwa,63,,normal,RSSSF
+2004-05-0081,Manzini Sundowns,Nsizwa Mkhatjwa,55,,normal,RSSSF
+2004-05-0082,Mhlume United,Civil Matsebula,28,,normal,RSSSF
+2004-05-0084,Royal Leopards,Sihle Sukati,84,,normal,RSSSF
+2004-05-0085,Manzini Wanderers,Wandile Mdluli,5,,normal,RSSSF
+2004-05-0085,Manzini Wanderers,Samkeliso Mkhonta,20,,penalti,RSSSF
+2004-05-0086,Mbabane Swallows,Mzwandile Mamba,45,,normal,RSSSF
+2004-05-0086,Mbabane Swallows,Mzwandile Mamba,78,,normal,RSSSF
+2004-05-0087,Young Buffaloes,Salebona Jele,78,,normal,RSSSF
+2004-05-0087,Young Buffaloes,Mathokoza Dlamini,87,,normal,RSSSF
+2004-05-0087,Mbabane Swallows,Ntokozo 'Ganda' Dlamini,11,,normal,RSSSF
+2004-05-0087,Mbabane Swallows,Mzwandile 'Toyota' Mamba,29,,normal,RSSSF
+2004-05-0087,Mbabane Swallows,Mzwandile 'Toyota' Mamba,38,,penalti,RSSSF
+2004-05-0090,Royal Leopards,Vusi 'Shoes' Dlamini,36,,penalti,RSSSF
+2004-05-0090,Hub Sundowns,Manqoba Tsabedze,44,,normal,RSSSF
+2004-05-0092,Green Mamba,Mphile Dlamini,30,,normal,RSSSF
+2004-05-0092,Green Mamba,Mphile Dlamini,53,,normal,RSSSF
+2004-05-0092,Mbabane Highlanders,Nana Dlamini,67,,normal,RSSSF
+2004-05-0095,Manzini Sundowns,Smolly Shabalala,52,,normal,RSSSF
+2004-05-0095,Manzini Sundowns,Colleen Salelwako,60,,normal,RSSSF
+2004-05-0095,Manzini Sundowns,Clement,74,,normal,RSSSF
+2004-05-0095,Mbabane Highlanders,Nana Dlamini,27,,normal,RSSSF
+2004-05-0096,Mbabane Swallows,Mgonodi 'Goni' Sidell,27,,normal,RSSSF
+2004-05-0096,Manzini Wanderers,Sifiso Zwane,37,,normal,RSSSF
+2004-05-0097,Moneni Pirates,Sanele Dlamini,22,,normal,RSSSF
+2004-05-0097,Moneni Pirates,Saluleko Magwaza,60,,normal,RSSSF
+2004-05-0097,Ubombo Sugar,Mbongiseni Thwala,89,,penalti,RSSSF
+2004-05-0098,Green Mamba,Kelvin Mamba,67,,normal,RSSSF
+2004-05-0099,Royal Leopards,Sihle Sukati,27,,normal,RSSSF
+2004-05-0100,Mbabane Swallows,Mzwandile Mamba,57,,normal,RSSSF
+2004-05-0100,Mbabane Swallows,Mzwandile Mamba,75,,penalti,RSSSF
+2004-05-0100,Mbabane Swallows,Darren Christie,66,,normal,RSSSF
+2004-05-0100,Mbabane Swallows,Majaheni Hlatshwako,88,,normal,RSSSF
+2004-05-0100,Hub Sundowns,David Terblanche,1,,normal,RSSSF
+2004-05-0102,Green Mamba,Kelvin Mamba,15,,normal,RSSSF
+2004-05-0102,Green Mamba,Nkosingiphile Dlamini,23,,normal,RSSSF
+2004-05-0102,Green Mamba,Maxwell 'King Dunga' Zikalala,,,normal,RSSSF
+2004-05-0103,Mhlambanyatsi Rovers,Mfanzile 'Fash' Dlamini,21,,normal,RSSSF
+2004-05-0103,Mhlambanyatsi Rovers,Mfanzile 'Fash' Dlamini,46,,normal,RSSSF
+2004-05-0103,Mhlambanyatsi Rovers,Timothy Mathonsi,79,,normal,RSSSF
+2004-05-0104,Manzini Sundowns,Smolly Tshabalala,,,normal,RSSSF
+2004-05-0106,Green Mamba,Maxwell Zikalala,52,,normal,RSSSF
+2004-05-0106,Green Mamba,Mfanzile 'Rounder' Myeni,69,,normal,RSSSF
+2004-05-0106,Green Mamba,Mfanzile 'Rounder' Myeni,85,,normal,RSSSF
+2004-05-0107,Manzini Sundowns,Colleen Salelwako,22,,normal,RSSSF
+2004-05-0107,Manzini Sundowns,Colleen Salelwako,78,,normal,RSSSF
+2004-05-0107,Manzini Sundowns,Clement Sibandze,84,,normal,RSSSF
+2004-05-0107,Mhlume United,Khayelihle Dlamini,81,,normal,RSSSF
+2004-05-0108,Royal Leopards,Uladi Phiri,55,,normal,RSSSF
+2004-05-0108,Mbabane Swallows,Mzwandile Mamba,89,,normal,RSSSF
+2004-05-0109,Moneni Pirates,Thabiso Zungu,27,,normal,RSSSF
+2004-05-0111,Mbabane Highlanders,Maqoma 'Gor Mahia' Nkohlo,4,,normal,RSSSF
+2004-05-0111,Mbabane Highlanders,Maqoma 'Gor Mahia' Nkohlo,59,,normal,RSSSF
+2004-05-0111,Mbabane Highlanders,Mugabe 'Giggs' Makama,88,,normal,RSSSF
+2004-05-0111,Ubombo Sugar,Sydney Nxumalo,76,,normal,RSSSF
+2004-05-0112,Manzini Sundowns,Zakhele Mabuza,4,,normal,RSSSF
+2004-05-0112,Young Buffaloes,Salebona Jele,11,,normal,RSSSF
+2004-05-0113,Green Mamba,Maxwell 'King Dunga' Zikalala,7,,normal,RSSSF
+2004-05-0113,Green Mamba,Maxwell 'King Dunga' Zikalala,44,,normal,RSSSF
+2004-05-0113,Green Mamba,Kelvin Mamba,41,,normal,RSSSF
+2004-05-0113,Royal Leopards,Sifiso 'Nuro' Ntibane,6,,normal,RSSSF
+2004-05-0113,Royal Leopards,Sifiso 'Nuro' Ntibane,40,,normal,RSSSF
+2004-05-0113,Royal Leopards,Codesa Maseko,47,,contra,RSSSF
+2004-05-0113,Royal Leopards,Menzi Sibiya,86,,normal,RSSSF
+2004-05-0114,Ubombo Sugar,Busi Ndzinisa,88,,normal,RSSSF
+2004-05-0115,Mbabane Swallows,Menzi Gamedze,45,,normal,RSSSF
+2004-05-0117,Mbabane Highlanders,Maqoma Nkohlo,77,,normal,RSSSF
+2004-05-0117,Mbabane Highlanders,Nana Dlamini,82,,normal,RSSSF
+2004-05-0117,Hub Sundowns,Vusi Thumbatha,34,,normal,RSSSF
+2004-05-0119,Young Buffaloes,Malungisa,75,,normal,RSSSF
+2004-05-0119,Moneni Pirates,Seluleko Magwaza,66,,normal,RSSSF
+2004-05-0120,Mbabane Highlanders,Sandile Sacolo,10,,normal,RSSSF
+2004-05-0121,Royal Leopards,Bongiswa,,,normal,RSSSF
+2004-05-0121,Royal Leopards,Morris,,,normal,RSSSF
+2004-05-0121,Royal Leopards,Cosmo,,,normal,RSSSF
+2004-05-0122,Mbabane Swallows,Mzwandile 'Toyota' Mamba,57,,penalti,RSSSF
+2004-05-0123,Green Mamba,Maxwell 'King Dunga' Zikalala,26,,normal,RSSSF
+2004-05-0123,Green Mamba,Maxwell 'King Dunga' Zikalala,34,,normal,RSSSF
+2004-05-0123,Green Mamba,Maxwell 'King Dunga' Zikalala,77,,normal,RSSSF
+2004-05-0123,Green Mamba,Mfanzile 'Rounder' Myeni,39,,penalti,RSSSF
+2004-05-0123,Manzini Wanderers,Bheki Masina,21,,normal,RSSSF
+2004-05-0123,Manzini Wanderers,Samkeliso Mkhonta,78,,penalti,RSSSF
+2004-05-0126,Green Mamba,Mphile Dlamini,39,,normal,RSSSF
+2004-05-0126,Green Mamba,Maxwell 'King Dunga' Zikalala,70,,normal,RSSSF
+2004-05-0126,Manzini Sundowns,Colleen Salelwako,88,,normal,RSSSF
+2004-05-0127,Mhlambanyatsi Rovers,Mxolisi Thole,9,,normal,RSSSF
+2004-05-0127,Mhlambanyatsi Rovers,Mfanzile 'Fash' Dlamini,14,,normal,RSSSF
+2004-05-0129,Hub Sundowns,David Terblanche,19,,normal,RSSSF
+2004-05-0129,Ubombo Sugar,Mbongiseni Thwala,31,,normal,RSSSF
+2004-05-0129,Ubombo Sugar,Mbongiseni Thwala,65,,normal,RSSSF
+2004-05-0130,Royal Leopards,Menzi 'Flying Ghost',9,,normal,RSSSF
+2004-05-0130,Royal Leopards,Sifiso 'Nuro' Ntibane,78,,normal,RSSSF
+2004-05-0130,Young Buffaloes,Sifiso 'Nuro' Ntibane,44,,contra,RSSSF
+2004-05-0133,Manzini Sundowns,Colleen Salelwako,9,,normal,RSSSF
+2004-05-0133,Manzini Sundowns,Colleen Salelwako,21,,normal,RSSSF
+2004-05-0133,Manzini Sundowns,Sifiso Mkhabela,68,,normal,RSSSF
+2004-05-0134,Mbabane Highlanders,Sandile Sacolo,16,,normal,RSSSF
+2004-05-0134,Mbabane Highlanders,Charles Mamba,53,,normal,RSSSF
+2004-05-0134,Mbabane Highlanders,Balindile Mabuza,72,,normal,RSSSF
+2005-06-0002,Mhlambanyatsi Rovers,Mfanfikile Dlamini,,,normal,RSSSF
+2005-06-0002,Mhlambanyatsi Rovers,Mfanzile Dlamini,,,normal,RSSSF
+2005-06-0002,Mhlambanyatsi Rovers,Mxolisi Thole,,,normal,RSSSF
+2005-06-0003,Malanti Chiefs,Sabelo Hlatjwako,93,,normal,RSSSF
+2005-06-0003,Royal Leopards,Absalom Dlamini,51,,penalti,RSSSF
+2005-06-0003,Royal Leopards,Mxolisi Mtsetfwa,56,,normal,RSSSF
+2005-06-0004,Mbabane Swallows,Manqoba Kunene,39,,penalti,RSSSF
+2005-06-0004,Mbabane Highlanders,Mduduzi Mdluli,68,,penalti,RSSSF
+2005-06-0005,RSSC United,Manqoba Dlamini,5,,normal,RSSSF
+2005-06-0005,RSSC United,Themba Nkambule,66,,normal,RSSSF
+2005-06-0005,Green Mamba,Mbuso Gina,15,,normal,RSSSF
+2005-06-0006,Moneni Pirates,Sibusiso Mdluli,51,,normal,RSSSF
+2005-06-0006,Moneni Pirates,Clenboy Dube,73,,normal,RSSSF
+2005-06-0006,Young Buffaloes,Jabulani Dlamini,61,,normal,RSSSF
+2005-06-0007,Young Buffaloes,Mduduzi Sibiya,45,,normal,RSSSF
+2005-06-0007,Mhlambanyatsi Rovers,Mxolisi Thole,48,,normal,RSSSF
+2005-06-0007,Mhlambanyatsi Rovers,Mfanzile Dlamini,56,,normal,RSSSF
+2005-06-0007,Mhlambanyatsi Rovers,Mpendulo Kunene,72,,penalti,RSSSF
+2005-06-0008,Royal Leopards,Mzwandile Mamba,16,,normal,RSSSF
+2005-06-0008,Royal Leopards,Sifiso Ntibane,34,,normal,RSSSF
+2005-06-0008,Royal Leopards,Sifiso Ntibane,37,,normal,RSSSF
+2005-06-0008,Royal Leopards,Menzi Sibiya,40,,normal,RSSSF
+2005-06-0008,Royal Leopards,Mxolisi Mtsetfwa,42,,normal,RSSSF
+2005-06-0010,Mbabane Swallows,Manqoba Kunene,2,,normal,RSSSF
+2005-06-0010,Mbabane Swallows,Manqoba Kunene,40,,normal,RSSSF
+2005-06-0011,Malanti Chiefs,Vusi Shiba,16,,normal,RSSSF
+2005-06-0011,Malanti Chiefs,Vusi Shiba,94,,normal,RSSSF
+2005-06-0011,Malanti Chiefs,Bheki Dlamini,74,,normal,RSSSF
+2005-06-0011,Manzini Sundowns,Zakhele Mabuza,24,,penalti,RSSSF
+2005-06-0011,Manzini Sundowns,Zakhele Mabuza,47,,penalti,RSSSF
+2005-06-0012,Eleven Men in Flight,Bobo Mandlate,32,,penalti,RSSSF
+2005-06-0013,Mhlambanyatsi Rovers,Mfanfikile Dlamini,64,,normal,RSSSF
+2005-06-0013,Mhlambanyatsi Rovers,Mfanzile Dlamini,67,,normal,RSSSF
+2005-06-0014,Malanti Chiefs,Vusi Shiba,45,,normal,RSSSF
+2005-06-0014,Malanti Chiefs,Vusi Shiba,53,,normal,RSSSF
+2005-06-0014,Mbabane Swallows,Dennis Fakudze,92,,normal,RSSSF
+2005-06-0015,Young Buffaloes,Zibuse Dlamini,46,,penalti,RSSSF
+2005-06-0015,Young Buffaloes,Zibuse Dlamini,57,,normal,RSSSF
+2005-06-0015,Young Buffaloes,Malungisa Dlamini,72,,normal,RSSSF
+2005-06-0016,Eleven Men in Flight,Dinis Mandlate,23,,normal,RSSSF
+2005-06-0016,Royal Leopards,Nsizwa Dlamini,26,,normal,RSSSF
+2005-06-0017,Mbabane Highlanders,Mduduzi Mdluli,21,,penalti,RSSSF
+2005-06-0017,Mbabane Highlanders,Mduduzi Mdluli,68,,normal,RSSSF
+2005-06-0017,Moneni Pirates,Sibusiso Mdluli,45,,normal,RSSSF
+2005-06-0017,Moneni Pirates,Agrippa Dlamini,49,,normal,RSSSF
+2005-06-0018,Manzini Wanderers,Sandile Ginindza,26,,normal,RSSSF
+2005-06-0018,Green Mamba,Kelvin Mamba,4,,normal,RSSSF
+2005-06-0018,Green Mamba,Kelvin Mamba,65,,normal,RSSSF
+2005-06-0019,Royal Leopards,Sifiso Ntibane,47,,normal,RSSSF
+2005-06-0019,Manzini Wanderers,Thami Mofokeng,49,,normal,RSSSF
+2005-06-0020,Manzini Sundowns,Sifiso Mkhabela,12,,normal,RSSSF
+2005-06-0022,Young Buffaloes,Jabulani Dlamini,26,,normal,RSSSF
+2005-06-0022,Young Buffaloes,Jabulani Dlamini,77,,normal,RSSSF
+2005-06-0022,Malanti Chiefs,Sabelo Hlatjwako,18,,normal,RSSSF
+2005-06-0023,Mbabane Highlanders,Charles Mamba,12,,normal,RSSSF
+2005-06-0023,Mbabane Highlanders,Mgabe Makama,28,,normal,RSSSF
+2005-06-0023,Mbabane Highlanders,Mduduzi Mdluli,44,,normal,RSSSF
+2005-06-0023,Mbabane Highlanders,Nana Dlamini,50,,normal,RSSSF
+2005-06-0023,Eleven Men in Flight,Joseph Mandlate,49,,normal,RSSSF
+2005-06-0024,Mbabane Swallows,Wonder Nhleko,4,,normal,RSSSF
+2005-06-0025,Manzini Wanderers,Ngwazi Nxumalo,35,,penalti,RSSSF
+2005-06-0025,Mhlambanyatsi Rovers,Melusi Ndlangamandla,19,,normal,RSSSF
+2005-06-0027,Young Buffaloes,Jabulani Dlamini,27,,normal,RSSSF
+2005-06-0027,Young Buffaloes,Sipho Ndlovu,86,,normal,RSSSF
+2005-06-0028,Royal Leopards,Gcina Mazibuko,45,,normal,RSSSF
+2005-06-0028,Royal Leopards,Sifiso Ntibane,56,,normal,RSSSF
+2005-06-0029,Manzini Sundowns,Zakhele Mabuza,63,,penalti,RSSSF
+2005-06-0029,RSSC United,Wandile Dlamini,39,,normal,RSSSF
+2005-06-0030,Eleven Men in Flight,Bheki Mathonsi,15,,normal,RSSSF
+2005-06-0030,Eleven Men in Flight,Dennis Joachim Mandlate,23,,penalti,RSSSF
+2005-06-0030,Eleven Men in Flight,Antonio Massichane,54,,normal,RSSSF
+2005-06-0030,Moneni Pirates,Muzi Dlamini,21,,normal,RSSSF
+2005-06-0030,Moneni Pirates,Thulani Masina,26,,normal,RSSSF
+2005-06-0030,Moneni Pirates,Bheki Dlamini,69,,normal,RSSSF
+2005-06-0030,Moneni Pirates,Sibusiso Mdluli,70,,normal,RSSSF
+2005-06-0031,Mbabane Swallows,Siphiwe Ndlangamandla,45,,normal,RSSSF
+2005-06-0031,Royal Leopards,Gcina Mazibuko,27,,normal,RSSSF
+2005-06-0031,Royal Leopards,Mzwandile Mamba,58,,normal,RSSSF
+2005-06-0032,RSSC United,Themba Nkambule,90,,normal,RSSSF
+2005-06-0032,Manzini Wanderers,Doctor Nxumalo,8,,normal,RSSSF
+2005-06-0032,Manzini Wanderers,Sifiso Zwane,45,,normal,RSSSF
+2005-06-0033,Eleven Men in Flight,Bhekithemba Maziya,4,,normal,RSSSF
+2005-06-0033,Eleven Men in Flight,Bhekithemba Maziya,62,,normal,RSSSF
+2005-06-0033,Eleven Men in Flight,Zwelakhe Maziya,25,,normal,RSSSF
+2005-06-0033,Eleven Men in Flight,Jose Antonio,78,,normal,RSSSF
+2005-06-0033,Eleven Men in Flight,Jose Antonio,86,,normal,RSSSF
+2005-06-0034,Mbabane Highlanders,Mxolisi 'Nana' Dlamini,26,,normal,RSSSF
+2005-06-0034,Mbabane Highlanders,Mxolisi 'Nana' Dlamini,71,,normal,RSSSF
+2005-06-0034,Manzini Sundowns,Sibusiso Dlamini,77,,normal,RSSSF
+2005-06-0035,Moneni Pirates,Muzi Dlamini,52,,penalti,RSSSF
+2005-06-0035,Mhlambanyatsi Rovers,Sifiso Gama,24,,normal,RSSSF
+2005-06-0035,Mhlambanyatsi Rovers,Sifiso Gama,59,,normal,RSSSF
+2005-06-0035,Mhlambanyatsi Rovers,Sifiso Gama,76,,normal,RSSSF
+2005-06-0035,Mhlambanyatsi Rovers,Sifiso Gama,86,,normal,RSSSF
+2005-06-0036,Green Mamba,Mphushana Manyatsi,21,,normal,RSSSF
+2005-06-0036,Green Mamba,Simon Khumalo,78,,normal,RSSSF
+2005-06-0036,Green Mamba,Mphile Dlamini,90,,normal,RSSSF
+2005-06-0037,Manzini Wanderers,Jomo Ginindza,69,,normal,RSSSF
+2005-06-0037,Mbabane Swallows,Wonder Nhleko,42,,normal,RSSSF
+2005-06-0038,Royal Leopards,Gcina Mazibuko,6,,normal,RSSSF
+2005-06-0038,Royal Leopards,Sifiso Ntibane,73,,normal,RSSSF
+2005-06-0038,Manzini Sundowns,Colleen Salelwako,37,,normal,RSSSF
+2005-06-0039,Mbabane Highlanders,Goodwill Thwala,32,,contra,RSSSF
+2005-06-0039,Young Buffaloes,Salebona Jele,35,,normal,RSSSF
+2005-06-0040,RSSC United,Themba Nkambule,22,,normal,RSSSF
+2005-06-0040,Eleven Men in Flight,Zwelakhe Maziya,17,,normal,RSSSF
+2005-06-0040,Eleven Men in Flight,Antonio Massichane,48,,normal,RSSSF
+2005-06-0041,Malanti Chiefs,Zakhe Magagula,10,,normal,RSSSF
+2005-06-0041,Malanti Chiefs,Vusi Shiba,81,,normal,RSSSF
+2005-06-0043,Mhlambanyatsi Rovers,Timothy Mathonsi,45,,normal,RSSSF
+2005-06-0043,Mbabane Swallows,Darren Christie,2,,normal,RSSSF
+2005-06-0043,Mbabane Swallows,Lunga Nxumalo,43,,normal,RSSSF
+2005-06-0046,Malanti Chiefs,Vusi Shiba,80,,normal,RSSSF
+2005-06-0048,Young Buffaloes,Salebona Jele,29,,normal,RSSSF
+2005-06-0048,Young Buffaloes,Salebona Jele,64,,normal,RSSSF
+2005-06-0048,Manzini Wanderers,Wandile Matsebula,17,,normal,RSSSF
+2005-06-0048,Manzini Wanderers,Doctor Nxumalo,62,,normal,RSSSF
+2005-06-0049,Manzini Wanderers,Thami Mofokeng,12,,normal,RSSSF
+2005-06-0051,Mbabane Swallows,Darren Christie,18,,normal,RSSSF
+2005-06-0051,Green Mamba,Nkosingiphile Dlamini,77,,normal,RSSSF
+2005-06-0052,Mbabane Highlanders,Charles Mamba,13,,normal,RSSSF
+2005-06-0052,Mhlambanyatsi Rovers,Mfanzile Dlamini,52,,normal,RSSSF
+2005-06-0052,Mhlambanyatsi Rovers,Mfanfikile Dlamini,84,,normal,RSSSF
+2005-06-0053,Royal Leopards,Menzi Sibiya,43,,normal,RSSSF
+2005-06-0053,Young Buffaloes,Samkeliso Dlamini,55,,normal,RSSSF
+2005-06-0054,Eleven Men in Flight,Bhekithemba Maziya,27,,normal,RSSSF
+2005-06-0054,Manzini Sundowns,Sandile Mdlovu,1,,normal,RSSSF
+2005-06-0054,Manzini Sundowns,Colleen Salelwako,14,,normal,RSSSF
+2005-06-0055,Mhlambanyatsi Rovers,Mxolisi Thole,62,,normal,RSSSF
+2005-06-0055,Royal Leopards,Sifiso Ntibane,6,,normal,RSSSF
+2005-06-0055,Royal Leopards,Absalom Dlamini,33,,penalti,RSSSF
+2005-06-0055,Royal Leopards,Mzwandile Mamba,43,,normal,RSSSF
+2005-06-0055,Royal Leopards,Mzwandile Mamba,79,,normal,RSSSF
+2005-06-0055,Royal Leopards,Gcina Mazibuko,45,,normal,RSSSF
+2005-06-0057,Green Mamba,Nkosingiphile Dlamini,56,,normal,RSSSF
+2005-06-0059,Manzini Sundowns,Reagan Steenkamp,16,,normal,RSSSF
+2005-06-0059,Manzini Sundowns,John Gama,21,,normal,RSSSF
+2005-06-0059,Manzini Sundowns,Collen Salelwako,41,,normal,RSSSF
+2005-06-0060,Manzini Wanderers,Ngwazi Nxumalo,57,,normal,RSSSF
+2005-06-0060,Moneni Pirates,Shobane Dube,44,,normal,RSSSF
+2005-06-0061,Royal Leopards,Mzwandile Mamba,40,,normal,RSSSF
+2005-06-0061,Royal Leopards,Sifiso Ntibane,59,,normal,RSSSF
+2005-06-0062,Manzini Sundowns,Colleen Salelwako,15,,normal,RSSSF
+2005-06-0062,Manzini Sundowns,Colleen Salelwako,89,,normal,RSSSF
+2005-06-0063,Young Buffaloes,Jabulani Dlamini,,,normal,RSSSF
+2005-06-0063,Young Buffaloes,Jabulani Dlamini,,,normal,RSSSF
+2005-06-0063,RSSC United,Bongani Mabundza,,,normal,RSSSF
+2005-06-0064,Mbabane Highlanders,Mgabe Makama,1,,normal,RSSSF
+2005-06-0064,Mbabane Highlanders,Charles Mamba,79,,normal,RSSSF
+2005-06-0064,Mbabane Highlanders,Mxolisi Dludla,82,,normal,RSSSF
+2005-06-0065,Eleven Men in Flight,Party Gumbi,28,,normal,RSSSF
+2005-06-0066,Mhlambanyatsi Rovers,Lwazi Maziya,37,,normal,RSSSF
+2005-06-0067,Manzini Sundowns,Comfort Mkoko,36,,normal,RSSSF
+2005-06-0067,Manzini Sundowns,Eugene Dlamini,57,,normal,RSSSF
+2005-06-0067,Young Buffaloes,Vusi Thumbatha,47,,normal,RSSSF
+2005-06-0067,Young Buffaloes,Vusi Thumbatha,65,,normal,RSSSF
+2005-06-0067,Young Buffaloes,Salebona Jele,55,,normal,RSSSF
+2005-06-0069,Manzini Wanderers,Sifiso Zwane,6,,normal,RSSSF
+2005-06-0069,Manzini Wanderers,Mavela Dlamini,70,,normal,RSSSF
+2005-06-0069,Manzini Wanderers,Mavela Dlamini,89,,normal,RSSSF
+2005-06-0070,Mbabane Swallows,Darren Christie,41,,normal,RSSSF
+2005-06-0070,Mbabane Swallows,Mfanafuthi Bhembe,46,,normal,RSSSF
+2005-06-0070,Mbabane Swallows,Siphamandla Dlamini,82,,normal,RSSSF
+2005-06-0070,Mbabane Swallows,Wonder Nhleko,88,,normal,RSSSF
+2005-06-0071,Mbabane Highlanders,Maqoma Nkohlo,9,,normal,RSSSF
+2005-06-0071,Mbabane Highlanders,Maqoma Nkohlo,16,,normal,RSSSF
+2005-06-0071,Mbabane Highlanders,Mxolisi Dlamini,38,,normal,RSSSF
+2005-06-0071,Mbabane Highlanders,Mgabe Makama,72,,normal,RSSSF
+2005-06-0071,Moneni Pirates,Phila Dlamini,69,,normal,RSSSF
+2005-06-0072,RSSC United,Juvy Dlamini,48,,normal,RSSSF
+2005-06-0073,Royal Leopards,Mxolisi Mtsetfwa,46,,normal,RSSSF
+2005-06-0073,Royal Leopards,Gcina Mazibuko,55,,normal,RSSSF
+2005-06-0073,Royal Leopards,Sihle Sukati,88,,normal,RSSSF
+2005-06-0073,Mhlambanyatsi Rovers,Mfanfikile Dlamini,76,,normal,RSSSF
+2005-06-0073,Mhlambanyatsi Rovers,Baiano,81,,normal,RSSSF
+2005-06-0074,Manzini Wanderers,Percy Dlamini,37,,normal,RSSSF
+2005-06-0074,Manzini Wanderers,Thami Mofokeng,60,,normal,RSSSF
+2005-06-0074,Manzini Wanderers,Thami Mofokeng,82,,normal,RSSSF
+2005-06-0075,Green Mamba,Nkosing phile Dlamini,3,,normal,RSSSF
+2005-06-0076,Malanti Chiefs,Mxolisi Dlamini,86,,normal,RSSSF
+2005-06-0076,Malanti Chiefs,Clenboy Dube,90,,normal,RSSSF
+2005-06-0077,Moneni Pirates,Sebenele Dlamini,2,,normal,RSSSF
+2005-06-0077,Moneni Pirates,Sifiso Maseko,34,,normal,RSSSF
+2005-06-0077,Manzini Sundowns,Collen Salelwako,13,,normal,RSSSF
+2005-06-0078,Young Buffaloes,Zweli Msibi,44,,normal,RSSSF
+2005-06-0078,Young Buffaloes,Salebona Jele,59,,normal,RSSSF
+2005-06-0079,Manzini Wanderers,Ndoda Mthethwa,86,,normal,RSSSF
+2005-06-0080,Young Buffaloes,Jabulani Dlamini,,,normal,RSSSF
+2005-06-0080,Young Buffaloes,Jabulani Dlamini,,,normal,RSSSF
+2005-06-0082,Green Mamba,Mphushana Manyatsi,22,,normal,RSSSF
+2005-06-0082,Green Mamba,Clement Sibandze,39,,normal,RSSSF
+2005-06-0082,Green Mamba,Nkhosiphile Dlamini,58,,normal,RSSSF
+2005-06-0083,Moneni Pirates,Shobane Dube,28,,penalti,RSSSF
+2005-06-0083,Malanti Chiefs,Lamu Paco,12,,normal,RSSSF
+2005-06-0084,Mbabane Swallows,Kanu Nxumalo,31,,normal,RSSSF
+2005-06-0084,Mbabane Swallows,Darren Christie,79,,normal,RSSSF
+2005-06-0084,Manzini Sundowns,Bheki Ndzimandze,30,,normal,RSSSF
+2005-06-0087,Mhlambanyatsi Rovers,Timothy Mathonsi,24,,normal,RSSSF
+2005-06-0087,Mhlambanyatsi Rovers,Sibusiso Dlamini,28,,normal,RSSSF
+2005-06-0087,Manzini Wanderers,Percy Dlamini,18,,normal,RSSSF
+2005-06-0088,Mbabane Swallows,Wonder Nhleko,18,,normal,RSSSF
+2005-06-0088,Mbabane Swallows,Civil Matsebula,37,,normal,RSSSF
+2005-06-0089,Mbabane Highlanders,Mduduzi Mdluli,17,,normal,RSSSF
+2005-06-0089,Mbabane Highlanders,Mduduzi Mdluli,25,,normal,RSSSF
+2005-06-0090,Manzini Sundowns,Zwakele Sibandze,93,,normal,RSSSF
+2005-06-0090,Malanti Chiefs,Paco Lamu,26,,normal,RSSSF
+2005-06-0093,Mbabane Highlanders,Maqoma Nkohlo,,,normal,RSSSF
+2005-06-0093,Mbabane Highlanders,Mduduzi Mdluli,56,,penalti,RSSSF
+2005-06-0093,Mbabane Highlanders,Mduduzi Mdluli,82,,normal,RSSSF
+2005-06-0093,Mbabane Swallows,Wonder Nhleko,3,,normal,RSSSF
+2005-06-0093,Mbabane Swallows,Majaheni Hlatshwako,86,,normal,RSSSF
+2005-06-0095,Moneni Pirates,Celcolo Mmema,10,,normal,RSSSF
+2005-06-0095,Moneni Pirates,Sifiso Maseko,67,,normal,RSSSF
+2005-06-0096,Green Mamba,Mbuso Gina,3,,normal,RSSSF
+2005-06-0097,Royal Leopards,Mzwandile Mamba,16,,normal,RSSSF
+2005-06-0097,Royal Leopards,Gcina Mazibuko,54,,normal,RSSSF
+2005-06-0097,Royal Leopards,Sifiso Ntibane,80,,normal,RSSSF
+2005-06-0097,Eleven Men in Flight,Jose Antonia,85,,normal,RSSSF
+2005-06-0098,Moneni Pirates,Sibusiso Mdluli,,,normal,RSSSF
+2005-06-0098,Green Mamba,Sicelo Mazibuko,,,normal,RSSSF
+2005-06-0098,Green Mamba,Mbuso Gina,,,normal,RSSSF
+2005-06-0098,Green Mamba,Clement Sibandze,,,normal,RSSSF
+2005-06-0098,Green Mamba,Maxwell Zikalala,,,normal,RSSSF
+2005-06-0098,Green Mamba,Mphile Dlamini,,,normal,RSSSF
+2005-06-0098,Green Mamba,Simon Khumalo,,,normal,RSSSF
+2005-06-0100,Manzini Wanderers,Sandile Mthethwa,78,,normal,RSSSF
+2005-06-0100,Young Buffaloes,Smolly Tshabalala,35,,normal,RSSSF
+2005-06-0100,Young Buffaloes,Smolly Tshabalala,43,,normal,RSSSF
+2005-06-0100,Young Buffaloes,Zibuse Dlamini,64,,normal,RSSSF
+2005-06-0100,Young Buffaloes,Nsizwa Mkhatjwa,72,,penalti,RSSSF
+2005-06-0100,Young Buffaloes,Jabulani Dlamini,90,,normal,RSSSF
+2005-06-0101,Mhlambanyatsi Rovers,Mxolisi Thole,64,,normal,RSSSF
+2005-06-0101,Mhlambanyatsi Rovers,Timothy Mathonsi,85,,normal,RSSSF
+2005-06-0101,Mbabane Highlanders,Msunduza Malambe,16,,normal,RSSSF
+2005-06-0101,Mbabane Highlanders,Mduduzi Mdluli,36,,normal,RSSSF
+2005-06-0102,Manzini Sundowns,Brian Gamedze,34,,normal,RSSSF
+2005-06-0102,Manzini Sundowns,Muzi Dlamini,66,,normal,RSSSF
+2005-06-0102,Manzini Sundowns,Sifiso Mkhabela,88,,normal,RSSSF
+2005-06-0103,Mbabane Swallows,Majaheni Hlatshwayo,4,,normal,RSSSF
+2005-06-0103,Mbabane Swallows,Dennis Fakudze,,,normal,RSSSF
+2005-06-0103,Mbabane Swallows,Welile Maseko,65,,normal,RSSSF
+2005-06-0103,Mbabane Swallows,Darren Christie,83,,normal,RSSSF
+2005-06-0103,Mbabane Swallows,Wonder Nhleko,90,,normal,RSSSF
+2005-06-0103,Malanti Chiefs,Sikhumbuzo Ntimane,15,,normal,RSSSF
+2005-06-0104,Mbabane Swallows,Manqoba Kunene,60,,penalti,RSSSF
+2005-06-0105,Mhlambanyatsi Rovers,Mpendulo Kunene,70,,normal,RSSSF
+2005-06-0105,Moneni Pirates,Makhosi Matimela,80,,normal,RSSSF
+2005-06-0106,Royal Leopards,Sifiso Ntibane,8,,normal,RSSSF
+2005-06-0106,Royal Leopards,Gcina Mazibuko,25,,normal,RSSSF
+2005-06-0106,Royal Leopards,Uladi Phiri,32,,normal,RSSSF
+2005-06-0106,Royal Leopards,Mzwandile Mamba,45,,normal,RSSSF
+2005-06-0109,Mbabane Highlanders,Maqoma Nkohlo,30,,normal,RSSSF
+2005-06-0109,Mbabane Highlanders,Maqoma Nkohlo,80,,normal,RSSSF
+2005-06-0116,Young Buffaloes,Zweli Msibi,16,,normal,RSSSF
+2005-06-0117,Young Buffaloes,Jabulani Dlamini,18,,normal,RSSSF
+2005-06-0117,Young Buffaloes,Jabulani Dlamini,29,,normal,RSSSF
+2005-06-0117,Young Buffaloes,Jabulani Dlamini,56,,normal,RSSSF
+2005-06-0117,Young Buffaloes,Zweli Msibi,64,,normal,RSSSF
+2005-06-0117,Eleven Men in Flight,Party Gumbi,43,,normal,RSSSF
+2005-06-0120,Mbabane Highlanders,Mduduzi Mdluli,1,,normal,RSSSF
+2005-06-0120,Mbabane Highlanders,Mduduzi Mdluli,30,,normal,RSSSF
+2005-06-0121,Green Mamba,Mfanzile Myeni,52,,normal,RSSSF
+2005-06-0122,Manzini Sundowns,John Gama,9,,normal,RSSSF
+2005-06-0123,Mbabane Swallows,Civil Matsebula,5,,normal,RSSSF
+2005-06-0123,Mbabane Swallows,Civil Matsebula,82,,normal,RSSSF
+2005-06-0123,Mbabane Swallows,Mfanafuthi Bhembe,31,,normal,RSSSF
+2005-06-0123,Mbabane Swallows,Wonder Nhleko,61,,normal,RSSSF
+2005-06-0123,Mhlambanyatsi Rovers,Bongani Khumalo,54,,normal,RSSSF
+2005-06-0125,Royal Leopards,Mzwandile Mamba,38,,normal,RSSSF
+2005-06-0126,Eleven Men in Flight,Bhekithemba Maziya,60,,normal,RSSSF
+2005-06-0127,Young Buffaloes,Salebona Jele,9,,normal,RSSSF
+2005-06-0127,Young Buffaloes,Malungisa Dlamini,21,,normal,RSSSF
+2005-06-0127,Young Buffaloes,Zweli Msibi,30,,normal,RSSSF
+2005-06-0127,Young Buffaloes,Zibuse Dlamini,65,,normal,RSSSF
+2005-06-0128,Mbabane Swallows,Civil Matsebula,48,,normal,RSSSF
+2005-06-0128,Mbabane Swallows,Mfanafuthi Bhembe,85,,normal,RSSSF
+2005-06-0129,Mhlambanyatsi Rovers,Lwazi Maziya,52,,normal,RSSSF
+2005-06-0129,Manzini Sundowns,Zwakele Sibandze,85,,normal,RSSSF
+2005-06-0130,Mbabane Highlanders,Masuku,57,,normal,RSSSF
+2005-06-0132,Eleven Men in Flight,Party Gumbi,35,,normal,RSSSF
+2005-06-0133,Green Mamba,Kelvin Mamba,15,,normal,RSSSF
+2005-06-0133,Green Mamba,Nkosing phile Dlamini,29,,normal,RSSSF
+2005-06-0133,Mbabane Swallows,Mfan fikile Ndzimandze,36,,normal,RSSSF
+2005-06-0133,Mbabane Swallows,Wonder Nhleko,84,,normal,RSSSF
+2005-06-0133,Mbabane Swallows,Wonder Nhleko,86,,normal,RSSSF
+2005-06-0134,Manzini Wanderers,Ngwazi Nxumalo,14,,normal,RSSSF
+2005-06-0134,Moneni Pirates,Sikelela Dlamini,17,,normal,RSSSF
+2005-06-0135,Malanti Chiefs,Jose Longondo Isofa,21,,normal,RSSSF
+2006-07-0001,Manzini Sundowns,Thokozani Mkhulisi,68,,penalti,RSSSF
+2006-07-0004,Malanti Chiefs,Metsie Ndingane,49,,normal,RSSSF
+2006-07-0004,Eleven Men in Flight,Doctor Nxumalo,45,,normal,RSSSF
+2006-07-0004,Eleven Men in Flight,Doctor Nxumalo,72,,normal,RSSSF
+2006-07-0005,Hub Sundowns,Sifiso 'Musasa' Mdluli,70,,normal,RSSSF
+2006-07-0006,Green Mamba,Mbuso Gina,65,,normal,RSSSF
+2006-07-0006,Green Mamba,Mandla Mkhwanazi,83,,normal,RSSSF
+2006-07-0006,Midas Mbabane City,Lucky Sifundza,9,,normal,RSSSF
+2006-07-0007,Mhlambanyatsi Rovers,Goodwill Magagula,70,,normal,RSSSF
+2006-07-0010,Mbabane Highlanders,Mduduzi Mdluli,55,,penalti,RSSSF
+2006-07-0010,Mbabane Highlanders,Stanford Ncube,88,,normal,RSSSF
+2006-07-0011,Eleven Men in Flight,Thokozani Dlamini,59,,normal,RSSSF
+2006-07-0011,Eleven Men in Flight,Doctor Nxumalo,,,normal,RSSSF
+2006-07-0011,Royal Leopards,Mzwandile Mamba,,,normal,RSSSF
+2006-07-0012,Manzini Wanderers,Sifiso Zwane,51,,normal,RSSSF
+2006-07-0012,Manzini Wanderers,Timothy Mathonsi,85,,normal,RSSSF
+2006-07-0012,Green Mamba,Mandla Mkhwanazi,2,,normal,RSSSF
+2006-07-0012,Green Mamba,Mbuso Gina,7,,normal,RSSSF
+2006-07-0013,Manzini Sundowns,Sicelo Mdluli,,,normal,RSSSF
+2006-07-0015,Young Buffaloes,Zweli Msibi,23,,normal,RSSSF
+2006-07-0016,Malanti Chiefs,Clenboy Dube,,,normal,RSSSF
+2006-07-0016,Malanti Chiefs,Clenboy Dube,,,normal,RSSSF
+2006-07-0017,Mbabane Swallows,Sifiso Maseko,45,2,normal,RSSSF
+2006-07-0017,Manzini Wanderers,Thamsanqa Vundla,53,,normal,RSSSF
+2006-07-0017,Manzini Wanderers,Sandile Mthethwa,58,,normal,RSSSF
+2006-07-0019,Midas Mbabane City,Musa Shongwe,9,,normal,RSSSF
+2006-07-0021,Royal Leopards,Mzwandile Mamba,10,,normal,RSSSF
+2006-07-0021,Royal Leopards,Mzwandile Mamba,27,,normal,RSSSF
+2006-07-0021,Midas Mbabane City,Thamsanqa Dlamini,34,,normal,RSSSF
+2006-07-0022,Malanti Chiefs,Jose Logondo,42,,normal,RSSSF
+2006-07-0022,Mbabane Swallows,Majaheni Hlatshwako,32,,penalti,RSSSF
+2006-07-0023,Green Mamba,Maxwell Zikalala,18,,normal,RSSSF
+2006-07-0024,Mhlambanyatsi Rovers,Mfan fikile Dlamini,20,,normal,RSSSF
+2006-07-0024,Mhlambanyatsi Rovers,Mfan fikile Dlamini,24,,normal,RSSSF
+2006-07-0024,Mbabane Highlanders,Mduduzi Mdluli,34,,normal,RSSSF
+2006-07-0025,Manzini Wanderers,Kelvin Mamba,78,,normal,RSSSF
+2006-07-0025,Hub Sundowns,Bongane Steenkamp,49,,normal,RSSSF
+2006-07-0025,Hub Sundowns,Siphephelo Dlamini,57,,normal,RSSSF
+2006-07-0027,Midas Mbabane City,Nhlanhla Dlamini,17,,normal,RSSSF
+2006-07-0027,Young Buffaloes,Zibuse Dlamini,88,,normal,RSSSF
+2006-07-0028,Mbabane Swallows,Civil Matsebula,88,,normal,RSSSF
+2006-07-0028,Royal Leopards,Gcina Dlamini,64,,normal,RSSSF
+2006-07-0029,Manzini Wanderers,Thamsanqa Vundla,72,,normal,RSSSF
+2006-07-0029,Manzini Wanderers,Wandile Mdluli,88,,penalti,RSSSF
+2006-07-0029,Eleven Men in Flight,Doctor Nxumalo,44,,normal,RSSSF
+2006-07-0030,Mhlambanyatsi Rovers,Bongani Khumalo,43,,normal,RSSSF
+2006-07-0030,Manzini Sundowns,Maqoma Nkhohlo,45,,normal,RSSSF
+2006-07-0031,Mbabane Highlanders,Mduduzi Maseko,23,,normal,RSSSF
+2006-07-0031,Mbabane Highlanders,Mduduzi Mdluli,34,,penalti,RSSSF
+2006-07-0031,Mbabane Highlanders,Mduduzi Mdluli,40,,normal,RSSSF
+2006-07-0031,Hub Sundowns,Sibusiso Gina,4,,normal,RSSSF
+2006-07-0031,Hub Sundowns,Mbongeni Ngcamphalala,90,,normal,RSSSF
+2006-07-0034,Green Mamba,Mphushana Manyatsi,1,,normal,RSSSF
+2006-07-0034,Green Mamba,Phila Dlamini,62,,normal,RSSSF
+2006-07-0034,Green Mamba,Mbuso Gina,85,,normal,RSSSF
+2006-07-0034,Mhlambanyatsi Rovers,Melusi Ndlangamandla,17,,normal,RSSSF
+2006-07-0034,Mhlambanyatsi Rovers,Goodwill Magagula,84,,normal,RSSSF
+2006-07-0035,Royal Leopards,Mxolisi Mthethwa,32,,normal,RSSSF
+2006-07-0035,Royal Leopards,Absalom Dlamini,83,,penalti,RSSSF
+2006-07-0036,Eleven Men in Flight,Doctor Nxumalo,38,,normal,RSSSF
+2006-07-0036,Mbabane Highlanders,Mduduzi Mdluli,3,,penalti,RSSSF
+2006-07-0036,Mbabane Highlanders,Mxolisi Dludla,89,,normal,RSSSF
+2006-07-0037,Mbabane Swallows,Civil Matsebula,1,,normal,RSSSF
+2006-07-0037,Mbabane Swallows,Civil Matsebula,22,,normal,RSSSF
+2006-07-0037,Mbabane Swallows,Majaheni Hlatjwako,8,,normal,RSSSF
+2006-07-0037,Mbabane Swallows,Mfan fikile Ndzimandze,43,,normal,RSSSF
+2006-07-0037,Mbabane Swallows,Sifiso Maseko,86,,normal,RSSSF
+2006-07-0038,Manzini Sundowns,Maqoma Nkholo,32,,normal,RSSSF
+2006-07-0038,Manzini Sundowns,Thokozani Mkhulizi,83,,penalti,RSSSF
+2006-07-0038,Hub Sundowns,Sifiso Mdluli,25,,normal,RSSSF
+2006-07-0038,Hub Sundowns,Carlos Mathunjwa,38,,normal,RSSSF
+2006-07-0040,Royal Leopards,Mzwandile Mamba,52,,normal,RSSSF
+2006-07-0040,Royal Leopards,Mzwandile Mamba,62,,normal,RSSSF
+2006-07-0040,Royal Leopards,Mzwandile Mamba,86,,normal,RSSSF
+2006-07-0040,Malanti Chiefs,Dingaan Metsie,10,,normal,RSSSF
+2006-07-0040,Malanti Chiefs,Sabelo Dlamini,71,,penalti,RSSSF
+2006-07-0041,Mhlambanyatsi Rovers,Mfan zile Dlamini,63,,normal,RSSSF
+2006-07-0041,Manzini Wanderers,Timothy Mathonsi,13,,normal,RSSSF
+2006-07-0041,Manzini Wanderers,Mphilo Jele,14,,normal,RSSSF
+2006-07-0042,Green Mamba,Msunduza Malambe,17,,contra,RSSSF
+2006-07-0042,Green Mamba,Maxwell Zikalala,72,,normal,RSSSF
+2006-07-0042,Green Mamba,Clement Sibandze,94,,normal,RSSSF
+2006-07-0046,Mbabane Swallows,Patricio Madzina,49,,normal,RSSSF
+2006-07-0046,Green Mamba,Sandile Motsa,86,,normal,RSSSF
+2006-07-0046,Green Mamba,Mbuso Gina,89,,normal,RSSSF
+2006-07-0047,Eleven Men in Flight,Mustafa José Massinga,73,,normal,RSSSF
+2006-07-0048,Royal Leopards,Bheki Mazbuko,90,,normal,RSSSF
+2006-07-0048,Young Buffaloes,Salebone Jele,35,,normal,RSSSF
+2006-07-0049,Midas Mbabane City,Bhekisisa Shongwe,65,,normal,RSSSF
+2006-07-0050,Mbabane Highlanders,Clementine Maseko,71,,normal,RSSSF
+2006-07-0051,Eleven Men in Flight,Thokozani Dlamini,,,normal,RSSSF
+2006-07-0052,Manzini Wanderers,Manqoba Tsabedze,2,,normal,RSSSF
+2006-07-0052,Young Buffaloes,Smolly Tshabalala,14,,normal,RSSSF
+2006-07-0053,Green Mamba,Nkosing phile Dlamini,84,,normal,RSSSF
+2006-07-0055,Mhlambanyatsi Rovers,Melusi Ndlangamandla,12,,normal,RSSSF
+2006-07-0055,Royal Leopards,Bongani Sibandze,2,,normal,RSSSF
+2006-07-0055,Royal Leopards,Gcina Mazibuko,60,,normal,RSSSF
+2006-07-0056,Young Buffaloes,Salebona Jele,21,,normal,RSSSF
+2006-07-0056,Young Buffaloes,Jabulani Dlamini,37,,normal,RSSSF
+2006-07-0056,Eleven Men in Flight,Celucolo Mmema,11,,normal,RSSSF
+2006-07-0057,Green Mamba,Mbuso Gina,48,,normal,RSSSF
+2006-07-0057,Manzini Sundowns,Sandile Mdlovu,31,,normal,RSSSF
+2006-07-0057,Manzini Sundowns,Maqoma Nkohlo,87,,normal,RSSSF
+2006-07-0058,Royal Leopards,Mxolisi Mthethwa,7,,normal,RSSSF
+2006-07-0058,Royal Leopards,Mxolisi Mthethwa,85,,normal,RSSSF
+2006-07-0058,Royal Leopards,Gcina Mazibuko,33,,normal,RSSSF
+2006-07-0058,Royal Leopards,Mzwandile Mamba,80,,penalti,RSSSF
+2006-07-0058,Royal Leopards,Manqoba Dlamini,90,,normal,RSSSF
+2006-07-0059,Mhlambanyatsi Rovers,Melusi Ndlangamandla,3,,normal,RSSSF
+2006-07-0059,Mhlambanyatsi Rovers,Sicelo Mndzebele,69,,normal,RSSSF
+2006-07-0059,Malanti Chiefs,Dingaan Metsi,34,,normal,RSSSF
+2006-07-0061,Midas Mbabane City,Bhekisisa Shongwe,47,,normal,RSSSF
+2006-07-0061,Midas Mbabane City,Musa Shongwe,70,,normal,RSSSF
+2006-07-0061,Manzini Wanderers,Ndoda Mthethwa,5,,normal,RSSSF
+2006-07-0061,Manzini Wanderers,Manqoba Tsabedze,73,,normal,RSSSF
+2006-07-0063,Green Mamba,Sicelo Mazibuko,52,,normal,RSSSF
+2006-07-0063,Royal Leopards,Menzi Sibiya,70,,normal,RSSSF
+2006-07-0064,Manzini Wanderers,Bheki Masina,85,,normal,RSSSF
+2006-07-0068,Mbabane Highlanders,Msunduza Malambe,85,,normal,RSSSF
+2006-07-0068,Eleven Men in Flight,Doctor Nxumalo,15,,normal,RSSSF
+2006-07-0069,Royal Leopards,Manqoba Dlamini,65,,normal,RSSSF
+2006-07-0070,Mhlambanyatsi Rovers,Bongani Khumalo,57,,normal,RSSSF
+2006-07-0070,Mhlambanyatsi Rovers,Goodwill Magagula,61,,normal,RSSSF
+2006-07-0070,Hub Sundowns,Carlos Mathunjwa,28,,normal,RSSSF
+2006-07-0070,Hub Sundowns,Carlos Mathunjwa,43,,normal,RSSSF
+2006-07-0071,Malanti Chiefs,Mfundo Dlamini,21,,normal,RSSSF
+2006-07-0071,Midas Mbabane City,Bhekisisa Shongwe,19,,normal,RSSSF
+2006-07-0072,Manzini Wanderers,Elias Tsabalaka,2,,normal,RSSSF
+2006-07-0072,Manzini Wanderers,Timothy Mathonsi,46,,normal,RSSSF
+2006-07-0072,Manzini Wanderers,Wandile Mdluli,82,,normal,RSSSF
+2006-07-0074,Malanti Chiefs,Sabelo Hlatshwako,36,,normal,RSSSF
+2006-07-0074,Malanti Chiefs,Sabelo Hlatshwako,53,,normal,RSSSF
+2006-07-0074,Malanti Chiefs,Vusimuzi Dinan,72,,normal,RSSSF
+2006-07-0076,Royal Leopards,Gcina Mazibuko,53,,normal,RSSSF
+2006-07-0076,Mbabane Swallows,Mpostoli,42,,normal,RSSSF
+2006-07-0077,Manzini Sundowns,Maqoma Nkohlo,87,,normal,RSSSF
+2006-07-0077,Mhlambanyatsi Rovers,Melusi Ndlangamandla,90,,normal,RSSSF
+2006-07-0078,Manzini Wanderers,Elias Tsabalaka,37,,normal,RSSSF
+2006-07-0078,Manzini Wanderers,Manqoba Tsabedze,59,,normal,RSSSF
+2006-07-0078,Manzini Wanderers,Bheki Shabangu,88,,normal,RSSSF
+2006-07-0079,Midas Mbabane City,Sdumo Dlamini,35,,normal,RSSSF
+2006-07-0079,Eleven Men in Flight,Jose Mustafa,21,,normal,RSSSF
+2006-07-0079,Eleven Men in Flight,Jose Mustafa,26,,normal,RSSSF
+2006-07-0080,Mbabane Highlanders,Mduduzi Mdluli,4,,penalti,RSSSF
+2006-07-0082,Hub Sundowns,Muzie Zulu,90,2,normal,RSSSF
+2006-07-0082,Young Buffaloes,Salebona Jele,6,,normal,RSSSF
+2006-07-0082,Young Buffaloes,Salebona Jele,20,,normal,RSSSF
+2006-07-0082,Young Buffaloes,Salebona Jele,45,1,normal,RSSSF
+2006-07-0083,Green Mamba,Vusi Shiba,90,,normal,RSSSF
+2006-07-0084,Eleven Men in Flight,Moses Phiri,85,,normal,RSSSF
+2006-07-0084,Malanti Chiefs,Dingaan Metsie,1,,normal,RSSSF
+2006-07-0084,Malanti Chiefs,Dingaan Metsie,70,,normal,RSSSF
+2006-07-0084,Malanti Chiefs,Sabelo Hlatjwako,88,,normal,RSSSF
+2006-07-0085,Royal Leopards,Gcina Mazibuko,40,,normal,RSSSF
+2006-07-0085,Royal Leopards,Mzwandile Mamba,85,,normal,RSSSF
+2006-07-0086,Manzini Wanderers,Thami Mofokeng,32,,normal,RSSSF
+2006-07-0086,Midas Mbabane City,Siboniso Maseko,28,,normal,RSSSF
+2006-07-0090,Malanti Chiefs,Mfundo Mndzebele,13,,normal,RSSSF
+2006-07-0090,Malanti Chiefs,José Longondo,41,,normal,RSSSF
+2006-07-0090,Malanti Chiefs,Dingaan Metsie,90,,normal,RSSSF
+2006-07-0091,Royal Leopards,Gcina Mazibuko,38,,normal,RSSSF
+2006-07-0092,Green Mamba,Nkhosingphile Dlamini,31,,normal,RSSSF
+2006-07-0092,Green Mamba,Nkhosingphile Dlamini,67,,normal,RSSSF
+2006-07-0092,Green Mamba,Mbuso Gina,75,,normal,RSSSF
+2006-07-0092,Midas Mbabane City,Sifiso Mkhulisi,70,,penalti,RSSSF
+2006-07-0092,Midas Mbabane City,Nhlanhla Dlamini,86,,normal,RSSSF
+2006-07-0092,Midas Mbabane City,Timothy Chibwe,88,,normal,RSSSF
+2006-07-0093,Mbabane Swallows,Manqoba Kunene,90,,normal,RSSSF
+2006-07-0093,Malanti Chiefs,Raphael Ntimane,87,,normal,RSSSF
+2006-07-0094,Royal Leopards,Moses Phiri,75,,contra,RSSSF
+2006-07-0094,Royal Leopards,Sihle Sukati,76,,normal,RSSSF
+2006-07-0094,Royal Leopards,Sihle Sukati,81,,normal,RSSSF
+2006-07-0096,Manzini Sundowns,Maqoma Nkohlo,11,,normal,RSSSF
+2006-07-0096,Manzini Sundowns,Maqoma Nkohlo,79,,normal,RSSSF
+2006-07-0096,Manzini Sundowns,Ayanda Mngometulu,18,,normal,RSSSF
+2006-07-0097,Young Buffaloes,Salebona Jele,26,,normal,RSSSF
+2006-07-0097,Young Buffaloes,Salebona Jele,34,,normal,RSSSF
+2006-07-0097,Mhlambanyatsi Rovers,Bongani Khumalo,64,,normal,RSSSF
+2006-07-0097,Mhlambanyatsi Rovers,Mfanzile Dlamini,70,,normal,RSSSF
+2006-07-0099,Young Buffaloes,Jabulani Dlamini,56,,normal,RSSSF
+2006-07-0099,Young Buffaloes,Vusi Thumbatha,57,,normal,RSSSF
+2006-07-0099,Manzini Sundowns,Bheki Ndzimandze,45,,normal,RSSSF
+2006-07-0099,Manzini Sundowns,Sandile Mdlovu,,,normal,RSSSF
+2006-07-0100,Royal Leopards,Sihle Sukati,16,,normal,RSSSF
+2006-07-0100,Royal Leopards,Morris Dlamini,28,,normal,RSSSF
+2006-07-0100,Green Mamba,Clement Sibandze,10,,normal,RSSSF
+2006-07-0100,Green Mamba,Nkhosingphile Dlamini,33,,normal,RSSSF
+2006-07-0100,Green Mamba,Sipho Gumbi,78,,penalti,RSSSF
+2006-07-0101,Mbabane Swallows,Manqoba Kunene,88,,normal,RSSSF
+2006-07-0102,Midas Mbabane City,Thulani Dube,43,,normal,RSSSF
+2006-07-0102,Midas Mbabane City,Nhlanhla Dlamini,61,,normal,RSSSF
+2006-07-0102,Midas Mbabane City,Nhlanhla Dlamini,72,,normal,RSSSF
+2006-07-0102,Midas Mbabane City,Nhlanhla Dlamini,86,,normal,RSSSF
+2006-07-0102,Hub Sundowns,Sphephelo Dlamini,68,,normal,RSSSF
+2006-07-0105,Eleven Men in Flight,Bhekithemba Maziya,45,,normal,RSSSF
+2006-07-0105,Eleven Men in Flight,Mustafa Jose Massinga,,,normal,RSSSF
+2006-07-0105,Hub Sundowns,Carlos Matfunjwa,28,,normal,RSSSF
+2006-07-0105,Hub Sundowns,S phephelo Dlamini,,,normal,RSSSF
+2006-07-0106,Manzini Sundowns,Elliot Sishekano,66,,normal,RSSSF
+2006-07-0106,Manzini Wanderers,Manqoba Tsabedze,54,,normal,RSSSF
+2006-07-0108,Green Mamba,Nkhosingphile Dlamini,53,,normal,RSSSF
+2006-07-0108,Mbabane Highlanders,Mduduzi Mdluli,83,,penalti,RSSSF
+2006-07-0109,Royal Leopards,Mzwandile Mamba,9,,normal,RSSSF
+2006-07-0109,Royal Leopards,Gcina Mazibuko,28,,normal,RSSSF
+2006-07-0110,Young Buffaloes,Zwelithini Msibi,30,,normal,RSSSF
+2006-07-0110,Royal Leopards,Mzwandile Mamba,24,,normal,RSSSF
+2006-07-0111,Mhlambanyatsi Rovers,Mfanzile Dlamini,10,,normal,RSSSF
+2006-07-0111,Mhlambanyatsi Rovers,Mfanzile Dlamini,12,,normal,RSSSF
+2006-07-0111,Mhlambanyatsi Rovers,Mfanzile Dlamini,85,,normal,RSSSF
+2006-07-0111,Mhlambanyatsi Rovers,Mfanfikile Dlamini,73,,normal,RSSSF
+2006-07-0111,Mbabane Swallows,Olayeni Fashina,7,,normal,RSSSF
+2006-07-0112,Green Mamba,Mphushana Manyatsi,,,normal,RSSSF
+2006-07-0112,Green Mamba,Mbuso Gina,,,normal,RSSSF
+2006-07-0112,Hub Sundowns,Barry Steenkamp,,,normal,RSSSF
+2006-07-0115,Midas Mbabane City,Nhlanhla Dlamini,43,,normal,RSSSF
+2006-07-0115,Mbabane Highlanders,Mduduzi Mdluli,72,,normal,RSSSF
+2006-07-0119,Green Mamba,Mandla Mkhwanazi,31,,normal,RSSSF
+2006-07-0119,Green Mamba,Sandile Motsa,56,,normal,RSSSF
+2006-07-0119,Green Mamba,Sandile Motsa,79,,normal,RSSSF
+2006-07-0119,Green Mamba,Mbuso Gina,69,,normal,RSSSF
+2006-07-0120,Mbabane Swallows,Stanford Ncube,35,,penalti,RSSSF
+2006-07-0121,Hub Sundowns,Barry Steenkamp,57,,normal,RSSSF
+2006-07-0122,Young Buffaloes,Zibuse Dlamini,56,,normal,RSSSF
+2006-07-0122,Midas Mbabane City,Thulani Dube,19,,normal,RSSSF
+2006-07-0122,Midas Mbabane City,Thulani Dube,44,,normal,RSSSF
+2006-07-0122,Midas Mbabane City,Thulani Dube,52,,normal,RSSSF
+2006-07-0123,Green Mamba,Sipho Gumbi,31,,penalti,RSSSF
+2006-07-0123,Young Buffaloes,Mduduzi Mavimbela,45,,penalti,RSSSF
+2006-07-0123,Young Buffaloes,Malungisa Dlamini,53,,normal,RSSSF
+2006-07-0124,Royal Leopards,Bheki Mazibuko,4,,normal,RSSSF
+2006-07-0124,Royal Leopards,Manqoba Dlamini,8,,normal,RSSSF
+2006-07-0124,Royal Leopards,Mzwandile Mamba,33,,normal,RSSSF
+2006-07-0124,Royal Leopards,Menzi Sibiya,57,,normal,RSSSF
+2006-07-0124,Hub Sundowns,Barry Steenkamp,88,,normal,RSSSF
+2006-07-0128,Mbabane Swallows,Olayeni Fashina,30,,normal,RSSSF
+2006-07-0130,Young Buffaloes,Zweli Msibi,6,,normal,RSSSF
+2006-07-0130,Mbabane Swallows,Mbongiseni Thwala,90,,normal,RSSSF
+2006-07-0131,Hub Sundowns,Barry Steenkamp,6,,normal,RSSSF
+2006-07-0131,Hub Sundowns,Barry Steenkamp,15,,normal,RSSSF
+2006-07-0131,Mbabane Highlanders,Sandile Sacolo,24,,normal,RSSSF
+2006-07-0131,Mbabane Highlanders,Msizi Lukhele,69,,normal,RSSSF
+2006-07-0132,Malanti Chiefs,Sabelo Hlatjwako,10,,normal,RSSSF
+2006-07-0132,Royal Leopards,Mxolisi Mthethwa,5,,normal,RSSSF
+2006-07-0134,Midas Mbabane City,Nhlanhla Dlamini,8,,normal,RSSSF
+2007-08-0001,Manzini Wanderers,Fanie Mpulo,68,,normal,RSSSF
+2007-08-0001,Royal Leopards,Sifiso Ntibane,52,,normal,RSSSF
+2007-08-0002,Mbabane Highlanders,Mfanfikile Ndzimandze,92,,normal,RSSSF
+2007-08-0003,Young Buffaloes,Welcome Dlamini,6,,penalti,RSSSF
+2007-08-0003,Young Buffaloes,Sithembiso Ngcamphalala,27,,normal,RSSSF
+2007-08-0003,Young Buffaloes,Themba Mtsetfwa,48,,contra,RSSSF
+2007-08-0005,Midas Mbabane City,Linda Msibi,23,,normal,RSSSF
+2007-08-0005,Midas Mbabane City,S dumo Dlamini,77,,normal,RSSSF
+2007-08-0005,Manzini Sundowns,Musa Shongwe,15,,normal,RSSSF
+2007-08-0006,Umbelebele,Balindile Mabuza,28,,normal,RSSSF
+2007-08-0007,Eleven Men in Flight,Celucolo Mmema,41,,normal,RSSSF
+2007-08-0007,Mbabane Highlanders,Sipho Sibandze,2,,penalti,RSSSF
+2007-08-0007,Mbabane Highlanders,Msizi Lukhele,47,,normal,RSSSF
+2007-08-0007,Mbabane Highlanders,Maqoma Nkhohlo,74,,normal,RSSSF
+2007-08-0008,Mbabane Swallows,Sandile Mdlovu,7,,normal,RSSSF
+2007-08-0008,Mbabane Swallows,Sandile Mdlovu,66,,normal,RSSSF
+2007-08-0008,Mbabane Swallows,Welile Maseko,80,,normal,RSSSF
+2007-08-0008,Mbabane Swallows,Dennis Fakudze,90,,normal,RSSSF
+2007-08-0009,Young Buffaloes,Sipho Ndlovu,38,,normal,RSSSF
+2007-08-0011,Midas Mbabane City,Sidumo Dlamini,50,,normal,RSSSF
+2007-08-0011,Midas Mbabane City,Sidumo Dlamini,72,,normal,RSSSF
+2007-08-0011,Midas Mbabane City,Sidumo Dlamini,81,,normal,RSSSF
+2007-08-0011,Midas Mbabane City,Siboniso Maseko,60,,normal,RSSSF
+2007-08-0011,Ubombo Sugar,Busi Ndzinisa,71,,normal,RSSSF
+2007-08-0011,Ubombo Sugar,Nduduzo Motsa,80,,normal,RSSSF
+2007-08-0012,Manzini Wanderers,Lwazi Mamba,16,,normal,RSSSF
+2007-08-0012,Manzini Wanderers,Elias Tshabalaka,29,,normal,RSSSF
+2007-08-0012,Manzini Wanderers,Ndoda Mthethwa,74,,normal,RSSSF
+2007-08-0012,Mhlambanyatsi Rovers,Lwazi Maziya,93,,normal,RSSSF
+2007-08-0013,Mbabane Swallows,Dennis Fakudze,53,,normal,RSSSF
+2007-08-0013,Mbabane Swallows,Stanford Ncube,79,,normal,RSSSF
+2007-08-0013,Manzini Wanderers,Nhlanhla Dlamini,22,,normal,RSSSF
+2007-08-0014,Eleven Men in Flight,Bhekithemba Maziya,19,,normal,RSSSF
+2007-08-0014,Royal Leopards,Sihle Sukati,17,,normal,RSSSF
+2007-08-0015,Umbelebele,Wandile Dlamini,5,,normal,RSSSF
+2007-08-0015,Midas Mbabane City,Wandile Dlamini,37,,contra,RSSSF
+2007-08-0015,Midas Mbabane City,Linda Msibi,55,,normal,RSSSF
+2007-08-0015,Midas Mbabane City,Thulani Dube,69,,normal,RSSSF
+2007-08-0016,Ubombo Sugar,Madida Gamedze,76,,normal,RSSSF
+2007-08-0020,Royal Leopards,Mxolisi Mthethwa,42,,normal,RSSSF
+2007-08-0020,Royal Leopards,Collen Salelwako,59,,normal,RSSSF
+2007-08-0020,Umbelebele,Sanele Gasa,87,,normal,RSSSF
+2007-08-0022,Mbabane Highlanders,Msizi Lukhele,3,,normal,RSSSF
+2007-08-0022,Mbabane Highlanders,Sipho Sibandze,10,,penalti,RSSSF
+2007-08-0022,Mbabane Highlanders,Mfanzile Ndzimandze,65,,normal,RSSSF
+2007-08-0022,Young Buffaloes,Zwelithini Msibi,1,,normal,RSSSF
+2007-08-0023,Manzini Wanderers,Ndoda Mtsetfwa,77,,normal,RSSSF
+2007-08-0024,Mbabane Swallows,Sifiso Maseko,3,,normal,RSSSF
+2007-08-0024,Green Mamba,Sipho Gumbi,69,,normal,RSSSF
+2007-08-0025,Ubombo Sugar,Sifiso Nxumalo,56,,normal,RSSSF
+2007-08-0025,Manzini Sundowns,Wonder Msibi,4,,normal,RSSSF
+2007-08-0026,Mhlambanyatsi Rovers,Bongani Dlamini,75,,normal,RSSSF
+2007-08-0026,Green Mamba,Maxwell Zikalala,9,,normal,RSSSF
+2007-08-0026,Green Mamba,Civil Matsebula,92,,normal,RSSSF
+2007-08-0027,Mbabane Highlanders,Sipho Sibandze,78,,penalti,RSSSF
+2007-08-0027,Mbabane Highlanders,Mfanzile Ndzimandze,82,,normal,RSSSF
+2007-08-0027,Royal Leopards,Mxolisi Mthethwa,37,,normal,RSSSF
+2007-08-0028,Manzini Wanderers,Manqoba Tsabedze,66,,normal,RSSSF
+2007-08-0028,Eleven Men in Flight,Mxolisi Dlamini,74,,normal,RSSSF
+2007-08-0028,Eleven Men in Flight,Mustafa Jose Massinga,81,,normal,RSSSF
+2007-08-0029,Mbabane Swallows,Manqoba Kunene,84,,normal,RSSSF
+2007-08-0030,Young Buffaloes,Salebona Jele,50,,normal,RSSSF
+2007-08-0032,Mbabane Highlanders,Msizi Lukhele,12,,normal,RSSSF
+2007-08-0032,Mbabane Highlanders,Mpendulo Kunene,27,,normal,RSSSF
+2007-08-0034,Manzini Wanderers,Timothy Mathonsi,47,,normal,RSSSF
+2007-08-0037,Midas Mbabane City,Thulani Dube,18,,normal,RSSSF
+2007-08-0038,Young Buffaloes,Nandos,1,,normal,RSSSF
+2007-08-0038,Young Buffaloes,Nkosingiphile,93,,normal,RSSSF
+2007-08-0039,Royal Leopards,Mfanzile Dlamini,42,,normal,RSSSF
+2007-08-0039,Royal Leopards,Mxolisi Mtsetfwa,63,,normal,RSSSF
+2007-08-0039,Royal Leopards,Bongani Sibandze,78,,normal,RSSSF
+2007-08-0039,Midas Mbabane City,Thulani Dube,83,,normal,RSSSF
+2007-08-0040,Mbabane Highlanders,Maqoma Nkhohlo,11,,normal,RSSSF
+2007-08-0040,Mbabane Highlanders,Sipho Sibandze,44,,normal,RSSSF
+2007-08-0040,Mbabane Highlanders,Mpendulo Kunene,56,,normal,RSSSF
+2007-08-0040,Mbabane Highlanders,Mpendulo Kunene,65,,normal,RSSSF
+2007-08-0040,Mhlambanyatsi Rovers,Lwazi Maziya,58,,normal,RSSSF
+2007-08-0042,Manzini Wanderers,Timothy Mathonsi,8,,normal,RSSSF
+2007-08-0042,Manzini Wanderers,Timothy Mathonsi,38,,normal,RSSSF
+2007-08-0042,Manzini Wanderers,Sanele Dlamini,90,,normal,RSSSF
+2007-08-0042,Green Mamba,Sipho Gumbi,20,,normal,RSSSF
+2007-08-0043,Ubombo Sugar,Sabelo Hlatjwako,83,,normal,RSSSF
+2007-08-0043,Mbabane Swallows,Olayeni Fashina,10,,normal,RSSSF
+2007-08-0043,Mbabane Swallows,Welile Maseko,64,,normal,RSSSF
+2007-08-0045,Manzini Sundowns,Thokozani Mkhulisi,66,,penalti,RSSSF
+2007-08-0045,Manzini Wanderers,Fanie Mafolo,6,,normal,RSSSF
+2007-08-0045,Manzini Wanderers,Sifiso Zwane,14,,normal,RSSSF
+2007-08-0046,Ubombo Sugar,Lunga Nxumalo,45,1,normal,RSSSF
+2007-08-0046,Ubombo Sugar,Busi Ndzinisa,62,,normal,RSSSF
+2007-08-0046,Eleven Men in Flight,Bhekithemba Maziya,28,,normal,RSSSF
+2007-08-0046,Eleven Men in Flight,Derrick Masinga,66,,normal,RSSSF
+2007-08-0050,Mbabane Swallows,Stanford Ncube,10,,normal,RSSSF
+2007-08-0050,Young Buffaloes,Nsizwa Mkhatjwa,30,,penalti,RSSSF
+2007-08-0050,Young Buffaloes,Salebona Jele,40,,normal,RSSSF
+2007-08-0050,Young Buffaloes,Salebona Jele,61,,normal,RSSSF
+2007-08-0051,Mhlambanyatsi Rovers,Bongani Khumalo,41,,penalti,RSSSF
+2007-08-0051,Mbabane Swallows,Sandile Mdlovu,32,,normal,RSSSF
+2007-08-0053,Young Buffaloes,Salebona Jele,58,,normal,RSSSF
+2007-08-0053,Royal Leopards,Absalom Dlamini,49,,penalti,RSSSF
+2007-08-0054,Manzini Wanderers,Ndoda Mtsetfwa,30,,normal,RSSSF
+2007-08-0055,Midas Mbabane City,Sdumo Dlamini,25,,normal,RSSSF
+2007-08-0055,Eleven Men in Flight,Zwelakhe Maziya,73,,normal,RSSSF
+2007-08-0056,Manzini Sundowns,Phumlani Ngwenya,41,,normal,RSSSF
+2007-08-0056,Umbelebele,Muzi Dlamini,53,,normal,RSSSF
+2007-08-0057,Royal Leopards,Bongani Sibandze,5,,normal,RSSSF
+2007-08-0057,Royal Leopards,Shelton Mhlanga,39,,normal,RSSSF
+2007-08-0057,Royal Leopards,Shelton Mhlanga,48,,normal,RSSSF
+2007-08-0057,Royal Leopards,Sihle Sukati,75,,normal,RSSSF
+2007-08-0057,Royal Leopards,Manqoba Dlamini,82,,normal,RSSSF
+2007-08-0058,Young Buffaloes,Sipho Ndlovu,59,,penalti,RSSSF
+2007-08-0058,Manzini Wanderers,Manqoba Tsabedze,90,,penalti,RSSSF
+2007-08-0059,Mbabane Highlanders,Sipho Sibandze,32,,penalti,RSSSF
+2007-08-0059,Midas Mbabane City,Sdumo Dlamini,73,,normal,RSSSF
+2007-08-0060,Manzini Sundowns,Menzi Zulu,48,,normal,RSSSF
+2007-08-0060,Manzini Sundowns,Carlos Mathunjwa,89,,normal,RSSSF
+2007-08-0060,Mbabane Swallows,Sandile Mdlovu,13,,normal,RSSSF
+2007-08-0060,Mbabane Swallows,Stanford Ncube,56,,penalti,RSSSF
+2007-08-0060,Mbabane Swallows,Stanford Ncube,74,,normal,RSSSF
+2007-08-0061,Green Mamba,Mphile Dlamini,45,,normal,RSSSF
+2007-08-0062,Umbelebele,Ncamiso Matsebula,39,,normal,RSSSF
+2007-08-0062,Umbelebele,Balindile Mabuza,64,,normal,RSSSF
+2007-08-0062,Mhlambanyatsi Rovers,Muntu Mamba,59,,normal,RSSSF
+2007-08-0063,Manzini Sundowns,Coolan Mndzebele,17,,normal,RSSSF
+2007-08-0063,Manzini Sundowns,Carlos Mathunjwa,20,,normal,RSSSF
+2007-08-0063,Manzini Sundowns,Barry Steenkamp,73,,normal,RSSSF
+2007-08-0063,Royal Leopards,Absalom Dlamini,41,,normal,RSSSF
+2007-08-0064,Mbabane Highlanders,Nana Dlamini,5,,normal,RSSSF
+2007-08-0065,Green Mamba,Mphile Dlamini,20,,normal,RSSSF
+2007-08-0065,Green Mamba,Mfanimpela Dvube,82,,normal,RSSSF
+2007-08-0066,Mhlambanyatsi Rovers,Bongani Khumalo,53,,penalti,RSSSF
+2007-08-0066,Young Buffaloes,Salebona Jele,84,,normal,RSSSF
+2007-08-0067,Eleven Men in Flight,Sibusiso Dlamini,46,,normal,RSSSF
+2007-08-0068,Ubombo Sugar,Nkosing phile Dlamini,60,,normal,RSSSF
+2007-08-0068,Umbelebele,Wandile Hlatshwako,90,,normal,RSSSF
+2007-08-0070,Mbabane Highlanders,Msizi Lukhele,60,,normal,RSSSF
+2007-08-0071,Eleven Men in Flight,Elias Tsabalaka,24,,contra,RSSSF
+2007-08-0071,Eleven Men in Flight,Doctor Nxumalo,67,,normal,RSSSF
+2007-08-0072,Mbabane Swallows,Stanford Ncube,48,,normal,RSSSF
+2007-08-0072,Umbelebele,Trevor Khumalo,14,,penalti,RSSSF
+2007-08-0073,Midas Mbabane City,Linda Msibi,54,,normal,RSSSF
+2007-08-0073,Midas Mbabane City,Siboniso Maseko,67,,normal,RSSSF
+2007-08-0073,Young Buffaloes,Salebona Jele,5,,normal,RSSSF
+2007-08-0075,Young Buffaloes,Sithembiso Ngcamphalala,2,,normal,RSSSF
+2007-08-0075,Young Buffaloes,Malungisa Hurrah Dlamini,45,,normal,RSSSF
+2007-08-0077,Royal Leopards,Mzwandile Mamba,13,,normal,RSSSF
+2007-08-0077,Royal Leopards,Mfanzile Dlamini,58,,normal,RSSSF
+2007-08-0078,Manzini Sundowns,Barry Steenkamp,45,,normal,RSSSF
+2007-08-0079,Green Mamba,Sipho Gumbi,59,,normal,RSSSF
+2007-08-0082,Green Mamba,Nkhosing phile Dlamini,66,,normal,RSSSF
+2007-08-0083,Mbabane Swallows,Stanford Ncube,80,,normal,RSSSF
+2007-08-0084,Manzini Wanderers,Lwazi Mamba,16,,normal,RSSSF
+2007-08-0084,Manzini Wanderers,Timothy Mathonsi,32,,normal,RSSSF
+2007-08-0084,Midas Mbabane City,Wandile Dlamini,73,,normal,RSSSF
+2007-08-0084,Midas Mbabane City,Sdumo Dlamini,81,,normal,RSSSF
+2007-08-0085,Mhlambanyatsi Rovers,Muntu Mamba,54,,normal,RSSSF
+2007-08-0085,Mhlambanyatsi Rovers,Muntu Mamba,53,,normal,RSSSF
+2007-08-0087,Mbabane Highlanders,Mpendulo Kunene,55,,normal,RSSSF
+2007-08-0088,Manzini Sundowns,Carlos Mathunjwa,36,,normal,RSSSF
+2007-08-0088,Manzini Sundowns,Agrippa Dlamini,,,normal,RSSSF
+2007-08-0088,Mhlambanyatsi Rovers,Sifiso Gama,72,,normal,RSSSF
+2007-08-0089,Green Mamba,Sicelo Mazibuko,8,,normal,RSSSF
+2007-08-0089,Green Mamba,Mphile Dlamini,,,normal,RSSSF
+2007-08-0089,Green Mamba,Mphile Dlamini,,,normal,RSSSF
+2007-08-0089,Green Mamba,Mbuso Gina,,,normal,RSSSF
+2007-08-0091,Eleven Men in Flight,Dinis Mandlate,68,,normal,RSSSF
+2007-08-0091,Eleven Men in Flight,Ricky Sibiya,,,normal,RSSSF
+2007-08-0092,Young Buffaloes,Malungisa Dlamini,9,,normal,RSSSF
+2007-08-0092,Young Buffaloes,Sifiso Mazibuko,28,,normal,RSSSF
+2007-08-0092,Young Buffaloes,Salebona Jele,52,,normal,RSSSF
+2007-08-0096,Mbabane Swallows,Stanford Ncube,53,,penalti,RSSSF
+2007-08-0096,Mbabane Swallows,Welile Maseko,81,,normal,RSSSF
+2007-08-0096,Mbabane Highlanders,Mxolisi Dlamini,,,normal,RSSSF
+2007-08-0099,Midas Mbabane City,Thulani Dube,17,,normal,RSSSF
+2007-08-0099,Midas Mbabane City,Linda Msibi,50,,normal,RSSSF
+2007-08-0099,Umbelebele,Celani Dlamini,30,,penalti,RSSSF
+2007-08-0099,Umbelebele,Celani Dlamini,53,,normal,RSSSF
+2007-08-0099,Umbelebele,Celani Dlamini,74,,normal,RSSSF
+2007-08-0099,Umbelebele,Balindile Mabuza,38,,normal,RSSSF
+2007-08-0099,Umbelebele,Balindile Mabuza,60,,normal,RSSSF
+2007-08-0099,Umbelebele,Ncamiso Mavuso,73,,normal,RSSSF
+2007-08-0099,Umbelebele,Ncanywa,91,,normal,RSSSF
+2007-08-0100,Mhlambanyatsi Rovers,Bongani Khumalo,53,,normal,RSSSF
+2007-08-0100,Manzini Wanderers,Mduduzi Mdluli,26,,penalti,RSSSF
+2007-08-0101,Young Buffaloes,Jabulani Dlamini,36,,normal,RSSSF
+2007-08-0101,Young Buffaloes,Salebona Jele,,,normal,RSSSF
+2007-08-0102,Manzini Sundowns,Goodwill Magagula,15,,normal,RSSSF
+2007-08-0102,Manzini Sundowns,Thokozani Mkhulisi,,,penalti,RSSSF
+2007-08-0104,Royal Leopards,Gcina Mazibuko,1,,normal,RSSSF
+2007-08-0104,Royal Leopards,Mzwandile Mamba,,,normal,RSSSF
+2007-08-0104,Royal Leopards,Mfanzile Dlamini,,,normal,RSSSF
+2007-08-0105,Green Mamba,Sipho Gumbi,30,,penalti,RSSSF
+2007-08-0105,Green Mamba,Clement Sibandze,52,,normal,RSSSF
+2007-08-0107,Manzini Wanderers,Mduduzi Mdluli,9,,normal,RSSSF
+2007-08-0107,Manzini Wanderers,Lwazi Mamba,36,,normal,RSSSF
+2007-08-0110,Green Mamba,Banele Hlanze,80,,normal,RSSSF
+2007-08-0110,Mbabane Highlanders,Msizi Lukhele,69,,normal,RSSSF
+2007-08-0111,Mbabane Swallows,Stanford Ncube,80,,normal,RSSSF
+2007-08-0111,Manzini Sundowns,Goodwill Magagula,90,1,normal,RSSSF
+2007-08-0112,Royal Leopards,Gcina Mazibuko,19,,normal,RSSSF
+2007-08-0112,Young Buffaloes,Jabulani Dlamini,89,,normal,RSSSF
+2007-08-0114,Ubombo Sugar,Mduduzi Motsa,23,,normal,RSSSF
+2007-08-0115,Mbabane Highlanders,Mfan fikile Ndzimandze,45,,normal,RSSSF
+2007-08-0115,Eleven Men in Flight,Mxolisi Dlamini,80,,normal,RSSSF
+2007-08-0116,Green Mamba,Maxwell ‘Zikalala,81,,normal,RSSSF
+2007-08-0117,Royal Leopards,Absalom Dlamini,50,,normal,RSSSF
+2007-08-0118,Manzini Sundowns,Carlos Mathunjwa,10,,normal,RSSSF
+2007-08-0119,Green Mamba,Mbuso Gina,75,,penalti,RSSSF
+2007-08-0120,Mbabane Highlanders,Nana Dlamini,73,,normal,RSSSF
+2007-08-0120,Manzini Sundowns,Carlos Mathunjwa,12,,normal,RSSSF
+2007-08-0122,Mbabane Swallows,Sebenele Zulu,34,,normal,RSSSF
+2007-08-0122,Mbabane Swallows,Olayeni Fashina,45,,normal,RSSSF
+2007-08-0122,Mbabane Swallows,Olayeni Fashina,87,,normal,RSSSF
+2007-08-0122,Ubombo Sugar,Sifiso Nxumalo,18,,normal,RSSSF
+2007-08-0123,Manzini Wanderers,Timothy Mathonsi,69,,normal,RSSSF
+2007-08-0123,Young Buffaloes,Jabulani Dlamini,83,,normal,RSSSF
+2007-08-0124,Umbelebele,Balindile Mabuza,22,,normal,RSSSF
+2007-08-0125,Mbabane Swallows,Stanford Ncube,30,,normal,RSSSF
+2007-08-0125,Mbabane Swallows,Welile Maseko,32,,normal,RSSSF
+2007-08-0126,Green Mamba,'Kanu',55,,normal,RSSSF
+2007-08-0126,Green Mamba,Sabelo Hlophe,90,,normal,RSSSF
+2007-08-0128,Mbabane Highlanders,Msizi Lukhele,4,,normal,RSSSF
+2007-08-0128,Mbabane Highlanders,Msizi Lukhele,41,,normal,RSSSF
+2007-08-0128,Mbabane Highlanders,Msizi Lukhele,78,,normal,RSSSF
+2007-08-0129,Young Buffaloes,Salebona Jele,,,normal,RSSSF
+2007-08-0129,Young Buffaloes,Salebona Jele,,,normal,RSSSF
+2007-08-0129,Young Buffaloes,Sifiso Mazibuko,,,normal,RSSSF
+2007-08-0129,Young Buffaloes,Sifiso Mazibuko,,,normal,RSSSF
+2007-08-0130,Royal Leopards,Mfanzile Dlamini,14,,normal,RSSSF
+2007-08-0130,Royal Leopards,Mfanzile Dlamini,60,,normal,RSSSF
+2007-08-0130,Royal Leopards,Mzwandile Mamba,79,,normal,RSSSF
+2007-08-0130,Manzini Sundowns,Carlos Mathunjwa,54,,normal,RSSSF
+2007-08-0131,Manzini Sundowns,Phumlani Ngwenya,20,,normal,RSSSF
+2007-08-0132,Manzini Wanderers,Timothy Mathonsi,43,,normal,RSSSF
+2007-08-0132,Manzini Wanderers,Manqoba Tsabedze,82,,penalti,RSSSF
+2007-08-0132,Ubombo Sugar,Muzi Simelane,23,,normal,RSSSF
+2007-08-0134,Umbelebele,Balindile Mabuza,40,,normal,RSSSF
+2007-08-0134,Umbelebele,Muzi Dlamini,90,,normal,RSSSF
+2007-08-0135,Royal Leopards,Mfanzile Dlamini,43,,normal,RSSSF
+2008-09-0002,Mbabane Swallows,Manqoba Kunene,17,,normal,RSSSF
+2008-09-0002,Mbabane Swallows,Sizwe Shabangu,27,,normal,RSSSF
+2008-09-0002,Mbabane Highlanders,Mfanfikile Ndzimandze,53,,normal,RSSSF
+2008-09-0003,Manzini Sundowns,Barry Steenkamp,70,,normal,RSSSF
+2008-09-0004,Green Mamba,Clement Sibandze,12,,normal,RSSSF
+2008-09-0004,Green Mamba,Mbuso Gina,60,,normal,RSSSF
+2008-09-0005,Young Buffaloes,Jabulani Dlamini,27,,normal,RSSSF
+2008-09-0005,Young Buffaloes,Jabulani Dlamini,77,,normal,RSSSF
+2008-09-0005,Manchester United (Essuatíni),Celumusa Dlamini,58,,normal,RSSSF
+2008-09-0006,Umbelebele,Ncamiso Matsebula,14,,normal,RSSSF
+2008-09-0007,Malanti Chiefs,Dumisani Kunene,30,,normal,RSSSF
+2008-09-0007,Malanti Chiefs,Sabelo Hlatjwako,36,,normal,RSSSF
+2008-09-0007,Malanti Chiefs,Vusumuzi Madinane,79,,normal,RSSSF
+2008-09-0008,Mhlambanyatsi Rovers,Bongani Khumalo,21,,normal,RSSSF
+2008-09-0008,Mhlambanyatsi Rovers,Bongani Khumalo,90,2,normal,RSSSF
+2008-09-0008,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,71,,normal,RSSSF
+2008-09-0009,Umbelebele,Muzi Dlamini,60,,normal,RSSSF
+2008-09-0009,Young Buffaloes,Nasiru Abdul Almah,22,,normal,RSSSF
+2008-09-0009,Young Buffaloes,Nasiru Abdul Almah,80,,normal,RSSSF
+2008-09-0010,Manzini Wanderers,Manqoba Mahlindza,74,,normal,RSSSF
+2008-09-0011,Royal Leopards,Comfort Mkoko,29,,contra,RSSSF
+2008-09-0011,Royal Leopards,Mfan zile Dlamini,45,,normal,RSSSF
+2008-09-0011,Royal Leopards,Mfan zile Dlamini,69,,normal,RSSSF
+2008-09-0011,Royal Leopards,Dennis Fakudze,60,,normal,RSSSF
+2008-09-0014,Young Buffaloes,Sdumo,35,,normal,RSSSF
+2008-09-0014,Green Mamba,Kanu,12,,normal,RSSSF
+2008-09-0014,Green Mamba,Mphile Dlamini,24,,normal,RSSSF
+2008-09-0015,Mbabane Swallows,Stanford Ncube,34,,normal,RSSSF
+2008-09-0015,Mbabane Swallows,Manqoba Kunene,77,,normal,RSSSF
+2008-09-0015,Manzini Wanderers,Felix Badenhorst,46,,normal,RSSSF
+2008-09-0015,Manzini Wanderers,Ndoda Mthethwa,64,,normal,RSSSF
+2008-09-0016,Manzini Sundowns,Comfort Mkoko,27,,normal,RSSSF
+2008-09-0018,Royal Leopards,Dennis Fakudze,81,,normal,RSSSF
+2008-09-0018,Malanti Chiefs,Sabelo Hlatjwako,58,,normal,RSSSF
+2008-09-0019,Umbelebele,Msimisi Ncanywa,40,,normal,RSSSF
+2008-09-0020,Mbabane Highlanders,Mfan fikile Ndzimandze,30,,normal,RSSSF
+2008-09-0020,Mbabane Highlanders,Mpendulo Kunene,36,,normal,RSSSF
+2008-09-0020,Royal Leopards,Mfanzile Dlamini,88,,normal,RSSSF
+2008-09-0021,Young Buffaloes,Sanele Nkambule,43,,contra,RSSSF
+2008-09-0021,Young Buffaloes,S dumo Dlamini,90,,normal,RSSSF
+2008-09-0021,Manzini Wanderers,Ndoda Mthethwa,36,,normal,RSSSF
+2008-09-0022,Mbabane Swallows,Etienne Hiver Massoye,87,,normal,RSSSF
+2008-09-0023,Malanti Chiefs,Sabelo Hlatjwako,46,,normal,RSSSF
+2008-09-0023,Malanti Chiefs,Vusi Shiba,,,normal,RSSSF
+2008-09-0023,Mhlambanyatsi Rovers,Sifiso Gama,1,,normal,RSSSF
+2008-09-0023,Mhlambanyatsi Rovers,Mxolisi Thole,33,,normal,RSSSF
+2008-09-0023,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,75,,normal,RSSSF
+2008-09-0025,Mbabane Swallows,Dunga,43,,normal,RSSSF
+2008-09-0025,Mbabane Swallows,Etienne Massoye,49,,normal,RSSSF
+2008-09-0025,Mbabane Swallows,Stanford Ncube,76,,normal,RSSSF
+2008-09-0025,Royal Leopards,Juries Gama,42,,normal,RSSSF
+2008-09-0025,Royal Leopards,Mxolisi Mtsetfwa,78,,normal,RSSSF
+2008-09-0026,Eleven Men in Flight,Mustafa Masinga,46,,normal,RSSSF
+2008-09-0026,Eleven Men in Flight,Doctor Nxumalo,49,,normal,RSSSF
+2008-09-0026,Young Buffaloes,Jabulani Dlamini,28,,normal,RSSSF
+2008-09-0027,Mbabane Highlanders,Karas,24,,normal,RSSSF
+2008-09-0027,Mbabane Highlanders,Cisse Boungat,59,,normal,RSSSF
+2008-09-0027,Mbabane Highlanders,Mbaya Katala,74,,normal,RSSSF
+2008-09-0027,Mbabane Highlanders,Mfan fikile Ndzimandze,76,,normal,RSSSF
+2008-09-0027,Mbabane Highlanders,Msizi Lukhele,90,,normal,RSSSF
+2008-09-0027,Umbelebele,Ncamiso Matsebula,15,,normal,RSSSF
+2008-09-0029,Manzini Wanderers,Ndoda Mthethwa,16,,normal,RSSSF
+2008-09-0029,Manzini Wanderers,Ndoda Mthethwa,75,,normal,RSSSF
+2008-09-0031,Royal Leopards,Mfanzile Dlamini,79,,normal,RSSSF
+2008-09-0031,Royal Leopards,Bongani Sibandze,84,,normal,RSSSF
+2008-09-0031,Umbelebele,Sandile Sacolo,66,,normal,RSSSF
+2008-09-0032,Manzini Wanderers,Thabiso Manzini,11,,normal,RSSSF
+2008-09-0032,Manzini Wanderers,Ndoda Mthethwa,84,,normal,RSSSF
+2008-09-0032,Malanti Chiefs,Vusi Madinane,13,,normal,RSSSF
+2008-09-0032,Malanti Chiefs,Phumlani Mkhize,19,,normal,RSSSF
+2008-09-0032,Malanti Chiefs,Vusi Shiba,51,,normal,RSSSF
+2008-09-0032,Malanti Chiefs,Mfundo Dlamini,77,,normal,RSSSF
+2008-09-0033,Mhlambanyatsi Rovers,Mxolisi Thole,44,,normal,RSSSF
+2008-09-0033,Mhlambanyatsi Rovers,Bongani Khumalo,52,,penalti,RSSSF
+2008-09-0034,Green Mamba,Sabelo Hlophe,77,,normal,RSSSF
+2008-09-0034,Mbabane Highlanders,Talos Vilakati,33,,contra,RSSSF
+2008-09-0034,Mbabane Highlanders,Mfanfikile Ndzimandze,67,,normal,RSSSF
+2008-09-0034,Mbabane Highlanders,Cisse Bongouta,,,normal,RSSSF
+2008-09-0035,Mbabane Swallows,Ettiene Massoye,20,,normal,RSSSF
+2008-09-0037,Mbabane Swallows,Etienne Massoye,25,,normal,RSSSF
+2008-09-0037,Mbabane Swallows,Etienne Massoye,27,,normal,RSSSF
+2008-09-0037,Mbabane Swallows,Sizwe Shabangu,39,,normal,RSSSF
+2008-09-0037,Mbabane Swallows,Sizwe Shabangu,74,,normal,RSSSF
+2008-09-0037,Mbabane Swallows,Mciniseli Dlamini,45,,normal,RSSSF
+2008-09-0037,Mbabane Swallows,Mpendulo Dlamini,67,,contra,RSSSF
+2008-09-0038,Young Buffaloes,Sithembiso Ngcamphalala,47,,normal,RSSSF
+2008-09-0038,Young Buffaloes,Sithembiso Ngcamphalala,76,,normal,RSSSF
+2008-09-0038,Royal Leopards,Gcina Mazibuko,52,,normal,RSSSF
+2008-09-0038,Royal Leopards,Gcina Mazibuko,61,,normal,RSSSF
+2008-09-0040,Mhlambanyatsi Rovers,Zwakele Khumalo,60,,normal,RSSSF
+2008-09-0041,Manzini Sundowns,Carlos Mathunjwa,28,,normal,RSSSF
+2008-09-0041,Mbabane Highlanders,Cissé,1,,normal,RSSSF
+2008-09-0045,Green Mamba,Bongikhosi Simelane,47,,normal,RSSSF
+2008-09-0046,Umbelebele,Msimisi Ncanywa,11,,normal,RSSSF
+2008-09-0047,Young Buffaloes,S thembiso Ngcamphala,35,,normal,RSSSF
+2008-09-0047,Young Buffaloes,Vusi Thumbatha,86,,normal,RSSSF
+2008-09-0048,Royal Leopards,Manqoba Dlamini,55,,normal,RSSSF
+2008-09-0050,Mbabane Highlanders,Msizi Lukhele,84,,normal,RSSSF
+2008-09-0053,Eleven Men in Flight,Talos Mmema,29,,normal,RSSSF
+2008-09-0053,Eleven Men in Flight,Ricky Sibiya,70,,penalti,RSSSF
+2008-09-0053,Mbabane Swallows,Stanford Ncube,64,,penalti,RSSSF
+2008-09-0053,Mbabane Swallows,Etienne Massoye,84,,normal,RSSSF
+2008-09-0054,Royal Leopards,Barry Steenkamp,50,,normal,RSSSF
+2008-09-0054,Royal Leopards,Mzwandile Mamba,67,,normal,RSSSF
+2008-09-0055,Malanti Chiefs,Sabelo Hlatshwako,39,,normal,RSSSF
+2008-09-0055,Malanti Chiefs,Sabelo Hlatshwako,88,,normal,RSSSF
+2008-09-0055,Malanti Chiefs,Nhlanhla Kunene,69,,normal,RSSSF
+2008-09-0055,Malanti Chiefs,Vusi Madinane,90,1,normal,RSSSF
+2008-09-0055,Manzini Sundowns,Thokozani Mkhulisi,1,,penalti,RSSSF
+2008-09-0056,Manzini Sundowns,Carlos Mathunjwa,34,,normal,RSSSF
+2008-09-0056,Young Buffaloes,S thembiso Ngcamphalala,47,,normal,RSSSF
+2008-09-0056,Young Buffaloes,Malungisa Dlamini,,,normal,RSSSF
+2008-09-0058,Mbabane Highlanders,Nana Dlamini,13,,normal,RSSSF
+2008-09-0058,Mbabane Highlanders,Khayelihle Dlamini,76,,normal,RSSSF
+2008-09-0058,Mbabane Highlanders,Cisse Bounganta,90,,normal,RSSSF
+2008-09-0059,Green Mamba,Nkhosing phile Dlamini,90,,normal,RSSSF
+2008-09-0060,Royal Leopards,Bongani Sibandze,53,,normal,RSSSF
+2008-09-0060,Royal Leopards,Mfan zile Dlamini,60,,normal,RSSSF
+2008-09-0060,Royal Leopards,Mfan zile Dlamini,90,,normal,RSSSF
+2008-09-0060,Manchester United (Essuatíni),Nkhosing phile Vilane,80,,normal,RSSSF
+2008-09-0062,Young Buffaloes,Zwelithini Msibi,46,,normal,RSSSF
+2008-09-0062,Malanti Chiefs,Nhlanhla Kunene,25,,normal,RSSSF
+2008-09-0063,Manzini Wanderers,Timothy Mathonsi,27,,normal,RSSSF
+2008-09-0063,Manzini Wanderers,Felix Badenhorst,94,,normal,RSSSF
+2008-09-0065,Mhlambanyatsi Rovers,Bongani Khumalo,,,normal,RSSSF
+2008-09-0065,Mhlambanyatsi Rovers,Lwazi Maziya,,,normal,RSSSF
+2008-09-0066,Green Mamba,Nkosingiphile Dlamini,27,,normal,RSSSF
+2008-09-0066,Green Mamba,Nkosingiphile Dlamini,48,,normal,RSSSF
+2008-09-0066,Royal Leopards,Barry Steenkamp,12,,normal,RSSSF
+2008-09-0066,Royal Leopards,Bongani Sibandze,75,,normal,RSSSF
+2008-09-0066,Royal Leopards,Mfanzile Dlamini,80,,normal,RSSSF
+2008-09-0068,Green Mamba,Sipho Gumbi,38,,penalti,RSSSF
+2008-09-0068,Green Mamba,Eric Olembe,68,,normal,RSSSF
+2008-09-0068,Malanti Chiefs,Phumlani Mkhize,74,,normal,RSSSF
+2008-09-0068,Malanti Chiefs,Sandile Motsa,76,,normal,RSSSF
+2008-09-0070,Manzini Sundowns,Sizwe Khumalo,90,2,normal,RSSSF
+2008-09-0072,Royal Leopards,Mfanzile Dlamini,,,normal,RSSSF
+2008-09-0074,Royal Leopards,Bongani Sibandze,34,,normal,RSSSF
+2008-09-0074,Royal Leopards,Sihle Sukati,41,,normal,RSSSF
+2008-09-0074,Royal Leopards,Sihle Sukati,82,,normal,RSSSF
+2008-09-0074,Royal Leopards,Mathokoza Thwala,80,,normal,RSSSF
+2008-09-0074,Mhlambanyatsi Rovers,Muntu Mamba,74,,normal,RSSSF
+2008-09-0075,Manchester United (Essuatíni),Suleman Nurudeen,34,,normal,RSSSF
+2008-09-0077,Mbabane Swallows,Mfanafuthi Bhembe,55,,normal,RSSSF
+2008-09-0077,Mbabane Swallows,Stanford Ncube,66,,normal,RSSSF
+2008-09-0077,Mbabane Swallows,Stanford Ncube,90,,normal,RSSSF
+2008-09-0077,Umbelebele,Balindile Mabuza,32,,normal,RSSSF
+2008-09-0077,Umbelebele,Wandile Dlamini,72,,normal,RSSSF
+2008-09-0078,Mbabane Highlanders,Mfanfikile Ndzimandze,47,,normal,RSSSF
+2008-09-0080,Royal Leopards,Mathokoza Thwala,15,,normal,RSSSF
+2008-09-0080,Royal Leopards,Absalom Dlamini,23,,normal,RSSSF
+2008-09-0080,Mbabane Swallows,Mfanafuthi Bhembe,43,,normal,RSSSF
+2008-09-0080,Mbabane Swallows,Etienne Massoye,59,,normal,RSSSF
+2008-09-0080,Mbabane Swallows,Elias Makako,71,,normal,RSSSF
+2008-09-0081,Mbabane Highlanders,'Fash',61,,penalti,RSSSF
+2008-09-0087,Manzini Wanderers,Ndoda Mthethwa,8,,normal,RSSSF
+2008-09-0087,Manzini Wanderers,Ndoda Mthethwa,18,,normal,RSSSF
+2008-09-0087,Manzini Wanderers,Manqoba Tsabedze,53,,normal,RSSSF
+2008-09-0087,Mhlambanyatsi Rovers,Zwakele Khumalo,30,,normal,RSSSF
+2008-09-0092,Mhlambanyatsi Rovers,Lwazi Maziya,6,,normal,RSSSF
+2008-09-0092,Mhlambanyatsi Rovers,Lwazi Maziya,89,,normal,RSSSF
+2008-09-0092,Mhlambanyatsi Rovers,Muntu Mamba,52,,normal,RSSSF
+2008-09-0093,Young Buffaloes,Sdumo Dlamini,87,,normal,RSSSF
+2008-09-0094,Mbabane Swallows,Welile Maseko,5,,normal,RSSSF
+2008-09-0094,Mbabane Swallows,Mfanafuthi Bhembe,41,,normal,RSSSF
+2008-09-0094,Mbabane Swallows,Etienneh Massoye,52,,normal,RSSSF
+2008-09-0094,Mbabane Swallows,Etienneh Massoye,84,,normal,RSSSF
+2008-09-0094,Green Mamba,Mbuso Gina,69,,normal,RSSSF
+2008-09-0094,Green Mamba,Mandla Mkhwanazi,89,,normal,RSSSF
+2008-09-0095,Manchester United (Essuatíni),Martey Samuel,77,,normal,RSSSF
+2008-09-0095,Manchester United (Essuatíni),Mfanifikile,84,,normal,RSSSF
+2008-09-0096,Umbelebele,Sandile Sacolo,51,,normal,RSSSF
+2008-09-0097,Royal Leopards,Linda Msibi,29,,normal,RSSSF
+2008-09-0097,Royal Leopards,Gcina Mazibuko,35,,normal,RSSSF
+2008-09-0097,Manzini Wanderers,Timothy Mathonsi,62,,normal,RSSSF
+2008-09-0098,Eleven Men in Flight,Dal colo Dlamini,18,,normal,RSSSF
+2008-09-0098,Eleven Men in Flight,Nkululeko Simelane,36,,normal,RSSSF
+2008-09-0098,Manzini Wanderers,Ndoda Mthethwa,2,,normal,RSSSF
+2008-09-0098,Manzini Wanderers,Manqoba Tsabedze,92,,penalti,RSSSF
+2008-09-0099,Young Buffaloes,Sifiso Maseko,85,,normal,RSSSF
+2008-09-0099,Young Buffaloes,Sdumo Dlamini,91,,normal,RSSSF
+2008-09-0099,Mhlambanyatsi Rovers,Lwazi Masiya,64,,normal,RSSSF
+2008-09-0099,Mhlambanyatsi Rovers,Muntu Mamba,79,,normal,RSSSF
+2008-09-0099,Mhlambanyatsi Rovers,Muntu Mamba,86,,normal,RSSSF
+2008-09-0100,Mbabane Highlanders,Nana Dlamini,48,,normal,RSSSF
+2008-09-0100,Mbabane Highlanders,Cissé Bongouta,60,,normal,RSSSF
+2008-09-0101,Umbelebele,Balindile Mabuza,36,,normal,RSSSF
+2008-09-0101,Umbelebele,Msimisi Ncanywa,80,,normal,RSSSF
+2008-09-0101,Royal Leopards,Mfan zile Dlamini,31,,penalti,RSSSF
+2008-09-0102,Manzini Sundowns,Goodwill Magagula,15,,normal,RSSSF
+2008-09-0102,Green Mamba,Mphushana Manyatsi,5,,normal,RSSSF
+2008-09-0102,Green Mamba,Nkosing phile Dlamini,64,,normal,RSSSF
+2008-09-0103,Manchester United (Essuatíni),Mfundo Magaya,69,,normal,RSSSF
+2008-09-0103,Mbabane Swallows,Sizwe Shabangu,19,,normal,RSSSF
+2008-09-0103,Mbabane Swallows,Mandla Palma,56,,normal,RSSSF
+2008-09-0103,Mbabane Swallows,Mfanafuthi Bhembe,58,,normal,RSSSF
+2008-09-0104,Manzini Wanderers,Thami Mofokeng,10,,normal,RSSSF
+2008-09-0104,Manzini Wanderers,Felix Badenhorst,,,normal,RSSSF
+2008-09-0104,Mbabane Swallows,Etiene Massoye,31,,penalti,RSSSF
+2008-09-0105,Green Mamba,Mphile Dlamini,,,normal,RSSSF
+2008-09-0105,Green Mamba,Mphile Dlamini,,,normal,RSSSF
+2008-09-0105,Green Mamba,Talos Vilakati,,,normal,RSSSF
+2008-09-0105,Green Mamba,Mphushana Manyatsi,,,normal,RSSSF
+2008-09-0106,Mhlambanyatsi Rovers,Mzwandile Nzimandze,58,,normal,RSSSF
+2008-09-0106,Eleven Men in Flight,Thandokuhle Mdluli,70,,normal,RSSSF
+2008-09-0106,Eleven Men in Flight,Mduduzi Mdluli,80,,normal,RSSSF
+2008-09-0107,Mbabane Highlanders,Mxolisi Dlamini,38,,normal,RSSSF
+2008-09-0111,Mbabane Swallows,Mfanafuthi Bhembe,5,,normal,RSSSF
+2008-09-0111,Mbabane Swallows,Mfanafuthi Bhembe,68,,normal,RSSSF
+2008-09-0111,Mbabane Swallows,Etienne Massoye,8,,normal,RSSSF
+2008-09-0111,Mbabane Swallows,Etienne Massoye,75,,normal,RSSSF
+2008-09-0111,Young Buffaloes,Sithembiso Ngcamphalala,79,,normal,RSSSF
+2008-09-0111,Young Buffaloes,Mgonodi Sidel,84,,contra,RSSSF
+2008-09-0112,Umbelebele,Muzi Dlamini,59,,normal,RSSSF
+2008-09-0112,Umbelebele,Phumlani Motsa,72,,normal,RSSSF
+2008-09-0112,Manchester United (Essuatíni),Mfundo Magaya,81,,normal,RSSSF
+2008-09-0113,Royal Leopards,Mfanzile Dlamini,14,,normal,RSSSF
+2008-09-0113,Royal Leopards,Mzwandile Mamba,51,,normal,RSSSF
+2008-09-0113,Royal Leopards,Mxolisi Mtsetfwa,60,,normal,RSSSF
+2008-09-0114,Manzini Wanderers,Felix Badenhorst,31,,normal,RSSSF
+2008-09-0114,Manzini Wanderers,Felix Badenhorst,36,,normal,RSSSF
+2008-09-0114,Manzini Sundowns,Goodwill Magugula,40,,normal,RSSSF
+2008-09-0115,Mhlambanyatsi Rovers,Mxolisi Thole,3,,normal,RSSSF
+2008-09-0115,Mhlambanyatsi Rovers,Mxolisi Thole,80,,normal,RSSSF
+2008-09-0115,Mbabane Highlanders,Mfanifikile Ndzimandze,20,,normal,RSSSF
+2008-09-0116,Manchester United (Essuatíni),Mpendulo Dlamini,10,,normal,RSSSF
+2008-09-0116,Manchester United (Essuatíni),Simanga Dlamini,59,,normal,RSSSF
+2008-09-0116,Mhlambanyatsi Rovers,Lawrence Mncina,38,,normal,RSSSF
+2008-09-0116,Mhlambanyatsi Rovers,Lwazi Maziya,40,,normal,RSSSF
+2008-09-0116,Mhlambanyatsi Rovers,Lwazi Maziya,55,,normal,RSSSF
+2008-09-0119,Royal Leopards,Mfanzile Dlamini,38,,normal,RSSSF
+2008-09-0119,Royal Leopards,Barry Steenkamp,75,,normal,RSSSF
+2008-09-0129,Mhlambanyatsi Rovers,Lwazi Maziya,72,,penalti,RSSSF
+2008-09-0130,Young Buffaloes,Sdumo Dlamini,68,,normal,RSSSF
+2008-09-0131,Eleven Men in Flight,Thamsanqa Mzimela,39,,normal,RSSSF
+2008-09-0132,Mbabane Swallows,Mfanafuthi Bhembe,21,,normal,RSSSF
+2008-09-0132,Mbabane Swallows,Welile Maseko,50,,normal,RSSSF
+2008-09-0132,Mbabane Swallows,Welile Maseko,83,,normal,RSSSF
+2008-09-0132,Mbabane Swallows,Ettienne Massoye,78,,normal,RSSSF
+2008-09-0132,Malanti Chiefs,Phumlani Mkhize,11,,normal,RSSSF
+2008-09-0133,Royal Leopards,Mxolisi Mthethwa,22,,normal,RSSSF
+2008-09-0133,Royal Leopards,Mxolisi Mthethwa,79,,normal,RSSSF
+2008-09-0133,Manzini Sundowns,Comfort Mkoko,65,,normal,RSSSF
+2009-10-0001,Young Buffaloes,Jabulani Dlamini,80,,normal,RSSSF
+2009-10-0001,Young Buffaloes,Manqoba Kunene,90,,normal,RSSSF
+2009-10-0003,Manzini Wanderers,Ndoda Mthethwa,25,,normal,RSSSF
+2009-10-0003,Mbabane Highlanders,Msizi Lukhele,62,,normal,RSSSF
+2009-10-0003,Mbabane Highlanders,Nana Dlamini,68,,normal,RSSSF
+2009-10-0004,Green Mamba,Welile Maseko,18,,normal,RSSSF
+2009-10-0005,Mbabane Swallows,Etienne Massoye,67,,normal,RSSSF
+2009-10-0005,Royal Leopards,Mfanzile Dlamini,3,,normal,RSSSF
+2009-10-0005,Royal Leopards,Mxolisi Mthethwa,78,,normal,RSSSF
+2009-10-0006,Moneni Pirates,Misasive Mamba,22,,normal,RSSSF
+2009-10-0006,Mhlambanyatsi Rovers,Muntu Mamba,3,,penalti,RSSSF
+2009-10-0006,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,89,,normal,RSSSF
+2009-10-0008,Young Buffaloes,Sdumo Dlamini,63,,normal,RSSSF
+2009-10-0008,Young Buffaloes,Zweli Msibi,82,,normal,RSSSF
+2009-10-0009,Malanti Chiefs,Sandile Sacolo,,,normal,RSSSF
+2009-10-0010,Royal Leopards,Barry Steenkamp,75,,normal,RSSSF
+2009-10-0010,Manzini Wanderers,Hloniphani Ndebele,27,,normal,RSSSF
+2009-10-0010,Manzini Wanderers,Lwazi Mamba,65,,normal,RSSSF
+2009-10-0010,Manzini Wanderers,Sdumo Shongwe,86,,normal,RSSSF
+2009-10-0011,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,,,normal,RSSSF
+2009-10-0011,Mbabane Swallows,Etienne Massoye,,,normal,RSSSF
+2009-10-0011,Mbabane Swallows,Etienne Massoye,,,normal,RSSSF
+2009-10-0011,Mbabane Swallows,Stanford Ncube,,,normal,RSSSF
+2009-10-0012,Mbabane Highlanders,Mcolisi Dludla,69,,normal,RSSSF
+2009-10-0013,Manzini Wanderers,Doctor Nxumalo,73,,normal,RSSSF
+2009-10-0014,Umbelebele,Amidu Yakubu,,,normal,RSSSF
+2009-10-0014,Green Mamba,Welile Maseko,,,normal,RSSSF
+2009-10-0014,Green Mamba,Bong nkosi Simelane,,,normal,RSSSF
+2009-10-0014,Green Mamba,Phumlani Ngwenya,,,normal,RSSSF
+2009-10-0015,Young Buffaloes,Sdumo Dlamini,62,,normal,RSSSF
+2009-10-0016,Eleven Men in Flight,Paco Lamu,52,,contra,RSSSF
+2009-10-0016,Malanti Chiefs,Sandile Motsa,15,,normal,RSSSF
+2009-10-0016,Malanti Chiefs,Paco Lamu,29,,normal,RSSSF
+2009-10-0017,Moneni Pirates,Bongani Dlamini,17,,normal,RSSSF
+2009-10-0017,Royal Leopards,Linda Msibi,4,,penalti,RSSSF
+2009-10-0017,Royal Leopards,Mathokoza Thwala,8,,normal,RSSSF
+2009-10-0017,Royal Leopards,Barry Steenkamp,79,,normal,RSSSF
+2009-10-0017,Royal Leopards,Barry Steenkamp,80,,normal,RSSSF
+2009-10-0017,Royal Leopards,Fash,84,,normal,RSSSF
+2009-10-0019,Mbabane Swallows,Stanford Ncube,19,,normal,RSSSF
+2009-10-0021,Mbabane Highlanders,Murape Murape,48,,normal,RSSSF
+2009-10-0021,Young Buffaloes,Manqoba Kunene,44,,normal,RSSSF
+2009-10-0021,Young Buffaloes,Zweli Msibi,76,,normal,RSSSF
+2009-10-0022,Malanti Chiefs,Sabelo Hlatshwako,13,,normal,RSSSF
+2009-10-0022,Malanti Chiefs,Leonard Bongso,68,,normal,RSSSF
+2009-10-0022,Malanti Chiefs,Sandile Motsa,81,,normal,RSSSF
+2009-10-0023,Umbelebele,Diate Souleymane,2,,normal,RSSSF
+2009-10-0023,Umbelebele,Diate Souleymane,11,,normal,RSSSF
+2009-10-0024,Mhlambanyatsi Rovers,Mancoba Ndwandwe,52,,normal,RSSSF
+2009-10-0024,Eleven Men in Flight,Ricky Sibiya,31,,normal,RSSSF
+2009-10-0024,Eleven Men in Flight,Paul Addo,71,,normal,RSSSF
+2009-10-0025,Moneni Pirates,Menzi Simelane,,,normal,RSSSF
+2009-10-0026,Young Buffaloes,Zweli Msibi,6,,normal,RSSSF
+2009-10-0027,Umbelebele,Zweli Nxumalo,,,normal,RSSSF
+2009-10-0027,Umbelebele,Zweli Nxumalo,,,normal,RSSSF
+2009-10-0027,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,,,normal,RSSSF
+2009-10-0028,Eleven Men in Flight,Mcolisi Dlamini,73,,normal,RSSSF
+2009-10-0029,Manzini Wanderers,Ndoda Mthethwa,18,,normal,RSSSF
+2009-10-0029,Manzini Wanderers,Timothy Mathonsi,47,,normal,RSSSF
+2009-10-0029,Green Mamba,Mphushana Manyatsi,75,,normal,RSSSF
+2009-10-0030,Malanti Chiefs,Nhlanhla Kunene,74,,normal,RSSSF
+2009-10-0032,Green Mamba,Welile Maseko,20,,normal,RSSSF
+2009-10-0032,Green Mamba,Wandile Vilakati,88,,normal,RSSSF
+2009-10-0032,Mbabane Swallows,Stanford Ncube,18,,normal,RSSSF
+2009-10-0033,Young Buffaloes,Manqoba Kunene,72,,normal,RSSSF
+2009-10-0033,Young Buffaloes,Sifiso Mazibuko,90,,normal,RSSSF
+2009-10-0034,Umbelebele,Zweli Nxumalo,83,,normal,RSSSF
+2009-10-0035,Mhlambanyatsi Rovers,Dan Shabangu,15,,normal,RSSSF
+2009-10-0035,Mhlambanyatsi Rovers,Dan Shabangu,55,,normal,RSSSF
+2009-10-0038,Manzini Wanderers,Ndoda Mthethwa,25,,normal,RSSSF
+2009-10-0039,Mbabane Swallows,Stanford Ncube,,,normal,RSSSF
+2009-10-0039,Mbabane Swallows,Stanford Ncube,,,normal,RSSSF
+2009-10-0039,Mbabane Swallows,Etienne Massoye,,,normal,RSSSF
+2009-10-0040,Royal Leopards,Fash Dlamini,,,normal,RSSSF
+2009-10-0040,Royal Leopards,Juries,,,normal,RSSSF
+2009-10-0040,Hub Sundowns,Makhosi Dlamini,,,normal,RSSSF
+2009-10-0041,Umbelebele,Sandile Sacolo,,,normal,RSSSF
+2009-10-0041,Umbelebele,Bernard Tey,,,normal,RSSSF
+2009-10-0041,Umbelebele,Zweli Nxumalo,,,normal,RSSSF
+2009-10-0042,Green Mamba,Sipho Gumbi,35,,penalti,RSSSF
+2009-10-0042,Malanti Chiefs,Sandile Motsa,61,,penalti,RSSSF
+2009-10-0043,Green Mamba,Clement Sibandze,27,,normal,RSSSF
+2009-10-0043,Green Mamba,Clement Sibandze,41,,normal,RSSSF
+2009-10-0044,Royal Leopards,Mlungisi Magagula,38,,contra,RSSSF
+2009-10-0044,Royal Leopards,Mathokoza Thwala,82,,normal,RSSSF
+2009-10-0045,Young Buffaloes,Sifiso Mazibuko,37,,normal,RSSSF
+2009-10-0045,Young Buffaloes,Sdumo Dlamini,90,,normal,RSSSF
+2009-10-0045,Umbelebele,Zweli Nxumalo,10,,normal,RSSSF
+2009-10-0045,Umbelebele,Diabate Souleyman,15,,normal,RSSSF
+2009-10-0045,Umbelebele,Amidi Yakubu,85,,normal,RSSSF
+2009-10-0047,Mbabane Swallows,Etienne Massoye,74,,normal,RSSSF
+2009-10-0048,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,63,,normal,RSSSF
+2009-10-0048,Mhlambanyatsi Rovers,Muntu Mamba,80,,normal,RSSSF
+2009-10-0049,Moneni Pirates,Ndumiso Dlamini,,,normal,RSSSF
+2009-10-0049,Moneni Pirates,Menzi Simelane,,,normal,RSSSF
+2009-10-0049,Eleven Men in Flight,Phinda Nkonyane,,,normal,RSSSF
+2009-10-0050,Young Buffaloes,Sdumo Dlamini,74,,normal,RSSSF
+2009-10-0051,Mbabane Swallows,Stanford Ncube,11,,normal,RSSSF
+2009-10-0051,Mbabane Swallows,Etienne Massoye,77,,normal,RSSSF
+2009-10-0051,Umbelebele,Trevor Khumalo,82,,normal,RSSSF
+2009-10-0052,Green Mamba,Clement Sibandze,4,,normal,RSSSF
+2009-10-0052,Green Mamba,Nkosing phile Dlamini,30,,normal,RSSSF
+2009-10-0052,Mhlambanyatsi Rovers,Muntu Mamba,61,,normal,RSSSF
+2009-10-0055,Umbelebele,Elias Tsabalaka,9,,contra,RSSSF
+2009-10-0055,Manzini Wanderers,Manqoba Tsabedze,44,,normal,RSSSF
+2009-10-0055,Manzini Wanderers,Mancoba Mahlindza,49,,normal,RSSSF
+2009-10-0055,Manzini Wanderers,Sdumo Shongwe,85,,normal,RSSSF
+2009-10-0057,Eleven Men in Flight,Phinda Dlamini,51,,normal,RSSSF
+2009-10-0057,Mbabane Swallows,Etienne Massoye,20,,normal,RSSSF
+2009-10-0057,Mbabane Swallows,Etienne Massoye,25,,normal,RSSSF
+2009-10-0057,Mbabane Swallows,Sunday Ogana,90,1,normal,RSSSF
+2009-10-0058,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,,,normal,RSSSF
+2009-10-0058,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,,,normal,RSSSF
+2009-10-0058,Mhlambanyatsi Rovers,Lwazi Maziya,,,normal,RSSSF
+2009-10-0058,Hub Sundowns,Musa Ntjangase,,,normal,RSSSF
+2009-10-0058,Hub Sundowns,Phila Dlamini,,,normal,RSSSF
+2009-10-0059,Mbabane Highlanders,Xolani Sibandze,85,,normal,RSSSF
+2009-10-0060,Royal Leopards,John Gama,,,normal,RSSSF
+2009-10-0060,Royal Leopards,Mzwandile Mamba,,,normal,RSSSF
+2009-10-0060,Green Mamba,Welile Maseko,,,normal,RSSSF
+2009-10-0061,Royal Leopards,Mfanzile Dlamini,5,,normal,RSSSF
+2009-10-0061,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,83,,normal,RSSSF
+2009-10-0061,Mhlambanyatsi Rovers,Muntu Mamba,88,,normal,RSSSF
+2009-10-0062,Manzini Wanderers,Yanick Ockoly,11,,normal,RSSSF
+2009-10-0062,Mbabane Swallows,Stanford Ncube,14,,normal,RSSSF
+2009-10-0063,Malanti Chiefs,Nhlanhla Kunene,,,normal,RSSSF
+2009-10-0063,Malanti Chiefs,Berson Kason,,,normal,RSSSF
+2009-10-0063,Malanti Chiefs,Sabelo Hlatjwako,,,normal,RSSSF
+2009-10-0064,Eleven Men in Flight,Phinda Nkonyane,68,,normal,RSSSF
+2009-10-0064,Young Buffaloes,Manqoba Kunene,59,,normal,RSSSF
+2009-10-0064,Young Buffaloes,Sdumo Dlamini,77,,normal,RSSSF
+2009-10-0065,Mbabane Highlanders,Khayelihle Dlamini,63,,normal,RSSSF
+2009-10-0065,Mbabane Highlanders,Muzi Dlamini,78,,normal,RSSSF
+2009-10-0065,Mbabane Highlanders,Eugene Dlamini,85,,normal,RSSSF
+2009-10-0066,Umbelebele,Zweli Nxumalo,28,,normal,RSSSF
+2009-10-0067,Umbelebele,Muzi Dlamini,68,,normal,RSSSF
+2009-10-0068,Mhlambanyatsi Rovers,Lwazi Maziya,23,,normal,RSSSF
+2009-10-0068,Mhlambanyatsi Rovers,Mzwandile Ndzimandze,50,,normal,RSSSF
+2009-10-0068,Moneni Pirates,Size Phiri,61,,normal,RSSSF
+2009-10-0068,Moneni Pirates,Andile Makhubu,81,,normal,RSSSF
+2009-10-0069,Royal Leopards,Mzwandile Mamba,26,,normal,RSSSF
+2009-10-0070,Green Mamba,Welile Maseko,47,,normal,RSSSF
+2009-10-0070,Green Mamba,Balindile Mabuza,62,,normal,RSSSF
+2009-10-0071,Malanti Chiefs,Jean Nzeyimawa,38,,normal,RSSSF
+2009-10-0071,Young Buffaloes,Raphael Ntimane,68,,contra,RSSSF
+2009-10-0072,Mbabane Highlanders,Xolani Sibandze,86,,normal,RSSSF
+2009-10-0072,Manzini Wanderers,Ndoda Mthethwa,64,,normal,RSSSF
+2009-10-0074,Young Buffaloes,Manqoba Kunene,43,,penalti,RSSSF
+2009-10-0074,Young Buffaloes,Sdumo Dlamini,63,,normal,RSSSF
+2009-10-0074,Green Mamba,Balindile Mabuza,2,,normal,RSSSF
+2009-10-0075,Mbabane Swallows,Etienne Massoye,68,,normal,RSSSF
+2009-10-0075,Mbabane Swallows,Sizwe Shabangu,78,,normal,RSSSF
+2009-10-0076,Malanti Chiefs,Sabelo Hlatshwako,68,,normal,RSSSF
+2009-10-0076,Malanti Chiefs,Sikhumbuzo Ntimane,84,,normal,RSSSF
+2009-10-0077,Hub Sundowns,Simiso Methula,87,,normal,RSSSF
+2009-10-0078,Manzini Wanderers,Doctor Nxumalo,18,,normal,RSSSF
+2009-10-0078,Manzini Wanderers,Manqoba Tsabedze,51,,normal,RSSSF
+2009-10-0078,Royal Leopards,Mzwandile Mamba,23,,normal,RSSSF
+2009-10-0078,Royal Leopards,Juries Gama,31,,normal,RSSSF
+2009-10-0078,Royal Leopards,Mfanzile Dlamini,38,,normal,RSSSF
+2009-10-0078,Royal Leopards,Vusi Mamba,40,,normal,RSSSF
+2009-10-0082,Young Buffaloes,S dumo Dlamini,78,,normal,RSSSF
+2009-10-0083,Hub Sundowns,Kanu,15,,normal,RSSSF
+2009-10-0083,Manzini Wanderers,Doctor Nxumalo,13,,normal,RSSSF
+2009-10-0083,Manzini Wanderers,Doctor Nxumalo,23,,normal,RSSSF
+2009-10-0083,Manzini Wanderers,Doctor Nxumalo,78,,normal,RSSSF
+2009-10-0083,Manzini Wanderers,Timothy Mathonsi,37,,normal,RSSSF
+2009-10-0084,Mbabane Swallows,Etienne Massoye,58,,normal,RSSSF
+2009-10-0086,Mbabane Swallows,Stanford Ncube,24,,normal,RSSSF
+2009-10-0086,Mbabane Swallows,Bheki Fakudze,83,,contra,RSSSF
+2009-10-0086,Mbabane Swallows,Etienne Massoye,87,,normal,RSSSF
+2009-10-0086,Hub Sundowns,Phesheya Mbingo,31,,normal,RSSSF
+2009-10-0086,Hub Sundowns,Cosmo Dlamini,49,,normal,RSSSF
+2009-10-0088,Umbelebele,Diabate Souleyman,69,,normal,RSSSF
+2009-10-0088,Royal Leopards,Barry Steenkamp,16,,normal,RSSSF
+2009-10-0088,Royal Leopards,Mzwandile Mamba,32,,normal,RSSSF
+2009-10-0088,Royal Leopards,Vusi Mamba,55,,normal,RSSSF
+2009-10-0089,Eleven Men in Flight,Samo Sibiya,86,,normal,RSSSF
+2009-10-0089,Mhlambanyatsi Rovers,Sabelo Sangweni,72,,normal,RSSSF
+2009-10-0094,Mhlambanyatsi Rovers,Lwazi Maziya,54,,normal,RSSSF
+2009-10-0094,Mhlambanyatsi Rovers,Lwazi Maziya,65,,normal,RSSSF
+2009-10-0094,Mhlambanyatsi Rovers,Lwazi Maziya,90,2,normal,RSSSF
+2009-10-0094,Umbelebele,Kulami Mavasa,9,,normal,RSSSF
+2009-10-0095,Green Mamba,Phumlani Ngwenya,67,,normal,RSSSF
+2009-10-0095,Green Mamba,Muntu,88,,normal,RSSSF
+2009-10-0095,Manzini Wanderers,Doctor Nxumalo,55,,normal,RSSSF
+2009-10-0096,Malanti Chiefs,Sandile Motsa,29,,normal,RSSSF
+2009-10-0096,Mbabane Swallows,Etienne Massoye,8,,normal,RSSSF
+2009-10-0097,Mbabane Highlanders,Mxolisi Dludla,28,,normal,RSSSF
+2009-10-0097,Mbabane Highlanders,Muzi Dlamini,57,,normal,RSSSF
+2009-10-0097,Eleven Men in Flight,Celucolo Mmema,,,normal,RSSSF
+2009-10-0097,Eleven Men in Flight,Ricky Sibiya,86,,normal,RSSSF
+2009-10-0103,Manzini Wanderers,Yannick Ockoly,62,,normal,RSSSF
+2009-10-0104,Moneni Pirates,Misasive Mamba,46,,normal,RSSSF
+2009-10-0104,Moneni Pirates,Pienaar,56,,normal,RSSSF
+2009-10-0105,Malanti Chiefs,Jabulani Dlamini,21,,normal,RSSSF
+2009-10-0105,Malanti Chiefs,Paco Lamu,66,,normal,RSSSF
+2009-10-0108,Mbabane Swallows,Etienne Massoye,43,,penalti,RSSSF
+2009-10-0109,Mhlambanyatsi Rovers,Lwazi Maziya,90,,normal,RSSSF
+2009-10-0109,Mbabane Highlanders,Khayelihle Dlamini,11,,normal,RSSSF
+2009-10-0109,Mbabane Highlanders,Mndeni Mabuza,57,,normal,RSSSF
+2009-10-0110,Green Mamba,Welile Maseko,24,,normal,RSSSF
+2009-10-0111,Umbelebele,Bernard Teye,69,,normal,RSSSF
+2009-10-0111,Young Buffaloes,Sifiso Mazibuko,39,,normal,RSSSF
+2009-10-0112,Eleven Men in Flight,Dumisani Mufudze,46,,normal,RSSSF
+2009-10-0113,Mbabane Swallows,Mfan fikile Ndzimandze,4,,normal,RSSSF
+2009-10-0113,Mbabane Swallows,Etienne Massoye,24,,normal,RSSSF
+2009-10-0113,Moneni Pirates,Thabiso Zungu,41,,penalti,RSSSF
+2009-10-0114,Royal Leopards,Barry Steenkamp,19,,normal,RSSSF
+2009-10-0115,Malanti Chiefs,Thami Mofokeng,29,,normal,RSSSF
+2009-10-0117,Young Buffaloes,Ndoda Mthethwa,67,,normal,RSSSF
+2009-10-0117,Young Buffaloes,Manqoba Kunene,77,,penalti,RSSSF
+2009-10-0117,Manzini Wanderers,Sdumo Shongwe,7,,normal,RSSSF
+2009-10-0118,Umbelebele,Msimisi Ncanywa,42,,normal,RSSSF
+2009-10-0118,Mbabane Swallows,Cisse Boungata,60,,normal,RSSSF
+2009-10-0118,Mbabane Swallows,Etienne Massoye,64,,normal,RSSSF
+2009-10-0121,Royal Leopards,Juries Gama,73,,normal,RSSSF
+2009-10-0121,Malanti Chiefs,Jean Nzeyimane,35,,normal,RSSSF
+2009-10-0121,Malanti Chiefs,Jean Nzeyimane,90,1,normal,RSSSF
+2009-10-0124,Mbabane Swallows,Etienne Massoye,21,,normal,RSSSF
+2009-10-0124,Mbabane Swallows,Etienne Massoye,22,,normal,RSSSF
+2009-10-0124,Mbabane Swallows,Cisse Boungata,76,,normal,RSSSF
+2009-10-0124,Eleven Men in Flight,Mabandla Mntambo,87,,normal,RSSSF
+2009-10-0129,Mbabane Swallows,Etienne Massoye,2,,normal,RSSSF
+2009-10-0131,Young Buffaloes,Sabelo Hlatshwako,17,,normal,RSSSF
+2009-10-0131,Young Buffaloes,Sifiso Bhiya Mazibuko,71,,normal,RSSSF
+2009-10-0131,Young Buffaloes,Sifiso Maseko,89,,normal,RSSSF
+2009-10-0131,Eleven Men in Flight,Sicelo Gumede,85,,normal,RSSSF
+2009-10-0132,Green Mamba,Sipho Gumbi,58,,penalti,RSSSF
+2009-10-0132,Green Mamba,Balindile Mabuza,88,,normal,RSSSF
+2009-10-0133,Umbelebele,Phinda Ginindza,42,,normal,RSSSF
+2009-10-0133,Umbelebele,Amidu Yakubu,70,,normal,RSSSF
+2010-11-0001,Manzini Wanderers,Sicelo Simelane,71,,normal,RSSSF
+2010-11-0001,Mbabane Highlanders,Banele Dlamini,61,,normal,RSSSF
+2010-11-0002,Mbabane Swallows,Etienne Massoye,63,,penalti,RSSSF
+2010-11-0002,Young Buffaloes,Mabandla Mntambo,55,,normal,RSSSF
+2010-11-0003,Moneni Pirates,Menzi Simelane,33,,normal,RSSSF
+2010-11-0003,Moneni Pirates,Ndumiso Dlamini,70,,normal,RSSSF
+2010-11-0004,Hellenic (Mangwaneni),Muhle Dlamini,82,,normal,RSSSF
+2010-11-0005,Manzini Sundowns,Nicholas Carrington,73,,normal,RSSSF
+2010-11-0006,Malanti Chiefs,Nhlanhla Kunene,63,,normal,RSSSF
+2010-11-0006,Green Mamba,Welile Maseko,40,,normal,RSSSF
+2010-11-0006,Green Mamba,Welile Maseko,49,,normal,RSSSF
+2010-11-0006,Green Mamba,Muntu Mamba,67,,normal,RSSSF
+2010-11-0007,Malanti Chiefs,Sifiso Gama,39,,normal,RSSSF
+2010-11-0008,Manzini Sundowns,Jacob Muzokomba,18,,normal,RSSSF
+2010-11-0009,Mbabane Highlanders,Samkelo Lushaba,50,,contra,RSSSF
+2010-11-0009,Mbabane Highlanders,Khayelihle Dlamini,75,,penalti,RSSSF
+2010-11-0009,Umbelebele,Phinda Ginindza,68,,normal,RSSSF
+2010-11-0010,Manzini Wanderers,Sandile Motsa,27,,normal,RSSSF
+2010-11-0010,Manzini Wanderers,Stanford Ncube,81,,normal,RSSSF
+2010-11-0011,Royal Leopards,Barry Steenkamp,5,,normal,RSSSF
+2010-11-0011,Royal Leopards,Zakhele Manyatsi,22,,normal,RSSSF
+2010-11-0011,Royal Leopards,Mathokoza Thwala,43,,normal,RSSSF
+2010-11-0011,Royal Leopards,Mxolisi Mthethwa,59,,normal,RSSSF
+2010-11-0011,Royal Leopards,Mxolisi Mthethwa,90,,normal,RSSSF
+2010-11-0011,Hellenic (Mangwaneni),Mcebo Mdluli,8,,normal,RSSSF
+2010-11-0012,Green Mamba,Welile Maseko,34,,normal,RSSSF
+2010-11-0012,Mbabane Swallows,Darren Christie,70,,normal,RSSSF
+2010-11-0012,Mbabane Swallows,Etienne Massoye,88,,normal,RSSSF
+2010-11-0013,Malanti Chiefs,Vusi Madinane,35,,normal,RSSSF
+2010-11-0013,Malanti Chiefs,Vusi Madinane,49,,normal,RSSSF
+2010-11-0014,Mbabane Swallows,Thabiso Gumbi,,,normal,RSSSF
+2010-11-0014,Mbabane Swallows,Njabulo Ndlovu,,,penalti,RSSSF
+2010-11-0014,Mbabane Swallows,Darren Christie,,,normal,RSSSF
+2010-11-0015,Royal Leopards,Barry Steenkamp,70,,normal,RSSSF
+2010-11-0016,Manzini Sundowns,Trywell Kaira,12,,normal,RSSSF
+2010-11-0016,Manzini Wanderers,Mncedisi Ngomane,65,,normal,RSSSF
+2010-11-0018,Green Mamba,Siyabonga Mdluli,33,,normal,RSSSF
+2010-11-0018,Green Mamba,Muntu Mamba,84,,normal,RSSSF
+2010-11-0018,Umbelebele,Mphumzeni Dlamini,9,,normal,RSSSF
+2010-11-0018,Umbelebele,Zweli Nxumalo,47,,penalti,RSSSF
+2010-11-0018,Umbelebele,Zweli Nxumalo,65,,normal,RSSSF
+2010-11-0019,Mbabane Swallows,Njabulo Ndlovu,6,,normal,RSSSF
+2010-11-0019,Mbabane Swallows,Musa Dlamini,65,,normal,RSSSF
+2010-11-0019,Malanti Chiefs,Sifiso Dlamini,49,,penalti,RSSSF
+2010-11-0019,Malanti Chiefs,Jean Nzeyimane,70,,normal,RSSSF
+2010-11-0020,Green Mamba,Roger Bayiha,70,,normal,RSSSF
+2010-11-0020,Manzini Wanderers,Sandile Motsa,82,,normal,RSSSF
+2010-11-0021,Royal Leopards,Zakhele Dlamini,67,,penalti,RSSSF
+2010-11-0022,Mbabane Highlanders,Muzi Dlamini,89,,normal,RSSSF
+2010-11-0022,Hellenic (Mangwaneni),Sibusiso Lukhele,55,,penalti,RSSSF
+2010-11-0022,Hellenic (Mangwaneni),Sicelo Mazibuko,76,,normal,RSSSF
+2010-11-0024,Manzini Sundowns,Banele Mdluli,15,,normal,RSSSF
+2010-11-0024,Manzini Sundowns,Skhumbuzo Shongwe,84,,normal,RSSSF
+2010-11-0025,Hellenic (Mangwaneni),Muhle Dlamini,10,,normal,RSSSF
+2010-11-0025,Hellenic (Mangwaneni),Sibusiso Lukhele,13,,penalti,RSSSF
+2010-11-0026,Green Mamba,Simphiwe Gamedze,48,,normal,RSSSF
+2010-11-0026,Green Mamba,Simphiwe Gamedze,80,,normal,RSSSF
+2010-11-0026,Green Mamba,Simphiwe Gamedze,85,,normal,RSSSF
+2010-11-0026,Green Mamba,Muntu Mamba,52,,normal,RSSSF
+2010-11-0030,Mbabane Highlanders,Khayelihle Dlamini,60,,normal,RSSSF
+2010-11-0031,Royal Leopards,Sizwe Shabangu,,,normal,RSSSF
+2010-11-0031,Royal Leopards,Barry Steenkamp,32,,normal,RSSSF
+2010-11-0031,Mbabane Swallows,Musa Dlamini,,,normal,RSSSF
+2010-11-0032,Manzini Wanderers,Hloniphani Ndebele,11,,normal,RSSSF
+2010-11-0032,Manzini Wanderers,Sicelo Simelane,58,,normal,RSSSF
+2010-11-0032,Manzini Wanderers,Lwazi Mamba,90,,normal,RSSSF
+2010-11-0033,Mbabane Highlanders,Muzi Dlamini,90,1,normal,RSSSF
+2010-11-0034,Green Mamba,Muntu Mamba,9,,normal,RSSSF
+2010-11-0034,Green Mamba,Simphiwe Gamedze,22,,normal,RSSSF
+2010-11-0034,Green Mamba,Simphiwe Gamedze,24,,normal,RSSSF
+2010-11-0035,Malanti Chiefs,Dumisani Kunene,4,,normal,RSSSF
+2010-11-0035,Malanti Chiefs,Dumisani Kunene,77,,normal,RSSSF
+2010-11-0035,Malanti Chiefs,Leonardo Bongso,73,,normal,RSSSF
+2010-11-0035,Young Buffaloes,Manqoba Kunene,42,,normal,RSSSF
+2010-11-0035,Young Buffaloes,Sabelo Mnisi,86,,normal,RSSSF
+2010-11-0036,Umbelebele,Zweli Nxumalo,27,,normal,RSSSF
+2010-11-0036,Umbelebele,Siyabonga Nkambule,46,,normal,RSSSF
+2010-11-0036,Manzini Sundowns,Jerome Ntjalintjali,23,,normal,RSSSF
+2010-11-0036,Manzini Sundowns,Menzi Zulu,45,,normal,RSSSF
+2010-11-0036,Manzini Sundowns,Nicholas Carrington,86,,normal,RSSSF
+2010-11-0036,Manzini Sundowns,Nicholas Carrington,90,,normal,RSSSF
+2010-11-0036,Manzini Sundowns,Jacob Muzokomba,88,,normal,RSSSF
+2010-11-0037,Manzini Sundowns,Jacob Muzokomba,80,,normal,RSSSF
+2010-11-0038,Umbelebele,Nkululeko Dlamini,10,,normal,RSSSF
+2010-11-0038,Umbelebele,Mphumzeni Dlamini,36,,normal,RSSSF
+2010-11-0038,Manzini Wanderers,Lwazi Mamba,69,,normal,RSSSF
+2010-11-0038,Manzini Wanderers,Lwazi Mamba,82,,normal,RSSSF
+2010-11-0039,Mbabane Swallows,Lwazi Maziya,23,,normal,RSSSF
+2010-11-0039,Mbabane Swallows,Njabulo Ndlovu,50,,normal,RSSSF
+2010-11-0040,Royal Leopards,Barry Steenkamp,15,,normal,RSSSF
+2010-11-0040,Green Mamba,Welile Maseko,48,,normal,RSSSF
+2010-11-0040,Green Mamba,Muntu Mamba,56,,normal,RSSSF
+2010-11-0041,Young Buffaloes,Sifiso Mazibuko,39,,normal,RSSSF
+2010-11-0041,Moneni Pirates,Makhosi Mtsetfwa,1,,normal,RSSSF
+2010-11-0042,Mbabane Highlanders,Muzi Dlamini,14,,normal,RSSSF
+2010-11-0042,Mbabane Highlanders,Vuyani Mazibuko,81,,normal,RSSSF
+2010-11-0042,Malanti Chiefs,Leonardo Bongso,58,,normal,RSSSF
+2010-11-0042,Malanti Chiefs,Jean Nzeyimane,65,,normal,RSSSF
+2010-11-0043,Hellenic (Mangwaneni),Bafana Mkhaliphi,70,,normal,RSSSF
+2010-11-0043,Manzini Wanderers,Size Phiri,25,,normal,RSSSF
+2010-11-0043,Manzini Wanderers,Size Phiri,36,,normal,RSSSF
+2010-11-0043,Manzini Wanderers,Lwazi Mamba,65,,normal,RSSSF
+2010-11-0044,Malanti Chiefs,Vusi Madinane,68,,normal,RSSSF
+2010-11-0044,Mhlambanyatsi Rovers,Sifiso Mdluli,63,,normal,RSSSF
+2010-11-0045,Mbabane Swallows,Musa Dlamini,20,,normal,RSSSF
+2010-11-0045,Mbabane Swallows,Darren Christie,87,,normal,RSSSF
+2010-11-0045,Moneni Pirates,Thabiso Zungu,42,,penalti,RSSSF
+2010-11-0046,Royal Leopards,Colani Sikhondze,24,,normal,RSSSF
+2010-11-0046,Royal Leopards,Mathokoza Thwala,86,,normal,RSSSF
+2010-11-0048,Umbelebele,Nkululeko Dlamini,50,,normal,RSSSF
+2010-11-0048,Young Buffaloes,S phephelo Dlamini,23,,normal,RSSSF
+2010-11-0048,Young Buffaloes,Manqoba Kunene,31,,normal,RSSSF
+2010-11-0049,Manzini Wanderers,Size Phiri,57,,normal,RSSSF
+2010-11-0049,Manzini Wanderers,Size Phiri,73,,normal,RSSSF
+2010-11-0049,Manzini Wanderers,Sandile Motsa,86,,normal,RSSSF
+2010-11-0050,Hub Sundowns,Ntokozo Methula,61,,normal,RSSSF
+2010-11-0050,Hub Sundowns,Simanga Dlamini,63,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Musa Dlamini,4,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Musa Dlamini,28,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Musa Dlamini,57,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Musa Dlamini,90,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Darren Christie,8,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Lwazi Maziya,24,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Mabandla Dlamini,38,,normal,RSSSF
+2010-11-0050,Mbabane Swallows,Banele Sikhondze,65,,normal,RSSSF
+2010-11-0054,Mhlambanyatsi Rovers,Sandile Dlamini,45,,normal,RSSSF
+2010-11-0054,Mhlambanyatsi Rovers,Sihawu Sangweni,86,,contra,RSSSF
+2010-11-0054,Royal Leopards,Barry Steenkamp,84,,normal,RSSSF
+2010-11-0054,Royal Leopards,Absalom Dlamini,88,,penalti,RSSSF
+2010-11-0055,Moneni Pirates,Clenboy Dube,39,,normal,RSSSF
+2010-11-0057,Mbabane Swallows,Mabandla Dlamini,51,,normal,RSSSF
+2010-11-0057,Manzini Wanderers,Sicelo Simelane,64,,normal,RSSSF
+2010-11-0058,Mbabane Highlanders,Mohammed Selemani,21,,normal,RSSSF
+2010-11-0058,Mbabane Highlanders,Khayelihle Dlamini,56,,normal,RSSSF
+2010-11-0058,Mbabane Highlanders,Samkelo Mhlanga,75,,normal,RSSSF
+2010-11-0058,Eleven Men in Flight,Ameka Shabangu,41,,normal,RSSSF
+2010-11-0060,Manzini Wanderers,Hloniphani Ndebele,40,,normal,RSSSF
+2010-11-0060,Manzini Wanderers,Lwazi Mamba,45,,normal,RSSSF
+2010-11-0060,Young Buffaloes,Sdumo Dlamini,61,,normal,RSSSF
+2010-11-0061,Umbelebele,Zweli Nxumalo,53,,normal,RSSSF
+2010-11-0061,Umbelebele,Nkululeko Dlamini,65,,normal,RSSSF
+2010-11-0061,Mbabane Swallows,Musa Dlamini,10,,normal,RSSSF
+2010-11-0061,Mbabane Swallows,Njabulo Ndlovu,49,,normal,RSSSF
+2010-11-0061,Mbabane Swallows,Njabulo Ndlovu,68,,normal,RSSSF
+2010-11-0062,Manzini Sundowns,Jacob Muzokomba,4,,normal,RSSSF
+2010-11-0062,Manzini Sundowns,Phinda Dlamini,39,,normal,RSSSF
+2010-11-0062,Mbabane Highlanders,Msimisi Ncanywa,11,,normal,RSSSF
+2010-11-0062,Mbabane Highlanders,Khayelihle Dlamini,46,,normal,RSSSF
+2010-11-0064,Malanti Chiefs,Leonardo Bongso,88,,normal,RSSSF
+2010-11-0064,Royal Leopards,Mxolisi Mtsetfwa,71,,normal,RSSSF
+2010-11-0065,Green Mamba,Sifiso Vilakati,10,,normal,RSSSF
+2010-11-0065,Green Mamba,Clement Sibandze,16,,normal,RSSSF
+2010-11-0065,Mhlambanyatsi Rovers,Bonginkosi,85,,normal,RSSSF
+2010-11-0066,Mhlambanyatsi Rovers,Sandile Dlamini,5,,normal,RSSSF
+2010-11-0066,Mhlambanyatsi Rovers,Lawrence Mncina,90,4,normal,RSSSF
+2010-11-0066,Eleven Men in Flight,Ricky Sibiya,75,,penalti,RSSSF
+2010-11-0067,Green Mamba,Muntu Mamba,5,,normal,RSSSF
+2010-11-0067,Green Mamba,Musa Ntshangase,67,,contra,RSSSF
+2010-11-0067,Hub Sundowns,Bheki Ndzimandze,31,,penalti,RSSSF
+2010-11-0069,Young Buffaloes,Manqoba Kunene,,,normal,RSSSF
+2010-11-0069,Young Buffaloes,Sifiso Maseko,,,normal,RSSSF
+2010-11-0070,Mhlambanyatsi Rovers,Sandile Dlamini,52,,normal,RSSSF
+2010-11-0070,Hellenic (Mangwaneni),Sicelo Mazibuko,78,,normal,RSSSF
+2010-11-0070,Hellenic (Mangwaneni),Sicelo Mazibuko,85,,normal,RSSSF
+2010-11-0071,Mbabane Swallows,Banele Sikhondze,48,,normal,RSSSF
+2010-11-0071,Mbabane Swallows,Njabulo Ndlovu,82,,normal,RSSSF
+2010-11-0071,Manzini Sundowns,Trywell Kaira,58,,normal,RSSSF
+2010-11-0072,Manzini Wanderers,Sandile Motsa,6,,normal,RSSSF
+2010-11-0072,Manzini Wanderers,Sandile Motsa,45,,penalti,RSSSF
+2010-11-0074,Royal Leopards,Mfanzile Dlamini,1,,normal,RSSSF
+2010-11-0074,Umbelebele,Trevor Khumalo,2,,normal,RSSSF
+2010-11-0074,Umbelebele,Trevor Khumalo,74,,normal,RSSSF
+2010-11-0075,Young Buffaloes,Sdumo Dlamini,76,,normal,RSSSF
+2010-11-0075,Mbabane Highlanders,Khayelihle Dlamini,5,,normal,RSSSF
+2010-11-0075,Mbabane Highlanders,Khayelihle Dlamini,87,,penalti,RSSSF
+2010-11-0077,Hub Sundowns,Carlos Mathunjwa,36,,normal,RSSSF
+2010-11-0077,Hub Sundowns,Cosmo,86,,normal,RSSSF
+2010-11-0077,Mhlambanyatsi Rovers,Mbuso Gina,31,,normal,RSSSF
+2010-11-0079,Manzini Sundowns,Skhumbuzo Shongwe,2,,normal,RSSSF
+2010-11-0079,Manzini Sundowns,Phinda Dlamini,10,,normal,RSSSF
+2010-11-0080,Hub Sundowns,Simiso Methula,21,,penalti,RSSSF
+2010-11-0080,Mbabane Highlanders,Khayelihle Dlamini,11,,normal,RSSSF
+2010-11-0082,Mbabane Swallows,Njabulo Ndlovu,27,,normal,RSSSF
+2010-11-0082,Mbabane Swallows,Banele Sikhondze,42,,normal,RSSSF
+2010-11-0082,Eleven Men in Flight,Nkululeko Simelane,18,,normal,RSSSF
+2010-11-0082,Eleven Men in Flight,Ricky Sibiya,86,,penalti,RSSSF
+2010-11-0082,Eleven Men in Flight,Ricky Sibiya,90,,penalti,RSSSF
+2010-11-0083,Manzini Wanderers,Timothy Mathonsi,,,normal,RSSSF
+2010-11-0083,Hub Sundowns,Carlos Mathunjwa,65,,normal,RSSSF
+2010-11-0083,Hub Sundowns,Phesheya Mbingo,68,,normal,RSSSF
+2010-11-0084,Eleven Men in Flight,Ricky Sibia,42,,normal,RSSSF
+2010-11-0084,Eleven Men in Flight,Nkosingiphile Dlamini,72,,normal,RSSSF
+2010-11-0084,Malanti Chiefs,Dumisani Kunene,13,,normal,RSSSF
+2010-11-0084,Malanti Chiefs,Sihle Ndaba,35,,normal,RSSSF
+2010-11-0084,Malanti Chiefs,Leonardo Bongso,63,,normal,RSSSF
+2010-11-0084,Malanti Chiefs,Leonardo Bongso,84,,normal,RSSSF
+2010-11-0085,Hub Sundowns,Carlos Mathunjwa,78,,normal,RSSSF
+2010-11-0087,Hellenic (Mangwaneni),Muhle Dlamini,28,,normal,RSSSF
+2010-11-0087,Hellenic (Mangwaneni),Mcebo Mdluli,40,,normal,RSSSF
+2010-11-0087,Hellenic (Mangwaneni),Mcebo Mdluli,56,,normal,RSSSF
+2010-11-0087,Hellenic (Mangwaneni),Mcebo Mdluli,90,,normal,RSSSF
+2010-11-0087,Hub Sundowns,Ntokozo Methula,89,,normal,RSSSF
+2010-11-0088,Eleven Men in Flight,Ricky Sibiya,62,,normal,RSSSF
+2010-11-0088,Moneni Pirates,Clenboy Dube,3,,normal,RSSSF
+2010-11-0088,Moneni Pirates,Menzi Simelane,25,,normal,RSSSF
+2010-11-0088,Moneni Pirates,Nkululeko Hlatjwako,87,,normal,RSSSF
+2010-11-0089,Young Buffaloes,Sifiso Maseko,4,,normal,RSSSF
+2010-11-0089,Young Buffaloes,Sabelo Hlatshwako,78,,normal,RSSSF
+2010-11-0089,Hub Sundowns,Carlos Mathunjwa,25,,normal,RSSSF
+2010-11-0091,Hub Sundowns,Andile Mazibuko,55,,normal,RSSSF
+2010-11-0092,Young Buffaloes,Sifiso Mazibuko,21,,normal,RSSSF
+2010-11-0092,Mhlambanyatsi Rovers,Mbuso Gina,54,,normal,RSSSF
+2010-11-0093,Mbabane Highlanders,Msimisi Ncanywa,26,,normal,RSSSF
+2010-11-0094,Manzini Wanderers,Sdumo Shongwe,25,,normal,RSSSF
+2010-11-0095,Umbelebele,Zweli Nxumalo,16,,penalti,RSSSF
+2010-11-0096,Hellenic (Mangwaneni),Muzi Ginindza,10,,normal,RSSSF
+2010-11-0096,Royal Leopards,Mathokoza Thwala,46,,normal,RSSSF
+2010-11-0097,Royal Leopards,Sizwe Shabangu,9,,normal,RSSSF
+2010-11-0097,Royal Leopards,Barry Steenkamp,10,,normal,RSSSF
+2010-11-0097,Royal Leopards,Barry Steenkamp,45,,normal,RSSSF
+2010-11-0097,Royal Leopards,Mathokoza Thwala,28,,normal,RSSSF
+2010-11-0097,Royal Leopards,Mathokoza Thwala,54,,normal,RSSSF
+2010-11-0098,Malanti Chiefs,Dumisani Kunene,21,,normal,RSSSF
+2010-11-0098,Malanti Chiefs,Leonardo Bongso,79,,normal,RSSSF
+2010-11-0098,Hellenic (Mangwaneni),Mcebo Dlamini,23,,normal,RSSSF
+2010-11-0098,Hellenic (Mangwaneni),Mcebo Dlamini,64,,normal,RSSSF
+2010-11-0098,Hellenic (Mangwaneni),Muzi Ginindza,90,2,normal,RSSSF
+2010-11-0101,Royal Leopards,Juries Gama,57,,normal,RSSSF
+2010-11-0102,Umbelebele,Nkululeko Dlamini,40,,normal,RSSSF
+2010-11-0102,Umbelebele,Sebenele Malaza,43,,contra,RSSSF
+2010-11-0102,Mbabane Highlanders,Nana Dlamini,18,,normal,RSSSF
+2010-11-0103,Young Buffaloes,Ndoda Mthethwa,35,,normal,RSSSF
+2010-11-0103,Young Buffaloes,Manqoba Kunene,46,,normal,RSSSF
+2010-11-0103,Young Buffaloes,Sifiso Mazibuko,71,,normal,RSSSF
+2010-11-0103,Young Buffaloes,Sabelo Mnisi,90,,normal,RSSSF
+2010-11-0103,Mbabane Swallows,Yannick Ockoly,68,,normal,RSSSF
+2010-11-0105,Manzini Sundowns,Jacob Muzokomba,17,,normal,RSSSF
+2010-11-0105,Manzini Sundowns,Jacob Muzokomba,85,,normal,RSSSF
+2010-11-0105,Manzini Sundowns,Musa Shongwe,83,,normal,RSSSF
+2010-11-0106,Mbabane Highlanders,Msimisi Ncanywa,7,,normal,RSSSF
+2010-11-0106,Mbabane Highlanders,Vuyani Mazibuko,,,normal,RSSSF
+2010-11-0106,Mbabane Highlanders,Khayelihle Dlamini,83,,normal,RSSSF
+2010-11-0108,Malanti Chiefs,Dumsani Kunene,,,normal,RSSSF
+2010-11-0108,Malanti Chiefs,Bheki Dlamini,,,normal,RSSSF
+2010-11-0108,Mbabane Swallows,Musa Dlamini,,,normal,RSSSF
+2010-11-0108,Mbabane Swallows,Etienne Massoye,,,normal,RSSSF
+2010-11-0109,Moneni Pirates,Doctor Nxumalo,,,normal,RSSSF
+2010-11-0109,Moneni Pirates,Sihawu Dlamini,84,,contra,RSSSF
+2010-11-0110,Green Mamba,Muntu Mamba,22,,normal,RSSSF
+2010-11-0110,Green Mamba,Muntu Mamba,34,,normal,RSSSF
+2010-11-0110,Green Mamba,Stopper,73,,contra,RSSSF
+2010-11-0111,Umbelebele,Phumlani Ngwazi,42,,normal,RSSSF
+2010-11-0111,Umbelebele,Phinda Ginindza,60,,normal,RSSSF
+2010-11-0111,Umbelebele,Nkululeko Dlamini,76,,normal,RSSSF
+2010-11-0111,Eleven Men in Flight,Ameka Ogbonna,9,,normal,RSSSF
+2010-11-0111,Eleven Men in Flight,Ameka Ogbonna,17,,normal,RSSSF
+2010-11-0112,Eleven Men in Flight,Vusani Ndzinisa,71,,normal,RSSSF
+2010-11-0112,Umbelebele,Mphumzeni Dlamini,41,,normal,RSSSF
+2010-11-0112,Umbelebele,Celani Dlamini,79,,penalti,RSSSF
+2010-11-0113,Hub Sundowns,Mxolisi Thwala,15,,normal,RSSSF
+2010-11-0114,Umbelebele,Siyabonga Nkambule,13,,normal,RSSSF
+2010-11-0114,Moneni Pirates,Ndumiso,23,,normal,RSSSF
+2010-11-0114,Moneni Pirates,Sabelo Vilakati,90,,normal,RSSSF
+2010-11-0115,Hub Sundowns,Carlos Mathunjwa,40,,normal,RSSSF
+2010-11-0115,Young Buffaloes,Ndoda Mthethwa,13,,normal,RSSSF
+2010-11-0116,Mbabane Swallows,Musa Mamba,16,,normal,RSSSF
+2010-11-0116,Mbabane Swallows,Musa Mamba,82,,normal,RSSSF
+2010-11-0116,Mbabane Swallows,Njabulo Ndlovu,50,,normal,RSSSF
+2010-11-0116,Mbabane Swallows,Njabulo Ndlovu,69,,normal,RSSSF
+2010-11-0116,Mbabane Swallows,Etienne Massoye,78,,normal,RSSSF
+2010-11-0116,Hellenic (Mangwaneni),Mcebo Mdluli,74,,normal,RSSSF
+2010-11-0117,Eleven Men in Flight,Mpendulo Dlamini,33,,normal,RSSSF
+2010-11-0117,Mhlambanyatsi Rovers,Lawrence Mncina,87,,normal,RSSSF
+2010-11-0118,Green Mamba,Sifiso Vilakati,72,,normal,RSSSF
+2010-11-0118,Malanti Chiefs,Sibusiso Dlamini,61,,normal,RSSSF
+2010-11-0118,Malanti Chiefs,Leonardo Bongso,67,,normal,RSSSF
+2010-11-0118,Malanti Chiefs,Jean Nzeymane,84,,normal,RSSSF
+2010-11-0119,Mbabane Highlanders,Mumba Losper,14,,normal,RSSSF
+2010-11-0119,Manzini Wanderers,Hloniphani Ndebele,56,,normal,RSSSF
+2010-11-0120,Royal Leopards,Absalom Dlamini,5,,penalti,RSSSF
+2010-11-0120,Royal Leopards,Gcina Mazibuko,89,,normal,RSSSF
+2010-11-0121,Malanti Chiefs,Sihle Ndaba,38,,normal,RSSSF
+2010-11-0121,Malanti Chiefs,Nhlanhla Kunene,66,,normal,RSSSF
+2010-11-0121,Malanti Chiefs,Leonardo Bongso,90,,normal,RSSSF
+2010-11-0122,Mbabane Swallows,Njabulo Ndlovu,89,,normal,RSSSF
+2010-11-0122,Mbabane Swallows,Musa Dlamini,90,5,normal,RSSSF
+2010-11-0123,Manzini Wanderers,Stanford Ncube,53,,normal,RSSSF
+2010-11-0123,Manzini Wanderers,Sdumo Shongwe,69,,normal,RSSSF
+2010-11-0123,Manzini Wanderers,Sdumo Shongwe,90,,normal,RSSSF
+2010-11-0124,Hellenic (Mangwaneni),Mcebo Mdluli,61,,normal,RSSSF
+2010-11-0125,Moneni Pirates,Ndumiso Dlamini,43,,normal,RSSSF
+2010-11-0126,Royal Leopards,Barry Steenkamp,3,,normal,RSSSF
+2010-11-0126,Royal Leopards,Bonginkhosi Dlamini,23,,normal,RSSSF
+2010-11-0126,Royal Leopards,Bonginkhosi Dlamini,55,,normal,RSSSF
+2010-11-0127,Umbelebele,Zweli Nxumalo,59,,penalti,RSSSF
+2010-11-0127,Green Mamba,Muntu Mamba,88,,normal,RSSSF
+2010-11-0128,Manzini Sundowns,Jacob Muzokomba,,,normal,RSSSF
+2010-11-0128,Manzini Sundowns,Musa Shongwe,,,normal,RSSSF
+2010-11-0129,Moneni Pirates,Phila Dlamini,,,normal,RSSSF
+2010-11-0129,Moneni Pirates,Phila Dlamini,,,normal,RSSSF
+2010-11-0129,Mbabane Swallows,Musa Dlamini,,,normal,RSSSF
+2010-11-0130,Manzini Wanderers,Sicelo Simelane,28,,normal,RSSSF
+2010-11-0130,Manzini Wanderers,Sdumo Shongwe,68,,normal,RSSSF
+2010-11-0130,Manzini Wanderers,Sdumo Shongwe,90,,normal,RSSSF
+2010-11-0130,Umbelebele,Nkululeko Dlamini,42,,normal,RSSSF
+2010-11-0131,Royal Leopards,Barry Steenkamp,39,,normal,RSSSF
+2010-11-0131,Royal Leopards,Zakhele Manyatsi,42,,penalti,RSSSF
+2010-11-0131,Mhlambanyatsi Rovers,Nkosing phile Dlamini,59,,normal,RSSSF
+2010-11-0132,Eleven Men in Flight,Ricky Sibiya,44,,normal,RSSSF
+2010-11-0132,Green Mamba,Welile Maseko,62,,penalti,RSSSF
+2010-11-0132,Green Mamba,Muntu Mamba,90,,normal,RSSSF
+2010-11-0134,Young Buffaloes,Zweli Msibi,48,,normal,RSSSF
+2010-11-0134,Malanti Chiefs,Sibusiso Dlamini,1,,normal,RSSSF
+2010-11-0135,Green Mamba,Siphiwo Gamedze,62,,normal,RSSSF
+2010-11-0137,Moneni Pirates,Menzi Dlamini,45,,normal,RSSSF
+2010-11-0137,Moneni Pirates,Thabiso Zungu,70,,normal,RSSSF
+2010-11-0137,Mhlambanyatsi Rovers,Mbuso Gina,6,,normal,RSSSF
+2010-11-0137,Mhlambanyatsi Rovers,Mbuso Gina,7,,normal,RSSSF
+2010-11-0137,Mhlambanyatsi Rovers,Lwazi Maziya,46,,penalti,RSSSF
+2010-11-0138,Eleven Men in Flight,Goodwill Ogbonna,21,,normal,RSSSF
+2010-11-0138,Mbabane Highlanders,Muma Losper,63,,normal,RSSSF
+2010-11-0138,Mbabane Highlanders,Khayelihle Dlamini,90,,penalti,RSSSF
+2010-11-0139,Young Buffaloes,Sdumo Dlamini,56,,normal,RSSSF
+2010-11-0139,Young Buffaloes,Ndoda Mthethwa,71,,normal,RSSSF
+2010-11-0141,Manzini Wanderers,Stanford Ncube,37,,penalti,RSSSF
+2010-11-0141,Mbabane Swallows,Darren Christie,9,,normal,RSSSF
+2010-11-0141,Mbabane Swallows,Darren Christie,71,,normal,RSSSF
+2010-11-0142,Manzini Sundowns,Jacob Muzokomba,64,,normal,RSSSF
+2010-11-0142,Manzini Sundowns,Musa Mamba,90,,normal,RSSSF
+2010-11-0142,Mbabane Swallows,Njabulo Ndlovu,17,,normal,RSSSF
+2010-11-0143,Royal Leopards,Mfanzile Dlamini,,,normal,RSSSF
+2010-11-0144,Moneni Pirates,Menzi Simelane,78,,penalti,RSSSF
+2010-11-0145,Hub Sundowns,Andile Mazibuko,22,,normal,RSSSF
+2010-11-0145,Hub Sundowns,Mandla Vilakati,36,,normal,RSSSF
+2010-11-0145,Hub Sundowns,Phiwokwakhe Mavimbela,77,,normal,RSSSF
+2010-11-0146,Mhlambanyatsi Rovers,Mbuso Gina,16,,normal,RSSSF
+2010-11-0146,Mhlambanyatsi Rovers,Mbuso Gina,84,,normal,RSSSF
+2010-11-0147,Manzini Wanderers,Size Phiri,64,,penalti,RSSSF
+2010-11-0147,Malanti Chiefs,Dumisani Kunene,1,,normal,RSSSF
+2010-11-0147,Malanti Chiefs,Dumisani Kunene,56,,normal,RSSSF
+2010-11-0148,Young Buffaloes,Sebenele Dlamini,4,,normal,RSSSF
+2010-11-0148,Young Buffaloes,Manqoba Kunene,8,,normal,RSSSF
+2010-11-0148,Young Buffaloes,Sabelo Mnisi,25,,normal,RSSSF
+2010-11-0148,Young Buffaloes,Malungisa Dlamini,34,,normal,RSSSF
+2010-11-0151,Young Buffaloes,Malungisa Dlamini,12,,normal,RSSSF
+2010-11-0151,Manzini Wanderers,Mncedzi Ngomane,63,,normal,RSSSF
+2010-11-0152,Umbelebele,Trevor Khumalo,66,,normal,RSSSF
+2010-11-0153,Mbabane Swallows,Musa Dlamini,18,,normal,RSSSF
+2010-11-0153,Mbabane Swallows,Njabulo Ndlovu,19,,normal,RSSSF
+2010-11-0153,Mbabane Swallows,Etinne Massoye,25,,normal,RSSSF
+2010-11-0153,Mbabane Swallows,Darren Christie,63,,normal,RSSSF
+2010-11-0155,Malanti Chiefs,Sibusiso Dlamini,50,,normal,RSSSF
+2010-11-0155,Malanti Chiefs,Leonard Bongso,55,,normal,RSSSF
+2010-11-0155,Manzini Sundowns,Jacob Muzokomba,4,,normal,RSSSF
+2010-11-0155,Manzini Sundowns,Nicholas Carrington,63,,normal,RSSSF
+2010-11-0155,Manzini Sundowns,Banele Mdluli,73,,normal,RSSSF
+2010-11-0155,Manzini Sundowns,Phinda Dlamini,90,,normal,RSSSF
+2010-11-0156,Manzini Sundowns,Nicholus Carrington,4,,normal,RSSSF
+2010-11-0156,Manzini Sundowns,Nicholus Carrington,58,,normal,RSSSF
+2010-11-0156,Manzini Sundowns,Goodwill Magagula,27,,normal,RSSSF
+2010-11-0156,Eleven Men in Flight,Celucolo Mmema,20,,normal,RSSSF
+2010-11-0157,Manzini Wanderers,Size Phiri,,,normal,RSSSF
+2010-11-0158,Hub Sundowns,Sabelo Shilubane,50,,contra,RSSSF
+2010-11-0158,Green Mamba,Simphiwe Gamedze,78,,normal,RSSSF
+2010-11-0158,Green Mamba,Phumlani Ngwenya,80,,normal,RSSSF
+2010-11-0159,Mbabane Swallows,Senzo Dlamini,45,,normal,RSSSF
+2010-11-0159,Royal Leopards,Mxolisi Mthethwa,64,,normal,RSSSF
+2010-11-0160,Hellenic (Mangwaneni),Mcebo Mdluli,31,,normal,RSSSF
+2010-11-0162,Mbabane Highlanders,Mohammed Ndaye,70,,normal,RSSSF
+2010-11-0162,Young Buffaloes,Sidumo Dlamini,89,,normal,RSSSF
+2010-11-0163,Malanti Chiefs,Sibusiso Dlamini,81,,normal,RSSSF
+2010-11-0163,Mbabane Highlanders,Msimisi Ncanywa,17,,normal,RSSSF
+2010-11-0163,Mbabane Highlanders,Sam Mbaya Katala,63,,normal,RSSSF
+2010-11-0164,Young Buffaloes,Sebenele Dlamini,12,,normal,RSSSF
+2010-11-0164,Young Buffaloes,Sabelo Mnisi,30,,normal,RSSSF
+2010-11-0164,Young Buffaloes,Sabelo Mnisi,79,,normal,RSSSF
+2010-11-0164,Young Buffaloes,Sdumo Dlamini,73,,normal,RSSSF
+2010-11-0164,Young Buffaloes,Sifiso Maseko,76,,normal,RSSSF
+2010-11-0165,Manzini Sundowns,Nicholus Carrington,44,,normal,RSSSF
+2010-11-0165,Manzini Sundowns,Nicholus Carrington,80,,normal,RSSSF
+2010-11-0165,Manzini Sundowns,Goodwill Magagula,60,,normal,RSSSF
+2010-11-0166,Manzini Wanderers,Mike Mohammed,6,,normal,RSSSF
+2010-11-0166,Manzini Wanderers,Mike Mohammed,27,,normal,RSSSF
+2010-11-0166,Manzini Wanderers,Hloniphani Ndebele,58,,normal,RSSSF
+2010-11-0166,Manzini Wanderers,Sdumo Shongwe,60,,normal,RSSSF
+2010-11-0166,Manzini Wanderers,Sdumo Shongwe,62,,normal,RSSSF
+2010-11-0166,Manzini Wanderers,Sdumo Shongwe,81,,normal,RSSSF
+2010-11-0167,Green Mamba,Welile Maseko,38,,normal,RSSSF
+2010-11-0167,Green Mamba,Absalom Dlamini,77,,contra,RSSSF
+2010-11-0170,Hellenic (Mangwaneni),Mcebo Mdluli,31,,normal,RSSSF
+2010-11-0170,Hellenic (Mangwaneni),Manqoba Ndwandwe,51,,contra,RSSSF
+2010-11-0170,Mhlambanyatsi Rovers,Benjamin Ibekwe,38,,normal,RSSSF
+2010-11-0170,Mhlambanyatsi Rovers,Mbuso Gina,75,,normal,RSSSF
+2010-11-0170,Mhlambanyatsi Rovers,Mbuso Gina,79,,normal,RSSSF
+2010-11-0172,Young Buffaloes,Ndoda Mtsetfwa,35,,normal,RSSSF
+2010-11-0172,Young Buffaloes,Ndoda Mtsetfwa,40,,normal,RSSSF
+2010-11-0172,Young Buffaloes,Ndoda Mtsetfwa,63,,normal,RSSSF
+2010-11-0172,Young Buffaloes,Mpile Tsabedze,,,normal,RSSSF
+2010-11-0173,Manzini Wanderers,Size Phiri,,,normal,RSSSF
+2010-11-0173,Manzini Wanderers,Size Phiri,,,normal,RSSSF
+2010-11-0173,Eleven Men in Flight,Mduduzi Mdluli,27,,normal,RSSSF
+2010-11-0174,Manzini Sundowns,Banele Dlamini,42,,contra,RSSSF
+2010-11-0174,Mhlambanyatsi Rovers,Benjamin Ibekwe,13,,normal,RSSSF
+2010-11-0176,Mbabane Swallows,Banele Sikhondze,25,,normal,RSSSF
+2010-11-0176,Green Mamba,Simphiwe Gamedze,34,,normal,RSSSF
+2010-11-0176,Green Mamba,Welile Maseko,90,1,normal,RSSSF
+2010-11-0177,Royal Leopards,Mxolisi Mthethwa,69,,normal,RSSSF
+2010-11-0177,Malanti Chiefs,Sibusiso Dlamini,37,,normal,RSSSF
+2010-11-0177,Malanti Chiefs,Siyabonga Nkambule,65,,normal,RSSSF
+2010-11-0178,Mbabane Highlanders,Msimisi Ncanywa,45,,normal,RSSSF
+2010-11-0178,Mbabane Highlanders,Msimisi Ncanywa,53,,normal,RSSSF
+2010-11-0178,Mbabane Highlanders,Mohammed Ndiaye,75,,normal,RSSSF
+2010-11-0179,Eleven Men in Flight,Ricky Sibiya,88,,normal,RSSSF
+2010-11-0179,Hellenic (Mangwaneni),Mcebo Mdluli,54,,penalti,RSSSF
+2010-11-0179,Hellenic (Mangwaneni),Mcebo Mdluli,85,,normal,RSSSF
+2010-11-0179,Hellenic (Mangwaneni),Dumsane Nxumalo,73,,normal,RSSSF
+2010-11-0180,Umbelebele,Zweli Nxumalo,25,,penalti,RSSSF
+2010-11-0180,Umbelebele,Zweli Nxumalo,52,,normal,RSSSF
+2010-11-0180,Umbelebele,Siyabonga Nkambule,47,,normal,RSSSF
+2010-11-0180,Umbelebele,Mphumuzeni Dlamini,72,,normal,RSSSF
+2010-11-0180,Umbelebele,Mphumuzeni Dlamini,75,,normal,RSSSF
+2010-11-0180,Umbelebele,Ntokozo Mthembu,89,,contra,RSSSF
+2010-11-0182,Malanti Chiefs,Leonard Bongso,23,,normal,RSSSF
+2010-11-0182,Malanti Chiefs,Sibusiso Dlamini,38,,normal,RSSSF
+2010-11-0182,Moneni Pirates,Phila Dlamini,70,,normal,RSSSF
+2010-11-0182,Moneni Pirates,Phila Dlamini,90,2,normal,RSSSF
+2010-11-0183,Mbabane Swallows,Musa Dlamini,27,,normal,RSSSF
+2010-11-0183,Mbabane Highlanders,Muzi Dlamini,71,,normal,RSSSF
+2010-11-0183,Mbabane Highlanders,Mohammed Ndiaye,89,,normal,RSSSF
+2010-11-0184,Mhlambanyatsi Rovers,Benjamin Ibekwe,39,,normal,RSSSF
+2010-11-0184,Mhlambanyatsi Rovers,Benjamin Ibekwe,89,,normal,RSSSF
+2010-11-0184,Green Mamba,Thembinkosi Dlamini,9,,normal,RSSSF
+2010-11-0184,Green Mamba,Muntu Mamba,17,,normal,RSSSF
+2010-11-0184,Green Mamba,Bonginkosi Simelane,73,,normal,RSSSF
+2010-11-0184,Green Mamba,Phumlani Ngwenya,86,,normal,RSSSF
+2010-11-0185,Manzini Wanderers,Sdumo Shongwe,26,,normal,RSSSF
+2010-11-0185,Manzini Wanderers,Mohammed Anasi,60,,normal,RSSSF

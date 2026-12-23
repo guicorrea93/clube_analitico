@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -477,6 +477,35 @@ PENDENCIAS: dict[str, list[str]] = {
         "(Tillabéry)\" de 2004 e 2004/05 = AS Douanes de Niamey; separados o Ader FC (Tahoua) e a JS Ader. Nomes com a"
         " cidade: AS Douanes de Niamey (mtn-1, gab-1) e AS Police de Niamey (mli-1, ben-1). O ogol erra o ano em "
         "2016/17 e 2022/23.",
+    ],
+    "swz-1": [
+        "1971 a 1996 pela lista de campeões e pelas poucas páginas de temporada da RSSSF: a tabela final em 1971, "
+        "1972, 1992 e 1996; só o campeão de 1974 a 1991 (sem página) e, pela decisão do Guilherme, em 1975/76, 1993 "
+        "(tabelas do meio da temporada), 1994 e 1995 (só os 3 primeiros). 1997 pela tabela de confrontos (sem datas e"
+        " sem o mando: \"whether matches were home or away is not known\"); 1998/99 com a tabela final e um jogo; "
+        "2011/12 só com a tabela. Fonte que resolveria: o Times of Swaziland, o Swazi Observer ou o arquivo da "
+        "EFA/PLS.",
+        "Decisões do Guilherme (23/12, opção A em todas): 1969/70, 1973 e 1978-79 fora (1998 não teve campeonato); "
+        "2019/20 (abandonada pela Covid-19) com o Young Buffaloes campeão declarado e a tabela da interrupção; os "
+        "rótulos da RSSSF (o ogol rotula até 1996/97 um ano antes); os jogos soltos das notas da lista (1985, 1986, "
+        "1990) fora; 1997 pela tabela de confrontos com os resultados dados; o Peacemakers (Mhlume) de 1981 separado "
+        "do Mhlume Peacemakers de 2019/20. Fora também as copas, a First Division e os play-offs de acesso (2016/17, "
+        "2024/25, 2025/26).",
+        "1999/00 (\"does not fit results\") e 2000/01 (\"cannot be reconciled with reported results\"; 8 jogos faltam) "
+        "com a tabela final que não fecha com os jogos (sem terceira fonte); 2002/03 com a classificação pela tabela "
+        "da RSSSF \"based on known and inferred results\" (a \"Reported Final Table\" tem erros que a página marca) e o "
+        "título no play-off.",
+        "Artilheiros com duas fontes em 6 anos (COD1-009: 2000/01, 2002/03, 2003/04, 2004/05, 2005/06 e 2013/14; "
+        "2011/12, 2012/13 e 2021/22 só na Wikipédia); autores dos gols em quase todos os jogos de 2003/04 a 2010/11 e"
+        " em nenhum depois; cartões, nenhum.",
+        "Identidade a conferir: Manzini Sundowns = Denver Sundowns; Eleven Men in Flight = XI Men in Flight; Ubombo "
+        "Sugar = Illovo (o Ubombo Flyers separado); Sidvwashini United = Seven Dreams; Umbelebele = Umbelebele/Jomo "
+        "Cosmos; Mhlume Peacemakers (2019/20) = Matsapha United, separado do Peacemakers (Mhlume) de 1992; Mhlume "
+        "United e RSSC United, das fusões, à parte; Midas Mbabane City = Mbabane City de 1971, 1972 e 1992; "
+        "Tambankulu Callies = Callies (1996); Young Buffaloes = Buffaloes (1996); Milling Hotspurs de 1971/72 = o de "
+        "2019/20 a 2021/22. O ogol chama o Mhlume Peacemakers de \"Mhlume United\", troca o mando em 8 jogos, põe uma "
+        "rodada de 2017/18 no ano seguinte e dá 0-0 em 35 jogos de 2024/25. Nomes com a região: Hellenic (Mangwaneni)"
+        " (o Hellenic da rsa-1), Rangers (Shiselweni), Manchester United (Essuatíni).",
     ],
 }
 
