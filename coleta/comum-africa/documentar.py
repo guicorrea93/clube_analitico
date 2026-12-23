@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -623,6 +623,29 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade a conferir: o Etoile du Sud de Foumbouni (a Wikipédia en liga o artigo \"Étoile du Sud de "
         "Fomboni\") e o Ngazi Sport de Mirontsy (há um Ngazi de Mvuni em Ngazidja). O ogol bate nos 33 jogos de 2016 a"
         " 2022/23, sem mando trocado e sem placar diferente.",
+    ],
+    "gam-1": [
+        "1965/66 a 1993/94 só com o campeão da lista da RSSSF (as páginas de 1967/68, 1974/75, 1975/76 e 1978/79 só "
+        "listam participantes); 1988/89 e 1990/91 sem nenhum dado; 1994/95 e 2012 só com a tabela final; 1995/96 e "
+        "1996/97 só com os participantes. De 1997/98 a 2002/03 e em 2006 só parte dos jogos, com a classificação "
+        "incompleta; em 1998/99, 1999/00, 2001/02 e 2002/03 parte das posições vem de uma tabela do meio da "
+        "temporada. Fonte que resolveria: o arquivo da Gambia Football Federation ou a imprensa de Banjul (The Point,"
+        " Foroyaa, Daily Observer).",
+        "Decisões do Guilherme (23/12, opção A em todas): a era colonial (1940 a 1964/65) fica fora; 1988/89 e "
+        "1990/91 entram sem campeão e sem dados; 1989/90 fica fora; 2019/20 entra sem campeão, com os 98 jogos e a "
+        "tabela da interrupção; os rótulos são os da lista (1994/95, 1995/96, 2000/01, 2001/02 e 2010); o play-off de"
+        " acesso e rebaixamento (2021/22 a 2025/26) fica fora; o GPA é um clube só.",
+        "54 jogos só com o vencedor (\"bt\"/\"lt\") de 1998/99 a 2007; os \"Missing Matches\" de 1999/00 entram com o mando"
+        " que a própria página diz não saber; em 2025/26 falta o resultado do play-off do rebaixamento (Today Makes "
+        "Tomorrow, 14º). O ogol dá outro placar em 6 jogos e datas um mês antes em 2023 e 2025/26: fica a RSSSF, que "
+        "fecha com as tabelas.",
+        "Artilheiros: nenhum com duas fontes (COD1-009). A Wikipédia en dá 8 anos; a RSSSF só o nome em 2001/02 (Pa "
+        "Amadou Gai, sem os gols). Autores dos gols em parte dos jogos de 2007 a 2023; cartões, nenhum.",
+        "Identidade a conferir: Africell = Sait Matty (\"changed name\" em 08/04/2009; o nome de exibição é o último); "
+        "GPA como um clube só (o de 1973 e o refeito do Falcons FC em 1996); Real de Banjul = Benson and Hedges; "
+        "Adonis = Arrance; Starlight Banjul = Starlight Gunners; Samger = Cherno Samba Academy. Separados: o Mass "
+        "Sosseh e o Joggifans (1994/95), e o Falcons de Abuko e o GPA. O ogol chama o Elite United de 2021/22 de "
+        "\"Sporting Real FC\".",
     ],
 }
 

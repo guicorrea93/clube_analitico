@@ -1,0 +1,528 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2007-0011,Gambia Armed Forces,James Jersey,5,,normal,RSSSF
+2007-0011,Gamtel,Karamo Fatty,48,,normal,RSSSF
+2007-0011,Gamtel,Amadou Jallow,,,normal,RSSSF
+2007-0012,Wallidan,Pa Modou,12,,normal,RSSSF
+2007-0013,Africell,Lamin Sanneh,5,,normal,RSSSF
+2007-0013,Africell,Saikou Badjie,86,,normal,RSSSF
+2007-0013,Bakau United,Buba Bojang,14,,normal,RSSSF
+2007-0018,Real de Banjul,Saikou Jawara,15,,normal,RSSSF
+2007-0048,Africell,Leman Jatta,40,,normal,RSSSF
+2007-0058,Wallidan,Amadou Gaye,43,,normal,RSSSF
+2007-0071,Gambia Ports Authority,Alagie Musa Camara,,,normal,RSSSF
+2007-0085,Banjul Hawks,Lamin Sarr,,,normal,RSSSF
+2007-0085,Banjul Hawks,Lamin Sarr,,,normal,RSSSF
+2007-0087,Bakau United,Banko Susso,46,,normal,RSSSF
+2007-0087,Real de Banjul,Ebou Bojang,83,,normal,RSSSF
+2007-0088,Gambia Armed Forces,Modou Loum,15,,normal,RSSSF
+2007-0088,Wallidan,Amadou Gaye,17,,normal,RSSSF
+2007-0088,Wallidan,Amadou Gaye,75,,normal,RSSSF
+2008-0001,Gambia Armed Forces,Abdou Darboe,62,,normal,RSSSF
+2008-0002,Samger,"Haruna Jammeh ""Rone""",64,,normal,RSSSF
+2008-0005,Wallidan,George Cole,27,,penalti,RSSSF
+2008-0007,Real de Banjul,Mbenga Colley,85,,penalti,RSSSF
+2008-0013,Samger,Lamin Samarteh,27,,normal,RSSSF
+2008-0015,Africell,Yankuba Jammeh,78,,penalti,RSSSF
+2008-0016,Steve Biko,Alasana Camara,18,,normal,RSSSF
+2008-0016,Gambia Ports Authority,Modou NJie-Sarr,2,,normal,RSSSF
+2008-0018,Gambia Armed Forces,Buba Darboe,,,normal,RSSSF
+2008-0018,Gambia Armed Forces,Abdou Darboe,,,normal,RSSSF
+2008-0019,Bakau United,Abdoulie Sidibeh,,,normal,RSSSF
+2008-0019,Sea View,Pateh Nyang,,,normal,RSSSF
+2008-0020,Real de Banjul,Abdoulie Sanneh,20,,normal,RSSSF
+2008-0020,Banjul Hawks,Ousman Marong,37,,normal,RSSSF
+2008-0021,Steve Biko,Alasan Camara,59,,normal,RSSSF
+2008-0022,Gamtel,Musa Camara,68,,penalti,RSSSF
+2008-0023,Gambia Armed Forces,Omar Sanyang,13,,normal,RSSSF
+2008-0023,Gambia Armed Forces,Omar Sanyang,58,,normal,RSSSF
+2008-0024,Gambia Ports Authority,Mandou Bojang,14,,normal,RSSSF
+2008-0025,Banjul Hawks,Omar Sarr,90,,normal,RSSSF
+2008-0028,Wallidan,Momodou Lamin Sillah,30,,normal,RSSSF
+2008-0029,Samger,Buba Jallow,67,,normal,RSSSF
+2008-0029,Samger,Omar Jassey,82,,normal,RSSSF
+2008-0031,Africell,Dimingo Manneh,27,,normal,RSSSF
+2008-0031,Africell,Abdoulie Amul Sanneh,90,,normal,RSSSF
+2008-0034,Wallidan,Sainey Touray,80,,normal,RSSSF
+2008-0034,Real de Banjul,Mbemba Colley,25,,penalti,RSSSF
+2008-0037,Banjul Hawks,Paul Jatta,,,normal,RSSSF
+2008-0037,Banjul Hawks,Alieu Jagne,,,penalti,RSSSF
+2008-0037,Samger,Haruna Jammeh,,,normal,RSSSF
+2008-0037,Samger,Lamin Samateh,,,normal,RSSSF
+2008-0037,Samger,Buba Jallow,,,normal,RSSSF
+2008-0038,Gambia Armed Forces,Omar Sanyang,80,,normal,RSSSF
+2008-0038,Africell,Yankuba Jammeh,5,,normal,RSSSF
+2008-0039,Real de Banjul,Ebou Bojang,49,,normal,RSSSF
+2008-0040,Steve Biko,Alassan Camara,,,normal,RSSSF
+2008-0040,Steve Biko,Abdoulie Jatta,,,normal,RSSSF
+2008-0041,Sea View,John Gomez,,,normal,RSSSF
+2008-0042,Gambia Ports Authority,Hatib Janneh,19,,normal,RSSSF
+2008-0042,Wallidan,George Cole,49,,penalti,RSSSF
+2008-0042,Wallidan,Alagie Jobe,77,,normal,RSSSF
+2008-0044,Africell,Lamin Sanneh,,,normal,RSSSF
+2008-0046,Real de Banjul,Ebrima Bojang,70,,normal,RSSSF
+2008-0046,Real de Banjul,Mbemba Colley,90,,normal,RSSSF
+2008-0049,Real de Banjul,Edrissa Jarra,,,normal,RSSSF
+2008-0049,Real de Banjul,Ebou Cham,,,normal,RSSSF
+2008-0055,Gamtel,Kaba Jobe,42,,normal,RSSSF
+2008-0055,Gamtel,Kaba Jobe,46,,normal,RSSSF
+2008-0055,Gambia Armed Forces,Buba Sama,24,,normal,RSSSF
+2008-0059,Sea View,Buba Conteh,,,normal,RSSSF
+2008-0060,Africell,Lamin Sanneh,,,normal,RSSSF
+2008-0060,Africell,Nicola Jatta,,,normal,RSSSF
+2008-0060,Africell,Cherno Njie,,,normal,RSSSF
+2008-0067,Africell,Pa Malang Ndow,,,normal,RSSSF
+2008-0067,Banjul Hawks,Alieu Jagne,,,normal,RSSSF
+2008-0067,Banjul Hawks,Cherno Njie,,,normal,RSSSF
+2008-0069,Bakau United,Daddy Gai,,,normal,RSSSF
+2008-0070,Gamtel,Doudou Suso,,,normal,RSSSF
+2008-0071,Wallidan,George Cole,15,,normal,RSSSF
+2008-0071,Wallidan,Mohamed Lamin Sillah,29,,normal,RSSSF
+2008-0071,Wallidan,Ebrima Sonko,37,,normal,RSSSF
+2008-0071,Gambia Armed Forces,Mbye Corr,50,,normal,RSSSF
+2008-0078,Sea View,Madun Njie,30,,normal,RSSSF
+2008-0080,Banjul Hawks,Yusupha Camara,49,,normal,RSSSF
+2008-0080,Banjul Hawks,Omar Sarr,90,,normal,RSSSF
+2008-0080,Bakau United,Musa Lowe,47,,normal,RSSSF
+2008-0081,Gambia Ports Authority,Saihou Gassama,66,,normal,RSSSF
+2008-0081,Interior de Serrekunda,Assan Mbye,48,,normal,RSSSF
+2008-0082,Wallidan,Momodou Lamin Sillah,20,,normal,RSSSF
+2008-0082,Wallidan,Sainey Touray,66,,normal,RSSSF
+2008-0082,Sea View,Mamud Saine,86,,normal,RSSSF
+2008-0084,Samger,Bakary Jaiteh,65,,penalti,RSSSF
+2008-0084,Samger,Haruna Jammeh,85,,normal,RSSSF
+2008-0090,Gamtel,Kaba Jobe,83,,normal,RSSSF
+2008-0094,Wallidan,Sainey Touray,67,,penalti,RSSSF
+2008-0094,Gamtel,Kaba Jobe,90,,normal,RSSSF
+2008-0096,Samger,Lamin Samteh,60,,normal,RSSSF
+2008-0113,Wallidan,Alagie Janneh,31,,normal,RSSSF
+2008-0113,Wallidan,George Cole,47,,normal,RSSSF
+2008-0113,Wallidan,Isaha Dem,,,normal,RSSSF
+2008-0113,Interior de Serrekunda,Assan Mbye,18,,penalti,RSSSF
+2008-0118,Samger,Sulayman Badjie,,,normal,RSSSF
+2008-0118,Samger,Buba Jallow,,,normal,RSSSF
+2008-0121,Real de Banjul,Edrissa Jarju,45,,normal,RSSSF
+2008-0122,Africell,Habib Koroma,40,,normal,RSSSF
+2008-0122,Africell,Lamin Sanneh,43,,normal,RSSSF
+2008-0122,Africell,Mustapha Manneh,75,,normal,RSSSF
+2008-0122,Gamtel,Abdoulie Touray,10,,normal,RSSSF
+2008-0124,Bakau United,Seedy Bah,,,normal,RSSSF
+2008-0126,Banjul Hawks,Ousman Jatta,45,,normal,RSSSF
+2008-0126,Banjul Hawks,Dawda Ceesay,90,,normal,RSSSF
+2008-0128,Sea View,Lamin Camara,,,normal,RSSSF
+2008-0128,Sea View,Lamin Camara,,,normal,RSSSF
+2008-0131,Steve Biko,Kawsu Jatta,89,,normal,RSSSF
+2008-0131,Samger,Lamin Sawanneh,,,normal,RSSSF
+2008-0132,Wallidan,Yunusa Jallow,3,,normal,RSSSF
+2008-0132,Wallidan,George Cole,40,,normal,RSSSF
+2008-0132,Wallidan,Ebrima Sonko,60,,normal,RSSSF
+2008-0132,Banjul Hawks,Musa Manneh,83,,normal,RSSSF
+2009-0001,Sea View,Pa Modou Ngum,67,,normal,RSSSF
+2009-0003,Banjul Hawks,Mohamed Sanyang,20,,normal,RSSSF
+2009-0004,Gamtel,Assan Ceesay,89,,normal,RSSSF
+2009-0005,Brikama United,Ebou Cole,58,,normal,RSSSF
+2009-0006,Wallidan,Momodou Lamin Sillah,,,penalti,RSSSF
+2009-0006,Steve Biko,Alpha Omar Jallow,,,normal,RSSSF
+2009-0009,Samger,Lamin Samateh,36,,normal,RSSSF
+2009-0010,Bakau United,Amadou Baldeh,87,,normal,RSSSF
+2009-0013,Samger,Lamin Samateh,7,,normal,RSSSF
+2009-0013,Samger,Abdul Azziz Mendy,75,,normal,RSSSF
+2009-0014,Tallinding United,Edrissa Jarju,,,normal,RSSSF
+2009-0014,Tallinding United,Kawsu Sawaneh,,,normal,RSSSF
+2009-0014,Tallinding United,Amadou Gibba,,,normal,RSSSF
+2009-0014,Tallinding United,David Gomez,,,normal,RSSSF
+2009-0014,Gamtel,Alagie Amadou Ngum,,,penalti,RSSSF
+2009-0014,Gamtel,Youba Manneh,,,contra,RSSSF
+2009-0015,Sea View,Mamat Saine,9,,normal,RSSSF
+2009-0015,Sea View,Pa Modou Ngum,60,,normal,RSSSF
+2009-0016,Gambia Armed Forces,Buba Sama,23,,normal,RSSSF
+2009-0017,Wallidan,Sainey Touray,1,,normal,RSSSF
+2009-0017,Bakau United,Ebrima Camara,15,,normal,RSSSF
+2009-0017,Bakau United,Pa Amadou Gai,36,,normal,RSSSF
+2009-0017,Bakau United,Pa Amadou Gai,73,,normal,RSSSF
+2009-0018,Brikama United,Alagie Bah,10,,normal,RSSSF
+2009-0018,Steve Biko,Modou Jatta,30,,normal,RSSSF
+2009-0018,Steve Biko,Assan Jatta,75,,normal,RSSSF
+2009-0019,Bakau United,Pa Amadou Gai,54,,normal,RSSSF
+2009-0019,Sea View,Pa Modou Ngum,42,,normal,RSSSF
+2009-0020,Real de Banjul,Alasana Jarra,75,,normal,RSSSF
+2009-0020,Banjul Hawks,Lamin Sarr,1,,normal,RSSSF
+2009-0020,Banjul Hawks,Lamin Sarr,14,,normal,RSSSF
+2009-0021,Africell,Domingo Manneh,17,,normal,RSSSF
+2009-0021,Africell,Yaya Bajo,27,,normal,RSSSF
+2009-0022,Gamtel,Lamin Fofana,28,,normal,RSSSF
+2009-0023,Tallinding United,Sainey Gibba,90,,penalti,RSSSF
+2009-0023,Gambia Armed Forces,Landing Darboe,2,,penalti,RSSSF
+2009-0023,Gambia Armed Forces,Buba Sama,14,,normal,RSSSF
+2009-0023,Gambia Armed Forces,Modou Gaye,84,,normal,RSSSF
+2009-0024,Brikama United,Alagie Bah,30,,normal,RSSSF
+2009-0024,Brikama United,Modou Sowe,47,,normal,RSSSF
+2009-0025,Africell,Omar Bojang,,,normal,RSSSF
+2009-0026,Real de Banjul,Edrissa Jarra,9,,penalti,RSSSF
+2009-0026,Real de Banjul,Mbemba Daddy Colley,75,,normal,RSSSF
+2009-0026,Tallinding United,Bakary Njie,56,,normal,RSSSF
+2009-0027,Brikama United,Ebou Kanteh,83,,normal,RSSSF
+2009-0027,Bakau United,Ebrima Camara,32,,normal,RSSSF
+2009-0027,Bakau United,Ebrima Camara,54,,normal,RSSSF
+2009-0027,Bakau United,Ebrima Camara,75,,normal,RSSSF
+2009-0031,Africell,Habibu Koroma,50,,normal,RSSSF
+2009-0031,Africell,Keluntang Kanyi,58,,normal,RSSSF
+2009-0031,Tallinding United,Sainey Gibba,5,,normal,RSSSF
+2009-0031,Tallinding United,David Gomez,66,,normal,RSSSF
+2009-0033,Brikama United,Modou Ndow,18,,normal,RSSSF
+2009-0034,Steve Biko,Baboucarr Jatta,82,,normal,RSSSF
+2009-0036,Bakau United,Daddy Gai,16,,normal,RSSSF
+2009-0036,Gambia Armed Forces,Lamin Colley,36,,normal,RSSSF
+2009-0036,Gambia Armed Forces,Buba Sama,42,,normal,RSSSF
+2009-0037,Bakau United,Daddy Gai,38,,normal,RSSSF
+2009-0037,Real de Banjul,Dubai Gaye,30,,normal,RSSSF
+2009-0037,Real de Banjul,Pa Landing Conateh,44,,normal,RSSSF
+2009-0038,Brikama United,Ebou Cole,82,,normal,RSSSF
+2009-0038,Wallidan,Sainey Touray,2,,normal,RSSSF
+2009-0038,Wallidan,Isaha Dem,90,,normal,RSSSF
+2009-0038,Wallidan,George Cole,90,,normal,RSSSF
+2009-0040,Gambia Armed Forces,Landing Darboe,46,,penalti,RSSSF
+2009-0043,Steve Biko,Assan Jatta,58,,normal,RSSSF
+2009-0045,Gamtel,Lamin Fofana,64,,normal,RSSSF
+2009-0045,Africell,Dimingo Manneh,50,,normal,RSSSF
+2009-0048,Gambia Armed Forces,Landing Darboe,39,,penalti,RSSSF
+2009-0048,Gambia Armed Forces,Sunny Iyeleh,84,,normal,RSSSF
+2009-0050,Steve Biko,Eliman Manneh,,,normal,RSSSF
+2009-0050,Gambia Armed Forces,Landing Darboe,,,penalti,RSSSF
+2009-0050,Gambia Armed Forces,Babu Sama,,,normal,RSSSF
+2009-0051,Banjul Hawks,Bakary Sambou,62,,penalti,RSSSF
+2009-0051,Banjul Hawks,Ebrima Njie,76,,normal,RSSSF
+2009-0052,Brikama United,Ebou Cole,90,,normal,RSSSF
+2009-0058,Sea View,Lamin Sanyang,45,,normal,RSSSF
+2009-0059,Real de Banjul,Abdoulie Sanyang,52,,normal,RSSSF
+2009-0062,Wallidan,Sainey Touray,,,normal,RSSSF
+2009-0063,Gambia Armed Forces,Modou Gaye,,,normal,RSSSF
+2009-0070,Gamtel,Kaba Jobe,61,,normal,RSSSF
+2009-0071,Samger,Lamin Samateh,54,,normal,RSSSF
+2009-0072,Gambia Armed Forces,Landing Darboe,,,normal,RSSSF
+2009-0072,Gambia Armed Forces,Landing Darboe,,,normal,RSSSF
+2009-0073,Real de Banjul,Dabai Gaye,,,normal,RSSSF
+2009-0076,Steve Biko,Alasana Camara,79,,normal,RSSSF
+2009-0078,Sea View,Pa Modou Ngum,10,,penalti,RSSSF
+2009-0087,Samger,Buba Jallow,22,,normal,RSSSF
+2009-0087,Samger,Lamin Samateh,,,normal,RSSSF
+2009-0091,Wallidan,Ebrima Sonko,43,,normal,RSSSF
+2009-0092,Samger,Lamin Samateh,60,,normal,RSSSF
+2009-0093,Gambia Armed Forces,Alhagie Bambo Fofana,4,,normal,RSSSF
+2009-0097,Brikama United,Modou Jallow,25,,normal,RSSSF
+2009-0097,Gamtel,Kabba Jobe,16,,normal,RSSSF
+2009-0097,Gamtel,Kabba Jobe,20,,normal,RSSSF
+2009-0097,Gamtel,Kabba Jobe,90,,normal,RSSSF
+2009-0098,Wallidan,Sainey Touray,75,,normal,RSSSF
+2009-0098,Banjul Hawks,Omar Sarr,10,,normal,RSSSF
+2009-0100,Samger,Haruna Jammeh,21,,normal,RSSSF
+2009-0101,Gambia Armed Forces,Alagie Fofana,26,,normal,RSSSF
+2009-0101,Gambia Armed Forces,Buba Sama,50,,normal,RSSSF
+2009-0101,Gambia Armed Forces,Fatajo,77,,normal,RSSSF
+2009-0106,Gambia Armed Forces,Babou Sama,,,normal,RSSSF
+2009-0106,Gambia Armed Forces,Babou Sama,,,normal,RSSSF
+2009-0108,Real de Banjul,Ebrima Bojang,,,normal,RSSSF
+2009-0108,Real de Banjul,Dabai Gaye,,,normal,RSSSF
+2009-0109,Banjul Hawks,Dawda Ceesay,47,,normal,RSSSF
+2009-0109,Banjul Hawks,Omar Sarr,50,,normal,RSSSF
+2009-0109,Banjul Hawks,Abdoulie Jeng,59,,normal,RSSSF
+2009-0110,Africell,Yankuba Jammeh,7,,normal,RSSSF
+2009-0110,Real de Banjul,Edrissa Jarra,85,,normal,RSSSF
+2009-0111,Gambia Armed Forces,Buba Sama,36,,normal,RSSSF
+2009-0111,Samger,Ousman Jallow,18,,normal,RSSSF
+2009-0111,Samger,Ebrima Jaiteh,,,normal,RSSSF
+2009-0112,Steve Biko,Assan Jatta,76,,normal,RSSSF
+2009-0112,Bakau United,Alieu Joof,9,,normal,RSSSF
+2009-0113,Sea View,Mamat Saine,,,normal,RSSSF
+2009-0113,Brikama United,Ousman Touray,,,normal,RSSSF
+2009-0113,Brikama United,Buba Faye,90,,normal,RSSSF
+2009-0114,Wallidan,Sainey Touray,,,normal,RSSSF
+2009-0115,Samger,Lamin Samateh,14,,normal,RSSSF
+2009-0115,Real de Banjul,Dabai Gaye,56,,normal,RSSSF
+2009-0125,Gambia Armed Forces,Modou Gaye,24,,normal,RSSSF
+2009-0126,Brikama United,Modou Jallo,,,penalti,RSSSF
+2009-0126,Brikama United,Modou Jallo,,,penalti,RSSSF
+2009-0127,Banjul Hawks,Alieu Jagne,71,,normal,RSSSF
+2010-0001,Gambia Ports Authority,Cherno Njie,25,,normal,RSSSF
+2010-0001,Gambia Ports Authority,Cherno Njie,60,,normal,RSSSF
+2010-0001,Samger,Kissima Bojang,71,,normal,RSSSF
+2010-0003,Wallidan,Emmanuel Jordan,30,,normal,RSSSF
+2010-0003,Sea View,Gibou Drammeh,1,,normal,RSSSF
+2010-0004,Steve Biko,Baboucarr Jatta,44,,normal,RSSSF
+2010-0004,Steve Biko,Fabakary Bojang,90,,penalti,RSSSF
+2010-0005,Gambia Armed Forces,Landing Darboe,86,,normal,RSSSF
+2010-0005,Gamtel,Modou Njie Sarr,25,,normal,RSSSF
+2010-0007,Bakau United,Ebrima Camara,50,,normal,RSSSF
+2010-0007,Interior de Serrekunda,Dominic Demba,58,,normal,RSSSF
+2010-0008,Samger,Lamin Samateh,20,,normal,RSSSF
+2010-0009,Steve Biko,Modou Jallow,82,,normal,RSSSF
+2010-0010,Sea View,Lamin Camara,52,,normal,RSSSF
+2010-0010,Real de Banjul,Ousman Touray,47,,normal,RSSSF
+2010-0011,Gambia Armed Forces,Landing Darboe,17,,normal,RSSSF
+2010-0011,Gambia Armed Forces,Alagie Fofana,45,,normal,RSSSF
+2010-0011,Brikama United,Ebrima Kanteh,48,,normal,RSSSF
+2010-0011,Brikama United,Pa Saikou Jawneh,,,normal,RSSSF
+2010-0012,Gamtel,Modou Njie Sarr,19,,normal,RSSSF
+2010-0014,Real de Banjul,Edrissa Jarra,,,normal,RSSSF
+2010-0014,Wallidan,Modou Lamin Sillah,67,,penalti,RSSSF
+2010-0016,Gamtel,Modou Njie Sarr,51,,normal,RSSSF
+2010-0017,Samger,Sainey Gibba,80,,normal,RSSSF
+2010-0017,Sea View,Buba Conteh,,,normal,RSSSF
+2010-0017,Sea View,Nicola Sambou,,,normal,RSSSF
+2010-0019,Gamtel,Modou Njie Sarr,70,,normal,RSSSF
+2010-0019,Gamtel,Assan Ceesay,85,,normal,RSSSF
+2010-0020,Gambia Armed Forces,Kaba Jobe,82,,normal,RSSSF
+2010-0024,Gambia Ports Authority,Kebba Bah,,,normal,RSSSF
+2010-0024,Gambia Ports Authority,David Sambou,,,normal,RSSSF
+2010-0026,Brikama United,Pa Saikou Jawneh,91,,normal,RSSSF
+2010-0026,Real de Banjul,Baboucarr Jallow,,,normal,RSSSF
+2010-0027,Gamtel,Nabi Darboe,,,normal,RSSSF
+2010-0027,Gamtel,Saikou Jawneh,,,contra,RSSSF
+2010-0028,Gambia Ports Authority,Kebba Bah,33,,normal,RSSSF
+2010-0030,Samger,Lamin Samateh,63,,normal,RSSSF
+2010-0030,Interior de Serrekunda,Lamin Findi Jammeh,87,,normal,RSSSF
+2010-0031,Real de Banjul,Baboucarr Jallow,21,,normal,RSSSF
+2010-0032,Bakau United,Babucarr Sey,37,,normal,RSSSF
+2010-0032,Samger,Buba Jallow,51,,penalti,RSSSF
+2010-0033,Banjul Hawks,Sainey Manneh,57,,normal,RSSSF
+2010-0033,Interior de Serrekunda,Lamin Findi Jammeh,37,,normal,RSSSF
+2010-0033,Interior de Serrekunda,Pierre Gomez,,,contra,RSSSF
+2010-0034,Brikama United,Lamin Touray,,,normal,RSSSF
+2010-0034,Gambia Ports Authority,Kebba Bah,9,,normal,RSSSF
+2010-0034,Gambia Ports Authority,Kebba Bah,70,,normal,RSSSF
+2010-0035,Wallidan,George Cole,9,,normal,RSSSF
+2010-0035,Wallidan,Bakary Njie,90,,penalti,RSSSF
+2010-0035,Steve Biko,Alasan Camara,19,,normal,RSSSF
+2010-0037,Bakau United,Alagie Bah,,,normal,RSSSF
+2010-0037,Bakau United,Daddy Gai,,,normal,RSSSF
+2010-0037,Sea View,Mamut Saine,14,,normal,RSSSF
+2010-0038,Banjul Hawks,Mustapha Jatta,,,normal,RSSSF
+2010-0039,Interior de Serrekunda,Lamin Findi Jammeh,,,normal,RSSSF
+2010-0039,Gambia Armed Forces,Buba Sama,3,,normal,RSSSF
+2010-0039,Gambia Armed Forces,Alagie Ceesay,47,,normal,RSSSF
+2010-0041,Wallidan,George Cole,,,normal,RSSSF
+2010-0042,Samger,Lamin Samateh,87,,normal,RSSSF
+2010-0050,Gambia Armed Forces,Buba Sama,,,normal,RSSSF
+2010-0050,Gambia Armed Forces,Ousman Jagne,,,normal,RSSSF
+2010-0055,Gambia Ports Authority,Yafai Jadama,1,,normal,RSSSF
+2010-0061,Samger,Lamin Samateh,,,normal,RSSSF
+2010-0061,Samger,Ousman Jallow,,,normal,RSSSF
+2010-0063,Gambia Ports Authority,Hagi Tunkara,26,,normal,RSSSF
+2010-0063,Gambia Ports Authority,Fisco Saho,90,,normal,RSSSF
+2010-0063,Sea View,Modou Njie Joof,10,,normal,RSSSF
+2010-0067,Gamtel,Alagie Amadou Ngum,80,,penalti,RSSSF
+2010-0067,Real de Banjul,Baboucarr Jallow,13,,normal,RSSSF
+2010-0071,Gambia Ports Authority,Kebba Bah,,,normal,RSSSF
+2010-0071,Gambia Ports Authority,Tony Mendy,,,normal,RSSSF
+2010-0072,Wallidan,Lamin Sillah,49,,normal,RSSSF
+2010-0073,Gambia Ports Authority,Toni Mendy,23,,normal,RSSSF
+2010-0074,Wallidan,Pa Omar Nyang,68,,normal,RSSSF
+2010-0075,Brikama United,Pa Saikou Jawneh,40,,normal,RSSSF
+2010-0075,Banjul Hawks,Omar Sarr,69,,normal,RSSSF
+2010-0076,Steve Biko,Alasana Camara,,,normal,RSSSF
+2010-0077,Samger,Lamin Sarjo Samateh,,,normal,RSSSF
+2010-0077,Samger,Ousman Jallow,,,normal,RSSSF
+2010-0077,Samger,Buba Jallow,,,normal,RSSSF
+2010-0077,Sea View,Mamut Saine,,,normal,RSSSF
+2010-0078,Bakau United,Amadou Baldeh,,,normal,RSSSF
+2010-0083,Samger,Lamin Samteh,,,normal,RSSSF
+2010-0083,Samger,Modou Jallow,,,normal,RSSSF
+2010-0088,Gamtel,Modou Njie Sarr,4,,normal,RSSSF
+2010-0089,Gambia Ports Authority,Bun Gaye,39,,normal,RSSSF
+2010-0090,Steve Biko,Assan Jatta,,,normal,RSSSF
+2010-0090,Steve Biko,Assan Jatta,,,normal,RSSSF
+2010-0094,Wallidan,Omar Colley,,,normal,RSSSF
+2010-0094,Wallidan,Isaha Dem,,,normal,RSSSF
+2010-0095,Real de Banjul,Mbemba Colley,39,,normal,RSSSF
+2010-0095,Real de Banjul,Muhammed Conateh,55,,normal,RSSSF
+2010-0095,Real de Banjul,Lamin Drammeh,79,,normal,RSSSF
+2010-0096,Gambia Armed Forces,Buba Sama,,,normal,RSSSF
+2010-0097,Wallidan,Pa Omar Nyang,89,,normal,RSSSF
+2010-0099,Samger,Lamin Sarjo Samateh,,,normal,RSSSF
+2010-0099,Interior de Serrekunda,Sheikh Omar Kanteh,,,normal,RSSSF
+2010-0100,Gambia Armed Forces,Buba Sama,,,penalti,RSSSF
+2010-0103,Gambia Armed Forces,Kabba Jobe,,,normal,RSSSF
+2010-0103,Samger,Yaya Ndong,65,,normal,RSSSF
+2010-0105,Banjul Hawks,Omar Sarr,32,,normal,RSSSF
+2010-0113,Bakau United,Mbenga Fansu Simaka,9,,normal,RSSSF
+2010-0115,Banjul Hawks,Ebrima Njie,46,,normal,RSSSF
+2010-0116,Brikama United,Pa Saiku Jawneh,52,,normal,RSSSF
+2010-0116,Gambia Armed Forces,Lamin Colley,39,,normal,RSSSF
+2010-0117,Samger,Ebrima Jaiteh,,,normal,RSSSF
+2010-0120,Gambia Ports Authority,Tony Mendy,25,,normal,RSSSF
+2011-0003,Bakau United,Momodou Jallow,62,,normal,RSSSF
+2011-0004,Gambia Ports Authority,Sam Gibba,13,,normal,RSSSF
+2011-0007,Bakau United,Abdou Badjie,36,,normal,RSSSF
+2011-0008,Wallidan,Isaha Dem,20,,normal,RSSSF
+2011-0008,Steve Biko,Mustapha Manneh,1,,normal,RSSSF
+2011-0009,Gambia Armed Forces,Buba Sama,24,,penalti,RSSSF
+2011-0009,Gambia Armed Forces,Buba Sama,70,,normal,RSSSF
+2011-0009,Africell,Alieu Mbye,5,,normal,RSSSF
+2011-0010,Brikama United,Musa Bojang,22,,normal,RSSSF
+2011-0010,Brikama United,Musa Bojang,52,,normal,RSSSF
+2011-0010,Gambia Ports Authority,Alagie Fatajo,60,,penalti,RSSSF
+2011-0014,Wallidan,Muhammed Fayilg,45,,normal,RSSSF
+2011-0018,Africell,Sainey Sambou,72,,normal,RSSSF
+2011-0020,Brikama United,Abdoulie Bojang,54,,normal,RSSSF
+2011-0021,Gamtel,Ali Sowe,87,,normal,RSSSF
+2011-0022,Samger,Yaya Ndong,50,,normal,RSSSF
+2011-0023,Gambia Armed Forces,Kabba Jobe,84,,normal,RSSSF
+2011-0025,Bakau United,Jatta Baldeh,47,,normal,RSSSF
+2011-0031,Brikama United,Foday Trawally,90,,normal,RSSSF
+2011-0036,Wallidan,Daniel Nichola,18,,normal,RSSSF
+2011-0036,Wallidan,Ousman Sillah,72,,normal,RSSSF
+2011-0036,Africell,Ebrima Sowe,32,,normal,RSSSF
+2011-0044,Brikama United,Ansumana Jobarteh,10,,normal,RSSSF
+2011-0046,Steve Biko,Bubacarr Touray,81,,normal,RSSSF
+2011-0046,Gamtel,Kemo Bojang,65,,normal,RSSSF
+2011-0068,Samger,Ebrima Jaiteh,31,,penalti,RSSSF
+2011-0068,Samger,Lamin Sarjo Samateh,52,,normal,RSSSF
+2011-0068,Gambia Ports Authority,Alagie Fatajo,90,1,normal,RSSSF
+2011-0079,Real de Banjul,Modou Njie Sarr,90,3,penalti,RSSSF
+2011-0082,Steve Biko,Lamin Camara,31,,normal,RSSSF
+2011-0082,Interior de Serrekunda,Bakaramo Ceesay,69,,normal,RSSSF
+2011-0083,Wallidan,Lamin Saho,19,,normal,RSSSF
+2011-0083,Brikama United,Adama Sabally,22,,normal,RSSSF
+2011-0102,Bakau United,Pa Dodou Njie,25,,normal,RSSSF
+2011-0102,Gamtel,Saja Jarjusey,65,,normal,RSSSF
+2011-0103,Africell,Yankuba Jammeh,,,normal,RSSSF
+2011-0106,Steve Biko,Saikou Sidibeh,28,,normal,RSSSF
+2011-0106,Steve Biko,Babou Jah,,,penalti,RSSSF
+2011-0111,Brikama United,Bully Drammeh,6,,normal,RSSSF
+2011-0111,Brikama United,Bully Drammeh,55,,normal,RSSSF
+2011-0111,Gambia Armed Forces,Lamin Colley,52,,normal,RSSSF
+2011-0112,Gambia Ports Authority,Ousman Saho,,,normal,RSSSF
+2011-0113,Young Africans de Banjul,Yusupha Sarr,,,normal,RSSSF
+2011-0114,Samger,Ebrima Janko Fatty,84,,normal,RSSSF
+2011-0115,Brikama United,Bully Drammeh,15,,normal,RSSSF
+2011-0117,Steve Biko,Demba Janneh,,,normal,RSSSF
+2011-0125,Brikama United,Foday Trawally,75,,normal,RSSSF
+2011-0129,Gamtel,Modou Njie Sarr,55,,normal,RSSSF
+2011-0129,Gamtel,Assan Ceesay,75,,normal,RSSSF
+2013-0001,Real de Banjul,Bubacarr Trawally,18,,normal,RSSSF
+2013-0002,Bakau United,Jaata Baldeh,30,,normal,RSSSF
+2013-0007,Real de Banjul,Baboucarr Trawally,71,,normal,RSSSF
+2013-0008,Gambia Armed Forces,Buba Sama,19,,normal,RSSSF
+2013-0008,Gamtel,Sam Gibba,62,,normal,RSSSF
+2013-0008,Gamtel,Hamang Conteh,71,,normal,RSSSF
+2013-0008,Gamtel,Modou Sarr,80,,normal,RSSSF
+2013-0009,Banjul Hawks,Dawda Ceesay,45,,penalti,RSSSF
+2013-0009,Sea View,Jerome Gomes,30,,normal,RSSSF
+2014-0002,Gambia Ports Authority,Muhammed Kaba,54,,normal,RSSSF
+2014-0002,Real de Banjul,Madi Fatty,44,,normal,RSSSF
+2014-0002,Real de Banjul,Madi Fatty,46,,normal,RSSSF
+2015-16-0001,Gambia Armed Forces,Fabakary Dumbuya,38,,normal,RSSSF
+2015-16-0001,Samger,Mamadi Ngum,61,,normal,RSSSF
+2015-16-0003,Bombada,Adama Jammeh,8,,normal,RSSSF
+2015-16-0003,Steve Biko,Lamarana Jallow,82,,normal,RSSSF
+2015-16-0004,Brikama United,Sainey Bojang,55,,normal,RSSSF
+2015-16-0005,Gamtel,Adama Sabally,89,,normal,RSSSF
+2015-16-0005,Real de Banjul,Edi Ndow,48,,normal,RSSSF
+2015-16-0007,Gambia Armed Forces,Babou Badjan,56,,normal,RSSSF
+2015-16-0009,Steve Biko,Modou Jallow,64,,normal,RSSSF
+2015-16-0009,Banjul United,Pa Omar Babou,63,,penalti,RSSSF
+2015-16-0010,Gamtel,Hamang Conteh,,,normal,RSSSF
+2015-16-0010,Gamtel,Salifu Ceesay,,,normal,RSSSF
+2015-16-0010,Banjul Hawks,Matarr Badjie,60,,normal,RSSSF
+2015-16-0012,Gambia Ports Authority,Adama Bah,60,,normal,RSSSF
+2015-16-0017,Gambia Ports Authority,Modou Njie Sarr,90,,normal,RSSSF
+2015-16-0018,Wallidan,Modou Lamin Manneh,33,,normal,RSSSF
+2017-18-0006,Gambia Armed Forces,Saikouba Ceesay,,,normal,RSSSF
+2017-18-0006,Gambia Ports Authority,Demingo Manneh,,,normal,RSSSF
+2017-18-0017,Gamtel,Yaya Ndong,87,,normal,RSSSF
+2017-18-0020,Brikama United,Yousoufa Diabang,22,,normal,RSSSF
+2017-18-0020,Real de Banjul,Foday Manneh,10,,normal,RSSSF
+2018-19-0001,Wallidan,Modou Lamin Manneh,,,normal,RSSSF
+2018-19-0004,Brikama United,Sainey Sambou,90,,normal,RSSSF
+2018-19-0015,Brikama United,Malick Sambou,,,normal,RSSSF
+2018-19-0023,PSV Wellingara,Saibou Polis,27,,normal,RSSSF
+2018-19-0023,Brikama United,Malick Sambou,,,penalti,RSSSF
+2021-0010,Real de Banjul,Baboucarr Jallow,,,normal,RSSSF
+2021-0029,Tallinding United,M. Sawaneh,5,,normal,RSSSF
+2021-0029,Wallidan,John Mendy,,,normal,RSSSF
+2021-0030,Banjul Hawks,Omar Sarr,,,normal,RSSSF
+2021-0030,Banjul Hawks,Modou Camara,,,normal,RSSSF
+2021-0033,Fortune de Farato,Yankuba Fatty,,,normal,RSSSF
+2021-22-0003,Gamtel,Dawda Sissoho,14,,normal,RSSSF
+2021-22-0003,Gamtel,Lamin Chatty,69,,normal,RSSSF
+2021-22-0008,Real de Banjul,Modou Lamin Demba,27,,normal,RSSSF
+2021-22-0008,Real de Banjul,David Sambou,52,,normal,RSSSF
+2021-22-0008,Real de Banjul,Foday Darboe,53,,normal,RSSSF
+2021-22-0008,Real de Banjul,Kajally Drammeh,66,,normal,RSSSF
+2021-22-0008,Fortune de Farato,Muhammed Bamba,18,,normal,RSSSF
+2021-22-0010,Banjul Hawks,Abdourahman Jobe,25,,normal,RSSSF
+2021-22-0010,Falcons de Abuko,Fakebba Jammeh,72,,normal,RSSSF
+2021-22-0011,Real de Banjul,Modou Lamin Demba,76,,normal,RSSSF
+2021-22-0011,Marimoo,Mustapha Faye,25,,normal,RSSSF
+2021-22-0018,Steve Biko,Adama Bojang,49,,normal,RSSSF
+2021-22-0019,Fortune de Farato,Ebou Sanyang,77,,normal,RSSSF
+2021-22-0022,Waa Banjul,Pa Assan Joof,43,,normal,RSSSF
+2021-22-0022,Waa Banjul,Ebou Camara,76,,normal,RSSSF
+2021-22-0023,Gamtel,Sheikh Omar Jamanka,18,,normal,RSSSF
+2021-22-0023,Real de Banjul,Kajally Drammeh,16,,normal,RSSSF
+2021-22-0023,Real de Banjul,Samba Jallow,86,,normal,RSSSF
+2021-22-0024,Banjul Hawks,Abdourahman Jobe,,,normal,RSSSF
+2021-22-0025,Falcons de Abuko,Alieu Jammeh,10,,normal,RSSSF
+2021-22-0025,Falcons de Abuko,Mutarr Ceesay,24,,normal,RSSSF
+2021-22-0025,Falcons de Abuko,Adama Jammeh,47,,normal,RSSSF
+2021-22-0025,Falcons de Abuko,Alhagie Saine,58,,normal,RSSSF
+2021-22-0025,Falcons de Abuko,Mustapha Njie,,,normal,RSSSF
+2021-22-0025,Gambia Armed Forces,Rashidou Bah,,,normal,RSSSF
+2021-22-0025,Gambia Armed Forces,Modou Lamin Fofana,76,,normal,RSSSF
+2021-22-0025,Gambia Armed Forces,Modou Lamin Fofana,94,,normal,RSSSF
+2021-22-0031,Waa Banjul,Pa Assan Joof,43,,normal,RSSSF
+2021-22-0031,Waa Banjul,Ebou Camara,56,,normal,RSSSF
+2021-22-0129,Elite United de Banjul,Mbye Faye,36,,normal,RSSSF
+2021-22-0136,Brikama United,Bun Sanneh,,,normal,RSSSF
+2021-22-0136,Brikama United,Ismaila Gibba,,,normal,RSSSF
+2021-22-0144,Banjul Hawks,Pa Faal,18,,normal,RSSSF
+2021-22-0147,Real de Banjul,Salifu Colley,76,,normal,RSSSF
+2021-22-0147,Gamtel,Sheikh Omar Jamanka,9,,normal,RSSSF
+2021-22-0165,Marimoo,Ebrima Fofana,10,,normal,RSSSF
+2021-22-0166,Banjul Hawks,Bailo Bah,45,,normal,RSSSF
+2021-22-0168,Team Rhino,Buba Hydara,41,,normal,RSSSF
+2021-22-0168,Team Rhino,Ebrima Sambou,53,,normal,RSSSF
+2021-22-0168,Real de Banjul,Modou Lamin Demba,12,,normal,RSSSF
+2021-22-0175,Samger,Ansumana Gomez,35,,normal,RSSSF
+2021-22-0175,Samger,Alieu Kuyateh,,,normal,RSSSF
+2021-22-0175,Steve Biko,Adama Jammeh,,,normal,RSSSF
+2021-22-0179,Real de Banjul,Salifu Colley,7,,normal,RSSSF
+2021-22-0179,Real de Banjul,Abdoulie Baldeh,38,,normal,RSSSF
+2021-22-0179,Real de Banjul,Alieu Gibba,45,,normal,RSSSF
+2021-22-0179,Real de Banjul,Ensa Jallow,64,,normal,RSSSF
+2021-22-0179,Real de Banjul,Babucarr Jobe,84,,normal,RSSSF
+2021-22-0179,Real de Banjul,Lamin Badjie,88,,normal,RSSSF
+2021-22-0213,Real de Banjul,Mustapha Jallow,12,,normal,RSSSF
+2021-22-0213,Real de Banjul,Mustapha Jallow,66,,normal,RSSSF
+2021-22-0213,Real de Banjul,Mustapha Jallow,87,,normal,RSSSF
+2023-0010,Falcons de Abuko,Saikou Sidibeh,,,normal,RSSSF
+2023-0010,Gambia Armed Forces,Samsideen Badjie,,,normal,RSSSF
+2023-0011,Waa Banjul,Momodou Salieu Jallow,28,,penalti,RSSSF
+2023-0013,Samger,Fernando Pierrera,60,,normal,RSSSF
+2023-0014,Fortune de Farato,Muhammed Jallow,42,,normal,RSSSF
+2023-0025,Fortune de Farato,Yusupha Darboe,,,normal,RSSSF
+2023-0025,Fortune de Farato,Alagie Ceesay,,,normal,RSSSF
+2023-0026,Team Rhino,Alagie Sanyang,,,normal,RSSSF
+2023-0026,Team Rhino,Ebrima Sambou,,,normal,RSSSF
+2023-0026,Banjul United,Yunusa Ceesay,91,,normal,RSSSF
+2023-0030,Real de Banjul,Ousman Kujabi,68,,normal,RSSSF
+2023-0030,Wallidan,Dawda Darboe,8,,normal,RSSSF
+2023-0036,Marimoo,Demba Sowe,,,normal,RSSSF
+2023-0037,Brikama United,Momodou Jobarteh,,,normal,RSSSF
+2023-0037,Gambia Armed Forces,Lamin M. Sanneh,,,normal,RSSSF
+2023-0037,Gambia Armed Forces,Emil Sambou,89,,normal,RSSSF
+2023-0038,Real de Banjul,Alieu Gibba,,,normal,RSSSF
+2023-0039,Samger,Omar Jarju,,,normal,RSSSF
+2023-0039,Banjul Hawks,Remi Mendy,,,normal,RSSSF
+2023-0042,Gambia Armed Forces,Emil Sambou,,,normal,RSSSF
+2023-0044,Greater Tomorrow,Abdoulie Baldeh,,,normal,RSSSF
+2023-0044,Steve Biko,Adama Bojang,,,normal,RSSSF
+2023-0044,Steve Biko,Lamin Sillah,,,normal,RSSSF
+2023-0044,Steve Biko,Ismaila Manneh,,,normal,RSSSF
+2023-0049,PSV Wellingara,Yankuba Ceesay,34,,normal,RSSSF
+2023-0049,PSV Wellingara,Lamin Sawaneh,59,,normal,RSSSF
+2023-0049,PSV Wellingara,Lamin Kinteh,83,,normal,RSSSF
+2023-0049,Greater Tomorrow,Alieu Manneh,23,,normal,RSSSF
+2023-0050,Team Rhino,Alagie Kujabi,34,,normal,RSSSF
+2023-0050,Marimoo,Dawda Darboe,90,,normal,RSSSF
+2023-0055,Banjul Hawks,Remi Mendy,28,,normal,RSSSF
+2023-0055,Banjul Hawks,Abdou Jatta,74,,normal,RSSSF

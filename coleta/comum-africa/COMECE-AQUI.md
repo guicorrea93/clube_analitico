@@ -107,7 +107,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 30 | — | 85 | Benin (BEN) | `ben-1` | pronto |
 | 31 | — | 87 | Gabão (GAB) | `gab-1` | pronto |
 | 32 | — | 105 | Comores (COM) | `com-1` | pronto |
-| 33 | — | 107 | Gâmbia (GAM) | `gam-1` |  |
+| 33 | — | 107 | Gâmbia (GAM) | `gam-1` | pronto |
 | 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` |  |
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` |  |
 | 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` |  |
@@ -163,7 +163,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cpv-1` Cabo-Verdiano | 45 (1976–2026) | 989 | 68 | "Coleta Cabo Verde (cpv-1)..." (23/12; teste OK) | sim (23/12) |
 | `ben-1` Beninense | 49 (1969–2025/26) | 5.708 | 61 | "Coleta Benin (ben-1)..." (23/12; teste OK) | sim (23/12) |
 | `gab-1` Gabonês | 47 (1977/78–2026) | 3.588 | 67 | "Coleta Gabão (gab-1)..." (23/12; teste OK) | sim (23/12) |
-| `com-1` Comorense | 34 (1979/80–2025/26) | 89 | 24 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `com-1` Comorense | 34 (1979/80–2025/26) | 89 | 24 | "Coleta Comores (com-1)..." (23/12; teste OK) | sim (23/12) |
+| `gam-1` Gambiano | 60 (1965/66–2025/26) | 3.604 | 43 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -257,8 +258,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13s. `com-1` (Comores): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. Vai de 1979/80 a 2025/26:
     34 edições, todas com campeão (os títulos conhecidos da lista da RSSSF). Ficam fora os anos "not known", inclusive
     1997/98. Só a fase nacional, o torneio entre os campeões das ilhas; de 1979/80 a 2005 só o campeão; 2003/04 com a
-    Belle Lumière. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit
-    e push com o ok do Guilherme.
+    Belle Lumière. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no
+    GitHub (777c73d9).
+13t. `gam-1` (Gâmbia): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. Vai de 1965/66 a 2025/26:
+    60 edições, 57 campeões e 1988/89, 1990/91 e 2019/20 sem campeão. Ficam fora a era colonial, 1989/90 e o play-off de
+    acesso; de 1965/66 a 1993/94 só o campeão; GPA um clube só. Pacote pronto em 23/12 (teste de carga OK; recado no fim
+    de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -516,6 +521,46 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Gâmbia (`gam-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência (GFA League First Division, GFF League First Division), como a lista da RSSSF (`tablesg/gambchamp.html`, "Championships (57; since independence only)"). São 60 edições: 57 com campeão e 1988/89, 1990/91 e 2019/20 sem campeão.
+  - Temporadas como a lista: duas metades de 1965/66 a 2003/04; ano civil de 2005 a 2014; duas metades de 2014/15 a 2019/20; 2021 (ano civil), 2021/22, 2023 (ano civil) e duas metades de 2023/24 a 2025/26.
+  - Fora: as copas, a supercopa, a 2ª e a 3ª divisões, as ligas regionais e a 2026/27.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - a era colonial (1940 a 1964/65) fica de fora;
+  - 1988/89 e 1990/91 ("not finished"/"not completed") entram sem campeão e sem dados; 1989/90 ("not held") fica de fora;
+  - 2019/20 entra sem campeão, com os 98 jogos e a tabela da interrupção;
+  - rótulos da lista (1994/95, 1995/96, 2000/01, 2001/02 e 2010), onde as páginas dizem 1995, 1996, 2001, 2002 e 2009/10;
+  - o play-off de acesso e rebaixamento (2021/22 a 2025/26) fica de fora; o 14º que perdeu vai em `SITUACAO_FIXA`;
+  - o Gambia Ports Authority é um clube só, com 6 títulos;
+  - os anos com jogos parciais entram com o que a página tem.
+- **Anos antigos e parciais:**
+  - De 1965/66 a 1993/94, só o campeão. As páginas de 1967/68, 1974/75, 1975/76 e 1978/79 só listam participantes, e isso fica na observação.
+  - 1994/95 e 2012 só com a tabela final (`Edicao.tabelas`).
+  - 1995/96 e 1996/97 só com os participantes (`Edicao.parcial`): o campeão em 1º e os outros sem posição.
+  - De 1997/98 a 2002/03 e em 2006, jogos incompletos (`incompleta`) e a classificação incompleta da página (`parcial`, com vários trechos: o primeiro dá as posições que traz e os outros preenchem as que faltam).
+  - `PARCIAL_DATA` (no `importar.py`) marca a tabela de uma rodada do meio: vale só a posição, e os números vão para a observação.
+  - O vice e os rebaixados que a tabela não diz vão em `VICE_PAGINA` (2002/03) e `SITUACAO_FIXA` (1997/98 a 2002/03, 2023, 2023/24 e 2024/25).
+  - 3 pontos por vitória em todas as tabelas.
+- **Casos especiais:**
+  - 2003/04: a linha do Starlight ("18 2 5 10", que não soma 18) foi consertada no `CONSERTA_TEXTO`.
+  - 2000/01 e 2007: "awd" com "awarded to X" e sem placar. Vão no `CORRIGE` com a chave nova `vitoria`, no `conferir.py`.
+  - 2005 e 2007 têm os 90 jogos, alguns só com o vencedor. As tabelas fecham com a soma, contando o vencedor sem placar como vitória sem gols.
+  - 2006 tem 81 dos 90 jogos; a tabela da página é a dos jogos conhecidos.
+  - As tabelas do meio da temporada ficam fora (`TABELAS_FORA`).
+  - 1999/00 e 2000/01 são jogadas num ano só (`ANO_UNICO`).
+  - Os jogos "---" e "ppd" ficam de fora.
+- **Identidade** pela lista de títulos e pelas notas das páginas ("formerly", "changed name", "aka"; ver `clubes_gam.py`):
+  - Africell = Sait Matty (2009); Adonis = Arrance; Real de Banjul = Benson and Hedges; Starlight Banjul = Starlight Gunners e SL Gunners; Samger = Cherno Samba Academy;
+  - separados: o Falcons de Abuko (2021/22 em diante) e o Falcons que virou GPA em 1996; o Mass Sosseh e o Joggifans.
+  - Nomes com a cidade: Banjul Hawks, Starlight Banjul, Young Africans de Banjul (o Young Africans da tan-1 é outro), Fortune de Farato, Falcons de Abuko, Elite United de Banjul, NPE de Sukuta e Interior de Serrekunda.
+- **ogol** ("Campeonato da Gâmbia", `ogol.com.br/competicao/campeonato-da-gambia`; o menu vem da página da edição 2025/26, id 211298):
+  - os jogos de 2017/18 a 2025/26; o menu não tem a 2019/20 e a 2016/17 vem com 0 jogos;
+  - rótulos sempre em duas metades: a "2020/21" é a 2021 e a "2022/23" é a 2023;
+  - casado em 3 passos (o 3º, copiado da tog-1, usa o par de clubes e o placar em qualquer data), por causa das datas um mês antes em 2023 e 2025/26;
+  - troca o mando em 1 jogo de 2023 (`EXPLICACOES`); "Sporting Real FC" é o Elite United de 2021/22;
+  - devolveu páginas de outra competição e precisou de três rodadas de download.
+- **Wikipédia:** a lista "Previous champions" do artigo en "GFF League First Division" é a 2ª fonte do campeão e bate em 57 de 57. Os artigos de temporada de 2003/04 a 2009 são a 3ª fonte das tabelas. Artilheiros com duas fontes: nenhum.
 
 **Comores (`com-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):**
@@ -1281,6 +1326,25 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Gâmbia):**
+- A 1ª divisão começa no título. Os títulos variam:
+  - "Gambia FA League" e "Division One" (1995, 1997/98);
+  - "Piccadilly League 1998/99" e "LTI League 1999/2000";
+  - "First Level" (2002);
+  - "GFA League Division I" (2002/03 e 2003/04);
+  - "GFA League First Division" (2005 a 2009);
+  - "GFA League First Division 2014" (de 2010 em diante; o índice do topo repete os títulos, e vale o último dos 60 primeiros).
+- A página de 2000/01 não tem título: o trecho vai por linha.
+- A 1ª divisão acaba nas copas ("GFA Cup", "GFF Cup", "National FA Cup", "Cup Tournaments"), na supercopa, na 2ª e na 3ª divisões, nas ligas regionais e no "Promotion/Relegation Playoff".
+- Em cinco anos o título da página não é o rótulo da lista: a "Gambia 1995" é a 1994/95, a "1996" é a 1995/96, a "2001" é a 2000/01, a "2002" é a 2001/02 e a "Gambia 2009/10" (`gamb3-2010.html`) é a 2010.
+- De 2010 em diante, a tabela final vem no topo e repetida no fim; as "Halfway Table" ficam de fora.
+- Formatos de tabela que pedem conversão:
+  - traço no lugar dos gols ("18 11 5 2 - 38", 1999/00 e 2000/01);
+  - saldo real entre colchetes entre os gols e os pontos ("19-11 [+8] 29", 2005);
+  - cidade entre colchetes no fim da linha ("Champions [Banjul]", 2003/04 a 2006).
+- O leitor comum recusa linha de tabela cujo nome começa por "Team": "Team Rhino" vira "TeamRhino" na leitura.
+- Até 2007 há muitos "bt"/"lt" (às vezes com "[by 1 goal?]") e "---" (sem resultado). O "awd" com "[awarded to X; originally 1-1]" era lido como 1-1 dado.
 
 **RSSSF (Comores):**
 - **Lista e páginas:**

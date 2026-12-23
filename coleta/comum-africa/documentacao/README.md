@@ -37,7 +37,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | ce8cd037 | 0 | [cpv-1](cpv-1.md) |
 | Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | 180e9d4c | 0 | [ben-1](ben-1.md) |
 | Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | dcbea6b9 | 0 | [gab-1](gab-1.md) |
-| Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | — | 0 | [com-1](com-1.md) |
+| Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | 777c73d9 | 0 | [com-1](com-1.md) |
+| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | — | 0 | [gam-1](gam-1.md) |
 
 ## Pendências de todas as competições
 
@@ -210,6 +211,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **com-1:** 2007: a disputa do 3º lugar (Fomboni Club 1-0 Ngazi Sport em campo) foi dada ao Ngazi, sem placar dado, e entra como W.O. pelo CORRIGE. 2008 não teve disputa do 3º lugar: o 3º e o 4º são calculados. 2018 entra com a dedução de 3 pontos dos dois primeiros e o desempate dado 0-3 ao Volcan.
 - **com-1:** Artilheiros: nenhum. Não há lista da fase nacional (a da Wikipédia en, de 2022–23, é da liga de Ngazidja), e a contagem dos gols com autor só daria empates de 1 gol. Autores dos gols em 55 de 224 gols; cartões, nenhum. Os estádios vêm no cabeçalho da data e não foram lidos.
 - **com-1:** Identidade a conferir: o Etoile du Sud de Foumbouni (a Wikipédia en liga o artigo "Étoile du Sud de Fomboni") e o Ngazi Sport de Mirontsy (há um Ngazi de Mvuni em Ngazidja). O ogol bate nos 33 jogos de 2016 a 2022/23, sem mando trocado e sem placar diferente.
+- **gam-1:** 1965/66 a 1993/94 só com o campeão da lista da RSSSF (as páginas de 1967/68, 1974/75, 1975/76 e 1978/79 só listam participantes); 1988/89 e 1990/91 sem nenhum dado; 1994/95 e 2012 só com a tabela final; 1995/96 e 1996/97 só com os participantes. De 1997/98 a 2002/03 e em 2006 só parte dos jogos, com a classificação incompleta; em 1998/99, 1999/00, 2001/02 e 2002/03 parte das posições vem de uma tabela do meio da temporada. Fonte que resolveria: o arquivo da Gambia Football Federation ou a imprensa de Banjul (The Point, Foroyaa, Daily Observer).
+- **gam-1:** Decisões do Guilherme (23/12, opção A em todas): a era colonial (1940 a 1964/65) fica fora; 1988/89 e 1990/91 entram sem campeão e sem dados; 1989/90 fica fora; 2019/20 entra sem campeão, com os 98 jogos e a tabela da interrupção; os rótulos são os da lista (1994/95, 1995/96, 2000/01, 2001/02 e 2010); o play-off de acesso e rebaixamento (2021/22 a 2025/26) fica fora; o GPA é um clube só.
+- **gam-1:** 54 jogos só com o vencedor ("bt"/"lt") de 1998/99 a 2007; os "Missing Matches" de 1999/00 entram com o mando que a própria página diz não saber; em 2025/26 falta o resultado do play-off do rebaixamento (Today Makes Tomorrow, 14º). O ogol dá outro placar em 6 jogos e datas um mês antes em 2023 e 2025/26: fica a RSSSF, que fecha com as tabelas.
+- **gam-1:** Artilheiros: nenhum com duas fontes (COD1-009). A Wikipédia en dá 8 anos; a RSSSF só o nome em 2001/02 (Pa Amadou Gai, sem os gols). Autores dos gols em parte dos jogos de 2007 a 2023; cartões, nenhum.
+- **gam-1:** Identidade a conferir: Africell = Sait Matty ("changed name" em 08/04/2009; o nome de exibição é o último); GPA como um clube só (o de 1973 e o refeito do Falcons FC em 1996); Real de Banjul = Benson and Hedges; Adonis = Arrance; Starlight Banjul = Starlight Gunners; Samger = Cherno Samba Academy. Separados: o Mass Sosseh e o Joggifans (1994/95), e o Falcons de Abuko e o GPA. O ogol chama o Elite United de 2021/22 de "Sporting Real FC".
 
 ## Próximas competições
 

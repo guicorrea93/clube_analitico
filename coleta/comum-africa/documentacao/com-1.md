@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 89 (87 com placar); **gols:** 224; **gols com autor:** 55 (25%); **cartões:** 0.
 - **Clubes:** 24; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 51 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 777c73d9.
 - **Observação da competição:** Campeonato nacional de Comores (a fase nacional, o torneio entre os campeões das ilhas de Ngazidja, Ndzuani e Mwali) de 1979/80 a 2025/26, como a lista de campeões da RSSSF: os 34 títulos conhecidos. Os anos com o campeão desconhecido ficam de fora, e também as ligas das ilhas. De 1979/80 a 2005, só o campeão; os jogos começam em 2006.
 
 ## 2. Edições, fontes e regras

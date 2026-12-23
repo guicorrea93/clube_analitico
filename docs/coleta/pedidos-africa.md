@@ -2241,3 +2241,66 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Comores (COM).
+
+## Recado de fim de coleta — gam-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `gam-1` (Campeonato Gambiano), 60 edições de 1965/66 a 2025/26, 57 com campeão e 1988/89, 1990/91 e 2019/20 sem campeão; 3.604 jogos (todos da RSSSF; 54 só com o vencedor, 16 decididos fora de campo, 16 empates sem placar, 6 abandonados); 6.314 gols, 527 com autor; 0 cartões; 43 clubes, todos novos; artilheiros em nenhum ano (nenhum tem duas fontes, como pede o COD1-009). Fontes: RSSSF (a lista de campeões, sem vice, e as páginas de temporada: de 1965/66 a 1993/94 só o campeão; 1994/95 e 2012 só a tabela; 1995/96 e 1996/97 só os participantes; de 1997/98 a 2002/03 e em 2006, parte dos jogos; a temporada inteira em 2003/04, 2005, 2007 e de 2008 em diante), ogol (Campeonato da Gâmbia: os jogos de 2017/18 a 2025/26, menos a 2019/20, para conferir; 1.694 jogos casados), Wikipédia (a lista de campeões do artigo en como 2ª fonte, que bate nos 57; os artigos de temporada de 2003/04 a 2009 como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Gâmbia (gam-1): 60 edições, 3.604 jogos`).
+3. **Teste de carga:** `gam-1: 60 edições, 3604 jogos, 43 clubes novos -> OK` (numa cópia do banco base).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `gam-1`; **país novo: GAM (Gâmbia, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**, como a lista da RSSSF:
+     - duas metades de 1965/66 a 2003/04;
+     - ano civil de 2005 a 2014;
+     - duas metades de 2014/15 a 2019/20;
+     - 2021 (ano civil), 2021/22, 2023 (ano civil) e duas metades de 2023/24 a 2025/26;
+     - 2014 e 2014/15, 2021 e 2021/22, 2023 e 2023/24 são edições diferentes;
+     - não há edição de 1989/90, 2004/05, 2020 nem 2022;
+   - **3 pontos por vitória** em todas as tabelas (a primeira é a de 1994/95);
+   - **26 edições só com o campeão** (de 1965/66 a 1993/94);
+   - **1988/89 e 1990/91 sem campeão e sem nenhum dado** (só a edição, com o motivo);
+   - 1994/95 e 2012 só com a tabela final; 1995/96 e 1996/97 com o campeão e os outros participantes sem posição (na ordem da página);
+   - **jogos incompletos de 1997/98 a 2002/03 e em 2006**, com a classificação incompleta da página. Em 1998/99, 1999/00, 2001/02 e 2002/03, parte das posições vem de uma tabela do meio da temporada: vale a posição, os campos numéricos ficam vazios e os números dessa tabela vão na observação;
+   - **2019/20**: abandonada pela Covid-19 e anulada; sem campeão, com os 98 jogos e a tabela da interrupção (Real de Banjul em 1º);
+   - **rebaixados no play-off com a 2ª divisão** (o play-off fica fora do pacote): GAMTEL em 2023, Wallidan em 2023/24 e Gambia Armed Forces em 2024/25.
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas):
+     - a era colonial fica de fora;
+     - 1988/89 e 1990/91 entram sem campeão; 1989/90 fica de fora;
+     - 2019/20 entra sem campeão, com os jogos;
+     - os rótulos são os da lista (1994/95, 1995/96, 2000/01, 2001/02 e 2010);
+     - o play-off de acesso fica de fora;
+     - o GPA é um clube só;
+     - os anos parciais entram com o que a página tem.
+   - Na coleta:
+     - 2005 e 2007 vieram com os 90 jogos (alguns só com o vencedor) e as tabelas conferidas;
+     - em 2003/04, a linha do Starlight foi consertada;
+     - em 2000/01 e 2007, as vitórias dadas fora de campo sem placar ("awarded to ...") entram como vitória.
+   - Identidade pelas notas das páginas:
+     - Africell = Sait Matty ("changed name" em 2009; o nome de exibição é o último);
+     - Adonis = Arrance; Real de Banjul = Benson and Hedges; Starlight Banjul = Starlight Gunners; Samger = Cherno Samba Academy;
+     - separados: o Mass Sosseh e o Joggifans (1994/95); o Falcons de Abuko e o GPA.
+   - Os nomes genéricos levam a cidade: Banjul Hawks, Starlight Banjul, Young Africans de Banjul (o da tan-1 é outro), Fortune de Farato, Falcons de Abuko, Elite United de Banjul, NPE de Sukuta e Interior de Serrekunda.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos e as tabelas de 1965/66 a 1996/97 (só o campeão, a tabela de 1994/95 e os participantes de 1995/96 e 1996/97);
+   - a maior parte dos jogos de 1997/98 a 2002/03 e 9 jogos de 2006; os jogos de 2012 (só a tabela);
+   - a tabela final de 1998/99 e 2002/03; o 4º lugar em diante em 1999/00; do 4º ao 7º em 2001/02;
+   - o resultado do play-off de rebaixamento de 2025/26;
+   - quase todos os autores dos gols, os cartões e os artilheiros (a Wikipédia dá 8 anos e a RSSSF não confirma nenhum).
+
+   Fonte que resolveria: o arquivo da Gambia Football Federation ou a imprensa de Banjul (The Point, Foroyaa, Daily Observer).
+7. **Onde a revisão deve olhar primeiro:**
+   - 1995/96 a 1997/98: os participantes vêm na ordem da página, sem posição;
+   - 1998/99, 1999/00, 2001/02 e 2002/03: posições tiradas de tabelas do meio da temporada;
+   - 1999/00: os "Missing Matches", com o mando que a página diz não saber;
+   - 2003/04: a linha do Starlight;
+   - 2007: o Real x Wallidan dado ao Real;
+   - 2009: o Sait Matty, que vira Africell;
+   - o GPA de 1973 e o de 1996 como um clube só;
+   - o ogol: datas um mês antes em 2023 e 2025/26, e o "Sporting Real FC" de 2021/22, que é o Elite United.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Gâmbia (GAM).
