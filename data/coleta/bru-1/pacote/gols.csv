@@ -1,0 +1,702 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+200708-0001,Sengkurong,Nurul Alsehananezan,14,,normal,RSSSF
+200708-0001,Sengkurong,Mazran Haji Md Jamin,17,,normal,RSSSF
+200708-0001,Sengkurong,Mazran Haji Md Jamin,93,,normal,RSSSF
+200708-0001,AH United,Radiman Abd Rahman,75,,normal,RSSSF
+200708-0001,AH United,Radiman Abd Rahman,84,,normal,RSSSF
+200708-0002,BSRC,Hilme Md Noor Azmi,21,,normal,RSSSF
+200708-0002,Jerudong,Md Radzi,53,,normal,RSSSF
+200708-0002,Jerudong,Md Hazwan,86,,normal,RSSSF
+200708-0003,Majra United,Ahmad Safwan Md Murat,28,,normal,RSSSF
+200708-0003,Majra United,Md Hendra Azam Md,45,2,normal,RSSSF
+200708-0003,Majra United,Ak Shahbudin Pg Hj Tejuddin,67,,normal,RSSSF
+200708-0003,Majra United,Noor Raimi,89,,penalti,RSSSF
+200708-0003,Wijaya,Suny Mat Jerah,45,1,normal,RSSSF
+200708-0003,Wijaya,Zulkefly Duraman,66,,normal,RSSSF
+200708-0003,Wijaya,Marhazif Ahmad,88,,normal,RSSSF
+200708-0004,NBT,Mohammad Adib Hj Akup,89,,normal,RSSSF
+200708-0004,March United,Mat Zidi Hj Jumat,1,,normal,RSSSF
+200708-0004,March United,Mat Zidi Hj Jumat,90,,normal,RSSSF
+200708-0005,Majra United,Md Jukren Hj Kalong,90,,normal,RSSSF
+200708-0006,AH United,Md Alif Hj Musa,10,,normal,RSSSF
+200708-0006,AH United,Radiman Abd Rahman,13,,normal,RSSSF
+200708-0006,AH United,Radiman Abd Rahman,37,,normal,RSSSF
+200708-0006,NBT,Md Abu Bakar Mahari,89,,normal,RSSSF
+200708-0007,QAF,Hamizan Aziz Sulaiman,12,,normal,RSSSF
+200708-0007,QAF,Ito Dan,22,,normal,RSSSF
+200708-0007,QAF,Adie Arsham Muhammad Salleh,65,,normal,RSSSF
+200708-0007,QAF,Riwandi Wahit,72,,normal,RSSSF
+200708-0007,QAF,Riwandi Wahit,90,,normal,RSSSF
+200708-0007,QAF,Mardi Anak Bujang,80,,normal,RSSSF
+200708-0008,Indera,Awangku Khairol Lizam,15,,normal,RSSSF
+200708-0008,Indera,Md Shahrin Zaini,66,,penalti,RSSSF
+200708-0008,Sengkurong,Md Firdausi,81,,normal,RSSSF
+200708-0009,BSRC,Reneil Ruani,6,,normal,RSSSF
+200708-0009,BSRC,Md Sahruddin Sahri,70,,normal,RSSSF
+200708-0010,Jerudong,Md Azwan Ali Rahman,33,,normal,RSSSF
+200708-0010,Majra United,Adi Said,50,,normal,RSSSF
+200708-0011,NBT,Afindiyati Hj Tuah,50,,penalti,RSSSF
+200708-0011,NBT,Afindiyati Hj Tuah,82,,normal,RSSSF
+200708-0011,QAF,Md Hardyman Abdul Lamit,6,,normal,RSSSF
+200708-0011,QAF,Viban Francis Bayong,31,,normal,RSSSF
+200708-0011,QAF,Viban Francis Bayong,37,,normal,RSSSF
+200708-0011,QAF,Mardi Anak Bujang,66,,normal,RSSSF
+200708-0012,MS ABDB,Md Saiful Aznee Zaini,11,,normal,RSSSF
+200708-0012,MS ABDB,Md Amir Ajmal Md Tahir,27,,normal,RSSSF
+200708-0012,MS ABDB,Budiman bin Jumat,46,,normal,RSSSF
+200708-0012,MS ABDB,Budiman bin Jumat,60,,normal,RSSSF
+200708-0012,MS ABDB,Affendy Hj Akup,72,,normal,RSSSF
+200708-0013,AH United,Radiman Abd Rahman,31,,normal,RSSSF
+200708-0013,AH United,Md Helmie Zambin,48,,normal,RSSSF
+200708-0013,AH United,Md Helmie Zambin,68,,normal,RSSSF
+200708-0015,MS ABDB,Amir Amal Md Tahir,68,,normal,RSSSF
+200708-0015,MS ABDB,Md Khayrub Salleh,71,,normal,RSSSF
+200708-0015,MS ABDB,Hj Md Yusof Hj Matyassin,,,penalti,RSSSF
+200708-0019,QAF,Sharul Sham Rizal bin Hj Awang,21,,normal,RSSSF
+200708-0019,QAF,Sharul Sham Rizal bin Hj Awang,48,,normal,RSSSF
+200708-0019,QAF,Riwandi Wahit,55,,normal,RSSSF
+200708-0020,MS ABDB,Budiman Jumat,11,,normal,RSSSF
+200708-0020,MS ABDB,Md Khayrun Salleh,32,,normal,RSSSF
+200708-0020,MS ABDB,Md Roy Suhardi Hanifah,72,,normal,RSSSF
+200708-0020,MS ABDB,Md Sardillah Abdullah,77,,normal,RSSSF
+200708-0020,MS ABDB,Md Hairulazmi Jumat,80,,normal,RSSSF
+200708-0021,QAF,Viban Francis Bayong,67,,normal,RSSSF
+200708-0021,QAF,Riwandi Wahit,78,,normal,RSSSF
+200708-0022,Wijaya,Marhazif Ahmad,13,,normal,RSSSF
+200708-0022,Wijaya,Awangku Md Aleshah Fazen,47,,normal,RSSSF
+200708-0022,Wijaya,Awangku Md Aleshah Fazen,56,,normal,RSSSF
+200708-0022,Wijaya,Abdul Hafiz Hj Awang Ahmad,90,,normal,RSSSF
+200708-0022,Sengkurong,Muhd Fahmi Haj Masri,69,,penalti,RSSSF
+200708-0022,Sengkurong,Muhd Fahmi Haj Masri,83,,normal,RSSSF
+200708-0023,NBT,Fazri Jumat,47,,normal,RSSSF
+200708-0023,Majra United,Adi Said,90,2,normal,RSSSF
+200708-0024,MS ABDB,Md Sardillah Abdullah,23,,normal,RSSSF
+200708-0024,MS ABDB,Md Sardillah Abdullah,28,,normal,RSSSF
+200708-0024,MS ABDB,Khayrun Salleh,45,,normal,RSSSF
+200708-0024,MS ABDB,Budiman Jumat,83,,normal,RSSSF
+200708-0025,Wijaya,Marhazif Ahmad,41,,normal,RSSSF
+200708-0025,QAF,Riwandi Wahit,83,,normal,RSSSF
+200708-0025,QAF,Md Ali Iskandar Mustapha,85,,contra,RSSSF
+200708-0027,NBT,Afandi Yati,13,,penalti,RSSSF
+200708-0027,NBT,Zulkifli Hj Mohammad,74,,normal,RSSSF
+200708-0029,Jerudong,Jasni Nasri,43,,normal,RSSSF
+200708-0029,Jerudong,Dahlan Zainuddin,65,,normal,RSSSF
+200708-0030,MS ABDB,Budiman Jumat,67,,penalti,RSSSF
+200708-0030,MS ABDB,Md Amir Ajmal Md Tahir,77,,normal,RSSSF
+200708-0030,MS ABDB,Suhaime Hj Md Yussof,85,,normal,RSSSF
+200708-0030,Majra United,Adi Said,49,,normal,RSSSF
+200708-0031,Sengkurong,Muhd Fahmi Haji Masri,56,,normal,RSSSF
+200708-0031,QAF,Hamizan Aziz Sulaiman,2,,normal,RSSSF
+200708-0031,QAF,Hamizan Aziz Sulaiman,90,,normal,RSSSF
+200708-0031,QAF,Viban Bayong,4,,normal,RSSSF
+200708-0031,QAF,Riwandi Wahit,30,,normal,RSSSF
+200708-0031,QAF,Riwandi Wahit,35,,normal,RSSSF
+200708-0031,QAF,Sharul Sham Rizal Hj Awang,37,,normal,RSSSF
+200708-0031,QAF,Ito Dan,61,,normal,RSSSF
+200708-0031,QAF,Ito Dan,81,,normal,RSSSF
+200708-0031,QAF,Ito Dan,83,,normal,RSSSF
+200708-0032,Jerudong,Jasni Nasri,22,,normal,RSSSF
+200708-0032,Jerudong,Muhd Arif Ali Rahman,51,,normal,RSSSF
+200708-0032,Jerudong,Syamra Hj Zaini,67,,normal,RSSSF
+200708-0032,NBT,Afindi Yati Hj Tuah,83,,normal,RSSSF
+200708-0035,Wijaya,Zulkefly Duraman,85,,normal,RSSSF
+200708-0036,Sengkurong,Mazran Hj Jamin,7,,normal,RSSSF
+200708-0036,Sengkurong,Mazran Hj Jamin,47,,normal,RSSSF
+200708-0036,Sengkurong,Fahmi Hj Masri,90,1,normal,RSSSF
+200708-0040,Indera,Md Julremi Hj Zaini,3,,normal,RSSSF
+200708-0040,Indera,Md Saifuddin Hj Abd Razak,72,,penalti,RSSSF
+200708-0040,QAF,Ito Dan,21,,normal,RSSSF
+200708-0040,QAF,Adie Arsham,73,,normal,RSSSF
+200708-0040,QAF,Adie Arsham,90,,normal,RSSSF
+200708-0040,QAF,Viban Bayong,84,,normal,RSSSF
+200708-0041,MS ABDB,Md Roy Suhardi,40,,normal,RSSSF
+200708-0041,MS ABDB,Ak Mahalie Pg Hj Sulaiman,68,,normal,RSSSF
+200708-0042,Wijaya,Ak Md Aleshahfezan Pg Metali,11,,normal,RSSSF
+200708-0042,Wijaya,Marhazif Ahmad,20,,normal,RSSSF
+200708-0042,Wijaya,Masuri Hayat,34,,normal,RSSSF
+200708-0042,Wijaya,Jamrin Hj Johari,44,,normal,RSSSF
+200708-0042,Wijaya,Ak Md Aleshahfezan,73,,normal,RSSSF
+200708-0042,NBT,Md Azuan Hj Metassim,82,,normal,RSSSF
+200708-0045,NBT,Afindi Yati Hj Tuah,49,,normal,RSSSF
+200708-0045,NBT,Md Azuan Metassim,59,,normal,RSSSF
+200708-0045,Indera,Hassan Fadly,56,,contra,RSSSF
+200708-0045,Indera,Md Julremi Hj Zaini,82,,normal,RSSSF
+200708-0046,AH United,Hj Radiman Abd Rahman,17,,normal,RSSSF
+200708-0046,AH United,Hj Radiman Abd Rahman,71,,normal,RSSSF
+200708-0046,AH United,Hj Radiman Abd Rahman,73,,normal,RSSSF
+200708-0046,AH United,Hj Rosaidi Kamis,60,,normal,RSSSF
+200708-0046,Majra United,Ahmad Wafiy Muhd Murat,12,,normal,RSSSF
+200708-0046,Majra United,Razlan Jainal,64,,normal,RSSSF
+200708-0046,Majra United,Md Ikmal Hj Yunus,81,,normal,RSSSF
+200708-0047,MS ABDB,Md Sardillah Hj Abdullah,32,,normal,RSSSF
+200708-0047,MS ABDB,Suhaime Yussof,35,,normal,RSSSF
+200708-0047,MS ABDB,Suhaime Yussof,76,,normal,RSSSF
+200708-0047,MS ABDB,Md Khayrun Salleh,53,,normal,RSSSF
+200708-0047,MS ABDB,Md Khayrun Salleh,64,,normal,RSSSF
+200708-0048,March United,Md Khairul Annuar Suhaile,24,,normal,RSSSF
+200708-0048,Wijaya,Ahmad Mumtaz Johar,58,,contra,RSSSF
+200708-0048,Wijaya,Marhazif Ahmad,60,,normal,RSSSF
+200708-0048,Wijaya,Marhazif Ahmad,89,,normal,RSSSF
+200708-0048,Wijaya,Suny Mat Jerah,66,,penalti,RSSSF
+200708-0048,Wijaya,Jamrin Hj Johari,83,,normal,RSSSF
+200708-0049,QAF,Ak Md Kamarul Ariffin Pg Ramlee,10,,normal,RSSSF
+200708-0049,QAF,Viban Francis Bayong,40,,normal,RSSSF
+200708-0049,QAF,Hamizan Aziz,49,,normal,RSSSF
+200708-0050,Indera,Ak Md Zulfadli Pg Hj Tajuddin,46,,normal,RSSSF
+200708-0051,March United,Md Sharol Julaihe,90,,normal,RSSSF
+200708-0051,MS ABDB,Md Khayrun Salleh,10,,normal,RSSSF
+200708-0051,MS ABDB,Md Sardillah Hj Abdullah,27,,normal,RSSSF
+200708-0051,MS ABDB,Md Sardillah Hj Abdullah,36,,normal,RSSSF
+200708-0052,QAF,Viban Francis Bayong,71,,normal,RSSSF
+200708-0052,QAF,Viban Francis Bayong,86,,normal,RSSSF
+200708-0052,Majra United,Noor Raimi Syahremy Karim,61,,normal,RSSSF
+200708-0053,BSRC,Md Hilmie Mohd Noor Azmi,68,,normal,RSSSF
+200708-0053,BSRC,Md Hilmie Mohd Noor Azmi,78,,normal,RSSSF
+200708-0054,Wijaya,Saiful Azmi Hj Zaini,27,,normal,RSSSF
+200708-0054,Jerudong,Zulkefly Duraman,89,,normal,RSSSF
+200708-0055,Jerudong,Md Azwan Ali Rahman,4,,normal,RSSSF
+200708-0055,Jerudong,Md Azwan Ali Rahman,25,,normal,RSSSF
+200708-0055,Jerudong,Jasri Nasri,17,,normal,RSSSF
+200708-0055,Jerudong,Jasri Nasri,76,,normal,RSSSF
+200708-0055,Jerudong,Jasri Nasri,78,,normal,RSSSF
+200708-0055,Jerudong,Ed Ruse Shahlan Lamiah,23,,normal,RSSSF
+200708-0055,Jerudong,Ed Ruse Shahlan Lamiah,59,,normal,RSSSF
+200708-0055,Indera,Md Zulremi Hj Zaini,38,,normal,RSSSF
+200708-0055,Indera,Radzuan Hj Chuchu,42,,normal,RSSSF
+200708-0055,Indera,Ak Khairul Lizam Pg Hj Bungsu,81,,normal,RSSSF
+200708-0055,Indera,Ak Md Zulfadli Pg Hj Tajudin,82,,normal,RSSSF
+200708-0056,Indera,Ak Md Zulfadli,11,,normal,RSSSF
+200708-0056,Majra United,Ak Shahbudin,45,,normal,RSSSF
+200708-0056,Majra United,Md Hendra Azam,57,,normal,RSSSF
+200708-0056,Majra United,Ak Md Nurhikman,67,,normal,RSSSF
+200708-0056,Majra United,Abd Azim Abd Rahman,88,,normal,RSSSF
+200708-0057,Jerudong,Dahlan Zainuddin,27,,normal,RSSSF
+200708-0057,Jerudong,Jasri Nasri,35,,normal,RSSSF
+200708-0057,Jerudong,Md Arif Ali Rahman,66,,normal,RSSSF
+200708-0057,Jerudong,Sufri Mohaimin,67,,normal,RSSSF
+200708-0057,Sengkurong,Mazran Jamin,80,,penalti,RSSSF
+200708-0058,Wijaya,Marhazif Ahmad,12,,normal,RSSSF
+200708-0058,Wijaya,Ak Md Aleshahfezan Pg Metali,35,,normal,RSSSF
+200708-0058,Wijaya,Ak Md Aleshahfezan Pg Metali,66,,normal,RSSSF
+200708-0059,MS ABDB,Md Hirulazmi Jumat,15,,normal,RSSSF
+200708-0059,MS ABDB,Md Shaiful Aznee Zaini,66,,normal,RSSSF
+200708-0059,MS ABDB,Ak Jamaludin Pg Mashor,90,,normal,RSSSF
+200708-0061,Wijaya,Marhazif Ahmad,48,,penalti,RSSSF
+200708-0061,Jerudong,Jasni Nasri,18,,normal,RSSSF
+200708-0061,Jerudong,Jasni Nasri,81,,normal,RSSSF
+200708-0061,Jerudong,Jasni Nasri,84,,normal,RSSSF
+200708-0061,Jerudong,Sufri Muhaimin,21,,normal,RSSSF
+200708-0062,AH United,Radiman Abd Rahman,28,,normal,RSSSF
+200708-0062,AH United,Adi Masul Hj Sulaiman,75,,normal,RSSSF
+200708-0062,AH United,Md Helmi Zambin,90,,normal,RSSSF
+200708-0063,QAF,Hamizan Aziz Sulaiman,63,,normal,RSSSF
+200708-0063,QAF,Naasiruddeen Abd Wahab,64,,normal,RSSSF
+200708-0064,MS ABDB,Budiman Jumat,62,,normal,RSSSF
+200708-0064,MS ABDB,Budiman Jumat,64,,normal,RSSSF
+200708-0064,MS ABDB,Md Roy Suhardi,69,,normal,RSSSF
+200708-0064,MS ABDB,Md Roy Suhardi,75,,normal,RSSSF
+200708-0064,MS ABDB,Md Roy Suhardi,87,,penalti,RSSSF
+200708-0064,March United,Md Khairul Annuar Suhaile,47,,normal,RSSSF
+200708-0064,March United,Md Azril Ali,79,,normal,RSSSF
+200708-0066,Indera,Md Aimaduddin Hj Ibrahim,76,,normal,RSSSF
+200708-0067,Jerudong,Md Radzi Hj Tamat,11,,normal,RSSSF
+200708-0067,Jerudong,Md Radzi Hj Tamat,40,,normal,RSSSF
+200708-0067,Jerudong,Md Sofian Hj Lamudin,58,,normal,RSSSF
+200708-0067,AH United,Md Helmi Zambrin,35,,normal,RSSSF
+200708-0067,AH United,Md Helmi Zambrin,67,,normal,RSSSF
+200708-0068,NBT,Md Abu Bakar Mahari,4,,normal,RSSSF
+200708-0068,BSRC,Sahruddin Sahri,1,,normal,RSSSF
+200708-0068,BSRC,Mohd Haizul Rani,14,,normal,RSSSF
+200708-0069,Majra United,Md Ikmal Hakem Hj Md Yunos,61,,normal,RSSSF
+200708-0069,Majra United,Md Yusmin Hatta Md Yusop,68,,normal,RSSSF
+200708-0070,QAF,Ito Dan,21,,normal,RSSSF
+200708-0070,QAF,Ito Dan,24,,normal,RSSSF
+200708-0070,QAF,Adie Arsham Md Salleh,80,,normal,RSSSF
+200708-0070,QAF,Adie Arsham Md Salleh,90,,normal,RSSSF
+200708-0071,MS ABDB,Md Roy Suhardi Hanifah,15,,normal,RSSSF
+200708-0071,MS ABDB,Md Roy Suhardi Hanifah,54,,normal,RSSSF
+200708-0071,MS ABDB,Md Roy Suhardi Hanifah,63,,normal,RSSSF
+200708-0071,MS ABDB,Md Khayrun Salleh,27,,normal,RSSSF
+200708-0071,MS ABDB,Budiman Jumaat,90,,normal,RSSSF
+200708-0072,Majra United,Md Ikmal Hakem,24,,normal,RSSSF
+200708-0072,Majra United,Md Ikmal Hakem,70,,normal,RSSSF
+200708-0072,Majra United,Md Ikmal Hakem,74,,normal,RSSSF
+200708-0072,Majra United,Md Ikmal Hakem,80,,normal,RSSSF
+200708-0072,Majra United,Noor Raimi,87,,normal,RSSSF
+200708-0073,QAF,Adie Arsham Muhammad Salleh,5,,normal,RSSSF
+200708-0073,QAF,Adie Arsham Muhammad Salleh,12,,normal,RSSSF
+200708-0073,QAF,Ito Dan,53,,normal,RSSSF
+200708-0073,QAF,Md Hardyman Lamit,65,,normal,RSSSF
+200708-0073,QAF,Mardi Bujang,73,,normal,RSSSF
+200708-0073,Indera,Md Shahrin Zaini,9,,normal,RSSSF
+200708-0074,NBT,Md Najib Hj Tarif,66,,normal,RSSSF
+200708-0074,NBT,Md Abu Bakar Mahari,79,,normal,RSSSF
+200708-0074,Wijaya,Ak Md Aleshahfezan Pg Metali,90,,normal,RSSSF
+200708-0075,Sengkurong,Md Yusmin Hatta Md Yusop,30,,normal,RSSSF
+200708-0075,Sengkurong,Mohd Haidir Fadzillah Hj Noor Ismadi,50,,normal,RSSSF
+200708-0075,March United,Mohd Sufri Hj Md Yusoff,59,,normal,RSSSF
+200708-0075,March United,Md Khairul Annuar Suhailie,67,,normal,RSSSF
+200708-0075,March United,Md Khairul Annuar Suhailie,86,,normal,RSSSF
+200708-0076,Majra United,Adi Said,,,normal,RSSSF
+200708-0076,Majra United,Awangku Shahbudin Pg Hj Tejuddin,81,,normal,RSSSF
+200708-0076,Jerudong,Jasni Nasri,23,,normal,RSSSF
+200708-0077,Majra United,Md Jukren Hj Kalong,7,,normal,RSSSF
+200708-0077,Majra United,Md Jukren Hj Kalong,17,,normal,RSSSF
+200708-0077,Majra United,Md Jukren Hj Kalong,64,,normal,RSSSF
+200708-0077,Majra United,Md Jukren Hj Kalong,87,,normal,RSSSF
+200708-0077,Majra United,Zimi Hj Bakir,15,,normal,RSSSF
+200708-0077,Majra United,Noor Raimi Karim,71,,normal,RSSSF
+200708-0077,March United,Md Khairol Annuar Suhaile,27,,normal,RSSSF
+200708-0077,March United,Md Khairol Annuar Suhaile,51,,normal,RSSSF
+200708-0077,March United,Md Sharol Julaihe,35,,normal,RSSSF
+200708-0078,BSRC,Reneil Ruani,14,,normal,RSSSF
+200708-0078,Wijaya,Marhazif Ahmad,37,,normal,RSSSF
+200708-0078,Wijaya,Khalid Saab,54,,normal,RSSSF
+200708-0079,Wijaya,Norarifin Hj Abd Hamid,25,,contra,RSSSF
+200708-0079,Wijaya,Marhazif Ahmad,73,,normal,RSSSF
+200708-0079,Wijaya,Marhazif Ahmad,74,,normal,RSSSF
+200708-0079,Wijaya,Marhazif Ahmad,89,,normal,RSSSF
+200708-0079,March United,Rozaimi Petara,14,,normal,RSSSF
+200708-0079,March United,Johan Hj Zinin,59,,normal,RSSSF
+200708-0079,March United,Md Khairul Annuar Suhailie,69,,normal,RSSSF
+200708-0080,QAF,Hardi Bujang,2,,normal,RSSSF
+200708-0080,QAF,Adie Arsham Md Salleh,66,,normal,RSSSF
+200708-0080,QAF,Viban Francis Bayong,81,,normal,RSSSF
+200708-0081,Sengkurong,Sahmin Ahzmi,16,,normal,RSSSF
+200708-0081,Wijaya,Marhazif Ahmad,65,,normal,RSSSF
+200708-0081,Wijaya,Alif Zulkifli,84,,normal,RSSSF
+200708-0082,Indera,Jaslee Masri,42,,normal,RSSSF
+200708-0082,Indera,Jaslee Masri,69,,normal,RSSSF
+200708-0082,Jerudong,Radzi Tamat,14,,penalti,RSSSF
+200708-0082,Jerudong,Ak Juraimie Pg Hj Muamad,76,,normal,RSSSF
+200708-0083,QAF,Viban Francis Bayong,14,,normal,RSSSF
+200708-0083,QAF,Viban Francis Bayong,65,,normal,RSSSF
+200708-0083,QAF,Riwandi Wahit,18,,normal,RSSSF
+200708-0083,QAF,Hardi Bujang,23,,normal,RSSSF
+200708-0083,QAF,Hamizan Aziz Sulaiman,34,,normal,RSSSF
+200708-0083,NBT,Afindiyati Hj Tuah,36,,penalti,RSSSF
+200708-0084,BSRC,Md Amirul Zafrey Norshaney,55,,normal,RSSSF
+200708-0084,BSRC,Muhd Faris Yaya,90,,normal,RSSSF
+200708-0085,Indera,Md Saifiddin Hj Abd Razak,1,,normal,RSSSF
+200708-0085,Indera,Md Saifiddin Hj Abd Razak,90,,normal,RSSSF
+200708-0085,Indera,Md Aimaduddin Hj Ibrahim,10,,normal,RSSSF
+200708-0085,Indera,Md Arif Hj Zulkifli,21,,normal,RSSSF
+200708-0085,Indera,Md Arif Hj Zulkifli,53,,normal,RSSSF
+200708-0085,Indera,Ak Md Zulfadli Pg Hj Tajudin,71,,normal,RSSSF
+200708-0086,MS ABDB,Md Sardillah Hj Abdullah,34,,normal,RSSSF
+200708-0086,MS ABDB,Md Roy Suhardi Hanifah,47,,normal,RSSSF
+200708-0086,MS ABDB,Md Roy Suhardi Hanifah,54,,normal,RSSSF
+200708-0086,MS ABDB,Md Aliuddin Awg Hj Basar,70,,normal,RSSSF
+200708-0086,MS ABDB,Md Amizul Fadhilah,88,,normal,RSSSF
+200708-0086,MS ABDB,Md Safari Wahit,90,,normal,RSSSF
+200708-0087,QAF,Hamizan Aziz Sulaiman,5,,normal,RSSSF
+200708-0087,QAF,Riwandi Wahit,36,,normal,RSSSF
+200708-0087,QAF,Viban Francis Bayong,47,,normal,RSSSF
+200708-0087,QAF,Viban Francis Bayong,50,,normal,RSSSF
+200708-0087,QAF,Hardi Anak Bujang,,,normal,RSSSF
+200708-0087,QAF,Ito Dan,84,,penalti,RSSSF
+200708-0087,Jerudong,Jasni Nasri,68,,normal,RSSSF
+200708-0088,NBT,Afendi Hj Tuah,29,,normal,RSSSF
+200708-0088,AH United,Mohd Helmi Zambin,46,,normal,RSSSF
+200708-0089,Sengkurong,Md Ali Firdaus Ruslan,25,,normal,RSSSF
+200708-0090,Majra United,Zimi Hj Bakir,45,,normal,RSSSF
+200708-0090,NBT,Ak Mohd Asrin Pg Hj Mohamaddin,3,,normal,RSSSF
+200708-0090,NBT,Hassan Fadly,79,,normal,RSSSF
+200708-0091,QAF,Ito Dan,32,,normal,RSSSF
+200708-0091,QAF,Hardi Bujang,64,,normal,RSSSF
+200708-0091,QAF,Viban Francis Bayong,80,,normal,RSSSF
+200708-0091,QAF,Viban Francis Bayong,83,,normal,RSSSF
+200708-0092,Indera,Muis Sisa,53,,normal,RSSSF
+200708-0092,Indera,Jaslee Masri,62,,normal,RSSSF
+200708-0092,NBT,Sharin Momin,34,,normal,RSSSF
+200708-0092,NBT,Sharin Momin,85,,normal,RSSSF
+200708-0092,NBT,Fazri Jumat,76,,normal,RSSSF
+200708-0093,MS ABDB,Md Amizul Hanafiah,9,,normal,RSSSF
+200708-0093,MS ABDB,Md Khayrun Salleh,11,,normal,RSSSF
+200708-0093,MS ABDB,Md Sardillah Hj Abdullah,29,,normal,RSSSF
+200708-0093,MS ABDB,Md Sardillah Hj Abdullah,56,,normal,RSSSF
+200708-0093,MS ABDB,Md Sardillah Hj Abdullah,86,,normal,RSSSF
+200708-0093,MS ABDB,Budiman Jumat,59,,normal,RSSSF
+200708-0093,MS ABDB,Budiman Jumat,68,,normal,RSSSF
+200708-0093,MS ABDB,Budiman Jumat,70,,normal,RSSSF
+200708-0093,MS ABDB,Md Aliuddin Hj Basar,61,,normal,RSSSF
+200708-0093,MS ABDB,Md Amalul Said,81,,normal,RSSSF
+200708-0093,Sengkurong,Md Nazree Hj Bakir,15,,normal,RSSSF
+200708-0095,QAF,Ratano Hj Tuah,5,,normal,RSSSF
+200708-0095,QAF,Viban Francis Bayong,51,,normal,RSSSF
+200708-0095,QAF,Viban Francis Bayong,58,,penalti,RSSSF
+200708-0095,Wijaya,Marhazif Ahmad,6,,penalti,RSSSF
+200708-0096,Jerudong,Jasni Nasri,17,,normal,RSSSF
+200708-0096,Jerudong,Jasni Nasri,55,,normal,RSSSF
+200708-0096,Jerudong,Dahlan Zainuddin,63,,normal,RSSSF
+200708-0096,March United,Md Sahrol Julaihe,76,,normal,RSSSF
+200708-0097,MS ABDB,Budiman Jumat,6,,normal,RSSSF
+200708-0097,MS ABDB,Budiman Jumat,47,,normal,RSSSF
+200708-0097,AH United,Md Helmi Zambin,37,,normal,RSSSF
+200708-0098,NBT,Afindiyati Hj Tuah,31,,normal,RSSSF
+200708-0098,NBT,Md Najib Hj Tarip,45,,normal,RSSSF
+200708-0098,NBT,Ampuan Md Endy Azri,49,,normal,RSSSF
+200708-0098,NBT,Md Azuan Hj Metassim,75,,normal,RSSSF
+200708-0098,NBT,Sahrin Momin,88,,normal,RSSSF
+200708-0099,BSRC,Mohd Fariz,82,,normal,RSSSF
+200708-0100,QAF,Md Hardyman Abdul Lamit,,,normal,RSSSF
+200708-0100,QAF,Naasirudeen Abd Wahab,27,,normal,RSSSF
+200708-0100,QAF,Adie Arsham Muhammad Salleh,29,,normal,RSSSF
+200708-0100,QAF,Adie Arsham Muhammad Salleh,,,normal,RSSSF
+200708-0100,QAF,Ito Dan,45,,normal,RSSSF
+200708-0100,QAF,Ito Dan,81,,normal,RSSSF
+200708-0100,QAF,Mardi Bujang,80,,normal,RSSSF
+200708-0100,QAF,Mardi Bujang,86,,normal,RSSSF
+200708-0100,Sengkurong,Hj Md Khairul Sirajul Fikri,72,,penalti,RSSSF
+200708-0101,Majra United,Ampuan Nurul Azami Ampuan Hussin,,,normal,RSSSF
+200708-0101,MS ABDB,Md Khayrun Salleh,12,,normal,RSSSF
+200708-0101,MS ABDB,Md Roy Suhardi,32,,normal,RSSSF
+200708-0101,MS ABDB,Md Amalul Ariffin Said,,,normal,RSSSF
+200708-0101,MS ABDB,Budiman Jumat,81,,normal,RSSSF
+200708-0101,MS ABDB,Budiman Jumat,89,,normal,RSSSF
+200708-0102,NBT,Md Azuan Haji Metassim,24,,normal,RSSSF
+200708-0102,NBT,Ampuan Md Endy Azri,90,,normal,RSSSF
+200708-0103,AH United,Md Helmi Zambin,28,,normal,RSSSF
+200708-0103,AH United,Md Maududi Hilmi Kasmi,43,,normal,RSSSF
+200708-0103,AH United,Hj Rosaidi Hj Kamis,50,,normal,RSSSF
+200708-0103,AH United,Hj Rosaidi Hj Kamis,83,,normal,RSSSF
+200708-0103,March United,Md Mazazizi Mazlan,13,,normal,RSSSF
+200708-0103,March United,Md Sharol Julaihe,34,,normal,RSSSF
+200708-0103,March United,Md Azril Md Ali,38,,normal,RSSSF
+200708-0104,Wijaya,Ak Md Aleshahfezan Pg Metali,46,,normal,RSSSF
+200708-0104,Indera,Ak Md Zulfadli Pg Hj Tajudin,72,,normal,RSSSF
+200708-0106,NBT,Ak Asrin Pg Mohamaddin,14,,normal,RSSSF
+200708-0106,NBT,Fazrin Jumat,42,,normal,RSSSF
+200708-0106,NBT,Ak Md Ali Pg Masshor,85,,normal,RSSSF
+200708-0107,AH United,Md Maudidi Hilmi Kasmi,18,,normal,RSSSF
+200708-0107,AH United,Irwan Mohammad,51,,normal,RSSSF
+200708-0107,Sengkurong,Nurul Alesahnezan,39,,normal,RSSSF
+200708-0107,Sengkurong,Md Nazree Hj Bakir,60,,normal,RSSSF
+200708-0107,Sengkurong,Md Ali Firdaus Ruslan,70,,normal,RSSSF
+200708-0108,Majra United,Noor Raimi Karim,17,,normal,RSSSF
+200708-0108,Majra United,Md Ikmal Hakem Hj Md Yunos,78,,normal,RSSSF
+200708-0108,AH United,Md Helmi Zambin,12,,normal,RSSSF
+200708-0108,AH United,Md Helmi Zambin,35,,normal,RSSSF
+200708-0108,AH United,Hj Rosaidi Hj Kamis,55,,normal,RSSSF
+200708-0108,AH United,Irwan Mohammad,59,,normal,RSSSF
+200708-0110,MS ABDB,Md Khayrun Salleh,66,,normal,RSSSF
+200708-0110,MS ABDB,Suhaime Hj Md Yussof,87,,normal,RSSSF
+200708-0110,QAF,Hamizan Aziz Sulaiman,2,,normal,RSSSF
+200708-0110,QAF,Adie Arsham Muhammad Salleh,12,,normal,RSSSF
+200910-0001,Majra United,Noor Raimi Karim,74,,penalti,RSSSF
+200910-0001,Indera,Abdul Mu'iz Sisa,33,,normal,RSSSF
+200910-0001,Indera,Md Saifuddin Abdul Razak,41,,normal,RSSSF
+200910-0002,Jerudong,Esmendy Ibrahim,45,,normal,RSSSF
+200910-0002,Jerudong,Sufri Mohaimin,62,,normal,RSSSF
+200910-0003,Wijaya,Marhazif Ahad,35,,normal,RSSSF
+200910-0003,Wijaya,Jamrin Hj Johar,71,,normal,RSSSF
+200910-0003,Wijaya,Md Azmi Hamzah,81,,normal,RSSSF
+200910-0003,Wijaya,Zulazri Gapor,88,,normal,RSSSF
+200910-0003,AH United,Md Nazirul Nazreen,85,,normal,RSSSF
+200910-0004,AM Gunners,Edi Ruslan Abd Samad,49,,normal,RSSSF
+200910-0004,AM Gunners,Ak Anaqi Sufi Pg Omar,77,,normal,RSSSF
+200910-0004,Majra United,Mohd Mazizi Mazlan,81,,normal,RSSSF
+200910-0005,QAF,Viban Francis Bayong,15,,normal,RSSSF
+200910-0005,QAF,Viban Francis Bayong,51,,normal,RSSSF
+200910-0005,QAF,Viban Francis Bayong,78,,normal,RSSSF
+200910-0005,QAF,Md Mardi Mirza Bujang Abdullah,23,,normal,RSSSF
+200910-0005,QAF,Adie Arsham Muhd Salleh,61,,normal,RSSSF
+200910-0005,QAF,Md Hardyman Abdul Lamit,80,,normal,RSSSF
+200910-0005,QAF,Ak Md Kamarul Ariffin Pg Ramlee,90,,normal,RSSSF
+200910-0005,Wijaya,Khairul Fitri Abd Wahab,67,,normal,RSSSF
+200910-0006,MS ABDB,Md Sardillah Hj Abdullah,,,normal,RSSSF
+200910-0006,Jerudong,Md Enddy Suhardi,49,,normal,RSSSF
+200910-0007,NBT,Md Sufri Md Husin,16,,normal,RSSSF
+200910-0007,NBT,Md Sufri Md Husin,38,,normal,RSSSF
+200910-0007,NBT,Md Noorfuad,69,,normal,RSSSF
+200910-0008,QAF,Adie Arsham Muhd Salleh,25,,normal,RSSSF
+200910-0008,QAF,Adie Arsham Muhd Salleh,45,,normal,RSSSF
+200910-0008,QAF,Ak Md Kamarul Ariffin,57,,normal,RSSSF
+200910-0008,QAF,Md Hendra Azam,60,,normal,RSSSF
+200910-0008,QAF,Viban Francis Bayong,86,,normal,RSSSF
+200910-0009,AH United,Cicysuni Chong,46,,normal,RSSSF
+200910-0012,QAF,Adie Arsham Muhd Salleh,67,,normal,RSSSF
+200910-0012,QAF,Md Aqmal Hakeem Abd Hamid,87,,normal,RSSSF
+200910-0013,Wijaya,Jamrin Haji Johari,29,,normal,RSSSF
+200910-0013,AM Gunners,Edi Ruslan Abd Samad,44,,normal,RSSSF
+200910-0013,AM Gunners,Haji Zainuddin,80,,normal,RSSSF
+200910-0015,NBT,Haji Khairol Anwar Haji Md Yakub,31,,normal,RSSSF
+200910-0015,NBT,Ak Md Asrin Pengiran Haji Mohammad,,,normal,RSSSF
+200910-0015,Majra United,Md Faizal Mohammad,6,,normal,RSSSF
+200910-0015,Majra United,Md Faizal Mohammad,27,,normal,RSSSF
+200910-0015,Majra United,Md Faizal Mohammad,,,normal,RSSSF
+200910-0015,Majra United,Adi Said,58,,normal,RSSSF
+200910-0015,Majra United,Nordin Tujuh,63,,normal,RSSSF
+200910-0016,AM Gunners,Md Fahmi Masri,46,,normal,RSSSF
+200910-0017,MS ABDB,Md Sardillah Hj Abdullah,32,,normal,RSSSF
+200910-0017,MS ABDB,Md Sardillah Hj Abdullah,65,,normal,RSSSF
+200910-0017,MS ABDB,Md Amalul Arrifin Said,66,,normal,RSSSF
+200910-0017,MS ABDB,Md Roy Suhardy Hanifah,89,,normal,RSSSF
+200910-0018,Wijaya,Md Amirulizam Pungut,53,,normal,RSSSF
+200910-0018,Wijaya,Marhazif Ahad,60,,normal,RSSSF
+200910-0018,BSRC,Hj Alirani,81,,normal,RSSSF
+200910-0019,Indera,Khayrun Salleh,7,,normal,RSSSF
+200910-0019,Indera,Md Shah Johan Hj Shari,42,,normal,RSSSF
+200910-0019,AH United,Md Nazirul Nazreen Abdullah,62,,normal,RSSSF
+200910-0020,Jerudong,Enddy Soehardy Awang Sapar,31,,normal,RSSSF
+200910-0020,QAF,Viban Francis Bayong,27,,normal,RSSSF
+200910-0020,QAF,Viban Francis Bayong,90,2,normal,RSSSF
+200910-0022,MS ABDB,Ak Md Safri Pg Hj Othman,11,,normal,RSSSF
+200910-0022,MS ABDB,Ak Md Safri Pg Hj Othman,88,,normal,RSSSF
+200910-0022,MS ABDB,Md Isa Hj Bahar,12,,normal,RSSSF
+200910-0022,MS ABDB,Md Isa Hj Bahar,18,,normal,RSSSF
+200910-0022,MS ABDB,Md Sardillah Hj Abdullah,15,,normal,RSSSF
+200910-0022,MS ABDB,Md Baharin Hamidon,20,,normal,RSSSF
+200910-0022,MS ABDB,Ak Mahalie Pg Hj Sulaiman,40,,normal,RSSSF
+200910-0022,MS ABDB,Md Amalul Ariffin Shah Said,45,,normal,RSSSF
+200910-0022,MS ABDB,Abd Azizi Ali Rahman,47,,normal,RSSSF
+200910-0022,MS ABDB,Abd Azizi Ali Rahman,69,,normal,RSSSF
+200910-0022,MS ABDB,Zoolhilmi Hj Abd Razak,70,,normal,RSSSF
+200910-0023,QAF,Viban Francis Bayong,19,,normal,RSSSF
+200910-0023,QAF,Md Mardi Mirza Bujang Abdullah,46,,normal,RSSSF
+200910-0023,QAF,Hamizan Aziz,47,,normal,RSSSF
+200910-0023,QAF,Hamizan Aziz,73,,normal,RSSSF
+200910-0023,QAF,Md Aqmal Hakeem Abd Hamid,75,,normal,RSSSF
+200910-0023,QAF,Naasiruddeen Abd Wahab,90,,normal,RSSSF
+200910-0024,Jerudong,Enddy Soehardy Awang Sapar,43,,normal,RSSSF
+200910-0024,AM Gunners,Rosmini Kahar,,,normal,RSSSF
+200910-0024,AM Gunners,Fahmi Masri,8,,normal,RSSSF
+200910-0024,AM Gunners,Fahmi Masri,77,,normal,RSSSF
+200910-0024,AM Gunners,Ahmad Eimaduddin Haji Mahrub,44,,normal,RSSSF
+200910-0024,AM Gunners,Mohd Najib Tarif,,,normal,RSSSF
+200910-0025,Wijaya,Md Amirulizam Pungut,3,,normal,RSSSF
+200910-0025,Wijaya,Md Amirulizam Pungut,86,,normal,RSSSF
+200910-0025,Wijaya,Marhazif Ahad,10,,normal,RSSSF
+200910-0025,Wijaya,Marhazif Ahad,,,normal,RSSSF
+200910-0025,Wijaya,Ishak Haji Kabon,39,,normal,RSSSF
+200910-0025,Majra United,Md Faizal Mohammad,22,,normal,RSSSF
+200910-0025,Majra United,Md Faizal Mohammad,41,,normal,RSSSF
+200910-0025,Majra United,Noor Raimi Karim,42,,penalti,RSSSF
+200910-0026,AM Gunners,Edi Ruslan Haji Abdul Samad,17,,normal,RSSSF
+200910-0026,AM Gunners,Rosmini Kahar,34,,normal,RSSSF
+200910-0026,AM Gunners,Rosmini Kahar,60,,normal,RSSSF
+200910-0026,AM Gunners,Haji Zainuddin Kassim,54,,normal,RSSSF
+200910-0026,Indera,Mohd Khayrun Salleh,38,,normal,RSSSF
+200910-0026,Indera,Mohd Khayrun Salleh,44,,normal,RSSSF
+200910-0027,Majra United,Adi Said,46,,normal,RSSSF
+200910-0027,Majra United,Md Julremi Haji Zaini,62,,normal,RSSSF
+200910-0027,Majra United,Faizal Hashim,71,,normal,RSSSF
+200910-0027,Majra United,Abdul Azim,74,,normal,RSSSF
+200910-0027,Jerudong,Esmendy Ibrahim,75,,normal,RSSSF
+200910-0028,QAF,Ak Md Kamarul Ariffin Pg Ramlee,43,,normal,RSSSF
+200910-0028,QAF,Hamizan Aziz Sulaiman,71,,normal,RSSSF
+200910-0028,AH United,Mazran Hj Md Jamin,4,,normal,RSSSF
+200910-0029,MS ABDB,Saipul Rizal Abdullah,32,,normal,RSSSF
+200910-0029,MS ABDB,Md Amir Ajmal Md Tahir,62,,normal,RSSSF
+200910-0029,MS ABDB,Md Baharin Hamidon,92,,normal,RSSSF
+200910-0031,Jerudong,Hidayatur Rahim Aliuddin,14,,normal,RSSSF
+200910-0031,Jerudong,Hidayatur Rahim Aliuddin,79,,normal,RSSSF
+200910-0031,Jerudong,Syamra Haji Zaini,,,normal,RSSSF
+200910-0032,Wijaya,Ak Md Naqib,67,,normal,RSSSF
+200910-0032,Wijaya,Marhazif Ahad,81,,normal,RSSSF
+200910-0032,NBT,Sahrin Momin,44,,normal,RSSSF
+200910-0032,NBT,Hj Khairol Yakub,83,,normal,RSSSF
+200910-0033,Majra United,Md Julremi Haji Zaini,2,,normal,RSSSF
+200910-0033,Majra United,Md Julremi Haji Zaini,56,,normal,RSSSF
+200910-0033,Majra United,Adi Said,10,,normal,RSSSF
+200910-0033,Majra United,Noor Raimi,34,,normal,RSSSF
+200910-0033,Majra United,Dannie Hendra,65,,normal,RSSSF
+200910-0033,Majra United,Md Faizal Mohd,90,,normal,RSSSF
+200910-0033,BSRC,Hj Awg Alirani,11,,normal,RSSSF
+200910-0033,BSRC,Hj Awg Alirani,16,,normal,RSSSF
+200910-0033,BSRC,Syazwi Mohd,50,,normal,RSSSF
+200910-0034,QAF,Viban Francis Bayong,65,,normal,RSSSF
+200910-0034,MS ABDB,Md Hazreen PDP Hj Masri,62,,normal,RSSSF
+200910-0036,Indera,Ak Md Zulfadli Pg Hj Tajudin,10,,normal,RSSSF
+200910-0036,QAF,Md Hendra Azam,59,,normal,RSSSF
+200910-0036,QAF,Adie Arsham Muhd Salleh,69,,normal,RSSSF
+200910-0036,QAF,Mardi Bujang,90,,penalti,RSSSF
+200910-0037,AM Gunners,Md Nazlee PD Hj Jaafar,,,normal,RSSSF
+200910-0037,AM Gunners,Md Nazlee PD Hj Jaafar,,,normal,RSSSF
+200910-0037,AM Gunners,Reduan Petara,,,normal,RSSSF
+200910-0037,AM Gunners,Md Najib Tarif,,,normal,RSSSF
+200910-0039,MS ABDB,Jaringan Awangku Md Safri,68,,normal,RSSSF
+200910-0039,MS ABDB,Md Sardillah,75,,normal,RSSSF
+200910-0041,QAF,Adie Arsham Muhd Salleh,45,1,normal,RSSSF
+200910-0041,QAF,Viban Francis Bayong,69,,penalti,RSSSF
+200910-0041,QAF,Viban Francis Bayong,75,,normal,RSSSF
+200910-0041,Majra United,Mohamad Faizal Mohammad,38,,normal,RSSSF
+200910-0041,Majra United,Mohamad Faizal Mohammad,56,,normal,RSSSF
+200910-0042,MS ABDB,Md Isa Hj Bahar,15,,penalti,RSSSF
+200910-0042,MS ABDB,Md Roy Suhardi Hanifah,85,,normal,RSSSF
+200910-0043,Wijaya,Zulazri Gapor,87,,normal,RSSSF
+200910-0043,Indera,Md Shahrin Zaini,23,,penalti,RSSSF
+200910-0043,Indera,Jaslee Nasri,46,,normal,RSSSF
+200910-0043,Indera,Abd Muiz Sisa,60,,normal,RSSSF
+200910-0043,Indera,Md Khayrun Salleh,90,,normal,RSSSF
+200910-0044,AH United,Khalil Saab,31,,normal,RSSSF
+200910-0044,AH United,Ak Asrul Asydnee Pg Sahdon,62,,penalti,RSSSF
+200910-0044,AH United,Hazimah Hj Abd Halim,78,,normal,RSSSF
+200910-0044,NBT,Md Nazirul Hadi Hj Marsal,5,,normal,RSSSF
+200910-0044,NBT,Md Safwan Hj Md Safri,70,,normal,RSSSF
+200910-0046,Majra United,Md Julremi Zaini,24,,normal,RSSSF
+200910-0046,Majra United,Md Julremi Zaini,77,,normal,RSSSF
+200910-0047,AM Gunners,Ak Anaqi Sufi Pg Omar,5,,normal,RSSSF
+200910-0047,AM Gunners,Ak Anaqi Sufi Pg Omar,67,,normal,RSSSF
+200910-0047,QAF,Hamizan Aziz Sulaiman,89,,normal,RSSSF
+200910-0047,QAF,Viban Francis Bayong,90,4,normal,RSSSF
+200910-0048,NBT,Md Nor Akmal Hayat Ahmad,70,,normal,RSSSF
+200910-0048,Jerudong,Md Azwan Ali Rahman,17,,normal,RSSSF
+200910-0048,Jerudong,Md Azwan Ali Rahman,36,,normal,RSSSF
+200910-0048,Jerudong,Md Esmendy Brahim,64,,normal,RSSSF
+200910-0048,Jerudong,Md Asrul Kubu,81,,normal,RSSSF
+200910-0050,AH United,Khalil Saab,11,,normal,RSSSF
+200910-0050,AH United,Md Nazirul Nazreen Abdullah,13,,normal,RSSSF
+200910-0050,AH United,Md Nazirul Nazreen Abdullah,45,,normal,RSSSF
+200910-0050,AH United,Md Nazirul Nazreen Abdullah,70,,normal,RSSSF
+200910-0050,AH United,Muhd Maududi Hilmi Kasmi,,,penalti,RSSSF
+200910-0050,AH United,Muhd Maududi Hilmi Kasmi,29,,normal,RSSSF
+200910-0050,AH United,Muhd Maududi Hilmi Kasmi,85,,normal,RSSSF
+200910-0050,Wijaya,Md Amirulizam Pungut,12,,normal,RSSSF
+200910-0050,Wijaya,Gokul Samsher Limbu,37,,normal,RSSSF
+200910-0052,AM Gunners,Edi Ruslan,53,,normal,RSSSF
+200910-0052,AM Gunners,Ak Anaqi Sufi Pg Omar,56,,normal,RSSSF
+200910-0052,MS ABDB,Rosmin Hj Mohd Kamis,35,,penalti,RSSSF
+200910-0053,Jerudong,Mohammad Esmendy,31,,normal,RSSSF
+200910-0053,Jerudong,Mohammad Esmendy,33,,normal,RSSSF
+200910-0053,Jerudong,Mohammad Esmendy,46,,normal,RSSSF
+200910-0053,Jerudong,Mohd Azwan Ali Rahman,62,,normal,RSSSF
+200910-0053,Jerudong,Sufri Mohaimin,79,,normal,RSSSF
+200910-0053,BSRC,Reneil Ruani,14,,normal,RSSSF
+200910-0053,BSRC,Reneil Ruani,15,,normal,RSSSF
+200910-0054,Indera,Abdul Al-Wardi Abd Hamid,46,,normal,RSSSF
+200910-0055,NBT,Ak Asrin Pg Hj Mohammaddin,46,,normal,RSSSF
+200910-0055,AH United,Ak Asrul Asydnee Pg Sahdon,9,,penalti,RSSSF
+200910-0055,AH United,Md Nazirul Nazreen Abdullah,13,,normal,RSSSF
+200910-0055,AH United,Md Nazirul Nazreen Abdullah,51,,normal,RSSSF
+200910-0055,AH United,Muhd Maududi Hilmi Kasmi,70,,normal,RSSSF
+200910-0056,Majra United,Mohamad Faizal Mohammad,37,,normal,RSSSF
+200910-0056,AM Gunners,Reduan Petara,38,,normal,RSSSF
+200910-0056,AM Gunners,Reduan Petara,,,normal,RSSSF
+200910-0056,AM Gunners,Md Nadzrin Abdullah,67,,normal,RSSSF
+200910-0056,AM Gunners,Md Nadzrin Abdullah,77,,normal,RSSSF
+200910-0058,QAF,Md Aqmal Hakeem,15,,normal,RSSSF
+200910-0060,AH United,Hairoddin Abdullah,28,,normal,RSSSF
+200910-0060,AH United,Md Azril Md Ali,34,,normal,RSSSF
+200910-0060,AH United,Md Nazirul Nazreen Abdullah,38,,normal,RSSSF
+200910-0060,AH United,Ahmad Mumtaz,80,,normal,RSSSF
+200910-0060,BSRC,Ak Md Sallehuddin Pg Hj Idris,62,,normal,RSSSF
+200910-0060,BSRC,Md Ezhar Sarbini,,,normal,RSSSF
+200910-0061,AM Gunners,Reduan Petara,33,,normal,RSSSF
+200910-0061,AM Gunners,Nicolas Klien,60,,normal,RSSSF
+200910-0061,AM Gunners,Edi Ruslan,64,,normal,RSSSF
+200910-0061,AM Gunners,Jasriman Johari,79,,normal,RSSSF
+200910-0061,Wijaya,Reduan Petara,,,contra,RSSSF
+200910-0062,Jerudong,Mohd Azwan Ali Rahman,37,,normal,RSSSF
+200910-0062,AH United,Md Nazirul Nazreen,34,,normal,RSSSF
+200910-0063,QAF,Viban Francis Bayong,10,,penalti,RSSSF
+200910-0063,QAF,Viban Francis Bayong,31,,normal,RSSSF
+200910-0063,QAF,Viban Francis Bayong,60,,normal,RSSSF
+200910-0063,QAF,Hardi Bujang,30,,normal,RSSSF
+200910-0063,QAF,Hardi Bujang,55,,normal,RSSSF
+200910-0063,QAF,Hardi Bujang,87,,normal,RSSSF
+200910-0063,QAF,Riwandi Wahit,,,normal,RSSSF
+200910-0063,QAF,Riwandi Wahit,44,,normal,RSSSF
+200910-0063,QAF,Mardi Bujang,,,normal,RSSSF
+200910-0063,QAF,Ratano Tuah,,,normal,RSSSF
+200910-0064,MS ABDB,Safari Wahit,31,,normal,RSSSF
+200910-0064,MS ABDB,Safari Wahit,41,,normal,RSSSF
+200910-0064,Indera,Azwan Salleh,52,,normal,RSSSF
+200910-0065,Majra United,Md Julremi Hj Zaini,37,,penalti,RSSSF
+200910-0065,Majra United,Adi Said,52,,normal,RSSSF
+200910-0065,Majra United,Mohd Faizal Mohd Zimi Hj Bakir,90,,normal,RSSSF
+200910-0066,QAF,Viban Francis Bayong,45,,normal,RSSSF
+200910-0067,Jerudong,Azwan Ali Rahman,,,normal,RSSSF
+200910-0067,Jerudong,Azwan Ali Rahman,,,normal,RSSSF
+200910-0067,Jerudong,Azwan Ali Rahman,,,normal,RSSSF
+200910-0067,Jerudong,Md Radzi,,,normal,RSSSF
+200910-0068,MS ABDB,Md Amir Ajmal,,,normal,RSSSF
+200910-0068,MS ABDB,Md Sardillah,,,normal,RSSSF
+200910-0068,MS ABDB,Md Roy Suhardy,,,normal,RSSSF
+200910-0068,MS ABDB,Abd Azizi Ali Rahman,,,normal,RSSSF
+200910-0068,MS ABDB,Rosmin Hj Kami,,,normal,RSSSF
+200910-0068,NBT,Md Safwan,60,,normal,RSSSF
+200910-0069,AH United,Hazimah Hj Abd Halim,41,,normal,RSSSF
+200910-0069,Majra United,Adi Said,16,,normal,RSSSF
+200910-0069,Majra United,Adi Said,60,,normal,RSSSF
+200910-0069,Majra United,Md Faizal Mohammad,45,,normal,RSSSF
+200910-0069,Majra United,Md Faizal Mohammad,48,,normal,RSSSF
+200910-0069,Majra United,Abd Azim Abd Rahman,85,,normal,RSSSF
+200910-0070,NBT,Ak Md Aleshahnezan Pg Metali,23,,normal,RSSSF
+200910-0070,AM Gunners,Rosmini Kahar,37,,normal,RSSSF
+200910-0070,AM Gunners,Hj Md Subhi Abdillah Hj Bakir,51,,normal,RSSSF
+200910-0070,AM Gunners,Hj Md Subhi Abdillah Hj Bakir,60,,normal,RSSSF
+200910-0070,AM Gunners,Md Nazlee,76,,normal,RSSSF
+200910-0070,AM Gunners,Md Najib Hj Tarif,83,,normal,RSSSF
+200910-0070,AM Gunners,Reduan Petara,90,,normal,RSSSF
+200910-0071,MS ABDB,Mohd Safari Wahit,38,,normal,RSSSF
+200910-0071,MS ABDB,Ak Md Safri Pg Hj Othman,80,,normal,RSSSF
+200910-0072,QAF,Ak Md Kamarul,,,normal,RSSSF
+200910-0072,QAF,Hamizan Aziz,,,normal,RSSSF
+200910-0072,QAF,Viban Francis Bayong,90,,normal,RSSSF
+200910-0072,Jerudong,Faizul Jefry,,,normal,RSSSF
+200910-0072,Jerudong,Sufri Mohaimin,,,normal,RSSSF
+200910-0073,BSRC,Reneil Ruani,72,,normal,RSSSF
+200910-0073,Wijaya,Ak Muhd Naqib Pg Timbang,50,,normal,RSSSF
+200910-0073,Wijaya,Zulkefly Duraman,77,,normal,RSSSF
+200910-0074,Indera,Sahrin Zaini,40,,normal,RSSSF
+200910-0074,Indera,Sairol Hj Sahri,,,penalti,RSSSF
+200910-0075,AM Gunners,Rosmini Kahar,83,,normal,RSSSF
+200910-0075,Jerudong,Md Radzi Tamat,45,2,penalti,RSSSF
+200910-0076,QAF,Hardi Bujang,,,normal,RSSSF
+200910-0076,QAF,Hardi Bujang,41,,normal,RSSSF
+200910-0076,QAF,Hardi Bujang,,,normal,RSSSF
+200910-0076,QAF,Md Hendra Azam Md Idris,47,,normal,RSSSF
+200910-0076,QAF,Ak Md Kamarul Ariffin Pg Ramlee,49,,normal,RSSSF
+200910-0076,QAF,Md Hardyman Abdul Lamit,55,,normal,RSSSF
+200910-0076,NBT,Md Hafizul Hayat Awg Sabtu,76,,normal,RSSSF
+200910-0077,Majra United,Md Faizal,63,,normal,RSSSF
+200910-0077,Majra United,Ahmad Hafiz,90,,normal,RSSSF
+200910-0077,Wijaya,Zulkefly Duraman,25,,normal,RSSSF
+200910-0078,MS ABDB,Suhaime Hj Md Yussof,15,,normal,RSSSF
+200910-0078,MS ABDB,Ak Md Safri Pg Hj Othman,21,,normal,RSSSF
+200910-0078,MS ABDB,Ak Md Safri Pg Hj Othman,63,,normal,RSSSF
+200910-0078,MS ABDB,Md Isa Hj Bahar,33,,normal,RSSSF
+200910-0078,MS ABDB,Safari Wahit,48,,normal,RSSSF
+200910-0078,MS ABDB,Budiman Jumat,68,,normal,RSSSF
+200910-0078,MS ABDB,Budiman Jumat,79,,normal,RSSSF
+200910-0079,Indera,Abd Aziz Tamit,54,,normal,RSSSF
+200910-0080,BSRC,Ak Md Syazwan Pg Yussof,53,,normal,RSSSF
+200910-0080,AM Gunners,Fairuz Jumit,3,,normal,RSSSF
+200910-0080,AM Gunners,Md Nadzrin,12,,normal,RSSSF
+200910-0080,AM Gunners,Md Nadzrin,89,,normal,RSSSF
+200910-0080,AM Gunners,Hj Muhd Subhi Abdillah Hj Bakir,56,,normal,RSSSF
+200910-0080,AM Gunners,Md Ikmal Hakim Hj Md Yunos,84,,normal,RSSSF
+200910-0081,Indera,Sairol Hj Sahari,84,,penalti,RSSSF
+200910-0081,AM Gunners,Md Nazlee Pehin Dato Hj Jaafar,62,,normal,RSSSF
+200910-0083,QAF,Viban Francis Bayong,34,,normal,RSSSF
+200910-0083,QAF,Viban Francis Bayong,61,,normal,RSSSF
+200910-0084,Wijaya,Ak Khairul Lizam,60,,normal,RSSSF
+200910-0084,MS ABDB,Md Amir Ajmal,,,normal,RSSSF
+200910-0084,MS ABDB,Md Amir Ajmal,,,normal,RSSSF
+200910-0084,MS ABDB,Zoolhilmi,,,normal,RSSSF
+200910-0084,MS ABDB,Rosmin Hj Md Kamis,,,normal,RSSSF
+200910-0086,Jerudong,Mohd Azwan Ali Rahman,4,,normal,RSSSF
+200910-0086,Jerudong,Hidayatur Rahim Aliuddin,77,,normal,RSSSF
+200910-0086,Jerudong,Sufri Mohaimin,80,,normal,RSSSF
+200910-0086,Indera,Abdul Aziz Tamit,55,,normal,RSSSF
+200910-0086,Indera,Md Helmi Zambin,69,,normal,RSSSF
+200910-0087,BSRC,Ak Md Syazwan,,,normal,RSSSF
+200910-0087,BSRC,Khairol Ridwan,,,normal,RSSSF
+200910-0087,Majra United,Md Faizal,67,,normal,RSSSF
+200910-0088,AM Gunners,Rosmini Kahar,34,,normal,RSSSF
+200910-0088,AM Gunners,Hj Md Subhi Abdillah Hj Bakir,,,normal,RSSSF
+200910-0088,AM Gunners,Hj Md Subhi Abdillah Hj Bakir,64,,normal,RSSSF
+200910-0088,AM Gunners,Ahmad Eimanuddin Hj Mahrub,47,,normal,RSSSF
+200910-0088,AM Gunners,Md Nazri Hj Hassan,88,,normal,RSSSF
+200910-0088,AM Gunners,Md Najib Hj Tarif,90,1,normal,RSSSF
+200910-0089,MS ABDB,Md Isa Hj Bahar,29,,normal,RSSSF
+200910-0089,MS ABDB,Rosmin Hj Md Khamis,34,,normal,RSSSF
+200910-0089,MS ABDB,Rosmin Hj Md Khamis,68,,normal,RSSSF
+200910-0089,QAF,Vivan Francis Bayong,,,normal,RSSSF
+200910-0090,NBT,Md Sufri Md Hussin,6,,normal,RSSSF
+200910-0090,NBT,Md Sufri Md Hussin,76,,normal,RSSSF
+200910-0090,NBT,Md Nazirul Azim Md Redzuan,22,,normal,RSSSF
+200910-0090,NBT,Md Suhardi Md Amin,90,,normal,RSSSF
+200910-0090,BSRC,Md Ezhar Sarbini,29,,normal,RSSSF
+200910-0090,BSRC,Md Fakhrullah Hj Md Azanie,80,,penalti,RSSSF

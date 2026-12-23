@@ -1,0 +1,16 @@
+{
+ "slug": "bru-1",
+ "nome": "Campeonato Bruneano",
+ "nome_curto": "Bruneano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BRU",
+ "pais_nome": "Brunei",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Bruneano",
+ "menu_painel": "Brunei · 1ª divisão",
+ "do_painel": "do Campeonato Bruneano",
+ "o_painel": "o Campeonato Bruneano",
+ "observacao": "o playoff entre os campeões dos 4 distritos (1984 a 1993, só o campeão), a B-League e a Premier League (2002 a 2011) e a Brunei Super League (2012/13 em diante); 2011, 2020 e 2021 abandonadas, sem campeão"
+}
