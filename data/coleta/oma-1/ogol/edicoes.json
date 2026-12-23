@@ -1,0 +1,394 @@
+[
+{
+"id": 92313,
+"nome": "ofa-oman-league-1994-95",
+"rotulo": "1994/95",
+"jogos": 1,
+"primeira": "1995-05-20",
+"ultima": "1995-05-20"
+},
+{
+"id": 92315,
+"nome": "liga-oma-2014-15",
+"rotulo": "2014/15",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92316,
+"nome": "liga-oma-2013-14",
+"rotulo": "2013/14",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92317,
+"nome": "liga-oma-2012-13",
+"rotulo": "2012/13",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92318,
+"nome": "liga-oma-2011-12",
+"rotulo": "2011/12",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92319,
+"nome": "liga-oma-2010-11",
+"rotulo": "2010/11",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92320,
+"nome": "liga-oma-2009-10",
+"rotulo": "2009/10",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92321,
+"nome": "liga-oma-2008-09",
+"rotulo": "2008/09",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92322,
+"nome": "liga-oma-2007-08",
+"rotulo": "2007/08",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92323,
+"nome": "liga-oma-2006-07",
+"rotulo": "2006/07",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92324,
+"nome": "liga-oma-2005-06",
+"rotulo": "2005/06",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92325,
+"nome": "liga-oma-2004-05",
+"rotulo": "2004/05",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92326,
+"nome": "liga-oma-2003-04",
+"rotulo": "2003/04",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92327,
+"nome": "liga-oma-2002-03",
+"rotulo": "2002/03",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92328,
+"nome": "liga-oma-2001-02",
+"rotulo": "2001/02",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92329,
+"nome": "liga-oma-2000-01",
+"rotulo": "2000/01",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92330,
+"nome": "liga-oma-1999-00",
+"rotulo": "1999/00",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92331,
+"nome": "liga-oma-1998-99",
+"rotulo": "1998/99",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92332,
+"nome": "liga-oma-1997-98",
+"rotulo": "1997/98",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92333,
+"nome": "liga-oma-1996-97",
+"rotulo": "1996/97",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92334,
+"nome": "liga-oma-1993-94",
+"rotulo": "1993/94",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92335,
+"nome": "liga-oma-1992-93",
+"rotulo": "1992/93",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92336,
+"nome": "liga-oma-1991-92",
+"rotulo": "1991/92",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92337,
+"nome": "liga-oma-1990-91",
+"rotulo": "1990/91",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92338,
+"nome": "liga-oma-1989-90",
+"rotulo": "1989/90",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92339,
+"nome": "liga-oma-1988-89",
+"rotulo": "1988/89",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92340,
+"nome": "liga-oma-1987-88",
+"rotulo": "1987/88",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92341,
+"nome": "liga-oma-1986-87",
+"rotulo": "1986/87",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92342,
+"nome": "liga-oma-1985-86",
+"rotulo": "1985/86",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92343,
+"nome": "liga-oma-1984-85",
+"rotulo": "1984/85",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92344,
+"nome": "liga-oma-1983-84",
+"rotulo": "1983/84",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92345,
+"nome": "liga-oma-1982-83",
+"rotulo": "1982/83",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92346,
+"nome": "liga-oma-1981-82",
+"rotulo": "1981/82",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92347,
+"nome": "liga-oma-1980-81",
+"rotulo": "1980/81",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92348,
+"nome": "liga-oma-1979-80",
+"rotulo": "1979/80",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92349,
+"nome": "liga-oma-1978-79",
+"rotulo": "1978/79",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92350,
+"nome": "liga-oma-1977-78",
+"rotulo": "1977/78",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92351,
+"nome": "liga-oma-1976-77",
+"rotulo": "1976/77",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 97210,
+"nome": "liga-oma-2015-16",
+"rotulo": "2015/16",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 99200,
+"nome": "liga-oma-2016-17",
+"rotulo": "2016/17",
+"jogos": 182,
+"primeira": "2016-09-17",
+"ultima": "2017-05-19"
+},
+{
+"id": 125176,
+"nome": "ofa-oman-mobile-league-2017-18",
+"rotulo": "2017/18",
+"jogos": 182,
+"primeira": "2017-09-13",
+"ultima": "2018-06-03"
+},
+{
+"id": 129039,
+"nome": "ofa-oman-mobile-league-2018-19",
+"rotulo": "2018/19",
+"jogos": 90,
+"primeira": "2018-08-17",
+"ultima": "2019-02-16"
+},
+{
+"id": 150041,
+"nome": "ofa-oman-mobile-league-2019-20",
+"rotulo": "2019/20",
+"jogos": 182,
+"primeira": "2019-09-14",
+"ultima": "2020-11-01"
+},
+{
+"id": 150042,
+"nome": "ofa-oman-mobile-league-2020-21",
+"rotulo": "2020/21",
+"jogos": 84,
+"primeira": "2020-12-17",
+"ultima": "2021-04-08"
+},
+{
+"id": 159577,
+"nome": "ofa-oman-mobile-league-2021-22",
+"rotulo": "2021/22",
+"jogos": 182,
+"primeira": "2021-10-16",
+"ultima": "2022-05-14"
+},
+{
+"id": 166834,
+"nome": "ofa-oman-mobile-league-2022-23",
+"rotulo": "2022/23",
+"jogos": 182,
+"primeira": "2022-08-18",
+"ultima": "2023-05-23"
+},
+{
+"id": 177583,
+"nome": "ofa-oman-mobile-league-2023-24",
+"rotulo": "2023/24",
+"jogos": 132,
+"primeira": "2023-08-17",
+"ultima": "2024-05-24"
+},
+{
+"id": 188547,
+"nome": "ofa-oman-mobile-league-2024-25",
+"rotulo": "2024/25",
+"jogos": 132,
+"primeira": "2024-08-15",
+"ultima": "2025-05-08"
+},
+{
+"id": 203360,
+"nome": "ofa-oman-mobile-league-2025-26",
+"rotulo": "2025/26",
+"jogos": 182,
+"primeira": "2025-08-16",
+"ultima": "2026-05-23"
+}
+]

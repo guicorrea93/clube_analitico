@@ -1,0 +1,718 @@
+[
+{
+"temporada": "1975/76",
+"difs": [],
+"obs": [
+"a lista da RSSSF dá este título ao Fanja (\"Fanja defeated Rowi 4-0 to claim the title\"); a Wikipédia e o ogol não têm esta edição (começam em 1976/77, o ano de fundação da liga) e contam um título a menos para o Fanja (9 na Wikipédia, 10 na RSSSF)",
+"primeira temporada da lista da RSSSF: só a decisão do título (\"Fanja defeated Rowi 4-0 to claim the title\"), sem a data; a Wikipédia e o ogol começam em 1976/77"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "decisão do título em jogo único (só o jogo)"
+},
+{
+"temporada": "1976/77",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1977/78",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1978/79",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1979/80",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1980/81",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1981/82",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1982/83",
+"difs": [],
+"obs": [
+"vice: Al-Nasr de Salalah (nota da lista da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1983/84",
+"difs": [],
+"obs": [
+"a RSSSF só tem a ordem final (\"Final Ranking\", 11 clubes), sem os números; a Wikipédia lista 12 clubes (com o Muttrah), também sem os números"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 11 clubes (só a ordem final, sem os números)"
+},
+{
+"temporada": "1984/85",
+"difs": [],
+"obs": [
+"vice: Al-Nasr de Salalah (nota da lista da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1985/86",
+"difs": [],
+"obs": [
+"\"Super League\": dois grupos de 5 (ida e volta) e o grupo do título com os dois primeiros de cada um (turno único); a RSSSF só tem as tabelas",
+"classificação: o grupo do título, depois a primeira fase, pela posição no grupo e pelos pontos; os números somam as tabelas das duas fases"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "primeira fase (2 grupos), grupo do título (sem jogos: só as tabelas)"
+},
+{
+"temporada": "1986/87",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1987/88",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1988/89",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1989/90",
+"difs": [],
+"obs": [
+"vice: Al-Nasr de Salalah (nota da lista da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1990/91",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1991/92",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1992/93",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1993/94",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1994/95",
+"difs": [],
+"obs": [
+"a RSSSF só tem os dois primeiros (Sur e Al-Seeb, 58 pontos em 26 jogos) e o desempate do título (Sur 2-1 Al-Seeb, a data do ogol)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos (só os 2 primeiros, com os jogos e os pontos), com desempate do título"
+},
+{
+"temporada": "1995/96",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1996/97",
+"difs": [],
+"obs": [
+"a RSSSF tem a tabela final e só 4 rodadas (12, 18, 19 e 22); a nota da tabela: \"goal difference incorrect\"",
+"a RSSSF avisa que o saldo de gols da tabela está errado (\"Note: goal difference incorrect\": 317 gols pró e 310 contra); sem outra fonte, ficam os números dela; os 24 jogos das 4 rodadas não bastam para conferir"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+},
+{
+"temporada": "1997/98",
+"difs": [
+"tabela RSSSF x Wikipédia, Al-Oruba de Sur: 16 9-6-3 25-20 x 16 9-6-1 25-20"
+],
+"obs": [
+"a linha do Al-Oruba na RSSSF (16 jogos, 9-6-3, 25-20, 27 pontos) não fecha (9-6-3 são 18 jogos e 33 pontos); a Wikipédia dá 9-6-1; 6-9-1 fecharia os 16 jogos e os 27 pontos (a ordem da tabela, 3º atrás do Sur com 28), mas a tabela inteira também não fecha (59 a 62 vitórias para 56 a 58 derrotas, 249 gols pró e 247 contra): ficam os números da RSSSF, sem o ajuste de pontos (SEM_AJUSTE)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1998/99",
+"difs": [],
+"obs": [
+"Al-Nasr e Al-Suwaiq empatados em 2º (27 pontos): desempate do 2º lugar (Al-Nasr 2-1 Al-Suwaiq)",
+"3 par(es) com o mesmo mando nos dois jogos (Al-Nasr de Salalah x Oman Club; Al-Suwaiq x Al-Seeb; Dhofar x Al-Ittihad de Salalah): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes, com desempate do 2º lugar"
+},
+{
+"temporada": "1999/00",
+"difs": [],
+"obs": [
+"a 14ª rodada é \"[Mar 10-13]\": os jogos dela ficam em 10/03/2000, o primeiro dia; o Al-Nasr e o Sohar aparecem com dois jogos nesse dia (o Al-Nasr 3-1 Sohar da 10ª rodada, adiado para 10/03, e os da 14ª, jogados entre 10 e 13/03)",
+"5 par(es) com o mesmo mando nos dois jogos (Al-Nasr de Salalah x Fanja; Al-Oruba de Sur x Muscat; Fanja x Al-Seeb; Sohar x Al-Suwaiq; Sur x Muscat): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2000/01",
+"difs": [],
+"obs": [
+"3 par(es) com o mesmo mando nos dois jogos (Al-Oruba de Sur x Muscat; Al-Suwaiq x Oman Club; Dhofar x Al-Nasr de Salalah): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2001/02",
+"difs": [],
+"obs": [
+"a RSSSF tem os jogos das rodadas 1 a 11 e 18 (58 de 90) e a tabela final só dos três primeiros (o Al-Seeb só com os pontos); os outros 7 clubes ficam fora da classificação (a ordem final não é conhecida); sem rebaixamento (\"no relegation this season\")",
+"2 par(es) com o mesmo mando nos dois jogos (Al-Nasr de Salalah x Oman Club; Sur x Sidab): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)",
+"a tabela da 11ª rodada da RSSSF fecha com os jogos das rodadas 1 a 11"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes (só os 3 primeiros da tabela) (jogos incompletos)"
+},
+{
+"temporada": "2002/03",
+"difs": [],
+"obs": [
+"19 par(es) com o mesmo mando nos dois jogos (Ahli Sidab x Al-Suwaiq; Ahli Sidab x Oman Club; Al-Khaburah x Muscat; Al-Salam de Sohar x Sidab; Al-Seeb x Al-Khaburah; Al-Suwaiq x Al-Salam de Sohar; Al-Suwaiq x Nizwa; Dhofar x Sidab; Muscat x Ahli Sidab; Muscat x Al-Nasr de Salalah; Muscat x Nizwa; Muscat x Oman Club; Oman Club x Al-Seeb; Oman Club x Nizwa; Saham x Ahli Sidab; Saham x Al-Seeb; Saham x Al-Suwaiq; Sur x Al-Oruba de Sur; Sur x Sidab): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2003/04",
+"difs": [
+"2004-03-18 Al-Tali'aa 0-2 Muscat (Wikipédia 0-1)"
+],
+"obs": [
+"o Rowi e o Al-Bustan se fundiram no meio da temporada e o time passou a se chamar Muscat (RSSSF: \"Rowi and Bustan merged to form Muscat during the season\"): fica o Muscat",
+"7 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"Muscat: -4 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"Wikipédia": [
+131,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2004/05",
+"difs": [
+"2004-10-28 Al-Nasr de Salalah 4-2 Ahli Sidab (Wikipédia 2-1)",
+"2005-01-13 Oman Club 0-1 Muscat (Wikipédia 2-2)",
+"2005-01-14 Ahli Sidab 1-3 Al-Seeb (Wikipédia 1-2)",
+"2005-03-03 Al-Nasr de Salalah 2-1 Al-Seeb (Wikipédia 1-2)",
+"2005-04-29 Al-Tali'aa 1-1 Al-Seeb (Wikipédia 3-0)",
+"tabela RSSSF x Wikipédia, Al-Seeb: 24 8-8-8 44-36 x 24 8-7-9 43-38",
+"tabela RSSSF x Wikipédia, Al-Tali'aa: 24 6-7-11 31-38 x 24 7-6-11 33-37"
+],
+"obs": [
+"1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+],
+"conf": {
+"Wikipédia": [
+151,
+5
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 13 clubes"
+},
+{
+"temporada": "2005/06",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+132,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2006/07",
+"difs": [
+"2006-12-07 Al-Nahda de Buraimi 3-0 Al-Salam de Sohar (Wikipédia 2-2)",
+"2007-02-08 Al-Khaburah 2-1 Sur (Wikipédia 2-2)",
+"tabela RSSSF x Wikipédia, Al-Salam de Sohar: 22 4-5-13 24-43 x 22 5-5-12 24-43"
+],
+"obs": [
+"9 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"2 par(es) com o mesmo mando nos dois jogos (Al-Nahda de Buraimi x Al-Salam de Sohar; Dhofar x Sur): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {
+"Wikipédia": [
+129,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2007/08",
+"difs": [
+"2007-11-08 Oman Club 0-0 Dhofar (Wikipédia 1-3)",
+"2008-03-06 Dhofar 2-0 Al-Wahda de Sur (Wikipédia 3-0)",
+"2008-03-13 Al-Oruba de Sur 1-1 Dhofar (Wikipédia 4-1)",
+"tabela RSSSF x Wikipédia, Al-Khaburah: 22 9-7-6 29-20 x 22 9-7-6 29-2"
+],
+"obs": [
+"11 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"1 par(es) com o mesmo mando nos dois jogos (Oman Club x Dhofar): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {
+"Wikipédia": [
+128,
+3
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2008/09",
+"difs": [],
+"obs": [
+"1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+],
+"conf": {
+"Wikipédia": [
+131,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2009/10",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+131,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2010/11",
+"difs": [
+"tabela, Al-Oruba de Sur: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 4, 'derrotas': 6, 'gols_pro': 31, 'gols_contra': 14}, jogos {'jogos': 22, 'vitorias': 14, 'empates': 4, 'derrotas': 4, 'gols_pro': 36, 'gols_contra': 15}",
+"tabela, Ahli Sidab: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 5, 'derrotas': 10, 'gols_pro': 14, 'gols_contra': 23}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 5, 'derrotas': 11, 'gols_pro': 14, 'gols_contra': 25}",
+"tabela, Al-Tali'aa: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 8, 'derrotas': 8, 'gols_pro': 27, 'gols_contra': 27}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 8, 'derrotas': 9, 'gols_pro': 28, 'gols_contra': 30}",
+"tabela RSSSF x Wikipédia, Al-Nasr de Salalah: 22 4-7-11 17-33 x 22 5-7-10 17-33"
+],
+"obs": [
+"a RSSSF só tem a tabela: os jogos são os da matriz de resultados da Wikipédia (sem a data); a nota da RSSSF \"promoted side Al-Itihad were renamed Salalah\" está errada: o Salalah é o antigo Al-Hilal (clubes_oma.py)",
+"a matriz de resultados da Wikipédia (a única fonte dos jogos) não fecha a tabela da RSSSF em 3 clubes (Al-Oruba de Sur 14-4-4 nos jogos e 12-4-6 na tabela, Ahli Sidab e Al-Tali'aa): uns dois ou três placares errados na matriz, que a tabela da própria Wikipédia também não confirma; sem outra fonte dos jogos, ficam os da matriz e a tabela da RSSSF; a tabela da Wikipédia dá ao Al-Nasr 5-7-10 (a RSSSF, 4-7-11, que fecha com os 19 pontos)",
+"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2011/12",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela e o desempate do título (Fanja 3-3 Al-Shabab, 7-6 nos pênaltis): os jogos são os da matriz de resultados da Wikipédia (sem a data); depois da temporada a liga passou a 14 clubes e o Salalah e o Al-Musannah ficaram na 1ª divisão",
+"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "pontos corridos, 12 clubes, com desempate do título"
+},
+{
+"temporada": "2012/13",
+"difs": [
+"2012-10-19 Oman Club 1-3 Sur (Wikipédia 2-1)",
+"2012-11-26 Oman Club 1-3 Fanja (Wikipédia 5-0)",
+"2012-12-12 Oman Club 0-1 Dhofar (Wikipédia 3-0)",
+"2013-01-14 Oman Club 2-0 Al-Tali'aa (Wikipédia 0-2)",
+"2013-02-02 Oman Club 0-1 Saham (Wikipédia 4-1)"
+],
+"obs": [
+"Al-Suwaiq e Fanja empatados em 1º (50 pontos): desempate do título (Al-Suwaiq 3-1 Fanja)"
+],
+"conf": {
+"Wikipédia": [
+176,
+5
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, com desempate do título"
+},
+{
+"temporada": "2013/14",
+"difs": [
+"2014-04-26 Al-Musannah 0-0 Al-Ittihad de Salalah (Wikipédia 1-0)",
+"tabela RSSSF x Wikipédia, Al-Musannah: 26 9-10-7 25-24 x 26 9-10-7 26-24",
+"tabela RSSSF x Wikipédia, Al-Ittihad de Salalah: 26 1-5-20 20-57 x 26 1-4-21 20-58"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2014/15",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+181,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2015/16",
+"difs": [
+"tabela RSSSF x Wikipédia, Al-Nasr de Salalah: 26 9-10-7 22-23 x 26 9-10-7 22-22",
+"tabela RSSSF x Wikipédia, Saham: 26 8-9-9 27-28 x 26 8-9-9 26-28"
+],
+"obs": [
+"3 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+],
+"conf": {
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2016/17",
+"difs": [
+"2016-11-04 Al-Nasr de Salalah 2-2 Ja'lan (ogol 1-1)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+181,
+1
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2017/18",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2018/19",
+"difs": [
+"2018-08-25 Al-Oruba de Sur 0-1 Al-Rustaq (ogol 1-0)",
+"2018-08-25 Sohar 3-0 Saham (ogol 0-3)",
+"2018-08-06 Dhofar 2-0 Mirbat (ogol 0-2)",
+"2018-08-06 Muscat 1-0 Oman Club (ogol 0-1)",
+"2018-09-14 Al-Nahda de Buraimi 4-0 Majees (ogol 0-4)",
+"2018-09-14 Sohar 3-2 Oman Club (ogol 2-3)",
+"2018-09-14 Al-Nasr de Salalah 2-1 Al-Shabab de Barka (ogol 1-2)",
+"2018-09-24 Al-Rustaq 2-1 Sohar (ogol 1-2)",
+"2018-09-24 Al-Nahda de Buraimi 3-2 Al-Nasr de Salalah (ogol 2-3)",
+"2018-09-24 Oman Club 3-5 Saham (ogol 5-3)",
+"2018-09-28 Al-Oruba de Sur 2-1 Al-Nahda de Buraimi (ogol 1-2)",
+"2018-09-28 Mirbat 1-0 Oman Club (ogol 0-1)",
+"2018-09-28 Saham 1-0 Al-Rustaq (ogol 0-1)",
+"2018-09-29 Al-Nasr de Salalah 3-0 Majees (ogol 0-3)",
+"2019-02-24 Dhofar 3-0 Oman Club (ogol 1-0)",
+"2019-02-24 Al-Nahda de Buraimi 1-4 Al-Shabab de Barka (ogol 2-0)",
+"2019-02-24 Sohar 3-2 Mirbat (ogol 0-1)",
+"2019-03-01 Sur 1-1 Muscat (ogol 0-1)",
+"2019-03-01 Mirbat 0-0 Saham (ogol 1-2)",
+"2019-03-02 Al-Suwaiq 3-1 Al-Oruba de Sur (ogol 1-1)",
+"2019-03-02 Al-Rustaq 0-0 Dhofar (ogol 1-2)",
+"2019-04-17 Saham 4-1 Sur (ogol 2-1)",
+"2019-04-17 Mirbat 0-1 Al-Rustaq (ogol 0-0)",
+"2019-04-17 Dhofar 3-0 Al-Shabab de Barka (ogol 2-0)",
+"2019-04-18 Oman Club 1-0 Majees (ogol 3-2)",
+"2019-04-18 Muscat 1-2 Al-Nahda de Buraimi (ogol 0-2)",
+"2019-04-20 Al-Oruba de Sur 1-1 Al-Nasr de Salalah (ogol 0-0)",
+"2019-04-20 Sohar 1-2 Al-Suwaiq (ogol 3-1)",
+"2019-05-08 Al-Nahda de Buraimi 1-0 Saham (ogol 0-0)",
+"2019-05-08 Al-Oruba de Sur 0-0 Dhofar (ogol 0-1)",
+"2019-05-09 Sur 1-2 Al-Rustaq (ogol 0-1)",
+"2019-05-09 Al-Shabab de Barka 2-0 Mirbat (ogol 2-1)",
+"2019-05-09 Al-Suwaiq 3-3 Oman Club (ogol 1-2)",
+"2019-05-09 Al-Nasr de Salalah 1-1 Sohar (ogol 1-0)",
+"2019-05-18 Mirbat 1-3 Al-Nahda de Buraimi (ogol 1-0)",
+"2019-05-18 Oman Club 1-0 Al-Shabab de Barka (ogol 1-2)",
+"2019-05-18 Sohar 2-0 Al-Oruba de Sur (ogol 2-1)",
+"2019-05-19 Dhofar 5-1 Muscat (ogol 1-3)",
+"2019-05-19 Al-Rustaq 0-2 Al-Suwaiq (ogol 0-0)",
+"2019-05-19 Saham 1-2 Al-Nasr de Salalah (ogol 2-1)",
+"2019-05-23 Muscat 2-3 Sohar (ogol 1-0)",
+"2019-05-23 Al-Oruba de Sur 3-1 Saham (ogol 0-2)",
+"2019-05-24 Al-Nasr de Salalah 4-0 Mirbat (ogol 0-1)",
+"2019-05-24 Al-Nahda de Buraimi 1-0 Oman Club (ogol 1-1)",
+"2019-05-24 Al-Shabab de Barka 0-2 Al-Rustaq (ogol 4-0)",
+"2019-05-24 Al-Suwaiq 4-0 Sur (ogol 1-1)",
+"2019-05-28 Mirbat 3-3 Al-Oruba de Sur (ogol 0-0)",
+"2019-05-28 Oman Club 1-2 Al-Nasr de Salalah (ogol 3-1)",
+"2019-05-28 Saham 2-1 Muscat (ogol 2-0)",
+"2019-05-28 Sohar 0-2 Dhofar (ogol 2-0)",
+"2019-05-28 Sur 2-2 Al-Shabab de Barka (ogol 1-4)"
+],
+"obs": [
+"o calendário do ogol tem só 90 dos 182 jogos e 51 placares diferentes dos da RSSSF (16 invertidos); a RSSSF fecha a tabela final com os seus jogos: fica ela",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+33,
+51
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2019/20",
+"difs": [],
+"obs": [
+"parada em março de 2020 pela covid e retomada em 23/10/2020 (rodadas 24 a 26); o Fanja desistiu depois da temporada (\"withdrew\", por motivos financeiros) e o Oman Club ficou na 1ª divisão",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+178,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2020/21",
+"difs": [],
+"obs": [
+"a lista da Wikipédia põe \"2020–21 Dhofar (12)\", mas o artigo da temporada diz \"No Champion\", e a RSSSF e o ogol dão sem campeão",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"sem campeão: campeonato abandonado em 01/04/2021 pela pandemia de covid-19 e anulado (RSSSF: \"abandoned\"; \"season declared void\"); a classificação é a tabela no momento do abandono",
+"Dhofar: -6 ponto(s) na tabela (RSSSF; punição ou bônus)",
+"Al-Nahda de Buraimi: -6 ponto(s) na tabela (RSSSF; punição ou bônus)",
+"Saham: -6 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"ogol": [
+70,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (abandonada)"
+},
+{
+"temporada": "2021/22",
+"difs": [
+"2022-04-07 Nizwa 2-0 Oman Club (ogol 1-0)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"Al-Ittihad de Salalah x Al-Nahda de Buraimi: mando do ogol (a lista da RSSSF repete o mando do par)"
+],
+"conf": {
+"ogol": [
+181,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2022/23",
+"difs": [
+"2023-03-19 Al-Bashaer de Omã 2-4 Al-Suwaiq (ogol 1-1)",
+"2023-05-15 Dhofar 4-1 Al-Rustaq (ogol 4-0)"
+],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+180,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2023/24",
+"difs": [],
+"obs": [
+"o Al-Musannah e o Al-Suwaiq desistiram ou foram excluídos antes da temporada (12 clubes); depois da temporada o Dhofar foi excluído (sem as licenças local e asiática) e o Bahla ficou na 1ª divisão",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+131,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [
+"2025-02-10 Al-Nasr de Salalah 0-3 Oman Club (Wikipédia 0-0)",
+"tabela RSSSF x Wikipédia, Al-Nahda de Buraimi: 22 13-8-1 36-10 x 22 13-8-1 35-10",
+"tabela RSSSF x Wikipédia, Al-Khaburah: 22 9-4-9 22-28 x 22 9-4-9 22-27"
+],
+"obs": [
+"o Bahla foi readmitido em 08/09/2024, no lugar do Dhofar, e começou a jogar depois das três primeiras rodadas",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+132,
+0
+],
+"Wikipédia": [
+63,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [],
+"obs": [
+"só o ogol tem os jogos (a RSSSF só a tabela; a Wikipédia não tem o artigo): com o 7-1 do Al-Seeb sobre o Ibri corrigido (JOGO_CORRIGE), a tabela da RSSSF ainda não fecha em 10 clubes (uma vitória a mais ou a menos e 1 ou 2 gols cada um: uns 5 ou 6 placares invertidos no ogol, como o do Al-Seeb, que só uma terceira fonte com os jogos pode apontar); ficam os placares do ogol e a tabela da RSSSF",
+"Al-Rustaq x Bahla (2025-09-20): corrigido: o ogol dá Al-Rustaq 0-0 Bahla em 20/09/2025; o Sportradar (statshub, 3ª rodada) e o Planet Sport dão Al-Rustaq 0-1 Bahla em 25/09/2025 (0-1 no intervalo), e a tabela da RSSSF (Bahla 12-4-10 39-32, Al-Rustaq 3-6-17 24-46) só fecha com a vitória do Bahla",
+"Ibri x Al-Seeb (2026-05-23): corrigido: o ogol dá \"Ibri Club 7-1 Al-Seeb\" na 26ª rodada; o Sportytrader dá \"Al-Seeb vs Ibri\", 7-1, em 23/05/2026 (o turno em Ibri foi o 1-0 do Ibri em 07/02/2026), e a tabela da RSSSF (Al-Seeb 59-14 e uma derrota; Ibri 27-52) só fecha com a vitória do Al-Seeb por 7-1: mando e placar invertidos no ogol",
+"Al-Khaburah x Dhofar (2026-05-23): o ogol repete o mando do par; fica Dhofar 2-1 Al-Khaburah, que fecha a tabela da RSSSF",
+"Al-Nasr de Salalah x Saham (2026-05-23): o ogol repete o mando do par; fica Saham 0-2 Al-Nasr de Salalah, que fecha a tabela da RSSSF",
+"Al-Shabab de Barka x Al-Nahda de Buraimi (2026-05-23): o ogol repete o mando do par; fica Al-Nahda de Buraimi 2-3 Al-Shabab de Barka, que fecha a tabela da RSSSF",
+"Bahla x Samail (2026-05-23): o ogol repete o mando do par; fica Samail 0-1 Bahla, que fecha a tabela da RSSSF",
+"Oman Club x Al-Rustaq (2026-05-23): o ogol repete o mando do par; fica Al-Rustaq 0-1 Oman Club, que fecha a tabela da RSSSF",
+"1 par(es) com o mesmo mando nos dois jogos (Sohar x Sur): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda)"
+],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+}
+]

@@ -1,0 +1,681 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+199495-0001,Sur,Mohamed Khamis,82,,normal,RSSSF
+199495-0001,Sur,Yousef Saleh,87,,normal,RSSSF
+199495-0001,Al-Seeb,Hammoud Khalfan,90,,normal,RSSSF
+199899-0001,Oman Club,Dawoodi Sha'aban,49,,normal,RSSSF
+199899-0002,Dhofar,Toufiq Balagha,49,,penalti,RSSSF
+199899-0002,Dhofar,Saif Sultan,66,,normal,RSSSF
+199899-0004,Sohar,Jassem Ibrahim,39,,normal,RSSSF
+199899-0004,Sohar,Dawood Soleyman,85,,normal,RSSSF
+199899-0004,Fanja,Adel Khalifa,5,,normal,RSSSF
+199899-0005,Al-Nasr de Salalah,Youssouf Saleh,2,,normal,RSSSF
+199899-0005,Sur,Hassan Homtaheel,14,,normal,RSSSF
+199899-0006,Fanja,Yasser Saeed,83,,normal,RSSSF
+199899-0006,Dhofar,Hilal Hamid,44,,normal,RSSSF
+199899-0006,Dhofar,Hilal Hamid,88,,normal,RSSSF
+199899-0007,Al-Suwaiq,Mahfouz Rames,22,,normal,RSSSF
+199899-0007,Al-Suwaiq,Abdulsalam Laghrissi,35,,normal,RSSSF
+199899-0010,Al-Seeb,Imad Suleyman,39,,normal,RSSSF
+199899-0010,Al-Seeb,Nasser Suleyman,90,,normal,RSSSF
+199899-0010,Al-Nasr de Salalah,Abdulghani Abou Omaira,25,,penalti,RSSSF
+199899-0010,Al-Nasr de Salalah,Saeed Awad,84,,normal,RSSSF
+199899-0011,Dhofar,Hilal Hamid,40,,normal,RSSSF
+199899-0011,Al-Oruba de Sur,Suleyman Rajab,80,,normal,RSSSF
+199899-0013,Sohar,Dawood Suleyman,30,,normal,RSSSF
+199899-0013,Sohar,Dawood Suleyman,69,,normal,RSSSF
+199899-0013,Sohar,Jassem Ibrahim,90,,normal,RSSSF
+199899-0014,Fanja,Ahmed Al-Bloushi,44,,normal,RSSSF
+199899-0014,Fanja,Adel Khalifa,71,,normal,RSSSF
+199899-0014,Al-Ittihad de Salalah,Saeed Adel,23,,normal,RSSSF
+199899-0020,Sohar,Dawood Suleyman,53,,normal,RSSSF
+199899-0021,Al-Nasr de Salalah,Haythem Tabouk,61,,normal,RSSSF
+199899-0021,Al-Nasr de Salalah,Radwan Salem,71,,normal,RSSSF
+199899-0022,Al-Seeb,Abdulmonhem Srour,14,,normal,RSSSF
+199899-0022,Al-Seeb,Abdulmonhem Srour,47,,normal,RSSSF
+199899-0022,Al-Seeb,Hussein Hassan,37,,normal,RSSSF
+199899-0022,Sur,Andrei Marat,10,,normal,RSSSF
+199899-0022,Sur,Andrei Marat,29,,penalti,RSSSF
+199899-0022,Sur,Andrei Marat,90,,normal,RSSSF
+199899-0023,Fanja,Hamdan Hmoud,18,,normal,RSSSF
+199899-0023,Fanja,Yasser Saeed,90,,normal,RSSSF
+199899-0023,Al-Suwaiq,Mustaph Al-Haddaoui,5,,normal,RSSSF
+199899-0023,Al-Suwaiq,Saif Al-Habsi,57,,normal,RSSSF
+199899-0025,Al-Nasr de Salalah,Radwan Salem,8,,normal,RSSSF
+199899-0025,Al-Nasr de Salalah,Salem Zaher,90,,normal,RSSSF
+199899-0025,Fanja,Mohamed Awad,13,,normal,RSSSF
+199899-0025,Fanja,Adel Khalifa,36,,normal,RSSSF
+199899-0026,Oman Club,Taher Obaid,33,,normal,RSSSF
+199899-0026,Oman Club,Mahmoud Mansour,45,,normal,RSSSF
+199899-0026,Oman Club,Nabil Mubarak,65,,penalti,RSSSF
+199899-0026,Dhofar,Abdulqader Salem,63,,normal,RSSSF
+199899-0026,Dhofar,Hani Al-Dhabet,69,,normal,RSSSF
+199899-0027,Sur,Youssouf Saleh,45,,normal,RSSSF
+199899-0028,Al-Suwaiq,Abdulsalam Laghrissi,20,,normal,RSSSF
+199899-0028,Al-Oruba de Sur,Idriss Lmerbat,55,,normal,RSSSF
+199899-0028,Al-Oruba de Sur,Suleyman Rajab,68,,normal,RSSSF
+199899-0029,Al-Seeb,Imad Suleyman,54,,normal,RSSSF
+199899-0034,Sohar,Khalfan Mohamed,32,,penalti,RSSSF
+199899-0034,Sohar,Mohamed Al-Mahmoudi,61,,normal,RSSSF
+199899-0034,Al-Seeb,Younes Al-Fahidi,52,,normal,RSSSF
+199899-0034,Al-Seeb,Imad Suleyman,57,,normal,RSSSF
+199899-0034,Al-Seeb,Nasser Suleyman,63,,normal,RSSSF
+199899-0035,Al-Ittihad de Salalah,Tareq Thani,8,,normal,RSSSF
+199899-0035,Al-Ittihad de Salalah,Akbar Eid,30,,normal,RSSSF
+199899-0035,Al-Ittihad de Salalah,Sharafeddine Ramadan,52,,normal,RSSSF
+199899-0035,Sohar,Shoaib Mohamed,68,,normal,RSSSF
+199899-0035,Sohar,Dawood Suleyman,69,,normal,RSSSF
+199899-0036,Al-Seeb,Younes al-Fahdi,19,,normal,RSSSF
+199899-0036,Al-Seeb,Imad Suleyman,32,,normal,RSSSF
+199899-0036,Al-Seeb,Imad Suleyman,74,,normal,RSSSF
+199899-0036,Al-Seeb,Abdulmonhem Srour,69,,normal,RSSSF
+199899-0036,Dhofar,Abdulqader Salem,90,,normal,RSSSF
+199899-0037,Al-Nasr de Salalah,Salem Zaher,85,,normal,RSSSF
+199899-0037,Al-Suwaiq,Younes Eid,30,,normal,RSSSF
+199899-0038,Oman Club,Khalifa A'ael,90,,normal,RSSSF
+199899-0038,Al-Oruba de Sur,Salem Abdullah,2,,penalti,RSSSF
+199899-0039,Fanja,Adel Khalifa,88,,normal,RSSSF
+199899-0040,Fanja,Omar al-Alamein,20,,normal,RSSSF
+199899-0040,Fanja,Badr al-Mahrouqi,35,,normal,RSSSF
+199899-0040,Fanja,Adel Khalifa,45,,normal,RSSSF
+199899-0040,Al-Seeb,Nasser Suleyman,82,,penalti,RSSSF
+199899-0042,Dhofar,Ahmed Khaled,53,,normal,RSSSF
+199899-0042,Dhofar,Hilal Hamid,87,,penalti,RSSSF
+199899-0042,Dhofar,Hilal Hamid,88,,normal,RSSSF
+199899-0042,Sohar,Younes Salem,5,,normal,RSSSF
+199899-0042,Sohar,Abdullah Ali,51,,normal,RSSSF
+199899-0043,Al-Suwaiq,Mahfouz Rames,65,,normal,RSSSF
+199899-0045,Fanja,Omar al-Alamein,86,,normal,RSSSF
+199899-0045,Fanja,Omar al-Alamein,90,,normal,RSSSF
+199899-0046,Sur,Mahfouz Sultan,34,,normal,RSSSF
+199899-0046,Al-Oruba de Sur,Mohamed Rashed,38,,normal,RSSSF
+199899-0047,Sohar,Dawood Sleyman,40,,normal,RSSSF
+199899-0047,Dhofar,Hilal Hamid,66,,normal,RSSSF
+199899-0047,Dhofar,Hilal Hamid,86,,normal,RSSSF
+199899-0048,Al-Nasr de Salalah,Badr al-Hamran,12,,normal,RSSSF
+199899-0048,Al-Nasr de Salalah,Akram Habrish,86,,normal,RSSSF
+199899-0048,Al-Ittihad de Salalah,Majdi Sha'ban,3,,normal,RSSSF
+199899-0048,Al-Ittihad de Salalah,Ahmed Bakhit,56,,normal,RSSSF
+199899-0051,Oman Club,Anwar Saleh,57,,normal,RSSSF
+199899-0051,Oman Club,Anwar Saleh,88,,normal,RSSSF
+199899-0051,Oman Club,Dawood Salem,80,,penalti,RSSSF
+199899-0051,Al-Ittihad de Salalah,Ahmed Bakhit,78,,normal,RSSSF
+199899-0053,Dhofar,Moussa Camara,41,,normal,RSSSF
+199899-0053,Dhofar,Abdulqader Salem,64,,normal,RSSSF
+199899-0054,Al-Suwaiq,Mohamed Amer,57,,normal,RSSSF
+199899-0054,Al-Suwaiq,Yasser Abdullah,83,,normal,RSSSF
+199899-0054,Al-Seeb,Nasser Abdullah,90,,normal,RSSSF
+199899-0055,Sohar,Jassem Ibrahim,23,,normal,RSSSF
+199899-0056,Al-Suwaiq,Mohamed Amer,3,,normal,RSSSF
+199899-0056,Al-Suwaiq,Abdulsalam Laghrissi,5,,normal,RSSSF
+199899-0056,Al-Suwaiq,Khaled Jassem,53,,normal,RSSSF
+199899-0056,Sohar,Jassem Ibrahim,66,,normal,RSSSF
+199899-0057,Al-Ittihad de Salalah,Majdi Sha'aban,56,,normal,RSSSF
+199899-0057,Al-Ittihad de Salalah,Majdi Sha'aban,89,,normal,RSSSF
+199899-0057,Fanja,Suleyman Khalifa,54,,normal,RSSSF
+199899-0058,Al-Nasr de Salalah,Hashem Saleh,47,,normal,RSSSF
+199899-0059,Sur,Matar Khalifa,34,,normal,RSSSF
+199899-0059,Sur,Khaled Khalifa,71,,contra,RSSSF
+199899-0060,Al-Oruba de Sur,Suleyman Rajab,28,,normal,RSSSF
+199899-0060,Dhofar,Salem Omar,53,,normal,RSSSF
+199899-0060,Dhofar,Hilal Hamid,85,,normal,RSSSF
+199900-0006,Muscat,Jaber El-Mas,35,,normal,RSSSF
+199900-0006,Muscat,Jaber El-Mas,51,,normal,RSSSF
+199900-0007,Al-Suwaiq,Khaled Jassem,22,,normal,RSSSF
+199900-0007,Al-Suwaiq,Abdulrsazzaq Khairi,80,,normal,RSSSF
+199900-0008,Al-Nasr de Salalah,Mohamed Saeed,25,,normal,RSSSF
+199900-0008,Al-Oruba de Sur,Hussein Youssouf,59,,normal,RSSSF
+199900-0008,Al-Oruba de Sur,Mohamed Zayed,70,,normal,RSSSF
+199900-0009,Sohar,Dawood Suleyman,85,,normal,RSSSF
+199900-0010,Sur,Mohamed Mubarak,30,,penalti,RSSSF
+199900-0011,Sohar,Hussein Ali,26,,normal,RSSSF
+199900-0011,Sohar,Dawood Suleyman,86,,normal,RSSSF
+199900-0012,Al-Oruba de Sur,Nasser Zayed,34,,penalti,RSSSF
+199900-0012,Al-Oruba de Sur,Adel Fayel,51,,normal,RSSSF
+199900-0013,Dhofar,Hani Al-Zabet,30,,normal,RSSSF
+199900-0013,Dhofar,Sharif Sanjour,82,,normal,RSSSF
+199900-0014,Al-Nasr de Salalah,Majdi Sha'abane,3,,normal,RSSSF
+199900-0015,Al-Suwaiq,Abdulsalam Laghrissi,46,,normal,RSSSF
+199900-0015,Al-Suwaiq,Abdulsalam Laghrissi,82,,normal,RSSSF
+199900-0017,Al-Seeb,David Agay,24,,normal,RSSSF
+199900-0017,Al-Seeb,Mahmoud Khalfan,57,,normal,RSSSF
+199900-0018,Al-Nasr de Salalah,Haytham Tabouk,17,,normal,RSSSF
+199900-0018,Al-Nasr de Salalah,Abdulghani Abou-Amira,70,,normal,RSSSF
+199900-0020,Dhofar,Mohamed Amer,50,,normal,RSSSF
+199900-0020,Al-Suwaiq,Moussa Camara,60,,normal,RSSSF
+199900-0021,Dhofar,Khaled Al-Yafiyi,21,,normal,RSSSF
+199900-0022,Al-Oruba de Sur,Mohamed Hamad,1,,normal,RSSSF
+199900-0024,Al-Nasr de Salalah,Hmoud Khalfan,59,,normal,RSSSF
+199900-0024,Al-Seeb,Hassan Mostahil,90,,normal,RSSSF
+199900-0025,Bosher,Ahmed Ali,72,,normal,RSSSF
+199900-0026,Al-Oruba de Sur,Salem Abdullah,30,,normal,RSSSF
+199900-0026,Al-Oruba de Sur,Nasser Zayed,72,,normal,RSSSF
+199900-0026,Al-Oruba de Sur,Mohamed Zayed,79,,normal,RSSSF
+199900-0026,Al-Oruba de Sur,Mohamed Hamad,84,,normal,RSSSF
+199900-0027,Fanja,Joseph Oku,35,,normal,RSSSF
+199900-0027,Sohar,Morad Al-Samhan,63,,normal,RSSSF
+199900-0027,Sohar,Mohamed Khassib,78,,normal,RSSSF
+199900-0028,Sur,Youssouf Saleh,23,,normal,RSSSF
+199900-0028,Sur,Bakari Juma'a,72,,normal,RSSSF
+199900-0028,Al-Nasr de Salalah,Haytham Tabouk,41,,normal,RSSSF
+199900-0028,Al-Nasr de Salalah,Mohamed Al- Al-Sayiri,42,,normal,RSSSF
+199900-0028,Al-Nasr de Salalah,Mohamed Ashour,66,,normal,RSSSF
+199900-0029,Al-Seeb,Hmoud Khalfan,40,,normal,RSSSF
+199900-0029,Al-Seeb,Moussa N'Gay,45,,normal,RSSSF
+199900-0029,Al-Seeb,Imad Suleyman,58,,normal,RSSSF
+199900-0029,Al-Seeb,Hussein Hassan,65,,normal,RSSSF
+199900-0029,Bosher,Samir Massoud,80,,normal,RSSSF
+199900-0029,Bosher,Samir Massoud,89,,penalti,RSSSF
+199900-0030,Muscat,Suleyman Al-Murr,16,,normal,RSSSF
+199900-0031,Al-Oruba de Sur,Ya'aqoub Juma'a,65,,normal,RSSSF
+199900-0032,Sohar,Jassem Ibrahim,41,,normal,RSSSF
+199900-0032,Al-Suwaiq,Seif Al-Habsi,7,,normal,RSSSF
+199900-0032,Al-Suwaiq,Seif Al-Habsi,17,,normal,RSSSF
+199900-0032,Al-Suwaiq,Yasser Abdullah,55,,normal,RSSSF
+199900-0033,Al-Nasr de Salalah,Hassan Mostaheel,35,,penalti,RSSSF
+199900-0034,Bosher,Hamad Al-Ma'ashari,12,,normal,RSSSF
+199900-0034,Bosher,Samir Massoud,44,,normal,RSSSF
+199900-0034,Sur,Mohamed Khamis,90,,normal,RSSSF
+199900-0035,Al-Seeb,Imad Suleyman,18,,normal,RSSSF
+199900-0035,Al-Seeb,Imad Suleyman,42,,normal,RSSSF
+199900-0035,Al-Seeb,Ahmed Bousafi,20,,normal,RSSSF
+199900-0035,Al-Seeb,Moussa N'Gay,27,,normal,RSSSF
+199900-0035,Al-Seeb,Fares Mohamed,80,,normal,RSSSF
+199900-0035,Al-Seeb,Hussein Hassan,90,,normal,RSSSF
+199900-0036,Al-Suwaiq,Seif Al-Habsi,12,,normal,RSSSF
+199900-0036,Al-Suwaiq,Abdulsalam Laghrissi,72,,normal,RSSSF
+199900-0037,Al-Seeb,Hussein Hassan,2,,normal,RSSSF
+199900-0037,Al-Seeb,Moussa N'Gay,37,,normal,RSSSF
+199900-0037,Al-Seeb,Abdulfattah Srour,77,,normal,RSSSF
+199900-0038,Dhofar,Hani Al-Zabet,52,,normal,RSSSF
+199900-0038,Dhofar,Hani Al-Zabet,67,,normal,RSSSF
+199900-0039,Muscat,JJaber Al-Mas,20,,normal,RSSSF
+199900-0039,Muscat,Abdulrahman Khamis,78,,normal,RSSSF
+199900-0039,Muscat,Abdulrahman Khamis,87,,normal,RSSSF
+199900-0040,Al-Nasr de Salalah,Hashem Saleh,22,,normal,RSSSF
+199900-0040,Al-Nasr de Salalah,Mohamed Ashour,68,,normal,RSSSF
+199900-0040,Al-Nasr de Salalah,Hassan Mostahil,78,,penalti,RSSSF
+199900-0040,Fanja,Abdullah Hamdan,34,,normal,RSSSF
+199900-0041,Al-Oruba de Sur,Mohamed Hamad,3,,normal,RSSSF
+199900-0041,Al-Oruba de Sur,Mohamed Hamad,18,,normal,RSSSF
+199900-0041,Al-Oruba de Sur,Suleyman Rajab,37,,normal,RSSSF
+199900-0041,Al-Oruba de Sur,Nasser Zayed,86,,normal,RSSSF
+199900-0041,Sohar,Mohamed Hashel,9,,normal,RSSSF
+199900-0041,Sohar,Fouad Samhan,26,,normal,RSSSF
+199900-0042,Al-Seeb,Franck Salomon,42,,normal,RSSSF
+199900-0042,Al-Seeb,Mansour Darwish,84,,normal,RSSSF
+199900-0042,Al-Seeb,Moussa N'Gay,90,,normal,RSSSF
+199900-0042,Dhofar,Moussa Camara,44,,normal,RSSSF
+199900-0042,Dhofar,Hani Al-Zabet,63,,normal,RSSSF
+199900-0044,Bosher,Abdullah Moussa,29,,normal,RSSSF
+199900-0045,Sur,Mohamed Mubarak,60,,normal,RSSSF
+199900-0045,Sur,Matar Khalifa,64,,normal,RSSSF
+199900-0045,Sur,Bakari Juma'a,74,,normal,RSSSF
+199900-0045,Muscat,Zafer Dahi,80,,normal,RSSSF
+199900-0046,Fanja,Mohsen Seif,14,,normal,RSSSF
+199900-0046,Fanja,Yasser Mohamed,65,,normal,RSSSF
+199900-0046,Fanja,Hamdan Hmoud,78,,normal,RSSSF
+199900-0046,Al-Seeb,Hmoud Khalfan,55,,penalti,RSSSF
+199900-0047,Sur,Mahfouz Sultan,57,,normal,RSSSF
+199900-0048,Al-Oruba de Sur,Nasser Zayed,39,,normal,RSSSF
+199900-0048,Al-Oruba de Sur,Mikhael Rodionov,80,,normal,RSSSF
+199900-0049,Bosher,Jamal Al-Bloushi,21,,normal,RSSSF
+199900-0049,Bosher,Seif Al-Shebli,40,,normal,RSSSF
+199900-0049,Bosher,Qassem Mahmoud,61,,normal,RSSSF
+199900-0049,Bosher,Ahmed Ali,88,,normal,RSSSF
+199900-0050,Dhofar,Mahfouz Saber,51,,normal,RSSSF
+199900-0050,Muscat,Hilal Hamid,76,,normal,RSSSF
+199900-0051,Al-Seeb,Moussa N'Gay,45,,normal,RSSSF
+199900-0051,Al-Seeb,Hmoud Khalfan,90,,normal,RSSSF
+199900-0052,Al-Oruba de Sur,Omar Diouf,81,,normal,RSSSF
+199900-0052,Al-Oruba de Sur,Omar Diouf,85,,normal,RSSSF
+199900-0052,Al-Nasr de Salalah,Hisham Saleh,40,,normal,RSSSF
+199900-0052,Al-Nasr de Salalah,Majdi Sha'abane,42,,normal,RSSSF
+199900-0053,Sohar,Jassem Ibrahim,48,,normal,RSSSF
+199900-0053,Bosher,Abdullah Moussa,11,,normal,RSSSF
+199900-0053,Bosher,Felix Doumba,75,,normal,RSSSF
+199900-0053,Bosher,Suleyman Marhoun,87,,normal,RSSSF
+199900-0054,Fanja,Badr Al-Mahrouqi,23,,penalti,RSSSF
+199900-0054,Sur,Matar Khalifa,90,,normal,RSSSF
+199900-0055,Al-Oruba de Sur,Salem Abdullah,25,,normal,RSSSF
+199900-0055,Al-Oruba de Sur,Juma'a Yaaqoub,85,,normal,RSSSF
+199900-0055,Al-Oruba de Sur,Omar Diouf,78,,penalti,RSSSF
+199900-0055,Al-Seeb,Moussa N'gay,45,,normal,RSSSF
+199900-0055,Al-Seeb,Hmoud Khalfan,89,,normal,RSSSF
+199900-0056,Al-Nasr de Salalah,Abdulghani Abou-Amira,76,,normal,RSSSF
+199900-0057,Sur,Mohamed Mubarak,54,,normal,RSSSF
+199900-0057,Sur,Mohamed Mubarak,72,,normal,RSSSF
+199900-0058,Muscat,Zafer Al-Dahi,85,,penalti,RSSSF
+199900-0058,Fanja,Joseph Motoba,20,,normal,RSSSF
+199900-0059,Al-Suwaiq,Yasser Abdullah,70,,normal,RSSSF
+199900-0060,Sur,Mubarak Abdullah,21,,normal,RSSSF
+199900-0060,Al-Oruba de Sur,Omar Diouf,58,,normal,RSSSF
+199900-0061,Dhofar,Salah Abdullatif,34,,normal,RSSSF
+199900-0061,Dhofar,Salah Abdullatif,78,,normal,RSSSF
+199900-0061,Dhofar,Seif Sultan,49,,normal,RSSSF
+199900-0061,Sohar,Khalfan Mohamed,86,,normal,RSSSF
+199900-0062,Al-Suwaiq,Abdullah Al-Sheen,86,,normal,RSSSF
+199900-0063,Al-Seeb,Moussa N'Gay,32,,normal,RSSSF
+199900-0063,Al-Seeb,Abdulmonhem Srour,68,,normal,RSSSF
+199900-0063,Al-Nasr de Salalah,Adel Matar,53,,normal,RSSSF
+199900-0064,Muscat,Abdulrahmen Al-Harassi,38,,normal,RSSSF
+199900-0065,Al-Nasr de Salalah,Aabdulghani Bouamira,40,,normal,RSSSF
+199900-0065,Al-Nasr de Salalah,Mohamed Ashour,49,,normal,RSSSF
+199900-0065,Al-Nasr de Salalah,Haytham Tabouk,55,,normal,RSSSF
+199900-0065,Sohar,Qassem Ali,55,,normal,RSSSF
+199900-0066,Bosher,Talal Khalfan,82,,normal,RSSSF
+199900-0066,Al-Oruba de Sur,Vassili Mikhailov,22,,normal,RSSSF
+199900-0066,Al-Oruba de Sur,Salem Abdullah,38,,normal,RSSSF
+199900-0066,Al-Oruba de Sur,Diop,57,,normal,RSSSF
+199900-0067,Al-Seeb,Moussa N'Gay,7,,normal,RSSSF
+199900-0067,Al-Seeb,Moussa N'Gay,48,,normal,RSSSF
+199900-0067,Al-Seeb,Hmood Khlfan,37,,normal,RSSSF
+199900-0067,Al-Seeb,Hmood Khlfan,90,,penalti,RSSSF
+199900-0067,Sohar,Dawood Salem,3,,penalti,RSSSF
+199900-0067,Sohar,Dawood Salem,66,,penalti,RSSSF
+199900-0068,Fanja,Salem Saeed,18,,normal,RSSSF
+199900-0068,Dhofar,Si Abdulrahmen,90,,normal,RSSSF
+199900-0069,Sur,Mohamed Mubarak,51,,normal,RSSSF
+199900-0069,Sur,Rabih Haykal,69,,penalti,RSSSF
+199900-0069,Al-Suwaiq,Abdulrazzaq Khairi,22,,normal,RSSSF
+199900-0069,Al-Suwaiq,Abdulsalam Laghrissi,57,,normal,RSSSF
+199900-0070,Muscat,Radwan Salem,30,,normal,RSSSF
+199900-0071,Al-Oruba de Sur,Yaakoub Juma'a,14,,normal,RSSSF
+199900-0071,Al-Oruba de Sur,Peter Pissoli,59,,normal,RSSSF
+199900-0072,Sohar,Dawood Suleyman,13,,penalti,RSSSF
+199900-0072,Sohar,Dawood Suleyman,65,,normal,RSSSF
+199900-0072,Sohar,Hassan Ali,90,,normal,RSSSF
+199900-0072,Fanja,Hamdan Hmood,7,,normal,RSSSF
+199900-0072,Fanja,Hamdan Hmood,87,,normal,RSSSF
+199900-0072,Fanja,Salem Al-Habsi,46,,normal,RSSSF
+199900-0072,Fanja,Adel Khalifa,50,,normal,RSSSF
+199900-0072,Fanja,Abdullah Hamdan,63,,normal,RSSSF
+199900-0073,Al-Nasr de Salalah,Radwan Salem,29,,normal,RSSSF
+199900-0073,Al-Nasr de Salalah,Hashem Saleh,65,,normal,RSSSF
+199900-0073,Sur,Mohamed Mubarak,62,,normal,RSSSF
+199900-0074,Bosher,Qassem Mahmoud,90,,normal,RSSSF
+199900-0074,Al-Seeb,Moussa N'Gay,90,,normal,RSSSF
+199900-0075,Al-Suwaiq,Seif Al-Habsi,28,,normal,RSSSF
+199900-0075,Al-Suwaiq,Abdulsalam Laghrissi,38,,normal,RSSSF
+199900-0075,Muscat,Mohamed Al-Murr,39,,normal,RSSSF
+200102-0001,Dhofar,Abdulrahman Mohammed,45,,normal,RSSSF
+200102-0001,Dhofar,Kanoua,50,,normal,RSSSF
+200102-0001,Dhofar,Ahmed Khaled,57,,normal,RSSSF
+200102-0001,Dhofar,Abdulqader Salem,82,,normal,RSSSF
+200102-0002,Al-Seeb,Humood Khalfan,77,,normal,RSSSF
+200102-0002,Sur,Ahmed Eid,61,,normal,RSSSF
+200102-0003,Al-Suwaiq,Walid Al-Habsi,69,,normal,RSSSF
+200102-0004,Al-Oruba de Sur,Mohammed Mubarak,21,,normal,RSSSF
+200102-0004,Al-Oruba de Sur,Mohammed Mubarak,30,,normal,RSSSF
+200102-0004,Al-Oruba de Sur,Mohammed Mubarak,66,,normal,RSSSF
+200102-0006,Al-Seeb,Younes Al-Shahri,42,,normal,RSSSF
+200102-0006,Al-Seeb,Younes Al-Shahri,75,,normal,RSSSF
+200102-0007,Ahli Sidab,Peter John,14,,normal,RSSSF
+200102-0007,Ahli Sidab,Fahad Khamis,31,,normal,RSSSF
+200102-0007,Al-Suwaiq,Mohammed Amer,67,,normal,RSSSF
+200102-0008,Al-Nasr de Salalah,Badr Hamran,29,,normal,RSSSF
+200102-0009,Sur,Ali Al-Hashmi,10,,normal,RSSSF
+200102-0010,Al-Khaburah,Ibrahim Bala,6,,normal,RSSSF
+200102-0010,Dhofar,Ahmed Khaled,61,,normal,RSSSF
+200102-0011,Dhofar,Ahmed Khaled,9,,normal,RSSSF
+200102-0011,Dhofar,Talal Al-Saifi,55,,normal,RSSSF
+200102-0011,Sur,Salah Tuwaini,17,,normal,RSSSF
+200102-0011,Sur,Mubarak Abdulla,67,,normal,RSSSF
+200102-0012,Sidab,Abdulsalam Ali,17,,normal,RSSSF
+200102-0012,Sidab,Abdulsalam Ali,43,,normal,RSSSF
+200102-0013,Al-Suwaiq,Wahid Bilal,16,,normal,RSSSF
+200102-0013,Al-Suwaiq,Yousef Abdulla,29,,normal,RSSSF
+200102-0013,Al-Suwaiq,Ibrahim Moussa,81,,penalti,RSSSF
+200102-0014,Al-Oruba de Sur,Hussain Yousef,31,,normal,RSSSF
+200102-0014,Al-Oruba de Sur,Mohammed Mubarak,45,,normal,RSSSF
+200102-0014,Oman Club,Mohammed Al-Hana'ee,32,,normal,RSSSF
+200102-0017,Dhofar,Talal Al-Saifi,76,,normal,RSSSF
+200102-0017,Oman Club,Khalifa Ayel,61,,normal,RSSSF
+200102-0018,Al-Khaburah,Abdulla Ali,81,,normal,RSSSF
+200102-0018,Al-Khaburah,Ibrahim Bala,90,,normal,RSSSF
+200102-0018,Ahli Sidab,Faysal Khamis,5,,normal,RSSSF
+200102-0018,Ahli Sidab,Haroon Khamis,20,,normal,RSSSF
+200102-0019,Sur,Saeed Khamis,84,,normal,RSSSF
+200102-0019,Sur,Amer Al-Hashmi,90,,normal,RSSSF
+200102-0020,Al-Seeb,Agai,9,,normal,RSSSF
+200102-0020,Al-Nasr de Salalah,Haytham Tabool,12,,normal,RSSSF
+200102-0021,Al-Oruba de Sur,Hussain Yousef,85,,normal,RSSSF
+200102-0021,Al-Seeb,As'ad Mubarak,9,,normal,RSSSF
+200102-0021,Al-Seeb,As'ad Mubarak,39,,normal,RSSSF
+200102-0022,Ahli Sidab,Tareq Shambaih,90,2,normal,RSSSF
+200102-0022,Sur,Muree Saeed,23,,normal,RSSSF
+200102-0023,Al-Suwaiq,Saeed Naser,70,,normal,RSSSF
+200102-0024,Sidab,Naser Salem,60,,normal,RSSSF
+200102-0024,Sidab,Naser Salem,76,,normal,RSSSF
+200102-0024,Sidab,Yahya Khmis,83,,normal,RSSSF
+200102-0024,Dhofar,Talal Al-Saifi,6,,normal,RSSSF
+200102-0024,Dhofar,Salem Al-Kathiri,38,,normal,RSSSF
+200102-0024,Dhofar,Ali Salem,79,,normal,RSSSF
+200102-0025,Al-Nasr de Salalah,Mohammed Abdulla,59,,normal,RSSSF
+200102-0025,Al-Khaburah,Ibrahim Bala,64,,normal,RSSSF
+200102-0026,Sur,Yousef Sultan,17,,normal,RSSSF
+200102-0027,Sidab,Zayed Juma,26,,normal,RSSSF
+200102-0027,Sidab,Naser Salem,83,,normal,RSSSF
+200102-0027,Sidab,Yousef Abdulla,90,,normal,RSSSF
+200102-0027,Al-Suwaiq,Fahad Subait,25,,normal,RSSSF
+200102-0028,Al-Seeb,Abdulmunem Suroor,43,,normal,RSSSF
+200102-0028,Dhofar,Salem Ahmed,15,,normal,RSSSF
+200102-0030,Al-Oruba de Sur,Mohammed El-Samadi,20,,normal,RSSSF
+200102-0031,Al-Oruba de Sur,Hussain Yousef,8,,normal,RSSSF
+200102-0033,Sidab,Frazer,48,,normal,RSSSF
+200102-0033,Ahli Sidab,Mubarak Musabeh,73,,normal,RSSSF
+200102-0035,Al-Khaburah,Ismail Sulaiman,12,,normal,RSSSF
+200102-0035,Al-Khaburah,Ibrahim Bala,32,,normal,RSSSF
+200102-0035,Oman Club,Abdulrahim Seyahook,69,,penalti,RSSSF
+200102-0036,Al-Oruba de Sur,Mohammed Hamad,58,,normal,RSSSF
+200102-0036,Al-Suwaiq,Yaser Abdulla,52,,normal,RSSSF
+200102-0036,Al-Suwaiq,Obaid Khater,82,,normal,RSSSF
+200102-0037,Oman Club,Hilal Hamad,12,,normal,RSSSF
+200102-0037,Oman Club,Rashed Abdulla,37,,normal,RSSSF
+200102-0037,Sur,Rabi'a Saleh,25,,normal,RSSSF
+200102-0037,Sur,Rabi'a Saleh,79,,penalti,RSSSF
+200102-0037,Sur,Esam Fayel,90,,normal,RSSSF
+200102-0039,Al-Seeb,Ahmed Al-Bosafi,10,,normal,RSSSF
+200102-0039,Al-Seeb,Ahmed Al-Bosafi,24,,normal,RSSSF
+200102-0039,Ahli Sidab,Peter John,52,,normal,RSSSF
+200102-0040,Dhofar,Salem Ahmed,16,,normal,RSSSF
+200102-0040,Dhofar,Salah Abdullatif,26,,normal,RSSSF
+200102-0042,Al-Oruba de Sur,Mohammed Rashed,12,,normal,RSSSF
+200102-0042,Al-Oruba de Sur,Mohammed Khalfan,76,,normal,RSSSF
+200102-0043,Al-Suwaiq,Nayef Obaid,35,,normal,RSSSF
+200102-0043,Al-Suwaiq,Ghanem Obaid,67,,normal,RSSSF
+200102-0043,Al-Suwaiq,Ghanem Obaid,78,,penalti,RSSSF
+200102-0043,Al-Suwaiq,Mohammed Amer,90,,normal,RSSSF
+200102-0043,Dhofar,Salem Ahmed,15,,normal,RSSSF
+200102-0043,Dhofar,Salah Abdullatif,45,,normal,RSSSF
+200102-0043,Dhofar,Talal Al-Saifi,72,,normal,RSSSF
+200102-0044,Al-Nasr de Salalah,Hussain A. Muqaibel,38,,normal,RSSSF
+200102-0048,Ahli Sidab,Faysal Khamis,19,,normal,RSSSF
+200102-0048,Ahli Sidab,Saeed Khamis,65,,normal,RSSSF
+200102-0048,Dhofar,Ahmed Farroq,13,,normal,RSSSF
+200102-0048,Dhofar,Salah Abdullatif,63,,penalti,RSSSF
+200102-0049,Oman Club,Muneer Ayel,55,,normal,RSSSF
+200102-0050,Al-Oruba de Sur,Hussain Ali,3,,normal,RSSSF
+200102-0050,Al-Oruba de Sur,Talal Khalfan,10,,normal,RSSSF
+200102-0050,Al-Oruba de Sur,Mohammed Mubarak,90,2,normal,RSSSF
+200102-0050,Sur,Mohammed Khamis,35,,normal,RSSSF
+200102-0051,Al-Suwaiq,Mohammed Amer,9,,normal,RSSSF
+200102-0051,Al-Suwaiq,Ghanem Obaid,32,,penalti,RSSSF
+200102-0051,Ahli Sidab,Nabil Bakhsh,60,,normal,RSSSF
+200102-0051,Ahli Sidab,Faysal Khamis,85,,normal,RSSSF
+200102-0052,Al-Seeb,Emad Sulaiman,19,,normal,RSSSF
+200102-0052,Al-Seeb,Emad Sulaiman,79,,normal,RSSSF
+200102-0052,Al-Seeb,Abdulmunem Suroor,90,,normal,RSSSF
+200102-0052,Oman Club,Abdulwaheed Sayahook,42,,normal,RSSSF
+200102-0052,Oman Club,Abdulwaheed Sayahook,47,,normal,RSSSF
+200102-0053,Sidab,Adel Salem,5,,normal,RSSSF
+200102-0053,Sidab,Adel Salem,72,,normal,RSSSF
+200102-0053,Sidab,Humood Khamis,90,1,normal,RSSSF
+200102-0053,Al-Nasr de Salalah,Hussain Ali,40,,normal,RSSSF
+200102-0053,Al-Nasr de Salalah,Ashraf Eid,58,,normal,RSSSF
+200102-0054,Dhofar,Talal Al-Saifi,31,,normal,RSSSF
+200102-0054,Dhofar,Salem Ahmed,68,,normal,RSSSF
+200102-0054,Dhofar,Ahmed Farooq,77,,penalti,RSSSF
+200102-0054,Dhofar,Ahmed Farooq,90,,normal,RSSSF
+200102-0054,Al-Khaburah,Khaled Hadeeb,89,,normal,RSSSF
+200304-0021,Al-Khaburah,Imad Ali,57,,normal,RSSSF
+200304-0021,Al-Khaburah,Khaled Salem,2,,normal,RSSSF
+200304-0021,Al-Nasr de Salalah,Majdi Shabaa,31,,normal,RSSSF
+200304-0021,Al-Nasr de Salalah,Majdi Shabaa,35,,normal,RSSSF
+200304-0021,Al-Nasr de Salalah,Walid Sayed,1,,normal,RSSSF
+200304-0024,Al-Suwaiq,Mohammed Amer,46,,normal,RSSSF
+200304-0024,Muscat,Peter John,75,,normal,RSSSF
+200304-0025,Dhofar,Hafiz Akil,90,2,normal,RSSSF
+200304-0025,Dhofar,Ahmed Salem,90,4,normal,RSSSF
+200304-0025,Saham,Ibrahim Farari,82,,normal,RSSSF
+200304-0026,Muscat,Abdulminem Srour,30,,normal,RSSSF
+200304-0026,Muscat,Bader Meymani,48,,normal,RSSSF
+200304-0026,Muscat,Bader Meymani,67,,normal,RSSSF
+200304-0026,Muscat,Peter John,56,,normal,RSSSF
+200304-0026,Muscat,Peter John,71,,normal,RSSSF
+200304-0026,Muscat,Adel Khalifa,90,2,normal,RSSSF
+200304-0028,Sur,Hamad Saloum,15,,normal,RSSSF
+200304-0028,Sur,Mohammed Zayed,68,,normal,RSSSF
+200304-0028,Sur,Adel Ali,87,,normal,RSSSF
+200304-0032,Muscat,Adel Khalifa,54,,normal,RSSSF
+200304-0032,Muscat,Bader Mahrouqi,90,,normal,RSSSF
+200304-0033,Al-Khaburah,Samir Salem,66,,normal,RSSSF
+200304-0033,Dhofar,Saif Sultan,33,,normal,RSSSF
+200304-0033,Dhofar,Mohammed Abdullah,87,,normal,RSSSF
+200304-0035,Al-Nasr de Salalah,Majdi Shaban,50,,normal,RSSSF
+200304-0035,Al-Nasr de Salalah,Majdi Shaban,52,,normal,RSSSF
+200304-0035,Al-Nasr de Salalah,Abdullah Said,55,,normal,RSSSF
+200304-0035,Al-Nasr de Salalah,Haitham Salem,70,,normal,RSSSF
+200304-0044,Oman Club,Yaqoub Sarhan,18,,normal,RSSSF
+200304-0044,Oman Club,Salem Habsi,53,,normal,RSSSF
+200304-0049,Muscat,Farid Ali al-Mazroui,32,,normal,RSSSF
+200304-0049,Muscat,Peter John,37,,normal,RSSSF
+200405-0001,Al-Tali'aa,Younes Ismail,63,,normal,RSSSF
+200405-0003,Al-Oruba de Sur,Ahmed Mubarak Kanou,18,,normal,RSSSF
+200405-0003,Al-Oruba de Sur,Mohamed Mubarak Al-Arimi,45,,normal,RSSSF
+200405-0003,Al-Oruba de Sur,Yaaqoub Jumaa,71,,normal,RSSSF
+200405-0004,Al-Khaburah,Doaij Khalfan Al-Qatiti,60,,normal,RSSSF
+200405-0004,Al-Seeb,Donald Robert,7,,normal,RSSSF
+200405-0004,Al-Seeb,Donald Robert,33,,normal,RSSSF
+200405-0004,Al-Seeb,Donald Robert,81,,normal,RSSSF
+200405-0004,Al-Seeb,Ismail Khalef,24,,normal,RSSSF
+200405-0004,Al-Seeb,Ismail Khalef,46,,normal,RSSSF
+200405-0004,Al-Seeb,Abdulfattah Srour,37,,normal,RSSSF
+200405-0005,Oman Club,Mohamed Mubarak,13,,normal,RSSSF
+200405-0005,Oman Club,Ayman Ayyad,22,,normal,RSSSF
+200405-0005,Oman Club,Ayman Ayyad,60,,normal,RSSSF
+200405-0005,Oman Club,Youssouf Al-Fawri,76,,normal,RSSSF
+200405-0006,Al-Nahda de Buraimi,Hassan Al-Ajami,35,,normal,RSSSF
+200405-0006,Al-Nahda de Buraimi,Hassan Al-Ajami,48,,normal,RSSSF
+200405-0006,Sur,Jebrail Augustine,9,,normal,RSSSF
+200405-0006,Sur,Jebrail Augustine,27,,normal,RSSSF
+200405-0006,Sur,Amer Sultan,88,,normal,RSSSF
+200405-0007,Al-Seeb,Mohamed Saeed,51,,normal,RSSSF
+200405-0007,Al-Seeb,Ali Mahmoud,77,,normal,RSSSF
+200405-0007,Al-Nasr de Salalah,Ahmed Ghanem,60,,normal,RSSSF
+200405-0007,Al-Nasr de Salalah,Ahmed Ghanem,82,,normal,RSSSF
+200405-0009,Al-Ittihad de Salalah,Ali Mohamed,5,,normal,RSSSF
+200405-0009,Al-Ittihad de Salalah,Ali Mohamed,26,,normal,RSSSF
+200405-0009,Al-Nahda de Buraimi,Mohamed Musabbah,39,,normal,RSSSF
+200405-0011,Al-Tali'aa,Yaaqoub Rabih,39,,normal,RSSSF
+200405-0011,Al-Tali'aa,Jalal Saleh,52,,normal,RSSSF
+200405-0011,Al-Tali'aa,Jalal Saleh,73,,normal,RSSSF
+200405-0012,Dhofar,Salah Abdullatif,57,,normal,RSSSF
+200405-0012,Oman Club,Haytham Massoud,37,,normal,RSSSF
+200405-0013,Al-Oruba de Sur,Massoud Suwayyed,65,,normal,RSSSF
+200405-0013,Al-Oruba de Sur,Talal Khalfan,90,,normal,RSSSF
+200405-0014,Al-Nasr de Salalah,Majdi Shaaban,37,,normal,RSSSF
+200405-0014,Al-Nasr de Salalah,Majdi Shaaban,64,,normal,RSSSF
+200405-0014,Al-Nasr de Salalah,Majdi Shaaban,90,,normal,RSSSF
+200405-0014,Al-Nasr de Salalah,Hussein Zaher,85,,normal,RSSSF
+200405-0014,Ahli Sidab,Nabil Bakash,24,,normal,RSSSF
+200405-0014,Ahli Sidab,Belhasan Mohyeddine,88,,normal,RSSSF
+200405-0015,Bahla,Mohamed Al-Hazili,86,,normal,RSSSF
+200405-0015,Al-Seeb,Donald Robert,43,,normal,RSSSF
+200405-0016,Oman Club,Mohamed Mubarak,86,,normal,RSSSF
+200405-0016,Al-Tali'aa,Mazen Al-Alawi,80,,normal,RSSSF
+200405-0017,Dhofar,Hashem Saleh,88,,normal,RSSSF
+200405-0018,Muscat,John Petagon,12,,normal,RSSSF
+200405-0018,Muscat,Salem Ismail,70,,normal,RSSSF
+200405-0019,Ahli Sidab,Qassem Massoud,70,,normal,RSSSF
+200405-0019,Al-Nahda de Buraimi,Eddy Homa,41,,normal,RSSSF
+200405-0019,Al-Nahda de Buraimi,Mohamed Musabbah,45,,normal,RSSSF
+200405-0020,Al-Oruba de Sur,Massoud Suwayyed,21,,normal,RSSSF
+200405-0020,Oman Club,Salem Gharib,45,,penalti,RSSSF
+200405-0021,Al-Khaburah,Naeem Salem Al-Briki,11,,normal,RSSSF
+200405-0021,Al-Khaburah,Saeed Khalfan,41,,normal,RSSSF
+200405-0021,Bahla,Ismail Khamis,43,,normal,RSSSF
+200405-0022,Al-Seeb,Abdulfattah Srour,69,,normal,RSSSF
+200405-0022,Al-Seeb,Abdulfattah Srour,90,,normal,RSSSF
+200405-0022,Al-Seeb,Abdullah Al-Kasbi,78,,normal,RSSSF
+200405-0022,Muscat,Badr Al-Mahrouqi,12,,penalti,RSSSF
+200405-0022,Muscat,Mohamed Al-Lowati,24,,normal,RSSSF
+200405-0022,Muscat,Mohamed Al-Lowati,43,,normal,RSSSF
+200405-0023,Al-Tali'aa,Younes Ismail,54,,normal,RSSSF
+200405-0023,Sur,Jebrail Augustine,15,,normal,RSSSF
+200405-0023,Sur,Jebrail Augustine,6,,normal,RSSSF
+200405-0024,Dhofar,Amin Rajab,11,,normal,RSSSF
+200405-0024,Dhofar,Seif Sultan,90,,normal,RSSSF
+200405-0025,Al-Nasr de Salalah,Majdi Shaabane,12,,normal,RSSSF
+200405-0025,Al-Nasr de Salalah,Ahmed Ghanem,66,,normal,RSSSF
+200405-0025,Al-Khaburah,Doaij Khalfan Al-Qatiti,77,,normal,RSSSF
+200405-0026,Bahla,Ismail Khamis,13,,penalti,RSSSF
+200405-0026,Al-Oruba de Sur,Rashed Ali,72,,normal,RSSSF
+200405-0027,Al-Nahda de Buraimi,Hassan Al-Ajami,14,,normal,RSSSF
+200405-0027,Al-Nahda de Buraimi,Hassan Al-Ajami,38,,penalti,RSSSF
+200405-0027,Al-Seeb,Abdulfattah Srour,3,,normal,RSSSF
+200405-0027,Al-Seeb,Abdulfattah Srour,55,,penalti,RSSSF
+200405-0027,Al-Seeb,Abdulfattah Srour,71,,normal,RSSSF
+200405-0027,Al-Seeb,Rashed Abdullah,33,,normal,RSSSF
+200405-0028,Oman Club,Suleyman Al-Shakiri,31,,normal,RSSSF
+200405-0029,Muscat,Mohamed Taqi,19,,normal,RSSSF
+200405-0029,Muscat,Mohamed Taqi,22,,normal,RSSSF
+200405-0030,Sur,Ali Salim,73,,normal,RSSSF
+200405-0030,Sur,Issam Fayel,76,,penalti,RSSSF
+200405-0030,Sur,Ahmed Eid,79,,normal,RSSSF
+200405-0030,Dhofar,Hani Al-Dhabet,16,,normal,RSSSF
+200405-0030,Dhofar,Hani Al-Dhabet,83,,normal,RSSSF
+200405-0030,Dhofar,Ahmed Salem,40,,normal,RSSSF
+200405-0030,Dhofar,Salem Ahmed,67,,normal,RSSSF
+200405-0030,Dhofar,Salem Ahmed,90,,normal,RSSSF
+200405-0031,Ahli Sidab,Mohamed Mansour,61,,normal,RSSSF
+200405-0031,Bahla,Seif Marzouqi,12,,penalti,RSSSF
+200405-0032,Al-Nahda de Buraimi,Mohamed Musabbah,40,,normal,RSSSF
+200405-0032,Al-Nahda de Buraimi,Mustapha Ali,71,,normal,RSSSF
+200405-0033,Sur,Mahmoud Khalfan,12,,penalti,RSSSF
+200405-0034,Al-Oruba de Sur,Saoud Suwayyed,47,,normal,RSSSF
+200405-0034,Al-Oruba de Sur,Mohamed Mubarak,89,,normal,RSSSF
+200405-0035,Oman Club,Haytham Massoud,17,,normal,RSSSF
+200405-0036,Dhofar,Hani Al-Dhabet,33,,normal,RSSSF
+200405-0036,Dhofar,Imad Mahmoud,44,,normal,RSSSF
+200405-0037,Bahla,Salvator Ikobo,12,,normal,RSSSF
+200405-0037,Al-Nasr de Salalah,Abdullah Saeed,7,,normal,RSSSF
+200405-0037,Al-Nasr de Salalah,Abdullah Saeed,81,,normal,RSSSF
+200405-0038,Al-Nahda de Buraimi,Ahmed Rajab,11,,contra,RSSSF
+200405-0038,Al-Oruba de Sur,Talal Al-Seifi,60,,normal,RSSSF
+200405-0038,Al-Oruba de Sur,Talal Al-Seifi,69,,normal,RSSSF
+200405-0040,Al-Ittihad de Salalah,Ismail Mohamed,11,,normal,RSSSF
+200405-0040,Al-Ittihad de Salalah,Mahfouz Rames,40,,normal,RSSSF
+200405-0040,Al-Ittihad de Salalah,Mahfouz Rames,71,,normal,RSSSF
+200405-0040,Al-Tali'aa,Mazen Al-Alawi,17,,normal,RSSSF
+200405-0040,Al-Tali'aa,Mazen Al-Alawi,39,,normal,RSSSF
+200405-0040,Al-Tali'aa,Jalal Saleh,50,,penalti,RSSSF
+200405-0041,Oman Club,Sultan Rashed,66,,contra,RSSSF
+200405-0042,Muscat,John Petagon,19,,normal,RSSSF
+200405-0042,Muscat,Ismail Youssouf,77,,normal,RSSSF
+200405-0042,Ahli Sidab,Ali Rashed,9,,normal,RSSSF
+200405-0042,Ahli Sidab,Mohamed Mansour,31,,normal,RSSSF
+200405-0042,Ahli Sidab,Mohamed Mansour,70,,normal,RSSSF
+200405-0043,Ahli Sidab,Ismail Mansour,4,,normal,RSSSF
+200405-0043,Ahli Sidab,Walid Hassan,21,,penalti,RSSSF
+200405-0043,Ahli Sidab,Walid Hassan,55,,normal,RSSSF
+200405-0043,Ahli Sidab,Ali Rashed,89,,normal,RSSSF
+200405-0043,Sur,Amer Sultan,77,,normal,RSSSF
+200405-0044,Al-Tali'aa,Ahmed Hadid,38,,normal,RSSSF
+200405-0044,Dhofar,Hani Al-Dhabet,12,,normal,RSSSF
+200405-0045,Al-Khaburah,Ismail Al-Ajami,65,,normal,RSSSF
+200405-0045,Al-Khaburah,Ismail Al-Ajami,85,,normal,RSSSF
+200405-0045,Al-Nahda de Buraimi,Youssouf Mohamed,9,,normal,RSSSF
+200405-0045,Al-Nahda de Buraimi,Hassan Al-Ajami,15,,normal,RSSSF
+200405-0045,Al-Nahda de Buraimi,Ahmed Mohamed,83,,normal,RSSSF
+200405-0046,Al-Nasr de Salalah,Hussein Mostaheel,11,,normal,RSSSF
+200405-0046,Al-Nasr de Salalah,Hussein Mostaheel,73,,normal,RSSSF
+200405-0046,Oman Club,Mounir Ayel,30,,normal,RSSSF
+200405-0046,Oman Club,Ismail Hekmi,80,,normal,RSSSF
+200405-0047,Al-Seeb,Abdullah Al-Kasbi,6,,normal,RSSSF
+200405-0047,Al-Seeb,Abdulfattah Srour,22,,normal,RSSSF
+200405-0047,Al-Seeb,Abdulfattah Srour,60,,normal,RSSSF
+200405-0047,Al-Ittihad de Salalah,Zaker Eid,14,,normal,RSSSF
+200405-0047,Al-Ittihad de Salalah,Zaker Eid,38,,normal,RSSSF
+200405-0048,Al-Oruba de Sur,Mohamed Mubarak Al-Arimi,29,,normal,RSSSF
+200405-0048,Muscat,Mohamed Falouh,10,,normal,RSSSF
+200405-0048,Muscat,John Petagon,31,,normal,RSSSF
+200405-0048,Muscat,Adel Khalifa,62,,normal,RSSSF
+200405-0049,Bahla,Ziad Askari,22,,normal,RSSSF
+200405-0049,Bahla,Ismail Khamis,39,,normal,RSSSF
+200405-0049,Bahla,Ismail Khamis,47,,normal,RSSSF
+200405-0049,Bahla,Ismail Khamis,50,,normal,RSSSF
+200405-0049,Al-Nahda de Buraimi,Mahmoud Sufian,13,,normal,RSSSF
+200405-0049,Al-Nahda de Buraimi,Hassan Al-Ajami,27,,normal,RSSSF
+200405-0050,Ahli Sidab,Mohamed Mansour,31,,normal,RSSSF
+200405-0050,Ahli Sidab,Mohamed Mansour,41,,normal,RSSSF
+200405-0050,Dhofar,Seif Sultan,18,,normal,RSSSF
+200405-0050,Dhofar,Ahmed Khaled,89,,normal,RSSSF
+200405-0051,Al-Oruba de Sur,Imad Ablas,11,,normal,RSSSF
+200405-0051,Al-Oruba de Sur,Imad Ablas,38,,normal,RSSSF
+200405-0051,Al-Oruba de Sur,Mohamed Hamad,90,,normal,RSSSF
+200405-0051,Al-Ittihad de Salalah,Ali Mohamed,76,,normal,RSSSF
+200405-0052,Al-Khaburah,Ismail Al-Ajami,3,,normal,RSSSF
+200405-0052,Sur,Mohsen Saleh,18,,normal,RSSSF
+200405-0052,Sur,Mohsen Saleh,90,,normal,RSSSF
+200405-0052,Sur,Ahmed Saeed,29,,normal,RSSSF
+200405-0052,Sur,Jebrail Augustine,73,,normal,RSSSF
+200405-0053,Al-Seeb,Talal Toayb,42,,normal,RSSSF
+200405-0054,Al-Nasr de Salalah,Hussein Mostaheel,73,,normal,RSSSF
+200405-0054,Muscat,Mohamed Al-Lowati,66,,normal,RSSSF
+200405-0055,Al-Nahda de Buraimi,Hassan Al-Ajami,25,,normal,RSSSF
+200405-0055,Al-Nahda de Buraimi,Youssouf Al-Noaymi,75,,normal,RSSSF
+200405-0055,Oman Club,Mounir Ayel,72,,normal,RSSSF
+200405-0056,Muscat,Mohamed Taqi,17,,normal,RSSSF
+200405-0056,Muscat,John Petagon,29,,normal,RSSSF
+200405-0056,Bahla,Edward Kawaga,48,,normal,RSSSF
+200405-0056,Bahla,Seif Al-Oufi,30,,normal,RSSSF
+200405-0056,Bahla,Mubarak Khamis,44,,normal,RSSSF
+200405-0057,Sur,Jebrail Augustine,13,,normal,RSSSF
+200405-0057,Sur,Jebrail Augustine,15,,normal,RSSSF
+200405-0057,Sur,Jebrail Augustine,86,,normal,RSSSF
+200405-0057,Sur,Amer Sultan,57,,normal,RSSSF
+200405-0057,Al-Nasr de Salalah,Abdullah Saeed,25,,normal,RSSSF
+200405-0059,Al-Tali'aa,Abdulaziz Hadid,70,,normal,RSSSF
+200405-0059,Al-Tali'aa,Abdulkhaleq Fayez,89,,normal,RSSSF
+200405-0060,Al-Ittihad de Salalah,Samir Saeed,18,,normal,RSSSF
+200405-0060,Al-Ittihad de Salalah,Mahfouz Ramez,46,,normal,RSSSF
+200405-0060,Al-Ittihad de Salalah,Zaker Eid,81,,normal,RSSSF
+200405-0060,Al-Khaburah,Ismail Al-Ajami,62,,normal,RSSSF
+200405-0060,Al-Khaburah,Doaij Khalifa,77,,normal,RSSSF
+200405-0061,Muscat,Mohamed Ahmed Taqi,53,,normal,RSSSF
+200405-0062,Al-Oruba de Sur,Mohamed Mubarak Al-Arimi,24,,normal,RSSSF
+200405-0062,Al-Oruba de Sur,Talal Al-Seifi,66,,normal,RSSSF
+200405-0062,Al-Tali'aa,Ahmed Hadid,29,,normal,RSSSF
+200405-0062,Al-Tali'aa,Haytham Mohamed,44,,normal,RSSSF
+200405-0062,Al-Tali'aa,Samir Sbeit,70,,normal,RSSSF
+200405-0063,Bahla,Younes Ahmed,31,,normal,RSSSF
+200405-0063,Sur,Jebrail Augustine,70,,normal,RSSSF
+200405-0065,Al-Nasr de Salalah,Abdullah Saeed,77,,penalti,RSSSF
+200405-0066,Ahli Sidab,Walid Hassan,63,,normal,RSSSF
+200405-0066,Al-Seeb,Abdullah Al-Sheen,17,,normal,RSSSF
+200405-0066,Al-Seeb,Abdullah Al-Sheen,75,,normal,RSSSF
+200405-0066,Al-Seeb,Abdulfattah Srour,80,,normal,RSSSF
+200405-0067,Muscat,John Petagon,17,,normal,RSSSF
+200405-0067,Muscat,John Petagon,50,,normal,RSSSF
+200405-0067,Al-Nahda de Buraimi,Hassan Al-Ajami,35,,normal,RSSSF
+200405-0069,Al-Ittihad de Salalah,Abdulmalek Abdulwahed,18,,normal,RSSSF
+200405-0069,Al-Ittihad de Salalah,Zaker Eid,60,,normal,RSSSF
+200405-0069,Bahla,Salvator Ikobo,62,,normal,RSSSF
+200405-0070,Al-Seeb,Sultan Al-Fliti,4,,normal,RSSSF
+200405-0070,Al-Seeb,Khalifa Al-Arimi,67,,normal,RSSSF
+200405-0070,Al-Seeb,Ahmed Al-Bousafi,76,,normal,RSSSF
+200405-0070,Al-Oruba de Sur,Talal Al-Seifi,7,,normal,RSSSF
+200405-0070,Al-Oruba de Sur,Jassem Mohamed,38,,normal,RSSSF
+200405-0070,Al-Oruba de Sur,Younes Mubarak,55,,normal,RSSSF
+200405-0070,Al-Oruba de Sur,Talal Khalfan,86,,normal,RSSSF
+200405-0071,Al-Tali'aa,Abdulaziz Hadid,45,,penalti,RSSSF
+200405-0071,Al-Khaburah,Doaij Khalfan Al-Qatiti,52,,normal,RSSSF
+200405-0071,Al-Khaburah,Khaled Salem,65,,normal,RSSSF
+200405-0074,Al-Nahda de Buraimi,Mohamed Omar,19,,contra,RSSSF
+200405-0074,Al-Nahda de Buraimi,Hassan Al-Ajami,81,,normal,RSSSF
+200405-0075,Sur,Amer Sultan,19,,normal,RSSSF
+200405-0075,Al-Oruba de Sur,Mohamed Mubarak Al-Arimi,18,,normal,RSSSF
+200405-0075,Al-Oruba de Sur,Mohamed Mubarak Al-Arimi,55,,normal,RSSSF
+200405-0076,Al-Ittihad de Salalah,Zaker Eid,88,,normal,RSSSF
+200405-0076,Ahli Sidab,Walid Hassan,27,,normal,RSSSF
+200405-0078,Muscat,Mohamed Al-Lowati,17,,normal,RSSSF
+200405-0078,Muscat,Mohamed Al-Lowati,44,,normal,RSSSF
+200405-0078,Al-Khaburah,Doaij Khalfan Al-Qatiti,10,,normal,RSSSF
+200405-0078,Al-Khaburah,Ismail Al-Ajami,63,,normal,RSSSF
+200809-0002,Al-Shabab de Barka,Sultan Toqi,43,,normal,RSSSF
+200809-0002,Al-Shabab de Barka,Saleem Khasif,65,,normal,RSSSF
+200809-0002,Al-Shabab de Barka,Sami al Saadi,70,,normal,RSSSF
+200809-0002,Sur,Jose,48,,normal,RSSSF
+200809-0005,Al-Oruba de Sur,Younis Mubarak,42,,normal,RSSSF
+200809-0005,Al-Nasr de Salalah,Hisham Saleh,55,,normal,RSSSF
+200809-0005,Al-Nasr de Salalah,Mohammed Mubarak,59,,normal,RSSSF

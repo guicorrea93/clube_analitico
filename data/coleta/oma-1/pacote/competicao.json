@@ -1,0 +1,16 @@
+{
+ "slug": "oma-1",
+ "nome": "Campeonato Omanense",
+ "nome_curto": "Omanense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "OMA",
+ "pais_nome": "Omã",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Omanense",
+ "menu_painel": "Omã · 1ª divisão",
+ "do_painel": "do Campeonato Omanense",
+ "o_painel": "o Campeonato Omanense",
+ "observacao": "liga nacional desde 1975/76 pela lista de campeões da RSSSF (Omani League; Oman Mobile League, Oman Elite League e, desde 2013/14, Oman Professional League); de 1975/76 a 1993/94 quase só os campeões"
+}
