@@ -1,0 +1,73 @@
+{{Infobox football league season
+  | season             = 1945
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1944 Úrvalsdeild|1944]]
+  | next_season = [[1946 Úrvalsdeild|1946]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1945 season.
+==Overview==
+It was contested by 4 teams, and [[Valur men's football|Valur]] won the championship. [[Knattspyrnufélag Reykjavíkur|KR]]'s Hörður Óskarsson was the top scorer with 6 goals.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=VAL|name_VAL=[[Valur men's football|Valur]]
+|team2=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team3=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team4=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+
+|win_VAL=3|draw_VAL=0|loss_VAL=0|gf_VAL=15|ga_VAL=0|status_VAL=C
+|win_KR =2|draw_KR =0|loss_KR =1|gf_KR =10|ga_KR =1
+|win_FRA=0|draw_FRA=1|loss_FRA=2|gf_FRA=1|ga_FRA=12
+|win_VIK=0|draw_VIK=1|loss_VIK=2|gf_VIK=1|ga_VIK=14
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=VAL|team2=KR|team3=FRA|team4=VÍK
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_KR=1–0
+|match_VAL_FRA=5–0
+|match_VAL_VÍK=9–0
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_VAL=
+|match_KR_FRA=6–0
+|match_KR_VÍK=4–0
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_VAL=
+|match_FRA_KR=
+|match_FRA_VÍK=1–1
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_VAL=
+|match_VÍK_KR=
+|match_VÍK_FRA=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1944–45 in European football (UEFA)}}
+{{1945–46 in European football (UEFA)}}
+
+{{DEFAULTSORT:1945 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1945 in European association football leagues|Iceland]]
+[[Category:1945 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

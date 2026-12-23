@@ -1,0 +1,1181 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992,Primeira fase,A,1,Dynamo Moscow,Dynamo Moscow,18,10,4,4,35,16,24,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,2,Lokomotiv Moscow,Lokomotiv Moscow,18,9,6,3,23,14,24,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,3,Spartak Vladikavkaz,Spartak Vladikavkaz,18,9,5,4,31,18,23,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,4,CSKA Moscow,CSKA Moscow,18,9,5,4,29,20,23,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,5,Tekstilshchik Kamyshin,Tekstilshchik Kamyshin,18,8,5,5,20,17,21,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,6,Uralmash Yekaterinburg,Ural Yekaterinburg,18,8,3,7,28,29,19,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,7,Okean Nakhodka,Okean Nakhodka,18,7,4,7,24,25,18,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,8,Fakel Voronezh,Fakel Voronezh,18,4,6,8,10,19,14,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,9,Dynamo Stavropol,Dynamo Stavropol,18,4,1,13,14,31,9,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,10,Dynamo-Gazovik Tyumen,Tyumen,18,2,1,15,11,36,5,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,A,1,Dinamo Moskva,Dynamo Moscow,18,10,4,4,35,16,24,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,2,Lokomotiv Moskva,Lokomotiv Moscow,18,9,6,3,23,14,24,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,3,Spartak Vladikavkaz,Spartak Vladikavkaz,18,9,5,4,31,18,23,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,4,CSKA Moskva,CSKA Moscow,18,9,5,4,29,20,23,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,5,Textilshchik Kamyshin,Tekstilshchik Kamyshin,18,8,5,5,20,17,21,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,6,UralMash Yekaterinburg,Ural Yekaterinburg,18,8,3,7,28,29,19,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,7,Okean Nakhodka,Okean Nakhodka,18,7,4,7,24,25,18,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,8,Fakel Voronezh,Fakel Voronezh,18,4,6,8,10,19,14,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,9,Dinamo Stavropol,Dynamo Stavropol,18,4,1,13,14,31,9,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,A,10,Dinamo-Gazovik Tyumen,Tyumen,18,2,1,15,11,36,5,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,1,Spartak Moscow,Spartak Moscow,18,11,6,1,35,9,28,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,2,Asmaral Moscow,Presnya Moscow,18,11,4,3,34,21,26,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,3,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,18,7,9,2,16,11,23,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,4,Rostselmash,Rostov,18,7,6,5,20,17,20,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,5,Krylia Sovetov Samara,Krylia Sovetov Samara,18,5,8,5,12,19,18,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,6,Torpedo Moscow,Torpedo Moscow,18,7,3,8,20,20,17,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,7,Rotor Volgograd,Rotor Volgograd,18,6,4,8,23,19,16,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,8,Zenit St. Petersburg,Zenit Saint Petersburg,18,4,6,8,21,35,14,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,9,Kuban Krasnodar,Kuban Krasnodar,18,3,6,9,19,30,12,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,10,Shinnik Yaroslavl,Shinnik Yaroslavl,18,1,4,13,11,30,6,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Primeira fase,B,1,Spartak Moskva,Spartak Moscow,18,11,6,1,35,9,28,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,2,Asmaral Moskva,Presnya Moscow,18,11,4,3,34,21,26,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,3,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,18,7,9,2,16,11,23,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,4,RostSelMash Rostov-na-Donu,Rostov,18,7,6,5,20,17,20,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,5,Krylya Sovetov Samara,Krylia Sovetov Samara,18,5,8,5,12,19,18,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,6,Torpedo Moskva,Torpedo Moscow,18,7,3,8,20,20,17,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,7,Rotor Volgograd,Rotor Volgograd,18,6,4,8,23,19,16,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,8,Zenit Sankt-Peterburg,Zenit Saint Petersburg,18,4,6,8,21,35,14,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,9,Kuban Krasnodar,Kuban Krasnodar,18,3,6,9,19,30,12,https://www.rsssf.org/tablesr/rus92.html
+1992,Primeira fase,B,10,Shinnik Yaroslavl,Shinnik Yaroslavl,18,1,4,13,11,30,6,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,1,Spartak Moscow,Spartak Moscow,14,10,4,0,36,12,24,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,2,Spartak Vladikavkaz,Spartak Vladikavkaz,14,7,3,4,26,20,17,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,3,Dynamo Moscow,Dynamo Moscow,14,6,4,4,26,21,16,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,4,Lokomotiv Moscow,Lokomotiv Moscow,14,5,5,4,14,15,15,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,5,CSKA Moscow,CSKA Moscow,14,5,4,5,25,19,14,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,6,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,14,2,7,5,10,18,11,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,7,Asmaral Moscow,Presnya Moscow,14,3,3,8,17,36,9,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,8,Rostselmash,Rostov,14,1,4,9,3,16,6,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo do título,,1,Spartak Moskva,Spartak Moscow,14,10,4,0,36,12,24,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,2,Spartak Vladikavkaz,Spartak Vladikavkaz,14,7,3,4,26,20,17,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,3,Dinamo Moskva,Dynamo Moscow,14,6,4,4,26,21,16,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,4,Lokomotiv Moskva,Lokomotiv Moscow,14,5,5,4,14,15,15,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,5,CSKA Moskva,CSKA Moscow,14,5,4,5,25,19,14,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,6,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,14,2,7,5,10,18,11,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,7,Asmaral Moskva,Presnya Moscow,14,3,3,8,17,36,9,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo do título,,8,RostSelMash Rostov-na-Donu,Rostov,14,1,4,9,3,16,6,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,1,Uralmash Yekaterinburg,Ural Yekaterinburg,22,12,6,4,40,21,30,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,2,Tekstilshchik Kamyshin,Tekstilshchik Kamyshin,22,12,4,6,23,13,28,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,3,Torpedo Moscow,Torpedo Moscow,22,12,4,6,27,17,28,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,4,Rotor Volgograd,Rotor Volgograd,22,11,4,7,35,22,26,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,5,Okean Nakhodka,Okean Nakhodka,22,10,5,7,26,26,25,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,6,Krylia Sovetov Samara,Krylia Sovetov Samara,22,9,7,6,22,16,25,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,7,Dynamo Stavropol,Dynamo Stavropol,22,10,4,8,27,23,24,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,8,Zenit St. Petersburg,Zenit Saint Petersburg,22,9,6,7,30,25,24,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,9,Fakel Voronezh,Fakel Voronezh,22,9,4,9,17,17,22,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,10,Kuban Krasnodar,Kuban Krasnodar,22,4,6,12,16,35,14,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,11,Shinnik Yaroslavl,Shinnik Yaroslavl,22,3,5,14,19,34,11,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,12,Dynamo-Gazovik Tyumen,Tyumen,22,3,1,18,16,49,7,https://en.wikipedia.org/wiki/1992_Russian_Top_League
+1992,Grupo de rebaixamento,,9,UralMash Yekaterinburg,Ural Yekaterinburg,22,12,6,4,40,21,30,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,10,Textilshchik Kamyshin,Tekstilshchik Kamyshin,22,12,4,6,23,13,28,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,11,Torpedo Moskva,Torpedo Moscow,22,12,4,6,27,17,28,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,12,Rotor Volgograd,Rotor Volgograd,22,11,4,7,35,22,26,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,13,Okean Nakhodka,Okean Nakhodka,22,10,5,7,26,26,25,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,22,9,7,6,22,16,25,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,15,Dinamo Stavropol,Dynamo Stavropol,22,10,4,8,27,23,24,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,16,Zenit Sankt-Peterburg,Zenit Saint Petersburg,22,9,6,7,30,25,24,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,17,Fakel Voronezh,Fakel Voronezh,22,9,4,9,17,17,22,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,18,Kuban Krasnodar,Kuban Krasnodar,22,4,6,12,16,35,14,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,19,Shinnik Yaroslavl,Shinnik Yaroslavl,22,3,5,14,19,34,11,https://www.rsssf.org/tablesr/rus92.html
+1992,Grupo de rebaixamento,,20,Dinamo-Gazovik Tyumen,Tyumen,22,3,1,18,16,49,7,https://www.rsssf.org/tablesr/rus92.html
+1993,Liga,,1,Spartak Moscow,Spartak Moscow,34,21,11,2,81,18,53,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,2,Rotor Volgograd,Rotor Volgograd,34,17,8,9,56,35,42,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,3,Dynamo Moscow,Dynamo Moscow,34,16,10,8,65,38,42,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,4,Tekstilshchik Kamyshin,Tekstilshchik Kamyshin,34,14,11,9,45,34,39,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,5,Lokomotiv Moscow,Lokomotiv Moscow,34,14,11,9,45,29,39,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,6,Spartak Vladikavkaz,Spartak Vladikavkaz,34,16,6,12,49,45,38,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,7,Torpedo Moscow,Torpedo Moscow,34,15,8,11,35,40,38,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,8,Uralmash Yekaterinburg,Ural Yekaterinburg,34,16,4,14,51,52,36,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,9,KAMAZ Naberezhnye Chelny,KAMAZ Naberezhnye Chelny,34,12,6,16,45,53,30,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,10,CSKA Moscow,CSKA Moscow,34,12,6,16,43,45,30,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,11,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,34,12,6,16,34,49,30,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,12,Dynamo Stavropol,Dynamo Stavropol,34,11,8,15,39,49,30,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,13,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,34,10,10,14,52,62,30,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,14,Krylia Sovetov Samara,Krylia Sovetov Samara,34,9,12,13,37,47,30,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,15,Luch Vladivostok,Luch Vladivostok,34,11,7,16,29,56,29,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,16,Okean Nakhodka,Okean Nakhodka,34,10,8,16,28,40,28,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,17,Rostselmash,Rostov,34,8,12,14,35,52,28,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,18,Asmaral Moscow,Presnya Moscow,34,7,6,21,28,53,20,https://en.wikipedia.org/wiki/1993_Russian_Top_League
+1993,Liga,,1,Spartak Moskva,Spartak Moscow,34,21,11,2,81,18,53,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,2,Rotor Volgograd,Rotor Volgograd,34,17,8,9,56,35,42,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,3,Dinamo Moskva,Dynamo Moscow,34,16,10,8,65,38,42,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,4,Textilshchik Kamyshin,Tekstilshchik Kamyshin,34,14,11,9,45,34,39,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,5,Lokomotiv Moskva,Lokomotiv Moscow,34,14,11,9,45,29,39,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,6,Spartak Vladikavkaz,Spartak Vladikavkaz,34,16,6,12,49,45,38,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,7,Torpedo Moskva,Torpedo Moscow,34,15,8,11,35,40,38,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,8,UralMash Yekaterinburg,Ural Yekaterinburg,34,16,4,14,51,52,36,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,9,CSKA Moskva,CSKA Moscow,34,12,6,16,43,45,30,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,10,KamAZ Naberezhnyye Chelny,KAMAZ Naberezhnye Chelny,34,12,6,16,45,53,30,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,11,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,34,12,6,16,34,49,30,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,12,Dinamo Stavropol,Dynamo Stavropol,34,11,8,15,39,49,30,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,13,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,34,10,10,14,52,62,30,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,34,9,12,13,37,47,30,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,15,Luch Vladivostok,Luch Vladivostok,34,11,7,16,29,56,29,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,16,Okean Nakhodka,Okean Nakhodka,34,10,8,16,28,40,28,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,17,RostSelMash Rostov-na-Donu,Rostov,34,8,12,14,35,52,28,https://www.rsssf.org/tablesr/rus93.html
+1993,Liga,,18,Asmaral Moskva,Presnya Moscow,34,7,6,21,28,53,20,https://www.rsssf.org/tablesr/rus93.html
+1994,Liga,,1,Spartak Moscow,Spartak Moscow,30,21,8,1,73,21,50,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,2,Dynamo Moscow,Dynamo Moscow,30,13,13,4,55,35,39,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,12,12,6,49,28,36,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,4,Rotor Volgograd,Rotor Volgograd,30,10,16,4,39,23,36,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,5,Spartak Vladikavkaz,Spartak Vladikavkaz,30,11,11,8,32,34,33,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,6,KAMAZ Naberezhnye Chelny,KAMAZ Naberezhnye Chelny,30,11,9,10,38,38,31,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,7,Tekstilshchik Kamyshin,Tekstilshchik Kamyshin,30,12,6,12,32,36,30,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,8,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,30,11,8,11,34,34,30,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,9,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,8,11,11,44,48,27,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,10,CSKA Moscow,CSKA Moscow,30,8,10,12,30,32,26,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,11,Torpedo Moscow,Torpedo Moscow,30,7,12,11,28,37,26,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,12,Dynamo-Gazovik Tyumen,Tyumen,30,7,10,13,24,49,24,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,13,Krylia Sovetov Samara,Krylia Sovetov Samara,30,6,12,12,30,51,24,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,14,Uralmash Yekaterinburg,Ural Yekaterinburg,30,7,9,14,33,49,23,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,15,Dynamo Stavropol,Dynamo Stavropol,30,6,11,13,25,34,23,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,16,Lada-Togliatti,Lada-Tolyatti,30,6,10,14,24,41,22,https://en.wikipedia.org/wiki/1994_Russian_Top_League
+1994,Liga,,1,Spartak Moskva,Spartak Moscow,30,21,8,1,73,21,50,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,2,Dinamo Moskva,Dynamo Moscow,30,13,13,4,55,35,39,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,3,Lokomotiv Moskva,Lokomotiv Moscow,30,12,12,6,49,28,36,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,4,Rotor Volgograd,Rotor Volgograd,30,10,16,4,39,23,36,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,5,Spartak Vladikavkaz,Spartak Vladikavkaz,30,11,11,8,32,34,33,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,6,KamAZ Naberezhnyye Chelny,KAMAZ Naberezhnye Chelny,30,11,9,10,38,38,31,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,7,Textilshchik Kamyshin,Tekstilshchik Kamyshin,30,12,6,12,32,36,30,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,8,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,30,11,8,11,34,34,30,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,9,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,8,11,11,44,48,27,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,10,CSKA Moskva,CSKA Moscow,30,8,10,12,30,32,26,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,11,Torpedo Moskva,Torpedo Moscow,30,7,12,11,28,37,26,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,12,Dinamo-Gazovik Tyumen,Tyumen,30,7,10,13,24,49,24,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,13,Krylya Sovetov Samara,Krylia Sovetov Samara,30,6,12,12,30,51,24,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,14,UralMash Yekaterinburg,Ural Yekaterinburg,30,7,9,14,33,49,23,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,15,Dinamo Stavropol,Dynamo Stavropol,30,6,11,13,25,34,23,https://www.rsssf.org/tablesr/rus94.html
+1994,Liga,,16,Lada Togliatti,Lada-Tolyatti,30,6,10,14,24,41,22,https://www.rsssf.org/tablesr/rus94.html
+1995,Liga,,1,Spartak-Alania Vladikavkaz,Spartak Vladikavkaz,30,22,5,3,63,21,71,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,2,Lokomotiv Moscow,Lokomotiv Moscow,30,20,5,5,52,23,65,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,3,Spartak Moscow,Spartak Moscow,30,19,6,5,76,26,63,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,4,Dynamo Moscow,Dynamo Moscow,30,16,8,6,45,29,56,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,5,Torpedo Moscow,Torpedo Moscow,30,16,7,7,40,30,55,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,6,CSKA Moscow,CSKA Moscow,30,16,5,9,56,34,53,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,7,Rotor Volgograd,Rotor Volgograd,30,11,7,12,62,49,40,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,8,Uralmash Yekaterinburg,Ural Yekaterinburg,30,12,3,15,43,47,39,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,9,KAMAZ Naberezhnye Chelny,KAMAZ Naberezhnye Chelny,30,10,8,12,34,30,38,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,10,Tekstilshchik Kamyshin,Tekstilshchik Kamyshin,30,9,7,14,37,41,34,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,11,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,10,2,18,32,62,32,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,12,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,30,6,11,13,28,42,29,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,13,Rostselmash,Rostov,30,8,4,18,35,56,28,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,14,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,8,4,18,36,69,28,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,15,Krylia Sovetov Samara,Krylia Sovetov Samara,30,6,8,16,34,65,26,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,16,Dynamo-Gazovik Tyumen,Tyumen,30,3,6,21,28,77,15,https://en.wikipedia.org/wiki/1995_Russian_Top_League
+1995,Liga,,1,Spartak-Alania Vladikavkaz,Spartak Vladikavkaz,30,22,5,3,63,21,71,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,20,5,5,52,23,65,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,3,Spartak Moskva,Spartak Moscow,30,19,6,5,76,26,63,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,4,Dinamo Moskva,Dynamo Moscow,30,16,8,6,45,29,56,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,5,Torpedo Moskva,Torpedo Moscow,30,16,7,7,40,30,55,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,6,CSKA Moskva,CSKA Moscow,30,16,5,9,56,34,53,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,7,Rotor Volgograd,Rotor Volgograd,30,11,7,12,62,49,40,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,8,UralMash Yekaterinburg,Ural Yekaterinburg,30,12,3,15,43,47,39,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,9,KamAZ-Chally Naberezhnyye Chelny,KAMAZ Naberezhnye Chelny,30,10,8,12,34,30,38,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,10,Textilshchik Kamyshin,Tekstilshchik Kamyshin,30,9,7,14,37,41,34,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,11,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,10,2,18,32,62,32,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,12,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,30,5,11,14,28,42,29,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,13,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,8,4,18,36,69,28,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,14,RostSelMash Rostov-na-Donu,Rostov,30,8,4,18,35,56,28,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,15,Krylya Sovetov Samara,Krylia Sovetov Samara,30,6,8,16,34,65,26,https://www.rsssf.org/tablesr/rus95.html
+1995,Liga,,16,Dinamo-Gazovik Tyumen,Tyumen,30,3,6,21,28,77,15,https://www.rsssf.org/tablesr/rus95.html
+1996,Liga,,1,Spartak Moscow,Spartak Moscow,34,21,9,4,70,34,72,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,2,Alania Vladikavkaz,Spartak Vladikavkaz,34,22,6,6,64,35,72,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,3,Rotor Volgograd,Rotor Volgograd,34,21,7,6,58,27,70,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,4,Dynamo Moscow,Dynamo Moscow,34,20,7,7,60,35,67,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,5,CSKA Moscow,CSKA Moscow,34,20,6,8,58,35,66,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,6,Lokomotiv Moscow,Lokomotiv Moscow,34,15,10,9,46,31,55,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,7,Baltika Kaliningrad,Baltika Kaliningrad,34,12,10,12,44,35,46,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,8,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,34,13,6,15,39,50,45,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,9,Krylia Sovetov Samara,Krylia Sovetov Samara,34,12,9,13,31,38,45,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,10,Zenit St. Petersburg,Zenit Saint Petersburg,34,13,4,17,32,37,43,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,11,Rostselmash,Rostov,34,11,8,15,58,60,41,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,12,Torpedo-Luzhniki Moscow,Torpedo Moscow,34,10,11,13,42,51,41,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,13,Chernomorets Novorossiysk,Chernomorets Novorossiysk,34,11,6,17,38,51,39,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,14,KAMAZ-Chally Naberezhnye Chelny,KAMAZ Naberezhnye Chelny,34,10,6,18,43,57,36,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,15,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,34,10,6,18,38,57,36,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,16,Uralmash Yekaterinburg,Ural Yekaterinburg,34,8,9,17,38,57,33,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,17,Energiya-Tekstilshchik Kamyshin,Tekstilshchik Kamyshin,34,4,12,18,25,48,24,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,18,Lada-Togliatti,Lada-Tolyatti,34,4,6,24,18,64,18,https://en.wikipedia.org/wiki/1996_Russian_Top_League
+1996,Liga,,1,Alania Vladikavkaz,Spartak Vladikavkaz,34,22,6,6,64,35,72,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,2,Spartak Moskva,Spartak Moscow,34,21,9,4,70,34,72,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,3,Rotor Volgograd,Rotor Volgograd,34,21,7,6,58,27,70,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,4,Dinamo Moskva,Dynamo Moscow,34,20,7,7,60,35,67,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,5,CSKA Moskva,CSKA Moscow,34,20,6,8,58,35,66,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,6,Lokomotiv Moskva,Lokomotiv Moscow,34,15,10,9,46,31,55,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,7,Baltika Kaliningrad,Baltika Kaliningrad,34,12,10,12,44,35,46,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,8,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,34,13,6,15,39,50,45,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,9,Krylya Sovetov Samara,Krylia Sovetov Samara,34,12,9,13,31,38,45,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,10,Zenit Sankt-Peterburg,Zenit Saint Petersburg,34,13,4,17,32,37,43,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,11,RostSelMash Rostov-na-Donu,Rostov,34,11,8,15,58,60,41,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,12,Torpedo-Luzhniki Moskva,Torpedo Moscow,34,10,11,13,42,51,41,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,13,Chernomorets Novorossiysk,Chernomorets Novorossiysk,34,11,6,17,38,51,39,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,14,KamAZ-Chally Naberezhnyye Chelny,KAMAZ Naberezhnye Chelny,34,10,6,18,43,57,36,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,15,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,34,10,6,18,38,57,36,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,16,UralMash Yekaterinburg,Ural Yekaterinburg,34,8,9,17,38,57,33,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,17,Energy-Textilshchik Kamyshin,Tekstilshchik Kamyshin,34,4,12,18,25,48,24,https://www.rsssf.org/tablesr/rus96.html
+1996,Liga,,18,Lada Togliatti,Lada-Tolyatti,34,4,6,24,18,64,18,https://www.rsssf.org/tablesr/rus96.html
+1997,Liga,,1,Spartak Moscow,Spartak Moscow,34,22,7,5,67,30,73,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,2,Rotor Volgograd,Rotor Volgograd,34,20,8,6,54,27,68,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,3,Dynamo Moscow,Dynamo Moscow,34,19,11,4,50,20,68,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,4,Shinnik Yaroslavl,Shinnik Yaroslavl,34,15,10,9,38,35,55,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,5,Lokomotiv Moscow,Lokomotiv Moscow,34,15,9,10,47,37,54,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,6,Chernomorets Novorossiysk,Chernomorets Novorossiysk,34,13,14,7,40,26,53,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,7,Krylia Sovetov Samara,Krylia Sovetov Samara,34,14,7,13,32,30,49,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,8,Zenit St. Petersburg,Zenit Saint Petersburg,34,13,10,11,28,29,49,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,9,Baltika Kaliningrad,Baltika Kaliningrad,34,11,16,7,38,33,49,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,10,Alania Vladikavkaz,Spartak Vladikavkaz,34,14,4,16,52,42,46,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,11,Torpedo Moscow,Torpedo Moscow,34,13,6,15,50,46,45,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,12,CSKA Moscow,CSKA Moscow,34,11,9,14,31,42,42,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,13,Rostselmash,Rostov,34,9,14,11,34,38,41,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,14,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,34,11,7,16,38,51,40,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,15,Tyumen,Tyumen,34,9,7,18,28,46,34,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,16,Fakel Voronezh,Fakel Voronezh,34,7,5,22,25,49,26,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,17,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,34,6,5,23,26,60,23,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,18,KAMAZ Naberezhnye Chelny,KAMAZ Naberezhnye Chelny,34,8,3,23,38,75,21,https://en.wikipedia.org/wiki/1997_Russian_Top_League
+1997,Liga,,1,Spartak Moskva,Spartak Moscow,34,22,7,5,67,30,73,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,2,Rotor Volgograd,Rotor Volgograd,34,20,8,6,54,27,68,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,3,Dinamo Moskva,Dynamo Moscow,34,19,11,4,50,20,68,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,4,Shinnik Yaroslavl,Shinnik Yaroslavl,34,15,10,9,38,35,55,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,5,Lokomotiv Moskva,Lokomotiv Moscow,34,15,9,10,47,37,54,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,6,Chernomorets Novorossiysk,Chernomorets Novorossiysk,34,13,14,7,40,26,53,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,7,Krylya Sovetov Samara,Krylia Sovetov Samara,34,14,7,13,32,30,49,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,8,Zenit Sankt-Peterburg,Zenit Saint Petersburg,34,13,10,11,28,29,49,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,9,Baltika Kaliningrad,Baltika Kaliningrad,34,11,16,7,38,33,49,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,10,Alania Vladikavkaz,Spartak Vladikavkaz,34,14,4,16,52,42,46,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,11,Torpedo-Luzhniki Moskva,Torpedo Moscow,34,13,6,15,50,46,45,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,12,CSKA Moskva,CSKA Moscow,34,11,9,14,31,42,42,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,13,RostSelMash Rostov-na-Donu,Rostov,34,9,14,11,34,38,41,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,14,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,34,11,7,16,38,51,40,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,15,FK Tyumen,Tyumen,34,9,7,18,28,46,34,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,16,Fakel Voronezh,Fakel Voronezh,34,7,5,22,25,49,26,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,17,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,34,6,5,23,26,60,23,https://www.rsssf.org/tablesr/rus97.html
+1997,Liga,,18,KamAZ-Chally Naberezhnyye Chelny,KAMAZ Naberezhnye Chelny,34,8,3,23,38,75,21,https://www.rsssf.org/tablesr/rus97.html
+1998,Liga,,1,Spartak Moscow,Spartak Moscow,30,17,8,5,58,27,59,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,2,CSKA Moscow,CSKA Moscow,30,17,5,8,50,22,56,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,16,7,7,45,28,55,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,4,Rotor Volgograd,Rotor Volgograd,30,12,12,6,52,37,48,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,5,Zenit St. Petersburg,Zenit Saint Petersburg,30,12,11,7,42,25,47,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,6,Rostselmash,Rostov,30,11,11,8,42,38,44,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,7,Uralan Elista,Elista,30,12,6,12,39,41,42,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,8,Alania Vladikavkaz,Spartak Vladikavkaz,30,11,7,12,46,39,40,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,9,Dynamo Moscow,Dynamo Moscow,30,8,15,7,31,30,39,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,10,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,9,11,10,38,38,38,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,11,Torpedo Moscow,Torpedo Moscow,30,9,10,11,38,34,37,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,12,Krylia Sovetov Samara,Krylia Sovetov Samara,30,9,8,13,25,37,35,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,13,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,9,8,13,31,48,35,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,14,Shinnik Yaroslavl,Shinnik Yaroslavl,30,9,8,13,30,40,35,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,15,Baltika Kaliningrad,Baltika Kaliningrad,30,7,11,12,32,43,32,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,16,Tyumen,Tyumen,30,2,2,26,17,89,8,https://en.wikipedia.org/wiki/1998_Russian_Top_Division
+1998,Liga,,1,Spartak Moskva,Spartak Moscow,30,17,8,5,58,27,59,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,2,CSKA Moskva,CSKA Moscow,30,17,5,8,50,22,56,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,3,Lokomotiv Moskva,Lokomotiv Moscow,30,16,7,7,45,28,55,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,4,Rotor Volgograd,Rotor Volgograd,30,12,12,6,52,37,48,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,5,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,12,11,7,42,25,47,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,6,RostSelMash Rostov-na-Donu,Rostov,30,11,11,8,42,38,44,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,7,Uralan Elista,Elista,30,12,6,12,39,41,42,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,8,Alania Vladikavkaz,Spartak Vladikavkaz,30,11,7,12,46,39,40,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,9,Dinamo Moskva,Dynamo Moscow,30,8,15,7,31,30,39,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,10,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,9,11,10,38,38,38,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,11,Torpedo Moskva,Torpedo Moscow,30,9,10,11,38,34,37,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,12,Krylya Sovetov Samara,Krylia Sovetov Samara,30,9,8,13,25,37,35,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,13,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,9,8,13,31,48,35,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,14,Shinnik Yaroslavl,Shinnik Yaroslavl,30,9,8,13,30,40,35,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,15,Baltika Kaliningrad,Baltika Kaliningrad,30,7,11,12,32,43,32,https://www.rsssf.org/tablesr/rus98.html
+1998,Liga,,16,FK Tyumen,Tyumen,30,2,2,26,17,89,8,https://www.rsssf.org/tablesr/rus98.html
+1999,Liga,,1,Spartak Moscow,Spartak Moscow,30,22,6,2,75,24,72,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,2,Lokomotiv Moscow,Lokomotiv Moscow,30,20,5,5,62,30,65,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,3,CSKA Moscow,CSKA Moscow,30,15,10,5,56,29,55,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,4,Torpedo Moscow,Torpedo Moscow,30,13,11,6,38,33,50,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,5,Dynamo Moscow,Dynamo Moscow,30,12,8,10,44,41,44,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,6,Alania Vladikavkaz,Spartak Vladikavkaz,30,12,7,11,54,45,43,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,7,Rostselmash,Rostov,30,11,8,11,32,37,41,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,8,Zenit St. Petersburg,Zenit Saint Petersburg,30,9,12,9,36,34,39,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,9,Uralan Elista,Elista,30,10,6,14,27,34,36,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,10,Saturn,Saturn Ramenskoye,30,8,10,12,30,38,34,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,11,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,30,9,6,15,33,48,33,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,12,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,7,15,39,49,31,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,13,Rotor Volgograd,Rotor Volgograd,30,7,10,13,36,51,31,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,14,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,7,8,15,30,49,29,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,15,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,5,11,14,29,55,26,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,16,Shinnik Yaroslavl,Shinnik Yaroslavl,30,5,9,16,21,45,24,https://en.wikipedia.org/wiki/1999_Russian_Top_Division
+1999,Liga,,1,Spartak Moskva,Spartak Moscow,30,22,6,2,75,24,72,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,20,5,5,62,30,65,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,3,CSKA Moskva,CSKA Moscow,30,15,10,5,56,29,55,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,4,Torpedo Moskva,Torpedo Moscow,30,13,11,6,38,33,50,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,5,Dinamo Moskva,Dynamo Moscow,30,12,8,10,44,41,44,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,6,Alania Vladikavkaz,Spartak Vladikavkaz,30,12,7,11,54,45,43,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,7,Rostselmash Rostov-na-Donu,Rostov,30,11,8,11,32,37,41,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,8,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,9,12,9,36,34,39,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,9,Uralan Elista,Elista,30,10,6,14,27,34,36,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,10,Saturn Ramenskoye,Saturn Ramenskoye,30,8,10,12,30,38,34,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,11,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,30,9,6,15,33,48,33,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,12,Krylya Sovetov Samara,Krylia Sovetov Samara,30,8,7,15,39,49,31,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,13,Rotor Volgograd,Rotor Volgograd,30,7,10,13,36,51,31,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,14,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,7,8,15,30,49,29,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,15,Zhemchuzhina Sochi,Zhemchuzhina-Sochi,30,5,11,14,29,55,26,https://www.rsssf.org/tablesr/rus99.html
+1999,Liga,,16,Shinnik Yaroslavl,Shinnik Yaroslavl,30,5,9,16,21,45,24,https://www.rsssf.org/tablesr/rus99.html
+2000,Liga,,1,Spartak Moscow,Spartak Moscow,30,23,1,6,69,30,70,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,2,Lokomotiv Moscow,Lokomotiv Moscow,30,18,8,4,50,20,62,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,3,Torpedo Moscow,Torpedo Moscow,30,16,7,7,42,29,55,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,4,Anzhi Makhachkala,Anzhi Makhachkala,30,15,7,8,44,31,52,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,5,Dynamo Moscow,Dynamo Moscow,30,14,8,8,45,35,50,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,6,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,13,10,7,47,28,49,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,7,Zenit St. Petersburg,Zenit Saint Petersburg,30,13,8,9,38,26,47,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,8,CSKA Moscow,CSKA Moscow,30,12,5,13,45,39,41,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,9,Saturn,Saturn Ramenskoye,30,10,10,10,26,29,40,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,10,Alania Vladikavkaz,Spartak Vladikavkaz,30,10,8,12,34,36,38,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,11,Rotor Volgograd,Rotor Volgograd,30,8,8,14,35,54,32,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,12,Rostselmash,Rostov,30,6,14,10,24,27,32,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,13,Fakel Voronezh,Fakel Voronezh,30,6,12,12,25,45,30,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,14,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,5,17,25,45,29,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,15,Lokomotiv N.N.,Lokomotiv Nizhny Novgorod,30,3,9,18,16,47,18,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,16,Uralan Elista,Elista,30,2,6,22,17,61,12,https://en.wikipedia.org/wiki/2000_Russian_Top_Division
+2000,Liga,,1,Spartak Moskva,Spartak Moscow,30,23,1,6,69,30,70,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,18,8,4,50,20,62,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,3,Torpedo Moskva,Torpedo Moscow,30,16,7,7,42,29,55,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,4,Anzhi Makhachkala,Anzhi Makhachkala,30,15,7,8,44,31,52,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,5,Dinamo Moskva,Dynamo Moscow,30,14,8,8,45,35,50,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,6,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,13,10,7,47,28,49,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,7,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,13,8,9,38,26,47,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,8,CSKA Moskva,CSKA Moscow,30,12,5,13,45,39,41,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,9,Saturn Moskovskaya oblast,Saturn Ramenskoye,30,10,10,10,26,29,40,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,10,Alania Vladikavkaz,Spartak Vladikavkaz,30,10,8,12,34,36,38,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,11,Rotor Volgograd,Rotor Volgograd,30,8,8,14,35,54,32,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,12,Rostselmash Rostov-na-Donu,Rostov,30,6,14,10,24,27,32,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,13,Fakel Voronezh,Fakel Voronezh,30,6,12,12,25,45,30,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,30,8,5,17,25,45,29,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,15,Lokomotiv Nizhniy Novgorod,Lokomotiv Nizhny Novgorod,30,3,9,18,16,47,18,https://www.rsssf.org/tablesr/rus00.html
+2000,Liga,,16,Uralan Elista,Elista,30,2,6,22,17,61,12,https://www.rsssf.org/tablesr/rus00.html
+2001,Liga,,1,Spartak Moscow,Spartak Moscow,30,17,9,4,56,30,60,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,2,Lokomotiv Moscow,Lokomotiv Moscow,30,16,8,6,53,24,56,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,3,Zenit St. Petersburg,Zenit Saint Petersburg,30,16,8,6,52,35,56,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,4,Torpedo Moscow,Torpedo Moscow,30,15,7,8,53,42,52,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,5,Krylia Sovetov Samara,Krylia Sovetov Samara,30,14,7,9,38,23,49,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,6,Saturn,Saturn Ramenskoye,30,13,8,9,45,22,47,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,7,CSKA Moscow,CSKA Moscow,30,12,11,7,39,30,47,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,8,Sokol Saratov,Sokol Saratov,30,12,5,13,31,42,41,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,9,Dynamo Moscow,Dynamo Moscow,30,10,8,12,43,51,38,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,10,Rotor Volgograd,Rotor Volgograd,30,8,8,14,38,42,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,11,Rostselmash,Rostov,30,8,8,14,29,43,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,12,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,8,14,31,47,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,13,Anzhi Makhachkala,Anzhi Makhachkala,30,7,11,12,28,34,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,14,Torpedo-ZIL Moscow,Torpedo-ZIL Moscow,30,7,10,13,22,35,31,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,15,Fakel Voronezh,Fakel Voronezh,30,8,4,18,30,53,28,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,5,8,17,19,54,23,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,1,Spartak Moskva,Spartak Moscow,30,17,9,4,56,30,60,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,16,8,6,53,24,56,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,3,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,16,8,6,52,35,56,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,4,Torpedo Moskva,Torpedo Moscow,30,15,7,8,53,42,52,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,5,Krylya Sovetov Samara,Krylia Sovetov Samara,30,14,7,9,38,23,49,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,6,Saturn Moskovskaya oblast,Saturn Ramenskoye,30,13,8,9,45,22,47,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,7,CSKA Moskva,CSKA Moscow,30,12,11,7,39,30,47,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,8,Sokol Saratov,Sokol Saratov,30,12,5,13,31,42,41,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,9,Dinamo Moskva,Dynamo Moscow,30,10,8,12,43,51,38,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,10,Rotor Volgograd,Rotor Volgograd,30,8,8,14,38,42,32,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,11,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,8,14,31,47,32,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,12,Rostselmash Rostov-na-Donu,Rostov,30,8,8,14,29,43,32,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,13,Anzhi Makhachkala,Anzhi Makhachkala,30,7,11,12,28,34,32,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,14,Torpedo-ZIL Moskva,Torpedo-ZIL Moscow,30,7,10,13,22,35,31,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,15,Fakel Voronezh,Fakel Voronezh,30,8,4,18,30,53,28,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,5,8,17,19,54,23,https://www.rsssf.org/tablesr/rus01.html
+2002,Liga,,1,Lokomotiv Moscow,Lokomotiv Moscow,30,19,9,2,46,14,66,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,2,CSKA Moscow,CSKA Moscow,30,21,3,6,60,26,66,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,3,Spartak Moscow,Spartak Moscow,30,16,7,7,49,36,55,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,4,Torpedo Moscow,Torpedo Moscow,30,14,8,8,47,32,50,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,5,Krylia Sovetov Samara,Krylia Sovetov Samara,30,15,4,11,39,32,49,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,6,Saturn,Saturn Ramenskoye,30,13,8,9,41,37,47,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,7,Shinnik Yaroslavl,Shinnik Yaroslavl,30,13,8,9,42,37,47,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,8,Dynamo Moscow,Dynamo Moscow,30,12,6,12,38,33,42,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,9,Rotor Volgograd,Rotor Volgograd,30,11,5,14,27,34,38,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,10,Zenit St. Petersburg,Zenit Saint Petersburg,30,8,9,13,36,42,33,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,11,Rostselmash,Rostov,30,7,10,13,29,49,31,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,12,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,6,16,31,42,30,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,13,Uralan Elista,Elista,30,6,11,13,32,42,29,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,14,Torpedo-ZIL Moscow,Torpedo-ZIL Moscow,30,6,10,14,20,39,28,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,15,Anzhi Makhachkala,Anzhi Makhachkala,30,5,10,15,22,43,25,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,16,Sokol Saratov,Sokol Saratov,30,5,8,17,24,45,23,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,1,CSKA Moskva,CSKA Moscow,30,21,3,6,60,26,66,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,19,9,2,46,14,66,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,3,Spartak Moskva,Spartak Moscow,30,16,7,7,49,36,55,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,4,Torpedo Moskva,Torpedo Moscow,30,14,8,8,47,32,50,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,5,Krylya Sovetov Samara,Krylia Sovetov Samara,30,15,4,11,39,32,49,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,6,Saturn REN TV Moskovsk. obl,Saturn Ramenskoye,30,13,8,9,41,37,47,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,7,Shinnik Yaroslavl,Shinnik Yaroslavl,30,13,8,9,42,37,47,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,8,Dinamo Moskva,Dynamo Moscow,30,12,6,12,38,33,42,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,9,Rotor Volgograd,Rotor Volgograd,30,11,5,14,27,34,38,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,10,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,8,9,13,36,42,33,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,11,Rostselmash Rostov-na-Donu,Rostov,30,7,10,13,29,49,31,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,12,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,6,16,31,42,30,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,13,Uralan Elista,Elista,30,6,11,13,32,42,29,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,14,Torpedo-ZIL Moskva,Torpedo-ZIL Moscow,30,6,10,14,20,39,28,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,15,Anzhi Makhachkala,Anzhi Makhachkala,30,5,10,15,22,43,25,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,16,Sokol Saratov,Sokol Saratov,30,5,8,17,24,45,23,https://www.rsssf.org/tablesr/rus02.html
+2003,Liga,,1,CSKA Moscow,CSKA Moscow,30,17,8,5,56,32,59,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,2,Zenit St. Petersburg,Zenit Saint Petersburg,30,16,8,6,48,32,56,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,3,Rubin Kazan,Rubin Kazan,30,15,8,7,44,29,53,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,4,Lokomotiv Moscow,Lokomotiv Moscow,30,15,7,8,54,33,52,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,5,Shinnik Yaroslavl,Shinnik Yaroslavl,30,12,11,7,43,34,47,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,6,Dynamo Moscow,Dynamo Moscow,30,12,10,8,42,29,46,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,7,Saturn,Saturn Ramenskoye,30,12,9,9,40,37,45,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,8,Torpedo Moscow,Torpedo Moscow,30,11,10,9,42,38,43,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,9,Krylia Sovetov Samara,Krylia Sovetov Samara,30,11,9,10,38,33,42,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,10,Spartak Moscow,Spartak Moscow,30,10,6,14,38,48,36,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,11,Rostov,Rostov,30,8,10,12,30,42,34,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,12,Rotor Volgograd,Rotor Volgograd,30,9,5,16,33,44,32,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,13,Spartak-Alania Vladikavkaz,Spartak Vladikavkaz,30,9,4,17,23,43,31,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,14,Torpedo-Metallurg Moscow,Torpedo-ZIL Moscow,30,8,5,17,25,39,29,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,15,Uralan Elista,Elista,30,6,10,14,23,47,28,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,6,6,18,30,49,24,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,1,CSKA Moskva,CSKA Moscow,30,17,8,5,56,32,59,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,2,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,16,8,6,48,32,56,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,3,Rubin Kazan,Rubin Kazan,30,15,8,7,44,29,53,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,4,Lokomotiv Moskva,Lokomotiv Moscow,30,15,7,8,54,33,52,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,5,Shinnik Yaroslavl,Shinnik Yaroslavl,30,12,11,7,43,34,47,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,6,Dinamo Moskva,Dynamo Moscow,30,12,10,8,42,29,46,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,7,Saturn Ren TV Moskovsk. obl,Saturn Ramenskoye,30,12,9,9,40,37,45,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,8,Torpedo Moskva,Torpedo Moscow,30,11,10,9,42,38,43,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,9,Krylya Sovetov Samara,Krylia Sovetov Samara,30,11,9,10,38,33,42,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,10,Spartak Moskva,Spartak Moscow,30,10,6,14,38,48,36,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,11,FK Rostov,Rostov,30,8,10,12,30,42,34,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,12,Rotor Volgograd,Rotor Volgograd,30,9,5,16,33,44,32,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,13,Spartak-Alania Vladikavkaz,Spartak Vladikavkaz,30,9,4,17,23,43,31,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,14,Torpedo-Metallurg Moskva,Torpedo-ZIL Moscow,30,8,5,17,25,39,29,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,15,Uralan Elista,Elista,30,6,10,14,23,47,28,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,6,6,18,30,49,24,https://www.rsssf.org/tablesr/rus03.html
+2004,Liga,,1,Lokomotiv Moscow,Lokomotiv Moscow,30,18,7,5,44,19,61,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,2,CSKA Moscow,CSKA Moscow,30,17,9,4,53,22,60,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,3,Krylia Sovetov Samara,Krylia Sovetov Samara,30,17,5,8,50,41,56,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,4,Zenit St. Petersburg,Zenit Saint Petersburg,30,17,5,8,55,37,56,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,5,Torpedo Moscow,Torpedo Moscow,30,16,6,8,53,37,54,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,6,Shinnik Yaroslavl,Shinnik Yaroslavl,30,12,8,10,29,29,44,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,7,Saturn,Saturn Ramenskoye,30,10,11,9,37,30,41,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,8,Spartak Moscow,Spartak Moscow,30,11,7,12,43,44,40,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,9,FC Moscow,FC Moscow,30,10,10,10,38,39,40,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,10,Rubin Kazan,Rubin Kazan,30,7,12,11,32,31,33,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,11,Amkar Perm,Amkar Perm,30,6,12,12,27,42,30,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,12,Rostov,Rostov,30,7,8,15,28,42,29,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,13,Dynamo Moscow,Dynamo Moscow,30,6,11,13,27,38,29,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,14,Alania Vladikavkaz,Spartak Vladikavkaz,30,7,7,16,28,52,28,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,15,Kuban Krasnodar,Kuban Krasnodar,30,6,10,14,26,42,28,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,16,Rotor Volgograd,Rotor Volgograd,30,4,10,16,28,53,22,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
+2004,Liga,,1,Lokomotiv Moskva,Lokomotiv Moscow,30,18,7,5,44,19,61,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,2,CSKA Moskva,CSKA Moscow,30,17,9,4,53,22,60,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,3,Krylya Sovetov Samara,Krylia Sovetov Samara,30,17,5,8,50,41,56,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,4,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,17,5,8,55,37,56,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,5,Torpedo Moskva,Torpedo Moscow,30,16,6,8,53,37,54,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,6,Shinnik Yaroslavl,Shinnik Yaroslavl,30,12,8,10,29,29,44,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,7,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,10,11,9,37,30,41,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,8,Spartak Moskva,Spartak Moscow,30,11,7,12,43,44,40,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,9,FK Moskva,FC Moscow,30,10,10,10,38,39,40,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,10,Rubin Kazan,Rubin Kazan,30,7,12,11,32,31,33,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,11,Amkar Perm,Amkar Perm,30,6,12,12,27,42,30,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,12,FK Rostov,Rostov,30,7,8,15,28,42,29,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,13,Dinamo Moskva,Dynamo Moscow,30,6,11,13,27,38,29,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,14,Alania Vladikavkaz,Spartak Vladikavkaz,30,7,7,16,28,52,28,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,15,Kuban Krasnodar,Kuban Krasnodar,30,6,10,14,26,42,28,https://www.rsssf.org/tablesr/rus04.html
+2004,Liga,,16,Rotor Volgograd,Rotor Volgograd,30,4,10,16,28,53,22,https://www.rsssf.org/tablesr/rus04.html
+2005,Liga,,1,CSKA Moscow,CSKA Moscow,30,18,8,4,48,20,62,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,2,Spartak Moscow,Spartak Moscow,30,16,8,6,47,26,56,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,14,14,2,41,18,56,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,4,Rubin Kazan,Rubin Kazan,30,14,9,7,45,31,51,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,5,FC Moscow,FC Moscow,30,14,8,8,36,26,50,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,6,Zenit St. Petersburg,Zenit Saint Petersburg,30,13,10,7,45,26,49,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,7,Torpedo Moscow,Torpedo Moscow,30,12,9,9,37,33,45,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,8,Dynamo Moscow,Dynamo Moscow,20,12,2,6,36,46,38,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,9,Shinnik Yaroslavl,Shinnik Yaroslavl,30,9,11,10,26,31,38,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,10,Tom Tomsk,Tom Tomsk,30,9,10,11,28,33,37,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,11,Saturn,Saturn Ramenskoye,30,8,9,13,23,25,33,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,12,Amkar Perm,Amkar Perm,30,7,12,11,25,36,33,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,13,Rostov,Rostov,30,8,7,15,26,41,31,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,14,Krylia Sovetov Samara,Krylia Sovetov Samara,30,7,8,15,29,44,29,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,15,Alania Vladikavkaz,Spartak Vladikavkaz,30,5,8,17,27,53,23,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,16,Terek Grozny,Akhmat Grozny,30,5,5,20,20,50,14,https://en.wikipedia.org/wiki/2005_Russian_Premier_League
+2005,Liga,,1,CSKA Moskva,CSKA Moscow,30,18,8,4,48,20,62,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,2,Spartak Moskva,Spartak Moscow,30,16,8,6,47,26,56,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,3,Lokomotiv Moskva,Lokomotiv Moscow,30,14,14,2,41,18,56,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,4,Rubin Kazan,Rubin Kazan,30,14,9,7,45,31,51,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,5,FK Moskva,FC Moscow,30,14,8,8,36,26,50,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,6,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,13,10,7,45,26,49,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,7,Torpedo Moskva,Torpedo Moscow,30,12,9,9,37,33,45,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,8,Dinamo Moskva,Dynamo Moscow,30,12,2,16,36,46,38,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,9,Shinnik Yaroslavl,Shinnik Yaroslavl,30,9,11,10,26,31,38,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,10,Tom Tomsk,Tom Tomsk,30,9,10,11,28,33,37,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,11,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,8,9,13,23,25,33,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,12,Amkar Perm,Amkar Perm,30,7,12,11,25,36,33,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,13,FK Rostov,Rostov,30,8,7,15,26,41,31,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,30,7,8,15,29,44,29,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,15,Alania Vladikavkaz,Spartak Vladikavkaz,30,5,8,17,27,53,23,https://www.rsssf.org/tablesr/rus05.html
+2005,Liga,,16,Terek Groznyi,Akhmat Grozny,30,5,5,20,20,50,14,https://www.rsssf.org/tablesr/rus05.html
+2006,Liga,,1,CSKA Moscow,CSKA Moscow,30,17,7,6,47,28,58,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,2,Spartak Moscow,Spartak Moscow,30,15,13,2,60,36,58,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,15,8,7,47,34,53,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,4,Zenit St. Petersburg,Zenit Saint Petersburg,30,13,11,6,42,30,50,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,5,Rubin Kazan,Rubin Kazan,30,14,7,9,45,35,49,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,6,FC Moscow,FC Moscow,30,10,13,7,41,37,43,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,7,Luch-Energiya Vladivostok,Luch Vladivostok,30,12,5,13,37,39,41,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,8,Tom Tomsk,Tom Tomsk,30,11,8,11,35,33,41,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,9,Krylia Sovetov Samara,Krylia Sovetov Samara,30,10,8,12,37,35,38,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,10,Spartak Nalchik,Spartak Nalchik,30,10,8,12,31,34,38,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,11,Saturn,Saturn Ramenskoye,30,7,16,7,29,24,37,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,12,Rostov,Rostov,30,10,6,14,42,48,36,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,13,Amkar Perm,Amkar Perm,30,8,11,11,22,36,35,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,14,Dynamo Moscow,Dynamo Moscow,30,8,10,12,31,40,34,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,15,Torpedo Moscow,Torpedo Moscow,30,3,13,14,22,40,22,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,16,Shinnik Yaroslavl,Shinnik Yaroslavl,30,1,8,21,17,56,11,https://en.wikipedia.org/wiki/2006_Russian_Premier_League
+2006,Liga,,1,CSKA Moskva,CSKA Moscow,30,17,7,6,47,28,58,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,2,Spartak Moskva,Spartak Moscow,30,15,13,2,60,36,58,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,3,Lokomotiv Moskva,Lokomotiv Moscow,30,15,8,7,47,34,53,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,4,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,13,11,6,42,30,50,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,5,Rubin Kazan,Rubin Kazan,30,13,7,10,43,37,46,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,6,FK Moskva,FC Moscow,30,10,13,7,41,37,43,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,7,Luch-Energiya Vladivostok,Luch Vladivostok,30,12,5,13,37,39,41,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,8,Tom Tomsk,Tom Tomsk,30,11,8,11,35,33,41,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,9,Spartak Nalchik,Spartak Nalchik,30,11,8,11,33,32,41,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,10,Krylya Sovetov Samara,Krylia Sovetov Samara,30,10,8,12,37,35,38,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,11,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,7,16,7,29,24,37,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,12,FK Rostov,Rostov,30,10,6,14,42,48,36,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,13,Amkar Perm,Amkar Perm,30,8,11,11,22,36,35,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,14,Dinamo Moskva,Dynamo Moscow,30,8,10,12,31,40,34,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,15,Torpedo Moskva,Torpedo Moscow,30,3,13,14,22,40,22,https://www.rsssf.org/tablesr/rus06.html
+2006,Liga,,16,Shinnik Yaroslavl,Shinnik Yaroslavl,30,1,8,21,17,56,11,https://www.rsssf.org/tablesr/rus06.html
+2007,Liga,,1,Zenit St. Petersburg,Zenit Saint Petersburg,30,18,7,5,54,32,61,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,2,Spartak Moscow,Spartak Moscow,30,17,8,5,50,30,59,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,3,CSKA Moscow,CSKA Moscow,30,14,11,5,43,24,53,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,4,FC Moscow,FC Moscow,30,15,7,8,40,32,52,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,5,Saturn,Saturn Ramenskoye,30,11,12,7,34,28,45,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,6,Dynamo Moscow,Dynamo Moscow,30,11,8,11,37,35,41,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,7,Lokomotiv Moscow,Lokomotiv Moscow,30,11,8,11,39,42,41,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,8,Amkar Perm,Amkar Perm,30,10,11,9,30,27,41,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,9,Khimki,Khimki,30,9,10,11,32,33,37,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,10,Rubin Kazan,Rubin Kazan,30,10,5,15,31,39,35,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,11,Tom Tomsk,Tom Tomsk,30,8,11,11,37,35,35,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,12,Spartak Nalchik,Spartak Nalchik,30,8,9,13,29,38,33,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,13,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,8,14,35,46,32,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,14,Luch-Energiya Vladivostok,Luch Vladivostok,30,8,8,14,26,39,32,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,15,Kuban Krasnodar,Kuban Krasnodar,30,7,11,12,27,38,32,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,16,Rostov,Rostov,30,2,12,16,18,44,18,https://en.wikipedia.org/wiki/2007_Russian_Premier_League
+2007,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,18,7,5,54,32,61,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,2,Spartak Moskva,Spartak Moscow,30,17,8,5,50,30,59,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,3,CSKA Moskva,CSKA Moscow,30,14,11,5,43,24,53,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,4,FK Moskva,FC Moscow,30,15,7,8,40,32,52,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,5,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,11,12,7,34,28,45,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,6,Dinamo Moskva,Dynamo Moscow,30,11,8,11,37,35,41,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,7,Lokomotiv Moskva,Lokomotiv Moscow,30,11,8,11,39,42,41,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,8,Amkar Perm,Amkar Perm,30,10,11,9,30,27,41,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,9,FK Khimki,Khimki,30,9,10,11,32,33,37,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,10,Rubin Kazan,Rubin Kazan,30,10,5,15,31,39,35,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,11,Tom Tomsk,Tom Tomsk,30,8,11,11,37,35,35,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,12,Spartak Nalchik,Spartak Nalchik,30,8,9,13,29,38,33,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,13,Krylya Sovetov Samara,Krylia Sovetov Samara,30,8,8,14,35,46,32,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,14,Luch-Energiya Vladivostok,Luch Vladivostok,30,8,8,14,26,39,32,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,15,Kuban Krasnodar,Kuban Krasnodar,30,7,11,12,27,38,32,https://www.rsssf.org/tablesr/rus07.html
+2007,Liga,,16,FK Rostov,Rostov,30,2,12,16,18,44,18,https://www.rsssf.org/tablesr/rus07.html
+2008,Liga,,1,Rubin Kazan,Rubin Kazan,30,18,6,6,44,26,60,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,2,CSKA Moscow,CSKA Moscow,30,16,8,6,53,24,56,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,3,Dynamo Moscow,Dynamo Moscow,30,15,9,6,41,29,54,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,4,Amkar Perm,Amkar Perm,30,14,9,7,31,22,51,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,5,Zenit St. Petersburg,Zenit Saint Petersburg,30,12,12,6,59,37,48,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,6,Krylia Sovetov Samara,Krylia Sovetov Samara,30,12,12,6,46,28,48,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,7,Lokomotiv Moscow,Lokomotiv Moscow,30,13,8,9,37,32,47,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,8,Spartak Moscow,Spartak Moscow,30,11,11,8,43,39,44,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,9,FC Moscow,FC Moscow,30,9,11,10,34,36,38,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,10,Terek Grozny,Akhmat Grozny,30,9,8,13,28,42,35,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,11,Saturn,Saturn Ramenskoye,30,7,12,11,26,30,33,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,12,Spartak Nalchik,Spartak Nalchik,30,8,8,14,30,39,32,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,13,Tom Tomsk,Tom Tomsk,30,7,8,15,23,39,29,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,14,Khimki,Khimki,30,6,9,15,34,54,27,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,15,Shinnik Yaroslavl,Shinnik Yaroslavl,30,5,7,18,25,48,22,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,16,Luch-Energiya Vladivostok,Luch Vladivostok,30,3,12,15,24,53,21,https://en.wikipedia.org/wiki/2008_Russian_Premier_League
+2008,Liga,,1,Rubin Kazan,Rubin Kazan,30,18,6,6,44,26,60,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,2,CSKA Moskva,CSKA Moscow,30,16,8,6,53,24,56,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,3,Dinamo Moskva,Dynamo Moscow,30,15,9,6,41,29,54,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,4,Amkar Perm,Amkar Perm,30,14,9,7,31,22,51,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,5,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,12,12,6,59,37,48,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,6,Krylya Sovetov Samara,Krylia Sovetov Samara,30,12,12,6,46,28,48,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,7,Lokomotiv Moskva,Lokomotiv Moscow,30,13,8,9,37,32,47,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,8,Spartak Moskva,Spartak Moscow,30,11,11,8,43,39,44,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,9,FK Moskva,FC Moscow,30,9,11,10,34,36,38,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,10,Terek Grozny,Akhmat Grozny,30,9,8,13,28,42,35,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,11,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,7,12,11,26,30,33,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,12,Spartak Nalchik,Spartak Nalchik,30,8,8,14,30,39,32,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,13,Tom Tomsk,Tom Tomsk,30,7,8,15,23,39,29,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,14,FK Khimki,Khimki,30,6,9,15,34,54,27,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,15,Shinnik Yaroslavl,Shinnik Yaroslavl,30,5,7,18,25,48,22,https://www.rsssf.org/tablesr/rus08.html
+2008,Liga,,16,Luch-Energiya Vladivostok,Luch Vladivostok,30,3,12,15,24,53,21,https://www.rsssf.org/tablesr/rus08.html
+2009,Liga,,1,Rubin Kazan,Rubin Kazan,30,19,6,5,62,21,63,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,2,Spartak Moscow,Spartak Moscow,30,17,4,9,61,33,55,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,3,Zenit St. Petersburg,Zenit Saint Petersburg,30,15,9,6,48,27,54,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,4,Lokomotiv Moscow,Lokomotiv Moscow,30,15,9,6,43,30,54,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,5,CSKA Moscow,CSKA Moscow,30,16,4,10,48,30,52,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,6,FC Moscow,FC Moscow,30,13,9,8,39,28,48,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,7,Saturn,Saturn Ramenskoye,30,13,6,11,38,41,45,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,8,Dynamo Moscow,Dynamo Moscow,30,12,6,12,31,37,42,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,9,Tom Tomsk,Tom Tomsk,30,11,8,11,31,39,41,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,10,Krylia Sovetov Samara,Krylia Sovetov Samara,30,10,6,14,32,42,36,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,11,Spartak Nalchik,Spartak Nalchik,30,8,11,11,36,33,35,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,12,Terek Grozny,Akhmat Grozny,30,9,6,15,33,48,33,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,13,Amkar Perm,Amkar Perm,30,8,9,13,27,37,33,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,14,Rostov,Rostov,30,7,11,12,28,39,32,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,15,Kuban Krasnodar,Kuban Krasnodar,30,6,10,14,23,51,28,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,16,Khimki,Khimki,30,2,4,24,20,64,10,https://en.wikipedia.org/wiki/2009_Russian_Premier_League
+2009,Liga,,1,Rubin Kazan,Rubin Kazan,30,19,6,5,62,21,63,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,2,Spartak Moskva,Spartak Moscow,30,17,4,9,61,33,55,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,3,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,15,9,6,48,27,54,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,4,Lokomotiv Moskva,Lokomotiv Moscow,30,15,9,6,43,30,54,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,5,CSKA Moskva,CSKA Moscow,30,16,4,10,48,30,52,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,6,FK Moskva,FC Moscow,30,13,9,8,39,28,48,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,7,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,13,6,11,38,41,45,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,8,Dinamo Moskva,Dynamo Moscow,30,12,6,12,31,37,42,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,9,Tom Tomsk,Tom Tomsk,30,11,8,11,31,39,41,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,10,Krylya Sovetov Samara,Krylia Sovetov Samara,30,10,6,14,32,42,36,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,11,Spartak Nalchik,Spartak Nalchik,30,8,11,11,36,33,35,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,12,Terek Grozny,Akhmat Grozny,30,9,6,15,33,48,33,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,13,Amkar Perm,Amkar Perm,30,8,9,13,27,37,33,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,14,FK Rostov,Rostov,30,7,11,12,28,39,32,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,15,Kuban Krasnodar,Kuban Krasnodar,30,6,10,14,23,51,28,https://www.rsssf.org/tablesr/rus09.html
+2009,Liga,,16,FK Khimki,Khimki,30,2,4,24,20,64,10,https://www.rsssf.org/tablesr/rus09.html
+2010,Liga,,1,Zenit St. Petersburg,Zenit Saint Petersburg,30,20,8,2,61,21,68,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,2,CSKA Moscow,CSKA Moscow,30,18,8,4,51,22,62,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,3,Rubin Kazan,Rubin Kazan,30,15,13,2,37,16,58,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,4,Spartak Moscow,Spartak Moscow,30,13,10,7,43,33,49,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,5,Lokomotiv Moscow,Lokomotiv Moscow,30,13,9,8,34,29,48,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,6,Spartak Nalchik,Spartak Nalchik,30,12,8,10,40,37,44,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,7,Dynamo Moscow,Dynamo Moscow,30,9,13,8,38,31,40,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,8,Tom Tomsk,Tom Tomsk,30,10,7,13,35,43,37,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,9,Rostov,Rostov,30,10,4,16,27,44,34,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,10,Saturn,Saturn Ramenskoye,30,8,10,12,27,38,34,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,11,Anzhi Makhachkala,Anzhi Makhachkala,30,9,6,15,29,39,33,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,12,Terek Grozny,Akhmat Grozny,30,8,9,13,28,34,33,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,13,Krylia Sovetov Samara,Krylia Sovetov Samara,30,7,10,13,28,40,31,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,14,Amkar Perm,Amkar Perm,30,8,6,16,24,35,30,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,15,Alania Vladikavkaz,Spartak Vladikavkaz,30,7,9,14,25,41,30,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,16,Sibir Novosibirsk,Sibir Novosibirsk,30,4,8,18,34,58,20,https://en.wikipedia.org/wiki/2010_Russian_Premier_League
+2010,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,20,8,2,61,21,68,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,2,CSKA Moskva,CSKA Moscow,30,18,8,4,51,22,62,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,3,Rubin Kazan,Rubin Kazan,30,15,13,2,37,16,58,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,4,Spartak Moskva,Spartak Moscow,30,13,10,7,43,33,49,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,5,Lokomotiv Moskva,Lokomotiv Moscow,30,13,9,8,34,29,48,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,6,Spartak Nalchik,Spartak Nalchik,30,12,8,10,40,37,44,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,7,Dinamo Moskva,Dynamo Moscow,30,9,13,8,38,31,40,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,8,Tom Tomsk,Tom Tomsk,30,10,7,13,35,43,37,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,9,FK Rostov,Rostov,30,10,4,16,27,44,34,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,10,Saturn Moskovskaya Oblast,Saturn Ramenskoye,30,8,10,12,27,38,34,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,11,Anzhi Makhachkala,Anzhi Makhachkala,30,9,6,15,29,39,33,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,12,Terek Grozny,Akhmat Grozny,30,8,9,13,28,34,33,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,13,Krylya Sovetov Samara,Krylia Sovetov Samara,30,7,10,13,28,40,31,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,14,Amkar Perm,Amkar Perm,30,8,6,16,24,35,30,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,15,Alania Vladikavkaz,Spartak Vladikavkaz,30,7,9,14,25,41,30,https://www.rsssf.org/tablesr/rus2010.html
+2010,Liga,,16,Sibir Novosibirsk,Sibir Novosibirsk,30,4,8,18,34,58,20,https://www.rsssf.org/tablesr/rus2010.html
+2011/12,Fase regular,,1,Zenit St. Petersburg,Zenit Saint Petersburg,30,17,10,3,59,25,61,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,2,CSKA Moscow,CSKA Moscow,30,16,11,3,58,29,59,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,3,Dynamo Moscow,Dynamo Moscow,30,16,7,7,51,30,55,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,4,Spartak Moscow,Spartak Moscow,30,15,8,7,48,33,53,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,5,Lokomotiv Moscow,Lokomotiv Moscow,30,15,8,7,49,30,53,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,6,Kuban Krasnodar,Kuban Krasnodar,30,14,7,9,38,27,49,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,7,Rubin Kazan,Rubin Kazan,30,13,10,7,40,27,49,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,8,Anzhi Makhachkala,Anzhi Makhachkala,30,13,9,8,38,32,48,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,9,Krasnodar,Krasnodar,30,10,8,12,38,43,38,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,10,Rostov,Rostov,30,8,8,14,31,45,32,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,11,Terek Grozny,Akhmat Grozny,30,8,7,15,29,45,31,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,12,Volga Nizhny Novgorod,Volga Nizhny Novgorod,30,8,4,18,24,40,28,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,13,Amkar Perm,Amkar Perm,30,6,9,15,20,39,27,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,14,Krylia Sovetov Samara,Krylia Sovetov Samara,30,6,9,15,21,43,27,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,15,Spartak Nalchik,Spartak Nalchik,30,5,9,16,23,40,24,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,16,Tom Tomsk,Tom Tomsk,30,4,8,18,19,58,20,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Fase regular,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,17,10,3,59,25,61,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,2,CSKA Moskva,CSKA Moscow,30,16,11,3,58,29,59,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,3,Dinamo Moskva,Dynamo Moscow,30,16,7,7,51,30,55,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,4,Spartak Moskva,Spartak Moscow,30,15,8,7,48,33,53,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,5,Lokomotiv Moskva,Lokomotiv Moscow,30,15,8,7,49,30,53,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,6,Kuban Krasnodar,Kuban Krasnodar,30,14,7,9,38,27,49,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,7,Rubin Kazan,Rubin Kazan,30,13,10,7,40,27,49,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,8,Anzhi Makhachkala,Anzhi Makhachkala,30,13,9,8,38,32,48,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,9,FK Krasnodar,Krasnodar,30,10,8,12,38,43,38,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,10,FK Rostov,Rostov,30,8,8,14,31,45,32,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,11,Terek Grozny,Akhmat Grozny,30,8,7,15,29,45,31,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,12,Volga Nizhniy Novgorod,Volga Nizhny Novgorod,30,8,4,18,24,40,28,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,13,Amkar Perm,Amkar Perm,30,6,9,15,20,39,27,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,30,6,9,15,21,43,27,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,15,Spartak Nalchik,Spartak Nalchik,30,5,9,16,23,40,24,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Fase regular,,16,Tom Tomsk,Tom Tomsk,30,4,8,18,19,58,20,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,1,Zenit St. Petersburg,Zenit Saint Petersburg,44,24,16,4,85,40,88,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,2,Spartak Moscow,Spartak Moscow,44,21,12,11,69,47,75,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,3,CSKA Moscow,CSKA Moscow,44,19,16,9,72,47,73,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,4,Dynamo Moscow,Dynamo Moscow,44,20,12,12,66,50,72,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,5,Anzhi Makhachkala,Anzhi Makhachkala,44,19,13,12,54,42,70,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,6,Rubin Kazan,Rubin Kazan,44,17,17,10,55,41,68,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,7,Lokomotiv Moscow,Lokomotiv Moscow,44,18,12,14,59,48,66,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,8,Kuban Krasnodar,Kuban Krasnodar,44,15,16,13,50,45,61,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo do título,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,44,24,16,4,85,40,88,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,2,Spartak Moskva,Spartak Moscow,44,21,12,11,68,48,75,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,3,CSKA Moskva,CSKA Moscow,44,19,16,9,72,47,73,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,4,Dinamo Moskva,Dynamo Moscow,44,20,12,12,66,50,72,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,5,Anzhi Makhachkala,Anzhi Makhachkala,44,19,13,12,54,42,70,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,6,Rubin Kazan,Rubin Kazan,44,17,17,10,55,41,68,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,7,Lokomotiv Moskva,Lokomotiv Moscow,44,18,12,14,59,48,66,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo do título,,8,Kuban Krasnodar,Kuban Krasnodar,44,15,16,13,50,45,61,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,1,Krasnodar,Krasnodar,44,16,13,15,58,61,61,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,2,Amkar Perm,Amkar Perm,44,14,13,17,40,51,55,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,3,Terek Grozny,Akhmat Grozny,44,14,10,20,45,62,52,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,4,Krylia Sovetov Samara,Krylia Sovetov Samara,44,12,15,17,33,50,51,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,5,Rostov,Rostov,44,12,12,20,45,61,48,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,6,Volga Nizhny Novgorod,Volga Nizhny Novgorod,44,12,5,27,37,60,41,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,7,Tom Tomsk,Tom Tomsk,44,8,13,23,30,70,37,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,8,Spartak Nalchik,Spartak Nalchik,44,7,13,24,39,60,34,https://en.wikipedia.org/wiki/2011–12_Russian_Premier_League
+2011/12,Grupo de rebaixamento,,9,FK Krasnodar,Krasnodar,44,16,13,15,58,61,61,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,10,Amkar Perm,Amkar Perm,44,14,13,17,40,51,55,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,11,Terek Grozny,Akhmat Grozny,44,14,10,20,45,62,52,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,12,Krylya Sovetov Samara,Krylia Sovetov Samara,44,12,15,17,33,50,51,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,13,FK Rostov,Rostov,44,12,12,20,45,61,48,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,14,Volga Nizhniy Novgorod,Volga Nizhny Novgorod,44,12,5,27,37,60,41,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,15,Tom Tomsk,Tom Tomsk,44,8,13,23,30,70,37,https://www.rsssf.org/tablesr/rus2012.html
+2011/12,Grupo de rebaixamento,,16,Spartak Nalchik,Spartak Nalchik,44,7,13,24,39,60,34,https://www.rsssf.org/tablesr/rus2012.html
+2012/13,Liga,,1,CSKA Moscow,CSKA Moscow,30,20,4,6,49,25,64,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,2,Zenit St. Petersburg,Zenit Saint Petersburg,30,18,8,4,53,25,62,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,3,Anzhi Makhachkala,Anzhi Makhachkala,30,15,8,7,45,34,53,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,4,Spartak Moscow,Spartak Moscow,30,15,6,9,51,39,51,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,5,Kuban Krasnodar,Kuban Krasnodar,30,14,9,7,48,28,51,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,6,Rubin Kazan,Rubin Kazan,30,15,5,10,39,27,50,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,7,Dynamo Moscow,Dynamo Moscow,30,14,6,10,41,34,48,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,8,Terek Grozny,Akhmat Grozny,30,14,6,10,38,40,48,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,9,Lokomotiv Moscow,Lokomotiv Moscow,30,12,7,11,39,36,43,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,10,Krasnodar,Krasnodar,30,12,6,12,45,39,42,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,11,Amkar Perm,Amkar Perm,30,7,8,15,34,51,29,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,12,Volga Nizhny Novgorod,Volga Nizhny Novgorod,30,7,8,15,28,46,29,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,13,Rostov,Rostov,30,7,8,15,30,41,29,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,14,Krylia Sovetov Samara,Krylia Sovetov Samara,30,7,7,16,31,52,28,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,15,Mordovia Saransk,Mordovia Saransk,30,5,5,20,30,57,20,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,16,Alania Vladikavkaz,Spartak Vladikavkaz,30,4,7,19,26,53,19,https://en.wikipedia.org/wiki/2012–13_Russian_Premier_League
+2012/13,Liga,,1,CSKA Moskva,CSKA Moscow,30,20,4,6,49,25,64,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,2,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,18,8,4,53,25,62,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,3,Anzhi Makhachkala,Anzhi Makhachkala,30,15,8,7,45,34,53,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,4,Spartak Moskva,Spartak Moscow,30,15,6,9,51,39,51,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,5,Kuban Krasnodar,Kuban Krasnodar,30,14,9,7,48,28,51,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,6,Rubin Kazan,Rubin Kazan,30,15,5,10,39,27,50,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,7,Dinamo Moskva,Dynamo Moscow,30,14,6,10,41,34,48,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,8,Terek Grozny,Akhmat Grozny,30,14,6,10,38,40,48,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,9,Lokomotiv Moskva,Lokomotiv Moscow,30,12,7,11,39,36,43,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,10,FK Krasnodar,Krasnodar,30,12,6,12,45,39,42,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,11,Amkar Perm,Amkar Perm,30,7,8,15,34,51,29,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,12,Volga Nizhniy Novgorod,Volga Nizhny Novgorod,30,7,8,15,28,46,29,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,13,FK Rostov,Rostov,30,7,8,15,30,41,29,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,30,7,7,16,31,52,28,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,15,Mordovia Saransk,Mordovia Saransk,30,5,5,20,30,57,20,https://www.rsssf.org/tablesr/rus2013.html
+2012/13,Liga,,16,Alania Vladikavkaz,Spartak Vladikavkaz,30,4,7,19,26,53,19,https://www.rsssf.org/tablesr/rus2013.html
+2013/14,Liga,,1,CSKA Moscow,CSKA Moscow,30,20,4,6,49,26,64,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,2,Zenit St. Petersburg,Zenit Saint Petersburg,30,19,6,5,63,32,63,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,17,8,5,51,23,59,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,4,Dynamo Moscow,Dynamo Moscow,30,15,7,8,54,37,52,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,5,Krasnodar,Krasnodar,30,15,5,10,46,39,50,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,6,Spartak Moscow,Spartak Moscow,30,15,5,10,46,36,50,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,7,Rostov,Rostov,30,10,9,11,40,40,39,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,8,Kuban Krasnodar,Kuban Krasnodar,30,10,8,12,40,42,38,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,9,Rubin Kazan,Rubin Kazan,30,9,11,10,36,30,38,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,10,Amkar Perm,Amkar Perm,30,9,11,10,36,37,38,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,11,Ural Sverdlovsk Oblast,Ural Yekaterinburg,30,9,7,14,28,46,34,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,12,Terek Grozny,Akhmat Grozny,30,8,9,13,27,33,33,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,13,Tom Tomsk,Tom Tomsk,30,8,7,15,23,39,31,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,14,Krylia Sovetov Samara,Krylia Sovetov Samara,30,6,11,13,27,46,29,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,15,Volga Nizhny Novgorod,Volga Nizhny Novgorod,30,6,3,21,22,65,21,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,16,Anzhi Makhachkala,Anzhi Makhachkala,30,3,11,16,25,42,20,https://en.wikipedia.org/wiki/2013–14_Russian_Premier_League
+2013/14,Liga,,1,CSKA Moskva,CSKA Moscow,30,20,4,6,49,26,64,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,2,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,19,6,5,63,32,63,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,3,Lokomotiv Moskva,Lokomotiv Moscow,30,17,8,5,51,23,59,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,4,Dinamo Moskva,Dynamo Moscow,30,15,7,8,54,37,52,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,5,FK Krasnodar,Krasnodar,30,15,5,10,46,39,50,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,6,Spartak Moskva,Spartak Moscow,30,15,5,10,46,36,50,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,7,FK Rostov,Rostov,30,10,9,11,40,40,39,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,8,Kuban Krasnodar,Kuban Krasnodar,30,10,8,12,40,42,38,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,9,Rubin Kazan,Rubin Kazan,30,9,11,10,36,30,38,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,10,Amkar Perm,Amkar Perm,30,9,11,10,36,37,38,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,11,Ural Yekaterinburg,Ural Yekaterinburg,30,9,7,14,28,46,34,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,12,Terek Grozny,Akhmat Grozny,30,8,9,13,27,33,33,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,13,Tom Tomsk,Tom Tomsk,30,8,7,15,23,39,31,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,14,Krylya Sovetov Samara,Krylia Sovetov Samara,30,6,11,13,27,46,29,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,15,Volga Nizhniy Novgorod,Volga Nizhny Novgorod,30,6,3,21,22,65,21,https://www.rsssf.org/tablesr/rus2014.html
+2013/14,Liga,,16,Anzhi Makhachkala,Anzhi Makhachkala,30,3,11,16,25,42,20,https://www.rsssf.org/tablesr/rus2014.html
+2014/15,Liga,,1,Zenit St. Petersburg,Zenit Saint Petersburg,30,20,7,3,58,17,67,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,2,CSKA Moscow,CSKA Moscow,30,19,3,8,67,27,60,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,3,Krasnodar,Krasnodar,30,17,9,4,52,27,60,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,4,Dynamo Moscow,Dynamo Moscow,30,14,8,8,53,36,50,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,5,Rubin Kazan,Rubin Kazan,30,13,9,8,39,33,48,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,6,Spartak Moscow,Spartak Moscow,30,12,8,10,42,42,44,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,7,Lokomotiv Moscow,Lokomotiv Moscow,30,11,10,9,31,25,43,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,8,Mordovia Saransk,Mordovia Saransk,30,11,5,14,22,43,38,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,9,Terek Grozny,Akhmat Grozny,30,10,7,13,30,30,37,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,10,Kuban Krasnodar,Kuban Krasnodar,30,8,12,10,32,36,36,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,11,Amkar Perm,Amkar Perm,30,8,8,14,25,42,32,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,12,Ufa,Ufa,30,7,10,13,26,39,31,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,13,Ural Sverdlovsk Oblast,Ural Yekaterinburg,30,9,3,18,31,44,30,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,14,Rostov,Rostov,30,7,8,15,27,51,29,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,15,Torpedo Moscow,Torpedo Moscow,30,6,11,13,28,45,29,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,16,Arsenal Tula,Arsenal Tula,30,7,4,19,20,46,25,https://en.wikipedia.org/wiki/2014–15_Russian_Premier_League
+2014/15,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,20,7,3,58,17,67,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,2,CSKA Moskva,CSKA Moscow,30,19,3,8,67,27,60,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,3,FK Krasnodar,Krasnodar,30,17,9,4,52,27,60,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,4,Dinamo Moskva,Dynamo Moscow,30,14,8,8,53,36,50,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,5,Rubin Kazan,Rubin Kazan,30,13,9,8,39,33,48,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,6,Spartak Moskva,Spartak Moscow,30,12,8,10,42,42,44,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,7,Lokomotiv Moskva,Lokomotiv Moscow,30,11,10,9,31,25,43,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,8,Mordovia Saransk,Mordovia Saransk,30,11,5,14,22,43,38,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,9,Terek Grozny,Akhmat Grozny,30,10,7,13,30,30,37,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,10,Kuban Krasnodar,Kuban Krasnodar,30,8,12,10,32,36,36,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,11,Amkar Perm,Amkar Perm,30,8,8,14,25,42,32,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,12,FK Ufa,Ufa,30,7,10,13,26,39,31,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,13,Ural Yekaterinburg,Ural Yekaterinburg,30,9,3,18,31,44,30,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,14,FK Rostov,Rostov,30,7,8,15,27,51,29,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,15,Torpedo Moskva,Torpedo Moscow,30,6,11,13,28,45,29,https://www.rsssf.org/tablesr/rus2015.html
+2014/15,Liga,,16,Arsenal Tula,Arsenal Tula,30,7,4,19,20,46,25,https://www.rsssf.org/tablesr/rus2015.html
+2015/16,Liga,,1,CSKA Moscow,CSKA Moscow,30,20,5,5,51,25,65,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,2,Rostov,Rostov,30,19,6,5,41,20,63,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,3,Zenit Saint Petersburg,Zenit Saint Petersburg,30,17,8,5,61,32,59,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,4,Krasnodar,Krasnodar,30,16,8,6,54,25,56,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,5,Spartak Moscow,Spartak Moscow,30,15,5,10,48,39,50,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,6,Lokomotiv Moscow,Lokomotiv Moscow,30,14,8,8,43,33,50,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,7,Terek Grozny,Akhmat Grozny,30,11,11,8,35,30,44,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,8,Ural Sverdlovsk Oblast,Ural Yekaterinburg,30,10,9,11,39,46,39,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,9,Krylia Sovetov Samara,Krylia Sovetov Samara,30,9,8,13,19,31,35,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,10,Rubin Kazan,Rubin Kazan,30,9,6,15,33,39,33,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,11,Amkar Perm,Amkar Perm,30,7,10,13,22,33,31,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,12,Ufa,Ufa,30,6,9,15,25,44,27,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,13,Anzhi Makhachkala,Anzhi Makhachkala,30,6,8,16,28,50,26,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,14,Kuban Krasnodar,Kuban Krasnodar,30,5,11,14,34,44,26,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,15,Dynamo Moscow,Dynamo Moscow,30,5,10,15,25,47,25,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,16,Mordovia Saransk,Mordovia Saransk,30,4,12,14,30,50,24,https://en.wikipedia.org/wiki/2015–16_Russian_Premier_League
+2015/16,Liga,,1,CSKA Moskva,CSKA Moscow,30,20,5,5,51,25,65,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,2,FC Rostov,Rostov,30,19,6,5,41,20,63,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,3,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,17,8,5,61,32,59,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,4,FC Krasnodar,Krasnodar,30,16,8,6,54,25,56,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,5,Spartak Moskva,Spartak Moscow,30,15,5,10,48,39,50,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,6,Lokomotiv Moskva,Lokomotiv Moscow,30,14,8,8,43,33,50,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,7,Terek Grozny,Akhmat Grozny,30,11,11,8,35,30,44,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,8,Ural Yekaterinburg,Ural Yekaterinburg,30,10,9,11,39,46,39,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,9,Krylya Sovetov Samara,Krylia Sovetov Samara,30,9,8,13,19,31,35,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,10,Rubin Kazan,Rubin Kazan,30,9,6,15,33,39,33,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,11,Amkar Perm,Amkar Perm,30,7,10,13,22,33,31,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,12,FC Ufa,Ufa,30,6,9,15,25,44,27,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,13,Anji Makhachkala,Anzhi Makhachkala,30,6,8,16,28,50,26,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,14,Kuban Krasnodar,Kuban Krasnodar,30,5,11,14,34,44,26,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,15,Dinamo Moskva,Dynamo Moscow,30,5,10,15,25,47,25,https://www.rsssf.org/tablesr/rus2016.html
+2015/16,Liga,,16,Mordovia Saransk,Mordovia Saransk,30,4,12,14,30,50,24,https://www.rsssf.org/tablesr/rus2016.html
+2016/17,Liga,,1,Spartak Moscow,Spartak Moscow,30,22,3,5,46,27,69,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,2,CSKA Moscow,CSKA Moscow,30,18,8,4,47,15,62,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,3,Zenit Saint Petersburg,Zenit Saint Petersburg,30,18,7,5,50,19,61,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,4,Krasnodar,Krasnodar,30,12,13,5,40,22,49,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,5,Terek Grozny,Akhmat Grozny,30,14,6,10,38,35,48,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,6,Rostov,Rostov,30,13,9,8,36,18,48,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,7,Ufa,Ufa,30,12,7,11,22,25,43,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,8,Lokomotiv Moscow,Lokomotiv Moscow,30,10,12,8,39,27,42,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,9,Rubin Kazan,Rubin Kazan,30,10,8,12,30,34,38,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,10,Amkar Perm,Amkar Perm,30,8,11,11,25,29,35,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,11,Ural Yekaterinburg,Ural Yekaterinburg,30,8,6,16,24,44,30,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,12,Anzhi Makhachkala,Anzhi Makhachkala,30,7,9,14,24,38,30,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,13,Orenburg,Orenburg,30,7,9,14,25,36,30,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,14,Arsenal Tula,Arsenal Tula,30,7,7,16,18,40,28,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,15,Krylia Sovetov Samara,Krylia Sovetov Samara,30,6,10,14,31,39,28,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,16,Tom Tomsk,Tom Tomsk,30,3,5,22,17,64,14,https://en.wikipedia.org/wiki/2016–17_Russian_Premier_League
+2016/17,Liga,,1,Spartak Moskva,Spartak Moscow,30,22,3,5,46,27,69,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,2,CSKA Moskva,CSKA Moscow,30,18,8,4,47,15,62,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,3,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,18,7,5,50,19,61,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,4,FC Krasnodar,Krasnodar,30,12,13,5,40,22,49,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,5,Terek Grozny,Akhmat Grozny,30,14,6,10,38,35,48,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,6,FC Rostov,Rostov,30,13,9,8,36,18,48,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,7,FC Ufa,Ufa,30,12,7,11,22,25,43,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,8,Lokomotiv Moskva,Lokomotiv Moscow,30,10,12,8,39,27,42,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,9,Rubin Kazan,Rubin Kazan,30,10,8,12,30,34,38,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,10,Amcar Perm,Amkar Perm,30,8,11,11,25,29,35,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,11,Ural Yekaterinburg,Ural Yekaterinburg,30,8,6,16,24,44,30,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,12,Anji Makhachkala,Anzhi Makhachkala,30,7,9,14,24,38,30,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,13,FC Orenburg,Orenburg,30,7,9,14,25,36,30,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,14,Arsenal Tula,Arsenal Tula,30,7,7,16,18,40,28,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,15,Krylya Sovetov Samara,Krylia Sovetov Samara,30,6,10,14,31,39,28,https://www.rsssf.org/tablesr/rus2017.html
+2016/17,Liga,,16,Tom Tomsk,Tom Tomsk,30,3,5,22,17,64,14,https://www.rsssf.org/tablesr/rus2017.html
+2017/18,Liga,,1,Lokomotiv Moscow,Lokomotiv Moscow,30,18,6,6,41,21,60,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,2,CSKA Moscow,CSKA Moscow,30,17,7,6,49,23,58,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,3,Spartak Moscow,Spartak Moscow,30,16,8,6,51,32,56,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,4,Krasnodar,Krasnodar,30,16,6,8,46,30,54,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,5,Zenit Saint Petersburg,Zenit Saint Petersburg,30,14,11,5,46,21,53,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,6,Ufa,Ufa,30,11,10,9,34,30,43,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,7,Arsenal Tula,Arsenal Tula,30,12,6,12,35,41,42,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,8,Dynamo Moscow,Dynamo Moscow,30,10,10,10,29,30,40,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,9,Akhmat Grozny,Akhmat Grozny,30,10,9,11,30,34,39,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,10,Rubin Kazan,Rubin Kazan,30,9,11,10,32,25,38,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,11,Rostov,Rostov,30,9,10,11,27,28,37,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,8,13,9,31,32,37,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,13,Amkar Perm,Amkar Perm,30,9,8,13,20,30,35,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,14,Anzhi Makhachkala,Anzhi Makhachkala,30,6,6,18,31,55,24,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,15,Tosno,Tosno,30,6,6,18,23,54,24,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,16,SKA-Khabarovsk,SKA-Khabarovsk,30,2,7,21,16,55,13,https://en.wikipedia.org/wiki/2017–18_Russian_Premier_League
+2017/18,Liga,,1,Lokomotiv Moskva,Lokomotiv Moscow,30,18,6,6,41,21,60,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,2,CSKA Moskva,CSKA Moscow,30,17,7,6,49,23,58,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,3,Spartak Moskva,Spartak Moscow,30,16,8,6,51,32,56,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,4,FC Krasnodar,Krasnodar,30,16,6,8,46,30,54,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,5,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,14,11,5,46,21,53,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,6,FC Ufa,Ufa,30,11,10,9,34,30,43,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,7,Arsenal Tula,Arsenal Tula,30,12,6,12,35,41,42,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,8,Dinamo Moskva,Dynamo Moscow,30,10,10,10,29,30,40,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,9,Ahmat Grozny,Akhmat Grozny,30,10,9,11,30,34,39,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,10,Rubin Kazan,Rubin Kazan,30,9,11,10,32,25,38,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,11,FC Rostov,Rostov,30,9,10,11,27,28,37,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,8,13,9,31,32,37,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,13,Amcar Perm,Amkar Perm,30,9,8,13,20,30,35,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,14,Anji Makhachkala,Anzhi Makhachkala,30,6,6,18,31,55,24,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,15,FC Tosno,Tosno,30,6,6,18,23,54,24,https://www.rsssf.org/tablesr/rus2018.html
+2017/18,Liga,,16,SKA Khabarovsk,SKA-Khabarovsk,30,2,7,21,16,55,13,https://www.rsssf.org/tablesr/rus2018.html
+2018/19,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,20,4,6,57,29,64,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,2,Lokomotiv Moscow,Lokomotiv Moscow,30,16,8,6,45,28,56,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,3,Krasnodar,Krasnodar,30,16,8,6,55,23,56,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,4,CSKA Moscow,CSKA Moscow,30,14,9,7,46,23,51,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,5,Spartak Moscow,Spartak Moscow,30,14,7,9,36,31,49,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,6,Arsenal Tula,Arsenal Tula,30,12,10,8,40,33,46,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,7,Orenburg,Orenburg,30,12,7,11,39,34,43,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,8,Akhmat Grozny,Akhmat Grozny,30,11,9,10,29,30,42,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,9,Rostov,Rostov,30,10,11,9,25,23,41,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,10,Ural Yekaterinburg,Ural Yekaterinburg,30,10,8,12,33,45,38,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,11,Rubin Kazan,Rubin Kazan,30,7,15,8,24,30,36,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,12,Dynamo Moscow,Dynamo Moscow,30,6,15,9,28,28,33,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,13,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,4,18,25,46,28,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,14,Ufa,Ufa,30,5,11,14,24,34,26,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,15,Anzhi Makhachkala,Anzhi Makhachkala,30,5,6,19,13,50,21,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,16,Yenisey Krasnoyarsk,Yenisey Krasnoyarsk,30,4,8,18,24,55,20,https://en.wikipedia.org/wiki/2018–19_Russian_Premier_League
+2018/19,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,20,4,6,57,29,64,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,16,8,6,45,28,56,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,3,FC Krasnodar,Krasnodar,30,16,8,6,55,23,56,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,4,CSKA Moskva,CSKA Moscow,30,14,9,7,46,23,51,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,5,Spartak Moskva,Spartak Moscow,30,14,7,9,36,31,49,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,6,Arsenal Tula,Arsenal Tula,30,12,10,8,40,33,46,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,7,FC Orenburg,Orenburg,30,12,7,11,39,34,43,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,8,Ahmat Grozny,Akhmat Grozny,30,11,9,10,28,30,42,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,9,FC Rostov,Rostov,30,10,11,9,25,23,41,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,10,Ural Yekaterinburg,Ural Yekaterinburg,30,10,8,12,33,45,38,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,11,Rubin Kazan,Rubin Kazan,30,7,15,8,24,30,36,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,12,Dinamo Moskva,Dynamo Moscow,30,6,15,9,28,28,33,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,13,Krylya Sovetov Samara,Krylia Sovetov Samara,30,8,4,18,25,46,28,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,14,FC Ufa,Ufa,30,5,11,14,24,34,26,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,15,Anji Makhachkala,Anzhi Makhachkala,30,5,6,19,13,50,21,https://www.rsssf.org/tablesr/rus2019.html
+2018/19,Liga,,16,Yenisey Krasnoyarsk,Yenisey Krasnoyarsk,30,4,8,18,24,55,20,https://www.rsssf.org/tablesr/rus2019.html
+2019/20,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,22,6,2,65,18,72,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,2,Lokomotiv Moscow,Lokomotiv Moscow,30,16,9,5,41,29,57,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,3,Krasnodar,Krasnodar,30,14,10,6,49,30,52,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,4,CSKA Moscow,CSKA Moscow,30,14,8,8,43,29,50,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,5,Rostov,Rostov,30,12,9,9,45,50,45,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,6,Dynamo Moscow,Dynamo Moscow,30,11,8,11,27,30,41,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,7,Spartak Moscow,Spartak Moscow,30,11,6,13,35,33,39,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,8,Arsenal Tula,Arsenal Tula,30,11,5,14,37,41,38,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,9,Ufa,Ufa,30,8,14,8,22,24,38,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,10,Rubin Kazan,Rubin Kazan,30,8,11,11,18,28,35,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,11,Ural,Ural Yekaterinburg,30,9,8,13,36,53,35,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,12,Sochi,Sochi,30,8,9,13,40,39,33,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,13,Akhmat Grozny,Akhmat Grozny,30,7,10,13,27,46,31,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,14,Tambov,Tambov,30,9,4,17,37,41,31,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,15,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,7,15,33,40,31,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,16,Orenburg,Orenburg,30,7,6,17,28,52,27,https://en.wikipedia.org/wiki/2019–20_Russian_Premier_League
+2019/20,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,22,6,2,65,18,72,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,2,Lokomotiv Moskva,Lokomotiv Moscow,30,16,9,5,41,29,57,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,3,FC Krasnodar,Krasnodar,30,14,10,6,49,30,52,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,4,CSKA Moskva,CSKA Moscow,30,14,8,8,43,29,50,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,5,FC Rostov,Rostov,30,12,9,9,45,50,45,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,6,Dinamo Moskva,Dynamo Moscow,30,11,8,11,27,30,41,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,7,Spartak Moskva,Spartak Moscow,30,11,6,13,35,33,39,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,8,Arsenal Tula,Arsenal Tula,30,11,5,14,37,41,38,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,9,FC Ufa,Ufa,30,8,14,8,22,24,38,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,10,Rubin Kazan,Rubin Kazan,30,8,11,11,18,28,35,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,11,Ural Yekaterinburg,Ural Yekaterinburg,30,9,8,13,36,53,35,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,12,FC Sochi,Sochi,30,8,9,13,40,39,33,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,13,Ahmat Grozny,Akhmat Grozny,30,7,10,13,27,46,31,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,14,FC Tambov,Tambov,30,9,4,17,37,41,31,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,15,Krylya Sovetov Samara,Krylia Sovetov Samara,30,8,7,15,33,40,31,https://www.rsssf.org/tablesr/rus2020.html
+2019/20,Liga,,16,FC Orenburg,Orenburg,30,7,6,17,28,52,27,https://www.rsssf.org/tablesr/rus2020.html
+2020/21,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,19,8,3,76,26,65,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,2,Spartak Moscow,Spartak Moscow,30,17,6,7,56,37,57,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,17,5,8,45,35,56,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,4,Rubin Kazan,Rubin Kazan,30,16,5,9,42,33,53,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,5,Sochi,Sochi,30,15,8,7,49,33,53,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,6,CSKA Moscow,CSKA Moscow,30,15,5,10,51,33,50,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,7,Dynamo Moscow,Dynamo Moscow,30,15,5,10,44,33,50,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,8,Khimki,Khimki,30,13,6,11,35,39,45,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,9,Rostov,Rostov,30,13,4,13,37,35,43,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,10,Krasnodar,Krasnodar,30,12,5,13,52,45,41,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,11,Akhmat Grozny,Akhmat Grozny,30,11,7,12,36,38,40,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,7,13,10,26,36,34,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,13,Ufa,Ufa,30,6,7,17,26,46,25,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,14,Arsenal Tula,Arsenal Tula,30,6,5,19,28,51,23,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,15,Rotor Volgograd,Rotor Volgograd,30,5,7,18,15,52,22,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,16,Tambov,Tambov,30,3,4,23,19,65,13,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,19,8,3,76,26,65,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,2,Spartak Moskva,Spartak Moscow,30,17,6,7,56,37,57,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,3,Lokomotiv Moskva,Lokomotiv Moscow,30,17,5,8,45,35,56,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,4,Rubin Kazan,Rubin Kazan,30,16,5,9,42,33,53,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,5,FC Sochi,Sochi,30,15,8,7,49,33,53,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,6,CSKA Moskva,CSKA Moscow,30,15,5,10,51,33,50,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,7,Dinamo Moskva,Dynamo Moscow,30,15,5,10,44,33,50,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,8,FC Khimki,Khimki,30,13,6,11,35,39,45,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,9,FC Rostov,Rostov,30,13,4,13,37,35,43,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,10,FC Krasnodar,Krasnodar,30,12,5,13,52,45,41,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,11,Ahmat Grozny,Akhmat Grozny,30,11,7,12,36,38,40,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,7,13,10,26,36,34,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,13,FC Ufa,Ufa,30,6,7,17,26,46,25,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,14,Arsenal Tula,Arsenal Tula,30,6,5,19,28,51,23,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,15,Rotor Volgograd,Rotor Volgograd,30,5,7,18,15,52,22,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,16,FC Tambov,Tambov,30,3,4,23,19,65,13,https://www.rsssf.org/tablesr/rus2021.html
+2021/22,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,19,8,3,66,28,65,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,2,Sochi,Sochi,30,17,5,8,54,30,56,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,3,Dynamo Moscow,Dynamo Moscow,30,16,5,9,53,41,53,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,4,Krasnodar,Krasnodar,30,14,8,8,42,30,50,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,5,CSKA Moscow,CSKA Moscow,30,15,5,10,42,29,50,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,6,Lokomotiv Moscow,Lokomotiv Moscow,30,13,9,8,43,39,48,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,7,Akhmat Grozny,Akhmat Grozny,30,13,3,14,36,38,42,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,8,Krylia Sovetov Samara,Krylia Sovetov Samara,30,12,5,13,39,36,41,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,9,Rostov,Rostov,30,10,8,12,47,51,38,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,10,Spartak Moscow,Spartak Moscow,30,10,8,12,37,41,38,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,11,Nizhny Novgorod,Nizhny Novgorod,30,8,9,13,26,39,33,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,8,9,13,27,35,33,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,13,Khimki,Khimki,30,7,11,12,34,47,32,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,14,Ufa,Ufa,30,6,12,12,29,40,30,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,15,Rubin Kazan,Rubin Kazan,30,8,5,17,34,56,29,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,16,Arsenal Tula,Arsenal Tula,30,5,8,17,30,59,23,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
+2021/22,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,19,8,3,66,28,65,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,2,FC Sochi,Sochi,30,17,5,8,54,30,56,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,3,Dinamo Moskva,Dynamo Moscow,30,16,5,9,53,41,53,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,4,FC Krasnodar,Krasnodar,30,14,8,8,42,30,50,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,5,CSKA Moskva,CSKA Moscow,30,15,5,10,42,29,50,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,6,Lokomotiv Moskva,Lokomotiv Moscow,30,13,9,8,43,39,48,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,7,Ahmat Grozny,Akhmat Grozny,30,13,3,14,36,38,42,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,8,Krylya Sovetov Samara,Krylia Sovetov Samara,30,12,5,13,39,36,41,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,9,FC Rostov,Rostov,30,10,8,12,47,51,38,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,10,Spartak Moskva,Spartak Moscow,30,10,8,12,37,41,38,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,11,FC Nizhniy Novgorod,Nizhny Novgorod,30,8,9,13,26,39,33,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,8,9,13,27,35,33,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,13,FC Khimki,Khimki,30,7,11,12,34,47,32,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,14,FC Ufa,Ufa,30,6,12,12,29,40,30,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,15,Rubin Kazan,Rubin Kazan,30,8,5,17,34,56,29,https://www.rsssf.org/tablesr/rus2022.html
+2021/22,Liga,,16,Arsenal Tula,Arsenal Tula,30,5,8,17,30,59,23,https://www.rsssf.org/tablesr/rus2022.html
+2022/23,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,21,7,2,74,20,70,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,2,CSKA Moscow,CSKA Moscow,30,17,7,6,56,27,58,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,3,Spartak Moscow,Spartak Moscow,30,15,9,6,60,38,54,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,4,Rostov,Rostov,30,15,8,7,48,44,53,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,5,Akhmat Grozny,Akhmat Grozny,30,15,5,10,51,39,50,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,6,Krasnodar,Krasnodar,30,13,9,8,62,46,48,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,7,Orenburg,Orenburg,30,14,4,12,58,55,46,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,8,Lokomotiv Moscow,Lokomotiv Moscow,30,13,6,11,54,46,45,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,9,Dynamo Moscow,Dynamo Moscow,30,13,6,11,49,45,45,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,10,Sochi,Sochi,30,11,5,14,37,54,38,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,11,Ural Yekaterinburg,Ural Yekaterinburg,30,10,6,14,33,45,36,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,12,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,8,14,32,45,32,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,13,Pari Nizhny Novgorod,Nizhny Novgorod,30,8,6,16,33,50,30,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,14,Fakel Voronezh,Fakel Voronezh,30,6,12,12,36,48,30,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,15,Khimki,Khimki,30,4,6,20,25,67,18,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,16,Torpedo Moscow,Torpedo Moscow,30,3,4,23,22,61,13,https://en.wikipedia.org/wiki/2022–23_Russian_Premier_League
+2022/23,Liga,,1,Zenit (Sankt-Peterburg),Zenit Saint Petersburg,30,21,7,2,74,20,70,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,2,CSKA (Moskva),CSKA Moscow,30,17,7,6,56,27,58,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,3,Spartak (Moskva),Spartak Moscow,30,15,9,6,60,38,54,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,4,FC Rostov,Rostov,30,15,8,7,48,44,53,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,5,Akhmat (Grozny),Akhmat Grozny,30,15,5,10,51,39,50,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,6,FC Krasnodar,Krasnodar,30,13,9,8,62,46,48,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,7,FC Orenburg,Orenburg,30,14,4,12,58,55,46,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,8,Lokomotiv (Moskva),Lokomotiv Moscow,30,13,6,11,54,46,45,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,9,Dinamo (Moskva),Dynamo Moscow,30,13,6,11,49,45,45,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,10,FC Sochi,Sochi,30,11,5,14,37,54,38,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,11,Ural (Yekaterinburg),Ural Yekaterinburg,30,10,6,14,33,45,36,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,12,Krylya Sovetov (Samara),Krylia Sovetov Samara,30,8,8,14,32,45,32,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,13,Pari (Nizhniy Novgorod),Nizhny Novgorod,30,8,6,16,33,50,30,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,14,Fakel (Voronezh),Fakel Voronezh,30,6,12,12,36,48,30,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,15,FC Khimki,Khimki,30,4,6,20,25,67,18,https://www.rsssf.org/tablesr/rus2023.html
+2022/23,Liga,,16,Torpedo (Moskva),Torpedo Moscow,30,3,4,23,22,61,13,https://www.rsssf.org/tablesr/rus2023.html
+2023/24,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,17,6,7,52,27,57,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,2,Krasnodar,Krasnodar,30,16,8,6,45,29,56,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,3,Dynamo Moscow,Dynamo Moscow,30,16,8,6,53,39,56,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,4,Lokomotiv Moscow,Lokomotiv Moscow,30,14,11,5,52,38,53,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,5,Spartak Moscow,Spartak Moscow,30,14,8,8,41,32,50,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,6,CSKA Moscow,CSKA Moscow,30,12,12,6,56,40,48,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,7,Rostov,Rostov,30,12,7,11,43,46,43,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,8,Rubin Kazan,Rubin Kazan,30,11,9,10,31,38,42,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,9,Krylia Sovetov Samara,Krylia Sovetov Samara,30,11,8,11,46,44,41,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,10,Akhmat Grozny,Akhmat Grozny,30,10,5,15,33,45,35,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,11,Fakel Voronezh,Fakel Voronezh,30,7,11,12,22,31,32,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,12,Orenburg,Orenburg,30,7,10,13,34,41,31,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,13,Pari Nizhny Novgorod,Nizhny Novgorod,30,8,6,16,29,51,30,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,14,Ural Yekaterinburg,Ural Yekaterinburg,30,7,9,14,30,46,30,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,15,Baltika Kaliningrad,Baltika Kaliningrad,30,7,5,18,33,42,26,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,16,Sochi,Sochi,30,5,9,16,37,48,24,https://en.wikipedia.org/wiki/2023–24_Russian_Premier_League
+2023/24,Liga,,1,Zenit (Sankt-Peterburg),Zenit Saint Petersburg,30,17,6,7,52,27,57,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,2,FC Krasnodar,Krasnodar,30,16,8,6,45,29,56,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,3,Dinamo (Moskva),Dynamo Moscow,30,16,8,6,53,39,56,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,4,Lokomotiv (Moskva),Lokomotiv Moscow,30,14,11,5,52,38,53,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,5,Spartak (Moskva),Spartak Moscow,30,14,8,8,41,32,50,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,6,CSKA (Moskva),CSKA Moscow,30,12,12,6,56,40,48,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,7,FC Rostov,Rostov,30,12,7,11,43,46,43,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,8,Rubin (Kazan),Rubin Kazan,30,11,9,10,31,38,42,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,9,Krylya Sovetov (Samara),Krylia Sovetov Samara,30,11,8,11,46,44,41,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,10,Akhmat (Grozny),Akhmat Grozny,30,10,5,15,33,45,35,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,11,Fakel (Voronezh),Fakel Voronezh,30,7,11,12,22,31,32,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,12,FC Orenburg,Orenburg,30,7,10,13,34,41,31,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,13,Pari NN (Nizh.Novgorod),Nizhny Novgorod,30,8,6,16,29,51,30,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,14,Ural (Yekaterinburg),Ural Yekaterinburg,30,7,9,14,30,46,30,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,15,Baltika (Kaliningrad),Baltika Kaliningrad,30,7,5,18,33,42,26,https://www.rsssf.org/tablesr/rus2024.html
+2023/24,Liga,,16,FC Sochi,Sochi,30,5,9,16,37,48,24,https://www.rsssf.org/tablesr/rus2024.html
+2024/25,Liga,,1,Krasnodar,Krasnodar,30,20,7,3,59,23,67,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,2,Zenit Saint Petersburg,Zenit Saint Petersburg,30,20,6,4,58,18,66,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,3,CSKA Moscow,CSKA Moscow,30,17,8,5,47,21,59,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,4,Spartak Moscow,Spartak Moscow,30,17,6,7,56,25,57,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,5,Dynamo Moscow,Dynamo Moscow,30,16,8,6,61,35,56,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,6,Lokomotiv Moscow,Lokomotiv Moscow,30,15,8,7,51,41,53,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,7,Rubin Kazan,Rubin Kazan,30,13,6,11,42,45,45,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,8,Rostov,Rostov,30,10,9,11,41,43,39,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,9,Akron Tolyatti,Akron Tolyatti,30,10,5,15,39,55,35,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,10,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,7,15,36,51,31,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,11,Dynamo Makhachkala,Dynamo Makhachkala,30,6,11,13,27,35,29,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,12,Khimki,Khimki,30,6,11,13,35,56,29,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,13,Pari Nizhny Novgorod,Nizhny Novgorod,30,7,6,17,27,54,27,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,14,Akhmat Grozny,Akhmat Grozny,30,4,13,13,27,48,25,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,15,Orenburg,Orenburg,30,4,7,19,28,56,19,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,16,Fakel Voronezh,Fakel Voronezh,30,2,12,16,14,42,18,https://en.wikipedia.org/wiki/2024–25_Russian_Premier_League
+2024/25,Liga,,1,FC Krasnodár,Krasnodar,30,20,7,3,59,23,67,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,2,Zenít (Sankt-Peterbúrg),Zenit Saint Petersburg,30,20,6,4,58,18,66,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,3,CSKA (Moskvá),CSKA Moscow,30,17,8,5,47,21,59,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,4,Sparták (Moskvá),Spartak Moscow,30,17,6,7,56,25,57,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,5,Dinámo (Moskvá),Dynamo Moscow,30,16,8,6,61,35,56,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,6,Lokomotív (Moskvá),Lokomotiv Moscow,30,15,8,7,51,41,53,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,7,Rubín (Kazáń),Rubin Kazan,30,13,6,11,42,45,45,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,8,FC Rostóv,Rostov,30,10,9,11,41,43,39,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,9,Akrón (Togliátti),Akron Tolyatti,30,10,5,15,39,55,35,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,10,Krýľja Sovétov (Samára),Krylia Sovetov Samara,30,8,7,15,36,51,31,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,11,Dinámo (Mahačkalá),Dynamo Makhachkala,30,6,11,13,27,35,29,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,12,FC Hímki,Khimki,30,6,11,13,35,56,29,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,13,Parí NN (Nižn.Nóvgorod),Nizhny Novgorod,30,7,6,17,27,54,27,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,14,Ahmát (Gróznyj),Akhmat Grozny,30,4,13,13,27,48,25,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,15,FC Orenbúrg,Orenburg,30,4,7,19,28,56,19,https://www.rsssf.org/tablesr/rus2025.html
+2024/25,Liga,,16,Fákel (Vorónež),Fakel Voronezh,30,2,12,16,14,42,18,https://www.rsssf.org/tablesr/rus2025.html
+2025/26,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,20,8,2,53,19,68,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,2,Krasnodar,Krasnodar,30,20,6,4,60,23,66,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,3,Lokomotiv Moscow,Lokomotiv Moscow,30,14,11,5,54,39,53,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,4,Spartak Moscow,Spartak Moscow,30,15,7,8,47,39,52,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,5,CSKA Moscow,CSKA Moscow,30,15,6,9,44,33,51,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,6,Baltika Kaliningrad,Baltika Kaliningrad,30,11,13,6,38,21,46,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,7,Dynamo Moscow,Dynamo Moscow,30,12,9,9,51,40,45,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,8,Rubin Kazan,Rubin Kazan,30,11,10,9,29,30,43,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,9,Akhmat Grozny,Akhmat Grozny,30,9,10,11,35,39,37,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,10,Rostov,Rostov,30,8,9,13,25,32,33,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,11,Krylia Sovetov Samara,Krylia Sovetov Samara,30,8,8,14,35,50,32,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,12,Orenburg,Orenburg,30,7,8,15,29,44,29,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,13,Akron Tolyatti,Akron Tolyatti,30,6,9,15,35,53,27,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,14,Dynamo Makhachkala,Dynamo Makhachkala,30,5,11,14,19,37,26,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,15,Pari Nizhny Novgorod,Nizhny Novgorod,30,6,5,19,26,50,23,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,16,Sochi,Sochi,30,6,4,20,29,60,22,https://en.wikipedia.org/wiki/2025–26_Russian_Premier_League
+2025/26,Liga,,1,Zenít (Sankt-Peterbúrg),Zenit Saint Petersburg,30,20,8,2,53,19,68,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,2,FC Krasnodár,Krasnodar,30,20,6,4,60,23,66,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,3,Lokomotív (Moskvá),Lokomotiv Moscow,30,14,11,5,54,39,53,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,4,Sparták (Moskvá),Spartak Moscow,30,15,7,8,47,39,52,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,5,CSKA (Moskvá),CSKA Moscow,30,15,6,9,44,33,51,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,6,Báltika (Kaliningrád),Baltika Kaliningrad,30,11,13,6,38,21,46,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,7,Dinámo (Moskvá),Dynamo Moscow,30,12,9,9,51,40,45,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,8,Rubín (Kazáń),Rubin Kazan,30,11,10,9,29,30,43,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,9,Ahmát (Gróznyj),Akhmat Grozny,30,9,10,11,35,39,37,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,10,FC Rostóv,Rostov,30,8,9,13,25,32,33,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,11,Krýĺja Sovétov (Samára),Krylia Sovetov Samara,30,8,8,14,35,50,32,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,12,FC Orenbúrg,Orenburg,30,7,8,15,29,44,29,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,13,Akrón (Togliátti),Akron Tolyatti,30,6,9,15,35,53,27,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,14,Dinámo (Mahačkalá),Dynamo Makhachkala,30,5,11,14,19,37,26,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,15,Parí NN (Nižn.Nóvgorod),Nizhny Novgorod,30,6,5,19,26,50,23,https://www.rsssf.org/tablesr/rus2026.html
+2025/26,Liga,,16,FC Sóči,Sochi,30,6,4,20,29,60,22,https://www.rsssf.org/tablesr/rus2026.html

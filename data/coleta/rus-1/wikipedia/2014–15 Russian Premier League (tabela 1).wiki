@@ -1,0 +1,63 @@
+{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[http://rfpl.org/tournaments/championship/tournament-table/ Russian Premier League]
+
+|team1=ZEN |team2=CSK |team3=KRA |team4=DYN |team5=RUB |team6=SPA |team7=LOK |team8=MOR |team9=TER |team10=KUB |team11=AMK |team12=UFA |team13=URL |team14=ROS |team15=TOR |team16=ARS
+|result1=CLGS |result2=CL3Q |result3=EL3Q |result5=EL3Q |result7=ELGS |result13=RPO |result14=RPO |result15=REL2 |result16=REL1
+
+|win_AMK=8 |draw_AMK=8 |loss_AMK=14|gf_AMK=25|ga_AMK=42
+|win_ARS=7 |draw_ARS=4 |loss_ARS=19|gf_ARS=20|ga_ARS=46
+|win_CSK=19|draw_CSK=3 |loss_CSK=8 |gf_CSK=67|ga_CSK=27
+|win_DYN=14|draw_DYN=8 |loss_DYN=8 |gf_DYN=53|ga_DYN=36
+|win_KRA=17|draw_KRA=9 |loss_KRA=4 |gf_KRA=52|ga_KRA=27
+|win_KUB=8 |draw_KUB=12|loss_KUB=10|gf_KUB=32|ga_KUB=36
+|win_LOK=11|draw_LOK=10|loss_LOK=9 |gf_LOK=31|ga_LOK=25
+|win_MOR=11|draw_MOR=5 |loss_MOR=14|gf_MOR=22|ga_MOR=43
+|win_ROS=7 |draw_ROS=8 |loss_ROS=15|gf_ROS=27|ga_ROS=51
+|win_RUB=13|draw_RUB=9 |loss_RUB=8 |gf_RUB=39|ga_RUB=33
+|win_SPA=12|draw_SPA=8 |loss_SPA=10|gf_SPA=42|ga_SPA=42
+|win_TER=10|draw_TER=7 |loss_TER=13|gf_TER=30|ga_TER=30
+|win_TOR=6 |draw_TOR=11|loss_TOR=13|gf_TOR=28|ga_TOR=45
+|win_UFA=7 |draw_UFA=10|loss_UFA=13|gf_UFA=26|ga_UFA=39
+|win_URL=9 |draw_URL=3 |loss_URL=18|gf_URL=31|ga_URL=44
+|win_ZEN=20|draw_ZEN=7 |loss_ZEN=3 |gf_ZEN=58|ga_ZEN=17
+
+|name_AMK=[[FC Amkar Perm|Amkar Perm]]
+|name_ARS=[[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK=[[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN=[[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KRA=[[FC Krasnodar|Krasnodar]]
+|name_KUB=[[FC Kuban Krasnodar|Kuban Krasnodar]]
+|name_LOK=[[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_MOR=[[FC Mordovia Saransk|Mordovia Saransk]]
+|name_ROS=[[FC Rostov|Rostov]]
+|name_RUB=[[FC Rubin Kazan|Rubin Kazan]]
+|name_SPA=[[FC Spartak Moscow|Spartak Moscow]]
+|name_TER=[[FC Terek Grozny|Terek Grozny]]
+|name_TOR=[[FC Torpedo Moscow|Torpedo Moscow]]
+|name_UFA=[[FC Ufa|Ufa]]
+|name_URL=[[FC Ural Sverdlovsk Oblast|Ural Sverdlovsk Oblast]]
+|name_ZEN=[[FC Zenit Saint Petersburg|Zenit St. Petersburg]]
+
+<!-- Status -->
+|status_ZEN=C
+|status_URL=O
+|status_ROS=O
+|status_TOR=R
+|status_ARS=R
+|show_limit=5
+|class_rules=1) points; 2) number of matches won; 3) head-to-head points; 4) head-to-head wins; 5) head-to-head goal difference; 6) head-to-head goals; 7) number of head-to-head away goals; 8) goal difference; 9) number of goals scored; 10) number of away goals scored
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2015–16 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q=Qualification for the [[2015–16 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|col_ELGS=blue1 |text_ELGS=Qualification for the [[2015–16 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2 |text_EL3Q=Qualification for the [[2015–16 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_RPO=red2 |text_RPO=Qualification for the [[2014–15 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|col_REL1=red1 |text_REL1=Relegation to [[2015–16 Russian Football National League|Football National League]]
+|col_REL2=red1 |text_REL2=Relegation to [[2015–16 Russian Professional Football League|Professional Football League]]
+
+|note_res_ELGS=[[FC Lokomotiv Moscow|Lokomotiv Moscow]] qualified for [[2015–16 UEFA Europa League#Group stage|Europa League group stage]] by winning the [[2014–15 Russian Cup]].
+
+}}<noinclude>
+[[Category:Russian Premier League templates]]
+</noinclude>

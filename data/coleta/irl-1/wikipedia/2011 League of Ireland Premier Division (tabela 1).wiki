@@ -1,0 +1,51 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|team1=SHM|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|team2=SLI|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|team3=DER|name_DER=[[Derry City F.C.|Derry City]]
+|team4=StP|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|team5=BOH|name_BOH=[[Bohemian F.C.|Bohemians]]
+|team6=BRW|name_BRW=[[Bray Wanderers A.F.C.|Bray Wanderers]]
+|team7=DUN|name_DUN=[[Dundalk F.C.|Dundalk]]
+|team8=UCD|name_UCD=[[University College Dublin A.F.C.|UCD]]
+|team9=DRO|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|team10=GAL|name_GAL=[[Galway United F.C.|Galway United]]
+
+|win_SHM=23|draw_SHM=8|loss_SHM=5|gf_SHM=69|ga_SHM=24|status_SHM=C
+|win_SLI=22|draw_SLI=7|loss_SLI=7|gf_SLI=73|ga_SLI=19
+|win_DER=18|draw_DER=14|loss_DER=4|gf_DER=63|ga_DER=23
+|win_StP=17|draw_StP=12|loss_StP=7|gf_StP=62|ga_StP=35
+|win_BOH=17|draw_BOH=9|loss_BOH=10|gf_BOH=39|ga_BOH=27
+|win_BRW=15|draw_BRW=6|loss_BRW=15|gf_BRW=53|ga_BRW=50
+|win_DUN=11|draw_DUN=11|loss_DUN=14|gf_DUN=50|ga_DUN=53
+|win_UCD=10|draw_UCD=4|loss_UCD=22|gf_UCD=42|ga_UCD=80
+|win_DRO=7|draw_DRO=4|loss_DRO=25|gf_DRO=32|ga_DRO=77
+|win_GAL=1|draw_GAL=3|loss_GAL=32|gf_GAL=20|ga_GAL=115
+|note_GAL=[[Galway United F.C.|Galway United]] were originally relegated but subsequently withdrew from the league.
+
+|col_CL2Q=green1|text_CL2Q=Qualification for [[2012–13 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|result1=CL2Q
+
+|col_EL2Q=blue1|text_EL2Q=Qualification for [[2012–13 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|result2=EL2Q
+|note_res_EL2Q=[[Sligo Rovers F.C.|Sligo Rovers]] qualified for the [[2012–13 UEFA Europa League#Second qualifying round|UEFA Europa League second qualifying round]] after winning the [[2011 FAI Cup Final]].
+
+|col_BAN=inherit|text_BAN=Banned from 2012–13 European competitions
+|result3=BAN
+|note_res_BAN=[[Derry City F.C.|Derry City]] were banned from European competitions for three seasons after going into [[liquidation]].
+
+|col_EL1Q=blue2|text_EL1Q=Qualification for [[2012–13 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|result4=EL1Q|result5=EL1Q
+
+|col_RPO=red2|text_RPO=Qualification for [[2011 League of Ireland Premier Division#Promotion/relegation play-off|relegation play-off]]
+|result10=RPO
+
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source=<ref name="rsssf2011">{{cite web|url=http://www.rsssf.com/tablesi/ier2011.html|title=Ireland 2011|publisher=www.rsssf.com|access-date=3 August 2016}}</ref><ref name="soccerway">{{cite web|url=https://int.soccerway.com/national/ireland-republic/premier-league/2011/regular-season/|title=2011 League of Ireland|work=Soccerway|access-date=14 February 2011| archive-url= https://web.archive.org/web/20101231074534/http://www.soccerway.com/national/ireland-republic/premier-league/2011/regular-season/| archive-date= 31 December 2010 <!--DASHBot-->| url-status= dead}}</ref><ref name="rsssf2012">{{cite web|url=http://www.rsssf.com/tablesi/ier2012.html|title=Ireland 2012|publisher=www.rsssf.com|access-date=4 August 2016}}</ref><ref>{{cite web|url=https://www.bbc.co.uk/sport/0/football/17116759|title=Derry City are refused entry to Europa League by Uefa|publisher=www.bbc.co.uk|date=21 February 2012}}</ref>
+|show_limit=5
+}}<noinclude>
+{{template reflist}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2011 League of Ireland Premier Division|table]]
+</noinclude>

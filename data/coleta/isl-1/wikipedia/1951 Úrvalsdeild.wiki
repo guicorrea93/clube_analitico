@@ -1,0 +1,84 @@
+{{Infobox football league season
+  | season             = 1951
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1950 Úrvalsdeild|1950]]
+  | next_season = [[1952 Úrvalsdeild|1952]]
+}}
+
+The 1951 [[Úrvalsdeild]] was the 40th season of the highest [[association football]] league in [[Iceland]].
+
+==Overview==
+It was contested by 5 teams, and [[Íþróttabandalag Akraness|ÍA]] won the championship. ÍA's [[Ríkharður Jónsson]] was the top scorer with 7 goals.
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team2=VAL|name_VAL=[[Valur men's football|Valur]]
+|team3=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team4=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team5=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+
+|win_ÍA =2|draw_ÍA =2|loss_ÍA =0|gf_ÍA =12|ga_ÍA =8|status_ÍA =C
+|win_VAL=2|draw_VAL=0|loss_VAL=2|gf_VAL=9|ga_VAL=6
+|win_KR =2|draw_KR =0|loss_KR =2|gf_KR =8|ga_KR =8
+|win_VIK=1|draw_VIK=1|loss_VIK=2|gf_VIK=7|ga_VIK=6
+|win_FRA=1|draw_FRA=1|loss_FRA=2|gf_FRA=5|ga_FRA=13
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=ÍA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=2–1
+|match_FRA_VAL=1–6
+|match_FRA_VÍK=0–4
+|match_FRA_ÍA=2–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=2–0
+|match_KR_VÍK=3–1
+|match_KR_ÍA=2–5
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=1–0
+|match_VAL_ÍA=2–3
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_ÍA=2–2
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_KR=
+|match_ÍA_VAL=
+|match_ÍA_VÍK=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1950–51 in European football (UEFA)}}
+{{1951–52 in European football (UEFA)}}
+
+{{DEFAULTSORT:1951 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1951 in European association football leagues|Iceland]]
+[[Category:1951 in Icelandic sport|Urvalsdeild]]
+
+{{Iceland-footy-competition-stub}}

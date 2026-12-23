@@ -1,0 +1,55 @@
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.sseairtricityleague.ie/ SSE Airtricity League], [https://www.soccerway.com/ireland/premier-division-2022/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=SHM |team2=DER |team3=DUN |team4=STP |team5=SLI |team6=BOH |team7=SHE |team8=DRO |team9=UCD |team10=FHA
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update = complete
+|win_BOH=12|draw_BOH=10|loss_BOH=14|gf_BOH=45|ga_BOH=46<!-- Bohemians -->
+|win_DER=18|draw_DER=12|loss_DER=6 |gf_DER=53|ga_DER=27<!-- Derry City -->
+|win_DRO=9 |draw_DRO=11|loss_DRO=16|gf_DRO=34|ga_DRO=58<!-- Drogheda United -->
+|win_DUN=18|draw_DUN=12|loss_DUN=6 |gf_DUN=53|ga_DUN=30<!-- Dundalk -->
+|win_FHA=4 |draw_FHA=8 |loss_FHA=24|gf_FHA=33|ga_FHA=71<!-- Finn Harps -->
+|win_STP=18|draw_STP=7 |loss_STP=11|gf_STP=57|ga_STP=37<!-- St Patrick's Athletic -->
+|win_SHM=24|draw_SHM=7 |loss_SHM=5 |gf_SHM=61|ga_SHM=22<!-- Shamrock Rovers -->
+|win_SHE=10|draw_SHE=11|loss_SHE=15|gf_SHE=40|ga_SHE=49<!-- Shelbourne -->
+|win_SLI=13|draw_SLI=10|loss_SLI=13|gf_SLI=47|ga_SLI=44<!-- Sligo Rovers -->
+|win_UCD=6 |draw_UCD=8 |loss_UCD=22|gf_UCD=28|ga_UCD=67<!-- UCD -->
+
+<!-- Status -->
+| status_SHM=C
+| status_UCD=O
+| status_FHA=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_FHA=[[Finn Harps F.C.|Finn Harps]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_UCD=[[University College Dublin A.F.C.|UCD]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=https://www.soccerway.com/ireland/premier-division-2022/results/|title=Premier Division 2022|publisher=Soccerway|access-date=5 January 2022}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2023–24 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=yellow1  |text_EL1Q=Qualification for [[2023–24 UEFA Europa Conference League#First qualifying round|Europa Conference League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2022 League of Ireland First Division#Play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2023 League of Ireland First Division]]
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2022 League of Ireland Premier Division|table]]
+</noinclude>

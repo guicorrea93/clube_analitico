@@ -1,0 +1,51 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|team1=DUN|name_DUN=[[Dundalk F.C.|Dundalk]]
+|team2=COR|name_COR=[[Cork City F.C.|Cork City]]
+|team3=StP|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|team4=SHM|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|team5=SLI|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|team6=LIM|name_LIM=[[Limerick F.C. (1937–2020)|Limerick]]
+|team7=BOH|name_BOH=[[Bohemian F.C.|Bohemians]]
+|team8=DER|name_DER=[[Derry City F.C.|Derry City]]
+|team9=DRO|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|team10=BRW|name_BRW=[[Bray Wanderers F.C.|Bray Wanderers]]
+|team11=UCD|name_UCD=[[University College Dublin A.F.C.|UCD]]
+|team12=ATH|name_ATH=[[Athlone Town A.F.C.|Athlone Town]]
+
+|win_DUN=22|draw_DUN=8|loss_DUN=3|gf_DUN=73|ga_DUN=24|status_DUN=C
+|win_COR=22|draw_COR=6|loss_COR=5|gf_COR=51|ga_COR=25
+|win_StP=19|draw_StP=8|loss_StP=6|gf_StP=66|ga_StP=37
+|win_SHM=18|draw_SHM=8|loss_SHM=7|gf_SHM=43|ga_SHM=26
+|win_SLI=12|draw_SLI=7|loss_SLI=14|gf_SLI=44|ga_SLI=36
+|win_LIM=12|draw_LIM=5|loss_LIM=16|gf_LIM=37|ga_LIM=45
+|win_BOH=9|draw_BOH=13|loss_BOH=11|gf_BOH=40|ga_BOH=41
+|win_DER=9|draw_DER=11|loss_DER=13|gf_DER=42|ga_DER=41
+|win_DRO=10|draw_DRO=6|loss_DRO=17|gf_DRO=40|ga_DRO=63
+|win_BRW=5|draw_BRW=11|loss_BRW=17|gf_BRW=28|ga_BRW=61
+|win_UCD=6|draw_UCD=7|loss_UCD=20|gf_UCD=27|ga_UCD=71|status_UCD=R
+|win_ATH=4|draw_ATH=10|loss_ATH=19|gf_ATH=35|ga_ATH=56|status_ATH=R
+
+|col_CL2Q=green1|text_CL2Q=Qualification for [[2015–16 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|result1=CL2Q
+
+|col_EL1Q=blue1|text_EL1Q=Qualification for [[2015–16 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|result2=EL1Q|result3=EL1Q|result4=EL1Q
+
+|col_ELRPO=red2|text_ELRPO=Qualification for [[2014 League of Ireland Premier Division#Promotion/relegation playoff|relegation play-off]] and <br/><span style="background:#BBF3FF">[[2015–16 UEFA Europa League#First qualifying round|Europa League first qualifying round]]</span>
+|result11=ELRPO
+|note_res_ELRPO=[[University College Dublin A.F.C.|UCD]] qualified for the [[2015–16 UEFA Europa League|UEFA Europa League]] via the [[UEFA Respect Fair Play ranking]] system. After the [[Football Association of Ireland|FAI]] finished third in the 2014–15 rankings, they nominated UCD for the extra European place.
+
+|col_REL=red1|text_REL=Relegation to [[2015 League of Ireland First Division|League of Ireland First Division]]
+|result12=REL
+
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source= <ref name="rsssf2014">{{cite web|url=http://www.rsssf.com/tablesi/ier2014.html|title=Ireland 2014|publisher=www.rsssf.com|access-date=11 August 2016}}</ref><ref>{{cite web|url=http://www.sseairtricityleague.ie/news/5843-ireland-leading-uefa-fair-play-league|title=Ireland leading UEFA Fair Play League|publisher=www.sseairtricityleague.ie|date=15 January 2015}}</ref><ref>{{cite web|url=http://www.irishtimes.com/sport/soccer/national-league/ucd-set-for-europa-league-after-topping-fair-play-standings-1.2205045|title=UCD set for Europa League after topping Fair Play standings|publisher=www.irishtimes.com|date=8 May 2015|access-date=8 May 2015}}</ref>
+|show_limit=5
+}}<noinclude>
+{{template reflist}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2014 League of Ireland Premier Division|table]]
+[[Category:Templates that generate named references]]
+</noinclude>

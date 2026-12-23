@@ -1,0 +1,105 @@
+{{Infobox football league season
+  | season             = 1966
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1965 Úrvalsdeild|1965]]
+  | next_season = [[1967 Úrvalsdeild|1967]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1966 season.
+==Overview==
+It was contested by 6 teams, and [[Valur men's football|Valur]] won the championship. [[Keflavík Football Club|Keflavík]]'s Jón Jóhannsson was the top scorer with 10 goals.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+|winpoints=2
+
+|team1=VAL|name_VAL=[[Valur men's football|Valur]]
+|team2=KEF|name_KEF=[[Knattspyrnudeild Keflavík|Keflavík]]
+|team3=ÍBA|name_ÍBA=[[Knattspyrnufélag Akureyrar|ÍBA]]
+|team4=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team5=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team6=ÞRÓ|name_ÞRÓ=[[Knattspyrnufélagið Þróttur|Þróttur]]
+
+|win_VAL=6|draw_VAL=2|loss_VAL=2|gf_VAL=20|ga_VAL=12|status_VAL=C
+|win_KEF=6|draw_KEF=2|loss_KEF=2|gf_KEF=23|ga_KEF=12
+|win_ÍBA=4|draw_ÍBA=4|loss_ÍBA=2|gf_ÍBA=20|ga_ÍBA=17
+|win_KR =4|draw_KR =2|loss_KR =4|gf_KR =19|ga_KR =13
+|win_ÍA =2|draw_ÍA =3|loss_ÍA =5|gf_ÍA =13|ga_ÍA =21
+|win_ÞRÓ=0|draw_ÞRÓ=3|loss_ÞRÓ=7|gf_ÞRÓ=7|ga_ÞRÓ=27|status_ÞRÓ=R
+
+|col_EC=green1|text_EC=Qualification for the [[1967–68 European Cup#First round|European Cup first round]]
+|result1=EC
+|col_CWC=yellow1|text_CWC=Qualification for the [[1967–68 European Cup Winners' Cup#First round|Cup Winners' Cup first round]]
+|result4=CWC
+|col_R=red1|text_R=Relegation to [[1968 1. deild karla|1. deild karla]]
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+Each team played every opponent once home and away for a total of 10 matches.
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ÍA|team2=ÍBA|team3=ÍBK|team4=KR|team5=VAL
+|team6=ÞRÓ
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_ÍBA=2–7
+|match_ÍA_ÍBK=2–1
+|match_ÍA_KR=1–2
+|match_ÍA_VAL=1–1
+|match_ÍA_ÞRÓ=3–1
+
+|name_ÍBA=[[Knattspyrnufélag Akureyrar|ÍBA]]
+|match_ÍBA_ÍA=2–1
+|match_ÍBA_ÍBK=0–5
+|match_ÍBA_KR=1–0
+|match_ÍBA_VAL=1–1
+|match_ÍBA_ÞRÓ=5–1
+
+|name_ÍBK=[[Knattspyrnudeild Keflavík|Keflavík]]
+|match_ÍBK_ÍA=4–1
+|match_ÍBK_ÍBA=1–1
+|match_ÍBK_KR=2–1
+|match_ÍBK_VAL=3–2
+|match_ÍBK_ÞRÓ=1–0
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_ÍA=1–1
+|match_KR_ÍBA=2–2
+|match_KR_ÍBK=0–2
+|match_KR_VAL=1–0
+|match_KR_ÞRÓ=5–0
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_ÍA=1–0
+|match_VAL_ÍBA=3–0
+|match_VAL_ÍBK=4–3
+|match_VAL_KR=3–2
+|match_VAL_ÞRÓ=1–0
+
+|name_ÞRÓ=[[Knattspyrnufélagið Þróttur|Þróttur]]
+|match_ÞRÓ_ÍA=1–1
+|match_ÞRÓ_ÍBA=1–1
+|match_ÞRÓ_ÍBK=1–1
+|match_ÞRÓ_KR=1–5
+|match_ÞRÓ_VAL=1–4
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1965–66 in European football (UEFA)}}
+{{1966–67 in European football (UEFA)}}
+{{DEFAULTSORT:1966 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1966 in European association football leagues|Iceland]]
+[[Category:1966 in Icelandic football]]
+
+
+{{Iceland-footy-competition-stub}}

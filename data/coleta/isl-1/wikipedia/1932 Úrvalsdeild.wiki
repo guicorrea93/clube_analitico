@@ -1,0 +1,82 @@
+{{Infobox football league season
+  | season             = 1932
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1931 Úrvalsdeild|1931]]
+  | next_season = [[1933 Úrvalsdeild|1933]]
+}}
+
+The 1932 [[Úrvalsdeild]] was contested by 5 teams, and [[Knattspyrnufélag Reykjavíkur|KR]] won the championship.
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=VAL|name_VAL=[[Valur men's football|Valur]]
+|team3=KA|name_KA=[[Knattspyrnufélag Akureyrar|KA]]
+|team4=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team5=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+
+|win_KR =3|draw_KR =1|loss_KR =0|gf_KR =15|ga_KR =5|status_KR =C
+|win_VAL=2|draw_VAL=1|loss_VAL=1|gf_VAL=5|ga_VAL=3
+|win_KA=2|draw_KA=0|loss_KA=2|gf_KA=6|ga_KA=5
+|win_FRA=2|draw_FRA=0|loss_FRA=2|gf_FRA=3|ga_FRA=5
+|win_VIK=0|draw_VIK=0|loss_VIK=4|gf_VIK=1|ga_VIK=12
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=KA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=1–3
+|match_FRA_VAL=1–0
+|match_FRA_VÍK=1–0
+|match_FRA_KA=0–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=2–2
+|match_KR_VÍK=6–1
+|match_KR_KA=4–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=2–0
+|match_VAL_KA=1–0
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_KA=0–3
+
+|name_KA=[[Knattspyrnufélag Akureyrar|KA]]
+|match_KA_FRA=
+|match_KA_KR=
+|match_KA_VAL=
+|match_KA_VÍK=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1931–32 in European football (UEFA)}}
+{{1932–33 in European football (UEFA)}}
+
+{{DEFAULTSORT:1932 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1932 in European association football leagues|Iceland]]
+[[Category:1932 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

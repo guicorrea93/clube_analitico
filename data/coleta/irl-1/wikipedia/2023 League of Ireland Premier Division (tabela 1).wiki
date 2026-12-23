@@ -1,0 +1,58 @@
+<noinclude>{{main|2023 League of Ireland Premier Division}}</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.sseairtricityleague.ie/ SSE Airtricity League], <ref name="Soccerway">{{cite web |title=PREMIER DIVISION |url=https://www.soccerway.com/ireland/premier-division-2023/results/ |website=Soccerway |publisher=Perform Group |access-date=20 September 2023}}</ref>
+
+<!--Update team positions here-->
+|team_order=SHM, DER, STP, SHE, DUN, BOH, DRO, SLI, COR, UCD
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=ECL1Q |result3=ECL2Q |result4=ECL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=16|draw_BOH=10|loss_BOH=10|gf_BOH=53|ga_BOH=40<!-- Bohemians -->
+|win_COR=8 |draw_COR=7 |loss_COR=21|gf_COR=35|ga_COR=64<!-- Cork City -->
+|win_DER=18|draw_DER=11|loss_DER=7 |gf_DER=57|ga_DER=24<!-- Derry City -->
+|win_DRO=10|draw_DRO=11|loss_DRO=15|gf_DRO=40|ga_DRO=54<!-- Drogheda United -->
+|win_DUN=17|draw_DUN=7 |loss_DUN=12|gf_DUN=59|ga_DUN=44<!-- Dundalk -->
+|win_SHM=20|draw_SHM=12|loss_SHM=4 |gf_SHM=67|ga_SHM=27<!-- Shamrock Rovers -->
+|win_SHE=15|draw_SHE=15|loss_SHE=6 |gf_SHE=44|ga_SHE=27<!-- Shelbourne -->
+|win_SLI=10|draw_SLI=7 |loss_SLI=19|gf_SLI=36|ga_SLI=51<!-- Sligo Rovers -->
+|win_STP=19|draw_STP=5 |loss_STP=12|gf_STP=59|ga_STP=42<!-- St Patrick's Athletic -->
+|win_UCD=2 |draw_UCD=5 |loss_UCD=29|gf_UCD=19|ga_UCD=96<!-- UCD -->
+
+<!--Status-->
+|status_COR=R
+|status_SHM=C
+|status_UCD=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_UCD=[[University College Dublin A.F.C.|UCD]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref name="Soccerway"/>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2024–25 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_ECL2Q=yellow1 |text_ECL2Q=Qualification for [[2024–25 UEFA Conference League#Second qualifying round|Conference League second qualifying round]]
+|col_ECL1Q=yellow2 |text_ECL1Q=Qualification for [[2024–25 UEFA Conference League#First qualifying round|Conference League first qualifying round]]
+|col_RPO=red2 |text_RPO=Qualification for [[2023 League of Ireland Premier Division#League of Ireland Premier Division play-off|play-off final]]
+|col_REL=red1 |text_REL=Relegation to [[League of Ireland First Division|League of Ireland First Division]]
+
+<!--Qualification notes-->
+|note_res_ECL2Q=The [[2023 FAI Cup]] winners qualified for the Conference League second qualifying round. Since the cup winners (St Patrick's Athletic) qualified based on league position, the second Conference League first qualifying round spot was passed to the fourth-placed team.}}<noinclude>
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2023 League of Ireland Premier Division|table]]
+</noinclude>

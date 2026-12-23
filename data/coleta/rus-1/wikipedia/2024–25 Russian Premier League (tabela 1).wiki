@@ -1,0 +1,76 @@
+<noinclude>{{main|2024–25 Russian Premier League}}
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournament-table/ Premier Liga]
+
+<!--Update team qualifications here (defined below)-->
+|result13=RPO |result12=KHI | result14=RPO |result16=REL
+
+<!-- Head-to-head-->
+|hth_DMA = Dynamo Makhachkala 4–1 Khimki, Khimki 1–1 Dynamo Makhachkala |hth_KHI = DMA
+
+<!--Update team positions here-->
+|team_order = KRA, ZEN, CSK, SPA, DMO, LOK, RUB, ROS, AKR, KRY, DMA, KHI, PNN, AKH, ORE, FAK
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKH=4 |draw_AKH=13|loss_AKH=13|gf_AKH=27|ga_AKH=48<!-- Akhmat Grozny-->
+|win_AKR=10|draw_AKR=5 |loss_AKR=15|gf_AKR=39|ga_AKR=55<!-- Akron Tolyatti-->
+|win_CSK=17|draw_CSK=8 |loss_CSK=5 |gf_CSK=47|ga_CSK=21<!-- CSKA Moscow -->
+|win_DMA=6 |draw_DMA=11|loss_DMA=13|gf_DMA=27|ga_DMA=35<!-- Dynamo Makhachkala -->
+|win_DMO=16|draw_DMO=8 |loss_DMO=6 |gf_DMO=61|ga_DMO=35<!-- Dynamo Moscow -->
+|win_FAK=2 |draw_FAK=12|loss_FAK=16|gf_FAK=14|ga_FAK=42<!-- Fakel Voronezh -->
+|win_KHI=6 |draw_KHI=11|loss_KHI=13|gf_KHI=35|ga_KHI=56<!-- Khimki -->
+|win_KRA=20|draw_KRA=7 |loss_KRA=3 |gf_KRA=59|ga_KRA=23<!-- Krasnodar -->
+|win_KRY=8 |draw_KRY=7 |loss_KRY=15|gf_KRY=36|ga_KRY=51<!-- Krylia Sovetov Samara -->
+|win_LOK=15|draw_LOK=8 |loss_LOK=7 |gf_LOK=51|ga_LOK=41<!-- Lokomotiv Moscow -->
+|win_ORE=4 |draw_ORE=7 |loss_ORE=19|gf_ORE=28|ga_ORE=56<!-- Orenburg -->
+|win_PNN=7 |draw_PNN=6 |loss_PNN=17|gf_PNN=27|ga_PNN=54<!-- Pari Nizhny Novgorod -->
+|win_ROS=10|draw_ROS=9 |loss_ROS=11|gf_ROS=41|ga_ROS=43<!-- Rostov -->
+|win_RUB=13|draw_RUB=6 |loss_RUB=11|gf_RUB=42|ga_RUB=45<!-- Rubin Kazan -->
+|win_SPA=17|draw_SPA=6 |loss_SPA=7 |gf_SPA=56|ga_SPA=25<!-- Spartak Moscow -->
+|win_ZEN=20|draw_ZEN=6 |loss_ZEN=4 |gf_ZEN=58|ga_ZEN=18<!-- Zenit Saint Petersburg -->
+
+<!--status-->
+|status_KRA=C
+|status_PNN=X
+|status_AKH=O
+|status_KHI=DR
+|status_FAK=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH= [[FC Akhmat Grozny|Akhmat Grozny]]
+|name_AKR= [[FC Akron Tolyatti|Akron Tolyatti]]
+|name_CSK= [[PFC CSKA Moscow|CSKA Moscow]]
+|name_DMA= [[FC Dynamo Makhachkala|Dynamo Makhachkala]]
+|name_DMO= [[FC Dynamo Moscow|Dynamo Moscow]]
+|name_FAK= [[FC Fakel Voronezh|Fakel Voronezh]]
+|name_KHI= [[FC Khimki|Khimki]]
+|name_KRA= [[FC Krasnodar|Krasnodar]]
+|name_KRY= [[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK= [[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ORE= [[FC Orenburg|Orenburg]]
+|name_PNN= [[FC Pari Nizhny Novgorod|Pari Nizhny Novgorod]]
+|name_ROS= [[FC Rostov|Rostov]]
+|name_RUB= [[FC Rubin Kazan|Rubin Kazan]]
+|name_SPA= [[FC Spartak Moscow|Spartak Moscow]]
+|name_ZEN= [[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) 2023–24 position (not applicable to final standings); 10) Play-off. Note: if teams tied on points did not play an equal number of head-to-head games, head-to-head results are not considered for the standings.<ref>{{cite web|publisher=Russian Premier League|url=https://premierliga.ru/netcat_files/86/58/Reglament_MIR_RPL_2024_2025.pdf|title=2024–25 Premier League regulations article 17|language=ru}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|status_text_X=Lost in the play-offs, reprieved from relegation after Khimki was administratively relegated.
+|col_KHI=black1|text_KHI=Administratively relegated, then dissolved.
+|note_res_KHI=Khimki were not issued the 2025–26 RPL license and were administratively relegated. They were replaced by Pari Nizhny Novgorod.<ref>{{cite web|publisher=Russian Football Union|url=https://www.rfs.ru/news/222413|title=«Химки» и «Черноморец» не получили лицензии для участия в РПЛ 2025/26|trans-title=Khimki and Chernomorets were not licensed for the 2025-26 RPL|date=24 May 2025|access-date=24 May 2025|language=ru}}</ref><ref>{{cite web|publisher=Russian Football Union|url=https://rfs.ru/news/222586|title="Пари НН" сыграет в Мир РПЛ 2025/2026|trans-title=Pari NN will play in Mir RPL 2025-26|date=16 June 2025|access-date=16 June 2025|language=ru}}</ref> Khimki were then dissolved.<ref>{{cite web|publisher=FC Khimki|url=https://fckhimki.com/news/sezon-2025/iyun/khimki-priostanavlivayut-svoyu-deyatelnost/|title="Химки" приостанавливают свою деятельность|date=18 June 2025|language=ru}}</ref>
+|note_ORE=Orenburg was originally relegated, then returned to Russian Premier League on 11 July 2025 to replace [[FC Torpedo Moscow|Torpedo Moscow]] which was originally promoted and then removed from the league for attempted match-fixing in the previous season.<ref>{{cite web|publisher=Russian Football Union|url=https://rfs.ru/news/222692|title=Бюро исполкома РФС включило «Оренбург» в состав участников МИР РПЛ|date=11 July 2025|language=ru}}</ref>
+|col_RPO=red2    |text_RPO=Qualification to [[2024–25 Russian Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2025–26 Russian First League|First League]]
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2024–25 association football standings in Europe templates|Russia]]
+</noinclude>

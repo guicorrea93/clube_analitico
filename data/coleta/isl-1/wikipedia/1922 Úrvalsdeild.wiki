@@ -1,0 +1,67 @@
+{{Infobox football league season
+  | season             = 1922
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1921 Úrvalsdeild|1921]]
+  | next_season = [[1923 Úrvalsdeild|1923]]
+}}
+
+The '''1922 [[Úrvalsdeild]]''' is a season of top-flight [[Football in Iceland|Icelandic football]].
+==Overview==
+It was contested by 3 teams, with [[Knattspyrnufélagið Fram|Fram]] winning the championship.<ref name="rsssf">[https://www.rsssf.org/tablesi/ijshist.html Iceland Final League Tables 1912-1998].</ref>
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team2=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team3=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+
+|win_FRA=2|draw_FRA=0|loss_FRA=0|gf_FRA=7|ga_FRA=0|status_FRA=C
+|win_VIK=0|draw_VIK=1|loss_VIK=1|gf_VIK=1|ga_VIK=1
+|win_KR =0|draw_KR =1|loss_KR =1|gf_KR =1|ga_KR =8
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=VÍK|team3=KR
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_VÍK=–
+|match_FRA_KR=7–0
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=1–1
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VÍK=
+
+|match_FRA_VÍK_note=[[Knattspyrnufélagið Víkingur|Víkingur]] went off the field against [[Knattspyrnufélagið Fram|Fram]]. Fram was therefore determined to be the winner, however - contrary to current practice - no goals were attributed to the two teams. 
+
+|update=complete|source=
+}}
+
+==References==
+{{Reflist}}
+
+{{Úrvalsdeild seasons}}
+{{1921–22 in European football (UEFA)}}
+{{1922–23 in European football (UEFA)}}
+
+{{DEFAULTSORT:1922 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1922 in European association football leagues|Iceland]]
+[[Category:1922 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

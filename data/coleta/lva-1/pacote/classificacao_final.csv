@@ -1,0 +1,463 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1992,1,Skonto,22,18,2,2,51,10,38,0,campeao,Wikipédia (ordem oficial),
+1992,2,RAF Jelgava,22,17,4,1,43,6,38,0,,Wikipédia (ordem oficial),
+1992,3,VEF Rīga,22,14,5,3,46,14,33,0,,Wikipédia (ordem oficial),
+1992,4,Pārdaugava,22,13,3,6,45,22,29,0,,Wikipédia (ordem oficial),
+1992,5,Olimpija Rīga,22,11,6,5,48,19,28,0,,Wikipédia (ordem oficial),
+1992,6,Liepājas Metalurgs,22,10,5,7,33,25,25,0,,Wikipédia (ordem oficial),
+1992,7,Dinaburg,22,8,3,11,25,35,19,0,,Wikipédia (ordem oficial),
+1992,8,Torpedo Rīga,22,5,7,10,28,40,17,0,,Wikipédia (ordem oficial),
+1992,9,Blāzma,22,7,2,13,29,43,16,0,,Wikipédia (ordem oficial),
+1992,10,Gauja,22,6,3,13,26,48,15,0,,Wikipédia (ordem oficial),
+1992,11,Starts,22,2,0,20,19,76,4,0,rebaixado,Wikipédia (ordem oficial),
+1992,12,Augšdaugavas NSS,22,0,2,20,10,65,2,0,rebaixado,Wikipédia (ordem oficial),
+1993,1,Skonto,18,17,0,1,63,7,34,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 17-0-1 e 61-6 gols"
+1993,2,Olimpija Rīga,18,12,2,4,31,17,26,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 12-2-4 e 33-18 gols"
+1993,3,RAF Jelgava,18,12,2,4,34,11,26,0,,Wikipédia (ordem oficial),
+1993,4,Pārdaugava,18,10,4,4,29,13,24,0,,Wikipédia (ordem oficial),
+1993,5,Dinaburg,18,7,5,6,22,17,19,0,,Wikipédia (ordem oficial),
+1993,6,Torpedo Rīga,18,6,7,5,19,13,19,0,,Wikipédia (ordem oficial),
+1993,7,Liepājas Metalurgs,18,3,6,9,24,46,12,0,,Wikipédia (ordem oficial),
+1993,8,VEF Rīga,18,3,4,11,15,29,10,0,,Wikipédia (ordem oficial),
+1993,9,Blāzma,18,3,3,12,12,36,9,0,,Wikipédia (ordem oficial),
+1993,10,Gauja,18,0,1,17,14,74,1,0,rebaixado,Wikipédia (ordem oficial),
+1994,1,Skonto,22,20,2,0,76,9,42,0,campeao,Wikipédia (ordem oficial),
+1994,2,RAF Jelgava,22,13,7,2,38,11,33,0,,Wikipédia (ordem oficial),
+1994,3,VEF Rīga,22,11,7,4,34,16,29,0,,Wikipédia (ordem oficial),"não caiu: o DAG Rīga (o VEF) fundiu-se em 1995 com o FK Liepāja (o Liepājas Metalurgs), formando o DAG Liepāja (Wikipédia, artigo do FK Liepājas Metalurgs: ""In 1995 FK Liepāja was merged with FC Dag Rīga to form DAG Liepāja"")"
+1994,4,Olimpija Rīga,22,10,8,4,32,19,28,0,,Wikipédia (ordem oficial),
+1994,5,Blāzma,22,9,6,7,28,27,24,0,,Wikipédia (ordem oficial),
+1994,6,Pārdaugava,22,6,10,6,24,24,22,0,rebaixado,Wikipédia (ordem oficial),
+1994,7,Torpedo Rīga,22,8,5,9,21,34,21,0,,Wikipédia (ordem oficial),
+1994,8,Interskonto,22,5,7,10,17,27,17,0,,Wikipédia (ordem oficial),"não caiu: 8º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º); não está em 1995 e as fontes não dizem por quê (o time B do Skonto em 1995 é o Skonto/Metāls; suposição: foi a mesma vaga)"
+1994,9,Dinaburg,22,5,7,10,26,29,17,0,,Wikipédia (ordem oficial),
+1994,10,Gemma,22,4,6,12,18,45,14,0,rebaixado,Wikipédia (ordem oficial),
+1994,11,Liepājas Metalurgs,22,2,5,15,16,46,9,0,,Wikipédia (ordem oficial),
+1994,12,Ķīmiķis,22,1,6,15,10,53,8,0,rebaixado,Wikipédia (ordem oficial),
+1995,1,Skonto,28,25,3,0,99,15,78,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,2,Dinaburg,28,16,3,9,45,30,51,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,3,RAF Jelgava,28,14,6,8,40,28,48,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,4,Starts,28,11,5,12,31,43,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,5,Torpedo Rīga,28,9,8,11,47,38,35,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,6,Blāzma,28,7,7,14,35,52,28,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,7,Skonto/Metāls,24,8,4,12,37,51,28,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,8,Liepājas Metalurgs,24,7,7,10,26,34,28,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,9,Olimpija Rīga,24,5,5,14,29,57,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,10,Kvadrāts,24,5,2,17,22,63,17,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,1,Skonto,28,23,4,1,98,12,73,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,2,Torpedo Rīga,28,18,7,3,61,18,61,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,3,Dinaburg,28,13,8,7,53,31,47,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,4,RAF Jelgava,28,11,6,11,37,45,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,5,Liepājas Metalurgs,28,11,5,12,32,44,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,6,Starts,28,6,5,17,26,69,23,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,7,Lokomotīve Daugavpils,30,10,9,11,38,45,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,8,Blāzma,30,9,6,15,37,54,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,9,Skonto/Metāls,30,7,6,17,25,53,27,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,10,Jūrnieks,30,4,8,18,25,61,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1997,1,Skonto,24,20,4,0,89,8,64,0,campeao,Wikipédia (ordem oficial),
+1997,2,Torpedo Rīga,24,13,4,7,35,27,43,0,,Wikipédia (ordem oficial),
+1997,3,Dinaburg,24,12,6,6,37,19,42,0,,Wikipédia (ordem oficial),
+1997,4,Ventspils,24,12,6,6,32,21,42,0,,Wikipédia (ordem oficial),
+1997,5,Liepājas Metalurgs,24,9,4,11,27,32,31,0,,Wikipédia (ordem oficial),
+1997,6,RAF Jelgava,24,8,5,11,25,42,29,0,,Wikipédia (ordem oficial),"não caiu: o Universitāte (RAF Jelgava) recusou-se a jogar a Virslīga de 1998 por problemas financeiros (RSSSF, let98.html: ""Universitate refused to play in Virsliga due to financial problems"")"
+1997,7,Valmiera,24,8,4,12,29,43,28,0,,Wikipédia (ordem oficial),
+1997,8,Lokomotīve Daugavpils,24,5,2,17,29,52,17,0,rebaixado,Wikipédia (ordem oficial),
+1997,9,Blāzma,24,1,5,18,10,69,8,0,,Wikipédia (ordem oficial),
+1998,1,Skonto,28,21,4,3,98,27,67,0,campeao,Wikipédia (ordem oficial),
+1998,2,Liepājas Metalurgs,28,17,6,5,62,25,57,0,,Wikipédia (ordem oficial),
+1998,3,Ventspils,28,16,6,6,56,23,54,0,,Wikipédia (ordem oficial),
+1998,4,Dinaburg,28,11,10,7,49,31,43,0,,Wikipédia (ordem oficial),
+1998,5,Valmiera,28,10,7,11,39,59,37,0,,Wikipédia (ordem oficial),
+1998,6,Torpedo Rīga,28,7,9,12,42,42,30,0,,Wikipédia (ordem oficial),"não caiu: o LU/Daugava (Torpedo Rīga) foi dissolvido, e o FK Rīga, novo, ficou com a vaga (RSSSF, let99.html: ""LU/Daugava were dissolved; their place is taken by newly founded FK Riga"")"
+1998,7,Blāzma,28,2,5,21,22,80,11,0,,Wikipédia (ordem oficial),
+1998,8,Ranto-Miks,28,2,5,21,25,106,11,0,rebaixado,Wikipédia (ordem oficial),
+1999,1,Skonto,28,23,0,5,88,15,69,0,campeao,Wikipédia (ordem oficial),
+1999,2,Liepājas Metalurgs,28,19,3,6,73,25,60,0,,Wikipédia (ordem oficial),
+1999,3,Ventspils,28,18,2,8,62,26,56,0,,Wikipédia (ordem oficial),
+1999,4,Dinaburg,28,13,5,10,37,32,44,0,,Wikipédia (ordem oficial),
+1999,5,Valmiera,28,10,5,13,33,42,35,0,,Wikipédia (ordem oficial),
+1999,6,FK Rīga,28,10,4,14,35,42,34,0,,Wikipédia (ordem oficial),
+1999,7,Policijas FK,28,5,5,18,25,93,20,0,,Wikipédia (ordem oficial),
+1999,8,Blāzma,28,1,2,25,12,90,5,0,rebaixado,Wikipédia (ordem oficial),
+2000,1,Skonto,28,24,3,1,86,10,75,0,campeao,Wikipédia (ordem oficial),
+2000,2,Ventspils,28,19,8,1,55,20,65,0,,Wikipédia (ordem oficial),
+2000,3,Liepājas Metalurgs,28,16,7,5,51,25,55,0,,Wikipédia (ordem oficial),
+2000,4,Dinaburg,28,10,5,13,32,32,35,0,,Wikipédia (ordem oficial),
+2000,5,FK Rīga,28,9,4,15,35,47,31,0,,Wikipédia (ordem oficial),
+2000,6,Valmiera,28,5,9,14,25,48,24,0,,Wikipédia (ordem oficial),
+2000,7,Policijas FK,28,4,4,20,13,62,16,0,,Wikipédia (ordem oficial),
+2000,8,Torpedo Rīga,28,2,6,20,21,74,12,0,rebaixado,Wikipédia (ordem oficial),
+2001,1,Skonto,28,22,2,4,94,26,68,0,campeao,Wikipédia (ordem oficial),
+2001,2,Ventspils,28,22,1,5,69,21,67,0,,Wikipédia (ordem oficial),
+2001,3,Liepājas Metalurgs,28,20,4,4,60,24,64,0,,Wikipédia (ordem oficial),
+2001,4,Dinaburg,28,15,5,8,60,29,50,0,,Wikipédia (ordem oficial),
+2001,5,Policijas FK,28,12,2,14,37,38,38,0,,Wikipédia (ordem oficial),
+2001,6,Valmiera,28,5,4,19,28,56,19,0,,Wikipédia (ordem oficial),
+2001,7,FK Rīga,28,3,5,20,25,72,14,0,,Wikipédia (ordem oficial),
+2001,8,Zibens/Zemessardze,28,1,1,26,11,118,4,0,rebaixado,Wikipédia (ordem oficial),
+2002,1,Skonto,28,23,4,1,95,19,73,0,campeao,Wikipédia (ordem oficial),
+2002,2,Ventspils,28,22,5,1,77,20,71,0,,Wikipédia (ordem oficial),
+2002,3,Liepājas Metalurgs,28,15,6,7,56,31,51,0,,Wikipédia (ordem oficial),
+2002,4,Dinaburg,28,12,4,12,37,35,40,0,,Wikipédia (ordem oficial),
+2002,5,Valmiera,28,6,6,16,26,54,24,0,,Wikipédia (ordem oficial),
+2002,6,Policijas FK,28,6,5,17,29,60,23,0,,Wikipédia (ordem oficial),"não caiu: o PFK/Daugava desistiu de 2003 por dificuldades financeiras, e o Auda, que tinha caído, ficou com a vaga (RSSSF, let03.html: ""kept their place due to the withdrawal of PFK/Daugava Rîga due to financial difficulties"")"
+2002,7,FK Rīga,28,6,2,20,24,75,20,0,,Wikipédia (ordem oficial),
+2002,8,Auda,28,5,2,21,23,73,17,0,,Wikipédia (ordem oficial),
+2003,1,Skonto,28,23,4,1,91,9,73,0,campeao,Wikipédia (ordem oficial),
+2003,2,Liepājas Metalurgs,28,22,2,4,100,29,68,0,,Wikipédia (ordem oficial),
+2003,3,Ventspils,28,19,4,5,89,18,61,0,,Wikipédia (ordem oficial),
+2003,4,Dinaburg,28,13,5,10,43,36,44,0,,Wikipédia (ordem oficial),
+2003,5,FK Rīga,28,8,5,15,34,63,29,0,,Wikipédia (ordem oficial),
+2003,6,Valmiera,28,6,5,17,27,70,23,0,,Wikipédia (ordem oficial),"não caiu: o Gauja (Valmiera) desistiu de 2004 por problemas financeiros, e a vaga foi ao Ditton (RSSSF, let04.html: ""Gauja Valmiera withdrew due to financial troubles, their place was given to Ditton"")"
+2003,7,Auda,28,4,1,23,21,88,13,0,,Wikipédia (ordem oficial),
+2003,8,RKB-Arma,28,2,4,22,23,115,10,0,rebaixado,Wikipédia (ordem oficial),
+2004,1,Skonto,28,22,3,3,65,18,69,0,campeao,Wikipédia (ordem oficial),
+2004,2,Liepājas Metalurgs,28,21,3,4,85,27,66,0,,Wikipédia (ordem oficial),
+2004,3,Ventspils,28,16,7,5,64,28,55,0,,Wikipédia (ordem oficial),
+2004,4,Dinaburg,28,10,6,12,35,36,36,0,,Wikipédia (ordem oficial),
+2004,5,Daugava Rīga (2003),28,8,10,10,30,33,34,0,,Wikipédia (ordem oficial),
+2004,6,FK Rīga,28,6,9,13,32,43,27,0,,Wikipédia (ordem oficial),
+2004,7,Daugava Daugavpils,28,7,5,16,20,62,26,0,rebaixado,Wikipédia (ordem oficial),
+2004,8,Auda,28,0,1,27,13,97,1,0,rebaixado,Wikipédia (ordem oficial),
+2005,1,Liepājas Metalurgs,28,22,5,1,85,19,71,0,campeao,Wikipédia (ordem oficial),
+2005,2,Skonto,28,17,7,4,59,25,58,0,,Wikipédia (ordem oficial),
+2005,3,Ventspils,28,16,7,5,56,30,55,0,,Wikipédia (ordem oficial),
+2005,4,Dinaburg,28,9,8,11,37,43,35,0,,Wikipédia (ordem oficial),
+2005,5,FK Rīga,28,9,7,12,32,46,34,0,,Wikipédia (ordem oficial),
+2005,6,Daugava Rīga (2003),28,9,5,14,37,38,32,0,,Wikipédia (ordem oficial),
+2005,7,Olimps,28,5,4,19,24,68,19,0,rebaixado,Wikipédia (ordem oficial),
+2005,8,Venta,28,2,3,23,18,79,9,0,rebaixado,Wikipédia (ordem oficial),
+2006,1,Ventspils,28,19,5,4,48,23,62,0,campeao,Wikipédia (ordem oficial),
+2006,2,Liepājas Metalurgs,28,18,6,4,66,20,60,0,,Wikipédia (ordem oficial),
+2006,3,Skonto,28,16,6,6,55,21,54,0,,Wikipédia (ordem oficial),
+2006,4,Dinaburg,28,12,5,11,33,38,41,0,,Wikipédia (ordem oficial),
+2006,5,Daugava Daugavpils,28,10,8,10,33,31,38,0,,Wikipédia (ordem oficial),
+2006,6,Daugava Rīga (2003),28,11,4,13,36,36,37,0,,Wikipédia (ordem oficial),
+2006,7,FK Rīga,28,6,4,18,21,57,22,0,,Wikipédia (ordem oficial),
+2006,8,Dižvanagi,28,0,2,26,11,77,2,0,rebaixado,Wikipédia (ordem oficial),
+2007,1,Ventspils,28,18,6,4,59,16,60,0,campeao,Wikipédia (ordem oficial),
+2007,2,Liepājas Metalurgs,28,18,4,6,42,21,58,0,,Wikipédia (ordem oficial),
+2007,3,FK Rīga,28,17,6,5,48,28,57,0,,Wikipédia (ordem oficial),
+2007,4,Skonto,28,16,7,5,54,27,55,0,,Wikipédia (ordem oficial),
+2007,5,Daugava Daugavpils,28,9,6,13,33,38,33,0,,Wikipédia (ordem oficial),
+2007,6,Daugava Rīga (2003),28,7,5,16,28,51,26,0,,Wikipédia (ordem oficial),
+2007,7,Dinaburg,28,6,2,20,23,58,20,0,,Wikipédia (ordem oficial),
+2007,8,Olimps,28,2,2,24,15,63,8,0,,Wikipédia (ordem oficial),
+2008,1,Ventspils,28,19,6,3,53,14,63,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2008,2,Liepājas Metalurgs,28,14,11,3,48,25,53,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",confronto direto: FK Rīga 2-2 Liepājas Metalurgs e Liepājas Metalurgs 2-2 FK Rīga
+2008,3,Skonto,28,15,7,6,43,31,52,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2008,4,Dinaburg,28,10,8,10,32,31,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2008,5,Daugava Daugavpils,28,10,7,11,40,35,37,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: fundiu-se com o Dinaburg para 2009 (RSSSF, let09.html: ""FC Dinaburg (Daugavpils) and FC Daugava (Daugavpils) merged into FC Dinaburg""); voltou à liga em 2010, com o fim da fusão (let2010.html)"
+2008,6,FK Rīga,28,10,3,15,36,55,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","confronto direto: FK Rīga 2-2 Liepājas Metalurgs e Liepājas Metalurgs 2-2 FK Rīga; não caiu: desistiu antes de 2009 (RSSSF, let09.html: ""FK Rīga and FK Vindava (Ventspils) apparently withdrew"")"
+2008,7,Daugava Rīga (2003),30,10,10,10,35,34,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2008,8,Vindava,30,9,9,12,27,41,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: desistiu antes de 2009 (RSSSF, let09.html: ""FK Rīga and FK Vindava (Ventspils) apparently withdrew"")"
+2008,9,Blāzma,30,5,8,17,20,43,23,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2008,10,Olimps,30,2,11,17,22,47,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2009,1,Liepājas Metalurgs,32,25,4,3,96,23,79,0,campeao,Wikipédia (ordem oficial),
+2009,2,Ventspils,32,23,5,4,89,21,74,0,,Wikipédia (ordem oficial),
+2009,3,Skonto,32,23,4,5,96,30,73,0,,Wikipédia (ordem oficial),
+2009,4,Daugava Rīga (2003),32,12,4,16,42,60,40,0,,Wikipédia (ordem oficial),
+2009,5,Olimps,32,11,5,16,53,60,38,0,,Wikipédia (ordem oficial),
+2009,6,Blāzma,32,7,5,20,30,71,26,0,,Wikipédia (ordem oficial),
+2009,7,Tranzit,32,2,10,20,22,65,16,0,,Wikipédia (ordem oficial),
+2009,8,RFS,32,3,5,24,26,116,14,0,rebaixado,Wikipédia (ordem oficial),
+2009,9,Dinaburg,32,15,4,13,31,39,49,0,,Wikipédia (ordem oficial),"excluído da liga por manipulação de resultados ligada a apostas, com o envolvimento do presidente, Oļegs Gavrilovs, e do técnico, Tamaz Pertia; não caiu: excluído em 7/10/2009 por apostas nos próprios jogos, com os jogos que faltavam dados por W.O. de 0-3 (RSSSF, let09.html: ""excluded and relegated on Oct 7 due to betting on own matches; remaining matches awarded 0-3 losses""; Wikipédia); a exclusão não é queda em campo (D-18)"
+2010,1,Skonto,27,22,3,2,86,16,69,0,campeao,Wikipédia (ordem oficial),
+2010,2,Ventspils,27,20,3,4,68,18,63,0,,Wikipédia (ordem oficial),
+2010,3,Liepājas Metalurgs,27,19,4,4,70,20,61,0,,Wikipédia (ordem oficial),
+2010,4,Daugava Daugavpils,27,16,8,3,35,16,56,0,,Wikipédia (ordem oficial),
+2010,5,Daugava Rīga (2003),27,8,4,15,30,45,28,0,,Wikipédia (ordem oficial),
+2010,6,Jelgava,27,6,7,14,36,45,25,0,,Wikipédia (ordem oficial),
+2010,7,Blāzma,27,7,3,17,27,57,24,0,,Wikipédia (ordem oficial),"não caiu: desistiu antes de 2011 (RSSSF, let2011.html: ""SK Blāzma Rēzekne withdrew before the start of the season"")"
+2010,8,Olimps,27,5,6,16,31,63,21,0,,Wikipédia (ordem oficial),
+2010,9,Tranzit,27,5,4,18,17,56,19,0,rebaixado,Wikipédia (ordem oficial),
+2010,10,Jaunība Rīga,27,4,4,19,16,80,16,0,rebaixado,Wikipédia (ordem oficial),
+2011,1,Ventspils,32,22,5,5,75,19,71,0,campeao,Wikipédia (ordem oficial),
+2011,2,Liepājas Metalurgs,32,22,4,6,72,26,70,0,,Wikipédia (ordem oficial),
+2011,3,Daugava Daugavpils,32,19,6,7,58,30,63,0,,Wikipédia (ordem oficial),
+2011,4,Skonto,32,17,9,6,62,21,60,0,,Wikipédia (ordem oficial),
+2011,5,Jūrmala,32,12,8,12,46,43,44,0,,Wikipédia (ordem oficial),
+2011,6,Jelgava,32,13,4,15,47,54,43,0,,Wikipédia (ordem oficial),
+2011,7,Gulbene,32,7,7,18,39,67,28,0,,Wikipédia (ordem oficial),
+2011,8,Daugava Rīga (2003),32,5,6,21,35,76,21,0,,Wikipédia (ordem oficial),
+2011,9,Olimps,32,1,3,28,19,117,6,0,rebaixado,Wikipédia (ordem oficial),
+2012,1,Daugava Daugavpils,36,23,9,4,64,25,78,0,campeao,Wikipédia (ordem oficial),
+2012,2,Skonto,36,21,11,4,58,22,74,0,,Wikipédia (ordem oficial),
+2012,3,Ventspils,36,23,5,8,63,22,74,0,,Wikipédia (ordem oficial),
+2012,4,Liepājas Metalurgs,36,21,7,8,60,33,70,0,,Wikipédia (ordem oficial),
+2012,5,Spartaks Jūrmala,36,13,10,13,61,56,49,0,,Wikipédia (ordem oficial),
+2012,6,Jūrmala,36,10,9,17,47,49,39,0,,Wikipédia (ordem oficial),
+2012,7,Jelgava,36,7,10,19,32,56,31,0,,Wikipédia (ordem oficial),
+2012,8,Metta,36,7,8,21,39,82,29,0,,Wikipédia (ordem oficial),
+2012,9,Daugava Rīga (2003),36,5,12,19,42,79,27,0,,Wikipédia (ordem oficial),
+2012,10,Gulbene,36,5,9,22,28,70,24,0,rebaixado,Wikipédia (ordem oficial),
+2013,1,Ventspils,27,21,4,2,65,19,67,0,campeao,Wikipédia (ordem oficial),
+2013,2,Skonto,27,18,8,1,68,11,62,0,,Wikipédia (ordem oficial),
+2013,3,Daugava Daugavpils,27,15,7,5,44,19,52,0,,Wikipédia (ordem oficial),
+2013,4,Daugava Rīga (2003),27,14,6,7,44,21,48,0,,Wikipédia (ordem oficial),
+2013,5,Liepājas Metalurgs,27,11,7,9,54,35,40,0,,Wikipédia (ordem oficial),"não caiu: dissolvido depois de 2013, com a falência do patrocinador, e substituído pelo FK Liepāja (RSSSF, let2014.html: ""SK Liepājas Metalurgs were replaced by FK Liepāja""; Wikipédia, artigo do clube)"
+2013,6,Jūrmala,27,7,5,15,20,52,26,0,,Wikipédia (ordem oficial),
+2013,7,Spartaks Jūrmala,27,7,4,16,30,49,25,0,,Wikipédia (ordem oficial),
+2013,8,Jelgava,27,5,8,14,26,46,23,0,,Wikipédia (ordem oficial),
+2013,9,Metta,27,4,7,16,15,47,19,0,,Wikipédia (ordem oficial),
+2013,10,Augšdaugavas NSS,27,2,6,19,26,93,12,0,rebaixado,Wikipédia (ordem oficial),
+2014,1,Ventspils,36,26,5,5,75,20,83,0,campeao,Wikipédia (ordem oficial),
+2014,2,Skonto,36,25,1,10,77,34,71,-5,,Wikipédia (ordem oficial),Skonto: 5 pontos a menos
+2014,3,Jelgava,36,20,10,6,57,27,70,0,,Wikipédia (ordem oficial),
+2014,4,Liepāja,36,21,3,12,72,45,66,0,,Wikipédia (ordem oficial),
+2014,5,Daugava Daugavpils,36,19,8,9,53,39,65,0,,Wikipédia (ordem oficial),"não caiu: excluído antes de 2015 (RSSSF, let2015.html: ""FC Daugava Daugavpils and FK Daugava Rīga were excluded before the season"")"
+2014,6,Spartaks Jūrmala,36,14,9,13,38,32,51,0,,Wikipédia (ordem oficial),
+2014,7,Daugava Rīga (2003),36,13,4,19,48,64,43,0,,Wikipédia (ordem oficial),"não caiu: excluído antes de 2015 (RSSSF, let2015.html: ""FC Daugava Daugavpils and FK Daugava Rīga were excluded before the season"")"
+2014,8,BFC Daugavpils,36,8,5,23,30,65,29,0,,Wikipédia (ordem oficial),
+2014,9,Metta,36,3,7,26,26,69,16,0,,Wikipédia (ordem oficial),
+2014,10,Jūrmala,36,2,6,28,29,110,7,-5,rebaixado,Wikipédia (ordem oficial),Jūrmala: 5 pontos a menos
+2015,1,Liepāja,24,15,7,2,48,23,52,0,campeao,Wikipédia (ordem oficial),
+2015,2,Skonto,24,13,6,5,42,23,45,0,,Wikipédia (ordem oficial),"não caiu: sem licença para 2016 (RSSSF, let2016.html: ""Skonto FC (Rīga) were denied a license for the 2016 Virslīga"")"
+2015,3,Ventspils,24,11,10,3,39,16,43,0,,Wikipédia (ordem oficial),
+2015,4,Jelgava,24,11,8,5,26,17,41,0,,Wikipédia (ordem oficial),
+2015,5,Spartaks Jūrmala,24,5,6,13,20,36,21,0,,Wikipédia (ordem oficial),
+2015,6,BFC Daugavpils,24,2,8,14,14,37,14,0,,Wikipédia (ordem oficial),
+2015,7,Metta,24,3,3,18,19,56,12,0,,Wikipédia (ordem oficial),
+2015,8,Gulbene,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números (resultados anulados): o FB Gulbene foi excluído depois de 8 jogos e teve todos os resultados anulados (RSSSF, let2015.html: ""excluded; all results annulled""; os anulados entre colchetes)"
+2016,1,Spartaks Jūrmala,28,17,4,7,46,22,55,0,campeao,Wikipédia (ordem oficial),
+2016,2,Jelgava,28,16,3,9,37,24,51,0,,Wikipédia (ordem oficial),"confronto direto: Ventspils 1-0 Jelgava, Jelgava 4-3 Ventspils, Jelgava 2-0 Ventspils, Ventspils 1-2 Jelgava"
+2016,3,Ventspils,28,15,6,7,47,28,51,0,,Wikipédia (ordem oficial),"confronto direto: Ventspils 1-0 Jelgava, Jelgava 4-3 Ventspils, Jelgava 2-0 Ventspils, Ventspils 1-2 Jelgava"
+2016,4,Liepāja,28,12,6,10,38,31,42,0,,Wikipédia (ordem oficial),
+2016,5,Riga FC,28,8,12,8,28,24,36,0,,Wikipédia (ordem oficial),
+2016,6,RFS,28,9,8,11,22,31,35,0,,Wikipédia (ordem oficial),
+2016,7,Metta,28,8,6,14,32,47,30,0,,Wikipédia (ordem oficial),
+2016,8,BFC Daugavpils,28,2,5,21,13,56,11,0,rebaixado,Wikipédia (ordem oficial),
+2017,1,Spartaks Jūrmala,24,14,4,6,36,26,46,0,campeao,Wikipédia (ordem oficial),
+2017,2,Liepāja,24,11,4,9,32,25,37,0,,Wikipédia (ordem oficial),"Liepāja à frente de Riga pelo saldo no confronto direto: Liepāja +1, Riga -1"
+2017,3,Riga FC,24,10,7,7,28,20,37,0,,Wikipédia (ordem oficial),"Liepāja à frente de Riga pelo saldo no confronto direto: Liepāja +1, Riga -1"
+2017,4,Ventspils,24,9,8,7,32,22,35,0,,Wikipédia (ordem oficial),Ventspils à frente de RFS pelo saldo de gols geral
+2017,5,RFS,24,11,2,11,29,31,35,0,,Wikipédia (ordem oficial),Ventspils à frente de RFS pelo saldo de gols geral
+2017,6,Jelgava,24,8,5,11,22,30,29,0,,Wikipédia (ordem oficial),
+2017,7,Metta,24,3,6,15,21,46,15,0,,Wikipédia (ordem oficial),
+2017,8,Babīte,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números (resultados anulados): o SK Babīte foi excluído depois de 12 jogos e teve todos os resultados anulados (RSSSF, let2017.html: ""they were excluded after playing 12 matches and had all results annulled"")"
+2018,1,Riga FC,28,20,4,4,45,16,64,0,campeao,Wikipédia (ordem oficial),
+2018,2,Ventspils,28,18,6,4,54,22,60,0,,Wikipédia (ordem oficial),
+2018,3,RFS,28,18,1,9,57,23,55,0,,Wikipédia (ordem oficial),
+2018,4,Liepāja,28,15,6,7,46,25,51,0,,Wikipédia (ordem oficial),
+2018,5,Spartaks Jūrmala,28,12,6,10,48,37,42,0,,Wikipédia (ordem oficial),
+2018,6,Jelgava,28,6,3,19,19,48,21,0,,Wikipédia (ordem oficial),
+2018,7,Metta,28,5,4,19,24,52,19,0,,Wikipédia (ordem oficial),
+2018,8,Valmiera,28,2,2,24,22,92,8,0,,Wikipédia (ordem oficial),
+2019,1,Riga FC,32,20,6,6,59,21,66,0,campeao,Wikipédia (ordem oficial),
+2019,2,RFS,32,17,8,7,55,32,59,0,,Wikipédia (ordem oficial),
+2019,3,Ventspils,32,12,11,9,47,43,47,0,,Wikipédia (ordem oficial),
+2019,4,Valmiera,32,12,10,10,37,34,46,0,,Wikipédia (ordem oficial),
+2019,5,Spartaks Jūrmala,32,13,5,14,49,64,44,0,,Wikipédia (ordem oficial),
+2019,6,Liepāja,32,11,6,15,41,43,39,0,,Wikipédia (ordem oficial),
+2019,7,Jelgava,32,9,11,12,34,37,38,0,,Wikipédia (ordem oficial),
+2019,8,BFC Daugavpils,32,8,7,17,27,50,31,0,,Wikipédia (ordem oficial),
+2019,9,Metta,32,6,8,18,35,60,26,0,,Wikipédia (ordem oficial),
+2020,1,Riga FC,27,23,0,4,60,21,69,0,campeao,Wikipédia (ordem oficial),
+2020,2,RFS,27,21,3,3,66,21,66,0,,Wikipédia (ordem oficial),
+2020,3,Valmiera,27,13,8,6,47,33,47,0,,Wikipédia (ordem oficial),
+2020,4,Ventspils,27,12,8,7,40,25,44,0,,Wikipédia (ordem oficial),
+2020,5,Liepāja,27,12,6,9,57,34,42,0,,Wikipédia (ordem oficial),
+2020,6,Spartaks Jūrmala,27,11,7,9,53,44,40,0,,Wikipédia (ordem oficial),
+2020,7,Jelgava,27,6,4,17,19,64,22,0,,Wikipédia (ordem oficial),"não caiu: sem licença para 2021 (RSSSF, let2021.html: ""FK Jelgava were denied a license"")"
+2020,8,BFC Daugavpils,27,5,5,17,30,48,20,0,,Wikipédia (ordem oficial),
+2020,9,Metta,27,4,4,19,22,55,16,0,,Wikipédia (ordem oficial),
+2020,10,Tukums 2000,27,3,5,19,21,70,14,0,rebaixado,Wikipédia (ordem oficial),
+2021,1,RFS,28,20,6,2,65,22,66,0,campeao,Wikipédia (ordem oficial),
+2021,2,Valmiera,28,19,5,4,54,19,62,0,,Wikipédia (ordem oficial),
+2021,3,Liepāja,28,16,3,9,47,26,51,0,,Wikipédia (ordem oficial),
+2021,4,Riga FC,28,14,8,6,54,26,50,0,,Wikipédia (ordem oficial),
+2021,5,Spartaks Jūrmala,28,11,2,15,40,41,35,0,,Wikipédia (ordem oficial),
+2021,6,BFC Daugavpils,28,9,5,14,37,53,32,0,,Wikipédia (ordem oficial),
+2021,7,Metta,28,5,5,18,33,55,20,0,,Wikipédia (ordem oficial),
+2021,8,Noah Jurmala,28,1,0,27,8,96,3,0,,Wikipédia (ordem oficial),"não caiu: desistiu depois de 14 jogos, com os outros dados por W.O. de 0-3 (RSSSF, let2021.html: ""they withdrew after playing 14 matches and had all others awarded 0-3 losses against them""); a desistência não é queda em campo (D-18)"
+2021,9,Ventspils,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números (resultados anulados): o FK Ventspils desistiu depois de 13 jogos e teve todos os resultados anulados (RSSSF, let2021.html: ""withdrew; all results annulled"")"
+2022,1,Valmiera,36,26,7,3,101,25,85,0,campeao,Wikipédia (ordem oficial),
+2022,2,Riga FC,36,26,3,7,68,23,81,0,,Wikipédia (ordem oficial),
+2022,3,RFS,36,22,10,4,83,32,76,0,,Wikipédia (ordem oficial),
+2022,4,Liepāja,36,21,7,8,72,42,70,0,,Wikipédia (ordem oficial),
+2022,5,Auda,36,15,6,15,42,36,51,0,,Wikipédia (ordem oficial),
+2022,6,Tukums 2000,36,11,5,20,38,69,38,0,,Wikipédia (ordem oficial),
+2022,7,BFC Daugavpils,36,9,7,20,30,67,34,0,,Wikipédia (ordem oficial),
+2022,8,Spartaks Jūrmala,36,9,4,23,37,75,31,0,,Wikipédia (ordem oficial),"não caiu: sem licença para 2023 (RSSSF, let2022.html: ""Denied License"")"
+2022,9,Metta,36,5,7,24,41,86,22,0,,Wikipédia (ordem oficial),
+2022,10,Super Nova,36,4,8,24,24,81,20,0,,Wikipédia (ordem oficial),
+2023,1,RFS,36,27,8,1,96,18,89,0,campeao,Wikipédia (ordem oficial),
+2023,2,Riga FC,36,27,7,2,89,21,88,0,,Wikipédia (ordem oficial),
+2023,3,Auda,36,16,10,10,44,39,58,0,,Wikipédia (ordem oficial),
+2023,4,Valmiera,36,14,11,11,47,40,53,0,,Wikipédia (ordem oficial),
+2023,5,Liepāja,36,14,9,13,52,54,51,0,,Wikipédia (ordem oficial),
+2023,6,FS Jelgava,36,10,10,16,42,57,40,0,,Wikipédia (ordem oficial),
+2023,7,BFC Daugavpils,36,9,9,18,40,52,36,0,,Wikipédia (ordem oficial),
+2023,8,Tukums 2000,36,9,8,19,47,83,35,0,,Wikipédia (ordem oficial),
+2023,9,Metta,36,8,9,19,41,63,33,0,,Wikipédia (ordem oficial),
+2023,10,Super Nova,36,3,5,28,25,96,14,0,rebaixado,Wikipédia (ordem oficial),
+2024,1,RFS,36,29,3,4,103,25,90,0,campeao,Wikipédia (ordem oficial),
+2024,2,Riga FC,36,27,6,3,99,23,87,0,,Wikipédia (ordem oficial),
+2024,3,Auda,36,18,6,12,63,34,60,0,,Wikipédia (ordem oficial),
+2024,4,Valmiera,36,19,7,10,75,39,55,-9,,Wikipédia (ordem oficial),"3 pontos a menos em 19 de abril e mais 6 em 11 de outubro (e 25 com a pena suspensa), por quebra das regras de licença; não caiu: 9 pontos a menos por quebra das regras de licença e sem licença para 2025: rebaixado à força para a 3ª divisão, o que salvou o FS Jelgava (RSSSF, let2024.html: ""denied a license of the 2025 season and forcibly relegated to the third level; because of that, FS Jelgava were reprieved from relegation""); o rebaixamento à força não é queda em campo (D-18)"
+2024,5,BFC Daugavpils,36,11,9,16,43,60,42,0,,Wikipédia (ordem oficial),
+2024,6,Liepāja,36,10,9,17,37,56,39,0,,Wikipédia (ordem oficial),
+2024,7,Metta,36,10,6,20,34,76,36,0,,Wikipédia (ordem oficial),
+2024,8,Tukums 2000,36,9,8,19,38,81,35,0,,Wikipédia (ordem oficial),
+2024,9,Grobiņa,36,8,5,23,34,78,29,0,,Wikipédia (ordem oficial),
+2024,10,FS Jelgava,36,6,7,23,28,82,25,0,,Wikipédia (ordem oficial),
+2025,1,Riga FC,36,27,7,2,85,26,88,0,campeao,Wikipédia (ordem oficial),
+2025,2,RFS,36,28,3,5,100,39,87,0,,Wikipédia (ordem oficial),
+2025,3,Liepāja,36,18,7,11,59,55,61,0,,Wikipédia (ordem oficial),
+2025,4,BFC Daugavpils,36,13,9,14,52,62,48,0,,Wikipédia (ordem oficial),
+2025,5,Auda,36,13,6,17,44,49,45,0,,Wikipédia (ordem oficial),
+2025,6,FS Jelgava,36,8,14,14,39,46,38,0,,Wikipédia (ordem oficial),
+2025,7,Tukums 2000,36,9,9,18,39,63,36,0,,Wikipédia (ordem oficial),
+2025,8,Super Nova,36,6,14,16,44,56,32,0,,Wikipédia (ordem oficial),
+2025,9,Grobiņa,36,8,8,20,33,64,32,0,,Wikipédia (ordem oficial),
+2025,10,Metta,36,8,7,21,39,74,31,0,rebaixado,Wikipédia (ordem oficial),
+2026,1,RFS,36,29,5,2,90,24,92,0,campeao,Wikipédia (ordem oficial),
+2026,2,Riga FC,36,25,8,3,95,36,83,0,,Wikipédia (ordem oficial),
+2026,3,Auda,36,22,7,7,63,39,73,0,,Wikipédia (ordem oficial),
+2026,4,BFC Daugavpils,36,14,10,12,43,38,52,0,,Wikipédia (ordem oficial),
+2026,5,Liepāja,36,14,9,13,51,50,51,0,,Wikipédia (ordem oficial),
+2026,6,Super Nova,36,11,7,18,36,54,40,0,,Wikipédia (ordem oficial),
+2026,7,FS Jelgava,36,9,8,19,41,61,35,0,,Wikipédia (ordem oficial),
+2026,8,Grobiņa,36,6,11,19,28,66,29,0,,Wikipédia (ordem oficial),
+2026,9,Tukums 2000,36,5,10,21,45,69,25,0,,Wikipédia (ordem oficial),
+2026,10,Ogre United,36,4,7,25,34,89,19,0,rebaixado,Wikipédia (ordem oficial),
+1922,1,Kaiserwald,10,9,0,1,43,11,18,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1922,2,JKS Riga,10,7,1,2,31,7,15,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1922,3,LJS,10,4,2,4,18,22,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1922,4,LSB Rīga,10,4,2,4,14,20,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1922,5,Union Riga,10,2,2,6,11,23,6,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1922,6,Maccabi,10,0,1,9,4,38,1,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1923,1,Kaiserwald,10,7,2,1,44,8,16,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos); campeão: final Kaiserwald 4-0 LNJS
+1923,2,RFK Riga,10,7,1,2,26,11,15,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1923,3,LSB Rīga,10,5,4,1,19,11,14,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1923,4,Amatieris,10,3,3,4,13,21,9,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1923,5,JKS Riga,10,1,1,8,13,28,3,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1923,6,Union Riga,10,1,1,8,11,47,3,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1924,1,RFK Riga,4,4,0,0,11,1,8,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos); campeão: final RFK 5-1 Cesu VB
+1924,2,ASK,4,2,1,1,4,4,5,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1924,3,Amatieris,4,2,0,2,6,9,4,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1924,4,JKS Riga,4,1,0,3,1,4,2,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1924,5,LSB Rīga,4,0,1,3,3,7,1,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1925,1,RFK Riga,5,4,1,0,23,5,9,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos); campeão: final RFK 4-3 Olimpija
+1925,2,JKS Riga,5,4,0,1,15,6,8,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1925,3,LSB Rīga,5,3,0,2,11,16,6,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1925,4,Amatieris,5,2,1,2,7,7,5,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1925,5,Kaiserwald,5,1,0,4,8,19,2,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1925,6,ASK,5,0,0,5,3,14,0,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1926,1,RFK Riga,5,5,0,0,32,7,10,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1926,2,LSB Rīga,5,4,0,1,21,5,8,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1926,3,Amatieris,5,3,0,2,12,10,6,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1926,4,JKS Riga,5,1,1,3,4,19,3,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1926,5,LNJS,5,1,0,4,8,21,2,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1926,6,ASK,5,0,1,4,3,18,1,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1927,1,Olimpia Liepaja,6,5,0,1,12,5,10,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1927,2,RFK Riga,6,3,0,3,15,6,6,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1927,3,LSB Rīga,6,2,1,3,12,9,5,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1927,4,Amatieris,6,1,1,4,4,23,3,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1928,1,Olimpia Liepaja,8,6,1,1,22,10,13,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1928,2,RFK Riga,8,3,3,2,20,16,9,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1928,3,LSB Rīga,8,2,3,3,13,17,7,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1928,4,Amatieris,8,2,2,4,15,18,6,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1928,5,LNJS,8,2,1,5,17,26,5,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1929,1,Olimpia Liepaja,8,6,2,0,27,9,14,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1929,2,RFK Riga,8,6,0,2,31,10,12,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1929,3,Amatieris,8,3,2,3,14,14,8,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1929,4,ASK,8,1,2,5,14,25,4,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1929,5,LSB Rīga,8,1,0,7,6,34,2,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,1,RFK Riga,12,8,3,1,38,12,19,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,2,Olimpia Liepaja,12,8,1,3,29,12,17,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,3,Riga Vanderer,12,6,2,4,18,15,14,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,4,Union Riga,12,3,5,4,32,33,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,5,ASK,12,5,1,6,25,21,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,6,Amatieris,12,2,3,7,13,35,7,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1930,7,LSB Rīga,12,2,1,9,10,37,5,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,1,RFK Riga,14,10,1,3,44,19,21,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,2,Olimpia Liepaja,14,9,2,3,38,14,20,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,3,Union Riga,14,6,3,5,30,30,15,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,4,Riga Vanderer,14,6,3,5,22,25,15,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,5,LSB Rīga,14,5,4,5,19,22,14,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,6,Amatieris,14,4,5,5,11,19,13,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,7,ASK,14,5,1,8,33,38,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1931,8,Cēsu Sporta biedrība,14,1,1,12,13,43,3,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)","números da tabela publicada (sem os jogos); números da RSSSF: a Wikipédia, que cita a lethist.html da RSSSF, dá 15-45 gols; a RSSSF dá 13-43 (os totais da tabela da RSSSF fecham: 210 marcados e 210 sofridos)"
+1932,1,ASK,14,8,4,2,37,15,20,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos); campeão: desempate ASK 3-1 Riga Wanderer
+1932,2,Riga Vanderer,14,9,2,3,24,17,20,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1932,3,RFK Riga,14,9,1,4,45,21,19,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1932,4,Olimpia Liepaja,14,8,1,5,38,16,17,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1932,5,JKS Riga,14,5,1,8,20,25,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1932,6,Union Riga,14,4,2,8,16,32,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1932,7,Amatieris,14,4,0,10,14,42,8,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1932,8,LSB Rīga,14,2,3,9,14,40,7,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,1,Olimpia Liepaja,14,10,2,2,37,17,22,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,2,RFK Riga,14,9,2,3,38,21,20,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,3,ASK,14,8,1,5,32,17,17,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,4,Riga Vanderer,14,8,1,5,23,20,17,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,5,JKS Riga,14,5,1,8,21,23,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,6,Union Riga,14,4,3,7,24,33,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,7,Hakoah Riga,14,3,1,10,17,31,7,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1933,8,Amatieris,14,3,1,10,16,46,7,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,1,RFK Riga,14,11,2,1,40,9,24,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,2,Riga Vanderer,14,9,0,5,30,14,18,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,3,ASK,14,8,1,5,22,15,17,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,4,Olimpia Liepaja,14,7,2,5,31,7,16,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,5,Union Riga,14,6,1,7,23,43,13,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,6,Hakoah Riga,14,5,2,7,19,31,12,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,7,JKS Riga,14,5,0,9,20,39,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1934,8,Liepājas ASK,14,1,0,13,17,44,2,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,1,RFK Riga,14,11,2,1,36,9,24,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,2,Olimpia Liepaja,14,7,4,3,29,20,18,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,3,Universitātes Sports,14,7,2,5,29,31,16,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,4,Riga Vanderer,14,6,2,6,33,24,14,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,5,Hakoah Riga,14,6,2,6,28,25,14,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,6,ASK,14,4,3,7,17,20,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,7,JKS Riga,14,4,3,7,21,34,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1935,8,Union Riga,14,1,2,11,12,42,4,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,1,Olimpia Liepaja,14,12,2,0,37,10,26,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,2,ASK,14,10,3,1,35,12,23,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,3,RFK Riga,14,9,1,4,30,20,19,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,4,V Kuze,14,4,4,6,19,24,12,0,,"Wikipédia (tabela final, cópia da RSSSF)","números da tabela publicada (sem os jogos); não caiu: jogou a temporada seguinte (1937/38) e desistiu depois de 7 rodadas (RSSSF, lethist.html: ""V. Kuze withdrew after 7 rounds""): não caiu em 1936"
+1936,5,Hakoah Riga,14,4,3,7,21,24,11,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,6,Universitātes Sports,14,3,3,8,21,33,9,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,7,Riga Vanderer,14,3,2,9,26,25,8,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1936,8,JKS Riga,14,2,0,12,13,54,4,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,1,Olimpia Liepaja,12,10,1,1,41,9,21,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,2,RFK Riga,12,9,0,3,33,12,18,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,3,ASK,12,6,1,5,33,25,13,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,4,Riga Vanderer,12,4,4,4,31,15,12,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,5,Hakoah Riga,12,4,2,6,17,27,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,6,Universitātes Sports,12,4,2,6,19,38,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1937/38,7,16 JAPSK,12,0,0,12,14,62,0,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,1,Olimpia Liepaja,14,11,1,2,45,12,23,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,2,ASK,14,10,1,3,49,16,21,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,3,RFK Riga,14,9,3,2,38,14,21,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,4,Riga Vanderer,14,7,3,4,19,18,17,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,5,RKSB,14,3,3,8,29,51,9,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,6,Hakoah Riga,14,2,3,9,17,26,7,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,7,Universitātes Sports,14,3,1,10,20,43,7,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1938/39,8,16 JAPSK,14,2,3,9,14,51,7,0,rebaixado,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,1,RFK Riga,14,10,3,1,40,11,23,0,campeao,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,2,Olimpia Liepaja,14,9,3,2,42,21,21,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,3,ASK,14,6,4,4,40,26,16,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,4,Hakoah Riga,14,7,1,6,21,25,15,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,5,Riga Vanderer,14,5,2,7,29,26,12,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,6,VEF Rīga,14,3,4,7,26,39,10,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,7,Universitātes Sports,14,2,4,8,20,38,8,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1939/40,8,RKSB,14,2,3,9,17,49,7,0,,"Wikipédia (tabela final, cópia da RSSSF)",números da tabela publicada (sem os jogos)
+1991,1,Skonto,18,15,2,1,33,7,32,0,campeao,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,2,Pārdaugava,18,12,2,4,38,13,26,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,3,Liepājas Metalurgs,18,10,5,3,34,13,25,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,4,Dinaburg,18,10,2,6,39,20,22,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,5,VEF Rīga,18,5,7,6,18,19,17,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,6,Gauja,18,6,4,8,21,34,16,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,7,Augšdaugavas NSS,18,5,3,10,14,27,13,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,8,Torpedo Rīga,18,4,5,9,21,26,13,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,9,Starts,18,4,2,12,21,52,10,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,10,Blāzma,18,2,2,14,12,40,6,0,,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo do título: os 8 jogos da 1ª fase contra os outros classificados, levados, mais os 10 da 2ª fase"
+1991,11,Sarkanais Kvadrāts,28,11,5,12,45,52,27,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,12,Rīgas Audums,28,11,5,12,56,57,27,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,13,Betons,28,7,13,8,50,47,27,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,14,Jūrnieks,28,9,6,13,41,58,24,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,15,Auda,28,8,8,12,35,49,24,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,16,Faless,28,7,7,14,45,68,21,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,17,Celtnieks Rīga,28,7,6,15,39,64,20,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,18,Apgaismes tehnika,28,5,8,15,33,55,18,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,19,Daugava Riga,28,6,4,18,34,67,16,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"
+1991,20,Dīzelists,28,2,7,19,28,79,11,0,rebaixado,"Wikipédia (a ordem: o grupo do título, depois o de rebaixamento) + RSSSF (os números)","números oficiais do grupo de rebaixamento: os 18 jogos da 1ª fase, levados, mais os 10 da 2ª fase"

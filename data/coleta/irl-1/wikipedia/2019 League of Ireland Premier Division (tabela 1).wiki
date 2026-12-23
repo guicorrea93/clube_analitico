@@ -1,0 +1,59 @@
+{{#invoke:Sports table|main|style=WDL
+|source=[http://www.sseairtricityleague.ie/competition/premier-division/id-01UNBI99I0000000VUM100GLVSCQPIVT-G#table SSE Airtricity League], [https://www.soccerway.com/ireland/premier-division-2019/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=DUN |team2=SHM |team3=BOH |team4=DER |team5=STP |team6=WAT |team7=SLI |team8=COR |team9=FHA |team10=UCD
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update = complete
+|win_BOH=17|draw_BOH=9 |loss_BOH=10|gf_BOH=47|ga_BOH=28<!-- Bohemians -->
+|win_COR=9 |draw_COR=10|loss_COR=17|gf_COR=29|ga_COR=49<!-- Cork City -->
+|win_DER=15|draw_DER=12|loss_DER=9 |gf_DER=56|ga_DER=34<!-- Derry City -->
+|win_DUN=27|draw_DUN=5 |loss_DUN=4 |gf_DUN=73|ga_DUN=18<!-- Dundalk -->
+|win_FHA=7 |draw_FHA=7 |loss_FHA=22|gf_FHA=26|ga_FHA=64<!-- Finn Harps -->
+|win_SHM=23|draw_SHM=6 |loss_SHM=7 |gf_SHM=62|ga_SHM=21<!-- Shamrock Rovers -->
+|win_SLI=10|draw_SLI=12|loss_SLI=14|gf_SLI=38|ga_SLI=47<!-- Sligo Rovers -->
+|win_STP=14|draw_STP=10|loss_STP=12|gf_STP=29|ga_STP=35<!-- St Patrick's Athletic -->
+|win_UCD=5 |draw_UCD=4 |loss_UCD=27|gf_UCD=25|ga_UCD=82<!-- UCD -->
+|win_WAT=12|draw_WAT=7 |loss_WAT=17|gf_WAT=46|ga_WAT=53<!-- Waterford -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_FHA=[[Finn Harps F.C.|Finn Harps]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_UCD=[[University College Dublin A.F.C.|UCD]]
+|name_WAT=[[Waterford F.C.|Waterford]]
+
+<!--Status-->
+|status_DUN=C
+|status_FHA=O
+|status_UCD=R
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=13279&view=rules|title=Premier Division 2017 - Season rules|publisher=Scoresway|access-date=15 January 2017}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2020–21 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for [[2020–21 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2019 League of Ireland Premier Division#Promotion/relegation playoff|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[League of Ireland First Division]]
+
+<!--Notes-->
+|note_res_EL1Q=Since the winners of the [[2019 FAI Cup]] (Shamrock Rovers) qualified for European competition based on their league position, the final spot awarded to the Cup winner passed to the next best-placed team i.e fourth-placed team. 
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2019 League of Ireland Premier Division|table]]
+</noinclude>

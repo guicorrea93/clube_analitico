@@ -1,0 +1,61 @@
+<noinclude>{{main|2026 League of Ireland Premier Division}}</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/tables/ League of Ireland]
+
+<!--Update team positions here-->
+|team_order= SHM, BOH, STP, SHE, DER, DUN, WAT, GAL, DRO, SLI
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=ECL2Q |result3=ECL1Q |result5=EL1Q |result9=PO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=19|draw_BOH=8 |loss_BOH=9 |gf_BOH=63 |ga_BOH=44<!-- Bohemians -->
+|win_DER=11|draw_DER=15|loss_DER=10|gf_DER=50 |ga_DER=47<!-- Derry City -->
+|win_DRO=10|draw_DRO=10|loss_DRO=16|gf_DRO=44 |ga_DRO=57<!-- Drogheda United -->
+|win_DUN=11|draw_DUN=12|loss_DUN=13|gf_DUN=55 |ga_DUN=59<!-- Dundalk -->
+|win_GAL=10|draw_GAL=12|loss_GAL=14|gf_GAL=46 |ga_GAL=53<!-- Galway United -->
+|win_SHM=20|draw_SHM=8 |loss_SHM=8 |gf_SHM=59 |ga_SHM=38<!-- Shamrock Rovers -->
+|win_SHE=12|draw_SHE=13|loss_SHE=11|gf_SHE=52 |ga_SHE=50<!-- Shelbourne -->
+|win_SLI=5 |draw_SLI=10|loss_SLI=21|gf_SLI=28 |ga_SLI=66<!-- Sligo Rovers -->
+|win_STP=17|draw_STP=9 |loss_STP=10|gf_STP=55 |ga_STP=31<!-- St Patrick's Athletic-->
+|win_WAT=10|draw_WAT=13|loss_WAT=13|gf_WAT=54 |ga_WAT=61<!-- Waterford -->
+
+<!--Status-->
+|status_text_X=Guaranteed at least Conference League
+|status_SHM=C
+|status_DRO=R
+|status_SLI=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_GAL=[[Galway United F.C.|Galway United]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_WAT=[[Waterford F.C.|Waterford]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2027–28 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1 |text_EL1Q=Qualification for [[2027–28 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_ECL2Q=yellow1 |text_ECL2Q=Qualification for {{nowrap|[[2027–28 UEFA Conference League#Second qualifying round|Conference League second qualifying round]]}}
+|col_ECL1Q=yellow2 |text_ECL1Q=Qualification for {{nowrap|[[2027–28 UEFA Conference League#First qualifying round|Conference League first qualifying round]]}}
+|col_PO=red2 |text_PO=Qualification for {{nowrap|[[2026 League of Ireland play-offs#Promotion/relegation play-off|promotion/relegation play-off]]}}
+|col_REL=red1 |text_REL=Relegation to {{nowrap|[[League of Ireland First Division]]}}
+|note_res_EL1Q=Derry City won the [[2026 FAI Cup]].
+
+<!--Qualification notes-->
+}}<noinclude>
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2026 League of Ireland Premier Division|table]]
+</noinclude>

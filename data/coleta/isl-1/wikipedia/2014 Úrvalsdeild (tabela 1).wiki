@@ -1,0 +1,45 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+
+|team1=STJ|name_STJ=[[Stjarnan]]
+|team2=FH|name_FH=[[Fimleikafélag Hafnarfjarðar|FH]]
+|team3=KR|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|team4=VÍK|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|team5=VAL|name_VAL=[[Valur (club)|Valur]]
+|team6=FYL|name_FYL=[[Fylkir]]
+|team7=BRE|name_BRE=[[Breiðablik_UBK|Breiðablik]]
+|team8=KEF|name_KEF=[[Keflavik ÍF|Keflavík]]
+|team9=FJÖ|name_FJÖ=[[Knattspyrnudeild Fjölnir|Fjölnir]]
+|team10=ÍBV|name_ÍBV=[[Íþróttabandalag Vestmannaeyja|ÍBV]]
+|team11=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team12=ÞÓR|name_ÞÓR=[[Þór Akureyri|Þór A.]]
+
+|win_STJ=15|draw_STJ=7|loss_STJ=0|gf_STJ=42|ga_STJ=21|status_STJ=C
+|win_FH=15|draw_FH=6|loss_FH=1|gf_FH=46|ga_FH=17
+|win_KR=13|draw_KR=4|loss_KR=5|gf_KR=40|ga_KR=24
+|win_VÍK=9|draw_VÍK=3|loss_VÍK=10|gf_VÍK=25|ga_VÍK=29
+|win_VAL=8|draw_VAL=4|loss_VAL=10|gf_VAL=31|ga_VAL=36
+|win_FYL=8|draw_FYL=4|loss_FYL=10|gf_FYL=34|ga_FYL=40
+|win_BRE=5|draw_BRE=12|loss_BRE=5|gf_BRE=36|ga_BRE=33
+|win_KEF=6|draw_KEF=7|loss_KEF=9|gf_KEF=29|ga_KEF=32
+|win_FJÖ=5|draw_FJÖ=8|loss_FJÖ=9|gf_FJÖ=33|ga_FJÖ=36
+|win_ÍBV=5|draw_ÍBV=7|loss_ÍBV=10|gf_ÍBV=28|ga_ÍBV=38
+|win_FRA=6|draw_FRA=3|loss_FRA=13|gf_FRA=30|ga_FRA=48|status_FRA=R
+|win_ÞÓR=3|draw_ÞÓR=3|loss_ÞÓR=16|gf_ÞÓR=24|ga_ÞÓR=44|status_ÞÓR=R
+
+|col_SQR=green1|text_SQR=Qualification for the [[2015–16 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|result1=SQR
+
+|col_FQR=blue1|text_FQR=Qualification for the [[2015–16 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|note_res_FQR=The [[2014 Icelandic Cup]] winner, [[Knattspyrnufélag Reykjavíkur|KR]], qualifies for [[2015–16 UEFA Europa League#First qualifying round|2015–16 UEFA Europa League first qualifying round]].
+|result2=FQR|result3=FQR|result4=FQR
+
+|col_REL=red1|text_REL=Relegation to [[2015 1. deild karla|1. deild karla]]
+|result11=REL|result12=REL
+
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source=[http://www.ksi.is/mot/motalisti/urslit-stada/?MotNumer=32265 KSÍ]
+}}<noinclude>
+[[Category:Iceland football standings templates]]
+</noinclude>

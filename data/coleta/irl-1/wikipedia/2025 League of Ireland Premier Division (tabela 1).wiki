@@ -1,0 +1,60 @@
+<noinclude>{{main|2025 League of Ireland Premier Division}}</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.sseairtricityleague.ie/ SSE Airtricity League], Soccerway<ref name="Soccerway">{{cite web |title=PREMIER DIVISION |url=https://www.soccerway.com/ireland/premier-division-2024/results/ |website=Soccerway |publisher=Perform Group |access-date=12 February 2024}}</ref>
+
+<!--Update team positions here-->
+|team_order=  SHM, DER, SHE, BOH, STP, DRO, SLI, GAL, WAT, COR
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=ECL2Q |result4=ECL1Q |result9=PO |result10=REL 
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=16|draw_BOH=6|loss_BOH=14|gf_BOH=48|ga_BOH=39<!-- Bohemians -->
+|win_DER=18|draw_DER=9|loss_DER=9 |gf_DER=52|ga_DER=39<!-- Derry City -->
+|win_DRO=12|draw_DRO=15|loss_DRO=9 |gf_DRO=38|ga_DRO=38<!-- Drogheda United -->
+|win_COR=4|draw_COR=12|loss_COR=20|gf_COR=33|ga_COR=61<!-- Cork City -->
+|win_GAL=9|draw_GAL=12|loss_GAL=15|gf_GAL=37|ga_GAL=44<!-- Galway United -->
+|win_SHM=19|draw_SHM=9 |loss_SHM=8 |gf_SHM=56|ga_SHM=33<!-- Shamrock Rovers -->
+|win_SHE=15|draw_SHE=14|loss_SHE=7 |gf_SHE=48|ga_SHE=37<!-- Shelbourne -->
+|win_SLI=11|draw_SLI=8|loss_SLI=17|gf_SLI=42|ga_SLI=54<!-- Sligo Rovers -->
+|win_STP=13|draw_STP=13|loss_STP=10|gf_STP=42|ga_STP=32<!-- St Patrick's Athletic -->
+|win_WAT=11|draw_WAT=6|loss_WAT=19|gf_WAT=41|ga_WAT=60<!-- Waterford -->
+
+<!--Status-->
+|status_SHM=C
+|status_WAT=O
+|status_COR=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_GAL=[[Galway United F.C.|Galway United]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_WAT=[[Waterford F.C.|Waterford]] 
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref name="Soccerway"/>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for {{nowrap|[[2026–27 UEFA Champions League#First qualifying round|Champions League first qualifying round]]}}
+|col_EL1Q=blue1 |text_EL1Q=Qualification for {{nowrap|[[2026–27 UEFA Europa League#First qualifying round|Europa League first qualifying round]]}}
+|col_ECL2Q=yellow1 |text_ECL2Q=Qualification for {{nowrap|[[2026–27 UEFA Conference League#Second qualifying round|Conference League second qualifying round]]}}
+|col_ECL1Q=yellow2 |text_ECL1Q=Qualification for {{nowrap|[[2026–27 UEFA Conference League#First qualifying round|Conference League first qualifying round]]}}
+|col_PO=red2 |text_PO=Qualification for {{nowrap|[[2025 League of Ireland play-offs#Promotion/relegation play-off|promotion/relegation play-off]]}}
+|col_REL=red1 |text_REL=Relegation to {{nowrap|[[2026 League of Ireland First Division|League of Ireland First Division]]}}
+|note_res_EL1Q=Shamrock  Rovers won the [[2025 FAI Cup]], meaning the Europa League berth went to the second place team Derry City. The two Conference League berths went to the third and fourth place teams, Shelbourne and Bohemians respectively.
+
+<!--Qualification notes-->
+}}<noinclude> 
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2025 League of Ireland Premier Division|table]]
+</noinclude>

@@ -1,0 +1,16 @@
+{
+ "slug": "rus-1",
+ "nome": "Campeonato Russo",
+ "nome_curto": "Russo",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "RUS",
+ "pais_nome": "Rússia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Russo",
+ "menu_painel": "Rússia · 1ª divisão",
+ "do_painel": "do Campeonato Russo",
+ "o_painel": "o Campeonato Russo",
+ "observacao": "A liga da Rússia depois da URSS, desde 1992: a Top Liga (1992 a 1997), a Top Divisão (1998 a 2001) e a Premier Liga (desde 2002). Ano civil até 2010; 2011/12, de 18 meses, fez a passagem para o outono-primavera."
+}

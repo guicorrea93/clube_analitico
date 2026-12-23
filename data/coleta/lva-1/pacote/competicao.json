@@ -1,0 +1,16 @@
+{
+ "slug": "lva-1",
+ "nome": "Campeonato Letão",
+ "nome_curto": "Letão",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "LVA",
+ "pais_nome": "Letônia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Letão",
+ "menu_painel": "Letônia · 1ª divisão",
+ "do_painel": "do Campeonato Letão",
+ "o_painel": "o Campeonato Letão",
+ "observacao": "Os títulos da Letônia independente: o campeonato letão de 1922 a 1926, a Virslīga de 1927 a 1939/40 e o campeonato desde 1991 (Virslīga desde 1992). Fora a guerra e a liga da RSS da Letônia (1942-1990)."
+}

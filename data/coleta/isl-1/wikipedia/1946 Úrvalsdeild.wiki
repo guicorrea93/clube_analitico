@@ -1,0 +1,99 @@
+{{Infobox football league season
+  | season             = 1946
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1945 Úrvalsdeild|1945]]
+  | next_season = [[1947 Úrvalsdeild|1947]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1946 season.
+==Overview==
+It was contested by 6 teams, and [[Knattspyrnufélagið Fram|Fram]] won the championship. Fram's Valtýr Guðmundsson was the top scorer with 6 goals.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team2=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+|team4=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team5=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team6=ÍBA|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+
+|win_FRA=4|draw_FRA=1|loss_FRA=0|gf_FRA=17|ga_FRA=10|status_FRA=C
+|win_KR =3|draw_KR =1|loss_KR =1|gf_KR =16|ga_KR =9
+|win_VAL=3|draw_VAL=1|loss_VAL=1|gf_VAL=11|ga_VAL=7
+|win_VIK=0|draw_VIK=3|loss_VIK=2|gf_VIK=11|ga_VIK=15
+|win_ÍA =0|draw_ÍA =2|loss_ÍA =3|gf_ÍA =6|ga_ÍA =13
+|win_ÍBA=0|draw_ÍBA=2|loss_ÍBA=3|gf_ÍBA=6|ga_ÍBA=13
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=ÍA
+|team6=ÍBA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=3–1
+|match_FRA_VAL=2–1
+|match_FRA_VÍK=5–5
+|match_FRA_ÍA=4–1
+|match_FRA_ÍBA=3–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=3–3
+|match_KR_VÍK=4–1
+|match_KR_ÍA=4–1
+|match_KR_ÍBA=4–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=2–1
+|match_VAL_ÍA=2–1
+|match_VAL_ÍBA=3–0
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_ÍA=2–2
+|match_VÍK_ÍBA=2–2
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_KR=
+|match_ÍA_VAL=
+|match_ÍA_VÍK=
+|match_ÍA_ÍBA=1–1
+
+|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|match_ÍBA_FRA=
+|match_ÍBA_KR=
+|match_ÍBA_VAL=
+|match_ÍBA_VÍK=
+|match_ÍBA_ÍA=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1945–46 in European football (UEFA)}}
+{{1946–47 in European football (UEFA)}}
+
+{{DEFAULTSORT:1946 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1946 in European association football leagues|Iceland]]
+[[Category:1946 in Iceland|Urvalsdeild]]
+
+{{Iceland-footy-competition-stub}}

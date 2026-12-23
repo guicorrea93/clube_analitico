@@ -1,0 +1,59 @@
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.sseairtricityleague.ie/ SSE Airtricity League], [https://www.soccerway.com/ireland/premier-division-2021/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=SHM |team2=STP |team3=SLI |team4=DER |team5=BOH |team6=DUN |team7=DRO |team8=FHA |team9=WAT |team10=LON
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=ECL2Q |result3=ECL1Q |result4=ECL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update = complete
+|win_BOH=14|draw_BOH=10|loss_BOH=12|gf_BOH=60|ga_BOH=46<!-- Bohemians -->
+|win_DER=14|draw_DER=12|loss_DER=10|gf_DER=49|ga_DER=42<!-- Derry City -->
+|win_DRO=12|draw_DRO=8 |loss_DRO=16|gf_DRO=45|ga_DRO=43<!-- Drogheda United -->
+|win_DUN=13|draw_DUN=9 |loss_DUN=14|gf_DUN=44|ga_DUN=46<!-- Dundalk -->
+|win_FHA=11|draw_FHA=11|loss_FHA=14|gf_FHA=44|ga_FHA=52<!-- Finn Harps -->
+|win_LON=2 |draw_LON=9 |loss_LON=25|gf_LON=22|ga_LON=71<!-- Longford Town -->
+|win_STP=18|draw_STP=8 |loss_STP=10|gf_STP=56|ga_STP=42<!-- St Patrick's Athletic -->
+|win_SHM=24|draw_SHM=6 |loss_SHM=6 |gf_SHM=59|ga_SHM=28<!-- Shamrock Rovers -->
+|win_SLI=16|draw_SLI=9 |loss_SLI=11|gf_SLI=43|ga_SLI=32<!-- Sligo Rovers -->
+|win_WAT=12|draw_WAT=6 |loss_WAT=18|gf_WAT=36|ga_WAT=56<!-- Waterford -->
+
+<!-- Status -->
+|status_SHM=C
+|status_WAT=R
+|status_LON=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_FHA=[[Finn Harps F.C.|Finn Harps]]
+|name_LON=[[Longford Town F.C.|Longford Town]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_WAT=[[Waterford F.C.|Waterford]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=https://www.soccerway.com/ireland/premier-division-2021/results/|title=Premier Division 2021|publisher=Soccerway|access-date=2 February 2021}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2022–23 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_ECL2Q=yellow1  |text_ECL2Q=Qualification for [[2022–23 UEFA Europa Conference League#Second qualifying round|Europa Conference League second qualifying round]]
+|col_ECL1Q=yellow2  |text_ECL1Q=Qualification for [[2022–23 UEFA Europa Conference League#First qualifying round|Europa Conference League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2021 League of Ireland First Division#Play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[League of Ireland First Division|League of Ireland First Division]]
+
+<!--Notes-->
+|note_res_ECL2Q=Since the winners of the [[2021 FAI Cup]] ([[St Patrick's Athletic F.C.|St Patrick's Athletic]]) qualified for European competition based on their league position, the final spot awarded to the Cup winner passed to the next best-placed team, i.e. fourth-placed team. 
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2021 League of Ireland Premier Division|table]]
+</noinclude>

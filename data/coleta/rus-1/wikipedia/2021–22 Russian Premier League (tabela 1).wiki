@@ -1,0 +1,77 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournaments/championship/tournament-table/ Premier Liga]
+
+<!--Update team qualifications here (defined below)-->
+| result13=RPO |result14=RPO |result15=REL |result16=REL
+
+<!--Update team positions here-->
+|team_order = ZEN, SOC, DYN, KRA, CSK, LOK, AKH, KRY, ROS, SPA, NIZ, URA, KHI, UFA, RUB, ARS
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete<!---->
+|win_AKH=13|draw_AKH=3 |loss_AKH=14|gf_AKH=36|ga_AKH=38<!-- Akhmat Grozny-->
+|win_ARS=5 |draw_ARS=8 |loss_ARS=17|gf_ARS=30|ga_ARS=59<!-- Arsenal Tula --> 
+|win_CSK=15|draw_CSK=5 |loss_CSK=10|gf_CSK=42|ga_CSK=29<!-- CSKA Moscow -->
+|win_DYN=16|draw_DYN=5 |loss_DYN=9 |gf_DYN=53|ga_DYN=41<!-- Dynamo -->
+|win_KHI=7 |draw_KHI=11|loss_KHI=12|gf_KHI=34|ga_KHI=47<!-- Khimki -->
+|win_KRA=14|draw_KRA=8 |loss_KRA=8 |gf_KRA=42|ga_KRA=30<!-- Krasnodar -->
+|win_KRY=12|draw_KRY=5 |loss_KRY=13|gf_KRY=39|ga_KRY=36<!-- Krylia Sovetov -->  
+|win_LOK=13|draw_LOK=9 |loss_LOK=8 |gf_LOK=43|ga_LOK=39<!-- Lokomotiv Moscow --> 
+|win_NIZ=8 |draw_NIZ=9 |loss_NIZ=13|gf_NIZ=26|ga_NIZ=39<!-- Nizhny Novgorod --> 
+|win_ROS=10|draw_ROS=8 |loss_ROS=12|gf_ROS=47|ga_ROS=51<!-- Rostov -->
+|win_RUB=8 |draw_RUB=5 |loss_RUB=17|gf_RUB=34|ga_RUB=56<!-- Rubin Kazan --> 
+|win_SOC=17|draw_SOC=5 |loss_SOC=8 |gf_SOC=54|ga_SOC=30<!-- Sochi --> 
+|win_SPA=10|draw_SPA=8 |loss_SPA=12|gf_SPA=37|ga_SPA=41<!-- Spartak Moscow --> 
+|win_UFA=6 |draw_UFA=12|loss_UFA=12|gf_UFA=29|ga_UFA=40<!-- Ufa -->
+|win_URA=8 |draw_URA=9 |loss_URA=13|gf_URA=27|ga_URA=35<!-- Ural Ekaterinburg -->
+|win_ZEN=19|draw_ZEN=8 |loss_ZEN=3 |gf_ZEN=66|ga_ZEN=28<!-- Zenit Saint Petersburg--> 
+
+<!--status-->
+|status_ZEN=C
+|status_KHI=O
+|status_UFA=R
+|status_RUB=R
+|status_ARS=R
+
+<!--Head-to-head-->
+|hth_KRA=Head-to-head points: Krasnodar 4, CSKA Moscow 1.
+|hth_CSK=KRA
+|hth_ROS=Head-to-head points: Rostov 4, Spartak Moscow 1.
+|hth_SPA=ROS
+|hth_NIZ=Head-to-head points: Nizhny Novgorod 4, Ural Yekaterinburg 1.
+|hth_URA=NIZ
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH= [[FC Akhmat Grozny|Akhmat Grozny]]
+|name_ARS= [[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK= [[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN= [[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KHI= [[FC Khimki|Khimki]]
+|name_KRA= [[FC Krasnodar|Krasnodar]]
+|name_KRY= [[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK= [[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_NIZ= [[FC Nizhny Novgorod|Nizhny Novgorod]]
+|name_ROS= [[FC Rostov|Rostov]]
+|name_RUB= [[FC Rubin Kazan|Rubin Kazan]]
+|name_SOC= [[PFC Sochi|Sochi]]
+|name_SPA= [[FC Spartak Moscow|Spartak Moscow]]
+|name_UFA= [[FC Ufa|Ufa]]
+|name_URA= [[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_ZEN= [[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) 2020–21 position (not applicable to final standings); 10) Play-off.
+
+<!--Qualification and relegation column definitions-->
+|status_text_Y=Could have at most reached the [[2020–21 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|res_col_header=QR
+|col_RPO=red2    |text_RPO=Qualification for the [[2021–22 Russian Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2022–23 Russian First League|First League]]
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2021–22 association football standings in Europe templates|Russia]]
+</noinclude>

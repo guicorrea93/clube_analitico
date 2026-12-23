@@ -1,0 +1,100 @@
+{{Infobox football league season
+  | season             = 1950
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1949 Úrvalsdeild|1949]]
+  | next_season = [[1951 Úrvalsdeild|1951]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1950 season.
+==Overview==
+It was contested by 5 teams, and [[Knattspyrnufélag Reykjavíkur|KR]] won the championship. [[Knattspyrnufélagið Fram|Fram]]'s [[Ríkharður Jónsson]] and [[Lárus Hallbjörnsson]], as well as [[Íþróttabandalag Akraness|ÍA]]'s [[Þórður Þórðarson (footballer born 1930)|Þórður Þórðarson]], [[Valur men's football|Valur]]'s [[Halldór Halldórsson (footballer born 1931)|Halldór Halldórsson]] and [[Knattspyrnufélagið Víkingur|Víkingur]]'s [[Gunnlaugur Lárusson]], were the joint top scorers with 3 goals. 
+
+==Teams==
+{| class="wikitable sortable"
+|-
+! Team
+! Home city
+! Position in  [[1949 Úrvalsdeild|1949]]
+|-
+| [[Knattspyrnufélagið Fram|Fram]] || [[Reykjavík]] || {{sort|2|2nd}} 
+|-
+| [[Valur men's football|Valur]] || [[Reykjavík]] || {{sort|3|3rd}}
+|- 
+| [[Íþróttabandalag Akraness|ÍA]] || [[Akranes]] || {{sort|5|5th}}
+|-
+| [[Knattspyrnufélagið Víkingur|Víkingur]] || [[Reykjavík]] || {{sort|4|4th}}  
+|-
+| [[Knattspyrnufélag Reykjavíkur|KR]] || [[Reykjavík]] || {{sort|1|1st}}
+|}
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team3=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team4=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team5=VAL|name_VAL=[[Valur men's football|Valur]]
+
+|win_KR =2|draw_KR =2|loss_KR =0|gf_KR =7|ga_KR =3|status_KR =C
+|win_FRA=2|draw_FRA=1|loss_FRA=1|gf_FRA=8|ga_FRA=4
+|win_ÍA =0|draw_ÍA =3|loss_ÍA =1|gf_ÍA =6|ga_ÍA =7
+|win_VIK=1|draw_VIK=1|loss_VIK=2|gf_VIK=8|ga_VIK=11
+|win_VAL=1|draw_VAL=1|loss_VAL=3|gf_VAL=5|ga_VAL=9
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[http://www.icelandfootball.net/championship-1950.html#UD icelandfootball.net] and [https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=ÍA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=0–1
+|match_FRA_VAL=4–1
+|match_FRA_VÍK=4–2
+|match_FRA_ÍA=0–0
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=3–0
+|match_KR_VÍK=2–2
+|match_KR_ÍA=1–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=2–0
+|match_VAL_ÍA=2–2
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_ÍA=4–3
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_KR=
+|match_ÍA_VAL=
+|match_ÍA_VÍK=
+
+|update=complete|source=
+}}
+
+{{Úrvalsdeild seasons}}
+{{1949–50 in European football (UEFA)}}
+{{1950–51 in European football (UEFA)}}
+
+{{DEFAULTSORT:1950 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1950 in European association football leagues|Iceland]]
+[[Category:1950 in Icelandic sport|Urvalsdeild]]
+
+{{Iceland-footy-competition-stub}}

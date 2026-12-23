@@ -1,0 +1,76 @@
+<noinclude>{{main|2023–24 Russian Premier League}}
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournament-table/ Premier Liga]
+
+<!--Update team qualifications here (defined below)-->
+|result13=RPO |result14=RPO |result15=REL |result16=REL
+
+<!--Update team positions here-->
+|team_order = ZEN, KRA, DYN, LOK, SPA, CSK, ROS, RUB, KRY, AKH, FAK, ORE, PNN, URA, BAL, SOC
+
+<!--Head-to-head-->
+|hth_KRA=Krasnodar is ahead of Dynamo on head-to-head points: Krasnodar 6, Dynamo 0
+|hth_DYN=KRA
+|hth_PNN=Pari NN is ahead of Ural on head-to-head points: Pari NN 4, Ural 1.
+|hth_URA=PNN
+|status_ZEN=C
+|status_PNN=O
+|status_BAL=R
+|status_SOC=R
+|status_URA=R
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKH=10|draw_AKH=5 |loss_AKH=15|gf_AKH=33|ga_AKH=45<!-- Akhmat Grozny-->
+|win_BAL=7 |draw_BAL=5 |loss_BAL=18|gf_BAL=33|ga_BAL=42<!-- Baltika Kaliningrad -->
+|win_CSK=12|draw_CSK=12|loss_CSK=6 |gf_CSK=56|ga_CSK=40<!-- CSKA Moscow -->
+|win_DYN=16|draw_DYN=8 |loss_DYN=6 |gf_DYN=53|ga_DYN=39<!-- Dynamo Moscow -->
+|win_FAK=7 |draw_FAK=11|loss_FAK=12|gf_FAK=22|ga_FAK=31<!-- Fakel Voronezh -->
+|win_KRA=16|draw_KRA=8 |loss_KRA=6 |gf_KRA=45|ga_KRA=29<!-- Krasnodar -->
+|win_KRY=11|draw_KRY=8 |loss_KRY=11|gf_KRY=46|ga_KRY=44<!-- Krylia Sovetov Samara -->
+|win_LOK=14|draw_LOK=11|loss_LOK=5 |gf_LOK=52|ga_LOK=38<!-- Lokomotiv Moscow -->
+|win_ORE=7 |draw_ORE=10|loss_ORE=13|gf_ORE=34|ga_ORE=41<!-- Orenburg -->
+|win_PNN=8 |draw_PNN=6 |loss_PNN=16|gf_PNN=29|ga_PNN=51<!-- Pari NN -->
+|win_ROS=12|draw_ROS=7 |loss_ROS=11|gf_ROS=43|ga_ROS=46<!-- Rostov -->
+|win_RUB=11|draw_RUB=9 |loss_RUB=10|gf_RUB=31|ga_RUB=38<!-- Rubin Kazan -->
+|win_SOC=5 |draw_SOC=9 |loss_SOC=16|gf_SOC=37|ga_SOC=48<!-- Sochi -->
+|win_SPA=14|draw_SPA=8 |loss_SPA=8 |gf_SPA=41|ga_SPA=32<!-- Spartak Moscow -->
+|win_URA=7 |draw_URA=9 |loss_URA=14|gf_URA=30|ga_URA=46<!-- Ural -->
+|win_ZEN=17|draw_ZEN=6 |loss_ZEN=7 |gf_ZEN=52|ga_ZEN=27<!-- Zenit Saint Petersburg -->
+
+<!--status-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH= [[FC Akhmat Grozny|Akhmat Grozny]]
+|name_BAL= [[FC Baltika Kaliningrad|Baltika Kaliningrad]]
+|name_CSK= [[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN= [[FC Dynamo Moscow|Dynamo Moscow]]
+|name_FAK= [[FC Fakel Voronezh|Fakel Voronezh]]
+|name_KRA= [[FC Krasnodar|Krasnodar]]
+|name_KRY= [[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK= [[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ORE= [[FC Orenburg|Orenburg]]
+|name_PNN= [[FC Pari Nizhny Novgorod|Pari Nizhny Novgorod]]
+|name_ROS= [[FC Rostov|Rostov]]
+|name_RUB= [[FC Rubin Kazan|Rubin Kazan]]
+|name_SOC= [[PFC Sochi|Sochi]]
+|name_SPA= [[FC Spartak Moscow|Spartak Moscow]]
+|name_URA= [[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_ZEN= [[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) 2022–23 position (not applicable to final standings); 10) Play-off. Note: if teams tied on points played an equal number of head-to-head games, head-to-head results are considered in aggregate, in a separate 'table'. If teams tied on points played a different number of head-to-head games, head-to-head criteria are considered in one-on-one pairs for each team against each other, then the teams are ordered by the number of one-on-one matchups they have advantage in.<ref>{{cite web|publisher=Russian Premier League|url=https://premierliga.ru/netcat_files/86/58/Reglament_MIR_RPL_2023_2024_red._29.12.2023.pdf|title=2023–24 Premier League regulations article 17|language=ru}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_RPO=red2    |text_RPO=Qualification to [[2023–24 Russian Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2024–25 Russian First League|First League]]
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2023–24 association football standings in Europe templates|Russia]]
+</noinclude>

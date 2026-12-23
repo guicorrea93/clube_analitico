@@ -1,0 +1,105 @@
+{{Expand Icelandic|date=January 2022|topic=sport}}
+{{Infobox football league season
+  | season             = 1962
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1961 Úrvalsdeild|1961]]
+  | next_season = [[1963 Úrvalsdeild|1963]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1962 season.
+
+==Overview==
+It was contested by 6 teams, and [[Knattspyrnufélagið Fram|Fram]] won the championship. [[Íþróttabandalag Akraness|ÍA]]'s Ingvar Elísson was the top scorer with 11 goals.
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team2=VAL|name_VAL=[[Valur men's football|Valur]]
+|team3=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team4=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team5=ÍBA|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|team6=ÍBÍ|name_ÍBÍ=[[Íþróttabandalag Ísafjarðar|ÍBÍ]]
+
+|win_FRA=4|draw_FRA=5|loss_FRA=1|gf_FRA=18|ga_FRA=8|status_FRA=C
+|win_VAL=5|draw_VAL=3|loss_VAL=2|gf_VAL=17|ga_VAL=8
+|win_ÍA =4|draw_ÍA =4|loss_ÍA =2|gf_ÍA =22|ga_ÍA =16
+|win_KR =3|draw_KR =5|loss_KR =2|gf_KR =22|ga_KR =16
+|win_ÍBA=4|draw_ÍBA=2|loss_ÍBA=4|gf_ÍBA=21|ga_ÍBA=18
+|win_ÍBÍ=0|draw_ÍBÍ=1|loss_ÍBÍ=9|gf_ÍBÍ=2|ga_ÍBÍ=36|status_ÍBÍ=R
+
+|col_C=green1|text_C=
+|result1=C
+|col_R=red1|text_R=
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+Each team played every opponent once home and away for a total of 10 matches.
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=FRA|team2=ÍA|team3=ÍBA|team4=ÍBÍ|team5=KR
+|team6=VAL
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=0–1
+|match_ÍA_ÍBA=5–4
+|match_ÍA_ÍBÍ=0–0
+|match_ÍA_KR=2–1
+|match_ÍA_VAL=1–1
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_ÍA=0–0
+|match_FRA_ÍBA=2–0
+|match_FRA_ÍBÍ=2–0
+|match_FRA_KR=1–1
+|match_FRA_VAL=1–1
+
+|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|match_ÍBA_ÍA=1–3
+|match_ÍBA_FRA=2–2
+|match_ÍBA_ÍBÍ=5–1
+|match_ÍBA_KR=1–1
+|match_ÍBA_VAL=1–0
+
+|name_ÍBÍ=[[Íþróttabandalag Ísafjarðar|ÍBÍ]]
+|match_ÍBÍ_ÍA=0–6
+|match_ÍBÍ_FRA=0–6
+|match_ÍBÍ_ÍBA=0–5
+|match_ÍBÍ_KR=0–2
+|match_ÍBÍ_VAL=0–4
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_ÍA=4–4
+|match_KR_FRA=2–2
+|match_KR_ÍBA=4–1
+|match_KR_ÍBÍ=4–0
+|match_KR_VAL=2–2
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_ÍA=4–1
+|match_VAL_FRA=1–0
+|match_VAL_ÍBA=0–1
+|match_VAL_ÍBÍ=2–1
+|match_VAL_KR=2–0
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1961–62 in European football (UEFA)}}
+{{1962–63 in European football (UEFA)}}
+
+{{DEFAULTSORT:1962 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1962 in European association football leagues|Iceland]]
+[[Category:1962 in Icelandic football]]
+
+
+{{Iceland-footy-competition-stub}}

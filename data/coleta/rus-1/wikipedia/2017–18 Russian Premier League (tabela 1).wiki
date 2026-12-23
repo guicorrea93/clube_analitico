@@ -1,0 +1,96 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://eng.rfpl.org/tournaments/championship/tournament-table Russian Premier League], [https://www.soccerway.com/russia/premier-league-2017-2018/results/ Soccerway]
+
+<!--Update team positions here-->
+
+|team9 =TER
+|team13=AMK
+|team14=ANZ
+|team7 =ARS
+|team2 =CSK
+|team8 =DYN
+|team4 =KRA
+|team1 =LOK
+|team11=ROS
+|team10=RUB
+|team16=SKA
+|team3 =SPA
+|team15=TOS
+|team6 =UFA
+|team12=URA
+|team5 =ZEN
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS|result3=CL3Q |result4=ELGS |result5=EL3Q |result6=EL2Q |result13=DI2 |result14=RPO |result15=DIS |result16=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=13 May 2018
+|win_TER=10|draw_TER=9 |loss_TER=11|gf_TER=30|ga_TER=34<!-- Akhmat Grozny -->
+|win_AMK=9 |draw_AMK=8 |loss_AMK=13|gf_AMK=20|ga_AMK=30<!-- Amkar Perm -->|status_AMK=D
+|win_ANZ=6 |draw_ANZ=6 |loss_ANZ=18|gf_ANZ=31|ga_ANZ=55<!-- Anzhi Makhachkala -->
+|win_ARS=12|draw_ARS=6 |loss_ARS=12|gf_ARS=35|ga_ARS=41<!-- Arsenal Tula -->
+|win_CSK=17|draw_CSK=7 |loss_CSK=6 |gf_CSK=49|ga_CSK=23<!-- CSKA Moscow -->
+|win_DYN=10|draw_DYN=10|loss_DYN=10|gf_DYN=29|ga_DYN=30<!-- Dynamo Moscow -->
+|win_KRA=16|draw_KRA=6 |loss_KRA=8 |gf_KRA=46|ga_KRA=30<!-- Krasnodar -->
+|win_LOK=18|draw_LOK=6 |loss_LOK=6 |gf_LOK=41|ga_LOK=21<!-- Lokomotiv Moscow -->|status_LOK=C
+|win_ROS=9 |draw_ROS=10|loss_ROS=11|gf_ROS=27|ga_ROS=28<!-- Rostov -->
+|win_RUB=9 |draw_RUB=11|loss_RUB=10|gf_RUB=32|ga_RUB=25<!-- Rubin Kazan -->
+|win_SKA=2 |draw_SKA=7 |loss_SKA=21|gf_SKA=16|ga_SKA=55<!-- SKA-Khabarovsk-->|status_SKA=R
+|win_SPA=16|draw_SPA=8 |loss_SPA=6 |gf_SPA=51|ga_SPA=32<!-- Spartak Moscow -->
+|win_TOS=6 |draw_TOS=6 |loss_TOS=18|gf_TOS=23|ga_TOS=54<!-- Tosno -->|status_TOS=D
+|win_UFA=11|draw_UFA=10|loss_UFA=9 |gf_UFA=34|ga_UFA=30<!-- Ufa -->
+|win_URA=8 |draw_URA=13|loss_URA=9 |gf_URA=31|ga_URA=32<!-- Ural Sverdlovsk Oblast -->
+|win_ZEN=14|draw_ZEN=11|loss_ZEN=5 |gf_ZEN=46|ga_ZEN=21<!-- Zenit Saint Petersburg -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_TER=[[FC Akhmat Grozny|Akhmat Grozny]]
+|name_AMK=[[FC Amkar Perm|Amkar Perm]]
+|name_ANZ=[[FC Anzhi Makhachkala|Anzhi Makhachkala]]
+|name_ARS=[[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK=[[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN=[[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KRA=[[FC Krasnodar|Krasnodar]]
+|name_LOK=[[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ROS=[[FC Rostov|Rostov]]
+|name_RUB=[[FC Rubin Kazan|Rubin Kazan]]
+|name_SKA=[[FC SKA-Khabarovsk|SKA-Khabarovsk]]
+|name_SPA=[[FC Spartak Moscow|Spartak Moscow]]
+|name_TOS=[[FC Tosno|Tosno]]
+|name_UFA=[[FC Ufa|Ufa]]
+|name_URA=[[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_ZEN=[[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Status-->
+|status_text_D=Dissolved after the season
+
+<!--Head-to-head-->
+|hth_ROS=Head-to-head: Rostov 1–0 Ural, Ural 1–1 Rostov
+|hth_URA=ROS
+|hth_ANZ=Head-to-head: Anzhi 2–0 Tosno, Tosno 2–2 Anzhi
+|hth_TOS=ANZ
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Head-to-head away goals; 7) Matches won; 8) Goal difference; 9) Goals scored; 10) Away goals scored.<ref>{{cite web|url=http://eng.rfpl.org/netcat_files/86/58/Reglament_MP_2017_18_itog.pdf |title=Premier League 2017/2018 - Season rules |publisher=rfpl.org |accessdate=19 July 2017}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2018–19 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q={{nowrap|Qualification for the [[2018–19 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]}}
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2018–19 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification for the [[2018–19 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EL2Q=blue3  |text_EL2Q={{nowrap|Qualification for the [[2018–19 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]}}
+|col_RPO=red2    |text_RPO=Qualification for the [[2017–18 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2018–19 Russian Football National League|Football National League]]
+|col_DI2=black1  |text_DI2=Dissolved after the season
+|col_DIS=black1  |text_DIS=Dissolved after the season
+|note_res_ELGS=[[FC Tosno|Tosno]] qualified for the [[2018–19 UEFA Europa League#Group stage|Europa League group stage]] by winning the [[2017–18 Russian Cup]]. However, since they failed to obtain a UEFA licence, the spot awarded to the cup winners was passed to fourth-placed team, the spot awarded to the fourth-placed team was passed to fifth-placed team, and the spot awarded to the fifth-placed team was passed to sixth-placed team.
+|note_res_EL3Q=ELGS
+|note_res_EL2Q=ELGS
+|note_res_DI2=On 13 June 2018, FC Amkar Perm announced that the [[Russian Football Union]] recalled their 2018–19 season license, making them ineligible for the [[Russian Premier League]] or [[Russian Football National League]].<ref>{{cite web|publisher=[[FC Amkar Perm]]|url=http://fc-amkar.org/news/33128/|title=«АМКАР» НЕ ПОЛУЧИЛ ЛИЦЕНЗИЮ РФС НА СЛЕДУЮЩИЙ СЕЗОН|date=13 June 2018|language=Russian}}</ref> On 18 June 2018, club president Gennadi Shilov announced that the club will not register for the third-tier [[Russian Professional Football League]] and will be dissolved.<ref>{{cite web|publisher=[[Sport Express]]|url=http://www.sport-express.ru/football/rfpl/news/oficialno-amkar-prekraschaet-svoe-suschestvovanie-1422736/|title=ОФИЦИАЛЬНО: "АМКАР" ПРЕКРАЩАЕТ СВОЕ СУЩЕСТВОВАНИЕ|date=18 June 2018|language=Russian}}</ref> As a consequence, Anzhi Makhachkala was not relegated.
+|note_res_DIS=On 30 May 2018, [[Russian Football National League]] announced that FC Tosno failed in its appeal to obtain the FNL license for the 2018–19 season.<ref>{{cite web|publisher=Russian National Football League|url=http://1fnl.ru/news/7458|title=Клубы ФНЛ получили лицензии|date=30 May 2018|language=Russian}}</ref> On 9 June 2018, the founder of FORT Group (the company that owned the team), Maxim Levchenko, announced that the team is officially dissolved.<ref>{{cite web|publisher=[[Interfax]]|url=http://www.interfax.ru/sport/616427|title=ФК "Тосно" прекратил свое существование|date=9 June 2018|language=Russian}}</ref>}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+</noinclude>

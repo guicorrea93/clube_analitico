@@ -2813,3 +2813,375 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** a IB de 1993/94 e de 1997/98 (a matriz não fecha e a RSSSF não tem as rodadas
    dela), o formato IA/IB (o bônus da primavera), os clubes montenegrinos de 2005/06 e as correções do ogol de 2015/16.
 8. **Próxima tarefa:** a Iugoslávia (`yug-1`, de 1923 a 1991/92), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — yug-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `yug-1`, Campeonato Iugoslavo, de 1923 a 1991/92 (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026).
+   - Entram os 62 títulos "tradicionais" da lista de campeões da RSSSF (1923 a 1990/91), mais:
+     - o torneio das seleções de 1945 (campeã: a Sérvia);
+     - o grupo final sérvio de 1945/46 (Crvena zvezda; título reconhecido pela federação sérvia em 2019);
+     - o 1991/92.
+   - São **65 edições**. A pesquisa de escopo dizia 64 porque contou o 1945 dentro dos 62, mas a RSSSF conta os 62 sem ele.
+   - No entreguerras entram todas as fases nacionais: qualificação, grupos, fase final e mata-mata.
+   - Ficam de fora: o 1934 (cancelado), o 1935/36 (abandonado), 1940/41 a 1944/45, as ligas regionais, as copas e as barragens.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:**
+   - 65 edições e 12.170 jogos (10.627 com data, 10.040 com rodada).
+   - 34.563 gols, dos quais 20.855 com autor; 95 clubes.
+   - 115 tabelas conferidas e 22 divergentes: 43 das 59 temporadas com tabela fecham inteiras, e as 6 de mata-mata não têm tabela.
+   - Os 65 campeões batem com a lista da RSSSF: Crvena zvezda 20, Partizan 11, Hajduk 9, Građanski e OFK Beograd (BSK) 5, Dinamo 4...
+   - Teste de carga "-> OK", com 85 clubes novos.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `yug-1` (pacote em `data/coleta/yug-1/pacote/`).
+   - Países:
+     - a competição é YUG;
+     - os clubes ficam com o país de hoje: SRB, CRO, SVN, BIH, MKD, MNE, KVX, e ITA para o Ponziana;
+     - as seleções de 1945 (Srbija, Hrvatska, ..., Jugoslovenska armija) ficam com YUG.
+   - As chaves são as mesmas do srb-1, do cro-1 e do svn-1 (Red Star Belgrade, Partizan, OFK Beograd, Dinamo Zagreb, Hajduk Split, Olimpija Ljubljana (1945)...). Com isso, o histórico do clube junta as ligas.
+   - Fases do entreguerras: "Qualificação", "Fase de grupos" (grupos "1", "2"... e "Srpska Liga"/"Hrvatsko-slovenačka Liga" em 1939/40), "Fase final" e o mata-mata ("Oitavas de final" a "Final").
+   - O 1952 tem "Fase de grupos" (A e B) e "Segunda fase" (I, II e III).
+   - De 1988/89 a 1991/92, os pênaltis estão nas colunas de pênaltis. O ponto do vencedor da disputa está em `ajuste_pontos`, e `pontos_empate` = 0.
+   - A varredura acusa "pódio x final" no 1945: a disputa do 3º lugar e a final foram no mesmo dia (09/09/1945). É falso alarme.
+5. **Decisões tomadas, com o motivo:**
+   - (a) **Base:**
+     - de 1923 a 1986/87, a RSSSF jogo a jogo, conferida com a matriz e a tabela da Wikipédia (trava do isr-1). Houve 105 placares diferentes, e a RSSSF ficou em todos, porque fecha melhor com as tabelas;
+     - de 1987/88 a 1991/92, a matriz da Wikipédia, com as tabelas do joeghist.html.
+   - (b) **Pontos:** 2-1-0. De 1988/89 a 1991/92 vale a regra dos "pênaltis do Šajber": o empate vale 0 e o vencedor da disputa ganha 1. Quando a matriz não traz o vencedor, ele sai da contagem da tabela. Foram 4 vencedores invertidos na matriz, corrigidos pela tabela.
+   - (c) **Desempate:** média de gols até 1963/64 e saldo depois. Nas temporadas com fases, a ordem é a da D-02 e os números são os da D-74 A.
+   - (d) **1985/86 e 1986/87:** o campeão oficial nos dois é o Partizan. Em 1985/86 fica a tabela original. Em 1986/87 os -6 ficam fora, e a 2ª tabela da Wikipédia (a de antes da anulação) também. A Crvena zvezda e o Vardar estão na observação.
+   - (e) **1991/92:**
+     - os 8 jogos do Željezničar no 2º turno ficam anulados (n/p);
+     - os W.O. de Sarajevo, Sloboda e Velež ficam como awd;
+     - não caíram os bósnios e os macedônios (saíram da liga).
+   - (f) **Não caíram** (D-18):
+     - Naša Krila em 1950 (dissolvido);
+     - Dinamo, Hajduk, Osijek, Rijeka e Olimpija em 1990/91 (saíram para as ligas croata e eslovena);
+     - o Vardar em 1963/64 (terremoto de Skopje) e o Velež em 1989/90 (a liga passou a 19 clubes) ficaram, apesar da marca de rebaixado.
+   - (g) **Identidade** (um clube por artigo da Wikipédia, com os redirecionamentos de 22/12/2026):
+     - são o mesmo clube: BSK, Metalac e OFK Beograd; Pobeda (1946/47) e Vardar; Građanski Niš e Radnički Niš;
+     - Građanski Zagreb e HAŠK ficam separados do Dinamo;
+     - o HAŠK fica como um clube só, embora os links variem entre "HAŠK" e "NK HAŠK";
+     - o "Prishtina" (FC Prishtina) fica separado do "Priština" do srb-1.
+   - (h) **Datas:** a RSSSF dá só o dia e o mês. O ano vem da temporada, ou da fase ("Final Stage (1935)"). Os jogos de julho no fim da temporada ficam no ano do fim.
+6. **O que não deu para fazer:**
+   - datas e rodadas de 1987/88 a 1991/92;
+   - autores depois de 1979/80;
+   - conferência do mata-mata com as chaves da Wikipédia;
+   - uma 3ª fonte para a matriz de 1987/88.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1987/88: Partizan, Sloboda e Vardar não fecham;
+   - os pênaltis de 1988/89 a 1991/92;
+   - o 1991/92 (anulados e W.O.);
+   - as fases do entreguerras (1931, 1932, 1934/35 e 1939/40), que só têm a RSSSF;
+   - a identidade do HAŠK, do Prishtina e do Jedinstvo Smederevo (1945/46).
+8. **Próxima tarefa:** a que o Guilherme escolher entre as outras ligas do lote.
+
+## Recado de fim de coleta — rus-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `rus-1`, Campeonato Russo, de 1992 a 2025/26: a liga da Rússia depois da URSS (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026).
+   - A Top Liga (1992 a 1997), a Top Divisão (1998 a 2001) e a Premier Liga (desde 2002).
+   - Ano civil até 2010; 2011/12 durou 18 meses; outono-primavera desde 2012/13.
+   - Ficam de fora a liga soviética (1936 a 1991, competição à parte), as barragens com a 2ª divisão, o torneio por 3 vagas de 1993 e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:** 34 edições, 53 clubes.
+   - Jogos: 8.516, todos com data. 8.514 têm rodada e 5.185 têm hora de Moscou.
+   - Gols: 21.311, dos quais 11.467 têm autor (ESPN, desde 2007). Cartões: 21.321.
+   - Tabelas: 73 conferidas e 5 divergentes; 29 das 34 temporadas fecham inteiras. Nas 5 divergentes, uma tabela publicada tem erro de digitação e a outra fecha com os jogos.
+   - Os 34 campeões batem com a lista da RSSSF (Zenit 11, Spartak Moscow 10, CSKA 6, Lokomotiv 3, Rubin 2, Krasnodar 1, Spartak Vladikavkaz 1).
+   - Teste de carga "-> OK"; as varreduras não acusam nada.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `rus-1` (pacote em `data/coleta/rus-1/pacote/`); país RUS;
+   - 1992 tem duas fases:
+     - a "Primeira fase", com os grupos "A" e "B";
+     - o "Grupo do título" e o "Grupo de rebaixamento", com os números da 1ª fase contra os do mesmo grupo somados.
+   - 2011/12: a "Fase regular" e os dois grupos finais (rodadas 31 a 44), com os pontos levados;
+   - 1996 e 2002: o jogo extra pelo título fica na fase "Desempate da final" e não entra nos números da classificação;
+   - a hora é a de Moscou (a ESPN ou o ogol convertido de Brasília), diferente das outras ligas europeias, que guardam a de Brasília;
+   - escudos: os do ogol (calendários em `data/cache/ogol-rus-1/`).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol, que tem todos os jogos desde 1992, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. Em 1992, a matriz, com as datas do ogol;
+   - (b) **pontos:** 2-1-0 até 1994 e 3-1-0 desde 1995;
+   - (c) **resultados dados fora de campo** (17): fica o placar técnico, com o de campo na observação. São eles:
+     - 1992 (2), 1994, 1996 (2) e 1999;
+     - 2007, 2011/12, 2012/13 e 2013/14;
+     - os 6 da covid (2019/20 e 2020/21) e o de 2022/23.
+   - (d) **ogol corrigido**, com a RSSSF, a matriz e, quando havia, a ESPN de acordo:
+     - 6 jogos com o mando trocado, em `CORRIGE_MANDO`;
+     - o Torpedo x Rostov de 2005, que o ogol dá como "WO" e foi jogado (3-1).
+   - (e) **datas:** até 2006, fica a da RSSSF quando fica a 2 dias ou mais da do ogol (179 jogos remarcados, que o ogol deixa no dia da rodada). Desde 2007, a ESPN desempata (9 jogos);
+   - (f) **não caíram** (D-18), com a fonte:
+     - Torpedo-ZIL em 2003 (virou a base do FC Moscow);
+     - FC Moscow em 2009 (desistiu em fevereiro de 2010);
+     - Saturn em 2010 (dissolvido);
+     - Amkar em 2017/18 e Khimki em 2024/25 (sem licença).
+     - Também conferidos: Luch e Okean em 1993 caíram no torneio por 3 vagas; o Tambov em 2020/21 caiu em campo (16º) e foi dissolvido.
+   - (g) **identidade** (um clube por artigo da Wikipédia):
+     - o Alania das tabelas leva ao artigo do Spartak Vladikavkaz;
+     - Terek, Uralmash, Rostselmash, Asmaral, Uralan e Pari NN ficam com o clube de hoje (nomes de época em `EPOCAS`);
+     - ficam separados o Torpedo-ZIL e o FC Moscow, o Zhemchuzhina-Sochi e o PFC Sochi, e o Volga e o Nizhny Novgorod.
+   - (h) **artilheiros:** pela RSSSF (rustops.html). 13 notas de tabela novas foram traduzidas no MANUAL do notas_wiki.py.
+6. **O que não deu para fazer:**
+   - hora antes de 2007;
+   - autores dos gols e cartões antes de 2007 (a RSSSF os traz em todas as rodadas: fonte possível para depois);
+   - 314 diferenças de um dia nas datas até 2006, sem 3ª fonte (fica o ogol).
+7. **Onde a revisão deve olhar primeiro:**
+   - as 179 datas da RSSSF até 2006;
+   - os 6 mandos corrigidos;
+   - 1992 (a base é a matriz, e 3 placares vêm da RSSSF ou das notas dela);
+   - os grupos finais de 2011/12;
+   - a identidade Torpedo-ZIL / FC Moscow.
+8. **Próxima tarefa:** a que o Guilherme indicar no plano da Europa (a URSS fica para uma competição à parte, com o escopo antes).
+
+## Recado de fim de coleta — isl-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `isl-1`, Campeonato Islandês, de 1912 a 2026: os 115 títulos da lista da RSSSF, um por ano (escopo A e
+   identidade 1, aprovados pelo Guilherme em 22/12/2026). A 1ª divisão: Íslandsmót até 1954, 1. deild de 1955 a 1996,
+   Úrvalsdeild de 1997 a 2021 e Besta deild karla desde 2022. Ficam de fora as barragens com a 2ª divisão (1968, 1969, 1975
+   e 1976) e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:** 115 edições e 6.538 jogos (6.247 com data, 6.012 com rodada), com 20.527 gols (10.215 com autor) e 32 clubes.
+   As tabelas: 211 conferidas e 31 divergentes. Das 111 temporadas com tabela, 92 fecham inteiras. Nas outras, 10 da matriz
+   antiga não fecham com as duas tabelas, que concordam entre si (ficam os números publicados), e nas restantes há erro de
+   digitação de uma das tabelas. Os 115 campeões batem com a lista da RSSSF: KR 27, Valur 23, Fram 18, ÍA 18, Víkingur
+   Reykjavík 9, FH 8, Keflavík 4, Breiðablik 3, ÍBV 3, KA 1 e Stjarnan 1. Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `isl-1` (pacote em `data/coleta/isl-1/pacote/`), país ISL;
+   - 1913 e 1914: a edição só com o campeão (o Fram, único inscrito), sem jogos. A varredura acusa "na classificação sem
+     jogar" nesses anos e em 1953 (os grupos têm só as tabelas);
+   - fases à parte: "Eliminatória" e "Final" em 1929; "Primeira fase" (grupos A e B, sem jogos) e "Final" em 1953;
+     "Desempate" (21 jogos, fora dos números da liga) em 1912, 1916, 1926, 1942, 1949, 1957, 1958, 1962, 1964 a 1967, 1970
+     a 1972, 1974, 1979 e 1980. A varredura lê o desempate de rebaixamento ou de vaga europeia como final ("pódio x final"
+     em 1957, 1958, 1974 e 1979): não é final;
+   - desde 2022, "Fase regular", "Grupo do título" e "Grupo de rebaixamento", com os pontos acumulados. A varredura acusa
+     "fase fora de ordem" em 2024 e 2025: o grupo de rebaixamento começou um dia antes;
+   - escudos: os do ogol (calendários em `data/cache/ogol-isl-1/`; 1955, 1956 e desde 1970).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol em 1955, 1956 e desde 1970, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas
+     da RSSSF, que dão o voto, as datas e os autores dos gols. De 1957 a 1969, a matriz, com a rodada, a data e o 3º placar
+     da RSSSF. Até 1954, a matriz sem datas;
+   - (b) **pontos:** 2-1-0 até 1983 e 3-1-0 desde 1984 (ijshist e o winpoints da Wikipédia);
+   - (c) **1912:** fica o 3-1 da RSSSF no desempate KR x Fram, com a nota do 3-2 e a data (02/07/1912) da Wikipédia. O
+     Fram x ÍBV fica sem placar ("n/p"): a RSSSF não conta o jogo, e a tabela da Wikipédia dá a vitória ao Fram;
+   - (d) **1929:** eliminatória de duas derrotas, pelos {{OneLegResult}} da Wikipédia e pela ijshist (os mesmos 10 jogos). A
+     classificação traz o campeão, o vice e os outros na ordem inversa da eliminação;
+   - (e) **2020:** encerrado em 30/10 pela covid, com a ordem pela média de pontos por jogo: o Valur campeão e o Fjölnir e o
+     Grótta rebaixados. O Stjarnan x KR não jogado sai do pacote;
+   - (f) **até 1954 ninguém caiu:** não havia 2ª divisão; quem não voltou no ano seguinte não se inscreveu (D-18);
+   - (g) **correções:** o KA x Vestri da 14ª rodada de 2024, uma cópia da 3ª no ogol: fica Vestri 0-2 KA, pela RSSSF e pela
+     matriz. Mais 6 datas de jogos adiados, pela RSSSF, e a ordem oficial de 1968 e 1988, pela RSSSF e pela regra da própria
+     tabela da Wikipédia;
+   - (h) **identidade** (um clube por artigo da Wikipédia): os links ao clube poliesportivo e ao futebol masculino ficam
+     juntos (Breiðablik, ÍBV, Keflavík, Grindavík, Valur, FH, Stjarnan, Þór, Fjölnir). ÍB Akureyri, ÍBH e ÍBÍ ficam à
+     parte. O Leiftur fica no KF (o artigo para onde o link redireciona), com o nome da época;
+   - (i) **artilheiros:** pela RSSSF (ijstops.html, desde 1955).
+6. **O que não deu para fazer:** as datas de 1912 a 1954; os jogos dos grupos de 1953; os autores dos gols de 1912 a 1981,
+   de 1992 a 1994, de 1996, de 1998 e de 2011 a 2018 (a RSSSF não os traz); os cartões.
+7. **Onde a revisão deve olhar primeiro:** as 10 temporadas da matriz que não fecham (1918 a 1943 e 1960 a 1967). Depois,
+   os desempates de 1966 e 1979, em que as duas páginas da RSSSF diferem, e o "Finale" de 1916, que só a ijshist traz. Por
+   fim, os 8 choques de data com as fontes de acordo (1957, 1959, 1961, 1969, 1974 e 1981).
+8. **Próxima tarefa:** a próxima liga do plano da Europa, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — irl-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `irl-1`, Campeonato Irlandês, de 1921/22 a 2026: a liga da República da Irlanda inteira (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026).
+   - A League of Ireland em divisão única (1921/22 a 1984/85) e a Premier Division de inverno (1985/86 a 2001/02).
+   - A temporada curta de transição 2002/03, como edição própria.
+   - A Premier Division de ano civil (2003 a 2026).
+   - Ficam de fora a Irish League de antes de 1921 (a da Irlanda do Norte), as barragens com a First Division e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:**
+   - 106 edições e 16.068 jogos: 5.678 com data, 5.864 com rodada e 5.321 com hora.
+   - 48.367 gols, 3.161 com autor; 50 clubes.
+   - 171 tabelas conferidas e 38 divergentes: 80 das 106 temporadas fecham inteiras. Em 13 das outras, só uma das duas tabelas tem erro de digitação; em 12, a matriz não fecha com as duas, e ficam os números publicados. 1950/51 não tem jogos.
+   - Os 106 campeões batem com a lista da RSSSF (Shamrock Rovers 23, Dundalk 14, Shelbourne 14, Bohemian 11).
+   - Teste de carga: "-> OK". Varreduras: 3 avisos "na classificação sem jogar", todos explicados (1950/51, Dublin City 2006, Monaghan United 2012).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `irl-1` (pacote em `data/coleta/irl-1/pacote/`); países: IRL, e NIR para o Derry City;
+   - chaves de temporada mistas: "1921/22" até 2002/03, "2003" a "2026"; 2002/03 e 2003 são edições diferentes;
+   - "Desempate da final" é a fase dos jogos extras pelo título (1961/62, 1970/71 e o triangular de 1992/93), fora dos números da classificação;
+   - 1981/82: o ponto a mais das vitórias e dos empates fora fica em `ajuste_pontos` (pontos por mando);
+   - nomes com "(Dublin)": Dolphin, Olympia e St Patrick's Athletic (o nome já é de clubes da Nigéria, do Suriname e da Nova Zelândia);
+   - escudos: os do ogol (calendários em `data/cache/ogol-irl-1/`, desde 1996/97).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 1996/97 (as edições de antes vêm vazias), conferido com a matriz da Wikipédia (trava do isr-1), com o football-data e com as rodadas da RSSSF como voto. Antes, a matriz da Wikipédia, conferida com as tabelas finais da RSSSF (ierhist.html);
+   - (b) **pontos:** 2-1-0, menos 1981/82 (vitória em casa 3, fora 4; empate em casa 1, fora 2) e 1982/83 (3-1-0); 3-1-0 desde 1993/94;
+   - (c) **formatos:** 1992/93 e 1993/94 numa tabela só de 32 jogos (os dois grupos da RSSSF juntados). O Cork City é campeão de 1992/93 pelo triangular, em 1º. 1940/41 com o título dado ao Cork United sem jogo extra (o Waterford recusou);
+   - (d) **matriz corrigida, com a prova das tabelas:**
+     - 1950/51 sem jogos: a matriz é cópia da de 1949/50.
+     - 1992/93: rótulos trocados no grupo de cima (PERMUTA_MATRIZ).
+     - 1940/41: Brideville e Limerick trocados.
+     - 1941/42 e 1961/62: resultado de campo sem os gols, com os pontos passados ao outro clube.
+     - 1922/23: empate dado pela liga.
+   - (e) **ogol corrigido:** Shamrock Rovers 3-1 Derry City (1997/98) e Derry 0-0 Drogheda (2006, placar e rodadas), pela RSSSF e pelas duas tabelas;
+   - (f) **não caíram** (D-18):
+     - ninguém até 1983/84: não havia 2ª divisão, e os clubes eram eleitos;
+     - Shelbourne 2006 (rebaixado pela liga por dívidas);
+     - Cork City e Derry City 2009 (expulsos);
+     - Sporting Fingal 2010 (desistiu).
+     - Dublin City 2006 e Monaghan United 2012 desistiram, com os jogos anulados: no fim, sem números;
+   - (g) **identidade** (um clube por artigo da Wikipédia): Fordsons com o Cork F.C.; Cork United de 1979 a 1982 com o Albert Rovers; Evergreen com o Cork Celtic; Limerick City e Limerick United com o Limerick. Ficam separados o Cork United (1940-48) e o Cork Athletic (a RSSSF soma os dois), e também "Cork City (1938)" e o Cork City de 1984;
+   - (h) **artilheiros:** pela RSSSF (iertops.html, a parte da Premier).
+6. **O que não deu para fazer:**
+   - datas de 1921/22 a 1995/96 e o placar de uma 2ª fonte nesses anos;
+   - os jogos de 1950/51;
+   - os jogos anulados do Dublin City e do Monaghan (a RSSSF os traz);
+   - autores dos gols antes de 2009 e de 2017 a 2026 (fora parte de 2021), e os cartões. A RSSSF traz os autores de 1999/2000 a 2009: fonte possível para depois.
+7. **Onde a revisão deve olhar primeiro:**
+   - a PERMUTA_MATRIZ de 1992/93 (dedução pelas tabelas);
+   - o jogo Shamrock Rovers x Bray Wanderers do grupo de baixo de 1992/93 (um gol a menos, sem saber em qual dos dois jogos);
+   - 1950/51;
+   - as 12 temporadas em que a matriz não fecha com as duas tabelas;
+   - os pontos passados de 1941/42 e 1961/62.
+8. **Próxima tarefa:** a próxima liga da lista da seção 3, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — arm-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `arm-1`, Campeonato Armênio, de 1992 a 2025/26: a liga da Armênia independente (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026). São os 34 títulos e a primavera de transição de 1995, sem campeão (como o 2021/22 do ukr-1). O calendário foi: ano civil de 1992 a 1995, outono-primavera em 1995/96 e 1996/97, o outono de 1997, ano civil de 1998 a 2011, a temporada longa de 2012/13 (março de 2012 a maio de 2013) e outono-primavera desde 2013/14. Ficam de fora a liga da RSS da Armênia (1936 a 1991), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:** 35 edições, 4.772 jogos (3.373 com data, 3.666 com rodada), 14.619 gols, 44 clubes. Tabelas: 70 conferidas e 19 divergentes; 28 das 35 temporadas fecham inteiras. Das que não fecham, 2012/13, 2013/14 e 2025/26 têm um erro de digitação numa das tabelas, e a outra fecha com os jogos; 1992, 1995, 1998 e 2011 estão no item 6. Os 34 campeões batem com a lista da RSSSF: Pyunik 16 (contando o [I] e o [II], 1 dividido), Alashkert 4, Shirak 4 (1 dividido), Ararat-Armenia 3, Araks Ararat 2, Urartu 2, e Ararat Yerevan, FC Yerevan, Noah e Ulisses 1 cada. Teste de carga "-> OK"; as varreduras não dão nenhum aviso.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `arm-1` (pacote em `data/coleta/arm-1/pacote/`). País ARM para todos; o Lernayin Artsakh (o Karabakh Stepanakert de 1999) e o Yerazank (de Stepanakert) têm a observação de Nagorno-Karabakh numa coluna `observacao` do clubes.csv, que o carregador lê;
+   - 1992: dois campeões (`campeao` Shirak, `co_campeao` Pyunik, sem vice). Fases: "Primeira fase" (grupos "1" e "2"), "Grupo do título" e "Grupo de rebaixamento". A classificação usa os números das tabelas finais, de 22 jogos;
+   - 1995: edição sem campeão (dois grupos, "1" e "2");
+   - 2008: a fase "Desempate" (Pyunik 2-1 Ararat, 19/11/2008, na prorrogação);
+   - grupos finais em 1998, 2005 e 2019/20;
+   - jogos anulados (n/p, sem placar, com o de campo na observação): 1999 (Lernayin Artsakh, 14), 2001 (Kilikia, 1), 2020/21 (Gandzasar, 8) e 2021/22 (Sevan, 13). O clube fica no fim da classificação, sem números;
+   - escudos: os do ogol (calendários em `data/cache/ogol-arm-1/`, desde 2007).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 2007, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. Antes de 2007, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF de 1996/97 a 2006 (1999 a 2006 com data);
+   - (b) **pontos:** 2-1-0 de 1992 a 1994 e 3-1-0 desde 1995;
+   - (c) **1992:** os grupos finais levam só os jogos da 1ª fase entre os clubes do grupo (RSSSF: "teams carried head-to-head group records"). Shirak e Homenetmen dividiram o título (D-07). O mesmo confronto direto vale para o grupo do título de 2005 ("top 6 keep head-to-head results only"), cuja tabela de partida fica fora;
+   - (d) **ogol corrigido:** nos jogos adiados de 2007 e 2022/23, o ogol repete o resultado e o mando do outro jogo do par e troca as rodadas (4 jogos e 4 rodadas, pela RSSSF e pela matriz). Também: 2 placares de 2012/13, o W.O. de 2017/18 (0-2 em campo, 0-3 valendo) e o Lori x Ararat de 2019/20 (cancelado, fora do pacote);
+   - (e) **W.O. ("DA" no ogol):** o placar vem da matriz ou é o 3-0 contra quem saiu. Os do Ulisses (2015/16), do FC Yerevan (2019/20) e do Lori (2020/21) ficam sem data, porque não houve jogo;
+   - (f) **não caíram** (D-18): Kilikia e Shengavit 1992, BKMA 1996/97, Pyunik 1998 (o Kilikia ficou com a vaga), Araks Ararat 2000 (o Spartak ficou com o lugar), Spartak Yerevan 2002 (fusão com o Banants), Lernagorts Kapan e Lernayin Artsakh 2005, Kilikia 2010, Impuls 2012/13, Ulisses e Mika 2015/16, FC Yerevan 2019/20, Lori 2020/21, Noravank 2021/22 e West Armenia 2024/25;
+   - (g) **identidade** (um clube por artigo da Wikipédia, com os redirecionamentos de 22/12/2026): o Pyunik junta o Homenetmen/Pyunik [I] e o Pyunik [II], e o Kilikia fica à parte (o de 1992 está no mesmo artigo e entra nele). Banants = Urartu, Tsement = Araks Ararat, Lori Vanadzor = Lori, Zvartnots Echmiadzin = BMA-Arai, e os dois Impuls num clube só. Os nomes da RSSSF que só valem numa temporada estão em `RSSSF_APELIDOS_T`: o "Ararat" de 2004 e 2005 é o Lernagorts-Ararat, e o "Araks" de 2001 é o Spartak;
+   - (h) **artilheiros:** pela RSSSF (armetops.html).
+6. **O que não deu para fazer:** datas de 1992 a 1998 e rodadas de 1992 a 1995/96. Autores dos gols e cartões: a RSSSF os traz em 2000, de 2002 a 2010 e desde 2022/23, fonte possível para depois. Não fecham com as tabelas: 1998 (a 1ª fase, com a Wikipédia e a RSSSF de acordo entre si), 1992 e 1995 (um gol em poucos clubes) e 2011 (2 gols num Gandzasar x Shirak). Em 1992, 1995, 1998 e 2005, a classificação final fica com os números publicados.
+7. **Onde a revisão deve olhar primeiro:** 1998 (a 1ª fase); o Kilikia de 1992, que entra no mesmo clube do de 1999 a 2010 pelo link; o Lernagorts-Ararat de 2004 e 2005, que a RSSSF chama de Ararat Yerevan; e os W.O. de 2024/25 ("Technical result" na RSSSF, alguns com o placar de campo anulado), que ficam com a data do ogol.
+8. **Próxima tarefa:** a próxima liga da fila da Europa, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — lva-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `lva-1`, Campeonato Letão, de 1922 a 2026: os títulos da Letônia independente na lista da RSSSF (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026).
+   - O campeonato letão de 1922 a 1926 (o grupo de Riga e o jogo ou o torneio final com a província).
+   - A Virslīga de 1927 a 1939/40 (outono-primavera de 1937/38 a 1939/40).
+   - O campeonato desde 1991 (1991 ainda com o nome da RSS; Virslīga desde 1992).
+   - Ficam de fora 1921, 1940/41, 1941, 1942 a 1945, a liga da RSS (1946-1990), as barragens e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:**
+   - 54 edições e 4.957 jogos (4.003 com data, 4.149 com rodada), 14.569 gols, 82 clubes.
+   - Tabelas: 93 conferidas e 14 divergentes. 42 das 54 temporadas fecham inteiras; nas outras, quase sempre uma das tabelas tem erro de digitação e a outra fecha com os jogos.
+   - De 1922 a 1939/40, só as tabelas finais, mais 4 jogos (as finais e o desempate de 1932).
+   - Os 54 campeões batem com a lista da RSSSF (Skonto 15, RFK 8, Olimpia Liepaja 7, Ventspils 6, Riga FC 4, RFS 4…).
+   - Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `lva-1` (pacote em `data/coleta/lva-1/pacote/`). País LVA.
+   - De 1922 a 1939/40, edições sem jogos da liga: os números são os da tabela publicada.
+   - De 1923 a 1925, a fase "Final"; em 1926, a fase "Torneio final", só com a tabela. Os finalistas da província ficam fora da classificação (D-72), e a varredura acusa "jogou e não está na classificação".
+   - Em 1932 e 1992, a fase "Desempate" (o jogo extra pelo título).
+   - 1991: a "Primeira fase", com os grupos "A" e "B", e depois o "Grupo do título" e o "Grupo de rebaixamento". A classificação usa os números oficiais de cada grupo: os do título levam só os 8 jogos da 1ª fase entre os classificados.
+   - Grupos finais também em 1995, 1996 e 2008. A varredura acusa "fase fora de ordem" em 2008, mas é real: o grupo de rebaixamento começou em 17/08.
+   - Clubes excluídos, com os jogos n/p e o clube no fim sem números: Gulbene 2015, Babīte 2017 e Ventspils 2021.
+   - Escudos: os do ogol (`data/cache/ogol-lva-1/`, desde 2005).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **Base:** o ogol desde 2005, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF.
+     - De 1992 a 2004 e nos grupos finais de 2008 (o ogol só tem a 1ª fase), a matriz, com a rodada e a data da RSSSF desde 1996 (`casar_rsssf`).
+     - De 2005 a 2007, a rodada da RSSSF, porque a do ogol vai de 1 a 12.
+   - (b) **1991:** os jogos saem das matrizes da RSSSF (let91.html), sem datas. Os 5 W.O. ("#") ficam com os gols do 3-0, que as tabelas contam.
+   - (c) **Antes da guerra:** a tabela da Wikipédia (cópia da RSSSF), conferida linha a linha. Em 1931 o Cēsu SB fica com os gols da RSSSF; em 1939/40, com a Wikipédia, porque a RSSSF soma 13 jogos.
+   - (d) **Pontos:** 2-1-0 até 1994 e 3-1-0 desde 1995.
+   - (e) **Correções do ogol, todas com a RSSSF:**
+     - 2 placares de 2022.
+     - 6 datas (2009 e a 12ª rodada de 2013).
+     - 5 mandos (2009 e 2013).
+     - 2 placares mantidos contra a matriz em 2014.
+     - O W.O. de 0-3 do Riga FC x RFS em 08/11/2026: o ogol dá "ANU", e a Wikipédia ainda não tem o jogo.
+   - (f) **Correção da matriz de 1997:** o 3º turno do Skonto estava nas colunas erradas. Os links do Daugava e do Universitāte também foram corrigidos.
+   - (g) **Não caíram (D-18), cada um com a fonte:**
+     - VEF 1994 (fusão) e Interskonto 1994 (sem motivo nas fontes).
+     - Universitāte 1997, LU/Daugava 1998, PFK/Daugava 2002, Gauja 2003.
+     - Daugava Daugavpils, FK Rīga e Vindava em 2008.
+     - Dinaburg 2009 (excluído por apostas, com os jogos seguintes por W.O.).
+     - Blāzma 2010, Metalurgs 2013, os dois Daugava de 2014.
+     - Skonto 2015, Jelgava 2020, Noah 2021, Spartaks 2022.
+     - Valmiera 2024 (−9 e rebaixado à força).
+   - (h) **Identidade** (um clube por artigo da Wikipédia):
+     - O Olimpija Liepāja de 1990 a 1993 é o Liepājas Metalurgs; o de antes da guerra é o Olimpia Liepaja.
+     - O FK Liepāja fica separado do Metalurgs, e o ogol junta os dois num código.
+     - O Interskonto, o Skonto/Metāls e o Ķīmiķis ficam à parte, embora tenham na Wikipédia o link de outro clube.
+     - Os três "Daugava" levam a cidade.
+   - (i) **Artilheiros:** pela RSSSF (lettops.html, 1991 a 2025).
+6. **O que não deu para fazer:**
+   - Os jogos de 1922 a 1939/40: o kazhe.lv fica para depois, como foi decidido.
+   - As datas de 1991 a 1995.
+   - Os autores dos gols e os cartões: a RSSSF tem parte deles, mas não foram lidos.
+   - A data certa de um dos dois jogos do Metalurgs em 29/07/2012.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1992 e 1993: a matriz não fecha com uma das tabelas e falta uma 3ª fonte.
+   - O Interskonto de 1994: a fonte não diz por que saiu.
+   - Clubes antigos que podem ser o mesmo: Cēsu VB e Cēsu SB; Kvadrāts e Sarkanais Kvadrāts; Riga US com o Universitātes Sports (juntei os dois, ambos links vermelhos).
+   - Os mandos do ogol em 2009.
+8. **Próxima tarefa:** a próxima liga da lista da seção 3 do COMECE-AQUI, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — bih-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `bih-1`, Campeonato Bósnio, de 1994/95 a 2025/26: os 32 títulos nacionais reconhecidos pela N/FSBiH e pela RSSSF (escopo A e identidade 1, aprovados pelo Guilherme em 22/12/2026).
+   - 1994/95: o torneio curto da NSBiH.
+   - 1995/96 a 1999/00: a 1ª liga da NSBiH, só com os clubes bosníacos. Em 1997/98 e 1999/00, o play-off do título com os clubes croatas é a fase final da edição.
+   - 2000/01 e 2001/02: a Premijer Liga da Federação.
+   - Desde 2002/03: a Premijer Liga nacional.
+   - Ficam de fora as ligas da Herceg-Bosna e da Republika Srpska, o play-off da Intertoto de 1999/00, as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (yug-1, rus-1, isl-1, irl-1, arm-1, lva-1, bih-1)"), junto com as outras seis ligas da coleta em paralelo.
+3. **Números:**
+   - 32 edições, 7.379 jogos (6.882 com data, 7.195 com rodada), 18.869 gols, 61 clubes.
+   - 22 gols com autor, todos das fichas do play-off.
+   - 72 tabelas conferidas e 16 divergentes; 21 das 32 temporadas fecham inteiras. Nas outras, quase sempre um gol numa das duas tabelas, com a outra fechando com os jogos.
+   - Os 32 campeões batem com a lista da RSSSF: Zrinjski Mostar 9, Željezničar Sarajevo 6, Sarajevo 5, Borac Banja Luka 4, Čelik Zenica 3, Široki Brijeg 2, e Brotnjo, Leotar e Modriča com 1 cada.
+   - Teste de carga "-> OK"; varreduras sem avisos.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `bih-1` (pacote em `data/coleta/bih-1/pacote/`); país BIH.
+   - O Borac Banja Luka tem a mesma chave do `srb-1` (1992/93).
+   - 1994/95: fases "Primeira fase" (grupos Sarajevo, Jablanica, Tuzla e Zenica), "Rodada preliminar" (jogo único) e "Grupo final". A classificação soma as fases.
+   - 1997/98 e 1999/00: depois da "Liga", as fases "Play-off do título" (grupos Sarajevo/Mostar e A/B) e "Final" (jogo único em 1997/98; ida e volta em 1999/00, com o Brotnjo campeão pelos gols fora). A classificação traz o campeão e o vice da final, os outros do play-off e o resto da liga, com os números somados. Os clubes croatas só têm os jogos do play-off; o Brotnjo, campeão de 1999/00, não jogou a liga.
+   - 2016/17 e 2017/18: grupos do título e de rebaixamento, com os pontos da fase regular.
+   - 2019/20: interrompida (`INTERROMPIDA`), com o campeão declarado e queda dos dois últimos.
+   - Escudos: os do ogol (calendários em `data/cache/ogol-bih-1/`, desde 2002/03).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **Base:** o ogol desde 2002/03, com a trava do isr-1 e a RSSSF como voto. De 1995/96 a 2001/02, a matriz da Wikipédia, com a rodada, a data e o 3º placar das rodadas da RSSSF (8 placares trocados).
+   - (b) **1994/95:** pelos quadros de resultados da Wikipédia, que dão as datas (julho e agosto de 1994). A RSSSF inverte o mando de 17 jogos e dá outro placar a Natron x Sloboda; fica a Wikipédia. Olimpik x Natron não foi jogado e fica fora.
+   - (c) **Play-off do título:** pelas fichas e quadros da Wikipédia, iguais aos 26 jogos da RSSSF em 1999/00. Em 1997/98, dos 7 jogos, 5 batem com a RSSSF; nos outros 2 ela inverte o mando (fica a ficha).
+   - (d) **2019/20:** o Sarajevo foi declarado campeão, e o Čelik e o Zvijezda 09 caíram (Klix.ba, citado na Wikipédia).
+   - (e) **ogol corrigido:**
+     - o "Novi Travnik" de 2003/04 a 2007/08 é o NK Travnik;
+     - o "Rudar Ugljevik" de 2009/10 é o Rudar Prijedor;
+     - 3 datas (jogos com a data de outra rodada);
+     - 2 placares, pela matriz e pela RSSSF (Žepče 4-0 Jedinstvo em 2002/03, Čelik 0-1 Modriča em 2006/07).
+   - (f) **Identidade:** o NK Zenica (ZSK) com o NK Đerzelez, o FK Olimpic com o FK Olimpik, o Alfa Modriča com o FK Modriča. Exceção aprovada: o Drina Zvornik (Živinice) fica separado do FK Drina Zvornik. 7 clubes sem artigo em inglês têm chave própria.
+   - (g) **Tabelas com erro de digitação:** 1997/98, o Jedinstvo com 30 gols pró nas duas tabelas (os jogos dão 39; a soma não fecha), e 2018/19 na Wikipédia. Ficam os jogos.
+   - (h) **Artilheiros:** pela ficha do artigo e pela tabela "Top goalscorers" da Wikipédia (bihtops.html, da RSSSF, só traz a liga croata).
+   - (i) **Notas das tabelas:** 7 traduções novas no MANUAL do notas_wiki.py.
+6. **O que não deu para fazer:**
+   - Datas da liga de 1997/98 e 1998/99.
+   - Autores dos gols e cartões fora do play-off.
+   - Artilheiros de 1994/95, 1998/99 e 1999/00, e o clube dos de 2000/01 e 2001/02.
+7. **Onde a revisão deve olhar primeiro:**
+   - os gols de 1995/96, que não fecham com as tabelas em 7 clubes;
+   - o mando de 1994/95;
+   - a ordem da classificação nos anos do play-off;
+   - os 7 "rebaixados" de 1994/95, pela regra, sem fonte de queda;
+   - o Zenica de 1998/99, que a RSSSF dá como rebaixado e que volta como Đerzelez.
+8. **Próxima tarefa:** a que o Guilherme indicar, com o escopo para ele antes.

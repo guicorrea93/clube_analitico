@@ -1,0 +1,73 @@
+{{Infobox football league season
+  | season             = 1935
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1934 Úrvalsdeild|1934]]
+  | next_season = [[1936 Úrvalsdeild|1936]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1935 season.
+==Overview==
+It was contested by 4 teams, and [[Valur men's football|Valur]] won the championship. [[Knattspyrnufélag Reykjavíkur|KR]]'s Þorsteinn Einarsson and Bjarni Ólafsson, as well as Valur's Magnús Bergsteinsson, were the joint top scorers with 3 goals each.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=VAL|name_VAL=[[Valur men's football|Valur]]
+|team2=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team3=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team4=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+
+|win_VAL=2|draw_VAL=1|loss_VAL=0|gf_VAL=6|ga_VAL=2|status_VAL=C
+|win_KR =2|draw_KR =0|loss_KR =1|gf_KR =10|ga_KR =2
+|win_FRA=1|draw_FRA=1|loss_FRA=1|gf_FRA=6|ga_FRA=3
+|win_VIK=0|draw_VIK=0|loss_VIK=3|gf_VIK=2|ga_VIK=17
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=1–3
+|match_FRA_VAL=0–0
+|match_FRA_VÍK=5–0
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=0–1
+|match_KR_VÍK=7–0
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=5–2
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1934–35 in European football (UEFA)}}
+{{1935–36 in European football (UEFA)}}
+
+{{DEFAULTSORT:1935 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1935 in European association football leagues|Iceland]]
+[[Category:1935 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

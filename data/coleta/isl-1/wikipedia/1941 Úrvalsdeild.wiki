@@ -1,0 +1,84 @@
+{{Infobox football league season
+  | season             = 1941
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1940 Úrvalsdeild|1940]]
+  | next_season = [[1942 Úrvalsdeild|1942]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1941 season.
+==Overview==
+It was contested by 5 teams, and [[Knattspyrnufélag Reykjavíkur|KR]] won the championship. KR's Björgvin Schram was the top scorer with 7 goals.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=VAL|name_VAL=[[Valur men's football|Valur]]
+|team3=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team4=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team5=KA|name_KA=[[Knattspyrnufélag Akureyrar|KA]]
+
+|win_KR =3|draw_KR =1|loss_KR =0|gf_KR =11|ga_KR =5|status_KR =C
+|win_VAL=2|draw_VAL=2|loss_VAL=0|gf_VAL=14|ga_VAL=3
+|win_VIK=1|draw_VIK=1|loss_VIK=2|gf_VIK=5|ga_VIK=5
+|win_FRA=1|draw_FRA=1|loss_FRA=2|gf_FRA=6|ga_FRA=12
+|win_KA=0|draw_KA=1|loss_KA=3|gf_KA=6|ga_KA=17
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=VÍK|team3=VAL|team4=KR|team5=KA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_VÍK=2–0
+|match_FRA_VAL=0–5
+|match_FRA_KR=2–5
+|match_FRA_KA=2–2
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_VAL=0–0
+|match_VÍK_KR=1–2
+|match_VÍK_KA=4–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_VÍK=
+|match_VAL_KR=1–1
+|match_VAL_KA=8–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VÍK=
+|match_KR_VAL=
+|match_KR_KA=3–1
+
+|name_KA=[[Knattspyrnufélag Akureyrar|KA]]
+|match_KA_FRA=
+|match_KA_VÍK=
+|match_KA_VAL=
+|match_KA_KR=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1940–41 in European football (UEFA)}}
+{{1941–42 in European football (UEFA)}}
+
+{{DEFAULTSORT:1941 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1941 in European association football leagues|Iceland]]
+[[Category:1941 in Iceland|Urvalsdeild]]
+
+{{Iceland-footy-competition-stub}}

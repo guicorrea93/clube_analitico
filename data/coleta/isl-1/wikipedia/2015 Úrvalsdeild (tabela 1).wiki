@@ -1,0 +1,63 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.ksi.is/mot/motalisti/urslit-stada/?MotNumer=33503 KSÍ], [https://www.soccerway.com/iceland/besta-deild-karla-2015/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=FH |team2=BRE |team3=KR |team4=STJ |team5=VAL |team6=FJÖ |team7=IA |team8=FYL |team9=VIK |team10=IBV |team11=LEI |team12=KEF
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date above (update parameter)-->
+|update=complete
+|win_BRE=13|draw_BRE=7 |loss_BRE=2 |gf_BRE=34 |ga_BRE=13 <!-- Breiðablik -->
+|win_FH =15|draw_FH =3 |loss_FH =4 |gf_FH =47 |ga_FH =26 <!-- FH -->
+|win_FJÖ=9 |draw_FJÖ=6 |loss_FJÖ=7 |gf_FJÖ=36 |ga_FJÖ=35 <!-- Fjölnir -->
+|win_FYL=7 |draw_FYL=8 |loss_FYL=7 |gf_FYL=26 |ga_FYL=31 <!-- Fylkir -->
+|win_IA =7 |draw_IA =8 |loss_IA =7 |gf_IA =31 |ga_IA =31 <!-- ÍA -->
+|win_IBV=5 |draw_IBV=4 |loss_IBV=13|gf_IBV=26 |ga_IBV=37 <!-- ÍBV -->
+|win_KEF=2 |draw_KEF=4 |loss_KEF=16|gf_KEF=22 |ga_KEF=61 <!-- Keflavík -->
+|win_KR =12|draw_KR =6 |loss_KR =4 |gf_KR =36 |ga_KR =21 <!-- KR -->
+|win_LEI=3 |draw_LEI=6 |loss_LEI=13|gf_LEI=20 |ga_LEI=34 <!-- Leiknir Reykjavík -->
+|win_STJ=9 |draw_STJ=6 |loss_STJ=7 |gf_STJ=32 |ga_STJ=24 <!-- Stjarnan -->
+|win_VAL=9 |draw_VAL=6 |loss_VAL=7 |gf_VAL=38 |ga_VAL=31 <!-- Valur -->
+|win_VIK=5 |draw_VIK=8 |loss_VIK=9 |gf_VIK=32 |ga_VIK=36 <!-- Víkingur Reykjavík -->
+
+<!--Status-->
+|status_FH =C
+|status_LEI=R
+|status_KEF=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BRE=[[Breiðablik UBK|Breiðablik]]
+|name_FH =[[Fimleikafélag Hafnarfjarðar|FH]]
+|name_FJÖ=[[Ungmennafélagið Fjölnir|Fjölnir]]
+|name_FYL=[[Fylkir]]
+|name_IA =[[Íþróttabandalag Akraness|ÍA]]
+|name_IBV=[[Íþróttabandalag Vestmannaeyja|ÍBV]]
+|name_KEF=[[Keflavík Football Club|Keflavík]] 
+|name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|name_LEI=[[Leiknir Reykjavík]] 
+|name_STJ=[[Stjarnan]]
+|name_VAL=[[Valur (club)|Valur]]
+|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored; 4) Head-to-head points; 5) Head-to-head goal difference; 6) Head-to-head goals scored; 7) Head-to-head away goals scored; 8) Play-off (only for deciding champion); 9) Draw.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=10969&view=rules |title=Úrvalsdeild 2015 - Season rules |publisher=Scoresway |access-date=13 July 2015}}</ref>
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL2Q |result2=EL1Q |result3=EL1Q |result5=EL1Qcup |result11=REL |result12=REL
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL2Q=green1 |text_CL2Q=Qualification for the [[2016–17 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2016–17 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_EL1Qcup=blue1  |text_EL1Qcup=Qualification for the [[2016–17 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL=red1    |text_REL=Relegation to [[2016 1. deild karla|1. deild karla]]
+
+<!--Notes-->
+|note_res_EL1Qcup=[[Valur (club)|Valur]] qualified for the [[2016–17 UEFA Europa League#First qualifying round|UEFA Europa League first qualifying round]] by winning the [[2015 Icelandic Cup]].
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Iceland football standings templates]]
+</noinclude>

@@ -1,0 +1,53 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|team1=SLI|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|team2=DRO|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|team3=StP|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|team4=SHM|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|team5=DER|name_DER=[[Derry City F.C.|Derry City]] 
+|team6=COR|name_COR=[[Cork City F.C.|Cork City]]
+|team7=BOH|name_BOH=[[Bohemian F.C.|Bohemians]]
+|team8=SHE|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|team9=UCD|name_UCD=[[University College Dublin A.F.C.|UCD]]
+|team10=BRW|name_BRW=[[Bray Wanderers A.F.C.|Bray Wanderers]]
+|team11=DUN|name_DUN=[[Dundalk F.C.|Dundalk]]
+|team12=MON|name_MON=[[Monaghan United F.C.|Monaghan United]]
+|win_SLI=17|draw_SLI=10|loss_SLI=3|gf_SLI=53|ga_SLI=23|status_SLI=C
+|win_DRO=17|draw_DRO=6|loss_DRO=7|gf_DRO=51|ga_DRO=36
+|win_StP=15|draw_StP=10|loss_StP=5|gf_StP=44|ga_StP=22
+|win_SHM=14|draw_SHM=10|loss_SHM=6|gf_SHM=56|ga_SHM=37
+|win_DER=11|draw_DER=6|loss_DER=13|gf_DER=36|ga_DER=36
+|win_COR=8|draw_COR=12|loss_COR=10|gf_COR=38|ga_COR=36
+|win_BOH=9|draw_BOH=9|loss_BOH=12|gf_BOH=35|ga_BOH=38
+|win_SHE=9|draw_SHE=8|loss_SHE=13|gf_SHE=35|ga_SHE=43
+|win_UCD=8|draw_UCD=7|loss_UCD=15|gf_UCD=32|ga_UCD=48
+|win_BRW=5|draw_BRW=10|loss_BRW=15|gf_BRW=33|ga_BRW=54
+|win_DUN=4|draw_DUN=8|loss_DUN=18|gf_DUN=23|ga_DUN=63|status_DUN=O
+|win_MON=0|draw_MON=0|loss_MON=0|gf_MON=0|ga_MON=0|status_MON=R
+
+|col_CL2Q=green1|text_CL2Q=Qualification for [[2013–14 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|result1=CL2Q
+
+|col_EL1Q=blue2|text_EL1Q=Qualification for [[2013–14 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|result2=EL1Q|result3=EL1Q
+
+|col_EL2Q=blue1|text_EL2Q=Qualification for [[2013–14 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|result5=EL2Q
+|note_res_EL2Q=[[Derry City F.C.|Derry City]] qualified for the [[2013–14 UEFA Europa League#Second qualifying round|UEFA Europa League second qualifying round]] after winning the [[2012 FAI Cup Final]].
+
+|col_RPO=red2|text_RPO=Qualification for [[2012 League of Ireland Premier Division#Promotion/relegation play-off|relegation play-off]]
+|result11=RPO
+
+|col_WIT=red1|text_WIT=Withdrew from league
+|result12=WIT
+|note_res_WIT=[[Monaghan United F.C.|Monaghan United]] withdrew after 14 games. Their record was expunged.
+
+|source=<ref>{{cite web|url=http://www.rsssf.com/tablesi/ier2012.html|title=Ireland 2012|publisher=www.rsssf.com|access-date=8 August 2016}}</ref><ref>{{cite web | url=http://extratime.ie/newsdesk/articles/8322/ | title=Monaghan United withdraw from league | publisher=extratime.ie | access-date=18 June 2012}}</ref>
+|update=complete
+|show_limit=5
+}}<noinclude>
+{{template reflist}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2012 League of Ireland Premier Division|table]]
+[[Category:Templates that generate named references]]
+</noinclude>

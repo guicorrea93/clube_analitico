@@ -1,0 +1,79 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournaments/championship/tournament-table/ Russian Premier Liga], [https://www.soccerway.com/russia/premier-league-2019-2020/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=ZEN |team2=LOK |team3=KRA |team4=CSK |team5=ROS |team6=DYN |team7=SPA |team8=ARS |team9=UFA |team10=RUB |team11=URA |team12=SOC |team13=AKH |team14=TAM |team15=KRS |team16=ORN
+
+<!--Head-to-head-->
+|hth_ARS=Head-to-head points: Arsenal Tula 4, Ufa 1
+|hth_UFA=ARS
+|hth_RUB=Head-to-head points: Rubin Kazan 4, Ural 1
+|hth_URA=RUB
+|hth_AKH=Head-to-head points: Akhmat Grozny 8, Tambov 4, Krylia Sovetov Samara 4. Head-to-head goal difference: Akhmat Grozny +3, Tambov 0, Krylia Sovetov Samara –3
+|hth_TAM=AKH
+|hth_KRS=AKH
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS|result2=CLGS|result3=CLPO |result4=ELGS|result5=EL3Q |result6=EL2Q |result15=REL |result16=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKH=7 |draw_AKH=10|loss_AKH=13|gf_AKH=27|ga_AKH=46<!-- Akhmat Grozny-->
+|win_ARS=11|draw_ARS=5 |loss_ARS=14|gf_ARS=37|ga_ARS=41<!-- Arsenal Tula-->
+|win_CSK=14|draw_CSK=8 |loss_CSK=8 |gf_CSK=43|ga_CSK=29<!-- CSKA Moscow-->
+|win_DYN=11|draw_DYN=8 |loss_DYN=11|gf_DYN=27|ga_DYN=30<!-- Dynamo Moscow-->
+|win_KRA=14|draw_KRA=10|loss_KRA=6 |gf_KRA=49|ga_KRA=30<!-- Krasnodar-->
+|win_KRS=8 |draw_KRS=7 |loss_KRS=15|gf_KRS=33|ga_KRS=40<!-- Krylia Sovetov Samara-->
+|win_LOK=16|draw_LOK=9 |loss_LOK=5 |gf_LOK=41|ga_LOK=29<!-- Lokomotiv Moscow-->
+|win_ORN=7 |draw_ORN=6 |loss_ORN=17|gf_ORN=28|ga_ORN=52<!-- Orenburg-->
+|win_ROS=12|draw_ROS=9 |loss_ROS=9 |gf_ROS=45|ga_ROS=50<!-- Rostov-->
+|win_RUB=8 |draw_RUB=11|loss_RUB=11|gf_RUB=18|ga_RUB=28<!-- Rubin Kazan-->
+|win_SOC=8 |draw_SOC=9 |loss_SOC=13|gf_SOC=40|ga_SOC=39<!-- Sochi-->
+|win_SPA=11|draw_SPA=6 |loss_SPA=13|gf_SPA=35|ga_SPA=33<!-- Spartak Moscow-->
+|win_TAM=9 |draw_TAM=4 |loss_TAM=17|gf_TAM=37|ga_TAM=41<!-- Tambov-->
+|win_UFA=8 |draw_UFA=14|loss_UFA=8 |gf_UFA=22|ga_UFA=24<!-- Ufa-->
+|win_URA=9 |draw_URA=8 |loss_URA=13|gf_URA=36|ga_URA=53<!-- Ural-->
+|win_ZEN=22|draw_ZEN=6 |loss_ZEN=2 |gf_ZEN=65|ga_ZEN=18<!-- Zenit Saint Petersburg-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH=[[FC Akhmat Grozny|Akhmat Grozny]]
+|name_ARS=[[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK=[[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN=[[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KRA=[[FC Krasnodar|Krasnodar]]
+|name_KRS=[[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK=[[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ORN=[[FC Orenburg|Orenburg]]
+|name_ROS=[[FC Rostov|Rostov]]
+|name_RUB=[[FC Rubin Kazan|Rubin Kazan]]
+|name_SOC=[[PFC Sochi|Sochi]]
+|name_SPA=[[FC Spartak Moscow|Spartak Moscow]]
+|name_TAM=[[FC Tambov|Tambov]]
+|name_UFA=[[FC Ufa|Ufa]]
+|name_URA=[[FC Ural Yekaterinburg|Ural]]
+|name_ZEN=[[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Status-->
+|status_text_X=Assured of a Europa League place, but may still qualify for a Champions League spot
+|status_ZEN=C
+|status_KRS=R
+|status_ORN=R
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) Play-off.<ref>{{cite web|url=https://premierliga.ru/netcat_files/86/58/Reglament_ChR_2019_2020.pdf |title=Premier League 2019/2020 - Season rules |publisher=premierliga.ru |access-date=22 July 2019}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2020–21 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CLPO=green2 |text_CLPO={{nowrap|Qualification for the [[2020–21 UEFA Champions League#Play-off round|Champions League play-off round]]}}
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2020–21 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification for the [[2020–21 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EL2Q=blue3  |text_EL2Q={{nowrap|Qualification for the [[2020–21 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]}}
+|col_REL=red1    |text_REL=Relegation to [[2020–21 Russian Football National League|Football National League]]
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2019–20 association football standings in Europe templates|Russia]]
+</noinclude>

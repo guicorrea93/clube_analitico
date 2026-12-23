@@ -1,0 +1,76 @@
+{{Infobox football league season
+  | season             = 1924
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1923 Úrvalsdeild|1923]]
+  | next_season = [[1925 Úrvalsdeild|1925]]
+}}
+
+The '''1924 [[Úrvalsdeild]]''' is a season of top-flight [[Football in Iceland|Icelandic football]].
+
+==Overview==
+It was contested by 4 teams, and [[Knattspyrnufélagið Víkingur|Víkingur]] won the championship.<ref name="rsssf">[https://www.rsssf.org/tablesi/ijshist.html Iceland Final League Tables 1912-1998].</ref>
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team2=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team3=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team4=VAL|name_VAL=[[Valur men's football|Valur]]
+
+|win_VIK=3|draw_VIK=0|loss_VIK=0|gf_VIK=10|ga_VIK=2|status_VIK=C
+|win_FRA=2|draw_FRA=0|loss_FRA=1|gf_FRA=10|ga_FRA=7
+|win_KR =0|draw_KR =1|loss_KR =2|gf_KR =2|ga_KR =4
+|win_VAL=0|draw_VAL=1|loss_VAL=2|gf_VAL=3|ga_VAL=12
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=2–1
+|match_FRA_VAL=7–0
+|match_FRA_VÍK=3–4
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=1–1
+|match_KR_VÍK=0–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=1–3
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+
+|update=complete|source=
+}}
+
+==References==
+{{Reflist}}
+
+{{Úrvalsdeild seasons}}
+{{1923–24 in European football (UEFA)}}
+{{1924–25 in European football (UEFA)}}
+
+{{DEFAULTSORT:1924 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1924 in European association football leagues|Iceland]]
+[[Category:1924 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

@@ -1,0 +1,64 @@
+<noinclude>
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude><onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.soccerway.com/ireland/premier-division-2016/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=DUN |team2=COR |team3=DER |team4=SHM |team5=SLI |team6=BRW |team7=StP |team8=BOH |team9=GAL |team10=FIN |team11=WEX |team12=LON
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL2Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result11=RPO |result12=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=12|draw_BOH=5 |loss_BOH=16|gf_BOH=30|ga_BOH=37<!-- Bohemians -->
+|win_BRW=13|draw_BRW=7 |loss_BRW=13|gf_BRW=39|ga_BRW=40<!-- Bray Wanderers -->
+|win_COR=21|draw_COR=7 |loss_COR=5 |gf_COR=65|ga_COR=23<!-- Cork City -->
+|win_DER=17|draw_DER=11|loss_DER=5 |gf_DER=48|ga_DER=29<!-- Derry City -->
+|win_DUN=25|draw_DUN=2 |loss_DUN=6 |gf_DUN=73|ga_DUN=28<!-- Dundalk -->
+|win_FIN=8 |draw_FIN=8 |loss_FIN=17|gf_FIN=23|ga_FIN=49<!-- Finn Harps -->
+|win_GAL=10|draw_GAL=8 |loss_GAL=15|gf_GAL=44|ga_GAL=54<!-- Galway United -->
+|win_LON=2 |draw_LON=8 |loss_LON=23|gf_LON=25|ga_LON=71<!-- Longford Town -->
+|win_SHM=16|draw_SHM=7 |loss_SHM=10|gf_SHM=46|ga_SHM=34<!-- Shamrock Rovers -->
+|win_SLI=13|draw_SLI=10|loss_SLI=10|gf_SLI=42|ga_SLI=35<!-- Sligo Rovers -->
+|win_StP=13|draw_StP=6 |loss_StP=14|gf_StP=45|ga_StP=41<!-- St Patrick's Athletic -->
+|win_WEX=6 |draw_WEX=5 |loss_WEX=22|gf_WEX=31|ga_WEX=70<!-- Wexford Youths -->
+
+<!--Status-->
+|status_DUN=C
+|status_LON=R
+|status_WEX=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_BRW=[[Bray Wanderers F.C.|Bray Wanderers]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_FIN=[[Finn Harps F.C.|Finn Harps]]
+|name_GAL=[[Galway United F.C.|Galway United]]
+|name_LON=[[Longford Town F.C.|Longford Town]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_WEX=[[Wexford Youths F.C.|Wexford Youths]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web |url=http://www.scoresway.com/?sport=soccer&page=season&id=12317&view=rules |title=PREMIER DIVISION 2016 - Season rules |publisher=Scoresway |access-date=4 April 2016 |archive-url=https://web.archive.org/web/20171028200701/http://www.scoresway.com/?sport=soccer&page=season&id=12317&view=rules |archive-date=28 October 2017 |url-status=dead }}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL2Q=green1 |text_CL2Q=Qualification for [[2017–18 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for [[2017–18 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2016 League of Ireland Premier Division#Promotion/relegation playoffs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2017 League of Ireland First Division|League of Ireland First Division]]
+
+|note_res_EL1Q=[[Cork City F.C.|Cork City]] qualified for the [[2017–18 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning the [[2016 FAI Cup]]. However, since they already qualified for European competition based on their league position, the spot awarded to the cup winners was passed down the league.
+
+}}</onlyinclude><noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2016 League of Ireland Premier Division|table]]
+</noinclude>

@@ -1,0 +1,59 @@
+{{#invoke:Sports table|main|style=WDL
+|source=[http://www.sseairtricityleague.ie/competition/premier-division/id-01UNBI99I0000000VUM100GLVSCQPIVT-G#table SSE Airtricity League], [https://www.soccerway.com/ireland/premier-division-2018/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=DUN |team2=COR |team3=SHM |team4=WAT |team5=STP |team6=BOH |team7=SLI |team8=DER |team9=LIM |team10=BRW
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result5=EL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=13|draw_BOH=9|loss_BOH=14|gf_BOH=52|ga_BOH=45<!-- Bohemians -->
+|win_BRW=5 |draw_BRW=3|loss_BRW=28|gf_BRW=23|ga_BRW=96<!-- Bray Wanderers -->
+|win_COR=24|draw_COR=5|loss_COR=7 |gf_COR=71|ga_COR=27<!-- Cork City -->
+|win_DER=13|draw_DER=3|loss_DER=20|gf_DER=47|ga_DER=70<!-- Derry City -->
+|win_DUN=27|draw_DUN=6|loss_DUN=3 |gf_DUN=85|ga_DUN=20<!-- Dundalk -->
+|win_LIM=7 |draw_LIM=6|loss_LIM=23|gf_LIM=25|ga_LIM=75<!-- Limerick -->
+|win_SHM=18|draw_SHM=8|loss_SHM=10|gf_SHM=57|ga_SHM=27<!-- Shamrock Rovers -->
+|win_SLI=12|draw_SLI=6|loss_SLI=18|gf_SLI=38|ga_SLI=50<!-- Sligo Rovers -->
+|win_STP=15|draw_STP=5|loss_STP=16|gf_STP=51|ga_STP=47<!-- St Patrick's Athletic -->
+|win_WAT=18|draw_WAT=5|loss_WAT=13|gf_WAT=52|ga_WAT=44<!-- Waterford -->
+
+<!--Status-->
+|status_DUN=C
+|status_LIM=R
+|status_BRW=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_BRW=[[Bray Wanderers F.C.|Bray Wanderers]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_LIM=[[Limerick F.C. (1937–2020)|Limerick]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_WAT=[[Waterford F.C.|Waterford]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=13279&view=rules|title=Premier Division 2017 - Season rules|publisher=Scoresway|access-date=15 January 2017}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2019–20 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for [[2019–20 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2018 League of Ireland Premier Division#Promotion/relegation playoff|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2019 League of Ireland First Division|League of Ireland First Division]]
+
+<!--Notes-->
+|note_res_EL1Q=Since the winners of the [[2018 FAI Cup]], Dundalk, qualified for European competition based on their league position, the spot awarded to the Cup winner ([[2019–20 UEFA Europa League#First qualifying round|Europa League first qualifying round]]) would normally pass to the next best-placed team (the fourth-placed team).  However, as Waterford were adjudged by UEFA to have not passed the "three-year rule" as they were reformed in 2016, the spot was passed to the fifth-placed team. 
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2018 League of Ireland Premier Division|table]]
+</noinclude>

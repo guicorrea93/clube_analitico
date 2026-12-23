@@ -1,0 +1,16 @@
+{
+ "slug": "irl-1",
+ "nome": "Campeonato Irlandês",
+ "nome_curto": "Irlandês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "IRL",
+ "pais_nome": "Irlanda",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Irlandês",
+ "menu_painel": "Irlanda · 1ª divisão",
+ "do_painel": "do Campeonato Irlandês",
+ "o_painel": "o Campeonato Irlandês",
+ "observacao": "A liga da República da Irlanda desde 1921/22: a League of Ireland em divisão única (até 1984/85) e a Premier Division (desde 1985/86); de inverno até 2001/02, a temporada curta de transição 2002/03 e de ano civil desde 2003."
+}

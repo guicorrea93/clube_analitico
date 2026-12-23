@@ -1,0 +1,102 @@
+{{Infobox football league season
+  | season             = 1957
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1956 Úrvalsdeild|1956]]
+  | next_season = [[1958 Úrvalsdeild|1958]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1957 season.
+== Overview ==
+It was contested by 6 teams, and [[Íþróttabandalag Akraness|ÍA]] won the championship. ÍA's [[Þórður Þórðarson (footballer born 1930)|Þórður Þórðarson]] was the top scorer with 6 goals.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team2=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+|team4=ÍBH|name_ÍBH=[[Íþróttabandalag Hafnarfjarðar|ÍBH]]
+|team5=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team6=ÍBA|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+
+|win_ÍA =5|draw_ÍA =0|loss_ÍA =0|gf_ÍA =14|ga_ÍA =2|status_ÍA =C
+|win_FRA=3|draw_FRA=1|loss_FRA=1|gf_FRA=7|ga_FRA=3
+|win_VAL=2|draw_VAL=2|loss_VAL=1|gf_VAL=11|ga_VAL=7
+|win_ÍBH=1|draw_ÍBH=1|loss_ÍBH=3|gf_ÍBH=5|ga_ÍBH=9
+|win_KR =0|draw_KR =2|loss_KR =3|gf_KR =3|ga_KR =10
+|win_ÍBA=0|draw_ÍBA=2|loss_ÍBA=3|gf_ÍBA=6|ga_ÍBA=15|status_ÍBA=R
+
+|col_C=green1|text_C=
+|result1=C
+|col_R=red1|text_R=
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=ÍBA|team3=ÍA|team4=ÍBH|team5=KR
+|team6=VAL
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_ÍBA=2–0
+|match_FRA_ÍA=1–2
+|match_FRA_ÍBH=2–0
+|match_FRA_KR=1–0
+|match_FRA_VAL=1–1
+
+|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|match_ÍBA_FRA=
+|match_ÍBA_ÍA=0–3
+|match_ÍBA_ÍBH=2–2
+|match_ÍBA_KR=2–2
+|match_ÍBA_VAL=2–6
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_ÍBA=
+|match_ÍA_ÍBH=1–0
+|match_ÍA_KR=4–0
+|match_ÍA_VAL=4–1
+
+|name_ÍBH=[[Íþróttabandalag Hafnarfjarðar|ÍBH]]
+|match_ÍBH_FRA=
+|match_ÍBH_ÍBA=
+|match_ÍBH_ÍA=
+|match_ÍBH_KR=3–1
+|match_ÍBH_VAL=0–3
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_ÍBA=
+|match_KR_ÍA=
+|match_KR_ÍBH=
+|match_KR_VAL=0–0
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_ÍBA=
+|match_VAL_ÍA=
+|match_VAL_ÍBH=
+|match_VAL_KR=
+
+|update=complete|source=
+}}
+
+== References ==
+{{Úrvalsdeild seasons}}
+{{1956–57 in European football (UEFA)}}
+{{1957–58 in European football (UEFA)}}
+
+{{DEFAULTSORT:1957 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1957 in European association football leagues|Iceland]]
+[[Category:1957 in Icelandic football|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

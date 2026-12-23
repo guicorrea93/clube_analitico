@@ -1,0 +1,77 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://eng.rfpl.org/tournaments/championship/tournament-table Russian Premier League], [https://www.soccerway.com/russia/premier-league-2016-2017/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=SPA |team2=CSK |team3=ZEN |team4=KRA |team5=TER |team6=ROS |team7=UFA |team8=LOK |team9=RUB |team10=AMK |team11=URA |team12=ANZ |team13=ORE |team14=ARS |team15=KRY |team16=TOM
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CL3Q |result3=EL3Q |result4=EL3Q |result8=ELGS |result13=RPO |result14=RPO |result15=REL |result16=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AMK=8 |draw_AMK=11|loss_AMK=11|gf_AMK=25|ga_AMK=29<!-- Amkar Perm -->
+|win_ANZ=7 |draw_ANZ=9 |loss_ANZ=14|gf_ANZ=24|ga_ANZ=38<!-- Anzhi Makhachkala -->
+|win_ARS=7 |draw_ARS=7 |loss_ARS=16|gf_ARS=18|ga_ARS=40<!-- Arsenal Tula -->
+|win_CSK=18|draw_CSK=8 |loss_CSK=4 |gf_CSK=47|ga_CSK=15<!-- CSKA Moscow -->
+|win_KRA=12|draw_KRA=13|loss_KRA=5 |gf_KRA=40|ga_KRA=22<!-- Krasnodar -->
+|win_KRY=6 |draw_KRY=10|loss_KRY=14|gf_KRY=31|ga_KRY=39<!-- Krylia Sovetov Samara -->
+|win_LOK=10|draw_LOK=12|loss_LOK=8 |gf_LOK=39|ga_LOK=27<!-- Lokomotiv Moscow -->
+|win_ORE=7 |draw_ORE=9 |loss_ORE=14|gf_ORE=25|ga_ORE=36<!-- Orenburg -->
+|win_ROS=13|draw_ROS=9 |loss_ROS=8 |gf_ROS=36|ga_ROS=18<!-- Rostov -->
+|win_RUB=10|draw_RUB=8 |loss_RUB=12|gf_RUB=30|ga_RUB=34<!-- Rubin Kazan -->
+|win_SPA=22|draw_SPA=3 |loss_SPA=5 |gf_SPA=46|ga_SPA=27<!-- Spartak Moscow -->
+|win_TER=14|draw_TER=6 |loss_TER=10|gf_TER=38|ga_TER=35<!-- Terek Grozny -->
+|win_TOM=3 |draw_TOM=5 |loss_TOM=22|gf_TOM=17|ga_TOM=64<!-- Tom Tomsk -->
+|win_UFA=12|draw_UFA=7 |loss_UFA=11|gf_UFA=22|ga_UFA=25<!-- Ufa -->
+|win_URA=8 |draw_URA=6 |loss_URA=16|gf_URA=24|ga_URA=44<!-- Ural Sverdlovsk Oblast -->
+|win_ZEN=18|draw_ZEN=7 |loss_ZEN=5 |gf_ZEN=50|ga_ZEN=19<!-- Zenit Saint Petersburg -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_AMK=[[FC Amkar Perm|Amkar Perm]]
+|name_ANZ=[[FC Anzhi Makhachkala|Anzhi Makhachkala]]
+|name_ARS=[[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK=[[PFC CSKA Moscow|CSKA Moscow]]
+|name_KRY=[[FC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_KRA=[[FC Krasnodar|Krasnodar]]
+|name_LOK=[[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ORE=[[FC Orenburg|Orenburg]]
+|name_ROS=[[FC Rostov|Rostov]]
+|name_RUB=[[FC Rubin Kazan|Rubin Kazan]]
+|name_SPA=[[FC Spartak Moscow|Spartak Moscow]]
+|name_TER=[[FC Terek Grozny|Terek Grozny]]
+|name_TOM=[[FC Tom Tomsk|Tom Tomsk]]
+|name_UFA=[[FC Ufa|Ufa]]
+|name_URA=[[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_ZEN=[[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Status-->
+|status_SPA=C
+|status_ARS=O
+|status_ORE=R
+|status_KRY=R
+|status_TOM=R
+
+<!--Head-to-head-->
+|hth_ANZ=Anzhi Makhachkala ahead of Orenburg on head-to-head points; Orenburg–Anzhi Makhachkala 0–0, Anzhi Makhachkala–Orenburg 1–0.
+|hth_ORE=ANZ
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Matches won; 3) Head-to-head points; 4) Head-to-head matches won; 5) Head-to-head goal difference; 6) Head-to-head goals scored; 7) Head-to-head away goals; 8) Goal difference; 9) Goals scored; 10) Away goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=12739&view=rules |title=Premier League 2016/2017 - Season rules |publisher=Scoresway |access-date=16 July 2016}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2017–18 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q=Qualification for the [[2017–18 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2017–18 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification for the [[2017–18 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|note_res_ELGS=[[FC Lokomotiv Moscow|Lokomotiv Moscow]] qualified for the [[2017–18 UEFA Europa League#Group stage|Europa League group stage]] by winning the [[2016–17 Russian Cup]].
+|col_RPO=red2    |text_RPO=Qualification for the [[2016–17 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2017–18 Russian Football National League|Football National League]]
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+</noinclude>

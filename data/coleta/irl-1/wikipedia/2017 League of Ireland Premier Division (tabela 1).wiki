@@ -1,0 +1,65 @@
+<noinclude>
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.sseairtricityleague.ie/competition/premier-division/id-01UNBI99I0000000VUM100GLVSCQPIVT-G#table SSE Airtricity League], [https://www.soccerway.com/ireland/premier-division-2017/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=COR |team2=DUN |team3=SHM |team4=DER |team5=BOH |team6=BRW |team7=LIM |team8=STP |team9=SLI |team10=GAL |team11=FIN |team12=DRO
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result10=REL |result11=REL |result12=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=14|draw_BOH=5 |loss_BOH=14|gf_BOH=36|ga_BOH=40<!-- Bohemians -->
+|win_BRW=13|draw_BRW=7 |loss_BRW=13|gf_BRW=55|ga_BRW=52<!-- Bray Wanderers -->
+|win_COR=24|draw_COR=4 |loss_COR=5 |gf_COR=67|ga_COR=23<!-- Cork City -->
+|win_DER=14|draw_DER=9 |loss_DER=10|gf_DER=49|ga_DER=40<!-- Derry City -->
+|win_DRO=5 |draw_DRO=7 |loss_DRO=21|gf_DRO=22|ga_DRO=65<!-- Drogheda United -->
+|win_DUN=22|draw_DUN=3 |loss_DUN=8 |gf_DUN=72|ga_DUN=24<!-- Dundalk -->
+|win_FIN=9 |draw_FIN=3 |loss_FIN=21|gf_FIN=35|ga_FIN=67<!-- Finn Harps -->
+|win_GAL=7 |draw_GAL=14|loss_GAL=12|gf_GAL=45|ga_GAL=50<!-- Galway United -->
+|win_LIM=10|draw_LIM=10|loss_LIM=13|gf_LIM=41|ga_LIM=51<!-- Limerick -->
+|win_SHM=17|draw_SHM=3 |loss_SHM=13|gf_SHM=49|ga_SHM=41<!-- Shamrock Rovers -->
+|win_SLI=8 |draw_SLI=15|loss_SLI=10|gf_SLI=33|ga_SLI=44<!-- Sligo Rovers -->
+|win_STP=9 |draw_STP=12|loss_STP=12|gf_STP=45|ga_STP=52<!-- St Patrick's Athletic -->
+
+<!--Status-->
+|status_COR=C
+|status_DUN=
+|status_SHM=
+|status_DER=
+|status_GAL=R
+|status_FIN=R
+|status_DRO=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_BRW=[[Bray Wanderers F.C.|Bray Wanderers]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_FIN=[[Finn Harps F.C. |Finn Harps]]
+|name_GAL=[[Galway United F.C.|Galway United]]
+|name_LIM=[[Limerick F.C. (1937–2020)|Limerick]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=13279&view=rules|title=Premier Division 2017 - Season rules|publisher=Scoresway|access-date=15 January 2017}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2018–19 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL=red1    |text_REL=Relegation to [[2018 League of Ireland First Division|League of Ireland First Division]]
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2017 League of Ireland Premier Division|table]]
+</noinclude>

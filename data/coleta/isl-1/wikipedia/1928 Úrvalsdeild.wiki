@@ -1,0 +1,65 @@
+{{Infobox football league season
+  | season             = 1928
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1927 Úrvalsdeild|1927]]
+  | next_season = [[1929 Úrvalsdeild|1929]]
+}}
+
+The '''1928 [[Úrvalsdeild]]''' is a season of top-flight [[Football in Iceland|Icelandic football]].
+==Overview==
+This year only three team entered and yet again, [[Knattspyrnufélag Reykjavíkur|KR]] won the championship.<ref name="rsssf">[https://www.rsssf.org/tablesi/ijshist.html Iceland Final League Tables 1912-1998].</ref>
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=VAL|name_VAL=[[Valur men's football|Valur]]
+|team3=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+
+|win_KR =2|draw_KR =0|loss_KR =0|gf_KR =6|ga_KR =2|status_KR =C
+|win_VAL=1|draw_VAL=0|loss_VAL=1|gf_VAL=4|ga_VAL=4
+|win_VIK=0|draw_VIK=0|loss_VIK=2|gf_VIK=5|ga_VIK=9
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=KR|team2=VAL|team3=VÍK
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_VAL=1–0
+|match_KR_VÍK=5–2
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_KR=
+|match_VAL_VÍK=4–3
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_KR=
+|match_VÍK_VAL=
+
+|update=complete|source=
+}}
+
+==References==
+{{Reflist}}
+
+{{Úrvalsdeild seasons}}
+{{1927–28 in European football (UEFA)}}
+{{1928–29 in European football (UEFA)}}
+
+{{DEFAULTSORT:1928 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1928 in European association football leagues|Iceland]]
+[[Category:1928 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

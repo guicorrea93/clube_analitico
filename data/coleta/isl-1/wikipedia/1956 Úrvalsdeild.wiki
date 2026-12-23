@@ -1,0 +1,102 @@
+{{Infobox football league season
+  | season             = 1956
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1955 Úrvalsdeild|1955]]
+  | next_season = [[1957 Úrvalsdeild|1957]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1956 season.
+== Overview ==
+It was contested by 6 teams, and [[Valur men's football|Valur]] won the championship. [[Knattspyrnufélag Reykjavíkur|KR]]'s Sigurður Bergsson and [[Íþróttabandalag Akraness|ÍA]]'s [[Þórður Þórðarson (footballer born 1930)|Þórður Þórðarson]] were the joint top scorers with 6 goals.
+
+== Final league table ==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=VAL|name_VAL=[[Valur men's football|Valur]]
+|team2=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team3=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team4=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team5=ÍBA|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|team6=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+
+|win_VAL=4|draw_VAL=1|loss_VAL=0|gf_VAL=14|ga_VAL=6|status_VAL=C
+|win_KR =3|draw_KR =2|loss_KR =0|gf_KR =14|ga_KR =8
+|win_ÍA =3|draw_ÍA =1|loss_ÍA =1|gf_ÍA =17|ga_ÍA =6
+|win_FRA=2|draw_FRA=0|loss_FRA=3|gf_FRA=10|ga_FRA=12
+|win_ÍBA=1|draw_ÍBA=0|loss_ÍBA=4|gf_ÍBA=3|ga_ÍBA=13
+|win_VIK=0|draw_VIK=0|loss_VIK=5|gf_VIK=6|ga_VIK=19|status_VIK=R
+
+|col_C=green1|text_C=
+|result1=C
+|col_R=red1|text_R=
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=ÍBA
+|team6=ÍA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=2–3
+|match_FRA_VAL=2–5
+|match_FRA_VÍK=4–2
+|match_FRA_ÍBA=2–0
+|match_FRA_ÍA=0–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=1–1
+|match_KR_VÍK=4–2
+|match_KR_ÍBA=3–0
+|match_KR_ÍA=3–3
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=4–1
+|match_VAL_ÍBA=1–0
+|match_VAL_ÍA=3–2
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_ÍBA=1–3
+|match_VÍK_ÍA=0–4
+
+|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|match_ÍBA_FRA=
+|match_ÍBA_KR=
+|match_ÍBA_VAL=
+|match_ÍBA_VÍK=
+|match_ÍBA_ÍA=0–6
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_KR=
+|match_ÍA_VAL=
+|match_ÍA_VÍK=
+|match_ÍA_ÍBA=
+
+|update=complete|source=
+}}
+
+== References ==
+{{Úrvalsdeild seasons}}
+{{1955–56 in European football (UEFA)}}
+{{1956–57 in European football (UEFA)}}
+
+{{DEFAULTSORT:1956 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1956 in European association football leagues|Iceland]]
+[[Category:1956 in Icelandic sport|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

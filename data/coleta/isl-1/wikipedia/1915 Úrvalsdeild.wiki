@@ -1,0 +1,72 @@
+{{Infobox football league season
+| name = Úrvalsdeild
+| season = 1915
+| champions = [[Knattspyrnufélagið Fram|Fram]] (3rd [[Úrvalsdeild karla (football)|Icelandic title]])
+| relegated = 
+| top_goalscorer = 
+| biggest_home_win = 
+| biggest_away_win = 
+| highest_scoring = 
+| matches = 6
+| goals = 17
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_losing_run = 
+| prev_season = [[1912 Úrvalsdeild|1912]]
+| next_season = [[1916 Úrvalsdeild|1916]]
+}}
+The 1915 season of [[Úrvalsdeild]] was the fourth season of league football in Iceland and the first for three years. [[Knattspyrnufélagið Fram|Fram]] won the championship for a third time in a row.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team2=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+
+|win_FRA=2|draw_FRA=0|loss_FRA=0|gf_FRA=7|ga_FRA=4|status_FRA=C
+|win_KR =1|draw_KR =0|loss_KR =1|gf_KR =9|ga_KR =6
+|win_VAL=0|draw_VAL=0|loss_VAL=2|gf_VAL=1|ga_VAL=7
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=<ref>[https://www.rsssf.org/tablesi/ijshist.html ] RSSSF</ref>
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=5–4
+|match_FRA_VAL=2–0
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=5–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+
+|update=complete|source=
+}}
+
+==References==
+{{reflist}}
+
+{{Úrvalsdeild seasons}}
+{{1914–15 in European football (UEFA)}}
+{{1915–16 in European football (UEFA)}}
+
+{{DEFAULTSORT:1915 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1915 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

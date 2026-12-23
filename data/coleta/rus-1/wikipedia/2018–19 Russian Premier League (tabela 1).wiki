@@ -1,0 +1,84 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournaments/championship/tournament-table/ Russian Premier League], [https://www.soccerway.com/russia/premier-league-2018-2019/results/ Soccerway]
+
+<!--Update team positions here-->
+
+|team1=ZEN |team2=LOK |team3=KRA |team4=CSK |team5=SPA |team6=ARS |team7=ORN |team8=AKH |team9=ROS |team10=URA |team11=RUB |team12=DYN |team13=KRS |team14=UFA |team15=ANZ |team16=YEN
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS|result3=CL3Q |result4=ELGS|result5=EL3Q |result6=EL2Q |result13=RPO|result14=RPO |result15=REL |result16=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=26 May 2019
+|win_AKH=11|draw_AKH=9 |loss_AKH=10|gf_AKH=29|ga_AKH=30<!-- Akhmat Grozny-->
+|win_ANZ=5 |draw_ANZ=6 |loss_ANZ=19|gf_ANZ=13|ga_ANZ=50<!-- Anzhi Makhachkala-->
+|win_ARS=12|draw_ARS=10|loss_ARS=8 |gf_ARS=40|ga_ARS=33<!-- Arsenal Tula-->
+|win_CSK=14|draw_CSK=9 |loss_CSK=7 |gf_CSK=46|ga_CSK=23<!-- CSKA Moscow-->
+|win_DYN=6 |draw_DYN=15|loss_DYN=9 |gf_DYN=28|ga_DYN=28<!-- Dynamo Moscow-->
+|win_KRA=16|draw_KRA=8 |loss_KRA=6 |gf_KRA=55|ga_KRA=23<!-- Krasnodar-->
+|win_KRS=8 |draw_KRS=4 |loss_KRS=18|gf_KRS=25|ga_KRS=46<!-- Krylia Sovetov Samara-->
+|win_LOK=16|draw_LOK=8 |loss_LOK=6 |gf_LOK=45|ga_LOK=28<!-- Lokomotiv Moscow-->
+|win_ORN=12|draw_ORN=7 |loss_ORN=11|gf_ORN=39|ga_ORN=34<!-- Orenburg-->
+|win_ROS=10|draw_ROS=11|loss_ROS=9 |gf_ROS=25|ga_ROS=23<!-- Rostov-->
+|win_RUB=7 |draw_RUB=15|loss_RUB=8 |gf_RUB=24|ga_RUB=30<!-- Rubin Kazan-->
+|win_SPA=14|draw_SPA=7 |loss_SPA=9 |gf_SPA=36|ga_SPA=31<!-- Spartak Moscow-->
+|win_UFA=5 |draw_UFA=11|loss_UFA=14|gf_UFA=24|ga_UFA=34<!-- Ufa-->
+|win_URA=10|draw_URA=8 |loss_URA=12|gf_URA=33|ga_URA=45<!-- Ural Yekaterinburg-->
+|win_YEN=4 |draw_YEN=8 |loss_YEN=18|gf_YEN=24|ga_YEN=55<!-- Yenisey Krasnoyarsk-->
+|win_ZEN=20|draw_ZEN=4 |loss_ZEN=6 |gf_ZEN=57|ga_ZEN=29<!-- Zenit Saint Petersburg-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH=[[FC Akhmat Grozny|Akhmat Grozny]]
+|name_ANZ=[[FC Anzhi Makhachkala|Anzhi Makhachkala]]
+|name_ARS=[[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK=[[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN=[[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KRA=[[FC Krasnodar|Krasnodar]]
+|name_KRS=[[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK=[[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ROS=[[FC Rostov|Rostov]]
+|name_ORN=[[FC Orenburg|Orenburg]]
+|name_RUB=[[FC Rubin Kazan|Rubin Kazan]]
+|name_SPA=[[FC Spartak Moscow|Spartak Moscow]]
+|name_UFA=[[FC Ufa|Ufa]]
+|name_URA=[[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_YEN=[[FC Yenisey Krasnoyarsk|Yenisey Krasnoyarsk]]
+|name_ZEN=[[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Status-->
+|status_ZEN=C
+|status_KRS=O
+|status_UFA=O
+|status_ANZ=R
+|status_YEN=R
+|status_text_O=Play-off winner
+
+<!--Head-to-head-->
+|hth_LOK=Head-to-head away goals: Lokomotiv 1, Krasnodar 0.
+|hth_KRA=LOK
+
+<!--Table settings and rules-->
+|show_limit=5
+<!--|note_ORN=Match of the 16th matchday between Orenburg and Krylya Sovetov was delayed on the reserve date due low temperature conditions. <ref>{{cite web|url= https://premierliga.ru/news/rfpl/news_22851.html |title= Информационное сообщение |publisher=Российская премьер-лига|date=2018-12-01|access-date=2018-12-01}}</ref>
+|note_KRS=ORN-->
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Head-to-head away goals; 7) Matches won; 8) Goal difference; 9) Goals scored; 10) Away goals scored; 11) Play-off.<ref>{{cite web|url=https://premierliga.ru/netcat_files/86/58/Reglament_2018_2019.pdf |title=Premier League 2018/2019 - Season rules |publisher=rfpl.org |access-date=11 November 2018}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2019–20 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q={{nowrap|Qualification for the [[2019–20 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]}}
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2019–20 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification for the [[2019–20 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_EL2Q=blue3  |text_EL2Q={{nowrap|Qualification for the [[2019–20 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]}}
+|col_RPO=red2    |text_RPO=Qualification for the [[2018–19 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2019–20 Russian Football National League|Football National League]]
+|note_res_ELGS=[[FC Lokomotiv Moscow|Lokomotiv Moscow]] won the [[2018–19 Russian Cup]]. As they already qualified for the Champions League, the Europa League group stage spot (originally designated for the Cup winner) goes to the fourth-placed team, third qualifying round spot goes to fifth-placed team and second qualifying round spot goes to sixth-placed team.
+|note_res_EL3Q=ELGS
+|note_res_EL2Q=ELGS
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2018–19 association football standings in Europe templates|Russia]]
+</noinclude>

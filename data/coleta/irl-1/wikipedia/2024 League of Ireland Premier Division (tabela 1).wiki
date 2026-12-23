@@ -1,0 +1,59 @@
+<noinclude>{{main|2024 League of Ireland Premier Division}}</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.sseairtricityleague.ie/ SSE Airtricity League], Soccerway<ref name="Soccerway">{{cite web |title=PREMIER DIVISION |url=https://www.soccerway.com/ireland/premier-division-2024/results/ |website=Soccerway |publisher=Perform Group |access-date=12 February 2024}}</ref>
+
+<!--Update team positions here-->
+|team_order=SHE, SHM, STP, DER, GAL, SLI, WAT, BOH, DRO, DUN
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=ECL2Q |result3=ECL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=10|draw_BOH=12|loss_BOH=14|gf_BOH=39|ga_BOH=43<!-- Bohemians -->
+|win_DER=14|draw_DER=13|loss_DER=9 |gf_DER=48|ga_DER=31<!-- Derry City -->
+|win_DRO=7 |draw_DRO=13|loss_DRO=16|gf_DRO=41|ga_DRO=58<!-- Drogheda United -->
+|win_DUN=5 |draw_DUN=11|loss_DUN=20|gf_DUN=23|ga_DUN=50<!-- Dundalk -->
+|win_GAL=13|draw_GAL=13|loss_GAL=10|gf_GAL=33|ga_GAL=29<!-- Galway United -->
+|win_SHM=17|draw_SHM=10|loss_SHM=9 |gf_SHM=50|ga_SHM=35<!-- Shamrock Rovers -->
+|win_SHE=17|draw_SHE=12|loss_SHE=7 |gf_SHE=40|ga_SHE=27<!-- Shelbourne -->
+|win_SLI=13|draw_SLI=10|loss_SLI=13|gf_SLI=40|ga_SLI=51<!-- Sligo Rovers -->
+|win_STP=17|draw_STP=8 |loss_STP=11|gf_STP=51|ga_STP=37<!-- St Patrick's Athletic -->
+|win_WAT=13|draw_WAT=6 |loss_WAT=17|gf_WAT=43|ga_WAT=47<!-- Waterford -->
+
+<!--Status-->
+|status_SHE=C
+|status_DRO=O
+|status_DUN=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_GAL=[[Galway United F.C.|Galway United]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_WAT=[[Waterford F.C.|Waterford]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref name="Soccerway"/>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2025–26 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_ECL2Q=yellow1 |text_ECL2Q=Qualification for [[2025–26 UEFA Conference League#Second qualifying round|Conference League second qualifying round]]
+|col_ECL1Q=yellow2 |text_ECL1Q=Qualification for [[2025–26 UEFA Conference League#First qualifying round|Conference League first qualifying round]]
+|col_RPO=red2 |text_RPO=Qualification for [[2024 League of Ireland Premier Division#Promotion/relegation play-off|promotion/relegation play-off]]
+|col_REL=red1 |text_REL=Relegation to [[2025 League of Ireland First Division|League of Ireland First Division]]
+
+<!--Qualification notes-->
+|note_res_ECL2Q=RPO
+|note_res_RPO=Drogheda United were expelled from the [[2025–26 UEFA Conference League#Second qualifying round|Conference League second qualifying round]] which they qualified as the [[2024 FAI Cup]] winners, as their owners Trivela Group also own Danish club [[Silkeborg IF|Silkeborg]], who finished seventh in Danish Superliga. Due to the multi-club ownership rule, only Silkeborg could be admitted to the Conference League as they have a higher league position. <ref>{{cite news |title=Drogheda United’s expulsion from Conference League confirmed as court appeal fails |url=https://www.irishtimes.com/sport/soccer/2025/06/16/drogheda-uniteds-expulsion-from-conference-league-confirmed-as-court-appeal-fails/ |access-date=16 June 2025 |work=The Irish Times |date=16 June 2025}}</ref> As no team from Republic of Ireland could replace them because of UEFA licensing issues, the second-placed Shamrock Rovers were moved from the first qualifying round to the second qualifying round along with Dinamo City of Albania, the next highest association cup winners.}}<noinclude>
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2024 League of Ireland Premier Division|table]]
+</noinclude>

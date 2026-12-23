@@ -1,0 +1,76 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournament-table/ Premier Liga]
+
+<!--Update team qualifications here (defined below)-->
+|result13=RPO |result14=RPO |result15=REL |result16=REL
+
+<!--Update team positions here-->
+|team_order = ZEN, CSK, SPA, ROS, AKH, KRA, ORE, LOK, DYN, SOC, URA, KRY, PNN, FAK, KHI, TOR
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKH=15|draw_AKH=5 |loss_AKH=10|gf_AKH=51|ga_AKH=39<!-- Akhmat Grozny-->
+|win_CSK=17|draw_CSK=7 |loss_CSK=6 |gf_CSK=56|ga_CSK=27<!-- CSKA Moscow -->
+|win_DYN=13|draw_DYN=6 |loss_DYN=11|gf_DYN=49|ga_DYN=45<!-- Dynamo Moscow-->
+|win_FAK=6 |draw_FAK=12|loss_FAK=12|gf_FAK=36|ga_FAK=48<!-- Fakel Voronezh-->
+|win_KHI=4 |draw_KHI=6 |loss_KHI=20|gf_KHI=25|ga_KHI=67<!-- Khimki -->
+|win_KRA=13|draw_KRA=9 |loss_KRA=8 |gf_KRA=62|ga_KRA=46<!-- Krasnodar -->
+|win_KRY=8 |draw_KRY=8 |loss_KRY=14|gf_KRY=32|ga_KRY=45<!-- Krylia Sovetov -->
+|win_LOK=13|draw_LOK=6 |loss_LOK=11|gf_LOK=54|ga_LOK=46<!-- Lokomotiv Moscow -->
+|win_ORE=14|draw_ORE=4 |loss_ORE=12|gf_ORE=58|ga_ORE=55<!-- Orenburg -->
+|win_PNN=8 |draw_PNN=6 |loss_PNN=16|gf_PNN=33|ga_PNN=50<!-- Pari Nizhny Novgorod -->
+|win_ROS=15|draw_ROS=8 |loss_ROS=7 |gf_ROS=48|ga_ROS=44<!-- Rostov -->
+|win_SOC=11|draw_SOC=5 |loss_SOC=14|gf_SOC=37|ga_SOC=54<!-- Sochi -->
+|win_SPA=15|draw_SPA=9 |loss_SPA=6 |gf_SPA=60|ga_SPA=38<!-- Spartak Moscow -->
+|win_TOR=3 |draw_TOR=4 |loss_TOR=23|gf_TOR=22|ga_TOR=61<!-- Torpedo Moscow -->
+|win_URA=10|draw_URA=6 |loss_URA=14|gf_URA=33|ga_URA=45<!-- Ural Ekaterinburg -->
+|win_ZEN=21|draw_ZEN=7 |loss_ZEN=2 |gf_ZEN=74|ga_ZEN=20<!-- Zenit Saint Petersburg-->
+
+<!--status-->
+|status_ZEN=C
+|status_PNN=O
+|status_FAK=O
+|status_KHI=R
+|status_TOR=R
+
+<!--Head-to-head-->
+|hth_LOK=Lokomotiv and Dynamo tied on head-to-head criteria. Overall goal difference: Lokomotiv +8, Dynamo +4.
+|hth_DYN=LOK
+|hth_PNN=Head-to-head points: Pari NN 3, Fakel 3. Head-to-head goal difference: Pari NN +1, Fakel -1.
+|hth_FAK=PNN
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH= [[FC Akhmat Grozny|Akhmat Grozny]]
+|name_CSK= [[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN= [[FC Dynamo Moscow|Dynamo Moscow]]
+|name_FAK= [[FC Fakel Voronezh|Fakel Voronezh]]
+|name_KHI= [[FC Khimki|Khimki]]
+|name_KRA= [[FC Krasnodar|Krasnodar]]
+|name_KRY= [[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK= [[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ORE= [[FC Orenburg|Orenburg]]
+|name_PNN= [[FC Pari Nizhny Novgorod|Pari Nizhny Novgorod]]
+|name_ROS= [[FC Rostov|Rostov]]
+|name_SOC= [[PFC Sochi|Sochi]]
+|name_SPA= [[FC Spartak Moscow|Spartak Moscow]]
+|name_TOR= [[FC Torpedo Moscow|Torpedo Moscow]]
+|name_URA= [[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_ZEN= [[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) 2021–22 position (not applicable to final standings); 10) Play-off.
+
+<!--Qualification and relegation column definitions-->
+|status_text_X=Assured of at least Europa League, but may qualify for Champions League
+|status_text_Y=Can at most reach the [[2021–22 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|res_col_header=QR
+|col_RPO=red2    |text_RPO=Qualification for the [[2022–23 Russian Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2023–24 Russian First League|First League]]
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2022–23 association football standings in Europe templates|Russia]]
+</noinclude>

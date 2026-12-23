@@ -1,0 +1,16 @@
+{
+ "slug": "bih-1",
+ "nome": "Campeonato Bósnio",
+ "nome_curto": "Bósnio",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BIH",
+ "pais_nome": "Bósnia e Herzegovina",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Bósnio",
+ "menu_painel": "Bósnia e Herzegovina · 1ª divisão",
+ "do_painel": "do Campeonato Bósnio",
+ "o_painel": "o Campeonato Bósnio",
+ "observacao": "Os títulos nacionais reconhecidos pela federação (N/FSBiH) e pela RSSSF, desde 1994/95: a liga da NSBiH (bosníaca) até 1999/00, com o play-off do título com os clubes croatas em 1997/98 e 1999/00; a Premijer Liga da Federação (bosníacos e croatas) em 2000/01 e 2001/02; e a Premijer Liga nacional, com os clubes da Republika Srpska, desde 2002/03."
+}

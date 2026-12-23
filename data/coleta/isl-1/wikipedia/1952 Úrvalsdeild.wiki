@@ -1,0 +1,85 @@
+{{Infobox football league season
+  | season             = 1952
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1951 Úrvalsdeild|1951]]
+  | next_season = [[1953 Úrvalsdeild|1953]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1952 season.
+
+==Overview==
+It was contested by 5 teams, and [[Knattspyrnufélag Reykjavíkur|KR]] won the championship. [[Íþróttabandalag Akraness|ÍA]]'s [[Ríkharður Jónsson]] was the top scorer with 6 goals.
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team3=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team4=VAL|name_VAL=[[Valur men's football|Valur]]
+|team5=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+
+|win_KR =3|draw_KR =1|loss_KR =0|gf_KR =7|ga_KR =3|status_KR =C
+|win_ÍA =3|draw_ÍA =0|loss_ÍA =1|gf_ÍA =12|ga_ÍA =6
+|win_FRA=2|draw_FRA=0|loss_FRA=2|gf_FRA=8|ga_FRA=9
+|win_VAL=0|draw_VAL=2|loss_VAL=2|gf_VAL=3|ga_VAL=5
+|win_VIK=0|draw_VIK=1|loss_VIK=3|gf_VIK=3|ga_VIK=10
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=ÍA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=2–3
+|match_FRA_VAL=2–1
+|match_FRA_VÍK=1–0
+|match_FRA_ÍA=3–5
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=1–1
+|match_KR_VÍK=2–0
+|match_KR_ÍA=1–0
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=1–1
+|match_VAL_ÍA=0–1
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_ÍA=2–6
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_KR=
+|match_ÍA_VAL=
+|match_ÍA_VÍK=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1951–52 in European football (UEFA)}}
+{{1952–53 in European football (UEFA)}}
+
+{{DEFAULTSORT:1952 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1952 in European association football leagues|Iceland]]
+[[Category:1952 in Icelandic sport|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

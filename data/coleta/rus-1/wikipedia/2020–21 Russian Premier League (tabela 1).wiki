@@ -1,0 +1,81 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournaments/championship/tournament-table/ Premier Liga]
+
+<!--Update team positions here-->
+|team_order = ZEN, SPA, LOK, RUB, SOC, CSK, DYN, KHI, ROS, KRA, AKH, URA, UFA, ARS, ROT, TAM
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CL3Q |result3=ELGS| result4=ECL3Q |result5=ECL2Q |result15=REL |result16=DIS
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKH=11|draw_AKH=7 |loss_AKH=12|gf_AKH=36|ga_AKH=38<!-- Akhmat Grozny-->
+|win_ARS=6 |draw_ARS=5 |loss_ARS=19|gf_ARS=28|ga_ARS=51<!-- Arsenal Tula --> 
+|win_CSK=15|draw_CSK=5 |loss_CSK=10|gf_CSK=51|ga_CSK=33<!-- CSKA Moscow -->
+|win_DYN=15|draw_DYN=5 |loss_DYN=10|gf_DYN=44|ga_DYN=33<!-- Dynamo -->
+|win_KHI=13|draw_KHI=6 |loss_KHI=11|gf_KHI=35|ga_KHI=39<!-- Khimki -->
+|win_KRA=12|draw_KRA=5 |loss_KRA=13|gf_KRA=52|ga_KRA=45<!-- Krasnodar -->
+|win_LOK=17|draw_LOK=5 |loss_LOK=8 |gf_LOK=45|ga_LOK=35<!-- Lokomotiv Moscow --> 
+|win_ROS=13|draw_ROS=4 |loss_ROS=13|gf_ROS=37|ga_ROS=35<!-- Rostov -->
+|win_ROT=5 |draw_ROT=7 |loss_ROT=18|gf_ROT=15|ga_ROT=52<!-- Rotor Volgograd -->  
+|win_RUB=16|draw_RUB=5 |loss_RUB=9 |gf_RUB=42|ga_RUB=33<!-- Rubin Kazan --> 
+|win_SOC=15|draw_SOC=8 |loss_SOC=7 |gf_SOC=49|ga_SOC=33<!-- Sochi --> 
+|win_SPA=17|draw_SPA=6 |loss_SPA=7 |gf_SPA=56|ga_SPA=37<!-- Spartak Moscow --> 
+|win_TAM=3 |draw_TAM=4 |loss_TAM=23|gf_TAM=19|ga_TAM=65<!-- Tambov--> 
+|win_UFA=6 |draw_UFA=7 |loss_UFA=17|gf_UFA=26|ga_UFA=46<!-- Ufa -->
+|win_URA=7 |draw_URA=13|loss_URA=10|gf_URA=26|ga_URA=36<!-- Ural Ekaterinburg -->
+|win_ZEN=19|draw_ZEN=8 |loss_ZEN=3 |gf_ZEN=76|ga_ZEN=26<!-- Zenit Saint Petersburg--> 
+
+<!--status-->
+|status_ZEN=C
+|status_ROT=R
+|status_TAM=D
+
+<!--Head-to-head-->
+|hth_CSK=Head-to-head points: CSKA 3, Dynamo 3. Head-to-head goal difference: CSKA +1, Dynamo -1.
+|hth_DYN=CSK
+|hth_RUB=Head-to-head points: Rubin 3, Sochi 3. Overall matches won: Rubin 16, Sochi 15.
+|hth_SOC=RUB
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH= [[FC Akhmat Grozny|Akhmat Grozny]]
+|name_ARS= [[FC Arsenal Tula|Arsenal Tula]]
+|name_CSK= [[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN= [[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KHI= [[FC Khimki|Khimki]]
+|name_KRA= [[FC Krasnodar|Krasnodar]]
+|name_LOK= [[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ROS= [[FC Rostov|Rostov]]
+|name_ROT= [[FC Rotor Volgograd|Rotor Volgograd]]
+|name_RUB= [[FC Rubin Kazan|Rubin Kazan]]
+|name_SOC= [[PFC Sochi|Sochi]]
+|name_SPA= [[FC Spartak Moscow|Spartak Moscow]]
+|name_TAM= [[FC Tambov|Tambov]]
+|name_UFA= [[FC Ufa|Ufa]]
+|name_URA= [[FC Ural Yekaterinburg|Ural Yekaterinburg]]
+|name_ZEN= [[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) Play-off.
+
+<!--Qualification and relegation column definitions-->
+|status_text_X=Assured of at least Europa League, but may qualify for Champions League
+|status_text_Y=Can at most reach the [[2020–21 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2021–22 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q={{nowrap|Qualification for the [[2021–22 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]}}
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2021–22 UEFA Europa League#Group stage|Europa League group stage]]
+|col_ECL3Q=yellow1  |text_ECL3Q=Qualification for the [[2021–22 UEFA Europa Conference League#Third qualifying round|Europa Conference League third qualifying round]]
+|col_ECL2Q=yellow2  |text_ECL2Q={{nowrap|Qualification for the [[2021–22 UEFA Europa Conference League#Second qualifying round|Europa Conference League second qualifying round]]}}
+|note_res_ELGS=[[FC Lokomotiv Moscow]] qualified for the [[2021–22 UEFA Europa League#Group stage|Europa League group stage]] by winning the [[2020–21 Russian Cup]]. The Europa Conference League spot awarded to the third-placed team is passed to fourth-placed team, and the spot awarded to the fourth-placed team is passed to fifth-placed team. 
+|col_REL=red1    |text_REL=Relegation to [[2021–22 Russian Football National League|Football National League]]
+|col_DIS=black1  |text_DIS=Dissolved after the season
+|note_res_DIS=On 19 May 2021, FC Tambov announced that most of the staff and players were released from their contracts and the club began the process of liquidation.<ref>{{cite web|agency=[[TASS]]|url=https://tass.ru/sport/11416205|title=В "Тамбове" сообщили, что футбольный клуб фактически прекратил существование|date=19 May 2021|language=ru}}</ref>
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2020–21 association football standings in Europe templates|Russia]]
+</noinclude>

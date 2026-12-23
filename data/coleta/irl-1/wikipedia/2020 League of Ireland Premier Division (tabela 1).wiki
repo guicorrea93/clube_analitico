@@ -1,0 +1,57 @@
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.sseairtricityleague.ie/competition/premier-division/id-029BGM7ARO000004VUM100GLVVI8BE0R-G#table SSE Airtricity League], [https://www.soccerway.com/ireland/premier-division-2020/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=SHM |team2=BOH |team3=DUN |team4=SLI |team5=WAT |team6=STP |team7=DER |team8=FHA |team9=SHE |team10=COR
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=ECL1Q |result3=ECL1Q |result4=ECL1Q |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update = complete
+|win_BOH=12|draw_BOH=1 |loss_BOH=5 |gf_BOH=23|ga_BOH=12<!-- Bohemians -->
+|win_COR=2 |draw_COR=5 |loss_COR=11|gf_COR=10|ga_COR=30<!-- Cork City -->
+|win_DER=5 |draw_DER=5 |loss_DER=8 |gf_DER=18|ga_DER=18<!-- Derry City -->
+|win_DUN=7 |draw_DUN=5 |loss_DUN=6 |gf_DUN=25|ga_DUN=23<!-- Dundalk -->
+|win_FHA=5 |draw_FHA=5 |loss_FHA=8 |gf_FHA=15|ga_FHA=24<!-- Finn Harps -->
+|win_STP=5 |draw_STP=6 |loss_STP=7 |gf_STP=14|ga_STP=17<!-- St Patrick's Athletic -->
+|win_SHM=15|draw_SHM=3 |loss_SHM=0 |gf_SHM=44|ga_SHM=7 <!-- Shamrock Rovers -->
+|win_SHE=5 |draw_SHE=4 |loss_SHE=9 |gf_SHE=13|ga_SHE=22<!-- Shelbourne -->
+|win_SLI=8 |draw_SLI=1 |loss_SLI=9 |gf_SLI=19|ga_SLI=23<!-- Sligo Rovers -->
+|win_WAT=7 |draw_WAT=3 |loss_WAT=8 |gf_WAT=17|ga_WAT=22<!-- Waterford -->
+
+|status_SHM=C
+|status_SHE=R
+|status_COR=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_FHA=[[Finn Harps F.C.|Finn Harps]]
+|name_STP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_WAT=[[Waterford F.C.|Waterford]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=https://uk.soccerway.com/national/ireland-republic/premier-league/2020/regular-season/r56312/|title=Premier Division 2020|publisher=Soccerway|access-date=30 January 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for [[2021–22 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_ECL1Q=yellow1  |text_ECL1Q=Qualification for [[2021–22 UEFA Europa Conference League#First qualifying round|Europa Conference League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2020 League of Ireland First Division#Play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[League of Ireland First Division|League of Ireland First Division]]
+
+<!--Notes-->
+|note_res_ECL1Q=Since the winners of the [[2020 FAI Cup]] ([[Dundalk F.C.|Dundalk]]) qualified for European competition based on their league position, the final spot awarded to the Cup winner passed to the next best-placed team, i.e. fourth-placed team. 
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2020 League of Ireland Premier Division|table]]
+</noinclude>

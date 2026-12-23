@@ -940,6 +940,204 @@ MANUAL: dict[str, str | None] = {
         "à frente do Mačva pelos pontos da fase regular: Voždovac 37, Mačva 32",
     "Zemun were ahead of Mačva Šabac and Rad on regular season points: Zemun 35 pts, Mačva 31 pts, Rad 21 pts":
         "à frente do Mačva Šabac e do Rad pelos pontos da fase regular: Zemun 35, Mačva 31, Rad 21",
+    # Iugoslávia (yug-1)
+    "After the season, Croatian and Slovenian clubs left the Yugoslav federation and formed their own leagues. Dinamo Zagreb, "
+    "Hajduk Split, Osijek and Rijeka joined 1992 Prva HNL, while Olimpija joined 1991–92 Slovenian PrvaLiga":
+        "depois da temporada, os clubes croatas e eslovenos deixaram a federação iugoslava: Dinamo Zagreb, Hajduk Split, "
+        "Osijek e Rijeka foram para a Prva HNL de 1992 e o Olimpija para a PrvaLiga eslovena de 1991/92",
+    "After this season, BSK changed their name to OFK Belgrade, in an attempt to appeal to the rising numbers of fans in the "
+    "younger generation": "depois desta temporada, o BSK passou a se chamar OFK Beograd",
+    "Borac Zagreb merged into NK Zagreb at the end of the season": "o Borac Zagreb se fundiu no NK Zagreb no fim da temporada",
+    "Budućnost and RNK Split had the same goal average so they played two play-off matches to decide who will enter the "
+    "relegation play-offs. Budućnost won 4–0": "Budućnost e RNK Split empataram na média de gols e fizeram dois jogos de "
+                                              "desempate pela vaga na barragem de rebaixamento; o Budućnost venceu (4-0)",
+    "Hajduk Split were docked 5 points due to Planinić Affair": "Hajduk Split punido com a perda de 5 pontos (caso Planinić)",
+    "Trešnjevka were docked 5 points due to Planinić Affair": "Trešnjevka punido com a perda de 5 pontos (caso Planinić)",
+    "Željezničar were docked 6 points due to Planinić Affair": "Željezničar punido com a perda de 6 pontos (caso Planinić)",
+    "It is unclear why Hajduk Split was ranked above BSK Beograd, as the results show that BSK had more wins than Hajduk, "
+    "although they were still tied. One argument is that the goal differential determined that, however goal difference "
+    "should only be taken into account if the two teams are equal in wins, draws and losses":
+        "não se sabe por que o Hajduk Split ficou à frente do BSK, empatados em pontos (o BSK tem mais vitórias; o saldo de "
+        "gols é a explicação provável)",
+    "Politika reported that on the second round, SAŠK was suspended for having abandoned the match in the 8th minute of the "
+    "second half when playing against BSK. Because of that, they were suspended for 3 months, however they were allowed to "
+    "play the three matches left because none of them would have influence in the title":
+        "segundo o Politika, o SAŠK abandonou o jogo contra o BSK no 2º tempo e foi suspenso por 3 meses, mas pôde jogar as "
+        "três partidas que faltavam, sem influência no título",
+    "Vardar was invited to the Balkans Cup": "o Vardar foi convidado para a Copa dos Bálcãs",
+    # Rússia (rus-1)
+    "FC Zhemchuzhina Sochi was called FC Zhemchuzhina-Kuban Sochi for part of the season":
+        "chamou-se Zhemchuzhina-Kuban Sochi em parte da temporada",
+    "FC Spartak-Alania Vladikavkaz renamed to FC Alania": "o Spartak-Alania Vladikavkaz passou a se chamar Alania",
+    "FC Torpedo Moscow renamed to FC Torpedo-Luzhniki": "o Torpedo Moscow passou a se chamar Torpedo-Luzhniki",
+    "FC Tekstilshchik Kamyshin renamed to FC Energiya-Tekstilshchik":
+        "o Tekstilshchik Kamyshin passou a se chamar Energiya-Tekstilshchik",
+    "KAMAZ-Chally were docked 6 points for failing to pay a transfer fee":
+        "6 pontos a menos por não pagar uma transferência",
+    "FC Torpedo-Luzhniki Moscow renamed to FC Torpedo": "o Torpedo-Luzhniki passou a se chamar Torpedo",
+    "FC Dynamo-Gazovik Tyumen renamed to FC Tyumen": "o Dynamo-Gazovik Tyumen passou a se chamar Tyumen",
+    "Terek had 6 points deducted for failing to pay transfer fee in time":
+        "6 pontos a menos por não pagar uma transferência no prazo",
+    "Head-to-head: Rostov 1–0 Ural, Ural 1–1 Rostov": "confronto direto: Rostov 1–0 Ural, Ural 1–1 Rostov",
+    "Head-to-head: Anzhi 2–0 Tosno, Tosno 2–2 Anzhi": "confronto direto: Anzhi 2–0 Tosno, Tosno 2–2 Anzhi",
+    "Lokomotiv and Dynamo tied on head-to-head criteria. Overall goal difference: Lokomotiv +8, Dynamo +4":
+        "Lokomotiv e Dynamo empatados no confronto direto; saldo de gols geral: Lokomotiv +8, Dynamo +4",
+    "Dynamo Makhachkala 4–1 Khimki, Khimki 1–1 Dynamo Makhachkala":
+        "confronto direto: Dynamo Makhachkala 4–1 Khimki, Khimki 1–1 Dynamo Makhachkala",
+    "Orenburg was originally relegated, then returned to Russian Premier League on 11 July 2025 to replace Torpedo Moscow "
+    "which was originally promoted and then removed from the league for attempted match-fixing in the previous season":
+        "caiu em campo, mas voltou à Premier Liga em 11/07/2025, no lugar do Torpedo Moscow, que tinha subido e foi excluído "
+        "por tentativa de manipulação de resultados na temporada anterior",
+    # Islândia (isl-1)
+    "Since KR and Fram were tied on points they played a championship playoff, which was won by KR with a score of 8–2":
+        "empatados em pontos, KR e Fram jogaram um desempate pelo título, que o KR venceu por 8-2",
+    "Keflavík won the championship playoff match 4–0 over ÍBV on September 19 at Laugardalsvöllur after both teams finished "
+    "level on points":
+        "o Keflavík venceu o ÍBV por 4-0 no desempate pelo título, em 19 de setembro, no Laugardalsvöllur, depois de os dois "
+        "terminarem empatados em pontos",
+    # Irlanda (irl-1)
+    "Limerick fielded an ineligible player during the match with St James's Gate. The original result – a 3-1 win to "
+    "Limerick – was annulled and the match awarded to St James's Gate":
+        "o Limerick escalou um jogador irregular contra o St James's Gate: o resultado de campo (3-1 para o Limerick) foi "
+        "anulado e o jogo dado ao St James's Gate",
+    "St Patrick's Athletic had 15 points deducted for fielding an ineligible player":
+        "St Patrick's Athletic perdeu 15 pontos por escalar um jogador irregular",
+    "After a protest the points for the drawn game between Cork Hibernians and Limerick were awarded to Cork Hibernians":
+        "depois de um protesto, os pontos do empate entre Cork Hibernians e Limerick foram dados ao Cork Hibernians",
+    "After the Limerick 2-1 Sligo Rovers game, both points were awarded to Sligo Rovers":
+        "depois do Limerick 2-1 Sligo Rovers, os 2 pontos foram dados ao Sligo Rovers",
+    "After the matches Cork Celtic 0-0 Limerick, Drogheda United 0-1 Finn Harps and Thurles Town 0-1 Cork Celtic, the "
+    "league awarded 1 point to Limerick from Cork Celtic, 2 points to Drogheda United from Finn Harps and 2 points to "
+    "Thurles Town from Cork Celtic":
+        "depois dos jogos Cork Celtic 0-0 Limerick, Drogheda United 0-1 Finn Harps e Thurles Town 0-1 Cork Celtic, a liga "
+        "passou 1 ponto do Cork Celtic ao Limerick, 2 pontos do Finn Harps ao Drogheda United e 2 pontos do Cork Celtic ao "
+        "Thurles Town",
+    "Albert Rovers F.C. changed their name to Cork Albert for next season":
+        "o Albert Rovers passou a se chamar Cork Albert na temporada seguinte",
+    "Bohemians were deducted three points for fielding Jason McGuinness while he was suspended":
+        "Bohemians perdeu 3 pontos por escalar Jason McGuinness suspenso",
+    "Bohemians were fined 2 points which were awarded to Fordsons":
+        "Bohemians perdeu 2 pontos, dados ao Fordsons",
+    "Cork Albert changed their club name to Cork Alberts":
+        "o Cork Albert passou a se chamar Cork Alberts",
+    "Cork Alberts changed their club name to Cork United for next season":
+        "o Cork Alberts passou a se chamar Cork United na temporada seguinte",
+    "Cork Celtic were expelled from the league at the end of the season":
+        "Cork Celtic foi expulso da liga no fim da temporada",
+    "Cork City F.C. were docked 3 points for fielding an ineligible player. The club went into liquidation in January "
+    "1996 but were saved from extinction after moving from Bishopstown Stadium to Turners Cross":
+        "Cork City perdeu 3 pontos por escalar um jogador irregular; o clube entrou em liquidação em janeiro de 1996, mas "
+        "sobreviveu ao trocar o Bishopstown Stadium pelo Turners Cross",
+    "Cork City were deducted ten points after going into administration":
+        "Cork City perdeu 10 pontos ao entrar em recuperação judicial",
+    "Cork City were expelled from Premier Division after its holding company was wound up by the High Court":
+        "Cork City foi expulso da Premier Division depois que a holding do clube foi liquidada pela Justiça",
+    "Cork Hibernians resigned from the league at the end of the season":
+        "Cork Hibernians deixou a liga no fim da temporada",
+    "Cork United went bankrupt and were expelled from the league the end of the season":
+        "Cork United faliu e foi expulso da liga no fim da temporada",
+    "Derry City were expelled from Premier Division after accusations of making extra payments to players using "
+    "unofficial secondary contracts":
+        "Derry City foi expulso da Premier Division por pagar os jogadores com contratos paralelos",
+    "Despite losing play-off, Bray Wanderers retained their place in the Premier Division after Cork City and Derry City "
+    "were relegated":
+        "Bray Wanderers perdeu a barragem, mas ficou na Premier Division com a saída do Cork City e do Derry City",
+    "Drogheda F.C. changed their club name to Drogheda United F.C. for next season":
+        "o Drogheda passou a se chamar Drogheda United na temporada seguinte",
+    "Drogheda United were deducted ten points after going into administration":
+        "Drogheda United perdeu 10 pontos ao entrar em recuperação judicial",
+    "Drogheda United were docked 1 point for a player registration irregularity":
+        "Drogheda United perdeu 1 ponto por irregularidade no registro de um jogador",
+    "Drumcondra were taken over by, and merged into, Home Farm and changed their club name to Home Farm Drumcondra for "
+    "next season":
+        "o Drumcondra foi absorvido pelo Home Farm, que passou a se chamar Home Farm Drumcondra na temporada seguinte",
+    "Evergreen United changed their club name to Cork Celtic next season":
+        "o Evergreen United passou a se chamar Cork Celtic na temporada seguinte",
+    "Galway Rovers changed their club name to Galway United for next season":
+        "o Galway Rovers passou a se chamar Galway United na temporada seguinte",
+    "Galway United were originally relegated but subsequently withdrew from the league":
+        "Galway United caiu e depois deixou a liga",
+    "Home Farm Drumcondra changed their club name to Home Farm for next season":
+        "o Home Farm Drumcondra passou a se chamar Home Farm na temporada seguinte",
+    "Limerick United resigned from the league and were replaced by Limerick City for the season":
+        "o Limerick United deixou a liga e foi substituído pelo Limerick City nesta temporada",
+    "Limerick changed their club name to Limerick United for next season":
+        "o Limerick passou a se chamar Limerick United na temporada seguinte",
+    "Longford Town deducted 6 points for failing to meet licensing requirements":
+        "Longford Town perdeu 6 pontos por não cumprir as exigências de licença",
+    "Longford Town had 9 points deducted for fielding Avery John against Cork City, Bohemians and Bray Wanderers but this "
+    "decision was revoked on appeal":
+        "Longford Town perdeu 9 pontos por escalar Avery John contra Cork City, Bohemians e Bray Wanderers, mas a decisão foi "
+        "revogada no recurso",
+    "Shamrock Rovers deducted 8 points for financial irregularities":
+        "Shamrock Rovers perdeu 8 pontos por irregularidades financeiras",
+    "Shelbourne were deducted two points by the League":
+        "Shelbourne perdeu 2 pontos por decisão da liga",
+    "The points for the Athlone Town 1-0 Shelbourne match were awarded to Shelbourne":
+        "os pontos do Athlone Town 1-0 Shelbourne foram dados ao Shelbourne",
+    "Thurles Town resigned from the league at the end of the season":
+        "Thurles Town deixou a liga no fim da temporada",
+    "Transport and Sligo Rovers were not re-elected to the league for next season":
+        "Transport e Sligo Rovers não foram reeleitos para a liga na temporada seguinte",
+    "Waterford United lost promotion/relegation play-off but subsequently replaced Shelbourne for the 2007 season":
+        "Waterford United perdeu a barragem, mas ficou com a vaga do Shelbourne em 2007",
+    "Waterford changed their name to Waterford United for next season":
+        "o Waterford passou a se chamar Waterford United na temporada seguinte",
+    # Armênia (arm-1)
+    "Championship was decided by a decision game (see below)": "título decidido num jogo-desempate",
+    "Executive committee of the Football Federation of Armenia decided to allow Banants to participate in the Premier "
+    "League next season despite the fact that FC Banants took the last place in the tournament and was supposed to leave "
+    "it": "o comitê executivo da federação armênia deixou o Banants na Liga Premier da temporada seguinte, apesar do último "
+          "lugar, que o rebaixaria",
+    "Executive committee of the Football Federation of Armenia decided to allow Shirak to participate in the Premier "
+    "League next season despite the fact that FC Shirak took the last place in the tournament and was supposed to leave "
+    "it": "o comitê executivo da federação armênia deixou o Shirak na Liga Premier da temporada seguinte, apesar do último "
+          "lugar, que o rebaixaria",
+    "Games won: Noah 8, BKMA 7": "vitórias: Noah 8, BKMA 7",
+    "Matches won: Ararat 3, Shirak 2": "vitórias: Ararat 3, Shirak 2",
+    "On 7 May 2025, it was announced that West Armenia were on the verge of expulsion after a no show against "
+    "Ararat-Armenia. On 17 May 2025, they were officially expelled and all games were awarded 3–0 to their opponents":
+        "em 07/05/2025 o West Armenia ficou perto da expulsão, por não ir ao jogo com o Ararat-Armenia; em 17/05/2025 foi "
+        "expulso, e os jogos dele foram dados por 3-0 aos adversários",
+    "Round 19–27 matches involving Lori were all declared 3–0 forfeits in favor of the remaining 8 teams":
+        "os jogos do Lori das rodadas 19 a 27 foram dados por 3-0 aos outros 8 clubes",
+    "Shirak were deducted 12 points on decision of Disciplinary Committee, upheld on May 18, due to match fixing scandal":
+        "12 pontos a menos ao Shirak, por decisão do comitê disciplinar mantida em 18 de maio, por manipulação de resultados",
+    # Letônia (lva-1)
+    "RĪG 2–2 LIE; LIE 2–2 RĪG": "confronto direto: FK Rīga 2-2 Liepājas Metalurgs e Liepājas Metalurgs 2-2 FK Rīga",
+    "Dinaburg were excluded from the league due to match-fixing related to betting which involved Dinaburg's president "
+    "Oļegs Gavrilovs and head coach Tamaz Pertia":
+        "excluído da liga por manipulação de resultados ligada a apostas, com o envolvimento do presidente, Oļegs "
+        "Gavrilovs, e do técnico, Tamaz Pertia",
+    "Skonto FC have had 5 point(s) deducted": "Skonto: 5 pontos a menos",
+    "FC Jūrmala have had 5 point(s) deducted": "Jūrmala: 5 pontos a menos",
+    "Head-to-head record; Ventspils–Jelgava 1–0, Jelgava–Ventspils 4–3, Jelgava–Ventspils 2–0, Ventspils–Jelgava 1–2":
+        "confronto direto: Ventspils 1-0 Jelgava, Jelgava 4-3 Ventspils, Jelgava 2-0 Ventspils, Ventspils 1-2 Jelgava",
+    "On 19 April, Valmiera were deducted three points, with an additional six points and a suspended 25 points deduction "
+    "being issued on 11 October due to licensing regulation breaches":
+        "3 pontos a menos em 19 de abril e mais 6 em 11 de outubro (e 25 com a pena suspensa), por quebra das regras de "
+        "licença",
+    # Bósnia (bih-1)
+    "Slavija awarded 3-0 Borac in week 11, Borac deducted 1 point":
+        "W.O. de 3-0 para o Slavija contra o Borac na 11ª rodada; o Borac perdeu 1 ponto",
+    "Zrinjski Mostar 1 point deducted for leaving the field in Round 23 match against Orašje":
+        "Zrinjski Mostar: 1 ponto a menos por deixar o campo no jogo com o Orašje da 23ª rodada",
+    "Orašje 2W 0D 2L GD+4; Čelik 2W 0D 2L GD–1; Borac 2W 0D 2L GD–3":
+        "confronto direto: Orašje 2 vitórias e 2 derrotas, saldo +4; Čelik 2 e 2, saldo -1; Borac 2 e 2, saldo -3",
+    "Čelik were initially relegated to the Prva Liga FBiH, but were then excluded from the league on 13 July 2020":
+        "Čelik: rebaixado à Prva Liga FBiH e depois excluído dela em 13/07/2020",
+    "Velež were deducted 3 points due to their match against Borac in Round 10 being stopped because of Velež's fans "
+    "invading the pitch":
+        "Velež: 3 pontos a menos porque o jogo com o Borac da 10ª rodada foi interrompido pela invasão de campo da torcida "
+        "do Velež",
+    "Sarajevo were deducted 3 points for having its players leave the pitch in protest of multiple officiating decisions "
+    "during a Bosnian Cup game against Borac":
+        "Sarajevo: 3 pontos a menos porque os jogadores deixaram o campo em protesto contra a arbitragem num jogo da Copa "
+        "da Bósnia com o Borac",
+    "Sloboda were deducted 3 points for its players walking off the pitch in protest against officiating decisions in a "
+    "game against Posušje":
+        "Sloboda: 3 pontos a menos porque os jogadores deixaram o campo em protesto contra a arbitragem no jogo com o "
+        "Posušje",
 }
 
 

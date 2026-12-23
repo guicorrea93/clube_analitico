@@ -1,0 +1,64 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://inform.fai.ie/Statsportal/CompetitionDetails.aspx?compID=14 League of Ireland], [https://web.archive.org/web/20150202185436/http://int.soccerway.com/national/ireland-republic/premier-league/2015/regular-season/r30287/ Soccerway]
+
+<!--Update team positions here-->
+|team1=DUN |team2=COR |team3=SHM |team4=StP |team5=BOH |team6=LON |team7=DER |team8=BRW |team9=SLI |team10=GAL |team11=LIM |team12=DRO
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL2Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result11=RPO |result12=REL
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|update=complete
+|win_BOH=15|draw_BOH=8 |loss_BOH=10|gf_BOH=49 |ga_BOH=42 <!-- Bohemians -->
+|win_BRW=9 |draw_BRW=6 |loss_BRW=18|gf_BRW=27 |ga_BRW=51 <!-- Bray Wanderers -->
+|win_COR=19|draw_COR=10|loss_COR=4 |gf_COR=57 |ga_COR=25 <!-- Cork City -->
+|win_DER=9 |draw_DER=8 |loss_DER=16|gf_DER=32 |ga_DER=42 <!-- Derry City -->
+|win_DRO=7 |draw_DRO=7 |loss_DRO=19|gf_DRO=32 |ga_DRO=62 <!-- Drogheda United -->
+|win_DUN=23|draw_DUN=9 |loss_DUN=1 |gf_DUN=78 |ga_DUN=23 <!-- Dundalk -->
+|win_GAL=9 |draw_GAL=4 |loss_GAL=20|gf_GAL=39 |ga_GAL=61 <!-- Galway United -->
+|win_LIM=7 |draw_LIM=8 |loss_LIM=18|gf_LIM=46 |ga_LIM=73 <!-- Limerick -->
+|win_LON=10 |draw_LON=9|loss_LON=14|gf_LON=41 |ga_LON=53 <!-- Longford Town -->
+|win_SHM=18|draw_SHM=11|loss_SHM=4 |gf_SHM=56 |ga_SHM=27 <!-- Shamrock Rovers -->
+|win_SLI=7 |draw_SLI=10|loss_SLI=16|gf_SLI=39 |ga_SLI=55 <!-- Sligo Rovers -->
+|win_StP=18|draw_StP=4 |loss_StP=11|gf_StP=52 |ga_StP=34 <!-- St Patrick's Athletic -->
+
+<!--Status-->
+|status_DUN=C
+|status_LIM=R
+|status_DRO=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BOH=[[Bohemian F.C.|Bohemians]]
+|name_BRW=[[Bray Wanderers A.F.C.|Bray Wanderers]]
+|name_COR=[[Cork City F.C.|Cork City]]
+|name_DER=[[Derry City F.C.|Derry City]]
+|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|name_DUN=[[Dundalk F.C.|Dundalk]]
+|name_GAL=[[Galway United F.C.|Galway United]]
+|name_LIM=[[Limerick F.C. (1937–2020)|Limerick]]
+|name_LON=[[Longford Town F.C.|Longford Town]]
+|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=11209&view=rules |title=PREMIER DIVISION 2015 - Season rules |publisher=Scoresway |access-date=11 July 2015}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL2Q=green1 |text_CL2Q=Qualification for [[2016–17 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for [[2016–17 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for [[2015 League of Ireland Premier Division#Promotion/relegation playoff|relegation play-off]]
+|col_REL=red1    |text_REL=Relegation to [[2016 League of Ireland First Division|League of Ireland First Division]]
+
+<!--Notes-->
+|note_res_CL2Q=[[Dundalk F.C.|Dundalk]] qualified for the [[2016–17 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning the [[2015 FAI Cup]]. However, since they already qualified for European competition based on their league position, the spot awarded to the cup winners was passed down the league.
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2015 League of Ireland Premier Division|table]]
+</noinclude>

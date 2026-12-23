@@ -1,0 +1,103 @@
+{{Infobox football league season
+  | season             = 1955
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1954 Úrvalsdeild|1954]]
+  | next_season = [[1956 Úrvalsdeild|1956]]
+}}
+
+The '''1955 [[Úrvalsdeild]]''' was the 44th season of league football in Iceland. [[Knattspyrnufélag Reykjavíkur|KR]] won their 15th title.<ref name="rsssf">[https://www.rsssf.org/tablesi/ijshist.html Iceland Final League Tables 1912-1998].</ref> This was the first season that a team got relegated from the division, and Þróttur was the first team to drop down to the 2. deild karla. [[Íþróttabandalag Akraness|ÍA]]'s [[Ríkharður Jónsson]], Þórður Jónsson and [[Þórður Þórðarson (footballer born 1930)|Þórður Þórðarson]] were the joint top scorers with 7 goals.<ref name="topscorer">[https://www.rsssf.org/tablesi/ijstops.html Iceland - Topscorers].</ref>
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+|team4=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team5=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team6=ÞRÓ|name_ÞRÓ=[[Knattspyrnufélagið Þróttur|Þróttur]]
+
+|win_KR =4|draw_KR =1|loss_KR =0|gf_KR =21|ga_KR =3|status_KR =C
+|win_ÍA =4|draw_ÍA =0|loss_ÍA =1|gf_ÍA =23|ga_ÍA =7
+|win_VAL=2|draw_VAL=2|loss_VAL=1|gf_VAL=13|ga_VAL=6
+|win_VIK=2|draw_VIK=0|loss_VIK=3|gf_VIK=9|ga_VIK=20
+|win_FRA=1|draw_FRA=1|loss_FRA=3|gf_FRA=6|ga_FRA=11
+|win_ÞRÓ=0|draw_ÞRÓ=0|loss_ÞRÓ=5|gf_ÞRÓ=2|ga_ÞRÓ=27|status_ÞRÓ=R
+
+|col_C=green1|text_C=
+|result1=C
+|col_R=red1|text_R=
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+{{winners||1955 Úrvalsdeild winners|[[Knattspyrnufélag Reykjavíkur|KR]]|15th}}
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK|team5=ÞRÓ
+|team6=ÍA
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=0–3
+|match_FRA_VAL=0–0
+|match_FRA_VÍK=3–4
+|match_FRA_ÞRÓ=3–1
+|match_FRA_ÍA=0–3
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=1–1
+|match_KR_VÍK=7–0
+|match_KR_ÞRÓ=6–1
+|match_KR_ÍA=4–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=4–0
+|match_VAL_ÞRÓ=6–0
+|match_VAL_ÍA=2–5
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+|match_VÍK_ÞRÓ=4–0
+|match_VÍK_ÍA=1–6
+
+|name_ÞRÓ=[[Knattspyrnufélagið Þróttur|Þróttur]]
+|match_ÞRÓ_FRA=
+|match_ÞRÓ_KR=
+|match_ÞRÓ_VAL=
+|match_ÞRÓ_VÍK=
+|match_ÞRÓ_ÍA=0–8
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_KR=
+|match_ÍA_VAL=
+|match_ÍA_VÍK=
+|match_ÍA_ÞRÓ=
+
+|update=complete|source=
+}}
+
+==References==
+{{Reflist}}
+
+{{Úrvalsdeild seasons}}
+{{1954–55 in European football (UEFA)}}
+{{1955–56 in European football (UEFA)}}
+
+{{DEFAULTSORT:1955 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1955 in European association football leagues|Iceland]]
+[[Category:1955 in Icelandic sport|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

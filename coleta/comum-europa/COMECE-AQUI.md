@@ -239,13 +239,13 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 26 | Eslovênia | **pronta** `svn-1` (22/12) |
    | 27 | Eslováquia | **pronta** `svk-1` (22/12) |
    | 28 | Bulgária | **pronta** `bul-1` (22/12) |
-   | 29 | Sérvia | **pronta** `srb-1` (22/12); depois a Iugoslávia |
-   | 30 | Rússia | depois a URSS |
-   | 31 | Islândia |  |
-   | 32 | Irlanda |  |
-   | 33 | Armênia |  |
-   | 34 | Letônia |  |
-   | 35 | Bósnia |  |
+   | 29 | Sérvia | **pronta** `srb-1` (22/12); a Iugoslávia **pronta** `yug-1` (22/12) |
+   | 30 | Rússia | **pronta** `rus-1` (22/12); depois a URSS |
+   | 31 | Islândia | **pronta** `isl-1` (22/12) |
+   | 32 | Irlanda | **pronta** `irl-1` (22/12) |
+   | 33 | Armênia | **pronta** `arm-1` (22/12) |
+   | 34 | Letônia | **pronta** `lva-1` (22/12) |
+   | 35 | Bósnia | **pronta** `bih-1` (22/12) |
    | 36 | Kosovo |  |
    | 37 | Finlândia |  |
    | 38 | Cazaquistão |  |
@@ -401,8 +401,94 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    da RSSSF da Iugoslávia vêm em ISO-8859-2. O importador veio do da bul-1, sem o mata-mata. Recado no fim de
    `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: a Iugoslávia** (`yug-1`, de 1923 a 1991/92; a Sérvia é a sucessora, como o tch-1 com o cze-1). Pesquisar o
-   escopo e mandar a proposta ao Guilherme antes.
+   **Coleta em paralelo (22/12/2026, pedido do Guilherme):** as 7 ligas abaixo foram feitas ao mesmo tempo, um agente
+   por liga, cada um só nos arquivos da sua liga (o cadastro `clubes_<xx>.py`, a pasta `coleta/<slug>/`, os dados e o
+   relatório). O agente principal juntou os arquivos comuns (notas_wiki.py, documentar.py, este guia e os recados) e
+   refez os testes de carga e as varreduras antes do commit.
+
+   **Iugoslávia (`yug-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são 65 edições,
+   de 1923 a 1991/92: os 62 títulos "tradicionais" da RSSSF, mais o torneio das seleções de 1945, o grupo final sérvio
+   de 1945/46 e o 1991/92. A pesquisa de escopo dizia 64 porque contou o 1945 dentro dos 62. De 1923 a 1986/87, a base é
+   a RSSSF jogo a jogo, lida por `coleta/yug-1/rsssf_yug.py`, que tem dois formatos: o de Terzić, com os autores, até
+   1979/80, e o de Bešir de 1980/81 a 1986/87. Ela é conferida com a matriz e a tabela da Wikipédia em `conferir_matriz`
+   (trava do isr-1). Os nomes curtos das rodadas são resolvidos entre os clubes da fase pela classe `Nomes`. De 1987/88
+   a 1991/92, a base é a matriz da Wikipédia, com as tabelas do joeghist.html (`rsssf_tabelas_finais`) e os pênaltis de
+   1988/89 a 1991/92 (`atribuir_penaltis`). As temporadas com fases seguem a D-02 e a D-74 A. O ogol não tem jogos. Os
+   redirecionamentos dos links estão em `data/coleta/yug-1/wikipedia/_redirecionamentos.json`, e o cadastro em
+   `coleta/comum-europa/clubes_yug.py`, com as chaves do srb, do cro e do svn. As notas novas das tabelas estão no
+   MANUAL do notas_wiki.py. O importador foi escrito do zero (sem o ogol), com as regras do srb-1 e da bul-1. O recado
+   está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Rússia (`rus-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 34 temporadas de
+   1992 a 2025/26 (Top Liga, Top Divisão e Premier Liga). O ano é civil até 2010, 2011/12 durou 18 meses e o
+   outono-primavera vale desde 2012/13. O ogol ("liga-russa") tem todos os jogos desde 1992 e é a base. Em 1992 (dois
+   grupos e depois os grupos finais) a base é a matriz da Wikipédia, com as datas do ogol. As páginas da RSSSF
+   (tablesr/rusAA.html) vêm em UTF-16 e trazem todas as rodadas. O leitor `rodadas_rsssf` dá o voto na conferência, a
+   rodada dos grupos finais de 2011/12 (`RODADA_RSSSF`), a data dos jogos remarcados até 2006 e as notas dos resultados
+   dados fora de campo (`awd_rsssf`). Desde 2024/25 a RSSSF escreve os nomes com diacríticos (PADROES do clubes_rus.py).
+   A ESPN ("rus.1", desde 2007) dá os autores dos gols, os cartões e a hora; a hora do ogol vem no horário de Brasília e
+   é convertida para a de Moscou. O importador veio do da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Islândia (`isl-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 115 títulos de
+   1912 a 2026 (Íslandsmót até 1954, 1. deild de 1955 a 1996, Úrvalsdeild de 1997 a 2021, Besta deild karla desde 2022).
+   O ogol ("liga-islandesa") só tem os jogos de 1955, 1956 e desde 1970 (`OGOL_COM_JOGOS` em edicoes.py). De 1957 a 1969
+   entra a matriz da Wikipédia, com a rodada, a data e o 3º placar das páginas de temporada da RSSSF (`casar_rsssf`, com
+   a troca conjunta, o jogo na outra casa do par e `virar_turno_unico` no turno único até 1958). Até 1954, a matriz sem
+   datas. O leitor da RSSSF é `coleta/isl-1/rsssf_isl.py`: a ijshist.html (tabelas até 1998, desempates, a eliminatória
+   de 1929), as páginas de temporada (rodadas com os autores dos gols, desempates com a 1ª e a 2ª partida) e os formatos
+   de 1996 e 1997. Os casos especiais estão no importador: 1913 e 1914 só com o campeão (`SEM_JOGOS`),
+   `eliminatoria_1929`, `grupos_1953`, 2020 pela média de pontos (critério "ppj", `INTERROMPIDA_COM_QUEDA`), os
+   desempates depois da tabela (`desempates`) e os choques de data do ogol resolvidos pela RSSSF (`resolver_mesmo_dia`).
+   Até 1954 ninguém caiu (`SEM_2A`). As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do
+   da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Irlanda (`irl-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 106 temporadas de
+   1921/22 a 2026, os 106 títulos da RSSSF. São 81 de inverno até 2001/02, a transição 2002/03 como edição própria e 24
+   de ano civil, de 2003 a 2026, com chaves "1921/22" e "2003". O ogol ("liga-rep-irlanda-116") tem os jogos desde
+   1996/97. As edições vão pelo id (`OGOL_ID` em edicoes.py), porque o ogol rotula pelo ano do fim e repete "2003".
+   Antes de 1996/97, a base é a matriz da Wikipédia, conferida com as tabelas finais da RSSSF (ierhist.html, lida por
+   `secao_hist`). As páginas da RSSSF vêm em cp1252. 1981/82 usa pontos por mando (`CASA_FORA`). 1992/93 e 1993/94 são
+   lidos como uma liga só (`SO_A_LIGA`). Os jogos extras pelo título estão em `EXTRA_TITULO`. As correções da matriz
+   estão em `MATRIZ_COPIADA` (1950/51), `PERMUTA_MATRIZ` (1992/93), `TROCA_MATRIZ` e `PONTOS_PASSADOS`. Até 1983/84
+   ninguém cai (liga por eleição). A ESPN só traz os autores dos gols de 2009 a 2016 e de parte de 2021. As notas novas
+   das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da srb-1. Recado no fim de
+   `docs/coleta/pedidos-europa.md`.
+
+   **Armênia (`arm-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 35 edições de
+   1992 a 2025/26, ou seja, os 34 títulos e a primavera de transição de 1995, sem campeão (`SEM_CAMPEAO`). 1992 tem dois
+   campeões (`CO_CAMPEAO`, coluna `co_campeao`). As chaves são "1992" a "1995", "1995/96", "1996/97", "1997" (o outono),
+   "1998" a "2011" e "2012/13" a "2025/26" (`janela` em edicoes.py dá os limites de cada temporada). O ogol
+   ("liga-armenia") só tem os jogos desde 2007, e a página da competição não traz o seletor (o baixador usa a de uma
+   edição). Antes de 2007, a base é a matriz da Wikipédia, com a rodada, a data e o 3º placar das rodadas da RSSSF
+   (`rodadas_rsssf` adaptado às páginas tablesa/armeYY.html; `casar_rsssf`). Os grupos finais de 1992 e 2005 levam só o
+   confronto direto (`LEVA_SO_DO_GRUPO`, `ULTIMA_FASE`). Os anulados do ogol ("ANU" e "DA") passam por `anulados_rsssf`
+   e `WO_DA`. O importador veio do da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Letônia (`lva-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 54 edições dos
+   títulos da Letônia independente na lista da RSSSF: o campeonato letão de 1922 a 1926, a Virslīga de 1927 a 1939/40 e
+   o campeonato de 1991 a 2026. As chaves das temporadas são "1922" ou "1937/38". Antes da guerra só há as tabelas
+   finais (`montar_antigas`). A classificação de 1922 a 1926 é a do grupo de Riga; o jogo ou o torneio final com a
+   província fica numa fase à parte, como no D-72. 1991 sai das matrizes da RSSSF (`montar_1991`). De 1992 a 2004 a base
+   é a matriz da Wikipédia, com as rodadas da RSSSF de 1996 em diante (`rodadas_rsssf` lê também o formato de 1996). A
+   base é o ogol ("liga-leta") desde 2005. Em 2008 entram a matriz e a RSSSF, porque o ogol só tem a 1ª fase. De 2005 a
+   2007 a rodada vem da RSSSF. O ogol usa o mesmo código para dois clubes em alguns casos, e o cadastro trata isso por
+   temporada (`OGOL_TEMPORADA` em clubes_lva.py). A RSSSF muda os nomes curtos por temporada (`RSSSF_NOMES`). A página
+   da competição no ogol pode vir trocada, e o baixar.py confere as 35 edições. As notas novas das tabelas estão no
+   MANUAL do notas_wiki.py. O importador veio do da srb-1. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Bósnia (`bih-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 32 títulos de
+   1994/95 a 2025/26: a liga da NSBiH, a Premijer Liga da Federação em 2000/01 e 2001/02 e a nacional desde 2002/03. O
+   ogol ("liga-bosnia") só tem os jogos desde 2002/03 (`OGOL_DESDE`). Antes, a base é a matriz da Wikipédia, com a
+   rodada, a data e o 3º placar das rodadas da RSSSF (`casar_rsssf`). `rodadas_rsssf` foi reescrito para as três formas
+   de linha das páginas bosníacas, e o trecho da liga fica em `RS_TRECHO`. 1994/95 (grupos, rodada preliminar e grupo
+   final) sai dos quadros de resultados da Wikipédia (`montar_1995`, `quadros`). O play-off do título com os croatas em
+   1997/98 e 1999/00 sai das fichas e dos quadros (`montar_playoff`, `fichas`), com autores dos gols, estádio, público e
+   árbitro. Os artilheiros vêm da ficha e da tabela "Top goalscorers" dos artigos (`artilheiros_wiki`). As páginas da
+   RSSSF vêm em UTF-8 ou windows-1250. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do
+   da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: o Kosovo** (rank 36; a URSS, antes da Rússia, também falta). Pesquisar o escopo e mandar a proposta ao
+   Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

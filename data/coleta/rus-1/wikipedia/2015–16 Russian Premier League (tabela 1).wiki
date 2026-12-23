@@ -1,0 +1,74 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://rfpl.org/tournaments/championship/tournament-table/ Russian Premier League], [https://www.soccerway.com/russia/premier-league-2015-2016/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=CSK |team2=ROS |team3=ZEN |team4=KRA |team5=SPA |team6=LOK |team7=TER |team8=URA |team9=KRY |team10=RUB |team11=AMK |team12=UFA |team13=ANZ |team14=KUB |team15=DYN |team16=MOR
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CL3Q |result3=ELGS |result4=EL3Q |result5=EL3Q |result13=RPO |result14=RPO |result15=REL |result16=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AMK=7 |draw_AMK=10|loss_AMK=13|gf_AMK=22|ga_AMK=33<!-- Amkar Perm -->
+|win_ANZ=6 |draw_ANZ=8 |loss_ANZ=16|gf_ANZ=28|ga_ANZ=50<!-- Anzhi Makhachkala -->
+|win_CSK=20|draw_CSK=5 |loss_CSK=5 |gf_CSK=51|ga_CSK=25<!-- CSKA Moscow -->
+|win_DYN=5 |draw_DYN=10|loss_DYN=15|gf_DYN=25|ga_DYN=47<!-- Dynamo Moscow -->
+|win_KRA=16|draw_KRA=8 |loss_KRA=6 |gf_KRA=54|ga_KRA=25<!-- Krasnodar -->
+|win_KRY=9 |draw_KRY=8 |loss_KRY=13|gf_KRY=19|ga_KRY=31<!-- Krylia Sovetov Samara -->
+|win_KUB=5 |draw_KUB=11|loss_KUB=14|gf_KUB=34|ga_KUB=44<!-- Kuban Krasnodar -->
+|win_LOK=14|draw_LOK=8 |loss_LOK=8 |gf_LOK=43|ga_LOK=33<!-- Lokomotiv Moscow -->
+|win_MOR=4 |draw_MOR=12|loss_MOR=14|gf_MOR=30|ga_MOR=50<!-- Mordovia Saransk -->
+|win_ROS=19|draw_ROS=6 |loss_ROS=5 |gf_ROS=41|ga_ROS=20<!-- Rostov -->
+|win_RUB=9 |draw_RUB=6 |loss_RUB=15|gf_RUB=33|ga_RUB=39<!-- Rubin Kazan -->
+|win_SPA=15|draw_SPA=5 |loss_SPA=10|gf_SPA=48|ga_SPA=39<!-- Spartak Moscow -->
+|win_TER=11|draw_TER=11|loss_TER=8 |gf_TER=35|ga_TER=30<!-- Terek Grozny -->
+|win_UFA=6 |draw_UFA=9 |loss_UFA=15|gf_UFA=25|ga_UFA=44<!-- Ufa -->
+|win_URA=10|draw_URA=9 |loss_URA=11|gf_URA=39|ga_URA=46<!-- Ural Sverdlovsk Oblast -->
+|win_ZEN=17|draw_ZEN=8 |loss_ZEN=5 |gf_ZEN=61|ga_ZEN=32<!-- Zenit Saint Petersburg -->
+
+<!--Status-->
+|status_CSK=C
+|status_ANZ=O
+|status_KUB=R
+|status_DYN=R
+|status_MOR=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_AMK=[[FC Amkar Perm|Amkar Perm]]
+|name_ANZ=[[FC Anzhi Makhachkala|Anzhi Makhachkala]]
+|name_CSK=[[PFC CSKA Moscow|CSKA Moscow]]
+|name_DYN=[[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KRA=[[FC Krasnodar|Krasnodar]]
+|name_KRY=[[FC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_KUB=[[FC Kuban Krasnodar|Kuban Krasnodar]]
+|name_LOK=[[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_MOR=[[FC Mordovia Saransk|Mordovia Saransk]]
+|name_ROS=[[FC Rostov|Rostov]]
+|name_RUB=[[FC Rubin Kazan|Rubin Kazan]]
+|name_SPA=[[FC Spartak Moscow|Spartak Moscow]]
+|name_TER=[[FC Terek Grozny|Terek Grozny]]
+|name_UFA=[[FC Ufa|Ufa]]
+|name_URA=[[FC Ural Sverdlovsk Oblast|Ural Sverdlovsk Oblast]]
+|name_ZEN=[[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Matches won; 3) Head-to-head points; 4) Head-to-head matches won; 5) Head-to-head goal difference; 6) Head-to-head goals scored; 7) Head-to-head away goals; 8) Goal difference; 9) Goals scored; 10) Away goals scored.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=11670&view=rules |title=Premier League 2015/2016 - Season rules |publisher=Scoresway |access-date=16 July 2015}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2016–17 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q=Qualification for the [[2016–17 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2016–17 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification for the [[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification for the [[2015–16 Russian Premier League#Relegation play-offs|Relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2016–17 Russian Football National League|Football National League]]
+
+|note_res_ELGS=[[FC Zenit Saint Petersburg|Zenit Saint Petersburg]] qualified for the [[2016–17 UEFA Europa League#Group stage|Europa League group stage]] by winning the [[2015–16 Russian Cup]].
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+</noinclude>

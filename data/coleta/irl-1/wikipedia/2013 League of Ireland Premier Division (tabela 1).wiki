@@ -1,0 +1,49 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|team1=StP|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|team2=DUN|name_DUN=[[Dundalk F.C.|Dundalk]]
+|team3=SLI|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|team4=DER|name_DER=[[Derry City F.C.|Derry City]]
+|team5=SHM|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|team6=COR|name_COR=[[Cork City F.C.|Cork City]]
+|team7=LIM|name_LIM=[[Limerick F.C. (1937–2020)|Limerick]]
+|team8=DRO|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|team9=UCD|name_UCD=[[University College Dublin A.F.C.|UCD]]
+|team10=BOH|name_BOH=[[Bohemian F.C.|Bohemians]]
+|team11=BRW|name_BRW=[[Bray Wanderers A.F.C.|Bray Wanderers]]
+|team12=SHE|name_SHE=[[Shelbourne F.C.|Shelbourne]]
+|win_StP=21|draw_StP=8|loss_StP=4|gf_StP=56|ga_StP=20|status_StP=C
+|win_DUN=21|draw_DUN=5|loss_DUN=7|gf_DUN=55|ga_DUN=30
+|win_SLI=19|draw_SLI=9|loss_SLI=5|gf_SLI=53|ga_SLI=22
+|win_DER=17|draw_DER=5|loss_DER=11|gf_DER=57|ga_DER=39
+|win_SHM=13|draw_SHM=13|loss_SHM=7|gf_SHM=43|ga_SHM=28
+|win_COR=13|draw_COR=7|loss_COR=13|gf_COR=47|ga_COR=50
+|win_LIM=11|draw_LIM=9|loss_LIM=13|gf_LIM=38|ga_LIM=46
+|win_DRO=8|draw_DRO=14|loss_DRO=11|gf_DRO=44|ga_DRO=46
+|win_UCD=8|draw_UCD=6|loss_UCD=19|gf_UCD=45|ga_UCD=73
+|win_BOH=7|draw_BOH=8|loss_BOH=18|gf_BOH=27|ga_BOH=47
+|win_BRW=7|draw_BRW=6|loss_BRW=20|gf_BRW=33|ga_BRW=66|status_BRW=O
+|win_SHE=5|draw_SHE=6|loss_SHE=22|gf_SHE=25|ga_SHE=56|status_SHE=R
+
+|col_CL2Q=green1|text_CL2Q=Qualification for [[2014–15 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|result1=CL2Q
+
+|col_EL1Q=blue1|text_EL1Q=Qualification for [[2014–15 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|result2=EL1Q|result3=EL1Q|result4=EL1Q
+
+|col_RPO=red2|text_RPO=Qualification for [[2013 League of Ireland Premier Division#Promotion/relegation play-off|relegation play-off]]
+|result11=RPO
+
+|col_REL=red1|text_REL=Relegation for [[2014 League of Ireland First Division|League of Ireland First Division]]
+|result12=REL
+
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source=<ref>{{cite web|url=http://www.rsssf.com/tablesi/ier2013.html|title=Ireland 2013|publisher=www.rsssf.com|access-date=9 August 2016}}</ref> 
+|show_limit=5
+
+}}<noinclude>
+{{template reflist}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2013 League of Ireland Premier Division|table]]
+</noinclude>

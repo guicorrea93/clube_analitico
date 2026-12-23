@@ -1,0 +1,105 @@
+{{Infobox football league season
+  | season             = 1961
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1960 Úrvalsdeild|1960]]
+  | next_season = [[1962 Úrvalsdeild|1962]]
+}}
+
+Statistics of the 1961 season of [[Úrvalsdeild karla (football)|Úrvalsdeild]], the top level men's football league in Iceland. 
+
+==Overview==
+It was contested by 6 teams, and [[Knattspyrnufélag Reykjavíkur|KR]] won the championship.<ref>{{Cite web |title=Iceland Final League Tables 1912-1998 |url=https://www.rsssf.org/tablesi/ijshist.html |access-date=2022-09-09 |website=[[RSSSF]]}}</ref> KR's [[Þór Beck|Þórólfur Beck]] was the top scorer with 16 goals.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+|team4=ÍBA|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|team5=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team6=ÍBH|name_ÍBH=[[Íþróttabandalag Hafnarfjarðar|ÍBH]]
+
+|win_KR =8|draw_KR =1|loss_KR =1|gf_KR =35|ga_KR =11|status_KR =C
+|win_ÍA =7|draw_ÍA =1|loss_ÍA =2|gf_ÍA =18|ga_ÍA =12
+|win_VAL=5|draw_VAL=2|loss_VAL=3|gf_VAL=18|ga_VAL=13
+|win_ÍBA=4|draw_ÍBA=1|loss_ÍBA=5|gf_ÍBA=23|ga_ÍBA=23
+|win_FRA=2|draw_FRA=2|loss_FRA=6|gf_FRA=11|ga_FRA=17
+|win_ÍBH=0|draw_ÍBH=1|loss_ÍBH=9|gf_ÍBH=6|ga_ÍBH=35|status_ÍBH=R
+
+|col_C=green1|text_C=
+|result1=C
+|col_R=red1|text_R=
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+Each team played every opponent once home and away for a total of 10 matches.
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=FRA|team2=ÍA|team3=ÍBA|team4=ÍBH|team5=KR
+|team6=VAL
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=2–0
+|match_ÍA_ÍBA=4–1
+|match_ÍA_ÍBH=1–1
+|match_ÍA_KR=3–1
+|match_ÍA_VAL=1–0
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_ÍA=1–2
+|match_FRA_ÍBA=1–6
+|match_FRA_ÍBH=3–0
+|match_FRA_KR=0–2
+|match_FRA_VAL=1–1
+
+|name_ÍBA=[[ÍB Akureyri|ÍBA]]
+|match_ÍBA_ÍA=0–1
+|match_ÍBA_FRA=2–1
+|match_ÍBA_ÍBH=6–1
+|match_ÍBA_KR=0–5
+|match_ÍBA_VAL=0–1
+
+|name_ÍBH=[[Íþróttabandalag Hafnarfjarðar|ÍBH]]
+|match_ÍBH_ÍA=0–2
+|match_ÍBH_FRA=1–4
+|match_ÍBH_ÍBA=1–3
+|match_ÍBH_KR=1–2
+|match_ÍBH_VAL=0–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_ÍA=4–0
+|match_KR_FRA=0–0
+|match_KR_ÍBA=6–3
+|match_KR_ÍBH=7–0
+|match_KR_VAL=5–2
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_ÍA=3–1
+|match_VAL_FRA=1–0
+|match_VAL_ÍBA=2–2
+|match_VAL_ÍBH=4–0
+|match_VAL_KR=2–3
+
+|update=complete|source=
+}}
+
+==References==
+{{Reflist}}{{Úrvalsdeild seasons}}
+{{1960–61 in European football (UEFA)}}
+{{1961–62 in European football (UEFA)}}
+
+{{DEFAULTSORT:1961 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1961 in European association football leagues|Iceland]]
+[[Category:1961 in Icelandic football]]
+
+
+{{Iceland-footy-competition-stub}}

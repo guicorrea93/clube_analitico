@@ -1,0 +1,73 @@
+{{Infobox football league season
+  | season             = 1931
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1930 Úrvalsdeild|1930]]
+  | next_season = [[1932 Úrvalsdeild|1932]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1931 season.
+==Overview==
+Four teams participated in the 20th season of Icelandic league football. [[Knattspyrnufélag Reykjavíkur|KR]] won the championship for the 7th time.
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=VAL|name_VAL=[[Valur men's football|Valur]]
+|team3=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team4=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+
+|win_KR =3|draw_KR =0|loss_KR =0|gf_KR =13|ga_KR =1|status_KR =C
+|win_VAL=2|draw_VAL=0|loss_VAL=1|gf_VAL=6|ga_VAL=3
+|win_VIK=1|draw_VIK=0|loss_VIK=2|gf_VIK=4|ga_VIK=11
+|win_FRA=0|draw_FRA=0|loss_FRA=3|gf_FRA=3|ga_FRA=11
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=1–5
+|match_FRA_VAL=1–2
+|match_FRA_VÍK=1–4
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=2–0
+|match_KR_VÍK=6–0
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=4–0
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1930–31 in European football (UEFA)}}
+{{1931–32 in European football (UEFA)}}
+
+{{DEFAULTSORT:1931 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1931 in European association football leagues|Iceland]]
+[[Category:1931 in Iceland|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

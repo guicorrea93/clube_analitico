@@ -1,0 +1,64 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.ksi.is/mot/motalisti/urslit-stada/?MotNumer=36622 KSÍ] {{in lang|is}}, [https://www.soccerway.com/iceland/besta-deild-karla-2017/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=VAL |team2=STJ |team3=FH |team4=KR |team5=GRI |team6=BRE |team7=KA |team8=VIR |team9=IBV |team10=FJO |team11=VOL |team12=IA
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date above (update parameter)-->
+|update= complete
+|win_BRE=9 |draw_BRE=3 |loss_BRE=10|gf_BRE=34 |ga_BRE=35 <!-- Breiðablik -->
+|win_FH =9 |draw_FH =8 |loss_FH =5 |gf_FH =33 |ga_FH =25 <!-- FH -->
+|win_FJO=6 |draw_FJO=7 |loss_FJO=9 |gf_FJO=32 |ga_FJO=40 <!-- Fjölnir -->
+|win_GRI=9 |draw_GRI=4 |loss_GRI=9 |gf_GRI=31 |ga_GRI=39 <!-- Grindavík -->
+|win_IA =3 |draw_IA =8 |loss_IA =11|gf_IA =28 |ga_IA =41 <!-- ÍA -->
+|win_IBV=7 |draw_IBV=4 |loss_IBV=11|gf_IBV=32 |ga_IBV=38 <!-- ÍBV -->
+|win_KA =7 |draw_KA =8 |loss_KA =7 |gf_KA =37 |ga_KA =31 <!-- KA -->
+|win_KR =8 |draw_KR =7 |loss_KR =7 |gf_KR =31 |ga_KR =29 <!-- KR -->
+|win_STJ=10|draw_STJ=8 |loss_STJ=4 |gf_STJ=46 |ga_STJ=25 <!-- Stjarnan -->
+|win_VAL=15|draw_VAL=5 |loss_VAL=2 |gf_VAL=43 |ga_VAL=20 <!-- Valur -->
+|win_VOL=6 |draw_VOL=4 |loss_VOL=12|gf_VOL=24 |ga_VOL=44 <!-- Víkingur Ó. -->
+|win_VIR=7 |draw_VIR=6 |loss_VIR=9 |gf_VIR=32 |ga_VIR=36 <!-- Víkingur R. -->
+
+<!--Status-->
+|status_VAL=C
+|status_VOL=R
+|status_IA=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_BRE=[[Breiðablik UBK|Breiðablik]]
+|name_FH =[[Fimleikafélag Hafnarfjarðar|FH]]
+|name_FJO=[[Ungmennafélagið Fjölnir|Fjölnir]]
+|name_GRI=[[Knattspyrnudeild UMFG|Grindavík]]
+|name_IA =[[Íþróttabandalag Akraness|ÍA]]
+|name_IBV=[[Íþróttabandalag Vestmannaeyja|ÍBV]]
+|name_KA =[[Knattspyrnufélag Akureyrar|KA]]
+|name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|name_STJ=[[Stjarnan men's football|Stjarnan]]
+|name_VAL=[[Valur (club)|Valur]]
+|name_VOL=[[Ungmennafélagið Víkingur|Víkingur Ó.]]
+|name_VIR=[[Knattspyrnufélagið Víkingur|Víkingur R.]]
+
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored; 4) Head-to-head points; 5) Head-to-head goal difference; 6) Head-to-head goals scored; 7) Head-to-head away goals scored; 8) Play-off (only for deciding champion); 9) Draw.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=competition&id=31&view=rules|title=Úrvalsdeild 2017 - Season rules|publisher=Scoresway|access-date=20 February 2017}}</ref>
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result9=EL1Qcup |result11=REL |result12=REL
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for the [[2018–19 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_EL1Qcup=blue1  |text_EL1Qcup=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL=red1    |text_REL=Relegation to [[2018 1. deild karla|1. deild karla]]
+
+<!--Notes-->
+|note_res_EL1Qcup=[[Íþróttabandalag Vestmannaeyja|ÍBV]] qualified for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning the [[2017 Icelandic Cup]].
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Iceland football standings templates]]
+</noinclude>

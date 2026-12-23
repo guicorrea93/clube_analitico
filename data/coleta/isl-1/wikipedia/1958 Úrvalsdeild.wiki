@@ -1,0 +1,101 @@
+{{Infobox football league season
+  | season             = 1958
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1957 Úrvalsdeild|1957]]
+  | next_season = [[1959 Úrvalsdeild|1959]]
+}}
+
+Statistics of [[Úrvalsdeild]] in the 1958 season.
+==Overview==
+It was contested by 6 teams, and [[Íþróttabandalag Akraness|ÍA]] won the championship. ÍA's [[Þórður Þórðarson (footballer born 1930)|Þórður Þórðarson]] was the top scorer with 10 goals, the first time a player reached double digits in the Úrvalsdeild. This was the final season where single round would decide the championship
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=ÍA |name_ÍA =[[Íþróttabandalag Akraness|ÍA]]
+|team2=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+|team4=KEF|name_KEF=[[Knattspyrnudeild Keflavík|Keflavík]]
+|team5=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|team6=ÍBH|name_ÍBH=[[Íþróttabandalag Hafnarfjarðar|ÍBH]]
+
+|win_ÍA =4|draw_ÍA =1|loss_ÍA =0|gf_ÍA =23|ga_ÍA =9|status_ÍA =C
+|win_KR =3|draw_KR =2|loss_KR =0|gf_KR =12|ga_KR =3
+|win_VAL=3|draw_VAL=0|loss_VAL=2|gf_VAL=10|ga_VAL=12
+|win_KEF=0|draw_KEF=3|loss_KEF=2|gf_KEF=6|ga_KEF=11
+|win_FRA=0|draw_FRA=2|loss_FRA=3|gf_FRA=8|ga_FRA=12
+|win_ÍBH=0|draw_ÍBH=2|loss_ÍBH=3|gf_ÍBH=7|ga_ÍBH=19|status_ÍBH=R
+
+|col_C=green1|text_C=
+|result1=C
+|col_R=red1|text_R=
+|result6=R
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=ÍBH|team3=ÍA|team4=ÍBK|team5=KR
+|team6=VAL
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_ÍBH=2–2
+|match_FRA_ÍA=4–6
+|match_FRA_ÍBK=2–2
+|match_FRA_KR=0–1
+|match_FRA_VAL=0–1
+
+|name_ÍBH=[[Íþróttabandalag Hafnarfjarðar|ÍBH]]
+|match_ÍBH_FRA=
+|match_ÍBH_ÍA=1–3
+|match_ÍBH_ÍBK=1–1
+|match_ÍBH_KR=0–7
+|match_ÍBH_VAL=3–6
+
+|name_ÍA=[[Íþróttabandalag Akraness|ÍA]]
+|match_ÍA_FRA=
+|match_ÍA_ÍBH=
+|match_ÍA_ÍBK=5–1
+|match_ÍA_KR=2–2
+|match_ÍA_VAL=7–1
+
+|name_ÍBK=[[Knattspyrnudeild Keflavík|Keflavík]]
+|match_ÍBK_FRA=
+|match_ÍBK_ÍBH=
+|match_ÍBK_ÍA=
+|match_ÍBK_KR=1–1
+|match_ÍBK_VAL=1–2
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_ÍBH=
+|match_KR_ÍA=
+|match_KR_ÍBK=
+|match_KR_VAL=1–0
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_ÍBH=
+|match_VAL_ÍA=
+|match_VAL_ÍBK=
+|match_VAL_KR=
+
+|update=complete|source=
+}}
+
+==References==
+{{Úrvalsdeild seasons}}
+{{1957–58 in European football (UEFA)}}
+{{1958–59 in European football (UEFA)}}
+{{DEFAULTSORT:1958 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1958 in European association football leagues|Iceland]]
+[[Category:1958 in Icelandic sport|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

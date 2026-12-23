@@ -1,0 +1,57 @@
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|team1=SHM|name_SHM=[[Shamrock Rovers F.C.|Shamrock Rovers]]
+|team2=BOH|name_BOH=[[Bohemian F.C.|Bohemians]]
+|team3=SLI|name_SLI=[[Sligo Rovers F.C.|Sligo Rovers]]
+|team4=SFI|name_SFI=[[Sporting Fingal F.C.|Sporting Fingal]]
+|team5=StP|name_StP=[[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|team6=DUN|name_DUN=[[Dundalk F.C.|Dundalk]]
+|team7=UCD|name_UCD=[[University College Dublin A.F.C.|UCD]]
+|team8=GAL|name_GAL=[[Galway United F.C.|Galway United]]
+|team9=BRW|name_BRW=[[Bray Wanderers A.F.C.|Bray Wanderers]]
+|team10=DRO|name_DRO=[[Drogheda United F.C.|Drogheda United]]
+|win_SHM=19|draw_SHM=10|loss_SHM=7|gf_SHM=57|ga_SHM=34|status_SHM=C
+|win_BOH=19|draw_BOH=10|loss_BOH=7|gf_BOH=50|ga_BOH=29
+|win_SLI=17|draw_SLI=12|loss_SLI=7|gf_SLI=61|ga_SLI=36
+|win_SFI=16|draw_SFI=14|loss_SFI=6|gf_SFI=60|ga_SFI=38|status_SFI=R
+|win_StP=16|draw_StP=9|loss_StP=11|gf_StP=55|ga_StP=33
+|win_DUN=14|draw_DUN=6|loss_DUN=16|gf_DUN=46|ga_DUN=50
+|win_UCD=11|draw_UCD=8|loss_UCD=17|gf_UCD=47|ga_UCD=54
+|win_GAL=9|draw_GAL=11|loss_GAL=16|gf_GAL=38|ga_GAL=59|status_GAL=O
+|win_BRW=6|draw_BRW=9|loss_BRW=21|gf_BRW=35|ga_BRW=72|status_BRW=O
+|win_DRO=4|draw_DRO=9|loss_DRO=23|gf_DRO=30|ga_DRO=74
+
+|col_CL2Q=green1|text_CL2Q=Qualification for [[2011–12 UEFA Champions League#Second qualifying round|Champions League second qualifying round]]
+|result1=CL2Q
+
+|col_EL2Q=blue2|text_EL2Q=Qualification for [[2011–12 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|result2=EL2Q
+
+|col_ELC3Q=blue1|text_ELC3Q=Qualification for [[2011–12 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|result3=ELC3Q
+|note_res_ELC3Q=[[Sligo Rovers F.C.|Sligo Rovers]] qualified for the [[2011–12 UEFA Europa League#Third qualifying round|UEFA Europa League third qualifying round]] after winning the [[2010 FAI Cup Final]].
+
+|col_WIT=red1|text_WIT=Withdrew from league
+|result4=WIT
+|note_res_WIT=[[Sporting Fingal F.C.|Sporting Fingal]] withdrew from [[League of Ireland]] due to financial difficulties shortly before the [[2011 League of Ireland Premier Division|2011 Premier Division]] season.
+
+|col_EL1Q=blue3|text_EL1Q=Qualification for [[2011–12 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|result5=EL1Q
+
+|col_RPO=red2|text_RPO=Qualification for [[2010 League of Ireland Premier Division#Promotion/Relegation play-off|relegation play-off]]
+|result8=RPO|result9=RPO
+
+|col_SPA=inherit|text_SPA=Spared from relegation
+|result10=SPA
+|note_res_SPA=[[Drogheda United F.C.|Drogheda United]] were originally relegated but retained their place in the [[2011 League of Ireland Premier Division|Premier Division]] after [[Sporting Fingal F.C.|Sporting Fingal]] withdrew.
+
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source=<ref name="rsssf2010">{{cite web|url=http://www.rsssf.com/tablesi/ier2010.html|title=Ireland 2010|publisher=www.rsssf.com|access-date=1 August 2016}}</ref><ref name="rsssf2011">{{cite web|url=http://www.rsssf.com/tablesi/ier2011.html|title=Ireland 2011|publisher=www.rsssf.com|access-date=3 August 2016}}</ref>
+|show_limit=5
+}}<noinclude>
+{{template reflist}}
+[[Category:League of Ireland Premier Division table templates]]
+[[Category:2010 League of Ireland Premier Division|table]]
+[[Category:Templates that generate named references]]
+</noinclude>

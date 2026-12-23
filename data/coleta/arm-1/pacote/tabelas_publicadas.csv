@@ -1,0 +1,790 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992,Primeira fase,1,1,Ararat Yerevan,Ararat Yerevan,22,17,3,2,84,18,37,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,2,Banants Kotayk,Urartu,22,17,3,2,66,19,37,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,3,Homenetmen Yerevan,Pyunik,22,14,5,3,58,26,33,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,4,Syunik Kapan,Lernagorts Kapan,22,13,5,4,63,43,31,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,5,Homenmen-FIMA Yerevan,Erebuni-Homenmen,22,9,6,7,33,26,24,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,6,Nairi,Nairi,22,8,5,9,27,26,21,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,7,Malatia,Malatia,22,7,6,9,34,42,20,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,8,Zoravan Yegvard,Yeghvard,22,8,1,13,39,43,17,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,9,Lori Vanadzor,Lori,22,6,5,11,28,50,17,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,10,Nig Aparan,Nig Aparan,22,5,1,16,21,60,11,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,11,Alashkert Martuni,Alashkert,22,3,2,17,32,77,8,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,12,Akhtamar,Akhtamar,22,3,2,17,14,69,8,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,1,1,Ararat Yerevan,Ararat Yerevan,22,17,3,2,84,18,37,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,2,Banants Kotaik,Urartu,22,17,3,2,66,19,37,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,3,Homenetmen Yerevan,Pyunik,22,14,5,3,58,26,33,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,4,Syunik Kapan,Lernagorts Kapan,22,13,5,4,63,43,31,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,5,Homenmen-Fima SKIF Yerevan,Erebuni-Homenmen,22,9,6,7,33,26,24,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,6,Nairit Yerevan,Nairi,22,8,5,9,27,26,21,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,7,Malatia Yerevan,Malatia,22,7,6,9,34,42,20,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,8,Zoravan Yegvart,Yeghvard,22,8,1,13,39,43,17,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,9,Lori Vanadzor,Lori,22,6,5,11,28,50,17,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,10,NIG Ararat,Nig Aparan,22,5,1,16,21,60,11,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,11,Alashkert Martuni,Alashkert,22,3,2,17,32,77,8,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,1,12,Akhtamar Sevan,Akhtamar,22,3,2,17,14,69,8,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,1,Shirak,Shirak,22,18,3,1,76,8,39,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,2,Kotayk,Kotayk,22,16,3,3,58,23,35,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,3,Van Yerevan,Van Yerevan,22,15,3,4,67,26,33,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,4,Kilikia,Kilikia,22,14,3,5,76,29,31,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,5,Zvartnots Echmiadzin,BMA-Arai Echmiadzin,22,9,8,5,51,35,26,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,6,KanAZ Yerevan,Arabkir,22,10,5,7,49,37,25,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,7,Kasagh,Kasakh,22,8,6,8,32,37,22,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,8,Shengavit,Shengavit,22,7,6,9,31,42,20,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,9,Impuls,Impuls,22,5,1,16,30,60,11,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,10,Aznavour,Aznavour,22,3,5,14,25,47,11,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,11,Araks Armavir,Armavir,22,2,3,17,14,78,7,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,12,Debed,Debed,22,1,2,19,25,112,4,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Primeira fase,2,1,Shirak Gyumri,Shirak,22,18,3,1,76,8,39,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,2,Kotaik Abovyan,Kotayk,22,16,3,3,58,23,35,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,3,Van Yerevan,Van Yerevan,22,15,3,4,67,26,33,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,4,Kilikia Yerevan,Kilikia,22,14,3,5,76,29,31,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,5,Zvartnots Echmiadzin,BMA-Arai Echmiadzin,22,9,8,5,51,35,26,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,6,Kanaz Yerevan,Arabkir,22,10,5,7,49,37,25,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,7,Kasakh Ashtarak,Kasakh,22,8,6,8,32,37,22,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,8,Shengavit Yerevan,Shengavit,22,7,6,9,31,42,20,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,9,Impuls Dulijan,Impuls,22,5,1,16,30,60,11,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,10,Aznavour Novemberyan,Aznavour,22,3,5,14,25,47,11,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,11,Araks Armavir,Armavir,22,2,3,17,14,78,7,https://www.rsssf.org/tablesa/arme92.html
+1992,Primeira fase,2,12,Debed Alaverdi,Debed,22,1,2,19,25,112,4,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,1,Shirak,Shirak,22,17,3,2,58,14,37,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,2,Homenetmen Yerevan,Pyunik,22,17,3,2,75,31,37,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,3,Banants Kotayk,Urartu,22,17,2,3,77,26,36,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,4,Ararat Yerevan,Ararat Yerevan,22,15,4,3,78,15,34,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,5,Van Yerevan,Van Yerevan,22,11,1,10,48,53,23,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,6,Syunik Kapan,Lernagorts Kapan,22,8,3,11,42,47,19,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,7,Kotayk Abovyan,Kotayk,22,7,3,12,32,45,17,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,8,Nairi,Nairi,22,6,5,11,26,52,17,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,9,Homenmen-FIMA Yerevan,Erebuni-Homenmen,22,6,4,12,39,42,16,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,10,Zvartnots Echmiadzin,BMA-Arai Echmiadzin,22,3,5,14,30,61,11,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,11,KanAZ Yerevan,Arabkir,22,3,3,16,29,62,9,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,12,Kilikia,Kilikia,22,3,2,17,21,107,8,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo do título,,1,Shirak Kumajri,Shirak,22,17,3,2,58,14,37,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,1,Homenetmen Yerevan,Pyunik,22,17,3,2,75,31,37,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,3,Banants Kotaik,Urartu,22,17,2,3,77,26,36,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,4,Ararat Yerevan,Ararat Yerevan,22,15,4,3,78,15,34,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,5,Van Yerevan,Van Yerevan,22,11,1,10,48,53,23,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,6,Syunik Kapan,Lernagorts Kapan,22,8,3,11,42,47,19,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,7,Kotaik Abovyan,Kotayk,22,7,3,12,32,45,17,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,8,Nairit Yerevan,Nairi,22,6,5,11,26,52,17,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,9,Homenmen-Fima SKIF Yerevan,Erebuni-Homenmen,22,6,4,12,39,42,16,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,10,Zvartnots Echmiadzin,BMA-Arai Echmiadzin,22,3,5,14,30,61,11,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,11,Kanaz Yerevan,Arabkir,22,3,3,16,29,62,9,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo do título,,12,Kilikia Yerevan,Kilikia,22,3,2,17,21,107,8,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,1,Kasagh,Kasakh,22,15,3,4,60,26,33,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,2,Shengavit,Shengavit,22,13,5,4,53,31,31,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,3,Impuls,Impuls,22,13,4,5,54,33,30,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,4,Malatia,Malatia,22,11,5,6,58,37,27,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,5,Aznavour,Aznavour,22,11,5,6,42,29,27,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,6,Zoravan Yegvard,Yeghvard,22,10,4,8,49,39,24,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,7,Lori Vanadzor,Lori,22,9,4,9,45,63,22,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,8,Nig Aparan,Nig Aparan,22,6,3,13,35,52,15,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,9,Araks Armavir,Armavir,22,5,5,12,28,57,15,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,10,Akhtamar,Akhtamar,22,5,5,12,28,42,15,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,11,Debed,Debed,22,4,5,13,35,68,13,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,12,Alashkert Martuni,Alashkert,22,5,2,15,38,58,12,https://en.wikipedia.org/wiki/1992_Armenian_Premier_League
+1992,Grupo de rebaixamento,,13,Kasakh Ashtarak,Kasakh,22,15,3,4,60,26,33,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,14,Shengavit Yerevan,Shengavit,22,13,5,4,53,31,31,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,15,Impuls Dilijan,Impuls,22,13,4,5,54,33,30,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,16,Malatia Yerevan,Malatia,22,11,5,6,58,37,27,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,17,Aznavour Novemberyan,Aznavour,22,11,5,6,42,29,27,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,18,Zoravan Yegvart,Yeghvard,22,10,4,8,49,39,24,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,19,Lori Vanadzor,Lori,22,9,4,9,45,63,22,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,20,NIG Aparan,Nig Aparan,22,6,3,13,35,52,15,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,21,Araks Armavir,Armavir,22,5,5,12,28,57,15,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,22,Akhtamar Sevan,Akhtamar,22,5,5,12,28,42,15,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,23,Debed Alaverdi,Debed,22,4,5,13,35,68,13,https://www.rsssf.org/tablesa/arme92.html
+1992,Grupo de rebaixamento,,24,Alashkert Martuni,Alashkert,22,5,2,15,38,58,12,https://www.rsssf.org/tablesa/arme92.html
+1993,Liga,,1,Ararat Yerevan,Ararat Yerevan,28,23,5,0,92,9,51,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,2,Shirak,Shirak,28,24,1,3,101,20,49,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,3,Banants Kotayk,Urartu,28,23,2,3,111,21,48,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,4,Homenetmen Yerevan,Pyunik,28,21,3,4,80,29,45,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,5,Van Yerevan,Van Yerevan,28,15,2,11,71,49,32,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,6,Tsement Ararat,Araks Ararat,28,12,6,10,56,50,30,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,7,Homenmen-FIMA Yerevan,Erebuni-Homenmen,28,12,2,14,54,46,26,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,8,Yerazank,Yerazank,28,11,3,14,44,55,25,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,9,Nairit,Nairi,28,8,4,16,29,61,20,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,10,KanAZ Yerevan,Arabkir,28,8,4,16,37,75,20,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,11,Kotayk,Kotayk,28,9,1,18,57,76,19,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,12,Impuls,Impuls,28,8,2,18,42,89,18,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,13,Zvartnots Echmiadzin,BMA-Arai Echmiadzin,28,6,4,18,42,78,16,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,14,Kasagh,Kasakh,28,5,2,21,25,116,12,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,15,Malatia-Kilikia Yerevan,Malatia,28,2,5,21,25,92,9,https://en.wikipedia.org/wiki/1993_Armenian_Premier_League
+1993,Liga,,1,Ararat Yerevan,Ararat Yerevan,28,23,5,0,92,9,51,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,2,Shirak Gyumri,Shirak,28,24,1,3,101,20,49,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,3,Banants Kotaik,Urartu,28,23,2,3,111,21,48,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,4,Homenetmen AOSS Yerevan,Pyunik,28,21,3,4,80,29,45,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,5,Van Yerevan,Van Yerevan,28,15,2,11,71,49,32,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,6,Tsement Ararat,Araks Ararat,28,12,6,10,56,50,30,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,7,Homenmen-Skif Yerevan,Erebuni-Homenmen,28,12,2,14,54,46,26,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,8,Erazank Yerevan,Yerazank,28,11,3,14,44,55,25,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,9,Nairit Yerevan,Nairi,28,8,4,16,29,61,20,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,10,Kanaz Yerevan,Arabkir,28,8,4,16,37,75,20,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,11,Kotaik Abovyan,Kotayk,28,9,1,18,57,76,19,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,12,Impuls Dilizhan,Impuls,28,8,2,18,42,89,18,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,13,Zvartnots Echmiadzin,BMA-Arai Echmiadzin,28,6,4,18,42,78,16,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,14,Kasakh Ashtarak,Kasakh,28,5,2,21,25,116,12,https://www.rsssf.org/tablesa/arme93.html
+1993,Liga,,15,Malatiya-Kilikiya Yerevan,Malatia,28,2,5,21,25,92,9,https://www.rsssf.org/tablesa/arme93.html
+1994,Liga,,1,Shirak,Shirak,28,24,4,0,83,19,52,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,2,Homenetmen Yerevan,Pyunik,28,23,1,4,113,24,47,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,3,Ararat Yerevan,Ararat Yerevan,28,21,5,2,109,21,47,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,4,Homenmen-FIMA Yerevan,Erebuni-Homenmen,28,15,6,7,65,45,36,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,5,Banants Kotayk,Urartu,28,17,1,10,95,56,35,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,6,Tsement Ararat,Araks Ararat,28,11,6,11,54,49,28,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,7,Kotayk,Kotayk,28,12,3,13,73,53,27,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,8,Aznavour,Aznavour,28,11,3,14,43,72,25,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,9,Yerazank,Yerazank,28,9,5,14,29,50,23,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,10,Van Yerevan,Van Yerevan,28,9,4,15,34,72,22,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,11,Zangezour,Zangezour,28,9,4,15,25,77,22,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,12,Nairit,Nairi,28,7,6,15,22,43,20,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,13,Lori Vanadzor,Lori,28,5,6,17,22,65,16,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,14,BMA-Arai Echmiadzin,BMA-Arai Echmiadzin,28,5,5,18,38,85,15,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,15,KanAZ Yerevan,Arabkir,28,1,3,24,15,89,5,https://en.wikipedia.org/wiki/1994_Armenian_Premier_League
+1994,Liga,,1,Shirak Gyumri,Shirak,28,24,4,0,83,19,52,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,2,AOSS Yerevan,Pyunik,28,23,1,4,113,24,47,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,3,Ararat Yerevan,Ararat Yerevan,28,21,5,2,109,21,47,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,4,ASS-SKIF Yerevan,Erebuni-Homenmen,28,15,6,7,65,45,36,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,5,Banants Kotaik,Urartu,28,17,1,10,95,56,35,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,6,Tsement Ararat,Araks Ararat,28,11,6,11,54,49,28,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,7,Kotaik Abovyan,Kotayk,28,12,3,13,73,53,27,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,8,Aznavour Noyemberyan,Aznavour,28,11,3,14,43,72,25,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,9,Yerazank Yerevan,Yerazank,28,9,5,14,29,50,23,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,10,Van Yerevan,Van Yerevan,28,9,4,15,34,72,22,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,11,Zangezur Goris,Zangezour,28,9,4,15,25,77,22,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,12,Nayirit Yerevan,Nairi,28,7,6,15,22,43,20,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,13,Lori Vanadzor,Lori,28,5,6,17,22,65,16,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,14,SKA-Arai Echmiadzin,BMA-Arai Echmiadzin,28,5,5,18,38,85,15,https://www.rsssf.org/tablesa/arme94.html
+1994,Liga,,15,Kanaz Yerevan,Arabkir,28,1,3,24,15,89,5,https://www.rsssf.org/tablesa/arme94.html
+1995,Primeira fase,1,1,Shirak,Shirak,10,7,3,0,23,6,24,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,1,2,Tsement Ararat,Araks Ararat,10,5,1,4,19,12,16,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,1,3,Aznavour,Aznavour,10,4,1,5,10,14,13,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,1,4,Homenmen Yerevan,Erebuni-Homenmen,10,3,3,4,11,13,12,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,1,5,Zangezour,Zangezour,10,3,3,4,13,22,12,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,1,6,Yerazank,Yerazank,10,0,5,5,4,13,5,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,1,1,Shirak Gyumri,Shirak,10,7,3,0,23,6,24,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,1,2,Tsement Ararat,Araks Ararat,10,5,1,4,19,12,16,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,1,3,Aznavour Novemberyan,Aznavour,10,4,1,5,10,14,13,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,1,4,Homenmen Yerevan,Erebuni-Homenmen,10,3,3,4,11,13,12,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,1,5,Zankezour Goris,Zangezour,10,3,3,4,13,22,12,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,1,6,Yerazank Yerevan,Yerazank,10,0,5,5,4,13,5,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,2,1,Ararat Yerevan,Ararat Yerevan,10,6,2,2,34,11,20,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,2,2,Homenetmen Yerevan,Pyunik,10,5,4,1,31,8,19,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,2,3,Kotayk,Kotayk,10,4,3,3,18,13,15,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,2,4,Van Yerevan,Van Yerevan,10,4,1,5,15,21,13,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,2,5,Aragats,Aragats Gyumri,10,2,3,5,14,31,9,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,2,6,Banants Kotayk,Urartu,10,2,1,7,15,43,7,https://en.wikipedia.org/wiki/1995_Armenian_Premier_League
+1995,Primeira fase,2,1,Ararat Yerevan,Ararat Yerevan,10,6,2,2,34,11,20,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,2,2,Homenetmen Yerevan,Pyunik,10,5,4,1,31,8,19,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,2,3,Kotaik Abovian,Kotayk,10,4,3,3,18,13,15,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,2,4,Van Yerevan,Van Yerevan,10,4,1,5,15,21,13,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,2,5,Arakatz Gyumri,Aragats Gyumri,10,2,3,5,14,31,9,https://www.rsssf.org/tablesa/arme95.html
+1995,Primeira fase,2,6,Banants Kotaik,Urartu,10,2,1,7,15,43,7,https://www.rsssf.org/tablesa/arme95.html
+1995/96,Liga,,1,Pyunik,Pyunik,22,19,3,0,71,14,60,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,2,Shirak,Shirak,22,16,3,3,67,23,51,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,3,Yerevan,FC Yerevan,22,13,5,4,43,24,44,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,4,Ararat Yerevan,Ararat Yerevan,22,12,3,7,58,28,39,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,5,Tsement Ararat,Araks Ararat,22,12,3,7,57,33,39,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,6,Kotayk,Kotayk,22,11,3,8,31,33,36,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,7,Karabakh Yerevan,Lernayin Artsakh,22,8,5,9,29,28,29,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,8,Van Yerevan,Van Yerevan,22,7,3,12,42,42,24,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,9,Homenmen Yerevan,Erebuni-Homenmen,22,6,3,13,30,52,21,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,10,Zangezour,Zangezour,22,5,2,15,26,60,17,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,11,Aragats,Aragats Gyumri,22,4,3,15,35,89,15,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,12,Aznavour,Aznavour,22,0,2,20,19,82,2,https://en.wikipedia.org/wiki/1995–96_Armenian_Premier_League
+1995/96,Liga,,1,Pyunik Yerevan,Pyunik,22,19,3,0,71,14,60,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,2,Shirak Gyumri,Shirak,22,16,3,3,67,23,51,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,3,FC Yerevan,FC Yerevan,22,13,5,4,43,24,44,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,4,Ararat Yerevan,Ararat Yerevan,22,12,3,7,58,28,39,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,5,Tsement Ararat,Araks Ararat,22,12,3,7,57,33,39,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,6,Kotaik Abovian,Kotayk,22,11,3,8,31,33,36,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,7,Karabagh Yerevan,Lernayin Artsakh,22,8,5,9,29,28,29,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,8,Van Yerevan,Van Yerevan,22,7,3,12,42,42,24,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,9,Homenmen Yerevan,Erebuni-Homenmen,22,6,3,13,30,52,21,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,10,Zankezour Goris,Zangezour,22,5,2,15,26,60,17,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,11,Arakatz Gyumri,Aragats Gyumri,22,4,3,15,35,89,15,https://www.rsssf.org/tablesa/arme96.html
+1995/96,Liga,,12,Aznavour Novemberyan,Aznavour,22,0,2,20,19,82,2,https://www.rsssf.org/tablesa/arme96.html
+1996/97,Liga,,1,Pyunik,Pyunik,22,19,2,1,67,9,59,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,2,Ararat Yerevan,Ararat Yerevan,22,17,1,4,54,18,52,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,3,Yerevan,FC Yerevan,22,16,2,4,58,24,50,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,4,Shirak,Shirak,22,15,2,5,57,11,47,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,5,Tsement Ararat,Araks Ararat,22,13,3,6,49,26,42,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,6,Van Yerevan,Van Yerevan,22,11,1,10,41,34,34,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,7,Kotayk,Kotayk,22,8,4,10,41,27,28,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,8,Karabakh Yerevan,Lernayin Artsakh,22,7,4,11,23,29,25,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,9,Homenmen Yerevan,Erebuni-Homenmen,22,7,1,14,30,59,22,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,10,Arabkir,Arabkir,22,4,0,18,20,89,12,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,11,Zangezour,Zangezour,22,2,3,17,9,77,9,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,12,BKMA Yerevan,BKMA Yerevan,22,1,1,20,10,56,4,https://en.wikipedia.org/wiki/1996–97_Armenian_Premier_League
+1996/97,Liga,,1,Pyunik Yerevan,Pyunik,22,19,2,1,67,9,59,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,2,Ararat Yerevan,Ararat Yerevan,22,17,1,4,54,18,52,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,3,FC Yerevan,FC Yerevan,22,16,2,4,58,24,50,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,4,Shirak Gyumri,Shirak,22,15,2,5,57,11,47,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,5,Tsement Ararat,Araks Ararat,22,13,3,6,49,26,42,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,6,Van Yerevan,Van Yerevan,22,11,1,10,41,34,34,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,7,Kotaik Abovian,Kotayk,22,8,4,10,41,27,28,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,8,Karabagh Yerevan,Lernayin Artsakh,22,7,4,11,23,29,25,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,9,Homenmen Yerevan,Erebuni-Homenmen,22,7,1,14,30,59,22,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,10,Arabkir Yerevan,Arabkir,22,4,0,18,20,89,12,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,11,Zankezour Goris,Zangezour,22,2,3,17,9,77,9,https://www.rsssf.org/tablesa/arme97.html
+1996/97,Liga,,12,CSKA Yerevan,BKMA Yerevan,22,1,1,20,10,56,4,https://www.rsssf.org/tablesa/arme97.html
+1997,Liga,,1,Yerevan,FC Yerevan,18,13,4,1,41,10,43,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,2,Shirak,Shirak,18,12,5,1,46,8,41,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,3,Erebuni-Homenmen,Erebuni-Homenmen,18,11,2,5,35,20,35,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,4,Pyunik,Pyunik,18,11,2,5,42,16,35,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,5,Tsement Ararat,Araks Ararat,18,8,3,7,28,27,27,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,6,Ararat Yerevan,Ararat Yerevan,18,7,6,5,32,21,27,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,7,Kotayk,Kotayk,18,5,4,9,31,33,19,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,8,Karabakh Yerevan,Lernayin Artsakh,18,5,3,10,13,28,18,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,9,Dvin Artashat,Dvin Artashat,18,1,4,13,16,52,7,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,10,Lori Vanadzor,Lori,18,0,1,17,7,76,1,https://en.wikipedia.org/wiki/1997_Armenian_Premier_League
+1997,Liga,,1,FK Yerevan,FC Yerevan,18,13,4,1,41,10,43,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,2,Shirak Gyumri,Shirak,18,12,5,1,46,8,41,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,3,Erebuni-Homenmen Yerevan,Erebuni-Homenmen,18,11,2,5,35,20,35,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,4,Pyunik Yerevan,Pyunik,18,11,2,5,42,16,35,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,5,Tsement Ararat,Araks Ararat,18,8,3,7,28,27,27,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,6,Ararat Yerevan,Ararat Yerevan,18,7,6,5,32,21,27,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,7,Kotayk Abovyan,Kotayk,18,5,4,9,31,33,19,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,8,Karabakh Yerevan,Lernayin Artsakh,18,5,3,10,13,28,18,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,9,Dvin Artashat,Dvin Artashat,18,1,4,13,16,52,7,https://www.rsssf.org/tablesa/arme97b.html
+1997,Liga,,10,Lori Vanadzor,Lori,18,0,1,17,7,76,1,https://www.rsssf.org/tablesa/arme97b.html
+1998,Fase regular,,1,Shirak,Shirak,16,13,3,0,41,8,42,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,2,Tsement Ararat,Araks Ararat,16,12,3,1,43,10,39,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,3,Yerevan,FC Yerevan,16,8,3,5,25,16,27,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,4,Erebuni-Homenmen,Erebuni-Homenmen,16,7,4,5,19,13,25,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,5,Ararat Yerevan,Ararat Yerevan,16,5,5,6,14,18,20,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,6,Pyunik,Pyunik,16,5,3,8,17,28,18,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,7,Dvin Artashat,Dvin Artashat,16,4,5,7,19,24,17,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,8,Karabakh Yerevan,Lernayin Artsakh,16,2,5,9,14,28,11,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,9,Aragats,Aragats Gyumri,16,0,1,15,6,53,1,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Fase regular,,1,Shirak Gyumri,Shirak,16,13,3,0,41,8,42,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,2,Tsement Ararat,Araks Ararat,16,12,3,1,43,10,39,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,3,FK Yerevan,FC Yerevan,16,8,3,5,25,16,27,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,4,Erebuni-Homenmen Yerevan,Erebuni-Homenmen,16,7,4,5,19,13,25,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,5,Ararat Yerevan,Ararat Yerevan,16,5,5,6,14,18,20,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,6,Pyunik Yerevan,Pyunik,16,5,3,8,17,28,18,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,7,Dvin Artashat,Dvin Artashat,16,4,5,7,19,24,17,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,8,Karabakh Yerevan,Lernayin Artsakh,16,2,5,9,14,28,11,https://www.rsssf.org/tablesa/arme98.html
+1998,Fase regular,,9,Shirak-2 Gyumri,Aragats Gyumri,16,0,1,15,6,53,1,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo do título,,1,Tsement Ararat,Araks Ararat,26,20,4,2,70,22,64,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo do título,,2,Shirak,Shirak,26,19,4,3,72,25,61,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo do título,,3,Yerevan,FC Yerevan,26,15,3,8,47,30,48,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo do título,,4,Ararat Yerevan,Ararat Yerevan,26,10,5,11,40,40,35,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo do título,,5,Erebuni-Homenmen,Erebuni-Homenmen,26,9,4,13,39,44,31,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo do título,,6,Pyunik,Pyunik,26,6,3,17,27,68,21,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo do título,,1,Tsement Ararat,Araks Ararat,26,20,4,2,70,22,64,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo do título,,2,Shirak Gyumri,Shirak,26,19,4,3,72,25,61,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo do título,,3,FK Yerevan,FC Yerevan,26,15,3,8,47,30,48,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo do título,,4,Ararat Yerevan,Ararat Yerevan,26,10,5,11,40,40,35,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo do título,,5,Erebuni-Homenmen Yerevan,Erebuni-Homenmen,26,9,4,13,39,44,31,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo do título,,6,Pyunik Yerevan,Pyunik,26,6,3,17,27,68,21,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo de rebaixamento,,1,Dvin Artashat,Dvin Artashat,20,8,5,7,41,36,29,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo de rebaixamento,,2,Karabakh Yerevan,Lernayin Artsakh,20,4,5,11,24,37,17,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo de rebaixamento,,3,Aragats,Aragats Gyumri,20,0,1,19,10,68,1,https://en.wikipedia.org/wiki/1998_Armenian_Premier_League
+1998,Grupo de rebaixamento,,7,Dvin Artashat,Dvin Artashat,20,8,5,7,41,36,29,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo de rebaixamento,,8,Karabakh Yerevan,Lernayin Artsakh,20,4,5,11,24,37,17,https://www.rsssf.org/tablesa/arme98.html
+1998,Grupo de rebaixamento,,9,Shirak-2 Gyumri,Aragats Gyumri,20,0,1,19,10,68,1,https://www.rsssf.org/tablesa/arme98.html
+1999,Liga,,1,Shirak,Shirak,32,23,4,5,93,29,73,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,2,Ararat Yerevan,Ararat Yerevan,32,22,6,4,63,21,72,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,3,Tsement Ararat,Araks Ararat,32,22,5,5,78,19,71,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,4,Zvartnots-AAL,Zvartnots-AAL,32,16,6,10,50,38,54,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,5,Yerevan,FC Yerevan,32,15,6,11,60,43,51,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,6,Erebuni-Homenmen,Erebuni-Homenmen,32,12,5,15,41,44,41,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,7,Kilikia,Kilikia,32,10,4,18,57,55,34,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,8,Dvin Artashat,Dvin Artashat,32,2,2,28,20,116,8,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,9,Gyumri,Aragats Gyumri,32,2,2,28,23,120,8,https://en.wikipedia.org/wiki/1999_Armenian_Premier_League
+1999,Liga,,1,Shirak (Gyumri),Shirak,32,23,4,5,93,29,73,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,2,Ararat (Yerevan),Ararat Yerevan,32,22,6,4,63,21,72,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,3,Tsement (Ararat),Araks Ararat,32,22,5,5,78,19,71,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,4,Zvartnots (Yerevan),Zvartnots-AAL,32,16,6,10,50,38,54,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,5,FK Yerevan,FC Yerevan,32,15,6,11,60,43,51,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,6,Erebuni (Yerevan),Erebuni-Homenmen,32,12,5,15,41,44,41,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,7,Kilikia (Yerevan),Kilikia,32,10,4,18,57,55,34,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,8,Dvin (Artashat),Dvin Artashat,32,2,2,28,20,116,8,https://www.rsssf.org/tablesa/arme99.html
+1999,Liga,,9,FK Gyumri,Aragats Gyumri,32,2,2,28,23,120,8,https://www.rsssf.org/tablesa/arme99.html
+2000,Liga,,1,Araks Ararat,Araks Ararat,28,19,4,5,65,33,61,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,2,Ararat Yerevan,Ararat Yerevan,28,18,5,5,50,23,59,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,3,Shirak,Shirak,28,17,7,4,64,21,58,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,4,Mika,Mika,28,15,4,9,45,31,49,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,5,Zvartnots-AAL,Zvartnots-AAL,28,11,8,9,44,41,41,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,6,Kilikia,Kilikia,28,9,3,16,49,56,30,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,7,Lernagorts Kapan,Lernagorts Kapan,28,3,3,22,29,82,12,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,8,Dinamo Yerevan,Dinamo Yerevan,28,1,4,23,19,78,7,https://en.wikipedia.org/wiki/2000_Armenian_Premier_League
+2000,Liga,,1,Araks Ararat,Araks Ararat,28,19,4,5,65,33,61,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,2,Ararat Yerevan,Ararat Yerevan,28,18,5,5,50,23,59,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,3,Shirak Gyumri,Shirak,28,17,7,4,64,21,58,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,4,MIKA Ashtarak,Mika,28,15,4,9,45,31,49,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,5,Zvartnots AAL Yerevan,Zvartnots-AAL,28,11,8,9,44,41,41,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,6,Kilikia Yerevan,Kilikia,28,9,3,16,49,56,30,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,7,Lernagorts Kapan,Lernagorts Kapan,28,3,3,22,29,82,12,https://www.rsssf.org/tablesa/arme00.html
+2000,Liga,,8,Dinamo Yerevan,Dinamo Yerevan,28,1,4,23,19,78,7,https://www.rsssf.org/tablesa/arme00.html
+2001,Liga,,1,Pyunik,Pyunik,22,17,2,3,77,23,53,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,2,Zvartnots-AAL,Zvartnots-AAL,22,16,0,6,52,21,48,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,3,Spartak Yerevan,Spartak Yerevan,22,15,3,4,57,13,48,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,4,Shirak,Shirak,22,14,5,3,52,19,47,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,5,Ararat Yerevan,Ararat Yerevan,22,13,3,6,42,22,42,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,6,Mika Ashtarak,Mika,22,12,5,5,44,20,41,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,7,Banants,Urartu,22,10,4,8,46,28,34,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,8,Lernagorts Kapan,Lernagorts Kapan,22,5,3,14,25,63,18,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,9,Dinamo-2000,Ulisses,22,4,4,14,18,48,16,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,10,Kotayk,Kotayk,22,3,3,16,19,65,12,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,11,Karabakh Yerevan,Lernayin Artsakh,22,2,6,14,19,63,12,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,12,Lori Vanadzor,Lori,22,1,2,19,17,83,5,https://en.wikipedia.org/wiki/2001_Armenian_Premier_League
+2001,Liga,,1,Pyunik Yerevan,Pyunik,22,17,2,3,77,23,53,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,2,Zvartnots AAL Yerevan,Zvartnots-AAL,22,16,0,6,52,21,48,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,3,Spartak Yerevan,Spartak Yerevan,22,15,3,4,57,13,48,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,4,Shirak Gyumri,Shirak,22,14,5,3,52,19,47,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,5,Ararat Yerevan,Ararat Yerevan,22,13,3,6,42,22,42,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,6,MIKA Ashtarak,Mika,22,12,5,5,44,20,41,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,7,Banants Yerevan,Urartu,22,10,4,8,46,28,34,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,8,Lernagorts Kapan,Lernagorts Kapan,22,5,3,14,25,63,18,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,9,Dinamo-2000 Yerevan,Ulisses,22,4,4,14,18,48,16,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,10,Kotayk Abovian,Kotayk,22,3,3,16,19,65,12,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,11,Gharabagh Yerevan,Lernayin Artsakh,22,2,6,14,19,63,12,https://www.rsssf.org/tablesa/arme01.html
+2001,Liga,,12,Lori Vanadzor,Lori,22,1,2,19,17,83,5,https://www.rsssf.org/tablesa/arme01.html
+2002,Liga,,1,Pyunik,Pyunik,22,19,2,1,85,14,59,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,2,Shirak,Shirak,22,16,3,3,49,15,51,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,3,Banants,Urartu,22,16,2,4,43,15,50,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,4,Spartak Yerevan,Spartak Yerevan,22,15,4,3,58,16,49,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,5,Ararat Yerevan,Ararat Yerevan,22,9,6,7,39,22,33,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,6,Mika Ashtarak,Mika,22,9,6,7,35,28,33,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,7,Zvartnots-AAL,Zvartnots-AAL,22,10,2,10,57,29,32,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,8,Lernagorts Kapan,Lernagorts Kapan,22,6,5,11,21,43,23,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,9,Lernayin Artsakh,Lernayin Artsakh,22,5,2,15,21,52,17,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,10,Dinamo-2000 Yerevan,Ulisses,22,3,3,16,19,63,12,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,11,Kotayk,Kotayk,22,2,5,15,17,62,11,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,12,Lori Vanadzor,Lori,22,1,2,19,15,100,5,https://en.wikipedia.org/wiki/2002_Armenian_Premier_League
+2002,Liga,,1,Pyunik Yerevan,Pyunik,22,19,2,1,85,14,59,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,2,Shirak Gyumri,Shirak,22,16,3,3,49,15,51,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,3,Banants Yerevan,Urartu,22,16,2,4,43,15,50,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,4,Spartak Yerevan,Spartak Yerevan,22,15,4,3,58,16,49,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,5,Ararat Yerevan,Ararat Yerevan,22,9,6,7,39,22,33,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,6,MIKA Ashtarak,Mika,22,9,6,7,35,28,33,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,7,Zvartnots AAL Yerevan,Zvartnots-AAL,22,10,2,10,57,29,32,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,8,Lernagorts Kapan,Lernagorts Kapan,22,6,5,11,21,43,23,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,9,Lernayin Artsakh Yerevan,Lernayin Artsakh,22,5,2,15,21,52,17,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,10,Dinamo-2000 Yerevan,Ulisses,22,3,3,16,19,63,12,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,11,Kotayk Abovian,Kotayk,22,2,5,15,17,62,11,https://www.rsssf.org/tablesa/arme02.html
+2002,Liga,,12,Lori Vanadzor,Lori,22,1,2,19,15,100,5,https://www.rsssf.org/tablesa/arme02.html
+2003,Liga,,1,Pyunik,Pyunik,28,23,5,0,87,11,74,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,2,Banants,Urartu,28,21,3,4,89,15,66,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,3,Shirak,Shirak,28,17,2,9,63,34,53,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,4,Mika Ashtarak,Mika,28,15,6,7,49,29,51,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,5,Kotayk,Kotayk,28,8,7,13,29,56,31,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,6,Dinamo-2000 Yerevan,Ulisses,28,5,4,19,18,69,19,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,7,Lernagorts Kapan,Lernagorts Kapan,28,3,6,19,20,72,15,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,8,Araks,Araks Ararat,28,2,3,23,17,86,9,https://en.wikipedia.org/wiki/2003_Armenian_Premier_League
+2003,Liga,,1,Pyunik Yerevan,Pyunik,28,23,5,0,87,11,74,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,2,Banants Yerevan,Urartu,28,21,3,4,89,15,66,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,3,Shirak Gyumri,Shirak,28,17,2,9,63,34,53,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,4,Mika Ashtarak,Mika,28,15,6,7,49,29,51,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,5,Kotaik Abovyan,Kotayk,28,8,7,13,29,56,31,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,6,Dinamo-2000 Yerevan,Ulisses,28,5,4,19,18,69,19,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,7,Lernagorts Kapan,Lernagorts Kapan,28,3,6,19,20,72,15,https://www.rsssf.org/tablesa/arme03.html
+2003,Liga,,8,Araks Ararat,Araks Ararat,28,2,3,23,17,86,9,https://www.rsssf.org/tablesa/arme03.html
+2004,Liga,,1,Pyunik,Pyunik,28,22,5,1,89,25,71,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,2,Mika Ashtarak,Mika,28,16,7,5,41,23,55,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,3,Banants,Urartu,28,12,7,9,40,39,43,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,4,Lernagorts-Ararat,Lernagorts Kapan,28,12,7,9,40,33,43,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,5,Dinamo-Zenit,Ulisses,28,7,6,15,23,51,27,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,6,Kilikia,Kilikia,28,7,5,16,32,49,26,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,7,Kotayk,Kotayk,28,6,6,16,31,54,24,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,8,Shirak,Shirak,28,4,9,15,27,49,21,https://en.wikipedia.org/wiki/2004_Armenian_Premier_League
+2004,Liga,,1,Pyunik Yerevan,Pyunik,28,22,5,1,89,25,71,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,2,Mika Ashtarak,Mika,28,16,7,5,41,23,55,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,3,Banants Yerevan,Urartu,28,12,7,9,40,39,43,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,4,Ararat Yerevan,Lernagorts Kapan,28,12,7,9,40,33,43,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,5,Dinamo-Zenit Yerevan,Ulisses,28,7,6,15,23,51,27,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,6,Kilikia Yerevan,Kilikia,28,7,5,16,32,49,26,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,7,Kotayk Abovian,Kotayk,28,6,6,16,31,54,24,https://www.rsssf.org/tablesa/arme04.html
+2004,Liga,,8,Shirak Giumri,Shirak,28,4,9,15,27,49,21,https://www.rsssf.org/tablesa/arme04.html
+2005,Fase regular,,1,Pyunik,Pyunik,16,11,5,0,32,6,38,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,2,Mika Ashtarak,Mika,16,10,5,1,27,11,35,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,3,Banants,Urartu,16,10,4,2,32,17,34,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,4,Esteghlal-Kotayk,Kotayk,16,7,7,2,28,15,28,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,5,Kilikia,Kilikia,16,6,3,7,29,25,21,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,6,Dinamo-Zenit,Ulisses,16,4,3,9,20,26,15,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,7,Shirak,Shirak,16,3,2,11,18,34,11,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,8,Lernagorts-Ararat,Lernagorts Kapan,16,3,1,12,9,38,10,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,9,Lernayin Artsakh,Lernayin Artsakh,16,3,0,13,14,37,9,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Fase regular,,1,Pyunik Yerevan,Pyunik,16,11,5,0,32,6,38,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,2,Mika Ashtarak,Mika,16,10,5,1,27,11,35,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,3,Banants Yerevan,Urartu,16,10,4,2,32,17,34,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,4,Esteghlal-Kotayk Abovian,Kotayk,16,7,7,2,28,15,28,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,5,Kilikia Yerevan,Kilikia,16,6,3,7,29,25,21,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,6,Dinamo-Zenit Yerevan,Ulisses,16,4,3,9,20,26,15,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,7,Shirak Giumri,Shirak,16,3,2,11,18,34,11,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,8,Ararat Yerevan,Lernagorts Kapan,16,3,1,12,9,38,10,https://www.rsssf.org/tablesa/arme05.html
+2005,Fase regular,,9,Lernayin Artsakh Yerevan,Lernayin Artsakh,16,3,0,13,14,37,9,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo do título,,1,Pyunik,Pyunik,20,11,6,3,35,15,39,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo do título,,2,Mika Ashtarak,Mika,20,9,8,3,30,16,35,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo do título,,3,Banants,Urartu,20,9,6,5,31,27,33,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo do título,,4,Esteghlal-Kotayk,Kotayk,20,8,7,5,22,19,31,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo do título,,5,Kilikia,Kilikia,20,4,5,11,20,32,17,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo do título,,6,Dinamo-Zenit,Ulisses,20,2,2,16,12,41,8,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo do título,,1,Pyunik Yerevan,Pyunik,20,11,6,3,35,15,39,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo do título,,2,Mika Ashtarak,Mika,20,9,8,3,30,16,35,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo do título,,3,Banants Yerevan,Urartu,20,9,6,5,31,27,33,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo do título,,4,Esteghlal-Kotayk Abovian,Kotayk,20,8,7,5,22,19,31,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo do título,,5,Kilikia Yerevan,Kilikia,20,4,5,11,20,32,17,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo do título,,6,Dinamo-Zenit Yerevan,Ulisses,20,2,2,16,12,41,8,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo de rebaixamento,,1,Lernagorts-Ararat,Lernagorts Kapan,18,4,2,12,11,39,14,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo de rebaixamento,,2,Shirak,Shirak,18,3,3,12,19,36,12,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo de rebaixamento,,3,Lernayin Artsakh,Lernayin Artsakh,16,3,0,13,14,37,9,https://en.wikipedia.org/wiki/2005_Armenian_Premier_League
+2005,Grupo de rebaixamento,,7,Ararat Yerevan,Lernagorts Kapan,18,4,2,12,11,39,14,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo de rebaixamento,,8,Shirak Giumri,Shirak,18,3,3,12,19,36,12,https://www.rsssf.org/tablesa/arme05.html
+2005,Grupo de rebaixamento,,9,Lernayin Artsakh Yerevan,Lernayin Artsakh,16,3,0,13,14,37,9,https://www.rsssf.org/tablesa/arme05.html
+2006,Liga,,1,Pyunik,Pyunik,28,23,4,1,86,23,73,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,2,Banants,Urartu,28,18,3,7,67,26,57,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,3,Mika,Mika,28,17,6,5,45,21,57,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,4,Ararat Yerevan,Ararat Yerevan,28,15,4,9,48,35,49,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,5,Gandzasar,Gandzasar Kapan,28,7,3,18,28,60,24,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,6,Kilikia,Kilikia,28,6,5,17,38,69,23,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,7,Shirak,Shirak,28,4,7,17,21,64,19,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,8,Ulisses,Ulisses,28,5,2,21,31,66,17,https://en.wikipedia.org/wiki/2006_Armenian_Premier_League
+2006,Liga,,1,Pyunik Yerevan,Pyunik,28,23,4,1,86,23,73,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,2,Banants Yerevan,Urartu,28,18,3,7,67,26,57,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,3,Mika Ashtarak,Mika,28,17,6,5,45,21,57,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,4,Ararat Yerevan,Ararat Yerevan,28,15,4,9,48,35,49,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,5,Gandzasar Kapan,Gandzasar Kapan,28,7,3,18,28,60,24,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,6,Kilikia Yerevan,Kilikia,28,6,5,17,38,69,23,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,7,Shirak Giumri,Shirak,28,4,7,17,21,64,19,https://www.rsssf.org/tablesa/arme06.html
+2006,Liga,,8,Ulysses Yerevan,Ulisses,28,5,2,21,31,66,17,https://www.rsssf.org/tablesa/arme06.html
+2007,Liga,,1,Pyunik,Pyunik,28,18,3,7,58,22,57,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,2,Banants,Urartu,28,16,4,8,56,26,52,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,3,Mika,Mika,28,14,8,6,42,24,50,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,4,Ararat Yerevan,Ararat Yerevan,28,15,4,9,49,42,49,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,5,Gandzasar,Gandzasar Kapan,28,11,6,11,35,31,39,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,6,Shirak,Shirak,28,9,7,12,27,37,34,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,7,Ulisses,Ulisses,28,8,6,14,21,46,30,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,8,Kilikia,Kilikia,28,1,2,25,10,70,5,https://en.wikipedia.org/wiki/2007_Armenian_Premier_League
+2007,Liga,,1,Pyunik Yerevan,Pyunik,28,18,3,7,58,22,57,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,2,Banants Yerevan,Urartu,28,16,4,8,56,26,52,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,3,Mika Ashtarak,Mika,28,14,8,6,42,24,50,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,4,Ararat Yerevan,Ararat Yerevan,28,15,4,9,49,42,49,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,5,Gandzasar Kapan,Gandzasar Kapan,28,11,6,11,35,31,39,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,6,Shirak Giumri,Shirak,28,9,7,12,27,37,34,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,7,Ulysses Yerevan,Ulisses,28,8,6,14,21,46,30,https://www.rsssf.org/tablesa/arme07.html
+2007,Liga,,8,Kilikia Yerevan,Kilikia,28,1,2,25,10,70,5,https://www.rsssf.org/tablesa/arme07.html
+2008,Liga,,1,Pyunik,Pyunik,28,18,5,5,40,18,59,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,2,Ararat Yerevan,Ararat Yerevan,28,18,5,5,48,23,59,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,3,Gandzasar Kapan,Gandzasar Kapan,28,13,8,7,39,27,47,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,4,Mika,Mika,28,13,7,8,38,28,46,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,5,Banants,Urartu,28,11,8,9,34,25,41,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,6,Ulisses,Ulisses,28,7,8,13,19,29,29,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,7,Shirak,Shirak,28,5,4,19,15,40,19,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,8,Kilikia,Kilikia,28,2,5,21,21,64,11,https://en.wikipedia.org/wiki/2008_Armenian_Premier_League
+2008,Liga,,1,Ararat Yerevan,Ararat Yerevan,28,18,5,5,48,23,59,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,2,Pyunik Yerevan,Pyunik,28,18,5,5,40,18,59,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,3,Gandzasar Kapan,Gandzasar Kapan,28,13,8,7,39,27,47,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,4,Mika Yerevan,Mika,28,13,7,8,38,28,46,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,5,Banants Yerevan,Urartu,28,11,8,9,34,25,41,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,6,Ulysses Yerevan,Ulisses,28,7,8,13,19,29,29,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,7,Shirak Giumri,Shirak,28,5,4,19,15,40,19,https://www.rsssf.org/tablesa/arme08.html
+2008,Liga,,8,Kilikia Yerevan,Kilikia,28,2,5,21,21,64,11,https://www.rsssf.org/tablesa/arme08.html
+2009,Liga,,1,Pyunik,Pyunik,28,20,5,3,64,13,65,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,2,Mika,Mika,28,18,4,6,59,34,58,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,3,Ulisses,Ulisses,28,16,5,7,47,25,53,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,4,Banants,Urartu,28,13,5,10,40,29,44,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,5,Gandzasar Kapan,Gandzasar Kapan,28,12,2,14,32,47,38,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,6,Shirak,Shirak,28,5,8,15,24,55,23,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,7,Kilikia,Kilikia,28,5,5,18,22,51,20,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,8,Ararat Yerevan,Ararat Yerevan,28,2,8,18,20,54,14,https://en.wikipedia.org/wiki/2009_Armenian_Premier_League
+2009,Liga,,1,Pyunik Yerevan,Pyunik,28,20,5,3,64,13,65,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,2,Mika Yerevan,Mika,28,18,4,6,59,34,58,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,3,Ulysses Yerevan,Ulisses,28,16,5,7,47,25,53,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,4,Banants Yerevan,Urartu,28,13,5,10,40,29,44,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,5,Gandzasar Kapan,Gandzasar Kapan,28,12,2,14,32,47,38,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,6,Shirak Giumri,Shirak,28,5,8,15,24,55,23,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,7,Kilikia Yerevan,Kilikia,28,5,5,18,22,51,20,https://www.rsssf.org/tablesa/arme09.html
+2009,Liga,,8,Ararat Yerevan,Ararat Yerevan,28,2,8,18,20,54,14,https://www.rsssf.org/tablesa/arme09.html
+2010,Liga,,1,Pyunik,Pyunik,28,20,5,3,73,22,65,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,2,Banants,Urartu,28,20,4,4,58,24,64,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,3,Ulisses,Ulisses,28,17,4,7,44,23,55,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,4,Mika,Mika,28,14,4,10,47,31,46,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,5,Impulse,Impuls,28,10,7,11,29,43,37,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,6,Gandzasar Kapan,Gandzasar Kapan,28,8,3,17,24,45,27,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,7,Kilikia,Kilikia,28,4,3,21,19,60,15,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,8,Shirak,Shirak,28,2,4,22,22,68,10,https://en.wikipedia.org/wiki/2010_Armenian_Premier_League
+2010,Liga,,1,Pyunik Yerevan,Pyunik,28,20,5,3,73,22,65,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,2,Banants Yerevan,Urartu,28,20,4,4,58,24,64,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,3,Ulysses Yerevan,Ulisses,28,17,4,7,44,23,55,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,4,Mika Yerevan,Mika,28,14,4,10,47,31,46,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,5,Impuls Dilijan,Impuls,28,10,7,11,29,43,37,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,6,Gandzasar Kapan,Gandzasar Kapan,28,8,3,17,24,45,27,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,7,Kilikia Yerevan,Kilikia,28,4,3,21,19,60,15,https://www.rsssf.org/tablesa/arme2010.html
+2010,Liga,,8,Shirak Giumri,Shirak,28,2,4,22,22,68,10,https://www.rsssf.org/tablesa/arme2010.html
+2011,Liga,,1,Ulisses,Ulisses,28,15,8,5,38,22,53,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,2,Pyunik,Pyunik,28,12,10,6,33,28,46,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,3,Gandzasar Kapan,Gandzasar Kapan,28,12,10,6,31,18,46,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,4,Banants,Urartu,28,12,8,8,42,30,44,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,5,Mika,Mika,28,12,8,8,36,25,44,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,6,Impulse,Impuls,28,10,7,11,37,36,37,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,7,Shirak,Shirak,28,6,7,15,27,42,25,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,8,Ararat Yerevan,Ararat Yerevan,28,2,4,22,14,57,10,https://en.wikipedia.org/wiki/2011_Armenian_Premier_League
+2011,Liga,,1,Ulysses Yerevan,Ulisses,28,15,8,5,38,22,53,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,2,Pyunik Yerevan,Pyunik,28,12,10,6,33,28,46,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,3,Gandzasar Kapan,Gandzasar Kapan,28,12,10,6,31,18,46,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,4,Banants Yerevan,Urartu,28,12,8,8,42,30,44,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,5,Mika Yerevan,Mika,28,12,8,8,36,25,44,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,6,Impuls Dilijan,Impuls,28,10,7,11,37,36,37,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,7,Shirak Giumri,Shirak,28,6,7,15,27,42,25,https://www.rsssf.org/tablesa/arme2011.html
+2011,Liga,,8,Ararat Yerevan,Ararat Yerevan,28,2,4,22,14,57,10,https://www.rsssf.org/tablesa/arme2011.html
+2012/13,Liga,,1,Shirak,Shirak,42,26,10,6,70,38,88,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,2,Mika,Mika,42,24,7,11,57,39,79,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,3,Gandzasar Kapan,Gandzasar Kapan,42,18,13,11,48,37,67,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,4,Pyunik,Pyunik,42,19,6,17,67,51,63,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,5,Impuls,Impuls,42,18,6,18,66,65,60,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,6,Ulisses,Ulisses,42,11,12,19,41,50,45,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,7,Ararat Yerevan,Ararat Yerevan,42,9,6,27,27,70,33,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,8,Banants,Urartu,42,5,16,21,37,64,31,https://en.wikipedia.org/wiki/2012–13_Armenian_Premier_League
+2012/13,Liga,,1,Shirak (Giumri),Shirak,42,26,10,6,70,38,88,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,2,Mika (Yerevan),Mika,42,24,7,11,57,40,79,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,3,Gandzasar (Kapan),Gandzasar Kapan,42,18,13,11,48,37,67,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,4,Pyunik (Yerevan),Pyunik,42,19,6,17,67,51,63,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,5,Impuls (Dilijan),Impuls,42,18,6,18,66,65,60,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,6,Ulysses (Yerevan),Ulisses,42,11,12,19,41,50,45,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,7,Ararat (Yerevan),Ararat Yerevan,42,9,6,27,28,69,33,https://www.rsssf.org/tablesa/arme2013.html
+2012/13,Liga,,8,Banants (Yerevan),Urartu,42,5,16,21,37,64,31,https://www.rsssf.org/tablesa/arme2013.html
+2013/14,Liga,,1,Banants,Urartu,28,14,8,6,38,23,50,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,2,Shirak,Shirak,28,13,8,7,48,31,47,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,3,Mika,Mika,28,12,11,5,36,27,47,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,4,Ararat Yerevan,Ararat Yerevan,28,12,8,8,30,23,44,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,5,Gandzasar Kapan,Gandzasar Kapan,28,8,11,9,36,31,35,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,6,Pyunik,Pyunik,28,8,8,12,41,39,32,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,7,Ulisses,Ulisses,28,7,4,17,21,46,25,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,8,Alashkert,Alashkert,28,6,6,16,38,69,24,https://en.wikipedia.org/wiki/2013–14_Armenian_Premier_League
+2013/14,Liga,,1,Banants (Yerevan),Urartu,28,14,8,6,38,23,50,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,2,Shirak (Giumri),Shirak,28,13,8,7,48,31,47,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,3,Mika (Yerevan),Mika,28,12,11,5,36,27,47,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,4,Ararat (Yerevan),Ararat Yerevan,28,12,8,8,30,23,44,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,5,Gandzasar (Kapan),Gandzasar Kapan,28,8,11,9,36,31,35,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,6,Pyunik (Yerevan),Pyunik,28,8,8,12,41,39,32,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,7,Ulysses (Yerevan),Ulisses,28,7,4,17,21,45,25,https://www.rsssf.org/tablesa/arme2014.html
+2013/14,Liga,,8,Alashkert (Yerevan),Alashkert,28,6,6,16,38,69,24,https://www.rsssf.org/tablesa/arme2014.html
+2014/15,Liga,,1,Pyunik,Pyunik,28,19,4,5,58,26,61,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,2,Ulisses,Ulisses,28,15,5,8,43,32,50,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,3,Shirak,Shirak,28,14,7,7,51,32,49,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,4,Alashkert,Alashkert,28,10,8,10,32,35,38,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,5,Mika,Mika,28,9,10,9,33,34,37,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,6,Banants,Urartu,28,8,8,12,42,46,32,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,7,Gandzasar,Gandzasar Kapan,28,7,8,13,31,44,29,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,8,Ararat,Ararat Yerevan,28,3,4,21,28,69,13,https://en.wikipedia.org/wiki/2014–15_Armenian_Premier_League
+2014/15,Liga,,1,Pyunik (Yerevan),Pyunik,28,19,4,5,58,26,61,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,2,Ulysses (Yerevan),Ulisses,28,15,5,8,43,32,50,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,3,Shirak (Giumri),Shirak,28,14,7,7,51,32,49,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,4,Alashkert (Yerevan),Alashkert,28,10,8,10,32,35,38,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,5,Mika (Yerevan),Mika,28,9,10,9,33,34,37,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,6,Banants (Yerevan),Urartu,28,8,8,12,42,46,32,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,7,Gandzasar (Kapan),Gandzasar Kapan,28,7,8,13,31,44,29,https://www.rsssf.org/tablesa/arme2015.html
+2014/15,Liga,,8,Ararat (Yerevan),Ararat Yerevan,28,3,4,21,28,69,13,https://www.rsssf.org/tablesa/arme2015.html
+2015/16,Liga,,1,Alashkert,Alashkert,28,16,7,5,50,24,55,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,2,Shirak,Shirak,28,15,7,6,41,27,52,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,3,Pyunik,Pyunik,28,13,9,6,44,21,48,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,4,Gandzasar Kapan,Gandzasar Kapan,28,11,12,5,35,27,45,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,5,Ararat Yerevan,Ararat Yerevan,28,9,10,9,28,31,37,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,6,Banants,Urartu,28,7,12,9,36,34,33,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,7,Mika,Mika,28,9,5,14,30,32,32,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,8,Ulisses,Ulisses,28,0,2,26,8,76,2,https://en.wikipedia.org/wiki/2015–16_Armenian_Premier_League
+2015/16,Liga,,1,Alashkert (Yerevan),Alashkert,28,16,7,5,50,24,55,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,2,Shirak (Giumri),Shirak,28,15,7,6,41,27,52,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,3,Pyunik (Yerevan),Pyunik,28,13,9,6,44,21,48,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,4,Gandzasar (Kapan),Gandzasar Kapan,28,11,12,5,35,27,45,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,5,Ararat (Yerevan),Ararat Yerevan,28,9,10,9,28,31,37,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,6,Banants (Yerevan),Urartu,28,7,12,9,36,34,33,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,7,Mika (Yerevan),Mika,28,9,5,14,30,32,32,https://www.rsssf.org/tablesa/arme2016.html
+2015/16,Liga,,8,Ulysses (Yerevan),Ulisses,28,0,2,26,8,76,2,https://www.rsssf.org/tablesa/arme2016.html
+2016/17,Liga,,1,Alashkert,Alashkert,30,19,7,4,59,26,64,https://en.wikipedia.org/wiki/2016–17_Armenian_Premier_League
+2016/17,Liga,,2,Gandzasar Kapan,Gandzasar Kapan,30,17,6,7,38,24,57,https://en.wikipedia.org/wiki/2016–17_Armenian_Premier_League
+2016/17,Liga,,3,Shirak,Shirak,30,16,5,9,31,24,53,https://en.wikipedia.org/wiki/2016–17_Armenian_Premier_League
+2016/17,Liga,,4,Pyunik,Pyunik,30,12,9,9,35,27,45,https://en.wikipedia.org/wiki/2016–17_Armenian_Premier_League
+2016/17,Liga,,5,Banants,Urartu,30,5,6,19,18,44,21,https://en.wikipedia.org/wiki/2016–17_Armenian_Premier_League
+2016/17,Liga,,6,Ararat Yerevan,Ararat Yerevan,30,3,3,24,17,53,12,https://en.wikipedia.org/wiki/2016–17_Armenian_Premier_League
+2016/17,Liga,,1,Alashkert (Yerevan),Alashkert,30,19,7,4,59,26,64,https://www.rsssf.org/tablesa/arme2017.html
+2016/17,Liga,,2,Gandzasar (Kapan),Gandzasar Kapan,30,17,6,7,38,24,57,https://www.rsssf.org/tablesa/arme2017.html
+2016/17,Liga,,3,Shirak (Giumri),Shirak,30,16,5,9,31,24,53,https://www.rsssf.org/tablesa/arme2017.html
+2016/17,Liga,,4,Pyunik (Yerevan),Pyunik,30,12,9,9,35,27,45,https://www.rsssf.org/tablesa/arme2017.html
+2016/17,Liga,,5,Banants (Yerevan),Urartu,30,5,6,19,18,44,21,https://www.rsssf.org/tablesa/arme2017.html
+2016/17,Liga,,6,Ararat (Yerevan),Ararat Yerevan,30,3,3,24,17,53,12,https://www.rsssf.org/tablesa/arme2017.html
+2017/18,Liga,,1,Alashkert,Alashkert,30,14,8,8,44,31,50,https://en.wikipedia.org/wiki/2017–18_Armenian_Premier_League
+2017/18,Liga,,2,Banants,Urartu,30,11,11,8,42,34,44,https://en.wikipedia.org/wiki/2017–18_Armenian_Premier_League
+2017/18,Liga,,3,Gandzasar Kapan,Gandzasar Kapan,30,11,10,9,43,34,43,https://en.wikipedia.org/wiki/2017–18_Armenian_Premier_League
+2017/18,Liga,,4,Shirak,Shirak,30,14,8,8,37,31,38,https://en.wikipedia.org/wiki/2017–18_Armenian_Premier_League
+2017/18,Liga,,5,Pyunik,Pyunik,30,9,9,12,37,41,36,https://en.wikipedia.org/wiki/2017–18_Armenian_Premier_League
+2017/18,Liga,,6,Ararat Yerevan,Ararat Yerevan,30,5,6,19,33,65,21,https://en.wikipedia.org/wiki/2017–18_Armenian_Premier_League
+2017/18,Liga,,1,Alashkert (Yerevan),Alashkert,30,14,8,8,44,31,50,https://www.rsssf.org/tablesa/arme2018.html
+2017/18,Liga,,2,Banants (Yerevan),Urartu,30,11,11,8,42,34,44,https://www.rsssf.org/tablesa/arme2018.html
+2017/18,Liga,,3,Gandzasar (Kapan),Gandzasar Kapan,30,11,10,9,43,34,43,https://www.rsssf.org/tablesa/arme2018.html
+2017/18,Liga,,4,Shirak (Giumri),Shirak,30,14,8,8,37,31,38,https://www.rsssf.org/tablesa/arme2018.html
+2017/18,Liga,,5,Pyunik (Yerevan),Pyunik,30,9,9,12,37,41,36,https://www.rsssf.org/tablesa/arme2018.html
+2017/18,Liga,,6,Ararat (Yerevan),Ararat Yerevan,30,5,6,19,33,65,21,https://www.rsssf.org/tablesa/arme2018.html
+2018/19,Liga,,1,Ararat-Armenia,Ararat-Armenia,32,18,7,7,53,28,61,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,2,Pyunik,Pyunik,32,18,6,8,46,32,60,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,3,Banants,Urartu,32,14,10,8,43,35,52,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,4,Alashkert,Alashkert,32,15,6,11,37,27,51,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,5,Lori,Lori,32,11,11,10,42,40,44,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,6,Gandzasar,Gandzasar Kapan,32,10,8,14,38,33,38,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,7,Shirak,Shirak,32,7,15,10,26,30,36,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,8,Artsakh,Noah,32,6,10,16,25,49,28,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,9,Ararat Yerevan,Ararat Yerevan,32,5,7,20,24,60,22,https://en.wikipedia.org/wiki/2018–19_Armenian_Premier_League
+2018/19,Liga,,1,Ararat-Armenia (Yerevan),Ararat-Armenia,32,18,7,7,53,28,61,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,2,Pyunik (Yerevan),Pyunik,32,18,6,8,46,32,60,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,3,Banants (Yerevan),Urartu,32,14,10,8,43,35,52,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,4,Alashkert (Yerevan),Alashkert,32,15,6,11,37,27,51,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,5,Lori (Vanadzor),Lori,32,11,11,10,42,40,44,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,6,Gandzasar (Kapan),Gandzasar Kapan,32,10,8,14,38,33,38,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,7,Shirak (Giumri),Shirak,32,7,15,10,26,30,36,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,8,Artsakh (Yerevan),Noah,32,6,10,16,25,49,28,https://www.rsssf.org/tablesa/arme2019.html
+2018/19,Liga,,9,Ararat (Yerevan),Ararat Yerevan,32,5,7,20,24,60,22,https://www.rsssf.org/tablesa/arme2019.html
+2019/20,Fase regular,,1,Ararat-Armenia,Ararat-Armenia,18,11,3,4,33,15,36,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,2,Lori,Lori,18,9,5,4,27,19,32,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,3,Alashkert,Alashkert,18,9,4,5,33,20,31,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,4,Ararat,Ararat Yerevan,18,9,4,5,25,18,31,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,5,Noah,Noah,18,9,3,6,25,19,30,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,6,Shirak,Shirak,18,8,4,6,25,18,28,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,7,Pyunik,Pyunik,18,7,2,9,35,36,23,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,8,Urartu,Urartu,18,6,5,7,22,24,23,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,9,Gandzasar,Gandzasar Kapan,18,4,6,8,20,25,18,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,10,Yerevan,FC Yerevan,18,0,0,18,11,62,0,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Fase regular,,1,Ararat-Armenia (Yerevan),Ararat-Armenia,18,11,3,4,33,15,36,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,2,Lori (Vanadzor),Lori,18,9,5,4,27,19,32,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,3,Alashkert (Yerevan),Alashkert,18,9,4,5,33,20,31,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,4,Ararat (Yerevan),Ararat Yerevan,18,9,4,5,25,18,31,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,5,Noah (Yerevan),Noah,18,9,3,6,25,19,30,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,6,Shirak (Giumri),Shirak,18,8,4,6,25,18,28,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,7,Pyunik (Yerevan),Pyunik,18,7,2,9,35,36,23,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,8,Urartu (Yerevan),Urartu,18,6,5,7,22,24,23,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,9,Gandzasar (Kapan),Gandzasar Kapan,18,4,6,8,20,25,18,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Fase regular,,10,Yerevan (Yerevan),FC Yerevan,18,0,0,18,11,62,0,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo do título,,1,Ararat-Armenia,Ararat-Armenia,28,15,7,6,45,23,52,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo do título,,2,Noah,Noah,28,14,6,8,37,27,48,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo do título,,3,Alashkert,Alashkert,28,14,5,9,51,31,47,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo do título,,4,Shirak,Shirak,28,13,7,8,40,30,46,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo do título,,5,Lori,Lori,27,10,10,7,35,33,40,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo do título,,6,Ararat,Ararat Yerevan,27,9,6,12,31,36,33,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo do título,,1,Ararat-Armenia (Yerevan),Ararat-Armenia,28,15,7,6,45,23,52,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo do título,,2,Noah (Yerevan),Noah,28,14,6,8,37,27,48,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo do título,,3,Alashkert (Yerevan),Alashkert,28,14,5,9,51,31,47,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo do título,,4,Shirak (Giumri),Shirak,28,13,7,8,40,30,46,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo do título,,5,Lori (Vanadzor),Lori,27,10,10,7,35,33,40,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo do título,,6,Ararat (Yerevan),Ararat Yerevan,27,9,6,12,31,36,33,https://www.rsssf.org/tablesa/arme2020.html
+2019/20,Grupo de rebaixamento,,1,Urartu,Urartu,22,8,6,8,26,27,30,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo de rebaixamento,,2,Pyunik,Pyunik,22,8,2,12,39,42,26,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2019/20,Grupo de rebaixamento,,3,Gandzasar,Gandzasar Kapan,22,6,7,9,25,29,25,https://en.wikipedia.org/wiki/2019–20_Armenian_Premier_League
+2020/21,Liga,,1,Alashkert,Alashkert,24,13,7,4,25,15,46,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,2,Noah,Noah,24,12,5,7,35,20,41,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,3,Urartu,Urartu,24,12,5,7,28,19,41,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,4,Ararat,Ararat Yerevan,24,11,7,6,34,18,40,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,5,Ararat-Armenia,Ararat-Armenia,24,10,8,6,32,17,38,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,6,Van,Van,24,9,4,11,25,30,31,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,7,Pyunik,Pyunik,24,6,7,11,20,18,25,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,8,Lori,Lori,24,7,2,15,16,44,23,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,9,Shirak,Shirak,24,2,7,15,19,53,13,https://en.wikipedia.org/wiki/2020–21_Armenian_Premier_League
+2020/21,Liga,,1,Alashkert (Yerevan),Alashkert,24,13,7,4,25,15,46,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,2,Noah (Yerevan),Noah,24,12,5,7,35,20,41,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,3,Urartu (Yerevan),Urartu,24,12,5,7,28,19,41,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,4,Ararat (Yerevan),Ararat Yerevan,24,11,7,6,34,18,40,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,5,Ararat-Armenia (Yerevan),Ararat-Armenia,24,10,8,6,32,17,38,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,6,Van (Charentsavan),Van,24,9,4,11,25,30,31,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,7,Pyunik (Yerevan),Pyunik,24,6,7,11,20,18,25,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,8,Shirak (Giumri),Shirak,24,2,7,15,19,53,13,https://www.rsssf.org/tablesa/arme2021.html
+2020/21,Liga,,9,-.Lori (Vanadzor),Lori,24,7,2,15,16,44,23,https://www.rsssf.org/tablesa/arme2021.html
+2021/22,Liga,,1,Pyunik,Pyunik,32,23,6,3,52,25,75,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,2,Ararat-Armenia,Ararat-Armenia,32,23,5,4,56,20,74,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,3,Alashkert,Alashkert,32,14,9,9,38,30,51,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,4,Ararat Yerevan,Ararat Yerevan,32,13,7,12,47,36,46,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,5,Urartu,Urartu,32,9,13,10,37,32,40,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,6,Noah,Noah,32,9,12,11,38,43,39,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,7,Noravank,Noravank,32,7,7,18,36,55,28,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,8,Van,Van,32,6,7,19,19,47,25,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,9,BKMA,BKMA Yerevan,32,4,6,22,25,60,18,https://en.wikipedia.org/wiki/2021–22_Armenian_Premier_League
+2021/22,Liga,,1,Pyunik (Yerevan),Pyunik,32,23,6,3,52,25,75,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,2,Ararat-Armenia (Yerevan),Ararat-Armenia,32,23,5,4,56,20,74,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,3,Alashkert (Yerevan),Alashkert,32,14,9,9,38,30,51,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,4,Ararat (Yerevan),Ararat Yerevan,32,13,7,12,47,36,46,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,5,Urartu (Yerevan),Urartu,32,9,13,10,37,32,40,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,6,Noah (Yerevan),Noah,32,9,12,11,38,43,39,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,7,Noravank (Vayk),Noravank,32,7,7,18,36,55,28,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,8,Van (Charentsavan),Van,32,6,7,19,19,47,25,https://www.rsssf.org/tablesa/arme2022.html
+2021/22,Liga,,9,BKMA (Yerevan),BKMA Yerevan,32,4,6,22,25,60,18,https://www.rsssf.org/tablesa/arme2022.html
+2022/23,Liga,,1,Urartu,Urartu,36,26,5,5,68,25,83,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,2,Pyunik,Pyunik,36,25,5,6,72,23,80,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,3,Ararat-Armenia,Ararat-Armenia,36,23,7,6,70,27,76,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,4,Alashkert,Alashkert,36,20,6,10,58,37,66,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,5,Van,Van,36,11,7,18,38,59,40,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,6,Ararat Yerevan,Ararat Yerevan,36,10,8,18,29,42,38,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,7,Shirak,Shirak,36,10,6,20,25,55,36,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,8,Noah,Noah,36,8,8,20,34,66,32,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,9,BKMA,BKMA Yerevan,36,7,11,18,36,53,32,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,10,Lernayin Artsakh,Lernayin Artsakh,36,5,7,24,16,59,22,https://en.wikipedia.org/wiki/2022–23_Armenian_Premier_League
+2022/23,Liga,,1,Urartu (Yerevan),Urartu,36,26,5,5,68,25,83,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,2,Pyunik (Yerevan),Pyunik,36,25,5,6,72,23,80,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,3,Ararat-Armenia (Yerevan),Ararat-Armenia,36,23,7,6,70,27,76,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,4,Alashkert (Yerevan),Alashkert,36,20,6,10,58,37,66,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,5,Van (Charentsavan),Van,36,11,7,18,38,59,40,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,6,Ararat (Yerevan),Ararat Yerevan,36,10,8,18,29,42,38,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,7,Shirak (Gyumri),Shirak,36,10,6,20,25,55,36,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,8,Noah (Yerevan),Noah,36,8,8,20,34,66,32,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,9,BKMA (Yerevan),BKMA Yerevan,36,7,11,18,36,53,32,https://www.rsssf.org/tablesa/arme2023.html
+2022/23,Liga,,10,Lernayin Artsakh (Goris),Lernayin Artsakh,36,5,7,24,16,59,22,https://www.rsssf.org/tablesa/arme2023.html
+2023/24,Liga,,1,Pyunik,Pyunik,36,24,10,2,84,28,82,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,2,Noah,Noah,36,26,2,8,69,33,80,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,3,Ararat-Armenia,Ararat-Armenia,36,23,6,7,73,34,75,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,4,Urartu,Urartu,36,13,11,12,49,49,50,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,5,Alashkert,Alashkert,36,13,6,17,54,56,45,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,6,Ararat Yerevan,Ararat Yerevan,36,13,6,17,39,50,45,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,7,West Armenia,West Armenia,36,11,4,21,43,73,37,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,8,Shirak,Shirak,36,8,9,19,28,46,33,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,9,Van,Van,36,8,8,20,32,67,32,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,10,BKMA,BKMA Yerevan,36,7,6,23,32,67,27,https://en.wikipedia.org/wiki/2023–24_Armenian_Premier_League
+2023/24,Liga,,1,Pyunik (Yerevan),Pyunik,36,24,10,2,84,28,82,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,2,Noah (Yerevan),Noah,36,26,2,8,69,33,80,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,3,Ararat-Armenia (Yerevan),Ararat-Armenia,36,23,6,7,73,34,75,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,4,Urartu (Yerevan),Urartu,36,13,11,12,49,49,50,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,5,Alashkert (Yerevan),Alashkert,36,13,6,17,54,56,45,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,6,Ararat (Yerevan),Ararat Yerevan,36,13,6,17,39,50,45,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,7,West Armenia (Yerevan),West Armenia,36,11,4,21,43,73,37,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,8,Shirak (Gyumri),Shirak,36,8,9,19,28,46,33,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,9,Van (Charentsavan),Van,36,8,8,20,32,67,32,https://www.rsssf.org/tablesa/arme2024.html
+2023/24,Liga,,10,BKMA (Yerevan),BKMA Yerevan,36,7,6,23,32,67,27,https://www.rsssf.org/tablesa/arme2024.html
+2024/25,Liga,,1,Noah,Noah,30,24,3,3,92,20,75,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,2,Ararat-Armenia,Ararat-Armenia,30,21,3,6,75,28,66,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,3,Urartu,Urartu,30,19,5,6,64,31,62,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,4,Pyunik,Pyunik,30,17,2,11,59,37,53,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,5,Van,Van,30,15,7,8,56,36,52,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,6,BKMA,BKMA Yerevan,30,10,6,14,44,54,36,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,7,Shirak,Shirak,30,10,5,15,30,50,35,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,8,Ararat Yerevan,Ararat Yerevan,30,9,5,16,36,59,32,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,9,Alashkert,Alashkert,30,6,8,16,24,52,26,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,10,West Armenia,West Armenia,30,7,2,21,22,78,23,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,11,Gandzasar Kapan,Gandzasar Kapan,30,2,4,24,16,73,10,https://en.wikipedia.org/wiki/2024–25_Armenian_Premier_League
+2024/25,Liga,,1,Noah (Abovyan),Noah,30,24,3,3,92,20,75,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,2,Ararat-Armenia (Yerevan),Ararat-Armenia,30,21,3,6,75,28,66,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,3,Urartu (Yerevan),Urartu,30,19,5,6,64,31,62,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,4,Pyunik (Yerevan),Pyunik,30,17,2,11,59,37,53,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,5,Van (Charencavan),Van,30,15,7,8,56,36,52,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,6,BKMA (Yerevan),BKMA Yerevan,30,10,6,14,44,54,36,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,7,Shirak (Gyumri),Shirak,30,10,5,15,30,50,35,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,8,Ararat (Yerevan),Ararat Yerevan,30,9,5,16,36,59,32,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,9,Alashkert (Abovyan),Alashkert,30,6,8,16,24,52,26,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,10,West Armenia (Yerevan),West Armenia,30,7,2,21,22,78,23,https://www.rsssf.org/tablesa/arme2025.html
+2024/25,Liga,,11,Gandzasar (Kapan),Gandzasar Kapan,30,2,4,24,16,73,10,https://www.rsssf.org/tablesa/arme2025.html
+2025/26,Liga,,1,Ararat-Armenia,Ararat-Armenia,27,18,6,3,50,25,60,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,2,Noah,Noah,27,16,8,3,61,19,56,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,3,Pyunik,Pyunik,27,17,4,6,37,18,55,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,4,Alashkert,Alashkert,27,16,5,6,42,23,53,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,5,Urartu,Urartu,27,14,7,6,43,26,49,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,6,Van,Van,27,9,4,14,27,40,31,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,7,BKMA,BKMA Yerevan,27,4,11,12,30,42,23,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,8,Gandzasar Kapan,Gandzasar Kapan,27,5,6,16,20,41,21,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,9,Ararat Yerevan,Ararat Yerevan,27,3,4,20,21,63,13,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,10,Shirak,Shirak,27,2,7,18,17,51,13,https://en.wikipedia.org/wiki/2025–26_Armenian_Premier_League
+2025/26,Liga,,1,Ararat-Armenia (Yerevan),Ararat-Armenia,27,18,6,3,50,25,60,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,2,Noah (Yerevan),Noah,27,16,8,3,61,19,56,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,3,Pyunik (Yerevan),Pyunik,27,17,4,6,37,18,55,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,4,Alashkert (Yerevan),Alashkert,27,16,5,6,42,23,53,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,5,Urartu (Yerevan),Urartu,27,14,7,6,45,26,49,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,6,Van (Charencavan),Van,27,9,4,14,27,40,31,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,7,BKMA (Yerevan),BKMA Yerevan,27,4,11,12,30,44,23,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,8,Gandzasar (Kapan),Gandzasar Kapan,27,5,6,16,20,41,21,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,9,Ararat (Yerevan),Ararat Yerevan,27,3,4,20,21,63,13,https://www.rsssf.org/tablesa/arme2026.html
+2025/26,Liga,,10,Shirak (Gyumri),Shirak,27,2,7,18,17,51,13,https://www.rsssf.org/tablesa/arme2026.html

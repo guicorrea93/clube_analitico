@@ -1,0 +1,16 @@
+{
+ "slug": "isl-1",
+ "nome": "Campeonato Islandês",
+ "nome_curto": "Islandês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "ISL",
+ "pais_nome": "Islândia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Islandês",
+ "menu_painel": "Islândia · 1ª divisão",
+ "do_painel": "do Campeonato Islandês",
+ "o_painel": "o Campeonato Islandês",
+ "observacao": "A 1ª divisão da Islândia desde 1912: a Úrvalsdeild (a \"Besta deild karla\" desde 2022). Até 1954, todos os jogos em Reykjavík; 1913 e 1914 com um só inscrito (o Fram, campeão sem jogos); 1929 em eliminatória; 2020 interrompido pela covid."
+}

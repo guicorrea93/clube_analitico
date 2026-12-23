@@ -1,0 +1,74 @@
+{{Infobox football league season
+  | season             = 1948
+  | name               = [[Úrvalsdeild]]
+  | prev_season = [[1947 Úrvalsdeild|1947]]
+  | next_season = [[1949 Úrvalsdeild|1949]]
+}}
+
+The '''1948 [[Úrvalsdeild]]''' is a season of top-flight [[Football in Iceland|Icelandic football]].
+==Overview==
+It was contested by 4 teams, and [[Knattspyrnufélag Reykjavíkur|KR]] won the championship.<ref name="rsssf">[https://www.rsssf.org/tablesi/ijshist.html Iceland Final League Tables 1912-1998].</ref> KR's Ólafur Hannesson was the top scorer with 4 goals.<ref name="topscorer">[https://www.rsssf.org/tablesi/ijstops.html Iceland - Topscorers].</ref>
+
+==Final league table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Q
+|winpoints=2
+
+|team1=KR |name_KR =[[Knattspyrnufélag Reykjavíkur|KR]]
+|team2=VIK|name_VIK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|team3=VAL|name_VAL=[[Valur men's football|Valur]]
+|team4=FRA|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+
+|win_KR =2|draw_KR =1|loss_KR =0|gf_KR =7|ga_KR =1|status_KR =C
+|win_VIK=1|draw_VIK=2|loss_VIK=0|gf_VIK=5|ga_VIK=4
+|win_VAL=1|draw_VAL=0|loss_VAL=2|gf_VAL=5|ga_VAL=9
+|win_FRA=0|draw_FRA=1|loss_FRA=2|gf_FRA=3|ga_FRA=6
+
+|col_C=green1|text_C=
+|result1=C
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete|source=[https://www.rsssf.org/tablesi/ijshist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|solid_cell=grey
+|team1=FRA|team2=KR|team3=VAL|team4=VÍK
+
+|name_FRA=[[Knattspyrnufélagið Fram|Fram]]
+|match_FRA_KR=0–2
+|match_FRA_VAL=2–3
+|match_FRA_VÍK=1–1
+
+|name_KR=[[Knattspyrnufélag Reykjavíkur|KR]]
+|match_KR_FRA=
+|match_KR_VAL=4–0
+|match_KR_VÍK=1–1
+
+|name_VAL=[[Valur men's football|Valur]]
+|match_VAL_FRA=
+|match_VAL_KR=
+|match_VAL_VÍK=2–3
+
+|name_VÍK=[[Knattspyrnufélagið Víkingur|Víkingur]]
+|match_VÍK_FRA=
+|match_VÍK_KR=
+|match_VÍK_VAL=
+
+|update=complete|source=
+}}
+
+==References==
+{{Reflist}}
+{{Úrvalsdeild seasons}}
+{{1947–48 in European football (UEFA)}}
+{{1948–49 in European football (UEFA)}}
+
+{{DEFAULTSORT:1948 Urvalsdeild}}
+[[Category:Besta deild karla seasons]]
+[[Category:1948 in European association football leagues|Iceland]]
+[[Category:1948 in Icelandic sport|Urvalsdeild]]
+
+
+{{Iceland-footy-competition-stub}}

@@ -1,0 +1,69 @@
+<noinclude>{{main|2025–26 Russian Premier League}}
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eng.premierliga.ru/tournament-table/ Premier Liga]
+
+<!--Update team qualifications here (defined below)-->
+|result13=RPO | result14=RPO |result15=REL |result16=REL
+
+<!-- Head-to-head-->
+
+<!--Update team positions here-->
+|team_order = ZEN, KRA, LOK, SPA, CSK, BAL, DMO, RUB, AKH, ROS, KRY, ORE, AKR, DMA, PNN, SOC
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+| update = complete
+|win_AKH=9  |draw_AKH=10 |loss_AKH=11 |gf_AKH=35 |ga_AKH=39 <!-- Akhmat Grozny-->
+|win_AKR=6  |draw_AKR=9  |loss_AKR=15 |gf_AKR=35 |ga_AKR=53 <!-- Akron Tolyatti-->
+|win_BAL=11 |draw_BAL=13 |loss_BAL=6  |gf_BAL=38 |ga_BAL=21 <!-- Baltika Kaliningrad -->
+|win_CSK=15 |draw_CSK=6  |loss_CSK=9  |gf_CSK=44 |ga_CSK=33 <!-- CSKA Moscow -->
+|win_DMA=5  |draw_DMA=11 |loss_DMA=14 |gf_DMA=19 |ga_DMA=37 <!-- Dynamo Makhachkala -->
+|win_DMO=12 |draw_DMO=9  |loss_DMO=9  |gf_DMO=51 |ga_DMO=40 <!-- Dynamo Moscow -->
+|win_KRA=20 |draw_KRA=6  |loss_KRA=4  |gf_KRA=60 |ga_KRA=23 <!-- Krasnodar -->
+|win_KRY=8  |draw_KRY=8  |loss_KRY=14 |gf_KRY=35 |ga_KRY=50 <!-- Krylia Sovetov Samara -->
+|win_LOK=14 |draw_LOK=11 |loss_LOK=5  |gf_LOK=54 |ga_LOK=39 <!-- Lokomotiv Moscow -->
+|win_ORE=7  |draw_ORE=8  |loss_ORE=15 |gf_ORE=29 |ga_ORE=44 <!-- Orenburg -->
+|win_PNN=6  |draw_PNN=5  |loss_PNN=19 |gf_PNN=26 |ga_PNN=50 <!-- Pari Nizhny Novgorod -->
+|win_ROS=8  |draw_ROS=9  |loss_ROS=13 |gf_ROS=25 |ga_ROS=32 <!-- Rostov -->
+|win_RUB=11 |draw_RUB=10 |loss_RUB=9  |gf_RUB=29 |ga_RUB=30 <!-- Rubin Kazan -->
+|win_SOC=6  |draw_SOC=4  |loss_SOC=20 |gf_SOC=29 |ga_SOC=60 <!-- Sochi -->
+|win_SPA=15 |draw_SPA=7  |loss_SPA=8  |gf_SPA=47 |ga_SPA=39 <!-- Spartak Moscow -->
+|win_ZEN=20 |draw_ZEN=8  |loss_ZEN=2  |gf_ZEN=53 |ga_ZEN=19 <!-- Zenit Saint Petersburg -->
+
+<!--status-->
+|status_ZEN = C
+|status_AKR = O
+|status_DMA = O
+|status_SOC = R
+|status_PNN = R
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKH= [[FC Akhmat Grozny|Akhmat Grozny]]
+|name_AKR= [[FC Akron Tolyatti|Akron Tolyatti]]
+|name_BAL= [[FC Baltika Kaliningrad|Baltika Kaliningrad]]
+|name_CSK= [[PFC CSKA Moscow|CSKA Moscow]]
+|name_DMA= [[FC Dynamo Makhachkala|Dynamo Makhachkala]]
+|name_DMO= [[FC Dynamo Moscow|Dynamo Moscow]]
+|name_KRA= [[FC Krasnodar|Krasnodar]]
+|name_KRY= [[PFC Krylia Sovetov Samara|Krylia Sovetov Samara]]
+|name_LOK= [[FC Lokomotiv Moscow|Lokomotiv Moscow]]
+|name_ORE= [[FC Orenburg|Orenburg]]
+|name_PNN= [[FC Pari Nizhny Novgorod|Pari Nizhny Novgorod]]
+|name_ROS= [[FC Rostov|Rostov]]
+|name_RUB= [[FC Rubin Kazan|Rubin Kazan]]
+|name_SOC= [[PFC Sochi|Sochi]]
+|name_SPA= [[FC Spartak Moscow|Spartak Moscow]]
+|name_ZEN= [[FC Zenit Saint Petersburg|Zenit Saint Petersburg]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Matches won; 7) Goal difference; 8) Goals scored; 9) Away matches won; 10) Away goals scored; 11) Disciplinary points (3 for red card, 1 for caution), in ascending order; 9) 2024–25 position (not applicable to final standings); 10) Play-off. Note: if teams tied on points did not play an equal number of head-to-head matches, head-to-head criteria are not considered for the standings.<ref>{{cite web|publisher=Russian Premier League|url=https://premierliga.ru/netcat_files/86/58/Reglament_RPL_2025_bez_prilozheniya_.pdf|title=2025–26 Premier League regulations article 18|language=ru}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_RPO=red2    |text_RPO=Qualification to [[2025–26 Russian Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1    |text_REL=Relegation to [[2026–27 Russian First League|First League]]
+}}<noinclude>
+{{Template reference list}}
+[[Category:Russian Premier League templates]]
+[[Category:2025–26 association football standings in Europe templates|Russia]]</noinclude>
