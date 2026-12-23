@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 139, de 1900 a 2026; 97 sem jogos.
-- **Jogos:** 14339 (14317 com placar); **gols:** 31869; **gols com autor:** 167 (1%); **cartões:** 0.
-- **Clubes:** 107; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 1430 linhas.
+- **Edições:** 140, de 1900 a 2026; 97 sem jogos.
+- **Jogos:** 14341 (14321 com placar); **gols:** 31884; **gols com autor:** 146 (0%); **cartões:** 0.
+- **Clubes:** 120; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 1471 linhas.
 - **No banco:** sim; **último commit do pacote:** 5a2fdd07.
-- **Observação da competição:** 3º nível argentino de 1900 a 2026, com o nome de cada época: Tercera División (1900-1910), Segunda División (1911-1926), División Intermedia (1927-1932), Tercera División (1933-1949), Primera División Amateur (1950-1961), Segunda División (1962-1973), Primera División C (1974-1985) e Primera B Metropolitana (1986/87 em diante, os clubes diretamente filiados à AFA). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914 e 1919-1926; dois grupos em 2014. Jogos de 1986/87 em diante; antes, só o campeão. O 3º nível do interior (Torneo del Interior, Argentino A, Federal A) fica de fora.
+- **Observação da competição:** 3º nível argentino de 1900 a 2026, com o nome de cada época: Tercera División (1900-1910), Segunda División (1911-1926), División Intermedia (1927-1932), Tercera División (1933-1949), Primera División Amateur (1950-1961), Segunda División (1962-1973), Primera División C (1974-1985) e Primera B Metropolitana (1986/87 em diante, os clubes diretamente filiados à AFA). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914 e 1919-1926; dois grupos em 2014, sem campeão; 2019/20 cancelado, sem campeão, e o Torneo Transición 2020 à parte. Jogos de 1986/87 em diante; antes, só o campeão. O 3º nível do interior (Torneo del Interior, Argentino A, Federal A) fica de fora.
 
 ## 2. Edições, fontes e regras
 
@@ -27,7 +27,10 @@ Escopo A (ok do Guilherme, 16/12/2026): o 3º nível de cada época, de 1900 a 2
   Liga profissional não teve 3º nível ("not played"): uma edição só, a da Asociación.
 - Times reservas e terceiros times que jogaram (e ganharam) o 3º nível: "II" e "III" no nome; "A", "B", "C": o clube tinha
   vários times no mesmo nível.
-- 1967: sem campeão ("not awarded"). 2014: dois grupos, cada um com seu campeão (Chacarita e Los Andes): duas edições.
+- 1967: sem campeão ("not awarded"). 2014: dois grupos, duas edições, sem campeão (D-153, 23/12/2026: como a D-49 da
+  arg-2; subiram Chacarita, Los Andes e Villa Dálmine). 2019/20 (cancelado, sem campeão) e o Torneo Transición 2020
+  (Almirante Brown campeão, sem vice) são duas edições (D-154, 23/12/2026: como a arg-2).
+- 1920 Asociación: campeão Dock Sud (D-155: a AFA, pela Wikipédia es; a RSSSF dá o Sportivo Avellaneda II).
 Fora do escopo: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A: competição paralela, a ver depois), os
 Torneos Zonales Noroeste e Sureste de 1986/87 a 1992/93 (acesso à Nacional B com os clubes do interior), os Relegation
 Tournaments e os playoffs contra a 4ª divisão (vão com a 4ª), o Torneo Apertura de 1986 da Primera C (transição) e os
@@ -41,7 +44,7 @@ data/coleta/arg-1/rsssf/). 2012/13 (a página anual não traz o 3º nível) e 20
 campeão da lista.
 ```
 
-**Edições:** 139, uma por título da lista de campeões do terceiro nível da RSSSF (`arg3champ.html`): ligas rivais em 1912-1914 (Asociación x Federación) e 1919-1926 (Asociación x Amateurs); dois grupos em 2014, cada um com seu campeão. 1967 sem campeão ("not awarded"). 2025 e 2026: campeão pela página da temporada (a lista vai até 2024). Sem jogos de 1900 a 1985 (só o campeão; a RSSSF tem as tabelas de 1937-1969, sem jogos, ainda não lidas).
+**Edições:** 140, uma por título da lista de campeões do terceiro nível da RSSSF (`arg3champ.html`): ligas rivais em 1912-1914 (Asociación x Federación) e 1919-1926 (Asociación x Amateurs); dois grupos em 2014, sem campeão (D-153, como a D-49 da arg-2). 2019/20 cancelado pela pandemia, sem campeão, e o Torneo Transición 2020 como edição própria, com o Almirante Brown campeão e sem vice (D-154). 1920 da Asociación: campeão o Dock Sud (D-155; a RSSSF dá o Sportivo Avellaneda II). 1967 sem campeão ("not awarded"). 2025 e 2026: campeão pela página da temporada (a lista vai até 2024). Sem jogos de 1900 a 1985 (só o campeão e, onde a lista da Wikipédia es tem, o vice; a RSSSF tem as tabelas de 1937-1969, sem jogos, ainda não lidas). 2004/05 sem os jogos da fase regular (só as tabelas).
 
 **Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-3/rsssf/arg3-*.html`, 1986/87-2009/10; de 2010/11 em diante, a seção da Primera B das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página são a conferência. Wikipédia em espanhol: os jogos de 2012/13 (a página anual da RSSSF não traz o 3º nível) e de 2026, e a ficha como segunda fonte do campeão.
 
@@ -51,10 +54,10 @@ campeão da lista.
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 19.
-- **Edições com alguma tabela divergente** (21; motivo no relatório, na edição): 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2005/06, 2011/12, 2015, 2017/18.
+- **Edições em que todas as tabelas fecham com os jogos:** 22.
+- **Edições com alguma tabela divergente** (19; motivo no relatório, na edição): 1986/87, 1988/89, 1989/90, 1990/91, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2001/02, 2002/03, 2003/04, 2005/06, 2011/12, 2015, 2017/18.
 - **Edições sem tabela para conferir** (99): 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912 Asociación, 1912 Federación, 1913 Asociación, 1913 Federación, 1914 Asociación, 1914 Federación, 1915, 1916, 1917, 1918, 1919 Asociación, 1919 Amateurs, 1920 Asociación, 1920 Amateurs, 1921 Asociación, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Asociación, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1925 Amateurs, 1926 Asociación, 1926 Amateurs, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 2004/05, 2026.
-- **Edições com menos jogos que o esperado:** 1988/89 (262 de 263), 2011/12 (431 de 432), 2024 (476 de 952).
+- **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1998/99 (319 de 318), 2000/01 (393 de 392), 2001/02 (482 de 480), 2002/03 (426 de 424), 2005/06 (384 de 383), 2006/07 (476 de 475), 2007/08 (433 de 432), 2009/10 (426 de 425).
 
 ## 4. Cobertura de cada campo, por década
@@ -71,11 +74,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1980s | 10 | 1095 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 1096 | 99% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 3096 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 3938 | 100% | 0% | 97% | 6% | 0% | 0% | 2% | 0.0 |
-| 2010s | 12 | 3973 | 100% | 0% | 98% | 2% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 2237 | 100% | 0% | 97% | 1% | 0% | 0% | 0% | 0.0 |
+| 2010s | 12 | 3922 | 100% | 0% | 98% | 58% | 49% | 0% | 0% | 0.0 |
+| 2020s | 7 | 2289 | 100% | 0% | 97% | 80% | 79% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -96,7 +99,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001/02: 22 clubes
 - 2002/03: 23 clubes
 - 2003/04: 22 clubes
-- 2004/05: 7 clubes
+- 2004/05: 21 clubes
 - 2005/06 a 2006/07: 22 clubes
 - 2007/08 a 2009/10: 21 clubes
 - 2010/11: 22 clubes
@@ -108,9 +111,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016/17: 19 clubes
 - 2017/18: 18 clubes
 - 2018/19: 20 clubes
-- 2019/20: 18 clubes
-- 2021 a 2022: 17 clubes
-- 2023: 18 clubes
+- 2019/20 a 2020: 18 clubes
+- 2021 a 2023: 17 clubes
 - 2024: 22 clubes
 - 2025: 21 clubes
 - 2026: 22 clubes
@@ -157,188 +159,191 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986/87 a 2013/14: Primera B Metropolitana <ano>
 - 2014 Grupo A: Primera B Metropolitana <ano> – Grupo A
 - 2014 Grupo B: Primera B Metropolitana <ano> – Grupo B
-- 2015 a 2026: Primera B Metropolitana <ano>
+- 2015 a 2019/20: Primera B Metropolitana <ano>
+- 2020: Primera B Metropolitana <ano> – Torneo Transición
+- 2021 a 2026: Primera B Metropolitana <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1900 a 1985: mata-mata
+- 1900 a 1985: 
 - 1986/87: pontos corridos
-- 1987/88: pontos corridos + mata-mata
-- 1988/89: 2 grupos + mata-mata
+- 1987/88 a 1988/89: pontos corridos + mata-mata
 - 1989/90 a 1990/91: pontos corridos
 - 1991/92: pontos corridos + mata-mata
 - 1992/93: pontos corridos
-- 1993/94 a 1997/98: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1998/99: pontos corridos + mata-mata + pontos corridos
-- 1999/00 a 2001/02: pontos corridos + mata-mata
-- 2002/03: pontos corridos + mata-mata + desempate + 3 grupos
-- 2003/04: pontos corridos + mata-mata + desempate + pontos corridos + mata-mata
-- 2004/05: mata-mata + desempate
+- 1993/94 a 2001/02: pontos corridos + mata-mata
+- 2002/03: pontos corridos + 3 grupos + mata-mata + desempate
+- 2003/04: pontos corridos + mata-mata + desempate
+- 2004/05: pontos corridos (Apertura e Clausura, só as tabelas) + mata-mata + desempate
 - 2005/06: 2 grupos + mata-mata + desempate
-- 2006/07: pontos corridos + mata-mata + desempate + pontos corridos + mata-mata
-- 2007/08 a 2009/10: pontos corridos + mata-mata + desempate
-- 2010/11: desempate + pontos corridos + mata-mata
-- 2011/12: pontos corridos + mata-mata + desempate
+- 2006/07 a 2011/12: pontos corridos + mata-mata + desempate
 - 2012/13 a 2013/14: pontos corridos + mata-mata
 - 2014 Grupo A: pontos corridos
 - 2014 Grupo B a 2015: pontos corridos + mata-mata
 - 2016: pontos corridos
 - 2016/17 a 2018/19: pontos corridos + mata-mata
-- 2019/20: pontos corridos + mata-mata + desempate + pontos corridos
-- 2021: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2022: pontos corridos + mata-mata + pontos corridos
-- 2023: pontos corridos + mata-mata + desempate + pontos corridos + mata-mata
-- 2024: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2025: pontos corridos + mata-mata + pontos corridos
-- 2026: pontos corridos + mata-mata
+- 2019/20: pontos corridos
+- 2020: pontos corridos + mata-mata + desempate
+- 2021 a 2022: pontos corridos + mata-mata
+- 2023: pontos corridos + mata-mata + desempate
+- 2024 a 2026: pontos corridos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 1987/88: Primeira fase (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
-- 1988/89: Fase única (grupos, 2 grupos); Reducido (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico)
+- 1987/88: Primeira fase (liga); Reducido: quartas de final (mata_mata, ida_volta); Final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1988/89: Fase única (liga); Reducido (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico)
 - 1991/92: Primeira fase (liga); Final (mata_mata, jogo_unico)
-- 1993/94: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 1994/95: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 1995/96: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 1996/97: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 1997/98: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 1998/99: Apertura (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga)
+- 1993/94: Apertura (liga); Clausura (liga); Reducido: quartas de final (mata_mata, ida_volta); Final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1994/95: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1995/96: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1996/97: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1997/98: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 1998/99: Apertura (liga); Clausura (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 1999/00: Fase única (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2000/01: Fase única (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2001/02: Fase única (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
-- 2002/03: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta); Clausura (grupos, 3 grupos)
-- 2003/04: Apertura (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
+- 2002/03: Apertura (liga); Clausura (grupos, 3 grupos); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
+- 2003/04: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2004/05: Reducido: 1ª fase (mata_mata, ida_volta); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: 3ª fase (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2005/06: Fase única (grupos, 2 grupos); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
-- 2006/07: Apertura (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
+- 2006/07: Apertura (liga); Clausura (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2007/08: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2008/09: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2009/10: Fase única (liga); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
-- 2010/11: Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta); Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, ida_volta)
+- 2010/11: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2011/12: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
 - 2012/13: Fase única (liga); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2013/14: Fase única (liga); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2014 Grupo B: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, ida_volta)
 - 2015: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, ida_volta)
 - 2016/17: Fase única (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
-- 2017/18: Primeira fase (liga); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2017/18: Primeira fase (liga); Final (mata_mata, jogo_unico); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2018/19: Fase única (liga); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
-- 2019/20: Apertura (liga); Reducido (mata_mata, jogo_unico); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico); Desempate do 3º acesso (contra o Federal A) (liga); Clausura (liga); Transición: 1º acesso (liga)
-- 2021: Apertura (liga); Reducido (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 2022: Apertura (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, ida_volta); Clausura (liga)
-- 2023: Apertura (liga); Reducido (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate do 3º acesso (liga); Clausura (liga); Final (mata_mata, ida_volta)
-- 2024: Apertura (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga); Final (mata_mata, ida_volta)
-- 2025: Apertura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Clausura (liga)
+- 2019/20: Apertura (liga); Clausura (liga)
+- 2020: Transición: 1º acesso (liga); Reducido (mata_mata, jogo_unico); Reducido: quartas de final (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, jogo_unico); Desempate do 3º acesso (contra o Federal A) (liga)
+- 2021: Apertura (liga); Clausura (liga); Final (mata_mata, ida_volta); Reducido (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 2022: Apertura (liga); Clausura (liga); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, jogo_unico); Reducido: semifinal (mata_mata, jogo_unico); Reducido: final (mata_mata, ida_volta)
+- 2023: Apertura (liga); Clausura (liga); Reducido (mata_mata, ida_volta); Final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Desempate do 3º acesso (contra o Federal A) (liga)
+- 2024: Apertura (liga); Clausura (liga); Reducido: 1ª fase (mata_mata, ida_volta); Final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
+- 2025: Apertura (liga); Clausura (liga); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta)
 - 2026: Fase única (liga); Reducido: 1ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 39 edições
-- RSSSF: 3 edições
+- calculada: 37 edições
+- RSSSF: 5 edições
+- calculada: tabelas publicadas da 1ª fase: 1 edições
 
 **Observações das edições:**
 
 - 1900: sem jogos: a RSSSF só tem o campeão (lista de campeões)
 - 1901: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1902: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1903: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1904: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1905: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1906: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1907: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1908: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1902: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá o vice "Colegio Nacional del Sud" (clube fora do cadastro: fica sem vice)
+- 1903: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Lomas Juniors pela lista da Wikipédia es ("Lomas Juniors"; fonte única)
+- 1904: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá "Estudiantes IV" (quarto time); fica o da RSSSF (III "B"); vice Alumni (terceiro time) pela lista da Wikipédia es ("Alumni III"; fonte única)
+- 1905: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá "Alumni II" (reservas); fica o da RSSSF (Alumni III); a lista da Wikipédia es dá o vice "Tiro Federal Argentino (SF)" (clube fora do cadastro: fica sem vice)
+- 1906: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá o vice "Gath & Chávez II" (clube fora do cadastro: fica sem vice)
+- 1907: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá "Atlanta", sem designação; fica o da RSSSF (Atlanta "A"); vice Gimnasia de Buenos Aires (reservas) pela lista da Wikipédia es ("Gimnasia y Esgrima II"; fonte única)
+- 1908: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá "Banfield", sem designação; fica o da RSSSF (Banfield FC "A"); vice Independiente (reservas) pela lista da Wikipédia es ("Independiente II"; fonte única)
 - 1909: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1910: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1911: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1910: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Argentino de Quilmes (terceiro time) pela lista da Wikipédia es ("Argentino de Quilmes III"; fonte única)
+- 1911: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá "Riachuelo II" (reservas), com link para o Club Sportivo Barracas (o Riachuelo se fundiu a ele em 1913); fica o da RSSSF (Riachuelo "B"); vice Olivos pela lista da Wikipédia es ("Olivos"; fonte única)
 - 1912 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1912 Federación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1912 Federación: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Vélez Sarsfield pela lista da Wikipédia es ("Argentino de Vélez Sarsfield"; fonte única)
 - 1913 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
 - 1913 Federación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1914 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1914 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Germinal pela lista da Wikipédia es ("Germinal"; fonte única)
 - 1914 Federación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
 - 1915: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1916: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1917: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1918: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1916: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice San Telmo pela lista da Wikipédia es ("San Telmo"; fonte única)
+- 1917: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Almagro pela lista da Wikipédia es ("Almagro"; fonte única)
+- 1918: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Del Plata pela lista da Wikipédia es ("Del Plata"; fonte única)
 - 1919 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
 - 1919 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1920 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1920 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1920 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões); campeão Dock Sud (D-155: a AFA, pela Wikipédia es, que o dá campeão vencendo o Huracán III na final; a lista da RSSSF dá o Sportivo Avellaneda II, que não está entre os participantes); vice Huracán (terceiro time) pela lista da Wikipédia es ("Huracán III"; fonte única)
+- 1920 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Racing Club (terceiro time) pela lista da Wikipédia es ("Racing III"; fonte única)
 - 1921 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1921 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1921 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Rañó pela lista da Wikipédia es ("Rañó"; fonte única)
 - 1922 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
 - 1922 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
 - 1923 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1923 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1924 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1924 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1923 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões); campeão com o nome de época Villa Acassuso (o Sportivo Acassuso de hoje, que usou esse nome de 1922 a 1925; Wikipédia es do Club Atlético Acassuso; D-29 a 3)
+- 1924 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões); o campeão "Leandro N. Alem" é outro clube, não o de General Rodríguez (fundado em 1925, pela Wikipédia es do clube; a lista da es dá "Leandro N. Alem (M)", sem link): clube à parte, sem cidade
+- 1924 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Platense (terceiro time) pela lista da Wikipédia es ("Platense III"; fonte única)
 - 1925 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1925 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1925 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Sportivo Palermo pela lista da Wikipédia es ("Sp. Palermo"; fonte única)
 - 1926 Asociación: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1926 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1927: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1928: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1929: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1930: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1931: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível
+- 1926 Amateurs: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá o vice "Villa Fischer" (clube fora do cadastro: fica sem vice)
+- 1927: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá o vice "Liniers" (clube fora do cadastro: fica sem vice)
+- 1928: sem jogos: a RSSSF só tem o campeão (lista de campeões); a lista da Wikipédia es dá o vice "Caseros" (clube fora do cadastro: fica sem vice)
+- 1929: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Libertad (Argentina) pela lista da Wikipédia es ("Libertad"; fonte única)
+- 1930: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Barracas Juniors pela lista da Wikipédia es ("Barracas Juniors"; fonte única)
+- 1931: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível; vice Albion (Argentina) pela lista da Wikipédia es ("Albión"; fonte única)
 - 1932: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível
-- 1933: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível
-- 1934: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível
-- 1935: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1936: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1937: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1938: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1939: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1940: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1941: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1942: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1943: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1944: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1945: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1946: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1947: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1948: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1949: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1950: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1951: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1952: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1953: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1954: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1955: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1956: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1957: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1958: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1959: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1960: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1961: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1962: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1963: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1964: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1965: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1966: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
+- 1933: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível; vice Excursionistas (terceiro time) pela lista da Wikipédia es ("Excursionistas III"; fonte única)
+- 1934: sem jogos: a RSSSF só tem o campeão (lista de campeões); a Liga profissional não teve 3º nível; vice Almagro (terceiro time) pela lista da Wikipédia es ("Almagro III B"; fonte única)
+- 1935: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice 25 de Mayo pela lista da Wikipédia es ("25 de mayo"; fonte única)
+- 1936: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Boulogne (Argentina) pela lista da Wikipédia es ("Boulogne"; fonte única)
+- 1937: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Los Andes pela lista da Wikipédia es ("Los Andes"; fonte única)
+- 1938: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Sportivo Palermo pela lista da Wikipédia es ("Sportivo Palermo"; fonte única)
+- 1939: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Nueva Chicago pela lista da Wikipédia es ("Nueva Chicago"; fonte única)
+- 1940: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Sportivo Alsina pela lista da Wikipédia es ("Sportivo Alsina"; fonte única)
+- 1941: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Justo José de Urquiza pela lista da Wikipédia es ("J. J. Urquiza"; fonte única)
+- 1942: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Social y Deportivo Liniers pela lista da Wikipédia es ("Liniers"; fonte única)
+- 1943: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Sportivo Alsina pela lista da Wikipédia es ("Sportivo Alsina"; fonte única)
+- 1944: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Argentino de Quilmes pela lista da Wikipédia es ("Argentino de Quilmes"; fonte única)
+- 1945: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Colegiales pela lista da Wikipédia es ("Colegiales"; fonte única)
+- 1946: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Colegiales pela lista da Wikipédia es ("Colegiales"; fonte única)
+- 1947: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Barracas Central pela lista da Wikipédia es ("Barracas Central"; fonte única)
+- 1948: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Sportivo Acassuso pela lista da Wikipédia es ("Acassuso"; fonte única)
+- 1949: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Justo José de Urquiza pela lista da Wikipédia es ("J. J. Urquiza"; fonte única)
+- 1950: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Tiro Federal pela lista da Wikipédia es ("Tiro Federal (R)"; fonte única)
+- 1951: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Central Córdoba de Rosario pela lista da Wikipédia es ("Central Córdoba (R)"; fonte única)
+- 1952: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Colegiales pela lista da Wikipédia es ("Colegiales"; fonte única)
+- 1953: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Flandria pela lista da Wikipédia es ("Flandria"; fonte única)
+- 1954: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Colegiales pela lista da Wikipédia es ("Colegiales"; fonte única)
+- 1955: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Tiro Federal pela lista da Wikipédia es ("Tiro Federal (R)"; fonte única)
+- 1956: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Los Andes pela lista da Wikipédia es ("Los Andes"; fonte única)
+- 1957: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Defensores de Belgrano pela lista da Wikipédia es ("Defensores de Belgrano"; fonte única)
+- 1958: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Argentino de Quilmes pela lista da Wikipédia es ("Argentino de Quilmes"; fonte única)
+- 1959: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Argentino de Quilmes pela lista da Wikipédia es ("Argentino de Quilmes"; fonte única)
+- 1960: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Almirante Brown pela lista da Wikipédia es ("Almirante Brown"; fonte única)
+- 1961: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Colón pela lista da Wikipédia es ("Colón"; fonte única)
+- 1962: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Villa Dálmine pela lista da Wikipédia es ("Villa Dálmine"; fonte única)
+- 1963: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice All Boys pela lista da Wikipédia es ("All Boys"; fonte única)
+- 1964: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Defensores de Cambaceres pela lista da Wikipédia es ("Defensores de Cambaceres"; fonte única)
+- 1965: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Estudiantes de Buenos Aires pela lista da Wikipédia es ("Estudiantes (BA)"; fonte única)
+- 1966: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice General Mitre pela lista da Wikipédia es ("General Mitre"; fonte única)
 - 1967: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); título não atribuído ("not awarded")
-- 1968: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1969: sem jogos: a RSSSF só tem a tabela final (arg3hist.html)
-- 1970: sem jogos: a RSSSF só tem o campeão (lista de campeões); Deportivo Morón foi o 1º da fase regular (30 rodadas); o título foi decidido no grupo final, com Ferro Carril Oeste campeão e Almirante Brown vice (D-26)
-- 1971: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1972: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1973: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1974: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1975: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1976: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1977: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1978: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1979: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1980: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1981: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1982: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1983: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1984: sem jogos: a RSSSF só tem o campeão (lista de campeões)
-- 1985: sem jogos: a RSSSF só tem o campeão (lista de campeões)
+- 1968: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Justo José de Urquiza pela lista da Wikipédia es ("J. J. Urquiza"; fonte única)
+- 1969: sem jogos: a RSSSF só tem a tabela final (arg3hist.html); vice Central Córdoba de Rosario pela lista da Wikipédia es ("Central Córdoba (R)"; fonte única)
+- 1970: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Argentino de Quilmes pela lista da Wikipédia es ("Argentino de Quilmes"; fonte única)
+- 1971: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Tigre pela lista da Wikipédia es ("Tigre"; fonte única)
+- 1972: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Flandria pela lista da Wikipédia es ("Flandria"; fonte única)
+- 1973: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Sportivo Dock Sud pela lista da Wikipédia es ("Dock Sud"; fonte única)
+- 1974: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Sarmiento pela lista da Wikipédia es ("Sarmiento (J)"; fonte única)
+- 1975: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice El Porvenir pela lista da Wikipédia es ("El Porvenir"; fonte única)
+- 1976: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Argentino de Quilmes pela lista da Wikipédia es ("Argentino de Quilmes"; fonte única)
+- 1977: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Deportivo Español pela lista da Wikipédia es ("Deportivo Español"; fonte única)
+- 1978: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Deportivo Morón pela lista da Wikipédia es ("Deportivo Morón"; fonte única)
+- 1979: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Deportivo Morón pela lista da Wikipédia es ("Deportivo Morón"; fonte única)
+- 1980: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Central Córdoba de Rosario pela lista da Wikipédia es ("Central Córdoba (R)"; fonte única)
+- 1981: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Chacarita Juniors pela lista da Wikipédia es ("Chacarita Juniors"; fonte única)
+- 1982: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Defensores Unidos pela lista da Wikipédia es ("Defensores Unidos"; fonte única)
+- 1983: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Almagro pela lista da Wikipédia es ("Almagro"; fonte única)
+- 1984: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Almagro pela lista da Wikipédia es ("Almagro"; fonte única)
+- 1985: sem jogos: a RSSSF só tem o campeão (lista de campeões); vice Tristán Suárez pela lista da Wikipédia es ("Tristán Suárez"; fonte única)
+- 1986/87: a soma dos jogos não fecha com as tabelas da RSSSF e da Wikipédia es (iguais entre si) em Nueva Chicago x All Boys (fecham All Boys 0-1 Nueva Chicago em 16/08/1986 ou Nueva Chicago 3-2 All Boys em 13/12/1986); fica o placar da RSSSF (sem 3ª fonte)
+- 1993/94: a soma dos jogos não fecha com as tabelas da RSSSF e da Wikipédia es (iguais entre si) em Colegiales x Argentino de Rosario (fecham 2-1 em 21/08/1993 ou 0-1 em 18/12/1993); fica o placar da RSSSF (sem 3ª fonte)
+- 1999/00: a soma dos jogos não fecha com as tabelas da RSSSF e da Wikipédia es (iguais entre si) em Sarmiento x Berazategui (fecham 2-2 em 30/10/1999 ou Berazategui 3-6 Sarmiento em 08/04/2000); fica o placar da RSSSF (sem 3ª fonte)
+- 2001/02: a soma dos jogos não fecha com as tabelas da RSSSF e da Wikipédia es (iguais entre si) em San Telmo x Argentino de Quilmes (3-2 em 28/07/2001), Defensores de Cambaceres x Flandria (0-2 em 12/08/2001 ou Flandria 3-1 em 23/02/2002) e San Miguel x Ituzaingó (3-1 em 31/07/2001 ou Ituzaingó 1-2 em 05/03/2002); fica o placar da RSSSF (sem 3ª fonte)
+- 2003/04: a soma dos jogos não fecha com as tabelas da RSSSF e da Wikipédia es (iguais entre si) em Deportivo Español x Talleres (0-2 em 07/12/2003) e Deportivo Laferrere x Tigre (2-0 em 02/12/2003 ou Tigre 3-0 em 29/02/2004); fica o placar da RSSSF (sem 3ª fonte)
+- 2004/05: jogos da fase regular sem fonte (a RSSSF e a Wikipédia es só têm as tabelas do Apertura, do Clausura e a "Total"): a classificação é a tabela "Total" da RSSSF (21 clubes, na ordem dela) com os jogos do Reducido somados (D-02); vice Platense, vencedor do Reducido (a Wikipédia es: subcampeón Platense)
 - 2012/13: a página anual da RSSSF não traz o 3º nível: jogos pela Wikipédia em espanhol
-- 2014 Grupo A: torneio de transição de 2014 em dois grupos, cada um com seu campeão e acesso
-- 2014 Grupo B: torneio de transição de 2014 em dois grupos, cada um com seu campeão e acesso; com o Torneo Reducido do ano (pelo 3º acesso, com clubes dos dois grupos)
-- 2019/20: Apertura e Clausura de 2019/20 interrompidos pela pandemia (sem campeão nem rebaixamento); o título e os acessos saíram do Campeonato Transición de 2020-21
+- 2014 Grupo A: torneio de transição de 2014 em dois grupos, sem campeão (D-153): subiram o 1º de cada grupo (Chacarita Juniors e Los Andes) e o vencedor do Reducido (Villa Dálmine); a RSSSF dá o Chacarita, 1º do Grupo A, como campeão
+- 2014 Grupo B: torneio de transição de 2014 em dois grupos, sem campeão (D-153): subiram o 1º de cada grupo (Chacarita Juniors e Los Andes) e o vencedor do Reducido (Villa Dálmine); a RSSSF dá o Los Andes, 1º do Grupo B, como campeão; com o Torneo Reducido do ano (pelo 3º acesso, com clubes dos dois grupos)
+- 2019/20: cancelado pela pandemia, sem campeão nem rebaixamento (D-154; a Wikipédia es: "Cancelado sin definición"): o Apertura foi jogado e o Clausura, interrompido; o título e os acessos saíram do Torneo Transición (edição 2020)
+- 2020: Torneo Transición (dez/2020 a fev/2021), separado do 2019/20 cancelado (D-154): campeão Almirante Brown, sem vice (a Wikipédia es: "subcampeón: No hubo"); subiram também o Tristán Suárez (vencedor do Reducido) e o San Telmo
 - 2025: a lista de campeões da RSSSF vai até 2024: campeão pela página da temporada (o Midland ganhou o Apertura e o Clausura e subiu direto, sem final)
 - 2026: pela Wikipédia em espanhol (a RSSSF ainda não tem; D-30): campeão Excursionistas; falta a volta da final do reducido (até 19/12/2026)
 
@@ -355,8 +360,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Almirante Brown: 4
 - Talleres de Remedios de Escalada: 4
 - Alumni (terceiro time): 3
+- Sportivo Acassuso: 3
 - Sportivo Alsina: 3
-- Los Andes: 3
 - Estudiantes de Buenos Aires: 3
 - Barracas Central: 3
 - Colegiales: 3
@@ -367,12 +372,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Estudiantes de Buenos Aires (terceiro time): 2
 - Huracán (terceiro time): 2
 - Racing Club (terceiro time): 2
-- Sportivo Acassuso: 2
+- Los Andes: 2
 - Nueva Chicago: 2
 - Comunicaciones (Argentina): 2
 - Argentino de Rosario: 2
 - Defensa y Justicia: 2
-- Chacarita Juniors: 2
 - Atlanta: 2
 - Platense: 2
 - Flandria: 2
@@ -393,14 +397,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Sportivo Palermo: 1
 - San Fernando: 1
 - Sportivo Barracas (terceiro time): 1
-- Sportivo Avellaneda (reservas): 1
+- Sportivo Dock Sud: 1
 - Oriente del Sud: 1
 - Villa Crespo: 1
 - Central Argentino (reservas): 1
-- Nacional (Asociación Amateurs): 1
+- Nacional de Adrogué: 1
 - Bristol (Argentina): 1
-- Villa Acassuso: 1
-- Leandro N. Alem: 1
+- Leandro N. Alem (1924): 1
 - Sportivo Balcarce (reservas): 1
 - Perla del Plata: 1
 - Libertad (Argentina): 1
@@ -421,6 +424,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - San Miguel (Argentina): 1
 - Quilmes: 1
 - Ituzaingó: 1
+- Chacarita Juniors: 1
 - Ferro Carril Oeste: 1
 - Tigre: 1
 - Villa San Carlos: 1
@@ -428,7 +432,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Defensores Unidos: 1
 - Ferrocarril Midland: 1
 - Excursionistas: 1
-- Sem campeão: 1967
+- Sem campeão: 1967, 2014 Grupo A, 2014 Grupo B, 2019/20
 
 **Campeão e vice de cada edição:**
 
@@ -437,100 +441,100 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1900 | Alumni (terceiro time) | — |
 | 1901 | Alumni (terceiro time) | — |
 | 1902 | Lomas Juniors | — |
-| 1903 | Estudiantes de Buenos Aires (terceiro time) | — |
-| 1904 | Estudiantes de Buenos Aires (terceiro time) | — |
+| 1903 | Estudiantes de Buenos Aires (terceiro time) | Lomas Juniors |
+| 1904 | Estudiantes de Buenos Aires (terceiro time) | Alumni (terceiro time) |
 | 1905 | Alumni (terceiro time) | — |
 | 1906 | Gimnasia de Buenos Aires | — |
-| 1907 | Atlanta (time A) | — |
-| 1908 | Banfield (time A) | — |
+| 1907 | Atlanta (time A) | Gimnasia de Buenos Aires (reservas) |
+| 1908 | Banfield (time A) | Independiente (reservas) |
 | 1909 | Ferro Carril Oeste (reservas) | — |
-| 1910 | Instituto Americano (reservas) | — |
-| 1911 | Riachuelo (time B) | — |
+| 1910 | Instituto Americano (reservas) | Argentino de Quilmes (terceiro time) |
+| 1911 | Riachuelo (time B) | Olivos |
 | 1912 Asociación | Banfield | — |
-| 1912 Federación | Tigre (reservas) | — |
+| 1912 Federación | Tigre (reservas) | Vélez Sarsfield |
 | 1913 Asociación | Ferro Carril Oeste (terceiro time) | — |
 | 1913 Federación | Estudiantes (terceiro time) | — |
-| 1914 Asociación | San Lorenzo | — |
+| 1914 Asociación | San Lorenzo | Germinal |
 | 1914 Federación | Tigre Juniors | — |
 | 1915 | Martínez | — |
-| 1916 | Huracán (terceiro time) | — |
-| 1917 | Sportivo Palermo | — |
-| 1918 | San Fernando | — |
+| 1916 | Huracán (terceiro time) | San Telmo |
+| 1917 | Sportivo Palermo | Almagro |
+| 1918 | San Fernando | Del Plata |
 | 1919 Asociación | El Porvenir | — |
 | 1919 Amateurs | Sportivo Barracas (terceiro time) | — |
-| 1920 Asociación | Sportivo Avellaneda (reservas) | — |
-| 1920 Amateurs | Oriente del Sud | — |
+| 1920 Asociación | Sportivo Dock Sud | Huracán (terceiro time) |
+| 1920 Amateurs | Oriente del Sud | Racing Club (terceiro time) |
 | 1921 Asociación | Huracán (terceiro time) | — |
-| 1921 Amateurs | Villa Crespo | — |
+| 1921 Amateurs | Villa Crespo | Rañó |
 | 1922 Asociación | Central Argentino (reservas) | — |
-| 1922 Amateurs | Nacional (Asociación Amateurs) | — |
+| 1922 Amateurs | Nacional de Adrogué | — |
 | 1923 Asociación | Bristol (Argentina) | — |
-| 1923 Amateurs | Villa Acassuso | — |
-| 1924 Asociación | Leandro N. Alem | — |
-| 1924 Amateurs | Racing Club (terceiro time) | — |
+| 1923 Amateurs | Sportivo Acassuso | — |
+| 1924 Asociación | Leandro N. Alem (1924) | — |
+| 1924 Amateurs | Racing Club (terceiro time) | Platense (terceiro time) |
 | 1925 Asociación | Sportivo Balcarce (reservas) | — |
-| 1925 Amateurs | Perla del Plata | — |
+| 1925 Amateurs | Perla del Plata | Sportivo Palermo |
 | 1926 Asociación | Libertad (Argentina) | — |
 | 1926 Amateurs | Racing Club (terceiro time) | — |
 | 1927 | Unión de Caseros | — |
 | 1928 | Sportivo Acassuso | — |
-| 1929 | Gimnasia y Esgrima de Lanús | — |
-| 1930 | La Paternal | — |
-| 1931 | 25 de Mayo | — |
+| 1929 | Gimnasia y Esgrima de Lanús | Libertad (Argentina) |
+| 1930 | La Paternal | Barracas Juniors |
+| 1931 | 25 de Mayo | Albion (Argentina) |
 | 1932 | Sportivo Alsina | — |
-| 1933 | Sportivo Alsina (terceiro time) | — |
-| 1934 | Excursionistas (terceiro time) | — |
-| 1935 | Progresista | — |
-| 1936 | Sportivo Alsina | — |
-| 1937 | Sportivo Acassuso | — |
-| 1938 | Los Andes | — |
-| 1939 | Boulogne (Argentina) | — |
-| 1940 | Nueva Chicago | — |
-| 1941 | Sportivo Alsina | — |
-| 1942 | Estudiantes de Buenos Aires | — |
-| 1943 | El Porvenir | — |
-| 1944 | Barracas Central | — |
-| 1945 | Argentino de Quilmes | — |
-| 1946 | All Boys | — |
-| 1947 | Colegiales | — |
-| 1948 | Barracas Central | — |
-| 1949 | San Telmo | — |
-| 1950 | All Boys | — |
-| 1951 | Tiro Federal | — |
-| 1952 | Central Córdoba de Rosario | — |
-| 1953 | Defensores de Belgrano | — |
-| 1954 | El Porvenir | — |
-| 1955 | Colegiales | — |
-| 1956 | San Telmo | — |
-| 1957 | Los Andes | — |
-| 1958 | Defensores de Belgrano | — |
-| 1959 | Deportivo Morón | — |
-| 1960 | Deportivo Español | — |
-| 1961 | San Telmo | — |
-| 1962 | Deportivo Italiano | — |
-| 1963 | Villa Dálmine | — |
-| 1964 | Arsenal de Sarandí | — |
-| 1965 | Almirante Brown | — |
-| 1966 | Estudiantes de Buenos Aires | — |
+| 1933 | Sportivo Alsina (terceiro time) | Excursionistas (terceiro time) |
+| 1934 | Excursionistas (terceiro time) | Almagro (terceiro time) |
+| 1935 | Progresista | 25 de Mayo |
+| 1936 | Sportivo Alsina | Boulogne (Argentina) |
+| 1937 | Sportivo Acassuso | Los Andes |
+| 1938 | Los Andes | Sportivo Palermo |
+| 1939 | Boulogne (Argentina) | Nueva Chicago |
+| 1940 | Nueva Chicago | Sportivo Alsina |
+| 1941 | Sportivo Alsina | Justo José de Urquiza |
+| 1942 | Estudiantes de Buenos Aires | Social y Deportivo Liniers |
+| 1943 | El Porvenir | Sportivo Alsina |
+| 1944 | Barracas Central | Argentino de Quilmes |
+| 1945 | Argentino de Quilmes | Colegiales |
+| 1946 | All Boys | Colegiales |
+| 1947 | Colegiales | Barracas Central |
+| 1948 | Barracas Central | Sportivo Acassuso |
+| 1949 | San Telmo | Justo José de Urquiza |
+| 1950 | All Boys | Tiro Federal |
+| 1951 | Tiro Federal | Central Córdoba de Rosario |
+| 1952 | Central Córdoba de Rosario | Colegiales |
+| 1953 | Defensores de Belgrano | Flandria |
+| 1954 | El Porvenir | Colegiales |
+| 1955 | Colegiales | Tiro Federal |
+| 1956 | San Telmo | Los Andes |
+| 1957 | Los Andes | Defensores de Belgrano |
+| 1958 | Defensores de Belgrano | Argentino de Quilmes |
+| 1959 | Deportivo Morón | Argentino de Quilmes |
+| 1960 | Deportivo Español | Almirante Brown |
+| 1961 | San Telmo | Colón |
+| 1962 | Deportivo Italiano | Villa Dálmine |
+| 1963 | Villa Dálmine | All Boys |
+| 1964 | Arsenal de Sarandí | Defensores de Cambaceres |
+| 1965 | Almirante Brown | Estudiantes de Buenos Aires |
+| 1966 | Estudiantes de Buenos Aires | General Mitre |
 | 1967 | — | — |
-| 1968 | Comunicaciones (Argentina) | — |
-| 1969 | Comunicaciones (Argentina) | — |
-| 1970 | Talleres de Remedios de Escalada | — |
-| 1971 | Almagro | — |
-| 1972 | Defensores de Belgrano | — |
-| 1973 | Central Córdoba de Rosario | — |
-| 1974 | Deportivo Italiano | — |
-| 1975 | Villa Dálmine | — |
-| 1976 | Deportivo Armenio | — |
-| 1977 | Sarmiento | — |
-| 1978 | Talleres de Remedios de Escalada | — |
-| 1979 | Deportivo Español | — |
-| 1980 | Deportivo Morón | — |
-| 1981 | Lanús | — |
-| 1982 | Villa Dálmine | — |
-| 1983 | Argentino de Rosario | — |
-| 1984 | San Miguel (Argentina) | — |
-| 1985 | Defensa y Justicia | — |
+| 1968 | Comunicaciones (Argentina) | Justo José de Urquiza |
+| 1969 | Comunicaciones (Argentina) | Central Córdoba de Rosario |
+| 1970 | Talleres de Remedios de Escalada | Argentino de Quilmes |
+| 1971 | Almagro | Tigre |
+| 1972 | Defensores de Belgrano | Flandria |
+| 1973 | Central Córdoba de Rosario | Sportivo Dock Sud |
+| 1974 | Deportivo Italiano | Sarmiento |
+| 1975 | Villa Dálmine | El Porvenir |
+| 1976 | Deportivo Armenio | Argentino de Quilmes |
+| 1977 | Sarmiento | Deportivo Español |
+| 1978 | Talleres de Remedios de Escalada | Deportivo Morón |
+| 1979 | Deportivo Español | Deportivo Morón |
+| 1980 | Deportivo Morón | Central Córdoba de Rosario |
+| 1981 | Lanús | Chacarita Juniors |
+| 1982 | Villa Dálmine | Defensores Unidos |
+| 1983 | Argentino de Rosario | Almagro |
+| 1984 | San Miguel (Argentina) | Almagro |
+| 1985 | Defensa y Justicia | Tristán Suárez |
 | 1986/87 | Quilmes | Almirante Brown |
 | 1987/88 | Talleres de Remedios de Escalada | Almagro |
 | 1988/89 | Villa Dálmine | Argentino de Rosario |
@@ -544,12 +548,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1996/97 | Defensa y Justicia | Tristán Suárez |
 | 1997/98 | El Porvenir | Deportivo Armenio |
 | 1998/99 | Argentino de Rosario | Defensores de Belgrano |
-| 1999/00 | Estudiantes de Buenos Aires | Deportivo Italiano |
-| 2000/01 | Defensores de Belgrano | Sarmiento |
+| 1999/00 | Estudiantes de Buenos Aires | Sarmiento |
+| 2000/01 | Defensores de Belgrano | Temperley |
 | 2001/02 | Deportivo Español | Ferro Carril Oeste |
 | 2002/03 | Ferro Carril Oeste | Almirante Brown |
 | 2003/04 | Sarmiento | Atlanta |
-| 2004/05 | Tigre | Deportivo Morón |
+| 2004/05 | Tigre | Platense |
 | 2005/06 | Platense | Sarmiento |
 | 2006/07 | Almirante Brown | Estudiantes de Buenos Aires |
 | 2007/08 | All Boys | Deportivo Morón |
@@ -559,22 +563,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2011/12 | Sarmiento | Colegiales |
 | 2012/13 | Villa San Carlos | Platense |
 | 2013/14 | Nueva Chicago | Temperley |
-| 2014 Grupo A | Chacarita Juniors | Estudiantes de Buenos Aires |
-| 2014 Grupo B | Los Andes | Sportivo Acassuso |
+| 2014 Grupo A | — | — |
+| 2014 Grupo B | — | — |
 | 2015 | Brown de Adrogué | Estudiantes de Buenos Aires |
 | 2016 | Flandria | Atlanta |
 | 2016/17 | Deportivo Morón | Deportivo Riestra |
 | 2017/18 | Platense | Estudiantes de Buenos Aires |
 | 2018/19 | Barracas Central | Atlanta |
-| 2019/20 | Almirante Brown | Justo José de Urquiza |
+| 2019/20 | — | — |
+| 2020 | Almirante Brown | — |
 | 2021 | Flandria | Colegiales |
-| 2022 | Defensores Unidos | Colegiales |
+| 2022 | Defensores Unidos | Villa San Carlos |
 | 2023 | Talleres de Remedios de Escalada | San Miguel (Argentina) |
-| 2024 | Colegiales | Argentino de Quilmes |
+| 2024 | Colegiales | Los Andes |
 | 2025 | Ferrocarril Midland | Real Pilar |
 | 2026 | Excursionistas | Arsenal de Sarandí |
 
-**Rebaixados marcados na classificação:** 23 em 13 edições (só onde a tabela publicada marca a queda); quem mais caiu: Comunicaciones (Argentina) (2), Defensores Unidos (2), Defensores de Belgrano (2), Deportivo Merlo (2), Sportivo Dock Sud (1).
+**Rebaixados marcados na classificação:** 52 em 35 edições (só onde a tabela publicada marca a queda); quem mais caiu: Berazategui (3), Deportivo Merlo (3), Ituzaingó (3), Colegiales (3), Comunicaciones (Argentina) (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -584,7 +589,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/arg-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 12)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 21)
 
 - **arg2011 · 1501:** linha de «Svo Desamparados» apagada: confronto do 3º nível do interior (Argentino A): fora do escopo
 - **arg2011 · 1505:** linha de «Svo Desamparados» apagada: confronto do 3º nível do interior (Argentino A): fora do escopo
@@ -598,18 +603,42 @@ Registradas em `coleta/arg-3/explicacoes.py`; cada uma também aparece no relat�
 - **arg2021 · 1946:** «Championship Final» → «»: linha do índice da seção (não é título de fase)
 - **arg2021 · 1947:** «Torneo Reducido - Second Promotion Tournament» → «»: linha do índice da seção (não é título de fase)
 - **arg2021 · 1948:** «Torneo Complemento - Complement Tournament» → «»: linha do índice da seção (não é título de fase)
+- **arg3-89 · 355:** «[Suspended in 83'; not continued]» → «»: a nota fazia o leitor apagar o jogo e passá-la ao Morón x Arsenal do Reducido (a nota vai na observação do jogo, CORRIGE)
+- **arg2012 · 2383:** linha de «Suspended in 45'; continued Mar 14» apagada: 1º tempo de Nueva Chicago x Acassuso (suspenso aos 45'); o jogo, completado em 14/03, está na linha 2393 (a nota fazia o leitor apagar os dois e passá-la à final do Reducido)
+- **arg3-88 · 318:** «[Dec 12]» → «[dates?]»: rodada 21 com a data da rodada 20 ([Dec 12]): erro da página, sem data
+- **arg3-93 · 147:** «[Dec 12]» → «[dates?]»: rodada 8 em [Dec 12], entre a 7 (22/08) e a 9 (05/09): erro da página, sem data
+- **arg3-01 · 84:** «[Sep 12]» → «[dates?]»: rodada 6 em [Sep 12], o dia dos jogos adiados da rodada 1, com os mesmos clubes (Talleres, Merlo, Español, Brown e Colegiales com dois jogos no dia): sem data
+- **arg3-2010 · 570:** «[Apr 27]» → «[dates?]»: jogos da rodada 34 (26/03) em 27/04, o dia da rodada 40, com os mesmos clubes (provável 27/03): sem data
+- **arg3-2010 · 575:** «[Apr 28]» → «[dates?]»: jogos da rodada 34 (26/03) em 28/04, véspera da rodada 40 com os mesmos clubes (provável 28/03): sem data
+- **arg2018 · 2177:** «[Jun 5, Tue]» → «[May 5, Sat]»: quartas do Reducido em 5 de maio (Wikipédia es 2017-18; a página dá junho, depois das semifinais de 10 e 15/05)
+- **arg2018 · 2180:** «[Jun 6, Wed]» → «[May 6, Sun]»: quartas do Reducido em 6 de maio (Wikipédia es 2017-18; a página dá junho)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
 
 - **2017/18 · arg2018:1786:** [decidido fora de campo] abandonado no intervalo com 0-0; o tribunal deu 0-1 contra o Español e 0-0 para o Sacachispas (nota da página, como na arg-2 em 2016/17)
+- **1998/99 · arg3-99:111:** [vale o placar de campo, gm = 3, gv = 1, obs = abandonado aos 89' com 3-1; o placar valeu ("score allowed to stand")] abandonado aos 89' com 3-1, "score allowed to stand": vale o 3-1 (as tabelas contam: Tristán Suárez 34 J 51-33) (ARG3-011)
+- **2002/03 · arg3-03:113:** [vale o placar de campo, gm = 0, gv = 1, obs = abandonado aos 90' com 0-1; o placar valeu ("score allowed to stand")] abandonado aos 90' com 0-1, "score allowed to stand": vale o 0-1 (as tabelas contam: All Boys 22 J no Apertura) (ARG3-011)
+- **2001/02 · arg3-02:433:** [vale o placar de campo, gm = 0, gv = 5, obs = abandonado aos 83' com 0-5; o placar valeu ("score allowed to stand")] abandonado aos 83' com 0-5, "score allowed to stand": vale o 0-5 (as tabelas da RSSSF e da Wikipédia es só fecham assim: Sportivo Italiano 42 J 67-46, Sarmiento 42 J 62-72) (mesmo caso do ARG3-011)
+- **2002/03 · arg3-03:782:** [nota = ] jogo do Clausura, não a repetição do abandonado do Apertura (a nota "jogo repetido" sai) (ARG3-011)
+- **1987/88 · arg3-88:352:** [decidido fora de campo, gm = 0, gv = 1, obs = pontos para o Atlanta (decisão fora de campo: "later Deportivo Laferrere lost points (0-1)"); placar em campo 1-1, suspenso aos 55'] suspenso aos 55' com 1-1; depois o Laferrere perdeu os pontos (0-1): as tabelas contam a derrota (Atlanta 10-9-11) (ARG3-011)
+- **2005/06 · arg3-06:532:** [decidido fora de campo, gm = None, gv = None, obs = não jogado; o tribunal deu derrota aos dois ("awarded 0-1 against both"): a tabela publicada conta derrota para o San Telmo e para o Talleres] não jogado, derrota para os dois ("awarded 0-1 against both"): sem placar; a tabela publicada conta a derrota dos dois (Talleres 15-6-13 42-44) (ARG3-011)
+- **1988/89 · arg3-89:355:** [obs = suspenso aos 83' e não continuado; o placar valeu (as tabelas da RSSSF e da Wikipédia es contam o 3-0: Morón 30 J 41-40, Arsenal 30 J 31-40)] suspenso aos 83' e não continuado: vale o 3-0, que as tabelas contam (ARG3-012)
+- **2011/12 · arg2012:2393:** [obs = suspenso aos 45' em 03/03/2012 (rodada 29) e completado em 14/03/2012] suspenso aos 45' e completado em 14/03 (a Wikipédia es: fecha 29, Nueva Chicago 2-0 Acassuso, 14/03/2012) (ARG3-012)
+- **1998/99 · arg3-99:70:** [data = 1998-09-29] o resto do jogo (23') foi em 29/09/1998, a data ao lado do placar na página (ARG3-020)
+- **1997/98 · arg3-98:159:** [gm = 3, gv = 0, obs = placar trocado: a página da RSSSF dá 0-0; as tabelas da RSSSF e da Wikipédia es só fecham com 3-0 (Deportivo Armenio 52-39, San Telmo 31-45)] 0-0 na página; o 3-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
+- **2000/01 · arg3-01:18:** [gm = 0, gv = 0, obs = placar trocado: a página da RSSSF dá 0-1; as tabelas da RSSSF e da Wikipédia es só fecham com 0-0 (Defensores de Belgrano 57-40, Deportivo Morón 32-32)] 0-1 na página; o 0-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
 
 - **arg3-06 · 15:** tabela parcial no alto da página (32 dos 34 jogos); a final é a da linha 794
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
 
-- **2005/06:** 1ª fase em duas zonas com rodadas interzonais: a tabela da zona B (11 clubes, 20 jogos entre eles) conta também os 2 jogos interzonais de cada clube; por isso as linhas dela têm 2 jogos a mais que os jogos da zona. A tabela do alto da página (32 jogos) é parcial e fica fora (a final, com os 34, fecha).
+- **2005/06:** 1ª fase em duas zonas com rodadas interzonais: as tabelas das zonas (11 clubes, 20 jogos entre eles) contam também os 2 jogos interzonais de cada clube; por isso as linhas delas têm 2 jogos a mais que os jogos da zona. A tabela do alto da página (32 jogos) é parcial e fica fora (a final, com os 34, fecha).
+- **2005/06:** ARG3-015 (23/12/2026): o grupo de cada jogo da 1ª fase sai da zona dos dois clubes (os títulos "Zone B [Aug 20]", com a data, não eram lidos, e os jogos ficavam no grupo de cima); a 2ª fase (turno único contra os 11 da outra zona) fica sem grupo (antes, toda no grupo B).
+- **2005/06:** ARG3-011: San Telmo x Talleres (11/02/2006) não foi jogado e o tribunal deu derrota aos dois ("awarded 0-1 against both"): o jogo fica sem placar, e os números da fase regular na classificação vêm da tabela final publicada (34 jogos, com as duas derrotas), mais os do Reducido.
+- **2004/05:** ARG3-001 (23/12/2026): a página da RSSSF e a Wikipédia es não trazem os jogos do Apertura e do Clausura; as três tabelas da página (Apertura, Clausura e "Total") não eram lidas (a posição vem sem ponto).
+- **2019/20:** D-154 (23/12/2026, ARG3-006 e ARG3-007): só o Apertura e o Clausura interrompido; o Torneo Transición é a edição 2020. Antes, numa edição de 2019 a 2021, o leitor punha o Clausura (jan-mar/2020) em 2021 e o Transición de dezembro de 2020 em 2019.
 
 ### Identidade dos clubes
 
@@ -635,10 +664,11 @@ Nome único no mundo (plano de coleta): cidade antes; conferido com todos os pac
 
 ## 9. Pendências e próximos passos
 
-- Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Argentina; escopo A: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA). Ainda não está no banco.
-- Sem jogos de 1900 a 1985 (só o campeão da lista da RSSSF). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só pontos), ainda não lidas; a Wikipédia em espanhol pode ter as da Primera C de 1970-1985. Gols com autor só onde a página traz (167).
+- Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Argentina; escopo A: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA). No banco desde 16/12/2026; a versão com os achados ARG3-001 a ARG3-025 da revisão corrigidos (23/12/2026) ainda espera a recarga.
+- Sem jogos de 1900 a 1985 (o campeão da lista da RSSSF e, em 71 edições, o vice da lista da Wikipédia em espanhol, fonte única). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só pontos), ainda não lidas; a Wikipédia em espanhol pode ter as da Primera C de 1970-1985. Gols com autor só onde a página traz (167).
 - Fora do escopo, a ver depois: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A) como competição paralela; os Torneos Zonales de 1986/87-1992/93; o Torneo Apertura de 1986 da Primera C.
-- 2026: falta a volta da final do reducido (até 19/12/2026). 2014 Grupo B: a classificação traz os clubes do Grupo A que jogaram o reducido do ano (que vai nessa edição).
+- 2026: falta a volta da final do reducido (até 19/12/2026). 2014 sem campeão (D-153, como a D-49 da arg-2): Grupo B com o reducido do ano. 2019/20 sem campeão e o Torneo Transición 2020 à parte (D-154).
+- Leitor comum (rsssf_sul.py), contornado na arg-3: "not continued" lido como "continued"; título de grupo com data ("Zone B [Aug 20]") e tabela com a posição sem ponto não são lidos.
 - Segunda fonte do campeão só em 2012/13 e 2026 (ficha da Wikipédia); nos outros anos, só a lista da RSSSF.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-3.md`):

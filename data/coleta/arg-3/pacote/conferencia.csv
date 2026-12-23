@@ -23,15 +23,15 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1918,0,0,0,0,0,0,campeão San Fernando (RSSSF: San Fernando; Wikipédia: -)
 1919 Asociación,0,0,0,0,0,0,campeão El Porvenir (RSSSF: El Porvenir; Wikipédia: -)
 1919 Amateurs,0,0,0,0,0,0,campeão Sportivo Barracas (terceiro time) (RSSSF: Sportivo Barracas III; Wikipédia: -)
-1920 Asociación,0,0,0,0,0,0,campeão Sportivo Avellaneda (reservas) (RSSSF: Sportivo Avellaneda II; Wikipédia: -)
+1920 Asociación,0,0,0,0,0,0,campeão Sportivo Dock Sud (RSSSF: Sportivo Avellaneda II; Wikipédia: -)
 1920 Amateurs,0,0,0,0,0,0,campeão Oriente del Sud (RSSSF: Oriente del Sud; Wikipédia: -)
 1921 Asociación,0,0,0,0,0,0,campeão Huracán (terceiro time) (RSSSF: Huracán III; Wikipédia: -)
 1921 Amateurs,0,0,0,0,0,0,campeão Villa Crespo (RSSSF: Villa Crespo; Wikipédia: -)
 1922 Asociación,0,0,0,0,0,0,campeão Central Argentino (reservas) (RSSSF: Central Argentino II; Wikipédia: -)
-1922 Amateurs,0,0,0,0,0,0,campeão Nacional (Asociación Amateurs) (RSSSF: Nacional FC; Wikipédia: -)
+1922 Amateurs,0,0,0,0,0,0,campeão Nacional de Adrogué (RSSSF: Nacional FC; Wikipédia: -)
 1923 Asociación,0,0,0,0,0,0,campeão Bristol (Argentina) (RSSSF: Bristol; Wikipédia: -)
-1923 Amateurs,0,0,0,0,0,0,campeão Villa Acassuso (RSSSF: Villa Acassuso; Wikipédia: -)
-1924 Asociación,0,0,0,0,0,0,campeão Leandro N. Alem (RSSSF: Leandro N. Alem; Wikipédia: -)
+1923 Amateurs,0,0,0,0,0,0,campeão Sportivo Acassuso (RSSSF: Villa Acassuso; Wikipédia: -)
+1924 Asociación,0,0,0,0,0,0,campeão Leandro N. Alem (1924) (RSSSF: Leandro N. Alem; Wikipédia: -)
 1924 Amateurs,0,0,0,0,0,0,campeão Racing Club (terceiro time) (RSSSF: Racing Club III; Wikipédia: -)
 1925 Asociación,0,0,0,0,0,0,campeão Sportivo Balcarce (reservas) (RSSSF: Sportivo Balcarce II; Wikipédia: -)
 1925 Amateurs,0,0,0,0,0,0,campeão Perla del Plata (RSSSF: Perla del Plata; Wikipédia: -)
@@ -97,8 +97,8 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1984,0,0,0,0,0,0,campeão San Miguel (Argentina) (RSSSF: San Miguel; Wikipédia: -)
 1985,0,0,0,0,0,0,campeão Defensa y Justicia (RSSSF: Defensa y Justicia; Wikipédia: -)
 1986/87,306,306,0,1,747,0,campeão Quilmes (RSSSF: Quilmes; Wikipédia: -); divergências explicadas no relatório
-1987/88,255,255,1,1,593,0,campeão Talleres de Remedios de Escalada (RSSSF: Talleres (Remedios de Escalada); Wikipédia: -); divergências explicadas no relatório
-1988/89,262,263,1,2,601,0,campeão Villa Dálmine (RSSSF: Villa Dálmine; Wikipédia: -); divergências explicadas no relatório
+1987/88,255,255,2,0,592,0,campeão Talleres de Remedios de Escalada (RSSSF: Talleres (Remedios de Escalada); Wikipédia: -)
+1988/89,263,263,1,2,604,0,campeão Villa Dálmine (RSSSF: Villa Dálmine; Wikipédia: -); divergências explicadas no relatório
 1989/90,272,272,0,1,608,0,campeão Deportivo Morón (RSSSF: Deportivo Morón; Wikipédia: -); divergências explicadas no relatório
 1990/91,240,240,0,1,528,0,campeão Central Córdoba de Rosario (RSSSF: Central Córdoba; Wikipédia: -); divergências explicadas no relatório
 1991/92,273,273,1,0,566,0,campeão Ituzaingó (RSSSF: Ituzaingó; Wikipédia: -)
@@ -107,34 +107,35 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1994/95,321,321,1,2,705,0,campeão Atlanta (RSSSF: Atlanta; Wikipédia: -); divergências explicadas no relatório
 1995/96,357,357,0,3,916,0,campeão Deportivo Italiano (RSSSF: Deportivo Italiano; Wikipédia: -); divergências explicadas no relatório
 1996/97,320,320,6,1,757,0,campeão Defensa y Justicia (RSSSF: Defensa y Justicia; Wikipédia: -); divergências explicadas no relatório
-1997/98,320,320,0,3,821,0,campeão El Porvenir (RSSSF: El Porvenir; Wikipédia: -); divergências explicadas no relatório
-1998/99,319,318,0,3,774,0,campeão Argentino de Rosario (RSSSF: Argentino (Rosario); Wikipédia: -); divergências explicadas no relatório
+1997/98,320,320,1,2,824,0,campeão El Porvenir (RSSSF: El Porvenir; Wikipédia: -); divergências explicadas no relatório
+1998/99,319,318,0,3,778,0,campeão Argentino de Rosario (RSSSF: Argentino (Rosario); Wikipédia: -); divergências explicadas no relatório
 1999/00,320,320,0,1,764,0,campeão Estudiantes de Buenos Aires (RSSSF: Atlético Estudiantes; Wikipédia: -); divergências explicadas no relatório
-2000/01,393,392,0,1,1015,4,campeão Defensores de Belgrano (RSSSF: Defensores de Belgrano; Wikipédia: -); divergências explicadas no relatório
-2001/02,482,480,0,1,1251,2,campeão Deportivo Español (RSSSF: Deportivo Español; Wikipédia: -); divergências explicadas no relatório
-2002/03,426,424,2,3,976,5,campeão Ferro Carril Oeste (RSSSF: Ferro Carril Oeste; Wikipédia: -); divergências explicadas no relatório
-2003/04,471,471,0,4,1188,1,campeão Sarmiento (RSSSF: Sarmiento; Wikipédia: -); divergências explicadas no relatório
+2000/01,393,392,1,0,1014,0,campeão Defensores de Belgrano (RSSSF: Defensores de Belgrano; Wikipédia: -)
+2001/02,482,480,0,1,1256,0,campeão Deportivo Español (RSSSF: Deportivo Español; Wikipédia: -); divergências explicadas no relatório
+2002/03,426,424,2,3,977,0,campeão Ferro Carril Oeste (RSSSF: Ferro Carril Oeste; Wikipédia: -); divergências explicadas no relatório
+2003/04,471,471,0,4,1188,0,campeão Sarmiento (RSSSF: Sarmiento; Wikipédia: -); divergências explicadas no relatório
 2004/05,14,14,0,0,37,0,campeão Tigre (RSSSF: Tigre; Wikipédia: -)
-2005/06,384,383,0,3,917,146,campeão Platense (RSSSF: Platense; Wikipédia: -); divergências explicadas no relatório
+2005/06,384,383,0,3,916,146,campeão Platense (RSSSF: Platense; Wikipédia: -); divergências explicadas no relatório
 2006/07,476,475,3,0,1130,0,campeão Almirante Brown (RSSSF: Almirante Brown; Wikipédia: -)
 2007/08,433,432,1,0,1034,0,campeão All Boys (RSSSF: All Boys; Wikipédia: -)
 2008/09,433,433,1,0,926,0,campeão Deportivo Italiano (RSSSF: Sportivo Italiano; Wikipédia: -)
 2009/10,426,425,1,0,834,0,campeão Almirante Brown (RSSSF: Almirante Brown; Wikipédia: -)
 2010/11,472,472,1,0,947,0,campeão Atlanta (RSSSF: Atlanta; Wikipédia: -)
-2011/12,431,432,0,1,912,0,campeão Sarmiento (RSSSF: Sarmiento; Wikipédia: -); divergências explicadas no relatório
+2011/12,432,432,0,1,914,0,campeão Sarmiento (RSSSF: Sarmiento; Wikipédia: -); divergências explicadas no relatório
 2012/13,426,426,1,0,885,0,campeão Villa San Carlos (RSSSF: Villa San Carlos; Wikipédia: Villa San Carlos)
 2013/14,426,426,1,0,812,0,campeão Nueva Chicago (RSSSF: Nueva Chicago; Wikipédia: -)
-2014 Grupo A,110,110,1,0,251,4,campeão Chacarita Juniors (RSSSF: Club Atlético Chacarita Juniors; Wikipédia: -)
-2014 Grupo B,116,116,1,0,216,5,campeão Los Andes (RSSSF: Club Atlético Los Andes; Wikipédia: -)
+2014 Grupo A,110,110,1,0,251,0,campeão None (RSSSF: ; Wikipédia: -)
+2014 Grupo B,116,116,1,0,216,0,campeão None (RSSSF: ; Wikipédia: -)
 2015,470,470,1,1,948,0,campeão Brown de Adrogué (RSSSF: Brown; Wikipédia: -); divergências explicadas no relatório
 2016,190,190,1,0,389,0,campeão Flandria (RSSSF: Flandria; Wikipédia: -)
 2016/17,352,352,1,0,744,0,campeão Deportivo Morón (RSSSF: Club Deportivo Morón; Wikipédia: -)
 2017/18,317,317,0,1,670,0,campeão Platense (RSSSF: Club Atlético Platense; Wikipédia: -); divergências explicadas no relatório
 2018/19,386,386,1,0,755,0,campeão Barracas Central (RSSSF: Club Atlético Barracas Central; Wikipédia: -)
-2019/20,277,277,5,0,595,0,campeão Almirante Brown (RSSSF: Club Almirante Brown; Wikipédia: -)
+2019/20,225,225,2,0,475,0,campeão None (RSSSF: ; Wikipédia: -)
+2020,52,52,3,0,120,0,campeão Almirante Brown (RSSSF: Club Almirante Brown; Wikipédia: -)
 2021,283,283,3,0,660,0,campeão Flandria (RSSSF: Club Social y Deportivo Flandria; Wikipédia: -)
 2022,282,282,3,0,637,0,campeão Defensores Unidos (RSSSF: Club Atlético Defensores Unidos; Wikipédia: -)
 2023,287,287,4,0,546,0,campeão Talleres de Remedios de Escalada (RSSSF: Club Atlético Talleres (Remedios de Escalada); Wikipédia: -)
-2024,476,952,4,0,929,0,campeão Colegiales (RSSSF: Club Atlético Colegiales; Wikipédia: -)
+2024,476,476,3,0,929,0,campeão Colegiales (RSSSF: Club Atlético Colegiales; Wikipédia: -)
 2025,434,434,8,0,889,0,campeão Ferrocarril Midland (RSSSF: CA Ferrocarril Midland; Wikipédia: -)
 2026,475,475,0,0,943,0,campeão Excursionistas (RSSSF: Excursionistas; Wikipédia: Excursionistas)

@@ -11,7 +11,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Chileno | 109 (1933–2025) | 0 | 22586 | 21336 | 26756 | 53 | 76 / 32 | sim | 8c2778dd | 3 | [chi-1](chi-1.md) |
 | Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23528 | 22905 | 40533 | 42 | 51 / 41 | sim | 8c2778dd | 6 | [col-1](col-1.md) |
 | Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7823 | 15853 | 14271 | 49 | 45 / 5 | sim | 558f0bc7 | 0 | [par-1](par-1.md) |
-| Campeonato Peruano | 109 (1912–2025) | 18 | 17314 | 23573 | 21067 | 167 | 52 / 38 | sim | 8c2778dd | 2 | [per-1](per-1.md) |
+| Campeonato Peruano | 109 (1912–2025) | 18 | 17314 | 23573 | 21067 | 166 | 52 / 38 | sim | 8c2778dd | 2 | [per-1](per-1.md) |
 | Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | sim | ae42712e | 2 | [ecu-1](ecu-1.md) |
 | Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21225 | 5255 | 77 | 42 / 10 | sim | 8c2778dd | 2 | [bol-1](bol-1.md) |
 | Campeonato Venezuelano | 106 (1921–2025) | 25 | 13580 | 6815 | 6748 | 108 | 48 / 23 | sim | 558f0bc7 | 1 | [ven-1](ven-1.md) |
@@ -22,9 +22,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 3 | [par-2](par-2.md) |
 | Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 24 | [ven-2](ven-2.md) |
 | Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | 7b851971 | 0 | [chi-2](chi-2.md) |
-| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 148 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
+| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4525 | 2484 | 0 | 147 | 17 / 12 | sim | 48e96788 | 0 | [per-2](per-2.md) |
 | Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2485 | 957 | 0 | 220 | 17 / 7 | sim | f6d78125 | 23 | [bol-2](bol-2.md) |
-| Terceira Divisão Argentina | 139 (1900–2026) | 97 | 14339 | 167 | 0 | 107 | 19 / 21 | sim | 5a2fdd07 | 25 | [arg-3](arg-3.md) |
+| Terceira Divisão Argentina | 140 (1900–2026) | 97 | 14341 | 146 | 0 | 120 | 22 / 19 | sim | 5a2fdd07 | 25 | [arg-3](arg-3.md) |
 | Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2840 | 7260 | 0 | 71 | 14 / 15 | sim | 04970464 | 21 | [uru-3](uru-3.md) |
 | Terceira Divisão Colombiana | 23 (1991–2026) | 21 | 4 | 0 | 0 | 35 | 1 / 0 | não | 30414096 | 0 | [col-3](col-3.md) |
 | Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3602 | 0 | 0 | 350 | 13 / 4 | não | 5bf45d00 | 0 | [ecu-3](ecu-3.md) |
@@ -32,7 +32,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2865 | 0 | 0 | 242 | 7 / 8 | não | ba650736 | 0 | [ven-3](ven-3.md) |
 | Terceira Divisão Chilena | 48 (1981–2026) | 12 | 7515 | 6 | 0 | 170 | 26 / 12 | não | b6c216b1 | 0 | [chi-3](chi-3.md) |
 | Terceira Divisão Peruana | 20 (2006–2026) | 0 | 1459 | 3 | 0 | 260 | 6 / 2 | não | 811e84e8 | 0 | [per-3](per-3.md) |
-| Terceira Divisão Boliviana | 5 (2012–2016) | 1 | 136 | 2 | 0 | 46 | 2 / 3 | não | — | 0 | [bol-3](bol-3.md) |
+| Terceira Divisão Boliviana | 5 (2012–2016) | 1 | 136 | 2 | 0 | 46 | 2 / 3 | não | 952a1422 | 0 | [bol-3](bol-3.md) |
 
 ## Pendências de todas as competições
 
@@ -116,10 +116,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **bol-2:** Na bol-1, três dados que a bol-2 contradiz: Atlético Pompeya é de Trinidad (Beni) na RSSSF de 1998-1999 (a bol-1 põe Santa Cruz); ABB é de La Paz (a bol-1 põe Sucre); Gualberto Villarroel é de Oruro (a bol-1 põe San José de Chiquitos). E o "Francesa" da bol-1 pode ser a Fancesa.
 - **bol-2:** Artilheiros só onde a ficha da Wikipédia traz (3 edições); autores dos gols da RSSSF de 1998 a 2010.
 - **bol-2:** Fora do escopo: a Copa Bolivia de 2012-2016 (o 3º nível) e as ligas departamentais (Primera A).
-- **arg-3:** Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Argentina; escopo A: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA). Ainda não está no banco.
-- **arg-3:** Sem jogos de 1900 a 1985 (só o campeão da lista da RSSSF). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só pontos), ainda não lidas; a Wikipédia em espanhol pode ter as da Primera C de 1970-1985. Gols com autor só onde a página traz (167).
+- **arg-3:** Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Argentina; escopo A: o 3º nível de cada época, 1900-2026, a linha metropolitana da AFA). No banco desde 16/12/2026; a versão com os achados ARG3-001 a ARG3-025 da revisão corrigidos (23/12/2026) ainda espera a recarga.
+- **arg-3:** Sem jogos de 1900 a 1985 (o campeão da lista da RSSSF e, em 71 edições, o vice da lista da Wikipédia em espanhol, fonte única). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só pontos), ainda não lidas; a Wikipédia em espanhol pode ter as da Primera C de 1970-1985. Gols com autor só onde a página traz (167).
 - **arg-3:** Fora do escopo, a ver depois: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A) como competição paralela; os Torneos Zonales de 1986/87-1992/93; o Torneo Apertura de 1986 da Primera C.
-- **arg-3:** 2026: falta a volta da final do reducido (até 19/12/2026). 2014 Grupo B: a classificação traz os clubes do Grupo A que jogaram o reducido do ano (que vai nessa edição).
+- **arg-3:** 2026: falta a volta da final do reducido (até 19/12/2026). 2014 sem campeão (D-153, como a D-49 da arg-2): Grupo B com o reducido do ano. 2019/20 sem campeão e o Torneo Transición 2020 à parte (D-154).
+- **arg-3:** Leitor comum (rsssf_sul.py), contornado na arg-3: "not continued" lido como "continued"; título de grupo com data ("Zone B [Aug 20]") e tabela com a posição sem ponto não são lidos.
 - **arg-3:** Segunda fonte do campeão só em 2012/13 e 2026 (ficha da Wikipédia); nos outros anos, só a lista da RSSSF.
 - **uru-3:** Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão do Uruguai; escopo A: o 3º nível de cada época, 1913-2026). Ainda não está no banco.
 - **uru-3:** Sem jogos de 1913 a 1995 (só o campeão; 1994 com as tabelas). 1996: a página começa na 3ª rodada. Sem segunda fonte do campeão (a Wikipédia em espanhol do 3º nível não foi baixada).

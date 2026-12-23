@@ -39,10 +39,12 @@ _T = 2100
 ASU = ("Asunción", "Asunción")
 # nome de exibição -> (cidade, departamento)
 CLUBES_3: dict[str, tuple[str, str]] = {
-    # os três General Caballero de Assunção são clubes diferentes (Wikipédia em espanhol: General Caballero Sport Club, de
-    # Zeballos Cué, é o "General Caballero" da par-1; Club General Bernardino Caballero, de Campo Grande; Club General
-    # Caballero SF, de San Felipe)
-    "General Caballero de Campo Grande": ASU, "General Caballero de San Felipe": ASU,
+    # os três General Caballero da região de Assunção são clubes diferentes (Wikipédia em espanhol: General Caballero Sport
+    # Club, de Zeballos Cué, é o "General Caballero" da par-1; Club General Bernardino Caballero, de Campo Grande; Club
+    # General Caballero SF, de San Felipe). O de Campo Grande é de Luque, não de Assunção (23/12/2026: Wikipédia "Club
+    # General Bernardino Caballero"; es_2012/es_2013 daqui, "Campo Grande, Luque"; RSSSF para04.html "General Caballero
+    # (Campo Grande, Luque)"); a mesma cidade da par-copa (clubes_copa.py)
+    "General Caballero de Campo Grande": ("Luque", "Central"), "General Caballero de San Felipe": ASU,
     "8 de Diciembre de Caacupé": ("Caacupé", "Cordillera"),   # campeão de 1989; não é o 8 de Diciembre de Caaguazú (par-2)
     "Peñarol (Paraguai)": SEM, "Sport América (Paraguai)": SEM,
     # clubes do interior nos repechajes contra o campeonato do interior (Primera B Nacional)

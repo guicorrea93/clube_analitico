@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 103, de 1912 a 2026; 74 sem jogos.
 - **Jogos:** 4525 (4502 com placar); **gols:** 12296; **gols com autor:** 2484 (20%); **cartões:** 0.
-- **Clubes:** 148; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
+- **Clubes:** 147; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 477 linhas.
 - **No banco:** sim; **último commit do pacote:** 48e96788.
 - **Observação da competição:** 2ª divisão peruana de 1912 a 2026, com o torneio de cada época: as ligas de Lima (Segunda División 1912-1925, División Intermedia 1926-1934, Primera División B 1936-1940, Segunda División 1943-1972), a Segunda División de 1983-1987 e a Intermedia de 1984 e 1985, a Segunda Profesional (1988-2018) e a Liga2 (2019 em diante), aberta aos clubes de fora de Lima a partir de 2006. Uma edição por título da lista da RSSSF; os anos com dois campeões (1949, 1986, 1987) em duas edições. A Copa Perú fica de fora. Jogos de 1998 a 2026; antes, o campeão (e o vice até 1934), com as tabelas de 1983 e 1993-1997.
@@ -102,7 +102,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2017 a 2018: 15 clubes
 - 2019: 12 clubes
 - 2020: 10 clubes
-- 2021 a 2022: 13 clubes
+- 2021: 12 clubes
+- 2022: 13 clubes
 - 2023: 14 clubes
 - 2024: 16 clubes
 - 2025: 15 clubes
@@ -307,8 +308,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Enrique Lau Chun: 1
 - Lawn Tennis: 1
 - América Cochahuayco: 1
-- Deportivo Aviación: 1
-- Coopsol: 1
+- Deportivo Coopsol: 1
+- Sport Coopsol: 1
 - Total Chalaco: 1
 - Cobresol: 1
 - José Gálvez: 1
@@ -403,12 +404,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1997 | Lawn Tennis | Bella Esperanza |
 | 1998 | Hijos de Yurimaguas | Alcides Vigo |
 | 1999 | América Cochahuayco | Sporting Cristal (reservas) |
-| 2000 | Deportivo Aviación | Alcides Vigo |
+| 2000 | Deportivo Coopsol | Alcides Vigo |
 | 2001 | Alcides Vigo | AELU |
 | 2002 | Unión Huaral | Defensor Villa del Mar |
-| 2003 | Coopsol | Sporting Cristal (reservas) |
+| 2003 | Sport Coopsol | Sporting Cristal (reservas) |
 | 2004 | Olímpico Somos Perú | Deportivo Municipal |
-| 2005 | Olímpico Somos Perú | Deportivo Aviación |
+| 2005 | Olímpico Somos Perú | Deportivo Coopsol |
 | 2006 | Deportivo Municipal | Universidad San Marcos |
 | 2007 | César Vallejo | Atlético Minero |
 | 2008 | Total Chalaco | Sport Águila |
@@ -417,12 +418,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2011 | José Gálvez | Sport Áncash |
 | 2012 | Pacífico FC | Los Caimanes |
 | 2013 | Los Caimanes | Alfonso Ugarte |
-| 2014 | Deportivo Municipal | Coopsol |
+| 2014 | Deportivo Municipal | Deportivo Coopsol |
 | 2015 | Comerciantes Unidos | Los Caimanes |
 | 2016 | Academia Cantolao | Sport Áncash |
 | 2017 | Sport Boys | César Vallejo |
 | 2018 | César Vallejo | Carlos Mannucci |
-| 2019 | Cienciano | Coopsol |
+| 2019 | Cienciano | Deportivo Coopsol |
 | 2020 | Alianza Atlético | Juan Aurich |
 | 2021 | Atlético Grau | Carlos Stein |
 | 2022 | Cusco FC | Unión Comercio |

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 136 (136 com placar); **gols:** 489; **gols com autor:** 2 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 5 edições; **tabelas publicadas guardadas para conferência:** 77 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 952a1422.
 - **Observação da competição:** 3º nível boliviano: a Copa Bolivia (2012-2016), o torneio nacional dos vices das ligas departamentais na época da Nacional B (2º nível de 2011/12 a 2015/16), em grupos numa sede e mata-mata; os primeiros subiam à Nacional B. Uma edição por título da lista da RSSSF. 2016 só com as tabelas dos grupos; em 2015 e 2016 o 3º lugar e a final foram cancelados. Ficam de fora o Torneo Nacional Interprovincial (2011-2019) e as ligas departamentais (Primera A).
 
 ## 2. Edições, fontes e regras

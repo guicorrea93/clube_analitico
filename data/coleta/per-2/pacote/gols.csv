@@ -1,7 +1,7 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2000-0001,Coopsol,Antonio Reynoso,28,,penalti,RSSSF
-2000-0001,Coopsol,Guillermo Vázquez,66,,normal,RSSSF
-2000-0001,Coopsol,Luis Becerra,41,,normal,RSSSF
+2000-0001,Sport Coopsol,Antonio Reynoso,28,,penalti,RSSSF
+2000-0001,Sport Coopsol,Guillermo Vázquez,66,,normal,RSSSF
+2000-0001,Sport Coopsol,Luis Becerra,41,,normal,RSSSF
 2000-0002,Alcides Vigo,Duber Zapata,8,,normal,RSSSF
 2000-0002,Hijos de Yurimaguas,Christian Heirisman,65,,normal,RSSSF
 2000-0002,Hijos de Yurimaguas,Christian Heirisman,67,,normal,RSSSF
@@ -22,29 +22,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0006,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
 2000-0008,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
 2000-0008,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
-2000-0009,Coopsol,Carlos Laurie,,,normal,RSSSF
-2000-0009,Coopsol,Carlos Laurie,,,normal,RSSSF
-2000-0009,Coopsol,Luis Becerra,,,normal,RSSSF
-2000-0009,Coopsol,Carlos Laurie,,,normal,RSSSF
-2000-0009,Coopsol,Guillermo Vazquez,,,normal,RSSSF
+2000-0009,Sport Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0009,Sport Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0009,Sport Coopsol,Luis Becerra,,,normal,RSSSF
+2000-0009,Sport Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0009,Sport Coopsol,Guillermo Vazquez,,,normal,RSSSF
 2000-0009,Bella Esperanza,Rolando Ramirez,,,normal,RSSSF
 2000-0010,Hijos de Yurimaguas,Enrique Caldas,,,normal,RSSSF
 2000-0010,Universitario de América,Carlos Ramos,,,normal,RSSSF
 2000-0011,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
 2000-0011,Guardia Republicana,Luis Vegas,,,normal,RSSSF
-2000-0012,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0012,Deportivo Coopsol,Jerry Tamashiro,,,normal,RSSSF
 2000-0012,AELU,Cesar Goya,,,normal,RSSSF
 2000-0013,Lawn Tennis,Christian Menacho,,,normal,RSSSF
-2000-0014,Deportivo Aviación,Walter Prados,,,normal,RSSSF
-2000-0014,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0014,Deportivo Coopsol,Walter Prados,,,normal,RSSSF
+2000-0014,Deportivo Coopsol,Jerry Tamashiro,,,normal,RSSSF
 2000-0015,Virgen de Chapi,Diego Bustamante,,,normal,RSSSF
 2000-0015,Virgen de Chapi,Mauricio Bazalar,,,normal,RSSSF
 2000-0015,Virgen de Chapi,Pierre Espinoza,,,penalti,RSSSF
 2000-0015,Bella Esperanza,Paul Valderrama,,,normal,RSSSF
 2000-0015,Bella Esperanza,Alfonso Cossio,,,normal,RSSSF
 2000-0015,Bella Esperanza,Victor Arias,,,normal,RSSSF
-2000-0016,Coopsol,Carlos Soto,,,normal,RSSSF
-2000-0016,Coopsol,Carlos Laurie,,,normal,RSSSF
+2000-0016,Sport Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0016,Sport Coopsol,Carlos Laurie,,,normal,RSSSF
 2000-0018,AELU,Cesar Goya,,,normal,RSSSF
 2000-0018,Sporting Cristal (reservas),Diego Santillana,,,normal,RSSSF
 2000-0018,Sporting Cristal (reservas),Gustavo Vasallo,,,normal,RSSSF
@@ -54,7 +54,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0020,Sporting Cristal (reservas),Diego Santillana,,,normal,RSSSF
 2000-0020,Guardia Republicana,Luis Vegas,,,normal,RSSSF
 2000-0020,Guardia Republicana,Luis Vegas,,,normal,RSSSF
-2000-0021,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0021,Sport Coopsol,Carlos Soto,,,normal,RSSSF
 2000-0021,AELU,Cesar Doig,,,normal,RSSSF
 2000-0021,AELU,Jose Ahojaya,,,normal,RSSSF
 2000-0022,Universitario de América,Osvaldo Carrion,,,normal,RSSSF
@@ -72,13 +72,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0031,Virgen de Chapi,Walter Moran,,,normal,RSSSF
 2000-0031,Guardia Republicana,Luis Vega,,,normal,RSSSF
 2000-0031,Guardia Republicana,Cesar del Rio,,,normal,RSSSF
-2000-0032,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
-2000-0032,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
+2000-0032,Deportivo Coopsol,Jerry Tamashiro,,,normal,RSSSF
+2000-0032,Deportivo Coopsol,Marco Rodriguez,,,normal,RSSSF
 2000-0033,Olímpico Somos Perú,Luis Hernandez,,,normal,RSSSF
 2000-0033,Olímpico Somos Perú,Juan Hurtado,,,normal,RSSSF
 2000-0033,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
 2000-0033,Unión Huaral,Frank Hinostroza,,,normal,RSSSF
-2000-0034,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0034,Sport Coopsol,Carlos Soto,,,normal,RSSSF
 2000-0034,Alcides Vigo,Aldo Mora,,,normal,RSSSF
 2000-0034,Alcides Vigo,Jose Ramirez,,,normal,RSSSF
 2000-0035,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
@@ -90,19 +90,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0037,Olímpico Somos Perú,Jorge Torrico,,,normal,RSSSF
 2000-0037,Olímpico Somos Perú,Hilder Huaman,,,normal,RSSSF
 2000-0037,Olímpico Somos Perú,Oscar Queirolo,,,normal,RSSSF
-2000-0038,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
-2000-0038,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
+2000-0038,Deportivo Coopsol,Marco Rodriguez,,,normal,RSSSF
+2000-0038,Deportivo Coopsol,Jerry Tamashiro,,,normal,RSSSF
 2000-0039,Universitario de América,Milton Marquillo,,,normal,RSSSF
 2000-0040,AELU,Cesar Goya,,,normal,RSSSF
 2000-0040,AELU,Rafael Eda,,,normal,RSSSF
 2000-0040,Hijos de Yurimaguas,Carlos Flores,,,normal,RSSSF
 2000-0041,Lawn Tennis,Luis Ipinze,,,normal,RSSSF
 2000-0042,Virgen de Chapi,Walter Moran,,,normal,RSSSF
-2000-0042,Coopsol,Victor Vivanco,,,normal,RSSSF
+2000-0042,Sport Coopsol,Victor Vivanco,,,normal,RSSSF
 2000-0043,Unión Huaral,Luis Montalban,,,normal,RSSSF
 2000-0043,Unión Huaral,Luis Caldas,,,normal,RSSSF
-2000-0044,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
-2000-0044,Coopsol,Luis Gutierrez,,,normal,RSSSF
+2000-0044,Deportivo Coopsol,Marco Rodriguez,,,normal,RSSSF
+2000-0044,Sport Coopsol,Luis Gutierrez,,,normal,RSSSF
 2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
 2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
 2000-0045,Universitario de América,Milton Marquillo,,,normal,RSSSF
@@ -120,13 +120,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0049,Unión Huaral,Erick Ruiz,,,normal,RSSSF
 2000-0050,Lawn Tennis,Luis Ipinze,,,normal,RSSSF
 2000-0050,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
-2000-0051,Deportivo Aviación,Jerry Tamashiro,,,normal,RSSSF
-2000-0051,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
-2000-0051,Deportivo Aviación,Oscar Luque,,,normal,RSSSF
+2000-0051,Deportivo Coopsol,Jerry Tamashiro,,,normal,RSSSF
+2000-0051,Deportivo Coopsol,Marco Rodriguez,,,normal,RSSSF
+2000-0051,Deportivo Coopsol,Oscar Luque,,,normal,RSSSF
 2000-0052,Virgen de Chapi,Daniel Maldonado,,,normal,RSSSF
 2000-0052,Universitario de América,Paul Reyes,,,normal,RSSSF
 2000-0052,Universitario de América,Juan Iriarte,,,normal,RSSSF
-2000-0053,Coopsol,Cesar Leon,,,normal,RSSSF
+2000-0053,Sport Coopsol,Cesar Leon,,,normal,RSSSF
 2000-0053,Hijos de Yurimaguas,Joel Herrera,,,normal,RSSSF
 2000-0053,Hijos de Yurimaguas,Joel Herrera,,,normal,RSSSF
 2000-0054,Bella Esperanza,Edilberto Herrera,,,normal,RSSSF
@@ -140,12 +140,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0060,Unión Huaral,Erick Ruiz,,,normal,RSSSF
 2000-0061,Sporting Cristal (reservas),Carlos León,,,normal,RSSSF
 2000-0061,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
-2000-0061,Deportivo Aviación,Eddy Carazas,,,normal,RSSSF
-2000-0061,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
-2000-0061,Deportivo Aviación,Fernando Rivara,,,normal,RSSSF
-2000-0062,Coopsol,Cesar Aguilar,,,normal,RSSSF
-2000-0062,Coopsol,Julio Quinteros,,,normal,RSSSF
-2000-0062,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0061,Deportivo Coopsol,Eddy Carazas,,,normal,RSSSF
+2000-0061,Deportivo Coopsol,Marco Rodriguez,,,normal,RSSSF
+2000-0061,Deportivo Coopsol,Fernando Rivara,,,normal,RSSSF
+2000-0062,Sport Coopsol,Cesar Aguilar,,,normal,RSSSF
+2000-0062,Sport Coopsol,Julio Quinteros,,,normal,RSSSF
+2000-0062,Sport Coopsol,Carlos Soto,,,normal,RSSSF
 2000-0062,Olímpico Somos Perú,Nilton Valdelomar,,,normal,RSSSF
 2000-0062,Olímpico Somos Perú,Jorge Ramirez,,,normal,RSSSF
 2000-0064,América Cochahuayco,Juan Iriarte,,,normal,RSSSF
@@ -153,24 +153,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0065,Alcides Vigo,Jose Fernando Ramirez,,,normal,RSSSF
 2000-0067,Alcides Vigo,Martin Ojeda,,,normal,RSSSF
 2000-0067,Alcides Vigo,Jose Ovidio,,,normal,RSSSF
-2000-0068,Coopsol,Carlos Soto,,,normal,RSSSF
+2000-0068,Sport Coopsol,Carlos Soto,,,normal,RSSSF
 2000-0068,Lawn Tennis,Freddy Hurtado,,,normal,RSSSF
 2000-0069,Bella Esperanza,Juan Céspedes,,,normal,RSSSF
-2000-0069,Deportivo Aviación,Iván Yarmas,,,normal,RSSSF
-2000-0069,Deportivo Aviación,Marco Rodriguez,,,normal,RSSSF
-2000-0069,Deportivo Aviación,Oscar Luque,,,normal,RSSSF
+2000-0069,Deportivo Coopsol,Iván Yarmas,,,normal,RSSSF
+2000-0069,Deportivo Coopsol,Marco Rodriguez,,,normal,RSSSF
+2000-0069,Deportivo Coopsol,Oscar Luque,,,normal,RSSSF
 2000-0070,Hijos de Yurimaguas,Harrison Romer,,,contra,RSSSF
 2000-0070,Hijos de Yurimaguas,Carlos Correa,,,normal,RSSSF
 2000-0071,AELU,César Goya,,,normal,RSSSF
 2000-0071,AELU,César Goya,,,normal,RSSSF
 2000-0071,AELU,Rafael Eda,,,normal,RSSSF
-2001-0001,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
+2001-0001,Deportivo Coopsol,Ricardo Loayza,,,normal,RSSSF
 2001-0001,Unión Huaral,Alonso Rey,,,normal,RSSSF
 2001-0002,Guardia Republicana,James Zapata,,,normal,RSSSF
 2001-0002,Guardia Republicana,Francisco Ocoró,,,normal,RSSSF
 2001-0003,AELU,Eli Sánchez,,,normal,RSSSF
 2001-0003,AELU,César Doig,,,normal,RSSSF
-2001-0004,Coopsol,Juan Carlos Santamaría,,,normal,RSSSF
+2001-0004,Sport Coopsol,Juan Carlos Santamaría,,,normal,RSSSF
 2001-0004,Sporting Cristal (reservas),Marlon Massa,,,normal,RSSSF
 2001-0006,Deportivo Yurimaguas,Manuel Caldas,,,normal,RSSSF
 2001-0006,Deportivo Municipal,Germán Pinillos,,,normal,RSSSF
@@ -188,7 +188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0011,Unión Huaral,Julio Melgar,,,normal,RSSSF
 2001-0011,Unión Huaral,Luis Hoyos,,,normal,RSSSF
 2001-0013,Olímpico Somos Perú,Juan Montero,,,normal,RSSSF
-2001-0014,Deportivo Aviación,José Pássara,,,normal,RSSSF
+2001-0014,Deportivo Coopsol,José Pássara,,,normal,RSSSF
 2001-0015,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
 2001-0016,Aurora Chancayllo,Wilmar Valencia,,,normal,RSSSF
 2001-0016,Aurora Chancayllo,Luis Hernández,,,normal,RSSSF
@@ -196,15 +196,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0016,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
 2001-0017,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
 2001-0017,Deportivo Municipal,Paul Hurtado,,,normal,RSSSF
-2001-0018,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
-2001-0018,Deportivo Aviación,Paulo Cesar Silva,,,normal,RSSSF
-2001-0018,Deportivo Aviación,Paulo Cesar Silva,,,normal,RSSSF
+2001-0018,Deportivo Coopsol,Ricardo Loayza,,,normal,RSSSF
+2001-0018,Deportivo Coopsol,Paulo Cesar Silva,,,normal,RSSSF
+2001-0018,Deportivo Coopsol,Paulo Cesar Silva,,,normal,RSSSF
 2001-0018,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
 2001-0019,Guardia Republicana,Harrison Romero,,,normal,RSSSF
 2001-0019,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
 2001-0020,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
 2001-0020,Alcides Vigo,Italo Flores,,,normal,RSSSF
-2001-0021,Coopsol,Johnny Brañez,,,normal,RSSSF
+2001-0021,Sport Coopsol,Johnny Brañez,,,normal,RSSSF
 2001-0022,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
 2001-0022,América Cochahuayco,Juan Zegarra,,,normal,RSSSF
 2001-0023,Bella Esperanza,Javier Lovera,,,normal,RSSSF
@@ -225,19 +225,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0031,AELU,Antonio Zubiate,,,normal,RSSSF
 2001-0031,AELU,Roberto Salazar,,,normal,RSSSF
 2001-0033,Alcides Vigo,Italo Flores,,,normal,RSSSF
-2001-0034,Coopsol,Carlos Tapia,,,normal,RSSSF
+2001-0034,Sport Coopsol,Carlos Tapia,,,normal,RSSSF
 2001-0034,América Cochahuayco,Carlos Ramos,,,normal,RSSSF
 2001-0035,Guardia Republicana,Edwin Vilca,,,normal,RSSSF
 2001-0036,Sporting Cristal (reservas),Victor Montreuill,,,normal,RSSSF
 2001-0036,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
 2001-0036,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
 2001-0036,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
-2001-0039,Deportivo Aviación,Victor Fanarraga,,,normal,RSSSF
+2001-0039,Deportivo Coopsol,Victor Fanarraga,,,normal,RSSSF
 2001-0039,Virgen de Chapi,Diego Monsalve,,,normal,RSSSF
 2001-0041,Deportivo Municipal,Paulo Hurtado,,,normal,RSSSF
-2001-0042,Coopsol,Juan Santamaría,,,normal,RSSSF
+2001-0042,Sport Coopsol,Juan Santamaría,,,normal,RSSSF
 2001-0042,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
-2001-0043,Deportivo Aviación,Alejandro Hernández,,,normal,RSSSF
+2001-0043,Deportivo Coopsol,Alejandro Hernández,,,normal,RSSSF
 2001-0046,Alcides Vigo,Paul Reyes,,,normal,RSSSF
 2001-0047,Sporting Cristal (reservas),Alejandro Fajardo,,,normal,RSSSF
 2001-0050,Universidad San Marcos,Javier Loredo,,,normal,RSSSF
@@ -249,7 +249,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0053,Sporting Cristal (reservas),Marlon Maza,,,normal,RSSSF
 2001-0053,Sporting Cristal (reservas),Jesus Reyes,,,normal,RSSSF
 2001-0053,Sporting Cristal (reservas),Victor Montreuill,,,normal,RSSSF
-2001-0054,Deportivo Aviación,Cesar Barrueto,,,normal,RSSSF
+2001-0054,Deportivo Coopsol,Cesar Barrueto,,,normal,RSSSF
 2001-0054,Bella Esperanza,Jose Carranza,,,normal,RSSSF
 2001-0054,Bella Esperanza,Mauricio Montes,,,normal,RSSSF
 2001-0058,América Cochahuayco,Juan Cominges,,,normal,RSSSF
@@ -270,7 +270,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0066,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
 2001-0067,Olímpico Somos Perú,Javier Espejo,,,normal,RSSSF
 2001-0068,Lawn Tennis,Roberto Holguin,,,normal,RSSSF
-2001-0068,Coopsol,Freddy Chacaliaza,,,normal,RSSSF
+2001-0068,Sport Coopsol,Freddy Chacaliaza,,,normal,RSSSF
 2001-0069,Guardia Republicana,James Zapata,,,normal,RSSSF
 2001-0069,Guardia Republicana,Alfredo Saavedra,,,normal,RSSSF
 2001-0073,Deportivo Municipal,Jerry Tamashiro,,,normal,RSSSF
@@ -278,15 +278,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0076,Guardia Republicana,Freddy Vilca,,,normal,RSSSF
 2001-0076,Aurora Chancayllo,Loreto,,,normal,RSSSF
 2001-0081,Deportivo Municipal,Juan Ricketts,,,normal,RSSSF
-2001-0081,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2001-0081,Deportivo Coopsol,Roberto Reyna,,,normal,RSSSF
 2001-0082,Olímpico Somos Perú,Gonzales,,,normal,RSSSF
 2001-0082,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
 2001-0082,Universidad San Marcos,Angel Flores,,,normal,RSSSF
 2001-0084,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
 2001-0089,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
-2001-0090,Coopsol,Juan Santamaría,,,normal,RSSSF
+2001-0090,Sport Coopsol,Juan Santamaría,,,normal,RSSSF
 2001-0090,Guardia Republicana,James Zapata,,,normal,RSSSF
-2001-0092,Deportivo Aviación,Edison Fagundez,,,normal,RSSSF
+2001-0092,Deportivo Coopsol,Edison Fagundez,,,normal,RSSSF
 2001-0092,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
 2001-0093,Universidad San Marcos,Jesús García,,,normal,RSSSF
 2001-0097,AELU,Walter Pereira,,,normal,RSSSF
@@ -296,7 +296,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0098,Universidad San Marcos,Angel Flores,,,normal,RSSSF
 2001-0099,Lawn Tennis,Percy Peralta,,,normal,RSSSF
 2001-0100,Hijos de Yurimaguas,Víctor Miyahira,,,normal,RSSSF
-2001-0100,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
+2001-0100,Deportivo Coopsol,Ricardo Loayza,,,normal,RSSSF
 2001-0101,Bella Esperanza,Carlos Lurita,,,normal,RSSSF
 2001-0102,Virgen de Chapi,Oscar Condori,,,normal,RSSSF
 2001-0102,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
@@ -310,9 +310,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0108,Sporting Cristal (reservas),Julio Garbay,,,normal,RSSSF
 2001-0108,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
 2001-0108,Aurora Chancayllo,Jorge Herrera,,,normal,RSSSF
-2001-0109,Deportivo Aviación,Ricardo Cano,,,normal,RSSSF
-2001-0109,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
-2001-0109,Coopsol,Jorge Alegría,,,normal,RSSSF
+2001-0109,Deportivo Coopsol,Ricardo Cano,,,normal,RSSSF
+2001-0109,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
+2001-0109,Sport Coopsol,Jorge Alegría,,,normal,RSSSF
 2001-0110,Lawn Tennis,Luiggi Flores,,,normal,RSSSF
 2001-0111,Bella Esperanza,Carlos Lurita,,,normal,RSSSF
 2001-0113,Alcides Vigo,Gegé,,,normal,RSSSF
@@ -354,7 +354,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0133,Universidad San Marcos,Luis Baylón,,,normal,RSSSF
 2001-0133,Sporting Cristal (reservas),Julio Garbay,,,normal,RSSSF
 2001-0133,Sporting Cristal (reservas),Joel Herrera,,,normal,RSSSF
-2001-0134,Coopsol,Marco Agapito,,,normal,RSSSF
+2001-0134,Sport Coopsol,Marco Agapito,,,normal,RSSSF
 2001-0137,Bella Esperanza,Renzo Benavides,,,normal,RSSSF
 2001-0137,Bella Esperanza,Javier Lovera,,,normal,RSSSF
 2001-0138,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
@@ -367,11 +367,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0142,Sporting Cristal (reservas),Jorge Reyes,,,normal,RSSSF
 2001-0142,Unión Huaral,Walter Machaca,,,normal,RSSSF
 2001-0144,Aurora Chancayllo,Richard Palomares,,,normal,RSSSF
-2001-0144,Coopsol,Julio Quinteros,,,normal,RSSSF
+2001-0144,Sport Coopsol,Julio Quinteros,,,normal,RSSSF
 2001-0145,Sporting Cristal (reservas),Víctor Montreuill,,,normal,RSSSF
 2001-0146,Alcides Vigo,Nana,,,normal,RSSSF
 2001-0146,Lawn Tennis,Percy Peralta,,,normal,RSSSF
-2001-0149,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2001-0149,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
 2001-0149,Olímpico San Luis,Franco Silvestri,,,normal,RSSSF
 2001-0149,Olímpico San Luis,Javier Espejo,,,normal,RSSSF
 2001-0152,Unión Huaral,Luis Hoyos,,,normal,RSSSF
@@ -381,7 +381,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0155,Lawn Tennis,Marco Rodriguez,,,normal,RSSSF
 2001-0155,Lawn Tennis,Oscar Calvo,,,normal,RSSSF
 2001-0158,Virgen de Chapi,Antonio Meza Cuadra,,,normal,RSSSF
-2001-0158,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2001-0158,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
 2001-0161,Alcides Vigo,Paul Reyes,,,normal,RSSSF
 2001-0161,Alcides Vigo,Gerónimo Severino 'Gegé',,,normal,RSSSF
 2001-0161,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
@@ -416,9 +416,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0176,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
 2001-0178,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
 2001-0182,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
-2001-0185,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2001-0185,Deportivo Coopsol,Roberto Reyna,,,normal,RSSSF
 2001-0185,Alcides Vigo,Jackson Limo,,,normal,RSSSF
-2001-0186,Coopsol,Carlos Soto,,,normal,RSSSF
+2001-0186,Sport Coopsol,Carlos Soto,,,normal,RSSSF
 2001-0187,Bella Esperanza,Renzo Benavides,,,normal,RSSSF
 2001-0187,Sporting Cristal (reservas),Alejandro Fajardo,,,normal,RSSSF
 2001-0190,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
@@ -435,7 +435,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0200,Aurora Chancayllo,Miguel Ronceros,,,normal,RSSSF
 2001-0200,Guardia Republicana,Luis Becerra,,,normal,RSSSF
 2001-0201,Hijos de Yurimaguas,Francisco Melgar,,,normal,RSSSF
-2001-0202,Coopsol,Juan Pérez,,,normal,RSSSF
+2001-0202,Sport Coopsol,Juan Pérez,,,normal,RSSSF
 2001-0203,Universidad San Marcos,Jesus Garcia,,,normal,RSSSF
 2001-0203,Universidad San Marcos,Ronald Garay,,,normal,RSSSF
 2001-0203,Olímpico Somos Perú,Jorge Ramirez,,,normal,RSSSF
@@ -454,9 +454,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0215,Universidad San Marcos,Ronald Garay,,,normal,RSSSF
 2001-0215,Universidad San Marcos,Angel Flores,,,normal,RSSSF
 2001-0216,Aurora Chancayllo,Daniel Buleje,,,normal,RSSSF
-2001-0216,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
-2001-0216,Deportivo Aviación,Ricardo Loayza,,,normal,RSSSF
-2001-0217,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
+2001-0216,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
+2001-0216,Deportivo Coopsol,Ricardo Loayza,,,normal,RSSSF
+2001-0217,Deportivo Coopsol,Roberto Reyna,,,normal,RSSSF
 2001-0217,Hijos de Yurimaguas,Paolo Rojas,,,normal,RSSSF
 2001-0219,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
 2001-0219,Alcides Vigo,Italo Flores,,,normal,RSSSF
@@ -468,7 +468,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0220,Guardia Republicana,Luis Vega,,,normal,RSSSF
 2001-0222,América Cochahuayco,Diego Bustamante,,,normal,RSSSF
 2001-0222,Lawn Tennis,Marco Rodriguez,,,normal,RSSSF
-2001-0223,Coopsol,Julio Quinteros,,,normal,RSSSF
+2001-0223,Sport Coopsol,Julio Quinteros,,,normal,RSSSF
 2001-0224,Unión Huaral,Julio Melgar,,,normal,RSSSF
 2001-0224,Unión Huaral,Walter Machaca,,,normal,RSSSF
 2001-0224,Unión Huaral,Jair Fernández,,,normal,RSSSF
@@ -476,8 +476,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0225,Olímpico Somos Perú,Roger Quijandría,,,normal,RSSSF
 2001-0225,Lawn Tennis,Christian Burga,,,normal,RSSSF
 2001-0225,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
-2001-0226,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
-2001-0226,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2001-0226,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
+2001-0226,Deportivo Coopsol,Alejandro Fajardo,,,normal,RSSSF
 2001-0228,Alcides Vigo,Humberto Ortiz,,,normal,RSSSF
 2001-0228,Alcides Vigo,Juan Hurtado,,,normal,RSSSF
 2001-0228,Alcides Vigo,Paul Reyes,,,normal,RSSSF
@@ -493,7 +493,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0236,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
 2001-0236,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
 2001-0236,Olímpico Somos Perú,Julio Montes,,,normal,RSSSF
-2001-0237,Coopsol,Victor Vivanco,,,normal,RSSSF
+2001-0237,Sport Coopsol,Victor Vivanco,,,normal,RSSSF
 2001-0238,Guardia Republicana,Ismael Pellegrini,,,normal,RSSSF
 2001-0239,Bella Esperanza,Luis Montalbán,,,normal,RSSSF
 2001-0239,Bella Esperanza,Luis Caldas,,,normal,RSSSF
@@ -509,7 +509,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0001,Lawn Tennis,Juan Pablo Hurtado,,,normal,RSSSF
 2002-0002,Sporting Cristal (reservas),Jesús Sota,,,normal,RSSSF
 2002-0002,Sporting Cristal (reservas),Carlo Calcina,,,normal,RSSSF
-2002-0003,Deportivo Aviación,Wilkin Cavero,,,normal,RSSSF
+2002-0003,Deportivo Coopsol,Wilkin Cavero,,,normal,RSSSF
 2002-0003,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
 2002-0004,Unión Huaral,Aldo Reyes,,,normal,RSSSF
 2002-0004,Unión Huaral,César Doig,,,normal,RSSSF
@@ -529,8 +529,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0008,AELU,Daniel Oyakawa,,,normal,RSSSF
 2002-0008,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
 2002-0008,Virgen de Chapi,Julio Chang,,,normal,RSSSF
-2002-0009,Deportivo Aviación,Héctor Flores,,,normal,RSSSF
-2002-0009,Deportivo Aviación,José Pássara,,,normal,RSSSF
+2002-0009,Deportivo Coopsol,Héctor Flores,,,normal,RSSSF
+2002-0009,Deportivo Coopsol,José Pássara,,,normal,RSSSF
 2002-0009,Alcides Vigo,César Riega,,,normal,RSSSF
 2002-0010,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
 2002-0010,Olímpico Somos Perú,Frank Vega,,,normal,RSSSF
@@ -545,7 +545,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0017,Alcides Vigo,Gerardo Bravo,,,normal,RSSSF
 2002-0017,Deportivo Municipal,Víctor Reyes,,,normal,RSSSF
 2002-0017,Deportivo Municipal,Rodrigo Cáceres,,,normal,RSSSF
-2002-0027,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2002-0027,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
 2002-0033,AELU,Guillermo La Rosa,,,normal,RSSSF
 2002-0033,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0033,Unión Huaral,Aldo Reyes,,,normal,RSSSF
@@ -554,7 +554,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0042,Lawn Tennis,Jorge Menéndez,,,normal,RSSSF
 2002-0044,Sporting Cristal (reservas),Manuel Gutiérrez,,,normal,RSSSF
 2002-0044,Somos Aduanas,Paulo Santolalla,,,normal,RSSSF
-2002-0047,Coopsol,Carlos Tapia,,,normal,RSSSF
+2002-0047,Sport Coopsol,Carlos Tapia,,,normal,RSSSF
 2002-0048,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0048,Unión Huaral,Aldo Reyes,,,normal,RSSSF
 2002-0048,Unión Huaral,Oscar Luque,,,normal,RSSSF
@@ -563,9 +563,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0049,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
 2002-0049,Lawn Tennis,Percy Peralta,,,normal,RSSSF
 2002-0049,Lawn Tennis,Pedro Sanguinetti,,,normal,RSSSF
-2002-0049,Deportivo Aviación,Wilkin Cavero,,,normal,RSSSF
-2002-0049,Deportivo Aviación,Andy Salinas,,,normal,RSSSF
-2002-0049,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0049,Deportivo Coopsol,Wilkin Cavero,,,normal,RSSSF
+2002-0049,Deportivo Coopsol,Andy Salinas,,,normal,RSSSF
+2002-0049,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
 2002-0050,Universidad San Marcos,Luis Altamirano,,,normal,RSSSF
 2002-0050,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
 2002-0051,Unión Huaral,Oscar Luque,,,normal,RSSSF
@@ -597,7 +597,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0069,Alcides Vigo,Javier Lovera,,,normal,RSSSF
 2002-0069,Alcides Vigo,Carlos García,,,normal,RSSSF
 2002-0070,Deportivo Municipal,John Colán,,,normal,RSSSF
-2002-0071,Coopsol,Nilton Valdelomar,,,normal,RSSSF
+2002-0071,Sport Coopsol,Nilton Valdelomar,,,normal,RSSSF
 2002-0071,América Cochahuayco,Walter Morán,,,normal,RSSSF
 2002-0072,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
 2002-0072,Defensor Villa del Mar,Héctor Gallardo,,,normal,RSSSF
@@ -605,7 +605,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0072,Defensor Villa del Mar,José Luque,,,normal,RSSSF
 2002-0072,AELU,Danfer Doig,,,normal,RSSSF
 2002-0072,AELU,Luis Vegas,,,normal,RSSSF
-2002-0074,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2002-0074,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
 2002-0075,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
 2002-0075,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
 2002-0076,Somos Aduanas,Hugo Balarezo,,,normal,RSSSF
@@ -616,9 +616,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0077,Deportivo Municipal,Walter Pereyra,,,normal,RSSSF
 2002-0077,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
 2002-0077,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
-2002-0081,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
-2002-0081,Deportivo Aviación,Roberto Reyna,,,normal,RSSSF
-2002-0081,Deportivo Aviación,Wilkin Cavero,,,normal,RSSSF
+2002-0081,Deportivo Coopsol,Juan Carrillo,,,normal,RSSSF
+2002-0081,Deportivo Coopsol,Roberto Reyna,,,normal,RSSSF
+2002-0081,Deportivo Coopsol,Wilkin Cavero,,,normal,RSSSF
 2002-0081,América Cochahuayco,Eder Villavicencio,,,normal,RSSSF
 2002-0081,América Cochahuayco,Ronald Quintana,,,normal,RSSSF
 2002-0081,América Cochahuayco,Percy Lozada,,,normal,RSSSF
@@ -644,27 +644,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0094,AELU,Roberto Céspedes,,,normal,RSSSF
 2002-0094,AELU,Ricardo Rivera,,,normal,RSSSF
 2002-0094,AELU,Antonio Zubiate,,,normal,RSSSF
-2002-0094,Deportivo Aviación,Germán Pinillos,,,normal,RSSSF
+2002-0094,Deportivo Coopsol,Germán Pinillos,,,normal,RSSSF
 2002-0095,Unión Huaral,Alex Salinas,,,normal,RSSSF
 2002-0095,Unión Huaral,Juan Kanashiro,,,normal,RSSSF
 2002-0096,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
 2002-0097,Olímpico Somos Perú,Frank Vega,,,normal,RSSSF
-2002-0097,Coopsol,Ronald García,,,normal,RSSSF
+2002-0097,Sport Coopsol,Ronald García,,,normal,RSSSF
 2002-0098,Guardia Republicana,James Zapata,,,normal,RSSSF
 2002-0098,Guardia Republicana,Harrinson Romero,,,normal,RSSSF
 2002-0098,Somos Aduanas,Dennis Reátegui,,,normal,RSSSF
 2002-0098,Somos Aduanas,Víctor Cárdenas,,,normal,RSSSF
 2002-0099,Sporting Cristal (reservas),Jeanpierre Moreno,,,normal,RSSSF
-2002-0100,Deportivo Aviación,Germán Pinillos,,,normal,RSSSF
-2002-0100,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0100,Deportivo Coopsol,Germán Pinillos,,,normal,RSSSF
+2002-0100,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
 2002-0100,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
 2002-0101,Bella Esperanza,James Ruiz,,,normal,RSSSF
 2002-0102,Alcides Vigo,Javier Lovera,,,normal,RSSSF
-2002-0105,Coopsol,Carlos Tapia,,,normal,RSSSF
-2002-0105,Coopsol,Ernesto Noriega,,,normal,RSSSF
-2002-0105,Coopsol,Ricardo Alvarado,,,normal,RSSSF
-2002-0105,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
-2002-0105,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2002-0105,Sport Coopsol,Carlos Tapia,,,normal,RSSSF
+2002-0105,Sport Coopsol,Ernesto Noriega,,,normal,RSSSF
+2002-0105,Sport Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0105,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
+2002-0105,Deportivo Coopsol,Alejandro Fajardo,,,normal,RSSSF
 2002-0106,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
 2002-0106,Virgen de Chapi,Wilder Galliquio,,,normal,RSSSF
 2002-0106,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
@@ -684,8 +684,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0113,Universidad San Marcos,Luis Altamirano,,,normal,RSSSF
 2002-0113,Universidad San Marcos,Guido Monteverde,,,normal,RSSSF
 2002-0115,Alcides Vigo,Javier Lovera,,,normal,RSSSF
-2002-0115,Coopsol,Ricardo Alvarado,,,normal,RSSSF
-2002-0115,Coopsol,Christian Sáenz,,,normal,RSSSF
+2002-0115,Sport Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0115,Sport Coopsol,Christian Sáenz,,,normal,RSSSF
 2002-0117,Deportivo Municipal,Edson Arguedas,,,normal,RSSSF
 2002-0119,Sporting Cristal (reservas),Guillermo Saco Vértiz,,,normal,RSSSF
 2002-0119,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
@@ -699,8 +699,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0122,Alcides Vigo,Carlos García,,,normal,RSSSF
 2002-0122,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
 2002-0123,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
-2002-0124,Coopsol,Ricardo Talledo,,,normal,RSSSF
-2002-0124,Coopsol,Johny Bráñez,,,normal,RSSSF
+2002-0124,Sport Coopsol,Ricardo Talledo,,,normal,RSSSF
+2002-0124,Sport Coopsol,Johny Bráñez,,,normal,RSSSF
 2002-0124,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
 2002-0124,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
 2002-0124,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
@@ -711,7 +711,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0127,Deportivo Municipal,Efeayie Okorie,,,normal,RSSSF
 2002-0127,Deportivo Municipal,Rivelino Carassa,,,normal,RSSSF
 2002-0127,Deportivo Municipal,Maximiliano Montero,,,normal,RSSSF
-2002-0127,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
+2002-0127,Deportivo Coopsol,Juan Carrillo,,,normal,RSSSF
 2002-0129,Guardia Republicana,Carlos Luperdi,,,normal,RSSSF
 2002-0130,Somos Aduanas,Dennis Reátegui,,,normal,RSSSF
 2002-0131,Alcides Vigo,Juan Carrillo,,,normal,RSSSF
@@ -727,7 +727,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0136,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0136,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
 2002-0137,Virgen de Chapi,Bruno Salas,,,normal,RSSSF
-2002-0138,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0138,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
 2002-0138,Sporting Cristal (reservas),César Balbín,,,normal,RSSSF
 2002-0138,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
 2002-0138,Sporting Cristal (reservas),Gianmarco Loncharich,,,normal,RSSSF
@@ -745,12 +745,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0147,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
 2002-0147,Unión Huaral,Paulo Ramos,,,normal,RSSSF
 2002-0153,Lawn Tennis,Percy Peralta,,,normal,RSSSF
-2002-0153,Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0153,Sport Coopsol,Ricardo Alvarado,,,normal,RSSSF
 2002-0154,Guardia Republicana,Carlos Soto,,,normal,RSSSF
 2002-0154,Guardia Republicana,José Sevillano,,,normal,RSSSF
 2002-0154,América Cochahuayco,César Díaz,,,normal,RSSSF
 2002-0154,América Cochahuayco,Raúl Robles,,,normal,RSSSF
-2002-0156,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
+2002-0156,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
 2002-0158,Deportivo Municipal,Rivelino Carassa,,,normal,RSSSF
 2002-0159,Defensor Villa del Mar,Freddy Espinoza,,,normal,RSSSF
 2002-0159,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
@@ -758,11 +758,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0160,AELU,Sergio Sifuentes,,,normal,RSSSF
 2002-0162,Universidad San Marcos,Tomás Reyes,,,normal,RSSSF
 2002-0162,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
-2002-0162,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
-2002-0162,Deportivo Aviación,Juan Sandy,,,normal,RSSSF
-2002-0164,Coopsol,Ricardo Alvarado,,,normal,RSSSF
-2002-0164,Coopsol,Jimmy Cuadros,,,normal,RSSSF
-2002-0164,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2002-0162,Deportivo Coopsol,Juan Carrillo,,,normal,RSSSF
+2002-0162,Deportivo Coopsol,Juan Sandy,,,normal,RSSSF
+2002-0164,Sport Coopsol,Ricardo Alvarado,,,normal,RSSSF
+2002-0164,Sport Coopsol,Jimmy Cuadros,,,normal,RSSSF
+2002-0164,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
 2002-0164,Bella Esperanza,Juan Cárdenas,,,normal,RSSSF
 2002-0164,Bella Esperanza,Martín García,,,normal,RSSSF
 2002-0165,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
@@ -775,9 +775,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0168,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0170,Lawn Tennis,Marco Rodríguez,,,normal,RSSSF
 2002-0170,Lawn Tennis,José Morales,,,normal,RSSSF
-2002-0170,Deportivo Aviación,Juan Sandy,,,normal,RSSSF
-2002-0170,Deportivo Aviación,Paulo Silva,,,normal,RSSSF
-2002-0170,Deportivo Aviación,Juan Carrillo,,,normal,RSSSF
+2002-0170,Deportivo Coopsol,Juan Sandy,,,normal,RSSSF
+2002-0170,Deportivo Coopsol,Paulo Silva,,,normal,RSSSF
+2002-0170,Deportivo Coopsol,Juan Carrillo,,,normal,RSSSF
 2002-0171,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
 2002-0172,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
 2002-0173,Deportivo Municipal,Carlos Neuhaus,,,normal,RSSSF
@@ -792,15 +792,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0175,AELU,Eli Sánchez,,,normal,RSSSF
 2002-0176,Unión Huaral,Oscar Luque,,,normal,RSSSF
 2002-0176,Unión Huaral,César Goya,,,normal,RSSSF
-2002-0176,Coopsol,Jimmy Cuadros,,,normal,RSSSF
+2002-0176,Sport Coopsol,Jimmy Cuadros,,,normal,RSSSF
 2002-0178,Bella Esperanza,Luis Canales,,,normal,RSSSF
-2002-0178,Deportivo Aviación,Ricardo Cano,,,normal,RSSSF
+2002-0178,Deportivo Coopsol,Ricardo Cano,,,normal,RSSSF
 2002-0179,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0182,Alcides Vigo,José Carranza,,,normal,RSSSF
 2002-0182,Alcides Vigo,Renzo Benavides,,,normal,RSSSF
 2002-0187,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
 2002-0187,Sporting Cristal (reservas),Oscar del Portal,,,normal,RSSSF
-2002-0188,Coopsol,Miguel Pérez Reyes,,,normal,RSSSF
+2002-0188,Sport Coopsol,Miguel Pérez Reyes,,,normal,RSSSF
 2002-0190,AELU,Rivelino Muñoz,,,normal,RSSSF
 2002-0190,AELU,Roberto Céspedes,,,normal,RSSSF
 2002-0190,AELU,Eli Sánchez,,,normal,RSSSF
@@ -844,7 +844,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0206,América Cochahuayco,Daniel Maldonado,,,normal,RSSSF
 2002-0207,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
 2002-0207,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
-2002-0207,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2002-0207,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
 2002-0209,Guardia Republicana,Carlos Soto,,,normal,RSSSF
 2002-0209,Guardia Republicana,Ismael Pellegrini,,,normal,RSSSF
 2002-0209,Guardia Republicana,Hugo Castillo,,,normal,RSSSF
@@ -854,8 +854,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0215,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
 2002-0216,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0216,Unión Huaral,Robert León,,,normal,RSSSF
-2002-0218,Coopsol,Marcelo Joao,,,normal,RSSSF
-2002-0218,Coopsol,Christian Sáenz,,,normal,RSSSF
+2002-0218,Sport Coopsol,Marcelo Joao,,,normal,RSSSF
+2002-0218,Sport Coopsol,Christian Sáenz,,,normal,RSSSF
 2002-0218,Olímpico Somos Perú,Ricardo Barayvar,,,normal,RSSSF
 2002-0219,Deportivo Municipal,Maximiliano Montero,,,normal,RSSSF
 2002-0219,Deportivo Municipal,Nilson Alvarez,,,normal,RSSSF
@@ -870,10 +870,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0224,Defensor Villa del Mar,Bratzo Gil,,,normal,RSSSF
 2002-0224,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
 2002-0224,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
-2002-0226,Deportivo Aviación,Ricardo Cano,,,normal,RSSSF
-2002-0226,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
-2002-0226,Coopsol,Ricardo Talledo,,,normal,RSSSF
-2002-0226,Coopsol,Marcelo Joao,,,normal,RSSSF
+2002-0226,Deportivo Coopsol,Ricardo Cano,,,normal,RSSSF
+2002-0226,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2002-0226,Sport Coopsol,Ricardo Talledo,,,normal,RSSSF
+2002-0226,Sport Coopsol,Marcelo Joao,,,normal,RSSSF
 2002-0227,América Cochahuayco,Giancarlo Casas,,,normal,RSSSF
 2002-0227,América Cochahuayco,Sergio Kanashiro,,,normal,RSSSF
 2002-0229,Olímpico Somos Perú,Jorge Muchotrigo,,,normal,RSSSF
@@ -883,7 +883,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0231,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
 2002-0232,Unión Huaral,Juan Aponte,,,normal,RSSSF
 2002-0233,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
-2002-0233,Deportivo Aviación,Paolo Joya,,,normal,RSSSF
+2002-0233,Deportivo Coopsol,Paolo Joya,,,normal,RSSSF
 2002-0236,Lawn Tennis,Fredy Hurtado,,,normal,RSSSF
 2002-0236,Unión Huaral,César Goya,,,normal,RSSSF
 2002-0236,Unión Huaral,Ronald Saldaña,,,contra,RSSSF
@@ -902,10 +902,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0001,Somos Aduanas,Pedro Yarmas,,,normal,RSSSF
 2003-0001,Somos Aduanas,Jesús Sayán,,,normal,RSSSF
 2003-0001,Somos Aduanas,Henry Colán,,,normal,RSSSF
-2003-0001,Deportivo Aviación,Roberto Barberena,,,normal,RSSSF
-2003-0002,Coopsol,Juan Coronado,,,normal,RSSSF
-2003-0002,Coopsol,Juan Coronado,,,normal,RSSSF
-2003-0002,Coopsol,Roberto Drago,,,normal,RSSSF
+2003-0001,Deportivo Coopsol,Roberto Barberena,,,normal,RSSSF
+2003-0002,Sport Coopsol,Juan Coronado,,,normal,RSSSF
+2003-0002,Sport Coopsol,Juan Coronado,,,normal,RSSSF
+2003-0002,Sport Coopsol,Roberto Drago,,,normal,RSSSF
 2003-0002,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
 2003-0002,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
 2003-0003,Virgen de Chapi,Willy Ríos,,,normal,RSSSF
@@ -921,8 +921,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0008,AELU,Juan Carlos Kanashiro,,,normal,RSSSF
 2003-0010,América Cochahuayco,Danny Rojas,,,normal,RSSSF
 2003-0010,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
-2003-0011,Deportivo Aviación,Jonathan Urquía,,,normal,RSSSF
-2003-0011,Deportivo Aviación,Jonathan Urquía,,,normal,RSSSF
+2003-0011,Deportivo Coopsol,Jonathan Urquía,,,normal,RSSSF
+2003-0011,Deportivo Coopsol,Jonathan Urquía,,,normal,RSSSF
 2003-0011,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
 2003-0011,Deportivo Municipal,Juan Sandy,,,normal,RSSSF
 2003-0012,Defensor Villa del Mar,Franco Mendoza,,,normal,RSSSF
@@ -932,7 +932,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0013,Somos Aduanas,Henry Colán,,,normal,RSSSF
 2003-0014,La Peña Sporting,Juan Luna,,,normal,RSSSF
 2003-0014,La Peña Sporting,Hernán Alemán,,,normal,RSSSF
-2003-0014,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0014,Sport Coopsol,Manuel Ugaz,,,normal,RSSSF
 2003-0015,Deportivo Municipal,Jair Vásquez,,,normal,RSSSF
 2003-0015,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
 2003-0017,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
@@ -942,13 +942,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0018,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
 2003-0018,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
 2003-0018,Sporting Cristal (reservas),Norbill Romero,,,normal,RSSSF
-2003-0018,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2003-0018,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
 2003-0019,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0019,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
 2003-0019,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
-2003-0020,Coopsol,Wilmer Carrillo,,,normal,RSSSF
-2003-0020,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
-2003-0020,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0020,Sport Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0020,Sport Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0020,Sport Coopsol,Manuel Ugaz,,,normal,RSSSF
 2003-0021,La Peña Sporting,Juan Luna,,,normal,RSSSF
 2003-0021,Somos Aduanas,Henry Colán,,,normal,RSSSF
 2003-0023,Defensor Villa del Mar,José Luque,,,normal,RSSSF
@@ -963,9 +963,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0028,AELU,José Reyes,,,normal,RSSSF
 2003-0029,América Cochahuayco,Rully García,,,normal,RSSSF
 2003-0029,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
-2003-0029,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
-2003-0029,Coopsol,Wilmer Carrillo,,,normal,RSSSF
-2003-0029,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0029,Sport Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0029,Sport Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0029,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
 2003-0030,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
 2003-0032,AELU,Juan Kanashiro,,,normal,RSSSF
 2003-0036,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
@@ -978,8 +978,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0039,Deportivo Municipal,Juan Sandy,,,normal,RSSSF
 2003-0039,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
 2003-0040,La Peña Sporting,José Carranza,,,normal,RSSSF
-2003-0042,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
-2003-0042,Coopsol,Eddy Carazas,,,normal,RSSSF
+2003-0042,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0042,Sport Coopsol,Eddy Carazas,,,normal,RSSSF
 2003-0043,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
 2003-0043,Sporting Cristal (reservas),Carlos Ismodes,,,normal,RSSSF
 2003-0043,Sporting Cristal (reservas),Jesús Sota,,,normal,RSSSF
@@ -999,8 +999,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0050,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
 2003-0050,Sporting Cristal (reservas),Jonathan Casas,,,normal,RSSSF
 2003-0050,Alcides Vigo,Oscar Queirolo,,,normal,RSSSF
-2003-0051,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
-2003-0051,Deportivo Aviación,Alejandro Fajardo,,,normal,RSSSF
+2003-0051,Deportivo Coopsol,Alejandro Fajardo,,,normal,RSSSF
+2003-0051,Deportivo Coopsol,Alejandro Fajardo,,,normal,RSSSF
 2003-0051,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
 2003-0053,AELU,Juan Kanashiro,,,normal,RSSSF
 2003-0053,AELU,César Bellido,,,normal,RSSSF
@@ -1010,9 +1010,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0054,Deportivo Municipal,Aldo Reyes,,,normal,RSSSF
 2003-0055,Somos Aduanas,Jesús Sayán,,,normal,RSSSF
 2003-0055,Somos Aduanas,Henry Colán,,,normal,RSSSF
-2003-0055,Coopsol,Víctor Anchante,,,normal,RSSSF
-2003-0055,Coopsol,Manuel Ugaz,,,normal,RSSSF
-2003-0055,Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0055,Sport Coopsol,Víctor Anchante,,,normal,RSSSF
+2003-0055,Sport Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0055,Sport Coopsol,Manuel Ugaz,,,normal,RSSSF
 2003-0056,Deportivo Municipal,Víctor Illescas,,,normal,RSSSF
 2003-0056,Deportivo Municipal,Juan Carlos Sandy,,,normal,RSSSF
 2003-0056,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
@@ -1022,8 +1022,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0059,AELU,Juan Kanashiro,,,normal,RSSSF
 2003-0060,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
 2003-0060,Sporting Cristal (reservas),Norbill Romero,,,normal,RSSSF
-2003-0061,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
-2003-0061,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0061,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0061,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
 2003-0062,Sporting Cristal (reservas),Jose Moisela,,,normal,RSSSF
 2003-0062,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
 2003-0062,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
@@ -1038,12 +1038,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0065,AELU,Danfer Doy,,,normal,RSSSF
 2003-0066,Defensor Villa del Mar,Marco Portilla,,,normal,RSSSF
 2003-0067,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
-2003-0067,Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0067,Sport Coopsol,Wilmer Carrillo,,,normal,RSSSF
 2003-0068,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0068,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0068,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0068,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
-2003-0068,Deportivo Aviación,Bruno Muñoz,,,normal,RSSSF
+2003-0068,Deportivo Coopsol,Bruno Muñoz,,,normal,RSSSF
 2003-0069,AELU,Danfer Doy,,,normal,RSSSF
 2003-0070,Deportivo Municipal,Jonathan Ormeño,,,normal,RSSSF
 2003-0070,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
@@ -1061,9 +1061,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0074,La Peña Sporting,Ricardo Pérez,,,normal,RSSSF
 2003-0074,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
 2003-0074,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
-2003-0075,Coopsol,Eddy Carazas,,,normal,RSSSF
-2003-0075,Coopsol,Luis Bello,,,normal,RSSSF
-2003-0075,Coopsol,Wilmer Carrillo,,,normal,RSSSF
+2003-0075,Sport Coopsol,Eddy Carazas,,,normal,RSSSF
+2003-0075,Sport Coopsol,Luis Bello,,,normal,RSSSF
+2003-0075,Sport Coopsol,Wilmer Carrillo,,,normal,RSSSF
 2003-0076,América Cochahuayco,Willy Rivas,,,normal,RSSSF
 2003-0077,Universidad San Marcos,Carlos García,,,normal,RSSSF
 2003-0077,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
@@ -1072,13 +1072,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0079,Alcides Vigo,José Vela,,,normal,RSSSF
 2003-0079,Virgen de Chapi,Max Turque,,,normal,RSSSF
 2003-0079,Virgen de Chapi,Roger Medina,,,normal,RSSSF
-2003-0080,Deportivo Aviación,Percy Montoya,,,normal,RSSSF
+2003-0080,Deportivo Coopsol,Percy Montoya,,,normal,RSSSF
 2003-0080,Somos Aduanas,Henry Colán,,,normal,RSSSF
 2003-0080,Somos Aduanas,Henry Colán,,,normal,RSSSF
 2003-0080,Somos Aduanas,Iván Yarmas,,,normal,RSSSF
-2003-0081,Coopsol,Víctor Anchante,,,normal,RSSSF
-2003-0081,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
-2003-0081,Coopsol,Luis Bello,,,normal,RSSSF
+2003-0081,Sport Coopsol,Víctor Anchante,,,normal,RSSSF
+2003-0081,Sport Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0081,Sport Coopsol,Luis Bello,,,normal,RSSSF
 2003-0082,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0082,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0082,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
@@ -1096,11 +1096,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0086,Olímpico Somos Perú,César Lozano,,,normal,RSSSF
 2003-0088,Alcides Vigo,Edgar Palma,,,normal,RSSSF
 2003-0089,AELU,Rivelino Muñoz,,,normal,RSSSF
-2003-0089,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
-2003-0089,Coopsol,Jimmy Cuadros,,,normal,RSSSF
+2003-0089,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0089,Sport Coopsol,Jimmy Cuadros,,,normal,RSSSF
 2003-0090,Defensor Villa del Mar,César Goya,,,normal,RSSSF
-2003-0091,Coopsol,Eddy Carazas,,,normal,RSSSF
-2003-0092,Deportivo Aviación,Bruno Muñoz,,,normal,RSSSF
+2003-0091,Sport Coopsol,Eddy Carazas,,,normal,RSSSF
+2003-0092,Deportivo Coopsol,Bruno Muñoz,,,normal,RSSSF
 2003-0093,Virgen de Chapi,Guillermo Contreras,,,normal,RSSSF
 2003-0094,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
 2003-0095,AELU,Carlos León,,,normal,RSSSF
@@ -1121,8 +1121,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0102,Alcides Vigo,José Vela,,,normal,RSSSF
 2003-0103,Virgen de Chapi,Omar Cuya,,,normal,RSSSF
 2003-0104,Universidad San Marcos,Jorge Lozano,,,normal,RSSSF
-2003-0105,Coopsol,Manuel Ugaz,,,normal,RSSSF
-2003-0105,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0105,Sport Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0105,Sport Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
 2003-0107,La Peña Sporting,Raúl Otero,,,normal,RSSSF
 2003-0107,La Peña Sporting,Jorge Chávez,,,normal,RSSSF
 2003-0107,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
@@ -1131,11 +1131,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0107,Deportivo Municipal,Franco Silvestri,,,normal,RSSSF
 2003-0109,Sporting Cristal (reservas),Martín Gutiérrez,,,normal,RSSSF
 2003-0109,Sporting Cristal (reservas),Renzo Sheput,,,normal,RSSSF
-2003-0110,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
+2003-0110,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
 2003-0112,América Cochahuayco,Orlando Contreras,,,normal,RSSSF
 2003-0113,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
-2003-0114,Coopsol,Jose Fernandez,,,normal,RSSSF
-2003-0114,Coopsol,Víctor Anchante,,,normal,RSSSF
+2003-0114,Sport Coopsol,Jose Fernandez,,,normal,RSSSF
+2003-0114,Sport Coopsol,Víctor Anchante,,,normal,RSSSF
 2003-0115,Somos Aduanas,Augusto Yufra,,,normal,RSSSF
 2003-0115,Somos Aduanas,Augusto Yufra,,,normal,RSSSF
 2003-0115,Somos Aduanas,Pedro Yarmas,,,normal,RSSSF
@@ -1156,9 +1156,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0119,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
 2003-0120,Defensor Villa del Mar,Cesar Goya,,,normal,RSSSF
 2003-0121,Olímpico Somos Perú,Juan Saavedra,,,normal,RSSSF
-2003-0121,Coopsol,Manuel Ugaz,,,normal,RSSSF
-2003-0121,Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
-2003-0122,Deportivo Aviación,Christopher Buitrón,,,normal,RSSSF
+2003-0121,Sport Coopsol,Manuel Ugaz,,,normal,RSSSF
+2003-0121,Sport Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2003-0122,Deportivo Coopsol,Christopher Buitrón,,,normal,RSSSF
 2003-0123,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
 2003-0123,Universidad San Marcos,Gustavo Baylón,,,normal,RSSSF
 2003-0124,Deportivo Municipal,Franco Silvestri,,,normal,RSSSF
@@ -1175,8 +1175,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0126,Somos Aduanas,Henry Colán,,,normal,RSSSF
 2003-0127,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
 2003-0127,América Cochahuayco,Christian Carrión,,,normal,RSSSF
-2003-0127,Deportivo Aviación,Oscar Fernández,,,normal,RSSSF
-2003-0127,Deportivo Aviación,José Fairclough,,,normal,RSSSF
+2003-0127,Deportivo Coopsol,Oscar Fernández,,,normal,RSSSF
+2003-0127,Deportivo Coopsol,José Fairclough,,,normal,RSSSF
 2003-0130,Alcides Vigo,Jonathan Camacho,,,normal,RSSSF
 2003-0130,Alcides Vigo,Victor Cotito,,,normal,RSSSF
 2003-0130,Alcides Vigo,Charly Figari,,,normal,RSSSF
@@ -1189,14 +1189,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0132,Deportivo Municipal,Carlos Lupperdi,,,normal,RSSSF
 2003-0132,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
 2003-0132,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
-2003-0133,Deportivo Aviación,Alexander Fajardo,,,normal,RSSSF
+2003-0133,Deportivo Coopsol,Alexander Fajardo,,,normal,RSSSF
 2003-0133,Alcides Vigo,Ricardo Loayza,,,normal,RSSSF
 2003-0134,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
 2003-0134,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
 2003-0134,América Cochahuayco,Hardy Ríos,,,normal,RSSSF
 2003-0136,Sporting Cristal (reservas),Percy Manchego,,,normal,RSSSF
-2003-0137,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
-2003-0137,Coopsol,Paulo Zabárbulo,,,normal,RSSSF
+2003-0137,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0137,Sport Coopsol,Paulo Zabárbulo,,,normal,RSSSF
 2003-0137,Somos Aduanas,Marco Jáuregui,,,normal,RSSSF
 2003-0138,AELU,Roberto Céspedes,,,normal,RSSSF
 2003-0138,Virgen de Chapi,Omar Cuya,,,normal,RSSSF
@@ -1206,15 +1206,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0141,Alcides Vigo,Mauricio Joya,,,normal,RSSSF
 2003-0142,América Cochahuayco,Pierre Espinoza,,,normal,RSSSF
 2003-0143,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
-2003-0143,Deportivo Aviación,Paolo Joya,,,normal,RSSSF
-2003-0143,Deportivo Aviación,Herlen Solís,,,normal,RSSSF
+2003-0143,Deportivo Coopsol,Paolo Joya,,,normal,RSSSF
+2003-0143,Deportivo Coopsol,Herlen Solís,,,normal,RSSSF
 2003-0144,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
 2003-0144,La Peña Sporting,Jorge Chavez,,,normal,RSSSF
 2003-0144,La Peña Sporting,Jorge Chavez,,,normal,RSSSF
 2003-0145,Universidad San Marcos,Mauricio Joya,,,normal,RSSSF
 2003-0145,Defensor Villa del Mar,Luis Salhuana,,,normal,RSSSF
 2003-0145,Defensor Villa del Mar,Fredy Espinoza,,,normal,RSSSF
-2003-0146,Deportivo Aviación,Alexander Fajardo,,,normal,RSSSF
+2003-0146,Deportivo Coopsol,Alexander Fajardo,,,normal,RSSSF
 2003-0146,Olímpico Somos Perú,Wilkin Cavero,,,normal,RSSSF
 2003-0146,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
 2003-0147,La Peña Sporting,José Sosa,,,normal,RSSSF
@@ -1222,12 +1222,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0148,Alcides Vigo,Charly Figari,,,normal,RSSSF
 2003-0148,Alcides Vigo,Edgar Palma,,,normal,RSSSF
 2003-0149,Somos Aduanas,Henry Colán,,,normal,RSSSF
-2003-0150,Coopsol,Giancarlo Chichizola,,,normal,RSSSF
-2003-0151,Coopsol,José Sevillano,,,normal,RSSSF
-2003-0151,Coopsol,Ismael Habrahamshon,,,normal,RSSSF
-2003-0151,Coopsol,Daniel Franco,,,normal,RSSSF
-2003-0151,Coopsol,Guillermo Vásquez,,,normal,RSSSF
-2003-0151,Coopsol,Rubén Paucar,,,normal,RSSSF
+2003-0150,Sport Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2003-0151,Sport Coopsol,José Sevillano,,,normal,RSSSF
+2003-0151,Sport Coopsol,Ismael Habrahamshon,,,normal,RSSSF
+2003-0151,Sport Coopsol,Daniel Franco,,,normal,RSSSF
+2003-0151,Sport Coopsol,Guillermo Vásquez,,,normal,RSSSF
+2003-0151,Sport Coopsol,Rubén Paucar,,,normal,RSSSF
 2003-0155,Virgen de Chapi,Edwin Solano,,,normal,RSSSF
 2003-0156,Sporting Cristal (reservas),Bryan Belline,,,normal,RSSSF
 2003-0156,Sporting Cristal (reservas),Charlie Vicente,,,normal,RSSSF
@@ -1236,7 +1236,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0001,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
 2004-0002,Unión de Campeones,Jaime La Torre,,,normal,RSSSF
 2004-0003,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
-2004-0003,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0003,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
 2004-0004,Virgen de Chapi,Carlos Barrena,,,normal,RSSSF
 2004-0004,Virgen de Chapi,Jean Subauste,,,normal,RSSSF
 2004-0005,Alcides Vigo,Charly Figari,,,normal,RSSSF
@@ -1248,8 +1248,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0007,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
 2004-0007,Universidad San Marcos,Carlos García,,,normal,RSSSF
 2004-0007,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
-2004-0007,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0007,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0007,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0007,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
 2004-0008,Unión de Campeones,Víctor Balta,,,normal,RSSSF
 2004-0008,Unión de Campeones,Juan Vergara,,,normal,RSSSF
 2004-0008,Unión de Campeones,Jesús Rabanal,,,normal,RSSSF
@@ -1271,11 +1271,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0014,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
 2004-0014,Deportivo Municipal,Raul Vera,,,normal,RSSSF
 2004-0015,Universidad San Marcos,Andy Pando,,,normal,RSSSF
-2004-0016,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0016,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0016,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0016,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
-2004-0016,Deportivo Aviación,Dagoberto Goyzueta,,,normal,RSSSF
+2004-0016,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0016,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0016,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0016,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
+2004-0016,Deportivo Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
 2004-0017,AELU,José Reyes,,,normal,RSSSF
 2004-0017,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
 2004-0019,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
@@ -1297,8 +1297,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0027,Universidad San Marcos,Atilio Muente,,,normal,RSSSF
 2004-0027,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
 2004-0027,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
-2004-0028,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0028,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0028,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0028,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2004-0028,Unión de Campeones,Víctor Balta,,,normal,RSSSF
 2004-0028,Unión de Campeones,Jossue Pujada,,,normal,RSSSF
 2004-0029,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
@@ -1316,8 +1316,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0032,AELU,Christian Cavero,,,normal,RSSSF
 2004-0032,La Peña Sporting,Manuel Caldas,,,normal,RSSSF
 2004-0033,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
-2004-0033,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0033,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0033,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0033,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2004-0035,Olímpico Somos Perú,Giovanni Ascencio,,,normal,RSSSF
 2004-0035,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2004-0035,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
@@ -1325,7 +1325,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0036,Unión de Campeones,Pablo Oré,,,normal,RSSSF
 2004-0036,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
 2004-0037,La Peña Sporting,Roberto Ruiz,,,normal,RSSSF
-2004-0038,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0038,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2004-0038,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
 2004-0039,Virgen de Chapi,Pedro Román,,,normal,RSSSF
 2004-0041,Deportivo Municipal,Manuel Dávila,,,normal,RSSSF
@@ -1342,7 +1342,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0045,Virgen de Chapi,Willy Ríos,,,normal,RSSSF
 2004-0046,Olímpico Somos Perú,Giovanni Asencio,,,normal,RSSSF
 2004-0046,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
-2004-0046,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0046,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
 2004-0048,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
 2004-0048,Deportivo Municipal,Wilmer Ricardi,,,normal,RSSSF
 2004-0050,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
@@ -1375,12 +1375,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0059,Olímpico Somos Perú,Rodolfo Ojeda,,,normal,RSSSF
 2004-0059,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
 2004-0060,Alcides Vigo,Ronnie Piña,,,normal,RSSSF
-2004-0060,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0060,Deportivo Aviación,Ricardo Pérez,,,normal,RSSSF
-2004-0061,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0061,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0061,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0061,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0060,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0060,Deportivo Coopsol,Ricardo Pérez,,,normal,RSSSF
+2004-0061,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0061,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0061,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0061,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2004-0062,Sporting Cristal (reservas),Isaac Ponte,,,normal,RSSSF
 2004-0063,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2004-0063,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
@@ -1401,10 +1401,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0068,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
 2004-0068,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
 2004-0068,Somos Aduanas,César Moreyra,,,normal,RSSSF
-2004-0069,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0069,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0069,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0069,Deportivo Aviación,Félix Gonzales,,,normal,RSSSF
+2004-0069,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0069,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0069,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0069,Deportivo Coopsol,Félix Gonzales,,,normal,RSSSF
 2004-0069,Sporting Cristal (reservas),Alberto Monar,,,normal,RSSSF
 2004-0070,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
 2004-0070,Deportivo Municipal,Joao Luperdi,,,normal,RSSSF
@@ -1420,7 +1420,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0073,Somos Aduanas,Arnold Zuluoaga,,,normal,RSSSF
 2004-0073,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
 2004-0073,Virgen de Chapi,Willy Ríos,,,normal,RSSSF
-2004-0074,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0074,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
 2004-0074,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
 2004-0074,Universidad San Marcos,Richard Orellana,,,normal,RSSSF
 2004-0075,Deportivo Municipal,Jacobo Eskenazi,,,normal,RSSSF
@@ -1434,8 +1434,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0078,Unión de Campeones,Jaime La Torre,,,normal,RSSSF
 2004-0078,Unión de Campeones,Juan Seminario,,,normal,RSSSF
 2004-0079,La Peña Sporting,Carlos Corzano,,,normal,RSSSF
-2004-0079,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0079,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0079,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0079,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
 2004-0080,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
 2004-0080,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2004-0081,Universidad San Marcos,Carlos García,,,normal,RSSSF
@@ -1450,9 +1450,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0087,Olímpico Somos Perú,Hugo Castillo,,,normal,RSSSF
 2004-0087,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2004-0087,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
-2004-0088,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0088,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
-2004-0088,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2004-0088,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0088,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
+2004-0088,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
 2004-0088,Virgen de Chapi,Oscar Salinas,,,normal,RSSSF
 2004-0088,Virgen de Chapi,Javier Huapaya,,,normal,RSSSF
 2004-0089,Alcides Vigo,Fredy Uribe,,,normal,RSSSF
@@ -1474,7 +1474,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0093,Virgen de Chapi,Jesús Porras,,,normal,RSSSF
 2004-0094,Unión de Campeones,Juan Vergara,,,normal,RSSSF
 2004-0094,Unión de Campeones,Jesús Rabanal,,,normal,RSSSF
-2004-0094,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0094,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2004-0095,Defensor Villa del Mar,Christian Delgado,,,normal,RSSSF
 2004-0095,Defensor Villa del Mar,Jaime Rozeznic,,,normal,RSSSF
 2004-0095,La Peña Sporting,Juan Campos,,,normal,RSSSF
@@ -1490,7 +1490,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0098,Unión de Campeones,Atilio Francia,,,normal,RSSSF
 2004-0098,Unión de Campeones,Atilio Francia,,,normal,RSSSF
 2004-0098,Unión de Campeones,Vladimir Araujo,,,normal,RSSSF
-2004-0099,Deportivo Aviación,Juan Almeyda,,,normal,RSSSF
+2004-0099,Deportivo Coopsol,Juan Almeyda,,,normal,RSSSF
 2004-0100,Virgen de Chapi,Pedro Román,,,normal,RSSSF
 2004-0100,Olímpico Somos Perú,Juan Iriarte,,,normal,RSSSF
 2004-0100,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
@@ -1516,12 +1516,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0107,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
 2004-0107,Deportivo Municipal,Juan Hurtado,,,normal,RSSSF
 2004-0108,Defensor Villa del Mar,Richard Chacón,,,normal,RSSSF
-2004-0108,Deportivo Aviación,Santiago Prieto,,,normal,RSSSF
-2004-0108,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0108,Deportivo Coopsol,Santiago Prieto,,,normal,RSSSF
+2004-0108,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
 2004-0109,Unión de Campeones,Atilio Francia,,,normal,RSSSF
 2004-0109,Unión de Campeones,Atilio Francia,,,normal,RSSSF
 2004-0110,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
-2004-0111,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0111,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
 2004-0111,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2004-0111,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2004-0112,Deportivo Municipal,Jair Céspedes,,,normal,RSSSF
@@ -1545,7 +1545,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0119,Deportivo Municipal,Joao Lupperdi,,,normal,RSSSF
 2004-0119,Deportivo Municipal,Joao Lupperdi,,,normal,RSSSF
 2004-0120,AELU,Julio Flores,,,normal,RSSSF
-2004-0120,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
+2004-0120,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
 2004-0121,Olímpico Somos Perú,Rodolfo Ojeda,,,normal,RSSSF
 2004-0121,Olímpico Somos Perú,Giovanni Ascensio,,,normal,RSSSF
 2004-0121,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
@@ -1561,9 +1561,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0124,AELU,Julio Flores,,,normal,RSSSF
 2004-0124,AELU,José Jallime,,,normal,RSSSF
 2004-0124,Somos Aduanas,Edwin Solano,,,normal,RSSSF
-2004-0125,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0125,Deportivo Aviación,Miguel Molina,,,normal,RSSSF
-2004-0125,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2004-0125,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0125,Deportivo Coopsol,Miguel Molina,,,normal,RSSSF
+2004-0125,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2004-0125,Alcides Vigo,Claudio Centurión,,,normal,RSSSF
 2004-0126,Defensor Villa del Mar,Franklin Castillo,,,normal,RSSSF
 2004-0126,Universidad San Marcos,Luis Arnao,,,normal,RSSSF
@@ -1582,7 +1582,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0002,Virgen de Chapi,Jaime Cuadros,,,normal,RSSSF
 2005-0002,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
 2005-0003,Universidad San Marcos,Atilio Muente,,,normal,RSSSF
-2005-0004,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0004,Deportivo Coopsol,Wilfredo Begazo,,,normal,RSSSF
 2005-0004,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
 2005-0004,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2005-0004,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
@@ -1610,9 +1610,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0011,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
 2005-0011,Defensor Villa del Mar,Guillermo Cruzate,,,normal,RSSSF
 2005-0011,Defensor Villa del Mar,Walter Muñoz,,,normal,RSSSF
-2005-0012,Deportivo Aviación,Félix Otoya,,,normal,RSSSF
-2005-0012,Deportivo Aviación,Carlos Alvarez,,,normal,RSSSF
-2005-0012,Deportivo Aviación,Guillermo Saco Vértiz,,,normal,RSSSF
+2005-0012,Deportivo Coopsol,Félix Otoya,,,normal,RSSSF
+2005-0012,Deportivo Coopsol,Carlos Alvarez,,,normal,RSSSF
+2005-0012,Deportivo Coopsol,Guillermo Saco Vértiz,,,normal,RSSSF
 2005-0014,La Peña Sporting,Carlos Neuhaus,,,normal,RSSSF
 2005-0014,La Peña Sporting,Roberto Ruiz,,,normal,RSSSF
 2005-0014,Somos Aduanas,Javier Manyari,,,normal,RSSSF
@@ -1621,7 +1621,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0016,América Cochahuayco,Juan Vergara,,,normal,RSSSF
 2005-0017,AELU,Alejandro Mantary,,,normal,RSSSF
 2005-0018,Defensor Villa del Mar,José Luque,,,normal,RSSSF
-2005-0018,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0018,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2005-0019,La Peña Sporting,Jimmy Barranzuela,,,normal,RSSSF
 2005-0019,La Peña Sporting,Roberto Dolorier,,,normal,RSSSF
 2005-0020,Deportivo Municipal,Juan Iriarte,,,normal,RSSSF
@@ -1648,10 +1648,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0029,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
 2005-0029,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
 2005-0031,Sporting Cristal (reservas),Jonathan Casas,,,normal,RSSSF
-2005-0032,Deportivo Aviación,Dagoberto Goyzueta,,,normal,RSSSF
-2005-0032,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
-2005-0032,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
-2005-0032,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0032,Deportivo Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
+2005-0032,Deportivo Coopsol,Eddie Carazas,,,normal,RSSSF
+2005-0032,Deportivo Coopsol,Wilfredo Begazo,,,normal,RSSSF
+2005-0032,Deportivo Coopsol,Wilfredo Begazo,,,normal,RSSSF
 2005-0033,Olímpico Somos Perú,Gino Pérez,,,normal,RSSSF
 2005-0033,Olímpico Somos Perú,Román Ojeda,,,normal,RSSSF
 2005-0033,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
@@ -1667,8 +1667,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0037,Deportivo Municipal,José Sosa,,,normal,RSSSF
 2005-0037,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
 2005-0038,Virgen de Chapi,Pierre Orozco,,,normal,RSSSF
-2005-0038,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
-2005-0038,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
+2005-0038,Deportivo Coopsol,Eddie Carazas,,,normal,RSSSF
+2005-0038,Deportivo Coopsol,Bratzo Gil,,,normal,RSSSF
 2005-0039,Somos Aduanas,Wilson Córdova,,,normal,RSSSF
 2005-0039,Somos Aduanas,José Johnson,,,normal,RSSSF
 2005-0042,Olímpico Somos Perú,Willy Ríos,,,contra,RSSSF
@@ -1676,11 +1676,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0042,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2005-0042,Olímpico Somos Perú,Lenin Alcántara,,,normal,RSSSF
 2005-0042,Defensor Villa del Mar,José Reyes,,,normal,RSSSF
-2005-0043,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
-2005-0043,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
-2005-0043,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
-2005-0043,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
-2005-0043,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0043,Deportivo Coopsol,Bratzo Gil,,,normal,RSSSF
+2005-0043,Deportivo Coopsol,Bratzo Gil,,,normal,RSSSF
+2005-0043,Deportivo Coopsol,Bratzo Gil,,,normal,RSSSF
+2005-0043,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
+2005-0043,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2005-0043,Sporting Cristal (reservas),Nelinho Quina,,,normal,RSSSF
 2005-0043,Sporting Cristal (reservas),Juan Quiñónez,,,normal,RSSSF
 2005-0043,Sporting Cristal (reservas),Luis Laguna,,,normal,RSSSF
@@ -1703,7 +1703,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0049,Sporting Cristal (reservas),Juan Quiñónez,,,normal,RSSSF
 2005-0049,Sporting Cristal (reservas),Minzún Quina,,,normal,RSSSF
 2005-0049,Sporting Cristal (reservas),Erick Ramírez,,,normal,RSSSF
-2005-0050,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0050,Deportivo Coopsol,Eddie Carazas,,,normal,RSSSF
 2005-0050,AELU,Ricardo Rivera,,,normal,RSSSF
 2005-0051,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
 2005-0051,América Cochahuayco,Atilio Francia,,,normal,RSSSF
@@ -1727,7 +1727,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0057,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2005-0057,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
 2005-0059,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
-2005-0059,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0059,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
 2005-0060,América Cochahuayco,Atilio Francia,,,normal,RSSSF
 2005-0060,América Cochahuayco,Víctor Balta,,,normal,RSSSF
 2005-0060,América Cochahuayco,Juan Vergara,,,normal,RSSSF
@@ -1744,7 +1744,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0062,Deportivo Municipal,José Sosa,,,normal,RSSSF
 2005-0062,Deportivo Municipal,Ronald Quinteros,,,normal,RSSSF
 2005-0062,Deportivo Municipal,Aldo Mora,,,normal,RSSSF
-2005-0063,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
+2005-0063,Deportivo Coopsol,Eddie Carazas,,,normal,RSSSF
 2005-0063,Universidad San Marcos,Andy Pando,,,normal,RSSSF
 2005-0064,Virgen de Chapi,Carlos Baldo,,,normal,RSSSF
 2005-0064,Virgen de Chapi,Bryan Belline,,,normal,RSSSF
@@ -1769,12 +1769,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0069,Unión de Campeones,Francesco Carrasco,,,normal,RSSSF
 2005-0070,Universidad San Marcos,Christopher Buitrón,,,normal,RSSSF
 2005-0071,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
-2005-0071,Deportivo Aviación,Eddie Carazas,,,normal,RSSSF
-2005-0071,Deportivo Aviación,Elvis Quijandría,,,normal,RSSSF
-2005-0071,Deportivo Aviación,Elvis Quijandría,,,normal,RSSSF
-2005-0071,Deportivo Aviación,Carlos Alvarez,,,normal,RSSSF
+2005-0071,Deportivo Coopsol,Eddie Carazas,,,normal,RSSSF
+2005-0071,Deportivo Coopsol,Elvis Quijandría,,,normal,RSSSF
+2005-0071,Deportivo Coopsol,Elvis Quijandría,,,normal,RSSSF
+2005-0071,Deportivo Coopsol,Carlos Alvarez,,,normal,RSSSF
 2005-0072,Virgen de Chapi,Bryan Belline,,,normal,RSSSF
-2005-0073,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0073,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
 2005-0073,Deportivo Municipal,Rafael Arnao,,,normal,RSSSF
 2005-0074,Sporting Cristal (reservas),Edson Mejía,,,normal,RSSSF
 2005-0075,Universidad San Marcos,Andy Pando,,,normal,RSSSF
@@ -1782,7 +1782,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0077,América Cochahuayco,Juan Vergara,,,normal,RSSSF
 2005-0077,América Cochahuayco,Robert Alvarado,,,normal,RSSSF
 2005-0078,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
-2005-0079,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0079,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
 2005-0080,La Peña Sporting,César Riega,,,normal,RSSSF
 2005-0081,Olímpico Somos Perú,Eli Sánchez,,,normal,RSSSF
 2005-0081,Olímpico Somos Perú,Carlos Barrena,,,normal,RSSSF
@@ -1808,7 +1808,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0087,La Peña Sporting,Arnold Zuloaga,,,normal,RSSSF
 2005-0087,Virgen de Chapi,Juan Ricketts,,,normal,RSSSF
 2005-0088,América Cochahuayco,Juan Vergara,,,normal,RSSSF
-2005-0088,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
+2005-0088,Deportivo Coopsol,Wilfredo Begazo,,,normal,RSSSF
 2005-0090,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
 2005-0090,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
 2005-0090,Deportivo Municipal,Italo Flores,,,normal,RSSSF
@@ -1826,18 +1826,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0095,América Cochahuayco,Jaime La Torre,,,normal,RSSSF
 2005-0096,Defensor Villa del Mar,Edson Arguedas,,,normal,RSSSF
 2005-0096,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
-2005-0097,Deportivo Aviación,Jair Céspedes,,,normal,RSSSF
-2005-0097,Deportivo Aviación,Jair Céspedes,,,normal,RSSSF
-2005-0097,Deportivo Aviación,Wilfredo Begazo,,,normal,RSSSF
-2005-0097,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
-2005-0097,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0097,Deportivo Coopsol,Jair Céspedes,,,normal,RSSSF
+2005-0097,Deportivo Coopsol,Jair Céspedes,,,normal,RSSSF
+2005-0097,Deportivo Coopsol,Wilfredo Begazo,,,normal,RSSSF
+2005-0097,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
+2005-0097,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
 2005-0099,Universidad San Marcos,Jackson Bautista,,,normal,RSSSF
 2005-0099,Defensor Villa del Mar,Danny Lozano,,,normal,RSSSF
 2005-0099,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
 2005-0100,Deportivo Municipal,Miguel Ortega,,,normal,RSSSF
 2005-0101,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
 2005-0101,América Cochahuayco,Juan Vergara,,,normal,RSSSF
-2005-0103,Deportivo Aviación,Willy Villavicencio,,,normal,RSSSF
+2005-0103,Deportivo Coopsol,Willy Villavicencio,,,normal,RSSSF
 2005-0104,La Peña Sporting,Jimmy Barrenzuela,,,normal,RSSSF
 2005-0105,América Cochahuayco,Romel Alvarado,,,normal,RSSSF
 2005-0105,América Cochahuayco,Javier Huapaya,,,normal,RSSSF
@@ -1848,17 +1848,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0111,Virgen de Chapi,Robert Ardiles,,,normal,RSSSF
 2005-0111,AELU,Alejandro Mantarí,,,normal,RSSSF
 2005-0111,AELU,Walter Pereyra,,,normal,RSSSF
-2005-0112,Deportivo Aviación,Dagoberto Goyzueta,,,normal,RSSSF
+2005-0112,Deportivo Coopsol,Dagoberto Goyzueta,,,normal,RSSSF
 2005-0113,Somos Aduanas,Wilson Córdoba,,,normal,RSSSF
 2005-0113,Unión de Campeones,Danger Gavilán,,,normal,RSSSF
 2005-0113,Unión de Campeones,Danger Gavilán,,,normal,RSSSF
 2005-0114,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
 2005-0114,Deportivo Municipal,Ismael Pereda,,,normal,RSSSF
 2005-0114,Defensor Villa del Mar,Paul Reyes,,,normal,RSSSF
-2005-0115,Deportivo Aviación,Jair Céspedes,,,normal,RSSSF
-2005-0115,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
-2005-0115,Deportivo Aviación,Bratzo Gil,,,normal,RSSSF
-2005-0115,Deportivo Aviación,Sydney Faiffer,,,normal,RSSSF
+2005-0115,Deportivo Coopsol,Jair Céspedes,,,normal,RSSSF
+2005-0115,Deportivo Coopsol,Bratzo Gil,,,normal,RSSSF
+2005-0115,Deportivo Coopsol,Bratzo Gil,,,normal,RSSSF
+2005-0115,Deportivo Coopsol,Sydney Faiffer,,,normal,RSSSF
 2005-0116,Unión de Campeones,Bryan Belline,,,normal,RSSSF
 2005-0116,Unión de Campeones,Angelo Gonzáles,,,normal,RSSSF
 2005-0117,Universidad San Marcos,Javier Cueto,,,normal,RSSSF
@@ -1874,8 +1874,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0119,Deportivo Municipal,Marco Portilla,,,normal,RSSSF
 2005-0120,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
 2005-0120,Olímpico Somos Perú,Juan Luna,,,normal,RSSSF
-2005-0121,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
-2005-0121,Deportivo Aviación,Sidney Faiffer,,,normal,RSSSF
+2005-0121,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
+2005-0121,Deportivo Coopsol,Sidney Faiffer,,,normal,RSSSF
 2005-0121,Unión de Campeones,Andy Barrueto,,,normal,RSSSF
 2005-0121,Unión de Campeones,Pritsker Herrera,,,normal,RSSSF
 2005-0122,Sporting Cristal (reservas),Edson Mejía,,,normal,RSSSF
@@ -1923,7 +1923,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0004,Olímpico Somos Perú,Jorge Ramos,79,,normal,RSSSF
 2006-0005,Alfonso Ugarte,Alejandro Vasconzuelos,5,,normal,RSSSF
 2006-0007,Olímpico Somos Perú,Christian Salazar,91,,normal,RSSSF
-2006-0007,Deportivo Aviación,Gino Pérez,48,,normal,RSSSF
+2006-0007,Deportivo Coopsol,Gino Pérez,48,,normal,RSSSF
 2006-0008,Universidad San Marcos,Andy Pando,16,,normal,RSSSF
 2006-0008,Universidad San Marcos,Andy Pando,54,,normal,RSSSF
 2006-0008,Universidad San Marcos,Christopher Butrón,56,,normal,RSSSF
@@ -1941,8 +1941,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0013,Deportivo Municipal,Roberto Farfán,72,,normal,RSSSF
 2006-0014,América Cochahuayco,Bruno Salas,92,,normal,RSSSF
 2006-0014,Universidad San Marcos,Andy Pando,19,,normal,RSSSF
-2006-0015,Deportivo Aviación,Giancarlo Ghichizola,14,,normal,RSSSF
-2006-0015,Deportivo Aviación,Eddie Carazas,77,,normal,RSSSF
+2006-0015,Deportivo Coopsol,Giancarlo Ghichizola,14,,normal,RSSSF
+2006-0015,Deportivo Coopsol,Eddie Carazas,77,,normal,RSSSF
 2006-0016,Alfonso Ugarte,Cupper Titto,21,,normal,RSSSF
 2006-0016,Alfonso Ugarte,Cupper Titto,46,,normal,RSSSF
 2006-0016,Alfonso Ugarte,Giancarlo Crovetto,71,,normal,RSSSF
@@ -1960,8 +1960,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0024,Deportivo Municipal,César Bellido,12,,normal,RSSSF
 2006-0025,América Cochahuayco,Pierre Orozco,36,,normal,RSSSF
 2006-0025,América Cochahuayco,Jorge Lozada,73,,normal,RSSSF
-2006-0026,Deportivo Aviación,Guillermo Sacovertiz,27,,normal,RSSSF
-2006-0026,Deportivo Aviación,Bratzo Gil,40,,normal,RSSSF
+2006-0026,Deportivo Coopsol,Guillermo Sacovertiz,27,,normal,RSSSF
+2006-0026,Deportivo Coopsol,Bratzo Gil,40,,normal,RSSSF
 2006-0026,La Peña Sporting,Carlos Neuhaus,55,,normal,RSSSF
 2006-0026,La Peña Sporting,Carlos Neuhaus,83,,normal,RSSSF
 2006-0027,Universidad San Marcos,Andy Pando,32,,normal,RSSSF
@@ -1973,7 +1973,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0029,Alfonso Ugarte,Giancarlo Crovetto,85,,normal,RSSSF
 2006-0029,Atlético Minero,Julio Melgar,59,,normal,RSSSF
 2006-0031,Deportivo Municipal,Juan Iriarte,70,,normal,RSSSF
-2006-0031,Deportivo Aviación,Juan Luna,95,,normal,RSSSF
+2006-0031,Deportivo Coopsol,Juan Luna,95,,normal,RSSSF
 2006-0032,La Peña Sporting,Jimmy Barrenzuela,14,,normal,RSSSF
 2006-0032,La Peña Sporting,Jimmy Barrenzuela,76,,normal,RSSSF
 2006-0032,La Peña Sporting,Miguel Chui,55,,normal,RSSSF
@@ -1993,9 +1993,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0036,América Cochahuayco,Pierre Orozco,,,normal,RSSSF
 2006-0036,América Cochahuayco,Jorge Lozada,,,normal,RSSSF
 2006-0036,América Cochahuayco,José Balarezo,,,normal,RSSSF
-2006-0037,Deportivo Aviación,Juan Luna,37,,normal,RSSSF
-2006-0037,Deportivo Aviación,Giancarlo Chichizola,60,,normal,RSSSF
-2006-0037,Deportivo Aviación,Gino Pérez,88,,normal,RSSSF
+2006-0037,Deportivo Coopsol,Juan Luna,37,,normal,RSSSF
+2006-0037,Deportivo Coopsol,Giancarlo Chichizola,60,,normal,RSSSF
+2006-0037,Deportivo Coopsol,Gino Pérez,88,,normal,RSSSF
 2006-0038,Atlético Minero,Wilkin Cavero,80,,normal,RSSSF
 2006-0039,La Peña Sporting,Enrique Caldas,55,,normal,RSSSF
 2006-0039,La Peña Sporting,Enrique Ruiz,86,,normal,RSSSF
@@ -2023,8 +2023,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0046,Deportivo Curibamba,Christian Sánchez,66,,normal,RSSSF
 2006-0047,UTC,Luis Salhuana,27,,normal,RSSSF
 2006-0047,Universidad San Marcos,Andy Pando,13,,normal,RSSSF
-2006-0048,Deportivo Aviación,Juan Luna,15,,normal,RSSSF
-2006-0048,Deportivo Aviación,Roberto Cornejo,72,,normal,RSSSF
+2006-0048,Deportivo Coopsol,Juan Luna,15,,normal,RSSSF
+2006-0048,Deportivo Coopsol,Roberto Cornejo,72,,normal,RSSSF
 2006-0049,Universidad San Marcos,Raúl Navarrete,,,normal,RSSSF
 2006-0049,Universidad San Marcos,Nicolás Nieri,,,normal,RSSSF
 2006-0049,La Peña Sporting,Enrique Caldas,,,normal,RSSSF
@@ -2032,14 +2032,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0051,Olímpico Somos Perú,Pedro Sanguinetti,46,,normal,RSSSF
 2006-0051,Olímpico Somos Perú,Luiggi Flores,55,,normal,RSSSF
 2006-0052,Alfonso Ugarte,Johny Sandoval,54,,normal,RSSSF
-2006-0053,Deportivo Aviación,Giancarlo Chichizola,70,,normal,RSSSF
-2006-0053,Deportivo Aviación,Juan Luna,82,,normal,RSSSF
-2006-0053,Deportivo Aviación,José Galiquio,92,,contra,RSSSF
+2006-0053,Deportivo Coopsol,Giancarlo Chichizola,70,,normal,RSSSF
+2006-0053,Deportivo Coopsol,Juan Luna,82,,normal,RSSSF
+2006-0053,Deportivo Coopsol,José Galiquio,92,,contra,RSSSF
 2006-0054,Defensor Villa del Mar,Cristhian Salinas,32,,normal,RSSSF
 2006-0054,Atlético Minero,Wilkin Cavero,9,,normal,RSSSF
 2006-0055,La Peña Sporting,Enrique Caldas,31,,normal,RSSSF
 2006-0055,Olímpico Somos Perú,Jorge Ramos,53,,normal,RSSSF
-2006-0056,Deportivo Aviación,Félix Otoya,21,,normal,RSSSF
+2006-0056,Deportivo Coopsol,Félix Otoya,21,,normal,RSSSF
 2006-0056,Alfonso Ugarte,Alejandro Vasconzuelos,78,,normal,RSSSF
 2006-0057,UTC,Cristhian Carrión,65,,normal,RSSSF
 2006-0057,UTC,Roberto Dolorier,80,,normal,RSSSF
@@ -2049,8 +2049,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0060,César Vallejo,Pierre Espinoza,44,,normal,RSSSF
 2006-0060,América Cochahuayco,Jorge Lozada,69,,normal,RSSSF
 2006-0061,Universidad San Marcos,Atilio Muente,19,,normal,RSSSF
-2006-0062,Deportivo Aviación,Giancarlo Chichizola,8,,normal,RSSSF
-2006-0062,Deportivo Aviación,Giancarlo Chichizola,75,,normal,RSSSF
+2006-0062,Deportivo Coopsol,Giancarlo Chichizola,8,,normal,RSSSF
+2006-0062,Deportivo Coopsol,Giancarlo Chichizola,75,,normal,RSSSF
 2006-0063,Olímpico Somos Perú,Pedro Sanguinetti,91,,normal,RSSSF
 2006-0063,Deportivo Municipal,Marco Portilla,57,,normal,RSSSF
 2006-0064,Alfonso Ugarte,Johny Sandoval,13,,normal,RSSSF
@@ -2063,9 +2063,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0067,Universidad San Marcos,Andy Pando,61,,normal,RSSSF
 2006-0067,Universidad San Marcos,Atilio Muente,70,,normal,RSSSF
 2006-0068,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
-2006-0068,Deportivo Aviación,Gary Silva,,,normal,RSSSF
-2006-0068,Deportivo Aviación,Juan Luna,,,normal,RSSSF
-2006-0068,Deportivo Aviación,Giancarlo Chichizola,,,normal,RSSSF
+2006-0068,Deportivo Coopsol,Gary Silva,,,normal,RSSSF
+2006-0068,Deportivo Coopsol,Juan Luna,,,normal,RSSSF
+2006-0068,Deportivo Coopsol,Giancarlo Chichizola,,,normal,RSSSF
 2006-0069,América Cochahuayco,Sergio Kanashiro,9,,normal,RSSSF
 2006-0069,Alfonso Ugarte,Johny Sandoval,48,,normal,RSSSF
 2006-0069,Alfonso Ugarte,Guillermo Cruzate,67,,normal,RSSSF
@@ -2102,7 +2102,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0080,Atlético Minero,Paul Reyes,,,normal,RSSSF
 2006-0080,Atlético Minero,Edwin Retamozo,,,normal,RSSSF
 2006-0081,UTC,Wilmer Vásquez,69,,normal,RSSSF
-2006-0081,Deportivo Aviación,Juan Luna,78,,normal,RSSSF
+2006-0081,Deportivo Coopsol,Juan Luna,78,,normal,RSSSF
 2006-0082,La Peña Sporting,Jimmy Barrenzuela,22,,normal,RSSSF
 2006-0082,Deportivo Municipal,Roberto Farfán,93,,normal,RSSSF
 2006-0083,Olímpico Somos Perú,Jorge Ramos,53,,normal,RSSSF
@@ -2121,7 +2121,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0089,Alfonso Ugarte,Alejandro Vasconzuelos,57,,normal,RSSSF
 2006-0089,Alfonso Ugarte,Wilber Ramírez,77,,penalti,RSSSF
 2006-0090,Deportivo Curibamba,Cristian Sánchez,25,,normal,RSSSF
-2006-0091,Deportivo Aviación,Bratzo Gil,25,,normal,RSSSF
+2006-0091,Deportivo Coopsol,Bratzo Gil,25,,normal,RSSSF
 2006-0092,Atlético Minero,Wilkin Cavero,24,,normal,RSSSF
 2006-0092,Atlético Minero,Giovanni Ascensio,48,,normal,RSSSF
 2006-0092,Atlético Minero,Paul Reyes,69,,normal,RSSSF
@@ -2136,7 +2136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0095,América Cochahuayco,Víctor Balta,,,normal,RSSSF
 2006-0096,Deportivo Municipal,Marco Portilla,62,,normal,RSSSF
 2006-0096,César Vallejo,Paul Ramos,30,,normal,RSSSF
-2006-0097,Deportivo Aviación,Giancarlo Chichizola,44,,normal,RSSSF
+2006-0097,Deportivo Coopsol,Giancarlo Chichizola,44,,normal,RSSSF
 2006-0097,Deportivo Municipal,Juan Iriarte,17,,normal,RSSSF
 2006-0097,Deportivo Municipal,Ricardo Pérez,90,,normal,RSSSF
 2006-0098,Universidad San Marcos,Atilio Muente,35,,normal,RSSSF
@@ -2160,8 +2160,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0103,La Peña Sporting,Miguel Chuy,,,normal,RSSSF
 2006-0103,La Peña Sporting,Carlos Neuhaus,,,normal,RSSSF
 2006-0104,César Vallejo,Paul Ramos,,,normal,RSSSF
-2006-0104,Deportivo Aviación,Gino Pèrez,,,normal,RSSSF
-2006-0104,Deportivo Aviación,Gino Pèrez,,,normal,RSSSF
+2006-0104,Deportivo Coopsol,Gino Pèrez,,,normal,RSSSF
+2006-0104,Deportivo Coopsol,Gino Pèrez,,,normal,RSSSF
 2006-0105,Deportivo Municipal,Roberto Farfán,8,,normal,RSSSF
 2006-0105,Deportivo Municipal,Juan Iriarte,31,,normal,RSSSF
 2006-0105,Deportivo Municipal,Ricardo Pérez,58,,normal,RSSSF
@@ -2173,7 +2173,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0108,Defensor Villa del Mar,Carlos Ramos,,,normal,RSSSF
 2006-0108,Defensor Villa del Mar,Jairzinho Saldaña,,,normal,RSSSF
 2006-0108,Olímpico Somos Perú,Omar Cuya,,,normal,RSSSF
-2006-0109,Deportivo Aviación,Bratzo Gil,70,,normal,RSSSF
+2006-0109,Deportivo Coopsol,Bratzo Gil,70,,normal,RSSSF
 2006-0110,Universidad San Marcos,Andy Pando,10,,normal,RSSSF
 2006-0110,UTC,Roberto Dolorier,77,,normal,RSSSF
 2006-0111,Olímpico Somos Perú,Jorge Ramos,92,,normal,RSSSF
@@ -2197,14 +2197,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0115,Alfonso Ugarte,Jojjansi Bustos,,,normal,RSSSF
 2006-0116,UTC,Juan Aponte,60,,normal,RSSSF
 2006-0117,Deportivo Municipal,Marco Portilla,92,,normal,RSSSF
-2006-0118,Deportivo Aviación,Juan Luna,9,,normal,RSSSF
+2006-0118,Deportivo Coopsol,Juan Luna,9,,normal,RSSSF
 2006-0119,Universidad San Marcos,Jorge Aguirre,15,,normal,RSSSF
 2006-0122,Alfonso Ugarte,Cupper Titto,,,normal,RSSSF
 2006-0122,Alfonso Ugarte,Cupper Titto,,,normal,RSSSF
 2006-0122,Alfonso Ugarte,Luis Sánchez,,,normal,RSSSF
 2006-0122,Alfonso Ugarte,Wilmer Ramírez,,,normal,RSSSF
-2006-0122,Deportivo Aviación,Juan Luna,,,normal,RSSSF
-2006-0122,Deportivo Aviación,Gino Pérez,,,normal,RSSSF
+2006-0122,Deportivo Coopsol,Juan Luna,,,normal,RSSSF
+2006-0122,Deportivo Coopsol,Gino Pérez,,,normal,RSSSF
 2006-0124,Atlético Minero,Julio Melgar,,,normal,RSSSF
 2006-0124,Atlético Minero,Julio Melgar,,,normal,RSSSF
 2006-0124,Atlético Minero,Wilkin Cavero,,,normal,RSSSF
@@ -2232,8 +2232,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0003,La Peña Sporting,Orcuya,,,normal,RSSSF
 2007-0004,Alfonso Ugarte,Martín Morales,,,normal,RSSSF
 2007-0004,Unión Huaral,Gustavo Vásquez,,,normal,RSSSF
-2007-0006,Deportivo Aviación,Moisés Condori,33,,normal,RSSSF
-2007-0006,Deportivo Aviación,Wilbert Ramírez,87,,normal,RSSSF
+2007-0006,Deportivo Coopsol,Moisés Condori,33,,normal,RSSSF
+2007-0006,Deportivo Coopsol,Wilbert Ramírez,87,,normal,RSSSF
 2007-0007,Atlético Minero,Víctor Illescas,,,normal,RSSSF
 2007-0007,Atlético Minero,Javier Lovera,,,normal,RSSSF
 2007-0007,Atlético Minero,Juan Vergara,,,normal,RSSSF
@@ -2256,8 +2256,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0015,César Vallejo,Héctor Rojas,6,,normal,RSSSF
 2007-0015,César Vallejo,Jorge Eurasquín,68,,normal,RSSSF
 2007-0016,César Vallejo,Martín Dall'Orso,55,,normal,RSSSF
-2007-0017,Deportivo Aviación,Félix Otoya,40,,normal,RSSSF
-2007-0017,Deportivo Aviación,Giancarlo Chichizola,46,,normal,RSSSF
+2007-0017,Deportivo Coopsol,Félix Otoya,40,,normal,RSSSF
+2007-0017,Deportivo Coopsol,Giancarlo Chichizola,46,,normal,RSSSF
 2007-0017,América Cochahuayco,Brian Belline,12,,normal,RSSSF
 2007-0018,Hijos de Acosvinchos,Jacinto Céspedes,29,,normal,RSSSF
 2007-0018,Hijos de Acosvinchos,Jean Paul Ratto,57,,normal,RSSSF
@@ -2298,7 +2298,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0036,Universidad San Marcos,Jorge Aguirre,34,,penalti,RSSSF
 2007-0036,Universidad San Marcos,Juan Quiñones,70,,normal,RSSSF
 2007-0036,Alfonso Ugarte,Juan Cahuas,54,,normal,RSSSF
-2007-0037,Deportivo Aviación,Alexis Aguirre,90,,normal,RSSSF
+2007-0037,Deportivo Coopsol,Alexis Aguirre,90,,normal,RSSSF
 2007-0038,Olímpico Somos Perú,Michael Flores,64,,normal,RSSSF
 2007-0038,La Peña Sporting,Jefferson Urbina,85,,normal,RSSSF
 2007-0039,Atlético Minero,José Córdova,19,,normal,RSSSF
@@ -2316,8 +2316,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0044,Universidad San Marcos,Roberto Rengifo,,,normal,RSSSF
 2007-0044,Universidad San Marcos,Juan Quiñonez,,,normal,RSSSF
 2007-0044,Universidad San Marcos,Renzo Gonzales,,,normal,RSSSF
-2007-0045,Deportivo Aviación,Félix Otoya,,,normal,RSSSF
-2007-0045,Deportivo Aviación,Alexis Aguirre,,,normal,RSSSF
+2007-0045,Deportivo Coopsol,Félix Otoya,,,normal,RSSSF
+2007-0045,Deportivo Coopsol,Alexis Aguirre,,,normal,RSSSF
 2007-0045,Hijos de Acosvinchos,Angel Guerrero,,,normal,RSSSF
 2007-0046,Olímpico Somos Perú,Carlos García,55,,normal,RSSSF
 2007-0046,Olímpico Somos Perú,Julio Chion,57,,normal,RSSSF
@@ -2326,8 +2326,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0046,Unión Huaral,José Reyes,28,,normal,RSSSF
 2007-0047,Universidad San Marcos,Jorge Aguirre,,,normal,RSSSF
 2007-0047,Universidad San Marcos,Carlos Vela,,,normal,RSSSF
-2007-0047,Deportivo Aviación,Giancarlo Chichizola,,,normal,RSSSF
-2007-0047,Deportivo Aviación,Félix Otoya,,,normal,RSSSF
+2007-0047,Deportivo Coopsol,Giancarlo Chichizola,,,normal,RSSSF
+2007-0047,Deportivo Coopsol,Félix Otoya,,,normal,RSSSF
 2007-0048,América Cochahuayco,Robert Ardiles,79,,penalti,RSSSF
 2007-0048,América Cochahuayco,Robert Ardiles,92,,normal,RSSSF
 2007-0049,César Vallejo,Spencer Alcántara,,,normal,RSSSF
@@ -2348,12 +2348,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0054,América Cochahuayco,Adhemir Villavicencio,75,,normal,RSSSF
 2007-0054,América Cochahuayco,Pierre Orozco,57,,normal,RSSSF
 2007-0054,América Cochahuayco,Luis Galliquio,82,,normal,RSSSF
-2007-0055,Deportivo Aviación,Bruno Salas,83,,normal,RSSSF
-2007-0055,Deportivo Aviación,Jaime Huertas,87,,normal,RSSSF
+2007-0055,Deportivo Coopsol,Bruno Salas,83,,normal,RSSSF
+2007-0055,Deportivo Coopsol,Jaime Huertas,87,,normal,RSSSF
 2007-0055,Olímpico Somos Perú,Carlos Barrena,4,,normal,RSSSF
-2007-0056,Deportivo Aviación,Giancarlo Chichizola,29,,normal,RSSSF
-2007-0056,Deportivo Aviación,Alexis Aguirre,72,,normal,RSSSF
-2007-0056,Deportivo Aviación,Crifford Seminario,82,,normal,RSSSF
+2007-0056,Deportivo Coopsol,Giancarlo Chichizola,29,,normal,RSSSF
+2007-0056,Deportivo Coopsol,Alexis Aguirre,72,,normal,RSSSF
+2007-0056,Deportivo Coopsol,Crifford Seminario,82,,normal,RSSSF
 2007-0057,Atlético Minero,Víctor Illescas,,,normal,RSSSF
 2007-0057,Atlético Minero,Franco Mendoza,,,penalti,RSSSF
 2007-0057,Atlético Minero,Luis Ojeda,,,normal,RSSSF
@@ -2368,17 +2368,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0061,Unión Huaral,Pedro Díaz,30,,normal,RSSSF
 2007-0061,Unión Huaral,Eduardo Khan,,,normal,RSSSF
 2007-0062,Alfonso Ugarte,Miguel Ortega,15,,normal,RSSSF
-2007-0062,Deportivo Aviación,Carlo Baldo,25,,normal,RSSSF
-2007-0062,Deportivo Aviación,Moisés Condori,28,,normal,RSSSF
-2007-0062,Deportivo Aviación,Alexis Aguirre,67,,normal,RSSSF
-2007-0062,Deportivo Aviación,Wilber Ramírez,90,,normal,RSSSF
+2007-0062,Deportivo Coopsol,Carlo Baldo,25,,normal,RSSSF
+2007-0062,Deportivo Coopsol,Moisés Condori,28,,normal,RSSSF
+2007-0062,Deportivo Coopsol,Alexis Aguirre,67,,normal,RSSSF
+2007-0062,Deportivo Coopsol,Wilber Ramírez,90,,normal,RSSSF
 2007-0063,Universidad San Marcos,Pedro Román,50,,normal,RSSSF
 2007-0063,Universidad San Marcos,Juan Quiñónez,92,,normal,RSSSF
 2007-0065,Olímpico Somos Perú,Pedro Sanguinetti,,,normal,RSSSF
 2007-0065,Atlético Minero,Luis Vílchez,,,normal,RSSSF
-2007-0066,Deportivo Aviación,Moisés Condori,45,,normal,RSSSF
-2007-0066,Deportivo Aviación,Giancarlo Chichizola,75,,normal,RSSSF
-2007-0066,Deportivo Aviación,Aldo Cavero,80,,normal,RSSSF
+2007-0066,Deportivo Coopsol,Moisés Condori,45,,normal,RSSSF
+2007-0066,Deportivo Coopsol,Giancarlo Chichizola,75,,normal,RSSSF
+2007-0066,Deportivo Coopsol,Aldo Cavero,80,,normal,RSSSF
 2007-0066,Unión Huaral,Angello Gonzales,59,,normal,RSSSF
 2007-0067,Atlético Minero,Franco Mendoza,6,,normal,RSSSF
 2007-0067,Atlético Minero,Franco Mendoza,11,,normal,RSSSF
@@ -2394,7 +2394,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0073,César Vallejo,Víctor Carvajal,56,,normal,RSSSF
 2007-0073,César Vallejo,Lee Andonayre,75,,normal,RSSSF
 2007-0074,Atlético Minero,Román Ojeda,61,,normal,RSSSF
-2007-0075,Deportivo Aviación,Félix Otoya,24,,normal,RSSSF
+2007-0075,Deportivo Coopsol,Félix Otoya,24,,normal,RSSSF
 2007-0076,Atlético Minero,Jorge Leyva,19,,normal,RSSSF
 2007-0076,Atlético Minero,Jorge Leyva,78,,normal,RSSSF
 2007-0076,Atlético Minero,Edwin Retamozo,55,,normal,RSSSF
@@ -2414,7 +2414,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0081,La Peña Sporting,Guillermo Vásquez,90,,normal,RSSSF
 2007-0081,Hijos de Acosvinchos,Juan Luna,10,,normal,RSSSF
 2007-0082,Universidad San Marcos,Óscar del Portal,51,,normal,RSSSF
-2007-0083,Deportivo Aviación,Jaime Huertas,92,,normal,RSSSF
+2007-0083,Deportivo Coopsol,Jaime Huertas,92,,normal,RSSSF
 2007-0083,Atlético Minero,Franco Mendoza,67,,penalti,RSSSF
 2007-0085,Olímpico Somos Perú,Jankarlo Chirinos,16,,normal,RSSSF
 2007-0085,César Vallejo,Héctor Rojas,42,,normal,RSSSF
@@ -2434,7 +2434,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0088,César Vallejo,Duber Zapata,,,normal,RSSSF
 2007-0089,UTC,Ismael Pereda,17,,normal,RSSSF
 2007-0089,UTC,Wilkin Cavero,81,,normal,RSSSF
-2007-0091,Deportivo Aviación,Alexis Aguirre,37,,normal,RSSSF
+2007-0091,Deportivo Coopsol,Alexis Aguirre,37,,normal,RSSSF
 2007-0091,César Vallejo,Lee Andonayre,67,,penalti,RSSSF
 2007-0091,César Vallejo,Jhouseph Padilla,93,,normal,RSSSF
 2007-0092,La Peña Sporting,Roberto Ruiz,24,,normal,RSSSF
@@ -2452,9 +2452,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0096,Unión Huaral,Jersson Vásquez,,,normal,RSSSF
 2007-0096,Unión Huaral,Richard Palomares,,,normal,RSSSF
 2007-0097,Hijos de Acosvinchos,Gino Pérez,18,,normal,RSSSF
-2007-0097,Deportivo Aviación,Alexis Aguirre,25,,normal,RSSSF
-2007-0097,Deportivo Aviación,Carlos Mogollón,28,,normal,RSSSF
-2007-0097,Deportivo Aviación,Crifford Seminario,75,,normal,RSSSF
+2007-0097,Deportivo Coopsol,Alexis Aguirre,25,,normal,RSSSF
+2007-0097,Deportivo Coopsol,Carlos Mogollón,28,,normal,RSSSF
+2007-0097,Deportivo Coopsol,Crifford Seminario,75,,normal,RSSSF
 2007-0099,La Peña Sporting,Wladimir Araujo,73,,penalti,RSSSF
 2007-0102,Atlético Minero,Jorge Leyva,14,,normal,RSSSF
 2007-0102,César Vallejo,Ricardo Caldas,69,,normal,RSSSF

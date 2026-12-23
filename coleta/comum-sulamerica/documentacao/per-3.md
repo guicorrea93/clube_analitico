@@ -149,7 +149,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Carlos Stein: 1
 - ADT: 1
 - Deportivo Garcilaso: 1
-- ADA de Jaén: 1
+- ADA Jaén: 1
 - Bentín Tacna Heroica: 1
 - Sport Huancayo (reservas): 1
 - Alianza Lima (reservas): 1
@@ -162,7 +162,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2007 | Juan Aurich | Sport Águila |
 | 2008 | Sport Huancayo | CNI |
 | 2009 | León de Huánuco | Tecnológico Suiza Campo Verde |
-| 2010 | Unión Comercio | Alianza Porvenir Unicachi |
+| 2010 | Unión Comercio | Alianza Unicachi |
 | 2011 | Cusco FC | Pacífico FC |
 | 2012 | UTC | Alfonso Ugarte |
 | 2013 | San Simón | Unión Huaral |
@@ -174,7 +174,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2019 | Carlos Stein | Deportivo Llacuabamba |
 | 2021 | ADT | Alfonso Ugarte |
 | 2022 | Deportivo Garcilaso | Comerciantes FC |
-| 2023 | ADA de Jaén | FC San Marcos |
+| 2023 | ADA Jaén | FC San Marcos |
 | 2024 | Bentín Tacna Heroica | FC Cajamarca |
 | 2025 | Sport Huancayo (reservas) | CNI |
 | 2026 | Alianza Lima (reservas) | Ecosem Pasco |

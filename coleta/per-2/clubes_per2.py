@@ -28,7 +28,13 @@ SEM = ("", "")
 _T = 2100
 # nome de exibição -> (cidade, região): clubes que só jogaram a 2ª divisão (cidade pela tabela da RSSSF, "Santos FC (Nasca)").
 # Identidade: Olímpico Somos Perú virou Olímpico Aurora Miraflores em 2006 (nota da RSSSF: mesmo clube, com o nome dos
-# títulos de 2004 e 2005); "Aviación FAP" (campeão de 2000) é o Deportivo Aviación; "Yurimaguas" (2000-2001) é o Hijos de
+# títulos de 2004 e 2005); "Aviación FAP" (campeão de 2000) e "Deportivo Aviación" (1999-2008) são o Deportivo Coopsol
+# (RSSSF peru09: "Deportivo Aviación were renamed Deportivo Coopsol"; decisão do Guilherme, 23/12/2026: o nome atual);
+# o "Deportivo Coopsol" de 2000, renomeado Sport Coopsol em 2001 (RSSSF peru01), é outro clube de Lima: "Sport Coopsol"
+# (2000-2003, campeão de 2003; em 2004 a vaga na 1ª foi vendida à Universidad San Martín); o Telefunken 20 fica à parte
+# (venda de vaga); o Coopsol Trujillo (o UPAO de 2000) é o da 1ª divisão (coleta/per-1/clubes_per.py); o Cultural Santa
+# Rosa (Andahuaylas, 2015-2021) é o Los Chankas (RSSSF peru2021: "on Aug 19 Club Deportivo Cultural Santa Rosa PNP were
+# renamed Club Deportivo Los Chankas CYC"; decisão de 23/12/2026: um clube só, com o nome atual); "Yurimaguas" (2000-2001) é o Hijos de
 # Yurimaguas; "Meteor-Lawn Tennis" (1993-1994) é o Lawn Tennis (campeão de 1997) e "Meteor-Junín" (1998), o Meteor; o
 # Willy Serrato saiu de Olmos para Pacasmayo em 2017 e virou "Serrato Pacasmayo" em 2018 (um clube só); "Sport Chavelines Jr"
 # (2022) é o Sport Chavelines; "Juventud Villa del Mar" e "Villa del Mar" são o Defensor Villa del Mar; "Estudiantil CNI"
@@ -37,9 +43,9 @@ _L = ("Lima", "Lima")
 CLUBES_2: dict[str, tuple[str, str]] = {
     "ADA Jaén": ("Jaén", "Cajamarca"), "Hijos de Acosvinchos": _L, "Alfredo Salinas": ("Espinar", "Cusco"),
     "Alianza Cristiana": ("Iquitos", "Loreto"), "Alianza Unicachi": ("Puno", "Puno"), "Universitario de América": _L,
-    "Atlético Independiente": SEM, "Aurora Chancayllo": SEM, "Deportivo Aviación": _L, "Bella Esperanza": _L,
+    "Atlético Independiente": SEM, "Aurora Chancayllo": SEM, "Sport Coopsol": _L, "Deportivo Coopsol": _L, "Bella Esperanza": _L,
     "Bentín Tacna Heroica": ("Tacna", "Tacna"), "Willy Serrato": ("Pacasmayo", "La Libertad"),
-    "Comerciantes FC": ("Iquitos", "Loreto"), "Cultural Santa Rosa": ("Andahuaylas", "Apurímac"),
+    "Comerciantes FC": ("Iquitos", "Loreto"),
     "Defensor San Alejandro": ("Pucallpa", "Ucayali"), "Defensor Mayta Cápac": SEM, "Defensor Villa del Mar": _L,
     "Deportivo Hualgayoc": ("Hualgayoc", "Cajamarca"), "Deportivo Moquegua": ("Moquegua", "Moquegua"),
     "Deportivo Curibamba": ("Andahuaylas", "Apurímac"), "Deportivo Zúñiga": _L, "Enrique Lau Chun": _L,
@@ -61,13 +67,14 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"america cochahuyaco", "América Cochahuayco", 0, _T), (r"(u|u de|universitario de) america( fc)?", "Universitario de América", 0, _T),
     (r"(s )?ancash", "Sport Áncash", 2010, _T), (r"atlantico grau", "Atlético Grau", 0, _T),
     (r"atletico independiente", "Atlético Independiente", 0, _T), (r"aurora( chancayllo)?", "Aurora Chancayllo", 2000, 2002),
-    (r"(deportivo )?aviacion( f ?a ?p| fap)?", "Deportivo Aviación", 1995, _T), (r"bella esperanza", "Bella Esperanza", 0, _T),
+    (r"(deportivo )?aviacion( f ?a ?p| fap| coopsol)?", "Deportivo Coopsol", 1995, _T), (r"bella esperanza", "Bella Esperanza", 0, _T),
     (r"bentin tacna heroica", "Bentín Tacna Heroica", 0, _T),
     (r"(c d )?serrato pacasmayo|willy serrato", "Willy Serrato", 0, _T), (r"comerciantes (fc|futbol club)", "Comerciantes FC", 0, _T),
-    (r"cultural santa rosa", "Cultural Santa Rosa", 0, _T), (r"def(ensor)? san alejandro", "Defensor San Alejandro", 0, _T),
+    (r"cultural santa rosa( pnp)?", "Los Chankas", 0, _T), (r"def(ensor)? san alejandro", "Defensor San Alejandro", 0, _T),
     (r"defensor mayta capac", "Defensor Mayta Cápac", 0, _T),
     (r"(defensor |juv |juventud )?villa del mar", "Defensor Villa del Mar", 0, _T),
-    (r"dep academia cantolao", "Academia Cantolao", 0, _T), (r"(dep|deportivo) coopsol", "Coopsol", 0, _T),
+    (r"dep academia cantolao", "Academia Cantolao", 0, _T), (r"(dep|deportivo|sport) coopsol|coopsol", "Sport Coopsol", 2000, 2003),
+    (r"(dep|deportivo) coopsol|coopsol", "Deportivo Coopsol", 2009, _T),
     (r"(dep|deportivo) hualgayoc", "Deportivo Hualgayoc", 0, _T), (r"(dep|deportivo) moquegua", "Deportivo Moquegua", 0, _T),
     (r"dep san simon", "San Simón", 0, _T), (r"deportivo a ?e ?l ?u", "AELU", 0, _T),
     (r"deportivo curibamba", "Deportivo Curibamba", 0, _T), (r"deportivo zuniga", "Deportivo Zúñiga", 0, _T),

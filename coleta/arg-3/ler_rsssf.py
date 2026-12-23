@@ -107,6 +107,13 @@ def linhas(pagina: str) -> tuple[str, ...]:
         if m := re.match(r"^(\d{2})/(\d{2})/(\d{2}): ", l):
             DATAS[(pagina, k)] = f"20{m.group(3)}-{m.group(2)}-{m.group(1)}"
             l = " " * len(m.group(0)) + l[len(m.group(0)):]
+        # ARG3-001 (23/12/2026): as tabelas do Apertura, do Clausura e a "Total" de 2004/05 trazem a posição sem ponto
+        # (" 1 Tigre   20 12 ..."), que o leitor comum não lê como tabela
+        if pagina == "arg3-05" and 12 <= k <= 83:
+            l = re.sub(r"^(\s*\d{1,2}) (?=[A-Z])", r"\1.", l)
+        # ARG3-014/022: "[Bye]" (o clube de folga na rodada, 2014) logo abaixo de um jogo virava autor de gol
+        if l.strip() == "[Bye]":
+            l = ""
         ls[k] = l
     # páginas anuais (2016...): estádio, cidade ou nota depois do visitante, sem colchetes, numa coluna fixa; com o nome
     # longo ("C. y Biblioteca Ramón Santamarina Tres de Febrero, ...") só um espaço separa os dois: corta na coluna
@@ -179,6 +186,26 @@ def reservas(trecho: list[str]) -> set[str]:
     return saida
 
 
+# ARG3-014/022 (23/12/2026): linhas de nota entre colchetes logo abaixo do jogo que o leitor comum junta aos autores dos gols:
+# o agregado e quem passou ("[Agg: 3-3 - Estudiantes qualified on better record]"), o resto de um jogo suspenso ("[Remaining
+# 23']") e "[Score Allowed to stand]". Vão para a nota do jogo
+_NOTA_NOS_AUTORES = re.compile(r"Agg:\s*\d+\s*-\s*\d+(?:\s*[-/]\s*[^\[\]]*?qualified on better record)?|"
+                               r"[A-Z][\w().' ]*? qualified on better record|Remaining \d+'|Score Allowed to stand", re.I)
+
+
+def _limpa_notas(x: rsssf_sul.Jogo) -> None:
+    """Tira dos autores dos gols as notas da página (vão para a nota do jogo) e acerta a nota "jogo repetido" do leitor comum
+    quando o jogo suspenso foi completado depois ("remaining 23'": é o mesmo jogo, não outro)."""
+    if x.gols_texto and (achou := [m.group(0) for m in _NOTA_NOS_AUTORES.finditer(x.gols_texto)]):
+        resto = x.gols_texto
+        for a in achou:
+            resto = resto.replace(a, " ")
+        x.gols_texto = re.sub(r"\s+", " ", resto).strip(" ;,/-")
+        x.nota = "; ".join(t for t in (x.nota, *achou) if t)
+    if re.search(r"\bremaining\b", x.nota, re.I) and "jogo repetido (o primeiro foi suspenso)" in x.nota:
+        x.nota = x.nota.replace("jogo repetido (o primeiro foi suspenso)", "o resto do jogo suspenso, jogado depois")
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     jogos, tabelas = [], []
     for pagina, ini, fim in e.trechos:
@@ -206,6 +233,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             x.texto = f"{pagina}:{x.linha}"
             x.data = DATAS.get((pagina, x.linha), x.data)
             x.mandante, x.visitante = _r(x.mandante), _r(x.visitante)
+            _limpa_notas(x)
         # tabela com linhas separadas por linha em branco (1934 Liga): o leitor faz uma tabela por linha; junta as que seguem
         # a numeração logo abaixo, na mesma fase e grupo
         juntas: list = []

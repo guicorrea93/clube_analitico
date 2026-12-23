@@ -14,6 +14,11 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   esse nome ao Alianza Frigorífico Nacional);
 - Estudiantes de Medicina (Ica) jogou 2004 em Piura como "Grau-Estudiantes" (fusão com o Atlético Grau, desfeita no fim do
   ano): fica Estudiantes de Medicina.
+- Coopsol (decisão do Guilherme, 23/12/2026): três clubes. "Coopsol Trujillo" (Trujillo) é o Deportivo UPAO de 2000
+  (RSSSF peru01: "U.P.A.O. ... was saved by the enterprise Coopsol and the team renamed Coopsol Trujillo"), na 1ª
+  divisão em 2001 e 2002 (a peru02 escreve "Sport Coopsol" em dois jogos da 1ª: é o Coopsol Trujillo). Os dois de Lima
+  são da 2ª divisão (coleta/per-2/clubes_per2.py): "Sport Coopsol" (2000-2003) e "Deportivo Coopsol" (o Deportivo
+  Aviación, renomeado em 2009).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 """
@@ -72,8 +77,8 @@ CLUBES: dict[str, tuple[str, str]] = {
     "FBC Aurora": ("Arequipa", "Arequipa"), "Hijos de Yurimaguas": ("Yurimaguas", "Loreto"),
     "Deportivo Yurimaguas": ("Yurimaguas", "Loreto"), "Unión Tarapoto": ("Tarapoto", "San Martín"),
     "Alianza Huánuco": ("Huánuco", "Huánuco"), "Mariscal Nieto": ("Ilo", "Moquegua"), "15 de Setiembre": ("Trujillo", "La Libertad"),
-    "Estudiantes de Medicina": ("Ica", "Ica"), "Coopsol": ("Trujillo", "La Libertad"),
-    "Deportivo UPAO": ("Trujillo", "La Libertad"), "Octavio Espinosa": ("Ica", "Ica"), "Unión Tumán": ("Tumán", "Lambayeque"),
+    "Estudiantes de Medicina": ("Ica", "Ica"), "Coopsol Trujillo": ("Trujillo", "La Libertad"),
+    "Octavio Espinosa": ("Ica", "Ica"), "Unión Tumán": ("Tumán", "Lambayeque"),
     "Piérola": ("Arequipa", "Arequipa"), "Unión Pesquero": ("Ilo", "Moquegua"), "Sportivo Huracán": ("Arequipa", "Arequipa"),
     "Comerciantes Unidos": ("Cutervo", "Cajamarca"), "Deportivo Llacuabamba": ("Pataz", "La Libertad"),
     "Pirata FC": ("Chiclayo", "Lambayeque"), "Carlos Stein": ("Lambayeque", "Lambayeque"),
@@ -238,8 +243,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"mariscal nieto", "Mariscal Nieto", 1980, 2100),
     (r"15 de setiembre", "15 de Setiembre", 1980, 2100),
     (r"(grau( |-)?)?estudiantes( de medicina)?( grau)?|medicina$", "Estudiantes de Medicina", 1990, 2100),
-    (r"(sport )?coopsol( trujillo)?", "Coopsol", 1990, 2100),
-    (r"(deportivo )?u ?p ?a ?o", "Deportivo UPAO", 1990, 2100),
+    # o Coopsol Trujillo (o UPAO até 2000); os Coopsol de Lima ficam nas regras da per-2
+    (r"(sport )?coopsol( trujillo)?", "Coopsol Trujillo", 2001, 2002),
+    (r"(deportivo )?u ?p ?a ?o", "Coopsol Trujillo", 1990, 2000),
     (r"(club )?octavio espino(s|z)a( ica)?", "Octavio Espinosa", 1950, 2100),
     (r"union tuman( tuman)?", "Unión Tumán", 1950, 2100),
     (r"pierola f ?b ?c( arequipa)?", "Piérola", 1950, 2100),

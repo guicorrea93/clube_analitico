@@ -37,6 +37,9 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Deportivo Juventud": SEM, "Deportivo La Colmena": SEM, "Deportivo Minga Guazú": ("Minga Guazú", "Alto Paraná"),
     "Deportivo Obrero": SEM, "Deportivo Pinozá": SEM, "Deportivo Primavera": SEM, "Encarnación FC": ("Encarnación", "Itapúa"),
     "Fulgencio Yegros": ("Ñemby", "Central"), "General Caballero JLM": clubes_par.CLUBES["General Caballero JLM"],
+    # Club General Bernardino Caballero, de Campo Grande (Luque): mesmo nome de exibição da par-3 (Wikipédia "Club General
+    # Bernardino Caballero"; RSSSF para04.html "General Caballero (Campo Grande, Luque)")
+    "General Caballero de Campo Grande": ("Luque", "Central"),
     "Independiente de Nanawa": ("Nanawa", "Presidente Hayes"), "Independiente de Pedro Juan Caballero": ("Pedro Juan Caballero", "Amambay"),
     "Itoró": SEM, "Karai Chivé": SEM, "Liberación": ("Liberación", "San Pedro"), "Mariscal Estigarribia": SEM, "Martín Ledesma": ("Capiatá", "Central"),
     "Nacional de Yby Yaú": ("Yby Yaú", "Concepción"), "Nueva Estrella": SEM, "Obreros Unidos": SEM, "Olimpia de Itá": ("Itá", "Central"),
@@ -74,6 +77,10 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"deportivo obrero", "Deportivo Obrero"), (r"deportivo pinoza", "Deportivo Pinozá"), (r"deportivo primavera", "Deportivo Primavera"),
     (r"encarnacion", "Encarnación FC"), (r"fulgencio yegros", "Fulgencio Yegros"),
     (r"general caballero (jl mall|juan leon mallorquin)", "General Caballero JLM"),
+    # 23/12/2026: a regra da par-1 (re.match, só o começo do nome) juntava o General Caballero de Campo Grande ("General
+    # Caballero (CG)", "(Campo Grande)", "de Campo Grande") ao de Zeballos Cué; os dois agora casam o nome inteiro aqui
+    (r"(general |gral |g )?(bernardino )?caballero( de)? (cg|campo grande)", "General Caballero de Campo Grande"),
+    (r"(general |gral |g )?caballero( de)? (zc|zeballos cue)", "General Caballero"),
     (r"independiente nanawa", "Independiente de Nanawa"), (r"independiente pedro juan caballero", "Independiente de Pedro Juan Caballero"),
     (r"itoro", "Itoró"), (r"karai chive", "Karai Chivé"), (r"liberacion", "Liberación"),
     (r"mariscal estigarribia", "Mariscal Estigarribia"), (r"martin ledesma", "Martín Ledesma"),

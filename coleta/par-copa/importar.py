@@ -58,7 +58,11 @@ _OBS = {2018: "rodadas 1 a 3 com clubes de todas as divisões e do interior", 20
         "1ª fase em zonas (só as tabelas: os jogos não estão na página) e 2ª fase de mata-mata antes das oitavas",
         2023: "com disputa de 3º lugar", 2024: "a RSSSF só traz das oitavas em diante (faltam as fases anteriores)",
         2025: "a RSSSF só traz das oitavas em diante (faltam as fases anteriores)"}
-EDICOES = [EdicaoCopa(str(a), a, a, f"Copa Paraguay {a}", [_trecho(a)], obs=_OBS[a]) for a in (2018, 2019, 2021, 2022, 2023, 2024, 2025)]
+# 2022: a página traz "[Jul 14}" (chave no lugar do colchete); sem a troca, a data ia para o gols_texto do General Caballero
+# (CG) x Sportivo Luqueño e os jogos de 14/07 ficavam com 13/07
+_TROCAS = {2022: [(r"^\[Jul 14\}", "[Jul 14]")]}
+EDICOES = [EdicaoCopa(str(a), a, a, f"Copa Paraguay {a}", [_trecho(a)], obs=_OBS[a], trocas=_TROCAS.get(a, []))
+           for a in (2018, 2019, 2021, 2022, 2023, 2024, 2025)]
 
 COMPETICAO = {
     "slug": SLUG, "nome": "Copa Paraguay", "nome_curto": "Copa Paraguay", "tipo": "copa", "nivel": None, "pais": "PAR",
@@ -71,7 +75,18 @@ COMPETICAO = {
 CAMPEOES_WIKI = {"2018": "Guaraní", "2019": "Libertad", "2021": "Olimpia", "2022": "Sportivo Ameliano", "2023": "Libertad",
                  "2024": "Libertad", "2025": "General Caballero JLM"}
 
-COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
+
+
+def _clube(nome: str, ano: int) -> str | None:
+    """O clube() da copa, com uma exceção só desta copa (não vai para o clubes_copa.py, que a par-2, a par-3 e a
+    par-supercopa também usam): em 2023, o "General Caballero" sem cidade (dezesseis-avos, "Deportivo Santani 1-0 General
+    Caballero", para2023) é o General Caballero JLM (Wikipédia em espanhol "Copa Paraguay 2023"; abc.com.py, 11/08/2023)."""
+    if ano == 2023 and nome.strip() == "General Caballero":
+        return "General Caballero JLM"
+    return clube(nome, ano)
+
+
+COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=_clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesp/{pagina}.html")
 
 if __name__ == "__main__":

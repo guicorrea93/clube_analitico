@@ -2662,7 +2662,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0027,2010,Segunda fase preliminar,,,2010-04-18,,Deportes Rengo,Academia Samuel Reyes,5,4,,,,,,,RSSSF,rsssf:chile2010:1079,,
 2010-0028,2010,Primeira fase,,,2010-05-13,,Selección de San Pedro de Atacama,Universidad Católica,0,4,,,,,,,RSSSF,rsssf:chile2010:1090,,
 2010-0029,2010,Primeira fase,,,2010-05-13,,Curicó Unido,Colo Colo,4,2,,,,,,,RSSSF,rsssf:chile2010:1092,,in Santiago
-2010-0030,2010,Primeira fase,,,2010-05-14,,General Velásquez,Municipal La Pintana,3,1,,,,,,,RSSSF,rsssf:chile2010:1096,,
+2010-0030,2010,Primeira fase,,,2010-05-14,,General Velásquez de Puchuncaví,Municipal La Pintana,3,1,,,,,,,RSSSF,rsssf:chile2010:1096,,
 2010-0031,2010,Primeira fase,,,2010-05-15,,Colchagua,O'Higgins,0,2,,,,,,,RSSSF,rsssf:chile2010:1098,,
 2010-0032,2010,Primeira fase,,,2010-05-15,,Deportes Temuco,Unión Temuco,2,0,,,,,,,RSSSF,rsssf:chile2010:1100,,
 2010-0033,2010,Primeira fase,,,2010-05-15,,Deportes Tocopilla,Deportes Iquique,2,4,,,,,,,RSSSF,rsssf:chile2010:1102,,
@@ -2704,7 +2704,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0069,2010,Primeira fase,,,2010-05-21,,Naval de Talcahuano,Lord Cochrane de Concepción,2,1,,,,,,,RSSSF,rsssf:chile2010:1199,,at Huachipato
 2010-0070,2010,Primeira fase,,,2010-05-21,,Unión Temuco,Deportes Temuco,2,2,,,,,,,RSSSF,rsssf:chile2010:1201,,
 2010-0071,2010,Primeira fase,,,2010-05-21,,Deportes Linares,Oscar Bonilla,2,0,,,,,,,RSSSF,rsssf:chile2010:1204,,
-2010-0072,2010,Primeira fase,,,2010-05-22,,Municipal La Pintana,General Velásquez,1,0,4,5,,,,,RSSSF,rsssf:chile2010:1207,,
+2010-0072,2010,Primeira fase,,,2010-05-22,,Municipal La Pintana,General Velásquez de Puchuncaví,1,0,4,5,,,,,RSSSF,rsssf:chile2010:1207,,
 2010-0073,2010,Primeira fase,,,2010-05-22,,Pudahuel Barrancas,Jugendland,2,2,4,2,,,,,RSSSF,rsssf:chile2010:1208,,
 2010-0074,2010,Primeira fase,,,2010-05-22,,San Luis de Quillota,Magallanes,3,1,,,,,,,RSSSF,rsssf:chile2010:1209,,in Limache
 2010-0075,2010,Primeira fase,,,2010-05-22,,Everton de Viña del Mar,Deportes Melipilla,5,1,,,,,,,RSSSF,rsssf:chile2010:1211,,
@@ -2737,10 +2737,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0102,2010,Segunda fase,,,2010-05-30,,Deportes Antofagasta,Cobreloa,0,0,,,,,,,RSSSF,rsssf:chile2010:1295,,
 2010-0103,2010,Segunda fase,,,2010-05-30,,Deportes Linares,O'Higgins,1,0,,,,,,,RSSSF,rsssf:chile2010:1296,,
 2010-0104,2010,Segunda fase,,,2010-05-30,,Santiago Morning,Palestino,2,6,,,,,,,RSSSF,rsssf:chile2010:1298,,in Melipilla
-2010-0105,2010,Segunda fase,,,2010-05-30,,General Velásquez,San Luis de Quillota,1,2,,,,,,,RSSSF,rsssf:chile2010:1302,,
+2010-0105,2010,Segunda fase,,,2010-05-30,,General Velásquez de Puchuncaví,San Luis de Quillota,1,2,,,,,,,RSSSF,rsssf:chile2010:1302,,
 2010-0106,2010,Segunda fase,,,2010-05-30,,Deportes Puerto Montt,Provincial Osorno,0,0,,,,,,,RSSSF,rsssf:chile2010:1304,,
 2010-0107,2010,Segunda fase,,,2010-06-01,,Deportes Concepción,Universidad de Concepción,1,0,,,,,,,RSSSF,rsssf:chile2010:1306,,
-2010-0108,2010,Segunda fase,,,2010-06-02,,San Luis de Quillota,General Velásquez,4,1,,,,,,,RSSSF,rsssf:chile2010:1311,,in Limache
+2010-0108,2010,Segunda fase,,,2010-06-02,,San Luis de Quillota,General Velásquez de Puchuncaví,4,1,,,,,,,RSSSF,rsssf:chile2010:1311,,in Limache
 2010-0109,2010,Segunda fase,,,2010-06-03,,Universidad Católica,Deportes Temuco,5,3,,,,,,,RSSSF,rsssf:chile2010:1314,,
 2010-0110,2010,Segunda fase,,,2010-06-04,,Huachipato,Lota Schwager,2,2,,,,,,,RSSSF,rsssf:chile2010:1318,,
 2010-0111,2010,Segunda fase,,,2010-06-05,,Deportes Iquique,San Marcos de Arica,1,0,4,2,,,,,RSSSF,rsssf:chile2010:1321,,

@@ -34,7 +34,7 @@ VALLE = "Valle del Cauca"
 # quando o artigo diz que o clube desapareceu ou foi fundado de novo (venda de ficha = clube novo): Academia Bogotana virou
 # Girardot FC (1995/96); Bello FC = Atlético Bello; Itagüí FC e Florida Soccer = Deportivo Antioquia; Unión Soacha = Pumas
 # de Casanare; Independiente Popayán (1995-1997) = Dimerco Popayán (2002-2004); Depor FC = Atlético FC de Cali (o artigo é
-# um só; a col-copa ainda os separa: pendência anotada); Deportivo Rionegro = Leones FC (como na col-copa); Lanceros Fair
+# um só; a col-copa também junta, D-65 d); Deportivo Rionegro = Leones FC (como na col-copa); Lanceros Fair
 # Play = Lanceros Boyacá; Chicó FC (2001-2003) = Boyacá Chicó. Separados: Deportivo Soledad (2000, desapareceu) e
 # Atlético Barranquilla (2001-2002); Atlético Popayán (1999) e Unión Meta (fundado em 2000); Johann FC (2003-2004) e
 # Barranquilla FC (fundado em 2005); El Cóndor e Bogotá FC (fundado em 2003); Atlético Córdoba de Cereté (1996-1999) e Córdoba FC.

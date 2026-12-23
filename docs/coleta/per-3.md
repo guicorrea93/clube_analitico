@@ -30,7 +30,7 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 | 2019 | 32 | 62 (62) | 206 | 0 | 1 / 0 | Carlos Stein | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 21 | 47 (47) | 139 | 0 | 1 / 0 | ADT | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 32 | 62 (62) | 197 | 0 | 1 / 0 | Deportivo Garcilaso | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2023 | 32 | 55 (55) | 189 | 0 | 0 / 0 | ADA de Jaén | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 32 | 55 (55) | 189 | 0 | 0 / 0 | ADA Jaén | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 32 | 55 (55) | 148 | 0 | 0 / 0 | Bentín Tacna Heroica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 37 | 356 (356) | 983 | 0 | 7 / 1 | Sport Huancayo (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 37 | 367 (367) | 1171 | 0 | 7 / 2 | Alianza Lima (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -189,7 +189,7 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 - decidido fora de campo — Patriotas FC José María Arguedas (2026-08-23): awarded 3-0
 - decidido fora de campo — Cienciano (reservas) Corazón de León (2026-09-30): awarded 3-0
 - decidido fora de campo — José María Arguedas Valle Sagrado FC (2026-09-30): awarded 0-3
-- decidido fora de campo — Coopsol Centro Social Pariacoto (2026-09-06): awarded 3-0, Originally 1-2
+- decidido fora de campo — Deportivo Coopsol Centro Social Pariacoto (2026-09-06): awarded 3-0, Originally 1-2
 - decidido fora de campo — Corazón de León José María Arguedas (2026-09-06): both awarded 0-3
 - decidido fora de campo — Melgar (reservas) Corazón de León (2026-10-05): awarded 3-0
 - decidido fora de campo — ANBA Perú José María Arguedas (2026-10-10): awarded 3-0

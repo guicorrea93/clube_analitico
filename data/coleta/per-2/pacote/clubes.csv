@@ -39,9 +39,8 @@ Cienciano,Cusco,Cusco,PER,rsssf:Cienciano:2016-2019
 Cobresol,Moquegua,Moquegua,PER,rsssf:Cobresol:2009-2010
 Comerciantes FC,Loreto,Iquitos,PER,rsssf:Comerciantes FC:2023-2026
 Comerciantes Unidos,Cajamarca,Cutervo,PER,rsssf:Comerciantes Unidos:2014-2023
-Coopsol,La Libertad,Trujillo,PER,rsssf:Coopsol:2000-2011|rsssf:Dep. Coopsol:2013-2025|rsssf:Deportivo Coopsol:2000-2019|rsssf:Sport Coopsol:2001-2003
+Coopsol Trujillo,La Libertad,Trujillo,PER,rsssf:UPAO:2000
 Coronel Bolognesi,Tacna,Tacna,PER,rsssf:Bolognesi:2011|rsssf:Bolognesi FC:2012|rsssf:Coronel Bolognesi:2010
-Cultural Santa Rosa,Apurímac,Andahuaylas,PER,rsssf:Cultural Santa Rosa:2016-2021
 Cusco FC,Cusco,Cusco,PER,rsssf:Cusco FC:2022
 César Vallejo,La Libertad,Trujillo,PER,rsssf:Univ. Cesar Vallejo:2018-2025|rsssf:Univ. César Vallejo:2006-2026|rsssf:Unive. César Vallejo:2006|rsssf:Universidad Cesar Vallejo:2007|rsssf:Universidad César Vallejo:2006
 Defensor Arica,Lima,Lima,PER,lista:Defensor Arica:1964
@@ -50,7 +49,7 @@ Defensor Lima,Lima,Lima,PER,lista:Defensor Lima:1960-1988|tabela:Defensor Lima:1
 Defensor Mayta Cápac,,,PER,tabela:Defensor Mayta Cápac:1983
 Defensor San Alejandro,Ucayali,Pucallpa,PER,rsssf:Def. San Alejandro:2013-2014
 Defensor Villa del Mar,Lima,Lima,PER,rsssf:Defensor Villa del Mar:2004-2006|rsssf:Juv. Villa del Mar:2002|rsssf:Juventud Villa del Mar:2002|rsssf:Villa del Mar:2002-2006
-Deportivo Aviación,Lima,Lima,PER,rsssf:Aviacion:2001|rsssf:Aviación:2000-2001|rsssf:Aviación F.A.P:2000|rsssf:Aviación FAP:2000|rsssf:Aviación-FAP:1999|rsssf:Deportivo Aviación:2001-2008
+Deportivo Coopsol,Lima,Lima,PER,rsssf:Aviacion:2001|rsssf:Aviación:2000-2001|rsssf:Aviación F.A.P:2000|rsssf:Aviación FAP:2000|rsssf:Aviación-FAP:1999|rsssf:Coopsol:2011|rsssf:Dep. Coopsol:2013-2025|rsssf:Deportivo Aviación:2001-2008|rsssf:Deportivo Coopsol:2009-2019
 Deportivo Curibamba,Apurímac,Andahuaylas,PER,rsssf:Deportivo Curibamba:2006
 Deportivo Hualgayoc,Cajamarca,Hualgayoc,PER,rsssf:Dep. Hualgayoc:2017-2018
 Deportivo Llacuabamba,La Libertad,Pataz,PER,rsssf:Dep. Llacuabamba:2021-2026
@@ -59,7 +58,6 @@ Deportivo Municipal,Lima,Lima,PER,lista:Deportivo Municipal:1968|rsssf:Dep. Muni
 Deportivo Nacional,Lima,Lima,PER,lista:Deportivo Nacional:1925
 Deportivo SIMA,Callao,Callao,PER,lista:Deportivo SIMA:1969-1971
 Deportivo San Agustín,Lima,Lima,PER,lista:Colegio San Agustín:1984
-Deportivo UPAO,La Libertad,Trujillo,PER,rsssf:UPAO:2000
 Deportivo Wanka,Junín,Huancayo,PER,rsssf:Wanka:2001
 Deportivo Yurimaguas,Loreto,Yurimaguas,PER,rsssf:Deportivo Yurimaguas:2001
 Deportivo Zúñiga,Lima,Lima,PER,lista:Deportivo Zúñiga:1991|rsssf:Deportivo Zúñiga:1998
@@ -82,7 +80,7 @@ KDT Nacional,Callao,Callao,PER,lista:KDT Nacional:1954-1967
 La Peña Sporting,Lima,Lima,PER,rsssf:La Peña SC:2005|rsssf:La Peña Sporting:2003-2008|rsssf:La Peña Sporting Club:2003-2004
 Lawn Tennis,Lima,Lima,PER,lista:Lawn Tennis:1997|rsssf:Lawn Tennis:1999-2002
 Los Caimanes,Lambayeque,Puerto Eten,PER,rsssf:Los Caimanes:2012-2019
-Los Chankas,Apurímac,Andahuaylas,PER,rsssf:Dep. Los Chankas:2021-2023
+Los Chankas,Apurímac,Andahuaylas,PER,rsssf:Cultural Santa Rosa:2016-2021|rsssf:Dep. Los Chankas:2021-2023
 Mariscal Castilla,Lima,Lima,PER,lista:Mariscal Castilla:1957
 Mariscal Sucre,Lima,Lima,PER,lista:Mariscal Sucre:1959-1969|lista:Sucre:1931-1932
 Mariscal Sucre de Paramonga,Lima,Paramonga,PER,tabela:Mariscal Sucre de Paramonga:1983
@@ -105,6 +103,7 @@ Somos Aduanas,Lima,Lima,PER,rsssf:Somos Aduana:2002-2003|rsssf:Somos Aduanas:200
 Sport Agustino,Lima,Lima,PER,rsssf:Sport Agustino:1998
 Sport Boys,Callao,Callao,PER,lista:Sport Boys:1932-1989|rsssf:Sport Boys:2009-2017
 Sport Chavelines,La Libertad,Pacasmayo,PER,rsssf:Sport Chavelines:2020-2021|rsssf:Sport Chavelines Jr:2022
+Sport Coopsol,Lima,Lima,PER,rsssf:Coopsol:2000-2002|rsssf:Deportivo Coopsol:2000|rsssf:Sport Coopsol:2001-2003
 Sport Huancayo (reservas),Junín,Huancayo,PER,"rsssf:Sport Huancayo ""B"":2026"
 Sport Huascar,Lima,Lima,PER,lista:Sport Huáscar:1918
 Sport José Gálvez,Lima,Lima,PER,lista:Sport José Gálvez:1914

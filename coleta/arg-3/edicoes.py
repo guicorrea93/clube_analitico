@@ -9,7 +9,10 @@ Escopo A (ok do Guilherme, 16/12/2026): o 3º nível de cada época, de 1900 a 2
   Liga profissional não teve 3º nível ("not played"): uma edição só, a da Asociación.
 - Times reservas e terceiros times que jogaram (e ganharam) o 3º nível: "II" e "III" no nome; "A", "B", "C": o clube tinha
   vários times no mesmo nível.
-- 1967: sem campeão ("not awarded"). 2014: dois grupos, cada um com seu campeão (Chacarita e Los Andes): duas edições.
+- 1967: sem campeão ("not awarded"). 2014: dois grupos, duas edições, sem campeão (D-153, 23/12/2026: como a D-49 da
+  arg-2; subiram Chacarita, Los Andes e Villa Dálmine). 2019/20 (cancelado, sem campeão) e o Torneo Transición 2020
+  (Almirante Brown campeão, sem vice) são duas edições (D-154, 23/12/2026: como a arg-2).
+- 1920 Asociación: campeão Dock Sud (D-155: a AFA, pela Wikipédia es; a RSSSF dá o Sportivo Avellaneda II).
 Fora do escopo: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A: competição paralela, a ver depois), os
 Torneos Zonales Noroeste e Sureste de 1986/87 a 1992/93 (acesso à Nacional B com os clubes do interior), os Relegation
 Tournaments e os playoffs contra a 4ª divisão (vão com a 4ª), o Torneo Apertura de 1986 da Primera C (transição) e os
@@ -60,6 +63,7 @@ class Edicao:
     # ou None, grupo ou None)]
     zonas: list[tuple[str, int, int, str | None, str | None]] = field(default_factory=list)
     wiki: str | None = None              # chave da página da Wikipédia em espanhol (jogos), quando a RSSSF não tem
+    campeao_decisao: str = ""            # campeão por decisão do Guilherme, no lugar do da lista da RSSSF (D-155)
 
     @property
     def pontos_vitoria(self) -> int:
@@ -168,9 +172,14 @@ _ZONAS: dict[str, list] = {
     "2002/03": [("arg3-03", 827, 845, _RQ, ""), ("arg3-03", 845, 861, _RS, ""), ("arg3-03", 861, 873, _RF, ""),
                 ("arg3-03", 873, 885, PROMOCAO, "")],
     "2003/04": [("arg3-04", 826, 836, _R1, ""), ("arg3-04", 836, 845, _RF, ""), ("arg3-04", 845, 854, PROMOCAO, "")],
-    "2004/05": [("arg3-05", 86, 103, _R1, ""), ("arg3-05", 103, 115, _R2, ""), ("arg3-05", 115, 125, _R3, ""),
+    # 2004/05 (ARG3-001): a tabela "Total" (Apertura + Clausura, linhas 60-83) é da temporada regular, não do Clausura
+    "2004/05": [("arg3-05", 60, 84, "", None),
+                ("arg3-05", 86, 103, _R1, ""), ("arg3-05", 103, 115, _R2, ""), ("arg3-05", 115, 125, _R3, ""),
                 ("arg3-05", 125, 135, PROMOCAO, "")],
-    "2005/06": [("arg3-06", 826, 832, _RQ, ""), ("arg3-06", 832, 836, _RS, ""), ("arg3-06", 836, 840, _RF, ""),
+    # 2005/06 (ARG3-015): a 2ª fase (linhas 586-825, turno único contra os 11 da outra zona) e a tabela final não têm grupo;
+    # na 1ª fase o grupo sai da zona dos dois clubes (explicacoes.GRUPO_PELA_ZONA)
+    "2005/06": [("arg3-06", 586, 826, None, ""),
+                ("arg3-06", 826, 832, _RQ, ""), ("arg3-06", 832, 836, _RS, ""), ("arg3-06", 836, 840, _RF, ""),
                 ("arg3-06", 841, 856, PROMOCAO, "")],
     "2006/07": [("arg3-07", 888, 898, _R1, ""), ("arg3-07", 898, 902, _RS, ""), ("arg3-07", 902, 906, _RF, ""),
                 ("arg3-07", 907, 917, PROMOCAO, "")],
@@ -180,19 +189,21 @@ _ZONAS: dict[str, list] = {
                 ("arg3-09", 784, 793, PROMOCAO, "")],
     "2009/10": [("arg3-2010", 729, 733, _RS, ""), ("arg3-2010", 733, 737, _RF, ""), ("arg3-2010", 739, 748, PROMOCAO, "")],
     "2010/11": [("arg2011", 1497, 1510, PROMOCAO, "")],
-    # 2019/20: Apertura e Clausura (interrompidos) e o Campeonato Transición de 2020-21: 1º acesso (classificação e final),
-    # 2º acesso (dois grupos e mata-mata) e o 3º acesso, contra o Madryn (do Federal A)
-    "2019/20": [("arg2020", 2421, 2677, "Apertura", None), ("arg2020", 2677, 2828, "Clausura", None),
-                ("arg2020", 2845, 2885, "Transición: 1º acesso", ""),
-                ("arg2020", 2885, 2925, "Reducido", "A"), ("arg2020", 2925, 2962, "Reducido", "B"),
-                ("arg2020", 2962, 2968, _RQ, ""), ("arg2020", 2968, 2972, _RS, ""), ("arg2020", 2972, 2975, _RF, ""),
-                ("arg2020", 2975, 2986, "Desempate do 3º acesso (contra o Federal A)", "")],
+    # 2019/20: Apertura e Clausura (interrompidos pela pandemia). D-154 (23/12/2026): o Campeonato Transición de 2020-21 é
+    # outra edição ("2020"): 1º acesso (classificação), 2º acesso (dois grupos e mata-mata) e o 3º acesso, contra o Madryn
+    # (do Federal A)
+    "2019/20": [("arg2020", 2421, 2677, "Apertura", None), ("arg2020", 2677, 2828, "Clausura", None)],
+    "2020": [("arg2020", 2845, 2885, "Transición: 1º acesso", ""),
+             ("arg2020", 2885, 2925, "Reducido", "A"), ("arg2020", 2925, 2962, "Reducido", "B"),
+             ("arg2020", 2962, 2968, _RQ, ""), ("arg2020", 2968, 2972, _RS, ""), ("arg2020", 2972, 2975, _RF, ""),
+             ("arg2020", 2975, 2986, "Desempate do 3º acesso (contra o Federal A)", "")],
     "2021": [("arg2021", 1973, 2190, "Apertura", None), ("arg2021", 2190, 2426, "Clausura", None)],
     "2022": [("arg2022", 2266, 2486, "Apertura", None), ("arg2022", 2486, 2713, "Clausura", None),
              ("arg2022", 2735, 2742, _R1, ""), ("arg2022", 2742, 2746, _R2, ""), ("arg2022", 2746, 2750, _RS, ""),
              ("arg2022", 2750, 2758, _RF, "")],
     "2023": [("arg2023", 2436, 2663, "Apertura", None), ("arg2023", 2663, 2893, "Clausura", None),
-             ("arg2023", 2913, 2919, "Final", ""), ("arg2023", 2944, 2951, "Desempate do 3º acesso", "")],
+             # ARG3-013: o 3º acesso de 2023 é contra o Douglas Haig, do Federal A (fora da classificação)
+             ("arg2023", 2913, 2919, "Final", ""), ("arg2023", 2944, 2951, "Desempate do 3º acesso (contra o Federal A)", "")],
     "2024": [("arg2024", 2397, 2757, "Apertura", None), ("arg2024", 2757, 3109, "Clausura", None),
              ("arg2024", 3134, 3146, "Final", "")],
     "2025": [("arg2025", 2368, 2699, "Apertura", None), ("arg2025", 2699, 3022, "Clausura", None)],
@@ -207,23 +218,31 @@ EDICOES += [
     _e("2012/13", 2012, 2013, [], "Primera B Metropolitana 2012/13", "Villa San Carlos",
        "a página anual da RSSSF não traz o 3º nível: jogos pela Wikipédia em espanhol"),
     _e("2013/14", 2013, 2014, [("arg2014", 2224, 3074)], "Primera B Metropolitana 2013/14", "Nueva Chicago"),
-    # 2014: dois grupos, cada um com seu campeão e acesso; tabelas no alto da seção (1880-1912), jogos do Grupo A (1939) e
-    # do Grupo B (2174); o Torneo Reducido (2406, com clubes dos dois grupos) vai com o Grupo B
+    # 2014: dois grupos; tabelas no alto da seção (1880-1912), jogos do Grupo A (1939) e do Grupo B (2174); o Torneo Reducido
+    # (2406, com clubes dos dois grupos) vai com o Grupo B. D-153 B (23/12/2026, ARG3-008): sem campeão, como a D-49 da arg-2
+    # (a Wikipédia es: "No hubo"); a RSSSF dá o 1º de cada grupo
     _e("2014 Grupo A", 2014, 2014, [("arg2015", 1880, 1898), ("arg2015", 1939, 2174)],
-       "Primera B Metropolitana 2014 – Grupo A", "Club Atlético Chacarita Juniors",
-       "torneio de transição de 2014 em dois grupos, cada um com seu campeão e acesso"),
+       "Primera B Metropolitana 2014 – Grupo A", "",
+       "torneio de transição de 2014 em dois grupos, sem campeão (D-153): subiram o 1º de cada grupo (Chacarita Juniors e "
+       "Los Andes) e o vencedor do Reducido (Villa Dálmine); a RSSSF dá o Chacarita, 1º do Grupo A, como campeão"),
     _e("2014 Grupo B", 2014, 2014, [("arg2015", 1898, 1913), ("arg2015", 2174, 2424)],
-       "Primera B Metropolitana 2014 – Grupo B", "Club Atlético Los Andes",
-       "torneio de transição de 2014 em dois grupos, cada um com seu campeão e acesso; com o Torneo Reducido do ano (pelo "
-       "3º acesso, com clubes dos dois grupos)"),
+       "Primera B Metropolitana 2014 – Grupo B", "",
+       "torneio de transição de 2014 em dois grupos, sem campeão (D-153): subiram o 1º de cada grupo (Chacarita Juniors e "
+       "Los Andes) e o vencedor do Reducido (Villa Dálmine); a RSSSF dá o Los Andes, 1º do Grupo B, como campeão; com o "
+       "Torneo Reducido do ano (pelo 3º acesso, com clubes dos dois grupos)"),
     _e("2015", 2015, 2015, [("arg2015a", 1855, 2713)], "Primera B Metropolitana 2015", "Brown"),
     _e("2016", 2016, 2016, [("arg2016", 1488, 1864)], "Primera B Metropolitana 2016", "Flandria"),
     _e("2016/17", 2016, 2017, [("arg2017", 2168, 2877)], "Primera B Metropolitana 2016/17", "Club Deportivo Morón"),
     _e("2017/18", 2017, 2018, [("arg2018", 1595, 2203)], "Primera B Metropolitana 2017/18", "Club Atlético Platense"),
     _e("2018/19", 2018, 2019, [("arg2019", 1898, 2601)], "Primera B Metropolitana 2018/19", "Club Atlético Barracas Central"),
-    _e("2019/20", 2019, 2021, [("arg2020", 2394, 2986)], "Primera B Metropolitana 2019/20", "Club Almirante Brown",
-       "Apertura e Clausura de 2019/20 interrompidos pela pandemia (sem campeão nem rebaixamento); o título e os acessos "
-       "saíram do Campeonato Transición de 2020-21"),
+    # D-154 A (23/12/2026, ARG3-007 e ARG3-006): 2019/20 cancelado, sem campeão (como a arg-2), e o Torneo Transición 2020 à
+    # parte (dez/2020 a fev/2021): com a edição certa, o leitor põe dez em 2020 e jan-fev em 2021, e o Clausura em 2020
+    _e("2019/20", 2019, 2020, [("arg2020", 2394, 2840)], "Primera B Metropolitana 2019/20", "",
+       "cancelado pela pandemia, sem campeão nem rebaixamento (D-154; a Wikipédia es: \"Cancelado sin definición\"): o "
+       "Apertura foi jogado e o Clausura, interrompido; o título e os acessos saíram do Torneo Transición (edição 2020)"),
+    _e("2020", 2020, 2021, [("arg2020", 2840, 2986)], "Primera B Metropolitana 2020 – Torneo Transición", "Club Almirante Brown",
+       "Torneo Transición (dez/2020 a fev/2021), separado do 2019/20 cancelado (D-154): campeão Almirante Brown, sem vice "
+       "(a Wikipédia es: \"subcampeón: No hubo\"); subiram também o Tristán Suárez (vencedor do Reducido) e o San Telmo"),
     _e("2021", 2021, 2021, [("arg2021", 1941, 2453)], "Primera B Metropolitana 2021", "Club Social y Deportivo Flandria"),
     _e("2022", 2022, 2022, [("arg2022", 2241, 2763)], "Primera B Metropolitana 2022", "Club Atlético Defensores Unidos"),
     _e("2023", 2023, 2023, [("arg2023", 2413, 2951)], "Primera B Metropolitana 2023",
@@ -237,7 +256,35 @@ EDICOES += [
        "(até 19/12/2026)"),
 ]
 for _x in EDICOES:
-    if _x.temporada in ("2010/11", "2019/20", "2021", "2022", "2023", "2024", "2025"):
+    if _x.temporada in ("2010/11", "2019/20", "2020", "2021", "2022", "2023", "2024", "2025"):
         _x.zonas = _ZONAS[_x.temporada]
     if _x.temporada in ("2012/13", "2026"):
         _x.wiki = _x.temporada.replace("/", "-")
+
+# D-155 A (23/12/2026, ARG3-009): 1920 da Asociación: campeão o Dock Sud (Biblioteca da AFA, livro 43, pela Wikipédia es
+# "Campeonato de Segunda División 1920"); a lista da RSSSF dá o "Sportivo Avellaneda II", que nem está entre os participantes
+_DECIDIDO = {"1920 Asociación": "Dock Sud"}
+# observações das edições sem jogos (achados da revisão ARG3, 16/12/2026; ok do Guilherme 23/12/2026)
+_OBS_EXTRA = {
+    "1920 Asociación": "campeão Dock Sud (D-155: a AFA, pela Wikipédia es, que o dá campeão vencendo o Huracán III na final; "
+                       "a lista da RSSSF dá o Sportivo Avellaneda II, que não está entre os participantes)",
+    "1923 Amateurs": "campeão com o nome de época Villa Acassuso (o Sportivo Acassuso de hoje, que usou esse nome de 1922 a "
+                     "1925; Wikipédia es do Club Atlético Acassuso; D-29 a 3)",
+    "1924 Asociación": "o campeão \"Leandro N. Alem\" é outro clube, não o de General Rodríguez (fundado em 1925, pela "
+                       "Wikipédia es do clube; a lista da es dá \"Leandro N. Alem (M)\", sem link): clube à parte, sem cidade",
+    # ARG3-018: designação do time pela lista da Wikipédia es ("Tercera categoría"), à espera de 3ª fonte
+    "1904": "a lista da Wikipédia es dá \"Estudiantes IV\" (quarto time); fica o da RSSSF (III \"B\")",
+    "1905": "a lista da Wikipédia es dá \"Alumni II\" (reservas); fica o da RSSSF (Alumni III)",
+    "1907": "a lista da Wikipédia es dá \"Atlanta\", sem designação; fica o da RSSSF (Atlanta \"A\")",
+    "1908": "a lista da Wikipédia es dá \"Banfield\", sem designação; fica o da RSSSF (Banfield FC \"A\")",
+    "1911": "a lista da Wikipédia es dá \"Riachuelo II\" (reservas), com link para o Club Sportivo Barracas (o Riachuelo "
+            "se fundiu a ele em 1913); fica o da RSSSF (Riachuelo \"B\")",
+    # ARG3-001
+    "2004/05": "jogos da fase regular sem fonte (a RSSSF e a Wikipédia es só têm as tabelas do Apertura, do Clausura e a "
+               "\"Total\"): a classificação é a tabela \"Total\" da RSSSF (21 clubes, na ordem dela) com os jogos do Reducido "
+               "somados (D-02); vice Platense, vencedor do Reducido (a Wikipédia es: subcampeón Platense)",
+}
+for _x in EDICOES:
+    _x.campeao_decisao = _DECIDIDO.get(_x.temporada, "")
+    if _x.temporada in _OBS_EXTRA:
+        _x.obs = "; ".join(t for t in (_x.obs, _OBS_EXTRA[_x.temporada]) if t)

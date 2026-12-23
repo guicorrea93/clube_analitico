@@ -18,9 +18,10 @@ Fontes (o importador comum das copas: coleta/comum-sulamerica/copa_rsssf.py):
   data da Copa Federación 2012 (9/9/2012; a RSSSF dá 9/8/2012); os campeões (palmarés de cada troféu).
 
 Clubes: os da 2ª divisão (coleta/per-2/clubes_per2.py, que já inclui os da 1ª) e, para os clubes da Copa Perú que só
-jogaram a Copa del Inca 2011, os da per-3 (coleta/per-3/clubes_per3.py). A ordem (per-2 antes da per-3) mantém os nomes
-dos clubes da Liga1 e da Liga2 que a per-3 escreve de outro jeito ("ADA de Jaén" e "Alianza Porvenir Unicachi" na per-3;
-"ADA Jaén" e "Alianza Unicachi" na per-2, a liga em que jogavam naquele ano). Um clube novo: Pedro Anselmo Bazalar (Huacho).
+jogaram a Copa del Inca 2011, os da per-3 (coleta/per-3/clubes_per3.py). A per-2 vem antes da per-3; desde 23/12/2026
+(decisão do Guilherme: um clube só, com o nome atual) as duas dão o mesmo nome ao ADA Jaén (o "ADA de Jaén" da Copa Perú)
+e ao Alianza Unicachi (o "Alianza Porvenir Unicachi" da Copa Perú de 2010), e o Cultural Santa Rosa (Andahuaylas) é o Los
+Chankas. Um clube novo: Pedro Anselmo Bazalar (Huacho).
 
 Uso: python coleta/<slug>/importar.py   (ou python coleta/per-copa-liga/copas_per.py <slug> ...)
 """
@@ -221,8 +222,9 @@ EDICOES = {
             "(gols de Gaona 46 e Benites 90+1; Dioses 19 e Fuentes 53, na Wikipédia; worldfootball.net e Líbero também dão "
             "2-2), Mannucci nos pênaltis (5-3, como na RSSSF); 16-avos Cusco FC 1-1 Binacional (11/6) com pênaltis 5-3, e não "
             "5-4 (footballacrossnations: \"5-3 at penalties\"). Mando diferente na Wikipédia, mantido o da RSSSF (campo "
-            "neutro): oitavas UTC 1-0 Pirata FC (a Wikipédia põe o Pirata FC como mandante). A Wikipédia liga o Cultural "
-            "Santa Rosa (Andahuaylas) ao artigo do Los Chankas; aqui fica o Cultural Santa Rosa, como na per-2. Os 4 gols da "
+            "neutro): oitavas UTC 1-0 Pirata FC (a Wikipédia põe o Pirata FC como mandante). O Cultural Santa Rosa "
+            "(Andahuaylas) é o Los Chankas (renomeado em 19/8/2021; a Wikipédia liga o nome ao artigo do Los Chankas), como na "
+            "per-2. Os 4 gols da "
             "semifinal ficam sem autor (a linha da RSSSF não os tem): 58 de 62 com autor, abaixo dos 95%, e a edição fica sem "
             "artilheiro calculado (a RSSSF dá Yorleys Mena, da César Vallejo, com 3)",
             trocas=[(r"^(Cusco FC\s+1-1\s+EMD Binacional\s+)\[5-4 pen\]", r"\1[5-3 pen]"),

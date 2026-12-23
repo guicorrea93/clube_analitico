@@ -2924,7 +2924,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0002,Alianza Atlético,Andrés Gonzales,64,,normal,RSSSF
 2000-0004,Unión Minas,Sergio Godoy,20,,normal,RSSSF
 2000-0004,Unión Minas,Sergio Godoy,69,,normal,RSSSF
-2000-0005,Deportivo UPAO,Gabriel Rodríguez,12,,normal,RSSSF
+2000-0005,Coopsol Trujillo,Gabriel Rodríguez,12,,normal,RSSSF
 2000-0005,Juan Aurich,César García,45,,contra,RSSSF
 2000-0006,Alianza Lima,David Chévez,10,,normal,RSSSF
 2000-0006,Alianza Lima,Paul Cominges,48,,normal,RSSSF
@@ -2972,7 +2972,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0023,Cienciano,Herly Alcazar,75,,normal,RSSSF
 2000-0024,Deportivo Wanka,Ricardo Bravo,53,,penalti,RSSSF
 2000-0024,Unión Minas,Sergio Godoy,57,,normal,RSSSF
-2000-0025,Deportivo UPAO,Alberto Ramírez,64,,normal,RSSSF
+2000-0025,Coopsol Trujillo,Alberto Ramírez,64,,normal,RSSSF
 2000-0026,Universitario,Paolo Maldonado,29,,normal,RSSSF
 2000-0026,Universitario,Eduardo Esidio,59,,penalti,RSSSF
 2000-0027,Deportivo Municipal,Roberto Dolorier,77,,normal,RSSSF
@@ -2992,7 +2992,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0030,Alianza Atlético,Alejandro Cipriano,82,,normal,RSSSF
 2000-0032,Universitario,Carlos Yaqué,16,,normal,RSSSF
 2000-0032,Universitario,Fernando del Solar,78,,normal,RSSSF
-2000-0032,Deportivo UPAO,Pedro Ascoy,42,,normal,RSSSF
+2000-0032,Coopsol Trujillo,Pedro Ascoy,42,,normal,RSSSF
 2000-0033,Juan Aurich,Héctor Sánchez,42,,normal,RSSSF
 2000-0033,Juan Aurich,Christian Sotomayor,73,,normal,RSSSF
 2000-0033,Alianza Lima,Francisco Hernández,68,,normal,RSSSF
@@ -3025,7 +3025,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0045,Sport Boys,James Angulo,82,,normal,RSSSF
 2000-0046,Unión Minas,Hector Valoyes,22,,normal,RSSSF
 2000-0046,Unión Minas,Jorge Lazo,35,,normal,RSSSF
-2000-0046,Deportivo UPAO,Alberto Ramírez,27,,normal,RSSSF
+2000-0046,Coopsol Trujillo,Alberto Ramírez,27,,normal,RSSSF
 2000-0047,Cienciano,Pedro Prado,40,,normal,RSSSF
 2000-0047,Melgar,Jorge Reyes,15,,normal,RSSSF
 2000-0047,Melgar,Luis Bello,88,,normal,RSSSF
@@ -3036,7 +3036,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0049,Cienciano,Herly Alcazar,56,,normal,RSSSF
 2000-0049,Sporting Cristal,Roberto Holsen,7,,normal,RSSSF
 2000-0049,Sporting Cristal,Carlos Juárez,78,,normal,RSSSF
-2000-0050,Deportivo UPAO,Gabriel Rodríguez,81,,normal,RSSSF
+2000-0050,Coopsol Trujillo,Gabriel Rodríguez,81,,normal,RSSSF
 2000-0050,Alianza Lima,Aristides Rojas,12,,normal,RSSSF
 2000-0052,Juan Aurich,Luis Flores,78,,normal,RSSSF
 2000-0052,Deportivo Wanka,Daniel Porras,87,,normal,RSSSF
@@ -3059,9 +3059,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0058,Sport Boys,James Angulo,30,,penalti,RSSSF
 2000-0058,Sport Boys,James Angulo,38,,normal,RSSSF
 2000-0058,Sport Boys,Johan Fano,90,,normal,RSSSF
-2000-0058,Deportivo UPAO,Pedro Ascoy,25,,normal,RSSSF
-2000-0058,Deportivo UPAO,Alberto Ramírez,84,,penalti,RSSSF
-2000-0058,Deportivo UPAO,Fabián Arias,89,,normal,RSSSF
+2000-0058,Coopsol Trujillo,Pedro Ascoy,25,,normal,RSSSF
+2000-0058,Coopsol Trujillo,Alberto Ramírez,84,,penalti,RSSSF
+2000-0058,Coopsol Trujillo,Fabián Arias,89,,normal,RSSSF
 2000-0059,Unión Minas,Marco Morachimo,45,,normal,RSSSF
 2000-0060,Sporting Cristal,Manuel Marengo,15,,normal,RSSSF
 2000-0060,Sporting Cristal,Jorge Soto,19,,normal,RSSSF
@@ -3082,8 +3082,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0065,Alianza Atlético,Freddy Medina,62,,normal,RSSSF
 2000-0066,Unión Minas,Franco Mendoza,33,,normal,RSSSF
 2000-0066,Unión Minas,Héctor Valoyes,72,,normal,RSSSF
-2000-0067,Deportivo UPAO,Gabriel Rodríguez,67,,normal,RSSSF
-2000-0067,Deportivo UPAO,Gabriel Rodríguez,75,,penalti,RSSSF
+2000-0067,Coopsol Trujillo,Gabriel Rodríguez,67,,normal,RSSSF
+2000-0067,Coopsol Trujillo,Gabriel Rodríguez,75,,penalti,RSSSF
 2000-0067,Melgar,Vladimir Ambuila,23,,normal,RSSSF
 2000-0068,Sport Boys,Johan Fano,43,,normal,RSSSF
 2000-0069,Universitario,Piero Alva,32,,normal,RSSSF
@@ -3102,7 +3102,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0071,Deportivo Municipal,Tito Torrejón,82,,normal,RSSSF
 2000-0072,Alianza Lima,Arístides Rojas,75,,normal,RSSSF
 2000-0073,Juan Aurich,Martín Reyes,44,,normal,RSSSF
-2000-0073,Deportivo UPAO,Jorge Varillas,55,,normal,RSSSF
+2000-0073,Coopsol Trujillo,Jorge Varillas,55,,normal,RSSSF
 2000-0074,Deportivo Municipal,Juan Saavedra,53,,penalti,RSSSF
 2000-0074,Deportivo Municipal,Paulo Zabárbulo,58,,normal,RSSSF
 2000-0074,Unión Minas,Nifflin Bermúdez,1,,normal,RSSSF
@@ -3116,7 +3116,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0078,Melgar,Luis Bello,1,,normal,RSSSF
 2000-0078,Melgar,Luis Bello,43,,normal,RSSSF
 2000-0078,Melgar,Aldo Cavero,23,,normal,RSSSF
-2000-0079,Deportivo UPAO,Ricardo Ronceros,35,,normal,RSSSF
+2000-0079,Coopsol Trujillo,Ricardo Ronceros,35,,normal,RSSSF
 2000-0079,Deportivo Wanka,Rodrigo Gauna,28,,normal,RSSSF
 2000-0080,Sporting Cristal,Santiago Salazar,25,,normal,RSSSF
 2000-0080,Sporting Cristal,Carlos Juarez,45,,normal,RSSSF
@@ -3134,12 +3134,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0084,Melgar,Alfredo Carmona,71,,normal,RSSSF
 2000-0085,Cienciano,Oscar Olvera,43,,normal,RSSSF
 2000-0085,Cienciano,Herly Alcazar,55,,normal,RSSSF
-2000-0085,Deportivo UPAO,Gabriel Rodriguez,62,,normal,RSSSF
+2000-0085,Coopsol Trujillo,Gabriel Rodriguez,62,,normal,RSSSF
 2000-0086,Cienciano,Herly Alcázar,55,,normal,RSSSF
 2000-0086,Cienciano,Luis Molina,77,,normal,RSSSF
 2000-0086,Universitario,Gustavo Grondona,44,,normal,RSSSF
 2000-0087,Alianza Lima,David Chévez,85,,penalti,RSSSF
-2000-0088,Deportivo UPAO,Fabián Arias,88,,penalti,RSSSF
+2000-0088,Coopsol Trujillo,Fabián Arias,88,,penalti,RSSSF
 2000-0089,Melgar,Jorge Reyes,20,,normal,RSSSF
 2000-0089,Melgar,Walter Zeballos,52,,normal,RSSSF
 2000-0089,Melgar,Alfredo Carmona,55,,penalti,RSSSF
@@ -3210,7 +3210,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0118,Sporting Cristal,Daniel Noriega,60,,normal,RSSSF
 2000-0119,Alianza Lima,Henry Quinteros,63,,normal,RSSSF
 2000-0119,Alianza Lima,Marquinho,68,,normal,RSSSF
-2000-0119,Deportivo UPAO,Vicente Mesias,51,,normal,RSSSF
+2000-0119,Coopsol Trujillo,Vicente Mesias,51,,normal,RSSSF
 2000-0120,Deportivo Municipal,Juan Ricketts,87,,normal,RSSSF
 2000-0120,Alianza Atlético,Wilmer Ricardi,37,,normal,RSSSF
 2000-0121,Deportivo Wanka,Sandro Cavero,29,,normal,RSSSF
@@ -3222,7 +3222,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0125,Cienciano,Herly Alcazar,90,,normal,RSSSF
 2000-0126,Juan Aurich,Juan Luna,22,,normal,RSSSF
 2000-0126,Unión Minas,Jose Luque,63,,normal,RSSSF
-2000-0127,Deportivo UPAO,Pedro Ascoy,50,,normal,RSSSF
+2000-0127,Coopsol Trujillo,Pedro Ascoy,50,,normal,RSSSF
 2000-0127,Sport Boys,Gustavo Tempone,19,,normal,RSSSF
 2000-0127,Sport Boys,Gustavo Tempone,90,,normal,RSSSF
 2000-0127,Sport Boys,German Muñoz,30,,normal,RSSSF
@@ -3252,7 +3252,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0138,Unión Minas,Nelson Gomez,72,,normal,RSSSF
 2000-0138,Sport Boys,Wilfredo Begazo,1,,normal,RSSSF
 2000-0138,Sport Boys,Johan Fano,90,,normal,RSSSF
-2000-0139,Deportivo UPAO,Fabian Arias,57,,normal,RSSSF
+2000-0139,Coopsol Trujillo,Fabian Arias,57,,normal,RSSSF
 2000-0139,Juan Aurich,Christian Sotomayor,71,,normal,RSSSF
 2000-0140,Cienciano,Luis Bonnet,11,,normal,RSSSF
 2000-0140,Cienciano,Luis Bonnet,32,,normal,RSSSF
@@ -3293,8 +3293,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0153,Alianza Lima,Roberto Holsen,58,,normal,RSSSF
 2000-0154,Sporting Cristal,Javier Soria,44,,normal,RSSSF
 2000-0155,Alianza Atlético,Alejandro Cipriano,10,,normal,RSSSF
-2000-0155,Deportivo UPAO,Fabian Arias,49,,normal,RSSSF
-2000-0155,Deportivo UPAO,Fabian Arias,90,,normal,RSSSF
+2000-0155,Coopsol Trujillo,Fabian Arias,49,,normal,RSSSF
+2000-0155,Coopsol Trujillo,Fabian Arias,90,,normal,RSSSF
 2000-0156,Deportivo Municipal,Edward Mafla,14,,normal,RSSSF
 2000-0158,Universitario,Eduardo Esidio,63,,normal,RSSSF
 2000-0159,Sporting Cristal,Roberto Silva,37,,normal,RSSSF
@@ -3384,7 +3384,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0186,Cienciano,Luis Bonnet,21,,normal,RSSSF
 2000-0186,Cienciano,Paul Cominges,84,,normal,RSSSF
 2000-0186,Sporting Cristal,David Soria,35,,normal,RSSSF
-2000-0187,Deportivo UPAO,Adrian Torres,80,,normal,RSSSF
+2000-0187,Coopsol Trujillo,Adrian Torres,80,,normal,RSSSF
 2000-0187,Alianza Lima,Roberto Holsen,36,,normal,RSSSF
 2000-0187,Alianza Lima,Roberto Holsen,50,,normal,RSSSF
 2000-0187,Alianza Lima,Roberto Holsen,76,,normal,RSSSF
@@ -3438,13 +3438,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0203,Universitario,Eduardo Esidio,80,,normal,RSSSF
 2000-0203,Melgar,Paulo Cruvinel,69,,normal,RSSSF
 2000-0203,Melgar,Luis Bello,88,,normal,RSSSF
-2000-0204,Deportivo UPAO,Ricardo Lara,42,,normal,RSSSF
+2000-0204,Coopsol Trujillo,Ricardo Lara,42,,normal,RSSSF
 2000-0206,Alianza Lima,Roberto Holsen,44,,normal,RSSSF
 2000-0206,Alianza Lima,Anthony Jackson,56,,normal,RSSSF
 2000-0206,Cienciano,Roger Serrano,81,,normal,RSSSF
-2000-0207,Deportivo UPAO,Fabian Arias,20,,normal,RSSSF
-2000-0207,Deportivo UPAO,Rodrigo Saraz,41,,normal,RSSSF
-2000-0207,Deportivo UPAO,Rodrigo Saraz,79,,normal,RSSSF
+2000-0207,Coopsol Trujillo,Fabian Arias,20,,normal,RSSSF
+2000-0207,Coopsol Trujillo,Rodrigo Saraz,41,,normal,RSSSF
+2000-0207,Coopsol Trujillo,Rodrigo Saraz,79,,normal,RSSSF
 2000-0207,Deportivo Wanka,Sergio Ibarra,62,,normal,RSSSF
 2000-0208,Deportivo Municipal,Roberto Valenzuela,30,,normal,RSSSF
 2000-0208,Deportivo Municipal,Roberto Valenzuela,80,,normal,RSSSF
@@ -3491,8 +3491,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0221,Universitario,Piero Alva,79,,normal,RSSSF
 2000-0221,Universitario,Eduardo Esidio,83,,normal,RSSSF
 2000-0222,Deportivo Wanka,Edward Torrealva,44,,normal,RSSSF
-2000-0223,Deportivo UPAO,Fabián Arias,61,,normal,RSSSF
-2000-0223,Deportivo UPAO,Ricardo Lara,84,,normal,RSSSF
+2000-0223,Coopsol Trujillo,Fabián Arias,61,,normal,RSSSF
+2000-0223,Coopsol Trujillo,Ricardo Lara,84,,normal,RSSSF
 2000-0223,Alianza Atlético,Pedro Garcia,29,,normal,RSSSF
 2000-0223,Alianza Atlético,Pedro Garcia,68,,normal,RSSSF
 2000-0223,Alianza Atlético,Pedro Garcia,92,,normal,RSSSF
@@ -3521,8 +3521,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0229,Sporting Cristal,David Soria,70,,normal,RSSSF
 2000-0229,Sporting Cristal,Roberto Silva,66,,normal,RSSSF
 2000-0229,Sporting Cristal,Jorge Soto,86,,normal,RSSSF
-2000-0229,Deportivo UPAO,Vicente Mesias,63,,normal,RSSSF
-2000-0229,Deportivo UPAO,Humberto Delgado,90,,normal,RSSSF
+2000-0229,Coopsol Trujillo,Vicente Mesias,63,,normal,RSSSF
+2000-0229,Coopsol Trujillo,Humberto Delgado,90,,normal,RSSSF
 2000-0230,Sporting Cristal,Roberto Silva,30,,normal,RSSSF
 2000-0230,Melgar,Paulo Cruvinel,79,,normal,RSSSF
 2000-0231,Deportivo Municipal,Ernesto Zapata,43,,normal,RSSSF
@@ -3542,8 +3542,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0234,Unión Minas,Jorge Parihuana,50,,normal,RSSSF
 2000-0234,Unión Minas,Pedro Ascoy,76,,normal,RSSSF
 2000-0234,Unión Minas,Niflin Bermúdez,80,,normal,RSSSF
-2000-0235,Deportivo UPAO,Fabian Arias,50,,normal,RSSSF
-2000-0235,Deportivo UPAO,Rodrigo Saraz,61,,normal,RSSSF
+2000-0235,Coopsol Trujillo,Fabian Arias,50,,normal,RSSSF
+2000-0235,Coopsol Trujillo,Rodrigo Saraz,61,,normal,RSSSF
 2000-0235,Universitario,Gustavo Grondona,12,,normal,RSSSF
 2000-0235,Universitario,Edson Domínguez,31,,normal,RSSSF
 2000-0235,Universitario,Gregorio Bernales,48,,normal,RSSSF
@@ -3573,9 +3573,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0246,Alianza Lima,Roberto Farfan,28,,normal,RSSSF
 2000-0246,Sporting Cristal,Julinho,47,,normal,RSSSF
 2000-0246,Sporting Cristal,Julinho,78,,normal,RSSSF
-2000-0247,Deportivo UPAO,Fabian Arias,50,,normal,RSSSF
-2000-0247,Deportivo UPAO,Fabian Arias,54,,normal,RSSSF
-2000-0247,Deportivo UPAO,Juan Saavedra,78,,normal,RSSSF
+2000-0247,Coopsol Trujillo,Fabian Arias,50,,normal,RSSSF
+2000-0247,Coopsol Trujillo,Fabian Arias,54,,normal,RSSSF
+2000-0247,Coopsol Trujillo,Juan Saavedra,78,,normal,RSSSF
 2000-0247,Unión Minas,Jose Luque,26,,normal,RSSSF
 2000-0247,Unión Minas,Pedro Ascoy,56,,normal,RSSSF
 2000-0248,Universitario,Eduardo Esidio,45,,normal,RSSSF
@@ -3592,7 +3592,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0252,Deportivo Wanka,Sergio Ibarra,59,,normal,RSSSF
 2000-0252,Deportivo Wanka,Miguel Ortega,84,,normal,RSSSF
 2000-0253,Alianza Lima,Roberto Holsen,45,,normal,RSSSF
-2000-0253,Deportivo UPAO,Humberto Delgado,13,,normal,RSSSF
+2000-0253,Coopsol Trujillo,Humberto Delgado,13,,normal,RSSSF
 2000-0254,Universitario,Eduardo Esidio,4,,normal,RSSSF
 2000-0254,Universitario,Gregorio Bernales,14,,normal,RSSSF
 2000-0254,Universitario,Giuliano Portilla,84,,normal,RSSSF
@@ -3620,7 +3620,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0259,Sport Boys,Carlos Lobaton,58,,normal,RSSSF
 2000-0261,Melgar,Leonardo Uehara,86,,normal,RSSSF
 2000-0261,Melgar,Marco Valencia,90,,normal,RSSSF
-2000-0261,Deportivo UPAO,Juan Saavedra,29,,normal,RSSSF
+2000-0261,Coopsol Trujillo,Juan Saavedra,29,,normal,RSSSF
 2000-0262,Universitario,Piero Alva,22,,normal,RSSSF
 2000-0262,Universitario,Piero Alva,76,,normal,RSSSF
 2000-0262,Universitario,Eduardo Esidio,50,,normal,RSSSF
@@ -3653,17 +3653,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0006,Sport Boys,Germán Muñoz,47,,normal,RSSSF
 2001-0006,Sport Boys,Gustavo Tempone,69,,normal,RSSSF
 2001-0006,Sport Boys,Rómulo Fernández,73,,normal,RSSSF
-2001-0006,Coopsol,Farley Hoyos,4,,normal,RSSSF
-2001-0006,Coopsol,Juan Saavedra,55,,normal,RSSSF
+2001-0006,Coopsol Trujillo,Farley Hoyos,4,,normal,RSSSF
+2001-0006,Coopsol Trujillo,Juan Saavedra,55,,normal,RSSSF
 2001-0007,Juan Aurich,Pedro Ascoy,28,,normal,RSSSF
 2001-0007,Juan Aurich,Pedro Ascoy,46,,normal,RSSSF
 2001-0007,Juan Aurich,Juan Figueroa,86,,normal,RSSSF
 2001-0007,Sport Boys,Rómulo Fernández,64,,normal,RSSSF
 2001-0008,Cienciano,Miguel Ortega,15,,normal,RSSSF
-2001-0010,Coopsol,Rodrigo Saraz,18,,normal,RSSSF
-2001-0010,Coopsol,Rodrigo Saraz,86,,normal,RSSSF
-2001-0010,Coopsol,Felix Otoya,30,,normal,RSSSF
-2001-0010,Coopsol,Farley Hoyos,58,,normal,RSSSF
+2001-0010,Coopsol Trujillo,Rodrigo Saraz,18,,normal,RSSSF
+2001-0010,Coopsol Trujillo,Rodrigo Saraz,86,,normal,RSSSF
+2001-0010,Coopsol Trujillo,Felix Otoya,30,,normal,RSSSF
+2001-0010,Coopsol Trujillo,Farley Hoyos,58,,normal,RSSSF
 2001-0010,Melgar,Wilson Núñez,27,,normal,RSSSF
 2001-0010,Melgar,Carlos Castillo,67,,normal,RSSSF
 2001-0011,Deportivo Wanka,César Goya,33,,normal,RSSSF
@@ -3698,7 +3698,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0019,Sport Boys,Rómulo Fernández,55,,normal,RSSSF
 2001-0019,Sport Boys,Rivelino Carassa,60,,normal,RSSSF
 2001-0019,Melgar,Alfonso Dulanto,70,,normal,RSSSF
-2001-0020,Coopsol,Javier Soria,74,,contra,RSSSF
+2001-0020,Coopsol Trujillo,Javier Soria,74,,contra,RSSSF
 2001-0020,Sporting Cristal,Luis Bonnet,9,,normal,RSSSF
 2001-0020,Sporting Cristal,Luis Bonnet,55,,normal,RSSSF
 2001-0020,Sporting Cristal,Jorge Soto,64,,normal,RSSSF
@@ -3737,7 +3737,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0031,Melgar,Nelson Gomez,93,,penalti,RSSSF
 2001-0032,Juan Aurich,Pedro Ascoy,4,,normal,RSSSF
 2001-0032,Juan Aurich,Juan Figueroa,10,,normal,RSSSF
-2001-0032,Coopsol,Ernesto Zapata,37,,normal,RSSSF
+2001-0032,Coopsol Trujillo,Ernesto Zapata,37,,normal,RSSSF
 2001-0034,Alianza Atlético,Alejandro Cipriano,1,,normal,RSSSF
 2001-0034,Alianza Atlético,Carlos Zegarra,53,,normal,RSSSF
 2001-0034,Unión Minas,Johan Fano,69,,penalti,RSSSF
@@ -3766,11 +3766,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0040,Unión Minas,Johan Fano,75,,normal,RSSSF
 2001-0040,Unión Minas,Wilmer Ricardi,41,,normal,RSSSF
 2001-0040,Estudiantes de Medicina,Wilfredo Begazo,48,,normal,RSSSF
-2001-0041,Coopsol,Ernesto Zapata,17,,normal,RSSSF
-2001-0041,Coopsol,Ernesto Zapata,25,,normal,RSSSF
+2001-0041,Coopsol Trujillo,Ernesto Zapata,17,,normal,RSSSF
+2001-0041,Coopsol Trujillo,Ernesto Zapata,25,,normal,RSSSF
 2001-0041,Cienciano,Nilson Alvarez,80,,normal,RSSSF
 2001-0042,Alianza Lima,Palinha,40,,normal,RSSSF
-2001-0043,Coopsol,Rodrigo Saraz,76,,normal,RSSSF
+2001-0043,Coopsol Trujillo,Rodrigo Saraz,76,,normal,RSSSF
 2001-0043,Alianza Lima,Palinha,54,,penalti,RSSSF
 2001-0044,Sporting Cristal,Humberto Delgado,7,,contra,RSSSF
 2001-0044,Sporting Cristal,Carlos Dueñas,35,,contra,RSSSF
@@ -3799,8 +3799,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0053,Estudiantes de Medicina,Frank Palomino,11,,normal,RSSSF
 2001-0053,Estudiantes de Medicina,Victor Reyes,76,,normal,RSSSF
 2001-0053,Estudiantes de Medicina,Aldo Reyes,91,,normal,RSSSF
-2001-0053,Coopsol,José Moisella,23,,normal,RSSSF
-2001-0053,Coopsol,Félix Otoya,79,,normal,RSSSF
+2001-0053,Coopsol Trujillo,José Moisella,23,,normal,RSSSF
+2001-0053,Coopsol Trujillo,Félix Otoya,79,,normal,RSSSF
 2001-0054,Sporting Cristal,Piero Alva,14,,normal,RSSSF
 2001-0054,Sporting Cristal,Julinho,88,,normal,RSSSF
 2001-0055,Alianza Lima,Roberto Farfan,73,,normal,RSSSF
@@ -3810,7 +3810,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0056,Melgar,Leonardo Uehara,78,,normal,RSSSF
 2001-0057,Alianza Atlético,Dagoberto Goyzueta,76,,normal,RSSSF
 2001-0057,Alianza Atlético,Dagoberto Goyzueta,80,,normal,RSSSF
-2001-0057,Coopsol,Juan Saavedra,50,,penalti,RSSSF
+2001-0057,Coopsol Trujillo,Juan Saavedra,50,,penalti,RSSSF
 2001-0058,Estudiantes de Medicina,Luis Garcia,18,,normal,RSSSF
 2001-0059,Juan Aurich,Walter Machaca,11,,contra,RSSSF
 2001-0059,Juan Aurich,Pedro Ascoy,12,,normal,RSSSF
@@ -3827,9 +3827,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0062,Sporting Cristal,Piero Alva,8,,normal,RSSSF
 2001-0063,Estudiantes de Medicina,Paul Cominges,42,,normal,RSSSF
 2001-0063,Alianza Lima,Eduardo Esidio,48,,normal,RSSSF
-2001-0064,Coopsol,Ernesto Zapata,9,,normal,RSSSF
-2001-0064,Coopsol,Amilton Prado,31,,normal,RSSSF
-2001-0064,Coopsol,Farley Hoyos,41,,normal,RSSSF
+2001-0064,Coopsol Trujillo,Ernesto Zapata,9,,normal,RSSSF
+2001-0064,Coopsol Trujillo,Amilton Prado,31,,normal,RSSSF
+2001-0064,Coopsol Trujillo,Farley Hoyos,41,,normal,RSSSF
 2001-0064,Deportivo Wanka,Jorge Ramírez,20,,normal,RSSSF
 2001-0064,Deportivo Wanka,Franco Mendoza,22,,normal,RSSSF
 2001-0065,Melgar,Nelson Gómez,62,,normal,RSSSF
@@ -3855,7 +3855,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0070,Alianza Atlético,Carlos Zegarra,86,,normal,RSSSF
 2001-0071,Cienciano,John Colán,75,,normal,RSSSF
 2001-0071,Sporting Cristal,Roberto Silva,6,,normal,RSSSF
-2001-0072,Coopsol,Juan Saavedra,15,,normal,RSSSF
+2001-0072,Coopsol Trujillo,Juan Saavedra,15,,normal,RSSSF
 2001-0072,Sport Boys,Gustavo Tempone,93,,normal,RSSSF
 2001-0073,Universitario,Milton Marquillo,,,normal,RSSSF
 2001-0074,Unión Minas,Wilmer Ricardi,16,,normal,RSSSF
@@ -3875,7 +3875,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0076,Melgar,Marco Valencia,67,,normal,RSSSF
 2001-0076,Melgar,Gabriel Varillas,69,,normal,RSSSF
 2001-0076,Melgar,Alexis Aguirre,71,,normal,RSSSF
-2001-0076,Coopsol,Ernesto Zapata,18,,normal,RSSSF
+2001-0076,Coopsol Trujillo,Ernesto Zapata,18,,normal,RSSSF
 2001-0077,Sport Boys,Gustavo Tempone,9,,normal,RSSSF
 2001-0077,Sport Boys,Martín Fúriga,36,,normal,RSSSF
 2001-0077,Sport Boys,Jose Chacon,69,,normal,RSSSF
@@ -3898,8 +3898,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0082,Melgar,Alexis Aguirre,27,,normal,RSSSF
 2001-0083,Deportivo Wanka,Marcio Dos Santos,48,,normal,RSSSF
 2001-0083,Juan Aurich,Francisco Hernández,63,,normal,RSSSF
-2001-0084,Coopsol,Farley Hoyos,24,,normal,RSSSF
-2001-0084,Coopsol,Rodrigo Saraz,76,,normal,RSSSF
+2001-0084,Coopsol Trujillo,Farley Hoyos,24,,normal,RSSSF
+2001-0084,Coopsol Trujillo,Rodrigo Saraz,76,,normal,RSSSF
 2001-0084,Unión Minas,Johan Fano,35,,normal,RSSSF
 2001-0085,Universitario,Fernando Martínez,38,,normal,RSSSF
 2001-0085,Universitario,Abel Lobatón,85,,normal,RSSSF
@@ -3907,7 +3907,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0086,Sporting Cristal,Jorge Soto,60,,normal,RSSSF
 2001-0086,Sporting Cristal,Julinho,86,,normal,RSSSF
 2001-0086,Sporting Cristal,Jorge Huamán,89,,normal,RSSSF
-2001-0086,Coopsol,Ernesto Zapata,34,,normal,RSSSF
+2001-0086,Coopsol Trujillo,Ernesto Zapata,34,,normal,RSSSF
 2001-0087,Juan Aurich,Juan Guzmán,9,,normal,RSSSF
 2001-0087,Juan Aurich,Wilfredo Begazo,60,,contra,RSSSF
 2001-0087,Juan Aurich,Pedro Ascoy,65,,normal,RSSSF
@@ -3933,8 +3933,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0094,Alianza Lima,Ernesto Arakaki,1,,normal,RSSSF
 2001-0094,Alianza Lima,José Soto,31,,normal,RSSSF
 2001-0094,Alianza Lima,Eduardo Esidio,39,,normal,RSSSF
-2001-0095,Coopsol,Manuel López,76,,normal,RSSSF
-2001-0095,Coopsol,Marcelo Millán,79,,normal,RSSSF
+2001-0095,Coopsol Trujillo,Manuel López,76,,normal,RSSSF
+2001-0095,Coopsol Trujillo,Marcelo Millán,79,,normal,RSSSF
 2001-0095,Universitario,Gregorio Bernales,12,,normal,RSSSF
 2001-0095,Universitario,Abel Lobatón,25,,normal,RSSSF
 2001-0096,Deportivo Wanka,Marcio Dos Santos,36,,normal,RSSSF
@@ -3954,9 +3954,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0099,Melgar,Luis Nieto,77,,normal,RSSSF
 2001-0099,Melgar,Mauricio Copete,81,,normal,RSSSF
 2001-0100,Unión Minas,Víctor Larrahondo,26,,normal,RSSSF
-2001-0101,Coopsol,Farley Hoyos,24,,normal,RSSSF
-2001-0101,Coopsol,Juan Saavedra,56,,normal,RSSSF
-2001-0101,Coopsol,Rodrigo Saraz,81,,normal,RSSSF
+2001-0101,Coopsol Trujillo,Farley Hoyos,24,,normal,RSSSF
+2001-0101,Coopsol Trujillo,Juan Saavedra,56,,normal,RSSSF
+2001-0101,Coopsol Trujillo,Rodrigo Saraz,81,,normal,RSSSF
 2001-0101,Juan Aurich,Pedro Ascoy,10,,normal,RSSSF
 2001-0101,Juan Aurich,Pedro Ascoy,35,,normal,RSSSF
 2001-0102,Alianza Lima,Juan Carlos Bazalar,26,,normal,RSSSF
@@ -4002,13 +4002,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0115,Melgar,Carlos Castillo,80,,normal,RSSSF
 2001-0115,Unión Minas,Renzo Sheput,33,,normal,RSSSF
 2001-0115,Unión Minas,Víctor Larrahondo,58,,normal,RSSSF
-2001-0116,Coopsol,Rodrigo Saraz,12,,normal,RSSSF
-2001-0116,Coopsol,Juan Saavedra,28,,normal,RSSSF
-2001-0116,Coopsol,Farley Hoyos,37,,normal,RSSSF
-2001-0116,Coopsol,Farley Hoyos,39,,normal,RSSSF
-2001-0116,Coopsol,Farley Hoyos,63,,normal,RSSSF
-2001-0116,Coopsol,Martín Reyes,74,,penalti,RSSSF
-2001-0116,Coopsol,Martín Reyes,87,,normal,RSSSF
+2001-0116,Coopsol Trujillo,Rodrigo Saraz,12,,normal,RSSSF
+2001-0116,Coopsol Trujillo,Juan Saavedra,28,,normal,RSSSF
+2001-0116,Coopsol Trujillo,Farley Hoyos,37,,normal,RSSSF
+2001-0116,Coopsol Trujillo,Farley Hoyos,39,,normal,RSSSF
+2001-0116,Coopsol Trujillo,Farley Hoyos,63,,normal,RSSSF
+2001-0116,Coopsol Trujillo,Martín Reyes,74,,penalti,RSSSF
+2001-0116,Coopsol Trujillo,Martín Reyes,87,,normal,RSSSF
 2001-0116,Estudiantes de Medicina,Frank Palomino,13,,normal,RSSSF
 2001-0116,Estudiantes de Medicina,Frank Palomino,41,,normal,RSSSF
 2001-0116,Estudiantes de Medicina,Ruben Diaz,69,,penalti,RSSSF
@@ -4030,9 +4030,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0122,Sport Boys,Gustavo Tempone,12,,normal,RSSSF
 2001-0122,Sport Boys,Jimmy Asprilla,55,,normal,RSSSF
 2001-0122,Sport Boys,Johnny Vegas,71,,penalti,RSSSF
-2001-0123,Coopsol,Rodrigo Saraz,17,,normal,RSSSF
-2001-0123,Coopsol,Rodrigo Saraz,21,,normal,RSSSF
-2001-0123,Coopsol,Jair Butrón,32,,contra,RSSSF
+2001-0123,Coopsol Trujillo,Rodrigo Saraz,17,,normal,RSSSF
+2001-0123,Coopsol Trujillo,Rodrigo Saraz,21,,normal,RSSSF
+2001-0123,Coopsol Trujillo,Jair Butrón,32,,contra,RSSSF
 2001-0123,Alianza Atlético,Alejandro Cipriano,75,,normal,RSSSF
 2001-0126,Cienciano,Luis Molina,85,,penalti,RSSSF
 2001-0126,Melgar,Paulo Cruvinel,43,,normal,RSSSF
@@ -4047,7 +4047,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0129,Unión Minas,Johan Fano,65,,penalti,RSSSF
 2001-0130,Deportivo Wanka,Jorge Ramírez,15,,normal,RSSSF
 2001-0130,Deportivo Wanka,Jorge Ramírez,96,,normal,RSSSF
-2001-0130,Coopsol,Marcelo Millán,92,,normal,RSSSF
+2001-0130,Coopsol Trujillo,Marcelo Millán,92,,normal,RSSSF
 2001-0131,Juan Aurich,Pedro Ascoy,66,,normal,RSSSF
 2001-0131,Cienciano,Roberto Martínez,4,,normal,RSSSF
 2001-0131,Cienciano,Roberto Martínez,64,,normal,RSSSF
@@ -4070,9 +4070,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0138,Unión Minas,Roberto Rengifo,62,,normal,RSSSF
 2001-0139,Sport Boys,German Muñoz,24,,normal,RSSSF
 2001-0139,Sport Boys,Romulo Fernandez,50,,normal,RSSSF
-2001-0139,Coopsol,Juan Saavedra,39,,penalti,RSSSF
+2001-0139,Coopsol Trujillo,Juan Saavedra,39,,penalti,RSSSF
 2001-0140,Universitario,Fernando del Solar,31,,normal,RSSSF
-2001-0141,Coopsol,Farley Hoyos,12,,normal,RSSSF
+2001-0141,Coopsol Trujillo,Farley Hoyos,12,,normal,RSSSF
 2001-0141,Melgar,Leonardo Uehara,,,normal,RSSSF
 2001-0141,Melgar,Paulo Cesar Cruvinel,69,,normal,RSSSF
 2001-0141,Melgar,Carlos Castillo,75,,normal,RSSSF
@@ -4097,9 +4097,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0151,Universitario,Martín Vilallonga,,,penalti,RSSSF
 2001-0151,Estudiantes de Medicina,Víctor Reyes,,,normal,RSSSF
 2001-0152,Alianza Lima,Henry Quinteros,47,,normal,RSSSF
-2001-0153,Coopsol,Jorge Soto,18,,contra,RSSSF
-2001-0153,Coopsol,Marcelo Millán,25,,normal,RSSSF
-2001-0153,Coopsol,Marcelo Millán,78,,normal,RSSSF
+2001-0153,Coopsol Trujillo,Jorge Soto,18,,contra,RSSSF
+2001-0153,Coopsol Trujillo,Marcelo Millán,25,,normal,RSSSF
+2001-0153,Coopsol Trujillo,Marcelo Millán,78,,normal,RSSSF
 2001-0153,Sporting Cristal,Jorge Soto,45,,normal,RSSSF
 2001-0154,Alianza Atlético,Pedro Garcia,16,,normal,RSSSF
 2001-0154,Alianza Atlético,Alex Becerra,83,,normal,RSSSF
@@ -4145,7 +4145,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0168,Melgar,Jorge Reyes,56,,normal,RSSSF
 2001-0168,Melgar,Gabriel Varillas,72,,normal,RSSSF
 2001-0169,Juan Aurich,Lino Morán,54,,normal,RSSSF
-2001-0169,Coopsol,Wilkin Cavero,90,,normal,RSSSF
+2001-0169,Coopsol Trujillo,Wilkin Cavero,90,,normal,RSSSF
 2001-0170,Sport Boys,Jair Iglesias,15,,normal,RSSSF
 2001-0170,Sport Boys,Johan Fano,69,,normal,RSSSF
 2001-0170,Universitario,Sergio Ibarra,21,,normal,RSSSF
@@ -4160,10 +4160,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0174,Estudiantes de Medicina,Luis Galliquio,27,,normal,RSSSF
 2001-0174,Estudiantes de Medicina,Cesar Charún,73,,normal,RSSSF
 2001-0174,Estudiantes de Medicina,Alex Magallanes,76,,normal,RSSSF
-2001-0175,Coopsol,Juan Saavedra,6,,normal,RSSSF
-2001-0175,Coopsol,Amilton Prado,30,,normal,RSSSF
-2001-0175,Coopsol,Rodrigo Saraz,53,,normal,RSSSF
-2001-0175,Coopsol,Rodrigo Saraz,81,,normal,RSSSF
+2001-0175,Coopsol Trujillo,Juan Saavedra,6,,normal,RSSSF
+2001-0175,Coopsol Trujillo,Amilton Prado,30,,normal,RSSSF
+2001-0175,Coopsol Trujillo,Rodrigo Saraz,53,,normal,RSSSF
+2001-0175,Coopsol Trujillo,Rodrigo Saraz,81,,normal,RSSSF
 2001-0177,Sporting Cristal,Luis Bonnet,13,,normal,RSSSF
 2001-0177,Sporting Cristal,Luis Bonnet,53,,normal,RSSSF
 2001-0177,Sporting Cristal,Gaston Cordoba,48,,normal,RSSSF
@@ -4230,25 +4230,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0201,Sporting Cristal,Jorge Soto,13,,normal,RSSSF
 2001-0202,Estudiantes de Medicina,Cesar Charun,47,,normal,RSSSF
 2001-0202,Estudiantes de Medicina,Ruben Diaz,60,,normal,RSSSF
-2001-0203,Coopsol,Rodrigo Saraz,60,,normal,RSSSF
+2001-0203,Coopsol Trujillo,Rodrigo Saraz,60,,normal,RSSSF
 2001-0203,Sport Boys,Johan Fano,66,,penalti,RSSSF
 2001-0203,Sport Boys,Romulo Fernandez,91,,normal,RSSSF
 2001-0205,Universitario,Martin Vilallonga,16,,penalti,RSSSF
 2001-0205,Universitario,Jorge Araujo,58,,normal,RSSSF
 2001-0206,Melgar,Alexis Aguirre,10,,normal,RSSSF
-2001-0206,Coopsol,Rodrigo Saraz,12,,normal,RSSSF
-2001-0206,Coopsol,Manuel Lopez,92,,penalti,RSSSF
+2001-0206,Coopsol Trujillo,Rodrigo Saraz,12,,normal,RSSSF
+2001-0206,Coopsol Trujillo,Manuel Lopez,92,,penalti,RSSSF
 2001-0208,Sporting Cristal,Roberto Palacios,92,,normal,RSSSF
 2001-0208,Estudiantes de Medicina,Paul Cominges,19,,normal,RSSSF
 2001-0209,Juan Aurich,Aldo Mora,6,,normal,RSSSF
 2001-0209,Juan Aurich,Johny Mujica,89,,normal,RSSSF
 2001-0211,Unión Minas,Julio Garcia,5,,normal,RSSSF
 2001-0211,Deportivo Wanka,Jorge Ramirez,61,,normal,RSSSF
-2001-0212,Coopsol,Amilton Prado,20,,normal,RSSSF
-2001-0212,Coopsol,Félix Otoya,40,,normal,RSSSF
-2001-0212,Coopsol,Oscar Dertycia,52,,normal,RSSSF
-2001-0212,Coopsol,Oscar Dertycia,73,,normal,RSSSF
-2001-0212,Coopsol,Martín Reyes,68,,normal,RSSSF
+2001-0212,Coopsol Trujillo,Amilton Prado,20,,normal,RSSSF
+2001-0212,Coopsol Trujillo,Félix Otoya,40,,normal,RSSSF
+2001-0212,Coopsol Trujillo,Oscar Dertycia,52,,normal,RSSSF
+2001-0212,Coopsol Trujillo,Oscar Dertycia,73,,normal,RSSSF
+2001-0212,Coopsol Trujillo,Martín Reyes,68,,normal,RSSSF
 2001-0212,Unión Minas,David Chevez,13,,normal,RSSSF
 2001-0212,Unión Minas,Wilfredo Begazo,76,,normal,RSSSF
 2001-0214,Estudiantes de Medicina,German Carty,59,,normal,RSSSF
@@ -4271,16 +4271,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0219,Universitario,Julio Rivera,44,,normal,RSSSF
 2001-0219,Deportivo Wanka,Jorge Ramirez,37,,penalti,RSSSF
 2001-0220,Sporting Cristal,Luis Bonnet,11,,normal,RSSSF
-2001-0220,Coopsol,Oscar Dertycia,25,,normal,RSSSF
-2001-0220,Coopsol,Oscar Dertycia,67,,normal,RSSSF
+2001-0220,Coopsol Trujillo,Oscar Dertycia,25,,normal,RSSSF
+2001-0220,Coopsol Trujillo,Oscar Dertycia,67,,normal,RSSSF
 2001-0221,Cienciano,Miguel Ortega,52,,normal,RSSSF
 2001-0221,Cienciano,Oscar Olvera,60,,normal,RSSSF
 2001-0222,Melgar,Alfonso Dulanto,49,,normal,RSSSF
 2001-0222,Sport Boys,Johan Fano,46,,normal,RSSSF
 2001-0222,Sport Boys,Alonso Alcibar,89,,normal,RSSSF
 2001-0223,Unión Minas,Wilfredo Begazo,41,,normal,RSSSF
-2001-0224,Coopsol,Amilton Prado,29,,normal,RSSSF
-2001-0224,Coopsol,Rodrigo Saraz,59,,normal,RSSSF
+2001-0224,Coopsol Trujillo,Amilton Prado,29,,normal,RSSSF
+2001-0224,Coopsol Trujillo,Rodrigo Saraz,59,,normal,RSSSF
 2001-0224,Universitario,Fernando del Solar,19,,normal,RSSSF
 2001-0224,Universitario,Sergio Ibarra,65,,normal,RSSSF
 2001-0225,Alianza Atlético,Alex Becerra,62,,normal,RSSSF
@@ -4295,8 +4295,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0228,Estudiantes de Medicina,César Charún,93,,normal,RSSSF
 2001-0228,Cienciano,Ernesto Zapata,33,,penalti,RSSSF
 2001-0229,Deportivo Wanka,Dante Chumpitaz,75,,normal,RSSSF
-2001-0230,Coopsol,Oscar Dertycia,16,,normal,RSSSF
-2001-0230,Coopsol,Amilton Prado,70,,normal,RSSSF
+2001-0230,Coopsol Trujillo,Oscar Dertycia,16,,normal,RSSSF
+2001-0230,Coopsol Trujillo,Amilton Prado,70,,normal,RSSSF
 2001-0230,Juan Aurich,Rodolfo Miñan,33,,normal,RSSSF
 2001-0230,Juan Aurich,Angel Villalta,88,,normal,RSSSF
 2001-0231,Estudiantes de Medicina,Germán Carty,66,,normal,RSSSF
@@ -4343,8 +4343,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0245,Alianza Atlético,Alex Becerra,38,,normal,RSSSF
 2001-0246,Alianza Lima,Henry Quinteros,41,,normal,RSSSF
 2001-0246,Alianza Lima,Edú Esidio,91,,normal,RSSSF
-2001-0246,Coopsol,Oscar Dertycia,55,,normal,RSSSF
-2001-0246,Coopsol,Oscar Dertycia,90,,normal,RSSSF
+2001-0246,Coopsol Trujillo,Oscar Dertycia,55,,normal,RSSSF
+2001-0246,Coopsol Trujillo,Oscar Dertycia,90,,normal,RSSSF
 2001-0247,Juan Aurich,José Guevara,97,,penalti,RSSSF
 2001-0247,Universitario,José del Solar,45,,normal,RSSSF
 2001-0248,Universitario,Abel Lobatón,54,,normal,RSSSF
@@ -4353,9 +4353,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0248,Universitario,Paolo Maldonado,91,,normal,RSSSF
 2001-0248,Cienciano,Pedro Prado,46,,normal,RSSSF
 2001-0249,Sporting Cristal,Luis Bonnet,83,,normal,RSSSF
-2001-0250,Coopsol,Juan Saavedra,10,,normal,RSSSF
-2001-0250,Coopsol,Amilton Prado,45,,normal,RSSSF
-2001-0250,Coopsol,Rodrigo Saraz,67,,normal,RSSSF
+2001-0250,Coopsol Trujillo,Juan Saavedra,10,,normal,RSSSF
+2001-0250,Coopsol Trujillo,Amilton Prado,45,,normal,RSSSF
+2001-0250,Coopsol Trujillo,Rodrigo Saraz,67,,normal,RSSSF
 2001-0250,Estudiantes de Medicina,Paul Cominges,39,,normal,RSSSF
 2001-0250,Estudiantes de Medicina,Paul Cominges,70,,normal,RSSSF
 2001-0250,Estudiantes de Medicina,Carlos Barrionuevo,50,,normal,RSSSF
@@ -4404,10 +4404,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0263,Unión Minas,David Chévez,65,,normal,RSSSF
 2001-0263,Unión Minas,David Chévez,80,,normal,RSSSF
 2001-0264,Deportivo Wanka,Jorge Ramírez,91,,penalti,RSSSF
-2001-0264,Coopsol,Manuel Ugaz,68,,normal,RSSSF
-2001-0264,Coopsol,Manuel López,72,,normal,RSSSF
-2001-0264,Coopsol,Rodrigo Saraz,76,,normal,RSSSF
-2001-0264,Coopsol,Juan Saavedra,84,,normal,RSSSF
+2001-0264,Coopsol Trujillo,Manuel Ugaz,68,,normal,RSSSF
+2001-0264,Coopsol Trujillo,Manuel López,72,,normal,RSSSF
+2001-0264,Coopsol Trujillo,Rodrigo Saraz,76,,normal,RSSSF
+2001-0264,Coopsol Trujillo,Juan Saavedra,84,,normal,RSSSF
 2001-0265,Juan Aurich,Rodolfo Miñán,10,,normal,RSSSF
 2001-0265,Cienciano,Carlos Cumapa,35,,normal,RSSSF
 2001-0266,Cienciano,Ernesto Zapata,18,,normal,RSSSF
@@ -4417,7 +4417,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0267,Cienciano,Carlos Cumapa,29,,normal,RSSSF
 2001-0267,Cienciano,Ernesto Zapata,35,,penalti,RSSSF
 2001-0268,Cienciano,Ramon Rodriguez 83 penalties:,,,normal,RSSSF
-2002-0001,Coopsol,Oscar Dertycia,92,,normal,RSSSF
+2002-0001,Coopsol Trujillo,Oscar Dertycia,92,,normal,RSSSF
 2002-0002,Coronel Bolognesi,Pedro Prado,42,,normal,RSSSF
 2002-0002,Coronel Bolognesi,Jeanpierre Moreno,57,,normal,RSSSF
 2002-0002,Coronel Bolognesi,Miguel Mosto,77,,normal,RSSSF
@@ -4437,7 +4437,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0006,Universitario,Martín Vilallonga,88,,penalti,RSSSF
 2002-0006,Universitario,José del Solar,92,,normal,RSSSF
 2002-0007,Sporting Cristal,Flavio Maestri,36,,normal,RSSSF
-2002-0008,Coopsol,Pedro Ascoy,17,,normal,RSSSF
+2002-0008,Coopsol Trujillo,Pedro Ascoy,17,,normal,RSSSF
 2002-0008,Juan Aurich,Diego Corman,47,,normal,RSSSF
 2002-0009,Sport Boys,Antonio Serrano,9,,normal,RSSSF
 2002-0009,Sport Boys,Antonio Serrano,54,,normal,RSSSF
@@ -4481,8 +4481,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0024,Cienciano,Rómulo Fernández,58,,normal,RSSSF
 2002-0024,Cienciano,Rómulo Fernández,88,,normal,RSSSF
 2002-0024,Cienciano,Alessandro Morán,66,,normal,RSSSF
-2002-0024,Coopsol,Rodrigo Saraz,10,,normal,RSSSF
-2002-0024,Coopsol,Pedro Ascoy,92,,normal,RSSSF
+2002-0024,Coopsol Trujillo,Rodrigo Saraz,10,,normal,RSSSF
+2002-0024,Coopsol Trujillo,Pedro Ascoy,92,,normal,RSSSF
 2002-0026,Alianza Atlético,Sergio Ibarra,52,,normal,RSSSF
 2002-0027,Alianza Lima,Waldir Sáenz,28,,normal,RSSSF
 2002-0027,Alianza Lima,Roberto Holsen,37,,normal,RSSSF
@@ -4502,7 +4502,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0032,Estudiantes de Medicina,Javier Toledo,68,,normal,RSSSF
 2002-0033,Universitario,Martín Vilallonga,1,,penalti,RSSSF
 2002-0033,Universitario,Johan Sotil,38,,normal,RSSSF
-2002-0033,Coopsol,Oscar Dertycia,45,,normal,RSSSF
+2002-0033,Coopsol Trujillo,Oscar Dertycia,45,,normal,RSSSF
 2002-0034,Deportivo Wanka,Sandro Cavero,85,,normal,RSSSF
 2002-0035,Melgar,Marco Valencia,87,,normal,RSSSF
 2002-0036,Juan Aurich,Carlos Flores,66,,penalti,RSSSF
@@ -4514,12 +4514,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0037,Sport Boys,Antonio Serrano,60,,normal,RSSSF
 2002-0037,Cienciano,Julio García,19,,normal,RSSSF
 2002-0037,Cienciano,Miguel Ortega,31,,normal,RSSSF
-2002-0038,Coopsol,Oscar Dertycia,16,,normal,RSSSF
-2002-0038,Coopsol,Oscar Dertycia,57,,normal,RSSSF
-2002-0038,Coopsol,Walter Soto,23,,normal,RSSSF
-2002-0038,Coopsol,Rodrigo Saraz,54,,normal,RSSSF
-2002-0038,Coopsol,Dagoberto Goyzueta,83,,normal,RSSSF
-2002-0038,Coopsol,Pedro Ascoy,90,,normal,RSSSF
+2002-0038,Coopsol Trujillo,Oscar Dertycia,16,,normal,RSSSF
+2002-0038,Coopsol Trujillo,Oscar Dertycia,57,,normal,RSSSF
+2002-0038,Coopsol Trujillo,Walter Soto,23,,normal,RSSSF
+2002-0038,Coopsol Trujillo,Rodrigo Saraz,54,,normal,RSSSF
+2002-0038,Coopsol Trujillo,Dagoberto Goyzueta,83,,normal,RSSSF
+2002-0038,Coopsol Trujillo,Pedro Ascoy,90,,normal,RSSSF
 2002-0040,Alianza Lima,José Soto,5,,normal,RSSSF
 2002-0040,Alianza Lima,Waldir Sáenz,27,,normal,RSSSF
 2002-0040,Alianza Lima,Waldir Sáenz,40,,normal,RSSSF
@@ -4556,7 +4556,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0051,Alianza Lima,Roberto Holsen,46,,normal,RSSSF
 2002-0051,Alianza Lima,José Soto,79,,normal,RSSSF
 2002-0051,Estudiantes de Medicina,Pedro Miranda,76,,normal,RSSSF
-2002-0052,Coopsol,Oscar Dertycia,82,,penalti,RSSSF
+2002-0052,Coopsol Trujillo,Oscar Dertycia,82,,penalti,RSSSF
 2002-0052,Sport Boys,Alfredo Carmona,61,,normal,RSSSF
 2002-0053,Deportivo Wanka,Bica,74,,penalti,RSSSF
 2002-0053,Sporting Cristal,Maestri,53,,penalti,RSSSF
@@ -4583,14 +4583,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0060,Alianza Atlético,Francisco Hernández,39,,normal,RSSSF
 2002-0060,Alianza Atlético,Martín Vásquez,53,,normal,RSSSF
 2002-0060,Alianza Atlético,Juan Arango,83,,normal,RSSSF
-2002-0060,Coopsol,Pedro Ascoy,25,,normal,RSSSF
-2002-0060,Coopsol,Miguel Huertas,68,,normal,RSSSF
+2002-0060,Coopsol Trujillo,Pedro Ascoy,25,,normal,RSSSF
+2002-0060,Coopsol Trujillo,Miguel Huertas,68,,normal,RSSSF
 2002-0061,Estudiantes de Medicina,Christian Salvatierra,1,,normal,RSSSF
 2002-0061,Estudiantes de Medicina,Manuel López,52,,normal,RSSSF
 2002-0061,Sport Boys,Antonio Serrano,,,normal,RSSSF
 2002-0061,Sport Boys,José Chacón,,,normal,RSSSF
-2002-0062,Coopsol,David Díaz,23,,normal,RSSSF
-2002-0062,Coopsol,Pedro Ascoy,45,,normal,RSSSF
+2002-0062,Coopsol Trujillo,David Díaz,23,,normal,RSSSF
+2002-0062,Coopsol Trujillo,Pedro Ascoy,45,,normal,RSSSF
 2002-0062,Coronel Bolognesi,Chiquinho,,,normal,RSSSF
 2002-0063,Alianza Atlético,Ronald Martínez,14,,normal,RSSSF
 2002-0064,Sporting Cristal,David Soria,91,,penalti,RSSSF
@@ -4601,7 +4601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0066,Cienciano,Ernesto Zapata,71,,normal,RSSSF
 2002-0066,Cienciano,Gerardo Fernández,77,,normal,RSSSF
 2002-0067,Universitario,Carlos Orejuela,87,,normal,RSSSF
-2002-0068,Coopsol,Pedro Ascoy,55,,normal,RSSSF
+2002-0068,Coopsol Trujillo,Pedro Ascoy,55,,normal,RSSSF
 2002-0068,Alianza Lima,Roberto Farfán,81,,normal,RSSSF
 2002-0068,Alianza Lima,Henry Quinteros,89,,normal,RSSSF
 2002-0069,Alianza Atlético,Rómulo Fernández,28,,normal,RSSSF
@@ -4629,7 +4629,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0076,Alianza Lima,Luis Hernández,93,,normal,RSSSF
 2002-0076,Cienciano,Héctor Hernández,63,,normal,RSSSF
 2002-0077,Juan Aurich,Oswaldo Carrión,81,,normal,RSSSF
-2002-0077,Coopsol,Miguel Huertas,4,,normal,RSSSF
+2002-0077,Coopsol Trujillo,Miguel Huertas,4,,normal,RSSSF
 2002-0078,Deportivo Wanka,Bica,7,,normal,RSSSF
 2002-0078,Deportivo Wanka,Bica,16,,normal,RSSSF
 2002-0078,Deportivo Wanka,Sandro Cavero,85,,normal,RSSSF
@@ -4645,7 +4645,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0081,Alianza Atlético,Jorge Araujo,43,,normal,RSSSF
 2002-0082,Sporting Cristal,Julinho,80,,normal,RSSSF
 2002-0082,Sporting Cristal,Julinho,95,,normal,RSSSF
-2002-0082,Coopsol,Oscar Dertycia,52,,normal,RSSSF
+2002-0082,Coopsol Trujillo,Oscar Dertycia,52,,normal,RSSSF
 2002-0083,Melgar,Luis Artime,55,,normal,RSSSF
 2002-0083,Melgar,Dante Chumpitaz,83,,normal,RSSSF
 2002-0083,Alianza Lima,Roberto Farfán,24,,normal,RSSSF
@@ -4681,7 +4681,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0094,Melgar,Luis Artime,53,,normal,RSSSF
 2002-0094,Melgar,Luis Bello,63,,normal,RSSSF
 2002-0094,Melgar,Luis Bello,82,,normal,RSSSF
-2002-0094,Coopsol,Sandro Gamarra,64,,normal,RSSSF
+2002-0094,Coopsol Trujillo,Sandro Gamarra,64,,normal,RSSSF
 2002-0095,Cienciano,Ernesto Zapata,32,,normal,RSSSF
 2002-0096,Universitario,José Del Solar,48,,normal,RSSSF
 2002-0097,Coronel Bolognesi,Pedro Prado,50,,normal,RSSSF
@@ -4736,16 +4736,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0112,Universitario,Martín Vilallonga,64,,penalti,RSSSF
 2002-0113,Alianza Lima,Amilton Prado,46,,normal,RSSSF
 2002-0113,Alianza Lima,Wilmer Aguirre,68,,normal,RSSSF
-2002-0114,Coopsol,Oscar Dertycia,17,,normal,RSSSF
-2002-0114,Coopsol,Pedro Ascoy,29,,normal,RSSSF
-2002-0114,Coopsol,David Díaz,85,,normal,RSSSF
+2002-0114,Coopsol Trujillo,Oscar Dertycia,17,,normal,RSSSF
+2002-0114,Coopsol Trujillo,Pedro Ascoy,29,,normal,RSSSF
+2002-0114,Coopsol Trujillo,David Díaz,85,,normal,RSSSF
 2002-0115,Sporting Cristal,Roberto Palacios,32,,normal,RSSSF
 2002-0115,Sporting Cristal,Luis Bonnet,78,,normal,RSSSF
 2002-0115,Deportivo Wanka,Víctor Larrahondo,36,,normal,RSSSF
 2002-0116,Sport Boys,Miguel Molina,37,,normal,RSSSF
-2002-0116,Coopsol,Lino Morán,15,,normal,RSSSF
-2002-0116,Coopsol,Pedro Ascoy,34,,normal,RSSSF
-2002-0116,Coopsol,Pedro Ascoy,55,,normal,RSSSF
+2002-0116,Coopsol Trujillo,Lino Morán,15,,normal,RSSSF
+2002-0116,Coopsol Trujillo,Pedro Ascoy,34,,normal,RSSSF
+2002-0116,Coopsol Trujillo,Pedro Ascoy,55,,normal,RSSSF
 2002-0117,Juan Aurich,Renato Brasilia,28,,normal,RSSSF
 2002-0117,Juan Aurich,José Guevara,45,,normal,RSSSF
 2002-0117,Juan Aurich,Darío Muchotrigo,79,,normal,RSSSF
@@ -4786,8 +4786,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0128,Juan Aurich,Aldo Mora,17,,normal,RSSSF
 2002-0128,Sporting Cristal,Renzo Sheput,57,,normal,RSSSF
 2002-0129,Coronel Bolognesi,Walter Reyes,42,,normal,RSSSF
-2002-0129,Coopsol,Lino Morán,33,,normal,RSSSF
-2002-0129,Coopsol,Miguel Huertas,51,,normal,RSSSF
+2002-0129,Coopsol Trujillo,Lino Morán,33,,normal,RSSSF
+2002-0129,Coopsol Trujillo,Miguel Huertas,51,,normal,RSSSF
 2002-0132,Cienciano,Ernesto Zapata,53,,normal,RSSSF
 2002-0132,Cienciano,César Charún,65,,normal,RSSSF
 2002-0132,Deportivo Wanka,Bica,5,,normal,RSSSF
@@ -4807,7 +4807,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0139,Alianza Lima,Aldo Olcese,37,,normal,RSSSF
 2002-0139,Alianza Lima,Ernesto Arakaki,47,,normal,RSSSF
 2002-0139,Alianza Lima,Roberto Farfán,61,,normal,RSSSF
-2002-0139,Coopsol,Pedro Ascoy,13,,normal,RSSSF
+2002-0139,Coopsol Trujillo,Pedro Ascoy,13,,normal,RSSSF
 2002-0140,Estudiantes de Medicina,Gabriel Viguetti,30,,normal,RSSSF
 2002-0140,Estudiantes de Medicina,Juan Flores,90,,penalti,RSSSF
 2002-0141,Sporting Cristal,Angel Villalta,2,,normal,RSSSF
@@ -4824,7 +4824,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0144,Alianza Lima,Carlos Barrionuevo,8,,normal,RSSSF
 2002-0145,Melgar,Alexis Aguirre,12,,normal,RSSSF
 2002-0145,Coronel Bolognesi,Pedro Prado,79,,normal,RSSSF
-2002-0146,Coopsol,Oscar Dertycia,91,,normal,RSSSF
+2002-0146,Coopsol Trujillo,Oscar Dertycia,91,,normal,RSSSF
 2002-0147,Sporting Cristal,Luis Bonnet,11,,normal,RSSSF
 2002-0147,Sporting Cristal,Luis Bonnet,76,,normal,RSSSF
 2002-0147,Sporting Cristal,Flavio Maestri,37,,normal,RSSSF
@@ -4851,7 +4851,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0155,Alianza Lima,Henry Quinteros,86,,normal,RSSSF
 2002-0156,Alianza Atlético,Pedro García,80,,normal,RSSSF
 2002-0157,Cienciano,Ernesto Zapata,38,,normal,RSSSF
-2002-0157,Coopsol,Rodrigo Saraz,28,,normal,RSSSF
+2002-0157,Coopsol Trujillo,Rodrigo Saraz,28,,normal,RSSSF
 2002-0158,Deportivo Wanka,Edilberto Salazar,37,,normal,RSSSF
 2002-0160,Sport Boys,Antonio Serrano,35,,normal,RSSSF
 2002-0160,Sport Boys,Antonio Serrano,43,,normal,RSSSF
@@ -4866,7 +4866,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0162,Universitario,Johan Sotil,90,,normal,RSSSF
 2002-0163,Estudiantes de Medicina,Germán Muñoz,35,,penalti,RSSSF
 2002-0163,Sporting Cristal,Luis Bonnet,7,,penalti,RSSSF
-2002-0164,Coopsol,Rodrigo Saraz,53,,penalti,RSSSF
+2002-0164,Coopsol Trujillo,Rodrigo Saraz,53,,penalti,RSSSF
 2002-0164,Melgar,Luis Artime,20,,normal,RSSSF
 2002-0165,Sporting Cristal,Luis Bonnet,5,,normal,RSSSF
 2002-0165,Sporting Cristal,Luis Bonnet,12,,normal,RSSSF
@@ -4919,7 +4919,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0181,Estudiantes de Medicina,Milton Marquillo,54,,normal,RSSSF
 2002-0181,Estudiantes de Medicina,Milton Marquillo,68,,normal,RSSSF
 2002-0181,Estudiantes de Medicina,Christian Salvatierra,80,,normal,RSSSF
-2002-0181,Coopsol,Rodrigo Saraz,77,,penalti,RSSSF
+2002-0181,Coopsol Trujillo,Rodrigo Saraz,77,,penalti,RSSSF
 2002-0182,Juan Aurich,Antonio Meza Cuadra,7,,normal,RSSSF
 2002-0182,Juan Aurich,Juan Gutiérrez,66,,normal,RSSSF
 2002-0182,Cienciano,César Charún,62,,normal,RSSSF
@@ -4932,7 +4932,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0185,Cienciano,Ramón Rodríguez,25,,normal,RSSSF
 2002-0185,Universitario,Edú Esidio,6,,normal,RSSSF
 2002-0185,Universitario,Hernán Rengifo,69,,normal,RSSSF
-2002-0187,Coopsol,Pedro Ascoy,83,,normal,RSSSF
+2002-0187,Coopsol Trujillo,Pedro Ascoy,83,,normal,RSSSF
 2002-0189,Alianza Atlético,Juan Arango,72,,normal,RSSSF
 2002-0189,Alianza Atlético,Sergio Ibarra,77,,normal,RSSSF
 2002-0190,Coronel Bolognesi,Miguel Mosto,25,,normal,RSSSF
@@ -4996,7 +4996,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0212,Juan Aurich,Antonio Meza Cuadra,30,,normal,RSSSF
 2002-0212,Juan Aurich,Antonio Meza Cuadra,87,,normal,RSSSF
 2002-0212,Juan Aurich,César Sánchez,81,,normal,RSSSF
-2002-0212,Coopsol,Rodrigo Saraz,59,,normal,RSSSF
+2002-0212,Coopsol Trujillo,Rodrigo Saraz,59,,normal,RSSSF
 2002-0213,Sporting Cristal,Julinho,50,,normal,RSSSF
 2002-0213,Sporting Cristal,David Soria,78,,normal,RSSSF
 2002-0214,Sport Boys,Paolo de la Haza,48,,normal,RSSSF
@@ -5024,8 +5024,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0222,Estudiantes de Medicina,Milton Marquillo,59,,normal,RSSSF
 2002-0222,Estudiantes de Medicina,Javier Toledo,84,,normal,RSSSF
 2002-0222,Juan Aurich,Antonio Meza Cuadra,69,,normal,RSSSF
-2002-0223,Coopsol,Pedro Ascoy,22,,normal,RSSSF
-2002-0223,Coopsol,Miguel Huertas,43,,normal,RSSSF
+2002-0223,Coopsol Trujillo,Pedro Ascoy,22,,normal,RSSSF
+2002-0223,Coopsol Trujillo,Miguel Huertas,43,,normal,RSSSF
 2002-0223,Cienciano,Germán Carty,75,,normal,RSSSF
 2002-0223,Cienciano,Jean Ferrari,85,,normal,RSSSF
 2002-0224,Alianza Lima,Luis Romero,10,,normal,RSSSF
@@ -5069,7 +5069,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0234,Alianza Lima,Aldo Olcese,17,,normal,RSSSF
 2002-0234,Alianza Lima,Henry Quinteros,46,,normal,RSSSF
 2002-0234,Alianza Lima,Roberto Holsen,67,,normal,RSSSF
-2002-0235,Coopsol,David Chévez,35,,normal,RSSSF
+2002-0235,Coopsol Trujillo,David Chévez,35,,normal,RSSSF
 2002-0235,Universitario,Paul Cominges,83,,normal,RSSSF
 2002-0236,Estudiantes de Medicina,Renzo Gonzáles,26,,penalti,RSSSF
 2002-0236,Estudiantes de Medicina,Gabriel Vigetti,53,,normal,RSSSF
@@ -5089,8 +5089,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0242,Deportivo Wanka,Bica,46,,normal,RSSSF
 2002-0242,Deportivo Wanka,Bica,71,,normal,RSSSF
 2002-0242,Deportivo Wanka,Edilberto Salazar,67,,normal,RSSSF
-2002-0242,Coopsol,Rodrigo Saraz,80,,normal,RSSSF
-2002-0242,Coopsol,Wilmer Ricardi,87,,normal,RSSSF
+2002-0242,Coopsol Trujillo,Rodrigo Saraz,80,,normal,RSSSF
+2002-0242,Coopsol Trujillo,Wilmer Ricardi,87,,normal,RSSSF
 2002-0243,Melgar,Luis Artime,26,,normal,RSSSF
 2002-0243,Melgar,Gabriel Varillas,92,,normal,RSSSF
 2002-0243,Sporting Cristal,Jorge Soto,25,,normal,RSSSF
@@ -5103,8 +5103,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0246,Universitario,Juan Cominges,6,,normal,RSSSF
 2002-0246,Universitario,Santiago Acasiete,68,,normal,RSSSF
 2002-0246,Universitario,Paolo Maldonado,85,,normal,RSSSF
-2002-0247,Coopsol,Vicente Mesías,20,,normal,RSSSF
-2002-0247,Coopsol,Rodrigo Saraz,75,,normal,RSSSF
+2002-0247,Coopsol Trujillo,Vicente Mesías,20,,normal,RSSSF
+2002-0247,Coopsol Trujillo,Rodrigo Saraz,75,,normal,RSSSF
 2002-0247,Estudiantes de Medicina,Adrián Maldonado,60,,normal,RSSSF
 2002-0247,Estudiantes de Medicina,Adrián Maldonado,73,,normal,RSSSF
 2002-0247,Estudiantes de Medicina,Jorge Huamán,69,,normal,RSSSF
@@ -5113,7 +5113,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0248,Alianza Lima,Roberto Holsen,53,,normal,RSSSF
 2002-0249,Sport Boys,Rafael Villanueva,36,,normal,RSSSF
 2002-0249,Sport Boys,Rafael Villanueva,59,,normal,RSSSF
-2002-0249,Coopsol,Rodrigo Saraz,23,,normal,RSSSF
+2002-0249,Coopsol Trujillo,Rodrigo Saraz,23,,normal,RSSSF
 2002-0250,Juan Aurich,Marco Salinas,13,,penalti,RSSSF
 2002-0250,Juan Aurich,Antonio Meza Cuadra,29,,normal,RSSSF
 2002-0250,Juan Aurich,Oswaldo Carrión,79,,normal,RSSSF
@@ -5139,8 +5139,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0257,Melgar,Julio Rivera,31,,normal,RSSSF
 2002-0257,Melgar,Mauricio Martínez,46,,normal,RSSSF
 2002-0257,Cienciano,Germán Carty,5,,normal,RSSSF
-2002-0258,Coopsol,Rodrigo Saraz,13,,normal,RSSSF
-2002-0258,Coopsol,José Fernández,80,,normal,RSSSF
+2002-0258,Coopsol Trujillo,Rodrigo Saraz,13,,normal,RSSSF
+2002-0258,Coopsol Trujillo,José Fernández,80,,normal,RSSSF
 2002-0258,Alianza Atlético,Pedro García,3,,normal,RSSSF
 2002-0258,Alianza Atlético,Pedro García,28,,normal,RSSSF
 2002-0258,Alianza Atlético,Pedro García,65,,normal,RSSSF
@@ -5169,7 +5169,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0265,Universitario,Michael Guevara,85,,normal,RSSSF
 2002-0265,Melgar,Luis Fabián Artime,60,,normal,RSSSF
 2002-0265,Melgar,Luis Fabián Artime,80,,normal,RSSSF
-2002-0266,Coopsol,Oscar Dertycia,4,,normal,RSSSF
+2002-0266,Coopsol Trujillo,Oscar Dertycia,4,,normal,RSSSF
 2003-0001,Sporting Cristal,Donizete Amorim,13,,normal,RSSSF
 2003-0001,Sporting Cristal,Flavio Maestri,92,,penalti,RSSSF
 2003-0002,Universitario,Jorge Artigas,15,,normal,RSSSF

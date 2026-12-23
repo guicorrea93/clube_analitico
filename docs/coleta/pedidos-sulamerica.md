@@ -2658,3 +2658,43 @@ ven-1.
    vírgula); os `nomes_fonte` das copas nacionais (chi, col, ecu, ven).
 8. **Próximo:** a identidade de clubes sinalizada nos recados (item 4 da lista de pendências de 23/12), depois os achados
    da revisão (ARG3-001 a 020, os trabalhos grandes e a 3ª fonte).
+
+## Recado — pendências: identidade de clubes e os achados da arg-3 — 23/12/2026
+
+1. **O que foi feito** (pedido do Guilherme, 23/12, decisões aprovadas no mesmo dia):
+   - **Chile:** o General Velásquez é de San Vicente de Tagua Tagua (O'Higgins), não de Puchuncaví (chi-copa, chi-2,
+     chi-3); o General Velásquez de Puchuncaví (amador, Copa Chile 2010) fica à parte: 4 jogos de 2010 da chi-copa.
+   - **Paraguai:** na par-copa, 5 jogos (2018-2022) voltam ao General Caballero de Campo Grande e o de 2023 ao General
+     Caballero JLM; o de Campo Grande passa a Luque (Central) na par-copa e na par-3; datas de 14/07/2022 consertadas.
+   - **Peru:** Cultural Santa Rosa = Los Chankas (a per-2 de 2021 tinha o clube duas vezes); Alianza Unicachi (Puno) e ADA
+     Jaén, cada um um clube só; Coopsol em três clubes: Coopsol Trujillo (1ª divisão 2001-2002, com o Deportivo UPAO),
+     Sport Coopsol (Lima, 2ª divisão 2000-2003, campeão de 2003) e Deportivo Coopsol (Lima, com o Deportivo Aviación,
+     campeão de 2000). Telefunken 20 separado (venda de vaga).
+   - **arg-3:** os 25 achados da revisão (ARG3-001 a ARG3-025): 2004/05 com a classificação total (21 clubes), os 29
+     rebaixados que faltavam, vices e ordem quando o título sai do Reducido, o campeão de 1924 (Leandro N. Alem (1924)),
+     o de 1920 (Dock Sud), Villa Acassuso = Sportivo Acassuso, 2014 sem campeão (D-153), 2019/20 sem campeão e o Torneo
+     Transición 2020 à parte (D-154), datas, W.O. e jogos abandonados, jogos que faltavam, grupos, gols-lixo, estádio na
+     coluna própria (2014-2025), vices de 71 edições antigas pela Wikipédia, 3 artilheiros, ordem das fases.
+   - **Colômbia e Argentina:** Depor FC = Atlético FC (D-65 d), vices da col-2 (D-57 a, D-48) e Morón x Ferro (D-26) já
+     estavam decididos e aplicados desde 04/12: só os textos foram atualizados.
+2. **Commit:** o deste recado (`Pendências da América do Sul: identidade de clubes e os achados da arg-3`).
+3. **Teste de carga:** OK nos dois testes nos 10 pacotes que mudaram (chi-copa, chi-2, chi-3, par-copa, par-3, per-1,
+   per-2, per-3, per-copa-bicentenario, arg-3), rodados pelos agentes e de novo por mim.
+4. **Pedidos ao banco/painel (agente 1):** recarregar `arg-3`, `chi-copa`, `par-copa`, `per-1` e `per-2` (já estão no
+   banco; mudam clubes, jogos e classificações) e regerar o painel delas. A `chi-2`, a `chi-3`, a `par-3`, a `per-3`
+   e a `per-copa-bicentenario` ainda esperam a primeira carga. Na per-2, o banco perde o Cultural Santa Rosa e o Deportivo
+   Aviación (juntados); "Coopsol" e "Deportivo UPAO" saem quando a per-1 nova entrar.
+5. **Decisões (23/12):** as de identidade acima; D-153 (arg-3 2014 sem campeão) e D-154 (2019/20 e Transición 2020); nos
+   achados que pediam decisão sem fonte, o conservador: vices antigos só pela Wikipédia (fonte única, com a fonte na
+   observação; 6 nomes fora do cadastro ficam só na observação), placares trocados só onde um único jogo fecha as duas
+   tabelas.
+6. **O que não deu:** ficam abertos os achados que pedem 3ª fonte (QU-005, CO-015, PE-017, CH-013, BOL1-013, VEN1-007,
+   ARG2-012, ECU2-005, EC-017, CH-007, CO-004) e os trabalhos grandes (CO-016, CO-020, CO-022, CH-028, ARG2-013): são a
+   próxima parte. Na arg-3: a tabela do Apertura de 2019/20 não é lida; a de 2007/08 sem artilheiro (RSSSF 29 x
+   Wikipédia 28); o "Nacional" da Amateurs de 1923-1926, que o clubes_arg2.py dá como outro clube, não está em nenhum
+   pacote.
+7. **Onde a revisão deve olhar primeiro:** a arg-3 inteira (o diff é grande: 2004/05, 2019/20 e 2020, os rebaixados e o
+   estádio de 2014-2025); os campeões da per-2 que mudaram de nome (2000 Deportivo Coopsol, 2003 Sport Coopsol); o leitor
+   comum (rsssf_sul.py), que lê "not continued" como "continued" e não lê título de grupo com data nem tabela com a
+   posição sem ponto (contornado na arg-3; pode afetar outras ligas).
+8. **Próximo:** os achados que pedem 3ª fonte e os trabalhos grandes (CO-016, CO-020, CO-022, CH-028, ARG2-013).

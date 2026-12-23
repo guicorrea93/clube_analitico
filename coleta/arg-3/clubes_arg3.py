@@ -42,6 +42,11 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     # campeões dos anos sem jogos (só a lista da RSSSF)
     "Tigre Juniors": ("Tigre", BA), "Sportivo Avellaneda": ("Avellaneda", BA), "Oriente del Sud": SEM,
     "Bristol (Argentina)": CABA, "Libertad (Argentina)": SEM,
+    # ARG3-004 (23/12/2026): o campeão de 1924 (Asociación) não é o Leandro N. Alem de General Rodríguez, fundado em 1925
+    # (Wikipédia es do clube); a lista da es dá "Leandro N. Alem (M)", sem link: clube à parte, sem cidade até 2ª fonte
+    "Leandro N. Alem (1924)": SEM,
+    # ARG3-019: "Instituto Americano II" (1910) é o de Adrogué (a lista da Wikipédia es liga ao Instituto Americano de Adrogué)
+    "Instituto Americano (reservas)": ("Adrogué", BA),
 }
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); a primeira que casa vale
 REGRAS_3: list[tuple[str, str, int, int]] = [
@@ -52,12 +57,18 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"(a|club atletico argentino) de quilmes", "Argentino de Quilmes", 1900, _T),
     (r"(ca |club atletico )?estudiantes", "Estudiantes de Buenos Aires", 1986, _T),
     (r"central cordoba( r| ros| rosario)?", "Central Córdoba de Rosario", 1900, _T),
-    # campeões dos anos sem jogos: o Tigre Juniors é outro clube (a lista da RSSSF conta o título à parte do Tigre); o
-    # "Nacional FC" da Amateurs de 1922 é o "Nacional" da Intermedia da Amateurs de 1923-1926 (arg-2)
+    # campeões dos anos sem jogos: o Tigre Juniors é outro clube (a lista da RSSSF conta o título à parte do Tigre)
     (r"tigre juniors", "Tigre Juniors", 1900, 1930),
     (r"sportivo avellaneda", "Sportivo Avellaneda", 1900, 1930),
     (r"oriente del sud", "Oriente del Sud", 1900, 1930),
-    (r"nacional fc", "Nacional (Asociación Amateurs)", 1919, 1926),
+    # ARG3-019 (23/12/2026): o "Nacional FC" campeão da Amateurs de 1922 é o Nacional de Adrogué (a lista da Wikipédia es dá
+    # "Nacional (A)" com link para o Club Atlético Nacional (Adrogué); D-03: o nome de hoje)
+    (r"nacional fc", "Nacional de Adrogué", 1919, 1926),
+    # ARG3-005: "Villa Acassuso" (campeão da Amateurs de 1923) é o Sportivo Acassuso com o nome de época (Villa Acassuso
+    # Football Club, fundado em 1922, Sportivo Acassuso de 1925 em diante: Wikipédia es do Club Atlético Acassuso; D-29 a 3)
+    (r"villa acassuso", "Sportivo Acassuso", 1900, 1925),
+    # ARG3-004: o "Leandro N. Alem" campeão de 1924 não é o de General Rodríguez (fundado em 1925)
+    (r"l(eandro)? ?\.? ?n\.? alem", "Leandro N. Alem (1924)", 1900, 1924),
     (r"bristol", "Bristol (Argentina)", 1900, 1930),
     (r"libertad", "Libertad (Argentina)", 1900, 1930),
     # clubes que já estão na arg-1/arg-2 com outra grafia (as regras de lá valem só nos anos em que jogaram a 2ª divisão)

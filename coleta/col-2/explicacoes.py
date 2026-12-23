@@ -43,7 +43,8 @@ EXPLICACOES: dict[str, list[str]] = {
     "2002": ["Grupo Sul: a página da RSSSF tem 4 jogos por rodada para 10 clubes (falta um por rodada); a tabela dá 9 jogos ao "
              "Deportivo Pereira B (a página tem 8) e 8 ao El Cerrito (a página tem 9). Grupos Norte e Centro com rodadas "
              "incompletas pelo mesmo motivo. O vice da lista da RSSSF é o Deportes Tolima B (finalista); a Wikipédia dá a "
-             "Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica o da RSSSF."],
+             "Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica a Alianza Petrolera (D-57 a), "
+             "com o Tolima B na nota."],
     "2008": ["Copa Premier I, quadrangulares: diferença de 1 gol entre Leones FC (Deportivo Rionegro) e Valledupar FC num "
              "jogo da página da RSSSF."],
     "2011": [f"Apertura: diferença de gols em 3 linhas (Academia, Centauros x Unión Magdalena): {_TAB_WIKI} e da RSSSF "

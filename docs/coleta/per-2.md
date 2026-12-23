@@ -92,10 +92,10 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Lawn Tennis | RSSSF (peru97) |
 | 1998 | 11 | 57 (57) | 133 | 0 | 1 / 0 | Hijos de Yurimaguas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 12 | 132 (132) | 288 | 0 | 2 / 0 | América Cochahuayco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2000 | 14 | 157 (157) | 394 | 165 | 0 / 1 | Deportivo Aviación | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 14 | 157 (157) | 394 | 165 | 0 / 1 | Deportivo Coopsol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 18 | 241 (241) | 605 | 334 | 0 / 1 | Alcides Vigo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 16 | 240 (240) | 734 | 400 | 1 / 0 | Unión Huaral | RSSSF (peru02) |
-| 2003 | 13 | 156 (156) | 373 | 334 | 1 / 0 | Coopsol | RSSSF (peru03) |
+| 2003 | 13 | 156 (156) | 373 | 334 | 1 / 0 | Sport Coopsol | RSSSF (peru03) |
 | 2004 | 12 | 132 (132) | 359 | 341 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru04) |
 | 2005 | 12 | 132 (132) | 342 | 334 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru05) |
 | 2006 | 12 | 132 (132) | 319 | 319 | 2 / 0 | Deportivo Municipal | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -113,7 +113,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 | 2018 | 15 | 224 (224) | 739 | 0 | 1 / 0 | César Vallejo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 12 | 140 (140) | 424 | 0 | 0 / 1 | Cienciano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2020 | 10 | 48 (48) | 144 | 0 | 1 / 0 | Alianza Atlético | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2021 | 13 | 137 (137) | 416 | 0 | 0 / 3 | Atlético Grau | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2021 | 12 | 137 (137) | 416 | 0 | 0 / 3 | Atlético Grau | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 13 | 156 (156) | 434 | 0 | 3 / 0 | Cusco FC | RSSSF (peru2022) |
 | 2023 | 14 | 192 (192) | 531 | 0 | 1 / 0 | Comerciantes Unidos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 16 | 193 (193) | 539 | 0 | 4 / 2 | Alianza Universidad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -454,7 +454,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 ### 2003
 
-- decidido fora de campo — Alcides Vigo Coopsol (2003-06-07): not played, awarded 0-2
+- decidido fora de campo — Alcides Vigo Sport Coopsol (2003-06-07): not played, awarded 0-2
 - decidido fora de campo — América Cochahuayco Somos Aduanas (2003-06-07): not played, awarded 0-2
 
 ### 2004
@@ -492,8 +492,8 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 ### 2010
 
-- decidido fora de campo — Coopsol Tecnológico Suiza Campo Verde (2010-07-17): awarded 3-0, Campo Verde dns
-- decidido fora de campo — Coopsol Universidad San Marcos (2010-08-07): awarded 3-0; abandoned at 1-1
+- decidido fora de campo — Deportivo Coopsol Tecnológico Suiza Campo Verde (2010-07-17): awarded 3-0, Campo Verde dns
+- decidido fora de campo — Deportivo Coopsol Universidad San Marcos (2010-08-07): awarded 3-0; abandoned at 1-1
 
 ### 2011
 
@@ -507,7 +507,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Universidad San Marcos Atlético Torino (s/d): awarded 3-0, as Torino were suspended for financial reasons
 - decidido fora de campo — Atlético Torino Alianza Unicachi (s/d): awarded 0-3, as Torino were suspended for financial reasons
 - decidido fora de campo — Atlético Torino Sport Áncash (s/d): awarded 0-3, as Torino were suspended for financial reasons
-- decidido fora de campo — Atlético Torino Coopsol (s/d): awarded 0-3, as Torino were suspended for financial reasons
+- decidido fora de campo — Atlético Torino Deportivo Coopsol (s/d): awarded 0-3, as Torino were suspended for financial reasons
 - decidido fora de campo — Alianza Unicachi Universitario de América (s/d): awarded 0-3, as Unicachi did not meet deliver airplane tickets
 - decidido fora de campo — Hijos de Acosvinchos Atlético Torino (s/d): awarded 3-0, as Torino were suspended for financial reasons
 - decidido fora de campo — Coronel Bolognesi Alianza Unicachi (s/d): awarded 0-3, as Bolognesi were suspended for financial reasons
@@ -517,7 +517,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Alianza Unicachi Sport Áncash (s/d): awarded 3-0, as Ancash were suspended for financial reasons
 - decidido fora de campo — Sport Áncash Atlético Minero (s/d): awarded 0-3, as Ancash were suspended for financial reasons
 - decidido fora de campo — Universitario de América Hijos de Acosvinchos (s/d): awarded 3-0, as Acosvinchos were suspended for financial reasons
-- decidido fora de campo — Coopsol Sport Áncash (s/d): awarded 3-0, as Ancash were suspended for financial reasons
+- decidido fora de campo — Deportivo Coopsol Sport Áncash (s/d): awarded 3-0, as Ancash were suspended for financial reasons
 - decidido fora de campo — Hijos de Acosvinchos Universidad San Marcos (s/d): awarded 0-3, as Acosvinchos were suspended for financial reasons
 - decidido fora de campo — Hijos de Acosvinchos Atlético Torino (s/d): awarded 0-3, as Acosvinchos were suspended for financial reasons
 - decidido fora de campo — José Gálvez Sport Áncash (s/d): awarded 3-0, as Ancash were suspended for financial reasons
@@ -526,7 +526,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 - Os jogos do Hijos de Acosvinchos decididos fora de campo contam na tabela da RSSSF de outro jeito (os gols do W.O.). As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru2012:1180: Pacífico FC tabela [18, 10, 6, 2, 33, 14] jogos [15, 7, 6, 2, 24, 14] — a diferença vem de Hijos de Acosvinchos x Pacífico FC (2012-07-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2012:1180: Coopsol tabela [18, 11, 2, 5, 32, 17] jogos [15, 8, 2, 5, 23, 17] — a diferença vem de Hijos de Acosvinchos x Coopsol (2012-06-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — peru2012:1180: Deportivo Coopsol tabela [18, 11, 2, 5, 32, 17] jogos [15, 8, 2, 5, 23, 17] — a diferença vem de Hijos de Acosvinchos x Deportivo Coopsol (2012-06-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2012:1180: Los Caimanes tabela [18, 9, 6, 3, 29, 14] jogos [16, 7, 6, 3, 23, 14] — a diferença vem de Los Caimanes x Hijos de Acosvinchos (2012-07-22), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2012:1180: Sport Áncash tabela [18, 11, 2, 5, 39, 20] jogos [15, 8, 2, 5, 30, 20] — a diferença vem de Hijos de Acosvinchos x Sport Áncash (2012-06-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2012:1180: Alianza Universidad tabela [18, 9, 4, 5, 34, 19] jogos [16, 7, 4, 5, 28, 19] — a diferença vem de Hijos de Acosvinchos x Alianza Universidad (2012-07-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
@@ -534,8 +534,8 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - tabela publicada x jogos — peru2012:1180: Coronel Bolognesi tabela [18, 6, 1, 11, 19, 33] jogos [15, 3, 1, 11, 10, 33] — a diferença vem de Coronel Bolognesi x Hijos de Acosvinchos (2012-07-01), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2012:1180: Atlético Torino tabela [18, 7, 2, 9, 19, 24] jogos [16, 5, 2, 9, 13, 24] — a diferença vem de Hijos de Acosvinchos x Atlético Torino (2012-08-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2012:1180: Alianza Unicachi tabela [18, 4, 1, 13, 11, 36] jogos [8, 3, 1, 4, 8, 9] — a diferença vem de Alianza Unicachi x Hijos de Acosvinchos (2012-06-17), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru2012:1180: Hijos de Acosvinchos tabela [18, 0, 0, 18, 1, 51] jogos [4, 0, 0, 4, 1, 9] — a diferença vem de Hijos de Acosvinchos x Coopsol (2012-06-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- decidido fora de campo — Hijos de Acosvinchos Coopsol (2012-06-09): 0-3
+- tabela publicada x jogos — peru2012:1180: Hijos de Acosvinchos tabela [18, 0, 0, 18, 1, 51] jogos [4, 0, 0, 4, 1, 9] — a diferença vem de Hijos de Acosvinchos x Deportivo Coopsol (2012-06-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- decidido fora de campo — Hijos de Acosvinchos Deportivo Coopsol (2012-06-09): 0-3
 - decidido fora de campo — Alianza Unicachi Hijos de Acosvinchos (2012-06-17): 3-0
 - decidido fora de campo — Hijos de Acosvinchos Sport Áncash (2012-06-24): 0-3
 - decidido fora de campo — Coronel Bolognesi Hijos de Acosvinchos (2012-07-01): 3-0
@@ -548,10 +548,10 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Hijos de Acosvinchos Atlético Torino (2012-08-05): 0-3
 - decidido fora de campo — Atlético Minero Hijos de Acosvinchos (2012-08-29): 3-0
 - decidido fora de campo — Los Caimanes Alianza Unicachi (2012-08-29): 3-0
-- decidido fora de campo — Coopsol Hijos de Acosvinchos (2012-08-19): 3-0
+- decidido fora de campo — Deportivo Coopsol Hijos de Acosvinchos (2012-08-19): 3-0
 - decidido fora de campo — Alianza Unicachi Atlético Torino (2012-08-19): 0-3
 - decidido fora de campo — Hijos de Acosvinchos Alianza Unicachi (2012-08-26): both teams lost 3-0
-- decidido fora de campo — Alianza Unicachi Coopsol (2012-09-02): 0-3
+- decidido fora de campo — Alianza Unicachi Deportivo Coopsol (2012-09-02): 0-3
 - decidido fora de campo — Sport Áncash Hijos de Acosvinchos (2012-09-02): 3-0
 - decidido fora de campo — Alianza Unicachi Atlético Minero (2012-09-09): 0-3
 - decidido fora de campo — Hijos de Acosvinchos Coronel Bolognesi (2012-09-09): 0-3
@@ -566,12 +566,12 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Walter Ormeño Alianza Cristiana (2013-07-07): awarded 3-0
 - decidido fora de campo — Alianza Cristiana Alfonso Ugarte (2013-07-14): awarded 0-3
 - decidido fora de campo — Alianza Cristiana Atlético Minero (2013-07-21): awarded 0-3
-- decidido fora de campo — Coopsol Alianza Cristiana (2013-08-04): awarded 3-0
+- decidido fora de campo — Deportivo Coopsol Alianza Cristiana (2013-08-04): awarded 3-0
 - decidido fora de campo — Alianza Cristiana Sport Boys (2013-08-10): awarded 0-3
 - decidido fora de campo — Atlético Torino Alianza Cristiana (2013-08-19): awarded 3-0
 - decidido fora de campo — Sport Áncash Atlético Minero (2013-08-25): awarded 0-3
 - decidido fora de campo — Defensor San Alejandro Alianza Cristiana (2013-08-25): awarded 3-0
-- decidido fora de campo — Coopsol Sport Áncash (2013-09-01): awarded 3-0
+- decidido fora de campo — Deportivo Coopsol Sport Áncash (2013-09-01): awarded 3-0
 - decidido fora de campo — Alianza Cristiana Sportivo Huracán (2013-09-01): awarded 0-3
 - decidido fora de campo — Alianza Universidad Alianza Cristiana (2013-09-08): awarded 3-0
 - decidido fora de campo — Sport Áncash Sport Boys (2013-09-08): awarded 0-3
@@ -596,7 +596,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 ### 2015
 
 - decidido fora de campo — Carlos Mannucci Alianza Universidad (2015-08-09): awarded 0-3, match not played
-- decidido fora de campo — Coopsol San Simón (2015-09-06): awarded 3-0; San Simón suspended for financial reasons
+- decidido fora de campo — Deportivo Coopsol San Simón (2015-09-06): awarded 3-0; San Simón suspended for financial reasons
 - decidido fora de campo — San Simón Carlos Mannucci (2015-09-13): awarded 0-3, as San Simón suspended for financial reasons
 - decidido fora de campo — Sport Boys San Simón (2015-09-20): awarded 3-0, as San Simón suspended for financial reasons
 - decidido fora de campo — San Simón Los Caimanes (2015-09-27): awarded 0-3, as San Simón suspended for financial reasons
@@ -607,7 +607,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 ### 2016
 
-- decidido fora de campo — Cienciano Coopsol (2016-04-24): Awarded 0-3, Res-20-CJ-ADFPsd-2016
+- decidido fora de campo — Cienciano Deportivo Coopsol (2016-04-24): Awarded 0-3, Res-20-CJ-ADFPsd-2016
 - decidido fora de campo — Unión Huaral Unión Tarapoto (2016-04-24): Awarded 3-0, Res-19-CJ-ADFPsd-2016
 - decidido fora de campo — Willy Serrato Sport Victoria (2016-04-24): Awarded 0-3, Res-10-CJ-ADFPsd-2016
 - decidido fora de campo — Academia Cantolao Unión Tarapoto (2016-05-22): Awarded 3-0
@@ -621,9 +621,9 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Alianza Universidad Unión Tarapoto (2016-09-25): Awarded 3-0, Res-004-JD/ADFP-SD-2016
 - decidido fora de campo — Unión Tarapoto Cienciano (2016-10-02): Awarded 0-3, Res-004-JD/ADFP-SD-2016
 - decidido fora de campo — Carlos Mannucci Unión Tarapoto (2016-10-09): Awarded 3-0, Res-004-JD/ADFP-SD-2016
-- decidido fora de campo — Unión Tarapoto Coopsol (2016-10-16): Awarded 0-3, Res-004-JD/ADFP-SD-2016
+- decidido fora de campo — Unión Tarapoto Deportivo Coopsol (2016-10-16): Awarded 0-3, Res-004-JD/ADFP-SD-2016
 - decidido fora de campo — Atlético Torino Unión Tarapoto (2016-10-23): Awarded 3-0, Res-004-JD/ADFP-SD-2016
-- decidido fora de campo — Unión Tarapoto Cultural Santa Rosa (2016-10-30): Awarded 0-3, Res-004-JD/ADFP-SD-2016
+- decidido fora de campo — Unión Tarapoto Los Chankas (2016-10-30): Awarded 0-3, Res-004-JD/ADFP-SD-2016
 - decidido fora de campo — Sport Áncash Unión Tarapoto (2016-11-06): Awarded 3-0, Res-004-JD/ADFP-SD-2016
 - decidido fora de campo — Unión Tarapoto Sport Boys (2016-11-13): Awarded 0-3, Res-004-JD/ADFP-SD-2016
 - decidido fora de campo — Sport Victoria Unión Tarapoto (2016-11-21): Awarded 3-0, Res-004-JD/ADFP-SD-2016
@@ -635,14 +635,14 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - tabela publicada x jogos — peru2017:1246: César Vallejo tabela [28, 16, 9, 3, 76, 29] jogos [29, 16, 10, 3, 77, 30] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru2017:1246: Sport Boys tabela [28, 16, 9, 3, 54, 23] jogos [29, 16, 10, 3, 55, 24] — sobram 1 jogo(s) do clube na página
 - decidido fora de campo — Sport Victoria Los Caimanes (2017-11-04): awarded 0-3, Res-168-CJ-ADFP-SD 2017
-- não jogado — Alfredo Salinas Coopsol (2017-11-05): match not fixtured
+- não jogado — Alfredo Salinas Deportivo Coopsol (2017-11-05): match not fixtured
 
 ### 2018
 
 - decidido fora de campo — Los Caimanes Carlos Mannucci (2018-06-10): awarded 0-3, originally 2-1
 - decidido fora de campo — Alfredo Salinas César Vallejo (2018-06-17): awarded 0-3; originally 2-1
 - decidido fora de campo — Alfredo Salinas Carlos Mannucci (2018-08-12): awarded 0-3; abandoned at 2-1
-- decidido fora de campo — Coopsol Sport Loreto (2018-08-29): awarded 3-0, Sport Loreto forfeited
+- decidido fora de campo — Deportivo Coopsol Sport Loreto (2018-08-29): awarded 3-0, Sport Loreto forfeited
 - decidido fora de campo — Los Caimanes Willy Serrato (2018-09-09): awarded 3-0, Serrato Pacasmayo forfeited
 - decidido fora de campo — Alfredo Salinas Unión Huaral (2018-09-30): awarded 0-3, Res-101-CJ-FPF-2018
 
@@ -651,21 +651,21 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru2019:1353: Atlético Grau tabela [22, 13, 2, 7, 52, 30] jogos [24, 14, 2, 8, 57, 33] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — peru2019:1353: Santos FC (Peru) tabela [22, 12, 5, 5, 29, 21] jogos [24, 12, 5, 7, 29, 26] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — peru2019:1353: Coopsol tabela [22, 12, 3, 7, 39, 27] jogos [24, 14, 3, 7, 44, 27] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — peru2019:1353: Deportivo Coopsol tabela [22, 12, 3, 7, 39, 27] jogos [24, 14, 3, 7, 44, 27] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — peru2019:1353: Comerciantes Unidos tabela [22, 10, 3, 9, 32, 33] jogos [24, 11, 3, 10, 35, 38] — sobram 2 jogo(s) do clube na página
 - decidido fora de campo — Sport Victoria Alianza Atlético (2019-08-11): see Note 1][Awarded 0-3, see Note 2
 - decidido fora de campo — Alianza Atlético Santos FC (Peru) (2019-07-28): Awarded 3-0, originally 0-1
 - decidido fora de campo — Sport Victoria Comerciantes Unidos (2019-08-18): Awarded 0-3, see Note 2
-- decidido fora de campo — Coopsol Unión Huaral (2019-08-25): Awarded 3-0, originally 0-0
+- decidido fora de campo — Deportivo Coopsol Unión Huaral (2019-08-25): Awarded 3-0, originally 0-0
 - decidido fora de campo — Atlético Grau Sport Victoria (2019-08-25): Awarded 3-0, see Note 2
 - decidido fora de campo — Alianza Atlético Sport Victoria (2019-09-01): Awarded 3-0, see Note 2
 - decidido fora de campo — Sport Victoria Juan Aurich (2019-09-08): Awarded 0-3, see Note 2
 - decidido fora de campo — Los Caimanes Sport Victoria (2019-09-15): Awarded 3-0, see Note 2
 - decidido fora de campo — Sport Victoria Santos FC (Peru) (2019-09-22): Awarded 0-3, see Note 2
 - decidido fora de campo — Sport Victoria Unión Huaral (2019-09-29): Awarded 0-3, see Note 2
-- decidido fora de campo — Coopsol Sport Victoria (2019-10-06): Awarded 3-0, see Note 2
+- decidido fora de campo — Deportivo Coopsol Sport Victoria (2019-10-06): Awarded 3-0, see Note 2
 - decidido fora de campo — Sport Victoria Cienciano (2019-10-13): Awarded 0-3, see Note 2
-- decidido fora de campo — Cultural Santa Rosa Sport Victoria (2019-10-21): Awarded 3-0, see Note 2
+- decidido fora de campo — Los Chankas Sport Victoria (2019-10-21): Awarded 3-0, see Note 2
 - decidido fora de campo — Sport Victoria Sport Loreto (2019-10-27): Awarded 0-3, see Note 2
 - decidido fora de campo — Comerciantes Unidos Sport Victoria (2019-11-03): Awarded 3-0, see Note 2
 - decidido fora de campo — Sport Victoria Atlético Grau (2019-11-10): Awarded 0-3, see Note 2
@@ -679,14 +679,13 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru2021:971: Deportivo Llacuabamba tabela [11, 4, 4, 3, 22, 22] jogos [11, 4, 4, 3, 21, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru2021:1121: Atlético Grau tabela [11, 5, 3, 3, 21, 14] jogos [12, 6, 3, 3, 23, 15] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — peru2021:1121: Los Chankas tabela [11, 5, 3, 3, 18, 11] jogos [8, 5, 2, 1, 16, 7] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — peru2021:1121: Sport Chavelines tabela [11, 4, 4, 3, 21, 18] jogos [12, 4, 4, 4, 22, 20] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru2021:1275: Sport Chavelines tabela [22, 11, 6, 5, 49, 34] jogos [24, 11, 6, 7, 51, 38] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — peru2021:1275: Atlético Grau tabela [22, 11, 6, 5, 39, 24] jogos [23, 12, 6, 5, 41, 25] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru2021:1275: Unión Comercio tabela [22, 10, 7, 5, 38, 24] jogos [24, 11, 8, 5, 40, 25] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — peru2021:1275: Carlos Stein tabela [22, 9, 7, 6, 31, 25] jogos [25, 11, 8, 6, 35, 27] — sobram 3 jogo(s) do clube na página
 - tabela publicada x jogos — peru2021:1275: Deportivo Llacuabamba tabela [22, 9, 6, 7, 33, 35] jogos [23, 9, 6, 8, 34, 37] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — peru2021:1275: Los Chankas tabela [22, 8, 8, 6, 36, 28] jogos [9, 5, 2, 2, 17, 9] — faltam 13 jogo(s) do clube na página
+- tabela publicada x jogos — peru2021:1275: Los Chankas tabela [22, 8, 8, 6, 36, 28] jogos [23, 8, 8, 7, 37, 30] — sobram 1 jogo(s) do clube na página
 
 ### 2022
 
@@ -713,11 +712,11 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Santos FC (Peru) Binacional (2024-07-22): awarded 3-0] [** **] EMD Binacional and Dep. Municipal were suspended for violations in licensing regulations.
 - decidido fora de campo — Alianza Universidad Deportivo Municipal (2024-08-12): Non-scheduled] [awarded 3-0
 - decidido fora de campo — Deportivo Municipal ADA Jaén (2024-08-18): Non-scheduled] [awarded 0-3
-- decidido fora de campo — Deportivo Municipal Coopsol (2024-08-23): Non-scheduled] [awarded 0-3
+- decidido fora de campo — Deportivo Municipal Deportivo Coopsol (2024-08-23): Non-scheduled] [awarded 0-3
 - decidido fora de campo — Deportivo Municipal Deportivo Llacuabamba (2024-09-01): Non-scheduled] [awarded 0-3
 - decidido fora de campo — Deportivo Municipal Alianza Universidad (2024-09-08): Non-scheduled] [awarded 0-3
 - decidido fora de campo — ADA Jaén Deportivo Municipal (2024-09-12): Non-scheduled] [awarded 3-0
-- decidido fora de campo — Coopsol Deportivo Municipal (2024-09-17): Non-scheduled] [awarded 3-0
+- decidido fora de campo — Deportivo Coopsol Deportivo Municipal (2024-09-17): Non-scheduled] [awarded 3-0
 - decidido fora de campo — Deportivo Municipal Santos FC (Peru) (2024-09-23): Non-scheduled] [awarded 0-3
 - decidido fora de campo — Deportivo Llacuabamba Deportivo Municipal (2024-09-27): Non-scheduled] [awarded 3-0
 

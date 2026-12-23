@@ -1,11 +1,14 @@
 clube,regiao,cidade,pais,nomes_fonte
-25 de Mayo,,,ARG,rsssf:25 de Mayo:1931
+25 de Mayo,,,ARG,rsssf:25 de Mayo:1931|wiki-es:25 de mayo:1935
+Albion (Argentina),,,ARG,wiki-es:Albión:1931
 All Boys,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:ALL BOYS:2002|rsssf:All Boys:1986-2007|rsssf:CA All Boys:2018
 Almagro,Buenos Aires,José Ingenieros,ARG,rsssf:Almagro:1986-2013|rsssf:Club Almagro:2014-2015
-Almirante Brown,Buenos Aires,Isidro Casanova,ARG,rsssf:Alm. Brown:1999|rsssf:Almirante Brown:1986-2016|rsssf:Alte. Brown:1999-2008|rsssf:Club Almirante Brown:2014-2019
-Alumni (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:English High School III:1900
+Almagro (terceiro time),Buenos Aires,José Ingenieros,ARG,wiki-es:Almagro III B:1934
+Almirante Brown,Buenos Aires,Isidro Casanova,ARG,rsssf:Alm. Brown:1999|rsssf:Almirante Brown:1986-2016|rsssf:Alte. Brown:1999-2008|rsssf:Club Almirante Brown:2014-2020
+Alumni (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:English High School III:1900|wiki-es:Alumni III:1904
 Argentino de Merlo,Buenos Aires,Merlo,ARG,rsssf:Argentino de Merlo:2026|rsssf:CA Argentino de Merlo:2023-2025
 Argentino de Quilmes,Buenos Aires,Quilmes,ARG,rsssf:A. de Quilmes:1999|rsssf:Arg. de Quilmes:2000|rsssf:Arg. de Quimes:1999|rsssf:Argentino Q:1999|rsssf:Argentino de Q:1999|rsssf:Argentino de Quilmes:1989-2026|rsssf:CA Argentino de Quilmes:2019-2025
+Argentino de Quilmes (terceiro time),Buenos Aires,Quilmes,ARG,wiki-es:Argentino de Quilmes III:1910
 Argentino de Rosario,Santa Fe,Rosario,ARG,rsssf:Argentino (R):2000-2002|rsssf:Argentino (Ros):1998-2000|rsssf:Argentino (Rosario):1986-1997
 Arsenal de Sarandí,Buenos Aires,Sarandí,ARG,rsssf:Arsenal:1986-2026
 Atlanta,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Atlanta:1986-2016|rsssf:CA Atlanta:2017-2018|rsssf:Club Atlético Atlanta:2014-2016
@@ -14,8 +17,9 @@ Atlético Campana,Buenos Aires,Campana,ARG,rsssf:Atlético Campana:1996
 Banfield,Buenos Aires,Banfield,ARG,rsssf:Banfield:1912
 Banfield (time A),Buenos Aires,Banfield,ARG,"rsssf:Banfield FC ""A"":1908"
 Barracas Central,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Barracas Central:2010-2013|rsssf:CA Barracas Central:2017-2018|rsssf:Club Atlético Barracas Central:2014-2016
+Barracas Juniors,Ciudad de Buenos Aires,Buenos Aires,ARG,wiki-es:Barracas Juniors:1930
 Berazategui,Buenos Aires,Berazategui,ARG,rsssf:Beraazategui:1998|rsssf:Berazategui:1986-2000
-Boulogne (Argentina),Buenos Aires,Boulogne Sur Mer,ARG,rsssf:Boulogne:1939
+Boulogne (Argentina),Buenos Aires,Boulogne Sur Mer,ARG,rsssf:Boulogne:1939|wiki-es:Boulogne:1936
 Bristol (Argentina),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Bristol:1923
 Brown de Adrogué,Buenos Aires,Adrogué,ARG,rsssf:BROWN (ADROGUÉ):2001|rsssf:Brown:1999-2010|rsssf:Brown (A):1999-2012|rsssf:Brown (Adr):1999|rsssf:Brown (Adr.):1999|rsssf:Brown (Adrogué):1997-2011|rsssf:Brown de Adr:1999|rsssf:Brown de Adrogué:1999-2026|rsssf:Brown-A:2005-2006|rsssf:CA Brown:2025|rsssf:Club Atlético Brown:2014-2015
 Camioneros,Buenos Aires,Esteban Echeverría,ARG,rsssf:Deportivo Camioneros:2026
@@ -24,16 +28,18 @@ Central Argentino (reservas),,,ARG,rsssf:Central Argentino II:1922
 Central Córdoba de Rosario,Santa Fe,Rosario,ARG,rsssf:CENTRAL CÓRDOBA (R):2002|rsssf:Central Córdoba:2005-2012|rsssf:Central Córdoba (R):2002-2003|rsssf:Central Córdoba (Ros):1988-1990
 Chacarita Juniors,Buenos Aires,San Martín,ARG,rsssf:Chacarita:2012|rsssf:Chacarita Juniors:1989-2013|rsssf:Club Atlético Chacarita Juniors:2014
 Colegiales,Buenos Aires,Munro,ARG,rsssf:CA Colegiales:2017-2024|rsssf:COLEGIALES:1999|rsssf:Club Atlético Colegiales:2014-2016|rsssf:Colegiales:1993-2012|rsssf:Colegiales (Florida Oeste):2013
+Colón,Santa Fe,Santa Fe,ARG,wiki-es:Colón:1961
 Comunicaciones (Argentina),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Club Comunicaciones:2014-2025|rsssf:Comunicaciones:1986-2026
 Defensa y Justicia,Buenos Aires,Florencio Varela,ARG,rsssf:Defensa y Justicia:1993-2005
 Defensores Unidos,Buenos Aires,Zárate,ARG,rsssf:CA Defensores Unidos:2018-2022|rsssf:Def. Unidos de Zárate:1994-1997|rsssf:Defensores Unidos:1988-2026
 Defensores de Belgrano,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:CA Defensores de Belgrano:2015-2017|rsssf:D. de Belgrano:1999|rsssf:DEF. DE BELGRANO:1999-2000|rsssf:DEFENSORES DE BELGRANO:1998|rsssf:Def. Belgrano:1999|rsssf:Def. de Belgr:1999|rsssf:Def. de Belgrano:1992-2011|rsssf:Defensores:1999|rsssf:Defensores de:1998|rsssf:Defensores de Belgrano:1986-2012|rsssf:Defensores de Belgrano (B. Aires):2013
 Defensores de Cambaceres,Buenos Aires,Ensenada,ARG,rsssf:Cambaceres:1999-2001|rsssf:Def. de Cambaceres:1991-2007|rsssf:Def.de Cambaceres:1992-1993
+Del Plata,Ciudad de Buenos Aires,Buenos Aires,ARG,wiki-es:Del Plata:1918
 Deportivo Armenio,Buenos Aires,Ingeniero Maschwitz,ARG,rsssf:A. Civil Deportivo Armenio:2014-2016|rsssf:Armenio:1999|rsssf:DEPORTIVO ARMENIO:2001|rsssf:Dep. Armenio:1999-2012|rsssf:Deportivo Armenio:1990-2026|rsssf:Dvo Armenio:2009|rsssf:Dvo. Armenio:2009-2010
 Deportivo Español,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:CS Deportivo y C. Español dlRAAC:2014-2016|rsssf:CSD y Cultural Español de la RAAC:2015|rsssf:CSDyC Español dlRA:2017|rsssf:Club Deportivo Español:2016-2018|rsssf:DEPORTIVO ESPAÑOL:2000-2001|rsssf:Dep. Español:2000|rsssf:Deportivo Español:2000-2003|rsssf:Social Español:2005-2010
 Deportivo Italiano,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:A. Civil Club Sportivo Italiano:2014-2015|rsssf:CS Italiano:2024|rsssf:Club Sportivo Italiano:2025|rsssf:DEP. ITALIANO:1999|rsssf:DEPORTIVO ITALIANO:1998|rsssf:Dep. Italiano:1999-2000|rsssf:Deportivo Italiano:1995-2000|rsssf:Italiano:1999|rsssf:SPORTIVO ITALIANO:2000-2001|rsssf:Sp. Italiano:2000-2008|rsssf:Sportivo Italiano:2000-2026|rsssf:Svo. Italiano:2010
 Deportivo Laferrere,Buenos Aires,Gregorio de Laferrere,ARG,rsssf:CSC Deportivo Laferrere:2025|rsssf:CSyC Deportivo Laferrere:2024|rsssf:Dep. Laferrere:2005|rsssf:Deportivo Laferrere:1987-2026
-Deportivo Madryn,Chubut,Puerto Madryn,ARG,rsssf:CSyD Madryn:2019
+Deportivo Madryn,Chubut,Puerto Madryn,ARG,rsssf:CSyD Madryn:2020
 Deportivo Merlo,Buenos Aires,Merlo,ARG,rsssf:CSD Merlo:2025|rsssf:CSyD Merlo:2021-2024|rsssf:Club Social y Deportivo Merlo AC:2014-2015|rsssf:Dep. Merlo:2006|rsssf:Deportivo Merlo:1986-2026|rsssf:Dvo. Merlo:2007-2008
 Deportivo Morón,Buenos Aires,Morón,ARG,rsssf:Club Deportivo Morón:2016|rsssf:Club Deportivo Morón AC:2014-2016|rsssf:DEPORTIVO MORÓN:2002|rsssf:Dep. Morón:2000-2012|rsssf:Deportivo Morón:1986-2013|rsssf:Dvo Morón:2009|rsssf:Dvo. Morón:2009-2010|rsssf:Morón:2003-2005
 Deportivo Riestra,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Deportivo Riestra AFBC:2016-2018|rsssf:Deportivo Riestra AdFB Colón:2016|rsssf:Deportivo Riestra Asociación dFBC:2015
@@ -43,7 +49,7 @@ Estudiantes (terceiro time),Buenos Aires,La Plata,ARG,rsssf:Estudiantes de La Pl
 Estudiantes de Buenos Aires,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:CA Estudiantes:2017-2018|rsssf:Club Atlético Estudiantes:2014-2016|rsssf:ESTUDIANTES:1999|rsssf:ESTUDIANTES (BA):2001-2002|rsssf:Estudiantes:1999-2012|rsssf:Estudiantes (BA):2001-2011|rsssf:Estudiantes (Bs.As.):1995|rsssf:Estudiantes (BsAs):1991-1995|rsssf:Estudiantes (Buenos Aires):2013|rsssf:Estudiantes BA:1986-1990|rsssf:Estudiantes-BA:2005-2006
 Estudiantes de Buenos Aires (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,"rsssf:Club de Estudiantes III ""C"":1903"
 Excursionistas,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:CA Excursionistas:2024-2025|rsssf:Club Atlético Excursionistas:2016|rsssf:Excursionistas:1994-2026
-Excursionistas (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Excursionistas III:1934
+Excursionistas (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Excursionistas III:1934|wiki-es:Excursionistas III:1933
 Ferro Carril Oeste,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:FERRO CARRIL OESTE:2001|rsssf:Ferro Carril Oeste:2001-2006
 Ferro Carril Oeste (reservas),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Ferro Carril Oeste II:1909
 Ferro Carril Oeste (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Ferro Carril Oeste III:1913
@@ -51,58 +57,65 @@ Ferrocarril Midland,Buenos Aires,Libertad,ARG,rsssf:CA Ferrocarril Midland:2024-
 Flandria,Buenos Aires,Jáuregui,ARG,rsssf:CSD Flandria:2025|rsssf:CSyD Flandria:2018-2024|rsssf:Club Social y Deportivo Flandria:2015-2016|rsssf:Flandria:1998-2026
 Fénix (Argentina),Buenos Aires,Pilar,ARG,rsssf:CA Fénix:2017-2025|rsssf:Club Atlético Fénix:2014-2016|rsssf:Fénix:2013-2016
 General Lamadrid,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Dep. Lamadrid:1999|rsssf:General Lamadrid:1999-2011|rsssf:Gral. Lamadrid:1998-1999|rsssf:Lamadrid:1999
+General Mitre,Ciudad de Buenos Aires,Buenos Aires,ARG,wiki-es:General Mitre:1966
+Germinal,,,ARG,wiki-es:Germinal:1914
 Gimnasia de Buenos Aires,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Club de Gimnasia y Esgrima:1906
+Gimnasia de Buenos Aires (reservas),Ciudad de Buenos Aires,Buenos Aires,ARG,wiki-es:Gimnasia y Esgrima II:1907
 Gimnasia y Esgrima de Lanús,Buenos Aires,Lanús,ARG,rsssf:Gimnasia y Esgrima de Lanús:1929
-Huracán (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Huracán III:1916
+Huracán (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Huracán III:1916|wiki-es:Huracán III:1920
+Independiente (reservas),Buenos Aires,Avellaneda,ARG,wiki-es:Independiente II:1908
 Independiente Rivadavia,Mendoza,Mendoza,ARG,rsssf:Indep. Rivadavia:2010
-Instituto Americano (reservas),,,ARG,rsssf:Instituto Americano II:1910
+Instituto Americano (reservas),Buenos Aires,Adrogué,ARG,rsssf:Instituto Americano II:1910
 Ituzaingó,Buenos Aires,Ituzaingó,ARG,rsssf:CA Ituzaingó:2022-2023|rsssf:Ituzaingó:1989-2026
 Justo José de Urquiza,Buenos Aires,Loma Hermosa,ARG,rsssf:ASyD Justo J. de Urquiza:2018-2022
 La Paternal,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:La Paternal:1930
 Lanús,Buenos Aires,Lanús,ARG,rsssf:Lanús:1981
 Leandro N. Alem,Buenos Aires,General Rodríguez,ARG,rsssf:L. N. Alem:1998|rsssf:L.N. Alem:1999|rsssf:Leandro N. Alem:1996-1997
-Libertad (Argentina),,,ARG,rsssf:Libertad:1926
-Lomas Juniors,,,ARG,rsssf:Lomas Juniors:1902
+Leandro N. Alem (1924),,,ARG,rsssf:Leandro N. Alem:1924
+Libertad (Argentina),,,ARG,rsssf:Libertad:1926|wiki-es:Libertad:1929
+Lomas Juniors,,,ARG,rsssf:Lomas Juniors:1902|wiki-es:Lomas Juniors:1903
 Los Andes,Buenos Aires,Lomas de Zamora,ARG,rsssf:CA Los Andes:2019-2024|rsssf:Club Atlético Los Andes:2014|rsssf:Los Andes:1990-2012|rsssf:Los Andes (Lomas de Zamora):2013
 Luján,Buenos Aires,Luján,ARG,rsssf:Luján:1991-1992
 Martínez,Buenos Aires,Martínez,ARG,rsssf:Martínez:1915
-Nacional (Asociación Amateurs),,,ARG,rsssf:Nacional FC:1922
+Nacional de Adrogué,Buenos Aires,Adrogué,ARG,rsssf:Nacional FC:1922
 Nueva Chicago,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Nueva Chicago:1986-2013
+Olivos,Buenos Aires,Olivos,ARG,wiki-es:Olivos:1911
 Oriente del Sud,,,ARG,rsssf:Oriente del Sud:1920
 Perla del Plata,,,ARG,rsssf:Perla del Plata:1925
 Platense,Buenos Aires,Vicente López,ARG,rsssf:CA Platense:2017|rsssf:Club Atlético Platense:2016|rsssf:Club Atlético Platense AC:2014-2016|rsssf:Platense:2002-2013
+Platense (terceiro time),Buenos Aires,Vicente López,ARG,wiki-es:Platense III:1924
 Progresista,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Progresista:1935
 Quilmes,Buenos Aires,Quilmes,ARG,rsssf:Quilmes:1986
-Racing Club (terceiro time),Buenos Aires,Avellaneda,ARG,rsssf:Racing Club III:1924
+Racing Club (terceiro time),Buenos Aires,Avellaneda,ARG,rsssf:Racing Club III:1924|wiki-es:Racing III:1920
+Rañó,,,ARG,wiki-es:Rañó:1921
 Real Pilar,Buenos Aires,Pilar,ARG,rsssf:Real Pilar:2026|rsssf:Real Pilar FC:2025
 Riachuelo (time B),Ciudad de Buenos Aires,Buenos Aires,ARG,"rsssf:Riachuelo ""B"":1911"
 Sacachispas (Argentina),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Sacachispas FC:2017-2025
 San Fernando,Buenos Aires,San Fernando,ARG,rsssf:San Fernando:1918
 San Lorenzo,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:San Lorenzo de Almagro:1914
 San Miguel (Argentina),Buenos Aires,Los Polvorines,ARG,rsssf:CA San Miguel:2017-2023|rsssf:San Miguel:1986-2002
-San Telmo,Buenos Aires,Isla Maciel,ARG,rsssf:CA San Telmo:2017-2019|rsssf:Club Atlético San Telmo:2016|rsssf:SAN TELMO:1998-1999|rsssf:San Telmo:1996-2012
+San Telmo,Buenos Aires,Isla Maciel,ARG,rsssf:CA San Telmo:2017-2020|rsssf:Club Atlético San Telmo:2016|rsssf:SAN TELMO:1998-1999|rsssf:San Telmo:1996-2012
 Sarmiento,Buenos Aires,Junín,ARG,rsssf:SARMIENTO (J):1999|rsssf:SARMIENTO (JUNÍN):1999-2003|rsssf:Sarmiento:1999-2010|rsssf:Sarmiento (J):1998-2002|rsssf:Sarmiento (Junín):1991-2011
 Social y Deportivo Liniers,Buenos Aires,San Justo,ARG,rsssf:CSD Liniers:2025|rsssf:CSyD Liniers:2024|rsssf:Liniers:2026
 Social y Deportivo San Martín,Buenos Aires,Burzaco,ARG,rsssf:CSD San Martín:2025|rsssf:CSyD San Martín:2024|rsssf:San Martín (B):2026
-Sportivo Acassuso,Buenos Aires,San Isidro,ARG,rsssf:Acassuso:2007-2013|rsssf:CA Acassuso:2017-2025|rsssf:Club Atlético Acassuso:2014-2016
-Sportivo Alsina,Buenos Aires,Valentín Alsina,ARG,rsssf:Sportivo Alsina:1932
+Sportivo Acassuso,Buenos Aires,San Isidro,ARG,rsssf:Acassuso:2007-2013|rsssf:CA Acassuso:2017-2025|rsssf:Club Atlético Acassuso:2014-2016|rsssf:Villa Acassuso:1923
+Sportivo Alsina,Buenos Aires,Valentín Alsina,ARG,rsssf:Sportivo Alsina:1932|wiki-es:Sportivo Alsina:1940-1943
 Sportivo Alsina (terceiro time),Buenos Aires,Valentín Alsina,ARG,rsssf:Sportivo Alsina III:1933
-Sportivo Avellaneda (reservas),Buenos Aires,Avellaneda,ARG,rsssf:Sportivo Avellaneda II:1920
 Sportivo Balcarce (reservas),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Sportivo Balcarce II:1925
 Sportivo Barracas (terceiro time),Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Sportivo Barracas III:1919
 Sportivo Dock Sud,Buenos Aires,Dock Sud,ARG,rsssf:CS Dock Sud:2022-2025|rsssf:Dock Sud:1998-2026|rsssf:Sportivo Dock Sud:1986-1997
-Sportivo Palermo,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Sportivo Palermo:1917
+Sportivo Palermo,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Sportivo Palermo:1917|wiki-es:Sp. Palermo:1925|wiki-es:Sportivo Palermo:1938
 Talleres de Remedios de Escalada,Buenos Aires,Remedios de Escalada,ARG,rsssf:CA Talleres:2017-2023|rsssf:Club Atlético Talleres:2016|rsssf:Talleres:1999-2008|rsssf:Talleres (RE):1998-2003|rsssf:Talleres (RdE):2026|rsssf:Talleres RE:1987-2000|rsssf:Talleres-RE:2005-2006
 Temperley,Buenos Aires,Temperley,ARG,rsssf:TEMPERLEY:1998-2000|rsssf:Temperley:1989-2013
 Tigre,Buenos Aires,Victoria,ARG,rsssf:Tigre:1991-2003
 Tigre (reservas),Buenos Aires,Victoria,ARG,rsssf:Tigre II:1912
 Tigre Juniors,Buenos Aires,Tigre,ARG,rsssf:Tigre Juniors:1914
-Tiro Federal,Santa Fe,Rosario,ARG,rsssf:Tiro Federal Argentino:1951
-Tristán Suárez,Buenos Aires,Tristán Suárez,ARG,rsssf:CSyC Tristán Suárez y BPDFS:2014|rsssf:CSyD Tristán Suárez y BPDFS:2015-2016|rsssf:Club Tristán Suárez:2016-2019|rsssf:T. Suárez:1999|rsssf:TRISTÁN SUÁREZ:2003|rsssf:Tristan Suárez:1999|rsssf:Tristán:1999|rsssf:Tristán Suarez:1999-2011|rsssf:Tristán Suárez:1995-2013
+Tiro Federal,Santa Fe,Rosario,ARG,rsssf:Tiro Federal Argentino:1951|wiki-es:Tiro Federal (R):1950-1955
+Tristán Suárez,Buenos Aires,Tristán Suárez,ARG,rsssf:CSyC Tristán Suárez y BPDFS:2014|rsssf:CSyD Tristán Suárez y BPDFS:2015-2016|rsssf:Club Tristán Suárez:2016-2020|rsssf:T. Suárez:1999|rsssf:TRISTÁN SUÁREZ:2003|rsssf:Tristan Suárez:1999|rsssf:Tristán:1999|rsssf:Tristán Suarez:1999-2011|rsssf:Tristán Suárez:1995-2013
 UAI Urquiza,Buenos Aires,Villa Lynch,ARG,rsssf:CD UAI Urquiza:2017-2025|rsssf:Club Deportivo UAI Urquiza:2014-2016|rsssf:UAI Urquiza:2013-2026
 Unión,Santa Fe,Santa Fe,ARG,rsssf:UNIÓN (SANTA FE):2003|rsssf:Unión (Santa Fe):2003
 Unión de Caseros,Buenos Aires,Caseros,ARG,rsssf:Unión (Caseros):1927
-Villa Acassuso,Buenos Aires,Acassuso,ARG,rsssf:Villa Acassuso:1923
 Villa Crespo,Ciudad de Buenos Aires,Buenos Aires,ARG,rsssf:Villa Crespo:1921
 Villa Dálmine,Buenos Aires,Campana,ARG,rsssf:Club Villa Dálmine:2014-2025|rsssf:Villa Dálmine:1986-2026
 Villa San Carlos,Buenos Aires,Berisso,ARG,rsssf:CA Villa San Carlos:2019-2025|rsssf:CA Villa San Carlos y BPMM:2014-2016|rsssf:CA Villa San Carlos yBPMM:2017|rsssf:Club Atlético Villa San Carlos:2016|rsssf:Villa San Carlos:2009-2026
+Vélez Sarsfield,Ciudad de Buenos Aires,Buenos Aires,ARG,wiki-es:Argentino de Vélez Sarsfield:1912

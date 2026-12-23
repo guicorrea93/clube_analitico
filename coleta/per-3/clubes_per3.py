@@ -57,12 +57,16 @@ _T = 2100
 #   Juventud Alfa, Valle Sagrado FC; Alto Rendimiento JVM, Corazón de León (Alto Rendimiento); FCR San Antonio, Sporting
 #   Company (San Antonio): um clube só em cada caso, com o nome de 2026;
 # - "Pacífico F.C." (2011) é o Pacífico FC; "CD Alfredo Salinas" é o Alfredo Salinas; "Sport Chavelines Juniors" é o Sport
-#   Chavelines (per-2).
+#   Chavelines (per-2);
+# - (decisões do Guilherme, 23/12/2026: um clube só, com o nome atual) "Alianza Porvenir Unicachi" (vice de 2010) é o
+#   Alianza Unicachi (Puno) da per-2 e do Torneo del Inca; "ADA de Jaén" (2006, campeão de 2023) é o ADA Jaén da per-2;
+#   o Cultural Santa Rosa (Andahuaylas, 2015) é o Los Chankas e o "Deportivo Coopsol" de 2026 é o Deportivo Coopsol
+#   (Lima): regras da per-2.
 CLUBES_3: dict[str, tuple[str, str]] = {
     "AD Comerciantes (Loreto)": ("", "Loreto"), "Amigos Siempre Amigos": ("Chancay", "Lima"),
     "Académicos Alfred Nobel": SEM, "AD Huamantanga": ("Apata", "Junín"), "AD Tahuishco": ("Moyobamba", "San Martín"),
-    "ADA de Jaén": ("Jaén", "Cajamarca"), "Aipsa": ("Paramonga", "Lima"), "AJI de Calca": ("Calca", "Cusco"),
-    "Alianza Pisco": ("Pisco", "Ica"), "Alianza Porvenir Unicachi": ("Unicachi", "Puno"),
+    "Aipsa": ("Paramonga", "Lima"), "AJI de Calca": ("Calca", "Cusco"),
+    "Alianza Pisco": ("Pisco", "Ica"),
     "Alianza Zorritos": ("Zorritos", "Tumbes"),
     "Amazon Callao": ("Callao", "Callao"), "Andahuaylas FC": ("Andahuaylas", "Apurímac"),
     "APNE Los Tucos": ("Oyotún", "Lambayeque"), "Athletico Maldonado": ("Puerto Maldonado", "Madre de Dios"),
@@ -150,11 +154,10 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"a ?s ?a f(b)?c|amigos siempre amigos( fc)?", "Amigos Siempre Amigos", 0, _T),
     (r"academicos alfred nobel", "Académicos Alfred Nobel", 0, _T), (r"ad huamantanga", "AD Huamantanga", 0, _T),
     (r"ad tahuishco|adt de moyobamba", "AD Tahuishco", 0, _T),
-    (r"ada de jaen|asociacion deportiva agropecuaria|asoc dep agropecuaria|ad agropecuaria jaen", "ADA de Jaén", 0, _T),
+    (r"ada de jaen|asociacion deportiva agropecuaria|asoc dep agropecuaria|ad agropecuaria jaen", "ADA Jaén", 0, _T),
     (r"ad tarma", "ADT", 0, _T), (r"universidad tecnica", "UTC", 2012, 2012),   # nomes da lista de campeões
-    (r"alianza unicachi", "Alianza Porvenir Unicachi", 0, _T),
     (r"aipsa( fbc)?", "Aipsa", 0, _T), (r"aji de calca", "AJI de Calca", 0, _T), (r"alianza pisco", "Alianza Pisco", 0, _T),
-    (r"alianza porvenir unicachi", "Alianza Porvenir Unicachi", 0, _T), (r"alianza zorritos", "Alianza Zorritos", 0, _T),
+    (r"alianza porvenir unicachi", "Alianza Unicachi", 0, _T), (r"alianza zorritos", "Alianza Zorritos", 0, _T),
     (r"alto rendimiento( jvm)?", "Corazón de León", 0, _T), (r"amazon callao( fc)?", "Amazon Callao", 0, _T),
     (r"andahuaylas fc", "Andahuaylas FC", 0, _T), (r"apne los tucos", "APNE Los Tucos", 0, _T),
     (r"asoc deportiva tarma", "ADT", 0, _T), (r"athletico maldonado", "Athletico Maldonado", 0, _T),

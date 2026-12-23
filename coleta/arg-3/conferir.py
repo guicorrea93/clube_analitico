@@ -15,7 +15,7 @@ sys.path.insert(0, str(AQUI))
 from clubes_arg3 import clube  # noqa: E402
 from edicoes import EDICOES, Edicao  # noqa: E402
 from edicoes import PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE  # noqa: E402
+from explicacoes import ANO_FIXO, CORRIGE, GRUPO_PELA_ZONA  # noqa: E402
 from ler_rsssf import ler  # noqa: E402
 from ler_rsssf import linhas as linhas_pag  # noqa: E402
 import re  # noqa: E402
@@ -83,10 +83,21 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "obs")})
             if "data" in c:   # a data do jogo fica no próprio jogo lido
                 jg["j"].data = c["data"]
+            if "nota" in c:   # nota da página trocada (ARG3-011: a nota "jogo repetido" errada)
+                jg["j"].nota = c["nota"]
+            if "obs" in c:    # observação do jogo no pacote (o motivo vai só para o relatório)
+                jg["obs_corrige"] = c["obs"]
             log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
+    # ARG3-010: jogos de uma faixa de linhas noutro ano (explicacoes.ANO_FIXO)
+    for pg, l0, l1, ano in ANO_FIXO.get(e.temporada, []):
+        for jg in jogos:
+            x = jg["j"]
+            if x.data and x.texto.split(":")[0] == pg and l0 <= x.linha < l1 and x.data[:4] != str(ano):
+                x.data = f"{ano}{x.data[4:]}"
+        log.append(f"jogos das linhas {l0}-{l1} de {pg} em {ano} (o leitor punha o ano de início)")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
     # rodada interzonal listada dentro de cada subzona (1996/97, "Round 6 [Interzonal]"): o jogo é um só (ARG2-017)
     vistos_iz: set[tuple] = set()
@@ -134,14 +145,19 @@ def preparar(e: Edicao) -> dict:
         desempate = bool(re.search(r"won more points|points won|Article \d|against the team|top (three|five|two)|first (three|five) teams|"
                                    r"teams with (they )?tied|goal average in the accum", acima, re.I))
         tabelas.append({"t": t, "linhas": linhas, "fonte": fonte, "desempate": desempate})
-    # zonas sem marca nos jogos (a página lista as rodadas juntas): o grupo sai da tabela de cada zona
+    # zonas sem marca nos jogos (a página lista as rodadas juntas): o grupo sai da tabela de cada zona da mesma fase (ARG3-015:
+    # as tabelas dos grupos do Reducido de 1988/89 punham 39 jogos da liga única nos grupos A e B)
     zonas: dict[str, set] = {}
     for tb in tabelas:
-        if tb["t"].grupo and tb["t"].grupo != "Interzonal" and len(tb["linhas"]) >= 3:
+        if tb["t"].grupo and tb["t"].grupo != "Interzonal" and tb["t"].fase == "" and len(tb["linhas"]) >= 3:
             zonas.setdefault(tb["t"].grupo, set()).update(r["clube"] for r in tb["linhas"] if r["clube"])
     if len(zonas) >= 2 and not any(set(a) & set(b) for k1, a in zonas.items() for k2, b in zonas.items() if k1 < k2):
+        faixa = GRUPO_PELA_ZONA.get(e.temporada)
         for jg in jogos:
-            if jg["grupo"] == "" and jg["fase"] == "":
+            x = jg["j"]
+            na_faixa = faixa and x.texto.split(":")[0] == faixa[0] and faixa[1] <= x.linha < faixa[2]
+            # com a faixa definida, só ela (2005/06: a 2ª fase, toda entre clubes das duas zonas, fica sem grupo)
+            if (not faixa and jg["grupo"] == "" and jg["fase"] == "") or na_faixa:
                 gm_ = next((g for g, cs in zonas.items() if jg["m"] in cs), None)
                 gv_ = next((g for g, cs in zonas.items() if jg["v"] in cs), None)
                 if gm_ and gv_:

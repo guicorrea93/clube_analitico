@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
 - **Jogos:** 17314 (17268 com placar); **gols:** 47447; **gols com autor:** 23573 (50%); **cartões:** 21067.
-- **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
+- **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
 - **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
@@ -654,6 +654,11 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   esse nome ao Alianza Frigorífico Nacional);
 - Estudiantes de Medicina (Ica) jogou 2004 em Piura como "Grau-Estudiantes" (fusão com o Atlético Grau, desfeita no fim do
   ano): fica Estudiantes de Medicina.
+- Coopsol (decisão do Guilherme, 23/12/2026): três clubes. "Coopsol Trujillo" (Trujillo) é o Deportivo UPAO de 2000
+  (RSSSF peru01: "U.P.A.O. ... was saved by the enterprise Coopsol and the team renamed Coopsol Trujillo"), na 1ª
+  divisão em 2001 e 2002 (a peru02 escreve "Sport Coopsol" em dois jogos da 1ª: é o Coopsol Trujillo). Os dois de Lima
+  são da 2ª divisão (coleta/per-2/clubes_per2.py): "Sport Coopsol" (2000-2003) e "Deportivo Coopsol" (o Deportivo
+  Aviación, renomeado em 2009).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 ```

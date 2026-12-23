@@ -176,6 +176,7 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **23/12: `arg-copa-liga` coletada (fase 4, letra b; escopo A, ok do Guilherme em 23/12: a Copa de la Superliga 2019 e 2020, esta abandonada na 1ª rodada e sem campeão, e a Copa de la Liga Profesional 2020-2024; 7 edições).** No GitHub (b536583e). Recado no fim de `pedidos-sulamerica.md`. Próxima: `arg-supercopa` (escopo antes).
 - **23/12: supercopas argentinas coletadas (fase 4, letra b; opção B: uma competição por troféu): `arg-supercopa` (Supercopa Argentina, 12 edições, 2012-2019 e 2022-2025), `arg-trofeo-campeones` (8 edições, 2019-2026; 2020 sem campeão; 2026 pela Wikipédia), `arg-supercopa-internacional` (4 edições, 2022-2025) e `arg-copa-campeonato` (2013/14).** No GitHub (f85af3ff). Recado no fim de `pedidos-sulamerica.md`. Próxima: os outros países da letra b, pelo ranking (Colômbia; escopo antes).
 - **23/12: letra b dos outros oito países coletada em multiagente (pedido do Guilherme): 13 competições, 65 edições, 912 jogos, 1 clube novo de fato (Pedro Anselmo Bazalar, per-torneo-inca; o teste conta 3, com 2 da per-3).** Pesquisa de escopo e construção em dois workflows (um agente por país; os agentes não commitam). No GitHub (b09e2f83). Recado no fim de `pedidos-sulamerica.md`. Próxima: a ver com o Guilherme (4º nível e abaixo, letra c ou as copas antigas).
+- **23/12: pendências (pedido do Guilherme, menos as deixadas por escopo):** 1) importador comum das copas (fonte de cada jogo, `fonte_titulo`; contornos fora) no GitHub (b3df63f7); 2) identidade de clubes (decisões de 23/12): General Velásquez em San Vicente de Tagua Tagua e o de Puchuncaví à parte (Copa Chile 2010); General Caballero de Campo Grande na par-copa (5 jogos) e em Luque, o jogo de 2023 do JLM; Peru: Cultural Santa Rosa = Los Chankas, Alianza Unicachi e ADA Jaén um clube só, Coopsol em três (Coopsol Trujillo com o UPAO, Sport Coopsol, Deportivo Coopsol com o Aviación); Depor FC, vices da col-2 e Morón x Ferro já estavam decididos em 04/12 (só textos); 3) os 25 achados da arg-3 (ARG3-001 a 025; D-153 2014 sem campeão; D-154 2019/20 e Transición 2020 à parte). Commit e push pendentes (pedir ok). Ficam: a 3ª fonte (QU-005, CO-015, PE-017, CH-013, BOL1-013, VEN1-007, ARG2-012, ECU2-005, EC-017, CH-007, CO-004) e os trabalhos grandes (CO-016, CO-020, CO-022, CH-028, ARG2-013).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -321,8 +322,8 @@ abaixo são o histórico; o que está em aberto é esta lista.
       Números: 142 edições (28 sem jogos: 25 só campeão, 3 só tabela), 38.503 jogos, 204 clubes (28 de reservas ou time B),
       23.849 gols com autor, 41.134 cartões (ESPN), 8.063 jogos com a ESPN. Conferência: 42 edições
       fecham, 64 com divergência explicada (quase toda de 1 gol ou de um jogo que falta na página), 8 com jogos e sem
-      tabela. Campeão: 2 divergências com a Wikipédia em inglês (1906 reservas x time principal; 1970 Morón x Ferro,
-      decisão pedida ao Guilherme); 2014: a Wikipédia não dá campeão (os 10 primeiros subiram). Teste de carga OK.
+      tabela. Campeão: 2 divergências com a Wikipédia em inglês (1906 reservas x time principal; 1970 Morón x Ferro:
+      D-26, Ferro campeão, Almirante Brown vice, Morón com nota); 2014: a Wikipédia não dá campeão (os 10 primeiros subiram). Teste de carga OK.
       Mecanismos próprios: `Edicao.zonas` (fase e grupo por faixa de linhas, para zonas sem título reconhecível e grupos de
       desempate com rodadas), `Edicao.reservas_exceto` (1934 Liga), `Edicao.retirados` (1931: jogos anulados), reservas
       pela marca "[R]" da tabela, tabelas de uma linha só juntadas (1934 Liga), tabelas "não oficiais"/de média descartadas.
@@ -356,9 +357,9 @@ abaixo são o histórico; o que está em aberto é esta lista.
       conferir e importar adaptados, ver, baixar_wikipedia. Rodar `python coleta/col-2/importar.py` e `conferir.py [-v t]`.
       Números: 37 edições (2 sem jogos: 1993 e 1994), 8.260 jogos, 89 clubes (13 reservas de 2002; 42 novos no banco),
       614 gols com autor. Conferência: 17 edições fecham, 17 com divergência explicada (quase toda de 1 gol ou de tabela da
-      Wikipédia que não soma), 3 sem tabela (1993, 1994, 1998). Teste de carga OK. Vices a confirmar: 2002 (RSSSF Tolima
-      B x Wikipédia Alianza Petrolera) e 2025 (Cúcuta x Patriotas); ficaram os da RSSSF. Pendência: a col-copa separa Depor
-      FC e Atlético FC de Cali (mesmo artigo na Wikipédia); corrigir só com o ok do Guilherme.
+      Wikipédia que não soma), 3 sem tabela (1993, 1994, 1998). Teste de carga OK. Vices: 2002 Alianza Petrolera com o Tolima
+      B na nota (D-57 a); 2025 em duas edições, 2025-I e 2025-II (D-48); Depor FC junto com o Atlético FC de Cali também
+      na col-copa (D-65 d).
       Cuidados: `clubes_col2.py` tira as pastas da col-1 e da col-copa do `sys.path` depois do import (nomes de módulo
       iguais); a classificação de quem só joga "Desempate" (promoção contra a 1ª, final extra de 2021) fica de fora.
     - **Escopo da `uru-2` (ok do Guilherme, 02/12/2026, opção A):** a 2ª divisão de cada época, 1903-2025: Segunda
@@ -454,7 +455,7 @@ abaixo são o histórico; o que está em aberto é esta lista.
       `coleta/per-2/`: copiado da chi-2, com as fases e os torneios do leitor da per-1. Números: 103 edições (74 sem
       jogos), 4.525 jogos (1998-2026), 148 clubes, 2.484 gols com autor. Cortes: as ligas regionais das páginas de 2006,
       2009 e 2020 (Liga Distrital/Superior de Arequipa, base da Copa Perú). Identidade: Olímpico Somos Perú = Olímpico Aurora
-      Miraflores; Aviación FAP = Deportivo Aviación; "U" de América = Universitario de América (a regra da per-1 casava com
+      Miraflores; Aviación FAP = Deportivo Aviación, que virou Deportivo Coopsol (decisão de 23/12/2026); "U" de América = Universitario de América (a regra da per-1 casava com
       o Universitario); reservas também com “B” (aspas tipográficas); "II" não é reserva (Juan Pablo II). Pendências na
       ficha (`documentacao/per-2.md`).
     - **`bol-2` PRONTA (16/12/2026; escopo A, ok do Guilherme em 16/12; todas as fases).** O 2º nível nacional, 1989-2026,
@@ -612,7 +613,7 @@ abaixo são o histórico; o que está em aberto é esta lista.
       e da conferência; formato "só o campeão (título sem jogo)"). Os contornos da par-, ven- e ecu-supercopa saíram (a
       coluna "arbitro" da ven-supercopa, fora do formato, virou observação). As copas só da RSSSF saem idênticas; mudam
       14 pacotes (os rótulos e o estádio dos jogos da Wikipédia), entre eles chi-, col-, ecu- e ven-copa, que já estão
-      no banco: recarregar.
+      no banco: recarregar. No GitHub (b3df63f7).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

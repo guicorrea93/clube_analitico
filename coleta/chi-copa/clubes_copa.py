@@ -11,8 +11,10 @@ Identidades: "Lister Rossel" passou a se chamar Linares depois da copa de 1974 (
 "Deportes Osorno" (1985, 1989) é o Provincial Osorno; o Thomas Bata (1959) é o Soinca Bata; o Iberia de Los Ángeles é o
 Iberia; "AGC-Cabildo" mudou de nome para "AGC-Provincial" em 2009 (nota da página); "Lord Cochrane" sem cidade (2009) é o
 de Concepción (o de Aysén caiu antes); o Municipal de Santiago de 1962 e o Municipal Santiago de 2018 ficam separados; o
-San Fernando de 1958-1959 fica separado do Colchagua. Cidades pela tabela da RSSSF ou pelo nome entre parênteses; sem
-fonte, vazias.
+San Fernando de 1958-1959 fica separado do Colchagua; o General Velásquez é o de San Vicente de Tagua Tagua (O'Higgins;
+tabela da Tercera de 2010 na RSSSF) e o "General Velásquez (Puchuncavi)" da copa de 2010 (amador; Wikipédia es: "General
+Velásquez de Puchuncaví") fica à parte (decisão do Guilherme de 23/12/2026). Cidades pela tabela da RSSSF ou pelo nome
+entre parênteses; sem fonte, vazias.
 """
 from __future__ import annotations
 
@@ -57,7 +59,8 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Deportivo Lintz": ("Puerto Montt", LAG), "Deportivo Ormazábal": SEM, "Deportivo Paniahue": ("Santa Cruz", OHI),
     "Deportivo Purranque": ("Purranque", LAG), "Deportivo Quesos Kumey": ("Río Negro", LAG), "El Lucero": SEM,
     "Enfoque": ("Rancagua", OHI), "Estrella del Mar": ("Lota", BIO), "Favorita": ("Lontué", MAU),
-    "General Velásquez": ("Puchuncaví", VAL), "Imperial Unido": ("Nueva Imperial", ARA), "José Miguel Carrera": ("Purranque", LAG),
+    "General Velásquez": ("San Vicente de Tagua Tagua", OHI), "General Velásquez de Puchuncaví": ("Puchuncaví", VAL),
+    "Imperial Unido": ("Nueva Imperial", ARA), "José Miguel Carrera": ("Purranque", LAG),
     "Juan Lyon": ("Pichidegua", OHI), "Jugendland": ("Peñaflor", RM), "Juvenil Seminario": SEM,
     "Juventud Hospital": ("Chañaral", "Atacama"), "Juventud Padre Hurtado": ("Padre Hurtado", RM),
     "Juventud Puente Alto": ("Puente Alto", RM), "Juventud Varsovia": STG, "Juventus de Caldera": ("Caldera", "Atacama"),
@@ -154,7 +157,8 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"(deportivo )?paniahue( santa cruz)?", "Deportivo Paniahue", 0, _T), (r"dvo purranque", "Deportivo Purranque", 0, _T),
     (r"deportivo quesos kumey( rio negro)?", "Deportivo Quesos Kumey", 0, _T), (r"el lucero", "El Lucero", 0, _T),
     (r"(cd )?enfoque( rancagua)?", "Enfoque", 0, _T), (r"estrella del mar( lota)?", "Estrella del Mar", 0, _T),
-    (r"favorita( lontue)?", "Favorita", 0, _T), (r"(general|gral) velasquez( puchuncavi)?", "General Velásquez", 0, _T),
+    (r"favorita( lontue)?", "Favorita", 0, _T), (r"general velasquez puchuncavi", "General Velásquez de Puchuncaví", 0, _T),
+    (r"(general|gral) velasquez", "General Velásquez", 0, _T),
     (r"imperial unido", "Imperial Unido", 0, _T), (r"jose miguel carrera( purranque)?", "José Miguel Carrera", 0, _T),
     (r"juan lyon( pichidegua)?", "Juan Lyon", 0, _T), (r"jugendland( penaflor)?", "Jugendland", 0, _T),
     (r"juvenil seminario", "Juvenil Seminario", 0, _T), (r"juventud hospital( chanaral)?", "Juventud Hospital", 0, _T),

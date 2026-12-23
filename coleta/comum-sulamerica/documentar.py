@@ -252,14 +252,18 @@ PENDENCIAS: dict[str, list[str]] = {
     ],
     "arg-3": [
         "Coletada em 16/12/2026 (fase 4 do plano único, letra a: 3ª divisão da Argentina; escopo A: o 3º nível de cada "
-        "época, 1900-2026, a linha metropolitana da AFA). Ainda não está no banco.",
-        "Sem jogos de 1900 a 1985 (só o campeão da lista da RSSSF). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só "
+        "época, 1900-2026, a linha metropolitana da AFA). No banco desde 16/12/2026; a versão com os achados ARG3-001 a "
+        "ARG3-025 da revisão corrigidos (23/12/2026) ainda espera a recarga.",
+        "Sem jogos de 1900 a 1985 (o campeão da lista da RSSSF e, em 71 edições, o vice da lista da Wikipédia em espanhol, "
+        "fonte única). A RSSSF tem as tabelas de 1937-1969 (arg3hist.html, só "
         "pontos), ainda não lidas; a Wikipédia em espanhol pode ter as da Primera C de 1970-1985. Gols com autor só onde a "
         "página traz (167).",
         "Fora do escopo, a ver depois: o 3º nível do interior (Torneo del Interior, Argentino A, Federal A) como "
         "competição paralela; os Torneos Zonales de 1986/87-1992/93; o Torneo Apertura de 1986 da Primera C.",
-        "2026: falta a volta da final do reducido (até 19/12/2026). 2014 Grupo B: a classificação traz os clubes do Grupo A "
-        "que jogaram o reducido do ano (que vai nessa edição).",
+        "2026: falta a volta da final do reducido (até 19/12/2026). 2014 sem campeão (D-153, como a D-49 da arg-2): Grupo B "
+        "com o reducido do ano. 2019/20 sem campeão e o Torneo Transición 2020 à parte (D-154).",
+        "Leitor comum (rsssf_sul.py), contornado na arg-3: \"not continued\" lido como \"continued\"; título de grupo com "
+        "data (\"Zone B [Aug 20]\") e tabela com a posição sem ponto não são lidos.",
         "Segunda fonte do campeão só em 2012/13 e 2026 (ficha da Wikipédia); nos outros anos, só a lista da RSSSF.",
     ],
     "uru-3": [

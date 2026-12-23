@@ -2,7 +2,7 @@ clube,regiao,cidade,pais,nomes_fonte
 AD Comerciantes (Loreto),Loreto,,PER,rsssf:A.D. Comerciantes:2019
 AD Huamantanga,Junín,Apata,PER,rsssf:AD Huamantanga:2018
 AD Tahuishco,San Martín,Moyobamba,PER,rsssf:AD Tahuishco:2026|wikipedia:ADT de Moyobamba:2023
-ADA de Jaén,Cajamarca,Jaén,PER,rsssf:Asociación Deportiva Agropecuaria:2006|wikipedia:ADA de Jaén:2023
+ADA Jaén,Cajamarca,Jaén,PER,rsssf:Asociación Deportiva Agropecuaria:2006|wikipedia:ADA de Jaén:2023
 ADT,Junín,Tarma,PER,rsssf:ADT de Tarma (Junín):2010|rsssf:Asoc. Deportiva Tarma:2017-2019|rsssf:Asociación Deportiva Tarma:2011-2021
 ADT (reservas),Junín,Tarma,PER,"rsssf:ADT ""B"":2025-2026"
 AJI de Calca,Cusco,Calca,PER,wikipedia:AJI de Calca:2023
@@ -16,7 +16,7 @@ Alfredo Salinas,Cusco,Espinar,PER,rsssf:Alfredo Salinas:2015
 Alianza Cristiana,Loreto,Iquitos,PER,rsssf:Alianza Cristiana:2012
 Alianza Lima (reservas),Lima,Lima,PER,"rsssf:Alianza Lima ""B"":2025-2026|rsssf:Alianza Lima “B”:2025|wikipedia:Alianza Lima B:2026"
 Alianza Pisco,Ica,Pisco,PER,wikipedia:Alianza Pisco:2023
-Alianza Porvenir Unicachi,Puno,Unicachi,PER,rsssf:Alianza Porvenir Unicachi (Puno):2010
+Alianza Unicachi,Puno,Puno,PER,rsssf:Alianza Porvenir Unicachi (Puno):2010
 Alianza Universidad,Huánuco,Huánuco,PER,rsssf:Alianza Universidad:2007-2018
 Alianza Zorritos,Tumbes,Zorritos,PER,rsssf:Alianza Zorritos:2019
 Alipio Ponce,Junín,Mazamari,PER,rsssf:Alipio Ponce:2013
@@ -50,7 +50,6 @@ Comerciantes FC,Loreto,Iquitos,PER,rsssf:Comerciantes FC:2022
 Comerciantes Unidos,Cajamarca,Cutervo,PER,rsssf:Comerciantes Unidos:2008-2013|rsssf:Comerciantes Unidos (Cajamarca):2010
 Construcción Civil (José Leonardo Ortiz),Lambayeque,José Leonardo Ortiz,PER,rsssf:Construcción Civil:2015
 Cooperativa Bolognesi,,,PER,rsssf:Cooperativa Bolognesi:2007
-Coopsol,La Libertad,Trujillo,PER,rsssf:Deportivo Coopsol:2026
 Corazón Micaelino,,,PER,rsssf:Corazón Micaelino:2006
 Corazón de León,Madre de Dios,Puerto Maldonado,PER,rsssf:Alto Rendimiento JVM:2025|rsssf:Corazón de León A.R:2026
 Coronel Bolognesi,Tacna,Tacna,PER,rsssf:Coronel Bolognesi:2015-2022
@@ -58,7 +57,6 @@ Credicoop San Cristóbal,Moquegua,Samegua,PER,rsssf:Credicoop San Cristobal:2019
 Credicoop San Román,Puno,Juliaca,PER,rsssf:Credicoop San Roman:2016-2018|rsssf:Credicoop San Román:2018-2019
 Cultural Géminis,Lima,Lima,PER,rsssf:Cultural Géminis:2011|rsssf:Cultural Géminis (Lima):2010
 Cultural Rosario,Cajamarca,Celendín,PER,rsssf:Cultural Rosario:2022
-Cultural Santa Rosa,Apurímac,Andahuaylas,PER,rsssf:Cultural Santa Rosa:2015
 Cultural Tarapacá,Huánuco,Huánuco,PER,rsssf:Cultural Tarapacá:2016
 Cultural Volante,Cajamarca,Bambamarca,PER,rsssf:Cultural Volante:2025-2026|wikipedia:Cultural Volante:2024-2026
 Cusco FC,Cusco,Cusco,PER,rsssf:Real Garcilaso:2011|rsssf:Real Garcilaso (Cusco):2010
@@ -70,6 +68,7 @@ Defensor Porvenir,,,PER,rsssf:Defensor Porvenir:2008|wikipedia:Defensor Porvenir
 Defensor San Alejandro,Ucayali,Pucallpa,PER,rsssf:Defensor San Alejandro:2012
 Defensor San José,Tumbes,Tumbes,PER,rsssf:Defensor San José:2009|rsssf:Defensor San José (Tumbes):2010
 Defensor Zarumilla,Ica,Ica,PER,rsssf:Defensor Zarumilla:2011-2014
+Deportivo Coopsol,Lima,Lima,PER,rsssf:Deportivo Coopsol:2026
 Deportivo Credicoop,Tacna,Tacna,PER,rsssf:Credicoop:2012|rsssf:Credicoop (see Note 1):2012
 Deportivo Cristal (Tumbes),Tumbes,Tumbes,PER,rsssf:Deportivo Cristal:2015
 Deportivo Curibamba,Apurímac,Andahuaylas,PER,rsssf:Deportivo Curibamba:2007
@@ -153,6 +152,7 @@ Leoncio Prado (Pampas de Hospital),Tumbes,Pampas de Hospital,PER,rsssf:Leoncio P
 León de Huánuco,Huánuco,Huánuco,PER,rsssf:León de Huanuco:2017|rsssf:León de Huánuco:2006-2018
 Los Audaces de Mayapo,Ayacucho,Huanta,PER,rsssf:Los Audaces de Mayapo:2017
 Los Caimanes,Lambayeque,Puerto Eten,PER,rsssf:Los Caimanes:2011|rsssf:Los Caimanes de Puerto Eten:2021
+Los Chankas,Apurímac,Andahuaylas,PER,rsssf:Cultural Santa Rosa:2015
 Los Libertadores (San Clemente),Ica,San Clemente,PER,rsssf:Los Libertadores:2022
 Los Tigres (Loreto),Loreto,,PER,rsssf:Los Tigres:2011
 Los Ángeles Negros,,,PER,rsssf:Los Ángeles Negros:2021

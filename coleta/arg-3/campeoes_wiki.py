@@ -33,3 +33,37 @@ def vices() -> dict[str, str]:
 
 def sem_campeao() -> dict[str, str]:
     return {}
+
+
+# ARG3-017 (23/12/2026): vices das edições sem jogos (1902-1985) pela lista da Wikipédia em espanhol "Tercera categoría del
+# fútbol argentino" (https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_del_f%C3%BAtbol_argentino, coluna "Subcampeón",
+# como estava em 16/12/2026), fonte única. Ficam de fora "Se desconoce", "No hubo" e os "X o Y" (a lista não sabe qual).
+# temporada -> (nome na lista, nome de exibição do cadastro quando a grafia da lista não é reconhecida pelas regras)
+FONTE_VICES_ES = "https://es.wikipedia.org/wiki/Tercera_categor%C3%ADa_del_f%C3%BAtbol_argentino"
+VICES_ES: dict[str, tuple[str, str]] = {
+    "1902": ("Colegio Nacional del Sud", ""), "1903": ("Lomas Juniors", ""), "1904": ("Alumni III", ""),
+    "1905": ("Tiro Federal Argentino (SF)", ""), "1906": ("Gath & Chávez II", ""), "1907": ("Gimnasia y Esgrima II", ""),
+    "1908": ("Independiente II", ""), "1910": ("Argentino de Quilmes III", ""), "1911": ("Olivos", ""),
+    "1912 Federación": ("Argentino de Vélez Sarsfield", "Vélez Sarsfield"),   # link da lista: Club Atlético Vélez Sarsfield
+    "1914 Asociación": ("Germinal", ""), "1916": ("San Telmo", ""), "1917": ("Almagro", ""), "1918": ("Del Plata", ""),
+    "1920 Asociación": ("Huracán III", ""), "1920 Amateurs": ("Racing III", ""), "1921 Amateurs": ("Rañó", ""),
+    "1924 Amateurs": ("Platense III", ""), "1925 Amateurs": ("Sp. Palermo", "Sportivo Palermo"),
+    "1926 Amateurs": ("Villa Fischer", ""), "1927": ("Liniers", ""), "1928": ("Caseros", ""), "1929": ("Libertad", ""),
+    "1930": ("Barracas Juniors", ""), "1931": ("Albión", ""), "1933": ("Excursionistas III", ""),
+    "1934": ("Almagro III B", ""), "1935": ("25 de mayo", ""), "1936": ("Boulogne", ""), "1937": ("Los Andes", ""),
+    "1938": ("Sportivo Palermo", ""), "1939": ("Nueva Chicago", ""), "1940": ("Sportivo Alsina", ""),
+    "1941": ("J. J. Urquiza", "Justo José de Urquiza"), "1942": ("Liniers", "Social y Deportivo Liniers"),   # link: CSyD Liniers
+    "1943": ("Sportivo Alsina", ""), "1944": ("Argentino de Quilmes", ""), "1945": ("Colegiales", ""),
+    "1946": ("Colegiales", ""), "1947": ("Barracas Central", ""), "1948": ("Acassuso", ""),
+    "1949": ("J. J. Urquiza", "Justo José de Urquiza"), "1950": ("Tiro Federal (R)", "Tiro Federal"),
+    "1951": ("Central Córdoba (R)", ""), "1952": ("Colegiales", ""), "1953": ("Flandria", ""), "1954": ("Colegiales", ""),
+    "1955": ("Tiro Federal (R)", "Tiro Federal"), "1956": ("Los Andes", ""), "1957": ("Defensores de Belgrano", ""),
+    "1958": ("Argentino de Quilmes", ""), "1959": ("Argentino de Quilmes", ""), "1960": ("Almirante Brown", ""),
+    "1961": ("Colón", ""), "1962": ("Villa Dálmine", ""), "1963": ("All Boys", ""), "1964": ("Defensores de Cambaceres", ""),
+    "1965": ("Estudiantes (BA)", ""), "1966": ("General Mitre", ""), "1968": ("J. J. Urquiza", "Justo José de Urquiza"),
+    "1969": ("Central Córdoba (R)", ""), "1970": ("Argentino de Quilmes", ""), "1971": ("Tigre", ""), "1972": ("Flandria", ""),
+    "1973": ("Dock Sud", ""), "1974": ("Sarmiento (J)", ""), "1975": ("El Porvenir", ""), "1976": ("Argentino de Quilmes", ""),
+    "1977": ("Deportivo Español", ""), "1978": ("Deportivo Morón", ""), "1979": ("Deportivo Morón", ""),
+    "1980": ("Central Córdoba (R)", ""), "1981": ("Chacarita Juniors", ""), "1982": ("Defensores Unidos", ""),
+    "1983": ("Almagro", ""), "1984": ("Almagro", ""), "1985": ("Tristán Suárez", ""),
+}

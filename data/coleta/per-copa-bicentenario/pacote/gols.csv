@@ -6,7 +6,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0002,Cusco FC,Alfredo Ramua,92,,normal,RSSSF
 2019-0003,Atlético Grau,Juan Neira,13,,normal,RSSSF
 2019-0003,Atlético Grau,Ronal Huaccha,25,,normal,RSSSF
-2019-0004,Coopsol,Jhonny Mena,67,,normal,RSSSF
+2019-0004,Deportivo Coopsol,Jhonny Mena,67,,normal,RSSSF
 2019-0004,Carlos Mannucci,Osnar Noronha,53,,normal,RSSSF
 2019-0005,Los Caimanes,Jefferson Viveros,43,,normal,RSSSF
 2019-0005,Los Caimanes,German Carty,79,,normal,RSSSF
@@ -24,7 +24,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0011,Santos FC (Peru),Renzo Alfani,96,,normal,RSSSF
 2019-0011,Ayacucho,Carlos Preciado,70,,normal,RSSSF
 2019-0011,Ayacucho,Mauricio Montes,73,,normal,RSSSF
-2019-0012,Cultural Santa Rosa,Kevin Carazas,60,,normal,RSSSF
+2019-0012,Los Chankas,Kevin Carazas,60,,normal,RSSSF
 2019-0012,Academia Cantolao,Diego Ramirez,64,,normal,RSSSF
 2019-0012,Academia Cantolao,Gianfranco Labarthe,95,,normal,RSSSF
 2019-0013,Alianza Lima,Mauricio Affonso,69,,normal,RSSSF
@@ -48,9 +48,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0020,Sporting Cristal,Carlos Lobaton,8,,normal,RSSSF
 2019-0020,Sporting Cristal,Gerald Tavara,51,,normal,RSSSF
 2019-0020,Sporting Cristal,Fernando Pacheco,83,,normal,RSSSF
-2019-0021,Coopsol,Danny Kong,11,,normal,RSSSF
-2019-0021,Coopsol,Israel Kahn,25,,normal,RSSSF
-2019-0021,Coopsol,Brayan Arana,76,,normal,RSSSF
+2019-0021,Deportivo Coopsol,Danny Kong,11,,normal,RSSSF
+2019-0021,Deportivo Coopsol,Israel Kahn,25,,normal,RSSSF
+2019-0021,Deportivo Coopsol,Brayan Arana,76,,normal,RSSSF
 2019-0022,Los Caimanes,Jefferson Viveros,17,,normal,RSSSF
 2019-0022,Los Caimanes,Alonso Fernandez,37,,normal,RSSSF
 2019-0022,Universidad San Martín,Renato Espinoza,45,2,normal,RSSSF
@@ -128,7 +128,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0046,Sport Huancayo,Carlos Neumann,84,,normal,RSSSF
 2019-0046,Sport Huancayo,Luis Maldonado,32,,normal,RSSSF
 2019-0046,Sport Huancayo,Marcio Valverde,88,,normal,RSSSF
-2019-0047,Coopsol,Pedro Gutierrez,66,,penalti,RSSSF
+2019-0047,Deportivo Coopsol,Pedro Gutierrez,66,,penalti,RSSSF
 2019-0047,Universidad San Martín,Joffre Escobar,75,,normal,RSSSF
 2019-0048,Atlético Grau,Juan Neira,67,,normal,RSSSF
 2019-0048,Atlético Grau,Steven Aponza,82,,normal,RSSSF
@@ -142,14 +142,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0050,Sporting Cristal,Gerald Tavara,63,,normal,RSSSF
 2019-0051,Atlético Grau,Ronal Huaccha,11,,normal,RSSSF
 2019-0051,Sporting Cristal,Carlos Lobaton,86,,penalti,RSSSF
-2019-0052,Coopsol,Pedro Gutierrez,49,,penalti,RSSSF
+2019-0052,Deportivo Coopsol,Pedro Gutierrez,49,,penalti,RSSSF
 2019-0052,Universitario,Rafael Guarderas,17,,normal,RSSSF
 2019-0053,Sport Huancayo,Carlos Ross,38,,normal,RSSSF
 2019-0053,Sport Huancayo,Carlos Neumann,76,,normal,RSSSF
 2019-0053,Sport Huancayo,Victor Peña,86,,normal,RSSSF
 2019-0053,Sport Huancayo,Milton Benitez,93,,normal,RSSSF
 2019-0054,Academia Cantolao,Sebastian La Torre,94,,normal,RSSSF
-2019-0055,Coopsol,Carlos Perez,42,,normal,RSSSF
+2019-0055,Deportivo Coopsol,Carlos Perez,42,,normal,RSSSF
 2019-0055,Atlético Grau,Ronal Huaccha,53,,normal,RSSSF
 2019-0055,Atlético Grau,Steven Aponzá,58,,normal,RSSSF
 2019-0055,Atlético Grau,Steven Aponzá,72,,normal,RSSSF
@@ -159,7 +159,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0058,Atlético Grau,Steven Aponzá,70,,normal,RSSSF
 2019-0058,Atlético Grau,Ronal Huaccha,56,,normal,RSSSF
 2019-0058,Atlético Grau,Juan Neira,86,,normal,RSSSF
-2019-0058,Coopsol,Carlos Perez,21,,penalti,RSSSF
+2019-0058,Deportivo Coopsol,Carlos Perez,21,,penalti,RSSSF
 2021-0001,Alianza Atlético,Diego Saffadi,66,,normal,RSSSF
 2021-0002,Alianza Universidad,Renato Espinosa,66,,normal,RSSSF
 2021-0002,Unión Comercio,Oscar Noguera,44,,normal,RSSSF
@@ -179,10 +179,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0007,Santos FC (Peru),Sandro Montesinos,75,,normal,RSSSF
 2021-0008,Alianza Lima,Hernan Barcos,58,,normal,RSSSF
 2021-0008,Alianza Lima,Wilmer Aguirre,67,,penalti,RSSSF
-2021-0008,Cultural Santa Rosa,Hugo Ancajima,17,,normal,RSSSF
-2021-0008,Cultural Santa Rosa,Andy Pando,79,,normal,RSSSF
+2021-0008,Los Chankas,Hugo Ancajima,17,,normal,RSSSF
+2021-0008,Los Chankas,Andy Pando,79,,normal,RSSSF
 2021-0009,UTC,Leonardo Villalba,14,,normal,RSSSF
-2021-0011,Coopsol,Maximiliano Zarate,56,,normal,RSSSF
+2021-0011,Deportivo Coopsol,Maximiliano Zarate,56,,normal,RSSSF
 2021-0012,Universidad San Martín,Martin Perez Guedes,11,,penalti,RSSSF
 2021-0012,Universidad San Martín,Carlos Monges,73,,penalti,RSSSF
 2021-0012,Deportivo Llacuabamba,Juan Huangal,36,,normal,RSSSF
@@ -203,8 +203,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0021,Carlos Mannucci,Kleiber Palomino,25,,normal,RSSSF
 2021-0021,Carlos Mannucci,Javier Nuñez,34,,normal,RSSSF
 2021-0021,Carlos Mannucci,Javier Nuñez,88,,normal,RSSSF
-2021-0022,Coopsol,Robinson Alzamora,43,,normal,RSSSF
-2021-0022,Coopsol,Felix Espinoza,56,,normal,RSSSF
+2021-0022,Deportivo Coopsol,Robinson Alzamora,43,,normal,RSSSF
+2021-0022,Deportivo Coopsol,Felix Espinoza,56,,normal,RSSSF
 2021-0022,Sport Chavelines,Kevin Santamaria,17,,normal,RSSSF
 2021-0022,Sport Chavelines,Luis Aguirre,37,,normal,RSSSF
 2021-0022,Sport Chavelines,Marlon Ruidias,69,,normal,RSSSF

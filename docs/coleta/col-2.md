@@ -199,7 +199,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 
 ### 2002
 
-- Grupo Sul: a página da RSSSF tem 4 jogos por rodada para 10 clubes (falta um por rodada); a tabela dá 9 jogos ao Deportivo Pereira B (a página tem 8) e 8 ao El Cerrito (a página tem 9). Grupos Norte e Centro com rodadas incompletas pelo mesmo motivo. O vice da lista da RSSSF é o Deportes Tolima B (finalista); a Wikipédia dá a Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica o da RSSSF.
+- Grupo Sul: a página da RSSSF tem 4 jogos por rodada para 10 clubes (falta um por rodada); a tabela dá 9 jogos ao Deportivo Pereira B (a página tem 8) e 8 ao El Cerrito (a página tem 9). Grupos Norte e Centro com rodadas incompletas pelo mesmo motivo. O vice da lista da RSSSF é o Deportes Tolima B (finalista); a Wikipédia dá a Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica a Alianza Petrolera (D-57 a), com o Tolima B na nota.
 - jogada junto com o Torneo Nacional de Reservas: os times B dos clubes da 1ª entram como reservas; vice o Alianza Petrolera, finalista da Primera B pela Dimayor (a RSSSF dá o Deportes Tolima B, D-57)
 - tabela publicada x jogos — col02:1428: Deportivo Pereira (reservas) tabela [9, 2, 3, 4, 8, 7] jogos [8, 2, 3, 3, 7, 7] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — col02:1428: Escuela Carlos Sarmiento Lora tabela [9, 2, 2, 5, 4, 10] jogos [9, 2, 2, 5, 4, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
