@@ -2498,3 +2498,46 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Zimbábue (ZIM).
+
+## Recado de fim de coleta — nam-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `nam-1` (Campeonato Namibiano), 36 edições de 1985 a 2025/26, todas com campeão: 6 da NNSL (1985 a 1990, antes da independência) e 30 desde 1991. São 4.174 jogos, todos da RSSSF: 18 decididos fora de campo, 70 só com o vencedor, 18 abandonados, 16 empates sem placar e 5 não jogados. Há 11.204 gols, 543 com autor, e 0 cartões. São 54 clubes, todos novos. Os artilheiros entram em 4 anos, só os de duas fontes, como no COD1-009. Fontes:
+   - RSSSF: a lista de campeões, sem vice, e as páginas de temporada de 1985 a 2025/26. De 1985 a 1996 há só a tabela final, a tabela parcial, a ordem ou o campeão e os participantes, mais 2 jogos de 1985 e o playoff do título de 1994. De 1997/98 a 2004/05 há parte dos jogos. De 2005/06 em diante a temporada vem inteira, menos 2011/12, que só tem a tabela.
+   - ogol (Liga Namibiana): os jogos de 2012/13 a 2024/25, sem 2016/17 e 2023/24, para conferir; 1.650 casados.
+   - Wikipédia: as listas de campeões do en ("Namibia Premier League" e "Namibia Premiership", com o vice de 2022/23 em diante) e do fr, a lista de artilheiros do en e os artigos de temporada en e fr como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Namíbia (nam-1): 36 edições, 4.174 jogos`).
+3. **Teste de carga:** `nam-1: 36 edições, 4174 jogos, 54 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `nam-1`; **país novo: NAM (Namíbia, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 1985 a 1996, depois 1997/98 (jul/1997 a jul/1998; a lista da RSSSF diz "1998"), 1999 e 2000 de ano civil e duas metades de 2001/02 em diante. Não há edição de 1997, 2000/01, 2016/17, 2019/20, 2020/21 nem 2021/22;
+   - **NNSL (1985 a 1990)** no mesmo campeonato, como a contagem "including NNSL" da RSSSF;
+   - **2 pontos por vitória até 1991**, 3 de 1992 em diante;
+   - **11 edições sem jogos**: 6 só com a tabela final (1986, 1988, 1991, 1992, 1993 e 2011/12), 4 com a classificação incompleta da página (1987, 1989, 1995 e 1996) e 1990 só com o campeão;
+   - **9 edições com "jogos incompletos"**: 1985 (2 jogos), 1994 (só o playoff do título) e de 1997/98 a 2004/05;
+   - 1995 e 1996 trazem os participantes sem posição, com a observação na classificação e sem vice. Em 2001/02 a classificação é o "Final Ranking" da página: 1º a 4º, o Black Africa sem posição e os 4 rebaixados empatados em 13º;
+   - **2018/19**: 15 clubes. Os jogos do Young African, que foi expulso e teve os resultados anulados, ficam de fora.
+5. **Decisões tomadas:**
+   - Escopo e decisões do Guilherme (23/12, opção A em todas).
+   - Pela mesma regra, ficam fora os play-offs de acesso e rebaixamento (1990, 1991, 1992, 2004/05 e 2013/14), com os rebaixados por `SITUACAO_FIXA`.
+   - Identidade pelas notas das páginas ("new name for", "apparently played as", "were renamed", "merged"): United Africa Tigers = Tigers = Mukorob Pelagic Tigers = Pepsi Tigers; Eleven Arrows = Black Arrows (1993 e 1994); FC Ongos = Tura Magic; Julinho Athletic = Julinho Sporting; Liverpool de Okahandja = "Liverpool/SKW" (2003/04).
+   - Franquias vendidas são clubes separados, como no zim-1: o Bucks Buccaneers (2024/25 em diante, a vaga do Civics comprada pelo Orlando Pirates) e o Civics; o Ramblers e o UNAM.
+   - O Nampol e o Khomas NAMPOL ficam separados.
+   - Nomes com a cidade por colisão ou por serem genéricos: Orlando Pirates de Windhoek (rsa-1), Liverpool de Okahandja, Chelsea de Grootfontein, Benfica de Tsumeb, Young Ones de Windhoek, Young African de Gobabis, Ramblers de Windhoek e outros. Sem cidade, o país: Challengers (Namíbia), porque o lca-1 já tem um Challengers.
+   - Correções pela fonte: 2008/09 (a linha do Chief Santos pela soma dos jogos e pelos pontos) e 2013/14 (o 2-0 dado e depois anulado).
+   - Mando trocado em 5 jogos (2013/14 e 2014/15) em que a RSSSF repete o mando do turno e o ogol dá o outro.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1985 a 1996 (só 2 em 1985 e os 4 do playoff de 1994), o playoff do título de 1990 ("no data available"), a tabela final de 1990 (só as dos grupos de 11/jul), as posições de 1995 e 1996, parte dos jogos de 1997/98 a 2004/05 (de 119 a 232 por temporada, alguns só com o vencedor) e os jogos de 2011/12. A cidade de alguns clubes antigos também falta (Hungry Lions, Sorrento Bucs, Explorer XI, Challengers). Fonte que resolveria: o arquivo da NFA, The Namibian, New Era ou Republikein. Também faltam quase todos os autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - as classificações incompletas de 1985, 1987, 1989, 2001/02, 1995 e 1996;
+   - 1988, 1991 e 1993: tabelas que a própria página marca como inconsistentes ficam como publicadas;
+   - a final de 1994, dada ao African Stars;
+   - os confrontos com o mesmo mando nos dois turnos, sem 2ª fonte, de 1997/98 a 2005/06;
+   - os 5 mandos corrigidos pelo ogol em 2013/14 e 2014/15;
+   - a identidade do Bucks Buccaneers (franquia do Civics comprada pelo Orlando Pirates);
+   - "Explorers Eleven Arrows" (1996), que ficou como o Eleven Arrows;
+   - o Okahandja United, que o ogol chama de "Liverpool Okahandja" em 2018/19.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Namíbia (NAM).

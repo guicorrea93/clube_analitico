@@ -1,0 +1,37 @@
+temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empate,pontos_derrota,formato,campeao,vice,fontes,observacao
+1985,1985,1985,NNSL Super League,8,2,,,jogos incompletos (só os 2 jogos da última rodada),United Africa Tigers,Blue Waters,RSSSF,"a página só traz os 2 jogos da última rodada (20/out) e a tabela final parcial: os jogos e os pontos dos 4 primeiros e só a ordem do 5º ao 8º (Black Africa, Orlando Pirates e Benfica empatados em 5º)"
+1986,1986,1986,NNSL Super League,10,2,,,sem jogos (só a tabela final),Chelsea de Grootfontein,United Africa Tigers,RSSSF,"a página só traz a tabela final (""Reported Final Table""), sem os jogos"
+1987,1987,1987,NNSL Super League,7,2,,,sem jogos (só a classificação incompleta),Black Africa,Chief Santos,RSSSF,"a página só traz a tabela final parcial (""Top Final Table"": do 1º ao 5º e os dois últimos) e uma tabela de 20/nov (""Reported Table (Nov 20)"", com 20 a 26 jogos por clube), sem os jogos; o Sorrento Bucs e o Hungry Lions não caíram (a liga passou a 16 clubes em 1988)"
+1988,1988,1988,NNSL Super League,16,2,,,sem jogos (só a tabela final),Blue Waters,Benfica de Tsumeb,RSSSF,"a página só traz a tabela final (""Reported Final Table""), sem os jogos; ela mesma avisa que a tabela tem ""arithmetically absurd records for various clubs"" (3 vitórias a mais que derrotas, saldo total +41)"
+1989,1989,1989,NNSL Super League,16,2,,,sem jogos (só a classificação incompleta),Black Africa,Explorer XI,RSSSF,"a página só traz a ordem final dos 16 clubes, sem números"
+1990,1990,1990,Premier League,1,2,,,sem jogos (só o campeão),Orlando Pirates de Windhoek,,RSSSF,"a página só traz as tabelas dos três grupos em 11/jul (""Reported Tables (Jul 11)"", antes do fim da fase de grupos) e diz do playoff do título ""no data available""; o campeão (Orlando Pirates) vem da página e da lista; o play-off de rebaixamento do começo de 1991 fica de fora"
+1991,1991,1991,Premier League,16,2,,,sem jogos (só a tabela final),Eleven Arrows,African Stars,RSSSF,"a página só traz a tabela de 3/out (""Reported Table (Oct 3)"", com o campeão), sem os jogos; o Nampol caiu direto e o Sorento Bucs no play-off de rebaixamento (fora do pacote), em que o Civics ficou"
+1992,1992,1992,Premier League,14,3,,,sem jogos (só a tabela final),Ramblers de Windhoek,Young Ones de Windhoek,RSSSF; Wikipédia,"a página só traz a tabela final, sem os jogos; o Black Africa e o Tigers ganharam o play-off de rebaixamento (fora do pacote) e ficaram"
+1993,1993,1993,Premier League,12,3,,,sem jogos (só a tabela final),Chief Santos,Black Africa,RSSSF,"a página só traz a tabela final (""Reported Final Table""), sem os jogos; ela mesma avisa que os pontos do Young Ones e do Ramblers não fecham com as vitórias e os empates; o Eleven Arrows jogou como ""Black Arrows""; os dois últimos não caíram (a liga passou a 15 clubes)"
+1994,1994,1994,Premier League,15,3,,,jogos incompletos (só os 4 jogos do playoff do título),African Stars,Liverpool de Okahandja,RSSSF,"a página só traz as tabelas finais dos três grupos (sem os jogos) e os 4 jogos do playoff do título; a final (0-0) foi dada ao African Stars porque o goleiro do Liverpool se recusou a continuar na disputa de pênaltis, com 2-0 para o Stars; o Eleven Arrows jogou como ""Black Arrows"""
+1995,1995,1995,Premier League,12,3,,,sem jogos (só a classificação incompleta),Black Africa,,RSSSF,"a página só traz o campeão (Black Africa), o 3º (Civics) e os outros participantes conhecidos, sem posição (""further participants not known"")"
+1996,1996,1996,Premier League,15,3,,,sem jogos (só a classificação incompleta),Blue Waters,,RSSSF,"a página só traz o campeão (Blue Waters), o 4º (Civics), os rebaixados (Namib Woestyn e Benfica) e os outros participantes, sem posição"
+1997/98,1997,1998,Premier League,12,3,,,jogos incompletos (131 dos 132 jogos com resultado; 4 sem placar),Black Africa,Civics,RSSSF; Wikipédia,"a tabela final é a ""oficial"", que a própria página diz estar errada (um gol pró a mais que contra; o saldo do Blue Waters não fecha com nenhum arranjo dos jogos)"
+1999,1999,1999,Premier League,12,3,,,jogos incompletos (119 dos 132 jogos),Black Africa,Life Fighters,RSSSF; Wikipédia,"a página avisa que a tabela final tem ""some obvious discrepancies with the given results"""
+2000,2000,2000,Premier League,14,3,,,jogos incompletos (168 dos 182 jogos),Blue Waters,Black Africa,RSSSF; Wikipédia,"a página avisa que a tabela final ""does not fit reported results"""
+2001/02,2001,2002,Premier League,9,3,,,jogos incompletos (200 dos 240 jogos),Liverpool de Okahandja,Blue Waters,RSSSF,"a classificação é o ""Final Ranking"" da página: os pontos do 1º ao 3º, o 4º (Ramblers) sem números, a campanha do Black Africa (sem a posição; 38 pontos) e os 4 rebaixados (13º a 16º, sem a ordem); a tabela da página não tem as rodadas 12 a 15"
+2002/03,2002,2003,Premier League,16,3,,,jogos incompletos (164 dos 240 jogos com resultado; 23 sem placar),Chief Santos,Civics,RSSSF,
+2003/04,2003,2004,Premier League,16,3,,,jogos incompletos (185 dos 240 jogos com resultado; 35 sem placar),Blue Waters,Civics,RSSSF; Wikipédia,
+2004/05,2004,2005,Premier League,16,3,,,jogos incompletos (232 dos 240 jogos com resultado; 24 sem placar),Civics,Blue Waters,RSSSF; Wikipédia,
+2005/06,2005,2006,Premier League,12,3,,,pontos corridos,Civics,Ramblers de Windhoek,RSSSF; Wikipédia,
+2006/07,2006,2007,Premier League,12,3,,,pontos corridos,Civics,Oshakati City,RSSSF; Wikipédia,
+2007/08,2007,2008,Premier League,12,3,,,pontos corridos,Orlando Pirates de Windhoek,Civics,RSSSF; Wikipédia,
+2008/09,2008,2009,Premier League,12,3,,,pontos corridos,African Stars,Civics,RSSSF; Wikipédia,
+2009/10,2009,2010,Premier League,12,3,,,pontos corridos,African Stars,Orlando Pirates de Windhoek,RSSSF; Wikipédia,
+2010/11,2010,2011,Premier League,12,3,,,pontos corridos,Black Africa,Ramblers de Windhoek,RSSSF; Wikipédia,
+2011/12,2011,2012,Premier League,12,3,,,sem jogos (só a tabela final),Black Africa,Civics,RSSSF; Wikipédia,"a página só traz a tabela final, sem os jogos"
+2012/13,2012,2013,Premier League,12,3,,,pontos corridos,Black Africa,African Stars,RSSSF; ogol; Wikipédia,
+2013/14,2013,2014,Premier League,12,3,,,pontos corridos,Black Africa,African Stars,RSSSF; ogol; Wikipédia,o play-off de acesso e rebaixamento (em Tsumeb) fica de fora; o African Stars foi expulso em 25/jul e readmitido em 27/ago
+2014/15,2014,2015,Premier League,16,3,,,pontos corridos,African Stars,Black Africa,RSSSF; ogol; Wikipédia,
+2015/16,2015,2016,Premier League,16,3,,,pontos corridos,United Africa Tigers,Black Africa,RSSSF; ogol; Wikipédia,
+2017/18,2017,2018,Premier League,16,3,,,pontos corridos,African Stars,Black Africa,RSSSF; ogol; Wikipédia,
+2018/19,2018,2019,Premier League,15,3,,,pontos corridos,Black Africa,African Stars,RSSSF; ogol; Wikipédia,"o Young African foi expulso em 21/jan (escalou um jogador com documentos falsos na temporada anterior) e teve todos os resultados anulados: os jogos dele ficam de fora e vale a tabela oficial, com 15 clubes; ninguém caiu (não houve 2ª divisão e os 16 entraram na 2022/23)"
+2022/23,2022,2023,Namibia Premiership,16,3,,,pontos corridos,African Stars,Blue Waters,RSSSF; ogol; Wikipédia,
+2023/24,2023,2024,Namibia Premiership,16,3,,,pontos corridos,African Stars,FC Ongos,RSSSF; Wikipédia,
+2024/25,2024,2025,Namibia Premiership,16,3,,,pontos corridos,African Stars,Young African de Gobabis,RSSSF; ogol; Wikipédia,
+2025/26,2025,2026,Namibia Premiership,16,3,,,pontos corridos,African Stars,Eeshoke Chula Chula,RSSSF; Wikipédia,

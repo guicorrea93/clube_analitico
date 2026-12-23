@@ -113,7 +113,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` | pronto |
 | 37 | — | 125 | Ruanda (RWA) | `rwa-1` | pronto |
 | 38 | — | 126 | Zimbábue (ZIM) | `zim-1` | pronto |
-| 39 | — | 129 | Namíbia (NAM) | `nam-1` | **próximo** |
+| 39 | — | 129 | Namíbia (NAM) | `nam-1` | pronto |
 | 40 | — | 130 | Malawi (MWI) | `mwi-1` |  |
 | 41 | — | 131 | Serra Leoa (SLE) | `sle-1` |  |
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` |  |
@@ -169,7 +169,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `mad-1` Malgaxe | 62 (1960–2025/26) | 2.119 | 228 | "Coleta Madagascar (mad-1)..." (23/12; teste OK) | sim (23/12) |
 | `gnb-1` Bissau-Guineense | 50 (1974/75–2025/26) | 6.471 | 41 | "Coleta Guiné-Bissau (gnb-1)..." (23/12; teste OK) | sim (23/12) |
 | `rwa-1` Ruandês | 47 (1969–2025/26) | 4.239 | 46 | "Coleta Ruanda (rwa-1)..." (23/12; teste OK) | sim (23/12) |
-| `zim-1` Zimbabuense | 62 (1962–2026) | 6.611 | 114 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `zim-1` Zimbabuense | 62 (1962–2026) | 6.611 | 114 | "Coleta Zimbábue (zim-1)..." (23/12; teste OK) | sim (23/12) |
+| `nam-1` Namibiano | 36 (1985–2025/26) | 4.174 | 54 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -291,8 +292,15 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     2026, todas com campeão: 18 da era da Rodésia e 44 desde 1980. 2020 fica de fora (não disputado), assim como a liga
     da Rodésia e Niassalândia de 1961 e as competições de transição de 1999. Em 1962, 1966, 1973 e 1979 entra só a final
     entre os campeões das zonas ou das ligas (em 1973, também a tabela da Castle League); o Chibuku e o Black Aces são o
-    mesmo clube. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e
-    push com o ok do Guilherme. Depois, `nam-1` (Namíbia): escopo antes.
+    mesmo clube. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub
+    (9c72ac85).
+13z. `nam-1` (Namíbia): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 36 edições de 1985 a
+    2025/26, todas com campeão: 6 da NNSL (antes da independência) e 30 desde 1991. Ficam fora as ligas regionais (1961
+    a 1980), a liga paralela de 1985 a 1989, 1997, 2016/17, 2019/20, 2021/22, a liga de transição de 2021 e os play-offs
+    de acesso. De 1985 a 1996 há só tabelas, a ordem ou o campeão e os participantes; parte dos jogos de 1997/98 a
+    2004/05; 2018/19 sem os jogos do Young African (expulso). O Bucks Buccaneers (a franquia do Civics) fica separado.
+    Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok
+    do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -550,6 +558,46 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Namíbia (`nam-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):**
+  - O campeonato nacional desde a NNSL (Namibia National Soccer League, a 1ª liga nacional, ainda no Sudoeste Africano), com a Premier League e a Namibia Premiership, como a lista da RSSSF (`tablesn/namichamp.html`, "Number of Titles (including NNSL (since 1985), 36)"): 36 edições, todas com campeão, 6 da NNSL e 30 desde 1991.
+  - Temporadas: ano civil de 1985 a 1996, 1997/98 (a lista diz "1998"), 1999 e 2000 de ano civil, duas metades de 2001/02 em diante.
+  - Fora: as ligas regionais do Sudoeste Africano e o SWA Championship (1961 a 1980), a Central Football League (a liga paralela de 1985 a 1989), 1997, 2016/17, 2019/20 e 2021/22 (não disputados), a liga de transição de 2021, a 2026/27, os play-offs de acesso e rebaixamento, as copas e a 2ª divisão.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - começa em 1985 (NNSL), como a era da Rodésia no zim-1;
+  - fora as ligas regionais, a liga paralela e a liga de transição de 2021;
+  - "1997/98" como o título da página nami98;
+  - os anos parciais entram com o campeão e o que houver;
+  - 2018/19 sem os jogos do Young African (expulso), com a tabela oficial de 15 clubes (`EXCLUI_CLUBE`, novo no `conferir.py` da nam-1).
+- **De 1985 a 1996:**
+  - só a tabela final em 1986, 1988, 1991, 1992 e 1993 (`Edicao.tabelas`; a linha cujas V+E+D não somam os jogos entra como publicada, pelo `_linha_tabela_frouxa` do `ler_rsssf.py`, com a observação);
+  - a classificação incompleta (`Edicao.parcial`) em 1985 (com os 2 jogos da última rodada), 1987 (a "Top Final Table"), 1989 (só a ordem) e em 1995 e 1996 (o campeão e os participantes sem posição, como no tog-1; o 2º não é vice);
+  - 1990 só com o campeão (`SO_CAMPEAO`: as tabelas dos grupos são de 11/jul e o playoff não tem dados);
+  - 1994 com as tabelas dos 3 grupos e os 4 jogos do playoff do título (`ORDEM_FINAL` pela final e pelo 3º lugar).
+- De 1997/98 a 2004/05 há parte dos jogos (`incompleta`, com os números); 2001/02 usa o "Final Ranking" da página (`parcial`; o Black Africa sem posição, os 4 rebaixados em 13º). 2005/06 a 2025/26 estão completos, menos 2011/12 (só a tabela): as 16 tabelas fecham com a soma dos jogos. 2 pontos por vitória até 1991; 3 de 1992 em diante.
+- **Casos especiais:**
+  - 2008/09: o Chief Santos com 7 empates em 22 jogos (`CONSERTA_TEXTO`, pela soma dos jogos e pelos pontos).
+  - 2013/14: o 2-0 dado e "later annulled" (`CORRIGE`); o play-off de acesso fora, com o Rundu Chiefs rebaixado (`SITUACAO_FIXA`).
+  - 2004/05: o "Qualifying Playoff" e o play-off fora; os 6 últimos rebaixados (`SITUACAO_FIXA`).
+  - 1991: o Nampol e o Sorrento Bucs rebaixados (`SITUACAO_FIXA`).
+  - 2003/04: "1-0 or 2-1" vira só o resultado (`CONSERTA_TEXTO`).
+  - 1997/98: os "Missing Matches" ficam sem data e a linha repetida sai (`CORRIGE` descartar); `INICIO_TEMPORADA` põe os jogos de julho de 1998 no ano certo.
+  - O `CORRIGE` da nam-1 aceita `"inverte"` (mando trocado na RSSSF, que repete o mando do turno, quando o ogol dá o outro): 5 jogos em 2013/14 e 2014/15. Os confrontos repetidos sem 2ª fonte (1997/98 a 2005/06) ficam e vão para `EXPLICACOES`.
+- **Identidade pelas notas das páginas** ("new name for", "apparently played as", "were renamed", "merged"; ver `clubes_nam.py`):
+  - United Africa Tigers = Tigers = Mukorob Pelagic Tigers = Pepsi Tigers = MP Tigers; Eleven Arrows = Black Arrows; FC Ongos = Tura Magic; Julinho Athletic = Julinho Sporting; King Kauluma Palace = KK Palace; Liverpool de Okahandja = "Liverpool/SKW" (2003/04; o SK Windhoek separado).
+  - Franquias vendidas são clubes separados: o Bucks Buccaneers (2024/25 em diante, a vaga do Civics comprada pelo Orlando Pirates; o "Civics" das rodadas 1 a 7 de 2024/25 é ele) e o Civics; o Ramblers e o UNAM.
+  - Nomes com a cidade: Orlando Pirates de Windhoek (rsa-1), Liverpool de Okahandja, Chelsea de Grootfontein, Benfica de Tsumeb, Ramblers de Windhoek, Young Ones de Windhoek, Young African de Gobabis, Young Chiefs de Oshakati, United Stars de Rundu, Citizens de Windhoek, Hotspurs de Windhoek, Rebels de Windhoek, Blue Boys de Swakopmund, Friends, Flamingoes e Deportivo Alaves de Rehoboth. Com o país: Challengers (Namíbia).
+- **ogol** ("Liga Namibiana", id 2090, `ogol.com.br/competicao/liga-namibiana`; o seletor vem da página da competição, conferida pelo canonical):
+  - A 1ª tentativa devolveu o Campeonato Gaúcho 1980, e a 2014/15 parou na página 4 e foi baixada de novo.
+  - Tem jogos de 2012/13 a 2024/25, sem 2016/17 e 2023/24; as edições de 1986/87 a 2011/12 estão vazias. São 1.650 jogos casados (3º passo do `outras_fontes`, o do zim-1).
+  - Troca o mando em 20 jogos (2012/13 a 2015/16, `EXPLICACOES`).
+  - Repete 4 jogos de 2014/15 com dois ids.
+  - Chama o Okahandja United de 2018/19 de "Liverpool Okahandja" (regra por ano no `clubes_nam.py`).
+- **Wikipédia:**
+  - as listas de campeões do en ("Namibia Premier League", 1990 a 2018–19; "Namibia Premiership", 2022–23 em diante, com o vice) e do fr ("Palmarès", 1991 a 2025/26): batem em 31 de 31 e 30 de 30;
+  - a lista "Top goalscorers" do en (artilheiros com duas fontes em 4 anos, 2004/05 a 2007/08);
+  - os artigos de temporada en (8) e fr (24, predefinição "Foot classement") como 3ª fonte da tabela.
 
 **Zimbábue (`zim-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a Rhodesia National Football League de 1962 (Castle League, RNFL, NPSL, Premier Soccer League), como a lista da RSSSF (`tablesz/zimbchamp.html`, "Number of Titles (62; 44 since independence, 18 before)") e a Wikipédia en ("List of Zimbabwean football champions"): 62 edições, todas com campeão. Temporadas: ano civil, menos 1998/99 e 2021/22; a página "1999/2000" é a edição 2000. Fora: 2020 (não disputado), a liga da Rodésia e Niassalândia de 1961, as ligas locais de antes de 1962, a South Zone Soccer League de 1977, as copas e as divisões de baixo.
@@ -1455,6 +1503,26 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Namíbia):**
+- **Páginas:**
+  - As páginas são `namiYY.html` até 2009 (a 1997/98 é a `nami98`, a 1999 a `nami99`, a 2000 a `nami00`) e `namiYYYY.html` de 2010 em diante (a 2009/10 é a `nami2010`). Não existem a `nami97`, a `nami01`/`nami2001` nem a `nami2027`. Não há página `nation.html`; a lista é a `namichamp.html`.
+  - A lista tem duas contagens ("since 1991", 30; "including NNSL", 36) e um bloco "Number of Titles (NNSL, 6)" no meio, que o `campeoes()` pula.
+- **Início e fim da liga:**
+  - A liga começa no título "NNSL Super league" (até 1988), "Premier League", "\"Tafel Lager\" Premier League", "(MTC) Namibia Premier League" ou "Namibia Premiership"; de 2009/10 em diante, repetido no índice do topo (vale o último dos 40 primeiros).
+  - Acaba na liga paralela (Central Football League), nas copas (NFA Cup, Mainstay, JPS, FNB, Bidvest, Debmarine, Newspaper Cup, Standard Bank), na 2ª divisão ("Second Level", "First Division") e nos play-offs ("Promotion/Relegation Playoff", "Qualifying Playoff", 2004/05).
+  - A tabela final vem no começo e de novo no fim.
+- **Formatos que enganam o leitor:**
+  - A cidade vem entre colchetes depois dos números ("[Windhoek]") e vai para junto do nome.
+  - "Final Round [Oct 20]" (1985) é a última rodada, não uma fase.
+  - "Table (missing rounds 12-15)" (2001/02) e "Halfway Table" são parciais; "Reported Table (Oct 3)" (1991) é a classificação.
+  - As tabelas antigas trazem linhas em que V+E+D não dão os jogos (1988, 1991) e marcas "[??]" e "[?!]" (1988, 1993).
+  - " .Clube" é empate com o de cima (1985, 2001/02), mas depois de uma linha em branco é posição desconhecida (o Black Africa de 2001/02).
+  - 1995 e 1996 são só listas de participantes ("(champions)", "(3rd)", "(relegated)").
+- **Notas e jogos à parte:**
+  - Notas que o leitor lia como jogo vão para o `IGNORAR`: "Rounds 12-15 missing", "In rounds 11 and 12 ..." e "Liverpool lost 0-3 at home (to Ramblers?)".
+  - 1997/98 usa nomes curtos ("Pirates", "Stars", "Rollers", "Fighters"), "Missing Matches" sem data e "Rollers v Chief Santos [away win]".
+  - Em 2018/19 os jogos anulados do Young African vêm entre colchetes e a campanha dele na linha de baixo ("record at expulsion").
 
 **RSSSF (Zimbábue):**
 - As páginas são `zimbYY.html` até 2009 e `zimbYYYY.html` de 2010 em diante; não existem as de 1964, 1965, 1967 a 1970, 1972, 1974, 1975, 1977, 1978, 1982, 1998 e 2022 (a 2021/22 é a `zimb2021`). A `zimb2020` só tem a copa.

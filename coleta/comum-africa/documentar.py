@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -763,6 +763,37 @@ PENDENCIAS: dict[str, list[str]] = {
         "de Harare juntos; franquias vendidas separadas (Blackpool x Motor Action, Tanganda x Mutare United, Grain "
         "Tigers x Arcadia United, Eastern Lions x Bantu Rovers); State House Tornados x Tornadoes de 1988. O ogol "
         "chama o Eastern Lions de 2008 de \"Bantu Rovers\" e troca o mando em 4 jogos (2009 e 2015).",
+    ],
+    "nam-1": [
+        "1985 a 1996 pela página de cada temporada da RSSSF: só a tabela final em 1986, 1988, 1991, 1992 e 1993 "
+        "(1988, 1991 e 1993 com linhas que a própria página marca como inconsistentes); a classificação incompleta em"
+        " 1985 (os pontos dos 4 primeiros, com 2 jogos), 1987 (\"Top Final Table\") e 1989 (só a ordem); 1990 só com o "
+        "campeão (as tabelas dos grupos são de 11/jul e o playoff do título não tem dados); 1994 com as tabelas dos "
+        "grupos e os 4 jogos do playoff; 1995 e 1996 só com o campeão e os participantes, sem posição. Fonte que "
+        "resolveria: o arquivo da Namibia Football Association, The Namibian, New Era ou Republikein.",
+        "Decisões do Guilherme (23/12, opção A em todas): começa em 1985 com a NNSL; fora as ligas regionais do "
+        "Sudoeste Africano e o SWA Championship (1961 a 1980), a Central Football League (1985 a 1989) e a liga de "
+        "transição de 2021; a temporada de jul/1997 a jul/1998 é a \"1997/98\" (a lista diz \"1998\"); os anos parciais "
+        "entram com o que houver; 2018/19 sem os jogos do Young African (expulso), com a tabela oficial de 15 clubes."
+        " Fora também 1997, 2016/17, 2019/20, 2021/22 (não disputados) e os play-offs de acesso e rebaixamento (1990,"
+        " 1991, 1992, 2004/05, 2013/14).",
+        "1997/98 a 2004/05 com parte dos jogos (de 119 a 232 por temporada; em 2002/03, 2003/04 e 2004/05 muitos só "
+        "com o vencedor) e 2001/02 com a classificação do \"Final Ranking\" (o Black Africa sem posição, os 4 "
+        "rebaixados empatados em 13º); confrontos com o mesmo mando nos dois turnos, sem 2ª fonte, em 1997/98 (11), "
+        "1999 (1), 2001/02 (15), 2002/03 (4), 2003/04 (11), 2004/05 (3) e 2005/06 (1). As 16 tabelas de 2005/06 a "
+        "2025/26 fecham com a soma dos jogos (2008/09 com a linha do Chief Santos corrigida pela soma; 2013/14 com o "
+        "2-0 anulado; 5 mandos de 2013/14 e 2014/15 trocados pelo ogol).",
+        "Artilheiros com duas fontes em 4 anos (2004/05 a 2007/08; COD1-009): 2001/02 e 2003/04 divergem (RSSSF 27 e "
+        "29, Wikipédia 29 e 30), a RSSSF não dá artilheiro nos outros anos e os de 2022/23 em diante só estão na "
+        "Wikipédia; 1987 (Dawid Snewe, 37) só na RSSSF. Autores dos gols em 543 de 11.204 gols (2003/04, 2007/08, "
+        "2009/10 e 2010/11); cartões, nenhum.",
+        "Identidade a conferir: United Africa Tigers = Tigers = Mukorob Pelagic Tigers = Pepsi Tigers = MP Tigers = B"
+        " & S Tigers; Eleven Arrows = Black Arrows (1993 e 1994) e o \"Explorers Eleven Arrows\" da lista de 1996; FC "
+        "Ongos = Tura Magic; Julinho Athletic = Julinho Sporting; Liverpool de Okahandja = \"Liverpool/SKW\" (2003/04; "
+        "o SK Windhoek de 2005/06 em diante separado); Bucks Buccaneers separado do Civics (\"Orlando Pirates "
+        "purchased the premier league status of Civics\", 2024/25); Ramblers x UNAM (franquia vendida em 2014); Nampol"
+        " x Khomas NAMPOL. O ogol chama o Okahandja United de 2018/19 de \"Liverpool Okahandja\", troca o mando em 20 "
+        "jogos de 2012/13 a 2015/16 e repete 4 jogos de 2014/15.",
     ],
 }
 
