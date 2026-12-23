@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (irq-1 completo no GitHub: fd2311c8 + 32fe060c; jor-1 no GitHub, b7baea5c; vie-1 completo: parte 1 no GitHub, 9a37b7eb; parte 2 pronta, sem commit).
+Última atualização: 23/12/2026 (lote 1 do multiagente no GitHub: sgp-1 74075eda, idn-1 8ce1db61, cam-1 dff27728, oma-1 dcf013f3, kuw-1 e033d545, bhr-1 12ddd33d, tkm-1 71005a9e; vie-1 completo no GitHub: 9a37b7eb + ec1b1188).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -62,7 +62,14 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | eaf5088a + b5f8cb16 (no GitHub) | não |
 | `irq-1` Iraquiano | 53 (1974/75–2025/26) | 14.216 | 80 | fd2311c8 + 32fe060c (no GitHub) | não |
 | `jor-1` Jordaniano | 74 (1944–2025/26) | 4.016 | 40 | b7baea5c (no GitHub) | não |
-| `vie-1` Vietnamita | 43 (1980–2025/26) | 4.870 | 58 | 9a37b7eb + parte 2 sem commit | não |
+| `vie-1` Vietnamita | 43 (1980–2025/26) | 4.870 | 58 | 9a37b7eb + ec1b1188 (no GitHub) | não |
+| `sgp-1` Singapuriano | 51 (1975–2025/26) | 4.197 | 42 | 74075eda (no GitHub) | não |
+| `idn-1` Indonésio | 43 (1979/80–2025/26; 2016 não oficial) | 8.893 | 102 | 8ce1db61 (no GitHub) | não |
+| `cam-1` Cambojano | 41 (1982–2025/26) | 2.219 | 53 | dff27728 (no GitHub) | não |
+| `oma-1` Omanense | 51 (1975/76–2025/26) | 4.087 | 40 | dcf013f3 (no GitHub) | não |
+| `kuw-1` Kuwaitiano | 64 (1961/62–2025/26) | 3.885 | 19 | e033d545 (no GitHub) | não |
+| `bhr-1` Bareinita | 70 (1956/57–2025/26) | 2.816 | 25 | 12ddd33d (no GitHub) | não |
+| `tkm-1` Turcomeno | 34 (1992–2026) | 3.740 | 33 | 71005a9e (no GitHub) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -90,14 +97,14 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 11 | China | 43,897 | `chn-1` | pronto (eaf5088a + b5f8cb16) |
 | 12 | Iraque | 42,846 | `irq-1` | pronto (fd2311c8 + 32fe060c) |
 | 13 | Jordânia | 40,880 | `jor-1` | pronta (b7baea5c) |
-| 14 | Vietnã | 37,241 | `vie-1` | pronto: parte 1 (9a37b7eb) + parte 2 (**sem commit**) |
-| 15 | Singapura | 38,088 | `sgp-1` | |
-| 16 | Indonésia | 32,309 | `idn-1` | |
-| 17 | Camboja | 31,474 | `cam-1` | |
-| 18 | Omã | 29,888 | `oma-1` | |
-| 19 | Kuwait | 29,795 | `kuw-1` | |
-| 20 | Bahrein | 29,174 | `bhr-1` | |
-| 21 | Turcomenistão | 27,040 | `tkm-1` | |
+| 14 | Vietnã | 37,241 | `vie-1` | pronto: parte 1 (9a37b7eb) + parte 2 (ec1b1188) |
+| 15 | Singapura | 38,088 | `sgp-1` | pronto (74075eda) |
+| 16 | Indonésia | 32,309 | `idn-1` | pronto (8ce1db61) |
+| 17 | Camboja | 31,474 | `cam-1` | pronto (dff27728) |
+| 18 | Omã | 29,888 | `oma-1` | pronto (dcf013f3) |
+| 19 | Kuwait | 29,795 | `kuw-1` | pronto (e033d545) |
+| 20 | Bahrein | 29,174 | `bhr-1` | pronto (12ddd33d) |
+| 21 | Turcomenistão | 27,040 | `tkm-1` | pronto (71005a9e) |
 | 22 | Hong Kong | 23,732 | `hkg-1` | |
 | 23 | Líbano | 23,667 | `lib-1` | |
 | 24 | Índia | 20,417 | `ind-1` | |
@@ -316,7 +323,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
    - nomes com a cidade quando já são de clubes de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Hussein de
      Irbid, Olympic Club de Amman...); Al-Wehdat = Al-Deffatain; Shabab Al-Ordon = Al-Qadisiya (a confirmar).
 
-12. **Vietnã (`vie-1`): parte 1 no GitHub (9a37b7eb, 22/12); parte 2 pronta, sem commit** (teste de carga OK: 26 edições, 3.835 jogos, 39 clubes).
+12. **Vietnã (`vie-1`): parte 1 no GitHub (9a37b7eb, 22/12); parte 2 no GitHub (ec1b1188)** (teste de carga OK: 43 edições, 4.870 jogos, 58 clubes).
    Escopo na seção 7 (opção A, 1980 a 2025/26, as 43 edições da lista de campeões da RSSSF), em duas partes: a 1 com as
    26 de tabela única (1997, 1998, 1999/00 a 2025/26 menos 2020, 2021 e 2023); a 2 com 1980 a 1996, 2020, 2021 e 2023
    (em fases; `importar.PARTE_2_PENDENTE`, `parte2.py` ainda sem as fases). Recado no fim de `docs/coleta/pedidos-asia.md`.
@@ -338,6 +345,152 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      1986 a 1996 pelo `wiki_fases.py` (seções do artigo da Wikipédia: sports table "WDL"/"WL"/"WL PK", tabela comum ou
      lista, footballbox; 1986 com os 5 jogos do Cảng Sài Gòn da RSSSF); o vice de 1991 pela Wikipédia
      (`explicacoes.VICE`).
+
+13. **Singapura (`sgp-1`): no GitHub (74075eda, 23/12)** (teste de carga OK: 51 edições, 4.197 jogos, 39 clubes novos).
+   Escopo na seção 7: opção A, de 1975 a 2025/26, as 51 edições da contagem "since 1975" da RSSSF.
+   - O que entra: a NFL Division One (1975 a 1987), a FAS Premier League (1988 a 1995) e a S.League/SPL (1996 a 2025/26).
+   - 1995: o campeão é o Geylang International, decisão do Guilherme de 23/12.
+   - Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tabless/`: as páginas que a `singchamp.html` liga; o arquivo de cada temporada pelo título, em `rsssf/paginas.json` (`sing2025.html` é a 2024/25).
+   - ogol "liga-singapura" (id 516): jogos de 2008 em diante; o seletor só aparece na página da edição 2026/27 (219749).
+   - Wikipédia: os artigos da liga, as temporadas desde 1996 e os clubes.
+   Modelo: `vie-1` (copiado). O `parte2.py` tem duas funções: `edicao_series` (1996) e `edicao_acumulada` (2013 e 2014).
+   O que a liga tem de diferente:
+   - por período:
+     - só o campeão: 1975 a 1978, 1980, 1981, 1987 (`SO_CAMPEAO`, as tabelas parciais da RSSSF fora), 1988 e 1990;
+     - vice pela Wikipédia (`explicacoes.VICE`): 1975 a 1981;
+     - só tabela: 1979, 1982 a 1986, 1989, 1991, 1992 e 1994 (1994 com os 18 jogos do Perth);
+     - só a ordem dos primeiros: 1993 e 1995 (`SO_ORDEM`);
+     - 2011 com os jogos do ogol (a RSSSF só tem a tabela);
+   - formatos:
+     - 1996 em duas séries (Tiger Beer e Pioneer) e final; do 3º em diante, a soma das séries;
+     - 2013 e 2014: fase regular e grupos do título e do rebaixamento com os pontos acumulados;
+     - 2003 com o empate decidido nos pênaltis ("2/3" na tabela, "[3-2 on penalties]" nos jogos); o ponto a mais fica em `ajuste_pontos`;
+   - datas: 2024/25 começou em maio (`ler_rsssf.JANELA` e `virou`);
+   - jogos especiais:
+     - o DPMM foi anulado em 2009 e em 2020;
+     - 2020: jogo dado que a RSSSF não marca (`AWD` com `data`, `TABELA_CORRIGE` na classificação);
+     - punições com o motivo em `PUNICAO`;
+   - nomes: o nome do jogo pode ter parênteses ("Albirex Niigata (S)"): o `JOGO` não corta mais no "(";
+   - identidade (`clubes_sgp.py`; regra D-29 a pelos artigos dos clubes):
+     - Warriors = SAF = SAFSA;
+     - Lion City Sailors = Home United = Police SA (a confirmar);
+     - Tanjong Pagar United = Tiong Bahru;
+     - Balestier Khalsa = Balestier Central/United;
+     - Hougang United = Sengkang/Marine Castle;
+     - Gombak United = Redhill Rangers;
+     - Singapore Lions de 1995 = Singapore FA (o do banco);
+   - países dos convidados: Albirex (S) JPN, Étoile FRA, Super Reds KOR, os chineses CHN, DPMM BRU, Harimau Muda MAS, Perth e Darwin AUS.
+
+14. **Indonésia (`idn-1`): no GitHub (8ce1db61, 23/12)** (teste de carga OK: 43 edições, 8.893 jogos, 102 clubes).
+   Escopo na seção 7 (opção A, de 1979/80 a 2025/26, as 43 edições da lista de campeões da RSSSF, `indochamp.html`): Galatama (13), Liga Indonesia (13), ISL (7), TSC 2016 (não oficial, `oficial` = "não", como a D-53 B do Japão), Liga 1/Super League (9). 1997/98, 2015 e 2020 entram sem campeão, com a tabela da parada; fora a Perserikatan, a LPI e 2026/27. Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablesi/`: a página de cada temporada em `edicoes.ARQUIVO`; "1980/82" é `indo82`, "1990" é `indo90` (título "1989/90"), "1990/92" é `indo92` (título "1991/92");
+   - ogol "liga-indonesia" (id 629): jogos em 2008/09, 2009/10 e de 2017 em diante; o rótulo "2019/20" é a 2020 (`fontes.OGOL_ROTULO`);
+   - Wikipédia: temporadas com as tabelas dos grupos e, em 1979/80, 2004 e de 2008/09 em diante, a matriz; os artigos dos clubes em `wikipedia/clubes/`, também em indonésio, com o "#ALIH" seguido.
+   Modelo: `vie-1` (copiado; sem `wiki_fases.py`, porque a RSSSF tem todas as fases). O que a liga tem de diferente:
+   - o trecho da liga em cada página: `edicoes.TRECHO` nas de tabela única; `parte2.FASES` nas 15 em fases, com regex de começo e fim e o grupo pelo título ("Wilayah Barat" -> "Grupo Oeste", "Group K (in Gresik)");
+   - os formatos de data e de jogo viram o formato comum em `ler_rsssf._formatos`: "12-10-1980: A 0-3 B", "24-9-1996, A-B 5-1", "11/11/1990", " 1-11-98", "A vs B 1-0" (1994/95), sempre com `[ \t]` para não passar da linha; o ano pela `edicoes.JANELA` (mês do começo e, em 1979/80 e 2007, o último mês do ano de fim depois da virada);
+   - a tabela de confrontos sem a linha dos códigos (1998/99, `_cruzada_sem_cab`), que completa as rodadas e vale sobre a lista (`fontes.CRUZADA_PRIMEIRO`); o visitante com a cidade ("Persiba (Bantul)", 2014); a nota no meio do nome da tabela ("Pupuk Kaltim [PKT]"); o "4(0)" dos empates fora de 1986/87 (`PONTOS_VITORIA`);
+   - identidade com muitas mudanças de cidade e vendas de franquia (`clubes_idn.py`, critério na docstring): o "Persebaya" da ISL de 2014 e 2015 é o Bhayangkara; o ogol chama o Putra Samarinda de 2009/10 de "Bali United" e o PS TNI de 2017 de "Persiram" (`_pela_temporada`);
+   - o artilheiro publicado pela RSSSF (`explicacoes.ARTILHEIRO_RSSSF`); as tabelas dos grupos conferidas com as da Wikipédia (`wiki.tabelas`).
+
+15. **Camboja (`cam-1`): no GitHub (dff27728, 23/12)** (teste de carga OK: 41 edições, 2.219 jogos, 53 clubes).
+   Escopo na seção 7 (opção A, 1982 a 2025/26, as 41 edições da contagem de títulos da RSSSF; 1982 a 1999 e 2002 só com
+   o campeão; fora 1965, 2001, 2003, 2004 e 2026/27). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em
+   `tablesc/` (as páginas que a `cambodchamp.html` liga; a temporada pelo título, `cambod2024.html` é a de 2023/24),
+   ogol "liga-camboja" (id 1814; jogos de 2010 em diante; "2023" = 2023/24 e "2025" = 2024/25, `fontes.OGOL_ROTULO`;
+   cache em `data/cache/ogol-cam-1/`), Wikipédia (temporadas: tabela e, de 2016 em diante, a matriz; clubes). Modelo:
+   `vie-1` (copiado; `parte2.py` refeito para os playoffs). O que a liga tem de diferente:
+   - três formatos: tabela única (`importar.edicao`: 2007, 2008, 2011, 2014, 2016, 2018, 2019); primeira fase e playoff
+     dos 4 primeiros (`parte2.FASES`: 2000, 2005, 2006, 2009, 2010, 2012, 2013, 2015 em ida e volta, 2017 em escada com a
+     "Primeira rodada do mata-mata"); fase regular e grupos com os pontos acumulados (`parte2.ACUMULADAS`: 2020, 2021,
+     2024/25, 2025/26; 2022 e 2023/24 só com o Top-4 e o resto pela fase regular, em três turnos);
+   - 2005 a 2008 parciais: `parte2.MANUAL` (2005 o topo da tabela; 2007 só jogos, saldo e pontos), `ORDEM`/`SO_ORDEM`
+     (2006: a tabela da 4ª rodada e a "Top Final Table", a classificação sem números); 2008 com placares sem o hífen
+     (`SEM_HIFEN`) e o saldo real na observação; datas em faixa ("[Jul 9-12]") sem a data (`ler_rsssf.FAIXA`); autores
+     sem minuto ("Khim Borey (2)", "Chan Rithy 1-1": `ler_rsssf._sem_minuto`); o minuto da prorrogação fica como está;
+   - ogol: o mando trocado conta à parte (`importar.conferir`; 2014: 6 jogos com o mando do ogol onde a RSSSF repete o
+     mandante); o Wat Phnom de 2010 com o nome do Chhlam Sakmut (`OGOL_CORRIGE`); 2011 e a primeira fase de 2012 só pelo
+     ogol (a RSSSF tem só a tabela);
+   - identidade (D-29 a, motivos no `clubes_cam.py`): Royal Cambodian Armed Forces = Ministry of Defense (1985, 1986, 1993;
+     a RSSSF conta à parte) = National Defense Ministry = Tiffy Army; MOI Kompong Dewa = Nokorbal Cheat (2000) = National
+     Police Commissary = Ministry of Interior FA; Phnom Penh Crown = Samart/Hello/PP United/PP Empire; Angkor Tiger =
+     TriAsia = Cambodian Tiger; "Military Police de Phnom Penh" (o nome já é de Uganda); Kampong Cham (2019) = campeão de
+     1988 (a confirmar).
+
+16. **Omã (`oma-1`): no GitHub (dcf013f3, 23/12)** (teste de carga OK: 51 edições, 4.087 jogos, 40 clubes).
+   Escopo na seção 7 (opção A, de 1975/76 a 2025/26, as 51 edições da lista de campeões da RSSSF; 2020/21 sem campeão, abandonada; a diferença com a Wikipédia e o ogol, que não têm 1975/76 e dão um título a menos ao Fanja, fica na observação; 2026/27 fora). Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes: RSSSF em `tableso/` (a temporada pelo título, "Oman 1999/2000" -> "1999/00"; o link de 2025/26 da `omanchamp.html` é `oman2065.html`, erro de digitação, e o `baixar_rsssf.py` troca por `oman2026.html`); ogol "liga-oma" (id 3360; jogos de 2016/17 em diante; a temporada pelo rótulo do seletor); Wikipédia (temporadas: tabela e, de 2003/04 a 2016/17 e em 2024/25, a matriz; clubes); Sportytrader e Sportradar em dois jogos de 2025/26. Modelo: `jor-1` (copiado), com o `parte2.py` simplificado só para 1985/86.
+   O que a liga tem de diferente:
+   - as páginas de 2009/10 em diante começam pelo índice das competições (o corte só vale depois de ver a liga; nas anteriores, o primeiro título de copa já corta); a mesma página traz a Sultan Qaboos Cup, a Prime Cup, a Professional Cup e a 1ª divisão (2º nível); 2019/20 parou pela covid e voltou em outubro de 2020 (`ler_rsssf.PAUSA`: as datas depois da nota ficam no 2º ano); jogo dado com o motivo continuado na coluna da direita da linha de baixo ("[Feb 20]   suspended player]" não vira título);
+   - edições sem tabela inteira: 1975/76 só com a decisão Fanja 4-0 Rowi (`explicacoes.EXTRAS`, fase "Final"); 1983/84 só a ordem (`importar.ORDEM`); 1994/95 e 2001/02 só os primeiros (`SO_PONTOS`; 2001/02 conferida com a tabela da 11ª rodada, `PARCIAL`); o desempate do título de 1994/95 com a data do ogol (fase "F"); 1985/86 em fases (`parte2.py`, só tabelas); desempates do título (1994/95, 2011/12, 2012/13) e do 2º lugar (1998/99) como fases próprias;
+   - jogos de 2010/11 e 2011/12 pela matriz da Wikipédia (sem data); de 2025/26 pelo ogol, que tem mandos e placares invertidos: `JOGO_CORRIGE` com fonte externa, e o par com o mesmo mando nos dois jogos virado quando fecha a tabela da RSSSF; o ogol de 2018/19 é incompleto e errado (fica a RSSSF); o ogol chama o Al-Seeb de "Al-Shabab Seeb" em 2019/20, 2021/22 e 2022/23 e o Muscat de "Al-Ahli Muscat" em 2019/20 (`OGOL_CORRIGE`);
+   - o mando dos pares que a lista da RSSSF dá com o mesmo clube na frente vem da matriz da Wikipédia ou do ogol, com os autores no lado certo (`virado`); onde não há outra fonte (1998/99 a 2002/03), fica a lista e a nota na edição;
+   - identidade: Salalah = Al-Hilal (a nota da RSSSF de 2010/11 está errada; o Al-Ittihad de Salalah é outro clube); Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa (fusões, a confirmar); Al-Nahda de Buraimi e Buraimi separados; nomes com a cidade (Al-Nasr de Salalah, Al-Oruba de Sur, Al-Shabab de Barka...).
+
+17. **Kuwait (`kuw-1`): no GitHub (e033d545, 23/12)** (teste de carga OK: 64 edições, 3.885 jogos, 19 clubes).
+   Escopo na seção 7: opção A, de 1961/62 a 2025/26, as 64 edições da lista de campeões da RSSSF. 1990/91 não houve (Guerra do Golfo). De 1961/62 a 1982/83 só a tabela e os desempates do título. Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablesk/`: as páginas que a `kuwchamp.html` liga, com a temporada pelo título ("Kuwait 2001" é a de 2000/01). 1961/62 a 1978/79 em duas páginas por década (`kuw60s`, `kuw70s`), que o `ler_rsssf.texto` corta pela linha da temporada.
+   - ogol "liga-do-kuwait" (id 593): jogos de 2004/05 em diante, com a temporada pelo rótulo do seletor.
+   - Wikipédia: temporadas, com tabela de 1961/62 a 1973/74 e de 1983/84 em diante e matriz em 2012/13, 2024/25 e 2025/26; e os clubes.
+   Modelo: `vie-1` (copiado). O que a liga tem de diferente:
+   - Cortes da liga: a página traz as copas (Emir, Crown Prince, Federation, Super, Kharafi), a repescagem e a "Division 1" (`FORA_DA_LIGA`). 2002/03 foi jogada toda em 2003 (`ANO_FIXO`). Placares sem hífen em 2003/04 e 2004/05 (`SEM_HIFEN`). Autores com os minutos entre parênteses em 1999/2000 e o separador ")- ".
+   - Jogos dados: um 0-3 dado aos dois clubes em 2015/16 (`ambos`, a tabela conta a derrota para os dois). O jogo dado da RSSSF só vale sobre o jogo do ogol casado pela data: o código herdado trocava o jogo errado do mesmo par.
+   - Mando repetido (os dois jogos do par com o mesmo mando na lista): `importar.mando_repetido` troca o mando pelo ogol no mesmo dia, ou pela matriz da Wikipédia (13 jogos). Os lados dos autores trocam junto (`lados_trocados`).
+   - Temporadas em fases (`parte2.FASES`):
+     - 1991/92 e 1993/94: grupos só com a tabela e o mata-mata; em 1991/92 também a repescagem interna.
+     - 1995/96: o hexagonal com bônus. A RSSSF só tem as rodadas 7 a 10, no formato "Kazma 2 (B Hajji, C Branco) Kheetan 0" (`_jogos_1996`).
+     - 1996/97 e 2003/04: semifinais de ida e volta, com gols fora de casa. Em 2003/04 também o "Silver 4" (disputas do 5º e do 7º lugar).
+     - 1998/99: três grupos com bônus e quartas.
+     - 1999/2000: "Premier League" e "First Division" como dois grupos da segunda fase. A 14ª rodada repete a 7ª (`RODADA_REPETIDA`, fica com nota).
+     - 2004/05: "Golden 4" e "Silver 4".
+     - 2020/21: a "First League" fica fora, porque é a 2ª divisão.
+   - 2022/23 a 2025/26: `parte2.edicao_acumulada`, com o grupo do título e o do rebaixamento de pontos acumulados. 2025/26 com os jogos do ogol (a RSSSF só tem as tabelas).
+   - Nomes com a cidade nos nomes árabes comuns: Al-Arabi e Al-Qadsia de Kuwait City, Al-Nasr de Jleeb Al-Shuyoukh, Al-Shabab de Ahmadi, Al-Yarmouk de Mishref, Al-Tadamon de Farwaniya, Al-Sahel de Abu Halifa. Os times de escola e da polícia de 1961/62 a 1963/64 são clubes à parte. O Al-Tadamon de depois da falência de 2015/16 é o mesmo clube (a confirmar).
+
+18. **Bahrein (`bhr-1`): no GitHub (12ddd33d, 23/12)** (teste de carga OK: 70 edições, 2.816 jogos, 25 clubes).
+   Escopo na seção 7: opção A, de 1956/57 a 2025/26, as 70 edições da lista de campeões da RSSSF, "Number of Titles (70, since 1957)". Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes: RSSSF em `tablesb/` (as 34 páginas que a `bahchamp.html` liga; a temporada sai do título, e os títulos de um ano só são o ano final: "Bahrain 2004" é a 2003/04, "Bahrain 2002" é a 2001/02), ogol "liga-barenita" (id 821; jogos em 2009/10, 2012/13, 2013/14 e de 2015/16 em diante; cache em `data/cache/ogol-bhr-1/`), Wikipédia em inglês (temporadas: tabela de 1983/84 em diante e matriz em 2009/10, 2011/12, 2019/20 e de 2022/23 em diante; clubes) e em árabe (clubes, `wikipedia/clubes_ar/`). Modelo: `vie-1` (copiado; sem o `wiki_fases.py`). O que a liga tem de diferente:
+   - 36 edições só com o campeão: 1956/57 a 1982/83, 1985/86 a 1987/88, 1989/90 a 1993/94 e 1996/97;
+   - edições só com a tabela:
+     - 1983/84 só com jogos e pontos (`importar.SO_PONTOS`; o único jogo da página é a final da copa, `SEM_JOGOS_RSSSF`);
+     - 1988/89 só com a tabela do meio do turno (`MEIO_TURNO`: vai para tabelas_publicadas, e a classificação final tem só o campeão);
+     - 1984/85, 1997/98 e 2010/11 (os que desistiram em 2010/11 saem da tabela, e os jogos deles foram anulados);
+     - 1994/95, com 6 resultados soltos;
+   - em fases pelo `parte2.py`:
+     - 1995/96, só o quadrangular final;
+     - 1999/00: 1ª fase em 2 grupos, 2ª fase em 2 grupos, grupo do rebaixamento, semifinais de ida e volta, 3º lugar e final. Na ordem das fases o grupo do rebaixamento vem antes do mata-mata (`"do_inicio"`), e na classificação fica entre a 2ª fase e a 1ª (`"ordem_clf"`). O abandonado East Riffa 0-2 Muharraq foi mantido (`CONSERTA_TEXTO`);
+   - datas:
+     - 1998/99 com só o intervalo de dias da rodada ("Round 2 [Dec 2-4]"): o jogo fica sem data e com o intervalo na observação (`ler_rsssf`, "intervalo");
+     - 2019/20 parada pela covid e retomada de agosto a outubro de 2020 (`explicacoes.RETOMADA`);
+     - 2025/26 pelo ogol, com um jogo copiado de outra rodada (`JOGO_CORRIGE`);
+   - 2000/01 só com o 1º turno; 2011/12 pela matriz da Wikipédia (86 de 90, sem data);
+   - mando: a lista da RSSSF às vezes põe o mesmo clube na frente nos dois jogos do par (quase todo jogo é no Estádio Nacional). Onde a matriz da Wikipédia tem os dois jogos, o mando sai dela;
+   - autores sem o minuto em 2003/04 ("Salim Khalifa (2)", `importar._sem_minuto`);
+   - identidade (`clubes_bhr.py`):
+     - Al-Riffa = West Riffa;
+     - Bahrain Club = Bahrain (+ Al-Khaleej);
+     - Al-Hidd = Al-Sahel (fusão de 2002, renomeada Al-Hadd em 2006/07);
+     - Al-Najma = Al-Hilal = Al-Wehda = Al-Arabi, o campeão de 1974/75, pela linhagem do artigo em árabe (a confirmar);
+     - nomes com a cidade (Al-Ahli de Manama, Al-Ittifaq de Maqaba, Al-Tadamun de Buri...) ou com o país quando ela não é conhecida (Al-Nasr (Bahrein), Al-Khaleej (Bahrein)).
+
+19. **Turcomenistão (`tkm-1`): no GitHub (71005a9e, 23/12)** (teste de carga OK: 34 edições, 3.740 jogos, 33 clubes). Escopo na seção 7: opção A, de 1992 a 2026, as 34 edições da Ýokary Liga desde a independência, pela lista de campeões da RSSSF (`turkmchamp.html`). Fica de fora o campeonato da RSS Turcomena (1937/38 a 1991). Recado no fim de `docs/coleta/pedidos-asia.md`.
+   Fontes:
+   - RSSSF em `tablest/` (as páginas que a `turkmchamp.html` liga; a temporada sai do título da página, em `rsssf/paginas.json`; `turkm98.html` é a de 1997/98 e `turkm99.html` a de 1998/99; as de 2025 e 2026 em UTF-16);
+   - ogol "liga-turcomenistao" (id 1962; jogos de 2012 em diante, menos 2016; dois ids para 2015, e o certo é o 93172; os rótulos "1998" e "1999" são 1997/98 e 1998/99, em `baixar_ogol.ROTULO`);
+   - Wikipédia (temporadas com a tabela e, em 2009 a 2011, 2013 a 2015 e de 2019 em diante, a matriz; não existe o artigo de 2022; os artigos dos clubes).
+   Modelo: `vie-1` (copiado; `parte2.py` reescrito só para 1993 e 1997/98). O que a liga tem de diferente:
+   - tabela de confrontos de 1992 a 1994 ("Crosstable", com a linha dos códigos "KOP NEB ..." e "XXX" na diagonal; `ler_rsssf._cruzada`), com os W.O. "+:-" e "-:+" sem placar e com o vencedor (a tabela conta a vitória e não conta gols);
+   - jogos com o traço entre os clubes e o placar no fim ("Bezmeyin - Nissa 0:2", de 1996 a 1998/99; `JOGO_TRACO`); autores entre parênteses com apóstrofo em 1997/98, que ficam no `gols_texto`;
+   - autores na mesma linha do jogo e partidos em várias linhas (2002, 2003); sem o minuto, "A.Meredov-2" vale dois gols; de 2025 em diante, ";" separa os autores de cada lado e " - " separa os lados; o estádio depois do último minuto;
+   - de 2012 em diante, "awarded 0-0 win to X": o jogo dado fica sem placar, com o vencedor (`_nota_awd`); a derrota dada aos dois em 2011 fica sem placar (`derrota_dupla`);
+   - 2003: os 18 jogos do 3º e do 4º turnos dados 0-3 contra o Garagum suspenso, que a página não lista (`explicacoes.DADOS_SEM_LISTA`; com eles a tabela fecha);
+   - 2011 sem jogos na RSSSF e no ogol: vêm das duas matrizes da Wikipédia (`wiki.resultados_lista`, com as casas de W.O. em link, "[[Lebap credited with a forfeit|3–0]]");
+   - ligas de 4 turnos: o placar dado da RSSSF vai para o jogo do ogol casado pela data, e não para o primeiro jogo do mesmo mando (o importar copiado errava 2003, 2005 e 2007);
+   - identidade por troca de nome com a RSSSF e o código do ogol (`clubes_tkm.py`): Nebitçi = FC Balkan (2010 a 2018); Lebap = Jeýhun = Garagum = Bagtyýarlyk; Turan Daşoguz = FK Daşoguz; HTTU = Ýedigen; o "Balkan" depende da temporada (1993: o Arlan Nebit-Dag; 1997/98: um clube à parte).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -535,6 +688,19 @@ pacotes não mudaram.
 
 ## 7. Decisões do Guilherme já tomadas
 
+- 23/12, lote 1 (multiagente, opção A nas 7, recomendada pelo agente; identidade dos clubes do agente, pela regra
+  D-29 a, com os motivos no `clubes_<pais>.py`):
+  - Singapura: **de 1975 a 2025/26** (51 edições: NFL Division One 1975-1987, FAS Premier League 1988-1995,
+    S.League/SPL 1996 em diante). 1995: o campeão é o **Geylang International** (decisão do Guilherme), as Singapore
+    Lions em 2º com a nota.
+  - Indonésia: **de 1979/80 a 2025/26** (43 edições, a lista principal de campeões da RSSSF): em 2011/12 vale a ISL (o
+    campeão da LPI na observação); o TSC 2016 entra como edição não oficial (`oficial` = "não", como o jpn-1 2026); a
+    Perserikatan fica de fora (pode virar competição à parte).
+  - Camboja: **de 1982 a 2025/26** (41 edições); 2004, cancelada, fica de fora.
+  - Omã: **de 1975/76 a 2025/26** (51 edições, a lista da RSSSF); 2020/21 sem campeão (abandonada).
+  - Kuwait: **de 1961/62 a 2025/26** (64 edições); os desempates do título em fase própria.
+  - Bahrein: **de 1956/57 a 2025/26** (70 edições, a lista oficial; anos antigos só com o campeão).
+  - Turcomenistão: **de 1992 a 2026** (34 edições, desde a independência); fora o campeonato da RSS Turcomena.
 - 23/11, Japão: a JSL (1965-1991/92) entra antes da J1; clube de empresa = clube atual da J.League (Yokohama Flügels
   separado); nos anos de turnos o campeão é o da final, e os turnos são fases.
 - Repescagem contra a 2ª divisão fica de fora (decisão do agente, seguindo o Alemão).

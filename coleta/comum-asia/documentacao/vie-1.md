@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4870 (4870 com placar); **gols:** 13065; **gols com autor:** 1414 (11%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 702 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 9a37b7eb.
+- **No banco:** ainda não; **último commit do pacote:** ec1b1188.
 - **Observação da competição:** liga nacional unificada desde 1980 (National A1 Football Cup, campeonato nacional, V-League e, desde 2013, V.League 1); as ligas do Norte e do Sul (1955-1975) e as regionais de 1976 a 1979 não entram
 
 ## 2. Edições, fontes e regras

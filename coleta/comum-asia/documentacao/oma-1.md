@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4087 (4087 com placar); **gols:** 10130; **gols com autor:** 680 (7%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 1 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 435 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** dcf013f3.
 - **Observação da competição:** liga nacional desde 1975/76 pela lista de campeões da RSSSF (Omani League; Oman Mobile League, Oman Elite League e, desde 2013/14, Oman Professional League); de 1975/76 a 1993/94 quase só os campeões
 
 ## 2. Edições, fontes e regras

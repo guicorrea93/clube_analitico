@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4197 (4197 com placar); **gols:** 13706; **gols com autor:** 3812 (28%); **cartões:** 0.
 - **Clubes:** 42; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 441 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 74075eda.
 - **Observação da competição:** liga nacional desde 1975: National Football League Division One (1975-1987), FAS Premier League (1988-1995, semiprofissional), S.League (1996-2017, profissional) e Singapore Premier League (desde 2018); a liga da FAS de 1904 a 1974 não entra
 
 ## 2. Edições, fontes e regras

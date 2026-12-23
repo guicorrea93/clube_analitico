@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2219 (2219 com placar); **gols:** 8463; **gols com autor:** 682 (8%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 22 edições; **tabelas publicadas guardadas para conferência:** 287 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** dff27728.
 - **Observação da competição:** campeonato nacional desde 1982 (de 1982 a 2002 só o campeão é conhecido; C-League e, desde 2022, Cambodian Premier League); 1965, os anos sem liga (2001, 2003 e 2004) e as copas não entram
 
 ## 2. Edições, fontes e regras

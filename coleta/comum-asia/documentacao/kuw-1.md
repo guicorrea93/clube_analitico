@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3885 (3885 com placar); **gols:** 11001; **gols com autor:** 1570 (14%); **cartões:** 0.
 - **Clubes:** 19; **artilheiros:** 2 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 722 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** e033d545.
 - **Observação da competição:** a liga nacional desde 1961/62 (Kuwaiti League; hoje Kuwaiti Premier League); a liga não oficial de 1953 a 1961 não entra; 1990/91 não houve (Guerra do Golfo)
 
 ## 2. Edições, fontes e regras

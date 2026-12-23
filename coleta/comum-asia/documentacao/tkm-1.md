@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3740 (3664 com placar); **gols:** 11031; **gols com autor:** 2091 (19%); **cartões:** 0.
 - **Clubes:** 33; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 332 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 71005a9e.
 - **Observação da competição:** Ýokary Liga (Türkmenistan 1. Toparlar), a liga nacional desde a independência, em 1992; o campeonato da RSS Turcomena (1937/38 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras

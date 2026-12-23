@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2816 (2816 com placar); **gols:** 8160; **gols com autor:** 306 (4%); **cartões:** 0.
 - **Clubes:** 25; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 375 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 12ddd33d.
 - **Observação da competição:** liga nacional desde 1956/57 (Bahraini Premier League; liga de classificação em 2002 e 2008/09; First Division League de 2009/10 a 2016/17); de 1956/57 a 1982/83 e em vários anos dos 80 e 90 só os campeões
 
 ## 2. Edições, fontes e regras

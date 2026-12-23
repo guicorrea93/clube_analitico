@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 8893 (8893 com placar); **gols:** 23084; **gols com autor:** 6637 (29%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 14 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 956 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 8ce1db61.
 - **Observação da competição:** a liga nacional de clubes desde 1979/80: a Galatama (semiprofissional, 1979/80 a 1993/94), a Liga Indonesia (1994/95 a 2007), a Indonesia Super League (2008/09 a 2015), o Torabika Soccer Championship de 2016 (não oficial) e a Liga 1/Super League (2017 em diante); a Perserikatan amadora (1951-1994) e a LPI rebelde (2011-2013) não entram
 
 ## 2. Edições, fontes e regras

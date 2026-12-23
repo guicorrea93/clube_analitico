@@ -795,7 +795,7 @@ abaixo).
    grupos, quase sempre com a fonte VFF, e os jogos do mata-mata); 2020 e 2023 pela RSSSF (a segunda fase em dois
    grupos com os pontos da primeira); 2021 abandonada (a tabela do abandono). As 26 da parte 1 ficaram iguais (os
    mesmos jogos, gols e tabelas). Relatório em `docs/coleta/vie-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** ec1b1188 (no GitHub).
 3. **Teste de carga:** `testar_carga.py vie-1` -> OK (43 edições, 4.870 jogos, 58 clubes novos). Varredura: "fase sem
    jogos" e "na classificação sem jogar" nas temporadas de 1986 a 1998 (só as tabelas dos grupos), como esperado;
    "pontos fora de ordem" nas temporadas em fases (a ordem é pela fase alcançada); 1982/83, "V+E+D != jogos" no Cảng
@@ -817,3 +817,307 @@ abaixo).
    (1982/83, 1984, 1985; notas no `explicacoes.TABELA_RSSSF`); a correção de 1980 (o An Giang no lugar do Phòng Không
    numa linha do grupo B); a identidade dos clubes dos anos 80 (Công An Thanh Hóa, Than Quảng Ninh (1956)).
 8. **Próximo:** Singapura (`sgp-1`), com o escopo antes.
+
+## Recado de fim de coleta — `sgp-1` (Campeonato Singapuriano) — 23/12/2026
+
+1. **Feito:** Campeonato Singapuriano, 51 edições (1975 a 2025/26), 4.197 jogos, 42 clubes (39 novos), 3.812 gols com autor, sem cartões.
+   - Fontes: RSSSF (tabelas, jogos de 1996 em diante, autores de 2002 a 2009), ogol (jogos de 2008 em diante; os de 2011) e Wikipédia (tabelas, matriz, vices de 1975 a 1981, clubes).
+   - Escopo: opção A, aprovada pelo Guilherme em 23/12. 1995: o campeão é o Geylang International.
+2. **Commit:** 74075eda (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `sgp-1: 51 edições, 4197 jogos, 39 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - Carregar o `sgp-1`.
+   - Os países dos clubes vão em `paises.csv`: SGP, AUS, BRU, CHN, FRA, JPN, KOR, MAS. Nenhum país é novo no banco, mas confira as bandeiras de SGP e FRA.
+   - Três clubes juntam com os do banco: DPMM (8796), Harimau Muda A (8798) e Singapore FA (8832, a seleção de 1995).
+   - Muitas edições sem jogos: 1975 a 1995 menos 1994. As temporadas 1993 e 1995 têm a classificação só com a ordem, sem números.
+   - 1996 tem as fases "Primeira série", "Segunda série" e "Final"; 2013 e 2014, "Primeira fase" e "Segunda fase" com dois grupos.
+   - 2003: ponto das disputas de pênaltis em `ajuste_pontos`, com os pênaltis nos jogos da liga.
+5. **Decisões:**
+   - Identidade pelos artigos dos clubes (D-29 a): Warriors = SAFSA; Lion City Sailors = Home United = Police SA, a confirmar, porque a RSSSF conta o título de 1985 à parte; Tanjong Pagar = Tiong Bahru CSC; Balestier Khalsa = Balestier United/Central; Hougang = Marine Castle/Sengkang; Gombak = Redhill Rangers; Sembawang Rangers ≠ Gibraltar Crescent.
+   - Convidados com o país deles: Albirex (S) JPN, Étoile FRA, Super Reds KOR, chineses CHN. A confirmar.
+   - O Albirex (S) mantém o nome (é FC Jurong só desde 2026/27).
+   - 1980: as páginas sing74 e sing80 da RSSSF parecem trocadas; vale a lista.
+   - 2020: Tanjong Pagar x Geylang dado 0-3 (a RSSSF tem 0-1).
+6. **Não deu:**
+   - As tabelas de 1975 a 1978, 1980, 1981, 1987, 1988, 1990, 1993 e 1995 (Straits Times/NewspaperSG resolveriam).
+   - O placar do SAF x Tampines adiado de 2003.
+   - Autores de 2010 em diante (spl.sg, transfermarkt); datas de 2011 (transfermarkt).
+7. **Onde a revisão deve olhar primeiro:**
+   - A identidade Lion City Sailors = Police SA, e os títulos de 1983, 1985 e 1987 que vão para LCS e Tanjong Pagar.
+   - O 1995: Lions em 2º como vice.
+   - O 2005: Home United 3-2 Balestier, que a tabela conta 3-3.
+   - A soma das séries de 1996.
+   - Os países dos clubes satélites.
+8. **Próximo:** Indonésia (`idn-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `idn-1` (Campeonato Indonésio) — 23/12/2026
+
+1. **Feito:**
+   - A 1ª divisão da Indonésia inteira, de 1979/80 a 2025/26: 43 edições, 8.893 jogos, 102 clubes, 6.637 gols com autor, sem cartões.
+   - Por era: Galatama (13, de 1979/80 a 1993/94), Liga Indonesia (13, de 1994/95 a 2007), ISL (7, de 2008/09 a 2015), Torabika Soccer Championship 2016 (não oficial) e Liga 1/Super League (9, de 2017 a 2025/26).
+   - Temporadas em fases (15) pela RSSSF: grupos regionais, 8 Besar ou Final 12, semifinais e final.
+   - Jogos: RSSSF (7.780), ogol (612: 2009/10, 2019 e o que a RSSSF não tem) e matriz da Wikipédia (501: 2010/11 e 2011/12, sem data).
+   - Artilheiro publicado pela RSSSF em 14 temporadas.
+   - Relatório em `docs/coleta/idn-1.md`.
+2. **Commit:** 8ce1db61 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:**
+   - `testar_carga.py idn-1` -> OK (43 edições, 8.893 jogos, 102 clubes novos).
+   - Varredura: "pontos fora de ordem" só nas temporadas em fases (ordem pela fase alcançada). "Fase sem jogos" e "na classificação sem jogar" nas Galatamas só com tabela e nas primeiras fases sem jogos.
+   - Casos explicados: mandos repetidos em 1990/92 e 1994/95; 1986/87 com V+E+D somando 17 (a RSSSF avisa); duas datas duplicadas da RSSSF (24/02/1991 e 29/11/1998); 1993/94 com 2 e 3 pontos por vitória conforme a fase.
+4. **Ao agente 1:**
+   - Carregar `idn-1`. País novo: **IDN (Indonésia)**, para a bandeira.
+   - Coluna `oficial` = "não" em 2016 (TSC), como no jpn-1 2026: o campeão Persipura na coluna, sem contar título.
+   - Sem campeão em 1997/98, 2015 e 2020 (classificação = tabela da parada).
+   - Fases novas: "Primeira fase", "Segunda fase", "Fase final", "Semifinais", "Disputa do 3º lugar", "Final"; grupos "Grupo Oeste", "Grupo Leste", "Grupo Centro", "Grupo A..E", "Grupo K/L", "Grupo P/Q", "Grupo 1/2".
+   - 1983/84: os grupos só com os participantes (sem números).
+   - Rótulos "1980/82" e "1990/92"; "2007" com ano_fim 2008.
+   - 9 edições sem jogos (só a tabela final).
+5. **Decisões:**
+   - Escopo do Guilherme: opção A; 2011/12 vale a ISL; TSC 2016 não oficial.
+   - Identidade do agente (D-29 a; motivos no `clubes_idn.py`). Mesmo clube:
+     - Mitra Kukar = NIAC Mitra;
+     - Mataram Putra = Perkesa '78 = Indocement Cirebon;
+     - Yanita Utama = Jaka Utama;
+     - Deltras = Gelora Dewata;
+     - Pelita Jaya = Pelita Bakrie = Pelita Krakatau Steel = Pelita Bandung Raya;
+     - Persijatim = Jakarta FC = Persijatim Solo FC;
+     - Badak Lampung = Perseru Serui;
+     - Putra Samarinda = Persisam Putra;
+     - Arema = Arema Indonesia = Arema Cronus;
+     - Persikabo 1973 = PS TNI = PS TIRA;
+     - Bhayangkara = o "Persebaya" da ISL de 2014 e 2015.
+   - Outro clube: Sriwijaya ≠ Persijatim; Bali United ≠ Putra Samarinda; Madura United ≠ Pelita Jaya; Borneo Samarinda; Bhayangkara ≠ Persebaya Surabaya; Persikabo 1973 ≠ Persiram ≠ Persikabo Bogor; Gresik United ≠ Petrokimia Putra ≠ Persegres; KTB ≠ Yanita Utama.
+   - **Esperam o Guilherme (a confirmar):** Sriwijaya ≠ Persijatim, Bali United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya, Persikabo 1973 ≠ Persiram e Gresik United ≠ Petrokimia. Os artigos dos clubes traçam a linhagem até o clube comprado; a RSSSF conta os títulos separados.
+6. **Não deu:**
+   - Os jogos das Galatamas só com tabela (1982/83 a 1990, 1992/93), de 1980/82 (só os 34 do Cahaya Kita) e dos grupos de 1983/84, 1993/94 e 1995/96 a 1997/98.
+   - As datas de 2010/11 e 2011/12, e 15 jogos de 2010/11.
+   - Os cartões de todas as edições.
+   - Fontes que resolveriam: jornais da época (Kompas, Pikiran Rakyat), o arquivo da PT Liga Indonesia, o transfermarkt ou o worldfootball (2010-2012).
+7. **Onde a revisão deve olhar primeiro:**
+   - As identidades a confirmar (item 5).
+   - 1999/00: 10 clubes com 1 gol de diferença entre os jogos e a tabela.
+   - 1998/99: a tabela de confrontos sobre a lista; o PSP x Persiraja dado 3-0 que a tabela conta como empate.
+   - As 13 correções de texto (`explicacoes.CONSERTA_TEXTO`), sobretudo 2006 (PSIS 1-0 Arema), 2001 (Persma 1-4 Pelita) e 1994/95 (Barito x PSM refeito).
+   - 1979/80, mandos pela matriz da Wikipédia.
+   - 2008/09: o ogol diverge em 17 jogos de junho de 2009.
+8. **Próximo:** Camboja (`cam-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `cam-1` (Campeonato Cambojano) — 23/12/2026
+
+1. **Feito:** o Camboja, de 1982 a 2025/26: as 41 edições da contagem de títulos da RSSSF (escopo de 23/12, opção A). O pacote tem 2.219 jogos, 53 clubes e 682 gols com autor (40 deles sem o minuto), sem cartões.
+   - 19 edições só com o campeão: 1982 a 1999 e 2002.
+   - 2000: a tabela e o playoff, sem os jogos da primeira fase.
+   - 2005 a 2008: jogos e tabelas parciais.
+   - 2009 a 2025/26: todos os jogos. A base é a RSSSF; em 2011 e na primeira fase de 2012, o ogol.
+   - Conferido com o ogol (2010 em diante) e com a Wikipédia (tabelas; matriz de resultados de 2016 em diante).
+   - Relatório em `docs/coleta/cam-1.md`.
+2. **Commit:** dff27728 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `testar_carga.py cam-1` -> OK (41 edições, 2.219 jogos, 53 clubes novos). Avisos da varredura, todos esperados ou explicados:
+   - "mesmo mando repetido na fase" (154): em 2022 e 2023/24 a fase regular teve três turnos; em 2008, 2009 e 2011 a fonte repete o mandante nos dois turnos, sem outra fonte que corrija (nota em TABELA_RSSSF);
+   - "pontos fora de ordem" (7): nos anos de playoff a ordem é a do playoff;
+   - "fase sem jogos" e "na classificação sem jogar" em 2000: só há a tabela.
+4. **Ao agente 1:**
+   - Carregar `cam-1`. **País novo: CAM (Camboja), AFC**, para a bandeira. Os 53 clubes são todos novos.
+   - Fases: "Liga", "Primeira fase", "Semifinais", "Disputa do 3º lugar", "Final", "Primeira rodada do mata-mata" e "Semifinal" (2017, playoff em escada) e "Segunda fase", com os grupos "Grupo do título" e "Grupo do rebaixamento".
+   - Nas acumuladas (2020 a 2025/26), a classificação final é a dos grupos, com os números das duas fases. Em 2022 e 2023/24 vem o Top-4 e depois o resto da fase regular.
+   - Edições com classificação incompleta: 2005 (do 6º ao 10º sem números), 2006 (classificação sem números) e 2007 (só jogos e pontos).
+5. **Decisões:** todas do agente.
+   - Royal Cambodian Armed Forces = Ministry of Defense, campeão de 1985, 1986 e 1993. É o que o artigo do clube diz; a RSSSF conta à parte.
+   - MOI Kompong Dewa = Nokorbal Cheat (National Police, campeão de 2000) = National Police Commissary = Ministry of Interior FA.
+   - Phnom Penh Crown = Samart United, Hello United, PP United e PP Empire (8 títulos).
+   - Angkor Tiger = TriAsia Phnom Penh = Cambodian Tiger.
+   - Preah Khan Reach Svay Rieng = Preah Khan Reach = Royal Sword = Svay Rieng.
+   - Boeung Ket = Rubber Field = Angkor.
+   - Separados: Prey Veng Province (2000) ≠ Prey Veng (2020); Khmer Empire ≠ PPC; Red Eagle ≠ RCAF; Military Police de Phnom Penh ≠ MOI.
+   - Correções com prova (explicacoes.py): o autor "Min At Trey" vira "Mit Attrey" (2008); o MOI fica com 40 pontos no grupo do título de 2025/26 (a RSSSF dá 41 com 11 vitórias e 7 empates); o Wat Phnom de 2010 aparece no ogol com o nome do Chhlam Sakmut; em 2014, 6 jogos ficam com o mando do ogol.
+   - **Nada espera o Guilherme.**
+   - A confirmar: Kampong Cham (2019) = campeão de 1988; se o Chhlam Samuth continua o Wat Phnom.
+6. **Não deu:**
+   - 1982 a 1999 e 2002: além do campeão, nenhuma fonte tem nada.
+   - Os jogos da primeira fase de 2000.
+   - O que falta de 2005 a 2008: a tabela inteira de 2005 a 2007 e cerca de 60, 23, 32 e 15 jogos.
+   - O mando confiável de 2008, 2009 e 2011.
+   - Fontes que resolveriam: os arquivos do Cambodge Soir e do Phnom Penh Post, o nationalradio.com citado pela RSSSF, a Soccerway e o arquivo da FFC.
+7. **Onde a revisão deve olhar primeiro:**
+   - A identidade RCAF = Ministry of Defense, que muda a contagem de títulos em relação à RSSSF.
+   - Kampong Cham 1988/2019.
+   - A classificação de 2005 (6º a 8º em ordem alfabética) e a de 2006 (sem números).
+   - 2017: a matriz da Wikipédia diverge em 7 jogos, mas a RSSSF e o ogol batem nos 135.
+   - Os mandos de 2014: o ogol inverte 31 jogos.
+8. **Próximo:** Omã (`oma-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `oma-1` (Campeonato Omanense) — 23/12/2026
+
+1. **Feito:**
+   - Campeonato Omanense (`oma-1`), 1ª divisão de Omã, de 1975/76 a 2025/26 (escopo opção A, aprovado em 23/12).
+   - Números: 51 edições, 4.087 jogos, 40 clubes (todos de Omã), 680 gols com autor e nenhum cartão.
+   - Jogos de 31 edições: 1998/99 em diante, parte de 1996/97, os desempates e a decisão de 1975/76. 20 edições não têm jogos: 15 só com o campeão, 4 só com a tabela e 1983/84 só com a ordem.
+   - Fontes: RSSSF (`tableso/`), ogol (liga-oma, de 2016/17 em diante), Wikipédia (tabelas, matrizes e clubes), Sportytrader e Sportradar (2 jogos de 2025/26).
+   - Relatório: `docs/coleta/oma-1.md`.
+2. **Commit:** dcf013f3 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `oma-1: 51 edições, 4087 jogos, 40 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - País novo: OMA (Omã, AFC), que precisa da bandeira.
+   - Edições sem jogos e com classificação parcial: 2001/02 (3 de 10 clubes), 1994/95 (2) e 1983/84 (ordem sem números).
+   - Fases novas: "Final" (1975/76), "Desempate do título" e "Desempate do 2º lugar".
+   - 2020/21 vem sem campeão, com a tabela do abandono. Dhofar, Al-Nahda e Saham perderam 6 pontos (`ajuste_pontos`).
+   - Al-Bashaer de Omã está sem cidade.
+   - Os 277 jogos sem data são os de 2010/11 e 2011/12 (matriz da Wikipédia), 1975/76 e 2 rodadas de 1996/97.
+5. **Decisões:**
+   - Salalah = Al-Hilal, porque a nota da RSSSF de 2010/11 está errada (provas no `clubes_oma.py`).
+   - Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa (2002/03): fusões tratadas como continuidade porque o novo clube fica com a história, mas a RSSSF conta à parte. Esperam o Guilherme.
+   - Os campeões ficam com a contagem da RSSSF: Fanja 10, Dhofar 11, Muscat 3 (2 deles como Rowi) e Ahli Sidab 1 (como Al-Ahli).
+   - 2025/26: Al-Seeb 7-1 Ibri e Al-Rustaq 0-1 Bahla corrigidos com fonte externa, e 5 mandos virados porque fecham a tabela da RSSSF.
+   - "Campeonato Omanense" como nome. Espera o Guilherme.
+6. **Não deu:**
+   - 2025/26: falta o calendário completo de uma segunda fonte (Sportradar statshub ou o site da OFA).
+   - 2010/11: a matriz da Wikipédia não fecha em 3 clubes. Faltaria uma terceira fonte (goalzz ou soccerway arquivados).
+   - De 1998/99 a 2002/03: 32 pares com o mesmo mando nos dois jogos, e 2001/02 com só 58 de 90 jogos. Faltaria a imprensa da época.
+   - As 15 edições só com campeão e as tabelas sem jogos: faltaria o arquivo da Oman Football Association.
+   - A linha do Al-Oruba em 1997/98 na RSSSF não fecha.
+   - A cidade do Al-Bashaer.
+7. **Onde a revisão deve olhar primeiro:**
+   - a identidade em `clubes_oma.py` (Salalah/Al-Hilal, Muscat/Rowi, Ahli Sidab, Nizwa);
+   - os jogos de 2025/26 com "mando virado" na observação;
+   - 2010/11 (matriz da Wikipédia);
+   - 1997/98 (Al-Oruba, `SEM_AJUSTE`);
+   - os pares de mando repetido de 2002/03.
+8. **Próximo:** Kuwait (`kuw-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `kuw-1` (Campeonato Kuwaitiano) — 23/12/2026
+
+1. **Feito:** Campeonato Kuwaitiano (`kuw-1`).
+   - 64 edições, de 1961/62 a 2025/26: todas as da lista de campeões da RSSSF, sem 1990/91, que não houve.
+   - 3.885 jogos, 19 clubes, 1.570 gols com autor; sem cartões.
+   - De 1961/62 a 1982/83 só a tabela e os desempates do título (1963/64, 1971/72, 1980/81).
+   - Jogos da RSSSF de 1983/84 em diante; do ogol em 2010/11, 2011/12 e 2025/26.
+   - Autores de 1999/2000 a 2005/06.
+   - Fontes: RSSSF (`tablesk/`), ogol ("liga-do-kuwait", de 2004/05 em diante) e Wikipédia em inglês (temporadas e clubes).
+   - Relatório em `docs/coleta/kuw-1.md`.
+2. **Commit:** e033d545 (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `kuw-1: 64 edições, 3885 jogos, 19 clubes novos -> OK`.
+4. **Ao agente 1 (banco e painel):**
+   - País novo: KUW (Kuwait), a bandeira.
+   - 19 clubes novos.
+   - Temporadas em fases: 1991/92, 1993/94, 1995/96, 1996/97, 1998/99, 1999/2000, 2003/04, 2004/05 e 2020/21.
+   - Fases novas: "Semifinais do 5º ao 8º lugar", "Disputa do 5º lugar" e "Disputa do 7º lugar" (2003/04), "Repescagem do rebaixamento" (1991/92) e "Desempate do título".
+   - Grupos de pontos acumulados de 2022/23 a 2025/26 ("Grupo do título", "Grupo do rebaixamento").
+   - 25 edições sem jogos, só com a classificação.
+   - Em 2015/16, um 0-3 dado aos dois clubes (Al-Nasr x Al-Sahel): no placar fica 0-3 ao mandante, e a classificação conta a derrota para os dois.
+   - Em 2020/21 a classificação soma as duas fases (a Premier League recomeçou do zero).
+5. **Decisões:**
+   - Tomadas pelo agente (motivos no `clubes_kuw.py` e no relatório):
+     - nomes com a cidade nos nomes árabes comuns (Al-Arabi e Al-Qadsia de Kuwait City, Al-Nasr de Jleeb Al-Shuyoukh, Al-Shabab de Ahmadi, Al-Yarmouk de Mishref, Al-Tadamon de Farwaniya, Al-Sahel de Abu Halifa, Al-Shorta de Kuwait City);
+     - os times de escola e da polícia de 1961/62 a 1963/64 são clubes à parte;
+     - a repescagem interna de 1977/78 fica fora (o Al-Sulaibikhat fica marcado como rebaixado); a de 1991/92 entra;
+     - a "First League" de 2020/21 fica fora (é a 2ª divisão);
+     - mando trocado só com segunda fonte (13 jogos).
+   - Esperam o Guilherme: o Al-Tadamon depois da falência de 2015/16 como o mesmo clube (a confirmar).
+6. **Não deu:**
+   - Jogos de 1961/62 a 1982/83, 1992/93, 1994/95, 1997/98 e das primeiras fases de 1991/92, 1993/94, 1995/96 e 1996/97: nenhuma fonte acessível; resolveria um arquivo de jornal kuwaitiano ou a KFA.
+   - 18 dos 30 jogos da segunda fase de 1995/96.
+   - 1 gol do Al-Sahel em 2001/02.
+   - Autores fora de 1999/2000 a 2005/06: resolveriam as fichas de jogo do ogol ou o kooora.
+   - Mandos repetidos sem segunda fonte em 1998/99, 1999/2000, 2000/01, 2018/19 e 2022/23.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1999/2000: a 14ª rodada do grupo do rebaixamento repete a 7ª, e o mando no grupo do título vem repetido em 5 pares.
+   - 2003/04: as fases do 5º ao 8º lugar, com o jogo dado presumido 3-0.
+   - 1995/96: os 12 jogos de outro formato, com os autores abreviados.
+   - Os 13 mandos trocados.
+   - 2020/21: a soma das duas fases na classificação.
+   - 2025/26: só ogol; a matriz da Wikipédia discorda em 1 jogo.
+   - Os nomes com cidade.
+8. **Próximo:** Bahrein (`bhr-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `bhr-1` (Campeonato Bareinita) — 23/12/2026
+
+1. **Feito:** Campeonato Bareinita (`bhr-1`), de 1956/57 a 2025/26 (opção A).
+   - Números: 70 edições, 2.816 jogos, 25 clubes, 306 gols com autor, sem cartões.
+   - Fontes: RSSSF (tablesb/), ogol (liga-barenita, id 821), Wikipédia em inglês (temporadas e clubes) e em árabe (clubes).
+   - O que há em cada período:
+     - só o campeão em 36 edições;
+     - só a tabela em 1983/84, 1984/85, 1988/89 (meio do turno), 1994/95, 1995/96 (quadrangular), 1997/98 e 2010/11;
+     - jogos de 1998/99 a 2025/26, menos 2010/11; 2000/01 só com o 1º turno e 2011/12 com 86 de 90.
+2. **Commit:** 12ddd33d (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `bhr-1: 70 edições, 2816 jogos, 25 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - **País novo: Bahrein (BHR, AFC)**, em `paises.csv`; precisa da bandeira.
+   - Calendários do ogol em `data/cache/ogol-bhr-1/calendario_<id>_p<n>.html`, para os escudos.
+   - Campos vazios:
+     - edições só com o campeão: sem fases e sem classificação;
+     - 1988/89: classificação final só com o campeão (a tabela do meio do turno está em tabelas_publicadas);
+     - 1983/84: classificação sem V/E/D e gols;
+     - 1998/99: muitos jogos sem data (o intervalo de dias da rodada está na observação);
+     - 2011/12: jogos sem data;
+     - um jogo de 2025/26 sem data.
+   - Hora só nos jogos do ogol.
+   - Dois nomes com o país entre parênteses: "Al-Nasr (Bahrein)" e "Al-Khaleej (Bahrein)".
+5. **Decisões:**
+   - Identidade (D-29 a):
+     - Al-Riffa = West Riffa;
+     - Bahrain Club = Bahrain;
+     - Al-Hidd = Al-Sahel (fusão de 2002 renomeada Al-Hadd em 2006/07);
+     - Al-Najma de Manama = Al-Hilal = Al-Wehda = Al-Arabi, o campeão de 1974/75. Foi a 3ª fonte pedida no escopo: o artigo em árabe do Al-Najma (jornal Al-Ayam) e o artigo em inglês do Al-Arabi, que diz que o Al-Arabi do Al-Ittifaq de 2002 é outro, o de Daraz, de 1984.
+   - **A confirmar com o Guilherme:**
+     - o título de 1974/75 contar para o Al-Najma (a RSSSF lista "Al-Arabi 1");
+     - o formato "(Bahrein)" para os dois clubes sem cidade.
+   - Correções com prova (explicacoes.py):
+     - 1999/00: o abandonado East Riffa 0-2 Muharraq foi mantido, porque fecha a tabela;
+     - 2019/20: ano das rodadas 12 a 18 (retomada em 2020, depois da covid);
+     - 2025/26: jogo do ogol copiado de outra rodada; fica 3-0 pela matriz da Wikipédia, sem data.
+   - Mando pela matriz da Wikipédia onde ela tem os dois jogos do par (9 jogos em 2022/23).
+6. **Não deu:**
+   - 2011/12: faltam 4 jogos; a matriz da Wikipédia não fecha com a tabela da RSSSF.
+   - 2000/01: falta o 2º turno.
+   - Seis edições sem jogos: 1983/84, 1984/85, 1988/89, 1995/96, 1997/98 e 2010/11. 1994/95 tem só 6 jogos.
+   - Pontos sem explicação na RSSSF: Qalali +1 (1999/00) e Al-Muharraq +4 (2007/08).
+   - Cidade do Al-Nasr e do Al-Khaleej.
+   - Autores com "?" em 2003/04.
+   - Fontes que resolveriam: kooora, goalzz e a imprensa bareinita (Al-Ayam, Akhbar Al-Khaleej).
+7. **Onde a revisão deve olhar primeiro:**
+   - a linhagem do Al-Najma e o título de 1974/75;
+   - 1999/00 (fases e classificação pelo mata-mata);
+   - os 117 avisos de "mesmo mando repetido": a ordem da RSSSF, com o ogol igual;
+   - as datas de 1998/99 e 2019/20;
+   - 2025/26, pelo ogol.
+8. **Próximo:** Turcomenistão (`tkm-1`), do mesmo lote (escopo aprovado em 23/12).
+
+## Recado de fim de coleta — `tkm-1` (Campeonato Turcomeno) — 23/12/2026
+
+1. **Feito:** Campeonato Turcomeno (Ýokary Liga), 34 edições, de 1992 a 2026.
+   - Números: 3.740 jogos, 33 clubes (todos TKM), 2.091 gols com autor; sem cartões.
+   - Fontes: RSSSF (`tablest/`, base dos jogos), ogol (2012 a 2026, menos 2016; base em 2012 e 2015), Wikipédia en (a matriz de 2011 e a conferência).
+   - Jogos: rodadas com data de 2002 a 2026 (2003 sem data); a tabela de confrontos de 1992 a 1994, sem data; jogos soltos de 1996 a 1998/99.
+   - Em fases: 1993 e 1997/98 (`parte2.py`).
+   - Só com a tabela: 1995, 2000 e 2001.
+   - Autores: 2002 a 2007, 2025 e 2026.
+   - Artilheiros: 2005 (lista da RSSSF), 2025 e 2026.
+   - Relatório em `docs/coleta/tkm-1.md`.
+2. **Commit:** 71005a9e (no GitHub, 23/12), push pelo hash.
+3. **Teste de carga:** `tkm-1: 34 edições, 3740 jogos, 33 clubes novos -> OK`.
+4. **Ao agente 1:**
+   - carregar o pacote; país novo: **TKM** (Turcomenistão, bandeira a baixar);
+   - os escudos estão nas páginas de calendário em `data/cache/ogol-tkm-1/`;
+   - há jogos dados sem placar (`resultado_especial` = awd, gols vazios), com o vencedor na observação: os "awarded 0-0 win" de 2012 a 2017, os W.O. "+:-" de 1992 e 1993 e a derrota dada aos dois de 2011 (FK Aşgabat x Altyn Asyr). A tabela do painel deve contar a vitória (ou as duas derrotas) sem gols, como a RSSSF;
+   - 1997/98 tem 3 clubes na classificação sem números (eliminados na fase preliminar);
+   - 2024 tem o Energetik Mary em 9º sem posição na RSSSF (excluído no meio da temporada).
+5. **Decisões:**
+   - Identidade pela D-29 a, com os motivos no `clubes_tkm.py`: Nebitçi = FC Balkan; Lebap = Jeýhun = Garagum = Bagtyýarlyk; Turan Daşoguz = FK Daşoguz; Ahal = Akhal Akdashayak; HTTU = Ýedigen (nome de exibição HTTU); Dagdan e Köpetdag-2 separados do Köpetdag; Arlan Nebit-Dag separado do Nebitçi.
+   - A confirmar: Şagadam = Khazar (a RSSSF tem os dois em 1993); Pagtaçy Çärjew = Hlopkovik; "Balkan (1997/98)" à parte.
+   - 1995 e 1996 com a tabela da fase final (que soma a 1ª fase); 1996 inacabado, com o Nisa aclamado campeão.
+   - 2003: 18 jogos dados criados, pela nota da RSSSF.
+   - Correções com prova em `explicacoes.py`: 2015 (3 placares), 2012 (2 mandos), 2009 (tabela), 2003 (Misa = Nisa), 2006 (0-3).
+   - Nenhuma decisão espera o Guilherme, fora as três a confirmar.
+6. **Não deu:**
+   - jogos de 1995 a 2001 e parte de 2002, 2004, 2006 e 2008 (o ogol só tem de 2012 em diante; resolveriam footballfacts.ru, KLISF ou ru.wikipedia);
+   - autores de 2008 a 2024 e cartões;
+   - a tabela final de 28 rodadas de 1997/98 ("Final table unavailable").
+7. **Onde a revisão deve olhar primeiro:**
+   - 1992: a tabela de confrontos tem 3 gols a menos do Nebitçi do que a tabela final;
+   - 2003: os 18 jogos dados criados e o mando dos jogos Asudalyk x Şagadam;
+   - 1997/98: classificação e fase preliminar;
+   - identidade Şagadam = Khazar;
+   - os jogos dados sem placar de 2012 a 2017;
+   - 2011, que vem só da Wikipédia;
+   - ogol de 2024 com 30 placares diferentes (0-0 provisórios): os jogos são os da RSSSF, que fecha a tabela.
+8. **Próximo:** o lote 2 (Hong Kong, Líbano, Índia, Quirguistão, Tajiquistão, Bangladesh, Filipinas), com os escopos antes.
