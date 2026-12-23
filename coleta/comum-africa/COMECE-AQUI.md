@@ -102,7 +102,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 25 | 23 | 113 | Togo (TOG) | `tog-1` | pronto |
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` | pronto |
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` | pronto |
-| 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` |  |
+| 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` | pronto |
 | 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` |  |
 | 30 | — | 85 | Benin (BEN) | `ben-1` |  |
 | 31 | — | 87 | Gabão (GAB) | `gab-1` |  |
@@ -158,7 +158,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `moz-1` Moçambicano | 49 (1976–2026) | 5.164 | 89 | "Coleta Moçambique (moz-1)..." (22/12; teste OK) | sim (22/12) |
 | `tog-1` Togolês | 56 (1961–2025/26) | 3.593 | 41 | "Coleta Togo (tog-1)..." (23/12; teste OK) | sim (23/12) |
 | `nig-1` Nigerino | 56 (1966–2025/26) | 3.808 | 46 | "Coleta Níger (nig-1)..." (23/12; teste OK) | sim (23/12) |
-| `swz-1` Essuatiniano | 51 (1971–2025/26) | 4.322 | 58 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `swz-1` Essuatiniano | 51 (1971–2025/26) | 4.322 | 58 | "Coleta Essuatíni (swz-1)..." (23/12; teste OK) | sim (23/12) |
+| `bfa-1` Burquinense | 64 (1960/61–2025/26) | 5.502 | 48 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -232,7 +233,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13n. `swz-1` (Essuatíni): escopo aprovado pelo Guilherme em 23/12 (1971 a 2025/26, 51 edições, todas com campeão; ficam
     fora 1969/70, 1973, 1978-79 e 1998; 2019/20 entra com o Young Buffaloes campeão declarado; 1975/76, 1993, 1994 e
     1995 só com o campeão; 1997 pela tabela de confrontos). Pacote pronto em 23/12 (teste de carga OK; recado no fim de
-    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    `docs/coleta/pedidos-africa.md`); no GitHub (aebb21fd).
+13o. `bfa-1` (Burkina Faso): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 1960/61 a
+    2025/26, 64 edições: 63 campeões e a 2019/20 sem campeão. Ficam fora 1956/57, 1981, 1982 e 2026/27; os rótulos
+    seguem a temporada real das páginas da RSSSF; 2011/12 entra com os grupos e a Super Division. Pacote pronto em 23/12
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -490,6 +495,46 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Burkina Faso (`bfa-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12):** o campeonato nacional desde a independência (Alto Volta
+  até agosto de 1984; Championnat National, Première Division, Ligue 1), como a lista da RSSSF
+  (`tablesb/burkfchamp.html`, "Number of Championships (63)") e as Wikipédias en e fr. São 64 edições, de 1960/61 a
+  2025/26: 63 com campeão e a 2019/20 sem campeão. Os rótulos vêm das páginas da RSSSF e misturam ano civil e duas
+  metades (precedente do Senegal); a lista usa o ano do fim (`ROTULO_LISTA`). Fora: 1981 e 1982 (sem campeonato), a
+  2026/27, as copas, a 2ª e a 3ª divisões.
+- **Decisões do Guilherme (23/12, opção A em todas):** a 1956/57 (torneios regionais da era colonial) fica de fora; a
+  2019/20 entra sem campeão, com a tabela da interrupção; os anos só com o campeão entram sem jogos; 1997/98, 1998/99 e
+  2000 entram com o que a RSSSF tem; 2011/12 tem duas fases; USFA = ASFAN = USFAN e ASFA-Yennenga = Jeanne d'Arc; a
+  RSSSF é a fonte dos jogos e o ogol confere de 2014/15 em diante. Pela mesma regra, ficam fora os play-offs com a 2ª
+  divisão e as tabelas por cidade (2007 a 2008/09).
+- Só o campeão em 28 edições (1960/61 a 1988 e 1994 a 1997; nestas, `NUM_CLUBES` = 12 no `importar.py`). A tabela final
+  sem jogos (`Edicao.tabelas`) em 1989/90, 1990/91, 1992/93 e 2010/11. A classificação incompleta (`parcial`) em 1984,
+  1988/89, 1991/92, 1997/98 e 2000. `incompleta` em 1963/64 (só a ida da final), 1997/98, 1998/99 e 2000.
+- 2011/12: os jogos dos grupos A e B vêm das tabelas de confrontos (`ler_rsssf.matriz_por_cabecalho`, `MATRIZES`; a 1ª
+  linha não tem a célula da diagonal). A Super Division vem pelas rodadas. A opção A supunha os grupos sem jogos.
+- Pontos: 3-2-1 de 1988/89 a 1992/93; 3-1-0 de 1994 em diante; 2-1-0 nos anos sem tabela até 1988.
+- Casos especiais:
+  - 2004/05: "SONABEL26" (`CONSERTA_TEXTO`), e a linha do ASEC Koudougou não fecha;
+  - 2005/06, 2009/10 e 2016/17: jogos dados fora de campo (`CORRIGE`);
+  - 2007/08: colunas trocadas em duas linhas. O `importar.pontos_fecham` usa os números dos jogos quando os pontos da
+    linha fecham com eles;
+  - 2020/21: "awarded 0-3 against both", com 3 gols contra cada um (`conferir.soma`);
+  - rebaixamentos pela cota de cidade e pelos play-offs (`SITUACAO_FIXA`).
+- Identidade pelas notas das páginas ("Older names", "Founded ... as", "later known as", "aka"; ver `clubes_bfa.py`).
+  Siglas que mudam com o ano: "JCB" em 1997/98 e "USCO"/"USC Ouagadougou" em 1998/99. Nomes com a cidade: AS Douanes de
+  Ouagadougou e AS Police de Ouagadougou.
+- ogol ("Liga da Burkina Faso", `ogol.com.br/competicao/liga-da-burkina-faso`; o menu vem da página da edição 2026/27):
+  - tem jogos de 2014/15 a 2025/26, menos a 2019/20; tudo em duas metades (o "1999/00" é o 2000, o "2012/13" é o 2013);
+    a 2014/15 aparece duas vezes (vale o id 93155);
+  - o ogol devolve com frequência a página de outra competição: repetir o `baixar_ogol.py` até as contagens fecharem;
+  - troca o mando em 22 jogos, e em 2022/23 e 2025/26 troca os clubes deixando o placar na mesma ordem (`EXPLICACOES`);
+  - o 3º passo do `outras_fontes.casar` aceita até 75 dias, para os jogos adiados.
+- Wikipédia:
+  - a lista "Previous winners" do en (2ª fonte do campeão; cita a RSSSF) e o palmarès do fr (3ª fonte): batem nos 63
+    anos;
+  - a caixa "meilleur buteur" dos artigos fr de temporada: artilheiros com duas fontes em 7 anos;
+  - as tabelas "Foot classement" do fr (`wiki_tabelas._foot_classement`).
 
 **Essuatíni (`swz-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a 1ª divisão nacional (Swaziland National Football League em 1971 e 1972, depois Premier League e, desde 2003/04, MTN Premier League), como a lista da RSSSF (`tabless/swazchamp.html`, "Number of Known Titles (51)"): 51 edições de 1971 a 2025/26, todas com campeão. Temporadas como a RSSSF: ano civil de 1971 a 1997 (com a exceção da 1975/76) e duas metades de 1998/99 em diante; em 1998 não houve campeonato (a troca de calendário). Ficam fora 1969/70 ("no information available"), 1973 e 1978-79 (campeão "not known"), 2026/27 (em andamento), as copas, a First Division, as ligas regionais e os play-offs de acesso ("Promotion/Relegation Playoff" de 2016/17, 2024/25 e 2025/26).
@@ -1070,6 +1115,37 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Burkina Faso):**
+- A lista é `tablesb/burkfchamp.html`, pelo ano do fim, e liga todas as páginas de temporada. As páginas são `burkf61`,
+  `burkf64`, `burkf84`, `burkf89` a `burkf99`, `burkf00` a `burkf09` e `burkf2010` a `burkf2027`; a de 1995 é
+  `burkfcup95`, e a `burkf57` é da era colonial.
+- Onde começa a 1ª divisão:
+  - de 2001 a 2008/09, depois do título "Championnat National de 1ère Division";
+  - de 2009/10 a 2022/23, depois de "Championnat National Première Division"; de 2023/24 em diante, depois de "Ligue 1";
+  - de 2009/10 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros;
+  - sem título em 1963/64, 1998/99 e 2000.
+- Onde acaba: nas copas (Coupe du Faso, Coupe Nationale, Super Coupe, Supercoupe AJSB, Coupe des Leaders, Coupe de Radio
+  National), na 2ª e na 3ª divisões, nas ligas regionais e nos play-offs ("Promotion/Relegation Playoff", "Ouagadougou
+  Promotion/Relegation Playoff", "Bobo Playoff", "Play Off").
+- Siglas e nomes:
+  - quase tudo vem em siglas, e algumas mudam com o ano ("JCB" é o JC Boulkiende em 1997/98; "USCO" é o "USC
+    Ouagadougou" da tabela de 1998/99);
+  - de 2007 a 2009/10 há tabelas só dos clubes de Ouagadougou (e uma "Rest-Table"), repetidas no fim da página, e uma
+    delas tem números diferentes da tabela geral;
+  - os nomes das tabelas de 2011/12 vêm cortados ("Racing Club Bobo (Bobo-Dioulas"): o `clube()` tira o parêntese
+    aberto.
+- Formatos de linha:
+  - de 2007/08 a 2009/10 parte dos placares usa o travessão 0x96;
+  - 2004/05 tem "SONABEL26", sem o espaço, e 2007 tem "5,AS", com vírgula;
+  - 1963/64 tem dois espaços antes da cidade do mandante;
+  - "Rounds 10-14 and final tables missing." (1997/98) era lida como jogo.
+- Jogos dados fora de campo:
+  - "[1-0 awarded; EFO players abd ...]" vem com "abd" no lugar do placar;
+  - "[apparently awarded; reported 0-2]" faz o leitor comum tomar o placar do campo pelo dado;
+  - "[awarded as win to Santos but original score of 1-0 apparently stood]";
+  - "[awarded 0-3 against both]" conta 3 gols contra cada um.
+- As páginas de 1984, 1988/89 e 1991/92 trazem só os pontos, e a tabela final de 2000 está incompleta.
 
 **RSSSF (Essuatíni):**
 - **Onde começa a 1ª divisão:** no título "Premier League" (1992 a 2002/03) ou "MTN Premier League" (de 2003/04 em diante; em 2005/06 é "First Level (MTN Premier League)"). As páginas de 2005/06 e de 2009/10 em diante repetem os títulos num índice no topo: vale o último dos 40 primeiros.

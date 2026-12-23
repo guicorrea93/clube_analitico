@@ -1,0 +1,190 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2007-08-0001,Commune FC,Bakary Dossama,37,,normal,RSSSF
+2007-08-0001,Commune FC,Yacouba Lamoukry,88,,normal,RSSSF
+2007-08-0002,US Ouagadougou,Sundy Zongo,83,,normal,RSSSF
+2007-08-0002,RC Bobo-Dioulasso,Issiaka Tapsoba,37,,normal,RSSSF
+2007-08-0002,RC Bobo-Dioulasso,Issouf Ouattara,90,,normal,RSSSF
+2007-08-0015,Étoile Filante de Ouagadougou,Oumarou Nébié,33,,normal,RSSSF
+2007-08-0015,Étoile Filante de Ouagadougou,Saïdou Sandaogo,70,,normal,RSSSF
+2007-08-0015,Bouloumpoukou FC,Rodrigue Tiendrébéogo,47,,normal,RSSSF
+2007-08-0024,Commune FC,Abdoul Sanou,3,,normal,RSSSF
+2007-08-0024,US Forces Armées,Issiaka Ouédraogo,83,,normal,RSSSF
+2007-08-0047,ASFA-Yennenga,Attram Kwamé,60,,normal,RSSSF
+2007-08-0047,ASFA-Yennenga,Attram Kwamé,66,,penalti,RSSSF
+2007-08-0047,Bouloumpoukou FC,Abraham Konseibo,30,,normal,RSSSF
+2007-08-0052,US Yatenga,Saba Issouf,30,,normal,RSSSF
+2007-08-0065,US Ouagadougou,Abdoul Rasmané Diarra,,,normal,RSSSF
+2007-08-0065,Étoile Filante de Ouagadougou,Souleymane Dela Sakou,,,normal,RSSSF
+2007-08-0071,Étoile Filante de Ouagadougou,Abdramane Diarra,21,,normal,RSSSF
+2007-08-0073,Rail Club du Kadiogo,Sidiki Aboubacar Konaté,17,,normal,RSSSF
+2007-08-0073,US Ouagadougou,Rasmané Diarra,16,,normal,RSSSF
+2007-08-0073,US Ouagadougou,Yaou Illa,67,,normal,RSSSF
+2007-08-0073,US Ouagadougou,Ibrahim Dermé,86,,normal,RSSSF
+2007-08-0097,Bouloumpoukou FC,André Yaméogo,87,,normal,RSSSF
+2007-08-0172,Étoile Filante de Ouagadougou,Eric Dagbeï,7,,penalti,RSSSF
+2008-09-0001,ASFA-Yennenga,Marcellin Nikiéma,33,,contra,RSSSF
+2008-09-0001,ASFA-Yennenga,Abdoul Rasmané Diarra,50,,normal,RSSSF
+2008-09-0002,Étoile Filante de Ouagadougou,Eric Soulama,,,normal,RSSSF
+2008-09-0002,Étoile Filante de Ouagadougou,Eric Soulama,,,normal,RSSSF
+2008-09-0002,Étoile Filante de Ouagadougou,Eric Soulama,,,normal,RSSSF
+2008-09-0002,Étoile Filante de Ouagadougou,Saïdou Sandaogo,,,normal,RSSSF
+2008-09-0002,Étoile Filante de Ouagadougou,Drissa Diabaté,,,normal,RSSSF
+2008-09-0002,Étoile Filante de Ouagadougou,Moussa Yedan,,,normal,RSSSF
+2008-09-0015,ASFA-Yennenga,Usman Muhamad,49,,normal,RSSSF
+2008-09-0015,ASFA-Yennenga,Issouf Ouattara,81,,normal,RSSSF
+2008-09-0022,ASFA-Yennenga,Ocansey Mandela,85,,normal,RSSSF
+2008-09-0022,Commune FC,Anyeka Onwuekelu,26,,normal,RSSSF
+2008-09-0044,Rail Club du Kadiogo,Abdoul Wahab Sawadogo,28,,normal,RSSSF
+2008-09-0060,Bouloumpoukou FC,Adama Yaméogo,26,,normal,RSSSF
+2008-09-0060,Bouloumpoukou FC,Junior Ouédraogo,36,,normal,RSSSF
+2008-09-0060,Bouloumpoukou FC,Junior Ouédraogo,43,,normal,RSSSF
+2008-09-0060,Étoile Filante de Ouagadougou,Georges Bonou,55,,normal,RSSSF
+2008-09-0060,Étoile Filante de Ouagadougou,Georges Bonou,90,3,normal,RSSSF
+2008-09-0060,Étoile Filante de Ouagadougou,Saïdou Sandaogo,76,,normal,RSSSF
+2008-09-0064,ASFA-Yennenga,Mohamed Coulibaly,9,,normal,RSSSF
+2008-09-0065,Étoile Filante de Ouagadougou,Dramane Nikiéma,11,,normal,RSSSF
+2008-09-0065,Étoile Filante de Ouagadougou,Constant Kambou,60,,normal,RSSSF
+2008-09-0065,Étoile Filante de Ouagadougou,Eric Soulama,63,,normal,RSSSF
+2008-09-0065,US Ouagadougou,Jules Latevi,27,,penalti,RSSSF
+2008-09-0103,Étoile Filante de Ouagadougou,Oumarou Nébié,1,,normal,RSSSF
+2008-09-0103,Étoile Filante de Ouagadougou,Jean-Noël Lingani,,,normal,RSSSF
+2008-09-0103,Étoile Filante de Ouagadougou,Henri Traoré,24,,normal,RSSSF
+2008-09-0103,Étoile Filante de Ouagadougou,Seidou Idrissa,89,,normal,RSSSF
+2008-09-0104,ASFA-Yennenga,Amsa Ouédraogo,62,,normal,RSSSF
+2008-09-0104,ASFA-Yennenga,Issouf Ouattara,87,,normal,RSSSF
+2008-09-0114,Bouloumpoukou FC,Rodrigue Tiendrébéogo,45,,normal,RSSSF
+2008-09-0114,Bouloumpoukou FC,Abraham Konseibo,66,,normal,RSSSF
+2009-10-0001,US Forces Armées,Aziz Djelbéogo,25,,normal,RSSSF
+2009-10-0001,US Forces Armées,Aziz Djelbéogo,33,,normal,RSSSF
+2009-10-0001,US Forces Armées,Aziz Djelbéogo,67,,normal,RSSSF
+2009-10-0001,US Forces Armées,Ousmane Sinaré,32,,normal,RSSSF
+2009-10-0001,US Forces Armées,Blaise Yaméogo,56,,normal,RSSSF
+2009-10-0002,ASFA-Yennenga,Usman Abubakar,32,,normal,RSSSF
+2009-10-0002,RC Bobo-Dioulasso,Abdoul Lamine Ouattara,46,,normal,RSSSF
+2009-10-0003,Sourou Sport,Souleymane Sako,66,,normal,RSSSF
+2009-10-0006,AS Sonabel,Bakari Dossama,43,,normal,RSSSF
+2009-10-0006,AS Sonabel,Issouf Kouanda,66,,normal,RSSSF
+2009-10-0006,AS Sonabel,Lamoussa Sou,90,,normal,RSSSF
+2009-10-0006,US Yatenga,Ismael Dao,47,,normal,RSSSF
+2009-10-0007,Rail Club du Kadiogo,Ernest Yelemou,26,,normal,RSSSF
+2009-10-0007,Rail Club du Kadiogo,Ernest Yelemou,36,,normal,RSSSF
+2009-10-0008,Étoile Filante de Ouagadougou,Réné Tamini,50,,normal,RSSSF
+2009-10-0009,Bobo Sport,Yacouba Pare,67,,penalti,RSSSF
+2009-10-0011,US Yatenga,Mahamadi Porgo,,,normal,RSSSF
+2009-10-0011,US Yatenga,Laurent Ouedraogo,,,normal,RSSSF
+2009-10-0011,Rail Club du Kadiogo,Ernest Yelemou,,,normal,RSSSF
+2009-10-0011,Rail Club du Kadiogo,Ernest Yelemou,,,normal,RSSSF
+2009-10-0011,Rail Club du Kadiogo,Ernest Yelemou,,,normal,RSSSF
+2009-10-0011,Rail Club du Kadiogo,Dagbei,,,penalti,RSSSF
+2009-10-0012,AS Sonabel,Soungalo Diakite,,,normal,RSSSF
+2009-10-0012,AS Sonabel,Damien Traore,,,normal,RSSSF
+2009-10-0013,ASFA-Yennenga,Ocansey Mandela,95,,normal,RSSSF
+2009-10-0014,US Forces Armées,Blaise Yameogo,56,,penalti,RSSSF
+2009-10-0016,Étoile Filante de Ouagadougou,René Tamini,9,,normal,RSSSF
+2009-10-0016,Étoile Filante de Ouagadougou,Bakary Kaboré,48,,normal,RSSSF
+2009-10-0016,AS Koupèla,Soumaïla Ouédraogo,1,,normal,RSSSF
+2009-10-0017,ASFA-Yennenga,Ocansey Mandela,70,,normal,RSSSF
+2009-10-0017,ASFA-Yennenga,Issouf Ouattara,90,,normal,RSSSF
+2009-10-0017,US Forces Armées,Ousmane Sinaré,75,,normal,RSSSF
+2009-10-0017,US Forces Armées,Arsène Tiolé,80,,normal,RSSSF
+2009-10-0018,Bouloumpoukou FC,Daouda Nabi,45,,normal,RSSSF
+2009-10-0018,Bouloumpoukou FC,Daouda Nabi,86,,normal,RSSSF
+2009-10-0018,Bouloumpoukou FC,Issa Kaboré,72,,normal,RSSSF
+2009-10-0019,AS Sonabel,Soungalo Diakité,8,,normal,RSSSF
+2009-10-0019,AS Sonabel,Soungalo Diakité,24,,normal,RSSSF
+2009-10-0019,AS Sonabel,Soungalo Diakité,37,,normal,RSSSF
+2009-10-0019,AS Sonabel,Issa Tall,46,,normal,RSSSF
+2009-10-0019,AS Sonabel,Lassina Baziomo,56,,contra,RSSSF
+2009-10-0020,Bobo Sport,Dramane Traore,,,normal,RSSSF
+2009-10-0020,Bobo Sport,Alassane Barro,,,normal,RSSSF
+2009-10-0021,Rail Club du Kadiogo,Georges Bonou,72,,normal,RSSSF
+2009-10-0021,RC Bobo-Dioulasso,Lamiro Maïga,43,,normal,RSSSF
+2009-10-0029,Étoile Filante de Ouagadougou,Soungalo Ouattara,23,,normal,RSSSF
+2009-10-0029,Étoile Filante de Ouagadougou,Ko Trarore,54,,normal,RSSSF
+2009-10-0030,Sourou Sport,Boureima Koussoube,79,,normal,RSSSF
+2009-10-0031,ASFA-Yennenga,Ocarsey Mandela,7,,normal,RSSSF
+2009-10-0031,ASFA-Yennenga,Ocarsey Mandela,55,,normal,RSSSF
+2009-10-0031,ASFA-Yennenga,Ali Zougrana,86,,normal,RSSSF
+2009-10-0032,AS Maya,Abdoulaye Gombire,54,,normal,RSSSF
+2009-10-0033,Bouloumpoukou FC,Urbain Ouedraogo,19,,normal,RSSSF
+2009-10-0033,US Yatenga,Rodrigue Gombouigou,5,,normal,RSSSF
+2009-10-0034,US Forces Armées,Boniface Zoundi,62,,penalti,RSSSF
+2009-10-0035,Bobo Sport,Dramane Traore,45,2,normal,RSSSF
+2009-10-0035,Bobo Sport,Yacouba Pare,67,,normal,RSSSF
+2009-10-0035,RC Bobo-Dioulasso,Issaka Tapsoba,45,1,normal,RSSSF
+2009-10-0037,US Yatenga,Florent Ouedraogo,39,,normal,RSSSF
+2009-10-0037,US Yatenga,Tango Moutao Traore,64,,normal,RSSSF
+2009-10-0037,Étoile Filante de Ouagadougou,Moussa Yedan,68,,normal,RSSSF
+2009-10-0039,Bobo Sport,Stéphane Sanou,37,,normal,RSSSF
+2009-10-0040,AS Koupèla,Oumar Ouedraogo,39,,normal,RSSSF
+2009-10-0043,Étoile Filante de Ouagadougou,Borris Bassolè,64,,normal,RSSSF
+2009-10-0043,RC Bobo-Dioulasso,Micailou Drame,15,,normal,RSSSF
+2009-10-0046,Rail Club du Kadiogo,Eric Soulama,1,,normal,RSSSF
+2009-10-0046,AS Sonabel,Henri Traore,38,,normal,RSSSF
+2009-10-0047,Bouloumpoukou FC,Ibrahim Traore,73,,normal,RSSSF
+2009-10-0047,Bouloumpoukou FC,Ibrahim Traore,79,,normal,RSSSF
+2009-10-0050,AS Sonabel,Henri Traore,29,,normal,RSSSF
+2009-10-0051,US Yatenga,Tanko Moutao Traore,23,,normal,RSSSF
+2009-10-0051,US Yatenga,Tanko Moutao Traore,72,,normal,RSSSF
+2009-10-0052,RC Bobo-Dioulasso,Siaka Tapsoba,59,,normal,RSSSF
+2009-10-0053,Sama Sport,Gnao Marcel Guede,45,,penalti,RSSSF
+2009-10-0053,Étoile Filante de Ouagadougou,Fatao Bande,6,,normal,RSSSF
+2009-10-0053,Étoile Filante de Ouagadougou,Ko Traore,47,,normal,RSSSF
+2009-10-0053,Étoile Filante de Ouagadougou,Ko Traore,90,,normal,RSSSF
+2009-10-0054,AS Koupèla,Idrissou Baki,45,1,normal,RSSSF
+2009-10-0054,Rail Club du Kadiogo,Zana Ouattara,16,,normal,RSSSF
+2009-10-0055,US Forces Armées,Boniface Zoundi,20,,normal,RSSSF
+2009-10-0055,US Forces Armées,Aziz Guelbeogo,37,,normal,RSSSF
+2009-10-0055,US Forces Armées,Micailou Drame,43,,normal,RSSSF
+2009-10-0055,US Forces Armées,Micailou Drame,48,,normal,RSSSF
+2009-10-0055,US Forces Armées,Boukari Sawadogo,68,,normal,RSSSF
+2009-10-0055,Bouloumpoukou FC,Issouf Yameogo,30,,normal,RSSSF
+2009-10-0056,ASFA-Yennenga,Ocansey Mandela,18,,normal,RSSSF
+2009-10-0056,ASFA-Yennenga,Ocansey Mandela,35,,normal,RSSSF
+2009-10-0056,ASFA-Yennenga,Adama Planjni,30,,normal,RSSSF
+2009-10-0056,ASFA-Yennenga,Stéphane Sanou,53,,contra,RSSSF
+2009-10-0056,ASFA-Yennenga,Victor Nikiema,90,,normal,RSSSF
+2009-10-0056,Bobo Sport,Amidou Ouattara,90,1,normal,RSSSF
+2009-10-0057,Étoile Filante de Ouagadougou,Koh Traoré,35,,normal,RSSSF
+2009-10-0057,US Forces Armées,Boniface Zoundi,68,,normal,RSSSF
+2009-10-0059,US Comoé,Saidou Sanou,22,,normal,RSSSF
+2009-10-0059,US Comoé,Mamadou Kone,42,,normal,RSSSF
+2009-10-0062,ASFA-Yennenga,Abubakar Usman,42,,normal,RSSSF
+2009-10-0062,ASFA-Yennenga,Ocansey Mandela,45,1,normal,RSSSF
+2009-10-0065,Rail Club du Kadiogo,Simplice Yameogo,77,,normal,RSSSF
+2009-10-0065,Bobo Sport,Cheick Hamidou Ouattara,38,,normal,RSSSF
+2009-10-0066,RC Bobo-Dioulasso,Issaka Tapsoba,35,,penalti,RSSSF
+2009-10-0066,RC Bobo-Dioulasso,Micailou Drame,63,,normal,RSSSF
+2009-10-0066,US Yatenga,Issa Zanga,85,,normal,RSSSF
+2009-10-0070,ASFA-Yennenga,Nié Adamoh Plance,2,,normal,RSSSF
+2009-10-0070,ASFA-Yennenga,Nié Adamoh Plance,55,,normal,RSSSF
+2009-10-0070,ASFA-Yennenga,Usmann Abubakar,51,,normal,RSSSF
+2009-10-0070,ASFA-Yennenga,Mandela Ocasey,61,,normal,RSSSF
+2009-10-0070,Étoile Filante de Ouagadougou,Moussa Yedan,15,,penalti,RSSSF
+2009-10-0071,Étoile Filante de Ouagadougou,Koh Traoré,,,normal,RSSSF
+2009-10-0071,Étoile Filante de Ouagadougou,Koh Traoré,,,normal,RSSSF
+2009-10-0076,Rail Club du Kadiogo,Amadou Tidiane Tall,,,normal,RSSSF
+2009-10-0076,Rail Club du Kadiogo,Ernest Yelemou,,,normal,RSSSF
+2009-10-0076,Rail Club du Kadiogo,Georges Bonou,,,normal,RSSSF
+2009-10-0076,Rail Club du Kadiogo,Lionel Kabore,,,normal,RSSSF
+2009-10-0077,Bobo Sport,Yacouba Pare,15,,normal,RSSSF
+2009-10-0077,AS Maya,Oumar Traore,8,,normal,RSSSF
+2009-10-0085,Étoile Filante de Ouagadougou,Ko Traore,32,,normal,RSSSF
+2009-10-0085,Étoile Filante de Ouagadougou,Boukari Kabore,40,,normal,RSSSF
+2009-10-0085,Étoile Filante de Ouagadougou,Moussa Yedan,49,,normal,RSSSF
+2009-10-0088,RC Bobo-Dioulasso,Lassina Traore,28,,normal,RSSSF
+2009-10-0088,US Forces Armées,Issouf Yameogo,51,,normal,RSSSF
+2009-10-0090,Bouloumpoukou FC,Junior Ouedraogo,63,,normal,RSSSF
+2009-10-0090,Bouloumpoukou FC,Mohamed Diabate,67,,normal,RSSSF
+2009-10-0090,Bobo Sport,Lassina Sanogo,11,,normal,RSSSF
+2009-10-0106,ASFA-Yennenga,Abubacar M. Usman,36,,normal,RSSSF
+2009-10-0106,ASFA-Yennenga,Plance Adamah,42,,normal,RSSSF
+2009-10-0113,AS Sonabel,Ibrahima Sanou,22,,normal,RSSSF
+2009-10-0113,US Forces Armées,Ousmane Sinaré,8,,normal,RSSSF
+2009-10-0113,US Forces Armées,Mikayoul Dramé,17,,normal,RSSSF
+2009-10-0113,US Forces Armées,Soumaïla Toumagnon,38,,normal,RSSSF
+2009-10-0113,US Forces Armées,Arsène Tiolé,40,,normal,RSSSF
+2009-10-0114,Étoile Filante de Ouagadougou,Hamidou Kéré,89,,normal,RSSSF
+2009-10-0114,Sourou Sport,Kalfala Coulibaly,59,,normal,RSSSF
+2009-10-0124,ASFA-Yennenga,Adamah Plance,90,,normal,RSSSF
+2009-10-0124,AS Sonabel,Moussa Ouattara,38,,normal,RSSSF

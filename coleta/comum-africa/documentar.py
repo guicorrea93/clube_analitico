@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -506,6 +506,31 @@ PENDENCIAS: dict[str, list[str]] = {
         "2019/20 a 2021/22. O ogol chama o Mhlume Peacemakers de \"Mhlume United\", troca o mando em 8 jogos, põe uma "
         "rodada de 2017/18 no ano seguinte e dá 0-0 em 35 jogos de 2024/25. Nomes com a região: Hellenic (Mangwaneni)"
         " (o Hellenic da rsa-1), Rangers (Shiselweni), Manchester United (Essuatíni).",
+    ],
+    "bfa-1": [
+        "1960/61 a 1997 pela lista de campeões e pelas poucas páginas da RSSSF: só o campeão em 28 edições; a tabela "
+        "final em 1989/90, 1990/91 e 1992/93; só os pontos em 1984 (o 5º com mais pontos que o campeão), 1988/89 e "
+        "1991/92; 1963/64 só com a ida da final. 1997/98 com 20 jogos e o topo da tabela final; 1998/99 e 2000 com "
+        "uns 45 jogos sem resultado e a tabela final de 2000 incompleta. Fonte que resolveria: o arquivo da "
+        "Fédération Burkinabè de Football, o Sidwaya ou L'Observateur Paalga.",
+        "Decisões do Guilherme (23/12, opção A em todas): 1956/57 fora; rótulos pela temporada real da RSSSF; 2019/20"
+        " sem campeão, com a tabela da interrupção; os anos só com o campeão sem jogos; 1997/98, 1998/99 e 2000 com o"
+        " que a RSSSF tem; 2011/12 com os grupos e a Super Division (os grupos entraram com os jogos das tabelas de "
+        "confrontos, que a pesquisa não tinha visto); USFA = ASFAN = USFAN e ASFA-Yennenga = Jeanne d'Arc. Fora os "
+        "play-offs com a 2ª divisão e as tabelas por cidade (2007 a 2008/09).",
+        "2004/05 com uma linha da tabela que não fecha (ASEC Koudougou, 2 gols contra a mais; a tabela não fecha nos "
+        "gols); 2007/08 com as colunas de duas linhas trocadas (os pontos fecham com os jogos, e a classificação usa "
+        "os jogos). Os rebaixamentos pela cota de cidade e pelos play-offs estão no SITUACAO_FIXA (o do USFRAN em "
+        "2005/06 sai da página de 2007). O ogol de 2025/26 diverge em boa parte do returno; o de 2021/22 e o de "
+        "2022/23 trocam o mando ou os clubes em jogos do turno e da última rodada.",
+        "Artilheiros com duas fontes em 7 anos (a RSSSF e a caixa do artigo fr; COD1-009; 2003/04 diverge); autores "
+        "dos gols só em uns poucos jogos (2007/08 a 2009/10); cartões, nenhum.",
+        "Identidade a conferir: ASFA-Yennenga = Jeanne d'Arc; US Forces Armées = ASFAN = USFAN = AS Forces Armées; "
+        "Rail Club du Kadiogo = ASRAN (1988/89); Bouloumpoukou FC = BPS; US Comoé = USM Banfora = o \"USC Ouagadougou\""
+        " de 1998/99; Bobo Sport = o \"Bongo Sports\" de 1997/98; o JCB de 1997/98 é o JC Boulkiende; AS Koupèla = AS "
+        "Kouritenga; Commune FC = CF Ouagadougou; Majestic SC de Pô = Majestic SC de Saponé; Sanmatenga FC = SFC Kaya"
+        " (o Espoirs de Sanmatenga separado); Stade Yatenga x US Yatenga (fusão, separados). Nomes com a cidade: AS "
+        "Douanes de Ouagadougou e AS Police de Ouagadougou.",
     ],
 }
 

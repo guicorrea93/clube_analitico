@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4322 (4271 com placar); **gols:** 10419; **gols com autor:** 2174 (21%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 435 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** aebb21fd.
 - **Observação da competição:** Campeonato nacional de Essuatíni, a ex-Suazilândia (National Football League, Premier League, MTN Premier League), de 1971 a 2025/26, como a lista de campeões da RSSSF: 51 campeões. Ficam de fora 1969/70 (sem informação), 1973 e 1978-79 (campeão desconhecido) e 1998 (não houve campeonato: a troca de calendário). De 1971 a 1996 só o campeão ou a tabela final; jogos em 1997 e de 1999/00 em diante (menos 2011/12).
 
 ## 2. Edições, fontes e regras

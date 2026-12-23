@@ -1887,3 +1887,83 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Essuatíni (SWZ).
+
+## Recado de fim de coleta — bfa-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `bfa-1` (Campeonato Burquinense), 64 edições de 1960/61 a 2025/26: 63 com campeão e a 2019/20
+   sem campeão (abandonada pela Covid-19 depois de 24 de 30 rodadas). São 5.502 jogos, todos da RSSSF: 33 decididos fora
+   de campo, 31 só com o vencedor, 8 empates sem placar, 6 abandonados e 3 não jogados. Há 10.282 gols, 189 com autor, e
+   0 cartões. São 48 clubes, todos novos. Artilheiros em 7 anos (só os de duas fontes, como no COD1-009). Fontes:
+   - RSSSF: a lista de campeões, sem vice, e as páginas de temporada. Até 1997 só o campeão, a tabela ou os
+     participantes; 1997/98 com parte dos jogos; 1998/99 e 2000 com resultados sem placar; de 2001 em diante a temporada
+     inteira.
+   - ogol (Liga da Burkina Faso): 2.625 jogos casados de 2014/15 a 2025/26, para conferir.
+   - Wikipédia: a lista de campeões do artigo en, o palmarès do fr, o "meilleur buteur" e as tabelas dos artigos fr de
+     temporada como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Burkina Faso (bfa-1): 64 edições, 5.502 jogos`).
+3. **Teste de carga:** `bfa-1: 64 edições, 5502 jogos, 48 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `bfa-1`; **país novo: BFA (Burkina Faso, CAF)**, criado pelo `competicao.json` (conferir a bandeira; até
+     agosto de 1984 o país se chamava Alto Volta);
+   - **temporadas** com os rótulos das páginas da RSSSF, que misturam ano civil (1962 a 1988, 1994 a 1997, 2000, 2001,
+     2002, 2007, 2013) e duas metades (1960/61, 1963/64, 1988/89 a 1992/93, 1997/98, 1998/99, 2002/03 a 2005/06,
+     2007/08 a 2011/12, 2013/14 em diante). Não há edição de 1981, 1982 (sem campeonato) nem 2026/27;
+   - **pontos:** 3 por vitória, 2 por empate e 1 por derrota de 1988/89 a 1992/93; 3-1-0 de 1994 em diante. Nos anos só
+     com o campeão até 1988 fica o 2-1-0 (não há tabela);
+   - **28 edições só com o campeão** (1960/61 a 1988, menos 1963/64 e 1984, e 1994 a 1997; nestas, num_clubes = 12, a
+     lista de participantes). 1963/64 só com a ida da final. Classificação incompleta da página em 1984, 1988/89, 1991/92,
+     1997/98 e 2000. Só a tabela final em 1989/90, 1990/91, 1992/93 e 2010/11. "Jogos incompletos" em 1997/98, 1998/99 e
+     2000;
+   - **2011/12** em duas fases: os grupos A e B (180 jogos sem data, das tabelas de confrontos) e a fase final ("Super
+     Division", 8 clubes);
+   - **2019/20** sem campeão nem rebaixados; a classificação é a tabela da interrupção;
+   - **rebaixamentos pela cota de cidade** (o pior de Ouagadougou cai, de 2007 a 2009/10) e pelos play-offs com a 2ª
+     divisão: estão no `SITUACAO_FIXA` (2000, 2001, 2005/06, 2007, 2007/08, 2008/09, 2009/10, 2025/26, com o Etoile
+     Filante rebaixado no play-off).
+5. **Decisões tomadas:**
+   - o escopo e as oito decisões do Guilherme (23/12, opção A em todas);
+   - pela mesma regra, ficam fora os play-offs de acesso e rebaixamento com a 2ª divisão, as tabelas por cidade (2007 a
+     2008/09, tiradas da geral) e os jogos sem resultado na página ("---", "-", "ppd");
+   - identidade pelas notas das páginas e pela lista. Um clube só em cada caso:
+     - ASFA-Yennenga = Jeanne d'Arc;
+     - US Forces Armées = ASFAN = USFAN = AS Forces Armées;
+     - Rail Club du Kadiogo = ASRAN ("Founded in 1967 as ASFRAN. In 1989 was renamed to RC Kadiogo");
+     - Bouloumpoukou FC = BPS;
+     - US Comoé = USM Banfora ("USCO Union Sportive des Miniers de Banfora") = o "USC Ouagadougou" de 1998/99;
+     - Bobo Sport = o "Bongo Sports" de 1997/98;
+     - AS Koupèla = AS Kouritenga;
+     - Commune FC = CF Ouagadougou;
+     - Majestic SC de Pô = Majestic SC de Saponé;
+     - Sanmatenga FC = SFC Kaya;
+   - o JCB de 1997/98 é o JC Boulkiende; separados o Stade Yatenga e o US Yatenga (fusão) e o Espoirs de Sanmatenga;
+   - nomes com a cidade, porque o mesmo nome já está em outros pacotes: AS Douanes de Ouagadougou (gab-1, mtn-1, nig-1) e
+     AS Police de Ouagadougou (mli-1, nig-1);
+   - jogos corrigidos no `CORRIGE`: 2005/06, 2009/10 e 2016/17, os decididos fora de campo, pela tabela;
+   - **um ponto para o Guilherme saber:** a opção A de 2011/12 supunha os grupos sem jogos. A página tem as tabelas de
+     confrontos dos dois grupos, e os 180 jogos entraram (as tabelas dos grupos fecham com eles).
+6. **O que não deu para coletar:**
+   - quase tudo de 1960/61 a 1997: só o campeão, a tabela ou os pontos;
+   - a ida e a volta que faltam em 1963/64 e o jogo do "2-1 RC Kadiogo" que a lista põe ao lado do campeão de 1975;
+   - 1997/98 quase inteira (a RSSSF tem 4 de 10 rodadas do torneio final e 1 de 14 das poules);
+   - uns 45 jogos sem resultado em 1998/99 e 2000, e a tabela final de 2000 inteira;
+   - o resultado do play-off de 2005/06;
+   - quase todos os autores dos gols e os cartões.
+
+   Fonte que resolveria: o arquivo da Fédération Burkinabè de Football ou a imprensa de Ouagadougou (Sidwaya,
+   L'Observateur Paalga).
+7. **Onde a revisão deve olhar primeiro:**
+   - as identidades deduzidas: ASRAN = Rail Club du Kadiogo, "USC Ouagadougou" = US Comoé, "Bongo Sports" = Bobo Sport,
+     USM Banfora = US Comoé, Majestic de Pô = de Saponé, SFC Kaya = Sanmatenga FC;
+   - 1984, onde o 5º tem mais pontos que o campeão;
+   - 2000, com a classificação incompleta e três clubes com 46 pontos;
+   - 2004/05, com a linha do ASEC Koudougou que não fecha;
+   - 2007/08, com as colunas de duas linhas trocadas (a classificação usa os jogos);
+   - os jogos decididos fora de campo de 2009/10 e 2016/17;
+   - 2011/12, com os jogos das tabelas de confrontos;
+   - os rebaixamentos do `SITUACAO_FIXA`;
+   - o ogol de 2025/26, que diverge em boa parte do returno.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Burkina Faso (BFA).
