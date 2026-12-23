@@ -28,6 +28,9 @@ Decisões:
   em 2001 e voltou a ele depois (RSSSF de 2000: "Renamed Southland Spirit before the start of the 2001 season");
 - "FC Nelson" (Nelson Premiership, RSSSF de 2023-2025) é um clube à parte, não o Nelson Suburbs: a mesma tabela tem os
   dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"), como na nzl-copa (corrigida em 23/12/2026);
+  pela D-165 (23/12/2026) ele continua o Nelson United (fusão de 2011), com o nome da nzl-1; o New Plymouth Old Boys é o
+  New Plymouth Rangers (D-160); Naenae Old Boys = Naenae, Gisborne City Marist = Gisborne City, Rangers AFC Blenheim =
+  Blenheim Rangers, os nomes da nzl-copa (NZL2-009);
 - "Manawatu" da Central Federation League de 2004 = Manawatu AFC (o clube da liga nacional de 2000-2003, "Manawatu
   AFC (n)" na RSSSF), não a franquia YoungHeart Manawatu (liga de franquias de 2004/05);
 - "Tauranga City United" (2000-2017) = Tauranga City, pela regra da nzl-1 (corrigido em 23/12/2026: antes 2000 ficava à
@@ -65,13 +68,15 @@ sys.path.insert(0, str(AQUI))
 import unzs  # noqa: E402
 
 EXTRA_CLUBES = {"Courier Rangers": ("Auckland", "Auckland")}   # cidade e região dos clubes que a nzl-copa não tem
-ERROS = {"manukau city": "Manukau City", "gtants braes": "Grants Braes"}
+ERROS = {"manukau city": "Manukau City", "gtants braes": "Grants Braes",
+         # o nome da nzl-copa para o mesmo clube (revisão de 23/12, NZL2-009)
+         "naenae old boys": "Naenae", "gisborne city marist": "Gisborne City"}
 FIXOS = {"glenfield rov": "Glenfield Rovers", "havelock north": "Havelock North Wanderers",
          "universities": "University of Canterbury", "univ mt wellington": "Mount Wellington",
-         "southland spirit": "Southland United", "fc nelson": "FC Nelson", "fc nelson karenni": "FC Nelson Karenni"}
+         "southland spirit": "Southland United", "fc nelson": "Nelson United", "fc nelson karenni": "FC Nelson Karenni",
+         "rangers afc blenheim": "Blenheim Rangers"}   # D-165: o FC Nelson continua o Nelson United; NZL2-009
 FIXOS_ANO = {("manawatu", 2004): "Manawatu AFC"}   # o clube da liga nacional de 2000-2003, não a franquia de 2004/05
-EXTRA_CLUBES.update({"FC Nelson": ("Nelson", "Nelson"), "FC Nelson Karenni": ("Nelson", "Nelson"),
-                     "Rangers AFC Blenheim": ("Blenheim", "Marlborough"), "Tahuna": ("Nelson", "Nelson"),
+EXTRA_CLUBES.update({"FC Nelson Karenni": ("Nelson", "Nelson"), "Blenheim Rangers": ("Blenheim", "Marlborough"), "Tahuna": ("Nelson", "Nelson"),
                      "Richmond": ("Richmond", "Nelson"), "Golden Bay": ("Takaka", "Nelson")})
 NOMES: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))   # clube -> {fonte:nome: [anos]}
 RESERVAS: dict[tuple[int, str], str] = {}   # (ano, clube B) -> nome da fonte

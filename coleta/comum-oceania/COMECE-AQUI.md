@@ -329,7 +329,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    que já estão no site (datas, notas, W.O.): o agente 1 precisa recarregar todas. Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 1"). Partes 2 a 6: nzl-copa; nzl-2 (com a nzl-1); kir-1, asa-1,
    tga-1 e tuv-1; as copas; as 2ªs divisões.
-43. **Correções da revisão de 23/12, parte 2 de 6: nzl-copa (ordem do Guilherme, 23/12).** D-161 a D-165 pela
+43. **Correções da revisão de 23/12, parte 2 de 6: nzl-copa (ordem do Guilherme, 23/12).** No GitHub (3f0958ef). D-161 a D-165 pela
    recomendação: o Diamond é o Wellington United (o de 1964-1967, ex-Zealandia, fica à parte como "Wellington United
    (1964-1967)"); 1952 com dois campeões (`edicoes.CO_CAMPEOES`); Hospital = Western Suburbs; Tramurewa = Manurewa; o FC
    Nelson continua o Nelson United (nome da nzl-1). Homônimos de outra região com a região no nome (Western Suburbs
@@ -339,6 +339,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    {{goal}} é autor; a região da RSSSF acaba na rodada nacional; o "won N-N but fielded" vira "awd"; o "replay after X
    fielded" é o jogo repetido (1978); a nota "o Ultimate NZ Soccer dá 2-0" nos W.O. Carga OK; avisos de mata-mata 92 -> 49.
    Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 2").
+44. **Correções da revisão de 23/12, parte 3 de 6: nzl-2 (ordem do Guilherme, 23/12).** D-158 (Caversham campeão de
+   2000: só registro), D-159 (o último da NSL do playoff fora da classificação: `importar.ULTIMO_NSL`; vices de 1973-1975
+   Christchurch Rangers, Porirua United, Christchurch Rangers), D-160 (New Plymouth Old Boys = New Plymouth Rangers, nome da
+   nzl-1; o "New Plymouth Rangers" de 1989 da nzl-copa fica à parte, "Rangers (New Plymouth)") e D-165 na nzl-2 (FC Nelson =
+   Nelson United). AFC Waikato = Waikato United (nzl-copa); Naenae Old Boys, Gisborne City Marist e Rangers AFC Blenheim com
+   os nomes da nzl-copa. Observação por jogo (`OBS_JOGO`: playoffs de 1971 e 1974, série de 2001); tabela publicada com 12
+   erros de digitação do Ultimate NZ Soccer corrigidos (`TABELA_FIX`); autores dos jogos da RSSSF de 2000-2002; data e
+   rodada da RSSSF em 1.630 jogos das ligas regionais de 2000-2005 (`coleta/nzl-2/datas_rsssf.py`: só o de mesmo mando e
+   placar); quem subiu para a NSL em 1977-1982 e 1987-1990. Leitor comum: "[?]" = data desconhecida. Carga OK (nzl-2,
+   nzl-copa, nzl-1). Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 3").
 
 ### Decisões do Guilherme (23/11)
 

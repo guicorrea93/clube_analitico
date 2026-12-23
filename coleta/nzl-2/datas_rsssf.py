@@ -1,0 +1,90 @@
+"""Data e rodada da RSSSF nos jogos das ligas regionais de 2000 a 2005 (revisão de 23/12/2026, NZL2-006).
+
+O pacote tem os jogos pela matriz do Ultimate NZ Soccer, sem data nem rodada; as páginas da temporada da RSSSF (nzYY.html,
+em data/coleta/nzl-1/rsssf/) trazem as ligas das federações rodada a rodada. Um jogo da RSSSF só dá a data e a rodada ao
+jogo do pacote quando: os dois nomes casam com clubes do mesmo grupo do pacote naquele ano (pelo nome ou por um nome de
+fonte do clube; "2nds"/"B"/"Res" só com o time B), o pacote tem o confronto com o mesmo mando e o mesmo placar, e o jogo
+do pacote ainda não tem data. Placar diferente não muda nada (a tabela da RSSSF bate com o pacote; as diferenças são, na
+maioria, erros de cópia na própria RSSSF: revisao/NZL2/rsssf_jogos.txt).
+
+Uso: completar(ano, jogos, nomes) com os dicts de jogos do importar.py (campos fase, grupo, m, v, gm, gv, data); devolve
+quantos jogos ganharam a data.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from difflib import SequenceMatcher
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-oceania"))
+import rsssf_oce  # noqa: E402
+
+RSSSF = AQUI.parent.parent / "data" / "coleta" / "nzl-1" / "rsssf"
+ANOS = range(2000, 2006)
+FASE = "Ligas regionais"
+
+
+def _sim(a: str, b: str) -> float:
+    a, b = rsssf_oce.chave(a), rsssf_oce.chave(b)
+    if not a or not b:
+        return 0.0
+    if a == b:
+        return 1.0
+    if a.startswith(b + " ") or b.startswith(a + " "):
+        return 0.92
+    return SequenceMatcher(None, a, b).ratio()
+
+
+def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
+    pag = RSSSF / f"nz{ano % 100:02d}.html"
+    if ano not in ANOS or not pag.exists():
+        return 0
+    grupo_de: dict[str, str] = {}
+    por_par: dict[tuple, list[dict]] = {}
+    for d in jogos:
+        if d["fase"] != FASE or d.get("data"):
+            continue
+        grupo_de[d["m"]], grupo_de[d["v"]] = d["grupo"], d["grupo"]
+        por_par.setdefault((d["grupo"], d["m"], d["v"]), []).append(d)
+    cache: dict[str, str | None] = {}
+
+    def mapa(nome: str) -> str | None:
+        if nome in cache:
+            return cache[nome]
+        n = re.sub(r"\s*\((n|2nds)\)", lambda m: " 2nds" if m[1] == "2nds" else "", nome)
+        reserva = bool(re.search(r"(?i)\s(2nds|b|res|reserves)\.?$", n))
+        base = re.sub(r"(?i)\s+(2nds|b|res|reserves)\.?$", "", n)
+        melhor, nota = None, 0.0
+        for c in grupo_de:
+            if c.endswith(" B") != reserva:
+                continue
+            cb = re.sub(r" [BC]$", "", c)
+            outros = [k.split(":", 1)[1] for k in nomes.get(c, {})]
+            s = max([_sim(base, cb)] + [_sim(base, x) for x in outros])
+            if s > nota:
+                melhor, nota = c, s
+        cache[nome] = melhor if nota >= 0.9 else None
+        return cache[nome]
+
+    js, _ = rsssf_oce.ler(rsssf_oce.texto(pag), ano)
+    n = 0
+    for j in js:
+        if j.gm is None or not j.data:
+            continue
+        h, a = mapa(j.mandante), mapa(j.visitante)
+        if not h or not a or h == a or grupo_de[h] != grupo_de[a]:
+            continue
+        cand = [d for d in por_par.get((grupo_de[h], h, a), []) if not d.get("data") and (d["gm"], d["gv"]) == (j.gm, j.gv)]
+        if not cand:
+            continue
+        d = cand[0]
+        d["data"] = j.data
+        if j.rodada:
+            d["rodada"] = j.rodada
+        d["fonte"] = "Ultimate NZ Soccer + RSSSF"
+        d["fonte_id"] += f"|rsssf:{pag.stem}:{j.linha + 1}"
+        d["obs"].append("data" + (" e rodada" if j.rodada else "") + " da RSSSF")
+        n += 1
+    return n

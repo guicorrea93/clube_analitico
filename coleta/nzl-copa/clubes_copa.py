@@ -45,6 +45,8 @@ Decisões (1923-1964):
     "Wellington United (1964-1967)";
   - D-163: o Hospital (Mental Hospital AFC, campeão de 1935) é o Western Suburbs (troca de nome em 1956);
   - D-164 B: o Tramurewa é o Manurewa (troca de nome em 1959); o Tramways fica à parte;
+  - D-160: o New Plymouth Old Boys (1940) é o New Plymouth Rangers (o nome desde a fusão com o New Plymouth United no fim
+    de 1992), com o nome da nzl-1; o AFC Waikato (1986-1987) é o Waikato United (revisão de 23/12, NZL2-007);
   - D-165: o FC Nelson (fusão de 2011) continua o Nelson United, com o nome da nzl-1 ("Nelson United"), como o Woolston e o
     Wellington United;
 - homônimos de outra região, com a região no nome (revisão de 23/12, NZLC-002): "Western Suburbs (Wanganui)" (1966-1968, o
@@ -82,7 +84,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Cobden-Greymouth": ("Greymouth", WE), "Comrades": ("Auckland", AK), "Corinthians (Auckland)": ("Auckland", AK),
     "Dawbers": ("Foxton", MW), "Denniston Celtic": ("Denniston", BU), "Dobson": ("Dobson", WE),
     "Wellington United (1964-1967)": ("Wellington", WN), "Western Suburbs (Wanganui)": ("Wanganui", "Wanganui"),
-    "Eastern Suburbs (Whangarei)": ("Whangarei", NO), "Porirua City": ("Porirua", WN), "Western (Taranaki)": ("", TA), "Central SC (Blenheim)": ("Blenheim", NE),
+    "Eastern Suburbs (Whangarei)": ("Whangarei", NO), "Rangers (New Plymouth)": ("New Plymouth", TA), "Porirua City": ("Porirua", WN), "Western (Taranaki)": ("", TA), "Central SC (Blenheim)": ("Blenheim", NE),
     "Dunedin High School Old Boys": ("Dunedin", OT), "Eastern Suburbs": ("Auckland", AK), "Eastern Union": ("Gisborne", PB),
     "Eastown Workshops": ("Wanganui", "Wanganui"), "Eden": ("Auckland", AK), "Foxton": ("Foxton", MW),
     "Frankton Railways": ("Hamilton", WK), "Gisborne Thistle": ("Gisborne", PB), "Glen Massey": ("Glen Massey", WK),
@@ -103,7 +105,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Mount Albert Grammar Old Boys": ("Auckland", AK), "N.A.D.A.": ("Wellington", WN), "Napier Rovers": ("Napier", HB),
     "Royal Navy (Auckland)": ("Auckland", AK), "Nelson Athletic": ("Nelson", NE), "Nelson Rangers": ("Nelson", NE),
     "Nelson Thistle": ("Nelson", NE), "Nelson Wanderers": ("Nelson", NE), "New Brighton": ("Christchurch", CH),
-    "New Plymouth Old Boys": ("New Plymouth", TA), "Ngakawau": ("Ngakawau", BU), "Nomads United": ("Christchurch", CH),
+    "Ngakawau": ("Ngakawau", BU), "Nomads United": ("Christchurch", CH),
     "Nomads United B": ("Christchurch", CH), "North Shore United": ("Auckland", AK), "Northcote": ("Auckland", AK),
     "Northern AFC": ("Dunedin", OT), "Northern (Wellington)": ("Wellington", WN), "Northern Hearts": ("Dunedin", OT),
     "Oamaru": ("Oamaru", OT), "Oamaru Rangers": ("Oamaru", OT), "Ohakea": ("Ohakea", MW), "Invercargill Old Boys": ("Invercargill", SL),
@@ -175,7 +177,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(mt|mount) wellington$", "Mount Wellington"),
     (r"^(mt|mount) albert grammar old boys$", "Mount Albert Grammar Old Boys"),
     (r"^(royal )?navy$", "Royal Navy (Auckland)"),
-    (r"^new plymouth (ob|old boys)$", "New Plymouth Old Boys"),
+    (r"^new plymouth (ob|old boys)$", "New Plymouth Rangers"),   # D-160: o Rangers (1993) continua o Old Boys (1940)
     (r"^nomads b$", "Nomads United B"),
     (r"^nomads( a| united)?$", "Nomads United"),
     (r"^north shore( united)?$", "North Shore United"),
@@ -244,7 +246,11 @@ REGRAS_ANO: list[tuple[str, str, int, int]] = [   # (regex sobre a chave, nome, 
     (r"^fc nelson$", "Nelson United", 2011, 2100),
     # homônimos de outra região, pela região que o Ultimate NZ Soccer escreve (revisão de 23/12, NZLC-002)
     (r"^eastern suburbs (wi|whangarei)$", "Eastern Suburbs (Whangarei)", 1965, 2100),
-    (r"^waterside karori$", "Waterside", 1923, 1987),   # o Waterside Karori é a fusão de 1988 (RC5-141: 1971)
+    (r"^waterside karori$", "Waterside", 1923, 1987),
+    # o "New Plymouth Rangers" de antes da fusão do fim de 1992 é outro clube: em 1989 ele cai na 1ª fase e o Old Boys vai às
+    # quartas (D-160: o Rangers de 1993 em diante continua o Old Boys)
+    (r"^new plymouth rangers$", "Rangers (New Plymouth)", 1965, 1992),
+    (r"^(afc |fc )?waikato$", "Waikato United", 1986, 1987),   # AFC Waikato (1986) = Waikato United desde 1988 (NZL2-007)   # o Waterside Karori é a fusão de 1988 (RC5-141: 1971)
     (r"^western taranaki$", "Western (Taranaki)", 1965, 2100),
     (r"^central (sc|blenheim)$|^central sc blenheim$", "Central SC (Blenheim)", 1965, 2100),
     # University-Mount Wellington (fusão de 2000) entra como Mount Wellington, como na nzl-1 (que só vai até 2002)

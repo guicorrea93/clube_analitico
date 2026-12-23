@@ -9,6 +9,7 @@ Auckland University,Auckland,Auckland,NZL,unzs:University:1983-1991
 Avon United,,,NZL,unzs:Avon United:1996-2006
 Bay Olympic,Auckland,Auckland,NZL,unzs:Bay Olympic:1998-2020
 Birkenhead United,Auckland,Auckland,NZL,unzs:Birkenhead United:1970-2020
+Blenheim Rangers,Marlborough,Blenheim,NZL,rsssf:Rangers AFC Blenheim:2023-2025
 Blockhouse Bay,Auckland,Auckland,NZL,unzs:Blockhouse Bay:1981-1997
 Brooklyn Northern United,,,NZL,unzs:Brooklyn Northern United:1979-2004
 Bucklands Beach,,,NZL,unzs:Bucklands Beach:2021
@@ -46,8 +47,6 @@ East Coast Bays,Auckland,Auckland,NZL,unzs:East Coast Bays:1971-2023
 Eastern Suburbs,Auckland,Auckland,NZL,unzs:Eastern Suburbs:1980-2020
 Eden,Auckland,Auckland,NZL,rsssf:Eden:1974|unzs:Eden:1970-1996
 Ellerslie,Auckland,Auckland,NZL,unzs:Ellerslie:1972-2026
-FC Nelson,Nelson,Nelson,NZL,rsssf:FC Nelson:2023-2025
-FC Nelson B,Nelson,Nelson,NZL,rsssf:FC Nelson B:2023
 FC Nelson Karenni,Nelson,Nelson,NZL,rsssf:FC Nelson Karenni:2024-2025
 FC Twenty 11,Canterbury,Christchurch,NZL,rsssf:FC Twenty 11:2025|unzs:FC Twenty11:2012-2021
 FC Western,Taranaki,New Plymouth,NZL,unzs:FC Western:2024-2025
@@ -56,8 +55,7 @@ Ferrymead Bays,Canterbury,Christchurch,NZL,unzs:Ferrymead Bays:2002-2021
 Ferrymead Bays B,Canterbury,Christchurch,NZL,rsssf:Ferrymead Bays B:2024-2025
 Forrest Hill-Milford United,,,NZL,unzs:Forrest Hill-Milford United:2010-2020
 Franklin United,,,NZL,unzs:Franklin United:2024
-Gisborne City,Gisborne,Gisborne,NZL,unzs:Gisborne City:1977-2007
-Gisborne City Marist,,,NZL,unzs:Gisborne City Marist:2004
+Gisborne City,Gisborne,Gisborne,NZL,unzs:Gisborne City:1977-2007|unzs:Gisborne City Marist:2004
 Gisborne Thistle,Poverty Bay,Gisborne,NZL,unzs:Gisborne Thistle:2021-2024
 Glenfield Rovers,,,NZL,rsssf:Glenfield Rov:2002|rsssf:Glenfield Rovers:2002|rsssf:Glenfield Rovers (Auckland):2002|unzs:Glenfield Rovers:1977-2019
 Golden Bay,Nelson,Takaka,NZL,rsssf:Golden Bay:2024
@@ -116,7 +114,7 @@ Mount Maunganui,Bay of Plenty,Mount Maunganui,NZL,unzs:Mt Maunganui:1986-1994
 Mount Roskill,Auckland,Auckland,NZL,unzs:Mt Roskill:1978-1993
 Mount Wellington,Auckland,Auckland,NZL,unzs:Mt. Wellington:1997-1998|unzs:Univ.-Mt. Wellington:2003-2005|unzs:University-Mt. Wellington:2004-2006
 Mt Albert-Ponsonby,Auckland,Auckland,NZL,unzs:Mt Albert-Ponsonby:1975-1992|unzs:Mt. Albert-Ponsonby:1973-2026
-Naenae Old Boys,,,NZL,unzs:Naenae Old Boys:1970-1974
+Naenae,,,NZL,unzs:Naenae Old Boys:1970-1974
 Napier City Rovers,Hawke's Bay,Napier,NZL,unzs:Napier City Rovers:1976-2020
 Napier City Rovers B,Hawke's Bay,Napier,NZL,unzs:Napier City Rovers:1992-2023
 Napier Rovers,Hawke's Bay,Napier,NZL,unzs:Napier Rovers:1970-1972
@@ -124,11 +122,11 @@ Nelson Suburbs,Nelson,Nelson,NZL,unzs:Nelson Suburbs:2001-2021
 Nelson Suburbs B,Nelson,Nelson,NZL,rsssf:Nelson Suburbs B:2023-2025|unzs:Nelson Suburbs:2000
 Nelson Suburbs C,Nelson,Nelson,NZL,rsssf:Nelson Suburbs C:2023
 Nelson Suburbs U18,,,NZL,rsssf:Nelson Suburbs U18:2025
-Nelson United,Nelson,Nelson,NZL,unzs:Nelson United:1971-1990
+Nelson United,Nelson,Nelson,NZL,rsssf:FC Nelson:2023-2025|unzs:Nelson United:1971-1990
+Nelson United B,Nelson,Nelson,NZL,rsssf:FC Nelson B:2023
 New Brighton,Canterbury,Christchurch,NZL,rsssf:New Brighton:1971|unzs:New Brighton:1970-2006
 New Plymouth City,,,NZL,unzs:New Plymouth City:1990-1996
-New Plymouth Old Boys,Taranaki,New Plymouth,NZL,unzs:New Plymouth Old Boys:1988-1989
-New Plymouth Rangers,Taranaki,New Plymouth,NZL,unzs:New Plymouth Rangers:2021-2024
+New Plymouth Rangers,Taranaki,New Plymouth,NZL,unzs:New Plymouth Old Boys:1988-1989|unzs:New Plymouth Rangers:2021-2024
 Ngaruawahia United,,,NZL,unzs:Ngaruawahia United:1995-2025
 Nomads United,Canterbury,Christchurch,NZL,unzs:Nomads United:1980-2021
 Nomads United B,Canterbury,Christchurch,NZL,rsssf:Nomads United B:2023-2025
@@ -167,7 +165,6 @@ Porirua United,Wellington,Porirua,NZL,rsssf:Porirua Utd:1974|unzs:Porirua United
 Porirua Viard United,,,NZL,unzs:Porirua Viard United:1987-1991
 Queens Park (Invercargill),Southland,Invercargill,NZL,unzs:Queens Park:1973-2026
 Queenstown Rovers,,,NZL,unzs:Queenstown:2009-2010|unzs:Queenstown Rovers:2001-2024
-Rangers AFC Blenheim,Marlborough,Blenheim,NZL,rsssf:Rangers AFC Blenheim:2023-2025
 Raumati Hearts,,,NZL,unzs:Raumati Hearts:1993-1999
 Red Sox Manawatu,,,NZL,unzs:Red Sox Manawatu:2005-2006
 Red Sox Riverside,,,NZL,unzs:Red Sox:2002-2004|unzs:Red Sox Riverside:2000-2001

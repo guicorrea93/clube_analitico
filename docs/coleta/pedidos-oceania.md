@@ -1482,3 +1482,59 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
    - **em parte:** NZLC-005 (1979 e 1987), NZLC-006 (os 6 certos), NZLC-014 (as finais), NZLC-015 (2023) e NZLC-017 (os
      exemplos de 1979 e 1971).
 8. **Próxima:** a parte 3, nzl-2 com a nzl-1 (D-158 a D-160, NZL2-001 a NZL2-012 e o FC Nelson).
+
+## Revisão de 23/12, parte 3 de 6: nzl-2 (com a nzl-copa) — 23/12/2026
+
+1. **O que foi feito:** os achados da 1ª revisão da `nzl-2` e as decisões D-158 a D-160, pela recomendação do Guilherme,
+   mais a D-165 na nzl-2.
+   - **D-158 (NZL2-011):** o Caversham continua campeão de 2000. Não muda nada; a decisão só ficou registrada.
+   - **D-159 (NZL2-012):** o último da NSL que jogou o playoff sai da classificação da edição. Os jogos contra ele
+     continuam contando, e ele fica na observação. Saem o Western Suburbs (1971), o Caversham (1973), o Wellington United
+     (1974), o Wellington City (1975) e o Waitakere City (2002). Os vices passam a ser Christchurch Rangers (1973), Porirua
+     United (1974) e Christchurch Rangers (1975).
+   - **D-160 (NZL2-008):** o New Plymouth Old Boys é o New Plymouth Rangers, com o nome da nzl-1. Vale na nzl-2 (1988-1989)
+     e na nzl-copa (1962-1993). O "New Plymouth Rangers" de 1989 na nzl-copa, que cai na 1ª fase enquanto o Old Boys vai
+     às quartas, é outro clube: "Rangers (New Plymouth)". A nzl-1 não muda.
+   - **D-165:** na nzl-2, o FC Nelson (2023-2025) é o Nelson United, e o FC Nelson B é o Nelson United B.
+   - **NZL2-007:** na nzl-copa, o AFC Waikato (1986-1987) é o Waikato United.
+   - **NZL2-009:** Naenae Old Boys = Naenae (1970-1974), Gisborne City Marist = Gisborne City (2004) e Rangers AFC Blenheim
+     = Blenheim Rangers (2023-2025), com os nomes da nzl-copa.
+   - **NZL2-001 e NZL2-002:** observação nos jogos do playoff de 1971 (Takapuna 0-0 Western Suburbs: a tabela da RSSSF
+     conta vitória do Western Suburbs por 3 gols) e de 1974 (Caversham 1-1 Porirua United: a tabela conta 1-0).
+   - **NZL2-003:** as 12 linhas da tabela publicada com erro de digitação do Ultimate NZ Soccer foram corrigidas para o
+     valor em que a RSSSF e os jogos concordam, com a nota na coluna da fonte.
+   - **NZL2-004:** os 3 jogos da série de acesso de 2001 ganham a nota "data do cabeçalho da RSSSF; a série foi de 31/08 ao
+     início de setembro".
+   - **NZL2-005:** os autores dos gols dos jogos da RSSSF de 2000-2002 (15 jogos) entram no `gols_texto`.
+   - **NZL2-006:** as ligas regionais de 2000-2005 ganham a data e a rodada da RSSSF (1.630 jogos), em
+     `coleta/nzl-2/datas_rsssf.py`. Só entra o jogo que casa pelos dois clubes do mesmo grupo, com o mesmo mando e o mesmo
+     placar. Conferido: todas as datas caem entre março e setembro e nenhum clube tem dois jogos no mesmo dia.
+   - **NZL2-010:** a observação das edições de 1977-1982 e 1987-1990 diz quem subiu para a NSL. A fonte é a RSSSF, menos em
+     1981 e 1982, que vêm dos clubes novos da NSL do ano seguinte.
+   - **Leitor comum:** a linha "[?]" (data desconhecida) deixa o jogo sem data. Antes ele herdava a data de cima: 2000,
+     Wanganui City x Gisborne City. As outras 28 competições saem iguais.
+2. **Commit:** "Coleta Oceania: revisão de 23/12, parte 3 (nzl-2)".
+3. **Teste de carga:**
+   - `nzl-2: 57 edições, 20670 jogos -> OK`;
+   - `nzl-copa: 98 edições, 8361 jogos -> OK`, com o aviso de mata-mata em 47 casos (eram 49);
+   - `nzl-1: 56 edições, 7849 jogos -> OK`, igual.
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar a `nzl-copa` (New Plymouth e Waikato) e, quando entrar, a
+   `nzl-2`.
+5. **Decisões:**
+   - Do Guilherme (23/12): D-158, D-159 e D-160, pela recomendação.
+   - Do agente:
+     - na D-160, o clube único fica com o nome da nzl-1 ("New Plymouth Rangers"), como na D-165. O nome de época "New
+       Plymouth Old Boys" fica nos `nomes_fonte`;
+     - o Rangers de 1989 da nzl-copa fica à parte;
+     - nas datas da RSSSF, só o jogo de placar igual. Nos 53 de placar diferente nada muda, e eles estão em
+       revisao/NZL2/rsssf_jogos.txt.
+6. **Ainda não feito:**
+   - **NZL2-009, os "prováveis":** Papanui Working Mens Club (1979) e Parklands (1996). Ficam separados até a página do
+     clube no Ultimate NZ Soccer confirmar.
+   - **NZL1-004:** a data do mata-mata de 1994 da nzl-1 continua sem fonte.
+7. **Ids corrigidos (para a revisão reconferir):**
+   - **completos:** NZL2-001, NZL2-002, NZL2-003, NZL2-004, NZL2-005, NZL2-006, NZL2-007, NZL2-008, NZL2-010 e NZL2-012
+     (com a D-159);
+   - **em parte:** NZL2-009 (as 3 certas);
+   - **só registro:** NZL2-011 (D-158).
+8. **Próxima:** a parte 4: kir-1, asa-1 ("1996/97"), tga-1 e tuv-1.

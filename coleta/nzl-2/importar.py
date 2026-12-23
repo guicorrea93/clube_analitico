@@ -67,6 +67,7 @@ RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI))
 sys.path.insert(0, str(AQUI.parent / "comum-oceania"))
 import clubes_nzl2 as cn  # noqa: E402
+import datas_rsssf  # noqa: E402
 import rsssf_oce  # noqa: E402
 import unzs  # noqa: E402
 
@@ -91,13 +92,26 @@ OBS = {
     1970: "o playoff de acesso foi entre os três campeões regionais; o da Southern League foi o Caversham, 2º, no lugar do "
           "campeão; a RSSSF chama o Mount Albert de \"Mt Albert-Ponsonby\" (a fusão com o Ponsonby, feita para a NSL de "
           "1971)",
-    1971: "o último da NSL (Western Suburbs) jogou o playoff de acesso com os três campeões regionais e caiu",
+    1971: "o último da NSL (Western Suburbs) jogou o playoff de acesso com os três campeões regionais e caiu; ele fica fora da classificação da edição (D-159); o "
+          "New Brighton subiu",
     1972: "a RSSSF tem só o playoff entre o Hamilton (Northern) e o Wellington Diamond United (Central), com o jogo-desempate "
           "em Wanganui; o campeão da Southern League (Invercargill City) não aparece nele",
-    1973: "o último da NSL (Caversham) jogou o playoff de acesso com os três campeões regionais e caiu",
+    1973: "o último da NSL (Caversham) jogou o playoff de acesso com os três campeões regionais e caiu; ele fica fora da classificação da edição (D-159)",
     1974: "o campeão da Southern League saiu de um playoff entre os dois primeiros de cada zona; o último da NSL (Wellington "
-          "Diamond United) jogou o playoff de acesso e caiu",
-    1975: "o último da NSL (Wellington City) jogou o playoff de acesso e caiu",
+          "Diamond United) jogou o playoff de acesso e caiu; ele fica fora da classificação da edição (D-159)",
+    1975: "o último da NSL (Wellington City) jogou o playoff de acesso e caiu; ele fica fora da classificação da edição (D-159)",
+    # acessos à NSL que faltavam (revisão de 23/12, NZL2-010): a linha "Promoted -" da RSSSF do ano seguinte
+    1977: "subiram para a NSL de 1978: Courier Rangers, Waterside e Woolston WMC (RSSSF nz78)",
+    1978: "subiram para a NSL de 1979: Manurewa, Manawatu United e Dunedin City (RSSSF nz79)",
+    1979: "subiram para a NSL de 1980: Hamilton, Gisborne City e Christchurch Rangers (RSSSF nz80)",
+    1980: "subiram para a NSL de 1981: Takapuna City, Miramar Rangers e Woolston WMC (RSSSF nz81)",
+    1981: "subiram para a NSL de 1982: East Coast Bays, Napier City Rovers e Invercargill Thistle (os novos da NSL de 1982)",
+    1982: "subiram para a NSL de 1983: Papatoetoe, Nelson United e Dunedin Technical (os novos da NSL de 1983)",
+    1987: "o Waikato United subiu para a NSL de 1988, no lugar do Dunedin City (RSSSF nz87 e nz88)",
+    1988: "subiram para a NSL de 1989: Waitakere City e Waterside Karori (RSSSF nz88)",
+    1989: "o New Plymouth Rangers (então New Plymouth Old Boys; o nome de hoje desde 1993, D-160), campeão da Central "
+          "League, subiu para a NSL de 1990 (RSSSF nz89: \"Promoted - New Plymouth Old Boys\")",
+    1990: "o Nelson United subiu para a NSL de 1991 (RSSSF nz90)",
     1976: "sem playoff: os três campeões regionais (Hamilton, Nelson United e Dunedin City) subiram direto para a NSL de "
           "1977, que passou a 12 clubes (RSSSF)",
     1983: "houve playoff de acesso, sem os jogos na fonte: a Auckland University subiu; Stop Out e Christchurch Rangers não "
@@ -250,10 +264,61 @@ def pontos_por_vitoria(tab: list[dict]) -> int | None:
     return c.most_common(1)[0][0] if c else None
 
 
+# observação por jogo (revisão de 23/12/2026): fonte_id -> texto
+OBS_JOGO = {
+    "rsssf:nz71:45": "a tabela da RSSSF conta este jogo como vitória do Western Suburbs por 3 gols de diferença (provável "
+                     "placar dado); com o 0-0, o Takapuna seria o 1º no saldo (NZL2-001)",
+    "rsssf:nz74:44": "a tabela da RSSSF conta este jogo como 1-0 para o Caversham (NZL2-002)",
+    **{f"rsssf:nz01:{k}": "data do cabeçalho da RSSSF (\"[Aug 31]\"); a série foi de 31/08 ao início de setembro de 2001, no "
+                          "Newtown Park (Wikipédia en, \"2002 New Zealand National Soccer League\") (NZL2-004)"
+       for k in (349, 351, 353)},
+}
+
+
 def linha_partida(ano, n: int, d: dict) -> list:
-    return [f"{ano}-{n:04d}", ano, d["fase"], d["grupo"], "", d.get("data", ""), "", d["m"], d["v"],
+    obs = d["obs"] + ([OBS_JOGO[d["fonte_id"]]] if d["fonte_id"] in OBS_JOGO else [])
+    return [f"{ano}-{n:04d}", ano, d["fase"], d["grupo"], d.get("rodada") or "", d.get("data", ""), "", d["m"], d["v"],
             "" if d["gm"] is None else d["gm"], "" if d["gv"] is None else d["gv"], "", "", d["esp"],
-            d.get("estadio", ""), d["cidade"], "", d["fonte"], d["fonte_id"], "", "; ".join(d["obs"])]
+            d.get("estadio", ""), d["cidade"], "", d["fonte"], d["fonte_id"], d.get("gols_texto", ""), "; ".join(obs)]
+
+
+# D-159 (23/12/2026, pela recomendação): o último da 1ª divisão que joga o playoff de acesso fica fora da classificação
+# da edição (os jogos contra ele continuam contando); ele vai na observação. Ano -> nome de exibição
+ULTIMO_NSL = {1971: "Western Suburbs", 1973: "Caversham", 1974: "Wellington United", 1975: "Wellington City",
+              2002: "Waitakere City"}
+
+
+def sem_nsl(ano: int, cl: list[dict]) -> list[dict]:
+    fora = ULTIMO_NSL.get(ano)
+    if not fora:
+        return cl
+    assert any(r["clube"] == fora for r in cl), (ano, fora, [r["clube"] for r in cl])
+    out = [dict(r) for r in cl if r["clube"] != fora]
+    for k, r in enumerate(out, 1):
+        r["pos"] = k
+    return out
+
+
+# NZL2-003: linhas da tabela publicada com erro de digitação no Ultimate NZ Soccer, onde a RSSSF e os jogos do pacote
+# concordam (revisao/NZL2/tres_vias.txt): (ano, clube, campo, valor da fonte) -> valor certo
+TABELA_FIX = {(1983, "Green Island", "gp", 40): 30, (1985, "East Coast Bays", "gc", 2): 26, (1991, "Western AFC", "gc", 27): 28,
+              (1995, "Tararua United", "gp", 7): 73, (2003, "Mosgiel", "gc", 53): 54, (2001, "Roslyn-Wakari", "d", 11): 12,
+              (2008, "Queenstown Rovers", "d", 6): 7, (2008, "Green Island", "d", 8): 9, (2017, "Dunedin Technical", "d", 5): 3,
+              (2023, "Northern Rovers", "d", 13): 14, (2023, "Onehunga-Mangere United", "d", 13): 14, (2023, "Metro FC", "d", 15): 16}
+_COL_TP = {"j": 6, "v": 7, "e": 8, "d": 9, "gp": 10, "gc": 11, "pts": 12}
+
+
+def corrige_tabela(tp_l: list[list]) -> None:
+    usados = set()
+    for r in tp_l:
+        for (a, c, campo, errado), certo in TABELA_FIX.items():
+            k = _COL_TP[campo]
+            if r[0] == a and r[5] == c and r[k] == errado:
+                r[k] = certo
+                r[13] = f"{r[13]}; corrigido: {campo} {errado} -> {certo} (erro de digitação no Ultimate NZ Soccer; a RSSSF e os jogos dão {certo})"
+                usados.add((a, c, campo, errado))
+    falta = set(TABELA_FIX) - usados
+    assert not falta, falta
 
 
 # ================================================================ partes 2 a 4 (1993-2026)
@@ -536,7 +601,7 @@ def jogos_rsssf(ano: int, fase: str, grupo: str, arq: str, ini: int, fim: int) -
             v, est = m[1], m[2]
         d = {"fase": fase, "grupo": grupo, "m": clube(j.mandante, ano, "rsssf"), "v": clube(v, ano, "rsssf"),
              "gm": j.gm, "gv": j.gv, "esp": "", "obs": [], "fonte": "RSSSF", "fonte_id": f"rsssf:{arq.replace('.html', '')}:{k}",
-             "cidade": "", "data": DATA_RSSSF.get((arq, k), j.data or "")}
+             "cidade": "", "data": DATA_RSSSF.get((arq, k), j.data or ""), "gols_texto": j.gols_texto or ""}
         if (arq, k) in ESTADIO_RSSSF:
             d["estadio"], d["cidade"] = ESTADIO_RSSSF[(arq, k)]
         elif est:
@@ -649,7 +714,7 @@ def nova(ano: int, L: dict, hon: dict, avisos: list[str], alinhados: list[str], 
             if pt:
                 g["tab"] = [{"pos": r["pos"], "nome": r["nome"], "clube": clube(r["nome"], ano, "rsssf"), "j": r["j"], "v": r["v"],
                              "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"], "pts": r["pts"]} for r in pt[0].linhas]
-            cl_ed = g["tab"] or _tabela_calc(g["jogos"])
+            cl_ed = sem_nsl(ano, g["tab"] or _tabela_calc(g["jogos"]))
             camp, vice = cl_ed[0]["clube"], cl_ed[1]["clube"]
             cl_fonte = f"RSSSF ({arq[:-5]})" + ("" if g["tab"] else ": tabela calculada dos jogos")
     # ---- conferência com o quadro de honra
@@ -690,6 +755,10 @@ def nova(ano: int, L: dict, hon: dict, avisos: list[str], alinhados: list[str], 
         if difs:
             diverg += 1
             detalhes.append(f"{ano}, {grupo or fase}: " + "; ".join(difs))
+    # ---- data e rodada da RSSSF nas ligas regionais de 2000-2005 (NZL2-006)
+    n_datas = datas_rsssf.completar(ano, jogos, NOMES)
+    if n_datas:
+        avisos.append(f"{ano}: {n_datas} jogos das ligas regionais com a data da RSSSF")
     # ---- grava
     for n, d in enumerate(jogos, 1):
         L["pa"].append(linha_partida(ano, n, d))
@@ -974,8 +1043,8 @@ def main() -> None:
             for r in pt:
                 g["tab"].append({**r, "clube": clube(r["nome"], ano, "rsssf"), "pos": len(g["tab"]) + 1})
             if pt:
-                camp, vice = g["tab"][0]["clube"], g["tab"][1]["clube"]
-                cl_ed = g["tab"]
+                cl_ed = sem_nsl(ano, g["tab"])
+                camp, vice = cl_ed[0]["clube"], cl_ed[1]["clube"]
             else:   # 1972: Wellington Diamond United x Hamilton, decidido no jogo-desempate
                 dj = g["jogos"][-1]
                 camp, vice = (dj["m"], dj["v"]) if dj["gm"] > dj["gv"] else (dj["v"], dj["m"])
@@ -1109,6 +1178,7 @@ def main() -> None:
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
+    corrige_tabela(tp_l)
     _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias",
                                     "empates", "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], tp_l)
     _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"], [])

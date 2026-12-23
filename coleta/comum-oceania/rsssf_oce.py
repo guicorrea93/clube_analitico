@@ -201,7 +201,7 @@ def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, st
     dentro = s[1:-1].strip()
     # sem data: "[date?]", "[dates?]", "[date ?]", "[dates unknown]", só o mês ("[Jan]", "[Apr]"): o jogo de baixo fica sem
     # data, com a nota (revisão de 23/12, RC5-138: antes herdava a data de cima e o texto ia para os autores do jogo de cima)
-    if re.fullmatch(r"dates?\s*\??|dates?\s+unknown", dentro, re.I) or (re.fullmatch(r"[A-Za-z]{3,9}\.?", dentro) and _mes(dentro)):
+    if re.fullmatch(r"dates?\s*\??|dates?\s+unknown|\?", dentro, re.I) or (re.fullmatch(r"[A-Za-z]{3,9}\.?", dentro) and _mes(dentro)):
         return "zera", None, f"data desconhecida (RSSSF: \"{dentro}\")", ""
     # intervalo: "[Apr 9-11]" (jogos de volta em dias diferentes; TAHC-001)
     if (mi := re.fullmatch(r"([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[-–]\s*(\d{1,2})", dentro)) and _mes(mi.group(1)):

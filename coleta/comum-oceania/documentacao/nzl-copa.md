@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
 - **Jogos:** 8361 (8296 com placar); **gols:** 36714; **gols com autor:** 4801 (13%); **cartões:** 0.
-- **Clubes:** 667; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 666; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** 3f0958ef.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 com dois campeões (taça dividida, D-162).
 
 ## 2. Edições, fontes e regras
@@ -671,6 +671,8 @@ Decisões (1923-1964):
     "Wellington United (1964-1967)";
   - D-163: o Hospital (Mental Hospital AFC, campeão de 1935) é o Western Suburbs (troca de nome em 1956);
   - D-164 B: o Tramurewa é o Manurewa (troca de nome em 1959); o Tramways fica à parte;
+  - D-160: o New Plymouth Old Boys (1940) é o New Plymouth Rangers (o nome desde a fusão com o New Plymouth United no fim
+    de 1992), com o nome da nzl-1; o AFC Waikato (1986-1987) é o Waikato United (revisão de 23/12, NZL2-007);
   - D-165: o FC Nelson (fusão de 2011) continua o Nelson United, com o nome da nzl-1 ("Nelson United"), como o Woolston e o
     Wellington United;
 - homônimos de outra região, com a região no nome (revisão de 23/12, NZLC-002): "Western Suburbs (Wanganui)" (1966-1968, o
