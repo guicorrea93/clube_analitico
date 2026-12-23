@@ -410,13 +410,13 @@ PENDENCIAS: dict[str, list[str]] = {
         "Roraima, com nota. Futebol Nacional em 1954, 1983, 1984, 2021 e 2023-2026 (D-60).",
         "Todas as páginas da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir com o "
         "site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026) e, se existir, a de 2023.",
-        "Vice por duas das três fontes; 2003: Baré (Wikipédia e Futebol Nacional), mas a página da RSSSF dá a final contra o "
-        "São Raimundo (a conferir); 1986 Náutico (Wikipédia e Futebol Nacional, sem final). Vice indefinido em 1954, 1974, "
+        "Vice por duas das três fontes; 2003: Baré (Wikipédia, Futebol Nacional e a ficha da final do Bola na Área; a "
+        "RSSSF dá o São Raimundo por desempate nos gols sofridos; pesquisa e decisão do Guilherme de 23/12/2026); 1986 Náutico (Wikipédia e Futebol Nacional, sem final). Vice indefinido em 1954, 1974, "
         "1975, 1979, 1985, 1988, 1989, 1992 e 1994 (só uma fonte ou nenhuma) e em mais 15 edições sem jogos.",
         "Identidade: o River (15722, fundado em 1973) entra pelo ogol desde 1974; Flamengo, Operário, Rio Branco, São Francisco "
-        "e São Paulo só pela RSSSF (rs-rr1-, nunca casados com os de outros estados); a cidade do GAS e do Náutico no cadastro "
-        "comum é Caracaraí (o ogol), mas os dois são de Boa Vista (só parcerias com Caracaraí: Náutico 2012-2016, GAS "
-        "2018-2023): a cidade única fica errada para os jogos antigos (a decidir); o Rio Negro representou Mucajaí em 2006.",
+        "e São Paulo só pela RSSSF (rs-rr1-, nunca casados com os de outros estados); o GAS e o Náutico são de Boa Vista (registro.FICHA_COMUM; a "
+        "ficha do ogol diz Caracaraí, que eles só representaram, jogando em Boa Vista: Náutico 2012-2015, GAS 2018-2022; "
+        "pesquisa e decisão do Guilherme de 23/12/2026); o Rio Negro representou Mucajaí em 2006.",
         "Tabelas divergentes a explicar (16, contra 75 que batem; 1986: a página diz que faltam resultados; 1999, 2000, 2006 "
         "e 2012: os W.O. contam como vitória sem gols). 30 jogos sem data (1961: 17; 1974: 7). Autores dos gols: 49%. O ogol "
         "tem jogos de 2008 em diante.",
@@ -547,16 +547,17 @@ PENDENCIAS: dict[str, list[str]] = {
         "Mudou em relação ao escopo: o Rio Branco 15-0 América de 1945 (Futebol Nacional) fica de fora, com nota (o América "
         "foi eliminado e os pontos cancelados; as tabelas da página e do Futebol Nacional não o contam); o \"Capixaba\" de "
         "2025-2026 é o Capixaba Sport Club de Guaçuí (ogol 43253, de 1917), o mesmo de 1997 (o escopo o dava como novo).",
-        "Vice por duas das três fontes: VICE_PELA_WIKI em 1945 (Caxias) e 2001 (Estrela do Norte); 1951 Comercial (Futebol "
-        "Nacional, decisão do Guilherme; sem cidade); 1985 Desportiva (a tabela incompleta da página dá o Estrela do Norte); "
+        "Vice por duas das três fontes: VICE_PELA_WIKI em 1945 (Caxias) e 2001 (Estrela do Norte); 1951 Comercial de Alegre (Futebol "
+        "Nacional, decisão do Guilherme); 1985 Desportiva (a tabela incompleta da página dá o Estrela do Norte); "
         "25 edições sem vice (só a Wikipédia dá, ou nenhuma fonte).",
         "Identidade: os dois Rio Branco (o AC de Vitória, \"Rio Branco FC\" até 1941 e \"Rio Branco/C\" em Cariacica, e o FC "
         "de Venda Nova, \"/VN\", \"VNI\", \"F.C\"); os dois Linhares (o EC em 1991-2002, o FC de 2006 em diante); a AA Colatina "
         "(1978-1996) à parte do Colatina SE (2011-2014); o Vilavelhense dos anos 1940 à parte do de hoje (ogol 3534, de 2002); "
-        "o América de Vitória (até 1944) à parte do de Linhares (1973-1982); três Comerciais (Castelo, Alegre, Muqui) e o de "
-        "1951; três Santos (Vitória, Aribiri, Barra de São Francisco); em 2002 e 2003 o \"Nova Venécia\" é o SE Veneciano "
-        "(nota das páginas); Conilon = Botafogo de Jaguaré (2012-2014). 16 clubes sem cidade (os do Futebol Nacional de "
-        "1917-1964 e uns poucos da RSSSF).",
+        "o América de Vitória (até 1944) à parte do de Linhares (1973-1982); três Comerciais (Castelo, Alegre, com o de 1951, "
+        "e Muqui); três Santos (Vitória, Aribiri, Barra de São Francisco); em 2002 e 2003 o \"Nova Venécia\" é o SE Veneciano "
+        "(nota das páginas); Conilon = Botafogo de Jaguaré (2012-2014). cidades dos clubes antigos pelo Futebol Nacional "
+        "(participantes e fichas; pesquisa de 23/12/2026); sem cidade só o Vasco da Gama de 1940; o Mariano (1994) fica em "
+        "Aracruz (Futebol Nacional), mas a página da RSSSF escreve São Silvano (Colatina): a revisar.",
         "A revisar: tabelas divergentes (57, contra 119 que batem; mais em 2001, 1996, 1985, 1982, 1997 e 1981); 1983 (a "
         "página repete a 7ª rodada da 1ª fase no lugar da última da 2ª: os 4 jogos repetidos saem, e a 2ª fase fica com 51 "
         "jogos); 1983 e 1982 com clubes em dois jogos no mesmo dia (datas da página, sem 2ª fonte); 2020: Estrela do Norte "

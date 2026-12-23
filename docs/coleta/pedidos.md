@@ -3299,3 +3299,33 @@ com as páginas da RSSSF; com as recomendações).
    sem jogos de 1960 (os turnos só com a tabela) e as páginas só com os jogos de um clube (1940, 1942, 1945, 1953, 1954,
    1958, 1959); as fases dos anos de turnos (1972-1988, 1995-2007); o 1994 trocado (acima).
 8. **Próximos campeonatos:** os outros estaduais que faltam (TO e AP), na construção em lotes do Guilherme.
+
+## Decisões pesquisadas em mais fontes — bra-rr-1, bra-pi-1, bra-es-1 — 23/12/2026
+
+O Guilherme pediu pesquisa em mais fontes para as decisões que tinham ficado abertas nos recados do Roraimense, do Piauiense
+e do Capixaba, e decidiu pelas recomendações (23/12/2026):
+
+1. **Roraimense, vice de 2003: Baré** (fica). 8 fontes dão o Baré, entre elas a ficha da final do Bola na Área
+   (bolanaarea.com/estaduais_rr_2003.htm, Atlético Roraima 4-1 Baré, 19/07/2003); só a página da RSSSF (e a Wikipédia en,
+   que a copia) dá o São Raimundo, que ela põe à frente do Baré na 2ª fase por desempate nos gols sofridos (os dois com 10
+   pontos; saldo +6 do Baré contra 0). Nota da edição reescrita.
+2. **GAS (15721) e Náutico-RR (3362): cidade Boa Vista** (era Caracaraí, da ficha do ogol). Os dois foram fundados e têm sede
+   em Boa Vista; só representaram Caracaraí (Náutico 2012-2015, GAS 2018-2022), sempre jogando em Boa Vista.
+   `registro.FICHA_COMUM`, com a nota; o cadastro comum e os pacotes do Roraimense, da Série C, da Série D e da Copa do
+   Brasil mudam só nessa cidade. **Agente 1:** recarregar essas quatro competições.
+3. **Piauiense, ligas de cidade de 1916-1940: a sigla da liga fica em todas as 42 edições** (sem mudança). A federação conta
+   esses títulos como estaduais (centenário do Campeonato Piauiense em 2016); o Campeões do Futebol, o Futebol Nacional e a
+   Wikipédia usam a sigla; nos "anos de uma liga só" a liga de Parnaíba quase sempre existia. 1918 DPET (com nota).
+4. **Capixaba:**
+   - 1945: o Rio Branco 15-0 América continua fora, com a nota (o América foi eliminado; as duas tabelas não contam o jogo).
+   - Cidades de 13 clubes pelo Futebol Nacional (participantes e fichas): Atlético e Santos de Aribiri em Vila Velha; Bangu,
+     Barroso, Botafogo, Centenário, Moscoso, São Cristóvão e Tiradentes em Vitória; Mariano e Riachuelo em Aracruz (o
+     Mariano com divergência: a página da RSSSF de 1994 escreve São Silvano, Colatina); Santa Tereza em Santa Teresa; Vila
+     Nova em Colatina (`cidades_rsssf.csv`). O Santo Antônio (Vitória) também passou a ter cidade no pacote. Sem cidade, só
+     o Vasco da Gama de 1940.
+   - O Comercial de 1951 (vice) é o Comercial de Alegre (o mesmo código no Futebol Nacional em 1951, 1994, 1995 e 2000): o
+     código rs-es1-comercial saiu do cadastro. Clubes novos do Capixaba: 65 (eram 66).
+   - Para a revisão: o Comercial de 2000 (Futebol Nacional: o de Alegre; a RSSSF: Muqui, que o projeto seguiu) e o Vale do
+     Rio Doce (Futebol Nacional: Cariacica; RSSSF: Vitória).
+
+Teste de carga OK: bra-rr-1, bra-es-1, bra-serie-c, bra-serie-d e bra-copa-do-brasil.

@@ -306,8 +306,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1951
 
 - jogos do Futebol Nacional (10): a RSSSF Brasil não tem a página; o Futebol Nacional tem 8 jogos com placar de 10, 2 deles W.O. do Cachoeiro (completude de 50,5%; decisão do Guilherme (22/12/2026): entram os jogos do Futebol Nacional)
-- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
-- Comercial — clube que o ogol não tem; entra só pelo Futebol Nacional
 
 ### 1952
 

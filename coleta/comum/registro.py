@@ -31,6 +31,13 @@ FICHA_COMUM: dict[str, tuple[dict, str]] = {
     "3272": ({"uf": "DF", "cidade": "Guará"}, "Botafogo-DF (ex-Esportivo Guará): sediado no Guará (DF) nos anos em que jogou "
                                               "(2007-2010; Bola n@ Área: 'Botafogo (DF)'); só depois foi para Novo Gama (GO)"),
     "94274": ({"cidade": "Água Boa"}, "AA Araguaia (2014, substituta do Barra do Garças FC): Água Boa (MT), não Cuiabá"),
+    "15721": ({"cidade": "Boa Vista"}, "GAS (Grêmio Atlético Sampaio): fundado (1965) e sediado em Boa Vista; representou "
+                                       "Caracaraí em 2018-2022 (parceria de 2017, Folha BV 13/01/2019; volta à capital em "
+                                       "2023, ge 23/01/2023), sempre jogando em Boa Vista; a ficha do ogol diz Caracaraí "
+                                       "(pesquisa de 23/12/2026, decisão do Guilherme)"),
+    "3362": ({"cidade": "Boa Vista"}, "Náutico-RR: fundado (1962) e sediado em Boa Vista; representou Caracaraí em "
+                                      "2012-2015, jogando em casa em Boa Vista (RSSSF; ogol 2012; Série D 2015 no Ribeirão); a "
+                                      "ficha do ogol diz Caracaraí (pesquisa de 23/12/2026, decisão do Guilherme)"),
     "44231": ({"cidade": "Nova Serrana"}, "Nacional Esporte Clube Ltda, de Nova Serrana (RSSSF, Mineiro 2012); a ficha do ogol "
                                           "diz Muriaé, a cidade do Nacional Atlético Clube, outro clube"),
     "86201": ({"uf": "MG", "cidade": "Belo Horizonte"},

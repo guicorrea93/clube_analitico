@@ -907,7 +907,7 @@
  "15721": {
   "clube": "GAS",
   "uf": "RR",
-  "cidade": "Caracaraí",
+  "cidade": "Boa Vista",
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
@@ -5469,7 +5469,7 @@
  "3362": {
   "clube": "Náutico-RR",
   "uf": "RR",
-  "cidade": "Caracaraí",
+  "cidade": "Boa Vista",
   "competicoes": [
    "bra-serie-d",
    "bra-copa-do-brasil",
@@ -11490,7 +11490,7 @@
  "rs-es1-atletico-de-vila-velha": {
   "clube": "Atlético de Vila Velha",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vila Velha",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11498,7 +11498,7 @@
  "rs-es1-bangu": {
   "clube": "Bangu-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11514,7 +11514,7 @@
  "rs-es1-barroso": {
   "clube": "Barroso-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11522,7 +11522,7 @@
  "rs-es1-botafogo-de-vitoria": {
   "clube": "Botafogo de Vitória",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11538,7 +11538,7 @@
  "rs-es1-centenario": {
   "clube": "Centenário-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11547,14 +11547,6 @@
   "clube": "CEUNES",
   "uf": "ES",
   "cidade": "Vitória",
-  "competicoes": [
-   "bra-es-1"
-  ]
- },
- "rs-es1-comercial": {
-  "clube": "Comercial-ES",
-  "uf": "ES",
-  "cidade": null,
   "competicoes": [
    "bra-es-1"
   ]
@@ -11666,7 +11658,7 @@
  "rs-es1-mariano": {
   "clube": "Mariano",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Aracruz",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11682,7 +11674,7 @@
  "rs-es1-moscoso": {
   "clube": "Moscoso",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11706,7 +11698,7 @@
  "rs-es1-riachuelo": {
   "clube": "Riachuelo-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Aracruz",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11722,7 +11714,7 @@
  "rs-es1-santa-tereza": {
   "clube": "Santa Tereza",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Santa Teresa",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11738,7 +11730,7 @@
  "rs-es1-santos-de-aribiri": {
   "clube": "Santos de Aribiri",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vila Velha",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11762,7 +11754,7 @@
  "rs-es1-sao-cristovao": {
   "clube": "São Cristóvão-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11794,7 +11786,7 @@
  "rs-es1-tiradentes": {
   "clube": "Tiradentes-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Vitória",
   "competicoes": [
    "bra-es-1"
   ]
@@ -11850,7 +11842,7 @@
  "rs-es1-vila-nova": {
   "clube": "Vila Nova-ES",
   "uf": "ES",
-  "cidade": null,
+  "cidade": "Colatina",
   "competicoes": [
    "bra-es-1"
   ]

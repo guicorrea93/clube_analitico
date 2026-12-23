@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 110, de 1917 a 2026; sem nenhum jogo: 1918, 1920, 1922, 1923, 1924, 1925, 1928, 1930, 1931, 1933, 1934, 1935, 1937, 1938, 1939, 1941, 1943, 1946, 1949, 1952, 1961, 1962, 1963, 1965, 1966, 1967, 1968.
 - **Jogos:** 5519; **gols:** 13334; **gols com autor:** 3335 (25%); **cartões:** 0.
-- **Clubes:** 92; **artilheiros:** 51 temporadas com artilheiro (62 linhas, com empates).
+- **Clubes:** 91; **artilheiros:** 51 temporadas com artilheiro (62 linhas, com empates).
 - **Classificação final:** 83 temporadas; **rodada a rodada:** 37 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1267 linhas.
 - **No banco (`db/futebol.db`):** não.
@@ -237,7 +237,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1948: o campeão da Taça Cidade de Vitória (o campeonato da capital) foi o campeão estadual (Wikipédia)
 - 1949: edição sem jogos (ou com 1-2 jogos) em todas as fontes; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (nenhuma fonte o dá); o campeão da Taça Cidade de Vitória (o campeonato da capital) foi o campeão estadual (Wikipédia)
 - 1950: Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
-- 1951: vice o Comercial (Futebol Nacional, com os dois jogos da final contra o Rio Branco, 21/04 e 27/04/1952); a Wikipédia dá o Ordem e Progresso, sem fonte do jogo (decisão do Guilherme, 22/12/2026: Comercial); jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; o Futebol Nacional tem 8 jogos com placar de 10, 2 deles W.O. do Cachoeiro (completude de 50,5%; decisão do Guilherme (22/12/2026): entram os jogos do Futebol Nacional)
+- 1951: vice o Comercial de Alegre (Futebol Nacional, com os dois jogos da final contra o Rio Branco, 21/04 e 27/04/1952); a Wikipédia dá o Ordem e Progresso, sem fonte do jogo (decisão do Guilherme, 22/12/2026: Comercial); jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; o Futebol Nacional tem 8 jogos com placar de 10, 2 deles W.O. do Cachoeiro (completude de 50,5%; decisão do Guilherme (22/12/2026): entram os jogos do Futebol Nacional)
 - 1952: edição sem jogos (ou com 1-2 jogos) em todas as fontes; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice por duas das três fontes; Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
 - 1953: Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
 - 1954: o campeão da Taça Cidade de Vitória (o campeonato da capital) foi o campeão estadual (Wikipédia)
@@ -322,7 +322,7 @@ Registradas nos módulos de `coleta/bra-es-1/`; cada uma também aparece no rela
 - **1936:** Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
 - **1944:** Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
 - **1950:** Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
-- **1951:** vice o Comercial (Futebol Nacional, com os dois jogos da final contra o Rio Branco, 21/04 e 27/04/1952); a Wikipédia dá o Ordem e Progresso, sem fonte do jogo (decisão do Guilherme, 22/12/2026: Comercial) / jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; o Futebol Nacional tem 8 jogos com placar de 10, 2 deles W.O. do Cachoeiro (completude de 50,5%; decisão do Guilherme (22/12/2026): entram os jogos do Futebol Nacional)
+- **1951:** vice o Comercial de Alegre (Futebol Nacional, com os dois jogos da final contra o Rio Branco, 21/04 e 27/04/1952); a Wikipédia dá o Ordem e Progresso, sem fonte do jogo (decisão do Guilherme, 22/12/2026: Comercial) / jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; o Futebol Nacional tem 8 jogos com placar de 10, 2 deles W.O. do Cachoeiro (completude de 50,5%; decisão do Guilherme (22/12/2026): entram os jogos do Futebol Nacional)
 - **1952:** Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
 - **1953:** Taça Estadual: o campeão da capital (Taça Cidade de Vitória) contra o campeão do Sul
 - **1931:** o campeão da Taça Cidade de Vitória (o campeonato da capital) foi o campeão estadual (Wikipédia)
@@ -572,6 +572,7 @@ Registradas nos módulos de `coleta/bra-es-1/`; cada uma também aparece no rela
 - **1991 · Atlético:** [rs:Atlético de Jerônimo Monteiro] Atlético Futebol Clube (Jerônimo Monteiro): participantes de 1991
 - **2015, 2016, 2018 · Atlético:** [56556] Clube ATLÉTICO Itapemirim (Itapemirim): participantes de 2018
 - **1936 · Comercial:** [rs:Comercial de Castelo] SC Comercial (Castelo), campeão do Sul (página de 1936)
+- **1951 · Comercial:** [rs:Comercial de Alegre] Comercial Atlético Clube (Alegre): participantes do Futebol Nacional de 1951
 - **1991-1999 · Comercial:** [rs:Comercial de Alegre] Comercial Atlético Clube (Alegre): participantes de 1991, 1994, 1997 e 1999
 - **2000 · Comercial:** [rs:Comercial de Muqui] "Comercial (Muqui)": participantes de 2000
 - **1942 · Santos:** [rs:Santos de Vitória] SANTOS FUTEBOL CLUBE (VITÓRIA): participantes de 1942
@@ -711,8 +712,8 @@ Registradas nos módulos de `coleta/bra-es-1/`; cada uma também aparece no rela
 
 - Escopo de 22/12/2026 (versão 2, com as páginas da RSSSF): 1917 a 2026, 110 edições (1917-1929 é a Taça Cidade de Vitória, que a federação reconhece como estadual; 1930-1961, o campeão da capital, com a Taça Estadual contra o campeão do Sul em 1930, 1936, 1944 e 1950-1953). 27 edições só com o pódio. Futebol Nacional em 14 edições (1921, 1926, 1955 e 1964 sem página; 1917, 1919, 1927, 1929, 1951, 1956, 1969 e 1971 com 3 a 9 jogos, decisão do Guilherme; 1957 e 1990, D-60) e nos 2 jogos que a página não traz em 1958 e 1975 (importar.JOGOS_DO_FN). 2014 pela RSSSF, sem os 18 W.O. do Aracruz, com nota (decisão do Guilherme).
 - Mudou em relação ao escopo: o Rio Branco 15-0 América de 1945 (Futebol Nacional) fica de fora, com nota (o América foi eliminado e os pontos cancelados; as tabelas da página e do Futebol Nacional não o contam); o "Capixaba" de 2025-2026 é o Capixaba Sport Club de Guaçuí (ogol 43253, de 1917), o mesmo de 1997 (o escopo o dava como novo).
-- Vice por duas das três fontes: VICE_PELA_WIKI em 1945 (Caxias) e 2001 (Estrela do Norte); 1951 Comercial (Futebol Nacional, decisão do Guilherme; sem cidade); 1985 Desportiva (a tabela incompleta da página dá o Estrela do Norte); 25 edições sem vice (só a Wikipédia dá, ou nenhuma fonte).
-- Identidade: os dois Rio Branco (o AC de Vitória, "Rio Branco FC" até 1941 e "Rio Branco/C" em Cariacica, e o FC de Venda Nova, "/VN", "VNI", "F.C"); os dois Linhares (o EC em 1991-2002, o FC de 2006 em diante); a AA Colatina (1978-1996) à parte do Colatina SE (2011-2014); o Vilavelhense dos anos 1940 à parte do de hoje (ogol 3534, de 2002); o América de Vitória (até 1944) à parte do de Linhares (1973-1982); três Comerciais (Castelo, Alegre, Muqui) e o de 1951; três Santos (Vitória, Aribiri, Barra de São Francisco); em 2002 e 2003 o "Nova Venécia" é o SE Veneciano (nota das páginas); Conilon = Botafogo de Jaguaré (2012-2014). 16 clubes sem cidade (os do Futebol Nacional de 1917-1964 e uns poucos da RSSSF).
+- Vice por duas das três fontes: VICE_PELA_WIKI em 1945 (Caxias) e 2001 (Estrela do Norte); 1951 Comercial de Alegre (Futebol Nacional, decisão do Guilherme); 1985 Desportiva (a tabela incompleta da página dá o Estrela do Norte); 25 edições sem vice (só a Wikipédia dá, ou nenhuma fonte).
+- Identidade: os dois Rio Branco (o AC de Vitória, "Rio Branco FC" até 1941 e "Rio Branco/C" em Cariacica, e o FC de Venda Nova, "/VN", "VNI", "F.C"); os dois Linhares (o EC em 1991-2002, o FC de 2006 em diante); a AA Colatina (1978-1996) à parte do Colatina SE (2011-2014); o Vilavelhense dos anos 1940 à parte do de hoje (ogol 3534, de 2002); o América de Vitória (até 1944) à parte do de Linhares (1973-1982); três Comerciais (Castelo, Alegre, com o de 1951, e Muqui); três Santos (Vitória, Aribiri, Barra de São Francisco); em 2002 e 2003 o "Nova Venécia" é o SE Veneciano (nota das páginas); Conilon = Botafogo de Jaguaré (2012-2014). cidades dos clubes antigos pelo Futebol Nacional (participantes e fichas; pesquisa de 23/12/2026); sem cidade só o Vasco da Gama de 1940; o Mariano (1994) fica em Aracruz (Futebol Nacional), mas a página da RSSSF escreve São Silvano (Colatina): a revisar.
 - A revisar: tabelas divergentes (57, contra 119 que batem; mais em 2001, 1996, 1985, 1982, 1997 e 1981); 1983 (a página repete a 7ª rodada da 1ª fase no lugar da última da 2ª: os 4 jogos repetidos saem, e a 2ª fase fica com 51 jogos); 1983 e 1982 com clubes em dois jogos no mesmo dia (datas da página, sem 2ª fonte); 2020: Estrela do Norte 0-1 Vitória nas quartas (o ogol e o Futebol Nacional dão 1-0; ficou a página). 38 jogos sem data (1940 e 1944: só os jogos do campeão, sem data também no Futebol Nacional). Autores dos gols: 25%. O ogol tem jogos de 2006 em diante.
 
 ## 10. Arquivos e comandos

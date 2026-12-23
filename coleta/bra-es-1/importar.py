@@ -247,8 +247,12 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
             "Atlético"),
     # "Atlético" de 2015, 2016 e 2018: o Clube Atlético Itapemirim (participantes)
     **_anos("56556", "Clube ATLÉTICO Itapemirim (Itapemirim): participantes de 2018", (2015, 2016, 2018), "Atlético"),
-    # "Comercial" em 1936: o Comercial de Castelo (o campeão do Sul na final estadual); em 1951 (Futebol Nacional), sem cidade
+    # "Comercial" em 1936: o Comercial de Castelo (o campeão do Sul na final estadual); em 1951 (Futebol Nacional), o
+    # Comercial Atlético Clube de Alegre (participantes do Futebol Nacional de 1951, o mesmo código de 1994, 1995 e 2000;
+    # pesquisa de 23/12/2026, decisão do Guilherme)
     **_anos("rs:Comercial de Castelo", "SC Comercial (Castelo), campeão do Sul (página de 1936)", (1936,), "Comercial"),
+    **_anos("rs:Comercial de Alegre", "Comercial Atlético Clube (Alegre): participantes do Futebol Nacional de 1951",
+            (1951,), "Comercial"),
     # "Comercial" de 1991 a 1999: o Comercial Atlético Clube de Alegre (participantes de 1991, 1994, 1997 e 1999); em 2000, o
     # de Muqui ("Comercial (Muqui)", participantes de 2000)
     **_anos("rs:Comercial de Alegre", "Comercial Atlético Clube (Alegre): participantes de 1991, 1994, 1997 e 1999",
@@ -1363,7 +1367,7 @@ OBS_EDICAO: dict[str, list[str]] = {
              "listas); os jogos anulados ficam de fora"],
     "1945": ["o América foi eliminado do campeonato e os seus pontos cancelados (página da RSSSF e Futebol Nacional): o Rio "
              "Branco 15-0 América de 05/05/1945, que o Futebol Nacional traz, fica de fora, como nas duas tabelas"],
-    "1951": ["vice o Comercial (Futebol Nacional, com os dois jogos da final contra o Rio Branco, 21/04 e 27/04/1952); a "
+    "1951": ["vice o Comercial de Alegre (Futebol Nacional, com os dois jogos da final contra o Rio Branco, 21/04 e 27/04/1952); a "
              "Wikipédia dá o Ordem e Progresso, sem fonte do jogo (decisão do Guilherme, 22/12/2026: Comercial)"],
     "1971": ["campeão o Rio Branco, declarado campeão depois que a Desportiva escalou dois jogadores irregulares e não "
              "aceitou novo jogo (as três listas)"],

@@ -174,7 +174,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1994: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; só o pódio: 3 jogos com placar soltos no Futebol Nacional, de um campeonato com completude baixa (escopo de 22/12/2026); vice indefinido: só a Wikipédia dá (Roraima)
 - 1995: campeonato profissional; o amador do mesmo ano (River campeão, "doubtful" na RSSSF) fica de fora (escopo de 22/12/2026)
-- 2003: vice: Baré (Wikipédia, final 4-1, e Futebol Nacional); a página da RSSSF dá a final contra o São Raimundo
+- 2003: vice: Baré (Wikipédia, final 4-1, Futebol Nacional e a ficha da final do Bola na Área; decisão do Guilherme em 23/12/2026); a página da RSSSF dá a final contra o São Raimundo, que ela põe à frente do Baré na 2ª fase pelos gols sofridos (os dois com 10 pontos; o Baré com saldo +6, o São Raimundo com 0)
 - 2021: jogos do Futebol Nacional (D-60): a página da RSSSF para em 23/05/2021, no meio do campeonato (19 jogos); o Futebol Nacional tem 23
 - 2023: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página (a lista liga a de 2023, que não existe); o Futebol Nacional tem 42 jogos
 - 2024: jogos do Futebol Nacional (D-60): a página da RSSSF só tem o calendário, sem placares; o Futebol Nacional tem 43 jogos
@@ -235,7 +235,7 @@ Registradas nos módulos de `coleta/bra-rr-1/`; cada uma também aparece no rela
 - **1992:** vice indefinido: só a Wikipédia dá (Baré)
 - **1994:** só o pódio: 3 jogos com placar soltos no Futebol Nacional, de um campeonato com completude baixa (escopo de 22/12/2026) / vice indefinido: só a Wikipédia dá (Roraima)
 - **1995:** campeonato profissional; o amador do mesmo ano (River campeão, "doubtful" na RSSSF) fica de fora (escopo de 22/12/2026)
-- **2003:** vice: Baré (Wikipédia, final 4-1, e Futebol Nacional); a página da RSSSF dá a final contra o São Raimundo
+- **2003:** vice: Baré (Wikipédia, final 4-1, Futebol Nacional e a ficha da final do Bola na Área; decisão do Guilherme em 23/12/2026); a página da RSSSF dá a final contra o São Raimundo, que ela põe à frente do Baré na 2ª fase pelos gols sofridos (os dois com 10 pontos; o Baré com saldo +6, o São Raimundo com 0)
 
 ### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
 
@@ -384,8 +384,8 @@ Registradas nos módulos de `coleta/bra-rr-1/`; cada uma também aparece no rela
 
 - Escopo de 22/12/2026: 1946 a 2026, 73 edições (1946, 1948-1956, 1960-1965, 1967-1970 e 1974-2026; fora o campeonato da cidade de Boa Vista, 1943-1945, 1947, 1957-1959, 1966, 1971 (cancelado), 1972 (campeão incerto), 1973, o amador de 1995 e 2027). 29 edições sem jogos (27 com 0 a 2 jogos em todas as fontes, mais 1989 e 1994, com 5 e 3 jogos soltos). 1946 com nota (antes da federação); campeão de 1954 e 1967 o Baré (duas das três listas), 1976 o Atlético Roraima, com nota. Futebol Nacional em 1954, 1983, 1984, 2021 e 2023-2026 (D-60).
 - Todas as páginas da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir com o site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026) e, se existir, a de 2023.
-- Vice por duas das três fontes; 2003: Baré (Wikipédia e Futebol Nacional), mas a página da RSSSF dá a final contra o São Raimundo (a conferir); 1986 Náutico (Wikipédia e Futebol Nacional, sem final). Vice indefinido em 1954, 1974, 1975, 1979, 1985, 1988, 1989, 1992 e 1994 (só uma fonte ou nenhuma) e em mais 15 edições sem jogos.
-- Identidade: o River (15722, fundado em 1973) entra pelo ogol desde 1974; Flamengo, Operário, Rio Branco, São Francisco e São Paulo só pela RSSSF (rs-rr1-, nunca casados com os de outros estados); a cidade do GAS e do Náutico no cadastro comum é Caracaraí (o ogol), mas os dois são de Boa Vista (só parcerias com Caracaraí: Náutico 2012-2016, GAS 2018-2023): a cidade única fica errada para os jogos antigos (a decidir); o Rio Negro representou Mucajaí em 2006.
+- Vice por duas das três fontes; 2003: Baré (Wikipédia, Futebol Nacional e a ficha da final do Bola na Área; a RSSSF dá o São Raimundo por desempate nos gols sofridos; pesquisa e decisão do Guilherme de 23/12/2026); 1986 Náutico (Wikipédia e Futebol Nacional, sem final). Vice indefinido em 1954, 1974, 1975, 1979, 1985, 1988, 1989, 1992 e 1994 (só uma fonte ou nenhuma) e em mais 15 edições sem jogos.
+- Identidade: o River (15722, fundado em 1973) entra pelo ogol desde 1974; Flamengo, Operário, Rio Branco, São Francisco e São Paulo só pela RSSSF (rs-rr1-, nunca casados com os de outros estados); o GAS e o Náutico são de Boa Vista (registro.FICHA_COMUM; a ficha do ogol diz Caracaraí, que eles só representaram, jogando em Boa Vista: Náutico 2012-2015, GAS 2018-2022; pesquisa e decisão do Guilherme de 23/12/2026); o Rio Negro representou Mucajaí em 2006.
 - Tabelas divergentes a explicar (16, contra 75 que batem; 1986: a página diz que faltam resultados; 1999, 2000, 2006 e 2012: os W.O. contam como vitória sem gols). 30 jogos sem data (1961: 17; 1974: 7). Autores dos gols: 49%. O ogol tem jogos de 2008 em diante.
 
 ## 10. Arquivos e comandos

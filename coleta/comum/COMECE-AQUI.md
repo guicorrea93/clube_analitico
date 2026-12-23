@@ -369,8 +369,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      Taça Estadual, contra o campeão do Sul); campeonato único desde 1962. Fica de fora 2027. Nenhum título dividido.
    - Campeão: RSSSF (`tablesae/escamp.htm`, até 2024), Wikipédia e Futebol Nacional concordam em todos os anos; 2025 (Rio
      Branco) e 2026 (Porto Vitória) pela página da RSSSF, pela Wikipédia e pelo Futebol Nacional. Vice por duas das três
-     fontes (Wikipédia, Futebol Nacional e a tabela ou a final da página); 1951: Comercial (Futebol Nacional, com os jogos da
-     final; decisão do Guilherme); só a Wikipédia dá o vice (1918, 1924, 1928, 1929, 1931, 1937, 1939, 1940, 1946, 1949,
+     fontes (Wikipédia, Futebol Nacional e a tabela ou a final da página); 1951: Comercial de Alegre (Futebol Nacional, com os
+     jogos da final; decisão do Guilherme); só a Wikipédia dá o vice (1918, 1924, 1928, 1929, 1931, 1937, 1939, 1940, 1946, 1949,
      1954, 1956-1959) ou nenhuma fonte: indefinido (decisão do Guilherme).
    - Jogos: RSSSF (`tablesae/es{ano}.htm`, 69 edições: 1932, 1936, 1940, 1942, 1944, 1945, 1947, 1948, 1950, 1953, 1954,
      1958-1960, 1970, 1972-1989 e 1991-2026; 2014 sem os 18 W.O. do Aracruz, que desistiu depois da divulgação da tabela,
@@ -382,8 +382,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    - Clubes: o Rio Branco AC (3426; "Rio Branco FC" até 1941, "(Cariacica)" e "Rio Branco/C") e o Rio Branco FC de Venda
      Nova (208784; "/VN", "VNI"); o Linhares EC (20122) em 1991-2002 e o Linhares FC (9783) de 2006 em diante; a AA Colatina
      (18516) em 1978-1996 e o Colatina SE (43251) em 2011-2014; o Vilavelhense dos anos 1940 ("Vilavelhense 1940") à parte do
-     de hoje (3534, de 2002); o América de Vitória à parte do de Linhares (1973-1982); os Comerciais de Castelo, Alegre e
-     Muqui e o de 1951 (sem cidade); os Santos de Vitória (1942), de Aribiri (1963-1964) e de Barra de São Francisco; o
+     de hoje (3534, de 2002); o América de Vitória à parte do de Linhares (1973-1982); os Comerciais de Castelo, Alegre (também o
+     de 1951) e Muqui; os Santos de Vitória (1942), de Aribiri (1963-1964) e de Barra de São Francisco; o
      "Nova Venécia" de 2002-2003 é o SE Veneciano (nota das páginas); Conilon = Botafogo de Jaguaré (56557); o Capixaba de
      1997 e de 2025-2026 é o Capixaba Sport Club de Guaçuí (43253, de 1917); os clubes antigos de Vitória (América,
      Americano, Caxias, Santo Antônio, Vale do Rio Doce, Ferroviário...) só pela RSSSF (`rs-es1-`).

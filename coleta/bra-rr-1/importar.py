@@ -1187,8 +1187,12 @@ VICE_PELA_WIKI: dict[str, str] = {
 VICE_PELA_TABELA: dict[str, str] = {}
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
     # 2003: a Wikipédia (final 4-1 contra o Baré) e o Futebol Nacional dão o Baré; a página da RSSSF põe o São Raimundo na
-    # final (4-1) e o Baré em 3º na segunda fase. Duas das três: o Baré (escopo de 22/12/2026), com nota
-    "2003": ("Baré", "Wikipédia e Futebol Nacional (Baré); a página da RSSSF dá a final contra o São Raimundo"),
+    # final (4-1) e o Baré em 3º na segunda fase. Duas das três: o Baré (escopo de 22/12/2026), com nota. Pesquisa de
+    # 23/12/2026 (decisão do Guilherme: Baré): 8 fontes dão o Baré, entre elas a ficha da final do Bola na Área
+    # (bolanaarea.com/estaduais_rr_2003.htm); na 2ª fase Baré e São Raimundo têm 10 pontos, e o Baré tem saldo +6 contra 0;
+    # a RSSSF põe o São Raimundo à frente por um desempate incomum (gols sofridos, 9 a 10)
+    "2003": ("Baré", "Wikipédia, Futebol Nacional e a ficha da final do Bola na Área (Baré); a página da RSSSF dá a "
+                     "final contra o São Raimundo, por desempate nos gols sofridos"),
 }
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
@@ -1235,7 +1239,9 @@ OBS_EDICAO: dict[str, list[str]] = {
              "22/12/2026)", "vice indefinido: só a Wikipédia dá (Roraima)"],
     "1995": ["campeonato profissional; o amador do mesmo ano (River campeão, \"doubtful\" na RSSSF) fica de fora (escopo de "
              "22/12/2026)"],
-    "2003": ["vice: Baré (Wikipédia, final 4-1, e Futebol Nacional); a página da RSSSF dá a final contra o São Raimundo"],
+    "2003": ["vice: Baré (Wikipédia, final 4-1, Futebol Nacional e a ficha da final do Bola na Área; decisão do Guilherme "
+             "em 23/12/2026); a página da RSSSF dá a final contra o São Raimundo, que ela põe à frente do Baré na 2ª fase "
+             "pelos gols sofridos (os dois com 10 pontos; o Baré com saldo +6, o São Raimundo com 0)"],
 }
 
 def _sem_cidade(n: str) -> str:
