@@ -316,3 +316,94 @@ POR;AFE;Associação de Futebol de Évora;associação distrital
 POR;AFAL;Associação de Futebol do Algarve (distrito de Faro);associação distrital
 POR;AFP;Associação de Futebol do Porto;associação distrital
 POR;ACO;Açores (Região Autónoma, as três associações juntas, ISO PT-20);associação distrital
+NED;OOST;Distrito Leste da KNVB;distrito
+NED;NOORD;Distrito Norte da KNVB;distrito
+NED;WEST;Distrito Oeste da KNVB (Holanda do Norte, Holanda do Sul e Utrecht, dividido em West I e West II desde 1923);distrito
+NED;ZUID;Distrito Sul da KNVB;distrito
+TUR;01;Adana (a liga de Çukurova juntava Adana e Mersin);província
+TUR;06;Ancara;província
+TUR;16;Bursa;província
+TUR;26;Eskişehir;província
+TUR;35;Esmirna;província
+TUR;34;Istambul;província
+TUR;61;Trebizonda (Trabzon);província
+GRE;EPSE;Associação de clubes de futebol da Grécia, ou de Atenas-Pireu (ΕΠΣ Ελλάδος / EPSAP), de 1919 a 1924;associação
+GRE;EPSAM;Associação de clubes de futebol da Macedônia Oriental, de Kavala e Drama (ΕΠΣ Ανατολικής Μακεδονίας);associação
+GRE;EPSM;Associação de clubes de futebol da Macedônia, com sede em Tessalônica (ΕΠΣ Μακεδονίας);associação
+GRE;EPSA;Associação de clubes de futebol de Atenas (ΕΠΣ Αθηνών);associação
+GRE;EPSP;Associação de clubes de futebol do Pireu (ΕΠΣ Πειραιά);associação
+CZE;20;Boêmia Central (Středočeský kraj);região
+CZE;ZCK;Boêmia Ocidental (Západočeský kraj, 1960-2000), código criado: kraj extinto, sem ISO;região
+CZE;VCK;Boêmia Oriental (Východočeský kraj, 1960-2000), código criado: kraj extinto, sem ISO;região
+CZE;SCK;Boêmia do Norte (Severočeský kraj, 1960-2000), código criado: kraj extinto, sem ISO;região
+CZE;31;Boêmia do Sul (Jihočeský kraj);região
+CZE;52;Hradec Králové (Královéhradecký kraj);região
+CZE;41;Karlovy Vary (Karlovarský kraj);região
+CZE;51;Liberec (Liberecký kraj);região
+CZE;64;Morávia do Sul (Jihomoravský kraj);região
+CZE;80;Morávia-Silésia (Moravskoslezský kraj);região
+CZE;71;Olomouc (Olomoucký kraj);região
+CZE;53;Pardubice (Pardubický kraj);região
+CZE;32;Plzeň (Plzeňský kraj);região
+CZE;10;Praga (capital);região
+CZE;63;Vysočina (Kraj Vysočina);região
+CZE;72;Zlín (Zlínský kraj);região
+CZE;42;Ústí nad Labem (Ústecký kraj);região
+TCH;SSR;República Socialista Eslovaca (Slovenská socialistická republika, 1969-1990, depois República Eslovaca na federação), código criado;região
+TCH;CSR;República Socialista Tcheca (Česká socialistická republika, 1969-1990, depois República Tcheca na federação), código criado;região
+TCH;SCZ;Župa da Boêmia Central (Středočeská župa: Praga e Boêmia Central), código criado;região
+POL;02;Baixa Silésia (dolnośląskie);voivodia
+POL;BIA;Białystok (Białostocki OZPN, entreguerras);distrito
+POL;KRK;Cracóvia (Krakowski OZPN, entreguerras);distrito
+POL;04;Cujávia-Pomerânia (kujawsko-pomorskie);voivodia
+POL;30;Grande Polônia (wielkopolskie);voivodia
+POL;KIE;Kielce (Kielecki OZPN, 1928-1936);distrito
+POL;LUB;Lublin (Lubelski OZPN, entreguerras);distrito
+POL;06;Lublin (lubelskie);voivodia
+POL;08;Lubúsquia (lubuskie);voivodia
+POL;LWO;Lviv/Lwów (Lwowski OZPN, entreguerras);distrito
+POL;14;Mazóvia (mazowieckie);voivodia
+POL;16;Opole (opolskie);voivodia
+POL;12;Pequena Polônia (małopolskie);voivodia
+POL;20;Podláquia (podlaskie);voivodia
+POL;PLS;Polésia/Brześć (Poleski OZPN, entreguerras);distrito
+POL;22;Pomerânia (pomorskie);voivodia
+POL;32;Pomerânia Ocidental (zachodniopomorskie);voivodia
+POL;POM;Pomerânia/Toruń (Pomorski OZPN, ex-Toruński, entreguerras);distrito
+POL;POZ;Poznań (Poznański OZPN, entreguerras);distrito
+POL;26;Santa Cruz (świętokrzyskie);voivodia
+POL;24;Silésia (śląskie);voivodia
+POL;SLA;Silésia/Katowice (Śląski OZPN, entreguerras);distrito
+POL;STA;Stanisławów (Stanisławowski OZPN, 1933-1939);distrito
+POL;18;Subcarpácia (podkarpackie);voivodia
+POL;WAW;Varsóvia (Warszawski OZPN, entreguerras);distrito
+POL;WIL;Vilnius/Wilno (Wileński OZPN, entreguerras);distrito
+POL;WOL;Volínia/Łuck (Wołyński OZPN, entreguerras);distrito
+POL;28;Vármia-Masúria (warmińsko-mazurskie);voivodia
+POL;ZAG;Zagłębie/Sosnowiec (Zagłębiowski OZPN, 1937-1939);distrito
+POL;LDZ;Łódź (Łódzki OZPN, entreguerras);distrito
+POL;10;Łódź (łódzkie);voivodia
+NOR;AGD;Agder;distrito
+NOR;AKH;Akershus;distrito
+NOR;BUS;Buskerud;distrito
+NOR;FIN;Finnmark;distrito
+NOR;HOR;Hordaland;distrito
+NOR;HLG;Hålogaland;distrito
+NOR;IOS;Indre Østland;distrito
+NOR;NDL;Nordland;distrito
+NOR;NMR;Nordmøre og Romsdal;distrito
+NOR;OSL;Oslo;distrito
+NOR;ROG;Rogaland;distrito
+NOR;SFJ;Sogn og Fjordane;distrito
+NOR;SMR;Sunnmøre;distrito
+NOR;TEL;Telemark;distrito
+NOR;TRO;Troms;distrito
+NOR;TRD;Trøndelag;distrito
+NOR;VFO;Vestfold;distrito
+NOR;OFO;Østfold;distrito
+DEN;BBU;Bornholm (Bornholms Boldspil-Union, hoje DBU Bornholm);união
+DEN;KBU;Copenhague (Københavns Boldspil-Union, hoje DBU København);união
+DEN;FBU;Fiônia (Fyns Boldspil-Union, hoje DBU Fyn);união
+DEN;JBU;Jutlândia (Jydsk Boldspil-Union, hoje DBU Jylland);união
+DEN;LFBU;Lolland-Falster (Lolland-Falsters Boldspil-Union, hoje DBU Lolland-Falster);união
+DEN;SBU;Zelândia (Sjællands Boldspil-Union, hoje DBU Sjælland);união

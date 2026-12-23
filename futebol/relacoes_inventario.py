@@ -280,6 +280,44 @@ PARTES = {"BRA": [
      "Fase da Copa Intercontinental da FIFA desde 2024 (vencedores do Derby e da Copa África-Asia-Pacífico), com troféu "
      "próprio; não é competição à parte.", False),
 ],
+    # Europa, bloco 2 (23/12/2026)
+    "NED": [
+    ("", "Landskampioenschap (kampioenscompetitie)", "Eredivisie",
+     "Fase final entre os campeões das Eerste Klassen distritais, que deu o título holandês de 1897-98 a 1955-56; a KNVB "
+     "conta esses títulos como de campeão holandês, junto com os da Eredivisie. No pacote ned-1, já são edições.", True),
+],
+    "POL": [
+    ("", "Mistrzostwa Polski (turniej finałowy)", "Ekstraklasa",
+     "Torneio final entre os campeões regionais, que deu o título polonês de 1921 a 1926 e em 1946 e 1947; a PZPN conta "
+     "esses títulos como de campeão polonês, junto com os da liga. No pacote pol-1, já são edições.", True),
+],
+    "GRE": [
+    ("", "Panellinio Protathlima", "Super League 1",
+     "Fase nacional entre os campeões das associações regionais, que deu o título grego de 1927-28 a 1958-59; a HFF conta "
+     "esses títulos como campeonato grego. No pacote gre-1, já são edições.", True),
+],
+    "DEN": [
+    ("", "Landsfodboldturneringen", "Superligaen",
+     "Campeonato dinamarquês de 1912-13 a 1926-27 (campeão de Copenhague contra o das províncias); a DBU conta esses "
+     "títulos na lista contínua de campeões. No pacote den-1, já são edições.", True),
+    ("", "Krigsturneringen", "Superligaen",
+     "Torneios de guerra de 1940-41 a 1944-45, no lugar da liga suspensa; a DBU conta os vencedores como campeões "
+     "dinamarqueses. No pacote den-1, já são edições.", True),
+    ("", "Provinsmesterskabsturneringen", "Landsfodboldturneringen",
+     "Fase provincial do campeonato dinamarquês de 1913 a 1927: o vencedor ia à final contra o campeão de Copenhague; não "
+     "dá título nacional (de 1928 a 1931 foi um torneio à parte).", False),
+],
+    "TUR": [
+    ("", "Federasyon Kupası", "Süper Lig",
+     "Primeiro campeonato nacional profissional, em 1956-57 e 1957-58; a TFF considera os dois títulos campeonatos turcos "
+     "(nota de 25/03/2002). No pacote tur-1, já são edições.", True),
+    ("", "Türkiye Futbol Şampiyonası", "Süper Lig",
+     "Campeonato turco entre os campeões das ligas de cidade (1924-1951); a TFF não conta os títulos como de campeão turco, "
+     "mas o pacote tur-1 já tem essas edições, marcadas como não oficiais.", True),
+    ("", "Millî Küme", "Süper Lig",
+     "Liga nacional dos clubes de İstanbul, Ankara e İzmir (1937-1950); a TFF não conta os títulos como de campeão turco, "
+     "mas o pacote tur-1 já tem essas edições, marcadas como não oficiais.", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
