@@ -1,0 +1,1416 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1998-0002,Varzob Dushanbe,Khojayev,40,,normal,RSSSF
+1998-0002,Varzob Dushanbe,Turdinazarov,60,,normal,RSSSF
+1998-0002,Shodmon Hisor,S.Sharipov,62,,penalti,RSSSF
+1998-0002,Shodmon Hisor,Kh.Sharipov,75,,normal,RSSSF
+1998-0003,Khuja Karim Gozimalik,Musulmonov,86,,normal,RSSSF
+1998-0038,Shodmon Hisor,Tuychiyev,44,,normal,RSSSF
+1998-0038,Shodmon Hisor,Tuychiyev,58,,normal,RSSSF
+1998-0038,Saddam Sarband,Rizomov,41,,normal,RSSSF
+1998-0038,Saddam Sarband,Ortikov,88,,normal,RSSSF
+2000-0001,Lokomotiv Dushanbe,Rakhmatullayev,76,,normal,RSSSF
+2000-0001,Vakhsh Bokhtar,Imomnazarov,12,,normal,RSSSF
+2000-0001,Vakhsh Bokhtar,Imomnazarov,55,,normal,RSSSF
+2000-0001,Vakhsh Bokhtar,Baratov,56,,normal,RSSSF
+2000-0001,Vakhsh Bokhtar,Baratov,70,,normal,RSSSF
+2000-0001,Vakhsh Bokhtar,Baratov,80,,normal,RSSSF
+2000-0001,Vakhsh Bokhtar,Musoyev,82,,normal,RSSSF
+2000-0002,FK Khujand,Mukhitdinov,8,,normal,RSSSF
+2000-0002,FK Khujand,Mukhitdinov,72,,normal,RSSSF
+2000-0002,FK Khujand,Glukhov,22,,normal,RSSSF
+2000-0002,FK Khujand,Glukhov,42,,normal,RSSSF
+2000-0002,FK Khujand,Ibragimov,35,,normal,RSSSF
+2000-0002,FK Khujand,Ziyeyev,59,,normal,RSSSF
+2000-0002,FK Khujand,Dadabayev,75,,normal,RSSSF
+2000-0002,FK Khujand,M.Khakimov,83,,normal,RSSSF
+2000-0002,Panjsher Balkh,B.Zakirov,49,,normal,RSSSF
+2000-0002,Panjsher Balkh,B.Zakirov,54,,normal,RSSSF
+2000-0003,Umed Dushanbe,Rakhimov,60,,normal,RSSSF
+2000-0003,Umed Dushanbe,Ismoilov,75,,normal,RSSSF
+2000-0003,Khuja Karim Gozimalik,Kassirov,30,,normal,RSSSF
+2000-0003,Khuja Karim Gozimalik,Tabaraliyev,38,,normal,RSSSF
+2000-0003,Khuja Karim Gozimalik,Saidov,55,,normal,RSSSF
+2000-0003,Khuja Karim Gozimalik,Saidov,59,,normal,RSSSF
+2000-0003,Khuja Karim Gozimalik,Salakhitdinov,63,,normal,RSSSF
+2000-0003,Khuja Karim Gozimalik,Yerov,80,,normal,RSSSF
+2000-0005,FK Khujand,Mukhitdinov,7,,normal,RSSSF
+2000-0005,FK Khujand,Ziyeyev,72,,normal,RSSSF
+2000-0006,Varzob Dushanbe,Odinayev,10,,normal,RSSSF
+2000-0006,Varzob Dushanbe,Odinayev,56,,normal,RSSSF
+2000-0006,Varzob Dushanbe,Ashurmamadov,62,,normal,RSSSF
+2000-0006,Varzob Dushanbe,Ashurmamadov,73,,normal,RSSSF
+2000-0006,CSKA Pamir Dushanbe,Shishkov,13,,normal,RSSSF
+2000-0006,CSKA Pamir Dushanbe,Shishkov,59,,normal,RSSSF
+2000-0006,CSKA Pamir Dushanbe,Yusufjonov,89,,normal,RSSSF
+2000-0007,Regar-TadAZ,Tukhtayev,1,,normal,RSSSF
+2000-0007,Regar-TadAZ,Sattorov,2,,normal,RSSSF
+2000-0007,Regar-TadAZ,Burkhonov,25,,normal,RSSSF
+2000-0007,Regar-TadAZ,Rajabov,47,,normal,RSSSF
+2000-0008,Lokomotiv Dushanbe,Nosyrov,82,,penalti,RSSSF
+2000-0008,FK Khujand,Dadabayev,71,,normal,RSSSF
+2000-0009,Panjsher Balkh,Kulboyev,5,,normal,RSSSF
+2000-0009,Panjsher Balkh,Kulboyev,70,,normal,RSSSF
+2000-0009,Panjsher Balkh,Yunusov,30,,normal,RSSSF
+2000-0009,Panjsher Balkh,Yunusov,83,,normal,RSSSF
+2000-0009,Ravshan Kulob,Isakov,6,,normal,RSSSF
+2000-0009,Ravshan Kulob,Isakov,85,,normal,RSSSF
+2000-0010,Regar-TadAZ,Burkhanov,17,,normal,RSSSF
+2000-0010,Regar-TadAZ,Burkhanov,63,,normal,RSSSF
+2000-0011,FK Khujand,E.Yuldashev,7,,normal,RSSSF
+2000-0011,FK Khujand,E.Yuldashev,17,,normal,RSSSF
+2000-0011,FK Khujand,E.Yuldashev,71,,normal,RSSSF
+2000-0013,Lokomotiv Dushanbe,Rakhmatulloyev,88,,normal,RSSSF
+2000-0013,Khuja Karim Gozimalik,Kasirov,20,,normal,RSSSF
+2000-0013,Khuja Karim Gozimalik,Yerov,75,,normal,RSSSF
+2000-0014,Varzob Dushanbe,Zardov,36,,normal,RSSSF
+2000-0014,Varzob Dushanbe,Knitel,68,,normal,RSSSF
+2000-0014,Varzob Dushanbe,Khasanov,70,,normal,RSSSF
+2000-0014,Varzob Dushanbe,Khasanov,82,,normal,RSSSF
+2000-0014,Varzob Dushanbe,Ashurmamadov,72,,normal,RSSSF
+2000-0014,Varzob Dushanbe,Sufiyev,89,,normal,RSSSF
+2000-0015,FK Khujand,Obidov,40,,normal,RSSSF
+2000-0015,Regar-TadAZ,Burkhanov,4,,normal,RSSSF
+2000-0015,Regar-TadAZ,Khakberdiyev,35,,normal,RSSSF
+2000-0016,Umed Dushanbe,Rabimov,13,,normal,RSSSF
+2000-0016,Umed Dushanbe,Kenjayev,15,,normal,RSSSF
+2000-0016,Umed Dushanbe,Sodikov,23,,normal,RSSSF
+2000-0016,Umed Dushanbe,Khuseynov,65,,penalti,RSSSF
+2000-0016,Umed Dushanbe,Tabaraliyev,76,,normal,RSSSF
+2000-0016,Lokomotiv Dushanbe,Abdullayev,87,,normal,RSSSF
+2000-0017,Khuja Karim Gozimalik,Yarov,4,,normal,RSSSF
+2000-0017,Khuja Karim Gozimalik,Muminov,19,,normal,RSSSF
+2000-0018,CSKA Pamir Dushanbe,Khojamov,20,,normal,RSSSF
+2000-0018,CSKA Pamir Dushanbe,Subbotin,76,,normal,RSSSF
+2000-0018,Vakhsh Bokhtar,Tajiyev,89,,normal,RSSSF
+2000-0019,Varzob Dushanbe,Ergashev,69,,normal,RSSSF
+2000-0019,Varzob Dushanbe,Ashurmamadov,89,,normal,RSSSF
+2000-0020,Umed Dushanbe,Tabaraliyev,5,,normal,RSSSF
+2000-0020,Umed Dushanbe,Khuseynov,18,,normal,RSSSF
+2000-0020,Umed Dushanbe,Rakhimov,25,,normal,RSSSF
+2000-0020,Umed Dushanbe,Rakhimov,79,,normal,RSSSF
+2000-0020,Umed Dushanbe,Baymuratov,45,,normal,RSSSF
+2000-0020,Ravshan Kulob,Mirakhmedov,7,,normal,RSSSF
+2000-0020,Ravshan Kulob,Isakov,21,,normal,RSSSF
+2000-0021,Regar-TadAZ,Turdiyev,22,,normal,RSSSF
+2000-0021,Regar-TadAZ,Tukhgayev,29,,normal,RSSSF
+2000-0021,Regar-TadAZ,Nemeshkalo,35,,normal,RSSSF
+2000-0021,Regar-TadAZ,Nemeshkalo,81,,normal,RSSSF
+2000-0021,Regar-TadAZ,Umarov,66,,normal,RSSSF
+2000-0021,Regar-TadAZ,Umarboyev,73,,normal,RSSSF
+2000-0021,Regar-TadAZ,Umarboyev,76,,normal,RSSSF
+2000-0021,Regar-TadAZ,Umarboyev,83,,normal,RSSSF
+2000-0021,Regar-TadAZ,Tagayev,88,,normal,RSSSF
+2000-0022,Varzob Dushanbe,Zardov,27,,normal,RSSSF
+2000-0022,Varzob Dushanbe,Ashurmamadov,55,,normal,RSSSF
+2000-0022,Varzob Dushanbe,Rabiyev,65,,normal,RSSSF
+2000-0023,CSKA Pamir Dushanbe,Shishkov,30,,normal,RSSSF
+2000-0023,CSKA Pamir Dushanbe,Kamaditdinov,61,,normal,RSSSF
+2000-0023,Panjsher Balkh,Khudoyarov,41,,normal,RSSSF
+2000-0024,Varzob Dushanbe,Lee,5,,normal,RSSSF
+2000-0024,Varzob Dushanbe,Sharipov,22,,contra,RSSSF
+2000-0024,Varzob Dushanbe,Oyev,56,,normal,RSSSF
+2000-0025,Varzob Dushanbe,Khasanov,17,,normal,RSSSF
+2000-0025,Varzob Dushanbe,Khasanov,24,,normal,RSSSF
+2000-0025,Varzob Dushanbe,Khasanov,31,,normal,RSSSF
+2000-0025,Varzob Dushanbe,Odinayev,42,,normal,RSSSF
+2000-0025,Varzob Dushanbe,Odinayev,86,,normal,RSSSF
+2000-0026,Ravshan Kulob,Abdulkhayrov,55,,normal,RSSSF
+2000-0026,Ravshan Kulob,Abdulkhayrov,88,,normal,RSSSF
+2000-0026,Regar-TadAZ,Tukhtasov,14,,normal,RSSSF
+2000-0026,Regar-TadAZ,Sattarov,35,,normal,RSSSF
+2000-0026,Regar-TadAZ,Burkhonov,44,,normal,RSSSF
+2000-0027,Vakhsh Bokhtar,Barotov,15,,normal,RSSSF
+2000-0027,Vakhsh Bokhtar,Shirinov,22,,normal,RSSSF
+2000-0027,Vakhsh Bokhtar,Shirinov,30,,normal,RSSSF
+2000-0027,Vakhsh Bokhtar,N.Khakimov,42,,normal,RSSSF
+2000-0027,Vakhsh Bokhtar,N.Khakimov,49,,normal,RSSSF
+2000-0027,Vakhsh Bokhtar,Musoyev,71,,normal,RSSSF
+2000-0036,CSKA Pamir Dushanbe,Subbotin,45,,normal,RSSSF
+2000-0036,CSKA Pamir Dushanbe,Mukimov,80,,normal,RSSSF
+2000-0036,Varzob Dushanbe,Ryabiyev,75,,normal,RSSSF
+2000-0036,Varzob Dushanbe,Ashurmamadov,87,,normal,RSSSF
+2000-0037,Regar-TadAZ,Burkhanov,17,,normal,RSSSF
+2000-0037,Regar-TadAZ,Burkhanov,59,,normal,RSSSF
+2000-0037,Regar-TadAZ,Umarboyev,27,,normal,RSSSF
+2000-0037,Regar-TadAZ,Zubaydov,33,,normal,RSSSF
+2000-0037,Regar-TadAZ,Turdyyev,71,,normal,RSSSF
+2000-0037,Regar-TadAZ,Khakberdiyev,88,,normal,RSSSF
+2000-0038,FK Khujand,E.Yuldashev,,,normal,RSSSF
+2000-0038,FK Khujand,E.Yuldashev,,,normal,RSSSF
+2000-0038,FK Khujand,Karimjanov,,,normal,RSSSF
+2000-0038,FK Khujand,Ziyeyev,,,normal,RSSSF
+2000-0038,FK Khujand,Abdulloyev,,,normal,RSSSF
+2000-0038,FK Khujand,Norkulov,,,normal,RSSSF
+2000-0038,FK Khujand,M.Khakimov,,,normal,RSSSF
+2000-0038,Lokomotiv Dushanbe,Kadyrov,,,normal,RSSSF
+2000-0038,Lokomotiv Dushanbe,Nasikov,,,normal,RSSSF
+2000-0039,Khuja Karim Gozimalik,Yerov,55,,normal,RSSSF
+2000-0040,Ravshan Kulob,S.Odinayev,85,,penalti,RSSSF
+2000-0040,Panjsher Balkh,Rizomov,55,,normal,RSSSF
+2000-0041,Varzob Dushanbe,A.Odinayev,13,,normal,RSSSF
+2000-0041,Varzob Dushanbe,A.Odinayev,18,,normal,RSSSF
+2000-0041,Varzob Dushanbe,Irgashev,39,,normal,RSSSF
+2000-0041,Varzob Dushanbe,Irgashev,71,,normal,RSSSF
+2000-0041,Varzob Dushanbe,Rabiyev,63,,normal,RSSSF
+2000-0041,Varzob Dushanbe,Rabiyev,77,,normal,RSSSF
+2000-0041,Varzob Dushanbe,Knietel,81,,normal,RSSSF
+2000-0042,Regar-TadAZ,Sattorov,,,normal,RSSSF
+2000-0043,CSKA Pamir Dushanbe,Subbotin,4,,normal,RSSSF
+2000-0043,CSKA Pamir Dushanbe,Subbotin,5,,normal,RSSSF
+2000-0043,CSKA Pamir Dushanbe,Tolibov,41,,normal,RSSSF
+2000-0043,Ravshan Kulob,S.Odinayev,28,,normal,RSSSF
+2000-0043,Ravshan Kulob,Abdulkhayrov,78,,normal,RSSSF
+2000-0044,FK Khujand,M.Khakimov,17,,normal,RSSSF
+2000-0044,FK Khujand,M.Khakimov,71,,normal,RSSSF
+2000-0045,Khuja Karim Gozimalik,Yarov,60,,normal,RSSSF
+2000-0045,Khuja Karim Gozimalik,Yarov,61,,normal,RSSSF
+2000-0045,Khuja Karim Gozimalik,Kassirov,63,,normal,RSSSF
+2000-0045,Khuja Karim Gozimalik,Salakhitdinov,73,,normal,RSSSF
+2000-0045,Lokomotiv Dushanbe,Salakhitdinov,3,,contra,RSSSF
+2000-0046,Varzob Dushanbe,Lee,56,,normal,RSSSF
+2000-0046,Varzob Dushanbe,Mukanin,60,,penalti,RSSSF
+2000-0046,Varzob Dushanbe,A.Odinayev,76,,normal,RSSSF
+2000-0048,Regar-TadAZ,Tagayev,3,,normal,RSSSF
+2000-0048,Regar-TadAZ,Glukhov,8,,contra,RSSSF
+2000-0049,Ravshan Kulob,Khalimov,20,,normal,RSSSF
+2000-0049,Ravshan Kulob,Khalimov,21,,normal,RSSSF
+2000-0049,Ravshan Kulob,Sharipov,51,,normal,RSSSF
+2000-0049,Ravshan Kulob,Sharipov,80,,normal,RSSSF
+2000-0049,Ravshan Kulob,Shonov,60,,normal,RSSSF
+2000-0049,Ravshan Kulob,Mirakhmedov,82,,normal,RSSSF
+2000-0050,Vakhsh Bokhtar,Musoyev,6,,normal,RSSSF
+2000-0050,Vakhsh Bokhtar,N.Khakimov,45,,normal,RSSSF
+2000-0051,Ravshan Kulob,Sharipov,62,,normal,RSSSF
+2000-0051,FK Khujand,Norkulov,12,,normal,RSSSF
+2000-0051,FK Khujand,M.Khakimov,26,,normal,RSSSF
+2000-0051,FK Khujand,M.Khakimov,40,,normal,RSSSF
+2000-0052,Panjsher Balkh,Zakirov,3,,normal,RSSSF
+2000-0052,Panjsher Balkh,Zakirov,35,,normal,RSSSF
+2000-0052,Panjsher Balkh,M.Zaurbekov,27,,normal,RSSSF
+2000-0052,Panjsher Balkh,Rizomov,41,,normal,RSSSF
+2000-0052,CSKA Pamir Dushanbe,Abdurazzakov,60,,normal,RSSSF
+2000-0052,CSKA Pamir Dushanbe,Shishkov,78,,normal,RSSSF
+2000-0053,Vakhsh Bokhtar,Baratov,65,,normal,RSSSF
+2000-0053,Regar-TadAZ,Umarbayev,54,,normal,RSSSF
+2000-0053,Regar-TadAZ,Fayzullayev,64,,normal,RSSSF
+2000-0053,Regar-TadAZ,Tagayev,89,,normal,RSSSF
+2000-0054,Varzob Dushanbe,Rabiyev,17,,normal,RSSSF
+2000-0054,Varzob Dushanbe,Rabiyev,23,,normal,RSSSF
+2000-0054,Varzob Dushanbe,Khasanov,55,,normal,RSSSF
+2000-0054,Khuja Karim Gozimalik,Muminov,53,,normal,RSSSF
+2000-0055,Varzob Dushanbe,Irgashev,28,,normal,RSSSF
+2000-0056,Panjsher Balkh,B.Zakirov,,,normal,RSSSF
+2000-0056,Panjsher Balkh,B.Zakirov,,,normal,RSSSF
+2000-0056,Panjsher Balkh,Rizomov,,,normal,RSSSF
+2000-0059,Varzob Dushanbe,Mukanin,51,,penalti,RSSSF
+2000-0059,Varzob Dushanbe,Khasanov,61,,normal,RSSSF
+2000-0059,Varzob Dushanbe,Khasanov,76,,normal,RSSSF
+2000-0060,CSKA Pamir Dushanbe,Mukimov,55,,normal,RSSSF
+2000-0060,CSKA Pamir Dushanbe,Kamaletdinov,80,,normal,RSSSF
+2000-0060,Lokomotiv Dushanbe,Rakhmatullayev,30,,normal,RSSSF
+2000-0061,Panjsher Balkh,Zakirov,34,,normal,RSSSF
+2000-0061,Panjsher Balkh,Rizomov,40,,normal,RSSSF
+2000-0061,Vakhsh Bokhtar,N.Khakimov,85,,normal,RSSSF
+2000-0062,Khuja Karim Gozimalik,Kasirov,25,,normal,RSSSF
+2000-0062,Khuja Karim Gozimalik,Saidov,65,,normal,RSSSF
+2000-0062,Khuja Karim Gozimalik,Saidov,72,,normal,RSSSF
+2000-0062,Regar-TadAZ,Tabarov,14,,normal,RSSSF
+2000-0062,Regar-TadAZ,Buriyev,89,,normal,RSSSF
+2000-0063,Umed Dushanbe,Rasulov,50,,normal,RSSSF
+2000-0063,Umed Dushanbe,Rakhimov,55,,normal,RSSSF
+2000-0063,Umed Dushanbe,Baymrat,62,,normal,RSSSF
+2000-0063,Panjsher Balkh,Rizomov,43,,normal,RSSSF
+2000-0063,Panjsher Balkh,Jurakulov,44,,normal,RSSSF
+2000-0063,Panjsher Balkh,Khudoyarov,70,,normal,RSSSF
+2000-0063,Panjsher Balkh,Khudoyarov,88,,normal,RSSSF
+2000-0065,FK Khujand,Yuldashev,16,,normal,RSSSF
+2000-0065,FK Khujand,M.Khakimov,62,,normal,RSSSF
+2000-0065,Khuja Karim Gozimalik,Muminov,64,,normal,RSSSF
+2000-0066,Regar-TadAZ,Sattorov,25,,normal,RSSSF
+2000-0066,Regar-TadAZ,Fayziyev,35,,normal,RSSSF
+2000-0066,Regar-TadAZ,Fayziyev,84,,normal,RSSSF
+2000-0067,Vakhsh Bokhtar,Barotov,21,,normal,RSSSF
+2000-0067,Vakhsh Bokhtar,Barotov,52,,normal,RSSSF
+2000-0067,Varzob Dushanbe,Ashurmamadov,15,,normal,RSSSF
+2000-0067,Varzob Dushanbe,Khasanov,80,,normal,RSSSF
+2000-0067,Varzob Dushanbe,Gulmamadov,87,,normal,RSSSF
+2000-0068,Lokomotiv Dushanbe,Rakhmatullayev,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Ashurmamadov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Sufiyev,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,A.Odinayev,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Alidodov,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Khabibullayev,,,normal,RSSSF
+2000-0068,Varzob Dushanbe,Kurbanov,,,normal,RSSSF
+2000-0069,Regar-TadAZ,Umarbayev,11,,normal,RSSSF
+2000-0069,Regar-TadAZ,Turdyyev,61,,normal,RSSSF
+2000-0069,Ravshan Kulob,Mirakhmedov,25,,normal,RSSSF
+2000-0069,Ravshan Kulob,S.Odinayev,80,,penalti,RSSSF
+2000-0070,CSKA Pamir Dushanbe,Khojamov,65,,normal,RSSSF
+2000-0070,CSKA Pamir Dushanbe,Kamaletdinov,85,,normal,RSSSF
+2000-0070,FK Khujand,M.Khakimov,55,,normal,RSSSF
+2000-0071,Varzob Dushanbe,Gulmamadov,27,,normal,RSSSF
+2000-0071,FK Khujand,Sh.Umarov,81,,normal,RSSSF
+2000-0072,Vakhsh Bokhtar,Khamroyev,52,,normal,RSSSF
+2000-0072,Vakhsh Bokhtar,Musoyev,54,,normal,RSSSF
+2000-0072,Vakhsh Bokhtar,Tajiyev,68,,normal,RSSSF
+2000-0072,Ravshan Kulob,Mirakhmedov,82,,normal,RSSSF
+2000-0072,Ravshan Kulob,S.Odinayev,86,,normal,RSSSF
+2000-0073,Regar-TadAZ,Turdyyev,3,,normal,RSSSF
+2000-0073,Regar-TadAZ,F.Umarov,39,,normal,RSSSF
+2000-0073,Regar-TadAZ,F.Umarov,59,,normal,RSSSF
+2000-0073,Regar-TadAZ,Rajabov,77,,penalti,RSSSF
+2000-0074,CSKA Pamir Dushanbe,Mukimov,75,,normal,RSSSF
+2000-0074,Umed Dushanbe,Baymrat,35,,normal,RSSSF
+2001-0001,Panjsher Balkh,Nazarov,43,,normal,RSSSF
+2001-0001,Panjsher Balkh,Khudoyarov,45,,normal,RSSSF
+2001-0001,Panjsher Balkh,Khuseinzoda,69,,normal,RSSSF
+2001-0001,CSKA Pamir Dushanbe,Ergashev,20,,normal,RSSSF
+2001-0001,CSKA Pamir Dushanbe,Kh.Fuzailov,39,,normal,RSSSF
+2001-0001,CSKA Pamir Dushanbe,Kh.Fuzailov,86,,normal,RSSSF
+2001-0002,Umed Dushanbe,Nasirov,85,,normal,RSSSF
+2001-0002,Regar-TadAZ,Burkhanov,66,,normal,RSSSF
+2001-0002,Regar-TadAZ,Zardov,78,,normal,RSSSF
+2001-0003,Bofanda Dushanbe,Nasikhov,57,,normal,RSSSF
+2001-0003,Varzob Dushanbe,Alidodov,33,,normal,RSSSF
+2001-0003,Varzob Dushanbe,Alidodov,37,,normal,RSSSF
+2001-0003,Varzob Dushanbe,Rabiyev,49,,normal,RSSSF
+2001-0003,Varzob Dushanbe,Rabiyev,63,,normal,RSSSF
+2001-0004,FK Khujand,E.Yuldoshev,88,,normal,RSSSF
+2001-0005,Khuja Karim Gozimalik,Muminov,35,,normal,RSSSF
+2001-0005,Khuja Karim Gozimalik,Kassirov,56,,normal,RSSSF
+2001-0005,Khuja Karim Gozimalik,Kassirov,61,,normal,RSSSF
+2001-0005,Poisk Dushanbe,Yerov,59,,contra,RSSSF
+2004-0016,Regar-TadAZ,Hamidov,65,,normal,RSSSF
+2004-0041,Regar-TadAZ,Tabarov,,,normal,RSSSF
+2005-0002,Regar-TadAZ,Ahliddin Turdiyev,35,,normal,RSSSF
+2005-0009,CSKA Dushanbe,Pirmurod Burhonov,,,normal,RSSSF
+2005-0009,Vakhsh Bokhtar,Ildus Huseynov,,,normal,RSSSF
+2005-0009,Vakhsh Bokhtar,Ildus Huseynov,,,normal,RSSSF
+2005-0009,Vakhsh Bokhtar,Ahtam Hamrokulov,,,normal,RSSSF
+2005-0013,Vakhsh Bokhtar,Ahtam Hamrokulov,,,normal,RSSSF
+2005-0014,FK Khujand,Jomihon Muhiddinov,86,,normal,RSSSF
+2005-0019,Vakhsh Bokhtar,Nazir Rizomov,,,normal,RSSSF
+2005-0019,Vakhsh Bokhtar,Vali Sadulloyev,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Osim Boboyev,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Osim Boboyev,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Farhod Jabborov,,,normal,RSSSF
+2005-0020,Regar-TadAZ,Maruf Rustamov,,,normal,RSSSF
+2005-0021,Hima Dushanbe,Aliyor Ashurmamadov,,,normal,RSSSF
+2005-0021,Regar-TadAZ,Shujoat Negmatov,,,normal,RSSSF
+2005-0026,Regar-TadAZ,Shujoat Negmatov,42,,normal,RSSSF
+2005-0026,Regar-TadAZ,Maruf Rustamov,65,,normal,RSSSF
+2005-0026,Regar-TadAZ,Osim Boboyev,90,2,normal,RSSSF
+2005-0026,Hima Dushanbe,Stanislav Jurayev,4,,normal,RSSSF
+2005-0035,CSKA Pamir Dushanbe,Akramov,19,,normal,RSSSF
+2005-0035,CSKA Pamir Dushanbe,Ashurmamadov,25,,penalti,RSSSF
+2005-0035,Regar-TadAZ,Hamidov,5,,normal,RSSSF
+2005-0035,Regar-TadAZ,Hamidov,77,,normal,RSSSF
+2005-0035,Regar-TadAZ,Tabarov,14,,penalti,RSSSF
+2005-0035,Regar-TadAZ,Rustamov,63,,normal,RSSSF
+2005-0042,Regar-TadAZ,Abdullo Umarboyev,38,,normal,RSSSF
+2005-0042,Regar-TadAZ,Nizom Rahimov,78,,normal,RSSSF
+2005-0049,Regar-TadAZ,Shuhrat Jabbarov,3,,normal,RSSSF
+2005-0049,Regar-TadAZ,Shujoat Negmatov,60,,normal,RSSSF
+2005-0049,FK Khujand,Shuhrat Shamsiyev,85,,normal,RSSSF
+2005-0065,FK Khujand,Shuhrat Shamsiyev,81,,normal,RSSSF
+2005-0069,Regar-TadAZ,Suhrob Hamidov,20,,normal,RSSSF
+2005-0071,Vakhsh Bokhtar,Ahtam Hamrokulov,,,normal,RSSSF
+2005-0071,Vakhsh Bokhtar,Nazir Rizomov,,,normal,RSSSF
+2005-0071,Regar-TadAZ,Shujoat Negmatov,,,normal,RSSSF
+2005-0077,Vakhsh Bokhtar,Ilhom Ortikov,,,normal,RSSSF
+2005-0077,Vakhsh Bokhtar,Nazir Rizomov,,,normal,RSSSF
+2005-0078,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0078,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0078,Regar-TadAZ,Alisher Hakberdiyev,,,normal,RSSSF
+2005-0081,Vakhsh Bokhtar,Ahtam Hamrokulov,65,,normal,RSSSF
+2005-0081,Vakhsh Bokhtar,Nazir Rizomov,90,,normal,RSSSF
+2005-0082,Parvoz Bobojon Ghafurov,Ibragim Rabimov,,,normal,RSSSF
+2005-0082,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0082,Regar-TadAZ,Suhrob Hamidov,,,normal,RSSSF
+2005-0082,Regar-TadAZ,Hurshed Mahmudov,,,normal,RSSSF
+2005-0082,Regar-TadAZ,Maruf Rustamov,,,normal,RSSSF
+2005-0086,Vakhsh Bokhtar,Asliddin Habibulloyev,90,2,penalti,RSSSF
+2005-0086,Parvoz Bobojon Ghafurov,Muboriz Asadbekov,47,,normal,RSSSF
+2006-0006,Vakhsh Bokhtar,Atkham Hamrokulov,48,,normal,RSSSF
+2006-0010,Vakhsh Bokhtar,Atkham Hamrokulov,76,,normal,RSSSF
+2007-0001,Barkchi Hisor,Mirzobek Mirzoev,36,,normal,RSSSF
+2007-0001,Barkchi Hisor,Mirzobek Mirzoev,84,,normal,RSSSF
+2007-0001,Barkchi Hisor,Bakhodur Sharipov,38,,normal,RSSSF
+2007-0001,TojikTelecom Qurghonteppa,Fozil Sattorov,24,,normal,RSSSF
+2007-0001,TojikTelecom Qurghonteppa,Nazirsho Rizomov,72,,normal,RSSSF
+2007-0002,Hima Dushanbe,Rasul Naimov,30,,normal,RSSSF
+2007-0002,Saroykamar Panj,Komil Saidov,90,,contra,RSSSF
+2007-0003,Parvoz Bobojon Ghafurov,Djomikhon Mukhiddinov,34,,normal,RSSSF
+2007-0003,Parvoz Bobojon Ghafurov,Numon Hakimov,43,,normal,RSSSF
+2007-0003,Parvoz Bobojon Ghafurov,Sukhrob Egamberdiev,79,,normal,RSSSF
+2007-0004,Regar-TadAZ,Abbos Abdullayev,3,,normal,RSSSF
+2007-0004,Regar-TadAZ,Abbos Abdullayev,32,,normal,RSSSF
+2007-0004,Regar-TadAZ,Abbos Abdullayev,79,,normal,RSSSF
+2007-0004,Regar-TadAZ,Bakhtiyor Hasanov,30,,normal,RSSSF
+2007-0004,Regar-TadAZ,Mansur Hakimov,84,,normal,RSSSF
+2007-0005,TojikTelecom Qurghonteppa,Indus Khuseynov,6,,normal,RSSSF
+2007-0005,TojikTelecom Qurghonteppa,Nizom Rahimov,89,,penalti,RSSSF
+2007-0005,Hima Dushanbe,Aliyor Ashurmamadov,26,,normal,RSSSF
+2007-0006,Saroykamar Panj,Dilshod Nikholov,90,,normal,RSSSF
+2007-0006,CSKA Pamir Dushanbe,Yusuf Mirzorahimov,45,,normal,RSSSF
+2007-0006,CSKA Pamir Dushanbe,Obid Ismoilov,63,,normal,RSSSF
+2007-0007,FK Khujand,Ihtiyor Kobilov,13,,normal,RSSSF
+2007-0007,Barkchi Hisor,Mirzobek Mirzoev,37,,normal,RSSSF
+2007-0008,Regar-TadAZ,Maruf Rustamov,12,,normal,RSSSF
+2007-0008,Regar-TadAZ,Ibrohim Rabimov,28,,normal,RSSSF
+2007-0008,Regar-TadAZ,Ibrohim Rabimov,82,,normal,RSSSF
+2007-0009,Dinamo Dushanbe,Karomat Bukhoriyev,79,,normal,RSSSF
+2007-0010,Parvoz Bobojon Ghafurov,Djomikhon Mukhiddinov,51,,normal,RSSSF
+2007-0011,Regar-TadAZ,Abbos Abdullayev,25,,penalti,RSSSF
+2007-0011,Regar-TadAZ,Bakhtiyor Hasanov,55,,normal,RSSSF
+2007-0011,Regar-TadAZ,Maruf Rustamov,57,,normal,RSSSF
+2007-0011,Regar-TadAZ,Ibrohim Rabimov,63,,normal,RSSSF
+2007-0011,Regar-TadAZ,Ibrohim Rabimov,82,,normal,RSSSF
+2007-0011,Guardia Dushanbe,Farhod Norboev,87,,normal,RSSSF
+2007-0012,TojikTelecom Qurghonteppa,Indus Khuseynov,58,,normal,RSSSF
+2007-0012,TojikTelecom Qurghonteppa,Ahliddin Turdiev,73,,contra,RSSSF
+2007-0012,TojikTelecom Qurghonteppa,Kamol Ortiqov,77,,normal,RSSSF
+2007-0013,Hima Dushanbe,Sukhrob Hamidov,9,,normal,RSSSF
+2007-0013,Hima Dushanbe,Sukhrob Hamidov,16,,normal,RSSSF
+2007-0013,Hima Dushanbe,Sukhrob Hamidov,76,,penalti,RSSSF
+2007-0013,Hima Dushanbe,Rustam Hodjaev,41,,normal,RSSSF
+2007-0013,FK Khujand,Hayrullo Gaybulloev,49,,normal,RSSSF
+2007-0015,Parvoz Bobojon Ghafurov,Numon Hakimov,25,,normal,RSSSF
+2007-0015,Parvoz Bobojon Ghafurov,Numon Hakimov,90,,normal,RSSSF
+2007-0015,Parvoz Bobojon Ghafurov,Yusuf Rabiev,40,,normal,RSSSF
+2007-0015,Parvoz Bobojon Ghafurov,Maksud Rahimov,75,,normal,RSSSF
+2007-0015,Parvoz Bobojon Ghafurov,Muboriz Asadbekov,87,,normal,RSSSF
+2007-0016,Guardia Dushanbe,Farhod Norboev,82,,normal,RSSSF
+2007-0016,Barkchi Hisor,Bakhodur Sharipov,58,,penalti,RSSSF
+2007-0016,Barkchi Hisor,Daler Muhammadaliev,60,,contra,RSSSF
+2007-0016,Barkchi Hisor,Makhmud Hasanbekov,82,,contra,RSSSF
+2007-0017,FK Khujand,Hayrullo Gaybulloev,38,,normal,RSSSF
+2007-0017,FK Khujand,Hasanov,52,,normal,RSSSF
+2007-0017,FK Khujand,Husayn Jalolov,68,,normal,RSSSF
+2007-0017,CSKA Pamir Dushanbe,Parvez Tursunov,34,,normal,RSSSF
+2007-0017,CSKA Pamir Dushanbe,Parvez Tursunov,41,,normal,RSSSF
+2007-0018,Vakhsh Bokhtar,Atkham Hamrokulov,35,,normal,RSSSF
+2007-0018,Vakhsh Bokhtar,Mehrob Zaurbekov,51,,normal,RSSSF
+2007-0019,Dinamo Dushanbe,Samad Shokhzuhurov,20,,normal,RSSSF
+2007-0019,Regar-TadAZ,Ibrohim Rabimov,3,,normal,RSSSF
+2007-0019,Regar-TadAZ,Khurshed Makhmudov,57,,normal,RSSSF
+2007-0019,Regar-TadAZ,Mansur Hakimov,75,,normal,RSSSF
+2007-0020,Barkchi Hisor,Bakhodur Sharipov,38,,penalti,RSSSF
+2007-0020,Vakhsh Bokhtar,Atkham Hamrokulov,32,,normal,RSSSF
+2007-0020,Vakhsh Bokhtar,Abdukayum Karaboev,44,,normal,RSSSF
+2007-0021,Regar-TadAZ,Mansur Hakimov,8,,normal,RSSSF
+2007-0022,Hima Dushanbe,Komil Saidov,18,,normal,RSSSF
+2007-0022,Hima Dushanbe,Akmal Saburov,26,,normal,RSSSF
+2007-0023,Dinamo Dushanbe,Jamshed Ismoilov,41,,normal,RSSSF
+2007-0024,CSKA Pamir Dushanbe,Iskandar Gadoev,31,,normal,RSSSF
+2007-0024,Vakhsh Bokhtar,Mehrob Zaurbekov,4,,normal,RSSSF
+2007-0024,Vakhsh Bokhtar,Mehrob Zaurbekov,27,,normal,RSSSF
+2007-0024,Vakhsh Bokhtar,Mehrob Zaurbekov,73,,normal,RSSSF
+2007-0025,TojikTelecom Qurghonteppa,Kamol Ortiqov,57,,normal,RSSSF
+2007-0025,TojikTelecom Qurghonteppa,Fozil Sattorov,74,,normal,RSSSF
+2007-0025,TojikTelecom Qurghonteppa,Isroil Idiev,90,3,normal,RSSSF
+2007-0026,Parvoz Bobojon Ghafurov,Numon Hakimov,23,,penalti,RSSSF
+2007-0027,Guardia Dushanbe,Nurali Boboev,75,,normal,RSSSF
+2007-0027,CSKA Pamir Dushanbe,Muzaffar Bobojonov,39,,normal,RSSSF
+2007-0027,CSKA Pamir Dushanbe,Muzaffar Bobojonov,80,,normal,RSSSF
+2007-0027,CSKA Pamir Dushanbe,Muzaffar Fuzaylov,70,,normal,RSSSF
+2007-0027,CSKA Pamir Dushanbe,Obid Ismoilov,77,,normal,RSSSF
+2007-0027,CSKA Pamir Dushanbe,Iskandar Gadoev,88,,normal,RSSSF
+2007-0028,Regar-TadAZ,Ibrohim Rabimov,35,,normal,RSSSF
+2007-0028,Regar-TadAZ,Odil Irgashev,37,,normal,RSSSF
+2007-0028,Regar-TadAZ,Maruf Rustamov,61,,normal,RSSSF
+2007-0028,Barkchi Hisor,Nuriddin Davronov,68,,normal,RSSSF
+2007-0029,Dinamo Dushanbe,Samad Shokhzuhurov,90,2,penalti,RSSSF
+2007-0029,Hima Dushanbe,Akmal Saburov,64,,normal,RSSSF
+2007-0030,FK Khujand,Husayn Jalolov,39,,normal,RSSSF
+2007-0030,FK Khujand,Hayrullo Gaybulloev,48,,normal,RSSSF
+2007-0030,FK Khujand,Ihtiyor Kobilov,83,,normal,RSSSF
+2007-0031,Regar-TadAZ,Abbos Abdullayev,56,,penalti,RSSSF
+2007-0031,Regar-TadAZ,Mansur Hakimov,88,,normal,RSSSF
+2007-0032,Barkchi Hisor,Akrom Urunov,57,,normal,RSSSF
+2007-0032,Parvoz Bobojon Ghafurov,Numon Hakimov,34,,normal,RSSSF
+2007-0032,Parvoz Bobojon Ghafurov,Numon Hakimov,51,,normal,RSSSF
+2007-0032,Parvoz Bobojon Ghafurov,Numon Hakimov,53,,penalti,RSSSF
+2007-0033,CSKA Pamir Dushanbe,Jamshed Sultonov,13,,normal,RSSSF
+2007-0033,Dinamo Dushanbe,Jamshed Ismoilov,33,,normal,RSSSF
+2007-0033,Dinamo Dushanbe,Fatkhullo Fatkhulloev,85,,normal,RSSSF
+2007-0034,TojikTelecom Qurghonteppa,Kamol Ortiqov,11,,normal,RSSSF
+2007-0034,TojikTelecom Qurghonteppa,Fozil Sattorov,20,,normal,RSSSF
+2007-0034,TojikTelecom Qurghonteppa,Davlat Samadov,65,,normal,RSSSF
+2007-0034,FK Khujand,Pulotov,18,,normal,RSSSF
+2007-0034,FK Khujand,Abdurazzokov,89,,normal,RSSSF
+2007-0035,Vakhsh Bokhtar,Mehrob Zaurbekov,90,,normal,RSSSF
+2007-0036,Regar-TadAZ,Khurshed Makhmudov,60,,normal,RSSSF
+2007-0036,Regar-TadAZ,Abbos Abdullayev,82,,normal,RSSSF
+2007-0036,Regar-TadAZ,Askar Rajabzoda,90,1,normal,RSSSF
+2007-0036,CSKA Pamir Dushanbe,Obid Ismoilov,13,,normal,RSSSF
+2007-0037,Guardia Dushanbe,Vohid Boboev,70,,normal,RSSSF
+2007-0037,Guardia Dushanbe,Nurali Boboev,73,,normal,RSSSF
+2007-0039,Parvoz Bobojon Ghafurov,Muboriz Asadbekov,37,,normal,RSSSF
+2007-0040,Hima Dushanbe,Sukhrob Hamidov,45,,penalti,RSSSF
+2008-0001,Vakhsh Bokhtar,Yusuf Rabiyev,75,,normal,RSSSF
+2008-0001,Parvoz Bobojon Ghafurov,Jomikhon Muhiddinov,80,,normal,RSSSF
+2008-0001,Parvoz Bobojon Ghafurov,Anvar Norqulov,89,,normal,RSSSF
+2008-0003,TojikTelecom Qurghonteppa,Mirzoyev,90,,normal,RSSSF
+2008-0004,Guardia Dushanbe,Muhamedaliyev,10,,normal,RSSSF
+2008-0004,Guardia Dushanbe,Nurmatov,22,,normal,RSSSF
+2008-0004,Guardia Dushanbe,N.Boboyev,50,,normal,RSSSF
+2008-0004,Saroykamar Panj,Vahobov,90,2,normal,RSSSF
+2008-0005,Dinamo Dushanbe,Urazov,83,,normal,RSSSF
+2008-0006,FK Khujand,Sodikov,55,,normal,RSSSF
+2008-0007,Regar-TadAZ,Mansurov,5,,contra,RSSSF
+2008-0007,Regar-TadAZ,Maruf Rustamov,15,,normal,RSSSF
+2008-0007,Regar-TadAZ,Charles Nakuti,43,,normal,RSSSF
+2008-0007,Regar-TadAZ,Sukhrob Hamidov,75,,normal,RSSSF
+2008-0007,Barkchi Hisor,Hamidov,21,,normal,RSSSF
+2008-0007,Barkchi Hisor,Hamidov,75,,normal,RSSSF
+2008-0008,Dinamo Dushanbe,N.Rahimov,8,,normal,RSSSF
+2008-0009,Parvoz Bobojon Ghafurov,Rahimov,79,,normal,RSSSF
+2008-0010,Ravshan Kulob,Abdulloyev,16,,normal,RSSSF
+2008-0010,Ravshan Kulob,Mahmudov,60,,normal,RSSSF
+2008-0010,Saroykamar Panj,Nikholov,88,,normal,RSSSF
+2008-0011,Regar-TadAZ,Bakhtiyor Hasanov,22,,normal,RSSSF
+2008-0011,Regar-TadAZ,Ilhom Ortikov,30,,normal,RSSSF
+2008-0011,Regar-TadAZ,Ilhom Ortikov,72,,normal,RSSSF
+2008-0011,Regar-TadAZ,Jailton Oliveira,69,,normal,RSSSF
+2008-0012,Saroykamar Panj,Shodibek Gafforov,46,,normal,RSSSF
+2008-0012,Saroykamar Panj,Shodibek Gafforov,75,,normal,RSSSF
+2008-0012,Dinamo Dushanbe,N.Rahimov,34,,normal,RSSSF
+2008-0012,Dinamo Dushanbe,Sh.Rahimov,65,,normal,RSSSF
+2008-0013,CSKA Pamir Dushanbe,Jalilov,65,,normal,RSSSF
+2008-0013,CSKA Pamir Dushanbe,Jalilov,73,,normal,RSSSF
+2008-0013,Ravshan Kulob,Mirahmedov,87,,normal,RSSSF
+2022-0001,Istaravshan,Mbeke Siebatcheu,35,,penalti,RSSSF
+2022-0001,Istaravshan,Mbeke Siebatcheu,69,,normal,RSSSF
+2022-0001,Istaravshan,Otabek Zokirov,57,,normal,RSSSF
+2022-0001,Istaravshan,Otabek Zokirov,78,,normal,RSSSF
+2022-0001,Istaravshan,Amirjon Safarov,82,,normal,RSSSF
+2022-0002,Regar-TadAZ,Fathullo Fathulloyev,46,,normal,RSSSF
+2022-0002,Regar-TadAZ,Faridun Davlatov,90,1,normal,RSSSF
+2022-0002,Ravshan Zafarobod,Behruz Do'stmurodov,54,,normal,RSSSF
+2022-0002,Ravshan Zafarobod,Baxtiyor Zaripov,55,,normal,RSSSF
+2022-0003,Eskhata Khujand,Shahzod Abdurahimov,90,3,normal,RSSSF
+2022-0004,Vakhsh Bokhtar,Tohirjon Taghoyzoda,7,,normal,RSSSF
+2022-0004,Vakhsh Bokhtar,Parviz Baki-Axunov,21,,normal,RSSSF
+2022-0004,Vakhsh Bokhtar,Xayriddin Töraxonov,69,,normal,RSSSF
+2022-0004,Ravshan Kulob,Abduxalil Boronov,77,,normal,RSSSF
+2022-0005,Eskhata Khujand,Sanjar Rixsiboyev,67,,penalti,RSSSF
+2022-0005,Fayzkand Hulbuk,Amirjon Safarov,10,,normal,RSSSF
+2022-0005,Fayzkand Hulbuk,Oyatulloh Safarov,37,,normal,RSSSF
+2022-0005,Fayzkand Hulbuk,Shavkati Xotam,74,,normal,RSSSF
+2022-0007,FK Khujand,Manuchehr Axmedov,59,,contra,RSSSF
+2022-0007,FK Khujand,Sergei Tskanyan,64,,normal,RSSSF
+2022-0007,FK Khujand,Jahongir Ergashev,78,,normal,RSSSF
+2022-0008,CSKA Pamir Dushanbe,Izzatullo Röziyev,32,,normal,RSSSF
+2022-0010,Ravshan Kulob,Innocent Kouassi,37,,normal,RSSSF
+2022-0011,Vakhsh Bokhtar,Nuriddin Xamrokulov,69,,normal,RSSSF
+2022-0011,Vakhsh Bokhtar,Tony Bikatal,88,,normal,RSSSF
+2022-0011,Vakhsh Bokhtar,Parviz Baki-Axunov,90,1,normal,RSSSF
+2022-0011,Eskhata Khujand,Sanjar Rixsiboyev,43,,normal,RSSSF
+2022-0011,Eskhata Khujand,Sanjar Rixsiboyev,84,,normal,RSSSF
+2022-0012,CSKA Pamir Dushanbe,Sharafjon Solehov,43,,penalti,RSSSF
+2022-0012,CSKA Pamir Dushanbe,Sharafjon Solehov,79,,normal,RSSSF
+2022-0013,Ravshan Kulob,Abduxalil Boronov,12,,normal,RSSSF
+2022-0013,Ravshan Zafarobod,Azimjon Mavlonov,77,,normal,RSSSF
+2022-0014,Regar-TadAZ,Fathullo Fathulloyev,58,,normal,RSSSF
+2022-0015,FK Khujand,Karomatullo Saidov,67,,normal,RSSSF
+2022-0015,CSKA Pamir Dushanbe,Abdullo Sharipov,72,,normal,RSSSF
+2022-0015,CSKA Pamir Dushanbe,Xurshed Abdulloyev,82,,normal,RSSSF
+2022-0016,Vakhsh Bokhtar,Umarjon Sharipov,45,,normal,RSSSF
+2022-0018,CSKA Pamir Dushanbe,Sharafjon Solehov,36,,normal,RSSSF
+2022-0018,Ravshan Kulob,Innocent Kouassi,64,,normal,RSSSF
+2022-0018,Ravshan Kulob,Abduxalil Boronov,79,,normal,RSSSF
+2022-0019,Regar-TadAZ,Ja'far Ismoilov,44,,normal,RSSSF
+2022-0019,Regar-TadAZ,Fathullo Fathulloyev,83,,normal,RSSSF
+2022-0019,Regar-TadAZ,Ayni Alijoni,86,,normal,RSSSF
+2022-0019,Eskhata Khujand,Dilshod Bozorov,67,,normal,RSSSF
+2022-0020,Ravshan Zafarobod,Baxtiyor Zaripov,14,,normal,RSSSF
+2022-0020,Ravshan Zafarobod,Baxtiyor Zaripov,54,,normal,RSSSF
+2022-0020,Istaravshan,Mbeke Siebatcheu,10,,normal,RSSSF
+2022-0021,Eskhata Khujand,Dilshod Bozorov,57,,normal,RSSSF
+2022-0021,Eskhata Khujand,Shahzodjon Ma'murjonov,72,,normal,RSSSF
+2022-0021,Ravshan Zafarobod,Jahongir Aliyev,69,,normal,RSSSF
+2022-0021,Ravshan Zafarobod,Zufarjon Akbaraliyev,90,,normal,RSSSF
+2022-0022,Fayzkand Hulbuk,Dorobjon Ergashev,42,,normal,RSSSF
+2022-0022,Fayzkand Hulbuk,Anvar Murodov,89,,normal,RSSSF
+2022-0022,Regar-TadAZ,Baxtiyor Choriyev,28,,normal,RSSSF
+2022-0023,Istaravshan,Mbeke Siebatcheu,5,,penalti,RSSSF
+2022-0023,CSKA Pamir Dushanbe,Izzatullo Röziyev,2,,normal,RSSSF
+2022-0023,CSKA Pamir Dushanbe,Sharafjon Solehov,45,,normal,RSSSF
+2022-0025,Vakhsh Bokhtar,Muhammadjon Naskov,5,,normal,RSSSF
+2022-0025,Istiqlol,Temur Partsvania,85,,normal,RSSSF
+2022-0026,Ravshan Zafarobod,Baxtovar Zokirov,90,2,normal,RSSSF
+2022-0026,Fayzkand Hulbuk,Amirjon Safarov,4,,normal,RSSSF
+2022-0026,Fayzkand Hulbuk,Shavkati Xotam,73,,normal,RSSSF
+2022-0026,Fayzkand Hulbuk,Shavkati Xotam,85,,normal,RSSSF
+2022-0027,CSKA Pamir Dushanbe,Sharafjon Solehov,72,,normal,RSSSF
+2022-0027,Eskhata Khujand,Dilshod Bozorov,9,,normal,RSSSF
+2022-0027,Eskhata Khujand,Dilshod Bozorov,55,,normal,RSSSF
+2022-0027,Eskhata Khujand,Dilshod Bozorov,83,,normal,RSSSF
+2022-0027,Eskhata Khujand,Sanjar Rixsiboyev,77,,penalti,RSSSF
+2022-0028,Vakhsh Bokhtar,Nuriddin Xamrokulov,90,3,penalti,RSSSF
+2022-0029,Ravshan Kulob,Innocent Kouassi,27,,normal,RSSSF
+2022-0030,Istiqlol,Manuchehr Jalilov,81,,normal,RSSSF
+2022-0030,FK Khujand,Jahongir Ergashev,26,,normal,RSSSF
+2022-0031,FK Khujand,Firdavs Chakalov,88,,normal,RSSSF
+2022-0032,Vakhsh Bokhtar,Nuriddin Xamrokulov,56,,normal,RSSSF
+2022-0033,Fayzkand Hulbuk,Dorobjon Ergashev,63,,normal,RSSSF
+2022-0033,Fayzkand Hulbuk,Amirjon Safarov,71,,normal,RSSSF
+2022-0033,CSKA Pamir Dushanbe,Xurshed Abdulloyev,88,,normal,RSSSF
+2022-0033,CSKA Pamir Dushanbe,Navröz Rustamov,90,4,normal,RSSSF
+2022-0034,Istiqlol,Manuchehr Jalilov,11,,penalti,RSSSF
+2022-0034,Istiqlol,Rustam Soirov,44,,normal,RSSSF
+2022-0034,Istiqlol,Shervonii Mabatshoyev,71,,normal,RSSSF
+2022-0034,Regar-TadAZ,Fathullo Fathulloyev,20,,normal,RSSSF
+2022-0035,Eskhata Khujand,Boqirjon Sanginboyev,80,,normal,RSSSF
+2022-0035,Ravshan Kulob,Muhsinjon Abdughafforov,85,,normal,RSSSF
+2022-0036,Istiqlol,Shervonii Mabatshoyev,11,,normal,RSSSF
+2022-0036,Istiqlol,Alijon Karomatullozoda,45,,normal,RSSSF
+2022-0036,Istiqlol,Eraj Rajabov,64,,contra,RSSSF
+2022-0036,Istiqlol,Rustam Soirov,67,,normal,RSSSF
+2022-0037,Ravshan Kulob,Shodijon Murodov,27,,normal,RSSSF
+2022-0037,Ravshan Kulob,Joseph Feumba,76,,contra,RSSSF
+2022-0037,Ravshan Kulob,Mahmud Shafiyev,90,3,normal,RSSSF
+2022-0038,Istaravshan,Otabek Karimov,42,,normal,RSSSF
+2022-0038,Istaravshan,Amirjon Safarov,68,,normal,RSSSF
+2022-0038,Eskhata Khujand,Dilshod Bozorov,11,,normal,RSSSF
+2022-0040,Istaravshan,Amirjon Safarov,54,,normal,RSSSF
+2022-0040,Istaravshan,Mbeke Siebatcheu,75,,normal,RSSSF
+2022-0040,Istaravshan,Otabek Zokirov,79,,normal,RSSSF
+2022-0041,Istiqlol,Rustam Soirov,21,,penalti,RSSSF
+2022-0041,Istiqlol,Sayyodi Kovussho,47,,normal,RSSSF
+2022-0041,Istiqlol,Shervonii Mabatshoyev,57,,normal,RSSSF
+2022-0041,Istiqlol,Shervonii Mabatshoyev,85,,normal,RSSSF
+2022-0041,Istiqlol,Manuchehr Jalilov,62,,normal,RSSSF
+2022-0041,Istiqlol,Manuchehr Jalilov,72,,normal,RSSSF
+2022-0041,Istiqlol,Nuriddin Davronov,90,2,normal,RSSSF
+2022-0043,Ravshan Kulob,Abduxalil Boronov,46,,normal,RSSSF
+2022-0043,Ravshan Kulob,Shodijon Murodov,61,,normal,RSSSF
+2022-0044,Regar-TadAZ,Fathullo Fathulloyev,28,,penalti,RSSSF
+2022-0044,Istiqlol,Shervonii Mabatshoyev,13,,normal,RSSSF
+2022-0044,Istiqlol,Muhammadjon Rahimov,61,,normal,RSSSF
+2022-0044,Istiqlol,Islom Zoirov,88,,normal,RSSSF
+2022-0045,CSKA Pamir Dushanbe,Abdullo Sharipov,73,,normal,RSSSF
+2022-0045,Fayzkand Hulbuk,Alisher Xolmurodov,86,,normal,RSSSF
+2022-0045,Fayzkand Hulbuk,Arthur Bougnone,90,3,normal,RSSSF
+2022-0046,FK Khujand,Daler Yodgorov,32,,normal,RSSSF
+2022-0047,FK Khujand,Jahongir Ergashev,66,,normal,RSSSF
+2022-0047,Istiqlol,Manuchehr Jalilov,40,,normal,RSSSF
+2022-0047,Istiqlol,Gonzalo Ritacco,53,,normal,RSSSF
+2022-0048,Fayzkand Hulbuk,Elvin Mirzäyev,50,,normal,RSSSF
+2022-0048,Fayzkand Hulbuk,Amirjon Safarov,65,,normal,RSSSF
+2022-0048,Ravshan Zafarobod,Baxtiyor Zaripov,28,,normal,RSSSF
+2022-0049,Istaravshan,Komroni Mirzoxon,34,,contra,RSSSF
+2022-0049,Istaravshan,Komroni Mirzoxon,58,,contra,RSSSF
+2022-0049,Istaravshan,Ja'far Ismoilov,56,,normal,RSSSF
+2022-0050,Eskhata Khujand,Dilshod Bozorov,13,,normal,RSSSF
+2022-0050,Eskhata Khujand,Dilshod Bozorov,25,,normal,RSSSF
+2022-0050,Eskhata Khujand,Dilshod Bozorov,76,,normal,RSSSF
+2022-0050,CSKA Pamir Dushanbe,Eraj Rajabov,47,,contra,RSSSF
+2022-0050,CSKA Pamir Dushanbe,Parviz Aliyev,88,,normal,RSSSF
+2022-0051,Regar-TadAZ,Sergey Proxorov,20,,normal,RSSSF
+2022-0052,CSKA Pamir Dushanbe,Xurshed Abdulloyev,79,,normal,RSSSF
+2022-0053,CSKA Pamir Dushanbe,Vaysiddin Safarov,44,,normal,RSSSF
+2022-0053,Istaravshan,Amirjon Safarov,57,,normal,RSSSF
+2022-0054,Fayzkand Hulbuk,Joseph Feumba,75,,normal,RSSSF
+2022-0055,Ravshan Zafarobod,Parvizjon Dehkonov,64,,normal,RSSSF
+2022-0055,Ravshan Zafarobod,Jahongir Aliyev,88,,normal,RSSSF
+2022-0056,Ravshan Kulob,Romish Jalilov,64,,normal,RSSSF
+2022-0056,Ravshan Kulob,Abduxalil Boronov,90,4,normal,RSSSF
+2022-0056,FK Khujand,Sergei Tskanyan,29,,normal,RSSSF
+2022-0056,FK Khujand,Jahongir Ergashev,43,,normal,RSSSF
+2022-0056,FK Khujand,Tohir Malodöstov,63,,normal,RSSSF
+2022-0057,Istiqlol,Muhammadjon Rahimov,29,,normal,RSSSF
+2022-0059,FK Khujand,Daler Yodgorov,34,,normal,RSSSF
+2022-0059,FK Khujand,Daler Yodgorov,74,,normal,RSSSF
+2022-0059,FK Khujand,Sergei Tskanyan,62,,normal,RSSSF
+2022-0060,Vakhsh Bokhtar,Nuriddin Xamrokulov,24,,normal,RSSSF
+2022-0060,Vakhsh Bokhtar,Saidsho Bozorov,83,,normal,RSSSF
+2022-0060,Vakhsh Bokhtar,Tohirjon Taghoyzoda,86,,normal,RSSSF
+2022-0061,Istiqlol,Shervonii Mabatshoyev,48,,normal,RSSSF
+2022-0061,Istiqlol,Shervonii Mabatshoyev,62,,normal,RSSSF
+2022-0061,Istiqlol,Shervonii Mabatshoyev,90,2,normal,RSSSF
+2022-0062,Eskhata Khujand,Sanjar Rixsiboyev,21,,normal,RSSSF
+2022-0063,Istaravshan,Otabek Zokirov,18,,normal,RSSSF
+2022-0063,Istaravshan,Otabek Zokirov,83,,normal,RSSSF
+2022-0063,Ravshan Zafarobod,Baxtiyor Zaripov,46,,normal,RSSSF
+2022-0063,Ravshan Zafarobod,Jahongir Aliyev,90,4,normal,RSSSF
+2022-0064,Ravshan Kulob,Muhammadali Azizboyev,90,1,normal,RSSSF
+2022-0065,FK Khujand,Xushnudbek Bozorov,36,,normal,RSSSF
+2022-0066,Fayzkand Hulbuk,Abbos Andalibov,17,,normal,RSSSF
+2022-0066,Istiqlol,Shervonii Mabatshoyev,35,,normal,RSSSF
+2022-0066,Istiqlol,Manuchehr Jalilov,42,,normal,RSSSF
+2022-0066,Istiqlol,Manuchehr Jalilov,86,,normal,RSSSF
+2022-0067,CSKA Pamir Dushanbe,Asadbek Jurabekzoda,67,,normal,RSSSF
+2022-0068,Regar-TadAZ,Huseyn Nurmatov,30,,contra,RSSSF
+2022-0068,Istaravshan,Ja'far Ismoilov,13,,normal,RSSSF
+2022-0068,Istaravshan,Huseyn Nurmatov,57,,normal,RSSSF
+2022-0069,Ravshan Zafarobod,Jahongir Aliyev,7,,normal,RSSSF
+2022-0069,Ravshan Zafarobod,Diyorbek Maraufov,37,,normal,RSSSF
+2022-0069,Ravshan Kulob,Abduxalil Boronov,9,,normal,RSSSF
+2022-0069,Ravshan Kulob,Muhammadali Azizboyev,82,,normal,RSSSF
+2022-0071,Istiqlol,Manuchehr Jalilov,68,,penalti,RSSSF
+2022-0071,Istiqlol,Shervonii Mabatshoyev,90,6,normal,RSSSF
+2022-0073,FK Khujand,Sergei Tskanyan,8,,normal,RSSSF
+2022-0073,FK Khujand,Xushnudbek Bozorov,24,,normal,RSSSF
+2022-0073,FK Khujand,Jahongir Ergashev,56,,normal,RSSSF
+2022-0074,Ravshan Kulob,Muhammadali Azizboyev,53,,normal,RSSSF
+2022-0074,Ravshan Kulob,Shodijon Murodov,79,,normal,RSSSF
+2022-0075,Istaravshan,Amirjon Safarov,55,,normal,RSSSF
+2022-0075,Istiqlol,Gonzalo Ritacco,90,2,normal,RSSSF
+2022-0076,CSKA Pamir Dushanbe,Xurshed-Timur Jurayev,56,,normal,RSSSF
+2022-0076,Ravshan Zafarobod,Parvizjon Dehkonov,80,,normal,RSSSF
+2022-0076,Ravshan Zafarobod,Baxtiyor Zaripov,85,,normal,RSSSF
+2022-0077,Eskhata Khujand,Dilshodjon Bozorov,51,,normal,RSSSF
+2022-0077,Istiqlol,Manuchehr Jalilov,35,,normal,RSSSF
+2022-0078,Vakhsh Bokhtar,Sunatullo Ismoilov,23,,normal,RSSSF
+2022-0078,Vakhsh Bokhtar,Tony Bikatal,75,,normal,RSSSF
+2022-0078,Istaravshan,Amirjon Safarov,39,,normal,RSSSF
+2022-0079,Regar-TadAZ,Akbar Bobomurodov,90,2,normal,RSSSF
+2022-0079,CSKA Pamir Dushanbe,Vaysiddin Safarov,23,,normal,RSSSF
+2022-0080,Fayzkand Hulbuk,Dorobjon Ergashev,81,,normal,RSSSF
+2022-0080,Eskhata Khujand,Sanjar Rixsiboyev,23,,normal,RSSSF
+2022-0080,Eskhata Khujand,Rustam Saburov,42,,normal,RSSSF
+2022-0080,Eskhata Khujand,Oybek Abdughafforov,72,,penalti,RSSSF
+2022-0081,Ravshan Zafarobod,Jahongir Qurbonboyev,69,,normal,RSSSF
+2022-0081,Ravshan Zafarobod,Jahongir Qurbonboyev,90,5,normal,RSSSF
+2022-0081,FK Khujand,Jahongir Ergashev,46,,normal,RSSSF
+2022-0082,Istiqlol,Gonzalo Ritacco,32,,normal,RSSSF
+2022-0082,Istiqlol,Uladzislaŭ Kasmynin,51,,normal,RSSSF
+2022-0083,FK Khujand,Samandar Ochilov,30,,normal,RSSSF
+2022-0083,Regar-TadAZ,Fathullo Fathulloyev,28,,normal,RSSSF
+2022-0084,Istiqlol,Manuchehr Jalilov,55,,normal,RSSSF
+2022-0084,Istiqlol,Manuchehr Jalilov,84,,normal,RSSSF
+2022-0084,Istiqlol,Gonzalo Ritacco,68,,normal,RSSSF
+2022-0084,Fayzkand Hulbuk,Shavkati Xotam,19,,normal,RSSSF
+2022-0085,CSKA Pamir Dushanbe,Xurshed-Timur Jurayev,90,,normal,RSSSF
+2022-0085,CSKA Pamir Dushanbe,Alassa Mongbet,90,3,normal,RSSSF
+2022-0087,FK Khujand,Jahongir Ergashev,41,,normal,RSSSF
+2022-0087,Eskhata Khujand,Mubinjon Mu'minov,84,,normal,RSSSF
+2022-0088,Ravshan Kulob,Komroni Mirzoxon,43,,normal,RSSSF
+2022-0088,Vakhsh Bokhtar,Nuriddin Xamrokulov,22,,normal,RSSSF
+2022-0089,Istaravshan,Javohirbek Rasulov,76,,normal,RSSSF
+2022-0090,CSKA Pamir Dushanbe,Izzatullo Röziyev,30,,normal,RSSSF
+2022-0090,Istiqlol,Manuchehr Jalilov,62,,normal,RSSSF
+2022-0091,Regar-TadAZ,Fathullo Fathulloyev,65,,penalti,RSSSF
+2022-0092,Eskhata Khujand,Roman Khibaba,88,,normal,RSSSF
+2022-0092,Ravshan Zafarobod,Baxtiyor Zaripov,82,,normal,RSSSF
+2022-0093,Regar-TadAZ,Anvar Murodov,9,,normal,RSSSF
+2022-0093,Regar-TadAZ,Sherzod Mahamadiyev,27,,normal,RSSSF
+2022-0093,Eskhata Khujand,Dilshod Bozorov,73,,normal,RSSSF
+2022-0094,Istaravshan,Javohirbek Rasulov,87,,penalti,RSSSF
+2022-0094,Fayzkand Hulbuk,Shavkati Xotam,55,,normal,RSSSF
+2022-0094,Fayzkand Hulbuk,Shavkati Xotam,60,,normal,RSSSF
+2022-0094,Fayzkand Hulbuk,Dorobjon Ergashev,85,,normal,RSSSF
+2022-0095,Eskhata Khujand,Dilshod Bozorov,47,,normal,RSSSF
+2022-0095,Eskhata Khujand,Sanjar Rixsiboyev,64,,penalti,RSSSF
+2022-0095,Eskhata Khujand,Shahzod Inoyatov,76,,contra,RSSSF
+2022-0096,Regar-TadAZ,Anvar Murodov,17,,normal,RSSSF
+2022-0096,Regar-TadAZ,Firöz Bobiyev,31,,normal,RSSSF
+2022-0096,Regar-TadAZ,Jasur Qurbonov,38,,normal,RSSSF
+2022-0096,Regar-TadAZ,Jasur Qurbonov,77,,normal,RSSSF
+2022-0096,Regar-TadAZ,Firöz Karayev,67,,penalti,RSSSF
+2022-0099,Regar-TadAZ,Anvar Murodov,42,,normal,RSSSF
+2022-0099,Regar-TadAZ,Jasur Qurbonov,87,,normal,RSSSF
+2022-0100,Ravshan Zafarobod,Umed Odinayev,90,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Ali Nouri,5,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Shavkati Xotam,10,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Shavkati Xotam,30,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Shavkati Xotam,88,,normal,RSSSF
+2022-0101,Ravshan Kulob,Shodijon Murodov,29,,normal,RSSSF
+2022-0101,Ravshan Kulob,Abduxalil Boronov,54,,normal,RSSSF
+2022-0101,Ravshan Kulob,Abduxalil Boronov,82,,normal,RSSSF
+2022-0101,FK Khujand,Xushnudbek Bozorov,13,,normal,RSSSF
+2022-0101,FK Khujand,Jahongir Ergashev,50,,normal,RSSSF
+2022-0101,FK Khujand,Jahongir Ergashev,84,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Tohirjon Taghoyzoda,11,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Tohirjon Taghoyzoda,61,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Nuriddin Xamrokulov,15,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Rustamjon Qo'chqorov,50,,normal,RSSSF
+2022-0102,CSKA Pamir Dushanbe,Xurshed-Timur Jurayev,17,,normal,RSSSF
+2022-0102,CSKA Pamir Dushanbe,Alassa Mongbet,18,,normal,RSSSF
+2022-0102,CSKA Pamir Dushanbe,Komron Ibrohimov,60,,normal,RSSSF
+2022-0103,Istiqlol,Alijon Karomatullozoda,90,2,normal,RSSSF
+2022-0104,Ravshan Kulob,Komroni Mirzoxon,32,,normal,RSSSF
+2022-0104,Ravshan Kulob,Abduxalil Boronov,42,,penalti,RSSSF
+2022-0105,Ravshan Kulob,Abdurahmon Nozimov,8,,normal,RSSSF
+2022-0106,FK Khujand,Tohir Malodöstov,16,,normal,RSSSF
+2022-0106,FK Khujand,Jahongir Ergashev,46,,normal,RSSSF
+2022-0106,FK Khujand,Samandar Ochilov,61,,normal,RSSSF
+2022-0107,Istiqlol,Manuchehr Jalilov,49,,normal,RSSSF
+2022-0107,Istiqlol,Shervonii Mabatshoyev,50,,normal,RSSSF
+2022-0108,Vakhsh Bokhtar,Nuriddin Xamrokulov,36,,normal,RSSSF
+2022-0108,Vakhsh Bokhtar,Nuriddin Xamrokulov,40,,penalti,RSSSF
+2022-0108,Vakhsh Bokhtar,Tohirjon Taghoyzoda,55,,normal,RSSSF
+2022-0109,CSKA Pamir Dushanbe,Alassa Mongbet,74,,normal,RSSSF
+2022-0109,Istiqlol,Manuchehr Jalilov,43,,penalti,RSSSF
+2022-0109,Istiqlol,Manuchehr Jalilov,76,,normal,RSSSF
+2022-0109,Istiqlol,Manuchehr Jalilov,88,,normal,RSSSF
+2022-0109,Istiqlol,Shervonii Mabatshoyev,46,,normal,RSSSF
+2022-0109,Istiqlol,Tabrez Islomov,78,,normal,RSSSF
+2022-0110,FK Khujand,Tohir Malodöstov,6,,normal,RSSSF
+2022-0110,FK Khujand,Tohir Malodöstov,16,,normal,RSSSF
+2025-0001,CSKA Pamir Dushanbe,Anani Kwasi,57,,normal,RSSSF
+2025-0001,CSKA Pamir Dushanbe,Shahboz Habibov,68,,normal,RSSSF
+2025-0001,Hosilot Farkhor,Azizbek Sultonov,90,2,normal,RSSSF
+2025-0002,Istiqlol,Manuchehr Jalilov,6,,normal,RSSSF
+2025-0003,Ravshan Kulob,Olaoluwa Ojetunde,15,,normal,RSSSF
+2025-0003,Istaravshan,Suhrob Berdiyev,35,,normal,RSSSF
+2025-0004,Vakhsh Bokhtar,Sunatullo Ismoilov I,13,,normal,RSSSF
+2025-0004,Vakhsh Bokhtar,Nuriddin Hamroqulov,28,,normal,RSSSF
+2025-0004,Vakhsh Bokhtar,Ehson Boboyev,68,,normal,RSSSF
+2025-0004,Eskhata Khujand,Hamidullo Abduhamidov,42,,penalti,RSSSF
+2025-0005,Hulbuk Vose,Xayriddin Tūraxonov,77,,normal,RSSSF
+2025-0005,Hulbuk Vose,Xayriddin Tūraxonov,90,2,normal,RSSSF
+2025-0006,Regar-TadAZ,Jahongir Ergashev,90,7,normal,RSSSF
+2025-0007,Eskhata Khujand,Asadbek Maxtumov,83,,normal,RSSSF
+2025-0008,Istiqlol,Sodiqjon Qurbonov,7,,normal,RSSSF
+2025-0008,Istiqlol,Manuchehr Jalilov,38,,penalti,RSSSF
+2025-0008,Regar-TadAZ,Kwadwo Frimpong,87,,normal,RSSSF
+2025-0009,Hulbuk Vose,Jafar Ismoilov,88,,normal,RSSSF
+2025-0010,FK Khujand,Davronjon Ergashev,67,,normal,RSSSF
+2025-0010,Vakhsh Bokhtar,Siyovush Asrorov,9,,normal,RSSSF
+2025-0010,Vakhsh Bokhtar,Dmytro Bilonoh,37,,normal,RSSSF
+2025-0011,CSKA Pamir Dushanbe,Jonibek Sharipov,3,,normal,RSSSF
+2025-0011,CSKA Pamir Dushanbe,Shahboz Habibov,14,,normal,RSSSF
+2025-0011,CSKA Pamir Dushanbe,Lucas K. Ndy,34,,normal,RSSSF
+2025-0012,Barkchi Hisor,Azizbek Daliyev,39,,normal,RSSSF
+2025-0012,Barkchi Hisor,Fredrick Asante,46,,normal,RSSSF
+2025-0012,Barkchi Hisor,Mehrubon Hamidov,83,,normal,RSSSF
+2025-0014,Istaravshan,Mirzohid Mirzamahmudov,86,,penalti,RSSSF
+2025-0014,Istaravshan,Sultonbek Fozilov,90,1,normal,RSSSF
+2025-0014,Eskhata Khujand,Hamidullo Abduhamidov,49,,normal,RSSSF
+2025-0014,Eskhata Khujand,Hojī Abdumanon,68,,normal,RSSSF
+2025-0015,Vakhsh Bokhtar,Nuriddin Hamroqulov,27,,normal,RSSSF
+2025-0015,Regar-TadAZ,Nozim Babajanov,7,,normal,RSSSF
+2025-0017,Ravshan Kulob,Sheriddin Boboyev,43,,normal,RSSSF
+2025-0017,Ravshan Kulob,Sheriddin Boboyev,74,,normal,RSSSF
+2025-0017,Ravshan Kulob,Azizbek Haitov,49,,penalti,RSSSF
+2025-0017,Ravshan Kulob,Olaoluwa Ojetunde,53,,normal,RSSSF
+2025-0017,FK Khujand,Paul Komolafe,19,,normal,RSSSF
+2025-0018,Istiqlol,Manuchehr Jalilov,12,,normal,RSSSF
+2025-0018,Hosilot Farkhor,Islom Zoirov,83,,normal,RSSSF
+2025-0019,CSKA Pamir Dushanbe,Abduxalil Boronov,5,,normal,RSSSF
+2025-0019,CSKA Pamir Dushanbe,Lucas K. Ndy,54,,normal,RSSSF
+2025-0019,CSKA Pamir Dushanbe,Shahboz Habibov,75,,normal,RSSSF
+2025-0019,Barkchi Hisor,Azizbek Daliyev,13,,normal,RSSSF
+2025-0019,Barkchi Hisor,Azizbek Daliyev,90,5,penalti,RSSSF
+2025-0019,Barkchi Hisor,Fredrick Asante,18,,normal,RSSSF
+2025-0020,Hulbuk Vose,Franklin Bamayangona,79,,normal,RSSSF
+2025-0020,Hulbuk Vose,Safarali Karimov,90,7,normal,RSSSF
+2025-0020,Eskhata Khujand,Baxtiyor Zaripov,7,,penalti,RSSSF
+2025-0020,Eskhata Khujand,Ibrohim Eshonxonov,23,,normal,RSSSF
+2025-0020,Eskhata Khujand,Mubinjon Mūminov,83,,normal,RSSSF
+2025-0020,Eskhata Khujand,Mubinjon Mūminov,90,2,normal,RSSSF
+2025-0020,Eskhata Khujand,Asadbek Maxtumov,88,,normal,RSSSF
+2025-0021,Hosilot Farkhor,Islom Zoirov,87,,normal,RSSSF
+2025-0021,Vakhsh Bokhtar,Nuriddin Hamroqulov,40,,normal,RSSSF
+2025-0022,Ravshan Kulob,Sheriddin Boboyev,33,,penalti,RSSSF
+2025-0022,Ravshan Kulob,Sheriddin Boboyev,86,,normal,RSSSF
+2025-0023,FK Khujand,Paul Komolafe,11,,penalti,RSSSF
+2025-0024,Istiqlol,Amirbek Jūraboyev,36,,normal,RSSSF
+2025-0024,Istiqlol,Reza Dehghani,47,,normal,RSSSF
+2025-0024,Istiqlol,Alisher Jalilov,80,,normal,RSSSF
+2025-0025,Barkchi Hisor,Azizbek Daliyev,8,,penalti,RSSSF
+2025-0025,Barkchi Hisor,Alisher Salimov,67,,contra,RSSSF
+2025-0025,Hulbuk Vose,Yunus Ismatulloyev,33,,normal,RSSSF
+2025-0026,Vakhsh Bokhtar,Dmytro Bilonoh,64,,normal,RSSSF
+2025-0026,Vakhsh Bokhtar,Dmytro Bilonoh,86,,normal,RSSSF
+2025-0027,Istiqlol,Amirbek Jūraboyev,40,,normal,RSSSF
+2025-0027,Istiqlol,Lawrence Nicholas,69,,normal,RSSSF
+2025-0027,CSKA Pamir Dushanbe,Komroni Mirzoxon,87,,normal,RSSSF
+2025-0028,Ravshan Kulob,Olaoluwa Ojetunde,12,,normal,RSSSF
+2025-0028,Ravshan Kulob,Azizbek Haitov,33,,normal,RSSSF
+2025-0028,Hosilot Farkhor,Audrey Zepatta,68,,contra,RSSSF
+2025-0029,Eskhata Khujand,Hojī Abdumanon,79,,normal,RSSSF
+2025-0029,FK Khujand,Sergej Ckanyan,47,,normal,RSSSF
+2025-0029,FK Khujand,Shuhratjon Shonazarov,90,,normal,RSSSF
+2025-0030,Istaravshan,Ilhomjon Barotov,70,,normal,RSSSF
+2025-0030,Istaravshan,Sardorbek Saidov,74,,penalti,RSSSF
+2025-0030,Regar-TadAZ,Sharafjon Solehov,52,,normal,RSSSF
+2025-0030,Regar-TadAZ,Kwadwo Frimpong,57,,normal,RSSSF
+2025-0030,Regar-TadAZ,Kwadwo Frimpong,63,,normal,RSSSF
+2025-0030,Regar-TadAZ,Nozim Babajanov,78,,normal,RSSSF
+2025-0031,Hulbuk Vose,Xayriddin Tūraxonov,31,,normal,RSSSF
+2025-0031,FK Khujand,David Mawutor,24,,normal,RSSSF
+2025-0031,FK Khujand,Paul Komolafe,74,,normal,RSSSF
+2025-0032,Regar-TadAZ,Sharafjon Solehov,72,,penalti,RSSSF
+2025-0032,Eskhata Khujand,Baxtiyor Zaripov,65,,normal,RSSSF
+2025-0033,Panjsher Balkh,Firdavs Alinazarov,82,,normal,RSSSF
+2025-0033,Ravshan Kulob,Sheriddin Boboyev,18,,normal,RSSSF
+2025-0034,Hosilot Farkhor,Joseph Akomadi,28,,normal,RSSSF
+2025-0034,Istaravshan,Sardorbek Saidov,56,,normal,RSSSF
+2025-0035,CSKA Pamir Dushanbe,Abduxalil Boronov,51,,normal,RSSSF
+2025-0035,Vakhsh Bokhtar,Nuriddin Hamroqulov,14,,normal,RSSSF
+2025-0035,Vakhsh Bokhtar,Siyovush Asrorov,61,,penalti,RSSSF
+2025-0036,Istiqlol,Joshua Akpudje,56,,normal,RSSSF
+2025-0037,FK Khujand,Davronjon Ergashev,72,,normal,RSSSF
+2025-0037,Barkchi Hisor,Azizbek Daliyev,12,,penalti,RSSSF
+2025-0038,Eskhata Khujand,Zoir Tursunov,49,,normal,RSSSF
+2025-0038,Istiqlol,Sohib Hakimov,51,,contra,RSSSF
+2025-0040,Istaravshan,Ilhomjon Barotov,90,3,normal,RSSSF
+2025-0040,Istaravshan,Parvizjon Dehqonov,90,4,normal,RSSSF
+2025-0040,Vakhsh Bokhtar,Sunatullo Ismoilov I,20,,normal,RSSSF
+2025-0040,Vakhsh Bokhtar,Sunatullo Ismoilov I,56,,normal,RSSSF
+2025-0040,Vakhsh Bokhtar,Fathullo Fathulloyev,82,,normal,RSSSF
+2025-0041,Hosilot Farkhor,Rudolph Ngombé,22,,normal,RSSSF
+2025-0041,Hosilot Farkhor,Rudolph Ngombé,35,,normal,RSSSF
+2025-0041,Panjsher Balkh,Umarjon Sharipov,63,,normal,RSSSF
+2025-0042,CSKA Pamir Dushanbe,Vaysiddin Safarov,3,,normal,RSSSF
+2025-0043,Vakhsh Bokhtar,Nuriddin Hamroqulov,13,,normal,RSSSF
+2025-0043,Vakhsh Bokhtar,Sunatullo Ismoilov I,42,,normal,RSSSF
+2025-0043,Barkchi Hisor,Saidisroil Saidov,44,,normal,RSSSF
+2025-0043,Barkchi Hisor,Fredrick Asante,72,,normal,RSSSF
+2025-0044,Eskhata Khujand,Zoir Tursunov,37,,normal,RSSSF
+2025-0044,Eskhata Khujand,Dilshodjon Karimov,90,2,normal,RSSSF
+2025-0044,Hosilot Farkhor,Sunday Song,32,,normal,RSSSF
+2025-0045,Istiqlol,Romish Nasrullozoda,52,,normal,RSSSF
+2025-0045,Istiqlol,Masrur Ghafurov,90,4,normal,RSSSF
+2025-0046,Istaravshan,Ilhomjon Barotov,25,,penalti,RSSSF
+2025-0046,Istaravshan,Ilhomjon Barotov,27,,normal,RSSSF
+2025-0046,Panjsher Balkh,Davlatbek Saydaminov,7,,normal,RSSSF
+2025-0047,FK Khujand,Davronjon Ergashev,85,,normal,RSSSF
+2025-0049,Hosilot Farkhor,Rudolph Ngombé,19,,normal,RSSSF
+2025-0049,Hosilot Farkhor,Rudolph Ngombé,48,,normal,RSSSF
+2025-0049,Hosilot Farkhor,Joseph Akomadi,25,,normal,RSSSF
+2025-0049,FK Khujand,Firūz Qarayev,89,,penalti,RSSSF
+2025-0050,Panjsher Balkh,Rustam Qo'chqorov,33,,normal,RSSSF
+2025-0050,Panjsher Balkh,Abdulfattoh Xudoydodzoda,41,,normal,RSSSF
+2025-0050,Eskhata Khujand,Hamidullo Abduhamidov,7,,normal,RSSSF
+2025-0050,Eskhata Khujand,Hamidullo Abduhamidov,90,1,normal,RSSSF
+2025-0050,Eskhata Khujand,Baxtiyor Zaripov,23,,normal,RSSSF
+2025-0050,Eskhata Khujand,Diyorbek Shavqiyev,76,,normal,RSSSF
+2025-0051,CSKA Pamir Dushanbe,Jonibek Sharipov,5,,normal,RSSSF
+2025-0051,CSKA Pamir Dushanbe,Anani Kwasi,21,,normal,RSSSF
+2025-0051,CSKA Pamir Dushanbe,Vaysiddin Safarov,86,,normal,RSSSF
+2025-0051,CSKA Pamir Dushanbe,Komroni Mirzoxon,90,2,normal,RSSSF
+2025-0051,Istaravshan,Ilhomjon Barotov,53,,penalti,RSSSF
+2025-0052,Barkchi Hisor,Kamal Mohammed,43,,normal,RSSSF
+2025-0052,Ravshan Kulob,Komron Tursunov,6,,normal,RSSSF
+2025-0052,Ravshan Kulob,Jamshed Maxsumov,15,,normal,RSSSF
+2025-0053,Regar-TadAZ,Kwadwo Frimpong,1,,normal,RSSSF
+2025-0053,Regar-TadAZ,Kwadwo Frimpong,17,,normal,RSSSF
+2025-0053,Regar-TadAZ,Sherzod Mahamadiyev,56,,normal,RSSSF
+2025-0055,Vakhsh Bokhtar,Tony Bikatal,74,,normal,RSSSF
+2025-0055,Hulbuk Vose,Xayriddin Tūraxonov,57,,normal,RSSSF
+2025-0056,Istaravshan,Faridun Dehqonov,4,,normal,RSSSF
+2025-0056,Istaravshan,Suhrob Berdiyev,18,,normal,RSSSF
+2025-0057,CSKA Pamir Dushanbe,Lucas K. Ndy,64,,normal,RSSSF
+2025-0057,CSKA Pamir Dushanbe,François Enyegue,67,,normal,RSSSF
+2025-0058,Ravshan Kulob,Ahtam Nazarov,37,,contra,RSSSF
+2025-0059,FK Khujand,Paul Komolafe,20,,normal,RSSSF
+2025-0059,FK Khujand,Firūz Qarayev,74,,normal,RSSSF
+2025-0059,FK Khujand,Artjom Serdjuk,85,,normal,RSSSF
+2025-0060,Regar-TadAZ,Sherzod Mahamadiyev,6,,penalti,RSSSF
+2025-0061,Barkchi Hisor,Sherzod Rajabov,90,5,normal,RSSSF
+2025-0062,CSKA Pamir Dushanbe,Firūz Qarayev,8,,contra,RSSSF
+2025-0062,CSKA Pamir Dushanbe,Abduxalil Boronov,52,,normal,RSSSF
+2025-0062,FK Khujand,Paul Komolafe,59,,normal,RSSSF
+2025-0063,Vakhsh Bokhtar,Dmytro Bilonoh,83,,normal,RSSSF
+2025-0064,Hulbuk Vose,Masrur Qiyomiddinov,79,,normal,RSSSF
+2025-0064,Hulbuk Vose,Bahruman Azimov,90,2,normal,RSSSF
+2025-0064,Hosilot Farkhor,Joseph Akomadi,26,,normal,RSSSF
+2025-0064,Hosilot Farkhor,Saidhoja Muhammad Sharifi,34,,normal,RSSSF
+2025-0064,Hosilot Farkhor,Saidhoja Muhammad Sharifi,90,6,normal,RSSSF
+2025-0064,Hosilot Farkhor,Rudolph Ngombé,71,,normal,RSSSF
+2025-0064,Hosilot Farkhor,Faridun Sharipov,77,,normal,RSSSF
+2025-0065,Panjsher Balkh,Parviz Boqī-Axunov,21,,penalti,RSSSF
+2025-0065,Regar-TadAZ,Nozim Babajanov,86,,normal,RSSSF
+2025-0065,Regar-TadAZ,Baxtiyor Qalandarov,90,6,normal,RSSSF
+2025-0066,Eskhata Khujand,Sanjar Rixsiboyev,90,4,penalti,RSSSF
+2025-0066,Vakhsh Bokhtar,Huseyn Normatov,61,,normal,RSSSF
+2025-0068,Hulbuk Vose,Bahruman Azimov,68,,normal,RSSSF
+2025-0068,Panjsher Balkh,Davlatbek Saydaminov,90,4,normal,RSSSF
+2025-0069,Istaravshan,Farhod Amiri,90,2,penalti,RSSSF
+2025-0069,Ravshan Kulob,Jamshed Maxsumov,8,,normal,RSSSF
+2025-0069,Ravshan Kulob,Andrij Markovyč,49,,normal,RSSSF
+2025-0069,Ravshan Kulob,Sheriddin Boboyev,57,,normal,RSSSF
+2025-0070,Hosilot Farkhor,Joseph Akomadi,2,,normal,RSSSF
+2025-0070,CSKA Pamir Dushanbe,François Enyegue,54,,normal,RSSSF
+2025-0070,CSKA Pamir Dushanbe,Abduxalil Boronov,66,,normal,RSSSF
+2025-0071,FK Khujand,Paul Komolafe,12,,normal,RSSSF
+2025-0072,Istaravshan,Jahongir Safarov,70,,normal,RSSSF
+2025-0072,Istaravshan,Sardorbek Saidov,72,,normal,RSSSF
+2025-0072,Hulbuk Vose,Masrur Qiyomiddinov,15,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Lucas K. Ndy,11,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Jonibek Sharipov,50,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Abduxalil Boronov,82,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Anani Kwasi,86,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Muyosar Mirzoyev,90,4,normal,RSSSF
+2025-0073,Panjsher Balkh,Ramazon Chillayev,90,2,normal,RSSSF
+2025-0075,Regar-TadAZ,Sharafjon Solehov,78,,normal,RSSSF
+2025-0075,Istiqlol,Osuman Kassim,17,,contra,RSSSF
+2025-0075,Istiqlol,Alisher Jalilov,32,,normal,RSSSF
+2025-0076,Vakhsh Bokhtar,Siyovush Asrorov,5,,normal,RSSSF
+2025-0076,Vakhsh Bokhtar,Tony Bikatal,13,,normal,RSSSF
+2025-0076,FK Khujand,Artjom Serdjuk,66,,normal,RSSSF
+2025-0077,Hosilot Farkhor,Sunday Song,72,,normal,RSSSF
+2025-0078,FK Khujand,Davronjon Ergashev,80,,normal,RSSSF
+2025-0078,Ravshan Kulob,Olaoluwa Ojetunde,85,,normal,RSSSF
+2025-0078,Ravshan Kulob,Olaoluwa Ojetunde,90,,normal,RSSSF
+2025-0079,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,76,,normal,RSSSF
+2025-0079,CSKA Pamir Dushanbe,Anani Kwasi,82,,normal,RSSSF
+2025-0079,CSKA Pamir Dushanbe,Isroil Xolov,85,,normal,RSSSF
+2025-0080,Barkchi Hisor,Azizbek Daliyev,28,,normal,RSSSF
+2025-0080,Barkchi Hisor,Étienne Landry Onana,42,,normal,RSSSF
+2025-0084,Istiqlol,Siavash Haghnazari,22,,penalti,RSSSF
+2025-0085,Istaravshan,Farhod Amiri,80,,penalti,RSSSF
+2025-0085,FK Khujand,Alisher Shukurov,90,6,normal,RSSSF
+2025-0086,Vakhsh Bokhtar,Sunatullo Ismoilov I,8,,normal,RSSSF
+2025-0087,Eskhata Khujand,Sanjar Rixsiboyev,8,,penalti,RSSSF
+2025-0087,Hulbuk Vose,Shavqati Hotam,69,,normal,RSSSF
+2025-0089,CSKA Pamir Dushanbe,Lucas K. Ndy,68,,normal,RSSSF
+2025-0089,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,69,,normal,RSSSF
+2025-0089,CSKA Pamir Dushanbe,François Enyegue,76,,penalti,RSSSF
+2025-0089,Istiqlol,Ehson Panjshanbe,23,,normal,RSSSF
+2025-0089,Istiqlol,Rudolf Turkaj,36,,normal,RSSSF
+2025-0089,Istiqlol,Amirbek Jūraboyev,78,,normal,RSSSF
+2025-0090,Hosilot Farkhor,Joseph Akomadi,68,,normal,RSSSF
+2025-0090,Hosilot Farkhor,Islom Zoirov,75,,normal,RSSSF
+2025-0090,Ravshan Kulob,Olaoluwa Ojetunde,7,,normal,RSSSF
+2025-0090,Ravshan Kulob,Sorbon Ghiyosov,90,1,normal,RSSSF
+2025-0091,Panjsher Balkh,Davlatbek Saydaminov,3,,normal,RSSSF
+2025-0091,Panjsher Balkh,Rustam Qo'chqorov,39,,normal,RSSSF
+2025-0091,Vakhsh Bokhtar,Nuriddin Hamroqulov,25,,normal,RSSSF
+2025-0091,Vakhsh Bokhtar,Ehson Boboyev,57,,normal,RSSSF
+2025-0091,Vakhsh Bokhtar,Dmytro Bilonoh,68,,normal,RSSSF
+2025-0092,Barkchi Hisor,Fredrick Asante,49,,normal,RSSSF
+2025-0092,Barkchi Hisor,Azizbek Daliyev,60,,penalti,RSSSF
+2025-0093,Regar-TadAZ,Shuhrat Elmurodov,13,,normal,RSSSF
+2025-0093,Regar-TadAZ,Kwadwo Frimpong,16,,normal,RSSSF
+2025-0093,Regar-TadAZ,Shervonī Mabatshoyev,42,,penalti,RSSSF
+2025-0093,Regar-TadAZ,Shervonī Mabatshoyev,90,4,normal,RSSSF
+2025-0093,Istaravshan,Sultonbek Fozilov,63,,normal,RSSSF
+2025-0093,Istaravshan,Shahzod Inoyatov,85,,normal,RSSSF
+2025-0094,Eskhata Khujand,Sanjar Rixsiboyev,60,,penalti,RSSSF
+2025-0096,Vakhsh Bokhtar,Dmytro Bilonoh,29,,normal,RSSSF
+2025-0096,Vakhsh Bokhtar,Sunatullo Ismoilov I,83,,normal,RSSSF
+2025-0096,CSKA Pamir Dushanbe,Komroni Mirzoxon,8,,normal,RSSSF
+2025-0097,FK Khujand,Grigoriy Minosyan,73,,normal,RSSSF
+2025-0098,Eskhata Khujand,Asadbek Maxtumov,6,,normal,RSSSF
+2025-0098,Eskhata Khujand,Hojī Abdumanon,79,,normal,RSSSF
+2025-0098,Eskhata Khujand,Hojī Abdumanon,83,,normal,RSSSF
+2025-0099,Istiqlol,Rustam Soirov,55,,normal,RSSSF
+2025-0099,Istiqlol,Alisher Jalilov,74,,normal,RSSSF
+2025-0099,Barkchi Hisor,Fredrick Asante,47,,normal,RSSSF
+2025-0100,Istaravshan,George Attram,30,,normal,RSSSF
+2025-0100,Hosilot Farkhor,Islom Zoirov,15,,normal,RSSSF
+2025-0101,Regar-TadAZ,Kwadwo Frimpong,13,,penalti,RSSSF
+2025-0102,Ravshan Kulob,Salohiddin Irgashev,56,,normal,RSSSF
+2025-0103,Panjsher Balkh,Hasanboy Qahhorov,85,,normal,RSSSF
+2025-0104,Hosilot Farkhor,Faridun Sharipov,30,,normal,RSSSF
+2025-0105,Barkchi Hisor,Étienne Landry Onana,85,,normal,RSSSF
+2025-0106,Regar-TadAZ,Sherzod Mahamadiyev,5,,normal,RSSSF
+2025-0106,Vakhsh Bokhtar,Tohir Taghoyzoda,40,,normal,RSSSF
+2025-0108,FK Khujand,Davronjon Ergashev,54,,normal,RSSSF
+2025-0108,FK Khujand,Jevhen Terzi,86,,normal,RSSSF
+2025-0108,Hosilot Farkhor,Rudolph Ngombé,82,,normal,RSSSF
+2025-0109,Eskhata Khujand,Dilshodjon Karimov,35,,normal,RSSSF
+2025-0110,Istaravshan,Jahongir Safarov,17,,normal,RSSSF
+2025-0110,Istaravshan,To'lqin Ergashev,59,,normal,RSSSF
+2025-0110,CSKA Pamir Dushanbe,Abduxalil Boronov,44,,penalti,RSSSF
+2025-0111,Ravshan Kulob,Miloš Milovanović,61,,normal,RSSSF
+2025-0111,Ravshan Kulob,Chukwuebuka Okoronkwo,83,,normal,RSSSF
+2025-0111,Barkchi Hisor,Fredrick Asante,47,,normal,RSSSF
+2025-0111,Barkchi Hisor,Mehron Madaminov,74,,normal,RSSSF
+2025-0112,Vakhsh Bokhtar,Fathullo Fathulloyev,72,,normal,RSSSF
+2025-0112,Vakhsh Bokhtar,Kostjantyn Černij,77,,normal,RSSSF
+2025-0113,Panjsher Balkh,Ravshan Azizov,60,,normal,RSSSF
+2025-0113,Panjsher Balkh,Abbos Andalibov,83,,normal,RSSSF
+2025-0113,FK Khujand,Igor Vukčević,40,,normal,RSSSF
+2025-0113,FK Khujand,Daler Sharipov,44,,normal,RSSSF
+2025-0115,CSKA Pamir Dushanbe,Anani Kwasi,57,,normal,RSSSF
+2025-0115,CSKA Pamir Dushanbe,Vaysiddin Safarov,68,,normal,RSSSF
+2025-0115,CSKA Pamir Dushanbe,Komron Ibrohimov,77,,normal,RSSSF
+2025-0115,Eskhata Khujand,Diyorbek Shavqiyev,52,,normal,RSSSF
+2025-0115,Eskhata Khujand,Jahongir Akparzoda,90,3,normal,RSSSF
+2025-0115,Eskhata Khujand,Sardorbek Xursandov,90,5,normal,RSSSF
+2025-0116,Istiqlol,Rustam Soirov,22,,normal,RSSSF
+2025-0116,Istiqlol,Siavash Haghnazari,27,,normal,RSSSF
+2025-0116,Istiqlol,Amirbek Jūraboyev,43,,penalti,RSSSF
+2025-0116,Istiqlol,Ehson Panjshanbe,78,,normal,RSSSF
+2025-0116,Istiqlol,Masrur Ghafurov,80,,normal,RSSSF
+2025-0116,Istiqlol,Paul Komolafe,90,4,normal,RSSSF
+2025-0116,Ravshan Kulob,Olaoluwa Ojetunde,11,,normal,RSSSF
+2025-0116,Ravshan Kulob,Sheriddin Boboyev,52,,normal,RSSSF
+2025-0118,Eskhata Khujand,Sanjar Rixsiboyev,69,,normal,RSSSF
+2025-0118,Barkchi Hisor,Dilovar Jamshedzoda,90,5,normal,RSSSF
+2025-0119,Hosilot Farkhor,Joseph Akomadi,57,,normal,RSSSF
+2025-0121,Regar-TadAZ,Shervonī Mabatshoyev,77,,penalti,RSSSF
+2025-0121,Panjsher Balkh,Izzatullo Rūziyev,19,,penalti,RSSSF
+2025-0121,Panjsher Balkh,Rustam Qo'chqorov,42,,normal,RSSSF
+2025-0122,Vakhsh Bokhtar,Benjamin Amponsah,71,,normal,RSSSF
+2025-0122,Vakhsh Bokhtar,Kostjantyn Černij,90,2,normal,RSSSF
+2025-0123,CSKA Pamir Dushanbe,François Enyegue,70,,normal,RSSSF
+2025-0124,FK Khujand,Jahongir Ergashev,3,,normal,RSSSF
+2025-0125,Hulbuk Vose,Alisher Salimov,33,,normal,RSSSF
+2025-0125,Ravshan Kulob,Jamshed Maxsumov,74,,normal,RSSSF
+2025-0127,Panjsher Balkh,Ayissi Mael,11,,normal,RSSSF
+2025-0127,Hosilot Farkhor,Sunday Song,10,,normal,RSSSF
+2025-0128,Hosilot Farkhor,Rudolph Ngombé,36,,normal,RSSSF
+2025-0128,Hosilot Farkhor,Fajziddin Nažmov,71,,normal,RSSSF
+2025-0128,Regar-TadAZ,Nozim Babajanov,12,,normal,RSSSF
+2025-0128,Regar-TadAZ,Ozodbek Panjiyev,39,,normal,RSSSF
+2025-0128,Regar-TadAZ,Kwadwo Frimpong,50,,normal,RSSSF
+2025-0129,Istiqlol,Reza Dehghani,5,,normal,RSSSF
+2025-0129,Istiqlol,Muhammadjon Rahimov,40,,normal,RSSSF
+2025-0129,Istiqlol,Paul Komolafe,51,,normal,RSSSF
+2025-0129,Istiqlol,Paul Komolafe,55,,normal,RSSSF
+2025-0129,Istiqlol,Rustam Soirov,60,,normal,RSSSF
+2025-0129,Istiqlol,Rustam Soirov,73,,normal,RSSSF
+2025-0129,Istiqlol,Rustam Soirov,87,,normal,RSSSF
+2025-0129,Istiqlol,Manuchehr Jalilov,67,,normal,RSSSF
+2025-0129,Istiqlol,Shahrom Sulaymonov,75,,normal,RSSSF
+2025-0130,Hulbuk Vose,Shavqati Hotam,46,,normal,RSSSF
+2025-0130,Istiqlol,Paul Komolafe,4,,normal,RSSSF
+2025-0130,Istiqlol,Paul Komolafe,6,,normal,RSSSF
+2025-0130,Istiqlol,Rustam Soirov,19,,penalti,RSSSF
+2025-0130,Istiqlol,Rustam Soirov,50,,normal,RSSSF
+2025-0130,Istiqlol,Manuchehr Jalilov,27,,penalti,RSSSF
+2025-0131,Vakhsh Bokhtar,Dmytro Bilonoh,35,,penalti,RSSSF
+2025-0131,Istiqlol,Siavash Haghnazari,27,,normal,RSSSF
+2025-0132,Istaravshan,Sultonbek Fozilov,74,,normal,RSSSF
+2025-0132,Istiqlol,Marlen Chobanov,9,,normal,RSSSF
+2025-0132,Istiqlol,Paul Komolafe,18,,normal,RSSSF
+2025-0132,Istiqlol,Masrur Ghafurov,37,,normal,RSSSF
+2025-0132,Istiqlol,Ahtam Nazarov,51,,penalti,RSSSF
+2026-0001,Hosilot Farkhor,Sharafjon Solehov,12,,penalti,RSSSF
+2026-0001,Hosilot Farkhor,Sharafjon Solehov,53,,penalti,RSSSF
+2026-0001,Hosilot Farkhor,Joseph Akomadi,47,,normal,RSSSF
+2026-0004,FK Khujand,Parvizjon Aliyev,70,,normal,RSSSF
+2026-0004,FK Khujand,Parvizjon Aliyev,90,,normal,RSSSF
+2026-0005,Vakhsh Bokhtar,Benjamin Amponsah,81,,normal,RSSSF
+2026-0005,Vakhsh Bokhtar,Kostjantyn Černij,87,,normal,RSSSF
+2026-0006,Parvoz Bobojon Ghafurov,Duah D. Kuiko,32,,normal,RSSSF
+2026-0006,Parvoz Bobojon Ghafurov,Dilovar Sharifzoda,90,3,normal,RSSSF
+2026-0006,Istaravshan,Maradona Safarov,35,,normal,RSSSF
+2026-0006,Istaravshan,Abdulfattoh Xudoydodzoda,60,,normal,RSSSF
+2026-0008,Sardor Tursunzoda,Nekrūz Zokirov,32,,normal,RSSSF
+2026-0008,Sardor Tursunzoda,Asilbek Norboyev,41,,normal,RSSSF
+2026-0008,Sardor Tursunzoda,Ibrohim Zokirov,79,,normal,RSSSF
+2026-0009,Eskhata Khujand,Firdavs Chakalov,64,,normal,RSSSF
+2026-0009,Vakhsh Bokhtar,Serhij Javorśkyj,8,,normal,RSSSF
+2026-0009,Vakhsh Bokhtar,Tohirjon Taghoyzoda,26,,normal,RSSSF
+2026-0010,Istiqlol,Luka Zgurskij,7,,normal,RSSSF
+2026-0011,Ravshan Kulob,Muhammadali Azizboyev,68,,normal,RSSSF
+2026-0011,Ravshan Kulob,Sayidi Kovussho,90,3,normal,RSSSF
+2026-0011,Barkchi Hisor,Mehron Madaminov,30,,normal,RSSSF
+2026-0011,Barkchi Hisor,Azizbek Daliyev,74,,normal,RSSSF
+2026-0011,Barkchi Hisor,Ramin Doobi,84,,normal,RSSSF
+2026-0013,CSKA Pamir Dushanbe,Abduxalil Boronov,43,,penalti,RSSSF
+2026-0014,FK Khujand,Amirbek Fayziyev,47,,contra,RSSSF
+2026-0015,Hosilot Farkhor,Sharafjon Solehov,24,,normal,RSSSF
+2026-0015,Hosilot Farkhor,Joseph Akomadi,35,,normal,RSSSF
+2026-0015,Hosilot Farkhor,Joseph Akomadi,68,,normal,RSSSF
+2026-0015,Sardor Tursunzoda,Asilbek Norboyev,3,,normal,RSSSF
+2026-0015,Sardor Tursunzoda,Nekrūz Zokirov,40,,normal,RSSSF
+2026-0017,Regar-TadAZ,Nozim Bobojonov,51,,normal,RSSSF
+2026-0018,Barkchi Hisor,Fredrick Asante,90,2,normal,RSSSF
+2026-0018,Eskhata Khujand,Abdusamad Samadov,54,,normal,RSSSF
+2026-0018,Eskhata Khujand,Firdavs Chakalov,90,10,normal,RSSSF
+2026-0019,CSKA Pamir Dushanbe,Komroni Mirzoxon,76,,normal,RSSSF
+2026-0019,CSKA Pamir Dushanbe,Islom Isoqjonov,90,1,normal,RSSSF
+2026-0019,Barkchi Hisor,Qamariddin Ghafforzoda,4,,normal,RSSSF
+2026-0020,Regar-TadAZ,Azizbek Haitov,1,,normal,RSSSF
+2026-0021,Ravshan Kulob,Fathullo Olimzoda,19,,normal,RSSSF
+2026-0021,Ravshan Kulob,Fathullo Olimzoda,56,,normal,RSSSF
+2026-0021,Ravshan Kulob,Kabir Salimshoyev,34,,normal,RSSSF
+2026-0021,Eskhata Khujand,Mubinjon Mūminov,71,,normal,RSSSF
+2026-0022,Sardor Tursunzoda,Mirkomil Loqayev,24,,normal,RSSSF
+2026-0022,Sardor Tursunzoda,Shahin Abbasian,37,,normal,RSSSF
+2026-0022,FK Khujand,Komron Tursunov,26,,normal,RSSSF
+2026-0022,FK Khujand,Nikola Eskić,90,8,normal,RSSSF
+2026-0023,Istaravshan,Muhammadiqbol Aminzoda,78,,normal,RSSSF
+2026-0023,Vakhsh Bokhtar,Dmytro Fastov,90,3,normal,RSSSF
+2026-0024,Istiqlol,Masrur Ghafurov,45,,normal,RSSSF
+2026-0024,Istiqlol,Manuchehr Safarov,59,,normal,RSSSF
+2026-0024,Istiqlol,Daler Sharipov,63,,normal,RSSSF
+2026-0025,Ravshan Kulob,Muhammadali Azizboyev,86,,normal,RSSSF
+2026-0026,Barkchi Hisor,Islom Zoirov,90,1,normal,RSSSF
+2026-0026,Barkchi Hisor,Fredrick Asante,90,7,normal,RSSSF
+2026-0026,Istaravshan,Muhammadiqbol Aminzoda,8,,normal,RSSSF
+2026-0028,Vakhsh Bokhtar,Mirkomil Loqayev,27,,contra,RSSSF
+2026-0028,Vakhsh Bokhtar,Nuriddin Hamroqulov,57,,normal,RSSSF
+2026-0028,Vakhsh Bokhtar,Mykyta Tatarkov,63,,normal,RSSSF
+2026-0028,Sardor Tursunzoda,Jafar Ismoilov,90,2,penalti,RSSSF
+2026-0029,Hosilot Farkhor,Salohiddin Irgashev,90,5,normal,RSSSF
+2026-0029,Istiqlol,Muhammadjon Rahimov,23,,normal,RSSSF
+2026-0030,CSKA Pamir Dushanbe,Abduxalil Boronov,9,,normal,RSSSF
+2026-0030,CSKA Pamir Dushanbe,Islom Isoqjonov,49,,normal,RSSSF
+2026-0031,Regar-TadAZ,Daler Imomnazarov,19,,normal,RSSSF
+2026-0031,Regar-TadAZ,Ngollo Abommo,43,,normal,RSSSF
+2026-0031,Regar-TadAZ,Benjamin Amponsah,67,,contra,RSSSF
+2026-0031,Vakhsh Bokhtar,Nuriddin Hamroqulov,29,,normal,RSSSF
+2026-0031,Vakhsh Bokhtar,Siyovush Asrorov,52,,penalti,RSSSF
+2026-0032,Istiqlol,Muhammadjon Rahimov,28,,normal,RSSSF
+2026-0032,Istiqlol,Rustam Soirov,90,2,normal,RSSSF
+2026-0032,FK Khujand,Petar Gigić,59,,normal,RSSSF
+2026-0033,Parvoz Bobojon Ghafurov,Bahodir Abduvaliyev,52,,normal,RSSSF
+2026-0034,Barkchi Hisor,Islom Zoirov,12,,normal,RSSSF
+2026-0035,CSKA Pamir Dushanbe,Islom Isoqjonov,28,,normal,RSSSF
+2026-0036,Eskhata Khujand,Rustamjon Saburov,47,,normal,RSSSF
+2026-0037,Barkchi Hisor,Mehron Madaminov,20,,normal,RSSSF
+2026-0037,Regar-TadAZ,Ngollo Abommo,2,,normal,RSSSF
+2026-0037,Regar-TadAZ,Sherzod Mahamadiyev,63,,normal,RSSSF
+2026-0037,Regar-TadAZ,Amirjon Safarov,78,,normal,RSSSF
+2026-0037,Regar-TadAZ,Nozim Bobojonov,90,3,normal,RSSSF
+2026-0038,Parvoz Bobojon Ghafurov,Daniel Kuiko,83,,normal,RSSSF
+2026-0038,Parvoz Bobojon Ghafurov,Daniel Kuiko,90,2,normal,RSSSF
+2026-0039,Hosilot Farkhor,Salohiddin Irgashev,22,,normal,RSSSF
+2026-0040,Eskhata Khujand,Sanjar Rixsiboyev,21,,normal,RSSSF
+2026-0040,Eskhata Khujand,Samandar Qodirov,51,,normal,RSSSF
+2026-0040,Eskhata Khujand,Samandar Qodirov,59,,normal,RSSSF
+2026-0040,Eskhata Khujand,Haydarsho Xudoydodov,62,,normal,RSSSF
+2026-0040,Sardor Tursunzoda,Bahruman Azimov,35,,normal,RSSSF
+2026-0040,Sardor Tursunzoda,Abubakr Sulaymonov,46,,normal,RSSSF
+2026-0040,Sardor Tursunzoda,Rajabek Xushvaxtov,89,,normal,RSSSF
+2026-0041,CSKA Pamir Dushanbe,Komroni Mirzoxon,40,,normal,RSSSF
+2026-0041,CSKA Pamir Dushanbe,Vaysiddin Safarov,69,,normal,RSSSF
+2026-0041,Istaravshan,Amirbek Fayziyev,54,,normal,RSSSF
+2026-0042,Istiqlol,Rustam Soirov,49,,normal,RSSSF
+2026-0042,Istiqlol,Sodiqjon Qurbonov,90,7,normal,RSSSF
+2026-0043,Regar-TadAZ,Azizbek Haitov,60,,normal,RSSSF
+2026-0043,Regar-TadAZ,Faridun Davlatov,72,,normal,RSSSF
+2026-0043,Eskhata Khujand,Bohirjon Sanginboyev,13,,normal,RSSSF
+2026-0043,Eskhata Khujand,Samandar Qodirov,86,,normal,RSSSF
+2026-0044,Hosilot Farkhor,Salohiddin Irgashev,22,,normal,RSSSF
+2026-0044,Hosilot Farkhor,Rudolph Ngombé,59,,normal,RSSSF
+2026-0045,CSKA Pamir Dushanbe,Abduxalil Boronov,35,,normal,RSSSF
+2026-0045,CSKA Pamir Dushanbe,Abduxalil Boronov,83,,penalti,RSSSF
+2026-0046,Istiqlol,Frane Ikić,18,,normal,RSSSF
+2026-0046,Istiqlol,Frane Ikić,61,,normal,RSSSF
+2026-0047,Ravshan Kulob,Miloš Milovanović,19,,normal,RSSSF
+2026-0047,Ravshan Kulob,Jamshed Maxsumov,44,,penalti,RSSSF
+2026-0047,Ravshan Kulob,Ruslan Xayloyev,49,,normal,RSSSF
+2026-0047,Ravshan Kulob,Ruslan Xayloyev,77,,normal,RSSSF
+2026-0047,Istaravshan,Muhammadiqbol Aminzoda,39,,normal,RSSSF
+2026-0048,Parvoz Bobojon Ghafurov,Bekjon Jo'raboyev,75,,normal,RSSSF
+2026-0048,Vakhsh Bokhtar,Ahtam Nazarov,54,,normal,RSSSF
+2026-0049,FK Khujand,Petar Gigić,17,,normal,RSSSF
+2026-0049,FK Khujand,Petar Gigić,50,,normal,RSSSF
+2026-0049,FK Khujand,Jahongir Ergashev,73,,normal,RSSSF
+2026-0049,FK Khujand,Parvizjon Aliyev,89,,normal,RSSSF
+2026-0049,Ravshan Kulob,Mehrubon Karimov,44,,normal,RSSSF
+2026-0050,CSKA Pamir Dushanbe,François Enyegue,33,,normal,RSSSF
+2026-0050,Regar-TadAZ,Faridun Davlatov,46,,normal,RSSSF
+2026-0050,Regar-TadAZ,Prince Cobblah,46,,contra,RSSSF
+2026-0052,Vakhsh Bokhtar,Nuriddin Hamroqulov,18,,normal,RSSSF
+2026-0052,Vakhsh Bokhtar,Behrūz Xūjayev,90,4,normal,RSSSF
+2026-0052,Hosilot Farkhor,Anani Kwasi,67,,normal,RSSSF
+2026-0052,Hosilot Farkhor,Joseph Akomadi,77,,normal,RSSSF
+2026-0053,Ravshan Kulob,Mehrubon Karimov,4,,normal,RSSSF
+2026-0053,Ravshan Kulob,Miloš Milovanović,55,,normal,RSSSF
+2026-0053,Ravshan Kulob,Muhammadali Azizboyev,90,4,normal,RSSSF
+2026-0053,Sardor Tursunzoda,Xojiakbar Uzoqov,54,,normal,RSSSF
+2026-0054,Parvoz Bobojon Ghafurov,Jevhen Bidenko,81,,normal,RSSSF
+2026-0054,Eskhata Khujand,Samandar Qodirov,46,,normal,RSSSF
+2026-0054,Eskhata Khujand,Hojī Abdumanon,90,4,normal,RSSSF
+2026-0055,Hosilot Farkhor,Rudolph Ngombé,27,,normal,RSSSF
+2026-0055,Hosilot Farkhor,Anani Kwasi,67,,normal,RSSSF
+2026-0055,Barkchi Hisor,Qamariddin Ghafforzoda,90,5,penalti,RSSSF
+2026-0057,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,22,,normal,RSSSF
+2026-0057,Parvoz Bobojon Ghafurov,Tohir Malodūstov,34,,normal,RSSSF
+2026-0057,Parvoz Bobojon Ghafurov,Munir Davlatbekov,83,,normal,RSSSF
+2026-0058,Eskhata Khujand,Jahongir Akparzoda,32,,normal,RSSSF
+2026-0058,Hosilot Farkhor,Sharafjon Solehov,20,,normal,RSSSF
+2026-0058,Hosilot Farkhor,Salohiddin Irgashev,46,,normal,RSSSF
+2026-0058,Hosilot Farkhor,Rudolph Ngombé,55,,normal,RSSSF
+2026-0058,Hosilot Farkhor,Anani Kwasi,73,,normal,RSSSF
+2026-0058,Hosilot Farkhor,Anani Kwasi,78,,normal,RSSSF
+2026-0058,Hosilot Farkhor,Joseph Akomadi,90,2,normal,RSSSF
+2026-0059,Ravshan Kulob,Tony Bikatal,57,,contra,RSSSF
+2026-0059,Ravshan Kulob,Ruslan Xayloyev,90,7,normal,RSSSF
+2026-0060,Barkchi Hisor,Qamariddin Ghafforzoda,47,,normal,RSSSF
+2026-0061,Istaravshan,To'lqin Ergashev,90,1,normal,RSSSF
+2026-0061,Istiqlol,Muhammadjon Rahimov,46,,normal,RSSSF
+2026-0061,Istiqlol,Daler Sharipov,49,,normal,RSSSF
+2026-0062,Regar-TadAZ,Daler Imomnazarov,22,,normal,RSSSF
+2026-0063,Barkchi Hisor,Islom Zoirov,56,,normal,RSSSF
+2026-0063,Barkchi Hisor,Zarif Zarifzoda,90,10,normal,RSSSF
+2026-0064,Istaravshan,Abdujalil Manazarov,84,,normal,RSSSF
+2026-0064,Sardor Tursunzoda,Rasul Fayzov,74,,normal,RSSSF
+2026-0065,CSKA Pamir Dushanbe,Jonibek Sharipov,8,,normal,RSSSF
+2026-0065,CSKA Pamir Dushanbe,João Artur,49,,normal,RSSSF
+2026-0065,Hosilot Farkhor,Rudolph Ngombé,24,,normal,RSSSF
+2026-0065,Hosilot Farkhor,Rudolph Ngombé,65,,normal,RSSSF
+2026-0065,Hosilot Farkhor,Salohiddin Irgashev,63,,penalti,RSSSF
+2026-0066,Istaravshan,Saidsho Bozorov,28,,normal,RSSSF
+2026-0066,Parvoz Bobojon Ghafurov,Amirbek Jum'ayev,59,,normal,RSSSF
+2026-0067,Barkchi Hisor,Mehron Madaminov,6,,normal,RSSSF
+2026-0067,Barkchi Hisor,Bahodur Nazarzoda,85,,normal,RSSSF
+2026-0067,Vakhsh Bokhtar,Sergey Ckanyan,10,,normal,RSSSF
+2026-0067,Vakhsh Bokhtar,Nuriddin Hamroqulov,33,,normal,RSSSF
+2026-0068,FK Khujand,Nikola Eskić,40,,normal,RSSSF
+2026-0069,Istiqlol,Daler Sharipov,14,,normal,RSSSF
+2026-0070,Regar-TadAZ,Amirjon Safarov,90,3,normal,RSSSF
+2026-0071,Barkchi Hisor,Mehron Madaminov,18,,normal,RSSSF
+2026-0071,Ravshan Kulob,Saidxoja Muhammadsharifī,65,,penalti,RSSSF
+2026-0072,Parvoz Bobojon Ghafurov,Duah D. Kuiko,42,,normal,RSSSF
+2026-0072,Parvoz Bobojon Ghafurov,Alinur Niyozbekov,44,,normal,RSSSF
+2026-0072,Sardor Tursunzoda,Sardorbek Isakov,24,,normal,RSSSF
+2026-0072,Sardor Tursunzoda,Abubakr Sulaymonov,55,,normal,RSSSF
+2026-0072,Sardor Tursunzoda,Muhammad Nazriyev,67,,normal,RSSSF
+2026-0072,Sardor Tursunzoda,Muhammad Nazriyev,70,,normal,RSSSF
+2026-0073,FK Khujand,Emmanuel Garuba,85,,normal,RSSSF
+2026-0073,CSKA Pamir Dushanbe,Abduxalil Boronov,12,,penalti,RSSSF
+2026-0074,Vakhsh Bokhtar,Sergey Ckanyan,4,,normal,RSSSF
+2026-0074,Vakhsh Bokhtar,Sergey Ckanyan,79,,normal,RSSSF
+2026-0074,Vakhsh Bokhtar,Kostjantyn Černij,48,,normal,RSSSF
+2026-0074,Vakhsh Bokhtar,Muhammadjon Naskov,90,5,normal,RSSSF
+2026-0074,Eskhata Khujand,Aleksandr Muxin,47,,normal,RSSSF
+2026-0074,Eskhata Khujand,Jahongir Akparzoda,58,,normal,RSSSF
+2026-0075,Regar-TadAZ,Joseph Mbollo,27,,normal,RSSSF
+2026-0076,Hosilot Farkhor,Jean Gatien,10,,normal,RSSSF
+2026-0076,Hosilot Farkhor,Joseph Akomadi,56,,normal,RSSSF
+2026-0076,Hosilot Farkhor,Anani Kwasi,58,,normal,RSSSF
+2026-0076,Hosilot Farkhor,Sheriddin Boboyev,66,,normal,RSSSF
+2026-0076,Hosilot Farkhor,Salohiddin Irgashev,73,,normal,RSSSF
+2026-0076,Istaravshan,Maradona Safarov,29,,normal,RSSSF
+2026-0076,Istaravshan,Maradona Safarov,89,,normal,RSSSF
+2026-0077,Istiqlol,Alisher Jalilov,54,,normal,RSSSF
+2026-0077,Istiqlol,Amirbek Jūraboyev,68,,normal,RSSSF
+2026-0077,Istiqlol,Tabrez Islomov,90,5,normal,RSSSF
+2026-0077,CSKA Pamir Dushanbe,Komron Ibrohimov,45,,normal,RSSSF
+2026-0078,Sardor Tursunzoda,Muhammad Nazriyev,2,,normal,RSSSF
+2026-0078,Sardor Tursunzoda,Osuman Kassim,51,,contra,RSSSF
+2026-0078,Sardor Tursunzoda,Yoqubjon Ahmadov,90,5,normal,RSSSF
+2026-0078,Hosilot Farkhor,Sheriddin Boboyev,13,,normal,RSSSF
+2026-0078,Hosilot Farkhor,Sheriddin Boboyev,47,,normal,RSSSF
+2026-0078,Hosilot Farkhor,Rudolph Ngombé,55,,normal,RSSSF
+2026-0079,Eskhata Khujand,Samandar Qodirov,6,,normal,RSSSF
+2026-0079,Eskhata Khujand,Asadbek Maxtumov,80,,normal,RSSSF
+2026-0079,Barkchi Hisor,Mehron Madaminov,35,,normal,RSSSF
+2026-0079,Barkchi Hisor,Mehron Madaminov,68,,normal,RSSSF
+2026-0080,Istiqlol,Frane Ikić,90,5,normal,RSSSF
+2026-0081,CSKA Pamir Dushanbe,A'zam Aliyev,90,4,normal,RSSSF
+2026-0081,Vakhsh Bokhtar,Nuriddin Hamroqulov,44,,normal,RSSSF
+2026-0082,FK Khujand,Abdujalil Manazarov,10,,contra,RSSSF
+2026-0082,FK Khujand,Muhammadali Azizboyev,50,,normal,RSSSF
+2026-0083,Regar-TadAZ,Joseph Mbollo,43,,normal,RSSSF
+2026-0083,Regar-TadAZ,Tabrez Mirzoaliyev,72,,contra,RSSSF
+2026-0083,Regar-TadAZ,Amirjon Safarov,83,,normal,RSSSF
+2026-0084,Regar-TadAZ,Joseph Mbollo,25,,normal,RSSSF
+2026-0084,Regar-TadAZ,Ozodbek Panjiyev,56,,normal,RSSSF
+2026-0084,Regar-TadAZ,Abdujalil Manazarov,81,,contra,RSSSF
+2026-0084,Istaravshan,Alisher Mirzoyev,83,,normal,RSSSF
+2026-0085,Eskhata Khujand,Sanjar Rixsiboyev,63,,normal,RSSSF
+2026-0085,Ravshan Kulob,Henry Okpala,40,,normal,RSSSF
+2026-0086,Vakhsh Bokhtar,Nuriddin Hamroqulov,22,,normal,RSSSF
+2026-0086,Istaravshan,Asadbek Ziyozoda,61,,penalti,RSSSF
+2026-0087,Istiqlol,Rustam Soirov,69,,normal,RSSSF
+2026-0087,Istiqlol,Rustam Soirov,84,,penalti,RSSSF
+2026-0087,Istiqlol,Ehson Panjshanbe,73,,normal,RSSSF
+2026-0087,Istiqlol,Amirbek Jūraboyev,90,3,normal,RSSSF
+2026-0088,Hosilot Farkhor,Salohiddin Irgashev,64,,normal,RSSSF
+2026-0089,Istiqlol,Ehson Panjshanbe,88,,normal,RSSSF
+2026-0090,CSKA Pamir Dushanbe,Islom Isoqjonov,53,,normal,RSSSF
+2026-0092,Ravshan Kulob,Aliaxiej Firsaŭ,7,,normal,RSSSF
+2026-0092,Ravshan Kulob,Saidxoja Muhammadsharifī,85,,normal,RSSSF
+2026-0092,Parvoz Bobojon Ghafurov,Dilovar Sharifzoda,37,,normal,RSSSF
+2026-0092,Parvoz Bobojon Ghafurov,Duah D. Kuiko,40,,normal,RSSSF
+2026-0092,Parvoz Bobojon Ghafurov,Duah D. Kuiko,55,,normal,RSSSF
+2026-0093,Sardor Tursunzoda,Bahruman Azimov,48,,normal,RSSSF
+2026-0093,Sardor Tursunzoda,Kostjantyn Černij,46,,contra,RSSSF
+2026-0093,Sardor Tursunzoda,Nekrūz Zokirov,90,6,normal,RSSSF
+2026-0093,Vakhsh Bokhtar,Kostjantyn Černij,26,,normal,RSSSF
+2026-0093,Vakhsh Bokhtar,Kostjantyn Černij,36,,normal,RSSSF
+2026-0093,Vakhsh Bokhtar,Parviz Bobonazarov,28,,normal,RSSSF
+2026-0094,Istaravshan,Ebuka Nneji,53,,normal,RSSSF
+2026-0094,Barkchi Hisor,Mehron Madaminov,3,,normal,RSSSF
+2026-0094,Barkchi Hisor,Étienne Landry Onana,46,,normal,RSSSF
+2026-0094,Barkchi Hisor,Abdujalil Manazarov,81,,contra,RSSSF
+2026-0094,Barkchi Hisor,Masrur Qiyomiddinov,90,3,normal,RSSSF
+2026-0095,Ravshan Kulob,Saidxoja Muhammadsharifī,72,,normal,RSSSF
+2026-0095,Ravshan Kulob,Ruslan Xayloyev,78,,normal,RSSSF
+2026-0095,Ravshan Kulob,Sayidi Kovussho,90,3,normal,RSSSF
+2026-0096,FK Khujand,Davronjon Ergashev,82,,normal,RSSSF
+2026-0097,Hosilot Farkhor,Amirbek Jum'ayev,33,,contra,RSSSF
+2026-0097,Hosilot Farkhor,Rudolph Ngombé,70,,normal,RSSSF
+2026-0098,Barkchi Hisor,Mehron Madaminov,36,,penalti,RSSSF
+2026-0098,Barkchi Hisor,Idibek Ya'qubov,54,,normal,RSSSF
+2026-0099,Eskhata Khujand,Sanjar Rixsiboyev,43,,normal,RSSSF
+2026-0099,Eskhata Khujand,Asadbek Maxtumov,46,,normal,RSSSF
+2026-0099,Eskhata Khujand,Asadbek Maxtumov,69,,normal,RSSSF
+2026-0099,Istaravshan,Shahbon Naimov,15,,normal,RSSSF
+2026-0100,Regar-TadAZ,Joseph Mbollo,18,,normal,RSSSF
+2026-0101,FK Khujand,Muhammadali Azizboyev,16,,normal,RSSSF
+2026-0102,Regar-TadAZ,Azizbek Haitov,78,,normal,RSSSF
+2026-0102,Regar-TadAZ,Abdusamad Melikmurodov,90,1,normal,RSSSF
+2026-0103,CSKA Pamir Dushanbe,Olaoluwa Ojetunde,82,,normal,RSSSF
+2026-0104,Ravshan Kulob,Jean Gatten,81,,contra,RSSSF
+2026-0104,Hosilot Farkhor,Salohiddin Irgashev,39,,normal,RSSSF
+2026-0105,Sardor Tursunzoda,Nekrūz Zokirov,26,,normal,RSSSF
+2026-0105,Eskhata Khujand,Sergey Proxorov,24,,normal,RSSSF
+2026-0106,Barkchi Hisor,Abdullo Sharopov,46,,normal,RSSSF
+2026-0107,Vakhsh Bokhtar,Serhij Javorśkyj,66,,normal,RSSSF
+2026-0107,Vakhsh Bokhtar,Danilo Dašić,71,,normal,RSSSF
+2026-0107,Vakhsh Bokhtar,Tohirjon Taghoyzoda,75,,normal,RSSSF
+2026-0107,Parvoz Bobojon Ghafurov,Daniel Kuiko,85,,penalti,RSSSF
+2026-0108,Ravshan Kulob,Oleh Vlasov,67,,normal,RSSSF
+2026-0109,FK Khujand,Emmanuel Garuba,11,,normal,RSSSF
+2026-0109,FK Khujand,Xurshed-Temur Jūrayev,25,,normal,RSSSF
+2026-0109,Sardor Tursunzoda,Muhammad Nazriyev,49,,normal,RSSSF
+2026-0109,Sardor Tursunzoda,Vohidjon Oqbo'tayev,78,,normal,RSSSF
+2026-0111,Vakhsh Bokhtar,Nuriddin Hamroqulov,22,,normal,RSSSF
+2026-0111,Vakhsh Bokhtar,Tohirjon Taghoyzoda,53,,normal,RSSSF
+2026-0111,Vakhsh Bokhtar,Danilo Dašić,77,,normal,RSSSF
+2026-0112,Ravshan Kulob,Henry Okpala,90,3,normal,RSSSF
+2026-0113,Sardor Tursunzoda,Nekrūz Zokirov,83,,normal,RSSSF
+2026-0113,Sardor Tursunzoda,Bahruman Azimov,90,1,normal,RSSSF
+2026-0114,Istiqlol,Daler Sharipov,63,,normal,RSSSF
+2026-0114,Eskhata Khujand,Aleksandr Muxin,43,,normal,RSSSF
+2026-0115,Regar-TadAZ,Amirjon Safarov,90,,normal,RSSSF
+2026-0115,CSKA Pamir Dushanbe,Izzatullo Rūziyev,20,,normal,RSSSF
+2026-0116,Barkchi Hisor,Fredrick Asante,43,,normal,RSSSF
+2026-0116,Hosilot Farkhor,Bortey Acquaye,26,,normal,RSSSF
+2026-0118,Sardor Tursunzoda,Xojiakbar Uzoqov,83,,normal,RSSSF
+2026-0118,Ravshan Kulob,Jamshed Maxsumov,69,,normal,RSSSF
+2026-0119,Eskhata Khujand,Samandar Qodirov,17,,normal,RSSSF
+2026-0119,Parvoz Bobojon Ghafurov,Daniel Kuiko,28,,normal,RSSSF
+2026-0120,Istaravshan,Abdoulaye Doukouré,58,,normal,RSSSF
+2026-0120,Regar-TadAZ,Martin Ako Assomo,90,5,normal,RSSSF
+2026-0121,Istiqlol,Muhammadjon Rahimov,89,,normal,RSSSF
+2026-0122,Eskhata Khujand,Sanjar Rixsiboyev,60,,penalti,RSSSF
+2026-0122,Regar-TadAZ,Baxtiyor Qalandarov,43,,normal,RSSSF
+2026-0123,FK Khujand,Emmanuel Garuba,40,,normal,RSSSF
+2026-0124,CSKA Pamir Dushanbe,Alkassim Mohammed Haruna,24,,normal,RSSSF
+2026-0124,CSKA Pamir Dushanbe,Abduxalil Boronov,56,,normal,RSSSF
+2026-0124,CSKA Pamir Dushanbe,Abduxalil Boronov,84,,normal,RSSSF
+2026-0124,Sardor Tursunzoda,Muhammad Nazriyev,15,,normal,RSSSF
+2026-0125,Istiqlol,Alisher Shukurov,78,,normal,RSSSF
+2026-0126,Ravshan Kulob,Saidxoja Muhammadsharifī,54,,penalti,RSSSF
+2026-0126,Vakhsh Bokhtar,Danilo Dašić,12,,normal,RSSSF
+2026-0126,Vakhsh Bokhtar,Tohirjon Taghoyzoda,17,,normal,RSSSF
+2026-0127,Hosilot Farkhor,Ehson Qurbonov,57,,normal,RSSSF
+2026-0127,Eskhata Khujand,Samandar Qodirov,48,,normal,RSSSF
+2026-0128,Barkchi Hisor,Shahrom Sulaymonov,86,,normal,RSSSF
+2026-0128,Istiqlol,Mehrubon Ghafforzoda,2,,contra,RSSSF
+2026-0128,Istiqlol,Ehson Panjshanbe,20,,normal,RSSSF
+2026-0128,Istiqlol,Daler Sharipov,52,,normal,RSSSF
+2026-0128,Istiqlol,Muhammadjon Rahimov,66,,normal,RSSSF
+2026-0128,Istiqlol,Muhammadjon Rahimov,70,,normal,RSSSF
+2026-0129,Istiqlol,Muhammadjon Rahimov,21,,normal,RSSSF
+2026-0129,Istiqlol,Muhammadjon Rahimov,24,,normal,RSSSF
+2026-0129,Istiqlol,Muhammadjon Rahimov,36,,penalti,RSSSF
+2026-0129,Istiqlol,Muhammadjon Rahimov,47,,normal,RSSSF
+2026-0129,Istiqlol,Muhammadjon Rahimov,57,,normal,RSSSF
+2026-0129,Istiqlol,Muhammadjon Rahimov,64,,normal,RSSSF
+2026-0129,Istiqlol,Muhammadsalmon Shorajabov,32,,normal,RSSSF
+2026-0129,Istiqlol,Mihail Tihonov,69,,normal,RSSSF
+2026-0130,Regar-TadAZ,Amirjon Safarov,4,,normal,RSSSF
+2026-0130,Regar-TadAZ,Joseph Mbollo,48,,normal,RSSSF
+2026-0131,Parvoz Bobojon Ghafurov,Duah Kuiko,56,,penalti,RSSSF
+2026-0131,Parvoz Bobojon Ghafurov,Duah Kuiko,75,,normal,RSSSF
+2026-0131,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,88,,normal,RSSSF
+2026-0131,CSKA Pamir Dushanbe,Amirbek Jumayev,90,,contra,RSSSF
