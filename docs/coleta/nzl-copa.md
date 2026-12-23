@@ -30,6 +30,7 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 - `unzs:1986:78:1`: descartado.
 - `unzs:1987:79:1`: descartado.
 - `unzs:1988:80:1`: descartado.
+- `wikipedia:2014:676`: a Wikipédia dá "Nelson Suburbs", mas a lista de participantes da própria página dá o FC Nelson, e o Ultimate NZ Soccer e a RSSSF dão FC Nelson 0-3 Richmond Athletic (o FC Nelson e o Nelson Suburbs são dois clubes: correção de 23/12/2026).
 - `wikipedia:1965:407`: o primeiro jogo (3-2 para o Nelson Suburbs) foi anulado e jogado de novo (4-2), como diz o Ultimate NZ Soccer ("replayed after Nelson won first game 3-2").
 - `rsssf:nz66:554`: "Technical OB 2-0 University" na eliminatória de Otago é o King Edward Tech. OB (Dunedin Technical) contra o Otago University, como no Ultimate NZ Soccer.
 - `rsssf:nz77:90`: a RSSSF dá "Takapuna"; o Ultimate NZ Soccer dá Tauranga City 1-5 Rotorua City, na eliminatória do Norte.
@@ -103,7 +104,7 @@ Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RS
 - 2001, 1ª fase: Pukekohe 1-1 Dispensary Bar (placar 1-1 da RSSSF; o Ultimate NZ Soccer dá 3-3)
 - 2001, 1ª fase: Woodleigh Cosmos 3-2 Naenae (placar 3-2 da RSSSF; o Ultimate NZ Soccer dá 3-1)
 - 2001, 3ª fase: Greerton Rovers 0-5 Bay Olympic (placar 0-5 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 1-2)
-- 2001, semifinal: Mount Wellington 2-0 Christchurch City AFC (placar 2-0 da RSSSF e da Wikipédia; o Ultimate NZ Soccer dá 3-0)
+- 2001, semifinal: Mount Wellington 2-0 Christchurch City (placar 2-0 da RSSSF e da Wikipédia; o Ultimate NZ Soccer dá 3-0)
 - 2002, 3ª fase: Halswell United 3-1 Christchurch United (placar 3-1 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 2-1)
 - 2003, 4ª fase: Brooklyn Northern United 0-4 Lower Hutt City (placar 0-4 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 4-0)
 - 2004, 2ª fase: Wellington Marist 0-6 Miramar Rangers (placar 0-6 da RSSSF; o Ultimate NZ Soccer dá 2-6)

@@ -27,6 +27,12 @@ def main() -> None:
     carregar_pacotes.carregar(copia, slug)
     copia.commit()
     copia.close()
+    # o carregador não confere: jogo de um clube contra ele mesmo (dois clubes juntados por engano, nzl-copa 23/12/2026)
+    import csv
+    with open(RAIZ / "data" / "coleta" / slug / "pacote" / "partidas.csv", encoding="utf-8") as f:
+        iguais = [r["id"] for r in csv.DictReader(f) if r["mandante"] and r["mandante"] == r["visitante"]]
+    if iguais:
+        print(f"   AVISO: {len(iguais)} jogos com o mandante igual ao visitante: {', '.join(iguais[:20])}")
 
 
 if __name__ == "__main__":

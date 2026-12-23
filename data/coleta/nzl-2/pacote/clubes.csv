@@ -23,7 +23,8 @@ Caversham,Otago,Dunedin,NZL,rsssf:CAVERSHAM (Dunedin):2002|rsssf:Caversham:1970-
 Caversham B,Otago,Dunedin,NZL,unzs:Caversham:1999-2003
 Central United,Auckland,Auckland,NZL,unzs:Central:1989-1992|unzs:Central United:1997-2020
 Central United B,Auckland,Auckland,NZL,unzs:Central United:2001-2003
-Christchurch City AFC,Canterbury,Christchurch,NZL,unzs:Christchurch City:1970-2001
+Christchurch City AFC,Canterbury,Christchurch,NZL,unzs:Christchurch City:1970-1972
+Christchurch City B,Canterbury,Christchurch,NZL,unzs:Christchurch City:2000-2001
 Christchurch High School Old Boys,Canterbury,Christchurch,NZL,unzs:Christchurch HSOB:1999
 Christchurch Rangers,Canterbury,Christchurch,NZL,rsssf:Rangers:1973-1975|unzs:Christchurch Rangers:1970-2007
 Christchurch Technical,Canterbury,Christchurch,NZL,unzs:Christchurch Technical:1970-2006
@@ -165,13 +166,11 @@ Ponsonby,Auckland,Auckland,NZL,unzs:Ponsonby:1970
 Porirua United,Wellington,Porirua,NZL,rsssf:Porirua Utd:1974|unzs:Porirua United:1973-1982
 Porirua Viard United,,,NZL,unzs:Porirua Viard United:1987-1991
 Queens Park (Invercargill),Southland,Invercargill,NZL,unzs:Queens Park:1973-2026
-Queenstown,,,NZL,unzs:Queenstown:2009-2010
-Queenstown Rovers,,,NZL,unzs:Queenstown Rovers:2001-2024
+Queenstown Rovers,,,NZL,unzs:Queenstown:2009-2010|unzs:Queenstown Rovers:2001-2024
 Rangers AFC Blenheim,Marlborough,Blenheim,NZL,rsssf:Rangers AFC Blenheim:2023-2025
 Raumati Hearts,,,NZL,unzs:Raumati Hearts:1993-1999
-Red Sox,,,NZL,unzs:Red Sox:2002-2004
 Red Sox Manawatu,,,NZL,unzs:Red Sox Manawatu:2005-2006
-Red Sox Riverside,,,NZL,unzs:Red Sox Riverside:2000-2001
+Red Sox Riverside,,,NZL,unzs:Red Sox:2002-2004|unzs:Red Sox Riverside:2000-2001
 Riccarton,Canterbury,Christchurch,NZL,unzs:Riccarton:1993-1995
 Richmond,Nelson,Richmond,NZL,rsssf:Richmond:2023-2025
 Richmond Athletic,,,NZL,unzs:Richmond Athletic:2008
@@ -198,8 +197,7 @@ Taradale,,,NZL,unzs:Taradale:2000-2026
 Taranaki United,,,NZL,unzs:Taranaki United:1978-1984
 Tararua United,,,NZL,unzs:Tararua United:1995-1996
 Taupo,,,NZL,unzs:Taupo:2026
-Tauranga City,Bay of Plenty,Tauranga,NZL,unzs:Tauranga City:1993-2023|unzs:Tauranga City United:2004-2016
-Tauranga City United,,,NZL,rsssf:Tauranga City:2000|unzs:Tauranga City United:2000
+Tauranga City,Bay of Plenty,Tauranga,NZL,rsssf:Tauranga City:2000|unzs:Tauranga City:1993-2023|unzs:Tauranga City United:2000-2016
 Tawa,Wellington,Wellington,NZL,unzs:Tawa:1982-2026
 Te Kotahitanga,,,NZL,unzs:Te Kotahitanga:2024-2025
 Team Taranaki,,,NZL,unzs:Team Taranaki:2004-2017
@@ -242,6 +240,6 @@ Western Suburbs B,Wellington,Porirua,NZL,unzs:Western Suburbs:2021
 Whanganui Athletic,Wanganui,Wanganui,NZL,unzs:Wanganui Athletic:2021-2022|unzs:Whanganui Athletic:2024
 Whangarei,,,NZL,unzs:Whangarei:1970-1971
 Whangarei City,,,NZL,unzs:Whangarei:1972-1973|unzs:Whangarei City:1972-1982
+Woolston,Canterbury,Christchurch,NZL,unzs:Woolston WMC:2002|unzs:Woolston Working Mens Club:1973-1998
+Woolston B,Canterbury,Christchurch,NZL,unzs:Woolston Working Mens Club:1999
 Woolston Technical,,,NZL,unzs:Woolston Technical:2007-2011
-Woolston WMC,,,NZL,unzs:Woolston WMC:2002
-Woolston Working Mens Club,,,NZL,unzs:Woolston Working Mens Club:1973-1999

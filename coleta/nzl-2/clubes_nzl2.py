@@ -27,11 +27,12 @@ Decisões:
   nzl-1 e na nzl-copa ("Uni - Mt Wellington"); "Southland Spirit" (2001-2011) = Southland United, que trocou de nome
   em 2001 e voltou a ele depois (RSSSF de 2000: "Renamed Southland Spirit before the start of the 2001 season");
 - "FC Nelson" (Nelson Premiership, RSSSF de 2023-2025) é um clube à parte, não o Nelson Suburbs: a mesma tabela tem os
-  dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"); a nzl-copa os junta;
+  dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"), como na nzl-copa (corrigida em 23/12/2026);
 - "Manawatu" da Central Federation League de 2004 = Manawatu AFC (o clube da liga nacional de 2000-2003, "Manawatu
   AFC (n)" na RSSSF), não a franquia YoungHeart Manawatu (liga de franquias de 2004/05);
-- "Tauranga City" da série de acesso de 2000 (RSSSF) = Tauranga City United, o nome do Ultimate NZ Soccer e da nzl-copa
-  nesse ano;
+- "Tauranga City United" (2000-2017) = Tauranga City, pela regra da nzl-1 (corrigido em 23/12/2026: antes 2000 ficava à
+  parte); Woolston Working Mens Club / WMC = Woolston; Christchurch City de 2000-2001 = o da nzl-1 (no 2º nível, o B);
+  Queenstown = Queenstown Rovers; Red Sox de 1998-2004 = Red Sox Riverside (as regras da nzl-1 e da nzl-copa);
 - o 3º time do Wellington Phoenix (Capital Premier League, 2023-2024; o 2º, "Wellington Phoenix Reserves", joga a
   Central League na nzl-1) é "Wellington Phoenix C", como na RSSSF.
 
@@ -68,8 +69,7 @@ ERROS = {"manukau city": "Manukau City", "gtants braes": "Grants Braes"}
 FIXOS = {"glenfield rov": "Glenfield Rovers", "havelock north": "Havelock North Wanderers",
          "universities": "University of Canterbury", "univ mt wellington": "Mount Wellington",
          "southland spirit": "Southland United", "fc nelson": "FC Nelson", "fc nelson karenni": "FC Nelson Karenni"}
-FIXOS_ANO = {("manawatu", 2004): "Manawatu AFC",
-             ("tauranga city", 2000): "Tauranga City United"}   # a RSSSF de 2000 (série de acesso), como na nzl-copa   # o clube da liga nacional de 2000-2003, não a franquia de 2004/05
+FIXOS_ANO = {("manawatu", 2004): "Manawatu AFC"}   # o clube da liga nacional de 2000-2003, não a franquia de 2004/05
 EXTRA_CLUBES.update({"FC Nelson": ("Nelson", "Nelson"), "FC Nelson Karenni": ("Nelson", "Nelson"),
                      "Rangers AFC Blenheim": ("Blenheim", "Marlborough"), "Tahuna": ("Nelson", "Nelson"),
                      "Richmond": ("Richmond", "Nelson"), "Golden Bay": ("Takaka", "Nelson")})

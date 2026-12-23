@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 57, de 1970 a 2026; 0 sem jogos.
 - **Jogos:** 20670 (20636 com placar); **gols:** 74060; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 246; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 244; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 9 edições; **tabelas publicadas guardadas para conferência:** 2396 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 4acc7d5d.
 - **Observação da competição:** 2º nível da Nova Zelândia, que nunca teve 2ª divisão nacional: as ligas regionais em paralelo, que aqui são os grupos de uma edição por ano: abaixo da National Soccer League (1970-1992) e da fase regional da Superclub (1993-1995), a Northern, a Central e a Southern League; ao lado da liga nacional de verão (1996-1998, 2004-2020), as ligas regionais de inverno; abaixo da liga nacional de inverno (1999-2003), as ligas das federações; de 2021 em diante, as ligas logo abaixo das ligas regionais que são a 1ª fase da National League (NRFL Championship, Capital e Central Federation League ou Central League 2, Canterbury, Football South e Nelson). O campeão da edição é o vencedor do playoff de acesso entre os campeões regionais (1970-1975 e 2000-2002); nos outros anos não houve decisão nacional e a edição fica sem campeão, com o campeão de cada liga no 1º lugar do grupo. Jogos e tabelas do Ultimate NZ Soccer; os playoffs e as tabelas de Canterbury e Nelson (2023-2025), da RSSSF.
@@ -248,10 +248,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1974: campeões regionais: Northern League Eden, Central League Porirua United, Southern League Caversham; o campeão da Southern League saiu de um playoff entre os dois primeiros de cada zona; o último da NSL (Wellington Diamond United) jogou o playoff de acesso e caiu
 - 1975: campeões regionais: Northern League Manurewa, Central League Wellington United, Southern League Christchurch Rangers; o último da NSL (Wellington City) jogou o playoff de acesso e caiu
 - 1976: campeões regionais: Northern League Hamilton AFC, Central League Nelson United, Southern League Dunedin City; sem playoff: os três campeões regionais (Hamilton, Nelson United e Dunedin City) subiram direto para a NSL de 1977, que passou a 12 clubes (RSSSF); sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
-- 1977: campeões regionais: Northern League Courier Rangers, Central League Waterside, Southern League Woolston Working Mens Club; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
+- 1977: campeões regionais: Northern League Courier Rangers, Central League Waterside, Southern League Woolston; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1978: campeões regionais: Northern League Manurewa, Central League Manawatu United, Southern League Dunedin City; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1979: campeões regionais: Northern League Hamilton AFC, Central League Gisborne City, Southern League Christchurch Rangers; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
-- 1980: campeões regionais: Northern League Takapuna, Central League Miramar Rangers, Southern League Woolston Working Mens Club; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
+- 1980: campeões regionais: Northern League Takapuna, Central League Miramar Rangers, Southern League Woolston; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1981: campeões regionais: Northern League East Coast Bays, Central League Napier City Rovers, Southern League Invercargill Thistle; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1982: campeões regionais: Northern League Papatoetoe, Central League Nelson United, Southern League Dunedin Technical; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1983: campeões regionais: Northern League Auckland University, Central League Stop Out, Southern League Christchurch Rangers; houve playoff de acesso, sem os jogos na fonte: a Auckland University subiu; Stop Out e Christchurch Rangers não (RSSSF); 2 pontos por vitória, salvo Southern League Norte, Southern League Sul (3); sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
@@ -271,7 +271,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: campeões regionais: Northern League Mount Wellington, Central League Miramar Rangers, Southern League Dunedin Technical; a liga nacional era de verão (Summer Soccer League, nzl-1); as ligas regionais de inverno, à parte, ficam aqui; a Southern League ganhou a Premier acima das duas zonas da Div One; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1998: campeões regionais: Northern League Metro FC, Central League Western Suburbs, Southern League Dunedin Technical, Mainland Premier League Christchurch United; a liga nacional era de verão (Summer Soccer League, nzl-1); as ligas regionais de inverno, à parte, ficam aqui; os clubes de Christchurch de cima (Christchurch United, Rangers, Halswell) deixaram a Southern League pela Mainland Premier League, do mesmo nível que a Southern League Premier; sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
 - 1999: campeões regionais: Northern League Tauranga City, Central League Island Bay United, Southern League Norte Christchurch Technical B, Southern League Sul Dunedin Technical B, Mainland Premier League Halswell United; a liga nacional voltou ao inverno, em duas ligas (North e South Island Soccer League, nzl-1); aqui, as ligas regionais logo abaixo delas (a Southern League sem a Premier, só as zonas da Div One, ao lado da Mainland); sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
-- 2000: campeões regionais: Northern League Tauranga City United, Capital Premier League Western Suburbs, Central Federation League Manawatu AFC B, Mainland Premier League Halswell United, Football South Premier League Caversham; abaixo da liga nacional, cinco ligas das federações (Northern, Capital e Central Federation Premier, Mainland e Football South, a "South of the South League" da RSSSF); finais de zona e série de acesso entre os três campeões de zona pela RSSSF: o Caversham venceu a série (campeão da edição), mas perdeu o jogo de acesso para o Metro, último da liga nacional, que ficou; o Tauranga City subiu no lugar do Nelson Suburbs, que desistiu (o Caversham recorreu à arbitragem)
+- 2000: campeões regionais: Northern League Tauranga City, Capital Premier League Western Suburbs, Central Federation League Manawatu AFC B, Mainland Premier League Halswell United, Football South Premier League Caversham; abaixo da liga nacional, cinco ligas das federações (Northern, Capital e Central Federation Premier, Mainland e Football South, a "South of the South League" da RSSSF); finais de zona e série de acesso entre os três campeões de zona pela RSSSF: o Caversham venceu a série (campeão da edição), mas perdeu o jogo de acesso para o Metro, último da liga nacional, que ficou; o Tauranga City subiu no lugar do Nelson Suburbs, que desistiu (o Caversham recorreu à arbitragem)
 - 2001: campeões regionais: Northern League North Shore United, Capital Premier League Wellington United, Central Federation League Napier City Rovers B, Mainland Premier League Halswell United, Football South Premier League Caversham; abaixo da liga nacional, as cinco ligas das federações; finais de zona e série de acesso pela RSSSF; o Halswell United (Mainland) desistiu da final da zona Sul e o Caversham foi direto à série; o North Shore United venceu a série e subiu
 - 2002: campeões regionais: Northern League Glenfield Rovers, Capital Premier League Western Suburbs, Central Federation League Napier City Rovers B, Mainland Premier League Ferrymead Bays, Football South Premier League Caversham; abaixo da liga nacional, as cinco ligas das federações; na zona Sul o Caversham foi direto à série (os clubes de Christchurch já estavam na liga nacional pelo Canterbury United, entidade da cidade); o Caversham venceu a série com o último da liga nacional (Waitakere City, que caiu) e subiu
 - 2003: campeões regionais: Northern League Glenfield Rovers, Capital Premier League Lower Hutt City, Central Federation League Manawatu AFC B, Mainland Premier League Nomads United, Football South Premier League Roslyn-Wakari; abaixo da liga nacional, as cinco ligas das federações; não houve acesso: a liga nacional acabou e os clubes dela voltaram às ligas regionais em 2004 (RSSSF); sem campeão: não houve decisão nacional entre os campeões regionais (D-31)
@@ -344,7 +344,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1997 | — | — |
 | 1998 | — | — |
 | 1999 | — | — |
-| 2000 | Caversham | Tauranga City United |
+| 2000 | Caversham | Tauranga City |
 | 2001 | North Shore United | Wellington United |
 | 2002 | Caversham | Western Suburbs |
 | 2003 | — | — |
@@ -416,11 +416,12 @@ Decisões:
   nzl-1 e na nzl-copa ("Uni - Mt Wellington"); "Southland Spirit" (2001-2011) = Southland United, que trocou de nome
   em 2001 e voltou a ele depois (RSSSF de 2000: "Renamed Southland Spirit before the start of the 2001 season");
 - "FC Nelson" (Nelson Premiership, RSSSF de 2023-2025) é um clube à parte, não o Nelson Suburbs: a mesma tabela tem os
-  dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"); a nzl-copa os junta;
+  dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"), como na nzl-copa (corrigida em 23/12/2026);
 - "Manawatu" da Central Federation League de 2004 = Manawatu AFC (o clube da liga nacional de 2000-2003, "Manawatu
   AFC (n)" na RSSSF), não a franquia YoungHeart Manawatu (liga de franquias de 2004/05);
-- "Tauranga City" da série de acesso de 2000 (RSSSF) = Tauranga City United, o nome do Ultimate NZ Soccer e da nzl-copa
-  nesse ano;
+- "Tauranga City United" (2000-2017) = Tauranga City, pela regra da nzl-1 (corrigido em 23/12/2026: antes 2000 ficava à
+  parte); Woolston Working Mens Club / WMC = Woolston; Christchurch City de 2000-2001 = o da nzl-1 (no 2º nível, o B);
+  Queenstown = Queenstown Rovers; Red Sox de 1998-2004 = Red Sox Riverside (as regras da nzl-1 e da nzl-copa);
 - o 3º time do Wellington Phoenix (Capital Premier League, 2023-2024; o 2º, "Wellington Phoenix Reserves", joga a
   Central League na nzl-1) é "Wellington Phoenix C", como na RSSSF.
 

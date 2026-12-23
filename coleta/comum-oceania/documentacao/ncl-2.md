@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1288 (1171 com placar); **gols:** 6499; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 108; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 0 edições; **tabelas publicadas guardadas para conferência:** 267 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 0c2fd677.
 - **Observação da competição:** 2º nível da Nova Caledônia, abaixo da Division d'Honneur / Super Ligue: a Promotion d'Honneur, sempre regional e em paralelo (PH Nord e PH Sud da Grande Terre, ou a PH Grande Terre única em 2013-2015; desde 2012 o Championnat des Îles entre os campeões das PH de Lifou, Maré e Ouvéa), que aqui são os grupos de uma edição por temporada, de 2002 a 2026 (sem 2011, 2012, 2021, 2024 e 2025), com a barragem com a Super Ligue quando houve. Sem campeão (não há decisão entre os grupos): o 1º de cada um está na tabela do grupo. Jogos e tabelas da RSSSF; muitas edições com parte dos jogos ou só os promovidos. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota.
 
 ## 2. Edições, fontes e regras

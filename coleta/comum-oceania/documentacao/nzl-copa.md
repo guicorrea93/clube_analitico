@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
 - **Jogos:** 8360 (8327 com placar); **gols:** 36782; **gols com autor:** 4501 (12%); **cartões:** 0.
-- **Clubes:** 674; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 673; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 97 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** sim; **último commit do pacote:** 88c708c3.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
@@ -137,20 +137,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2008: 131 clubes
 - 2009: 129 clubes
 - 2010: 134 clubes
-- 2011: 119 clubes
-- 2012: 123 clubes
+- 2011: 120 clubes
+- 2012: 124 clubes
 - 2013: 132 clubes
 - 2014: 127 clubes
 - 2015: 125 clubes
 - 2016: 132 clubes
-- 2017: 126 clubes
-- 2018: 136 clubes
-- 2019: 131 clubes
-- 2021: 126 clubes
-- 2022: 129 clubes
-- 2023: 128 clubes
-- 2024: 127 clubes
-- 2025 a 2026: 120 clubes
+- 2017: 127 clubes
+- 2018: 137 clubes
+- 2019: 132 clubes
+- 2021: 127 clubes
+- 2022: 130 clubes
+- 2023: 129 clubes
+- 2024: 128 clubes
+- 2025 a 2026: 121 clubes
 
 **Pontos por vitória:**
 
@@ -534,7 +534,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 44)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 45)
 
 - **wikipedia:1925:491:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1925:571:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
@@ -547,6 +547,7 @@ Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no rel
 - **unzs:1986:78:1:** None
 - **unzs:1987:79:1:** None
 - **unzs:1988:80:1:** None
+- **wikipedia:2014:676:** ({'mandante': 'FC Nelson'}, 'a Wikipédia dá "Nelson Suburbs", mas a lista de participantes da própria página dá o FC Nelson, e o Ultimate NZ Soccer e a RSSSF dão FC Nelson 0-3 Richmond Athletic (o FC Nelson e o Nelson Suburbs são dois clubes: correção de 23/12/2026)')
 - **wikipedia:1965:407:** ({'especial': 'anulado', 'nota': ''}, 'o primeiro jogo (3-2 para o Nelson Suburbs) foi anulado e jogado de novo (4-2), como diz o Ultimate NZ Soccer ("replayed after Nelson won first game 3-2")')
 - **rsssf:nz66:554:** ({'mandante': 'Dunedin Technical', 'visitante': 'Otago University'}, '"Technical OB 2-0 University" na eliminatória de Otago é o King Edward Tech. OB (Dunedin Technical) contra o Otago University, como no Ultimate NZ Soccer')
 - **rsssf:nz77:90:** ({'mandante': 'Tauranga City'}, 'a RSSSF dá "Takapuna"; o Ultimate NZ Soccer dá Tauranga City 1-5 Rotorua City, na eliminatória do Norte')
@@ -640,6 +641,10 @@ Decisões (1923-1964):
   ("[[Central United|Central]]"); "Johnsonville" da RSSSF = North Wellington; "Old Boys" = Invercargill Old Boys;
   "Celtic" dos anos 1960 = Celtic (Christchurch); homônimos de outros países com a região ("Malvern (Canterbury)",
   "Northern United (Northland)", "Western United (Auckland)");
+- correções de 23/12/2026 (ordem do Guilherme): FC Nelson (fusão de 2011) e Nelson Suburbs são dois clubes (jogam entre
+  si; o jogo de 2014 com o FC Nelson está como "Nelson Suburbs" na Wikipédia, erro dela); Christchurch City de 2000-2001
+  = o da nzl-1 (fusão), não o Christchurch City AFC; Queenstown = Queenstown Rovers; o Red Sox de 1998-2004 = Red Sox
+  Riverside (fusão de 1998; o Red Sox Manawatu é de 2005); Woolston WMC (2002-2006) = Woolston, pela regra da nzl-1;
 - times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B).
 
 Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo do link da Wikipédia (desfaz "Northern").

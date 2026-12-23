@@ -33,6 +33,10 @@ Decisões (1923-1964):
   ("[[Central United|Central]]"); "Johnsonville" da RSSSF = North Wellington; "Old Boys" = Invercargill Old Boys;
   "Celtic" dos anos 1960 = Celtic (Christchurch); homônimos de outros países com a região ("Malvern (Canterbury)",
   "Northern United (Northland)", "Western United (Auckland)");
+- correções de 23/12/2026 (ordem do Guilherme): FC Nelson (fusão de 2011) e Nelson Suburbs são dois clubes (jogam entre
+  si; o jogo de 2014 com o FC Nelson está como "Nelson Suburbs" na Wikipédia, erro dela); Christchurch City de 2000-2001
+  = o da nzl-1 (fusão), não o Christchurch City AFC; Queenstown = Queenstown Rovers; o Red Sox de 1998-2004 = Red Sox
+  Riverside (fusão de 1998; o Red Sox Manawatu é de 2005); Woolston WMC (2002-2006) = Woolston, pela regra da nzl-1;
 - times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B).
 
 Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo do link da Wikipédia (desfaz "Northern").
@@ -57,7 +61,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Belmont": ("Auckland", AK), "Blockhouse Bay": ("Auckland", AK), "Bon Accord": ("Auckland", AK),
     "Invercargill Brigadiers": ("Invercargill", SL), "Brooklyn (Wellington)": ("Wellington", WN),
     "University of Canterbury": ("Christchurch", CH), "Cashmere Wanderers": ("Christchurch", CH), "Caversham": ("Dunedin", OT),
-    "Celtic (Auckland)": ("Auckland", AK), "Celtic (Christchurch)": ("Christchurch", CH), "Malvern (Canterbury)": ("", CH), "Northern United (Northland)": ("", NO), "Western United (Auckland)": ("Auckland", AK), "Independiente (Waikato)": ("", WK), "Uni-Mount Bohemian": ("Auckland", AK), "Shamrock (Hawke's Bay)": ("", HB), "Chelsea (Auckland)": ("Auckland", AK), "Christchurch City AFC": ("Christchurch", CH),
+    "Celtic (Auckland)": ("Auckland", AK), "Celtic (Christchurch)": ("Christchurch", CH), "Malvern (Canterbury)": ("", CH), "Northern United (Northland)": ("", NO), "Western United (Auckland)": ("Auckland", AK), "Independiente (Waikato)": ("", WK), "Uni-Mount Bohemian": ("Auckland", AK), "Shamrock (Hawke's Bay)": ("", HB), "Chelsea (Auckland)": ("Auckland", AK), "Christchurch City AFC": ("Christchurch", CH), "FC Nelson": ("Nelson", NE),
     "Christchurch High School Old Boys": ("Christchurch", CH), "Christchurch Rangers": ("Christchurch", CH),
     "Christchurch Technical": ("Christchurch", CH), "Christchurch Technical B": ("Christchurch", CH),
     "Christchurch Thistle": ("Christchurch", CH), "Claudelands Rovers": ("Hamilton", WK), "Cobden": ("Cobden", WE),
@@ -210,6 +214,9 @@ REGRAS_ANO: list[tuple[str, str, int, int]] = [   # (regex sobre a chave, nome, 
     (r"^shamrock (hb|hawke ?s bay)$", "Shamrock (Hawke's Bay)", 1923, 2100),
     (r"^shamrock (chch|christchurch)$", "Shamrock (Christchurch)", 1923, 2100),
     (r"^christchurch city$", "Christchurch City AFC", 1923, 1999),
+    (r"^christchurch city$", "Christchurch City", 2000, 2001),   # a fusão de 2000 (nzl-1), não o clube antigo
+    (r"^queenstown$", "Queenstown Rovers", 1983, 2100),   # Queenstown AFC/Rovers: um clube só (Wikipédia "Queenstown AFC")
+    (r"^red sox$", "Red Sox Riverside", 1998, 2004),   # o "Red Sox" de 1998 em diante é a fusão Red Sox Riverside (RSSSF nz97)
     (r"^central$", "Central United", 1962, 2100),   # o Central United (Auckland) nasceu como "Central" em 1962
     (r"^old boys$", "Invercargill Old Boys", 1965, 2100),   # Ultimate NZ Soccer: sempre contra clubes de Southland
     (r"^johnsonville$", "North Wellington", 1972, 2100),   # RSSSF "Johnsonville" = Ultimate NZ Soccer "North Wellington"
@@ -252,7 +259,6 @@ ERROS = {   # erros de digitação das fontes -> a grafia certa
     # parte 3
     "nz celtic supporters nsu": "NZ Celtic Supporters",   # 2008: o mesmo clube nas 3ª e 4ª fases
     "fc twenty11": "FC Twenty 11", "canterbury universities": "University of Canterbury", "paekakariri": "Paekakariki",
-    "fc nelson": "Nelson Suburbs",   # o Nelson Suburbs com outro nome (2014): a Wikipédia dá Nelson Suburbs no mesmo jogo
 }
 _ABREV = [(r"\bHSOB\b", "High School Old Boys"), (r"\bBHS\b", "Boys High School"), (r"\bCOB\b", "College Old Boys"),
           (r"\bOB\b", "Old Boys"), (r"\bHS\b", "High School"), (r"\bTech\.", "Technical"), (r"\bMt\.?\s", "Mount "),

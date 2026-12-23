@@ -45,13 +45,13 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | 47bf8c84 | não |
 | `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | 823027d5 | não |
 | `nzl-2` Ligas regionais da NZ (2º nível) | 57 (1970–2026; campeão só em 1970-1975 e 2000-2002) | 20.670 | 246 | parte 1 0403fba9; partes 2-4 4acc7d5d | não |
-| `fij-2` 2ª Divisão Fijiana | 26 (1985–2026) | 526 | 18 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
-| `ncl-2` Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 1.288 | 108 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
-| `tah-2` Segunda Divisão Taitiana | 31 (1965–2025/26) | 1.803 | 48 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
-| `van-2` Liga de Port Vila | 17 (2009/10–2025/26) | 1.011 | 20 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
-| `sam-2` Segunda Divisão Samoana | 13 (1984–2023) | 288 | 49 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
-| `asa-2` Segunda Divisão Samoano-Americana | 4 (2012–2015) | 102 | 13 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
-| `tga-2` Segunda Divisão Tonganesa | 6 (2009–2023) | 61 | 35 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `fij-2` 2ª Divisão Fijiana | 26 (1985–2026) | 526 | 18 | 0c2fd677 | não |
+| `ncl-2` Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 1.288 | 108 | 0c2fd677 | não |
+| `tah-2` Segunda Divisão Taitiana | 31 (1965–2025/26) | 1.803 | 48 | 0c2fd677 | não |
+| `van-2` Liga de Port Vila | 17 (2009/10–2025/26) | 1.011 | 20 | 0c2fd677 | não |
+| `sam-2` Segunda Divisão Samoana | 13 (1984–2023) | 288 | 49 | 0c2fd677 | não |
+| `asa-2` Segunda Divisão Samoano-Americana | 4 (2012–2015) | 102 | 13 | 0c2fd677 | não |
+| `tga-2` Segunda Divisão Tonganesa | 6 (2009–2023) | 61 | 35 | 0c2fd677 | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
@@ -116,15 +116,15 @@ Fase 3 (2ªs divisões, `<pais>-2`), na mesma ordem, começada em 22/12, com pes
 |---|---|---|---|---|
 | 1 | Nova Zelândia | ligas regionais e das federações em paralelo, como grupos | `nzl-2` | pronta em 22/12: parte 1 (1970-1992, 0403fba9) e partes 2 a 4 (1993-2026, 4acc7d5d) |
 | 2 | Ilhas Salomão | não há 2ª divisão nacional (liga de Honiara em paralelo à S-League) | — | pulada (aprovado 23/12) |
-| 3 | Fiji | zonas do 2º nível + final nacional (26 edições, 1985-2026) | `fij-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
-| 4 | Nova Caledônia | Promotion d'Honneur (Nord, Sud, Îles; 2002-2026) | `ncl-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
-| 5 | Taiti | 2ª divisão de Tahiti (1965-2025/26) | `tah-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
-| 6 | Vanuatu | 1ª liga de Port Vila como feeder do nacional (2009/10-2025/26) | `van-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 3 | Fiji | zonas do 2º nível + final nacional (26 edições, 1985-2026) | `fij-2` | pronta em 23/12 (multiagente; 0c2fd677) |
+| 4 | Nova Caledônia | Promotion d'Honneur (Nord, Sud, Îles; 2002-2026) | `ncl-2` | pronta em 23/12 (multiagente; 0c2fd677) |
+| 5 | Taiti | 2ª divisão de Tahiti (1965-2025/26) | `tah-2` | pronta em 23/12 (multiagente; 0c2fd677) |
+| 6 | Vanuatu | 1ª liga de Port Vila como feeder do nacional (2009/10-2025/26) | `van-2` | pronta em 23/12 (multiagente; 0c2fd677) |
 | 7 | Papua-Nova Guiné | não há 2ª divisão nacional (NSL/PSL fechada) | — | pulada (aprovado 23/12) |
 | 8 | Ilhas Cook | liga de reservas extinta (só campeões) | — | pulada (aprovado 23/12) |
-| 9 | Samoa | 2º nível de Upolu (13 edições, 1984-2023) | `sam-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
-| 10 | Samoa Americana | Division 2 da FFAS Senior League (2012-2015) | `asa-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
-| 11 | Tonga | 2ª divisão de Tongatapu com acesso (6 edições, 2009-2023) | `tga-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 9 | Samoa | 2º nível de Upolu (13 edições, 1984-2023) | `sam-2` | pronta em 23/12 (multiagente; 0c2fd677) |
+| 10 | Samoa Americana | Division 2 da FFAS Senior League (2012-2015) | `asa-2` | pronta em 23/12 (multiagente; 0c2fd677) |
+| 11 | Tonga | 2ª divisão de Tongatapu com acesso (6 edições, 2009-2023) | `tga-2` | pronta em 23/12 (multiagente; 0c2fd677) |
 | — | Tuvalu | B e C-Division são ligas de times B e C, sem acesso | — | pulada (aprovado 23/12) |
 | — | Kiribati | não há 2º nível com fonte | — | pulada (aprovado 23/12) |
 
@@ -263,6 +263,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    - `asa-2` (Segunda Divisão Samoano-Americana): 4 edições. 102 jogos. 13 clubes;
    - `tga-2` (Segunda Divisão Tonganesa): 6 edições. 61 jogos. 35 clubes;
    - pulados (aprovado 23/12): Ilhas Salomão, Papua-Nova Guiné, Ilhas Cook, Tuvalu e Kiribati. **Fase 3 concluída.**
+35. **Fase 4 parada (23/12, ordem do Guilherme), sem as 3ªs divisões por enquanto;** pesquisas em
+   `coleta/comum-oceania/pesquisa-fase4-2026-12-23.md`. Pontas soltas reanalisadas em
+   `coleta/comum-oceania/pontas-soltas-2026-12-23.md` (16 itens, com prioridade).
+36. **Correção de identidades da Nova Zelândia (23/12, ordem do Guilherme):** FC Nelson separado do Nelson Suburbs na
+   nzl-copa (eram 9 jogos do clube contra ele mesmo; ~29 jogos passam ao FC Nelson; o jogo de 2014 da Wikipédia corrigido
+   em `explicacoes.CORRIGE`); Woolston Working Mens Club / Woolston WMC = Woolston (regra da nzl-1 até 2006; na nzl-2 o de
+   1999 é o Woolston B); Christchurch City de 2000-2001 = o da nzl-1 (na nzl-2, o B), não o Christchurch City AFC;
+   Queenstown = Queenstown Rovers; Red Sox de 1998-2004 = Red Sox Riverside; Tauranga City United de 2000 = Tauranga City.
+   Mudam a nzl-copa e a nzl-2 (a nzl-1 não muda nos jogos); carga OK nas três. O `testar_carga.py` passa a avisar jogo com
+   mandante igual ao visitante. Falta o agente 1 recarregar.
 
 ### Decisões do Guilherme (23/11)
 
@@ -902,6 +912,9 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     RSSSF quando a tabela não fecha com os jogos de dois times ao mesmo tempo;
   - o quadro de honra tem mais de uma tabela na página: vale a 1ª;
   - o "Courier Rangers" (Auckland) e o Christchurch Rangers são dois clubes (corrigido na nzl-1 e na nzl-copa em 22/12).
+  - FC Nelson (fusão de 2011) e Nelson Suburbs jogam entre si; "Woolston Working Mens Club" (nome do Ultimate NZ Soccer)
+    = Woolston; uma regra de clube com fim de ano errado faz o nome cair em clube automático: confira os clubes
+    automáticos novos depois de cada importação.
 - **Fiji, 2ª divisão (`fij-2`, 23/12):**
   - **"Forfeit" na plataforma:** o placar mostrado é o de campo, e a tabela da própria plataforma (copiada pela RSSSF) conta o placar dado. Há placares dados também sem nota nenhuma (2025, Seaqaqa 1-1 Taveuni). Confira sempre a tabela da plataforma.
   - **Pênaltis somados:** a plataforma soma os pênaltis ao placar das finais (2026: "8:9" = 2-2 e 6-7). As finais vêm da RSSSF.

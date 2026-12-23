@@ -382,7 +382,10 @@ Decisões (critério: o mesmo clube com outro nome é um clube só; fusão ou fr
 - o time reserva do Wellington Phoenix ("Wellington Phoenix", "Wellington Phoenix U-20") é "Wellington Phoenix Reserves", e
   o do Auckland FC (2025) é "Auckland FC Reserves" (os times principais jogam a A-League, com o agente da Ásia);
 - Wanderers SC (2013/14 e 2014/15) é o time sub-20 da federação.
-- Tauranga City United (2001-2003) é o Tauranga City (fundado em 1964, Tauranga City United de 2000 a 2017) e Takapuna City
+- Woolston WMC / Woolston Working Mens Club (1969-2006) é o Woolston: o mesmo clube antes e depois do Christchurch
+  City de 2000-2001 (RSSSF nz01: "replaced by founding clubs Christchurch Technical and Woolston WMC"; corrigido em
+  23/12/2026, por ordem do Guilherme);
+- Tauranga City United (2000-2003) é o Tauranga City (fundado em 1964, Tauranga City United de 2000 a 2017) e Takapuna City
   (1981) é o Takapuna (fundado como Takapuna City AFC em 1964): troca só de nome, na mesma cidade (Wikipédia en; decisão D-66 e
   do Guilherme, 09/12/2026; revisão de 03/12, NZL1-001 e NZL1-002).
 

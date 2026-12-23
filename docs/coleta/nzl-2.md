@@ -4,10 +4,10 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 
 ## Resumo
 
-- 57 edições (1970-2026), 20670 jogos, 74060 gols, 246 clubes.
+- 57 edições (1970-2026), 20670 jogos, 74060 gols, 244 clubes.
 - Parte 1 (1970-1992): 23 edições, 6904 jogos, 121 clubes; campeão em 1970, 1971, 1972, 1973, 1974, 1975.
-- Parte 2 (1993-2003): 11 edições, 5123 jogos, 130 clubes; campeão em 2000, 2001, 2002.
-- Parte 3 (2004-2020): 17 edições, 6542 jogos, 91 clubes; campeão em nenhuma.
+- Parte 2 (1993-2003): 11 edições, 5123 jogos, 128 clubes; campeão em 2000, 2001, 2002.
+- Parte 3 (2004-2020): 17 edições, 6542 jogos, 90 clubes; campeão em nenhuma.
 - Parte 4 (2021-2026): 6 edições, 2101 jogos, 103 clubes; campeão em nenhuma.
 - Escopo aprovado pelo Guilherme em 22/12/2026 (docstring de `coleta/nzl-2/importar.py`): as 4 partes.
 
@@ -28,10 +28,10 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 | 1974 | 204 | 609 | Caversham | Wellington United | Northern: Eden / Central: Porirua United / Southern: Caversham | ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 clubes) + playoff de acesso à NSL (4 clubes) |
 | 1975 | 192 | 593 | Wellington United | Wellington City | Northern: Manurewa / Central: Wellington United / Southern: Christchurch Rangers | ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes) |
 | 1976 | 180 | 584 | - | - | Northern: Hamilton AFC / Central: Nelson United / Southern: Dunedin City | ligas regionais (Northern 10, Central 10, Southern 10 clubes) |
-| 1977 | 180 | 535 | - | - | Northern: Courier Rangers / Central: Waterside / Southern: Woolston Working Mens Club | ligas regionais (Northern 10, Central 10, Southern 10 clubes) |
+| 1977 | 180 | 535 | - | - | Northern: Courier Rangers / Central: Waterside / Southern: Woolston | ligas regionais (Northern 10, Central 10, Southern 10 clubes) |
 | 1978 | 90 | 277 | - | - | Northern: Manurewa / Central: Manawatu United / Southern: Dunedin City | ligas regionais (Northern 10, Central 10, Southern 10 clubes) |
 | 1979 | 90 | 283 | - | - | Northern: Hamilton AFC / Central: Gisborne City / Southern: Christchurch Rangers | ligas regionais (Northern 10, Central 10, Southern 10 clubes) |
-| 1980 | 382 | 1239 | - | - | Northern: Takapuna / Central: Miramar Rangers / Southern: Woolston Working Mens Club | ligas regionais (Northern 11, Central 10, Southern Norte 10, Southern Sul 10 clubes) + final da Southern League (ida e volta) |
+| 1980 | 382 | 1239 | - | - | Northern: Takapuna / Central: Miramar Rangers / Southern: Woolston | ligas regionais (Northern 11, Central 10, Southern Norte 10, Southern Sul 10 clubes) + final da Southern League (ida e volta) |
 | 1981 | 446 | 1389 | - | - | Northern: East Coast Bays / Central: Napier City Rovers / Southern: Invercargill Thistle | ligas regionais (Northern 12, Central 12, Southern Norte 10, Southern Sul 10 clubes) + final da Southern League (ida e volta) |
 | 1982 | 488 | 1478 | - | - | Northern: Papatoetoe / Central: Nelson United / Southern: Dunedin Technical | ligas regionais (Northern 12, Central 12, Southern Norte 12, Southern Sul 10 clubes) + final da Southern League (ida e volta) |
 | 1983 | 463 | 1299 | - | - | Northern: Auckland University / Central: Stop Out / Southern: Christchurch Rangers | ligas regionais (Northern 14, Central 12, Southern Norte 10, Southern Sul 10 clubes) + 2ª fase da Northern League (grupos A e B) + final da Southern League (ida e volta) |
@@ -51,7 +51,7 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 | 1997 | 354 | 1279 | - | - | Northern: Mount Wellington / Central: Miramar Rangers / Southern: Dunedin Technical | ligas regionais (Northern 12, Central 12, Southern 10 clubes) |
 | 1998 | 411 | 1672 | - | - | Northern: Metro FC / Central: Western Suburbs / Southern: Dunedin Technical / Mainland: Christchurch United | ligas regionais (Northern 12, Central 12, Southern 7, Mainland 8 clubes) |
 | 1999 | 486 | 1833 | - | - | Northern: Tauranga City / Central: Island Bay United / Southern Norte: Christchurch Technical B / Southern Sul: Dunedin Technical B / Mainland: Halswell United | ligas regionais (Northern 10, Central 12, Southern Norte 10, Southern Sul 10, Mainland 8 clubes) |
-| 2000 | 539 | 2083 | Caversham | Tauranga City United | Northern: Tauranga City United / Capital: Western Suburbs / Central Federation: Manawatu AFC B / Mainland: Halswell United / Football South: Caversham | ligas regionais (Northern 12, Capital 11, Central Federation 10, Mainland 11, Football South 10 clubes) + finais de zona + série de acesso (3 clubes) + jogo com o último da liga nacional |
+| 2000 | 539 | 2083 | Caversham | Tauranga City | Northern: Tauranga City / Capital: Western Suburbs / Central Federation: Manawatu AFC B / Mainland: Halswell United / Football South: Caversham | ligas regionais (Northern 12, Capital 11, Central Federation 10, Mainland 11, Football South 10 clubes) + finais de zona + série de acesso (3 clubes) + jogo com o último da liga nacional |
 | 2001 | 539 | 2046 | North Shore United | Wellington United | Northern: North Shore United / Capital: Wellington United / Central Federation: Napier City Rovers B / Mainland: Halswell United / Football South: Caversham | ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 10 clubes) + finais de zona + série de acesso (3 clubes) |
 | 2002 | 524 | 2064 | Caversham | Western Suburbs | Northern: Glenfield Rovers / Capital: Western Suburbs / Central Federation: Napier City Rovers B / Mainland: Ferrymead Bays / Football South: Caversham | ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + série de acesso (4 clubes) |
 | 2003 | 474 | 1840 | - | - | Northern: Glenfield Rovers / Capital: Lower Hutt City / Central Federation: Manawatu AFC B / Mainland: Nomads United / Football South: Roslyn-Wakari | ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 10, Football South 9 clubes) |
@@ -157,14 +157,14 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 - 1979, Northern League: Whangarei City 18/7/3/8/26/30/16 x jogos 18/7/3/8/26/30/17; Rotorua City 18/3/3/12/14/48/10 x jogos 18/3/3/12/14/48/9
 - 1980, Northern League: Takapuna 20/11/7/2/38/16/31 x jogos 20/11/7/2/38/16/29; Mount Roskill 20/6/6/8/30/29/19 x jogos 20/6/6/8/28/27/18; Metro FC 20/10/5/5/32/21/18 x jogos 20/10/5/5/30/21/25; Papakura City 20/3/5/12/17/39/13 x jogos 20/3/5/12/17/39/11; Whangarei City 20/3/3/14/17/51/11 x jogos 20/3/3/14/17/51/9
 - 1982, Northern League: Eden 22/7/7/8/34/35/22 x jogos 22/7/7/8/34/35/21; Papakura City 22/5/5/12/20/34/14 x jogos 22/5/5/12/20/34/15
-- 1982, Southern League Norte: Woolston Working Mens Club 22/10/6/6/30/25/26 x jogos 22/9/6/7/27/25/24; Western AFC 22/8/8/6/36/31/24 x jogos 22/9/8/5/36/28/26
+- 1982, Southern League Norte: Woolston 22/10/6/6/30/25/26 x jogos 22/9/6/7/27/25/24; Western AFC 22/8/8/6/36/31/24 x jogos 22/9/8/5/36/28/26
 - 1983, Southern League Norte: Cashmere Wanderers 18/10/5/3/28/16/38 x jogos 18/10/5/3/28/16/35; Christchurch United B 18/7/4/7/24/22/22 x jogos 18/7/4/7/24/22/25
 - 1983, Southern League Sul: Green Island 18/5/5/8/40/45/20 x jogos 18/5/5/8/30/45/20
 - 1984, Central League: Seatoun 22/12/1/9/29/34/37 x jogos 22/11/2/9/27/34/35; Petone 22/6/6/10/22/26/24 x jogos 22/6/7/9/22/24/25
 - 1984, Southern League (playoff): Christchurch Rangers 6/5/0/1/18/10/15 x jogos 6/5/0/1/19/10/15; Nomads United 6/3/1/2/10/11/10 x jogos 6/4/0/2/10/9/12; Roslyn-Wakari 6/2/1/3/11/10/7 x jogos 6/2/0/4/9/11/6
 - 1985, Northern League: East Coast Bays 22/10/7/5/37/2/37 x jogos 22/10/7/5/37/26/37
 - 1985, Central League: Wellington City 22/10/7/5/34/24/37 x jogos 22/10/7/5/34/25/37; Wellington Olympic 22/4/7/11/38/47/19 x jogos 22/4/7/11/39/47/19
-- 1986, Southern League Norte: Halswell United 18/14/2/2/41/14/44 x jogos 18/14/2/2/42/14/44; Woolston Working Mens Club 18/6/5/7/26/21/23 x jogos 18/7/5/6/26/22/26; Christchurch Rangers 18/6/4/8/23/23/22 x jogos 18/6/4/8/23/25/22; South Canterbury United 18/7/1/10/27/46/22 x jogos 18/7/1/10/29/46/22; Western AFC 18/4/3/11/23/45/15 x jogos 18/3/3/12/23/45/12
+- 1986, Southern League Norte: Halswell United 18/14/2/2/41/14/44 x jogos 18/14/2/2/42/14/44; Woolston 18/6/5/7/26/21/23 x jogos 18/7/5/6/26/22/26; Christchurch Rangers 18/6/4/8/23/23/22 x jogos 18/6/4/8/23/25/22; South Canterbury United 18/7/1/10/27/46/22 x jogos 18/7/1/10/29/46/22; Western AFC 18/4/3/11/23/45/15 x jogos 18/3/3/12/23/45/12
 - 1987: Northern: 1º da fonte Waikato United x quadro de honra "AFC Waikato"
 - 1987, Northern League: Takapuna 26/12/5/9/53/46/41 x jogos 26/12/6/8/53/45/42; South Auckland Rangers 26/6/8/12/30/42/26 x jogos 26/5/9/12/29/42/24
 - 1988, Southern League: Christchurch United B 18/12/4/2/34/20/40 x jogos 18/13/3/2/33/18/42; Dunedin City 18/12/2/4/45/21/38 x jogos 18/12/2/4/45/20/38; Christchurch Technical 18/9/5/4/33/19/32 x jogos 18/8/6/4/33/21/30; Mosgiel 18/9/3/6/33/28/30 x jogos 18/8/3/7/30/32/27; Christchurch Rangers 18/6/3/9/22/26/21 x jogos 18/7/3/8/23/24/24; Oamaru 18/3/3/12/18/42/12 x jogos 18/3/3/12/21/41/12

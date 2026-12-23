@@ -28,6 +28,10 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
     # finais de ida e volta (1986-1988): o Ultimate NZ Soccer dá o agregado numa linha só; entram os dois jogos da RSSSF e
     # da Wikipédia
     "unzs:1986:78:1": None, "unzs:1987:79:1": None, "unzs:1988:80:1": None,
+    "wikipedia:2014:676": ({"mandante": "FC Nelson"},
+                           "a Wikipédia dá \"Nelson Suburbs\", mas a lista de participantes da própria página dá o FC Nelson, e o "
+                           "Ultimate NZ Soccer e a RSSSF dão FC Nelson 0-3 Richmond Athletic (o FC Nelson e o Nelson Suburbs são "
+                           "dois clubes: correção de 23/12/2026)"),
     # parte 2: jogos da RSSSF e da Wikipédia corrigidos antes de casar com o Ultimate NZ Soccer
     "wikipedia:1965:407": ({"especial": "anulado", "nota": ""},
                            "o primeiro jogo (3-2 para o Nelson Suburbs) foi anulado e jogado de novo (4-2), como diz o Ultimate "

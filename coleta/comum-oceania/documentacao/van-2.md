@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1011 (1002 com placar); **gols:** 3201; **gols com autor:** 107 (3%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 149 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 0c2fd677.
 - **Observação da competição:** 2º nível de Vanuatu, que nunca teve 2ª divisão nacional: a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super League desde 2024/25), que classifica para o campeonato nacional (National Soccer League, VFF Champions League: a van-1), de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF. Campeão o da temporada regular; o Top-4 de 2016 a 2019/20, que dava a vaga na Liga dos Campeões da OFC, é uma fase à parte, fora da tabela. As outras ligas das associações (Luganville e províncias) não têm fonte e ficam de fora; as edições de 1975 a 2009, quando a liga de Port Vila era a 1ª divisão de fato, ficam para depois.
 
 ## 2. Edições, fontes e regras

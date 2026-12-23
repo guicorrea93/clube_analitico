@@ -1255,3 +1255,19 @@ clubes novos -> OK`; `nzl-copa: 98 edições, 8360 jogos, 1 clubes novos -> OK`.
    - Os dois Houmakelikao de 2019.
    - A tabela de 2019, que só traz o saldo e não fecha.
 8. **Próxima competição:** a próxima da fase 3, pelo ranking.
+
+## Correção — identidades de clubes da Nova Zelândia (nzl-copa e nzl-2) — 23/12/2026
+
+Por ordem do Guilherme (análise em `coleta/comum-oceania/pontas-soltas-2026-12-23.md`):
+- **nzl-copa:** FC Nelson separado do Nelson Suburbs (eram 9 jogos do Nelson Suburbs contra ele mesmo; ~29 jogos de 2011 a
+  2026 passam ao FC Nelson, clube novo); Woolston WMC (2002-2006) = Woolston; Christchurch City de 2000-2001 = o
+  Christchurch City da nzl-1 (não o Christchurch City AFC); Queenstown = Queenstown Rovers; Red Sox de 2002-2004 = Red Sox
+  Riverside; Tauranga City United de 2000 = Tauranga City.
+- **nzl-2:** as mesmas regras: 196 jogos passam a "Woolston" e 18 (1999) a "Woolston B"; 42 do Christchurch City AFC a
+  "Christchurch City B"; 33 a "Queenstown Rovers"; 54 a "Red Sox Riverside"; 24 a "Tauranga City" (o vice de 2000 muda).
+- **nzl-1:** só as regras (nenhum jogo muda).
+- Testes de carga: `nzl-1: 55 edições, 7481 jogos -> OK`; `nzl-copa: 98 edições, 8360 jogos, 2 clubes novos -> OK` (o
+  carregador apaga 3 clubes que deixaram de existir: Queenstown, Woolston WMC, Tauranga City United); `nzl-2: 57 edições,
+  20670 jogos -> OK`.
+- **Pedido ao agente 1:** recarregar a nzl-copa e a nzl-2 (e a nzl-1, para os nomes de fonte). O `testar_carga.py` da
+  Oceania agora avisa jogo com mandante igual ao visitante.
