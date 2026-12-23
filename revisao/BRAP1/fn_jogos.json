@@ -1,0 +1,6468 @@
+{
+"bra-ap-1": {
+"1973": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=656E548FB061207C90243F4BA6D76EF6&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "08/07/1973",
+"mandante": "Macapá",
+"placar": "2-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/1973",
+"mandante": "Santana",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/1973",
+"mandante": "Macapá",
+"placar": "-",
+"visitante": "Guarany",
+"nota": "[Dúvida] [Macapá venceu]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/1973",
+"mandante": "Amapá",
+"placar": "-",
+"visitante": "13 de Setembro",
+"nota": "[Dúvida] [Amapá venceu]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/1973",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/07/1973",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Guarany",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/07/1973",
+"mandante": "Santana",
+"placar": "1-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/07/1973",
+"mandante": "Independente",
+"placar": "2-1",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/08/1973",
+"mandante": "Guarany",
+"placar": "3-2",
+"visitante": "Santana",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/08/1973",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/08/1973",
+"mandante": "Trem",
+"placar": "2-0",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/08/1973",
+"mandante": "Macapá",
+"placar": "3-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/08/1973",
+"mandante": "Guarany",
+"placar": "2-5",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/08/1973",
+"mandante": "Guarany",
+"placar": "2-1",
+"visitante": "Independente",
+"nota": "[Tival 04, Carlinhos 25 | Betô 47]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/08/1973",
+"mandante": "Amapá",
+"placar": "4-0",
+"visitante": "São José",
+"nota": "[Mareco 12, Tenasort 22, Orivaldo (2) 67, 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/09/1973",
+"mandante": "Macapá",
+"placar": "4-3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/09/1973",
+"mandante": "13 de Setembro",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/09/1973",
+"mandante": "Guarany",
+"placar": "4-2",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/09/1973",
+"mandante": "Amapá",
+"placar": "2-2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/09/1973",
+"mandante": "Independente",
+"placar": "0-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/09/1973",
+"mandante": "Ypiranga",
+"placar": "3-1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/09/1973",
+"mandante": "Santana",
+"placar": "-",
+"visitante": "Ypiranga",
+"nota": "[Dúvida] [Este jogo terminou empatado]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/09/1973",
+"mandante": "Macapá",
+"placar": "-",
+"visitante": "Independente",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/10/1973",
+"mandante": "Guarany",
+"placar": "3-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/10/1973",
+"mandante": "São José",
+"placar": "5-0",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/10/1973",
+"mandante": "Trem",
+"placar": "1-4",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/10/1973",
+"mandante": "Macapá",
+"placar": "3-0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/11/1973",
+"mandante": "Santana",
+"placar": "3-1",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/11/1973",
+"mandante": "Guarany",
+"placar": "2-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/11/1973",
+"mandante": "Macapá",
+"placar": "5-2",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/11/1973",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/11/1973",
+"mandante": "Ypiranga",
+"placar": "0-3",
+"visitante": "Guarany",
+"nota": "[Eduardo 33 (contra), Assis 68, Sandin 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/11/1973",
+"mandante": "Santana",
+"placar": "5-1",
+"visitante": "Trem",
+"nota": "[Trevesani (3) 52, 75, 76, Sacaca (2) 69, 88 | Davi 65]"
+},
+{
+"fase": "__/__/____ - Datas desconhecidas",
+"data": null,
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "Independente",
+"nota": "[Dúvida] [Ypiranga venceu]"
+},
+{
+"fase": "__/__/____ - Datas desconhecidas",
+"data": null,
+"mandante": "São José",
+"placar": "-",
+"visitante": "Trem",
+"nota": "[Dúvida] [São José venceu]"
+},
+{
+"fase": "__/__/____ - Datas desconhecidas",
+"data": null,
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "São José",
+"nota": "[Dúvida]"
+},
+{
+"fase": "__/__/____ - Datas desconhecidas",
+"data": null,
+"mandante": "Trem",
+"placar": "-",
+"visitante": "Independente",
+"nota": "[Dúvida] [Trem venceu]"
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "25/11/1973",
+"mandante": "Macapá",
+"placar": "3-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "02/12/1973",
+"mandante": "Guarany",
+"placar": "1-2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "09/12/1973",
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "Guarany",
+"nota": ""
+}
+],
+"status": "Finalizado e com pendências"
+},
+"1975": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B26B82E43A9DD4FE7E7180B2D75E6299&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "15/06/1975",
+"mandante": "Amapá",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": "[Norberto]"
+},
+{
+"fase": "1º Turno",
+"data": "15/06/1975",
+"mandante": "Ypiranga",
+"placar": "4-2",
+"visitante": "Guarany",
+"nota": "[Louremir (2)]"
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São José",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "22/06/1975",
+"mandante": "Macapá",
+"placar": "5-3",
+"visitante": "Santana",
+"nota": "[Marco Antônio (3), Barradas | Antonio Trevisani]"
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Independente",
+"placar": "0-1",
+"visitante": "Santana",
+"nota": "[Dúvida]"
+},
+{
+"fase": "__/__/____",
+"data": "06/07/1975",
+"mandante": "Trem",
+"placar": "2-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "13/07/1975",
+"mandante": "Amapá",
+"placar": "2-1",
+"visitante": "Macapá",
+"nota": "[Marambaia 78, Norberto 84 | Barradas 20]"
+},
+{
+"fase": "__/__/____",
+"data": "02/08/1975",
+"mandante": "Trem",
+"placar": "3-2",
+"visitante": "Guarany",
+"nota": "[Aríston 03, Fábio 54, Rodrigues 57 | Zé Marques 21 (contra), Tota 60]"
+},
+{
+"fase": "__/__/____",
+"data": "03/08/1975",
+"mandante": "São José",
+"placar": "2-1",
+"visitante": "Santana",
+"nota": "[Santana 06, Aracildo 60 | Mareco 78p]"
+},
+{
+"fase": "__/__/____",
+"data": "03/08/1975",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Ivanildo 81 | Assis (2) 49, 79]"
+},
+{
+"fase": "__/__/____",
+"data": "09/08/1975",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Amapá",
+"nota": "[Dias 30 (contra)]"
+},
+{
+"fase": "__/__/____",
+"data": "10/08/1975",
+"mandante": "Santana",
+"placar": "3-1",
+"visitante": "Trem",
+"nota": "[Nílton 45, Edílson (2) 59, 90+1 | Fábio 63]"
+},
+{
+"fase": "__/__/____",
+"data": "10/08/1975",
+"mandante": "Macapá",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": "[Nariz 72, Aldo 78]"
+},
+{
+"fase": "__/__/____",
+"data": "17/08/1975",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Antônio 06]"
+},
+{
+"fase": "__/__/____",
+"data": "17/08/1975",
+"mandante": "Guarany",
+"placar": "2-9",
+"visitante": "Amapá",
+"nota": "[Haroldo Pena 14, João 17 | Orivaldo 07, Antúsio (5) 13, 41, 64, 75, 84, Norberto 23, Raul 77 (contra), Piraca 88]"
+},
+{
+"fase": "__/__/____",
+"data": "23/08/1975",
+"mandante": "Ypiranga",
+"placar": "0-3",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "24/08/1975",
+"mandante": "Amapá",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": "[Antúsio]"
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "31/08/1975",
+"mandante": "Guarany",
+"placar": "1-4",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "31/08/1975",
+"mandante": "Macapá",
+"placar": "4-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "09/09/1975",
+"mandante": "São José",
+"placar": "2-2",
+"visitante": "Ypiranga",
+"nota": "[Carlito 20, Zezinho 62 | Bil 01, Antônio 07]"
+},
+{
+"fase": "__/__/____",
+"data": "13/09/1975",
+"mandante": "Guarany",
+"placar": "0-2",
+"visitante": "São José",
+"nota": "[Joca (2) 71, 82]"
+},
+{
+"fase": "__/__/____",
+"data": "14/09/1975",
+"mandante": "Trem",
+"placar": "4-1",
+"visitante": "Independente",
+"nota": "[Mariozinho 21, Julinho 23 (contra), Davi 30, Rodrigues 50 | Sustênio 60]"
+},
+{
+"fase": "__/__/____",
+"data": "14/09/1975",
+"mandante": "Amapá",
+"placar": "2-1",
+"visitante": "Ypiranga",
+"nota": "[Antúsio 46, Zecélio 60 | Assis 78]"
+},
+{
+"fase": "__/__/____",
+"data": "21/09/1975",
+"mandante": "Macapá",
+"placar": "5-0",
+"visitante": "Guarany",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "21/09/1975",
+"mandante": "Amapá",
+"placar": "1-3",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "28/09/1975",
+"mandante": "Guarany",
+"placar": "2-0",
+"visitante": "Santana",
+"nota": "[Ademir Pena (2) 09, 80]"
+},
+{
+"fase": "__/__/____",
+"data": "28/09/1975",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "São José",
+"nota": "[Haroldo Santos 51 | Santana 73]"
+},
+{
+"fase": "2º Turno",
+"data": "05/10/1975",
+"mandante": "Santana",
+"placar": "4-1",
+"visitante": "Trem",
+"nota": "[Dúvida] [4-1 ou 4-4?]"
+},
+{
+"fase": "2º Turno",
+"data": "05/10/1975",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "05/10/1975",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/10/1975",
+"mandante": "Santana",
+"placar": "2-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/10/1975",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/11/1975",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Santana",
+"nota": "[Batista 56 | Socó 85]"
+},
+{
+"fase": "2º Turno",
+"data": "01/11/1975",
+"mandante": "São José",
+"placar": "2-5",
+"visitante": "Ypiranga",
+"nota": "[Santana 20p, Orlando Torres 65 | Bil (3) 25, 35, 62, Tadeu 31p, Eduardo 59]"
+},
+{
+"fase": "2º Turno",
+"data": "09/11/1975",
+"mandante": "São José",
+"placar": "3-6",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "09/11/1975",
+"mandante": "Macapá",
+"placar": "4-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "30/11/1975",
+"mandante": "Macapá",
+"placar": "2-2",
+"visitante": "Amapá",
+"nota": "[Nariz 14p, Bira 78 | Marambaia 10, Antúsio 74]"
+},
+{
+"fase": "Final",
+"data": "07/12/1975",
+"mandante": "Macapá",
+"placar": "0-0",
+"visitante": "Amapá",
+"nota": "[Pen 3-4] [Pênaltis | Macapá : Aldemir França (❌), Haroldo Santos (❌), Nariz (✔), Albano (✔), Aldo (✔) | Amapá : Marambaia (❌), Gonzaga (✔), Baraca (✔), Piraca (✔), Antúsio (✔)]"
+}
+],
+"status": "Finalizado e com pendências"
+},
+"1976": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AAB6BED9F65A8BF4F909F654A70D02CC&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "15/08/1976",
+"mandante": "Amapá",
+"placar": "2-1",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "15/08/1976",
+"mandante": "Santana",
+"placar": "7-2",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "22/08/1976",
+"mandante": "Ypiranga",
+"placar": "9-1",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "22/08/1976",
+"mandante": "São José",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "29/08/1976",
+"mandante": "Macapá",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "29/08/1976",
+"mandante": "13 de Setembro",
+"placar": "2-3",
+"visitante": "Guarany",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "01/09/1976",
+"mandante": "Independente",
+"placar": "1-3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "01/09/1976",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "05/09/1976",
+"mandante": "Santana",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "05/09/1976",
+"mandante": "São José",
+"placar": "0-0",
+"visitante": "Guarany",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "08/09/1976",
+"mandante": "São José",
+"placar": "-",
+"visitante": "Amapá",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno",
+"data": "08/09/1976",
+"mandante": "13 de Setembro",
+"placar": "-",
+"visitante": "Independente",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno",
+"data": "12/09/1976",
+"mandante": "Trem",
+"placar": "-",
+"visitante": "União",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno",
+"data": "12/09/1976",
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "Santana",
+"nota": "[Dúvida]"
+},
+{
+"fase": "2º Turno",
+"data": "03/10/1976",
+"mandante": "Amapá",
+"placar": "0-1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "03/10/1976",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Guarany",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "10/10/1976",
+"mandante": "São José",
+"placar": "1-3",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "13/10/1976",
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "Guarany",
+"nota": "[Dúvida]"
+},
+{
+"fase": "2º Turno",
+"data": "17/10/1976",
+"mandante": "São José",
+"placar": "-",
+"visitante": "Ypiranga",
+"nota": "[Dúvida]"
+},
+{
+"fase": "2º Turno",
+"data": "11/11/1976",
+"mandante": "Amapá",
+"placar": "0-1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "13/11/1976",
+"mandante": "Amapá",
+"placar": "3-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "17/11/1976",
+"mandante": "Macapá",
+"placar": "-",
+"visitante": "Ypiranga",
+"nota": "[Dúvida]"
+},
+{
+"fase": "Fase Final",
+"data": "17/11/1976",
+"mandante": "Amapá",
+"placar": "-",
+"visitante": "Santana",
+"nota": "[Dúvida]"
+},
+{
+"fase": "Fase Final",
+"data": "08/12/1976",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Santana",
+"nota": "[Ypiranga campeão]"
+}
+],
+"status": "Finalizado e com pendências"
+},
+"1985": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DB56186068D7A788CAB63D240217B4B6&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1991": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F6F3D22E07D89B48E7481704C1F98947&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1993": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7822D80009764A01F3CEA8CAC82AF5AA&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1995": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AB317343196761D0473FF317D13C61D8&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1997": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=4C532520F87B18F2EDE946A65670894E&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1999": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C1F3ECAB382D1F7C2ABF52D23E4B49C2&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "25/04/1999",
+"mandante": "Ypiranga",
+"placar": "4-2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "26/04/1999",
+"mandante": "Aliança",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "29/04/1999",
+"mandante": "Independente",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "02/05/1999",
+"mandante": "Santos",
+"placar": "0-2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "03/05/1999",
+"mandante": "Macapá",
+"placar": "2-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/05/1999",
+"mandante": "Santos",
+"placar": "3-3",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/05/1999",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "10/05/1999",
+"mandante": "São Paulo FC",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "13/05/1999",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/05/1999",
+"mandante": "Mazagão",
+"placar": "0-1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "17/05/1999",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "20/05/1999",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - Decisão",
+"data": "23/05/1999",
+"mandante": "São Paulo FC",
+"placar": "0-0",
+"visitante": "Aliança",
+"nota": "[Pen 5-4] [Prorrogacao : 0x0. O São Paulo (?) sagrou-se campeao do 1º Turno.]"
+},
+{
+"fase": "2º Turno",
+"data": "27/05/1999",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "30/05/1999",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "31/05/1999",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "03/06/1999",
+"mandante": "São Paulo FC",
+"placar": "2-2",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "06/06/1999",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "07/06/1999",
+"mandante": "Macapá",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "10/06/1999",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "13/06/1999",
+"mandante": "Aliança",
+"placar": "0-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "14/06/1999",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "17/06/1999",
+"mandante": "Mazagão",
+"placar": "0-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "20/06/1999",
+"mandante": "Aliança",
+"placar": "2-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "21/06/1999",
+"mandante": "Trem",
+"placar": "3-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "24/06/1999",
+"mandante": "Independente",
+"placar": "3-2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "27/06/1999",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "28/06/1999",
+"mandante": "Macapá",
+"placar": "0-7",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/07/1999",
+"mandante": "Mazagão",
+"placar": "-",
+"visitante": "São Paulo FC",
+"nota": "[Cancelado] [Este jogo não foi realizado.]"
+},
+{
+"fase": "2º Turno - Decisão",
+"data": "11/07/1999",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - Decisão",
+"data": "18/07/1999",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[O Ypiranga sagrou-se campeão do 2º Turno.]"
+},
+{
+"fase": "Final",
+"data": "25/07/1999",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "Aliança",
+"nota": "[Dúvida] [2x0, 2x1 ou 2x2 (?)]"
+},
+{
+"fase": "Final",
+"data": "08/08/1999",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Aliança",
+"nota": "[O Ypiranga sagrou-se campeao amapaense]"
+}
+],
+"status": "Finalizado e com pendências"
+},
+"2001": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BFD05133965C28A2FFB33FA98DEEC059&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2003": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1F9B963499FD00414810B70AE7E7F8B9&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2016": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C8187F9E2FE49056AB77FEDE9DCFD8C2&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "06/06/2016",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Lessandro 24 | Balão Marabá 67]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/06/2016",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "São Paulo FC",
+"nota": "[Japonês 59 | Malaquias 51, Tiquel 88]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/06/2016",
+"mandante": "Trem",
+"placar": "3-2",
+"visitante": "Macapá",
+"nota": "[Branco (2) 04p, 74, Frank 71 | Bruno Maranhão (2) 17, 24]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "23/06/2016",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Santana",
+"nota": "[Jean Marabaixo 30, Rafinha 79]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "29/06/2016",
+"mandante": "Macapá",
+"placar": "0-2",
+"visitante": "Santos",
+"nota": "[Fabinho 36p, Jean Marabaixo 82]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/06/2016",
+"mandante": "São Paulo FC",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/07/2016",
+"mandante": "Santana",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "07/07/2016",
+"mandante": "São Paulo FC",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "13/07/2016",
+"mandante": "Trem",
+"placar": "6-0",
+"visitante": "Santana",
+"nota": "[Monga (3) 05, 50, 75, Rodrigo 10, Serafim 27, Almir 40]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "16/07/2016",
+"mandante": "Santana",
+"placar": "0-7",
+"visitante": "São Paulo FC",
+"nota": "[Tikel 03, Sandro 14, Diego (2) 32, 38, Everton (2) 79, 89, Neném 90]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "21/07/2016",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Trem",
+"nota": "[Everton 77 | Lucão (2) 64, 70] [Trem campeão do 1º Turno]"
+},
+{
+"fase": "2º Turno",
+"data": "27/07/2016",
+"mandante": "Santana",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[Bena 45p, Dieguinho 86 | Balão Marabá 88f]"
+},
+{
+"fase": "2º Turno",
+"data": "28/07/2016",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": "[Jean Marabaixo 36]"
+},
+{
+"fase": "2º Turno",
+"data": "30/07/2016",
+"mandante": "Macapá",
+"placar": "4-0",
+"visitante": "Santana",
+"nota": "[Deco (2) 07, 61, Rodrigo Marajó 39, Cristiano Tiririca 52]"
+},
+{
+"fase": "2º Turno",
+"data": "03/08/2016",
+"mandante": "Trem",
+"placar": "2-1",
+"visitante": "São Paulo FC",
+"nota": "[Diego Maclaren 04, Branco 74 | Everton 75]"
+},
+{
+"fase": "2º Turno",
+"data": "10/08/2016",
+"mandante": "São Paulo FC",
+"placar": "2-1",
+"visitante": "Macapá",
+"nota": "[Everton 45, Pedrinho 73 | Bruno Maranhão 64]"
+},
+{
+"fase": "2º Turno",
+"data": "11/08/2016",
+"mandante": "Trem",
+"placar": "0-4",
+"visitante": "Santos",
+"nota": "[Denilson (2) 18, 30, Jean Marabaixo 39, Lessandro 90+2]"
+},
+{
+"fase": "2º Turno",
+"data": "17/08/2016",
+"mandante": "Santana",
+"placar": "0-2",
+"visitante": "Santos",
+"nota": "[Fabinho 29, Armando Maranhão 74]"
+},
+{
+"fase": "2º Turno",
+"data": "18/08/2016",
+"mandante": "Macapá",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[Japonês (2) 46c, 82 | Rodrigo 13]"
+},
+{
+"fase": "2º Turno",
+"data": "19/08/2016",
+"mandante": "São Paulo FC",
+"placar": "8-1",
+"visitante": "Santana",
+"nota": "[Silvinho (2) 03, 44, Eduardo 12, Everton (2) 26, 30, Neném 54, Paulinho Cascavel 75, Tiquel 84p | Léo 45+1]"
+},
+{
+"fase": "2º Turno",
+"data": "22/08/2016",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": "[Bruno 28 | Deco 12]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "01/09/2016",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": "[Santos campeão do 2º Turno]"
+},
+{
+"fase": "Final",
+"data": "08/09/2016",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[Pen 1-3] [Zé Adriano 14 | Rubran 70] [Santos campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2018": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5555CB4FAB8E4D4FC5EC3D7FA748BEEF&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "26/03/2018",
+"mandante": "Santos",
+"placar": "4-1",
+"visitante": "São Paulo FC",
+"nota": "[Tiquel (2) 21, 68, Rodrigão 38, Dedé 70 | Tales 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/2018",
+"mandante": "Macapá",
+"placar": "2-2",
+"visitante": "Ypiranga",
+"nota": "[Marcelo 39, Caeté 61 | Tony Love 43, Luquinha 54]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/2018",
+"mandante": "Ypiranga",
+"placar": "4-0",
+"visitante": "Trem",
+"nota": "[Edinaldo 10p, Galileu 60, Tony Love (2) 63p, 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2018",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Ypiranga",
+"nota": "[Dedé 54, Luciano 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2018",
+"mandante": "São Paulo FC",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2018",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "São Paulo FC",
+"nota": "[Lucão 39 | Marquinhos 52]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2018",
+"mandante": "São Paulo FC",
+"placar": "2-3",
+"visitante": "Ypiranga",
+"nota": "[Markejane 09, Everton 66 | Caça Rato 66, Luquinha 80, Tony Love 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/2018",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Macapá",
+"nota": "[Wando 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2018",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": "[Mateus Ferreira 22 | Tiquel 01, Dedé 74]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2018",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Macapá",
+"nota": "[Tiquel 17]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "09/05/2018",
+"mandante": "Trem",
+"placar": "0-3",
+"visitante": "Ypiranga",
+"nota": "[Caça Rato 23, Cristovam 45+3, Tony Love 51p]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/05/2018",
+"mandante": "Macapá",
+"placar": "0-2",
+"visitante": "Santos",
+"nota": "[Léo Rosa 06, Luciano 84]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "17/05/2018",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "31/05/2018",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": "[Lessandro 11 | Pedrinho 24]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "06/06/2018",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "13/06/2018",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": "[Pen 1-4] [Lessandro 44 | Tony Love 63] [Ypiranga campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2020": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=799F2B1529A6282D2B5CDCA79CEF1B58&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "09/03/2020",
+"mandante": "Santos",
+"placar": "3-1",
+"visitante": "Santana",
+"nota": "[Preto Barcarena 35, Paulo Roberto 38, Denilson 74 | Tinho 03]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2020",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2020",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Guilherme 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2020",
+"mandante": "Santos",
+"placar": "3-2",
+"visitante": "Trem",
+"nota": "[Denilson 02, Júnior Gaúcho 49, Palito 50 | Jeferson 24, Gabriel 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/08/2020",
+"mandante": "Santana",
+"placar": "4-3",
+"visitante": "Ypiranga",
+"nota": "[Willian Afuá (2) 55, 64, Tuloza 68f, Feijão 75 | Wilker 05, Luan 26, Caio 90+2c] [Adiado do dia 19/03 em função do coronavírus]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/08/2020",
+"mandante": "Macapá",
+"placar": "0-3",
+"visitante": "São Paulo",
+"nota": "[Tony Love (2) 17, 66, Gleison 37] [Adiado de 22/03 em função do coronavírus]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/08/2020",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Santana",
+"nota": "[Nenem 32] [Adiado de 22/03 em função do coronavírus]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/08/2020",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "São Paulo",
+"nota": "[Tácio 19] [Adiado de 25/03 em função do coronavírus]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/08/2020",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Macapá",
+"nota": "[Luciano 14] [Adiado de 25/03 em função do coronavírus]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/09/2020",
+"mandante": "São Paulo",
+"placar": "1-1",
+"visitante": "Santana",
+"nota": "[Raimundo 22c | Tuloza 46]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/09/2020",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "Santos",
+"nota": "[Wilker 73, Luan 86 | Aldair 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/09/2020",
+"mandante": "Trem",
+"placar": "3-0",
+"visitante": "Macapá",
+"nota": "[Mocajuba 49, Léo Ribeiro 76, Nenem 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/09/2020",
+"mandante": "São Paulo",
+"placar": "2-2",
+"visitante": "Santos",
+"nota": "[Richard 52, Tales 55 | Dedé 28, Fabinho 66p]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/09/2020",
+"mandante": "Trem",
+"placar": "2-4",
+"visitante": "Ypiranga",
+"nota": "[Balão Marabá (2) 14, 27 | Debu (2) 21, 61, Luan (2) 22, 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/09/2020",
+"mandante": "Santana",
+"placar": "4-0",
+"visitante": "Macapá",
+"nota": "[Paulista 33, Tinho (2) 50, 64c, Tuloza 57p]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "12/09/2020",
+"mandante": "Santos",
+"placar": "2-2",
+"visitante": "Santana",
+"nota": "[Fabinho (2) 04, 37 | Tinho 06, Ozenildo 23]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/09/2020",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "São Paulo",
+"nota": "[David 90+2 | Kaité 69]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/09/2020",
+"mandante": "Santana",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Tinho 55]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/09/2020",
+"mandante": "São Paulo",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Jordan 52 | Luan 69, Wilker 90+4]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "23/09/2020",
+"mandante": "Santana",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Sávio 63 | Luan 16, Wilker 36]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "01/10/2020",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "Santana",
+"nota": "[Wilker 16p, Edenilson 82] [Ypiranga campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2023": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D01664E21DEAE1FAE84C10C351EDBF34&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "10/05/2023",
+"mandante": "Trem",
+"placar": "5-2",
+"visitante": "São Paulo",
+"nota": "[Leandro Cearense 45p, Dudu 47, Sílvio 69, Sousa 75, Wanderson Gotinha 90+2 | Zé (2) 45+5, 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/05/2023",
+"mandante": "Macapá",
+"placar": "2-2",
+"visitante": "Ypiranga",
+"nota": "[Filipe Noturno (2) 50, 54 | Elielson 28, Peterson 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2023",
+"mandante": "Santos",
+"placar": "1-2",
+"visitante": "Independente",
+"nota": "[Danilo 83 | Alexandre Alemão 54, Guly 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/05/2023",
+"mandante": "Santana",
+"placar": "1-3",
+"visitante": "Oratório",
+"nota": "[Adriel 14 | Matheuzinho (2) 57, 68, Matheus Silva 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2023",
+"mandante": "Independente",
+"placar": "3-1",
+"visitante": "Ypiranga",
+"nota": "[Higo Calçoene 23, Joilson Lukaku 36, Augusto Recife 80 | Alex Alemão 61 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/2023",
+"mandante": "Oratório",
+"placar": "2-0",
+"visitante": "Trem",
+"nota": "[Leandro Balotelli 45, Ânderson Banana 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/05/2023",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/05/2023",
+"mandante": "São Paulo",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": "[Gabriel Carvalho 41 | Zé Paulo 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/05/2023",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Gustavo 65 | Lucas Victor 45+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/2023",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Pedro Foguete 02]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/05/2023",
+"mandante": "Independente",
+"placar": "3-0",
+"visitante": "São Paulo",
+"nota": "[Higo Calçoene 06, Joilson Lukaku 07, Daniel Felipe 46]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/05/2023",
+"mandante": "Santana",
+"placar": "3-4",
+"visitante": "Macapá",
+"nota": "[Wagner 12, Marcelo Pano 29, Marcílio 45+3 | Lúcio Júnior 23, Filipe Noturno 57, Ângelo 77, Deyvson 90+3]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/05/2023",
+"mandante": "São Paulo",
+"placar": "0-5",
+"visitante": "Santos",
+"nota": "[Luciano Mota (4) 14, 34, 45+2, 73, Thárcio 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/2023",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "Trem",
+"nota": "[Rafinha 36]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/06/2023",
+"mandante": "Independente",
+"placar": "3-1",
+"visitante": "Oratório",
+"nota": "[Bruno Ernandes (2) 27, 45+2, Vitor Hugo 89 | Matheus 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/06/2023",
+"mandante": "Ypiranga",
+"placar": "5-1",
+"visitante": "Santana",
+"nota": "[Caio Vinicius (3), Matheus 13, Gustavo 14, Alex 45+5 | Raniel 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/06/2023",
+"mandante": "Santos",
+"placar": "4-1",
+"visitante": "Macapá",
+"nota": "[Luciano (2) 03, 20, Diego 62 (contra), Renatinho 89 | Acará 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/06/2023",
+"mandante": "Oratório",
+"placar": "3-0",
+"visitante": "São Paulo",
+"nota": "[Ramonzinho 24, Matheus Dias (2) 57, 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/06/2023",
+"mandante": "Santana",
+"placar": "1-6",
+"visitante": "Independente",
+"nota": "[Raniel 04 | Joilson Lukaku 24, Rafael Augusto 29, Higo Calçoene 32, Fabinho 46, Bruno Ernandes 84, Victor Hugo 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/06/2023",
+"mandante": "Oratório",
+"placar": "0-1",
+"visitante": "Macapá",
+"nota": "[Sanderson 14p]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/06/2023",
+"mandante": "Santos",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Eduardo 56 | Gustavo 14, Kattê 17]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/06/2023",
+"mandante": "Santana",
+"placar": "2-8",
+"visitante": "São Paulo",
+"nota": "[Ryan 27 | Matheuzinho 02, Dennis 19, Gabriel Carvalho (2) 31, 56, Everton (3) 34, 54, 65, Hiago 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/06/2023",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "Independente",
+"nota": "[Acará 50 | Fabinho 33, Wandinho 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/06/2023",
+"mandante": "Trem",
+"placar": "6-0",
+"visitante": "Santana",
+"nota": "[Gerson 21, Silvio 35, Aleílson (3) 39, 68, 77, Erik Mendes 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/06/2023",
+"mandante": "São Paulo",
+"placar": "0-8",
+"visitante": "Ypiranga",
+"nota": "[Emerson Bacas 07, Maurício Leal 16, Caio Vinícius 39, Kattê (2) 41, 62, Gustavo 43, Alex 60, Lucas Caetano 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/06/2023",
+"mandante": "Santos",
+"placar": "2-2",
+"visitante": "Oratório",
+"nota": "[Magno 54f, Marcelinho 71c | Bambelo 51c, Alex Mineiro 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/06/2023",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Edicleber 10 | Gustavo 26, Vinícius Matos 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/07/2023",
+"mandante": "Independente",
+"placar": "1-4",
+"visitante": "Trem",
+"nota": "[Wandinho 73 | Aleilson 11, Neto 19, Gotinha 75, Dudu 88]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "10/07/2023",
+"mandante": "Oratório",
+"placar": "0-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "12/07/2023",
+"mandante": "Ypiranga",
+"placar": "0-2",
+"visitante": "Trem",
+"nota": "[Aleílson (2) 43, 45+1]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "15/07/2023",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "Oratório",
+"nota": "[Daniel Felipe (2) 83, 90+1 | Bambelo 02, Matheus Lopes 48]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/07/2023",
+"mandante": "Trem",
+"placar": "3-1",
+"visitante": "Ypiranga",
+"nota": "[Aleílson 46, Wanderson Gotinha 64, Rubran 83 | Alesson 86]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "27/07/2023",
+"mandante": "Trem",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": "[Dudu 43, Wanderson Gotinha 82]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "03/08/2023",
+"mandante": "Independente",
+"placar": "3-3",
+"visitante": "Trem",
+"nota": "[Rafael Santana 29, Wandinho 32, Guly 50 | Aleílson 17, Silvio 61, Gilmar 90+4]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2026": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1753B1448712272256446534E34806FE&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "07/02/2026",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Macapá",
+"nota": "[Magno 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2026",
+"mandante": "Ypiranga",
+"placar": "0-2",
+"visitante": "Oratório",
+"nota": "[Bambelo 69, Gabriel Marreta 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2026",
+"mandante": "Santos",
+"placar": "1-2",
+"visitante": "São José",
+"nota": "[Marcos 22 | Adriel 25, João Antônio 52]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2026",
+"mandante": "Cristal",
+"placar": "0-3",
+"visitante": "Independente",
+"nota": "[Fabio Linderberg 19, Leandro Pires 64, João Leonardo 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2026",
+"mandante": "Oratório",
+"placar": "3-0",
+"visitante": "Trem",
+"nota": "[Fabinho 45+4f, Thiago Ribeiro 48, Aldair 90+5p]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2026",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "São José",
+"nota": "[Jeremias 20 | Gustavo 90+3]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2026",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "Cristal",
+"nota": "[Felipe Geydson 59, Hyslan 88 | Tony Love 25]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/02/2026",
+"mandante": "São José",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[Adriel 51, Marcus Bastos 66 | Magno Ribeiro 26]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2026",
+"mandante": "Independente",
+"placar": "3-0",
+"visitante": "Oratório",
+"nota": "[Rubran 45+5, Aleilson 49, Daivison 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2026",
+"mandante": "Cristal",
+"placar": "1-2",
+"visitante": "Macapá",
+"nota": "[Tony Love 86 | Juninho 42, Dayveson 45+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/02/2026",
+"mandante": "Ypiranga",
+"placar": "2-3",
+"visitante": "Santos",
+"nota": "[Mateus Lopes 53, Daniel Pereira 79 | Felipe Geydson 42p, Adriel 60, Fafa Hissendjy 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2026",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": "[Perema 02 | Tavinho 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/02/2026",
+"mandante": "São José",
+"placar": "2-1",
+"visitante": "Cristal",
+"nota": "[João Carlos 42, Adriel 70 | Tony Love 36p]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2026",
+"mandante": "Oratório",
+"placar": "1-3",
+"visitante": "Santos",
+"nota": "[Fabinho 75 | Danilo Lorinho 16, Gabriel Vidal 51, Gabriel Santos 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2026",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Alisson Zé 49p]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/03/2026",
+"mandante": "Trem",
+"placar": "3-1",
+"visitante": "Cristal",
+"nota": "[Magno 42, Wanderson Gotinha 45, Zé Lucas 90 | Moisés 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2026",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "Santos",
+"nota": "[Rubran 59, Leandro Pires 61 | Furtado 52 (contra), Gabriel Santos 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2026",
+"mandante": "Oratório",
+"placar": "3-0",
+"visitante": "Macapá",
+"nota": "[Aldair 35, Fabinho 36, Bambelo 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2026",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "São José",
+"nota": "[Willian Fazendinha 04f]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2026",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Pecel 75 | Perema 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/03/2026",
+"mandante": "Macapá",
+"placar": "1-3",
+"visitante": "Independente",
+"nota": "[Jeremias 43 | Leandro Pires 45, Cloves 58, João Leonardo 65c]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2026",
+"mandante": "Cristal",
+"placar": "0-2",
+"visitante": "Ypiranga",
+"nota": "[Alisson Zé 44p, Igor 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2026",
+"mandante": "São José",
+"placar": "1-2",
+"visitante": "Oratório",
+"nota": "[João Antônio 49 | Aldair 46, Jonathan Chula 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2026",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": "[João Leonardo 19 | Igor 05]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2026",
+"mandante": "Oratório",
+"placar": "4-1",
+"visitante": "Cristal",
+"nota": "[Jonathan Chula (4) 08, 22, 49, 68p | Moisés 58p]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2026",
+"mandante": "Santos",
+"placar": "5-0",
+"visitante": "Macapá",
+"nota": "[Hyslan 04, Pecel 30, Danilo Lorinho 45+1, Douglas 60, Judá 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2026",
+"mandante": "Trem",
+"placar": "5-0",
+"visitante": "Ypiranga",
+"nota": "[Magno (2) 33, 43, Wanderson Gotinha (2) 45+2, 53, Luquinha 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2026",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "São José",
+"nota": "[Aleílson 88 | Willian Fazendinha 38p, Fabio Linderberg 85 (contra)] [Jogo concluído em 17/03/2026 15:30 [-3]]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "20/03/2026",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "São José",
+"nota": "[Wandinho 10, Aleílson 83 | Willian Fazendinha (2) 65p, 72]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "21/03/2026",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Pecel 23 | Aldair 20]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/03/2026",
+"mandante": "São José",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": "[Maicon Paraíba 21, Samuel Silva 90+4 | João Leonardo 82, Leandro Pires 90+1]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "24/03/2026",
+"mandante": "Oratório",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": "[Juniel 10 | Adriel (2) 49, 64p]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "28/03/2026",
+"mandante": "São José",
+"placar": "0-4",
+"visitante": "Santos",
+"nota": "[Adriel (2) 08, 69, Danilo 67, Felipe 88]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2002": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=188B48CA73352F7FB8972A33AAF5AA2E&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/03/2002",
+"mandante": "Mazagão",
+"placar": "1-0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/03/2002",
+"mandante": "Santos",
+"placar": "1-3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "14/03/2002",
+"mandante": "Independente",
+"placar": "8-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/03/2002",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/03/2002",
+"mandante": "São Paulo FC",
+"placar": "2-2",
+"visitante": "Cristal",
+"nota": "[Pen 0-3]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "23/03/2002",
+"mandante": "Mazagão",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "23/03/2002",
+"mandante": "Aliança",
+"placar": "0-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/03/2002",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "Ypiranga",
+"nota": "[Pen 1-2]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/03/2002",
+"mandante": "Amapá",
+"placar": "0-3",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/03/2002",
+"mandante": "Mazagão",
+"placar": "2-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/03/2002",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[Pen 3-1]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "31/03/2002",
+"mandante": "São José",
+"placar": "0-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/04/2002",
+"mandante": "São Paulo FC",
+"placar": "3-1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "07/04/2002",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/04/2002",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "14/04/2002",
+"mandante": "São José",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": "[Pen 2-4]"
+},
+{
+"fase": "1º Turno - Repescagem",
+"data": "18/04/2002",
+"mandante": "Santos",
+"placar": "2-2",
+"visitante": "São Paulo FC",
+"nota": "[Pro 1-0]"
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "20/04/2002",
+"mandante": "Mazagão",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "21/04/2002",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "28/04/2002",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "Mazagão",
+"nota": "[Pro 1-0] [Deir (2), Clésio | Jaime, Da Silva] [Ypiranga conquisou o 1º Turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "01/05/2002",
+"mandante": "São Paulo FC",
+"placar": "2-4",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/05/2002",
+"mandante": "Mazagão",
+"placar": "3-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/05/2002",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Aliança",
+"nota": "[Pen 2-4]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "05/05/2002",
+"mandante": "São José",
+"placar": "0-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/05/2002",
+"mandante": "Ypiranga",
+"placar": "5-2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "09/05/2002",
+"mandante": "Cristal",
+"placar": "0-0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "12/05/2002",
+"mandante": "Amapá",
+"placar": "0-6",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2002",
+"mandante": "Santos",
+"placar": "1-6",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "18/05/2002",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "São Paulo FC",
+"nota": "[Pen 5-3]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "19/05/2002",
+"mandante": "Independente",
+"placar": "2-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "19/05/2002",
+"mandante": "Cristal",
+"placar": "1-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "23/05/2002",
+"mandante": "São José",
+"placar": "3-0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "26/05/2002",
+"mandante": "Santos",
+"placar": "0-WO",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "26/05/2002",
+"mandante": "Ypiranga",
+"placar": "0-2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "30/05/2002",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "02/06/2002",
+"mandante": "São Paulo FC",
+"placar": "2-2",
+"visitante": "Mazagão",
+"nota": "[Pen 3-2]"
+},
+{
+"fase": "2º Turno - Repescagem",
+"data": "06/06/2002",
+"mandante": "São Paulo FC",
+"placar": "0-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "08/06/2002",
+"mandante": "São José",
+"placar": "3-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "09/06/2002",
+"mandante": "Independente",
+"placar": "4-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "16/06/2002",
+"mandante": "Independente",
+"placar": "4-1",
+"visitante": "São José",
+"nota": "[Kléverton, Mateus, Fábio Carvalho 3ª, Bago | Max] [Independente conquistou o 2º Turno]"
+},
+{
+"fase": "Final",
+"data": "20/06/2002",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": "[Dodô] [1-0 ou 2-0?]"
+},
+{
+"fase": "Final",
+"data": "23/06/2002",
+"mandante": "Independente",
+"placar": "2-1",
+"visitante": "Ypiranga",
+"nota": "[Chumbinho, Cristian | Marclésio]"
+},
+{
+"fase": "Final",
+"data": "29/06/2002",
+"mandante": "Ypiranga",
+"placar": "5-2",
+"visitante": "Independente",
+"nota": "[Dodô (2), Demir, Marclésio (2) | Chumbinho, Cristian] [Ypiranga campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2004": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C921639799BD7DB51DDFFAF794A13FE5&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2005": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AFC80A1C3758B5F1052DD6AECE1DF183&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "04/06/2005",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/06/2005",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/06/2005",
+"mandante": "Trem",
+"placar": "4-3",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/06/2005",
+"mandante": "São José",
+"placar": "3-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/06/2005",
+"mandante": "Cristal",
+"placar": "0-2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "13/06/2005",
+"mandante": "Ypiranga",
+"placar": "5-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/06/2005",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/06/2005",
+"mandante": "Cristal",
+"placar": "1-4",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "18/06/2005",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "20/06/2005",
+"mandante": "Amapá",
+"placar": "1-3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "23/06/2005",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "23/06/2005",
+"mandante": "São José",
+"placar": "5-2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "27/06/2005",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "27/06/2005",
+"mandante": "Cristal",
+"placar": "1-1",
+"visitante": "São José",
+"nota": "[São José campeão do 1º turno]"
+},
+{
+"fase": "1º Turno",
+"data": "30/06/2005",
+"mandante": "Trem",
+"placar": "-",
+"visitante": "Amapá",
+"nota": ""
+}
+],
+"status": "Finalizado e com pendências"
+},
+"2008": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C026FEDF47D6A3F156CA5D2A136597CA&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "23/03/2008",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2008",
+"mandante": "Cristal",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2008",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/2008",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/03/2008",
+"mandante": "Macapá",
+"placar": "0-6",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2008",
+"mandante": "São Paulo FC",
+"placar": "3-3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2008",
+"mandante": "Cristal",
+"placar": "2-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/2008",
+"mandante": "Mazagão",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/2008",
+"mandante": "São José",
+"placar": "4-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2008",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2008",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2008",
+"mandante": "Amapá",
+"placar": "0-3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/2008",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2008",
+"mandante": "Macapá",
+"placar": "0-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/2008",
+"mandante": "Mazagão",
+"placar": "3-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/04/2008",
+"mandante": "Independente",
+"placar": "2-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2008",
+"mandante": "São José",
+"placar": "1-0",
+"visitante": "Cristal",
+"nota": "[Marcelo Pitbull 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2008",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2008",
+"mandante": "Santos",
+"placar": "2-3",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2008",
+"mandante": "Amapá",
+"placar": "2-2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2008",
+"mandante": "Mazagão",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2008",
+"mandante": "Independente",
+"placar": "0-2",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/2008",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": "[Cancelado]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2008",
+"mandante": "Cristal",
+"placar": "2-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2008",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[Cancelado]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2008",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/2008",
+"mandante": "Amapá",
+"placar": "3-2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/05/2008",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/2008",
+"mandante": "Cristal",
+"placar": "4-2",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/05/2008",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/05/2008",
+"mandante": "Santos",
+"placar": "3-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/2008",
+"mandante": "Mazagão",
+"placar": "0-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/06/2008",
+"mandante": "Trem",
+"placar": "2-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/06/2008",
+"mandante": "Macapá",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/2008",
+"mandante": "Cristal",
+"placar": "0-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/06/2008",
+"mandante": "São José",
+"placar": "4-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/06/2008",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/06/2008",
+"mandante": "São Paulo FC",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/06/2008",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/06/2008",
+"mandante": "Santos",
+"placar": "2-7",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/06/2008",
+"mandante": "São José",
+"placar": "2-2",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/06/2008",
+"mandante": "Macapá",
+"placar": "5-2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/06/2008",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/06/2008",
+"mandante": "Ypiranga",
+"placar": "3-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/06/2008",
+"mandante": "Macapá",
+"placar": "2-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/06/2008",
+"mandante": "Trem",
+"placar": "2-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/06/2008",
+"mandante": "Mazagão",
+"placar": "3-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "30/06/2008",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Cristal",
+"nota": "[Rô 74]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "01/07/2008",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Mazagão",
+"nota": "[Emerson Bala 35 | Joabs 87]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "12/07/2008",
+"mandante": "Cristal",
+"placar": "0-0",
+"visitante": "São José",
+"nota": "[Pen 4-2] [Cristal campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2014": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F65867ACECA0FC6FDDD4A56BBC7960EA&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/03/2014",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": "[Éverton 25p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/04/2014",
+"mandante": "Santana",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/04/2014",
+"mandante": "São Paulo FC",
+"placar": "0-1",
+"visitante": "Macapá",
+"nota": "[Armando 64]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/04/2014",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Santana",
+"nota": "[Fabinho 23 | Danilo Peixe 28]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/04/2014",
+"mandante": "Santana",
+"placar": "1-2",
+"visitante": "São Paulo FC",
+"nota": "[Batata 68 | Marba Junior 10, Wallace 25]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/04/2014",
+"mandante": "Macapá",
+"placar": "0-3",
+"visitante": "Santos",
+"nota": "[Fabinho 54, Vasques 84, Maycon Gaúcho 90+1]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "26/04/2014",
+"mandante": "Santos",
+"placar": "3-1",
+"visitante": "Macapá",
+"nota": "[Éverton 55, Vasques 75, Fabinho 88 | Fábricio 79] [Santos campeão do 1º Turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "29/04/2014",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": "[Luciano 57 | Éverton 26, Fabinho 75]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "01/05/2014",
+"mandante": "Macapá",
+"placar": "2-0",
+"visitante": "Santana",
+"nota": "[Fábricio 55, Paulinho McLaren 65]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "03/05/2014",
+"mandante": "Santana",
+"placar": "0-1",
+"visitante": "Santos",
+"nota": "[Diego 07f]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "06/05/2014",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "São Paulo FC",
+"nota": "[Elivan 32 | Fausto Júnior (2) 04, 41]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/05/2014",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Macapá",
+"nota": "[Éverton 90]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/05/2014",
+"mandante": "São Paulo FC",
+"placar": "2-1",
+"visitante": "Santana",
+"nota": "[Rafinha 36, Romarinho 90+1p | Batata 34]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "17/05/2014",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": "[Hector 30, Maycon Gaúcho 82] [Santos conquistou o 2º turno e o campeonato amapaense]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2015": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8E4D4D131701E67C50C34E335B1489ED&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "04/07/2015",
+"mandante": "Santos",
+"placar": "6-0",
+"visitante": "Oratório",
+"nota": "[Cabralzinho (2) 10, 60, Beto Acosta 52, Leto 66, Diego Índio 79, Rai 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/07/2015",
+"mandante": "São José",
+"placar": "1-2",
+"visitante": "Santana",
+"nota": "[Bruno 50 | Léo 53, Hélio 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/07/2015",
+"mandante": "Trem",
+"placar": "0-2",
+"visitante": "São Paulo FC",
+"nota": "[Klebson Bragança (2) 57, 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/07/2015",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Rafinha 19 | Adriano Miranda 14, Ney Carioca 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/07/2015",
+"mandante": "São José",
+"placar": "3-2",
+"visitante": "Macapá",
+"nota": "[Darlan 16f, Frank 34, Edkleber 47 | Fabrício 19, Deco 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/07/2015",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Santana",
+"nota": "[Tonhão 76c]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/07/2015",
+"mandante": "Independente",
+"placar": "1-0",
+"visitante": "Oratório",
+"nota": "[Mico 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/07/2015",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "São José",
+"nota": "[Kleberson 18 | Renan 45+2, Fábio 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/2015",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/07/2015",
+"mandante": "Oratório",
+"placar": "1-1",
+"visitante": "Santana",
+"nota": "[Wallace 87 | Hélio 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/07/2015",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Macapá",
+"nota": "[Dudu 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/07/2015",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Oratório",
+"nota": "[Paulinho McLaren 36]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/07/2015",
+"mandante": "Santos",
+"placar": "1-2",
+"visitante": "Independente",
+"nota": "[Fabinho 90+1 | Rafinha (2) 09, 38]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/07/2015",
+"mandante": "Santana",
+"placar": "0-3",
+"visitante": "Macapá",
+"nota": "[Fabrício (2) 44, 67p, Deco 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/08/2015",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Trem",
+"nota": "[Léo Rosa 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/08/2015",
+"mandante": "Santana",
+"placar": "1-2",
+"visitante": "Independente",
+"nota": "[Romarinho 67 | Balão Marabá 35, Moisés 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/08/2015",
+"mandante": "Oratório",
+"placar": "3-0",
+"visitante": "São Paulo FC",
+"nota": "[Heverton (2) 23, 78, Leandro 34]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/08/2015",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "São José",
+"nota": "[Sandro Costa 33 | Pequi 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/08/2015",
+"mandante": "Ypiranga",
+"placar": "0-WO",
+"visitante": "Macapá",
+"nota": "[O Ypiranga não compareceu]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/08/2015",
+"mandante": "São Paulo FC",
+"placar": "0-2",
+"visitante": "Independente",
+"nota": "[Rafinha 54, El 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/08/2015",
+"mandante": "Santos",
+"placar": "1-2",
+"visitante": "Trem",
+"nota": "[Dedé 53 | Dudu 18f, Toni 25]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/08/2015",
+"mandante": "Macapá",
+"placar": "0-0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/08/2015",
+"mandante": "Santana",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Adriano Miranda 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/08/2015",
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Deco 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/08/2015",
+"mandante": "Oratório",
+"placar": "3-1",
+"visitante": "Trem",
+"nota": "[Robinho 31, Heverton 45+1, Yan 75 | Toni 52]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/08/2015",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": "[Paulinho Potiguar 90+2 | Vinícius 55, Jean Marabaixo 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/08/2015",
+"mandante": "São José",
+"placar": "0-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/08/2015",
+"mandante": "São Paulo FC",
+"placar": "3-5",
+"visitante": "Ypiranga",
+"nota": "[Filho 16 (contra), Ednílson 82, Bruno 90+5 | Cristiano Tiririca 31, Eliélton (2) 37, 60, Leandrinho 52, Wando 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/08/2015",
+"mandante": "Macapá",
+"placar": "1-3",
+"visitante": "Independente",
+"nota": "[Deco 30 | Max 44, Moisés 56, Balão Marabá 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/08/2015",
+"mandante": "Oratório",
+"placar": "3-0",
+"visitante": "São José",
+"nota": "[Robinho 23, Éverton Reis 26, Leandro 85p]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/08/2015",
+"mandante": "Santana",
+"placar": "2-4",
+"visitante": "São Paulo FC",
+"nota": "[Hélio 09, Demerson 27 | Pablo 05, Edílson 42, Bruno (2) 67, 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/08/2015",
+"mandante": "Trem",
+"placar": "1-3",
+"visitante": "Ypiranga",
+"nota": "[Dudu 32 | Eliélton 24, Adriano Miranda (2) 64, 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/08/2015",
+"mandante": "São Paulo FC",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": "[Romário 34 (contra) | Deco 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/09/2015",
+"mandante": "Santos",
+"placar": "7-1",
+"visitante": "Santana",
+"nota": "[Beto Acosta (2) 02c, 45+2c, Preto Bocudo 27 (contra), Fabinho 43, Luciano 72, Sandro Costa 85, Dedé 90 | Hélio 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/09/2015",
+"mandante": "Independente",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[Perema 14, Armando Maranhão 77 | Felipe 07]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/09/2015",
+"mandante": "Ypiranga",
+"placar": "3-1",
+"visitante": "São José",
+"nota": "[Adriano Miranda 40, Cristiano Tiririca 63, Caçula 77 | Marajó 57]"
+},
+{
+"fase": "Semifinal",
+"data": "10/09/2015",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": "[Gilson Tussi 51, Dedé 82]"
+},
+{
+"fase": "Semifinal",
+"data": "12/09/2015",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Monga 43]"
+},
+{
+"fase": "Semifinal",
+"data": "16/09/2015",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[Balão Marabá 32 | Fabinho 86]"
+},
+{
+"fase": "Semifinal",
+"data": "17/09/2015",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "Trem",
+"nota": "[Pen 2-4] [Toni 17]"
+},
+{
+"fase": "Final",
+"data": "21/09/2015",
+"mandante": "Santos",
+"placar": "0-1",
+"visitante": "Trem",
+"nota": "[Diego Ratinho 20]"
+},
+{
+"fase": "Final",
+"data": "26/09/2015",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Santos",
+"nota": "[Pen 3-4] [Fabinho 66] [Santos campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"1974": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EE771106F3A7095910B228D77C370167&lang=pt-br",
+"jogos": [
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Guarany",
+"placar": "1-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "06/10/1974",
+"mandante": "Amapá",
+"placar": "2-2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "06/10/1974",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "13 de Setembro",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "20/10/1974",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "Guarany",
+"nota": "[Dúvida] [2-1 ou 1-2?]"
+},
+{
+"fase": "2º Turno",
+"data": "27/10/1974",
+"mandante": "Amapá",
+"placar": "7-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "03/11/1974",
+"mandante": "São José",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "17/11/1974",
+"mandante": "Guarany",
+"placar": "2-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "24/11/1974",
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "30/11/1974",
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "06/12/1974",
+"mandante": "Macapá",
+"placar": "3-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "08/12/1974",
+"mandante": "Guarany",
+"placar": "2-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/12/1974",
+"mandante": "Macapá",
+"placar": "3-2",
+"visitante": "Guarany",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Macapá",
+"placar": "2-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Guarany",
+"placar": "3-2",
+"visitante": "Amapá",
+"nota": ""
+}
+],
+"status": "Finalizado e com pendências"
+},
+"1992": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=951700FD5C8BEBC1471BFBBA7A422CCE&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1994": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=78EF927233033F813AB37D0BC6542CE3&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1998": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3DFBE5588DBE76D88DC1E1FE0649A4D3&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/04/1998",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/04/1998",
+"mandante": "Ypiranga",
+"placar": "4-2",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "16/04/1998",
+"mandante": "Santos",
+"placar": "3-3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/04/1998",
+"mandante": "São Paulo FC",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/04/1998",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "23/04/1998",
+"mandante": "São Paulo FC",
+"placar": "0-3",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "1º Turno - Jogo Extra",
+"data": "25/04/1998",
+"mandante": "Amapá",
+"placar": "1-2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "28/04/1998",
+"mandante": "Aliança",
+"placar": "3-2",
+"visitante": "Santos",
+"nota": "[Dúvida] [3x2 ou 3x0 (?)]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "30/04/1998",
+"mandante": "Santos",
+"placar": "0-2",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "01/05/1998",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "03/05/1998",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/05/1998",
+"mandante": "Amapá",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/05/1998",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/1998",
+"mandante": "Independente",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "17/05/1998",
+"mandante": "Aliança",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "22/05/1998",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "24/05/1998",
+"mandante": "Amapá",
+"placar": "3-1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "28/05/1998",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Amapá",
+"nota": "[Pen 4-3]"
+},
+{
+"fase": "Triangular Final",
+"data": "31/05/1998",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "Triangular Final",
+"data": "04/06/1998",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "Triangular Final",
+"data": "07/06/1998",
+"mandante": "Aliança",
+"placar": "2-0",
+"visitante": "Ypiranga",
+"nota": "[O Aliança sagrou-se campeão Amapaense de 1998.]"
+}
+],
+"status": "Finalizado e com pendências"
+},
+"2000": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A1BB584989280D1CEFFF19EE31F504EC&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "01/04/2000",
+"mandante": "Mazagão",
+"placar": "1-0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "02/04/2000",
+"mandante": "Ypiranga",
+"placar": "5-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/04/2000",
+"mandante": "Aliança",
+"placar": "0-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "08/04/2000",
+"mandante": "SERB",
+"placar": "2-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/04/2000",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "13/04/2000",
+"mandante": "Cristal",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/04/2000",
+"mandante": "Aliança",
+"placar": "1-1",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/04/2000",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "20/04/2000",
+"mandante": "Ypiranga",
+"placar": "0-3",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "22/04/2000",
+"mandante": "Cristal",
+"placar": "0-0",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "22/04/2000",
+"mandante": "Aliança",
+"placar": "3-3",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "23/04/2000",
+"mandante": "Santos",
+"placar": "1-3",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "30/04/2000",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "01/05/2000",
+"mandante": "Cristal",
+"placar": "1-3",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "07/05/2000",
+"mandante": "Ypiranga",
+"placar": "1-2",
+"visitante": "Mazagão",
+"nota": "[Mazagão campeão do 1º turno]"
+},
+{
+"fase": "2º Turno",
+"data": "11/05/2000",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "13/05/2000",
+"mandante": "Mazagão",
+"placar": "3-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "13/05/2000",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "18/05/2000",
+"mandante": "Oratório",
+"placar": "1-1",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "20/05/2000",
+"mandante": "SERB",
+"placar": "4-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "21/05/2000",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "25/05/2000",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "27/05/2000",
+"mandante": "Oratório",
+"placar": "0-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/05/2000",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "03/06/2000",
+"mandante": "Aliança",
+"placar": "2-1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "03/06/2000",
+"mandante": "Mazagão",
+"placar": "3-0",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "03/06/2000",
+"mandante": "Ypiranga",
+"placar": "5-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "08/06/2000",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "10/06/2000",
+"mandante": "SERB",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "11/06/2000",
+"mandante": "Aliança",
+"placar": "3-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/06/2000",
+"mandante": "São Paulo FC",
+"placar": "4-3",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "18/06/2000",
+"mandante": "Mazagão",
+"placar": "2-2",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "23/06/2000",
+"mandante": "Aliança",
+"placar": "0-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "25/06/2000",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Mazagão",
+"nota": "[Santos campeão do 2º turno]"
+},
+{
+"fase": "Semifinal",
+"data": "29/06/2000",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "Semifinal",
+"data": "02/07/2000",
+"mandante": "Santos",
+"placar": "2-2",
+"visitante": "SERB",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "09/07/2000",
+"mandante": "Mazagão",
+"placar": "1-3",
+"visitante": "Santos",
+"nota": "[Santos campeão amapaense]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2006": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3ED05EC2B62BD5324E99F39DB9110A7B&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "23/03/2006",
+"mandante": "São José",
+"placar": "1-4",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "25/03/2006",
+"mandante": "Ypiranga",
+"placar": "0-3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/03/2006",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/03/2006",
+"mandante": "Cristal",
+"placar": "2-3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "01/04/2006",
+"mandante": "São José",
+"placar": "2-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/04/2006",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "06/04/2006",
+"mandante": "Amapá",
+"placar": "2-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/04/2006",
+"mandante": "Trem",
+"placar": "2-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/04/2006",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "13/04/2006",
+"mandante": "São José",
+"placar": "2-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/04/2006",
+"mandante": "Santos",
+"placar": "3-4",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/04/2006",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/04/2006",
+"mandante": "Cristal",
+"placar": "2-3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/04/2006",
+"mandante": "São José",
+"placar": "3-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/04/2006",
+"mandante": "Amapá",
+"placar": "3-1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "27/04/2006",
+"mandante": "Trem",
+"placar": "2-4",
+"visitante": "São José",
+"nota": "[Everton, Batata | Flamel (2), Emerson Bala, Geovani]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "29/04/2006",
+"mandante": "Amapá",
+"placar": "1-3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "01/05/2006",
+"mandante": "Cristal",
+"placar": "2-4",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/05/2006",
+"mandante": "Amapá",
+"placar": "1-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "06/05/2006",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/05/2006",
+"mandante": "Santos",
+"placar": "6-6",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "11/05/2006",
+"mandante": "Amapá",
+"placar": "2-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "13/05/2006",
+"mandante": "Santos",
+"placar": "2-4",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "15/05/2006",
+"mandante": "Ypiranga",
+"placar": "1-3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "18/05/2006",
+"mandante": "São José",
+"placar": "3-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "20/05/2006",
+"mandante": "Cristal",
+"placar": "3-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "22/05/2006",
+"mandante": "Amapá",
+"placar": "4-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "22/05/2006",
+"mandante": "Trem",
+"placar": "3-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "25/05/2006",
+"mandante": "Ypiranga",
+"placar": "2-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "27/05/2006",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "29/05/2006",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "01/06/2006",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "05/06/2006",
+"mandante": "São José",
+"placar": "0-0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "08/06/2006",
+"mandante": "Amapá",
+"placar": "1-1",
+"visitante": "São José",
+"nota": "[Pen 10-11] [Cametá 01 | Marcelo Pitbull 60]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2007": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=29F9FDA4A74010E83DF02FDF45F5A5E0&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/04/2007",
+"mandante": "São José",
+"placar": "3-0",
+"visitante": "São Paulo FC",
+"nota": "[Denilson, Silas (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/04/2007",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/05/2007",
+"mandante": "Amapá",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/05/2007",
+"mandante": "São Paulo FC",
+"placar": "0-3",
+"visitante": "Trem",
+"nota": "[Demir (3)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "07/05/2007",
+"mandante": "Santos",
+"placar": "2-4",
+"visitante": "São José",
+"nota": "[Marcelo Pitbull (contra), Deco | Silas (2), Everton (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/05/2007",
+"mandante": "Cristal",
+"placar": "3-2",
+"visitante": "Amapá",
+"nota": "[Zezé (2) 1T, 2T, Tocantins 90 | Sandro Macapá 09, Toninho 25]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/05/2007",
+"mandante": "Santos",
+"placar": "2-3",
+"visitante": "São Paulo FC",
+"nota": "[Deco, Max | Dinamite, Ismael, Jhon]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "14/05/2007",
+"mandante": "Amapá",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": "[Kléber 45]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/05/2007",
+"mandante": "São José",
+"placar": "3-2",
+"visitante": "Cristal",
+"nota": "[Marcelo Pitbull, Charles 13, Silas 26 | Batata 41, Zezé 65]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/05/2007",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Amapá",
+"nota": "[Ismael 57 | Pery 45+2, Marabá 59]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/05/2007",
+"mandante": "Cristal",
+"placar": "2-0",
+"visitante": "Santos",
+"nota": "[Zezé 04, Batata 33]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/05/2007",
+"mandante": "Trem",
+"placar": "2-1",
+"visitante": "São José",
+"nota": "[Marcondes 2T, Filho 2Tc | Silas 48]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/05/2007",
+"mandante": "Cristal",
+"placar": "2-1",
+"visitante": "São Paulo FC",
+"nota": "[Zezé 60, Tocantins 85 | Jaqueta 61]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/05/2007",
+"mandante": "Santos",
+"placar": "1-6",
+"visitante": "Trem",
+"nota": "[Felipe 19f | Cametá 24, Demir (3) 32c, 29, 50, Diego Ratinho (2) 69, 75]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "31/05/2007",
+"mandante": "São José",
+"placar": "2-1",
+"visitante": "Amapá",
+"nota": "[Everton (2) | Pery]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "04/06/2007",
+"mandante": "São José",
+"placar": "1-3",
+"visitante": "Trem",
+"nota": "[Everton | Demir, Marcondes] [Trem campeão do 1º Turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/06/2007",
+"mandante": "São Paulo FC",
+"placar": "0-1",
+"visitante": "São José",
+"nota": "[Charles 58]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "09/06/2007",
+"mandante": "Cristal",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Zezé 32 | Edkleber 64]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "11/06/2007",
+"mandante": "Santos",
+"placar": "1-3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/06/2007",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": "[Jean 20]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "16/06/2007",
+"mandante": "São José",
+"placar": "3-1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "18/06/2007",
+"mandante": "Amapá",
+"placar": "1-2",
+"visitante": "Cristal",
+"nota": "[Icaro 28 | Renan 01, Tocantins 08]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/06/2007",
+"mandante": "São Paulo FC",
+"placar": "5-1",
+"visitante": "Santos",
+"nota": "[Jaqueta (3) 05, 83, 90+1, Ismael (2) 36, 61 | Deco 75]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "23/06/2007",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Amapá",
+"nota": "[Cametá 52]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "25/06/2007",
+"mandante": "Cristal",
+"placar": "2-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/06/2007",
+"mandante": "Amapá",
+"placar": "2-3",
+"visitante": "São Paulo FC",
+"nota": "[Icaro 14, Toninho 45+2 | Dinamite 33, Jaqueta (2) 43, 90+1]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "30/06/2007",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Cristal",
+"nota": "[Deco 30]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "02/07/2007",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Trem",
+"nota": "[Diego Ratinho 55]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "05/07/2007",
+"mandante": "São Paulo FC",
+"placar": "2-5",
+"visitante": "Cristal",
+"nota": "[Dinamite (2) 1T, 2Tp | Batata 15, Rô 1Tf, Ronilson 2T, Émerson Bala 2T, Tocantins 2T]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/07/2007",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[Demir 45 | Adriano 61c]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/07/2007",
+"mandante": "Amapá",
+"placar": "0-4",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "21/07/2007",
+"mandante": "Trem",
+"placar": "1-3",
+"visitante": "Cristal",
+"nota": "[Marclécio 12p | Émerson Bala 29c, Ronilson 39, Zezé 84] [Cristal campeão do 2º Turno]"
+},
+{
+"fase": "Final",
+"data": "25/07/2007",
+"mandante": "Cristal",
+"placar": "2-2",
+"visitante": "Trem",
+"nota": "[Renan, Zezé ?c | Patrick (2)]"
+},
+{
+"fase": "Final",
+"data": "28/07/2007",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Cristal",
+"nota": "[Demir 25] [Trem campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2009": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1D1D283920E18829B6E7A12D1C664688&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "13/09/2009",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Oratório",
+"nota": "[Pituca 52]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/09/2009",
+"mandante": "Santana",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": "[Joabi 30]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/09/2009",
+"mandante": "Mazagão",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": "[Rogério Tarauacá 90+1]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "23/09/2009",
+"mandante": "Santos",
+"placar": "0-1",
+"visitante": "São José",
+"nota": "[Paulinho 45+2]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/09/2009",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": "[Marcelo Lemos 65, Sandro Silva 72 | Diego Dirceu 53, Jean 57]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/09/2009",
+"mandante": "Mazagão",
+"placar": "0-0",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/09/2009",
+"mandante": "Macapá",
+"placar": "4-2",
+"visitante": "São José",
+"nota": "[Alexandre (2), André, Ciel 04 | Patrick Anderson (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/09/2009",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Hélio 52 | Pablo Valente 72p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/10/2009",
+"mandante": "Santana",
+"placar": "4-4",
+"visitante": "Independente",
+"nota": "[Marclésio 28p, Bironga 43, Éverton 53c, Jean Marabaixo 67 | Nélio (2) 14, 42, Jean 32, Jean Guianense 79]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/10/2009",
+"mandante": "Ypiranga",
+"placar": "1-2",
+"visitante": "São José",
+"nota": "[Glauber Lopes 04 | Patrick Anderson (2) 25, 82]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/10/2009",
+"mandante": "Mazagão",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Mico 55 | Cid 85]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/10/2009",
+"mandante": "Macapá",
+"placar": "2-3",
+"visitante": "São Paulo FC",
+"nota": "[Ciel (2) | Idalvo, André, Zé Maria]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/10/2009",
+"mandante": "Cristal",
+"placar": "4-0",
+"visitante": "Independente",
+"nota": "[Paulinho Guerreiro (2) 10, ?, Edivan 43, Demir 87]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/10/2009",
+"mandante": "Santos",
+"placar": "0-5",
+"visitante": "Trem",
+"nota": "[Leandro Xavier (3), Kléber, Sillas]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "14/10/2009",
+"mandante": "Cristal",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/10/2009",
+"mandante": "Mazagão",
+"placar": "2-1",
+"visitante": "Independente",
+"nota": "[Rogério Tarauacá 23, Cameta 90p | Amaral 75]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/10/2009",
+"mandante": "Santos",
+"placar": "0-1",
+"visitante": "São Paulo FC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "18/10/2009",
+"mandante": "Santana",
+"placar": "2-2",
+"visitante": "Oratório",
+"nota": "[Éverton 42 | Marcos 39c]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "18/10/2009",
+"mandante": "Cristal",
+"placar": "1-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/10/2009",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Ciel 36 | Diego Ratinho 90+1]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/10/2009",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/10/2009",
+"mandante": "Macapá",
+"placar": "3-3",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "25/10/2009",
+"mandante": "Santana",
+"placar": "1-0",
+"visitante": "São José",
+"nota": "[Bironga 75]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/10/2009",
+"mandante": "Cristal",
+"placar": "0-2",
+"visitante": "São Paulo FC",
+"nota": "[André Barata (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "31/10/2009",
+"mandante": "Santos",
+"placar": "2-6",
+"visitante": "Independente",
+"nota": "[Fabricio Sá, Hélio | Jean (3), Diodai (2), Miro ?p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "01/11/2009",
+"mandante": "Ypiranga",
+"placar": "3-1",
+"visitante": "São Paulo FC",
+"nota": "[Glauber (contra), Soares, Garrinchinha | André Barata]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/11/2009",
+"mandante": "Cristal",
+"placar": "3-4",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "07/11/2009",
+"mandante": "Santana",
+"placar": "2-0",
+"visitante": "Trem",
+"nota": "[Marclésio ?p, Lecheva ?p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/11/2009",
+"mandante": "Mazagão",
+"placar": "3-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/11/2009",
+"mandante": "Macapá",
+"placar": "3-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "11/11/2009",
+"mandante": "Santana",
+"placar": "0-0",
+"visitante": "São José",
+"nota": "[Pen 5-4]"
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "12/11/2009",
+"mandante": "São Paulo FC",
+"placar": "0-1",
+"visitante": "Mazagão",
+"nota": "[Sassá 89c]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "15/11/2009",
+"mandante": "Santana",
+"placar": "1-1",
+"visitante": "Mazagão",
+"nota": "[Pen 4-3] [Gil (contra) | Daniel] [Santana campeão do 1º turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "18/11/2009",
+"mandante": "Mazagão",
+"placar": "2-1",
+"visitante": "São José",
+"nota": "[Josa (2) 19, 90 | Laércio Júnior 70]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/11/2009",
+"mandante": "Santana",
+"placar": "2-2",
+"visitante": "Oratório",
+"nota": "[Demir 45+1, Anderson Problema 85 | Silvinho 11p, Renan 47f]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/11/2009",
+"mandante": "Macapá",
+"placar": "4-1",
+"visitante": "São Paulo FC",
+"nota": "[André Cabeça, Ciel (2), Azevedo ?f | Totti]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "24/11/2009",
+"mandante": "Santana",
+"placar": "3-3",
+"visitante": "São José",
+"nota": "[Sinésio, Marclésio, Santiago | Emerson Bala, Vitor, Patrick Anderson ?p]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "25/11/2009",
+"mandante": "Mazagão",
+"placar": "1-2",
+"visitante": "São Paulo FC",
+"nota": "[Roberto Cavalo | Mocajuba, Garrinchinha]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "25/11/2009",
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Oratório",
+"nota": "[André Cabeça]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "27/11/2009",
+"mandante": "Santana",
+"placar": "1-1",
+"visitante": "São Paulo FC",
+"nota": "[Demir 32 | Sandro 22]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/11/2009",
+"mandante": "Mazagão",
+"placar": "2-1",
+"visitante": "Oratório",
+"nota": "[Sassá 13, Josa 40 | Renan 15]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "29/11/2009",
+"mandante": "Macapá",
+"placar": "1-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "02/12/2009",
+"mandante": "Macapá",
+"placar": "1-3",
+"visitante": "São Paulo FC",
+"nota": "[Alexandre Calango 36 | Fidalgo (2) 49, 61, Garrinchinha 86]"
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "03/12/2009",
+"mandante": "São José",
+"placar": "3-1",
+"visitante": "Mazagão",
+"nota": "[Adriano 43, Patrick Anderson 54, Laércio Júnior 69 | Sassá 84]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "08/12/2009",
+"mandante": "São Paulo FC",
+"placar": "0-1",
+"visitante": "São José",
+"nota": "[Pituta 73] [São José campeão do 2º turno]"
+},
+{
+"fase": "Final",
+"data": "12/12/2009",
+"mandante": "Santana",
+"placar": "0-3",
+"visitante": "São José",
+"nota": "[Marcelo Pitbll 17, Emerson Bala 34, Laércio Júnior 64] [São José campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2011": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0C694077BF30F25DF19F167CE3079853&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/05/2011",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "São José",
+"nota": "[Déo Curuça | Claudemir]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/05/2011",
+"mandante": "Santos",
+"placar": "2-2",
+"visitante": "Mazagão",
+"nota": "[Esquerdinha 82, Preto Bacarena 88c | Fernando, Deco 14]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/05/2011",
+"mandante": "Cristal",
+"placar": "1-0",
+"visitante": "Independente",
+"nota": "[Padilha]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "29/05/2011",
+"mandante": "Santana",
+"placar": "0-4",
+"visitante": "Oratório",
+"nota": "[Fábio Alex (2), Junior Negão, André 25]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/05/2011",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "São Paulo FC",
+"nota": "[Eduardo Rato (2) 30, 49 | Van Cássio 12, Hélio 90+3]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/06/2011",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "São José",
+"nota": "[Jean Marabaixo (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/06/2011",
+"mandante": "Cristal",
+"placar": "0-2",
+"visitante": "Mazagão",
+"nota": "[Josa (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/06/2011",
+"mandante": "Santana",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": "[Rodrigo, Careca ?f | Vagner, Júnior Belém]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "06/06/2011",
+"mandante": "Trem",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": "[Batata (2)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/06/2011",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Hewerton Hulk 66 | Fábio Alex 17]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "11/06/2011",
+"mandante": "Santana",
+"placar": "0-4",
+"visitante": "Mazagão",
+"nota": "[Reinaldo, Sandro, Cametá, Fernando Santanense]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/06/2011",
+"mandante": "Cristal",
+"placar": "0-2",
+"visitante": "São José",
+"nota": "[Claudemir, Alexandre Calango]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "13/06/2011",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Oratório",
+"nota": "[Fabiano 48]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "16/06/2011",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "São Paulo FC",
+"nota": "[Clésio, Jean Marabaixo | Van Cássio]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "18/06/2011",
+"mandante": "Ypiranga",
+"placar": "0-1",
+"visitante": "Independente",
+"nota": "[Andrey ?f]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/06/2011",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Jean Marabaixo 88 | Junior Negão 70]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/06/2011",
+"mandante": "Cristal",
+"placar": "4-0",
+"visitante": "São Paulo FC",
+"nota": "[Padilha 20, Lion (2) 63, 70, Davi 77c]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/06/2011",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "25/06/2011",
+"mandante": "Santana",
+"placar": "1-3",
+"visitante": "São José",
+"nota": "[Juninho | Marcelo Pitbull, Pelezinho, Judá]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/06/2011",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Mazagão",
+"nota": "[Eduardo Rato 85]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/06/2011",
+"mandante": "Cristal",
+"placar": "0-2",
+"visitante": "Oratório",
+"nota": "[Jhonatan, Fábio Alex]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/06/2011",
+"mandante": "Santana",
+"placar": "1-2",
+"visitante": "São Paulo FC",
+"nota": "[Kelson | Pablo, Halisson (contra)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/07/2011",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Independente",
+"nota": "[Jean Marabaixo]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/07/2011",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Mazagão",
+"nota": "[Leandro Xavier | Cametá, Josa]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/07/2011",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "São José",
+"nota": "[Euler]"
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "07/07/2011",
+"mandante": "Oratório",
+"placar": "1-0",
+"visitante": "Mazagão",
+"nota": "[André]"
+},
+{
+"fase": "1º Turno - Semifinal",
+"data": "10/07/2011",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "14/07/2011",
+"mandante": "Oratório",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": "[Pen 1-4] [Santos campeão do 1o. turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "16/07/2011",
+"mandante": "Santos",
+"placar": "0-1",
+"visitante": "Santana",
+"nota": "[Neném]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "16/07/2011",
+"mandante": "Mazagão",
+"placar": "2-0",
+"visitante": "Oratório",
+"nota": "[Deco, Rafinha]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "18/07/2011",
+"mandante": "São José",
+"placar": "4-1",
+"visitante": "Independente",
+"nota": "[Alexandre Calango (2) 72, 90p, Motta 76c, Tocantins 86 | Armando 45p]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "20/07/2011",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Cristal",
+"nota": "[Diego Ratinho 38p]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "23/07/2011",
+"mandante": "Mazagão",
+"placar": "1-0",
+"visitante": "Independente",
+"nota": "[Macula 73]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "24/07/2011",
+"mandante": "Santos",
+"placar": "6-0",
+"visitante": "Cristal",
+"nota": "[Soares (3), Clóvis (2), Maicon]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/07/2011",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": "[Maxi Jari 58]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "31/07/2011",
+"mandante": "São José",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": "[Alexandre Calango 34, Thiago Machado 55]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "03/08/2011",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Santana",
+"nota": "[Cassiano 87]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "06/08/2011",
+"mandante": "São Paulo FC",
+"placar": "2-4",
+"visitante": "Independente",
+"nota": "[Silvinho, Max | Júnior Belém, Somália, Armando (2)]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/08/2011",
+"mandante": "Cristal",
+"placar": "0-6",
+"visitante": "Ypiranga",
+"nota": "[Alexandre (2) 12, 48, George 22, Laércio Júnior 57, Eduardo Rato (2) 69p, 88]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/08/2011",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "13/08/2011",
+"mandante": "Santana",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Adalgiso Pitbull 83]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/08/2011",
+"mandante": "São José",
+"placar": "0-2",
+"visitante": "Mazagão",
+"nota": "[Leonardo 37, Cametá 45+4]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/08/2011",
+"mandante": "Oratório",
+"placar": "5-1",
+"visitante": "São Paulo FC",
+"nota": "[Junior Negão 20, Wallace (2) 30, 69, Diego Maciel 63p, Paulinho Cascavel 67 | Colozinho 78]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "17/08/2011",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "20/08/2011",
+"mandante": "Santana",
+"placar": "3-1",
+"visitante": "Cristal",
+"nota": "[Kelson 07, Ilailson 80, Abrahão ?p | Rodrigão 40p]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "20/08/2011",
+"mandante": "Mazagão",
+"placar": "5-1",
+"visitante": "São Paulo FC",
+"nota": "[Reinaldo (2) 22, 45, Leonardo 29, Cleberson 48, Boquinha 76 | Colozinho 56]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/08/2011",
+"mandante": "Oratório",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": "[Wallace | Handerson Problema]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "24/08/2011",
+"mandante": "Santos",
+"placar": "0-2",
+"visitante": "Ypiranga",
+"nota": "[Laércio Júnior, Paulinho Potyguar]"
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "28/08/2011",
+"mandante": "Mazagão",
+"placar": "0-2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno - Semifinal",
+"data": "30/08/2011",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "08/09/2011",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": "[Pen 4-3] [Trem campeão do 2o. turno]"
+},
+{
+"fase": "Final",
+"data": "14/09/2011",
+"mandante": "Santos",
+"placar": "0-1",
+"visitante": "Trem",
+"nota": "[Leandro Mineiro 90+2]"
+},
+{
+"fase": "Final",
+"data": "22/09/2011",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Santos",
+"nota": "[Pen 4-2] [Preto Bacarena 82] [Trem campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2013": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B5F64D52E8599C6775A429FC4B68848F&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/07/2013",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[André Cabeça 07, Willian Fazendinha 40 | Max 45]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/07/2013",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Garrinchinha 26c | Armando 42, Patrick 67]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/07/2013",
+"mandante": "Independente",
+"placar": "2-0",
+"visitante": "Santana",
+"nota": "[Hélio (2) 26, 76]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/07/2013",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Macapá",
+"nota": "[Júnior 73]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/07/2013",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "Macapá",
+"nota": "[Diego 33f, André Cabeça 90+1 | James 50c]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "25/07/2013",
+"mandante": "Independente",
+"placar": "0-2",
+"visitante": "Ypiranga",
+"nota": "[Rodriguinho 46, Romeu 50]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/07/2013",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Santana",
+"nota": "[Kalindi 17 | Visagem 36]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "29/07/2013",
+"mandante": "São Paulo FC",
+"placar": "2-3",
+"visitante": "Trem",
+"nota": "[Soares 61p, Celso 88 | Bené 22, Toniel 55, Maxi 90]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "31/07/2013",
+"mandante": "São José",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Paulo Preto 72 | Armando 21, Cicinho 29]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/08/2013",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Trem",
+"nota": "[Wesley 11 | Toniel 61, Cleiton Coló 79]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/08/2013",
+"mandante": "São Paulo FC",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/08/2013",
+"mandante": "Santos",
+"placar": "3-0",
+"visitante": "Santana",
+"nota": "[Everton (2) 11, 25, André Cabeça 65p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/08/2013",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/08/2013",
+"mandante": "Macapá",
+"placar": "3-1",
+"visitante": "Trem",
+"nota": "[Rafinha 49, Louro 85, Ismael 90+1 | Toniel 40]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/08/2013",
+"mandante": "Santos",
+"placar": "0-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/08/2013",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "São Paulo FC",
+"nota": "[Hélio 49f, Deco 89f | Batata 09, Albertinho 82]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/08/2013",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Patrick 63 | Alan 28]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/08/2013",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/08/2013",
+"mandante": "Santos",
+"placar": "2-3",
+"visitante": "São Paulo FC",
+"nota": "[Heverton (2) 15, 36 | Garrinchinha 02, Albertinho (2) 51, 80]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/08/2013",
+"mandante": "Independente",
+"placar": "0-4",
+"visitante": "São José",
+"nota": "[Kléber 24, Kalinde 27, Paulinho 75, Ferreirinha 90+2]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/08/2013",
+"mandante": "São Paulo FC",
+"placar": "0-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/08/2013",
+"mandante": "Independente",
+"placar": "0-3",
+"visitante": "Santos",
+"nota": "[Everton (2) 51, 65, França 90+1]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/08/2013",
+"mandante": "Trem",
+"placar": "6-2",
+"visitante": "Santana",
+"nota": "[Diego Ratinho (2) 40, 54, Bené (2) 42, 74, Max 65, Daniel 89 | Cavalo 47, Mecharlen 87]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/08/2013",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": "[Ânderson 53c | Bruno 83]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "29/08/2013",
+"mandante": "Independente",
+"placar": "3-1",
+"visitante": "Macapá",
+"nota": "[Wesley 14, Henrique (2) 16, 90+1 | Alessandro 51]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "31/08/2013",
+"mandante": "São Paulo FC",
+"placar": "5-1",
+"visitante": "Santana",
+"nota": "[Renan 59, Garrinchinha (2) 61, 74, Batata 68, Diemerson 89 | Jean Macapá 35]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "31/08/2013",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "São José",
+"nota": "[Bené 35]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/09/2013",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": "[Acosta 71c | Kênio 45+1f]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "09/09/2013",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Everton 25c | Bené 65f]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/09/2013",
+"mandante": "Macapá",
+"placar": "3-4",
+"visitante": "São Paulo FC",
+"nota": "[Morrinho 46, Alessandro 58, Ismael 90 | Dinei 32, Garrinchinha 37, Rivando 39, Romarinhho 79]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "12/09/2013",
+"mandante": "Santos",
+"placar": "0-1",
+"visitante": "Ypiranga",
+"nota": "[Rodriguinho 90]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/09/2013",
+"mandante": "Independente",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": "[Toniel 90+1 (contra)]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/09/2013",
+"mandante": "São Paulo FC",
+"placar": "0-2",
+"visitante": "Ypiranga",
+"nota": "[Bruno (2) 10, 36]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "16/09/2013",
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Trem",
+"nota": "[Alessandro 07]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "19/09/2013",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": "[André Cabeça 27c | Cametá 64]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/09/2013",
+"mandante": "Macapá",
+"placar": "3-0",
+"visitante": "Ypiranga",
+"nota": "[Alessandro (3) 67, 83, 90+1]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/09/2013",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Diego Ratinho 30]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "23/09/2013",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Independente",
+"nota": "[Gláuber 75 | Wesley (2) 18, 48]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "26/09/2013",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "São Paulo FC",
+"nota": "[Pretinho 22, Fabrício 85 | Albertinho 13]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/09/2013",
+"mandante": "Independente",
+"placar": "1-2",
+"visitante": "Macapá",
+"nota": "[Amaral 65c | Michel (2) 35, 75]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/09/2013",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": "[Bené]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "02/10/2013",
+"mandante": "Santos",
+"placar": "1-2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "03/10/2013",
+"mandante": "Trem",
+"placar": "1-0",
+"visitante": "São Paulo FC",
+"nota": "[Raylan 72]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "05/10/2013",
+"mandante": "Independente",
+"placar": "3-2",
+"visitante": "Ypiranga",
+"nota": "[Wesley, Júnior Belém, Deco 88 | Davi 57c, Fernandinho 70c]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "07/10/2013",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": "[Júnior 24 | Magrão 80c]"
+},
+{
+"fase": "Final",
+"data": "10/10/2013",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Macapá",
+"nota": "[Acosta 36, Everton 57]"
+},
+{
+"fase": "Final",
+"data": "12/10/2013",
+"mandante": "Macapá",
+"placar": "2-2",
+"visitante": "Santos",
+"nota": "[Rafinha 20, Júnior 81 | Acosta 16, Everton 84]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2017": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=661963B121E9F18E1824933EED90B155&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "24/06/2017",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "São Paulo FC",
+"nota": "[Vinícius 62 | Riquelme 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/06/2017",
+"mandante": "Ypiranga",
+"placar": "0-4",
+"visitante": "Santos",
+"nota": "[Paulo Henrique 14, Walace 55c, Diego Carajás 62, Luciano 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/07/2017",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Independente",
+"nota": "[Vinícius 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/07/2017",
+"mandante": "São Paulo FC",
+"placar": "0-2",
+"visitante": "Macapá",
+"nota": "[Feijão 58, Frank 90+3]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/07/2017",
+"mandante": "Independente",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Kleber 14]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/2017",
+"mandante": "São Paulo FC",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[Bequi 65, Diego 69 | Chicão 61]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/07/2017",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/2017",
+"mandante": "São Paulo FC",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Diego Ratinho 53 | Alexandre 60, Felipinho 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/07/2017",
+"mandante": "Trem",
+"placar": "2-1",
+"visitante": "Macapá",
+"nota": "[Wegno (2) 22, 59 | Daelson 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/07/2017",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/07/2017",
+"mandante": "Macapá",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": "[Daniel 07, Rodrigo Marajó 63c | Kaik 19, Felipinho 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/07/2017",
+"mandante": "Trem",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/08/2017",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "Trem",
+"nota": "[Felipe 88, Dedé 90+4 | Wegno 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/08/2017",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "São Paulo FC",
+"nota": "[Balão Marabá 14, Bruno Lopes 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/08/2017",
+"mandante": "Macapá",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Feijão 68]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "14/08/2017",
+"mandante": "Ypiranga",
+"placar": "0-2",
+"visitante": "Santos",
+"nota": "[Balão Marabá 53, Luquinha 82]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/08/2017",
+"mandante": "Macapá",
+"placar": "2-1",
+"visitante": "Independente",
+"nota": "[Erê (2) 20, 62 | Kaik 84p]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "18/08/2017",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": "[Fabinho 81]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "21/08/2017",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Macapá",
+"nota": "[Cristovam 40 | Anderson 90+5 (contra)]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "24/08/2017",
+"mandante": "Macapá",
+"placar": "0-3",
+"visitante": "Santos",
+"nota": "[Rafinha (2) 38, 64, Denilson 81]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "28/08/2017",
+"mandante": "Santos",
+"placar": "7-2",
+"visitante": "Macapá",
+"nota": "[Luquinha (2) 03, 55, Rafinha 15, Fabinho 27, Japonês 42 (contra), Luciano (2) 61, 63 | Rodrigo Marajó 51, Daelson 73] [Santos campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2019": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B9F13A5057BC6C319E61E88B7ABA3B62&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "04/07/2019",
+"mandante": "Ypiranga",
+"placar": "2-2",
+"visitante": "Santana",
+"nota": "[Dhonata 14f, Jailton 22 | Alexandre 27 (contra), Edin 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/2019",
+"mandante": "Santos",
+"placar": "1-0",
+"visitante": "São Paulo",
+"nota": "[Luciano 18]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/07/2019",
+"mandante": "Santana",
+"placar": "1-8",
+"visitante": "Santos",
+"nota": "[Paulista 45 | William Fazendinha 31, Luciano 43, Beto Acosta 51, Adriano 69c, Jean Marabaixo 77p, Perseu (2) 81, 85, Lauri 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/2019",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Sílvio 86 | Jailton 53c, Armando Maranhão 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/07/2019",
+"mandante": "São Paulo",
+"placar": "6-1",
+"visitante": "Santana",
+"nota": "[Wesley (2) 16, 83, Rafael (2) 29, 68, Negão 43 (contra), Marcão 73 | Remerson 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/2019",
+"mandante": "Santos",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Beto Acosta 18 | Balão Marabá 02f]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/07/2019",
+"mandante": "São Paulo",
+"placar": "0-2",
+"visitante": "Ypiranga",
+"nota": "[Jaílson 05, Kairo 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/07/2019",
+"mandante": "Santana",
+"placar": "0-6",
+"visitante": "Trem",
+"nota": "[Tony Love (4) 07, 34, 50, 65c, Thiago Costa 43c, Matheusinho 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/08/2019",
+"mandante": "Trem",
+"placar": "4-1",
+"visitante": "São Paulo",
+"nota": "[Gabriel (2) 02, 49, Tony Love 35, Léo Ribeiro 70 | Jhackson 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/08/2019",
+"mandante": "Ypiranga",
+"placar": "3-3",
+"visitante": "Santos",
+"nota": "[Jailton 68, Dhonata 73, Kendel Nené 90 | Luciano 23, Araújo 47, Perseu 70]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "08/08/2019",
+"mandante": "Trem",
+"placar": "1-2",
+"visitante": "Ypiranga",
+"nota": "[Tony Love 01 | Fernando 04, Jailton 06]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "10/08/2019",
+"mandante": "São Paulo",
+"placar": "0-1",
+"visitante": "Santos",
+"nota": "[Luciano 58]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/08/2019",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Trem",
+"nota": "[Kairo 58 | Tony Love 45+1c]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "17/08/2019",
+"mandante": "Santos",
+"placar": "5-0",
+"visitante": "São Paulo",
+"nota": "[Luciano (2) 10, 51, Batata 23, Araújo 59, Beto Acosta 87]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "24/08/2019",
+"mandante": "Ypiranga",
+"placar": "1-0",
+"visitante": "Santos",
+"nota": "[Aldair 02]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "29/08/2019",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Ypiranga",
+"nota": "[Lessandro 01, Preto Barcarena 90+3] [Santos campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2022": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F43F144083600B8C0C1811DC91C09EF4&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "28/04/2022",
+"mandante": "Trem",
+"placar": "3-2",
+"visitante": "Santana",
+"nota": "[Aldair 23, Kariri 56, Balão Marabá 90+10 | Danilo Loirinho 08, Buze Mazagão 74]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2022",
+"mandante": "São Paulo",
+"placar": "0-3",
+"visitante": "Santos",
+"nota": "[Marcelinho 16, Peladinho 51, Luciano 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2022",
+"mandante": "Oratório",
+"placar": "0-1",
+"visitante": "Independente",
+"nota": "[Fabrício 33]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2022",
+"mandante": "Macapá",
+"placar": "2-5",
+"visitante": "Trem",
+"nota": "[Yuri 46, Cássio 81 | Aleilson (2) 45+1, 88, Tharcio (2) 64p, 68, Balão Marabá 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/05/2022",
+"mandante": "Santana",
+"placar": "0-1",
+"visitante": "Oratório",
+"nota": "[Lucas Victor 32]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2022",
+"mandante": "Independente",
+"placar": "3-0",
+"visitante": "São Paulo",
+"nota": "[Joilson Lukaku 34, Pedro Talisca 67, Wandinho 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2022",
+"mandante": "Oratório",
+"placar": "1-6",
+"visitante": "Trem",
+"nota": "[Guilherme Neves 56 | Kariri 13, Aleilson 27, Guilherme Neves 43 (contra), Tharcio (2) 75, 90+3, Dudu 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/05/2022",
+"mandante": "Santos",
+"placar": "2-0",
+"visitante": "Macapá",
+"nota": "[Jeferson 45+1, Luciano 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2022",
+"mandante": "São Paulo",
+"placar": "1-2",
+"visitante": "Santana",
+"nota": "[Dhiego 84 | Oiapoque 25, Thiago Fortaleza 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/05/2022",
+"mandante": "Independente",
+"placar": "3-1",
+"visitante": "Santos",
+"nota": "[Paulo Henrique 31, Joilson Lukaku 41, Gênesis 82 | Luciano 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/2022",
+"mandante": "Ypiranga",
+"placar": "3-2",
+"visitante": "Macapá",
+"nota": "[Tairon (2) 20, 40, Filipe 32 (contra) | Picolé 84, Mauro 90+3] [Jogo remarcado do dia 30/04 após retorno do Ypiranga]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/05/2022",
+"mandante": "Trem",
+"placar": "5-0",
+"visitante": "São Paulo",
+"nota": "[Balão Marabá 40, Valker (2) 65, 90+1, Dhonata 70, Aldair 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/05/2022",
+"mandante": "Santos",
+"placar": "2-1",
+"visitante": "Ypiranga",
+"nota": "[Luciano (2) 10, 44 | Tony Love 63] [Jogo remarcado do dia 09/05 após retorno do Ypiranga]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2022",
+"mandante": "Macapá",
+"placar": "1-1",
+"visitante": "Oratório",
+"nota": "[Sávio 87 | Balotelli 11]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/2022",
+"mandante": "Ypiranga",
+"placar": "2-1",
+"visitante": "Independente",
+"nota": "[Tony Love (2) 09, 66 | Fabrício 37] [Jogo remarcado do dia 17/05 após retorno do Ypiranga]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/06/2022",
+"mandante": "Santana",
+"placar": "4-0",
+"visitante": "Ypiranga",
+"nota": "[Rafael 28, Vinícius Carioca 38, Danilo Loirinho (2) 66, 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/06/2022",
+"mandante": "São Paulo",
+"placar": "0-4",
+"visitante": "Oratório",
+"nota": "[Lucas Victor 05, Luiz Fernando (2) 17, 59, Matheus Paulista 46]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/2022",
+"mandante": "Independente",
+"placar": "2-0",
+"visitante": "Macapá",
+"nota": "[Wandinho 66, Joilson Lukaku 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/06/2022",
+"mandante": "Santos",
+"placar": "2-2",
+"visitante": "Santana",
+"nota": "[Marcelinho 36, Henrique 90+7 | Rodrigo Mamede 46, Feijão 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/06/2022",
+"mandante": "Ypiranga",
+"placar": "0-2",
+"visitante": "Trem",
+"nota": "[Balão Marabá 53f, Aleilson 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/06/2022",
+"mandante": "São Paulo",
+"placar": "0-6",
+"visitante": "Macapá",
+"nota": "[Dayverson (2) 16, 37, Darlei 19, Linik 30, Maurinho 34, Angelo 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/06/2022",
+"mandante": "Santana",
+"placar": "1-5",
+"visitante": "Independente",
+"nota": "[Feijão 51 | Wandinho 40, Paulo Henrique (2) 42, 61, Guly 90+1, Bruno Sammario 90+7]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/06/2022",
+"mandante": "Oratório",
+"placar": "5-2",
+"visitante": "Ypiranga",
+"nota": "[Guilherme Neves (2) 20, 60, Luiz Fernando 49, Paulo Henrique 68, Lucas 84 | Hércules 18, Tony Love 22]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/06/2022",
+"mandante": "Ypiranga",
+"placar": "3-4",
+"visitante": "São Paulo",
+"nota": "[Tony Love (2) 18p, 66, Reinaldo Carequinha 78 | Anderson Alves 21p, Eudes Júnior 42, Vitor 48, Christian 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/06/2022",
+"mandante": "Santos",
+"placar": "4-1",
+"visitante": "Oratório",
+"nota": "[Eulima (2) 09, 82, Luciano 38, Juan 73 | Lucas 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/06/2022",
+"mandante": "Macapá",
+"placar": "3-4",
+"visitante": "Santana",
+"nota": "[Dayverson 15, Cássio 45+1, Filipe 86 | Feijão (2) 20, 69, Rafael 51, Felipe Sarges 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/06/2022",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "Trem",
+"nota": "[Gênesis 10, Rui Gabriel 27 | Tharcio 06, Balão Marabá 31]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/06/2022",
+"mandante": "Trem",
+"placar": "0-1",
+"visitante": "Santos",
+"nota": "[Diego 46]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "07/07/2022",
+"mandante": "Trem",
+"placar": "2-2",
+"visitante": "Santana",
+"nota": "[Aleilson 19, Dudu 26 | Rafael 74, Feijão 85]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "08/07/2022",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Santos",
+"nota": "[Dodô 09 | Fabinho 23p]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "21/07/2022",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "Trem",
+"nota": "[Wandinho (2) 41, 64 | Dudu 57, Valker 90+5]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "25/07/2022",
+"mandante": "Trem",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": "[Pen 9-8] [Tharcio 18 | Joilson Lukaku 67]"
+}
+],
+"status": "Finalizado e sem pendências"
+}
+}
+}

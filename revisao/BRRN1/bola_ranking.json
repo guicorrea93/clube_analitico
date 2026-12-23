@@ -1,0 +1,850 @@
+[
+{
+"ano": "2024",
+"campeao": "America",
+"vice": "Santa Cruz (Natal)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2023",
+"campeao": "America",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2022",
+"campeao": "ABC",
+"vice": "America",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2021",
+"campeao": "Globo FC",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2020",
+"campeao": "ABC",
+"vice": "America",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2019",
+"campeao": "America",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2018",
+"campeao": "ABC",
+"vice": "America",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2017",
+"campeao": "ABC",
+"vice": "Globo FC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2016",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2015",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2014",
+"campeao": "América",
+"vice": "Globo FC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2013",
+"campeao": "Potiguar (Mossoró)",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2012",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2011",
+"campeao": "ABC",
+"vice": "Santa Cruz (Santa Cruz)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2010",
+"campeao": "ABC",
+"vice": "AC Coríntians (Caicó)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2009",
+"campeao": "ASSU",
+"vice": "Potyguar (Currais Novos)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2008",
+"campeao": "ABC",
+"vice": "Potiguar (Mossoró)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2007",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2006",
+"campeao": "Baraúnas",
+"vice": "Potiguar (Mossoró)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2005",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2004",
+"campeao": "Potiguar (Mossoró)",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2003",
+"campeao": "América",
+"vice": "São Gonçalo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2002",
+"campeao": "América",
+"vice": "AC Corinthians (Caicó)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2001",
+"campeao": "AC Corinthians (Caicó)",
+"vice": "America",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2000",
+"campeao": "ABC",
+"vice": "São Gonçalo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1999",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1998",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1997",
+"campeao": "ABC",
+"vice": "America",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1996",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1995",
+"campeao": "ABC",
+"vice": "Desportiva Açu",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1994",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1993",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1992",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1991",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1990",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1989",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1988",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1987",
+"campeao": "América",
+"vice": "Baraúnas",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1986",
+"campeao": "Alecrim",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1985",
+"campeao": "Alecrim",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1984",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1983",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1982",
+"campeao": "América",
+"vice": "Alecrim",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1981",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1980",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1979",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1978",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1977",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1976",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1975",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1974",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1973",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1972",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1971",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1970",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1969",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1968",
+"campeao": "Alecrim",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1967",
+"campeao": "América",
+"vice": "Riachuelo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1966",
+"campeao": "ABC",
+"vice": "Alecrim",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1965",
+"campeao": "ABC",
+"vice": "Alecrim",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1964",
+"campeao": "Alecrim",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1963",
+"campeao": "Alecrim",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1962",
+"campeao": "ABC",
+"vice": "Globo EC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1961",
+"campeao": "ABC",
+"vice": "Atlético",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1960",
+"campeao": "ABC",
+"vice": "Alecrim",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1959",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1958",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1957",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1956",
+"campeao": "América",
+"vice": "Riachuelo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1955",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1954",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1953",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1952",
+"campeao": "América",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1951",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1950",
+"campeao": "ABC",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1949",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1948",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1947",
+"campeao": "ABC",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1946",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1945",
+"campeao": "ABC",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1944",
+"campeao": "ABC",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1943",
+"campeao": "Santa Cruz",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1942",
+"campeao": "não finalizado",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1941",
+"campeao": "ABC",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1940",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1939",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1938",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1937",
+"campeao": "ABC",
+"vice": "Santa Cruz",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1936",
+"campeao": "ABC",
+"vice": "Sport Club Natal",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1935",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1934",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1933",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1932",
+"campeao": "ABC",
+"vice": "Sport Club Natal",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1931",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1930",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1929",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1928",
+"campeao": "ABC",
+"vice": "América",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1927",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1926",
+"campeao": "ABC e América",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1925",
+"campeao": "ABC e Alecrim",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1924",
+"campeao": "Alecrim",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1923",
+"campeao": "ABC",
+"vice": "sem registro",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1922",
+"campeao": "América",
+"vice": "ABC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1921",
+"campeao": "ABC e Centro Natalense",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1920",
+"campeao": "ABC",
+"vice": "Centro Natalense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1919",
+"campeao": "América",
+"vice": "Centro Natalense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+}
+]

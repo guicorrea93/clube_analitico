@@ -140,3 +140,10 @@ RC5-138,OC2-N01,"varias (tah-1, ncl-1, fij-1, png-1, cok-1, sam-1)",baixa,coleta
 RC5-139,OC2-N02,"varias (nzl-1, ncl-1, fij-1, png-1, tah-1)",baixa,coleta-oceania
 RC5-140,OC2-N03,tah-1,baixa,coleta-oceania
 RC5-141,OC2-N04,nzl-copa,media,coleta-oceania
+RC5-142,BR4-N01,bra-pr-1,media,coleta-brasil
+RC5-143,BR4-N02,bra-rs-1,media,coleta-brasil
+RC5-144,BR4-N03,bra-pr-1,baixa,coleta-brasil
+RC5-145,BR5-N01,bra-ce-1,alta,banco-painel
+RC5-146,BR5-N02,bra-sp-1,baixa,coleta-brasil
+RC5-147,BR5-N03,bra-ba-1; bra-mt-1; bra-pa-1; bra-al-1,media,coleta-brasil
+RC5-148,BR5-N04,bra-pa-1,media,coleta-brasil

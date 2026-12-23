@@ -1,0 +1,13 @@
+1967 | pacote: Baré / - | campeão diverge: {'CdF': 'Náutico Futebol Clube (Boa Vista)'}
+1968 | pacote: Baré / - | campeão diverge: {'FN': 'Náutico'}
+1975 | pacote: Atlético Roraima / - | campeão diverge: {} | vice: {'FN': 'São Raimundo', 'Bola': 'Baré, Rio Negro e São Raimundo', 'CdF': '-'}
+1979 | pacote: Atlético Roraima / - | campeão diverge: {'Bola': 'River', 'CdF': 'River'} | vice: {'FN': 'River', 'Bola': '-', 'CdF': '-'}
+1980 | pacote: River-RR / - | campeão diverge: {'Bola': 'Atlético Roraima', 'CdF': 'Atlético Roraima'}
+1985 | pacote: River-RR / - | campeão diverge: {'CdF': 'Atlético Roraima'} | vice: {'FN': '-', 'Bola': 'Baré', 'CdF': '-'}
+1988 | pacote: Baré / - | campeão diverge: {} | vice: {'FN': '-', 'Bola': 'São Raimundo', 'CdF': '-'}
+1989 | pacote: River-RR / - | campeão diverge: {} | vice: {'FN': '-', 'Bola': 'Náutico', 'CdF': '-'}
+1990 | pacote: Baré / - | campeão diverge: {'Bola': 'Atlético Roraima', 'CdF': 'Atlético Roraima'}
+1992 | pacote: São Raimundo-RR / - | campeão diverge: {} | vice: {'FN': '-', 'Bola': 'Baré', 'CdF': '-'}
+1993 | pacote: Baré / Atlético Roraima | campeão diverge: {'CdF': 'Atlético Roraima'}
+1994 | pacote: Baré / - | campeão diverge: {'CdF': 'River'} | vice: {'FN': '-', 'Bola': 'Atlético Roraima', 'CdF': '-'}
+edições 73; campeão sem divergência 65; vice sem divergência 66

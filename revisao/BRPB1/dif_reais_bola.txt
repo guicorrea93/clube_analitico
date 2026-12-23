@@ -1,0 +1,13 @@
+PLACAR com a mesma data: 11
+  2002 FN 2002-04-21 Esporte 4 x 2 Sousa [PRIMEIRA FASE] | pacote 2002-04-21 Esporte de Patos 4 x 3 Sousa [Fase classificatória]
+  2003 FN 2003-05-14 Atlético 0 x 0 Sousa [SEMI FINAIS] | pacote 2003-05-14 Atlético-PB 1 x 1 Sousa [1º Turno - Final]
+  2003 FN 2003-07-05 Perilima 1 x 3 Auto Esporte [SEGUNDO TURNO] | pacote 2003-07-05 Perilima 1 x 2 Auto Esporte [2º Turno]
+  2003 FN 2003-07-06 Sousa 4 x 0 Serrano [SEGUNDO TURNO] | pacote 2003-07-06 Sousa 5 x 0 Serrano-PB [2º Turno]
+  2003 FN 2003-07-13 Serrano 1 x 1 Miramar [SEGUNDO TURNO] | pacote 2003-07-13 Serrano-PB 0 x 0 Miramar-PB [2º Turno]
+  2004 FN 2004-02-29 Sousa 1 x 0 Auto Esporte [PRIMEIRO TURNO] | pacote 2004-02-29 Sousa 2 x 0 Auto Esporte [1º Turno]
+  2004 FN 2004-05-09 Nacional 2 x 1 Miramar [SEGUNDO TURNO] | pacote 2004-05-09 Nacional-PB 4 x 1 Miramar-PB [2º Turno]
+  2008 FN 2008-01-20 Esporte 3 x 2 Atlético [PRIMEIRO TURNO] | pacote 2008-01-20 Esporte de Patos 1 x 0 Atlético-PB [1º Turno]
+  2008 FN 2008-02-10 Atlético 1 x 3 Sousa [PRIMEIRO TURNO] | pacote 2008-02-10 Atlético-PB 1 x 2 Sousa [1º Turno]
+  2008 FN 2008-04-13 Atlético 1 x 2 Nacional [SEGUNDO TURNO] | pacote 2008-04-13 Atlético-PB 1 x 3 Nacional-PB [2º Turno]
+  2010 FN 2010-03-24 Nacional 2 x 1 Treze [PRIMEIRA FASE] | pacote 2010-03-24 Nacional-PB 3 x 1 Treze [Primeira fase]
+DATA diferente (mesmo placar): 195 {'2002': 3, '2003': 5, '2004': 2, '2005': 6, '2006': 11, '2007': 24, '2008': 18, '2009': 18, '2010': 23, '2011': 45, '2012': 9, '2013': 3, '2014': 4, '2015': 7, '2021': 6, '2022': 11}

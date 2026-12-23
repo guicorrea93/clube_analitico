@@ -1,0 +1,229 @@
+jogos: 6752 -> 7119
+temporadas com nº de jogos diferente: [('1990', 0, 72), ('1991', 0, 119), ('1997', 0, 175), ('2022', 55, 56)]
+edição 1990 num_clubes '' -> '9'
+edição 1990 formato '' -> 'pontos corridos'
+edição 1990 fontes 'RSSSF Brasil (lista de campeões) + Wikipédia' -> 'RSSSF Brasil'
+edição 1990 observacao 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; sem jogos: página da RSSSF a baixar (o site estava fora do ar)' -> ''
+edição 1991 vice '' -> 'Confiança'
+edição 1991 num_clubes '' -> '9'
+edição 1991 formato '' -> 'pontos corridos + mata-mata'
+edição 1991 fontes 'RSSSF Brasil (lista de campeões) + Wikipédia' -> 'RSSSF Brasil'
+edição 1991 observacao 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar' -> ''
+edição 1997 vice '' -> 'Confiança'
+edição 1997 num_clubes '' -> '10'
+edição 1997 formato '' -> 'pontos corridos'
+edição 1997 fontes 'RSSSF Brasil (lista de campeões) + Wikipédia' -> 'RSSSF Brasil'
+edição 1997 observacao 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar' -> ''
+edição 2005 fontes 'ogol' -> 'RSSSF Brasil + ogol'
+edição 2007 fontes 'ogol' -> 'RSSSF Brasil + ogol'
+edição 2010 fontes 'ogol' -> 'RSSSF Brasil + ogol'
+edição 2022 formato '2 grupos + mata-mata' -> 'pontos corridos + mata-mata'
+edição 2022 fontes 'ogol' -> 'RSSSF Brasil + ogol'
+MUDOU 2005 fase | 2005-02-20 Primeira fase| América-SE 0x4 Boca Júnior-SE  [ogol] -> 2005-02-20 Fase única| América-SE 0x4 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-21 Primeira fase| Boca Júnior-SE 0x2 América-SE  [ogol] -> 2005-04-21 Fase única| Boca Júnior-SE 0x2 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-13 Primeira fase| Confiança 4x0 América-SE  [ogol] -> 2005-02-13 Fase única| Confiança 4x0 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-17 Primeira fase| América-SE 1x1 Confiança  [ogol] -> 2005-04-17 Fase única| América-SE 1x1 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-06 Primeira fase| Guarany-SE 1x1 América-SE  [ogol] -> 2005-03-06 Fase única| Guarany-SE 1x1 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-01 Primeira fase| América-SE 3x1 Guarany-SE  [ogol] -> 2005-05-01 Fase única| América-SE 3x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-26 Primeira fase| América-SE 0x1 Itabaiana  [ogol] -> 2005-03-26 Fase única| América-SE 0x1 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-22 Primeira fase| Itabaiana 2x1 América-SE  [ogol] -> 2005-05-22 Fase única| Itabaiana 2x1 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-27 Primeira fase| Lagartense 2x2 América-SE  [ogol] -> 2005-02-27 Fase única| Lagartense 2x2 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-24 Primeira fase| América-SE 4x5 Lagartense  [ogol] -> 2005-04-24 Fase única| América-SE 4x5 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-02 Primeira fase| Maruinense 2x0 América-SE  [ogol] -> 2005-04-02 Fase única| Maruinense 2x0 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-26 Primeira fase| América-SE 1x5 Maruinense  [ogol] -> 2005-05-26 Fase única| América-SE 1x5 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-10 Primeira fase| América-SE 2x2 Olímpico-SE  [ogol] -> 2005-04-10 Fase única| América-SE 2x2 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-29 Primeira fase| Olímpico-SE 1x2 América-SE  [ogol] -> 2005-05-29 Fase única| Olímpico-SE 1x2 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-23 Primeira fase| Riachuelo-SE 3x1 América-SE  [ogol] -> 2005-03-23 Fase única| Riachuelo-SE 3x1 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-15 Primeira fase| América-SE 2x1 Riachuelo-SE  [ogol] -> 2005-05-15 Fase única| América-SE 2x1 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-13 Primeira fase| América-SE 1x2 Sergipe  [ogol] -> 2005-03-13 Fase única| América-SE 1x2 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-08 Primeira fase| Sergipe 3x2 América-SE  [ogol] -> 2005-05-08 Fase única| Sergipe 3x2 América-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-26 Primeira fase| Confiança 2x0 Boca Júnior-SE  [ogol] -> 2005-03-26 Fase única| Confiança 2x0 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-22 Primeira fase| Boca Júnior-SE 3x1 Confiança  [ogol] -> 2005-05-22 Fase única| Boca Júnior-SE 3x1 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-02 Primeira fase| Boca Júnior-SE 1x1 Guarany-SE  [ogol] -> 2005-04-02 Fase única| Boca Júnior-SE 1x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-26 Primeira fase| Guarany-SE 4x2 Boca Júnior-SE  [ogol] -> 2005-05-26 Fase única| Guarany-SE 4x2 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-27 Primeira fase| Itabaiana 0x1 Boca Júnior-SE  [ogol] -> 2005-02-27 Fase única| Itabaiana 0x1 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-24 Primeira fase| Boca Júnior-SE 3x5 Itabaiana  [ogol] -> 2005-04-24 Fase única| Boca Júnior-SE 3x5 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-23 Primeira fase| Boca Júnior-SE 2x0 Lagartense  [ogol] -> 2005-03-23 Fase única| Boca Júnior-SE 2x0 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-15 Primeira fase| Lagartense 6x2 Boca Júnior-SE  [ogol] -> 2005-05-15 Fase única| Lagartense 6x2 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-13 Primeira fase| Maruinense 0x2 Boca Júnior-SE  [ogol] -> 2005-03-13 Fase única| Maruinense 0x2 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-08 Primeira fase| Boca Júnior-SE 5x1 Maruinense  [ogol] -> 2005-05-08 Fase única| Boca Júnior-SE 5x1 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-06 Primeira fase| Boca Júnior-SE 1x1 Olímpico-SE  [ogol] -> 2005-03-06 Fase única| Boca Júnior-SE 1x1 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-01 Primeira fase| Olímpico-SE 3x0 Boca Júnior-SE  [ogol] -> 2005-05-01 Fase única| Olímpico-SE 3x0 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-10 Primeira fase| Boca Júnior-SE 1x0 Riachuelo-SE  [ogol] -> 2005-04-10 Fase única| Boca Júnior-SE 1x0 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-29 Primeira fase| Riachuelo-SE 2x2 Boca Júnior-SE  [ogol] -> 2005-05-29 Fase única| Riachuelo-SE 2x2 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-13 Primeira fase| Boca Júnior-SE 2x3 Sergipe  [ogol] -> 2005-02-13 Fase única| Boca Júnior-SE 2x3 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-17 Primeira fase| Sergipe 2x0 Boca Júnior-SE  [ogol] -> 2005-04-17 Fase única| Sergipe 2x0 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-27 Primeira fase| Confiança 0x1 Guarany-SE  [ogol] -> 2005-02-27 Fase única| Confiança 0x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-24 Primeira fase| Guarany-SE 0x1 Confiança  [ogol] -> 2005-04-24 Fase única| Guarany-SE 0x1 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-24 Primeira fase| Itabaiana 0x1 Confiança  [ogol] -> 2005-03-24 Fase única| Itabaiana 0x1 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-15 Primeira fase| Confiança 0x1 Itabaiana  [ogol] -> 2005-05-15 Fase única| Confiança 0x1 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-06 Primeira fase| Lagartense 2x1 Confiança  [ogol] -> 2005-03-06 Fase única| Lagartense 2x1 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-01 Primeira fase| Confiança 0x2 Lagartense  [ogol] -> 2005-05-01 Fase única| Confiança 0x2 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-10 Primeira fase| Confiança 1x0 Maruinense  [ogol] -> 2005-04-10 Fase única| Confiança 1x0 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-29 Primeira fase| Maruinense 0x4 Confiança  [ogol] -> 2005-05-29 Fase única| Maruinense 0x4 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-20 Primeira fase| Olímpico-SE 2x0 Confiança  [ogol] -> 2005-02-20 Fase única| Olímpico-SE 2x0 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-21 Primeira fase| Confiança 1x2 Olímpico-SE  [ogol] -> 2005-04-21 Fase única| Confiança 1x2 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-13 Primeira fase| Confiança 1x2 Riachuelo-SE  [ogol] -> 2005-03-13 Fase única| Confiança 1x2 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-08 Primeira fase| Riachuelo-SE 1x4 Confiança  [ogol] -> 2005-05-08 Fase única| Riachuelo-SE 1x4 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-20 Primeira fase| Sergipe 1x0 Confiança  [ogol] -> 2005-03-20 Fase única| Sergipe 1x0 Confiança  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-26 Primeira fase| Confiança 1x2 Sergipe  [ogol] -> 2005-05-26 Fase única| Confiança 1x2 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-13 Primeira fase| Itabaiana 1x0 Guarany-SE  [ogol] -> 2005-03-13 Fase única| Itabaiana 1x0 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-08 Primeira fase| Guarany-SE 2x2 Itabaiana  [ogol] -> 2005-05-08 Fase única| Guarany-SE 2x2 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-13 Primeira fase| Lagartense 1x1 Guarany-SE  [ogol] -> 2005-02-13 Fase única| Lagartense 1x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-17 Primeira fase| Guarany-SE 2x2 Lagartense  [ogol] -> 2005-04-17 Fase única| Guarany-SE 2x2 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-23 Primeira fase| Guarany-SE 1x1 Maruinense  [ogol] -> 2005-03-23 Fase única| Guarany-SE 1x1 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-15 Primeira fase| Maruinense 1x1 Guarany-SE  [ogol] -> 2005-05-15 Fase única| Maruinense 1x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-26 Primeira fase| Olímpico-SE 1x1 Guarany-SE  [ogol] -> 2005-03-26 Fase única| Olímpico-SE 1x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-22 Primeira fase| Guarany-SE 2x0 Olímpico-SE  [ogol] -> 2005-05-22 Fase única| Guarany-SE 2x0 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-20 Primeira fase| Guarany-SE 1x0 Riachuelo-SE  [ogol] -> 2005-02-20 Fase única| Guarany-SE 1x0 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-21 Primeira fase| Riachuelo-SE 1x1 Guarany-SE  [ogol] -> 2005-04-21 Fase única| Riachuelo-SE 1x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-10 Primeira fase| Guarany-SE 1x3 Sergipe  [ogol] -> 2005-04-10 Fase única| Guarany-SE 1x3 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-29 Primeira fase| Sergipe 1x0 Guarany-SE  [ogol] -> 2005-05-29 Fase única| Sergipe 1x0 Guarany-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-10 Primeira fase| Lagartense 2x2 Itabaiana  [ogol] -> 2005-04-10 Fase única| Lagartense 2x2 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-29 Primeira fase| Itabaiana 3x0 Lagartense  [ogol] -> 2005-05-29 Fase única| Itabaiana 3x0 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-13 Primeira fase| Itabaiana 4x0 Maruinense  [ogol] -> 2005-02-13 Fase única| Itabaiana 4x0 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-17 Primeira fase| Maruinense 0x3 Itabaiana  [ogol] -> 2005-04-17 Fase única| Maruinense 0x3 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-02 Primeira fase| Itabaiana 2x0 Olímpico-SE  [ogol] -> 2005-04-02 Fase única| Itabaiana 2x0 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-26 Primeira fase| Olímpico-SE 0x0 Itabaiana  [ogol] -> 2005-05-26 Fase única| Olímpico-SE 0x0 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-06 Primeira fase| Riachuelo-SE 2x3 Itabaiana  [ogol] -> 2005-03-06 Fase única| Riachuelo-SE 2x3 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-01 Primeira fase| Itabaiana 1x0 Riachuelo-SE  [ogol] -> 2005-05-01 Fase única| Itabaiana 1x0 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-20 Primeira fase| Sergipe 1x1 Itabaiana  [ogol] -> 2005-02-20 Fase única| Sergipe 1x1 Itabaiana  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-21 Primeira fase| Itabaiana 2x2 Sergipe  [ogol] -> 2005-04-21 Fase única| Itabaiana 2x2 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-23 Primeira fase| Maruinense 1x2 Lagartense  [ogol] -> 2005-02-23 Fase única| Maruinense 1x2 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-21 Primeira fase| Lagartense 4x2 Maruinense  [ogol] -> 2005-04-21 Fase única| Lagartense 4x2 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-13 Primeira fase| Olímpico-SE 2x2 Lagartense  [ogol] -> 2005-03-13 Fase única| Olímpico-SE 2x2 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-08 Primeira fase| Lagartense 3x3 Olímpico-SE  [ogol] -> 2005-05-08 Fase única| Lagartense 3x3 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-02 Primeira fase| Riachuelo-SE 1x1 Lagartense  [ogol] -> 2005-04-02 Fase única| Riachuelo-SE 1x1 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-26 Primeira fase| Lagartense 1x1 Riachuelo-SE  [ogol] -> 2005-05-26 Fase única| Lagartense 1x1 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-26 Primeira fase| Lagartense 3x3 Sergipe  [ogol] -> 2005-03-26 Fase única| Lagartense 3x3 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-22 Primeira fase| Sergipe 0x1 Lagartense  [ogol] -> 2005-05-22 Fase única| Sergipe 0x1 Lagartense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-27 Primeira fase| Olímpico-SE 1x1 Maruinense  [ogol] -> 2005-02-27 Fase única| Olímpico-SE 1x1 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-24 Primeira fase| Maruinense 0x1 Olímpico-SE  [ogol] -> 2005-04-24 Fase única| Maruinense 0x1 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-26 Primeira fase| Maruinense 0x3 Riachuelo-SE  [ogol] -> 2005-03-26 Fase única| Maruinense 0x3 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-22 Primeira fase| Riachuelo-SE 3x2 Maruinense  [ogol] -> 2005-05-22 Fase única| Riachuelo-SE 3x2 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-06 Primeira fase| Sergipe 0x2 Maruinense  [ogol] -> 2005-03-06 Fase única| Sergipe 0x2 Maruinense  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-01 Primeira fase| Maruinense 1x0 Sergipe  [ogol] -> 2005-05-01 Fase única| Maruinense 1x0 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-13 Primeira fase| Riachuelo-SE 2x2 Olímpico-SE  [ogol] -> 2005-02-13 Fase única| Riachuelo-SE 2x2 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-17 Primeira fase| Olímpico-SE 1x0 Riachuelo-SE  [ogol] -> 2005-04-17 Fase única| Olímpico-SE 1x0 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-03-23 Primeira fase| Sergipe 2x0 Olímpico-SE  [ogol] -> 2005-03-23 Fase única| Sergipe 2x0 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-05-15 Primeira fase| Olímpico-SE 2x2 Sergipe  [ogol] -> 2005-05-15 Fase única| Olímpico-SE 2x2 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-02-27 Primeira fase| Riachuelo-SE 1x2 Sergipe  [ogol] -> 2005-02-27 Fase única| Riachuelo-SE 1x2 Sergipe  [RSSSF Brasil]
+MUDOU 2005 fase | 2005-04-24 Primeira fase| Sergipe 5x1 Riachuelo-SE  [ogol] -> 2005-04-24 Fase única| Sergipe 5x1 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-19 Primeira fase|Grupo QDF Confiança 1x2 América-SE  [ogol] -> 2007-04-19 Fase final| Confiança 1x2 América-SE  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-22 Primeira fase|Grupo QDF América-SE 2x3 Confiança  [ogol] -> 2007-04-22 Fase final| América-SE 2x3 Confiança  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-12 Primeira fase|Grupo QDF América-SE 0x0 Itabaiana  [ogol] -> 2007-04-12 Fase final| América-SE 0x0 Itabaiana  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-29 Primeira fase|Grupo QDF Itabaiana 1x1 América-SE  [ogol] -> 2007-04-29 Fase final| Itabaiana 1x1 América-SE  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-15 Primeira fase|Grupo QDF Sergipe 1x3 América-SE  [ogol] -> 2007-04-15 Fase final| Sergipe 1x3 América-SE  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-25 Primeira fase|Grupo QDF América-SE 2x1 Sergipe  [ogol] -> 2007-04-25 Fase final| América-SE 2x1 Sergipe  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-15 Primeira fase|Grupo QDF Itabaiana 0x1 Confiança  [ogol] -> 2007-04-15 Fase final| Itabaiana 0x1 Confiança  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-25 Primeira fase|Grupo QDF Confiança 2x1 Itabaiana  [ogol] -> 2007-04-25 Fase final| Confiança 2x1 Itabaiana  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-12 Primeira fase|Grupo QDF Confiança 0x3 Sergipe  [ogol] -> 2007-04-12 Fase final| Confiança 0x3 Sergipe  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-29 Primeira fase|Grupo QDF Sergipe 2x0 Confiança  [ogol] -> 2007-04-29 Fase final| Sergipe 2x0 Confiança  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-18 Primeira fase|Grupo QDF Sergipe 3x2 Itabaiana  [ogol] -> 2007-04-18 Fase final| Sergipe 3x2 Itabaiana  [RSSSF Brasil]
+MUDOU 2007 fase,grupo | 2007-04-22 Primeira fase|Grupo QDF Itabaiana 1x0 Sergipe  [ogol] -> 2007-04-22 Fase final| Itabaiana 1x0 Sergipe  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-28 Primeira fase| Confiança 2x0 América-SE  [ogol] -> 2010-01-27 Primeira fase| Confiança 2x0 América-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-04-04 Primeira fase| River Plate-SE 2x0 América-SE  [ogol] -> 2010-04-03 Primeira fase| River Plate-SE 2x0 América-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-02-25 Primeira fase| Sergipe 5x4 América-SE  [ogol] -> 2010-02-23 Primeira fase| Sergipe 5x4 América-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-03-28 Primeira fase| Confiança 4x0 Guarany-SE  [ogol] -> 2010-03-27 Primeira fase| Confiança 4x0 Guarany-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-04-09 Primeira fase| Confiança 3x2 Olímpico-SE  [ogol] -> 2010-04-08 Primeira fase| Confiança 3x2 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-04-18 Segunda fase| Confiança 1x2 Olímpico-SE  [ogol] -> 2010-04-17 Segunda fase| Confiança 1x2 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-04-15 Segunda fase| River Plate-SE 2x2 Confiança  [ogol] -> 2010-04-14 Segunda fase| River Plate-SE 2x2 Confiança  [RSSSF Brasil]
+MUDOU 2010 data | 2010-05-07 Segunda fase| Confiança 0x1 River Plate-SE  [ogol] -> 2010-05-06 Segunda fase| Confiança 0x1 River Plate-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-02-21 Primeira fase| Confiança 0x0 Sergipe  [ogol] -> 2010-02-20 Primeira fase| Confiança 0x0 Sergipe  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-31 Primeira fase| São Domingos-SE 1x2 Confiança  [ogol] -> 2010-01-30 Primeira fase| São Domingos-SE 1x2 Confiança  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-31 Primeira fase| Itabaiana 2x1 Guarany-SE  [ogol] -> 2010-01-30 Primeira fase| Itabaiana 2x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-02-21 Primeira fase| Olímpico-SE 0x1 Guarany-SE  [ogol] -> 2010-02-20 Primeira fase| Olímpico-SE 0x1 Guarany-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-28 Primeira fase| Guarany-SE 0x1 Riachuelo-SE  [ogol] -> 2010-01-27 Primeira fase| Guarany-SE 0x1 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-04-01 Primeira fase| River Plate-SE 1x2 Guarany-SE  [ogol] -> 2010-03-31 Primeira fase| River Plate-SE 1x2 Guarany-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-05-06 Segunda fase| Itabaiana 0x0 Olímpico-SE  [ogol] -> 2010-05-05 Segunda fase| Itabaiana 0x0 Olímpico-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-02-21 Primeira fase| Itabaiana 5x0 Riachuelo-SE  [ogol] -> 2010-02-20 Primeira fase| Itabaiana 5x0 Riachuelo-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-04-08 Primeira fase| Itabaiana 1x3 River Plate-SE  [ogol] -> 2010-04-07 Primeira fase| Itabaiana 1x3 River Plate-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-28 Primeira fase| São Domingos-SE 0x0 Itabaiana  [ogol] -> 2010-01-27 Primeira fase| São Domingos-SE 0x0 Itabaiana  [RSSSF Brasil]
+MUDOU 2010 data | 2010-03-07 Primeira fase| Itabaiana 2x1 São Domingos-SE  [ogol] -> 2010-03-06 Primeira fase| Itabaiana 2x1 São Domingos-SE  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-28 Primeira fase| Olímpico-SE 2x2 Sergipe  [ogol] -> 2010-01-27 Primeira fase| Olímpico-SE 2x2 Sergipe  [RSSSF Brasil]
+MUDOU 2010 data | 2010-02-07 Primeira fase| River Plate-SE 3x1 Sergipe  [ogol] -> 2010-02-06 Primeira fase| River Plate-SE 3x1 Sergipe  [RSSSF Brasil]
+MUDOU 2010 data | 2010-01-28 Primeira fase| Sete de Junho 2x2 River Plate-SE  [ogol] -> 2010-01-27 Primeira fase| Sete de Junho 2x2 River Plate-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-19 Primeira fase|Grupo A América-SE 0x2 Boca Júnior-SE  [ogol] -> 2022-01-19 Primeira fase| América-SE 0x2 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-20 Primeira fase|Grupo A Boca Júnior-SE 1x1 América-SE  [ogol] -> 2022-02-20 Primeira fase| Boca Júnior-SE 1x1 América-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-26 Primeira fase|Grupo A Confiança 5x0 América-SE  [ogol] -> 2022-01-26 Primeira fase| Confiança 5x0 América-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-26 Primeira fase|Grupo A América-SE 0x4 Confiança  [ogol] -> 2022-02-26 Primeira fase| América-SE 0x4 Confiança  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-19 Primeira fase|Grupo A América-SE 0x1 Falcon FC  [ogol] -> 2022-03-19 Primeira fase| América-SE 0x1 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-04 Primeira fase|Grupo B Falcon FC 4x1 América-SE  [ogol] -> 2022-02-04 Primeira fase| Falcon FC 4x1 América-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-09 Primeira fase|Grupo A América-SE 0x1 Lagarto  [ogol] -> 2022-02-09 Primeira fase| América-SE 0x1 Lagarto  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-12 Primeira fase|Grupo A Lagarto 4x1 América-SE  [ogol] -> 2022-03-12 Primeira fase| Lagarto 4x1 América-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-12 Primeira fase|Grupo A América-SE 6x0 Maruinense  [ogol] -> 2022-02-12 Primeira fase| América-SE 6x0 Maruinense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-26 Primeira fase|Grupo A Maruinense 0x1 América-SE  [ogol] -> 2022-03-26 Primeira fase| Maruinense 0x1 América-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-13 Primeira fase|Grupo A Atlético Gloriense 1x0 Boca Júnior-SE  [ogol] -> 2022-02-13 Primeira fase| Atlético Gloriense 1x0 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-26 Primeira fase|Grupo A Boca Júnior-SE 1x3 Atlético Gloriense  [ogol] -> 2022-03-26 Primeira fase| Boca Júnior-SE 1x3 Atlético Gloriense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-07 Primeira fase|Grupo A Confiança 2x2 Atlético Gloriense  [ogol] -> 2022-02-07 Primeira fase| Confiança 2x2 Atlético Gloriense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-19 Primeira fase|Grupo A Atlético Gloriense 0x0 Confiança  [ogol] -> 2022-03-19 Primeira fase| Atlético Gloriense 0x0 Confiança  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-13 Primeira fase|Grupo A Falcon FC 1x0 Atlético Gloriense  [ogol] -> 2022-03-13 Primeira fase| Falcon FC 1x0 Atlético Gloriense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-30 Primeira fase|Grupo B Atlético Gloriense 1x3 Falcon FC  [ogol] -> 2022-01-30 Primeira fase| Atlético Gloriense 1x3 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-23 Primeira fase|Grupo A Atlético Gloriense 1x2 Lagarto  [ogol] -> 2022-01-23 Primeira fase| Atlético Gloriense 1x2 Lagarto  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-17 Primeira fase|Grupo B Lagarto 2x2 Atlético Gloriense  [ogol] -> 2022-02-17 Primeira fase| Lagarto 2x2 Atlético Gloriense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-26 Primeira fase|Grupo A Atlético Gloriense 1x0 Maruinense  [ogol] -> 2022-02-26 Primeira fase| Atlético Gloriense 1x0 Maruinense  [RSSSF Brasil]
+NOVO 2022 2022-01-26 Primeira fase| Maruinense x Atlético Gloriense awd [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-05 Primeira fase|Grupo A Boca Júnior-SE 0x1 Frei Paulistano  [ogol] -> 2022-02-05 Primeira fase| Boca Júnior-SE 0x1 Frei Paulistano  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-19 Primeira fase|Grupo A Frei Paulistano 4x1 Boca Júnior-SE  [ogol] -> 2022-03-19 Primeira fase| Frei Paulistano 4x1 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-29 Primeira fase|Grupo A Itabaiana 3x0 Boca Júnior-SE  [ogol] -> 2022-01-29 Primeira fase| Itabaiana 3x0 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-13 Primeira fase|Grupo A Boca Júnior-SE 0x2 Itabaiana  [ogol] -> 2022-03-13 Primeira fase| Boca Júnior-SE 0x2 Itabaiana  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-22 Primeira fase|Grupo A Boca Júnior-SE 0x6 Sergipe  [ogol] -> 2022-01-22 Primeira fase| Boca Júnior-SE 0x6 Sergipe  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-16 Primeira fase|Grupo A Sergipe 2x1 Boca Júnior-SE  [ogol] -> 2022-03-16 Primeira fase| Sergipe 2x1 Boca Júnior-SE  [RSSSF Brasil]
+MUDOU 2022 data,fase | 2022-04-01 Semifinal| Confiança 1x1 Falcon FC  [ogol] -> 2022-03-31 2º Turno - Semifinal| Confiança 1x1 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 fase | 2022-04-03 Semifinal| Falcon FC 1x1 Confiança  [ogol] -> 2022-04-03 2º Turno - Semifinal| Falcon FC 1x1 Confiança  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-22 Primeira fase|Grupo A Frei Paulistano 1x2 Confiança  [ogol] -> 2022-01-22 Primeira fase| Frei Paulistano 1x2 Confiança  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-19 Primeira fase|Grupo A Confiança 1x0 Frei Paulistano  [ogol] -> 2022-02-19 Primeira fase| Confiança 1x0 Frei Paulistano  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-13 Primeira fase|Grupo A Itabaiana 0x0 Confiança  [ogol] -> 2022-02-13 Primeira fase| Itabaiana 0x0 Confiança  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-26 Primeira fase|Grupo A Confiança 2x1 Itabaiana  [ogol] -> 2022-03-26 Primeira fase| Confiança 2x1 Itabaiana  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-03 Primeira fase|Grupo A Sergipe 1x1 Confiança  [ogol] -> 2022-02-03 Primeira fase| Sergipe 1x1 Confiança  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-12 Primeira fase|Grupo A Confiança 1x1 Sergipe  [ogol] -> 2022-03-12 Primeira fase| Confiança 1x1 Sergipe  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-26 Primeira fase|Grupo A Falcon FC 6x0 Frei Paulistano  [ogol] -> 2022-03-26 Primeira fase| Falcon FC 6x0 Frei Paulistano  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-12 Primeira fase|Grupo B Frei Paulistano 0x2 Falcon FC  [ogol] -> 2022-02-12 Primeira fase| Frei Paulistano 0x2 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-25 Primeira fase|Grupo A Itabaiana 2x1 Falcon FC  [ogol] -> 2022-02-25 Primeira fase| Itabaiana 2x1 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-25 Primeira fase|Grupo B Falcon FC 0x1 Itabaiana  [ogol] -> 2022-01-25 Primeira fase| Falcon FC 0x1 Itabaiana  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-09 Primeira fase|Grupo A Falcon FC 1x0 Sergipe  [ogol] -> 2022-03-09 Primeira fase| Falcon FC 1x0 Sergipe  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-15 Primeira fase|Grupo B Sergipe 2x1 Falcon FC  [ogol] -> 2022-01-15 Primeira fase| Sergipe 2x1 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 data,fase | 2022-04-07 Final| Falcon FC 1x2 Sergipe  [ogol] -> 2022-04-06 Terceira fase| Falcon FC 1x2 Sergipe  [RSSSF Brasil]
+MUDOU 2022 fase | 2022-04-09 Final| Sergipe 1x1 Falcon FC  [ogol] -> 2022-04-09 Terceira fase| Sergipe 1x1 Falcon FC  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-27 Primeira fase|Grupo A Lagarto 2x0 Frei Paulistano  [ogol] -> 2022-01-27 Primeira fase| Lagarto 2x0 Frei Paulistano  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-05 Primeira fase|Grupo A Frei Paulistano 0x2 Lagarto  [ogol] -> 2022-03-05 Primeira fase| Frei Paulistano 0x2 Lagarto  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-30 Primeira fase|Grupo A Frei Paulistano 2x1 Maruinense  [ogol] -> 2022-01-30 Primeira fase| Frei Paulistano 2x1 Maruinense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-12 Primeira fase|Grupo A Maruinense 1x4 Frei Paulistano  [ogol] -> 2022-03-12 Primeira fase| Maruinense 1x4 Frei Paulistano  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-05 Primeira fase|Grupo A Lagarto 1x2 Itabaiana  [ogol] -> 2022-02-05 Primeira fase| Lagarto 1x2 Itabaiana  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-20 Primeira fase|Grupo A Itabaiana 0x0 Lagarto  [ogol] -> 2022-03-20 Primeira fase| Itabaiana 0x0 Lagarto  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-01-16 Primeira fase|Grupo A Itabaiana 4x0 Maruinense  [ogol] -> 2022-01-16 Primeira fase| Itabaiana 4x0 Maruinense  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-20 Primeira fase|Grupo A Maruinense 0x2 Itabaiana  [ogol] -> 2022-02-20 Primeira fase| Maruinense 0x2 Itabaiana  [RSSSF Brasil]
+MUDOU 2022 data,fase | 2022-03-31 Semifinal| Sergipe 2x0 Itabaiana  [ogol] -> 2022-03-30 2º Turno - Semifinal| Sergipe 2x0 Itabaiana  [RSSSF Brasil]
+MUDOU 2022 fase | 2022-04-02 Semifinal| Itabaiana 1x0 Sergipe  [ogol] -> 2022-04-02 2º Turno - Semifinal| Itabaiana 1x0 Sergipe  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-26 Primeira fase|Grupo A Sergipe 2x1 Lagarto  [ogol] -> 2022-02-26 Primeira fase| Sergipe 2x1 Lagarto  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-26 Primeira fase|Grupo A Lagarto 0x2 Sergipe  [ogol] -> 2022-03-26 Primeira fase| Lagarto 0x2 Sergipe  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-02-09 Primeira fase|Grupo A Maruinense 1x1 Sergipe  [ogol] -> 2022-02-09 Primeira fase| Maruinense 1x1 Sergipe  [RSSSF Brasil]
+MUDOU 2022 grupo | 2022-03-22 Primeira fase|Grupo A Sergipe 9x0 Maruinense  [ogol] -> 2022-03-22 Primeira fase| Sergipe 9x0 Maruinense  [RSSSF Brasil]
+classificação 2005 América-SE situacao  -> rebaixado
+classificação 2005 Maruinense situacao  -> rebaixado
+classificação 2007 Lagartense situacao  -> rebaixado
+classificação 2007 Amadense situacao  -> rebaixado
+classificação 2010 Sete de Junho situacao  -> rebaixado
+classificação 2010 Riachuelo-SE situacao  -> rebaixado
+classificação 2022 Atlético Gloriense posicao 7 -> 6
+classificação 2022 Atlético Gloriense jogos 9 -> 10
+classificação 2022 Atlético Gloriense pontos 12 -> 15
+classificação 2022 Frei Paulistano posicao 6 -> 7
+classificação 2022 Maruinense jogos 9 -> 10
+clube mudou Amadense Tobias Barreto -> Tobias Barreto | ogol:Amadense:2001-2018|rsssf:Amadense:1992-2018|rsssf:Amadense att:2015 -> ogol:Amadense:2001-2018|rsssf:Amadense:1990-2018|rsssf:Amadense att:2015
+clube mudou Boca Júnior-SE Cristinapólis -> Cristinapólis | ogol:Boca Júnior-SE:2005-2022|rsssf:Boca Junior:2006|rsssf:Boca Júnior:2006-2021 -> ogol:Boca Júnior-SE:2005-2022|rsssf:Boca Junior:2006|rsssf:Boca Júnior:2005-2022
+clube mudou Falcon FC Barra dos Coqueiros -> Barra dos Coqueiros | ogol:Falcon FC:2022-2026|rsssf:Falcon:2023-2026|rsssf:Falcon FC:2024 -> ogol:Falcon FC:2022-2026|rsssf:Falcon:2022-2026|rsssf:Falcon FC:2024
+clube mudou Frei Paulistano Frei Paulo -> Frei Paulo | ogol:Frei Paulistano:2017-2023|rsssf:Frei Paulistano:2017-2023|rsssf:Freipaulistano:2019-2021 -> ogol:Frei Paulistano:2017-2023|rsssf:Frei Paulistano:2017-2023|rsssf:Freipaulistano:2019-2022
+clube mudou Guarany-SE Porto da Folha -> Porto da Folha | ogol:Guarany-SE:2002-2026|rsssf:Guarani:1998|rsssf:Guarany:1995-2026 -> ogol:Guarany-SE:2002-2026|rsssf:Guarani:1998|rsssf:Guarany:1990-2026
+clube mudou Lagartense Lagarto -> Lagarto | ogol:Lagartense:2001-2007|rsssf:Lagartense:1998-2006 -> ogol:Lagartense:2001-2007|rsssf:Lagartense:1998-2007
+clube mudou Maruinense Maruim -> Maruim | ogol:Maruinense:2001-2022|rsssf:Maruinense:1972-2021 -> ogol:Maruinense:2001-2022|rsssf:Maruinense:1972-2022
+clube mudou Olímpico-SE Itabaianinha -> Itabaianinha | ogol:Olímpico:2002-2024|rsssf:Olimpico:2006|rsssf:Olímpico:1993-2024|rsssf:Olímpico EC:1996|rsssf:Olímpico/I:2003 -> ogol:Olímpico:2002-2024|rsssf:Olimpico:2006|rsssf:Olímpico:1993-2024|rsssf:Olímpico EC:1996|rsssf:Olímpico-Ita:1997|rsssf:Olímpico/I:2003
+clube mudou Pirambu Pirambu -> Pirambu | fn:Olímpico:1968-1971|ogol:Pirambu:2007-2008|rsssf:Olímpico:1943-2000|rsssf:Olímpico FC:1996|rsssf:Pirambu:2006-2008 -> fn:Olímpico:1968-1971|ogol:Pirambu:2007-2008|rsssf:Olímpico:1943-2000|rsssf:Olímpico FC:1996|rsssf:Olímpico-Car:1997|rsssf:Olímpico-Lag:1997|rsssf:Pirambu:2006-2008
+clube mudou Riachuelo-SE Riachuelo -> Riachuelo | ogol:Riachuelo-SE:2002-2010|rsssf:Riachuelo:1943-2006 -> ogol:Riachuelo-SE:2002-2010|rsssf:Riachuelo:1943-2010
+clube mudou River Plate-SE Carmópolis -> Carmópolis | ogol:River Plate-SE:2010-2013|rsssf:River Plate:2011-2013 -> ogol:River Plate-SE:2010-2013|rsssf:River Plate:2010-2013
+clube mudou Santa Cruz (Estância) Estância -> Estância | fn:Santa Cruz:1969-1971|rsssf:Santa Cruz:1947-1989 -> fn:Santa Cruz:1969-1971|rsssf:Santa Cruz:1947-1990
+clube mudou São Cristóvão-SE São Cristóvão -> São Cristóvão | ogol:São Cristóvão-SE:2001-2009|rsssf:São Cristovão:2008|rsssf:São Cristóvão:2008-2009 -> ogol:São Cristóvão-SE:2001-2009|rsssf:São Cristovão:2008|rsssf:São Cristóvão:2007-2009
+clube mudou União-SE Propriá -> Propriá | rsssf:União:1992 -> rsssf:União:1991-1992
+gols com autor por temporada (mudou): [('2005', 0, 14), ('2010', 0, 275), ('2022', 0, 129)]
+fases que mudaram: [('1990', 'Fase única'), ('1991', '1º Turno'), ('1991', '1º Turno - Segunda fase'), ('1991', '2º Turno'), ('1991', '2º Turno - Desempate'), ('1991', '2º Turno - Final'), ('1991', '2º Turno - Segunda fase'), ('1997', 'Fase final'), ('1997', 'Primeira fase'), ('1997', 'Segunda fase'), ('1997', 'Terceira fase'), ('2005', 'Fase única'), ('2005', 'Primeira fase'), ('2007', 'Fase final'), ('2022', '2º Turno - Semifinal'), ('2022', 'Final'), ('2022', 'Semifinal'), ('2022', 'Terceira fase')]
+RESUMO [(('mudou:data', '2010'), 22), (('mudou:data,fase', '2022'), 3), (('mudou:fase', '2005'), 90), (('mudou:fase', '2022'), 3), (('mudou:fase,grupo', '2007'), 12), (('mudou:grupo', '2022'), 49), (('novo', '2022'), 1)]

@@ -1,0 +1,73 @@
+# bra-sc-1: 773deb0b x atual
+edições 102 -> 102; jogos 10322 -> 10324; linhas cf 1063 -> 1054
+clubes.csv: 130 -> 125; sumiram: ['Combinado de Laguna', 'Continental', 'Deodoro', 'Henrique Lage', 'Palestra', 'Sport Catharinense']; novos: ['Tiradentes (I)']
+1924: terceiro 'Continental'->'Internato' | gols 45->38 | ncf 10->5 | clubes nos jogos -['Continental', 'Deodoro', 'Figueirense', 'Palestra', 'Sport Catharinense'] +[]
+1929: vazias 1->0 | fora 0->1
+1935: terceiro 'Atlético Catarinense de Florianópolis'->'Avaí' | jogos 9->8 | gols 43->37 | ncf 8->5 | vazias 9->5 | clubes nos jogos -['Combinado de Laguna', 'Hercílio Luz', 'Marcílio Dias'] +[]
+1939: terceiro 'Hercílio Luz'->'Caxias-SC' | jogos 6->5 | gols 36->29 | ncf 7->6 | clubes nos jogos -['Avaí'] +[]
+1941: jogos 7->6 | gols 32->27
+1948: vazias 7->5
+1951: vazias 3->0 | fora 7->9
+1954: terceiro 'Hercílio Luz'->'Cruzeiro-SC' | jogos 14->19 | gols 84->94 | vazias 1->0 | clubes nos jogos -['Avaí', 'Henrique Lage', 'Hercílio Luz', 'Paysandu-SC'] +['Figueirense', 'Guaycurus', 'Lages', 'Tiradentes (I)']
+1959: vazias 14->2
+1960: vazias 20->7 | fora 0->5
+1961: vazias 13->0
+1962: vazias 18->3 | fora 0->4
+1964: vice 'Metropol'->'Internacional-SC' | cf_vice 'Metropol'->'Internacional-SC' | terceiro 'Hercílio Luz'->'Metropol'
+1966: vice 'Metropol'->'Comercial-SC' | cf_vice 'Metropol'->'Comercial-SC' | terceiro 'Comercial-SC'->'Metropol'
+1971: vazias 147->2
+1976: terceiro 'Figueirense'->'Avaí' | gols 413->411
+1978: vazias 4->1
+1982: vazias 191->82
+1987: vazias 34->2
+1988: vazias 87->0
+1992: vazias 2->0
+1993: terceiro 'Araranguá'->'Marcílio Dias'
+1997: vazias 14->1
+1998: vazias 115->1
+1999: vazias 163->2
+2019: terceiro 'Criciúma'->'Figueirense'
+2024: terceiro 'Barra-SC'->'Avaí'
+edições com mudança: 27
+
+## Varreduras no pacote atual
+contagem: {'data fora da temporada': 30, 'clube 2 jogos no mesmo dia': 9}
+data fora da temporada: 1929 1930-05-13 Adolpho Konder 3-7 Caxias-SC [Fase única]
+data fora da temporada: 1939 1940-05-03 Caxias-SC 1-2 Pery Ferroviário [Fase regional]
+data fora da temporada: 1939 1940-05-03 Figueirense 5-4 Hercílio Luz [Fase regional]
+data fora da temporada: 1939 1940-05-17 Figueirense 5-3 Pery Ferroviário [Final]
+data fora da temporada: 1949 1950-05-07 Avaí 1-4 Olímpico-SC [Final]
+data fora da temporada: 1950 1951-06-03 Figueirense 5-0 Ferroviário-SC [Fase única]
+data fora da temporada: 1951 1952-05-11 Hercílio Luz 1-2 Avaí [Primeira fase]
+data fora da temporada: 1951 1952-05-25 América-SC 4-1 Olímpico-SC [Primeira fase]
+data fora da temporada: 1951 1952-05-04 Aliados 2-2 Cruzeiro-SC [Segunda fase]
+data fora da temporada: 1951 1952-05-04 Duque de Caxias-SC 2-4 Olímpico-SC [Segunda fase]
+data fora da temporada: 1951 1952-06-01 Avaí 3-2 Hercílio Luz [Segunda fase]
+data fora da temporada: 1951 1952-06-01 Olímpico-SC 3-4 América-SC [Segunda fase]
+data fora da temporada: 1951 1952-05-04 Avaí 4-0 Estivadores [Quartas de final]
+data fora da temporada: 1951 1952-06-08 América-SC 1-1 Avaí [Final]
+data fora da temporada: 1951 1952-06-15 Avaí 0-4 América-SC [Final]
+data fora da temporada: 1957 1958-05-18 Hercílio Luz 3-1 Ypiranga-SC [Semifinal]
+data fora da temporada: 1957 1958-05-18 Carlos Renaux 6-1 Sadia [Semifinal]
+data fora da temporada: 1957 1958-05-25 Carlos Renaux 3-1 Hercílio Luz [Final]
+data fora da temporada: 1957 1958-06-01 Hercílio Luz 4-2 Carlos Renaux [Final]
+data fora da temporada: 1957 1958-06-08 Hercílio Luz 2-0 Carlos Renaux [Final]
+data fora da temporada: 1960 1961-06-18 Metropol 5-2 Caxias-SC [1º Turno]
+data fora da temporada: 1960 1961-06-25 Comercial-SC 1-2 Metropol [1º Turno]
+data fora da temporada: 1960 1961-07-02 Caxias-SC 4-1 Metropol [2º Turno]
+data fora da temporada: 1960 1961-07-09 Metropol 3-1 Comercial-SC [2º Turno]
+data fora da temporada: 1960 1961-07-16 Marcílio Dias 0-2 Metropol [2º Turno]
+data fora da temporada: 1962 1963-05-05 Marcílio Dias 1-2 Metropol [2º Turno]
+data fora da temporada: 1962 1963-05-12 Metropol 0-0 Almirante Barroso [2º Turno]
+data fora da temporada: 1962 1963-05-19 Metropol 1-0 Carlos Renaux [2º Turno]
+data fora da temporada: 1962 1963-05-26 América-SC 1-3 Metropol [2º Turno]
+data fora da temporada: 1980 1981-05-28 Marcílio Dias 0-1 Figueirense [Fase final]
+clube 2 jogos no mesmo dia: 1950 1951-03-11 Figueirense: Figueirense 5-0 Ferroviário-SC; Carlos Renaux 1-0 Figueirense
+clube 2 jogos no mesmo dia: 1959 1959-07-04 Baependi: Baependi 4-2 Seleto-SC; América-SC 3-0 Baependi
+clube 2 jogos no mesmo dia: 1959 1959-07-04 Seleto-SC: Baependi 4-2 Seleto-SC; América-SC 5-0 Seleto-SC
+clube 2 jogos no mesmo dia: 1959 1959-07-04 América-SC: Vasto Verde 1-4 América-SC; América-SC 5-0 Seleto-SC; Blumenau 2-1 América-SC; América-SC 3-0 Baependi; América-SC 1-0 Caxias-SC
+clube 2 jogos no mesmo dia: 1959 1959-07-25 América-SC: América-SC 5-1 Vasto Verde; Seleto-SC 0-4 América-SC; América-SC 4-1 Blumenau
+clube 2 jogos no mesmo dia: 1964 1964-03-29 Guarani (Blumenau): Olímpico-SC 2-1 Guarani (Blumenau); Santa Cruz-SC 4-1 Guarani (Blumenau)
+clube 2 jogos no mesmo dia: 1981 1981-07-19 Chapecoense: Chapecoense 1-1 Avaí; Paysandu-SC 4-3 Chapecoense
+clube 2 jogos no mesmo dia: 1992 1992-09-29 Figueirense: Figueirense 2-0 Concórdia; Internacional-SC 1-0 Figueirense
+clube 2 jogos no mesmo dia: 1992 1992-09-29 Concórdia: Figueirense 2-0 Concórdia; Concórdia 1-0 Juventus Jaraguá

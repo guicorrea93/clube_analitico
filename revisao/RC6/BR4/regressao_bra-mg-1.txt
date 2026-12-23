@@ -1,0 +1,86 @@
+# bra-mg-1: 773deb0b x atual
+edições 113 -> 113; jogos 11516 -> 11518; linhas cf 1287 -> 1287
+clubes.csv: 96 -> 96; sumiram: []; novos: []
+1937: jogos 34->33 | gols 99->96
+1940: jogos 22->23
+1956: cf_vice 'Democrata-SL'->''
+1973: jogos 124->125 | gols 268->270
+1982: jogos 199->200 | gols 390->393
+2025: terceiro 'Cruzeiro'->'Tombense'
+edições com mudança: 6
+
+## Varreduras no pacote atual
+contagem: {'data fora da temporada': 57, 'jogo repetido (mesmo dia, mesmos clubes) x2': 1, 'clube 2 jogos no mesmo dia': 15}
+data fora da temporada: 1955 1956-05-06 Villa Nova-MG 1-3 Democrata-SL [Fase final]
+data fora da temporada: 1955 1956-05-10 Atlético-MG 4-1 Villa Nova-MG [Fase final]
+data fora da temporada: 1955 1956-05-13 Democrata-SL 0-1 Atlético-MG [Fase final]
+data fora da temporada: 1955 1956-05-20 Atlético-MG 4-0 Democrata-SL [Fase final]
+data fora da temporada: 1955 1956-05-25 Democrata-SL 2-1 Villa Nova-MG [Fase final]
+data fora da temporada: 1955 1956-06-03 Atlético-MG 3-0 Villa Nova-MG [Fase final]
+data fora da temporada: 1956 1957-05-02 América-MG 2-2 Democrata-SL [Segunda fase]
+data fora da temporada: 1956 1957-05-05 Villa Nova-MG 2-0 América-MG [Segunda fase]
+data fora da temporada: 1956 1957-05-05 Sete de Setembro-MG 3-1 Meridional [Segunda fase]
+data fora da temporada: 1956 1957-05-12 Atlético-MG 1-0 América-MG [Segunda fase]
+data fora da temporada: 1956 1957-05-19 Sete de Setembro-MG 2-4 América-MG [Segunda fase]
+data fora da temporada: 1956 1957-05-23 Atlético-MG 1-1 Cruzeiro [Final]
+data fora da temporada: 1956 1957-05-26 Cruzeiro 0-0 Atlético-MG [Final]
+data fora da temporada: 1956 1957-06-02 Cruzeiro 0-1 Atlético-MG [Final]
+data fora da temporada: 1961 1962-05-13 Renascença 2-3 Bela Vista-MG [Primeira fase - Desempate]
+data fora da temporada: 1961 1962-05-17 Bela Vista-MG 1-4 Renascença [Primeira fase - Desempate]
+data fora da temporada: 1961 1962-05-19 Renascença 2-0 Bela Vista-MG [Primeira fase - Desempate]
+data fora da temporada: 1972 1971-08-08 Fluminense-MG 1-1 União Tijucana [Fase classificatória]
+data fora da temporada: 1972 1971-08-08 Uberaba 2-0 Araguari [Fase classificatória]
+data fora da temporada: 1972 1971-08-15 União Tijucana 0-2 Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-08-15 Nacional Uberaba 0-1 Fluminense-MG [Fase classificatória]
+data fora da temporada: 1972 1971-08-22 Nacional Uberaba 2-0 Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-08-22 Araguari 3-1 União Tijucana [Fase classificatória]
+data fora da temporada: 1972 1971-08-28 Araguari 2-2 Fluminense-MG [Fase classificatória]
+data fora da temporada: 1972 1971-08-29 União Tijucana 2-3 Nacional Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-09-07 Nacional Uberaba 2-0 Araguari [Fase classificatória]
+data fora da temporada: 1972 1971-09-07 Fluminense-MG 2-1 Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-09-12 Araguari 1-1 Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-09-12 União Tijucana 0-1 Fluminense-MG [Fase classificatória]
+data fora da temporada: 1972 1971-09-19 Uberaba 3-0 União Tijucana [Fase classificatória]
+data fora da temporada: 1972 1971-09-19 Fluminense-MG 1-0 Nacional Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-09-26 Uberaba 1-1 Nacional Uberaba [Fase classificatória]
+data fora da temporada: 1972 1971-09-26 União Tijucana 2-1 Araguari [Fase classificatória]
+data fora da temporada: 1972 1971-08-07 Fabril 1-0 Flamengo FC-MG [Fase classificatória]
+data fora da temporada: 1972 1971-08-07 Atl. Três Corações 1-1 Caldense [Fase classificatória]
+data fora da temporada: 1972 1971-08-15 Flamengo FC-MG 0-0 Atl. Três Corações [Fase classificatória]
+data fora da temporada: 1972 1971-08-15 Caldense 1-1 Fabril [Fase classificatória]
+data fora da temporada: 1972 1971-08-22 Fabril 1-1 Atl. Três Corações [Fase classificatória]
+data fora da temporada: 1972 1971-08-22 Flamengo FC-MG 3-0 Caldense [Fase classificatória]
+data fora da temporada: 1972 1971-09-12 Flamengo FC-MG 2-1 Fabril [Fase classificatória]
+data fora da temporada: 1972 1971-09-12 Caldense 1-0 Atl. Três Corações [Fase classificatória]
+data fora da temporada: 1972 1971-09-19 Atl. Três Corações 2-0 Flamengo FC-MG [Fase classificatória]
+data fora da temporada: 1972 1971-09-19 Fabril 0-3 Caldense [Fase classificatória]
+data fora da temporada: 1972 1971-09-26 Caldense 1-0 Flamengo FC-MG [Fase classificatória]
+data fora da temporada: 1972 1971-09-26 Atl. Três Corações 1-0 Fabril [Fase classificatória]
+data fora da temporada: 1972 1971-08-08 Nacional Atl. Muriaé 1-0 Democrata-SL [Fase classificatória]
+data fora da temporada: 1972 1971-08-08 Cassimiro de Abreu 6-0 Formiga [Fase classificatória]
+data fora da temporada: 1972 1971-08-15 Formiga 0-3 Nacional Atl. Muriaé [Fase classificatória]
+data fora da temporada: 1972 1971-08-15 Democrata-SL 2-1 Cassimiro de Abreu [Fase classificatória]
+data fora da temporada: 1972 1971-08-22 Cassimiro de Abreu 1-1 Nacional Atl. Muriaé [Fase classificatória]
+data fora da temporada: 1972 1971-08-22 Democrata-SL 2-0 Formiga [Fase classificatória]
+data fora da temporada: 1972 1971-09-12 Democrata-SL 1-0 Nacional Atl. Muriaé [Fase classificatória]
+data fora da temporada: 1972 1971-09-12 Formiga 0-3 Cassimiro de Abreu [Fase classificatória]
+data fora da temporada: 1972 1971-09-19 Cassimiro de Abreu 0-1 Democrata-SL [Fase classificatória]
+data fora da temporada: 1972 1971-09-19 Nacional Atl. Muriaé 2-1 Formiga [Fase classificatória]
+data fora da temporada: 1972 1971-09-26 Nacional Atl. Muriaé 1-0 Cassimiro de Abreu [Fase classificatória]
+data fora da temporada: 1972 1971-09-26 Formiga 0-3 Democrata-SL [Fase classificatória]
+jogo repetido (mesmo dia, mesmos clubes) x2: 1940 1940-12-29 Atlético-MG x Cruzeiro
+clube 2 jogos no mesmo dia: 1933 1933-12-10 Sport-MG: Sport-MG - Siderúrgica; Sport-MG 3-5 Tupynambás
+clube 2 jogos no mesmo dia: 1959 1959-07-05 Asas: Asas 1-2 Bela Vista-MG; Pedro Leopoldo FC 3-2 Asas; Guarani-MG 2-1 Asas
+clube 2 jogos no mesmo dia: 1959 1959-07-05 Curvelo: Curvelo 3-1 Guarani-MG; Democrata-SL 3-0 Curvelo
+clube 2 jogos no mesmo dia: 1959 1959-07-05 Guarani-MG: Curvelo 3-1 Guarani-MG; Guarani-MG 2-1 Asas
+clube 2 jogos no mesmo dia: 1974 1974-08-21 Cruzeiro: Cruzeiro 0-0 Villa Nova-MG; Cruzeiro 5-0 Atl. Três Corações
+clube 2 jogos no mesmo dia: 1974 1974-08-21 Atl. Três Corações: Atl. Três Corações 0-0 Valeriodoce; Uberlândia 1-1 Atl. Três Corações; Cruzeiro 5-0 Atl. Três Corações
+clube 2 jogos no mesmo dia: 1976 1976-07-25 América-MG: América-MG 5-1 Guarani-MG; América-MG - Uberlândia
+clube 2 jogos no mesmo dia: 1976 1976-07-25 Guarani-MG: América-MG 5-1 Guarani-MG; Cruzeiro - Guarani-MG
+clube 2 jogos no mesmo dia: 1976 1976-07-25 Atlético-MG: Atlético-MG 1-1 Cruzeiro; Atlético-MG - Caldense
+clube 2 jogos no mesmo dia: 1976 1976-07-25 Cruzeiro: Atlético-MG 1-1 Cruzeiro; Cruzeiro - Guarani-MG
+clube 2 jogos no mesmo dia: 1976 1976-07-25 Caldense: Caldense 1-0 Uberlândia; Atlético-MG - Caldense
+clube 2 jogos no mesmo dia: 1976 1976-07-25 Uberlândia: Caldense 1-0 Uberlândia; América-MG - Uberlândia
+clube 2 jogos no mesmo dia: 1981 1981-06-18 Uberaba: América-MG 1-0 Uberaba; Democrata-GV 1-1 Uberaba
+clube 2 jogos no mesmo dia: 1985 1985-08-18 Cruzeiro: Cruzeiro 0-0 América-MG; Cruzeiro 4-2 Uberaba
+clube 2 jogos no mesmo dia: 1988 1988-06-26 Cruzeiro: Rio Branco-MG 1-0 Cruzeiro; América-MG 2-2 Cruzeiro

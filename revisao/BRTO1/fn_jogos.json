@@ -1,0 +1,7996 @@
+{
+"bra-to-1": {
+"1993": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D55562FA4398E88846BA16D4A6922F88&lang=pt-br",
+"jogos": [
+{
+"fase": "Fase Única",
+"data": "03/04/1993",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "04/04/1993",
+"mandante": "Kaburé",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "04/04/1993",
+"mandante": "União Araguainense",
+"placar": "3-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "04/04/1993",
+"mandante": "Alvorada",
+"placar": "1-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "11/04/1993",
+"mandante": "Tocantinópolis",
+"placar": "3-2",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "11/04/1993",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "11/04/1993",
+"mandante": "Intercap",
+"placar": "0-0",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "11/04/1993",
+"mandante": "Miracema",
+"placar": "0-5",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "18/04/1993",
+"mandante": "União Araguainense",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "18/04/1993",
+"mandante": "Tocantins(M)",
+"placar": "1-2",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "18/04/1993",
+"mandante": "Intercap",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "18/04/1993",
+"mandante": "Alvorada",
+"placar": "1-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "25/04/1993",
+"mandante": "Kaburé",
+"placar": "0-1",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "25/04/1993",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "25/04/1993",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "25/04/1993",
+"mandante": "Miracema",
+"placar": "2-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "02/05/1993",
+"mandante": "Tocantins(M)",
+"placar": "1-3",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "02/05/1993",
+"mandante": "Alvorada",
+"placar": "1-0",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "02/05/1993",
+"mandante": "Kaburé",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "02/05/1993",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "09/05/1993",
+"mandante": "Kaburé",
+"placar": "3-0",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "09/05/1993",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "09/05/1993",
+"mandante": "Intercap",
+"placar": "4-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "09/05/1993",
+"mandante": "União Araguainense",
+"placar": "0-3",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "16/05/1993",
+"mandante": "Miracema",
+"placar": "2-6",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "16/05/1993",
+"mandante": "Alvorada",
+"placar": "0-4",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "16/05/1993",
+"mandante": "Tocantinópolis",
+"placar": "3-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "16/05/1993",
+"mandante": "Intercap",
+"placar": "1-0",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "22/05/1993",
+"mandante": "Miracema",
+"placar": "2-2",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "23/05/1993",
+"mandante": "Intercap",
+"placar": "1-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "23/05/1993",
+"mandante": "Tocantins(M)",
+"placar": "1-0",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "23/05/1993",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "30/05/1993",
+"mandante": "Tocantins(M)",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "30/05/1993",
+"mandante": "Alvorada",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "30/05/1993",
+"mandante": "Kaburé",
+"placar": "0-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "30/05/1993",
+"mandante": "União Araguainense",
+"placar": "3-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "06/06/1993",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "06/06/1993",
+"mandante": "Kaburé",
+"placar": "1-1",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "06/06/1993",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "06/06/1993",
+"mandante": "Miracema",
+"placar": "2-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "10/06/1993",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "10/06/1993",
+"mandante": "Intercap",
+"placar": "1-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "10/06/1993",
+"mandante": "Alvorada",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "10/06/1993",
+"mandante": "União Araguainense",
+"placar": "1-1",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "13/06/1993",
+"mandante": "Intercap",
+"placar": "0-1",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "13/06/1993",
+"mandante": "Miracema",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "13/06/1993",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "13/06/1993",
+"mandante": "União Araguainense",
+"placar": "0-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "20/06/1993",
+"mandante": "Alvorada",
+"placar": "0-0",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "20/06/1993",
+"mandante": "Miracema",
+"placar": "1-2",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "20/06/1993",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "20/06/1993",
+"mandante": "Tocantinópolis",
+"placar": "3-1",
+"visitante": "União Araguainense",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "27/06/1993",
+"mandante": "Kaburé",
+"placar": "0-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "27/06/1993",
+"mandante": "Tocantins(M)",
+"placar": "1-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "27/06/1993",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "Fase Única",
+"data": "27/06/1993",
+"mandante": "União Araguainense",
+"placar": "0-1",
+"visitante": "Intercap",
+"nota": ""
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"1995": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=343E38C83563D036E047ACBFBDC459D6&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1997": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C8BE6857FC2EB506A20D228EAAC68685&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1999": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E0B72CFAB73BE658D56926751B400F56&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "11/09/1999",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/09/1999",
+"mandante": "Intercap",
+"placar": "1-3",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/09/1999",
+"mandante": "Intercap",
+"placar": "0-0",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/09/1999",
+"mandante": "Clube dos Trinta",
+"placar": "2-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/09/1999",
+"mandante": "Clube dos Trinta",
+"placar": "0-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/09/1999",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/10/1999",
+"mandante": "Intercap",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/10/1999",
+"mandante": "Interporto",
+"placar": "5-2",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/10/1999",
+"mandante": "Clube dos Trinta",
+"placar": "4-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/10/1999",
+"mandante": "Interporto",
+"placar": "7-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/10/1999",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/10/1999",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/10/1999",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/10/1999",
+"mandante": "Clube dos Trinta",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/10/1999",
+"mandante": "Clube dos Trinta",
+"placar": "2-2",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/10/1999",
+"mandante": "Clube dos Trinta",
+"placar": "1-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/10/1999",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/10/1999",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/10/1999",
+"mandante": "Interporto",
+"placar": "3-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/10/1999",
+"mandante": "Intercap",
+"placar": "1-4",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/11/1999",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/11/1999",
+"mandante": "Intercap",
+"placar": "0-2",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/11/1999",
+"mandante": "Palmas",
+"placar": "5-0",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/11/1999",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/11/1999",
+"mandante": "Clube dos Trinta",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/11/1999",
+"mandante": "Intercap",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/11/1999",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/11/1999",
+"mandante": "Interporto",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/11/1999",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/11/1999",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "28/11/1999",
+"mandante": "Clube dos Trinta",
+"placar": "3-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "28/11/1999",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "05/12/1999",
+"mandante": "Interporto",
+"placar": "5-0",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "05/12/1999",
+"mandante": "Palmas",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "12/12/1999",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "18/12/1999",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Interporto",
+"nota": "[Pen 3-4] [Adauto 58, Fábio Canela 72] [O Interporto sagrou-se campeão tocantinense.]"
+}
+],
+"status": "Finalizado e com pendências"
+},
+"2001": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6D0DBA93745EF7557D9D4F693DFECB02&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2003": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=909DF9095C59E7FE4EF60DC0F4E3CD17&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2005": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DF629D2F06524EF5DC5B7833767CC876&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "19/03/2005",
+"mandante": "Atlético",
+"placar": "0-3",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2005",
+"mandante": "Alvorada",
+"placar": "3-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2005",
+"mandante": "Araguaína",
+"placar": "4-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2005",
+"mandante": "Palmas",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2005",
+"mandante": "Intercap",
+"placar": "1-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2005",
+"mandante": "Colinas",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Joãozinho]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/03/2005",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2005",
+"mandante": "Gurupi",
+"placar": "3-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2005",
+"mandante": "Tocantinópolis",
+"placar": "4-0",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2005",
+"mandante": "Miracema",
+"placar": "1-3",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2005",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2005",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2005",
+"mandante": "Atlético",
+"placar": "5-4",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2005",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2005",
+"mandante": "Alvorada",
+"placar": "1-5",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/03/2005",
+"mandante": "Miracema",
+"placar": "1-2",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/03/2005",
+"mandante": "Alvorada",
+"placar": "0-1",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2005",
+"mandante": "Intercap",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2005",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2005",
+"mandante": "Gurupi",
+"placar": "4-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2005",
+"mandante": "Colinas",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2005",
+"mandante": "Atlético",
+"placar": "1-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2005",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2005",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2005",
+"mandante": "Araguaína",
+"placar": "5-0",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/2005",
+"mandante": "Palmas",
+"placar": "7-0",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2005",
+"mandante": "Atlético",
+"placar": "2-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2005",
+"mandante": "Gurupi",
+"placar": "4-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2005",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2005",
+"mandante": "Intercap",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2005",
+"mandante": "Colinas",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2005",
+"mandante": "Interporto",
+"placar": "3-2",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2005",
+"mandante": "Atlético",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2005",
+"mandante": "Miracema",
+"placar": "2-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2005",
+"mandante": "Alvorada",
+"placar": "3-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/2005",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Foto 1: Quezado (e) e Josemar cercam jogador do Interporto em jogo com duas expulsões .]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2005",
+"mandante": "Intercap",
+"placar": "1-2",
+"visitante": "Colinas",
+"nota": "[Lourival | Ânderson, Wilsinho]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2005",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Éder | Heder]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2005",
+"mandante": "Alvorada",
+"placar": "3-3",
+"visitante": "Miracema",
+"nota": "[Sinésio, Silvanito, Didi | Ronaldinho, Tiago, Marabá]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2005",
+"mandante": "Atlético",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2005",
+"mandante": "Colinas",
+"placar": "3-0",
+"visitante": "Alvorada",
+"nota": "[Gleydson, Wilsinho, Gaúcho]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2005",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Lima 90+4 | Éder 1Tp]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2005",
+"mandante": "Tocantinópolis",
+"placar": "3-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2005",
+"mandante": "Miracema",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2005",
+"mandante": "Gurupi",
+"placar": "3-2",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2005",
+"mandante": "Miracema",
+"placar": "1-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2005",
+"mandante": "Colinas",
+"placar": "2-0",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2005",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2005",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2005",
+"mandante": "Gurupi",
+"placar": "2-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2005",
+"mandante": "Atlético",
+"placar": "3-3",
+"visitante": "Interporto",
+"nota": "[Miza 12, Marksuel 17, Everaldo 65 | Rivanilton 25p, Da Silva 36, Lima]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2005",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2005",
+"mandante": "Alvorada",
+"placar": "0-4",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2005",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2005",
+"mandante": "Intercap",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2005",
+"mandante": "Colinas",
+"placar": "4-2",
+"visitante": "Interporto",
+"nota": "[Wilsinho (2), Gleydson, Jessé | Cleber, Rivanilton]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2005",
+"mandante": "Miracema",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Alex | Mael]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2005",
+"mandante": "Araguaína",
+"placar": "4-1",
+"visitante": "Atlético",
+"nota": "[Éder (2) ?, 53, Preá (2) ?, 75 | Adeildo] [Interrompido no intervalo devido a problemas com a iluminação (estava 2-1)] [Jogo concluído em 28/04/2005]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2005",
+"mandante": "Gurupi",
+"placar": "4-0",
+"visitante": "Alvorada",
+"nota": "[Tonzim (2), Hermeson, Daniel Gibi] [O jogo foi finalizado aos 14 do segundo tempo por falta de jogadores do Alvorada (3 expulsões e um jogador lesionado)]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2005",
+"mandante": "Intercap",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": "[Vivaldo 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2005",
+"mandante": "Colinas",
+"placar": "5-1",
+"visitante": "Miracema",
+"nota": "[Vitor (2), Wilsinho, Alex, Fábio Canela]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2005",
+"mandante": "Interporto",
+"placar": "4-3",
+"visitante": "Intercap",
+"nota": "[Luciano, Lima, Da Silva, Rivanilton | Lourival (2), Ronaldo]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2005",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Sandro 15, Kássio 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2005",
+"mandante": "Tocantinópolis",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2005",
+"mandante": "Atlético",
+"placar": "2-0",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2005",
+"mandante": "Palmas",
+"placar": "2-1",
+"visitante": "Tocantinópolis",
+"nota": "[Gilson 08, Valdo 83 | Marquinhos 51]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2005",
+"mandante": "Miracema",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Tiago | Lima]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2005",
+"mandante": "Alvorada",
+"placar": "0-4",
+"visitante": "Araguaína",
+"nota": "[Mário, Éder, Washington, Preá]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2005",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Colinas",
+"nota": "[Hugo, Daniel Gibi, Eduardo | Gaúcho]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2005",
+"mandante": "Intercap",
+"placar": "1-1",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2005",
+"mandante": "Colinas",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Gaúcho 22p]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2005",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Cleber 20]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2005",
+"mandante": "Miracema",
+"placar": "3-4",
+"visitante": "Atlético",
+"nota": "[Alexandre (2), Renatinho | Everaldo, Eudes, Renatinho, Raphael]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/2005",
+"mandante": "Alvorada",
+"placar": "1-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/2005",
+"mandante": "Araguaína",
+"placar": "6-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/05/2005",
+"mandante": "Palmas",
+"placar": "3-1",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2005",
+"mandante": "Gurupi",
+"placar": "6-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2005",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2005",
+"mandante": "Araguaína",
+"placar": "0-1",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2005",
+"mandante": "Intercap",
+"placar": "4-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2005",
+"mandante": "Colinas",
+"placar": "3-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2005",
+"mandante": "Interporto",
+"placar": "1-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2005",
+"mandante": "Miracema",
+"placar": "5-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2005",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "Atlético",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2005",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2005",
+"mandante": "Alvorada",
+"placar": "1-2",
+"visitante": "Colinas",
+"nota": "[O jogo foi encerrado aos 30 do segundo tempo por falta de segurança]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2005",
+"mandante": "Araguaína",
+"placar": "0-2",
+"visitante": "Interporto",
+"nota": "[Lima 69, Da Silva 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2005",
+"mandante": "Intercap",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2005",
+"mandante": "Palmas",
+"placar": "6-2",
+"visitante": "Miracema",
+"nota": "[Gil Bala (2) 10, ?, Joãozinho 22, Jardel 27, Marcelo Goianira 61, Neuran 68 | Juninho 17, Sandro 28p]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2005",
+"mandante": "Atlético",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/05/2005",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Colinas",
+"nota": "[Gaúcho 14p]"
+},
+{
+"fase": "2ª Fase",
+"data": "28/05/2005",
+"mandante": "Gurupi",
+"placar": "1-4",
+"visitante": "Araguaína",
+"nota": "[Tonzim 89p | Wellington, Francisco Ivo, Éder (2) 10p, 48]"
+},
+{
+"fase": "2ª Fase",
+"data": "01/06/2005",
+"mandante": "Palmas",
+"placar": "1-4",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "01/06/2005",
+"mandante": "Colinas",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2005",
+"mandante": "Colinas",
+"placar": "3-2",
+"visitante": "Araguaína",
+"nota": "[Gleydson, Ânderson, Jessé | Arthur, Éder]"
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2005",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[Daniel Gibi 26, Tonzim 52 | Joãozinho 45p]"
+},
+{
+"fase": "2ª Fase",
+"data": "08/06/2005",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Colinas",
+"nota": "[Guará 67]"
+},
+{
+"fase": "2ª Fase",
+"data": "08/06/2005",
+"mandante": "Palmas",
+"placar": "4-0",
+"visitante": "Gurupi",
+"nota": "[Marcelo Goianira 20, Arismar 35, Gilson (2) 42, 62] [Fig 1: Kássio é puxado pela camisa pelo zagueiro do Gurupi]"
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/2005",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/2005",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "18/06/2005",
+"mandante": "Colinas",
+"placar": "2-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "18/06/2005",
+"mandante": "Araguaína",
+"placar": "2-4",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "22/06/2005",
+"mandante": "Araguaína",
+"placar": "2-2",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "25/06/2005",
+"mandante": "Colinas",
+"placar": "2-1",
+"visitante": "Araguaína",
+"nota": ""
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2007": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A94BD940DA7EB82D2F421ED987570FDD&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "03/03/2007",
+"mandante": "Juventude",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2007",
+"mandante": "Tocantins",
+"placar": "0-4",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2007",
+"mandante": "Tocantins(M)",
+"placar": "1-0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2007",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2007",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Paraíso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2007",
+"mandante": "Gurupi",
+"placar": "4-0",
+"visitante": "Ipiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2007",
+"mandante": "Kaburé",
+"placar": "0-4",
+"visitante": "Tocantins(M)",
+"nota": "[Renan, Bibite, Jean, Luciano]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2007",
+"mandante": "Palmas",
+"placar": "3-2",
+"visitante": "Gurupi",
+"nota": "[Maciel 13, Joãozinho 18, Mesaqui 38 | Éder (2) 51, 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2007",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Tocantins",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2007",
+"mandante": "Araguaína",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Thássio 31 | Clayton 39, Jócion 74]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2007",
+"mandante": "Ipiranga",
+"placar": "2-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2007",
+"mandante": "Paraíso",
+"placar": "3-1",
+"visitante": "Juventude",
+"nota": "[Oliveira 25, Lucas 79, Bidão 86 | Henrique 49]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2007",
+"mandante": "Tocantins",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Daniel 75f]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2007",
+"mandante": "Kaburé",
+"placar": "3-0",
+"visitante": "São José",
+"nota": "[Cristiano 28, Renato 60, Jarílson 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2007",
+"mandante": "Tocantins(M)",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": "[Ronaldo 85 | Thássio 30, Paraguaio 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2007",
+"mandante": "Palmas",
+"placar": "2-1",
+"visitante": "Ipiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2007",
+"mandante": "Gurupi",
+"placar": "3-2",
+"visitante": "Paraíso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2007",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Juventude",
+"nota": "[Alexandre 48, Baia 58 | Renan 21, Cledson 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2007",
+"mandante": "Juventude",
+"placar": "1-1",
+"visitante": "Ipiranga",
+"nota": "[Ticha 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2007",
+"mandante": "Gurupi",
+"placar": "5-2",
+"visitante": "Interporto",
+"nota": "[Kemps 10, Halloys 14, Hemerson 26, Heder 86, Arismar 90+2 | Rafael Santos 23p, Marcone 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2007",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "São José",
+"nota": "[Ricardinho, Carrapeta]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2007",
+"mandante": "Tocantins(M)",
+"placar": "2-0",
+"visitante": "Tocantins",
+"nota": "[Thiago, Jean]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2007",
+"mandante": "Araguaína",
+"placar": "5-1",
+"visitante": "Kaburé",
+"nota": "[Paraguaio (3) 41, 65, 73, Fernando 44, Leandro César 67 | Luciano 04]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2007",
+"mandante": "Paraíso",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2007",
+"mandante": "São José",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Juliano 18f, Bonfim 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2007",
+"mandante": "Tocantins",
+"placar": "1-1",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2007",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Tocantins(M)",
+"nota": "[Jean ?p]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2007",
+"mandante": "Ipiranga",
+"placar": "1-0",
+"visitante": "Paraíso",
+"nota": "[Itamar]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2007",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": "[Ponciano (2), Rafael Santos | Joãozinho]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2007",
+"mandante": "Palmas",
+"placar": "3-0",
+"visitante": "Paraíso",
+"nota": "[Júnior (2) 12, 14, Sandro Maranhão 31]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2007",
+"mandante": "Kaburé",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": "[Vitinho 46]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2007",
+"mandante": "Ipiranga",
+"placar": "1-2",
+"visitante": "Juventude",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2007",
+"mandante": "Interporto",
+"placar": "0-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2007",
+"mandante": "São José",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2007",
+"mandante": "Tocantins",
+"placar": "0-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2007",
+"mandante": "Kaburé",
+"placar": "0-3",
+"visitante": "Tocantins",
+"nota": "[Jhonny (3) 14, 32, 61]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2007",
+"mandante": "Palmas",
+"placar": "6-0",
+"visitante": "Interporto",
+"nota": "[Valdo (2) 06, 66, Gil Bala (4) 15, 22, 25, 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2007",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2007",
+"mandante": "Tocantins(M)",
+"placar": "3-3",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2007",
+"mandante": "Gurupi",
+"placar": "4-1",
+"visitante": "Juventude",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2007",
+"mandante": "Paraíso",
+"placar": "2-1",
+"visitante": "Ipiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2007",
+"mandante": "Juventude",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2007",
+"mandante": "São José",
+"placar": "0-2",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2007",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2007",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Tocantins",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2007",
+"mandante": "Paraíso",
+"placar": "1-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2007",
+"mandante": "Ipiranga",
+"placar": "3-3",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2007",
+"mandante": "Juventude",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2007",
+"mandante": "Tocantins",
+"placar": "3-2",
+"visitante": "São José",
+"nota": "[Cleuber 37, Jhonny (2) 44, 66 | Juliano 30p, Jairo 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2007",
+"mandante": "Juventude",
+"placar": "0-0",
+"visitante": "Paraíso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2007",
+"mandante": "Tocantins(M)",
+"placar": "3-1",
+"visitante": "Kaburé",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2007",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2007",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Ipiranga",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2007",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2007",
+"mandante": "São José",
+"placar": "1-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2007",
+"mandante": "Paraíso",
+"placar": "3-1",
+"visitante": "Interporto",
+"nota": "[Dúvida] [3-1?]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2007",
+"mandante": "Ipiranga",
+"placar": "1-2",
+"visitante": "Gurupi",
+"nota": "[Dúvida] [1-1?]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2007",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Juventude",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2007",
+"mandante": "Kaburé",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2007",
+"mandante": "Araguaína",
+"placar": "3-0",
+"visitante": "Tocantins",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "06/05/2007",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "06/05/2007",
+"mandante": "Paraíso",
+"placar": "1-2",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "06/05/2007",
+"mandante": "Kaburé",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "06/05/2007",
+"mandante": "Juventude",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "13/05/2007",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": "[Pen 3-1]"
+},
+{
+"fase": "2ª Fase",
+"data": "13/05/2007",
+"mandante": "Tocantins(M)",
+"placar": "1-2",
+"visitante": "Paraíso",
+"nota": "[Pen 9-8]"
+},
+{
+"fase": "2ª Fase",
+"data": "13/05/2007",
+"mandante": "Araguaína",
+"placar": "3-1",
+"visitante": "Juventude",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "13/05/2007",
+"mandante": "Gurupi",
+"placar": "2-2",
+"visitante": "Kaburé",
+"nota": "[Pen 4-5] [O Kaburé foi posteriormente eliminado por escalar Cassius irregularmente]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "20/05/2007",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "27/05/2007",
+"mandante": "Tocantins(M)",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Jean]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "27/05/2007",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": "[Maciel 89 | Fernando 33, Klaif 35]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "30/05/2007",
+"mandante": "Gurupi",
+"placar": "1-3",
+"visitante": "Palmas",
+"nota": "[Arismar 19 | Alysson (2) 23, 47, Gabriel 73]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "03/06/2007",
+"mandante": "Palmas",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": "[Gil Bala (2) 56, 77 | Alexandre 27]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "03/06/2007",
+"mandante": "Araguaína",
+"placar": "3-2",
+"visitante": "Gurupi",
+"nota": "[Leandro César 53, Paraguaio 55, Daniel Gibi 85 | Luciano 08, Tozin 82p]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "07/06/2007",
+"mandante": "Tocantins(M)",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "07/06/2007",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Araguaína",
+"nota": "[Renato 44, Éder (2) 64, 77 | Klaif 29]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "10/06/2007",
+"mandante": "Palmas",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Gabriel | Éder]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "10/06/2007",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Araguaína",
+"nota": "[Jairo (2) 14p, 90p | Paraguaio 44p]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "17/06/2007",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[Renato, Paraguaio | Heraldo]"
+},
+{
+"fase": "3ª Fase - Quadrangular Final",
+"data": "17/06/2007",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Tocantins(M)",
+"nota": "[Éder]"
+},
+{
+"fase": "4ª Fase - Final",
+"data": "24/06/2007",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": "[Moacir 58]"
+},
+{
+"fase": "4ª Fase - Final",
+"data": "01/07/2007",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": "[Leandro César 34 | Valdo 76] [Palmas campeão tocantinense]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2016": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3A8F408783D57DF9FD0D14C10FB6ECDE&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "09/04/2016",
+"mandante": "Ricanato",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Henrique Café 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2016",
+"mandante": "Paraíso",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": "[Hugo 36, Tião 46, Célio Mata Boi 49 | Caio 49]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2016",
+"mandante": "Tocantins(M)",
+"placar": "3-2",
+"visitante": "Araguaína",
+"nota": "[Palhinha 36, Edycarlos (2) 39p, 75 | Kássio 18, Leto 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2016",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2016",
+"mandante": "Interporto",
+"placar": "1-2",
+"visitante": "Tocantins(M)",
+"nota": "[Pedrinho 35 | Gerbs 11, Gean 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2016",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Paraíso",
+"nota": "[Willian 75p]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2016",
+"mandante": "Palmas",
+"placar": "1-3",
+"visitante": "Ricanato",
+"nota": "[Caio 51 | Patrick (3) 46, 64, 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2016",
+"mandante": "Gurupi",
+"placar": "0-2",
+"visitante": "Tocantinópolis",
+"nota": "[Sávio 16, Renato 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2016",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Pedrinho 11p, João Paulo 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2016",
+"mandante": "Ricanato",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Juninho Paulista 69 | Renato 29]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2016",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": "[Wellington Cabeça 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2016",
+"mandante": "Tocantins(M)",
+"placar": "0-1",
+"visitante": "Paraíso",
+"nota": "[Joãozinho 17]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/04/2016",
+"mandante": "Palmas",
+"placar": "0-2",
+"visitante": "Interporto",
+"nota": "[Jaílton 03, Israel 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/04/2016",
+"mandante": "Gurupi",
+"placar": "2-2",
+"visitante": "Araguaína",
+"nota": "[Régis Wenzel 57, Davi Ceará 66 | Jorginho (2) 43c, 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/04/2016",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Tocantins(M)",
+"nota": "[Edycarlos 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/04/2016",
+"mandante": "Paraíso",
+"placar": "3-1",
+"visitante": "Ricanato",
+"nota": "[João Grilo (2) 25, 71, André 54 | Henrique Café 35 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2016",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Israel 09, Jaílton 51 | Régis Wenzel 40p]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2016",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Palmas",
+"nota": "[Jorginho 47p, Caio 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2016",
+"mandante": "Tocantins(M)",
+"placar": "3-3",
+"visitante": "Ricanato",
+"nota": "[Edycarlos (2) 10, 77, Palhinha 90+4 | Henrique (2) 35, 62, Henrique Café 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2016",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Paraíso",
+"nota": "[Renato 12, Pedro Panca 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2016",
+"mandante": "Ricanato",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Dentinho 26]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2016",
+"mandante": "Paraíso",
+"placar": "0-2",
+"visitante": "Gurupi",
+"nota": "[João Pedro 26, Davi Ceará 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2016",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[Luiz Bahia 30, Palhinha 50 | Italo 59p]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2016",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Paraíso",
+"nota": "[Amaral 01, Marquinhos 61, João Paulo 76 | Célio Mata Boi 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2016",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": "[Régis Wenzel (2) 35, 64 | Luiz Bahia 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2016",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Ricanato",
+"nota": "[Marcos Alagoano 31 | Ronaldo 52p]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2016",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Vaguinho 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2016",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Rodrigo 74 | Ueslei 07]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2016",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Ricanato",
+"nota": "[João Pedro 40]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2016",
+"mandante": "Araguaína",
+"placar": "0-2",
+"visitante": "Tocantins(M)",
+"nota": "[Gean 33, Tedy 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2016",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Paraíso",
+"nota": "[Washington 03, Grafite 45+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2016",
+"mandante": "Ricanato",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": "[Patrick 54 | Jackson 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2016",
+"mandante": "Paraíso",
+"placar": "3-2",
+"visitante": "Araguaína",
+"nota": "[João Grilo 55, Lourival 80, Renatinho 85 | Batata (2) 03, 20]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2016",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Interporto",
+"nota": "[Gamarra 25, Léo Mineiro 75 | Dentinho 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2016",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Sorriso 63, Pedro Panca 83 | Régis Wenzel 40]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2016",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": "[Paulo Roberto 10, Iran (2) 22, 71 | Grafite 06]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2016",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Ricanato",
+"nota": "[Rodrigo Buiu 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2016",
+"mandante": "Paraíso",
+"placar": "1-2",
+"visitante": "Tocantins(M)",
+"nota": "[Celio 05 | Tedy 03, Peixoto 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2016",
+"mandante": "Araguaína",
+"placar": "2-2",
+"visitante": "Interporto",
+"nota": "[Joãozinho 25, Santos 58 | Renan 11, Caíque 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2016",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": "[Marquinhos, Pedrinho 06, João Paulo 18 | Nikolas]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2016",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Batata 72p | Régis Wenzel 19]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2016",
+"mandante": "Ricanato",
+"placar": "1-2",
+"visitante": "Paraíso",
+"nota": "[Henrique 65 | Hugo 38, Célio Mata Boi 54]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2016",
+"mandante": "Tocantins(M)",
+"placar": "5-2",
+"visitante": "Tocantinópolis",
+"nota": "[Gean 11, Gamarra 61, Léo Mineiro 70, Edycarlos (2) 83, 88p | Ueslei (2) 43, 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/05/2016",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": "[Da Silva 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2016",
+"mandante": "Gurupi",
+"placar": "3-0",
+"visitante": "Interporto",
+"nota": "[Régis Wenzel (2) 18, 69, Davi Ceará 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2016",
+"mandante": "Ricanato",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": "[Leandro 14, Henrique 73 | Tedy 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2016",
+"mandante": "Paraíso",
+"placar": "5-2",
+"visitante": "Tocantinópolis",
+"nota": "[Tião Bahia 44, Lourival (2) 50, 57, Diego 70, João Grilo 72 | Ueslei 77, Hugo 87 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/05/2016",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": "[Joãozinho 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2016",
+"mandante": "Ricanato",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": "[Ceará 64 | Batata (2) 05, 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2016",
+"mandante": "Paraíso",
+"placar": "2-2",
+"visitante": "Interporto",
+"nota": "[Hugo 33, João Grilo 54 | Jean Carlos 08, Jaílton 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2016",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Edycarlos 47, Luiz Bahia 85 | Cabeça 42c]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/05/2016",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/06/2016",
+"mandante": "Araguaína",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Batata 53p | Gama 41, Guilherme 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/06/2016",
+"mandante": "Palmas",
+"placar": "0-2",
+"visitante": "Tocantins(M)",
+"nota": "[Tenilson 64, João Paulo 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/06/2016",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Ricanato",
+"nota": "[Jean Carlos 20]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/06/2016",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Paraíso",
+"nota": "[Régis Wenzel 08]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "11/06/2016",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Régis Wenzel 72]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "11/06/2016",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "15/06/2016",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "15/06/2016",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Paraíso",
+"nota": "[Edycarlos 37 | Santiago 27]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "18/06/2016",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "25/06/2016",
+"mandante": "Tocantins(M)",
+"placar": "2-3",
+"visitante": "Gurupi",
+"nota": "[Palhinha 30, Gean 41 | Davi Ceará (2) 44f, 87p, Régis Wenzel 46] [Gurupi campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2019": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0169E098CD6B15347717461C294FECE3&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "05/04/2019",
+"mandante": "Atlético Cerrado",
+"placar": "0-0",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/2019",
+"mandante": "Interporto",
+"placar": "-",
+"visitante": "Gurupi",
+"nota": "[Cancelado] [Gurupi desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2019",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Sparta",
+"nota": "[Dutra, Marquinhos Bala | Bruno Bahia]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2019",
+"mandante": "Força Jovem",
+"placar": "0-3",
+"visitante": "Palmas",
+"nota": "[Tozin (2) 17, 33, Hugo 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/2019",
+"mandante": "Arsenal",
+"placar": "3-2",
+"visitante": "Atlético Cerrado",
+"nota": "[Dudu 65, Karu (2) 70, 78 | Tarcísio 14, Rodrigo 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2019",
+"mandante": "Palmas",
+"placar": "3-2",
+"visitante": "Interporto",
+"nota": "[Tozin (2) 25, 58p, Max 80 | Barros 18, Damião 75p]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2019",
+"mandante": "Alvorada",
+"placar": "1-1",
+"visitante": "Força Jovem",
+"nota": "[Lucas 14 | Rafael Baiano 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2019",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Alan 44, Guilherme 53p]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2019",
+"mandante": "Interporto",
+"placar": "1-2",
+"visitante": "Alvorada",
+"nota": "[Barros 43 | Lourival (2) 51, 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2019",
+"mandante": "Sparta",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": "[Tardelli 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2019",
+"mandante": "Arsenal",
+"placar": "2-6",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/04/2019",
+"mandante": "Atlético Cerrado",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Claudinho 41]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2019",
+"mandante": "Força Jovem",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2019",
+"mandante": "Arsenal",
+"placar": "1-2",
+"visitante": "Sparta",
+"nota": "[Dudu 18 | Rodrigo 72f, Barata 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2019",
+"mandante": "Alvorada",
+"placar": "1-2",
+"visitante": "Palmas",
+"nota": "[Lourival 79p | Bruninho (2) 51, 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2019",
+"mandante": "Sparta",
+"placar": "1-1",
+"visitante": "Atlético Cerrado",
+"nota": "[Bruno Bahia 22c | Malachias 31p]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2019",
+"mandante": "Araguaína",
+"placar": "2-2",
+"visitante": "Arsenal",
+"nota": "[Eliaby 08, Henrique 26 | Silas 12, Dudu 51]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2019",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Força Jovem",
+"nota": "[Kênia 32, Bagagem 36 | Marcelo 70p]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2019",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Alvorada",
+"nota": "[Bruninho 03]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2019",
+"mandante": "Araguaína",
+"placar": "0-0",
+"visitante": "Atlético Cerrado",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2019",
+"mandante": "Sparta",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": "[Bruno Carmolândia 31, Alex Júnior 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2019",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Força Jovem",
+"nota": "[Bruninho 86 | Wanderson 20, Marcelo 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2019",
+"mandante": "Alvorada",
+"placar": "2-1",
+"visitante": "Interporto",
+"nota": "[Natan, Lucas | Thiago Bagagem]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2019",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Matheus Santos 65 | Júnior 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2019",
+"mandante": "Atlético Cerrado",
+"placar": "2-1",
+"visitante": "Arsenal",
+"nota": "[Marlon 05, Claudinho 31c | Karu 32]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2019",
+"mandante": "Araguaína",
+"placar": "1-2",
+"visitante": "Sparta",
+"nota": "[Balotelli 88 | Rael 38, Jean 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2019",
+"mandante": "Tocantinópolis",
+"placar": "3-3",
+"visitante": "Arsenal",
+"nota": "[Felipinho 12, Vair (2) 50, 63 | Dominguinhos 17, Feltre 53, Dudu 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/2019",
+"mandante": "Sparta",
+"placar": "1-1",
+"visitante": "Arsenal",
+"nota": "[Tardelli 03 | Silas 33]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/2019",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Atlético Cerrado",
+"nota": "[Alan 68, Felipinho 88p]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2019",
+"mandante": "Arsenal",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": "[Raylson 22 | Eliaby 38, Carlos Henrique 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2019",
+"mandante": "Atlético Cerrado",
+"placar": "3-1",
+"visitante": "Sparta",
+"nota": "[Marlon (2) 10, 50, Claudinho 59 | Nicolas 75f]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2019",
+"mandante": "Força Jovem",
+"placar": "5-1",
+"visitante": "Alvorada",
+"nota": "[Wanderson (2) 18p, 47, Dé (2) 25, 34, Foguinho 45+5 | Lourival 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2019",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Palmas",
+"nota": "[Damião 25, Tony Love 40p]"
+},
+{
+"fase": "2ª Fase",
+"data": "21/05/2019",
+"mandante": "Atlético Cerrado",
+"placar": "0-4",
+"visitante": "Palmas",
+"nota": "[Marcel 09p, Caihame 18, Max 53, Elenílson 72]"
+},
+{
+"fase": "2ª Fase",
+"data": "22/05/2019",
+"mandante": "Força Jovem",
+"placar": "3-0",
+"visitante": "Sparta",
+"nota": "[Dé 23, Wanderson 68, Foguinho 90+4]"
+},
+{
+"fase": "2ª Fase",
+"data": "23/05/2019",
+"mandante": "Interporto",
+"placar": "2-3",
+"visitante": "Tocantinópolis",
+"nota": "[Tony Love (2) 24p, 83 | Felipinho 41, Daivison 61, Vinícius 88]"
+},
+{
+"fase": "2ª Fase",
+"data": "29/05/2019",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "29/05/2019",
+"mandante": "Sparta",
+"placar": "1-2",
+"visitante": "Força Jovem",
+"nota": "[Jean 82f | Foguinho 17, Gordo 58]"
+},
+{
+"fase": "2ª Fase",
+"data": "29/05/2019",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Atlético Cerrado",
+"nota": "[Tozin 90+1]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "04/06/2019",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Thiago Bagagem 17, Kênia 21 | Alan 33, Elenílson 58]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "05/06/2019",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Força Jovem",
+"nota": "[Alan 40]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "12/06/2019",
+"mandante": "Força Jovem",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Wanderson 80p | Júnior 31]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "12/06/2019",
+"mandante": "Palmas",
+"placar": "2-1",
+"visitante": "Interporto",
+"nota": "[Vitor Pio 14, Edson 52 | Elson 02]"
+},
+{
+"fase": "4ª Fase - Final",
+"data": "18/06/2019",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Elenílson 90+1p]"
+},
+{
+"fase": "4ª Fase - Final",
+"data": "23/06/2019",
+"mandante": "Palmas",
+"placar": "3-1",
+"visitante": "Tocantinópolis",
+"nota": "[Marcel 07, Tozin 62, Alan 75 | Roni 76] [Palmas campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2021": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DF6BE450AE80FE4F412E0FCFFFBE4391&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "20/02/2021",
+"mandante": "NC Paraíso",
+"placar": "2-0",
+"visitante": "Capital",
+"nota": "[Robinho 41, Lourival 47]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2021",
+"mandante": "Araguacema",
+"placar": "5-0",
+"visitante": "Gurupi",
+"nota": "[Thiago (3) 05, 56, 70, Matheus 57, Hernandes 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2021",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Tocantins(M)",
+"nota": "[Jheimy (3) 33, 53, 88, Tety 83 | Célio Mata Boi 18]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2021",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": "[Bruninho 66 | Tozin (2) 21, 45+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/02/2021",
+"mandante": "Interporto",
+"placar": "4-0",
+"visitante": "Araguacema",
+"nota": "[Tozin (2) 23, 51, Douglas Bomba 65, Breno Lima 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2021",
+"mandante": "Gurupi",
+"placar": "1-3",
+"visitante": "NC Paraíso",
+"nota": "[Frederico 44 | Lourival (2) 35, 61p, Murilo 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2021",
+"mandante": "Tocantins(M)",
+"placar": "0-3",
+"visitante": "Palmas",
+"nota": "[Marquinhos 08, Rafael Gladiador 32, Bruninho 53]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2021",
+"mandante": "Capital",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2021",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Capital",
+"nota": "[Edicarlos 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2021",
+"mandante": "Araguacema",
+"placar": "1-1",
+"visitante": "NC Paraíso",
+"nota": "[Matheuzinho 10 | Lourival 27]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2021",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Guilherme 42]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2021",
+"mandante": "Gurupi",
+"placar": "1-5",
+"visitante": "Palmas",
+"nota": "[Vitinho 03 | Rafael Gladiador (3) 32, 86, 90+2, Luis Felipe 47, Marquinhos 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2021",
+"mandante": "NC Paraíso",
+"placar": "0-3",
+"visitante": "Tocantinópolis",
+"nota": "[Guly 27, Marcinho 49, Jheimy 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2021",
+"mandante": "Tocantins(M)",
+"placar": "3-1",
+"visitante": "Interporto",
+"nota": "[Neném Apéu 04, Max (2) 76, 90p | Marquinhos 54]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2021",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Capital",
+"nota": "[Tozin 08, Rossini 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2021",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Gurupi",
+"nota": "[Guly 06, Léo Amaral 21, Jheimy (2) 23, 27 | Matheus 81p]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2021",
+"mandante": "Araguacema",
+"placar": "3-2",
+"visitante": "Tocantins(M)",
+"nota": "[Alan 20, Gabriel 39p, Thiago 90+3c | Maranhão (2) 35, 46]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2021",
+"mandante": "NC Paraíso",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Heitor 62, Murilo 90+1 | Rafael Gladiador (2) 30, 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2021",
+"mandante": "NC Paraíso",
+"placar": "1-1",
+"visitante": "Tocantins(M)",
+"nota": "[Thiago Miracema 23 | Neném 78p]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2021",
+"mandante": "Araguacema",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Gabriel 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2021",
+"mandante": "Palmas",
+"placar": "5-1",
+"visitante": "Araguacema",
+"nota": "[Igor 18, Tchô 22, Rafael Gladiador 58, Ryan 77, Wanderson Bombado 90+2 | Wanderson 27] [Adiado do dia 07/03 por decreto municipal em função da COVID]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2021",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Talles 2Tf | Bruno Cunha 45+1] [Adiado do dia 06/03 por decreto municipal em função da COVID]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/12/2021",
+"mandante": "Gurupi",
+"placar": "0-4",
+"visitante": "Interporto",
+"nota": "[Marcos Vinícius 16, Bruno Silva 23, Afonso 57, Rodrigo 88] [Adiado do dia 04/04]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/12/2021",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[João Bernardo 44] [Adiado do dia 04/04]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/12/2021",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Palmas",
+"nota": "[Jheimy (3) 14, 61, 90, Debu 57 | Isaac 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/12/2021",
+"mandante": "Capital",
+"placar": "1-3",
+"visitante": "Araguacema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/12/2021",
+"mandante": "Tocantins(M)",
+"placar": "-",
+"visitante": "Gurupi",
+"nota": "[Jogo cancelado pela FTF]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/12/2021",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "NC Paraíso",
+"nota": "[Marco Goiano 40, Saullo 75 | Robinho 90+2]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "21/12/2021",
+"mandante": "Araguacema",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Fernando 45 | Zé Wilson 81]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "21/12/2021",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Lucas Emanuel 90+1 | Hudson 47, Bilau 58]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "24/12/2021",
+"mandante": "Tocantinópolis",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": "[Válber 07, Debu 60, Hiltinho 82 | Marcos Vinícius 46]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "24/12/2021",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Araguacema",
+"nota": "[Pen 9-10]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "27/12/2021",
+"mandante": "Araguacema",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": "[Rômulo 25]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "30/12/2021",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Araguacema",
+"nota": "[Hiltinho 88]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2023": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FD6A0493E75FE93AE230E85F613EB1D9&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "28/01/2023",
+"mandante": "União Carmolandense",
+"placar": "1-1",
+"visitante": "Capital",
+"nota": "[Jardisson 59 | Elenilson 37] [O União perdeu 4 pontos por utilizar um jogador irregular nesta partida]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/01/2023",
+"mandante": "Palmas",
+"placar": "0-WO",
+"visitante": "Gurupi",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/01/2023",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Interporto",
+"nota": "[Welligton Júnior 02, William 51] [Interporto perdeu 3 pontos por entrar nesta partida sem atletas inscritos no BID]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/02/2023",
+"mandante": "Tocantins(M)",
+"placar": "1-0",
+"visitante": "Bela Vista",
+"nota": "[Renatinho 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2023",
+"mandante": "Gurupi",
+"placar": "0-2",
+"visitante": "Tocantinópolis",
+"nota": "[Andrezinho 63, Everson Bilau 74]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2023",
+"mandante": "Capital",
+"placar": "WO-0",
+"visitante": "Palmas",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2023",
+"mandante": "Interporto",
+"placar": "0-1",
+"visitante": "Tocantins(M)",
+"nota": "[Marinho 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2023",
+"mandante": "Bela Vista",
+"placar": "2-0",
+"visitante": "União Carmolandense",
+"nota": "[Léo Teixeira 21, Vinícius 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2023",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Bela Vista",
+"nota": "[Tony Love 87 | Luís Eduardo 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2023",
+"mandante": "Interporto",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": "[Igor Pato 36]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2023",
+"mandante": "União Carmolandense",
+"placar": "WO-0",
+"visitante": "Palmas",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2023",
+"mandante": "Tocantinópolis",
+"placar": "6-0",
+"visitante": "Tocantins(M)",
+"nota": "[Everson Bilau (2) 06, 24, Tiago Bagagem (2) 09, 58f, Joel (2) 31, 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2023",
+"mandante": "Tocantinópolis",
+"placar": "WO-0",
+"visitante": "Palmas",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2023",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "União Carmolandense",
+"nota": "[Rick Sena 09, Jardisson 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2023",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Capital",
+"nota": "[Igor Pato 39 | Tony Love 45+9]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/02/2023",
+"mandante": "Bela Vista",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Otávio 03]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2023",
+"mandante": "Palmas",
+"placar": "0-WO",
+"visitante": "Tocantins(M)",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2023",
+"mandante": "União Carmolandense",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2023",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Bela Vista",
+"nota": "[João 12 | Douglas 16]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2023",
+"mandante": "Capital",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": "[Tony Love 24 | Ronaldinho 08, Carioca 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2023",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "Capital",
+"nota": "[Juninho, Tony Love]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2023",
+"mandante": "União Carmolandense",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2023",
+"mandante": "Palmas",
+"placar": "0-WO",
+"visitante": "Interporto",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2023",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Bela Vista",
+"nota": "[Marcos Arthur 33 | George 27]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2023",
+"mandante": "Bela Vista",
+"placar": "WO-0",
+"visitante": "Palmas",
+"nota": "[Palmas desistiu da competição]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2023",
+"mandante": "Gurupi",
+"placar": "0-2",
+"visitante": "Tocantins(M)",
+"nota": "[Guerreiro 00'20, Grilo 38]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2023",
+"mandante": "Capital",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2023",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "União Carmolandense",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "18/03/2023",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Bela Vista",
+"nota": "[Kariri 21 | Douglas 26]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "20/03/2023",
+"mandante": "Tocantins(M)",
+"placar": "0-4",
+"visitante": "Tocantinópolis",
+"nota": "[Everson Bilau 01, Andrezinho 33, Chico Bala 36, William 76] [Adiado do dia 19/03 devido Ã s chuvas]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "25/03/2023",
+"mandante": "Bela Vista",
+"placar": "1-1",
+"visitante": "Capital",
+"nota": "[Pen 2-3] [Diogo 18 | Zazá 90+9]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "26/03/2023",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Tocantins(M)",
+"nota": "[Andrezinho (2) 01, 23, Everson Bilau 07, Joel 45+1 | Pelezinho 88]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "02/04/2023",
+"mandante": "Capital",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Tony Love 16 | Joel 55, William 83]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "09/04/2023",
+"mandante": "Tocantinópolis",
+"placar": "4-3",
+"visitante": "Capital",
+"nota": "[Gustavo Santos 15, Tiago Bagagem 59, William 68, Gabriel Caju 78 | Ibson 45+9, Marquinhos Bala 47, Zazá 85]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2002": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9A081E4000B290030BCA8B124A95D9D8&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2004": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D2A4F19280998EC74A9CA1617FC83C13&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2006": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C8931CBEF02B4B4A66B3FA32FF518D7E&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2008": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F2259D9964ED9DAE9EB57F39AC07CF13&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"2015": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FC5C6DC4A55377EFB395D896F6BC660C&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "07/03/2015",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Tocantinópolis",
+"nota": "[Amarildo 28, João Pedro 52 | Jarlisson 54]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2015",
+"mandante": "Guaraí",
+"placar": "2-0",
+"visitante": "Paraíso",
+"nota": "[Gean 07p, Bombado 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2015",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Tocantins(M)",
+"nota": "[Washington 38]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2015",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": "[Batata 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2015",
+"mandante": "Tocantins(M)",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Renan 90+3]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2015",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Guaraí",
+"nota": "[Boniek (2) 18, 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2015",
+"mandante": "Paraíso",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": "[Renato 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2015",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Maranhão 29, Júnior Paraíba 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2015",
+"mandante": "Interporto",
+"placar": "3-0",
+"visitante": "Araguaína",
+"nota": "[João Pedro 10, Rodrigo 27, Fabinho 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2015",
+"mandante": "Guaraí",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Gean (2) 60, 83 | Wellington Cabeça 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2015",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Índio 23 | Maranhão 45+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2015",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Paraíso",
+"nota": "[Moisés 18 (contra) | Nona 03, Gilson 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2015",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "Palmas",
+"nota": "[Alisson 19, Jean Carlo 22f]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2015",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Guaraí",
+"nota": "[Batata 32, China 69 | Orlando 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2015",
+"mandante": "Gurupi",
+"placar": "2-2",
+"visitante": "Interporto",
+"nota": "[Lourival 41, Leonan 58 | Fabinho (2) 34, 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2015",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Paraíso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2015",
+"mandante": "Guaraí",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Patrick 28]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2015",
+"mandante": "Araguaína",
+"placar": "0-2",
+"visitante": "Gurupi",
+"nota": "[Cabeça 66, Israel 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2015",
+"mandante": "Palmas",
+"placar": "3-0",
+"visitante": "Tocantinópolis",
+"nota": "[André Leonel (2) 33p, 60, Filho 82 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2015",
+"mandante": "Paraíso",
+"placar": "3-2",
+"visitante": "Tocantins(M)",
+"nota": "[Nona 28, Marcelinho 47, Gilson 49 | Elias 72, Índio 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2015",
+"mandante": "Guaraí",
+"placar": "3-1",
+"visitante": "Tocantins(M)",
+"nota": "[Evair (2) 14, 73, Pereira 30 | Rodrigo 77p]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2015",
+"mandante": "Gurupi",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Lourival 03 | Maranhão 39, Pedro Panca 51]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2015",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": "[Eraldo 01 (contra) | André Leonel 67p]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2015",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Paraíso",
+"nota": "[Thiago 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2015",
+"mandante": "Tocantins(M)",
+"placar": "1-4",
+"visitante": "Araguaína",
+"nota": "[Rodrigo 45+3L | Renatinho 61, Batata (2) 72, 77, Maelson 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2015",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Guaraí",
+"nota": "[Pedro Panca 61 | Gean 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2015",
+"mandante": "Palmas",
+"placar": "0-2",
+"visitante": "Gurupi",
+"nota": "[Lourival 52, Israel 61]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2015",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2015",
+"mandante": "Palmas",
+"placar": "3-1",
+"visitante": "Araguaína",
+"nota": "[Boniek 22, André Leonel 38, Daniel 89 | Barros 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2015",
+"mandante": "Paraíso",
+"placar": "5-1",
+"visitante": "Guaraí",
+"nota": "[Dentinho 02, João Grilo 39, Celio (2) 49, 56, Romério 89 | Evaldo 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2015",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Washington 08, Elias 75 | Israel 27]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2015",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "Interporto",
+"nota": "[Pedro Panca 34, Filho 56, Maranhão 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2015",
+"mandante": "Guaraí",
+"placar": "2-3",
+"visitante": "Palmas",
+"nota": "[Fabão 52, Gean 56 | André Leonel (2) 15, 76, Boniek 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2015",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Paraíso",
+"nota": "[Lourival 36p]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2015",
+"mandante": "Interporto",
+"placar": "5-3",
+"visitante": "Tocantins(M)",
+"nota": "[Matera 21, Amarildo 49, Italo (2) 64, 88, Everton 74 | Biu (2) 16, 71, Rodrigo 51]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2015",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Renatinho 34 | Gama 44]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2015",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Guaraí",
+"nota": "[Leonan 48, Cabeça 52 | Renatinho 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2015",
+"mandante": "Araguaína",
+"placar": "2-3",
+"visitante": "Interporto",
+"nota": "[Batata (2) 66, 90 | João Pedro (3) 22, 63, 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2015",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": "[Jean (2) 08, 82 | Biu 44]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2015",
+"mandante": "Paraíso",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[João Grilo 54, Celio 67 | Ted 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2015",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": "[Valdo 29, Willian 78 | Lourival 57, Leonan 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2015",
+"mandante": "Guaraí",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Renatinho 15 | Batata 12]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2015",
+"mandante": "Palmas",
+"placar": "4-3",
+"visitante": "Tocantins(M)",
+"nota": "[Boniek 12, Ted 45+2, Jean Carlo 71, André Leonel 90 | Leandro 08 (contra), Rodrigo 31, Elias 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2015",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2015",
+"mandante": "Interporto",
+"placar": "3-2",
+"visitante": "Guaraí",
+"nota": "[Willian 41, João Pedro 47, Valdeir 71 | Vitor Hugo 27c, Gean 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2015",
+"mandante": "Tocantins(M)",
+"placar": "2-2",
+"visitante": "Paraíso",
+"nota": "[Biu 19, Mateus Vital 35p | Romério 51, Oliveira 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2015",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": "[Maranhão 37]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2015",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Lourival 29 | Batata 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2015",
+"mandante": "Tocantins(M)",
+"placar": "4-3",
+"visitante": "Guaraí",
+"nota": "[Washington (2) 28, 30, Elias 53, Balta Silva 90+1 | Gean (3) 04, 47, 65p]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2015",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Maranhão 15, Jean 71 | Israel 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2015",
+"mandante": "Palmas",
+"placar": "3-0",
+"visitante": "Interporto",
+"nota": "[Régis Pitbull (3) 04, 27, 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2015",
+"mandante": "Paraíso",
+"placar": "2-1",
+"visitante": "Araguaína",
+"nota": "[Thiago Silva 50, João Grilo 75p | Thiago Floriano 00'45]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2015",
+"mandante": "Gurupi",
+"placar": "2-0",
+"visitante": "Palmas",
+"nota": "[Renato 12, Lúcio Bala 58]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2015",
+"mandante": "Interporto",
+"placar": "3-3",
+"visitante": "Paraíso",
+"nota": "[Matera 40, Willian 75, Italo 86f | Tião 28, Gilson 55, Oliveira 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2015",
+"mandante": "Guaraí",
+"placar": "1-3",
+"visitante": "Tocantinópolis",
+"nota": "[Deílton 60 | Gama 15, Jean (2) 47, 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2015",
+"mandante": "Araguaína",
+"placar": "3-1",
+"visitante": "Tocantins(M)",
+"nota": "[Floriano 13, Batata 14, China 25 | Marcos Júnior 64]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/05/2015",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Wellington Cabeça 26]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/05/2015",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[João Pedro 36]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/05/2015",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Pedro Panca 24, Júnior Paraíba 80 | Lúcio Bala 74]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/05/2015",
+"mandante": "Interporto",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Régis Pitbull 72]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "30/05/2015",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "07/06/2015",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": "[Tocantinópolis campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2022": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3410C2A215E99303BF16E23A7833A34F&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "22/01/2022",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": "[Tozim 62c]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/01/2022",
+"mandante": "Capital",
+"placar": "2-1",
+"visitante": "Tocantinópolis",
+"nota": "[Bombado 33, Fábio Júnior 62 | Alan Maia 45]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/01/2022",
+"mandante": "Bela Vista",
+"placar": "2-1",
+"visitante": "Araguacema",
+"nota": "[Arnaldo 12, Maelson 24 | Bahia 80c]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/01/2022",
+"mandante": "NC Paraíso",
+"placar": "3-1",
+"visitante": "Gurupi",
+"nota": "[Robinho 29, Felipe 48, Carlinhos 69 | Bruno Cunha 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/01/2022",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "NC Paraíso",
+"nota": "[Luiz Fernando 33 | Lourival 71p]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/01/2022",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/01/2022",
+"mandante": "União Carmolandense",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Bruno Carmolândia 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/01/2022",
+"mandante": "Araguacema",
+"placar": "4-1",
+"visitante": "Tocantins(M)",
+"nota": "[Barba 11, Lopes 73, Fernando (2) 79, 85f | Índio 63c]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/01/2022",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Bela Vista",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/02/2022",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "União Carmolandense",
+"nota": "[Tavares 62 | Gustavo 90+1p]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2022",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Araguacema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2022",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Vitor Lima 45+1c | Raí 71, Betão 89c]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2022",
+"mandante": "Bela Vista",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2022",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "Capital",
+"nota": "[Helsinho 37, Diego Torres 59p]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/02/2022",
+"mandante": "NC Paraíso",
+"placar": "2-2",
+"visitante": "União Carmolandense",
+"nota": "[Patrick 31p, Cléber 33 (contra) | Jardel 08, Gustavo Gomes 59c]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2022",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Araguacema",
+"nota": "[Betão 16, Éverson Bilal 21 | Fernando 68p]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2022",
+"mandante": "Capital",
+"placar": "3-0",
+"visitante": "Gurupi",
+"nota": "[Fábio Júnior 14c, Diego Torres 51, Hélder 54c]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2022",
+"mandante": "Interporto",
+"placar": "5-0",
+"visitante": "Tocantins(M)",
+"nota": "[Mendes (3) 45, 49, 69, Rodrigo Tocantins 85, Bruno Humberto 88b]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2022",
+"mandante": "União Carmolandense",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[Gabriel 28, Ludemar 79f | Kanon 13]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2022",
+"mandante": "NC Paraíso",
+"placar": "0-0",
+"visitante": "Bela Vista",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2022",
+"mandante": "Bela Vista",
+"placar": "2-3",
+"visitante": "Capital",
+"nota": "[Glaydson 51, Otávio 78 | Nonna 05, Helsinho 45, Léo Paulista 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2022",
+"mandante": "Araguacema",
+"placar": "0-1",
+"visitante": "União Carmolandense",
+"nota": "[Ludemar 36f]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2022",
+"mandante": "Interporto",
+"placar": "3-0",
+"visitante": "NC Paraíso",
+"nota": "[Mendes (2) 09c, 14, Afonso 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2022",
+"mandante": "Gurupi",
+"placar": "0-2",
+"visitante": "Tocantinópolis",
+"nota": "[Jheimy 09p, Éverson Bilal 24]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2022",
+"mandante": "Palmas",
+"placar": "7-0",
+"visitante": "Tocantins(M)",
+"nota": "[Andrei (2) 01, 56, Grilo (2) 41, 52, Ryan 45p, Camilo 74, Yuri 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2022",
+"mandante": "Capital",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2022",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Araguacema",
+"nota": "[Andrei 16 | João Renato 26c]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2022",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "NC Paraíso",
+"nota": "[Lourival (2) 47p, 79p]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2022",
+"mandante": "União Carmolandense",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Gustavo Goiano (2) 57, 60 | Rafael Coura 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2022",
+"mandante": "Tocantinópolis",
+"placar": "3-1",
+"visitante": "Bela Vista",
+"nota": "[Tony Love 57c, Jheimy 75, Chico Bala 85 | Otávio 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2022",
+"mandante": "Gurupi",
+"placar": "1-3",
+"visitante": "Palmas",
+"nota": "[Vitinho 39c | Camilo 21, Andrei 66, Phedro Lucas 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2022",
+"mandante": "Araguacema",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": "[Fernando 52 | João 45 (contra), Memo 57c]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2022",
+"mandante": "Bela Vista",
+"placar": "4-0",
+"visitante": "Tocantins(M)",
+"nota": "[Paulo Henrique (2) 21p, 23p, Gleydson 40, André Cunha 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2022",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "União Carmolandense",
+"nota": "[Alan Maia 56, Jheimy 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/03/2022",
+"mandante": "NC Paraíso",
+"placar": "0-1",
+"visitante": "Capital",
+"nota": "[Nonna 47]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2022",
+"mandante": "Tocantins(M)",
+"placar": "1-3",
+"visitante": "Gurupi",
+"nota": "[Wellington 12 | Felipe Hulk 10, Tety (2) 62, 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2022",
+"mandante": "Bela Vista",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[Arnaldo 16, George 22 | Felipe 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2022",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "União Carmolandense",
+"nota": "[Rodrigo 43 | Adriano Michael Jackson 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2022",
+"mandante": "Capital",
+"placar": "4-1",
+"visitante": "Araguacema",
+"nota": "[Nonna 45, Júnior Goiano 66, Diego Torres 70, Vitor Hugo 90 | Pepeu 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2022",
+"mandante": "NC Paraíso",
+"placar": "2-3",
+"visitante": "Tocantinópolis",
+"nota": "[Robinho 54, Patrick 74 | Wanderson 64c, Chico Bala (2) 81f, 90+1f]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2022",
+"mandante": "Araguacema",
+"placar": "3-1",
+"visitante": "NC Paraíso",
+"nota": "[Jackson Mendes (2) 41, 84, Lopes Careca 65 | Patrick 42]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2022",
+"mandante": "União Carmolandense",
+"placar": "1-0",
+"visitante": "Bela Vista",
+"nota": "[Martony 45+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2022",
+"mandante": "Tocantinópolis",
+"placar": "13-1",
+"visitante": "Tocantins(M)",
+"nota": "[Jheimy (5) 08p, 23, 31, 56, 65p, Thiago Bagagem 15f, Éverson Bilal (3) 38c, 50, 53, Wanderson 41c, Tony Love (2) 71, 84c, Elenilson 90+1 | Café 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2022",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Capital",
+"nota": "[Gio 60 | Fábio Júnior 32]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2022",
+"mandante": "Gurupi",
+"placar": "2-3",
+"visitante": "Interporto",
+"nota": "[Felipe Hulk 24, Lineker 44p | Maikon Leite 45+1, Bruno Humberto 68, Mendes 75f]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/03/2022",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Vinícius 58]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "20/03/2022",
+"mandante": "União Carmolandense",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": "[Jheimy 13p]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "26/03/2022",
+"mandante": "Tocantinópolis",
+"placar": "1-2",
+"visitante": "União Carmolandense",
+"nota": "[Pen 3-2] [Betão 23 | Jardisson 29, Adriano Michael Jackson 72]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "27/03/2022",
+"mandante": "Capital",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "02/04/2022",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "10/04/2022",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "Interporto",
+"nota": "[Jheimy (2) 16, 43, Pedro Dias 85]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"1994": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D8E0E01FDA84EF9D7F96F9DDE286C580&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1996": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7180F42B2864B86E829D6FE52F079990&lang=pt-br",
+"jogos": [],
+"status": "Finalizado e com pendências"
+},
+"1998": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0051AC112875E8697DD258739070F7A3&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "08/03/1998",
+"mandante": "Miranorte",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/1998",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/1998",
+"mandante": "Interporto",
+"placar": "2-3",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/1998",
+"mandante": "Miracema",
+"placar": "1-0",
+"visitante": "Miranorte",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/1998",
+"mandante": "Araguaína",
+"placar": "0-3",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/1998",
+"mandante": "Intercap",
+"placar": "0-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/1998",
+"mandante": "Alvorada",
+"placar": "2-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/1998",
+"mandante": "Palmas",
+"placar": "1-3",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/1998",
+"mandante": "Gurupi",
+"placar": "1-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/1998",
+"mandante": "Alvorada",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/1998",
+"mandante": "Intercap",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/1998",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/1998",
+"mandante": "Miranorte",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Interporto",
+"placar": "4-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Intercap",
+"placar": "1-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/1998",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/1998",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Miranorte",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/1998",
+"mandante": "Miracema",
+"placar": "5-2",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/1998",
+"mandante": "Alvorada",
+"placar": "0-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/1998",
+"mandante": "Gurupi",
+"placar": "3-3",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/1998",
+"mandante": "Interporto",
+"placar": "0-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/1998",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/1998",
+"mandante": "Miranorte",
+"placar": "2-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/1998",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1998",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1998",
+"mandante": "Alvorada",
+"placar": "6-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Intercap",
+"placar": "0-5",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Palmas",
+"placar": "5-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Miracema",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Miranorte",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "03/05/1998",
+"mandante": "Interporto",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "03/05/1998",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Miracema",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "03/05/1998",
+"mandante": "Miranorte",
+"placar": "3-2",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "09/05/1998",
+"mandante": "Miracema",
+"placar": "0-3",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "09/05/1998",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Pen 3-4]"
+},
+{
+"fase": "2ª Fase",
+"data": "09/05/1998",
+"mandante": "Alvorada",
+"placar": "3-2",
+"visitante": "Miranorte",
+"nota": "[Pen 5-4]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "17/05/1998",
+"mandante": "Miranorte",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "17/05/1998",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Alvorada",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "24/05/1998",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Miranorte",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "24/05/1998",
+"mandante": "Alvorada",
+"placar": "5-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "31/05/1998",
+"mandante": "Alvorada",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "07/06/1998",
+"mandante": "Palmas",
+"placar": "0-0",
+"visitante": "Alvorada",
+"nota": "[Pen 5-6] [Alvorada campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2000": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D6AC9DB7E81D1CB4F34D3E3DFCEDC1D1&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Intercap",
+"placar": "2-0",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Clube dos Trinta",
+"placar": "1-5",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Gurupi",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Intercap",
+"placar": "0-2",
+"visitante": "Gurupi",
+"nota": "[Dúvida] [0x0 ou 0x2 (?)]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2000",
+"mandante": "Intercap",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2000",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2000",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2000",
+"mandante": "Clube dos Trinta",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2000",
+"mandante": "Interporto",
+"placar": "3-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2000",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2000",
+"mandante": "Clube dos Trinta",
+"placar": "0-4",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2000",
+"mandante": "Interporto",
+"placar": "2-3",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/2000",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Tocantinópolis",
+"placar": "1-3",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Intercap",
+"placar": "0-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Clube dos Trinta",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Intercap",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Clube dos Trinta",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Palmas",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2000",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2000",
+"mandante": "Tocantinópolis",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/2000",
+"mandante": "Clube dos Trinta",
+"placar": "2-3",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2000",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2000",
+"mandante": "Interporto",
+"placar": "5-0",
+"visitante": "Intercap",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/2000",
+"mandante": "Intercap",
+"placar": "5-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/2000",
+"mandante": "Palmas",
+"placar": "3-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "18/06/2000",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "22/06/2000",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "25/06/2000",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Interporto",
+"nota": "[O Palmas sagrou-se campeao tocantinense.]"
+}
+],
+"status": "Finalizado e com pendências"
+},
+"2010": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FFD91465CB7D8847029965D5E003D3A9&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Tubarão",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Araguaína",
+"placar": "3-1",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Paraíso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Palmas",
+"placar": "1-2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/03/2010",
+"mandante": "Gurupi",
+"placar": "4-0",
+"visitante": "Tubarão",
+"nota": "[Éverton (2) 31, 47, Jocion 56, Doriva 83 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/03/2010",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Mateus 83 | Luciano 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/03/2010",
+"mandante": "Paraíso",
+"placar": "0-1",
+"visitante": "São José",
+"nota": "[Pedro 12]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Araguaína",
+"placar": "4-3",
+"visitante": "São José",
+"nota": "[Jony Santos, Wesnalton 17, Ricardo Feltre 43, Rubsen 45+1 | Fabricio (2) 02, 64p, Ênio 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Paraíso",
+"nota": "[Leomar 47 | Rivelino]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Interporto",
+"placar": "4-4",
+"visitante": "Tubarão",
+"nota": "[Hugo 16 (contra), Alexandre 27, Fernando 78, Josué 89 | Diego Goiano (2) 08, 64, Ricardo 23, Gaúcho 36p]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Gurupi",
+"placar": "5-1",
+"visitante": "Palmas",
+"nota": "[Demir (5) 04, 14, 39, 52, 89 | Goya 65]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2010",
+"mandante": "Tocantinópolis",
+"placar": "1-3",
+"visitante": "Palmas",
+"nota": "[Niltinho 21 | Goya (2) 03, 27, Claílson 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2010",
+"mandante": "Paraíso",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": "[Wellington 40, Vivaldo 55 | Paulo Roberto 31, Israel 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2010",
+"mandante": "São José",
+"placar": "1-1",
+"visitante": "Tubarão",
+"nota": "[Wanderson 84 | Gaúcho 43p]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2010",
+"mandante": "Interporto",
+"placar": "4-0",
+"visitante": "Araguaína",
+"nota": "[Luciano 36, Josué 55, Fernando 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Demir 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "Palmas",
+"placar": "2-3",
+"visitante": "Paraíso",
+"nota": "[Claílson 04, Flávio 77p | Pimenta 12, Giovane 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Tubarão",
+"nota": "[Ricardo Feltre 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "São José",
+"placar": "1-3",
+"visitante": "Interporto",
+"nota": "[Rodrigo 65 | Rafael Lima 30, Daniel Gibi 40, Ítalo 90+12]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Dequinha 62, Hizânio 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "São José",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": "[Jobson 02]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Josué 54, Alexandre 66 | Éverton 22]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": "[Wesnalton 81 | Pará 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Tubarão",
+"placar": "0-2",
+"visitante": "Paraíso",
+"nota": "[Renatinho (2) 81, 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Tocantinópolis",
+"placar": "4-2",
+"visitante": "Interporto",
+"nota": "[Dequinha (2) 12, 84, Nierbert (2) 42, 67 | Daniel Gibi 28, Ítalo 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Tubarão",
+"placar": "5-2",
+"visitante": "Palmas",
+"nota": "[Diego Goiano (3) 10, 14, 60, Leandro 52, Ricardo 65 | Alisson 72, Jairo 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "São José",
+"nota": "[Demir 34, Urânio 72, Éverton 77 | Ênio 36]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Paraíso",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Vivaldo 71 | Mauricinho 57p]"
+},
+{
+"fase": "2ª Fase",
+"data": "10/04/2010",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Araguaína",
+"nota": "[Juliano 01, Luciano 65 | Sandro Goiano 15, Mauricinho 40]"
+},
+{
+"fase": "2ª Fase",
+"data": "10/04/2010",
+"mandante": "Gurupi",
+"placar": "4-1",
+"visitante": "Tocantinópolis",
+"nota": "[Demir (3), Paulo Roberto | Niltinho]"
+},
+{
+"fase": "2ª Fase",
+"data": "13/04/2010",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Mauricinho 12 | China 01]"
+},
+{
+"fase": "2ª Fase",
+"data": "13/04/2010",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Dequinha 45]"
+},
+{
+"fase": "2ª Fase",
+"data": "17/04/2010",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Gurupi",
+"nota": "[Luciano 19, Lairson 33 | Jocion 23, Éverton 90]"
+},
+{
+"fase": "2ª Fase",
+"data": "17/04/2010",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": "[Dyone Santos 49, Mauricinho 76p]"
+},
+{
+"fase": "2ª Fase",
+"data": "21/04/2010",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": "[Sandro Goiano 72]"
+},
+{
+"fase": "2ª Fase",
+"data": "21/04/2010",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Éverton 54]"
+},
+{
+"fase": "2ª Fase",
+"data": "24/04/2010",
+"mandante": "Tocantinópolis",
+"placar": "2-3",
+"visitante": "Gurupi",
+"nota": "[Leomar 36, Jobson 87 | Demir (2) 42, 78, Higor 53]"
+},
+{
+"fase": "2ª Fase",
+"data": "24/04/2010",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Mauricinho 38]"
+},
+{
+"fase": "2ª Fase",
+"data": "01/05/2010",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Jocion 76 | Kaká 88]"
+},
+{
+"fase": "2ª Fase",
+"data": "01/05/2010",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Alexandre 22 | Dieguinho 90+2]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "08/05/2010",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "15/05/2010",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Araguaína",
+"nota": "[China 42, Éverton 83 | Dieguinho 54] [Gurupi campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2012": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=31E2B11D6B201513E3B943DB4A6FB865&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "25/02/2012",
+"mandante": "Interporto",
+"placar": "3-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2012",
+"mandante": "Tocantins",
+"placar": "1-2",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2012",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Guaraí",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2012",
+"mandante": "Paraíso",
+"placar": "1-2",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2012",
+"mandante": "Interporto",
+"placar": "4-2",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2012",
+"mandante": "Tocantins",
+"placar": "3-2",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "Paraíso",
+"placar": "1-2",
+"visitante": "Guaraí",
+"nota": ""
+}
+],
+"status": "Finalizado e com pendências"
+},
+"2014": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=98E98CA7CB629B21C0A32326C1406D3B&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "22/02/2014",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Tocantins(M)",
+"nota": "[Fernando 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2014",
+"mandante": "Palmas",
+"placar": "2-2",
+"visitante": "Araguaína",
+"nota": "[Rubens 53, Régis Wenzel 54 | Léo Mineiro 40, Luan 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/02/2014",
+"mandante": "Colinas",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/02/2014",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Guaraí",
+"nota": "[Têti 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2014",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Marcos Paulo 03p]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2014",
+"mandante": "Guaraí",
+"placar": "1-2",
+"visitante": "Palmas",
+"nota": "[Rafael Gago 58 | Claudio André 47, Kelson 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2014",
+"mandante": "Araguaína",
+"placar": "0-3",
+"visitante": "Gurupi",
+"nota": "[Hemerson 43, Helder 51, Jocion 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2014",
+"mandante": "Tocantins(M)",
+"placar": "0-0",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2014",
+"mandante": "Colinas",
+"placar": "2-6",
+"visitante": "Tocantinópolis",
+"nota": "[Evair, Rafael 20 | Têti (5) 35, 38, 45, 72, 82, Filho 41c]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2014",
+"mandante": "Palmas",
+"placar": "2-0",
+"visitante": "Gurupi",
+"nota": "[Rubens 45+7p, Régis Wenzel 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2014",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Guaraí",
+"nota": "[Matheus 18, Léo Mineiro 42]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2014",
+"mandante": "Tocantins(M)",
+"placar": "1-4",
+"visitante": "Interporto",
+"nota": "[Alan 49 | Marcos Paulo 10, Lourival (2) 16, 41, Fábio Bala 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2014",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Guaraí",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2014",
+"mandante": "Gurupi",
+"placar": "4-1",
+"visitante": "Colinas",
+"nota": "[Fernando 13, Helder (2) 24, 47, Neguinho 79 | Evair 40]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2014",
+"mandante": "Tocantinópolis",
+"placar": "3-2",
+"visitante": "Palmas",
+"nota": "[Nildo Junior (2) 12, 63, Têti 45+2 | André Leonel (2) 55, 90+5]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/03/2014",
+"mandante": "Tocantins(M)",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Alan 42, Samuel 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2014",
+"mandante": "Guaraí",
+"placar": "2-0",
+"visitante": "Tocantins(M)",
+"nota": "[Stanley (2) 18, 61]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2014",
+"mandante": "Gurupi",
+"placar": "3-2",
+"visitante": "Tocantinópolis",
+"nota": "[Helder 23, Fernando 75, Wellington 88 | Leomar 83, Yan 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2014",
+"mandante": "Colinas",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Leivan 45+4, Evair 51 | Claudio André 45+1, André Leonel 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2014",
+"mandante": "Araguaína",
+"placar": "0-3",
+"visitante": "Interporto",
+"nota": "[Rodrigo 04, Lourival (2) 54, 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/2014",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Guaraí",
+"nota": "[Wellington 33, Uranio 45, Heder Alves 78 | Kassio 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/2014",
+"mandante": "Colinas",
+"placar": "2-2",
+"visitante": "Araguaína",
+"nota": "[Mário Júnior 26, Rafael 90 | Chocolate 03, Manoel 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/2014",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Rubens 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/03/2014",
+"mandante": "Tocantinópolis",
+"placar": "4-1",
+"visitante": "Tocantins(M)",
+"nota": "[Têti (2) 42, 71, Leomar 55, Renatinho 57 | Yuri 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/2014",
+"mandante": "Guaraí",
+"placar": "0-3",
+"visitante": "Colinas",
+"nota": "[Mário Júnior 08, Rodrigo Augusto (2) 31, 40]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/2014",
+"mandante": "Interporto",
+"placar": "1-2",
+"visitante": "Gurupi",
+"nota": "[Lourival 19 | Wellington 24c, Fernando 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/04/2014",
+"mandante": "Araguaína",
+"placar": "2-3",
+"visitante": "Tocantinópolis",
+"nota": "[Felipe da Maia 49, Gean 78 | Geovani 02, Renatinho 44, Leomar 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/2014",
+"mandante": "Tocantins(M)",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Cledir 06, Chocolate 50 | Rubens 20, André Leonel 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2014",
+"mandante": "Guaraí",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Juninho 83 | Gênesis 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/04/2014",
+"mandante": "Araguaína",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Darlan 41, Jean 90+2 | André Leonel 23, Régis Wenzel 33]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/2014",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Colinas",
+"nota": "[Gil Mineiro (2) 22, 68, Fábio Bala 76 | Mário Júnior 13]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/2014",
+"mandante": "Tocantins(M)",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Whatthimen 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2014",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Pedrinho 34]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2014",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Araguaína",
+"nota": "[Jocion 42, Heder Alves 82 | Manoel Júnior 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2014",
+"mandante": "Colinas",
+"placar": "2-2",
+"visitante": "Tocantins(M)",
+"nota": "[Rafael 49, Gil Mineiro 85 | Willian Bala 51, Alisson Chupeta 65]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2014",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2014",
+"mandante": "Guaraí",
+"placar": "1-2",
+"visitante": "Araguaína",
+"nota": "[Júnior Lemes 83 | Manoel Júnior 40, Jean 45'30]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2014",
+"mandante": "Gurupi",
+"placar": "1-2",
+"visitante": "Palmas",
+"nota": "[Wellington 75 | Kelson 40, Lucas 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2014",
+"mandante": "Tocantinópolis",
+"placar": "5-1",
+"visitante": "Colinas",
+"nota": "[Têti (2) 11, 66, Carlinhos 20, Gênesis 69, Evaldo 87 | Rodriguinho 75f]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2014",
+"mandante": "Guaraí",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": "[Kassio 65p | Eraldo 17c, Gustavo 60 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2014",
+"mandante": "Colinas",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Rafael Silva 62p]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2014",
+"mandante": "Palmas",
+"placar": "2-2",
+"visitante": "Tocantinópolis",
+"nota": "[André Leonel 15, Rogerinho 30 | Nildo Junior 37, Gênesis 52]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/2014",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": "[Manoel 70, Felipe da Maia 84 | Jefferson 20p]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2014",
+"mandante": "Interporto",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": "[Chocolate 53]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2014",
+"mandante": "Palmas",
+"placar": "5-1",
+"visitante": "Colinas",
+"nota": "[André Leonel (2) 09c, 87, Régis Wenzel (2) 67, 71, Lúcio Bala 88 | Rafael Silva 42]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2014",
+"mandante": "Tocantins(M)",
+"placar": "5-1",
+"visitante": "Guaraí",
+"nota": "[Whatthimen (2) 44, Yuri 81, Willian Bala (2) 82p | Stanley 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2014",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Gênesis 37]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2014",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Jadão 14 (contra), Marcos Paulo 24 | Regis, Carlinhos 59c]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2014",
+"mandante": "Tocantins(M)",
+"placar": "3-2",
+"visitante": "Tocantinópolis",
+"nota": "[Gomes, Santiago, Jefferson 44 | Gênesis (2)]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2014",
+"mandante": "Guaraí",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/05/2014",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Colinas",
+"nota": "[Cacá, Léo Mineiro 09p]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2014",
+"mandante": "Palmas",
+"placar": "4-0",
+"visitante": "Guaraí",
+"nota": "[Régis Wenzel 04, Carlinhos 09, André Leonel (2) 48, 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2014",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2014",
+"mandante": "Colinas",
+"placar": "3-3",
+"visitante": "Guaraí",
+"nota": "[Juliano (2), Douglinhas | Douglinhas (contra), Henrique, Deusivan ?p]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2014",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Interporto",
+"nota": "[Emerson 38, Neguinho 90+2 | Marquinhos 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/2014",
+"mandante": "Palmas",
+"placar": "1-5",
+"visitante": "Tocantins(M)",
+"nota": "[Neuran 13 | Santiago (2) 08, 68, Whatthimen (2) 80, 82, Jefferson 87]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "17/05/2014",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Gurupi",
+"nota": "[Ricardo Urubu 15, Marcos Paulo 60]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "17/05/2014",
+"mandante": "Palmas",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "24/05/2014",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Wellington 26 | Roger 45+1]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "25/05/2014",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Palmas",
+"nota": "[Nildo Junior 33, Têti 90+1 | André Leonel 83]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "31/05/2014",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Marcos Paulo 82]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "08/06/2014",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Lourival 59] [Interporto campeão tocantinense]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2018": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=18E30A02012B1E6D5CD1E79F1638D757&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "31/03/2018",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "Paraíso",
+"nota": "[Tozin 32, Lucas Cassiano 52 | Lourival 72p]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2018",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Afonso 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2018",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": "[Marcelo Kênia 39p | Felipe Boró 09]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2018",
+"mandante": "Paraíso",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": "[Paganelli 57 (contra) | Rafael Pasa 51, Ítalo 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2018",
+"mandante": "Sparta",
+"placar": "3-3",
+"visitante": "Gurupi",
+"nota": "[Alex Júnior (2) 10, 22, Jean 61 | Tozin (3) 79f, 90+1, 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2018",
+"mandante": "Tocantinópolis",
+"placar": "3-1",
+"visitante": "Araguaína",
+"nota": "[Léo Paraíba 26, Jessuí (2) 69, 88 | Gerlem Willian 06]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2018",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Alisson 47 | Gerlem Willian 18]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2018",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Sparta",
+"nota": "[Diniz 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2018",
+"mandante": "Paraíso",
+"placar": "2-0",
+"visitante": "Tocantinópolis",
+"nota": "[Lourival 33, Clésio 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2018",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2018",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Sparta",
+"nota": "[Flamel 54, Léo Paraíba 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2018",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2018",
+"mandante": "Palmas",
+"placar": "4-1",
+"visitante": "Tocantinópolis",
+"nota": "[Chaveirinho 06, Cabeludo 19, Rogério Tenente 41, Almir 79 | Léo Paraíba 63]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2018",
+"mandante": "Araguaína",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Diego 90+3f]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2018",
+"mandante": "Sparta",
+"placar": "2-0",
+"visitante": "Paraíso",
+"nota": "[Renatinho Goiano 38, Tardelly 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2018",
+"mandante": "Gurupi",
+"placar": "2-3",
+"visitante": "Tocantinópolis",
+"nota": "[Tozin (2) 03, 78 | Éder 29 (contra), Roberto 67, Bernardo 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2018",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2018",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Sparta",
+"nota": "[Marcelo Kênia 02 | Gerb 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2018",
+"mandante": "Palmas",
+"placar": "0-2",
+"visitante": "Gurupi",
+"nota": "[Alex 65, Tozin 72c]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2018",
+"mandante": "Paraíso",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": "[Clésio 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2018",
+"mandante": "Sparta",
+"placar": "1-2",
+"visitante": "Interporto",
+"nota": "[Jean 15 | Warlei (2) 60, 83]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2018",
+"mandante": "Palmas",
+"placar": "3-0",
+"visitante": "Araguaína",
+"nota": "[Diniz (2) 11, 45+4p, João Vitor 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2018",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/2018",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Felipinho 79 | Afonso 04]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2018",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Célio Mata-Boi 04 | Bernardo 37]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2018",
+"mandante": "Interporto",
+"placar": "WO-0",
+"visitante": "Paraíso",
+"nota": "[O Paraíso não compareceu]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2018",
+"mandante": "Gurupi",
+"placar": "1-2",
+"visitante": "Sparta",
+"nota": "[Tozin 19 | Bruno 56p, Jean 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/2018",
+"mandante": "Tocantinópolis",
+"placar": "WO-0",
+"visitante": "Paraíso",
+"nota": "[Paraíso excluído do campeonato]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/2018",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Marcelo Kênia 10c | Roni 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/2018",
+"mandante": "Sparta",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Jean 29, Jô 85 | Diniz (2) 36, 65]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/05/2018",
+"mandante": "Palmas",
+"placar": "WO-0",
+"visitante": "Paraíso",
+"nota": "[Paraíso excluído do campeonato]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/2018",
+"mandante": "Sparta",
+"placar": "0-2",
+"visitante": "Tocantinópolis",
+"nota": "[Bideli 76, Jessuí 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/2018",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Antônio Flávio 28c | Tozin 35p]"
+},
+{
+"fase": "1ª Fase",
+"data": "26/05/2018",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Araguaína",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/05/2018",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/2018",
+"mandante": "Paraíso",
+"placar": "0-WO",
+"visitante": "Sparta",
+"nota": "[Paraíso excluído do campeonato]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/06/2018",
+"mandante": "Palmas",
+"placar": "1-1",
+"visitante": "Interporto",
+"nota": "[Nikson 64 | Ederson 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/06/2018",
+"mandante": "Sparta",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Valtenis 46, Paulão 68c]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/06/2018",
+"mandante": "Tocantinópolis",
+"placar": "0-4",
+"visitante": "Gurupi",
+"nota": "[Tozin 32p, Paulinho 47, Alex 64, Lucas Cassiano 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/06/2018",
+"mandante": "Gurupi",
+"placar": "4-0",
+"visitante": "Palmas",
+"nota": "[Tozin (2) 15p, 30p, Hicaro 21, Lucas Cassiano 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/06/2018",
+"mandante": "Araguaína",
+"placar": "WO-0",
+"visitante": "Paraíso",
+"nota": "[Paraíso excluído do campeonato]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/06/2018",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Sparta",
+"nota": "[Jean Carlos 20, Warlei 23, Ederson 52 | Di Menor 90+1]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "09/06/2018",
+"mandante": "Gurupi",
+"placar": "3-1",
+"visitante": "Interporto",
+"nota": "[Adriano 24, Tozin 64c, Washington 86c | Antônio Flávio 15]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "09/06/2018",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Diniz 42c]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "13/06/2018",
+"mandante": "Interporto",
+"placar": "1-0",
+"visitante": "Gurupi",
+"nota": "[Ítalo 24]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "13/06/2018",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Cleiton 40]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "16/06/2018",
+"mandante": "Gurupi",
+"placar": "2-2",
+"visitante": "Palmas",
+"nota": "[Washington 20c, Adriano 78 | Diniz 87p, Wesley 90+3]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "20/06/2018",
+"mandante": "Palmas",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Diniz 20, Cleiton 66 | Gean 83] [Palmas campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2020": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=81C75CF8E5055A97B9C4E6CB53583BFF&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "25/01/2020",
+"mandante": "Atlético Cerrado",
+"placar": "0-0",
+"visitante": "Nova Conquista",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/01/2020",
+"mandante": "Palmas",
+"placar": "3-0",
+"visitante": "Tocantinópolis",
+"nota": "[Accioli (2) 56c, 68, Felipinho 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/02/2020",
+"mandante": "Araguacema",
+"placar": "0-2",
+"visitante": "Palmas",
+"nota": "[Bruninho 44, João Grilo 84c]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2020",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Leandro Amaral 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2020",
+"mandante": "Interporto",
+"placar": "3-1",
+"visitante": "Nova Conquista",
+"nota": "[Telo 07, Afonso 09, Allan 59 | Ramon Silva 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2020",
+"mandante": "Araguacema",
+"placar": "5-0",
+"visitante": "Atlético Cerrado",
+"nota": "[Edcarlos (2) 05, 74, Alan 40, Wellington 42, Patrick 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2020",
+"mandante": "Sparta",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Thiago Monteiro 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2020",
+"mandante": "Interporto",
+"placar": "6-0",
+"visitante": "Capital",
+"nota": "[Afonso (3) 11, 44c, 74, Victor 16, Igor Pato (2) 45+1, 61]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2020",
+"mandante": "Nova Conquista",
+"placar": "1-1",
+"visitante": "Sparta",
+"nota": "[Erik 64p | Rael 27]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2020",
+"mandante": "Capital",
+"placar": "0-1",
+"visitante": "Nova Conquista",
+"nota": "[Claudeci 20]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2020",
+"mandante": "Atlético Cerrado",
+"placar": "1-0",
+"visitante": "Sparta",
+"nota": "[Lucas Júnior 60p]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/02/2020",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Interporto",
+"nota": "[Afonso 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2020",
+"mandante": "Capital",
+"placar": "4-1",
+"visitante": "Atlético Cerrado",
+"nota": "[Wevertinho (2) 24, 37, Itamar (2) 43, 73 | Lucas Júnior 34]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2020",
+"mandante": "Sparta",
+"placar": "0-2",
+"visitante": "Araguacema",
+"nota": "[Wellington 31, Ernandes 52]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/02/2020",
+"mandante": "Palmas",
+"placar": "2-2",
+"visitante": "Interporto",
+"nota": "[Tiaguinho 54, Tiago Accioli 68 | Allan 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2020",
+"mandante": "Palmas",
+"placar": "4-1",
+"visitante": "Atlético Cerrado",
+"nota": "[Accioli 29, Ryan 53, Tiaguinho 59, Walney 63p | Léo 37]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2020",
+"mandante": "Interporto",
+"placar": "3-0",
+"visitante": "Araguacema",
+"nota": "[Lelo 22p, Acerola 57, Afonso 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2020",
+"mandante": "Nova Conquista",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Ronaldo 56 | Jean 02, Karu 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2020",
+"mandante": "Sparta",
+"placar": "1-2",
+"visitante": "Capital",
+"nota": "[Raykar 03 | Itamar 90+3, Wevertinho 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/02/2020",
+"mandante": "Atlético Cerrado",
+"placar": "0-3",
+"visitante": "Tocantinópolis",
+"nota": "[Daniel Barros 28, Dudu 76, Maranhão 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2020",
+"mandante": "Araguacema",
+"placar": "0-0",
+"visitante": "Nova Conquista",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2020",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Gustavo Negão 42]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2020",
+"mandante": "Sparta",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Raykar 31]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2020",
+"mandante": "Tocantinópolis",
+"placar": "3-3",
+"visitante": "Araguacema",
+"nota": "[Sávio 14, Wanderson Silas 89, Silas 90+3 | Lourival (2) 44, 46, Marcelo 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2020",
+"mandante": "Interporto",
+"placar": "5-1",
+"visitante": "Atlético Cerrado",
+"nota": "[Tozin (2) 33p, 62, Marcilio 39, Felipe 56, Soares 67 | Léo 14]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2020",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Sparta",
+"nota": "[Carlos Leandro 08, Anderson 85 | Paulo Henrique 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2020",
+"mandante": "Nova Conquista",
+"placar": "0-5",
+"visitante": "Palmas",
+"nota": "[Elenílson 39, Marlon (3) 59, 76, 87, Felipinho 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2020",
+"mandante": "Capital",
+"placar": "0-2",
+"visitante": "Araguacema",
+"nota": "[Anderson Cavalo 12, Dioguinho 81]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "15/03/2020",
+"mandante": "Araguacema",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Marlon 64p]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "15/03/2020",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "25/01/2021",
+"mandante": "Interporto",
+"placar": "2-2",
+"visitante": "Tocantinópolis",
+"nota": "[Pen 2-4] [Tozin 09, Lelo 43 | Jheimy (2) 83, 90+1p] [Adiado do dia 21/03/2020 em função do coronavírus e do dia 24/01/2021 em função do acidente aéreo com o time do Palmas]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "05/02/2021",
+"mandante": "Palmas",
+"placar": "0-0",
+"visitante": "Araguacema",
+"nota": "[Adiado do dia 22/03/2020 em função do coronavírus e e do dia 24/01/2021 em função do acidente aéreo com o time do Palmas]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "10/02/2021",
+"mandante": "Tocantinópolis",
+"placar": "3-3",
+"visitante": "Palmas",
+"nota": "[Dhonata 22f, Léo Amaral 36c, Tety 77 | Rafael Gladiador (2) 51p, 63p, Bruninho 90+7]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "14/02/2021",
+"mandante": "Palmas",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Rafael Gladiador 84] [Palmas campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2024": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2BB6842CCEA9819C17E2F73FA6CFC748&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "27/01/2024",
+"mandante": "Batalhão",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Maikon Leite 36 | Everson Bilau 04, Wanderson 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/01/2024",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Bela Vista",
+"nota": "[Bruno Moraes 28c]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/01/2024",
+"mandante": "Araguaína",
+"placar": "1-2",
+"visitante": "Capital",
+"nota": "[Márcio Júnior 44 (contra) | Cairo 55, Wesley 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/01/2024",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Tocantins(M)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/02/2024",
+"mandante": "Capital",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/02/2024",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "União",
+"nota": "[Bruno Moraes 06, Matheus Morais 45+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/02/2024",
+"mandante": "Bela Vista",
+"placar": "2-0",
+"visitante": "Batalhão",
+"nota": "[Murylo 37, Edno 45+3]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2024",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Araguaína",
+"nota": "[Igor Pato 44]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2024",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Bela Vista",
+"nota": "[Igor 49, Gustavo 66 | Célio 20]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2024",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "União",
+"nota": "[Gabriel Vinícius 53]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2024",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "Araguaína",
+"nota": "[Igor Pato (2) 44, 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2024",
+"mandante": "Batalhão",
+"placar": "0-3",
+"visitante": "Capital",
+"nota": "[Márcio Júnior 03, Romário 43, Hugo Moreno 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2024",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Pedro Igor 56]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/02/2024",
+"mandante": "Bela Vista",
+"placar": "2-3",
+"visitante": "Tocantins(M)",
+"nota": "[Carioca 34, Célio 45+3 | Maicon 48, Anderson 55, Júlio 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/02/2024",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Batalhão",
+"nota": "[Bruno Moraes 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/02/2024",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Gurupi",
+"nota": "[Clau 90, Rafael Leandro 90+13 | João Marcelo 65]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2024",
+"mandante": "Batalhão",
+"placar": "2-3",
+"visitante": "Tocantins(M)",
+"nota": "[Maikon Leite 34, Leonardo 56 | Maikon 31, Danilo 48, Júlio 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2024",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": "[Clau 42 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2024",
+"mandante": "Gurupi",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2024",
+"mandante": "Capital",
+"placar": "2-0",
+"visitante": "Bela Vista",
+"nota": "[Arthurzinho 55, Wesley 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/03/2024",
+"mandante": "Gurupi",
+"placar": "3-2",
+"visitante": "Batalhão",
+"nota": "[Marcão 61, Arian 90+1, Roniel 90+3 | Rhaillan 71, Cristiano 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/03/2024",
+"mandante": "União",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2024",
+"mandante": "Tocantins(M)",
+"placar": "0-2",
+"visitante": "Capital",
+"nota": "[Cairo 49, Giancarlo 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/03/2024",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "Bela Vista",
+"nota": "[Mateus Café 73 | Gilberto Macena 90+7]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2024",
+"mandante": "Bela Vista",
+"placar": "1-2",
+"visitante": "Gurupi",
+"nota": "[Diogo 02 | João Marcelo 20, Marcão 45+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2024",
+"mandante": "Capital",
+"placar": "1-4",
+"visitante": "União",
+"nota": "[Arturzinho 62 | Johan Arango 15, Gabriel Vinícius 32, Frank (2) 51, 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2024",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "Tocantins(M)",
+"nota": "[Everson Bilau 03, Gustavo 60, Pedro Igor 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2024",
+"mandante": "Batalhão",
+"placar": "0-2",
+"visitante": "Araguaína",
+"nota": "[Ítalo 32, Café 39]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/03/2024",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "União",
+"nota": "[João Pedro 10 | Jean 57]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/03/2024",
+"mandante": "Capital",
+"placar": "2-3",
+"visitante": "Tocantinópolis",
+"nota": "[Giancarlo 17, William 68 | Pedro Igor 13, Gustavo Santos 38, Wanderson 85]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/03/2024",
+"mandante": "União",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Pen 5-4] [Bruno Moraes 88 | Giovani 45+4]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "24/03/2024",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Wanderson 76]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "30/03/2024",
+"mandante": "Tocantinópolis",
+"placar": "1-2",
+"visitante": "União",
+"nota": "[Robinho 28 | Gustavo Costa 13 (contra), Jean Bala 45+3]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "06/04/2024",
+"mandante": "União",
+"placar": "2-1",
+"visitante": "Tocantinópolis",
+"nota": "[Matheus Morais 47, Felipe 79 | Daniel Barros 45+5]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2025": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=42F2F3A47CC89698597814C15CE9B7A7&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "04/02/2025",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Batalhão",
+"nota": "[Marcos Paulo 14, Clau 90+6 | Aislan 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2025",
+"mandante": "Gurupi",
+"placar": "2-0",
+"visitante": "Bela Vista",
+"nota": "[Felipe 50, Carlos Alfredo 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/02/2025",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Gabriel Vinícius 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/02/2025",
+"mandante": "Batalhão",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Allan Alencar 06 | Richard 40]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2025",
+"mandante": "Bela Vista",
+"placar": "1-4",
+"visitante": "Araguaína",
+"nota": "[Rômulo 67 | Rafael Leandro 45, Gabriel Cassimiro (2) 45+2, 68, Matheus Paulista 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/02/2025",
+"mandante": "Capital",
+"placar": "1-0",
+"visitante": "Tocantins(M)",
+"nota": "[Wanderson 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2025",
+"mandante": "Tocantins(M)",
+"placar": "0-3",
+"visitante": "Tocantinópolis",
+"nota": "[Kamdem 12, Alan Maia 85, Marquinhos Bala 90+5]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2025",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Bela Vista",
+"nota": "[Elves 25]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2025",
+"mandante": "Capital",
+"placar": "1-0",
+"visitante": "Batalhão",
+"nota": "[Cairo 37]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2025",
+"mandante": "União",
+"placar": "0-3",
+"visitante": "Gurupi",
+"nota": "[Carlos Alfredo 24, Americano (2) 83, 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "16/02/2025",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Tocantins(M)",
+"nota": "[Rivaldo 03, Marcos Paulo 28]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2025",
+"mandante": "Gurupi",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Douglas Lima 39 | Gabriel Cassimiro 37]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2025",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Bela Vista",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2025",
+"mandante": "Capital",
+"placar": "2-3",
+"visitante": "Tocantinópolis",
+"nota": "[Wanderson 11, Ítalo Cauã 79 | Marquinhos Bala (2) 39, 46, Rian 45]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/02/2025",
+"mandante": "Batalhão",
+"placar": "2-2",
+"visitante": "União",
+"nota": "[Robinho 02, Lucas 88 | Felipe Afonso 52, Bruno Morais 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2025",
+"mandante": "União",
+"placar": "2-0",
+"visitante": "Araguaína",
+"nota": "[Gustavo Gomes 30, Jean Mineiro 55]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2025",
+"mandante": "Bela Vista",
+"placar": "0-2",
+"visitante": "Capital",
+"nota": "[Wanderson 47, Vitinho 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2025",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Marquinhos Bala 45+3 | Mineiro 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2025",
+"mandante": "Tocantins(M)",
+"placar": "0-5",
+"visitante": "Batalhão",
+"nota": "[Thiago Jhuan (2) 25, 27, Robinho 29, Allan (2) 45, 45+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2025",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Capital",
+"nota": "[Vitinho 90+9]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2025",
+"mandante": "Batalhão",
+"placar": "1-1",
+"visitante": "Bela Vista",
+"nota": "[Julio Vitor 79 | Arnaldo 16]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/03/2025",
+"mandante": "Araguaína",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": "[Rian 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/03/2025",
+"mandante": "União",
+"placar": "2-1",
+"visitante": "Tocantins(M)",
+"nota": "[Jhonattas Brasileiro (2) 48, 60 | Denílson Piauí 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2025",
+"mandante": "Tocantinópolis",
+"placar": "3-0",
+"visitante": "União",
+"nota": "[Marquinhos Bala 26, Rian 55, Eduardo 72] [O União perdeu 6 pontos nesta partida em processo no STJD]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2025",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Laerth 06 | Felype Hebert 22]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2025",
+"mandante": "Capital",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": "[Tibúrcio 39 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2025",
+"mandante": "Tocantinópolis",
+"placar": "4-2",
+"visitante": "Batalhão",
+"nota": "[Alan Maia 22, Marcus Vinícius 56, Pedrão 81, Pedrinho 90+4 | Allan Alencar (2) 04, 20p]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/03/2025",
+"mandante": "Bela Vista",
+"placar": "3-0",
+"visitante": "União",
+"nota": "[Rômulo 04, Arnaldo 78, Marquinhos 90+4]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "18/03/2025",
+"mandante": "Araguaína",
+"placar": "1-2",
+"visitante": "Capital",
+"nota": "[Gabriel Cassimiro 34 | Cairo Muniz 82, Jhonata Lima 90+4]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "22/03/2025",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Tocantinópolis",
+"nota": "[Cancelado] [Wanderson 41]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/03/2025",
+"mandante": "Capital",
+"placar": "0-3",
+"visitante": "Araguaína",
+"nota": "[Marcos Paulo (2) 43, 84, Kevin Freitas 46]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "26/03/2025",
+"mandante": "Tocantinópolis",
+"placar": "0-0",
+"visitante": "União",
+"nota": "[Cancelado]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "20/12/2025",
+"mandante": "Gurupi",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Vinicius Silva 59 | Emerson 14, Allan 90+2] [Jogo foi interrompido aos 20min devido ao mau tempo e finailzado no dia seguinte] [Jogo concluído em 21/12/2025 10:00 [-3]]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "24/12/2025",
+"mandante": "Tocantinópolis",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": "[Pen 4-3] [Raphael Luz 89]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "29/03/2025",
+"mandante": "Araguaína",
+"placar": "1-1",
+"visitante": "União",
+"nota": "[Cancelado] [Matheus Café 68 | Douglas Pantera 34]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "05/04/2025",
+"mandante": "União",
+"placar": "0-0",
+"visitante": "Araguaína",
+"nota": "[Cancelado] [Pen 5-4]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "27/12/2025",
+"mandante": "Araguaína",
+"placar": "2-1",
+"visitante": "Tocantinópolis",
+"nota": "[Clau 01, Rafael Leandro 51 | Emerson 55]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "30/12/2025",
+"mandante": "Tocantinópolis",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Marcos 76 | Ailton Jr. 16]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2026": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=41CBE95FCF987F5DCD8EC4D23A43C8A1&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "17/01/2026",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Palmas",
+"nota": "[Maycon 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/01/2026",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Douglas 76 | Gabriel Cassimiro 06]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/01/2026",
+"mandante": "União",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/01/2026",
+"mandante": "Bela Vista",
+"placar": "1-1",
+"visitante": "Guaraí",
+"nota": "[Deivisson 90+4 | Kelvyn 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2026",
+"mandante": "Palmas",
+"placar": "0-2",
+"visitante": "União",
+"nota": "[Jhonattas Brasileiro 05, Thalyson Coimbra 49]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2026",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Bela Vista",
+"nota": "[Samuel 26, Pedrinho 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2026",
+"mandante": "Guaraí",
+"placar": "1-3",
+"visitante": "Capital",
+"nota": "[Kelvyn 81 | Pedro Testa 32, Ítalo Cauã 45+4, Rhaillam 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2026",
+"mandante": "Araguaína",
+"placar": "2-0",
+"visitante": "Gurupi",
+"nota": "[Aílton (2) 61, 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/01/2026",
+"mandante": "Tocantinópolis",
+"placar": "2-0",
+"visitante": "Guaraí",
+"nota": "[Hitalo 50, Dhonata 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/01/2026",
+"mandante": "Gurupi",
+"placar": "2-1",
+"visitante": "União",
+"nota": "[Alfredo 05, Igor Gomes 57 | Pedrão 45+5]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/01/2026",
+"mandante": "Araguaína",
+"placar": "0-1",
+"visitante": "Palmas",
+"nota": "[Danielzinho 05]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/02/2026",
+"mandante": "Bela Vista",
+"placar": "1-0",
+"visitante": "Capital",
+"nota": "[Arnaldo 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2026",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Araguaína",
+"nota": "[Pedrinho 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2026",
+"mandante": "Guaraí",
+"placar": "0-0",
+"visitante": "Palmas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2026",
+"mandante": "União",
+"placar": "3-0",
+"visitante": "Bela Vista",
+"nota": "[Thalyson Coimbra 35, Jean Bala 53, Nailson 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2026",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[Pedro Testa 45+5 | Souza 33]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2026",
+"mandante": "Gurupi",
+"placar": "5-0",
+"visitante": "Bela Vista",
+"nota": "[Souza 06, Igor Gomes 26, Alfredo 36, Cledson 69, Luis Antonio 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2026",
+"mandante": "Capital",
+"placar": "3-2",
+"visitante": "União",
+"nota": "[Lucas Luiz 20, Rhaillam 25, Mindinho 34 | Jean Bala 15, Jhonattas Brasileiro 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2026",
+"mandante": "Araguaína",
+"placar": "3-1",
+"visitante": "Guaraí",
+"nota": "[Vitão 01 (contra), Marcos Paulo 54, Gabriel Viana 63 | Tiago 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/02/2026",
+"mandante": "Palmas",
+"placar": "0-1",
+"visitante": "Tocantinópolis",
+"nota": "[Daniel 16]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2026",
+"mandante": "Gurupi",
+"placar": "0-2",
+"visitante": "Tocantinópolis",
+"nota": "[Ramos 25, Dhonatan 26]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2026",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Palmas",
+"nota": "[Felipe Borges 49 | Felipe Alves 47]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2026",
+"mandante": "União",
+"placar": "2-0",
+"visitante": "Guaraí",
+"nota": "[Willian Goiano 15, Jardisson 28]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2026",
+"mandante": "Bela Vista",
+"placar": "1-1",
+"visitante": "Araguaína",
+"nota": "[Diogo 44 | Gabriel Viana 10]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2026",
+"mandante": "Palmas",
+"placar": "2-5",
+"visitante": "Bela Vista",
+"nota": "[Felipe Ferreira 48, Caio Marques 90+2 | Diogo (2) 07, 45+5, Adalgísio Pitbull 22, Caio (2) 29, 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2026",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "Capital",
+"nota": "[Pedrinho 32, Hitalo Sousa 48 | Mindinho 65]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2026",
+"mandante": "Guaraí",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": "[Luis Fernando 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2026",
+"mandante": "Araguaína",
+"placar": "0-2",
+"visitante": "União",
+"nota": "[Douglas Pantera 35, Thalyson Coimbra 57]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "14/03/2026",
+"mandante": "Capital",
+"placar": "1-2",
+"visitante": "Tocantinópolis",
+"nota": "[Luquinhas 75 | Rogério 23, Alemão 45+6]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "14/03/2026",
+"mandante": "Gurupi",
+"placar": "1-2",
+"visitante": "União",
+"nota": "[Lopeu 90+1 | Jean Bala 17, Pedrão 26]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "21/03/2026",
+"mandante": "Tocantinópolis",
+"placar": "2-2",
+"visitante": "Capital",
+"nota": "[Rômulo 90+3, Rogério 90+6 | João Monteiro 01, Rhaillam 54]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "21/03/2026",
+"mandante": "União",
+"placar": "0-1",
+"visitante": "Gurupi",
+"nota": "[Pen 4-2] [Lopeu 21]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "02/04/2026",
+"mandante": "União",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Willian Goiano 74 | Emerson 33]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "05/04/2026",
+"mandante": "Tocantinópolis",
+"placar": "2-1",
+"visitante": "União",
+"nota": "[Rômulo (2) 45, 63 | Thalyson Coimbra 44]"
+}
+],
+"status": "Finalizado e sem pendências"
+},
+"2017": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=34CAD848BDFEF7B8BC01DCFE94B4E19F&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "11/03/2017",
+"mandante": "Colinas",
+"placar": "1-3",
+"visitante": "Tocantins(M)",
+"nota": "[Tatá 26 | Gean 21, Rafael 31, Edycarlos 83p]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2017",
+"mandante": "Capital",
+"placar": "1-1",
+"visitante": "Paraíso",
+"nota": "[Moacri 42 | Lourival 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "12/03/2017",
+"mandante": "Tocantinópolis",
+"placar": "2-2",
+"visitante": "Sparta",
+"nota": "[Jessuí (2) 19, 40 | Léo 14, Marcelinho 38]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2017",
+"mandante": "Interporto",
+"placar": "1-1",
+"visitante": "Capital",
+"nota": "[Eduardo 18f | Reinaldo 09p]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2017",
+"mandante": "Sparta",
+"placar": "1-0",
+"visitante": "Colinas",
+"nota": "[Léo 05c]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2017",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Gurupi",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2017",
+"mandante": "Tocantins(M)",
+"placar": "2-1",
+"visitante": "Tocantinópolis",
+"nota": "[Emerson 30, Edycarlos 85 | Gaúcho 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2017",
+"mandante": "Interporto",
+"placar": "2-1",
+"visitante": "Paraíso",
+"nota": "[Bruno Morais 67, João Victor 90+3 | Kênia 47]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2017",
+"mandante": "Colinas",
+"placar": "2-4",
+"visitante": "Tocantinópolis",
+"nota": "[Douglas 20, Evair 65 | Jessuí (3) 29, 75, 83, Israel 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2017",
+"mandante": "Capital",
+"placar": "2-3",
+"visitante": "Gurupi",
+"nota": "[Rinaldo 01, Matheus 34 | Jailton 38, Patrick 55, Ederson 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2017",
+"mandante": "Sparta",
+"placar": "3-1",
+"visitante": "Tocantins(M)",
+"nota": "[Léo (2) 29, 70, Fabio Bahia 40 | Edycarlos 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/2017",
+"mandante": "Gurupi",
+"placar": "1-0",
+"visitante": "Interporto",
+"nota": "[Patrick 04]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2017",
+"mandante": "Gurupi",
+"placar": "3-2",
+"visitante": "Capital",
+"nota": "[Patrick 18, Ederson (2) 29p, 45+3f | Rodrigo Buiu 66, Richardson 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2017",
+"mandante": "Paraíso",
+"placar": "0-0",
+"visitante": "Interporto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2017",
+"mandante": "Tocantins(M)",
+"placar": "0-1",
+"visitante": "Sparta",
+"nota": "[Tardelli 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2017",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Colinas",
+"nota": "[Gama 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2017",
+"mandante": "Gurupi",
+"placar": "0-1",
+"visitante": "Paraíso",
+"nota": "[Kênia 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2017",
+"mandante": "Colinas",
+"placar": "0-5",
+"visitante": "Sparta",
+"nota": "[Jean 27, Tardelli 67, Léo 69, Fabio Bahia 83, Marcelinho 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2017",
+"mandante": "Capital",
+"placar": "0-2",
+"visitante": "Interporto",
+"nota": "[Bruno Morais 40p, Guilherme 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2017",
+"mandante": "Tocantinópolis",
+"placar": "1-0",
+"visitante": "Tocantins(M)",
+"nota": "[Jessuí 26]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2017",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Gurupi",
+"nota": "[Antônio Flávio 55, Américo 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2017",
+"mandante": "Paraíso",
+"placar": "2-1",
+"visitante": "Capital",
+"nota": "[Cristiano 64, Tata 82 | Lucas 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2017",
+"mandante": "Sparta",
+"placar": "1-1",
+"visitante": "Tocantinópolis",
+"nota": "[Rael 49c]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2017",
+"mandante": "Tocantins(M)",
+"placar": "1-1",
+"visitante": "Colinas",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "22/04/2017",
+"mandante": "Gurupi",
+"placar": "0-4",
+"visitante": "Sparta",
+"nota": "[Tardelli 03, Marcelinho 24, Douglinhas 41, Léo 67]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/04/2017",
+"mandante": "Tocantinópolis",
+"placar": "2-2",
+"visitante": "Interporto",
+"nota": "[Felipe Barreiros 18 (contra), Batata 56 | Antônio Flávio 00'40, Elton 85]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "29/04/2017",
+"mandante": "Interporto",
+"placar": "0-0",
+"visitante": "Tocantinópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "29/04/2017",
+"mandante": "Sparta",
+"placar": "1-1",
+"visitante": "Gurupi",
+"nota": "[China 84 | Héder 42]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "06/05/2017",
+"mandante": "Interporto",
+"placar": "2-0",
+"visitante": "Sparta",
+"nota": "[Eduardo 85, Antônio Flávio 88]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "13/05/2017",
+"mandante": "Sparta",
+"placar": "0-2",
+"visitante": "Interporto",
+"nota": "[Guilherme 21, Geilson 63c] [Interporto campeão]"
+}
+],
+"status": "Finalizado e sem pendências"
+}
+}
+}

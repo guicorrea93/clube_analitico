@@ -1,0 +1,43 @@
+# bra-rj-1: 773deb0b x atual
+edições 129 -> 129; jogos 14054 -> 14074; linhas cf 1544 -> 1548
+clubes.csv: 84 -> 84; sumiram: []; novos: []
+1906: gols 137->134
+1907: cf_vice 'Paysandu-RJ'->'' | terceiro 'Paysandu-RJ'->'Football and Athletic' | gols 40->39
+1909: gols 172->171
+1910: gols 157->156
+1911: gols 48->50
+1912 AFRJ: gols 134->138
+1913: jogos 67->66 | gols 261->254
+1915: gols 211->210
+1917: gols 398->396
+1918: gols 428->426
+1919: jogos 92->91 | gols 403->397
+1921: terceiro 'Americano FC Rio'->'Andarahy'
+1922: terceiro 'Vasco'->'Fluminense'
+1923: terceiro 'Villa Isabel'->'São Cristóvão'
+1925: gols 399->395
+1928: gols 430->429
+1952: vazias 25->0
+1953: vazias 29->0
+1975: jogos 166->165 | gols 441->436
+1978: vazias 2->0
+1980: jogos 138->159 | gols 316->347 | ncf 14->18 | clubes nos jogos -[] +['Friburguense', 'Madureira', 'Portuguesa-RJ', 'São Cristóvão']
+1984: vazias 17->0
+1991: vazias 139->3
+1997: gols 295->293
+1998: gols 221->219
+1999: gols 306->290 | clubes nos jogos -['AA Cabofriense'] +['Cabofriense']
+2000: jogos 151->153 | gols 449->454
+2015: terceiro 'Boavista-RJ'->'Flamengo'
+edições com mudança: 28
+
+## Varreduras no pacote atual
+contagem: {'clube 2 jogos no mesmo dia': 8}
+clube 2 jogos no mesmo dia: 1924 AMEA 1924-10-19 SC Brasil-RJ: Hellênico 4-3 SC Brasil-RJ; Fluminense 7-0 SC Brasil-RJ
+clube 2 jogos no mesmo dia: 1924 AMEA 1924-10-19 Fluminense: América-RJ 0-3 Fluminense; Fluminense 7-0 SC Brasil-RJ
+clube 2 jogos no mesmo dia: 1959 1959-12-20 Botafogo: Botafogo 3-3 Fluminense; Botafogo 2-0 Bangu
+clube 2 jogos no mesmo dia: 1979 1979-06-14 Botafogo: Botafogo 7-1 AD Niterói; Botafogo 0-0 Americano-RJ
+clube 2 jogos no mesmo dia: 1979 1979-06-14 Americano-RJ: Bonsucesso 2-2 Americano-RJ; Botafogo 0-0 Americano-RJ
+clube 2 jogos no mesmo dia: 1983 1983-08-25 Bangu: Bangu 2-2 Vasco; América-RJ 1-3 Bangu
+clube 2 jogos no mesmo dia: 1983 1983-08-25 Vasco: Bangu 2-2 Vasco; São Cristóvão 0-2 Vasco
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Madureira: Madureira 1-0 Vasco; Flamengo 0-1 Madureira

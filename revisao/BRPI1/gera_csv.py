@@ -1,0 +1,95 @@
+"""Revisão BRPI1 (Piauiense, bra-pi-1), 23/12/2026: grava SCRATCH/RC6/achados_BRPI1.csv com os achados da 1ª revisão.
+Provas nos arquivos desta pasta (varredura.txt, comparar_bola.txt, comparar_ogol.txt, comparar_cdf.txt, prorrogacao.txt,
+penaltis.txt, awd.txt, pares_extra.txt, d02_campanha.txt, clubes_banco.txt). Uso (raiz): python -I revisao/BRPI1/gera_csv.py <SCRATCH>"""
+import csv, sys
+from pathlib import Path
+
+S = Path(sys.argv[1]) / 'RC6'
+R = 'https://www.rsssfbrasil.com/tablesfq/pi'
+BOLA = 'https://www.bolanaarea.com/estaduais_pi_'
+CDF = 'https://www.campeoesdofutebol.com.br/'
+C = 'bra-pi-1'
+A = [
+    ('A campeões das ligas (1916-1940)', '1917 LSP; 1919 LSP; 1922 LSP; 1926 LPET; 1928 LPET; 1928 LPST; 1929 LPET; 1929 LPST; 1930 LPET; 1930 LPST',
+     'Belga; Parnaíba; Piauhy; International; Tiradentes AC; Artístico',
+     'pacote (= RSSSF picamp.htm, Wikipédia pt e Futebol Nacional): 1917 Belga; 1919 LSP Parnaíba; 1922 LSP Piauhy; 1926 LPET International; 1928 LPET International e LPST Tiradentes AC; 1929 e 1930 LPET Parnaíba e LPST Artístico',
+     'outra linhagem, que a coleta não usou: Bola na Área (almanaque) e Campeões do Futebol (que cita os sites da FFP como fonte) dão 1926 LPET Parnahyba; 1928 LPET Parnahyba e LPST Artístico; 1929 e 1930 LPET Internacional e LPST Tiradentes; o Campeões do Futebol diz 1917 "não houve" e não tem 1919 LSP; os dois não têm 1922 LSP (Piauhy). A FFP não publica a lista no site (ffp-pi.com.br, página História vazia). | SUGESTÃO: decisão do Guilherme (BRPI1-D1); recomendação: manter as três listas (RSSSF, Wikipédia com jornais, Futebol Nacional) e pôr a divergência na observação dessas 10 edições; fonte: ' + CDF + 'piaui.html e ' + BOLA + 'ranking.htm; mexer em: coleta/bra-pi-1/edicoes.py (LIGAS, observação)',
+     CDF + 'piaui.html; ' + BOLA + 'ranking.htm; https://pt.wikipedia.org/wiki/Campeonato_Piauiense_de_Futebol', 'alta', 'aberto'),
+    ('A escopo das ligas como estadual', '1916 LSP a 1940 LTET (42)', '', '42 edições de liga de cidade com a sigla na temporada, contadas como Campeonato Piauiense',
+     'escopo aprovado pelo Guilherme em 22/12 (recado de fim de coleta, item 5, e "Decisões pesquisadas em mais fontes" de 23/12, item 3, em docs/coleta/pedidos.md); não tem número D em decisoes-guilherme.md, mas está registrado. A FFP comemorou o centenário do Campeonato Piauiense em nov/2016 (' + CDF + 'hist_fut_piaui.html), ou seja, conta desde a LSP de 1916; Wikipédia pt (129 edições), RSSSF e Bola na Área também contam. Ressalva do Campeões do Futebol: a CBD só reconhecia a liga de Parnaíba. | SUGESTÃO: nada a mudar',
+     CDF + 'hist_fut_piaui.html; docs/coleta/pedidos.md', 'baixa', 'nao-e-erro'),
+    ('C placar sem a prorrogação', '1976; 2005; 2009; 2010; 2013; 2014; 2015', 'Flamengo-PI; Piauí; River-PI; Parnaíba; Barras; 4 de Julho; Caiçara',
+     '1976-03-10 Flamengo 1-1 Parnaíba; 1976-06-30 Piauí 1-1 Comercial; 2010-05-30 Flamengo 2-1 Picos; 2014-03-15 Barras 1-1 Piauí; 2014-05-03 4 de Julho 0-0 Flamengo; 2015-04-19 Caiçara 0-0 Parnaíba; 2015-05-27 Flamengo 1-1 Parnaíba (a prorrogação "[Pro x-y]" só na observação); 2013-05-05 Parnaíba 3-1 Flamengo ("(aet 1-0)" ignorado); 2005-05-04 River 7-3 Comercial ("[aet 2-4]" somado como se fosse só a prorrogação)',
+     'o placar oficial inclui a prorrogação (futebol/esquema.sql): 3-1, 1-2, 4-1, 1-3, 1-0, 0-2, 2-2, 4-1 e 4-2 (ogol 2005: "River 4-2 (Pro.) Comercial"; Bola e ogol dão 4x1, 1x3, 1x0, 0x2 e 2x2 em 2010-2015; a tabela final da RSSSF de 2013 dá Parnahyba 29-24, o pacote 28-24). 2009-05-24 Comercial 1-2 Oeiras "(aet 0-1)": Bola 2x1, a conferir. Lista em revisao/BRPI1/prorrogacao.txt | SUGESTÃO: somar a prorrogação nos formatos "[Pro x-y]" e "(aet x-y)" e ler "[aet a-b]" do jogo de volta como placar depois da prorrogação; fonte: ' + R + '2015.htm, ' + R + '2005.htm, ' + R + '2013.htm; mexer em: coleta/bra-pi-1/rsssf_pi1.py (_somar_prorrogacao; o padrão "pad")',
+     R + '1976.htm; ' + R + '2005.htm; ' + R + '2010.htm; ' + R + '2013.htm; ' + R + '2014.htm; ' + R + '2015.htm; ' + BOLA + '2015.htm', 'media', 'aberto'),
+    ('C pênaltis não lidos', '1973; 1984; 1990; 1991; 1997; 1999', 'River-PI; Tiradentes-PI; Flamengo-PI; Picos; 4 de Julho; Parnaíba',
+     '8 jogos sem os pênaltis: 1973-08-22 River 0-0 Tiradentes (final; sem os pênaltis o pódio parece do Tiradentes, 2-1 e 0-0); 1984-08-29 Tiradentes 1-0 River; 1990 Tiradentes 2-0 4 de Julho; 1991-08-04 River 0-0 Flamengo; 1991 Parnaíba 1-1 Picos; 1997-08-17 4 de Julho 0-0 Flamengo e River 1-1 Picos; 1999 4 de Julho 2-1 Picos',
+     'as páginas dão "(3-2 on penalty shoots)", "(1-3 pen)", "(aet 0-0; pen. 5-3)", "(4-1 pen)", "(2-3 pen)", "[aet; 4-2 pen]", "[aet; 3-5 pen]", "(4-2 PEN)"; o leitor só pega "[pen x-y]"/"[Pen x-y]" (7 jogos com pênaltis no pacote). Lista em revisao/BRPI1/penaltis.txt | SUGESTÃO: penaltis_mandante/visitante desses 8 jogos; fonte: ' + R + '1973.htm e as páginas citadas; mexer em: coleta/bra-pi-1/rsssf_pi1.py (leitura dos pênaltis entre parênteses e depois de "aet;")',
+     R + '1973.htm; ' + R + '1984.htm; ' + R + '1990.htm; ' + R + '1991.htm; ' + R + '1997.htm; ' + R + '1999.htm', 'media', 'aberto'),
+    ('C decisões fora de campo lidas como placar', '1961; 1963; 1973; 1983; 1986; 1995', 'Caiçara; Rio Negro-PI; River-PI; Botafogo-PI; Comercial-PI; Flamengo-PI; Auto Esporte-PI; Piauí; Parnaíba',
+     'placar de campo sem resultado_especial: 1961 Caiçara 5-1 Rio Negro e Ríver 5-3 Botafogo; 1963 Comercial 1-1 Flamengo; 1973-07-15 Flamengo 1-0 Tiradentes (só observação); 1983 Auto Esporte 3-3 Caiçara e Caiçara 1-1 Flamengo; 1986-03-19 Piauí 4-1 Auto Esporte e Parnahyba 1-1 Comercial; 1995-10-01 River 1-0 Paysandu "abd"',
+     'as páginas: "(points awarded to Rio Negro)", "(points awarded to Botafogo)", "(points awarded to Flamengo)", "[Flamengo lost the points due to abandon the field]", "(awd 1-0)", "(awd 0-1)", "[abandoned at 3-3, awarded 1-0]"; é a causa de várias tabelas divergentes de 1961, 1963, 1983 e 1986 (a de 1986 o relatório explica com "jogo sem conferência no ogol", que não existe antes de 2000). Lista em revisao/BRPI1/awd.txt | SUGESTÃO: resultado_especial "awd" com o placar oficial (vazio na derrota dos dois, plano 2.2) e o placar de campo na observação; 1995 "awd" 1-0; fonte: ' + R + '1961.htm, ' + R + '1983.htm, ' + R + '1986.htm; mexer em: coleta/bra-pi-1/rsssf_pi1.py (notas "(awd x-y)" e "points awarded to")',
+     R + '1961.htm; ' + R + '1963.htm; ' + R + '1973.htm; ' + R + '1983.htm; ' + R + '1986.htm; ' + R + '1995.htm', 'media', 'aberto'),
+    ('C jogos suspensos contados', '1990', 'Auto Esporte-PI; River-PI; Piauí; Caiçara',
+     '1990-04-08 Auto Esporte 0-0 River e 1990-04-07 Piauí 0-0 Caiçara contados como empates (a observação diz "suspended at half-time"); os jogos de 10/04 são o replay',
+     'página: "[suspended at half-time due to problems in the illumination system]" e "[replay]"; a tabela do grupo conta 4 jogos | SUGESTÃO: resultado_especial "abd" sem gols nos dois jogos de 07-08/04; fonte: ' + R + '1990.htm; mexer em: coleta/bra-pi-1/rsssf_pi1.py (nota "suspended")',
+     R + '1990.htm', 'media', 'aberto'),
+    ('B desempates dentro da fase de liga', '1964; 1971; 1981; 1984; 1991', 'Flamengo-PI; River-PI; Piauí; Auto Esporte-PI; Tiradentes-PI',
+     'jogos extras na fase de pontos corridos: 1971-05-12 Flamengo 3-2 River ("Tie-breaking match") na Primeira fase; 1981-08-19 River 1-0 Piauí ("Play-off match") no 1º Turno; 1984: "First Round Playoff" (3 jogos Auto Esporte x River, 02-09/09) no 1º Turno, "Second Round Playoff" (2 jogos Flamengo x Tiradentes, 28/11 e 02/12) no 2º Turno e os "Second Phase Playoff" dentro das 2ªs fases; 1991-08-04 River 0-0 Flamengo (4-1 pen) no 1º Turno - Segunda fase; 1964 "Relegation tie-break" como "Torneio de rebaixamento", que entra na tabela',
+     'plano de coleta 2.2: desempate fora da tabela fica numa fase que começa por "Desempate"; o leitor já faz isso em 1965, 1970 e 1977, mas não lê os títulos "Tie-breaking match:", "Play-off match:", "... Playoff" nem "Relegation tie-break:". Lista em revisao/BRPI1/pares_extra.txt | SUGESTÃO: fases "<turno> - Desempate" (1971, 1981, 1984, 1991) e "Desempate do rebaixamento" (1964); fonte: ' + R + '1971.htm, ' + R + '1981.htm, ' + R + '1984.htm; mexer em: coleta/bra-pi-1/rsssf_pi1.py (títulos de desempate) e/ou FASE_ANO',
+     R + '1971.htm; ' + R + '1981.htm; ' + R + '1984.htm; ' + R + '1991.htm; ' + R + '1964.htm', 'media', 'aberto'),
+    ('B punições e pontos de bônus', '2013; 1964; 1965; 1983; 1984; 1988; 1995', 'Barras; Flamengo-PI; River-PI; Auto Esporte-PI; Caiçara; Corisabbá; Parnaíba',
+     'nenhum ajuste_pontos no pacote: 2013 Barras 7º com 16 pontos (acima do Picos, 13)',
+     'página de 2013: "Barras had 6 points deducted on May 28th" (8º com 10 pontos, Picos 7º); bônus de 1 ponto: 1964 Flamengo, 1965 River, 1983 (campeões de turno), 1984 Auto Esporte e Flamengo, 1988 Flamengo, 1995 Caiçara, Cori-Sabbá e Parnaíba | SUGESTÃO: ajuste_pontos -6 do Barras em 2013 (Picos 7º, Barras 8º) e +1 nos bônus, na fase em que contam; fonte: ' + R + '2013.htm, ' + R + '1984.htm, ' + R + '1995.htm; mexer em: coleta/bra-pi-1/importar.py (dicionário de ajustes, como nos outros estaduais)',
+     R + '2013.htm; ' + R + '1964.htm; ' + R + '1984.htm; ' + R + '1988.htm; ' + R + '1995.htm', 'media', 'aberto'),
+    ('B rebaixados que faltam', '2016; 2020; 2023; 2024; 2026', '',
+     'nenhum rebaixado nessas edições (o pacote só marca rebaixado em 1963-1965, 2003-2005, 2007, 2008 e 2021, onde a tabela diz "Relegated")',
+     'as páginas dizem: 2016 "Os dois piores, somando os turnos, são rebaixados"; 2020 "os dois últimos são rebaixados"; 2023 "bottom 2 are relegated"; 2024 "Picos e Corisabbá rebaixados"; 2026 "Parnahyba foi rebaixado" (e há rebaixamento também nas outras edições de 2009-2025, a conferir na Wikipédia de cada ano). Em 2003-2005 e 2008 rebaixados da página voltam no ano seguinte (fica como a página) | SUGESTÃO: situacao "rebaixado" de 2024 Picos e Corisabbá, 2026 Parnaíba, e os dois últimos de 2016, 2020 e 2023 pela tabela; fonte: ' + R + '2024.htm, ' + R + '2026.htm, ' + R + '2016.htm; mexer em: coleta/bra-pi-1/importar.py (rebaixados pela regra da página / dicionário à mão)',
+     R + '2016.htm; ' + R + '2020.htm; ' + R + '2023.htm; ' + R + '2024.htm; ' + R + '2026.htm', 'alta', 'aberto'),
+    ('C jogo em dobro e jogo que falta', '2000', 'Paysandu-PI; Corisabbá; Parnaíba; Picos',
+     'Paysandu 0-3 Corisabbá duas vezes no 2º Turno (16/05 e um sem data); falta Parnaíba x Picos',
+     'a página repete a linha "Paysandu 0-3 Cori-Sabbá" (rodadas 2 e 4); Futebol Nacional e ogol: 22/05/2000 Parnahyba 0-3 Picos (os dois só têm um Paysandu 0-3 Corisabbá, 16/05) | SUGESTÃO: trocar o jogo sem data por 2000-05-22 Parnaíba 0-3 Picos; fonte: https://www.ogol.com.br/jogo/2000-05-22-parnahyba-picos/12045970 e https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=397270FCECC5D84E4A46DDC5097D58A5&lang=pt-br; mexer em: coleta/bra-pi-1/rsssf_pi1.py (correção da página de 2000)',
+     R + '2000.htm; https://www.ogol.com.br/jogo/2000-05-22-parnahyba-picos/12045970', 'media', 'aberto'),
+    ('C placares contra duas fontes', '2003; 2008; 2009', 'River-PI; Flamengo-PI; 4 de Julho; Piauí; Parnaíba',
+     '2003-07-09 River 3-3 Flamengo (2º Turno - Semifinal); 2008-04-20 4 de Julho 1-0 Piauí; 2009-04-02 Parnaíba 2-1 Flamengo',
+     'Bola na Área e ogol: 2-3, 2-0 (também o Campeões do Futebol) e 1-0; o pacote segue a página. Amostra: Bola 1.080 jogos casados (2002-2022), 1.053 placares iguais; das 27 diferenças, 10 são a prorrogação (outro achado), 3 são estas e as outras 14 o ogol dá como o pacote (fica) | SUGESTÃO: 2-3, 2-0 e 1-0 em placares_corrigidos; fonte: https://www.ogol.com.br/jogo/2003-07-09-river-pi-flamengo-pi/9637616, https://www.ogol.com.br/jogo/2008-04-20-4-de-julho-piaui/556387, https://www.ogol.com.br/jogo/2009-04-02-parnahyba-flamengo-pi/765464; mexer em: data/coleta/bra-pi-1/placares_corrigidos.csv (como no Acreano)',
+     BOLA + '2003.htm; ' + BOLA + '2008.htm; ' + BOLA + '2009.htm; ' + CDF + 'piauiense_2008.html', 'media', 'aberto'),
+    ('B nomes das fases de 2026 (regressão)', '2026', '',
+     'fases "Primeira fase", "2º Turno - Semifinal" e "Terceira fase" (a final); em 892d9b7f eram "Semifinal" e "Final"',
+     'a página nova (e5da83b3) tem "Second Stage - Semifinals" e "Third Stage - Final", e o TURNO_TITULO lê "Second Stage" como turno mesmo fora de ANOS_TURNOS | SUGESTÃO: "Semifinal" e "Final" (2026 em FASE_ANO, ou o TURNO_TITULO só em ANOS_TURNOS); fonte: ' + R + '2026.htm; mexer em: coleta/bra-pi-1/rsssf_pi1.py (TURNO_TITULO, FASE_ANO)',
+     R + '2026.htm', 'media', 'aberto'),
+    ('D autores com lixo', '1988; 2003; 2004; 2010', '',
+     '1988: gols de "May" (2), "victory awarded to Paissandu;May" e "victory awarded to Flamengo" nos jogos Piauí 1-1 Tiradentes (22/05) e Parnaíba 1-1 Paysandu (15/05); 2004 "Esquerdinha [pen]"; 2010 "Toni ?p" e "Zé Rodrigues ?p"; "?" em 4 gols; e o n/p Flamengo x Parnaíba de 13/11/1988 virou observação do Caiçara 0-0 Piauí',
+     'a página de 1988 não tem esses nomes: são as notas da correção dos jogos "won/lost" lidas como autores do jogo de cima | SUGESTÃO: tirar os 4 gols de 1988 e o "[pen]"/"?p" dos nomes (tipo penalti); jogo n/p de 13/11/1988 como jogo próprio; fonte: ' + R + '1988.htm; mexer em: coleta/bra-pi-1/rsssf_pi1.py (correção de 1988) e a limpeza de autores',
+     R + '1988.htm; ' + R + '2010.htm', 'baixa', 'aberto'),
+    ('D artilheiros de uma fonte só', '1948-2023', '',
+     '89 linhas da RSSSF (pitops.htm) e 2024 pela contagem dos gols com autor (Felipe Pará 6)',
+     'D-75: artilheiro só onde duas fontes se conferem; não achei 2ª lista (o Bola na Área do PI não tem artilheiros; Wikipédia só por ano) | SUGESTÃO: conferir com os artigos da Wikipédia de cada ano (2000 em diante) e marcar as outras como fonte única, ou decidir que a lista da RSSSF basta nos estaduais; 2024 sai (contagem de gols com autor não é lista); mexer em: coleta/bra-pi-1/pacote.py (artilheiros)',
+     'https://www.rsssfbrasil.com/tablesfq/pitops.htm', 'baixa', 'aberto'),
+    ('A vices numa 4ª fonte', '1969; 1950; 2009; 2015; 2016', 'River-PI; Teresinense; 4 de Julho; Flamengo-PI; Altos',
+     '1969 sem vice; 1950 Teresinense; 2009 4 de Julho; 2015 Flamengo; 2016 Altos',
+     '1969: River no Futebol Nacional, no Bola na Área e no Campeões do Futebol (a Wikipédia lista River, Flamengo e Comercial; o escopo deixou indefinido); 1950: Botafogo no Bola e no Campeões do Futebol (Wikipédia e FN: Teresinense, fica); 2009: Picos no Bola e no CdF (o Flamengo ganhou os dois turnos contra o 4 de Julho, fica); 2015 e 2016: Bola e CdF sem vice (o River ganhou os dois turnos; fica a regra 2 de 3). Campeões: 84/84 (Bola), 85/85 (CdF), 86/86 (Wikipédia) de 1941-2026; vices 73/78, 74/79, 80/83 | SUGESTÃO: 1969 vice River (BRPI1-D2); o resto fica; mexer em: coleta/bra-pi-1/importar.py (VICES_MANUAIS)',
+     BOLA + 'ranking.htm; ' + CDF + 'piaui.html', 'baixa', 'aberto'),
+    ('C datas que faltam', '1962', '',
+     '11 jogos sem data ("[unknown dates]" na página)',
+     'o Campeões do Futebol tem as datas de todos os jogos de 1962 (ex.: 10/06 Piauí 0x0 River; 16/06 Flamengo 5x0 Rio Negro); amostra do CdF 1962, 1971, 1981 e 2008: 215 jogos, 214 placares e 201 datas iguais | SUGESTÃO: datas de 1962 pelo Campeões do Futebol (datas_corrigidas.csv); fonte: ' + CDF + 'piauiense_1962.html; mexer em: data/coleta/bra-pi-1/datas_corrigidas.csv',
+     CDF + 'piauiense_1962.html', 'baixa', 'aberto'),
+    ('A amador e profissional', '1916-1962', '',
+     'nenhuma nota de era amadora (o Acreano marca "era amadora" em 1919-1988)',
+     'Wikipédia pt: "O profissionalismo no futebol piauiense foi implantado em 1963" (Cidade Verde, 14/04/2023) | SUGESTÃO: nota "era amadora (o profissionalismo começa em 1963)" nas edições até 1962 e na observação da competição, como no Acreano; mexer em: coleta/bra-pi-1/edicoes.py',
+     'https://pt.wikipedia.org/wiki/Campeonato_Piauiense_de_Futebol', 'baixa', 'aberto'),
+    ('B ordem dos eliminados (D-02, RC5-014)', '1961; 1963', 'Auto Esporte-PI; Comercial-PI',
+     '1961: 3º Auto Esporte 14 pontos, 4º Comercial 17; 1963: 5º Auto Esporte 12, 6º Comercial 14 (os dois na mesma fase)',
+     'D-02: na mesma fase, pela campanha toda; o critério do pacote é "pontos da última fase" (o defeito RC5-014, ainda aberto) | SUGESTÃO: Comercial 3º (1961) e 5º (1963); mexer em: o código comum da classificação calculada (RC5-014)',
+     'docs/revisao/achados.csv (RC5-014); revisao/BRPI1/d02_campanha.txt', 'media', 'aberto'),
+    ('E clubes', '', 'Timon-PI; Paysandu-PI; Parnaíba',
+     'Timon (2020) de Teresina; Paysandu-PI (62016); Parnaíba = Parnahyba SC (3384) com os títulos de 1916-1940; River-PI, Flamengo-PI, Piauí, Tiradentes-PI e Auto Esporte-PI com o mesmo cadastro das Séries A-D e da Copa',
+     'a página de 2020 diz "Timon - Esporte Clube Timon (Teresina)"; identidades coerentes com o banco (revisao/BRPI1/clubes_banco.txt); nomes únicos e com -PI onde já havia o nome | SUGESTÃO: nada',
+     R + '2020.htm', 'baixa', 'nao-e-erro'),
+]
+with open(S / 'achados_BRPI1.csv', 'w', encoding='utf-8', newline='') as f:
+    w = csv.writer(f)
+    w.writerow(['id', 'competicao', 'item', 'edicao', 'clube', 'o_que_esta_no_painel', 'o_que_a_fonte_diz', 'fonte', 'gravidade', 'quem_corrige', 'situacao'])
+    for i, (item, ed, cl, painel, fonte_diz, fonte, grav, sit) in enumerate(A, 1):
+        w.writerow([f'BRPI1-{i:03d}', C, item, ed, cl, painel, fonte_diz, fonte, grav, 'coleta-brasil', sit])
+print(len(A), 'achados')

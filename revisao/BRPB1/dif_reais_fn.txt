@@ -1,0 +1,9 @@
+PLACAR com a mesma data: 7
+  1999 FN 1999-05-02 Confiança 2 x 0 Santa Cruz [1º Turno - 1ª Fase] | pacote 1999-05-02 Confiança-PB 1 x 0 Santa Cruz-PB [1º Turno]
+  1999 FN 1999-05-02 Nacional 3 x 0 Sociedade [1º Turno - 1ª Fase] | pacote 1999-05-02 Nacional-PB 1 x 0 Sociedade [1º Turno]
+  1999 FN 1999-07-10 Confiança 0 x 3 Serrano [2º Turno - 1ª Fase] | pacote 1999-07-10 Confiança-PB 1 x 2 Serrano-PB [2º Turno]
+  1999 FN 1999-10-31 Botafogo 3 x 2 Treze [2º Turno - Final] | pacote 1999-10-31 Botafogo-PB 2 x 2 Treze [2º Turno - Final]
+  2005 FN 2005-03-06 Sousa 4 x 1 Perilima [1º Turno - 1ª Fase] | pacote 2005-03-06 Sousa 4 x 0 Perilima [Primeira fase]
+  2008 FN 2008-01-20 Esporte 3 x 1 Atlético [1º Turno - 1ª Fase] | pacote 2008-01-20 Esporte de Patos 1 x 0 Atlético-PB [1º Turno]
+  2010 FN 2010-02-03 Esporte 2 x 2 Botafogo [1ª Fase] | pacote 2010-02-03 Esporte de Patos 2 x 4 Botafogo-PB [Primeira fase]
+DATA diferente (mesmo placar): 67 {'1976': 1, '1998': 31, '1999': 7, '2005': 5, '2007': 7, '2009': 4, '2010': 7, '2011': 2, '2014': 1, '2016': 2}

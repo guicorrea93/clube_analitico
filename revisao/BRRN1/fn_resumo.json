@@ -1,0 +1,2292 @@
+{
+ "RN": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=EA8DAE0F03C1094FA53C24B7DB607E7DEFD9745C14A9A5B85FB178D6A83BDC12&state=RN&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2026",
+    "code": "9E26C72DF4FBE509D617C868C23C2071",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Paulinho (QFC) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2025",
+    "code": "85ADD10D8B869077D302FB1C0390C657",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Alisson Farias (Santa Cruz) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2024",
+    "code": "5B8FCD6246EF956F875237A42439CAC3",
+    "campeao": "América",
+    "vice": "Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Paulinho (Santa Cruz) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2023",
+    "code": "2FAE94883FB2E709F73ECFCE3C72E764",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Wallace Pernambucano (América) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2022",
+    "code": "E9461948B3B4340E5882BE9E8D0265D6",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Wallyson (ABC) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2021",
+    "code": "E4FEC7CEF6880515F0E6CAF5F0763DB3",
+    "campeao": "Globo",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Wallace Pernambucano (América) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2020",
+    "code": "0242381F7C16D2C642D74461497D490D",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Jailson (ABC), Tiago Orobó (América) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2019",
+    "code": "3E48AC7AEE2B89A7D5244D534D49821D",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Jefinho (Potiguar(M)) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2018",
+    "code": "67EDFA0D949443E45B6B9DD63A5C06AA",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Wallyson (ABC) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2017",
+    "code": "66219FA522A90124D72B1E0492E0D84E",
+    "campeao": "ABC",
+    "vice": "Globo",
+    "inicio": "-",
+    "artilheiro": "Nando (ABC) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2016",
+    "code": "D2AFDF4F9853D872313EA94D145164A9",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Nando (ABC) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2015",
+    "code": "6B0194014B9ACC0C3D665C8C4BD83C6A",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Kayke (ABC) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2014",
+    "code": "D9235CF2F35DCBFD3E2ACEF0241F84CB",
+    "campeao": "América",
+    "vice": "Globo",
+    "inicio": "-",
+    "artilheiro": "Ricardo Lopes (Globo) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2013",
+    "code": "48D42A85892224DCF797479E96E6CA91",
+    "campeao": "Potiguar(M)",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Alvinho (Santa Cruz) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2012",
+    "code": "428F3D167D8AC4E480D1D95AD1A91AF3",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Zé Paulo (Santa Cruz) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2011",
+    "code": "089D8A0C135D4D54CE767E9A1543C160",
+    "campeao": "ABC",
+    "vice": "SC Santa Cruz",
+    "inicio": "-",
+    "artilheiro": "Quirino (Santa Cruz) e André Neles (América) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2010",
+    "code": "DB9E4D4CDDAD089ECCA015BE6A7D8BF4",
+    "campeao": "ABC",
+    "vice": "Corintians",
+    "inicio": "-",
+    "artilheiro": "João Paulo (ABC) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2009",
+    "code": "1D837D388B71160367B9AEF8DF30A274",
+    "campeao": "ASSU",
+    "vice": "Potyguar(CN)",
+    "inicio": "-",
+    "artilheiro": "Lúcio (América) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2008",
+    "code": "783F25620FB8BEB36FF419DBEF8EE3D7",
+    "campeao": "ABC",
+    "vice": "Potiguar(M)",
+    "inicio": "-",
+    "artilheiro": "Quirino (Potyguar/CN) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2007",
+    "code": "42EF9D367D988B1C6585375FC2071904",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Wallysson (ABC) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2006",
+    "code": "F4935BD7C5DFFBF853E27CE6545A7045",
+    "campeao": "Baraúnas",
+    "vice": "Potiguar(M)",
+    "inicio": "-",
+    "artilheiro": "Luciano Paraíba (Baraúnas) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2005",
+    "code": "24E08F31F5CC80C949B72534BBB99806",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "São Gonçalo",
+    "artilheiro": "Sérgio Alves(ABC) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2004",
+    "code": "8C3A4F075E6D0B7EEE00B4DE4950EC22",
+    "campeao": "Potiguar(M)",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Canindezinho (Potiguar/M) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2003",
+    "code": "4774FCA1D9C6BA0DA7AC29E819ED57F6",
+    "campeao": "América",
+    "vice": "São Gonçalo",
+    "inicio": "-",
+    "artilheiro": "Sandro Gaúcho (América) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2002",
+    "code": "029EEBC783C1407B72EA5E3BC0201DD8",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Júnior Baiano (Coríntians) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2001",
+    "code": "690BD19480422A5BF7E08EAA90CD0B2E",
+    "campeao": "Corintians",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Sérgio Alves (ABC) 21 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "2000",
+    "code": "63DBB6EA8A1FB592ED1E39CECB783D54",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Leonardo (ABC) 26 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1999",
+    "code": "81114033CBE4B5531C9F8F5B1699E54A",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Sérgio Alves (ABC) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1998",
+    "code": "E9F6C95600DF18417DC6F2B0FCD909CC",
+    "campeao": "ABC",
+    "vice": "Baraúnas",
+    "inicio": "ABC",
+    "artilheiro": "Sérgio Alves (ABC) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1997",
+    "code": "5C5D87DF7991063297FFB55CA828AE32",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "SC Parnamirim",
+    "artilheiro": "Claudinho (ABC) 20 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1996",
+    "code": "A8FA642CBD581105DE55A721460234E4",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Claudinho (ABC) 20 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1995",
+    "code": "2EB53584DBC84CE65081CB1EDD530574",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "Vênus",
+    "artilheiro": "Cícero Ramalho (Potiguar(M)) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1994",
+    "code": "4315F00C694877B3C00CE6CFFFA191E9",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Renílson (ABC) 23 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1993",
+    "code": "AF1148A4998DABBF92B6761F2537E2F1",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Cláudio José (ABC) 22 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1992",
+    "code": "47B90235340D2277EF503E212B3BDD8C",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "Paloma (América) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1991",
+    "code": "97AF9F873A329A13C0C1125F56FF24C9",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "América",
+    "artilheiro": "Cacau (Potiguar) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1990",
+    "code": "DCDE9F1CCCD0E343DA17B7637BE9E35A",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Romero (Baraúnas) 8 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1989",
+    "code": "4BBF9A14F8A33F98258275FC98479161",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Zinho (ABC) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1988",
+    "code": "ABCF1A4E90CB2306383B4657B6FC8C2B",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "Baraúnas",
+    "artilheiro": "Baíca (América), Roberto (Potiguar) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1987",
+    "code": "BBE0C900DF6CB87F21F4DDF34E7A7B8F",
+    "campeao": "América",
+    "vice": "Baraúnas",
+    "inicio": "-",
+    "artilheiro": "Silva (América) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1986",
+    "code": "42B741826A5CC16607ACBC77CC73BB4F",
+    "campeao": "Alecrim",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Curió (Alecrim) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1985",
+    "code": "8B4A1227E340D531F8AB6A36D93B9226",
+    "campeao": "Alecrim",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Curió (Alecrim) 15 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1984",
+    "code": "1144D19EF4C8CAFCE018805194930F14",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Marinho (ABC) 19 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1983",
+    "code": "31F83A96DDAA34B493ABFA1981F1DF5C",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Marinho (ABC) 31 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1982",
+    "code": "DB8D7B0458848530579309E73B404063",
+    "campeao": "América",
+    "vice": "Alecrim",
+    "inicio": "América",
+    "artilheiro": "Marinho (América) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1981",
+    "code": "E08ABE16497D49C756A39475E4B4F7E2",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "Baraúnas",
+    "artilheiro": "Sandoval (América) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1980",
+    "code": "1645EC849C9527F8B5A8A655718ABA28",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "Paulo César (América) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1979",
+    "code": "D7B8F2BF317CA1E3B2FD7EDBF3247822",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "Potiguar(M)",
+    "artilheiro": "Oliveira (ABC) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1978",
+    "code": "583DD4323066B6BCD0E28D01F2F35BD5",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Aluisio (América) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1977",
+    "code": "1B5EF5A516F6B96851D44BE6A6CD8F21",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Aluísio (América) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1976",
+    "code": "9E3AAD3DCCAA4BD3064E9B147715FD4C",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "Reinaldo (ABC) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1975",
+    "code": "F04AD31F08DAF4585F6159F6C8F0C1F1",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Hélcio (América) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1974",
+    "code": "F07270AF2BC14C0921FDDA3399A05378",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "Jangada (América) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1973",
+    "code": "FABD4D4793C54741813F7BF5F99EC6F8",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Santa Cruz (América) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1972",
+    "code": "C593DAACDD82BA26EE4A618E8E09C338",
+    "campeao": "ABC",
+    "vice": "Alecrim",
+    "inicio": "Alecrim",
+    "artilheiro": "Alberi (ABC) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1971",
+    "code": "340ABBB3EEAAE9F38BAE14250B08C077",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Alberi (ABC) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1970",
+    "code": "0F87AAAC911359A4FE806695D26A93EE",
+    "campeao": "ABC",
+    "vice": "Alecrim",
+    "inicio": "Atlético",
+    "artilheiro": "Petinha (ABC) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1969",
+    "code": "3B114A422FCE319792C108D9E5CD906B",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "América",
+    "artilheiro": "Dagado (América) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1968",
+    "code": "BDE5ABD0C134E1D7286C8CD5FECBF859",
+    "campeao": "Alecrim",
+    "vice": "ABC",
+    "inicio": "Atlético",
+    "artilheiro": "Icário (Alécrim) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1967",
+    "code": "99F6AE2CBFCB236C903DBC32D8C723E3",
+    "campeao": "América",
+    "vice": "Riachuelo",
+    "inicio": "ABC",
+    "artilheiro": "Evaldo (América) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1966",
+    "code": "1E5A11287C71C7F3A5AAF1E74B5FF348",
+    "campeao": "ABC",
+    "vice": "Alecrim",
+    "inicio": "Alecrim",
+    "artilheiro": "Déo (ABC) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1965",
+    "code": "BAA7C1246E836C817CBD059BB4442F70",
+    "campeao": "ABC",
+    "vice": "Alecrim",
+    "inicio": "ABC",
+    "artilheiro": "Déo (ABC) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1964",
+    "code": "2CE8966577A07CA4A9FE9E46F5C3DD9E",
+    "campeao": "Alecrim",
+    "vice": "ABC",
+    "inicio": "Ferroviário",
+    "artilheiro": "Duranga (ABC) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1963",
+    "code": "1E14B0383EA419B175A83018059EBEE4",
+    "campeao": "Alecrim",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "Oziel (Alecrim) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1962",
+    "code": "03B02F7ECE2C1625B9AB2F7B3D37BB6C",
+    "campeao": "ABC",
+    "vice": "Globo SC",
+    "inicio": "ABC",
+    "artilheiro": "Jonas (Alecrim) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1961",
+    "code": "EE2C37120A164AB51A52FCA6B22AD5DD",
+    "campeao": "ABC",
+    "vice": "Atlético",
+    "inicio": "Alecrim",
+    "artilheiro": "Wallace (ABC) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1960",
+    "code": "D20CC6D816E969DA04A7154E50D18FD8",
+    "campeao": "ABC",
+    "vice": "Alecrim",
+    "inicio": "ABC",
+    "artilheiro": "Cocó (ABC) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1959",
+    "code": "116818744DC08E9FEC4796B4B85249FC",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "Riachuelo",
+    "artilheiro": "Cocó (ABC) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1958",
+    "code": "86A5A6F85518294534936442E40131E6",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Delgado (ABC) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1957",
+    "code": "1040290ADA35B99F72EFAB52B1CB6D30",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "Saquinho (América) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1956",
+    "code": "BBFD1888E8280F00E029B6FC03D2FB63",
+    "campeao": "América",
+    "vice": "ABC Riachuelo (*) Dividido",
+    "inicio": "Santa Cruz FC",
+    "artilheiro": "Saquinho (América) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1955",
+    "code": "23A69107FA6AEF9DD31B4A9F0BCEBBD7",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Saquinho (América) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1954",
+    "code": "95A47CDB900857DD857F020CD3DBD03D",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Oliveiro (ABC) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1953",
+    "code": "BC49355D1E8431B020BE3A1C51ECF914",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "Gilvandro (América) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1952",
+    "code": "6991CEC746EA5B958BEAD6BFFBD95DF2",
+    "campeao": "América",
+    "vice": "Santa Cruz FC",
+    "inicio": "América",
+    "artilheiro": "Gilvan (América) 8 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1951",
+    "code": "A22CDD12CE494544C298DBA6AFE8E242",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "Dieb (América), Franklin (América), Paulo Izidro (ABC) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1950",
+    "code": "51D89B2204EA1F07FDACBDCB6E74C246",
+    "campeao": "ABC",
+    "vice": "Santa Cruz FC",
+    "inicio": "ABC",
+    "artilheiro": "Paraíba (ABC) 16 gols ou Ubarana (América) 11 gols ?",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1949",
+    "code": "1CD7273E4D8C45793A73B3E4CA638A67",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "América",
+    "artilheiro": "Dieb (América) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1948",
+    "code": "7BADC1955E88E9AE87CD00FE0479E256",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "América",
+    "artilheiro": "Pernambuco (América) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1947",
+    "code": "B55878F2702649947416F7FD58EA2CEA",
+    "campeao": "ABC",
+    "vice": "Santa Cruz FC",
+    "inicio": "Santa Cruz FC",
+    "artilheiro": "Pernambuco (América) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1946",
+    "code": "BAF5E12CEE340481B0A54332C8DF3CE8",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "Viana (América) 10 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1945",
+    "code": "92A235CF82E69EB3F666E2AD102DD493",
+    "campeao": "ABC",
+    "vice": "América Santa Cruz FC (*) Dividido",
+    "inicio": "ABC",
+    "artilheiro": "Tico (ABC) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1944",
+    "code": "E2C3B80D1BD3A2AC9259C468DDF2EC2E",
+    "campeao": "ABC",
+    "vice": "Santa Cruz FC",
+    "inicio": "ABC",
+    "artilheiro": "Tico (ABC) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1943",
+    "code": "FEAEC165674B02A64CD391E8996356A9",
+    "campeao": "Santa Cruz FC",
+    "vice": "América",
+    "inicio": "Atlético",
+    "artilheiro": "Wilson (Atlético) 18 gols (Piolho (Santa Cruz EC) 8 gols)",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1942",
+    "code": "A49C8B2D738B1DFEAE88B418D0FEA7FA",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "América",
+    "artilheiro": "Hermes (ABC) 10 gols",
+    "status": "Não concluído e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1941",
+    "code": "7E292B67AF32AA08631F81BDC525C1D1",
+    "campeao": "ABC",
+    "vice": "Santa Cruz FC",
+    "inicio": "ABC",
+    "artilheiro": "Hermes (ABC) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1940",
+    "code": "384AD3ABDE556DF93B7F72A90739B7D3",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Albano (ABC) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1939",
+    "code": "6FBEC1E8295EE6F83A48F37D8351FFA5",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Xixico (ABC) 7 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1938",
+    "code": "2021F8E187A61B4176E1D4110B831BF0",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Xixico (ABC) 9 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1937",
+    "code": "2984289843444FCEAD381DF19017AA87",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "Hermes (ABC) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1936",
+    "code": "7C40B69FC065B7391954A1869C426B33",
+    "campeao": "ABC",
+    "vice": "Sport",
+    "inicio": "ABC",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1935",
+    "code": "89657A746E934617F9FFB798A4AD6279",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1934",
+    "code": "010A4F256B837258DCACDBAFC35BB8A7",
+    "campeao": "ABC",
+    "vice": "América Sport (*) Dividido",
+    "inicio": "América",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1933",
+    "code": "93B7E15968E17A645D0B0ACB11FECF3B",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "Sport",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1932",
+    "code": "9DBD18FDAA8A5C1E959B3B5E44DE066C",
+    "campeao": "ABC",
+    "vice": "Sport",
+    "inicio": "América",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1931",
+    "code": "12D294C8DBF03C54E8E5694E35D6E2A7",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1930",
+    "code": "080DF77A33D19F76A7342F49F332FFE3",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1929",
+    "code": "2FA8F1626958B1ACF36FA864582AB86C",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "América",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1928",
+    "code": "DB78ED9226FA13DBE5D043DDF9CD0A36",
+    "campeao": "ABC",
+    "vice": "América",
+    "inicio": "ABC",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1927",
+    "code": "0545BF47028945D15F9DDFCE3C92FCBA",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "ABC",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1926",
+    "code": "4B6186AB070417D377BB6334AE71E1B4",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "Alecrim",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1925",
+    "code": "5E44A7D99789169CE0BF198CA239511B",
+    "campeao": "ABC Alecrim (*) Dividido",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1924",
+    "code": "9F52237F3ED9680C8E827B4AA18456E2",
+    "campeao": "Alecrim",
+    "vice": "América",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1923",
+    "code": "C70404AAC589ED4990D382148A867908",
+    "campeao": "ABC",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1922",
+    "code": "F4DF65C7AC0F3B86B606F0384AF50765",
+    "campeao": "América",
+    "vice": "ABC",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1921",
+    "code": "44CF7D4A109ED033CD118BBA12848A97",
+    "campeao": "Centro Esportivo",
+    "vice": "ABC América (*) Dividido",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1920",
+    "code": "D9F0C4197121035467691E26EB21956B",
+    "campeao": "América",
+    "vice": "Centro Esportivo",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1919",
+    "code": "A4D9EB9B161CAF648AD8E6FE8F34EB9E",
+    "campeao": "América",
+    "vice": "Centro Esportivo",
+    "inicio": "América",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Potiguar",
+    "temporada": "1918",
+    "code": "C3084B9BAB72142F9E0A5EDF5A026D65",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não concluído e com pendências"
+   }
+  ]
+ },
+ "PB": {
+  "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=F6AD7532D377921E524FCC8786E0A72F3C0853CC420C73267E4486246D182666&state=PB&country=BR",
+  "linhas": [
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2026",
+    "code": "6E0836E3341A685FDB4144ADB46483E7",
+    "campeao": "Botafogo",
+    "vice": "Sousa",
+    "inicio": "-",
+    "artilheiro": "Everton Heleno (Campinense), Pingo (Nacional), Silvano (Treze) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2025",
+    "code": "77E0D27741EBA880D5AC9B19996EF52C",
+    "campeao": "Sousa",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Diego Ceará (Sousa) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2024",
+    "code": "FB3924CC459233395366138E5F178F57",
+    "campeao": "Sousa",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Diego Ceará (Sousa) 6 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2023",
+    "code": "2DD4CB3DF3DBF8DDC93D43D08E0CF2D5",
+    "campeao": "Treze",
+    "vice": "Sousa",
+    "inicio": "-",
+    "artilheiro": "Luiz Henrique (Sousa) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2022",
+    "code": "3044A2F7D878DBF650053FB2A9AADCB2",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Olávio (Campinense) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2021",
+    "code": "8E307465A6157193B4CA53B5429C0A60",
+    "campeao": "Campinense",
+    "vice": "Sousa",
+    "inicio": "-",
+    "artilheiro": "Birungueta (Treze) 5 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2020",
+    "code": "5564BE1963888FD5BE603CC190CE88A9",
+    "campeao": "Treze",
+    "vice": "Campinense",
+    "inicio": "-",
+    "artilheiro": "Rafael Ibiapino (Campinense) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2019",
+    "code": "7C6481C739D3DCFC94AE7718424CE558",
+    "campeao": "Botafogo",
+    "vice": "Campinense",
+    "inicio": "-",
+    "artilheiro": "Clayton (Botafogo) 7 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2018",
+    "code": "228C061B3137ADB7ECF0A383CD2F3D97",
+    "campeao": "Botafogo",
+    "vice": "Campinense",
+    "inicio": "-",
+    "artilheiro": "Nando (Botafogo) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2017",
+    "code": "EF3320D1AE749665911F512E24D9954B",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "-",
+    "artilheiro": "Rafael Oliveira (Botafogo) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2016",
+    "code": "3AAD1BAD90396C6185BF92AC3FC9FF62",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Rodrigão (Campinense) 9 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2015",
+    "code": "BDB821C7CA9588F20884BF1BBA698301",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Rafael Oliveira (Botafogo) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2014",
+    "code": "11F4A2CD969E16D7FF344F5729101D77",
+    "campeao": "Botafogo",
+    "vice": "Campinense",
+    "inicio": "-",
+    "artilheiro": "Carlinhos (Santa Cruz) 17 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2013",
+    "code": "52B28F3D61201F6260A01945920A9FCF",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "-",
+    "artilheiro": "Warley (Botafogo) 14 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2012",
+    "code": "ACA1D717662FC2DD3202F8C9C53DB426",
+    "campeao": "Campinense",
+    "vice": "Sousa",
+    "inicio": "-",
+    "artilheiro": "Warley (Campinense) 21 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2011",
+    "code": "8279BBEEB930ABE1EE9ADB9F8EAAAC50",
+    "campeao": "Treze",
+    "vice": "CSP",
+    "inicio": "-",
+    "artilheiro": "Cléo Paraense (Treze) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2010",
+    "code": "CBB265C42CEAF5B0E441580E4C1D527E",
+    "campeao": "Treze",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Edmundo (Botafogo) 24 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2009",
+    "code": "20F572E9A1BE0970085049A15695C8E0",
+    "campeao": "Sousa",
+    "vice": "Treze",
+    "inicio": "-",
+    "artilheiro": "Edmundo (Souza) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2008",
+    "code": "32FD2AFAF251513BBE3CC8719EBC9BC9",
+    "campeao": "Campinense",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Júnior Mineiro e Fredson (Sousa) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2007",
+    "code": "4D29C226C12B326BD690CFCA206CB1D4",
+    "campeao": "Nacional",
+    "vice": "Atlético",
+    "inicio": "-",
+    "artilheiro": "Edmundo (Nacional) 18 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2006",
+    "code": "45BC2A7B6DEA8212C7DD4B6EFDA88D53",
+    "campeao": "Treze",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Théo (Treze) 12 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2005",
+    "code": "09386AC84FA6EE3291E5603C48518084",
+    "campeao": "Treze",
+    "vice": "Nacional",
+    "inicio": "-",
+    "artilheiro": "Anderson (Nacional) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2004",
+    "code": "600B75949C58CC9E5F9DFC47A43E8DC6",
+    "campeao": "Campinense",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Adelino (Campinense) 19 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2003",
+    "code": "E63ED9C1AC883E0900732E930393FACC",
+    "campeao": "Botafogo",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Paulinho (Atlético de Cajazeiras) 17 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2002",
+    "code": "87AB5DE4F15FE33C9DC4B13DA13B7033",
+    "campeao": "Atlético",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Binho (Campinense) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2001",
+    "code": "B3782FCAC5F6AC393A34AC3DC78830F6",
+    "campeao": "Treze",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Val Araguaia (Treze) 15 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "2000",
+    "code": "5FD06D0249931FA4A5C16F68EFC3210E",
+    "campeao": "Treze",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Rincón (Treze) 11 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1999",
+    "code": "3827F2C20097638C0A7640075F3FB89F",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "-",
+    "artilheiro": "Bia (Souza) 17 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1998",
+    "code": "24C861C2BA9190F452D38912A7045E9C",
+    "campeao": "Botafogo",
+    "vice": "Campinense",
+    "inicio": "-",
+    "artilheiro": "Marcelo Santos (Botafogo) 24 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1997",
+    "code": "C4FCB198373BEFFDD36382E4DA273D0D",
+    "campeao": "Confiança",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Wamberto (Botafogo) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1996",
+    "code": "383F19C30DAC5E8453E1C34409A26A09",
+    "campeao": "Santa Cruz",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Gílson Jacaré (Socremo) 16 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1995",
+    "code": "9E73225B4853081F361908E533DA1E92",
+    "campeao": "Santa Cruz",
+    "vice": "Sousa",
+    "inicio": "-",
+    "artilheiro": "Roberto Michelle (Souza) 26 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1994",
+    "code": "BA4166237679C65CD6D404218C042AED",
+    "campeao": "Sousa",
+    "vice": "-",
+    "inicio": "Sousa",
+    "artilheiro": "Missinho (Botafogo) 26 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1993",
+    "code": "0AFDB7E16CA183C171F4DA14008997F4",
+    "campeao": "Campinense",
+    "vice": "-",
+    "inicio": "Atlético",
+    "artilheiro": "Marquinhos Pitombinha (Treze) 35 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1992",
+    "code": "9BE9B646430E35E46BD5A9BF6C3FF61E",
+    "campeao": "Auto Esporte",
+    "vice": "Treze",
+    "inicio": "Botafogo",
+    "artilheiro": "Aguinaldo (Botafogo) 35 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1991",
+    "code": "B30A4CC392B1396F43BC53DCA5B08D6D",
+    "campeao": "Campinense",
+    "vice": "-",
+    "inicio": "Botafogo",
+    "artilheiro": "Orlando (Campinense) 15 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1990",
+    "code": "D47B67A2F12E39EF31E43FC3D364E3A6",
+    "campeao": "Auto Esporte",
+    "vice": "-",
+    "inicio": "Auto Esporte",
+    "artilheiro": "Menon (Nacional) 17 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1989",
+    "code": "AF4269052DDE1CBE8C9B076B1ED6D9F6",
+    "campeao": "Treze",
+    "vice": "-",
+    "inicio": "Botafogo",
+    "artilheiro": "Rocha (Treze) 35 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1988",
+    "code": "7CC710E9B8D7CF86C48FD7B2F7BB51F9",
+    "campeao": "Botafogo",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Ney (Botafogo) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1987",
+    "code": "9697E917EA48DC1BB699260E239FE418",
+    "campeao": "Auto Esporte",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Wamberto (Nacional) 20 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1986",
+    "code": "735FA883ABA490E72CE4C4E2D99D4A92",
+    "campeao": "Botafogo",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Garrinchinha (Nacional-C) 13 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1985",
+    "code": "3CD3BA54D423F3661B3937E118BEDC55",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "Treze",
+    "artilheiro": "Carlos Roberto (Botafogo) 15 gols",
+    "status": "Não concluído e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1984",
+    "code": "5F8A2D72C559CC1984FB1DA2F663D655",
+    "campeao": "Botafogo",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Carlinhos Mocotó (Botafogo) 19 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1983",
+    "code": "E7BA3E171363AA295790814A9DD8BD48",
+    "campeao": "Treze",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "Dentinho (Botafogo) 42 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1982",
+    "code": "EA99CD8484C9AA01DA54B86D407347FF",
+    "campeao": "Treze",
+    "vice": "-",
+    "inicio": "Treze",
+    "artilheiro": "Lula (Treze) 22 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1981",
+    "code": "7E1B3AA92164685504D777F7F24368F5",
+    "campeao": "Treze",
+    "vice": "Campinense",
+    "inicio": "Botafogo",
+    "artilheiro": "Joãozinho Paulista (Treze) 28 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1980",
+    "code": "A977BAB11BEADA87365C05777F5B33D1",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "Campinense",
+    "artilheiro": "Hélcio Jacaré (Treze) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1979",
+    "code": "9003BBF1CC4C8A9F91911FB17875FF2B",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Adelino (Treze Athlético) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1978",
+    "code": "7B4D9A82ABFA6B978E0508976763962D",
+    "campeao": "Botafogo",
+    "vice": "Nacional",
+    "inicio": "Botafogo",
+    "artilheiro": "Magno (Botafogo) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1977",
+    "code": "5B83F9D2556F8E5D56F4AEA519829466",
+    "campeao": "Botafogo",
+    "vice": "Campinense",
+    "inicio": "Campinense",
+    "artilheiro": "Jorge Demolidor (Botafogo) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1976",
+    "code": "2AE72B48B69B8A8FAD7B6936587B8707",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "Treze",
+    "artilheiro": "Edílson (Atlético de Sousa) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1975",
+    "code": "9F8E1B48DEE355DFABDDC11D51A16897",
+    "campeao": "Botafogo Campinense Treze (*) Dividido",
+    "vice": "-",
+    "inicio": "Campinense",
+    "artilheiro": "Edílson (Atlético de Sousa) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1974",
+    "code": "315CF2501EB57594430CD3D9F29FE814",
+    "campeao": "Campinense",
+    "vice": "Treze",
+    "inicio": "Treze",
+    "artilheiro": "Clóvis (Nacional) 19 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1973",
+    "code": "98B33627AF0E21D59A5A97A2E3E3DB8C",
+    "campeao": "Campinense",
+    "vice": "Treze",
+    "inicio": "Campinense",
+    "artilheiro": "Vandinho (Treze) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1972",
+    "code": "BA58112BD23A7AEC7FF9DE1665E5DD5D",
+    "campeao": "Campinense",
+    "vice": "Treze",
+    "inicio": "Esporte",
+    "artilheiro": "Edgar (Campinense) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1971",
+    "code": "DC0BA99BBB350768A023BB98D9CEDC32",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "-",
+    "artilheiro": "Edgar (Campinense) 15 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1970",
+    "code": "8186A311E342933C5D37CB94A5B23DFA",
+    "campeao": "Botafogo",
+    "vice": "Santos",
+    "inicio": "Botafogo",
+    "artilheiro": "Dissor (Botafogo) 14 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1969",
+    "code": "F8C245A28E770F37F69868B470B9096B",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "-",
+    "artilheiro": "Nide (Treze) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1968",
+    "code": "3C94AF9DA3B0FF1066773440E8463C80",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "-",
+    "artilheiro": "Irênio (Campinense) 20 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1967",
+    "code": "373343EC7E242340321834F609C5D834",
+    "campeao": "Campinense",
+    "vice": "Treze",
+    "inicio": "Botafogo",
+    "artilheiro": "Farias (Campinense) 13 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1966",
+    "code": "75FFB9D67513D085C02BA1C0CFE87CF1",
+    "campeao": "Treze",
+    "vice": "Campinense",
+    "inicio": "Santos",
+    "artilheiro": "Irênio (Campinense) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1965",
+    "code": "A8298DCC1EC3F4F4F80881FC7ADD403E",
+    "campeao": "Campinense",
+    "vice": "Botafogo",
+    "inicio": "Treze",
+    "artilheiro": "Icário (Guarabira) 22 gols",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1964",
+    "code": "1133706C26E6A4E84F7F7347BCE520BE",
+    "campeao": "Campinense",
+    "vice": "Treze",
+    "inicio": "Campinense",
+    "artilheiro": "Ruiter (Campinense) 16 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1963",
+    "code": "476311497F1DF99F5B0B824D7EC005DD",
+    "campeao": "Campinense",
+    "vice": "Treze",
+    "inicio": "Campinense",
+    "artilheiro": "Cocó (Campinense) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1962",
+    "code": "BD7891B19503CA9C9EFE247481D881CE",
+    "campeao": "CE Campinense",
+    "vice": "Treze",
+    "inicio": "Botafogo",
+    "artilheiro": "Tonho Zeca (Campinense) 12 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1961",
+    "code": "8FB525C1CD85EA5970D058F68EF5FE6D",
+    "campeao": "CE Campinense",
+    "vice": "Treze",
+    "inicio": "Botafogo",
+    "artilheiro": "Pedro (Treze) 10 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1960",
+    "code": "89E2CB21A042C415E54CDEAFBD4CCF03",
+    "campeao": "CE Campinense",
+    "vice": "Paulistano",
+    "inicio": "Botafogo",
+    "artilheiro": "Zezinho Ibiapino (CE Campinense) 18 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1959",
+    "code": "1120F42F15923C0D10AD3851A3D48283",
+    "campeao": "Estrela do Mar",
+    "vice": "Auto Esporte",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1958",
+    "code": "65AF54B022C20955320658EAC070652A",
+    "campeao": "Auto Esporte",
+    "vice": "Estrela do Mar",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1957",
+    "code": "AEE3287499A6CEF2C3981D17BB419184",
+    "campeao": "Botafogo",
+    "vice": "Auto Esporte",
+    "inicio": "Auto Esporte",
+    "artilheiro": "Delgado (Auto Esporte) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1956",
+    "code": "5436699C41AC218CCB06E08D54CDB52F",
+    "campeao": "Auto Esporte",
+    "vice": "Botafogo",
+    "inicio": "Santos",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1955",
+    "code": "692F8B5DF073233EACC50855F451448D",
+    "campeao": "Botafogo",
+    "vice": "Auto Esporte",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1954",
+    "code": "012FD65A923DC82B0B33ABD7CFCEA39A",
+    "campeao": "Botafogo",
+    "vice": "Auto Esporte",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1953",
+    "code": "5339C5A763974EFD2C48CCC3687C4A24",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1952",
+    "code": "B39181D6D1DEBA634982DD4780A3E8BE",
+    "campeao": "Red Cross",
+    "vice": "Botafogo",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1951",
+    "code": "55FFF81A672FE448E5120179EB3C1896",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não realizado"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1950",
+    "code": "18C95CE7D16479229EB7EE4A7FC28245",
+    "campeao": "Treze",
+    "vice": "Auto Esporte",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1949",
+    "code": "156E2488E279801BF1CAEDCF765783A7",
+    "campeao": "Botafogo",
+    "vice": "Auto Esporte",
+    "inicio": "Botafogo",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1948",
+    "code": "D6827437B84DEC6A8B737A081AD4F7FE",
+    "campeao": "Botafogo",
+    "vice": "Auto Esporte",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1947",
+    "code": "6F69352CD0FFAF07D0F90F3D49CB3F5A",
+    "campeao": "Botafogo",
+    "vice": "Ipiranga",
+    "inicio": "Equador",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1946",
+    "code": "CCBA4287F5E04BE39A50825E975F3080",
+    "campeao": "Felipeia",
+    "vice": "União",
+    "inicio": "Botafogo",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1945",
+    "code": "58ACDAA65A49C7173C4195182C851B10",
+    "campeao": "Botafogo",
+    "vice": "Felipeia",
+    "inicio": "União",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1944",
+    "code": "36B6698A827038E5025C876C658302CC",
+    "campeao": "Botafogo",
+    "vice": "Treze",
+    "inicio": "Dolaport",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1943",
+    "code": "37E865F15E5D2E8787589DFE9D3DD5A4",
+    "campeao": "Astréa",
+    "vice": "-",
+    "inicio": "Astréa",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1942",
+    "code": "B6C281018D8DACC5A2F6BE2B294B6849",
+    "campeao": "Astréa",
+    "vice": "Treze",
+    "inicio": "Astréa",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1941",
+    "code": "FC2A745DF5595999A50E2F8A29288C95",
+    "campeao": "Treze",
+    "vice": "Felipeia",
+    "inicio": "Auto Esporte",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1940",
+    "code": "0B408CBACC20502B01F0396766B4C373",
+    "campeao": "Treze",
+    "vice": "Botafogo",
+    "inicio": "Botafogo",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1939",
+    "code": "265EE42AD184B6CAB510BABEF18F2682",
+    "campeao": "Auto Esporte",
+    "vice": "Treze",
+    "inicio": "Brasil SC",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1938",
+    "code": "2B5EA31D9C3A69F33018314C33A0B62F",
+    "campeao": "Botafogo",
+    "vice": "Palmeiras",
+    "inicio": "Palmeiras",
+    "artilheiro": "Ronal (Botafogo) 11 gols",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1937",
+    "code": "5D36456736B13FF17209C2091485D965",
+    "campeao": "Botafogo",
+    "vice": "Felipeia",
+    "inicio": "Botafogo",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1936",
+    "code": "D009D377D3731210829DF50F246FEB02",
+    "campeao": "Botafogo",
+    "vice": "Palmeiras",
+    "inicio": "União",
+    "artilheiro": "-",
+    "status": "Finalizado e sem pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1935",
+    "code": "AE83A9FF2553D93C884311F825D50A3F",
+    "campeao": "Palmeiras",
+    "vice": "Botafogo",
+    "inicio": "Palmeiras",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1934",
+    "code": "A410DDFF1554BC12FB2B3C2524A0D0E9",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "Sol Levante",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1933",
+    "code": "66B922391B0EE9ACB9B6A767D291F661",
+    "campeao": "Palmeiras",
+    "vice": "Cabo Branco",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1932",
+    "code": "ABBC5596C703D139E0AC83B64B6BB368",
+    "campeao": "Cabo Branco",
+    "vice": "Internacional(C)",
+    "inicio": "Cabo Branco",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1931",
+    "code": "6293178ED3F9E642EAFAA089E887E9E1",
+    "campeao": "Cabo Branco",
+    "vice": "Internacional(C)",
+    "inicio": "Cabo Branco",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1930",
+    "code": "2B0645F8195F2401003E525E958143A0",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "Internacional(C)",
+    "artilheiro": "-",
+    "status": "Não concluído e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1929",
+    "code": "A37F5CC609B43B257A3E79DA8CF7CEC6",
+    "campeao": "Cabo Branco",
+    "vice": "Palmeiras",
+    "inicio": "Cabo Branco",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1928",
+    "code": "17684290571C27947809F20A1D6E9844",
+    "campeao": "Palmeiras",
+    "vice": "Cabo Branco",
+    "inicio": "Cabo Branco",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1927",
+    "code": "794EE17D1CEA76ADE1A02A168B8AA45D",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1926",
+    "code": "F548D9119F51EA369B6F28053D548758",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1925",
+    "code": "C8A2A02D3D972601206E4C9954273795",
+    "campeao": "América(JP)",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1924",
+    "code": "CD467EDA0DC49583FAD3DA137E06B858",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1923",
+    "code": "95143B62BC23B11EF1F353369332ED7E",
+    "campeao": "América(JP)",
+    "vice": "Cabo Branco",
+    "inicio": "Palmeiras",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1922",
+    "code": "B7E23E3AD091C42661C58EFF882B312D",
+    "campeao": "Pytaguares",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1921",
+    "code": "1DD49E6DD323784701977CFD426A4113",
+    "campeao": "Palmeiras",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1920",
+    "code": "1253340D0A4F39CCAF2AC9BB19288CB6",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1919",
+    "code": "626463A2962911B5152A40F530DD1DC5",
+    "campeao": "Palmeiras",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1918",
+    "code": "97E0C7677DF802EF80265141D344743C",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1917",
+    "code": "38B65C4FF67ECBEF3B72672147D370A4",
+    "campeao": "Colégio Pio X",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1916",
+    "code": "96ED6560B2A504D8620FE8A708886B9C",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não realizado"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1915",
+    "code": "08BB1FEBF236C85DB96F29A7C14A2C39",
+    "campeao": "Cabo Branco",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1914",
+    "code": "25CE2E90DCA845ED8DD25A329016FB9F",
+    "campeao": "Brasil FC",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1913",
+    "code": "60228C414AB877E78079EB56322E4835",
+    "campeao": "América FBC(JP)",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1912",
+    "code": "2E58E23DFE7C5C7F79A47330A6B94EA1",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não realizado"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1911",
+    "code": "4AAB7C77D80624467E256A9C4B6400AD",
+    "campeao": "América FBC(JP)",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1910",
+    "code": "C4A1BCD09368B53CE306EBB98FA6D92B",
+    "campeao": "-",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Não realizado"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1909",
+    "code": "DFA9682AA7713F12B27C3A1053DCF1F9",
+    "campeao": "Parahyba United",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   },
+   {
+    "competicao": "Campeonato Paraibano",
+    "temporada": "1908",
+    "code": "5C258B10C0BAF51DEFAB6F622FFA9BC8",
+    "campeao": "Parahyba FC",
+    "vice": "-",
+    "inicio": "-",
+    "artilheiro": "-",
+    "status": "Finalizado e com pendências"
+   }
+  ]
+ }
+}

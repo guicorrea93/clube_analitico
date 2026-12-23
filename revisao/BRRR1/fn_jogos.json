@@ -1,0 +1,2253 @@
+{
+"1961": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3AE34FCC9D00EE74F90034482628EAAB&lang=pt-br",
+"jogos": [
+{
+"fase": "Fase Única",
+"data": "04/06/1961",
+"mandante": "Flamengo",
+"placar": "1-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 1º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "4-1",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 1º Turno",
+"data": null,
+"mandante": "Roraima",
+"placar": "1-1",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 1º Turno",
+"data": null,
+"mandante": "Rio Branco",
+"placar": "2-1",
+"visitante": "Flamengo",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 1º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "3-1",
+"visitante": "Flamengo",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 1º Turno",
+"data": null,
+"mandante": "Roraima",
+"placar": "6-0",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 2º Turno",
+"data": null,
+"mandante": "Roraima",
+"placar": "1-0",
+"visitante": "Flamengo",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 2º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "3-3",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 2º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "3-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 2º Turno",
+"data": null,
+"mandante": "Flamengo",
+"placar": "2-1",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 2º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "2-0",
+"visitante": "Flamengo",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 2º Turno",
+"data": null,
+"mandante": "Roraima",
+"placar": "2-1",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 3º Turno",
+"data": null,
+"mandante": "Flamengo",
+"placar": "5-2",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 3º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "4-0",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 3º Turno",
+"data": null,
+"mandante": "Roraima",
+"placar": "2-0",
+"visitante": "Baré",
+"nota": "[Confirmar se a renda foi deste jogo ou do 1º Turno]"
+},
+{
+"fase": "__/__/____ - 3º Turno",
+"data": null,
+"mandante": "Flamengo",
+"placar": "3-2",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 3º Turno",
+"data": null,
+"mandante": "Baré",
+"placar": "2-1",
+"visitante": "Flamengo",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 3º Turno",
+"data": null,
+"mandante": "Roraima",
+"placar": "4-3",
+"visitante": "Rio Branco",
+"nota": ""
+}
+]
+},
+"1978": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A101283D863CC8503059490C5AA10423&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/11/1978",
+"mandante": "River",
+"placar": "2-1",
+"visitante": "Roraima",
+"nota": "[Silvestre, Betas | Edmar]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/11/1978",
+"mandante": "GAS",
+"placar": "2-0",
+"visitante": "Baré",
+"nota": "[Paulo Roberto 94 (contra), Caboré 18]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "08/11/1978",
+"mandante": "GAS",
+"placar": "1-1",
+"visitante": "River",
+"nota": "[Pen 4-3] [Magno | Hugo] [GAS campeão do 1º Turno]"
+},
+{
+"fase": "2º Turno",
+"data": "13/12/1978",
+"mandante": "River",
+"placar": "2-1",
+"visitante": "São Francisco",
+"nota": "[Clóvis (2) | Roberto]"
+},
+{
+"fase": "2º Turno",
+"data": "16/12/1978",
+"mandante": "GAS",
+"placar": "4-1",
+"visitante": "Rio Negro",
+"nota": "[Hugo (2), Caboré, Onetti | Vicente]"
+},
+{
+"fase": "2º Turno",
+"data": "17/12/1978",
+"mandante": "Baré",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": "[Nélson 85]"
+},
+{
+"fase": "2º Turno",
+"data": "06/01/1979",
+"mandante": "Baré",
+"placar": "1-0",
+"visitante": "GAS",
+"nota": "[William 84]"
+},
+{
+"fase": "2º Turno",
+"data": "07/01/1979",
+"mandante": "São Francisco",
+"placar": "2-0",
+"visitante": "São Raimundo",
+"nota": "[Roberto 86, Jajá 88]"
+},
+{
+"fase": "2º Turno",
+"data": "20/01/1979",
+"mandante": "Roraima",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": "[Valdir 87]"
+},
+{
+"fase": "2º Turno",
+"data": "21/01/1979",
+"mandante": "Rio Negro",
+"placar": "1-0",
+"visitante": "Náutico",
+"nota": "[Mano 79]"
+},
+{
+"fase": "2º Turno",
+"data": "27/01/1979",
+"mandante": "Roraima",
+"placar": "5-2",
+"visitante": "São Francisco",
+"nota": "[Dias (3), Paulo, João | Barrote, Cléber (contra)]"
+},
+{
+"fase": "2º Turno",
+"data": "28/01/1979",
+"mandante": "Baré",
+"placar": "2-0",
+"visitante": "Rio Negro",
+"nota": "[Chico Roberto, Wellington]"
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Roraima",
+"placar": "1-0",
+"visitante": "GAS",
+"nota": "[Dias] [Roraima campeão]"
+}
+]
+},
+"1981": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F2BD65CDD87F810730130238CA979EDC&lang=pt-br",
+"jogos": [
+{
+"fase": "__/__/____ - 1ª Rodada",
+"data": null,
+"mandante": "Roraima",
+"placar": "2-0",
+"visitante": "GAS",
+"nota": "[Querido, Tevaldo]"
+},
+{
+"fase": "__/__/____ - 1ª Rodada",
+"data": "18/12/1981",
+"mandante": "São Raimundo",
+"placar": "5-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 1ª Rodada",
+"data": "22/12/1981",
+"mandante": "Roraima",
+"placar": "2-1",
+"visitante": "São Raimundo",
+"nota": ""
+}
+]
+},
+"1986": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=482F444E51EF7E50D5DCEFE7254B481E&lang=pt-br",
+"jogos": [
+{
+"fase": "2º Turno",
+"data": "03/12/1986",
+"mandante": "Baré",
+"placar": "2-2",
+"visitante": "Roraima",
+"nota": "[Baré conquistou o 2º Turno e sagrou-se campeão]"
+}
+]
+},
+"1996": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E04DE47389A74282D1802F669CDE5B4F&lang=pt-br",
+"jogos": []
+},
+"1997": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EA666C297834BEB065954BA517C9A6AC&lang=pt-br",
+"jogos": []
+},
+"1999": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=747F7B22994C42B8716ECF324E66BEDE&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Náutico",
+"placar": "1-1",
+"visitante": "Progresso",
+"nota": "[Beckman | Paulista]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Baré",
+"placar": "1-1",
+"visitante": "GAS",
+"nota": "[Evandro | Zezinho]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/1999",
+"mandante": "Rio Negro",
+"placar": "5-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/1999",
+"mandante": "Roraima",
+"placar": "3-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Baré",
+"placar": "1-2",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "GAS",
+"placar": "2-3",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/1999",
+"mandante": "Náutico",
+"placar": "3-3",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/1999",
+"mandante": "Rio Negro",
+"placar": "5-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/1999",
+"mandante": "Náutico",
+"placar": "1-1",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/1999",
+"mandante": "Roraima",
+"placar": "0-3",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "GAS",
+"placar": "1-2",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Baré",
+"placar": "4-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "Progresso",
+"placar": "1-6",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "Rio Negro",
+"placar": "2-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Náutico",
+"placar": "2-2",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "30/05/1999",
+"mandante": "Baré",
+"placar": "3-3",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "30/05/1999",
+"mandante": "Rio Negro",
+"placar": "2-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "05/06/1999",
+"mandante": "Rio Negro",
+"placar": "0-2",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "05/06/1999",
+"mandante": "Roraima",
+"placar": "2-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "12/06/1999",
+"mandante": "Rio Negro",
+"placar": "2-2",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "12/06/1999",
+"mandante": "Baré",
+"placar": "WO-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "19/06/1999",
+"mandante": "Rio Negro",
+"placar": "1-1",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "09/07/1999",
+"mandante": "Baré",
+"placar": "3-3",
+"visitante": "Rio Negro",
+"nota": "[Pen 4-3] [Prorrogacao : 1x1. O Bare sagrou-se campeao Roraimense.]"
+}
+]
+},
+"2000": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3DA127C41803C98515DB8C4EBDDC99DB&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/05/2000",
+"mandante": "GAS",
+"placar": "0-3",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/05/2000",
+"mandante": "Progresso",
+"placar": "1-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/05/2000",
+"mandante": "Baré",
+"placar": "6-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/05/2000",
+"mandante": "Roraima",
+"placar": "3-2",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/06/2000",
+"mandante": "Rio Negro",
+"placar": "2-2",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/06/2000",
+"mandante": "Náutico",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/06/2000",
+"mandante": "Rio Negro",
+"placar": "3-2",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/06/2000",
+"mandante": "Progresso",
+"placar": "0-4",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/06/2000",
+"mandante": "Roraima",
+"placar": "3-2",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/06/2000",
+"mandante": "Progresso",
+"placar": "4-5",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/06/2000",
+"mandante": "São Raimundo",
+"placar": "2-4",
+"visitante": "Baré",
+"nota": ""
+}
+]
+},
+"2005": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=18DF25A5A7C1135A8273B23C092AFA8A&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "19/02/2005",
+"mandante": "Baré",
+"placar": "4-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/02/2005",
+"mandante": "São Raimundo",
+"placar": "6-2",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "20/02/2005",
+"mandante": "Rio Negro",
+"placar": "1-3",
+"visitante": "River",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "20/02/2005",
+"mandante": "Roraima",
+"placar": "9-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "23/02/2005",
+"mandante": "Náutico",
+"placar": "0-3",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "23/02/2005",
+"mandante": "Baré",
+"placar": "4-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "26/02/2005",
+"mandante": "River",
+"placar": "2-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "26/02/2005",
+"mandante": "Rio Negro",
+"placar": "0-7",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "05/03/2005",
+"mandante": "Baré",
+"placar": "1-2",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "05/03/2005",
+"mandante": "Progresso",
+"placar": "4-4",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/03/2005",
+"mandante": "Rio Negro",
+"placar": "3-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/03/2005",
+"mandante": "Roraima",
+"placar": "2-0",
+"visitante": "River",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/03/2005",
+"mandante": "São Raimundo",
+"placar": "6-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/03/2005",
+"mandante": "Baré",
+"placar": "3-3",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/03/2005",
+"mandante": "Roraima",
+"placar": "6-1",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/03/2005",
+"mandante": "River",
+"placar": "1-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "02/04/2005",
+"mandante": "São Raimundo",
+"placar": "5-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "02/04/2005",
+"mandante": "GAS",
+"placar": "4-6",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/04/2005",
+"mandante": "Náutico",
+"placar": "0-5",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/04/2005",
+"mandante": "Baré",
+"placar": "3-2",
+"visitante": "River",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "16/04/2005",
+"mandante": "Rio Negro",
+"placar": "1-0",
+"visitante": "Progresso",
+"nota": "[Joabe 01]"
+},
+{
+"fase": "1º Turno",
+"data": "16/04/2005",
+"mandante": "Roraima",
+"placar": "0-2",
+"visitante": "São Raimundo",
+"nota": "[Garrincha (2) 08, 73]"
+},
+{
+"fase": "1º Turno",
+"data": "20/04/2005",
+"mandante": "GAS",
+"placar": "1-3",
+"visitante": "Náutico",
+"nota": "[Mário 67 | Ronny (2) 09, 54, Talis 86]"
+},
+{
+"fase": "1º Turno",
+"data": "20/04/2005",
+"mandante": "River",
+"placar": "1-2",
+"visitante": "Progresso",
+"nota": "[Romarinho 12 | Reginaldo 39p, Adalberto 86]"
+},
+{
+"fase": "1º Turno",
+"data": "23/04/2005",
+"mandante": "Baré",
+"placar": "9-2",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "23/04/2005",
+"mandante": "River",
+"placar": "0-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "30/04/2005",
+"mandante": "Baré",
+"placar": "2-1",
+"visitante": "Roraima",
+"nota": "[Marcos Cruz 38, Betinho 65 | Wagner]"
+},
+{
+"fase": "1º Turno",
+"data": "30/04/2005",
+"mandante": "Rio Negro",
+"placar": "3-6",
+"visitante": "Náutico",
+"nota": "[Serginho (2) 07, 72, Valdo 69 | Cleyber (2) 19, 49, Chiquinho (3) 36, 42, 44, Pinduka 84]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/05/2005",
+"mandante": "Roraima",
+"placar": "3-0",
+"visitante": "Rio Negro",
+"nota": "[Luiz Henrique 37, Ney Júnior 42, Márcio 80]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/05/2005",
+"mandante": "River",
+"placar": "3-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2005",
+"mandante": "São Raimundo",
+"placar": "3-3",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2005",
+"mandante": "Náutico",
+"placar": "2-7",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/05/2005",
+"mandante": "River",
+"placar": "1-1",
+"visitante": "Rio Negro",
+"nota": "[Thiago | Aluízio]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/05/2005",
+"mandante": "Roraima",
+"placar": "10-0",
+"visitante": "GAS",
+"nota": "[Márcio Baiano (2) 20, 52, Júnior César (2) 31, 41, Evandro Gaúcho (2) 36, 47, Cione (3) 60, 62, 77, Furtado 71]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/05/2005",
+"mandante": "São Raimundo",
+"placar": "9-2",
+"visitante": "Náutico",
+"nota": "[Garrincha (2) 01, 37, Cacau (2) 16, 23, Ronei (2) 34, 71, Filho 52, Tomáz (2) 74, 77 | Pinduka 44, Cicareli 86]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/05/2005",
+"mandante": "Baré",
+"placar": "6-0",
+"visitante": "Progresso",
+"nota": "[Marcos Cruz (2) 12, 70, Nailson (3) 23, 31, 41, Macalé 87]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2005",
+"mandante": "Rio Negro",
+"placar": "6-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2005",
+"mandante": "River",
+"placar": "1-2",
+"visitante": "Roraima",
+"nota": "[Josué 79 | Furtado 34, Evandro Gaúcho 67]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "11/06/2005",
+"mandante": "Progresso",
+"placar": "3-1",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "11/06/2005",
+"mandante": "Baré",
+"placar": "2-2",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "18/06/2005",
+"mandante": "Roraima",
+"placar": "3-3",
+"visitante": "Baré",
+"nota": "[Pro 1-1] [Pen 3-1] [Roraima campeão do 2º turno]"
+},
+{
+"fase": "Final",
+"data": "25/06/2005",
+"mandante": "Roraima",
+"placar": "1-1",
+"visitante": "São Raimundo",
+"nota": "[Pro 0-0] [Pen 4-5] [São Raimundo sagrou-se campeão roraimense]"
+}
+]
+},
+"2010": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8086C02729898685B9D8535BA1B3F5FB&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "06/03/2010",
+"mandante": "São Raimundo",
+"placar": "3-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "06/03/2010",
+"mandante": "Rio Negro",
+"placar": "2-3",
+"visitante": "Roraima",
+"nota": "[André (contra) | Peterson, Jonas, Anderson]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/03/2010",
+"mandante": "Náutico",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": "[Robemar]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "15/03/2010",
+"mandante": "Roraima",
+"placar": "0-0",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/03/2010",
+"mandante": "GAS",
+"placar": "0-6",
+"visitante": "Náutico",
+"nota": "[Heitor, Filho (2) 29, 48f, Antônio 75f, Alex (2) ?, 63]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/03/2010",
+"mandante": "Rio Negro",
+"placar": "0-4",
+"visitante": "Baré",
+"nota": "[Anderson, Pelego, Nailson, Stanrley]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "27/03/2010",
+"mandante": "Náutico",
+"placar": "1-2",
+"visitante": "Baré",
+"nota": "[Roney 18 | Evandro 45c, Carlos Alberto 90+8c] [Baré campeão do 1o. turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "03/04/2010",
+"mandante": "Rio Negro",
+"placar": "1-4",
+"visitante": "GAS",
+"nota": "[Kleyton 37 | Jackson (2) 17, 29, Somália 71, Rafael 76p]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "03/04/2010",
+"mandante": "Baré",
+"placar": "2-1",
+"visitante": "Roraima",
+"nota": "[Evandro, Neguinho | Léo Cutia]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/04/2010",
+"mandante": "GAS",
+"placar": "1-1",
+"visitante": "São Raimundo",
+"nota": "[Jakson 65f | Grilo 81]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "10/04/2010",
+"mandante": "Roraima",
+"placar": "1-5",
+"visitante": "Náutico",
+"nota": "[Robemar (3)]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "17/04/2010",
+"mandante": "São Raimundo",
+"placar": "2-5",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "17/04/2010",
+"mandante": "Náutico",
+"placar": "2-6",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "24/04/2010",
+"mandante": "GAS",
+"placar": "1-4",
+"visitante": "Baré",
+"nota": "[Laércio | Carlos Alberto (3), Neguinho] [Baré campeão do 2o. turno e Roraimense]"
+}
+]
+},
+"2016": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=304E93ED3A938A85F5E5BB4989059A55&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "02/04/2016",
+"mandante": "Baré",
+"placar": "4-0",
+"visitante": "Roraima",
+"nota": "[Thiago Paraná (2) 06, 28, Washington 72, Piru 78]"
+},
+{
+"fase": "1º Turno",
+"data": "02/04/2016",
+"mandante": "Náutico",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": "[Robemar 69]"
+},
+{
+"fase": "1º Turno",
+"data": "10/04/2016",
+"mandante": "Roraima",
+"placar": "1-1",
+"visitante": "Náutico",
+"nota": "[Natan 40 | Robemar 86]"
+},
+{
+"fase": "1º Turno",
+"data": "10/04/2016",
+"mandante": "São Raimundo",
+"placar": "1-2",
+"visitante": "Baré",
+"nota": "[Evandro 11c | Nilsão 05, Cacau 75]"
+},
+{
+"fase": "1º Turno",
+"data": "17/04/2016",
+"mandante": "Náutico",
+"placar": "2-0",
+"visitante": "Baré",
+"nota": "[Eduardo Magrão (2) 45+1, 90+2]"
+},
+{
+"fase": "1º Turno",
+"data": "17/04/2016",
+"mandante": "Roraima",
+"placar": "1-3",
+"visitante": "São Raimundo",
+"nota": "[Sérgio 59p | Rodrigo 15, Gilson 72, Kayo Fernando 87]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "23/04/2016",
+"mandante": "Náutico",
+"placar": "0-1",
+"visitante": "Baré",
+"nota": "[Thiago ParanÃ¡ 71] [BarÃ© campeÃ£o do 1ÂºÂ Turno]"
+},
+{
+"fase": "2º Turno",
+"data": "30/04/2016",
+"mandante": "Roraima",
+"placar": "0-2",
+"visitante": "Náutico",
+"nota": "[Elton 41, Heitor 90+4]"
+},
+{
+"fase": "2º Turno",
+"data": "30/04/2016",
+"mandante": "São Raimundo",
+"placar": "2-2",
+"visitante": "Baré",
+"nota": "[Alex 61, Kayo Fernando 64 | Rian 04, Thiago Paraná 89]"
+},
+{
+"fase": "2º Turno",
+"data": "07/05/2016",
+"mandante": "Náutico",
+"placar": "2-1",
+"visitante": "Baré",
+"nota": "[Eduardo Magrão (2) 57, 79p | Piru 42c]"
+},
+{
+"fase": "2º Turno",
+"data": "07/05/2016",
+"mandante": "Roraima",
+"placar": "1-3",
+"visitante": "São Raimundo",
+"nota": "[Sérgio 82 | Fernandinho (2) 11, 17, Dante 27c]"
+},
+{
+"fase": "2º Turno",
+"data": "14/05/2016",
+"mandante": "São Raimundo",
+"placar": "1-0",
+"visitante": "Náutico",
+"nota": "[Evandro 12]"
+},
+{
+"fase": "2º Turno",
+"data": "14/05/2016",
+"mandante": "Baré",
+"placar": "3-0",
+"visitante": "Roraima",
+"nota": "[Túlio (2) 21, 88, Stanley 55]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "21/05/2016",
+"mandante": "São Raimundo",
+"placar": "1-1",
+"visitante": "Náutico",
+"nota": "[Pen 5-4] [Alex 83 | Wellinton 67 (contra)] [São Raimundo campeão do 2º Turno]"
+},
+{
+"fase": "Final",
+"data": "28/05/2016",
+"mandante": "Baré",
+"placar": "2-2",
+"visitante": "São Raimundo",
+"nota": "[Pen 2-3] [Cacau 36, Tubarão 80 | David 53, Gilson 66] [São Raimundo campeão roraimense]"
+}
+]
+},
+"1974": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0C0A651B062F556CA4F6705B6DF86E0F&lang=pt-br",
+"jogos": [
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "1-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "1-0",
+"visitante": "River",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "2-1",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "1-1",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "1-2",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "São Francisco",
+"placar": "3-1",
+"visitante": "Roraima",
+"nota": "[Willes, Marcos, Velho | Borges]"
+}
+]
+},
+"1983": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D62E88F0DB9C4247B7CA3B8D1BE4DBEF&lang=pt-br",
+"jogos": [
+{
+"fase": "__/__/____",
+"data": null,
+"mandante": "Baré",
+"placar": "3-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "19/10/1983",
+"mandante": "River",
+"placar": "2-1",
+"visitante": "São Raimundo",
+"nota": "[Né 05c, Wilson 14 | Cleber 89]"
+},
+{
+"fase": "__/__/____",
+"data": "30/10/1983",
+"mandante": "River",
+"placar": "2-0",
+"visitante": "Progresso",
+"nota": "[Dé 02, Cândido 17]"
+},
+{
+"fase": "__/__/____",
+"data": "13/11/1983",
+"mandante": "GAS",
+"placar": "3-0",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "20/11/1983",
+"mandante": "Baré",
+"placar": "-",
+"visitante": "Rio Negro",
+"nota": "[Dúvida] [Baré venceu. Data incerta]"
+},
+{
+"fase": "__/__/____",
+"data": "23/11/1983",
+"mandante": "Baré",
+"placar": "2-1",
+"visitante": "Progresso",
+"nota": "[Ramalho 22, Romildo 29 | Evano 34]"
+},
+{
+"fase": "__/__/____",
+"data": "23/11/1983",
+"mandante": "Náutico",
+"placar": "2-0",
+"visitante": "Rio Negro",
+"nota": "[Paulo Henrique 34, Téo 50]"
+},
+{
+"fase": "__/__/____",
+"data": "27/11/1983",
+"mandante": "Baré",
+"placar": "-",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "__/__/____",
+"data": "27/11/1983",
+"mandante": "River",
+"placar": "-",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "03/12/1983",
+"mandante": "Roraima",
+"placar": "0-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "03/12/1983",
+"mandante": "River",
+"placar": "1-0",
+"visitante": "Baré",
+"nota": "[Cândido]"
+},
+{
+"fase": "Fase Final",
+"data": "06/12/1983",
+"mandante": "Baré",
+"placar": "3-1",
+"visitante": "Náutico",
+"nota": "[Gilvandro (2) 38, 43c]"
+},
+{
+"fase": "Fase Final",
+"data": "06/12/1983",
+"mandante": "Roraima",
+"placar": "-",
+"visitante": "River",
+"nota": "[Dúvida] [Roraima venceu]"
+},
+{
+"fase": "Fase Final",
+"data": "14/12/1983",
+"mandante": "Roraima",
+"placar": "1-0",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "14/12/1983",
+"mandante": "Náutico",
+"placar": "2-0",
+"visitante": "River",
+"nota": ""
+}
+]
+},
+"1998": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A433456AB88DB77CAECF4D8ACF96BEDA&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "27/03/1998",
+"mandante": "Progresso",
+"placar": "0-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/1998",
+"mandante": "Baré",
+"placar": "2-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/1998",
+"mandante": "GAS",
+"placar": "2-9",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/1998",
+"mandante": "São Raimundo",
+"placar": "4-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/1998",
+"mandante": "Náutico",
+"placar": "2-3",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/1998",
+"mandante": "Progresso",
+"placar": "5-1",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/1998",
+"mandante": "Baré",
+"placar": "1-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/1998",
+"mandante": "Progresso",
+"placar": "2-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/1998",
+"mandante": "Náutico",
+"placar": "1-5",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/1998",
+"mandante": "GAS",
+"placar": "4-1",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/1998",
+"mandante": "Progresso",
+"placar": "2-1",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/1998",
+"mandante": "Roraima",
+"placar": "0-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/1998",
+"mandante": "Baré",
+"placar": "1-1",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/1998",
+"mandante": "São Raimundo",
+"placar": "4-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/1998",
+"mandante": "GAS",
+"placar": "4-4",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/1998",
+"mandante": "Rio Negro",
+"placar": "1-6",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/1998",
+"mandante": "Baré",
+"placar": "2-2",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/05/1998",
+"mandante": "Náutico",
+"placar": "4-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/05/1998",
+"mandante": "São Raimundo",
+"placar": "1-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/05/1998",
+"mandante": "São Raimundo",
+"placar": "2-1",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/05/1998",
+"mandante": "Roraima",
+"placar": "1-1",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "19/07/1998",
+"mandante": "Baré",
+"placar": "1-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "19/07/1998",
+"mandante": "Progresso",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "22/07/1998",
+"mandante": "Baré",
+"placar": "6-0",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "22/07/1998",
+"mandante": "São Raimundo",
+"placar": "1-3",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "26/07/1998",
+"mandante": "Baré",
+"placar": "3-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Quadrangular",
+"data": "26/07/1998",
+"mandante": "Roraima",
+"placar": "8-1",
+"visitante": "Progresso",
+"nota": "[O Roraima sagrou-se campeão Roraimense de 1998.]"
+}
+]
+},
+"2001": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D2C0A771C1592B06C24DC12F734FDEC1&lang=pt-br",
+"jogos": []
+},
+"2003": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BD410AC676F197499833642F85753CF8&lang=pt-br",
+"jogos": []
+},
+"2008": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=290A6602034D3E700C7D5CF08E73F3BE&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/05/2008",
+"mandante": "Baré",
+"placar": "2-2",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/05/2008",
+"mandante": "São Raimundo",
+"placar": "5-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/05/2008",
+"mandante": "Rio Negro",
+"placar": "0-6",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/05/2008",
+"mandante": "River",
+"placar": "1-2",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/05/2008",
+"mandante": "GAS",
+"placar": "1-14",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/05/2008",
+"mandante": "São Raimundo",
+"placar": "0-1",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/05/2008",
+"mandante": "Náutico",
+"placar": "2-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/05/2008",
+"mandante": "Roraima",
+"placar": "6-0",
+"visitante": "River",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/05/2008",
+"mandante": "Progresso",
+"placar": "6-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/05/2008",
+"mandante": "Baré",
+"placar": "3-2",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/05/2008",
+"mandante": "Roraima",
+"placar": "2-0",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "28/05/2008",
+"mandante": "River",
+"placar": "0-6",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "31/05/2008",
+"mandante": "Progresso",
+"placar": "2-2",
+"visitante": "Roraima",
+"nota": "[Pro 0-0] [Pen 5-4] [Progresso campeão do 1º Turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2008",
+"mandante": "São Raimundo",
+"placar": "6-0",
+"visitante": "River",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2008",
+"mandante": "Roraima",
+"placar": "3-2",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/06/2008",
+"mandante": "Rio Negro",
+"placar": "1-4",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/06/2008",
+"mandante": "Baré",
+"placar": "8-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "11/06/2008",
+"mandante": "Progresso",
+"placar": "0-1",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "11/06/2008",
+"mandante": "River",
+"placar": "1-3",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "12/06/2008",
+"mandante": "Baré",
+"placar": "7-1",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "12/06/2008",
+"mandante": "GAS",
+"placar": "0-6",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/06/2008",
+"mandante": "Roraima",
+"placar": "4-1",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/06/2008",
+"mandante": "River",
+"placar": "1-4",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "17/06/2008",
+"mandante": "Rio Negro",
+"placar": "3-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "17/06/2008",
+"mandante": "Náutico",
+"placar": "2-3",
+"visitante": "Baré",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "21/06/2008",
+"mandante": "Roraima",
+"placar": "3-2",
+"visitante": "Baré",
+"nota": "[Roraima campeão do 2º Turno]"
+},
+{
+"fase": "Final",
+"data": "25/06/2008",
+"mandante": "Roraima",
+"placar": "5-3",
+"visitante": "Progresso",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "28/06/2008",
+"mandante": "Progresso",
+"placar": "1-1",
+"visitante": "Roraima",
+"nota": "[Roraima campeão]"
+}
+]
+},
+"2012": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1A19BD4604B5B3191997CEFA96ECF328&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "31/03/2012",
+"mandante": "São Raimundo",
+"placar": "2-2",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "31/03/2012",
+"mandante": "Rio Negro",
+"placar": "6-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "07/04/2012",
+"mandante": "Real",
+"placar": "1-4",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "07/04/2012",
+"mandante": "GAS",
+"placar": "0-10",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "13/04/2012",
+"mandante": "São Raimundo",
+"placar": "1-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "13/04/2012",
+"mandante": "Roraima",
+"placar": "1-6",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "21/04/2012",
+"mandante": "Roraima",
+"placar": "0-4",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "21/04/2012",
+"mandante": "Rio Negro",
+"placar": "0-2",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "24/04/2012",
+"mandante": "GAS",
+"placar": "0-6",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "24/04/2012",
+"mandante": "Náutico",
+"placar": "9-1",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "27/04/2012",
+"mandante": "São Raimundo",
+"placar": "4-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "27/04/2012",
+"mandante": "Roraima",
+"placar": "0-1",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "28/04/2012",
+"mandante": "Real",
+"placar": "1-1",
+"visitante": "Náutico",
+"nota": "[ São Raimundo conquistou a fase ou turno]"
+},
+{
+"fase": "1º Turno",
+"data": "02/05/2012",
+"mandante": "Náutico",
+"placar": "4-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "02/05/2012",
+"mandante": "GAS",
+"placar": "3-5",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "05/05/2012",
+"mandante": "Rio Negro",
+"placar": "0-3",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "05/05/2012",
+"mandante": "São Raimundo",
+"placar": "2-0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "08/05/2012",
+"mandante": "GAS",
+"placar": "1-6",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/05/2012",
+"mandante": "Roraima",
+"placar": "0-1",
+"visitante": "Náutico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/05/2012",
+"mandante": "Real",
+"placar": "2-0",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "19/05/2012",
+"mandante": "GAS",
+"placar": "1-7",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "19/05/2012",
+"mandante": "Náutico",
+"placar": "2-0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "22/05/2012",
+"mandante": "Real",
+"placar": "1-2",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "22/05/2012",
+"mandante": "Rio Negro",
+"placar": "1-2",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/05/2012",
+"mandante": "Rio Negro",
+"placar": "0-3",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/05/2012",
+"mandante": "Náutico",
+"placar": "10-0",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/05/2012",
+"mandante": "Real",
+"placar": "7-3",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/05/2012",
+"mandante": "Náutico",
+"placar": "1-0",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "02/06/2012",
+"mandante": "São Raimundo",
+"placar": "WO-0",
+"visitante": "Roraima",
+"nota": "[São Raimundo ganhou os pontos da partida]"
+},
+{
+"fase": "2º Turno",
+"data": "02/06/2012",
+"mandante": "GAS",
+"placar": "2-7",
+"visitante": "Rio Negro",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "09/06/2012",
+"mandante": "Náutico",
+"placar": "0-2",
+"visitante": "São Raimundo",
+"nota": "[Lennon 01, Deivid 25]"
+}
+]
+},
+"2020": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=808BF46600393E3B04036BC613CE6605&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "07/03/2020",
+"mandante": "São Raimundo",
+"placar": "1-0",
+"visitante": "Rio Negro",
+"nota": "[Ygor 51]"
+},
+{
+"fase": "1º Turno",
+"data": "07/03/2020",
+"mandante": "Baré",
+"placar": "1-4",
+"visitante": "GAS",
+"nota": "[Thiago Macedo 38 | Fred (2) 08, 37, Robemar 26, Carlinhos 75]"
+},
+{
+"fase": "1º Turno",
+"data": "10/03/2020",
+"mandante": "São Raimundo",
+"placar": "2-2",
+"visitante": "GAS",
+"nota": "[Emerson 45+1, Stanley 86 | Robemar 61p, Carlinhos 83]"
+},
+{
+"fase": "1º Turno",
+"data": "10/03/2020",
+"mandante": "Roraima",
+"placar": "0-1",
+"visitante": "Rio Negro",
+"nota": "[Ricardo 59]"
+},
+{
+"fase": "1º Turno",
+"data": "14/03/2020",
+"mandante": "Baré",
+"placar": "2-5",
+"visitante": "Roraima",
+"nota": "[Joel 26, Bidu 79 | Romário 08, Walisson 44, Ítalo 45+4, Miguel (2) 65, 90+4]"
+},
+{
+"fase": "1º Turno",
+"data": "14/03/2020",
+"mandante": "GAS",
+"placar": "2-1",
+"visitante": "Rio Negro",
+"nota": "[Jussan 62, Fred 69 | Netinho 09] [Partida interrompida aos 71 quando já estava 2-1 e só finalizada quase 8 meses depois] [Jogo concluído em 05/11/2020 17:00 [-4]]"
+},
+{
+"fase": "1º Turno",
+"data": "17/03/2020",
+"mandante": "Roraima",
+"placar": "0-3",
+"visitante": "GAS",
+"nota": "[Jussan 03c, Branco 06, Robemar 26]"
+},
+{
+"fase": "1º Turno",
+"data": "05/12/2020",
+"mandante": "Rio Negro",
+"placar": "0-0",
+"visitante": "Baré",
+"nota": "[Adiado do dia 21/03/2020 em funão da COVID]"
+},
+{
+"fase": "1º Turno",
+"data": "19/12/2020",
+"mandante": "Roraima",
+"placar": "1-1",
+"visitante": "São Raimundo",
+"nota": "[Adiado do dia 21/03/2020 em função da COVID]"
+},
+{
+"fase": "1º Turno",
+"data": "21/12/2020",
+"mandante": "São Raimundo",
+"placar": "2-0",
+"visitante": "Baré",
+"nota": "[Emerson 14, Stanley 59] [Baré abandonou a partida do dia 17/03 aos 1min em protesto contra a FRF por não paralisar a competição por causa do coronavírus. Foi absolvido pelo TJD em outubro. O São Raimundo recorreu. Por fim foi definida uma nova data.]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "23/12/2020",
+"mandante": "GAS",
+"placar": "1-4",
+"visitante": "São Raimundo",
+"nota": "[Miliano 17f | Gerson Belão 14f, Marcos Felipe 48, Phelipe 79c, Hicaro 90] [São Raimundo conquistou o 1º Turno e sagrou-se campeão (pois ganhou o 2º Turno finalizado primeiro)]"
+},
+{
+"fase": "2º Turno",
+"data": "20/11/2020",
+"mandante": "Baré",
+"placar": "2-2",
+"visitante": "Rio Negro",
+"nota": "[Ivan 42, Marcelo 72 | Thiago 34, Sandrinho 83]"
+},
+{
+"fase": "2º Turno",
+"data": "20/11/2020",
+"mandante": "GAS",
+"placar": "2-1",
+"visitante": "Roraima",
+"nota": "[Diego Chapa 47, Tiago Amazonense 65 | Wesley Napão 86]"
+},
+{
+"fase": "2º Turno",
+"data": "25/11/2020",
+"mandante": "Rio Negro",
+"placar": "0-1",
+"visitante": "GAS",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "02/12/2020",
+"mandante": "Roraima",
+"placar": "3-0",
+"visitante": "Baré",
+"nota": "[Romário (2) 08, 56, Camilo 21]"
+},
+{
+"fase": "2º Turno",
+"data": "02/12/2020",
+"mandante": "Rio Negro",
+"placar": "0-4",
+"visitante": "São Raimundo",
+"nota": "[Ygor (2) 43, 81, Tomaz 72, Marcos Felipe 83]"
+},
+{
+"fase": "2º Turno",
+"data": "05/12/2020",
+"mandante": "São Raimundo",
+"placar": "2-0",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "08/12/2020",
+"mandante": "GAS",
+"placar": "3-1",
+"visitante": "Baré",
+"nota": "[Emerson Maranhão 13, Branco 55, Jussan 84 | Klayton Maranhense 90+1]"
+},
+{
+"fase": "2º Turno",
+"data": "08/12/2020",
+"mandante": "Rio Negro",
+"placar": "3-2",
+"visitante": "Roraima",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "11/12/2020",
+"mandante": "GAS",
+"placar": "1-1",
+"visitante": "São Raimundo",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "14/12/2020",
+"mandante": "Baré",
+"placar": "0-2",
+"visitante": "São Raimundo",
+"nota": "[Igor Fellipe 50, Stanley 76]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "17/12/2020",
+"mandante": "São Raimundo",
+"placar": "1-1",
+"visitante": "GAS",
+"nota": "[Igor Fellipe 29 | Tiago Amazonense 69] [São Raimundo conquistou o 2º Turno]"
+}
+]
+}
+}

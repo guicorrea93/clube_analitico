@@ -1,0 +1,108 @@
+1919	pacote: América-RN | vice Atlético Potiguar	ok
+1920	pacote: América-RN | vice Atlético Potiguar	bola campeão "ABC" ; cdf campeão "ABC" ; wiki_en campeão "América e ABC"
+1921	pacote: Atlético Potiguar | vice -	bola campeão "ABC e Centro Natalense" ; cdf campeão "ABC e Centro Esp. Natalense" ; wiki_en campeão "ABC e Centro Esportivo" ; wiki_en vice "América"
+1922	pacote: América-RN | vice ABC	ok
+1923	pacote: ABC | vice -	wiki_en vice "América"
+1924	pacote: Alecrim | vice -	bola vice "ABC" ; cdf vice "ABC" ; wiki_en campeão "Alecrim e América"
+1925	pacote: Alecrim / ABC | vice -	bola campeão "ABC e Alecrim" ; cdf campeão "ABC e Alecrim" ; wiki_en campeão "ABC e Alecrim"
+1926	pacote: América-RN | vice ABC	bola campeão "ABC e América" ; bola vice "-" ; cdf campeão "ABC e América" ; cdf vice "-" ; wiki_en campeão "América e ABC" ; wiki_en vice ""
+1927	pacote: América-RN | vice ABC	ok
+1928	pacote: ABC | vice América-RN	ok
+1929	pacote: ABC | vice América-RN	ok
+1930	pacote: América-RN | vice ABC	ok
+1931	pacote: América-RN | vice ABC	ok
+1932	pacote: ABC | vice Sport Club Natal	ok
+1933	pacote: ABC | vice América-RN	ok
+1934	pacote: ABC | vice América-RN	ok
+1935	pacote: ABC | vice América-RN	ok
+1936	pacote: ABC | vice Sport Club Natal	ok
+1937	pacote: ABC | vice América-RN	bola vice "Santa Cruz" ; cdf vice "Santa Cruz"
+1938	pacote: ABC | vice América-RN	ok
+1939	pacote: ABC | vice América-RN	ok
+1940	pacote: ABC | vice América-RN	ok
+1941	pacote: ABC | vice Santa Cruz Esporte e Cultura	ok
+1943	pacote: Santa Cruz Esporte e Cultura | vice América-RN	ok
+1944	pacote: ABC | vice América-RN	bola vice "Santa Cruz" ; cdf vice "Santa Cruz (Natal)"
+1945	pacote: ABC | vice América-RN	bola vice "Santa Cruz" ; cdf vice "Santa Cruz"
+1946	pacote: América-RN | vice ABC	ok
+1947	pacote: ABC | vice Santa Cruz Esporte e Cultura	ok
+1948	pacote: América-RN | vice ABC	ok
+1949	pacote: América-RN | vice ABC	ok
+1950	pacote: ABC | vice Santa Cruz Esporte e Cultura	ok
+1951	pacote: América-RN | vice ABC	ok
+1952	pacote: América-RN | vice Santa Cruz Esporte e Cultura	ok
+1953	pacote: ABC | vice América-RN	ok
+1954	pacote: ABC | vice América-RN	ok
+1955	pacote: ABC | vice América-RN	ok
+1956	pacote: América-RN | vice ABC	bola vice "Riachuelo" ; cdf vice "Riachuelo"
+1957	pacote: América-RN | vice ABC	ok
+1958	pacote: ABC | vice América-RN	ok
+1959	pacote: ABC | vice América-RN	ok
+1960	pacote: ABC | vice Alecrim	ok
+1961	pacote: ABC | vice Atlético Potiguar	bola vice "Atlético" ; cdf vice "Atlético" ; wiki_en vice "Atlético"
+1962	pacote: ABC | vice Globo SC	ok
+1963	pacote: Alecrim | vice ABC	ok
+1964	pacote: Alecrim | vice ABC	ok
+1965	pacote: ABC | vice Alecrim	ok
+1966	pacote: ABC | vice Alecrim	ok
+1967	pacote: América-RN | vice Riachuelo-RN	ok
+1968	pacote: Alecrim | vice ABC	ok
+1969	pacote: América-RN | vice ABC	ok
+1970	pacote: ABC | vice América-RN	ok
+1971	pacote: ABC | vice América-RN	ok
+1972	pacote: ABC | vice Alecrim	bola vice "América" ; cdf vice "América"
+1973	pacote: ABC | vice América-RN	ok
+1974	pacote: América-RN | vice ABC	ok
+1975	pacote: América-RN | vice ABC	ok
+1976	pacote: ABC | vice América-RN	ok
+1977	pacote: América-RN | vice ABC	ok
+1978	pacote: ABC | vice América-RN	ok
+1979	pacote: América-RN | vice ABC	ok
+1980	pacote: América-RN | vice ABC	ok
+1981	pacote: América-RN | vice ABC	wiki_en vice "Baraúnas"
+1982	pacote: América-RN | vice Alecrim	ok
+1983	pacote: ABC | vice América-RN	ok
+1984	pacote: ABC | vice América-RN	ok
+1985	pacote: Alecrim | vice América-RN	ok
+1986	pacote: Alecrim | vice ABC	ok
+1987	pacote: América-RN | vice Baraúnas	ok
+1988	pacote: América-RN | vice ABC	ok
+1989	pacote: América-RN | vice ABC	ok
+1990	pacote: ABC | vice América-RN	ok
+1991	pacote: América-RN | vice ABC	ok
+1992	pacote: América-RN | vice ABC	ok
+1993	pacote: ABC | vice América-RN	ok
+1994	pacote: ABC | vice América-RN	ok
+1995	pacote: ABC | vice Desportiva Vale do Açu	ok
+1996	pacote: América-RN | vice ABC	ok
+1997	pacote: ABC | vice América-RN	wiki_en vice "Potiguar de Mossoró"
+1998	pacote: ABC | vice Baraúnas	bola vice "América" ; cdf vice "América" ; wiki_en vice "América"
+1999	pacote: ABC | vice América-RN	ok
+2000	pacote: ABC | vice América-RN	bola vice "São Gonçalo" ; cdf vice "São Gonçalo" ; wiki_en vice "São Gonçalo"
+2001	pacote: Coríntians-RN | vice América-RN	ok
+2002	pacote: América-RN | vice ABC	bola vice "AC Corinthians (Caicó)" ; cdf vice "AC Corinthians (Caicó)" ; wiki_en vice "Corintians"
+2003	pacote: América-RN | vice São Gonçalo-RN	ok
+2004	pacote: Potiguar | vice América-RN	ok
+2005	pacote: ABC | vice América-RN	ok
+2006	pacote: Baraúnas | vice Potiguar	ok
+2007	pacote: ABC | vice América-RN	ok
+2008	pacote: ABC | vice Potiguar	ok
+2009	pacote: ASSU | vice Potyguar Seridoense	cdf campeão "A.S.S.U. (Açu)"
+2010	pacote: ABC | vice Coríntians-RN	ok
+2011	pacote: ABC | vice Santa Cruz-RN	ok
+2012	pacote: América-RN | vice ABC	wiki_en campeão "América e Potiguar de Mossoró" ; wiki_en vice "ABC e 2013 e América"
+2013	pacote: Potiguar | vice América-RN	ok
+2014	pacote: América-RN | vice Globo FC	ok
+2015	pacote: América-RN | vice ABC	ok
+2016	pacote: ABC | vice América-RN	ok
+2017	pacote: ABC | vice Globo FC	ok
+2018	pacote: ABC | vice América-RN	ok
+2019	pacote: América-RN | vice ABC	ok
+2020	pacote: ABC | vice América-RN	ok
+2021	pacote: Globo FC | vice ABC	wiki_en vice "ABC e Santa Cruz"
+2022	pacote: ABC | vice América-RN	ok
+2023	pacote: América-RN | vice ABC	ok
+2024	pacote: América-RN | vice Santa Cruz de Natal	ok
+2025	pacote: América-RN | vice ABC	ok
+2026	pacote: América-RN | vice ABC	ok
+campeão: 302/317 comparações batem; vice: 278/311

@@ -1,0 +1,10199 @@
+{
+"2002": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2002.htm",
+"jogos": [
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "17/04/2002",
+"mandante": "São Gonçalo",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "21/04/2002",
+"mandante": "Coríntians",
+"placar": "2x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "02/06/2002",
+"mandante": "ABC",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "02/06/2002",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "05/06/2002",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "05/06/2002",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "CORÍNTIANS",
+"data": "09/06/2002",
+"mandante": "CORÍNTIANS",
+"placar": "4x4",
+"visitante": "AMÉRICA",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "12/06/2002",
+"mandante": "AMÉRICA",
+"placar": "1x1",
+"visitante": "CORÍNTIANS",
+"nota": ""
+}
+]
+},
+"2003": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2003.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/01/2003",
+"mandante": "Potiguar-P",
+"placar": "2x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/01/2003",
+"mandante": "ASSU",
+"placar": "2x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/01/2003",
+"mandante": "Pauferrense",
+"placar": "1x0",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/01/2003",
+"mandante": "Potyguar-CN",
+"placar": "0x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2003",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2003",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2003",
+"mandante": "Coríntians",
+"placar": "0x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2003",
+"mandante": "Potengi",
+"placar": "0x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/01/2003",
+"mandante": "ABC",
+"placar": "2x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/01/2003",
+"mandante": "Potiguar-P",
+"placar": "0x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/01/2003",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/01/2003",
+"mandante": "São Gonçalo",
+"placar": "2x0",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2003",
+"mandante": "América",
+"placar": "3x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2003",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2003",
+"mandante": "Pauferrense",
+"placar": "1x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2003",
+"mandante": "Potengi",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/02/2003",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/02/2003",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/02/2003",
+"mandante": "Coríntians",
+"placar": "5x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/02/2003",
+"mandante": "São Gonçalo",
+"placar": "2x3",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "09/02/2003",
+"mandante": "América",
+"placar": "4x5",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "09/02/2003",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/02/2003",
+"mandante": "Coríntians",
+"placar": "2x3",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/02/2003",
+"mandante": "Alecrim",
+"placar": "2x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/02/2003",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/02/2003",
+"mandante": "Coríntians",
+"placar": "4x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/02/2003",
+"mandante": "Potengi",
+"placar": "2x2",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/02/2003",
+"mandante": "Potiguar-P",
+"placar": "0x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/02/2003",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/02/2003",
+"mandante": "São Gonçalo",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/02/2003",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/02/2003",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/02/2003",
+"mandante": "ASSU",
+"placar": "4x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/02/2003",
+"mandante": "Potengi",
+"placar": "2x3",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/02/2003",
+"mandante": "Pauferrense",
+"placar": "3x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2003",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2003",
+"mandante": "Alecrim",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2003",
+"mandante": "Coríntians",
+"placar": "4x1",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2003",
+"mandante": "São Gonçalo",
+"placar": "3x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/03/2003",
+"mandante": "Potiguar-P",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/03/2003",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/03/2003",
+"mandante": "Pauferrense",
+"placar": "2x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/03/2003",
+"mandante": "Potyguar-CN",
+"placar": "2x3",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2003",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2003",
+"mandante": "São Gonçalo",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "20/03/2003",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "26/03/2003",
+"mandante": "SÃO GONÇALO",
+"placar": "0x1",
+"visitante": "AMÉRICA",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "30/03/2003",
+"mandante": "AMÉRICA",
+"placar": "3x2",
+"visitante": "SÃO GONÇALO",
+"nota": ""
+}
+]
+},
+"2004": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2004.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2004",
+"mandante": "Alecrim",
+"placar": "1x5",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2004",
+"mandante": "ABC",
+"placar": "5x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2004",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2004",
+"mandante": "Baraúnas",
+"placar": "3x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2004",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "Piranhas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2004",
+"mandante": "Pauferrense",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2004",
+"mandante": "Potiguar-P",
+"placar": "3x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2004",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2004",
+"mandante": "Caicó",
+"placar": "1x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2004",
+"mandante": "Piranhas",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2004",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2004",
+"mandante": "São Gonçalo",
+"placar": "3x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2004",
+"mandante": "Potyguar-CN",
+"placar": "1x0",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2004",
+"mandante": "Baraúnas",
+"placar": "3x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2004",
+"mandante": "Caicó",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2004",
+"mandante": "ASSU",
+"placar": "3x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2004",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2004",
+"mandante": "Caicó",
+"placar": "2x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2004",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Piranhas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2004",
+"mandante": "Potiguar-P",
+"placar": "1x3",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2004",
+"mandante": "Pauferrense",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2004",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/02/2004",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2004",
+"mandante": "Potengi",
+"placar": "1x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2004",
+"mandante": "Potiguar-P",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2004",
+"mandante": "Potiguar-M",
+"placar": "0x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2004",
+"mandante": "Coríntians",
+"placar": "3x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2004",
+"mandante": "Piranhas",
+"placar": "1x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2004",
+"mandante": "Potengi",
+"placar": "2x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2004",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2004",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2004",
+"mandante": "Pauferrense",
+"placar": "0x5",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2004",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2004",
+"mandante": "Piranhas",
+"placar": "1x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2004",
+"mandante": "São Gonçalo",
+"placar": "0x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2004",
+"mandante": "Potengi",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/02/2004",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2004",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2004",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2004",
+"mandante": "Potiguar-M",
+"placar": "2x2",
+"visitante": "Piranhas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2004",
+"mandante": "Coríntians",
+"placar": "2x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2004",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2004",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2004",
+"mandante": "São Gonçalo",
+"placar": "6x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2004",
+"mandante": "Potiguar-P",
+"placar": "4x4",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2004",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2004",
+"mandante": "ASSU",
+"placar": "4x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2004",
+"mandante": "Piranhas",
+"placar": "2x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/03/2004",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/03/2004",
+"mandante": "Alecrim",
+"placar": "1x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/03/2004",
+"mandante": "Baraúnas",
+"placar": "2x0",
+"visitante": "Piranhas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/03/2004",
+"mandante": "Pauferrense",
+"placar": "0x2",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/03/2004",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/03/2004",
+"mandante": "Potengi",
+"placar": "1x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/03/2004",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/03/2004",
+"mandante": "Potiguar-P",
+"placar": "1x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/03/2004",
+"mandante": "Potiguar-M",
+"placar": "5x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/03/2004",
+"mandante": "Coríntians",
+"placar": "0x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/03/2004",
+"mandante": "Pauferrense",
+"placar": "3x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/03/2004",
+"mandante": "Potengi",
+"placar": "1x3",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/03/2004",
+"mandante": "Alecrim",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/03/2004",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/03/2004",
+"mandante": "Coríntians",
+"placar": "6x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/03/2004",
+"mandante": "Piranhas",
+"placar": "1x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2004",
+"mandante": "São Gonçalo",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2004",
+"mandante": "América",
+"placar": "8x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2004",
+"mandante": "São Gonçalo",
+"placar": "2x0",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2004",
+"mandante": "Potyguar-CN",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2004",
+"mandante": "Pauferrense",
+"placar": "4x3",
+"visitante": "Piranhas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2004",
+"mandante": "Caicó",
+"placar": "2x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2004",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2004",
+"mandante": "Alecrim",
+"placar": "3x1",
+"visitante": "Potengi",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2004",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2004",
+"mandante": "Potyguar-CN",
+"placar": "2x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2004",
+"mandante": "Potiguar-M",
+"placar": "3x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2004",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2004",
+"mandante": "Caicó",
+"placar": "1x2",
+"visitante": "Piranhas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/03/2004",
+"mandante": "Potyguar-CN",
+"placar": "1x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2004",
+"mandante": "Potengi",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2004",
+"mandante": "ABC",
+"placar": "2x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2004",
+"mandante": "Potiguar-P",
+"placar": "0x3",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2004",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2004",
+"mandante": "Caicó",
+"placar": "3x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2004",
+"mandante": "Piranhas",
+"placar": "0x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "24/03/2004",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "24/03/2004",
+"mandante": "São Gonçalo",
+"placar": "3x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "24/03/2004",
+"mandante": "Caicó",
+"placar": "2x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "24/03/2004",
+"mandante": "ASSU",
+"placar": "3x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "28/03/2004",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "28/03/2004",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "28/03/2004",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "28/03/2004",
+"mandante": "Coríntians",
+"placar": "5x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "01/04/2004",
+"mandante": "Coríntians",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "01/04/2004",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "04/04/2004",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "04/04/2004",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "13/04/2004",
+"mandante": "POTIGUAR-M",
+"placar": "4x0",
+"visitante": "AMÉRICA",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "17/04/2004",
+"mandante": "AMÉRICA",
+"placar": "1x0",
+"visitante": "POTIGUAR-M",
+"nota": ""
+}
+]
+},
+"2005": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2005.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2005",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2005",
+"mandante": "Potyguar-CN",
+"placar": "2x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2005",
+"mandante": "Potiguar-P",
+"placar": "2x4",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2005",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2005",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2005",
+"mandante": "Pauferrense",
+"placar": "2x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2005",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2005",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2005",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2005",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2005",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2005",
+"mandante": "Baraúnas",
+"placar": "5x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2005",
+"mandante": "ABC",
+"placar": "2x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2005",
+"mandante": "Potyguar-CN",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2005",
+"mandante": "Potiguar-P",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2005",
+"mandante": "Potiguar-M",
+"placar": "4x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2005",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2005",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2005",
+"mandante": "São Gonçalo",
+"placar": "4x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2005",
+"mandante": "América",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2005",
+"mandante": "Potiguar-P",
+"placar": "1x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2005",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2005",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2005",
+"mandante": "Pauferrense",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2005",
+"mandante": "São Gonçalo",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2005",
+"mandante": "Potyguar-CN",
+"placar": "1x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2005",
+"mandante": "ABC",
+"placar": "6x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2005",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2005",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2005",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/03/2005",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2005",
+"mandante": "São Gonçalo",
+"placar": "1x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2005",
+"mandante": "América",
+"placar": "7x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2005",
+"mandante": "Baraúnas",
+"placar": "1x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2005",
+"mandante": "Coríntians",
+"placar": "5x1",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2005",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/03/2005",
+"mandante": "Potiguar-P",
+"placar": "2x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/03/2005",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/03/2005",
+"mandante": "Pauferrense",
+"placar": "0x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2005",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2005",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/04/2005",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2005",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2005",
+"mandante": "São Gonçalo",
+"placar": "0x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2005",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2005",
+"mandante": "Coríntians",
+"placar": "1x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2005",
+"mandante": "Pauferrense",
+"placar": "2x6",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2005",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2005",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2005",
+"mandante": "Potyguar-CN",
+"placar": "2x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2005",
+"mandante": "Potiguar-M",
+"placar": "1x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2005",
+"mandante": "ASSU",
+"placar": "5x0",
+"visitante": "Pauferrense",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2005",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/04/2005",
+"mandante": "Potyguar-CN",
+"placar": "0x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2005",
+"mandante": "Alecrim",
+"placar": "3x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2005",
+"mandante": "América",
+"placar": "0x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2005",
+"mandante": "Potiguar-P",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2005",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2005",
+"mandante": "ASSU",
+"placar": "2x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2005",
+"mandante": "Pauferrense",
+"placar": "0x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "24/04/2005",
+"mandante": "Potiguar-P",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "24/04/2005",
+"mandante": "São Gonçalo",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "24/04/2005",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "25/04/2005",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "30/04/2005",
+"mandante": "ABC",
+"placar": "4x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/05/2005",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/05/2005",
+"mandante": "ASSU",
+"placar": "4x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/05/2005",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "08/05/2005",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "08/05/2005",
+"mandante": "América",
+"placar": "0x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "15/05/2005",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "15/05/2005",
+"mandante": "ASSU",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "22/05/2005",
+"mandante": "América",
+"placar": "0x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "29/05/2005",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+}
+]
+},
+"2006": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2006.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2006",
+"mandante": "São Gonçalo",
+"placar": "2x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2006",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2006",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2006",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2006",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2006",
+"mandante": "Baraúnas",
+"placar": "6x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2006",
+"mandante": "Potiguar-P",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2006",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2006",
+"mandante": "Potyguar-CN",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2006",
+"mandante": "Coríntians",
+"placar": "2x3",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2006",
+"mandante": "Macau",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2006",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2006",
+"mandante": "Potiguar-P",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2006",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2006",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2006",
+"mandante": "Potyguar-CN",
+"placar": "1x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2006",
+"mandante": "ASSU",
+"placar": "1x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2006",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2006",
+"mandante": "Potiguar-P",
+"placar": "2x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2006",
+"mandante": "Santa Cruz",
+"placar": "0x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2006",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2006",
+"mandante": "Macau",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2006",
+"mandante": "ASSU",
+"placar": "3x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/02/2006",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2006",
+"mandante": "São Gonçalo",
+"placar": "3x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2006",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2006",
+"mandante": "Santa Cruz",
+"placar": "3x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2006",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2006",
+"mandante": "ASSU",
+"placar": "2x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2006",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2006",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2006",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2006",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2006",
+"mandante": "Baraúnas",
+"placar": "3x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2006",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2006",
+"mandante": "Macau",
+"placar": "3x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2006",
+"mandante": "Potiguar-P",
+"placar": "3x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2006",
+"mandante": "América",
+"placar": "0x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2006",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2006",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2006",
+"mandante": "Baraúnas",
+"placar": "2x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/02/2006",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/02/2006",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/02/2006",
+"mandante": "Macau",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/02/2006",
+"mandante": "São Gonçalo",
+"placar": "1x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/02/2006",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/03/2006",
+"mandante": "Potiguar-M",
+"placar": "4x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/03/2006",
+"mandante": "ABC",
+"placar": "5x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2006",
+"mandante": "São Gonçalo",
+"placar": "2x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2006",
+"mandante": "Santa Cruz",
+"placar": "0x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2006",
+"mandante": "Potyguar-CN",
+"placar": "0x4",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2006",
+"mandante": "Macau",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2006",
+"mandante": "ASSU",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2006",
+"mandante": "Potiguar-M",
+"placar": "2x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/03/2006",
+"mandante": "Potiguar-P",
+"placar": "1x2",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/03/2006",
+"mandante": "Baraúnas",
+"placar": "3x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/03/2006",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/03/2006",
+"mandante": "Potyguar-CN",
+"placar": "1x4",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/03/2006",
+"mandante": "ASSU",
+"placar": "2x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/03/2006",
+"mandante": "ABC",
+"placar": "1x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2006",
+"mandante": "São Gonçalo",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2006",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2006",
+"mandante": "ABC",
+"placar": "1x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2006",
+"mandante": "Santa Cruz",
+"placar": "3x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2006",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/03/2006",
+"mandante": "Potiguar-M",
+"placar": "4x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "15/03/2006",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "15/03/2006",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "15/03/2006",
+"mandante": "Santa Cruz",
+"placar": "3x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "15/03/2006",
+"mandante": "ABC",
+"placar": "2x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "18/03/2006",
+"mandante": "América",
+"placar": "0x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "18/03/2006",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "19/03/2006",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "19/03/2006",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "19/03/2006",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "07/06/2006",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "30/03/2006",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "11/06/2006",
+"mandante": "Potiguar-M",
+"placar": "8x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "14/06/2006",
+"mandante": "POTIGUAR-M",
+"placar": "0x0",
+"visitante": "BARAÚNAS",
+"nota": ""
+},
+{
+"fase": "BARAÚNAS",
+"data": "17/06/2006",
+"mandante": "BARAÚNAS",
+"placar": "0x0",
+"visitante": "POTIGUAR-M",
+"nota": ""
+}
+]
+},
+"2007": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2007.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/01/2007",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/01/2007",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/01/2007",
+"mandante": "Potiguar-P",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/01/2007",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/01/2007",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2007",
+"mandante": "São Gonçalo",
+"placar": "2x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2007",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2007",
+"mandante": "ASSU",
+"placar": "2x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2007",
+"mandante": "Coríntians",
+"placar": "2x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2007",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/01/2007",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2007",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2007",
+"mandante": "Santa Cruz",
+"placar": "2x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2007",
+"mandante": "Potiguar-P",
+"placar": "1x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2007",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2007",
+"mandante": "Potiguar-M",
+"placar": "3x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2007",
+"mandante": "Macau",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2007",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "São Gonçalo",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/02/2007",
+"mandante": "Macau",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/02/2007",
+"mandante": "Potiguar-P",
+"placar": "1x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/02/2007",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2007",
+"mandante": "São Gonçalo",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2007",
+"mandante": "Coríntians",
+"placar": "0x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2007",
+"mandante": "ABC",
+"placar": "3x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2007",
+"mandante": "Guamaré",
+"placar": "2x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/02/2007",
+"mandante": "Macau",
+"placar": "0x1",
+"visitante": "Guamaré",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/02/2007",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/02/2007",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/02/2007",
+"mandante": "Macau",
+"placar": "4x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/02/2007",
+"mandante": "Guamaré",
+"placar": "2x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/02/2007",
+"mandante": "Santa Cruz",
+"placar": "0x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/02/2007",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/02/2007",
+"mandante": "Guamaré",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/03/2007",
+"mandante": "São Gonçalo",
+"placar": "1x4",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/03/2007",
+"mandante": "Potiguar-P",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/03/2007",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/03/2007",
+"mandante": "Baraúnas",
+"placar": "2x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/03/2007",
+"mandante": "ABC",
+"placar": "3x2",
+"visitante": "Guamaré",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2007",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/03/2007",
+"mandante": "Baraúnas",
+"placar": "4x1",
+"visitante": "Guamaré",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2007",
+"mandante": "Alecrim",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2007",
+"mandante": "Macau",
+"placar": "2x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2007",
+"mandante": "ASSU",
+"placar": "2x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/03/2007",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Guamaré",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/03/2007",
+"mandante": "Coríntians",
+"placar": "0x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/03/2007",
+"mandante": "Potiguar-M",
+"placar": "4x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/03/2007",
+"mandante": "Guamaré",
+"placar": "1x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2007",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2007",
+"mandante": "Guamaré",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/03/2007",
+"mandante": "São Gonçalo",
+"placar": "0x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/03/2007",
+"mandante": "ABC",
+"placar": "0x5",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/03/2007",
+"mandante": "Potiguar-P",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/03/2007",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/03/2007",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Guamaré",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2007",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Guamaré",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2007",
+"mandante": "Potiguar-M",
+"placar": "3x3",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/03/2007",
+"mandante": "Alecrim",
+"placar": "4x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/03/2007",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/03/2007",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/03/2007",
+"mandante": "Baraúnas",
+"placar": "3x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "28/03/2007",
+"mandante": "Potiguar-P",
+"placar": "1x5",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "28/03/2007",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "28/03/2007",
+"mandante": "Potiguar-M",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "28/03/2007",
+"mandante": "Macau",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/04/2007",
+"mandante": "América",
+"placar": "3x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/04/2007",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/04/2007",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "QUARTAS DE FINAL",
+"data": "01/04/2007",
+"mandante": "Baraúnas",
+"placar": "2x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "08/04/2007",
+"mandante": "Baraúnas",
+"placar": "1x4",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "09/04/2007",
+"mandante": "Potiguar-M",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "09/04/2007",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "09/04/2007",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "22/04/2007",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "AMÉRICA",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "29/04/2007",
+"mandante": "AMÉRICA",
+"placar": "2x5",
+"visitante": "ABC",
+"nota": ""
+}
+]
+},
+"2008": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2008.htm",
+"jogos": [
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Potiguar-M",
+"placar": "4x3",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "São Gonçalo",
+"placar": "2x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "ASSU",
+"placar": "3x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Potiguar-P",
+"placar": "2x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "ABC",
+"placar": "4x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Coríntians",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "Macau",
+"placar": "0x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "12/01/2008",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "20/01/2008",
+"mandante": "Alecrim",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "20/01/2008",
+"mandante": "Santa Cruz",
+"placar": "3x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "20/01/2008",
+"mandante": "São Gonçalo",
+"placar": "2x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "20/01/2008",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "20/01/2008",
+"mandante": "Baraúnas",
+"placar": "3x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "23/01/2008",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "23/01/2008",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "23/01/2008",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "24/01/2008",
+"mandante": "Macau",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "24/01/2008",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "24/01/2008",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "27/01/2008",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "27/01/2008",
+"mandante": "Potiguar-P",
+"placar": "0x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "27/01/2008",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "27/01/2008",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "28/01/2008",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SÃO GONÇALO",
+"data": "28/01/2008",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "31/01/2008",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "31/01/2008",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "07/02/2008",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "07/02/2008",
+"mandante": "ASSU",
+"placar": "3x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "15/02/2008",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "17/02/2008",
+"mandante": "Santa Cruz",
+"placar": "3x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "20/02/2008",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "20/02/2008",
+"mandante": "São Gonçalo",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "20/02/2008",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "21/02/2008",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "21/02/2008",
+"mandante": "Potiguar-P",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "23/02/2008",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "23/02/2008",
+"mandante": "Macau",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "23/02/2008",
+"mandante": "Baraúnas",
+"placar": "0x4",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "24/02/2008",
+"mandante": "Alecrim",
+"placar": "2x2",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "24/02/2008",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "25/02/2008",
+"mandante": "ASSU",
+"placar": "3x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "01/03/2008",
+"mandante": "São Gonçalo",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "02/03/2008",
+"mandante": "Potiguar-M",
+"placar": "2x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "02/03/2008",
+"mandante": "Potiguar-P",
+"placar": "0x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "02/03/2008",
+"mandante": "ABC",
+"placar": "0x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "02/03/2008",
+"mandante": "Santa Cruz",
+"placar": "2x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "25/02/2008",
+"mandante": "Potyguar-CN",
+"placar": "3x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "08/03/2008",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "08/03/2008",
+"mandante": "Macau",
+"placar": "2x2",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "09/03/2008",
+"mandante": "América",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "09/03/2008",
+"mandante": "ASSU",
+"placar": "2x4",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "09/03/2008",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "09/03/2008",
+"mandante": "Baraúnas",
+"placar": "2x3",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/03/2008",
+"mandante": "Potiguar-P",
+"placar": "2x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/03/2008",
+"mandante": "Potyguar-CN",
+"placar": "3x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/03/2008",
+"mandante": "ABC",
+"placar": "2x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/03/2008",
+"mandante": "São Gonçalo",
+"placar": "3x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/03/2008",
+"mandante": "Santa Cruz",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "13/03/2008",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "ASSU",
+"placar": "4x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "América",
+"placar": "1x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Potiguar-P",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "Macau",
+"placar": "2x0",
+"visitante": "São Gonçalo",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "Coríntians",
+"placar": "0x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "16/03/2008",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "23/03/2008",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "06/04/2008",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "29/03/2008",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "13/04/2008",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "17/04/2008",
+"mandante": "América",
+"placar": "0x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "21/04/2008",
+"mandante": "Potiguar-M",
+"placar": "2x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "24/04/2008",
+"mandante": "POTIGUAR-M",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "27/04/2008",
+"mandante": "ABC",
+"placar": "2x2",
+"visitante": "POTIGUAR-M",
+"nota": ""
+}
+]
+},
+"2009": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2009.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2009",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2009",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2009",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2009",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2009",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2009",
+"mandante": "Real",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2009",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2009",
+"mandante": "Potiguar-M",
+"placar": "3x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2009",
+"mandante": "Potyguar-CN",
+"placar": "2x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2009",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Real",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Potiguar-M",
+"placar": "4x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Potyguar-CN",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Macau",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Coríntians",
+"placar": "2x2",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/01/2009",
+"mandante": "América",
+"placar": "5x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Real",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "ASSU",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Macau",
+"placar": "2x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Potyguar-CN",
+"placar": "1x0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2009",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2009",
+"mandante": "Macau",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2009",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2009",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2009",
+"mandante": "América",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2009",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/02/2009",
+"mandante": "ASSU",
+"placar": "4x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2009",
+"mandante": "Alecrim",
+"placar": "2x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2009",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2009",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2009",
+"mandante": "ABC",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2009",
+"mandante": "Real",
+"placar": "0x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2009",
+"mandante": "Coríntians",
+"placar": "2x5",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2009",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2009",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2009",
+"mandante": "Potiguar-M",
+"placar": "1x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2009",
+"mandante": "Macau",
+"placar": "1x4",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2009",
+"mandante": "Potyguar-CN",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2009",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2009",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2009",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2009",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Macau",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2009",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2009",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2009",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Real",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2009",
+"mandante": "Potiguar-M",
+"placar": "2x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "26/02/2009",
+"mandante": "ASSU",
+"placar": "2x2",
+"visitante": "SANTA CRUZ",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2009",
+"mandante": "ABC",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2009",
+"mandante": "Santa Cruz",
+"placar": "0x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/02/2009",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2009",
+"mandante": "Baraúnas",
+"placar": "2x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2009",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2009",
+"mandante": "América",
+"placar": "1x4",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/03/2009",
+"mandante": "Baraúnas",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/03/2009",
+"mandante": "Santa Cruz",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/03/2009",
+"mandante": "Potyguar-CN",
+"placar": "3x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "22/03/2009",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "22/03/2009",
+"mandante": "Santa Cruz",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "22/03/2009",
+"mandante": "ASSU",
+"placar": "2x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2009",
+"mandante": "América",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2009",
+"mandante": "Potyguar-CN",
+"placar": "3x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2009",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2009",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2009",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2009",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/04/2009",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/04/2009",
+"mandante": "ASSU",
+"placar": "3x4",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/04/2009",
+"mandante": "América",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/04/2009",
+"mandante": "América",
+"placar": "1x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/04/2009",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/04/2009",
+"mandante": "Potyguar-CN",
+"placar": "3x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "12/04/2009",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "12/04/2009",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "12/04/2009",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/04/2009",
+"mandante": "ABC",
+"placar": "3x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/04/2009",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/04/2009",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "FINAL DO SEGUNDO TURNO",
+"data": "19/04/2009",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "POTYGUAR-CN",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "25/04/2009",
+"mandante": "ASSU",
+"placar": "4x1",
+"visitante": "POTYGUAR-CN",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "01/05/2009",
+"mandante": "POTYGUAR-CN",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+}
+]
+},
+"2010": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2010.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2010",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2010",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2010",
+"mandante": "ABC",
+"placar": "2x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2010",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/01/2010",
+"mandante": "Potyguar-CN",
+"placar": "0x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/01/2010",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/01/2010",
+"mandante": "Alecrim",
+"placar": "0x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/01/2010",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/01/2010",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/01/2010",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/01/2010",
+"mandante": "Centenário",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2010",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2010",
+"mandante": "Potiguar-M",
+"placar": "1x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2010",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/01/2010",
+"mandante": "Alecrim",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/02/2010",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/02/2010",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/02/2010",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/02/2010",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2010",
+"mandante": "Alecrim",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/02/2010",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/02/2010",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/02/2010",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/02/2010",
+"mandante": "Coríntians",
+"placar": "2x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/02/2010",
+"mandante": "Centenário",
+"placar": "1x4",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/02/2010",
+"mandante": "Coríntians",
+"placar": "3x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/02/2010",
+"mandante": "América",
+"placar": "5x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/02/2010",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2010",
+"mandante": "ASSU",
+"placar": "3x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2010",
+"mandante": "Santa Cruz",
+"placar": "4x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2010",
+"mandante": "ASSU",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2010",
+"mandante": "Potyguar-CN",
+"placar": "0x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2010",
+"mandante": "Centenário",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/02/2010",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2010",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2010",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2010",
+"mandante": "Potiguar-M",
+"placar": "3x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2010",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/02/2010",
+"mandante": "Centenário",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/02/2010",
+"mandante": "Baraúnas",
+"placar": "2x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2010",
+"mandante": "Santa Cruz",
+"placar": "2x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/02/2010",
+"mandante": "América",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/02/2010",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/02/2010",
+"mandante": "Potiguar-M",
+"placar": "0x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/02/2010",
+"mandante": "Potyguar-CN",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "28/02/2010",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "28/02/2010",
+"mandante": "Coríntians",
+"placar": "2x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/03/2010",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2010",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2010",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2010",
+"mandante": "Centenário",
+"placar": "4x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/03/2010",
+"mandante": "Coríntians",
+"placar": "3x7",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2010",
+"mandante": "Centenário",
+"placar": "4x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2010",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2010",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2010",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/03/2010",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2010",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2010",
+"mandante": "Potyguar-CN",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2010",
+"mandante": "Baraúnas",
+"placar": "0x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2010",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/03/2010",
+"mandante": "Coríntians",
+"placar": "3x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/03/2010",
+"mandante": "Santa Cruz",
+"placar": "3x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/03/2010",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/03/2010",
+"mandante": "Potiguar-M",
+"placar": "4x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/03/2010",
+"mandante": "ASSU",
+"placar": "3x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/03/2010",
+"mandante": "Centenário",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2010",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2010",
+"mandante": "Alecrim",
+"placar": "2x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2010",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2010",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2010",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2010",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2010",
+"mandante": "Alecrim",
+"placar": "1x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2010",
+"mandante": "Potyguar-CN",
+"placar": "0x5",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2010",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2010",
+"mandante": "Centenário",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2010",
+"mandante": "Alecrim",
+"placar": "3x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2010",
+"mandante": "Potiguar-M",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2010",
+"mandante": "Santa Cruz",
+"placar": "2x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2010",
+"mandante": "Coríntians",
+"placar": "2x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2010",
+"mandante": "América",
+"placar": "2x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/04/2010",
+"mandante": "ASSU",
+"placar": "0x2",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/04/2010",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/04/2010",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/04/2010",
+"mandante": "Baraúnas",
+"placar": "1x5",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/04/2010",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/04/2010",
+"mandante": "ABC",
+"placar": "5x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/04/2010",
+"mandante": "Baraúnas",
+"placar": "2x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/04/2010",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/04/2010",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/04/2010",
+"mandante": "Centenário",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "CORÍNTIANS",
+"data": "17/04/2010",
+"mandante": "CORÍNTIANS",
+"placar": "1x5",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "CORÍNTIANS",
+"data": "25/04/2010",
+"mandante": "ABC",
+"placar": "1x2",
+"visitante": "CORÍNTIANS",
+"nota": ""
+}
+]
+},
+"2011": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2011.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "ABC",
+"placar": "6x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Corintians",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Centenário",
+"placar": "0x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Palmeira",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Alecrim",
+"placar": "0x0",
+"visitante": "Corintians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Centenário",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Potiguar",
+"placar": "0x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "ASSU",
+"placar": "0x5",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Corintians",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Palmeira",
+"placar": "2x4",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Corintians",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Potiguar",
+"placar": "1x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/06/1915",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2011",
+"mandante": "América",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2011",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2011",
+"mandante": "Centenário",
+"placar": "0x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2011",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2011",
+"mandante": "Potiguar",
+"placar": "1x1",
+"visitante": "Corintians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2011",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2011",
+"mandante": "Corintians",
+"placar": "2x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2011",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/02/2011",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/02/2011",
+"mandante": "Palmeira",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "Palmeira",
+"placar": "0x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "Centenário",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Corintians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "Palmeira",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "ASSU",
+"placar": "2x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "Potiguar",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2011",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "Corintians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2011",
+"mandante": "ABC",
+"placar": "6x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2011",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2011",
+"mandante": "Corintians",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2011",
+"mandante": "Potiguar",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2011",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2011",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "16/03/2011",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "SANTA CRUZ",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "20/03/2011",
+"mandante": "SANTA CRUZ",
+"placar": "4x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2011",
+"mandante": "Palmeira",
+"placar": "2x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2011",
+"mandante": "Alecrim",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2011",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2011",
+"mandante": "Santa Cruz",
+"placar": "2x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2011",
+"mandante": "América",
+"placar": "2x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/03/2011",
+"mandante": "Centenário",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/03/2011",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/03/2011",
+"mandante": "ASSU",
+"placar": "3x3",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/03/2011",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/03/2011",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/03/2011",
+"mandante": "Palmeira",
+"placar": "3x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/03/2011",
+"mandante": "Baraúnas",
+"placar": "6x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2011",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2011",
+"mandante": "América",
+"placar": "5x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2011",
+"mandante": "Palmeira",
+"placar": "3x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2011",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2011",
+"mandante": "ASSU",
+"placar": "2x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2011",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2011",
+"mandante": "Coríntians",
+"placar": "3x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2011",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2011",
+"mandante": "ASSU",
+"placar": "3x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2011",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2011",
+"mandante": "Centenário",
+"placar": "0x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/04/2011",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/04/2011",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "Alecrim",
+"placar": "0x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "Centenário",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Centenário",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "Santa Cruz",
+"placar": "4x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2011",
+"mandante": "Coríntians",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/04/2011",
+"mandante": "Baraúnas",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/04/2011",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/04/2011",
+"mandante": "América",
+"placar": "5x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/04/2011",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/04/2011",
+"mandante": "Centenário",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/04/2011",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/04/2011",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/04/2011",
+"mandante": "Palmeira",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/04/2011",
+"mandante": "ASSU",
+"placar": "2x5",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/04/2011",
+"mandante": "ABC",
+"placar": "4x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/04/2011",
+"mandante": "Centenário",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/04/2011",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "01/05/2011",
+"mandante": "SANTA CRUZ",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "08/05/2011",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "SANTA CRUZ",
+"nota": ""
+}
+]
+},
+"2012": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2012.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/07/1915",
+"mandante": "América",
+"placar": "5x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/07/1915",
+"mandante": "Santa Cruz",
+"placar": "4x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/07/1915",
+"mandante": "Corintians",
+"placar": "2x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/07/1915",
+"mandante": "ASSU",
+"placar": "1x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/07/1915",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/01/2012",
+"mandante": "Palmeira",
+"placar": "1x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/01/2012",
+"mandante": "Potiguar",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/01/2012",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/01/2012",
+"mandante": "Caicó",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/01/2012",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2012",
+"mandante": "América",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2012",
+"mandante": "Alecrim",
+"placar": "1x6",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2012",
+"mandante": "Caicó",
+"placar": "1x3",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2012",
+"mandante": "Santa Cruz",
+"placar": "2x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/01/2012",
+"mandante": "Potiguar",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2012",
+"mandante": "Palmeira",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2012",
+"mandante": "Corintians",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2012",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/01/2012",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/01/2012",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "Palmeira",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "ASSU",
+"placar": "2x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "Caicó",
+"placar": "0x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "ABC",
+"placar": "4x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "Potiguar",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "Corintians",
+"placar": "0x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/01/2012",
+"mandante": "Alecrim",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/02/2012",
+"mandante": "Palmeira",
+"placar": "0x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "América",
+"placar": "4x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "Caicó",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "Corintians",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "Santa Cruz",
+"placar": "4x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/02/2012",
+"mandante": "América",
+"placar": "6x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2012",
+"mandante": "Coríntians",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2012",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2012",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2012",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2012",
+"mandante": "Potiguar",
+"placar": "3x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL DO PRIMEIRO TURNO",
+"data": "15/02/2012",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL DO PRIMEIRO TURNO",
+"data": "15/02/2012",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "23/02/2012",
+"mandante": "América",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "26/02/2012",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2012",
+"mandante": "Alecrim",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2012",
+"mandante": "Caicó",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2012",
+"mandante": "Palmeira",
+"placar": "0x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2012",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/02/2012",
+"mandante": "Potiguar",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/03/2012",
+"mandante": "Alecrim",
+"placar": "3x1",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/03/2012",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/03/2012",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/03/2012",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/03/2012",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/03/2012",
+"mandante": "Palmeira",
+"placar": "1x1",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2012",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2012",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2012",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/03/2012",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/03/2012",
+"mandante": "América",
+"placar": "3x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/03/2012",
+"mandante": "Caicó",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/03/2012",
+"mandante": "Potiguar",
+"placar": "1x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/03/2012",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/03/2012",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/03/2012",
+"mandante": "Alecrim",
+"placar": "0x3",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2012",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2012",
+"mandante": "Coríntians",
+"placar": "0x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2012",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/03/2012",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2012",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2012",
+"mandante": "Caicó",
+"placar": "0x4",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2012",
+"mandante": "Potiguar",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/03/2012",
+"mandante": "Santa Cruz",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/03/2012",
+"mandante": "Palmeira",
+"placar": "1x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/03/2012",
+"mandante": "América",
+"placar": "0x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/04/2012",
+"mandante": "Palmeira",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/04/2012",
+"mandante": "Caicó",
+"placar": "2x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/04/2012",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/04/2012",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2012",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2012",
+"mandante": "Palmeira",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2012",
+"mandante": "Caicó",
+"placar": "1x4",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2012",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/04/2012",
+"mandante": "Potiguar",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/04/2012",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/04/2012",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/04/2012",
+"mandante": "Coríntians",
+"placar": "0x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/04/2012",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Caicó",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/04/2012",
+"mandante": "Potiguar",
+"placar": "0x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL DO SEGUNDO TURNO",
+"data": "15/04/2012",
+"mandante": "ABC",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL DO SEGUNDO TURNO",
+"data": "15/04/2012",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "FINAL DO SEGUNDO TURNO",
+"data": "22/04/2012",
+"mandante": "América",
+"placar": "4x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "FINAL DO SEGUNDO TURNO",
+"data": "25/04/2012",
+"mandante": "Baraúnas",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "29/04/2012",
+"mandante": "AMÉRICA",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "06/05/2012",
+"mandante": "ABC",
+"placar": "0x2",
+"visitante": "AMÉRICA",
+"nota": ""
+}
+]
+},
+"2013": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2013.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/05/1950",
+"mandante": "Baraúnas",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/05/1950",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/05/1950",
+"mandante": "Potyguar-CN",
+"placar": "0x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/05/1950",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2013",
+"mandante": "Palmeira",
+"placar": "0x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2013",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2013",
+"mandante": "ASSU",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2013",
+"mandante": "Coríntians",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2013",
+"mandante": "Palmeira",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/01/2013",
+"mandante": "Potyguar-CN",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/01/2013",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/01/2013",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/01/2013",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/01/2013",
+"mandante": "Corintians",
+"placar": "2x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/01/2013",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/01/2013",
+"mandante": "Alecrim",
+"placar": "1x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/01/2013",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/01/2013",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/01/2013",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/01/2013",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2013",
+"mandante": "Corintians",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2013",
+"mandante": "Alecrim",
+"placar": "2x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2013",
+"mandante": "Baraúnas",
+"placar": "3x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2013",
+"mandante": "Potyguar-CN",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Palmeira",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Coríntians",
+"placar": "3x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Potiguar-M",
+"placar": "2x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Corintians",
+"placar": "0x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Potiguar-M",
+"placar": "5x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/02/2013",
+"mandante": "Palmeira",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/02/2013",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/02/2013",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/02/2013",
+"mandante": "Potyguar-CN",
+"placar": "3x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/02/2013",
+"mandante": "Santa Cruz",
+"placar": "0x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/02/2013",
+"mandante": "Palmeira",
+"placar": "0x3",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/02/2013",
+"mandante": "Santa Cruz",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/02/2013",
+"mandante": "Potiguar-M",
+"placar": "3x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/02/2013",
+"mandante": "Potyguar-CN",
+"placar": "0x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "17/02/2013",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "17/02/2013",
+"mandante": "Corintians",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "17/02/2013",
+"mandante": "Baraúnas",
+"placar": "5x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "17/02/2013",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/02/2013",
+"mandante": "Palmeira",
+"placar": "0x4",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/02/2013",
+"mandante": "Corintians",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/02/2013",
+"mandante": "Santa Cruz",
+"placar": "4x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/02/2013",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/02/2013",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/02/2013",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/02/2013",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/02/2013",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/02/2013",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/02/2013",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "Corintians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/02/2013",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/02/2013",
+"mandante": "Palmeira",
+"placar": "2x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2013",
+"mandante": "ASSU",
+"placar": "4x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2013",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2013",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2013",
+"mandante": "América",
+"placar": "1x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2013",
+"mandante": "Alecrim",
+"placar": "2x5",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2013",
+"mandante": "Corintians",
+"placar": "3x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2013",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2013",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2013",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2013",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2013",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2013",
+"mandante": "Corintians",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2013",
+"mandante": "Alecrim",
+"placar": "3x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2013",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2013",
+"mandante": "ABC",
+"placar": "6x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/03/2013",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2013",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2013",
+"mandante": "ASSU",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2013",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2013",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/03/2013",
+"mandante": "Alecrim",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/03/2013",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/03/2013",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/03/2013",
+"mandante": "Corintians",
+"placar": "4x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2013",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2013",
+"mandante": "Corintians",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2013",
+"mandante": "ABC",
+"placar": "5x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2013",
+"mandante": "Potiguar-M",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "27/03/2013",
+"mandante": "Coríntians",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "31/03/2013",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Corintians",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "ABC",
+"placar": "0x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Potiguar-M",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "Alecrim",
+"placar": "5x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/04/2013",
+"mandante": "ABC",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2013",
+"mandante": "América",
+"placar": "4x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2013",
+"mandante": "Corintians",
+"placar": "0x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2013",
+"mandante": "ASSU",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/04/2013",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/04/2013",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/04/2013",
+"mandante": "Corintians",
+"placar": "4x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/04/2013",
+"mandante": "Alecrim",
+"placar": "3x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/04/2013",
+"mandante": "Potiguar-M",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/04/2013",
+"mandante": "Potiguar-M",
+"placar": "4x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/04/2013",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/04/2013",
+"mandante": "Santa Cruz",
+"placar": "0x4",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/04/2013",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2013",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2013",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2013",
+"mandante": "ASSU",
+"placar": "0x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2013",
+"mandante": "Baraúnas",
+"placar": "3x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "05/05/2013",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "12/05/2013",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "15/05/2013",
+"mandante": "POTIGUAR-M",
+"placar": "2x2",
+"visitante": "AMÉRICA",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "19/05/2013",
+"mandante": "AMÉRICA",
+"placar": "1x1",
+"visitante": "POTIGUAR-M",
+"nota": ""
+}
+]
+},
+"2014": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2014.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Palmeira",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2014",
+"mandante": "Globo",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2014",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2014",
+"mandante": "Santa Cruz",
+"placar": "6x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/01/2014",
+"mandante": "Palmeira",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/01/2014",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/01/2014",
+"mandante": "Coríntians",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2014",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2014",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2014",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2014",
+"mandante": "ASSU",
+"placar": "0x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2014",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/01/2014",
+"mandante": "Globo",
+"placar": "2x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/01/2014",
+"mandante": "Palmeira",
+"placar": "2x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/01/2014",
+"mandante": "Baraúnas",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/01/2014",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/01/2014",
+"mandante": "Globo",
+"placar": "3x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/01/2014",
+"mandante": "Santa Cruz",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/01/2014",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/01/2014",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2014",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2014",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2014",
+"mandante": "ASSU",
+"placar": "2x3",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2014",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "02/02/2014",
+"mandante": "Globo",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "06/02/2014",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/02/2014",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/02/2014",
+"mandante": "Globo",
+"placar": "4x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/02/2014",
+"mandante": "Potiguar",
+"placar": "1x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/02/2014",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2014",
+"mandante": "Baraúnas",
+"placar": "3x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2014",
+"mandante": "Alecrim",
+"placar": "2x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/02/2014",
+"mandante": "Santa Cruz",
+"placar": "1x4",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/02/2014",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/02/2014",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/02/2014",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2014",
+"mandante": "ABC",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2014",
+"mandante": "Globo",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2014",
+"mandante": "Potiguar",
+"placar": "0x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/02/2014",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/02/2014",
+"mandante": "América",
+"placar": "3x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/02/2014",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/02/2014",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/02/2014",
+"mandante": "Potiguar",
+"placar": "0x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/02/2014",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/02/2014",
+"mandante": "Potiguar",
+"placar": "2x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/03/2014",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/03/2014",
+"mandante": "América",
+"placar": "3x2",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2014",
+"mandante": "ABC",
+"placar": "3x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/03/2014",
+"mandante": "Coríntians",
+"placar": "1x4",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/03/2014",
+"mandante": "América",
+"placar": "4x3",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/03/2014",
+"mandante": "Globo",
+"placar": "1x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/03/2014",
+"mandante": "Baraúnas",
+"placar": "1x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/03/2014",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/03/2014",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/03/2014",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/03/2014",
+"mandante": "América",
+"placar": "4x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/03/2014",
+"mandante": "Coríntians",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/03/2014",
+"mandante": "Globo",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/03/2014",
+"mandante": "Potiguar",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/03/2014",
+"mandante": "Santa Cruz",
+"placar": "1x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/03/2014",
+"mandante": "Globo",
+"placar": "2x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/03/2014",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2014",
+"mandante": "Alecrim",
+"placar": "2x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2014",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2014",
+"mandante": "Coríntians",
+"placar": "4x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/03/2014",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/03/2014",
+"mandante": "ABC",
+"placar": "4x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/03/2014",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/03/2014",
+"mandante": "Santa Cruz",
+"placar": "1x3",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/03/2014",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/03/2014",
+"mandante": "Baraúnas",
+"placar": "3x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/03/2014",
+"mandante": "Globo",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/03/2014",
+"mandante": "Coríntians",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/04/2014",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/04/2014",
+"mandante": "Globo",
+"placar": "0x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/04/2014",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/04/2014",
+"mandante": "Coríntians",
+"placar": "3x4",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/04/2014",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/04/2014",
+"mandante": "Alecrim",
+"placar": "3x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "12/04/2014",
+"mandante": "Potiguar",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/04/2014",
+"mandante": "Potiguar",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "16/04/2014",
+"mandante": "GLOBO",
+"placar": "1x2",
+"visitante": "AMÉRICA",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "30/04/2014",
+"mandante": "AMÉRICA",
+"placar": "0x0",
+"visitante": "GLOBO",
+"nota": ""
+}
+]
+},
+"2015": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2015.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Baraúnas",
+"placar": "0x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Palmeira",
+"placar": "1x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Força e Luz",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Potiguar",
+"placar": "3x2",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Coríntians",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Santa Cruz",
+"placar": "0x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/07/1915",
+"mandante": "Globo",
+"placar": "3x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/02/2015",
+"mandante": "ABC",
+"placar": "2x2",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/02/2015",
+"mandante": "Alecrim",
+"placar": "1x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/02/2015",
+"mandante": "Baraúnas",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/02/2015",
+"mandante": "Palmeira",
+"placar": "5x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/02/2015",
+"mandante": "Globo",
+"placar": "3x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/02/2015",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/02/2015",
+"mandante": "Força e Luz",
+"placar": "0x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/02/2015",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/02/2015",
+"mandante": "Potiguar",
+"placar": "2x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/02/2015",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/02/2015",
+"mandante": "América",
+"placar": "5x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/02/2015",
+"mandante": "Força e Luz",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/02/2015",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "Potiguar",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "Coríntians",
+"placar": "2x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "Potiguar",
+"placar": "1x2",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "Globo",
+"placar": "3x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "Coríntians",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/02/2015",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "07/03/2015",
+"mandante": "Baraúnas",
+"placar": "3x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/03/2015",
+"mandante": "Palmeira",
+"placar": "1x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/03/2015",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/03/2015",
+"mandante": "Globo",
+"placar": "1x2",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/03/2015",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/03/2015",
+"mandante": "Baraúnas",
+"placar": "0x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/03/2015",
+"mandante": "Força e Luz",
+"placar": "1x3",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/03/2015",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/03/2015",
+"mandante": "Coríntians",
+"placar": "0x4",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/03/2015",
+"mandante": "Globo",
+"placar": "4x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/03/2015",
+"mandante": "Palmeira",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/03/2015",
+"mandante": "Força e Luz",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/03/2015",
+"mandante": "ABC",
+"placar": "5x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/03/2015",
+"mandante": "Potiguar",
+"placar": "4x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/03/2015",
+"mandante": "Alecrim",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PLAYOFF DO REBAIXAMENTO",
+"data": "25/03/2015",
+"mandante": "Força e Luz",
+"placar": "1x0",
+"visitante": "Coríntians",
+"nota": ""
+},
+{
+"fase": "PLAYOFF DO REBAIXAMENTO",
+"data": "29/03/2015",
+"mandante": "Coríntians",
+"placar": "2x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "29/03/2015",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "29/03/2015",
+"mandante": "Globo",
+"placar": "2x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "29/03/2015",
+"mandante": "Santa Cruz",
+"placar": "2x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "04/04/2015",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "04/04/2015",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "04/04/2015",
+"mandante": "Palmeira",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "05/04/2015",
+"mandante": "Alecrim",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "08/04/2015",
+"mandante": "América",
+"placar": "4x1",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "08/04/2015",
+"mandante": "Palmeira",
+"placar": "0x4",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "08/04/2015",
+"mandante": "Potiguar",
+"placar": "3x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "08/04/2015",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "11/04/2015",
+"mandante": "ABC",
+"placar": "4x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "11/04/2015",
+"mandante": "Baraúnas",
+"placar": "3x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/04/2015",
+"mandante": "Globo",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/04/2015",
+"mandante": "Palmeira",
+"placar": "3x2",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "14/04/2015",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Baraúnas",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "15/04/2015",
+"mandante": "Santa Cruz",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "15/04/2015",
+"mandante": "Potiguar",
+"placar": "0x3",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "15/04/2015",
+"mandante": "Alecrim",
+"placar": "2x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "18/04/2015",
+"mandante": "Baraúnas",
+"placar": "2x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/04/2015",
+"mandante": "Alecrim",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/04/2015",
+"mandante": "Palmeira",
+"placar": "0x3",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/04/2015",
+"mandante": "América",
+"placar": "0x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/04/2015",
+"mandante": "Potiguar",
+"placar": "2x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "25/04/2015",
+"mandante": "Baraúnas",
+"placar": "1x2",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "25/04/2015",
+"mandante": "Globo",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "25/04/2015",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "25/04/2015",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "29/04/2015",
+"mandante": "AMÉRICA",
+"placar": "1x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "02/05/2015",
+"mandante": "ABC",
+"placar": "0x1",
+"visitante": "AMÉRICA",
+"nota": ""
+}
+]
+},
+"2021": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2021.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/02/2021",
+"mandante": "Potiguar",
+"placar": "0x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/02/2021",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/02/2021",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/02/2021",
+"mandante": "Palmeira",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/02/2021",
+"mandante": "Globo",
+"placar": "3x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/02/2021",
+"mandante": "ASSU",
+"placar": "4x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/02/2021",
+"mandante": "América",
+"placar": "2x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "04/03/2021",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "07/03/2021",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/03/2021",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "10/03/2021",
+"mandante": "Palmeira",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "10/03/2021",
+"mandante": "Potiguar",
+"placar": "0x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/03/2021",
+"mandante": "ASSU",
+"placar": "3x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/03/2021",
+"mandante": "Globo",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/03/2021",
+"mandante": "Força e Luz",
+"placar": "1x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/04/2021",
+"mandante": "Palmeira",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/04/2021",
+"mandante": "ASSU",
+"placar": "0x4",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "11/04/2021",
+"mandante": "Potiguar",
+"placar": "3x1",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "11/04/2021",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/04/2021",
+"mandante": "Globo",
+"placar": "5x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/04/2021",
+"mandante": "Potiguar",
+"placar": "2x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "18/04/2021",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/04/2021",
+"mandante": "ABC",
+"placar": "2x4",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/04/2021",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/04/2021",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/04/2021",
+"mandante": "ASSU",
+"placar": "0x6",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/04/2021",
+"mandante": "Força e Luz",
+"placar": "2x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "29/04/2021",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "02/05/2021",
+"mandante": "América",
+"placar": "0x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "04/05/2021",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "05/05/2021",
+"mandante": "Globo",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "05/05/2021",
+"mandante": "Força e Luz",
+"placar": "2x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "06/05/2021",
+"mandante": "ASSU",
+"placar": "1x2",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "08/05/2021",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "09/05/2021",
+"mandante": "Potiguar",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "09/05/2021",
+"mandante": "Força e Luz",
+"placar": "1x6",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "10/05/2021",
+"mandante": "Palmeira",
+"placar": "0x4",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/05/2021",
+"mandante": "ASSU",
+"placar": "0x4",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/05/2021",
+"mandante": "Força e Luz",
+"placar": "0x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "13/05/2021",
+"mandante": "Globo",
+"placar": "4x1",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "13/05/2021",
+"mandante": "ABC",
+"placar": "0x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "15/05/2021",
+"mandante": "Santa Cruz",
+"placar": "3x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "16/05/2021",
+"mandante": "Potiguar",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "16/05/2021",
+"mandante": "Palmeira",
+"placar": "0x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "16/05/2021",
+"mandante": "América",
+"placar": "3x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/05/2021",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/05/2021",
+"mandante": "Força e Luz",
+"placar": "3x4",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/05/2021",
+"mandante": "América",
+"placar": "0x0",
+"visitante": "Palmeira",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/05/2021",
+"mandante": "Santa Cruz",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "22/05/2021",
+"mandante": "Palmeira",
+"placar": "3x4",
+"visitante": "Potiguar",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/05/2021",
+"mandante": "Globo",
+"placar": "2x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/05/2021",
+"mandante": "ABC",
+"placar": "3x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "24/05/2021",
+"mandante": "Força e Luz",
+"placar": "0x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "27/05/2021",
+"mandante": "Potiguar",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "27/05/2021",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "27/05/2021",
+"mandante": "Palmeira",
+"placar": "0x2",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "28/05/2021",
+"mandante": "Globo",
+"placar": "2x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PALMEIRA",
+"data": "30/05/2021",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "16/06/2021",
+"mandante": "GLOBO",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "23/06/2021",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "GLOBO",
+"nota": ""
+}
+]
+},
+"2022": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2022.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/01/2022",
+"mandante": "Força e Luz",
+"placar": "2x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/01/2022",
+"mandante": "ABC",
+"placar": "4x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/01/2022",
+"mandante": "Potyguar-CN",
+"placar": "3x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/01/2022",
+"mandante": "Potiguar-M",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2022",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2022",
+"mandante": "Potiguar-M",
+"placar": "3x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2022",
+"mandante": "Globo",
+"placar": "2x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/01/2022",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2022",
+"mandante": "Santa Cruz",
+"placar": "3x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2022",
+"mandante": "Força e Luz",
+"placar": "1x4",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2022",
+"mandante": "América",
+"placar": "1x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "16/01/2022",
+"mandante": "Potiguar-M",
+"placar": "0x0",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2022",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2022",
+"mandante": "Potyguar-CN",
+"placar": "0x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/01/2022",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/01/2022",
+"mandante": "Santa Cruz",
+"placar": "2x2",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/01/2022",
+"mandante": "ABC",
+"placar": "1x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/01/2022",
+"mandante": "Potiguar-M",
+"placar": "0x2",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/01/2022",
+"mandante": "Globo",
+"placar": "3x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/01/2022",
+"mandante": "Força e Luz",
+"placar": "0x0",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/01/2022",
+"mandante": "Globo",
+"placar": "0x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/01/2022",
+"mandante": "Potiguar-M",
+"placar": "1x2",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2022",
+"mandante": "Santa Cruz",
+"placar": "1x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/01/2022",
+"mandante": "ASSU",
+"placar": "0x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "02/02/2022",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "02/02/2022",
+"mandante": "ASSU",
+"placar": "2x3",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "02/02/2022",
+"mandante": "Potyguar-CN",
+"placar": "0x0",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "02/02/2022",
+"mandante": "Força e Luz",
+"placar": "1x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "05/02/2022",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "06/02/2022",
+"mandante": "América",
+"placar": "3x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SANTA CRUZ",
+"data": "10/02/2022",
+"mandante": "ABC",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/02/2022",
+"mandante": "Santa Cruz",
+"placar": "2x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "13/02/2022",
+"mandante": "América",
+"placar": "2x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "13/02/2022",
+"mandante": "ASSU",
+"placar": "0x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "16/02/2022",
+"mandante": "Santa Cruz",
+"placar": "1x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "16/02/2022",
+"mandante": "ASSU",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "16/02/2022",
+"mandante": "Potyguar-CN",
+"placar": "0x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/02/2022",
+"mandante": "Potyguar-CN",
+"placar": "2x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "20/02/2022",
+"mandante": "ABC",
+"placar": "5x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "20/02/2022",
+"mandante": "ASSU",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/02/2022",
+"mandante": "Globo",
+"placar": "0x4",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/02/2022",
+"mandante": "Força e Luz",
+"placar": "0x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/02/2022",
+"mandante": "ASSU",
+"placar": "1x3",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "27/02/2022",
+"mandante": "Força e Luz",
+"placar": "1x3",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "02/03/2022",
+"mandante": "Força e Luz",
+"placar": "1x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "05/03/2022",
+"mandante": "Potyguar-CN",
+"placar": "1x1",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "06/03/2022",
+"mandante": "América",
+"placar": "3x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "09/03/2022",
+"mandante": "Globo",
+"placar": "2x3",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "13/03/2022",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "13/03/2022",
+"mandante": "Globo",
+"placar": "2x1",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "19/03/2022",
+"mandante": "Potyguar-CN",
+"placar": "2x2",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "20/03/2022",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/03/2022",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "23/03/2022",
+"mandante": "Santa Cruz",
+"placar": "2x2",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "27/03/2022",
+"mandante": "ASSU",
+"placar": "0x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "29/03/2022",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "Força e Luz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "30/03/2022",
+"mandante": "ABC",
+"placar": "7x0",
+"visitante": "ASSU",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "30/03/2022",
+"mandante": "Potiguar-M",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "30/03/2022",
+"mandante": "Globo",
+"placar": "0x0",
+"visitante": "Potyguar-CN",
+"nota": ""
+},
+{
+"fase": "FORÇA E LUZ",
+"data": "02/04/2022",
+"mandante": "ABC",
+"placar": "1x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "FORÇA E LUZ",
+"data": "03/04/2022",
+"mandante": "América",
+"placar": "4x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "06/04/2022",
+"mandante": "AMÉRICA",
+"placar": "0x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "10/04/2022",
+"mandante": "AMÉRICA",
+"placar": "2x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "13/04/2022",
+"mandante": "ABC",
+"placar": "4x2",
+"visitante": "AMÉRICA",
+"nota": ""
+}
+]
+},
+"2023": {
+"url": "https://www.bolanaarea.com/estaduais_rn_2023.htm",
+"jogos": [
+{
+"fase": "PLAYOFF DO REBAIXAMENTO",
+"data": "30/07/2023",
+"mandante": "Alecrim",
+"placar": "0x1",
+"visitante": "Globo",
+"nota": ""
+},
+{
+"fase": "PLAYOFF DO REBAIXAMENTO",
+"data": "06/08/2023",
+"mandante": "Globo",
+"placar": "2x2",
+"visitante": "Alecrim",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "25/02/2023",
+"mandante": "Potiguar-M",
+"placar": "2x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "26/02/2023",
+"mandante": "Santa Cruz",
+"placar": "0x3",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "11/03/2023",
+"mandante": "ABC",
+"placar": "3x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/03/2023",
+"mandante": "Potiguar-M",
+"placar": "0x2",
+"visitante": "América",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "24/03/2023",
+"mandante": "América",
+"placar": "4x0",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "27/03/2023",
+"mandante": "Santa Cruz",
+"placar": "3x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "30/03/2023",
+"mandante": "América",
+"placar": "1x1",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "02/04/2023",
+"mandante": "América",
+"placar": "1x2",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "05/04/2023",
+"mandante": "ABC",
+"placar": "2x0",
+"visitante": "Potiguar-M",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "09/04/2023",
+"mandante": "Santa Cruz",
+"placar": "0x1",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "SEGUNDA FASE",
+"data": "12/04/2023",
+"mandante": "Potiguar-M",
+"placar": "3x1",
+"visitante": "Santa Cruz",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "10/05/2023",
+"mandante": "AMÉRICA",
+"placar": "1x0",
+"visitante": "ABC",
+"nota": ""
+},
+{
+"fase": "AMÉRICA",
+"data": "17/05/2023",
+"mandante": "ABC",
+"placar": "0x0",
+"visitante": "AMÉRICA",
+"nota": ""
+}
+]
+}
+}

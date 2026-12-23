@@ -170,6 +170,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-143 a D-157 (seis ligas da noite):** recomendação em todas (D-150 é C; D-153 é B).
 - **D-158 a D-175 (Oceania, respondidas em 23/12):** recomendação em todas (D-159 B; D-164 B; títulos divididos com
   co-campeões pela D-07 na Chatham Cup 1952, Fiji 1997, Samoa Americana 2000 e Tonga 1971/72).
+- **D-176 a D-194 (Brasil, 13 estaduais, respondidas em 23/12):** recomendação em todas (D-178 B: Acre 1919-1946 não
+  oficiais; D-180 B e D-181 B no Potiguar; D-183 C no Paraibano).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -2675,6 +2677,312 @@ pergunta em quatro competições: a recomendação é aplicar a D-07 em todas. *
 - **Recomendação:** A. É coerente com a escolha do DJ Joren como clube e não mistura um time de patrocinador com a seleção
   do conselho. Não há 2ª fonte para 2025.
 - **Ids:** KIR1-006 (ver KIR1-011).
+
+## Decisões novas (23/12/2026, Brasil: 13 estaduais)
+
+1ªs revisões de 13 estaduais (RN, PB, MA, SE, DF, MS, RR, RO, PI, AC, ES, TO, AP; recado da coleta Brasil de 23/12). As
+perguntas de vice com 2ª fonte nova (D-184, D-186, D-194) são a mesma regra em três estados. **Todas respondidas em 23/12:
+recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-176 | Piauiense | Campeões das ligas de 1926 e 1928-1930 (e 1917, 1919 e 1922 em Parnaíba): qual lista seguir? | A: manter, com a divergência na observação das 10 edições (**respondida 23/12: recomendação**) |
+| D-177 | Piauiense | Vice de 1969: River ou sem vice? | A: vice River (**respondida 23/12: recomendação**) |
+| D-178 | Acreano | Os campeonatos de 1919-1946 (antes da federação) contam título? | B: 1919-1946 não oficiais (D-10), títulos desde 1947, como a federação (**respondida 23/12: recomendação**) |
+| D-179 | Acreano | Vice de 1951: Independência ou América? | A: Independência, com nota (**respondida 23/12: recomendação**) |
+| D-180 | Potiguar | Títulos de 1920, 1921 e 1926 (e 1924): um campeão ou título dividido? | B: 1920, 1921 e 1926 títulos divididos (D-07; ABC 57); 1924 como está (**respondida 23/12: recomendação**) |
+| D-181 | Potiguar | Vices de 1998 e 2000 (o ABC ganhou os dois turnos) | B: 1998 América-RN e 2000 São Gonçalo-RN, com nota (D-56c) (**respondida 23/12: recomendação**) |
+| D-182 | Potiguar | Santa Cruz de Natal (até 1966) e Força e Luz (1932-1941): clubes à parte? | A: separados (**respondida 23/12: recomendação**) |
+| D-183 | Paraibano | Vices em que as listas fora da coleta divergem (1936-1958, 1976, 1989, 2001) | C: manter 1936-1958; 1976 Desportiva Borborema, 1989 Nacional de Patos, 2001 Atlético-PB, com nota (**respondida 23/12: recomendação**) |
+| D-184 | Maranhense | Vice das edições sem jogos: o campeoesdofutebol.com.br conta como 2ª fonte? | A: campeoesdofutebol como 2ª fonte do vice, com nota (**respondida 23/12: recomendação**) |
+| D-185 | Maranhense | Sírio (campeão de 1930) e Syrio Brasileiro (1933-1935): o mesmo clube? | A: juntar Sírio e Syrio Brasileiro (**respondida 23/12: recomendação**) |
+| D-186 | Sergipano | Vice das edições sem acordo: o campeoesdofutebol.com.br conta como 2ª fonte? | A: campeoesdofutebol como 2ª fonte do vice, com nota (**respondida 23/12: recomendação**) |
+| D-187 | Brasiliense | O Dom Pedro (1996-2012) e o Real Brasília (2017-2026) são o mesmo clube? | A: um clube só (troca de nome, D-29 a item 3) (**respondida 23/12: recomendação**) |
+| D-188 | Sul-Mato-Grossense | Vice de 1986: Comercial (Wikipédia) ou Corumbaense (Bola n@ Área e Campeões do Futebol)? | A: Comercial, com nota (**respondida 23/12: recomendação**) |
+| D-189 | Rondoniense | Vice de 1996: Cruzeiro (página da RSSSF e Wikipédia) ou Ariquemes (Futebol Nacional, Bola n@ Área e CdF)? | A: Cruzeiro, com nota (**respondida 23/12: recomendação**) |
+| D-190 | Capixaba | O "Santos" de 1942 é o Santos de Aribiri? | A: juntar ao Santos de Aribiri, com nota (**respondida 23/12: recomendação**) |
+| D-191 | Capixaba | Os "Comercial" de 1991 e de 2000: Alegre ou Muqui? | A: manter a RSSSF (**respondida 23/12: recomendação**) |
+| D-192 | Tocantinense | Série C de 1995: o Intercap passa para o cadastro do Intercap do Tocantinense? | A: Série C de 1995 no cadastro do Intercap (**respondida 23/12: recomendação**) |
+| D-193 | Tocantinense | União Atlético: o Futebol Nacional separa três "União" | A: manter a decisão 4 (um União só) (**respondida 23/12: recomendação**) |
+| D-194 | Amapaense | A Bola n@ Área conta como 2ª fonte do vice nas edições só com pódio? | A: Bola n@ Área como 2ª fonte dos 11 vices, com nota (**respondida 23/12: recomendação**) |
+
+#### D-176 (BRPI1-D1) Campeões das ligas de 1926 e 1928-1930 (e 1917, 1919 e 1922 em Parnaíba): qual lista seguir?
+- **Hoje:** o pacote segue a RSSSF, a Wikipédia (com jornais em alguns anos) e o Futebol Nacional: 1917 Belga; 1919 LSP
+  Parnahyba; 1922 LSP Piauhy; 1926 LPET International; 1928 LPET International e LPST Tiradentes AC; 1929 e 1930 LPET
+  Parnahyba e LPST Artístico.
+- **Opções:** A) manter e pôr a divergência na observação dessas 10 edições; B) seguir o Bola na Área e o Campeões do Futebol
+  (1926 e 1928 LPET Parnahyba, 1928 LPST Artístico, 1929-1930 LPET Internacional e LPST Tiradentes; 1917 e 1919 LSP sem
+  campeão; 1922 LSP fora).
+- **Prova:** https://www.campeoesdofutebol.com.br/piaui.html (cita os sites da FFP como fonte);
+  https://www.bolanaarea.com/estaduais_pi_ranking.htm; https://pt.wikipedia.org/wiki/Campeonato_Piauiense_de_Futebol;
+  https://www.rsssfbrasil.com/tablesfq/picamp.htm. A FFP não publica a lista no site (https://www.ffp-pi.com.br/conteudo/?q=63&sc=11,
+  página "História" vazia).
+- **Recomendação:** A. São três fontes contra duas que parecem uma linhagem só (o Bola na Área é de 2002 e o Campeões do
+  Futebol, de 2005, com o mesmo autor de pesquisa); a Wikipédia cita jornais de época em 1917, 1919 e 1922. As ligas contarem
+  como estadual está certo e registrado (escopo de 22/12; a FFP comemorou o centenário em 2016).
+- **Ids:** BRPI1-001 (BRPI1-002 é o registro do escopo, nao-e-erro).
+
+#### D-177 (BRPI1-D2) Vice de 1969: River ou sem vice?
+- **Hoje:** sem vice (o escopo deixou indefinido: o Futebol Nacional dá o River; a Wikipédia lista River, Flamengo e Comercial
+  do quadrangular final).
+- **Opções:** A) vice River; B) continuar sem vice.
+- **Prova:** River no Futebol Nacional (resumo da competição), no Bola na Área (https://www.bolanaarea.com/estaduais_pi_ranking.htm)
+  e no Campeões do Futebol (https://www.campeoesdofutebol.com.br/piaui.html). As duas últimas põem a lista de três clubes em 1968
+  (o ano em que o pacote tem o vice Flamengo, pela Wikipédia e pelo Futebol Nacional).
+- **Recomendação:** A. Prova nova: três fontes com o River, contra uma que não aponta vice.
+- **Ids:** BRPI1-015.
+
+#### D-178 (BRAC1-D1) Os campeonatos de 1919-1946 (antes da federação) contam título?
+- **Hoje:** as 24 edições de 1919-1946 (o Campeonato Riobranquense de 1919-1920 e a Liga Acreana de Esportes Terrestres de
+  1921-1946) são edições oficiais do Acreano, com título. O escopo aprovado em 22/12 só discutiu 1919-1920. O Rio Branco ganha
+  15 títulos nesse período.
+- **Opções:** A) como está, com uma nota de que a federação conta os títulos desde 1947; B) 1919-1946 como edições não
+  oficiais (D-10: entram com aviso, jogos e participações, sem título); C) só 1919-1920 não oficiais (como o Futebol Nacional).
+- **Prova:** Campeões do Futebol, pela revista da federação ("Futebol Acreano em Revista", cedida pela FFAC em 2011): "A
+  Federação de Futebol do Acre herdou a fundação de 24 de janeiro de 1947 [...]. Os títulos, tidos como oficiais, passam a valer
+  a partir da disputa do campeonato realizado pela entidade no ano de 1947" (https://www.campeoesdofutebol.com.br/acre.html e
+  https://www.campeoesdofutebol.com.br/acre_historia.html; a LAET fica à parte em https://www.campeoesdofutebol.com.br/acre_laet.html).
+  O site da FFAC (https://www.ffac.com.br/, "Histórias e os primeiros Campeões") liga para o Na Marca da Cal, que conta "43
+  títulos disputados" pela FAD de 1947 a 1988 (https://namarcadacal.com.br/futebol-acreano-criacao-da-fad-43-titulos-disputados-e-muitos-clubes-e-craques/).
+  Contra: RSSSF (https://www.rsssfbrasil.com/tablesae/accamp.htm) e Wikipédia pt (Rio Branco 49 títulos) contam desde 1919; o
+  Futebol Nacional desde 1921.
+- **Recomendação:** B, se o Guilherme quiser seguir a regra dos outros estaduais (a contagem da federação: Goiano, Alagoano,
+  Catarinense e Cearense foram decididos assim); A, se preferir as listas da RSSSF e da Wikipédia. A prova da federação é
+  indireta (a revista citada por um site), por isso a pergunta.
+- **Ids:** BRAC1-001.
+
+#### D-179 (BRAC1-D2) Vice de 1951: Independência ou América?
+- **Hoje:** Independência (Wikipédia e a tabela da página da RSSSF; o Futebol Nacional divide o vice entre o Boulevard e o
+  Independência).
+- **Opções:** A) Independência (como está); B) América.
+- **Prova:** América no Campeões do Futebol (https://www.campeoesdofutebol.com.br/acre.html, pela revista da federação) e no Na
+  Marca da Cal: "Numa reunião realizada após a suspensão dos jogos, os dirigentes decidiram que o campeão da temporada seria o
+  clube com maior número de pontos [...]. O América ficou na segunda posição"
+  (https://namarcadacal.com.br/futebol-acreano-criacao-da-fad-43-titulos-disputados-e-muitos-clubes-e-craques/); a página da
+  RSSSF: https://www.rsssfbrasil.com/tablesae/ac1951.htm.
+- **Recomendação:** A, com nota. São duas fontes contra duas, e a tabela da página (jogos do 1º turno) dá o Independência à
+  frente; a "maior pontuação" do Na Marca da Cal pode contar jogos que a página não tem.
+- **Ids:** BRAC1-010.
+
+#### D-180 (BRRN1-D1) Títulos de 1920, 1921 e 1926 (e 1924): um campeão ou título dividido?
+- **Hoje:** 1920 América-RN; 1921 Atlético Potiguar (o Centro Esportivo Natalense), com o vice dividido entre ABC e
+  América; 1926 América-RN, vice ABC; 1924 Alecrim, sem vice. O ABC fica com 54 títulos (com o de 1925, dividido com o
+  Alecrim). É a lista da RSSSF (rncamp) e do Futebol Nacional.
+- **Opções:** A) como está (um campeão por ano, a lista da RSSSF e o FN); B) títulos divididos (D-07): 1920 América e ABC,
+  1921 Centro Esportivo e ABC, 1926 América e ABC (o ABC passa a 57, a conta da Wikipédia pt, da Bola n@ Área e do
+  campeoesdofutebol); 1924 fica com o Alecrim só (só a Wikipédia en dá Alecrim e América).
+- **Prova:** https://www.bolanaarea.com/estaduais_rn_ranking.htm (1920 ABC, 1921 "ABC e Centro Natalense", 1926 "ABC e
+  América"; ABC 57); https://www.campeoesdofutebol.com.br/rio_grande_do_norte.html (as mesmas); https://en.wikipedia.org/wiki/Campeonato_Potiguar
+  (1920 América e ABC, 1921 ABC e Centro, 1924 Alecrim e América, 1926 América e ABC, "tie for champion");
+  https://pt.wikipedia.org/wiki/Campeonato_Potiguar_de_Futebol_Masculino (infobox: ABC 57; a tabela diz "algumas fontes
+  citam a não realização" em 1920 e 1922); https://rsssfbrasil.com/tablesr/rncamp.htm (um campeão por ano). O site da FNF
+  (https://www.fnf.org.br/federacao/historico) não tem a lista.
+- **Recomendação:** B para 1921 e 1926 (as três listas fora da coleta concordam no título dividido) e para 1920 (as listas
+  se dividem entre ABC só e ABC/América; dividido cobre as duas), com a nota de cada ano; 1924 como está. É o critério da
+  D-07 (seguir a conta oficial, que só fecha com esses títulos: ABC 57).
+- **Ids:** BRRN1-002.
+
+#### D-181 (BRRN1-D2) Vices de 1998 e 2000 (o ABC ganhou os dois turnos)
+- **Hoje:** 1998 vice Baraúnas (lista da RSSSF e FN; 3º na tabela); 2000 vice América-RN (lista da RSSSF, FN e 2º na tabela
+  somada).
+- **Opções:** A) como está; B) 1998 América-RN (2º na tabela da 2ª fase e na "Combined Table" da página) e 2000 São
+  Gonçalo-RN (2º no quadrangular final do 2º turno, a fase decisiva).
+- **Prova:** https://rsssfbrasil.com/tablesr/rn1998.htm ("Combined Table": América 37, Baraúnas 30);
+  https://rsssfbrasil.com/tablesr/rn2000.htm ("Second Stage - Finals": ABC 11, São Gonçalo 8, CAP 7, América 6);
+  https://www.bolanaarea.com/estaduais_rn_ranking.htm, https://www.campeoesdofutebol.com.br/rio_grande_do_norte.html,
+  https://en.wikipedia.org/wiki/Campeonato_Potiguar e a Wikipédia pt: 1998 América, 2000 São Gonçalo.
+- **Recomendação:** B, com nota ("o ABC ganhou os dois turnos; a lista da RSSSF e o FN dão o Baraúnas/América"). É a regra
+  da D-56c (vice é quem ficou atrás do campeão na fase decisiva) e quatro listas concordam. O de 2002 não precisa de
+  decisão (a própria página traz a final Coríntians x América: BRRN1-001).
+- **Ids:** BRRN1-003.
+
+#### D-182 (BRRN1-D3) Santa Cruz de Natal (até 1966) e Força e Luz (1932-1941): clubes à parte?
+- **Hoje:** "Santa Cruz Esporte e Cultura" (o Santa Cruz de Natal antigo: campeão de 1943, vice em 1941, 1947, 1950 e 1952)
+  e "CS Força e Luz" (1932-1941) separados do Santa Cruz de Natal de hoje (ogol 71792, vice de 2024) e do Força e Luz de
+  hoje (ogol 62251). O recado da coleta (16/12) diz que isso mudou em relação ao escopo e "espera o Guilherme"; não há
+  registro em decisoes-guilherme.md.
+- **Opções:** A) separados (como está); B) juntar cada par num clube só.
+- **Prova:** https://rsssfbrasil.com/tablesr/rncamp.htm (nota [**]: o Santa Cruz FC de Natal dos anos 1940 "changed its
+  name to Santa Cruz Esporte e Cultura in the 1960s"; na contagem, "Santa Cruz Esporte e Cultura" e "Santa Cruz Futebol
+  Clube (Natal)" são dois clubes); https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube_(Natal) (fundado em 25/12/1965 em
+  São Gonçalo do Amarante; "pelo CNPJ entende-se que a agremiação não é o Santa Cruz Esporte e Cultura de Natal que existiu
+  anteriormente"); https://pt.wikipedia.org/wiki/Centro_Esportivo_For%C3%A7a_e_Luz (fundado em 20/07/1966; 2ª divisão em
+  1967, 1ª a partir de 1969).
+- **Recomendação:** A. A RSSSF e a Wikipédia pt separam os dois Santa Cruz, e o Força e Luz de hoje nasceu em 1966 (caso
+  Pas Hamedan: sem prova de continuidade, separado).
+- **Ids:** BRRN1-011.
+
+#### D-183 (BRPB1-D1) Vices em que as listas fora da coleta divergem (1936-1958, 1976, 1989, 2001)
+- **Hoje:** 1936 Palmeiras-PB; 1937 Felipeia; 1943 Felipeia; 1944 Treze; 1950 Auto Esporte; 1953 Treze; 1958 Estrela do
+  Mar-PB; 1976 Treze; 1989 Botafogo-PB; 2001 sem vice (o Treze ganhou os dois turnos). Regra do escopo: vice por duas das
+  três fontes da coleta (Wikipédia pt, Futebol Nacional, tabela da página).
+- **Opções:** A) como está; B) seguir a Bola n@ Área e o campeoesdofutebol (1936 e 1937 Sol Levante, 1943 Cabo Branco,
+  1944 Dolaport, 1950 Botafogo, 1953 Auto Esporte, 1958 Íbis, 1976 Desportiva Borborema, 1989 Nacional de Patos, 2001
+  Atlético de Cajazeiras); C) misto: manter 1936-1958 (a tabela da página manda) e mudar 1976 (Desportiva Borborema),
+  1989 (Nacional-PB) e 2001 (Atlético-PB).
+- **Prova:** https://www.bolanaarea.com/estaduais_pb_ranking.htm ; https://www.campeoesdofutebol.com.br/paraiba.html ;
+  https://en.wikipedia.org/wiki/Campeonato_Paraibano (1950 Botafogo, 1953 Auto Esporte, 1976 Borborema, 2001 Botafogo);
+  https://rsssfbrasil.com/tablesfq/pb1950.htm (tabela: Treze 12, Auto Esporte 11, Botafogo 3, último);
+  https://rsssfbrasil.com/tablesfq/pb1953.htm (Botafogo 14, Treze 11, Auto Esporte 6);
+  https://rsssfbrasil.com/tablesfq/pb1976.htm (o Botafogo ganhou os dois turnos; o Borborema perdeu a final do 2º turno;
+  "Final standings": Treze 2º); https://rsssfbrasil.com/tablesfq/pb1989.htm (classificação geral: Nacional de Patos 2º).
+- **Recomendação:** C, com nota em cada ano. Nos anos 1930-1950 as duas listas parecem copiar uma da outra e contrariam a
+  tabela da página (em 1950 dão vice o último colocado); em 1976 e 2001 é a regra da D-56c (o finalista que perdeu para o
+  campeão na fase decisiva); em 1989 a classificação geral da página e duas listas dão o Nacional de Patos.
+- **Ids:** BRPB1-003.
+
+#### D-184 (BRMA1-D1) Vice das edições sem jogos: o campeoesdofutebol.com.br conta como 2ª fonte?
+- **Hoje:** sem vice em 1941, 1944, 1946 e 1955, porque a Wikipédia e o Futebol Nacional divergem (regra da coleta: vice
+  por duas de três fontes, Wikipédia, Futebol Nacional e a tabela da página).
+- **Opções:** A) aceitar o campeoesdofutebol.com.br como 4ª lista: o vice fica com quem tiver duas fontes, com nota
+  (1941 Sampaio Corrêa, 1944 Sampaio Corrêa, 1946 Maranhão, 1955 Sampaio Corrêa); B) como está, sem vice.
+- **Prova:** https://www.campeoesdofutebol.com.br/maranhao.html (lista de campeão e vice; pesquisa de Sidney Barbosa da
+  Silva, Sandro Vieira e Manuel Amaral; a Bola n@ Área, https://www.bolanaarea.com/estaduais_ma_ranking.htm, repete a mesma
+  lista); Futebol Nacional:
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=40BB76BAA72B75D2F7EAC21ECFDA62D541FE189105AADEF2244DF3E2A9B40A36&state=MA&country=BR
+- **Recomendação:** A, com nota "vice pelo Futebol Nacional e pelo campeoesdofutebol" (é uma lista feita por
+  pesquisadores do Maranhão e independente da Wikipédia; as 105 campeãs batem com ela). Os de 1927 e 1928 não dependem
+  desta decisão (já têm Wikipédia + Futebol Nacional: BRMA1-007).
+- **Ids:** BRMA1-008 (e o mesmo critério no Sergipano: BRSE1-D1).
+
+#### D-185 (BRMA1-D2) Sírio (campeão de 1930) e Syrio Brasileiro (1933-1935): o mesmo clube?
+- **Hoje:** dois cadastros, "Sírio-MA" (São Luís, campeão de 1930, pela lista da RSSSF) e "Syrio Brasileiro" (sem cidade,
+  jogos do Futebol Nacional de 1933-1935). A coleta: "sem fonte que os junte".
+- **Opções:** A) juntar num cadastro (troca só de grafia na mesma cidade = mesmo clube, D-29 a, item 3); B) como está.
+- **Prova:** o resumo do Futebol Nacional chama o campeão de 1930 de "Sírio Brasileiro" (mesmo endereço acima, linha de
+  1930) e os jogos de 1933-1935 são do "Syrio Brasileiro"; o campeoesdofutebol
+  (https://www.campeoesdofutebol.com.br/maranhao.html) dá "SC Sirio" em 1930 e credita o escudo ao "Sírio Brasileiro".
+  Nenhuma fonte fala em refundação.
+- **Recomendação:** A (a mesma fonte usa o mesmo nome para os dois; é o caso de grafia, não de clube novo).
+- **Ids:** BRMA1-009.
+
+#### D-186 (BRSE1-D1) Vice das edições sem acordo: o campeoesdofutebol.com.br conta como 2ª fonte?
+- **Hoje:** sem vice em 1962, 1963, 1964, 1965, 1966 e 1967 (edições sem jogos: "só a Wikipédia dá") e em 1983 (a tabela
+  da página dá o Itabaiana em 2º; a Wikipédia dá o Estanciano; o Futebol Nacional não dá vice).
+- **Opções:** A) aceitar o campeoesdofutebol.com.br como 2ª fonte: 1962 Vasco-SE, 1963 Sergipe, 1964 Santa Cruz (Estância),
+  1965 América-SE, 1966 Confiança, 1967 Confiança e 1983 Estanciano, com nota; B) como está, sem vice.
+- **Prova:** https://www.campeoesdofutebol.com.br/sergipe.html (campeão e vice ano a ano; "Fontes: Federação Sergipana de
+  Futebol"), que dá os mesmos vices da Wikipédia pt (https://pt.wikipedia.org/wiki/Campeonato_Sergipano_de_Futebol); o
+  Futebol Nacional não dá vice nesses anos.
+- **Recomendação:** A (é a mesma pergunta do Maranhense, BRMA1-D1; vale decidir as duas juntas). Em 1983 a nota deve dizer
+  que a tabela da RSSSF põe o Itabaiana em 2º.
+- **Ids:** BRSE1-010.
+
+#### D-187 (BRDF1-D1) O Dom Pedro (1996-2012) e o Real Brasília (2017-2026) são o mesmo clube?
+- **Hoje:** dois cadastros, pelos códigos do ogol: "Dom Pedro" (3228; "Dom Pedro II" na RSSSF de 1996-2009) e "Real
+  Brasília" (115301; "Real FC" no ogol de 2017-2019), os dois de Núcleo Bandeirante. O banco também os separa (Dom Pedro
+  na Série C e na Copa; Real Brasília na Série D e na Copa).
+- **Opções:**
+  - A) um clube só (troca de nome na mesma cidade, D-29 a item 3), com o nome de época de cada temporada e um escudo;
+  - B) manter separados (o ogol separa; a Wikipédia dá uma 2ª data de fundação, 01/11/2016, "como Real Brasília FC").
+- **Prova:** Wikipédia pt https://pt.wikipedia.org/wiki/Real_Bras%C3%ADlia_Futebol_Clube ("Foi fundado em 22 de fevereiro
+  de 1996 com o nome Esporte Clube Dom Pedro II... nome alterado para Esporte Clube Dom Pedro Bandeirante no começo de
+  2009..."); o escopo de 22/12 (docs/coleta/escopos/bra-df-1.md, "Riscos de identidade") já apontava o caso.
+- **Recomendação:** A, se a nova data de 2016 for só a mudança de nome no estatuto (a Wikipédia conta a história como um
+  clube só); se o Guilherme preferir não mexer no cadastro comum agora, B com nota nas duas fichas.
+- **Ids:** BRDF1-009.
+
+#### D-188 (BRMS1-D1) Vice de 1986: Comercial (Wikipédia) ou Corumbaense (Bola n@ Área e Campeões do Futebol)?
+- **Hoje:** vice Comercial, só pela Wikipédia (decisão de 22/12: "fonte única, nada a contradiz"); não há página da RSSSF
+  nem vice no Futebol Nacional.
+- **Opções:**
+  - A) manter o Comercial, com nota de que duas listas dão o Corumbaense;
+  - B) Corumbaense;
+  - C) sem vice (duas versões, nenhuma com jogos).
+- **Prova:** Bola n@ Área https://www.bolanaarea.com/estaduais_ms_ranking.htm e Campeões do Futebol
+  https://www.campeoesdofutebol.com.br/mato_grosso_do_sul.html dão Corumbaense em 1986. As mesmas duas listas dão
+  Corumbaense em 1985 e Operário em 1987, e as páginas da RSSSF desses anos têm as finais Operário x Comercial (1985) e
+  Comercial x Corumbaense (1987): as duas listas parecem deslocadas de um ano nesses três anos.
+- **Recomendação:** A (as duas listas novas erram 1985 e 1987, que têm jogos; a do CdF parece copiar a da Bola).
+- **Ids:** BRMS1-001.
+
+#### D-189 (BRRO1-D1) Vice de 1996: Cruzeiro (página da RSSSF e Wikipédia) ou Ariquemes (Futebol Nacional, Bola n@ Área e CdF)?
+- **Hoje:** vice Cruzeiro (VICE_PELA_WIKI: a Wikipédia e a classificação final da página, Cruzeiro 2º com 11 pontos). O
+  Ji-Paraná venceu os dois turnos e não houve final.
+- **Opções:**
+  - A) manter o Cruzeiro, com nota de que três listas dão o Ariquemes;
+  - B) Ariquemes Atlético Clube (o "Ariquemes AC" do Futebol Nacional);
+  - C) sem vice.
+- **Prova:** RSSSF https://www.rsssfbrasil.com/tablesr/ro1996.htm ("Ji-Paraná won both Stages; no Final needed"; Final
+  Standings 2. Cruzeiro 11, 4. Ariquemes 9); Futebol Nacional
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=summary&lang=pt-br&name=4417C93FB01B00B4608333C5F334D253553CA9050E9CC23B0FEAEDE47F31DD18&state=RO&country=BR
+  (vice "Ariquemes AC"); Bola n@ Área https://www.bolanaarea.com/estaduais_ro_ranking.htm ("Ariquemes"); Campeões do
+  Futebol https://www.campeoesdofutebol.com.br/rondonia.html ("SE Ariquemes", que em 1996 é o outro Ariquemes).
+- **Recomendação:** A: a página é a única fonte com os jogos e a classificação, e o 2º lugar dela é o Cruzeiro em todas as
+  contas (a 2ª fase dá o Grêmio e o Ariquemes empatados em 2º, 6 pontos); as três listas podem estar contando um
+  "vice do 2º turno". Se o Guilherme preferir a maioria das listas, B.
+- **Ids:** BRRO1-006 (e BRRO1-001, que muda o Ariquemes de 5º para 4º).
+
+#### D-190 (BRES1-D1) O "Santos" de 1942 é o Santos de Aribiri?
+- **Hoje:** o pacote tem o Santos de 1942 como clube próprio, "Santos de Vitória" (código provisório `rs-es1-`, cidade
+  Vitória). O "Santos de Aribiri" (Vila Velha) fica à parte, em 1963-1964.
+- **Opções:** A) juntar o Santos de 1942 ao Santos de Aribiri (um clube, Vila Velha); B) manter os dois separados.
+- **Prova:** o Futebol Nacional de 1942 chama o clube de "Santos de Aribiri", com o mesmo código de clube (CFAB53AF...)
+  do Santos de Aribiri de 1963 e 1964:
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=B96C4D1047A2BCCFC9A61DD9F6403473
+  (1942) e https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=86204AC6CECD5BE307DEEABC8F6A25FB
+  (1963). Nos outros clubes antigos o código do FN acerta a identidade (separa o Vilavelhense dos anos 1940 do de hoje e
+  junta o Santo Antônio de 1940 a 1989). A página da RSSSF de 1942 só escreve "SANTOS".
+- **Recomendação:** A, com nota (a RSSSF não dá a cidade; o FN dá o nome e o mesmo código). Um intervalo de 21 anos sem
+  jogos na 1ª divisão não prova outro clube (caso Pas Hamedan: sem prova de continuidade fica separado; aqui a prova é o
+  código do FN). Se preferir só com uma 2ª fonte, B até achar o jornal.
+- **Ids:** BRES1-003.
+
+#### D-191 (BRES1-D2) Os "Comercial" de 1991 e de 2000: Alegre ou Muqui?
+- **Hoje:** o pacote segue os participantes das páginas da RSSSF: 1991-1999 Comercial de Alegre, 2000 Comercial de Muqui
+  (1992 tem os dois).
+- **Opções:** A) manter a RSSSF; B) seguir o Futebol Nacional (1991 Muqui, 2000 Alegre).
+- **Prova:** a página de 1991 escreve "Comercial Atlético Clube (Alegre)" (https://www.rsssfbrasil.com/tablesae/es1991.htm)
+  e a de 2000 "Comercial (Muqui)"; o Futebol Nacional dá "Comercial(M)" (código 8D9CF271...) em 1991 e 1992 e "Comercial"
+  (2FF9B47F..., o do vice de 1951, Alegre) em 1994, 1995, 1999 e 2000:
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=D84387475AC0CC473E050EF5F165E8C2
+  (1991) e https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=A684FB4D94C631B21E82B44ABECDC8F4
+  (2000). A coleta deixou o caso "para a revisão".
+- **Recomendação:** A. A RSSSF escreve o nome completo e a cidade na lista de participantes; o FN de 1991 só tem 1 jogo
+  com placar. Sem 3ª fonte (a Bola n@ Área começa em 2002).
+- **Ids:** BRES1-010.
+
+#### D-192 (BRTO1-D1) Série C de 1995: o Intercap passa para o cadastro do Intercap do Tocantinense?
+- **Hoje:** a Série C (`bra-serie-c`, banco e pacote) põe o Intercap de 1995 no cadastro 3293, "Paraíso"
+  (`coleta/bra-serie-c/importar.py`, `_INTERCAP`). No Tocantinense, pela decisão 3 do escopo (22/12), o Intercap
+  (1993-2006, campeão de 1995) é o `rs-to1-intercap`, à parte do Paraíso (3293, de 2007 em diante). Depois da carga do
+  Tocantinense, o mesmo Intercap de 1995 ficaria com dois cadastros: "Intercap" no estadual e "Paraíso" na Série C.
+- **Opções:** A) Série C de 1995 no `rs-to1-intercap` ("Intercap"); B) manter no 3293 ("Paraíso") e rever a decisão 3.
+- **Prova:** a Série C de 1995 escreve "INTERCAP"/"Intercap(TO)" (nomes no `data/coleta/bra-serie-c/pacote/clubes.csv`);
+  decisão 3 em `docs/coleta/escopos/bra-to-1.md` (seção 5); o recado de fim de coleta do Tocantinense (item 6,
+  `docs/coleta/pedidos.md`) deixa a escolha para a revisão. A ficha do ogol 3293 dá fundação em 13/07/1992 ("a do
+  Intercap, provavelmente", diz o recado da coleta).
+- **Recomendação:** A. É a consequência da decisão 3, que já separa os dois; B reabre a decisão sem prova nova.
+- **Ids:** BRTO1-002.
+
+#### D-193 (BRTO1-D2) União Atlético: o Futebol Nacional separa três "União"
+- **Hoje:** um clube só, "União Atlético" (ogol 276477, Araguaína, fundado em 27/05/1992), de 1993 a 2026 (decisão 4 do
+  escopo: União Araguainense de 1992-1996 = União de 2022-2026).
+- **Opções:** A) manter a decisão 4; B) separar o União de 2022-2026 do União Araguainense de 1993-1996.
+- **Prova:** o Futebol Nacional usa três códigos: "União Araguainense" (568380A9..., 1993-1996), "União Carmolandense"
+  (63F8BBCB..., 2022-2023) e "União" (4EDA21F6..., 2024-2026):
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=D55562FA4398E88846BA16D4A6922F88 (1993),
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=3410C2A215E99303BF16E23A7833A34F (2022),
+  https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&lang=pt-br&code=2BB6842CCEA9819C17E2F73FA6CFC748 (2024).
+  A RSSSF dá "União Atlética Araguainense" em 1993-1996 e em 2024 (escopo, seção 0).
+- **Recomendação:** A. Três códigos para o mesmo nome nas duas pontas (1993 e 2024) mostram que o FN abre código novo por
+  nome; o "União Carmolandense" de 2022-2023 pode ser só o nome de época (o clube teria representado Carmolândia), a
+  conferir numa 3ª fonte antes de qualquer mudança.
+- **Ids:** BRTO1-009.
+
+#### D-194 (BRAP1-D1) A Bola n@ Área conta como 2ª fonte do vice nas edições só com pódio?
+- **Hoje:** 11 edições ficam sem vice porque só a Wikipédia pt dava o vice (regra das duas fontes: RSSSF, Wikipédia e
+  Futebol Nacional): 1945, 1952, 1960, 1964, 1965, 1969, 1974, 1979, 1981, 1982 e 1989.
+- **Opções:** A) aceitar a Bola n@ Área como 2ª fonte e gravar os 11 vices; B) manter sem vice.
+- **Prova:** a lista ano a ano da Bola n@ Área (https://www.bolanaarea.com/estaduais_ap_ranking.htm) dá os mesmos vices
+  da Wikipédia pt (https://pt.wikipedia.org/wiki/Campeonato_Amapaense_de_Futebol) nos 11 anos: 1945 Macapá (Panair na
+  Wikipédia, o mesmo clube), 1952 Macapá, 1960 Trem, 1964 e 1965 Independente, 1969 Ypiranga, 1974 Guarany, 1979 Trem,
+  1981 Independente, 1982 e 1989 Amapá. Em 1974 o Guarany também é o 2º da tabela parcial do Futebol Nacional que está no
+  pacote. A Wikipédia do Amapaense não cita a Bola (não parece cópia). Ressalva: a Bola erra o campeão de 1956 (Trem, contra
+  Macapá nas outras quatro listas) e tem placares errados em 2015 e 2022 no Tocantinense, então não é infalível.
+- **Recomendação:** A, com nota "vice pela Wikipédia e pela Bola n@ Área". A regra pede duas fontes que concordem, e
+  passam a ser duas; nenhuma fonte contradiz esses 11 vices.
+- **Ids:** BRAP1-006.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

@@ -1,0 +1,4604 @@
+{
+"bra-ap-1": {
+"2002": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2002.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/03/2002",
+"mandante": "Mazagão",
+"placar": "1x0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/03/2002",
+"mandante": "Santos",
+"placar": "1x3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/03/2002",
+"mandante": "Independente",
+"placar": "8x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/03/2002",
+"mandante": "Santos",
+"placar": "0x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/03/2002",
+"mandante": "São Paulo",
+"placar": "2x2",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/03/2002",
+"mandante": "Aliança",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/03/2002",
+"mandante": "Mazagão",
+"placar": "1x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/03/2002",
+"mandante": "Independente",
+"placar": "2x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/03/2002",
+"mandante": "Amapá",
+"placar": "0x3",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/03/2002",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/03/2002",
+"mandante": "Mazagão",
+"placar": "2x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/03/2002",
+"mandante": "São José",
+"placar": "0x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/04/2002",
+"mandante": "São Paulo",
+"placar": "3x1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/04/2002",
+"mandante": "Ypiranga",
+"placar": "2x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/04/2002",
+"mandante": "Ypiranga",
+"placar": "2x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/04/2002",
+"mandante": "São José",
+"placar": "2x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "REPESCAGEM",
+"data": "18/04/2002",
+"mandante": "Santos",
+"placar": "3x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "20/04/2002",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "21/04/2002",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "YPIRANGA",
+"data": "28/04/2002",
+"mandante": "YPIRANGA",
+"placar": "3x2",
+"visitante": "MAZAGÃO",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2002",
+"mandante": "São Paulo",
+"placar": "2x4",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/05/2002",
+"mandante": "Mazagão",
+"placar": "3x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/05/2002",
+"mandante": "Amapá",
+"placar": "1x1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/05/2002",
+"mandante": "São José",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/05/2002",
+"mandante": "Ypiranga",
+"placar": "5x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/05/2002",
+"mandante": "Cristal",
+"placar": "0x0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "12/05/2002",
+"mandante": "Amapá",
+"placar": "0x6",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/05/2002",
+"mandante": "Santos",
+"placar": "1x6",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/05/2002",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/05/2002",
+"mandante": "Independente",
+"placar": "2x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/05/2002",
+"mandante": "Cristal",
+"placar": "1x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/05/2002",
+"mandante": "São José",
+"placar": "3x0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/05/2002",
+"mandante": "Ypiranga",
+"placar": "0x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/05/2002",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/06/2002",
+"mandante": "São Paulo",
+"placar": "2x2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "REPESCAGEM",
+"data": "06/06/2002",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "08/06/2002",
+"mandante": "São José",
+"placar": "3x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "09/06/2002",
+"mandante": "Independente",
+"placar": "4x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SÃO JOSÉ",
+"data": "16/06/2002",
+"mandante": "SÃO JOSÉ",
+"placar": "1x4",
+"visitante": "INDEPENDENTE",
+"nota": ""
+},
+{
+"fase": "YPIRANGA",
+"data": "20/06/2002",
+"mandante": "YPIRANGA",
+"placar": "1x0",
+"visitante": "INDEPENDENTE",
+"nota": ""
+},
+{
+"fase": "INDEPENDENTE",
+"data": "23/06/2002",
+"mandante": "INDEPENDENTE",
+"placar": "2x1",
+"visitante": "YPIRANGA",
+"nota": ""
+},
+{
+"fase": "YPIRANGA",
+"data": "29/06/2002",
+"mandante": "YPIRANGA",
+"placar": "5x2",
+"visitante": "INDEPENDENTE",
+"nota": ""
+}
+]
+},
+"2003": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2003.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/09/2003",
+"mandante": "Santos",
+"placar": "1x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/09/2003",
+"mandante": "Aliança",
+"placar": "1x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/09/2003",
+"mandante": "Ypiranga",
+"placar": "2x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/09/2003",
+"mandante": "Cristal",
+"placar": "2x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/10/2003",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/10/2003",
+"mandante": "São Paulo",
+"placar": "2x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/10/2003",
+"mandante": "Cristal",
+"placar": "0x1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/10/2003",
+"mandante": "Santos",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/10/2003",
+"mandante": "Aliança",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/10/2003",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/10/2003",
+"mandante": "Santos",
+"placar": "1x3",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/10/2003",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "19/10/2003",
+"mandante": "Independente",
+"placar": "0x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "20/10/2003",
+"mandante": "São Paulo",
+"placar": "4x1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "23/10/2003",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/10/2003",
+"mandante": "Aliança",
+"placar": "1x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/10/2003",
+"mandante": "Independente",
+"placar": "4x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/11/2003",
+"mandante": "Ypiranga",
+"placar": "3x2",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/11/2003",
+"mandante": "Santos",
+"placar": "0x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/11/2003",
+"mandante": "São Paulo",
+"placar": "1x1",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/11/2003",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/11/2003",
+"mandante": "Santos",
+"placar": "1x0",
+"visitante": "Aliança",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/11/2003",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/11/2003",
+"mandante": "Cristal",
+"placar": "0x2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/11/2003",
+"mandante": "Independente",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/11/2003",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/11/2003",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/11/2003",
+"mandante": "Amapá",
+"placar": "1x3",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/11/2003",
+"mandante": "São Paulo",
+"placar": "2x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/11/2003",
+"mandante": "Cristal",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/11/2003",
+"mandante": "Aliança",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "27/11/2003",
+"mandante": "Independente",
+"placar": "2x2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "27/11/2003",
+"mandante": "Ypiranga",
+"placar": "5x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "30/11/2003",
+"mandante": "Independente",
+"placar": "0x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "04/12/2003",
+"mandante": "Independente",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+}
+]
+},
+"2004": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2004.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/09/2004",
+"mandante": "Cristal",
+"placar": "2x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/09/2004",
+"mandante": "Cristal",
+"placar": "2x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/09/2004",
+"mandante": "Amapá",
+"placar": "1x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/09/2004",
+"mandante": "Santos",
+"placar": "0x4",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/09/2004",
+"mandante": "São José",
+"placar": "1x2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/10/2004",
+"mandante": "Trem",
+"placar": "4x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/10/2004",
+"mandante": "Cristal",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/10/2004",
+"mandante": "Santos",
+"placar": "1x4",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/10/2004",
+"mandante": "São José",
+"placar": "2x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/10/2004",
+"mandante": "São José",
+"placar": "4x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/10/2004",
+"mandante": "Ypiranga",
+"placar": "3x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/10/2004",
+"mandante": "São José",
+"placar": "17x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/10/2004",
+"mandante": "Cristal",
+"placar": "0x3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/10/2004",
+"mandante": "Trem",
+"placar": "1x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "YPIRANGA",
+"data": "07/11/2004",
+"mandante": "YPIRANGA",
+"placar": "2x2",
+"visitante": "SÃO JOSÉ",
+"nota": ""
+}
+]
+},
+"2005": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2005.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/06/2005",
+"mandante": "Macapá",
+"placar": "1x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/06/2005",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/06/2005",
+"mandante": "Trem",
+"placar": "4x3",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/06/2005",
+"mandante": "São José",
+"placar": "3x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/06/2005",
+"mandante": "Cristal",
+"placar": "0x2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/06/2005",
+"mandante": "Ypiranga",
+"placar": "5x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/06/2005",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/06/2005",
+"mandante": "Cristal",
+"placar": "1x4",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/06/2005",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/06/2005",
+"mandante": "Amapá",
+"placar": "1x3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/06/2005",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/06/2005",
+"mandante": "São José",
+"placar": "5x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/06/2005",
+"mandante": "Macapá",
+"placar": "1x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/06/2005",
+"mandante": "Cristal",
+"placar": "1x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/06/2005",
+"mandante": "Amapá",
+"placar": "3x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/07/2005",
+"mandante": "São José",
+"placar": "2x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/07/2005",
+"mandante": "Amapá",
+"placar": "1x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/07/2005",
+"mandante": "Cristal",
+"placar": "0x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/07/2005",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/07/2005",
+"mandante": "Amapá",
+"placar": "2x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/07/2005",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/07/2005",
+"mandante": "Amapá",
+"placar": "1x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/07/2005",
+"mandante": "Macapá",
+"placar": "3x4",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/07/2005",
+"mandante": "Ypiranga",
+"placar": "2x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/07/2005",
+"mandante": "Cristal",
+"placar": "2x3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/07/2005",
+"mandante": "Macapá",
+"placar": "2x3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/07/2005",
+"mandante": "Trem",
+"placar": "5x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/07/2005",
+"mandante": "Ypiranga",
+"placar": "7x2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/07/2005",
+"mandante": "São José",
+"placar": "1x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/07/2005",
+"mandante": "Trem",
+"placar": "0x4",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SÃO JOSÉ",
+"data": "10/08/2005",
+"mandante": "SÃO JOSÉ",
+"placar": "3x3",
+"visitante": "AMAPÁ",
+"nota": ""
+},
+{
+"fase": "SÃO JOSÉ",
+"data": "17/08/2005",
+"mandante": "AMAPÁ",
+"placar": "0x1",
+"visitante": "SÃO JOSÉ",
+"nota": ""
+}
+]
+},
+"2006": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2006.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/03/2006",
+"mandante": "São José",
+"placar": "1x4",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/03/2006",
+"mandante": "Ypiranga",
+"placar": "0x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/03/2006",
+"mandante": "Amapá",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/03/2006",
+"mandante": "Cristal",
+"placar": "2x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/04/2006",
+"mandante": "São José",
+"placar": "2x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/04/2006",
+"mandante": "Santos",
+"placar": "0x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/04/2006",
+"mandante": "Amapá",
+"placar": "2x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/04/2006",
+"mandante": "Trem",
+"placar": "2x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/04/2006",
+"mandante": "Ypiranga",
+"placar": "2x2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/04/2006",
+"mandante": "São José",
+"placar": "2x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/04/2006",
+"mandante": "Santos",
+"placar": "3x4",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/04/2006",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/04/2006",
+"mandante": "Cristal",
+"placar": "2x3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/04/2006",
+"mandante": "São José",
+"placar": "3x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/04/2006",
+"mandante": "Amapá",
+"placar": "3x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "27/04/2006",
+"mandante": "TREM",
+"placar": "2x4",
+"visitante": "SÃO JOSÉ",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/04/2006",
+"mandante": "Amapá",
+"placar": "1x3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2006",
+"mandante": "Cristal",
+"placar": "2x4",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/05/2006",
+"mandante": "Amapá",
+"placar": "1x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/05/2006",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/05/2006",
+"mandante": "Santos",
+"placar": "6x6",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/05/2006",
+"mandante": "Amapá",
+"placar": "2x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/05/2006",
+"mandante": "Santos",
+"placar": "2x4",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/05/2006",
+"mandante": "Ypiranga",
+"placar": "1x3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/05/2006",
+"mandante": "São José",
+"placar": "3x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/05/2006",
+"mandante": "Cristal",
+"placar": "3x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "22/05/2006",
+"mandante": "Amapá",
+"placar": "4x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "22/05/2006",
+"mandante": "Trem",
+"placar": "3x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/05/2006",
+"mandante": "Ypiranga",
+"placar": "2x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/05/2006",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/05/2006",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "01/06/2006",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SÃO JOSÉ",
+"data": "05/06/2006",
+"mandante": "SÃO JOSÉ",
+"placar": "0x0",
+"visitante": "AMAPÁ",
+"nota": ""
+},
+{
+"fase": "SÃO JOSÉ",
+"data": "08/06/2006",
+"mandante": "AMAPÁ",
+"placar": "1x1",
+"visitante": "SÃO JOSÉ",
+"nota": ""
+}
+]
+},
+"2007": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2007.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/04/2007",
+"mandante": "São José",
+"placar": "3x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/04/2007",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/05/2007",
+"mandante": "Amapá",
+"placar": "0x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/05/2007",
+"mandante": "São Paulo",
+"placar": "0x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/05/2007",
+"mandante": "Santos",
+"placar": "2x4",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/05/2007",
+"mandante": "Cristal",
+"placar": "3x2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/05/2007",
+"mandante": "Santos",
+"placar": "2x3",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/05/2007",
+"mandante": "Amapá",
+"placar": "1x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/05/2007",
+"mandante": "São José",
+"placar": "3x2",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/05/2007",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/05/2007",
+"mandante": "Cristal",
+"placar": "2x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/05/2007",
+"mandante": "Trem",
+"placar": "2x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/05/2007",
+"mandante": "Cristal",
+"placar": "2x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/05/2007",
+"mandante": "Santos",
+"placar": "1x6",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/05/2007",
+"mandante": "São José",
+"placar": "2x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SÃO JOSÉ",
+"data": "04/06/2007",
+"mandante": "SÃO JOSÉ",
+"placar": "1x3",
+"visitante": "TREM",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/06/2007",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "09/06/2007",
+"mandante": "Cristal",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/06/2007",
+"mandante": "Santos",
+"placar": "1x3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/06/2007",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/06/2007",
+"mandante": "São José",
+"placar": "3x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/06/2007",
+"mandante": "Amapá",
+"placar": "1x2",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/06/2007",
+"mandante": "São Paulo",
+"placar": "5x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/06/2007",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/06/2007",
+"mandante": "Cristal",
+"placar": "2x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/06/2007",
+"mandante": "Amapá",
+"placar": "2x3",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/06/2007",
+"mandante": "Santos",
+"placar": "1x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/07/2007",
+"mandante": "São José",
+"placar": "0x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/07/2007",
+"mandante": "São Paulo",
+"placar": "2x5",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/07/2007",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/07/2007",
+"mandante": "Amapá",
+"placar": "0x4",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "21/07/2007",
+"mandante": "TREM",
+"placar": "1x3",
+"visitante": "CRISTAL",
+"nota": ""
+},
+{
+"fase": "CRISTAL",
+"data": "25/07/2007",
+"mandante": "CRISTAL",
+"placar": "2x2",
+"visitante": "TREM",
+"nota": ""
+},
+{
+"fase": "CRISTAL",
+"data": "28/07/2007",
+"mandante": "TREM",
+"placar": "1x0",
+"visitante": "CRISTAL",
+"nota": ""
+}
+]
+},
+"2008": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2008.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/03/2008",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/03/2008",
+"mandante": "Cristal",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/03/2008",
+"mandante": "Amapá",
+"placar": "1x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/03/2008",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/03/2008",
+"mandante": "Macapá",
+"placar": "0x6",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/04/2008",
+"mandante": "São Paulo",
+"placar": "3x3",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/04/2008",
+"mandante": "Cristal",
+"placar": "2x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/04/2008",
+"mandante": "Mazagão",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/04/2008",
+"mandante": "São José",
+"placar": "4x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/04/2008",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/04/2008",
+"mandante": "Independente",
+"placar": "1x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/04/2008",
+"mandante": "Amapá",
+"placar": "0x3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/04/2008",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/04/2008",
+"mandante": "Macapá",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/04/2008",
+"mandante": "Mazagão",
+"placar": "3x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/04/2008",
+"mandante": "Independente",
+"placar": "2x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/04/2008",
+"mandante": "São José",
+"placar": "1x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/04/2008",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/04/2008",
+"mandante": "Santos",
+"placar": "2x3",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/05/2008",
+"mandante": "Amapá",
+"placar": "2x2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/05/2008",
+"mandante": "Independente",
+"placar": "0x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/05/2008",
+"mandante": "Mazagão",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/05/2008",
+"mandante": "Cristal",
+"placar": "2x0",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/05/2008",
+"mandante": "Trem",
+"placar": "1x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/05/2008",
+"mandante": "Amapá",
+"placar": "3x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/05/2008",
+"mandante": "Ypiranga",
+"placar": "2x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/05/2008",
+"mandante": "Cristal",
+"placar": "4x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/05/2008",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/05/2008",
+"mandante": "Santos",
+"placar": "3x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/05/2008",
+"mandante": "Mazagão",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/06/2008",
+"mandante": "Trem",
+"placar": "2x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/06/2008",
+"mandante": "Macapá",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/06/2008",
+"mandante": "Cristal",
+"placar": "0x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/06/2008",
+"mandante": "São José",
+"placar": "4x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/05/2008",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/06/2008",
+"mandante": "São Paulo",
+"placar": "1x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/06/2008",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Amapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/06/2008",
+"mandante": "Santos",
+"placar": "2x7",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/06/2008",
+"mandante": "São José",
+"placar": "2x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/06/2008",
+"mandante": "Macapá",
+"placar": "5x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/06/2008",
+"mandante": "Amapá",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/06/2008",
+"mandante": "Ypiranga",
+"placar": "3x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/06/2008",
+"mandante": "Macapá",
+"placar": "2x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/06/2008",
+"mandante": "Trem",
+"placar": "2x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/06/2008",
+"mandante": "Mazagão",
+"placar": "3x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "30/07/2008",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "01/07/2008",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "CRISTAL",
+"data": "12/07/2008",
+"mandante": "CRISTAL",
+"placar": "0x0",
+"visitante": "SÃO JOSÉ",
+"nota": ""
+}
+]
+},
+"2009": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2009.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/09/2009",
+"mandante": "Ypiranga",
+"placar": "1x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/09/2009",
+"mandante": "Santana",
+"placar": "1x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/09/2009",
+"mandante": "Mazagão",
+"placar": "1x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/09/2009",
+"mandante": "Santos",
+"placar": "0x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/09/2009",
+"mandante": "Independente",
+"placar": "2x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/09/2009",
+"mandante": "São Paulo",
+"placar": "0x0",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/09/2009",
+"mandante": "São José",
+"placar": "2x4",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/09/2009",
+"mandante": "Oratório",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/10/2009",
+"mandante": "Santana",
+"placar": "4x4",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/10/2009",
+"mandante": "Ypiranga",
+"placar": "1x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/10/2009",
+"mandante": "Mazagão",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/10/2009",
+"mandante": "Macapá",
+"placar": "2x3",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/10/2009",
+"mandante": "Santos",
+"placar": "0x5",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/10/2009",
+"mandante": "Cristal",
+"placar": "4x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/10/2009",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/10/2009",
+"mandante": "Independente",
+"placar": "1x2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/10/2009",
+"mandante": "São Paulo",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/10/2009",
+"mandante": "Santana",
+"placar": "2x2",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/10/2009",
+"mandante": "São José",
+"placar": "2x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/09/2009",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/10/2009",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/10/2009",
+"mandante": "Macapá",
+"placar": "3x3",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/10/2009",
+"mandante": "Santana",
+"placar": "1x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/10/2009",
+"mandante": "Cristal",
+"placar": "0x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/10/2009",
+"mandante": "Santos",
+"placar": "2x6",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/11/2009",
+"mandante": "São Paulo",
+"placar": "1x3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/11/2009",
+"mandante": "Oratório",
+"placar": "4x3",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/11/2009",
+"mandante": "Trem",
+"placar": "0x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/11/2009",
+"mandante": "São José",
+"placar": "2x3",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/11/2009",
+"mandante": "Independente",
+"placar": "1x3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "11/11/2009",
+"mandante": "Santana",
+"placar": "0x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "12/11/2009",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "15/11/2009",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "18/11/2009",
+"mandante": "Mazagão",
+"placar": "2x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/11/2009",
+"mandante": "Santana",
+"placar": "2x2",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/11/2009",
+"mandante": "Macapá",
+"placar": "4x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/11/2009",
+"mandante": "São José",
+"placar": "3x3",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/11/2009",
+"mandante": "São Paulo",
+"placar": "2x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "25/11/2009",
+"mandante": "Oratório",
+"placar": "0x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/11/2009",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/11/2009",
+"mandante": "Mazagão",
+"placar": "2x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/11/2009",
+"mandante": "Macapá",
+"placar": "1x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "02/12/2009",
+"mandante": "Macapá",
+"placar": "1x3",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "03/12/2009",
+"mandante": "São José",
+"placar": "3x1",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "08/12/2009",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SANTANA",
+"data": "12/12/2009",
+"mandante": "SANTANA",
+"placar": "0x3",
+"visitante": "SÃO JOSÉ",
+"nota": ""
+}
+]
+},
+"2010": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2010.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/09/2010",
+"mandante": "Santos",
+"placar": "2x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/09/2010",
+"mandante": "Santana",
+"placar": "1x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/10/2010",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/10/2010",
+"mandante": "Oratório",
+"placar": "0x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/10/2010",
+"mandante": "Trem",
+"placar": "3x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/10/2010",
+"mandante": "São Paulo",
+"placar": "3x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/10/2010",
+"mandante": "São Paulo",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "21/10/2010",
+"mandante": "Santana",
+"placar": "1x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/10/2010",
+"mandante": "Oratório",
+"placar": "1x4",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/10/2010",
+"mandante": "Santos",
+"placar": "0x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "30/10/2010",
+"mandante": "Trem",
+"placar": "0x3",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/11/2010",
+"mandante": "São Paulo",
+"placar": "0x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "04/11/2010",
+"mandante": "Oratório",
+"placar": "0x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/11/2010",
+"mandante": "Santos",
+"placar": "0x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/11/2010",
+"mandante": "Santana",
+"placar": "2x2",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "11/11/2010",
+"mandante": "Santos",
+"placar": "1x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/11/2010",
+"mandante": "Oratório",
+"placar": "1x3",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/11/2010",
+"mandante": "Trem",
+"placar": "4x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/11/2010",
+"mandante": "São Paulo",
+"placar": "2x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SANTANA",
+"data": "15/11/2010",
+"mandante": "SANTANA",
+"placar": "2x3",
+"visitante": "TREM",
+"nota": ""
+}
+]
+},
+"2011": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2011.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/05/2011",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/05/2011",
+"mandante": "Santos",
+"placar": "2x2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "28/05/2011",
+"mandante": "Cristal",
+"placar": "1x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/05/2011",
+"mandante": "Santana",
+"placar": "0x4",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/05/2011",
+"mandante": "Ypiranga",
+"placar": "2x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/06/2011",
+"mandante": "Santos",
+"placar": "2x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/06/2011",
+"mandante": "Santana",
+"placar": "2x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/06/2011",
+"mandante": "Cristal",
+"placar": "0x2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/06/2011",
+"mandante": "Trem",
+"placar": "2x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/06/2011",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/06/2011",
+"mandante": "Santana",
+"placar": "0x4",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/06/2011",
+"mandante": "Cristal",
+"placar": "0x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/06/2011",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/06/2011",
+"mandante": "Santos",
+"placar": "2x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "18/06/2011",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/06/2011",
+"mandante": "Santos",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/06/2011",
+"mandante": "Cristal",
+"placar": "4x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/06/2011",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/06/2011",
+"mandante": "Santana",
+"placar": "1x3",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/06/2011",
+"mandante": "Ypiranga",
+"placar": "1x0",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/06/2011",
+"mandante": "Cristal",
+"placar": "0x2",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/06/2011",
+"mandante": "Santana",
+"placar": "1x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/07/2011",
+"mandante": "Santos",
+"placar": "1x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/07/2011",
+"mandante": "Trem",
+"placar": "1x2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/07/2011",
+"mandante": "Ypiranga",
+"placar": "1x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "07/07/2011",
+"mandante": "Mazagão",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "10/07/2011",
+"mandante": "Santos",
+"placar": "0x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "14/07/2011",
+"mandante": "Oratório",
+"placar": "0x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/07/2011",
+"mandante": "Santos",
+"placar": "0x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/07/2011",
+"mandante": "Mazagão",
+"placar": "2x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/07/2011",
+"mandante": "São José",
+"placar": "4x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/07/2011",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/07/2011",
+"mandante": "Mazagão",
+"placar": "1x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/07/2011",
+"mandante": "Santos",
+"placar": "6x0",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "27/07/2011",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "31/07/2011",
+"mandante": "São José",
+"placar": "2x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/08/2011",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/08/2011",
+"mandante": "São Paulo",
+"placar": "2x4",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/08/2011",
+"mandante": "Cristal",
+"placar": "0x6",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/08/2011",
+"mandante": "São José",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "13/08/2011",
+"mandante": "Santana",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/08/2011",
+"mandante": "São José",
+"placar": "0x2",
+"visitante": "Mazagão",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/08/2011",
+"mandante": "Oratório",
+"placar": "5x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/08/2011",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/08/2011",
+"mandante": "Mazagão",
+"placar": "5x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "20/08/2011",
+"mandante": "Santana",
+"placar": "3x1",
+"visitante": "Cristal",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/08/2011",
+"mandante": "Oratório",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/08/2011",
+"mandante": "Santos",
+"placar": "0x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "28/08/2011",
+"mandante": "Mazagão",
+"placar": "0x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "30/08/2011",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "GRUPO B",
+"data": "08/09/2011",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SANTOS",
+"data": "14/09/2011",
+"mandante": "SANTOS",
+"placar": "0x1",
+"visitante": "TREM",
+"nota": ""
+},
+{
+"fase": "SANTOS",
+"data": "21/09/2011",
+"mandante": "TREM",
+"placar": "0x1",
+"visitante": "SANTOS",
+"nota": ""
+}
+]
+},
+"2012": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2012.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/04/2012",
+"mandante": "Santos",
+"placar": "1x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/05/2012",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/05/2012",
+"mandante": "São Paulo",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/05/2012",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/05/2012",
+"mandante": "São Paulo",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/05/2012",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/05/2012",
+"mandante": "Trem",
+"placar": "2x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/05/2012",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/05/2012",
+"mandante": "São José",
+"placar": "0x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/05/2012",
+"mandante": "Oratório",
+"placar": "2x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/05/2012",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/05/2012",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/05/2012",
+"mandante": "Santos",
+"placar": "2x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/05/2012",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/05/2012",
+"mandante": "Ypiranga",
+"placar": "1x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/05/2012",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/05/2012",
+"mandante": "Trem",
+"placar": "2x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/05/2012",
+"mandante": "Oratório",
+"placar": "1x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/05/2012",
+"mandante": "Santos",
+"placar": "2x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/06/2012",
+"mandante": "Santana",
+"placar": "1x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/06/2012",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/06/2012",
+"mandante": "Oratório",
+"placar": "0x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "07/06/2012",
+"mandante": "Santos",
+"placar": "0x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/06/2012",
+"mandante": "Independente",
+"placar": "0x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/06/2012",
+"mandante": "Oratório",
+"placar": "3x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/06/2012",
+"mandante": "Ypiranga",
+"placar": "3x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "14/06/2012",
+"mandante": "Santos",
+"placar": "2x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/06/2012",
+"mandante": "Independente",
+"placar": "3x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "21/07/2012",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/06/2012",
+"mandante": "Ypiranga",
+"placar": "3x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/06/2012",
+"mandante": "Oratório",
+"placar": "0x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/06/2012",
+"mandante": "São José",
+"placar": "1x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/07/2012",
+"mandante": "Oratório",
+"placar": "3x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/07/2012",
+"mandante": "Santos",
+"placar": "1x3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "07/07/2012",
+"mandante": "Independente",
+"placar": "2x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/07/2012",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/07/2012",
+"mandante": "Santana",
+"placar": "1x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "15/07/2012",
+"mandante": "São José",
+"placar": "3x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "17/07/2012",
+"mandante": "Ypiranga",
+"placar": "0x3",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/07/2012",
+"mandante": "Independente",
+"placar": "1x4",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "24/07/2012",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/07/2012",
+"mandante": "São José",
+"placar": "1x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/07/2012",
+"mandante": "Oratório",
+"placar": "1x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/08/2012",
+"mandante": "São José",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+}
+]
+},
+"2013": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2013.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/07/2013",
+"mandante": "Santos",
+"placar": "2x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/07/2013",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/07/2013",
+"mandante": "Independente",
+"placar": "2x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/07/2013",
+"mandante": "São José",
+"placar": "0x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/07/2013",
+"mandante": "Macapá",
+"placar": "1x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/07/2013",
+"mandante": "Ypiranga",
+"placar": "2x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/07/2013",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/07/2013",
+"mandante": "Trem",
+"placar": "3x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/07/2013",
+"mandante": "São José",
+"placar": "1x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/08/2013",
+"mandante": "Independente",
+"placar": "1x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/08/2013",
+"mandante": "São Paulo",
+"placar": "0x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/08/2013",
+"mandante": "Santos",
+"placar": "3x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/08/2013",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/08/2013",
+"mandante": "Macapá",
+"placar": "3x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/08/2013",
+"mandante": "Santos",
+"placar": "0x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/08/2013",
+"mandante": "Independente",
+"placar": "2x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/08/2013",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/08/2013",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/08/2013",
+"mandante": "São Paulo",
+"placar": "3x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/08/2013",
+"mandante": "São José",
+"placar": "4x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/08/2013",
+"mandante": "São Paulo",
+"placar": "0x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/08/2013",
+"mandante": "Santos",
+"placar": "3x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/08/2013",
+"mandante": "Trem",
+"placar": "6x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/08/2013",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/08/2013",
+"mandante": "Independente",
+"placar": "3x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/08/2013",
+"mandante": "Santana",
+"placar": "1x5",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/08/2013",
+"mandante": "São José",
+"placar": "0x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/09/2013",
+"mandante": "Ypiranga",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "09/09/2013",
+"mandante": "Santos",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/09/2013",
+"mandante": "Macapá",
+"placar": "3x4",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "12/09/2013",
+"mandante": "Santos",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/09/2013",
+"mandante": "Independente",
+"placar": "1x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "14/09/2013",
+"mandante": "São Paulo",
+"placar": "0x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "16/09/2013",
+"mandante": "Macapá",
+"placar": "1x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "19/09/2013",
+"mandante": "Santos",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/09/2013",
+"mandante": "Ypiranga",
+"placar": "0x3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "21/09/2013",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "23/09/2013",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "26/09/2013",
+"mandante": "Santos",
+"placar": "2x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/09/2013",
+"mandante": "Independente",
+"placar": "1x2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "28/09/2013",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "02/10/2013",
+"mandante": "Macapá",
+"placar": "2x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/10/2013",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "05/10/2013",
+"mandante": "Ypiranga",
+"placar": "2x3",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "CLASSIFICAÇÃO",
+"data": "07/10/2013",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "10/10/2013",
+"mandante": "Santos",
+"placar": "2x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "FINAL DO CAMPEONATO",
+"data": "12/10/2013",
+"mandante": "Macapá",
+"placar": "2x2",
+"visitante": "Santos",
+"nota": ""
+}
+]
+},
+"2014": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2014.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/03/2014",
+"mandante": "Santos",
+"placar": "1x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/04/2014",
+"mandante": "Santana",
+"placar": "0x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/04/2014",
+"mandante": "São Paulo",
+"placar": "0x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/04/2014",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/04/2014",
+"mandante": "São Paulo",
+"placar": "2x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/04/2014",
+"mandante": "Macapá",
+"placar": "0x3",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "FINAL DO PRIMEIRO TURNO",
+"data": "26/04/2014",
+"mandante": "Santos",
+"placar": "3x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "29/04/2014",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "01/05/2014",
+"mandante": "Macapá",
+"placar": "2x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "03/05/2014",
+"mandante": "Santos",
+"placar": "1x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "06/05/2014",
+"mandante": "Macapá",
+"placar": "1x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "08/05/2014",
+"mandante": "Santos",
+"placar": "1x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "SEGUNDO TURNO",
+"data": "10/05/2014",
+"mandante": "Santana",
+"placar": "1x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SANTOS",
+"data": "17/05/2014",
+"mandante": "SANTOS",
+"placar": "2x0",
+"visitante": "SÃO PAULO",
+"nota": ""
+}
+]
+},
+"2015": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2015.htm",
+"jogos": [
+{
+"fase": "PRIMEIRO TURNO",
+"data": "04/07/2015",
+"mandante": "Santos",
+"placar": "6x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/07/2015",
+"mandante": "São José",
+"placar": "1x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "09/07/2015",
+"mandante": "Trem",
+"placar": "0x2",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "11/07/2015",
+"mandante": "Independente",
+"placar": "1x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/07/2015",
+"mandante": "São José",
+"placar": "3x2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/07/2015",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/07/2015",
+"mandante": "Independente",
+"placar": "1x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/07/2015",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/07/2015",
+"mandante": "Ypiranga",
+"placar": "0x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/07/2015",
+"mandante": "Oratório",
+"placar": "1x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "25/07/2015",
+"mandante": "Trem",
+"placar": "1x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "26/07/2015",
+"mandante": "Ypiranga",
+"placar": "1x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/07/2015",
+"mandante": "Independente",
+"placar": "2x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "30/07/2015",
+"mandante": "Santana",
+"placar": "0x3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "01/08/2015",
+"mandante": "São José",
+"placar": "0x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/08/2015",
+"mandante": "Santana",
+"placar": "1x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/08/2015",
+"mandante": "Oratório",
+"placar": "3x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "06/07/2015",
+"mandante": "Santos",
+"placar": "1x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "08/08/2015",
+"mandante": "Ypiranga",
+"placar": "0x3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "10/08/2015",
+"mandante": "São Paulo",
+"placar": "0x2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "12/08/2015",
+"mandante": "Santos",
+"placar": "1x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "13/07/2015",
+"mandante": "Macapá",
+"placar": "0x0",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "15/08/2015",
+"mandante": "Santana",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "16/08/2015",
+"mandante": "Macapá",
+"placar": "1x0",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "17/08/2015",
+"mandante": "Oratório",
+"placar": "3x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "20/07/2015",
+"mandante": "São José",
+"placar": "0x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "22/08/2015",
+"mandante": "São Paulo",
+"placar": "3x5",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "19/08/2015",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "23/08/2015",
+"mandante": "Macapá",
+"placar": "1x3",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "24/08/2015",
+"mandante": "Oratório",
+"placar": "3x0",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "27/07/2015",
+"mandante": "Santana",
+"placar": "2x4",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "29/08/2015",
+"mandante": "Trem",
+"placar": "1x3",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "31/08/2015",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "02/09/2015",
+"mandante": "Santos",
+"placar": "7x1",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "03/09/2015",
+"mandante": "Independente",
+"placar": "2x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRO TURNO",
+"data": "05/09/2015",
+"mandante": "Ypiranga",
+"placar": "3x1",
+"visitante": "São José",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "10/09/2015",
+"mandante": "Santos",
+"placar": "2x0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "12/09/2015",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "16/09/2015",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "17/09/2015",
+"mandante": "Ypiranga",
+"placar": "0x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SANTOS",
+"data": "21/09/2015",
+"mandante": "SANTOS",
+"placar": "0x1",
+"visitante": "TREM",
+"nota": ""
+},
+{
+"fase": "SANTOS",
+"data": "26/09/2015",
+"mandante": "TREM",
+"placar": "0x1",
+"visitante": "SANTOS",
+"nota": ""
+}
+]
+},
+"2021": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2021.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/07/2021",
+"mandante": "Ypiranga",
+"placar": "2x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/07/2021",
+"mandante": "Santana",
+"placar": "1x1",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/07/2021",
+"mandante": "Independente",
+"placar": "5x0",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/07/2021",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "29/07/2021",
+"mandante": "São Paulo",
+"placar": "1x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/07/2021",
+"mandante": "Santos",
+"placar": "3x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "02/08/2021",
+"mandante": "São Paulo",
+"placar": "1x1",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "04/08/2021",
+"mandante": "Independente",
+"placar": "1x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "05/08/2021",
+"mandante": "Santos",
+"placar": "4x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "07/08/2021",
+"mandante": "Santana",
+"placar": "0x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/08/2021",
+"mandante": "Macapá",
+"placar": "2x6",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "11/08/2021",
+"mandante": "Trem",
+"placar": "2x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/08/2021",
+"mandante": "Santana",
+"placar": "3x4",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "18/08/2021",
+"mandante": "Ypiranga",
+"placar": "2x3",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "19/08/2021",
+"mandante": "Trem",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/08/2021",
+"mandante": "Independente",
+"placar": "1x3",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/08/2021",
+"mandante": "Ypiranga",
+"placar": "5x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "26/08/2021",
+"mandante": "Macapá",
+"placar": "2x4",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/08/2021",
+"mandante": "São Paulo",
+"placar": "3x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/08/2021",
+"mandante": "Trem",
+"placar": "3x0",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "31/08/2021",
+"mandante": "Santos",
+"placar": "4x1",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "04/09/2021",
+"mandante": "Trem",
+"placar": "0x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "14/09/2021",
+"mandante": "Independente",
+"placar": "0x2",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "09/09/2021",
+"mandante": "São Paulo",
+"placar": "1x3",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "17/09/2021",
+"mandante": "Santos",
+"placar": "4x3",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "SEMI FINAL",
+"data": "14/09/2021",
+"mandante": "TREM",
+"placar": "0x0",
+"visitante": "SANTOS",
+"nota": ""
+},
+{
+"fase": "SANTOS",
+"data": "17/09/2021",
+"mandante": "SANTOS",
+"placar": "2x2",
+"visitante": "TREM",
+"nota": ""
+}
+]
+},
+"2022": {
+"url": "https://www.bolanaarea.com/estaduais_ap_2022.htm",
+"jogos": [
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/04/2022",
+"mandante": "Trem",
+"placar": "3x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/04/2022",
+"mandante": "São Paulo",
+"placar": "0x3",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/05/2022",
+"mandante": "Oratório",
+"placar": "0x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "05/05/2022",
+"mandante": "Macapá",
+"placar": "2x5",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "06/05/2022",
+"mandante": "Santana",
+"placar": "0x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "10/05/2022",
+"mandante": "Independente",
+"placar": "3x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/05/2022",
+"mandante": "Oratório",
+"placar": "1x6",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "13/05/2022",
+"mandante": "Santos",
+"placar": "2x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "15/05/2022",
+"mandante": "São Paulo",
+"placar": "1x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "22/05/2022",
+"mandante": "Independente",
+"placar": "3x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "24/05/2022",
+"mandante": "Ypiranga",
+"placar": "3x2",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "25/05/2022",
+"mandante": "Trem",
+"placar": "5x0",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "27/05/2022",
+"mandante": "Santos",
+"placar": "2x1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "28/05/2022",
+"mandante": "Macapá",
+"placar": "1x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "31/05/2022",
+"mandante": "Ypiranga",
+"placar": "2x1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "03/06/2022",
+"mandante": "Santana",
+"placar": "4x0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "04/06/2022",
+"mandante": "São Paulo",
+"placar": "0x4",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "07/06/2022",
+"mandante": "Independente",
+"placar": "2x0",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "08/06/2022",
+"mandante": "Santos",
+"placar": "2x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "09/06/2022",
+"mandante": "Ypiranga",
+"placar": "0x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "11/06/2022",
+"mandante": "São Paulo",
+"placar": "0x6",
+"visitante": "Macapá",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "12/05/2022",
+"mandante": "Santana",
+"placar": "1x5",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "14/06/2022",
+"mandante": "Oratório",
+"placar": "5x2",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "17/06/2022",
+"mandante": "Ypiranga",
+"placar": "3x4",
+"visitante": "São Paulo",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "20/06/2022",
+"mandante": "Santos",
+"placar": "4x1",
+"visitante": "Oratório",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "21/06/2022",
+"mandante": "Macapá",
+"placar": "3x4",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "23/06/2022",
+"mandante": "Independente",
+"placar": "2x2",
+"visitante": "Trem",
+"nota": ""
+},
+{
+"fase": "PRIMEIRA FASE",
+"data": "30/06/2022",
+"mandante": "Trem",
+"placar": "0x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "RODADA ÚNICA",
+"data": "07/07/2022",
+"mandante": "Trem",
+"placar": "2x2",
+"visitante": "Santana",
+"nota": ""
+},
+{
+"fase": "RODADA ÚNICA",
+"data": "08/07/2022",
+"mandante": "Independente",
+"placar": "1x1",
+"visitante": "Santos",
+"nota": ""
+},
+{
+"fase": "INDEPENDENTE",
+"data": "21/07/2022",
+"mandante": "INDEPENDENTE",
+"placar": "2x2",
+"visitante": "TREM",
+"nota": ""
+},
+{
+"fase": "INDEPENDENTE",
+"data": "07/07/2022",
+"mandante": "TREM",
+"placar": "1x1",
+"visitante": "INDEPENDENTE",
+"nota": ""
+}
+]
+}
+}
+}

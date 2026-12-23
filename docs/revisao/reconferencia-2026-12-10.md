@@ -288,3 +288,27 @@ competições que nunca tinham sido revisadas e um reconferiu as 9 antigas (OC2)
 `achados.csv` em 23/12: 2299 achados, 878 abertos (80 altos, 372 médios, 426 baixos), 1129 corrigidos,
 292 `nao-e-erro`. Abertos por dono: África 186, CONCACAF 133, América do Sul 119, Ásia 109,
 Oceania 116, banco e painel 97, Brasil 70, Europa 48.
+
+## 13. Brasil: 13 estaduais novos e reconferência (23/12/2026)
+
+A coleta Brasil mandou o recado de 23/12 (os 27 estaduais prontos). Sete revisores: cinco fizeram a 1ª revisão dos 13
+estaduais que nunca tinham sido revisados e dois (BR4, BR5) reconferiram os já tratados contra o pacote de 10/12 (`773deb0b`).
+
+- **Reconferência (BR4, BR5):** 70 ids, 51 corrigidos, 18 abertos (a maioria espera 2ª fonte ou jornal, D-13), 1
+  `nao-e-erro`. Novos: RC5-142 a RC5-148; o RC5-145 é alto e está NO AR (Cearense: duas edições "1990" no seletor e no
+  Pódio, do agente 1).
+- **1ªs revisões:** bra-rn-1 (14 achados, 3 altos), bra-pb-1 (12, 2), bra-ma-1 (17, 1), bra-se-1 (18, 0), bra-df-1 (16, 2),
+  bra-ms-1 (8, 0), bra-rr-1 (9, 0), bra-ro-1 (11, 1), bra-pi-1 (19, 2), bra-ac-1 (14, 2), bra-es-1 (13, 2), bra-to-1 (9, 1),
+  bra-ap-1 (11, 1): 171 achados, 17 altos. Nenhum está no site; o RN e o PB estão no banco local, iguais ao pacote.
+  Relatórios em `docs/revisao/<slug>.md`.
+- **O que se repete (código comum dos estaduais):** linhas com placar não lidas que somem sem aviso ("W0-0", "WO x 0",
+  "[X won]") e W.O. "1-WO" com o vencedor trocado; rebaixados só pela marca "Relegated"; punições nunca em
+  `ajuste_pontos` (27 pacotes); pênaltis entre parênteses; datas na linha do título; junção com o ogol sem 3ª fonte;
+  fase a mais fundida com a anterior; RC5-014 e RC5-005/006 de volta no código copiado.
+- Decisões D-176 a D-194 respondidas em 23/12 (recomendação; D-178 B: Acre 1919-1946 não oficiais). Recados: seções
+  "Agente 2, coleta Brasil (23/12)" e "Agente 1 (banco e painel), sobre a revisão do Brasil de 23/12" de
+  `recado-rc6-2026-12-15.md`. Roteiro: `revisao/RC6/brutos/brief-bra-23-12.md`.
+
+`achados.csv` em 23/12 (noite): 2477 achados, 982 abertos (90 altos, 409 médios, 483 baixos), 1180 corrigidos,
+315 `nao-e-erro`. Abertos por dono: África 186, Brasil 172, CONCACAF 133, América do Sul 119, Oceania 116, Ásia 109,
+banco e painel 99, Europa 48.

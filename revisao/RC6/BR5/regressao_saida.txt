@@ -1,0 +1,71 @@
+===== bra-al-1: edições 105 -> 105; jogos 3929 -> 3920; clubes 52 -> 52
+  2008: jogos 94 -> 85; gols 295 -> 272; ncl 10 -> 9
+===== bra-am-1: edições 110 -> 110; jogos 3755 -> 3755; clubes 47 -> 47
+  2016: p3 'Rio Negro-AM' -> 'Nacional-AM'
+  2022: p3 'Fast-AM' -> 'Nacional-AM'
+  2023: p3 'Nacional-AM' -> 'Princesa'
+===== bra-ba-1: edições 122 -> 122; jogos 8512 -> 8610; clubes 82 -> 82
+  1916: vice 'Internacional de Cricket' -> 'Fluminense de Salvador'; p2 'Internacional de Cricket' -> 'Fluminense de Salvador'; p3 'Botafogo-BA' -> 'Internacional de Cricket'
+  1949: jogos 45 -> 46; gols 165 -> 167
+  1954: jogos 7 -> 34; gols 16 -> 85; ncl 3 -> 6; fora 7 -> 16
+  1972: vazias 161 -> 7
+  1973: vazias 146 -> 2
+  1978: vazias 85 -> 0
+  1987: p3 'Serrano-BA' -> 'Vitória'; jogos 139 -> 158; gols 321 -> 359; vazias 47 -> 0
+  1990: jogos 59 -> 69; gols 95 -> 124; vazias 15 -> 0
+  1996: jogos 99 -> 140; gols 240 -> 367; vazias 99 -> 0
+  2004: p3 'Catuense' -> 'Poções'
+  2005: p3 'Juazeiro' -> 'Ipitanga'
+  2017: p3 'Vitória da Conquista' -> 'Fluminense-BA'
+  2019: p3 'Vitória da Conquista' -> 'Atlético-BA'
+  2022: p3 'Barcelona de Ilhéus' -> 'Bahia de Feira'
+===== bra-ce-1: edições 112 -> 112; jogos 8598 -> 8596; clubes 57 -> 57
+  1946: vice 'Ceará' -> 'Ferroviário-CE'; p2 'Ceará' -> 'Ferroviário-CE'; p3 'Ferroviário-CE' -> 'Ceará'
+  1961: p3 'Calouros do Ar' -> 'Fortaleza'; jogos 90 -> 88; gols 266 -> 264
+  1991: fora 75 -> 0; ano ('1991', '1991') -> ('1990', '1991')
+  2002: p3 'Limoeiro' -> 'Ferroviário-CE'
+  2007: p3 'Itapipoca' -> 'Ceará'
+  2018: p3 'Atlético Cearense' -> 'Floresta-CE'
+  2019: p3 'Floresta-CE' -> 'Guarany'
+  2025: p3 'Ferroviário-CE' -> 'Maracanã'
+  clubes novos: ['EC Limoeiro']
+  clubes sumidos: ['Esporte Limoeiro']
+===== bra-mt-1: edições 88 -> 88; jogos 4019 -> 4019; clubes 71 -> 71
+  1999: p3 'Diamantino' -> 'Mato Grosso EC'
+  2000: p3 'Mixto' -> 'Berga'
+  2009: p3 'Vila Aurora' -> 'Sorriso EC'
+===== bra-pa-1: edições 114 -> 114; jogos 4664 -> 4659; clubes 67 -> 67
+  2000: p3 'Remo' -> 'Tuna Luso'
+  2002: p3 'Remo' -> 'Ananindeua'
+  2003: fora 0 -> 45
+  2004: jogos 102 -> 101; gols 305 -> 303; fora 0 -> 15
+  2005: p3 'São Raimundo-PA' -> 'Abaeté'; fora 0 -> 30
+  2006: jogos 106 -> 104; gols 325 -> 323; fora 1 -> 45
+  2007: p3 'Ananindeua' -> 'Abaeté'; jogos 145 -> 143; gols 371 -> 368; fora 0 -> 35
+  2020: p3 'Paragominas' -> 'Castanhal'
+  2024: p3 'Águia' -> 'Tuna Luso'
+===== bra-pe-1: edições 112 -> 112; jogos 9111 -> 9314; clubes 71 -> 71
+  1984: jogos 66 -> 155; gols 177 -> 414
+  1987: jogos 83 -> 160; gols 186 -> 375; vazias 1 -> 0
+  1997: jogos 96 -> 112; gols 259 -> 295; ncl 11 -> 12; vazias 27 -> 0
+  1998: p3 'Vitória-PE' -> 'Náutico'; jogos 114 -> 137; gols 337 -> 408; ncl 11 -> 12
+  2007: jogos 92 -> 90; gols 269 -> 266
+  2015: p3 'Sport' -> 'Central'
+  2024: p3 'Retrô FC' -> 'Santa Cruz'
+===== bra-sp-1: edições 135 -> 135; jogos 21849 -> 21849; clubes 112 -> 112
+  1929 LAF: art [('Friedenreich', '29')] -> [('Friedenreich', '16'), ('Nabor', '16')]
+===== bra-sp-2: edições 80 -> 80; jogos 9214 -> 9214; clubes 184 -> 184
+===== bra-serie-c: edições 39 -> 39; jogos 8703 -> 8703; clubes 379 -> 379
+  2008: gols 1068 -> 1065
+  clubes novos: ['Brasília']
+  clubes sumidos: ['Brasília EC']
+===== bra-serie-d: edições 18 -> 18; jogos 6032 -> 6032; clubes 333 -> 333
+  2009: gols 421 -> 418
+  2014: gols 515 -> 506
+  clubes novos: ['Brasília']
+  clubes sumidos: ['Brasília EC']
+===== bra-copa-do-brasil: edições 38 -> 38; jogos 4165 -> 4165; clubes 416 -> 416
+  clubes novos: ['Brasília']
+  clubes sumidos: ['Brasília EC']
+
+TOTAIS (competição, campo): bra-al-1 gols 1, bra-al-1 jogos 1, bra-al-1 ncl 1, bra-am-1 p3 3, bra-ba-1 fora 1, bra-ba-1 gols 5, bra-ba-1 jogos 5, bra-ba-1 ncl 1, bra-ba-1 p2 1, bra-ba-1 p3 7, bra-ba-1 vazias 6, bra-ba-1 vice 1, bra-ce-1 ano 1, bra-ce-1 fora 1, bra-ce-1 gols 1, bra-ce-1 jogos 1, bra-ce-1 p2 1, bra-ce-1 p3 7, bra-ce-1 vice 1, bra-mt-1 p3 3, bra-pa-1 fora 5, bra-pa-1 gols 3, bra-pa-1 jogos 3, bra-pa-1 p3 6, bra-pe-1 gols 5, bra-pe-1 jogos 5, bra-pe-1 ncl 2, bra-pe-1 p3 3, bra-pe-1 vazias 2, bra-serie-c gols 1, bra-serie-d gols 2, bra-sp-1 art 1

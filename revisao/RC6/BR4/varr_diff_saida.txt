@@ -1,0 +1,325 @@
+# bra-rj-1: antes 37, agora 8, novas 0, saíram 29
+  FICA clube 2 jogos no mesmo dia: 1924 AMEA 1924-10-19 Fluminense: América-RJ 0-3 Fluminense; Fluminense 7-0 SC Brasil-RJ
+  FICA clube 2 jogos no mesmo dia: 1924 AMEA 1924-10-19 SC Brasil-RJ: Hellênico 4-3 SC Brasil-RJ; Fluminense 7-0 SC Brasil-RJ
+  FICA clube 2 jogos no mesmo dia: 1959 1959-12-20 Botafogo: Botafogo 3-3 Fluminense; Botafogo 2-0 Bangu
+  FICA clube 2 jogos no mesmo dia: 1979 1979-06-14 Americano-RJ: Bonsucesso 2-2 Americano-RJ; Botafogo 0-0 Americano-RJ
+  FICA clube 2 jogos no mesmo dia: 1979 1979-06-14 Botafogo: Botafogo 7-1 AD Niterói; Botafogo 0-0 Americano-RJ
+  FICA clube 2 jogos no mesmo dia: 1983 1983-08-25 Bangu: Bangu 2-2 Vasco; América-RJ 1-3 Bangu
+  FICA clube 2 jogos no mesmo dia: 1983 1983-08-25 Vasco: Bangu 2-2 Vasco; São Cristóvão 0-2 Vasco
+  FICA clube 2 jogos no mesmo dia: 2007 2007-03-04 Madureira: Madureira 1-0 Vasco; Flamengo 0-1 Madureira
+# bra-rs-1: antes 166, agora 119, novas 37, saíram 84
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 14 de Julho-PF: Juventude 1-0 14 de Julho-PF; Novo Hamburgo 1-0 14 de Julho-PF
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Avenida: Avenida 3-0 Cachoeira; Avenida 2-1 Guarany de Bagé
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Bagé: Bagé 0-1 SE São Borja; Brasil de Pelotas 1-0 Bagé
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Brasil de Pelotas: Brasil de Pelotas 0-0 Grêmio; Brasil de Pelotas 1-0 Bagé
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Cachoeira: Avenida 3-0 Cachoeira; Cachoeira 0-0 Riograndense
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Caxias: Gaúcho 0-0 Caxias; Caxias 1-1 Esportivo-RS
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Esportivo-RS: Esportivo-RS 2-0 Riograndense; Caxias 1-1 Esportivo-RS
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Farroupilha: Novo Hamburgo 1-0 Farroupilha; Grêmio 3-1 Farroupilha
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Gaúcho: Gaúcho 0-0 Caxias; Estrela-RS 1-1 Gaúcho
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Grêmio: Brasil de Pelotas 0-0 Grêmio; Grêmio 3-1 Farroupilha
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Inter de Santa Maria: Inter de Santa Maria 1-0 Pelotas; Inter de Santa Maria 0-0 Juventude
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Juventude: Juventude 1-0 14 de Julho-PF; Inter de Santa Maria 0-0 Juventude
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Novo Hamburgo: Novo Hamburgo 1-0 Farroupilha; Novo Hamburgo 1-0 14 de Julho-PF
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 Riograndense: Esportivo-RS 2-0 Riograndense; Cachoeira 0-0 Riograndense
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 SE São Borja: Bagé 0-1 SE São Borja; SE São Borja 0-0 São Paulo-RS
+  NOVA clube 2 jogos no mesmo dia: 1979 1979-04-01 São Paulo-RS: Internacional 1-2 São Paulo-RS; SE São Borja 0-0 São Paulo-RS
+  NOVA data fora da temporada: 1973 1972-08-13 Santa Cruz-RS 3-3 Inter de Santa Maria [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-08-20 Brasil de Pelotas 1-0 AE Santo Ângelo [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-08-20 Inter de Santa Maria 2-1 Guarany de Bagé [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-08-27 Esportivo-RS 0-0 Bagé [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-03 Bagé 0-0 Caxias [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-03 Brasil de Pelotas 0-1 Aimoré [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-03 Esportivo-RS 0-0 AE Santo Ângelo [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-03 Inter de Santa Maria 2-0 Pelotas [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-07 Caxias 1-0 Brasil de Pelotas [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-07 Gaúcho 2-1 Inter de Santa Maria [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-10 Aimoré 2-0 Atlético-RS [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-10 Inter de Santa Maria 2-0 Riograndense [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-13 Atlético-RS 1-0 Avenida [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-17 Atlético-RS 1-1 AE Santo Ângelo [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-17 Avenida 0-3 Brasil de Pelotas [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-17 Inter de Santa Maria 0-0 Ypiranga-RS [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-20 Bagé 1-1 Atlético-RS [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-20 Fluminense-RS 1-0 Inter de Santa Maria [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-24 Brasil de Pelotas 1-0 Atlético-RS [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-24 Novo Hamburgo 1-0 Inter de Santa Maria [Primeira fase]
+  NOVA data fora da temporada: 1973 1972-09-27 Cachoeira 0-0 Atlético-RS [Primeira fase]
+  FICA clube 2 jogos no mesmo dia: 1927 1927-08-14 Gaúcho: Gaúcho 7-1 Italo-Brasileiro; Gaúcho 3-1 Guarani de Alegrete
+  FICA clube 2 jogos no mesmo dia: 1928 1928-09-23 Arranca: Grêmio Ijuhyense 1-4 Arranca; Gaúcho 4-2 Arranca
+  FICA clube 2 jogos no mesmo dia: 1928 1928-09-23 Grêmio Ijuhyense: Grêmio Ijuhyense 4-3 Grêmio Santoangelense; Grêmio Ijuhyense 1-4 Arranca
+  FICA clube 2 jogos no mesmo dia: 1953 1953-11-01 Guarany de Bagé: Brasil de Pelotas 6-1 Guarany de Bagé; Guarany de Bagé 2-1 Uruguaiana
+  FICA clube 2 jogos no mesmo dia: 1993 1993-03-03 Guarany-RS: Guarany-RS 1-1 Lajeadense; Dínamo de Santa Rosa 2-3 Guarany-RS
+  FICA clube 2 jogos no mesmo dia: 1993 1993-03-28 Santa Cruz-RS: Santa Cruz-RS 2-2 Brasil de Pelotas; Santa Cruz-RS 1-1 Ypiranga-RS
+  FICA clube 2 jogos no mesmo dia: 1994 1994-12-06 Juventude: Juventude 4-1 GA Guarany; Juventude 1-0 Ypiranga-RS
+  FICA clube 2 jogos no mesmo dia: 1994 1994-12-11 Grêmio: Grêmio 0-0 Aimoré; Grêmio 4-3 Santa Cruz-RS; Grêmio 1-0 Brasil de Pelotas
+  FICA clube 2 jogos no mesmo dia: 1994 1994-12-17 Juventude: Juventude 2-2 Veranópolis; Juventude 5-1 Santa Cruz-RS
+  FICA clube 2 jogos no mesmo dia: 1995 1995-06-18 Brasil de Farroupilha: Veranópolis 1-1 Brasil de Farroupilha; Ypiranga-RS 2-0 Brasil de Farroupilha; Grêmio Santanense 0-0 Brasil de Farroupilha
+  FICA clube 2 jogos no mesmo dia: 1995 1995-06-18 Veranópolis: Veranópolis 1-1 Brasil de Farroupilha; Santa Cruz-RS 0-0 Veranópolis
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 15 de Novembro: Veranópolis 3-1 15 de Novembro; Glória 2-1 15 de Novembro
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 Esportivo-RS: Esportivo-RS 3-3 Pelotas; Guarani V. Aires 2-1 Esportivo-RS
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 Glória: Passo Fundo 1-1 Glória; Glória 2-1 15 de Novembro
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 Palmeirense: São José-RS 2-2 Palmeirense; São Luiz 4-0 Palmeirense
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 Passo Fundo: Passo Fundo 1-1 Glória; Santa Cruz-RS 3-0 Passo Fundo
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 Pelotas: Esportivo-RS 3-3 Pelotas; Pelotas 1-3 Santo Ângelo
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 São Gabriel: São Gabriel 2-1 São Luiz; São José-RS 2-1 São Gabriel
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 São José-RS: São José-RS 2-2 Palmeirense; São José-RS 2-1 São Gabriel
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 São Luiz: São Gabriel 2-1 São Luiz; São Luiz 4-0 Palmeirense
+  FICA clube 2 jogos no mesmo dia: 2003 2003-05-04 Veranópolis: Veranópolis 3-1 15 de Novembro; Veranópolis 1-2 Grêmio São José
+  FICA data fora da temporada: 1959 1960-05-01 Farroupilha 1-0 Santa Cruz-RS [Fase única]
+  FICA data fora da temporada: 1959 1960-05-01 Grêmio 4-0 Cruzeiro (São Gabriel) [Fase única]
+  FICA data fora da temporada: 1959 1960-05-08 Cruzeiro (São Gabriel) 0-1 Farroupilha [Fase única]
+  FICA data fora da temporada: 1959 1960-05-08 Santa Cruz-RS 0-1 Grêmio [Fase única]
+  FICA data fora da temporada: 1959 1960-05-15 Farroupilha 2-3 Grêmio [Fase única]
+  FICA data fora da temporada: 1959 1960-05-15 Santa Cruz-RS 3-2 Cruzeiro (São Gabriel) [Fase única]
+  FICA data fora da temporada: 1973 1972-08-13 AE Santo Ângelo 0-0 Caxias [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-13 Aimoré 2-1 Cachoeira [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-13 Esportivo-RS 1-1 Brasil de Pelotas [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-13 Fluminense-RS 0-0 Novo Hamburgo [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-13 Gaúcho 2-1 Riograndense [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-13 Guarany de Bagé 0-0 Ypiranga-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-20 Avenida 0-2 Esportivo-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-20 Caxias 2-1 Aimoré [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-20 Riograndense 3-0 Fluminense-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-23 Cachoeira 0-1 São José-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-23 Cruzeiro-RS 1-0 Santa Cruz-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-27 Gaúcho 4-1 Novo Hamburgo [Primeira fase]
+  FICA data fora da temporada: 1973 1972-08-27 Santa Cruz-RS 1-0 Riograndense [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-03 Guarany de Bagé 2-4 Gaúcho [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-03 Novo Hamburgo 2-1 Santa Cruz-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-03 Ypiranga-RS 0-1 Fluminense-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 AE Santo Ângelo 2-0 Avenida [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 Cachoeira 1-1 Bagé [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 Novo Hamburgo 0-2 Cruzeiro-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 Pelotas 3-0 Fluminense-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 Riograndense 0-0 Ypiranga-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 Santa Cruz-RS 1-0 Guarany de Bagé [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-07 São José-RS 0-2 Aimoré [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 AE Santo Ângelo 2-0 São José-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Avenida 1-3 Caxias [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Brasil de Pelotas 2-0 Bagé [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Esportivo-RS 4-1 Cachoeira [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Fluminense-RS 3-1 Santa Cruz-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Gaúcho 1-1 Pelotas [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Guarany de Bagé 1-1 Novo Hamburgo [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-10 Ypiranga-RS 1-1 Cruzeiro-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-13 Pelotas 1-0 Cruzeiro-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-13 São José-RS 1-0 Bagé [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-13 Ypiranga-RS 1-2 Gaúcho [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-16 Cruzeiro-RS 0-0 Fluminense-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-16 Santa Cruz-RS 2-1 Gaúcho [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-16 São José-RS 0-1 Esportivo-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-17 Bagé 2-1 Aimoré [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-17 Caxias 2-0 Cachoeira [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-17 Pelotas 1-1 Guarany de Bagé [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-17 Riograndense 1-2 Novo Hamburgo [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-20 AE Santo Ângelo 2-0 Cachoeira [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-20 Aimoré 2-0 Avenida [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-20 Guarany de Bagé 1-1 Cruzeiro-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-20 São José-RS 0-2 Brasil de Pelotas [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Aimoré 3-1 Esportivo-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Bagé 0-1 AE Santo Ângelo [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Cachoeira 0-0 Avenida [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Caxias 0-0 São José-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Cruzeiro-RS 1-1 Gaúcho [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Fluminense-RS 2-0 Guarany de Bagé [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Riograndense 1-2 Pelotas [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-24 Ypiranga-RS 1-0 Santa Cruz-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-27 Avenida 1-1 São José-RS [Primeira fase]
+  FICA data fora da temporada: 1973 1972-09-30 Novo Hamburgo 1-0 Pelotas [Primeira fase]
+# bra-pr-1: antes 343, agora 65, novas 7, saíram 285
+  NOVA clube 2 jogos no mesmo dia: 1963 1963-11-17 Cambará: Cambará 2-0 Jacarezinho; Guarani (Bandeirantes) 1-3 Cambará
+  NOVA clube 2 jogos no mesmo dia: 1963 1963-11-17 Guarani (Bandeirantes): Guarani (Bandeirantes) 3-2 Ribeirão Claro; Guarani (Bandeirantes) 1-3 Cambará
+  NOVA clube 2 jogos no mesmo dia: 1987 1987-03-11 Coritiba: Londrina 2-0 Coritiba; Grêmio Maringá 0-0 Coritiba
+  NOVA clube 2 jogos no mesmo dia: 1987 1987-03-11 Grêmio Maringá: Athletico-PR 1-0 Grêmio Maringá; Grêmio Maringá 0-0 Coritiba
+  NOVA clube 2 jogos no mesmo dia: 1987 1987-05-20 Grêmio Maringá: Apucarana 1-1 Grêmio Maringá; Coritiba 0-0 Grêmio Maringá
+  NOVA data fora da temporada: 1961 1962-06-08 VII de Setembro 2-0 Guarani (Bandeirantes) [Fase única]
+  NOVA data fora da temporada: 1961 1962-06-25 Araucaria/SAP 4-3 Operário (Cambará) [Fase única]
+  FICA clube 2 jogos no mesmo dia: 1916 1917-01-21 Britânia: Britânia 4-0 América de Paranaguá; Coritiba 2-1 Britânia
+  FICA clube 2 jogos no mesmo dia: 1933 1933-10-01 Coritiba: Britânia 0-1 Coritiba; Coritiba 4-0 Nova Rússia
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Athletico-PR: Coritiba 2-1 Athletico-PR; Athletico-PR 2-5 Juventus-PR
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Britânia: Britânia 1-1 Água Verde; Ferroviário-PR 2-1 Britânia
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Coritiba: Coritiba 2-1 Athletico-PR; Ferroviário-PR 2-1 Coritiba; Ferroviário-PR 6-4 Coritiba
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Ferroviário-PR: Ferroviário-PR 2-1 Coritiba; Ferroviário-PR 2-1 Britânia; Ferroviário-PR 6-4 Coritiba
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Juventus-PR: Juventus-PR 3-3 Palestra Itália; Athletico-PR 2-5 Juventus-PR
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Palestra Itália: Juventus-PR 3-3 Palestra Itália; Palestra Itália 4-2 Água Verde
+  FICA clube 2 jogos no mesmo dia: 1938 1938-06-19 Água Verde: Britânia 1-1 Água Verde; Palestra Itália 4-2 Água Verde
+  FICA clube 2 jogos no mesmo dia: 1945 1945-08-05 Athletico-PR: Athletico-PR 2-0 Palestra Itália; Juventus-PR 0-1 Athletico-PR
+  FICA clube 2 jogos no mesmo dia: 1962 1963-02-10 Comercial-PR: Nacional-PR 4-2 Comercial-PR; Londrina 1-0 Comercial-PR
+  FICA clube 2 jogos no mesmo dia: 1969 1969-05-18 Primavera-PR: Apucarana 4-0 Primavera-PR; Primavera-PR 3-1 Paraná EC
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 Athletico-PR: União Bandeirante 0-1 Athletico-PR; Athletico-PR 1-1 Coritiba
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 Cascavel FC: União Bandeirante 3-1 Cascavel FC; Mourãoense 0-3 Cascavel FC
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 Iguaçu: Iguaçu 0-0 Londrina; Iguaçu 0-0 Colorado-PR
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 Londrina: Iguaçu 0-0 Londrina; Rio Branco-PR 1-1 Londrina
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 Mourãoense: Rio Branco-PR 2-0 Mourãoense; Mourãoense 0-3 Cascavel FC
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 Rio Branco-PR: Rio Branco-PR 2-0 Mourãoense; Rio Branco-PR 1-1 Londrina
+  FICA clube 2 jogos no mesmo dia: 1972 1972-06-11 União Bandeirante: União Bandeirante 0-1 Athletico-PR; União Bandeirante 3-1 Cascavel FC
+  FICA clube 2 jogos no mesmo dia: 1974 1974-11-10 Paranavaí: Paranavaí 1-5 Athletico-PR; Rio Branco-PR - Paranavaí
+  FICA clube 2 jogos no mesmo dia: 1974 1974-11-10 Rio Branco-PR: Rio Branco-PR 2-0 Umuarama; Rio Branco-PR - Paranavaí
+  FICA clube 2 jogos no mesmo dia: 1979 1979-06-24 Rio Branco-PR: Matsubara 1-0 Rio Branco-PR; Iguaçu 3-3 Rio Branco-PR
+  FICA clube 2 jogos no mesmo dia: 1979 1979-07-22 Grêmio Maringá: Athletico-PR 2-0 Grêmio Maringá; Grêmio Maringá 0-0 Matsubara
+  FICA clube 2 jogos no mesmo dia: 1985 1985-08-18 Athletico-PR: Pinheiros-PR 0-1 Athletico-PR; Coritiba 3-1 Athletico-PR
+  FICA clube 2 jogos no mesmo dia: 1992 1992-07-19 Batel: Iguaçu 1-0 Batel; Foz do Iguaçu EC 1-0 Batel
+  FICA clube 2 jogos no mesmo dia: 1995 1995-05-05 Apucarana: Paraná 2-0 Apucarana; Francisco Beltrão 2-0 Apucarana
+  FICA data fora da temporada: 1938 1939-05-07 Operário-PR 1-3 Ferroviário-PR [Final]
+  FICA data fora da temporada: 1938 1939-06-04 Ferroviário-PR 9-2 Operário-PR [Final]
+  FICA data fora da temporada: 1956 1957-05-04 Britânia 0-3 Guarani-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-05 Coritiba 3-0 Caramuru [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-05 Ferroviário-PR 2-2 Monte Alegre [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-05 Operário-PR 3-1 Athletico-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-05 Rio Branco-PR 6-1 Água Verde [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-11 Bloco Morgenau 3-5 Rio Branco-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-12 Caramuru 2-0 Palestra Itália [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-12 Ferroviário-PR 0-2 Guarani-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-12 Monte Alegre 2-3 Athletico-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-12 Operário-PR 2-0 Água Verde [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-19 Athletico-PR 2-2 Rio Branco-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-19 Guarani-PR 2-1 Coritiba [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-19 Monte Alegre 4-2 Britânia [2º Turno]
+  FICA data fora da temporada: 1956 1957-05-25 Britânia 1-3 Ferroviário-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-06-26 Coritiba 3-1 Athletico-PR [2º Turno]
+  FICA data fora da temporada: 1956 1957-06-26 Rio Branco-PR 3-0 Operário-PR [2º Turno]
+  FICA data fora da temporada: 1961 1962-05-11 Pindorama-PR 3-0 Araucaria/SAP [Fase única]
+  FICA data fora da temporada: 1961 1962-06-08 Cambaraense 1-1 Araucaria/SAP [Fase única]
+  FICA data fora da temporada: 1961 1962-06-25 Santa Mariana 4-1 VII de Setembro [Fase única]
+  FICA data fora da temporada: 1961 1962-08-05 Jacarezinho 2-2 Operário-PR [Fase final]
+  FICA data fora da temporada: 1961 1962-08-12 Jacarezinho 1-2 Comercial-PR [Fase final]
+  FICA data fora da temporada: 1961 1962-08-19 Operário-PR 8-1 Jacarezinho [Fase final]
+  FICA data fora da temporada: 1961 1962-08-22 Operário-PR 3-0 Comercial-PR [Fase final]
+  FICA data fora da temporada: 1961 1962-08-27 Comercial-PR 2-0 Jacarezinho [Fase final]
+  FICA data fora da temporada: 1961 1962-09-08 Comercial-PR 2-1 Operário-PR [Fase final]
+  FICA data fora da temporada: 1962 1963-05-17 Coritiba 3-2 Ferroviário-PR [Fase única]
+  FICA data fora da temporada: 1962 1963-05-24 Ferroviário-PR 3-0 Coritiba [Fase única]
+  FICA data fora da temporada: 1962 1963-05-31 Coritiba 1-0 Ferroviário-PR [Fase única]
+  FICA data fora da temporada: 1962 1963-06-06 VII de Setembro 3-1 Tavorense [Fase única]
+  FICA jogo repetido (mesmo dia, mesmos clubes) x2: 1938 1938-06-19 Coritiba x Ferroviário-PR
+# bra-mg-1: antes 107, agora 73, novas 4, saíram 38
+  NOVA clube 2 jogos no mesmo dia: 1959 1959-07-05 Curvelo: Curvelo 3-1 Guarani-MG; Democrata-SL 3-0 Curvelo
+  NOVA clube 2 jogos no mesmo dia: 1959 1959-07-05 Guarani-MG: Curvelo 3-1 Guarani-MG; Guarani-MG 2-1 Asas
+  NOVA clube 2 jogos no mesmo dia: 1974 1974-08-21 Cruzeiro: Cruzeiro 0-0 Villa Nova-MG; Cruzeiro 5-0 Atl. Três Corações
+  NOVA jogo repetido (mesmo dia, mesmos clubes) x2: 1940 1940-12-29 Atlético-MG x Cruzeiro
+  FICA clube 2 jogos no mesmo dia: 1933 1933-12-10 Sport-MG: Sport-MG - Siderúrgica; Sport-MG 3-5 Tupynambás
+  FICA clube 2 jogos no mesmo dia: 1959 1959-07-05 Asas: Asas 1-2 Bela Vista-MG; Pedro Leopoldo FC 3-2 Asas; Guarani-MG 2-1 Asas
+  FICA clube 2 jogos no mesmo dia: 1974 1974-08-21 Atl. Três Corações: Atl. Três Corações 0-0 Valeriodoce; Uberlândia 1-1 Atl. Três Corações; Cruzeiro 5-0 Atl. Três Corações
+  FICA clube 2 jogos no mesmo dia: 1976 1976-07-25 América-MG: América-MG 5-1 Guarani-MG; América-MG - Uberlândia
+  FICA clube 2 jogos no mesmo dia: 1976 1976-07-25 Atlético-MG: Atlético-MG 1-1 Cruzeiro; Atlético-MG - Caldense
+  FICA clube 2 jogos no mesmo dia: 1976 1976-07-25 Caldense: Caldense 1-0 Uberlândia; Atlético-MG - Caldense
+  FICA clube 2 jogos no mesmo dia: 1976 1976-07-25 Cruzeiro: Atlético-MG 1-1 Cruzeiro; Cruzeiro - Guarani-MG
+  FICA clube 2 jogos no mesmo dia: 1976 1976-07-25 Guarani-MG: América-MG 5-1 Guarani-MG; Cruzeiro - Guarani-MG
+  FICA clube 2 jogos no mesmo dia: 1976 1976-07-25 Uberlândia: Caldense 1-0 Uberlândia; América-MG - Uberlândia
+  FICA clube 2 jogos no mesmo dia: 1981 1981-06-18 Uberaba: América-MG 1-0 Uberaba; Democrata-GV 1-1 Uberaba
+  FICA clube 2 jogos no mesmo dia: 1985 1985-08-18 Cruzeiro: Cruzeiro 0-0 América-MG; Cruzeiro 4-2 Uberaba
+  FICA clube 2 jogos no mesmo dia: 1988 1988-06-26 Cruzeiro: Rio Branco-MG 1-0 Cruzeiro; América-MG 2-2 Cruzeiro
+  FICA data fora da temporada: 1955 1956-05-06 Villa Nova-MG 1-3 Democrata-SL [Fase final]
+  FICA data fora da temporada: 1955 1956-05-10 Atlético-MG 4-1 Villa Nova-MG [Fase final]
+  FICA data fora da temporada: 1955 1956-05-13 Democrata-SL 0-1 Atlético-MG [Fase final]
+  FICA data fora da temporada: 1955 1956-05-20 Atlético-MG 4-0 Democrata-SL [Fase final]
+  FICA data fora da temporada: 1955 1956-05-25 Democrata-SL 2-1 Villa Nova-MG [Fase final]
+  FICA data fora da temporada: 1955 1956-06-03 Atlético-MG 3-0 Villa Nova-MG [Fase final]
+  FICA data fora da temporada: 1956 1957-05-02 América-MG 2-2 Democrata-SL [Segunda fase]
+  FICA data fora da temporada: 1956 1957-05-05 Sete de Setembro-MG 3-1 Meridional [Segunda fase]
+  FICA data fora da temporada: 1956 1957-05-05 Villa Nova-MG 2-0 América-MG [Segunda fase]
+  FICA data fora da temporada: 1956 1957-05-12 Atlético-MG 1-0 América-MG [Segunda fase]
+  FICA data fora da temporada: 1956 1957-05-19 Sete de Setembro-MG 2-4 América-MG [Segunda fase]
+  FICA data fora da temporada: 1956 1957-05-23 Atlético-MG 1-1 Cruzeiro [Final]
+  FICA data fora da temporada: 1956 1957-05-26 Cruzeiro 0-0 Atlético-MG [Final]
+  FICA data fora da temporada: 1956 1957-06-02 Cruzeiro 0-1 Atlético-MG [Final]
+  FICA data fora da temporada: 1961 1962-05-13 Renascença 2-3 Bela Vista-MG [Primeira fase - Desempate]
+  FICA data fora da temporada: 1961 1962-05-17 Bela Vista-MG 1-4 Renascença [Primeira fase - Desempate]
+  FICA data fora da temporada: 1961 1962-05-19 Renascença 2-0 Bela Vista-MG [Primeira fase - Desempate]
+  FICA data fora da temporada: 1972 1971-08-07 Atl. Três Corações 1-1 Caldense [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-07 Fabril 1-0 Flamengo FC-MG [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-08 Cassimiro de Abreu 6-0 Formiga [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-08 Fluminense-MG 1-1 União Tijucana [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-08 Nacional Atl. Muriaé 1-0 Democrata-SL [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-08 Uberaba 2-0 Araguari [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-15 Caldense 1-1 Fabril [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-15 Democrata-SL 2-1 Cassimiro de Abreu [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-15 Flamengo FC-MG 0-0 Atl. Três Corações [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-15 Formiga 0-3 Nacional Atl. Muriaé [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-15 Nacional Uberaba 0-1 Fluminense-MG [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-15 União Tijucana 0-2 Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-22 Araguari 3-1 União Tijucana [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-22 Cassimiro de Abreu 1-1 Nacional Atl. Muriaé [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-22 Democrata-SL 2-0 Formiga [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-22 Fabril 1-1 Atl. Três Corações [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-22 Flamengo FC-MG 3-0 Caldense [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-22 Nacional Uberaba 2-0 Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-28 Araguari 2-2 Fluminense-MG [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-08-29 União Tijucana 2-3 Nacional Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-07 Fluminense-MG 2-1 Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-07 Nacional Uberaba 2-0 Araguari [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-12 Araguari 1-1 Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-12 Caldense 1-0 Atl. Três Corações [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-12 Democrata-SL 1-0 Nacional Atl. Muriaé [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-12 Flamengo FC-MG 2-1 Fabril [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-12 Formiga 0-3 Cassimiro de Abreu [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-12 União Tijucana 0-1 Fluminense-MG [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-19 Atl. Três Corações 2-0 Flamengo FC-MG [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-19 Cassimiro de Abreu 0-1 Democrata-SL [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-19 Fabril 0-3 Caldense [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-19 Fluminense-MG 1-0 Nacional Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-19 Nacional Atl. Muriaé 2-1 Formiga [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-19 Uberaba 3-0 União Tijucana [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-26 Atl. Três Corações 1-0 Fabril [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-26 Caldense 1-0 Flamengo FC-MG [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-26 Formiga 0-3 Democrata-SL [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-26 Nacional Atl. Muriaé 1-0 Cassimiro de Abreu [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-26 Uberaba 1-1 Nacional Uberaba [Fase classificatória]
+  FICA data fora da temporada: 1972 1971-09-26 União Tijucana 2-1 Araguari [Fase classificatória]
+# bra-sc-1: antes 113, agora 39, novas 13, saíram 87
+  NOVA data fora da temporada: 1929 1930-05-13 Adolpho Konder 3-7 Caxias-SC [Fase única]
+  NOVA data fora da temporada: 1939 1940-05-17 Figueirense 5-3 Pery Ferroviário [Final]
+  NOVA data fora da temporada: 1951 1952-05-04 Avaí 4-0 Estivadores [Quartas de final]
+  NOVA data fora da temporada: 1951 1952-05-11 Hercílio Luz 1-2 Avaí [Primeira fase]
+  NOVA data fora da temporada: 1960 1961-06-18 Metropol 5-2 Caxias-SC [1º Turno]
+  NOVA data fora da temporada: 1960 1961-06-25 Comercial-SC 1-2 Metropol [1º Turno]
+  NOVA data fora da temporada: 1960 1961-07-02 Caxias-SC 4-1 Metropol [2º Turno]
+  NOVA data fora da temporada: 1960 1961-07-09 Metropol 3-1 Comercial-SC [2º Turno]
+  NOVA data fora da temporada: 1960 1961-07-16 Marcílio Dias 0-2 Metropol [2º Turno]
+  NOVA data fora da temporada: 1962 1963-05-05 Marcílio Dias 1-2 Metropol [2º Turno]
+  NOVA data fora da temporada: 1962 1963-05-12 Metropol 0-0 Almirante Barroso [2º Turno]
+  NOVA data fora da temporada: 1962 1963-05-19 Metropol 1-0 Carlos Renaux [2º Turno]
+  NOVA data fora da temporada: 1962 1963-05-26 América-SC 1-3 Metropol [2º Turno]
+  FICA clube 2 jogos no mesmo dia: 1950 1951-03-11 Figueirense: Figueirense 5-0 Ferroviário-SC; Carlos Renaux 1-0 Figueirense
+  FICA clube 2 jogos no mesmo dia: 1959 1959-07-04 América-SC: Vasto Verde 1-4 América-SC; América-SC 5-0 Seleto-SC; Blumenau 2-1 América-SC; América-SC 3-0 Baependi; América-SC 1-0 Caxias-SC
+  FICA clube 2 jogos no mesmo dia: 1959 1959-07-04 Baependi: Baependi 4-2 Seleto-SC; América-SC 3-0 Baependi
+  FICA clube 2 jogos no mesmo dia: 1959 1959-07-04 Seleto-SC: Baependi 4-2 Seleto-SC; América-SC 5-0 Seleto-SC
+  FICA clube 2 jogos no mesmo dia: 1959 1959-07-25 América-SC: América-SC 5-1 Vasto Verde; Seleto-SC 0-4 América-SC; América-SC 4-1 Blumenau
+  FICA clube 2 jogos no mesmo dia: 1964 1964-03-29 Guarani (Blumenau): Olímpico-SC 2-1 Guarani (Blumenau); Santa Cruz-SC 4-1 Guarani (Blumenau)
+  FICA clube 2 jogos no mesmo dia: 1981 1981-07-19 Chapecoense: Chapecoense 1-1 Avaí; Paysandu-SC 4-3 Chapecoense
+  FICA clube 2 jogos no mesmo dia: 1992 1992-09-29 Concórdia: Figueirense 2-0 Concórdia; Concórdia 1-0 Juventus Jaraguá
+  FICA clube 2 jogos no mesmo dia: 1992 1992-09-29 Figueirense: Figueirense 2-0 Concórdia; Internacional-SC 1-0 Figueirense
+  FICA data fora da temporada: 1939 1940-05-03 Caxias-SC 1-2 Pery Ferroviário [Fase regional]
+  FICA data fora da temporada: 1939 1940-05-03 Figueirense 5-4 Hercílio Luz [Fase regional]
+  FICA data fora da temporada: 1949 1950-05-07 Avaí 1-4 Olímpico-SC [Final]
+  FICA data fora da temporada: 1950 1951-06-03 Figueirense 5-0 Ferroviário-SC [Fase única]
+  FICA data fora da temporada: 1951 1952-05-04 Aliados 2-2 Cruzeiro-SC [Segunda fase]
+  FICA data fora da temporada: 1951 1952-05-04 Duque de Caxias-SC 2-4 Olímpico-SC [Segunda fase]
+  FICA data fora da temporada: 1951 1952-05-25 América-SC 4-1 Olímpico-SC [Primeira fase]
+  FICA data fora da temporada: 1951 1952-06-01 Avaí 3-2 Hercílio Luz [Segunda fase]
+  FICA data fora da temporada: 1951 1952-06-01 Olímpico-SC 3-4 América-SC [Segunda fase]
+  FICA data fora da temporada: 1951 1952-06-08 América-SC 1-1 Avaí [Final]
+  FICA data fora da temporada: 1951 1952-06-15 Avaí 0-4 América-SC [Final]
+  FICA data fora da temporada: 1957 1958-05-18 Carlos Renaux 6-1 Sadia [Semifinal]
+  FICA data fora da temporada: 1957 1958-05-18 Hercílio Luz 3-1 Ypiranga-SC [Semifinal]
+  FICA data fora da temporada: 1957 1958-05-25 Carlos Renaux 3-1 Hercílio Luz [Final]
+  FICA data fora da temporada: 1957 1958-06-01 Hercílio Luz 4-2 Carlos Renaux [Final]
+  FICA data fora da temporada: 1957 1958-06-08 Hercílio Luz 2-0 Carlos Renaux [Final]
+  FICA data fora da temporada: 1980 1981-05-28 Marcílio Dias 0-1 Figueirense [Fase final]
+# bra-go-1: antes 21, agora 15, novas 0, saíram 6
+  FICA clube 2 jogos no mesmo dia: 1964 1964-06-17 São Luís: São Luís 1-0 Anapolina; Botafogo de Buriti Alegre 1-0 São Luís
+  FICA clube 2 jogos no mesmo dia: 1964 1964-11-08 Atlético-GO: Atlético-GO 5-2 São Luís; Atlético-GO 2-0 Anápolis
+  FICA clube 2 jogos no mesmo dia: 1964 1964-11-21 Anápolis: Anápolis 0-1 Ferroviário-GO; Anápolis 7-1 São Luís
+  FICA clube 2 jogos no mesmo dia: 1970 1970-12-13 CRAC: CRAC 0-1 Itumbiara; Jataiense - CRAC
+  FICA clube 2 jogos no mesmo dia: 1970 1970-12-13 Jataiense: Jataiense 0-1 Inhumas; Jataiense - CRAC
+  FICA clube 2 jogos no mesmo dia: 1978 1978-10-01 Anápolis: Goiatuba EC 1-0 Anápolis; Jataiense 1-3 Anápolis
+  FICA clube 2 jogos no mesmo dia: 1978 1978-12-13 Goiatuba EC: Rio Verde-GO 3-2 Goiatuba EC; Ipiranga-GO - Goiatuba EC
+  FICA clube 2 jogos no mesmo dia: 1978 1978-12-13 Ipiranga-GO: Ipiranga-GO - Goiatuba EC; Ipiranga-GO - Rio Verde-GO
+  FICA clube 2 jogos no mesmo dia: 1978 1978-12-13 Rio Verde-GO: Rio Verde-GO 3-2 Goiatuba EC; Ipiranga-GO - Rio Verde-GO
+  FICA clube 2 jogos no mesmo dia: 1993 1993-04-07 Goiânia: Goiânia 3-0 Luziânia; CRAC 1-2 Goiânia
+  FICA data fora da temporada: 1959 1960-05-15 Goiânia 6-0 Ipiranga-GO [Fase final]
+  FICA data fora da temporada: 1959 1960-05-29 Ipiranga-GO 6-3 Ceres [Fase final]
+  FICA data fora da temporada: 1959 1960-06-05 Goiânia 6-1 Ceres [Fase final]
+  FICA data fora da temporada: 1962 1963-05-05 Campineira 0-1 Anápolis [Fase única]
+  FICA data fora da temporada: 1962 1963-05-12 Ipiranga-GO 2-2 Anapolina [Fase única]

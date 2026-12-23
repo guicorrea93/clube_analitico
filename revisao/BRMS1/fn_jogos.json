@@ -1,0 +1,6715 @@
+{
+"1979": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=99EC43FF0D770D9511E2434C198898EE&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "10/06/1979",
+"mandante": "Operário",
+"placar": "10-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/06/1979",
+"mandante": "Operário EC(D)",
+"placar": "2-1",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/06/1979",
+"mandante": "21 de Abril",
+"placar": "0-0",
+"visitante": "Dourados EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/06/1979",
+"mandante": "Comercial",
+"placar": "3-1",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/06/1979",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/06/1979",
+"mandante": "Dourados EC",
+"placar": "1-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/06/1979",
+"mandante": "EC Aquidauana",
+"placar": "3-0",
+"visitante": "21 de Abril",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/06/1979",
+"mandante": "Iguatemiense",
+"placar": "0-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/06/1979",
+"mandante": "Taveirópolis",
+"placar": "1-1",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/06/1979",
+"mandante": "Operário EC(D)",
+"placar": "1-1",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/06/1979",
+"mandante": "21 de Abril",
+"placar": "0-4",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/06/1979",
+"mandante": "Iguatemiense",
+"placar": "4-0",
+"visitante": "Dourados EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/06/1979",
+"mandante": "Operário",
+"placar": "4-0",
+"visitante": "Dourados EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/06/1979",
+"mandante": "21 de Abril",
+"placar": "1-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/06/1979",
+"mandante": "EC Aquidauana",
+"placar": "1-2",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/06/1979",
+"mandante": "Operário EC(D)",
+"placar": "1-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/06/1979",
+"mandante": "Operário",
+"placar": "4-3",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/06/1979",
+"mandante": "Comercial",
+"placar": "4-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/07/1979",
+"mandante": "Atlântico",
+"placar": "0-2",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/07/1979",
+"mandante": "Dourados EC",
+"placar": "0-3",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/07/1979",
+"mandante": "21 de Abril",
+"placar": "0-0",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/07/1979",
+"mandante": "Iguatemiense",
+"placar": "1-4",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/1979",
+"mandante": "21 de Abril",
+"placar": "2-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/1979",
+"mandante": "Iguatemiense",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/1979",
+"mandante": "Operário EC(D)",
+"placar": "1-1",
+"visitante": "Dourados EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/07/1979",
+"mandante": "EC Aquidauana",
+"placar": "0-4",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/1979",
+"mandante": "Iguatemiense",
+"placar": "0-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/1979",
+"mandante": "Operário EC(D)",
+"placar": "0-3",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/07/1979",
+"mandante": "EC Aquidauana",
+"placar": "1-0",
+"visitante": "Dourados EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/1979",
+"mandante": "Comercial",
+"placar": "1-1",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/1979",
+"mandante": "21 de Abril",
+"placar": "1-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/1979",
+"mandante": "Iguatemiense",
+"placar": "1-0",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/07/1979",
+"mandante": "Taveirópolis",
+"placar": "1-1",
+"visitante": "Dourados EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/07/1979",
+"mandante": "Operário",
+"placar": "5-0",
+"visitante": "21 de Abril",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/07/1979",
+"mandante": "Operário EC(D)",
+"placar": "4-1",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/07/1979",
+"mandante": "EC Aquidauana",
+"placar": "0-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "05/08/1979",
+"mandante": "Operário",
+"placar": "2-1",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "08/08/1979",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "12/08/1979",
+"mandante": "Comercial",
+"placar": "8-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "15/08/1979",
+"mandante": "Operário",
+"placar": "8-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/08/1979",
+"mandante": "Operário",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/08/1979",
+"mandante": "Operário EC(D)",
+"placar": "1-2",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "26/08/1979",
+"mandante": "Comercial",
+"placar": "2-2",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "02/09/1979",
+"mandante": "Comercial",
+"placar": "0-1",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "07/09/1979",
+"mandante": "Operário",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": "[Arthur 75 | Sérgio Américo 88]"
+}
+]
+},
+"1982": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BAC8E524A14B5B4A1E8ACFCA3FC733CC&lang=pt-br",
+"jogos": []
+},
+"1985": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EF097422D03C74BF1C89748DB550CDBA&lang=pt-br",
+"jogos": []
+},
+"1988": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F3D76E44183B4C3DC7C1564D7AF56E00&lang=pt-br",
+"jogos": []
+},
+"1992": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=97B540F2CB853B11A550F4C5C72546A9&lang=pt-br",
+"jogos": []
+},
+"1995": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DF6A0C1908FA3D077C58281700E69562&lang=pt-br",
+"jogos": []
+},
+"1999": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3FAF36F0AC997E8879A3E5B73434F5A3&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "07/03/1999",
+"mandante": "Maracaju",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/1999",
+"mandante": "Operário AC",
+"placar": "3-2",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/1999",
+"mandante": "Ivinhema EC",
+"placar": "-",
+"visitante": "Ubiratan",
+"nota": "[Cancelado] [O jogo terminou 0x3. Entretanto o Ivinhema(MS) foi eliminado do campeonato por ter faltado a um jogo no dia 28/03 contra o Independente(MS).]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/1999",
+"mandante": "Corinthians",
+"placar": "2-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/1999",
+"mandante": "Paranaibense",
+"placar": "3-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/1999",
+"mandante": "Taveirópolis",
+"placar": "4-1",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/1999",
+"mandante": "Ubiratan",
+"placar": "0-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/1999",
+"mandante": "Nova Andradina",
+"placar": "-",
+"visitante": "Ivinhema EC",
+"nota": "[Cancelado] [O jogo terminou 4x2. Entretanto o Ivinhema(MS) foi eliminado do campeonato por ter faltado a um jogo no dia 28/03 contra o Independente(MS).]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Independente",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Ladário",
+"placar": "1-1",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Maracaju",
+"placar": "1-1",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Moreninhas",
+"placar": "0-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Paranaibense",
+"placar": "2-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "União",
+"placar": "3-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/1999",
+"mandante": "Ivinhema EC",
+"placar": "-",
+"visitante": "Corinthians",
+"nota": "[Cancelado] [O jogo terminou 1x2. Entretanto o Ivinhema(MS) foi eliminado do campeonato por ter faltado a um jogo no dia 28/03 contra o Independente(MS).]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/1999",
+"mandante": "Cassilandense",
+"placar": "3-5",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/1999",
+"mandante": "Corinthians",
+"placar": "2-2",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/1999",
+"mandante": "Ladário",
+"placar": "1-4",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/1999",
+"mandante": "Operário",
+"placar": "0-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/1999",
+"mandante": "Operário AC",
+"placar": "1-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/1999",
+"mandante": "Independente",
+"placar": "-",
+"visitante": "Ivinhema EC",
+"nota": "[Cancelado] [O Ivinhema(MS) não compareceu e foi eliminado do campeonato.]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/1999",
+"mandante": "Independente",
+"placar": "1-4",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/1999",
+"mandante": "Moreninhas",
+"placar": "2-5",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/1999",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/1999",
+"mandante": "Comercial",
+"placar": "3-1",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/1999",
+"mandante": "Paranaibense",
+"placar": "1-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/1999",
+"mandante": "Ubiratan",
+"placar": "2-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/1999",
+"mandante": "Comercial",
+"placar": "2-1",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/1999",
+"mandante": "Corinthians",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/1999",
+"mandante": "Ladário",
+"placar": "1-3",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/1999",
+"mandante": "Nova Andradina",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/1999",
+"mandante": "União",
+"placar": "1-1",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Cassilandense",
+"placar": "1-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Ladário",
+"placar": "3-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Maracaju",
+"placar": "2-2",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Nova Andradina",
+"placar": "5-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Taveirópolis",
+"placar": "1-2",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "Ubiratan",
+"placar": "1-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/1999",
+"mandante": "União",
+"placar": "0-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1999",
+"mandante": "Ladário",
+"placar": "2-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1999",
+"mandante": "Operário",
+"placar": "2-4",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/1999",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/1999",
+"mandante": "Moreninhas",
+"placar": "1-2",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/1999",
+"mandante": "Taveirópolis",
+"placar": "2-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/1999",
+"mandante": "Ubiratan",
+"placar": "1-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1999",
+"mandante": "Cassilandense",
+"placar": "0-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1999",
+"mandante": "Corinthians",
+"placar": "1-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1999",
+"mandante": "Moreninhas",
+"placar": "2-3",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1999",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1999",
+"mandante": "Ubiratan",
+"placar": "9-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/1999",
+"mandante": "Nova Andradina",
+"placar": "0-2",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/05/1999",
+"mandante": "Operário",
+"placar": "3-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Cassilandense",
+"placar": "3-2",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Comercial",
+"placar": "0-1",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Maracaju",
+"placar": "1-2",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Nova Andradina",
+"placar": "1-0",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Operário AC",
+"placar": "2-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1999",
+"mandante": "Taveirópolis",
+"placar": "1-1",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/05/1999",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "Moreninhas",
+"placar": "2-5",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "Operário AC",
+"placar": "1-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "Paranaibense",
+"placar": "2-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "União",
+"placar": "4-0",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1999",
+"mandante": "Independente",
+"placar": "1-0",
+"visitante": "Nova Andradina",
+"nota": "[Nova Andradina ganhou os pontos da partida] [Placar atribuído: 0-1]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Cassilandense",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Corinthians",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Independente",
+"placar": "1-3",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Ladário",
+"placar": "0-3",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Operário",
+"placar": "0-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/05/1999",
+"mandante": "Taveirópolis",
+"placar": "1-3",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/1999",
+"mandante": "Independente",
+"placar": "1-7",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/1999",
+"mandante": "Nova Andradina",
+"placar": "2-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/1999",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/1999",
+"mandante": "Operário AC",
+"placar": "0-4",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/1999",
+"mandante": "Paranaibense",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/05/1999",
+"mandante": "Taveirópolis",
+"placar": "4-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/06/1999",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/06/1999",
+"mandante": "Moreninhas",
+"placar": "-",
+"visitante": "Ladário",
+"nota": "[Cancelado] [Este jogo foi cancelado pela federação.]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/06/1999",
+"mandante": "Operário",
+"placar": "1-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/06/1999",
+"mandante": "Paranaibense",
+"placar": "3-2",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/06/1999",
+"mandante": "Maracaju",
+"placar": "2-3",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/06/1999",
+"mandante": "Paranaibense",
+"placar": "4-1",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/06/1999",
+"mandante": "Cassilandense",
+"placar": "1-3",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/06/1999",
+"mandante": "Comercial",
+"placar": "0-1",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/06/1999",
+"mandante": "Ladário",
+"placar": "2-3",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/06/1999",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/06/1999",
+"mandante": "Taveirópolis",
+"placar": "1-2",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/06/1999",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/06/1999",
+"mandante": "Cassilandense",
+"placar": "1-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/06/1999",
+"mandante": "Moreninhas",
+"placar": "1-4",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "27/06/1999",
+"mandante": "Corinthians",
+"placar": "2-2",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "27/06/1999",
+"mandante": "Nova Andradina",
+"placar": "1-5",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "27/06/1999",
+"mandante": "Operário",
+"placar": "0-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "01/07/1999",
+"mandante": "Paranaibense",
+"placar": "1-3",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/07/1999",
+"mandante": "Comercial",
+"placar": "1-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/07/1999",
+"mandante": "Operário AC",
+"placar": "1-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/07/1999",
+"mandante": "Ubiratan",
+"placar": "3-1",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/07/1999",
+"mandante": "União",
+"placar": "0-2",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "10/07/1999",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "10/07/1999",
+"mandante": "Ubiratan",
+"placar": "2-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "17/07/1999",
+"mandante": "Operário AC",
+"placar": "2-3",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "17/07/1999",
+"mandante": "União",
+"placar": "0-3",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "25/07/1999",
+"mandante": "Comercial",
+"placar": "0-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "01/08/1999",
+"mandante": "Ubiratan",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "08/08/1999",
+"mandante": "Ubiratan",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": "[O Ubiratan sagrou-se campeão Sul-Matogrossense]"
+}
+]
+},
+"2002": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EE5924C649AFD88870CB007394C30530&lang=pt-br",
+"jogos": []
+},
+"2007": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=85EFE7952A4A3BC99C4106595FE76DCD&lang=pt-br",
+"jogos": [
+{
+"fase": "Fase de Classificação",
+"data": "27/01/2007",
+"mandante": "Coxim",
+"placar": "1-2",
+"visitante": "Corumbaense",
+"nota": "[Erick 54 | Émerson 25, Claudinho 89]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/01/2007",
+"mandante": "Chapadão",
+"placar": "0-0",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/01/2007",
+"mandante": "Águia Negra",
+"placar": "1-0",
+"visitante": "7 de Setembro",
+"nota": "[Ueverson 82]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/01/2007",
+"mandante": "CENE",
+"placar": "5-0",
+"visitante": "Rio Verde",
+"nota": "[Paulão 01, Vinicius 13, Dioney (2) 60, 68, Alex 78]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/01/2007",
+"mandante": "Paranaibense",
+"placar": "0-2",
+"visitante": "Operário",
+"nota": "[Roberto (2) 03, 55]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/02/2007",
+"mandante": "Chapadão",
+"placar": "6-1",
+"visitante": "Paranaibense",
+"nota": "[Diniz (2) 18, 59, Buiú 51, Maurinho (2) 60, 63, Paulinho 76 | Eudes Sandro 86]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/02/2007",
+"mandante": "Rio Verde",
+"placar": "3-3",
+"visitante": "Costa Rica",
+"nota": "[Wagner (2), Diogo Silva | Germano (2), Rodrigo]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/02/2007",
+"mandante": "7 de Setembro",
+"placar": "0-3",
+"visitante": "CENE",
+"nota": "[Dioney (2) 37, 54, Paulão 42]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/02/2007",
+"mandante": "Operário",
+"placar": "0-1",
+"visitante": "Coxim",
+"nota": "[Aguiar 68]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/02/2007",
+"mandante": "UMJEC",
+"placar": "1-1",
+"visitante": "Corumbaense",
+"nota": "[Bahia 90+4 | Marcelinho 55f]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/02/2007",
+"mandante": "Corumbaense",
+"placar": "2-2",
+"visitante": "CENE",
+"nota": "[Marcelinho 06p, Tales 44c | Paulão 31, Dioney 82]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/02/2007",
+"mandante": "Coxim",
+"placar": "5-0",
+"visitante": "Rio Verde",
+"nota": "[Oliveira (2), Erick (2), Léo]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/02/2007",
+"mandante": "Operário",
+"placar": "2-3",
+"visitante": "Chapadão",
+"nota": "[Fabrício 37, Juninho 53 | Paulinho, Buiú 15, Osmar 25]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/02/2007",
+"mandante": "UMJEC",
+"placar": "1-2",
+"visitante": "Águia Negra",
+"nota": "[Alessandro | Rui Rei, Ueverson]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/02/2007",
+"mandante": "Costa Rica",
+"placar": "3-1",
+"visitante": "Paranaibense",
+"nota": "[Sandro (2), Alexandro | Ricardo Lopes]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/02/2007",
+"mandante": "Corumbaense",
+"placar": "1-1",
+"visitante": "7 de Setembro",
+"nota": "[Tales 62c | Cassiano 78]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/02/2007",
+"mandante": "Costa Rica",
+"placar": "3-0",
+"visitante": "Coxim",
+"nota": "[Alexandro (2) 06, 07, Cacimba 89]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/02/2007",
+"mandante": "Águia Negra",
+"placar": "2-1",
+"visitante": "Chapadão",
+"nota": "[Jeovanildo Rosa 70, Rudson Santos 85 | Carlos Alberto Junior 36]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/02/2007",
+"mandante": "CENE",
+"placar": "7-1",
+"visitante": "UMJEC",
+"nota": "[Paulão (3), Dioney (2), Vinicius, Gilson | Deives Freitas]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/02/2007",
+"mandante": "Rio Verde",
+"placar": "1-2",
+"visitante": "Paranaibense",
+"nota": "[Ronan Lemos | Ricardo Lopes, Loriano Borges]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/02/2007",
+"mandante": "Coxim",
+"placar": "1-0",
+"visitante": "Águia Negra",
+"nota": "[Zé Maria 60f]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/02/2007",
+"mandante": "Chapadão",
+"placar": "7-1",
+"visitante": "Rio Verde",
+"nota": "[Anderson Gaúcho (2) 13c, 77, Diniz 33, Wellington Passos 45, Xuxa 87, André 89, Paulinho 90 | Diogo Silva 12]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/02/2007",
+"mandante": "Costa Rica",
+"placar": "4-1",
+"visitante": "CENE",
+"nota": "[Cacimba 09, Rodiney 1T, Samuel 31, Graia 70 | Paulão 14]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/02/2007",
+"mandante": "Operário",
+"placar": "4-1",
+"visitante": "Corumbaense",
+"nota": "[Jaime Cardoso 24, Serginho 26, Juninho (2) 58, 74 | Marcelinho 55]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/02/2007",
+"mandante": "7 de Setembro",
+"placar": "5-0",
+"visitante": "UMJEC",
+"nota": "[Asheley, Cassiano (2), Leonardo, Rodrigo]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/03/2007",
+"mandante": "Corumbaense",
+"placar": "1-0",
+"visitante": "Costa Rica",
+"nota": "[Émerson 85]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/03/2007",
+"mandante": "Coxim",
+"placar": "2-0",
+"visitante": "7 de Setembro",
+"nota": "[Erick, Evaldo]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/03/2007",
+"mandante": "CENE",
+"placar": "2-1",
+"visitante": "Paranaibense",
+"nota": "[Alex 81, Vanderson 90+3 | Gilcimar 50]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/03/2007",
+"mandante": "Rio Verde",
+"placar": "1-3",
+"visitante": "Águia Negra",
+"nota": "[Ronan Lemos | Emerson, João Pedro, Ueverson]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "04/03/2007",
+"mandante": "UMJEC",
+"placar": "1-0",
+"visitante": "Operário",
+"nota": "[Bruno Correa]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/03/2007",
+"mandante": "7 de Setembro",
+"placar": "2-1",
+"visitante": "Chapadão",
+"nota": "[Edemir, Eliano | Celino Silva]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/03/2007",
+"mandante": "Operário",
+"placar": "1-1",
+"visitante": "Costa Rica",
+"nota": "[Serginho | Jéfferson]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/03/2007",
+"mandante": "Águia Negra",
+"placar": "2-1",
+"visitante": "CENE",
+"nota": "[Célio (2) | André Luiz]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/03/2007",
+"mandante": "Rio Verde",
+"placar": "2-2",
+"visitante": "Corumbaense",
+"nota": "[Élson, Wagner | Émerson (2)]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "11/03/2007",
+"mandante": "Paranaibense",
+"placar": "1-0",
+"visitante": "UMJEC",
+"nota": "[Gilcimar]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/03/2007",
+"mandante": "Corumbaense",
+"placar": "2-3",
+"visitante": "Chapadão",
+"nota": "[Émerson (2) 40, 65 | Bocão 09, Diego 20c, Éder 44]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/03/2007",
+"mandante": "Paranaibense",
+"placar": "1-2",
+"visitante": "Coxim",
+"nota": "[Hércules 79 | Erick 30, André Ceará 73]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/03/2007",
+"mandante": "Águia Negra",
+"placar": "4-0",
+"visitante": "Operário",
+"nota": "[Rincón (3) 35, 44, 66, Meme 52]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/03/2007",
+"mandante": "UMJEC",
+"placar": "2-1",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/03/2007",
+"mandante": "Costa Rica",
+"placar": "1-3",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/03/2007",
+"mandante": "Corumbaense",
+"placar": "5-2",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/03/2007",
+"mandante": "Coxim",
+"placar": "3-1",
+"visitante": "UMJEC",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/03/2007",
+"mandante": "Chapadão",
+"placar": "1-2",
+"visitante": "CENE",
+"nota": "[Zé Ilton | Ricardo Lobo, Vinicius]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/03/2007",
+"mandante": "Operário",
+"placar": "3-0",
+"visitante": "7 de Setembro",
+"nota": "[Serginho (2), Xixico]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "25/03/2007",
+"mandante": "Costa Rica",
+"placar": "1-2",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/04/2007",
+"mandante": "Operário",
+"placar": "2-1",
+"visitante": "CENE",
+"nota": "[Xixico 40, Andrinho 43 | André Luiz]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/04/2007",
+"mandante": "Coxim",
+"placar": "1-1",
+"visitante": "Chapadão",
+"nota": "[Erick 85 | Ítalo 43]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/04/2007",
+"mandante": "7 de Setembro",
+"placar": "2-0",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/04/2007",
+"mandante": "Águia Negra",
+"placar": "3-0",
+"visitante": "Paranaibense",
+"nota": "[Rincón, João Alfredo, Leandro]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/04/2007",
+"mandante": "UMJEC",
+"placar": "2-4",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "07/04/2007",
+"mandante": "Chapadão",
+"placar": "3-1",
+"visitante": "UMJEC",
+"nota": "[Flávio Melo (2) 42, 59, Zé Ilton 49p | Ronaldão]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "07/04/2007",
+"mandante": "Rio Verde",
+"placar": "2-3",
+"visitante": "Operário",
+"nota": "[Diogo Silva, Ailton Barbosa Mota | Osvaldo Silva, Jaime Cardoso, Elton Moraes]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "08/04/2007",
+"mandante": "Corumbaense",
+"placar": "4-1",
+"visitante": "Águia Negra",
+"nota": "[Marcelinho (2) 18p, 52, Émerson 83, Tuia 90+1p | Rodrigo Fraga]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "08/04/2007",
+"mandante": "CENE",
+"placar": "3-2",
+"visitante": "Coxim",
+"nota": "[André Lopes 13, Hudson 27, Ricardo Lobo 61 | Oliveira (2) 49, 79]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "08/04/2007",
+"mandante": "Paranaibense",
+"placar": "1-6",
+"visitante": "7 de Setembro",
+"nota": "[Loriano Borges | Daniel (3), Asheley, Eliano, Márcio]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "15/04/2007",
+"mandante": "Corumbaense",
+"placar": "2-0",
+"visitante": "Coxim",
+"nota": "[Roberto Alves (2) 25, 63]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "15/04/2007",
+"mandante": "Costa Rica",
+"placar": "3-3",
+"visitante": "Chapadão",
+"nota": "[Graia 00'30, Morais 59 | Zé Ilton 10, Anderson Gaúcho 15]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "15/04/2007",
+"mandante": "7 de Setembro",
+"placar": "2-1",
+"visitante": "Águia Negra",
+"nota": "[Totô, Kênio | Rincón]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "15/04/2007",
+"mandante": "Rio Verde",
+"placar": "1-4",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "15/04/2007",
+"mandante": "Operário",
+"placar": "6-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "18/04/2007",
+"mandante": "Corumbaense",
+"placar": "5-0",
+"visitante": "UMJEC",
+"nota": "[Xélinho, Émerson, Juninho (2) 19p, 34, Tales 31]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "19/04/2007",
+"mandante": "Paranaibense",
+"placar": "2-2",
+"visitante": "Chapadão",
+"nota": "[Roberto Souza, Edivaldo Dida | Zé Ilton (2)]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "19/04/2007",
+"mandante": "Coxim",
+"placar": "3-1",
+"visitante": "Operário",
+"nota": "[Anderson Souza (2), Evaldo | Serginho]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "19/04/2007",
+"mandante": "Costa Rica",
+"placar": "3-0",
+"visitante": "Rio Verde",
+"nota": "[Sidnei Santana, Jéfferson, Eduardo Escobar]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "19/04/2007",
+"mandante": "CENE",
+"placar": "1-1",
+"visitante": "7 de Setembro",
+"nota": "[Ricardo Lobo | Márcio]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "22/04/2007",
+"mandante": "Rio Verde",
+"placar": "0-1",
+"visitante": "Coxim",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "22/04/2007",
+"mandante": "Chapadão",
+"placar": "2-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "22/04/2007",
+"mandante": "Águia Negra",
+"placar": "2-0",
+"visitante": "UMJEC",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "22/04/2007",
+"mandante": "CENE",
+"placar": "2-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "22/04/2007",
+"mandante": "Paranaibense",
+"placar": "3-0",
+"visitante": "Costa Rica",
+"nota": "[Dúvida] [1-0?]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/04/2007",
+"mandante": "Coxim",
+"placar": "3-2",
+"visitante": "Costa Rica",
+"nota": "[Láudio, Evaldo (2) | Alexandro (2)]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/04/2007",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Águia Negra",
+"nota": "[Zé Ilton]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/04/2007",
+"mandante": "UMJEC",
+"placar": "1-3",
+"visitante": "CENE",
+"nota": "[Ronaldo Coelho | Dioney, André Lopes, Júlio César]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/04/2007",
+"mandante": "Paranaibense",
+"placar": "0-3",
+"visitante": "Rio Verde",
+"nota": "[Wagner (2), Nélson Gonçalves]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "28/04/2007",
+"mandante": "7 de Setembro",
+"placar": "0-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/05/2007",
+"mandante": "Corumbaense",
+"placar": "2-2",
+"visitante": "Operário",
+"nota": "[Marcelinho (2) 43, 69 | Serginho (2) 74, 90+2]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/05/2007",
+"mandante": "Águia Negra",
+"placar": "2-1",
+"visitante": "Coxim",
+"nota": "[Rogério Delgado, João Alfredo | Márcio Ferreira]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/05/2007",
+"mandante": "Rio Verde",
+"placar": "0-2",
+"visitante": "Chapadão",
+"nota": "[Zé Ilton 45, Anderson Gaúcho 55]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/05/2007",
+"mandante": "CENE",
+"placar": "0-1",
+"visitante": "Costa Rica",
+"nota": "[Graia 67f]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "01/05/2007",
+"mandante": "UMJEC",
+"placar": "3-3",
+"visitante": "7 de Setembro",
+"nota": "[Ronaldo Coelho, Ronaldo Machado, Cristiano Bezerra | Elivelton, Márcio Assis, Jona]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "05/05/2007",
+"mandante": "Costa Rica",
+"placar": "0-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "06/05/2007",
+"mandante": "7 de Setembro",
+"placar": "2-2",
+"visitante": "Coxim",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "06/05/2007",
+"mandante": "Paranaibense",
+"placar": "2-2",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "06/05/2007",
+"mandante": "Águia Negra",
+"placar": "9-0",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "06/05/2007",
+"mandante": "Operário",
+"placar": "7-1",
+"visitante": "UMJEC",
+"nota": "[Serginho (2), João Carlos, Chichico, Andrinho (2), Renato Lopes | Marcelo]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "12/05/2007",
+"mandante": "Costa Rica",
+"placar": "1-2",
+"visitante": "Operário",
+"nota": "[Dudu ?f | Serginho (2) 01, 07]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "13/05/2007",
+"mandante": "Corumbaense",
+"placar": "6-0",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "13/05/2007",
+"mandante": "Chapadão",
+"placar": "0-2",
+"visitante": "7 de Setembro",
+"nota": "[Cassiano 27, Édson 31]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "13/05/2007",
+"mandante": "CENE",
+"placar": "3-2",
+"visitante": "Águia Negra",
+"nota": "[Júlio César 05, Ricardo Lobo (2) 10, 49 | João Alfredo (2) ?, 55]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "13/05/2007",
+"mandante": "UMJEC",
+"placar": "1-1",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/05/2007",
+"mandante": "Coxim",
+"placar": "6-1",
+"visitante": "Paranaibense",
+"nota": "[Evaldo, Tainha, Clecio Matoso, Ediclei Pantoja | Gilcimar] [Coxim perdeu seis pontos por escalar o jogador Enismar (como se fosse outro jogador, Rosenildo) em 2 jogos, mas apenas foi provado neste jogo. No do dia 20 não houve imagens.]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/05/2007",
+"mandante": "Chapadão",
+"placar": "1-2",
+"visitante": "Corumbaense",
+"nota": "[Anderson Gaúcho | Émerson, Wanderson]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/05/2007",
+"mandante": "Rio Verde",
+"placar": "3-1",
+"visitante": "UMJEC",
+"nota": "[Maicon, Nélson Gonçalves, Wagner | Júlio César]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/05/2007",
+"mandante": "7 de Setembro",
+"placar": "0-0",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "17/05/2007",
+"mandante": "Operário",
+"placar": "2-2",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "20/05/2007",
+"mandante": "UMJEC",
+"placar": "0-5",
+"visitante": "Coxim",
+"nota": "[Evaldo, Tainha (2), Ediclei Pantoja, Bruno Alencar]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "20/05/2007",
+"mandante": "CENE",
+"placar": "6-2",
+"visitante": "Chapadão",
+"nota": "[Gilson, Dioney, Ricardo Lobo (2) 31, 33, Alex 63 | Diego (2)]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "20/05/2007",
+"mandante": "7 de Setembro",
+"placar": "0-1",
+"visitante": "Operário",
+"nota": "[Adriano Luiz]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "20/05/2007",
+"mandante": "Paranaibense",
+"placar": "0-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "20/05/2007",
+"mandante": "Águia Negra",
+"placar": "3-0",
+"visitante": "Costa Rica",
+"nota": "[João Alfredo, Jeovanildo Rosa, Rudson Santos]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "27/05/2007",
+"mandante": "CENE",
+"placar": "2-2",
+"visitante": "Operário",
+"nota": "[Ricardo Lobo 45+2 | Serginho (2) 41p, 45+1]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "27/05/2007",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Coxim",
+"nota": "[Diego]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "27/05/2007",
+"mandante": "Rio Verde",
+"placar": "1-0",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "27/05/2007",
+"mandante": "Paranaibense",
+"placar": "2-1",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "27/05/2007",
+"mandante": "Costa Rica",
+"placar": "5-3",
+"visitante": "UMJEC",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "03/06/2007",
+"mandante": "Coxim",
+"placar": "2-0",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "03/06/2007",
+"mandante": "UMJEC",
+"placar": "1-5",
+"visitante": "Chapadão",
+"nota": "[Ronaldão 56 | Zé Ilton (2) 39, 2T, Tales 43, Buti (2) 53, 79]"
+},
+{
+"fase": "Fase de Classificação",
+"data": "03/06/2007",
+"mandante": "7 de Setembro",
+"placar": "1-1",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "03/06/2007",
+"mandante": "Águia Negra",
+"placar": "2-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase de Classificação",
+"data": "03/06/2007",
+"mandante": "Operário",
+"placar": "8-1",
+"visitante": "Rio Verde",
+"nota": "[Andrinho 23, Renato Lopes (2) 35, 58, Chichico (2) 40, 72, Serginho (2) 61, 86, Reinaldo 78 | Biolo-Bilo 06]"
+},
+{
+"fase": "Semifinal",
+"data": "10/06/2007",
+"mandante": "Operário",
+"placar": "1-1",
+"visitante": "Águia Negra",
+"nota": "[Andrinho | Rincón 30]"
+},
+{
+"fase": "Semifinal",
+"data": "10/06/2007",
+"mandante": "Chapadão",
+"placar": "2-3",
+"visitante": "CENE",
+"nota": "[Buti 58, Zé Ilton 60 | Ricardo Lobo 39, Vinicius 72, Jéferson 87]"
+},
+{
+"fase": "Semifinal",
+"data": "17/06/2007",
+"mandante": "Águia Negra",
+"placar": "1-1",
+"visitante": "Operário",
+"nota": "[Magno 80 | Adriano Luiz 09]"
+},
+{
+"fase": "Semifinal",
+"data": "17/06/2007",
+"mandante": "CENE",
+"placar": "2-1",
+"visitante": "Chapadão",
+"nota": "[Ricardo Lobo 02, Júlio César 81 | Zé Ilton 88]"
+},
+{
+"fase": "Final",
+"data": "21/06/2007",
+"mandante": "CENE",
+"placar": "1-3",
+"visitante": "Águia Negra",
+"nota": "[Alessandro Guieiro | Ueverson, Jeovanildo Rosa, Carlos Eduardo]"
+},
+{
+"fase": "Final",
+"data": "24/06/2007",
+"mandante": "Águia Negra",
+"placar": "1-3",
+"visitante": "CENE",
+"nota": "[Carlão 41 | Júlio César, Ricardo Lobo 18, Kim 20] [Águia Negra campeão sul-matogrossense]"
+}
+]
+},
+"2012": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=182141C28A6DDD466FA1D4B64CB53DE2&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "11/02/2012",
+"mandante": "Aquidauanense",
+"placar": "3-0",
+"visitante": "MS Saad",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2012",
+"mandante": "Naviraiense",
+"placar": "1-1",
+"visitante": "Colorado",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2012",
+"mandante": "Comercial",
+"placar": "2-1",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2012",
+"mandante": "Maracaju",
+"placar": "3-2",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2012",
+"mandante": "7 de Setembro",
+"placar": "1-2",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/02/2012",
+"mandante": "Itaporã",
+"placar": "0-0",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2012",
+"mandante": "Aquidauanense",
+"placar": "2-0",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2012",
+"mandante": "MS Saad",
+"placar": "0-4",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2012",
+"mandante": "Naviraiense",
+"placar": "1-0",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2012",
+"mandante": "Maracaju",
+"placar": "2-0",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2012",
+"mandante": "Maracaju",
+"placar": "2-2",
+"visitante": "Itaporã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/02/2012",
+"mandante": "Águia Negra",
+"placar": "2-2",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2012",
+"mandante": "CENE",
+"placar": "0-1",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "Misto",
+"placar": "2-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "MS Saad",
+"placar": "0-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "Colorado",
+"placar": "1-1",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "Colorado",
+"placar": "0-2",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2012",
+"mandante": "Águia Negra",
+"placar": "3-2",
+"visitante": "Naviraiense",
+"nota": ""
+}
+]
+},
+"2018": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2D97F1FA4B17D167400EB741CBFEF4F6&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "17/01/2018",
+"mandante": "Corumbaense",
+"placar": "3-0",
+"visitante": "Operário AC",
+"nota": "[Igor Pimentel 42, Guilherme 56, Geraldo 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/01/2018",
+"mandante": "7 de Setembro",
+"placar": "4-0",
+"visitante": "URSO",
+"nota": "[Peu 20, Gustavo Rosolem (2) 31, 49, Leandrinho 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/01/2018",
+"mandante": "Águia Negra",
+"placar": "3-0",
+"visitante": "URSO",
+"nota": "[Willian 05, Jonatan 47, Preto 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2018",
+"mandante": "Operário AC",
+"placar": "2-2",
+"visitante": "Águia Negra",
+"nota": "[Natan 04p, Igor 29c | Alex Faria 09, Gugu 25f]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2018",
+"mandante": "União ABC",
+"placar": "1-1",
+"visitante": "Operário",
+"nota": "[Marcelinho 06 | Jullyan 39] [Adiado do dia 17/01 pois o estádio não havia sido liberado (sem laudo)]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/01/2018",
+"mandante": "Novo",
+"placar": "2-2",
+"visitante": "Comercial",
+"nota": "[Jeferson Gibran 05, Wilson Sadan 18 | Lenon 36, Italo 65]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/01/2018",
+"mandante": "União ABC",
+"placar": "3-2",
+"visitante": "Costa Rica",
+"nota": "[Bruno 41, Éverton 90+1, Dougão 90+9 | Douglas 61c, Sandrinho 83p]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/01/2018",
+"mandante": "Operário",
+"placar": "2-0",
+"visitante": "Novo",
+"nota": "[Giovani 22, Jeferson Reis 72]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/01/2018",
+"mandante": "7 de Setembro",
+"placar": "1-1",
+"visitante": "Águia Negra",
+"nota": "[Juvenil 15 | Branco 19p]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/01/2018",
+"mandante": "URSO",
+"placar": "0-1",
+"visitante": "Corumbaense",
+"nota": "[Da Mata 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/01/2018",
+"mandante": "Comercial",
+"placar": "1-2",
+"visitante": "Costa Rica",
+"nota": "[Adrianinho 88 | Lucas Poli 56c, Sandrinho 90+1] [Adiado do dia 18/01 pois o estádio não havia sido liberado (sem laudo)]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2018",
+"mandante": "Corumbaense",
+"placar": "0-1",
+"visitante": "7 de Setembro",
+"nota": "[Kéverson 43p]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2018",
+"mandante": "Operário AC",
+"placar": "0-1",
+"visitante": "URSO",
+"nota": "[Renan 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/02/2018",
+"mandante": "Costa Rica",
+"placar": "1-1",
+"visitante": "Novo",
+"nota": "[Douglas 02 | Gibran 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2018",
+"mandante": "Operário",
+"placar": "4-1",
+"visitante": "Comercial",
+"nota": "[Jeferson Reis 10, Rodrigo Gral (3) 71, 83, 90+2 | Jô 57]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2018",
+"mandante": "Águia Negra",
+"placar": "3-0",
+"visitante": "Corumbaense",
+"nota": "[Jonatan 45+1, Willian Leal 86, Yago 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2018",
+"mandante": "Novo",
+"placar": "0-0",
+"visitante": "União ABC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/02/2018",
+"mandante": "7 de Setembro",
+"placar": "1-0",
+"visitante": "Operário AC",
+"nota": "[Rafael Primo 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2018",
+"mandante": "URSO",
+"placar": "1-1",
+"visitante": "7 de Setembro",
+"nota": "[Dijalma 55 | Peu 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2018",
+"mandante": "Costa Rica",
+"placar": "0-1",
+"visitante": "Comercial",
+"nota": "[China 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/02/2018",
+"mandante": "Águia Negra",
+"placar": "5-1",
+"visitante": "Operário AC",
+"nota": "[Leandro Branco 05, Thiaguinho 50, Preto (3) 65, 83, 85 | Natan 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2018",
+"mandante": "URSO",
+"placar": "0-1",
+"visitante": "Águia Negra",
+"nota": "[Farnei 25 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2018",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Operário",
+"nota": "[Jô 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2018",
+"mandante": "Operário AC",
+"placar": "0-5",
+"visitante": "Corumbaense",
+"nota": "[Willian 19, Guilherme (2) 37, 44, Vandinei 42, Neto 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/02/2018",
+"mandante": "Costa Rica",
+"placar": "3-1",
+"visitante": "União ABC",
+"nota": "[Douglas 60, Jones 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2018",
+"mandante": "Operário",
+"placar": "2-3",
+"visitante": "Costa Rica",
+"nota": "[Juninho 26, Igor Vilela 52 | Mauricio (2) 54, 74, Mailson 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/02/2018",
+"mandante": "União ABC",
+"placar": "2-2",
+"visitante": "Novo",
+"nota": "[Dougão 47, Guilherme 71 | Jonatan 36, Cristian 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2018",
+"mandante": "Comercial",
+"placar": "1-1",
+"visitante": "União ABC",
+"nota": "[Jô 52p | Everton 85p]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2018",
+"mandante": "Novo",
+"placar": "1-2",
+"visitante": "Operário",
+"nota": "[Wesley 88 | Rodrigo Arroz 43, Igor Vilela 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2018",
+"mandante": "Águia Negra",
+"placar": "0-0",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2018",
+"mandante": "URSO",
+"placar": "0-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2018",
+"mandante": "Novo",
+"placar": "1-0",
+"visitante": "Costa Rica",
+"nota": "[Danilo 08]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2018",
+"mandante": "7 de Setembro",
+"placar": "0-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/03/2018",
+"mandante": "União ABC",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": "[Erick 57 | Hyago 12]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2018",
+"mandante": "Corumbaense",
+"placar": "1-2",
+"visitante": "Águia Negra",
+"nota": "[Guilherme 34 | Pedrinho 51, Rilber 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2018",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Novo",
+"nota": "[Jô (2) 47, 60, França 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2018",
+"mandante": "Costa Rica",
+"placar": "0-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/03/2018",
+"mandante": "Operário AC",
+"placar": "0-4",
+"visitante": "7 de Setembro",
+"nota": "[Willians (4) 13, 17, 59, 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2018",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "União ABC",
+"nota": "[Firmino 14]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2018",
+"mandante": "Corumbaense",
+"placar": "4-2",
+"visitante": "URSO",
+"nota": "[Igor 60, Jaime 76, Guilherme 81, Jorginho 88 | Felipe 83p, Ubirajara 85]"
+},
+{
+"fase": "2ª Fase",
+"data": "10/03/2018",
+"mandante": "União ABC",
+"placar": "2-3",
+"visitante": "Águia Negra",
+"nota": "[Cancelado] [Erick 09, Marcelinho 51 | Vitor Hugo 15, Leandro Branco 27, Hiago Silva 38]"
+},
+{
+"fase": "2ª Fase",
+"data": "11/03/2018",
+"mandante": "URSO",
+"placar": "1-1",
+"visitante": "Operário",
+"nota": "[Peixinho 31 | Jullyan 36]"
+},
+{
+"fase": "2ª Fase",
+"data": "11/03/2018",
+"mandante": "Costa Rica",
+"placar": "0-0",
+"visitante": "7 de Setembro",
+"nota": "[Cancelado]"
+},
+{
+"fase": "2ª Fase",
+"data": "11/03/2018",
+"mandante": "Corumbaense",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": "[Willian 45+2 | Yago 39p]"
+},
+{
+"fase": "2ª Fase",
+"data": "14/03/2018",
+"mandante": "Comercial",
+"placar": "1-1",
+"visitante": "Corumbaense",
+"nota": "[Jô 90+1p | Jaime 68c]"
+},
+{
+"fase": "2ª Fase",
+"data": "15/03/2018",
+"mandante": "Novo",
+"placar": "1-1",
+"visitante": "Águia Negra",
+"nota": "[Matheus 37 | Jorginho 33]"
+},
+{
+"fase": "2ª Fase",
+"data": "15/03/2018",
+"mandante": "União ABC",
+"placar": "1-3",
+"visitante": "7 de Setembro",
+"nota": "[Raylan 88 | Leandrinho 17, Rodrigo Ost 45+2, Cy 71]"
+},
+{
+"fase": "2ª Fase",
+"data": "15/03/2018",
+"mandante": "Operário",
+"placar": "1-1",
+"visitante": "URSO",
+"nota": "[André Paulino 90+3 | Renan 17]"
+},
+{
+"fase": "2ª Fase",
+"data": "18/03/2018",
+"mandante": "7 de Setembro",
+"placar": "0-0",
+"visitante": "União ABC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "18/03/2018",
+"mandante": "Águia Negra",
+"placar": "1-2",
+"visitante": "Novo",
+"nota": "[Leandro Branco 21p | Enrico 03, Mathes 42p]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "21/03/2018",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "7 de Setembro",
+"nota": "[Juninho 89]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "22/03/2018",
+"mandante": "Novo",
+"placar": "1-1",
+"visitante": "Corumbaense",
+"nota": "[Léo Colman 73 | Agnaldo 28]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "25/03/2018",
+"mandante": "7 de Setembro",
+"placar": "1-2",
+"visitante": "Operário",
+"nota": "[Lucão 85 | Luiz Miguel 39, Fernandinho 90+4]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "28/03/2018",
+"mandante": "Corumbaense",
+"placar": "0-0",
+"visitante": "Novo",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "01/04/2018",
+"mandante": "Corumbaense",
+"placar": "1-0",
+"visitante": "Operário",
+"nota": "[Mutuca 16]"
+},
+{
+"fase": "4ª Fase - Final",
+"data": "08/04/2018",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "Corumbaense",
+"nota": "[André Paulino 68] [Operário campeão]"
+}
+]
+},
+"1980": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2DAEFA4D00A797EC93669E86A48571DB&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "30/08/1980",
+"mandante": "Operário EC(D)",
+"placar": "1-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "31/08/1980",
+"mandante": "Operário",
+"placar": "5-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "31/08/1980",
+"mandante": "EC Aquidauana",
+"placar": "2-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/09/1980",
+"mandante": "Corumbaense",
+"placar": "2-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/09/1980",
+"mandante": "Operário EC(D)",
+"placar": "0-3",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/09/1980",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "14/09/1980",
+"mandante": "EC Aquidauana",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "14/09/1980",
+"mandante": "Operário",
+"placar": "4-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "20/09/1980",
+"mandante": "Atlântico",
+"placar": "1-1",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "21/09/1980",
+"mandante": "Operário",
+"placar": "5-1",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "21/09/1980",
+"mandante": "Corumbaense",
+"placar": "2-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "24/09/1980",
+"mandante": "Operário EC(D)",
+"placar": "0-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "28/09/1980",
+"mandante": "Operário",
+"placar": "2-2",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "28/09/1980",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "28/09/1980",
+"mandante": "EC Aquidauana",
+"placar": "3-0",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "28/09/1980",
+"mandante": "Corumbaense",
+"placar": "2-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "04/10/1980",
+"mandante": "Operário EC(D)",
+"placar": "4-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "04/10/1980",
+"mandante": "Operário",
+"placar": "3-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "04/10/1980",
+"mandante": "Comercial",
+"placar": "6-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "04/10/1980",
+"mandante": "EC Aquidauana",
+"placar": "0-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/10/1980",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/10/1980",
+"mandante": "EC Aquidauana",
+"placar": "1-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/10/1980",
+"mandante": "Taveirópolis",
+"placar": "0-1",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "18/10/1980",
+"mandante": "Atlântico",
+"placar": "1-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "18/10/1980",
+"mandante": "Operário EC(D)",
+"placar": "0-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/10/1980",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/10/1980",
+"mandante": "EC Aquidauana",
+"placar": "0-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "22/10/1980",
+"mandante": "Taveirópolis",
+"placar": "0-1",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "22/10/1980",
+"mandante": "Comercial",
+"placar": "2-1",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "25/10/1980",
+"mandante": "Operário EC(D)",
+"placar": "1-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/10/1980",
+"mandante": "Corumbaense",
+"placar": "0-2",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/10/1980",
+"mandante": "Comercial",
+"placar": "7-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "26/10/1980",
+"mandante": "Operário",
+"placar": "3-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/10/1980",
+"mandante": "Corumbaense",
+"placar": "3-3",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/10/1980",
+"mandante": "Operário",
+"placar": "2-0",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/10/1980",
+"mandante": "Comercial",
+"placar": "2-2",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "0-2",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/11/1980",
+"mandante": "Iguatemiense",
+"placar": "1-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/11/1980",
+"mandante": "Corumbaense",
+"placar": "6-2",
+"visitante": "Operário EC(D)",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/11/1980",
+"mandante": "Comercial",
+"placar": "4-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "05/11/1980",
+"mandante": "Operário",
+"placar": "11-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "05/11/1980",
+"mandante": "Atlântico",
+"placar": "2-1",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "05/11/1980",
+"mandante": "Operário EC(D)",
+"placar": "1-0",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "07/11/1980",
+"mandante": "Atlântico",
+"placar": "1-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "08/11/1980",
+"mandante": "Operário EC(D)",
+"placar": "2-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "09/11/1980",
+"mandante": "Operário",
+"placar": "3-0",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "09/11/1980",
+"mandante": "Corumbaense",
+"placar": "1-2",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "10/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "1-2",
+"visitante": "Taveirópolis",
+"nota": "[Adiado do dia 09/11 devido a um acidente envolvendo o ônibus do Taveirópolis ]"
+},
+{
+"fase": "2º Turno",
+"data": "12/11/1980",
+"mandante": "Corumbaense",
+"placar": "0-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "12/11/1980",
+"mandante": "Operário EC(D)",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "12/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "5-1",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "14/11/1980",
+"mandante": "Corumbaense",
+"placar": "3-4",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "16/11/1980",
+"mandante": "Operário",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "16/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "1-1",
+"visitante": "Atlântico",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "16/11/1980",
+"mandante": "Corumbaense",
+"placar": "5-0",
+"visitante": "Iguatemiense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "16/11/1980",
+"mandante": "Operário EC(D)",
+"placar": "4-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "19/11/1980",
+"mandante": "Comercial",
+"placar": "0-1",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "19/11/1980",
+"mandante": "Corumbaense",
+"placar": "0-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "21/11/1980",
+"mandante": "Operário",
+"placar": "5-1",
+"visitante": "EC Aquidauana",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "21/11/1980",
+"mandante": "Corumbaense",
+"placar": "0-4",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "23/11/1980",
+"mandante": "Operário",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "23/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "0-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "26/11/1980",
+"mandante": "Operário",
+"placar": "6-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "26/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "0-2",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "28/11/1980",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "28/11/1980",
+"mandante": "EC Aquidauana",
+"placar": "0-WO",
+"visitante": "Operário",
+"nota": "[O jogo deveria ter sido disputado em Aquidauana, mas foi transferido para Campo Grande devido a invasÃ£o de campo por torcedores do Aquidauana que agrediram o Ã¡rbitro e policiais na partida da rodada anterior. O Aquidauana nÃ£o foi Ã capital e perdeu por WO]"
+},
+{
+"fase": "Fase Final",
+"data": "30/11/1980",
+"mandante": "Operário",
+"placar": "4-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "Fase Final",
+"data": "30/11/1980",
+"mandante": "Corumbaense",
+"placar": "0-0",
+"visitante": "EC Aquidauana",
+"nota": ""
+}
+]
+},
+"1981": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3DCD16282831FB11429A1AC8BFF42F5A&lang=pt-br",
+"jogos": []
+},
+"1983": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7230835A579530040260066938CB17F4&lang=pt-br",
+"jogos": []
+},
+"1986": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7D7C750D2EF8D2CBCFB14A7C9BB0906A&lang=pt-br",
+"jogos": []
+},
+"1987": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=132EC15980F1B45EA5E266F3CB653243&lang=pt-br",
+"jogos": []
+},
+"1990": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=29FC6D4341C46F8817FBE6EC043E77D4&lang=pt-br",
+"jogos": []
+},
+"1997": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EA12CA1A713A97CD7752E587B9E241BA&lang=pt-br",
+"jogos": []
+},
+"1998": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=190B9BC542334A89093F4C7E6BCCB551&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "15/03/1998",
+"mandante": "Taveirópolis",
+"placar": "-",
+"visitante": "Operário",
+"nota": "[Cancelado] [O Operário desistiu da competição.]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/1998",
+"mandante": "Independente",
+"placar": "0-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/1998",
+"mandante": "União",
+"placar": "3-0",
+"visitante": "Rio Pardo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Taveirópolis",
+"placar": "2-2",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Comercial(J)",
+"placar": "2-6",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Marítimos",
+"placar": "1-1",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Moreninhas",
+"placar": "0-3",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Nova Andradina",
+"placar": "1-0",
+"visitante": "ARBA",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Operário AC",
+"placar": "2-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/03/1998",
+"mandante": "Ponta Porã",
+"placar": "1-1",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "ARBA",
+"placar": "0-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "Comercial(J)",
+"placar": "1-3",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "Costa Rica",
+"placar": "1-1",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "Ladário",
+"placar": "2-2",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "Maracaju",
+"placar": "1-1",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "Taveirópolis",
+"placar": "1-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "União",
+"placar": "3-3",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/1998",
+"mandante": "Ivinhema EC",
+"placar": "1-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Ubiratan",
+"placar": "0-1",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Corumbaense",
+"placar": "3-3",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Ponta Porã",
+"placar": "0-0",
+"visitante": "ARBA",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Rio Pardo",
+"placar": "4-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Taveirópolis",
+"placar": "2-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Botafogo",
+"placar": "1-1",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Cassilandense",
+"placar": "1-0",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/1998",
+"mandante": "Maracaju",
+"placar": "0-3",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/1998",
+"mandante": "Comercial",
+"placar": "4-2",
+"visitante": "Rio Pardo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/1998",
+"mandante": "Ubiratan",
+"placar": "3-1",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Ladário",
+"placar": "1-1",
+"visitante": "Comercial(J)",
+"nota": "[Dúvida] [1x1 ou 0x1 (?)]"
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Marítimos",
+"placar": "1-0",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Moreninhas",
+"placar": "2-3",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Nova Andradina",
+"placar": "6-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Operário AC",
+"placar": "4-0",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Rio Pardo",
+"placar": "1-2",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/04/1998",
+"mandante": "Ivinhema EC",
+"placar": "0-3",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Comercial",
+"placar": "2-4",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Costa Rica",
+"placar": "1-3",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Independente",
+"placar": "1-0",
+"visitante": "Rio Pardo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Nova Andradina",
+"placar": "1-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "Ponta Porã",
+"placar": "0-2",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/1998",
+"mandante": "ARBA",
+"placar": "0-4",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Cassilandense",
+"placar": "0-1",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Comercial(J)",
+"placar": "2-0",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Corumbaense",
+"placar": "1-1",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Maracaju",
+"placar": "4-2",
+"visitante": "ARBA",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Ponta Porã",
+"placar": "1-1",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "União",
+"placar": "2-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/04/1998",
+"mandante": "Ivinhema EC",
+"placar": "3-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/1998",
+"mandante": "Ubiratan",
+"placar": "3-2",
+"visitante": "ARBA",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1998",
+"mandante": "Chapadão",
+"placar": "2-1",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1998",
+"mandante": "Comercial",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1998",
+"mandante": "Corumbaense",
+"placar": "3-1",
+"visitante": "Comercial(J)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1998",
+"mandante": "Operário AC",
+"placar": "1-0",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/1998",
+"mandante": "Ivinhema EC",
+"placar": "3-1",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/1998",
+"mandante": "Ladário",
+"placar": "0-1",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/1998",
+"mandante": "ARBA",
+"placar": "0-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/1998",
+"mandante": "Costa Rica",
+"placar": "0-3",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/1998",
+"mandante": "Maracaju",
+"placar": "0-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/1998",
+"mandante": "Rio Pardo",
+"placar": "1-2",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/05/1998",
+"mandante": "Taveirópolis",
+"placar": "1-1",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1998",
+"mandante": "Maracaju",
+"placar": "0-3",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1998",
+"mandante": "Ponta Porã",
+"placar": "1-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1998",
+"mandante": "Rio Pardo",
+"placar": "3-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1998",
+"mandante": "Corumbaense",
+"placar": "0-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1998",
+"mandante": "União",
+"placar": "1-3",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/1998",
+"mandante": "Ubiratan",
+"placar": "1-0",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/1998",
+"mandante": "Botafogo",
+"placar": "1-0",
+"visitante": "Comercial(J)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/1998",
+"mandante": "Chapadão",
+"placar": "1-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/05/1998",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/05/1998",
+"mandante": "Costa Rica",
+"placar": "0-1",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/05/1998",
+"mandante": "Operário AC",
+"placar": "3-0",
+"visitante": "ARBA",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1998",
+"mandante": "Ladário",
+"placar": "2-3",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/05/1998",
+"mandante": "Operário AC",
+"placar": "2-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Independente",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Marítimos",
+"placar": "1-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Moreninhas",
+"placar": "0-2",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Taveirópolis",
+"placar": "2-3",
+"visitante": "Rio Pardo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Ubiratan",
+"placar": "1-1",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Cassilandense",
+"placar": "3-0",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/05/1998",
+"mandante": "Ivinhema EC",
+"placar": "4-1",
+"visitante": "ARBA",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/05/1998",
+"mandante": "Maracaju",
+"placar": "0-5",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "ARBA",
+"placar": "3-4",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Botafogo",
+"placar": "3-2",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Chapadão",
+"placar": "1-2",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Comercial(J)",
+"placar": "2-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Moreninhas",
+"placar": "2-4",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Nova Andradina",
+"placar": "0-1",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Rio Pardo",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/1998",
+"mandante": "Operário AC",
+"placar": "1-1",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/05/1998",
+"mandante": "ARBA",
+"placar": "2-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "ARBA",
+"placar": "1-6",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "Botafogo",
+"placar": "1-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "Independente",
+"placar": "3-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "Marítimos",
+"placar": "2-2",
+"visitante": "Comercial(J)",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "Nova Andradina",
+"placar": "1-2",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "União",
+"placar": "1-5",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/05/1998",
+"mandante": "Ivinhema EC",
+"placar": "2-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Ponta Porã",
+"placar": "1-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Ubiratan",
+"placar": "2-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Cassilandense",
+"placar": "2-2",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Independente",
+"placar": "2-1",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Moreninhas",
+"placar": "1-2",
+"visitante": "Rio Pardo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/06/1998",
+"mandante": "Nova Andradina",
+"placar": "1-2",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/1998",
+"mandante": "Botafogo",
+"placar": "1-2",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/1998",
+"mandante": "Ubiratan",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/1998",
+"mandante": "Cassilandense",
+"placar": "2-2",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/1998",
+"mandante": "Corumbaense",
+"placar": "0-1",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/1998",
+"mandante": "Taveirópolis",
+"placar": "2-2",
+"visitante": "Chapadão",
+"nota": "[Dúvida] [2x2 ou 0x2(?)]"
+},
+{
+"fase": "2ª Fase",
+"data": "11/06/1998",
+"mandante": "Ivinhema EC",
+"placar": "1-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "14/06/1998",
+"mandante": "Operário AC",
+"placar": "1-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "14/06/1998",
+"mandante": "Chapadão",
+"placar": "2-3",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "14/06/1998",
+"mandante": "Independente",
+"placar": "2-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "14/06/1998",
+"mandante": "Marítimos",
+"placar": "0-4",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "14/06/1998",
+"mandante": "Ponta Porã",
+"placar": "0-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "14/06/1998",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "17/06/1998",
+"mandante": "Comercial",
+"placar": "0-1",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "17/06/1998",
+"mandante": "Ubiratan",
+"placar": "3-0",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "21/06/1998",
+"mandante": "Cassilandense",
+"placar": "2-1",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "21/06/1998",
+"mandante": "Comercial",
+"placar": "2-2",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "21/06/1998",
+"mandante": "Independente",
+"placar": "1-7",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "21/06/1998",
+"mandante": "Ponta Porã",
+"placar": "1-1",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "21/06/1998",
+"mandante": "União",
+"placar": "1-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "21/06/1998",
+"mandante": "Corumbaense",
+"placar": "1-2",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/06/1998",
+"mandante": "Botafogo",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/06/1998",
+"mandante": "Chapadão",
+"placar": "3-0",
+"visitante": "Independente",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/06/1998",
+"mandante": "Marítimos",
+"placar": "2-0",
+"visitante": "Ponta Porã",
+"nota": "[Dúvida] [2x0 ou 1x1 (?)]"
+},
+{
+"fase": "2ª Fase",
+"data": "28/06/1998",
+"mandante": "Operário AC",
+"placar": "2-1",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/06/1998",
+"mandante": "Taveirópolis",
+"placar": "1-3",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/06/1998",
+"mandante": "Ivinhema EC",
+"placar": "1-0",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "05/07/1998",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "05/07/1998",
+"mandante": "Comercial",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "05/07/1998",
+"mandante": "Independente",
+"placar": "2-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "05/07/1998",
+"mandante": "Marítimos",
+"placar": "1-4",
+"visitante": "Botafogo",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "05/07/1998",
+"mandante": "União",
+"placar": "3-1",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "05/07/1998",
+"mandante": "Operário AC",
+"placar": "1-0",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "08/07/1998",
+"mandante": "Ubiratan",
+"placar": "2-0",
+"visitante": "Botafogo",
+"nota": "[Paulo Cesar 39, Marco Antonio 63]"
+},
+{
+"fase": "2ª Fase",
+"data": "10/07/1998",
+"mandante": "Ponta Porã",
+"placar": "3-0",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "12/07/1998",
+"mandante": "Botafogo",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "12/07/1998",
+"mandante": "Cassilandense",
+"placar": "0-1",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "12/07/1998",
+"mandante": "Independente",
+"placar": "-",
+"visitante": "Taveirópolis",
+"nota": "[Cancelado] [Cancelado pela Federação.]"
+},
+{
+"fase": "2ª Fase",
+"data": "12/07/1998",
+"mandante": "Ponta Porã",
+"placar": "1-0",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "12/07/1998",
+"mandante": "Ivinhema EC",
+"placar": "6-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "15/07/1998",
+"mandante": "Botafogo",
+"placar": "3-0",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "15/07/1998",
+"mandante": "Marítimos",
+"placar": "1-3",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "19/07/1998",
+"mandante": "Comercial",
+"placar": "7-0",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "19/07/1998",
+"mandante": "Ubiratan",
+"placar": "1-0",
+"visitante": "Marítimos",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "25/07/1998",
+"mandante": "Operário AC",
+"placar": "1-0",
+"visitante": "Corumbaense",
+"nota": "[O Operario venceu por WO]"
+},
+{
+"fase": "Hexagonal Final",
+"data": "26/07/1998",
+"mandante": "Ubiratan",
+"placar": "3-2",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "26/07/1998",
+"mandante": "Chapadão",
+"placar": "0-0",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "29/07/1998",
+"mandante": "Cassilandense",
+"placar": "2-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "29/07/1998",
+"mandante": "Ivinhema EC",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "02/08/1998",
+"mandante": "Comercial",
+"placar": "1-3",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "02/08/1998",
+"mandante": "Ubiratan",
+"placar": "3-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "05/08/1998",
+"mandante": "Operário AC",
+"placar": "3-0",
+"visitante": "Cassilandense",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "05/08/1998",
+"mandante": "Comercial",
+"placar": "2-3",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "09/08/1998",
+"mandante": "Cassilandense",
+"placar": "1-2",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "09/08/1998",
+"mandante": "Ivinhema EC",
+"placar": "0-1",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "12/08/1998",
+"mandante": "Chapadão",
+"placar": "2-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "Hexagonal Final",
+"data": "12/08/1998",
+"mandante": "Operário AC",
+"placar": "1-3",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "Semifinal",
+"data": "16/08/1998",
+"mandante": "Operário AC",
+"placar": "4-2",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "Semifinal",
+"data": "21/08/1998",
+"mandante": "Ivinhema EC",
+"placar": "3-3",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "Semifinal",
+"data": "23/08/1998",
+"mandante": "Chapadão",
+"placar": "5-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "Semifinal",
+"data": "26/08/1998",
+"mandante": "Ubiratan",
+"placar": "1-0",
+"visitante": "Ivinhema EC",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "02/09/1998",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "Final",
+"data": "06/09/1998",
+"mandante": "Ubiratan",
+"placar": "3-0",
+"visitante": "Chapadão",
+"nota": "[Ubiratan campeão Sul-Matogrossense]"
+}
+]
+},
+"2000": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2C465BB8184E661B71744B2E26489395&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "18/03/2000",
+"mandante": "Taveirópolis",
+"placar": "1-4",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "Corinthians",
+"placar": "1-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "Maracaju",
+"placar": "1-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "Mundo Novo",
+"placar": "5-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "Paranaibense",
+"placar": "0-0",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "Ponta Porã",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "Riachuelo",
+"placar": "0-2",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/03/2000",
+"mandante": "União",
+"placar": "0-3",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/03/2000",
+"mandante": "Ladário",
+"placar": "2-0",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Moreninhas",
+"placar": "0-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Ubiratan",
+"placar": "5-2",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Riachuelo",
+"placar": "0-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Ponta Porã",
+"placar": "6-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Operário AC",
+"placar": "3-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "CENE",
+"placar": "2-2",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Misto",
+"placar": "0-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/03/2000",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/03/2000",
+"mandante": "Riachuelo",
+"placar": "1-2",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2000",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2000",
+"mandante": "Moreninhas",
+"placar": "0-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2000",
+"mandante": "Mundo Novo",
+"placar": "0-2",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2000",
+"mandante": "Operário AC",
+"placar": "4-0",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2000",
+"mandante": "Nova Andradina",
+"placar": "0-0",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2000",
+"mandante": "Ladário",
+"placar": "1-1",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/04/2000",
+"mandante": "Corinthians",
+"placar": "0-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2000",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/04/2000",
+"mandante": "União",
+"placar": "3-1",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Maracaju",
+"placar": "2-1",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Nova Andradina",
+"placar": "0-3",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "CENE",
+"placar": "0-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Paranaibense",
+"placar": "4-0",
+"visitante": "Riachuelo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/04/2000",
+"mandante": "Ubiratan",
+"placar": "0-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2000",
+"mandante": "Taveirópolis",
+"placar": "2-2",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Corinthians",
+"placar": "1-1",
+"visitante": "Riachuelo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Ubiratan",
+"placar": "4-1",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Ponta Porã",
+"placar": "0-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Paranaibense",
+"placar": "2-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Operário",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Mundo Novo",
+"placar": "2-1",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/04/2000",
+"mandante": "Misto",
+"placar": "1-1",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2000",
+"mandante": "CENE",
+"placar": "1-1",
+"visitante": "Riachuelo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2000",
+"mandante": "Operário AC",
+"placar": "4-2",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Ubiratan",
+"placar": "1-1",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Operário",
+"placar": "0-2",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Moreninhas",
+"placar": "3-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Nova Andradina",
+"placar": "2-1",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "23/04/2000",
+"mandante": "Misto",
+"placar": "1-2",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2000",
+"mandante": "Ladário",
+"placar": "0-3",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/04/2000",
+"mandante": "Riachuelo",
+"placar": "1-2",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2000",
+"mandante": "Comercial",
+"placar": "4-0",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2000",
+"mandante": "Maracaju",
+"placar": "1-3",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2000",
+"mandante": "Mundo Novo",
+"placar": "0-0",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2000",
+"mandante": "Nova Andradina",
+"placar": "0-1",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "30/04/2000",
+"mandante": "CENE",
+"placar": "3-0",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2000",
+"mandante": "Ladário",
+"placar": "2-2",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2000",
+"mandante": "Operário",
+"placar": "3-2",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2000",
+"mandante": "Riachuelo",
+"placar": "1-1",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Corinthians",
+"placar": "3-1",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "União",
+"placar": "0-5",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Ubiratan",
+"placar": "3-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Taveirópolis",
+"placar": "2-1",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Ponta Porã",
+"placar": "5-1",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Paranaibense",
+"placar": "0-1",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Maracaju",
+"placar": "1-2",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/05/2000",
+"mandante": "Ladário",
+"placar": "0-2",
+"visitante": "Riachuelo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/05/2000",
+"mandante": "Mundo Novo",
+"placar": "5-3",
+"visitante": "Maracaju",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Ponta Porã",
+"placar": "6-0",
+"visitante": "Nova Andradina",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Operário AC",
+"placar": "1-0",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Moreninhas",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Misto",
+"placar": "1-0",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Corinthians",
+"placar": "5-1",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/05/2000",
+"mandante": "Operário",
+"placar": "3-3",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Operário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Maracaju",
+"placar": "1-2",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Mundo Novo",
+"placar": "1-0",
+"visitante": "Nova Andradina",
+"nota": "[Mundo Novo venceu por WO.]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "CENE",
+"placar": "2-4",
+"visitante": "Ladário",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Operário AC",
+"placar": "2-0",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "Paranaibense",
+"placar": "2-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/05/2000",
+"mandante": "União",
+"placar": "1-2",
+"visitante": "Taveirópolis",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/05/2000",
+"mandante": "Misto",
+"placar": "3-0",
+"visitante": "Riachuelo",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/05/2000",
+"mandante": "Moreninhas",
+"placar": "2-2",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/05/2000",
+"mandante": "Ubiratan",
+"placar": "2-1",
+"visitante": "Ponta Porã",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/05/2000",
+"mandante": "Paranaibense",
+"placar": "3-0",
+"visitante": "Operário AC",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "28/05/2000",
+"mandante": "Misto",
+"placar": "1-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2000",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2000",
+"mandante": "Corinthians",
+"placar": "2-0",
+"visitante": "Moreninhas",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2000",
+"mandante": "Operário AC",
+"placar": "2-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "04/06/2000",
+"mandante": "Ponta Porã",
+"placar": "2-2",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "11/06/2000",
+"mandante": "Paranaibense",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "11/06/2000",
+"mandante": "Ubiratan",
+"placar": "1-0",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "18/06/2000",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "Paranaibense",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "18/06/2000",
+"mandante": "Corinthians",
+"placar": "1-1",
+"visitante": "Ubiratan",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "25/06/2000",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "Ubiratan",
+"nota": ""
+}
+]
+},
+"2001": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E3671936B6C519AA4800192FEC999513&lang=pt-br",
+"jogos": []
+},
+"2003": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CEA1AB8CF53FB77F6A7BEABF89EE19A3&lang=pt-br",
+"jogos": []
+},
+"2004": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8D432F9C40885806971627909B937777&lang=pt-br",
+"jogos": []
+},
+"2010": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DF07BC0B32FFED06E4CCA1593239B09F&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "06/02/2010",
+"mandante": "7 de Setembro",
+"placar": "4-1",
+"visitante": "Mundo Novo",
+"nota": "[Thiaguinho (2), Andrinho, Thiagão | Jica]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/02/2010",
+"mandante": "Comercial",
+"placar": "2-1",
+"visitante": "CENE",
+"nota": "[Castilho, Renato | Thiago Martins]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/02/2010",
+"mandante": "Corumbaense",
+"placar": "3-3",
+"visitante": "Pantanal FC",
+"nota": "[Tuia 27, Niel 72, Cacalo 87 | Edê 24, Diogo 32p, Juninho 42]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2010",
+"mandante": "Itaporã",
+"placar": "2-1",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2010",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Costa Rica",
+"nota": "[Diego Viana 76]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2010",
+"mandante": "MS Saad",
+"placar": "1-1",
+"visitante": "Rio Verde",
+"nota": "[Felipe 27 | Robison 57 (contra)]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/02/2010",
+"mandante": "Misto",
+"placar": "2-2",
+"visitante": "Aquidauanense",
+"nota": "[Trannin, Fabinho 37p | Paulo, Rodrigão]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2010",
+"mandante": "Rio Verde",
+"placar": "1-3",
+"visitante": "Chapadão",
+"nota": "[Caue 85 | Biro Love 08, Altino 83, Moha 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2010",
+"mandante": "Mundo Novo",
+"placar": "2-1",
+"visitante": "Itaporã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2010",
+"mandante": "Guaicurus",
+"placar": "1-2",
+"visitante": "Corumbaense",
+"nota": "[Ailton | Fábio 17, Tuia 85]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2010",
+"mandante": "Aquidauanense",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2010",
+"mandante": "Águia Negra",
+"placar": "2-1",
+"visitante": "7 de Setembro",
+"nota": "[Roberto, Buiú | Beto Miranda 31]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/02/2010",
+"mandante": "MS Saad",
+"placar": "3-2",
+"visitante": "Misto",
+"nota": "[Thiago Luís, Welligton Lima 85 | Fabinho 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "Itaporã",
+"placar": "2-0",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "Naviraiense",
+"placar": "3-0",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "Pantanal FC",
+"placar": "1-2",
+"visitante": "Guaicurus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "União",
+"placar": "1-1",
+"visitante": "Aquidauanense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "Chapadão",
+"placar": "2-1",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "Corumbaense",
+"placar": "1-0",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "MS Saad",
+"placar": "3-3",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/02/2010",
+"mandante": "Costa Rica",
+"placar": "0-2",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "16/02/2010",
+"mandante": "Pantanal FC",
+"placar": "0-0",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/02/2010",
+"mandante": "Naviraiense",
+"placar": "1-0",
+"visitante": "Itaporã",
+"nota": "[Cristiano 60p]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/02/2010",
+"mandante": "Comercial",
+"placar": "3-0",
+"visitante": "Chapadão",
+"nota": "[Rodrigo Goiano 05, Tainha 30, Gustavo 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/02/2010",
+"mandante": "Aquidauanense",
+"placar": "1-2",
+"visitante": "CENE",
+"nota": "[Baiano 60p | Marino, Michael 26]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/02/2010",
+"mandante": "Ivinhema",
+"placar": "4-1",
+"visitante": "Guaicurus",
+"nota": "[Kanu (2) 29, 34, Wesley (2) 73, 75 | Paulinho ?p]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/02/2010",
+"mandante": "União",
+"placar": "1-2",
+"visitante": "MS Saad",
+"nota": "[Paulinho 53 | Felipe 31, Wellington Lima 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2010",
+"mandante": "Mundo Novo",
+"placar": "2-3",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2010",
+"mandante": "7 de Setembro",
+"placar": "0-0",
+"visitante": "Pantanal FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/02/2010",
+"mandante": "Misto",
+"placar": "2-2",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2010",
+"mandante": "Mundo Novo",
+"placar": "0-0",
+"visitante": "Pantanal FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2010",
+"mandante": "Rio Verde",
+"placar": "3-2",
+"visitante": "Misto",
+"nota": "[Giovani (2) 02, 75, Diego 89 | Edvan 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2010",
+"mandante": "7 de Setembro",
+"placar": "3-6",
+"visitante": "Corumbaense",
+"nota": "[Tuia, Edinaldo]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/02/2010",
+"mandante": "Costa Rica",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2010",
+"mandante": "Guaicurus",
+"placar": "0-1",
+"visitante": "Águia Negra",
+"nota": "[Marcelo Tevez 16]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/02/2010",
+"mandante": "CENE",
+"placar": "2-1",
+"visitante": "MS Saad",
+"nota": "[Juninho (2) 21c, 90+2 | Thiago Cambuí]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/02/2010",
+"mandante": "Comercial",
+"placar": "0-0",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/02/2010",
+"mandante": "União",
+"placar": "1-2",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2010",
+"mandante": "Pantanal FC",
+"placar": "3-2",
+"visitante": "Itaporã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2010",
+"mandante": "Ivinhema",
+"placar": "4-1",
+"visitante": "7 de Setembro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2010",
+"mandante": "Naviraiense",
+"placar": "3-1",
+"visitante": "Guaicurus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2010",
+"mandante": "MS Saad",
+"placar": "3-1",
+"visitante": "Aquidauanense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2010",
+"mandante": "CENE",
+"placar": "1-1",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/02/2010",
+"mandante": "Águia Negra",
+"placar": "4-1",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2010",
+"mandante": "CENE",
+"placar": "3-1",
+"visitante": "União",
+"nota": "[Joninho, Jobinho, Dubinha]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/03/2010",
+"mandante": "Ivinhema",
+"placar": "1-1",
+"visitante": "Naviraiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Aquidauanense",
+"placar": "2-1",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Misto",
+"placar": "3-4",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Corumbaense",
+"placar": "0-2",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Pantanal FC",
+"placar": "1-2",
+"visitante": "Naviraiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Costa Rica",
+"placar": "0-3",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Mundo Novo",
+"placar": "1-2",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Rio Verde",
+"placar": "1-0",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Itaporã",
+"placar": "2-0",
+"visitante": "Guaicurus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2010",
+"mandante": "Pantanal FC",
+"placar": "1-5",
+"visitante": "Águia Negra",
+"nota": "[Dioney (2)]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2010",
+"mandante": "Chapadão",
+"placar": "2-0",
+"visitante": "MS Saad",
+"nota": "[Gilvan (2) 21, 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2010",
+"mandante": "CENE",
+"placar": "1-1",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2010",
+"mandante": "União",
+"placar": "2-4",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/03/2010",
+"mandante": "Aquidauanense",
+"placar": "1-1",
+"visitante": "Costa Rica",
+"nota": "[Juninho 55 | Caue 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/03/2010",
+"mandante": "Guaicurus",
+"placar": "0-1",
+"visitante": "7 de Setembro",
+"nota": "[Carlos Eduardo 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Comercial",
+"placar": "8-0",
+"visitante": "União",
+"nota": "[Tainha (2) 08, 45+16, Marcos Timóteo (3) 11, 57, 60, Rodrigo Goiano 19, Jéferson 31, Marco Antônio 77]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Itaporã",
+"placar": "2-0",
+"visitante": "Corumbaense",
+"nota": "[Aguiar 14, Tadeu 50]"
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "CENE",
+"placar": "3-0",
+"visitante": "Misto",
+"nota": "[Kajuru 73, Tiago 90+2]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Naviraiense",
+"placar": "2-2",
+"visitante": "7 de Setembro",
+"nota": "[Biro 53, Tom 61 | Thiaguinho (2) 02, 47]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Rio Verde",
+"placar": "1-1",
+"visitante": "Aquidauanense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Guaicurus",
+"placar": "0-3",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Costa Rica",
+"placar": "5-2",
+"visitante": "MS Saad",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Águia Negra",
+"placar": "3-0",
+"visitante": "Ivinhema",
+"nota": "[Marcelo, Yuri, Joari]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2010",
+"mandante": "Águia Negra",
+"placar": "2-2",
+"visitante": "Naviraiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2010",
+"mandante": "União",
+"placar": "1-0",
+"visitante": "Chapadão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2010",
+"mandante": "Ivinhema",
+"placar": "0-1",
+"visitante": "Itaporã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "CENE",
+"placar": "3-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "Aquidauanense",
+"placar": "3-0",
+"visitante": "Misto",
+"nota": "[Baiano]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "Corumbaense",
+"placar": "0-3",
+"visitante": "Naviraiense",
+"nota": "[John (3) 39, 80, 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Mundo Novo",
+"placar": "1-1",
+"visitante": "7 de Setembro",
+"nota": "[Wesley 76 | Welligton 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Rio Verde",
+"placar": "0-1",
+"visitante": "MS Saad",
+"nota": "[Juninho 28]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Costa Rica",
+"placar": "0-2",
+"visitante": "Chapadão",
+"nota": "[Gustavo (2) 23, 39]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Águia Negra",
+"placar": "1-1",
+"visitante": "Itaporã",
+"nota": "[Dioney 24]"
+},
+{
+"fase": "1ª Fase",
+"data": "23/03/2010",
+"mandante": "União",
+"placar": "0-3",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Chapadão",
+"placar": "3-0",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Aquidauanense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Misto",
+"placar": "2-1",
+"visitante": "MS Saad",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Corumbaense",
+"placar": "3-0",
+"visitante": "Guaicurus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Itaporã",
+"placar": "5-1",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2010",
+"mandante": "Ivinhema",
+"placar": "1-0",
+"visitante": "Pantanal FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/03/2010",
+"mandante": "7 de Setembro",
+"placar": "1-4",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "Comercial",
+"placar": "2-0",
+"visitante": "MS Saad",
+"nota": "[Fernando 44, João Bosco 79]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "Aquidauanense",
+"placar": "6-1",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Guaicurus",
+"placar": "0-0",
+"visitante": "Pantanal FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "7 de Setembro",
+"placar": "3-1",
+"visitante": "Itaporã",
+"nota": "[Thiagão, Thiaguinho (2) | Léo]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Mundo Novo",
+"placar": "0-1",
+"visitante": "Naviraiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Rio Verde",
+"placar": "1-3",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Ivinhema",
+"placar": "2-1",
+"visitante": "Corumbaense",
+"nota": "[Leandro (2) 15, 68]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Misto",
+"placar": "1-2",
+"visitante": "Chapadão",
+"nota": "[Tramim 67 | Gilvam 43, Ordilei 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Pantanal FC",
+"placar": "1-1",
+"visitante": "7 de Setembro",
+"nota": "[Luiz 90+3 | Thiago 33]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Naviraiense",
+"placar": "2-0",
+"visitante": "Águia Negra",
+"nota": "[Biro 38]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": "[Gilvam 40f]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "MS Saad",
+"placar": "0-1",
+"visitante": "União",
+"nota": "[Evandro 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Corumbaense",
+"placar": "6-2",
+"visitante": "Mundo Novo",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Costa Rica",
+"placar": "1-1",
+"visitante": "Misto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2010",
+"mandante": "Guaicurus",
+"placar": "1-0",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2010",
+"mandante": "CENE",
+"placar": "4-1",
+"visitante": "Aquidauanense",
+"nota": "[Inauguração do Estádio]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Corumbaense",
+"placar": "2-0",
+"visitante": "7 de Setembro",
+"nota": "[Tuia 57, Niel 90+6]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Comercial",
+"placar": "1-2",
+"visitante": "Costa Rica",
+"nota": "[Marcio Antônio 45+2 | Kauê 58p, Valtim 69]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "Pantanal FC",
+"placar": "4-2",
+"visitante": "Mundo Novo",
+"nota": "[Juninho, Diego (3) | Mineiro, Uederson]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "Itaporã",
+"placar": "1-1",
+"visitante": "Naviraiense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "Chapadão",
+"placar": "1-1",
+"visitante": "União",
+"nota": "[Biro Love 73 | Evandro 22]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "Misto",
+"placar": "2-3",
+"visitante": "Rio Verde",
+"nota": "[Vagner, Souza, Giovani]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "MS Saad",
+"placar": "1-2",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "Águia Negra",
+"placar": "5-0",
+"visitante": "Guaicurus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Mundo Novo",
+"placar": "0-0",
+"visitante": "Águia Negra",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Guaicurus",
+"placar": "0-2",
+"visitante": "Naviraiense",
+"nota": "[Hudson 82, Marcelo Casteli 86]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "7 de Setembro",
+"placar": "1-0",
+"visitante": "Ivinhema",
+"nota": "[Thiaguinho]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Rio Verde",
+"placar": "3-1",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Chapadão",
+"placar": "2-1",
+"visitante": "CENE",
+"nota": "[Gilvan (2) 37, 68 | Edmílson 67f]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Itaporã",
+"placar": "4-0",
+"visitante": "Pantanal FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Costa Rica",
+"placar": "4-3",
+"visitante": "União",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2010",
+"mandante": "Aquidauanense",
+"placar": "2-3",
+"visitante": "MS Saad",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2010",
+"mandante": "Comercial",
+"placar": "3-1",
+"visitante": "Misto",
+"nota": "[Robinho (2) 36, 90+3, Vicentini 73 | Baiano 22]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Guaicurus",
+"placar": "0-2",
+"visitante": "Itaporã",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Naviraiense",
+"placar": "4-0",
+"visitante": "Pantanal FC",
+"nota": "[Julio Tevez, Biro, Adriano Lages, Tom]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Chapadão",
+"placar": "5-0",
+"visitante": "Aquidauanense",
+"nota": "[Bahia 19, Jorge 41, Gilvam (2) 44, 48, Odirlei 89]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "União",
+"placar": "0-1",
+"visitante": "Rio Verde",
+"nota": "[Vagner 62]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Ivinhema",
+"placar": "3-0",
+"visitante": "Mundo Novo",
+"nota": "[Rafinha, Nelson Junior, Tarciano]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "CENE",
+"placar": "1-3",
+"visitante": "Costa Rica",
+"nota": "[Dubinha 14p | Pericles (2) 34, 90+2, Valtinho 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Águia Negra",
+"placar": "3-0",
+"visitante": "Corumbaense",
+"nota": "[Marcelo Tevez, Tatico, Buiú 30f]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Naviraiense",
+"placar": "3-3",
+"visitante": "Corumbaense",
+"nota": "[Jean Batatais 11, Junior Tevez 18, Biro 31 | Juninho 13, Willian 28, Niel 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "MS Saad",
+"placar": "2-1",
+"visitante": "Chapadão",
+"nota": "[Felipe 77 | Gilvam 11f]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Rio Verde",
+"placar": "1-0",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Misto",
+"placar": "2-1",
+"visitante": "União",
+"nota": "[Baiano | Elias]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Itaporã",
+"placar": "1-1",
+"visitante": "Ivinhema",
+"nota": "[Aguiar 06 | Wesley 08]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Costa Rica",
+"placar": "2-0",
+"visitante": "Aquidauanense",
+"nota": "[Roger, Caue]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Águia Negra",
+"placar": "5-0",
+"visitante": "Pantanal FC",
+"nota": "[Joari 10, Fábio Souza 19, Marcelo Tevez 33, Pablo 62, Diógenes 70]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2010",
+"mandante": "7 de Setembro",
+"placar": "2-2",
+"visitante": "Guaicurus",
+"nota": "[Wanderley (2) 24, 34 | Arisson (2) 38, 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2010",
+"mandante": "Pantanal FC",
+"placar": "1-5",
+"visitante": "Corumbaense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "Naviraiense",
+"placar": "2-1",
+"visitante": "Ivinhema",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "Aquidauanense",
+"placar": "2-2",
+"visitante": "Rio Verde",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "Misto",
+"placar": "1-4",
+"visitante": "CENE",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "União",
+"placar": "0-3",
+"visitante": "Comercial",
+"nota": "[Gustavo (2) 17, 71, Rodrigo Goiano 34]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "MS Saad",
+"placar": "1-0",
+"visitante": "Costa Rica",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "Corumbaense",
+"placar": "3-1",
+"visitante": "Itaporã",
+"nota": "[Juninho, Welly, Niel]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "Ivinhema",
+"placar": "1-1",
+"visitante": "Águia Negra",
+"nota": "[Wesley 17 | Marcelo Tevez 44]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "Mundo Novo",
+"placar": "5-2",
+"visitante": "Guaicurus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "7 de Setembro",
+"placar": "0-4",
+"visitante": "Naviraiense",
+"nota": ""
+},
+{
+"fase": "2ª Fase",
+"data": "01/05/2010",
+"mandante": "Comercial",
+"placar": "2-1",
+"visitante": "Águia Negra",
+"nota": "[Roberto 18, Rincon 24 | Pablo 71]"
+},
+{
+"fase": "2ª Fase",
+"data": "01/05/2010",
+"mandante": "Corumbaense",
+"placar": "4-2",
+"visitante": "Chapadão",
+"nota": "[Willian (2) 20, 81, Juninho (2) 28, 54 | Charles 18 (contra), Jorge 83]"
+},
+{
+"fase": "2ª Fase",
+"data": "02/05/2010",
+"mandante": "Rio Verde",
+"placar": "2-1",
+"visitante": "Naviraiense",
+"nota": "[Bruno Henrique 01, Noeyton 69 | Jaime 15]"
+},
+{
+"fase": "2ª Fase",
+"data": "02/05/2010",
+"mandante": "Itaporã",
+"placar": "2-1",
+"visitante": "CENE",
+"nota": "[Tadeu 85, Leandrinho 90+2 | Thiago Martins]"
+},
+{
+"fase": "2ª Fase",
+"data": "08/05/2010",
+"mandante": "CENE",
+"placar": "1-1",
+"visitante": "Itaporã",
+"nota": "[Robson 42 | Léo 90+4]"
+},
+{
+"fase": "2ª Fase",
+"data": "09/05/2010",
+"mandante": "Chapadão",
+"placar": "2-0",
+"visitante": "Corumbaense",
+"nota": "[Pen 4-1] [Biro Love (2)]"
+},
+{
+"fase": "2ª Fase",
+"data": "09/05/2010",
+"mandante": "Águia Negra",
+"placar": "1-0",
+"visitante": "Comercial",
+"nota": "[Pen 4-5] [Pablo 39]"
+},
+{
+"fase": "2ª Fase",
+"data": "13/05/2010",
+"mandante": "Naviraiense",
+"placar": "1-0",
+"visitante": "Rio Verde",
+"nota": "[Pen 3-1] [Tom 89c]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "15/05/2010",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Itaporã",
+"nota": "[Nenê 10f]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "16/05/2010",
+"mandante": "Naviraiense",
+"placar": "4-0",
+"visitante": "Chapadão",
+"nota": "[Biro (2) 44, 67, Tom 46, Marcelo Castelli 82]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "23/05/2010",
+"mandante": "Chapadão",
+"placar": "1-0",
+"visitante": "Naviraiense",
+"nota": "[Pen 6-7] [Biro-Love 87]"
+},
+{
+"fase": "3ª Fase - Semifinal",
+"data": "23/05/2010",
+"mandante": "Itaporã",
+"placar": "0-0",
+"visitante": "Comercial",
+"nota": ""
+},
+{
+"fase": "4ª Fase - Final",
+"data": "30/05/2010",
+"mandante": "Naviraiense",
+"placar": "1-2",
+"visitante": "Comercial",
+"nota": "[Biro | Marcos Timóteo 53, Gustavo Bianchini 68]"
+},
+{
+"fase": "4ª Fase - Final",
+"data": "05/06/2010",
+"mandante": "Comercial",
+"placar": "1-0",
+"visitante": "Naviraiense",
+"nota": "[Rincon 78] [Comercial campeão]"
+}
+]
+}
+}

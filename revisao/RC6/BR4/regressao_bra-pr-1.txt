@@ -1,0 +1,100 @@
+# bra-pr-1: 773deb0b x atual
+edições 113 -> 113; jogos 14228 -> 14505; linhas cf 1471 -> 1477
+clubes.csv: 142 -> 144; sumiram: []; novos: ['Guarani (Bandeirantes)', 'Operário (Cambará)']
+1924: jogos 24->34 | gols 105->148
+1936: vazias 2->1
+1955: jogos 82->130 | gols 325->518 | ncf 10->11 | vazias 41->0 | clubes nos jogos -[] +['Athletico-PR']
+1960: fora 6->0
+1961: jogos 433->434 | gols 1441->1443 | ncf 35->37 | clubes nos jogos -[] +['Guarani (Bandeirantes)', 'Operário (Cambará)']
+1962: ncf 37->38 | clubes nos jogos -[] +['Operário (Cambará)']
+1963: jogos 391->390 | gols 1351->1347 | ncf 34->35 | vazias 1->0 | fora 79->0 | clubes nos jogos -[] +['Guarani (Bandeirantes)']
+1964: vice 'Cambará'->'Seleto' | cf_vice 'Cambará'->'Seleto' | terceiro 'Ribeirão Claro'->'Cambará' | jogos 355->360 | gols 1155->1169 | ncf 35->36 | fora 40->0 | clubes nos jogos -[] +['Guarani (Bandeirantes)']
+1965: fora 42->0
+1969: vazias 29->2
+1970: vazias 43->7
+1973: vazias 28->0
+1978: vazias 30->1
+1980: jogos 258->390 | gols 545->836 | clubes nos jogos -['Toledo FC'] +['Toledo']
+1984: vazias 50->0
+1987: vazias 26->0
+1988: vazias 23->0
+1989: terceiro 'Matsubara'->'Athletico-PR'
+1990: terceiro 'Operário-PR'->'Paraná' | vazias 56->0
+1991: vazias 56->1
+1992: vazias 41->12
+1993: vazias 53->3
+1996: jogos 110->192 | gols 283->506 | vazias 15->0 | clubes nos jogos -['Maringá FC 1995', 'Toledo FC'] +['Maringá', 'Toledo']
+1998: vazias 3->0
+2004: terceiro 'Londrina'->'Cianorte'
+2005: vazias 1->0
+2014: terceiro 'Athletico-PR'->'Coritiba'
+2026: terceiro 'Coritiba'->'Athletico-PR'
+edições com mudança: 28
+
+## Varreduras no pacote atual
+contagem: {'data fora da temporada': 33, 'jogo repetido (mesmo dia, mesmos clubes) x2': 1, 'clube 2 jogos no mesmo dia': 31}
+data fora da temporada: 1938 1939-05-07 Operário-PR 1-3 Ferroviário-PR [Final]
+data fora da temporada: 1938 1939-06-04 Ferroviário-PR 9-2 Operário-PR [Final]
+data fora da temporada: 1956 1957-05-04 Britânia 0-3 Guarani-PR [2º Turno]
+data fora da temporada: 1956 1957-05-05 Coritiba 3-0 Caramuru [2º Turno]
+data fora da temporada: 1956 1957-05-05 Ferroviário-PR 2-2 Monte Alegre [2º Turno]
+data fora da temporada: 1956 1957-05-05 Operário-PR 3-1 Athletico-PR [2º Turno]
+data fora da temporada: 1956 1957-05-05 Rio Branco-PR 6-1 Água Verde [2º Turno]
+data fora da temporada: 1956 1957-05-11 Bloco Morgenau 3-5 Rio Branco-PR [2º Turno]
+data fora da temporada: 1956 1957-05-12 Operário-PR 2-0 Água Verde [2º Turno]
+data fora da temporada: 1956 1957-05-12 Monte Alegre 2-3 Athletico-PR [2º Turno]
+data fora da temporada: 1956 1957-05-12 Caramuru 2-0 Palestra Itália [2º Turno]
+data fora da temporada: 1956 1957-05-12 Ferroviário-PR 0-2 Guarani-PR [2º Turno]
+data fora da temporada: 1956 1957-05-19 Athletico-PR 2-2 Rio Branco-PR [2º Turno]
+data fora da temporada: 1956 1957-05-19 Guarani-PR 2-1 Coritiba [2º Turno]
+data fora da temporada: 1956 1957-05-19 Monte Alegre 4-2 Britânia [2º Turno]
+data fora da temporada: 1956 1957-05-25 Britânia 1-3 Ferroviário-PR [2º Turno]
+data fora da temporada: 1956 1957-06-26 Rio Branco-PR 3-0 Operário-PR [2º Turno]
+data fora da temporada: 1956 1957-06-26 Coritiba 3-1 Athletico-PR [2º Turno]
+data fora da temporada: 1961 1962-05-11 Pindorama-PR 3-0 Araucaria/SAP [Fase única]
+data fora da temporada: 1961 1962-06-08 VII de Setembro 2-0 Guarani (Bandeirantes) [Fase única]
+data fora da temporada: 1961 1962-06-08 Cambaraense 1-1 Araucaria/SAP [Fase única]
+data fora da temporada: 1961 1962-06-25 Araucaria/SAP 4-3 Operário (Cambará) [Fase única]
+data fora da temporada: 1961 1962-06-25 Santa Mariana 4-1 VII de Setembro [Fase única]
+data fora da temporada: 1961 1962-08-05 Jacarezinho 2-2 Operário-PR [Fase final]
+data fora da temporada: 1961 1962-08-12 Jacarezinho 1-2 Comercial-PR [Fase final]
+data fora da temporada: 1961 1962-08-19 Operário-PR 8-1 Jacarezinho [Fase final]
+data fora da temporada: 1961 1962-08-22 Operário-PR 3-0 Comercial-PR [Fase final]
+data fora da temporada: 1961 1962-08-27 Comercial-PR 2-0 Jacarezinho [Fase final]
+data fora da temporada: 1961 1962-09-08 Comercial-PR 2-1 Operário-PR [Fase final]
+data fora da temporada: 1962 1963-05-17 Coritiba 3-2 Ferroviário-PR [Fase única]
+data fora da temporada: 1962 1963-05-24 Ferroviário-PR 3-0 Coritiba [Fase única]
+data fora da temporada: 1962 1963-05-31 Coritiba 1-0 Ferroviário-PR [Fase única]
+data fora da temporada: 1962 1963-06-06 VII de Setembro 3-1 Tavorense [Fase única]
+jogo repetido (mesmo dia, mesmos clubes) x2: 1938 1938-06-19 Coritiba x Ferroviário-PR
+clube 2 jogos no mesmo dia: 1916 1917-01-21 Britânia: Britânia 4-0 América de Paranaguá; Coritiba 2-1 Britânia
+clube 2 jogos no mesmo dia: 1933 1933-10-01 Coritiba: Britânia 0-1 Coritiba; Coritiba 4-0 Nova Rússia
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Coritiba: Coritiba 2-1 Athletico-PR; Ferroviário-PR 2-1 Coritiba; Ferroviário-PR 6-4 Coritiba
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Athletico-PR: Coritiba 2-1 Athletico-PR; Athletico-PR 2-5 Juventus-PR
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Juventus-PR: Juventus-PR 3-3 Palestra Itália; Athletico-PR 2-5 Juventus-PR
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Palestra Itália: Juventus-PR 3-3 Palestra Itália; Palestra Itália 4-2 Água Verde
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Britânia: Britânia 1-1 Água Verde; Ferroviário-PR 2-1 Britânia
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Água Verde: Britânia 1-1 Água Verde; Palestra Itália 4-2 Água Verde
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Ferroviário-PR: Ferroviário-PR 2-1 Coritiba; Ferroviário-PR 2-1 Britânia; Ferroviário-PR 6-4 Coritiba
+clube 2 jogos no mesmo dia: 1945 1945-08-05 Athletico-PR: Athletico-PR 2-0 Palestra Itália; Juventus-PR 0-1 Athletico-PR
+clube 2 jogos no mesmo dia: 1962 1963-02-10 Comercial-PR: Nacional-PR 4-2 Comercial-PR; Londrina 1-0 Comercial-PR
+clube 2 jogos no mesmo dia: 1963 1963-11-17 Cambará: Cambará 2-0 Jacarezinho; Guarani (Bandeirantes) 1-3 Cambará
+clube 2 jogos no mesmo dia: 1963 1963-11-17 Guarani (Bandeirantes): Guarani (Bandeirantes) 3-2 Ribeirão Claro; Guarani (Bandeirantes) 1-3 Cambará
+clube 2 jogos no mesmo dia: 1969 1969-05-18 Primavera-PR: Apucarana 4-0 Primavera-PR; Primavera-PR 3-1 Paraná EC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 União Bandeirante: União Bandeirante 0-1 Athletico-PR; União Bandeirante 3-1 Cascavel FC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Athletico-PR: União Bandeirante 0-1 Athletico-PR; Athletico-PR 1-1 Coritiba
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Rio Branco-PR: Rio Branco-PR 2-0 Mourãoense; Rio Branco-PR 1-1 Londrina
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Mourãoense: Rio Branco-PR 2-0 Mourãoense; Mourãoense 0-3 Cascavel FC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Cascavel FC: União Bandeirante 3-1 Cascavel FC; Mourãoense 0-3 Cascavel FC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Iguaçu: Iguaçu 0-0 Londrina; Iguaçu 0-0 Colorado-PR
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Londrina: Iguaçu 0-0 Londrina; Rio Branco-PR 1-1 Londrina
+clube 2 jogos no mesmo dia: 1974 1974-11-10 Paranavaí: Paranavaí 1-5 Athletico-PR; Rio Branco-PR - Paranavaí
+clube 2 jogos no mesmo dia: 1974 1974-11-10 Rio Branco-PR: Rio Branco-PR 2-0 Umuarama; Rio Branco-PR - Paranavaí
+clube 2 jogos no mesmo dia: 1979 1979-06-24 Rio Branco-PR: Matsubara 1-0 Rio Branco-PR; Iguaçu 3-3 Rio Branco-PR
+clube 2 jogos no mesmo dia: 1979 1979-07-22 Grêmio Maringá: Athletico-PR 2-0 Grêmio Maringá; Grêmio Maringá 0-0 Matsubara
+clube 2 jogos no mesmo dia: 1985 1985-08-18 Athletico-PR: Pinheiros-PR 0-1 Athletico-PR; Coritiba 3-1 Athletico-PR
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Grêmio Maringá: Athletico-PR 1-0 Grêmio Maringá; Grêmio Maringá 0-0 Coritiba
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Coritiba: Londrina 2-0 Coritiba; Grêmio Maringá 0-0 Coritiba
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Grêmio Maringá: Apucarana 1-1 Grêmio Maringá; Coritiba 0-0 Grêmio Maringá
+clube 2 jogos no mesmo dia: 1992 1992-07-19 Batel: Iguaçu 1-0 Batel; Foz do Iguaçu EC 1-0 Batel
+clube 2 jogos no mesmo dia: 1995 1995-05-05 Apucarana: Paraná 2-0 Apucarana; Francisco Beltrão 2-0 Apucarana

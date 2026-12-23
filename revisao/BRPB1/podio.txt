@@ -1,0 +1,105 @@
+1919	pacote: Palmeiras-PB | vice Cabo Branco	wiki_en vice ""
+1920	pacote: Cabo Branco | vice -	ok
+1921	pacote: Palmeiras-PB | vice -	ok
+1923	pacote: América (João Pessoa) | vice Cabo Branco	wiki_en vice ""
+1924	pacote: Cabo Branco | vice -	ok
+1925	pacote: América (João Pessoa) | vice -	ok
+1926	pacote: Cabo Branco | vice -	ok
+1927	pacote: Cabo Branco | vice -	ok
+1928	pacote: Palmeiras-PB | vice Cabo Branco	bola vice "-" ; cdf vice "-" ; wiki_en vice ""
+1929	pacote: Cabo Branco | vice Palmeiras-PB	bola vice "-" ; cdf vice "-" ; wiki_en vice ""
+1931	pacote: Cabo Branco | vice Internacional (João Pessoa)	bola vice "-" ; cdf vice "-" ; wiki_en vice ""
+1932	pacote: Cabo Branco | vice Pitaguares	bola vice "-" ; cdf vice "-" ; wiki_en vice ""
+1933	pacote: Palmeiras-PB | vice Cabo Branco	wiki_en vice ""
+1934	pacote: Cabo Branco | vice Sol Levante	bola vice "-" ; cdf vice "-" ; wiki_en vice ""
+1935	pacote: Palmeiras-PB | vice Botafogo-PB	wiki_en vice ""
+1936	pacote: Botafogo-PB | vice Palmeiras-PB	bola vice "Sol Levante" ; cdf vice "Sol Levante" ; wiki_en vice ""
+1937	pacote: Botafogo-PB | vice Felipeia	bola vice "Sol Levante" ; cdf vice "Sol Levante" ; wiki_en vice ""
+1938	pacote: Botafogo-PB | vice Palmeiras-PB	wiki_en vice ""
+1939	pacote: Auto Esporte | vice Treze	wiki_en vice ""
+1940	pacote: Treze | vice Botafogo-PB	wiki_en vice ""
+1941	pacote: Treze | vice Felipeia	wiki_en vice ""
+1942	pacote: Astréa | vice Treze	wiki_en vice ""
+1943	pacote: Astréa | vice Felipeia	bola vice "Cabo Branco" ; cdf vice "Cabo Branco" ; wiki_en vice ""
+1944	pacote: Botafogo-PB | vice Treze	bola vice "Delaport" ; cdf vice "Delaport" ; wiki_en vice ""
+1945	pacote: Botafogo-PB | vice Felipeia	wiki_en vice ""
+1946	pacote: Felipeia | vice União-PB	bola vice "-" ; cdf vice "-" ; wiki_en vice "Nacional"
+1947	pacote: Botafogo-PB | vice Ipiranga-PB	wiki_en vice ""
+1948	pacote: Botafogo-PB | vice Auto Esporte	ok
+1949	pacote: Botafogo-PB | vice Auto Esporte	ok
+1950	pacote: Treze | vice Auto Esporte	bola vice "Botafogo" ; cdf vice "Botafogo" ; wiki_en vice "Botafogo"
+1952	pacote: Red Cross | vice Botafogo-PB	ok
+1953	pacote: Botafogo-PB | vice Treze	bola vice "Auto Esporte" ; cdf vice "Auto Esporte C" ; wiki_en vice "Auto Esporte"
+1954	pacote: Botafogo-PB | vice Auto Esporte	ok
+1955	pacote: Botafogo-PB | vice Auto Esporte	ok
+1956	pacote: Auto Esporte | vice Botafogo-PB	ok
+1957	pacote: Botafogo-PB | vice Auto Esporte	ok
+1958	pacote: Auto Esporte | vice Estrela do Mar-PB	bola vice "Ibis" ; cdf vice "Ibis"
+1959	pacote: Estrela do Mar-PB | vice Auto Esporte	ok
+1960	pacote: Campinense | vice Paulistano-PB	wiki_en vice ""
+1961	pacote: Campinense | vice Treze	ok
+1962	pacote: Campinense | vice Treze	ok
+1963	pacote: Campinense | vice Treze	ok
+1964	pacote: Campinense | vice Treze	ok
+1965	pacote: Campinense | vice Botafogo-PB	ok
+1966	pacote: Treze | vice Campinense	ok
+1967	pacote: Campinense | vice Treze	ok
+1968	pacote: Botafogo-PB | vice Treze	ok
+1969	pacote: Botafogo-PB | vice Treze	ok
+1970	pacote: Botafogo-PB | vice Santos-PB	ok
+1971	pacote: Campinense | vice Botafogo-PB	ok
+1972	pacote: Campinense | vice Treze	ok
+1973	pacote: Campinense | vice Treze	ok
+1974	pacote: Campinense | vice Treze	wiki_en campeão "Campinense e Botafogo e Treze"
+1975	pacote: Treze / Campinense / Botafogo-PB | vice -	BANCO DIFERENTE ('Treze', None, 'Campinense') ; cdf campeão "(*)" ; cdf vice "Botafogo, Treze e Campinense"
+1976	pacote: Botafogo-PB | vice Treze	bola vice "Desportiva Borborema" ; cdf vice "S Desportiva Borborema" ; wiki_en vice "Borborema"
+1977	pacote: Botafogo-PB | vice Campinense	ok
+1978	pacote: Botafogo-PB | vice Nacional-PB	ok
+1979	pacote: Campinense | vice Botafogo-PB	ok
+1980	pacote: Campinense | vice Botafogo-PB	ok
+1981	pacote: Treze | vice Campinense	ok
+1982	pacote: Treze | vice Campinense	ok
+1983	pacote: Treze | vice Campinense	ok
+1984	pacote: Botafogo-PB | vice Campinense	ok
+1986	pacote: Botafogo-PB | vice Treze	ok
+1987	pacote: Auto Esporte | vice Botafogo-PB	ok
+1988	pacote: Botafogo-PB | vice Treze	ok
+1989	pacote: Treze | vice Botafogo-PB	bola vice "Nacional (Patos)" ; cdf vice "Nacional AC"
+1990	pacote: Auto Esporte | vice Nacional-PB	ok
+1991	pacote: Campinense | vice Nacional-PB	ok
+1992	pacote: Auto Esporte | vice Treze	ok
+1993	pacote: Campinense | vice Auto Esporte	ok
+1994	pacote: Sousa | vice Atlético-PB	ok
+1995	pacote: Santa Cruz-PB | vice Sousa	ok
+1996	pacote: Santa Cruz-PB | vice Botafogo-PB	ok
+1997	pacote: Confiança-PB | vice Botafogo-PB	ok
+1998	pacote: Botafogo-PB | vice Campinense	ok
+1999	pacote: Botafogo-PB | vice Treze	ok
+2000	pacote: Treze | vice Botafogo-PB	ok
+2001	pacote: Treze | vice -	bola vice "Atlético (Cajazeiras)" ; cdf vice "Atlético CD" ; wiki_en vice "Botafogo"
+2002	pacote: Atlético-PB | vice Botafogo-PB	ok
+2003	pacote: Botafogo-PB | vice Atlético-PB	ok
+2004	pacote: Campinense | vice Treze	ok
+2005	pacote: Treze | vice Nacional-PB	ok
+2006	pacote: Treze | vice Botafogo-PB	ok
+2007	pacote: Nacional-PB | vice Atlético-PB	ok
+2008	pacote: Campinense | vice Treze	ok
+2009	pacote: Sousa | vice Treze	ok
+2010	pacote: Treze | vice Botafogo-PB	wiki_en campeão "Treze e Treze e Campinense e Botafogo e Botafogo e Campinense e Campinense e Botafogo e Botafogo e Botafogo e Treze e Campinense e Campinense e Treze e Sousa e Sousa e Botafogo"
+2011	pacote: Treze | vice CSP	bola vice "CS Paraibano" ; cdf vice "CS Paraibano"
+2012	pacote: Campinense | vice Sousa	ok
+2013	pacote: Botafogo-PB | vice Treze	ok
+2014	pacote: Botafogo-PB | vice Campinense	ok
+2015	pacote: Campinense | vice Botafogo-PB	ok
+2016	pacote: Campinense | vice Botafogo-PB	ok
+2017	pacote: Botafogo-PB | vice Treze	ok
+2018	pacote: Botafogo-PB | vice Campinense	ok
+2019	pacote: Botafogo-PB | vice Campinense	ok
+2020	pacote: Treze | vice Campinense	ok
+2021	pacote: Campinense | vice Sousa	ok
+2022	pacote: Campinense | vice Botafogo-PB	ok
+2023	pacote: Treze | vice Sousa	ok
+2024	pacote: Sousa | vice Botafogo-PB	ok
+2025	pacote: Sousa | vice Botafogo-PB	ok
+2026	pacote: Botafogo-PB | vice Sousa	sem lista
+campeão: 289/292 comparações batem; vice: 212/273

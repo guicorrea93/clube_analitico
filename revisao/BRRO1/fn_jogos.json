@@ -1,0 +1,2638 @@
+{
+"1975": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1C90800D5B36263F3184AAC46DFE02E4&lang=pt-br",
+"jogos": []
+},
+"1985": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7FDEBF1760F3900CCCB1F13C7AC2676C&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "21/04/1985",
+"mandante": "Ypiranga",
+"placar": "3-1",
+"visitante": "Rio Branco",
+"nota": "[Zé Carlos, Vágner 38, Enésio 82 | Macedo 20]"
+},
+{
+"fase": "1º Turno",
+"data": "21/04/1985",
+"mandante": "Vera Cruz",
+"placar": "1-2",
+"visitante": "Flamengo",
+"nota": "[Zebo 59 | Gilson 11, Maurino 33]"
+},
+{
+"fase": "1º Turno",
+"data": "21/04/1985",
+"mandante": "CAV",
+"placar": "0-1",
+"visitante": "Ferroviário",
+"nota": "[Sandro 11]"
+},
+{
+"fase": "1º Turno",
+"data": "21/04/1985",
+"mandante": "Corinthians",
+"placar": "2-3",
+"visitante": "Moto Clube",
+"nota": "[Elias 23, Nilton 72 | Coutinho, Ary, Edu 34p] [em Pimenta Bueno]"
+},
+{
+"fase": "1º Turno",
+"data": "27/04/1985",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Ferroviário",
+"nota": "[Zé Carlos | Belica 06]"
+},
+{
+"fase": "1º Turno",
+"data": "01/05/1985",
+"mandante": "Grêmio",
+"placar": "3-2",
+"visitante": "Rio Branco",
+"nota": "[Júlio César 10 (contra), Francismar 27, Piá 70 | Tancego 48, Edson 73]"
+},
+{
+"fase": "1º Turno",
+"data": "01/05/1985",
+"mandante": "Vera Cruz",
+"placar": "0-1",
+"visitante": "CAV",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "01/05/1985",
+"mandante": "Moto Clube",
+"placar": "1-3",
+"visitante": "Flamengo",
+"nota": "[Caetano 40 | Gino 18, Tom 41, Gilson 58]"
+},
+{
+"fase": "1º Turno",
+"data": "04/05/1985",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Vera Cruz",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "04/05/1985",
+"mandante": "Grêmio",
+"placar": "0-2",
+"visitante": "Ferroviário",
+"nota": "[Marquinhos, Márcio 68]"
+},
+{
+"fase": "1º Turno",
+"data": "05/05/1985",
+"mandante": "Corinthians",
+"placar": "1-0",
+"visitante": "CAV",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "11/05/1985",
+"mandante": "Rio Branco",
+"placar": "1-2",
+"visitante": "Ferroviário",
+"nota": "[João do Pulo 70 | Belica (2) 25, 82]"
+},
+{
+"fase": "1º Turno",
+"data": "12/05/1985",
+"mandante": "Moto Clube",
+"placar": "2-1",
+"visitante": "CAV",
+"nota": "[Edu, Ary 67 | Natanael 50]"
+},
+{
+"fase": "1º Turno",
+"data": "12/05/1985",
+"mandante": "Grêmio",
+"placar": "2-1",
+"visitante": "Vera Cruz",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/05/1985",
+"mandante": "Corinthians",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "18/05/1985",
+"mandante": "Flamengo",
+"placar": "2-0",
+"visitante": "CAV",
+"nota": "[Gilson, Gino]"
+},
+{
+"fase": "1º Turno",
+"data": "19/05/1985",
+"mandante": "Grêmio",
+"placar": "-",
+"visitante": "Corinthians",
+"nota": "[Grêmio foi eliminado por escalar atletas sem regularização. A decisão foi posteriormente revogada]"
+},
+{
+"fase": "1º Turno",
+"data": "19/05/1985",
+"mandante": "Moto Clube",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/05/1985",
+"mandante": "Rio Branco",
+"placar": "3-1",
+"visitante": "Vera Cruz",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "22/05/1985",
+"mandante": "Flamengo",
+"placar": "4-0",
+"visitante": "Corinthians",
+"nota": "[Gino, Maurino (2) 20, 35, Gilson 34]"
+},
+{
+"fase": "1º Turno",
+"data": "26/05/1985",
+"mandante": "Flamengo",
+"placar": "3-1",
+"visitante": "Ypiranga",
+"nota": "[Gilson 36, Pedro 39p, Gino 59 | Said]"
+},
+{
+"fase": "1º Turno",
+"data": "26/05/1985",
+"mandante": "Rio Branco",
+"placar": "1-1",
+"visitante": "Corinthians",
+"nota": "[Carlindo]"
+},
+{
+"fase": "1º Turno",
+"data": "26/05/1985",
+"mandante": "Vera Cruz",
+"placar": "1-0",
+"visitante": "Ferroviário",
+"nota": "[Zebo]"
+},
+{
+"fase": "1º Turno",
+"data": "05/06/1985",
+"mandante": "Flamengo",
+"placar": "3-2",
+"visitante": "Grêmio",
+"nota": "[Waldecir (contra), Ricardo Dante 69, Gilson 72 | Francisnei (2) 37, 43]"
+},
+{
+"fase": "1º Turno",
+"data": "06/06/1985",
+"mandante": "CAV",
+"placar": "1-1",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "06/06/1985",
+"mandante": "Rio Branco",
+"placar": "1-0",
+"visitante": "Moto Clube",
+"nota": "[Carlito]"
+},
+{
+"fase": "1º Turno",
+"data": "06/06/1985",
+"mandante": "Ferroviário",
+"placar": "1-4",
+"visitante": "Corinthians",
+"nota": "[Alexandre | Jacozinho, Nilton, Japonês, Walter 10]"
+},
+{
+"fase": "1º Turno",
+"data": "09/06/1985",
+"mandante": "Vera Cruz",
+"placar": "1-1",
+"visitante": "Corinthians",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "09/06/1985",
+"mandante": "Flamengo",
+"placar": "2-0",
+"visitante": "Rio Branco",
+"nota": "[Gilson 27, Roberto Soares 89]"
+},
+{
+"fase": "1º Turno",
+"data": "09/06/1985",
+"mandante": "Ferroviário",
+"placar": "1-0",
+"visitante": "Moto Clube",
+"nota": "[Belica 44]"
+},
+{
+"fase": "1º Turno",
+"data": "09/06/1985",
+"mandante": "CAV",
+"placar": "6-0",
+"visitante": "Grêmio",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "12/06/1985",
+"mandante": "Ferroviário",
+"placar": "1-1",
+"visitante": "Flamengo",
+"nota": "[Veloso 72 | Gino] [Flamengo conquistou o 1º Turno]"
+},
+{
+"fase": "1º Turno",
+"data": "15/06/1985",
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "Grêmio",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno",
+"data": "15/06/1985",
+"mandante": "Vera Cruz",
+"placar": "-",
+"visitante": "Moto Clube",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno",
+"data": "15/06/1985",
+"mandante": "CAV",
+"placar": "-",
+"visitante": "Rio Branco",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno",
+"data": "22/06/1985",
+"mandante": "Moto Clube",
+"placar": "-",
+"visitante": "Grêmio",
+"nota": "[Dúvida]"
+},
+{
+"fase": "2º Turno",
+"data": "11/08/1985",
+"mandante": "CAV",
+"placar": "-",
+"visitante": "Vera Cruz",
+"nota": "[Dúvida] [CAV venceu]"
+},
+{
+"fase": "2º Turno",
+"data": "11/08/1985",
+"mandante": "Rio Branco",
+"placar": "3-0",
+"visitante": "Grêmio",
+"nota": "[Carlito (2), Fábio]"
+},
+{
+"fase": "2º Turno",
+"data": "11/08/1985",
+"mandante": "Corinthians",
+"placar": "0-2",
+"visitante": "Flamengo",
+"nota": "[Gino 20, Rui 60]"
+},
+{
+"fase": "2º Turno",
+"data": "11/08/1985",
+"mandante": "Ferroviário",
+"placar": "0-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "17/08/1985",
+"mandante": "Ferroviário",
+"placar": "3-0",
+"visitante": "Grêmio",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "18/08/1985",
+"mandante": "Flamengo",
+"placar": "1-2",
+"visitante": "Moto Clube",
+"nota": "[Rui 05 | Paulinho 10, Caetano 85]"
+},
+{
+"fase": "2º Turno",
+"data": "18/08/1985",
+"mandante": "Corinthians",
+"placar": "-",
+"visitante": "CAV",
+"nota": "[Dúvida] [Corintians venceu]"
+},
+{
+"fase": "2º Turno",
+"data": "18/08/1985",
+"mandante": "Vera Cruz",
+"placar": "1-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "24/08/1985",
+"mandante": "Ypiranga",
+"placar": "-",
+"visitante": "Corinthians",
+"nota": "[Dúvida] [Ypiranga venceu]"
+},
+{
+"fase": "2º Turno",
+"data": "25/08/1985",
+"mandante": "Ferroviário",
+"placar": "0-2",
+"visitante": "Rio Branco",
+"nota": "[Vicente 75, Erivelton 80]"
+},
+{
+"fase": "2º Turno",
+"data": "25/08/1985",
+"mandante": "CAV",
+"placar": "0-2",
+"visitante": "Moto Clube",
+"nota": "[Marilton, Mário Cléber]"
+},
+{
+"fase": "2º Turno",
+"data": "25/08/1985",
+"mandante": "Vera Cruz",
+"placar": "-",
+"visitante": "Grêmio",
+"nota": "[Dúvida] [Vera Cruz venceu]"
+},
+{
+"fase": "2º Turno",
+"data": "01/09/1985",
+"mandante": "CAV",
+"placar": "0-3",
+"visitante": "Flamengo",
+"nota": "[Gilson (2), Gino]"
+},
+{
+"fase": "2º Turno",
+"data": "01/09/1985",
+"mandante": "Vera Cruz",
+"placar": "2-0",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "01/09/1985",
+"mandante": "Corinthians",
+"placar": "-",
+"visitante": "Grêmio",
+"nota": "[Dúvida] [Corintians venceu]"
+},
+{
+"fase": "2º Turno",
+"data": "02/09/1985",
+"mandante": "Ypiranga",
+"placar": "0-0",
+"visitante": "Moto Clube",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/09/1985",
+"mandante": "Ypiranga",
+"placar": "WO-0",
+"visitante": "CAV",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/09/1985",
+"mandante": "Moto Clube",
+"placar": "0-0",
+"visitante": "Rio Branco",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/09/1985",
+"mandante": "Corinthians",
+"placar": "0-0",
+"visitante": "Ferroviário",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "15/09/1985",
+"mandante": "Grêmio",
+"placar": "1-2",
+"visitante": "Flamengo",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "22/09/1985",
+"mandante": "Corinthians",
+"placar": "1-1",
+"visitante": "Vera Cruz",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "22/09/1985",
+"mandante": "Grêmio",
+"placar": "WO-0",
+"visitante": "CAV",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "22/09/1985",
+"mandante": "Moto Clube",
+"placar": "0-1",
+"visitante": "Ferroviário",
+"nota": "[Marcinho]"
+},
+{
+"fase": "2º Turno",
+"data": "22/09/1985",
+"mandante": "Rio Branco",
+"placar": "0-2",
+"visitante": "Flamengo",
+"nota": "[Pedro, Gilson]"
+},
+{
+"fase": "2º Turno",
+"data": "28/09/1985",
+"mandante": "Moto Clube",
+"placar": "2-0",
+"visitante": "Vera Cruz",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "29/09/1985",
+"mandante": "Rio Branco",
+"placar": "WO-0",
+"visitante": "CAV",
+"nota": "[CAV abandonou a competição]"
+},
+{
+"fase": "2º Turno",
+"data": "29/09/1985",
+"mandante": "Flamengo",
+"placar": "2-1",
+"visitante": "Ferroviário",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": null,
+"mandante": "Grêmio",
+"placar": "-",
+"visitante": "Ypiranga",
+"nota": "[Dúvida]"
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "06/10/1985",
+"mandante": "Rio Branco",
+"placar": "2-0",
+"visitante": "Ypiranga",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "06/10/1985",
+"mandante": "Moto Clube",
+"placar": "4-0",
+"visitante": "Corinthians",
+"nota": "[Paulinho, Caetano (2), Rodilha]"
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "06/10/1985",
+"mandante": "Flamengo",
+"placar": "1-1",
+"visitante": "Vera Cruz",
+"nota": "[Maurino 70 | Zebo 35] [Vera Cruz abandonou a partida e a competição] [Flamengo ganhou os pontos da partida]"
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "06/10/1985",
+"mandante": "Ferroviário",
+"placar": "WO-0",
+"visitante": "CAV",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "12/10/1985",
+"mandante": "Ferroviário",
+"placar": "WO-0",
+"visitante": "Vera Cruz",
+"nota": ""
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "12/10/1985",
+"mandante": "Ypiranga",
+"placar": "1-1",
+"visitante": "Flamengo",
+"nota": "[Washington 20 | Gilson 31] [Flamengo conquistou o 2º Turno. Flamengo campeão]"
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "12/10/1985",
+"mandante": "Corinthians",
+"placar": "-",
+"visitante": "Rio Branco",
+"nota": "[Dúvida]"
+},
+{
+"fase": "__/__/____ - 7ª Rodada",
+"data": "12/10/1985",
+"mandante": "Grêmio",
+"placar": "1-2",
+"visitante": "Moto Clube",
+"nota": "[Caetano]"
+}
+]
+},
+"1992": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=409C934F4F1230A8C3BB2CB5098AFCE8&lang=pt-br",
+"jogos": []
+},
+"1995": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F98FE1E752D8C0F4F7DD3A83A55A2036&lang=pt-br",
+"jogos": [
+{
+"fase": "Fase Desconhecida",
+"data": "08/10/1995",
+"mandante": "Jaru",
+"placar": "WO-0",
+"visitante": "Esportiva",
+"nota": "[Esportiva não compareceu e foi eliminada da competição]"
+}
+]
+},
+"1997": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C20E199AE645041A4D92B7D3BF008C22&lang=pt-br",
+"jogos": []
+},
+"1998": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=204D015AD41AE03E7E39219886715FC4&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno",
+"data": "19/04/1998",
+"mandante": "Ji-Paraná",
+"placar": "1-0",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "19/04/1998",
+"mandante": "Genus Rondoniense",
+"placar": "0-1",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "26/04/1998",
+"mandante": "Cruzeiro",
+"placar": "2-1",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "26/04/1998",
+"mandante": "Guajará",
+"placar": "1-2",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "03/05/1998",
+"mandante": "Cruzeiro",
+"placar": "5-2",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1º Turno",
+"data": "03/05/1998",
+"mandante": "Ji-Paraná",
+"placar": "4-1",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "1º Turno - Final",
+"data": "07/05/1998",
+"mandante": "Ji-Paraná",
+"placar": "3-1",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "10/05/1998",
+"mandante": "Cruzeiro",
+"placar": "1-2",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "10/05/1998",
+"mandante": "Guajará",
+"placar": "1-0",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "17/05/1998",
+"mandante": "Genus Rondoniense",
+"placar": "2-5",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "17/05/1998",
+"mandante": "Ji-Paraná",
+"placar": "2-0",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "2º Turno",
+"data": "25/05/1998",
+"mandante": "Genus Rondoniense",
+"placar": "0-2",
+"visitante": "Ji-Paraná",
+"nota": "[O Ji-Paraná ganhou o 2º turno. Como ele ganhou os dois turnos, sagrou-se Campeão Rondoniense de 1998.]"
+},
+{
+"fase": "2º Turno",
+"data": "25/05/1998",
+"mandante": "Guajará",
+"placar": "2-3",
+"visitante": "Cruzeiro",
+"nota": ""
+}
+]
+},
+"2004": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3D65821BE2D4987A93B284A0BD024E51&lang=pt-br",
+"jogos": []
+},
+"2010": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5F76F06A395A1081DC488E6E56F455F4&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "VEC",
+"placar": "1-1",
+"visitante": "Espigão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "06/03/2010",
+"mandante": "Genus",
+"placar": "1-0",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Ariquemes",
+"placar": "0-1",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/03/2010",
+"mandante": "Moto",
+"placar": "0-1",
+"visitante": "Rolim de Moura",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/03/2010",
+"mandante": "Shallon",
+"placar": "1-1",
+"visitante": "Genus",
+"nota": "[Kastor 45+3 | Edílson 52]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Ariquemes",
+"placar": "2-1",
+"visitante": "Cruzeiro",
+"nota": "[Cezar, Saulo | Renato]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Rolim de Moura",
+"placar": "1-1",
+"visitante": "VEC",
+"nota": "[Abílio 23 | Edílson Pereira 67]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/03/2010",
+"mandante": "Espigão",
+"placar": "1-5",
+"visitante": "Moto",
+"nota": "[Geílson | Alex Carioca (3), Marcos Canhoto, Pipa]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2010",
+"mandante": "Cruzeiro",
+"placar": "1-5",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2010",
+"mandante": "VEC",
+"placar": "2-0",
+"visitante": "Genus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2010",
+"mandante": "Rolim de Moura",
+"placar": "3-1",
+"visitante": "Espigão",
+"nota": "[Abílio (2), Fernandinho | Abelar]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/03/2010",
+"mandante": "Moto",
+"placar": "1-2",
+"visitante": "Ariquemes",
+"nota": "[Marcos Canhoto | Sharlon, Tardeli]"
+},
+{
+"fase": "1ª Fase",
+"data": "20/03/2010",
+"mandante": "Genus",
+"placar": "0-3",
+"visitante": "Moto",
+"nota": "[O jogo foi suspenso ao 19 minutos do segundo tempo mas o resultado foi homologado posteriormente]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Cruzeiro",
+"placar": "0-9",
+"visitante": "VEC",
+"nota": "[Souza 17, Augusto César (2) 23, 44, Elsinho (2) 46, 52, Pereira 82, Rui 84, Edinho 85 (contra), Edílson Pereira 88]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Ariquemes",
+"placar": "0-0",
+"visitante": "Rolim de Moura",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2010",
+"mandante": "Espigão",
+"placar": "2-1",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "Rolim de Moura",
+"placar": "5-0",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "Moto",
+"placar": "1-1",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "27/03/2010",
+"mandante": "VEC",
+"placar": "4-1",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2010",
+"mandante": "Espigão",
+"placar": "2-0",
+"visitante": "Genus",
+"nota": "[Reinaldo 78, Aderlan 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "30/03/2010",
+"mandante": "Rolim de Moura",
+"placar": "3-1",
+"visitante": "Genus",
+"nota": "[Abimael, Abílio, Gil | Grafite]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Shallon",
+"placar": "0-3",
+"visitante": "VEC",
+"nota": "[Erivelton, Edílson Pereira, Augusto César]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2010",
+"mandante": "Ariquemes",
+"placar": "2-0",
+"visitante": "Espigão",
+"nota": "[Marcone, Reinaldo]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/04/2010",
+"mandante": "Cruzeiro",
+"placar": "0-8",
+"visitante": "Moto",
+"nota": "[Alex Carioca (2) 10, 35, Dilson 47, Quel 55, Del 61, Jiuliano (2) 77, 86, Pipa 80]"
+},
+{
+"fase": "1ª Fase",
+"data": "03/04/2010",
+"mandante": "Shallon",
+"placar": "1-2",
+"visitante": "Rolim de Moura",
+"nota": "[Palermo 41 | Paulinho (2) 59c, 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "Genus",
+"placar": "0-4",
+"visitante": "Ariquemes",
+"nota": "[Léo 12 (contra), Saulo 56, Biro 68, Tardelli 84]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2010",
+"mandante": "VEC",
+"placar": "1-0",
+"visitante": "Moto",
+"nota": "[Edílson Pereira 17]"
+},
+{
+"fase": "1ª Fase",
+"data": "06/04/2010",
+"mandante": "Cruzeiro",
+"placar": "1-6",
+"visitante": "Espigão",
+"nota": "[Thiago Vela 15 | Claudinho 21, Reinaldo (2) 29, 38, Aloisio (2) 35, 87, Aderlan 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2010",
+"mandante": "Cruzeiro",
+"placar": "2-5",
+"visitante": "Genus",
+"nota": "[Jeferson Lopes (2) 16, 33p | Vada 20, Pinduca 28, Pablo 30p, Rinaldo 57, Ganso 87]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2010",
+"mandante": "Rolim de Moura",
+"placar": "4-1",
+"visitante": "Moto",
+"nota": "[Abílio (3) 36p, 66, 77, Gil 73f]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Shallon",
+"placar": "1-2",
+"visitante": "Ariquemes",
+"nota": "[Castor 39 | Henrique 00'12, Tardelli 06]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2010",
+"mandante": "Espigão",
+"placar": "1-1",
+"visitante": "VEC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "13/04/2010",
+"mandante": "Cruzeiro",
+"placar": "0-2",
+"visitante": "Ariquemes",
+"nota": "[César Baiano 45, Rafael 64]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "VEC",
+"placar": "2-2",
+"visitante": "Rolim de Moura",
+"nota": "[Marcelo Soares (2) 52, 84 | Fialho (2) 20, 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2010",
+"mandante": "Genus",
+"placar": "3-2",
+"visitante": "Shallon",
+"nota": "[Pinduca, Anderson 45+1, Rinaldo 54 | Kastor 22, Castro 60]"
+},
+{
+"fase": "1ª Fase",
+"data": "15/04/2010",
+"mandante": "Moto",
+"placar": "0-3",
+"visitante": "Espigão",
+"nota": "[Aderlan 08, Rincón 61, Claudinho 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "17/04/2010",
+"mandante": "Shallon",
+"placar": "4-1",
+"visitante": "Cruzeiro",
+"nota": "[Castor 12, Diego Flores (2) 22, 40, João Mauri 77 | Thiago Vela 08]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "Genus",
+"placar": "1-3",
+"visitante": "VEC",
+"nota": "[Anderson 38p | Jessé 08, Luizinho 77, Souza 81]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "Ariquemes",
+"placar": "2-3",
+"visitante": "Moto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2010",
+"mandante": "Espigão",
+"placar": "3-1",
+"visitante": "Rolim de Moura",
+"nota": "[Rincón 27p, Aderlan 33]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "Moto",
+"placar": "2-1",
+"visitante": "Genus",
+"nota": "[Bruno Braúna, Pipa 43 | Rinaldo 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "VEC",
+"placar": "5-0",
+"visitante": "Cruzeiro",
+"nota": "[Raul, Edilson, Marcelo Soares, Augusto César, Cabixi]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2010",
+"mandante": "Rolim de Moura",
+"placar": "4-0",
+"visitante": "Ariquemes",
+"nota": "[Fernandinho 24, Paulinho (2) 41, 52, Gil 90]"
+},
+{
+"fase": "1ª Fase",
+"data": "22/04/2010",
+"mandante": "Shallon",
+"placar": "1-2",
+"visitante": "Espigão",
+"nota": "[Lento 61 | Geílson 39, Lulu 54]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/04/2010",
+"mandante": "Shallon",
+"placar": "2-3",
+"visitante": "Moto",
+"nota": "[João Mauri (2) 15, 74 | Alex Carioca 44p, Bruno Braúna 45+6, Robi 73]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2010",
+"mandante": "Ariquemes",
+"placar": "1-1",
+"visitante": "VEC",
+"nota": "[Marcone 86 | Jessé 78]"
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2010",
+"mandante": "Genus",
+"placar": "1-3",
+"visitante": "Espigão",
+"nota": "[Claudinho 24, Geílson 38]"
+},
+{
+"fase": "1ª Fase",
+"data": "27/04/2010",
+"mandante": "Cruzeiro",
+"placar": "0-5",
+"visitante": "Rolim de Moura",
+"nota": "[Fernandinho 07, Gil (2) 17, 36, Fialho 63, Paulinho 71]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2010",
+"mandante": "Moto",
+"placar": "4-2",
+"visitante": "Cruzeiro",
+"nota": "[Marcos Canhoto (2), André Merenda, Guarate | Brasília, Bruno]"
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/2010",
+"mandante": "Genus",
+"placar": "0-6",
+"visitante": "Rolim de Moura",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/2010",
+"mandante": "VEC",
+"placar": "WO-0",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "02/05/2010",
+"mandante": "Espigão",
+"placar": "1-1",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2010",
+"mandante": "Espigão",
+"placar": "8-1",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2010",
+"mandante": "Rolim de Moura",
+"placar": "3-0",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2010",
+"mandante": "Ariquemes",
+"placar": "3-2",
+"visitante": "Genus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2010",
+"mandante": "Moto",
+"placar": "0-1",
+"visitante": "VEC",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/05/2010",
+"mandante": "Ariquemes",
+"placar": "1-1",
+"visitante": "Rolim de Moura",
+"nota": "[Henrique 02 | Paulinho 80]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "16/05/2010",
+"mandante": "Espigão",
+"placar": "1-0",
+"visitante": "VEC",
+"nota": "[Aderlan 85c]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/05/2010",
+"mandante": "Rolim de Moura",
+"placar": "2-2",
+"visitante": "Ariquemes",
+"nota": "[Pen 3-4] [Fernandinho 35, Abílio 70 | César Baiano 58p, Marcone 90+2c]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "23/05/2010",
+"mandante": "VEC",
+"placar": "2-0",
+"visitante": "Espigão",
+"nota": "[Souza 27, Thiaguinho 86]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "30/05/2010",
+"mandante": "Ariquemes",
+"placar": "1-2",
+"visitante": "VEC",
+"nota": "[César Baiano 34p | Souza 25, Marcelo Soares 84]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "06/06/2010",
+"mandante": "VEC",
+"placar": "3-3",
+"visitante": "Ariquemes",
+"nota": "[Edilson (2) 05, 39, Souza 51 | Cezar Baiano 19p, Andrade 81, Tardelli 84] [VEC campeão]"
+}
+]
+},
+"2016": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6F0BB341095AED05A246677940477E5C&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/03/2016",
+"mandante": "Rolim de Moura",
+"placar": "3-1",
+"visitante": "Ji-Paraná",
+"nota": "[Michael 47, Robson Lino 55, Luan 75 | Marlon 86 (contra)]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/03/2016",
+"mandante": "Guajará",
+"placar": "1-1",
+"visitante": "Rondoniense",
+"nota": "[Tanaka 33 | Marco Aurélio 'Bochecha' 12]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "05/03/2016",
+"mandante": "Genus",
+"placar": "3-0",
+"visitante": "Real Desportivo",
+"nota": "[Vitão 61, Carlinhos 90+1, Alex 90p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "06/03/2016",
+"mandante": "Morumbi",
+"placar": "0-1",
+"visitante": "Ariquemes",
+"nota": "[Gustavo 24]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/03/2016",
+"mandante": "Morumbi",
+"placar": "1-2",
+"visitante": "Genus",
+"nota": "[Belovy 90+3 | Cabixi 18, Rob 82]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/03/2016",
+"mandante": "Rolim de Moura",
+"placar": "0-2",
+"visitante": "Ariquemes",
+"nota": "[Kastor 33, Assis 65f]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/03/2016",
+"mandante": "Rondoniense",
+"placar": "3-0",
+"visitante": "Ji-Paraná",
+"nota": "[Rerison (2) 36, 61, Marco Aurélio 'Bochecha' 47]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "12/03/2016",
+"mandante": "Real Desportivo",
+"placar": "1-0",
+"visitante": "Guajará",
+"nota": "[Gustavo 71]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/03/2016",
+"mandante": "Guajará",
+"placar": "1-1",
+"visitante": "Rolim de Moura",
+"nota": "[Pelezinho 81 | Michel 35p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/03/2016",
+"mandante": "Genus",
+"placar": "0-2",
+"visitante": "Rondoniense",
+"nota": "[João Paulo 09, Lucas Freire 26]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "19/03/2016",
+"mandante": "Ariquemes",
+"placar": "0-2",
+"visitante": "Real Desportivo",
+"nota": "[Gustavo 07, Figurinha 67]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/03/2016",
+"mandante": "Ji-Paraná",
+"placar": "2-2",
+"visitante": "Morumbi",
+"nota": "[Lambari 03, Tião Poneis 78 | Thiago 30, Belovy 83p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/03/2016",
+"mandante": "Morumbi",
+"placar": "2-2",
+"visitante": "Guajará",
+"nota": "[Guga 33, Ronaldo 66 | Anderson 21, Testa 87c]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/03/2016",
+"mandante": "Rolim de Moura",
+"placar": "0-3",
+"visitante": "Genus",
+"nota": "[Tcharlles (2) 22, 27, Cabixi 85]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/03/2016",
+"mandante": "Real Desportivo",
+"placar": "0-0",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "26/03/2016",
+"mandante": "Rondoniense",
+"placar": "3-1",
+"visitante": "Ariquemes",
+"nota": "[Marco Aurélio 'Bochecha' 01, Robert 81, Lenno 90 | Kastor 40]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/04/2016",
+"mandante": "Rolim de Moura",
+"placar": "2-2",
+"visitante": "Morumbi",
+"nota": "[Luan 35, Matheus Carvalho 54 | Parrudo 26, Thiago 84]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/04/2016",
+"mandante": "Genus",
+"placar": "2-0",
+"visitante": "Ji-Paraná",
+"nota": "[Fernandinho 24, Wellington 66]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/04/2016",
+"mandante": "Real Desportivo",
+"placar": "1-1",
+"visitante": "Rondoniense",
+"nota": "[Lucas | Lucas Freire]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "03/04/2016",
+"mandante": "Guajará",
+"placar": "1-0",
+"visitante": "Ariquemes",
+"nota": "[Tanaka 46p]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/04/2016",
+"mandante": "Morumbi",
+"placar": "0-2",
+"visitante": "Real Desportivo",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/04/2016",
+"mandante": "Ji-Paraná",
+"placar": "5-2",
+"visitante": "Guajará",
+"nota": "[Lambari (2) 11, 57, Douglas 54, Róbson Baiano (2) 59, 72 | Anderson 19, Tanaka 68]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "09/04/2016",
+"mandante": "Rondoniense",
+"placar": "2-1",
+"visitante": "Rolim de Moura",
+"nota": "[Marco Aurélio 'Bochecha' (2) 67, 86 | Adriano 14]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "10/04/2016",
+"mandante": "Ariquemes",
+"placar": "2-3",
+"visitante": "Genus",
+"nota": "[Felipe (2) 12, 49 | Wellington (2) 40, 72, Alex 66]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "16/04/2016",
+"mandante": "Guajará",
+"placar": "1-3",
+"visitante": "Genus",
+"nota": "[Tanaka 71 | Tcharlles 13, Rob 46, Dodô 74]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "16/04/2016",
+"mandante": "Rolim de Moura",
+"placar": "0-4",
+"visitante": "Real Desportivo",
+"nota": "[Lucas Andrade 33, Figurinha (2) 71, 78, Eduardo Costa 90+1]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "16/04/2016",
+"mandante": "Rondoniense",
+"placar": "5-0",
+"visitante": "Morumbi",
+"nota": "[Marco Aurélio 'Bochecha' (4) 04p, 07c, 37, 85p, Cássio 28]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "17/04/2016",
+"mandante": "Ariquemes",
+"placar": "2-0",
+"visitante": "Ji-Paraná",
+"nota": "[Andrey (2) 70, 83]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "20/04/2016",
+"mandante": "Rondoniense",
+"placar": "1-1",
+"visitante": "Genus",
+"nota": "[Fernandinho 34 | Júlio Cesar 45]"
+},
+{
+"fase": "1º Turno - Final",
+"data": "23/04/2016",
+"mandante": "Genus",
+"placar": "0-0",
+"visitante": "Rondoniense",
+"nota": "[Pen 2-4] [Rondoniense campeÃ£o do 1ÂºÂ Turno]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "30/04/2016",
+"mandante": "Guajará",
+"placar": "1-1",
+"visitante": "Real Desportivo",
+"nota": "[Anderson | Figurinha]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "30/04/2016",
+"mandante": "Ji-Paraná",
+"placar": "1-1",
+"visitante": "Rondoniense",
+"nota": "[Jailson 29 | Lenno 49]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "01/05/2016",
+"mandante": "Ariquemes",
+"placar": "1-1",
+"visitante": "Rolim de Moura",
+"nota": "[Felipe 01 | Vitor 87]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/05/2016",
+"mandante": "Rondoniense",
+"placar": "5-0",
+"visitante": "Guajará",
+"nota": "[Marco Aurélio 'Bochecha' (2) 55, 77, Lenno 59, Quintino 85]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "07/05/2016",
+"mandante": "Ji-Paraná",
+"placar": "2-1",
+"visitante": "Rolim de Moura",
+"nota": "[Róbson Baiano 90+2 | Diego 75]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/05/2016",
+"mandante": "Ariquemes",
+"placar": "4-2",
+"visitante": "Morumbi",
+"nota": "[Thiago (2) 55, 65]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2016",
+"mandante": "Morumbi",
+"placar": "3-2",
+"visitante": "Ji-Paraná",
+"nota": "[Gabriel 40, Joélson 57, Belovy 81 | Lambari 05, Douglas 16]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2016",
+"mandante": "Rolim de Moura",
+"placar": "0-2",
+"visitante": "Guajará",
+"nota": "[Marlon 19 (contra), Tanaka 67]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2016",
+"mandante": "Rondoniense",
+"placar": "0-0",
+"visitante": "Genus",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "14/05/2016",
+"mandante": "Real Desportivo",
+"placar": "2-0",
+"visitante": "Ariquemes",
+"nota": "[Figurinha 39, Lucas 54]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/05/2016",
+"mandante": "Ji-Paraná",
+"placar": "1-1",
+"visitante": "Real Desportivo",
+"nota": "[Bruno Picolé 90 | Miranda 90]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "21/05/2016",
+"mandante": "Genus",
+"placar": "5-1",
+"visitante": "Rolim de Moura",
+"nota": "[Wellington (2) 05, 52, Tcharlles 36, Pemaza (2) 66, 86 | Vitor 75]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "22/05/2016",
+"mandante": "Guajará",
+"placar": "1-0",
+"visitante": "Morumbi",
+"nota": "[Anderson 05]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "22/05/2016",
+"mandante": "Ariquemes",
+"placar": "1-1",
+"visitante": "Rondoniense",
+"nota": "[Andrey 57 | Quintino 43]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "24/05/2016",
+"mandante": "Real Desportivo",
+"placar": "0-2",
+"visitante": "Genus",
+"nota": "[Tcharlles 35, Pemaza 88]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/05/2016",
+"mandante": "Morumbi",
+"placar": "WO-0",
+"visitante": "Rolim de Moura",
+"nota": "[Rolim de Moura desistiu da competição]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/05/2016",
+"mandante": "Ji-Paraná",
+"placar": "2-0",
+"visitante": "Genus",
+"nota": "[Piquê 75, Erick 82] [O Ji-Paraná perdeu os pontos deste jogo por escalação de um jogador irregularmente]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "28/05/2016",
+"mandante": "Rondoniense",
+"placar": "2-0",
+"visitante": "Real Desportivo",
+"nota": "[Marco Aurélio 'Bochecha' (2) 45+1, 57]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "29/05/2016",
+"mandante": "Ariquemes",
+"placar": "0-1",
+"visitante": "Guajará",
+"nota": "[Tanaka 30]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "31/05/2016",
+"mandante": "Genus",
+"placar": "6-0",
+"visitante": "Morumbi",
+"nota": "[Pemaza 20, Wellington 23, Rob 25, Alex 59, Carlinhos 61, Guarate 89]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2016",
+"mandante": "Rolim de Moura",
+"placar": "0-WO",
+"visitante": "Rondoniense",
+"nota": "[Rolim de Moura desistiu da competição]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2016",
+"mandante": "Genus",
+"placar": "5-0",
+"visitante": "Ariquemes",
+"nota": "[Pemaza (3) 15, 71, 76, Wellington 66, Mourão 87]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "04/06/2016",
+"mandante": "Real Desportivo",
+"placar": "7-0",
+"visitante": "Morumbi",
+"nota": "[Biscola (2) 03, 15, Lucas (2) 05, 74, Jeferson 40, Rocha 45+1p, Antony 85]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "05/06/2016",
+"mandante": "Guajará",
+"placar": "1-2",
+"visitante": "Ji-Paraná",
+"nota": "[Gilson 35 | Jordan 10 (contra), Piquê 80]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/06/2016",
+"mandante": "Genus",
+"placar": "1-2",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/06/2016",
+"mandante": "Morumbi",
+"placar": "0-5",
+"visitante": "Rondoniense",
+"nota": "[Fernandinho (3), Cássio, Baia]"
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/06/2016",
+"mandante": "Real Desportivo",
+"placar": "WO-0",
+"visitante": "Rolim de Moura",
+"nota": ""
+},
+{
+"fase": "2º Turno - 1ª Fase",
+"data": "08/06/2016",
+"mandante": "Ji-Paraná",
+"placar": "4-0",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "2º Turno - Final",
+"data": "23/06/2016",
+"mandante": "Genus",
+"placar": "2-2",
+"visitante": "Rondoniense",
+"nota": "[Alex (2) 20, 36 | Lenno 12, Quintino 29]"
+},
+{
+"fase": "2º Turno - Final",
+"data": "06/07/2016",
+"mandante": "Rondoniense",
+"placar": "1-0",
+"visitante": "Genus",
+"nota": "[Alisson 53] [Rondoniense campeão do 2º Turno e Rondoniense]"
+}
+]
+},
+"1986": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7BAD039E44F7A22D4AAFB6D5E8FC0A6C&lang=pt-br",
+"jogos": []
+},
+"1991": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2E694B7A841C72E52D30A072E443FC8D&lang=pt-br",
+"jogos": []
+},
+"1993": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=944C1C4B61C867D043EE1F6B4012C93C&lang=pt-br",
+"jogos": []
+},
+"1994": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=62981EBC6C8AE6C3C1055AD146A4AAE6&lang=pt-br",
+"jogos": []
+},
+"1996": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C0EEC524BE890E0DF17D1C25A0D4163F&lang=pt-br",
+"jogos": []
+},
+"1999": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EB02E5D483F06E7724EDAD67AA66920A&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "01/08/1999",
+"mandante": "Guajará",
+"placar": "1-1",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/08/1999",
+"mandante": "Ouro Preto",
+"placar": "1-0",
+"visitante": "Jaru",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "01/08/1999",
+"mandante": "Pinheiros",
+"placar": "1-1",
+"visitante": "Ji-Paraná",
+"nota": "[Dúvida] [1x1 ou 0x0 (?)]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/08/1999",
+"mandante": "Genus Rondoniense",
+"placar": "3-3",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/08/1999",
+"mandante": "Cruzeiro",
+"placar": "2-0",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/08/1999",
+"mandante": "Ji-Paraná",
+"placar": "0-0",
+"visitante": "Ouro Preto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "08/08/1999",
+"mandante": "União Cacoalense",
+"placar": "0-1",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/08/1999",
+"mandante": "Jaru",
+"placar": "1-3",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/08/1999",
+"mandante": "Porto Velho FC",
+"placar": "1-4",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/08/1999",
+"mandante": "União Cacoalense",
+"placar": "0-3",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/08/1999",
+"mandante": "Cruzeiro",
+"placar": "3-0",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/08/1999",
+"mandante": "Pinheiros",
+"placar": "2-0",
+"visitante": "Ouro Preto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "22/08/1999",
+"mandante": "Jaru",
+"placar": "1-1",
+"visitante": "União Cacoalense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/08/1999",
+"mandante": "Ji-Paraná",
+"placar": "3-0",
+"visitante": "Jaru",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/08/1999",
+"mandante": "Guajará",
+"placar": "4-5",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "29/08/1999",
+"mandante": "Ouro Preto",
+"placar": "7-0",
+"visitante": "União Cacoalense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/09/1999",
+"mandante": "Genus Rondoniense",
+"placar": "1-0",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/09/1999",
+"mandante": "Jaru",
+"placar": "0-1",
+"visitante": "Ouro Preto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/09/1999",
+"mandante": "Pinheiros",
+"placar": "3-0",
+"visitante": "União Cacoalense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/09/1999",
+"mandante": "Ji-Paraná",
+"placar": "2-1",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/09/1999",
+"mandante": "União Cacoalense",
+"placar": "1-1",
+"visitante": "Jaru",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "12/09/1999",
+"mandante": "Porto Velho FC",
+"placar": "2-2",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "15/09/1999",
+"mandante": "Ouro Preto",
+"placar": "0-0",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/09/1999",
+"mandante": "Genus Rondoniense",
+"placar": "4-0",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/09/1999",
+"mandante": "Guajará",
+"placar": "3-3",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "19/09/1999",
+"mandante": "Pinheiros",
+"placar": "3-0",
+"visitante": "Jaru",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/09/1999",
+"mandante": "Cruzeiro",
+"placar": "5-2",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "26/09/1999",
+"mandante": "Ouro Preto",
+"placar": "0-0",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/10/1999",
+"mandante": "União Cacoalense",
+"placar": "3-3",
+"visitante": "Ouro Preto",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "03/10/1999",
+"mandante": "Genus Rondoniense",
+"placar": "3-0",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "05/10/1999",
+"mandante": "Ji-Paraná",
+"placar": "WO-0",
+"visitante": "União Cacoalense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "07/10/1999",
+"mandante": "Jaru",
+"placar": "0-3",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "10/10/1999",
+"mandante": "Pinheiros",
+"placar": "3-1",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "14/10/1999",
+"mandante": "Cruzeiro",
+"placar": "0-0",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "17/10/1999",
+"mandante": "Genus Rondoniense",
+"placar": "1-1",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "17/10/1999",
+"mandante": "Ji-Paraná",
+"placar": "2-0",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "24/10/1999",
+"mandante": "Ji-Paraná",
+"placar": "1-0",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "3ª Fase - Final",
+"data": "31/10/1999",
+"mandante": "Pinheiros",
+"placar": "1-1",
+"visitante": "Ji-Paraná",
+"nota": "[Bilu 43 | Rivair 22] [O Ji-Paraná sagrou-se campeão Rondoniense de 1999.]"
+}
+]
+},
+"2000": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C4248F09741D5A04BFB59F3EC2FB56AE&lang=pt-br",
+"jogos": [
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/05/2000",
+"mandante": "União Cacoalense",
+"placar": "1-1",
+"visitante": "Ajax",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/05/2000",
+"mandante": "Ariquemes",
+"placar": "3-1",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/05/2000",
+"mandante": "Guajará",
+"placar": "2-1",
+"visitante": "Genus Rondoniense",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "21/05/2000",
+"mandante": "VEC",
+"placar": "-",
+"visitante": "Pinheiros",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/05/2000",
+"mandante": "Grêmio Esportivo",
+"placar": "1-0",
+"visitante": "VEC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/05/2000",
+"mandante": "Pinheiros",
+"placar": "1-0",
+"visitante": "Ajax",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "27/05/2000",
+"mandante": "Cruzeiro",
+"placar": "1-3",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "30/05/2000",
+"mandante": "Shallon",
+"placar": "-",
+"visitante": "Porto Velho FC",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "02/06/2000",
+"mandante": "Genus Rondoniense",
+"placar": "4-0",
+"visitante": "Shallon",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/06/2000",
+"mandante": "União Cacoalense",
+"placar": "2-0",
+"visitante": "Grêmio Esportivo",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/06/2000",
+"mandante": "Shallon",
+"placar": "3-4",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/06/2000",
+"mandante": "Ariquemes",
+"placar": "2-3",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "04/06/2000",
+"mandante": "Ajax",
+"placar": "0-3",
+"visitante": "VEC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "08/06/2000",
+"mandante": "Genus Rondoniense",
+"placar": "3-3",
+"visitante": "Cruzeiro",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "11/06/2000",
+"mandante": "Ariquemes",
+"placar": "5-1",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "13/06/2000",
+"mandante": "Cruzeiro",
+"placar": "3-1",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "13/06/2000",
+"mandante": "Porto Velho FC",
+"placar": "-",
+"visitante": "Genus Rondoniense",
+"nota": "[Dúvida]"
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "18/06/2000",
+"mandante": "Pinheiros",
+"placar": "2-0",
+"visitante": "Grêmio Esportivo",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "18/06/2000",
+"mandante": "Shallon",
+"placar": "0-2",
+"visitante": "Guajará",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "18/06/2000",
+"mandante": "União Cacoalense",
+"placar": "0-0",
+"visitante": "VEC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "20/06/2000",
+"mandante": "Cruzeiro",
+"placar": "1-2",
+"visitante": "Porto Velho FC",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "22/06/2000",
+"mandante": "Genus Rondoniense",
+"placar": "4-3",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "24/06/2000",
+"mandante": "União Cacoalense",
+"placar": "3-2",
+"visitante": "Pinheiros",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "25/06/2000",
+"mandante": "Grêmio Esportivo",
+"placar": "1-2",
+"visitante": "Ajax",
+"nota": ""
+},
+{
+"fase": "1º Turno - 1ª Fase",
+"data": "25/06/2000",
+"mandante": "Porto Velho FC",
+"placar": "1-2",
+"visitante": "Guajará",
+"nota": ""
+}
+]
+},
+"2001": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=23ADD2AE58BE060585877BD026056C37&lang=pt-br",
+"jogos": []
+},
+"2008": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9B0996231BF11949D2E18C974175419A&lang=pt-br",
+"jogos": []
+},
+"2013": {
+"url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A6996E158126F33CEAF9E2FB73AD80FE&lang=pt-br",
+"jogos": [
+{
+"fase": "1ª Fase",
+"data": "17/03/2013",
+"mandante": "Espigão",
+"placar": "2-1",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "17/03/2013",
+"mandante": "Ji-Paraná",
+"placar": "2-3",
+"visitante": "Rolim de Moura",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2013",
+"mandante": "Ariquemes",
+"placar": "2-2",
+"visitante": "Genus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2013",
+"mandante": "Pimentense",
+"placar": "3-2",
+"visitante": "Espigão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "21/03/2013",
+"mandante": "Rolim de Moura",
+"placar": "1-0",
+"visitante": "VEC",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2013",
+"mandante": "Ariquemes",
+"placar": "2-1",
+"visitante": "Ji-Paraná",
+"nota": "[Reginaldo 35p, Jean 48 | Leandro Montebeler 03f]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2013",
+"mandante": "Pimentense",
+"placar": "1-0",
+"visitante": "VEC",
+"nota": "[Geilson 44]"
+},
+{
+"fase": "1ª Fase",
+"data": "24/03/2013",
+"mandante": "Rolim de Moura",
+"placar": "0-2",
+"visitante": "Genus",
+"nota": "[Careca 03, Dudu 90+4]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2013",
+"mandante": "VEC",
+"placar": "0-0",
+"visitante": "Ariquemes",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2013",
+"mandante": "Ji-Paraná",
+"placar": "1-1",
+"visitante": "Pimentense",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/03/2013",
+"mandante": "Espigão",
+"placar": "2-1",
+"visitante": "Rolim de Moura",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2013",
+"mandante": "Espigão",
+"placar": "1-1",
+"visitante": "Genus",
+"nota": "[Castor 71 | Marcos Canhoto 35]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2013",
+"mandante": "VEC",
+"placar": "2-1",
+"visitante": "Ji-Paraná",
+"nota": "[Edilsinho (2) 35, 51 | Rafael Pato 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "31/03/2013",
+"mandante": "Ariquemes",
+"placar": "2-2",
+"visitante": "Pimentense",
+"nota": "[Kennedy 19, Reginaldo 31 | Geilson (2) 25p, 45'14]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2013",
+"mandante": "Genus",
+"placar": "3-2",
+"visitante": "VEC",
+"nota": "[Careca 18, Vágner 72, Dudu 87 | Luís André 37, Luiz Gustavo 45]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2013",
+"mandante": "Ji-Paraná",
+"placar": "2-1",
+"visitante": "Espigão",
+"nota": "[Rafael Pato (2) 06, 45+1 | Maicon 10]"
+},
+{
+"fase": "1ª Fase",
+"data": "04/04/2013",
+"mandante": "Pimentense",
+"placar": "5-1",
+"visitante": "Rolim de Moura",
+"nota": "[Geilson 08, Douglas 24p, Michel 42f, Dudu 51, Adriano 56p | Michel 59]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2013",
+"mandante": "Espigão",
+"placar": "1-0",
+"visitante": "VEC",
+"nota": "[Thiago Henrique 43]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2013",
+"mandante": "Rolim de Moura",
+"placar": "1-2",
+"visitante": "Ariquemes",
+"nota": "[Denis 40 | Glauber (2) 28, 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "07/04/2013",
+"mandante": "Ji-Paraná",
+"placar": "0-2",
+"visitante": "Genus",
+"nota": "[Careca (2) 21, 28]"
+},
+{
+"fase": "1ª Fase",
+"data": "10/04/2013",
+"mandante": "Genus",
+"placar": "3-2",
+"visitante": "Pimentense",
+"nota": "[Careca 14c, Boka 44p, Vágner 62 | Geilson 12p, Alex 75]"
+},
+{
+"fase": "1ª Fase",
+"data": "11/04/2013",
+"mandante": "Ariquemes",
+"placar": "1-1",
+"visitante": "Espigão",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2013",
+"mandante": "Espigão",
+"placar": "2-4",
+"visitante": "Pimentense",
+"nota": "[Castor 17, Léo 66 | Fernandinho 41, Dudu (2) 54, 74, Geilson 90+5]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2013",
+"mandante": "VEC",
+"placar": "3-1",
+"visitante": "Rolim de Moura",
+"nota": "[André 23, Edilsinho 69, Cabixi 80p | Adriano 08]"
+},
+{
+"fase": "1ª Fase",
+"data": "14/04/2013",
+"mandante": "Genus",
+"placar": "2-2",
+"visitante": "Ariquemes",
+"nota": "[Marcos Canhoto 56, Guina 89 | Vitor 15, Souza 54]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2013",
+"mandante": "Genus",
+"placar": "4-1",
+"visitante": "Rolim de Moura",
+"nota": "[Careca (2) 31, 80, Marcos Canhoto 55, Marabá 78 | Paulo Henrique 34f]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2013",
+"mandante": "Ji-Paraná",
+"placar": "1-1",
+"visitante": "Ariquemes",
+"nota": "[Rafael Pato 48 | Souza 20]"
+},
+{
+"fase": "1ª Fase",
+"data": "18/04/2013",
+"mandante": "VEC",
+"placar": "3-2",
+"visitante": "Pimentense",
+"nota": "[Waltinho 12, Edilsinho 80, Thiaguinho 88 | Alex (2) 60, 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2013",
+"mandante": "Ariquemes",
+"placar": "1-0",
+"visitante": "VEC",
+"nota": "[Talisson 82]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2013",
+"mandante": "Rolim de Moura",
+"placar": "2-1",
+"visitante": "Espigão",
+"nota": "[Adriano 45+3, Lico 90p | Pereira 23]"
+},
+{
+"fase": "1ª Fase",
+"data": "21/04/2013",
+"mandante": "Pimentense",
+"placar": "1-0",
+"visitante": "Ji-Paraná",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "25/04/2013",
+"mandante": "Pimentense",
+"placar": "2-1",
+"visitante": "Genus",
+"nota": ""
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2013",
+"mandante": "Pimentense",
+"placar": "0-0",
+"visitante": "Ariquemes",
+"nota": "[Ariquemes perdeu 3 pontos por escalar um jogador irregular]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2013",
+"mandante": "Genus",
+"placar": "2-2",
+"visitante": "Espigão",
+"nota": "[Fabricio 31, Marcos Canhoto 64 | Pereira 47, Léo 66]"
+},
+{
+"fase": "1ª Fase",
+"data": "28/04/2013",
+"mandante": "Ji-Paraná",
+"placar": "1-1",
+"visitante": "VEC",
+"nota": "[Cabixi 15]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2013",
+"mandante": "VEC",
+"placar": "1-0",
+"visitante": "Genus",
+"nota": "[Edilsinho 19]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2013",
+"mandante": "Rolim de Moura",
+"placar": "2-1",
+"visitante": "Pimentense",
+"nota": "[Adriano 56, Alex Bahia 61 | Emerson 90+1]"
+},
+{
+"fase": "1ª Fase",
+"data": "01/05/2013",
+"mandante": "Espigão",
+"placar": "1-0",
+"visitante": "Ji-Paraná",
+"nota": "[Eumar 53]"
+},
+{
+"fase": "1ª Fase",
+"data": "05/05/2013",
+"mandante": "Rolim de Moura",
+"placar": "2-1",
+"visitante": "Ji-Paraná",
+"nota": "[Giuliano 45, Adriano 48]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2013",
+"mandante": "Genus",
+"placar": "2-2",
+"visitante": "Ji-Paraná",
+"nota": "[Quintino, Osacar | Ítalo, Raul]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2013",
+"mandante": "VEC",
+"placar": "3-1",
+"visitante": "Espigão",
+"nota": "[Paulinho (contra), Cabixi, Thiaguinho | Luciano]"
+},
+{
+"fase": "1ª Fase",
+"data": "09/05/2013",
+"mandante": "Ariquemes",
+"placar": "1-0",
+"visitante": "Rolim de Moura",
+"nota": "[Souza 90+3]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "12/05/2013",
+"mandante": "VEC",
+"placar": "1-0",
+"visitante": "Genus",
+"nota": "[Guina 33 (contra)]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "12/05/2013",
+"mandante": "Ariquemes",
+"placar": "1-0",
+"visitante": "Pimentense",
+"nota": "[Souza 90]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/05/2013",
+"mandante": "Genus",
+"placar": "2-2",
+"visitante": "VEC",
+"nota": "[Marcos Canhoto 08, Quintino 57 | Edilsinho (2) 35, 61]"
+},
+{
+"fase": "2ª Fase - Semifinal",
+"data": "19/05/2013",
+"mandante": "Pimentense",
+"placar": "3-1",
+"visitante": "Ariquemes",
+"nota": "[Dudu (2) 51, 90+5 | Souza 90+6]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "26/05/2013",
+"mandante": "VEC",
+"placar": "5-0",
+"visitante": "Pimentense",
+"nota": "[Cabixi 35, Waltinho (2) 55, 83, Luiz Gustavo (2) 65, 87]"
+},
+{
+"fase": "3ª Fase - Final",
+"data": "01/06/2013",
+"mandante": "Pimentense",
+"placar": "3-1",
+"visitante": "VEC",
+"nota": "[Alex 37, Fernandinho 57, Geilson 73 | Cabixi 61] [Vilhena campeão rondoniense]"
+}
+]
+}
+}

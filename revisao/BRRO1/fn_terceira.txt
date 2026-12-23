@@ -1,0 +1,20 @@
+2005	PLACAR	fonte 2005-04-30 Cruzeiro 0 x 2 VEC [1ª Fase] | pacote 2005-04-30 Cruzeiro-RO 1 x 2 Vilhena [Primeira fase]
+2005	FALTA NO PACOTE	2005-06-04 Pimentense 1 x 1 Ji-Paraná [1ª Fase]
+2005	DATA	fonte 2005-06-18 Ji-Paraná 4 x 0 União Cacoalense [2ª Fase - Semifinal] | pacote 2005-06-19 Ji-Paraná 4 x 0 União Cacoalense [Semifinal]
+2005	DATA	fonte 2005-06-18 VEC 3 x 0 Genus [2ª Fase - Semifinal] | pacote 2005-06-19 Vilhena 3 x 0 Genus [Semifinal]
+2005	DATA	fonte 2005-06-21 Ji-Paraná 2 x 1 VEC [3ª Fase - Final] | pacote 2005-06-22 Ji-Paraná 2 x 1 Vilhena [Final]
+2005	RESUMO	fonte 47 jogos com placar; pacote 47; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=714273E1EF5C2A6E0EB46F9F26856E77&lang=pt-br
+2007	DATA	fonte 2007-05-20 Ulbra 2 x 1 VEC [2ª Fase - Semifinal] | pacote 2007-04-20 Ulbra-RO 2 x 1 Vilhena [Semifinal]
+2007	RESUMO	fonte 48 jogos com placar; pacote 48; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E868C4A501E3FDB82102D69780FC336A&lang=pt-br
+2011	DATA	fonte 2011-05-22 Espigão 1 x 2 Genus [1ª Fase] | pacote 2011-05-21 Espigão 1 x 2 Genus [Primeira fase]
+2011	DATA	fonte 2011-05-22 Moto 1 x 2 Ariquemes [1ª Fase] | pacote 2011-05-21 Moto Clube-RO 1 x 2 Ariquemes [Primeira fase]
+2011	RESUMO	fonte 36 jogos com placar; pacote 36; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9CCF21AB2BD9115FF6590EAAFFA69F2B&lang=pt-br
+casados	130
+data_ok	124
+ext	131
+pacote_sem_par	0
+placar_ok	129
+('dec', '200')	95
+('dec', '201')	36
+('dec_ok', '200')	89
+('dec_ok', '201')	34

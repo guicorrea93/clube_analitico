@@ -1,0 +1,31 @@
+# (a) mesmo par e placar a até 10 dias
+1964 1964-10-11 Flamengo-PI 1 x 1 River-PI 1º Turno - Segunda fase RSSSF Brasil | 1964-10-18 River-PI 1º Turno - Final RSSSF Brasil
+1984 1984-09-02 Auto Esporte-PI 2 x 1 River-PI 1º Turno RSSSF Brasil | 1984-09-09 Auto Esporte-PI 1º Turno RSSSF Brasil
+1984 1984-11-18 Tiradentes-PI 2 x 1 River-PI 2º Turno - Segunda fase RSSSF Brasil | 1984-11-21 Tiradentes-PI 2º Turno - Segunda fase RSSSF Brasil
+1986 1986-05-04 River-PI 1 x 0 Caiçara 1º Turno - Final RSSSF Brasil | 1986-05-11 River-PI 1º Turno - Final RSSSF Brasil
+1990 1990-07-28 Tiradentes-PI 0 x 0 Caiçara 2º Turno - Final RSSSF Brasil | 1990-08-05 Caiçara Final RSSSF Brasil
+1991 1991-07-28 River-PI 0 x 0 Flamengo-PI 1º Turno - Segunda fase RSSSF Brasil | 1991-08-04 River-PI 1º Turno - Segunda fase RSSSF Brasil
+1996 1996-06-16 River-PI 1 x 0 Paysandu-PI 1º Turno - Final RSSSF Brasil | 1996-06-23 Paysandu-PI 1º Turno - Final RSSSF Brasil
+1999 1999-08-19 Picos 0 x 1 4 de Julho 3º Turno - Semifinal RSSSF Brasil | 1999-08-22 4 de Julho 3º Turno - Semifinal RSSSF Brasil
+1999 1999-06-12 4 de Julho 1 x 1 River-PI 1º Turno - Fase final RSSSF Brasil | 1999-06-20 4 de Julho 1º Turno - Fase final RSSSF Brasil
+1999 1999-09-19 4 de Julho 1 x 1 River-PI Final RSSSF Brasil | 1999-09-26 4 de Julho Final RSSSF Brasil
+1999 1999-08-13 River-PI 2 x 0 Picos 2º Turno - Fase final RSSSF Brasil | 1999-08-16 Picos 2º Turno - Fase final RSSSF Brasil
+2003 2003-07-24 Flamengo-PI 1 x 1 Parnaíba Final RSSSF Brasil | 2003-07-27 Parnaíba Final RSSSF Brasil
+2005 2005-06-23 Piauí 0 x 1 Parnaíba 2º Turno - Semifinal RSSSF Brasil | 2005-06-26 Parnaíba 2º Turno - Semifinal RSSSF Brasil
+2005 2005-06-23 River-PI 1 x 1 4 de Julho 2º Turno - Semifinal RSSSF Brasil | 2005-06-26 4 de Julho 2º Turno - Semifinal RSSSF Brasil
+2006 2006-11-03 River-PI 0 x 1 Parnaíba 2º Turno ogol | 2006-11-06 Parnaíba 2º Turno ogol
+2006 2006-10-08 Flamengo-PI 0 x 2 Barras 1º Turno - Semifinal RSSSF Brasil | 2006-10-15 Barras 1º Turno - Semifinal RSSSF Brasil
+2008 2008-06-01 Picos 1 x 0 4 de Julho Semifinal RSSSF Brasil | 2008-06-08 4 de Julho Semifinal RSSSF Brasil
+2009 2009-06-04 Flamengo-PI 1 x 0 4 de Julho 2º Turno - Final RSSSF Brasil | 2009-06-07 4 de Julho 2º Turno - Final RSSSF Brasil
+2011 2011-06-02 4 de Julho 0 x 1 Parnaíba 1º Turno - Semifinal RSSSF Brasil | 2011-06-05 Parnaíba 1º Turno - Semifinal RSSSF Brasil
+2012 2012-06-22 4 de Julho 0 x 0 Parnaíba Semifinal RSSSF Brasil | 2012-07-01 Parnaíba Semifinal RSSSF Brasil
+2016 2016-03-13 Altos 1 x 1 Picos 1º Turno - Semifinal RSSSF Brasil | 2016-03-16 Picos 1º Turno - Semifinal RSSSF Brasil
+2017 2017-03-15 Parnaíba 2 x 1 Flamengo-PI 1º Turno RSSSF Brasil | 2017-03-18 Flamengo-PI 1º Turno - Semifinal RSSSF Brasil
+2018 2018-04-01 River-PI 1 x 0 Piauí 2º Turno RSSSF Brasil | 2018-04-04 Piauí Semifinal RSSSF Brasil
+2024 2024-03-09 Parnaíba 1 x 1 River-PI Terceira fase RSSSF Brasil | 2024-03-16 River-PI Terceira fase RSSSF Brasil
+2024 2024-03-10 Altos 0 x 0 Oeirense Terceira fase RSSSF Brasil | 2024-03-16 Oeirense Terceira fase RSSSF Brasil
+# (b) mesma data e par em duas edições
+# (c) fontes por edição
+2000 {'RSSSF Brasil': 95, 'ogol': 1}
+2006 {'RSSSF Brasil': 68, 'ogol': 2}
+2021 {'RSSSF Brasil': 56, 'ogol': 2}

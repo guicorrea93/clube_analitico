@@ -1,0 +1,46 @@
+2005	DATA	fonte 2005-03-26 Chapadão 2 x 1 Maracaju [Fase Única] | pacote 2005-03-27 SERC 2 x 1 Maracaju [Fase única]
+2005	DATA	fonte 2005-03-26 Mundo Novo 4 x 0 Pantanal FC [Fase Única] | pacote 2005-03-27 URSO Mundo Novo 4 x 0 Pantanal [Fase única]
+2005	DATA	fonte 2005-03-26 CENE 6 x 2 Rio Verde [Fase Única] | pacote 2005-03-27 CENE 6 x 2 Rio Verde-MS [Fase única]
+2005	DATA	fonte 2005-03-26 Águia Negra 0 x 1 Operário [Fase Única] | pacote 2005-03-27 Águia Negra 0 x 1 Operário-MS [Fase única]
+2005	DATA	fonte 2005-04-02 Operário 1 x 0 Chapadão [Fase Única] | pacote 2005-04-03 Operário-MS 1 x 0 SERC [Fase única]
+2005	PLACAR	fonte 2005-04-10 Maracaju 1 x 2 Operário [Fase Única] | pacote 2005-04-10 Maracaju 1 x 3 Operário-MS [Fase única]
+2005	RESUMO	fonte 56 jogos com placar; pacote 56; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=7B837769905C6FA8F2879030DC9E018D&lang=pt-br
+2008	SÓ NO PACOTE	2008-01-20 Naviraiense 3 x 1 Pantanal [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-20 Ivinhema 3 x 0 7 de Setembro-MS [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-20 Maracaju 0 x 0 Águia Negra [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-20 Aquidauanense 0 x 2 Corumbaense [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-26 7 de Setembro-MS 0 x 0 Pantanal [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-27 Comercial-MS 1 x 1 Maracaju [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-27 Naviraiense 1 x 1 Aquidauanense [Primeira fase]
+2008	SÓ NO PACOTE	2008-01-27 Águia Negra 3 x 0 Corumbaense [Primeira fase]
+2008	SÓ NO PACOTE	2008-02-02 Aquidauanense 2 x 2 7 de Setembro-MS [Primeira fase]
+2008	SÓ NO PACOTE	2008-02-02 Águia Negra 4 x 2 Naviraiense [Primeira fase]
+2008	SÓ NO PACOTE	... mais 163
+2008	RESUMO	fonte 5 jogos com placar; pacote 178; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D3089D20F48FBD37222E0D1FE860FD53&lang=pt-br
+2012	FALTA NO PACOTE	2012-02-26 Maracaju 2 x 2 Itaporã [1ª Fase]
+2012	PLACAR	fonte 2012-03-11 Colorado 1 x 1 7 de Setembro [1ª Fase] | pacote 2012-03-11 Colorado-MS 1 x 2 7 de Setembro-MS [Primeira fase]
+2012	PLACAR	fonte 2012-03-11 Colorado 0 x 2 Ivinhema [1ª Fase] | pacote 2012-03-07 Ivinhema 5 x 0 Colorado-MS [Primeira fase] (mando invertido)
+2012	SÓ NO PACOTE	2012-02-18 CENE 2 x 1 Maracaju [Primeira fase]
+2012	SÓ NO PACOTE	2012-02-18 SERC 1 x 1 Comercial-MS [Primeira fase]
+2012	SÓ NO PACOTE	2012-02-18 Misto 1 x 1 Aquidauanense [Primeira fase]
+2012	SÓ NO PACOTE	2012-02-29 Aquidauanense 2 x 0 Comercial-MS [Primeira fase]
+2012	SÓ NO PACOTE	2012-03-03 CENE 1 x 0 MS Saad [Primeira fase]
+2012	SÓ NO PACOTE	2012-03-03 SERC 0 x 0 Aquidauanense [Primeira fase]
+2012	SÓ NO PACOTE	2012-03-04 Comercial-MS 7 x 0 Maracaju [Primeira fase]
+2012	SÓ NO PACOTE	2012-03-07 MS Saad 1 x 1 SERC [Primeira fase]
+2012	SÓ NO PACOTE	2012-03-07 Misto 1 x 2 CENE [Primeira fase]
+2012	SÓ NO PACOTE	2012-03-14 SERC 4 x 3 Misto [Primeira fase]
+2012	SÓ NO PACOTE	... mais 71
+2012	RESUMO	fonte 18 jogos com placar; pacote 98; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=182141C28A6DDD466FA1D4B64CB53DE2&lang=pt-br
+2022	RESUMO	fonte 70 jogos com placar; pacote 70; url https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=8943C11C5C112A83C3F44CF7F0B273C0&lang=pt-br
+casados	148
+data_ok	142
+ext	149
+pacote_sem_par	254
+placar_ok	145
+('dec', '200')	61
+('dec', '201')	18
+('dec', '202')	70
+('dec_ok', '200')	55
+('dec_ok', '201')	15
+('dec_ok', '202')	70

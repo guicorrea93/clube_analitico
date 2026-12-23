@@ -1,0 +1,13 @@
+# (a) mesmo par e placar a até 10 dias
+1984 1984-08-08 Juventus-AC 0 x 0 Atlético-AC 1º Turno - Final RSSSF Brasil | 1984-08-12 Atlético-AC 1º Turno - Final RSSSF Brasil
+2004 2004-07-15 Juventus-AC 0 x 2 Rio Branco-AC Final RSSSF Brasil | 2004-07-18 Rio Branco-AC Final RSSSF Brasil
+2005 2005-06-11 ADESG 0 x 3 Rio Branco-AC Segunda fase RSSSF Brasil | 2005-06-18 ADESG Final RSSSF Brasil
+2012 2012-05-17 Plácido de Castro 1 x 2 Rio Branco-AC Semifinal RSSSF Brasil | 2012-05-20 Rio Branco-AC Semifinal RSSSF Brasil
+2017 2017-04-06 Vasco da Gama-AC 0 x 2 Rio Branco-AC Primeira fase RSSSF Brasil | 2017-04-15 Rio Branco-AC Segunda fase RSSSF Brasil
+2019 2019-04-19 Galvez EC 1 x 1 Atlético-AC Final RSSSF Brasil | 2019-04-22 Atlético-AC Final RSSSF Brasil
+# (b) mesma data e par em duas edições
+# (c) fontes por edição
+2015 {'RSSSF Brasil': 61, 'ogol': 1}
+2021 {'RSSSF Brasil': 43, 'ogol': 1}
+2023 {'RSSSF Brasil': 39, 'ogol': 1}
+2026 {'RSSSF Brasil': 33, 'ogol': 1}

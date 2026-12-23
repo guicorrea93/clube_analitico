@@ -1,0 +1,938 @@
+[
+{
+"ano": "2024",
+"campeao": "Sousa",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2023",
+"campeao": "Treze",
+"vice": "Sousa",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2022",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2021",
+"campeao": "Campinense",
+"vice": "Sousa",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2020",
+"campeao": "Treze",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2019",
+"campeao": "Botafogo",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2018",
+"campeao": "Botafogo",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2017",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2016",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2015",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2014",
+"campeao": "Botafogo",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2013",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2012",
+"campeao": "Campinense",
+"vice": "Sousa",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2011",
+"campeao": "Treze",
+"vice": "CS Paraibano",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2010",
+"campeao": "Treze",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2009",
+"campeao": "Sousa",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2008",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2007",
+"campeao": "Nacional (Patos)",
+"vice": "Atlético (Cajazeiras)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2006",
+"campeao": "Treze",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2005",
+"campeao": "Treze",
+"vice": "Nacional AC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2004",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2003",
+"campeao": "Botafogo",
+"vice": "Atlético (Cajazeiras)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2002",
+"campeao": "Atlético (Cajazeiras)",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2001",
+"campeao": "Treze",
+"vice": "Atlético (Cajazeiras)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "2000",
+"campeao": "Treze",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1999",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1998",
+"campeao": "Botafogo",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1997",
+"campeao": "Confiança (Sapé)",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1996",
+"campeao": "Santa Cruz (Santa Rita)",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1995",
+"campeao": "Santa Cruz (Santa Rita)",
+"vice": "Souza",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1994",
+"campeao": "Souza",
+"vice": "Atlético (Cajazeiras)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1993",
+"campeao": "Campinense",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1992",
+"campeao": "Auto Esporte",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1991",
+"campeao": "Campinense",
+"vice": "Nacional (Patos)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1990",
+"campeao": "Auto Esporte",
+"vice": "Nacional (Patos)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1989",
+"campeao": "Treze",
+"vice": "Nacional (Patos)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1988",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1987",
+"campeao": "Auto Esporte",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1986",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1985",
+"campeao": "Não houve campeão",
+"vice": "(Justiça Comum)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1984",
+"campeao": "Botafogo",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1983",
+"campeao": "Treze",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1982",
+"campeao": "Treze",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1981",
+"campeao": "Treze",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1980",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1979",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1978",
+"campeao": "Botafogo",
+"vice": "Nacional (Patos)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1977",
+"campeao": "Botafogo",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1976",
+"campeao": "Botafogo",
+"vice": "Desportiva Borborema",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1975",
+"campeao": "Botafogo, Treze e Campinense",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1974",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1973",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1972",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1971",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1970",
+"campeao": "Botafogo",
+"vice": "Santos",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1969",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1968",
+"campeao": "Botafogo",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1967",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1966",
+"campeao": "Treze",
+"vice": "Campinense",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1965",
+"campeao": "Campinense",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1964",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1963",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1962",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1961",
+"campeao": "Campinense",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1960",
+"campeao": "Campinense",
+"vice": "Paulistano",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1959",
+"campeao": "Estrela do Mar",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1958",
+"campeao": "Auto Esporte",
+"vice": "Ibis",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1957",
+"campeao": "Botafogo",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1956",
+"campeao": "Auto Esporte",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1955",
+"campeao": "Botafogo",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1954",
+"campeao": "Botafogo",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1953",
+"campeao": "Botafogo",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1952",
+"campeao": "Club Red Cross",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1951",
+"campeao": "Não disputado",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1950",
+"campeao": "Treze",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1949",
+"campeao": "Botafogo",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1948",
+"campeao": "Botafogo",
+"vice": "Auto Esporte",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1947",
+"campeao": "Botafogo",
+"vice": "Ipiranga",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1946",
+"campeao": "Felipéia",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1945",
+"campeao": "Botafogo",
+"vice": "Felipéia",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1944",
+"campeao": "Botafogo",
+"vice": "Delaport",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1943",
+"campeao": "Clube Astrea",
+"vice": "Cabo Branco",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1942",
+"campeao": "Clube Astrea",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1941",
+"campeao": "Treze",
+"vice": "Felipéia",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1940",
+"campeao": "Treze",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1939",
+"campeao": "Auto Esporte",
+"vice": "Treze",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1938",
+"campeao": "Botafogo",
+"vice": "Palmeiras SC",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1937",
+"campeao": "Botafogo",
+"vice": "Sol Levante",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1936",
+"campeao": "Botafogo",
+"vice": "Sol Levante",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1935",
+"campeao": "Palmeiras SC",
+"vice": "Botafogo",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1934",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1933",
+"campeao": "Palmeiras SC",
+"vice": "Cabo Branco",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1932",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1931",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1930",
+"campeao": "Não disputado",
+"vice": "(Revolução de 1930)",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1929",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1928",
+"campeao": "Palmeiras SC",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1927",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1926",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1925",
+"campeao": "América",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1924",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1923",
+"campeao": "América",
+"vice": "Cabo Branco",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1922",
+"campeao": "Pytaguares FC",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1921",
+"campeao": "Palmeiras SC",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1920",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1919",
+"campeao": "Palmeiras SC",
+"vice": "Cabo Branco",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1918",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1917",
+"campeao": "Colégio Pio X",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1916",
+"campeao": "Brasil Foot Club",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1915",
+"campeao": "Cabo Branco",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1914",
+"campeao": "Brasil Foot Club",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1913",
+"campeao": "América Foot Club",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1912",
+"campeao": "Red Cross FC",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1911",
+"campeao": "Parahyba Sport",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1910",
+"campeao": "Club Atlético Parahybano",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1909",
+"campeao": "Parahyba United",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+},
+{
+"ano": "1908",
+"campeao": "Parahyba Foot Club",
+"vice": "-",
+"artilheiro": "-",
+"gols": "-",
+"resto": []
+}
+]

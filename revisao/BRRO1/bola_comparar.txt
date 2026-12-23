@@ -1,0 +1,129 @@
+2002	DATA	fonte 2002-05-05 Cruzeiro 1 x 0 Ji-Paraná [SEGUNDA FASE] | pacote 2002-06-05 Cruzeiro-RO 1 x 0 Ji-Paraná [Fase final]
+2002	DATA	fonte 2002-05-05 CFA 2 x 1 União Cacoalense [SEGUNDA FASE] | pacote 2002-06-05 CFA 2 x 1 União Cacoalense [Fase final]
+2002	RESUMO	fonte 44 jogos com placar; pacote 44; url https://www.bolanaarea.com/estaduais_ro_2002.htm
+2003	DATA	fonte 2003-04-13 Shallon 1 x 2 Cruzeiro [PRIMEIRA FASE] | pacote 2003-04-14 Cruzeiro-RO 2 x 1 Shallon [Primeira fase] (mando invertido)
+2003	DATA	fonte 2003-04-13 Pinheiros 2 x 0 Vilhena [PRIMEIRA FASE] | pacote 2003-04-14 Pinheiros-RO 2 x 0 Vilhena [Primeira fase]
+2003	DATA	fonte 2003-04-16 Cruzeiro 2 x 1 Gênus [PRIMEIRA FASE] | pacote 2003-04-17 Cruzeiro-RO 2 x 1 Genus [Primeira fase]
+2003	DATA	fonte 2003-04-20 Guajará 3 x 0 Shallon [PRIMEIRA FASE] | pacote 2003-04-19 Guajará 3 x 0 Shallon [Primeira fase]
+2003	PLACAR	fonte 2003-04-20 Gênus 0 x 3 CFA [PRIMEIRA FASE] | pacote 2003-05-17 CFA 3 x 1 Genus [Primeira fase] (mando invertido)
+2003	FALTA NO PACOTE	2003-05-17 CFA 3 x 1 Gênus [PRIMEIRA FASE]
+2003	DATA	fonte 2003-05-18 Ji-Paraná 2 x 0 Vilhena [PRIMEIRA FASE] | pacote 2003-05-25 Ji-Paraná 2 x 0 Vilhena [Primeira fase]
+2003	DATA	fonte 2003-06-04 CFA 1 x 1 Ji-Paraná [SEGUNDA FASE] | pacote 2003-06-06 CFA 1 x 1 Ji-Paraná [Semifinal]
+2003	SÓ NO PACOTE	2003-05-17 Genus 0 x 3 Ji-Paraná [Primeira fase]
+2003	SÓ NO PACOTE	2003-05-10 Vilhena 1 x 0 Pinheiros-RO [Primeira fase]
+2003	RESUMO	fonte 37 jogos com placar; pacote 38; url https://www.bolanaarea.com/estaduais_ro_2003.htm
+2004	PLACAR	fonte 2004-05-08 Pimentense 0 x 0 Vilhena [PRIMEIRA FASE] | pacote 2004-05-08 Pimentense 1 x 1 Vilhena [Primeira fase]
+2004	DATA	fonte 2004-05-16 Cruzeiro 4 x 2 Shallon [PRIMEIRA FASE] | pacote 2004-05-15 Cruzeiro-RO 4 x 2 Shallon [Primeira fase]
+2004	DATA	fonte 2004-06-20 Gênus 1 x 1 U Cacoalense [SEGUNDA FASE] | pacote 2004-06-19 Genus 1 x 1 União Cacoalense [Segunda fase]
+2004	DATA	fonte 2004-07-10 U Cacoalense 8 x 2 Cruzeiro [SEGUNDA FASE] | pacote 2004-07-11 União Cacoalense 8 x 2 Cruzeiro-RO [Segunda fase]
+2004	RESUMO	fonte 38 jogos com placar; pacote 38; url https://www.bolanaarea.com/estaduais_ro_2004.htm
+2005	PLACAR	fonte 2005-04-24 Vilhena 3 x 0 Shallon [PRIMEIRA FASE] | pacote 2005-04-24 Vilhena 3 x 1 Shallon [Primeira fase]
+2005	DATA	fonte 2005-04-21 Pimentense 2 x 1 Gênus [PRIMEIRA FASE] | pacote 2005-05-08 Pimentense 2 x 1 Genus [Primeira fase]
+2005	DATA	fonte 2005-05-21 U Cacoalense 2 x 2 Vilhena [PRIMEIRA FASE] | pacote 2005-05-22 União Cacoalense 2 x 2 Vilhena [Primeira fase]
+2005	PLACAR	fonte 2005-05-26 Pimentense 0 x 1 Cruzeiro [PRIMEIRA FASE] | pacote 2005-05-26 Pimentense  x  Cruzeiro-RO [Primeira fase]
+2005	FALTA NO PACOTE	2005-06-04 Pimentense 1 x 1 Ji-Paraná [PRIMEIRA FASE]
+2005	DATA	fonte 2005-06-18 Vilhena 3 x 0 Gênus [SEGUNDA FASE] | pacote 2005-06-19 Vilhena 3 x 0 Genus [Semifinal]
+2005	DATA	fonte 2005-06-18 Ji-Paraná 4 x 0 U Cacoalense [SEGUNDA FASE] | pacote 2005-06-19 Ji-Paraná 4 x 0 União Cacoalense [Semifinal]
+2005	DATA	fonte 2005-06-21 JI-PARANÁ 2 x 1 VILHENA [SEGUNDA FASE] | pacote 2005-06-22 Ji-Paraná 2 x 1 Vilhena [Final]
+2005	RESUMO	fonte 48 jogos com placar; pacote 47; url https://www.bolanaarea.com/estaduais_ro_2005.htm
+2006	DATA	fonte 2006-03-04 Ji-Paraná 3 x 0 Shallon [PRIMEIRA FASE] | pacote 2006-03-16 Ji-Paraná 3 x 0 Shallon [Primeira fase]
+2006	DATA	fonte 2006-03-05 Gênus 1 x 0 U.Cacoalense [PRIMEIRA FASE] | pacote 2006-03-04 Genus 1 x 0 União Cacoalense [Primeira fase]
+2006	DATA	fonte 2006-03-05 Vilhena 1 x 2 Ulbra [PRIMEIRA FASE] | pacote 2006-03-04 Vilhena 1 x 2 Ulbra-RO [Primeira fase]
+2006	DATA	fonte 2006-03-05 U.Cacoalense 2 x 0 Pimentense [PRIMEIRA FASE] | pacote 2006-03-11 União Cacoalense 2 x 0 Pimentense [Primeira fase]
+2006	DATA	fonte 2006-03-12 Vilhena 1 x 0 U.Cacoalense [PRIMEIRA FASE] | pacote 2006-03-18 Vilhena 1 x 0 União Cacoalense [Primeira fase]
+2006	DATA	fonte 2006-03-24 Gênus 0 x 2 Pimentense [PRIMEIRA FASE] | pacote 2006-03-23 Genus 0 x 2 Pimentense [Primeira fase]
+2006	DATA	fonte 2006-04-15 U.Cacoalense 1 x 0 Gênus [PRIMEIRA FASE] | pacote 2006-04-16 União Cacoalense 1 x 0 Genus [Primeira fase]
+2006	DATA	fonte 2006-04-22 U.Cacoalense 0 x 2 Vilhena [PRIMEIRA FASE] | pacote 2006-04-23 União Cacoalense 0 x 2 Vilhena [Primeira fase]
+2006	DATA	fonte 2006-04-22 Shallon 4 x 8 Gênus [PRIMEIRA FASE] | pacote 2006-04-23 Shallon 4 x 8 Genus [Primeira fase]
+2006	DATA	fonte 2006-05-09 Vilhena 3 x 1 Pimentense [PRIMEIRA FASE] | pacote 2006-05-13 Vilhena 3 x 1 Pimentense [Primeira fase]
+2006	DATA	fonte 2006-05-09 Ulbra 21 x 0 Shallon [PRIMEIRA FASE] | pacote 2006-05-14 Ulbra-RO 21 x 0 Shallon [Primeira fase]
+2006	DATA	fonte 2006-05-09 Gênus 3 x 2 Ji-Paraná [PRIMEIRA FASE] | pacote 2006-05-14 Genus 3 x 2 Ji-Paraná [Primeira fase]
+2006	RESUMO	fonte 48 jogos com placar; pacote 48; url https://www.bolanaarea.com/estaduais_ro_2006.htm
+2007	DATA	fonte 2007-03-18 Ulbra 3 x 0 Pimentense [PRIMEIRA FASE] | pacote 2007-03-17 Ulbra-RO 3 x 0 Pimentense [Primeira fase]
+2007	PLACAR	fonte 2007-03-18 Jaruense 1 x 1 Ji-Paraná [PRIMEIRA FASE] | pacote 2007-03-18 Jaruense 0 x 0 Ji-Paraná [Primeira fase]
+2007	DATA	fonte 2007-03-18 U.Cacoalense 1 x 1 Vilhena [PRIMEIRA FASE] | pacote 2007-03-17 União Cacoalense 1 x 1 Vilhena [Primeira fase]
+2007	DATA	fonte 2007-04-10 Ulbra 2 x 0 Gênus [PRIMEIRA FASE] | pacote 2007-04-11 Ulbra-RO 2 x 0 Genus [Primeira fase]
+2007	PLACAR	fonte 2007-04-15 Ji-Paraná 4 x 0 Jaruense [PRIMEIRA FASE] | pacote 2007-04-15 Ji-Paraná 0 x 4 Jaruense [Primeira fase]
+2007	PLACAR	fonte 2007-04-17 Jaruense 3 x 0 Pimentense [PRIMEIRA FASE] | pacote 2007-04-19 Jaruense 6 x 1 Pimentense [Primeira fase]
+2007	DATA	fonte 2007-04-17 Ulbra 0 x 0 Ji-Paraná [PRIMEIRA FASE] | pacote 2007-04-19 Ulbra-RO 0 x 0 Ji-Paraná [Primeira fase]
+2007	PLACAR	fonte 2007-04-17 U.Cacoalense 4 x 0 Gênus [PRIMEIRA FASE] | pacote 2007-04-19 União Cacoalense 4 x 1 Genus [Primeira fase]
+2007	DATA	fonte 2007-05-20 Ulbra 2 x 1 Vilhena [SEGUNDA FASE] | pacote 2007-04-20 Ulbra-RO 2 x 1 Vilhena [Semifinal]
+2007	DATA	fonte 2007-05-28 JARUENSE 1 x 0 ULBRA [JARUENSE] | pacote 2007-05-27 Jaruense 1 x 0 Ulbra-RO [Final]
+2007	PLACAR	fonte 2007-06-03 ULBRA 5 x 3 JARUENSE [JARUENSE] | pacote 2007-06-03 Ulbra-RO 3 x 2 Jaruense [Final]
+2007	RESUMO	fonte 48 jogos com placar; pacote 48; url https://www.bolanaarea.com/estaduais_ro_2007.htm
+2008	DATA	fonte 2008-04-30 Jaruense 3 x 1 Pimentense [PRIMEIRA FASE] | pacote 2008-05-01 Jaruense 3 x 1 Pimentense [Primeira fase]
+2008	DATA	fonte 2008-05-14 Gênus 3 x 2 União Cacoalense [PRIMEIRA FASE] | pacote 2008-05-15 Genus 3 x 2 União Cacoalense [Primeira fase]
+2008	RESUMO	fonte 62 jogos com placar; pacote 62; url https://www.bolanaarea.com/estaduais_ro_2008.htm
+2009	DATA	fonte 2009-03-14 Vilhena 2 x 1 Rolim de Moura [PRIMEIRA FASE] | pacote 2009-03-15 Vilhena 2 x 1 Rolim de Moura [Primeira fase]
+2009	DATA	fonte 2009-03-21 Shallon 1 x 1 Vilhena [PRIMEIRA FASE] | pacote 2009-03-22 Shallon 1 x 1 Vilhena [Primeira fase]
+2009	DATA	fonte 2009-04-12 Pimentense 2 x 1 Espigão [PRIMEIRA FASE] | pacote 2009-04-16 Pimentense 2 x 1 Espigão [Primeira fase]
+2009	DATA	fonte 2009-04-12 Jaruense 1 x 2 Ariquemes [PRIMEIRA FASE] | pacote 2009-04-16 Jaruense 1 x 2 Ariquemes [Primeira fase]
+2009	DATA	fonte 2009-04-12 Shallon 1 x 2 Gênus [PRIMEIRA FASE] | pacote 2009-04-16 Shallon 1 x 2 Genus [Primeira fase]
+2009	DATA	fonte 2009-04-12 Rolim de Moura 1 x 2 Vilhena [PRIMEIRA FASE] | pacote 2009-04-16 Rolim de Moura 1 x 2 Vilhena [Primeira fase]
+2009	DATA	fonte 2009-04-23 Espigão 3 x 1 Shallon [PRIMEIRA FASE] | pacote 2009-04-26 Espigão 3 x 1 Shallon [Primeira fase]
+2009	DATA	fonte 2009-04-23 Vilhena 1 x 0 Jaruense [PRIMEIRA FASE] | pacote 2009-04-26 Vilhena 1 x 0 Jaruense [Primeira fase]
+2009	DATA	fonte 2009-04-23 Gênus 10 x 1 Pimentense [PRIMEIRA FASE] | pacote 2009-04-26 Genus 10 x 1 Pimentense [Primeira fase]
+2009	DATA	fonte 2009-04-23 Ariquemes 3 x 2 Rolim de Moura [PRIMEIRA FASE] | pacote 2009-04-26 Ariquemes 3 x 2 Rolim de Moura [Primeira fase]
+2009	DATA	fonte 2009-04-30 Shallon 1 x 3 Jaruense [PRIMEIRA FASE] | pacote 2009-05-02 Shallon 1 x 3 Jaruense [Primeira fase]
+2009	DATA	fonte 2009-05-03 Pimentense 2 x 2 Shallon [PRIMEIRA FASE] | pacote 2009-05-07 Pimentense 2 x 2 Shallon [Primeira fase]
+2009	DATA	fonte 2009-05-03 Ariquemes 4 x 1 Vilhena [PRIMEIRA FASE] | pacote 2009-05-07 Ariquemes 4 x 1 Vilhena [Primeira fase]
+2009	DATA	fonte 2009-05-03 Rolim de Moura 4 x 1 Jaruense [PRIMEIRA FASE] | pacote 2009-05-07 Rolim de Moura 4 x 1 Jaruense [Primeira fase]
+2009	DATA	fonte 2009-05-03 Gênus 1 x 0 Espigão [PRIMEIRA FASE] | pacote 2009-05-07 Genus 1 x 0 Espigão [Primeira fase]
+2009	DATA	fonte 2009-05-24 VILHENA 4 x 1 GÊNUS [VILHENA] | pacote 2009-05-31 Vilhena 4 x 1 Genus [Final]
+2009	RESUMO	fonte 62 jogos com placar; pacote 62; url https://www.bolanaarea.com/estaduais_ro_2009.htm
+2010	DATA	fonte 2009-05-22 Rolim de Moura 2 x 2 Ariquemes [SEMI FINAL] | pacote 2010-05-23 Rolim de Moura 2 x 2 Ariquemes [Segunda fase]
+2010	DATA	fonte 2009-05-23 Vilhena 2 x 0 Espigão [SEMI FINAL] | pacote 2010-05-23 Vilhena 2 x 0 Espigão [Segunda fase]
+2010	SÓ NO PACOTE	2010-05-09 Rolim de Moura 3 x 0 Shallon [Primeira fase]
+2010	RESUMO	fonte 60 jogos com placar; pacote 62; url https://www.bolanaarea.com/estaduais_ro_2010.htm
+2011	PLACAR	fonte 2011-04-30 Gênus 4 x 1 Rolim de Moura [PRIMEIRA FASE] | pacote 2011-04-30 Genus 4 x 2 Rolim de Moura [Primeira fase]
+2011	DATA	fonte 2011-05-22 Espigão 1 x 2 Gênus [PRIMEIRA FASE] | pacote 2011-05-21 Espigão 1 x 2 Genus [Primeira fase]
+2011	DATA	fonte 2011-05-22 Moto Clube 1 x 2 Ariquemes [PRIMEIRA FASE] | pacote 2011-05-21 Moto Clube-RO 1 x 2 Ariquemes [Primeira fase]
+2011	DATA	fonte 2011-06-26 ARIQUEMES 1 x 0 ESPIGÃO [ARIQUEMES] | pacote 2011-07-03 Ariquemes 1 x 0 Espigão [Final]
+2011	RESUMO	fonte 36 jogos com placar; pacote 36; url https://www.bolanaarea.com/estaduais_ro_2011.htm
+2012	DATA	fonte 2012-04-18 Gênus 4 x 0 Rolim de Moura [PRIMEIRA FASE] | pacote 2012-04-22 Genus 4 x 0 Rolim de Moura [Primeira fase]
+2012	DATA	fonte 2012-04-18 Ji-Paraná 7 x 2 União Cacoalense [PRIMEIRA FASE] | pacote 2012-04-22 Ji-Paraná 7 x 2 União Cacoalense [Primeira fase]
+2012	DATA	fonte 2012-04-18 Ariquemes 3 x 1 Espigão [PRIMEIRA FASE] | pacote 2012-04-22 Ariquemes 3 x 1 Espigão [Primeira fase]
+2012	DATA	fonte 2012-04-18 Vilhena 5 x 1 Moto Clube [PRIMEIRA FASE] | pacote 2012-04-22 Vilhena 5 x 1 Moto Clube-RO [Primeira fase]
+2012	PLACAR	fonte 2012-05-12 Gênus 3 x 0 União Cacoalense [PRIMEIRA FASE] | pacote 2012-05-12 Genus  x  União Cacoalense [Primeira fase]
+2012	DATA	fonte 2012-05-16 Ariquemes 2 x 2 Gênus [PRIMEIRA FASE] | pacote 2012-05-17 Ariquemes 2 x 2 Genus [Primeira fase]
+2012	PLACAR	fonte 2012-05-16 Vilhena 3 x 0 União Cacoalense [PRIMEIRA FASE] | pacote 2012-05-16 Vilhena  x  União Cacoalense [Primeira fase]
+2012	PLACAR	fonte 2012-05-20 União Cacoalense 0 x 3 Moto Clube [PRIMEIRA FASE] | pacote 2012-05-20 União Cacoalense  x  Moto Clube-RO [Primeira fase]
+2012	PLACAR	fonte 2012-05-23 Rolim de Moura 3 x 2 Gênus [PRIMEIRA FASE] | pacote 2012-05-23 Rolim de Moura 2 x 0 Genus [Primeira fase]
+2012	PLACAR	fonte 2012-05-23 União Cacoalense 0 x 3 Ji-Paraná [PRIMEIRA FASE] | pacote 2012-05-23 União Cacoalense  x  Ji-Paraná [Primeira fase]
+2012	DATA	fonte 2012-05-27 Vilhena 3 x 1 Ji-Paraná [SEMI FINAL] | pacote 2012-05-31 Vilhena 3 x 1 Ji-Paraná [Semifinal]
+2012	DATA	fonte 2012-05-27 Espigão 3 x 0 Ariquemes [SEMI FINAL] | pacote 2012-05-31 Espigão 3 x 0 Ariquemes [Semifinal]
+2012	DATA	fonte 2012-06-07 ESPIGÃO 2 x 4 JI-PARANÁ [ESPIGÃO] | pacote 2012-06-10 Espigão 2 x 4 Ji-Paraná [Final]
+2012	RESUMO	fonte 62 jogos com placar; pacote 62; url https://www.bolanaarea.com/estaduais_ro_2012.htm
+2013	DATA	fonte 2013-04-11 Ariquemes 1 x 1 Espigão [PRIMEIRA FASE] | pacote 2013-04-12 Ariquemes 1 x 1 Espigão [Primeira fase]
+2013	DATA	fonte 2013-05-05 Rolim de Moura 2 x 1 Ji-Paraná [PRIMEIRA FASE] | pacote 2013-05-06 Rolim de Moura 2 x 1 Ji-Paraná [Primeira fase]
+2013	DATA	fonte 2013-05-01 Gênus 2 x 2 Ji-Paraná [PRIMEIRA FASE] | pacote 2013-05-09 Genus 2 x 2 Ji-Paraná [Primeira fase]
+2013	DATA	fonte 2013-05-01 Ariquemes 1 x 0 Rolim de Moura [PRIMEIRA FASE] | pacote 2013-05-09 Ariquemes 1 x 0 Rolim de Moura [Primeira fase]
+2013	DATA	fonte 2013-05-01 Vilhena 3 x 1 Espigão [PRIMEIRA FASE] | pacote 2013-05-09 Vilhena 3 x 1 Espigão [Primeira fase]
+2013	RESUMO	fonte 48 jogos com placar; pacote 48; url https://www.bolanaarea.com/estaduais_ro_2013.htm
+2014	DATA	fonte 2014-03-01 Vilhena 2 x 0 Ji-Paraná [PRIMEIRA FASE] | pacote 2014-03-02 Vilhena 2 x 0 Ji-Paraná [Primeira fase]
+2014	DATA	fonte 2014-03-30 Rolim de Moura 1 x 2 Gênus [PRIMEIRA FASE] | pacote 2014-03-29 Rolim de Moura 1 x 2 Genus [Primeira fase]
+2014	RESUMO	fonte 48 jogos com placar; pacote 48; url https://www.bolanaarea.com/estaduais_ro_2014.htm
+2015	DATA	fonte 2015-04-19 Guajará 0 x 1 Ji-Paraná [PRIMEIRO TURNO] | pacote 2015-04-21 Guajará 0 x 1 Ji-Paraná [1º Turno]
+2015	DATA	fonte 2015-06-18 Vilhena 1 x 1 Gênus [FINAL DO SEGUNDO TURNO] | pacote 2015-06-21 Vilhena 1 x 1 Genus [2º Turno - Final]
+2015	RESUMO	fonte 26 jogos com placar; pacote 26; url https://www.bolanaarea.com/estaduais_ro_2015.htm
+2021	DATA	fonte 2021-05-01 Porto Velho 0 x 1 Real Ariquemes [PRIMEIRA FASE] | pacote 2021-05-02 Gazin Porto Velho EC 0 x 1 Real Ariquemes [Primeira fase]
+2021	DATA	fonte 2021-05-05 Ji-Paraná 0 x 1 Guaporé [PRIMEIRA FASE] | pacote 2021-05-06 Ji-Paraná 0 x 1 Guaporé [Primeira fase]
+2021	DATA	fonte 2021-05-05 Genus 0 x 5 Real Ariquemes [PRIMEIRA FASE] | pacote 2021-05-06 Genus 0 x 5 Real Ariquemes [Primeira fase]
+2021	DATA	fonte 2021-05-19 União Cacoalense 2 x 1 Porto Velho [JOGOS DE VOLTA] | pacote 2021-05-27 União Cacoalense 2 x 1 Gazin Porto Velho EC [Semifinal]
+2021	RESUMO	fonte 30 jogos com placar; pacote 30; url https://www.bolanaarea.com/estaduais_ro_2021.htm
+2022	DATA	fonte 2022-03-05 Rondoniense 2 x 4 Porto Velho [PRIMEIRA FASE] | pacote 2022-03-06 Rondoniense 2 x 4 Gazin Porto Velho EC [1º Turno]
+2022	DATA	fonte 2022-03-05 Pimentense 1 x 3 Real Ariquemes [PRIMEIRA FASE] | pacote 2022-03-06 Pimentense 1 x 3 Real Ariquemes [1º Turno]
+2022	DATA	fonte 2022-04-09 Porto Velho 2 x 1 Real Ariquemes [JOGOS DE IDA] | pacote 2022-04-10 Gazin Porto Velho EC 2 x 1 Real Ariquemes [1º Turno - Semifinal]
+2022	SÓ NO PACOTE	2022-04-16 União Cacoalense 2 x 0 Genus [1º Turno - Semifinal]
+2022	RESUMO	fonte 22 jogos com placar; pacote 23; url https://www.bolanaarea.com/estaduais_ro_2022.htm
+casados	717
+data_ok	633
+ext	719
+pacote_sem_par	4
+placar_ok	702
+('dec', '200')	387
+('dec', '201')	280
+('dec', '202')	52
+('dec_ok', '200')	324
+('dec_ok', '201')	252
+('dec_ok', '202')	45
