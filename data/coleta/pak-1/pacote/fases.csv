@@ -1,0 +1,78 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1957,1,Primeira fase,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1957,2,Segunda fase,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1957,3,Semifinais,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1957,4,Final,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1960,1,Fase eliminatória,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1960,2,Fase de grupos,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1960,3,Semifinais,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1960,4,Final,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1961/62,1,Primeira fase,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1961/62,2,Segunda fase,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1961/62,3,Quartas de final,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1961/62,4,Semifinais,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1961/62,5,Final,mata_mata,,jogo_unico,jogo de desempate (replay) no empate
+1975-1,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1975-2,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1981,1,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1981,2,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1982,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1983,1,Fase final,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1983,2,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1983,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1984,1,Fase classificatória,mata_mata,,jogo_unico,prorrogação e pênaltis
+1984,2,Fase final,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1984,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1984,4,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+1984,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1985,1,Fase de grupos,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1985,2,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1985,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+1985,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1991,1,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1991,2,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1992/93,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1993/94,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1994,1,Fase de liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1994,2,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1995,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-1,1,Fase de grupos,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-1,2,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-1,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-1,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-2,1,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-2,2,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997-2,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1999,1,Fase de grupos,grupos,8,pontos_corridos,"pontos, saldo de gols, gols pró"
+1999,2,Oitavas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1999,3,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1999,4,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1999,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2000,1,Fase de grupos,grupos,8,pontos_corridos,"pontos, saldo de gols, gols pró"
+2000,2,Oitavas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2000,3,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2000,4,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2000,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,1,Fase de grupos,grupos,8,pontos_corridos,"pontos, saldo de gols, gols pró"
+2001,2,Oitavas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,3,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,4,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,1,Fase de grupos,grupos,8,pontos_corridos,"pontos, saldo de gols, gols pró"
+2003,2,Oitavas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,3,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,4,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2004,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2005,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2006/07,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2007/08,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2008,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2009,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2010,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2011,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2012/13,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2013/14,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014/15,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2018/19,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021/22,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"

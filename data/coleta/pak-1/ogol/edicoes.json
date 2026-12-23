@@ -1,0 +1,269 @@
+[
+{
+"id": 91907,
+"rotulo": "1951",
+"nome": "liga-paquistao-1951",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91906,
+"rotulo": "1952",
+"nome": "liga-paquistao-1952",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91905,
+"rotulo": "1954",
+"nome": "liga-paquistao-1954",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91904,
+"rotulo": "1956",
+"nome": "liga-paquistao-1956",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 80809,
+"rotulo": "1968",
+"nome": "liga-paquistao-1968",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91903,
+"rotulo": "1970",
+"nome": "liga-paquistao-1970",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91902,
+"rotulo": "1971",
+"nome": "liga-paquistao-1971",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91901,
+"rotulo": "1973",
+"nome": "liga-paquistao-1973",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91923,
+"rotulo": "1975",
+"nome": "liga-paquistao-1975",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91922,
+"rotulo": "1977",
+"nome": "liga-paquistao-1977",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91900,
+"rotulo": "1980",
+"nome": "liga-paquistao-1980",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77763,
+"rotulo": "1982",
+"nome": "liga-paquistao-1982",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 80808,
+"rotulo": "1983",
+"nome": "liga-paquistao-1983",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91899,
+"rotulo": "1988",
+"nome": "liga-paquistao-1988",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77762,
+"rotulo": "1990",
+"nome": "liga-paquistao-1990",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77761,
+"rotulo": "1992",
+"nome": "liga-paquistao-1992",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77760,
+"rotulo": "1994",
+"nome": "liga-paquistao-1994",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91898,
+"rotulo": "1997",
+"nome": "liga-paquistao-1997",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77759,
+"rotulo": "2000",
+"nome": "liga-paquistao-2000",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77758,
+"rotulo": "2002",
+"nome": "liga-paquistao-2002",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 73474,
+"rotulo": "2004",
+"nome": "liga-paquistao-2004",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77757,
+"rotulo": "2005",
+"nome": "liga-paquistao-2005",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 49929,
+"rotulo": "2006",
+"nome": "liga-paquistao-2006",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 49928,
+"rotulo": "2007",
+"nome": "liga-paquistao-2007",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 49927,
+"rotulo": "2008",
+"nome": "liga-paquistao-2008",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 9849,
+"rotulo": "2009",
+"nome": "premier-league-2009",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 49926,
+"rotulo": "2010",
+"nome": "liga-paquistao-2010",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 49925,
+"rotulo": "2011",
+"nome": "liga-paquistao-2011",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 57201,
+"rotulo": "2012",
+"nome": "liga-paquistao-2012",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 74131,
+"rotulo": "2013",
+"nome": "liga-paquistao-2013",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 74025,
+"rotulo": "2014/15",
+"nome": "liga-paquistao-2014",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 132346,
+"rotulo": "2018/19",
+"nome": "pakistan-premier-league-2018-19",
+"jogos": 182,
+"inteiro": true,
+"primeira": "2018-09-25",
+"ultima": "2019-01-13"
+},
+{
+"id": 159678,
+"rotulo": "2021/22",
+"nome": "pakistan-premier-league-2021-22",
+"jogos": 132,
+"inteiro": true,
+"primeira": "2021-08-14",
+"ultima": "2021-12-30"
+}
+]

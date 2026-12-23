@@ -1,0 +1,902 @@
+[
+{
+"temporada": "1948",
+"difs": [],
+"obs": [
+"1ª edição, em Karachi, de 28/5 a 5/6 (lista de campeões da RSSSF)",
+"algumas fontes dão o Karachi Red como campeão; a RSSSF e a Wikipédia dão o Sindh Red (decisão do Guilherme de 23/12/2026); o vice, o Sindh Blue, era o segundo time do Sindh (RSSSF: \"the second-string team of Sindh\")"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1950",
+"difs": [],
+"obs": [
+"2ª edição, em Quetta, de 4/9 a 12/9 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1952",
+"difs": [],
+"obs": [
+"3ª edição, em Dacca, de 12/2 a 2/3 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1953",
+"difs": [],
+"obs": [
+"4ª edição, em Peshawar, de 21/4 a 3/5 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1954",
+"difs": [],
+"obs": [
+"5ª edição, em Lahore, de 17/10 a 31/10 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1955",
+"difs": [],
+"obs": [
+"6ª edição, em Bahawalpur, de 15/11 a 27/11 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1956",
+"difs": [],
+"obs": [
+"7ª edição, em Karachi, de 20/10 a 11/11 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1957",
+"difs": [],
+"obs": [
+"8ª edição, em Dacca, de 27/10 a 10/11 (lista de campeões da RSSSF)",
+"12 clubes, em mata-mata com jogo de desempate no empate; o Pakistan Railways, o Punjab, o Sindh e o Balochistan entraram direto na segunda fase (\"received bye\"); o NWFP x Bahawalpur Division da primeira fase tem três jogos na Wikipédia (1-0 em 27/10, 1-1 em 29/10 e 3-0 em 31/10, os dois últimos como \"Replay\" e \"Second replay\"), e a semifinal East Pakistan x Balochistan, dois (2-3 em 3/11, o jogo da briga da torcida com o árbitro, e 2-1 no desempate de 5/11): vale o último jogo de cada par, como na Wikipédia",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "12 clubes conhecidos, primeira fase, segunda fase, semifinais, final"
+},
+{
+"temporada": "1958",
+"difs": [],
+"obs": [
+"9ª edição, em Multan, de 7/11 a 21/11 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1959",
+"difs": [],
+"obs": [
+"10ª edição, em Hyderabad, de 26/10 a 7/11 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1960",
+"difs": [
+"tabela, Fase de grupos Grupo 1, Punjab: Wikipédia {'jogos': 3, 'vitorias': 2, 'empates': 0, 'derrotas': 1, 'gols_pro': 10, 'gols_contra': 8}, jogos {'jogos': 3, 'vitorias': 1, 'empates': 1, 'derrotas': 1, 'gols_pro': 10, 'gols_contra': 9}"
+],
+"obs": [
+"11ª edição, em Karachi, de 6/11 a 27/11 (lista de campeões da RSSSF)",
+"a fase eliminatória com jogo de desempate no empate, dois grupos de 4 e o mata-mata (com desempate na semifinal); depois do título o campeão jogou uma partida de exibição que não entra",
+"grupo 1: a tabela da Wikipédia dá ao Punjab 2 vitórias, 0 empate e 1 derrota, 10-8; as fichas do grupo dão 1-1-1 e 10-9 (Punjab 5-1 NWFP, Karachi 5-2 Punjab e Punjab 3-3 Balochistan), e as linhas dos outros três clubes fecham com as fichas: a linha do Punjab da tabela está errada (os 3-3 com o Balochistan viram 3-2 na linha dele, mas não na do Balochistan); ficam as fichas",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "13 clubes conhecidos, fase eliminatória, fase de grupos (2 grupos), semifinais, final"
+},
+{
+"temporada": "1961/62",
+"difs": [],
+"obs": [
+"12ª edição, em Karachi, de 31/12 a 12/1 (lista de campeões da RSSSF)",
+"a primeira edição com as seleções de divisão no lugar das de província; mata-mata com jogo de desempate no empate; a Wikipédia põe parte dos jogos da segunda fase sob o título \"Second replay\"",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "20 clubes conhecidos, primeira fase, segunda fase, quartas de final, semifinais, final"
+},
+{
+"temporada": "1962",
+"difs": [],
+"obs": [
+"13ª edição, em Dacca, de 4/12 a 23/12 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1963",
+"difs": [],
+"obs": [
+"14ª edição, em Karachi, de 28/11 a 25/12 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1964/65",
+"difs": [],
+"obs": [
+"15ª edição, em Peshawar, de 8/12 a 9/2 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1966",
+"difs": [],
+"obs": [
+"16ª edição, em Karachi, de 1/11 a 18/11 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1968",
+"difs": [],
+"obs": [
+"17ª edição, em Jessore, de 9/2 a 3/3 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1969",
+"difs": [],
+"obs": [
+"18ª edição, em Lahore, de 1/1 a 23/1 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1969/70",
+"difs": [],
+"obs": [
+"19ª edição, em Comilla, de 8/8 a 14/1 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1971",
+"difs": [],
+"obs": [
+"20ª edição, em Multan, de 22/2 a 16/3 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1972",
+"difs": [],
+"obs": [
+"21ª edição, em Peshawar, de 19/5 a 18/6 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1973",
+"difs": [],
+"obs": [
+"22ª edição, em Karachi, de 2/12 a 25/12 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1975-1",
+"difs": [],
+"obs": [
+"23ª edição, em Multan, de 21/2 a 9/3 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "só o campeão e o vice e a final (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1975-2",
+"difs": [],
+"obs": [
+"24ª edição, em Quetta, de 17/8 a 5/9 (lista de campeões da RSSSF)",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "2 clubes conhecidos, final"
+},
+{
+"temporada": "1976",
+"difs": [],
+"obs": [
+"25ª edição, em Sukkur, de 30/3 a 11/4 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1978",
+"difs": [],
+"obs": [
+"26ª edição, em Rawalpindi, de 1/3 a 24/3 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1979",
+"difs": [],
+"obs": [
+"27ª edição, em Karachi, de 3/4 a 30/4 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1980",
+"difs": [],
+"obs": [
+"28ª edição, em Faisalabad, de 6/4 a 25/4 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1981",
+"difs": [],
+"obs": [
+"29ª edição, em Peshawar, de 10/4 a 4/5 (lista de campeões da RSSSF)",
+"a Wikipédia e a RSSSF só têm as semifinais e a final; a fase de grupos (dois grupos) fica sem os jogos",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "4 clubes conhecidos, semifinais, final"
+},
+{
+"temporada": "1982",
+"difs": [],
+"obs": [
+"30ª edição, em Quetta, de 25/4 a 15/5 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "só o campeão e o vice e a final (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1983",
+"difs": [],
+"obs": [
+"31ª edição, em Lahore, de 18/10 a 18/11 (lista de campeões da RSSSF)",
+"um jogo de cada grupo sem placar na Wikipédia (\"N/A\"); a classificação dos grupos é a da tabela da Wikipédia",
+"fase final, Grupo A: PIA x Sibi Division sem placar na Wikipédia (\"N/A\"): não entra",
+"fase final, Grupo B: Quetta Division x National Bank of Pakistan sem placar na Wikipédia (\"N/A\"): não entra",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "8 clubes conhecidos, fase final (2 grupos), semifinais, final"
+},
+{
+"temporada": "1984",
+"difs": [],
+"obs": [
+"32ª edição, em Karachi, de 26/10 a 24/11 (lista de campeões da RSSSF)",
+"a fase classificatória em quatro centros (Sahiwal, Karachi, Peshawar e Quetta), com a final de cada um, e a fase final com dois grupos de 4 e o mata-mata, em Karachi",
+"fase classificatória: Pakistan Army x Malakand Division sem placar na Wikipédia (\"N/A\"): não entra",
+"fase classificatória: Karachi x Quetta Division sem placar na Wikipédia (\"N/A\"): não entra",
+"fase final, grupo a: Karachi B x Malakand Division fora: a ficha Karachi Greens 3-1 Malakand Division aparece duas vezes, no grupo A e no grupo B; os dois são do grupo B (a tabela da RSSSF e a da Wikipédia): fica só a do grupo B",
+"final, WAPDA x Pakistan Railways: a ficha da Wikipédia dá 0-2 na final; a página da RSSSF (\"WAPDA  0-1 Pakistan Railways\") e a lista de campeões (\"Railways  1-0 W.A.P.D.A.\") dão 1-0 para o Railways: fica o placar da RSSSF, sem os autores da ficha",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {
+"RSSSF": [
+3,
+0
+]
+},
+"fonte_jogos": "Wikipédia",
+"formato": "8 clubes conhecidos, fase classificatória, fase final (2 grupos), semifinais, disputa do 3º lugar, final"
+},
+{
+"temporada": "1985",
+"difs": [],
+"obs": [
+"33ª edição, em Quetta, de 21/7 a 16/9 (lista de campeões da RSSSF)",
+"dois grupos de 4 e o mata-mata, em Quetta; a Wikipédia e a RSSSF só têm a tabela dos grupos, sem os jogos",
+"fase de grupos, grupo a: só a tabela (sem os 6 jogos)",
+"fase de grupos, grupo b: só a tabela (sem os 6 jogos)",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {
+"RSSSF": [
+4,
+0
+]
+},
+"fonte_jogos": "Wikipédia",
+"formato": "8 clubes conhecidos, fase de grupos (2 grupos), semifinais, disputa do 3º lugar, final"
+},
+{
+"temporada": "1986",
+"difs": [],
+"obs": [
+"34ª edição, em Peshawar, de 19/10 a 19/11 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1987",
+"difs": [],
+"obs": [
+"35ª edição, em Quetta, de 12/4 a 30/6 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1989-1",
+"difs": [],
+"obs": [
+"36ª edição, em Lahore, de 27/3 a 6/4 (lista de campeões da RSSSF)",
+"a PFF não reconhece esta edição (RSSSF: \"the PFF hierarchy do not recognise 4 editions in 1989, 1992, 1993 and 1994 ... denoting them as national leagues initiated by Haafiz Salman Butt and not as national championships\"); fica oficial, como na lista e na contagem da RSSSF e da Wikipédia (decisão do Guilherme de 23/12/2026)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1989-2",
+"difs": [],
+"obs": [
+"37ª edição, em Quetta, de 26/3 a 15/4 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1990",
+"difs": [],
+"obs": [
+"38ª edição, em Islamabad, de 22/6 a 5/7 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "só o campeão e o vice (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1991",
+"difs": [],
+"obs": [
+"39ª edição, em Lahore, de 16/5 a 31/5 (lista de campeões da RSSSF)",
+"a Wikipédia só tem as semifinais, a disputa do 3º lugar (sem placar) e a final",
+"disputa do 3º lugar: Punjab x PIA sem placar na Wikipédia (\"N/A\"): não entra",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "Wikipédia",
+"formato": "4 clubes conhecidos, semifinais, final"
+},
+{
+"temporada": "1992/93",
+"difs": [],
+"obs": [
+"40ª edição, em Lahore, de 20/10 a 14/2 (lista de campeões da RSSSF)",
+"a PFF não reconhece esta edição (RSSSF: \"the PFF hierarchy do not recognise 4 editions in 1989, 1992, 1993 and 1994 ... denoting them as national leagues initiated by Haafiz Salman Butt and not as national championships\"); fica oficial, como na lista e na contagem da RSSSF e da Wikipédia (decisão do Guilherme de 23/12/2026)",
+"a 40ª edição em formato de liga (\"Final Table\"), em Rawalpindi, Karachi e Lahore, de 20/10/1992 a 14/2/1993; a RSSSF e a Wikipédia só têm a tabela final"
+],
+"conf": {
+"tabela da Wikipédia": [
+9,
+0
+]
+},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 9 clubes, turno e returno (sem jogos: só a tabela final); 2 pontos por vitória"
+},
+{
+"temporada": "1993/94",
+"difs": [],
+"obs": [
+"41ª edição, em Karachi, de 17/8 a 9/2 (lista de campeões da RSSSF)",
+"a PFF não reconhece esta edição (RSSSF: \"the PFF hierarchy do not recognise 4 editions in 1989, 1992, 1993 and 1994 ... denoting them as national leagues initiated by Haafiz Salman Butt and not as national championships\"); fica oficial, como na lista e na contagem da RSSSF e da Wikipédia (decisão do Guilherme de 23/12/2026)",
+"a 41ª edição em formato de liga, em três turnos (21 jogos por clube), em Quetta, Lahore, Faisalabad, Rawalpindi, Peshawar e Karachi, de 17/8/1993 a 9/2/1994; a RSSSF e a Wikipédia só têm a tabela final"
+],
+"conf": {
+"tabela da Wikipédia": [
+8,
+0
+]
+},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 8 clubes, três turnos (sem jogos: só a tabela final); 2 pontos por vitória"
+},
+{
+"temporada": "1994",
+"difs": [],
+"obs": [
+"42ª edição, em Faisalabad, de 16/4 a 9/5 (lista de campeões da RSSSF)",
+"a PFF não reconhece esta edição (RSSSF: \"the PFF hierarchy do not recognise 4 editions in 1989, 1992, 1993 and 1994 ... denoting them as national leagues initiated by Haafiz Salman Butt and not as national championships\"); fica oficial, como na lista e na contagem da RSSSF e da Wikipédia (decisão do Guilherme de 23/12/2026)",
+"a fase de liga (8 clubes em turno único, em Peshawar) e a final entre os dois primeiros (em Faisalabad, 15/5/1994)",
+"fase de liga: só a tabela (sem os 28 jogos)",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "8 clubes conhecidos, fase de liga (8 clubes, turno único), final"
+},
+{
+"temporada": "1995",
+"difs": [],
+"obs": [
+"43ª edição, em Peshawar, de 18/11 a 3/12 (lista de campeões da RSSSF)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "só o campeão e o vice e a final (a RSSSF não tem os jogos nem a tabela)"
+},
+{
+"temporada": "1997-1",
+"difs": [],
+"obs": [
+"44ª edição, em Sahiwal, de 30/3 a 13/4 (lista de campeões da RSSSF)",
+"24 clubes em 8 grupos de 3 e o mata-mata, em Sahiwal; da fase de grupos a RSSSF só tem um resultado (\"Known data of league stage: 24 matches, 3 drawn, 92 goals scored\")",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "9 clubes conhecidos, fase de grupos, quartas de final, semifinais, final"
+},
+{
+"temporada": "1997-2",
+"difs": [],
+"obs": [
+"45ª edição, em Faisalabad, de 4/12 a 21/12 (lista de campeões da RSSSF)",
+"24 clubes em 8 grupos de 3 e o mata-mata, em Faisalabad (a página paki98 da RSSSF); da fase de grupos não há os jogos; a final foi decidida nos pênaltis sem prorrogação (\"no extra time\")",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "8 clubes conhecidos, quartas de final, semifinais, final"
+},
+{
+"temporada": "1999",
+"difs": [],
+"obs": [
+"46ª edição, em Lahore, de 7/5 a 1/6 (lista de campeões da RSSSF)",
+"24 clubes em 8 grupos de 3, depois o mata-mata de 16; nenhum jogo tem a data (nem a RSSSF nem a Wikipédia a dão)",
+"fase de grupos, grupo f: a ordem do grupo é a da RSSSF (NWFP, WAPDA, Pakistan Automobile Corporation); a tabela da Wikipédia dá WAPDA, NWFP, Pakistan Automobile Corporation",
+"fase de grupos, grupo g: a ordem do grupo é a da RSSSF (Habib Bank, Balochistan B, Pakistan Police); a tabela da Wikipédia dá Habib Bank, Pakistan Police, Balochistan B",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {
+"RSSSF": [
+39,
+0
+]
+},
+"fonte_jogos": "Wikipédia",
+"formato": "24 clubes conhecidos, fase de grupos (8 grupos), oitavas de final, quartas de final, semifinais, final"
+},
+{
+"temporada": "2000",
+"difs": [
+"tabela, Fase de grupos Grupo A, Pakistan Police: Wikipédia {'jogos': 2, 'vitorias': 1, 'empates': 0, 'derrotas': 1, 'gols_pro': 3, 'gols_contra': 4}, jogos {'jogos': 2, 'vitorias': 1, 'empates': 0, 'derrotas': 1, 'gols_pro': 4, 'gols_contra': 8}",
+"tabela, Fase de grupos Grupo A, Punjab: Wikipédia {'jogos': 2, 'vitorias': 0, 'empates': 0, 'derrotas': 2, 'gols_pro': 3, 'gols_contra': 9}, jogos {'jogos': 2, 'vitorias': 0, 'empates': 0, 'derrotas': 2, 'gols_pro': 2, 'gols_contra': 5}"
+],
+"obs": [
+"47ª edição, em Karachi, de 22/7 a 13/8 (lista de campeões da RSSSF)",
+"24 clubes (16 de departamento e 8 seleções de província) em 8 grupos de 3, depois o mata-mata de 16",
+"grupo A: a tabela da RSSSF (e a da Wikipédia, que a copia) dá 3-4 de gols ao Police e 3-9 ao Punjab Reds; os três jogos do grupo (ABL 6-1 Police, ABL 2-0 Punjab Reds, Police 3-2 Punjab Reds) dão 4-8 e 2-5, e a linha do ABL (8-1) fecha com eles: ficam os jogos",
+"semifinais: Pakistan Navy x Habib Bank sem placar na Wikipédia (\"awd\"): não entra",
+"fase de grupos, grupo d: a ordem do grupo é a da RSSSF (PTCL, PIA, NWFP B); a tabela da Wikipédia dá PIA, PTCL, NWFP B",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {
+"RSSSF": [
+38,
+0
+]
+},
+"fonte_jogos": "Wikipédia e RSSSF",
+"formato": "24 clubes conhecidos, fase de grupos (8 grupos), oitavas de final, quartas de final, semifinais, final"
+},
+{
+"temporada": "2001",
+"difs": [],
+"obs": [
+"48ª edição, em Quetta, de 29/7 a 19/8 (lista de campeões da RSSSF)",
+"24 clubes em 8 grupos de 3 (o KMC desistiu: o grupo F ficou com 2), depois o mata-mata de 16; os jogos de exibição antes da fase de grupos (\"demonstration matches?\") não entram",
+"fase de grupos, grupo f: Karachi Metropolitan Corporation desistiu e não jogou (a linha zerada da tabela fica fora)",
+"fase de grupos, grupo c: a ordem do grupo é a da RSSSF (Punjab, National Bank of Pakistan, Pakistan Navy); a tabela da Wikipédia dá Pakistan Navy, National Bank of Pakistan, Punjab",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {
+"RSSSF": [
+37,
+0
+]
+},
+"fonte_jogos": "Wikipédia",
+"formato": "23 clubes conhecidos, fase de grupos (8 grupos), oitavas de final, quartas de final, semifinais, final"
+},
+{
+"temporada": "2003",
+"difs": [],
+"obs": [
+"49ª edição, em Bannu, de 25/4 a 18/5 (lista de campeões da RSSSF)",
+"25 clubes em 8 grupos (o grupo E com 4: Army, Punjab Red, FATA e CDGK; os outros com 3), depois o mata-mata de 16, em Bannu; o CDGK (o antigo KMC) anunciou a desistência mas jogou",
+"classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, pela posição e pelos pontos); os números somam as tabelas dos grupos (sem o mata-mata)"
+],
+"conf": {
+"RSSSF": [
+42,
+0
+]
+},
+"fonte_jogos": "Wikipédia",
+"formato": "25 clubes conhecidos, fase de grupos (8 grupos), oitavas de final, quartas de final, semifinais, final"
+},
+{
+"temporada": "2004",
+"difs": [
+"2004-06-06 Wohaib 1-0 Panther Club (Wikipédia 5-0)",
+"2004-08-06 Naka Muhammadan 2-1 Mardan FC (Wikipédia 3-1)",
+"2004-09-17 Pakistan Navy 2-0 Karachi Port Trust (Wikipédia 1-1)",
+"tabela, Karachi Port Trust: RSSSF {'jogos': 30, 'vitorias': 18, 'empates': 7, 'derrotas': 5, 'gols_pro': 68, 'gols_contra': 34}, jogos {'jogos': 30, 'vitorias': 18, 'empates': 6, 'derrotas': 6, 'gols_pro': 67, 'gols_contra': 35}",
+"tabela, Pakistan Navy: RSSSF {'jogos': 30, 'vitorias': 14, 'empates': 11, 'derrotas': 5, 'gols_pro': 62, 'gols_contra': 28}, jogos {'jogos': 30, 'vitorias': 15, 'empates': 10, 'derrotas': 5, 'gols_pro': 63, 'gols_contra': 27}",
+"tabela, Naka Muhammadan: RSSSF {'jogos': 30, 'vitorias': 5, 'empates': 0, 'derrotas': 25, 'gols_pro': 32, 'gols_contra': 154}, jogos {'jogos': 30, 'vitorias': 5, 'empates': 0, 'derrotas': 25, 'gols_pro': 31, 'gols_contra': 154}",
+"tabela, Mardan FC: RSSSF {'jogos': 30, 'vitorias': 3, 'empates': 1, 'derrotas': 26, 'gols_pro': 20, 'gols_contra': 116}, jogos {'jogos': 30, 'vitorias': 3, 'empates': 1, 'derrotas': 26, 'gols_pro': 20, 'gols_contra': 115}"
+],
+"obs": [
+"a primeira liga nacional (National A Division Football League), com 16 clubes em turno e returno; o Allied Bank dissolveu o time em junho e voltou depois (RSSSF: \"[*1] ABL disbanded their team in June ...; they meanwhile restored their team and returned playing\"); o Naka Muhammadan desistiu antes do jogo de 14/7 e voltou depois",
+"a RSSSF tem 189 dos 240 jogos; os 51 que faltam vêm da matriz de resultados da Wikipédia, sem a data. A tabela da RSSSF não fecha em quatro clubes, por 1 gol ou 1 resultado: o Pakistan Navy 2-0 KPT de 17/9 (a RSSSF dá os dois autores do Navy, Nomi Martin e Abdul Khalid; a matriz da Wikipédia dá 1-1, que fecharia a tabela: Navy 14-11-5, 62-28; KPT 18-7-5, 68-34) e os gols do Naka Muhammadan x Mardan FC (a tabela dá um gol a mais ao Naka, 32-154, e um sofrido a mais ao Mardan, 20-116; a RSSSF dá 2-1 em 6/8 com os três autores, e a matriz dá 3-1 nesse jogo e 2-5 no outro, que a RSSSF não tem): ficam os placares da RSSSF, com os autores; a matriz da Wikipédia também erra o Wohaib 1-0 Panther Club de 6/6 (dá 5-0, e a tabela fecha com 1-0)",
+"KRL x Pakistan Army (2004-06-08): a lista da RSSSF dá KRL 0-1 Army em 8/6, sem autores; a matriz de resultados da Wikipédia dá 1-0 para o KRL, e com 1-0 a tabela da própria RSSSF fecha nas linhas dos dois clubes (KRL 23-4-3, 98-24; Army 23-5-2, 98-16; com 0-1 seriam 22-4-4 e 24-5-1)",
+"PTCL x Young Eleven (2004-08-12): a lista da RSSSF dá PTCL 4-1 Young XI DIK em 12/8, sem autores; a matriz da Wikipédia dá 4-2, e com 4-2 a tabela da RSSSF fecha nas linhas dos dois clubes (PTCL 63-29, Young XI 38-90; com 4-1 seriam 63-28 e 37-90)",
+"Wohaib x Pakistan Navy (2004-09-26): mando trocado (a matriz de resultados da Wikipédia dá Wohaib 0-2 Pakistan Navy; na lista da RSSSF os dois jogos têm o Pakistan Navy na frente)",
+"Panther Club x Pakistan Navy (2004-10-02): mando trocado (a matriz de resultados da Wikipédia dá Panther Club 1-4 Pakistan Navy; na lista da RSSSF os dois jogos têm o Pakistan Navy na frente)",
+"Allied Bank x KRL (2004-10-02): mando trocado (a matriz de resultados da Wikipédia dá Allied Bank 1-5 KRL; na lista da RSSSF os dois jogos têm o KRL na frente)",
+"Wohaib x PTCL (2004-10-01): mando trocado (a matriz de resultados da Wikipédia dá Wohaib 1-4 PTCL; na lista da RSSSF os dois jogos têm o PTCL na frente)",
+"Pakistan Navy x Afghan Chaman (2004-09-09): mando trocado (a matriz de resultados da Wikipédia dá Pakistan Navy 1-0 Afghan Chaman; na lista da RSSSF os dois jogos têm o Afghan Chaman na frente)",
+"Allied Bank x PTCL (2004-10-13): mando trocado (a matriz de resultados da Wikipédia dá Allied Bank 0-5 PTCL; na lista da RSSSF os dois jogos têm o PTCL na frente)",
+"WAPDA x PTCL (2004-10-10): mando trocado (a matriz de resultados da Wikipédia dá WAPDA 1-0 PTCL; na lista da RSSSF os dois jogos têm o PTCL na frente)",
+"51 jogo(s) que a RSSSF não tem, pela matriz de resultados da Wikipédia (sem a data)",
+"Karachi Port Trust: -1 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"Wikipédia": [
+235,
+3
+],
+"tabela da Wikipédia": [
+16,
+0
+]
+},
+"fonte_jogos": "RSSSF e Wikipédia",
+"formato": "pontos corridos, 16 clubes, turno e returno"
+},
+{
+"temporada": "2005",
+"difs": [
+"tabela RSSSF x Wikipédia, Habib Bank: 22 7-5-10 24-36 x 22 7-5-10 24-26"
+],
+"obs": [
+"a RSSSF tem 131 dos 132 jogos: falta o segundo PTCL x WAPDA (o primeiro, WAPDA 0-1 PTCL, está na lista); o Afghan Club x Panther Club (\"bt\", \"missing goals of 1 match\") entra só com o vencedor; a tabela da Wikipédia dá 24-26 de gols ao Habib Bank (a RSSSF 24-36)",
+"131 dos 132 jogos na RSSSF"
+],
+"conf": {
+"tabela da Wikipédia": [
+11,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes, turno e returno (jogos incompletos)"
+},
+{
+"temporada": "2006/07",
+"difs": [],
+"obs": [],
+"conf": {
+"tabela da Wikipédia": [
+11,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 11 clubes, turno e returno"
+},
+{
+"temporada": "2007/08",
+"difs": [
+"tabela RSSSF x Wikipédia, Pakistan Railways: 26 5-6-15 23-49 x 26 4-7-15 22-51"
+],
+"obs": [
+"a tabela da Wikipédia dá ao Pakistan Railways 4-7-15, 22-51 (a RSSSF 5-6-15, 23-49, que fecha com os jogos)",
+"correção na página da RSSSF: o fim da nota do Afghan x NBP de 28/1/2008 (\"not played due to heavy snowfall; awarded 0-0\") vem na coluna da direita da linha de baixo, a do WAPDA 2-1 Army: a nota volta para o jogo dela"
+],
+"conf": {
+"tabela da Wikipédia": [
+13,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, turno e returno"
+},
+{
+"temporada": "2008",
+"difs": [],
+"obs": [],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, turno e returno"
+},
+{
+"temporada": "2009",
+"difs": [
+"2009-10-14 Baloch Nushki 0-0 Habib Bank (Wikipédia 0-3)",
+"2009-10-15 K-Electric 0-1 Karachi Port Trust (Wikipédia 1-2)",
+"2009-11-23 PIA 3-0 Pak Elektron (Wikipédia 3-3)",
+"2009-12-07 Baloch Nushki 1-0 Pak Elektron (Wikipédia 0-3)",
+"2009-12-07 Afghan Chaman 2-1 PMC Athletico (Wikipédia 0-3)"
+],
+"obs": [
+"a matriz de resultados da Wikipédia difere da RSSSF em 5 placares; em três deles dá 0-3 (Baloch Nushki x Habib Bank, Baloch Nushki x Pak Elektron, Afghan x PMC Athletico), onde a RSSSF dá o placar de campo (0-0, 1-0 e 2-1); a tabela da RSSSF fecha com os jogos da RSSSF, que ficam"
+],
+"conf": {
+"Wikipédia": [
+157,
+5
+],
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, turno e returno"
+},
+{
+"temporada": "2010",
+"difs": [
+"2010-10-22 Pakistan Army 2-0 Afghan Chaman (Wikipédia 1-0)",
+"2010-12-27 K-Electric 0-1 KRL (Wikipédia 1-0)",
+"2010-12-30 K-Electric 2-1 WAPDA (Wikipédia 0-2)",
+"tabela RSSSF x Wikipédia, Sui Southern Gas: 30 5-5-20 36-72 x 30 5-5-20 20-36"
+],
+"obs": [
+"a matriz da Wikipédia difere da RSSSF em 3 placares e a tabela da Wikipédia dá 20-36 de gols ao Sui Southern Gas (a RSSSF 36-72); a tabela da RSSSF fecha com os jogos da RSSSF, que ficam"
+],
+"conf": {
+"Wikipédia": [
+229,
+3
+],
+"tabela da Wikipédia": [
+15,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes, turno e returno"
+},
+{
+"temporada": "2011",
+"difs": [
+"tabela RSSSF x Wikipédia, KRL: 30 24-5-1 54-9 x 30 24-5-1 56-10",
+"tabela RSSSF x Wikipédia, WAPDA: 30 15-7-8 40-23 x 30 15-7-8 41-25",
+"tabela RSSSF x Wikipédia, PIA: 30 14-7-9 49-33 x 30 14-7-9 50-33",
+"tabela RSSSF x Wikipédia, Habib Bank: 30 10-10-10 34-31 x 30 10-10-10 34-29",
+"tabela RSSSF x Wikipédia, Karachi Port Trust: 30 9-5-16 40-58 x 30 9-5-16 38-58",
+"tabela RSSSF x Wikipédia, Pakistan Police: 30 7-3-20 28-62 x 30 7-3-20 28-63"
+],
+"obs": [
+"a RSSSF só tem a tabela final, sem os jogos",
+"a RSSSF só tem a tabela; a da Wikipédia difere em 6 clubes por 1 ou 2 gols (KRL 56-10 x 54-9, WAPDA 41-25 x 40-23...); fica a da RSSSF"
+],
+"conf": {
+"tabela da Wikipédia": [
+10,
+6
+]
+},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 16 clubes, turno e returno (sem jogos: só a tabela final)"
+},
+{
+"temporada": "2012/13",
+"difs": [
+"tabela RSSSF x Wikipédia, Zarai Taraqiati Bank: 30 6-9-15 22-39 x 30 6-9-15 22-29"
+],
+"obs": [
+"a tabela da Wikipédia dá 22-29 de gols ao Zarai Taraqiati (a RSSSF 22-39, que fecha com os jogos)"
+],
+"conf": {
+"Wikipédia": [
+222,
+0
+],
+"tabela da Wikipédia": [
+15,
+1
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes, turno e returno"
+},
+{
+"temporada": "2013/14",
+"difs": [
+"tabela RSSSF x Wikipédia, KRL: 30 21-6-3 53-9 x 30 20-6-4 52-10",
+"tabela RSSSF x Wikipédia, WAPDA: 30 17-12-1 42-14 x 30 17-12-1 43-14",
+"tabela RSSSF x Wikipédia, Pakistan Air Force: 30 15-8-7 44-26 x 30 14-8-8 41-29",
+"tabela RSSSF x Wikipédia, Pakistan Army: 30 13-10-7 36-23 x 30 13-9-8 35-23",
+"tabela RSSSF x Wikipédia, Muslim FC: 30 12-8-10 34-32 x 30 12-8-10 33-32",
+"tabela RSSSF x Wikipédia, Karachi Port Trust: 30 10-8-12 63-51 x 30 11-7-12 63-50",
+"tabela RSSSF x Wikipédia, Afghan Chaman: 30 9-9-12 37-38 x 30 9-9-12 35-36",
+"tabela RSSSF x Wikipédia, Pakistan Navy: 30 9-8-13 28-36 x 30 9-8-13 28-37",
+"tabela RSSSF x Wikipédia, Pak Afghan Clearing: 30 4-12-14 24-47 x 30 4-12-14 22-45",
+"tabela RSSSF x Wikipédia, Lyallpur FC: 30 5-8-17 24-48 x 30 6-8-16 27-45",
+"tabela RSSSF x Wikipédia, Baloch Nushki: 30 5-5-20 20-60 x 30 5-5-20 21-58"
+],
+"obs": [
+"a tabela da Wikipédia difere da RSSSF em 11 clubes (1 a 3 gols ou um resultado); a da RSSSF fecha com os 240 jogos da RSSSF e fica"
+],
+"conf": {
+"tabela da Wikipédia": [
+5,
+11
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes, turno e returno"
+},
+{
+"temporada": "2014/15",
+"difs": [
+"2014-09-21 Baloch Quetta 0-3 Muslim FC (Wikipédia 2-2)",
+"2014-09-21 PIA 0-2 Karachi Port Trust (Wikipédia 2-0)",
+"2014-09-23 WAPDA 1-1 Pakistan Air Force (Wikipédia 4-0)",
+"2014-09-26 WAPDA 0-0 Pakistan Railways (Wikipédia 0-2)",
+"2014-10-16 WAPDA 0-2 National Bank of Pakistan (Wikipédia 1-2)",
+"2014-10-17 Pakistan Railways 1-1 Karachi Port Trust (Wikipédia 2-0)",
+"2014-10-19 WAPDA 0-0 Karachi Port Trust (Wikipédia 2-0)",
+"2014-10-20 Pakistan Railways 0-0 National Bank of Pakistan (Wikipédia 1-2)",
+"2014-11-15 Muslim FC 0-3 Pakistan Army (Wikipédia 0-1)",
+"2014-11-22 WAPDA 4-0 PIA (Wikipédia 0-1)",
+"2014-12-19 Afghan Chaman 2-2 PIA (Wikipédia 3-0)",
+"2015-01-20 National Bank of Pakistan 0-1 Pakistan Army (Wikipédia 0-3)",
+"tabela RSSSF x Wikipédia, Karachi Port Trust: 22 9-2-11 29-38 x 22 9-2-11 29-28",
+"tabela RSSSF x Wikipédia, Pakistan Railways: 22 1-7-14 13-45 x 22 1-7-14 13-25"
+],
+"obs": [
+"a matriz de resultados da Wikipédia difere da RSSSF em 12 placares e a tabela da Wikipédia dá 29-28 ao KPT e 13-25 ao Pakistan Railways (a RSSSF 29-38 e 13-45); a tabela da RSSSF fecha com os 132 jogos da RSSSF, que ficam"
+],
+"conf": {
+"Wikipédia": [
+120,
+12
+],
+"tabela da Wikipédia": [
+10,
+2
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes, turno e returno"
+},
+{
+"temporada": "2018/19",
+"difs": [
+"2018-09-28 Sui Southern Gas 0-0 Civil Aviation Authority (Wikipédia 1-1)",
+"2018-11-16 KRL 3-0 Pakistan Navy (Wikipédia 0-1)",
+"2018-11-16 National Bank of Pakistan 1-0 Afghan Chaman (Wikipédia 0-1)",
+"2018-11-16 Pakistan Army 5-0 Baloch Nushki (Wikipédia 1-0)",
+"2018-12-25 Baloch Nushki 0-4 Sui Northern Gas (Wikipédia 0-0)",
+"2019-01-06 Baloch Nushki 0-3 WAPDA (Wikipédia 0-2)"
+],
+"obs": [
+"a liga foi organizada pela PFF de Faisal Saleh Hayat, numa época de duas federações rivais; a RSSSF e a Wikipédia dão o título ao KRL (51 pontos, saldo +28; o PAF também fez 51, com +27), e a FIFA e a AFC teriam deixado de reconhecê-la; fica oficial (decisão do Guilherme de 23/12/2026)",
+"o Ashraf Sugar Mills desistiu depois de 10 jogos e todos os resultados dele foram anulados (RSSSF: \"withdrew; all results annulled\"): fica fora da tabela e dos jogos; o PIA desistiu antes do começo (os jogos dele, \"n/p\", não entram); título no saldo de gols (KRL 51 pontos e +28, PAF 51 e +27)",
+"a matriz de resultados da Wikipédia difere da RSSSF em 6 placares: em três pares (KRL x Navy, NBP x Afghan e Army x Baloch Nushki, em 16/11/2018 e em 1 e 2/1/2019) a RSSSF e o ogol dão os dois jogos com o mesmo mandante, e a matriz põe um deles no outro mando; nos outros três a matriz erra (a tabela da RSSSF e o ogol fecham com a RSSSF)",
+"jogos pela RSSSF; o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+176,
+6
+],
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, turno e returno"
+},
+{
+"temporada": "2021/22",
+"difs": [],
+"obs": [
+"o KESC (K-Electric), o NBP e o Afghan FC desistiram antes do começo; a liga parou em novembro de 2021 e foi anulada; o Pakistan Army x Pakistan Navy de 30/8 (o \"abd\" da RSSSF) foi abandonado com 1 a 1 por falta de luz e não entra (a tabela do abandono não o conta)",
+"jogos pela RSSSF; o ogol confere os placares",
+"sem campeão: a liga foi abandonada em novembro de 2021 e anulada (RSSSF: \"abandoned\"; \"league apparently abandoned\"); a classificação é a tabela no momento do abandono"
+],
+"conf": {
+"ogol": [
+71,
+0
+],
+"tabela da Wikipédia": [
+12,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (abandonada)"
+}
+]
