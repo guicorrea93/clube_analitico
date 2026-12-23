@@ -1,0 +1,365 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1992,1,Alga Bishkek,22,18,2,2,70,16,38,,campeao,RSSSF (com o campeão da lista em cima),
+1992,2,Orto-Nur Sokuluk,22,13,6,3,63,17,32,,,RSSSF (com o campeão da lista em cima),
+1992,3,Alay Osh,22,12,3,7,55,24,27,,,RSSSF (com o campeão da lista em cima),
+1992,4,Rotor Bishkek,22,11,4,7,34,31,26,,,RSSSF (com o campeão da lista em cima),
+1992,5,Shakhtyor Kyzyl-Kiya,22,10,4,8,40,36,24,,,RSSSF (com o campeão da lista em cima),
+1992,6,SKA-Alay Osh,22,10,4,8,28,35,24,,,RSSSF (com o campeão da lista em cima),
+1992,7,Ak-Maral Tokmak,22,9,6,7,39,23,24,,,RSSSF (com o campeão da lista em cima),
+1992,8,Instrumentalshchik Bishkek,22,8,6,8,31,33,22,,,RSSSF (com o campeão da lista em cima),
+1992,9,Namys-APK Talas,22,6,4,12,38,46,16,,,RSSSF (com o campeão da lista em cima),
+1992,10,Kyrgyzaltyn,22,5,3,14,21,48,13,,,RSSSF (com o campeão da lista em cima),
+1992,11,FC Jalal-Abad,22,4,2,16,26,70,10,,,RSSSF (com o campeão da lista em cima),
+1992,12,Ala-Too Naryn,22,2,4,16,12,78,8,,,RSSSF (com o campeão da lista em cima),
+1993,1,Alga-RIIF Bishkek,32,29,3,0,129,14,61,,campeao,RSSSF (com o campeão da lista em cima),
+1993,2,Ak-Maral Tokmak,32,26,3,3,93,17,55,,,RSSSF (com o campeão da lista em cima),
+1993,3,Alay Osh,32,25,3,4,110,49,53,,,RSSSF (com o campeão da lista em cima),
+1993,4,Orto-Nur Sokuluk,32,18,7,7,67,39,43,,,RSSSF (com o campeão da lista em cima),
+1993,5,Alga Bishkek,32,17,7,8,56,37,41,,,RSSSF (com o campeão da lista em cima),
+1993,6,Kyrgyzaltyn,32,17,4,11,61,57,38,,,RSSSF (com o campeão da lista em cima),
+1993,7,Shakhtyor Kyzyl-Kiya,32,15,6,11,61,45,36,,,RSSSF (com o campeão da lista em cima),
+1993,8,Rotor Bishkek,32,13,7,12,54,59,33,,,RSSSF (com o campeão da lista em cima),
+1993,9,Issyk-Kul Karakol,32,11,5,16,56,66,27,,,RSSSF (com o campeão da lista em cima),
+1993,10,Dinamo-Manas-SKIF Bishkek,32,11,4,17,46,57,26,,,RSSSF (com o campeão da lista em cima),
+1993,11,Instrumentalshchik Bishkek,32,11,0,21,46,70,22,,,RSSSF (com o campeão da lista em cima),
+1993,12,SKA-Alay Osh,32,9,3,20,40,80,21,,,RSSSF (com o campeão da lista em cima),
+1993,13,FC Jalal-Abad,32,8,3,21,37,85,19,,,RSSSF (com o campeão da lista em cima),
+1993,14,Kant-Oil Kant,32,7,5,20,39,72,19,,,RSSSF (com o campeão da lista em cima),
+1993,15,Shakhtyor Tash-Kumyr,32,7,5,20,45,101,19,,,RSSSF (com o campeão da lista em cima),
+1993,16,Maksat Belovodskoye,32,6,7,19,32,66,19,,,RSSSF (com o campeão da lista em cima),
+1993,17,Uchkun Kara-Suu,32,4,4,24,37,95,12,,,RSSSF (com o campeão da lista em cima),
+1994,1,Kant-Oil Kant,26,22,3,1,91,16,47,,campeao,RSSSF (com o campeão da lista em cima),
+1994,2,Shakhtyor Kyzyl-Kiya,26,19,6,1,83,16,44,,,RSSSF (com o campeão da lista em cima),
+1994,3,Ak-Maral Tokmak,26,20,3,3,60,12,43,,,RSSSF (com o campeão da lista em cima),
+1994,4,Alga Bishkek,26,19,2,5,72,21,40,,,RSSSF (com o campeão da lista em cima),
+1994,5,Dinamo-Manas-SKIF Bishkek,26,16,3,7,50,19,35,,,RSSSF (com o campeão da lista em cima),
+1994,6,Alay Osh,26,12,7,7,49,28,31,,,RSSSF (com o campeão da lista em cima),
+1994,7,SKA-Alay Osh,26,10,4,12,36,43,24,,,RSSSF (com o campeão da lista em cima),
+1994,8,Kyrgyzaltyn,26,9,4,13,37,40,22,,,RSSSF (com o campeão da lista em cima),
+1994,9,Rotor Bishkek,26,7,6,13,29,41,20,,,RSSSF (com o campeão da lista em cima),
+1994,10,Zhashtyk-Ak-Altyn Kara-Suu,26,9,1,16,38,69,19,,,RSSSF (com o campeão da lista em cima),
+1994,11,Neftchi Kochkor-Ata,26,3,5,18,23,84,11,,,RSSSF (com o campeão da lista em cima),
+1994,12,Uchkun Kara-Suu,26,3,4,19,10,59,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+1994,13,Shakhtyor Tash-Kumyr,26,3,3,20,19,94,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+1994,14,FC Jalal-Abad,26,2,3,21,15,76,7,,,RSSSF (com o campeão da lista em cima),
+1995,1,Kant-Oil Kant,28,21,6,1,77,16,69,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,2,RUOR-Guardia Bishkek,28,15,6,7,42,18,51,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,3,Shakhtyor Kyzyl-Kiya,28,16,8,4,56,25,56,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,4,Dinamo Bishkek,28,7,5,16,29,61,26,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,5,Alga Bishkek,28,12,9,7,51,35,45,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,6,Alay Osh,28,13,8,7,47,32,47,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,7,SKA-Alay Osh,28,10,5,13,28,45,35,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,8,Dinamo-Manas-SKIF Bishkek,28,7,6,15,19,37,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
+1995,9,Dinamo-UVD Osh,14,8,3,3,31,14,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
+1995,10,Zhashtyk-Ak-Altyn Kara-Suu,14,7,1,6,21,19,22,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
+1995,11,Ak-Maral Tokmak,14,3,7,4,17,18,16,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona a"
+1995,12,Neftchi Kochkor-Ata,14,4,3,7,12,23,15,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
+1995,13,Rotor Bishkek,14,4,1,9,15,27,13,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona a"
+1995,14,FC Jalal-Abad,14,3,1,10,17,39,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
+1995,15,Kyrgyzaltyn,14,2,3,9,13,38,9,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona a"
+1995,16,Khimik Suzak,14,0,0,14,5,33,0,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
+1996,1,Metallurg Kadamjay,22,18,2,2,60,15,56,,campeao,RSSSF (com o campeão da lista em cima),
+1996,2,RUOR-Guardia Bishkek,22,18,2,2,55,12,56,,,RSSSF (com o campeão da lista em cima),
+1996,3,Dinamo-UVD Osh,22,14,3,5,47,18,45,,,RSSSF (com o campeão da lista em cima),
+1996,4,Dinamo Bishkek,22,13,5,4,39,15,44,,,RSSSF (com o campeão da lista em cima),
+1996,5,SKA-Alay Osh,22,10,3,9,35,27,33,,,RSSSF (com o campeão da lista em cima),
+1996,6,Rotor Bishkek,22,9,3,10,31,34,30,,,RSSSF (com o campeão da lista em cima),
+1996,7,Alga Bishkek,22,7,3,12,34,42,24,,,RSSSF (com o campeão da lista em cima),
+1996,8,FC Jalal-Abad,22,6,3,13,19,47,21,,,RSSSF (com o campeão da lista em cima),
+1996,9,Kyrgyzaltyn,22,6,3,13,29,47,21,,,RSSSF (com o campeão da lista em cima),
+1996,10,Neftchi Kochkor-Ata,22,6,3,13,22,40,21,,,RSSSF (com o campeão da lista em cima),
+1996,11,Dinamo-Manas-SKIF Bishkek,22,5,3,14,17,40,18,,,RSSSF (com o campeão da lista em cima),
+1996,12,Shakhtyor Kyzyl-Kiya,22,3,1,18,21,72,10,,,RSSSF (com o campeão da lista em cima),
+1997,1,Dinamo Bishkek,18,15,1,2,52,10,46,,campeao,RSSSF (com o campeão da lista em cima),
+1997,2,Alga Bishkek,18,13,2,3,44,15,41,,,RSSSF (com o campeão da lista em cima),
+1997,3,RUOR-Guardia Bishkek,18,13,1,4,38,15,40,,,RSSSF (com o campeão da lista em cima),
+1997,4,Kyrgyzaltyn,18,10,3,5,43,30,33,,,RSSSF (com o campeão da lista em cima),
+1997,5,Dinamo-UVD Osh,18,8,4,6,29,19,28,,,RSSSF (com o campeão da lista em cima),
+1997,6,Shakhtyor Kyzyl-Kiya,18,7,4,7,28,25,25,,,RSSSF (com o campeão da lista em cima),
+1997,7,SKA-Alay Osh,18,4,4,10,22,30,16,,,RSSSF (com o campeão da lista em cima),
+1997,8,Zhashtyk Osh,18,3,3,12,17,41,12,,,RSSSF (com o campeão da lista em cima),
+1997,9,Neftchi Kochkor-Ata,18,2,4,12,13,57,10,,,RSSSF (com o campeão da lista em cima),
+1997,10,FC Jalal-Abad,18,1,2,15,8,52,5,,,RSSSF (com o campeão da lista em cima),
+1998,1,Dinamo Bishkek,28,21,5,2,69,20,68,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,2,Alga Bishkek,28,20,7,1,77,13,67,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,3,RUOR-Guardia Bishkek,28,19,3,6,59,20,60,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,4,Dinamo-UVD Osh,36,20,7,9,82,43,67,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,5,Polyot Bishkek,28,11,7,10,35,34,40,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,6,Dinamo Ala-Buka,36,17,5,14,65,55,56,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,7,Shakhtyor Kyzyl-Kiya,36,20,4,12,79,34,64,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,8,FC Jalal-Abad,36,15,5,16,59,66,50,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+1998,9,Zhashtyk-Ak-Altyn Kara-Suu,22,13,3,6,61,35,42,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,10,Kyrgyzaltyn,14,6,0,8,20,36,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,11,Energetik Kara-Kul,22,9,6,7,32,35,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,12,Dinamo Alamedin,14,4,2,8,19,24,14,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,13,FC Nookat,22,8,5,9,30,39,29,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,14,Orto-Nur Sokuluk,14,1,1,12,8,41,4,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,15,SKA-Alay Osh,22,6,3,13,34,61,21,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,16,Dinamo Kant,14,0,2,12,3,39,2,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,17,Aldiyer Kurshab,22,6,3,13,33,45,21,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,18,Svetotekhnika Mailuu-Suu,22,4,3,15,30,69,15,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,19,Bazar-Korgon-Babur,22,4,1,17,21,65,13,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,20,Neftchi Kochkor-Ata,22,3,3,16,26,68,12,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1999,1,Dinamo Bishkek,22,17,3,2,60,12,54,,campeao,RSSSF (com o campeão da lista em cima),
+1999,2,Alga Bishkek,22,14,6,2,60,14,48,,,RSSSF (com o campeão da lista em cima),
+1999,3,Zhashtyk-Ak-Altyn Kara-Suu,22,15,2,5,48,18,47,,,RSSSF (com o campeão da lista em cima),
+1999,4,Polyot Bishkek,22,14,5,3,50,18,47,,,RSSSF (com o campeão da lista em cima),
+1999,5,Dordoi Bishkek,22,11,0,11,37,40,33,,,RSSSF (com o campeão da lista em cima),
+1999,6,RUOR-Guardia Bishkek,22,9,4,9,34,28,31,,,RSSSF (com o campeão da lista em cima),
+1999,7,Kyrgyzaltyn,22,9,3,10,31,42,30,,,RSSSF (com o campeão da lista em cima),
+1999,8,Dinamo-UVD Osh,22,8,6,8,40,48,30,,,RSSSF (com o campeão da lista em cima),
+1999,9,Shakhtyor Kyzyl-Kiya,22,9,2,11,34,29,29,,,RSSSF (com o campeão da lista em cima),
+1999,10,Energetik Kara-Kul,22,3,1,18,12,61,10,,,RSSSF (com o campeão da lista em cima),
+1999,11,Dinamo Ala-Buka,22,2,3,17,15,58,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+1999,12,FC Jalal-Abad,22,2,3,17,9,62,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000,1,Alga Bishkek,22,21,1,0,98,8,64,,campeao,RSSSF (com o campeão da lista em cima),
+2000,2,Dinamo Bishkek,22,16,4,2,65,16,52,,,RSSSF (com o campeão da lista em cima),
+2000,3,Polyot Bishkek,22,16,0,6,53,23,48,,,RSSSF (com o campeão da lista em cima),
+2000,4,Zhashtyk-Ak-Altyn Kara-Suu,22,13,6,3,47,19,45,,,RSSSF (com o campeão da lista em cima),
+2000,5,Dinamo-UVD Osh,22,11,6,5,44,24,39,,,RSSSF (com o campeão da lista em cima),
+2000,6,Dordoi Bishkek,22,11,4,7,44,29,37,,,RSSSF (com o campeão da lista em cima),
+2000,7,Dinamo-Manas-SKIF Bishkek,22,7,2,13,34,54,23,,,RSSSF (com o campeão da lista em cima),
+2000,8,Kyrgyzaltyn,22,7,1,14,34,58,22,,,RSSSF (com o campeão da lista em cima),
+2000,9,FC Jalal-Abad,22,6,2,14,21,45,20,,,RSSSF (com o campeão da lista em cima),
+2000,10,Shakhtyor Kyzyl-Kiya,22,5,1,16,24,52,16,,,RSSSF (com o campeão da lista em cima),
+2000,11,FC Talas,22,3,2,17,20,92,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000,12,Issyk-Kul Karakol,22,1,1,20,25,89,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+2001,1,Alga Bishkek,28,20,6,2,73,15,66,,campeao,RSSSF (com o campeão da lista em cima),
+2001,2,Zhashtyk-Ak-Altyn Kara-Suu,28,17,6,5,82,41,57,,,RSSSF (com o campeão da lista em cima),
+2001,3,Dordoi Bishkek,28,16,5,7,63,35,53,,,RSSSF (com o campeão da lista em cima),
+2001,4,Kyrgyzaltyn,28,12,8,8,39,32,44,,,RSSSF (com o campeão da lista em cima),
+2001,5,Dinamo-UVD Osh,28,10,5,13,48,59,35,,,RSSSF (com o campeão da lista em cima),
+2001,6,Dinamo Bishkek,28,9,6,13,39,51,33,,,RSSSF (com o campeão da lista em cima),
+2001,7,Ekolog Bishkek,28,5,5,18,38,62,20,,,RSSSF (com o campeão da lista em cima),
+2001,8,FC Jalal-Abad,28,1,3,24,16,103,6,,,RSSSF (com o campeão da lista em cima),
+2002,1,Alga Bishkek,18,15,3,0,47,11,48,,campeao,RSSSF (com o campeão da lista em cima),
+2002,2,Zhashtyk-Ak-Altyn Kara-Suu,18,14,1,3,46,17,43,,,RSSSF (com o campeão da lista em cima),
+2002,3,Dordoi Bishkek,18,12,3,3,43,13,39,,,RSSSF (com o campeão da lista em cima),
+2002,4,Dinamo-UVD Osh,18,10,2,6,33,18,32,,,RSSSF (com o campeão da lista em cima),
+2002,5,Dinamo Bishkek,18,8,4,6,24,18,28,,,RSSSF (com o campeão da lista em cima),
+2002,6,FC Jalal-Abad,18,5,4,9,27,35,19,,,RSSSF (com o campeão da lista em cima),
+2002,7,RUOR-Guardia Bishkek,18,4,3,11,16,33,15,,,RSSSF (com o campeão da lista em cima),
+2002,8,Shakhtyor Kyzyl-Kiya,18,3,5,10,25,40,14,,,RSSSF (com o campeão da lista em cima),
+2002,9,Ak-Bula Aravan,18,3,2,13,23,48,11,,,RSSSF (com o campeão da lista em cima),
+2002,10,FC Uzgen,18,1,3,14,10,61,6,,,RSSSF (com o campeão da lista em cima),
+2003,1,Zhashtyk-Ak-Altyn Kara-Suu,26,22,3,1,110,14,69,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,2,Alga Bishkek,34,28,2,4,126,19,86,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,3,Dordoi Bishkek,34,27,3,4,120,18,84,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,4,Shoro Bishkek,34,17,4,13,67,47,55,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,5,RUOR-Guardia Bishkek,34,16,4,14,58,59,52,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,6,Dinamo-UVD Osh,26,12,5,9,65,42,41,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,7,Alay Osh,26,11,0,15,37,67,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,8,Ak-Bula Aravan,26,5,3,18,28,85,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,9,Issyk-Kul Karakol,20,10,2,8,39,40,32,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,10,Neftchi Kochkor-Ata,12,3,1,8,13,41,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+2003,11,Kyrgyzaltyn,20,8,4,8,33,51,28,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,12,Kelechek Osh,12,2,2,8,18,37,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+2003,13,Abdysh-Ata Kant,20,8,3,9,41,46,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,14,FC Uzgen,12,1,0,11,15,50,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+2003,15,Orto-Nur Sokuluk,20,5,3,12,27,53,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,16,Olimpia-85 Bishkek,20,5,1,14,24,61,16,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,17,Dinamo Bishkek,20,4,3,13,21,50,15,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,18,FC Talas,20,2,1,17,17,79,7,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2004,1,Dordoi Bishkek,36,32,2,2,126,17,98,,campeao,RSSSF (com o campeão da lista em cima),
+2004,2,Alga Bishkek,36,30,3,3,107,20,93,,,RSSSF (com o campeão da lista em cima),
+2004,3,Zhashtyk-Ak-Altyn Kara-Suu,36,25,2,9,84,38,77,,,RSSSF (com o campeão da lista em cima),
+2004,4,RUOR-Guardia Bishkek,36,20,3,13,66,55,63,,,RSSSF (com o campeão da lista em cima),
+2004,5,Abdysh-Ata Kant,36,14,4,18,63,75,46,,,RSSSF (com o campeão da lista em cima),
+2004,6,Alay Osh,36,13,3,20,48,60,42,,,RSSSF (com o campeão da lista em cima),
+2004,7,Kyrgyzaltyn,36,10,3,23,44,85,33,,,RSSSF (com o campeão da lista em cima),
+2004,8,Neftchi Kochkor-Ata,36,9,2,25,30,87,29,,,RSSSF (com o campeão da lista em cima),
+2004,9,Shoro Bishkek,36,7,2,27,26,88,23,,,RSSSF (com o campeão da lista em cima),
+2004,10,Kyrgyzstan U-21,36,6,2,28,25,100,20,,,RSSSF (com o campeão da lista em cima),
+2005,1,Dordoi Bishkek,24,19,3,2,67,12,60,,campeao,RSSSF (com o campeão da lista em cima),
+2005,2,Alga Bishkek,24,19,3,2,55,12,60,,,RSSSF (com o campeão da lista em cima),
+2005,3,Zhashtyk-Ak-Altyn Kara-Suu,24,12,2,10,47,39,38,,,RSSSF (com o campeão da lista em cima),
+2005,4,Abdysh-Ata Kant,24,9,4,11,40,49,31,,,RSSSF (com o campeão da lista em cima),
+2005,5,Alay Osh,24,7,4,13,37,56,25,,,RSSSF (com o campeão da lista em cima),
+2005,6,RUOR-Guardia Bishkek,14,5,1,8,18,37,16,,,RSSSF (com o campeão da lista em cima),
+2005,7,Kyrgyzstan U-21,24,4,3,17,28,53,15,,,RSSSF (com o campeão da lista em cima),
+2005,8,Al Fagir Aravan,14,1,0,13,4,38,3,,,RSSSF (com o campeão da lista em cima),
+2006,1,Dordoi Bishkek,26,20,5,1,71,12,65,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,2,Abdysh-Ata Kant,26,14,9,3,61,25,51,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,3,Zhashtyk-Ak-Altyn Kara-Suu,20,13,4,3,61,21,43,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,4,Muras-Sport,26,9,2,15,36,60,29,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,5,Alay Osh,20,7,4,9,45,24,25,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,6,Sher Bishkek,26,7,4,15,31,48,25,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,7,Shakhtyor Kyzyl-Kiya,10,6,0,4,32,23,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
+2006,8,Ak-Bura Osh,10,3,1,6,11,26,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
+2006,9,Dinamo Aravan,10,3,1,6,11,36,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
+2006,10,Kyrgyzstan U-17,16,1,0,15,13,63,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo a"
+2006,11,FC Uzgen,10,2,0,8,14,48,6,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
+2007,1,Dordoi Bishkek,32,24,4,4,73,19,76,,campeao,RSSSF (com o campeão da lista em cima),
+2007,2,Abdysh-Ata Kant,32,20,7,5,65,23,67,,,RSSSF (com o campeão da lista em cima),
+2007,3,Zhashtyk-Ak-Altyn Kara-Suu,32,16,7,9,58,39,55,,,RSSSF (com o campeão da lista em cima),
+2007,4,Lokomotiv Jalal-Abad,32,16,5,11,36,38,53,,,RSSSF (com o campeão da lista em cima),
+2007,5,Alay Osh,32,16,3,13,48,32,51,,,RSSSF (com o campeão da lista em cima),
+2007,6,Neftchi Kochkor-Ata,32,12,6,14,36,30,42,,,RSSSF (com o campeão da lista em cima),
+2007,7,Sher Bishkek,32,11,6,15,53,48,39,,,RSSSF (com o campeão da lista em cima),
+2007,8,Abdysh-Ata-99,32,5,3,24,33,95,18,,,RSSSF (com o campeão da lista em cima),
+2007,9,Kant-77,32,2,3,27,11,89,9,,,RSSSF (com o campeão da lista em cima),
+2008,1,Dordoi Bishkek,16,12,3,1,34,5,39,,campeao,RSSSF (com o campeão da lista em cima),
+2008,2,Abdysh-Ata Kant,16,12,3,1,48,5,39,,,RSSSF (com o campeão da lista em cima),
+2008,3,Alay Osh,16,9,2,5,22,16,29,,,RSSSF (com o campeão da lista em cima),
+2008,4,Neftchi Kochkor-Ata,16,9,1,6,32,22,28,,,RSSSF (com o campeão da lista em cima),
+2008,5,Sher Bishkek,16,7,2,7,29,24,23,,,RSSSF (com o campeão da lista em cima),
+2008,6,Zhashtyk-Ak-Altyn Kara-Suu,16,5,5,6,18,20,20,,,RSSSF (com o campeão da lista em cima),
+2008,7,Kant-77,16,4,5,7,20,28,17,,,RSSSF (com o campeão da lista em cima),
+2008,8,Dordoi-Plaza,16,2,1,13,12,46,7,,,RSSSF (com o campeão da lista em cima),
+2008,9,Abdysh-Ata-99,16,1,0,15,10,59,3,,,RSSSF (com o campeão da lista em cima),
+2009,1,Dordoi Bishkek,22,16,5,1,62,12,53,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
+2009,2,Abdysh-Ata Kant,22,13,6,3,52,11,45,,,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
+2009,3,Alay Osh,22,11,5,6,40,27,38,,,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
+2009,4,Zhashtyk-Ak-Altyn Kara-Suu,22,9,6,7,32,24,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
+2009,5,Kant-77,16,6,4,6,24,17,22,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
+2009,6,Sher Bishkek,16,6,4,6,21,20,22,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
+2009,7,FC Jalal-Abad,16,3,0,13,15,40,9,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
+2009,8,Dordoi-Plaza,16,2,2,12,13,59,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
+2009,9,Ata-Spor,16,1,2,13,12,61,5,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
+2010,1,Neftchi Kochkor-Ata,20,12,7,1,36,14,43,,campeao,RSSSF (com o campeão da lista em cima),
+2010,2,Dordoi Bishkek,20,13,3,4,49,18,42,,,RSSSF (com o campeão da lista em cima),
+2010,3,Abdysh-Ata Kant,20,11,6,3,63,21,39,,,RSSSF (com o campeão da lista em cima),
+2010,4,Alga Bishkek,20,6,4,10,26,33,22,,,RSSSF (com o campeão da lista em cima),
+2010,5,Sher Bishkek,20,4,3,13,19,58,15,,,RSSSF (com o campeão da lista em cima),
+2010,6,Kyrgyzaltyn,20,1,3,16,8,57,6,,,RSSSF (com o campeão da lista em cima),
+2011,1,Dordoi Bishkek,18,13,3,2,48,12,42,,campeao,RSSSF (com o campeão da lista em cima),
+2011,2,Neftchi Kochkor-Ata,18,10,5,3,26,14,35,,,RSSSF (com o campeão da lista em cima),
+2011,3,Abdysh-Ata Kant,18,8,4,6,31,24,28,,,RSSSF (com o campeão da lista em cima),
+2011,4,Alga Bishkek,18,5,5,8,23,36,20,,,RSSSF (com o campeão da lista em cima),
+2011,5,Alay Osh,18,3,3,12,19,36,12,,,RSSSF (com o campeão da lista em cima),
+2011,6,Issyk-Kul Karakol,10,1,0,9,8,33,3,,,RSSSF (com o campeão da lista em cima),
+2012,1,Dordoi Bishkek,28,24,2,2,89,17,74,,campeao,RSSSF (com o campeão da lista em cima),
+2012,2,Alga Bishkek,28,18,4,6,61,26,58,,,RSSSF (com o campeão da lista em cima),
+2012,3,Alay Osh,28,14,7,7,45,27,49,,,RSSSF (com o campeão da lista em cima),
+2012,4,Dinamo Bishkek,28,14,6,8,51,35,48,,,RSSSF (com o campeão da lista em cima),
+2012,5,Abdysh-Ata Kant,28,13,8,7,51,21,47,,,RSSSF (com o campeão da lista em cima),
+2012,6,Ala-Too Naryn,28,9,3,16,39,50,30,,,RSSSF (com o campeão da lista em cima),
+2012,7,Kyrgyzaltyn,28,2,1,25,14,94,7,,,RSSSF (com o campeão da lista em cima),
+2012,8,FC-95,28,2,1,25,13,93,7,,,RSSSF (com o campeão da lista em cima),
+2013,1,Alay Osh,20,13,4,3,38,19,43,,campeao,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2013,2,Dordoi Bishkek,20,12,4,4,53,16,40,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2013,3,Abdysh-Ata Kant,20,9,6,5,50,20,33,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2013,4,Alga Bishkek,20,8,7,5,36,14,31,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2013,5,Ala-Too Naryn,20,11,3,6,41,23,36,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2013,6,Neftchi Kochkor-Ata,20,9,3,8,29,24,30,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2013,7,FC-95,20,3,1,16,14,45,10,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2013,8,KG United,20,1,0,19,7,107,3,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2014,1,Dordoi Bishkek,20,15,3,2,67,8,48,,campeao,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2014,2,Abdysh-Ata Kant,20,13,4,3,49,17,43,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2014,3,Alga Bishkek,20,10,5,5,35,22,35,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2014,4,Alay Osh,20,10,2,8,44,23,32,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do título"
+2014,5,Aldiyer Kurshab,20,7,3,10,26,57,24,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2014,6,Ala-Too Naryn,20,7,2,11,29,34,23,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2014,7,Neftchi Kochkor-Ata,20,6,2,12,11,39,20,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2014,8,KG United,20,0,3,17,10,71,3,,,"RSSSF (a tabela final do grupo, que soma as duas fases; a ordem pela fase alcançada)","segunda fase, grupo do rebaixamento"
+2015,1,Alay Osh,20,16,2,2,48,18,50,,campeao,RSSSF (com o campeão da lista em cima),
+2015,2,Dordoi Bishkek,20,13,3,4,60,22,42,,,RSSSF (com o campeão da lista em cima),
+2015,3,Abdysh-Ata Kant,20,9,5,6,24,14,32,,,RSSSF (com o campeão da lista em cima),
+2015,4,Alga Bishkek,20,8,6,6,32,18,30,,,RSSSF (com o campeão da lista em cima),
+2015,5,Ala-Too Naryn,20,4,1,15,17,42,13,,,RSSSF (com o campeão da lista em cima),
+2015,6,KG United,20,1,1,18,15,82,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016,1,Alay Osh,18,14,3,1,59,10,45,,campeao,RSSSF (com o campeão da lista em cima),
+2016,2,Dordoi Bishkek,18,13,4,1,52,18,43,,,RSSSF (com o campeão da lista em cima),
+2016,3,Alga Bishkek,18,12,3,3,37,20,39,,,RSSSF (com o campeão da lista em cima),
+2016,4,Abdysh-Ata Kant,18,6,4,8,28,23,22,,,RSSSF (com o campeão da lista em cima),
+2016,5,Kyrgyzaltyn,18,4,2,12,30,59,14,,,RSSSF (com o campeão da lista em cima),
+2016,6,Ala-Too Naryn,18,3,1,14,15,39,10,,,RSSSF (com o campeão da lista em cima),
+2016,7,Aldiyer Kurshab,18,2,1,15,20,72,7,,,RSSSF (com o campeão da lista em cima),
+2017,1,Alay Osh,20,13,2,5,51,25,41,,campeao,RSSSF (com o campeão da lista em cima),
+2017,2,Abdysh-Ata Kant,20,12,2,6,35,19,38,,,RSSSF (com o campeão da lista em cima),
+2017,3,Dordoi Bishkek,20,10,5,5,34,18,35,,,RSSSF (com o campeão da lista em cima),
+2017,4,Neftchi Kochkor-Ata,20,6,5,9,18,26,23,,,RSSSF (com o campeão da lista em cima),
+2017,5,Alga Bishkek,20,5,6,9,19,32,21,,,RSSSF (com o campeão da lista em cima),
+2017,6,Kyrgyzaltyn,20,3,2,15,20,57,11,,,RSSSF (com o campeão da lista em cima),
+2018,1,Dordoi Bishkek,28,21,5,2,94,31,68,,campeao,RSSSF (com o campeão da lista em cima),
+2018,2,Alay Osh,28,18,6,4,79,35,60,,,RSSSF (com o campeão da lista em cima),
+2018,3,Abdysh-Ata Kant,28,16,7,5,53,29,55,,,RSSSF (com o campeão da lista em cima),
+2018,4,Neftchi Kochkor-Ata,28,14,5,9,47,40,47,,,RSSSF (com o campeão da lista em cima),
+2018,5,Alga Bishkek,28,13,7,8,51,35,46,,,RSSSF (com o campeão da lista em cima),
+2018,6,Ilbirs,28,5,3,20,34,73,18,,,RSSSF (com o campeão da lista em cima),
+2018,7,Kyrgyzaltyn,28,4,1,23,38,91,13,,,RSSSF (com o campeão da lista em cima),
+2018,8,Kaganat,28,4,0,24,30,92,12,,,RSSSF (com o campeão da lista em cima),
+2019,1,Dordoi Bishkek,28,21,3,4,76,21,66,,campeao,RSSSF (com o campeão da lista em cima),
+2019,2,Alay Osh,28,20,2,6,66,35,62,,,RSSSF (com o campeão da lista em cima),
+2019,3,Alga Bishkek,28,14,5,9,47,35,47,,,RSSSF (com o campeão da lista em cima),
+2019,4,Neftchi Kochkor-Ata,28,14,4,10,43,31,46,,,RSSSF (com o campeão da lista em cima),
+2019,5,Abdysh-Ata Kant,28,11,2,15,41,59,35,,,RSSSF (com o campeão da lista em cima),
+2019,6,Ilbirs,28,10,5,13,49,46,35,,,RSSSF (com o campeão da lista em cima),
+2019,7,Kyrgyzaltyn,28,5,4,19,24,66,19,,,RSSSF (com o campeão da lista em cima),
+2019,8,Kaganat,28,2,5,21,22,75,11,,,RSSSF (com o campeão da lista em cima),
+2020,1,Dordoi Bishkek,14,11,2,1,38,9,35,,campeao,RSSSF (com o campeão da lista em cima),
+2020,2,Alga Bishkek,14,9,2,3,15,12,29,,,RSSSF (com o campeão da lista em cima),
+2020,3,Neftchi Kochkor-Ata,14,8,2,4,22,14,26,,,RSSSF (com o campeão da lista em cima),
+2020,4,Abdysh-Ata Kant,14,6,6,2,20,12,24,,,RSSSF (com o campeão da lista em cima),
+2020,5,Alay Osh,14,7,2,5,16,12,23,,,RSSSF (com o campeão da lista em cima),
+2020,6,Kaganat,14,4,3,7,17,24,15,,,RSSSF (com o campeão da lista em cima),
+2020,7,Kyrgyzaltyn,14,0,3,11,8,30,3,,,RSSSF (com o campeão da lista em cima),
+2020,8,Ilbirs,14,0,2,12,6,29,2,,,RSSSF (com o campeão da lista em cima),
+2021,1,Dordoi Bishkek,28,19,5,4,57,27,62,,campeao,RSSSF (com o campeão da lista em cima),
+2021,2,Abdysh-Ata Kant,28,16,9,3,65,33,57,,,RSSSF (com o campeão da lista em cima),
+2021,3,Alga Bishkek,28,17,4,7,39,25,55,,,RSSSF (com o campeão da lista em cima),
+2021,4,Alay Osh,28,13,8,7,47,37,47,,,RSSSF (com o campeão da lista em cima),
+2021,5,Kaganat,28,10,7,11,41,40,37,,,RSSSF (com o campeão da lista em cima),
+2021,6,Neftchi Kochkor-Ata,28,9,4,15,37,44,31,,,RSSSF (com o campeão da lista em cima),
+2021,7,Ilbirs,28,5,2,21,24,54,17,,,RSSSF (com o campeão da lista em cima),
+2021,8,Kyrgyzaltyn,28,1,5,22,19,69,8,,,RSSSF (com o campeão da lista em cima),
+2022,1,Abdysh-Ata Kant,27,18,6,3,62,16,60,,campeao,RSSSF (com o campeão da lista em cima),
+2022,2,Alay Osh,27,14,9,4,39,21,51,,,RSSSF (com o campeão da lista em cima),
+2022,3,Alga Bishkek,27,13,6,8,45,39,45,,,RSSSF (com o campeão da lista em cima),
+2022,4,Dordoi Bishkek,27,12,8,7,45,30,44,,,RSSSF (com o campeão da lista em cima),
+2022,5,Neftchi Kochkor-Ata,27,12,7,8,42,28,43,,,RSSSF (com o campeão da lista em cima),
+2022,6,Kaganat,27,9,10,8,31,34,37,,,RSSSF (com o campeão da lista em cima),
+2022,7,Nur-Batken,27,10,5,12,32,39,35,,,RSSSF (com o campeão da lista em cima),
+2022,8,Ilbirs,27,7,8,12,24,29,29,,,RSSSF (com o campeão da lista em cima),
+2022,9,Talant,27,4,9,14,26,41,21,,,RSSSF (com o campeão da lista em cima),
+2022,10,Kyrgyzaltyn,27,1,2,24,14,83,5,,,RSSSF (com o campeão da lista em cima),
+2023,1,Abdysh-Ata Kant,27,17,6,4,58,22,57,,campeao,RSSSF (com o campeão da lista em cima),
+2023,2,Alay Osh,27,14,9,4,36,23,51,,,RSSSF (com o campeão da lista em cima),
+2023,3,Dordoi Bishkek,27,14,8,5,54,24,50,,,RSSSF (com o campeão da lista em cima),
+2023,4,Alga Bishkek,27,12,8,7,52,35,44,,,RSSSF (com o campeão da lista em cima),
+2023,5,Muras United,27,12,6,9,41,34,42,,,RSSSF (com o campeão da lista em cima),
+2023,6,Talant,27,8,10,9,32,38,34,,,RSSSF (com o campeão da lista em cima),
+2023,7,Neftchi Kochkor-Ata,27,9,5,13,29,38,32,,,RSSSF (com o campeão da lista em cima),
+2023,8,Ilbirs,27,7,5,15,32,53,26,,,RSSSF (com o campeão da lista em cima),
+2023,9,OshMU,27,6,5,16,29,53,23,,,RSSSF (com o campeão da lista em cima),
+2023,10,Kyrgyzaltyn,27,3,4,20,20,63,13,,,RSSSF (com o campeão da lista em cima),
+2024,1,Abdysh-Ata Kant,27,22,3,2,67,15,69,,campeao,RSSSF (com o campeão da lista em cima),
+2024,2,Dordoi Bishkek,27,17,8,2,43,18,59,,,RSSSF (com o campeão da lista em cima),
+2024,3,Muras United,27,16,6,5,50,34,54,,,RSSSF (com o campeão da lista em cima),
+2024,4,Alay Osh,27,13,8,6,37,29,47,,,RSSSF (com o campeão da lista em cima),
+2024,5,Neftchi Kochkor-Ata,27,8,7,12,36,40,31,,,RSSSF (com o campeão da lista em cima),
+2024,6,Ilbirs,27,8,2,17,30,48,26,,,RSSSF (com o campeão da lista em cima),
+2024,7,OshMU,27,6,7,14,27,43,25,,,RSSSF (com o campeão da lista em cima),
+2024,8,Talant,27,6,6,15,20,43,24,,,RSSSF (com o campeão da lista em cima),
+2024,9,Alga Bishkek,27,5,5,17,29,48,20,,,RSSSF (com o campeão da lista em cima),
+2024,10,Kyrgyzaltyn,27,4,8,15,19,40,20,,,RSSSF (com o campeão da lista em cima),
+2025,1,Bars Issyk-Kul,26,19,4,3,51,21,61,,campeao,RSSSF (com o campeão da lista em cima),
+2025,2,Muras United,26,19,3,4,59,24,60,,,RSSSF (com o campeão da lista em cima),
+2025,3,Abdysh-Ata Kant,26,17,3,6,47,29,54,,,RSSSF (com o campeão da lista em cima),
+2025,4,Dordoi Bishkek,26,16,6,4,42,27,54,,,RSSSF (com o campeão da lista em cima),
+2025,5,Alay Osh,26,15,4,7,44,26,49,,,RSSSF (com o campeão da lista em cima),
+2025,6,OshMU,26,12,6,8,39,32,42,,,RSSSF (com o campeão da lista em cima),
+2025,7,FC Uzgen,26,10,5,11,33,27,35,,,RSSSF (com o campeão da lista em cima),
+2025,8,Talant,26,10,2,14,31,37,32,,,RSSSF (com o campeão da lista em cima),
+2025,9,Neftchi Kochkor-Ata,26,7,5,14,33,40,26,,,RSSSF (com o campeão da lista em cima),
+2025,10,Kyrgyzaltyn,26,7,4,15,22,49,25,,,RSSSF (com o campeão da lista em cima),
+2025,11,Alga Bishkek,26,6,6,14,27,37,24,,,RSSSF (com o campeão da lista em cima),
+2025,12,Ilbirs,26,5,6,15,23,47,21,,,RSSSF (com o campeão da lista em cima),
+2025,13,Bishkek City,26,5,4,17,26,48,19,,,RSSSF (com o campeão da lista em cima),
+2025,14,AsiaGoal,26,4,2,20,24,57,14,,,RSSSF (com o campeão da lista em cima),
+2026,1,Bars Issyk-Kul,30,22,4,4,78,35,70,,campeao,RSSSF (com o campeão da lista em cima),
+2026,2,FC Uzgen,30,20,2,8,63,36,62,,,RSSSF (com o campeão da lista em cima),
+2026,3,Alga Bishkek,30,18,8,4,59,30,62,,,RSSSF (com o campeão da lista em cima),
+2026,4,Asia Talas,30,18,7,5,69,44,61,,,RSSSF (com o campeão da lista em cima),
+2026,5,Muras United,30,16,8,6,55,30,56,,,RSSSF (com o campeão da lista em cima),
+2026,6,Alay Osh,30,14,7,9,43,37,49,,,RSSSF (com o campeão da lista em cima),
+2026,7,Neftchi Kochkor-Ata,30,13,3,14,45,48,42,,,RSSSF (com o campeão da lista em cima),
+2026,8,Talant,30,10,9,11,41,34,39,,,RSSSF (com o campeão da lista em cima),
+2026,9,FC Toktogul,30,11,4,15,38,50,37,,,RSSSF (com o campeão da lista em cima),
+2026,10,Bishkek City,30,9,10,11,36,38,37,,,RSSSF (com o campeão da lista em cima),
+2026,11,Dordoi Bishkek,30,10,6,14,47,46,36,,,RSSSF (com o campeão da lista em cima),
+2026,12,Ilbirs,30,6,11,13,33,55,29,,,RSSSF (com o campeão da lista em cima),
+2026,13,OshMU,30,7,7,16,36,62,28,,,RSSSF (com o campeão da lista em cima),
+2026,14,AsiaGoal,30,6,9,15,36,51,27,,,RSSSF (com o campeão da lista em cima),
+2026,15,Abdysh-Ata Kant,30,4,6,20,21,51,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2026,16,Kyrgyzaltyn,30,2,7,21,24,77,13,,rebaixado,RSSSF (com o campeão da lista em cima),

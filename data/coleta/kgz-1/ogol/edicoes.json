@@ -1,0 +1,282 @@
+[
+{
+"id": 213668,
+"rotulo": "2026",
+"temporada": "2026",
+"jogos": 240,
+"primeira": "2026-03-01",
+"ultima": "2026-11-08"
+},
+{
+"id": 195814,
+"rotulo": "2025",
+"temporada": "2025",
+"jogos": 182,
+"primeira": "2025-03-04",
+"ultima": "2025-11-09"
+},
+{
+"id": 186609,
+"rotulo": "2024",
+"temporada": "2024",
+"jogos": 135,
+"primeira": "2024-03-28",
+"ultima": "2024-11-28"
+},
+{
+"id": 174022,
+"rotulo": "2023",
+"temporada": "2023",
+"jogos": 135,
+"primeira": "2023-04-02",
+"ultima": "2023-11-05"
+},
+{
+"id": 171199,
+"rotulo": "2022",
+"temporada": "2022",
+"jogos": 135,
+"primeira": "2022-03-05",
+"ultima": "2022-11-15"
+},
+{
+"id": 159696,
+"rotulo": "2021",
+"temporada": "2021",
+"jogos": 112,
+"primeira": "2021-03-16",
+"ultima": "2021-10-29"
+},
+{
+"id": 150619,
+"rotulo": "2020",
+"temporada": "2020",
+"jogos": 56,
+"primeira": "2020-03-06",
+"ultima": "2020-10-08"
+},
+{
+"id": 140559,
+"rotulo": "2019",
+"temporada": "2019",
+"jogos": 112,
+"primeira": "2019-04-06",
+"ultima": "2019-11-05"
+},
+{
+"id": 130205,
+"rotulo": "2018",
+"temporada": "2018",
+"jogos": 112,
+"primeira": "2018-04-07",
+"ultima": "2018-11-05"
+},
+{
+"id": 105136,
+"rotulo": "2017",
+"temporada": "2017",
+"jogos": 60,
+"primeira": "2017-04-08",
+"ultima": "2017-10-21"
+},
+{
+"id": 118671,
+"rotulo": "2016",
+"temporada": "2016",
+"jogos": 63,
+"primeira": "2016-03-11",
+"ultima": "2016-10-29"
+},
+{
+"id": 92147,
+"rotulo": "2014/15",
+"temporada": "2015",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 80810,
+"rotulo": "2013/14",
+"temporada": "2014",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 58418,
+"rotulo": "2012/13",
+"temporada": "2013",
+"jogos": 80,
+"primeira": "2013-05-01",
+"ultima": "2013-11-08"
+},
+{
+"id": 53531,
+"rotulo": "2011/12",
+"temporada": "2012",
+"jogos": 112,
+"primeira": "2012-04-14",
+"ultima": "2012-11-08"
+},
+{
+"id": 24726,
+"rotulo": "2010/11",
+"temporada": "2011",
+"jogos": 50,
+"primeira": "2011-04-17",
+"ultima": "2011-10-15"
+},
+{
+"id": 24722,
+"rotulo": "2009/10",
+"temporada": "2010",
+"jogos": 50,
+"primeira": "2010-03-27",
+"ultima": "2010-10-03"
+},
+{
+"id": 41239,
+"rotulo": "2008/09",
+"temporada": "2009",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41240,
+"rotulo": "2007/08",
+"temporada": "2008",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41241,
+"rotulo": "2006/07",
+"temporada": "2007",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41242,
+"rotulo": "2005/06",
+"temporada": "2006",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41243,
+"rotulo": "2004/05",
+"temporada": "2005",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41244,
+"rotulo": "2003/04",
+"temporada": "2004",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41245,
+"rotulo": "2002/03",
+"temporada": "2003",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41246,
+"rotulo": "2001/02",
+"temporada": "2002",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41247,
+"rotulo": "2000/01",
+"temporada": "2001",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41248,
+"rotulo": "1999/00",
+"temporada": "2000",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41249,
+"rotulo": "1998/99",
+"temporada": "1999",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41250,
+"rotulo": "1997/98",
+"temporada": "1998",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41251,
+"rotulo": "1996/97",
+"temporada": "1997",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 80811,
+"rotulo": "1995/96",
+"temporada": "1996",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 80812,
+"rotulo": "1994/95",
+"temporada": "1995",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 80813,
+"rotulo": "1993/94",
+"temporada": "1994",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41252,
+"rotulo": "1992/93",
+"temporada": "1993",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41253,
+"rotulo": "1991/92",
+"temporada": "1992",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+}
+]
