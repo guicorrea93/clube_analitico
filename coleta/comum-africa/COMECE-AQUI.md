@@ -104,7 +104,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` | pronto |
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` | pronto |
 | 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` | pronto |
-| 30 | — | 85 | Benin (BEN) | `ben-1` |  |
+| 30 | — | 85 | Benin (BEN) | `ben-1` | pronto |
 | 31 | — | 87 | Gabão (GAB) | `gab-1` |  |
 | 32 | — | 105 | Comores (COM) | `com-1` |  |
 | 33 | — | 107 | Gâmbia (GAM) | `gam-1` |  |
@@ -160,7 +160,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `nig-1` Nigerino | 56 (1966–2025/26) | 3.808 | 46 | "Coleta Níger (nig-1)..." (23/12; teste OK) | sim (23/12) |
 | `swz-1` Essuatiniano | 51 (1971–2025/26) | 4.322 | 58 | "Coleta Essuatíni (swz-1)..." (23/12; teste OK) | sim (23/12) |
 | `bfa-1` Burquinense | 64 (1960/61–2025/26) | 5.502 | 48 | "Coleta Burkina Faso (bfa-1)..." (23/12; teste OK) | sim (23/12) |
-| `cpv-1` Cabo-Verdiano | 45 (1976–2026) | 989 | 68 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `cpv-1` Cabo-Verdiano | 45 (1976–2026) | 989 | 68 | "Coleta Cabo Verde (cpv-1)..." (23/12; teste OK) | sim (23/12) |
+| `ben-1` Beninense | 49 (1969–2025/26) | 5.708 | 61 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -241,8 +242,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (18006a11).
 13p. `cpv-1` (Cabo Verde): escopo aprovado pelo Guilherme em 23/12 (1976 a 2026, 45 edições, todas com campeão; opção A
     em todas as decisões: a era colonial, 1978, 2020 e 2021 fora; só a fase nacional, sem os campeonatos das ilhas; ano
-    civil). Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
-    com o ok do Guilherme.
+    civil). Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub
+    (ce8cd037).
+13q. `ben-1` (Benin): escopo aprovado pelo Guilherme em 23/12, com a opção A nas 9 decisões. Vai de 1969 a 2025/26: 49
+    edições, 43 campeões e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20). Ficam fora a era colonial,
+    1975 a 1977, 1988, 2000 e 2000/01; de 1969 a 1997 só o campeão. Pacote pronto em 23/12 (teste de carga OK; recado no
+    fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -500,6 +505,43 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Benin (`ben-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12):** o campeonato nacional desde 1969 (o Daomé até 1975; Championnat National, Première Division, Ligue 1, Ligue de Football Pro), como a lista da RSSSF (`tablesb/beninchamp.html`, "Number of Championships (43)"). São 49 edições: 43 com campeão e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20). Rótulos como a RSSSF: ano civil de 1969 a 1999 e em 2003, 2004, 2007, 2016, 2017 e 2021; duas metades nas outras. Fora: a era colonial (1949 a 1959), 1975 a 1977 e 1988 ("no competition"), 2000 e 2000/01 ("no official championship"), a 2026/27, as copas, a 2ª e a 3ª divisões e os play-offs de acesso.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - as abandonadas entram sem campeão, com a tabela da interrupção ou da 1ª fase;
+  - 1999 (o "Mini Tournoi") é edição normal;
+  - a temporada de janeiro a agosto de 2021 é "2021";
+  - em 2001/02, 2003 e 2005/06 entram a 1ª fase e a "Super-Ligue" como fase final, com a tabela oficial (a "(Unofficial) Table" somada de 2001/02 está em `TABELAS_FORA`);
+  - os 2 jogos de maio de 2005 ficam de fora (o trecho de 2005/06 começa na linha 73) e os jogos da Police em 2018/19 também;
+  - 2007 com a tabela oficial;
+  - o campeão de 2025/26 é o "AS Sobemap".
+
+  Pela regra da Police, os jogos do Vautours em 2005/06 e do JS Ouidah em 2024/25 também ficam de fora (`explicacoes.DESCARTA_CLUBE`, tratado no `conferir.preparar`).
+- **Edições sem jogos:**
+  - de 1969 a 1997 só o campeão;
+  - 1982, 1996 e 1997 com a ordem dos primeiros (`Edicao.parcial`, sem números);
+  - 1998, 2010/11 e 2011/12 só com a tabela (`Edicao.tabelas`).
+- **2007:** a classificação é a "Official Final Table", lida pelo `parcial()`: jogos, vitórias, empates, derrotas e pontos, e o saldo "(+29)" na observação. A "Final Table (based on reported results)" é a conferência dos jogos. Espoir e JAM sem rebaixamento (`SITUACAO_FIXA`).
+- **Fases:**
+  - "Barrage" (2005/06), "Bottom Playoff" e "Relegation Playoff" são o grupo do rebaixamento. O `importar` põe as tabelas dele antes das da 1ª fase na ordem dos clubes de baixo;
+  - "Poule A", "Zone A (Zone Nord)" e "Zône B" viram "Group A". Dentro da fase final, viram "Group A (Final Stage)", como o "Championship Playoff" de 2017;
+  - por edição (`Edicao.fases`), as finais dos grupos de baixo de 2021 e 2021/22 e a final de 2024/25.
+- **Casos especiais** (`explicacoes.py`):
+  - `CORRIGE`:
+    - 2003: o 3-0 dado e depois remarcado; a derrota de 0-3 para os dois (`gc_ambos`, no `conferir.soma`);
+    - 2007: dois abandonados dados 0-0 a um lado;
+    - 2013/14: a nota "later annulled" de outro jogo;
+    - 2014/15: um resultado para cada lado (`lados`, no `conferir.soma`);
+  - `CONSERTA_TEXTO`: as posições trocadas na Poule A de 2003;
+  - `TABELAS_FORA`: a fase final de 2016 com 0 jogos e as tabelas da 9ª rodada da Super Ligue Suite de 2021.
+- **Identidade pelas notas das páginas** ("were renamed", "changed name to", "new name for"; ver `clubes_ben.py`). O apóstrofo vira espaço no `clube()`, porque "l'Ouémé" virava "loueme". Nomes distintos por colisão: "AS Police Républicaine", "Coton Sport de Ouidah" e "Abeilles de Parakou".
+- **ogol** ("Liga Benin", `ogol.com.br/competicao/liga-benin/758`; o menu vem da página da edição 2026/27):
+  - rótulos deslocados ("2010" é a 2009/10, "2015" a 2014/15, "2020/21" a 2021), por isso as edições vão por id (`edicoes.OGOL_ID`);
+  - jogos só em 2009/10, 2014/15 e de 2018/19 em diante;
+  - troca o mando em 2 jogos (2014/15 e 2021) e põe 0-0 nos jogos sem resultado (uns 70 em 2023/24 e 2024/25);
+  - chama o AS Sobemap de "USSK" e dá o código do antigo "US Kraké" ao USS Kraké novo (2024/25 em diante).
+- **Wikipédia:** as listas de campeões dos artigos en ("Benin Premier League", "Previous champions") e fr ("Championnat du Bénin de football", "Palmarès"), 2ª fonte do campeão: as duas batem nos 43 anos. As tabelas dos artigos de temporada em francês ("Foot classement") são a 3ª fonte. Os artilheiros (en, 2019/20 a 2023/24) não têm 2ª fonte e ficam de fora.
 
 **Cabo Verde (`cpv-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a fase nacional do
@@ -1153,6 +1195,23 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Benin):**
+- Páginas em `tablesb/` (`benin82`, `benin96` a `benin99`, `benin00` a `benin08`, `benin2010` a `benin2027`). Dão 404: `benin83` a `benin95`, `benin06`, `benin09`, `benin2007` a `benin2009` e `benin2018`.
+- **Onde começa a 1ª divisão:** no título, que muda: "Championnat National du Bénin", "Première Division", "Championnat de transition de première division", "Ligue 1 du Bénin", "Championnat National de la Ligue 1", "Vitalor Ligue 1", "Ligue 1", "Ligue de Football Pro du Bénin" ou "Mini Tournoi de Football". De 2009/10 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros.
+- **Onde acaba:** nas copas ("Coupe", "Super Coupe", "Supercoupe"), nas divisões de baixo ("Ligue 2", "Ligue 3", "Ligue Amateur", "Championnat National de Deuxième Division") e nos torneios. O "Barrage" de 2005/06 não acaba a liga: é o grupo do rebaixamento.
+- **As tabelas se repetem** no topo e depois das rodadas. As "Halfway Tables" das 4 zonas passam de 40 linhas abaixo do título, por isso o `conferir` olha 100 linhas para cima.
+- **"awarded 0-0 win to X"** aparece com "awd", "w/o", "n/p" ou com o placar de campo ("1-1 ... [0-0 awarded to X]"), às vezes no meio da nota ("[replay; awarded 0-0 win to Buffles; ...]"). Vira "w-l"/"l-w", e a nota fica "win without goals given to X". Com "awarded", o "originally 2-2" da linha de baixo virava o placar dado.
+- **"drw" com "[awarded 3-0 win to Lions, originally draw]"** vira "awd".
+- **Notas em duas colunas são comuns** (2007, 2013/14, 2014/15): o fim da nota do jogo de cima fica à direita do jogo de baixo, e a marca "annulled" ou "awarded" passava para ele (`CORRIGE`).
+- **"Mogas 90" numa linha de tabela:** o 90 era lido como o 1º número. Vira "Mogas 90 FC".
+- **Tabelas de confrontos** ("Cross-Tables", 2017, com "XXX" nos jogos de fora) saem da leitura.
+- **Formatos fora do padrão:**
+  - tabela oficial só com o saldo ("34 21 8 5 (+29) 71", 2007);
+  - "result for JSA stood but awarded 0-1 loss against ASPAC" (um resultado para cada lado, 2014/15);
+  - "awarded 0-3 loss to both teams" (2003);
+  - "record at expulsion:" e "record at disqualification:" (a campanha do clube excluído, que sai);
+  - "[*] missing goals round 10" (2021).
 
 **RSSSF (Cabo Verde):**
 - Cada página de temporada traz a fase nacional e, depois, os campeonatos das ilhas, a Taça e outros torneios: a fase

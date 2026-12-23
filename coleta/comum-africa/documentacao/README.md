@@ -34,7 +34,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Nigerino | 56 (1966–2025/26) | 28 | 3808 | 0 | 0 | 46 | 21 / 0 | não | 6646090e | 0 | [nig-1](nig-1.md) |
 | Campeonato Essuatiniano | 51 (1971–2025/26) | 23 | 4322 | 2174 | 0 | 58 | 25 / 2 | não | aebb21fd | 0 | [swz-1](swz-1.md) |
 | Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | 18006a11 | 0 | [bfa-1](bfa-1.md) |
-| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | — | 0 | [cpv-1](cpv-1.md) |
+| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | ce8cd037 | 0 | [cpv-1](cpv-1.md) |
+| Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | — | 0 | [ben-1](ben-1.md) |
 
 ## Pendências de todas as competições
 
@@ -191,6 +192,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cpv-1:** 2003 com uma divergência pequena (Batuque FC 1-1 Cutelinho FC: a tabela fecha com 0-0; a Wikipédia en copia os dois; sem terceira fonte); 1976 com o placar da volta da final (0-3) pela lista da RSSSF e pela Wikipédia en (a página só diz "lt"); 1994 com a classificação calculada (as tabelas da página são as da 2ª rodada).
 - **cpv-1:** Artilheiros com duas fontes em 10 anos (COD1-009; 2001, 2012, 2015 e 2018 só numa fonte); autores dos gols só em uns 250 gols (2001, 2005 e finais); cartões, nenhum.
 - **cpv-1:** Identidade a conferir: a "Académica [Santo Antão]" de 1997 = Académica do Porto Novo; Desportivo da Praia = GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = "Sanjoanense" de 2002; Juventude do Sal (1976, 1999, 2012). O ogol troca o mando em 13 jogos de 2010 a 2018 e em 2010 põe a "Académica Boa Vista" nos 7 jogos do Académico do Aeroporto.
+- **ben-1:** 1969 a 1997 só o campeão, pela lista da RSSSF (beninchamp.html). 1982, 1996 e 1997 têm só a ordem dos primeiros, sem números; 1998, 2010/11 e 2011/12 só a tabela; há jogos em 1999 e de 2001/02 em diante. A tabela oficial de 2007 não tem os gols (só o saldo). Fonte que resolveria: o arquivo da Fédération Béninoise de Football ou a imprensa de Cotonou.
+- **ben-1:** Decisões do Guilherme (23/12, opção A em todas): a era colonial fica fora, e 2000 e 2000/01 também. As abandonadas entram sem campeão; 1999 (o mini tournoi) é edição normal; a temporada de jan-ago de 2021 é "2021". A Super-Ligue de 2001/02 a 2005/06 entra com a tabela oficial. Os jogos de maio de 2005 e os da Police em 2018/19 ficam fora; 2007 com a tabela oficial; 2025/26 com o AS Sobemap. Pela mesma regra, os jogos do Vautours (2005/06) e do JS Ouidah (2024/25) também ficam fora (a confirmar).
+- **ben-1:** Divergências pequenas que ficam (sem terceira fonte): 2001/02 (Soleil e Vautours), 2021 (Réal Sport) e 2024/25 (Coton Sport). As listas de campeões da Wikipédia en e fr batem nos 43 anos; a pt dá o JS Cotonou em 2012/13 (erro).
+- **ben-1:** Artilheiros: nenhum (a RSSSF não dá; a lista da Wikipédia en, de 2019/20 a 2023/24, fica sem a 2ª fonte, COD1-009). Autores dos gols em 5 gols; cartões, nenhum.
+- **ben-1:** Identidade a conferir: Adjidja FC = FAD = Entente des Forces Armées; JA Kétou = JS Pobè (2003 a 2008/09) = JA Plateau = JA Cotonou, com o JS Pobè de 2018/19 em diante separado; AS Sobemap = USS Kraké até 2020, com o USS Kraké de 2024/25 separado; Loto-Popo = Adjobi = ESAE; Aïnonvi = Eternel = OFMAS-SAD; Aziza = Royal FC = UPI-ONM; Damissa = AS Tado; AS Takunnin = Entente FC; Coton Sport = Tanéka; Mambas Noirs = Donjo; Avrankou = ASJA; USC = Cheminots; UAC = UNB. Separados: Cavaliers de Parakou x AS Cavaliers de Nikki; AS Porto-Novo x AS Oussou Saka (a Wikipédia en liga os dois). O ogol troca o mando em 2 jogos, põe 0-0 nos jogos sem resultado (uns 70 em 2023/24 e 2024/25) e chama o AS Sobemap de "USSK".
 
 ## Próximas competições
 

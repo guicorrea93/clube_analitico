@@ -2017,3 +2017,76 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Cabo Verde (CPV).
+
+## Recado de fim de coleta — ben-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `ben-1` (Campeonato Beninense), 49 edições de 1969 a 2025/26: 43 com campeão e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20, abandonadas ou invalidadas). São 5.708 jogos, todos da RSSSF:
+   - 44 decididos fora de campo;
+   - 60 vitórias dadas sem gols ("awarded 0-0 win") e 10 só com o vencedor;
+   - 8 não jogados ou anulados, 10 abandonados e 4 empates sem placar.
+
+   Há 10.726 gols, 5 com autor, e nenhum cartão. São 61 clubes, todos novos. Nenhum ano tem artilheiro, porque não há duas fontes (COD1-009). Fontes:
+   - RSSSF: lista de campeões, sem vice. As páginas de temporada dão a ordem dos primeiros em 1982, 1996 e 1997, só a tabela em 1998, 2010/11 e 2011/12, e jogos em 1999 e de 2001/02 em diante.
+   - ogol (Liga Benin): 3.598 jogos casados, de 2009/10, 2014/15 e de 2018/19 em diante, para conferir.
+   - Wikipédia: as listas de campeões dos artigos en e fr e as tabelas dos artigos de temporada em francês, como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Benin (ben-1): 49 edições, 5.708 jogos`).
+3. **Teste de carga:** `ben-1: 49 edições, 5708 jogos, 61 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `ben-1`; **país novo: BEN (Benin, CAF)**, criado pelo `competicao.json` (conferir a bandeira). É o Daomé até 1975, e as edições de 1969 a 1974 levam o nome "Championnat National du Dahomey";
+   - **temporadas** com rótulos mistos, como a RSSSF:
+     - ano civil de 1969 a 1999 e em 2003, 2004, 2007, 2016, 2017 e 2021;
+     - duas metades nas outras;
+     - não há edição de 1975 a 1977, 1988, 2000 nem 2000/01;
+   - **6 edições sem campeão**, com a tabela da interrupção ou da 1ª fase e sem rebaixados;
+   - **de 1969 a 1997 só o campeão** (26 edições sem jogos). Em 1982, 1996 e 1997 há a ordem dos primeiros, sem números. 1998, 2010/11 e 2011/12 têm só a tabela;
+   - **2001/02, 2003 e 2005/06**: 2 grupos e a "Super-Ligue" como fase final. Os 8 ou 10 da fase final só jogam contra os do outro grupo. Em 2005/06 há também o "Barrage", o grupo do rebaixamento;
+   - **2007**: a classificação é a tabela oficial, **sem os gols** (só o saldo, na observação). As colunas gols_pro e gols_contra ficam vazias;
+   - **2021 a 2023/24**: 4 zonas, depois a "Super Ligue Pro" (o título) e a "Super Ligue Suite" / "Ligue Pro Suite" (grupo do rebaixamento). Em 2021 e 2021/22 há uma final entre os dois primeiros de baixo ("Final da Super Ligue Suite", "Final da Ligue Pro Suite"), que **não é a final do título**;
+   - **2024/25**: 2 zonas e a final em jogo único (Dadjè x Coton Sport, 1-1, Dadjè nos pênaltis).
+5. **Decisões tomadas:**
+   - **Escopo e as 9 decisões do Guilherme (23/12, opção A em todas):**
+     - a era colonial fica de fora, e 2000 e 2000/01 também;
+     - as abandonadas entram sem campeão;
+     - 1999 (o "mini tournoi") é edição normal;
+     - a temporada de janeiro a agosto de 2021 é "2021";
+     - a Super-Ligue entra com a tabela oficial (a tabela somada da RSSSF fica fora da classificação);
+     - os 2 jogos de maio de 2005 ficam de fora, e os jogos da Police em 2018/19 também;
+     - 2007 com a tabela oficial;
+     - o campeão de 2025/26 é o "AS Sobemap".
+   - **Pela mesma regra da Police**, ficaram de fora os jogos do Vautours em 2005/06 (desistiu, resultados anulados) e os do JS Ouidah em 2024/25 (17 jogos, anulados no meio da temporada). **Isso o Guilherme pode querer confirmar.**
+   - **Outras decisões:**
+     - o "Barrage" de 2005/06 (só clubes da 1ª divisão) é o grupo do rebaixamento;
+     - em 2007, Espoir e JAM sem rebaixamento ("eventually no clubs were relegated");
+     - em 2014/15, dois jogos têm um resultado para cada lado ("result for JSA stood but awarded 0-1 loss against ASPAC").
+   - **Identidade pelas notas das páginas** ("were renamed", "changed name to", "new name for"):
+     - Adjidja FC = Forces Armées du Dahomey = Entente des Forces Armées;
+     - JA Kétou = JS Pobè de 2003 a 2008/09 = JA Plateau = JA Cotonou;
+     - Loto-Popo FC = Adjobi = ESAE;
+     - AS Sobemap = USS Kraké até 2020;
+     - Aïnonvi FC = Eternel = OFMAS-SAD;
+     - Aziza FC = Royal FC = UPI-ONM;
+     - Damissa = AS Tado; AS Takunnin = Entente FC; Coton Sport = Tanéka; Djèffa = Zazira;
+     - Mambas Noirs = Donjo; Avrankou Omnisport = ASJA; USC = Cheminots; UAC = UNB;
+     - AS Elite Sport de Godomey = Etoiles Filantes.
+   - **Nomes distintos** por colisão com outros pacotes: "AS Police Républicaine" (a mli-1 tem "AS Police"), "Coton Sport de Ouidah" e "Abeilles de Parakou".
+6. **O que não deu para coletar:**
+   - os jogos e as tabelas de 1969 a 1997, de 1998, de 2010/11 e de 2011/12, e as tabelas completas de 1982, 1996 e 1997. Fonte que resolveria: o arquivo da Fédération Béninoise de Football ou a imprensa de Cotonou;
+   - os gols da tabela oficial de 2007;
+   - a ordem dos clubes de fora do playoff em 1996 e 1997;
+   - os autores dos gols (só 5), os cartões e os artilheiros. A lista da Wikipédia en, de 2019/20 a 2023/24, não tem 2ª fonte.
+7. **Onde a revisão deve olhar primeiro:**
+   - a identidade do JA Kétou: o JS Pobè de 2003 a 2008/09 foi para ele pela nota de 2010/11, e o JS Pobè de 2018/19 em diante ficou separado;
+   - o USS Kraké novo (2024/25 em diante) separado do AS Sobemap. O ogol dá o código antigo ao clube novo;
+   - o Cavaliers de Parakou (1998 a 2003) separado do AS Cavaliers de Nikki;
+   - o AS Porto-Novo separado do AS Oussou Saka (a Wikipédia en liga os dois);
+   - 2007, a tabela oficial sem gols;
+   - 2005/06, com as tabelas "w/o some goals" e o Barrage;
+   - 2013/14, com o JA Plateau e o Adjobi excluídos na 14ª rodada;
+   - 2014/15, os resultados de cada lado;
+   - as 3 divergências que ficam: 2001/02 (Soleil e Vautours), 2021 (Réal Sport) e 2024/25 (Coton Sport);
+   - o ogol de 2023/24 e 2024/25, com uns 70 placares 0-0 que são o placar padrão dele.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Benin (BEN).

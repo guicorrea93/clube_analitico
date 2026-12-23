@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -551,6 +551,29 @@ PENDENCIAS: dict[str, list[str]] = {
         "GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = \"Sanjoanense\" de 2002; "
         "Juventude do Sal (1976, 1999, 2012). O ogol troca o mando em 13 jogos de 2010 a 2018 e em 2010 põe a "
         "\"Académica Boa Vista\" nos 7 jogos do Académico do Aeroporto.",
+    ],
+    "ben-1": [
+        "1969 a 1997 só o campeão, pela lista da RSSSF (beninchamp.html). 1982, 1996 e 1997 têm só a ordem dos "
+        "primeiros, sem números; 1998, 2010/11 e 2011/12 só a tabela; há jogos em 1999 e de 2001/02 em diante. A "
+        "tabela oficial de 2007 não tem os gols (só o saldo). Fonte que resolveria: o arquivo da Fédération Béninoise"
+        " de Football ou a imprensa de Cotonou.",
+        "Decisões do Guilherme (23/12, opção A em todas): a era colonial fica fora, e 2000 e 2000/01 também. As "
+        "abandonadas entram sem campeão; 1999 (o mini tournoi) é edição normal; a temporada de jan-ago de 2021 é "
+        "\"2021\". A Super-Ligue de 2001/02 a 2005/06 entra com a tabela oficial. Os jogos de maio de 2005 e os da "
+        "Police em 2018/19 ficam fora; 2007 com a tabela oficial; 2025/26 com o AS Sobemap. Pela mesma regra, os "
+        "jogos do Vautours (2005/06) e do JS Ouidah (2024/25) também ficam fora (a confirmar).",
+        "Divergências pequenas que ficam (sem terceira fonte): 2001/02 (Soleil e Vautours), 2021 (Réal Sport) e "
+        "2024/25 (Coton Sport). As listas de campeões da Wikipédia en e fr batem nos 43 anos; a pt dá o JS Cotonou em"
+        " 2012/13 (erro).",
+        "Artilheiros: nenhum (a RSSSF não dá; a lista da Wikipédia en, de 2019/20 a 2023/24, fica sem a 2ª fonte, "
+        "COD1-009). Autores dos gols em 5 gols; cartões, nenhum.",
+        "Identidade a conferir: Adjidja FC = FAD = Entente des Forces Armées; JA Kétou = JS Pobè (2003 a 2008/09) = "
+        "JA Plateau = JA Cotonou, com o JS Pobè de 2018/19 em diante separado; AS Sobemap = USS Kraké até 2020, com o"
+        " USS Kraké de 2024/25 separado; Loto-Popo = Adjobi = ESAE; Aïnonvi = Eternel = OFMAS-SAD; Aziza = Royal FC ="
+        " UPI-ONM; Damissa = AS Tado; AS Takunnin = Entente FC; Coton Sport = Tanéka; Mambas Noirs = Donjo; Avrankou "
+        "= ASJA; USC = Cheminots; UAC = UNB. Separados: Cavaliers de Parakou x AS Cavaliers de Nikki; AS Porto-Novo x"
+        " AS Oussou Saka (a Wikipédia en liga os dois). O ogol troca o mando em 2 jogos, põe 0-0 nos jogos sem "
+        "resultado (uns 70 em 2023/24 e 2024/25) e chama o AS Sobemap de \"USSK\".",
     ],
 }
 

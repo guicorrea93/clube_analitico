@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 989 (966 com placar); **gols:** 2526; **gols com autor:** 252 (10%); **cartões:** 0.
 - **Clubes:** 68; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 305 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** ce8cd037.
 - **Observação da competição:** Campeonato nacional de Cabo Verde (a fase nacional, o torneio entre os campeões das ilhas) de 1976 a 2026, como a lista de campeões da RSSSF depois da independência e a federação: 45 campeões. A era colonial (1953 a 1974), 1975, 1978 (final não jogada), 1979, 1982, 1986 e 2020 e 2021 (canceladas) ficam de fora, e também os campeonatos das ilhas. Até 1998, só parte dos jogos (às vezes só a final).
 
 ## 2. Edições, fontes e regras

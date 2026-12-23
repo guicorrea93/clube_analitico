@@ -1,0 +1,16 @@
+{
+ "slug": "ben-1",
+ "nome": "Campeonato Beninense",
+ "nome_curto": "Beninense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BEN",
+ "pais_nome": "Benin",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Beninense",
+ "menu_painel": "Benin · 1ª divisão",
+ "do_painel": "do Campeonato Beninense",
+ "o_painel": "o Campeonato Beninense",
+ "observacao": "Campeonato nacional do Benin (o Daomé até 1975; Championnat National, Première Division, Ligue 1, Ligue de Football Pro) de 1969 a 2025/26, como a lista de campeões da RSSSF: 49 edições, 43 com campeão e 6 sem campeão (2004, 2008/09, 2010/11, 2014/15, 2016 e 2019/20, abandonadas ou invalidadas). A era colonial, 1975 a 1977, 1988, 2000 e 2000/01 (sem campeonato oficial) ficam de fora. De 1969 a 1997 só o campeão."
+}
