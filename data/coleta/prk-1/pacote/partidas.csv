@@ -1,0 +1,418 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2007-0001,2007,Semifinais,,,,,Pyongyang City,Kigwancha,2,1,,,,,,,RSSSF,nkor07,,"RSSSF: ""Pyongyang 2-1 Kigwancha""; a Wikipédia também"
+2007-0002,2007,Disputa do 3º lugar,,,,,Kyonggongopsong,Kigwancha,3,1,,,,,,,RSSSF,nkor07,,"RSSSF: ""Light Industry 3-1 Kigwancha""; a Wikipédia também"
+2007-0003,2007,Final,,,,,Pyongyang City,Amnokgang,2,0,,,,,,,RSSSF,nkor07,,"RSSSF: ""Pyongyang 2-0 Amrokgang""; a Wikipédia também"
+2012-0001,2012,Primeira fase,Grupo A,,,,Sonbong,April 25,0,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0002,2012,Primeira fase,Grupo A,,,,Sonbong,Mangyongbong,2,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0003,2012,Primeira fase,Grupo A,,,,Sonbong,Kyonggongopsong,2,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0004,2012,Primeira fase,Grupo A,,,,Sonbong,Wolmido,4,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0005,2012,Primeira fase,Grupo A,,,,Sonbong,Ryongnamsan,3,3,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0006,2012,Primeira fase,Grupo A,,,,Sonbong,Wangjaesan,4,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0007,2012,Primeira fase,Grupo A,,,,Sonbong,Sobaeksu,2,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0008,2012,Primeira fase,Grupo A,,,,April 25,Mangyongbong,2,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0009,2012,Primeira fase,Grupo A,,,,April 25,Kyonggongopsong,1,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0010,2012,Primeira fase,Grupo A,,,,April 25,Wolmido,2,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0011,2012,Primeira fase,Grupo A,,,,April 25,Ryongnamsan,5,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0012,2012,Primeira fase,Grupo A,,,,April 25,Wangjaesan,3,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0013,2012,Primeira fase,Grupo A,,,,April 25,Sobaeksu,0,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0014,2012,Primeira fase,Grupo B,,2012-10-08,,Amnokgang,Hwangryongsan,3,0,,,,,,,Wikipédia,wikipedia:2012,,
+2012-0015,2012,Primeira fase,Grupo B,,,,Maebong,Amnokgang,0,2,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0016,2012,Primeira fase,Grupo B,,,,Maebong,Pyongyang City,0,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0017,2012,Primeira fase,Grupo B,,,,Maebong,Kigwancha,2,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0018,2012,Primeira fase,Grupo B,,,,Maebong,Rimyongsu,2,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0019,2012,Primeira fase,Grupo B,,,,Maebong,Myohyangsan,2,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0020,2012,Primeira fase,Grupo B,,,,Maebong,Ponghwasan,5,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0021,2012,Primeira fase,Grupo B,,,,Maebong,Hwangryongsan,4,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0022,2012,Primeira fase,Grupo B,,,,Maebong,Taeryonggang,2,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0023,2012,Primeira fase,Grupo B,,,,Rimyongsu,Amnokgang,0,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0024,2012,Primeira fase,Grupo B,,,,Rimyongsu,Pyongyang City,2,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0025,2012,Primeira fase,Grupo B,,,,Rimyongsu,Kigwancha,2,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0026,2012,Primeira fase,Grupo B,,,,Rimyongsu,Myohyangsan,4,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0027,2012,Primeira fase,Grupo B,,,,Rimyongsu,Ponghwasan,1,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0028,2012,Primeira fase,Grupo B,,,,Rimyongsu,Hwangryongsan,6,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0029,2012,Primeira fase,Grupo B,,,,Rimyongsu,Taeryonggang,3,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0030,2012,Semifinais,,,,,Sonbong,Maebong,1,0,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0031,2012,Semifinais,,,,,April 25,Rimyongsu,2,1,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0032,2012,Disputa do 3º lugar,,,,,Maebong,Rimyongsu,2,5,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""? October 2012"")"
+2012-0033,2012,Final,,,,,Sonbong,April 25,1,2,,,,,,,Wikipédia,wikipedia:2012,,"sem o dia (Wikipédia: ""{{Start date|2012|10|"")"
+2013-0001,2013,Liga,,1,2013-10-02,,Mangyongbong,Pyongyang City,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0002,2013,Liga,,1,2013-10-02,,Myohyangsan,Kyonggongopsong,0,4,,,,,,,RSSSF,nkor2013,"Wikipédia, autores incompletos (entre parênteses o minuto ou o placar parcial): Myohyangsan: —; Kyonggongopsong: Jon Il-yong (9) , ? (?) , ? (32) , ? (?)",
+2013-0003,2013,Liga,,1,2013-10-03,,Kigwancha,Rimyongsu,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0004,2013,Liga,,1,2013-10-04,,Hwaebul,Wolmido,3,0,,,,,,,RSSSF,nkor2013,,
+2013-0005,2013,Liga,,1,2013-10-04,,April 25,Amnokgang,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0006,2013,Liga,,2,2013-10-06,,Kigwancha,Myohyangsan,1,2,,,,,,,RSSSF,nkor2013,,
+2013-0007,2013,Liga,,2,2013-10-06,,Mangyongbong,Kyonggongopsong,0,0,,,,,,,RSSSF,nkor2013,,
+2013-0008,2013,Liga,,2,2013-10-07,,Amnokgang,Rimyongsu,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0009,2013,Liga,,2,2013-10-07,,Pyongyang City,Wolmido,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0010,2013,Liga,,3,2013-10-10,,April 25,Rimyongsu,0,0,,,,,,,RSSSF,nkor2013,,
+2013-0011,2013,Liga,,3,2013-10-10,,Pyongyang City,Hwaebul,2,2,,,,,,,RSSSF,nkor2013,,
+2013-0012,2013,Liga,,4,2013-10-11,,Mangyongbong,Amnokgang,0,0,,,,,,,RSSSF,nkor2013,,
+2013-0013,2013,Liga,,4,2013-10-11,,Kigwancha,Wolmido,2,1,,,,,,,RSSSF,nkor2013,,
+2013-0014,2013,Liga,,4,2013-10-13,,Myohyangsan,Rimyongsu,0,0,,,,,,,RSSSF,nkor2013,,
+2013-0015,2013,Liga,,4,2013-10-13,,Hwaebul,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2013,,
+2013-0016,2013,Liga,,5,2013-10-14,,Amnokgang,Wolmido,0,0,,,,,,,RSSSF,nkor2013,,
+2013-0017,2013,Liga,,5,2013-10-16,,April 25,Myohyangsan,5,0,,,,,,,RSSSF,nkor2013,,
+2013-0018,2013,Liga,,5,2013-10-16,,Pyongyang City,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2013,,
+2013-0019,2013,Liga,,6,2013-10-17,,Rimyongsu,Wolmido,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0020,2013,Liga,,6,2013-10-17,,Amnokgang,Hwaebul,2,1,,,,,,,RSSSF,nkor2013,,
+2013-0021,2013,Liga,,6,2013-10-18,,Mangyongbong,Myohyangsan,2,1,,,,,,,RSSSF,nkor2013,,
+2013-0022,2013,Liga,,6,2013-10-18,,Kigwancha,Pyongyang City,2,2,,,,,,,RSSSF,nkor2013,,
+2013-0023,2013,Liga,,6,2013-10-20,,April 25,Kyonggongopsong,3,1,,,,,,,RSSSF,nkor2013,,
+2013-0024,2013,Liga,,7,2013-10-20,,Hwaebul,Rimyongsu,3,2,,,,,,,RSSSF,nkor2013,,
+2013-0025,2013,Liga,,7,2013-10-21,,Wolmido,Myohyangsan,4,1,,,,,,,RSSSF,nkor2013,,
+2013-0026,2013,Liga,,7,2013-10-21,,Amnokgang,Pyongyang City,1,1,,,,,,,RSSSF,nkor2013,"Wikipédia, autores incompletos (entre parênteses o minuto ou o placar parcial): Amnokgang: ? (1–1) (?); Pyongyang City: Ri Chol-hyok (1–0) (?)",
+2013-0027,2013,Liga,,7,2013-10-22,,April 25,Mangyongbong,1,0,,,,,,,RSSSF,nkor2013,,
+2013-0028,2013,Liga,,7,2013-10-22,,Kigwancha,Kyonggongopsong,2,2,,,,,,,RSSSF,nkor2013,,
+2013-0029,2013,Liga,,8,2013-10-23,,Hwaebul,Myohyangsan,2,1,,,,,,,RSSSF,nkor2013,,
+2013-0030,2013,Liga,,8,2013-10-23,,Rimyongsu,Pyongyang City,1,1,,,,,,,RSSSF,nkor2013,,
+2013-0031,2013,Liga,,8,2013-10-24,,Mangyongbong,Wolmido,2,1,,,,,,,RSSSF,nkor2013,"Wikipédia, autores incompletos (entre parênteses o minuto ou o placar parcial): Mangyongbong: Rim Pom-chol (1–0) , ? (2–1); Wolmido: Kang Hyon-su (1–1)",
+2013-0032,2013,Liga,,8,2013-10-24,,Amnokgang,Kyonggongopsong,6,2,,,,,,,RSSSF,nkor2013,,
+2013-0033,2013,Liga,,8,2013-10-25,,April 25,Kigwancha,1,1,,,,,,,RSSSF,nkor2013,"Wikipédia, autores incompletos (entre parênteses o minuto ou o placar parcial): April 25: ? (1–1); Kigwancha: An Jun-sok (1–0)",
+2013-0034,2013,Liga,,9,2013-10-25,,Pyongyang City,Myohyangsan,2,0,,,,,,,RSSSF,nkor2013,,
+2013-0035,2013,Liga,,9,2013-10-26,,Mangyongbong,Hwaebul,3,2,,,,,,,RSSSF,nkor2013,"Wikipédia, autores incompletos (entre parênteses o minuto ou o placar parcial): Mangyongbong: Rim Pom-chol (1–2||2–2) , ? (3–2); Hwaebul: Kim Yong-gwang (0–1) , #15 (0–2)",
+2013-0036,2013,Liga,,9,2013-10-26,,Rimyongsu,Kyonggongopsong,4,1,,,,,,,RSSSF,nkor2013,,
+2013-0037,2013,Liga,,9,2013-10-27,,April 25,Wolmido,1,1,,,,,,,RSSSF,nkor2013,,
+2013-0038,2013,Liga,,9,2013-10-27,,Amnokgang,Kigwancha,1,1,,,,,,,RSSSF,nkor2013,,
+201718-0001,2017/18,Liga,,1,,,Ryomyong,Kalmaegi,3,0,,,,,,,RSSSF,nkor2018,,"jogado em 2/12/2017 ou 3/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 2,3]"")"
+201718-0002,2017/18,Liga,,1,,,Pyongyang City,Sobaeksu,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 2/12/2017 ou 3/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 2,3]"")"
+201718-0003,2017/18,Liga,,1,,,Wolmido,Rimyongsu,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 2/12/2017 ou 3/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 2,3]"")"
+201718-0004,2017/18,Liga,,1,,,Amnokgang,April 25,0,3,,,,,,,RSSSF,nkor2018,,"jogado em 2/12/2017 ou 3/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 2,3]"")"
+201718-0005,2017/18,Liga,,1,,,Hwaebul,Jebi,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 2/12/2017 ou 3/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 2,3]"")"
+201718-0006,2017/18,Liga,,1,,,Kyonggongopsong,Kigwancha,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 2/12/2017 ou 3/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 2,3]"")"
+201718-0007,2017/18,Liga,,2,,,Sonbong,Sobaeksu,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 9/12/2017 ou 10/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 9,10]"")"
+201718-0008,2017/18,Liga,,2,,,Ryomyong,Rimyongsu,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 9/12/2017 ou 10/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 9,10]"")"
+201718-0009,2017/18,Liga,,2,,,Pyongyang City,April 25,0,4,,,,,,,RSSSF,nkor2018,,"jogado em 9/12/2017 ou 10/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 9,10]"")"
+201718-0010,2017/18,Liga,,2,,,Wolmido,Jebi,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 9/12/2017 ou 10/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 9,10]"")"
+201718-0011,2017/18,Liga,,2,,,Amnokgang,Kigwancha,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 9/12/2017 ou 10/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 9,10]"")"
+201718-0012,2017/18,Liga,,2,,,Hwaebul,Kyonggongopsong,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 9/12/2017 ou 10/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 9,10]"")"
+201718-0013,2017/18,Liga,,3,2017-12-16,,Kalmaegi,Rimyongsu,1,0,,,,,,,RSSSF,nkor2018,,
+201718-0014,2017/18,Liga,,3,2017-12-16,,Sonbong,April 25,0,1,,,,,,,RSSSF,nkor2018,,
+201718-0015,2017/18,Liga,,3,2017-12-16,,Ryomyong,Jebi,2,0,,,,,,,RSSSF,nkor2018,,
+201718-0016,2017/18,Liga,,4,,,Sobaeksu,April 25,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 23/12/2017 ou 24/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 23,24]"")"
+201718-0017,2017/18,Liga,,4,,,Kalmaegi,Jebi,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 23/12/2017 ou 24/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 23,24]"")"
+201718-0018,2017/18,Liga,,4,,,Sonbong,Kigwancha,0,2,,,,,,,RSSSF,nkor2018,,"jogado em 23/12/2017 ou 24/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 23,24]"")"
+201718-0019,2017/18,Liga,,4,,,Ryomyong,Kyonggongopsong,5,0,,,,,,,RSSSF,nkor2018,,"jogado em 23/12/2017 ou 24/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 23,24]"")"
+201718-0020,2017/18,Liga,,4,,,Pyongyang City,Hwaebul,1,3,,,,,,,RSSSF,nkor2018,,"jogado em 23/12/2017 ou 24/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 23,24]"")"
+201718-0021,2017/18,Liga,,4,,,Wolmido,Amnokgang,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 23/12/2017 ou 24/12/2017 (a RSSSF dá os dois dias da rodada, ""[Dec 23,24]"")"
+201718-0022,2017/18,Liga,,5,,,Rimyongsu,Jebi,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 3/03/2018 ou 4/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 3,4]"")"
+201718-0023,2017/18,Liga,,5,,,Sobaeksu,Kigwancha,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 3/03/2018 ou 4/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 3,4]"")"
+201718-0024,2017/18,Liga,,5,,,Kalmaegi,Kyonggongopsong,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 3/03/2018 ou 4/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 3,4]"")"
+201718-0025,2017/18,Liga,,5,,,Ryomyong,Amnokgang,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 3/03/2018 ou 4/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 3,4]"")"
+201718-0026,2017/18,Liga,,5,,,Pyongyang City,Wolmido,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 3/03/2018 ou 4/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 3,4]"")"
+201718-0027,2017/18,Liga,,6,,,Rimyongsu,Kyonggongopsong,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 10/03/2018 ou 11/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 10,11]"")"
+201718-0028,2017/18,Liga,,6,,,Kalmaegi,Amnokgang,0,4,,,,,,,RSSSF,nkor2018,,"jogado em 10/03/2018 ou 11/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 10,11]"")"
+201718-0029,2017/18,Liga,,6,,,Sonbong,Wolmido,2,3,,,,,,,RSSSF,nkor2018,,"jogado em 10/03/2018 ou 11/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 10,11]"")"
+201718-0030,2017/18,Liga,,6,,,Ryomyong,Pyongyang City,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 10/03/2018 ou 11/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 10,11]"")"
+201718-0031,2017/18,Liga,,6,,,April 25,Kigwancha,2,0,,,,,,,RSSSF,nkor2018,,"sem data (RSSSF: ""[date?]""); placar inferido pela RSSSF (""[inferred]"") a partir da tabela; a matriz da Wikipédia dá o mesmo"
+201718-0032,2017/18,Liga,,7,,,Jebi,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 17/03/2018 ou 18/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 17,18]"")"
+201718-0033,2017/18,Liga,,7,,,Rimyongsu,Amnokgang,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 17/03/2018 ou 18/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 17,18]"")"
+201718-0034,2017/18,Liga,,7,,,Kalmaegi,Pyongyang City,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 17/03/2018 ou 18/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 17,18]"")"
+201718-0035,2017/18,Liga,,7,,,Sonbong,Ryomyong,2,2,,,,,,,RSSSF,nkor2018,,"jogado em 17/03/2018 ou 18/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 17,18]"")"
+201718-0036,2017/18,Liga,,7,,,Sobaeksu,Wolmido,0,2,,,,,,,RSSSF,nkor2018,,"jogado em 17/03/2018 ou 18/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 17,18]"")"
+201718-0037,2017/18,Liga,,7,,,April 25,Hwaebul,1,1,,,,,,,RSSSF,nkor2018,,"sem data (RSSSF: ""[date?]""); RSSSF: ""also reported 0-0""; mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Hwaebul 1-1 April 25"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0038,2017/18,Liga,,8,,,Kigwancha,Hwaebul,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 17/03/2018 ou 18/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 17,18]"")"
+201718-0039,2017/18,Liga,,8,,,Jebi,Amnokgang,0,2,,,,,,,RSSSF,nkor2018,,"jogado em 24/03/2018 ou 25/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 24,25]"")"
+201718-0040,2017/18,Liga,,8,,,April 25,Wolmido,6,0,,,,,,,RSSSF,nkor2018,,"jogado em 24/03/2018 ou 25/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 24,25]"")"
+201718-0041,2017/18,Liga,,8,,,Rimyongsu,Pyongyang City,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 24/03/2018 ou 25/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 24,25]"")"
+201718-0042,2017/18,Liga,,8,,,Sobaeksu,Ryomyong,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 24/03/2018 ou 25/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 24,25]""); divergência: a matriz da Wikipédia dá 0-2 (fica o placar da RSSSF)"
+201718-0043,2017/18,Liga,,8,,,Kalmaegi,Sonbong,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 24/03/2018 ou 25/03/2018 (a RSSSF dá os dois dias da rodada, ""[Mar 24,25]"")"
+201718-0044,2017/18,Liga,,9,,,Kigwancha,Wolmido,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 5/05/2018 ou 6/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 5,6]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Wolmido 0-1 Kigwancha"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0045,2017/18,Liga,,9,,,April 25,Ryomyong,2,2,,,,,,,RSSSF,nkor2018,,"jogado em 5/05/2018 ou 6/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 5,6]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Ryomyong 2-2 April 25"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0046,2017/18,Liga,,9,,,Sobaeksu,Kalmaegi,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 5/05/2018 ou 6/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 5,6]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Kalmaegi 0-1 Sobaeksu"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0047,2017/18,Liga,,9,,,Rimyongsu,Sonbong,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 5/05/2018 ou 6/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 5,6]"")"
+201718-0048,2017/18,Liga,,9,,,Jebi,Pyongyang City,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 5/05/2018 ou 6/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 5,6]"")"
+201718-0049,2017/18,Liga,,9,,,Kyonggongopsong,Amnokgang,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 5/05/2018 ou 6/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 5,6]"")"
+201718-0050,2017/18,Liga,,10,,,Kigwancha,Ryomyong,2,2,,,,,,,RSSSF,nkor2018,,"jogado em 12/05/2018 ou 13/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 12,13]"")"
+201718-0051,2017/18,Liga,,10,,,April 25,Kalmaegi,4,1,,,,,,,RSSSF,nkor2018,,"jogado em 12/05/2018 ou 13/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 12,13]"")"
+201718-0052,2017/18,Liga,,10,,,Sobaeksu,Rimyongsu,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 12/05/2018 ou 13/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 12,13]"")"
+201718-0053,2017/18,Liga,,10,,,Jebi,Sonbong,0,2,,,,,,,RSSSF,nkor2018,,"jogado em 12/05/2018 ou 13/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 12,13]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Sonbong 2-0 Jebi"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0054,2017/18,Liga,,10,,,Kyonggongopsong,Pyongyang City,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 12/05/2018 ou 13/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 12,13]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Pyongyang 2-1 Kyonggongopson"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0055,2017/18,Liga,,10,2018-06-10,,Hwaebul,Wolmido,1,0,,,,,,,RSSSF,nkor2018,,
+201718-0056,2017/18,Liga,,11,,,Kigwancha,Kalmaegi,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 19/05/2018 ou 20/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 19,20]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Kalmaegi 0-2 Kigwancha"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0057,2017/18,Liga,,11,,,April 25,Rimyongsu,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 19/05/2018 ou 20/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 19,20]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Rimyongsu 1-2 April 25"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0058,2017/18,Liga,,11,,,Jebi,Sobaeksu,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 19/05/2018 ou 20/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 19,20]"")"
+201718-0059,2017/18,Liga,,11,,,Kyonggongopsong,Sonbong,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 19/05/2018 ou 20/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 19,20]"")"
+201718-0060,2017/18,Liga,,11,,,Amnokgang,Pyongyang City,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 19/05/2018 ou 20/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 19,20]"")"
+201718-0061,2017/18,Liga,,11,2018-06-14,,Ryomyong,Hwaebul,1,0,,,,,,,RSSSF,nkor2018,,
+201718-0062,2017/18,Liga,,12,,,Wolmido,Ryomyong,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 26/05/2018 ou 27/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 26,27]"")"
+201718-0063,2017/18,Liga,,12,,,Hwaebul,Kalmaegi,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 26/05/2018 ou 27/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 26,27]"")"
+201718-0064,2017/18,Liga,,12,,,Kigwancha,Rimyongsu,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 26/05/2018 ou 27/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 26,27]"")"
+201718-0065,2017/18,Liga,,12,,,April 25,Jebi,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 26/05/2018 ou 27/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 26,27]"")"
+201718-0066,2017/18,Liga,,12,,,Kyonggongopsong,Sobaeksu,2,2,,,,,,,RSSSF,nkor2018,,"jogado em 26/05/2018 ou 27/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 26,27]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Sobaeksu 2-2 Kyonggongopson"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0067,2017/18,Liga,,12,,,Sonbong,Amnokgang,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 26/05/2018 ou 27/05/2018 (a RSSSF dá os dois dias da rodada, ""[May 26,27]"")"
+201718-0068,2017/18,Liga,,13,,,Wolmido,Kalmaegi,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 2/06/2018 ou 3/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 2,3]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Kalmaegi 0-1 Wolmido"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0069,2017/18,Liga,,13,,,Hwaebul,Rimyongsu,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 2/06/2018 ou 3/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 2,3]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Rimyongsu 0-2 Hwaebul"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0070,2017/18,Liga,,13,,,Kigwancha,Jebi,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 2/06/2018 ou 3/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 2,3]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Jebi 0-2 Kigwancha"", com o mesmo clube em casa nos dois jogos do par)"
+201718-0071,2017/18,Liga,,13,,,Kyonggongopsong,April 25,0,2,,,,,,,RSSSF,nkor2018,,"jogado em 2/06/2018 ou 3/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 2,3]"")"
+201718-0072,2017/18,Liga,,13,,,Amnokgang,Sobaeksu,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 2/06/2018 ou 3/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 2,3]"")"
+201718-0073,2017/18,Liga,,13,,,Pyongyang City,Sonbong,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 2/06/2018 ou 3/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 2,3]"")"
+201718-0074,2017/18,Liga,,14,,,Kalmaegi,Ryomyong,1,3,,,,,,,RSSSF,nkor2018,,"jogado em 23/06/2018 ou 24/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 23,24]"")"
+201718-0075,2017/18,Liga,,14,,,Sobaeksu,Pyongyang City,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 23/06/2018 ou 24/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 23,24]"")"
+201718-0076,2017/18,Liga,,14,,,Rimyongsu,Wolmido,0,1,,,,,,,RSSSF,nkor2018,,"jogado em 23/06/2018 ou 24/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 23,24]"")"
+201718-0077,2017/18,Liga,,14,,,April 25,Amnokgang,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 23/06/2018 ou 24/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 23,24]"")"
+201718-0078,2017/18,Liga,,14,,,Kigwancha,Kyonggongopsong,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 23/06/2018 ou 24/06/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 23,24]"")"
+201718-0079,2017/18,Liga,,14,2018-06-24,,Jebi,Hwaebul,1,4,,,,,,,RSSSF,nkor2018,,
+201718-0080,2017/18,Liga,,15,,,Sobaeksu,Sonbong,2,3,,,,,,,RSSSF,nkor2018,,"jogado em 30/06/2018 ou 1/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 30, Jul 1]"")"
+201718-0081,2017/18,Liga,,15,,,Rimyongsu,Ryomyong,1,2,,,,,,,RSSSF,nkor2018,,"jogado em 30/06/2018 ou 1/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 30, Jul 1]"")"
+201718-0082,2017/18,Liga,,15,,,April 25,Pyongyang City,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 30/06/2018 ou 1/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 30, Jul 1]"")"
+201718-0083,2017/18,Liga,,15,,,Kyonggongopsong,Hwaebul,2,3,,,,,,,RSSSF,nkor2018,,"jogado em 30/06/2018 ou 1/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jun 30, Jul 1]"")"
+201718-0084,2017/18,Liga,,15,2018-07-01,,Jebi,Wolmido,3,2,,,,,,,RSSSF,nkor2018,,
+201718-0085,2017/18,Liga,,15,2018-07-25,,Kigwancha,Amnokgang,1,1,,,,,,,RSSSF,nkor2018,,
+201718-0086,2017/18,Liga,,16,2018-07-07,,Rimyongsu,Kalmaegi,2,1,,,,,,,RSSSF,nkor2018,,
+201718-0087,2017/18,Liga,,16,2018-07-07,,April 25,Sonbong,2,0,,,,,,,RSSSF,nkor2018,,
+201718-0088,2017/18,Liga,,16,2018-07-07,,Jebi,Ryomyong,1,1,,,,,,,RSSSF,nkor2018,,
+201718-0089,2017/18,Liga,,17,,,April 25,Sobaeksu,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 14/07/2018 ou 15/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 14,15]"")"
+201718-0090,2017/18,Liga,,17,,,Jebi,Kalmaegi,0,3,,,,,,,RSSSF,nkor2018,,"jogado em 14/07/2018 ou 15/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 14,15]"")"
+201718-0091,2017/18,Liga,,17,,,Kigwancha,Sonbong,2,0,,,,,,,RSSSF,nkor2018,,"jogado em 14/07/2018 ou 15/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 14,15]"")"
+201718-0092,2017/18,Liga,,17,,,Kyonggongopsong,Ryomyong,0,2,,,,,,,RSSSF,nkor2018,,"jogado em 14/07/2018 ou 15/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 14,15]"")"
+201718-0093,2017/18,Liga,,17,,,Hwaebul,Pyongyang City,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 14/07/2018 ou 15/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 14,15]"")"
+201718-0094,2017/18,Liga,,18,,,Jebi,Rimyongsu,0,3,,,,,,,RSSSF,nkor2018,,"jogado em 21/07/2018 ou 22/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 21,22]"")"
+201718-0095,2017/18,Liga,,18,,,Kigwancha,Sobaeksu,1,0,,,,,,,RSSSF,nkor2018,,"jogado em 21/07/2018 ou 22/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 21,22]"")"
+201718-0096,2017/18,Liga,,18,,,Kyonggongopsong,Kalmaegi,3,1,,,,,,,RSSSF,nkor2018,,"jogado em 21/07/2018 ou 22/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 21,22]"")"
+201718-0097,2017/18,Liga,,18,,,Amnokgang,Ryomyong,0,0,,,,,,,RSSSF,nkor2018,,"jogado em 21/07/2018 ou 22/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 21,22]"")"
+201718-0098,2017/18,Liga,,18,,,Wolmido,Pyongyang City,2,5,,,,,,,RSSSF,nkor2018,,"jogado em 21/07/2018 ou 22/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 21,22]"")"
+201718-0099,2017/18,Liga,,18,,,Hwaebul,Sonbong,2,2,,,,,,,RSSSF,nkor2018,,"jogado em 21/07/2018 ou 22/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 21,22]"")"
+201718-0100,2017/18,Liga,,19,,,Kigwancha,April 25,3,1,,,,,,,RSSSF,nkor2018,,"jogado em 28/07/2018 ou 29/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 28,29]"")"
+201718-0101,2017/18,Liga,,19,,,Kyonggongopsong,Rimyongsu,0,4,,,,,,,RSSSF,nkor2018,,"jogado em 28/07/2018 ou 29/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 28,29]"")"
+201718-0102,2017/18,Liga,,19,,,Hwaebul,Sobaeksu,2,4,,,,,,,RSSSF,nkor2018,,"jogado em 28/07/2018 ou 29/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 28,29]"")"
+201718-0103,2017/18,Liga,,19,,,Amnokgang,Kalmaegi,1,1,,,,,,,RSSSF,nkor2018,,"jogado em 28/07/2018 ou 29/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 28,29]"")"
+201718-0104,2017/18,Liga,,19,,,Wolmido,Sonbong,3,2,,,,,,,RSSSF,nkor2018,,"jogado em 28/07/2018 ou 29/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 28,29]"")"
+201718-0105,2017/18,Liga,,19,,,Pyongyang City,Ryomyong,2,1,,,,,,,RSSSF,nkor2018,,"jogado em 28/07/2018 ou 29/07/2018 (a RSSSF dá os dois dias da rodada, ""[Jul 28,29]"")"
+201718-0106,2017/18,Liga,,,,,Kyonggongopsong,Jebi,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0107,2017/18,Liga,,,,,Amnokgang,Rimyongsu,1,2,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0108,2017/18,Liga,,,,,Wolmido,Sobaeksu,1,3,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0109,2017/18,Liga,,,,,Pyongyang City,Kalmaegi,2,0,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0110,2017/18,Liga,,,,,Ryomyong,Sonbong,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0111,2017/18,Liga,,,,,Amnokgang,Jebi,3,0,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0112,2017/18,Liga,,,,,Pyongyang City,Rimyongsu,0,1,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0113,2017/18,Liga,,,,,Sonbong,Kalmaegi,2,3,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0114,2017/18,Liga,,,,,Amnokgang,Kyonggongopsong,3,0,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0115,2017/18,Liga,,,,,Wolmido,Kigwancha,0,3,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0116,2017/18,Liga,,,,,Pyongyang City,Jebi,3,3,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0117,2017/18,Liga,,,,,Sonbong,Rimyongsu,0,0,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0118,2017/18,Liga,,,,,Kalmaegi,Sobaeksu,0,2,,,,,,,RSSSF,nkor2018,,"jogado entre 1/09/2018 e 16/09/2018 (a RSSSF dá só o intervalo, ""[Sep 1-16]"")"
+201718-0119,2017/18,Liga,,,,,Ryomyong,Sobaeksu,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0120,2017/18,Liga,,,,,Wolmido,Hwaebul,0,3,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0121,2017/18,Liga,,,,,Pyongyang City,Kyonggongopsong,2,0,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0122,2017/18,Liga,,,,,Ryomyong,Kigwancha,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0123,2017/18,Liga,,,,,Sonbong,Jebi,4,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0124,2017/18,Liga,,,,,Kalmaegi,April 25,0,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0125,2017/18,Liga,,,,,Rimyongsu,Sobaeksu,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Sobaeksu 1-2 Rimyongsu"", o mesmo mando e o mesmo placar do jogo do 1º turno)"
+201718-0126,2017/18,Liga,,,,,Ryomyong,April 25,5,4,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0127,2017/18,Liga,,,,,Pyongyang City,Amnokgang,0,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0128,2017/18,Liga,,,,,Hwaebul,Ryomyong,0,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Ryomyong 1-0 Hwaebul"", o mesmo mando e o mesmo placar do jogo do 1º turno)"
+201718-0129,2017/18,Liga,,,,,Sonbong,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0130,2017/18,Liga,,,,,Kalmaegi,Kigwancha,0,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0131,2017/18,Liga,,,,,Sobaeksu,Jebi,3,0,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0132,2017/18,Liga,,,,,Ryomyong,Wolmido,2,0,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0133,2017/18,Liga,,,,,Kalmaegi,Hwaebul,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0134,2017/18,Liga,,,,,Sobaeksu,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0135,2017/18,Liga,,,,,Rimyongsu,Kigwancha,1,1,,,,,,,RSSSF,nkor2018,,"jogado entre 18/09/2018 e 7/10/2018 (a RSSSF dá só o intervalo, ""[Sep 18-Oct 7]"")"
+201718-0136,2017/18,Liga,,,,,Amnokgang,Sonbong,1,0,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]""); mando pela matriz de resultados da Wikipédia (a RSSSF dá ""Sonbong 0-1 Amnokgang"", o mesmo mando e o mesmo placar do jogo do 1º turno)"
+201718-0137,2017/18,Liga,,,,,Sonbong,Pyongyang City,1,2,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]"")"
+201718-0138,2017/18,Liga,,,,,Kalmaegi,Wolmido,1,0,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]"")"
+201718-0139,2017/18,Liga,,,,,Sobaeksu,Amnokgang,0,1,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]"")"
+201718-0140,2017/18,Liga,,,,,Rimyongsu,Hwaebul,2,1,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]"")"
+201718-0141,2017/18,Liga,,,,,April 25,Kyonggongopsong,6,0,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]"")"
+201718-0142,2017/18,Liga,,,,,Jebi,Kigwancha,0,0,,,,,,,RSSSF,nkor2018,,"jogado entre 10/10/2018 e 14/10/2018 (a RSSSF dá só o intervalo, ""[Oct 10-14]"")"
+201718-0143,2017/18,Liga,,,,,Hwaebul,April 25,0,2,,,,,,,RSSSF,nkor2018,,"sem data (RSSSF: ""[Oct ?]"")"
+201718-0144,2017/18,Liga,,,,,Pyongyang City,Kigwancha,1,2,,,,,,,RSSSF,nkor2018,,"sem data (RSSSF: ""[Oct ?]"")"
+201718-0145,2017/18,Liga,,,,,Wolmido,Kyonggongopsong,0,1,,,,,,,RSSSF,nkor2018,,"sem data (RSSSF: ""[Oct ?]"")"
+201718-0146,2017/18,Liga,,,,,Amnokgang,Hwaebul,1,2,,,,,,,RSSSF,nkor2018,,"sem data (RSSSF: ""[Oct ?]"")"
+201718-0147,2017/18,Liga,,,,,Amnokgang,Wolmido,2,1,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0148,2017/18,Liga,,,,,Hwaebul,Amnokgang,1,0,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0149,2017/18,Liga,,,,,Hwaebul,Kigwancha,3,0,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0150,2017/18,Liga,,,,,Jebi,April 25,1,2,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0151,2017/18,Liga,,,,,Kigwancha,Pyongyang City,0,1,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0152,2017/18,Liga,,,,,Kyonggongopsong,Wolmido,0,2,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0153,2017/18,Liga,,,,,Rimyongsu,April 25,0,1,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0154,2017/18,Liga,,,,,Sobaeksu,Hwaebul,0,2,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0155,2017/18,Liga,,,,,Sonbong,Hwaebul,1,1,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201718-0156,2017/18,Liga,,,,,Wolmido,April 25,2,4,,,,,,,Wikipédia,wikipedia:2017/18,,a RSSSF não tem o jogo: da matriz de resultados da Wikipédia (sem a data)
+201819-0001,2018/19,Liga,,1,2018-12-01,,Ryomyong,Rimyongsu,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0002,2018/19,Liga,,1,2018-12-01,,Sobaeksu,Amnokgang,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0003,2018/19,Liga,,1,2018-12-01,,Jebi,Kyonggongopsong,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0004,2018/19,Liga,,1,2018-12-01,,Pyongyang City,Wolmido,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0005,2018/19,Liga,,1,2018-12-01,,Kalmaegi,Sonbong,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0006,2018/19,Liga,,1,2019-03-31,,Hwaebul,Kigwancha,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0007,2018/19,Liga,,2,2018-12-08,,April 25,Amnokgang,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0008,2018/19,Liga,,2,2018-12-08,,Ryomyong,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0009,2018/19,Liga,,2,2018-12-08,,Sobaeksu,Wolmido,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0010,2018/19,Liga,,2,2018-12-08,,Jebi,Sonbong,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0011,2018/19,Liga,,2,2018-12-08,,Kalmaegi,Hwaebul,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0012,2018/19,Liga,,2,,,Pyongyang City,Kigwancha,2,2,,,,,,,RSSSF,nkor2019,,"data provável 20/03/2019 (RSSSF: ""[Mar 20?]"")"
+201819-0013,2018/19,Liga,,3,2018-12-15,,Rimyongsu,Kyonggongopsong,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0014,2018/19,Liga,,3,2018-12-15,,April 25,Wolmido,3,0,,,,,,,RSSSF,nkor2019,,
+201819-0015,2018/19,Liga,,3,2018-12-15,,Ryomyong,Sonbong,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0016,2018/19,Liga,,3,2018-12-15,,Jebi,Hwaebul,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0017,2018/19,Liga,,3,2018-12-15,,Pyongyang City,Kalmaegi,2,3,,,,,,,RSSSF,nkor2019,,
+201819-0018,2018/19,Liga,,3,,,Sobaeksu,Kigwancha,1,2,,,,,,,RSSSF,nkor2019,,"data provável 22/05/2019 (RSSSF: ""[May 22?]"")"
+201819-0019,2018/19,Liga,,4,2018-12-22,,Amnokgang,Wolmido,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0020,2018/19,Liga,,4,2018-12-22,,Rimyongsu,Sonbong,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0021,2018/19,Liga,,4,2018-12-22,,April 25,Kigwancha,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0022,2018/19,Liga,,4,2018-12-22,,Ryomyong,Hwaebul,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0023,2018/19,Liga,,4,2018-12-22,,Sobaeksu,Kalmaegi,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0024,2018/19,Liga,,4,2018-12-22,,Jebi,Pyongyang City,2,3,,,,,,,RSSSF,nkor2019,,
+201819-0025,2018/19,Liga,,5,2019-03-03,,Kyonggongopsong,Sonbong,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0026,2018/19,Liga,,5,2019-03-03,,Rimyongsu,Hwaebul,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0027,2018/19,Liga,,5,2019-03-03,,Sobaeksu,Jebi,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0028,2018/19,Liga,,5,2019-03-03,,Amnokgang,Kigwancha,3,4,,,,,,,RSSSF,nkor2019,,
+201819-0029,2018/19,Liga,,5,,,April 25,Kalmaegi,7,2,,,,,,,RSSSF,nkor2019,,"data provável 20/03/2019 (RSSSF: ""[Mar 20?]"")"
+201819-0030,2018/19,Liga,,5,,,Ryomyong,Pyongyang City,2,2,,,,,,,RSSSF,nkor2019,,"data provável 22/05/2019 (RSSSF: ""[May 22?]"")"
+201819-0031,2018/19,Liga,,6,,,Wolmido,Kigwancha,0,3,,,,,,,RSSSF,nkor2019,,"jogado entre 11/03/2019 e 15/03/2019 (a RSSSF dá só o intervalo, ""[Mar 11-15]"")"
+201819-0032,2018/19,Liga,,6,,,Kyonggongopsong,Hwaebul,0,0,,,,,,,RSSSF,nkor2019,,"jogado entre 11/03/2019 e 15/03/2019 (a RSSSF dá só o intervalo, ""[Mar 11-15]"")"
+201819-0033,2018/19,Liga,,6,,,Amnokgang,Kalmaegi,1,0,,,,,,,RSSSF,nkor2019,,"jogado entre 11/03/2019 e 15/03/2019 (a RSSSF dá só o intervalo, ""[Mar 11-15]"")"
+201819-0034,2018/19,Liga,,6,,,Rimyongsu,Pyongyang City,1,1,,,,,,,RSSSF,nkor2019,,"jogado entre 11/03/2019 e 15/03/2019 (a RSSSF dá só o intervalo, ""[Mar 11-15]"")"
+201819-0035,2018/19,Liga,,6,,,April 25,Jebi,4,0,,,,,,,RSSSF,nkor2019,,"jogado entre 11/03/2019 e 15/03/2019 (a RSSSF dá só o intervalo, ""[Mar 11-15]"")"
+201819-0036,2018/19,Liga,,6,,,Ryomyong,Sobaeksu,0,3,,,,,,,RSSSF,nkor2019,,"data provável 29/05/2019 (RSSSF: ""[May 29?]"")"
+201819-0037,2018/19,Liga,,7,,,Sonbong,Hwaebul,2,2,,,,,,,RSSSF,nkor2019,,"jogado entre 16/03/2019 e 18/03/2019 (a RSSSF dá só o intervalo, ""[Mar 16-18?]"")"
+201819-0038,2018/19,Liga,,7,,,Wolmido,Kalmaegi,1,1,,,,,,,RSSSF,nkor2019,,"jogado entre 16/03/2019 e 18/03/2019 (a RSSSF dá só o intervalo, ""[Mar 16-18?]"")"
+201819-0039,2018/19,Liga,,7,,,Kyonggongopsong,Pyongyang City,1,4,,,,,,,RSSSF,nkor2019,,"jogado entre 16/03/2019 e 18/03/2019 (a RSSSF dá só o intervalo, ""[Mar 16-18?]"")"
+201819-0040,2018/19,Liga,,7,,,Amnokgang,Jebi,1,0,,,,,,,RSSSF,nkor2019,,"jogado entre 16/03/2019 e 18/03/2019 (a RSSSF dá só o intervalo, ""[Mar 16-18?]"")"
+201819-0041,2018/19,Liga,,7,,,Rimyongsu,Sobaeksu,0,4,,,,,,,RSSSF,nkor2019,,"jogado entre 16/03/2019 e 18/03/2019 (a RSSSF dá só o intervalo, ""[Mar 16-18?]"")"
+201819-0042,2018/19,Liga,,7,2019-06-12,,April 25,Ryomyong,4,1,,,,,,,RSSSF,nkor2019,,
+201819-0043,2018/19,Liga,,8,,,Kyonggongopsong,Sobaeksu,0,1,,,,,,,RSSSF,nkor2019,,"jogado em 23/03/2019 ou 24/03/2019 (a RSSSF dá os dois dias da rodada, ""[Mar 23,24]"")"
+201819-0044,2018/19,Liga,,8,,,Kigwancha,Kalmaegi,3,1,,,,,,,RSSSF,nkor2019,,"jogado em 23/03/2019 ou 24/03/2019 (a RSSSF dá os dois dias da rodada, ""[Mar 23,24]"")"
+201819-0045,2018/19,Liga,,8,,,Sonbong,Pyongyang City,2,0,,,,,,,RSSSF,nkor2019,,"jogado em 23/03/2019 ou 24/03/2019 (a RSSSF dá os dois dias da rodada, ""[Mar 23,24]"")"
+201819-0046,2018/19,Liga,,8,,,Wolmido,Jebi,2,3,,,,,,,RSSSF,nkor2019,,"jogado em 23/03/2019 ou 24/03/2019 (a RSSSF dá os dois dias da rodada, ""[Mar 23,24]"")"
+201819-0047,2018/19,Liga,,8,,,Amnokgang,Ryomyong,2,3,,,,,,,RSSSF,nkor2019,,"jogado em 23/03/2019 ou 24/03/2019 (a RSSSF dá os dois dias da rodada, ""[Mar 23,24]"")"
+201819-0048,2018/19,Liga,,8,,,Rimyongsu,April 25,0,3,,,,,,,RSSSF,nkor2019,,"jogado em 23/03/2019 ou 24/03/2019 (a RSSSF dá os dois dias da rodada, ""[Mar 23,24]"")"
+201819-0049,2018/19,Liga,,9,2019-05-05,,Hwaebul,Pyongyang City,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0050,2018/19,Liga,,9,2019-05-05,,Kigwancha,Jebi,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0051,2018/19,Liga,,9,2019-05-05,,Sonbong,Sobaeksu,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0052,2018/19,Liga,,9,2019-05-05,,Wolmido,Ryomyong,1,5,,,,,,,RSSSF,nkor2019,,
+201819-0053,2018/19,Liga,,9,2019-05-05,,Amnokgang,Rimyongsu,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0054,2018/19,Liga,,9,,,Kyonggongopsong,April 25,0,5,,,,,,,RSSSF,nkor2019,,"data provável 29/05/2019 (RSSSF: ""[May 29?]"")"
+201819-0055,2018/19,Liga,,10,2019-05-12,,Hwaebul,Sobaeksu,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0056,2018/19,Liga,,10,2019-05-12,,Amnokgang,Kyonggongopsong,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0057,2018/19,Liga,,10,2019-05-12,,Wolmido,Rimyongsu,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0058,2018/19,Liga,,10,2019-05-12,,Kigwancha,Ryomyong,0,3,,,,,,,RSSSF,nkor2019,,
+201819-0059,2018/19,Liga,,10,2019-05-12,,Kalmaegi,Jebi,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0060,2018/19,Liga,,11,2019-05-19,,Pyongyang City,Sobaeksu,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0061,2018/19,Liga,,11,2019-05-19,,Hwaebul,April 25,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0062,2018/19,Liga,,11,2019-05-19,,Sonbong,Amnokgang,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0063,2018/19,Liga,,11,2019-05-19,,Wolmido,Kyonggongopsong,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0064,2018/19,Liga,,11,2019-05-19,,Kigwancha,Rimyongsu,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0065,2018/19,Liga,,11,2019-05-19,,Kalmaegi,Ryomyong,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0066,2018/19,Liga,,12,,,Jebi,Ryomyong,0,4,,,,,,,RSSSF,nkor2019,,"data provável 26/05/2019 (RSSSF: ""[May 26?]"")"
+201819-0067,2018/19,Liga,,12,,,Kalmaegi,Rimyongsu,0,1,,,,,,,RSSSF,nkor2019,,"data provável 26/05/2019 (RSSSF: ""[May 26?]"")"
+201819-0068,2018/19,Liga,,12,,,Kigwancha,Kyonggongopsong,3,0,,,,,,,RSSSF,nkor2019,,"data provável 26/05/2019 (RSSSF: ""[May 26?]"")"
+201819-0069,2018/19,Liga,,12,,,Sonbong,Wolmido,1,2,,,,,,,RSSSF,nkor2019,,"data provável 26/05/2019 (RSSSF: ""[May 26?]"")"
+201819-0070,2018/19,Liga,,12,,,Amnokgang,Hwaebul,5,1,,,,,,,RSSSF,nkor2019,,"data provável 26/05/2019 (RSSSF: ""[May 26?]"")"
+201819-0071,2018/19,Liga,,12,,,Pyongyang City,April 25,2,2,,,,,,,RSSSF,nkor2019,,"data provável 26/05/2019 (RSSSF: ""[May 26?]"")"
+201819-0072,2018/19,Liga,,13,2019-06-02,,Rimyongsu,Jebi,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0073,2018/19,Liga,,13,2019-06-02,,Kyonggongopsong,Kalmaegi,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0074,2018/19,Liga,,13,2019-06-02,,Sonbong,Kigwancha,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0075,2018/19,Liga,,13,2019-06-02,,Wolmido,Hwaebul,1,3,,,,,,,RSSSF,nkor2019,,
+201819-0076,2018/19,Liga,,13,2019-06-02,,Amnokgang,Pyongyang City,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0077,2018/19,Liga,,13,2019-06-02,,April 25,Sobaeksu,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0078,2018/19,Liga,,14,2019-06-09,,Sonbong,Kalmaegi,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0079,2018/19,Liga,,14,2019-06-09,,Kigwancha,Hwaebul,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0080,2018/19,Liga,,14,2019-06-09,,Rimyongsu,Ryomyong,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0081,2018/19,Liga,,14,2019-06-09,,Kyonggongopsong,Jebi,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0082,2018/19,Liga,,14,2019-06-09,,Amnokgang,Sobaeksu,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0083,2018/19,Liga,,14,2019-06-09,,Wolmido,Pyongyang City,3,2,,,,,,,RSSSF,nkor2019,,
+201819-0084,2018/19,Liga,,15,2019-06-16,,Kyonggongopsong,Ryomyong,0,5,,,,,,,RSSSF,nkor2019,,
+201819-0085,2018/19,Liga,,15,2019-06-16,,Wolmido,Sobaeksu,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0086,2018/19,Liga,,15,2019-06-16,,Sonbong,Jebi,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0087,2018/19,Liga,,15,2019-06-16,,Kigwancha,Pyongyang City,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0088,2018/19,Liga,,15,2019-06-16,,Hwaebul,Kalmaegi,3,1,,,,,,,RSSSF,nkor2019,,
+201819-0089,2018/19,Liga,,15,2019-10-16,,Amnokgang,April 25,0,3,,,,,,,RSSSF,nkor2019,,
+201819-0090,2018/19,Liga,,16,2019-06-23,,Kyonggongopsong,Rimyongsu,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0091,2018/19,Liga,,16,2019-06-23,,Sonbong,Ryomyong,1,6,,,,,,,RSSSF,nkor2019,,
+201819-0092,2018/19,Liga,,16,2019-06-23,,Kigwancha,Sobaeksu,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0093,2018/19,Liga,,16,2019-06-23,,Hwaebul,Jebi,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0094,2018/19,Liga,,16,2019-06-23,,Kalmaegi,Pyongyang City,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0095,2018/19,Liga,,16,2019-09-18,,Wolmido,April 25,1,5,,,,,,,RSSSF,nkor2019,,
+201819-0096,2018/19,Liga,,17,,,Hwaebul,Ryomyong,0,2,,,,,,,RSSSF,nkor2019,,"jogado em 26/06/2019 ou 30/06/2019 (a RSSSF dá os dois dias da rodada, ""[Jun 26,30]"")"
+201819-0097,2018/19,Liga,,17,,,Wolmido,Amnokgang,0,1,,,,,,,RSSSF,nkor2019,,"jogado em 26/06/2019 ou 30/06/2019 (a RSSSF dá os dois dias da rodada, ""[Jun 26,30]"")"
+201819-0098,2018/19,Liga,,17,,,Sonbong,Rimyongsu,0,2,,,,,,,RSSSF,nkor2019,,"jogado em 26/06/2019 ou 30/06/2019 (a RSSSF dá os dois dias da rodada, ""[Jun 26,30]"")"
+201819-0099,2018/19,Liga,,17,,,Kalmaegi,Sobaeksu,0,1,,,,,,,RSSSF,nkor2019,,"jogado em 26/06/2019 ou 30/06/2019 (a RSSSF dá os dois dias da rodada, ""[Jun 26,30]"")"
+201819-0100,2018/19,Liga,,17,,,Pyongyang City,Jebi,1,1,,,,,,,RSSSF,nkor2019,,"jogado em 26/06/2019 ou 30/06/2019 (a RSSSF dá os dois dias da rodada, ""[Jun 26,30]"")"
+201819-0101,2018/19,Liga,,17,2019-10-23,,Kigwancha,April 25,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0102,2018/19,Liga,,18,2019-09-11,,Sonbong,Kyonggongopsong,4,4,,,,,,,RSSSF,nkor2019,,
+201819-0103,2018/19,Liga,,18,2019-09-11,,Hwaebul,Rimyongsu,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0104,2018/19,Liga,,18,2019-09-11,,Jebi,Sobaeksu,3,1,,,,,,,RSSSF,nkor2019,,
+201819-0105,2018/19,Liga,,18,2019-09-11,,Kigwancha,Amnokgang,0,3,,,,,,,RSSSF,nkor2019,,
+201819-0106,2018/19,Liga,,18,2019-09-11,,Kalmaegi,April 25,0,3,,,,,,,RSSSF,nkor2019,,
+201819-0107,2018/19,Liga,,18,2019-09-11,,Pyongyang City,Ryomyong,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0108,2018/19,Liga,,19,2019-09-15,,Kigwancha,Wolmido,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0109,2018/19,Liga,,19,2019-09-15,,Hwaebul,Kyonggongopsong,3,1,,,,,,,RSSSF,nkor2019,,
+201819-0110,2018/19,Liga,,19,2019-09-15,,Kalmaegi,Amnokgang,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0111,2018/19,Liga,,19,2019-09-15,,Pyongyang City,Rimyongsu,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0112,2018/19,Liga,,19,2019-09-15,,Jebi,April 25,0,4,,,,,,,RSSSF,nkor2019,,
+201819-0113,2018/19,Liga,,19,2019-09-15,,Sobaeksu,Ryomyong,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0114,2018/19,Liga,,20,2019-09-22,,Hwaebul,Sonbong,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0115,2018/19,Liga,,20,2019-09-22,,Kalmaegi,Wolmido,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0116,2018/19,Liga,,20,2019-09-22,,Pyongyang City,Kyonggongopsong,3,0,,,,,,,RSSSF,nkor2019,,
+201819-0117,2018/19,Liga,,20,2019-09-22,,Jebi,Amnokgang,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0118,2018/19,Liga,,20,2019-09-22,,Sobaeksu,Rimyongsu,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0119,2018/19,Liga,,21,2019-09-29,,Sobaeksu,Kyonggongopsong,3,0,,,,,,,RSSSF,nkor2019,,
+201819-0120,2018/19,Liga,,21,2019-09-29,,Kalmaegi,Kigwancha,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0121,2018/19,Liga,,21,2019-09-29,,Pyongyang City,Sonbong,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0122,2018/19,Liga,,21,2019-10-02,,Ryomyong,Amnokgang,6,1,,,,,,,RSSSF,nkor2019,,
+201819-0123,2018/19,Liga,,21,2019-10-23,,Jebi,Wolmido,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0124,2018/19,Liga,,22,2019-10-06,,Pyongyang City,Hwaebul,0,1,,,,,,,RSSSF,nkor2019,,
+201819-0125,2018/19,Liga,,22,2019-10-06,,Jebi,Kigwancha,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0126,2018/19,Liga,,22,2019-10-06,,Sobaeksu,Sonbong,3,2,,,,,,,RSSSF,nkor2019,,
+201819-0127,2018/19,Liga,,22,2019-10-06,,Ryomyong,Wolmido,5,1,,,,,,,RSSSF,nkor2019,,
+201819-0128,2018/19,Liga,,22,2019-10-06,,Rimyongsu,Amnokgang,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0129,2018/19,Liga,,22,2019-10-06,,April 25,Kyonggongopsong,1,0,,,,,,,RSSSF,nkor2019,,
+201819-0130,2018/19,Liga,,23,2019-10-10,,Sobaeksu,Hwaebul,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0131,2018/19,Liga,,23,2019-10-10,,Kyonggongopsong,Amnokgang,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0132,2018/19,Liga,,23,2019-10-10,,Rimyongsu,Wolmido,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0133,2018/19,Liga,,23,2019-10-10,,Jebi,Kalmaegi,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0134,2018/19,Liga,,23,2019-10-10,,Sonbong,April 25,3,3,,,,,,,RSSSF,nkor2019,,
+201819-0135,2018/19,Liga,,24,2019-09-26,,Ryomyong,Kalmaegi,1,1,,,,,,,RSSSF,nkor2019,,
+201819-0136,2018/19,Liga,,24,2019-10-13,,Sobaeksu,Pyongyang City,1,2,,,,,,,RSSSF,nkor2019,,
+201819-0137,2018/19,Liga,,24,2019-10-13,,April 25,Hwaebul,2,0,,,,,,,RSSSF,nkor2019,,
+201819-0138,2018/19,Liga,,24,2019-10-13,,Amnokgang,Sonbong,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0139,2018/19,Liga,,24,2019-10-13,,Kyonggongopsong,Wolmido,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0140,2018/19,Liga,,24,2019-10-13,,Rimyongsu,Kigwancha,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0141,2018/19,Liga,,25,2019-09-29,,Ryomyong,Jebi,3,0,,,,,,,RSSSF,nkor2019,,
+201819-0142,2018/19,Liga,,25,2019-10-20,,Rimyongsu,Kalmaegi,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0143,2018/19,Liga,,25,2019-10-20,,Kyonggongopsong,Kigwancha,4,2,,,,,,,RSSSF,nkor2019,,
+201819-0144,2018/19,Liga,,25,2019-10-20,,Wolmido,Sonbong,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0145,2018/19,Liga,,25,2019-10-20,,Hwaebul,Amnokgang,2,2,,,,,,,RSSSF,nkor2019,,
+201819-0146,2018/19,Liga,,25,2019-10-20,,April 25,Pyongyang City,3,1,,,,,,,RSSSF,nkor2019,,
+201819-0147,2018/19,Liga,,26,2019-10-27,,Jebi,Rimyongsu,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0148,2018/19,Liga,,26,2019-10-27,,Kalmaegi,Kyonggongopsong,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0149,2018/19,Liga,,26,2019-10-27,,Kigwancha,Sonbong,2,1,,,,,,,RSSSF,nkor2019,,
+201819-0150,2018/19,Liga,,26,2019-10-27,,Hwaebul,Wolmido,0,2,,,,,,,RSSSF,nkor2019,,
+201819-0151,2018/19,Liga,,26,2019-10-27,,Pyongyang City,Amnokgang,0,0,,,,,,,RSSSF,nkor2019,,
+201819-0152,2018/19,Liga,,26,2019-10-27,,Sobaeksu,April 25,1,2,,,,,,,RSSSF,nkor2019,,
+201920-0001,2019/20,Liga,,1,2019-12-05,,April 25,Jebi,2,0,,,,,,,RSSSF,nkor2020,,
+201920-0002,2019/20,Liga,,1,2019-12-05,,Kigwancha,Kyonggongopsong,4,0,,,,,,,RSSSF,nkor2020,,
+201920-0003,2019/20,Liga,,1,2019-12-05,,Sobaeksu,Wolmido,2,0,,,,,,,RSSSF,nkor2020,,
+201920-0004,2019/20,Liga,,1,2019-12-05,,Hwaebul,Sonbong,1,2,,,,,,,RSSSF,nkor2020,,
+201920-0005,2019/20,Liga,,1,2019-12-05,,Ryomyong,Pyongyang City,2,0,,,,,,,RSSSF,nkor2020,,
+201920-0006,2019/20,Liga,,1,2019-12-05,,Rimyongsu,Amnokgang,1,2,,,,,,,RSSSF,nkor2020,,
+201920-0007,2019/20,Liga,,2,2019-12-08,,April 25,Kyonggongopsong,1,1,,,,,,,RSSSF,nkor2020,,
+201920-0008,2019/20,Liga,,2,2019-12-08,,Jebi,Wolmido,0,4,,,,,,,RSSSF,nkor2020,,
+201920-0009,2019/20,Liga,,2,2019-12-08,,Kigwancha,Sonbong,0,2,,,,,,,RSSSF,nkor2020,,
+201920-0010,2019/20,Liga,,2,2019-12-08,,Sobaeksu,Pyongyang City,3,0,,,,,,,RSSSF,nkor2020,,
+201920-0011,2019/20,Liga,,2,2019-12-08,,Hwaebul,Amnokgang,2,2,,,,,,,RSSSF,nkor2020,,
+201920-0012,2019/20,Liga,,2,2019-12-08,,Ryomyong,Rimyongsu,1,1,,,,,,,RSSSF,nkor2020,,
+201920-0013,2019/20,Liga,,3,2019-12-12,,April 25,Wolmido,2,0,,,,,,,RSSSF,nkor2020,,
+201920-0014,2019/20,Liga,,3,2019-12-12,,Kyonggongopsong,Sonbong,1,2,,,,,,,RSSSF,nkor2020,,
+201920-0015,2019/20,Liga,,3,2019-12-12,,Jebi,Pyongyang City,0,2,,,,,,,RSSSF,nkor2020,,
+201920-0016,2019/20,Liga,,3,2019-12-12,,Kigwancha,Amnokgang,0,1,,,,,,,RSSSF,nkor2020,,
+201920-0017,2019/20,Liga,,3,2019-12-12,,Sobaeksu,Rimyongsu,1,2,,,,,,,RSSSF,nkor2020,,
+201920-0018,2019/20,Liga,,3,2019-12-12,,Hwaebul,Ryomyong,0,3,,,,,,,RSSSF,nkor2020,,
+201920-0019,2019/20,Liga,,4,2019-12-15,,April 25,Sonbong,2,2,,,,,,,RSSSF,nkor2020,,
+201920-0020,2019/20,Liga,,4,2019-12-15,,Wolmido,Pyongyang City,1,1,,,,,,,RSSSF,nkor2020,,
+201920-0021,2019/20,Liga,,4,2019-12-15,,Kyonggongopsong,Amnokgang,0,1,,,,,,,RSSSF,nkor2020,,
+201920-0022,2019/20,Liga,,4,2019-12-15,,Jebi,Rimyongsu,1,1,,,,,,,RSSSF,nkor2020,,
+201920-0023,2019/20,Liga,,4,2019-12-15,,Kigwancha,Ryomyong,0,0,,,,,,,RSSSF,nkor2020,,
+201920-0024,2019/20,Liga,,4,2019-12-15,,Sobaeksu,Hwaebul,2,0,,,,,,,RSSSF,nkor2020,,
+201920-0025,2019/20,Liga,,5,2019-12-19,,April 25,Pyongyang City,1,0,,,,,,,RSSSF,nkor2020,,
+201920-0026,2019/20,Liga,,5,2019-12-19,,Wolmido,Rimyongsu,1,1,,,,,,,RSSSF,nkor2020,,
+201920-0027,2019/20,Liga,,5,2019-12-19,,Kyonggongopsong,Ryomyong,1,3,,,,,,,RSSSF,nkor2020,,
+201920-0028,2019/20,Liga,,5,2019-12-19,,Jebi,Hwaebul,0,1,,,,,,,RSSSF,nkor2020,,
+201920-0029,2019/20,Liga,,5,2019-12-19,,Kigwancha,Sobaeksu,0,1,,,,,,,RSSSF,nkor2020,,
+201920-0030,2019/20,Liga,,6,2019-12-22,,April 25,Amnokgang,2,0,,,,,,,RSSSF,nkor2020,,
+201920-0031,2019/20,Liga,,6,2019-12-22,,Pyongyang City,Rimyongsu,1,0,,,,,,,RSSSF,nkor2020,,
+201920-0032,2019/20,Liga,,6,2019-12-22,,Sonbong,Ryomyong,0,2,,,,,,,RSSSF,nkor2020,,
+201920-0033,2019/20,Liga,,6,2019-12-22,,Wolmido,Hwaebul,1,3,,,,,,,RSSSF,nkor2020,,
+201920-0034,2019/20,Liga,,6,2019-12-22,,Kyonggongopsong,Sobaeksu,2,3,,,,,,,RSSSF,nkor2020,,
+201920-0035,2019/20,Liga,,6,2019-12-22,,Jebi,Kigwancha,0,4,,,,,,,RSSSF,nkor2020,,
