@@ -1,0 +1,16 @@
+{
+ "slug": "chi-copa-liga",
+ "nome": "Copa de la Liga de Chile",
+ "nome_curto": "Copa de la Liga",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "CHI",
+ "pais_nome": "Chile",
+ "regiao": null,
+ "confederacao": "CONMEBOL",
+ "rotulo_painel": "Copa de la Liga de Chile",
+ "menu_painel": "Chile · Copa de la Liga",
+ "do_painel": "da Copa de la Liga de Chile",
+ "o_painel": "a Copa de la Liga de Chile",
+ "observacao": "Copa da liga oficial da ANFP desde 2026 (aprovada em 13/10/2025): os 16 clubes da Liga de Primera em quatro grupos de quatro, semifinais em ida e volta e final em jogo único em campo neutro; o campeão vai à Libertadores e, desde 2027, à Supercopa. A edição de 2026 vem da Wikipédia em espanhol (a RSSSF ainda não a publicou); a de 2027 ainda não foi jogada."
+}

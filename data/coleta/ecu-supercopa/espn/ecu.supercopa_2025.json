@@ -1,0 +1,110 @@
+[
+{
+"id": "729467",
+"data_hora": "2025-02-02T00:00Z",
+"situacao": "STATUS_FINAL_PEN",
+"mandante": "El Nacional",
+"mandante_id": "882",
+"visitante": "Liga de Quito",
+"visitante_id": "4816",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Estadio Cooprogreso Gonzalo Pozo Ripalda",
+"cidade": "Quito",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "5'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Marco Montaño"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "11'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Bryan Ramirez"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "18'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Rommel Cabezas"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "23'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Leonel Quiñonez"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "44'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Alexander Domínguez"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+1'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"David Cabezas"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "90'+4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Edison Caicedo"
+]
+}
+],
+"temporada": 2025
+}
+]

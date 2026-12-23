@@ -1,0 +1,638 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2011-0001,FBC Aurora,Roldan,92,,normal,RSSSF
+2011-0001,Sportivo Huracán,Romani,56,,normal,RSSSF
+2011-0001,Sportivo Huracán,Romani,57,,normal,RSSSF
+2011-0002,Cusco FC,Reyna,2,,normal,RSSSF
+2011-0003,Alfonso Ugarte,J. Zambrano,9,,normal,RSSSF
+2011-0003,Alianza Unicachi,Tello,86,,normal,RSSSF
+2011-0004,Atlético Grau,Barrueto,59,,normal,RSSSF
+2011-0006,José Gálvez,Oviedo,82,,normal,RSSSF
+2011-0006,Alianza Lima,Gonzales,45,1,normal,RSSSF
+2011-0007,Sport Áncash,Vasquez,8,,normal,RSSSF
+2011-0007,Sport Áncash,Alguedas,22,,normal,RSSSF
+2011-0007,Sport Áncash,Lenci,63,,normal,RSSSF
+2011-0007,Universitario,Saco_Vertiz,53,,penalti,RSSSF
+2011-0007,Universitario,Mendoza,70,,normal,RSSSF
+2011-0008,Sporting Pizarro,Plaza,55,,penalti,RSSSF
+2011-0008,Sporting Pizarro,Crespo,63,,normal,RSSSF
+2011-0008,Unión Comercio,Laguna,28,,normal,RSSSF
+2011-0009,ADT,Tinoco,15,,normal,RSSSF
+2011-0009,Sport Huancayo,Pabon,64,,normal,RSSSF
+2011-0010,César Vallejo,Rossel,14,,normal,RSSSF
+2011-0011,Cusco FC,Huerta,54,,normal,RSSSF
+2011-0011,Cusco FC,Chichizola,61,,normal,RSSSF
+2011-0011,Cusco FC,Rodriguez,82,,normal,RSSSF
+2011-0011,Cienciano,Flores,52,,normal,RSSSF
+2011-0012,UTC,Guerrero,2,,normal,RSSSF
+2011-0012,León de Huánuco,Cambindo,21,,normal,RSSSF
+2011-0013,Sportivo Huracán,Martinez,75,,penalti,RSSSF
+2011-0013,Melgar,Meza_Cuadra,1,,normal,RSSSF
+2011-0014,Universidad San Martín,Tejada,43,,penalti,RSSSF
+2011-0014,Universidad San Martín,Tejada,50,,normal,RSSSF
+2011-0014,Universidad San Martín,Ubierna,73,,normal,RSSSF
+2011-0015,Sporting Cristal,Pando,83,,normal,RSSSF
+2011-0017,Unión Huaral,Obregon,25,,normal,RSSSF
+2011-0017,Unión Huaral,Paredes,60,,normal,RSSSF
+2011-0017,Unión Huaral,Salinas,85,,normal,RSSSF
+2011-0017,CNI,Celis,50,,normal,RSSSF
+2011-0018,José María Arguedas,Sanchez,45,1,normal,RSSSF
+2011-0019,Alianza Unicachi,Francia,49,,normal,RSSSF
+2011-0019,Alianza Unicachi,Ardiles,67,,normal,RSSSF
+2011-0020,Sport Áncash,D.Silva,50,,normal,RSSSF
+2011-0020,Sport Áncash,Carrillo,67,,normal,RSSSF
+2011-0020,Sport Áncash,Lenci,71,,normal,RSSSF
+2011-0020,Sport Áncash,Lenci,78,,normal,RSSSF
+2011-0020,Sportivo Huracán,Romani,12,,normal,RSSSF
+2011-0021,José Gálvez,Posito,8,,normal,RSSSF
+2011-0021,José Gálvez,M.Silva,22,,normal,RSSSF
+2011-0021,José María Arguedas,C.Sanchez,62,,normal,RSSSF
+2011-0022,Sporting Pizarro,Rueda,7,,normal,RSSSF
+2011-0022,Sporting Pizarro,E.Sanchez,23,,normal,RSSSF
+2011-0022,Sporting Pizarro,Flores,49,,normal,RSSSF
+2011-0022,Sport Huancayo,Delgado,79,,normal,RSSSF
+2011-0023,Atlético Grau,Rojas,7,,normal,RSSSF
+2011-0023,Atlético Grau,Padilla,86,,normal,RSSSF
+2011-0023,César Vallejo,Andonaire,65,,normal,RSSSF
+2011-0023,César Vallejo,Cedron,83,,normal,RSSSF
+2011-0025,Deportivo Municipal,Diaz,50,,normal,RSSSF
+2011-0025,Deportivo Municipal,Pacheco,67,,normal,RSSSF
+2011-0025,Unión Huaral,Cruz,6,,normal,RSSSF
+2011-0025,Unión Huaral,Obregon,60,,normal,RSSSF
+2011-0025,Unión Huaral,m.Salinas,86,,normal,RSSSF
+2011-0027,Juan Aurich,M.Ramirez,77,,normal,RSSSF
+2011-0027,Juan Aurich,Minaya,81,,normal,RSSSF
+2011-0027,Juan Aurich,Cueto,91,,normal,RSSSF
+2011-0027,Alianza Unicachi,Shoro,72,,normal,RSSSF
+2011-0028,Sportivo Huracán,Romani,86,,normal,RSSSF
+2011-0028,Sport Áncash,Carrillo,42,,normal,RSSSF
+2011-0029,José María Arguedas,Campos,44,,normal,RSSSF
+2011-0030,Sport Huancayo,Reyes,3,,normal,RSSSF
+2011-0030,Sport Huancayo,Reyes,8,,normal,RSSSF
+2011-0030,Sport Huancayo,Acasiete,72,,normal,RSSSF
+2011-0030,Sporting Pizarro,Vilela,63,,normal,RSSSF
+2011-0031,César Vallejo,Cazulo,71,,normal,RSSSF
+2011-0031,Atlético Grau,Rojas,56,,normal,RSSSF
+2011-0032,Sporting Cristal,Quina,32,,normal,RSSSF
+2011-0033,Cusco FC,Chichizola,17,,normal,RSSSF
+2011-0033,UTC,Aleman,67,,penalti,RSSSF
+2011-0034,Alianza Unicachi,Ardiles,11,,normal,RSSSF
+2011-0034,Alianza Unicachi,Shoro,30,,normal,RSSSF
+2011-0034,Alianza Unicachi,Chacaliaza,52,,penalti,RSSSF
+2011-0034,Juan Aurich,Talaviña,79,,normal,RSSSF
+2011-0035,Deportivo Municipal,Espinoza,80,,normal,RSSSF
+2011-0036,José Gálvez,Luna,48,,normal,RSSSF
+2011-0036,José Gálvez,Garcete,69,,normal,RSSSF
+2011-0036,Deportivo Municipal,C.Rodriguez,57,,normal,RSSSF
+2011-0036,Deportivo Municipal,Maravi,84,,normal,RSSSF
+2011-0037,César Vallejo,Leguizamon,53,,normal,RSSSF
+2011-0037,César Vallejo,Cazulo,54,,normal,RSSSF
+2011-0037,Sport Huancayo,Ortiz,32,,normal,RSSSF
+2011-0038,Sport Áncash,Vasquez,33,,normal,RSSSF
+2011-0038,Cusco FC,Chichizola,62,,normal,RSSSF
+2011-0039,Alianza Unicachi,Shoro,26,,normal,RSSSF
+2011-0039,Sporting Cristal,Pando,37,,normal,RSSSF
+2011-0040,Cusco FC,R.Rodriguez,48,,normal,RSSSF
+2011-0040,Sport Áncash,Cleque,13,,normal,RSSSF
+2011-0043,Deportivo Municipal,Ruiz,27,,normal,RSSSF
+2011-0043,Deportivo Municipal,Ruiz,65,,normal,RSSSF
+2011-0043,José Gálvez,Carnero,11,,normal,RSSSF
+2011-0043,José Gálvez,Posito,94,,normal,RSSSF
+2011-0044,Sport Áncash,Cardenas,9,,normal,RSSSF
+2011-0044,Sport Áncash,Lenci,18,,normal,RSSSF
+2011-0044,Sport Huancayo,Avila,42,,normal,RSSSF
+2011-0045,José Gálvez,Salcedo,32,,normal,RSSSF
+2011-0046,Sport Huancayo,Avila,32,,normal,RSSSF
+2011-0046,Sport Huancayo,Avila,86,,penalti,RSSSF
+2011-0046,Sport Áncash,Vasquez,68,,normal,RSSSF
+2011-0047,Sporting Cristal,Alva,58,,normal,RSSSF
+2011-0047,José Gálvez,M.Silva,52,,normal,RSSSF
+2011-0048,Sport Áncash,Portillo,71,,normal,RSSSF
+2011-0048,José Gálvez,Mayme,66,,normal,RSSSF
+2011-0049,José Gálvez,Cordero,3,,normal,RSSSF
+2011-0049,José Gálvez,Medina,14,,normal,RSSSF
+2011-0049,José Gálvez,Medina,49,,normal,RSSSF
+2011-0049,José Gálvez,Medina,73,,normal,RSSSF
+2011-0049,José Gálvez,Santa Cruz,18,,normal,RSSSF
+2011-0049,José Gálvez,Santa Cruz,39,,normal,RSSSF
+2011-0049,Sport Áncash,Lenci,56,,normal,RSSSF
+2011-0049,Sport Áncash,Lenci,62,,normal,RSSSF
+2014-0001,Universidad San Martín,Santiago Silva,6,,normal,RSSSF
+2014-0001,Universidad San Martín,Luis Perea,10,,normal,RSSSF
+2014-0002,Cusco FC,Victor Ferreira,7,,normal,RSSSF
+2014-0002,Sporting Cristal,Horacio Calcaterra,72,,normal,RSSSF
+2014-0003,UTC,Rafael Farfán,93,,normal,RSSSF
+2014-0004,Juan Aurich,Junior Viza,26,,normal,RSSSF
+2014-0004,Juan Aurich,German Pacheco,42,,normal,RSSSF
+2014-0004,Juan Aurich,Hernán Rengifo,92,,normal,RSSSF
+2014-0004,Ayacucho,Carlos Orejuela,52,,normal,RSSSF
+2014-0005,César Vallejo,Luis Tejada,16,,penalti,RSSSF
+2014-0009,Ayacucho,Paolo Joya,6,,normal,RSSSF
+2014-0009,Ayacucho,Carlos Orejuela,57,,normal,RSSSF
+2014-0009,Ayacucho,Amilton Prado,80,,normal,RSSSF
+2014-0009,Ayacucho,Jeickson Reyes,85,,normal,RSSSF
+2014-0010,Cienciano,Martin Icart,30,,normal,RSSSF
+2014-0010,Cienciano,Ricardo Caldas,44,,normal,RSSSF
+2014-0010,UTC,Miguel Mostto,15,,normal,RSSSF
+2014-0010,UTC,Renzo Guevara,48,,penalti,RSSSF
+2014-0011,Melgar,Piero Alva,35,,normal,RSSSF
+2014-0011,Melgar,Renzo Valdez,82,,normal,RSSSF
+2014-0012,Alianza Lima,Mauro Guevgeozian,48,,normal,RSSSF
+2014-0012,Juan Aurich,Hernan Rengifo,3,,normal,RSSSF
+2014-0013,César Vallejo,Daniel Chavez,11,,normal,RSSSF
+2014-0013,Universidad San Martín,Carlos Marinelli,15,,normal,RSSSF
+2014-0013,Universidad San Martín,Luis Perea,21,,normal,RSSSF
+2014-0013,Universidad San Martín,Santiago Silva,45,,normal,RSSSF
+2014-0013,Universidad San Martín,Johnnier Montaño,56,,normal,RSSSF
+2014-0014,Sporting Cristal,Yoshimar Yotun,34,,normal,RSSSF
+2014-0014,Sporting Cristal,Carlos Lobaton,41,,penalti,RSSSF
+2014-0014,Sporting Cristal,Luis Advincula,57,,penalti,RSSSF
+2014-0015,Unión Comercio,Jesus Chavez,48,,normal,RSSSF
+2014-0015,Unión Comercio,Jesus Chavez,54,,normal,RSSSF
+2014-0015,Cusco FC,Ramon Rodriguez,59,,penalti,RSSSF
+2014-0015,Cusco FC,Alfredo Ramua,81,,normal,RSSSF
+2014-0016,Los Caimanes,Roberto Jimenez,44,,penalti,RSSSF
+2014-0017,UTC,Giancarlo Carmona,50,,normal,RSSSF
+2014-0017,UTC,Rafael Farfan,70,,normal,RSSSF
+2014-0017,UTC,Walter Vilchez,74,,normal,RSSSF
+2014-0017,Universidad San Martín,Aaron Ballon,38,,normal,RSSSF
+2014-0017,Universidad San Martín,Santiago Silva,67,,normal,RSSSF
+2014-0018,Cusco FC,Ramon Rodríguez,8,,normal,RSSSF
+2014-0018,Cusco FC,Alfredo Ramua,52,,penalti,RSSSF
+2014-0018,Cusco FC,Christian Vildoso,84,,normal,RSSSF
+2014-0018,Cusco FC,Horacio Benincasa,29,,contra,RSSSF
+2014-0019,César Vallejo,Andy Pando,33,,normal,RSSSF
+2014-0019,Los Caimanes,Daniel Hidalgo,56,,normal,RSSSF
+2014-0020,Juan Aurich,German Pacheco,42,,normal,RSSSF
+2014-0020,Juan Aurich,German Pacheco,57,,normal,RSSSF
+2014-0020,Juan Aurich,German Pacheco,75,,normal,RSSSF
+2014-0020,León de Huánuco,Johan Fano,19,,normal,RSSSF
+2014-0020,León de Huánuco,Carlos Preciado,63,,normal,RSSSF
+2014-0021,Universitario,Antonio Gonzales,79,,normal,RSSSF
+2014-0021,Melgar,Minzun Quina,92,,normal,RSSSF
+2014-0022,Sporting Cristal,Carlos Lobaton,14,,normal,RSSSF
+2014-0022,Sporting Cristal,Carlos Lobaton,55,,penalti,RSSSF
+2014-0022,Sporting Cristal,Irven Ávila,48,,normal,RSSSF
+2014-0022,Sporting Cristal,Irven Ávila,52,,normal,RSSSF
+2014-0022,Sporting Cristal,Maximiliano Núñez,58,,normal,RSSSF
+2014-0022,Unión Comercio,Antonio Meza_Cuadra,,,normal,RSSSF
+2014-0022,Unión Comercio,Cristian Bogado,79,,normal,RSSSF
+2014-0023,Cienciano,Ricardo Caldas,27,,normal,RSSSF
+2014-0024,San Simón,Jesús Rey,91,,normal,RSSSF
+2014-0024,Alianza Lima,Gabriel Costa,66,,penalti,RSSSF
+2014-0024,Alianza Lima,Gabriel Costa,69,,normal,RSSSF
+2014-0025,Universidad San Martín,Luis Perea,50,,normal,RSSSF
+2014-0026,UTC,Gianfranco Labarthe,11,,normal,RSSSF
+2014-0026,UTC,Gianfranco Labarthe,20,,normal,RSSSF
+2014-0026,Los Caimanes,Roberto Jimenez,32,,normal,RSSSF
+2014-0027,León de Huánuco,Johan Fano,87,,penalti,RSSSF
+2014-0028,Ayacucho,Andres Arroyave,48,,normal,RSSSF
+2014-0028,Sporting Cristal,Irven Avila,42,,normal,RSSSF
+2014-0028,Sporting Cristal,Irven Avila,80,,normal,RSSSF
+2014-0028,Sporting Cristal,Carlos Lobaton,52,,normal,RSSSF
+2014-0029,Juan Aurich,Rodrigo Cuba,50,,normal,RSSSF
+2014-0029,Juan Aurich,Christian Ramos,60,,normal,RSSSF
+2014-0029,Juan Aurich,German Pacheco,61,,normal,RSSSF
+2014-0029,Juan Aurich,German Pacheco,78,,normal,RSSSF
+2014-0030,Alianza Lima,Luis Trujillo,76,,normal,RSSSF
+2014-0031,Melgar,Ysrael Zuñiga,28,,normal,RSSSF
+2014-0031,Melgar,Alejandro Hohberg,73,,penalti,RSSSF
+2014-0031,César Vallejo,Ronald Quinteros,70,,normal,RSSSF
+2014-0032,Cienciano,Gary Correa,57,,normal,RSSSF
+2014-0033,Unión Comercio,Antonio Meza_Cuadra,59,,normal,RSSSF
+2014-0034,Sport Huancayo,Victor Rossel,88,,penalti,RSSSF
+2014-0034,UTC,Miguel Mostto,48,,normal,RSSSF
+2014-0035,César Vallejo,Andy Pando,21,,normal,RSSSF
+2014-0036,Universitario,Cris Martinez,76,,normal,RSSSF
+2014-0036,Universidad San Martín,Luis Perea,32,,normal,RSSSF
+2014-0037,San Simón,Luis Ferreira,74,,normal,RSSSF
+2014-0037,Juan Aurich,Oscar Vilchez,25,,normal,RSSSF
+2014-0037,Juan Aurich,Daniel Pelaez,60,,normal,RSSSF
+2014-0037,Juan Aurich,Roberto Ovelar,90,,normal,RSSSF
+2014-0038,Los Caimanes,Juan Vergara,85,,normal,RSSSF
+2014-0039,Sporting Cristal,Carlos Lobaton,46,,normal,RSSSF
+2014-0039,Sporting Cristal,Irven Avila,50,,normal,RSSSF
+2014-0039,Alianza Lima,Juan Gonzales_Vigil,5,,normal,RSSSF
+2014-0039,Alianza Lima,Pablo Miguez,55,,normal,RSSSF
+2014-0040,Cusco FC,Jahirsino Baylon,16,,normal,RSSSF
+2014-0040,León de Huánuco,Carlos Preciado,10,,normal,RSSSF
+2014-0040,León de Huánuco,Diego Manicero,84,,normal,RSSSF
+2014-0040,León de Huánuco,Johan Fano,92,,normal,RSSSF
+2014-0041,Universidad San Martín,Luis Perea,91,,penalti,RSSSF
+2014-0042,Sport Huancayo,Daniel Morales,5,,normal,RSSSF
+2014-0042,Sport Huancayo,Ronal Celiz,82,,penalti,RSSSF
+2014-0042,César Vallejo,Daniel Chavez,73,,normal,RSSSF
+2014-0042,César Vallejo,Andy Pando,78,,normal,RSSSF
+2014-0043,San Simón,Jesus Rey,26,,normal,RSSSF
+2014-0043,San Simón,Gonzalo Maulella,37,,contra,RSSSF
+2014-0043,Cusco FC,Digno Gonzales,66,,normal,RSSSF
+2014-0044,Juan Aurich,Rodrigo Cuba,1,,normal,RSSSF
+2014-0044,Juan Aurich,Edgar Balbuena,32,,penalti,RSSSF
+2014-0044,Juan Aurich,Junior Viza,40,,normal,RSSSF
+2014-0044,Juan Aurich,Oscar Vilchez,55,,normal,RSSSF
+2014-0044,Juan Aurich,Roberto Merino,93,,normal,RSSSF
+2014-0044,Sporting Cristal,Maximiliano Nuñez,49,,normal,RSSSF
+2014-0045,Alianza Lima,Walter Ibañez,81,,penalti,RSSSF
+2014-0045,Alianza Lima,Wilmer Aguirre,90,,normal,RSSSF
+2014-0046,León de Huánuco,Carlos Preciado,13,,normal,RSSSF
+2014-0046,León de Huánuco,Damian Ismodes,37,,normal,RSSSF
+2014-0046,León de Huánuco,Johan Fano,43,,penalti,RSSSF
+2014-0049,Cusco FC,Jahirsino Baylon,49,,normal,RSSSF
+2014-0049,Cusco FC,Alfredo Ramua,79,,normal,RSSSF
+2014-0049,Juan Aurich,Hernan Rengifo,33,,normal,RSSSF
+2014-0049,Juan Aurich,German Pacheco,43,,normal,RSSSF
+2014-0050,Sporting Cristal,Paolo De la Haza,49,,normal,RSSSF
+2014-0050,San Simón,Miguel Silva,53,,normal,RSSSF
+2014-0052,César Vallejo,Emiliano Ciucci,33,,normal,RSSSF
+2014-0052,César Vallejo,Andy Pando,68,,normal,RSSSF
+2014-0052,César Vallejo,Daniel Chavez,92,,normal,RSSSF
+2014-0054,Los Caimanes,Roberto Jimenez,11,,normal,RSSSF
+2014-0054,Los Caimanes,Gerardo Vonder_Putten,35,,normal,RSSSF
+2014-0054,Cienciano,josias Cardoso,58,,normal,RSSSF
+2014-0055,Ayacucho,Amilton Prado,26,,normal,RSSSF
+2014-0055,Alianza Lima,Mauro Guevgeozian,30,,normal,RSSSF
+2014-0056,Universitario,Christofer Gonzales,15,,normal,RSSSF
+2014-0056,Sport Huancayo,Juan Mayo,21,,normal,RSSSF
+2014-0056,Sport Huancayo,Blas Lopez,43,,penalti,RSSSF
+2014-0056,Sport Huancayo,Blas Lopez,78,,normal,RSSSF
+2014-0057,Los Caimanes,Moises Cabada,35,,normal,RSSSF
+2014-0057,Los Caimanes,Saulo Aponte,81,,normal,RSSSF
+2014-0057,Sport Huancayo,Gandi Espinoza,69,,normal,RSSSF
+2014-0057,Sport Huancayo,Ainner Figueroa,91,,normal,RSSSF
+2014-0058,César Vallejo,Ronald Quinteros,12,,normal,RSSSF
+2014-0058,Universitario,Christopher Gonzales,48,,penalti,RSSSF
+2014-0059,Ayacucho,Carlos Orejuela,53,,normal,RSSSF
+2014-0059,Ayacucho,Carlos Orejuela,76,,normal,RSSSF
+2014-0059,Ayacucho,Fernando Oliveira,67,,normal,RSSSF
+2014-0059,Juan Aurich,Roberto Ovelar,69,,normal,RSSSF
+2014-0059,Juan Aurich,Edgar Balbuena,90,,penalti,RSSSF
+2014-0061,Melgar,Bernardo Cuesta,23,,normal,RSSSF
+2014-0061,Melgar,Ysrael Zuñiga,78,,normal,RSSSF
+2014-0061,Melgar,Renzo Valdes,89,,normal,RSSSF
+2014-0062,Unión Comercio,Joao Villamarin,67,,penalti,RSSSF
+2014-0063,Cienciano,Gary Correa,51,,penalti,RSSSF
+2014-0063,Cienciano,Martin Icart,55,,normal,RSSSF
+2014-0063,Cienciano,Claudio Rivero,58,,normal,RSSSF
+2014-0064,Cusco FC,Ramon Rodriguez,40,,penalti,RSSSF
+2014-0064,Cusco FC,Victor Ferreira,71,,penalti,RSSSF
+2014-0064,Cusco FC,Cesar Ortiz,84,,normal,RSSSF
+2014-0065,UTC,Manuel Corrales,94,,normal,RSSSF
+2014-0066,San Simón,Daniel Ferreira,62,,normal,RSSSF
+2014-0066,San Simón,Jesus Rey,86,,normal,RSSSF
+2014-0066,Ayacucho,Yoshiro Salazar,48,,normal,RSSSF
+2014-0066,Ayacucho,Yoshiro Salazar,73,,normal,RSSSF
+2014-0067,Sport Huancayo,Ivan Chumpitaz,15,,normal,RSSSF
+2014-0067,Sport Huancayo,Victor Rossel,67,,normal,RSSSF
+2014-0067,Melgar,Ysrael Zuñiga,40,,normal,RSSSF
+2014-0067,Melgar,Ysrael Zuñiga,91,,normal,RSSSF
+2014-0068,Universidad San Martín,Hernan Hinostroza,21,,normal,RSSSF
+2014-0068,Universidad San Martín,Luis Perea,36,,normal,RSSSF
+2014-0068,César Vallejo,Ronald Quinteros,77,,normal,RSSSF
+2014-0069,Cusco FC,Victor Ferreira,13,,normal,RSSSF
+2014-0069,Cusco FC,Gonzalo Maulella,53,,normal,RSSSF
+2014-0069,Cusco FC,Alfredo Ramua,81,,normal,RSSSF
+2014-0070,León de Huánuco,Johan Fano,34,,normal,RSSSF
+2014-0070,Sporting Cristal,Pierre Larrauri,85,,normal,RSSSF
+2014-0071,Juan Aurich,Roberto Ovelar,87,,normal,RSSSF
+2014-0071,Alianza Lima,Mauro Guevgeozian,26,,normal,RSSSF
+2014-0071,Alianza Lima,Mauro Guevgeozian,65,,normal,RSSSF
+2014-0071,Alianza Lima,Israel Kahn,63,,normal,RSSSF
+2014-0073,Cienciano,Gary Correa,73,,penalti,RSSSF
+2014-0073,Sport Huancayo,Victor Rossel,43,,normal,RSSSF
+2014-0073,Sport Huancayo,Jankarlo Chirinos,92,,normal,RSSSF
+2014-0074,Ayacucho,carlos Orejuela,11,,normal,RSSSF
+2014-0074,Ayacucho,carlos Orejuela,15,,normal,RSSSF
+2014-0075,Los Caimanes,Roberto Jimenez,63,,penalti,RSSSF
+2014-0075,Los Caimanes,Roberto Jimenez,74,,penalti,RSSSF
+2014-0075,César Vallejo,Ronald Quinteros,8,,normal,RSSSF
+2014-0075,César Vallejo,Luis Tejada,49,,normal,RSSSF
+2014-0075,César Vallejo,Andy Pando,64,,normal,RSSSF
+2014-0077,Universidad San Martín,Luis Perea,29,,penalti,RSSSF
+2014-0077,Universidad San Martín,Luis Perea,58,,normal,RSSSF
+2014-0078,León de Huánuco,Anderson Santamaria,27,,normal,RSSSF
+2014-0078,Juan Aurich,German Pacheco,6,,normal,RSSSF
+2014-0079,Universitario,Raul Ruidiaz,76,,penalti,RSSSF
+2014-0080,Alianza Lima,Luis Trujillo,38,,normal,RSSSF
+2014-0080,Alianza Lima,Pablo Miguez,52,,normal,RSSSF
+2014-0081,Los Caimanes,Roberto Jimenez,45,,penalti,RSSSF
+2014-0081,UTC,Marcio Valverde,92,,normal,RSSSF
+2014-0082,San Simón,Jesus Rey,24,,normal,RSSSF
+2014-0082,León de Huánuco,Johan Fano,17,,normal,RSSSF
+2014-0082,León de Huánuco,Anderson Santamaria,52,,normal,RSSSF
+2014-0083,Sport Huancayo,Jankarlo Chirinos,32,,normal,RSSSF
+2014-0083,Sport Huancayo,Jankarlo Chirinos,45,,normal,RSSSF
+2014-0083,Sport Huancayo,Victor Rossel,93,,normal,RSSSF
+2014-0083,Universidad San Martín,Luis Perea,69,,normal,RSSSF
+2014-0083,Universidad San Martín,Santiago Silva,77,,normal,RSSSF
+2014-0084,Melgar,Usrael Zuñiga,34,,penalti,RSSSF
+2014-0085,Sporting Cristal,Horacio Calcaterra,12,,normal,RSSSF
+2014-0085,Sporting Cristal,Horacio Calcaterra,24,,normal,RSSSF
+2014-0085,Sporting Cristal,Irven Avila,18,,normal,RSSSF
+2014-0085,Sporting Cristal,Carlos Santillana,35,,normal,RSSSF
+2014-0085,Sporting Cristal,Maximiliano Nuñez,68,,normal,RSSSF
+2014-0085,Ayacucho,Carlos Gonzales,83,,normal,RSSSF
+2014-0086,Unión Comercio,Antonio Meza_Cuadra,11,,normal,RSSSF
+2014-0086,Unión Comercio,Joao Villamarin,30,,normal,RSSSF
+2014-0086,Unión Comercio,Joao Villamarin,44,,normal,RSSSF
+2014-0086,Juan Aurich,Roberto Merino,23,,normal,RSSSF
+2014-0086,Juan Aurich,Edgar Balbuena,53,,penalti,RSSSF
+2014-0087,Cusco FC,Gonzalo Maulella,31,,normal,RSSSF
+2014-0088,Universitario,Raul Ruidiaz,33,,normal,RSSSF
+2014-0088,Universitario,Edison Flores,55,,normal,RSSSF
+2014-0089,León de Huánuco,Carlos Preciado,63,,normal,RSSSF
+2014-0089,Cusco FC,Alfredo Ramua,92,,normal,RSSSF
+2014-0090,Melgar,Minzum Quina,56,,penalti,RSSSF
+2014-0090,Los Caimanes,Edson Aubert,46,,normal,RSSSF
+2014-0091,UTC,Jose Granda,1,,normal,RSSSF
+2014-0091,UTC,Luis Mayme,91,,penalti,RSSSF
+2014-0092,Alianza Lima,Mauro Guevgeozian,85,,normal,RSSSF
+2014-0093,Juan Aurich,German Pacheco,28,,normal,RSSSF
+2014-0093,Juan Aurich,German Pacheco,29,,normal,RSSSF
+2014-0093,Juan Aurich,Hernan Rengifo,34,,normal,RSSSF
+2014-0093,Juan Aurich,Hernan Rengifo,78,,normal,RSSSF
+2014-0094,Ayacucho,Fernando Oliveira,79,,normal,RSSSF
+2014-0094,Unión Comercio,Cristian Bogado,86,,penalti,RSSSF
+2014-0095,César Vallejo,Jorge Robles,2,,contra,RSSSF
+2014-0097,Melgar,Mario Soto,41,,normal,RSSSF
+2014-0097,Melgar,Victor Balta,63,,normal,RSSSF
+2014-0097,Melgar,Piero Alva,89,,normal,RSSSF
+2014-0098,Universitario,Raul Ruidiaz,89,,penalti,RSSSF
+2014-0098,UTC,Marcio Valverde,21,,penalti,RSSSF
+2014-0099,César Vallejo,Daniel Chavez,18,,normal,RSSSF
+2014-0099,César Vallejo,Donald Millan,43,,normal,RSSSF
+2014-0099,César Vallejo,Donald Millan,47,,normal,RSSSF
+2014-0099,César Vallejo,Ronald Quinteros,63,,normal,RSSSF
+2014-0099,César Vallejo,Luis Tejada,86,,normal,RSSSF
+2014-0100,Los Caimanes,Roberto Jimenez,49,,penalti,RSSSF
+2014-0100,Universidad San Martín,Carlos Ascues,40,,normal,RSSSF
+2014-0100,Universidad San Martín,Hernan Hinostroza,68,,normal,RSSSF
+2014-0100,Universidad San Martín,Luis Perea,78,,normal,RSSSF
+2014-0100,Universidad San Martín,Raziel Garcia,91,,normal,RSSSF
+2014-0101,Cusco FC,Gonzalo Maulella,64,,normal,RSSSF
+2014-0102,Unión Comercio,Walter Moreno,25,,normal,RSSSF
+2014-0102,Alianza Lima,Walter Ibañez,19,,penalti,RSSSF
+2014-0103,Ayacucho,Henry Colan,48,,normal,RSSSF
+2014-0103,León de Huánuco,Guillermo Tomasevich,36,,penalti,RSSSF
+2014-0103,León de Huánuco,Fabio Ramos,54,,normal,RSSSF
+2014-0104,Sporting Cristal,Irven Avila,59,,normal,RSSSF
+2014-0104,Sporting Cristal,Carlos Lobaton,62,,normal,RSSSF
+2014-0105,Universidad San Martín,Josepmir Ballon,83,,normal,RSSSF
+2014-0105,Universidad San Martín,Luis Perea,92,,penalti,RSSSF
+2014-0105,Universidad San Martín,Raziel Garcia,94,,normal,RSSSF
+2014-0105,Melgar,Piero Alva,67,,normal,RSSSF
+2014-0106,César Vallejo,Luis Tejada,62,,normal,RSSSF
+2014-0106,César Vallejo,Daniel Chavez,70,,normal,RSSSF
+2014-0107,Los Caimanes,Renzo Guevara,17,,normal,RSSSF
+2014-0107,Los Caimanes,Roberto Jimenez,22,,penalti,RSSSF
+2014-0107,Los Caimanes,Angel Ojeda,94,,normal,RSSSF
+2014-0108,León de Huánuco,Guillermo Tomasevich,11,,normal,RSSSF
+2014-0108,León de Huánuco,Guillermo Tomasevich,46,,normal,RSSSF
+2014-0108,León de Huánuco,Fabio Ramos,34,,normal,RSSSF
+2014-0108,León de Huánuco,Carlos Preciado,63,,normal,RSSSF
+2014-0108,Unión Comercio,Luis Laguna,25,,normal,RSSSF
+2014-0108,Unión Comercio,Luis Laguna,53,,normal,RSSSF
+2014-0108,Unión Comercio,Jesus Chavez,82,,normal,RSSSF
+2014-0109,Juan Aurich,Hernan Rengifo,70,,normal,RSSSF
+2014-0110,Alianza Lima,Walter Ibañez,11,,penalti,RSSSF
+2014-0110,Alianza Lima,Mauro Guevgeozian,29,,normal,RSSSF
+2014-0110,Alianza Lima,Mauro Guevgeozian,50,,normal,RSSSF
+2014-0110,Alianza Lima,Junior Ponce,79,,penalti,RSSSF
+2014-0111,San Simón,Oscar Diaz,11,,normal,RSSSF
+2014-0111,San Simón,Jose Mendoza,49,,normal,RSSSF
+2014-0111,Sporting Cristal,Luis Ugarelli,30,,normal,RSSSF
+2014-0112,Sport Huancayo,Victor Rossel,39,,penalti,RSSSF
+2014-0113,Alianza Lima,Koichi Aparicio,85,,normal,RSSSF
+2014-0113,Alianza Lima,Mauro Guevgeozian,91,,normal,RSSSF
+2014-0113,Alianza Lima,Mauricio Montes,111,,normal,RSSSF
+2014-0113,Universidad San Martín,Luis Perea,17,,penalti,RSSSF
+2014-0113,Universidad San Martín,Santiago Silva,29,,normal,RSSSF
+2014-0113,Universidad San Martín,Benjamin Ubierna,113,,normal,RSSSF
+2015-0001,UTC,Victor Rossel,63,,normal,RSSSF
+2015-0002,Alianza Atlético,Junior Aguirre,15,,normal,RSSSF
+2015-0002,Alianza Atlético,Roberto Jiménez,81,,normal,RSSSF
+2015-0002,César Vallejo,Daniel Chavez,59,,normal,RSSSF
+2015-0002,César Vallejo,Donald Millan,70,,penalti,RSSSF
+2015-0002,César Vallejo,Emiliano Ciucci,83,,normal,RSSSF
+2015-0003,Sport Huancayo,Antonio Meza_Cuadra,35,,normal,RSSSF
+2015-0003,Sport Huancayo,Antonio Meza_Cuadra,75,,normal,RSSSF
+2015-0003,Alianza Lima,Osnar Noronha,88,,normal,RSSSF
+2015-0004,Sporting Cristal,Cesar Pereyra,5,,normal,RSSSF
+2015-0004,Sporting Cristal,Cesar Pereyra,45,1,normal,RSSSF
+2015-0004,Sporting Cristal,Cesar Pereyra,78,,normal,RSSSF
+2015-0004,Sporting Cristal,Josepmir Ballon,8,,normal,RSSSF
+2015-0004,Sporting Cristal,Josué Estrada,86,,normal,RSSSF
+2015-0005,Universidad San Martín,Aldo Corzo,37,,normal,RSSSF
+2015-0006,Unión Comercio,Lionard Pajoy,27,,normal,RSSSF
+2015-0006,Unión Comercio,Lionard Pajoy,35,,penalti,RSSSF
+2015-0006,Unión Comercio,Lionard Pajoy,45,,normal,RSSSF
+2015-0006,Unión Comercio,Lionard Pajoy,54,,normal,RSSSF
+2015-0006,Sport Loreto,Diego Mayora,32,,normal,RSSSF
+2015-0006,Sport Loreto,Diego Mayora,57,,normal,RSSSF
+2015-0007,Cienciano,Carlos Orejuela,30,,penalti,RSSSF
+2015-0007,Cienciano,Carlos Orejuela,38,,normal,RSSSF
+2015-0007,Cienciano,Edson Uribe,74,,penalti,RSSSF
+2015-0008,Universitario,Carlos Grossmüller,20,,normal,RSSSF
+2015-0009,Ayacucho,Henry Colan,25,,normal,RSSSF
+2015-0009,Sport Huancayo,Antonio Meza_Cuadra,50,,normal,RSSSF
+2015-0009,Sport Huancayo,Kleyr Vieira,77,,normal,RSSSF
+2015-0010,Sporting Cristal,Carlos Lobaton,36,,normal,RSSSF
+2015-0011,César Vallejo,Donald Millan,16,,normal,RSSSF
+2015-0011,César Vallejo,Rinaldo Cruzado,35,,normal,RSSSF
+2015-0011,César Vallejo,Daniel Chavez,42,,penalti,RSSSF
+2015-0011,César Vallejo,Miguel Silva,88,,normal,RSSSF
+2015-0011,UTC,Manuel Tejada,17,,normal,RSSSF
+2015-0013,Cusco FC,Juan Lojas,22,,normal,RSSSF
+2015-0013,Cusco FC,Ramon Rodríguez,24,,normal,RSSSF
+2015-0013,Cusco FC,Ramon Rodríguez,64,,normal,RSSSF
+2015-0013,Cusco FC,Edson Aubert,84,,normal,RSSSF
+2015-0014,León de Huánuco,Maximiliano Giusti,60,,normal,RSSSF
+2015-0014,León de Huánuco,Maximiliano Giusti,70,,normal,RSSSF
+2015-0014,Alianza Atlético,Saulo Aponte,80,,normal,RSSSF
+2015-0015,Unión Comercio,Lionard Pajoy,73,,normal,RSSSF
+2015-0015,Unión Comercio,Lionard Pajoy,75,,normal,RSSSF
+2015-0015,Unión Comercio,Mario Velarde,89,,normal,RSSSF
+2015-0015,Unión Comercio,Gonzalo Maulella,55,,contra,RSSSF
+2015-0015,Ayacucho,Miguel Torres,14,,normal,RSSSF
+2015-0016,Deportivo Municipal,Guillermo Maidana,51,,penalti,RSSSF
+2015-0016,Juan Aurich,Junior Ross,72,,normal,RSSSF
+2015-0017,Melgar,Israel Zúñiga,27,,normal,RSSSF
+2015-0017,Melgar,Alexis Arias,64,,normal,RSSSF
+2015-0017,Sporting Cristal,Sergio Blanco,14,,normal,RSSSF
+2015-0018,Alianza Lima,Mauro Guevgeozian,70,,normal,RSSSF
+2015-0019,Cienciano,Luis Alvarez,27,,contra,RSSSF
+2015-0020,César Vallejo,Emiliano Ciucci,1,,normal,RSSSF
+2015-0020,César Vallejo,Luis Cardoza,4,,normal,RSSSF
+2015-0020,César Vallejo,Daniel Chavez,50,,normal,RSSSF
+2015-0020,León de Huánuco,Anderson Santamaría,44,,normal,RSSSF
+2015-0021,Universitario,Christofer Gonzales,27,,normal,RSSSF
+2015-0021,Universitario,Liber Quiñónez,68,,normal,RSSSF
+2015-0021,UTC,Victor Rossel,52,,normal,RSSSF
+2015-0022,Alianza Atlético,Roberto Jimenez,33,,normal,RSSSF
+2015-0022,Cusco FC,Ray Sandoval,9,,normal,RSSSF
+2015-0022,Cusco FC,Ray Sandoval,78,,normal,RSSSF
+2015-0024,UTC,Ryan Salazar,39,,normal,RSSSF
+2015-0024,UTC,Victor Rossel,47,,normal,RSSSF
+2015-0025,Universidad San Martín,Alejandro Hohberg,43,,normal,RSSSF
+2015-0026,Ayacucho,Henry Colan,53,,normal,RSSSF
+2015-0026,Ayacucho,Guillermo Tomasevich,61,,normal,RSSSF
+2015-0026,Ayacucho,Mario Villasantti,72,,penalti,RSSSF
+2015-0026,Ayacucho,Johan Pineda,84,,contra,RSSSF
+2015-0027,Sport Huancayo,Antonio Meza_Cuadra,41,,normal,RSSSF
+2015-0027,Sport Huancayo,Antonio Meza_Cuadra,67,,normal,RSSSF
+2015-0028,Juan Aurich,Rodrigo Cuba,6,,normal,RSSSF
+2015-0028,Juan Aurich,Hernan Rengifo,37,,normal,RSSSF
+2015-0028,Sporting Cristal,Diego Manicero,13,,normal,RSSSF
+2015-0028,Sporting Cristal,Diego Manicero,45,2,normal,RSSSF
+2015-0028,Sporting Cristal,Renzo Sheput,65,,penalti,RSSSF
+2015-0029,Deportivo Municipal,Juan Gonzales_Vigil,93,,normal,RSSSF
+2015-0031,César Vallejo,Luis Cardoza,61,,normal,RSSSF
+2015-0032,Melgar,Mimzum Quina,4,,normal,RSSSF
+2015-0032,Melgar,John Galliquio,42,,normal,RSSSF
+2015-0032,Juan Aurich,Nelinho Quina,82,,contra,RSSSF
+2015-0033,Alianza Atlético,Jose Mesarina,3,,normal,RSSSF
+2015-0033,Alianza Atlético,Jhon Valencia,89,,normal,RSSSF
+2015-0033,Universitario,Carlos Grossmüller,86,,penalti,RSSSF
+2015-0034,Alianza Lima,Christian Cueva,37,,penalti,RSSSF
+2015-0034,Alianza Lima,Gabriel Costa,40,,normal,RSSSF
+2015-0034,Alianza Lima,Fernando Canales,48,,normal,RSSSF
+2015-0034,Ayacucho,Henry Colan,75,,normal,RSSSF
+2015-0035,Melgar,Omar Fernandez,32,,normal,RSSSF
+2015-0035,Melgar,Omar Fernandez,85,,normal,RSSSF
+2015-0035,Melgar,Israel Zúñiga,73,,normal,RSSSF
+2015-0035,Deportivo Municipal,Luis Garcia,35,,normal,RSSSF
+2015-0036,César Vallejo,Mauricio Montes,40,,normal,RSSSF
+2015-0036,César Vallejo,Daniel Chavez,45,1,normal,RSSSF
+2015-0036,César Vallejo,Emiliano Ciucci,63,,normal,RSSSF
+2015-0036,César Vallejo,Miguel Silva,77,,normal,RSSSF
+2015-0037,Cienciano,Carlos Orejuela,71,,normal,RSSSF
+2015-0037,Cienciano,Gino Guerrero,91,,normal,RSSSF
+2015-0038,León de Huánuco,Anderson Santamaría,13,,normal,RSSSF
+2015-0038,León de Huánuco,Maximiliano Giusti,78,,normal,RSSSF
+2015-0039,Sporting Cristal,Luis Abram,11,,normal,RSSSF
+2015-0039,Sporting Cristal,Josue Estrada,56,,normal,RSSSF
+2015-0039,Universidad San Martín,Maximiliano Velasco,41,,normal,RSSSF
+2015-0040,Sport Loreto,Danny Kong,65,,normal,RSSSF
+2015-0040,Sport Huancayo,Daniel Morales,50,,normal,RSSSF
+2015-0040,Sport Huancayo,Daniel Morales,85,,normal,RSSSF
+2015-0041,UTC,Victor Rossel,23,,normal,RSSSF
+2015-0041,León de Huánuco,Maximiliano Giusti,28,,normal,RSSSF
+2015-0041,León de Huánuco,Jeison Quiñónez,35,,normal,RSSSF
+2015-0041,León de Huánuco,Jeison Quiñónez,60,,normal,RSSSF
+2015-0042,Universidad San Martín,Maximiliano Velasco,45,,normal,RSSSF
+2015-0042,Universidad San Martín,Gabriel Carabajal,63,,normal,RSSSF
+2015-0042,Universidad San Martín,Carlo Urquiaga,19,,contra,RSSSF
+2015-0043,Ayacucho,Henry Colan,57,,normal,RSSSF
+2015-0043,Alianza Lima,Osnar Noronha,32,,normal,RSSSF
+2015-0043,Alianza Lima,Gabriel Costa,44,,normal,RSSSF
+2015-0043,Alianza Lima,Christian Cueva,50,,normal,RSSSF
+2015-0044,Deportivo Municipal,Damian Ismodes,10,,normal,RSSSF
+2015-0044,Deportivo Municipal,Nelinho Quina,8,,contra,RSSSF
+2015-0045,Sport Huancayo,Antonio Meza_Cuadra,71,,normal,RSSSF
+2015-0046,Cusco FC,Juan Lojas,5,,normal,RSSSF
+2015-0046,Cusco FC,Alfredo Ramua,34,,penalti,RSSSF
+2015-0046,Cusco FC,Cesar Ortiz,48,,normal,RSSSF
+2015-0046,César Vallejo,Daniel Chavez,92,,normal,RSSSF
+2015-0047,Universitario,Liber Quiñónez,1,,normal,RSSSF
+2015-0047,Universitario,Juan Gutierrez,64,,normal,RSSSF
+2015-0047,Universitario,Edison Flores,89,,normal,RSSSF
+2015-0048,Juan Aurich,Luis Tejada,53,,normal,RSSSF
+2015-0048,Cienciano,Mario Tajima,38,,normal,RSSSF
+2015-0049,Unión Comercio,Lionard Pajoy,76,,normal,RSSSF
+2015-0050,César Vallejo,Luis Cardoza,80,,normal,RSSSF
+2015-0050,César Vallejo,Rinaldo Cruzado,88,,normal,RSSSF
+2015-0050,Universitario,Juan Gutierrez,37,,normal,RSSSF
+2015-0051,Sport Loreto,Diego Mayora,18,,normal,RSSSF
+2015-0051,Sport Loreto,Diego Mayora,50,,normal,RSSSF
+2015-0051,Sport Loreto,Anthony Velja,60,,normal,RSSSF
+2015-0051,Sport Loreto,Nelson Gonzales,73,,normal,RSSSF
+2015-0051,Ayacucho,Cristofer Soto,7,,normal,RSSSF
+2015-0052,Melgar,Omar Fernandez,39,,normal,RSSSF
+2015-0052,Melgar,Omar Fernandez,54,,normal,RSSSF
+2015-0052,Melgar,Raul Ruidiaz,49,,normal,RSSSF
+2015-0052,Universidad San Martín,Maximiliano Velasco,48,,normal,RSSSF
+2015-0052,Universidad San Martín,Edgar Villamarin,78,,contra,RSSSF
+2015-0054,León de Huánuco,Maximiliano Giusti,18,,normal,RSSSF
+2015-0054,Cusco FC,Danilo Carando,21,,normal,RSSSF
+2015-0054,Cusco FC,Danilo Carando,58,,normal,RSSSF
+2015-0055,Juan Aurich,Gianmarco Gambetta,34,,normal,RSSSF
+2015-0055,Juan Aurich,Junior Ross,44,,normal,RSSSF
+2015-0056,León de Huánuco,Oshiro Takeuchi,81,,normal,RSSSF
+2015-0056,César Vallejo,Ronald Quinteros,9,,normal,RSSSF
+2015-0056,César Vallejo,Donald Millan,34,,normal,RSSSF
+2015-0056,César Vallejo,Mauricio Montes,40,,normal,RSSSF
+2015-0057,Universidad San Martín,Maximiliano Velasco,65,,normal,RSSSF
+2015-0057,Universidad San Martín,Maximiliano Velasco,84,,normal,RSSSF
+2015-0057,Cienciano,Carlos Orejuela,30,,normal,RSSSF
+2015-0058,Sporting Cristal,Josué Estrada,52,,normal,RSSSF
+2015-0058,Sporting Cristal,Sergio Blanco,91,,normal,RSSSF
+2015-0059,UTC,Felix Uculmana,43,,normal,RSSSF
+2015-0060,Cusco FC,Alfredo Ramua,15,,normal,RSSSF
+2015-0061,Ayacucho,Gonzalo Maulilla,5,,normal,RSSSF
+2015-0061,Unión Comercio,Jesús Arrieta,67,,normal,RSSSF
+2015-0062,Alianza Lima,Christian Cueva,5,,penalti,RSSSF
+2015-0062,Alianza Lima,Christian Cueva,55,,normal,RSSSF
+2015-0062,Alianza Lima,Koichi Aparicio,24,,normal,RSSSF
+2015-0062,Alianza Lima,Julio Landauri,48,,normal,RSSSF
+2015-0063,Juan Aurich,Hernan Rengifo,4,,normal,RSSSF
+2015-0063,Juan Aurich,Luis Tejada,18,,normal,RSSSF
+2015-0063,Juan Aurich,Luis Tejada,47,,normal,RSSSF
+2015-0063,Juan Aurich,Luis Tejada,49,,normal,RSSSF
+2015-0063,Juan Aurich,German Pacheco,66,,normal,RSSSF
+2015-0063,Deportivo Municipal,Masakatsu Sawa,84,,normal,RSSSF
+2015-0064,Sport Huancayo,Ever Chavez,55,,normal,RSSSF
+2015-0064,Ayacucho,Cristofer Soto,91,,normal,RSSSF
+2015-0065,Unión Comercio,Mario Velarde,38,,normal,RSSSF
+2015-0065,Unión Comercio,Alexander Sanchez,54,,normal,RSSSF
+2015-0065,Unión Comercio,Miguel Trauco,61,,normal,RSSSF
+2015-0065,Alianza Lima,Gabriel Costa,43,,normal,RSSSF
+2015-0065,Alianza Lima,Gabriel Costa,83,,normal,RSSSF
+2015-0066,César Vallejo,Rinaldo Cruzado,14,,normal,RSSSF
+2015-0066,César Vallejo,Hansell Riojas,77,,normal,RSSSF
+2015-0067,Melgar,Aldair Perleche,48,,contra,RSSSF
+2015-0068,Universitario,German Alemanno,89,,normal,RSSSF
+2015-0068,Cusco FC,Brian Sarmiento,44,,normal,RSSSF
+2015-0068,Cusco FC,Danilo Carando,49,,normal,RSSSF
+2015-0068,Cusco FC,Alfredo Ramua,60,,normal,RSSSF
+2015-0068,Cusco FC,Raul Fernandez,2,,contra,RSSSF
+2015-0069,Cienciano,Mario Tajima,58,,normal,RSSSF
+2015-0070,León de Huánuco,Maximiliano Giusti,48,,normal,RSSSF
+2015-0070,León de Huánuco,Jean Tragodara,68,,normal,RSSSF
+2015-0071,Universidad San Martín,Alejandro Hohberg,71,,normal,RSSSF
+2015-0072,Sporting Cristal,Renzo Sheput,53,,normal,RSSSF
+2015-0073,Universidad San Martín,Maximiliano Velasco,80,,normal,RSSSF
+2015-0074,Melgar,Ysrael Zuñiga,25,,normal,RSSSF
+2015-0074,Melgar,Raul Ruidiaz,59,,normal,RSSSF
+2015-0074,Melgar,Raul Ruidiaz,71,,normal,RSSSF
+2015-0074,Cienciano,Pier Larrauri,77,,normal,RSSSF
+2015-0075,León de Huánuco,Maximiliano Giusti,28,,normal,RSSSF
+2015-0075,León de Huánuco,Jeison Quiñonez,43,,normal,RSSSF
+2015-0075,Universitario,Horacio Benincasa,93,,normal,RSSSF
+2015-0076,César Vallejo,Jose Fernandez,55,,normal,RSSSF
+2015-0076,Alianza Atlético,Juan Velez,54,,normal,RSSSF
+2015-0076,Alianza Atlético,Juan Velez,67,,normal,RSSSF
+2015-0077,Cusco FC,Brian Sarmiento,4,,normal,RSSSF
+2015-0077,Cusco FC,Juan Lojas,43,,normal,RSSSF
+2015-0077,Cusco FC,Danilo Carando,66,,normal,RSSSF
+2015-0077,UTC,Pablo Lavandeira,84,,normal,RSSSF
+2015-0078,Alianza Lima,Christian Cueva,46,,normal,RSSSF
+2015-0078,Alianza Lima,Christian Cueva,60,,penalti,RSSSF
+2015-0080,Alianza Atlético,Jean Rodriguez,16,,normal,RSSSF
+2015-0080,Alianza Atlético,Roberto Jimenez,54,,normal,RSSSF
+2015-0080,Alianza Atlético,Janeiler Rivas,66,,normal,RSSSF
+2015-0080,Alianza Atlético,Axel Sanchez,84,,normal,RSSSF
+2015-0081,Cusco FC,Hugo Souza,36,,normal,RSSSF
+2015-0081,Cusco FC,Carlos Flores,87,,normal,RSSSF
+2015-0082,Alianza Lima,Marcos Miers,11,,normal,RSSSF
+2015-0082,Alianza Lima,Mauro Guevgeozian,74,,normal,RSSSF
+2015-0082,Universidad San Martín,Aldo Corzo,45,,normal,RSSSF
+2015-0083,Universidad San Martín,Alejandro Hohberg,43,,normal,RSSSF
+2015-0083,Universidad San Martín,Alejandro Hohberg,90,,normal,RSSSF
+2015-0083,Universidad San Martín,Federico Freire,82,,normal,RSSSF
+2015-0083,Alianza Lima,Roberto Guizasola,73,,normal,RSSSF
+2015-0083,Alianza Lima,Gabriel Costa,78,,normal,RSSSF
+2015-0083,Alianza Lima,Josimar Atoche,93,,normal,RSSSF
+2015-0084,César Vallejo,Donald Millan,45,2,penalti,RSSSF
+2015-0084,César Vallejo,Hansel Riojas,88,,normal,RSSSF
+2015-0085,Alianza Lima,Marcos Miers,20,,normal,RSSSF
+2015-0085,César Vallejo,Mauricio Montes,38,,normal,RSSSF
+2015-0085,César Vallejo,Victor Cedron,74,,normal,RSSSF
+2015-0085,César Vallejo,Daniel Chavez,86,,normal,RSSSF

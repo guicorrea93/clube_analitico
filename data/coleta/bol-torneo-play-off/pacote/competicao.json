@@ -1,0 +1,16 @@
+{
+ "slug": "bol-torneo-play-off",
+ "nome": "Torneo Play Off da Liga Boliviana",
+ "nome_curto": "Torneo Play Off",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "BOL",
+ "pais_nome": "Bolívia",
+ "regiao": null,
+ "confederacao": "CONMEBOL",
+ "rotulo_painel": "Torneo Play Off",
+ "menu_painel": "Bolívia · Torneo Play Off",
+ "do_painel": "do Torneo Play Off",
+ "o_painel": "o Torneo Play Off",
+ "observacao": "Torneo Play Off de la Liga (2008 e 2009) e Torneo de Invierno (2010): o terceiro torneio curto da liga profissional boliviana (LFPB), em mata-mata entre os clubes da 1ª divisão, com repescagem dos melhores perdedores; dava vaga na Libertadores (2008 e 2009) ou na Sul-Americana (2010), não o título de campeão boliviano (os campeonatos da temporada estão na bol-1)."
+}

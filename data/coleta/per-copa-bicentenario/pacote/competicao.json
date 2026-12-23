@@ -1,0 +1,16 @@
+{
+ "slug": "per-copa-bicentenario",
+ "nome": "Copa Bicentenario",
+ "nome_curto": "Copa Bicentenario",
+ "rotulo_painel": "Copa Bicentenario",
+ "menu_painel": "Peru · Copa Bicentenario",
+ "do_painel": "da Copa Bicentenario",
+ "o_painel": "a Copa Bicentenario",
+ "observacao": "Copa da FPF para os clubes da Liga1 e da Liga2, com vaga na Copa Sul-Americana e na Supercopa Peruana: 2019 (grupos e mata-mata) e 2021 (só mata-mata, em Lima e Callao). A de 2020 e a de 2022 foram canceladas, e a FPF a encerrou em 2023. Não é copa aberta (só Liga1 e Liga2): fica como copa da liga.",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "PER",
+ "pais_nome": "Peru",
+ "regiao": null,
+ "confederacao": "CONMEBOL"
+}

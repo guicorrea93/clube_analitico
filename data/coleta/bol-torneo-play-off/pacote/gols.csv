@@ -1,0 +1,259 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2008-0001,La Paz FC,Juan Eduardo Fierro,50,,normal,RSSSF
+2008-0001,San José,Martin Adrian Palavicini,30,,normal,RSSSF
+2008-0001,San José,Alex Rodrigo Da Rosa,55,,normal,RSSSF
+2008-0003,Real Mamoré,Jehanamed Castedo,45,,normal,RSSSF
+2008-0003,Real Mamoré,Richard Sandro Uriona,79,,penalti,RSSSF
+2008-0003,Real Mamoré,Daniel Antonio Palacios,89,,normal,RSSSF
+2008-0004,Real Potosí,Luis Hernan Sillero,5,,normal,RSSSF
+2008-0004,Real Potosí,Gonzalo German Galindo,53,,normal,RSSSF
+2008-0004,Real Potosí,Gerardo Cesar Yecerotte,66,,normal,RSSSF
+2008-0004,Real Potosí,Gerardo Cesar Yecerotte,70,,normal,RSSSF
+2008-0004,Universitario de Sucre,Carlos Federico Castilla,33,,normal,RSSSF
+2008-0004,Universitario de Sucre,Jaime Robles Cespedes,69,,normal,RSSSF
+2008-0005,Aurora,German Gabriel Leonforte,17,,normal,RSSSF
+2008-0006,Blooming,Carlos Enrique Saucedo,57,,normal,RSSSF
+2008-0006,Blooming,Luis Carlos Vieira,85,,normal,RSSSF
+2008-0006,Blooming,Luis Carlos Vieira,89,,normal,RSSSF
+2008-0006,Oriente Petrolero,Jhasmani Campos,35,,normal,RSSSF
+2008-0006,Oriente Petrolero,Eduardo Marcelo Aguirre,54,,normal,RSSSF
+2008-0006,Oriente Petrolero,Eduardo Marcelo Aguirre,66,,penalti,RSSSF
+2008-0007,Aurora,Alberto Javier Ortega,60,,normal,RSSSF
+2008-0007,Jorge Wilstermann,Amilcar Alvaro Sanchez,14,,normal,RSSSF
+2008-0007,Jorge Wilstermann,Raul Bernardo Aguirre,72,,normal,RSSSF
+2008-0007,Jorge Wilstermann,Ezequiel Roberto Arguello,79,,normal,RSSSF
+2008-0009,Oriente Petrolero,Juan Fernando Grabowski,15,,normal,RSSSF
+2008-0009,Blooming,Luis Carlos Vieira,59,,normal,RSSSF
+2008-0009,Blooming,Carlos Enrique Saucedo,83,,normal,RSSSF
+2008-0010,San José,Alex Rodrigo Da Rosa,89,,normal,RSSSF
+2008-0010,La Paz FC,Helmut Enrique Gutierrez,11,,normal,RSSSF
+2008-0010,La Paz FC,Helmut Enrique Gutierrez,74,,normal,RSSSF
+2008-0010,La Paz FC,Edgar Marcelo Escalante,64,,normal,RSSSF
+2008-0011,The Strongest,Jaime Cardozo,90,3,normal,RSSSF
+2008-0011,Bolívar,Arnulfo Valentierra,14,,normal,RSSSF
+2008-0011,Bolívar,Joaquin Botero,50,,normal,RSSSF
+2008-0012,Universitario de Sucre,Pedro Zabala,9,,normal,RSSSF
+2008-0012,Universitario de Sucre,Jose Luis Chavez,60,,normal,RSSSF
+2008-0012,Real Potosí,Nicolas Suarez,19,,normal,RSSSF
+2008-0012,Real Potosí,Roberto Carlos Correa,65,,normal,RSSSF
+2008-0013,Oriente Petrolero,Elison Facundo Dos Santos,20,,normal,RSSSF
+2008-0013,Oriente Petrolero,Elison Facundo Dos Santos,77,,normal,RSSSF
+2008-0013,Oriente Petrolero,Elison Facundo Dos Santos,80,,normal,RSSSF
+2008-0013,Oriente Petrolero,Limberg Gutierrez,45,,normal,RSSSF
+2008-0013,Oriente Petrolero,Jhasmani Campos,87,,normal,RSSSF
+2008-0014,San José,Diego Josimar Prado,30,,normal,RSSSF
+2008-0014,San José,Martin Adrian Palavicini,34,,normal,RSSSF
+2008-0014,San José,Mauricio Saucedo,59,,penalti,RSSSF
+2008-0015,Oriente Petrolero,Fernando Javier Saucedo,40,,normal,RSSSF
+2008-0016,The Strongest,Roberto Galindo,44,,normal,RSSSF
+2008-0017,San José,Alex Rodrigo Da Rosa,14,,normal,RSSSF
+2008-0017,San José,Alex Rodrigo Da Rosa,37,,normal,RSSSF
+2008-0017,San José,Alex Rodrigo Da Rosa,61,,normal,RSSSF
+2008-0017,San José,Diego Vejarano,87,,normal,RSSSF
+2008-0017,Oriente Petrolero,Limberg Gutierrez,17,,normal,RSSSF
+2008-0017,Oriente Petrolero,Miguel Angel Hoyos,90,4,normal,RSSSF
+2008-0019,Blooming,Ricardo Verduguez,31,,normal,RSSSF
+2008-0019,Blooming,Joselo Nomey,58,,contra,RSSSF
+2008-0019,La Paz FC,Herlan Alvarez,83,,normal,RSSSF
+2008-0020,Bolívar,Joaquin Botero,54,,normal,RSSSF
+2008-0021,Real Mamoré,Derlis Miguel Paredes,40,,normal,RSSSF
+2008-0021,Real Potosí,Isidro Ramon Candia,3,,normal,RSSSF
+2008-0021,Real Potosí,Juan Carlos Tissera,26,,normal,RSSSF
+2008-0022,Real Potosí,Edemir Rodriguez,19,,normal,RSSSF
+2008-0022,Real Mamoré,Emerson Felipe De Oliveira,12,,normal,RSSSF
+2008-0023,La Paz FC,Edgar Marcelo Escalante,10,,normal,RSSSF
+2008-0023,La Paz FC,Juan Eduardo Fierro,53,,normal,RSSSF
+2008-0023,Blooming,Jorge Marcos Andia,9,,normal,RSSSF
+2008-0024,Jorge Wilstermann,Jose Luis Llanos,15,,normal,RSSSF
+2008-0025,Bolívar,Danner Jesus Pachi,51,,normal,RSSSF
+2008-0025,Bolívar,Arnulfo Valentierra,87,,normal,RSSSF
+2008-0026,La Paz FC,Carlos Eduardo Vargas,27,,normal,RSSSF
+2008-0026,San José,Luis Hernan Melgar,69,,normal,RSSSF
+2008-0027,Real Potosí,Edemir Rodriguez,6,,normal,RSSSF
+2008-0027,Real Potosí,Isidro Ramon Candia,45,,normal,RSSSF
+2008-0028,San José,Darwin Peña,18,,normal,RSSSF
+2008-0028,San José,Alex Rodrigo Da Rosa,76,,normal,RSSSF
+2008-0028,San José,Jose Luis Contaja,87,,normal,RSSSF
+2008-0028,La Paz FC,Juan Eduardo Fierro,33,,normal,RSSSF
+2008-0028,La Paz FC,Juan Eduardo Fierro,66,,normal,RSSSF
+2008-0028,La Paz FC,Julio Cesar Hurtado,90,,normal,RSSSF
+2008-0029,Real Potosí,Isidro Ramon Candia,24,,normal,RSSSF
+2008-0030,Real Potosí,Percy Colque,55,,normal,RSSSF
+2009-0001,San José,Damir Miranda,64,,normal,RSSSF
+2009-0002,Oriente Petrolero,Joselito Vaca,71,,normal,RSSSF
+2009-0003,Aurora,Nelson Sossa,6,,normal,RSSSF
+2009-0003,Jorge Wilstermann,Didi Torrico,27,,normal,RSSSF
+2009-0003,Jorge Wilstermann,Alvaro Gabriel Pintos,37,,normal,RSSSF
+2009-0003,Jorge Wilstermann,Edgar Rolando Olivares,63,,normal,RSSSF
+2009-0004,Bolívar,Luis Anibal Torrico,51,,normal,RSSSF
+2009-0004,Bolívar,William Ferreira,78,,normal,RSSSF
+2009-0004,Bolívar,Anderson Aparecido Gonzaga,89,,normal,RSSSF
+2009-0006,San José,Christian Omar Diaz,71,,normal,RSSSF
+2009-0007,Blooming,Damian Emilio Akerman,6,,normal,RSSSF
+2009-0007,Oriente Petrolero,Joselito Vaca,7,,normal,RSSSF
+2009-0008,Jorge Wilstermann,Alvaro Gabriel Pintos,48,,normal,RSSSF
+2009-0008,Aurora,Silvio Marcos Dulcich,87,,penalti,RSSSF
+2009-0009,Bolívar,Wether Theirs Charles Da Silva,39,,normal,RSSSF
+2009-0009,Bolívar,William Ferreira,94,,penalti,RSSSF
+2009-0009,The Strongest,Thiago Leitao,32,,normal,RSSSF
+2009-0009,The Strongest,Percy Colque,42,,normal,RSSSF
+2009-0009,The Strongest,Carlos Enrique Saucedo,91,,normal,RSSSF
+2009-0010,Universitario de Sucre,Mauricio Saucedo,19,,normal,RSSSF
+2009-0010,Universitario de Sucre,Roberto Galindo,22,,normal,RSSSF
+2009-0010,Universitario de Sucre,Sacha Silvestre Lima,32,,normal,RSSSF
+2009-0011,The Strongest,Limberg Gutierrez,2,,normal,RSSSF
+2009-0011,The Strongest,Pablo Osvaldo Vazquez,42,,normal,RSSSF
+2009-0011,The Strongest,Carlos Enrique Saucedo,55,,normal,RSSSF
+2009-0011,Real Mamoré,Oscar Alberto Diaz,8,,normal,RSSSF
+2009-0011,Real Mamoré,Rodrigo Bottaro,45,,normal,RSSSF
+2009-0012,Blooming,Jose Luis Chavez,29,,normal,RSSSF
+2009-0012,Blooming,Omar Jesus Morales,59,,normal,RSSSF
+2009-0012,Aurora,Christian Fernandez,63,,normal,RSSSF
+2009-0013,Real Mamoré,Oscar Alberto Diaz,52,,normal,RSSSF
+2009-0013,Real Mamoré,Rodrigo Bottaro,68,,normal,RSSSF
+2009-0013,The Strongest,Limberg Gutierrez,14,,normal,RSSSF
+2009-0013,The Strongest,Pablo Osvaldo Vazquez,37,,normal,RSSSF
+2009-0014,Aurora,Ramiro Mamani,38,,normal,RSSSF
+2009-0014,Aurora,Lisandro Moyano,67,,normal,RSSSF
+2009-0014,Aurora,Jaime Cardozo,83,,normal,RSSSF
+2009-0014,Blooming,Damian Emilio Akerman,29,,normal,RSSSF
+2009-0015,The Strongest,Alejandro Saul Chumacero,45,,normal,RSSSF
+2009-0015,The Strongest,Carlos Enrique Saucedo,64,,normal,RSSSF
+2009-0015,The Strongest,Jose Martin Menacho,85,,normal,RSSSF
+2009-0016,The Strongest,Thiago Leitao,55,,normal,RSSSF
+2009-0017,San José,Christian Omar Diaz,47,,normal,RSSSF
+2009-0017,San José,Alex Rodrigo Da Rosa,91,,normal,RSSSF
+2009-0018,Jorge Wilstermann,Jose Gabriel Rios,9,,normal,RSSSF
+2009-0018,Jorge Wilstermann,Hugo Suarez,28,,normal,RSSSF
+2009-0018,Real Potosí,Miguel Osvaldo Loayza,18,,normal,RSSSF
+2009-0019,Bolívar,Aquilino Villalba,29,,normal,RSSSF
+2009-0019,Bolívar,Luis Anibal Torrico,53,,normal,RSSSF
+2009-0019,Universitario de Sucre,Roberto Galindo,35,,normal,RSSSF
+2009-0020,Oriente Petrolero,Jhasmani Campos,66,,normal,RSSSF
+2009-0021,Real Potosí,Pastor Torrez,45,,normal,RSSSF
+2009-0021,Real Potosí,Miguel Osvaldo Loayza,51,,normal,RSSSF
+2009-0021,Jorge Wilstermann,Amilcar Alvaro Sanchez,5,,normal,RSSSF
+2009-0022,Universitario de Sucre,Luis Hernan Sillero,25,,normal,RSSSF
+2009-0022,Universitario de Sucre,Luis Hernan Sillero,56,,normal,RSSSF
+2009-0022,Universitario de Sucre,Luis Hernan Sillero,69,,normal,RSSSF
+2009-0022,Bolívar,Abdon Reyes,29,,normal,RSSSF
+2009-0022,Bolívar,Anderson Aparecido Gonzaga,53,,normal,RSSSF
+2009-0022,Bolívar,Miguel Angel Hoyos,60,,normal,RSSSF
+2009-0022,Bolívar,Wether Theirs Charles Da Silva,91,,normal,RSSSF
+2009-0023,Real Potosí,Horacio Ramon Fernandez,2,,normal,RSSSF
+2009-0023,Real Potosí,Edemir Rodriguez,17,,normal,RSSSF
+2009-0023,Real Potosí,Pastor Torrez,28,,normal,RSSSF
+2009-0023,Real Potosí,Darwin Peña,70,,normal,RSSSF
+2009-0023,Real Potosí,Gonzalo German Galindo,82,,normal,RSSSF
+2009-0023,The Strongest,Thiago Leitao,11,,normal,RSSSF
+2009-0023,The Strongest,Alejandro Saul Chumacero,53,,normal,RSSSF
+2009-0023,The Strongest,Jose Martin Menacho,87,,penalti,RSSSF
+2009-0024,Oriente Petrolero,Eduardo Marcelo Aguirre,17,,normal,RSSSF
+2009-0024,Oriente Petrolero,Andres Roberto Imperiale,94,,normal,RSSSF
+2009-0024,Bolívar,Anderson Aparecido Gonzaga,45,2,normal,RSSSF
+2009-0024,Bolívar,Abdon Reyes,7,,normal,RSSSF
+2009-0025,The Strongest,Pablo Osvaldo Vazquez,67,,normal,RSSSF
+2009-0025,The Strongest,Pablo Osvaldo Vazquez,84,,normal,RSSSF
+2009-0025,Real Potosí,Gerson Luis Garcia,49,,normal,RSSSF
+2009-0026,Bolívar,Aquilino Villalba,68,,normal,RSSSF
+2009-0026,Bolívar,William Ferreira,77,,normal,RSSSF
+2009-0026,Oriente Petrolero,Ariel Ribera,52,,normal,RSSSF
+2009-0026,Oriente Petrolero,Sebastian Yeri Molina,57,,normal,RSSSF
+2009-0027,The Strongest,Horacio Ramon Fernandez,80,,normal,RSSSF
+2009-0027,Real Potosí,Pablo Osvaldo Vazquez,73,,normal,RSSSF
+2009-0028,Bolívar,William Ferreira,64,,normal,RSSSF
+2009-0028,Bolívar,Anderson Aparecido Gonzaga,82,,normal,RSSSF
+2009-0028,Oriente Petrolero,Diego Aroldo Cabrera,52,,normal,RSSSF
+2009-0029,Real Potosí,Roberto Correa,86,,penalti,RSSSF
+2009-0029,Bolívar,Anderson Aparecido Gonzaga,66,,normal,RSSSF
+2009-0030,Bolívar,Anderson Aparecido Gonzaga,52,,normal,RSSSF
+2009-0030,Bolívar,Wether Theirs Charles Da Silva,56,,normal,RSSSF
+2009-0030,Bolívar,Wether Theirs Charles Da Silva,61,,normal,RSSSF
+2009-0030,Real Potosí,Horacio Ramon Fernandez,45,2,normal,RSSSF
+2009-0030,Real Potosí,Christian Maciel Ruiz,72,,normal,RSSSF
+2009-0030,Real Potosí,Christian Maciel Ruiz,75,,normal,RSSSF
+2009-0030,Real Potosí,Ronald Eguino,90,,normal,RSSSF
+2010-0001,Real Mamoré,Juan Antonio Maraude,68,,normal,RSSSF
+2010-0001,Real Mamoré,Franz Ernesto Oni,70,,normal,RSSSF
+2010-0002,San José,Marcelo Ezequiel Guaymas,26,,normal,RSSSF
+2010-0002,San José,Oscar Alberto Diaz,37,,penalti,RSSSF
+2010-0002,San José,Oscar Alberto Diaz,71,,normal,RSSSF
+2010-0002,La Paz FC,Carlos Eduardo Vargas,20,,normal,RSSSF
+2010-0002,La Paz FC,Diomedes Peña,45,,penalti,RSSSF
+2010-0002,La Paz FC,Ronald Segovia,62,,normal,RSSSF
+2010-0003,Jorge Wilstermann,Juan Daniel Salaberry,53,,normal,RSSSF
+2010-0003,Jorge Wilstermann,Nelson Sossa,79,,normal,RSSSF
+2010-0003,Jorge Wilstermann,Hector Horacio Ortega,91,,penalti,RSSSF
+2010-0004,Real Potosí,Christian Maciel Ruiz,26,,normal,RSSSF
+2010-0004,Real Potosí,Miguel Osvaldo Loayza,46,,normal,RSSSF
+2010-0004,Real Potosí,Pastor Torrez,85,,normal,RSSSF
+2010-0005,Blooming,Gualberto Mojica,36,,normal,RSSSF
+2010-0005,Oriente Petrolero,Alcides Peña,34,,normal,RSSSF
+2010-0005,Oriente Petrolero,Jorge Andres Ramirez,52,,normal,RSSSF
+2010-0006,Bolívar,Rosauro Rivero,18,,contra,RSSSF
+2010-0006,Bolívar,William Ferreira,88,,normal,RSSSF
+2010-0007,La Paz FC,Carlos Alberto Flores,3,,normal,RSSSF
+2010-0007,San José,Regis Adair De Souza,28,,normal,RSSSF
+2010-0007,San José,Regis Adair De Souza,46,,normal,RSSSF
+2010-0007,San José,Oscar Alberto Diaz,74,,normal,RSSSF
+2010-0007,San José,Rolando Ribera,93,,normal,RSSSF
+2010-0008,Guabirá,Freddy Chispas,20,,normal,RSSSF
+2010-0009,Aurora,Ignacio Awad Garcia,48,,penalti,RSSSF
+2010-0009,Jorge Wilstermann,Marcelo Angulo,45,,penalti,RSSSF
+2010-0010,The Strongest,Julian Di Cosmo,43,,normal,RSSSF
+2010-0010,The Strongest,Pablo Osvaldo Vazquez,81,,normal,RSSSF
+2010-0011,Blooming,Jose Alfredo Castillo,41,,normal,RSSSF
+2010-0012,Universitario de Sucre,Aldo Peña,60,,normal,RSSSF
+2010-0012,Universitario de Sucre,Jesus Ronald Gallegos,74,,normal,RSSSF
+2010-0013,Real Mamoré,Julio Cesar Cortez,31,,normal,RSSSF
+2010-0013,Oriente Petrolero,Pablo Antonio Salinas,46,,normal,RSSSF
+2010-0015,Real Potosí,Christian Maciel Ruiz,12,,normal,RSSSF
+2010-0015,Real Potosí,Christian Maciel Ruiz,19,,normal,RSSSF
+2010-0015,Real Potosí,Christian Maciel Ruiz,61,,normal,RSSSF
+2010-0015,Real Potosí,Rony Jimenez,66,,normal,RSSSF
+2010-0015,Real Potosí,Miguel Osvaldo Loayza,75,,penalti,RSSSF
+2010-0015,Bolívar,Rudy Alejandro Cardozo,32,,normal,RSSSF
+2010-0015,Bolívar,Limbert Mendez,34,,normal,RSSSF
+2010-0015,Bolívar,Leonel Alfredo Reyes,92,,normal,RSSSF
+2010-0016,Jorge Wilstermann,Maximiliano Gabriel Andrada,35,,normal,RSSSF
+2010-0016,Jorge Wilstermann,Amilcar Alvaro Sanchez,65,,normal,RSSSF
+2010-0017,Oriente Petrolero,Miguel Angel Hoyos,38,,normal,RSSSF
+2010-0017,Oriente Petrolero,Pablo Antonio Salinas,59,,normal,RSSSF
+2010-0017,Oriente Petrolero,Joselito Vaca,68,,normal,RSSSF
+2010-0018,The Strongest,Luis Mario Palacios,30,,normal,RSSSF
+2010-0018,San José,Regis Adair De Souza,13,,normal,RSSSF
+2010-0018,San José,Oscar Alberto Diaz,92,,normal,RSSSF
+2010-0019,Blooming,Jose Alfredo Castillo,26,,penalti,RSSSF
+2010-0019,Blooming,Jose Alfredo Castillo,50,,normal,RSSSF
+2010-0019,Blooming,Jose Alfredo Castillo,69,,normal,RSSSF
+2010-0020,Bolívar,William Ferreira,7,,normal,RSSSF
+2010-0020,Bolívar,William Ferreira,18,,normal,RSSSF
+2010-0020,Bolívar,Alex Rodrigo Da Rosa,44,,normal,RSSSF
+2010-0020,Bolívar,Alex Rodrigo Da Rosa,86,,normal,RSSSF
+2010-0020,Real Potosí,Christian Maciel Ruiz,69,,normal,RSSSF
+2010-0021,Oriente Petrolero,Eduardo Marcelo Aguirre,44,,normal,RSSSF
+2010-0021,Oriente Petrolero,Alcides Peña,66,,normal,RSSSF
+2010-0021,Oriente Petrolero,Alcides Peña,70,,normal,RSSSF
+2010-0021,Jorge Wilstermann,Miguel Angel Hoyos,63,,contra,RSSSF
+2010-0022,San José,Ronald Puma,38,,normal,RSSSF
+2010-0023,Oriente Petrolero,Alcides Peña,70,,normal,RSSSF
+2010-0024,Bolívar,William Ferreira,45,2,normal,RSSSF
+2010-0024,Bolívar,William Ferreira,60,,normal,RSSSF
+2010-0024,Bolívar,William Ferreira,75,,normal,RSSSF
+2010-0024,Bolívar,William Ferreira,91,,normal,RSSSF
+2010-0024,Bolívar,William Ferreira,92,,normal,RSSSF
+2010-0024,San José,Oscar Alberto Diaz,64,,normal,RSSSF
+2010-0025,Bolívar,Luis Anibal Torrico,7,,normal,RSSSF
+2010-0025,San José,Regis Adair De Souza,1,,normal,RSSSF
+2010-0025,San José,Marcelo Edgar Escalante,92,,normal,RSSSF
+2010-0026,San José,Alan Loras,17,,normal,RSSSF
+2010-0026,San José,Oscar Alberto Diaz,55,,normal,RSSSF
+2010-0027,Oriente Petrolero,Joselito Vaca,5,,normal,RSSSF
+2010-0027,Oriente Petrolero,Eduardo Marcelo Aguirre,53,,normal,RSSSF
+2010-0027,Oriente Petrolero,Alcides Peña,63,,normal,RSSSF
+2010-0027,Oriente Petrolero,Jhasmani Campos,67,,normal,RSSSF
+2010-0027,Oriente Petrolero,Fernando Javier Saucedo,92,,normal,RSSSF
+2010-0027,San José,Regis Adair De Souza,27,,normal,RSSSF
+2010-0027,San José,Oscar Alberto Diaz,51,,normal,RSSSF
+2010-0028,Oriente Petrolero,Alcides Peña,10,,normal,RSSSF
+2010-0028,San José,Marcelo Edgar Escalante,18,,normal,RSSSF

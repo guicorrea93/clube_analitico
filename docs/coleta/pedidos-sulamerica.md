@@ -2588,3 +2588,49 @@ ven-1.
    jogo); o Trofeo de Campeones 2020 sem campeão.
 8. **Próxima competição:** a letra b dos outros países, pelo ranking FIFA (Colômbia: Superliga Colombiana; escopo antes).
    As copas antigas da AFA ficam para depois, como competições à parte.
+
+## Recado de fim de coleta — letra b dos outros oito países (multiagente) — 23/12/2026
+
+1. **O que foi feito:** a letra b da fase 4 (supercopas e copas da liga modernas) de Colômbia, Uruguai, Equador, Paraguai,
+   Venezuela, Chile, Peru e Bolívia, em multiagente (pedido do Guilherme: pesquisa de escopo e construção em paralelo, um
+   agente por país; escopos aprovados de uma vez, tudo como recomendado). 13 competições, 65 edições, 912 jogos:
+   - `col-supercopa` (Superliga, 2012-2026, 15 edições, 30 jogos);
+   - `uru-supercopa` (2018-2026, 9 edições, 9 jogos);
+   - `ecu-supercopa` (2020, 2021, 2023, 2025, 2026; 9 jogos);
+   - `par-supercopa` (2021-2025, 5 edições, 4 jogos; 2023 sem jogo);
+   - `ven-supercopa` (2025, 1 jogo; 2026 título automático, sem jogo);
+   - `chi-supercopa` (2013-2026, 14 edições, 16 jogos) e `chi-copa-liga` (2026, 53 jogos);
+   - `per-copa-liga` (2026, 59), `per-copa-bicentenario` (2019 e 2021, 88), `per-torneo-inca` (2011, 2014, 2015; 247) e
+     `per-supercopa` (Copa Federación 2012 e Supercopa Peruana 2020, 2);
+   - `bol-copa-liga` (Copa de la División Profesional 2023, 2025, 2026; 306) e `bol-torneo-play-off` (2008, 2009 e o
+     Torneo de Invierno 2010; 88).
+   1 clube novo de fato: Pedro Anselmo Bazalar (Copa Perú 2011, no per-torneo-inca; o teste de carga conta 3, porque
+   Sporting Pizarro e José María Arguedas vêm da per-3, que ainda não está no banco).
+2. **Commit:** o deste recado (`Coleta letra b da América do Sul: 13 competições, 65 edições, 912 jogos`).
+3. **Teste de carga:** OK nos dois testes, nas 13 competições (rodados pelos agentes e de novo por mim; sem avisos nem
+   travas; 0 clubes novos, menos os 3 da per-torneo-inca explicados no item 1).
+4. **Pedidos ao banco/painel (agente 1):** carregar as 13 (`tipo` copa, `nivel` vazio). Nenhum outro pacote mudou.
+   Configurações comuns que sobem juntas: `coleta/per-copa-liga/copas_per.py` (as quatro do Peru),
+   `coleta/bol-copa-liga/copas_bol.py` (as duas da Bolívia) e `coleta/chi-supercopa/wiki_partido.py` (usado pela chi-copa-liga).
+5. **Decisões:** uma competição por troféu; a edição no ano do troféu e o jogo na data em que foi jogado; só as modernas
+   (ficam para depois, com as copas antigas: Supercopa Ecuatoriana 1969, Copa de Campeones 1965 da Venezuela, Torneo
+   Intermedio 1993 do Peru, as copas antigas do Paraguai e do Uruguai; a Copa de la Liga AUF 2026 é amistoso e fica de
+   fora; a ecu-copa-liga só tem 1ª edição em 2027). Peru: a Copa Federación 2012 e a Supercopa Peruana 2020 numa
+   competição só, como a Wikipédia conta; a Copa Federación na data 9/9/2012 da Wikipédia (a RSSSF dá 9/8). Bolívia: o
+   slug `bol-copa-liga` mantém a decisão de 24/11 (Bolívia sem copa). Chile: 2014 e 2016 sem prorrogação, como a
+   Wikipédia (a RSSSF põe "aet"). Edições sem jogo com o campeão pela fonte (par 2023, ven 2026).
+6. **O que não deu (limite de fonte):** fonte única (Wikipédia) no Equador 2026, no Paraguai, na Venezuela, no Chile
+   2025-2026 e na Copa de la Liga 2026, na Bolívia 2026 (54 jogos de grupo) e na Supercopa Peruana 2020; autores de gol
+   faltando na Superliga colombiana (a RSSSF não traz), na Copa de la Liga peruana 2026 e na fase de grupos boliviana de
+   2026. O `copa_rsssf.py` grava a fonte "RSSSF" nos gols, artilheiros e `nomes_fonte` dos jogos que vêm da Wikipédia pelo
+   `extras` e só põe hora, estádio e público pela ESPN: a par, a ven e a ecu contornam regravando o pacote na própria
+   pasta; as outras (e a arg-trofeo-campeones 2026) ficam com o rótulo errado. Fica como pendência do código comum.
+7. **Onde a revisão deve olhar primeiro:** os contornos que regravam o pacote depois do importador comum (par, ven, ecu);
+   o mando de 2020 e 2023 no Equador (a Wikipédia es diverge da ESPN e da en); as duas trocas de placar da RSSSF de 2021 na
+   per-copa-bicentenario (por worldfootball.net e Líbero); a identidade de clubes do Peru que a per-1, a per-2 e a per-3
+   tratam de jeitos diferentes (Cultural Santa Rosa x Los Chankas; Alianza Unicachi x Alianza Porvenir Unicachi; ADA Jaén x
+   ADA de Jaén; Coopsol de Chancay x Trujillo); a fase "Quartas de final" do Play Off boliviano de 2008-2009 e a
+   classificação calculada que ignora o critério de pontos dos confrontos; os 4 gols de Alan Medina Silva na chi-copa-liga
+   (3 na tabela de goleadores da Wikipédia).
+8. **Próxima competição:** a definir com o Guilherme: o 4º nível e abaixo (letra a), a letra c (regionais) ou as copas
+   antigas (Argentina e os outros países), sempre com escopo antes.

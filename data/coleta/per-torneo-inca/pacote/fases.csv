@@ -1,0 +1,12 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2011,1,Fase preliminar,mata_mata,,jogo_unico,
+2011,2,16-avos de final,mata_mata,,jogo_unico,
+2011,3,Oitavas de final,mata_mata,,ida_volta,
+2011,4,Quartas de final,mata_mata,,ida_volta,
+2011,5,Semifinal,mata_mata,,ida_volta,
+2011,6,Final,mata_mata,,ida_volta,
+2014,1,Fase de grupos,grupos,2,pontos_corridos,
+2014,2,Final,mata_mata,,jogo_unico,
+2015,1,Fase de grupos,grupos,3,pontos_corridos,
+2015,2,Semifinal,mata_mata,,ida_volta,
+2015,3,Final,mata_mata,,jogo_unico,

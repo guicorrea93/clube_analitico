@@ -1,0 +1,52 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2013-0001,Unión Española,Gustavo Canales,35,,normal,RSSSF
+2013-0001,Unión Española,Óscar Hernández,90,,normal,RSSSF
+2014-0001,O'Higgins,Luis Pedro Figueroa,38,,normal,RSSSF
+2014-0001,Deportes Iquique,Rodrigo Díaz,5,,normal,RSSSF
+2015-0001,Universidad de Chile,Cristián Suárez,9,,normal,RSSSF
+2015-0001,Universidad de Chile,Matías Rodríguez,80,,normal,RSSSF
+2015-0001,Universidad de Concepción,Fernando Manríquez,90,,penalti,RSSSF
+2016-0001,Universidad Católica,Nicolás Castillo,41,,normal,RSSSF
+2016-0001,Universidad Católica,José Pedro Fuenzalida,45,1,normal,RSSSF
+2016-0001,Universidad de Chile,Gastón Fernández,44,,normal,RSSSF
+2017-0001,Universidad Católica,Benjamín Kuscevic,29,,normal,RSSSF
+2017-0001,Colo Colo,Esteban Paredes,31,,normal,RSSSF
+2017-0001,Colo Colo,Andrés Vilches,54,,normal,RSSSF
+2017-0001,Colo Colo,Jaime Valdés,61,,penalti,RSSSF
+2017-0001,Colo Colo,Esteban Paredes,74,,normal,RSSSF
+2018-0001,Colo Colo,Oscar Opazo,28,,normal,RSSSF
+2018-0001,Colo Colo,Brayan Véjar,38,,normal,RSSSF
+2018-0001,Colo Colo,Jaime Valdés,44,,normal,RSSSF
+2019-0001,Universidad Católica,Benjamín Kuscevic,39,,normal,RSSSF
+2019-0001,Universidad Católica,César Pinares,42,,normal,RSSSF
+2019-0001,Universidad Católica,Sebastián Sáez,58,,normal,RSSSF
+2019-0001,Universidad Católica,Diego Valencia,89,,normal,RSSSF
+2019-0001,Universidad Católica,Diego Buonanotte,90,1,normal,RSSSF
+2020-0001,Universidad Católica,Fernando Zampedri,61,,normal,RSSSF
+2020-0001,Universidad Católica,Gonzalo Tapia,66,,normal,RSSSF
+2020-0001,Universidad Católica,Marcelino Núñez,74,,normal,RSSSF
+2020-0001,Universidad Católica,Gonzalo Tapia,89,,normal,RSSSF
+2020-0001,Colo Colo,Iván Morales,45,,normal,RSSSF
+2020-0001,Colo Colo,Leonardo Gil,51,,normal,RSSSF
+2021-0001,Universidad Católica,Fernando Zampedri,78,,penalti,RSSSF
+2021-0001,Ñublense,Federico Mateos,69,,normal,RSSSF
+2022-0001,Colo Colo,Leonardo Gil,62,,normal,RSSSF
+2022-0001,Colo Colo,Carlo Villanueva,90,1,normal,RSSSF
+2023-0001,Colo Colo,Marcos Bolados,22,,normal,RSSSF
+2023-0001,Magallanes,Felipe Flores,26,,normal,RSSSF
+2024-0001,Colo Colo,Carlos Palacios,10,,normal,RSSSF
+2024-0001,Colo Colo,Arturo Vidal,22,,penalti,RSSSF
+2025-0001,Universidad de Chile,Matías Sepúlveda,18,,normal,RSSSF
+2025-0001,Universidad de Chile,Nicolás Guerra,37,,normal,RSSSF
+2025-0001,Universidad de Chile,Lucas Assadi,50,,normal,RSSSF
+2026-0001,Huachipato,Lionel Altamirano,40,,normal,RSSSF
+2026-0001,Huachipato,Lionel Altamirano,67,,penalti,RSSSF
+2026-0001,Universidad Católica,Fernando Zampedri,56,,normal,RSSSF
+2026-0001,Universidad Católica,Fernando Zampedri,90,,normal,RSSSF
+2026-0001,Universidad Católica,Clemente Montes,74,,normal,RSSSF
+2026-0001,Universidad Católica,Justo Giani,90,6,normal,RSSSF
+2026-0002,Coquimbo Unido,Francisco Salinas Concha,8,,normal,RSSSF
+2026-0002,Coquimbo Unido,Guido Vadalá,72,,normal,RSSSF
+2026-0002,Coquimbo Unido,Lucas Pratto,85,,penalti,RSSSF
+2026-0002,Deportes Limache,Jean Meneses,20,,normal,RSSSF
+2026-0002,Deportes Limache,Daniel Castro Santibáñez,57,,penalti,RSSSF

@@ -1,0 +1,6 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2026,1,Fase de grupos,grupos,10,pontos_corridos,
+2026,2,Oitavas de final,mata_mata,,jogo_unico,
+2026,3,Quartas de final,mata_mata,,jogo_unico,
+2026,4,Semifinal,mata_mata,,ida_volta,
+2026,5,Final,mata_mata,,jogo_unico,

@@ -1,0 +1,18 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2018-0001,Nacional,Tabaré Viudez,71,,normal,RSSSF
+2018-0001,Peñarol,Fidel Martínez,1,,normal,RSSSF
+2018-0001,Peñarol,Cristian Rodríguez,39,,penalti,RSSSF
+2018-0001,Peñarol,Maxi Rodríguez,45,,normal,RSSSF
+2019-0001,Peñarol,Cristian Rodríguez Barotti,63,,penalti,RSSSF
+2019-0001,Nacional,Marcos Angeleri,37,,normal,RSSSF
+2020-0001,Nacional,Felipe Carballo,79,,normal,RSSSF
+2020-0001,Nacional,Gonzalo Castro,90,5,normal,RSSSF
+2020-0001,Liverpool de Montevideo,Agustín Dávila,4,,normal,RSSSF
+2020-0001,Liverpool de Montevideo,Alan Medina,58,,normal,RSSSF
+2020-0001,Liverpool de Montevideo,Bruno Martín Correa,107,,normal,RSSSF
+2020-0001,Liverpool de Montevideo,Rodrigo Díaz,112,,normal,RSSSF
+2021-0001,Nacional,Leandro Miguel Fernández,17,,normal,RSSSF
+2021-0001,Nacional,Gonzalo Ruben Bergessio,79,,penalti,RSSSF
+2022-0001,Peñarol,Jorge Ayala Silva,120,4,contra,RSSSF
+2023-0001,Liverpool de Montevideo,Gonzalo Nápoli Soria,5,,normal,RSSSF
+2024-0001,Liverpool de Montevideo,Thiago Vecino Berriel,79,,normal,RSSSF

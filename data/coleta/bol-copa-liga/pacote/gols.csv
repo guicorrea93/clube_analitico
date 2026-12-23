@@ -1,0 +1,754 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2023-0001,Blooming,Gaston Rodriguez,101,,penalti,RSSSF
+2023-0001,Vaca Díez,Mizael Sadoque Pinto,65,,normal,RSSSF
+2023-0001,Vaca Díez,Juan Leandro Vogliotti,73,,normal,RSSSF
+2023-0002,Royal Pari,Eduardo Marcelo Alvarez,10,,normal,RSSSF
+2023-0002,Royal Pari,Carlos Enrique Añez,25,,normal,RSSSF
+2023-0002,Royal Pari,Esteban Gabriel Orfano,76,,normal,RSSSF
+2023-0003,Independiente Petrolero,Humberto Segundo Osorio,70,,penalti,RSSSF
+2023-0003,Always Ready,Dorny Alexander Romero,3,,normal,RSSSF
+2023-0003,Always Ready,Marc Francois Enoumba,19,,normal,RSSSF
+2023-0003,Always Ready,Edarlyn Reyes,61,,normal,RSSSF
+2023-0003,Always Ready,Edarlyn Reyes,72,,normal,RSSSF
+2023-0004,Oriente Petrolero,Leonardo Adrian Villagra,76,,normal,RSSSF
+2023-0004,Real Tomayapo,Leandro Ezequiel Corulo,22,,penalti,RSSSF
+2023-0005,Real Santa Cruz,Edward Vaca,29,,normal,RSSSF
+2023-0006,Aurora,Jair Alexander Reinoso,9,,normal,RSSSF
+2023-0006,The Strongest,Michael Javier Ortega,66,,normal,RSSSF
+2023-0007,Jorge Wilstermann,Christian Gabriel Esparza,38,,normal,RSSSF
+2023-0007,Jorge Wilstermann,Marcelo Sebastian Suarez,43,,normal,RSSSF
+2023-0007,Jorge Wilstermann,Marco Antonio Kohl,87,,normal,RSSSF
+2023-0007,Bolívar,Leonel Justiniano,63,,normal,RSSSF
+2023-0008,Nacional Potosí,Martin Sebastian Prost,56,,normal,RSSSF
+2023-0008,Nacional Potosí,Tommy Tobar,92,,normal,RSSSF
+2023-0008,Universitario de Vinto,Victor Alonso Abrego,24,,normal,RSSSF
+2023-0008,Universitario de Vinto,Joel Calicho,53,,normal,RSSSF
+2023-0009,Universitario de Vinto,Rodrigo Andres Llano,15,,normal,RSSSF
+2023-0009,Universitario de Vinto,Rodrigo Andres Llano,60,,normal,RSSSF
+2023-0010,Always Ready,Jose Carlos Martines,48,,normal,RSSSF
+2023-0010,Blooming,Ronald Cuellar,68,,normal,RSSSF
+2023-0011,The Strongest,Eugenio Horacio Isnaldo,24,,normal,RSSSF
+2023-0011,The Strongest,Eugenio Horacio Isnaldo,55,,normal,RSSSF
+2023-0012,Aurora,Cesar Manuel Garcia,58,,contra,RSSSF
+2023-0013,Bolívar,Gustavo Buscariot,10,,normal,RSSSF
+2023-0013,Bolívar,Gustavo Buscariot,15,,normal,RSSSF
+2023-0013,Bolívar,Gustavo Buscariot,87,,normal,RSSSF
+2023-0013,Bolívar,Roberto Carlos Fernandez,45,2,normal,RSSSF
+2023-0013,Bolívar,Gabriel Alejandro Villamil,47,,normal,RSSSF
+2023-0013,Royal Pari,Juan Alexis Ribera,95,,normal,RSSSF
+2023-0014,Vaca Díez,Juan Douglas Teles,3,,normal,RSSSF
+2023-0014,Vaca Díez,Juan Douglas Teles,54,,normal,RSSSF
+2023-0014,Vaca Díez,Franz Luis Parada,5,,normal,RSSSF
+2023-0014,Vaca Díez,Joel David Ezequiel Fernandez,41,,normal,RSSSF
+2023-0014,Vaca Díez,Pedro Fernando Taborga,71,,normal,RSSSF
+2023-0014,Nacional Potosí,Marco Esthebin Gutierrez,56,,normal,RSSSF
+2023-0014,Nacional Potosí,Martin Alejandro Chiatti,92,,normal,RSSSF
+2023-0015,Real Tomayapo,Nixon Guylherme Rocha,77,,penalti,RSSSF
+2023-0015,Jorge Wilstermann,Alejandro Saul Chumacero,5,,normal,RSSSF
+2023-0015,Jorge Wilstermann,Rudy Alejandro Cardozo,26,,penalti,RSSSF
+2023-0015,Jorge Wilstermann,Christian Gabriel Esparza,40,,penalti,RSSSF
+2023-0015,Jorge Wilstermann,Julian Alberto Velazquez,41,,normal,RSSSF
+2023-0015,Jorge Wilstermann,Miguel Alberto Kohl,66,,penalti,RSSSF
+2023-0016,Libertad Gran Mamoré,Sergio Gil,36,,normal,RSSSF
+2023-0016,Libertad Gran Mamoré,Mario Gabriel Barbery,51,,normal,RSSSF
+2023-0016,Libertad Gran Mamoré,Miguel Mauricio Mendoza,55,,normal,RSSSF
+2023-0016,Libertad Gran Mamoré,Darwin Rios,92,,normal,RSSSF
+2023-0017,Royal Pari,Jose Erik Correa,24,,normal,RSSSF
+2023-0017,Royal Pari,Eduardo Mauricio Alvarez,36,,normal,RSSSF
+2023-0017,Jorge Wilstermann,Rudy Alejandro Cardozo,13,,normal,RSSSF
+2023-0019,Nacional Potosí,Maximiliano Ezequiel Nuñez,58,,normal,RSSSF
+2023-0019,Nacional Potosí,Victor Manuel Cuellar,63,,normal,RSSSF
+2023-0019,Nacional Potosí,Andres Torrico,76,,normal,RSSSF
+2023-0019,Nacional Potosí,Tommy Tobar,90,,normal,RSSSF
+2023-0021,Guabirá,Santiago Echeverria,30,,normal,RSSSF
+2023-0021,The Strongest,Gabriel Agustin Sotomayor,90,,normal,RSSSF
+2023-0022,Vaca Díez,Randerson Paiva,1,,normal,RSSSF
+2023-0022,Vaca Díez,Drulin Cruz,34,,normal,RSSSF
+2023-0022,Universitario de Vinto,Rodrigo Andres Llano,48,,normal,RSSSF
+2023-0023,Bolívar,Carmelo Algarañaz,51,,normal,RSSSF
+2023-0023,Bolívar,Roberto Carlos Fernandez,69,,normal,RSSSF
+2023-0024,Blooming,Gaston Rodriguez,11,,normal,RSSSF
+2023-0024,Blooming,Gaston Rodriguez,83,,normal,RSSSF
+2023-0026,Bolívar,Jose Manuel Sagredo,4,,normal,RSSSF
+2023-0026,Bolívar,Carmelo Algarañaz,32,,normal,RSSSF
+2023-0026,Bolívar,Fernando Javier Saucedo,51,,normal,RSSSF
+2023-0026,Bolívar,Bruno Savio,53,,normal,RSSSF
+2023-0027,Always Ready,Jose Carlos Martines,1,,normal,RSSSF
+2023-0027,Always Ready,Jayro Hestefano Jean,16,,normal,RSSSF
+2023-0027,Always Ready,Julio Hector Herrera,74,,penalti,RSSSF
+2023-0027,Vaca Díez,Dennis Franklin Pinto 84pen] *League Cup,,,normal,RSSSF
+2023-0029,Blooming,Cesar Alejandro Menacho,13,,normal,RSSSF
+2023-0029,Blooming,Gaston Rodriguez,46,,normal,RSSSF
+2023-0029,Universitario de Vinto,Victor Alonso Abrego,53,,normal,RSSSF
+2023-0030,Royal Pari,Andres Moreno,36,,normal,RSSSF
+2023-0030,Royal Pari,Bruno Miranda,50,,normal,RSSSF
+2023-0030,Royal Pari,Emanuel Joel Amoroso,77,,penalti,RSSSF
+2023-0031,Independiente Petrolero,Juan Sinforiano Godoy,84,,normal,RSSSF
+2023-0031,Nacional Potosí,Gustavo Alberto Cristaldo,56,,normal,RSSSF
+2023-0031,Nacional Potosí,Gustavo Alberto Cristaldo,86,,normal,RSSSF
+2023-0033,Jorge Wilstermann,Juan Alberto Velazquez,16,,normal,RSSSF
+2023-0033,Jorge Wilstermann,Josue Limberth Mamani,52,,normal,RSSSF
+2023-0034,Guabirá,Gustavo Pinedo,45,4,normal,RSSSF
+2023-0035,Blooming,Omar Pedro Siles,2,,normal,RSSSF
+2023-0036,Real Santa Cruz,Edward Vaca,53,,normal,RSSSF
+2023-0036,The Strongest,Jaime Dario Arrascaita,80,,normal,RSSSF
+2023-0037,Oriente Petrolero,Daniel Rojas,6,,normal,RSSSF
+2023-0037,Oriente Petrolero,Marcos Daniel Riquelme,25,,normal,RSSSF
+2023-0037,Royal Pari,Erwin Junior Sanchez,43,,contra,RSSSF
+2023-0038,Real Tomayapo,Carlos Daniel Monges,31,,normal,RSSSF
+2023-0039,Independiente Petrolero,Antonio Thomaz Santos,45,1,penalti,RSSSF
+2023-0040,Universitario de Vinto,Carlos Abelardo Ribera,23,,normal,RSSSF
+2023-0040,Universitario de Vinto,Victor Alonso Abrego,23,,normal,RSSSF
+2023-0040,Always Ready,Dorny Alexander Romero,54,,normal,RSSSF
+2023-0040,Always Ready,Edarlyn Reyes,73,,normal,RSSSF
+2023-0041,Universitario de Vinto,Victor Alonso Abrego,52,,penalti,RSSSF
+2023-0041,Universitario de Vinto,Carlos Abelardo Ribera,57,,normal,RSSSF
+2023-0041,Universitario de Vinto,Luis Anibal Torrico,74,,contra,RSSSF
+2023-0041,Nacional Potosí,Victor Manuel Cuellar,59,,normal,RSSSF
+2023-0042,Blooming,Jose Fernando Arismendi,28,,normal,RSSSF
+2023-0042,Blooming,Cesar Alejandro Menacho,84,,normal,RSSSF
+2023-0043,Always Ready,Adalid Terrazas,27,,normal,RSSSF
+2023-0043,Always Ready,Edarlyn Reyes,67,,penalti,RSSSF
+2023-0043,Always Ready,Hector Manuel Cuellar,87,,normal,RSSSF
+2023-0043,Independiente Petrolero,Lucas De Souza,48,,normal,RSSSF
+2023-0043,Independiente Petrolero,Rodrigo Manuel Gomez,83,,normal,RSSSF
+2023-0044,Aurora,Eduardo Sebastian Zaracho,85,,normal,RSSSF
+2023-0045,Real Santa Cruz,Gerson Malgor,16,,normal,RSSSF
+2023-0045,Guabirá,Mauricio Cabral,4,,normal,RSSSF
+2023-0045,Guabirá,Gustavo Peredo,26,,normal,RSSSF
+2023-0045,Guabirá,Mauricio Chajtur,86,,normal,RSSSF
+2023-0046,Real Tomayapo,Jorge Enrique Flores,4,,contra,RSSSF
+2023-0047,Bolívar,Bruno Savio,45,8,penalti,RSSSF
+2023-0047,Bolívar,Francisco Da Costa,46,,normal,RSSSF
+2023-0048,Libertad Gran Mamoré,Mario Gabriel Barbery,26,,normal,RSSSF
+2023-0048,Libertad Gran Mamoré,Pablo Maximiliano Lemos,35,,penalti,RSSSF
+2023-0048,Royal Pari,Celin Josue Padilla,44,,normal,RSSSF
+2023-0049,Nacional Potosí,Victor Manuel Cuellar,30,,normal,RSSSF
+2023-0049,Nacional Potosí,Nelson David Cabrera,41,,normal,RSSSF
+2023-0049,Nacional Potosí,Martin Sebastian Prost,42,,normal,RSSSF
+2023-0049,Nacional Potosí,Martin Sebastian Prost,45,3,normal,RSSSF
+2023-0049,Nacional Potosí,Maximiliano Ezequiel Nuñez,69,,normal,RSSSF
+2023-0050,Independiente Petrolero,Omar Jesus Morales,67,,normal,RSSSF
+2023-0050,Universitario de Vinto,Joel Calicho,51,,normal,RSSSF
+2023-0051,Blooming,Cesar Alejandro Menacho,41,,normal,RSSSF
+2023-0051,Blooming,Ronald Cuellar,94,,normal,RSSSF
+2023-0051,Always Ready,Edarlyn Reyes,23,,normal,RSSSF
+2023-0052,Palmaflor,Luis Carlos Rodriguez,42,,normal,RSSSF
+2023-0052,Palmaflor,Ricardo Ivan Orihuela,89,,normal,RSSSF
+2023-0053,Aurora,Luis Rene Barbosa,76,,normal,RSSSF
+2023-0053,Aurora,Eduardo Sebastian Zaracho,79,,normal,RSSSF
+2023-0053,Real Santa Cruz,Limberg Gutierrez Mojica,13,,normal,RSSSF
+2023-0054,Royal Pari,Eduardo Mauricio Alvarez,45,,normal,RSSSF
+2023-0054,Bolívar,Francisco Da Costa,45,6,penalti,RSSSF
+2023-0054,Bolívar,Carmelo Algarañaz,58,,normal,RSSSF
+2023-0055,Real Tomayapo,Miguel Agustin Graneros,23,,normal,RSSSF
+2023-0056,Oriente Petrolero,Marcos Daniel Riquelme,86,,normal,RSSSF
+2023-0056,Libertad Gran Mamoré,Yonathan Taborga,41,,normal,RSSSF
+2023-0056,Libertad Gran Mamoré,Ronny Rodriguez,73,,normal,RSSSF
+2023-0057,Always Ready,Jayro Hestefano Jean,60,,normal,RSSSF
+2023-0057,Always Ready,Jayro Hestefano Jean,76,,normal,RSSSF
+2023-0057,Nacional Potosí,Saulo Henry Guerra,31,,normal,RSSSF
+2023-0057,Nacional Potosí,Martin Sebastian Prost,50,,normal,RSSSF
+2023-0058,Universitario de Vinto,Ronaldo Monteiro,37,,normal,RSSSF
+2023-0058,Universitario de Vinto,Victor Alonso Abrego,39,,normal,RSSSF
+2023-0058,Universitario de Vinto,Rodrigo Andres Llano,62,,penalti,RSSSF
+2023-0058,Vaca Díez,David Moura,50,,normal,RSSSF
+2023-0058,Vaca Díez,Darlison Rodrigues,66,,normal,RSSSF
+2023-0059,Blooming,Jose Luis Sinisterra,67,,normal,RSSSF
+2023-0059,Blooming,Juan Carlos Arce,100,,penalti,RSSSF
+2023-0061,The Strongest,Junior Gabriel Arias,90,,normal,RSSSF
+2023-0062,Jorge Wilstermann,Julian Alberto Velazquez,1,,normal,RSSSF
+2023-0062,Jorge Wilstermann,Bismark Ebuka Ubah,78,,normal,RSSSF
+2023-0063,Libertad Gran Mamoré,Alejandro Medina,63,,normal,RSSSF
+2023-0064,Bolívar,Francisco Da Costa,4,,normal,RSSSF
+2023-0064,Bolívar,Francisco Da Costa,24,,normal,RSSSF
+2023-0064,Bolívar,Francisco Da Costa,59,,normal,RSSSF
+2023-0064,Bolívar,Patricio Julian Rodriguez,73,,normal,RSSSF
+2023-0065,Vaca Díez,Diego Alejandro Cuardos,46,,normal,RSSSF
+2023-0065,Vaca Díez,Dennis Franklin Pinto,55,,normal,RSSSF
+2023-0066,Universitario de Vinto,Victor Alonso Abrego,34,,penalti,RSSSF
+2023-0066,Universitario de Vinto,Rodrigo Andres Llano,43,,normal,RSSSF
+2023-0066,Blooming,Rafael Allan Mollercke,6,,penalti,RSSSF
+2023-0067,Nacional Potosí,Martin Sebastian Prost,83,,normal,RSSSF
+2023-0067,Independiente Petrolero,Juan Sinforiano Godoy,34,,normal,RSSSF
+2023-0069,Guabirá,Layonel Figueroa,81,,penalti,RSSSF
+2023-0069,Guabirá,Alejandro Gabriel Quintana,94,,normal,RSSSF
+2023-0070,Bolívar,Carmelo Algarañaz,50,,normal,RSSSF
+2023-0070,Bolívar,Yomar Rene Rocha,59,,normal,RSSSF
+2023-0071,Real Tomayapo,Mateo Hernandez,51,,normal,RSSSF
+2023-0071,Royal Pari,Esteban Gabriel Orfano,70,,normal,RSSSF
+2023-0072,Oriente Petrolero,Cesar Manuel Garcia,67,,normal,RSSSF
+2023-0072,Jorge Wilstermann,Jhon Cristian Velasquez,46,,normal,RSSSF
+2023-0073,Always Ready,Jose Carlos Martines,8,,normal,RSSSF
+2023-0073,Always Ready,Adalid Terrazas,26,,normal,RSSSF
+2023-0073,Always Ready,Dorny Alexander Romero,43,,normal,RSSSF
+2023-0073,Always Ready,Hector Manuel Cuellar,54,,normal,RSSSF
+2023-0074,Independiente Petrolero,Victor Hugo Melgar,29,,normal,RSSSF
+2023-0074,Independiente Petrolero,Antonio Thomaz Santos,62,,penalti,RSSSF
+2023-0074,Independiente Petrolero,Ricardo Pedriel,86,,normal,RSSSF
+2023-0075,Blooming,Miguel Angel Becerra,46,,normal,RSSSF
+2023-0075,Blooming,Richet Gomez,76,,normal,RSSSF
+2023-0075,Nacional Potosí,Martin Sebastian Prost,90,,normal,RSSSF
+2023-0076,Palmaflor,Sebastian Melgar,1,,normal,RSSSF
+2023-0076,Palmaflor,Sebastian Melgar,10,,normal,RSSSF
+2023-0076,Palmaflor,Juan Sergio Adrian,19,,normal,RSSSF
+2023-0076,Guabirá,Layonel Figueroa,52,,normal,RSSSF
+2023-0076,Guabirá,Mauricio Chajtur,86,,normal,RSSSF
+2023-0077,The Strongest,Junior Gabriel Arias,4,,normal,RSSSF
+2023-0077,The Strongest,Diego Horacio Wayar,9,,normal,RSSSF
+2023-0077,The Strongest,Carlos Daniel Roca,15,,normal,RSSSF
+2023-0077,The Strongest,Gabriel Agustin Sotomayor,87,,penalti,RSSSF
+2023-0078,Jorge Wilstermann,Jeferson Virreira,23,,contra,RSSSF
+2023-0078,Jorge Wilstermann,Rodrigo Nahuel Amaral,31,,normal,RSSSF
+2023-0078,Jorge Wilstermann,Mario Alberto Cuellar,65,,normal,RSSSF
+2023-0078,Jorge Wilstermann,Adrian Pacheco,88,,normal,RSSSF
+2023-0078,Libertad Gran Mamoré,Makerlo Tellez,86,,normal,RSSSF
+2023-0079,Bolívar,Ronnie Alan Fernandez,28,,penalti,RSSSF
+2023-0079,Bolívar,Francisco Da Costa,88,,normal,RSSSF
+2023-0079,Real Tomayapo,Juan Jose Orellana,1,,normal,RSSSF
+2023-0080,Royal Pari,Esteban Gabriel Orfano,2,,normal,RSSSF
+2023-0081,Universitario de Vinto,Rodrigo Andres Llano,91,,normal,RSSSF
+2023-0081,Bolívar,Ramiro Vaca,53,,normal,RSSSF
+2023-0082,Aurora,Eduardo Sebastian Zaracho,39,,normal,RSSSF
+2023-0084,Jorge Wilstermann,Alejandro Saul Chumacero,12,,normal,RSSSF
+2023-0084,The Strongest,Eugenio Horacio Isnaldo,58,,penalti,RSSSF
+2023-0084,The Strongest,Eugenio Horacio Isnaldo,70,,normal,RSSSF
+2023-0085,Aurora,Oswaldo Enrique Blanco,18,,normal,RSSSF
+2023-0085,Aurora,Oswaldo Enrique Blanco,34,,normal,RSSSF
+2023-0085,Aurora,Oswaldo Enrique Blanco,51,,normal,RSSSF
+2023-0085,Aurora,Luis Rene Barbosa,43,,normal,RSSSF
+2023-0085,Always Ready,Dorny Alexander Romero,30,,normal,RSSSF
+2023-0086,Bolívar,Ramiro Vaca,20,,normal,RSSSF
+2023-0086,Bolívar,Francisco Da Costa,74,,normal,RSSSF
+2023-0086,Universitario de Vinto,Denilzon Ramallo,46,,normal,RSSSF
+2023-0086,Universitario de Vinto,Rodrigo Andres Llano,80,,penalti,RSSSF
+2023-0087,Jorge Wilstermann,Rodrigo Nahuel Amaral,45,1,normal,RSSSF
+2023-0087,Jorge Wilstermann,Ariel Gerardo Nahuelpan,82,,normal,RSSSF
+2023-0088,Blooming,Juan Carlos Arce,97,,penalti,RSSSF
+2023-0088,Royal Pari,Juan Alexis Ribera,86,,normal,RSSSF
+2023-0088,Royal Pari,Emanuel Joel Amoroso,91,,penalti,RSSSF
+2023-0089,Bolívar,Diego Bejarano,33,,normal,RSSSF
+2023-0089,Bolívar,Patricio Julian Rodriguez,52,,normal,RSSSF
+2023-0089,Bolívar,Patricio Julian Rodriguez,58,,normal,RSSSF
+2023-0089,Aurora,Jair Alexander Reinoso,18,,penalti,RSSSF
+2023-0090,Jorge Wilstermann,Jonata Felipe Machado,31,,normal,RSSSF
+2023-0090,Jorge Wilstermann,Julian Alberto Velazquez,41,,normal,RSSSF
+2023-0091,Aurora,Luis Rene Barbosa,76,,normal,RSSSF
+2023-0092,Royal Pari,Jose Erik Correa,3,,normal,RSSSF
+2023-0092,Royal Pari,Emanuel Joel Amoroso,26,,normal,RSSSF
+2023-0092,Jorge Wilstermann,Ariel Gerardo Nahuelpan,96,,penalti,RSSSF
+2023-0093,Jorge Wilstermann,Rodrigo Nahuel Amaral,90,,normal,RSSSF
+2023-0093,Bolívar,Patricio Julian Rodriguez,51,,normal,RSSSF
+2023-0093,Bolívar,Francisco Da Costa,94,,normal,RSSSF
+2023-0094,Bolívar,Francisco Da Costa,86,,normal,RSSSF
+2025-0001,Gualberto Villarroel,Raul Oscar Becerra,1,,normal,RSSSF
+2025-0001,Gualberto Villarroel,Joel Brandon Lopez,61,,penalti,RSSSF
+2025-0001,San Antonio Bulo Bulo,Marcelo De Lima,20,,normal,RSSSF
+2025-0001,San Antonio Bulo Bulo,Mario Nicolas Otazu,87,,normal,RSSSF
+2025-0002,Aurora,Michael Javier Ortega,45,6,normal,RSSSF
+2025-0002,Aurora,Jair Torrico,70,,normal,RSSSF
+2025-0002,ABB,Pablo Fabian Meza,92,,penalti,RSSSF
+2025-0003,Oriente Petrolero,Rodrigo Fabian Avila,5,,contra,RSSSF
+2025-0003,Oriente Petrolero,Maximiliano Caire,12,,normal,RSSSF
+2025-0004,Guabirá,Rafael Allan Mollercke,44,,penalti,RSSSF
+2025-0004,Guabirá,Fellipe Cabral Veloso,76,,normal,RSSSF
+2025-0005,The Strongest,Juan Sinforiano Godoy,18,,normal,RSSSF
+2025-0005,The Strongest,Juan Sinforiano Godoy,37,,normal,RSSSF
+2025-0005,The Strongest,Jaime Dario Arrascaita,63,,normal,RSSSF
+2025-0005,The Strongest,Sebastian Guerrero,75,,normal,RSSSF
+2025-0005,The Strongest,Jason Ariel Chura,81,,normal,RSSSF
+2025-0006,Blooming,Franco Luca Posse,32,,normal,RSSSF
+2025-0006,Blooming,Guilmar Centella,91,,normal,RSSSF
+2025-0007,Always Ready,Tomas Gustavo Andrade,30,,normal,RSSSF
+2025-0007,Real Oruro,Rodrigo Andres Llano,45,3,normal,RSSSF
+2025-0008,Jorge Wilstermann,Hector Damian Bobadilla,72,,penalti,RSSSF
+2025-0008,Jorge Wilstermann,Alex Albino Caceres,84,,normal,RSSSF
+2025-0008,Jorge Wilstermann,Robson Leandro Dos Santos,92,,normal,RSSSF
+2025-0008,Bolívar,Leonel Justiniano,6,,normal,RSSSF
+2025-0008,Bolívar,Dorny Alexander Romero,26,,penalti,RSSSF
+2025-0009,Nacional Potosí,Willian Gustavo Alvarez,8,,normal,RSSSF
+2025-0009,Nacional Potosí,Willian Gustavo Alvarez,20,,normal,RSSSF
+2025-0009,Nacional Potosí,Willian Gustavo Alvarez,47,,normal,RSSSF
+2025-0009,Jorge Wilstermann,Hector Damian Bobadilla,51,,normal,RSSSF
+2025-0009,Jorge Wilstermann,Hector Damian Bobadilla,58,,penalti,RSSSF
+2025-0009,Jorge Wilstermann,Hector Damian Bobadilla,95,,normal,RSSSF
+2025-0009,Jorge Wilstermann,Rafael Andriw Corrales,76,,normal,RSSSF
+2025-0010,Guabirá,Carlos Enrique Añez,76,,normal,RSSSF
+2025-0011,Universitario de Vinto,Jose Antonio Pinto,5,,normal,RSSSF
+2025-0011,Oriente Petrolero,Ricardo Adrian Centurion,45,1,normal,RSSSF
+2025-0012,Real Tomayapo,Dennis Franklin Pinto,19,,normal,RSSSF
+2025-0012,Real Tomayapo,Leandro Ezequiel Corulo,59,,penalti,RSSSF
+2025-0012,Real Tomayapo,Brayan Alexis Fernandez,73,,normal,RSSSF
+2025-0012,Always Ready,Brian Gabriel Sobrero,45,2,normal,RSSSF
+2025-0012,Always Ready,Roler Ferrufino,67,,normal,RSSSF
+2025-0013,Bolívar,Ervin Vaca,27,,normal,RSSSF
+2025-0013,Bolívar,Patricio Julian Rodriguez,33,,normal,RSSSF
+2025-0013,Bolívar,Fabio Roberto Gomes,42,,normal,RSSSF
+2025-0013,Blooming,Moises Villarroel,61,,penalti,RSSSF
+2025-0014,ABB,Paulo Henrique Santos,43,,penalti,RSSSF
+2025-0014,ABB,Junior Kevin Romay,100,,normal,RSSSF
+2025-0014,Gualberto Villarroel,Bruno Leonel Vides,97,,penalti,RSSSF
+2025-0015,Real Oruro,Ricardo Ivan Orihuela,89,,normal,RSSSF
+2025-0015,The Strongest,Martin Alejandro Chiatti,66,,normal,RSSSF
+2025-0016,ABB,Julio Feliciano Peñarrieta,50,,contra,RSSSF
+2025-0016,ABB,Denilson Ariel Gutierrez,65,,normal,RSSSF
+2025-0016,ABB,Jhon Abel Mena,74,,normal,RSSSF
+2025-0016,San Antonio Bulo Bulo,Julio Hector Herrera,17,,normal,RSSSF
+2025-0017,Universitario de Vinto,Joel Calicho,39,,normal,RSSSF
+2025-0017,Universitario de Vinto,Jose Andres Alipaz,47,,normal,RSSSF
+2025-0017,Universitario de Vinto,Tommy Tobar,95,,normal,RSSSF
+2025-0018,Real Oruro,Yerco Rene Vallejos,29,,normal,RSSSF
+2025-0018,Real Oruro,Yerco Rene Vallejos,65,,normal,RSSSF
+2025-0019,Aurora,Carlos Leonardo Sejas,37,,normal,RSSSF
+2025-0019,Aurora,Rodrigo Luis Ramallo,93,,normal,RSSSF
+2025-0019,Gualberto Villarroel,Samuel Galindo,10,,normal,RSSSF
+2025-0019,Gualberto Villarroel,Samuel Galindo,62,,penalti,RSSSF
+2025-0020,Guabirá,Carlos Enrique Añez,5,,normal,RSSSF
+2025-0020,Guabirá,Hector Ronaldo Sanchez,35,,normal,RSSSF
+2025-0020,Guabirá,Cristian Nahuel Barco,94,,penalti,RSSSF
+2025-0020,Oriente Petrolero,Fernando Nava,55,,normal,RSSSF
+2025-0020,Oriente Petrolero,Jonatan Ezequiel Cristaldo,65,,normal,RSSSF
+2025-0020,Oriente Petrolero,Diego Tobias Cabrera,71,,normal,RSSSF
+2025-0021,Always Ready,Efmamj Jasond Gonzalez,6,,normal,RSSSF
+2025-0021,Always Ready,Fernando Javier Saucedo,96,,normal,RSSSF
+2025-0021,The Strongest,Jaime Dario Arrascaita,32,,normal,RSSSF
+2025-0022,Nacional Potosí,Willian Gustavo Alvarez,34,,normal,RSSSF
+2025-0022,Nacional Potosí,Willian Gustavo Alvarez,60,,normal,RSSSF
+2025-0022,Nacional Potosí,Duban Felipe Palacio,71,,normal,RSSSF
+2025-0023,Blooming,Samuel Garzon,18,,penalti,RSSSF
+2025-0023,Blooming,Samuel Garzon,56,,normal,RSSSF
+2025-0024,San Antonio Bulo Bulo,Marcelo De Lima,8,,normal,RSSSF
+2025-0024,San Antonio Bulo Bulo,Hernan Luis Rodriguez,33,,normal,RSSSF
+2025-0024,San Antonio Bulo Bulo,Oswaldo Enrique Blanco,79,,normal,RSSSF
+2025-0025,Oriente Petrolero,Ricardo Adrian Centurion,15,,normal,RSSSF
+2025-0025,Oriente Petrolero,Daniel Rojas,19,,normal,RSSSF
+2025-0025,Oriente Petrolero,Ronald Alexis Acuña,30,,normal,RSSSF
+2025-0025,Universitario de Vinto,Maximiliano Ezequiel Nuñez,49,,normal,RSSSF
+2025-0025,Universitario de Vinto,Juan Alberto Cuellar,50,,normal,RSSSF
+2025-0026,Gualberto Villarroel,Samuel Galindo,15,,normal,RSSSF
+2025-0026,Gualberto Villarroel,Fabricio Vasquez,45,,normal,RSSSF
+2025-0026,Gualberto Villarroel,Ferddy Andres Roca,50,,penalti,RSSSF
+2025-0026,Gualberto Villarroel,Ferddy Andres Roca,57,,normal,RSSSF
+2025-0026,Gualberto Villarroel,Jhoni Ramallo,87,,normal,RSSSF
+2025-0027,Real Oruro,Yerco Rene Vallejos,24,,normal,RSSSF
+2025-0028,Jorge Wilstermann,Makerlo Tellez,45,3,penalti,RSSSF
+2025-0028,Nacional Potosí,Jorge Hugo Rojas,38,,normal,RSSSF
+2025-0028,Nacional Potosí,Willian Gustavo Alvarez,43,,normal,RSSSF
+2025-0028,Nacional Potosí,Willian Gustavo Alvarez,61,,normal,RSSSF
+2025-0029,Gualberto Villarroel,Samuel Galindo,69,,normal,RSSSF
+2025-0029,Aurora,Alan Miguel Terrazas,97,,normal,RSSSF
+2025-0030,ABB,Leonardo Vaca,5,,normal,RSSSF
+2025-0030,ABB,Leonardo Vaca,91,,normal,RSSSF
+2025-0031,Bolívar,Dorny Alexander Romero,3,,normal,RSSSF
+2025-0031,Bolívar,Robson Matheus Tome de Araujo,94,,normal,RSSSF
+2025-0031,Nacional Potosí,Leonel Agustin Mansilla,32,,normal,RSSSF
+2025-0032,Jorge Wilstermann,Leo Aaron Petter Pacheco,12,,normal,RSSSF
+2025-0032,Blooming,Guido Nahuel Vadala,18,,normal,RSSSF
+2025-0032,Blooming,Moises Villarroel,39,,normal,RSSSF
+2025-0033,Universitario de Vinto,Diago Gimenez,49,,normal,RSSSF
+2025-0034,Oriente Petrolero,Fernando Nava,32,,normal,RSSSF
+2025-0034,Oriente Petrolero,Fernando Nava,59,,normal,RSSSF
+2025-0034,Guabirá,Cristian Nahuel Barco,80,,penalti,RSSSF
+2025-0035,Real Tomayapo,Leandro Ezequiel Corulo,24,,penalti,RSSSF
+2025-0035,Real Oruro,Luis Alberto Ali,24,,normal,RSSSF
+2025-0036,The Strongest,Jaime Dario Arrascaita,46,,normal,RSSSF
+2025-0036,The Strongest,John Elian Garcia,79,,normal,RSSSF
+2025-0036,Always Ready,Roler Ferrufino,71,,penalti,RSSSF
+2025-0037,ABB,Gary Rea,74,,penalti,RSSSF
+2025-0037,Aurora,Alfredo Ramon Amarilla,89,,normal,RSSSF
+2025-0037,Aurora,Adriel Fernandez,101,,penalti,RSSSF
+2025-0038,Real Oruro,Denilso Fernandez,99,,normal,RSSSF
+2025-0038,Always Ready,Dario Osmar Torrico,69,,normal,RSSSF
+2025-0039,Universitario de Vinto,Wagner Zacarias,78,,normal,RSSSF
+2025-0039,Universitario de Vinto,Milciades Portillo,89,,contra,RSSSF
+2025-0039,Guabirá,Carlos Enrique Añez,74,,normal,RSSSF
+2025-0039,Guabirá,Rafael Allan Mollercke,84,,normal,RSSSF
+2025-0041,Independiente Petrolero,Alan Jorge Mercado,55,,normal,RSSSF
+2025-0042,Gualberto Villarroel,Samuel Galindo,50,,penalti,RSSSF
+2025-0043,Real Tomayapo,Jhonny Santiago Cuiza,28,,normal,RSSSF
+2025-0043,Real Tomayapo,Leandro Ezequiel Corulo,40,,penalti,RSSSF
+2025-0043,Real Tomayapo,Denilzon Ramallo,80,,normal,RSSSF
+2025-0043,The Strongest,Juan Sinforiano Godoy,23,,normal,RSSSF
+2025-0043,The Strongest,Jaime Dario Arrascaita,72,,penalti,RSSSF
+2025-0043,The Strongest,Jaime Dario Arrascaita,88,,penalti,RSSSF
+2025-0044,Bolívar,Martin Carteruccio,37,,normal,RSSSF
+2025-0044,Jorge Wilstermann,Robson Leandro Dos Santos,69,,normal,RSSSF
+2025-0044,Jorge Wilstermann,Alejandro Martin Barron,74,,normal,RSSSF
+2025-0045,San Antonio Bulo Bulo,Antony Vasquez,12,,normal,RSSSF
+2025-0045,San Antonio Bulo Bulo,Antony Vasquez,45,2,normal,RSSSF
+2025-0045,San Antonio Bulo Bulo,Antony Vasquez,59,,normal,RSSSF
+2025-0045,San Antonio Bulo Bulo,Rodrigo Mauricio Vargas,21,,normal,RSSSF
+2025-0045,San Antonio Bulo Bulo,Alcides Ariel Avalos,72,,normal,RSSSF
+2025-0045,Aurora,Leonardo Sebastian Viviani,30,,normal,RSSSF
+2025-0045,Aurora,Alan Miguel Terrazas,41,,normal,RSSSF
+2025-0046,Always Ready,Moises Paniagua,23,,normal,RSSSF
+2025-0046,Always Ready,Javier Uzeda,32,,normal,RSSSF
+2025-0046,Always Ready,Enrique Luis Triverio,36,,normal,RSSSF
+2025-0046,Always Ready,Hector Damian Bobadilla,51,,normal,RSSSF
+2025-0046,Always Ready,Junior Kevin Romay,68,,normal,RSSSF
+2025-0046,Always Ready,Alvaro Robles,84,,normal,RSSSF
+2025-0047,Guabirá,Cristian Nahuel Barco,22,,normal,RSSSF
+2025-0047,Guabirá,Gaston Rodriguez,49,,penalti,RSSSF
+2025-0047,Guabirá,Rafael Allan Mollecke,92,,normal,RSSSF
+2025-0047,Independiente Petrolero,Oscar Damian Villalba,14,,normal,RSSSF
+2025-0048,Blooming,Cesar Alejandro Menacho,29,,normal,RSSSF
+2025-0048,Bolívar,Carlos Antonio Melgar,82,,normal,RSSSF
+2025-0049,Bolívar,Daniel Felipe Cataño,74,,normal,RSSSF
+2025-0050,ABB,Juan Carlos Vedia,68,,normal,RSSSF
+2025-0050,Always Ready,Moises Paniagua,39,,normal,RSSSF
+2025-0050,Always Ready,Moises Paniagua,81,,normal,RSSSF
+2025-0051,San Antonio Bulo Bulo,Antony Vasquez,55,,normal,RSSSF
+2025-0051,San Antonio Bulo Bulo,Alcides Ariel Avalos,65,,normal,RSSSF
+2025-0052,Real Oruro,Yhon Jairo Villegas,7,,normal,RSSSF
+2025-0052,Real Oruro,Juan Sebastian Zeballos,45,7,penalti,RSSSF
+2025-0052,Real Oruro,Gustavo Ribeiro,74,,penalti,RSSSF
+2025-0052,Real Oruro,Adan Alexis Felix Bravo,97,,normal,RSSSF
+2025-0052,Gualberto Villarroel,Samuel Galindo,27,,penalti,RSSSF
+2025-0053,Blooming,Marc Francois Enoumba,3,,normal,RSSSF
+2025-0053,Blooming,Matias Alberto Abisab,11,,normal,RSSSF
+2025-0053,Blooming,Guido Nahuel Vadala,82,,normal,RSSSF
+2025-0053,Blooming,Giovanni Rogerio Cadore,91,,normal,RSSSF
+2025-0053,Oriente Petrolero,Sebastian Alvarez,6,,normal,RSSSF
+2025-0054,Jorge Wilstermann,Alex Albino Caceres,64,,normal,RSSSF
+2025-0054,Aurora,Alan Miguel Terrazas,4,,normal,RSSSF
+2025-0054,Aurora,Adriel Fernandez,45,2,normal,RSSSF
+2025-0054,Aurora,Huberth Alonso Sanchez,74,,normal,RSSSF
+2025-0055,Independiente Petrolero,Oscar Damian Villalba,19,,normal,RSSSF
+2025-0055,Independiente Petrolero,Oscar Damian Villalba,59,,normal,RSSSF
+2025-0055,Independiente Petrolero,Rudy Alejandro Cardozo,57,,normal,RSSSF
+2025-0056,Real Tomayapo,Diego Andres Perea,14,,normal,RSSSF
+2025-0056,Guabirá,Carlos Enrique Añez,55,,normal,RSSSF
+2025-0056,Guabirá,Carlos Enrique Añez,61,,normal,RSSSF
+2025-0057,Independiente Petrolero,Gustavo Alberto Cristaldo,25,,normal,RSSSF
+2025-0057,Independiente Petrolero,Alexi Medina,90,,normal,RSSSF
+2025-0058,Gualberto Villarroel,Thomas Monterubianessi,39,,normal,RSSSF
+2025-0058,Gualberto Villarroel,Thomas Monterubianessi,55,,normal,RSSSF
+2025-0059,San Antonio Bulo Bulo,Antony Vasquez,71,,normal,RSSSF
+2025-0059,Bolívar,Dorny Alexander Romero,7,,normal,RSSSF
+2025-0060,Oriente Petrolero,Henry Vaca,60,,normal,RSSSF
+2025-0060,Oriente Petrolero,Henry Vaca,100,,normal,RSSSF
+2025-0060,The Strongest,John Elian Garcia,38,,normal,RSSSF
+2025-0060,The Strongest,Gabriel Agustin Sotomayor,86,,normal,RSSSF
+2025-0061,Aurora,Adriel Fernandez,34,,normal,RSSSF
+2025-0061,Blooming,Moises Villarroel,66,,penalti,RSSSF
+2025-0061,Blooming,Huberth Alonso Sanchez,80,,contra,RSSSF
+2025-0061,Blooming,Guido Nahuel Vadela,90,,normal,RSSSF
+2025-0062,Guabirá,Sergio Gil,49,,normal,RSSSF
+2025-0062,Guabirá,Jose Vitor Trindade,63,,normal,RSSSF
+2025-0062,Guabirá,Cristian Nahuel Barco,84,,penalti,RSSSF
+2025-0062,Always Ready,Jesus Maximiliano Maraude,9,,normal,RSSSF
+2025-0062,Always Ready,Fernando Javer Saucedo,66,,normal,RSSSF
+2025-0063,ABB,Alejandro Cervantes,75,,normal,RSSSF
+2025-0063,Nacional Potosí,Jorge Hugo Rojas,45,1,normal,RSSSF
+2025-0063,Nacional Potosí,Jhojan Fernando Arce,49,,normal,RSSSF
+2025-0063,Nacional Potosí,Duban Felipe Palacio,95,,normal,RSSSF
+2025-0064,Universitario de Vinto,Guilder Cuellar,81,,normal,RSSSF
+2025-0064,Real Oruro,Leonardo Vaca,56,,normal,RSSSF
+2025-0064,Real Oruro,Gustavo Ribeiro,74,,penalti,RSSSF
+2025-0065,Real Tomayapo,Jhonny Santiago Cuiza,51,,normal,RSSSF
+2025-0065,Real Tomayapo,Leandro Ezequiel Corulo,62,,normal,RSSSF
+2025-0065,Real Tomayapo,Andres Felipe Cordoba,88,,normal,RSSSF
+2025-0065,San Antonio Bulo Bulo,Leonardo Justiniano,3,,normal,RSSSF
+2025-0066,Bolívar,Patricio Julian Rodriguez,43,,normal,RSSSF
+2025-0066,Bolívar,Dorny Alexander Romero,90,,normal,RSSSF
+2025-0066,Independiente Petrolero,Willie Barbosa,26,,normal,RSSSF
+2025-0066,Independiente Petrolero,Gustavo Alberto Cristaldo,45,1,normal,RSSSF
+2025-0066,Independiente Petrolero,Antonio Thomaz Santos,57,,penalti,RSSSF
+2025-0067,Always Ready,Hector Damian Bobadilla,56,,normal,RSSSF
+2025-0067,Always Ready,Enrique Luis Triverio,69,,normal,RSSSF
+2025-0067,Always Ready,Dario Osmar Torrico,74,,normal,RSSSF
+2025-0067,Always Ready,Carlitos Jose Rodriguez,93,,normal,RSSSF
+2025-0067,Aurora,Huberth Alonso Sanchez,80,,normal,RSSSF
+2025-0067,Aurora,Jose Feliciano Verdun,88,,penalti,RSSSF
+2025-0068,Blooming,Moises Villarroel,62,,normal,RSSSF
+2025-0068,Guabirá,Gaston Rodriguez,17,,penalti,RSSSF
+2025-0070,Real Oruro,Luis Alberto Ali,98,,normal,RSSSF
+2025-0070,ABB,Gary Rea,62,,penalti,RSSSF
+2025-0071,The Strongest,Santiago Melgar,49,,normal,RSSSF
+2025-0073,Universitario de Vinto,Guilder Cuellar,12,,normal,RSSSF
+2025-0073,Universitario de Vinto,Joel Calicho,63,,normal,RSSSF
+2025-0073,Universitario de Vinto,Luciano Ariel Sanhueza,85,,normal,RSSSF
+2025-0074,Real Oruro,Gustavo Ribeiro,58,,normal,RSSSF
+2025-0075,Guabirá,Milciades Portillo,45,8,normal,RSSSF
+2025-0075,Guabirá,Adrian Peña,77,,normal,RSSSF
+2025-0075,Aurora,Ivan Gonzalo Vidaurre,42,,normal,RSSSF
+2025-0076,Oriente Petrolero,Jose Jamir Berdecio,17,,normal,RSSSF
+2025-0076,Oriente Petrolero,Ricardo Adrian Centurion,45,5,normal,RSSSF
+2025-0076,Oriente Petrolero,Carlos Mateo Abastoflor,46,,normal,RSSSF
+2025-0076,Oriente Petrolero,Carlos Mateo Abastoflor,57,,normal,RSSSF
+2025-0077,Independiente Petrolero,Gustavo Alberto Cristaldo,90,,penalti,RSSSF
+2025-0077,San Antonio Bulo Bulo,Antony Vasquez,13,,normal,RSSSF
+2025-0077,San Antonio Bulo Bulo,Adalid Terrazas,61,,normal,RSSSF
+2025-0077,San Antonio Bulo Bulo,Kevin Merida,65,,normal,RSSSF
+2025-0078,The Strongest,Jaime Dario Arrascaita,79,,penalti,RSSSF
+2025-0078,Jorge Wilstermann,Wilder Rodrigo Soto,92,,normal,RSSSF
+2025-0079,Always Ready,Dario Osmar Torrico,45,2,normal,RSSSF
+2025-0079,Always Ready,Dario Osmar Torrico,67,,normal,RSSSF
+2025-0079,Always Ready,Dario Osmar Torrico,80,,normal,RSSSF
+2025-0079,Always Ready,Hector Manuel Cuellar,62,,penalti,RSSSF
+2025-0079,Blooming,Richet Gomez,64,,normal,RSSSF
+2025-0079,Blooming,Moises Villarroel,88,,penalti,RSSSF
+2025-0080,Real Tomayapo,Rai Pablo Lima,5,,normal,RSSSF
+2025-0080,Real Tomayapo,Andres Felipe Cordoba,76,,normal,RSSSF
+2025-0080,Bolívar,Dorny Alexander Romero,9,,normal,RSSSF
+2025-0080,Bolívar,Dorny Alexander Romero,67,,normal,RSSSF
+2025-0080,Bolívar,Damian Ivan Ballatini,17,,normal,RSSSF
+2025-0080,Bolívar,Daniel Felipe Cataño,53,,normal,RSSSF
+2025-0080,Bolívar,Carlos Antonio Melgar,72,,normal,RSSSF
+2025-0080,Bolívar,Bruno Mendez,84,,normal,RSSSF
+2025-0080,Bolívar,Bruno Mendez,86,,normal,RSSSF
+2025-0081,ABB,Rodrigo Asur Orihuela,22,,normal,RSSSF
+2025-0081,Real Oruro,Yerko Rene Vallejos,25,,normal,RSSSF
+2025-0081,Real Oruro,Jose Dilan Ali,45,,normal,RSSSF
+2025-0082,Universitario de Vinto,Erick Brandon Cano,21,,normal,RSSSF
+2025-0082,Universitario de Vinto,Erick Brandon Cano,37,,normal,RSSSF
+2025-0082,Universitario de Vinto,Juan Alberto Cuellar,51,,normal,RSSSF
+2025-0082,Universitario de Vinto,Guilder Cuellar,67,,normal,RSSSF
+2025-0082,Nacional Potosí,Tommy Tobar,64,,normal,RSSSF
+2025-0082,Nacional Potosí,Willian Gustavo Alvarez,77,,normal,RSSSF
+2025-0082,Nacional Potosí,Willian Gustavo Alvarez,86,,normal,RSSSF
+2025-0083,Oriente Petrolero,Jonatan Ezequiel Cristaldo,67,,penalti,RSSSF
+2025-0083,Oriente Petrolero,Carlos Mateo Abastoflor,92,,normal,RSSSF
+2025-0084,Gualberto Villarroel,Samuel Galindo,54,,penalti,RSSSF
+2025-0084,Gualberto Villarroel,Jose Fernando Arismendi,75,,normal,RSSSF
+2025-0084,Gualberto Villarroel,Daniel Moises Calero,97,,normal,RSSSF
+2025-0084,The Strongest,Gabriel Agustin Sotomayor,3,,normal,RSSSF
+2025-0084,The Strongest,Luciano Nahuel Ursino,67,,normal,RSSSF
+2025-0085,Real Tomayapo,Jhonny Santiago Cuiza,17,,normal,RSSSF
+2025-0085,Real Tomayapo,Andres Felipe Cordoba,85,,normal,RSSSF
+2025-0086,Bolívar,Leonel Justiniano,41,,normal,RSSSF
+2025-0086,Bolívar,Escleizon Freita,73,,normal,RSSSF
+2025-0086,Bolívar,Daniel Felipe Cataño,83,,normal,RSSSF
+2025-0087,Guabirá,Dener Da Silva,64,,normal,RSSSF
+2025-0087,Guabirá,Dener Da Silva,71,,normal,RSSSF
+2025-0087,Guabirá,Gustavo Peredo,86,,normal,RSSSF
+2025-0087,Blooming,Juan Gabriel Valverde,2,,normal,RSSSF
+2025-0087,Blooming,Diego Martin Alaniz,56,,normal,RSSSF
+2025-0088,Aurora,Leonardo Sebastian Viviani,59,,normal,RSSSF
+2025-0090,Gualberto Villarroel,Thomas Monterubianessi,2,,normal,RSSSF
+2025-0090,Gualberto Villarroel,Thomas Monterubianessi,49,,normal,RSSSF
+2025-0090,Gualberto Villarroel,Schneider Peña,4,,normal,RSSSF
+2025-0090,Gualberto Villarroel,Jordan Federico Santacruz,27,,contra,RSSSF
+2025-0090,Gualberto Villarroel,Samuel Galindo,63,,normal,RSSSF
+2025-0090,Gualberto Villarroel,Daniel Moises Calero,73,,normal,RSSSF
+2025-0091,Jorge Wilstermann,Alex Albino Caceres,7,,normal,RSSSF
+2025-0091,Jorge Wilstermann,Alejandro Martin Barron,19,,normal,RSSSF
+2025-0091,The Strongest,John Elian Garcia,13,,normal,RSSSF
+2025-0091,The Strongest,John Elian Garcia,73,,normal,RSSSF
+2025-0091,The Strongest,John Elian Garcia,87,,normal,RSSSF
+2025-0091,The Strongest,John Elian Garcia,90,,normal,RSSSF
+2025-0091,The Strongest,Juan Sinforiano Godoy,58,,normal,RSSSF
+2025-0093,San Antonio Bulo Bulo,Antony Vasquez,28,,normal,RSSSF
+2025-0093,San Antonio Bulo Bulo,Adalid Terrazas,65,,normal,RSSSF
+2025-0093,San Antonio Bulo Bulo,Jorge Enrique Flores,78,,normal,RSSSF
+2025-0093,Independiente Petrolero,Ademar Rivera,82,,normal,RSSSF
+2025-0094,Bolívar,Dorny Alexander Romero,8,,normal,RSSSF
+2025-0094,Bolívar,Dorny Alexander Romero,49,,normal,RSSSF
+2025-0094,Bolívar,Dorny Alexander Romero,57,,normal,RSSSF
+2025-0094,Bolívar,Santiago Echeverria,36,,normal,RSSSF
+2025-0094,Bolívar,Damian Ivan Batallini,73,,normal,RSSSF
+2025-0094,Real Tomayapo,Rai Pablo Lima,91,,normal,RSSSF
+2025-0095,Aurora,Rodrigo Luis Ramallo,15,,normal,RSSSF
+2025-0095,Aurora,Adriel Fernandez,24,,penalti,RSSSF
+2025-0095,Aurora,Adriel Fernandez,30,,normal,RSSSF
+2025-0095,Aurora,Jair Torrico,69,,penalti,RSSSF
+2025-0096,Blooming,Guilmar Centella,66,,normal,RSSSF
+2025-0096,Always Ready,Carlos Matias Collazo,46,,normal,RSSSF
+2025-0096,Always Ready,Enrique Luis Triverio,94,,normal,RSSSF
+2025-0097,Real Oruro,Juan Sebastian Zeballos,21,,penalti,RSSSF
+2025-0097,Real Oruro,Juan Sebastian Zeballos,33,,normal,RSSSF
+2025-0097,Real Oruro,Juan Sebastian Zeballos,76,,normal,RSSSF
+2025-0098,Nacional Potosí,Willian Gustavo Alvarez,21,,normal,RSSSF
+2025-0098,Nacional Potosí,Willian Gustavo Alvarez,67,,penalti,RSSSF
+2025-0098,Nacional Potosí,Pedro Jesus Azogue,35,,normal,RSSSF
+2025-0098,Nacional Potosí,Tommy Tobar,44,,penalti,RSSSF
+2025-0098,ABB,Sebastian Galindo,18,,normal,RSSSF
+2025-0098,ABB,Enrique Taborga,54,,normal,RSSSF
+2025-0099,Jorge Wilstermann,Alex Albino Caceres,92,,normal,RSSSF
+2025-0100,Real Tomayapo,Mario Gabriel Barbery,54,,normal,RSSSF
+2025-0100,Real Tomayapo,Mario Gabriel Barbery,59,,normal,RSSSF
+2025-0100,Real Tomayapo,Fernando Emanuel Aguilar,79,,normal,RSSSF
+2025-0100,Independiente Petrolero,Antonio Thomaz Santos,19,,penalti,RSSSF
+2025-0100,Independiente Petrolero,Antonio Thomaz Santos,68,,normal,RSSSF
+2025-0100,Independiente Petrolero,Willie Barbosa,45,1,normal,RSSSF
+2025-0100,Independiente Petrolero,Oscar Damian Villalba,62,,normal,RSSSF
+2025-0100,Independiente Petrolero,Oscar Damian Villalba,86,,normal,RSSSF
+2025-0100,Independiente Petrolero,Oscar Damian Villalba,94,,normal,RSSSF
+2025-0101,The Strongest,Alvaro Daniel Quiroga,96,,normal,RSSSF
+2025-0101,Oriente Petrolero,Gilbert Alvarez,25,,penalti,RSSSF
+2025-0101,Oriente Petrolero,Victor Manuel Cuellar,60,,normal,RSSSF
+2025-0102,Always Ready,Roler Ferrufino,39,,normal,RSSSF
+2025-0102,Always Ready,Roler Ferrufino,79,,normal,RSSSF
+2025-0102,Always Ready,Junior Kevin Romay,62,,normal,RSSSF
+2025-0102,Always Ready,Saul Choquevillca,92,,normal,RSSSF
+2025-0103,Bolívar,Robson Matheus Tome de Araujo,63,,normal,RSSSF
+2025-0104,Blooming,Franco Luca Posse,29,,normal,RSSSF
+2025-0104,Blooming,Franco Luca Posse,44,,normal,RSSSF
+2025-0104,Blooming,Franco Luca Posse,84,,normal,RSSSF
+2025-0104,Blooming,Richet Gomez,65,,normal,RSSSF
+2025-0104,Aurora,Ivan Gonzalo Vidaurre,78,,normal,RSSSF
+2025-0105,Universitario de Vinto,Joel Calicho,3,,normal,RSSSF
+2025-0105,Universitario de Vinto,Guilder Cuellar,35,,normal,RSSSF
+2025-0105,Universitario de Vinto,Raul Castro,73,,normal,RSSSF
+2025-0105,Universitario de Vinto,Felipe Jonathan Mejia,80,,normal,RSSSF
+2025-0105,Universitario de Vinto,Felipe Jonathan Mejia,90,,normal,RSSSF
+2025-0105,San Antonio Bulo Bulo,Santiago Arce,62,,normal,RSSSF
+2025-0105,San Antonio Bulo Bulo,Antony Vasquez,81,,normal,RSSSF
+2025-0106,Guabirá,Gustavo Peredo,34,,normal,RSSSF
+2025-0106,Guabirá,Mauro Joaquin Barro,75,,normal,RSSSF
+2025-0106,Real Tomayapo,Marvin Orlando Bejarano,22,,normal,RSSSF
+2025-0106,Real Tomayapo,Leandro Ezequiel Corulo,100,,penalti,RSSSF
+2025-0107,Always Ready,Tomas Gustavo Andrade,16,,normal,RSSSF
+2025-0107,Always Ready,Tomas Gustavo Andrade,54,,normal,RSSSF
+2025-0107,Always Ready,Roler Ferrufino,50,,penalti,RSSSF
+2025-0107,Always Ready,Roler Ferrufino,84,,normal,RSSSF
+2025-0107,Always Ready,Hector Damian Bobadilla,78,,normal,RSSSF
+2025-0107,ABB,Jhon Abel Mena,45,,normal,RSSSF
+2025-0108,Gualberto Villarroel,Jose Fernando Arismendi,24,,normal,RSSSF
+2025-0108,Gualberto Villarroel,Samuel Galindo 45+11pen,,,normal,RSSSF
+2025-0108,Real Oruro,Yhon Jairo Villegas,55,,normal,RSSSF
+2025-0108,Real Oruro,Juan Sebastian Zeballos,81,,penalti,RSSSF
+2025-0109,Independiente Petrolero,Ademar Rivera,86,,normal,RSSSF
+2025-0109,Nacional Potosí,Diego Josue Hoyos,1,,normal,RSSSF
+2025-0109,Nacional Potosí,Andres Torrico,42,,normal,RSSSF
+2025-0110,Oriente Petrolero,Ricardo Adrian Centurion,44,,penalti,RSSSF
+2025-0110,Oriente Petrolero,Dieguito Rodriguez,67,,normal,RSSSF
+2025-0110,Blooming,Guido Nahuel Vadala,60,,normal,RSSSF
+2025-0110,Blooming,Diego Martin Alaniz,90,,normal,RSSSF
+2025-0110,Blooming,Franco Luca Posse,99,,normal,RSSSF
+2025-0111,The Strongest,Jaime Dario Arrascaita,28,,normal,RSSSF
+2025-0111,The Strongest,Alvaro Daniel Quiroga,53,,normal,RSSSF
+2025-0111,The Strongest,Juan Sinforiano Godoy,76,,normal,RSSSF
+2025-0111,Bolívar,Martin Cauteruccio,6,,normal,RSSSF
+2025-0111,Bolívar,Martin Cauteruccio,88,,normal,RSSSF
+2025-0111,Bolívar,Damian Ivan Batallini,29,,normal,RSSSF
+2025-0111,Bolívar,Carlos Antonio Melgar,48,,normal,RSSSF
+2025-0111,Bolívar,Robson Matheus Tome De Araujo,55,,normal,RSSSF
+2025-0112,Aurora,Rodrigo Luis Ramallo,36,,normal,RSSSF
+2025-0112,Aurora,Alan Miguel Terrazas,41,,normal,RSSSF
+2025-0112,Jorge Wilstermann,Alejandro Martin Barron,84,,normal,RSSSF
+2025-0112,Jorge Wilstermann,Israel Samuel Rocabado,99,,normal,RSSSF
+2025-0113,San Antonio Bulo Bulo,Adalid Terrazas,42,,normal,RSSSF
+2025-0113,San Antonio Bulo Bulo,Antony Vasquez,83,,normal,RSSSF
+2025-0113,Always Ready,Tomas Gustavo Andrade,62,,normal,RSSSF
+2025-0114,Nacional Potosí,Willian Gustavo Alvarez,40,,normal,RSSSF
+2025-0114,Nacional Potosí,Willian Gustavo Alvarez,86,,normal,RSSSF
+2025-0114,Nacional Potosí,Duban Felipe Palacio,48,,normal,RSSSF
+2025-0114,Oriente Petrolero,Diego Josue Hoyos,29,,contra,RSSSF
+2025-0115,The Strongest,Juan Sinforiano Godoy,66,,normal,RSSSF
+2025-0115,The Strongest,Jaime Dario Arrascaita,70,,penalti,RSSSF
+2025-0115,Aurora,Jose Feliciano Verdun,29,,penalti,RSSSF
+2025-0115,Aurora,Jose Feliciano Verdun,75,,normal,RSSSF
+2025-0117,Oriente Petrolero,Gilbert Alvarez,1,,normal,RSSSF
+2025-0117,Nacional Potosí,Willian Gustavo Alvarez,51,,normal,RSSSF
+2025-0118,Always Ready,Hector Damian Bobadilla,16,,penalti,RSSSF
+2025-0118,Always Ready,Fernando Javier Saucedo,27,,normal,RSSSF
+2025-0118,San Antonio Bulo Bulo,Juan Carlos Montenegro,72,,normal,RSSSF
+2025-0118,San Antonio Bulo Bulo,Marcelo De Lima,75,,normal,RSSSF
+2025-0119,Aurora,Ramiro Daniel Ballivian,12,,normal,RSSSF
+2025-0119,The Strongest,Jaime Dario Arrascaita,36,,penalti,RSSSF
+2025-0119,The Strongest,Andres Eliseo Chavez,45,4,normal,RSSSF
+2025-0120,Blooming,Guilmar Centella,7,,normal,RSSSF
+2025-0120,Blooming,Diego Martin Alaniz,25,,penalti,RSSSF
+2025-0120,Blooming,Diego Martin Alaniz,56,,penalti,RSSSF
+2025-0120,Universitario de Vinto,Erick Brandon Cano,13,,normal,RSSSF
+2025-0121,Nacional Potosí,Willian Gustavo Alvarez,29,,normal,RSSSF
+2025-0121,Nacional Potosí,Andres Torrico,45,2,normal,RSSSF
+2025-0121,Nacional Potosí,Saul Torres,89,,normal,RSSSF
+2025-0122,The Strongest,Martin Alejandro Chiatti,29,,normal,RSSSF
+2025-0122,The Strongest,Andres Eliseo Chavez,69,,normal,RSSSF
+2025-0122,Guabirá,Hector Ronaldo Sanchez,71,,normal,RSSSF
+2025-0123,Blooming,Juan Gabriel Valverde,72,,normal,RSSSF
+2025-0123,Blooming,Cesar Alejandro Menacho,92,,normal,RSSSF
+2025-0123,Real Oruro,Yerco Rene Vallejos,67,,normal,RSSSF
+2025-0124,Bolívar,Jose Manuel Sagredo,24,,normal,RSSSF
+2025-0124,Bolívar,Jhon Cristian Velasquez,79,,normal,RSSSF
+2025-0124,Bolívar,Martin Cauteruccio,84,,normal,RSSSF
+2025-0125,Real Oruro,Julio Demian Vila,22,,normal,RSSSF
+2025-0125,Real Oruro,Juan Sebastian Zeballos,83,,penalti,RSSSF
+2025-0125,Blooming,Franco Luca Posse,60,,normal,RSSSF
+2025-0125,Blooming,Franco Luca Posse,64,,normal,RSSSF
+2025-0126,Guabirá,Rafael Allan Mollercke,45,,normal,RSSSF
+2025-0126,Guabirá,Cristian Nahuel Barco,80,,penalti,RSSSF
+2025-0126,Guabirá,Cristian Nahuel Barco,94,,penalti,RSSSF
+2025-0126,The Strongest,Juan Sinforiano Godoy,46,,normal,RSSSF
+2025-0126,The Strongest,John Elian Garcia,66,,normal,RSSSF
+2025-0127,Gualberto Villarroel,Jaime Enrique Villamil,13,,normal,RSSSF
+2025-0127,Gualberto Villarroel,Kevin Alejandro Ceceri,28,,normal,RSSSF
+2025-0127,Gualberto Villarroel,Jose Fernando Arismendi,44,,penalti,RSSSF
+2025-0127,Nacional Potosí,Jorge Hugo Rojas,67,,normal,RSSSF
+2025-0128,Bolívar,Daniel Felipe Cataño,7,,normal,RSSSF
+2025-0128,Bolívar,Ervin Vaca,17,,normal,RSSSF
+2025-0128,Bolívar,Ervin Vaca,44,,normal,RSSSF
+2025-0128,Bolívar,Carlos Antonio Melgar,61,,normal,RSSSF
+2025-0128,Bolívar,Carlos Antonio Melgar,69,,normal,RSSSF
+2025-0128,Bolívar,Dorny Alexander Romero,70,,normal,RSSSF
+2025-0128,San Antonio Bulo Bulo,Maximo David Alonso,34,,normal,RSSSF
+2025-0129,Blooming,Moises Villarroel,25,,normal,RSSSF
+2025-0129,Bolívar,Carlos Antonio Melgar,65,,normal,RSSSF
+2025-0130,The Strongest,Jaime Dario Arrascaita,19,,penalti,RSSSF
+2025-0130,Nacional Potosí,Saul Torres,27,,normal,RSSSF
+2025-0130,Nacional Potosí,Alfredo Alejandro Garcia,44,,penalti,RSSSF
+2025-0131,Nacional Potosí,Jorge Hugo Rojas,82,,normal,RSSSF
+2025-0132,Bolívar,Martin Carteruccio,9,,normal,RSSSF
+2025-0132,Bolívar,Jhon Cristian Velasquez,25,,normal,RSSSF
+2025-0132,Bolívar,Dorny Alexander Romero,33,,normal,RSSSF
+2025-0132,Bolívar,Dorny Alexander Romero,44,,normal,RSSSF
+2025-0132,Bolívar,Dorny Alexander Romero,72,,normal,RSSSF
+2025-0133,Bolívar,Carlos Antonio Melgar,18,,normal,RSSSF
+2025-0133,Bolívar,Dorny Alexander Romero,34,,normal,RSSSF
+2025-0134,Bolívar,Martin Cauteruccio,30,,normal,RSSSF
+2025-0134,Nacional Potosí,Willian Gustavo Alvarez,2,,normal,RSSSF
+2025-0134,Nacional Potosí,Saulo Henry Guerra,17,,penalti,RSSSF
+2025-0134,Nacional Potosí,Saulo Henry Guerra,73,,normal,RSSSF
+2025-0134,Nacional Potosí,Kevin Jhoel Quiroz,78,,normal,RSSSF
+2026-0065,Independiente Petrolero,Lázaro Crescencio,34,,normal,RSSSF
+2026-0065,Independiente Petrolero,Alan Mercado,61,,normal,RSSSF
+2026-0065,Independiente Petrolero,Roni Santos,63,,normal,RSSSF
+2026-0065,Independiente Petrolero,Willie Barbosa,90,5,penalti,RSSSF
+2026-0066,Always Ready,Javier Uzeda,42,,normal,RSSSF
+2026-0066,The Strongest,Luis Cueto,53,,normal,RSSSF
+2026-0067,Real Potosí,Igor Soares,7,,normal,RSSSF
+2026-0067,Real Potosí,Jefferson Rivas,22,,normal,RSSSF
+2026-0067,Real Potosí,Luis Ali,79,,normal,RSSSF
+2026-0067,Bolívar,Santiago Echeverría,25,,normal,RSSSF
+2026-0068,Oriente Petrolero,Julio Héctor Herrera,24,,normal,RSSSF
+2026-0068,Oriente Petrolero,Joffre Escobar,38,,normal,RSSSF
+2026-0068,Oriente Petrolero,José Flores,56,,normal,RSSSF
+2026-0068,Nacional Potosí,Diego Hoyos,70,,normal,RSSSF
+2026-0068,Nacional Potosí,Diego Hoyos,73,,normal,RSSSF
+2026-0069,Aurora,Sebastián Viviani,6,,normal,RSSSF
+2026-0069,Aurora,Sebastián Viviani,20,,normal,RSSSF
+2026-0069,Aurora,Alan Terrazas,58,,normal,RSSSF
+2026-0069,Independiente Petrolero,Alan Mercado,16,,normal,RSSSF
+2026-0069,Independiente Petrolero,Daniel Rojas Céspedes,29,,normal,RSSSF
+2026-0070,The Strongest,Fabricio Quaglio,20,,normal,RSSSF
+2026-0070,Always Ready,Carmelo Algarañaz,5,,normal,RSSSF
+2026-0070,Always Ready,Álex Rambal,28,,normal,RSSSF
+2026-0070,Always Ready,Jesús Maraude,71,,normal,RSSSF
+2026-0070,Always Ready,Darío Torrico,74,,normal,RSSSF
+2026-0071,Nacional Potosí,Tommy Tobar,22,,normal,RSSSF
+2026-0071,Nacional Potosí,Tommy Tobar,60,,normal,RSSSF
+2026-0071,Nacional Potosí,Tommy Tobar,77,,normal,RSSSF
+2026-0071,Nacional Potosí,William Álvarez,48,,normal,RSSSF
+2026-0071,Nacional Potosí,Óscar Villalba,89,,normal,RSSSF
+2026-0071,Oriente Petrolero,Nahuel Roldán,24,,normal,RSSSF
+2026-0072,Bolívar,Dairon Asprilla,30,,normal,RSSSF
+2026-0074,Real Potosí,Jeferson Rivas,7,,normal,RSSSF
+2026-0074,Real Potosí,Jeferson Rivas,30,,normal,RSSSF
+2026-0074,Real Potosí,Jeferson Rivas,82,,normal,RSSSF
+2026-0074,Real Potosí,Luis Alí,89,,penalti,RSSSF
+2026-0074,Real Potosí,Gerardo Maximiliano Gómez,90,4,normal,RSSSF
+2026-0074,Nacional Potosí,Tommy Tobar,1,,normal,RSSSF
+2026-0074,Nacional Potosí,Tommy Tobar,20,,normal,RSSSF
+2026-0074,Nacional Potosí,Tommy Tobar,36,,normal,RSSSF
+2026-0074,Nacional Potosí,Andres Torrico,12,,normal,RSSSF
+2026-0074,Nacional Potosí,Mirko Tomianovic,62,,normal,RSSSF
+2026-0075,Always Ready,Jesús Maraude,5,,normal,RSSSF
+2026-0075,Always Ready,Pablo Lima Martínez,90,1,normal,RSSSF
+2026-0076,Real Potosí,Jeferson Rivas,29,,penalti,RSSSF
+2026-0076,Real Potosí,Igor Soares,75,,penalti,RSSSF
+2026-0077,Always Ready,Álvaro Quiroga,12,,normal,RSSSF
+2026-0077,Always Ready,Edisson Restrepo,45,2,normal,RSSSF
+2026-0077,Always Ready,Darío Torrico,80,,normal,RSSSF
+2026-0077,Real Potosí,Jeferson Rivas,24,,normal,RSSSF

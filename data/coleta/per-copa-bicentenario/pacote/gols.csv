@@ -1,0 +1,220 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2019-0001,Sport Huancayo,Victor Balta,43,,normal,RSSSF
+2019-0001,Sport Huancayo,Marcio Valverde,93,,normal,RSSSF
+2019-0002,Cienciano,Hember Valencia,10,,normal,RSSSF
+2019-0002,Cusco FC,Danilo Carando,63,,normal,RSSSF
+2019-0002,Cusco FC,Alfredo Ramua,92,,normal,RSSSF
+2019-0003,Atlético Grau,Juan Neira,13,,normal,RSSSF
+2019-0003,Atlético Grau,Ronal Huaccha,25,,normal,RSSSF
+2019-0004,Coopsol,Jhonny Mena,67,,normal,RSSSF
+2019-0004,Carlos Mannucci,Osnar Noronha,53,,normal,RSSSF
+2019-0005,Los Caimanes,Jefferson Viveros,43,,normal,RSSSF
+2019-0005,Los Caimanes,German Carty,79,,normal,RSSSF
+2019-0005,Pirata FC,Jossimar Serrato,81,,normal,RSSSF
+2019-0006,Sport Loreto,Waldir Calderon,17,,normal,RSSSF
+2019-0006,Sport Loreto,Luis Montoya,49,,normal,RSSSF
+2019-0006,Alianza Universidad,Yves Roach,60,,normal,RSSSF
+2019-0007,Binacional,Jeferson Collazos,84,,normal,RSSSF
+2019-0008,Sporting Cristal,Jorge Cazulo,32,,normal,RSSSF
+2019-0008,Sporting Cristal,Cristian Palacios,92,,normal,RSSSF
+2019-0009,UTC,Emiliano Ciucci,47,,normal,RSSSF
+2019-0010,Universidad San Martín,Hector Bazan,61,,normal,RSSSF
+2019-0010,Universidad San Martín,Renato Espinoza,78,,normal,RSSSF
+2019-0011,Santos FC (Peru),Johan Sotil,24,,normal,RSSSF
+2019-0011,Santos FC (Peru),Renzo Alfani,96,,normal,RSSSF
+2019-0011,Ayacucho,Carlos Preciado,70,,normal,RSSSF
+2019-0011,Ayacucho,Mauricio Montes,73,,normal,RSSSF
+2019-0012,Cultural Santa Rosa,Kevin Carazas,60,,normal,RSSSF
+2019-0012,Academia Cantolao,Diego Ramirez,64,,normal,RSSSF
+2019-0012,Academia Cantolao,Gianfranco Labarthe,95,,normal,RSSSF
+2019-0013,Alianza Lima,Mauricio Affonso,69,,normal,RSSSF
+2019-0013,Alianza Lima,Mauricio Affonso,90,,normal,RSSSF
+2019-0016,César Vallejo,Arly Benites,17,,normal,RSSSF
+2019-0016,César Vallejo,Jeremy Rostaing,66,,normal,RSSSF
+2019-0016,César Vallejo,German Pacheco,89,,normal,RSSSF
+2019-0016,Alianza Atlético,Santiago Cordoba,37,,normal,RSSSF
+2019-0017,Pirata FC,Junior Aguirre,62,,normal,RSSSF
+2019-0017,Juan Aurich,Jair Cordova,67,,normal,RSSSF
+2019-0017,Juan Aurich,Miguel Castro,71,,normal,RSSSF
+2019-0017,Juan Aurich,Brahyan Montenegro,86,,normal,RSSSF
+2019-0018,Academia Cantolao,Sandro Rengifo,6,,normal,RSSSF
+2019-0018,Academia Cantolao,Sandro Rengifo,52,,normal,RSSSF
+2019-0019,Sport Victoria,Paulo Basilio,44,,normal,RSSSF
+2019-0019,Sport Victoria,Pedro Bautista,77,,normal,RSSSF
+2019-0019,Sport Victoria,Jonathan Espinoza,93,,normal,RSSSF
+2019-0019,Binacional,Herve Kambou,54,,normal,RSSSF
+2019-0019,Binacional,Donald Millan,63,,penalti,RSSSF
+2019-0020,Atlético Grau,Ichiro Plascencia,87,,normal,RSSSF
+2019-0020,Sporting Cristal,Carlos Lobaton,8,,normal,RSSSF
+2019-0020,Sporting Cristal,Gerald Tavara,51,,normal,RSSSF
+2019-0020,Sporting Cristal,Fernando Pacheco,83,,normal,RSSSF
+2019-0021,Coopsol,Danny Kong,11,,normal,RSSSF
+2019-0021,Coopsol,Israel Kahn,25,,normal,RSSSF
+2019-0021,Coopsol,Brayan Arana,76,,normal,RSSSF
+2019-0022,Los Caimanes,Jefferson Viveros,17,,normal,RSSSF
+2019-0022,Los Caimanes,Alonso Fernandez,37,,normal,RSSSF
+2019-0022,Universidad San Martín,Renato Espinoza,45,2,normal,RSSSF
+2019-0022,Universidad San Martín,Oscar Pinto,93,,normal,RSSSF
+2019-0023,Unión Comercio,Edy Renteria,45,,normal,RSSSF
+2019-0023,Unión Comercio,Willyan Mimbela,52,,normal,RSSSF
+2019-0023,Unión Comercio,Sebastian Gularte,57,,normal,RSSSF
+2019-0023,Unión Comercio,Christian Adrianzen,67,,normal,RSSSF
+2019-0024,Santos FC (Peru),Renzo Alfani,69,,normal,RSSSF
+2019-0024,Deportivo Municipal,Carlos Javier Flores,52,,normal,RSSSF
+2019-0025,Cusco FC,Danilo Carando,34,,penalti,RSSSF
+2019-0025,Cusco FC,Danilo Carando,61,,normal,RSSSF
+2019-0025,Cusco FC,Javier Nuñez,57,,normal,RSSSF
+2019-0026,Alianza Lima,Kevin Ferreyra,94,,normal,RSSSF
+2019-0026,Melgar,Hideyoshi Arakaki,20,,normal,RSSSF
+2019-0027,Carlos Mannucci,Ricardo Lagos,39,,penalti,RSSSF
+2019-0027,Carlos Mannucci,Osnar Noronha,45,,normal,RSSSF
+2019-0027,Carlos Mannucci,Giancarlo Peña,81,,normal,RSSSF
+2019-0027,Unión Huaral,Junior Viza,58,,penalti,RSSSF
+2019-0027,Unión Huaral,Miguel Silva,60,,normal,RSSSF
+2019-0027,Unión Huaral,Franco Vivas,65,,penalti,RSSSF
+2019-0028,Ayacucho,Mauricio Montes,30,,normal,RSSSF
+2019-0028,Sport Huancayo,Ricardo Salcedo,27,,normal,RSSSF
+2019-0028,Sport Huancayo,Carlos Neumann,66,,penalti,RSSSF
+2019-0029,UTC,Jarlin Quintero,12,,normal,RSSSF
+2019-0031,Deportivo Municipal,Jeremias Bogado,52,,penalti,RSSSF
+2019-0031,Deportivo Municipal,Jeremias Bogado,59,,normal,RSSSF
+2019-0031,Ayacucho,Mauricio Montes,80,,normal,RSSSF
+2019-0032,Cusco FC,Alfredo Ramua,15,,normal,RSSSF
+2019-0032,Cusco FC,Hernan Rengifo,45,3,normal,RSSSF
+2019-0032,Cusco FC,Danilo Carando,72,,normal,RSSSF
+2019-0032,Academia Cantolao,Junior Ponce,82,,penalti,RSSSF
+2019-0033,Binacional,Marco Rodriguez,10,,normal,RSSSF
+2019-0033,Binacional,Jeferson Collazos,18,,normal,RSSSF
+2019-0033,Binacional,Jeferson Collazos,55,,normal,RSSSF
+2019-0033,Binacional,Roque Guachire,89,,normal,RSSSF
+2019-0033,Alianza Lima,Felipe Rodriguez,73,,normal,RSSSF
+2019-0034,Melgar,Bernardo Cuesta,7,,normal,RSSSF
+2019-0034,Melgar,Bernardo Cuesta,90,,normal,RSSSF
+2019-0034,Melgar,Alexis Arias,8,,normal,RSSSF
+2019-0034,Melgar,Joel Sanchez,79,,normal,RSSSF
+2019-0035,Sporting Cristal,Gerald Tavara,87,,penalti,RSSSF
+2019-0035,César Vallejo,German Pacheco,34,,normal,RSSSF
+2019-0037,Universitario,Alejandro Hohberg,63,,normal,RSSSF
+2019-0037,Universitario,Alejandro Hohberg,89,,normal,RSSSF
+2019-0039,Sport Huancayo,Oshiro Takeuchi,22,,normal,RSSSF
+2019-0039,Sport Huancayo,Luis Maldonado,68,,normal,RSSSF
+2019-0039,Sport Huancayo,Carlos Ross,76,,normal,RSSSF
+2019-0039,Santos FC (Peru),Mateo Ahmed,33,,normal,RSSSF
+2019-0040,Alianza Atlético,Victor Perlaza,80,,normal,RSSSF
+2019-0040,Atlético Grau,Victor Labrin,60,,normal,RSSSF
+2019-0041,Juan Aurich,Raul Acosta,38,,normal,RSSSF
+2019-0041,Juan Aurich,Juan Mayo,86,,normal,RSSSF
+2019-0041,Los Caimanes,Claudio Velazquez,32,,normal,RSSSF
+2019-0041,Los Caimanes,Claudio Velazquez,36,,normal,RSSSF
+2019-0041,Los Caimanes,Wilson Castillo,52,,normal,RSSSF
+2019-0042,Cienciano,Jose Cuero,45,2,normal,RSSSF
+2019-0042,Cienciano,Edisson Kuncho,52,,normal,RSSSF
+2019-0042,Cienciano,Hember Valencia,60,,normal,RSSSF
+2019-0042,Cienciano,Alejandro Saravia,79,,normal,RSSSF
+2019-0042,Cienciano,Raul Tito,86,,normal,RSSSF
+2019-0043,Academia Cantolao,Gianfranco Labarthe,17,,normal,RSSSF
+2019-0043,Academia Cantolao,Gianfranco Labarthe,60,,penalti,RSSSF
+2019-0043,Academia Cantolao,Sandro Rengifo,86,,normal,RSSSF
+2019-0043,Binacional,Hector Zeta,30,,normal,RSSSF
+2019-0043,Binacional,Donald Millan,71,,penalti,RSSSF
+2019-0043,Binacional,Donald Millan,89,,normal,RSSSF
+2019-0044,Unión Comercio,Edy Renteria,49,,normal,RSSSF
+2019-0044,Deportivo Municipal,Jeremias Bogado,35,,normal,RSSSF
+2019-0044,Deportivo Municipal,Jeremias Bogado,44,,penalti,RSSSF
+2019-0045,Melgar,Jhonny Vidales,91,,normal,RSSSF
+2019-0045,Cusco FC,Cristian Souza,30,,penalti,RSSSF
+2019-0045,Cusco FC,Pablo Miguez,84,,normal,RSSSF
+2019-0046,Sport Huancayo,Carlos Neumann,21,,normal,RSSSF
+2019-0046,Sport Huancayo,Carlos Neumann,84,,normal,RSSSF
+2019-0046,Sport Huancayo,Luis Maldonado,32,,normal,RSSSF
+2019-0046,Sport Huancayo,Marcio Valverde,88,,normal,RSSSF
+2019-0047,Coopsol,Pedro Gutierrez,66,,penalti,RSSSF
+2019-0047,Universidad San Martín,Joffre Escobar,75,,normal,RSSSF
+2019-0048,Atlético Grau,Juan Neira,67,,normal,RSSSF
+2019-0048,Atlético Grau,Steven Aponza,82,,normal,RSSSF
+2019-0048,UTC,Sergio Almiron,83,,normal,RSSSF
+2019-0048,UTC,Gerardo Martínez,89,,normal,RSSSF
+2019-0049,Universitario,Aldo Corzo,14,,normal,RSSSF
+2019-0049,Universitario,Alejandro Hohberg,38,,penalti,RSSSF
+2019-0050,Sport Boys,Sebastian Gonzales,46,,normal,RSSSF
+2019-0050,Sport Boys,Luis Peralta,71,,penalti,RSSSF
+2019-0050,Sporting Cristal,Fernando Pacheco,35,,normal,RSSSF
+2019-0050,Sporting Cristal,Gerald Tavara,63,,normal,RSSSF
+2019-0051,Atlético Grau,Ronal Huaccha,11,,normal,RSSSF
+2019-0051,Sporting Cristal,Carlos Lobaton,86,,penalti,RSSSF
+2019-0052,Coopsol,Pedro Gutierrez,49,,penalti,RSSSF
+2019-0052,Universitario,Rafael Guarderas,17,,normal,RSSSF
+2019-0053,Sport Huancayo,Carlos Ross,38,,normal,RSSSF
+2019-0053,Sport Huancayo,Carlos Neumann,76,,normal,RSSSF
+2019-0053,Sport Huancayo,Victor Peña,86,,normal,RSSSF
+2019-0053,Sport Huancayo,Milton Benitez,93,,normal,RSSSF
+2019-0054,Academia Cantolao,Sebastian La Torre,94,,normal,RSSSF
+2019-0055,Coopsol,Carlos Perez,42,,normal,RSSSF
+2019-0055,Atlético Grau,Ronal Huaccha,53,,normal,RSSSF
+2019-0055,Atlético Grau,Steven Aponzá,58,,normal,RSSSF
+2019-0055,Atlético Grau,Steven Aponzá,72,,normal,RSSSF
+2019-0056,Sport Huancayo,Carlos Neumann,17,,normal,RSSSF
+2019-0056,Sport Huancayo,Carlos Neumann,41,,normal,RSSSF
+2019-0058,Atlético Grau,Steven Aponzá,10,,normal,RSSSF
+2019-0058,Atlético Grau,Steven Aponzá,70,,normal,RSSSF
+2019-0058,Atlético Grau,Ronal Huaccha,56,,normal,RSSSF
+2019-0058,Atlético Grau,Juan Neira,86,,normal,RSSSF
+2019-0058,Coopsol,Carlos Perez,21,,penalti,RSSSF
+2021-0001,Alianza Atlético,Diego Saffadi,66,,normal,RSSSF
+2021-0002,Alianza Universidad,Renato Espinosa,66,,normal,RSSSF
+2021-0002,Unión Comercio,Oscar Noguera,44,,normal,RSSSF
+2021-0002,Unión Comercio,Julian Muñoz,56,,normal,RSSSF
+2021-0002,Unión Comercio,Edis Ibarguen,73,,penalti,RSSSF
+2021-0002,Unión Comercio,Dustin Rengifo,82,,normal,RSSSF
+2021-0003,Ayacucho,Pablo Lavandeira,43,,normal,RSSSF
+2021-0004,Deportivo Municipal,Erinson Ramirez,45,1,normal,RSSSF
+2021-0005,Cusco FC,Erick Rossi,49,,normal,RSSSF
+2021-0005,Binacional,Johan Arango,93,,normal,RSSSF
+2021-0006,César Vallejo,Yorleys Mena,43,,normal,RSSSF
+2021-0006,César Vallejo,Yorleys Mena,89,,normal,RSSSF
+2021-0006,Unión Huaral,Jose Mina,70,,normal,RSSSF
+2021-0007,Sport Boys,Joao Villamarin,50,,normal,RSSSF
+2021-0007,Sport Boys,Diego Ramirez,93,,normal,RSSSF
+2021-0007,Sport Boys,Oscar Guerra,11,,contra,RSSSF
+2021-0007,Santos FC (Peru),Sandro Montesinos,75,,normal,RSSSF
+2021-0008,Alianza Lima,Hernan Barcos,58,,normal,RSSSF
+2021-0008,Alianza Lima,Wilmer Aguirre,67,,penalti,RSSSF
+2021-0008,Cultural Santa Rosa,Hugo Ancajima,17,,normal,RSSSF
+2021-0008,Cultural Santa Rosa,Andy Pando,79,,normal,RSSSF
+2021-0009,UTC,Leonardo Villalba,14,,normal,RSSSF
+2021-0011,Coopsol,Maximiliano Zarate,56,,normal,RSSSF
+2021-0012,Universidad San Martín,Martin Perez Guedes,11,,penalti,RSSSF
+2021-0012,Universidad San Martín,Carlos Monges,73,,penalti,RSSSF
+2021-0012,Deportivo Llacuabamba,Juan Huangal,36,,normal,RSSSF
+2021-0012,Deportivo Llacuabamba,Claudio Velasquez,64,,normal,RSSSF
+2021-0013,Carlos Mannucci,Lucas Rodriguez,13,,normal,RSSSF
+2021-0013,Carlos Mannucci,Jose Carlos Fernandez,69,,normal,RSSSF
+2021-0013,Melgar,Bernardo Cuesta,97,,normal,RSSSF
+2021-0017,César Vallejo,Yorleys Mena,82,,normal,RSSSF
+2021-0017,Sport Boys,Joao Villamarin,37,,normal,RSSSF
+2021-0017,Sport Boys,Jose Bolivar,70,,normal,RSSSF
+2021-0018,UTC,Gaspar Gentile,77,,normal,RSSSF
+2021-0019,Unión Comercio,Sergio Almiron,63,,normal,RSSSF
+2021-0020,Sporting Cristal,Irven Avila,19,,normal,RSSSF
+2021-0020,Sporting Cristal,Nilson Loyola,98,,normal,RSSSF
+2021-0020,Sporting Cristal,Erick Rossi,38,,contra,RSSSF
+2021-0020,Cusco FC,Alfredo carrillo,48,,normal,RSSSF
+2021-0020,Cusco FC,Matias Abisab,94,,normal,RSSSF
+2021-0021,Carlos Mannucci,Kleiber Palomino,25,,normal,RSSSF
+2021-0021,Carlos Mannucci,Javier Nuñez,34,,normal,RSSSF
+2021-0021,Carlos Mannucci,Javier Nuñez,88,,normal,RSSSF
+2021-0022,Coopsol,Robinson Alzamora,43,,normal,RSSSF
+2021-0022,Coopsol,Felix Espinoza,56,,normal,RSSSF
+2021-0022,Sport Chavelines,Kevin Santamaria,17,,normal,RSSSF
+2021-0022,Sport Chavelines,Luis Aguirre,37,,normal,RSSSF
+2021-0022,Sport Chavelines,Marlon Ruidias,69,,normal,RSSSF
+2021-0024,Atlético Grau,Marcelo Gaona,46,,normal,RSSSF
+2021-0024,Atlético Grau,Jhony Cano,55,,penalti,RSSSF
+2021-0024,Sport Chavelines,Marlon Ruidias,43,,normal,RSSSF
+2021-0026,Sporting Cristal,Joao Grimaldo,73,,normal,RSSSF
+2021-0026,Sporting Cristal,Diego Soto,89,,normal,RSSSF
+2021-0028,Sporting Cristal,Irven Avila,54,,normal,RSSSF
+2021-0028,Sporting Cristal,Horacio Calcaterra,58,,normal,RSSSF
+2021-0029,Sporting Cristal,Percy Liza,58,,normal,RSSSF
+2021-0029,Sporting Cristal,Percy Liza,68,,normal,RSSSF
+2021-0029,Carlos Mannucci,Felipe Rodriguez,66,,penalti,RSSSF

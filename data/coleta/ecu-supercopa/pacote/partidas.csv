@@ -1,0 +1,10 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2020-0001,2020,Final,,,2020-02-01,16:00,Delfín,LDU de Quito,1,1,4,5,,Estadio Christian Benítez Betancourt,Guayaquil,7900,Wikipédia (es),wikipedia:es_2020:87,,
+2021-0001,2021,Fase preliminar,,,2021-06-19,16:00,Independiente del Valle,Delfín,3,5,,,,Estadio Olímpico Atahualpa,Quito,,Wikipédia (es),wikipedia:es_2021:162,,portões fechados (pandemia de covid-19)
+2021-0002,2021,Fase preliminar,,,2021-06-19,19:00,9 de Octubre,Emelec,2,0,,,,Estadio Christian Benítez Betancourt,Guayaquil,,Wikipédia (es),wikipedia:es_2021:177,,portões fechados (pandemia de covid-19)
+2021-0003,2021,Semifinal,,,2021-06-22,17:00,LDU de Quito,Delfín,4,2,,,,Estadio Olímpico Atahualpa,Quito,,Wikipédia (es),wikipedia:es_2021:499,,portões fechados (pandemia de covid-19)
+2021-0004,2021,Semifinal,,,2021-06-22,20:00,Barcelona de Guayaquil,9 de Octubre,1,0,,,,Estadio Christian Benítez Betancourt,Guayaquil,,Wikipédia (es),wikipedia:es_2021:514,,portões fechados (pandemia de covid-19)
+2021-0005,2021,Final,,,2021-06-26,15:00,Barcelona de Guayaquil,LDU de Quito,0,1,,,,Estadio Banco Guayaquil,Quito,,Wikipédia (es),wikipedia:es_2021:844,,portões fechados (pandemia de covid-19)
+2023-0001,2023,Final,,,2023-02-11,15:00,Aucas,Independiente del Valle,0,3,,,,Estadio La Cocha,Latacunga,11000,Wikipédia (es),wikipedia:es_2023:90,,
+2025-0001,2025,Final,,,2025-02-01,19:00,El Nacional,LDU de Quito,0,0,4,5,,Estadio Gonzalo Pozo Ripalda,Quito,13963,Wikipédia (es),wikipedia:es_2025:95,,
+2026-0001,2026,Final,,,2026-05-13,17:00,Universidad Católica de Quito,Independiente del Valle,0,3,,,,Estadio Gonzalo Pozo Ripalda,Quito,,Wikipédia (es),wikipedia:es_2026:95,,
