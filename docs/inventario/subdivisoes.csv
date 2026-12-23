@@ -1,0 +1,117 @@
+pais;uf;nome;termo
+BRA;AC;Acre;estado
+BRA;AL;Alagoas;estado
+BRA;AP;Amapá;estado
+BRA;AM;Amazonas;estado
+BRA;BA;Bahia;estado
+BRA;CE;Ceará;estado
+BRA;DF;Distrito Federal;distrito federal
+BRA;ES;Espírito Santo;estado
+BRA;GO;Goiás;estado
+BRA;MA;Maranhão;estado
+BRA;MT;Mato Grosso;estado
+BRA;MS;Mato Grosso do Sul;estado
+BRA;MG;Minas Gerais;estado
+BRA;PR;Paraná;estado
+BRA;PB;Paraíba;estado
+BRA;PA;Pará;estado
+BRA;PE;Pernambuco;estado
+BRA;PI;Piauí;estado
+BRA;RN;Rio Grande do Norte;estado
+BRA;RS;Rio Grande do Sul;estado
+BRA;RJ;Rio de Janeiro;estado
+BRA;RO;Rondônia;estado
+BRA;RR;Roraima;estado
+BRA;SC;Santa Catarina;estado
+BRA;SE;Sergipe;estado
+BRA;SP;São Paulo;estado
+BRA;TO;Tocantins;estado
+ARG;B;Buenos Aires;província
+ARG;K;Catamarca;província
+ARG;H;Chaco;província
+ARG;U;Chubut;província
+ARG;W;Corrientes;província
+ARG;X;Córdoba;província
+ARG;E;Entre Ríos;província
+ARG;P;Formosa;província
+ARG;Y;Jujuy;província
+ARG;L;La Pampa;província
+ARG;F;La Rioja;província
+ARG;M;Mendoza;província
+ARG;N;Misiones;província
+ARG;Q;Neuquén;província
+ARG;R;Río Negro;província
+ARG;A;Salta;província
+ARG;J;San Juan;província
+ARG;D;San Luis;província
+ARG;Z;Santa Cruz;província
+ARG;S;Santa Fe;província
+ARG;G;Santiago del Estero;província
+ARG;V;Terra do Fogo;província
+ARG;T;Tucumán;província
+URU;CL;Cerro Largo;departamento
+URU;CO;Colonia;departamento
+URU;MA;Maldonado;departamento
+URU;RO;Rocha;departamento
+URU;SJ;San José;departamento
+URU;TT;Treinta y Tres;departamento
+ECU;A;Azuay;província
+ECU;B;Bolívar;província
+ECU;C;Carchi;província
+ECU;F;Cañar;província
+ECU;H;Chimborazo;província
+ECU;X;Cotopaxi;província
+ECU;O;El Oro;província
+ECU;E;Esmeraldas;província
+ECU;G;Guayas;província
+ECU;I;Imbabura;província
+ECU;L;Loja;província
+ECU;R;Los Ríos;província
+ECU;M;Manabí;província
+ECU;S;Morona Santiago;província
+ECU;N;Napo;província
+ECU;D;Orellana;província
+ECU;Y;Pastaza;província
+ECU;P;Pichincha;província
+ECU;SE;Santa Elena;província
+ECU;SD;Santo Domingo de los Tsáchilas;província
+ECU;U;Sucumbíos;província
+ECU;T;Tungurahua;província
+ECU;Z;Zamora Chinchipe;província
+CHI;RM;Região Metropolitana de Santiago;região
+CHI;VS;Valparaíso;região
+PER;AMA;Amazonas;departamento
+PER;APU;Apurímac;departamento
+PER;ARE;Arequipa;departamento
+PER;AYA;Ayacucho;departamento
+PER;CAJ;Cajamarca;departamento
+PER;CAL;Callao;província constitucional
+PER;CUS;Cusco;departamento
+PER;HUV;Huancavelica;departamento
+PER;HUC;Huánuco;departamento
+PER;ICA;Ica;departamento
+PER;JUN;Junín;departamento
+PER;LAL;La Libertad;departamento
+PER;LAM;Lambayeque;departamento
+PER;LIM;Lima (departamento);departamento
+PER;LMA;Lima Metropolitana (cidade de Lima);província
+PER;LOR;Loreto;departamento
+PER;MDD;Madre de Dios;departamento
+PER;MOQ;Moquegua;departamento
+PER;PAS;Pasco;departamento
+PER;PIU;Piura;departamento
+PER;PUN;Puno;departamento
+PER;SAM;San Martín;departamento
+PER;TAC;Tacna;departamento
+PER;TUM;Tumbes;departamento
+PER;UCA;Ucayali;departamento
+PER;ANC;Áncash;departamento
+BOL;B;Beni;departamento
+BOL;H;Chuquisaca;departamento
+BOL;C;Cochabamba;departamento
+BOL;L;La Paz;departamento
+BOL;O;Oruro;departamento
+BOL;N;Pando;departamento
+BOL;P;Potosí;departamento
+BOL;S;Santa Cruz;departamento
+BOL;T;Tarija;departamento

@@ -1,8 +1,24 @@
-"""Relações do inventário: o que é parte de outra competição (não é campeonato à parte) e as repetidas.
+"""Relações do inventário: o que é parte de outra competição (não é campeonato à parte), as repetidas e os slugs.
+Cada dicionário vai por país (o código do campo pais: "BRA", "ARG", "CONMEBOL", "MUNDO"...).
 Importado por juntar_inventario.py."""
 
+# slugs dados à mão: (UF ou "", nome) -> slug do projeto. Confira antes em data/coleta/<slug>/pacote/competicao.json.
+# "" tira o slug automático (a liga nacional da divisão N ganha <pais>-N quando o pacote existe).
+SLUGS = {"BRA": {("", "Campeonato Brasileiro Série A"): "bra-serie-a", ("", "Campeonato Brasileiro Série B"): "bra-serie-b",
+                 ("", "Campeonato Brasileiro Série C"): "bra-serie-c", ("", "Campeonato Brasileiro Série D"): "bra-serie-d",
+                 ("", "Copa do Brasil"): "bra-copa-do-brasil"},
+         # o pacote arg-copa-liga tem também a Copa de la Superliga (2019); o slug fica com a da Liga Profesional
+         "ARG": {("", "Copa Argentina"): "arg-copa", ("", "Copa de la Liga Profesional"): "arg-copa-liga"},
+         "CHI": {("", "Copa Chile"): "chi-copa"},
+         "COL": {("", "Copa Colombia"): "col-copa"},
+         "ECU": {("", "Copa Ecuador"): "ecu-copa"},   # o pacote tem também a edição de 1970 (linha Copa Ecuador (1970))
+         "PAR": {("", "Copa Paraguay"): "par-copa"},
+         "URU": {("", "Copa AUF Uruguay"): "uru-copa"},
+         "VEN": {("", "Copa Venezuela"): "ven-copa"},
+         "BOL": {("", "Copa Bolivia (Ascenso)"): "bol-3"}}
+
 # repetidas: (escopo da que sai, nome da que sai) -> (UF, nome da que fica, nota para a observação da que fica)
-REPETIDAS = {
+REPETIDAS = {"BRA": {
     ("regional", "Torneio Quadrangular Prefeito Lineu Prestes"): ("SP", "Torneio Prefeito Lineu Prestes", ""),
     ("regional", "Torneio Roberto Ugolini"): ("SP", "Troféu Roberto Ugolini", ""),
     ("regional", "Torneio Maria Quitéria"): ("BA", "Taça Maria Quitéria", ""),
@@ -12,10 +28,10 @@ REPETIDAS = {
     ("regional", "Torneio Quadrangular Leonino Caiado"): ("GO", "Copa Leonino Caiado", ""),
     ("regional", "Copa Minas"): ("MG", "Copa Minas", "a edição de 1967 com MG RJ e SP"),
     ("regional", "Torneio Quadrangular de Belo Horizonte"): ("MG", "Copa Minas", "a RSSSF lista as mesmas edições como Torneio Quadrangular de Belo Horizonte (1948-1967)"),
-}
+}}
 
 # (UF ou "" para nacional/regional, filho, pai, o que representa, já está no site dentro do pai)
-PARTES = [
+PARTES = {"BRA": [
     ("", "Taça Brasil", "Campeonato Brasileiro Série A",
      "É o Campeonato Brasileiro de 1959 a 1968: a CBF unificou os títulos em 2010. No site, já são edições da Série A.", True),
     ("", "Torneio Roberto Gomes Pedrosa", "Campeonato Brasileiro Série A",
@@ -85,8 +101,84 @@ PARTES = [
     ("SC", "Campeonato da Associação Catarinense de Desportos (ACD)", "Campeonato Catarinense - Série A",
      "Dissidência de Joinville; a federação reconheceu como campeonato da cidade, não como estadual.", False),
     ("TO", "Torneio da Integração do Norte", "Campeonato Tocantinense", "Antecessor do Tocantinense (norte de Goiás), não reconhecido.", False),
-]
+],
+    # América do Sul (etapa 1, 23/12/2026): da conferência, as de confiança alta e média
+    "ARG": [
+    ("", "Primera División de la Federación Argentina de Football", "Primera División",
+     "Liga dissidente da FAF, paralela à AAF de 1912 a 1914 (reunificada em 1915); a AFA conta os títulos como de Primera División. "
+     "No pacote arg-1, já são edições (ligas rivais).", True),
+    ("", "Primera División de la Asociación Amateurs de Football", "Primera División",
+     "Liga dissidente da AAm, paralela à AAF de 1919 a 1926 (fusão em 1927); a AFA conta os títulos como de Primera División. "
+     "No pacote arg-1, já são edições.", True),
+    ("", "Primera División de la Liga Argentina de Football", "Primera División",
+     "A primeira liga profissional (LAF), da cisão de 1931, fundida com a AAF em 1934 na AFA; a AFA conta os títulos de 1931 a 1934 "
+     "como de Primera División. No pacote arg-1, já são edições.", True),
+    ("", "Primera División de la Asociación Amateurs Argentina de Football", "Primera División",
+     "Campeonato amador da AAF ao lado da LAF profissional de 1931 a 1934; a AFA conta os títulos como de Primera División. "
+     "No pacote arg-1, já são edições.", True),
+    ("", "Campeonato Metropolitano", "Primera División",
+     "Um dos dois campeonatos anuais da Primera División de 1967 a 1984 (só os clubes filiados direto à AFA); a AFA conta cada "
+     "um como título de Primera. No pacote arg-1, já são edições.", True),
+    ("", "Campeonato Nacional", "Primera División",
+     "Um dos dois campeonatos anuais da Primera División de 1967 a 1985, aberto ao interior (via Torneo Regional); a AFA conta "
+     "cada um como título de Primera. No pacote arg-1, já são edições.", True),
+    ("", "Torneo Regional", "Campeonato Nacional",
+     "Fase classificatória dos campeões das ligas do interior para o Campeonato Nacional (1967-1985); não é campeonato à parte, "
+     "como o Torneio do Norte no Brasil.", False),
+    ("S", "Federación Rosarina de Football", "Asociación Rosarina de Fútbol",
+     "Liga dissidente de Rosário em 1913 (ligada à FAF), que voltou à Liga Rosarina em 1914; título paralelo ao de Rosário. "
+     "Falta confirmar se a ARF reconhece.", False),
+    ("S", "Asociación Amateurs Rosarina de Football", "Asociación Rosarina de Fútbol",
+     "Liga dissidente de Rosário em 1920 e 1921, que voltou à Liga Rosarina em 1922; título paralelo ao de Rosário. "
+     "Falta confirmar se a ARF reconhece.", False),
+    ("S", "Liga Rosarina de Football (amadora, 1931-1934)", "Asociación Rosarina de Fútbol",
+     "Campeonato dos clubes que ficaram na Liga Rosarina amadora ao lado da Asociación profissional de 1931 a 1934 (fundidas "
+     "em 1934), como o AAF amador na Primera nacional. Falta confirmar quem reconhece.", False),
+],
+    "URU": [
+    ("", "Campeonato Uruguayo de la Federación Uruguaya de Football (FUF)", "Primera División de Uruguay",
+     "Liga dissidente da FUF, paralela à AUF de 1923 a 1925 (1925 inacabado); a AUF não reconhece os títulos (fora dos 123 "
+     "oficiais; a RSSSF os soma no total de 126). No pacote uru-1, já são edições.", True),
+    ("", "Campeonato del Consejo Provisorio", "Primera División de Uruguay",
+     "Torneio de unificação de 1926, depois da volta dos clubes da FUF à AUF; a AUF não o conta entre os títulos oficiais. "
+     "No pacote uru-1, já é a edição de 1926.", True),
+],
+    "PAR": [
+    ("", "Campeonato de la Liga Centenario (1911-1917)", "Primera División de Paraguay",
+     "Liga dissidente, paralela à Liga Paraguaya na era amadora (Liga Centenario de 1911 a 1915, Asociación Paraguaya de "
+     "Fútbol em 1916 e 1917). Falta confirmar se a APF reconhece os títulos.", False),
+],
+    "BOL": [
+    ("", "Copa Simón Bolívar (campeonato nacional 1960-1976)", "División Profesional del Fútbol Boliviano",
+     "É o campeonato boliviano de 1960 a 1976 (Torneo Mayor de la República até 1963), entre campeões e vices departamentais; "
+     "a FBF conta os títulos como nacionais. No pacote bol-1, já são edições.", True),
+    ("", "Torneo Integrado Interdepartamental", "División Profesional del Fútbol Boliviano",
+     "É o campeonato boliviano de 1954 a 1959 (AFLP, clubes de La Paz, Oruro e Cochabamba); as listas de campeões nacionais "
+     "contam os títulos. No pacote bol-1, já são edições.", True),
+    ("", "Torneo Nacional Mixto (Certamen Nacional Mixto)", "División Profesional del Fútbol Boliviano",
+     "Edição de 1957 paralela ao Integrado (clubes da AFO e da AFC): a lista de campeões conta dois campeões em 1957. Falta "
+     "confirmar o reconhecimento da FBF. No pacote bol-1, já é a edição de 1957/58.", True),
+],
+    "CONMEBOL": [
+    ("", "Copa Campeonato del Río de la Plata", "Copa Aldao",
+     "Edição paralela da Copa Aldao em 1923, entre os campeões das ligas dissidentes AAm (Argentina) e FUF (Uruguai). "
+     "Falta confirmar se a AFA conta esta edição (a AUF não reconhece a FUF).", False),
+],
+    "MUNDO": [
+    ("", "Derby de las Américas de la FIFA", "Copa Intercontinental de la FIFA",
+     "Fase da Copa Intercontinental da FIFA desde 2024 (campeão da CONCACAF x campeão da CONMEBOL), com troféu próprio; "
+     "não é competição à parte.", False),
+    ("", "Copa África-Asia-Pacífico de la FIFA", "Copa Intercontinental de la FIFA",
+     "Fase da Copa Intercontinental da FIFA desde 2024 (vencedor de AFC x OFC contra o campeão da CAF), com troféu próprio; "
+     "não é competição à parte.", False),
+    ("", "Copa Challenger de la FIFA", "Copa Intercontinental de la FIFA",
+     "Fase da Copa Intercontinental da FIFA desde 2024 (vencedores do Derby e da Copa África-Asia-Pacífico), com troféu "
+     "próprio; não é competição à parte.", False),
+],
+}
 
-# turnos cujo pai não é a 1ª divisão do estado
-PAI_DO_TURNO = {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Série A2", ("RJ", "Taça Corcovado"): "Campeonato Carioca - Série A2",
-                ("AM", "Taça FAF"): "Campeonato Amazonense - Série B"}
+# turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
+PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Série A2", ("RJ", "Taça Corcovado"): "Campeonato Carioca - Série A2",
+                        ("AM", "Taça FAF"): "Campeonato Amazonense - Série B"},
+                "CHI": {("", "Torneo de Apertura de la Primera B de Chile"): "Primera B de Chile",
+                        ("", "Torneo de Clausura de la Primera B de Chile"): "Primera B de Chile"}}

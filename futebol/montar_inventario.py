@@ -8,15 +8,18 @@ Fonte: docs/inventario/competicoes.csv (ponto-e-vírgula; uma linha por competi�
       falta (sem slug ou slug sem nada);
   - parte_de: id da competição de que esta é parte (turno, liga paralela, edição homologada, fase). Não é campeonato à
     parte: conta à parte nos totais, e relacao diz o que ela representa. Se já está no site dentro do pai, o slug é o do pai.
+Os nomes das subdivisões (estado, província, departamento...) vêm de docs/inventario/subdivisoes.csv (pais;uf;nome;termo).
 
 Fora do inventário (decisão do Guilherme, 23/12/2026): amistosos, torneios de convite e campeonatos amadores
 (juntar_inventario.py já os tira).
 
 Prioridade (para a ordem de coleta), de 1 a 7:
-  1 ativas nacionais e continentais; 2 ativas regionais e 1ª divisão dos estaduais; 3 ativas de acesso e copas
-  estaduais; 4 extintas de alcance nacional ou regional; 5 extintas estaduais; 6 de times reservas;
-  7 partes de outras competições. Dentro de cada uma: alcance (continental,
-  nacional, regional, estadual), tipo (liga antes de copa), divisão e anos de história (mais longa primeiro).
+  1 ativas globais, intercontinentais, continentais e nacionais; 2 ativas internacionais e regionais, e a 1ª divisão dos
+  estaduais; 3 as outras ativas (acesso, copas estaduais, locais); 4 extintas de alcance global a regional; 5 extintas
+  estaduais e locais; 6 de times reservas; 7 partes de outras competições. Dentro de cada uma: alcance (do global ao
+  local), tipo (liga antes de copa), divisão e anos de história (mais longa primeiro).
+
+No topo, a escolha de confederação e de país (o Brasil abre primeiro); os totais seguem o recorte escolhido.
 
 Uso: python -X utf8 futebol/montar_inventario.py
 """
@@ -32,29 +35,35 @@ ROOT = Path(__file__).resolve().parents[1]
 PASTA = ROOT / "docs" / "inventario"
 sys.path.insert(0, str(ROOT))
 
-PAISES = {"BRA": "Brasil", "ARG": "Argentina", "URU": "Uruguai", "CHI": "Chile", "COL": "Colômbia", "PAR": "Paraguai",
-          "PER": "Peru", "ECU": "Equador", "BOL": "Bolívia", "VEN": "Venezuela", "CONMEBOL": "América do Sul (continental)"}
-ESCOPOS = ["continental", "nacional", "regional", "estadual"]
-ESCOPO_NOME = {"continental": "Continentais", "nacional": "Nacionais", "regional": "Regionais e interestaduais",
-               "estadual": "Estaduais"}
-UFS = {"AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "Bahia", "CE": "Ceará", "DF": "Distrito Federal",
-       "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão", "MT": "Mato Grosso", "MS": "Mato Grosso do Sul",
-       "MG": "Minas Gerais", "PA": "Pará", "PB": "Paraíba", "PR": "Paraná", "PE": "Pernambuco", "PI": "Piauí",
-       "RJ": "Rio de Janeiro", "RN": "Rio Grande do Norte", "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima",
-       "SC": "Santa Catarina", "SP": "São Paulo", "SE": "Sergipe", "TO": "Tocantins"}
-TIPOS = ["liga", "copa", "supercopa", "selecoes", "amador", "turno", "amistoso"]
-TIPO_NOME = {"liga": "liga", "copa": "copa", "supercopa": "supercopa", "selecoes": "seleções", "amador": "amador",
-             "amistoso": "amistoso", "turno": "turno"}
+# na ordem da página: o mundo, depois cada confederação (as continentais e os países pelo ranking do plano de coleta)
+PAISES = {"MUNDO": "Mundo (globais e intercontinentais)", "CONMEBOL": "América do Sul (continentais e internacionais)",
+          "BRA": "Brasil", "ARG": "Argentina", "COL": "Colômbia", "URU": "Uruguai", "ECU": "Equador", "PAR": "Paraguai",
+          "VEN": "Venezuela", "CHI": "Chile", "PER": "Peru", "BOL": "Bolívia"}
+FEMININOS = {"ARG", "COL", "VEN", "BOL"}   # "Províncias da Argentina", "Estados do Brasil"
+CONFEDERACAO = {"MUNDO": "MUNDO", "CONMEBOL": "CONMEBOL", "BRA": "CONMEBOL", "ARG": "CONMEBOL", "COL": "CONMEBOL",
+                "URU": "CONMEBOL", "ECU": "CONMEBOL", "PAR": "CONMEBOL", "VEN": "CONMEBOL", "CHI": "CONMEBOL",
+                "PER": "CONMEBOL", "BOL": "CONMEBOL"}
+CONF_NOME = {"MUNDO": "Mundo", "CONMEBOL": "CONMEBOL (América do Sul)", "UEFA": "UEFA (Europa)", "CONCACAF": "CONCACAF",
+             "AFC": "AFC (Ásia)", "CAF": "CAF (África)", "OFC": "OFC (Oceania)"}
+ESCOPOS = ["global", "intercontinental", "continental", "internacional", "nacional", "regional", "estadual", "local"]
+ESCOPO_NOME = {"global": "Globais", "intercontinental": "Intercontinentais", "continental": "Continentais",
+               "internacional": "Internacionais", "nacional": "Nacionais", "regional": "Regionais",
+               "estadual": "Estaduais", "local": "Ligas de cidade"}
+AMPLOS = ("global", "intercontinental", "continental", "nacional")
+TIPOS = ["liga", "copa", "supercopa", "selecoes", "reservas", "turno"]
+TIPO_NOME = {"liga": "liga", "copa": "copa", "supercopa": "supercopa", "selecoes": "seleções", "reservas": "reservas",
+             "turno": "turno"}
 SITUACAO = {"site": "no site", "banco": "no banco", "coletada": "coletada", "falta": "falta"}
-NIVEIS = {1: "Ativas · nacionais e continentais", 2: "Ativas · regionais e 1ª divisão dos estaduais",
-          3: "Ativas · divisões de acesso e copas estaduais", 4: "Extintas de alcance nacional ou regional",
-          5: "Extintas estaduais", 6: "Times reservas",
+NIVEIS = {1: "Ativas · globais, intercontinentais, continentais e nacionais",
+          2: "Ativas · internacionais, regionais e 1ª divisão dos estaduais",
+          3: "Ativas · divisões de acesso, copas estaduais e ligas de cidade", 4: "Extintas de alcance amplo",
+          5: "Extintas estaduais e locais", 6: "Times reservas",
           7: "Partes de outras competições (turnos, ligas paralelas, fases)"}
-NIVEL_DICA = {1: "o topo de cada país e as copas nacionais que seguem vivas",
-              2: "as copas regionais vivas e a elite de cada estado",
-              3: "segunda divisão para baixo e as copas e supercopas estaduais vivas",
-              4: "o que já acabou mas valia para o país ou para uma região inteira",
-              5: "divisões, copas e supercopas estaduais que acabaram",
+NIVEL_DICA = {1: "o topo do mundo, de cada continente e de cada país, e as copas nacionais que seguem vivas",
+              2: "as copas internacionais e regionais vivas e a elite de cada estado ou província",
+              3: "segunda divisão para baixo, as copas e supercopas estaduais e as ligas de cidade vivas",
+              4: "o que já acabou mas valia para o mundo, um continente, um país ou uma região inteira",
+              5: "divisões, copas e ligas de estados, províncias e cidades que acabaram",
               6: "campeonatos de times reservas (aspirantes, segundos quadros)",
               7: "não são campeonatos à parte: cada uma diz de qual faz parte e o que representa",
 }
@@ -73,6 +82,20 @@ def situacoes() -> dict[str, str]:
     return saida
 
 
+def subdivisoes() -> tuple[dict, dict]:
+    """(pais, uf) -> nome; pais -> termo mais usado (estado, província...)."""
+    nomes, termos = {}, defaultdict(Counter)
+    for x in csv.DictReader(open(PASTA / "subdivisoes.csv", encoding="utf-8"), delimiter=";"):
+        nomes[(x["pais"], x["uf"])] = x["nome"]
+        termos[x["pais"]][x["termo"]] += 1
+    return nomes, {p: c.most_common(1)[0][0] for p, c in termos.items()}
+
+
+def plural(termo: str) -> str:
+    t = termo[:-2] + "ões" if termo.endswith("ão") else termo + "s"
+    return t[0].upper() + t[1:]
+
+
 def anos(x: dict) -> int:
     i = int(x["inicio"]) if x["inicio"].isdigit() else None
     f = ANO if x["fim"] == "atual" else int(x["fim"]) if x["fim"].isdigit() else i
@@ -86,10 +109,11 @@ def prioridade(x: dict) -> int:
     if reservas:
         return 6
     if x["fim"] == "atual":
-        if x["escopo"] in ("nacional", "continental"):
+        if x["escopo"] in AMPLOS:
             return 1
-        return 2 if x["escopo"] == "regional" or (x["tipo"] == "liga" and x["divisao"] == "1") else 3
-    return 4 if x["escopo"] in ("nacional", "regional", "continental") or x["tipo"] == "selecoes" else 5
+        return 2 if x["escopo"] in ("internacional", "regional") or (
+            x["escopo"] == "estadual" and x["tipo"] == "liga" and x["divisao"] == "1") else 3
+    return 4 if x["escopo"] in AMPLOS + ("internacional", "regional") or x["tipo"] == "selecoes" else 5
 
 
 def ordem(x: dict):
@@ -100,13 +124,19 @@ def ordem(x: dict):
 def main() -> None:
     linhas = list(csv.DictReader(open(PASTA / "competicoes.csv", encoding="utf-8"), delimiter=";"))
     por_id = {x["id"]: x for x in linhas}
+    sub, termo_do_pais = subdivisoes()
+    faltam_sub = sorted({(x["pais"], x["uf"]) for x in linhas if x["uf"] and (x["pais"], x["uf"]) not in sub})
+    assert not faltam_sub, f"subdivisões fora de subdivisoes.csv: {faltam_sub}"
     sit = situacoes()
     for x in linhas:
         x["sit"] = sit.get(x["slug"].strip(), "falta") if x["slug"].strip() else "falta"
         x["p"] = prioridade(x)
+        x["conf"] = CONFEDERACAO.get(x["pais"], x["pais"])
     inteiras = [x for x in linhas if not x["parte_de"]]
     total = Counter(x["sit"] for x in inteiras)
     e = html.escape
+    nome_pais = lambda p: PAISES.get(p, p)
+    nome_sub = lambda x: sub.get((x["pais"], x["uf"]), x["uf"])
 
     def periodo(x: dict) -> str:
         i, f = x["inicio"].strip(), x["fim"].strip()
@@ -114,20 +144,20 @@ def main() -> None:
         return f"{i}–{f}" if i and f and f != i else i or ("até " + f if f else "")
 
     def onde(x: dict) -> str:
-        pais = PAISES.get(x["pais"], x["pais"])
-        return f"{pais} · {UFS.get(x['uf'], x['uf'])}" if x["escopo"] == "estadual" else f"{pais} · {x['escopo']}"
+        return f"{nome_pais(x['pais'])} · {nome_sub(x)}" if x["uf"] else f"{nome_pais(x['pais'])} · {x['escopo']}"
 
     def linha(x: dict, com_onde: bool) -> str:
         div = f'<span class="div">{e(x["divisao"])}ª div.</span>' if x["divisao"].strip() else ""
         obs = f'<small>{e(x["observacao"])}</small>' if x["observacao"].strip() else ""
         pai = por_id.get(x["parte_de"])
-        rel = (f'<small class="rel">↳ parte de <b>{e(pai["nome"])}</b>{" (" + e(UFS.get(pai["uf"], "")) + ")" if pai["uf"] else ""}: '
+        rel = (f'<small class="rel">↳ parte de <b>{e(pai["nome"])}</b>{" (" + e(nome_sub(pai)) + ")" if pai["uf"] else ""}: '
                f'{e(x["relacao"])}</small>') if pai else ""
         lugar = f'<span class="onde">{e(onde(x))}</span>' if com_onde else ""
         fonte = f'<a href="{e(x["fonte"])}" target="_blank" rel="noopener">fonte</a>' if x["fonte"].strip() else ""
-        busca = " ".join((x["nome"], x["observacao"], x["relacao"], x["uf"], UFS.get(x["uf"], ""), PAISES.get(x["pais"], x["pais"]))).lower()
+        busca = " ".join((x["nome"], x["observacao"], x["relacao"], x["uf"], nome_sub(x) if x["uf"] else "", nome_pais(x["pais"]))).lower()
         return (f'<li class="c s-{x["sit"]}{" filho" if pai else ""}" data-sit="{x["sit"]}" data-tipo="{e(x["tipo"])}" '
-                f'data-parte="{1 if pai else 0}" data-busca="{e(busca)}">'
+                f'data-parte="{1 if pai else 0}" data-p="{x["p"]}" data-pais="{e(x["pais"])}" data-conf="{e(x["conf"])}" '
+                f'data-busca="{e(busca)}">'
                 f'<span class="sit">{SITUACAO[x["sit"]]}</span>'
                 f'<span class="nome"><b>{e(x["nome"])}</b>{div}<span class="tipo t-{e(x["tipo"])}">{e(TIPO_NOME.get(x["tipo"], x["tipo"]))}</span>'
                 f'<span class="pri p{x["p"]}" title="{e(NIVEIS[x["p"]])}">P{x["p"]}</span>{lugar}{rel}{obs}</span>'
@@ -148,16 +178,20 @@ def main() -> None:
             if x["parte_de"] in ids:
                 filhos[x["parte_de"]].append(x)
         saida = []
-        for x in sorted((x for x in xs if x["parte_de"] not in ids), key=ordem):
+
+        def com_filhos(x: dict) -> None:   # parte de parte (o Torneo Regional, do Nacional, da Primera) vem logo abaixo
             saida.append(x)
-            saida += sorted(filhos[x["id"]], key=ordem)
+            for f in sorted(filhos[x["id"]], key=ordem):
+                com_filhos(f)
+        for x in sorted((x for x in xs if x["parte_de"] not in ids), key=ordem):
+            com_filhos(x)
         return saida
 
     # visão por prioridade
     pri = []
     for n, nome in NIVEIS.items():
         xs = sorted((x for x in linhas if x["p"] == n), key=ordem)
-        pri.append(f'<section class="nivel"><h2><span class="pri p{n}">P{n}</span> {e(nome)} {resumo(xs)}</h2>'
+        pri.append(f'<section class="nivel" data-n="{n}"><h2><span class="pri p{n}">P{n}</span> {e(nome)} {resumo(xs)}</h2>'
                    f'<p class="dica">{e(NIVEL_DICA[n])}</p><ul>' + "".join(linha(x, True) for x in xs) + "</ul></section>")
 
     # visão por local
@@ -165,20 +199,24 @@ def main() -> None:
     por_pais = defaultdict(list)
     for x in linhas:
         por_pais[x["pais"]].append(x)
-    for pais in sorted(por_pais, key=lambda p: list(PAISES).index(p) if p in PAISES else 99):
+    paises = sorted(por_pais, key=lambda p: (list(PAISES).index(p) if p in PAISES else 99, p))
+    for pais in paises:
         xs = por_pais[pais]
-        loc.append(f'<section class="pais"><h2>{e(PAISES.get(pais, pais))} {resumo(xs)}</h2>')
+        loc.append(f'<section class="pais" data-pais="{e(pais)}"><h2>{e(nome_pais(pais))} {resumo(xs)}</h2>')
         for esc_ in ESCOPOS:
             ys = [x for x in xs if x["escopo"] == esc_]
             if not ys:
                 continue
-            loc.append(f'<h3>{ESCOPO_NOME[esc_]} {resumo(ys)}</h3>')
-            if esc_ == "estadual":
+            titulo = ESCOPO_NOME[esc_]
+            if esc_ == "estadual" and pais in termo_do_pais:
+                titulo = f'{plural(termo_do_pais[pais])} {"da" if pais in FEMININOS else "do"} {nome_pais(pais)}'
+            loc.append(f'<h3>{e(titulo)} {resumo(ys)}</h3>')
+            if esc_ in ("estadual", "local"):
                 por_uf = defaultdict(list)
                 for y in ys:
                     por_uf[y["uf"]].append(y)
-                for uf in sorted(por_uf, key=lambda u: UFS.get(u, u)):
-                    loc.append(f'<details open><summary>{e(UFS.get(uf, uf))} {resumo(por_uf[uf])}</summary><ul>'
+                for uf in sorted(por_uf, key=lambda u: sub.get((pais, u), u)):
+                    loc.append(f'<details open><summary>{e(sub.get((pais, uf), uf))} {resumo(por_uf[uf])}</summary><ul>'
                                + "".join(linha(z, False) for z in em_ordem(por_uf[uf])) + "</ul></details>")
             else:
                 loc.append("<ul>" + "".join(linha(y, False) for y in em_ordem(ys)) + "</ul>")
@@ -186,8 +224,11 @@ def main() -> None:
 
     niveis_tot = Counter(x["p"] for x in linhas)
     faltam_nivel = Counter(x["p"] for x in linhas if x["sit"] == "falta")
-    quadro = "".join(f'<tr><td><span class="pri p{n}">P{n}</span></td><td>{e(nome)}</td><td>{niveis_tot[n]}</td><td>{faltam_nivel[n]}</td></tr>'
-                     for n, nome in NIVEIS.items())
+    quadro = "".join(f'<tr><td><span class="pri p{n}">P{n}</span></td><td>{e(nome)}</td><td id="n{n}">{niveis_tot[n]}</td>'
+                     f'<td id="f{n}">{faltam_nivel[n]}</td></tr>' for n, nome in NIVEIS.items())
+    confs = [c for c in dict.fromkeys(CONFEDERACAO.get(p, p) for p in paises)]
+    op_conf = "".join(f'<option value="{e(c)}">{e(CONF_NOME.get(c, c))}</option>' for c in confs)
+    op_pais = "".join(f'<option value="{e(p)}" data-conf="{e(CONFEDERACAO.get(p, p))}">{e(nome_pais(p))}</option>' for p in paises)
 
     pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Inventário de competições</title><style>
@@ -196,8 +237,11 @@ def main() -> None:
 *{{box-sizing:border-box}}[hidden]{{display:none!important}}body{{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--txt)}}
 main{{max-width:1000px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-left))}}
 h1{{font-size:22px;margin:0 0 4px}}p.sub{{color:var(--sub);margin:0 0 14px;max-width:75ch}}
+.recorte{{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}}
+.recorte select,.filtros input{{font:inherit;padding:8px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--card);color:var(--txt)}}
+.recorte select{{flex:1 1 200px;max-width:100%}}
 .filtros{{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;background:var(--bg)}}
-.filtros input{{flex:1 1 220px;font:inherit;padding:8px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--card);color:var(--txt)}}
+.filtros input{{flex:1 1 220px}}
 .filtros button{{font:inherit;font-size:13px;padding:7px 11px;border:1px solid var(--linha);border-radius:999px;background:var(--card);color:var(--txt);cursor:pointer}}
 .filtros button.on{{border-color:currentColor;font-weight:700}}.filtros .sep{{width:1px;background:var(--linha)}}
 .tot{{display:flex;flex-wrap:wrap;gap:14px;margin:4px 0 8px;color:var(--sub)}}.tot b{{color:var(--txt)}}
@@ -214,52 +258,88 @@ li.c:first-child{{border-top:0}}li.filho{{padding-left:18px;opacity:.92}}
 .s-site .sit{{color:var(--site)}}.s-banco .sit{{color:var(--banco)}}.s-coletada .sit{{color:var(--colet)}}.s-falta .sit{{color:var(--falta)}}
 .nome b{{font-weight:650}}.nome small{{display:block;color:var(--sub);font-size:12px}}.nome small.rel{{color:var(--rel)}}
 .div,.tipo,.onde{{font-size:11px;margin-left:6px;padding:1px 6px;border-radius:6px;border:1px solid var(--linha);color:var(--sub);white-space:nowrap}}
-.t-amistoso,.t-turno{{border-style:dashed}}.onde{{border:0;padding:0}}
+.t-turno{{border-style:dashed}}.onde{{border:0;padding:0}}
 .pri{{display:inline-block;font-size:10.5px;font-weight:800;margin-left:6px;padding:1px 6px;border-radius:6px;color:#fff}}
 h2 .pri,table .pri{{margin-left:0}}
 .p1{{background:#b91c1c}}.p2{{background:#c2410c}}.p3{{background:#a16207}}.p4{{background:#4d7c0f}}.p5{{background:#0f766e}}
 .p6{{background:#1d4ed8}}.p7{{background:#6d28d9}}
 .per{{color:var(--sub);font-size:12.5px;white-space:nowrap}}a{{color:var(--banco);font-size:12px}}
-@media (max-width:640px){{li.c{{grid-template-columns:62px minmax(0,1fr)}}.per,li.c a{{grid-column:2}}}}
+@media (max-width:640px){{li.c{{grid-template-columns:62px minmax(0,1fr)}}.per,li.c a{{grid-column:2}}.onde{{white-space:normal}}}}
 </style></head><body><main>
 <h1>Inventário de competições</h1>
 <p class="sub">Masculino adulto: todas as competições que existem ou existiram, para ver o que o Clube Analítico já tem, o que falta e em que ordem buscar.
 Sem amistosos, torneios de convite e campeonatos amadores. O que é parte de outra competição (turno, liga paralela, edição homologada)
 aparece com <span style="color:var(--rel)">↳ parte de</span> e o que representa, e não conta como campeonato à parte.</p>
-<div class="tot"><span><b>{len(inteiras)}</b> competições</span><span style="color:var(--site)"><b>{total['site']}</b> no site</span>
-<span style="color:var(--banco)"><b>{total['banco']}</b> no banco</span><span style="color:var(--colet)"><b>{total['coletada']}</b> coletadas</span>
-<span style="color:var(--falta)"><b>{total['falta']}</b> faltam</span><span style="color:var(--rel)"><b>{len(linhas) - len(inteiras)}</b> partes de outras</span></div>
+<div class="recorte"><select id="conf" aria-label="Confederação"><option value="">Todas as confederações</option>{op_conf}</select>
+<select id="pais" aria-label="País"><option value="">Todos os países</option>{op_pais}</select></div>
+<div class="tot"><span><b id="t-int">{len(inteiras)}</b> competições</span><span style="color:var(--site)"><b id="t-site">{total['site']}</b> no site</span>
+<span style="color:var(--banco)"><b id="t-banco">{total['banco']}</b> no banco</span><span style="color:var(--colet)"><b id="t-coletada">{total['coletada']}</b> coletadas</span>
+<span style="color:var(--falta)"><b id="t-falta">{total['falta']}</b> faltam</span><span style="color:var(--rel)"><b id="t-partes">{len(linhas) - len(inteiras)}</b> partes de outras</span></div>
 <table class="quadro"><tr><th>Prioridade</th><th></th><th>linhas</th><th>faltam</th></tr>{quadro}</table>
-<div class="filtros"><input id="q" type="search" placeholder="Buscar competição ou estado">
+<div class="filtros"><input id="q" type="search" placeholder="Buscar competição, estado ou província">
 <button data-v="pri" class="on">Por prioridade</button><button data-v="loc">Por local</button><span class="sep"></span>
 <button data-f="" class="on">Todas</button><button data-f="falta">Faltam</button><button data-f="temos">Já temos</button>
 <button data-t="oficial">Sem partes</button></div>
 <div id="v-pri">{''.join(pri)}</div><div id="v-loc" hidden>{''.join(loc)}</div>
 </main><script>
-const q = document.getElementById('q'); let f = '', t = '';
+const q = document.getElementById('q'), cs = document.getElementById('conf'), ps = document.getElementById('pais');
+let f = '', t = '';
+const guardar = (k, v) => {{ try {{ localStorage.setItem('inv-' + k, v); }} catch (_) {{}} }};
+const lido = k => {{ try {{ return localStorage.getItem('inv-' + k); }} catch (_) {{ return null; }} }};
+const noRecorte = el => (!cs.value || el.dataset.conf === cs.value) && (!ps.value || el.dataset.pais === ps.value);
+function res(lis) {{
+  let ints = 0, falta = 0, partes = 0;
+  lis.forEach(li => {{ if (li.dataset.parte === '1') partes++; else {{ ints++; if (li.dataset.sit === 'falta') falta++; }} }});
+  return `${{ints}} · temos ${{ints - falta}} · falta ${{falta}}${{partes ? ' · +' + partes + ' partes' : ''}}`;
+}}
+function totais() {{
+  const lis = [...document.querySelectorAll('#v-pri li.c')].filter(noRecorte), c = {{site: 0, banco: 0, coletada: 0, falta: 0}};
+  let ints = 0, partes = 0; const n = {{}}, nf = {{}};
+  lis.forEach(li => {{ const p = li.dataset.p; n[p] = (n[p] || 0) + 1; if (li.dataset.sit === 'falta') nf[p] = (nf[p] || 0) + 1;
+    if (li.dataset.parte === '1') partes++; else {{ ints++; c[li.dataset.sit]++; }} }});
+  document.getElementById('t-int').textContent = ints; document.getElementById('t-partes').textContent = partes;
+  for (const k in c) document.getElementById('t-' + k).textContent = c[k];
+  for (let p = 1; p <= 7; p++) {{ document.getElementById('n' + p).textContent = n[p] || 0; document.getElementById('f' + p).textContent = nf[p] || 0; }}
+  document.querySelectorAll('section.nivel').forEach(s => {{
+    s.querySelector('h2 .res').textContent = res([...s.querySelectorAll('li.c')].filter(noRecorte)); }});
+}}
 function filtrar() {{
   const s = q.value.trim().toLowerCase();
   document.querySelectorAll('li.c').forEach(li => {{
-    const sit = li.dataset.sit, ok = (!f || (f === 'falta' ? sit === 'falta' : sit !== 'falta'))
+    const sit = li.dataset.sit, ok = noRecorte(li) && (!f || (f === 'falta' ? sit === 'falta' : sit !== 'falta'))
       && (!t || li.dataset.parte !== '1') && (!s || li.dataset.busca.includes(s));
     li.hidden = !ok;
   }});
   document.querySelectorAll('details, ul').forEach(d => {{ d.hidden = !d.querySelector('li.c:not([hidden])'); }});
-  document.querySelectorAll('section.nivel').forEach(d => {{ d.hidden = !d.querySelector('li.c:not([hidden])'); }});
+  document.querySelectorAll('section.nivel, section.pais').forEach(d => {{ d.hidden = !d.querySelector('li.c:not([hidden])'); }});
   document.querySelectorAll('h3').forEach(h => {{ let n = h.nextElementSibling, vivo = false;
     while (n && n.tagName !== 'H3') {{ if (!n.hidden) vivo = true; n = n.nextElementSibling; }} h.hidden = !vivo; }});
 }}
+function opcoesPais() {{
+  [...ps.options].forEach(o => {{ o.hidden = !!o.value && !!cs.value && o.dataset.conf !== cs.value; }});
+  if (ps.selectedOptions[0] && ps.selectedOptions[0].hidden) ps.value = '';
+}}
+function recorte() {{ opcoesPais(); guardar('conf', cs.value); guardar('pais', ps.value); totais(); filtrar(); }}
+cs.onchange = recorte; ps.onchange = recorte;
 document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => {{
   document.querySelectorAll('[data-v]').forEach(x => x.classList.toggle('on', x === b));
   document.getElementById('v-pri').hidden = b.dataset.v !== 'pri'; document.getElementById('v-loc').hidden = b.dataset.v !== 'loc'; }});
 document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => {{ f = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.classList.toggle('on', x === b)); filtrar(); }});
 document.querySelector('[data-t]').onclick = ev => {{ t = t ? '' : 'oficial'; ev.target.classList.toggle('on', !!t); filtrar(); }};
 q.oninput = filtrar;
+// abre no recorte guardado; na primeira vez, no Brasil (a página não mostra o mundo todo de uma vez)
+const c0 = lido('conf'), p0 = lido('pais');
+cs.value = c0 !== null && [...cs.options].some(o => o.value === c0) ? c0 : 'CONMEBOL';
+ps.value = p0 !== null && [...ps.options].some(o => o.value === p0) ? p0 : 'BRA';
+recorte();
 </script></body></html>
 """
     (PASTA / "inventario.html").write_text(pagina, encoding="utf-8")
+    tam = (PASTA / "inventario.html").stat().st_size / 1e6
     print(f"docs/inventario/inventario.html: {len(inteiras)} competições + {len(linhas) - len(inteiras)} partes "
-          f"({dict(total)}); prioridades {dict(sorted(niveis_tot.items()))}")
+          f"({dict(total)}); prioridades {dict(sorted(niveis_tot.items()))}; {tam:.1f} MB")
+    if tam > 5:
+        print("  passou de 5 MB: hora de gerar um HTML por confederação (COMECE-AQUI, seção 5.4)")
 
 
 if __name__ == "__main__":
