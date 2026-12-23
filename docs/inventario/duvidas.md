@@ -57,6 +57,21 @@ Uma linha por caso, com país e fonte. As dúvidas vão para o Guilherme no fim 
 - **BOL:** a Copa Bolivia de 2023 tem numeração divergente: a es.wiki a conta como 2ª edição; a RSSSF trata a Copa de la
   División Profesional como outra copa. Fonte: https://rsssf.org/tablesb/bolcuphist.html
 
+### Abertas da terceira rodada (23/12/2026)
+
+- **PAR:** entraram as 195 ligas regionais da UFI ativas em 2026, pelo mesmo critério das ligas argentinas. Todas vêm do
+  anexo da Wikipédia em espanhol (o site da UFI não abriu). A Wikipédia conta 216 com as inativas, mas sem os nomes. Só 28
+  têm ano de fundação. Se o Guilherme quiser um corte menor (só as que mandam seleção à Interligas, por exemplo), é só
+  tirar linhas do `par-ufi.csv`. Fonte: https://es.wikipedia.org/wiki/Anexo:Ligas_regionales_de_fútbol_en_Paraguay
+- **PAR:** os anos de Yhú (1978), Pastoreo (1972) e Ka'arendy (1973) foram ligados pela semelhança de nome; os de
+  Guarambaré ("193?") e Oleariense ficaram vazios. Mesma fonte.
+- **ARG:** a terceira rodada achou mais 22 anos, e 42 ligas e torneios seguem sem ano. A Puneña (1943) ficou de fora: o ano
+  veio só do resumo de uma busca. A Anteña está com 01/01/1960 (pode ser data de preenchimento) e a Sauceña com 2009 (pode
+  ser refundação). O índice do futbolinterior por província é
+  https://www.futbolinterior.com.ar/escudos/ppal/interior2.php?cod2=N
+- **ARG:** os 8 torneios provinciais (La Pampa, San Luis, Misiones, Corrientes, La Rioja, Santiago del Estero, Santa Cruz e
+  Tierra del Fuego) seguem sem o ano da 1ª edição.
+
 ### Da conferência
 
 - Copa Rio (conmebol-mundo.csv linha 32) e Pequeña Copa del Mundo de Clubes (linha 34) são torneios de clubes convidados. O pedido do Guilherme tira torneios de convite, mas a seção 2 do COMECE-AQUI cita as duas entre as intercontinentais que entram. O bra-nacional.csv já tem a Copa Rio (1951-1952) como amistoso, que sai na junção. Decidir: ficam como MUNDO intercontinental, ou saem como convite (e o Brasil continua coerente)?

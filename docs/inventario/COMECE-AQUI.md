@@ -296,10 +296,10 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 **22/12/2026, entregue pelo agente 1 (banco e painel).** O primeiro commit está no GitHub: 104b520e (23/12).
 
-**Etapa 1 (América do Sul): feita em 23/12/2026 pelo agente do inventário.** No GitHub: 5a87ad37 (23/12). Esta linha
-foi corrigida depois dele e ainda não tem commit; vai junto com o próximo.
-- Total do inventário (depois da segunda rodada, abaixo): 872 linhas, com 735 competições e 137 partes. Situação: 40 no
-  site, 8 no banco, 18 coletadas e 669 faltam.
+**Etapa 1 (América do Sul): feita em 23/12/2026 pelo agente do inventário.** No GitHub: 5a87ad37 (1ª rodada) e
+50281e3e (2ª rodada), ambos de 23/12. A 3ª rodada está descrita abaixo.
+- Total do inventário (depois da terceira rodada, abaixo): 1.067 linhas, com 930 competições e 137 partes. Situação:
+  40 no site, 8 no banco, 19 coletadas e 863 faltam.
 - Por país (competições, partes, quantas já temos):
 
 | Onde | Competições | Partes | Já temos |
@@ -310,13 +310,13 @@ foi corrigida depois dele e ainda não tem commit; vai junto com o próximo.
 | Colômbia | 15 | 4 | 4 |
 | Uruguai | 26 | 5 | 4 |
 | Equador | 36 | 4 | 4 |
-| Paraguai | 14 | 3 | 4 |
+| Paraguai | 209 | 3 | 4 |
 | Venezuela | 9 | 2 | 4 |
 | Chile | 23 | 6 | 4 |
 | Peru | 48 | 7 | 3 |
 | Bolívia | 25 | 6 | 3 |
 
-- América do Sul sem o Brasil, por prioridade: P1 65, P2 65, P3 254, P4 113, P5 19, P6 9, P7 56.
+- América do Sul sem o Brasil, por prioridade: P1 65, P2 65, P3 449, P4 113, P5 19, P6 9, P7 56.
 - Brutos em 7 arquivos: `arg-nacional`, `arg-regional` (241 ligas de cidade), `uru-par`, `chi-bol`, `col-ven`, `per-ecu` e
   `conmebol-mundo`.
 - A conferência não achou repetidas. Foram ligadas à mão 20 partes (ligas paralelas e dissidentes, Metropolitano e Nacional,
@@ -336,12 +336,18 @@ foi corrigida depois dele e ainda não tem commit; vai junto com o próximo.
   - a segunda busca trouxe `col-complemento.csv` (6 linhas da era amadora) e `ven-complemento.csv` (2);
   - 74 ligas argentinas ganharam o ano de fundação;
   - o `ven-3` passou da Segunda B, extinta, para a Tercera División, que é a ativa (regra nova do slug).
-- As dúvidas estão em `duvidas.md`: as decididas, as abertas da segunda busca e as das frentes e da conferência.
+- **Terceira rodada (23/12, 3 subagentes, sem que eles criassem outros):**
+  - `par-ufi.csv`: as 195 ligas regionais da UFI ativas em 2026, pela Wikipédia em espanhol;
+  - mais 22 anos de ligas argentinas.
+  O que funcionou para poupar a cota de buscas foi abrir direto as páginas do futbolinterior (índice por província:
+  `interior2.php?cod2=N`).
+- As dúvidas estão em `duvidas.md`: as decididas e as abertas da segunda e da terceira rodadas, depois as das frentes e
+  da conferência.
 
 **Pendências da América do Sul:**
-- As cerca de 70 ligas regionais da UFI (Paraguai) entram pelo critério novo, mas ainda não foram listadas.
-- 64 das 241 ligas argentinas seguem sem ano de início (a cota de buscas na web acabou).
-- As abertas da segunda busca, no `duvidas.md`.
+- 42 ligas e torneios provinciais argentinos sem ano de início (as fichas dizem "Sin datos").
+- As 195 ligas da UFI vêm de uma fonte só, e 167 delas estão sem ano.
+- As abertas da segunda e da terceira rodadas, no `duvidas.md`.
 
 **Etapa 0 (Brasil): feita.**
 - 291 linhas: 210 competições e 81 partes.
