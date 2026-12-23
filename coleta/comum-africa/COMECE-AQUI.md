@@ -115,7 +115,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 38 | — | 126 | Zimbábue (ZIM) | `zim-1` | pronto |
 | 39 | — | 129 | Namíbia (NAM) | `nam-1` | pronto |
 | 40 | — | 130 | Malawi (MWI) | `mwi-1` | pronto |
-| 41 | — | 131 | Serra Leoa (SLE) | `sle-1` |  |
+| 41 | — | 131 | Serra Leoa (SLE) | `sle-1` | pronto |
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` |  |
 | 43 | — | 143 | Libéria (LBR) | `lbr-1` |  |
 | 44 | — | 144 | Etiópia (ETH) | `eth-1` |  |
@@ -171,7 +171,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `rwa-1` Ruandês | 47 (1969–2025/26) | 4.239 | 46 | "Coleta Ruanda (rwa-1)..." (23/12; teste OK) | sim (23/12) |
 | `zim-1` Zimbabuense | 62 (1962–2026) | 6.611 | 114 | "Coleta Zimbábue (zim-1)..." (23/12; teste OK) | sim (23/12) |
 | `nam-1` Namibiano | 36 (1985–2025/26) | 4.174 | 54 | "Coleta Namíbia (nam-1)..." (23/12; teste OK) | sim (23/12) |
-| `mwi-1` Malauiano | 42 (1983–2025) | 4.898 | 65 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `mwi-1` Malauiano | 42 (1983–2025) | 4.898 | 65 | "Coleta Malawi (mwi-1)..." (23/12; teste OK) | sim (23/12) |
+| `sle-1` Serra-Leonês | 38 (1980–2025/26) | 2.384 | 43 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -306,8 +307,14 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     da RSSSF. Ficam fora a era colonial, os regionais de Blantyre, a National Football League de 1967/68 e 1968/69, a
     liga da Rodésia e Niassalândia de 1961 e a 2026. 1987 entra com o CIVO United campeão, sem a tabela do Notícias; o
     Berec Power Pack e o MDC United são o mesmo clube; os rótulos são mistos, como as páginas da RSSSF (a 2005/06 é a
-    temporada de 2005). Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`);
-    commit e push com o ok do Guilherme.
+    temporada de 2005). Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no
+    GitHub (a47f11aa).
+13ab. `sle-1` (Serra Leoa): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 38 edições de
+    1980 a 2025/26: 37 campeões da lista da RSSSF e a 2019/20 (rótulo 2020) sem campeão, abandonada pela Covid-19. Ficam
+    fora os nacionais não oficiais e o Western Area antes de 1980, as temporadas não disputadas (2002 a 2004, 2007, 2015
+    a 2018, com a liga rebelde de 2016) e a 2026/27. 1986 entra com o Old Edwardians e 1995 com o Ports Authority. Os
+    rótulos são os da lista; de 1983 a 1999, quase só o campeão. Pacote pronto em 23/12 (teste de carga OK; recado no
+    fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -565,6 +572,50 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Serra Leoa (`sle-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a liga nacional desde 1980 (National League, Premier League), como a lista da RSSSF (`tabless/sierchamp.html`, "Championships (37; since 1980)"). São 38 edições de 1980 a 2025/26: 37 com campeão e a 2020 (2019/20, abandonada pela Covid-19) sem campeão.
+  - Rótulos da lista: ano civil até 2020 e duas metades de 2021/22 em diante.
+  - Páginas de duas metades com rótulo de um ano: 1995/96 = 1996, 1999/2000 = 2000, 2000/01 = 2001, 2005/06 = 2006, 2007/08 = 2008, 2008/09 = 2009, 2009/10 = 2010, 2011/12 = 2012, 2019/20 = 2020. O período real vai no `ano_inicio`/`ano_fim` e na observação.
+  - Fora: antes de 1980 (os nacionais não oficiais de 1967/68, 1975 e 1977 e os títulos regionais do Western Area, 1923 a 1980); 2002 a 2004, 2007, 2015 e 2017-18 (não disputadas); a liga rebelde de 2016; a 2026/27; as copas, a 2ª divisão e os torneios regionais.
+- **Decisões do Guilherme (23/12, opção A):**
+  - 1986 com o Old Edwardians e 1995 com o Ports Authority, como a lista da RSSSF (a Wikipédia diverge: `EXPLICACOES`).
+  - A 2002/03 (um jogo antes do boicote) fica fora.
+  - Entram com o campeão declarado 1991 e 1996 (abandonadas), 2013 (boicote) e 2014 (ebola).
+  - Pela regra da moz-1, ficam fora os grupos de qualificação de 2000/01 e o play-off deles (o trecho começa na National Premier League, linha 113), e a Southern Province League de 1981.
+- **Edições com pouca informação:**
+  - Trechos por linha até 2014 (`_TRECHOS` em `edicoes.py`).
+  - Só o campeão em 1983, 1985 a 1988, 1995 e 1997 a 1999; o vice da página em 1989 (`VICE_PAGINA`).
+  - Classificação incompleta da página (`parcial`) em 1984, 1990, 1991, 1993, 2006, 2008 e 2010.
+  - Só a tabela em 1994, 1996 e 2012.
+  - "Jogos incompletos" em 1980, 1981, 2000, 2001, 2005, 2006, 2008 e 2010.
+  - 2 pontos por vitória até 1994 (as tabelas de 1992 e 1994 fecham com 2) e 3 de 1995/96 em diante.
+- **Casos especiais:**
+  - 1992: os grupos de Makeni e de Bo e a fase final só com a ordem (`ORDEM_FINAL`).
+  - 2000: os dois grupos da fase final em `TABELAS_CLASS`, sem vice (`SEM_VICE`).
+  - 2001: a tabela final da linha 248 (`TABELAS_CLASS`) e o ano 2001 (`ANO_UNICO`).
+  - 2005: a final sem data (`CORRIGE`).
+  - 2010: quatro jogos escritos duas vezes saem (`CORRIGE` descartar).
+  - 2013: a tabela é a de 22/09; os três jogos de depois explicam as 4 linhas divergentes; sem vice.
+  - 2007/08 e 2021/22: temporadas de mais de 12 meses; o ano anda com a ordem da página (`ler_rsssf.ANO_SEQUENCIAL`).
+- **Identidade** pelas notas das páginas ("renamed", "ex-", "formerly"; e a mesma temporada com os dois nomes; ver `clubes_sle.py`):
+  - FC Kallon = Sierra Fisheries; Bo Rangers = Kakua Rangers;
+  - Wilberforce Strikers = Central Parade = Cenegal; East End Tigers = Gem Stars;
+  - Freetonians SLIFA = Mount Aureol SLIFA; Bullom Stars = Lamboi;
+  - Mount Aureol = Mount Aureol Strikers/Galaxy; "Kambul Eagles" = Kamboi Eagles;
+  - Freetown City = Freetown United, pela Wikipédia en e pelo ogol (pendência);
+  - 1982: Port Loko District = Bai Bureh Warriors e Kenema District = Kamboi Eagles; o Bo District é o Kakua Warriors.
+  - Nomes com a cidade: Real Republicans de Freetown (o "Real Republicans" é o de Gana) e Ports Authority de Freetown. Com o país: Young Professionals (Serra Leoa).
+- **ogol** ("Liga da Serra Leoa", `ogol.com.br/competicao/liga-da-serra-leoa/4267`, canonical conferido): os links das edições vêm da página da competição.
+  - Só a 2019 e as de 2021/22 a 2025/26 têm jogos (1.676 casados); de 1981 a 2013 nada.
+  - O endereço curto do calendário devolve uma página cortada: o `baixar_ogol.pre_cache` pede pelo endereço com o nome da edição.
+  - A 2019 vem com as datas um ano depois (`outras_fontes.DESLOCA_ANO`).
+  - Na 2021/22 põe o turno de 2021 em 2022 e marca rodadas "R1"/"R2" falsas (`importar.OGOL_SEM_RODADA`).
+  - 0-0 em jogos sem resultado (2023/24 e 2024/25) e "ADI" nos adiados (2025/26). Nenhum mando trocado.
+- **Wikipédia:**
+  - A lista "Previous winners" do artigo en "Sierra Leone National Premier League" é a 2ª fonte do campeão: bate em 35 de 37 (1986 e 1995 divergem).
+  - O artigo "2019 Sierra Leone National Premier League" é a 3ª fonte da tabela.
+  - Artilheiros com duas fontes só na 2000/01. A pt não é confiável (campeões em anos não disputados).
 
 **Malawi (`mwi-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o National Playoff (1983 a 1985, entre os 2 primeiros das ligas de Blantyre e de Lilongwe; em 1985 também o Norte) e a Super League (desde 1986). É a contagem da lista da RSSSF (`tablesm/malawchamp.html`, "Number of Titles (since 1983) (42)"): 42 edições de 1983 a 2025, todas com campeão.
@@ -1545,6 +1596,27 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Serra Leoa):**
+- **Nomes das páginas e onde começa a liga:**
+  - As páginas são `sierYY.html` até 2009 e `sierYYYY.html` de 2010 em diante; o nome nem sempre é o rótulo. A `sier95` é a 1995/96 ("1996"), a `sier00` a 1999/2000, a `sier01` a 2000/01, a `sier06` a 2005/06 e a `sier07` a 2007/08. A `sier09` é a 2008/09, com os jogos de 2009. A `sier2021` é a 2021/22, e de 2023 em diante o arquivo usa o ano do fim (não há `sier2022`).
+  - Não existem a 83, 86, 87, 88, 96, 97, 2015 e 2022. A `sier98` é a 3ª divisão.
+  - De 2019 em diante a liga começa em "Premier League AAAA" ou "Premier League AAAA/AA", repetido no índice do topo: vale o último dos 40 primeiros.
+  - Acaba na FA Cup, na Super Cup, no Community Shield, na Challenge Cup, na Division One (SLFA, WAFA, National), nas ligas regionais (COFA, District Leagues, Regional Leagues), no Ernest Bai Koroma Trophy e na Promotion Tournament.
+- **Tabelas:**
+  - As de 1990, 2007/08 e 2009/10 vêm só com jogos e pontos.
+  - Em 1992 os empatados vêm com "=" antes da posição ("=1.Freetown United").
+  - As tabelas do meio da temporada vêm com a data no título ("Table (May 20):", "Top of Table (Dec 10):").
+  - A tabela final aparece no topo e de novo no fim da página.
+- **Datas:**
+  - Em 1982 a data vem no começo da linha do jogo ("16-10-82 Real Republicans  bt  Bo District").
+  - Vários cabeçalhos têm dois dias ou o dia incerto ("[Apr 20,30?]", "[Nov 21 or 22]", "[May 27-Jun 9]"); o leitor comum pegava o primeiro dia.
+  - "[Mar 11|" (2019) e "[Aug 7 or 14]" (2005).
+- **Outras armadilhas:**
+  - Nomes com dois espaços ("Bo  Rangers", "Kallon  FC") e notas de texto lidas como jogo ("Held 27-29 November 1992", "Lions have 4 wins and 1 draw ...").
+  - "---" e " - " são jogos sem resultado (ficam fora).
+  - "[*i] missing goals i matches" (2008/09): a tabela não conta os gols dos jogos só com o vencedor.
+  - Em 2009/10 a página (de notícias) repete jogos e põe o mesmo mandante duas vezes em vários pares.
 
 **RSSSF (Malawi):**
 - A lista é `malawchamp.html` (não "malawichamp"). As páginas de temporada são `malawYY` até 2009/10 (a `malaw09` é a 2009/10) e `malawYYYY` depois (a `malaw2011` é a 2010/11). A `malaw2015` é a 2014, e a 2015 é a `malaw2015a`. Não existem as páginas de 1988 a 1991, de 1993 a 1995, a `malaw2010` nem a `malaw2021`.

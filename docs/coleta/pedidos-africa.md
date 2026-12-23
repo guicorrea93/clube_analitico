@@ -2611,3 +2611,78 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Malawi (MWI).
+
+## Recado de fim de coleta — sle-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `sle-1` (Campeonato Serra-Leonês), 38 edições de 1980 a 2025/26, com 37 campeões; a 2020 (2019/20, abandonada pela Covid-19) fica sem campeão.
+   - **Jogos:** 2.384, todos da RSSSF, e 1.676 deles casados com o ogol. São 40 decididos fora de campo, 33 só com o vencedor, 12 abandonados, 7 empates sem placar e 3 não jogados.
+   - **Gols:** 4.330, dos quais 172 com autor; 0 cartões.
+   - **Clubes:** 43, todos novos.
+   - **Artilheiros:** em 1 ano (2000/01, rótulo 2001), os de duas fontes, como no COD1-009.
+   - **Fontes:**
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada. Até 2010 elas trazem parte dos jogos; de 1983 a 1999, quase só o campeão; a temporada inteira em 2011, 2014 e de 2019 em diante.
+     - ogol (Liga da Serra Leoa): todos os jogos da 2019 e de 2021/22 a 2025/26, para conferir.
+     - Wikipédia en: a lista de campeões (2ª fonte), a tabela do artigo da 2019 (3ª fonte) e a lista de artilheiros.
+2. **Commit:** o deste recado (`Coleta Serra Leoa (sle-1): 38 edições, 2.384 jogos`).
+3. **Teste de carga:** `sle-1: 38 edições, 2384 jogos, 43 clubes novos -> OK` (numa cópia do banco atual).
+4. **Pedidos ao banco e ao painel:**
+   - **Carga e país:** carregar o `sle-1`. **País novo: SLE (Serra Leoa, CAF)**, criado pelo `competicao.json` (conferir a bandeira).
+   - **Temporadas:** os rótulos seguem a lista da RSSSF, em ano civil até 2020 e em duas metades de 2021/22 em diante.
+     - Algumas edições de rótulo de um ano duraram duas metades: 1996, 2000, 2006, 2008, 2010, 2012 e 2020. O `ano_inicio` e o `ano_fim` mostram isso.
+     - A 2001 é a Premier League de 2001, da página 2000/01; a 2009 tem os jogos de 2009, da página 2008/09.
+     - Não há edição de 2002 a 2004, 2007 nem de 2015 a 2018.
+   - **Pontos:** 2 por vitória até 1994, 3 de 1995 em diante.
+   - **Formatos:**
+     - 1980 a 1982 e 2005: mata-mata ou final.
+     - 1992: dois grupos, e a fase final só com a ordem (`ORDEM_FINAL`).
+     - 2000: os grupos de Freetown, a 2ª fase (eliminatórias) e a fase final em dois grupos.
+   - **Edições com pouca informação:**
+     - 8 com "jogos incompletos": 1980, 1981, 2000, 2001, 2005, 2006, 2008 e 2010.
+     - 17 sem jogos:
+       - só o campeão em 1983, 1985 a 1988, 1995 e 1997 a 1999;
+       - campeão e vice em 1989;
+       - classificação incompleta da página em 1984, 1990, 1991 e 1993 (e, nas edições com jogos, em 2006, 2008 e 2010);
+       - só a tabela em 1994, 1996 e 2012.
+   - **Sem vice:** a 2000 (não se conhece jogo entre os vencedores dos grupos) e a 2013 (a tabela é a de 22/09, e o título foi decidido no jogo de 20/10).
+5. **Decisões tomadas:**
+   - **Escopo:** o aprovado, com as decisões do Guilherme (23/12, opção A).
+   - **Pelos precedentes:**
+     - os grupos de qualificação de 2000/01 e o play-off deles ficam fora, como na moz-1 1999/00;
+     - a Southern Province League de 1981 também fica fora.
+   - **Identidade pelas notas das páginas:**
+     - FC Kallon = Sierra Fisheries;
+     - Bo Rangers = Kakua Rangers (a mesma temporada usa os dois nomes);
+     - Wilberforce Strikers = Central Parade = Cenegal;
+     - East End Tigers = Gem Stars;
+     - Freetonians SLIFA = Mount Aureol SLIFA;
+     - Bullom Stars = Lamboi;
+     - Mount Aureol = Mount Aureol Strikers = Mount Aureol Galaxy;
+     - "Kambul Eagles" é o Kamboi Eagles (erro de digitação);
+     - em 1982, Port Loko District = Bai Bureh Warriors e Kenema District = Kamboi Eagles; o Bo District fica como Kakua Warriors.
+   - **Freetown United = Freetown City:** pela Wikipédia en e pelo ogol; a RSSSF não liga os dois.
+   - **Nomes com a cidade:** Real Republicans de Freetown e Ports Authority de Freetown. Young Professionals ganhou o país, "(Serra Leoa)".
+   - **Jogos e datas:**
+     - em 2009/10, quatro jogos escritos duas vezes com o mesmo placar saem (`CORRIGE`);
+     - na 2019, o ogol tem as datas um ano depois, e elas são lidas com o ano corrigido;
+     - na 2007/08 e na 2021/22, o ano anda com a ordem da página (`ANO_SEQUENCIAL`).
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - a maior parte dos jogos de 1980 a 2010;
+   - quase todos os anos de 1983 a 1999 (só o campeão ou o topo);
+   - a 2002/03 (um jogo, fora do escopo);
+   - quase todos os autores dos gols e os cartões.
+
+   Fonte que resolveria: o arquivo da Sierra Leone Football Association ou a imprensa de Freetown.
+7. **Onde a revisão deve olhar primeiro:**
+   - **1981:** "Maes" e "Kono", na disputa do 3º lugar, só com esse nome.
+   - **1982:** o Kakua Warriors (seria o Kakua Rangers / Bo Rangers?).
+   - **Freetown United = Freetown City:** a junção dos dois.
+   - **1986 e 1995:** a Wikipédia dá outro campeão.
+   - **Mando repetido:** a página põe o mesmo mandante duas vezes em 5 pares de 2008, 8 de 2010, 1 de 2013, 1 de 2019 e 2 de 2021/22.
+   - **Classificações:** a de 2000 (os dois grupos da fase final emendados) e a de 2013 (a tabela de 22/09).
+   - **Datas do ogol:** na 2021/22, o ogol põe o turno de 2021 em 2022.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Serra Leoa (SLE).
