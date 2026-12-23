@@ -28,7 +28,7 @@ o que o Clube Analítico já tem e o que falta, e em que ordem buscar.
 | Etapa | O que entra |
 |---|---|
 | 0 | **Brasil**: já está feito (571 linhas). Só fechar as pendências da seção 7. |
-| 1 | **América do Sul**: os 9 países da CONMEBOL e as competições continentais da CONMEBOL. Entram também as **globais** (Mundial de Clubes da FIFA) e as **intercontinentais** (Copa Intercontinental, Interamericana, Suruga Bank, Copa Rio de 1951-52, Pequeña Copa del Mundo...). |
+| 1 | **América do Sul**: os 9 países da CONMEBOL e as competições continentais da CONMEBOL. Entram também as **globais** (Mundial de Clubes da FIFA) e as **intercontinentais** (Copa Intercontinental, Interamericana, Suruga Bank, Copa Rio de 1951-52...). A Pequeña Copa del Mundo saiu em 23/12: era torneio de convite de uma empresa privada. |
 | 2 | **Europa** (UEFA): os países, as continentais da UEFA e as internacionais da região (Copa Mitropa, Copa Latina, Copa dos Bálcãs, ligas nórdicas e bálticas, BeNe League...). |
 | 3 | **CONCACAF**, do mesmo jeito. |
 | 4 | **Ásia** (AFC). |
@@ -63,6 +63,14 @@ Sem um corte, o mundo não acaba. A regra:
 5. **Times reservas:** os campeonatos de reservas organizados em nível **nacional** entram (prioridade 6). Os regionais
    de reservas ficam de fora.
 6. **Amistosos, torneios de convite e amadores:** não entram (seção 1). Não liste nem para marcar como fora.
+   **Critério para o futebol amador que dá vaga** (decisão do Guilherme, 23/12/2026): o campeonato amador entra quando
+   alimenta a pirâmide (dá acesso ou rebaixa) ou dá vaga numa disputa de título nacional. Dar vaga só nas fases abertas da
+   copa nacional não basta. Por isso:
+   - entram as ligas regionais argentinas (dão acesso ao Regional Federal Amateur), a B Nacional e a Interligas da UFI
+     (sobem para a Intermedia) e as etapas departamentais da Copa Perú;
+   - saem as departamentais da OFI uruguaia e as associações da ANFA chilena.
+   **Torneio de convite** é o que tem clubes escolhidos por um promotor, sem classificação. Ele sai mesmo com nome de
+   "mundial" (Pequeña Copa del Mundo). Fica o que uma federação organizou ou reconheceu (Copa Rio, Copa del Atlántico de 1956).
 7. **Na dúvida**, não trave: anote em `docs/inventario/duvidas.md` (uma linha por caso, com país e fonte) e siga. As
    dúvidas vão para o Guilherme no fim da etapa.
 
@@ -172,13 +180,16 @@ As relações ficam escritas à mão em `futebol/relacoes_inventario.py`, **cada
 - `REPETIDAS`: as repetidas, que saem da lista (nomes iguais, sem acento e caixa, no mesmo país e na mesma uf já saem
   sozinhos);
 - `PARTES`: as partes de outra competição, com a frase do que representam e se já estão no pacote do pai (`True`: a parte
-  herda o slug do pai);
+  herda o slug do pai). Um 6º campo opcional dá a uf do pai, quando ela é outra: a Liga Peruana (Lima) é parte da Liga 1
+  (nacional, `""`);
 - `PAI_DO_TURNO`: os turnos cujo pai não é o padrão.
 
 Como o `juntar` decide sozinho (generalizado em 23/12/2026):
 - **slug:** a liga nacional da divisão N vira `<pais>-N` quando o pacote existe em `data/coleta/` ou no banco e a linha não
   está em `PARTES`. O script imprime cada slug ao lado do nome do pacote: confira sempre, porque os pacotes de 3ª
-  divisão juntam o 3º nível de cada época. O Brasil guarda a regra da etapa 0 (`bra-<uf>-1` e `-2`, mesmo sem pacote).
+  divisão juntam o 3º nível de cada época. Quando várias linhas pedem o mesmo slug, ganha a dada à mão, depois a ativa,
+  depois a mais antiga; a ordem dos arquivos não importa. O Brasil guarda a regra da etapa 0 (`bra-<uf>-1` e `-2`, mesmo sem
+  pacote).
 - **pai do turno:** a liga da mesma subdivisão (ou a nacional) com a divisão do turno (1 quando vazia), de preferência a do
   slug `<pais>-<div>`. Parte de parte é aceita (o Torneo Regional é parte do Nacional, que é parte da Primera).
 - **id:** `<pais>-<uf ou 3 letras do escopo>-<nome>` nos países novos (`arg-nac-primera-division`). O Brasil fica com os ids
@@ -285,26 +296,27 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 **22/12/2026, entregue pelo agente 1 (banco e painel).** O primeiro commit está no GitHub: 104b520e (23/12).
 
-**Etapa 1 (América do Sul): feita em 23/12/2026 pelo agente do inventário.** Ainda sem commit (o Guilherme dá o "sim").
-- Total do inventário: 876 linhas, com 740 competições e 136 partes. Situação: 40 no site, 8 no banco, 17 coletadas e 675
-  faltam.
+**Etapa 1 (América do Sul): feita em 23/12/2026 pelo agente do inventário.** No GitHub: 5a87ad37 (23/12). Esta linha
+foi corrigida depois dele e ainda não tem commit; vai junto com o próximo.
+- Total do inventário (depois da segunda rodada, abaixo): 872 linhas, com 735 competições e 137 partes. Situação: 40 no
+  site, 8 no banco, 18 coletadas e 669 faltam.
 - Por país (competições, partes, quantas já temos):
 
 | Onde | Competições | Partes | Já temos |
 |---|---|---|---|
-| Mundo | 10 | 3 | 0 |
+| Mundo | 9 | 3 | 0 |
 | CONMEBOL | 19 | 1 | 0 |
 | Argentina | 301 | 15 | 5 |
-| Colômbia | 9 | 4 | 4 |
-| Uruguai | 36 | 5 | 4 |
+| Colômbia | 15 | 4 | 4 |
+| Uruguai | 26 | 5 | 4 |
 | Equador | 36 | 4 | 4 |
 | Paraguai | 14 | 3 | 4 |
-| Venezuela | 8 | 2 | 4 |
+| Venezuela | 9 | 2 | 4 |
 | Chile | 23 | 6 | 4 |
-| Peru | 49 | 6 | 3 |
+| Peru | 48 | 7 | 3 |
 | Bolívia | 25 | 6 | 3 |
 
-- América do Sul sem o Brasil, por prioridade: P1 66, P2 66, P3 254, P4 114, P5 22, P6 8, P7 55.
+- América do Sul sem o Brasil, por prioridade: P1 65, P2 65, P3 254, P4 113, P5 19, P6 9, P7 56.
 - Brutos em 7 arquivos: `arg-nacional`, `arg-regional` (241 ligas de cidade), `uru-par`, `chi-bol`, `col-ven`, `per-ecu` e
   `conmebol-mundo`.
 - A conferência não achou repetidas. Foram ligadas à mão 20 partes (ligas paralelas e dissidentes, Metropolitano e Nacional,
@@ -316,12 +328,20 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Brasil: os 14 turnos que apontavam para uma liga paralela (Taça Guanabara, Taça Rio, Piratininga, turnos do Amazonense
   e do Mineiro) agora apontam para o campeonato certo. O Guilherme aprovou em 23/12. As outras 277 linhas estão iguais ao
   104b520e.
-- As dúvidas estão em `duvidas.md`: 6 decisões para o Guilherme no topo e 119 linhas das frentes e da conferência.
+- **Segunda rodada (23/12, 6 subagentes, sem workflow):**
+  - as 6 dúvidas do topo foram pesquisadas a fundo e decididas (`duvidas.md`, "Decididas"), com o critério novo da seção 3.6;
+  - saíram 13 linhas: a Pequeña Copa del Mundo, a Temporada Nacional colombiana de 1947 e 11 do futebol amador do interior
+    uruguaio;
+  - a Liga Peruana de 1912-1921 virou parte da Liga 1;
+  - a segunda busca trouxe `col-complemento.csv` (6 linhas da era amadora) e `ven-complemento.csv` (2);
+  - 74 ligas argentinas ganharam o ano de fundação;
+  - o `ven-3` passou da Segunda B, extinta, para a Tercera División, que é a ativa (regra nova do slug).
+- As dúvidas estão em `duvidas.md`: as decididas, as abertas da segunda busca e as das frentes e da conferência.
 
 **Pendências da América do Sul:**
-- Colômbia (9) e Venezuela (8) ficaram magras. Vale uma segunda busca: era amadora, campeonatos departamentais e reservas.
-- 138 das 241 ligas argentinas estão sem ano de início (só a lista da Wikipédia em espanhol).
-- As 6 decisões do topo do `duvidas.md`.
+- As cerca de 70 ligas regionais da UFI (Paraguai) entram pelo critério novo, mas ainda não foram listadas.
+- 64 das 241 ligas argentinas seguem sem ano de início (a cota de buscas na web acabou).
+- As abertas da segunda busca, no `duvidas.md`.
 
 **Etapa 0 (Brasil): feita.**
 - 291 linhas: 210 competições e 81 partes.

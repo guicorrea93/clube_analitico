@@ -49,6 +49,10 @@ ARG;S;Santa Fe;província
 ARG;G;Santiago del Estero;província
 ARG;V;Terra do Fogo;província
 ARG;T;Tucumán;província
+COL;ANT;Antioquia;departamento
+COL;ATL;Atlântico;departamento
+COL;CUN;Cundinamarca;departamento
+COL;VAC;Valle del Cauca;departamento
 URU;CL;Cerro Largo;departamento
 URU;CO;Colonia;departamento
 URU;MA;Maldonado;departamento

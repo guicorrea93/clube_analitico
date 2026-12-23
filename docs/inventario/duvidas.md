@@ -4,26 +4,58 @@ Uma linha por caso, com país e fonte. As dúvidas vão para o Guilherme no fim 
 
 ## Etapa 1, América do Sul (23/12/2026)
 
-### Para o Guilherme decidir
+### Decididas (23/12/2026, depois de pesquisa a fundo; o Guilherme concordou com as propostas)
 
-Enquanto ele não decide, as linhas ficam como estão no inventário.
+1. **Torneios de convite:**
+   - a **Pequeña Copa del Mundo** saiu: era de uma empresa privada (Venezuela Deportiva), com clubes convidados, e ninguém a
+     reconhece;
+   - a **Copa Rio** ficou: a CBD organizou, e a FIFA reconheceu em 2014 a de 1951 como primeira competição mundial de clubes,
+     mas não como título mundial (2017). A de 1952 não tem reconhecimento;
+   - o **Sudamericano de 1948** ficou como linha à parte: a CONMEBOL o chama de antecedente da Libertadores, mas não o tem
+     entre as competições oficiais;
+   - a **Copa del Atlántico de 1956** ficou: foi organizada por AFA, CBD e AUF, e a final não foi disputada.
+2. **Amadores do interior:** vale o critério novo da seção 3 do guia. Entra o que alimenta a pirâmide (acesso ou
+   rebaixamento) ou dá vaga numa disputa de título nacional; vaga só nas fases abertas da copa nacional não basta.
+   - **Saíram:** as departamentais e as supercopas que só a OFI disputa, a Copa de Selecciones del Interior, a Copa San
+     Isidro de Curuguaty e o campeonato de associações da ANFA depois de 1933.
+   - **Ficaram:** as ligas argentinas (dão acesso ao Regional Federal Amateur, 4º nível), a B Nacional e a Interligas da UFI
+     (o campeão sobe para a Intermedia), e a Copa Nacional de Clubes da OFI e a Supercopa AUF-OFI, com observação.
+3. **Torneo Argentino del Interior:** ficou. Foi confirmado pelo Consejo Federal em março de 2026, e a 1ª edição está
+   prevista para abril de 2027.
+4. **Copa País:** ficou. É adulta, sem limite de idade, e é apresentada como a volta da Copa Presidente de la Nación (linha à
+   parte, sem unificação).
+5. **Títulos antigos:**
+   - a **Liga Peruana de 1912-1921** virou parte da Liga 1: a contagem corrente da FPF e da ADFP conta esses títulos, sem ato
+     formal;
+   - a **liga de La Paz de 1950-1953** já está na 1ª divisão boliviana (pacote bol-1), e a observação diz isso.
+6. **Copa Aerosur e Copa Bolivia:** ficaram separadas. A Aerosur é a Copa Bolivia de 1976-2002 renomeada; a Copa Bolivia
+   atual começou em 2022 e não tem ligação com ela.
 
-1. **Copa Rio (1951-1952), Pequeña Copa del Mundo e Campeonato Sudamericano de Campeones (1948):** foram torneios de
-   clubes convidados, mas a seção 2 do guia põe as duas primeiras entre as intercontinentais que entram. A CONMEBOL
-   reconheceu o de 1948 em 1996 como precursor da Libertadores. Estão na lista (MUNDO e CONMEBOL), com "torneio de
-   convite? a decidir" na observação. No Brasil, a Copa Rio era amistoso e saiu.
-2. **Futebol amador do interior que dá vaga nos torneios da federação:** OFI no Uruguai (Copa Nacional de Clubes,
-   supercopas, 6 departamentais, seleções do interior), Interligas da UFI no Paraguai, ANFA no Chile depois de 1933. Pela
-   seção 1 seriam amadores e sairiam; pelo item 3 do corte entram, porque classificam para a Copa AUF, a Supercopa AUF-OFI
-   e a B Nacional. Ficaram. Pela mesma regra entraram as 241 ligas regionais argentinas, que também são amadoras.
-3. **Torneo Argentino del Interior:** criado em 2026, a 1ª edição está prevista para abril de 2027. Está na lista com
-   início 2027.
-4. **Copa País (Argentina, 2025):** é entre seleções de ligas, e a imprensa fala em jogadores de 17 a 25 anos. Se for
-   sub-25, sai (base).
-5. **Liga peruana de 1912-1921 e liga de La Paz de 1950-1953:** contam como títulos nacionais? Se sim, viram parte da Liga 1
-   e da División Profesional. Hoje são linhas à parte.
-6. **Copa Aerosur (1976-2011) e Copa Bolivia (desde 2025):** a Wikipédia numera as duas como a mesma copa; a RSSSF as
-   separa. Estão separadas.
+### Abertas da segunda busca (23/12/2026)
+
+- **PAR:** as cerca de 70 ligas regionais da UFI entram pelo critério novo (são a base da pirâmide do interior), mas ainda não
+  foram listadas. Fonte: https://en.wikipedia.org/wiki/Campeonato_Nacional_de_Interligas
+- **COL:** o Campeonato Nacional de 1918 só teve clubes de Bogotá; pode ser local. Fonte: https://rsssf.org/tablesc/col1819.html
+- **COL:** o Campeonato Nacional de Mayores (seleções da Adefútbol) está sem o nome oficial e sem o último ano. Fonte:
+  https://es.wikipedia.org/wiki/División_Aficionada_del_Fútbol_Colombiano
+- **COL:** faltam o ano de início das ligas de Cundinamarca, Antioquia e Valle, e não foram verificadas Caldas, Santander,
+  Magdalena e Bolívar antes de 1948. Fonte: https://rsssf.org/tablesc/col1214.html
+- **COL:** a Temporada Nacional de 1947 saiu (organizada por particulares, não oficial). Fonte:
+  https://es.wikipedia.org/wiki/Historia_de_Millonarios_Fútbol_Club
+- **VEN:** a Copa Pre-Libertadores (1998-2002, com o México) entrou como CONMEBOL internacional. Não repita na etapa
+  CONCACAF; uma fonte dá o fim em 2003. Fonte: https://en.wikipedia.org/wiki/Pre-Libertadores_tournament
+- **VEN:** o Torneo de Reservas teve só a edição de 2019; "extinto" está a confirmar na FVF. Fonte:
+  https://es.wikipedia.org/wiki/Torneo_de_Reservas_de_Venezuela
+- **VEN:** a Venezuela fica pequena porque a pirâmide tem 3 níveis nacionais e nenhum estadual dá vaga num nacional. Fonte:
+  https://en.wikipedia.org/wiki/Liga_FUTVE_3
+- **ARG:** 74 das 138 ligas sem ano ganharam o ano de fundação. A maior parte vem do diretório futbolinterior.com.ar, e o
+  domínio de cada uma está na observação. Ficaram de fora as datas de cadastro de empresas (indicadores.ar), que costumam ser
+  a do registro jurídico. Outras 64 continuam sem ano, porque a cota de buscas acabou.
+- **ARG:** a Liga Cuenca Carbonífera foi fundada em 1997, mas só se filiou ao Consejo Federal em 2025/26. A de Iguazú usa
+  1984, ano da refundação (começou em 1973). A de Río Cuarto usa 1917, da federação que deu origem a ela (a Liga Regional
+  é de 1965).
+- **BOL:** a Copa Bolivia de 2023 tem numeração divergente: a es.wiki a conta como 2ª edição; a RSSSF trata a Copa de la
+  División Profesional como outra copa. Fonte: https://rsssf.org/tablesb/bolcuphist.html
 
 ### Da conferência
 

@@ -30,7 +30,7 @@ REPETIDAS = {"BRA": {
     ("regional", "Torneio Quadrangular de Belo Horizonte"): ("MG", "Copa Minas", "a RSSSF lista as mesmas edições como Torneio Quadrangular de Belo Horizonte (1948-1967)"),
 }}
 
-# (UF ou "" para nacional/regional, filho, pai, o que representa, já está no site dentro do pai)
+# (UF ou "" para nacional/regional, filho, pai, o que representa, já está no pacote do pai[, UF do pai se for outra])
 PARTES = {"BRA": [
     ("", "Taça Brasil", "Campeonato Brasileiro Série A",
      "É o Campeonato Brasileiro de 1959 a 1968: a CBF unificou os títulos em 2010. No site, já são edições da Série A.", True),
@@ -158,6 +158,12 @@ PARTES = {"BRA": [
     ("", "Torneo Nacional Mixto (Certamen Nacional Mixto)", "División Profesional del Fútbol Boliviano",
      "Edição de 1957 paralela ao Integrado (clubes da AFO e da AFC): a lista de campeões conta dois campeões em 1957. Falta "
      "confirmar o reconhecimento da FBF. No pacote bol-1, já é a edição de 1957/58.", True),
+],
+    "PER": [
+    ("LMA", "Liga Peruana de Football", "Liga 1",
+     "É a Primera División peruana de 1912 a 1921 (só Lima e Callao): a contagem corrente da FPF e da ADFP (que se diz "
+     "fundada em 1912 como Liga Peruana de Football) conta esses títulos, sem ato formal de unificação. No pacote per-1, já "
+     "são edições.", True, ""),
 ],
     "CONMEBOL": [
     ("", "Copa Campeonato del Río de la Plata", "Copa Aldao",

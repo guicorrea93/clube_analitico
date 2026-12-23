@@ -72,12 +72,14 @@ def main() -> None:
             vistos[k] = vistos[k_solto] = True
             todas.append(x)
     existe = slugs_do_projeto()
+    a_mao = set()   # id() das linhas com slug dado à mão
     filhos = {(pais, uf, f) for pais, ps in PARTES.items() for uf, f, *_ in ps}
     for x in todas:
         uf = x["uf"] if x["escopo"] in COM_UF else ""
         mao = SLUGS.get(x["pais"], {})
         if (uf, x["nome"]) in mao:
             slug = mao[(uf, x["nome"])]
+            a_mao.add(id(x))
         elif x["pais"] == "BRA":   # regra da etapa 0: a 1ª e a 2ª divisão de cada estado, mesmo sem pacote ainda
             slug = f"bra-{uf.lower()}-{x['divisao']}" if (x["escopo"] == "estadual" and x["divisao"] in ("1", "2")
                                                          and x["tipo"] == "liga" and uf) else ""
@@ -86,6 +88,17 @@ def main() -> None:
                                                              x["divisao"].isdigit() and (x["pais"], uf, x["nome"]) not in filhos) else ""
             slug = slug if slug in existe else ""
         x["slug"] = slug
+    # países novos: se várias linhas pedem o mesmo slug, fica a dada à mão, depois a ativa, depois a mais antiga
+    # (e não a primeira lida: o Campeonato Nacional de 1918 não pode tirar o col-1 da Primera A)
+    grupos = defaultdict(list)
+    for x in todas:
+        if x["pais"] != "BRA" and x["slug"]:
+            grupos[x["slug"]].append(x)
+    for xs in grupos.values():
+        fica = min(xs, key=lambda x: (id(x) not in a_mao, x["fim"] != "atual", int(x["inicio"]) if x["inicio"].isdigit() else 9999))
+        for x in xs:
+            if x is not fica:
+                x["slug"] = ""
     # uma linha de divisão 1/2 por UF fica com o slug; as paralelas (dissidências) não
     usados = set()
     for x in todas:
@@ -117,8 +130,8 @@ def main() -> None:
         ids[x["id"]].append(x["nome"])
     assert len(ids) == len(todas), "id repetido: " + str({k: v for k, v in ids.items() if len(v) > 1})
     for pais, ps in PARTES.items():
-        for uf, filho, pai, rel, coberto in ps:
-            f, p = achar(pais, uf, filho), achar(pais, uf, pai)
+        for uf, filho, pai, rel, coberto, *uf_pai in ps:   # 6º campo opcional: a uf do pai, se for outra ("" = nacional)
+            f, p = achar(pais, uf, filho), achar(pais, uf_pai[0] if uf_pai else uf, pai)
             f["parte_de"], f["relacao"] = p["id"], rel
             f["slug"] = p["slug"] if coberto else ""
     # pai padrão do turno: a 1ª divisão da subdivisão (ou a nacional), de preferência a do slug <pais>-<uf>-1 ou <pais>-1;
