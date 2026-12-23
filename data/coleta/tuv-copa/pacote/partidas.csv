@@ -1,0 +1,87 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+1988-0001,1988,Final,,,,,Nauti,Manu Laeva,2,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:41,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+1990-0001,1990,Final,,,,,Nauti,Manu Laeva,3,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:43,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+1998-0001,1998,Final,,,,,Tofaga,Nauti,2,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:45,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+1999-0001,1999,Final,,,,,Nauti,Niutao,2,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:46,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2000-0001,2000,Final,,,,,Lakena United,Niutao,4,0,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:47,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2001-0001,2001,Final,,,,,Lakena United,Ha'apai United,7,0,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:48,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2002-0001,2002,Final,,,2002-10-01,,Lakena United,Ha'apai United,2,0,,,,,Funafuti,,RSSSF,rsssf:tuvalucup02:18,,
+2003-0001,2003,Final,,,,,Nauti,Manu Laeva,3,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:50,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2004-0001,2004,Final,,,,,Lakena United,Nauti,3,0,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:51,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2005-0001,2005,Final,,,,,Tamanuku,Lakena United,1,0,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:52,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2006-0001,2006,Final,,,,,Tofaga,Manu Laeva,1,0,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:53,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2007-0001,2007,Final,,,,,Lakena United,Nauti,3,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:54,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2008-0001,2008,Final,,,,,Nauti,Tofaga,3,2,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:55,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2009-0001,2009,Final,,,,,Nauti,Tofaga,3,1,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:56,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2010-0001,2010,Final,,,,,Tofaga,Lakena United,2,0,,,,,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:57,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2011-0001,2011,Final,,,,,Manu Laeva,Tamanuku,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:58,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2012-0001,2012,Fase de grupos,1,,2012-09-01,,Manu Laeva,Vaoloa,7,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:281,,
+2012-0002,2012,Fase de grupos,1,,2012-09-01,,Tofaga,Niutao,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:282,,
+2012-0003,2012,Fase de grupos,1,,2012-09-08,,Tofaga,Vaoloa,11,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:284,,
+2012-0004,2012,Fase de grupos,1,,2012-09-08,,Manu Laeva,Niutao,4,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:285,,
+2012-0005,2012,Fase de grupos,1,,2012-09-15,,Niutao,Vaoloa,3,0,,,awd,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:287,,W.O.: o Vaoloa não compareceu; placar dado 3-0
+2012-0006,2012,Fase de grupos,1,,2012-09-15,,Tofaga,Manu Laeva,2,4,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:288,,
+2012-0007,2012,Fase de grupos,2,,2012-09-01,,Nauti,Tamanuku,3,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:292,,
+2012-0008,2012,Fase de grupos,2,,2012-09-01,,Ha'apai United,Lakena United,2,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:293,,
+2012-0009,2012,Fase de grupos,2,,2012-09-08,,Tamanuku,Ha'apai United,7,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:295,,
+2012-0010,2012,Fase de grupos,2,,2012-09-08,,Nauti,Lakena United,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:296,,
+2012-0011,2012,Fase de grupos,2,,2012-09-15,,Ha'apai United,Nauti,0,3,,,awd,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:298,,W.O.: o Ha'apai United não compareceu; placar dado 0-3
+2012-0012,2012,Fase de grupos,2,,2012-09-15,,Tamanuku,Lakena United,2,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:299,,
+2012-0013,2012,Semifinal,,,2012-09-22,,Lakena United,Tofaga,0,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:302,,
+2012-0014,2012,Semifinal,,,2012-09-22,,Manu Laeva,Nauti,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:303,,
+2012-0015,2012,Final,,,2012-09-29,,Tofaga,Nauti,4,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2012:309,,
+2013-0001,2013,Fase de grupos,1,,2013-09-07,,Nauti,Tofaga,2,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:182,,
+2013-0002,2013,Fase de grupos,1,,2013-09-14,,Vaoloa,Nauti,1,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:184,,
+2013-0003,2013,Fase de grupos,1,,2013-09-21,,Vaoloa,Tofaga,1,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:186,,
+2013-0004,2013,Fase de grupos,2,,2013-09-06,,Manu Laeva,Tamanuku,4,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:197,,
+2013-0005,2013,Fase de grupos,2,,2013-09-13,,Lakena United,Manu Laeva,0,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:199,,
+2013-0006,2013,Fase de grupos,2,,2013-09-21,,Lakena United,Tamanuku,5,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:201,,
+2013-0007,2013,Semifinal,,,2013-09-28,,Nauti,Lakena United,4,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:210,,
+2013-0008,2013,Semifinal,,,2013-09-28,,Manu Laeva,Tofaga,2,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:211,,
+2013-0009,2013,Final,,,2013-10-01,,Nauti,Tofaga,1,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2013:214,,
+2015-0001,2015,Final,,,,,Tofaga,Manu Laeva,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF (lista de copas),rsssf:tuvalucuphist:62,,"final pela lista de copas da RSSSF, que põe o vencedor à esquerda (mando desconhecido)"
+2018-0001,2018,Fase de grupos,A,1,2018-09-01,,Nauti,Niutao,2,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2018:21,,
+2018-0002,2018,Fase de grupos,A,1,2018-09-01,,Lakena United,Manu Laeva,2,6,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2018:22,,
+2018-0003,2018,Fase de grupos,B,1,2018-09-01,,Vaoloa,Ha'apai United,2,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2018:23,,
+2018-0004,2018,Fase de grupos,B,1,2018-09-01,,Tamanuku,Tofaga,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2018:24,,
+2020-0001,2020,Fase de grupos,A,1,,,Lakena United,Ha'apai United,2,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:212,"Tekita 17, Reme 71; Kelesoma 19, 33",
+2020-0002,2020,Fase de grupos,A,1,,,Nauti,Tamanuku,3,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:214,"Nathan 15, 41, Paolo 50; Binesh 32",
+2020-0003,2020,Fase de grupos,A,2,,,Lakena United,Tamanuku,3,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:218,"Kee 14, Reme 27, 45",
+2020-0004,2020,Fase de grupos,A,2,,,Nauti,Ha'apai United,3,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:220,"Andrew 15, Nathan 18, 40; Mulu 46, Nelesone 59",
+2020-0005,2020,Fase de grupos,A,3,,,Lakena United,Nauti,0,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:224,"Paulo 9, Tafaiva 67",
+2020-0006,2020,Fase de grupos,A,3,,,Tamanuku,Ha'apai United,1,4,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:226,"Malo 33; Kelesoma 48, 54, Loto 63, Nelesone 72",
+2020-0007,2020,Fase de grupos,B,1,,,Manu Laeva,Vaoloa,3,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:239,"Tupou 25, Hawaii 28, Starcel 49; Toua 9",
+2020-0008,2020,Fase de grupos,B,1,,,Tofaga,Niutao,4,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:241,"James 4, 16, 33, Eric 50",
+2020-0009,2020,Fase de grupos,B,2,,,Manu Laeva,Tofaga,2,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:245,"Starcel 32, Peteliu 63; Martin 39, Sitake 53, Alopua 79pen",
+2020-0010,2020,Fase de grupos,B,2,,,Vaoloa,Niutao,1,4,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:247,"Toua 46; Tefau 32, 64, Fuivai 48, Roger 67",
+2020-0011,2020,Fase de grupos,B,3,,,Manu Laeva,Niutao,2,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:251,"Hawaii 19, Okilani 26",
+2020-0012,2020,Fase de grupos,B,3,,,Vaoloa,Tofaga,0,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:253,"Martin 2, Eric 22",
+2020-0013,2020,Semifinal,,,2020-10-03,,Nauti,Manu Laeva,2,4,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:264,"Nathan 13, Nokisi 78pen; Starcel 16, Suega 37, Hawaii 73, 76",
+2020-0014,2020,Semifinal,,,2020-10-03,,Tofaga,Ha'apai United,4,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:266,"Alopua 37, 86, 109, James 77; Kelesoma 47, 62, Nelesone 88",depois da prorrogação
+2020-0015,2020,Final,,,2020-10-10,,Tofaga,Manu Laeva,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:270,,vitória do Tofaga sem placar conhecido (a RSSSF diz só quem venceu)
+2021-0001,2021,Fase de grupos,A,1,2021-09-04,,Tofaga,Manu Laeva,1,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:175,,
+2021-0002,2021,Fase de grupos,A,1,2021-09-04,,Ha'apai United,Tamanuku,3,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:176,,
+2021-0003,2021,Fase de grupos,A,2,2021-09-11,,Tamanuku,Manu Laeva,0,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:179,,
+2021-0004,2021,Fase de grupos,A,2,2021-09-11,,Tofaga,Ha'apai United,2,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:180,,
+2021-0005,2021,Fase de grupos,A,3,2021-09-18,,Tofaga,Tamanuku,5,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:183,,
+2021-0006,2021,Fase de grupos,A,3,2021-09-18,,Manu Laeva,Ha'apai United,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:184,,
+2021-0007,2021,Fase de grupos,B,1,2021-09-04,,Vaoloa,Lakena United,0,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:196,,
+2021-0008,2021,Fase de grupos,B,2,2021-09-11,,Nauti,Vaoloa,5,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:200,,
+2021-0009,2021,Semifinal,,,2021-09-25,,Manu Laeva,Lakena United,2,4,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:214,,
+2021-0010,2021,Semifinal,,,2021-09-25,,Nauti,Tofaga,3,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:215,,
+2021-0011,2021,Final,,,2021-10-01,,Nauti,Lakena United,2,2,3,4,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:218,,pênaltis 3-4
+2022-0001,2022,Semifinal,,,2022-09-24,,Manu Laeva,Ha'apai United,3,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:160,,
+2022-0002,2022,Semifinal,,,2022-09-24,,Tofaga,Nauti,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:161,,
+2022-0003,2022,Final,,,2022-10-01,,Manu Laeva,Tofaga,2,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:164,,"a RSSSF diz que o placar também foi noticiado como 1-0 (""also reported 1-0"")"
+2023-0001,2023,Fase de grupos,A,1,2023-09-02,,Manu Laeva,Nauti,6,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:156,,
+2023-0002,2023,Fase de grupos,A,1,2023-09-02,,Vaoloa,Lakena United,3,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:157,,
+2023-0003,2023,Fase de grupos,A,2,2023-09-09,,Manu Laeva,Vaoloa,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:160,,
+2023-0004,2023,Fase de grupos,A,2,2023-09-09,,Lakena United,Nauti,0,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:161,,
+2023-0005,2023,Fase de grupos,A,3,2023-09-16,,Nauti,Vaoloa,0,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:164,,
+2023-0006,2023,Fase de grupos,A,3,2023-09-16,,Lakena United,Manu Laeva,3,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:165,,
+2023-0007,2023,Fase de grupos,B,1,2023-09-02,,Tofaga,Ha'apai United,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:177,,
+2023-0008,2023,Fase de grupos,B,2,2023-09-09,,Tamanuku,Ha'apai United,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:181,,
+2023-0009,2023,Fase de grupos,B,3,2023-09-16,,Tofaga,Tamanuku,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:185,,
+2023-0010,2023,Semifinal,,,2023-09-23,,Vaoloa,Ha'apai United,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:195,,
+2023-0011,2023,Semifinal,,,2023-09-23,,Tofaga,Nauti,1,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:196,,
+2023-0012,2023,Final,,,2023-09-30,,Ha'apai United,Tofaga,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:199,,vitória do Ha'apai United sem placar conhecido (a RSSSF diz só quem venceu)

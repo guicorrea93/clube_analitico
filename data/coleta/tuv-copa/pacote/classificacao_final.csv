@@ -1,0 +1,46 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+2012,1,Tofaga,5,4,0,1,21,6,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2012,2,Nauti,5,3,0,2,9,8,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2012,3,Manu Laeva,4,3,0,1,16,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2012,4,Lakena United,4,2,1,1,7,7,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2012,5,Tamanuku,3,1,0,2,10,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2012,6,Niutao,3,1,0,2,7,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2012,7,Ha'apai United,3,0,1,2,4,12,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2012,8,Vaoloa,3,0,0,3,3,21,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2013,1,Tofaga,4,3,0,1,9,6,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2013,2,Nauti,4,2,1,1,8,5,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2013,3,Manu Laeva,3,2,0,1,7,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2013,4,Lakena United,3,1,0,2,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2013,5,Vaoloa,2,0,1,1,2,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2013,6,Tamanuku,2,0,0,2,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2016,1,Manu Laeva,,,,,,,,,campeao,lista de copas da RSSSF,
+2017,1,Nauti,,,,,,,,,campeao,lista de copas da RSSSF,
+2018,1,Manu Laeva,,,,,,,,,campeao,lista de copas da RSSSF,
+2019,1,Lakena United,,,,,,,,,campeao,lista de copas da RSSSF,
+2020,1,Tofaga,5,5,0,0,13,5,15,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2020,2,Manu Laeva,5,3,0,2,11,6,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2020,3,Nauti,4,3,0,1,10,7,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2020,4,Ha'apai United,4,1,1,2,11,10,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2020,5,Lakena United,3,1,1,1,5,4,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2020,6,Niutao,3,1,0,2,4,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2020,7,Vaoloa,3,0,0,3,2,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2020,8,Tamanuku,3,0,0,3,2,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2021,1,Lakena United,3,2,1,0,8,4,7,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2021,2,Nauti,3,2,1,0,10,6,7,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2021,3,Manu Laeva,4,2,1,1,8,6,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2021,4,Tofaga,4,1,2,1,10,6,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2021,5,Ha'apai United,3,0,2,1,6,7,2,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2021,6,Tamanuku,3,0,1,2,3,11,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2021,7,Vaoloa,2,0,0,2,2,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2022,1,Manu Laeva,2,2,0,0,5,1,6,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2022,2,Tofaga,2,1,0,1,2,3,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2022,3,Nauti,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2022,4,Ha'apai United,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,1,Ha'apai United,4,3,0,1,5,4,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2023,2,Tofaga,4,3,0,1,5,2,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2023,3,Vaoloa,4,2,1,1,6,4,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,4,Nauti,4,1,1,2,4,7,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2023,5,Manu Laeva,3,1,0,2,8,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,6,Lakena United,3,1,0,2,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,7,Tamanuku,2,0,0,2,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2024,1,Manu Laeva,,,,,,,,,campeao,lista de copas da RSSSF,

@@ -8,8 +8,9 @@ Decisões (escopo aprovado pelo Guilherme em 23/12/2026, com a recomendação da
   anos 2010 são o mesmo time reserva): "AS Tefana B" (o nome que a tah-copa já usa), "AS Taiarapu B", "AS Pirae B",
   "AS Vénus B", "Central Sport B", "AS Dragon B", "AS Excelsior B", "AS Manu-Ura B", "AS Mataiea B", "AS Olympic Mahina B",
   "AS Tamarii Punaruu B";
-- no calendário da FTF de 2018/19 e 2019/20, "AS TEFANA" é o time B (a RSSSF escreve "AS Tefana B"; o AS Tefana jogava a
-  1ª divisão);
+- no calendário da FTF de 2016/17, 2018/19 e 2019/20, "AS TEFANA" é o time B (a RSSSF escreve "AS Tefana B"; o AS Tefana
+  jogava a 1ª divisão); em 2016/17 também "TAIARAPU FC" = AS Taiarapu B; em 2015/16 "AS PUEU" = AS Taravao AC (os mesmos
+  números da RSSSF, 12-7-5, 83-35 e a punição de 2; manda os jogos no estádio de Pueu, como o "AS TAC" de 2018/19);
 - "A.S.P.T." (1969-1971) = AS PTT: a própria RSSSF diz "A.S.P.T. aka A.S. Postes" (tahiti69, tahiti70, tahiti71), e a
   tah-copa já liga "Postes" ao AS PTT; o "Postes" de 1965 também. Achado para a tah-copa (não mexido): lá o "ASPT" de
   1969/70 ficou como clube à parte;
@@ -43,7 +44,10 @@ CLUBES = {**clubes_copa.CLUBES, **EXTRA}
 
 # (regex sobre chave(nome) sem "as " e sem parênteses, nome, ano inicial, ano final); antes das regras da tah-copa
 REGRAS: list[tuple[str, str, int, int]] = [
+    (r"^tefana$", "AS Tefana B", 2016, 2016),   # FTF 2016/17: o time B (o AS Tefana jogava a 1ª divisão)
     (r"^tefana$", "AS Tefana B", 2018, 2019),   # FTF 2018/19 e 2019/20: o time B (a RSSSF escreve "AS Tefana B")
+    (r"^taiarapu fc$", "AS Taiarapu B", 2016, 2016),   # FTF 2016/17: o time B (o AS Taiarapu jogava a 1ª divisão)
+    (r"^pueu$", "AS Taravao AC", 2015, 2015),   # FTF 2015/16: o Taravao AC, que manda no estádio de Pueu (RSSSF)
     (r"^tefana (b|2)$", "AS Tefana B", 1900, 2100),
     (r"^(taiarapu|tfc)( fc)? (b|2)$|^taiarapu (b|2)$", "AS Taiarapu B", 1900, 2100),
     (r"^pirae (b|2)$", "AS Pirae B", 1900, 2100),

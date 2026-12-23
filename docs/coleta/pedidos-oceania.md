@@ -1271,3 +1271,43 @@ Por ordem do Guilherme (análise em `coleta/comum-oceania/pontas-soltas-2026-12-
   20670 jogos -> OK`.
 - **Pedido ao agente 1:** recarregar a nzl-copa e a nzl-2 (e a nzl-1, para os nomes de fonte). O `testar_carga.py` da
   Oceania agora avisa jogo com mandante igual ao visitante.
+
+## Correção — tah-2 com os jogos de 2015/16 e 2016/17 — 23/12/2026
+
+Por ordem do Guilherme (item 13 de `coleta/comum-oceania/pontas-soltas-2026-12-23.md`): as duas temporadas tinham só a
+tabela da RSSSF; agora têm os jogos do calendário da FTF (https://tps.ftf.pf/2015-2016/L2_P1_2015, 108 jogos;
+https://tps.ftf.pf/2016-2017/L2_P1_2016, 84 jogos, 4 W.O. com 3-0), conferidos com a tabela da RSSSF (zero diferença em
+jogos, vitórias, empates, derrotas e gols; a tabela que vale continua a da RSSSF, porque a FTF não tem os pontos de bônus de
+2015/16). Regras de clube novas: "AS PUEU" (2015/16) = AS Taravao AC; "TEFANA" e "TAIARAPU FC" (2016/17) = AS Tefana B e AS
+Taiarapu B (os principais jogavam a 1ª divisão). Nenhum clube novo. Teste de carga: `tah-2: 31 edições, 1995 jogos -> OK`.
+**Pedido ao agente 1:** recarregar a tah-2.
+
+## Recado de fim de coleta — tuv-copa — 23/12/2026
+
+1. **O que foi feito:** `tuv-copa` = Independence Cup de Tuvalu (a fase 2 que tinha ficado para trás), só a Divisão A: 28
+   edições (1988, 1990, 1998-2013, 2015-2024), 86 jogos (84 com placar), 333 gols, os 8 clubes da tuv-1. Só a final em
+   1988, 1990, 1998-2011 e 2015 (a de 2002 com data, pela tuvalucup02); grupos e mata-mata em 2012, 2013, 2020, 2021 e
+   2023; 2018 só a 1ª rodada dos grupos; 2022 só semifinais e final; 2016, 2017, 2019 e 2024 só o campeão. Fontes: RSSSF
+   tuvalucuphist, tuvalucup02 e as páginas da tuv-1.
+2. **Commit:** "Coleta Oceania: tah-2 2015/16-2016/17 e Independence Cup de Tuvalu (tuv-copa)" (junto com a correção da
+   tah-2).
+3. **Teste de carga:** `tuv-copa: 28 edições, 86 jogos, 8 clubes novos -> OK` (carregada depois da tuv-1: 0 clubes novos).
+4. **Pedidos ao banco e ao painel:** carregar a `tuv-copa` depois da `tuv-1` (tipo "copa", país TUV, menu "Tuvalu ·
+   Copa"); nenhum país novo.
+5. **Decisões:** as do escopo de 23/12 (ilha = clube em todos os anos, com a contagem da lista na observação; "Vaitupu"
+   de 2015 = Tofaga, com dúvida; 2018 só Funafuti "A", campeão Manu Laeva; 2023 só "Taulaga"; "bt" sem placar; fora o 3º
+   lugar de 2012, o "n/p" de 2021 e os grupos de 2022; datas só da página; final de 2022 2-0, "1-0" na observação; fora
+   B-Teams, Outer Islands, Overall e Tutokotasi). Novas: as finais tiradas da lista com o vencedor como mandante, sem data
+   ("mando desconhecido"); 2018 com os grupos A e B da tabela da RSSSF ("Pool A?") e só o campeão na classificação;
+   classificação calculada (fase alcançada, pontos) nas edições com mais de uma fase, nenhuma nas só com a final (como na
+   sam-copa e na tga-copa); artilheiros de 2020 pela linha "Topscorers"; estádio Funafuti Sports Ground de 2011 em diante.
+   Kiribati: sem copa nacional de clubes (a "National Day Tournament" de 2025, na RSSSF kiri2025, é só de Tarawa, edição
+   única).
+6. **O que não deu para coletar:** os jogos antes da final em 1988-2011 e 2015; as datas das finais da lista; 2016, 2017,
+   2019 e 2024 (só o campeão); as rodadas 2 e 3, as semifinais e a final de 2018; os grupos de 2022 e o 3º lugar de 2012
+   (sem placar); o placar das finais de 2020 e 2023; autores fora de 2020, cartões e público.
+7. **Onde a revisão deve olhar primeiro:** 2015 ("Vaitupu" contado como Tofaga); 2018 (campeão pela lista e grupos com
+   "?"); o mando das finais tiradas da lista; o artilheiro de 2020 (5 x 6 gols do Kelesoma); 2021 (a lista escreve a final
+   ao contrário; vale a página).
+8. **Próxima competição:** as pontas soltas restantes (nzl-1 2026, fij-1 1991/1996, ncl-copa 1988, notas da ncl-2 e da
+   asa-1); a fase 4 está parada.

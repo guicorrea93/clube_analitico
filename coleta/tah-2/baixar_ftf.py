@@ -1,4 +1,4 @@
-"""Baixa do site da FTF (tps.ftf.pf, aberto sem login) o calendário da 2ª divisão de Tahiti ("Ligue 2"), de 2017/18 a
+"""Baixa do site da FTF (tps.ftf.pf, aberto sem login) o calendário da 2ª divisão de Tahiti ("Ligue 2"), de 2015/16 a
 2025/26, e as páginas do play-in, do play-down e das barragens com a 1ª divisão, para
 data/coleta/tah-2/ftf/<temporada>_<competição>.html (ftf.py lê). As páginas foram baixadas na pesquisa de 22/12/2026 e
 copiadas para lá; o download não repete o que já existe.
@@ -19,7 +19,8 @@ from baixar import pegar  # noqa: E402
 
 DEST = AQUI.parent.parent / "data" / "coleta" / "tah-2" / "ftf"
 BASE = "https://tps.ftf.pf/"
-PAGINAS = [*[(f"{a}-{a + 1}", "ligue_2") for a in range(2017, 2026)],
+PAGINAS = [("2015-2016", "L2_P1_2015"), ("2016-2017", "L2_P1_2016"),   # acrescentadas em 23/12/2026
+           *[(f"{a}-{a + 1}", "ligue_2") for a in range(2017, 2026)],
            ("2018-2019", "barrages_ligue_1ligue_2"), ("2020-2021", "ligue_2_play_in"), ("2020-2021", "ligue_2_play_down"),
            ("2020-2021", "barrages_ligue_1ligue_2"), ("2023-2024", "match_barrage_l1_vini_ligue_2"),
            ("2024-2025", "match_de_barrages")]

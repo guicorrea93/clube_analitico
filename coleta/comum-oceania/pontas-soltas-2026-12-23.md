@@ -2,7 +2,9 @@
 
 Feita por 3 subagentes, só análise (nada mudado). Fase 4 parada por ordem do Guilherme (23/12), sem as 3ªs divisões
 por enquanto. Nada aqui foi corrigido: cada item espera a ordem do Guilherme. **Feitos em 23/12 (ordem do Guilherme): itens 1, 2, 3,
-5, 6 e 7** (correção de identidades da Nova Zelândia; ver o item 36 do COMECE-AQUI).
+5, 6 e 7** (correção de identidades da Nova Zelândia; ver o item 36 do COMECE-AQUI). **Item 13 (tah-2) feito em 23/12** (item 37 do
+COMECE-AQUI). **Item 14 (tuv-copa) feito em 23/12** (item 38); item 16: Kiribati registrado como
+sem copa, com a nota da National Day Tournament de 2025.
 
 ## Nova Zelândia
 

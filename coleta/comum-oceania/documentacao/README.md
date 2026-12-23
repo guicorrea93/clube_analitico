@@ -17,7 +17,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 1f28933d | 0 | [sam-1](sam-1.md) |
 | Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | 5bcde1eb | 0 | [asa-1](asa-1.md) |
 | Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | e955be10 | 0 | [tga-1](tga-1.md) |
-| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 88c708c3 | 0 | [nzl-copa](nzl-copa.md) |
+| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 7371f691 | 0 | [nzl-copa](nzl-copa.md) |
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | fd6bf7f1 | 0 | [sol-copa](sol-copa.md) |
 | Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 8212d77b | 0 | [fij-copa](fij-copa.md) |
 | Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | 426942c3 | 0 | [ncl-copa](ncl-copa.md) |
@@ -28,14 +28,15 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 5dd5645e | 0 | [tga-copa](tga-copa.md) |
 | Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | 47bf8c84 | 0 | [tuv-1](tuv-1.md) |
 | Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | 823027d5 | 0 | [kir-1](kir-1.md) |
-| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 244 | 20 / 37 | não | 4acc7d5d | 0 | [nzl-2](nzl-2.md) |
+| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 244 | 20 / 37 | não | 7371f691 | 0 | [nzl-2](nzl-2.md) |
 | 2ª Divisão Fijiana | 26 (1985–2026) | 3 | 526 | 17 | 0 | 18 | 12 / 1 | não | 0c2fd677 | 0 | [fij-2](fij-2.md) |
 | Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 2 | 1288 | 0 | 0 | 108 | 5 / 3 | não | 0c2fd677 | 0 | [ncl-2](ncl-2.md) |
-| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1803 | 169 | 0 | 48 | 17 / 0 | não | 0c2fd677 | 0 | [tah-2](tah-2.md) |
+| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1995 | 169 | 0 | 48 | 19 / 0 | não | 0c2fd677 | 0 | [tah-2](tah-2.md) |
 | Liga de Port Vila | 17 (2009/10–2025/26) | 1 | 1011 | 107 | 0 | 20 | 15 / 0 | não | 0c2fd677 | 0 | [van-2](van-2.md) |
 | Segunda Divisão Samoana | 13 (1984–2023) | 10 | 288 | 0 | 0 | 49 | 3 / 0 | não | 0c2fd677 | 0 | [sam-2](sam-2.md) |
 | Segunda Divisão Samoano-Americana | 4 (2012–2015) | 0 | 102 | 0 | 0 | 13 | 4 / 0 | não | 0c2fd677 | 0 | [asa-2](asa-2.md) |
 | Segunda Divisão Tonganesa | 6 (2009–2023) | 0 | 61 | 6 | 0 | 35 | 1 / 0 | não | 0c2fd677 | 0 | [tga-2](tga-2.md) |
+| Independence Cup de Tuvalu | 28 (1988–2024) | 4 | 86 | 0 | 0 | 8 | 4 / 0 | não | — | 0 | [tuv-copa](tuv-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -150,6 +151,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **tga-2:** 2º nível de Tongatapu nos anos com acesso documentado: 2009, 2010/11, 2013/14 (sem campeão, D-31, só as tabelas parciais de 26/10), 2019, 2021 e 2023 (só a final, pela federação).
 - **tga-2:** Identidades a confirmar: "Warlords" (2013/14) = Ngele'ia; "Houmakelikao Steelers" e "Houmakelikao Zion" (2019) separados do Houmakelikao; os "B" de 2010/11 (Kolofo'ou, Manuka, Longoteme, Ha'amoko), postos porque o 1º time jogava a Premier.
 - **tga-2:** A tabela de 2019 só traz o saldo e não fecha.
+- **tuv-copa:** A Independence Cup (só a Divisão A) pela lista de copas da RSSSF: 28 edições. Quase só finais: 1988-2011 e 2015 só com a final da lista, sem data e com mando desconhecido (salvo 2002); 2016, 2017, 2019 e 2024 só com o campeão.
+- **tuv-copa:** 2018 só com a 1ª rodada do lado 'A' de Funafuti (campeão Manu Laeva pela lista); grupos de 2022 e 3º lugar de 2012 sem placar; finais de 2020 e 2023 só com o vencedor ('bt').
+- **tuv-copa:** Ilha = clube em todos os anos (a lista separa 'Vaitupu', 'Nanumea' e 'Nukulaelae'); o 'Vaitupu' de 2015 contado como Tofaga, com dúvida (NBT Cup de 2015 do 'All White (Vaitupu)').
+- **tuv-copa:** Artilheiros de 2020 pela linha 'Topscorers' (5 gols), que não bate com os autores dos jogos (Kelesoma 6).
 
 ## Próximas competições
 

@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-1", "kir-1", "nzl-2", "fij-2", "ncl-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa", "tga-copa": "tga", "tuv-1": "tuv", "kir-1": "kir", "nzl-2": "nzl2", "fij-2": "fij", "ncl-2": "ncl2", "tah-2": "tah2", "van-2": "van2", "sam-2": "sam", "asa-2": "asa", "tga-2": "tga"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1", "nzl-copa", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-1", "kir-1", "nzl-2", "fij-2", "ncl-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2", "tuv-copa"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga", "nzl-copa": "copa", "sol-copa": "sol", "fij-copa": "fij", "ncl-copa": "copa", "tah-copa": "copa", "cok-copa": "cok", "sam-copa": "sam", "asa-copa": "asa", "tga-copa": "tga", "tuv-1": "tuv", "kir-1": "kir", "nzl-2": "nzl2", "fij-2": "fij", "ncl-2": "ncl2", "tah-2": "tah2", "van-2": "van2", "sam-2": "sam", "asa-2": "asa", "tga-2": "tga", "tuv-copa": "tuv"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -269,6 +269,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "2º nível de Tongatapu nos anos com acesso documentado: 2009, 2010/11, 2013/14 (sem campeão, D-31, só as tabelas parciais de 26/10), 2019, 2021 e 2023 (só a final, pela federação).",
         "Identidades a confirmar: \"Warlords\" (2013/14) = Ngele'ia; \"Houmakelikao Steelers\" e \"Houmakelikao Zion\" (2019) separados do Houmakelikao; os \"B\" de 2010/11 (Kolofo'ou, Manuka, Longoteme, Ha'amoko), postos porque o 1º time jogava a Premier.",
         "A tabela de 2019 só traz o saldo e não fecha.",
+    ],
+    "tuv-copa": [
+        "A Independence Cup (só a Divisão A) pela lista de copas da RSSSF: 28 edições. Quase só finais: 1988-2011 e 2015 só com a final da lista, sem data e com mando desconhecido (salvo 2002); 2016, 2017, 2019 e 2024 só com o campeão.",
+        "2018 só com a 1ª rodada do lado 'A' de Funafuti (campeão Manu Laeva pela lista); grupos de 2022 e 3º lugar de 2012 sem placar; finais de 2020 e 2023 só com o vencedor ('bt').",
+        "Ilha = clube em todos os anos (a lista separa 'Vaitupu', 'Nanumea' e 'Nukulaelae'); o 'Vaitupu' de 2015 contado como Tofaga, com dúvida (NBT Cup de 2015 do 'All White (Vaitupu)').",
+        "Artilheiros de 2020 pela linha 'Topscorers' (5 gols), que não bate com os autores dos jogos (Kelesoma 6).",
     ],
 }
 

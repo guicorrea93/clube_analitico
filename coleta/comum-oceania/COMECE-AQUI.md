@@ -61,6 +61,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | ff23b43e | não |
 | `asa-copa` President's Cup (copa) | 4 (2010, 2012–2014) | 17 | 16 (os da asa-1) | d230cb0b | não |
 | `tga-copa` Copa de Tonga (copa) | 18 (1981–2024/25, com lacunas) | 55 | 32 (11 só da copa) | 5dd5645e | não |
+| `tuv-copa` Independence Cup de Tuvalu (copa) | 28 (1988, 1990, 1998–2013, 2015–2024) | 86 | 8 (os da tuv-1) | "Coleta Oceania: tah-2 2015/16-2016/17 e Independence Cup de Tuvalu (tuv-copa)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -106,6 +107,8 @@ Kiribati para o fim e passar às copas):
 | 9 | Samoa | Cup / FA Cup / National Cup / Samoa Cup (9 edições, 1997-2014) | `sam-copa` | pronta em 22/12 (ff23b43e) |
 | 10 | Samoa Americana | FFAS President's Cup (2010, 2012-2014) | `asa-copa` | pronta em 22/12 (d230cb0b) |
 | 11 | Tonga | Tonga Chronicle Cup / Coca-Cola Trophy / TFA Cup / Challenge Cup (18 edições) | `tga-copa` | pronta em 22/12 (5dd5645e) |
+| — | Tuvalu | Independence Cup (28 edições, 1988-2024) | `tuv-copa` | pronta em 23/12 (ficou para trás: a fase 2 fechou antes da tuv-1) |
+| — | Kiribati | não há copa nacional de clubes com fonte (a "National Day Tournament" de 2025, na RSSSF kiri2025, é de Tarawa, edição única) | — | pulada (23/12) |
 
 **Fase 2 concluída em 22/12.** O Guilherme escolheu fechar a fase 1 primeiro: Tuvalu (`tuv-1`, pronto em 22/12) e Kiribati
 (`kir-1`, pronto em 22/12): **fase 1 concluída**.
@@ -266,13 +269,20 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
 35. **Fase 4 parada (23/12, ordem do Guilherme), sem as 3ªs divisões por enquanto;** pesquisas em
    `coleta/comum-oceania/pesquisa-fase4-2026-12-23.md`. Pontas soltas reanalisadas em
    `coleta/comum-oceania/pontas-soltas-2026-12-23.md` (16 itens, com prioridade).
-36. **Correção de identidades da Nova Zelândia (23/12, ordem do Guilherme):** FC Nelson separado do Nelson Suburbs na
+36. **Correção de identidades da Nova Zelândia (23/12, ordem do Guilherme):** No GitHub (7371f691). FC Nelson separado do Nelson Suburbs na
    nzl-copa (eram 9 jogos do clube contra ele mesmo; ~29 jogos passam ao FC Nelson; o jogo de 2014 da Wikipédia corrigido
    em `explicacoes.CORRIGE`); Woolston Working Mens Club / Woolston WMC = Woolston (regra da nzl-1 até 2006; na nzl-2 o de
    1999 é o Woolston B); Christchurch City de 2000-2001 = o da nzl-1 (na nzl-2, o B), não o Christchurch City AFC;
    Queenstown = Queenstown Rovers; Red Sox de 1998-2004 = Red Sox Riverside; Tauranga City United de 2000 = Tauranga City.
    Mudam a nzl-copa e a nzl-2 (a nzl-1 não muda nos jogos); carga OK nas três. O `testar_carga.py` passa a avisar jogo com
    mandante igual ao visitante. Falta o agente 1 recarregar.
+37. **tah-2 com os jogos da FTF de 2015/16 e 2016/17 (23/12, ordem do Guilherme):** 108 + 84 jogos (L2_P1_2015 e
+   L2_P1_2016, em `data/coleta/tah-2/ftf/`), que fecham 100% com as tabelas da RSSSF (que continuam valendo: a FTF não tem
+   os bônus de 2015/16); 3 regras de clube em `clubes_tah2.py` ("AS PUEU" 2015 = AS Taravao AC; "TEFANA" e "TAIARAPU FC"
+   2016 = os times B). A tah-2 passa a 1.995 jogos; as duas edições deixam de ser "jogos incompletos"; carga OK.
+38. **Tuvalu, copa (`tuv-copa`), a fase 2 que ficou para trás: pronta em 23/12** (feita por subagente, conferida; escopo
+   aprovado; ver "Tuvalu: escopo da copa"); 28 edições, 86 jogos, os 8 clubes da tuv-1 (0 novos carregada depois dela);
+   carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. Kiribati: sem copa (fase 2 pulada).
 
 ### Decisões do Guilherme (23/11)
 
@@ -532,6 +542,19 @@ Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e núme
 - Fora: divisões B e C, as copas (Independence, NBT, Christmas, Knock-Out), os Tuvalu Games e os torneios na Nova Zelândia.
 - Código: tudo em `coleta/tuv-1/importar.py` (leitor comum `rsssf_oce`; "bt"/"lt"/"drw" convertidos antes da leitura; a
   tabela de 2026 à mão, só com o saldo).
+
+### Tuvalu: escopo da copa (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+- `tuv-copa` = a Independence Cup (1º de outubro, em Funafuti, desde 1988), só a Divisão A, pela lista de copas da RSSSF
+  (tablest/tuvalucuphist): 28 edições (1988, 1990, 1998-2013, 2015-2024). Os times jogam com o nome da ilha desde 2020, e
+  o mapa ilha = clube vale em todos os anos (Funafuti = Nauti, Vaitupu = Tofaga, Nanumea = Lakena United, Nukulaelae =
+  Manu Laeva, Nanumaga/Nanumanga = Ha'apai United, Nukufetau = Tamanuku, Nui = Vaoloa; "Manu Leava" = Manu Laeva); a
+  contagem de títulos da lista (que separa as ilhas) vai na observação.
+- 2015 "Vaitupu" = Tofaga (com dúvida); 2018 só a 1ª rodada do lado "A" de Funafuti; 2023 só os grupos "Taulaga"; "bt"
+  sem placar (finais de 2020 e 2023); final de 2022 2-0 ("also reported 1-0"); datas só onde a página dá.
+- Fora: B-Teams, Outer Islands, Overall Final, Tutokotasi Cup (Nova Zelândia), o 3º lugar de 2012 e os grupos de 2022
+  (sem placar) e o "n/p" de 2021. Código: tudo em `coleta/tuv-copa/importar.py` (leitor comum; páginas da tuv-1 copiadas
+  para `data/coleta/tuv-copa/rsssf/`). Fase 4 (parada): NBT Cup, Christmas Cup e Tuvalu Games.
 
 ### Tonga: escopo da copa (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
 
@@ -975,3 +998,11 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   - Em 2010/11 a RSSSF não marca os segundos times da First Division: um clube que também está na tga-1 na mesma temporada vira "B".
   - O texto da federação traz "21<sup>st</sup>&nbsp;October" e aspas "‘": normalizar espaços e aspas antes de buscar.
   - A disputa do 3º lugar de 2021 está escrita "Marist - Marist" na RSSSF: fica fora.
+- **Tuvalu, copa (`tuv-copa`, 23/12):**
+  - "Final Table:" casa com um padrão de fase `^Final\b` e vira fase Final: use `^Final\s*(\[|$)`;
+  - o leitor comum leva a rodada ("Round 3") dos grupos para o mata-mata: zere a rodada fora da fase de grupos;
+  - "Pool A" e "Taulaga Pool A" não são grupo para o leitor: troque por "Group A" antes; "Pool A?" (2018) vai à mão;
+  - W.O. em 2012 é "[awarded 3-0, Nui defaulted]", não "forfeited";
+  - jogos "A  -  B" e "n/p" somem do leitor sem aviso: varra o trecho à parte para listá-los no relatório;
+  - na lista de copas da RSSSF o vencedor vem à esquerda, não o mandante (em 2021 a lista e a página escrevem a final ao
+    contrário, com os pênaltis invertidos); a final de 2023 foi em 30/09: não supor o 1º de outubro.

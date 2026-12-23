@@ -226,14 +226,18 @@ EDICOES: list[E] = [
           "o Aorai subiu; \"distribution of bonus points or point deductions not known\" (o Tamarii Punaruu com 3 pontos)",
       promovidos=("AS Aorai",)),
     E(*_t(2015), "Ligue 2 2015/16", P421, [
-        F(UNICA, rs=("tahiti2016", 264, 286), so_tabela=True), F(BARRAGEM, rs=("tahiti2016", 252, 260))],
+        F(UNICA, ftf="2015-2016_L2_P1_2015", tab_rs=("tahiti2016", 264, 286), tabela="rsssf"),
+        F(BARRAGEM, rs=("tahiti2016", 252, 260))],
       obs="o AS Tefana B, 1º, não tinha direito ao acesso; o Arue subiu e o Olympic Mahina ganhou a barragem com o Taiarapu "
-          "(que acabou ficando na 1ª, ampliada para 10 clubes)",
-      incompleta="só a tabela da liga (sem os jogos)", promovidos=("AS Arue", "AS Olympic Mahina")),
+          "(que acabou ficando na 1ª, ampliada para 10 clubes); jogos da FTF (acrescentados em 23/12/2026), tabela da RSSSF "
+          "(a FTF não tem os pontos de bônus: ela inverte o 2º e o 3º, e o 7º e o 8º)",
+      promovidos=("AS Arue", "AS Olympic Mahina"), turnos="três turnos"),
     E(*_t(2016), "Ligue 2 2016/17", P421, [
-        F(UNICA, rs=("tahiti2017", 319, 337), so_tabela=True), F(BAR_DD, rs=("tahiti2017", 338, 344))],
-      obs="o Tamarii Punaruu e o Aorai subiram; o Papenoo, último, ganhou a barragem com o Central Sport B (3ª divisão)",
-      incompleta="só a tabela da liga (sem os jogos)", promovidos=("AS Tamarii Punaruu", "AS Aorai")),
+        F(UNICA, ftf="2016-2017_L2_P1_2016", tab_rs=("tahiti2017", 319, 337), tabela="rsssf"),
+        F(BAR_DD, rs=("tahiti2017", 338, 344))],
+      obs="o Tamarii Punaruu e o Aorai subiram; o Papenoo, último, ganhou a barragem com o Central Sport B (3ª divisão); "
+          "jogos da FTF (acrescentados em 23/12/2026; 4 W.O. com 3-0), tabela da RSSSF",
+      promovidos=("AS Tamarii Punaruu", "AS Aorai"), turnos="três turnos"),
     E(*_t(2017), "Ligue 2 2017/18", P421, [
         F(UNICA, ftf="2017-2018_ligue_2", tab_rs=("tahiti2018", 325, 344), tabela="ftf"),
         F(BARRAGEM, rs=("tahiti2018", 315, 321))],

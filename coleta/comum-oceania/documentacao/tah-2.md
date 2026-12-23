@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 31, de 1965 a 2025/26; 7 sem jogos.
-- **Jogos:** 1803 (1752 com placar); **gols:** 7860; **gols com autor:** 169 (2%); **cartões:** 0.
+- **Jogos:** 1995 (1944 com placar); **gols:** 8715; **gols com autor:** 169 (2%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 386 linhas.
+- **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 403 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 0c2fd677.
 - **Observação da competição:** 2ª divisão da ilha de Tahiti (Polinésia Francesa), abaixo da 1ª divisão, de 1965 a 2025/26, com muitos nomes: Première Division, Division 1, Division d'Excellence, Division 2, Ligue Vini e Ligue 2. Até 2004/05 quase só o campeão; jogos de 2005/06 a 2014/15 (RSSSF) e de 2017/18 a 2025/26 (FTF). Entram os playoffs mistos e as barragens com a 1ª divisão; o campeão é o 1º da 2ª divisão, mesmo quando é um time B sem direito ao acesso. Em 2026/27 a liga acabou: os clubes foram para a 1ª.
 
@@ -57,9 +57,9 @@ Uso: python coleta/tah-2/importar.py
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 17.
+- **Edições em que todas as tabelas fecham com os jogos:** 19.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (14): 1965, 1968, 1969, 1970, 1971, 1985, 1999/00, 2001/02, 2002/03, 2003/04, 2004/05, 2011/12, 2015/16, 2016/17.
+- **Edições sem tabela para conferir** (12): 1965, 1968, 1969, 1970, 1971, 1985, 1999/00, 2001/02, 2002/03, 2003/04, 2004/05, 2011/12.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -73,7 +73,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 9 | 743 | 89% | 0% | 100% | 0% | 0% | 0% | 6% | 0.0 |
-| 2010s | 9 | 482 | 99% | 0% | 99% | 55% | 0% | 0% | 0% | 0.0 |
+| 2010s | 9 | 674 | 99% | 0% | 99% | 68% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 563 | 100% | 0% | 99% | 100% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -140,8 +140,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012/13: jogos incompletos: fase regular (8 clubes) + playoff de acesso misto com a 1ª divisão (14 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2013/14: jogos incompletos: fase regular (9 clubes) + playoff de acesso misto com a 1ª divisão (13 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2014/15: fase regular (9 clubes) + playoff de acesso misto com a 1ª divisão (11 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
-- 2015/16: jogos incompletos: pontos corridos (9 clubes) + barragem com a 1ª divisão; 4 pontos por vitória, 2 por empate e 1 por derrota
-- 2016/17: jogos incompletos: pontos corridos (8 clubes) + barragem com a 3ª divisão; 4 pontos por vitória, 2 por empate e 1 por derrota
+- 2015/16: pontos corridos (9 clubes, três turnos) + barragem com a 1ª divisão; 4 pontos por vitória, 2 por empate e 1 por derrota
+- 2016/17: pontos corridos (8 clubes, três turnos) + barragem com a 3ª divisão; 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2017/18: pontos corridos (8 clubes, três turnos) + barragem com a 1ª divisão; 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2018/19: pontos corridos (9 clubes, três turnos) + barragem com a 1ª divisão; 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2019/20: jogos incompletos: pontos corridos (8 clubes, turno e returno); 4 pontos por vitória, 2 por empate e 1 por derrota
@@ -196,8 +196,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012/13: a 2ª divisão ("Ligue Vini") em turno único; depois os 8 jogaram a "Super Ligue Vini" com os 6 últimos da 1ª ("Ligue Mana"), que parou antes do fim (os jogos que faltavam ficaram sem resultado); ficaram na Ligue Mana de 2013/14 Pirae, Vénus e Olympic Mahina (da 1ª) e subiram Excelsior e Vairao; o Taravao AC, 1º da Ligue Vini, não subiu
 - 2013/14: a fase 2, mista com os da 1ª divisão, só tem a tabela de 1º de maio na RSSSF; o Central Sport subiu; o Tamarii Punaruu não subiu porque a seleção sub-17 entrou na 1ª divisão
 - 2014/15: o AS Tefana B, 1º, não tinha direito ao acesso; os 9 jogaram o playoff de acesso com o Vénus e o Excelsior, da 1ª; o Aorai subiu; "distribution of bonus points or point deductions not known" (o Tamarii Punaruu com 3 pontos)
-- 2015/16: o AS Tefana B, 1º, não tinha direito ao acesso; o Arue subiu e o Olympic Mahina ganhou a barragem com o Taiarapu (que acabou ficando na 1ª, ampliada para 10 clubes)
-- 2016/17: o Tamarii Punaruu e o Aorai subiram; o Papenoo, último, ganhou a barragem com o Central Sport B (3ª divisão)
+- 2015/16: o AS Tefana B, 1º, não tinha direito ao acesso; o Arue subiu e o Olympic Mahina ganhou a barragem com o Taiarapu (que acabou ficando na 1ª, ampliada para 10 clubes); jogos da FTF (acrescentados em 23/12/2026), tabela da RSSSF (a FTF não tem os pontos de bônus: ela inverte o 2º e o 3º, e o 7º e o 8º)
+- 2016/17: o Tamarii Punaruu e o Aorai subiram; o Papenoo, último, ganhou a barragem com o Central Sport B (3ª divisão); jogos da FTF (acrescentados em 23/12/2026; 4 W.O. com 3-0), tabela da RSSSF
 - 2017/18: o Jeunes Tahitiens subiu; o Arue ganhou a barragem com o Aorai nos pênaltis e subiu também
 - 2018/19: o Taravao AC subiu; o Olympic Mahina ganhou a barragem com o Arue e subiu também; o AS Teva FC desistiu
 - 2019/20: temporada parada pela covid-19: a RSSSF fecha a tabela pela média de pontos por jogo (o Excelsior, com 3,50, campeão; o Arue também subiu, com a 1ª divisão ampliada para 12 clubes); o Vaiete desistiu; 2 jogo(s) da liga não disputado(s) (sem placar na fonte)
@@ -374,8 +374,9 @@ Decisões (escopo aprovado pelo Guilherme em 23/12/2026, com a recomendação da
   anos 2010 são o mesmo time reserva): "AS Tefana B" (o nome que a tah-copa já usa), "AS Taiarapu B", "AS Pirae B",
   "AS Vénus B", "Central Sport B", "AS Dragon B", "AS Excelsior B", "AS Manu-Ura B", "AS Mataiea B", "AS Olympic Mahina B",
   "AS Tamarii Punaruu B";
-- no calendário da FTF de 2018/19 e 2019/20, "AS TEFANA" é o time B (a RSSSF escreve "AS Tefana B"; o AS Tefana jogava a
-  1ª divisão);
+- no calendário da FTF de 2016/17, 2018/19 e 2019/20, "AS TEFANA" é o time B (a RSSSF escreve "AS Tefana B"; o AS Tefana
+  jogava a 1ª divisão); em 2016/17 também "TAIARAPU FC" = AS Taiarapu B; em 2015/16 "AS PUEU" = AS Taravao AC (os mesmos
+  números da RSSSF, 12-7-5, 83-35 e a punição de 2; manda os jogos no estádio de Pueu, como o "AS TAC" de 2018/19);
 - "A.S.P.T." (1969-1971) = AS PTT: a própria RSSSF diz "A.S.P.T. aka A.S. Postes" (tahiti69, tahiti70, tahiti71), e a
   tah-copa já liga "Postes" ao AS PTT; o "Postes" de 1965 também. Achado para a tah-copa (não mexido): lá o "ASPT" de
   1969/70 ficou como clube à parte;
@@ -405,7 +406,7 @@ Código em `coleta/tah-2/`:
 
 | Arquivo | O que faz |
 |---|---|
-| `baixar_ftf.py` | Baixa do site da FTF (tps.ftf.pf, aberto sem login) o calendário da 2ª divisão de Tahiti ("Ligue 2"), de 2017/18 a |
+| `baixar_ftf.py` | Baixa do site da FTF (tps.ftf.pf, aberto sem login) o calendário da 2ª divisão de Tahiti ("Ligue 2"), de 2015/16 a |
 | `baixar_rsssf.py` | Páginas da RSSSF da 2ª divisão de Tahiti (tah-2) em data/coleta/tah-2/rsssf/: as páginas de temporada da tah-1 |
 | `clubes_tah2.py` | Identidade dos clubes da 2ª divisão de Tahiti (tah-2): os da tah-1 e da tah-copa com o mesmo nome (coleta/tah-copa/ |
 | `explicacoes.py` | Correções e explicações da 2ª divisão de Tahiti (tah-2), cada uma com o motivo. |
