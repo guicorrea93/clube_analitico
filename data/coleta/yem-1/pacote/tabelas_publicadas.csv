@@ -1,0 +1,399 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1990/91,Primeira fase,Grupo A,1,Al-Minaa (Aden),Al-Minaa de Áden,14,10,2,2,42,12,22,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,2,Al-Zohra (Sanaa),Al-Zohra,14,9,2,3,22,9,20,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,3,Shamsan (Aden),Shamsan,14,7,3,4,28,14,17,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,4,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,14,8,1,5,24,15,17,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,5,Al-Taliya (Taizz),Al-Taliya de Taiz,14,7,2,5,19,23,16,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,6,Al-Khanfar,Al-Khanfar,14,5,2,7,19,25,12,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,7,Al-Ahly (Ghayl),Al-Ahli de Ghayl Ba Wazir,14,3,1,10,13,28,7,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo A,8,Al-Najma,Al-Najma de Dhamar,14,0,1,13,4,45,1,"RSSSF (yemen91: Primeira fase, Grupo A)"
+1990/91,Primeira fase,Grupo B,1,Al-Shurta (Aden),Al-Shorta de Áden,14,8,4,2,31,7,20,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,2,Al-Yarmouk (Sanaa),Al-Yarmuk Al-Rawda,14,6,7,1,14,5,19,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,3,Al-Shoala (Aden),Al-Shula,14,7,4,3,24,13,18,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,4,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,14,4,7,3,11,17,15,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,5,Al-Ahli (Taizz),Al-Ahli de Taiz,14,5,4,5,10,13,14,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,6,Al-Mukalla (Mukalla),Al-Mukalla,14,3,4,7,12,18,10,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,7,Al-Saqr (Taizz),Al-Saqr,14,3,3,8,9,17,9,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo B,8,Al-Taliya (Lahaj),Al-Taliya de Lahij,14,2,3,9,10,31,7,"RSSSF (yemen91: Primeira fase, Grupo B)"
+1990/91,Primeira fase,Grupo C,1,Al-Tilal (Aden),Al-Tilal,14,10,1,3,34,9,21,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,2,Hassan (Abyan),Hassan Abyan,14,8,4,2,26,6,20,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,3,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,14,7,5,2,24,12,19,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,4,Al-Wahda (Sanaa),Al-Wahda de Sanaa,14,6,6,2,21,9,18,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,5,Al-Ahli (Hudayda),Al-Ahli de Hodeida,14,6,5,3,14,12,17,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,6,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,14,5,2,7,10,15,12,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,7,Al-Jeel al-Saeid,Al-Jeel Al-Saeid,14,1,2,11,10,38,4,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo C,8,Al-Shabab (Hudayda),Al-Shabab de Hodeida,14,0,1,13,7,45,1,"RSSSF (yemen91: Primeira fase, Grupo C)"
+1990/91,Primeira fase,Grupo D,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,14,9,4,1,35,8,22,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,2,Al-Wahda (Aden),Al-Wahda de Áden,14,9,3,2,23,10,21,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,3,Al-Samoun (Shihr),Al-Samoon,14,7,2,5,20,14,16,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,4,Al-Tadamon (Mukalla),Al-Tadamun Hadramaut,14,6,4,4,17,12,16,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,5,Al-Ittihad (Ibb),Al-Ittihad de Ibb,14,5,4,5,20,13,14,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,6,Al-Majd (Sanaa),Al-Majd de Sanaa,14,5,3,6,24,23,13,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,7,Al-Sharara (Lahaj),Al-Sharara,14,2,2,10,8,30,6,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1990/91,Primeira fase,Grupo D,8,Al-Siham,Al-Siham,14,1,2,11,7,44,4,"RSSSF (yemen91: Primeira fase, Grupo D)"
+1991/92,Liga,,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,30,19,6,5,53,21,44,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,2,Al-Tilal (Aden),Al-Tilal,30,17,7,6,61,31,41,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,3,Al-Shoala (Aden),Al-Shula,30,13,9,8,51,33,35,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,4,Hassan (Abyan),Hassan Abyan,30,12,11,7,35,26,35,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,5,Al-Wahda (Aden),Al-Wahda de Áden,30,11,10,9,37,30,32,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,6,Al-Yarmouk (Sanaa),Al-Yarmuk Al-Rawda,30,11,10,9,33,31,32,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,7,Shamsan (Aden),Shamsan,30,11,10,9,42,43,32,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,8,Al-Wahda (Sanaa),Al-Wahda de Sanaa,30,10,11,9,34,30,31,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,9,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,30,9,13,8,41,39,31,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,10,Al-Shurta (Aden),Al-Shorta de Áden,30,12,7,11,46,45,31,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,11,Al-Zohra (Sanaa),Al-Zohra,30,12,6,12,39,39,30,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,12,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,30,8,13,9,43,39,29,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,13,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,30,8,11,11,22,31,27,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,14,Al-Minaa (Aden),Al-Minaa de Áden,30,9,6,15,36,44,24,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,15,Al-Samoun (Shihr),Al-Samoon,30,5,8,17,22,66,18,RSSSF (yemen92: Final Table:)
+1991/92,Liga,,16,Al-Tadamon (Mukalla),Al-Tadamun Hadramaut,30,1,6,23,15,62,8,RSSSF (yemen92: Final Table:)
+1993/94,Liga,,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,18,7,1,42,8,43,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,2,Hassan (Abyan),Hassan Abyan,26,12,11,3,35,18,35,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,3,Al-Wahda (Aden),Al-Wahda de Áden,26,13,8,5,52,31,34,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,4,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,13,7,6,43,24,33,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,5,Al-Tilal (Aden),Al-Tilal,26,11,11,4,42,30,33,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,6,Al-Zohra (Sanaa),Al-Zohra,26,8,9,9,34,29,25,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,7,Shamsan (Aden),Shamsan,26,9,7,10,30,29,25,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,8,Al-Taliya (Taizz),Al-Taliya de Taiz,26,9,7,10,33,45,25,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,9,Al-Shurta (Aden),Al-Shorta de Áden,26,8,8,10,28,31,24,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,10,Al-Shoala (Aden),Al-Shula,26,8,8,10,28,32,24,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,11,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,7,9,10,28,30,23,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,12,Al-Yarmouk (Sanaa),Al-Yarmuk Al-Rawda,26,5,8,13,17,37,18,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,13,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,26,3,6,17,17,56,12,RSSSF (yemen94: Final Table:)
+1993/94,Liga,,14,Al-Ahli (Taizz),Al-Ahli de Taiz,26,2,6,18,8,37,10,RSSSF (yemen94: Final Table:)
+1994/95,Liga,,1,Al-Wahda (Sanaa),Al-Wahda de Sanaa,22,16,2,4,41,24,50,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,22,15,3,4,34,14,48,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,3,Hassan (Abyan),Hassan Abyan,22,14,3,5,46,16,45,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,4,Al-Tilal (Aden),Al-Tilal,22,12,3,7,38,25,39,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,5,Al-Wahda (Aden),Al-Wahda de Áden,22,10,3,9,28,29,33,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,6,Al-Shoala (Aden),Al-Shula,22,9,5,8,34,25,32,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,7,Al-Zohra (Sanaa),Al-Zohra,22,8,4,10,23,28,28,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,8,Shamsan (Aden),Shamsan,22,7,4,11,39,50,25,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,9,Al-Ahli (Hudayda),Al-Ahli de Hodeida,22,5,7,10,22,34,22,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,10,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,22,4,9,9,19,28,21,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,11,Al-Taliya (Taizz),Al-Taliya de Taiz,22,4,3,15,24,50,15,RSSSF (yemen95: Final Table:)
+1994/95,Liga,,12,Al-Shurta (Aden),Al-Shorta de Áden,22,3,4,15,24,49,13,RSSSF (yemen95: Final Table:)
+1996/97,Liga,,1,Al-Wahda (Sanaa),Al-Wahda de Sanaa,22,12,6,4,34,17,42,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,2,Al-Tilal (Aden),Al-Tilal,22,11,6,5,42,24,39,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,3,Al-Ahli (Hudayda),Al-Ahli de Hodeida,22,11,4,7,27,29,37,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,4,Al-Shoala (Aden),Al-Shula,22,10,3,9,41,25,33,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,5,Hassan (Abyan),Hassan Abyan,22,8,9,5,32,26,33,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,6,Al-Zohra (Sanaa),Al-Zohra,22,10,2,10,28,28,32,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,7,Al-Ittihad (Ibb),Al-Ittihad de Ibb,22,8,4,10,38,37,28,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,8,Al-Ahli (Sanaa),Al-Ahli de Sanaa,22,7,7,8,23,26,28,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,9,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,22,7,6,9,18,23,27,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,10,Shamsan (Aden),Shamsan,22,6,8,8,32,51,26,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,11,Al-Wahda (Aden),Al-Wahda de Áden,22,4,7,11,31,40,19,RSSSF (yemen97: Final Table:)
+1996/97,Liga,,12,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,22,4,6,12,20,40,18,RSSSF (yemen97: Final Table:)
+1997/98,Liga,,1,Al-Wahda (Sanaa),Al-Wahda de Sanaa,22,16,2,4,55,21,50,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,22,14,4,4,46,13,46,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,3,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,22,14,3,5,44,25,45,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,4,Hassan (Abyan),Hassan Abyan,22,13,3,6,41,25,42,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,5,Al-Shoala (Aden),Al-Shula,22,12,5,5,42,32,41,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,6,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,22,7,7,8,34,41,28,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,7,Al-Tilal (Aden),Al-Tilal,22,8,3,11,38,42,27,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,8,Al-Ittihad (Ibb),Al-Ittihad de Ibb,22,7,5,10,28,32,26,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,9,Al-Zohra (Sanaa),Al-Zohra,22,7,3,12,26,34,24,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,10,Al-Taliya (Taizz),Al-Taliya de Taiz,22,5,3,14,25,56,18,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,11,Al-Ahli (Hudayda),Al-Ahli de Hodeida,22,3,7,12,16,32,16,RSSSF (yemen98: Final Table:)
+1997/98,Liga,,12,Shamsan (Aden),Shamsan,22,3,1,18,22,64,10,RSSSF (yemen98: Final Table:)
+1998/99,Liga,,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,22,2,2,54,11,68,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,2,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,17,3,6,49,21,54,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,3,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,15,4,7,47,30,49,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,4,Al-Wahda (Aden),Al-Wahda de Áden,26,13,7,6,32,22,46,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,5,Al-Tilal (Aden),Al-Tilal,26,12,7,7,52,35,43,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,6,Al-Shoala (Aden),Al-Shula,26,11,5,10,40,34,38,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,7,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,10,5,11,25,35,35,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,8,Hassan (Abyan),Hassan Abyan,26,9,6,11,28,34,33,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,9,Al-Saqr (Taizz),Al-Saqr,26,7,9,10,31,31,30,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,10,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,8,5,13,37,41,29,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,11,Al-Zohra (Sanaa),Al-Zohra,26,7,8,11,23,33,29,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,12,Al-Taliya (Taizz),Al-Taliya de Taiz,26,8,3,15,29,45,27,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,13,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,7,4,15,39,52,25,RSSSF (yemen99: Final Table:)
+1998/99,Liga,,14,Al-Majd (Sanaa),Al-Majd de Sanaa,26,1,2,23,22,84,5,RSSSF (yemen99: Final Table:)
+1999/00,Primeira fase,Grupo 1,1,Al-Ahli Sana,Al-Ahli de Sanaa,14,9,3,2,31,12,30,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,2,Al-Tali'aa Taizz,Al-Taliya de Taiz,14,7,3,4,19,17,24,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,3,Al-Ittihad Ibb,Al-Ittihad de Ibb,14,6,3,5,19,14,21,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,4,Al-Shoala Aden,Al-Shula,14,6,3,5,20,18,21,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,5,Al-Zohra Sana,Al-Zohra,14,5,5,4,16,15,20,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,6,Al-Wahda Aden,Al-Wahda de Áden,14,3,4,7,14,20,13,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,7,Al-Sha'ab Sana,Al-Sha'ab de Sanaa,14,3,4,7,8,16,13,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 1,8,Shamsan Aden,Shamsan,14,3,3,8,13,28,12,"RSSSF (yemen00: Primeira fase, Grupo 1)"
+1999/00,Primeira fase,Grupo 2,1,Al-Sha'ab Hadramaut,Al-Sha'ab Hadramaut,14,10,2,2,25,9,32,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,2,Al-Wahda Sana,Al-Wahda de Sanaa,14,8,3,3,26,14,27,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,3,Al-Saqr Taizz,Al-Saqr,14,6,5,3,16,11,23,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,4,Al-Sha'ab Ibb,Al-Sha'ab de Ibb,14,7,2,5,15,17,23,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,5,Al-Tilal Aden,Al-Tilal,14,7,1,6,21,17,22,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,6,Al-Ahli Hudayda,Al-Ahli de Hodeida,14,5,3,6,14,18,18,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,7,Hassan Abyan,Hassan Abyan,14,2,5,7,10,19,11,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+1999/00,Primeira fase,Grupo 2,8,Al-Sharara Lahaj,Al-Sharara,14,0,1,13,6,28,1,"RSSSF (yemen00: Primeira fase, Grupo 2)"
+2000/01,Liga,,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,30,20,8,2,66,26,68,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,2,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,30,16,8,6,46,28,56,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,3,Al-Tilal (Aden),Al-Tilal,30,14,12,4,40,28,54,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,4,Al-Hilal (Hudayda),Al-Hilal de Hodeida,30,12,11,7,48,36,47,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,5,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,30,11,12,7,45,34,45,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,6,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,30,12,9,9,40,33,45,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,7,Al-Saqr (Taizz),Al-Saqr,30,11,11,8,38,36,44,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,8,Al-Wahda (Sanaa),Al-Wahda de Sanaa,30,13,6,11,58,48,41,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,9,Hassan (Abyan),Hassan Abyan,30,11,7,12,33,38,40,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,10,Al-Taliya (Taizz),Al-Taliya de Taiz,30,9,11,10,27,30,38,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,11,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,30,10,7,13,38,49,37,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,12,Al-Ittihad (Ibb),Al-Ittihad de Ibb,30,8,11,11,25,29,35,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,13,Al-Shoala (Aden),Al-Shula,30,6,10,14,21,35,28,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,14,Al-Wahda (Aden),Al-Wahda de Áden,30,7,5,18,25,48,26,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,15,Al-Ahli (Hudayda),Al-Ahli de Hodeida,30,4,10,16,29,56,22,RSSSF (yemen01: Final Table:)
+2000/01,Liga,,16,Al-Zohra (Sanaa),Al-Zohra,30,4,6,20,37,62,18,RSSSF (yemen01: Final Table:)
+2002,Liga,,1,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,20,4,2,46,18,64,RSSSF (yemen02: Final Table:)
+2002,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,15,7,4,46,20,52,RSSSF (yemen02: Final Table:)
+2002,Liga,,3,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,11,9,6,35,25,42,RSSSF (yemen02: Final Table:)
+2002,Liga,,4,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,12,6,8,38,30,42,RSSSF (yemen02: Final Table:)
+2002,Liga,,5,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,11,5,10,31,26,38,RSSSF (yemen02: Final Table:)
+2002,Liga,,6,Al-Tilal (Aden),Al-Tilal,26,10,8,8,33,36,38,RSSSF (yemen02: Final Table:)
+2002,Liga,,7,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,26,9,8,9,29,30,35,RSSSF (yemen02: Final Table:)
+2002,Liga,,8,Hassan (Abyan),Hassan Abyan,26,9,7,10,35,37,34,RSSSF (yemen02: Final Table:)
+2002,Liga,,9,Al-Saqr (Taizz),Al-Saqr,26,8,8,10,25,23,32,RSSSF (yemen02: Final Table:)
+2002,Liga,,10,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,26,8,7,11,27,31,31,RSSSF (yemen02: Final Table:)
+2002,Liga,,11,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,8,5,13,34,35,29,RSSSF (yemen02: Final Table:)
+2002,Liga,,12,Al-Shabab (Al-Baydaa),Al-Shabab de Al-Bayda,26,7,7,12,23,34,28,RSSSF (yemen02: Final Table:)
+2002,Liga,,13,Al-Taawon (Baa'dan),Al-Taawun de Ba'dan,26,5,4,17,18,41,19,RSSSF (yemen02: Final Table:)
+2002,Liga,,14,Al-Taliya (Taizz),Al-Taliya de Taiz,26,4,5,17,17,51,17,RSSSF (yemen02: Final Table:)
+2002/03,Liga,,1,Al-Sha'ab Ibb,Al-Sha'ab de Ibb,22,14,4,4,37,15,46,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,2,Al-Tilal Aden,Al-Tilal,22,13,4,5,36,20,43,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,3,Al-Hilal Hudayda,Al-Hilal de Hodeida,22,9,9,4,22,19,36,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,4,Al-Sha'ab Hadramaut,Al-Sha'ab Hadramaut,22,8,8,6,25,23,32,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,5,Al-Ahli Sana,Al-Ahli de Sanaa,22,7,8,7,22,20,29,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,6,Al-Wahda Sana,Al-Wahda de Sanaa,22,7,6,9,34,29,27,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,7,Al-Saqr Taizz,Al-Saqr,22,7,5,10,22,25,26,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,8,Hassan Abyan,Hassan Abyan,22,6,7,9,25,29,25,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,9,May 22 Sana,22 May,22,5,10,7,24,28,25,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,10,Al-Ahli Hudayda,Al-Ahli de Hodeida,22,5,9,8,22,29,24,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,11,Al-Sha'ab Sana,Al-Sha'ab de Sanaa,22,5,8,9,23,28,23,RSSSF (yemen03: Final Table:)
+2002/03,Liga,,12,Shabab Al-Jeel Hudayda,Shabab Al-Jeel,22,5,4,13,22,49,19,RSSSF (yemen03: Final Table:)
+2003/04,Liga,,1,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,22,13,7,2,29,13,46,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,22,14,2,6,47,25,44,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,3,Al-Tilal (Aden),Al-Tilal,22,12,3,7,32,24,39,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,4,Al-Wahda (Sanaa),Al-Wahda de Sanaa,22,11,4,7,32,25,37,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,5,Al-Hilal (Hudayda),Al-Hilal de Hodeida,22,10,6,6,29,23,36,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,6,May 22 (Sanaa),22 May,22,9,3,10,36,32,30,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,7,Shabab (al-Baydaa),Al-Shabab de Al-Bayda,22,7,7,8,29,31,28,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,8,Al-Saqr (Taizz),Al-Saqr,22,5,9,8,28,26,24,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,9,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,22,6,6,10,18,26,24,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,10,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,22,6,4,12,23,32,22,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,11,Hassan (Abyan),Hassan Abyan,22,5,4,13,22,32,19,RSSSF (yemen04: Final Table:)
+2003/04,Liga,,12,Al-Ahli (Hudayda),Al-Ahli de Hodeida,22,4,5,13,10,46,17,RSSSF (yemen04: Final Table:)
+2005,Liga,,1,Al-Tilal (Aden),Al-Tilal,26,16,6,4,47,25,54,RSSSF (yemen05: Final Table:)
+2005,Liga,,2,Al-Saqr (Taizz),Al-Saqr,26,13,8,5,41,23,47,RSSSF (yemen05: Final Table:)
+2005,Liga,,3,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,12,9,5,42,25,45,RSSSF (yemen05: Final Table:)
+2005,Liga,,4,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,12,8,6,40,25,44,RSSSF (yemen05: Final Table:)
+2005,Liga,,5,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,10,9,7,44,33,39,RSSSF (yemen05: Final Table:)
+2005,Liga,,6,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,10,6,10,40,33,36,RSSSF (yemen05: Final Table:)
+2005,Liga,,7,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,26,9,6,11,34,41,33,RSSSF (yemen05: Final Table:)
+2005,Liga,,8,Shula (Aden),Al-Shula,26,7,11,8,32,33,32,RSSSF (yemen05: Final Table:)
+2005,Liga,,9,May 22 (Sanaa),22 May,26,9,5,12,35,44,32,RSSSF (yemen05: Final Table:)
+2005,Liga,,10,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,8,7,11,37,44,31,RSSSF (yemen05: Final Table:)
+2005,Liga,,11,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,9,4,13,31,40,31,RSSSF (yemen05: Final Table:)
+2005,Liga,,12,Ittihad (Ibb),Al-Ittihad de Ibb,26,7,7,12,24,44,28,RSSSF (yemen05: Final Table:)
+2005,Liga,,13,Shabab (al-Baydaa),Al-Shabab de Al-Bayda,26,7,5,14,26,41,26,RSSSF (yemen05: Final Table:)
+2005,Liga,,14,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,26,3,9,14,17,39,18,RSSSF (yemen05: Final Table:)
+2006,Liga,,1,Al-Saqr (Taizz),Al-Saqr,26,16,7,3,49,20,55,RSSSF (yemen06: Final Table:)
+2006,Liga,,2,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,14,6,6,51,32,48,RSSSF (yemen06: Final Table:)
+2006,Liga,,3,Al-Tilal (Aden),Al-Tilal,26,13,4,9,42,35,43,RSSSF (yemen06: Final Table:)
+2006,Liga,,4,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,12,6,8,44,35,42,RSSSF (yemen06: Final Table:)
+2006,Liga,,5,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,11,7,8,45,37,40,RSSSF (yemen06: Final Table:)
+2006,Liga,,6,Hassan (Abyan),Hassan Abyan,26,11,7,8,29,25,40,RSSSF (yemen06: Final Table:)
+2006,Liga,,7,Al-Rasheed (Taizz),Al-Rasheed de Taiz,26,11,4,11,27,30,37,RSSSF (yemen06: Final Table:)
+2006,Liga,,8,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,10,5,11,31,45,35,RSSSF (yemen06: Final Table:)
+2006,Liga,,9,Shula (Aden),Al-Shula,26,8,10,8,31,29,34,RSSSF (yemen06: Final Table:)
+2006,Liga,,10,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,9,7,10,28,32,34,RSSSF (yemen06: Final Table:)
+2006,Liga,,11,Al-Tadamun (Shabwa),Al-Tadamun de Shabwa,26,10,2,14,35,45,32,RSSSF (yemen06: Final Table:)
+2006,Liga,,12,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,26,7,6,13,29,37,27,RSSSF (yemen06: Final Table:)
+2006,Liga,,13,May 22 (Sanaa),22 May,26,5,5,16,29,49,20,RSSSF (yemen06: Final Table:)
+2006,Liga,,14,Al-Taawun (Badan),Al-Taawun de Ba'dan,26,4,6,16,33,52,18,RSSSF (yemen06: Final Table:)
+2007,Liga,,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,12,12,2,39,9,48,RSSSF (yemen07: Final Table:)
+2007,Liga,,2,Hassan (Abyan),Hassan Abyan,26,14,3,9,31,36,45,RSSSF (yemen07: Final Table:)
+2007,Liga,,3,Al-Saqr (Taizz),Al-Saqr,26,12,7,7,41,25,43,RSSSF (yemen07: Final Table:)
+2007,Liga,,4,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,11,6,9,32,27,39,RSSSF (yemen07: Final Table:)
+2007,Liga,,5,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,11,4,11,27,27,37,RSSSF (yemen07: Final Table:)
+2007,Liga,,6,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,8,12,6,26,18,36,RSSSF (yemen07: Final Table:)
+2007,Liga,,7,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,10,6,10,35,32,36,RSSSF (yemen07: Final Table:)
+2007,Liga,,8,Al-Rasheed (Taizz),Al-Rasheed de Taiz,26,9,8,9,21,19,35,RSSSF (yemen07: Final Table:)
+2007,Liga,,9,Shula (Aden),Al-Shula,26,8,11,7,27,30,35,RSSSF (yemen07: Final Table:)
+2007,Liga,,10,Al-Tilal (Aden),Al-Tilal,26,8,10,8,30,23,34,RSSSF (yemen07: Final Table:)
+2007,Liga,,11,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,10,4,12,31,34,34,RSSSF (yemen07: Final Table:)
+2007,Liga,,12,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,8,9,9,27,28,33,RSSSF (yemen07: Final Table:)
+2007,Liga,,13,Al-Shabab (al-Baydaa),Al-Shabab de Al-Bayda,26,5,7,14,27,45,22,RSSSF (yemen07: Final Table:)
+2007,Liga,,14,Al-Nasir (al-Dalaa),Al-Nasir de Al-Dhale,26,4,5,17,16,57,17,RSSSF (yemen07: Final Table:)
+2007/08,Liga,,1,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,16,3,7,36,17,51,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,11,10,5,38,23,43,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,3,Shula (Aden),Al-Shula,26,13,4,9,39,32,43,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,4,Al-Saqr (Taizz),Al-Saqr,26,11,8,7,33,26,41,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,5,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,11,7,8,23,22,40,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,6,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,11,6,9,20,19,39,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,7,Hassan (Abyan),Hassan Abyan,26,10,7,9,31,34,37,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,8,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,10,5,11,30,29,35,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,9,Al-Rasheed (Taizz),Al-Rasheed de Taiz,26,10,4,12,34,33,34,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,10,Al-Wahda (Aden),Al-Wahda de Áden,26,10,4,12,23,29,34,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,11,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,8,8,10,29,29,32,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,12,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,26,7,8,11,28,37,29,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,13,Al-Ahli (Taizz),Al-Ahli de Taiz,26,5,11,10,20,34,26,RSSSF (yemen08: Final Table:)
+2007/08,Liga,,14,May 22 (Sanaa),22 May,26,4,5,17,17,37,17,RSSSF (yemen08: Final Table:)
+2008/09,Liga,,1,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,17,5,4,37,12,56,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,17,4,5,48,24,55,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,3,Al-Saqr (Taizz),Al-Saqr,26,11,10,5,31,20,43,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,4,Shula (Aden),Al-Shula,26,9,9,8,32,31,36,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,5,Al-Wahda (Aden),Al-Wahda de Áden,26,10,6,10,27,34,36,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,6,Al-Shabab (al-Baydaa),Al-Shabab de Al-Bayda,26,8,10,8,27,18,34,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,7,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,8,10,8,21,20,34,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,8,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,7,12,7,28,25,33,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,9,Al-Tilal (Aden),Al-Tilal,26,8,9,9,21,27,33,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,10,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,7,11,8,20,21,32,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,11,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,8,6,12,32,33,30,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,12,Hassan (Abyan),Hassan Abyan,26,7,9,10,22,28,30,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,13,Al-Rasheed (Taizz),Al-Rasheed de Taiz,26,3,11,12,9,34,20,RSSSF (yemen09: Final Table:)
+2008/09,Liga,,14,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,26,3,6,17,20,48,15,RSSSF (yemen09: Final Table:)
+2009/10,Liga,,1,Al-Saqr (Taizz),Al-Saqr,26,16,4,6,43,23,52,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,2,Al-Tilal (Aden),Al-Tilal,26,14,5,7,43,26,47,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,3,Al-Shabab (al-Baydaa),Al-Shabab de Al-Bayda,26,14,2,10,31,23,44,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,4,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,12,7,7,29,23,43,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,5,Al-Ahli (Taizz),Al-Ahli de Taiz,26,13,2,11,34,32,41,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,6,Al-Urooba (Zabid),Al-Urooba de Zabid,26,12,3,11,36,30,39,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,7,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,9,10,7,28,24,37,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,8,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,9,9,8,22,25,36,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,9,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,8,7,11,29,30,31,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,10,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,9,4,13,26,31,31,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,11,Shula (Aden),Al-Shula,26,7,9,10,25,39,30,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,12,Al-Wahda (Aden),Al-Wahda de Áden,26,8,4,14,23,39,28,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,13,Salam (al-Garfa),Al-Salam de Al-Garfa,26,5,12,9,27,33,27,RSSSF (yemen2010: Final Table:)
+2009/10,Liga,,14,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,4,6,16,26,44,18,RSSSF (yemen2010: Final Table:)
+2010/11,Liga,,1,Al-Urooba (Zabid),Al-Urooba de Zabid,20,13,5,2,36,18,44,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,2,Al-Tilal (Aden),Al-Tilal,20,10,5,5,28,19,35,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,3,Al-Ahli (Sanaa),Al-Ahli de Sanaa,20,9,4,7,27,17,31,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,4,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,20,8,5,7,19,23,29,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,5,Al-Hilal (Hudayda),Al-Hilal de Hodeida,20,7,7,6,18,17,28,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,6,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,20,7,6,7,17,22,27,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,7,Al-Ittihad (Ibb),Al-Ittihad de Ibb,20,7,5,8,22,22,26,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,8,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,20,6,6,8,15,23,24,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,9,Al-Ahli (Taizz),Al-Ahli de Taiz,20,5,8,7,13,14,23,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,10,Al-Shabab (al-Baydaa),Al-Shabab de Al-Bayda,20,5,7,8,21,24,22,RSSSF (yemen2011: Final Table:)
+2010/11,Liga,,11,Al-Wahda (Sanaa),Al-Wahda de Sanaa,20,3,2,15,10,27,11,RSSSF (yemen2011: Final Table:)
+2011/12,Liga,,1,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,13,9,4,39,20,48,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,2,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,14,6,6,28,20,48,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,3,Al-Urooba (Zabid),Al-Urooba de Zabid,26,13,7,6,38,20,46,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,4,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,12,7,7,34,29,43,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,5,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,11,7,8,31,30,40,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,6,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,11,5,10,31,30,38,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,7,Taliya (Taizz),Al-Taliya de Taiz,26,11,4,11,27,22,37,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,8,Shula (Aden),Al-Shula,26,9,9,8,29,19,36,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,9,Al-Wahda (Aden),Al-Wahda de Áden,26,10,4,12,31,34,34,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,10,Al-Tilal (Aden),Al-Tilal,26,8,9,9,20,26,33,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,11,Al-Shabab (al-Baydaa),Al-Shabab de Al-Bayda,26,9,4,13,27,38,31,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,12,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,26,7,5,14,16,28,26,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,13,Al-Ahli (Taizz),Al-Ahli de Taiz,26,5,8,13,25,35,23,RSSSF (yemen2012: Final Table:)
+2011/12,Liga,,14,Najim Sabaa (Damar),Najm Saba,26,4,6,16,16,41,18,RSSSF (yemen2012: Final Table:)
+2013,Liga,,1,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,14,7,5,35,17,49,RSSSF (yemen2013: Final Table:)
+2013,Liga,,2,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,14,4,8,42,29,46,RSSSF (yemen2013: Final Table:)
+2013,Liga,,3,Al-Saqr (Taizz),Al-Saqr,26,12,10,4,35,24,46,RSSSF (yemen2013: Final Table:)
+2013,Liga,,4,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,12,5,9,40,31,41,RSSSF (yemen2013: Final Table:)
+2013,Liga,,5,Al-Urooba (Zabid),Al-Urooba de Zabid,26,10,8,8,31,24,38,RSSSF (yemen2013: Final Table:)
+2013,Liga,,6,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,10,7,9,31,33,37,RSSSF (yemen2013: Final Table:)
+2013,Liga,,7,Al-Rasheed (Taizz),Al-Rasheed de Taiz,26,9,9,8,25,22,36,RSSSF (yemen2013: Final Table:)
+2013,Liga,,8,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,10,6,10,35,38,36,RSSSF (yemen2013: Final Table:)
+2013,Liga,,9,Al-Tilal (Aden),Al-Tilal,26,9,8,9,35,32,35,RSSSF (yemen2013: Final Table:)
+2013,Liga,,10,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,10,5,11,27,35,35,RSSSF (yemen2013: Final Table:)
+2013,Liga,,11,Al-Wahda (Sanaa),Al-Wahda de Sanaa,26,8,6,12,34,32,30,RSSSF (yemen2013: Final Table:)
+2013,Liga,,12,Shula (Aden),Al-Shula,26,7,7,12,29,39,28,RSSSF (yemen2013: Final Table:)
+2013,Liga,,13,Al-Wahda (Aden),Al-Wahda de Áden,26,5,11,10,27,38,26,RSSSF (yemen2013: Final Table:)
+2013,Liga,,14,Taliya (Taizz),Al-Taliya de Taiz,26,2,7,17,19,51,13,RSSSF (yemen2013: Final Table:)
+2013/14,Liga,,1,Al-Saqr (Taizz),Al-Saqr,26,20,5,1,50,14,65,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,2,Al-Ahli (Sanaa),Al-Ahli de Sanaa,26,17,4,5,45,25,55,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,3,Al-Tilal (Aden),Al-Tilal,26,12,7,7,41,23,43,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,4,Al-Urooba (Zabid),Al-Urooba de Zabid,26,10,10,6,22,15,40,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,5,Al-Ittihad (Ibb),Al-Ittihad de Ibb,26,10,10,6,31,30,40,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,6,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,26,10,8,8,38,28,38,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,7,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,26,9,10,7,31,27,37,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,8,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,26,9,7,10,36,33,34,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,9,Al-Hilal (Hudayda),Al-Hilal de Hodeida,26,8,10,8,28,35,34,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,10,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,26,9,6,11,29,30,33,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,11,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,26,5,8,13,15,35,23,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,12,Al-Rasheed (Taizz),Al-Rasheed de Taiz,26,4,8,14,16,36,20,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,13,Al-Ahli (Taizz),Al-Ahli de Taiz,26,3,8,15,17,36,17,RSSSF (yemen2014: Final Table:)
+2013/14,Liga,,14,May 22 (Sanaa),22 May,26,3,5,18,22,54,14,RSSSF (yemen2014: Final Table:)
+2014/15,Liga,,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,16,10,3,3,29,15,33,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,2,Al-Saqr (Taizz),Al-Saqr,17,9,5,3,28,16,32,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,3,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,16,7,6,3,22,11,27,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,4,Al-Tilal (Aden),Al-Tilal,15,6,4,5,21,18,22,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,5,Al-Wahda (Sanaa),Al-Wahda de Sanaa,16,5,6,5,16,15,21,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,6,Al-Urooba (Zabid),Al-Urooba de Zabid,17,5,6,6,18,18,21,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,7,Al-Ittihad (Ibb),Al-Ittihad de Ibb,15,7,0,8,18,24,21,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,8,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,15,5,5,5,20,14,20,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,9,Al-Hilal (Hudayda),Al-Hilal de Hodeida,16,5,5,6,26,21,20,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,10,Shula (Aden),Al-Shula,16,4,8,4,18,21,20,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,11,Fahman (Mudiyah),Fahman,16,5,4,7,13,17,19,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,12,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,14,4,5,5,15,18,17,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,13,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,17,4,4,9,14,26,16,RSSSF (yemen2015: Table at abandonment:)
+2014/15,Liga,,14,Al-Wahda (Aden),Al-Wahda de Áden,14,2,3,9,11,35,9,RSSSF (yemen2015: Table at abandonment:)
+2019/20,Fase classificatória,Grupo Aden 1,1,Al-Tilal (Aden),Al-Tilal,4,4,0,0,13,1,12,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 1)"
+2019/20,Fase classificatória,Grupo Aden 1,2,Al-Khanfar,Al-Khanfar,2,1,0,1,7,5,3,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 1)"
+2019/20,Fase classificatória,Grupo Aden 1,3,Shamsan (Aden),Shamsan,3,1,0,2,4,2,3,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 1)"
+2019/20,Fase classificatória,Grupo Aden 1,4,Fahman (Mudiyah),Fahman,2,1,0,1,1,2,3,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 1)"
+2019/20,Fase classificatória,Grupo Aden 1,5,Al-Intilaq,Al-Intilaq (Iêmen),3,0,0,3,2,17,0,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 1)"
+2019/20,Fase classificatória,Grupo Aden 2,1,Al-Wahda (Aden),Al-Wahda de Áden,4,4,0,0,13,2,12,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 2)"
+2019/20,Fase classificatória,Grupo Aden 2,2,Shabab al-Mansoura,Shabab Al-Mansoura,3,2,0,1,4,4,6,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 2)"
+2019/20,Fase classificatória,Grupo Aden 2,3,Al-Ain,Al-Ain (Iêmen),3,1,0,2,2,7,3,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 2)"
+2019/20,Fase classificatória,Grupo Aden 2,4,Al-Shoala (Aden),Al-Shula,3,0,1,2,3,5,1,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 2)"
+2019/20,Fase classificatória,Grupo Aden 2,5,Al-Nasr (Aden),Al-Nasr de Áden,3,0,1,2,2,6,1,"RSSSF (yemen2020: Fase classificatória, Grupo Aden 2)"
+2019/20,Fase classificatória,Grupo Sanaa 1,1,Al-Shabab (al-Baydaa),Al-Shabab de Al-Bayda,3,2,0,1,7,5,6,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 1)"
+2019/20,Fase classificatória,Grupo Sanaa 1,1,Al-Yarmouk (Sanaa),Al-Yarmuk Al-Rawda,3,2,0,1,6,6,6,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 1)"
+2019/20,Fase classificatória,Grupo Sanaa 1,3,Al-Sha'ab (Sanaa),Al-Sha'ab de Sanaa,3,1,1,1,5,4,4,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 1)"
+2019/20,Fase classificatória,Grupo Sanaa 1,4,Al-Urooba (Zabid),Al-Urooba de Zabid,3,0,1,2,5,8,1,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 1)"
+2019/20,Fase classificatória,Grupo Sanaa 2,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,3,2,1,0,10,3,7,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 2)"
+2019/20,Fase classificatória,Grupo Sanaa 2,2,Al-Wahda (Sanaa),Al-Wahda de Sanaa,3,2,0,1,7,4,6,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 2)"
+2019/20,Fase classificatória,Grupo Sanaa 2,3,22 May (Sanaa),22 May,3,1,1,1,10,5,4,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 2)"
+2019/20,Fase classificatória,Grupo Sanaa 2,4,Al-Fath,Al-Fath (Iêmen),3,0,0,3,2,17,0,"RSSSF (yemen2020: Fase classificatória, Grupo Sanaa 2)"
+2019/20,Fase classificatória,Grupo Taizz,1,Al-Ahli (Taizz),Al-Ahli de Taiz,3,3,0,0,4,0,9,"RSSSF (yemen2020: Fase classificatória, Grupo Taizz)"
+2019/20,Fase classificatória,Grupo Taizz,2,Al-Taliya (Taizz),Al-Taliya de Taiz,3,1,1,1,4,3,4,"RSSSF (yemen2020: Fase classificatória, Grupo Taizz)"
+2019/20,Fase classificatória,Grupo Taizz,3,Al-Rasheed (Taizz),Al-Rasheed de Taiz,3,0,2,1,3,5,2,"RSSSF (yemen2020: Fase classificatória, Grupo Taizz)"
+2019/20,Fase classificatória,Grupo Taizz,4,Al-Saqr (Taizz),Al-Saqr,3,0,1,2,1,4,1,"RSSSF (yemen2020: Fase classificatória, Grupo Taizz)"
+2019/20,Fase classificatória,Grupo Hudaydah,1,Al-Hilal (Hudayda),Al-Hilal de Hodeida,3,2,1,0,7,2,7,"RSSSF (yemen2020: Fase classificatória, Grupo Hudaydah)"
+2019/20,Fase classificatória,Grupo Hudaydah,1,Al-Ahly (Hudayda),Al-Ahli de Hodeida,3,2,1,0,5,3,7,"RSSSF (yemen2020: Fase classificatória, Grupo Hudaydah)"
+2019/20,Fase classificatória,Grupo Hudaydah,3,Shabab al-Babs,Shabab Al-Babs,3,1,0,2,3,6,3,"RSSSF (yemen2020: Fase classificatória, Grupo Hudaydah)"
+2019/20,Fase classificatória,Grupo Hudaydah,4,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,3,0,0,3,3,7,0,"RSSSF (yemen2020: Fase classificatória, Grupo Hudaydah)"
+2019/20,Fase classificatória,Grupo Ibb,1,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,2,1,1,0,5,1,4,"RSSSF (yemen2020: Fase classificatória, Grupo Ibb)"
+2019/20,Fase classificatória,Grupo Ibb,1,Al-Ittihad (Ibb),Al-Ittihad de Ibb,2,1,1,0,3,1,4,"RSSSF (yemen2020: Fase classificatória, Grupo Ibb)"
+2019/20,Fase classificatória,Grupo Ibb,3,Al-Tadamon,Al-Tadamun (Iêmen),2,0,0,2,2,8,0,"RSSSF (yemen2020: Fase classificatória, Grupo Ibb)"
+2019/20,Fase classificatória,Grupo Mukalla,1,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,4,3,1,0,10,0,10,"RSSSF (yemen2020: Fase classificatória, Grupo Mukalla)"
+2019/20,Fase classificatória,Grupo Mukalla,2,Al-Tadamon (Mukalla),Al-Tadamun Hadramaut,4,2,2,0,9,1,8,"RSSSF (yemen2020: Fase classificatória, Grupo Mukalla)"
+2019/20,Fase classificatória,Grupo Mukalla,3,Al-Salam,Al-Salam de Al-Garfa,4,1,2,1,4,6,5,"RSSSF (yemen2020: Fase classificatória, Grupo Mukalla)"
+2019/20,Fase classificatória,Grupo Mukalla,4,Al-Shibam,Al-Shibam,4,1,1,2,5,9,4,"RSSSF (yemen2020: Fase classificatória, Grupo Mukalla)"
+2019/20,Fase classificatória,Grupo Mukalla,5,Al-Jazaa,Al-Jazaa,4,0,0,4,2,14,0,"RSSSF (yemen2020: Fase classificatória, Grupo Mukalla)"
+2019/20,Fase final,Grupo A,1,Al-Wahda (Aden),Al-Wahda de Áden,3,2,1,0,6,1,7,"RSSSF (yemen2020: Fase final, Grupo A)"
+2019/20,Fase final,Grupo A,2,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,3,2,1,0,4,2,7,"RSSSF (yemen2020: Fase final, Grupo A)"
+2019/20,Fase final,Grupo A,3,Al-Ahli (Sanaa),Al-Ahli de Sanaa,3,1,0,2,2,2,3,"RSSSF (yemen2020: Fase final, Grupo A)"
+2019/20,Fase final,Grupo A,4,Al-Ittihad (Ibb),Al-Ittihad de Ibb,3,0,0,3,1,8,0,"RSSSF (yemen2020: Fase final, Grupo A)"
+2019/20,Fase final,Grupo B,1,Al-Tilal (Aden),Al-Tilal,3,2,1,0,5,3,7,"RSSSF (yemen2020: Fase final, Grupo B)"
+2019/20,Fase final,Grupo B,2,Al-Ahli (Taizz),Al-Ahli de Taiz,3,1,2,0,4,3,5,"RSSSF (yemen2020: Fase final, Grupo B)"
+2019/20,Fase final,Grupo B,3,Al-Hilal (Hudayda),Al-Hilal de Hodeida,3,0,2,1,2,3,2,"RSSSF (yemen2020: Fase final, Grupo B)"
+2019/20,Fase final,Grupo B,4,Al-Yarmouk (Sanaa),Al-Yarmuk Al-Rawda,3,0,1,2,2,4,1,"RSSSF (yemen2020: Fase final, Grupo B)"
+2021,Primeira fase,Grupo 1,1,Al-Wahda (Sanaa),Al-Wahda de Sanaa,10,6,2,2,14,8,20,"RSSSF (yemen2022: Primeira fase, Grupo 1)"
+2021,Primeira fase,Grupo 1,2,Fahman (Mudiyah),Fahman,10,4,3,3,16,12,15,"RSSSF (yemen2022: Primeira fase, Grupo 1)"
+2021,Primeira fase,Grupo 1,3,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,10,3,6,1,8,5,15,"RSSSF (yemen2022: Primeira fase, Grupo 1)"
+2021,Primeira fase,Grupo 1,4,Al-Urooba (Zabid),Al-Urooba de Zabid,10,3,3,4,13,15,12,"RSSSF (yemen2022: Primeira fase, Grupo 1)"
+2021,Primeira fase,Grupo 1,5,Al-Ittihad (Ibb),Al-Ittihad de Ibb,10,2,5,3,8,10,11,"RSSSF (yemen2022: Primeira fase, Grupo 1)"
+2021,Primeira fase,Grupo 1,6,Shabab al-Jeel (Hudayda),Shabab Al-Jeel,10,0,5,5,7,16,5,"RSSSF (yemen2022: Primeira fase, Grupo 1)"
+2021,Primeira fase,Grupo 2,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,8,5,1,2,10,4,16,"RSSSF (yemen2022: Primeira fase, Grupo 2)"
+2021,Primeira fase,Grupo 2,2,Al-Saqr (Taizz),Al-Saqr,8,3,2,3,8,8,11,"RSSSF (yemen2022: Primeira fase, Grupo 2)"
+2021,Primeira fase,Grupo 2,3,Al-Hilal (Hudayda),Al-Hilal de Hodeida,8,3,2,3,8,9,11,"RSSSF (yemen2022: Primeira fase, Grupo 2)"
+2021,Primeira fase,Grupo 2,4,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,8,2,3,3,8,12,9,"RSSSF (yemen2022: Primeira fase, Grupo 2)"
+2021,Primeira fase,Grupo 2,5,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,8,2,2,4,8,9,8,"RSSSF (yemen2022: Primeira fase, Grupo 2)"
+2023/24,Primeira fase,Grupo 1,1,Al-Ahli (Sanaa),Al-Ahli de Sanaa,10,8,1,1,21,2,25,"RSSSF (yemen2024: Primeira fase, Grupo 1)"
+2023/24,Primeira fase,Grupo 1,2,Al-Tadamun (Mukalla),Al-Tadamun Hadramaut,10,5,3,2,14,10,18,"RSSSF (yemen2024: Primeira fase, Grupo 1)"
+2023/24,Primeira fase,Grupo 1,3,Al-Urooba (Zabid),Al-Urooba de Zabid,10,3,4,3,13,10,13,"RSSSF (yemen2024: Primeira fase, Grupo 1)"
+2023/24,Primeira fase,Grupo 1,4,Al-Ittihad (Ibb),Al-Ittihad de Ibb,10,3,2,5,8,12,11,"RSSSF (yemen2024: Primeira fase, Grupo 1)"
+2023/24,Primeira fase,Grupo 1,5,Al-Hilal (Hudayda),Al-Hilal de Hodeida,10,2,5,3,5,14,11,"RSSSF (yemen2024: Primeira fase, Grupo 1)"
+2023/24,Primeira fase,Grupo 1,6,Samoon,Al-Samoon,10,1,1,8,6,19,4,"RSSSF (yemen2024: Primeira fase, Grupo 1)"
+2023/24,Primeira fase,Grupo 2,1,Al-Wahda (Sanaa),Al-Wahda de Sanaa,10,6,3,1,13,8,21,"RSSSF (yemen2024: Primeira fase, Grupo 2)"
+2023/24,Primeira fase,Grupo 2,2,Al-Sha'ab Hadramaut (Mukalla),Al-Sha'ab Hadramaut,10,5,3,2,16,10,18,"RSSSF (yemen2024: Primeira fase, Grupo 2)"
+2023/24,Primeira fase,Grupo 2,3,Fahman (Mudiyah),Fahman,10,4,2,4,17,12,14,"RSSSF (yemen2024: Primeira fase, Grupo 2)"
+2023/24,Primeira fase,Grupo 2,4,Salam (al-Garfa),Al-Salam de Al-Garfa,10,3,2,5,13,13,11,"RSSSF (yemen2024: Primeira fase, Grupo 2)"
+2023/24,Primeira fase,Grupo 2,5,Yarmuk al-Rawda (Sanaa),Al-Yarmuk Al-Rawda,10,3,2,5,7,17,11,"RSSSF (yemen2024: Primeira fase, Grupo 2)"
+2023/24,Primeira fase,Grupo 2,6,Al-Sha'ab (Ibb),Al-Sha'ab de Ibb,10,2,2,6,13,19,8,"RSSSF (yemen2024: Primeira fase, Grupo 2)"

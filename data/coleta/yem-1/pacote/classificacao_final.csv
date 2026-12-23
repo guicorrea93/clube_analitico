@@ -1,0 +1,391 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1990/91,1,Al-Tilal,14,10,1,3,34,9,21,,campeao,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),campeão
+1990/91,2,Al-Minaa de Áden,14,10,2,2,42,12,22,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),vice
+1990/91,3,Al-Ahli de Sanaa,14,9,4,1,35,8,22,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),3º lugar
+1990/91,4,Al-Shorta de Áden,14,8,4,2,31,7,20,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),4º lugar
+1990/91,5,Al-Wahda de Áden,14,9,3,2,23,10,21,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 2º no grupo"
+1990/91,6,Hassan Abyan,14,8,4,2,26,6,20,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 2º no grupo"
+1990/91,7,Al-Zohra,14,9,2,3,22,9,20,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 2º no grupo"
+1990/91,8,Al-Yarmuk Al-Rawda,14,6,7,1,14,5,19,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 2º no grupo"
+1990/91,9,Al-Sha'ab Hadramaut,14,7,5,2,24,12,19,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+1990/91,10,Al-Shula,14,7,4,3,24,13,18,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+1990/91,11,Shamsan,14,7,3,4,28,14,17,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+1990/91,12,Al-Samoon,14,7,2,5,20,14,16,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+1990/91,13,Al-Wahda de Sanaa,14,6,6,2,21,9,18,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+1990/91,14,Al-Sha'ab de Ibb,14,8,1,5,24,15,17,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+1990/91,15,Al-Tadamun Hadramaut,14,6,4,4,17,12,16,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+1990/91,16,Al-Sha'ab de Sanaa,14,4,7,3,11,17,15,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+1990/91,17,Al-Ahli de Hodeida,14,6,5,3,14,12,17,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+1990/91,18,Al-Taliya de Taiz,14,7,2,5,19,23,16,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+1990/91,19,Al-Ittihad de Ibb,14,5,4,5,20,13,14,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+1990/91,20,Al-Ahli de Taiz,14,5,4,5,10,13,14,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+1990/91,21,Al-Majd de Sanaa,14,5,3,6,24,23,13,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+1990/91,22,Shabab Al-Jeel,14,5,2,7,10,15,12,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+1990/91,23,Al-Khanfar,14,5,2,7,19,25,12,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+1990/91,24,Al-Mukalla,14,3,4,7,12,18,10,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+1990/91,25,Al-Saqr,14,3,3,8,9,17,9,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 7º no grupo"
+1990/91,26,Al-Ahli de Ghayl Ba Wazir,14,3,1,10,13,28,7,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 7º no grupo"
+1990/91,27,Al-Sharara,14,2,2,10,8,30,6,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 7º no grupo"
+1990/91,28,Al-Jeel Al-Saeid,14,1,2,11,10,38,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 7º no grupo"
+1990/91,29,Al-Taliya de Lahij,14,2,3,9,10,31,7,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 8º no grupo"
+1990/91,30,Al-Siham,14,1,2,11,7,44,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 8º no grupo"
+1990/91,31,Al-Shabab de Hodeida,14,0,1,13,7,45,1,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 8º no grupo"
+1990/91,32,Al-Najma de Dhamar,14,0,1,13,4,45,1,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 8º no grupo"
+1991/92,1,Al-Ahli de Sanaa,30,19,6,5,53,21,44,,campeao,RSSSF (com o campeão da lista em cima),
+1991/92,2,Al-Tilal,30,17,7,6,61,31,41,,,RSSSF (com o campeão da lista em cima),
+1991/92,3,Al-Shula,30,13,9,8,51,33,35,,,RSSSF (com o campeão da lista em cima),
+1991/92,4,Hassan Abyan,30,12,11,7,35,26,35,,,RSSSF (com o campeão da lista em cima),
+1991/92,5,Al-Wahda de Áden,30,11,10,9,37,30,32,,,RSSSF (com o campeão da lista em cima),
+1991/92,6,Al-Yarmuk Al-Rawda,30,11,10,9,33,31,32,,,RSSSF (com o campeão da lista em cima),
+1991/92,7,Shamsan,30,11,10,9,42,43,32,,,RSSSF (com o campeão da lista em cima),
+1991/92,8,Al-Wahda de Sanaa,30,10,11,9,34,30,31,,,RSSSF (com o campeão da lista em cima),
+1991/92,9,Al-Sha'ab de Ibb,30,9,13,8,41,39,31,,,RSSSF (com o campeão da lista em cima),
+1991/92,10,Al-Shorta de Áden,30,12,7,11,46,45,31,,,RSSSF (com o campeão da lista em cima),
+1991/92,11,Al-Zohra,30,12,6,12,39,39,30,,,RSSSF (com o campeão da lista em cima),
+1991/92,12,Al-Sha'ab de Sanaa,30,8,13,9,43,39,29,,,RSSSF (com o campeão da lista em cima),
+1991/92,13,Al-Sha'ab Hadramaut,30,8,11,11,22,31,27,,rebaixado,RSSSF (com o campeão da lista em cima),
+1991/92,14,Al-Minaa de Áden,30,9,6,15,36,44,24,,rebaixado,RSSSF (com o campeão da lista em cima),
+1991/92,15,Al-Samoon,30,5,8,17,22,66,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+1991/92,16,Al-Tadamun Hadramaut,30,1,6,23,15,62,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+1993/94,1,Al-Ahli de Sanaa,26,18,7,1,42,8,43,,campeao,RSSSF (com o campeão da lista em cima),
+1993/94,2,Hassan Abyan,26,12,11,3,35,18,35,,,RSSSF (com o campeão da lista em cima),
+1993/94,3,Al-Wahda de Áden,26,13,8,5,52,31,34,,,RSSSF (com o campeão da lista em cima),
+1993/94,4,Al-Wahda de Sanaa,26,13,7,6,43,24,33,,,RSSSF (com o campeão da lista em cima),
+1993/94,5,Al-Tilal,26,11,11,4,42,30,33,,,RSSSF (com o campeão da lista em cima),
+1993/94,6,Al-Zohra,26,8,9,9,34,29,25,,,RSSSF (com o campeão da lista em cima),
+1993/94,7,Shamsan,26,9,7,10,30,29,25,,,RSSSF (com o campeão da lista em cima),
+1993/94,8,Al-Taliya de Taiz,26,9,7,10,33,45,25,,,RSSSF (com o campeão da lista em cima),
+1993/94,9,Al-Shorta de Áden,26,8,8,10,28,31,24,,,RSSSF (com o campeão da lista em cima),
+1993/94,10,Al-Shula,26,8,8,10,28,32,24,,,RSSSF (com o campeão da lista em cima),
+1993/94,11,Al-Sha'ab de Ibb,26,7,9,10,28,30,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+1993/94,12,Al-Yarmuk Al-Rawda,26,5,8,13,17,37,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+1993/94,13,Al-Sha'ab de Sanaa,26,3,6,17,17,56,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+1993/94,14,Al-Ahli de Taiz,26,2,6,18,8,37,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+1994/95,1,Al-Wahda de Sanaa,22,16,2,4,41,24,50,,campeao,RSSSF (com o campeão da lista em cima),
+1994/95,2,Al-Ahli de Sanaa,22,15,3,4,34,14,48,,,RSSSF (com o campeão da lista em cima),
+1994/95,3,Hassan Abyan,22,14,3,5,46,16,45,,,RSSSF (com o campeão da lista em cima),
+1994/95,4,Al-Tilal,22,12,3,7,38,25,39,,,RSSSF (com o campeão da lista em cima),
+1994/95,5,Al-Wahda de Áden,22,10,3,9,28,29,33,,,RSSSF (com o campeão da lista em cima),
+1994/95,6,Al-Shula,22,9,5,8,34,25,32,,,RSSSF (com o campeão da lista em cima),
+1994/95,7,Al-Zohra,22,8,4,10,23,28,28,,,RSSSF (com o campeão da lista em cima),
+1994/95,8,Shamsan,22,7,4,11,39,50,25,,,RSSSF (com o campeão da lista em cima),
+1994/95,9,Al-Ahli de Hodeida,22,5,7,10,22,34,22,,,RSSSF (com o campeão da lista em cima),
+1994/95,10,Al-Sha'ab Hadramaut,22,4,9,9,19,28,21,,,RSSSF (com o campeão da lista em cima),
+1994/95,11,Al-Taliya de Taiz,22,4,3,15,24,50,15,,rebaixado,RSSSF (com o campeão da lista em cima),
+1994/95,12,Al-Shorta de Áden,22,3,4,15,24,49,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+1996/97,1,Al-Wahda de Sanaa,22,12,6,4,34,17,42,,campeao,RSSSF (com o campeão da lista em cima),
+1996/97,2,Al-Tilal,22,11,6,5,42,24,39,,,RSSSF (com o campeão da lista em cima),
+1996/97,3,Al-Ahli de Hodeida,22,11,4,7,27,29,37,,,RSSSF (com o campeão da lista em cima),
+1996/97,4,Al-Shula,22,10,3,9,41,25,33,,,RSSSF (com o campeão da lista em cima),
+1996/97,5,Hassan Abyan,22,8,9,5,32,26,33,,,RSSSF (com o campeão da lista em cima),
+1996/97,6,Al-Zohra,22,10,2,10,28,28,32,,,RSSSF (com o campeão da lista em cima),
+1996/97,7,Al-Ittihad de Ibb,22,8,4,10,38,37,28,,,RSSSF (com o campeão da lista em cima),
+1996/97,8,Al-Ahli de Sanaa,22,7,7,8,23,26,28,,,RSSSF (com o campeão da lista em cima),
+1996/97,9,Al-Sha'ab Hadramaut,22,7,6,9,18,23,27,,,RSSSF (com o campeão da lista em cima),
+1996/97,10,Shamsan,22,6,8,8,32,51,26,,,RSSSF (com o campeão da lista em cima),
+1996/97,11,Al-Wahda de Áden,22,4,7,11,31,40,19,,rebaixado,RSSSF (com o campeão da lista em cima),
+1996/97,12,Al-Sha'ab de Sanaa,22,4,6,12,20,40,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+1997/98,1,Al-Wahda de Sanaa,22,16,2,4,55,21,50,,campeao,RSSSF (com o campeão da lista em cima),
+1997/98,2,Al-Ahli de Sanaa,22,14,4,4,46,13,46,,,RSSSF (com o campeão da lista em cima),
+1997/98,3,Al-Sha'ab de Ibb,22,14,3,5,44,25,45,,,RSSSF (com o campeão da lista em cima),
+1997/98,4,Hassan Abyan,22,13,3,6,41,25,42,,,RSSSF (com o campeão da lista em cima),
+1997/98,5,Al-Shula,22,12,5,5,42,32,41,,,RSSSF (com o campeão da lista em cima),
+1997/98,6,Al-Sha'ab Hadramaut,22,7,7,8,34,41,28,,,RSSSF (com o campeão da lista em cima),
+1997/98,7,Al-Tilal,22,8,3,11,38,42,27,,,RSSSF (com o campeão da lista em cima),
+1997/98,8,Al-Ittihad de Ibb,22,7,5,10,28,32,26,,,RSSSF (com o campeão da lista em cima),
+1997/98,9,Al-Zohra,22,7,3,12,26,34,24,,,RSSSF (com o campeão da lista em cima),
+1997/98,10,Al-Taliya de Taiz,22,5,3,14,25,56,18,,,RSSSF (com o campeão da lista em cima),
+1997/98,11,Al-Ahli de Hodeida,22,3,7,12,16,32,16,,rebaixado,RSSSF (com o campeão da lista em cima),
+1997/98,12,Shamsan,22,3,1,18,22,64,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+1998/99,1,Al-Ahli de Sanaa,26,22,2,2,54,11,68,,campeao,RSSSF (com o campeão da lista em cima),
+1998/99,2,Al-Wahda de Sanaa,26,17,3,6,49,21,54,,,RSSSF (com o campeão da lista em cima),
+1998/99,3,Al-Sha'ab de Ibb,26,15,4,7,47,30,49,,,RSSSF (com o campeão da lista em cima),
+1998/99,4,Al-Wahda de Áden,26,13,7,6,32,22,46,,,RSSSF (com o campeão da lista em cima),
+1998/99,5,Al-Tilal,26,12,7,7,52,35,43,,,RSSSF (com o campeão da lista em cima),
+1998/99,6,Al-Shula,26,11,5,10,40,34,38,,,RSSSF (com o campeão da lista em cima),
+1998/99,7,Al-Sha'ab Hadramaut,26,10,5,11,25,35,35,,,RSSSF (com o campeão da lista em cima),
+1998/99,8,Hassan Abyan,26,9,6,11,28,34,33,,,RSSSF (com o campeão da lista em cima),
+1998/99,9,Al-Saqr,26,7,9,10,31,31,30,,,RSSSF (com o campeão da lista em cima),
+1998/99,10,Al-Ittihad de Ibb,26,8,5,13,37,41,29,,,RSSSF (com o campeão da lista em cima),
+1998/99,11,Al-Zohra,26,7,8,11,23,33,29,,,RSSSF (com o campeão da lista em cima),
+1998/99,12,Al-Taliya de Taiz,26,8,3,15,29,45,27,,,RSSSF (com o campeão da lista em cima),
+1998/99,13,Al-Hilal de Hodeida,26,7,4,15,39,52,25,,rebaixado,RSSSF (com o campeão da lista em cima),
+1998/99,14,Al-Majd de Sanaa,26,1,2,23,22,84,5,,rebaixado,RSSSF (com o campeão da lista em cima),
+1999/00,1,Al-Ahli de Sanaa,14,9,3,2,31,12,30,,campeao,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),campeão
+1999/00,2,Al-Taliya de Taiz,14,7,3,4,19,17,24,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),vice
+1999/00,3,Al-Wahda de Sanaa,14,8,3,3,26,14,27,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),3º lugar
+1999/00,4,Al-Sha'ab Hadramaut,14,10,2,2,25,9,32,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),4º lugar
+1999/00,5,Al-Saqr,14,6,5,3,16,11,23,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+1999/00,6,Al-Ittihad de Ibb,14,6,3,5,19,14,21,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+1999/00,7,Al-Sha'ab de Ibb,14,7,2,5,15,17,23,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+1999/00,8,Al-Shula,14,6,3,5,20,18,21,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+1999/00,9,Al-Tilal,14,7,1,6,21,17,22,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+1999/00,10,Al-Zohra,14,5,5,4,16,15,20,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+1999/00,11,Al-Ahli de Hodeida,14,5,3,6,14,18,18,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+1999/00,12,Al-Wahda de Áden,14,3,4,7,14,20,13,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+1999/00,13,Al-Sha'ab de Sanaa,14,3,4,7,8,16,13,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 7º no grupo"
+1999/00,14,Hassan Abyan,14,2,5,7,10,19,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 7º no grupo"
+1999/00,15,Shamsan,14,3,3,8,13,28,12,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 8º no grupo"
+1999/00,16,Al-Sharara,14,0,1,13,6,28,1,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 8º no grupo"
+2000/01,1,Al-Ahli de Sanaa,30,20,8,2,66,26,68,,campeao,RSSSF (com o campeão da lista em cima),
+2000/01,2,Al-Sha'ab de Ibb,30,16,8,6,46,28,56,,,RSSSF (com o campeão da lista em cima),
+2000/01,3,Al-Tilal,30,14,12,4,40,28,54,,,RSSSF (com o campeão da lista em cima),
+2000/01,4,Al-Hilal de Hodeida,30,12,11,7,48,36,47,,,RSSSF (com o campeão da lista em cima),
+2000/01,5,Al-Sha'ab de Sanaa,30,11,12,7,45,34,45,,,RSSSF (com o campeão da lista em cima),
+2000/01,6,Al-Sha'ab Hadramaut,30,12,9,9,40,33,45,,,RSSSF (com o campeão da lista em cima),
+2000/01,7,Al-Saqr,30,11,11,8,38,36,44,,,RSSSF (com o campeão da lista em cima),
+2000/01,8,Al-Wahda de Sanaa,30,13,6,11,58,48,41,-4,,RSSSF (com o campeão da lista em cima),
+2000/01,9,Hassan Abyan,30,11,7,12,33,38,40,,,RSSSF (com o campeão da lista em cima),
+2000/01,10,Al-Taliya de Taiz,30,9,11,10,27,30,38,,,RSSSF (com o campeão da lista em cima),
+2000/01,11,Shabab Al-Jeel,30,10,7,13,38,49,37,,,RSSSF (com o campeão da lista em cima),
+2000/01,12,Al-Ittihad de Ibb,30,8,11,11,25,29,35,,,RSSSF (com o campeão da lista em cima),
+2000/01,13,Al-Shula,30,6,10,14,21,35,28,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000/01,14,Al-Wahda de Áden,30,7,5,18,25,48,26,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000/01,15,Al-Ahli de Hodeida,30,4,10,16,29,56,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2000/01,16,Al-Zohra,30,4,6,20,37,62,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002,1,Al-Wahda de Sanaa,26,20,4,2,46,18,64,,campeao,RSSSF (com o campeão da lista em cima),
+2002,2,Al-Ahli de Sanaa,26,15,7,4,46,20,52,,,RSSSF (com o campeão da lista em cima),
+2002,3,Al-Sha'ab de Ibb,26,11,9,6,35,25,42,,,RSSSF (com o campeão da lista em cima),
+2002,4,Al-Hilal de Hodeida,26,12,6,8,38,30,42,,,RSSSF (com o campeão da lista em cima),
+2002,5,Al-Sha'ab Hadramaut,26,11,5,10,31,26,38,,,RSSSF (com o campeão da lista em cima),
+2002,6,Al-Tilal,26,10,8,8,33,36,38,,,RSSSF (com o campeão da lista em cima),
+2002,7,Shabab Al-Jeel,26,9,8,9,29,30,35,,,RSSSF (com o campeão da lista em cima),
+2002,8,Hassan Abyan,26,9,7,10,35,37,34,,,RSSSF (com o campeão da lista em cima),
+2002,9,Al-Saqr,26,8,8,10,25,23,32,,,RSSSF (com o campeão da lista em cima),
+2002,10,Al-Sha'ab de Sanaa,26,8,7,11,27,31,31,,,RSSSF (com o campeão da lista em cima),
+2002,11,Al-Ittihad de Ibb,26,8,5,13,34,35,29,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002,12,Al-Shabab de Al-Bayda,26,7,7,12,23,34,28,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002,13,Al-Taawun de Ba'dan,26,5,4,17,18,41,19,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002,14,Al-Taliya de Taiz,26,4,5,17,17,51,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002/03,1,Al-Sha'ab de Ibb,22,14,4,4,37,15,46,,campeao,RSSSF (com o campeão da lista em cima),
+2002/03,2,Al-Tilal,22,13,4,5,36,20,43,,,RSSSF (com o campeão da lista em cima),
+2002/03,3,Al-Hilal de Hodeida,22,9,9,4,22,19,36,,,RSSSF (com o campeão da lista em cima),
+2002/03,4,Al-Sha'ab Hadramaut,22,8,8,6,25,23,32,,,RSSSF (com o campeão da lista em cima),
+2002/03,5,Al-Ahli de Sanaa,22,7,8,7,22,20,29,,,RSSSF (com o campeão da lista em cima),
+2002/03,6,Al-Wahda de Sanaa,22,7,6,9,34,29,27,,,RSSSF (com o campeão da lista em cima),
+2002/03,7,Al-Saqr,22,7,5,10,22,25,26,,,RSSSF (com o campeão da lista em cima),
+2002/03,8,Hassan Abyan,22,6,7,9,25,29,25,,,RSSSF (com o campeão da lista em cima),
+2002/03,9,22 May,22,5,10,7,24,28,25,,,RSSSF (com o campeão da lista em cima),
+2002/03,10,Al-Ahli de Hodeida,22,5,9,8,22,29,24,,,RSSSF (com o campeão da lista em cima),
+2002/03,11,Al-Sha'ab de Sanaa,22,5,8,9,23,28,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002/03,12,Shabab Al-Jeel,22,5,4,13,22,49,19,,rebaixado,RSSSF (com o campeão da lista em cima),
+2003/04,1,Al-Sha'ab de Ibb,22,13,7,2,29,13,46,,campeao,RSSSF (com o campeão da lista em cima),
+2003/04,2,Al-Ahli de Sanaa,22,14,2,6,47,25,44,,,RSSSF (com o campeão da lista em cima),
+2003/04,3,Al-Tilal,22,12,3,7,32,24,39,,,RSSSF (com o campeão da lista em cima),
+2003/04,4,Al-Wahda de Sanaa,22,11,4,7,32,25,37,,,RSSSF (com o campeão da lista em cima),
+2003/04,5,Al-Hilal de Hodeida,22,10,6,6,29,23,36,,,RSSSF (com o campeão da lista em cima),
+2003/04,6,22 May,22,9,3,10,36,32,30,,,RSSSF (com o campeão da lista em cima),
+2003/04,7,Al-Shabab de Al-Bayda,22,7,7,8,29,31,28,,,RSSSF (com o campeão da lista em cima),
+2003/04,8,Al-Saqr,22,5,9,8,28,26,24,,,RSSSF (com o campeão da lista em cima),
+2003/04,9,Al-Sha'ab Hadramaut,22,6,6,10,18,26,24,,,RSSSF (com o campeão da lista em cima),
+2003/04,10,Al-Yarmuk Al-Rawda,22,6,4,12,23,32,22,,,RSSSF (com o campeão da lista em cima),
+2003/04,11,Hassan Abyan,22,5,4,13,22,32,19,,rebaixado,RSSSF (com o campeão da lista em cima),
+2003/04,12,Al-Ahli de Hodeida,22,4,5,13,10,46,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005,1,Al-Tilal,26,16,6,4,47,25,54,,campeao,RSSSF (com o campeão da lista em cima),
+2005,2,Al-Saqr,26,13,8,5,41,23,47,,,RSSSF (com o campeão da lista em cima),
+2005,3,Al-Ahli de Sanaa,26,12,9,5,42,25,45,,,RSSSF (com o campeão da lista em cima),
+2005,4,Al-Sha'ab de Ibb,26,12,8,6,40,25,44,,,RSSSF (com o campeão da lista em cima),
+2005,5,Al-Hilal de Hodeida,26,10,9,7,44,33,39,,,RSSSF (com o campeão da lista em cima),
+2005,6,Al-Sha'ab Hadramaut,26,10,6,10,40,33,36,,,RSSSF (com o campeão da lista em cima),
+2005,7,Shabab Al-Jeel,26,9,6,11,34,41,33,,,RSSSF (com o campeão da lista em cima),
+2005,8,Al-Shula,26,7,11,8,32,33,32,,,RSSSF (com o campeão da lista em cima),
+2005,9,22 May,26,9,5,12,35,44,32,,,RSSSF (com o campeão da lista em cima),
+2005,10,Al-Wahda de Sanaa,26,8,7,11,37,44,31,,,RSSSF (com o campeão da lista em cima),
+2005,11,Al-Yarmuk Al-Rawda,26,9,4,13,31,40,31,,,RSSSF (com o campeão da lista em cima),
+2005,12,Al-Ittihad de Ibb,26,7,7,12,24,44,28,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005,13,Al-Shabab de Al-Bayda,26,7,5,14,26,41,26,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005,14,Al-Sha'ab de Sanaa,26,3,9,14,17,39,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006,1,Al-Saqr,26,16,7,3,49,20,55,,campeao,RSSSF (com o campeão da lista em cima),
+2006,2,Al-Sha'ab de Ibb,26,14,6,6,51,32,48,,,RSSSF (com o campeão da lista em cima),
+2006,3,Al-Tilal,26,13,4,9,42,35,43,,,RSSSF (com o campeão da lista em cima),
+2006,4,Al-Ahli de Sanaa,26,12,6,8,44,35,42,,,RSSSF (com o campeão da lista em cima),
+2006,5,Al-Hilal de Hodeida,26,11,7,8,45,37,40,,,RSSSF (com o campeão da lista em cima),
+2006,6,Hassan Abyan,26,11,7,8,29,25,40,,,RSSSF (com o campeão da lista em cima),
+2006,7,Al-Rasheed de Taiz,26,11,4,11,27,30,37,,,RSSSF (com o campeão da lista em cima),
+2006,8,Al-Sha'ab Hadramaut,26,10,5,11,31,45,35,,,RSSSF (com o campeão da lista em cima),
+2006,9,Al-Shula,26,8,10,8,31,29,34,,,RSSSF (com o campeão da lista em cima),
+2006,10,Al-Yarmuk Al-Rawda,26,9,7,10,28,32,34,,,RSSSF (com o campeão da lista em cima),
+2006,11,Al-Tadamun de Shabwa,26,10,2,14,35,45,32,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006,12,Shabab Al-Jeel,26,7,6,13,29,37,27,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006,13,22 May,26,5,5,16,29,49,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006,14,Al-Taawun de Ba'dan,26,4,6,16,33,52,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007,1,Al-Ahli de Sanaa,26,12,12,2,39,9,48,,campeao,RSSSF (com o campeão da lista em cima),
+2007,2,Hassan Abyan,26,14,3,9,31,36,45,,,RSSSF (com o campeão da lista em cima),
+2007,3,Al-Saqr,26,12,7,7,41,25,43,,,RSSSF (com o campeão da lista em cima),
+2007,4,Al-Sha'ab de Ibb,26,11,6,9,32,27,39,,,RSSSF (com o campeão da lista em cima),
+2007,5,Al-Sha'ab Hadramaut,26,11,4,11,27,27,37,,,RSSSF (com o campeão da lista em cima),
+2007,6,Al-Yarmuk Al-Rawda,26,8,12,6,26,18,36,,,RSSSF (com o campeão da lista em cima),
+2007,7,Al-Hilal de Hodeida,26,10,6,10,35,32,36,,,RSSSF (com o campeão da lista em cima),
+2007,8,Al-Rasheed de Taiz,26,9,8,9,21,19,35,,,RSSSF (com o campeão da lista em cima),
+2007,9,Al-Shula,26,8,11,7,27,30,35,,,RSSSF (com o campeão da lista em cima),
+2007,10,Al-Tilal,26,8,10,8,30,23,34,,,RSSSF (com o campeão da lista em cima),
+2007,11,Al-Wahda de Sanaa,26,10,4,12,31,34,34,,,RSSSF (com o campeão da lista em cima),
+2007,12,Al-Ittihad de Ibb,26,8,9,9,27,28,33,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007,13,Al-Shabab de Al-Bayda,26,5,7,14,27,45,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007,14,Al-Nasir de Al-Dhale,26,4,5,17,16,57,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,1,Al-Hilal de Hodeida,26,16,3,7,36,17,51,,campeao,RSSSF (com o campeão da lista em cima),
+2007/08,2,Al-Ahli de Sanaa,26,11,10,5,38,23,43,,,RSSSF (com o campeão da lista em cima),
+2007/08,3,Al-Shula,26,13,4,9,39,32,43,,,RSSSF (com o campeão da lista em cima),
+2007/08,4,Al-Saqr,26,11,8,7,33,26,41,,,RSSSF (com o campeão da lista em cima),
+2007/08,5,Al-Sha'ab Hadramaut,26,11,7,8,23,22,40,,,RSSSF (com o campeão da lista em cima),
+2007/08,6,Al-Yarmuk Al-Rawda,26,11,6,9,20,19,39,,,RSSSF (com o campeão da lista em cima),
+2007/08,7,Hassan Abyan,26,10,7,9,31,34,37,,,RSSSF (com o campeão da lista em cima),
+2007/08,8,Al-Sha'ab de Ibb,26,10,5,11,30,29,35,,,RSSSF (com o campeão da lista em cima),
+2007/08,9,Al-Rasheed de Taiz,26,10,4,12,34,33,34,,,RSSSF (com o campeão da lista em cima),
+2007/08,10,Al-Wahda de Áden,26,10,4,12,23,29,34,,,RSSSF (com o campeão da lista em cima),
+2007/08,11,Al-Wahda de Sanaa,26,8,8,10,29,29,32,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,12,Shabab Al-Jeel,26,7,8,11,28,37,29,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,13,Al-Ahli de Taiz,26,5,11,10,20,34,26,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,14,22 May,26,4,5,17,17,37,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2008/09,1,Al-Hilal de Hodeida,26,17,5,4,37,12,56,,campeao,RSSSF (com o campeão da lista em cima),
+2008/09,2,Al-Ahli de Sanaa,26,17,4,5,48,24,55,,,RSSSF (com o campeão da lista em cima),
+2008/09,3,Al-Saqr,26,11,10,5,31,20,43,,,RSSSF (com o campeão da lista em cima),
+2008/09,4,Al-Shula,26,9,9,8,32,31,36,,,RSSSF (com o campeão da lista em cima),
+2008/09,5,Al-Wahda de Áden,26,10,6,10,27,34,36,,,RSSSF (com o campeão da lista em cima),
+2008/09,6,Al-Shabab de Al-Bayda,26,8,10,8,27,18,34,,,RSSSF (com o campeão da lista em cima),
+2008/09,7,Al-Yarmuk Al-Rawda,26,8,10,8,21,20,34,,,RSSSF (com o campeão da lista em cima),
+2008/09,8,Al-Sha'ab de Ibb,26,7,12,7,28,25,33,,,RSSSF (com o campeão da lista em cima),
+2008/09,9,Al-Tilal,26,8,9,9,21,27,33,,,RSSSF (com o campeão da lista em cima),
+2008/09,10,Al-Ittihad de Ibb,26,7,11,8,20,21,32,,,RSSSF (com o campeão da lista em cima),
+2008/09,11,Al-Sha'ab Hadramaut,26,8,6,12,32,33,30,,rebaixado,RSSSF (com o campeão da lista em cima),
+2008/09,12,Hassan Abyan,26,7,9,10,22,28,30,,rebaixado,RSSSF (com o campeão da lista em cima),
+2008/09,13,Al-Rasheed de Taiz,26,3,11,12,9,34,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+2008/09,14,Al-Sha'ab de Sanaa,26,3,6,17,20,48,15,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,1,Al-Saqr,26,16,4,6,43,23,52,,campeao,RSSSF (com o campeão da lista em cima),
+2009/10,2,Al-Tilal,26,14,5,7,43,26,47,,,RSSSF (com o campeão da lista em cima),
+2009/10,3,Al-Shabab de Al-Bayda,26,14,2,10,31,23,44,,,RSSSF (com o campeão da lista em cima),
+2009/10,4,Al-Ahli de Sanaa,26,12,7,7,29,23,43,,,RSSSF (com o campeão da lista em cima),
+2009/10,5,Al-Ahli de Taiz,26,13,2,11,34,32,41,,,RSSSF (com o campeão da lista em cima),
+2009/10,6,Al-Urooba de Zabid,26,12,3,11,36,30,39,,,RSSSF (com o campeão da lista em cima),
+2009/10,7,Al-Wahda de Sanaa,26,9,10,7,28,24,37,,,RSSSF (com o campeão da lista em cima),
+2009/10,8,Al-Ittihad de Ibb,26,9,9,8,22,25,36,,,RSSSF (com o campeão da lista em cima),
+2009/10,9,Al-Sha'ab de Ibb,26,8,7,11,29,30,31,,,RSSSF (com o campeão da lista em cima),
+2009/10,10,Al-Hilal de Hodeida,26,9,4,13,26,31,31,,,RSSSF (com o campeão da lista em cima),
+2009/10,11,Al-Shula,26,7,9,10,25,39,30,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,12,Al-Wahda de Áden,26,8,4,14,23,39,28,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,13,Al-Salam de Al-Garfa,26,5,12,9,27,33,27,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,14,Al-Yarmuk Al-Rawda,26,4,6,16,26,44,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2010/11,1,Al-Urooba de Zabid,20,13,5,2,36,18,44,,campeao,RSSSF (com o campeão da lista em cima),
+2010/11,2,Al-Tilal,20,10,5,5,28,19,35,,,RSSSF (com o campeão da lista em cima),
+2010/11,3,Al-Ahli de Sanaa,20,9,4,7,27,17,31,,,RSSSF (com o campeão da lista em cima),
+2010/11,4,Al-Sha'ab de Sanaa,20,8,5,7,19,23,29,,,RSSSF (com o campeão da lista em cima),
+2010/11,5,Al-Hilal de Hodeida,20,7,7,6,18,17,28,,,RSSSF (com o campeão da lista em cima),
+2010/11,6,Al-Sha'ab Hadramaut,20,7,6,7,17,22,27,,,RSSSF (com o campeão da lista em cima),
+2010/11,7,Al-Ittihad de Ibb,20,7,5,8,22,22,26,,,RSSSF (com o campeão da lista em cima),
+2010/11,8,Al-Sha'ab de Ibb,20,6,6,8,15,23,24,,,RSSSF (com o campeão da lista em cima),
+2010/11,9,Al-Ahli de Taiz,20,5,8,7,13,14,23,,,RSSSF (com o campeão da lista em cima),
+2010/11,10,Al-Shabab de Al-Bayda,20,5,7,8,21,24,22,,,RSSSF (com o campeão da lista em cima),
+2010/11,11,Al-Wahda de Sanaa,20,3,2,15,10,27,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,1,Al-Sha'ab de Ibb,26,13,9,4,39,20,48,,campeao,RSSSF (com o campeão da lista em cima),
+2011/12,2,Al-Ittihad de Ibb,26,14,6,6,28,20,48,,,RSSSF (com o campeão da lista em cima),
+2011/12,3,Al-Urooba de Zabid,26,13,7,6,38,20,46,,,RSSSF (com o campeão da lista em cima),
+2011/12,4,Al-Ahli de Sanaa,26,12,7,7,34,29,43,,,RSSSF (com o campeão da lista em cima),
+2011/12,5,Al-Hilal de Hodeida,26,11,7,8,31,30,40,,,RSSSF (com o campeão da lista em cima),
+2011/12,6,Al-Sha'ab Hadramaut,26,11,5,10,31,30,38,,,RSSSF (com o campeão da lista em cima),
+2011/12,7,Al-Taliya de Taiz,26,11,4,11,27,22,37,,,RSSSF (com o campeão da lista em cima),
+2011/12,8,Al-Shula,26,9,9,8,29,19,36,,,RSSSF (com o campeão da lista em cima),
+2011/12,9,Al-Wahda de Áden,26,10,4,12,31,34,34,,,RSSSF (com o campeão da lista em cima),
+2011/12,10,Al-Tilal,26,8,9,9,20,26,33,,,RSSSF (com o campeão da lista em cima),
+2011/12,11,Al-Shabab de Al-Bayda,26,9,4,13,27,38,31,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,12,Al-Sha'ab de Sanaa,26,7,5,14,16,28,26,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,13,Al-Ahli de Taiz,26,5,8,13,25,35,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,14,Najm Saba,26,4,6,16,16,41,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013,1,Al-Yarmuk Al-Rawda,26,14,7,5,35,17,49,,campeao,RSSSF (com o campeão da lista em cima),
+2013,2,Al-Sha'ab Hadramaut,26,14,4,8,42,29,46,,,RSSSF (com o campeão da lista em cima),
+2013,3,Al-Saqr,26,12,10,4,35,24,46,,,RSSSF (com o campeão da lista em cima),
+2013,4,Al-Ahli de Sanaa,26,12,5,9,40,31,41,,,RSSSF (com o campeão da lista em cima),
+2013,5,Al-Urooba de Zabid,26,10,8,8,31,24,38,,,RSSSF (com o campeão da lista em cima),
+2013,6,Al-Sha'ab de Ibb,26,10,7,9,31,33,37,,,RSSSF (com o campeão da lista em cima),
+2013,7,Al-Rasheed de Taiz,26,9,9,8,25,22,36,,,RSSSF (com o campeão da lista em cima),
+2013,8,Al-Ittihad de Ibb,26,10,6,10,35,38,36,,,RSSSF (com o campeão da lista em cima),
+2013,9,Al-Tilal,26,9,8,9,35,32,35,,,RSSSF (com o campeão da lista em cima),
+2013,10,Al-Hilal de Hodeida,26,10,5,11,27,35,35,,,RSSSF (com o campeão da lista em cima),
+2013,11,Al-Wahda de Sanaa,26,8,6,12,34,32,30,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013,12,Al-Shula,26,7,7,12,29,39,28,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013,13,Al-Wahda de Áden,26,5,11,10,27,38,26,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013,14,Al-Taliya de Taiz,26,2,7,17,19,51,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013/14,1,Al-Saqr,26,20,5,1,50,14,65,,campeao,RSSSF (com o campeão da lista em cima),
+2013/14,2,Al-Ahli de Sanaa,26,17,4,5,45,25,55,,,RSSSF (com o campeão da lista em cima),
+2013/14,3,Al-Tilal,26,12,7,7,41,23,43,,,RSSSF (com o campeão da lista em cima),
+2013/14,4,Al-Urooba de Zabid,26,10,10,6,22,15,40,,,RSSSF (com o campeão da lista em cima),
+2013/14,5,Al-Ittihad de Ibb,26,10,10,6,31,30,40,,,RSSSF (com o campeão da lista em cima),
+2013/14,6,Al-Yarmuk Al-Rawda,26,10,8,8,38,28,38,,,RSSSF (com o campeão da lista em cima),
+2013/14,7,Shabab Al-Jeel,26,9,10,7,31,27,37,,,RSSSF (com o campeão da lista em cima),
+2013/14,8,Al-Sha'ab Hadramaut,26,9,7,10,36,33,34,,,RSSSF (com o campeão da lista em cima),
+2013/14,9,Al-Hilal de Hodeida,26,8,10,8,28,35,34,,,RSSSF (com o campeão da lista em cima),
+2013/14,10,Al-Sha'ab de Ibb,26,9,6,11,29,30,33,,,RSSSF (com o campeão da lista em cima),
+2013/14,11,Al-Sha'ab de Sanaa,26,5,8,13,15,35,23,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013/14,12,Al-Rasheed de Taiz,26,4,8,14,16,36,20,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013/14,13,Al-Ahli de Taiz,26,3,8,15,17,36,17,,rebaixado,RSSSF (com o campeão da lista em cima),
+2013/14,14,22 May,26,3,5,18,22,54,14,,rebaixado,RSSSF (com o campeão da lista em cima),
+2014/15,1,Al-Ahli de Sanaa,16,10,3,3,29,15,33,,,RSSSF,
+2014/15,2,Al-Saqr,17,9,5,3,28,16,32,,,RSSSF,
+2014/15,3,Al-Sha'ab de Ibb,16,7,6,3,22,11,27,,,RSSSF,
+2014/15,4,Al-Tilal,15,6,4,5,21,18,22,,,RSSSF,
+2014/15,5,Al-Wahda de Sanaa,16,5,6,5,16,15,21,,,RSSSF,
+2014/15,6,Al-Urooba de Zabid,17,5,6,6,18,18,21,,,RSSSF,
+2014/15,7,Al-Ittihad de Ibb,15,7,0,8,18,24,21,,,RSSSF,
+2014/15,8,Al-Yarmuk Al-Rawda,15,5,5,5,20,14,20,,,RSSSF,
+2014/15,9,Al-Hilal de Hodeida,16,5,5,6,26,21,20,,,RSSSF,
+2014/15,10,Al-Shula,16,4,8,4,18,21,20,,,RSSSF,
+2014/15,11,Fahman,16,5,4,7,13,17,19,,,RSSSF,
+2014/15,12,Al-Sha'ab Hadramaut,14,4,5,5,15,18,17,,,RSSSF,
+2014/15,13,Shabab Al-Jeel,17,4,4,9,14,26,16,,,RSSSF,
+2014/15,14,Al-Wahda de Áden,14,2,3,9,11,35,9,,,RSSSF,
+2019/20,1,Al-Sha'ab Hadramaut,7,5,2,0,14,2,17,,campeao,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),campeão
+2019/20,2,Al-Wahda de Áden,7,6,1,0,19,3,19,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),vice
+2019/20,3,Al-Ahli de Taiz,6,4,2,0,8,3,14,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),semifinalista
+2019/20,4,Al-Tilal,7,6,1,0,18,4,19,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),semifinalista
+2019/20,5,Al-Ahli de Sanaa,6,3,1,2,12,5,10,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase final, 3º no grupo"
+2019/20,6,Al-Hilal de Hodeida,6,2,3,1,9,5,9,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase final, 3º no grupo"
+2019/20,7,Al-Yarmuk Al-Rawda,6,2,1,3,8,10,7,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase final, 4º no grupo"
+2019/20,8,Al-Ittihad de Ibb,5,1,1,3,4,9,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase final, 4º no grupo"
+2019/20,9,Al-Ahli de Hodeida,3,2,1,0,5,3,7,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 1º no grupo"
+2019/20,10,Al-Shabab de Al-Bayda,3,2,0,1,7,5,6,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 1º no grupo"
+2019/20,11,Al-Sha'ab de Ibb,2,1,1,0,5,1,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 1º no grupo"
+2019/20,12,Al-Tadamun Hadramaut,4,2,2,0,9,1,8,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 2º no grupo"
+2019/20,13,Al-Wahda de Sanaa,3,2,0,1,7,4,6,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 2º no grupo"
+2019/20,14,Shabab Al-Mansoura,3,2,0,1,4,4,6,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 2º no grupo"
+2019/20,15,Al-Taliya de Taiz,3,1,1,1,4,3,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 2º no grupo"
+2019/20,16,Al-Khanfar,2,1,0,1,7,5,3,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 2º no grupo"
+2019/20,17,Al-Salam de Al-Garfa,4,1,2,1,4,6,5,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,18,22 May,3,1,1,1,10,5,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,19,Al-Sha'ab de Sanaa,3,1,1,1,5,4,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,20,Shamsan,3,1,0,2,4,2,3,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,21,Shabab Al-Babs,3,1,0,2,3,6,3,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,22,Al-Ain (Iêmen),3,1,0,2,2,7,3,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,23,Al-Rasheed de Taiz,3,0,2,1,3,5,2,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,24,Al-Tadamun (Iêmen),2,0,0,2,2,8,0,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 3º no grupo"
+2019/20,25,Al-Shibam,4,1,1,2,5,9,4,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,26,Fahman,2,1,0,1,1,2,3,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,27,Al-Shula,3,0,1,2,3,5,1,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,28,Al-Urooba de Zabid,3,0,1,2,5,8,1,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,29,Al-Saqr,3,0,1,2,1,4,1,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,30,Shabab Al-Jeel,3,0,0,3,3,7,0,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,31,Al-Fath (Iêmen),3,0,0,3,2,17,0,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 4º no grupo"
+2019/20,32,Al-Nasr de Áden,3,0,1,2,2,6,1,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 5º no grupo"
+2019/20,33,Al-Jazaa,4,0,0,4,2,14,0,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 5º no grupo"
+2019/20,34,Al-Intilaq (Iêmen),3,0,0,3,2,17,0,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"fase classificatória, 5º no grupo"
+2021,1,Fahman,10,4,3,3,16,12,15,,campeao,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),campeão
+2021,2,Al-Wahda de Sanaa,10,6,2,2,14,8,20,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),vice
+2021,3,Al-Ahli de Sanaa,8,5,1,2,10,4,16,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),3º lugar
+2021,4,Al-Saqr,8,3,2,3,8,8,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),4º lugar
+2021,5,Al-Sha'ab Hadramaut,10,3,6,1,8,5,15,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+2021,6,Al-Hilal de Hodeida,8,3,2,3,8,9,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+2021,7,Al-Urooba de Zabid,10,3,3,4,13,15,12,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+2021,8,Al-Yarmuk Al-Rawda,8,2,3,3,8,12,9,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+2021,9,Al-Ittihad de Ibb,10,2,5,3,8,10,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+2021,10,Al-Sha'ab de Ibb,8,2,2,4,8,9,8,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+2021,11,Shabab Al-Jeel,10,0,5,5,7,16,5,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+2023/24,1,Al-Ahli de Sanaa,10,8,1,1,21,2,25,,campeao,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),campeão
+2023/24,2,Al-Tadamun Hadramaut,10,5,3,2,14,10,18,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),vice
+2023/24,3,Al-Sha'ab Hadramaut,10,5,3,2,16,10,18,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),3º lugar
+2023/24,4,Al-Wahda de Sanaa,10,6,3,1,13,8,21,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),4º lugar
+2023/24,5,Fahman,10,4,2,4,17,12,14,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+2023/24,6,Al-Urooba de Zabid,10,3,4,3,13,10,13,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 3º no grupo"
+2023/24,7,Al-Salam de Al-Garfa,10,3,2,5,13,13,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+2023/24,8,Al-Ittihad de Ibb,10,3,2,5,8,12,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 4º no grupo"
+2023/24,9,Al-Hilal de Hodeida,10,2,5,3,5,14,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+2023/24,10,Al-Yarmuk Al-Rawda,10,3,2,5,7,17,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 5º no grupo"
+2023/24,11,Al-Sha'ab de Ibb,10,2,2,6,13,19,8,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"
+2023/24,12,Al-Samoon,10,1,1,8,6,19,4,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 6º no grupo"

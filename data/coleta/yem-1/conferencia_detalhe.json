@@ -1,0 +1,436 @@
+[
+{
+"temporada": "1990/91",
+"difs": [],
+"obs": [
+"primeira liga do Iêmen unificado: 16 clubes do Norte e 16 do Sul em 4 grupos de 8 (4 de cada lado em cada grupo; jogados de 01/11/1990 a 15/03/1991; a RSSSF só tem as tabelas), os campeões dos grupos nas semifinais, a disputa do 3º lugar e a final em ida e volta; os 4 primeiros de cada grupo formaram a 1ª divisão de 1991/92",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "4 grupos de 8 em turno e returno (só as tabelas), as semifinais, a disputa do 3º lugar e a final dos campeões dos grupos, em ida e volta"
+},
+{
+"temporada": "1991/92",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final e um resultado solto (\"Tilal Aden 9-1 Samoun\", a maior goleada); temporada de 14/11/1991 a 25/09/1992; 2 pontos por vitória"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (1 dos 240 jogos)"
+},
+{
+"temporada": "1993/94",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final e um resultado solto (\"Shamsan Aden 7-0 Al-Shaab Sanaa\", a maior goleada); temporada de 26/08/1993 a 12/11/1994; 2 pontos por vitória; não houve liga em 1992/93"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (1 dos 182 jogos)"
+},
+{
+"temporada": "1994/95",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final e dois resultados soltos; primeira temporada com 3 pontos por vitória (\"introduction of 3 points/win\"); de 13/04/1995 a 30/09/1995"
+],
+"conf": {
+"tabela da Wikipédia": [
+12,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (2 dos 132 jogos)"
+},
+{
+"temporada": "1996/97",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final e dois jogos da última rodada (\"Final Round\"); de 05/09/1996 a 14/03/1997; não houve liga em 1995/96 (só a copa)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (2 dos 132 jogos)"
+},
+{
+"temporada": "1997/98",
+"difs": [
+"tabela RSSSF x Wikipédia, Al-Wahda de Sanaa: 22 16-2-4 55-21 x 22 15-3-4 56-21",
+"tabela RSSSF x Wikipédia, Al-Ahli de Sanaa: 22 14-4-4 46-13 x 22 14-5-3 46-13",
+"tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 22 14-3-5 44-25 x 22 13-4-5 42-26",
+"tabela RSSSF x Wikipédia, Hassan Abyan: 22 13-3-6 41-25 x 22 12-4-6 37-26",
+"tabela RSSSF x Wikipédia, Al-Shula: 22 12-5-5 42-32 x 22 13-5-4 46-28",
+"tabela RSSSF x Wikipédia, Al-Sha'ab Hadramaut: 22 7-7-8 34-41 x 22 7-7-8 35-38",
+"tabela RSSSF x Wikipédia, Al-Ittihad de Ibb: 22 7-5-10 28-32 x 22 7-5-10 28-33",
+"tabela RSSSF x Wikipédia, Al-Zohra: 22 7-3-12 26-34 x 22 7-3-12 27-33",
+"tabela RSSSF x Wikipédia, Al-Taliya de Taiz: 22 5-3-14 25-56 x 22 5-3-14 23-56",
+"tabela RSSSF x Wikipédia, Al-Ahli de Hodeida: 22 3-7-12 16-32 x 22 3-7-12 15-31"
+],
+"obs": [
+"a RSSSF só tem a tabela final e 7 jogos (a abertura, um jogo de fevereiro e os 5 da 18ª rodada); os da 19ª rodada vêm só com o vencedor (\"bt\", \"drw\"), sem o placar, e ficam de fora",
+"a tabela da Wikipédia difere em 10 das 12 linhas (outra versão da tabela final, que põe o Al-Shula em 3º, como a lista de campeões dela; a RSSSF põe o Al-Sha'ab de Ibb): fica a da RSSSF, a fonte das tabelas de todas as temporadas; a RSSSF não tem os jogos para decidir",
+"a lista de campeões da Wikipédia põe o Al-Shula como 3º; a tabela da RSSSF dá o Al-Sha'ab de Ibb (3º)",
+"correção na página da RSSSF: 1ª rodada, Al-Ahli de Sanaa 1-1 Al-Sha'ab de Ibb: a nota da disputa de pênaltis (sem valor na tabela) vem na linha de baixo, entre colchetes, no lugar dos autores; passa para a observação do jogo"
+],
+"conf": {
+"tabela da Wikipédia": [
+2,
+10
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (7 dos 132 jogos)"
+},
+{
+"temporada": "1998/99",
+"difs": [],
+"obs": [
+"a RSSSF tem todas as rodadas, mas 31 jogos vêm sem o resultado (\"-\" e \"ppd\", da 14ª rodada em diante); a maior parte das rodadas só com o intervalo dos dias (\"[Dec 4,5]\"), sem a data de cada jogo",
+"1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"a tabela da Wikipédia é parcial (138 jogos; a da RSSSF tem 182): não confere"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (139 dos 182 jogos)"
+},
+{
+"temporada": "1999/00",
+"difs": [],
+"obs": [
+"os 2 últimos de cada grupo jogaram a repescagem (\"Relegation Playoffs\", 23/04/2000: Hassan Abyan 2-1 Shamsan e Al-Sharara 0-3 Al-Sha'ab de Sanaa), que fica de fora; o Al-Sharara e o Shamsan caíram; a maior parte das rodadas só com o intervalo dos dias, sem a data de cada jogo",
+"4 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"a Wikipédia chama a temporada de 1999–2000",
+"correção na página da RSSSF: 4ª rodada, grupo 1: \"Sha'ab  S\" com dois espaços (o Al-Sha'ab de Sanaa, o único Sha'ab do grupo 1)"
+],
+"conf": {
+"ogol": [
+2,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "dois grupos de 8 em turno e returno e o playoff do título dos 2 primeiros de cada grupo (semifinais, disputa do 3º lugar e final, em ida e volta)"
+},
+{
+"temporada": "2000/01",
+"difs": [],
+"obs": [
+"a RSSSF tem as rodadas 1 a 15 (com jogos adiados, \"ppd\") e jogos soltos das rodadas 16 a 18 e 24: 119 dos 240 jogos; o Al-Wahda de Sanaa perdeu 4 pontos (\"[-4]\" na tabela)",
+"a tabela da Wikipédia é parcial (107 jogos; a da RSSSF tem 240): não confere",
+"Al-Wahda de Sanaa: -4 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (119 dos 240 jogos)"
+},
+{
+"temporada": "2002",
+"difs": [],
+"obs": [
+"a RSSSF tem todas as rodadas, mas 15 jogos vêm sem o resultado (\"-\")",
+"1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"a tabela da Wikipédia é parcial (167 jogos; a da RSSSF tem 182): não confere",
+"a Wikipédia chama a temporada de 2001–02",
+"a lista de campeões da Wikipédia põe o Al-Hilal de Hodeida como 3º; a tabela da RSSSF dá o Al-Sha'ab de Ibb (3º)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (167 dos 182 jogos)"
+},
+{
+"temporada": "2002/03",
+"difs": [
+"tabela, Al-Ahli de Sanaa: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 8, 'derrotas': 7, 'gols_pro': 22, 'gols_contra': 20}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 8, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 19}",
+"tabela, Al-Ahli de Hodeida: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 9, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 29}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 9, 'derrotas': 9, 'gols_pro': 21, 'gols_contra': 30}"
+],
+"obs": [
+"a tabela da RSSSF do Al-Ahli de Sanaa (7-8-7, 22-20) e do Al-Ahli de Hodeida (5-9-8, 22-29) fecha com os jogos se o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada for 1-0; a lista da rodada dá 0-1 (o placar invertido) e não há outra fonte com o jogo: fica o placar da lista",
+"28 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"correção na página da RSSSF: o nome do autor com \"_\" no lugar do hífen (erro de digitação)"
+],
+"conf": {
+"tabela da Wikipédia": [
+12,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2003/04",
+"difs": [],
+"obs": [
+"3 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)"
+],
+"conf": {
+"tabela da Wikipédia": [
+12,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2005",
+"difs": [],
+"obs": [
+"o 10º e o 11º (Al-Wahda de Sanaa e Al-Yarmuk Al-Rawda) jogaram a repescagem (\"Relegation Playoff\"), que fica de fora",
+"1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"a Wikipédia chama a temporada de 2004–05",
+"correção na página da RSSSF: 17ª rodada: \"Shabab H\" é o Al-Sha'ab Hadramaut (\"Sha'ab H\" nas outras rodadas); com o \"Shabab\", o Shabab Al-Jeel ficaria com 27 jogos e o Al-Sha'ab Hadramaut com 25, e com o Al-Sha'ab Hadramaut as duas linhas da tabela da RSSSF fecham (26 jogos cada)"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2006",
+"difs": [],
+"obs": [
+"os 4 jogos da 1ª rodada em que um dos clubes não compareceu (\"dns\") foram dados (3-0 ou 0-3); o Al-Taawun x Shabab Al-Jeel tinha sido dado como 1-3 (\"earlier reported 1-3\")",
+"4 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"a Wikipédia chama a temporada de 2005–06"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2007",
+"difs": [
+"tabela RSSSF x Wikipédia, Al-Sha'ab Hadramaut: 26 11-4-11 27-27 x 26 11-4-11 27-28",
+"tabela RSSSF x Wikipédia, Al-Tilal: 26 8-10-8 30-23 x 26 8-10-8 29-23",
+"tabela RSSSF x Wikipédia, Al-Ittihad de Ibb: 26 8-9-9 27-28 x 26 8-9-9 27-27",
+"tabela RSSSF x Wikipédia, Al-Shabab de Al-Bayda: 26 5-7-14 27-45 x 26 5-7-14 28-45"
+],
+"obs": [
+"o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem (\"Relegation Playoff\"), que fica de fora",
+"a tabela da Wikipédia difere em 1 gol em 4 linhas: fica a da RSSSF, que fecha com os jogos",
+"a Wikipédia chama a temporada de 2006–07"
+],
+"conf": {
+"tabela da Wikipédia": [
+10,
+4
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2007/08",
+"difs": [],
+"obs": [],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes, com desempate do 2º lugar"
+},
+{
+"temporada": "2008/09",
+"difs": [],
+"obs": [],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2009/10",
+"difs": [],
+"obs": [
+"1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2010/11",
+"difs": [
+"tabela RSSSF x Wikipédia, Al-Ahli de Sanaa: 20 9-4-7 27-17 x 20 9-4-7 26-17",
+"tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 20 6-6-8 15-23 x 20 6-6-8 15-22"
+],
+"obs": [
+"o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\") e saem da tabela; a RSSSF só tem a tabela final, sem os jogos",
+"a tabela da Wikipédia difere em 1 gol em 2 linhas (o Al-Ahli de Sanaa e o Al-Sha'ab de Ibb): fica a da RSSSF (sem jogos para decidir)",
+"fora da tabela: Al-Rasheed de Taiz (RSSSF: \"excluded\"; os jogos dele foram anulados)",
+"fora da tabela: Al-Saqr (RSSSF: \"excluded\"; os jogos dele foram anulados)",
+"fora da tabela: Hassan Abyan (RSSSF: \"excluded\"; os jogos dele foram anulados)"
+],
+"conf": {
+"tabela da Wikipédia": [
+9,
+2
+]
+},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 11 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "2011/12",
+"difs": [],
+"obs": [
+"a RSSSF só tem a tabela final e o desempate do título entre o Al-Sha'ab de Ibb e o Al-Ittihad de Ibb (48 pontos), em 25/07/2012: 3-2 para o Al-Sha'ab; não houve liga em 2012 (a seguinte é a de 2013)"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final), com desempate do título"
+},
+{
+"temporada": "2013",
+"difs": [],
+"obs": [
+"primeira temporada de ano civil depois da 2011/12"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2013/14",
+"difs": [
+"tabela RSSSF x Wikipédia, Al-Tilal: 26 12-7-7 41-23 x 26 12-7-7 41-24",
+"tabela RSSSF x Wikipédia, Al-Urooba de Zabid: 26 10-10-6 22-15 x 26 9-11-6 21-15",
+"tabela RSSSF x Wikipédia, Al-Ittihad de Ibb: 26 10-10-6 31-30 x 26 11-9-6 32-30",
+"tabela RSSSF x Wikipédia, Al-Yarmuk Al-Rawda: 26 10-8-8 38-28 x 26 10-7-9 38-29",
+"tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 26 9-6-11 29-30 x 26 8-7-11 28-30",
+"tabela RSSSF x Wikipédia, Al-Ahli de Taiz: 26 3-8-15 17-36 x 26 3-8-15 18-36",
+"tabela RSSSF x Wikipédia, 22 May: 26 3-5-18 22-54 x 26 3-7-16 22-52"
+],
+"obs": [
+"a tabela da Wikipédia difere em 7 linhas (de 1 a 2 resultados): fica a da RSSSF, que fecha com os jogos",
+"correção na página da RSSSF: \"[Mar301]\" é a data 30 de março (erro de digitação): sem a troca, ela virava os autores do jogo de cima e o Al-Ahli de Sanaa 2-1 Al-Yarmuk Al-Rawda ficava com a data de 29 de março"
+],
+"conf": {
+"tabela da Wikipédia": [
+7,
+7
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2014/15",
+"difs": [],
+"obs": [
+"a liga parou em janeiro de 2015 pela guerra civil (\"league interrupted in Jan 2015 due to civil unrest and subsequently abandoned\"); a tabela é a do abandono (de 14 a 17 jogos por clube); de 2015 a 2019 não houve liga",
+"1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"sem campeão: a liga parou em janeiro de 2015 pela guerra civil e foi abandonada (RSSSF: \"abandoned due to civil war\"; a Wikipédia: \"Cancelled\"); a classificação é a tabela no momento do abandono"
+],
+"conf": {
+"tabela da Wikipédia": [
+14,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes (abandonada: a tabela do abandono)"
+},
+{
+"temporada": "2019/20",
+"difs": [],
+"obs": [
+"YFA Tournament, o primeiro torneio nacional desde o começo da guerra civil (decisão do Guilherme de 23/12/2026: oficial, em duas fases); a fase classificatória regional (de 11/07 a 01/10/2019) só com as tabelas (com menos jogos que o turno completo em alguns grupos) e os 3 desempates do 1º lugar, sem a data; a fase final no Estádio Olímpico de Seiyun (12 a 26/01/2020): os grupos só com as tabelas, as semifinais e a final (0-0 na prorrogação, 3-2 nos pênaltis; público de 40.000); o ogol só tem a final",
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"a Wikipédia chama a temporada de 2020"
+],
+"conf": {
+"ogol": [
+1,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "fase classificatória regional em 8 grupos por cidade (só as tabelas; desempates do 1º lugar em três grupos) e a fase final em Seiyun: dois grupos de 4 (só as tabelas), as semifinais e a final"
+},
+{
+"temporada": "2021",
+"difs": [],
+"obs": [
+"a liga voltou com os 14 clubes de 2014/15, em dois grupos (em Seiyun e em Ataq), de 15/09 a 17/11/2021; os três clubes de Áden (Al-Tilal, Al-Shula e Al-Wahda de Áden) faltaram aos dois primeiros jogos, foram excluídos e formaram uma liga local: os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme); a repescagem Shabab Al-Jeel 2-2 Al-Sha'ab de Ibb (3-4 nos pênaltis, 11/11) fica de fora; o Fahman foi campeão nos pênaltis (0-0, 4-2) sobre o Al-Wahda de Sanaa; a página da RSSSF se chama 2021/22 e o ogol, 2020/21",
+"Primeira fase: Al-Tilal fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",
+"Primeira fase: Al-Shula fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",
+"Primeira fase: Al-Wahda de Áden fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"a Wikipédia chama a temporada de 2021–22"
+],
+"conf": {
+"ogol": [
+54,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "dois grupos (7 clubes em Seiyun, 7 em Ataq; os três de Áden excluídos) em turno e returno, as semifinais, a disputa do 3º lugar e a final, em Seiyun"
+},
+{
+"temporada": "2023/24",
+"difs": [
+"2024-01-01 Al-Ahli de Sanaa 6-0 Al-Hilal de Hodeida (ogol 0-0)",
+"2024-01-01 Al-Sha'ab de Ibb 1-2 Al-Sha'ab Hadramaut (ogol 0-0)",
+"2024-01-01 Fahman 1-2 Al-Wahda de Sanaa (ogol 0-0)",
+"2024-02-07 Al-Wahda de Sanaa 1-1 Al-Tadamun Hadramaut (ogol 0-0)"
+],
+"obs": [
+"dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos (\"excluded after two no-shows\"): os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme); o \"Golden Square\" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024",
+"o ogol dá 0-0 em quatro jogos que a RSSSF tem com outro placar (três da 12ª rodada, em 01/01/2024, e a volta da semifinal Al-Wahda de Sanaa x Al-Tadamun Hadramaut, 1-1 e pênaltis): fica a RSSSF, cujos placares fecham as tabelas dos dois grupos (o 0-0 do ogol parece o registro sem placar do jogo)",
+"Primeira fase: Al-Saqr fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",
+"Primeira fase: Al-Taliya de Taiz fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+],
+"conf": {
+"ogol": [
+48,
+4
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "dois grupos de 7 (um excluído em cada) em turno e returno e o \"Golden Square\" dos 2 primeiros de cada grupo: as semifinais em ida e volta, a disputa do 3º lugar e a final"
+}
+]

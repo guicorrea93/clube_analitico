@@ -1,0 +1,32 @@
+[
+{
+"id": "4772200",
+"data": "2000-05-05",
+"hora": null,
+"mandante": "Taliya SC",
+"visitante": "Al Ahly Sana",
+"mandante_id": "20744",
+"visitante_id": "22151",
+"gols_mandante": 2,
+"gols_visitante": 1,
+"resultado": "2-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2000-05-05-taliya-sc-al-ahly-sana/4772200"
+},
+{
+"id": "4772201",
+"data": "2000-05-11",
+"hora": null,
+"mandante": "Al Ahly Sana",
+"visitante": "Taliya SC",
+"mandante_id": "22151",
+"visitante_id": "20744",
+"gols_mandante": 5,
+"gols_visitante": 1,
+"resultado": "5-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2000-05-11-al-ahly-sana-taliya-sc/4772201"
+}
+]

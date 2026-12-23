@@ -1,0 +1,863 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+200203-0032,Al-Ahli de Sanaa,Zaid al-Najjar,,,normal,RSSSF
+200203-0032,Al-Sha'ab de Sanaa,Aziz al-Zariki,,,normal,RSSSF
+200203-0032,Al-Sha'ab de Sanaa,Aziz al-Zariki,,,normal,RSSSF
+200203-0032,Al-Sha'ab de Sanaa,Aziz al-Zariki,,,normal,RSSSF
+200203-0032,Al-Sha'ab de Sanaa,Abdu Ali,,,normal,RSSSF
+200203-0040,Al-Wahda de Sanaa,Ashraf Muhsin,3,,normal,RSSSF
+200203-0040,Al-Wahda de Sanaa,Ibrahim Awad,,,normal,RSSSF
+200203-0040,Al-Sha'ab de Sanaa,Aziz al-Zariki,,,normal,RSSSF
+200203-0045,Al-Tilal,Fathi al-Jabir,,,normal,RSSSF
+200203-0045,Al-Tilal,Kais Muhammad Salih,,,normal,RSSSF
+200203-0046,Al-Wahda de Sanaa,Anwer al-Hamidi,,,normal,RSSSF
+200203-0065,Al-Wahda de Sanaa,Ibrahim Awad,,,penalti,RSSSF
+200203-0065,Al-Hilal de Hodeida,Ali al-Mualim,1,,normal,RSSSF
+200203-0067,Al-Hilal de Hodeida,Salih al-Shihri,,,normal,RSSSF
+200203-0071,22 May,Muhammad al-Azazi,,,normal,RSSSF
+200203-0071,Al-Wahda de Sanaa,Ibrahim Awad,,,normal,RSSSF
+200203-0071,Al-Wahda de Sanaa,Ibrahim Awad,,,normal,RSSSF
+200203-0071,Al-Wahda de Sanaa,Fuad Ankad,,,normal,RSSSF
+200203-0071,Al-Wahda de Sanaa,Fuad Ankad,,,normal,RSSSF
+200203-0071,Al-Wahda de Sanaa,Fuad Ankad,,,normal,RSSSF
+200203-0077,Al-Sha'ab de Ibb,Ihab al-Nazili,,,normal,RSSSF
+200203-0080,Al-Sha'ab de Ibb,Hisham al-Warfi,,,normal,RSSSF
+200203-0085,Al-Sha'ab de Ibb,Faisal Alwan,40,,normal,RSSSF
+200203-0085,Al-Sha'ab de Sanaa,Omar al-Sadik,,,normal,RSSSF
+200203-0091,Al-Sha'ab de Ibb,Muhammad Alsalat,15,,normal,RSSSF
+200203-0093,Hassan Abyan,Zahir Farid,87,,normal,RSSSF
+200203-0095,Al-Ahli de Sanaa,Ahmad Hassanian,7,,normal,RSSSF
+200203-0095,Al-Ahli de Sanaa,Isam Dabhani,47,,normal,RSSSF
+200203-0095,Al-Wahda de Sanaa,Ibrahim Arasi,20,,normal,RSSSF
+200203-0096,Shabab Al-Jeel,Salmeen,,,normal,RSSSF
+200203-0096,Shabab Al-Jeel,Salmeen,,,normal,RSSSF
+200203-0096,Al-Tilal,Basil Awath,,,normal,RSSSF
+200203-0096,Al-Tilal,Marwan Masod,,,normal,RSSSF
+200203-0096,Al-Tilal,Fathi al-Jabir,,,normal,RSSSF
+200203-0096,Al-Tilal,Fathi al-Jabir,,,normal,RSSSF
+200203-0098,Al-Saqr,Muhsim Abdul Raqeeb,52,,normal,RSSSF
+200203-0098,Al-Saqr,Muhsim Abdul Raqeeb,74,,normal,RSSSF
+200203-0098,Hassan Abyan,Wasim al-Ka'ar,68,,penalti,RSSSF
+200203-0099,Al-Sha'ab de Sanaa,Umar Sadik,85,,normal,RSSSF
+200203-0099,Al-Ahli de Sanaa,Ahmad Hassanian,9,,normal,RSSSF
+200203-0100,Al-Sha'ab Hadramaut,Salih bin Rabia'a,,,normal,RSSSF
+200203-0100,Al-Sha'ab Hadramaut,Faiz Umar,,,normal,RSSSF
+200203-0104,Al-Sha'ab Hadramaut,Anis al-Yafai,82,,normal,RSSSF
+200203-0104,Al-Sha'ab de Ibb,Fikri al-Habishi,6,,normal,RSSSF
+200203-0105,Al-Hilal de Hodeida,Adel al-Salmy,,,normal,RSSSF
+200203-0105,Al-Hilal de Hodeida,Yasir Basahi,,,normal,RSSSF
+200203-0105,Al-Hilal de Hodeida,Muhanad Rajih,,,normal,RSSSF
+200203-0106,Hassan Abyan,Ahmed al-Zary,23,,normal,RSSSF
+200203-0106,Hassan Abyan,Raid Hamada,71,,normal,RSSSF
+200203-0106,Al-Tilal,Ahmad Khalaf,87,,normal,RSSSF
+200203-0107,Al-Ahli de Sanaa,Zaid al-Najar,20,,normal,RSSSF
+200203-0107,Al-Ahli de Sanaa,Isam al-Thabhany,87,,normal,RSSSF
+200203-0107,Al-Saqr,Muhsin Abdul Raqeeb,1,,normal,RSSSF
+200203-0108,Al-Sha'ab de Ibb,Muhammad Ibrahim,,,normal,RSSSF
+200203-0109,Hassan Abyan,Ahmad al-Zary,90,,normal,RSSSF
+200203-0109,22 May,Abdul Ilah Shiryan,15,,normal,RSSSF
+200203-0112,Al-Tilal,Kais Muhammad Salih,,,normal,RSSSF
+200203-0113,Al-Sha'ab Hadramaut,Anis al-Yafai,60,,normal,RSSSF
+200203-0116,Al-Hilal de Hodeida,Adel al-Salmy,,,normal,RSSSF
+200203-0116,Al-Hilal de Hodeida,Yasir Basahi,,,normal,RSSSF
+200203-0116,Al-Wahda de Sanaa,Ibrahim al-Kahaly,,,normal,RSSSF
+200203-0117,Al-Ahli de Sanaa,Ahmad Hasanain,2,,normal,RSSSF
+200203-0117,22 May,Said Ali al-Hamikani,6,,normal,RSSSF
+200203-0118,Hassan Abyan,Raid Hamada,,,normal,RSSSF
+200203-0118,Hassan Abyan,Raid Hamada,,,normal,RSSSF
+200203-0118,Hassan Abyan,Waseem al-Kaar,,,normal,RSSSF
+200203-0118,Hassan Abyan,Waseem al-Kaar,,,normal,RSSSF
+200203-0118,Hassan Abyan,Raji Bamatruh,,,normal,RSSSF
+200203-0118,Hassan Abyan,Majid Husain,,,normal,RSSSF
+200203-0119,Al-Sha'ab de Sanaa,Aziz Salim,16,,normal,RSSSF
+200203-0119,Al-Sha'ab de Sanaa,Aziz Salim,65,,normal,RSSSF
+200203-0119,Al-Sha'ab de Sanaa,Muhammad Zahra,42,,penalti,RSSSF
+200203-0119,Al-Sha'ab de Sanaa,Taufik Yonis,77,,normal,RSSSF
+200203-0119,Al-Sha'ab Hadramaut,Khalid bin Braik,21,,normal,RSSSF
+200203-0119,Al-Sha'ab Hadramaut,Ali al-Amki,28,,normal,RSSSF
+200203-0119,Al-Sha'ab Hadramaut,Anis al-Yafai,32,,normal,RSSSF
+200203-0120,Al-Hilal de Hodeida,Haitham Maisara al-Nour,20,,normal,RSSSF
+200203-0122,Al-Tilal,Ahmad Khalaf,17,,normal,RSSSF
+200203-0123,Al-Sha'ab de Sanaa,Umar Sadik,77,,normal,RSSSF
+200203-0123,Al-Sha'ab de Sanaa,Abdu al-Idrisi,80,,normal,RSSSF
+200203-0123,Al-Ahli de Hodeida,Talal al-Sudani,83,,normal,RSSSF
+200203-0123,Al-Ahli de Hodeida,Talal Muhammad,90,,normal,RSSSF
+200203-0124,Al-Sha'ab Hadramaut,Khalid bin Brik,32,,normal,RSSSF
+200203-0124,Al-Sha'ab Hadramaut,Anis al-Yafai,62,,normal,RSSSF
+200203-0126,Shabab Al-Jeel,Tarik Fauz,,,normal,RSSSF
+200203-0126,Shabab Al-Jeel,Tarik Fauz,,,normal,RSSSF
+200203-0126,22 May,Muhammad al-Azazy,,,normal,RSSSF
+200203-0127,Al-Wahda de Sanaa,Ashraf Muhsim,18,,normal,RSSSF
+200203-0127,Al-Wahda de Sanaa,Ibrahim al-Arasi,,,normal,RSSSF
+200203-0127,Al-Tilal,Kais Muhammad Salih,,,normal,RSSSF
+200203-0128,Al-Hilal de Hodeida,Yadir Albashi,28,,normal,RSSSF
+200203-0128,Hassan Abyan,Awasam al-Said,33,,normal,RSSSF
+200203-0128,Hassan Abyan,Wasim Abdullah,44,,normal,RSSSF
+200203-0130,22 May,Yahta Kabaa,25,,normal,RSSSF
+200203-0130,22 May,Abdul Ilah Shiryan,65,,normal,RSSSF
+200203-0130,22 May,Faisal al-Judri,90,,penalti,RSSSF
+200203-0130,Al-Sha'ab de Ibb,Fikri al-Habishi,57,,normal,RSSSF
+200203-0131,Al-Ahli de Hodeida,Musa Bikhit,,,normal,RSSSF
+200203-0131,Shabab Al-Jeel,Ahmad al-Salwi,,,normal,RSSSF
+200203-0131,Shabab Al-Jeel,Tarik Fauz,,,normal,RSSSF
+200203-0131,Shabab Al-Jeel,Tarik Fauz,,,normal,RSSSF
+200203-0132,Al-Ahli de Sanaa,Abdul Malik al-Ansy,78,,normal,RSSSF
+200203-0132,Al-Sha'ab Hadramaut,Faiz Bathalath,50,,normal,RSSSF
+200304-0002,Al-Wahda de Sanaa,Mahdi al-Taweel,22,,normal,RSSSF
+200304-0002,Al-Wahda de Sanaa,Fuad Ankad,30,,normal,RSSSF
+200304-0002,Al-Wahda de Sanaa,Haitham al-Asbahi,75,,normal,RSSSF
+200304-0002,Al-Ahli de Sanaa,Sami Juaim,2,,normal,RSSSF
+200304-0002,Al-Ahli de Sanaa,Ali al-Nuno,88,,normal,RSSSF
+200304-0003,Al-Hilal de Hodeida,Ali Mubarak,41,,normal,RSSSF
+200304-0003,Al-Hilal de Hodeida,Wail Kondy,88,,normal,RSSSF
+200304-0004,Al-Sha'ab de Ibb,Fikri al-Habishi,60,,normal,RSSSF
+200304-0006,Al-Yarmuk Al-Rawda,Sami al-Hamadani,38,,normal,RSSSF
+200304-0007,Hassan Abyan,Zahir Farid,85,,penalti,RSSSF
+200304-0007,22 May,Assad al-Zubair,75,,normal,RSSSF
+200304-0008,Al-Sha'ab de Ibb,Fikri al-Habish,10,,normal,RSSSF
+200304-0008,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,56,,normal,RSSSF
+200304-0008,Al-Shabab de Al-Bayda,Ahmad al-Kabali,88,,normal,RSSSF
+200304-0009,Al-Tilal,Fathi al-Jabir,35,,normal,RSSSF
+200304-0010,Al-Saqr,Abdu Ali,90,,normal,RSSSF
+200304-0010,Al-Wahda de Sanaa,Nassir Ghazi,51,,normal,RSSSF
+200304-0011,Al-Ahli de Sanaa,Ali al-Nuno,85,,normal,RSSSF
+200304-0012,Al-Yarmuk Al-Rawda,Amin al-Sabahi,85,,normal,RSSSF
+200304-0014,Al-Shabab de Al-Bayda,Salih al-Wahidi,87,,normal,RSSSF
+200304-0014,Hassan Abyan,Raid Hamada,60,,normal,RSSSF
+200304-0015,22 May,Badir al-Deen Sulaiman,6,,normal,RSSSF
+200304-0015,22 May,Tarik al-Haidari,83,,normal,RSSSF
+200304-0015,Al-Ahli de Sanaa,Talal Muhammad,5,,normal,RSSSF
+200304-0015,Al-Ahli de Sanaa,Talal Muhammad,23,,normal,RSSSF
+200304-0015,Al-Ahli de Sanaa,Hani Jaara,30,,normal,RSSSF
+200304-0015,Al-Ahli de Sanaa,Zaid al-Najjar,40,,normal,RSSSF
+200304-0015,Al-Ahli de Sanaa,Ibrahim Hassan,77,,normal,RSSSF
+200304-0016,Al-Hilal de Hodeida,Mazin Hadi,52,,normal,RSSSF
+200304-0017,Al-Wahda de Sanaa,Ashraf Muhsin,76,,normal,RSSSF
+200304-0017,Al-Sha'ab Hadramaut,Adib Bajirman,7,,normal,RSSSF
+200304-0018,Al-Yarmuk Al-Rawda,Sulaiman al-Adini,18,,normal,RSSSF
+200304-0019,Al-Saqr,Ibrahim Hassan,45,,penalti,RSSSF
+200304-0019,Al-Saqr,Abdul Ilah Shiryan,64,,normal,RSSSF
+200304-0019,22 May,Dail al-Shamiri,37,,normal,RSSSF
+200304-0019,22 May,Asaad al-Zubair,73,,normal,RSSSF
+200304-0020,Al-Ahli de Sanaa,Hani Jaara,41,,normal,RSSSF
+200304-0020,Al-Shabab de Al-Bayda,Amin Muhsin,76,,normal,RSSSF
+200304-0021,Al-Sha'ab de Ibb,Ihab al-Nazili,87,,normal,RSSSF
+200304-0022,Al-Yarmuk Al-Rawda,Henry Okadly,21,,normal,RSSSF
+200304-0022,Al-Wahda de Sanaa,Fuad Ankad,43,,normal,RSSSF
+200304-0022,Al-Wahda de Sanaa,Muhammad Asila,76,,normal,RSSSF
+200304-0026,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,1,,normal,RSSSF
+200304-0026,Al-Sha'ab de Ibb,Fikri al-Habishi,27,,normal,RSSSF
+200304-0027,Al-Shabab de Al-Bayda,Muhammad al-Izzy,23,,normal,RSSSF
+200304-0027,Al-Saqr,Yoradnus Ilyas,11,,normal,RSSSF
+200304-0028,22 May,Saeed Ali,67,,normal,RSSSF
+200304-0028,22 May,Badir al-Deen Sulaiman,80,,normal,RSSSF
+200304-0028,22 May,Khalid Awad,90,,normal,RSSSF
+200304-0029,Hassan Abyan,Salih Haidara al-Shaddadi,26,,normal,RSSSF
+200304-0029,Hassan Abyan,Awsam al-Said,41,,normal,RSSSF
+200304-0029,Hassan Abyan,Awsam al-Said,90,,normal,RSSSF
+200304-0030,Al-Wahda de Sanaa,Mazin Abdul Raqeeb,27,,normal,RSSSF
+200304-0030,Al-Wahda de Sanaa,Mahdi al-Taweel,88,,normal,RSSSF
+200304-0030,Al-Tilal,Fathi al-Jabir,90,,normal,RSSSF
+200304-0031,Al-Yarmuk Al-Rawda,Saif Daifu Allah,85,,normal,RSSSF
+200304-0031,22 May,Jalal al-Kattaa,54,,normal,RSSSF
+200304-0031,22 May,Saeed A. al-Hamikani,57,,normal,RSSSF
+200304-0032,Al-Sha'ab Hadramaut,Faiz Bathalath,60,,normal,RSSSF
+200304-0033,Al-Sha'ab de Ibb,Fikri al-Habishi,41,,normal,RSSSF
+200304-0034,Al-Ahli de Sanaa,al-Zol Talal Muhammad,8,,normal,RSSSF
+200304-0034,Al-Ahli de Sanaa,Sami Juaim,33,,normal,RSSSF
+200304-0034,Al-Ahli de Sanaa,Sami Juaim,44,,normal,RSSSF
+200304-0034,Al-Ahli de Sanaa,Ali al-Nuno,54,,normal,RSSSF
+200304-0034,Al-Ahli de Sanaa,Zaid al-Najjar,73,,normal,RSSSF
+200304-0036,Al-Wahda de Sanaa,Ashraf Muhsin,35,,normal,RSSSF
+200304-0036,Al-Wahda de Sanaa,Mahdi al-Taweel,45,,normal,RSSSF
+200304-0036,Al-Wahda de Sanaa,Haitham al-Asbahi,79,,normal,RSSSF
+200304-0037,Al-Ahli de Sanaa,Sami Juaim,,,normal,RSSSF
+200304-0037,Al-Ahli de Sanaa,Sami Juaim,,,normal,RSSSF
+200304-0037,Al-Ahli de Sanaa,al-Zol Talal Muhammad,,,normal,RSSSF
+200304-0038,Hassan Abyan,Raid Hamada,28,,normal,RSSSF
+200304-0038,Al-Saqr,Yordanos,78,,normal,RSSSF
+200304-0038,Al-Saqr,Yordanos,90,,normal,RSSSF
+200304-0039,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,76,,normal,RSSSF
+200304-0039,Al-Sha'ab de Ibb,Akrum al-Warfi,86,,normal,RSSSF
+200304-0040,Al-Shabab de Al-Bayda,Muhammad al-Izzi,45,,normal,RSSSF
+200304-0040,Al-Shabab de Al-Bayda,Muhaisin al-Ukabi,46,,normal,RSSSF
+200304-0040,Al-Shabab de Al-Bayda,Mustafa Hamid,67,,normal,RSSSF
+200304-0040,Al-Yarmuk Al-Rawda,Murtada al-Nashiri,43,,normal,RSSSF
+200304-0041,22 May,Jalal al-Kattaa,29,,normal,RSSSF
+200304-0041,Al-Tilal,Fathi al-Jabir,51,,normal,RSSSF
+200304-0042,Al-Wahda de Sanaa,Mahdi al-Taweel,64,,normal,RSSSF
+200304-0043,Al-Wahda de Sanaa,Shihad al-Kahali,16,,normal,RSSSF
+200304-0043,Al-Wahda de Sanaa,Nasir Ghazi,69,,normal,RSSSF
+200304-0043,22 May,Muhammad al-Manj,52,,normal,RSSSF
+200304-0044,Al-Tilal,Khalid Bileed,12,,normal,RSSSF
+200304-0044,Al-Tilal,Kais M. Salih,17,,normal,RSSSF
+200304-0044,Al-Shabab de Al-Bayda,Muhammad al-Izzi,38,,normal,RSSSF
+200304-0045,Al-Yarmuk Al-Rawda,Rashad al-Dahiri,45,,normal,RSSSF
+200304-0045,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,34,,normal,RSSSF
+200304-0046,Al-Sha'ab Hadramaut,Ali al-Amki,22,,normal,RSSSF
+200304-0047,Al-Saqr,Yordanos,53,,normal,RSSSF
+200304-0048,Al-Hilal de Hodeida,Isam Abdul Ghani,3,,normal,RSSSF
+200304-0048,Al-Hilal de Hodeida,Isam Abdul Ghani,58,,normal,RSSSF
+200304-0050,Al-Sha'ab Hadramaut,Ghazi Karrar,47,,normal,RSSSF
+200304-0051,Hassan Abyan,Zahir Farid,30,,penalti,RSSSF
+200304-0051,Hassan Abyan,Salih al-Shaddadi,58,,normal,RSSSF
+200304-0051,Hassan Abyan,Khalid Rabsin,62,,normal,RSSSF
+200304-0051,Hassan Abyan,Awsam al-Said,90,,normal,RSSSF
+200304-0051,Al-Yarmuk Al-Rawda,Abdul Razak Muhammad,25,,normal,RSSSF
+200304-0052,Al-Shabab de Al-Bayda,Ahmad al-Kabali,37,,normal,RSSSF
+200304-0052,Al-Shabab de Al-Bayda,Muhammad al-Izzi,49,,normal,RSSSF
+200304-0052,Al-Wahda de Sanaa,Nassir Ghazi,90,,normal,RSSSF
+200304-0053,22 May,Ibrahim Zahariya,11,,normal,RSSSF
+200304-0053,22 May,Saeed al-Hamikani,15,,normal,RSSSF
+200304-0053,22 May,Muhammadal-Manj,24,,normal,RSSSF
+200304-0053,22 May,Badir al-Deen Sulaiman,54,,normal,RSSSF
+200304-0053,22 May,Yahya Kabaa,85,,normal,RSSSF
+200304-0054,Al-Hilal de Hodeida,Jamal al-Awlaki,,,normal,RSSSF
+200304-0054,Al-Shabab de Al-Bayda,Muhammad al-Izzy,,,normal,RSSSF
+200304-0056,Al-Wahda de Sanaa,Ibrahim Awad,12,,penalti,RSSSF
+200304-0056,Al-Wahda de Sanaa,Mahdi al-Taweel,70,,normal,RSSSF
+200304-0056,Al-Sha'ab de Ibb,Ihad al-Nazili,,,penalti,RSSSF
+200304-0057,Al-Tilal,Khalid Bileed,89,,normal,RSSSF
+200304-0058,Al-Ahli de Sanaa,Ibrahim Hasan,,,normal,RSSSF
+200304-0059,Al-Sha'ab Hadramaut,Khalid Bin Brik,3,,normal,RSSSF
+200304-0060,Al-Tilal,Fathi al-Jabbir,35,,normal,RSSSF
+200304-0060,Al-Tilal,Abdul Hakim Karama,83,,normal,RSSSF
+200304-0060,Al-Ahli de Sanaa,al-Zol Talal Muhammad,3,,normal,RSSSF
+200304-0061,22 May,Murad al-Sawani,,,normal,RSSSF
+200304-0061,22 May,Jalal al-Kattaa,,,normal,RSSSF
+200304-0062,Al-Yarmuk Al-Rawda,Yourdanus,35,,normal,RSSSF
+200304-0062,Al-Yarmuk Al-Rawda,Ahmad Adnan,37,,normal,RSSSF
+200304-0062,Al-Saqr,Muhammad al-Ansi,60,,penalti,RSSSF
+200304-0062,Al-Saqr,Rashad al-Dahiri,90,,normal,RSSSF
+200304-0063,Al-Ahli de Hodeida,Ihab Hiba,60,,normal,RSSSF
+200304-0064,Al-Tilal,Sharaf Mahfud,50,,normal,RSSSF
+200304-0064,Al-Tilal,Fathi al-Jabbir,65,,normal,RSSSF
+200304-0064,Al-Sha'ab Hadramaut,Mustafa Muhammad,63,,normal,RSSSF
+200304-0065,Al-Sha'ab de Ibb,Radwan Abdul Jabbar,78,,normal,RSSSF
+200304-0067,Al-Hilal de Hodeida,Isam Abdul Ghani,,,normal,RSSSF
+200304-0067,Al-Ahli de Sanaa,al-Zol Talal Muhammad,28,,normal,RSSSF
+200304-0067,Al-Ahli de Sanaa,Ali al-Nuno,,,normal,RSSSF
+200304-0067,Al-Ahli de Sanaa,Ali al-Nuno,,,normal,RSSSF
+200304-0068,22 May,Muhammad al-Manj,69,,normal,RSSSF
+200304-0069,Al-Ahli de Hodeida,Muhammad Umair,74,,normal,RSSSF
+200304-0070,Al-Sha'ab Hadramaut,Murad al-Nuhi,60,,normal,RSSSF
+200304-0072,Hassan Abyan,Zahir Farid,,,penalti,RSSSF
+200304-0072,Al-Shabab de Al-Bayda,Naeem Mabruk,,,normal,RSSSF
+200304-0072,Al-Shabab de Al-Bayda,Amin Muhsin,,,normal,RSSSF
+200304-0073,Al-Ahli de Sanaa,Ali al-Nono,,,normal,RSSSF
+200304-0073,Al-Ahli de Sanaa,Ali al-Nono,,,normal,RSSSF
+200304-0073,Al-Ahli de Sanaa,al-Zol Talal Muhammad,,,normal,RSSSF
+200304-0073,22 May,Assad al-Zubir,,,normal,RSSSF
+200304-0074,Al-Saqr,Yourdanus,73,,penalti,RSSSF
+200304-0074,Al-Hilal de Hodeida,Muhammadsalih Yousif,90,,normal,RSSSF
+200304-0075,Al-Yarmuk Al-Rawda,Abdul Razzak Muhammad,36,,normal,RSSSF
+200304-0075,Al-Yarmuk Al-Rawda,Muhammad Ahmad Sharaf,90,,normal,RSSSF
+200304-0076,Al-Sha'ab de Ibb,Faial Alwan,21,,normal,RSSSF
+200304-0076,Al-Sha'ab de Ibb,Faial Alwan,39,,normal,RSSSF
+200304-0076,Al-Sha'ab de Ibb,Ihab al-Nazili,25,,normal,RSSSF
+200304-0077,Al-Shabab de Al-Bayda,Muhsin al-Ukabi,68,,normal,RSSSF
+200304-0077,Al-Ahli de Sanaa,Ali al-Nuno,29,,normal,RSSSF
+200304-0077,Al-Ahli de Sanaa,Ali al-Nuno,55,,normal,RSSSF
+200304-0077,Al-Ahli de Sanaa,Ali al-Nuno,75,,normal,RSSSF
+200304-0077,Al-Ahli de Sanaa,Sami al-Himi,45,,normal,RSSSF
+200304-0079,Al-Wahda de Sanaa,Nasir Ghazi,,,penalti,RSSSF
+200304-0079,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ashbi,20,,normal,RSSSF
+200304-0079,Al-Yarmuk Al-Rawda,Ikrami Matboli,40,,normal,RSSSF
+200304-0080,Al-Hilal de Hodeida,Ali al-Mualim,67,,normal,RSSSF
+200304-0080,Al-Hilal de Hodeida,Isam Abdul Ghani,69,,normal,RSSSF
+200304-0080,Al-Sha'ab Hadramaut,Anwer Ashor,40,,normal,RSSSF
+200304-0081,22 May,Asaad al-Zubair,16,,normal,RSSSF
+200304-0081,22 May,Asaad al-Zubair,31,,normal,RSSSF
+200304-0081,22 May,Khalid Awad,90,,normal,RSSSF
+200304-0081,Al-Saqr,Ahmad Adnan,33,,normal,RSSSF
+200304-0081,Al-Saqr,Yourdanus,34,,normal,RSSSF
+200304-0082,Al-Saqr,Yourdanus,85,,normal,RSSSF
+200304-0082,Al-Shabab de Al-Bayda,Ahmad S. Amwas,90,,normal,RSSSF
+200304-0083,Hassan Abyan,Awsam al-Said,53,,penalti,RSSSF
+200304-0083,Hassan Abyan,Awsam al-Said,81,,normal,RSSSF
+200304-0083,Hassan Abyan,Awsam al-Said,90,,normal,RSSSF
+200304-0084,Al-Tilal,Khalid Bileed,50,,normal,RSSSF
+200304-0085,22 May,Asaad al-Zubair,23,,normal,RSSSF
+200304-0086,Al-Ahli de Sanaa,Samir Abdul Nasir,43,,normal,RSSSF
+200304-0086,Al-Ahli de Sanaa,Hani Jaara,82,,normal,RSSSF
+200304-0086,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,48,,normal,RSSSF
+200304-0086,Al-Sha'ab de Ibb,Tarik Salim,87,,normal,RSSSF
+200304-0087,Al-Hilal de Hodeida,Salih al-Shihri,49,,normal,RSSSF
+200304-0087,Al-Hilal de Hodeida,Jamal al-Aulaki,59,,normal,RSSSF
+200304-0088,22 May,Nabil Atifa,86,,normal,RSSSF
+200304-0089,Al-Shabab de Al-Bayda,Ahmad al-Kabali,63,,normal,RSSSF
+200304-0089,Al-Shabab de Al-Bayda,Naeem Mabruk,73,,normal,RSSSF
+200304-0089,Al-Sha'ab Hadramaut,,,,contra,RSSSF
+200304-0090,Al-Tilal,Fathi al-Jabbir,,,normal,RSSSF
+200304-0090,Al-Tilal,Tamir Rida,,,penalti,RSSSF
+200304-0092,Hassan Abyan,Wasim al-Kaar,1,,normal,RSSSF
+200304-0092,Al-Ahli de Sanaa,al-Zol Talal,82,,normal,RSSSF
+200304-0092,Al-Ahli de Sanaa,al-Zol Talal,83,,normal,RSSSF
+200304-0093,Al-Saqr,Yourdanus,16,,normal,RSSSF
+200304-0093,Al-Sha'ab de Ibb,Nashwan al-Hajjam,8,,normal,RSSSF
+200304-0093,Al-Sha'ab de Ibb,Nashwan al-Hajjam,56,,normal,RSSSF
+200304-0096,Al-Ahli de Sanaa,Ali al-Nuno,30,,normal,RSSSF
+200304-0096,Al-Ahli de Sanaa,Ali al-Nuno,71,,normal,RSSSF
+200304-0096,Al-Ahli de Sanaa,Zaid al-Najjar,90,,normal,RSSSF
+200304-0097,Al-Tilal,Tamir Rida,25,,normal,RSSSF
+200304-0097,Al-Tilal,Sabri Makin,58,,normal,RSSSF
+200304-0097,Al-Tilal,Sabri Makin,73,,normal,RSSSF
+200304-0097,Al-Tilal,Fathi al-Jabbir,68,,normal,RSSSF
+200304-0097,22 May,Muhammad al-Azazi,85,,normal,RSSSF
+200304-0098,Al-Yarmuk Al-Rawda,Muhammad Abdul Razzak,,,normal,RSSSF
+200304-0098,Al-Shabab de Al-Bayda,Amin Muhsin,50,,normal,RSSSF
+200304-0099,Al-Shabab de Al-Bayda,Amin Muhsin,,,normal,RSSSF
+200304-0099,Al-Shabab de Al-Bayda,Abdul Razzak Maksim,,,normal,RSSSF
+200304-0100,Al-Hilal de Hodeida,Jamal al-Ulaki,45,,normal,RSSSF
+200304-0100,Al-Hilal de Hodeida,Muhammad Ramadan,53,,normal,RSSSF
+200304-0101,Hassan Abyan,Raid Hamada,1,,normal,RSSSF
+200304-0101,Al-Sha'ab Hadramaut,Salih bin Rabiya,75,,penalti,RSSSF
+200304-0102,Al-Wahda de Sanaa,Mahdi al-Taweel,90,,normal,RSSSF
+200304-0103,Al-Ahli de Sanaa,Nazar Juma,,,normal,RSSSF
+200304-0104,Al-Yarmuk Al-Rawda,Imad al-Wasabi,25,,normal,RSSSF
+200304-0104,Al-Yarmuk Al-Rawda,Muhammad al-Badawi,74,,normal,RSSSF
+200304-0104,Al-Yarmuk Al-Rawda,Sulaiman al-Adini,82,,normal,RSSSF
+200304-0104,Hassan Abyan,Awsam al-Said,40,,normal,RSSSF
+200304-0104,Hassan Abyan,Wajdi Mahdi,75,,normal,RSSSF
+200304-0104,Hassan Abyan,Salih Haidara,77,,normal,RSSSF
+200304-0104,Hassan Abyan,Wasim al-Kaar,88,,penalti,RSSSF
+200304-0105,Al-Wahda de Sanaa,Mustafa al-Ansi,22,,normal,RSSSF
+200304-0105,Al-Wahda de Sanaa,Ashraf Muhsin,46,,normal,RSSSF
+200304-0105,Al-Wahda de Sanaa,Mazin Abdul Raqeeb,71,,normal,RSSSF
+200304-0105,Al-Wahda de Sanaa,Nasir Ghazi,82,,penalti,RSSSF
+200304-0105,Al-Shabab de Al-Bayda,Ahmad Amwas,15,,penalti,RSSSF
+200304-0106,Al-Hilal de Hodeida,Salih al-Shihri,50,,penalti,RSSSF
+200304-0107,Al-Saqr,Yourdanus,21,,normal,RSSSF
+200304-0107,Al-Saqr,Yourdanus,36,,penalti,RSSSF
+200304-0107,Al-Saqr,Anwer Yasin,75,,normal,RSSSF
+200304-0107,Al-Saqr,Anwer Yasin,86,,normal,RSSSF
+200304-0107,Al-Ahli de Hodeida,Sabri Abdullah,53,,normal,RSSSF
+200304-0108,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,15,,normal,RSSSF
+200304-0108,Al-Sha'ab de Ibb,Fikri al-Habishi,,,penalti,RSSSF
+200304-0109,Al-Ahli de Sanaa,Alaa al-Sasi,40,,normal,RSSSF
+200304-0109,Al-Ahli de Sanaa,Ali al-Nuno,76,,normal,RSSSF
+200304-0110,Hassan Abyan,Majid Hussain,15,,normal,RSSSF
+200304-0110,Al-Tilal,Fathi al-Jabbir,73,,normal,RSSSF
+200304-0110,Al-Tilal,Sabri Makin,90,,normal,RSSSF
+200304-0111,Al-Shabab de Al-Bayda,Hamza Juhaish,,,normal,RSSSF
+200304-0111,Al-Shabab de Al-Bayda,Amin Muhsin,,,normal,RSSSF
+200304-0111,Al-Hilal de Hodeida,Jalal Salim,,,normal,RSSSF
+200304-0111,Al-Hilal de Hodeida,Jamal al-Ulaki,,,normal,RSSSF
+200304-0111,Al-Hilal de Hodeida,Jamal al-Ulaki,,,normal,RSSSF
+200304-0111,Al-Hilal de Hodeida,Shukri Mamoud,,,normal,RSSSF
+200304-0112,Al-Sha'ab de Ibb,Yasir al-Badaani,43,,normal,RSSSF
+200304-0112,Al-Wahda de Sanaa,Mahdi al-Taweel,66,,normal,RSSSF
+200304-0113,Al-Saqr,Fahad Rashid,39,,normal,RSSSF
+200304-0113,Al-Sha'ab Hadramaut,Faiz Bathalath,85,,normal,RSSSF
+200304-0114,Al-Ahli de Sanaa,Tamir Muhammad,32,,normal,RSSSF
+200304-0114,Al-Ahli de Sanaa,Fuwad al-Amari,,,normal,RSSSF
+200304-0114,Al-Ahli de Sanaa,Ali al-Nuno,74,,normal,RSSSF
+200304-0114,Al-Yarmuk Al-Rawda,Abdullah Muhammad,33,,normal,RSSSF
+200304-0114,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ashbi,87,,normal,RSSSF
+200304-0115,22 May,Assad al-Zubair,44,,normal,RSSSF
+200304-0115,22 May,Khalid Awad,58,,normal,RSSSF
+200304-0115,22 May,Khalid Awad,80,,normal,RSSSF
+200304-0115,22 May,Saeed al-Hamikani,81,,normal,RSSSF
+200304-0115,22 May,Dail al-Shamiri,87,,normal,RSSSF
+200304-0115,22 May,Dail al-Shamiri,90,,normal,RSSSF
+200304-0115,Al-Ahli de Hodeida,Ahmad Ibrahim,25,,normal,RSSSF
+200304-0116,Al-Ahli de Sanaa,Sami Juaim,13,,normal,RSSSF
+200304-0116,Al-Ahli de Sanaa,Zaidal-Najjar,29,,normal,RSSSF
+200304-0116,Al-Ahli de Sanaa,Hani Jaara,90,,normal,RSSSF
+200304-0116,Al-Tilal,Khalid Bileed,15,,normal,RSSSF
+200304-0116,Al-Tilal,Khalid Bileed,53,,normal,RSSSF
+200304-0117,Al-Sha'ab de Ibb,Akrum al-Warfi,63,,normal,RSSSF
+200304-0118,Al-Saqr,Anis al-Yafai,15,,normal,RSSSF
+200304-0118,Al-Yarmuk Al-Rawda,al-Rasheed Ali,43,,normal,RSSSF
+200304-0118,Al-Yarmuk Al-Rawda,al-Rasheed Ali,45,,normal,RSSSF
+200304-0119,Al-Shabab de Al-Bayda,Amin Muhsin,,,normal,RSSSF
+200304-0119,Al-Shabab de Al-Bayda,Mukhtar al-Marfadi,,,normal,RSSSF
+200304-0119,22 May,Mustafa al-Juba,,,normal,RSSSF
+200304-0120,Hassan Abyan,Zahir Farid,48,,penalti,RSSSF
+200304-0121,Al-Sha'ab Hadramaut,Murad al-Nuhi,63,,normal,RSSSF
+200304-0121,Al-Ahli de Hodeida,Muhammad Mansour,45,,normal,RSSSF
+200304-0122,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,27,,normal,RSSSF
+200304-0122,Al-Tilal,Sabri Abdul Rahman,29,,normal,RSSSF
+200304-0122,Al-Tilal,Fathi al-Jabbir,63,,normal,RSSSF
+200304-0122,Al-Tilal,Muhammad Ali Farid,90,,normal,RSSSF
+200304-0123,Al-Wahda de Sanaa,Muhsin Abdul Raqeeb,49,,normal,RSSSF
+200304-0124,Al-Hilal de Hodeida,Muhammad Salih,45,,normal,RSSSF
+200304-0124,Al-Sha'ab de Ibb,Yasir al-Badani,73,,normal,RSSSF
+200304-0125,Al-Shabab de Al-Bayda,Ahmad Amwas,58,,normal,RSSSF
+200304-0125,Al-Shabab de Al-Bayda,Muhsin al-Ukabi,75,,normal,RSSSF
+200304-0125,Al-Shabab de Al-Bayda,Muhsin al-Ukabi,82,,normal,RSSSF
+200304-0125,Al-Shabab de Al-Bayda,Mustafa Hamid,85,,normal,RSSSF
+200304-0126,Al-Ahli de Sanaa,Asaad al-Kamasi,1,,normal,RSSSF
+200304-0126,Al-Ahli de Sanaa,Hani Jaara,33,,normal,RSSSF
+200304-0126,Al-Wahda de Sanaa,Mahda al-Taweel,15,,normal,RSSSF
+200304-0126,Al-Wahda de Sanaa,Nasir Ghazi,48,,normal,RSSSF
+200304-0126,Al-Wahda de Sanaa,Muhsin Abdul Raqeeb,65,,normal,RSSSF
+200304-0127,Al-Sha'ab de Ibb,Ali al-Maitami,60,,normal,RSSSF
+200304-0127,Al-Sha'ab de Ibb,Nashwan al-Hajjam,90,,normal,RSSSF
+200304-0128,Al-Saqr,Yourdanus,41,,normal,RSSSF
+200304-0128,Al-Tilal,Fathi al-Jabbir,70,,normal,RSSSF
+200304-0128,Al-Tilal,Fathi al-Jabbir,85,,normal,RSSSF
+200304-0129,Al-Sha'ab Hadramaut,Ghazi Karrar,54,,normal,RSSSF
+200304-0129,Al-Sha'ab Hadramaut,Faiz Bathalath,63,,normal,RSSSF
+200304-0129,Al-Yarmuk Al-Rawda,Rashad al-Dahiri,70,,penalti,RSSSF
+200304-0130,Al-Hilal de Hodeida,Isam Abdul Ghani,38,,normal,RSSSF
+200304-0130,Al-Hilal de Hodeida,Isam Abdul Ghani,42,,normal,RSSSF
+200304-0131,Al-Sha'ab de Ibb,Nashwan al-Hajjam,11,,normal,RSSSF
+200304-0132,Al-Sha'ab Hadramaut,Salih Bin Rabia,90,,normal,RSSSF
+200304-0132,Al-Sha'ab de Ibb,Nashwan al-Hajjam,86,,normal,RSSSF
+2005-0001,Al-Ahli de Sanaa,Alaa al-Sasi,80,,normal,RSSSF
+2005-0003,Al-Tilal,Jamal al-Surihi,58,,normal,RSSSF
+2005-0004,Al-Ittihad de Ibb,Khalid al-Aromi,54,,penalti,RSSSF
+2005-0005,Al-Yarmuk Al-Rawda,Jamil Hilmi,37,,normal,RSSSF
+2005-0005,Al-Yarmuk Al-Rawda,Aiman Fathi,68,,normal,RSSSF
+2005-0005,Al-Shula,Muhmud A. Omar,41,,normal,RSSSF
+2005-0007,Al-Hilal de Hodeida,Omar Murad,30,,normal,RSSSF
+2005-0007,Al-Hilal de Hodeida,Mazin Hadi,40,,normal,RSSSF
+2005-0007,Al-Hilal de Hodeida,Muhammad Ramada,90,,normal,RSSSF
+2005-0007,22 May,Muhammad al-Manj,90,4,normal,RSSSF
+2005-0008,Al-Ahli de Sanaa,Jamal al-Kadimi,63,,normal,RSSSF
+2005-0008,Al-Ahli de Sanaa,Sami Juaim,69,,normal,RSSSF
+2005-0008,Al-Ittihad de Ibb,Taha al-Mahmoudi,78,,normal,RSSSF
+2005-0010,Al-Tilal,Ambo,44,,penalti,RSSSF
+2005-0010,Al-Tilal,Abdul Hakim Karama,55,,normal,RSSSF
+2005-0010,Al-Tilal,Fathi al-Jabbir,58,,normal,RSSSF
+2005-0010,Al-Tilal,Hamada al-Wadi,90,7,normal,RSSSF
+2005-0010,Al-Saqr,Yourdanus,23,,penalti,RSSSF
+2005-0010,Al-Saqr,Fadil al-Aromi,42,,normal,RSSSF
+2005-0010,Al-Saqr,Khalid al-Tahish,70,,normal,RSSSF
+2005-0011,Al-Yarmuk Al-Rawda,Aiman Khidr,15,,normal,RSSSF
+2005-0012,Al-Sha'ab de Ibb,Ihad al-Nazili,51,,normal,RSSSF
+2005-0012,Al-Sha'ab de Ibb,Fikri al-Habishi,55,,normal,RSSSF
+2005-0012,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,88,,normal,RSSSF
+2005-0012,Al-Shabab de Al-Bayda,Ahmad al-Izzy,27,,normal,RSSSF
+2005-0013,22 May,Murad al-Sawani,,,normal,RSSSF
+2005-0013,22 May,Talal Muhammad,53,,normal,RSSSF
+2005-0013,Shabab Al-Jeel,Muhammad al-Tahos,70,,normal,RSSSF
+2005-0013,Shabab Al-Jeel,Tarik Fauz,71,,normal,RSSSF
+2005-0014,Al-Wahda de Sanaa,Muhammad Ramadan,25,,normal,RSSSF
+2005-0014,Al-Wahda de Sanaa,Muhammad Ramadan,28,,normal,RSSSF
+2005-0014,Al-Wahda de Sanaa,Mazin Hadi,,,normal,RSSSF
+2005-0014,Al-Hilal de Hodeida,Nassir Ghazi,33,,normal,RSSSF
+2005-0014,Al-Hilal de Hodeida,Nassir Ghazi,78,,normal,RSSSF
+2005-0014,Al-Hilal de Hodeida,Haitham al-Asbahi,35,,normal,RSSSF
+2005-0015,Al-Tilal,Fathi al-Jabbir,76,,normal,RSSSF
+2005-0017,Al-Sha'ab Hadramaut,Ahmad Babiyan,52,,normal,RSSSF
+2005-0017,Al-Sha'ab Hadramaut,Khalid Bin Brik,62,,normal,RSSSF
+2005-0017,Al-Sha'ab Hadramaut,Ali Muhawi,64,,normal,RSSSF
+2005-0017,Al-Sha'ab Hadramaut,Ali al-Amki,81,,normal,RSSSF
+2005-0017,Al-Sha'ab de Sanaa,Abdo al-Idrisi,72,,normal,RSSSF
+2005-0018,Al-Hilal de Hodeida,Muhammad Ramadan,17,,normal,RSSSF
+2005-0018,Al-Hilal de Hodeida,Salih al-Shamiri,59,,normal,RSSSF
+2005-0018,Al-Hilal de Hodeida,Yassir Basahi,74,,normal,RSSSF
+2005-0018,Al-Hilal de Hodeida,Yassir Basahi,87,,normal,RSSSF
+2005-0019,22 May,Talal Muhammad,63,,normal,RSSSF
+2005-0020,Al-Shula,Mad Omar,30,,normal,RSSSF
+2005-0020,Al-Shula,Mazin Abdul Raqeeb,32,,normal,RSSSF
+2005-0020,Al-Shula,Rovan o'Bakristov,53,,penalti,RSSSF
+2005-0021,Shabab Al-Jeel,al-Yas,61,,normal,RSSSF
+2005-0021,Shabab Al-Jeel,al-Farzay,90,,normal,RSSSF
+2005-0021,Al-Wahda de Sanaa,Nassir Ghazi,4,,normal,RSSSF
+2005-0022,Al-Ittihad de Ibb,Abdul Karim al-Katwi,16,,normal,RSSSF
+2005-0022,Al-Ittihad de Ibb,Khalid al-Aromi,42,,normal,RSSSF
+2005-0022,Al-Tilal,Ambo,58,,normal,RSSSF
+2005-0022,Al-Tilal,Ambo,62,,normal,RSSSF
+2005-0022,Al-Tilal,Fathi al-Jabbir,77,,normal,RSSSF
+2005-0023,Al-Shula,Muneer Abdullah,21,,normal,RSSSF
+2005-0023,Al-Shula,Muneer Abdullah,34,,normal,RSSSF
+2005-0023,Al-Shula,Mazin Abdul Raqeeb,23,,normal,RSSSF
+2005-0024,22 May,Nabil Atifa,48,,normal,RSSSF
+2005-0024,22 May,Talal Muhammad,75,,normal,RSSSF
+2005-0025,Al-Hilal de Hodeida,Muhammad Ramadan,,,normal,RSSSF
+2005-0025,Al-Saqr,Yourdanus,,,normal,RSSSF
+2005-0025,Al-Saqr,Yourdanus,,,normal,RSSSF
+2005-0025,Al-Saqr,Sami Karama,,,normal,RSSSF
+2005-0027,Al-Wahda de Sanaa,Ibrahim al-Naami,66,,normal,RSSSF
+2005-0027,Al-Wahda de Sanaa,Waleed Swaid,78,,normal,RSSSF
+2005-0027,Al-Yarmuk Al-Rawda,Abdul Razzak al-Abshi,47,,normal,RSSSF
+2005-0028,Shabab Al-Jeel,Tarik Fawz,83,,normal,RSSSF
+2005-0029,Al-Sha'ab Hadramaut,Anis al-Yafai,22,,normal,RSSSF
+2005-0029,Al-Sha'ab Hadramaut,Anis al-Yafai,90,2,normal,RSSSF
+2005-0029,Al-Sha'ab Hadramaut,Ali Muhawi,65,,normal,RSSSF
+2005-0029,Al-Ittihad de Ibb,Taha M. al-Mahmoudi,15,,normal,RSSSF
+2005-0030,Al-Tilal,Fathi al-Jabbir,,,normal,RSSSF
+2005-0030,Al-Tilal,Jamil al-Surahi,60,,normal,RSSSF
+2005-0030,Al-Sha'ab de Ibb,Ihab al-Nazili,25,,normal,RSSSF
+2005-0031,22 May,Talal Muhammad,52,,normal,RSSSF
+2005-0031,22 May,Jalal al-Kattaa,88,,normal,RSSSF
+2005-0031,Al-Shula,Mazin Abdul Raqeeb,42,,normal,RSSSF
+2005-0031,Al-Shula,Mazin Abdul Raqeeb,60,,normal,RSSSF
+2005-0032,Al-Ahli de Sanaa,Adil al-Salimi,59,,normal,RSSSF
+2005-0032,Al-Hilal de Hodeida,Yassir Basahi,42,,normal,RSSSF
+2005-0033,Al-Saqr,Fahman Ayish,49,,normal,RSSSF
+2005-0034,Al-Sha'ab de Sanaa,Basam al-Twaiti,50,,normal,RSSSF
+2005-0034,Al-Wahda de Sanaa,Fuwad Ankad,35,,normal,RSSSF
+2005-0034,Al-Wahda de Sanaa,Mahdi al-Taweel,,,normal,RSSSF
+2005-0034,Al-Wahda de Sanaa,Haitham al-Asbahi,89,,normal,RSSSF
+2005-0035,Al-Yarmuk Al-Rawda,al-Rasheed Ali Fadl,56,,normal,RSSSF
+2005-0035,Al-Yarmuk Al-Rawda,al-Rasheed Ali Fadl,79,,normal,RSSSF
+2005-0035,Al-Yarmuk Al-Rawda,al-Rasheed Ali Fadl,90,3,normal,RSSSF
+2005-0035,Al-Yarmuk Al-Rawda,Mojahed Mohammed,89,,normal,RSSSF
+2005-0035,Al-Shabab de Al-Bayda,Mukhtar Muhammad,9,,normal,RSSSF
+2005-0037,22 May,Talal Muhammad,66,,normal,RSSSF
+2005-0037,22 May,Talal Muhammad,78,,normal,RSSSF
+2005-0038,Al-Hilal de Hodeida,Muhammad Salih,,,normal,RSSSF
+2005-0038,Al-Tilal,Fathi al-Jabbir,,,normal,RSSSF
+2005-0038,Al-Tilal,Fathi al-Jabbir,,,normal,RSSSF
+2005-0038,Al-Tilal,Ambu,,,normal,RSSSF
+2005-0038,Al-Tilal,Abdul Hakim Karama,,,normal,RSSSF
+2005-0039,Al-Wahda de Sanaa,Fuwad Ankad,2,,normal,RSSSF
+2005-0039,Al-Wahda de Sanaa,Ali Jaara,22,,normal,RSSSF
+2005-0039,Al-Shula,Muhammad Hamada,12,,normal,RSSSF
+2005-0039,Al-Shula,Imad Umar,67,,normal,RSSSF
+2005-0040,Shabab Al-Jeel,Tarik Fawz,72,,normal,RSSSF
+2005-0040,Al-Ahli de Sanaa,Adil al-Salimi,15,,normal,RSSSF
+2005-0040,Al-Ahli de Sanaa,Sami Juaim,43,,normal,RSSSF
+2005-0041,Al-Shabab de Al-Bayda,Abdul al-Ghani al-Ghurabi,68,,normal,RSSSF
+2005-0042,Al-Saqr,Sami al-Tam,35,,normal,RSSSF
+2005-0042,Al-Yarmuk Al-Rawda,Sulaiman al-Adini,77,,normal,RSSSF
+2005-0044,Al-Sha'ab de Ibb,Fikri al-Habishi,33,,normal,RSSSF
+2005-0044,Al-Sha'ab de Ibb,Fikri al-Habishi,57,,normal,RSSSF
+2005-0044,Al-Hilal de Hodeida,Abdullah al-Safi,22,,normal,RSSSF
+2005-0044,Al-Hilal de Hodeida,Yassir Basahi,52,,normal,RSSSF
+2005-0045,Al-Shula,Rovan,45,,penalti,RSSSF
+2005-0045,Al-Shula,Mazin Abdul Raqib,77,,normal,RSSSF
+2005-0045,Al-Shabab de Al-Bayda,Ahmad Amwas,55,,penalti,RSSSF
+2005-0045,Al-Shabab de Al-Bayda,Muhsin al-Ukabi,67,,normal,RSSSF
+2005-0046,Al-Ahli de Sanaa,Adil al-Salimy,17,,normal,RSSSF
+2005-0046,Al-Ahli de Sanaa,Adil al-Salimy,24,,normal,RSSSF
+2005-0046,Al-Ahli de Sanaa,Adil al-Salimy,75,,normal,RSSSF
+2005-0046,Al-Ahli de Sanaa,Alaa al-Sasi,49,,normal,RSSSF
+2005-0046,Al-Yarmuk Al-Rawda,Jamil Hilmi,85,,normal,RSSSF
+2005-0047,Al-Saqr,Sami al-Tam,15,,normal,RSSSF
+2005-0047,Al-Saqr,Traik Salim,17,,normal,RSSSF
+2005-0048,Al-Ittihad de Ibb,Muhammad Damaj,68,,normal,RSSSF
+2005-0048,22 May,Ibrahim Zakariya,43,,normal,RSSSF
+2005-0048,22 May,Himiar al-Masri,90,,normal,RSSSF
+2005-0049,Al-Wahda de Sanaa,Shihab al-Kahali,60,,normal,RSSSF
+2005-0049,Al-Wahda de Sanaa,Ammar Abdullah,78,,normal,RSSSF
+2005-0049,Al-Sha'ab Hadramaut,Anis al-Yafai,6,,normal,RSSSF
+2005-0049,Al-Sha'ab Hadramaut,Anis al-Yafai,30,,normal,RSSSF
+2005-0049,Al-Sha'ab Hadramaut,Ahmad Badibyan,90,,normal,RSSSF
+2005-0050,Al-Hilal de Hodeida,Salih al-Shihri,31,,normal,RSSSF
+2005-0050,Al-Hilal de Hodeida,Yassir Basahi,43,,normal,RSSSF
+2005-0050,Al-Hilal de Hodeida,Isam Abdul Ghani,70,,normal,RSSSF
+2005-0050,Al-Hilal de Hodeida,Isam Abdul Ghani,75,,normal,RSSSF
+2005-0054,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,85,,normal,RSSSF
+2005-0054,Al-Tilal,Kais M. Salih,37,,normal,RSSSF
+2005-0054,Al-Tilal,Ambu,65,,normal,RSSSF
+2005-0055,Al-Saqr,Sami al-Tam,55,,normal,RSSSF
+2005-0056,Al-Ahli de Sanaa,Adil al-Salimi,,,normal,RSSSF
+2005-0056,Al-Ahli de Sanaa,Adil al-Salimi,,,normal,RSSSF
+2005-0056,Al-Ahli de Sanaa,Alaa al-Sasi,,,normal,RSSSF
+2005-0058,Shabab Al-Jeel,Abdul Kadir Abdu,90,2,normal,RSSSF
+2005-0058,Al-Hilal de Hodeida,Muhammad Ramadan,28,,normal,RSSSF
+2005-0058,Al-Hilal de Hodeida,Muhammad Ramadan,78,,normal,RSSSF
+2005-0058,Al-Hilal de Hodeida,Yassir Basahi,67,,normal,RSSSF
+2005-0059,Al-Shabab de Al-Bayda,Abdul Ghani al-Ghurabi,36,,normal,RSSSF
+2005-0059,Al-Shabab de Al-Bayda,Naeem Mabruk,90,4,normal,RSSSF
+2005-0060,Al-Yarmuk Al-Rawda,Mujahid Muhammad,48,,normal,RSSSF
+2005-0060,Al-Sha'ab de Ibb,Ammar Ibrahim,18,,normal,RSSSF
+2005-0060,Al-Sha'ab de Ibb,Ammar Ibrahim,70,,normal,RSSSF
+2005-0060,Al-Sha'ab de Ibb,Fikri al-Habishi,79,,normal,RSSSF
+2005-0060,Al-Sha'ab de Ibb,Ihab al-Nazili,89,,normal,RSSSF
+2005-0061,Al-Saqr,Sami Karama,26,,normal,RSSSF
+2005-0061,Al-Saqr,Sami al-Tam,40,,normal,RSSSF
+2005-0061,Al-Saqr,Yourdanus,63,,normal,RSSSF
+2005-0061,Al-Sha'ab Hadramaut,Ali al-Amki,24,,normal,RSSSF
+2005-0061,Al-Sha'ab Hadramaut,Anis al-Yafai,32,,normal,RSSSF
+2005-0061,Al-Sha'ab Hadramaut,Muhammad al-Bahri,47,,normal,RSSSF
+2005-0062,Al-Tilal,Ambu,13,,normal,RSSSF
+2005-0062,Al-Sha'ab de Sanaa,Abdu al-Idrisi,5,,normal,RSSSF
+2005-0062,Al-Sha'ab de Sanaa,Muhammad Salim,30,,normal,RSSSF
+2005-0062,Al-Sha'ab de Sanaa,Aziz al-Zuraki,52,,normal,RSSSF
+2005-0063,Al-Ahli de Sanaa,Adil al-Salimi,,,normal,RSSSF
+2005-0063,Al-Ahli de Sanaa,Sami Juaim,,,normal,RSSSF
+2005-0063,Al-Shula,Rovan,,,normal,RSSSF
+2005-0063,Al-Shula,Mazin Abdul Raqib,,,normal,RSSSF
+2005-0064,Al-Ittihad de Ibb,Mahmoud al-Kahsa,29,,normal,RSSSF
+2005-0064,Al-Ittihad de Ibb,Mahmoud al-Kahsa,33,,normal,RSSSF
+2005-0064,Al-Ittihad de Ibb,Mahmoud al-Kahsa,69,,normal,RSSSF
+2005-0064,Al-Ittihad de Ibb,Muhi al-Deen,84,,normal,RSSSF
+2005-0064,Shabab Al-Jeel,Tarik Fawz,13,,normal,RSSSF
+2005-0067,Al-Saqr,Bayomolo,59,,normal,RSSSF
+2005-0067,Al-Saqr,Yourdanus,62,,normal,RSSSF
+2005-0068,Al-Sha'ab de Ibb,Ihab al-Nazili,10,,normal,RSSSF
+2005-0068,Al-Sha'ab de Ibb,Ihab al-Nazili,5,,normal,RSSSF
+2005-0068,Al-Sha'ab de Ibb,Ihab al-Nazili,35,,normal,RSSSF
+2005-0068,Al-Sha'ab de Ibb,Ammar Ibrahim,74,,normal,RSSSF
+2005-0069,Al-Sha'ab Hadramaut,al-Amki,40,,normal,RSSSF
+2005-0069,Al-Ahli de Sanaa,Adil al-Salimi,20,,normal,RSSSF
+2005-0070,Al-Shula,Abud Muaibid,17,,normal,RSSSF
+2005-0070,Al-Tilal,Abdul Hakim Karama,4,,normal,RSSSF
+2005-0072,Al-Yarmuk Al-Rawda,Abdul Razzak Nasir,1,,normal,RSSSF
+2005-0072,Al-Yarmuk Al-Rawda,Abdul Razzak Nasir,42,,normal,RSSSF
+2005-0072,Al-Yarmuk Al-Rawda,Abdul Razzak Nasir,68,,normal,RSSSF
+2005-0072,Al-Yarmuk Al-Rawda,Muhammad al-Ansi,17,,normal,RSSSF
+2005-0072,Al-Yarmuk Al-Rawda,al-Rashidi Ali,77,,normal,RSSSF
+2005-0072,Shabab Al-Jeel,Younas,71,,normal,RSSSF
+2005-0072,Shabab Al-Jeel,Tarik Fawz,75,,normal,RSSSF
+2005-0073,Al-Saqr,Bayomolo,31,,normal,RSSSF
+2005-0073,Al-Saqr,Yourdanus,34,,normal,RSSSF
+2005-0075,Al-Tilal,Abdul Hakim Karama,5,,normal,RSSSF
+2005-0075,Al-Tilal,Abdul Hakim Karama,87,,normal,RSSSF
+2005-0075,Al-Tilal,Abdul Hakim Karama,90,3,normal,RSSSF
+2005-0075,Al-Tilal,Jamil al-Suraihi,71,,normal,RSSSF
+2005-0075,Al-Sha'ab Hadramaut,Anis al-Yafai,86,,normal,RSSSF
+2005-0076,Al-Hilal de Hodeida,Salih al-Shihri,89,,normal,RSSSF
+2005-0077,Al-Ahli de Sanaa,Adil al-Salimi,,,normal,RSSSF
+2005-0077,Al-Ahli de Sanaa,Sami Juaim,,,normal,RSSSF
+2005-0078,Al-Ittihad de Ibb,Omar al-Sadik,10,,normal,RSSSF
+2005-0078,Al-Ittihad de Ibb,Mahmoud Shaban,30,,normal,RSSSF
+2005-0078,Al-Yarmuk Al-Rawda,Mujahid Muhammad,20,,normal,RSSSF
+2005-0079,Al-Saqr,Sami al-Tam,15,,normal,RSSSF
+2005-0079,Al-Saqr,Fadil al-Aromi,80,,normal,RSSSF
+2005-0082,Al-Sha'ab Hadramaut,Ahmad Badubian,20,,normal,RSSSF
+2005-0082,Al-Sha'ab Hadramaut,Anis al-Yafai,88,,normal,RSSSF
+2005-0082,Al-Sha'ab de Ibb,Fikri al-Habishi,70,,normal,RSSSF
+2005-0082,Al-Sha'ab de Ibb,Nashwan al-Hajjam,90,,normal,RSSSF
+2005-0085,Al-Shabab de Al-Bayda,Ahmad Amwas,45,,normal,RSSSF
+2005-0085,Al-Shabab de Al-Bayda,Muhsin al-Ukabi,74,,normal,RSSSF
+2005-0085,Al-Shabab de Al-Bayda,Harun Juma,82,,normal,RSSSF
+2005-0085,Al-Ahli de Sanaa,Adil al-Salimi,12,,normal,RSSSF
+2005-0085,Al-Ahli de Sanaa,Sami Juaim,53,,normal,RSSSF
+2005-0086,Al-Shula,Aydoha Ajawi,50,,normal,RSSSF
+2005-0086,Shabab Al-Jeel,Muhamad al-Tahus,32,,normal,RSSSF
+2005-0086,Shabab Al-Jeel,Abdu Ahmad Salih,81,,normal,RSSSF
+2005-0087,Al-Tilal,Ambu,29,,normal,RSSSF
+2005-0087,Al-Tilal,Ambu,80,,normal,RSSSF
+2005-0087,Al-Tilal,Fahad Jamil,85,,normal,RSSSF
+2005-0088,Al-Hilal de Hodeida,Mahmoud Adil,30,,normal,RSSSF
+2005-0089,Al-Sha'ab de Ibb,Ammar Ibrahim,17,,normal,RSSSF
+2005-0089,Al-Sha'ab de Ibb,Ammar Ibrahim,53,,normal,RSSSF
+2005-0089,22 May,Muhammad al-Manj,70,,normal,RSSSF
+2005-0090,Al-Ahli de Sanaa,Sami Juaim,12,,normal,RSSSF
+2005-0090,Al-Ahli de Sanaa,Sami Juaim,68,,normal,RSSSF
+2005-0090,Al-Ahli de Sanaa,Jamal al-Kadimi,42,,normal,RSSSF
+2005-0091,22 May,Muhammad al-Manj,62,,normal,RSSSF
+2005-0091,22 May,Muhammad al-Manj,74,,normal,RSSSF
+2005-0091,Al-Tilal,Fathi al-Jabbir,57,,normal,RSSSF
+2005-0092,Al-Ittihad de Ibb,Mahmoud al-Kahsa,52,,normal,RSSSF
+2005-0092,Al-Ittihad de Ibb,Omar al-Sadik,87,,normal,RSSSF
+2005-0093,Al-Shula,Aydoha Ajawi,42,,normal,RSSSF
+2005-0093,Al-Shula,Mazin Abul Raqib,55,,normal,RSSSF
+2005-0093,Al-Yarmuk Al-Rawda,Salim Ali Muhsin,57,,normal,RSSSF
+2005-0094,Al-Ahli de Sanaa,Sami Juaim,58,,normal,RSSSF
+2005-0094,Al-Saqr,Khalid al-Tahish,21,,normal,RSSSF
+2005-0094,Al-Saqr,Yourdanus,90,3,normal,RSSSF
+2005-0096,Al-Sha'ab Hadramaut,Ashraf Bawadi,15,,normal,RSSSF
+2005-0096,Shabab Al-Jeel,Younas,34,,normal,RSSSF
+2005-0096,Shabab Al-Jeel,Tarik Fawz,41,,normal,RSSSF
+2005-0097,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,52,,normal,RSSSF
+2005-0097,Al-Sha'ab de Ibb,Wafa Abdullah,88,,normal,RSSSF
+2005-0097,Al-Wahda de Sanaa,Uthman Salih,78,,normal,RSSSF
+2005-0098,22 May,Talal Muhmmad,,,normal,RSSSF
+2005-0098,Al-Hilal de Hodeida,Salih al-Shihri,,,normal,RSSSF
+2005-0098,Al-Hilal de Hodeida,Jamil al-Awlaki,,,normal,RSSSF
+2005-0099,Al-Shula,Rovan Kristuf,49,,normal,RSSSF
+2005-0099,Al-Shula,Mazin Abdul Raqib,63,,normal,RSSSF
+2005-0099,Al-Sha'ab de Sanaa,Adil Sinan,5,,normal,RSSSF
+2005-0100,Al-Saqr,Muhammad al-Izzi,65,,normal,RSSSF
+2005-0100,Al-Saqr,Yourdanus,75,,normal,RSSSF
+2005-0100,Al-Tilal,Ambu,8,,normal,RSSSF
+2005-0100,Al-Tilal,Ambu,27,,normal,RSSSF
+2005-0101,Shabab Al-Jeel,Tarik Fawz,15,,normal,RSSSF
+2005-0101,Shabab Al-Jeel,Tarik Fawz,48,,normal,RSSSF
+2005-0101,Shabab Al-Jeel,Abdullah al-Bajili,17,,normal,RSSSF
+2005-0101,Shabab Al-Jeel,Younas,65,,normal,RSSSF
+2005-0101,22 May,Talal Muhammad,61,,penalti,RSSSF
+2005-0102,Al-Ittihad de Ibb,Gamdan al-Kablani,41,,normal,RSSSF
+2005-0102,Al-Ahli de Sanaa,Fuwad al-Amari,30,,normal,RSSSF
+2005-0103,Al-Yarmuk Al-Rawda,al-Rashidi Ali,40,,normal,RSSSF
+2005-0104,Al-Shabab de Al-Bayda,Mustafa Hamid,28,,normal,RSSSF
+2005-0104,Al-Sha'ab de Ibb,Ammar Ibrahim,12,,normal,RSSSF
+2005-0105,Al-Hilal de Hodeida,Abdullah al-Safi,10,,normal,RSSSF
+2005-0105,Al-Wahda de Sanaa,Shihab al-Kahali,8,,normal,RSSSF
+2005-0106,Al-Ittihad de Ibb,Omar al-Aisus,17,,normal,RSSSF
+2005-0106,Al-Shula,Aydoha Ajawi,66,,penalti,RSSSF
+2005-0107,Al-Tilal,Andombi,60,,penalti,RSSSF
+2005-0108,Al-Sha'ab de Ibb,Muhammad Alwa,79,,normal,RSSSF
+2005-0108,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,85,,normal,RSSSF
+2005-0108,Al-Sha'ab de Ibb,Ammar Ibrahim,89,,normal,RSSSF
+2005-0109,22 May,Talal Muhammad,44,,normal,RSSSF
+2005-0109,22 May,Talal Muhammad,71,,penalti,RSSSF
+2005-0109,22 May,Muhammad al-Azazi,66,,normal,RSSSF
+2005-0109,Al-Yarmuk Al-Rawda,Mujahid Muhammad,23,,normal,RSSSF
+2005-0109,Al-Yarmuk Al-Rawda,Muhamad al-Ansi,56,,penalti,RSSSF
+2005-0109,Al-Yarmuk Al-Rawda,Amin al-Sabahi,90,1,normal,RSSSF
+2005-0111,Al-Wahda de Sanaa,Haitham al-Asbah,,,normal,RSSSF
+2005-0111,Shabab Al-Jeel,Tarik Fawz,,,normal,RSSSF
+2005-0112,Al-Sha'ab de Sanaa,Abdul al-Idrisi,39,,normal,RSSSF
+2005-0112,Al-Sha'ab Hadramaut,Ahmad Shaban,29,,normal,RSSSF
+2005-0112,Al-Sha'ab Hadramaut,Ali al-Amki,44,,normal,RSSSF
+2005-0112,Al-Sha'ab Hadramaut,Ali al-Amki,64,,normal,RSSSF
+2005-0112,Al-Sha'ab Hadramaut,Mirun Subhi,55,,normal,RSSSF
+2005-0112,Al-Sha'ab Hadramaut,Mirun Subhi,72,,normal,RSSSF
+2005-0114,Al-Tilal,Jamil al-Surahi,51,,normal,RSSSF
+2005-0114,Al-Tilal,Khalid Bileed,62,,normal,RSSSF
+2005-0114,Al-Tilal,Abdul Hakim Karama,86,,normal,RSSSF
+2005-0115,Al-Saqr,Fahman Ayish,,,normal,RSSSF
+2005-0115,Al-Hilal de Hodeida,Abdullah al-Safi,,,normal,RSSSF
+2005-0116,Al-Sha'ab Hadramaut,Ahmad Shaban,53,,normal,RSSSF
+2005-0116,Al-Sha'ab Hadramaut,Mirun Subhi,77,,normal,RSSSF
+2005-0116,Al-Sha'ab Hadramaut,Anis al-Yafai,84,,normal,RSSSF
+2005-0117,Al-Wahda de Sanaa,Walid Swaid,79,,normal,RSSSF
+2005-0117,Al-Wahda de Sanaa,Fuwad Ankad,90,1,normal,RSSSF
+2005-0118,Shabab Al-Jeel,Muhammad al-Tahus,19,,normal,RSSSF
+2005-0118,Shabab Al-Jeel,Younas,79,,penalti,RSSSF
+2005-0118,Shabab Al-Jeel,Adnan al-Sharafi,80,,normal,RSSSF
+2005-0120,Al-Ittihad de Ibb,Muhi Aldeen al-Maitami,35,,normal,RSSSF
+2005-0120,Al-Ittihad de Ibb,Omar Alsadik,53,,normal,RSSSF
+2005-0120,Al-Sha'ab Hadramaut,Anis al-Yafai,87,,normal,RSSSF
+2005-0121,Al-Shula,Aydoha Ajawi,39,,normal,RSSSF
+2005-0121,22 May,Talal Muhammad,13,,normal,RSSSF
+2005-0121,22 May,Muhammad al-Manj,86,,normal,RSSSF
+2005-0122,Shabab Al-Jeel,Younas,85,,normal,RSSSF
+2005-0123,Al-Sha'ab de Ibb,Fikri al-Habishi,62,,normal,RSSSF
+2005-0124,Al-Hilal de Hodeida,Yasir Basahi,61,,normal,RSSSF
+2005-0124,Al-Ahli de Sanaa,Ibrahim Hasan,88,,normal,RSSSF
+2005-0125,Al-Wahda de Sanaa,Muhsin Abdul Raqib,37,,normal,RSSSF
+2005-0125,Al-Sha'ab de Sanaa,Fuwad al-Amisi,2,,normal,RSSSF
+2005-0126,Al-Shabab de Al-Bayda,Abdul Razzak Maksim,24,,normal,RSSSF
+2005-0127,Al-Tilal,Hamada al-Wadi,54,,normal,RSSSF
+2005-0127,Al-Tilal,Jamil al-Suraihi,60,,normal,RSSSF
+2005-0127,Al-Tilal,Jamil al-Suraihi,65,,normal,RSSSF
+2005-0128,Al-Ahli de Sanaa,Sami Jaim,39,,penalti,RSSSF
+2005-0128,Al-Ahli de Sanaa,Yahya Huban,55,,normal,RSSSF
+2005-0128,Al-Ahli de Sanaa,Adil al-Salimi,82,,normal,RSSSF
+2005-0128,Shabab Al-Jeel,Younas,87,,normal,RSSSF
+2005-0129,Al-Ittihad de Ibb,Omar al-Aisos,47,,normal,RSSSF
+2005-0129,Al-Ittihad de Ibb,Omar al-Sadik,67,,normal,RSSSF
+2005-0129,Al-Sha'ab de Ibb,Fikri al-Habishi,72,,normal,RSSSF
+2005-0129,Al-Sha'ab de Ibb,Akrum al-Warafi,85,,normal,RSSSF
+2005-0130,Al-Sha'ab Hadramaut,Mirun Subhi,16,,normal,RSSSF
+2005-0131,Al-Shula,Aydoha Ajawi,34,,normal,RSSSF
+2005-0131,Al-Shula,Mazin Abdul Raqib,57,,normal,RSSSF
+2005-0132,Al-Sha'ab de Sanaa,Sanda,36,,normal,RSSSF
+2005-0132,Al-Sha'ab de Sanaa,Aziz Alzuraiki,63,,normal,RSSSF
+2005-0132,Al-Sha'ab de Sanaa,Aziz Alzuraiki,90,1,normal,RSSSF
+2005-0133,Al-Yarmuk Al-Rawda,Muhammad al-Badawi,20,,normal,RSSSF
+2005-0133,Al-Saqr,Fahman Ayish,13,,normal,RSSSF
+2005-0133,Al-Saqr,Yourdanus,20,,normal,RSSSF
+2005-0133,Al-Saqr,Yourdanus,90,,penalti,RSSSF
+2005-0134,22 May,Dayl al-Shamiri,11,,normal,RSSSF
+2005-0134,22 May,Dayl al-Shamiri,78,,normal,RSSSF
+2005-0134,22 May,Dayl al-Shamiri,90,1,normal,RSSSF
+2005-0134,22 May,Faisal al-Jadri,16,,normal,RSSSF
+2005-0134,22 May,Talal Muhammad,55,,normal,RSSSF
+2005-0134,Al-Ittihad de Ibb,Omar al-Aisawi,82,,normal,RSSSF
+2005-0135,Al-Hilal de Hodeida,Mazin Hadi,2,,normal,RSSSF
+2005-0135,Al-Hilal de Hodeida,Nuhanad Rajih,47,,normal,RSSSF
+2005-0135,Al-Sha'ab de Ibb,Muhammad Alwa,11,,normal,RSSSF
+2005-0136,Al-Shabab de Al-Bayda,Rashad al-Dahiri,29,,normal,RSSSF
+2005-0136,Al-Shabab de Al-Bayda,Rashad al-Dahiri,74,,normal,RSSSF
+2005-0136,Al-Shabab de Al-Bayda,Amin Muhsin,62,,normal,RSSSF
+2005-0136,Al-Shabab de Al-Bayda,Ahmad Amwas,85,,normal,RSSSF
+2005-0136,Al-Shabab de Al-Bayda,Ahmad al-Kabali,90,2,normal,RSSSF
+2005-0137,Al-Sha'ab Hadramaut,Murad al-Nuhi,52,,normal,RSSSF
+2005-0137,Al-Sha'ab Hadramaut,Murad al-Nuhi,57,,normal,RSSSF
+2005-0137,Al-Sha'ab Hadramaut,Anis al-Yafai,90,2,normal,RSSSF
+2005-0137,Al-Wahda de Sanaa,Haitham al-Asbahi,25,,normal,RSSSF
+2005-0138,Shabab Al-Jeel,Younas,29,,normal,RSSSF
+2005-0138,Shabab Al-Jeel,Younas,53,,normal,RSSSF
+2005-0138,Al-Tilal,Rafat al-Asbahi,47,,normal,RSSSF
+2005-0138,Al-Tilal,Fahti al-Jabbir,,,normal,RSSSF
+2005-0138,Al-Tilal,Fahti al-Jabbir,,,normal,RSSSF
+2005-0139,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,60,,normal,RSSSF
+2005-0139,Al-Ahli de Sanaa,Nazar Juma,71,,normal,RSSSF
+2005-0140,Al-Sha'ab de Sanaa,Fuwad al-Amisi,90,3,normal,RSSSF
+2005-0140,Al-Saqr,Ahmad al-Izzi,74,,normal,RSSSF
+2005-0141,Al-Ittihad de Ibb,Omar al-Sadik,,,normal,RSSSF
+2005-0141,Al-Ittihad de Ibb,Omar al-Sadik,,,normal,RSSSF
+2005-0141,Al-Hilal de Hodeida,Jamal al-Awlaki,,,normal,RSSSF
+2005-0142,22 May,Hamiar al-Masri,,,normal,RSSSF
+2005-0142,Al-Wahda de Sanaa,Fuad Ankad,,,normal,RSSSF
+2005-0142,Al-Wahda de Sanaa,Uthman Salih,,,normal,RSSSF
+2005-0142,Al-Wahda de Sanaa,Mahdi al-Taweel,,,normal,RSSSF
+2005-0142,Al-Wahda de Sanaa,Haitham al-Asbahi,,,normal,RSSSF
+2005-0143,Al-Tilal,Rafat al-Asbahi,8,,normal,RSSSF
+2005-0144,Al-Sha'ab de Ibb,Fikri al-Habishi,23,,normal,RSSSF
+2005-0145,Al-Sha'ab Hadramaut,Ahmad Talid,21,,normal,RSSSF
+2005-0145,Al-Sha'ab Hadramaut,Ahmad Talid,37,,normal,RSSSF
+2005-0145,Al-Sha'ab Hadramaut,Ahmad Shaban,39,,normal,RSSSF
+2005-0145,Al-Sha'ab Hadramaut,Mirun Subhi,47,,normal,RSSSF
+2005-0145,Al-Shabab de Al-Bayda,Amin Muhsin,60,,penalti,RSSSF
+2005-0147,Al-Ahli de Sanaa,Adil al-Salimy,20,,penalti,RSSSF
+2005-0147,Al-Sha'ab de Sanaa,Adil Sinan,42,,normal,RSSSF
+2005-0149,Al-Hilal de Hodeida,Muhanad Rajih,9,,normal,RSSSF
+2005-0149,Al-Hilal de Hodeida,Muhammad Ramadan,38,,normal,RSSSF
+2005-0149,Al-Hilal de Hodeida,Yassir Basahi,59,,normal,RSSSF
+2005-0149,Al-Hilal de Hodeida,Isam Abdul Ghani,81,,normal,RSSSF
+2005-0149,Al-Hilal de Hodeida,Jamal al-Awlaki,90,3,normal,RSSSF
+2005-0149,Shabab Al-Jeel,Younas,68,,normal,RSSSF
+2005-0150,22 May,Jalal al-Kattaa,29,,normal,RSSSF
+2005-0150,22 May,Talal Muhammad,72,,normal,RSSSF
+2005-0152,Al-Shula,Aydoha Ajawi,3,,penalti,RSSSF
+2005-0152,Al-Ahli de Sanaa,Alaa al-Sasi,9,,penalti,RSSSF
+2005-0152,Al-Ahli de Sanaa,Alaa al-Sasi,27,,normal,RSSSF
+2005-0152,Al-Ahli de Sanaa,Nazar Juma,35,,normal,RSSSF
+2005-0153,Al-Sha'ab Hadramaut,Khalid Bin Brik,24,,normal,RSSSF
+2005-0153,Al-Sha'ab Hadramaut,Ali al-Amki,60,,normal,RSSSF
+2005-0153,Al-Saqr,Yourdanus,8,,normal,RSSSF
+2005-0154,Al-Sha'ab de Sanaa,Aziz al-Zuraiki,27,,normal,RSSSF
+2005-0154,Al-Tilal,Rafat al-Asbahi,17,,normal,RSSSF
+2005-0155,Al-Wahda de Sanaa,Walid Sawaid,35,,normal,RSSSF
+2005-0155,Al-Wahda de Sanaa,Nasir Ghazi,65,,normal,RSSSF
+2005-0155,Al-Wahda de Sanaa,Shihab al-Kahali,76,,normal,RSSSF
+2005-0155,Al-Wahda de Sanaa,Haitham al-Asbahi,76,,normal,RSSSF
+2005-0156,Shabab Al-Jeel,Younas,58,,normal,RSSSF
+2005-0156,Shabab Al-Jeel,Younas,75,,normal,RSSSF
+2005-0157,Al-Yarmuk Al-Rawda,Abdul Razak al-Ushbi,8,,normal,RSSSF
+2005-0158,Al-Saqr,Khalid al-Tahish,42,,normal,RSSSF
+2005-0158,Al-Saqr,Sami Karama,73,,normal,RSSSF
+2005-0158,Al-Saqr,Yourdanus,90,,normal,RSSSF
+2005-0159,Al-Sha'ab de Ibb,Muhammad Naji Salim,51,,normal,RSSSF
+2005-0160,Al-Tilal,Abdul Hakim Karama,16,,normal,RSSSF
+2005-0161,Al-Ahli de Sanaa,al-Shanafi Karma,62,,normal,RSSSF
+2005-0162,Al-Hilal de Hodeida,Omar Murad,,,normal,RSSSF
+2005-0162,Al-Sha'ab de Sanaa,Aziz al-Zuraiki,,,normal,RSSSF
+2005-0163,Al-Yarmuk Al-Rawda,Hafid Khalifa,16,,normal,RSSSF
+2005-0163,Al-Yarmuk Al-Rawda,al-Rashidi Ali,28,,normal,RSSSF
+2005-0164,Al-Ittihad de Ibb,Mahmoud Shaban,21,,normal,RSSSF
+2005-0165,Al-Saqr,Sami al-Tam,79,,normal,RSSSF
+2005-0166,Al-Ahli de Sanaa,Nazar Juma,15,,normal,RSSSF
+2005-0166,Al-Ahli de Sanaa,Alaa al-Sasi,25,,normal,RSSSF
+2005-0167,Al-Shula,Sharif Abdullah,89,,normal,RSSSF
+2005-0169,Al-Sha'ab de Sanaa,Aziz al-Zuraiki,68,,normal,RSSSF
+2005-0169,Al-Sha'ab de Sanaa,Fuwad al-Twiti,90,2,normal,RSSSF
+2005-0169,Shabab Al-Jeel,Tarik Fauz,51,,normal,RSSSF
+2005-0170,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,90,,normal,RSSSF
+2005-0171,Al-Shabab de Al-Bayda,Rashad al-Dahiri,90,2,normal,RSSSF
+2005-0171,Al-Saqr,Muhammad al-Izzi,45,,normal,RSSSF
+2005-0171,Al-Saqr,Yourdanus,90,5,normal,RSSSF
+2005-0172,Al-Hilal de Hodeida,Haitham Maisara,36,,normal,RSSSF
+2005-0172,Al-Shula,Nibras Muhammad,16,,normal,RSSSF
+2005-0173,Al-Tilal,Fathi al-Jabbir,21,,normal,RSSSF
+2005-0173,Al-Tilal,Ambu,48,,normal,RSSSF
+2005-0173,Al-Tilal,Ambu,65,,normal,RSSSF
+2005-0173,Al-Tilal,Ambu,68,,normal,RSSSF
+2005-0173,Al-Tilal,Abdul Hakim Karama,85,,normal,RSSSF
+2005-0173,22 May,Hamiar al-Masri,12,,normal,RSSSF
+2005-0173,22 May,Muhammad al-Manj,52,,normal,RSSSF
+2005-0173,22 May,Muhammad al-Manj,81,,normal,RSSSF
+2005-0174,Al-Ahli de Sanaa,al-Shanafi Karma,10,,normal,RSSSF
+2005-0174,Al-Ahli de Sanaa,Nazar Juma,13,,normal,RSSSF
+2005-0174,Al-Ahli de Sanaa,Nazar Juma,58,,normal,RSSSF
+2005-0174,Al-Wahda de Sanaa,Nasir Ghazi,3,,normal,RSSSF
+2005-0174,Al-Wahda de Sanaa,Nasir Ghazi,90,2,normal,RSSSF
+2005-0174,Al-Wahda de Sanaa,Haitham al-Asbahi,50,,normal,RSSSF
+2005-0174,Al-Wahda de Sanaa,Shihab al-Kahali,70,,normal,RSSSF
+2005-0175,Al-Sha'ab de Ibb,Akrum al-Warafi,73,,normal,RSSSF
+2005-0175,Al-Sha'ab de Ibb,Ihab al-Nazili,90,,normal,RSSSF
+2005-0175,Al-Sha'ab Hadramaut,Mirun Subhi,22,,normal,RSSSF
+2005-0176,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,9,,normal,RSSSF
+2005-0177,Al-Saqr,Yourdanus,28,,normal,RSSSF
+2005-0177,Al-Saqr,Yourdanus,52,,normal,RSSSF
+2005-0177,Al-Saqr,Yourdanus,58,,normal,RSSSF
+2005-0177,Al-Saqr,Sami al-Tam,30,,normal,RSSSF
+2005-0177,Al-Saqr,Tarik Salim,61,,normal,RSSSF
+2005-0178,Al-Ahli de Sanaa,Alaa al-Sasi,10,,normal,RSSSF
+2005-0178,Al-Ahli de Sanaa,Nazar Juma,52,,normal,RSSSF
+2005-0178,Al-Shabab de Al-Bayda,Naeem Mabruk,44,,normal,RSSSF
+2005-0179,Shabab Al-Jeel,Younas,13,,normal,RSSSF
+2005-0179,Al-Shula,Abdul Ilah Shiryan,75,,penalti,RSSSF
+2005-0181,Al-Wahda de Sanaa,Walid Swaid,90,2,normal,RSSSF
+2005-0182,22 May,Muhammad al-Manj,55,,normal,RSSSF
