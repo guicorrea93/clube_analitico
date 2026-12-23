@@ -1,0 +1,1160 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2003-04-0001,Vushtrria,B.Musliu,55,,normal,RSSSF
+2003-04-0002,Drenica,Idrizi,64,,normal,RSSSF
+2003-04-0004,Ferizaj,Sadriu,8,,normal,RSSSF
+2003-04-0004,Ferizaj,G.Hyseni,68,,normal,RSSSF
+2003-04-0004,Vëllaznimi Gjakovë,Fazlija,3,,normal,RSSSF
+2003-04-0004,Vëllaznimi Gjakovë,Jasiqi,27,,normal,RSSSF
+2003-04-0005,Getoari,Bekteshi,45,,normal,RSSSF
+2003-04-0005,Getoari,Brando,90,,normal,RSSSF
+2003-04-0006,Prishtina,Kollari,17,,normal,RSSSF
+2003-04-0006,Prishtina,Patoku,21,,normal,RSSSF
+2003-04-0006,Prishtina,Patoku,59,,normal,RSSSF
+2003-04-0006,Besa Peja,Zeka,45,,normal,RSSSF
+2003-04-0006,Besa Peja,Nallbani,69,,penalti,RSSSF
+2003-04-0007,Trepça '89,Baliqi,10,,normal,RSSSF
+2003-04-0007,Trepça '89,Osmani,40,,normal,RSSSF
+2003-04-0007,Trepça '89,Cecelia,90,,normal,RSSSF
+2003-04-0007,Flamurtari (Prishtinë),E.Prapashtica,4,,normal,RSSSF
+2003-04-0008,Besa Peja,Nallbani,35,,normal,RSSSF
+2003-04-0008,Besa Peja,Zeka,62,,normal,RSSSF
+2003-04-0008,Trepça '89,Fetahu,44,,normal,RSSSF
+2003-04-0010,Flamurtari (Prishtinë),Hasani,10,,normal,RSSSF
+2003-04-0010,Drita,S.Berisha,90,,normal,RSSSF
+2003-04-0012,KEK-u,Avdyli,47,,normal,RSSSF
+2003-04-0012,KEK-u,Aliu,56,,normal,RSSSF
+2003-04-0012,Ferizaj,Topalli,62,,normal,RSSSF
+2003-04-0012,Ferizaj,Lubishtani,90,,normal,RSSSF
+2003-04-0013,Vushtrria,Ademi,52,,normal,RSSSF
+2003-04-0013,Kosova VR Prishtinë,Nura,57,,normal,RSSSF
+2003-04-0013,Kosova VR Prishtinë,Munishi,71,,normal,RSSSF
+2003-04-0014,Vëllaznimi Gjakovë,Efendija,25,,normal,RSSSF
+2003-04-0014,Vëllaznimi Gjakovë,Jasiqi,90,,normal,RSSSF
+2003-04-0014,Drenica,Vojvoda,67,,normal,RSSSF
+2003-04-0015,Drenica,Burim Domniku,3,,penalti,RSSSF
+2003-04-0015,KEK-u,Ylber Aliu,44,,normal,RSSSF
+2003-04-0016,Drita,Shpëtim Hasani,43,,normal,RSSSF
+2003-04-0016,Besa Peja,Ilir Nallbani,5,,penalti,RSSSF
+2003-04-0018,Getoari,Arlind Krasniqi,33,,normal,RSSSF
+2003-04-0018,Flamurtari (Prishtinë),Bujar Lushtaku,71,,normal,RSSSF
+2003-04-0019,Kosova VR Prishtinë,Enis Fetahu,49,,normal,RSSSF
+2003-04-0019,Kosova VR Prishtinë,Blerim Haxholli,78,,normal,RSSSF
+2003-04-0020,Prishtina,Artan Krasniqi,1,,normal,RSSSF
+2003-04-0020,Prishtina,Fitim Krusha,6,,normal,RSSSF
+2003-04-0020,Vushtrria,Besim Hyseni,85,,normal,RSSSF
+2003-04-0021,Besiana,Driton Islami,86,,normal,RSSSF
+2003-04-0022,Besa Peja,Haxhi Zeka,15,,normal,RSSSF
+2003-04-0022,Besa Peja,Krenar Vokshi,60,,normal,RSSSF
+2003-04-0023,Besiana,Driton Rrahmani,43,,penalti,RSSSF
+2003-04-0023,Besiana,Driton Rrahmani,86,,normal,RSSSF
+2003-04-0024,Flamurtari (Prishtinë),Perparim Hasani,90,,normal,RSSSF
+2003-04-0024,Ferizaj,Sherif Topalli,24,,normal,RSSSF
+2003-04-0024,Ferizaj,Mirsat Idrizi,60,,normal,RSSSF
+2003-04-0026,KEK-u,Malsor Gjonbalaj,61,,normal,RSSSF
+2003-04-0026,KEK-u,Ylber Aliu,71,,normal,RSSSF
+2003-04-0027,Prishtina,Bashkim Patoku,19,,normal,RSSSF
+2003-04-0027,Prishtina,Xhevdet Llumnica,36,,normal,RSSSF
+2003-04-0027,Prishtina,Shermet Isufi,72,,normal,RSSSF
+2003-04-0027,Prishtina,Shermet Isufi,90,,normal,RSSSF
+2003-04-0028,Vushtrria,Bekim Musliu,28,,normal,RSSSF
+2003-04-0028,Vushtrria,Besim Ademi,48,,normal,RSSSF
+2003-04-0028,Vëllaznimi Gjakovë,Arben Zhubi,72,,normal,RSSSF
+2003-04-0029,Drenica,Burim Domniku,14,,penalti,RSSSF
+2003-04-0029,Drenica,Sami Geci,29,,normal,RSSSF
+2003-04-0029,Drenica,Brahim Vojvoda,75,,normal,RSSSF
+2003-04-0031,Ferizaj,Sherif Topalli,69,,normal,RSSSF
+2003-04-0031,Besa Peja,Driton Dreshajt,10,,normal,RSSSF
+2003-04-0032,Getoari,Florim Veseli,49,,normal,RSSSF
+2003-04-0032,Getoari,Florim Veseli,87,,normal,RSSSF
+2003-04-0034,Trepça '89,Fevzi Gërxhalliu,27,,normal,RSSSF
+2003-04-0034,Trepça '89,Lushtaku,37,,normal,RSSSF
+2003-04-0034,Vushtrria,Shaban Salihi,80,,normal,RSSSF
+2003-04-0036,Besa Peja,Haxhi Zeka,8,,normal,RSSSF
+2003-04-0036,Besa Peja,Haxhi Zeka,38,,normal,RSSSF
+2003-04-0036,Besa Peja,Ilir Nallbani,32,,normal,RSSSF
+2003-04-0036,Besa Peja,Krenar Vokshi,89,,normal,RSSSF
+2003-04-0038,Flamurtari (Prishtinë),Bujar Lushtaku,42,,normal,RSSSF
+2003-04-0038,Flamurtari (Prishtinë),Avni Shala,61,,normal,RSSSF
+2003-04-0038,Flamurtari (Prishtinë),Enver Prapashtica,75,,normal,RSSSF
+2003-04-0040,Prishtina,Bashkim Patoku,80,,penalti,RSSSF
+2003-04-0041,Trepça '89,Elvis Osmani,33,,normal,RSSSF
+2003-04-0041,Trepça '89,Elvis Osmani,68,,normal,RSSSF
+2003-04-0041,Trepça '89,Pal Syla,77,,normal,RSSSF
+2003-04-0041,Drita,Selman Berisha,15,,normal,RSSSF
+2003-04-0041,Drita,Visar Sermaxhaj,62,,normal,RSSSF
+2003-04-0042,Vushtrria,Shaban Salihu,68,,normal,RSSSF
+2003-04-0042,Vushtrria,Bekim Musliu,69,,normal,RSSSF
+2003-04-0042,KEK-u,Ylber Aliu,8,,normal,RSSSF
+2003-04-0042,KEK-u,Ylber Aliu,79,,normal,RSSSF
+2003-04-0043,Drenica,Vojvoda,38,,normal,RSSSF
+2003-04-0043,Drenica,Vojvoda,60,,normal,RSSSF
+2003-04-0043,Drenica,Vojvoda,67,,normal,RSSSF
+2003-04-0043,Drenica,Muzlija,90,,normal,RSSSF
+2003-04-0044,Drita,Hasani,49,,normal,RSSSF
+2003-04-0044,Drita,Nazifi,64,,normal,RSSSF
+2003-04-0044,Drita,Nazifi,67,,normal,RSSSF
+2003-04-0044,Drita,Berisha,76,,normal,RSSSF
+2003-04-0044,Drita,Berisha,84,,normal,RSSSF
+2003-04-0044,Drita,Berisha,90,,normal,RSSSF
+2003-04-0044,Vushtrria,Munishi,20,,normal,RSSSF
+2003-04-0044,Vushtrria,Hajdini,57,,normal,RSSSF
+2003-04-0045,Ferizaj,Tërshana,12,,normal,RSSSF
+2003-04-0046,Getoari,Bekteshi,44,,normal,RSSSF
+2003-04-0046,Trepça '89,Onbashi,56,,normal,RSSSF
+2003-04-0046,Trepça '89,Misini,80,,normal,RSSSF
+2003-04-0047,Kosova VR Prishtinë,Munishi,60,,normal,RSSSF
+2003-04-0047,Kosova VR Prishtinë,Leci,64,,normal,RSSSF
+2003-04-0047,Besa Peja,D.Gashi,51,,normal,RSSSF
+2003-04-0047,Besa Peja,Haliti,63,,normal,RSSSF
+2003-04-0047,Besa Peja,Zeka,78,,normal,RSSSF
+2003-04-0048,Vëllaznimi Gjakovë,Zhubi,41,,normal,RSSSF
+2003-04-0048,Vëllaznimi Gjakovë,A. Lleshi,89,,normal,RSSSF
+2003-04-0048,Flamurtari (Prishtinë),Rama,57,,normal,RSSSF
+2003-04-0050,Besa Peja,Zeka,20,,normal,RSSSF
+2003-04-0050,Besa Peja,Zeka,67,,normal,RSSSF
+2003-04-0050,Besa Peja,Vokshi,89,,normal,RSSSF
+2003-04-0050,Besa Peja,Nallbani,90,,normal,RSSSF
+2003-04-0051,Besiana,Rrahmani,74,,penalti,RSSSF
+2003-04-0051,Kosova VR Prishtinë,E. Fetahu,40,,normal,RSSSF
+2003-04-0051,Kosova VR Prishtinë,Munishi,64,,normal,RSSSF
+2003-04-0052,Drita,Keçi,69,,normal,RSSSF
+2003-04-0053,Flamurtari (Prishtinë),E.Prapashtica,4,,penalti,RSSSF
+2003-04-0053,Flamurtari (Prishtinë),Plepolli,75,,normal,RSSSF
+2003-04-0053,KEK-u,Statovci,69,,normal,RSSSF
+2003-04-0054,Prishtina,Patoku,43,,normal,RSSSF
+2003-04-0054,Prishtina,Llumnica,50,,normal,RSSSF
+2003-04-0054,Drenica,Vojvoda,37,,normal,RSSSF
+2003-04-0055,Trepça '89,Selimi,55,,normal,RSSSF
+2003-04-0057,Drenica,Geci,35,,normal,RSSSF
+2003-04-0058,Ferizaj,Sadriu,1,,normal,RSSSF
+2003-04-0058,Drita,Hoxha,80,,normal,RSSSF
+2003-04-0059,Getoari,Brando,29,,normal,RSSSF
+2003-04-0059,Getoari,Veseli,66,,normal,RSSSF
+2003-04-0061,KEK-u,Gjonbalaj,2,,normal,RSSSF
+2003-04-0061,KEK-u,Gjonbalaj,25,,normal,RSSSF
+2003-04-0061,KEK-u,Simnica,7,,normal,RSSSF
+2003-04-0061,KEK-u,Simnica,10,,normal,RSSSF
+2003-04-0061,KEK-u,Aliu,34,,normal,RSSSF
+2003-04-0061,Besa Peja,Zeka,6,,normal,RSSSF
+2003-04-0062,Prishtina,Isufi,5,,normal,RSSSF
+2003-04-0062,Prishtina,Demolli,89,,normal,RSSSF
+2003-04-0063,Vëllaznimi Gjakovë,Fazlija,15,,normal,RSSSF
+2003-04-0063,Vëllaznimi Gjakovë,Efendija,75,,normal,RSSSF
+2003-04-0063,Besiana,Zefi,62,,normal,RSSSF
+2003-04-0065,Besiana,Bekim Visoka,21,,normal,RSSSF
+2003-04-0065,KEK-u,Burim Hasani,65,,normal,RSSSF
+2003-04-0066,Drita,Selman Berisha,43,,normal,RSSSF
+2003-04-0066,Drita,Selman Berisha,53,,normal,RSSSF
+2003-04-0066,Drita,Selman Berisha,58,,normal,RSSSF
+2003-04-0066,Drenica,Arsim Durmishi 75 autg,,,normal,RSSSF
+2003-04-0066,Drenica,Kazmi Kicina,83,,normal,RSSSF
+2003-04-0067,Getoari,Shala,40,,normal,RSSSF
+2003-04-0068,Prishtina,Besnik Kollari,10,,penalti,RSSSF
+2003-04-0068,Prishtina,Sheremet Isufi,18,,normal,RSSSF
+2003-04-0068,Prishtina,Demolli,78,,normal,RSSSF
+2003-04-0068,Vëllaznimi Gjakovë,Labinot Efendija,34,,normal,RSSSF
+2003-04-0069,Trepça '89,Seit Onbashi,13,,normal,RSSSF
+2003-04-0069,Trepça '89,Misini,28,,normal,RSSSF
+2003-04-0069,Trepça '89,Elvis Osmani,56,,normal,RSSSF
+2003-04-0069,Trepça '89,Enver Jashari,68,,normal,RSSSF
+2003-04-0069,Kosova VR Prishtinë,Ismet Munishi,90,,normal,RSSSF
+2003-04-0070,Vushtrria,Besim Ademi,78,,normal,RSSSF
+2003-04-0071,Drenica,Hasi,13,,normal,RSSSF
+2003-04-0071,Drenica,Dervishaj,20,,normal,RSSSF
+2003-04-0071,Drenica,Muzlija,72,,normal,RSSSF
+2003-04-0071,Getoari,Thaçi,77,,normal,RSSSF
+2003-04-0071,Getoari,Beseni,79,,normal,RSSSF
+2003-04-0072,Ferizaj,Sadriu,60,,normal,RSSSF
+2003-04-0072,Vushtrria,Hyseni,88,,normal,RSSSF
+2003-04-0073,Flamurtari (Prishtinë),E.Prapashtica,67,,normal,RSSSF
+2003-04-0073,Besa Peja,Zeka,24,,normal,RSSSF
+2003-04-0073,Besa Peja,Vokshi,87,,normal,RSSSF
+2003-04-0073,Besa Peja,Nallbani,53,,normal,RSSSF
+2003-04-0073,Besa Peja,Nallbani,90,,normal,RSSSF
+2003-04-0075,Prishtina,Dallku,28,,normal,RSSSF
+2003-04-0075,Prishtina,M.Humolli,45,,normal,RSSSF
+2003-04-0075,Prishtina,Curri,87,,normal,RSSSF
+2003-04-0076,Kosova VR Prishtinë,K.Munishi,22,,penalti,RSSSF
+2003-04-0076,Kosova VR Prishtinë,K.Munishi,31,,normal,RSSSF
+2003-04-0076,Drita,S.Berisha,12,,normal,RSSSF
+2003-04-0077,Vëllaznimi Gjakovë,Zeka,4,,normal,RSSSF
+2003-04-0077,Vëllaznimi Gjakovë,Fazllija,16,,normal,RSSSF
+2003-04-0077,Vëllaznimi Gjakovë,Zhubi,39,,normal,RSSSF
+2003-04-0077,Vëllaznimi Gjakovë,Zhubi,58,,normal,RSSSF
+2003-04-0077,Vëllaznimi Gjakovë,Zhubi,68,,normal,RSSSF
+2003-04-0077,Trepça '89,Osmani,8,,normal,RSSSF
+2003-04-0077,Trepça '89,Jashari,25,,normal,RSSSF
+2003-04-0078,Besiana,E.Bajrami,3,,normal,RSSSF
+2003-04-0078,Besiana,Duraku,89,,normal,RSSSF
+2003-04-0078,Flamurtari (Prishtinë),Veliu,73,,normal,RSSSF
+2003-04-0079,Drita,Keçi,56,,normal,RSSSF
+2003-04-0079,Drita,Hasani,71,,normal,RSSSF
+2003-04-0080,Ferizaj,Sherif Topalli,6,,normal,RSSSF
+2003-04-0080,Ferizaj,Genc Hyseni,51,,normal,RSSSF
+2003-04-0081,Getoari,Shala,15,,normal,RSSSF
+2003-04-0083,Trepça '89,Jashari,83,,normal,RSSSF
+2003-04-0083,Trepça '89,Onbashi,90,,normal,RSSSF
+2003-04-0083,KEK-u,Simnica,58,,normal,RSSSF
+2003-04-0084,Vushtrria,Hyseni,22,,normal,RSSSF
+2003-04-0084,Vushtrria,Ahmeti,90,,normal,RSSSF
+2003-04-0084,Besa Peja,Vokshi,14,,normal,RSSSF
+2003-04-0085,Besa Peja,Nallbani,8,,normal,RSSSF
+2003-04-0085,Besa Peja,Zeka,52,,normal,RSSSF
+2003-04-0085,Besa Peja,Zeka,57,,normal,RSSSF
+2003-04-0086,Drenica,Muzlija,4,,normal,RSSSF
+2003-04-0086,Drenica,Vojvoda,10,,normal,RSSSF
+2003-04-0086,Drenica,Vojvoda,62,,normal,RSSSF
+2003-04-0086,Drenica,Domniku,86,,normal,RSSSF
+2003-04-0086,Drenica,Tahiri,89,,normal,RSSSF
+2003-04-0087,Flamurtari (Prishtinë),Avdiu,40,,normal,RSSSF
+2003-04-0087,Prishtina,Patoku,1,,normal,RSSSF
+2003-04-0087,Prishtina,F.Humolli,57,,normal,RSSSF
+2003-04-0087,Prishtina,M.Humolli,90,,normal,RSSSF
+2003-04-0089,KEK-u,S.Berisha,83,,penalti,RSSSF
+2003-04-0089,Drita,Hashani,56,,normal,RSSSF
+2003-04-0090,Kosova VR Prishtinë,Enis Fetahu,18,,normal,RSSSF
+2003-04-0090,Ferizaj,Fitim Sadriu,70,,normal,RSSSF
+2003-04-0091,Getoari,Beseni,80,,normal,RSSSF
+2003-04-0092,KEK-u,Ademi,9,,normal,RSSSF
+2003-04-0092,KEK-u,Brando,68,,contra,RSSSF
+2003-04-0093,Kosova VR Prishtinë,Haxholli,60,,normal,RSSSF
+2003-04-0093,Drenica,Vojvoda,66,,normal,RSSSF
+2003-04-0094,Besa Peja,Haliti,4,,normal,RSSSF
+2003-04-0094,Prishtina,Curri,60,,normal,RSSSF
+2003-04-0095,Trepça '89,Ivanov,31,,normal,RSSSF
+2003-04-0096,Besiana,Sylejmani,47,,normal,RSSSF
+2003-04-0096,Besiana,Aliu,62,,normal,RSSSF
+2003-04-0097,Vëllaznimi Gjakovë,Vula,85,,normal,RSSSF
+2003-04-0097,Ferizaj,Tërshana,61,,normal,RSSSF
+2003-04-0098,Drenica,Vojvoda,48,,normal,RSSSF
+2003-04-0098,Drenica,Hasi,57,,normal,RSSSF
+2003-04-0100,Ferizaj,Veliu,20,,normal,RSSSF
+2003-04-0101,Kosova VR Prishtinë,Ismajli,37,,normal,RSSSF
+2003-04-0101,Kosova VR Prishtinë,Munishi,73,,normal,RSSSF
+2003-04-0101,Kosova VR Prishtinë,Gashi,89,,normal,RSSSF
+2003-04-0102,Prishtina,Llumnica,33,,normal,RSSSF
+2003-04-0102,Prishtina,Isufi,87,,normal,RSSSF
+2003-04-0102,Prishtina,Patoku,90,,normal,RSSSF
+2003-04-0103,Trepça '89,Jashari,31,,normal,RSSSF
+2003-04-0103,Besa Peja,Haxhihajdini,54,,normal,RSSSF
+2003-04-0104,Besa Peja,Haxhi Zeka,27,,normal,RSSSF
+2003-04-0104,Besa Peja,Duraku,52,,normal,RSSSF
+2003-04-0104,Besa Peja,Duraku,86,,normal,RSSSF
+2003-04-0104,Drita,Gjinovci,71,,normal,RSSSF
+2003-04-0105,Besiana,Islami,3,,normal,RSSSF
+2003-04-0105,Besiana,Aliu,28,,normal,RSSSF
+2003-04-0105,Besiana,Bakia,48,,normal,RSSSF
+2003-04-0105,Trepça '89,Onbashi,39,,normal,RSSSF
+2003-04-0106,Flamurtari (Prishtinë),Rama,2,,normal,RSSSF
+2003-04-0106,Flamurtari (Prishtinë),Vito,43,,normal,RSSSF
+2003-04-0106,Getoari,Beseni,65,,normal,RSSSF
+2003-04-0107,KEK-u,Gjonbalaj,1,,normal,RSSSF
+2003-04-0107,KEK-u,Gjonbalaj,4,,normal,RSSSF
+2003-04-0108,Vushtrria,Hyseni,79,,normal,RSSSF
+2003-04-0108,Prishtina,Dragusha,69,,normal,RSSSF
+2003-04-0108,Prishtina,Emra,70,,normal,RSSSF
+2003-04-0109,Vëllaznimi Gjakovë,Labaku,,,normal,RSSSF
+2003-04-0109,Kosova VR Prishtinë,Kushtrim Munishi,,,normal,RSSSF
+2003-04-0109,Kosova VR Prishtinë,Kushtrim Munishi,,,normal,RSSSF
+2003-04-0109,Kosova VR Prishtinë,Jeton Gashi,,,normal,RSSSF
+2003-04-0110,Drita,Ramushi,60,,normal,RSSSF
+2003-04-0110,Drita,Keçi,67,,normal,RSSSF
+2003-04-0111,Ferizaj,Veliu,71,,normal,RSSSF
+2003-04-0112,Getoari,Brando,82,,normal,RSSSF
+2003-04-0113,Kosova VR Prishtinë,Munishi,53,,normal,RSSSF
+2003-04-0113,Kosova VR Prishtinë,Gashi,67,,normal,RSSSF
+2003-04-0114,Prishtina,Emra,4,,normal,RSSSF
+2003-04-0114,Prishtina,Llumnica,48,,normal,RSSSF
+2003-04-0115,Vëllaznimi Gjakovë,Zhubi,69,,normal,RSSSF
+2003-04-0115,Vëllaznimi Gjakovë,Fazlija,72,,normal,RSSSF
+2003-04-0115,Vushtrria,Balliu,87,,normal,RSSSF
+2003-04-0116,Besa Peja,Nallbani,25,,normal,RSSSF
+2003-04-0116,Besa Peja,Nallbani,32,,normal,RSSSF
+2003-04-0116,Ferizaj,Topalli,62,,normal,RSSSF
+2003-04-0116,Ferizaj,Xhahysa,68,,normal,RSSSF
+2003-04-0117,Besiana,Bakiu,44,,normal,RSSSF
+2003-04-0117,Besiana,Aliu,46,,normal,RSSSF
+2003-04-0117,Besiana,Statovci,60,,normal,RSSSF
+2003-04-0118,Flamurtari (Prishtinë),Vito,18,,normal,RSSSF
+2003-04-0119,KEK-u,B.Hashani,14,,normal,RSSSF
+2003-04-0119,KEK-u,B.Hashani,71,,normal,RSSSF
+2003-04-0119,KEK-u,T.Ademi,14,,normal,RSSSF
+2003-04-0119,KEK-u,Simnica,38,,normal,RSSSF
+2003-04-0120,Prishtina,Patoku,33,,penalti,RSSSF
+2003-04-0120,Prishtina,Patoku,44,,normal,RSSSF
+2003-04-0120,Prishtina,Llumnica,86,,normal,RSSSF
+2003-04-0120,Drita,Haliti,53,,contra,RSSSF
+2003-04-0121,Vushtrria,Curri,22,,penalti,RSSSF
+2003-04-0121,Vushtrria,Ademi,81,,normal,RSSSF
+2003-04-0121,Trepça '89,Kutllovci,69,,contra,RSSSF
+2003-04-0122,Drenica,Brahim Vojvoda,59,,penalti,RSSSF
+2003-04-0126,Getoari,Veseli,3,,normal,RSSSF
+2003-04-0126,Prishtina,Raphael Edereho,78,,normal,RSSSF
+2003-04-0126,Prishtina,Raphael Edereho,85,,normal,RSSSF
+2003-04-0128,Besa Peja,Kasapi,14,,normal,RSSSF
+2003-04-0128,Besa Peja,Kasapi,75,,normal,RSSSF
+2003-04-0128,Besa Peja,Duraku,17,,normal,RSSSF
+2003-04-0128,Besa Peja,Duraku,44,,normal,RSSSF
+2003-04-0128,Kosova VR Prishtinë,Munishi,90,,penalti,RSSSF
+2003-04-0129,Besiana,Aliu,17,,penalti,RSSSF
+2003-04-0129,Besiana,Osmani,58,,normal,RSSSF
+2003-04-0129,Drenica,Hasi,1,,normal,RSSSF
+2003-04-0130,Flamurtari (Prishtinë),Vito,50,,normal,RSSSF
+2003-04-0130,Flamurtari (Prishtinë),P.Hasani,64,,normal,RSSSF
+2003-04-0131,Prishtina,Emra,29,,normal,RSSSF
+2003-04-0131,Prishtina,D.Krasniqi,33,,normal,RSSSF
+2003-04-0132,Trepça '89,Osmani,58,,normal,RSSSF
+2003-04-0132,Trepça '89,Jashari,77,,normal,RSSSF
+2003-04-0132,Getoari,Hoxha,35,,normal,RSSSF
+2003-04-0133,Vushtrria,Mehmeti,37,,normal,RSSSF
+2003-04-0134,Drenica,Idrizi,58,,penalti,RSSSF
+2003-04-0135,Ferizaj,Abazi,25,,penalti,RSSSF
+2003-04-0135,Ferizaj,Sadriu,49,,normal,RSSSF
+2003-04-0135,Ferizaj,Topalli,73,,normal,RSSSF
+2003-04-0135,Ferizaj,Muji,90,,normal,RSSSF
+2003-04-0136,Getoari,Gjeraj,45,,normal,RSSSF
+2003-04-0136,Getoari,Gjinali,57,,penalti,RSSSF
+2003-04-0136,Drita,Berisha,17,,normal,RSSSF
+2003-04-0137,KEK-u,Shala,90,,normal,RSSSF
+2003-04-0137,Flamurtari (Prishtinë),Rama,58,,normal,RSSSF
+2003-04-0137,Flamurtari (Prishtinë),Rama,80,,normal,RSSSF
+2003-04-0138,Kosova VR Prishtinë,Haxholli,35,,normal,RSSSF
+2003-04-0139,Vëllaznimi Gjakovë,Pruthi,18,,normal,RSSSF
+2003-04-0139,Vëllaznimi Gjakovë,Zhubi,49,,normal,RSSSF
+2003-04-0139,Besa Peja,Zeka,35,,normal,RSSSF
+2003-04-0140,Besa Peja,Kasapi,38,,normal,RSSSF
+2003-04-0140,Besa Peja,Zeka,56,,normal,RSSSF
+2003-04-0140,Besa Peja,Zeka,75,,normal,RSSSF
+2003-04-0140,KEK-u,Hashani,55,,normal,RSSSF
+2003-04-0141,Besiana,Komani,22,,normal,RSSSF
+2003-04-0141,Vëllaznimi Gjakovë,Pruthi,29,,normal,RSSSF
+2003-04-0142,Drita,Berisha,25,,normal,RSSSF
+2003-04-0142,Drita,Gjinovci,57,,normal,RSSSF
+2003-04-0142,Drita,Nazifi,73,,normal,RSSSF
+2003-04-0142,Ferizaj,Lubishtani,40,,normal,RSSSF
+2003-04-0142,Ferizaj,Xhahysa,90,,normal,RSSSF
+2003-04-0143,Prishtina,Llumnica,19,,normal,RSSSF
+2003-04-0143,Prishtina,Edereho,24,,normal,RSSSF
+2003-04-0143,Kosova VR Prishtinë,Munishi,55,,normal,RSSSF
+2003-04-0144,Trepça '89,Ivanov,34,,normal,RSSSF
+2003-04-0144,Trepça '89,Osmani,38,,normal,RSSSF
+2003-04-0144,Trepça '89,Cecelia,57,,normal,RSSSF
+2003-04-0144,Drenica,Hasi,58,,normal,RSSSF
+2003-04-0146,Drenica,Vojvoda,4,,penalti,RSSSF
+2003-04-0146,Drenica,Vojvoda,51,,normal,RSSSF
+2003-04-0146,Drita,Ramushi,89,,normal,RSSSF
+2003-04-0147,Ferizaj,Hyseni,27,,normal,RSSSF
+2003-04-0147,Ferizaj,Lubishtani,35,,normal,RSSSF
+2003-04-0147,Ferizaj,Veliu,57,,normal,RSSSF
+2003-04-0148,Flamurtari (Prishtinë),Rama,2,,normal,RSSSF
+2003-04-0148,Flamurtari (Prishtinë),Munishi,78,,normal,RSSSF
+2003-04-0149,KEK-u,B.Hashani,69,,normal,RSSSF
+2003-04-0149,KEK-u,Visoka,73,,normal,RSSSF
+2003-04-0149,KEK-u,Ademi,81,,normal,RSSSF
+2003-04-0150,Kosova VR Prishtinë,Munishi,63,,normal,RSSSF
+2003-04-0150,Kosova VR Prishtinë,Munishi,75,,normal,RSSSF
+2003-04-0150,Trepça '89,Jashari,15,,normal,RSSSF
+2003-04-0151,Vëllaznimi Gjakovë,Kastrati,16,,normal,RSSSF
+2003-04-0151,Vëllaznimi Gjakovë,Kastrati,31,,normal,RSSSF
+2003-04-0151,Prishtina,Emra,79,,normal,RSSSF
+2003-04-0152,Besa Peja,Zeka,9,,normal,RSSSF
+2003-04-0152,Besa Peja,Zeka,63,,normal,RSSSF
+2003-04-0152,Besa Peja,Vokshi,67,,normal,RSSSF
+2003-04-0152,Flamurtari (Prishtinë),Islami,80,,normal,RSSSF
+2003-04-0152,Flamurtari (Prishtinë),Munishi,87,,normal,RSSSF
+2003-04-0153,Drita,Hasani,6,,normal,RSSSF
+2003-04-0153,Drita,Hasani,12,,normal,RSSSF
+2003-04-0153,Drita,Ramushi,54,,normal,RSSSF
+2003-04-0153,Drita,V.Sermaxhaj,84,,normal,RSSSF
+2003-04-0153,Kosova VR Prishtinë,Munishi,10,,normal,RSSSF
+2003-04-0153,Kosova VR Prishtinë,Llumnica,86,,penalti,RSSSF
+2003-04-0154,Getoari,Bektashi,1,,normal,RSSSF
+2003-04-0154,Getoari,Brando,31,,normal,RSSSF
+2003-04-0154,Getoari,Beseni,,,normal,RSSSF
+2003-04-0154,Drenica,Vojvoda,38,,normal,RSSSF
+2003-04-0156,Trepça '89,Osmani,37,,penalti,RSSSF
+2003-04-0156,Trepça '89,Onbashi,78,,normal,RSSSF
+2003-04-0156,Vëllaznimi Gjakovë,Kastrati,88,,normal,RSSSF
+2003-04-0157,Vushtrria,Mexhuni,13,,normal,RSSSF
+2003-04-0157,Vushtrria,Musliu,41,,normal,RSSSF
+2003-04-0157,Ferizaj,Jetullahu,48,,normal,RSSSF
+2003-04-0164,Besa Peja,Domniku,17,,normal,RSSSF
+2003-04-0164,Besa Peja,Muzlia,27,,normal,RSSSF
+2003-04-0165,Drita,Gjinovci,11,,normal,RSSSF
+2003-04-0165,Drita,Gjinovci,78,,normal,RSSSF
+2003-04-0166,Ferizaj,Topalli,85,,normal,RSSSF
+2003-04-0167,Getoari,Beseni,10,,normal,RSSSF
+2003-04-0168,Flamurtari (Prishtinë),Ademi,74,,normal,RSSSF
+2003-04-0169,Vushtrria,Ahmeti,18,,normal,RSSSF
+2003-04-0169,Vushtrria,Ahmeti,44,,normal,RSSSF
+2003-04-0169,Vushtrria,Ahmeti,90,,normal,RSSSF
+2003-04-0169,Vushtrria,Zabërxha,85,,normal,RSSSF
+2003-04-0169,Vushtrria,Zabërxha,82,,normal,RSSSF
+2003-04-0169,Vushtrria,Osmani,87,,normal,RSSSF
+2003-04-0169,Drenica,Vojvoda,33,,normal,RSSSF
+2003-04-0169,Drenica,Vojvoda,42,,normal,RSSSF
+2003-04-0169,Drenica,Vojvoda,53,,normal,RSSSF
+2003-04-0169,Drenica,Vojvoda,80,,normal,RSSSF
+2003-04-0169,Drenica,Vojvoda,85,,normal,RSSSF
+2004-05-0001,Drenica,Arsim Idrizi,85,,penalti,RSSSF
+2004-05-0002,KEK-u,Musliu,51,,normal,RSSSF
+2004-05-0002,KEK-u,Lushaku,79,,normal,RSSSF
+2004-05-0002,Liria Prizren,Krusha,67,,normal,RSSSF
+2004-05-0003,Besa Peja,Haxhi Zeka,21,,normal,RSSSF
+2004-05-0003,Besa Peja,27pen,,,normal,RSSSF
+2004-05-0003,Besa Peja,27pen,50,,normal,RSSSF
+2004-05-0003,Besa Peja,Muzlia,55,,normal,RSSSF
+2004-05-0005,Llapi,Nelson Neto,5,,normal,RSSSF
+2004-05-0006,Prishtina,Emin Baliqi,3,,normal,RSSSF
+2004-05-0006,Prishtina,Emin Baliqi,8,,normal,RSSSF
+2004-05-0019,Drita,Sijarina,43,,normal,RSSSF
+2004-05-0019,Drita,Aliu,56,,normal,RSSSF
+2004-05-0020,Drenica,Osmani,7,,normal,RSSSF
+2004-05-0020,Drenica,Vojvoda,81,,normal,RSSSF
+2004-05-0020,Llapi,Silva,72,,normal,RSSSF
+2004-05-0021,Kosova VR Prishtinë,Dragusha,45,1,normal,RSSSF
+2004-05-0021,Kosova VR Prishtinë,Statovci,80,,penalti,RSSSF
+2004-05-0021,KEK-u,A.Dragusha,49,,contra,RSSSF
+2004-05-0021,KEK-u,Lushaku,71,,normal,RSSSF
+2004-05-0022,Ferizaj,Haliti,16,,normal,RSSSF
+2004-05-0022,Ferizaj,A.Hyseni,23,,normal,RSSSF
+2004-05-0022,Vëllaznimi Gjakovë,Dushi,63,,normal,RSSSF
+2004-05-0023,Flamurtari (Prishtinë),Armando Cungu,24,,normal,RSSSF
+2004-05-0023,Flamurtari (Prishtinë),Kushtrim Munishi,35,,normal,RSSSF
+2004-05-0023,Besa Peja,Haxhi Zeka,71,,normal,RSSSF
+2004-05-0024,Trepça '89,Osmani,19,,normal,RSSSF
+2004-05-0024,Liria Prizren,E.Gorani,57,,normal,RSSSF
+2004-05-0024,Liria Prizren,Isaja,82,,normal,RSSSF
+2004-05-0061,Besa Peja,Kasapi,10,,normal,RSSSF
+2004-05-0061,Besa Peja,Zeka,34,,normal,RSSSF
+2004-05-0061,Trepça '89,Idrizi,67,,normal,RSSSF
+2004-05-0062,Ferizaj,Hasani,27,,normal,RSSSF
+2004-05-0062,Ferizaj,Lubishtani,86,,normal,RSSSF
+2004-05-0062,Llapi,Silva,57,,normal,RSSSF
+2004-05-0063,Flamurtari (Prishtinë),E.Fetahu,39,,normal,RSSSF
+2004-05-0063,Flamurtari (Prishtinë),E.Fetahu,79,,normal,RSSSF
+2004-05-0063,Flamurtari (Prishtinë),E.Fetahu,85,,normal,RSSSF
+2004-05-0064,Kosova VR Prishtinë,Hashani,20,,normal,RSSSF
+2004-05-0064,Kosova VR Prishtinë,Gjonbalaj,52,,normal,RSSSF
+2004-05-0064,Kosova VR Prishtinë,Gjonbalaj,72,,normal,RSSSF
+2004-05-0066,Vëllaznimi Gjakovë,Jasiqi,3,,normal,RSSSF
+2004-05-0066,Vëllaznimi Gjakovë,Gojani,58,,normal,RSSSF
+2004-05-0066,Vëllaznimi Gjakovë,Kastrati,65,,normal,RSSSF
+2004-05-0091,Drenica,Hasi,36,,normal,RSSSF
+2004-05-0091,Drenica,Kiçina,78,,normal,RSSSF
+2004-05-0091,Prishtina,Isufi,2,,normal,RSSSF
+2004-05-0091,Prishtina,Krasniqi,20,,normal,RSSSF
+2004-05-0091,Prishtina,Patoku,89,,normal,RSSSF
+2004-05-0092,Drita,Naser Sahiti,72,,normal,RSSSF
+2004-05-0092,Drita,Naser Sahiti,85,,normal,RSSSF
+2004-05-0093,Ferizaj,M.Idrizi,18,,normal,RSSSF
+2004-05-0094,Flamurtari (Prishtinë),Munishi,9,,normal,RSSSF
+2004-05-0096,Trepça '89,Jashari,13,,normal,RSSSF
+2004-05-0096,Trepça '89,Jashari,25,,normal,RSSSF
+2004-05-0096,Trepça '89,Jashari,34,,normal,RSSSF
+2004-05-0096,Trepça '89,Jashari,85,,normal,RSSSF
+2004-05-0096,Trepça '89,Osmani,45,,normal,RSSSF
+2004-05-0096,Trepça '89,Cecelija,69,,normal,RSSSF
+2004-05-0096,Trepça '89,Cecelija,87,,normal,RSSSF
+2004-05-0096,Llapi,Neto,40,,normal,RSSSF
+2004-05-0096,Llapi,Silva,49,,normal,RSSSF
+2004-05-0121,Besa Peja,Mensur Duraku,13,,normal,RSSSF
+2004-05-0121,Besa Peja,Robert Gjeraj,90,,normal,RSSSF
+2004-05-0122,Ferizaj,Kastriot Hulaj,54,,normal,RSSSF
+2004-05-0122,Ferizaj,Taip Dema,63,,normal,RSSSF
+2004-05-0122,Ferizaj,Sherif Topalli,85,,normal,RSSSF
+2004-05-0122,Drenica,Rrustem Hetemi,79,,normal,RSSSF
+2004-05-0123,Flamurtari (Prishtinë),Edi Martini,57,,normal,RSSSF
+2004-05-0125,Liria Prizren,Uliks Emra,77,,normal,RSSSF
+2004-05-0136,Besa Peja,Ilir Nallbani,13,,normal,RSSSF
+2004-05-0136,Besa Peja,Robert Gjeraj,66,,normal,RSSSF
+2004-05-0136,Besa Peja,Haxhi Zeka,75,,normal,RSSSF
+2004-05-0136,Vëllaznimi Gjakovë,Naser Jasiqi,34,,normal,RSSSF
+2004-05-0137,Liria Prizren,Uliks Emra,81,,normal,RSSSF
+2004-05-0138,Trepça '89,Xhemo Smjeçanin,90,,penalti,RSSSF
+2004-05-0138,Flamurtari (Prishtinë),Sunaj Keçi,70,,normal,RSSSF
+2004-05-0139,Flamurtari (Prishtinë),Sunaj Keçi,7,,normal,RSSSF
+2004-05-0139,Flamurtari (Prishtinë),Driton Resuli,18,,normal,RSSSF
+2004-05-0139,Flamurtari (Prishtinë),Edi Martini,49,,normal,RSSSF
+2004-05-0139,Besa Peja,Fitim Kasapi,15,,normal,RSSSF
+2004-05-0140,Prishtina,Driton Krasniqi,28,,normal,RSSSF
+2004-05-0140,Prishtina,Eduard Berisha,73,,normal,RSSSF
+2004-05-0141,Vëllaznimi Gjakovë,Admir Pruthi,43,,normal,RSSSF
+2004-05-0141,Liria Prizren,Uliks Emra,3,,normal,RSSSF
+2004-05-0141,Liria Prizren,Uliks Emra,80,,normal,RSSSF
+2004-05-0148,Besa Peja,Ilir Nallbani,14,,penalti,RSSSF
+2004-05-0149,Flamurtari (Prishtinë),Faton Zejnullahu,29,,normal,RSSSF
+2004-05-0149,Flamurtari (Prishtinë),Edi Martini,52,,normal,RSSSF
+2004-05-0149,Flamurtari (Prishtinë),Edi Martini,73,,normal,RSSSF
+2004-05-0149,Vëllaznimi Gjakovë,Artan Lama,78,,normal,RSSSF
+2004-05-0150,Trepça '89,Xhemo Smjeçanin,3,,penalti,RSSSF
+2004-05-0150,Trepça '89,Enver Jashari,45,,normal,RSSSF
+2004-05-0150,Trepça '89,Elvis Osmani,87,,normal,RSSSF
+2004-05-0150,Liria Prizren,Mulallari,79,,normal,RSSSF
+2004-05-0151,Flamurtari (Prishtinë),Edi Martini,,,normal,RSSSF
+2004-05-0153,Besa Peja,Ilir Nallbani,,,penalti,RSSSF
+2004-05-0155,Vëllaznimi Gjakovë,Atdhe Gashi,27,,normal,RSSSF
+2004-05-0155,Vëllaznimi Gjakovë,Atdhe Gashi,40,,normal,RSSSF
+2004-05-0156,Trepça '89,Seid Onbashi,49,,normal,RSSSF
+2004-05-0156,Trepça '89,Enver Jashari,55,,normal,RSSSF
+2004-05-0157,Besa Peja,Haxhi Zeka,45,,normal,RSSSF
+2004-05-0157,Besa Peja,Haxhi Zeka,46,,normal,RSSSF
+2004-05-0157,Trepça '89,Xhemo Smjeçanin,15,,normal,RSSSF
+2004-05-0158,Flamurtari (Prishtinë),Habib Krasniqi,32,,penalti,RSSSF
+2004-05-0158,Flamurtari (Prishtinë),Enis Fetahu,64,,normal,RSSSF
+2004-05-0158,Flamurtari (Prishtinë),Enis Fetahu,84,,normal,RSSSF
+2004-05-0158,Liria Prizren,Fitim Krusha,51,,normal,RSSSF
+2004-05-0159,Vëllaznimi Gjakovë,Artan Lama,55,,penalti,RSSSF
+2004-05-0159,Prishtina,Mervan Hoxha,70,,normal,RSSSF
+2004-05-0166,Ferizaj,Genc Hyseni,52,,normal,RSSSF
+2004-05-0166,Ferizaj,Mirsad Idrizi,70,,normal,RSSSF
+2004-05-0167,KEK-u,Mensur Simnica,9,,normal,RSSSF
+2004-05-0168,Llapi,Leandro Silva,41,,normal,RSSSF
+2004-05-0168,Llapi,Kastriot Gjergji,87,,normal,RSSSF
+2004-05-0169,Drenica,Brahim Vojvoda,29,,normal,RSSSF
+2004-05-0169,Drenica,Zeqir Hasi,33,,normal,RSSSF
+2004-05-0169,Drenica,Zeqir Hasi,53,,normal,RSSSF
+2004-05-0170,Drita,Bekim Isufi,66,,normal,RSSSF
+2004-05-0170,Drita,Shpëtim Hasani,76,,normal,RSSSF
+2004-05-0170,Drita,Ylber Aliu,90,,normal,RSSSF
+2004-05-0171,Kosova VR Prishtinë,Liridon Kukaj,80,,normal,RSSSF
+2004-05-0179,Ferizaj,Agron Istrefi,22,,normal,RSSSF
+2004-05-0179,Llapi,Emiliano Rolaj,19,,normal,RSSSF
+2004-05-0179,Llapi,Leandro Silva,58,,normal,RSSSF
+2004-05-0179,Llapi,83pen,,,normal,RSSSF
+2004-05-0179,Llapi,Endrit Zhuli,63,,normal,RSSSF
+2004-05-0179,Llapi,Besmir Isufi,77,,normal,RSSSF
+2004-05-0181,Drenica,Brahim Vojvoda,,,normal,RSSSF
+2004-05-0181,Drenica,Arsim Idrizi,,,normal,RSSSF
+2004-05-0182,Drita,Ylber Aliu,,,normal,RSSSF
+2004-05-0182,Drita,Ylber Aliu,,,normal,RSSSF
+2004-05-0182,Drita,Shpëtim Hasani,,,normal,RSSSF
+2004-05-0184,Ferizaj,Mensur Idrizi,62,,normal,RSSSF
+2004-05-0184,Ferizaj,Taip Dema,70,,normal,RSSSF
+2004-05-0186,Llapi,Leandro Silva,30,,normal,RSSSF
+2004-05-0186,Kosova VR Prishtinë,Liridon Kukaj,84,,normal,RSSSF
+2004-05-0188,KEK-u,Adnan Sylejmani,39,,normal,RSSSF
+2004-05-0188,Ferizaj,Mensur Idrizi,68,,normal,RSSSF
+2004-05-0189,Kosova VR Prishtinë,Malësor Gjonbalaj,26,,normal,RSSSF
+2004-05-0189,Kosova VR Prishtinë,Malësor Gjonbalaj,86,,normal,RSSSF
+2005-06-0001,Besiana,Ojukvu,29,,normal,RSSSF
+2005-06-0001,Besiana,Ramushi,44,,normal,RSSSF
+2005-06-0001,Besiana,Ramushi,46,,normal,RSSSF
+2005-06-0001,Trepça '89,Isufi,6,,normal,RSSSF
+2005-06-0002,Prishtina,Gjonbalaj,67,,normal,RSSSF
+2005-06-0003,Ferizaj,Hasani,20,,normal,RSSSF
+2005-06-0003,Ferizaj,Hasani,58,,normal,RSSSF
+2005-06-0003,Ferizaj,Hasani,66,,normal,RSSSF
+2005-06-0003,Ferizaj,Rexhaj,46,,normal,RSSSF
+2005-06-0003,Ferizaj,Rexhaj,77,,normal,RSSSF
+2005-06-0003,Ferizaj,Zairi,81,,normal,RSSSF
+2005-06-0003,KEK-u,Murseli,29,,normal,RSSSF
+2005-06-0004,Flamurtari (Prishtinë),Kosumi,79,,normal,RSSSF
+2005-06-0004,Flamurtari (Prishtinë),Zejnullahu,82,,normal,RSSSF
+2005-06-0006,Liria Prizren,Bekteshi,57,,normal,RSSSF
+2005-06-0019,Besiana,Adem Bakia,16,,normal,RSSSF
+2005-06-0019,Besiana,Ervis Osmani,78,,normal,RSSSF
+2005-06-0019,Prishtina,Erdin Hashani,12,,normal,RSSSF
+2005-06-0019,Prishtina,Emin Baliqi,35,,normal,RSSSF
+2005-06-0019,Prishtina,Malësor Gjonbalaj,59,,normal,RSSSF
+2005-06-0019,Prishtina,Malësor Gjonbalaj,66,,normal,RSSSF
+2005-06-0020,Drenica,Afrim Mziu,53,,normal,RSSSF
+2005-06-0021,KEK-u,Valon Bajgora,32,,normal,RSSSF
+2005-06-0021,KEK-u,Kushtrim Munishi,59,,normal,RSSSF
+2005-06-0021,KEK-u,Kushtrim Munishi,68,,normal,RSSSF
+2005-06-0022,Ferizaj,Astrit Hyseni,26,,normal,RSSSF
+2005-06-0022,Ferizaj,Astrit Hyseni,70,,normal,RSSSF
+2005-06-0022,Ferizaj,Taib Dema,49,,normal,RSSSF
+2005-06-0022,Liria Prizren,Erdogan Brando,1,,normal,RSSSF
+2005-06-0023,Besa Peja,Fitim Haliti,23,,normal,RSSSF
+2005-06-0023,Besa Peja,Mensur Duraku,50,,normal,RSSSF
+2005-06-0023,Besa Peja,Krenar Vokshi,71,,normal,RSSSF
+2005-06-0023,Besa Peja,Agron Breznica,72,,contra,RSSSF
+2005-06-0037,Besa Peja,Kasapi,14,,normal,RSSSF
+2005-06-0037,Besa Peja,Vokshi,40,,normal,RSSSF
+2005-06-0037,Besa Peja,Duraku,89,,normal,RSSSF
+2005-06-0037,Ferizaj,Dema,44,,normal,RSSSF
+2005-06-0038,Flamurtari (Prishtinë),Llumnica,54,,normal,RSSSF
+2005-06-0038,Flamurtari (Prishtinë),Sun. Keçi,77,,penalti,RSSSF
+2005-06-0038,Prishtina,Kukaj,67,,normal,RSSSF
+2005-06-0039,Gjilani,Behluli,28,,normal,RSSSF
+2005-06-0039,Gjilani,Kastrati,39,,normal,RSSSF
+2005-06-0039,Gjilani,Terziu,69,,normal,RSSSF
+2005-06-0039,Besiana,Osmani,41,,normal,RSSSF
+2005-06-0039,Besiana,Daklan,62,,normal,RSSSF
+2005-06-0040,Drenica,Geci,2,,normal,RSSSF
+2005-06-0040,Drenica,Vojvoda,35,,normal,RSSSF
+2005-06-0040,Drenica,Vojvoda,56,,normal,RSSSF
+2005-06-0041,Vëllaznimi Gjakovë,Gashi,33,,normal,RSSSF
+2005-06-0042,Liria Prizren,Mullallari,23,,normal,RSSSF
+2005-06-0042,Liria Prizren,S.Gorani,30,,normal,RSSSF
+2005-06-0042,Liria Prizren,Bekteshi,33,,normal,RSSSF
+2005-06-0042,KEK-u,Islami,82,,normal,RSSSF
+2005-06-0043,Besiana,Ismet Ramushi,16,,penalti,RSSSF
+2005-06-0043,Besiana,Ismet Ramushi,85,,normal,RSSSF
+2005-06-0044,KEK-u,Kushtrim Munishi,29,,normal,RSSSF
+2005-06-0044,Drenica,Fidaim Haxhiu,86,,normal,RSSSF
+2005-06-0045,Prishtina,Malësor Gjonbalaj,8,,normal,RSSSF
+2005-06-0045,Prishtina,Florim Humolli,44,,normal,RSSSF
+2005-06-0049,Drenica,Arsim Idrizi,30,,normal,RSSSF
+2005-06-0049,Trepça '89,Sheremet Jusufi,81,,normal,RSSSF
+2005-06-0049,Trepça '89,Enver Jashari,87,,normal,RSSSF
+2005-06-0050,Ferizaj,Avdyl Haliti,78,,normal,RSSSF
+2005-06-0050,Ferizaj,Taip Dema,86,,normal,RSSSF
+2005-06-0051,Besa Peja,Haxhi Zeka,88,,normal,RSSSF
+2005-06-0052,Flamurtari (Prishtinë),Gëzim Gashi,33,,normal,RSSSF
+2005-06-0052,Flamurtari (Prishtinë),Suad Keçi,48,,normal,RSSSF
+2005-06-0052,KEK-u,Kushtrim Munishi,66,,normal,RSSSF
+2005-06-0054,Vëllaznimi Gjakovë,Artan Lama,54,,normal,RSSSF
+2005-06-0054,Besiana,Ghioka Deklan,58,,normal,RSSSF
+2005-06-0054,Besiana,Ismet Ramushi,76,,normal,RSSSF
+2005-06-0055,Besiana,Adem Bakia,25,,normal,RSSSF
+2005-06-0055,Besiana,Adem Bakia,70,,normal,RSSSF
+2005-06-0055,Kosova VR Prishtinë,Xhemajl Kapllanbegu,87,,normal,RSSSF
+2005-06-0057,Flamurtari (Prishtinë),Enis Fetahu,23,,normal,RSSSF
+2005-06-0057,Flamurtari (Prishtinë),Suad Keçi,44,,normal,RSSSF
+2005-06-0058,KEK-u,Labinot Demolli,11,,normal,RSSSF
+2005-06-0058,Trepça '89,Enver Jashari,73,,normal,RSSSF
+2005-06-0060,Liria Prizren,Driton Luli,14,,normal,RSSSF
+2005-06-0060,Besa Peja,Dukagjin Gashi,5,,normal,RSSSF
+2005-06-0061,Drenica,Afrim Mziu,12,,normal,RSSSF
+2005-06-0061,Drenica,Afrim Mziu,17,,normal,RSSSF
+2005-06-0061,Drenica,Afrim Mziu,90,,normal,RSSSF
+2005-06-0062,Besa Peja,Krenar Vokshi,12,,normal,RSSSF
+2005-06-0062,Besa Peja,Fitim Kasapi,49,,normal,RSSSF
+2005-06-0062,Besa Peja,Fitim Kasapi,63,,normal,RSSSF
+2005-06-0062,Besa Peja,Haxhi Zeka,65,,normal,RSSSF
+2005-06-0062,Besa Peja,Arbwr Ahmeti,90,,normal,RSSSF
+2005-06-0062,Flamurtari (Prishtinë),Isuf Llumnica,71,,normal,RSSSF
+2005-06-0064,Prishtina,Mensur Limani,45,,normal,RSSSF
+2005-06-0065,Trepça '89,Astrit Hyseni,6,,normal,RSSSF
+2005-06-0065,Trepça '89,Enver Jashari,30,,normal,RSSSF
+2005-06-0065,Ferizaj,Selman Berisha,22,,normal,RSSSF
+2005-06-0065,Ferizaj,Taib Dema,26,,normal,RSSSF
+2005-06-0066,Liria Prizren,Erdogan Brando,15,,normal,RSSSF
+2005-06-0066,Liria Prizren,Senis Isaja,17,,normal,RSSSF
+2005-06-0066,Liria Prizren,Alban Guci,76,,normal,RSSSF
+2005-06-0066,Liria Prizren,Alban Bekteshi,87,,normal,RSSSF
+2005-06-0067,Besa Peja,Krenar Vokshi,11,,normal,RSSSF
+2005-06-0067,Besa Peja,Mensur Duraku,40,,normal,RSSSF
+2005-06-0067,Besa Peja,Mensur Duraku,75,,normal,RSSSF
+2005-06-0067,Besa Peja,Ilir Nallbani,57,,normal,RSSSF
+2005-06-0067,Besa Peja,Haxhi Zeka,59,,normal,RSSSF
+2005-06-0068,KEK-u,Muhamet Dragusha,55,,normal,RSSSF
+2005-06-0069,Liria Prizren,Erdogan Brando,67,,normal,RSSSF
+2005-06-0070,Trepça '89,Selman Berisha,16,,normal,RSSSF
+2005-06-0070,Trepça '89,Selman Berisha,47,,normal,RSSSF
+2005-06-0070,Besiana,Ismet Ramushi,21,,normal,RSSSF
+2005-06-0071,Vëllaznimi Gjakovë,Etnor Çela,42,,normal,RSSSF
+2005-06-0071,Vëllaznimi Gjakovë,Arbër Zhubi,80,,normal,RSSSF
+2005-06-0071,Vëllaznimi Gjakovë,Atdhe Gashi,90,,normal,RSSSF
+2005-06-0071,Flamurtari (Prishtinë),Sunaj Keçi,20,,normal,RSSSF
+2005-06-0073,Besiana,Ervis Osmani,13,,normal,RSSSF
+2005-06-0073,Ferizaj,Astrit Hyseni,1,,normal,RSSSF
+2005-06-0074,Flamurtari (Prishtinë),Liridon Ahmeti,51,,normal,RSSSF
+2005-06-0074,Flamurtari (Prishtinë),Sunaj Keçi,74,,penalti,RSSSF
+2005-06-0075,Besa Peja,Haxhi Zeka,6,,normal,RSSSF
+2005-06-0075,Besa Peja,Haxhi Zeka,9,,normal,RSSSF
+2005-06-0075,Besa Peja,Haxhi Zeka,11,,normal,RSSSF
+2005-06-0075,Besa Peja,Haxhi Zeka,25,,normal,RSSSF
+2005-06-0075,Besa Peja,Haxhi Zeka,46,,normal,RSSSF
+2005-06-0075,KEK-u,Bajgora,30,,penalti,RSSSF
+2005-06-0076,Gjilani,Rrahimi,89,,normal,RSSSF
+2005-06-0077,Liria Prizren,Bekteshi,45,,normal,RSSSF
+2005-06-0077,Liria Prizren,Krusha,51,,normal,RSSSF
+2005-06-0077,Liria Prizren,Brando,56,,normal,RSSSF
+2005-06-0078,Prishtina,M. Limani,3,,normal,RSSSF
+2005-06-0078,Prishtina,M. Limani,63,,normal,RSSSF
+2005-06-0079,Drenica,Sami Geci,18,,normal,RSSSF
+2005-06-0080,KEK-u,Labinot Demolli,44,,normal,RSSSF
+2005-06-0085,Prishtina,Uliks Emra,8,,normal,RSSSF
+2005-06-0085,Prishtina,Driton Krasniqi,87,,normal,RSSSF
+2005-06-0086,Besa Peja,Haxhi Zeka,20,,penalti,RSSSF
+2005-06-0086,Besa Peja,Krenar Vokshi,40,,normal,RSSSF
+2005-06-0086,Kosova VR Prishtinë,Blerim Haxholli,60,,penalti,RSSSF
+2005-06-0087,Flamurtari (Prishtinë),Besim Slishani,65,,normal,RSSSF
+2005-06-0087,Flamurtari (Prishtinë),Enis Fetahu,87,,normal,RSSSF
+2005-06-0087,Trepça '89,Selman Berisha,80,,normal,RSSSF
+2005-06-0088,Gjilani,Liridon Hasani,90,,normal,RSSSF
+2005-06-0088,Drenica,Brahim Vojvoda,59,,normal,RSSSF
+2005-06-0089,Liria Prizren,Rafet Mulallari,14,,normal,RSSSF
+2005-06-0089,Liria Prizren,Rafet Mulallari,88,,normal,RSSSF
+2005-06-0089,Liria Prizren,Fitim Krusha,16,,normal,RSSSF
+2005-06-0089,Liria Prizren,38pen,,,normal,RSSSF
+2005-06-0089,Liria Prizren,Alban Bekteshi,64,,normal,RSSSF
+2005-06-0089,Ferizaj,Taip Dema,81,,normal,RSSSF
+2005-06-0092,Ferizaj,Shyqeri Halili,27,,normal,RSSSF
+2005-06-0092,Ferizaj,Sadik Tërshana,38,,normal,RSSSF
+2005-06-0092,Ferizaj,Sadriu,76,,normal,RSSSF
+2005-06-0093,Prishtina,Malësor Gjonbalaj,15,,normal,RSSSF
+2005-06-0093,Prishtina,Malësor Gjonbalaj,72,,normal,RSSSF
+2005-06-0093,Prishtina,75pen,,,normal,RSSSF
+2005-06-0093,Prishtina,Uliks Emra,63,,normal,RSSSF
+2005-06-0094,Kosova VR Prishtinë,Xhmajl Kapllanbegu,48,,normal,RSSSF
+2005-06-0094,Kosova VR Prishtinë,Xhmajl Kapllanbegu,82,,normal,RSSSF
+2005-06-0095,Trepça '89,Seid Onbashi,80,,normal,RSSSF
+2005-06-0097,Besa Peja,Arbër Zhubi,36,,normal,RSSSF
+2005-06-0097,Besa Peja,Haxhi Zeka,74,,normal,RSSSF
+2005-06-0097,Trepça '89,Elvis Osmani,42,,normal,RSSSF
+2005-06-0099,Gjilani,Bashkim Arifi,7,,normal,RSSSF
+2005-06-0101,Prishtina,Malësor Gjonbalaj,49,,normal,RSSSF
+2005-06-0101,Prishtina,Uliks Emra,79,,normal,RSSSF
+2005-06-0104,Drenica,Brahim Vojvoda,6,,normal,RSSSF
+2005-06-0104,Drenica,Brahim Vojvoda,44,,normal,RSSSF
+2005-06-0104,Drenica,Zeqir Hasi,83,,normal,RSSSF
+2005-06-0106,Ferizaj,Driton Obrazzhda,28,,normal,RSSSF
+2005-06-0106,Besa Peja,Krenar Vokshi,21,,normal,RSSSF
+2005-06-0107,Prishtina,Uliks Emra,68,,normal,RSSSF
+2005-06-0109,Drenica,Brahim Vojvoda,17,,normal,RSSSF
+2005-06-0109,Drenica,Brahim Vojvoda,50,,normal,RSSSF
+2005-06-0109,KEK-u,Menduh Salihu,47,,normal,RSSSF
+2005-06-0111,Besa Peja,Fitim Kasapi,15,,normal,RSSSF
+2005-06-0111,Besa Peja,Fitim Haliti,30,,normal,RSSSF
+2005-06-0111,Besa Peja,Haxi Zeka,58,,normal,RSSSF
+2005-06-0111,Besa Peja,Haxi Zeka,68,,normal,RSSSF
+2005-06-0111,Besa Peja,Haxi Zeka,77,,normal,RSSSF
+2005-06-0111,Besa Peja,Arbër Zhubi,64,,normal,RSSSF
+2005-06-0111,Besa Peja,Arbër Zhubi,71,,normal,RSSSF
+2005-06-0111,Besa Peja,Benis Krasniqi,80,,normal,RSSSF
+2005-06-0112,Flamurtari (Prishtinë),Sunaj Keçi,29,,normal,RSSSF
+2005-06-0112,Flamurtari (Prishtinë),Liridon Ahmeti,55,,normal,RSSSF
+2005-06-0115,Besiana,Faruk Nazifi,5,,normal,RSSSF
+2005-06-0115,Besiana,Adem Basia,61,,normal,RSSSF
+2005-06-0115,Besiana,Bujar Blakçori,76,,normal,RSSSF
+2005-06-0115,Vëllaznimi Gjakovë,Bernard Alia,87,,penalti,RSSSF
+2005-06-0116,KEK-u,Visar Zogiani,4,,normal,RSSSF
+2005-06-0117,Ferizaj,Fitim Sadriu,28,,normal,RSSSF
+2005-06-0118,Liria Prizren,Alban Bekteshi,23,,normal,RSSSF
+2005-06-0118,Liria Prizren,Fitim Krusha,90,,penalti,RSSSF
+2005-06-0118,Gjilani,Kushtrim Munishi,37,,normal,RSSSF
+2005-06-0118,Gjilani,Kushtrim Munishi,50,,normal,RSSSF
+2005-06-0120,Trepça '89,Seid Onbashi,47,,normal,RSSSF
+2005-06-0120,Trepça '89,Elvis Osmani,52,,normal,RSSSF
+2005-06-0120,Trepça '89,Elvis Osmani,90,,normal,RSSSF
+2005-06-0120,Drenica,Ibrahim Vojvoda,68,,normal,RSSSF
+2005-06-0121,Drenica,Brahim Vojvoda,4,,normal,RSSSF
+2005-06-0121,Drenica,Sadri Rushiti,84,,normal,RSSSF
+2005-06-0122,Besiana,Faruk Nazifi,76,,normal,RSSSF
+2005-06-0123,Besa Peja,Haxhi Zeka,37,,penalti,RSSSF
+2005-06-0123,Besa Peja,Haxhi Zeka,50,,normal,RSSSF
+2005-06-0123,Besa Peja,Haxhi Zeka,68,,normal,RSSSF
+2005-06-0123,Besa Peja,71pen,,,normal,RSSSF
+2005-06-0123,Besa Peja,Duraku,78,,normal,RSSSF
+2005-06-0123,Liria Prizren,Luli,55,,penalti,RSSSF
+2005-06-0123,Liria Prizren,73pen,,,normal,RSSSF
+2005-06-0126,Prishtina,Zhjeqi,82,,penalti,RSSSF
+2005-06-0145,Flamurtari (Prishtinë),Llumnica,81,,normal,RSSSF
+2005-06-0145,Flamurtari (Prishtinë),Shaqiri,89,,normal,RSSSF
+2005-06-0145,Besa Peja,Hyseni,27,,normal,RSSSF
+2005-06-0145,Besa Peja,Hyseni,51,,normal,RSSSF
+2005-06-0145,Besa Peja,Komoni,31,,normal,RSSSF
+2005-06-0148,Besa Peja,Vokshi,9,,normal,RSSSF
+2005-06-0148,Besa Peja,Hyseni,31,,normal,RSSSF
+2005-06-0150,Prishtina,Nikollë Dushi,86,,normal,RSSSF
+2005-06-0151,Drenica,Bajraktari,10,,normal,RSSSF
+2005-06-0151,Drenica,Vojvoda,55,,normal,RSSSF
+2005-06-0151,Drenica,Vojvoda,71,,normal,RSSSF
+2005-06-0151,Ferizaj,Zairi,34,,normal,RSSSF
+2005-06-0154,Besa Peja,Fitim Haliti,13,,normal,RSSSF
+2005-06-0154,Besa Peja,Fitim Haliti,31,,normal,RSSSF
+2005-06-0154,Besa Peja,Haxhi Zeka,14,,normal,RSSSF
+2005-06-0154,Besa Peja,Haxhi Zeka,22,,normal,RSSSF
+2005-06-0154,Besa Peja,Bekim Domoniku,33,,normal,RSSSF
+2005-06-0154,Besa Peja,Arbër Zhubi,72,,normal,RSSSF
+2005-06-0154,Drenica,Arsim Idrizi,68,,penalti,RSSSF
+2005-06-0156,Prishtina,Liridon Kukaj,5,,normal,RSSSF
+2005-06-0156,Prishtina,Liridon Kukaj,13,,normal,RSSSF
+2005-06-0156,Prishtina,Lekë Pula,34,,normal,RSSSF
+2005-06-0156,Prishtina,Mensur Liani,60,,penalti,RSSSF
+2005-06-0156,Prishtina,Enis Fetahu,74,,normal,RSSSF
+2005-06-0156,Prishtina,Mervan Hoxha,85,,normal,RSSSF
+2005-06-0156,Liria Prizren,Alban Bekteshi,71,,penalti,RSSSF
+2005-06-0157,Flamurtari (Prishtinë),A.Ahmeti,15,,penalti,RSSSF
+2005-06-0157,Flamurtari (Prishtinë),Sylejmani,54,,normal,RSSSF
+2005-06-0157,Flamurtari (Prishtinë),Gashi,59,,normal,RSSSF
+2005-06-0157,Flamurtari (Prishtinë),Lushaku,78,,penalti,RSSSF
+2005-06-0157,Drenica,Vojvoda,21,,normal,RSSSF
+2005-06-0159,Prishtina,Uliks Emrës,25,,normal,RSSSF
+2005-06-0161,Besa Peja,Haxhi Zeka,51,,penalti,RSSSF
+2005-06-0161,Besa Peja,Haxhi Zeka,72,,normal,RSSSF
+2005-06-0161,Flamurtari (Prishtinë),Berat Hyseni,13,,normal,RSSSF
+2005-06-0161,Flamurtari (Prishtinë),Faton Zejnullahu,38,,normal,RSSSF
+2005-06-0161,Flamurtari (Prishtinë),Faton Zejnullahu,40,,normal,RSSSF
+2005-06-0173,Kosova VR Prishtinë,Haxholli,20,,normal,RSSSF
+2005-06-0173,Vëllaznimi Gjakovë,Zeka,17,,normal,RSSSF
+2005-06-0173,Vëllaznimi Gjakovë,Krasniqi,61,,normal,RSSSF
+2005-06-0173,Vëllaznimi Gjakovë,Kasapi,69,,penalti,RSSSF
+2005-06-0181,Gjilani,Munishi,20,,normal,RSSSF
+2005-06-0181,Gjilani,Munishi,36,,normal,RSSSF
+2005-06-0181,Gjilani,Munishi,67,,normal,RSSSF
+2005-06-0181,Gjilani,Muja,87,,normal,RSSSF
+2005-06-0181,Besiana,Izmaku,38,,normal,RSSSF
+2005-06-0183,Trepça '89,Misini,50,,normal,RSSSF
+2005-06-0186,Trepça '89,Jashari,10,,normal,RSSSF
+2005-06-0186,Trepça '89,55pen,,,normal,RSSSF
+2005-06-0186,Vëllaznimi Gjakovë,Misini,20,,contra,RSSSF
+2005-06-0190,Besiana,Bujar Blakqori,28,,penalti,RSSSF
+2005-06-0190,Besiana,Burim Bajrami,44,,normal,RSSSF
+2005-06-0191,Kosova VR Prishtinë,Zeka,90,,normal,RSSSF
+2005-06-0191,Gjilani,Xhevdet Muji,11,,normal,RSSSF
+2005-06-0191,Gjilani,Kushtrim Munishi,25,,normal,RSSSF
+2005-06-0191,Gjilani,Kushtrim Munishi,55,,normal,RSSSF
+2005-06-0191,Gjilani,Mentor Oruqi,37,,normal,RSSSF
+2005-06-0191,Gjilani,Liridon Hasani,86,,normal,RSSSF
+2005-06-0192,Trepça '89,Sherimet Jusufi,61,,normal,RSSSF
+2005-06-0192,Trepça '89,Sherimet Jusufi,64,,normal,RSSSF
+2005-06-0192,Trepça '89,Kujtim Haxha,90,,normal,RSSSF
+2005-06-0192,KEK-u,Tahir Dema,5,,normal,RSSSF
+2005-06-0192,KEK-u,Mensur Simnica,27,,normal,RSSSF
+2006-07-0001,Trepça '89,Ramushi,2,,normal,RSSSF
+2006-07-0002,Gjilani,Ajeti,59,,normal,RSSSF
+2006-07-0002,Gjilani,Bajraliu,80,,normal,RSSSF
+2006-07-0003,Drenica,Adnan Shosholli,31,,normal,RSSSF
+2006-07-0004,Liria Prizren,Denis Isaja,,,normal,RSSSF
+2006-07-0004,Liria Prizren,Alban Bekteshi,,,normal,RSSSF
+2006-07-0004,Besiana,Arsim Plepolli,,,normal,RSSSF
+2006-07-0005,Besa Peja,Haxhi Zeka,68,,normal,RSSSF
+2006-07-0006,Trepça,Krasniqi,42,,normal,RSSSF
+2006-07-0006,Ferizaj,Ismajli,33,,normal,RSSSF
+2006-07-0007,Vushtrria,Musliu,45,,penalti,RSSSF
+2006-07-0007,Prishtina,Artan Krasniqi,59,,normal,RSSSF
+2006-07-0008,Vëllaznimi Gjakovë,Kushtrim Radagoshi,,,normal,RSSSF
+2006-07-0008,Flamurtari (Prishtinë),Enis Fetahu,,,normal,RSSSF
+2006-07-0008,Flamurtari (Prishtinë),Enis Fetahu,,,normal,RSSSF
+2006-07-0008,Flamurtari (Prishtinë),Enis Fetahu,,,normal,RSSSF
+2006-07-0009,Besiana,Astrit Hyseni,10,,normal,RSSSF
+2006-07-0009,Besiana,Burim Hashani,66,,normal,RSSSF
+2006-07-0010,Drenica,Rrustem Hetemi,14,,normal,RSSSF
+2006-07-0010,Drenica,Adnan Shosholli,57,,normal,RSSSF
+2006-07-0010,Drenica,Sami Geci,60,,normal,RSSSF
+2006-07-0010,Drenica,Brahim Vojvoda,82,,normal,RSSSF
+2006-07-0010,KEK-u,Ilir Izmaku,43,,normal,RSSSF
+2006-07-0010,KEK-u,Azem Islami,77,,normal,RSSSF
+2006-07-0010,KEK-u,Naim Kodraliu,89,,normal,RSSSF
+2006-07-0011,Prishtina,Nikollë Dushi,68,,normal,RSSSF
+2006-07-0011,Prishtina,Isuf Llumnica,74,,normal,RSSSF
+2006-07-0011,Prishtina,Artan Krasniqi,90,,normal,RSSSF
+2006-07-0011,Kosova VR Prishtinë,Blerim Haxholli,16,,normal,RSSSF
+2006-07-0012,Besa Peja,Ndrec Komani,44,,normal,RSSSF
+2006-07-0012,Hysi,Kushtrim Munishi,6,,normal,RSSSF
+2006-07-0012,Hysi,Kushtrim Munishi,29,,normal,RSSSF
+2006-07-0013,Ferizaj,Astrit Fazliu,17,,normal,RSSSF
+2006-07-0013,Shqiponja,Hysni Muzlia,3,,normal,RSSSF
+2006-07-0014,Flamurtari (Prishtinë),Suad Keçi,90,,normal,RSSSF
+2006-07-0014,Trepça,Xhevat Kurti,15,,penalti,RSSSF
+2006-07-0015,Trepça '89,Elvis Osmani,59,,normal,RSSSF
+2006-07-0015,Liria Prizren,Burhan Selimaj,82,,normal,RSSSF
+2006-07-0016,Vushtrria,Ahmet Januzi,37,,normal,RSSSF
+2006-07-0016,Vushtrria,Labinot Osmani,55,,normal,RSSSF
+2006-07-0016,Vëllaznimi Gjakovë,Kushtrim Radogoshi,68,,penalti,RSSSF
+2006-07-0017,Hysi,Kushtrim Munishi,6,,normal,RSSSF
+2006-07-0017,Hysi,Ilhami Berisha,78,,normal,RSSSF
+2006-07-0017,Ferizaj,Përparim Veliu,83,,normal,RSSSF
+2006-07-0017,Ferizaj,Faton Syla,85,,normal,RSSSF
+2006-07-0018,KEK-u,Naim Kodraliu,38,,normal,RSSSF
+2006-07-0018,KEK-u,Adnan Islami,52,,normal,RSSSF
+2006-07-0018,Besa Peja,Fatih Karahoda,44,,normal,RSSSF
+2006-07-0019,Gjilani,Liridon Hasani,69,,normal,RSSSF
+2006-07-0020,Besiana,Astrit Hyseni,40,,normal,RSSSF
+2006-07-0020,Besiana,Burim Hashani,,,normal,RSSSF
+2006-07-0021,Liria Prizren,Arlind Bytyqi,16,,normal,RSSSF
+2006-07-0021,Liria Prizren,Driton Luli,43,,normal,RSSSF
+2006-07-0021,Liria Prizren,Denis Isaja,64,,normal,RSSSF
+2006-07-0021,Drenica,Adnan Shosholli,27,,normal,RSSSF
+2006-07-0022,Shqiponja,Hysni Muslija,74,,normal,RSSSF
+2006-07-0023,Trepça,Fidaim Haxhiu,65,,penalti,RSSSF
+2006-07-0023,Vushtrria,Galdin Gashi,16,,normal,RSSSF
+2006-07-0024,Prishtina,Nikoll Dushi,51,,normal,RSSSF
+2006-07-0024,Prishtina,Uliks Emra,66,,normal,RSSSF
+2006-07-0024,Prishtina,Artan Krasniqi,86,,normal,RSSSF
+2006-07-0025,Prishtina,Isuf Llumnica,13,,normal,RSSSF
+2006-07-0025,Besiana,Fadil Ademi,33,,normal,RSSSF
+2006-07-0025,Besiana,Faruk Statovci,90,,normal,RSSSF
+2006-07-0026,Besa Peja,Haliti,13,,normal,RSSSF
+2006-07-0026,Besa Peja,Zeka,19,,normal,RSSSF
+2006-07-0026,Besa Peja,Gashi,45,,normal,RSSSF
+2006-07-0026,Liria Prizren,Lalosh,31,,normal,RSSSF
+2006-07-0026,Liria Prizren,K.Bytyqi,40,,normal,RSSSF
+2006-07-0026,Liria Prizren,Mullallari,78,,normal,RSSSF
+2006-07-0027,Drenica,Sami Geci,39,,normal,RSSSF
+2006-07-0027,Gjilani,Bashkim Arifi,30,,normal,RSSSF
+2006-07-0028,Ferizaj,Mir. Idrizi,48,,normal,RSSSF
+2006-07-0028,Ferizaj,Fazliu,90,,normal,RSSSF
+2006-07-0029,Flamurtari (Prishtinë),Osmani,50,,normal,RSSSF
+2006-07-0029,Flamurtari (Prishtinë),Shaqiri,84,,normal,RSSSF
+2006-07-0029,Flamurtari (Prishtinë),Humolli,88,,normal,RSSSF
+2006-07-0029,Hysi,Berisha,4,,normal,RSSSF
+2006-07-0029,Hysi,Luta,89,,normal,RSSSF
+2006-07-0030,Trepça '89,Jashari,45,,normal,RSSSF
+2006-07-0030,Trepça '89,Jashari,46,,normal,RSSSF
+2006-07-0030,Trepça '89,Jashari,60,,normal,RSSSF
+2006-07-0030,Trepça '89,Osmani,86,,normal,RSSSF
+2006-07-0030,Trepça '89,Haxha,88,,normal,RSSSF
+2006-07-0031,Vushtrria,Tahir Ademi,55,,normal,RSSSF
+2006-07-0033,Gjilani,Sabri Osmani,,,normal,RSSSF
+2006-07-0034,KEK-u,Adnan Islami,31,,normal,RSSSF
+2006-07-0034,KEK-u,Adnan Islami,55,,normal,RSSSF
+2006-07-0034,KEK-u,Naim Kodralia,73,,normal,RSSSF
+2006-07-0034,Flamurtari (Prishtinë),Milaim Humolli,8,,normal,RSSSF
+2006-07-0035,Kosova VR Prishtinë,Agron Breznica,75,,normal,RSSSF
+2006-07-0035,Drenica,Brahim Vojvoda,4,,normal,RSSSF
+2006-07-0035,Drenica,Artan Hajdari,10,,normal,RSSSF
+2006-07-0035,Drenica,Rustem Hetemi,19,,normal,RSSSF
+2006-07-0035,Drenica,Rustem Hetemi,25,,normal,RSSSF
+2006-07-0036,Shqiponja,Robert Nikollaj,48,,normal,RSSSF
+2006-07-0037,Trepça,Alasan Ba,55,,normal,RSSSF
+2006-07-0037,Prishtina,Emin Baliq,33,,normal,RSSSF
+2006-07-0038,Besiana,Arsim Plepolli,82,,normal,RSSSF
+2006-07-0038,Besiana,Arsim Plepolli,87,,normal,RSSSF
+2006-07-0038,Trepça '89,Shpëtim Fetahu,23,,normal,RSSSF
+2006-07-0038,Trepça '89,Elvis Osmani,51,,normal,RSSSF
+2006-07-0040,Liria Prizren,Rafet Mullallari,35,,normal,RSSSF
+2006-07-0040,Ferizaj,Labinot Lubishtani,25,,penalti,RSSSF
+2006-07-0041,Drenica,Brahim Vojvoda,13,,normal,RSSSF
+2006-07-0041,Drenica,Brahim Vojvoda,19,,normal,RSSSF
+2006-07-0041,Besiana,Burim Hashani,5,,normal,RSSSF
+2006-07-0042,Prishtina,Malsor Gjonbalaj,30,,normal,RSSSF
+2006-07-0042,Prishtina,Malsor Gjonbalaj,46,,normal,RSSSF
+2006-07-0042,Trepça '89,Mehmet Dragusha,85,,normal,RSSSF
+2006-07-0043,Besa Peja,Haxhi Zeka,25,,normal,RSSSF
+2006-07-0043,Besa Peja,66pen,,,normal,RSSSF
+2006-07-0043,Besa Peja,66pen,81,,normal,RSSSF
+2006-07-0043,Besa Peja,Fitim Kasapi,60,,penalti,RSSSF
+2006-07-0043,Besa Peja,Mensur Duraku,71,,normal,RSSSF
+2006-07-0043,Besa Peja,Fitim Haliti,77,,normal,RSSSF
+2006-07-0043,Kosova VR Prishtinë,Ngadhnim Ademi,82,,normal,RSSSF
+2006-07-0043,Kosova VR Prishtinë,Valdrim Beka,88,,normal,RSSSF
+2006-07-0044,Ferizaj,Fitim Sadriu,32,,normal,RSSSF
+2006-07-0044,Ferizaj,Astrit Fazliu,50,,normal,RSSSF
+2006-07-0044,Gjilani,Sabri Osmani,71,,normal,RSSSF
+2006-07-0045,Flamurtari (Prishtinë),Enis Fetahu,28,,normal,RSSSF
+2006-07-0045,Flamurtari (Prishtinë),Enis Fetahu,90,,normal,RSSSF
+2006-07-0045,Liria Prizren,Alban Bekteshi,67,,normal,RSSSF
+2006-07-0046,Trepça,Besim Hyseni,20,,normal,RSSSF
+2006-07-0046,Trepça,Krenar Vokshi,27,,normal,RSSSF
+2006-07-0046,Shqiponja,Gazmend Shala,50,,normal,RSSSF
+2006-07-0047,Vushtrria,Labinot Osmani,21,,normal,RSSSF
+2006-07-0047,Vushtrria,Bekim Musliu,44,,normal,RSSSF
+2006-07-0047,Vushtrria,Faruk Zeneli,49,,normal,RSSSF
+2006-07-0047,KEK-u,Mehdu Salihu,59,,normal,RSSSF
+2006-07-0047,KEK-u,Adnan Islami,72,,normal,RSSSF
+2006-07-0048,Vëllaznimi Gjakovë,Atdhe Gashi,27,,normal,RSSSF
+2006-07-0048,Hysi,Elhami Berisha,34,,normal,RSSSF
+2006-07-0048,Hysi,Kushtrim Munishi,78,,normal,RSSSF
+2006-07-0048,Hysi,Visar Sermaxhaj,85,,normal,RSSSF
+2006-07-0049,Besiana,Bakiu,54,,normal,RSSSF
+2006-07-0049,Besiana,Hyseni,65,,normal,RSSSF
+2006-07-0049,Besa Peja,H.Zeka,17,,normal,RSSSF
+2006-07-0049,Besa Peja,Duraku,30,,normal,RSSSF
+2006-07-0050,KEK-u,Bajrami,12,,normal,RSSSF
+2006-07-0050,KEK-u,E.Bunjaku,15,,normal,RSSSF
+2006-07-0050,KEK-u,A.Islami,32,,normal,RSSSF
+2006-07-0050,KEK-u,A.Islami,37,,normal,RSSSF
+2006-07-0050,KEK-u,Izmaku,88,,normal,RSSSF
+2006-07-0050,Vëllaznimi Gjakovë,A.Morina,72,,penalti,RSSSF
+2006-07-0051,Trepça '89,Jashari,23,,normal,RSSSF
+2006-07-0051,Trepça '89,Osmani,79,,normal,RSSSF
+2006-07-0051,Trepça '89,Haxha,85,,normal,RSSSF
+2006-07-0052,Gjilani,Sabri Osmani,18,,normal,RSSSF
+2006-07-0052,Gjilani,Liridon Hasani,53,,normal,RSSSF
+2006-07-0053,Hysi,Kushtrim Munishi,51,,normal,RSSSF
+2006-07-0053,Trepça,Krenar Vokshi,30,,normal,RSSSF
+2006-07-0053,Trepça,Ismet Munishi,65,,normal,RSSSF
+2006-07-0054,Ferizaj,Faton Syla,2,,normal,RSSSF
+2006-07-0055,Liria Prizren,Hyseni,35,,contra,RSSSF
+2006-07-0055,Vushtrria,Ahmet Jonuzi,,,normal,RSSSF
+2006-07-0055,Vushtrria,Bekim Musliu,66,,normal,RSSSF
+2006-07-0056,Shqiponja,Arton Bajra,59,,normal,RSSSF
+2006-07-0057,Prishtina,Malësor Gjonbalaj,48,,normal,RSSSF
+2006-07-0057,Prishtina,Uliks Emra,77,,normal,RSSSF
+2006-07-0057,Drenica,Besim Bajraktari,67,,normal,RSSSF
+2006-07-0058,Shqiponja,Artan Bajra,32,,normal,RSSSF
+2006-07-0058,Shqiponja,Hysni Muslija,50,,normal,RSSSF
+2006-07-0058,Shqiponja,Hysni Muslija,62,,normal,RSSSF
+2006-07-0058,Shqiponja,Leonard Dakaj,86,,normal,RSSSF
+2006-07-0058,Shqiponja,Fatos Zeqiraj,90,,normal,RSSSF
+2006-07-0058,Hysi,Elhami Berisha,16,,normal,RSSSF
+2006-07-0059,Besa Peja,Ndrec Komoni,40,,normal,RSSSF
+2006-07-0059,Besa Peja,Fitim Kasapi,52,,normal,RSSSF
+2006-07-0059,Besa Peja,Fitim Haliti,60,,normal,RSSSF
+2006-07-0059,Trepça '89,Kujtim Haxha,26,,normal,RSSSF
+2006-07-0060,Ferizaj,Mirsad Idrizi,30,,normal,RSSSF
+2006-07-0060,Ferizaj,Astrit Fazliu,52,,normal,RSSSF
+2006-07-0060,Besiana,Bujar Alili,16,,contra,RSSSF
+2006-07-0061,Flamurtari (Prishtinë),Berat Hyseni,32,,normal,RSSSF
+2006-07-0061,Flamurtari (Prishtinë),Orhan Krasniqi,43,,normal,RSSSF
+2006-07-0061,Flamurtari (Prishtinë),Hivzi Ahmeti,60,,normal,RSSSF
+2006-07-0061,Kosova VR Prishtinë,Burim Kllokoqi,66,,normal,RSSSF
+2006-07-0062,Trepça,Sheremet Isufi,21,,normal,RSSSF
+2006-07-0063,Vushtrria,Labinot Osmani,44,,normal,RSSSF
+2006-07-0064,Vëllaznimi Gjakovë,Morina,50,,penalti,RSSSF
+2006-07-0065,Besiana,Arsim Plepolli,74,,penalti,RSSSF
+2006-07-0065,Besiana,Bakiu,84,,normal,RSSSF
+2006-07-0065,Flamurtari (Prishtinë),Berat Hyseni,68,,normal,RSSSF
+2006-07-0066,Drenica,Gzim Hasi,84,,normal,RSSSF
+2006-07-0066,Besa Peja,Mensur Duraku,37,,normal,RSSSF
+2006-07-0066,Besa Peja,Haxhi Zeka,74,,normal,RSSSF
+2006-07-0067,KEK-u,Visar Zogiani,7,,penalti,RSSSF
+2006-07-0067,Shqiponja,Fatos Beqiraj,80,,normal,RSSSF
+2006-07-0068,Kosova VR Prishtinë,Jeton Llumnica,66,,normal,RSSSF
+2006-07-0068,Vushtrria,Faruk Zeneli,35,,normal,RSSSF
+2006-07-0069,Gjilani,Sabri Osmani,73,,normal,RSSSF
+2006-07-0070,Prishtina,Mervan Hoxha,87,,normal,RSSSF
+2006-07-0071,Trepça '89,Jashari,29,,normal,RSSSF
+2006-07-0072,Liria Prizren,Alban Guci,49,,normal,RSSSF
+2006-07-0073,Hysi,Qazim Gërvalla,65,,penalti,RSSSF
+2006-07-0073,Hysi,Fillim Guraziu,83,,normal,RSSSF
+2006-07-0073,KEK-u,Ilir Izmaku,31,,normal,RSSSF
+2006-07-0075,Ferizaj,Labinot Lubishtani,16,,penalti,RSSSF
+2006-07-0075,Ferizaj,Fitim Sadriu,45,,normal,RSSSF
+2006-07-0075,Drenica,Adnan Shosholli,74,,normal,RSSSF
+2006-07-0078,Trepça,Sheremet Isufi,9,,normal,RSSSF
+2006-07-0078,Trepça,Sheremet Isufi,73,,normal,RSSSF
+2006-07-0078,Gjilani,Sabri Osmani,32,,normal,RSSSF
+2006-07-0079,Vushtrria,Ahmet Jonuzi,35,,normal,RSSSF
+2006-07-0079,Vushtrria,Tahir Ademi,88,,normal,RSSSF
+2006-07-0080,Vëllaznimi Gjakovë,Admir Pruthi,37,,normal,RSSSF
+2006-07-0089,KEK-u,Adnan Islami,1,,normal,RSSSF
+2006-07-0089,KEK-u,Adnan Islami,55,,normal,RSSSF
+2006-07-0089,KEK-u,Adnan Islami,65,,normal,RSSSF
+2006-07-0089,KEK-u,Visar Zogiani,28,,penalti,RSSSF
+2006-07-0089,KEK-u,Sherif Topalli,67,,normal,RSSSF
+2006-07-0090,Prishtina,Arben Zhjeçi,15,,normal,RSSSF
+2006-07-0090,Prishtina,Nikollë Dushi,18,,normal,RSSSF
+2006-07-0090,Prishtina,Malësor Gjonbalaj,54,,normal,RSSSF
+2006-07-0090,Prishtina,Azem Ahmeti,85,,normal,RSSSF
+2006-07-0091,Flamurtari (Prishtinë),Berat Hyseni,26,,normal,RSSSF
+2006-07-0092,Hysi,Astrit Haliti,61,,normal,RSSSF
+2006-07-0094,Trepça,Fisnik Gashi,12,,normal,RSSSF
+2006-07-0094,Trepça,Benis Krasniqi,77,,normal,RSSSF
+2006-07-0094,Besiana,Arsim Plepolli,88,,penalti,RSSSF
+2006-07-0095,Vushtrria,Blerim Vilanci,77,,normal,RSSSF
+2006-07-0095,Drenica,Rrustem Hetemaj,85,,penalti,RSSSF
+2006-07-0096,Vëllaznimi Gjakovë,Ylber Krasniqi,87,,normal,RSSSF
+2006-07-0096,Trepça '89,Elvis Osmani,63,,normal,RSSSF
+2006-07-0096,Trepça '89,Elvis Osmani,80,,normal,RSSSF
+2006-07-0097,Besiana,Astrit Hyseni,43,,normal,RSSSF
+2006-07-0097,Besiana,Burim Hashani,64,,normal,RSSSF
+2006-07-0097,Shqiponja,Artan Bajra,62,,normal,RSSSF
+2006-07-0098,Drenica,Ibishi,6,,normal,RSSSF
+2006-07-0098,Drenica,Vojvoda,14,,normal,RSSSF
+2006-07-0098,Drenica,Vojvoda,56,,normal,RSSSF
+2006-07-0098,Drenica,Shosholli,87,,normal,RSSSF
+2006-07-0098,Vëllaznimi Gjakovë,Fazlia 2-,1,,normal,RSSSF
+2006-07-0098,Vëllaznimi Gjakovë,Luigj Buqaj,64,,normal,RSSSF
+2006-07-0098,Vëllaznimi Gjakovë,Luigj Buqaj,82,,normal,RSSSF
+2006-07-0098,Vëllaznimi Gjakovë,Cana 3-,3,,normal,RSSSF
+2006-07-0099,Hysi,Kushtrim Munishi,9,,normal,RSSSF
+2006-07-0099,Hysi,Kushtrim Munishi,16,,normal,RSSSF
+2006-07-0100,Besa Peja,Kasapi,13,,normal,RSSSF
+2006-07-0100,Besa Peja,Kasapi,22,,normal,RSSSF
+2006-07-0100,Besa Peja,Kasapi,85,,normal,RSSSF
+2006-07-0100,Besa Peja,Jasiqi,52,,normal,RSSSF
+2006-07-0100,Vushtrria,Osmani,9,,normal,RSSSF
+2006-07-0100,Vushtrria,Jonuzi,19,,normal,RSSSF
+2006-07-0101,Ferizaj,Fazliu,37,,normal,RSSSF
+2006-07-0101,Flamurtari (Prishtinë),Zejnullahu,54,,normal,RSSSF
+2006-07-0102,Gjilani,Zeqiri,53,,normal,RSSSF
+2006-07-0102,Gjilani,Hasani,90,,normal,RSSSF
+2006-07-0102,KEK-u,Siminica,88,,normal,RSSSF
+2006-07-0103,Liria Prizren,Rafet Mullallari,78,,normal,RSSSF
+2006-07-0103,Prishtina,Mervan Hoxha,80,,normal,RSSSF
+2006-07-0104,Trepça '89,Jashari,5,,normal,RSSSF
+2006-07-0104,Trepça '89,Duraku,28,,normal,RSSSF
+2006-07-0104,Trepça '89,Ramushi,64,,normal,RSSSF
+2006-07-0104,Trepça,Isufi,16,,normal,RSSSF
+2006-07-0104,Trepça,Munishi,48,,penalti,RSSSF
+2006-07-0105,KEK-u,Sherif Topalli,68,,normal,RSSSF
+2006-07-0105,Kosova VR Prishtinë,Blerim Haxholli,2,,normal,RSSSF
+2006-07-0106,Prishtina,Synaj Keçi,85,,normal,RSSSF
+2006-07-0108,Liria Prizren,Artan Celina,57,,normal,RSSSF
+2006-07-0108,Gjilani,Liridon Hasani,27,,normal,RSSSF
+2006-07-0109,Shqiponja,Artan Bajra,8,,normal,RSSSF
+2006-07-0109,Shqiponja,Gazmend Shala,50,,normal,RSSSF
+2006-07-0109,Shqiponja,Fatos Beqiraj,69,,normal,RSSSF
+2006-07-0110,Trepça,Krenar Kosumi,4,,normal,RSSSF
+2006-07-0110,Trepça,Fitim Mehmeti,64,,normal,RSSSF
+2006-07-0110,Trepça,Fitim Mehmeti,85,,normal,RSSSF
+2006-07-0110,Trepça,Sheremet Isufi,92,,normal,RSSSF
+2006-07-0110,Drenica,Adnan Shosholli,21,,normal,RSSSF
+2006-07-0111,Vushtrria,Labinot Osmani,18,,normal,RSSSF
+2006-07-0111,Vushtrria,Mensur Maxhuni,37,,normal,RSSSF
+2006-07-0111,Vushtrria,Ahmet Jonuzi,75,,normal,RSSSF
+2006-07-0112,Besa Peja,Mensur Duraku,20,,normal,RSSSF
+2006-07-0113,Besiana,Burim Hashani,10,,normal,RSSSF
+2006-07-0114,Drenica,Përparim Demiraj,88,,normal,RSSSF
+2006-07-0114,Shqiponja,Sami Geci,45,,contra,RSSSF
+2006-07-0115,Kosova VR Prishtinë,Ngadhënjim Ademi,75,,normal,RSSSF
+2006-07-0115,Liria Prizren,Alban Guci,5,,normal,RSSSF
+2006-07-0115,Liria Prizren,Alban Bekteshi,13,,normal,RSSSF
+2006-07-0115,Liria Prizren,Ardian Bajrami,18,,normal,RSSSF
+2006-07-0115,Liria Prizren,Artan Celina,54,,normal,RSSSF
+2006-07-0116,Besa Peja,Haxhi Zeka,25,,normal,RSSSF
+2006-07-0116,Besa Peja,Haxhi Zeka,88,,normal,RSSSF
+2006-07-0116,Besa Peja,Naser Sahiti,33,,normal,RSSSF
+2006-07-0116,Besa Peja,Mensur Duraku,74,,normal,RSSSF
+2006-07-0117,Ferizaj,Astrit Fazliu,13,,normal,RSSSF
+2006-07-0117,Ferizaj,Fitim Sadriu,60,,normal,RSSSF
+2006-07-0117,Ferizaj,Fitim Sadriu,90,,normal,RSSSF
+2006-07-0117,Vëllaznimi Gjakovë,Luigj Buqaj,54,,normal,RSSSF
+2006-07-0117,Vëllaznimi Gjakovë,Ahmet Morina,82,,normal,RSSSF
+2006-07-0118,Flamurtari (Prishtinë),Milaim Humolli,16,,normal,RSSSF
+2006-07-0118,Flamurtari (Prishtinë),Faton Zejnullahu,76,,normal,RSSSF
+2006-07-0118,Vushtrria,Faruk Zeneli,60,,normal,RSSSF
+2006-07-0120,Trepça '89,Elvis Osmani,56,,normal,RSSSF
+2006-07-0121,Drenica,Dajaku,16,,normal,RSSSF
+2006-07-0121,Hysi,Bunjakut,8,,normal,RSSSF
+2006-07-0122,Kosova VR Prishtinë,Demolli,45,,normal,RSSSF
+2006-07-0122,Kosova VR Prishtinë,P.Osmani,76,,normal,RSSSF
+2006-07-0122,Gjilani,Zeqiri,36,,normal,RSSSF
+2006-07-0122,Gjilani,S.Osmani,81,,normal,RSSSF
+2006-07-0123,Prishtina,Valon Bajgora,43,,normal,RSSSF
+2006-07-0123,Prishtina,Kujtim Kutollovci,89,,contra,RSSSF
+2006-07-0128,Besiana,Burim Hashani,57,,normal,RSSSF
+2006-07-0129,KEK-u,Hasi,3,,normal,RSSSF
+2006-07-0129,KEK-u,Bajrami,48,,normal,RSSSF
+2006-07-0129,KEK-u,Izmaku,66,,normal,RSSSF
+2006-07-0129,Drenica,Vojvoda,35,,normal,RSSSF
+2006-07-0130,Kosova VR Prishtinë,Burim Kllokoqi,90,,normal,RSSSF
+2006-07-0130,Prishtina,Uliks Emra,60,,normal,RSSSF
+2006-07-0130,Prishtina,Emin Baliqi,81,,normal,RSSSF
+2006-07-0131,Gjilani,Kërçeli,2,,normal,RSSSF
+2006-07-0131,Gjilani,Zeqiri,11,,normal,RSSSF
+2006-07-0132,Hysi,K.Munishi,22,,normal,RSSSF
+2006-07-0132,Besa Peja,N.Komani,36,,normal,RSSSF
+2006-07-0133,Liria Prizren,K.Bytyçi,45,,normal,RSSSF
+2006-07-0133,Liria Prizren,Brando,51,,penalti,RSSSF
+2006-07-0133,Liria Prizren,Skeraj,58,,normal,RSSSF
+2006-07-0133,Trepça '89,Isuf,66,,normal,RSSSF
+2006-07-0133,Trepça '89,Gjonbalaj,70,,normal,RSSSF
+2006-07-0134,Shqiponja,Fatos Beqiri,17,,normal,RSSSF
+2006-07-0134,Shqiponja,Fatos Beqiri,21,,normal,RSSSF
+2006-07-0134,Shqiponja,Artan Bajraj,48,,normal,RSSSF
+2006-07-0134,Shqiponja,Hysni Muslia,82,,normal,RSSSF
+2006-07-0136,Vëllaznimi Gjakovë,Llapashtica,21,,contra,RSSSF
+2006-07-0137,Drenica,Adnan Shosholli,3,,normal,RSSSF
+2006-07-0137,Drenica,Bekim Bakaj,13,,contra,RSSSF
+2006-07-0137,Drenica,Leorand Dakaj,71,,normal,RSSSF
+2006-07-0137,Drenica,Leorand Dakaj,80,,normal,RSSSF
+2006-07-0137,Liria Prizren,Rafet Mullallari,65,,normal,RSSSF
+2006-07-0138,Prishtina,Uliks Emra,94,,normal,RSSSF
+2006-07-0139,Besa Peja,Ndrec Komoni,23,,normal,RSSSF
+2006-07-0139,Besa Peja,Ndrec Komoni,66,,normal,RSSSF
+2006-07-0139,Besa Peja,Mensur Duraku,43,,normal,RSSSF
+2006-07-0139,Besa Peja,Haxhi Zeka,45,,normal,RSSSF
+2006-07-0139,KEK-u,Premton Muja,56,,normal,RSSSF
+2006-07-0140,Ferizaj,Fitim Sadriu,45,,normal,RSSSF
+2006-07-0140,Hysi,Istrefi,29,,normal,RSSSF
+2006-07-0140,Hysi,Edon Bunjaku,43,,normal,RSSSF
+2006-07-0141,Flamurtari (Prishtinë),Suad Keçi,71,,normal,RSSSF
+2006-07-0141,Flamurtari (Prishtinë),Lekë Pula,92,,normal,RSSSF
+2006-07-0141,Shqiponja,Artan Bajra,17,,normal,RSSSF
+2006-07-0142,Trepça '89,Elvis Osmani,20,,normal,RSSSF
+2006-07-0142,Gjilani,Zeqiri,80,,normal,RSSSF
+2006-07-0143,Vushtrria,Llapashtica,32,,normal,RSSSF
+2006-07-0143,Trepça,Sheremet Isufi,28,,normal,RSSSF
+2006-07-0144,Besiana,Virtyt Hashani,13,,penalti,RSSSF
+2006-07-0144,Besiana,Emanuell,65,,normal,RSSSF
+2006-07-0144,Besiana,Emanuell,89,,normal,RSSSF
+2006-07-0144,Kosova VR Prishtinë,Ademi,5,,normal,RSSSF
+2006-07-0144,Kosova VR Prishtinë,Sejdiu,83,,normal,RSSSF

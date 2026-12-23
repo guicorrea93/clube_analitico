@@ -1,0 +1,363 @@
+{{ infobox football league season
+| image              = 
+| caption            = 
+| name               = [[Veikkausliiga]]
+| season             = 1998
+| champions          = 
+| premiers           = 
+| promoted           = 
+| relegated          = 
+| continental_cup1   = 
+| continental_cup1_qualifiers = 
+| continental_cup2   = 
+| continental_cup2_qualifiers = 
+| matches            = 
+| goals              = 
+| average_goals      = 
+| top_goalscorer     = 
+| biggest_home_win   = 
+| biggest_away_win   = 
+| highest_scoring    = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| highest_attendance = 
+| lowest_attendance  = 
+| average_attendance = 
+| prev_season        = [[1997 Veikkausliiga|1997]]
+| next_season        = [[1999 Veikkausliiga|1999]]
+}}
+Statistics of [[Veikkausliiga]] in the 1998 season.
+
+==Overview==
+It was contested by 10 teams, and newly promoted [[FC Haka|Haka Valkeakoski]] won the championship.
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+
+|team1=HAK|name_HAK=[[FC Haka|Haka]]
+|team2=VPS|name_VPS=[[Vaasan Palloseura|VPS]]
+|team3=P35|name_P35=[[PK-35 (men)|PK-35]]
+|team4=HJK|name_HJK=[[Helsingin Jalkapalloklubi|HJK]]
+|team5=JAZ|name_JAZ=[[FC Jazz|Jazz]]
+|team6=TPS|name_TPS=[[Turun Palloseura|TPS]]
+|team7=MYP|name_MYP=[[Myllykosken Pallo −47|MyPa]]
+|team8=RPS|name_RPS=[[Rovaniemen Palloseura|RoPS]]
+|team9=FPH|name_FPH=[[FinnPa]]
+|team10=JAR|name_JAR=[[FF Jaro]]
+|win_HAK=13|draw_HAK=9|loss_HAK=5|gf_HAK=46|ga_HAK=31|status_HAK=C
+|win_VPS=12|draw_VPS=9|loss_VPS=6|gf_VPS=42|ga_VPS=27
+|win_P35=11|draw_P35=11|loss_P35=5|gf_P35=36|ga_P35=24
+|win_HJK=9|draw_HJK=11|loss_HJK=7|gf_HJK=33|ga_HJK=31
+|win_JAZ=9|draw_JAZ=8|loss_JAZ=10|gf_JAZ=37|ga_JAZ=36
+|win_TPS=8|draw_TPS=10|loss_TPS=9|gf_TPS=25|ga_TPS=31
+|win_MYP=8|draw_MYP=8|loss_MYP=11|gf_MYP=35|ga_MYP=39
+|win_RPS=6|draw_RPS=14|loss_RPS=7|gf_RPS=27|ga_RPS=31
+|win_FPH=5|draw_FPH=11|loss_FPH=11|gf_FPH=37|ga_FPH=43|status_FPH=R
+|win_JAR=4|draw_JAR=9|loss_JAR=14|gf_JAR=25|ga_JAR=50|status_JAR=R
+
+|col_CL1=green1|text_CL1=Qualification to [[1999–2000 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|result1=CL1
+|col_UCQR=blue1|text_UCQR=Qualification to [[1999–2000 UEFA Cup#Qualifying round|UEFA Cup qualifying round]]
+|result2=UCQR
+|col_UCQRb=blue1|text_UCQRb=Qualification to [[1999–2000 UEFA Cup#Qualifying round|UEFA Cup qualifying round]]
+|note_res_UCQRb=HJK Helsinki as winners of the [[1998 Finnish Cup]] qualified for the qualifying round of the 1999–2000 UEFA Cup.
+|result4=UCQRb
+|col_RP=red2|text_RP=Qualification to [[#Promotion/relegation playoff|relegation play-offs]]
+|result9=RP
+|col_R=red1|text_R=Relegation to [[1999 Ykkönen – Finnish League Division 1|Ykkönen]]
+|result10=R
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+==Results==
+{{col-begin}}
+{{col-2}}
+
+===Matches 1–18===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=FPA|team2=HAK|team3=HJK|team4=JAR|team5=JAZ
+|team6=MYP|team7=P35|team8=RPS|team9=TPS|team10=VPS
+
+|name_HAK=[[FC Haka]]
+|match_HAK_VPS=2–1
+|match_HAK_P35=0–0
+|match_HAK_HJK=2–2
+|match_HAK_JAZ=2–3
+|match_HAK_TPS=1–0
+|match_HAK_MYP=2–1
+|match_HAK_RPS=4–2
+|match_HAK_FPA=1–1
+|match_HAK_JAR=1–1
+
+|name_VPS=[[Vaasan Palloseura|VPS]]
+|match_VPS_HAK=3–0
+|match_VPS_P35=2–1
+|match_VPS_HJK=1–1
+|match_VPS_JAZ=4–0
+|match_VPS_TPS=0–2
+|match_VPS_MYP=3–2
+|match_VPS_RPS=0–2
+|match_VPS_FPA=3–1
+|match_VPS_JAR=3–0
+
+|name_P35=[[PK-35 (men)|PK-35]]
+|match_P35_HAK=5–1
+|match_P35_VPS=1–1
+|match_P35_HJK=0–1
+|match_P35_JAZ=2–2
+|match_P35_TPS=3–1
+|match_P35_MYP=2–0
+|match_P35_RPS=1–1
+|match_P35_FPA=1–0
+|match_P35_JAR=1–0
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_HAK=1–1
+|match_HJK_VPS=1–1
+|match_HJK_P35=0–0
+|match_HJK_JAZ=1–0
+|match_HJK_TPS=1–2
+|match_HJK_MYP=1–1
+|match_HJK_RPS=2–0
+|match_HJK_FPA=2–4
+|match_HJK_JAR=1–1
+
+|name_JAZ=[[FC Jazz|Jazz]]
+|match_JAZ_HAK=0–4
+|match_JAZ_VPS=0–1
+|match_JAZ_P35=1–1
+|match_JAZ_HJK=2–1
+|match_JAZ_TPS=0–0
+|match_JAZ_MYP=1–2
+|match_JAZ_RPS=2–1
+|match_JAZ_FPA=5–1
+|match_JAZ_JAR=0–0
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_HAK=1–2
+|match_TPS_VPS=1–2
+|match_TPS_P35=1–1
+|match_TPS_HJK=1–1
+|match_TPS_JAZ=1–1
+|match_TPS_MYP=2–2
+|match_TPS_RPS=0–0
+|match_TPS_FPA=1–0
+|match_TPS_JAR=3–0
+
+|name_MYP=[[MyPa]]
+|match_MYP_HAK=0–0
+|match_MYP_VPS=0–3
+|match_MYP_P35=0–2
+|match_MYP_HJK=1–1
+|match_MYP_JAZ=1–0
+|match_MYP_TPS=0–1
+|match_MYP_RPS=2–2
+|match_MYP_FPA=3–0
+|match_MYP_JAR=2–0
+
+|name_RPS=[[Rovaniemen Palloseura|RoPS]]
+|match_RPS_HAK=1–1
+|match_RPS_VPS=2–1
+|match_RPS_P35=1–1
+|match_RPS_HJK=0–1
+|match_RPS_JAZ=1–1
+|match_RPS_TPS=2–0
+|match_RPS_MYP=0–2
+|match_RPS_FPA=1–1
+|match_RPS_JAR=0–1
+
+|name_FPA=[[FinnPa]]
+|match_FPA_HAK=1–3
+|match_FPA_VPS=2–2
+|match_FPA_P35=0–0
+|match_FPA_HJK=1–2
+|match_FPA_JAZ=4–2
+|match_FPA_TPS=1–1
+|match_FPA_MYP=2–2
+|match_FPA_RPS=1–2
+|match_FPA_JAR=6–2
+
+|name_JAR=[[FF Jaro|Jaro]]
+|match_JAR_HAK=0–4
+|match_JAR_VPS=0–1
+|match_JAR_P35=0–3
+|match_JAR_HJK=0–1
+|match_JAR_JAZ=1–0
+|match_JAR_TPS=5–0
+|match_JAR_MYP=4–3
+|match_JAR_RPS=1–1
+|match_JAR_FPA=0–0
+
+|update=complete|source=
+}}
+{{col-2}}
+
+===Matches 19–27===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=FPA|team2=HAK|team3=HJK|team4=JAR|team5=JAZ
+|team6=MYP|team7=P35|team8=RPS|team9=TPS|team10=VPS
+
+|name_HAK=[[FC Haka]]
+|match_HAK_VPS=null
+|match_HAK_P35=3–1
+|match_HAK_HJK=null
+|match_HAK_JAZ=3–2
+|match_HAK_TPS=0–1
+|match_HAK_MYP=4–0
+|match_HAK_RPS=0–0
+|match_HAK_FPA=null
+|match_HAK_JAR=null
+
+|name_VPS=[[Vaasan Palloseura|VPS]]
+|match_VPS_HAK=1–0
+|match_VPS_P35=null
+|match_VPS_HJK=null
+|match_VPS_JAZ=0–0
+|match_VPS_TPS=0–0
+|match_VPS_MYP=2–4
+|match_VPS_RPS=4–0
+|match_VPS_FPA=null
+|match_VPS_JAR=null
+
+|name_P35=[[PK-35 (men)|PK-35]]
+|match_P35_HAK=null
+|match_P35_VPS=1–1
+|match_P35_HJK=1–1
+|match_P35_JAZ=null
+|match_P35_TPS=null
+|match_P35_MYP=1–0
+|match_P35_RPS=null
+|match_P35_FPA=1–0
+|match_P35_JAR=2–1
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_HAK=0–1
+|match_HJK_VPS=3–1
+|match_HJK_P35=null
+|match_HJK_JAZ=null
+|match_HJK_TPS=null
+|match_HJK_MYP=0–0
+|match_HJK_RPS=0–2
+|match_HJK_FPA=null
+|match_HJK_JAR=4–2
+
+|name_JAZ=[[FC Jazz|Jazz]]
+|match_JAZ_HAK=null
+|match_JAZ_VPS=null
+|match_JAZ_P35=4–1
+|match_JAZ_HJK=2–1
+|match_JAZ_TPS=null
+|match_JAZ_MYP=null
+|match_JAZ_RPS=null
+|match_JAZ_FPA=1–0
+|match_JAZ_JAR=5–1
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_HAK=null
+|match_TPS_VPS=null
+|match_TPS_P35=0–2
+|match_TPS_HJK=0–1
+|match_TPS_JAZ=1–0
+|match_TPS_MYP=1–0
+|match_TPS_RPS=null
+|match_TPS_FPA=null
+|match_TPS_JAR=1–1
+
+|name_MYP=[[MyPa]]
+|match_MYP_HAK=null
+|match_MYP_VPS=null
+|match_MYP_P35=null
+|match_MYP_HJK=null
+|match_MYP_JAZ=1–3
+|match_MYP_TPS=null
+|match_MYP_RPS=1–1
+|match_MYP_FPA=2–1
+|match_MYP_JAR=3–0
+
+|name_RPS=[[Rovaniemen Palloseura|RoPS]]
+|match_RPS_HAK=null
+|match_RPS_VPS=null
+|match_RPS_P35=2–1
+|match_RPS_HJK=null
+|match_RPS_JAZ=0–0
+|match_RPS_TPS=3–3
+|match_RPS_MYP=null
+|match_RPS_FPA=0–0
+|match_RPS_JAR=null
+
+|name_FPA=[[FinnPa]]
+|match_FPA_HAK=2–2
+|match_FPA_VPS=0–0
+|match_FPA_P35=null
+|match_FPA_HJK=4–2
+|match_FPA_JAZ=null
+|match_FPA_TPS=2–0
+|match_FPA_MYP=null
+|match_FPA_RPS=null
+|match_FPA_JAR=null
+
+|name_JAR=[[FF Jaro|Jaro]]
+|match_JAR_HAK=1–2
+|match_JAR_VPS=1–1
+|match_JAR_P35=null
+|match_JAR_HJK=null
+|match_JAR_JAZ=null
+|match_JAR_TPS=null
+|match_JAR_MYP=null
+|match_JAR_RPS=0–0
+|match_JAR_FPA=2–2
+
+|update=complete|source=
+}}
+{{col-end}}
+
+==Attendances==
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || HJK || 3,460
+|-
+| 2 || VPS || 3,055
+|-
+| 3 || Jokerit || 2,567
+|-
+| 4 || TPS || 2,248
+|-
+| 5 || Haka || 1,969
+|-
+| 6 || Jazz || 1,825
+|-
+| 7 || FinnPa || 1,804
+|-
+| 8 || MyPa || 1,450
+|-
+| 9 || Jaro || 1,355
+|-
+| 10 || RoPS || 1,153
+|}<small>Source:<ref>{{Cite web|url=https://www.european-football-statistics.co.uk/attn/archive/fin/avefin98.htm|title=Historical attendances|website=European-football-statistics.co.uk|access-date=August 23, 2026}}</ref></small>
+
+==See also==
+*[[1998 Finnish Cup|Suomen Cup 1998]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesf/finhist.html Finland - List of final tables (RSSSF)]
+
+{{Veikkausliiga seasons}}
+{{1997–98 in European Football (UEFA)}}
+{{1998–99 in European Football (UEFA)}}
+
+[[Category:Veikkausliiga seasons]]
+[[Category:1998 in European association football leagues|Fin]]
+[[Category:1998 in Finnish football|1]]
+
+
+{{Finland-footy-competition-stub}}

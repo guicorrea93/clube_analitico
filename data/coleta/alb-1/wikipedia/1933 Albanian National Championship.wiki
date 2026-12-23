@@ -1,0 +1,112 @@
+{{Short description|Soccer tournament}}
+{{Infobox football league season
+| name        = [[Kategoria Superiore|Albanian National Championship]]
+| season      = 1933
+| champions   = [[Skënderbeu]]
+| prev_season = [[1932 Albanian National Championship|1932]]
+| next_season = [[1934 Albanian National Championship|1934]]
+}}
+The '''1933 Albanian National Championship''' was the fourth season of the [[Kategoria Superiore|Albanian National Championship]], the top professional league for [[association football]] clubs.
+
+==Overview==
+The 1933 Albanian Superliga was contested by 5 teams, and [[Skënderbeu]] won the championship.
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|update=complete
+|source=[http://www.rsssf.org/tablesa/alba33.html RSSSF.org]
+
+<!--Update team positions here-->
+|team1=SKË |team2=BAS |team3=TEU |team4=TIR |team5=KAV
+
+<!--Update team qualifications here (defined below)-->
+|result1=C
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|win_BAS=5|draw_BAS=0|loss_BAS=3|gf_BAS=14|ga_BAS=9 <!-- Bashkimi Shkodran -->
+|win_SKË=5|draw_SKË=2|loss_SKË=1|gf_SKË=18|ga_SKË=6 <!-- Skënderbeu -->
+|win_KAV=1|draw_KAV=0|loss_KAV=7|gf_KAV=5 |ga_KAV=26<!-- SK Kavaja -->
+|win_TEU=3|draw_TEU=2|loss_TEU=3|gf_TEU=12|ga_TEU=10<!-- Teuta -->
+|win_TIR=3|draw_TIR=2|loss_TIR=3|gf_TIR=14|ga_TIR=12<!-- Tirana -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_BAS=[[KF Vllaznia Shkodër|Bashkimi Shkodran]]
+|name_SKË=[[KF Skënderbeu Korçë|Skënderbeu]]
+|name_KAV=[[Besa Kavajë|Kavaja]]
+|name_TEU=[[KF Teuta Durrës|Teuta]]
+|name_TIR=[[KF Tirana|Tirana]]
+
+<!--Team status-->
+|status_SKË=C
+
+<!--Table settings and rules-->
+|use_goal_ratio=y
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+
+<!-- Points -->
+|winpoints=2
+
+<!--Qualification and relegation column definitions-->
+|col_C=green1|text_C=
+}}</onlyinclude>
+
+==Results==
+
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BAS|team2=KAV|team3=SKË|team4=TEU|team5=TIR
+
+|name_BAS=[[Bashkimi Shkodran]]
+|match_BAS_KAV=3–0
+|match_BAS_SKË=1–3
+|match_BAS_TIR=1–0
+|match_BAS_TEU=2–1
+
+|name_KAV=[[Besa Kavajë|Kavaja]]
+|match_KAV_BAS=0–3
+|match_KAV_SKË=0–1
+|match_KAV_TIR=1–3
+|match_KAV_TEU=2–1
+
+|name_SKË=[[KF Skënderbeu Korçë|Skënderbeu]]
+|match_SKË_BAS=2–1
+|match_SKË_KAV=9–1
+|match_SKË_TIR=2–0
+|match_SKË_TEU=0–0
+
+|name_TIR=[[KF Tirana|Tirana]]
+|match_TIR_BAS=2–3
+|match_TIR_KAV=4–1
+|match_TIR_SKË=0–0
+|match_TIR_TEU=2–2
+
+|name_TEU=[[KF Teuta Durrës|Teuta]]
+|match_TEU_BAS=1–0
+|match_TEU_KAV=2–0
+|match_TEU_SKË=3–1
+|match_TEU_TIR=2–3
+
+|update=complete
+|source=[http://www.rsssf.org/tablesa/alba33.html RSSSF.org]
+}}
+
+==Winning team of Skënderbeu==
+Klani Marjani, Kristaq Bimbli, Andrea Çani, Andon Miti, Lefter Petra, Fori Stassa, Nexhat Dishnica, Tomor Ypi, Thoma Vangjeli, [[Servet Teufik Agaj]], Enver Kulla, Vasil Trebicka, Stavri Kondili, [[Aristotel Samsuri]]<br>
+COACH: [[Qemal Omari]]<br>
+[[Servet Teufik Agaj]] was the top-scorer with 7 goals.
+
+==References==
+*[http://www.giovanniarmillotta.it/albania/calcio/alba33.html Albania - List of final tables (RSSSF)] {{Webarchive|url=https://web.archive.org/web/20200129154651/http://www.giovanniarmillotta.it/albania/calcio/alba33.html |date=2020-01-29 }}
+*[http://www.calciomondialeweb.it/EUR/ALB/ALBCamp1933.htm Calcio Mondiale Web ALBANIA - Campionato 1933]
+*[https://www.rsssf.org/players/alba-champ-teams.html   Albanian National Championships]
+*[https://www.rsssf.org/tablesa/alba33.html RSSSF]
+
+{{Albanian Superliga seasons |state=autocollapse}}
+{{1932–33 in European Football (UEFA)}}
+{{1933–34 in European Football (UEFA)}}
+
+[[Category:Kategoria Superiore seasons]]
+[[Category:1933 in Albanian football|1]]
+[[Category:1933–34 in European men's top-tier association football leagues|Albania]]
+[[Category:1932–33 in European men's top-tier association football leagues|Albania]]
+{{Albania-footy-competition-stub}}

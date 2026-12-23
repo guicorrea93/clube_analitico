@@ -1,0 +1,71 @@
+{{Short description|Faroese football league season}}
+Statistics of [[Faroe Islands Premier League|Meistaradeildin]] in the 1970 season.
+
+==Overview==
+It was contested by 5 teams, and [[KÍ Klaksvík]] won the championship.
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=KÍ|name_KÍ=[[KÍ Klaksvík]]
+|team2=HB|name_HB=[[Havnar Bóltfelag]]
+|team3=TB|name_TB=[[TB Tvøroyri]]
+|team4=VBV|name_VBV=[[VB Vágur]]
+|team5=B36|name_B36=[[B36 Tórshavn]]
+|win_KÍ=6|draw_KÍ=0|loss_KÍ=2|gf_KÍ=27|ga_KÍ=6
+|win_HB=4|draw_HB=2|loss_HB=2|gf_HB=23|ga_HB=16
+|win_TB=4|draw_TB=1|loss_TB=3|gf_TB=15|ga_TB=13
+|win_VBV=2|draw_VBV=1|loss_VBV=5|gf_VBV=10|ga_VBV=32
+|win_B36=1|draw_B36=2|loss_B36=5|gf_B36=9|ga_B36=17
+|update=complete|source=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=B36|team2=HB|team3=KÍ|team4=TB|team5=VBV
+
+|name_B36=[[B36 Tórshavn]]
+|match_B36_HB=2–2
+|match_B36_KÍ=1–2
+|match_B36_TB=0–1
+|match_B36_VBV=5–0
+
+|name_HB=[[Havnar Bóltfelag|HB]]
+|match_HB_B36=5–1
+|match_HB_KÍ=3–2
+|match_HB_TB=4–2
+|match_HB_VBV=7–0
+
+|name_KÍ=[[KÍ Klaksvík|KÍ]]
+|match_KÍ_B36=4–0
+|match_KÍ_HB=4–0
+|match_KÍ_TB=3–0
+|match_KÍ_VBV=10–0
+
+|name_TB=[[TB Tvøroyri|TB]]
+|match_TB_B36=3–0
+|match_TB_HB=1–1
+|match_TB_KÍ=0–1
+|match_TB_VBV=4–2
+
+|name_VBV=[[VB Vágur]]
+|match_VBV_B36=0–0
+|match_VBV_HB=4–1
+|match_VBV_KÍ=2–1
+|match_VBV_TB=2–4
+
+|update=complete|source=[https://www.rsssf.org/tablesf/farchamp.html rsssf.com]
+}}
+
+==References==
+*[https://www.rsssf.org/tablesf/farchamp.html RSSSF]
+
+{{Faroe Islands Premier League Football seasons}}
+{{1969–70 in European football (UEFA)}}
+{{1970–71 in European football (UEFA)}}
+
+[[Category:Meistaradeildin seasons]]
+[[Category:1970 in European association football leagues|Faroe]]

@@ -1,0 +1,444 @@
+{{ infobox football league season
+| image              = 
+| caption            = 
+| name               = [[Mestaruussarja]]
+| season             = 1988
+| champions          = 
+| premiers           = 
+| promoted           = 
+| relegated          = 
+| continental_cup1   = 
+| continental_cup1_qualifiers = 
+| continental_cup2   = 
+| continental_cup2_qualifiers = 
+| matches            = 
+| goals              = 
+| average_goals      = 
+| top_goalscorer     = 
+| biggest_home_win   = 
+| biggest_away_win   = 
+| highest_scoring    = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| highest_attendance = 
+| lowest_attendance  = 
+| average_attendance = 
+| prev_season        = [[1987 Mestaruussarja|1987]]
+| next_season        = [[1989 Mestaruussarja|1989]]
+}}
+Statistics of [[Mestaruussarja]] in the 1988 season.
+
+== Overview ==
+It was contested by 12 teams, and [[HJK Helsinki]] won the championship.
+
+== Preliminary stage ==
+===Table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=HJK|name_HJK=[[HJK Helsinki]]
+|team2=LAH|name_LAH=[[FC Lahti|Kuusysi Lahti]]
+|team3=REI|name_REI=[[Reipas Lahti]]
+|team4=RPS|name_RPS=[[RoPS Rovaniemi]]
+|team5=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team6=HAK|name_HAK=[[FC Haka|Haka Valkeakoski]]
+|team7=KEM|name_KEM=[[KePS Kemi]]
+|team8=ILV|name_ILV=[[Ilves|Ilves Tampere]]
+|team9=MPM|name_MPM=[[MP Mikkeli]]
+|team10=OTP|name_OTP=[[OTP Oulu]]
+|team11=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|team12=PPT|name_PPT=[[PPT Pori]]
+|win_HJK=16|draw_HJK=2|loss_HJK=4|gf_HJK=44|ga_HJK=22
+|win_LAH=12|draw_LAH=5|loss_LAH=5|gf_LAH=48|ga_LAH=25
+|win_REI=9|draw_REI=9|loss_REI=4|gf_REI=39|ga_REI=29
+|win_RPS=8|draw_RPS=10|loss_RPS=4|gf_RPS=31|ga_RPS=22
+|win_TPS=8|draw_TPS=10|loss_TPS=4|gf_TPS=25|ga_TPS=19
+|win_HAK=8|draw_HAK=7|loss_HAK=7|gf_HAK=32|ga_HAK=26
+|win_KEM=8|draw_KEM=7|loss_KEM=7|gf_KEM=24|ga_KEM=32
+|win_ILV=7|draw_ILV=6|loss_ILV=9|gf_ILV=31|ga_ILV=38
+|win_MPM=6|draw_MPM=8|loss_MPM=8|gf_MPM=19|ga_MPM=29
+|win_OTP=5|draw_OTP=6|loss_OTP=11|gf_OTP=24|ga_OTP=31
+|win_KPS=3|draw_KPS=8|loss_KPS=11|gf_KPS=18|ga_KPS=30
+|win_PPT=0|draw_PPT=6|loss_PPT=16|gf_PPT=21|ga_PPT=53
+
+|col_CG=#D0F0C0|text_CG=
+|result1=CG|result2=CG|result3=CG|result4=CG|result5=CG|result6=CG
+|col_RG=#FFE6E6|text_RG=
+|result7=RG|result8=RG|result9=RG|result10=RG|result11=RG|result12=RG
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=ILV|team4=KEM|team5=KPS
+|team6=KUU|team7=MP|team8=OTP|team9=PPT|team10=REI
+|team11=RPS|team12=TPS
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_KUU=0–1
+|match_HJK_REI=5–0
+|match_HJK_RPS=3–1
+|match_HJK_TPS=0–2
+|match_HJK_HAK=1–0
+|match_HJK_KEM=6–2
+|match_HJK_ILV=3–0
+|match_HJK_MP=3–2
+|match_HJK_OTP=3–1
+|match_HJK_KPS=1–0
+|match_HJK_PPT=2–1
+
+|name_KUU=[[FC Kuusysi|Kuusysi]]
+|match_KUU_HJK=1–1
+|match_KUU_REI=5–3
+|match_KUU_RPS=1–5
+|match_KUU_TPS=2–2
+|match_KUU_HAK=0–2
+|match_KUU_KEM=1–0
+|match_KUU_ILV=4–1
+|match_KUU_MP=1–1
+|match_KUU_OTP=3–0
+|match_KUU_KPS=2–0
+|match_KUU_PPT=4–1
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_HJK=4–1
+|match_REI_KUU=1–5
+|match_REI_RPS=1–0
+|match_REI_TPS=4–1
+|match_REI_HAK=0–0
+|match_REI_KEM=0–0
+|match_REI_ILV=1–1
+|match_REI_MP=4–0
+|match_REI_OTP=1–0
+|match_REI_KPS=1–1
+|match_REI_PPT=2–2
+
+|name_RPS=[[RoPS]]
+|match_RPS_HJK=1–2
+|match_RPS_KUU=1–1
+|match_RPS_REI=1–1
+|match_RPS_TPS=1–0
+|match_RPS_HAK=2–0
+|match_RPS_KEM=1–2
+|match_RPS_ILV=4–3
+|match_RPS_MP=0–0
+|match_RPS_OTP=4–2
+|match_RPS_KPS=2–0
+|match_RPS_PPT=2–1
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_HJK=0–1
+|match_TPS_KUU=0–2
+|match_TPS_REI=1–1
+|match_TPS_RPS=0–0
+|match_TPS_HAK=0–0
+|match_TPS_KEM=0–0
+|match_TPS_ILV=3–0
+|match_TPS_MP=1–1
+|match_TPS_OTP=2–1
+|match_TPS_KPS=1–1
+|match_TPS_PPT=3–2
+
+|name_HAK=[[FC Haka]]
+|match_HAK_HJK=1–1
+|match_HAK_KUU=1–0
+|match_HAK_REI=3–1
+|match_HAK_RPS=2–2
+|match_HAK_TPS=1–3
+|match_HAK_KEM=7–1
+|match_HAK_ILV=2–1
+|match_HAK_MP=0–1
+|match_HAK_OTP=1–4
+|match_HAK_KPS=3–1
+|match_HAK_PPT=3–3
+
+|name_KEM=[[KePS Kemi|KePS]]
+|match_KEM_HJK=1–2
+|match_KEM_KUU=1–5
+|match_KEM_REI=0–1
+|match_KEM_RPS=2–2
+|match_KEM_TPS=1–1
+|match_KEM_HAK=1–0
+|match_KEM_ILV=1–1
+|match_KEM_MP=0–0
+|match_KEM_OTP=1–0
+|match_KEM_KPS=1–0
+|match_KEM_PPT=4–1
+
+|name_ILV=[[Ilves (football)|Ilves]]
+|match_ILV_HJK=3–1
+|match_ILV_KUU=0–0
+|match_ILV_REI=0–6
+|match_ILV_RPS=0–0
+|match_ILV_TPS=0–1
+|match_ILV_HAK=0–2
+|match_ILV_KEM=0–0
+|match_ILV_MP=2–1
+|match_ILV_OTP=2–2
+|match_ILV_KPS=3–0
+|match_ILV_PPT=3–1
+
+|name_MP=[[Mikkelin Palloilijat|MP]]
+|match_MP_HJK=0–2
+|match_MP_KUU=1–3
+|match_MP_REI=0–3
+|match_MP_RPS=0–0
+|match_MP_TPS=0–2
+|match_MP_HAK=3–2
+|match_MP_KEM=2–0
+|match_MP_ILV=0–3
+|match_MP_OTP=1–1
+|match_MP_KPS=0–0
+|match_MP_PPT=0–0
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_HJK=0–2
+|match_OTP_KUU=1–0
+|match_OTP_REI=1–2
+|match_OTP_RPS=0–0
+|match_OTP_TPS=1–1
+|match_OTP_HAK=0–0
+|match_OTP_KEM=0–2
+|match_OTP_ILV=3–0
+|match_OTP_MP=1–2
+|match_OTP_KPS=0–0
+|match_OTP_PPT=3–0
+
+|name_KPS=[[KuPS]]
+|match_KPS_HJK=0–2
+|match_KPS_KUU=3–1
+|match_KPS_REI=1–1
+|match_KPS_RPS=0–0
+|match_KPS_TPS=0–0
+|match_KPS_HAK=1–2
+|match_KPS_KEM=1–2
+|match_KPS_ILV=2–4
+|match_KPS_MP=1–2
+|match_KPS_OTP=2–0
+|match_KPS_PPT=2–0
+
+|name_PPT=[[PPT Pori|PPT]]
+|match_PPT_HJK=1–2
+|match_PPT_KUU=0–6
+|match_PPT_REI=1–1
+|match_PPT_RPS=1–2
+|match_PPT_TPS=0–1
+|match_PPT_HAK=0–0
+|match_PPT_KEM=1–2
+|match_PPT_ILV=1–4
+|match_PPT_MP=0–2
+|match_PPT_OTP=2–3
+|match_PPT_KPS=2–2
+
+|update=complete|source=
+}}
+
+== Championship group ==
+===Table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=HJK|name_HJK=[[HJK Helsinki]]
+|team2=LAH|name_LAH=[[FC Lahti|Kuusysi Lahti]]
+|team3=RPS|name_RPS=[[RoPS Rovaniemi]]
+|team4=REI|name_REI=[[Reipas Lahti]]
+|team5=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team6=HAK|name_HAK=[[FC Haka|Haka Valkeakoski]]
+|win_HJK=20|draw_HJK=3|loss_HJK=4|gf_HJK=55|ga_HJK=28|status_HJK=C
+|win_LAH=14|draw_LAH=6|loss_LAH=7|gf_LAH=57|ga_LAH=30
+|win_RPS=10|draw_RPS=11|loss_RPS=6|gf_RPS=37|ga_RPS=29
+|win_REI=10|draw_REI=10|loss_REI=7|gf_REI=47|ga_REI=39
+|win_TPS=10|draw_TPS=10|loss_TPS=7|gf_TPS=29|ga_TPS=27
+|win_HAK=10|draw_HAK=7|loss_HAK=10|gf_HAK=41|ga_HAK=37
+
+|col_C=#D0F0C0|text_C=
+|result1=C
+|col_U1=#BBEBFF|text_U1=
+|result2=U1|result3=U1
+|col_CC=#CCCCFF|text_CC=
+|result6=CC
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=KUU|team4=REI|team5=RPS
+|team6=TPS
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_KUU=3–2
+|match_HJK_RPS=1–1
+|match_HJK_REI=null
+|match_HJK_TPS=2–1
+|match_HJK_HAK=null
+
+|name_KUU=[[FC Kuusysi|Kuusysi]]
+|match_KUU_HJK=null
+|match_KUU_RPS=null
+|match_KUU_REI=1–1
+|match_KUU_TPS=3–0
+|match_KUU_HAK=3–0
+
+|name_RPS=[[RoPS]]
+|match_RPS_HJK=null
+|match_RPS_KUU=1–0
+|match_RPS_REI=3–2
+|match_RPS_TPS=null
+|match_RPS_HAK=null
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_HJK=1–2
+|match_REI_KUU=null
+|match_REI_RPS=null
+|match_REI_TPS=2–0
+|match_REI_HAK=2–4
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_HJK=null
+|match_TPS_KUU=null
+|match_TPS_RPS=1–0
+|match_TPS_REI=null
+|match_TPS_HAK=2–1
+
+|name_HAK=[[FC Haka]]
+|match_HAK_HJK=1–3
+|match_HAK_KUU=null
+|match_HAK_RPS=3–1
+|match_HAK_REI=null
+|match_HAK_TPS=null
+
+|update=complete|source=
+}}
+
+== Relegation group ==
+===Table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|sortable_table=y
+|winpoints=2
+
+|team1=KEM|name_KEM=[[KePS Kemi]]
+|team2=MPM|name_MPM=[[MP Mikkeli]]
+|team3=ILV|name_ILV=[[Ilves|Ilves Tampere]]
+|team4=OTP|name_OTP=[[OTP Oulu]]
+|team5=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|team6=PPT|name_PPT=[[PPT Pori]]
+|win_KEM=9|draw_KEM=10|loss_KEM=8|gf_KEM=29|ga_KEM=38
+|win_MPM=8|draw_MPM=10|loss_MPM=9|gf_MPM=24|ga_MPM=33
+|win_ILV=8|draw_ILV=9|loss_ILV=10|gf_ILV=40|ga_ILV=47
+|win_OTP=7|draw_OTP=9|loss_OTP=11|gf_OTP=32|ga_OTP=36
+|win_KPS=4|draw_KPS=12|loss_KPS=11|gf_KPS=24|ga_KPS=34|status_KPS=O
+|win_PPT=0|draw_PPT=7|loss_PPT=20|gf_PPT=26|ga_PPT=63|status_PPT=R
+
+|col_RP=#FFE6E6|text_RP=
+|result5=RP
+|col_R=#FFCCCC|text_R=
+|result6=R
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=ILV|team2=KEM|team3=KPS|team4=MP|team5=OTP
+|team6=PPT
+
+|name_KEM=[[KePS Kemi|KePS]]
+|match_KEM_MP=0–2
+|match_KEM_ILV=null
+|match_KEM_OTP=1–1
+|match_KEM_KPS=2–2
+|match_KEM_PPT=null
+
+|name_MP=[[Mikkelin Palloilijat|MP]]
+|match_MP_KEM=null
+|match_MP_ILV=0–0
+|match_MP_OTP=null
+|match_MP_KPS=0–0
+|match_MP_PPT=2–1
+
+|name_ILV=[[Ilves (football)|Ilves]]
+|match_ILV_KEM=1–1
+|match_ILV_MP=null
+|match_ILV_OTP=null
+|match_ILV_KPS=2–2
+|match_ILV_PPT=4–3
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_KEM=null
+|match_OTP_MP=3–1
+|match_OTP_ILV=3–2
+|match_OTP_KPS=null
+|match_OTP_PPT=null
+
+|name_KPS=[[KuPS]]
+|match_KPS_KEM=null
+|match_KPS_MP=null
+|match_KPS_ILV=null
+|match_KPS_OTP=0–0
+|match_KPS_PPT=2–0
+
+|name_PPT=[[PPT Pori|PPT]]
+|match_PPT_KEM=0–1
+|match_PPT_MP=null
+|match_PPT_ILV=null
+|match_PPT_OTP=1–1
+|match_PPT_KPS=null
+
+|update=complete|source=
+}}
+
+==Attendances==
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || HJK || 4,033
+|-
+| 2 || Ilves || 3,594
+|-
+| 3 || Kuusysi || 2,949
+|-
+| 4 || RoPS || 2,222
+|-
+| 5 || Reipas || 1,860
+|-
+| 6 || TPS || 1,842
+|-
+| 7 || KPS || 1,610
+|-
+| 8 || Oulu || 1,414
+|-
+| 9 || KuPS || 1,244
+|-
+| 10 || Haka || 1,152
+|-
+| 11 || MP || 966
+|-
+| 12 || Jazz || 960
+|}
+
+<small>Source:<ref>{{Cite web | title=Historical attendances | url=https://www.european-football-statistics.co.uk/attn/archive/fin/avefin88.htm | access-date=2026-08-01 | website=www.european-football-statistics.co.uk}}</ref></small>
+
+==See also==
+*[[1988 Ykkönen|Ykkönen]] ''(Tier 2)''
+
+== References ==
+{{Reflist}}
+* [https://www.rsssf.org/tablesf/finhist.html Finland - List of final tables (RSSSF)]
+
+{{Veikkausliiga seasons}}
+{{1987–88 in European Football (UEFA)}}
+{{1988–89 in European Football (UEFA)}}
+
+[[Category:Mestaruussarja seasons]]
+[[Category:1988 in European association football leagues|Fin]]
+[[Category:1988 in Finnish football|1]]

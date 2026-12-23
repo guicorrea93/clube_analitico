@@ -1,0 +1,461 @@
+{{ infobox football league season
+| image              = 
+| caption            = 
+| name               = [[Veikkausliiga|Futisliiga]]
+| season             = 1991
+| champions          = 
+| premiers           = 
+| promoted           = 
+| relegated          = 
+| continental_cup1   = 
+| continental_cup1_qualifiers = 
+| continental_cup2   = 
+| continental_cup2_qualifiers = 
+| matches            = 
+| goals              = 
+| average_goals      = 
+| top_goalscorer     = 
+| biggest_home_win   = 
+| biggest_away_win   = 
+| highest_scoring    = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| highest_attendance = 
+| lowest_attendance  = 
+| average_attendance = 
+| prev_season        = [[1990 Futisliiga|1990]]
+| next_season        = [[1992 Veikkausliiga|1992]]
+}}
+Statistics of [[Veikkausliiga|Futisliiga]] in the 1991 season.
+
+==Overview==
+It was contested by 12 teams, and [[FC Lahti|Kuusysi Lahti]] won the championship.
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+
+|team1=LAH|name_LAH=[[FC Lahti|Kuusysi Lahti]]
+|team2=MPM|name_MPM=[[MP Mikkeli]]
+|team3=HAK|name_HAK=[[FC Haka|Haka Valkeakoski]]
+|team4=JAR|name_JAR=[[Jaro Jakobstad]]
+|team5=HJK|name_HJK=[[HJK Helsinki]]
+|team6=ILV|name_ILV=[[Ilves|Ilves Tampere]]
+|team7=RPS|name_RPS=[[RoPS Rovaniemi]]
+|team8=PPT|name_PPT=[[PPT Pori]]
+|team9=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team10=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|team11=OTP|name_OTP=[[OTP Oulu]]
+|team12=REI|name_REI=[[Reipas Lahti]]
+|win_LAH=16|draw_LAH=11|loss_LAH=6|gf_LAH=57|ga_LAH=35|status_LAH=C
+|win_MPM=17|draw_MPM=7|loss_MPM=9|gf_MPM=60|ga_MPM=36
+|win_HAK=16|draw_HAK=6|loss_HAK=11|gf_HAK=59|ga_HAK=37
+|win_JAR=14|draw_JAR=11|loss_JAR=8|gf_JAR=46|ga_JAR=33
+|win_HJK=14|draw_HJK=9|loss_HJK=10|gf_HJK=61|ga_HJK=44
+|win_ILV=13|draw_ILV=12|loss_ILV=8|gf_ILV=51|ga_ILV=39
+|win_RPS=14|draw_RPS=8|loss_RPS=11|gf_RPS=63|ga_RPS=51
+|win_PPT=11|draw_PPT=10|loss_PPT=12|gf_PPT=52|ga_PPT=44
+|win_TPS=11|draw_TPS=10|loss_TPS=12|gf_TPS=47|ga_TPS=56
+|win_KPS=8|draw_KPS=13|loss_KPS=12|gf_KPS=54|ga_KPS=54
+|win_OTP=7|draw_OTP=11|loss_OTP=15|gf_OTP=33|ga_OTP=53|status_OTP=O
+|win_REI=2|draw_REI=2|loss_REI=29|gf_REI=17|ga_REI=118|status_REI=R
+
+|col_CL1=green1|text_CL1=Qualification to [[1992–93 UEFA Champions League#First round|Champions League first round]]
+|result1=CL1
+|col_UC1=blue1|text_UC1=Qualification to [[1992–93 UEFA Cup#First round|UEFA Cup first round]]
+|result2=UC1
+|col_CWCQ=yellow1|text_CWCQ=Qualification to [[1992–93 European Cup Winners' Cup#First round|Cup Winners' Cup first round]]
+|note_res_CWCQ=TPS Turku as winners of the [[1991 Finnish Cup]] qualified for the first round of the 1992–93 Cup Winners' Cup.
+|result9=CWCQ
+|col_RP=red2|text_RP=Qualification to [[#Promotion/relegation playoff|relegation play-offs]]
+|result11=RP
+|col_R=red1|text_R=Relegation to [[1992 Ykkönen – Finnish League Division 1|Ykkönen]]
+|result12=R
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+==Results==
+{{col-begin}}
+{{col-2}}
+
+===Matches 1–22===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=ILV|team4=JAR|team5=KPS
+|team6=KUU|team7=MP|team8=OTP|team9=PPT|team10=REI
+|team11=RPS|team12=TPS
+
+|name_KUU=[[FC Kuusysi|Kuusysi]]
+|match_KUU_MP=1–1
+|match_KUU_HAK=0–0
+|match_KUU_JAR=2–1
+|match_KUU_HJK=2–0
+|match_KUU_ILV=1–1
+|match_KUU_RPS=2–0
+|match_KUU_PPT=1–0
+|match_KUU_TPS=1–1
+|match_KUU_KPS=2–2
+|match_KUU_OTP=2–0
+|match_KUU_REI=0–2
+
+|name_MP=[[Mikkelin Palloilijat|MP]]
+|match_MP_KUU=2–4
+|match_MP_HAK=1–3
+|match_MP_JAR=1–0
+|match_MP_HJK=3–1
+|match_MP_ILV=0–1
+|match_MP_RPS=2–1
+|match_MP_PPT=0–1
+|match_MP_TPS=6–0
+|match_MP_KPS=0–0
+|match_MP_OTP=1–1
+|match_MP_REI=3–0
+
+|name_HAK=[[FC Haka]]
+|match_HAK_KUU=1–2
+|match_HAK_MP=0–0
+|match_HAK_JAR=3–1
+|match_HAK_HJK=0–2
+|match_HAK_ILV=3–1
+|match_HAK_RPS=3–1
+|match_HAK_PPT=0–1
+|match_HAK_TPS=4–0
+|match_HAK_KPS=0–0
+|match_HAK_OTP=0–2
+|match_HAK_REI=4–0
+
+|name_JAR=[[FF Jaro|Jaro]]
+|match_JAR_KUU=2–0
+|match_JAR_MP=3–1
+|match_JAR_HAK=3–1
+|match_JAR_HJK=1–0
+|match_JAR_ILV=1–0
+|match_JAR_RPS=2–1
+|match_JAR_PPT=2–2
+|match_JAR_TPS=0–0
+|match_JAR_KPS=0–3
+|match_JAR_OTP=0–0
+|match_JAR_REI=5–0
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_KUU=0–4
+|match_HJK_MP=0–3
+|match_HJK_HAK=2–0
+|match_HJK_JAR=2–2
+|match_HJK_ILV=2–2
+|match_HJK_RPS=3–0
+|match_HJK_PPT=3–2
+|match_HJK_TPS=1–1
+|match_HJK_KPS=1–1
+|match_HJK_OTP=3–0
+|match_HJK_REI=8–2
+
+|name_ILV=[[Ilves (football)|Ilves]]
+|match_ILV_KUU=1–1
+|match_ILV_MP=2–1
+|match_ILV_HAK=1–3
+|match_ILV_JAR=3–1
+|match_ILV_HJK=0–0
+|match_ILV_RPS=1–2
+|match_ILV_PPT=2–3
+|match_ILV_TPS=1–0
+|match_ILV_KPS=3–0
+|match_ILV_OTP=1–1
+|match_ILV_REI=5–0
+
+|name_RPS=[[RoPS]]
+|match_RPS_KUU=1–4
+|match_RPS_MP=5–1
+|match_RPS_HAK=1–0
+|match_RPS_JAR=3–0
+|match_RPS_HJK=2–1
+|match_RPS_ILV=0–0
+|match_RPS_PPT=2–2
+|match_RPS_TPS=4–3
+|match_RPS_KPS=3–2
+|match_RPS_OTP=1–0
+|match_RPS_REI=2–0
+
+|name_PPT=[[PPT Pori|PPT]]
+|match_PPT_KUU=1–1
+|match_PPT_MP=2–3
+|match_PPT_HAK=1–2
+|match_PPT_JAR=2–0
+|match_PPT_HJK=1–1
+|match_PPT_ILV=2–2
+|match_PPT_RPS=3–0
+|match_PPT_TPS=0–0
+|match_PPT_KPS=2–0
+|match_PPT_OTP=2–2
+|match_PPT_REI=5–0
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_KUU=2–2
+|match_TPS_MP=3–0
+|match_TPS_HAK=0–2
+|match_TPS_JAR=1–4
+|match_TPS_HJK=0–2
+|match_TPS_ILV=2–2
+|match_TPS_RPS=0–0
+|match_TPS_PPT=0–3
+|match_TPS_KPS=0–0
+|match_TPS_OTP=3–2
+|match_TPS_REI=4–0
+
+|name_KPS=[[KuPS]]
+|match_KPS_KUU=0–2
+|match_KPS_MP=1–1
+|match_KPS_HAK=5–2
+|match_KPS_JAR=0–2
+|match_KPS_HJK=2–2
+|match_KPS_ILV=2–2
+|match_KPS_RPS=4–0
+|match_KPS_PPT=2–1
+|match_KPS_TPS=5–2
+|match_KPS_OTP=3–0
+|match_KPS_REI=2–2
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_KUU=2–7
+|match_OTP_MP=0–0
+|match_OTP_HAK=0–0
+|match_OTP_JAR=0–0
+|match_OTP_HJK=1–3
+|match_OTP_ILV=0–2
+|match_OTP_RPS=0–0
+|match_OTP_PPT=1–0
+|match_OTP_TPS=0–1
+|match_OTP_KPS=2–0
+|match_OTP_REI=3–1
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_KUU=0–1
+|match_REI_MP=0–3
+|match_REI_HAK=0–5
+|match_REI_JAR=0–0
+|match_REI_HJK=1–6
+|match_REI_ILV=0–1
+|match_REI_RPS=0–3
+|match_REI_PPT=2–0
+|match_REI_TPS=1–2
+|match_REI_KPS=1–2
+|match_REI_OTP=0–1
+
+|update=complete|source=
+}}
+{{col-2}}
+===Matches 23–33===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=ILV|team4=JAR|team5=KPS
+|team6=KUU|team7=MP|team8=OTP|team9=PPT|team10=REI
+|team11=RPS|team12=TPS
+
+|name_KUU=[[FC Kuusysi|Kuusysi]]
+|match_KUU_MP=2–3
+|match_KUU_HAK=null
+|match_KUU_JAR=null
+|match_KUU_HJK=2–0
+|match_KUU_ILV=1–1
+|match_KUU_RPS=1–3
+|match_KUU_PPT=null
+|match_KUU_TPS=0–1
+|match_KUU_KPS=null
+|match_KUU_OTP=null
+|match_KUU_REI=1–0
+
+|name_MP=[[Mikkelin Palloilijat|MP]]
+|match_MP_KUU=null
+|match_MP_HAK=null
+|match_MP_JAR=null
+|match_MP_HJK=null
+|match_MP_ILV=null
+|match_MP_RPS=5–2
+|match_MP_PPT=1–0
+|match_MP_TPS=null
+|match_MP_KPS=3–0
+|match_MP_OTP=3–0
+|match_MP_REI=4–0
+
+|name_HAK=[[FC Haka]]
+|match_HAK_KUU=1–1
+|match_HAK_MP=1–1
+|match_HAK_JAR=null
+|match_HAK_HJK=null
+|match_HAK_ILV=1–2
+|match_HAK_RPS=4–1
+|match_HAK_PPT=2–1
+|match_HAK_TPS=5–0
+|match_HAK_KPS=null
+|match_HAK_OTP=null
+|match_HAK_REI=null
+
+|name_JAR=[[FF Jaro|Jaro]]
+|match_JAR_KUU=1–1
+|match_JAR_MP=1–0
+|match_JAR_HAK=2–0
+|match_JAR_HJK=null
+|match_JAR_ILV=null
+|match_JAR_RPS=null
+|match_JAR_PPT=1–1
+|match_JAR_TPS=1–1
+|match_JAR_KPS=null
+|match_JAR_OTP=1–0
+|match_JAR_REI=null
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_KUU=null
+|match_HJK_MP=0–4
+|match_HJK_HAK=3–0
+|match_HJK_JAR=3–1
+|match_HJK_ILV=null
+|match_HJK_RPS=null
+|match_HJK_PPT=3–0
+|match_HJK_TPS=null
+|match_HJK_KPS=null
+|match_HJK_OTP=0–0
+|match_HJK_REI=4–1
+
+|name_ILV=[[Ilves (football)|Ilves]]
+|match_ILV_KUU=null
+|match_ILV_MP=0–1
+|match_ILV_HAK=null
+|match_ILV_JAR=1–1
+|match_ILV_HJK=1–0
+|match_ILV_RPS=null
+|match_ILV_PPT=null
+|match_ILV_TPS=null
+|match_ILV_KPS=1–1
+|match_ILV_OTP=4–2
+|match_ILV_REI=5–0
+
+|name_RPS=[[RoPS]]
+|match_RPS_KUU=null
+|match_RPS_MP=null
+|match_RPS_HAK=null
+|match_RPS_JAR=0–1
+|match_RPS_HJK=2–2
+|match_RPS_ILV=4–0
+|match_RPS_PPT=null
+|match_RPS_TPS=null
+|match_RPS_KPS=3–0
+|match_RPS_OTP=2–2
+|match_RPS_REI=11–0
+
+|name_PPT=[[PPT Pori|PPT]]
+|match_PPT_KUU=2–1
+|match_PPT_MP=null
+|match_PPT_HAK=null
+|match_PPT_JAR=null
+|match_PPT_HJK=null
+|match_PPT_ILV=0–1
+|match_PPT_RPS=1–1
+|match_PPT_TPS=2–0
+|match_PPT_KPS=4–4
+|match_PPT_OTP=null
+|match_PPT_REI=null
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_KUU=null
+|match_TPS_MP=1–2
+|match_TPS_HAK=null
+|match_TPS_JAR=null
+|match_TPS_HJK=2–1
+|match_TPS_ILV=3–1
+|match_TPS_RPS=2–2
+|match_TPS_PPT=null
+|match_TPS_KPS=null
+|match_TPS_OTP=null
+|match_TPS_REI=3–0
+
+|name_KPS=[[KuPS]]
+|match_KPS_KUU=1–2
+|match_KPS_MP=null
+|match_KPS_HAK=0–1
+|match_KPS_JAR=1–1
+|match_KPS_HJK=1–2
+|match_KPS_ILV=null
+|match_KPS_RPS=null
+|match_KPS_PPT=null
+|match_KPS_TPS=1–4
+|match_KPS_OTP=null
+|match_KPS_REI=null
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_KUU=2–3
+|match_OTP_MP=null
+|match_OTP_HAK=2–3
+|match_OTP_JAR=null
+|match_OTP_HJK=null
+|match_OTP_ILV=null
+|match_OTP_RPS=null
+|match_OTP_PPT=2–1
+|match_OTP_TPS=1–5
+|match_OTP_KPS=1–1
+|match_OTP_REI=null
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_KUU=null
+|match_REI_MP=null
+|match_REI_HAK=0–5
+|match_REI_JAR=0–5
+|match_REI_HJK=null
+|match_REI_ILV=null
+|match_REI_RPS=null
+|match_REI_PPT=2–4
+|match_REI_TPS=null
+|match_REI_KPS=2–8
+|match_REI_OTP=0–3
+
+|update=complete|source=
+}}
+{{col-end}}
+
+==Attendances==
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || HJK || 3,493
+|-
+| 2 || Ilves || 3,144
+|-
+| 3 || TPS || 2,402
+|-
+| 4 || Jaro || 2,092
+|-
+| 5 || Kuusysi || 1,812
+|-
+| 6 || KuPS || 1,805
+|-
+| 7 || Jazz || 1,659
+|-
+| 8 || RoPS || 1,539
+|-
+| 9 || MP || 1,520
+|-
+| 10 || Haka || 1,336
+|-
+| 11 || Oulu || 981
+|-
+| 12 || Reipas || 918
+|}
+
+<small>Source:<ref>{{Cite web |title=Historical attendances |url=https://www.european-football-statistics.co.uk/attn/archive/fin/avefin91.htm |access-date=2026-08-10 |website=www.european-football-statistics.co.uk}}</ref></small>
+
+==See also==
+*[[1991 Ykkönen|Ykkönen]] ''(Tier 2)''
+
+== References ==
+{{Reflist}}
+*[https://www.rsssf.org/tablesf/finhist.html Finland - List of final tables (RSSSF)]
+
+{{Veikkausliiga seasons}}
+{{1990–91 in European Football (UEFA)}}
+{{1991–92 in European Football (UEFA)}}
+
+[[Category:Veikkausliiga seasons]]
+[[Category:1991 in European association football leagues|Fin]]
+[[Category:1991 in Finnish football|1]]

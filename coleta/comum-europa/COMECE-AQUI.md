@@ -246,14 +246,14 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 33 | Armênia | **pronta** `arm-1` (22/12) |
    | 34 | Letônia | **pronta** `lva-1` (22/12) |
    | 35 | Bósnia | **pronta** `bih-1` (22/12) |
-   | 36 | Kosovo |  |
-   | 37 | Finlândia |  |
-   | 38 | Cazaquistão |  |
+   | 36 | Kosovo | **pronta** `kvx-1` (23/12) |
+   | 37 | Finlândia | **pronta** `fin-1` (23/12) |
+   | 38 | Cazaquistão | **pronta** `kaz-1` (23/12) |
    | 39 | Liechtenstein | sem liga própria (clubes no campeonato suíço): pula a fase 1; entra na fase 2 se tiver copa |
-   | 40 | Moldávia |  |
-   | 41 | Ilhas Faroé |  |
-   | 42 | Albânia |  |
-   | 43 | Macedônia do Norte |  |
+   | 40 | Moldávia | **pronta** `mda-1` (23/12) |
+   | 41 | Ilhas Faroé | **pronta** `fro-1` (23/12) |
+   | 42 | Albânia | **pronta** `alb-1` (23/12) |
+   | 43 | Macedônia do Norte | **pronta** `mkd-1` (23/12) |
    | 44 | Belarus |  |
    | 45 | Lituânia |  |
    | 46 | Gibraltar |  |
@@ -487,8 +487,104 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    RSSSF vêm em UTF-8 ou windows-1250. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do
    da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: o Kosovo** (rank 36; a URSS, antes da Rússia, também falta). Pesquisar o escopo e mandar a proposta ao
-   Guilherme antes.
+   **Coleta em paralelo, 2º lote (23/12/2026):** mais 7 ligas, do mesmo jeito do 1º lote (um agente por liga; o agente
+   principal juntou os arquivos comuns e refez os testes de carga e as varreduras antes do commit).
+
+   **Kosovo (`kvx-1`), pronto em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são 33 edições, de
+   1991/92 a 2025/26, os títulos "as independent entity in football" da RSSSF: a liga paralela da FFK de 1991/92 a
+   1996/97 (só o campeão até 1995/96 e só a tabela em 1996/97) e a Superliga desde 1999/00. Até 2000/01, a base é
+   `montar_antigas` (o campeão ou a tabela da RSSSF, e a 14ª rodada de 1999/00). De 2001/02 a 2006/07, sem artigo na
+   Wikipédia, são as rodadas da RSSSF, lidas por `coleta/kvx-1/rsssf_kvx.py` (`liga_rsssf`, com os autores de 2003/04 a
+   2006/07). De 2007/08 a 2015/16, a matriz da Wikipédia, com `casar_rsssf` (duas passadas). Desde 2016/17, o ogol
+   ("liga-kosovo"), completado pela RSSSF em `rsssf_no_ogol` (os W.O. e o jogo que falta). O cadastro é o
+   `coleta/comum-europa/clubes_kvx.py`: Prishtina e Trepça têm as mesmas chaves do clubes_yug.py, e o FK Priština do
+   srb-1 fica de fora. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da bih-1. O
+   recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Finlândia (`fin-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 117 títulos de
+   1908 a 2026 (sem 1914 e 1943). A era de copa (1908 a 1929, 1940 e 1942) vem da Wikipédia em finlandês, com todas as
+   rodadas, e é conferida com as semifinais e as finais da RSSSF. O leitor é `coleta/fin-1/wiki_fi.py`: as tabelas das
+   rodadas, as chaves {{4RoundBracket-Byes}} e {{Turnauspuu16}}, as fichas {{Jalkapallo-ottelu}}, as tabelas
+   {{Sarjataulukko}} e as matrizes {{Fb r}}. No importador, a era de copa sai de `montar_copa`, e 1945 a 1947 (a liga
+   interna da SPL e a fase final contra o TUL) de `montar_fase_final`. A liga desde 1930 usa o ogol ("liga-finlandesa")
+   em 1991, 1992, 2000, 2001 e desde 2003. Nos outros anos, a matriz da Wikipédia, com as rodadas da RSSSF em 1998, 1999
+   e 2002 (`casar_rsssf`). O mata-mata do título de 1984, 1985 e 1990 está em `playoffs`, os desempates em `desempates`,
+   e as tabelas de 2019 vêm da RSSSF (`GRUPOS_RSSSF`). O leitor da RSSSF é `coleta/fin-1/rsssf_fin.py`: a finhist.html
+   (as tabelas de 1930 a 2019, os desempates, o mata-mata, as semifinais e as finais da era de copa) e as páginas de
+   temporada. Os links dos artigos em finlandês vão ao artigo em inglês pelo interlink
+   (`data/coleta/fin-1/wikifi/_interlinks.json`). O importador veio do da isl-1. As notas novas das tabelas foram para o
+   MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Cazaquistão (`kaz-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 35
+   edições de 1992 a 2026, os títulos "as independent championship" da RSSSF, um por ano civil. Entram todas as fases e
+   os jogos de ouro de 1997, 2000 e 2008, na fase "Desempate". 2020 foi interrompida, com o Kairat campeão reconhecido.
+   O ogol ("liga-cazaque") tem os jogos desde 2007. Antes disso, a base é a matriz da Wikipédia, com a rodada, a data e
+   o 3º placar das rodadas da RSSSF de 1997 a 2006 (`casar_rsssf`). De 1992 a 1994, a 3ª fonte são as matrizes da RSSSF
+   (`cruzadas_rsssf`/`casar_cruzada`, novo). Também são novos: as notas de W.O. da RSSSF lidas na linha de baixo
+   (`awd_rsssf`, como no rus-1); os autores dos gols das rodadas da RSSSF de 2000 a 2007 e de 2022 a 2026
+   (`autores_rsssf`); a regra "2 fontes contra 1" depois da trava do isr-1; e a divisão da tabela com "split6" em dois
+   grupos (2010 e 2011). As páginas da RSSSF vêm em UTF-16 ou cp1252, e as grafias mudam muito ("Qayrat", "Tobil",
+   "Qızıljar", "Şaxtyor": os `PADROES` de clubes_kaz.py). O importador veio do da arm-1. Pela exceção aprovada, o Zhiger
+   fica à parte do Ordabasy ("Zhiger (Shymkent)", com observação no clubes.csv). As notas novas das tabelas foram para o
+   MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Moldávia (`mda-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 35
+   temporadas de 1992 a 2025/26, os títulos "since independence" da RSSSF. Desde 2007/08, a base é o ogol
+   ("liga-moldava"), pelo id de cada edição (`OGOL_ID` em edicoes.py): os rótulos são o ano do fim até 2014/15 e há dois
+   "2017". Antes, a base é a matriz da Wikipédia, com a rodada, a data, os autores dos gols e o 3º placar das rodadas da
+   RSSSF (`rodadas_rsssf`, `autores_rs`, `casar_rsssf`). Desde 2022/23, a matriz das duas fases tem a data do ogol (Faza
+   1 e Faza 2, com o 2º quadro "match2_"). Em 2008/09, 2010/11 e 2014/15 o ogol para em março, e o resto vem da matriz,
+   com a data da RSSSF. Os jogos de ouro de 2015/16 e 2016/17 estão na fase "Desempate". Os resultados anulados ficam
+   fora do pacote (`FORA_ANULADOS`). As páginas da RSSSF misturam UTF-8, entidades e bytes ISO-8859-2 (`texto_rsssf`).
+   Os clubes da Transnístria estão com o país MDA e uma observação. O cadastro está em
+   `coleta/comum-europa/clubes_mda.py`. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio
+   do da arm-1. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Ilhas Faroé (`fro-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 84 títulos de
+   1942 a 2026; 1944 não foi disputado. A liga se chamou Meistaradeildin até 1975, 1. deild de 1976 a 2004 e teve os
+   nomes de patrocínio de 2005 a 2025; em 2026 voltou a se chamar Meistaradeildin. De 1942 a 1946 entra o torneio
+   inteiro, pela farhist.html da RSSSF (`torneio_fro`, com o leitor `rsssf_fro.torneio`). Os W.O. "w/o" e "o/w" têm o
+   vencedor da Wikipédia (`WO_TORNEIO`), e os grupos sem jogos entram pela tabela da RSSSF. De 1947 a 2004, a base é a
+   matriz da Wikipédia, com a rodada, a data, os W.O. ("awarded 0-0 win to ...": `resolver_vazios_rsssf`) e o 3º placar
+   das páginas de temporada da RSSSF (`casar_rsssf`; em 1993, 2011 e 2012 a RSSSF só tem a matriz: `rsssf_fro.matriz` e
+   `matriz_cruzada`). O ogol ("liga-ilhas-faroe") só tem os jogos desde 2005. Ele troca a página da competição por
+   outra, por isso o `baixar.py` confere o canonical. O leitor da RSSSF é `coleta/fro-1/rsssf_fro.py`. Ele lê as páginas
+   em cp1252, os formatos com hífen de 1991 e 1995, os jogos anulados ("[annulled]") e os autores com "N.N." e "(og)", e
+   corrige três erros de digitação (`CORRIGE_TEXTO`). Até 1975 ninguém caiu (`SEM_2A`); as fusões de 2004, 2007 e 2016 e
+   o fim da de 2018 estão em `NAO_REBAIXADOS`. Não houve notas novas das tabelas para o MANUAL do notas_wiki.py. O
+   importador veio do da isl-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Albânia (`alb-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 87 títulos
+   oficiais da RSSSF (albachamp.html), de 1930 a 2025/26, sem os torneios da ocupação italiana (1939, 1940 e 1942) e sem
+   a 1948/49 anulada (a de 1949 é a alba49a.html). O ogol ("liga-albanesa") tem os jogos desde 1997/98. A 1998/99 vem
+   sem a rodada, que sai da RSSSF. Antes de 1997/98, a base é a matriz da Wikipédia, com a rodada e a data das rodadas
+   da RSSSF de 1994/95 a 1996/97. De 1930 a 1949, a matriz da RSSSF entra como 3º placar e para o mando (`casar_rsssf`,
+   `mando_matriz_rsssf`). As páginas da RSSSF (cp1252) são lidas por `coleta/alb-1/rsssf_alb.py`: as tabelas, as
+   matrizes, as rodadas nos dois formatos (o de 1994/95 com o placar no fim) e as decisões depois da tabela. As finais
+   dos grupos, os desempates entre clubes da 1ª divisão e o Final Four estão em `desempates` e `ordem_decisoes`. Os
+   bônus de 1989/90 e 1995/96 estão em `bonus_jogo`, e o grupo dos 4 de 2025/26, com a metade dos pontos para baixo, em
+   `METADE` e `REGULAR_PELA_RODADA`. Os redirecionamentos dos links estão em
+   `data/coleta/alb-1/wikipedia/_redirecionamentos.json`. O cadastro fica em `coleta/comum-europa/clubes_alb.py`, com a
+   exceção da Dinamo Durrës e os nomes de época em `NOMES_EPOCA`. As notas novas das tabelas foram para o MANUAL do
+   notas_wiki.py. O importador veio do da isl-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Macedônia do Norte (`mkd-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 34
+   temporadas de 1992/93 a 2025/26: os 33 títulos da RSSSF mais 2019/20, interrompida e sem campeão, como na RSSSF. O
+   ogol ("liga-macedonia") tem no mesmo slug a liga da república iugoslava, e o baixador só pega as edições do escopo.
+   Ele só tem os jogos desde 2005/06 (`OGOL_DESDE`). Antes disso, e em 2014/15 e 2015/16 (`MATRIZ_COM_DATAS_OGOL`), a
+   base é a matriz da Wikipédia, com a rodada, a data, o 3º placar e os autores dos gols das rodadas da RSSSF
+   (`casar_rsssf`, `autores_rs`, copiado da isl-1). O trecho da liga nas páginas da RSSSF fica entre `RS_INICIO` e
+   `RS_FIM`, e as datas de rodada fora da sequência são descartadas (`RS_DATA_FORA`). Uma correção nova vem depois da
+   trava do isr-1: o jogo do ogol que diverge da RSSSF da mesma rodada e da matriz, quando as duas concordam, fica como
+   elas (o mando trocado de 2018/19). Os jogos anulados de 1997/98 e 2009/10 (placar em itálico na matriz) ficam fora
+   (`ANULADOS_FORA`), e o Pobeda de 2009/10 entra no fim sem números (`SEM_NUMEROS_FIM`). A barragem 14º x 15º de
+   1993/94 vem da ficha (`montar_barragem`). Os artilheiros vêm dos artigos e são conferidos com fyromtops.html
+   (`conferir_artilheiros`). Cadastro em `coleta/comum-europa/clubes_mkd.py`, com as chaves do yug para Vardar,
+   Pelister, Rabotnički e Teteks. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da
+   bih-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: Belarus** (rank 44; depois a Lituânia, 45; o Liechtenstein, 39, não tem liga própria; a URSS, antes da
+   Rússia, também falta). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

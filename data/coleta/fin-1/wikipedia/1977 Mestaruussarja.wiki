@@ -1,0 +1,288 @@
+{{ infobox football league season
+| image              = 
+| caption            = 
+| name               = [[Mestaruussarja]]
+| season             = 1977
+| champions          = 
+| premiers           = 
+| promoted           = 
+| relegated          = 
+| continental_cup1   = 
+| continental_cup1_qualifiers = 
+| continental_cup2   = 
+| continental_cup2_qualifiers = 
+| matches            = 
+| goals              = 
+| average_goals      = 
+| top_goalscorer     = 
+| biggest_home_win   = 
+| biggest_away_win   = 
+| highest_scoring    = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| highest_attendance = 
+| lowest_attendance  = 
+| average_attendance = 
+| prev_season        = [[1976 Mestaruussarja|1976]]
+| next_season        = [[1978 Mestaruussarja|1978]]
+}}
+This page provides statistics of the [[Mestaruussarja]], the premier division of [[Finnish football]], for the 1977 season.
+
+==Overview==
+It was contested by 12 teams, and [[FC Haka|Haka Valkeakoski]] won the championship.
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|sortable_table=y
+|winpoints=2
+
+|team1=HAK|name_HAK=[[FC Haka|Haka Valkeakoski]]
+|team2=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|team3=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team4=OUL|name_OUL=[[Oulun Palloseura|OPS Oulu]]
+|team5=REI|name_REI=[[Reipas Lahti]]
+|team6=KPV|name_KPV=[[Kokkolan Palloveikot|KPV Kokkola]]
+|team7=HJK|name_HJK=[[HJK Helsinki]]
+|team8=KIF|name_KIF=[[Kiffen|Kiffen Helsinki]]
+|team9=MPK|name_MPK=[[Mikkelin Pallo-Kissat|MiPK Mikkeli]]
+|team10=OTP|name_OTP=[[OTP Oulu]]
+|team11=MPM|name_MPM=[[MP Mikkeli]]
+|team12=VPS|name_VPS=[[Vaasan Palloseura|VPS Vaasa]]
+|win_HAK=15|draw_HAK=3|loss_HAK=4|gf_HAK=43|ga_HAK=15|status_HAK=C
+|win_KPS=12|draw_KPS=2|loss_KPS=8|gf_KPS=40|ga_KPS=35
+|win_TPS=10|draw_TPS=5|loss_TPS=7|gf_TPS=43|ga_TPS=25
+|win_OUL=9|draw_OUL=6|loss_OUL=7|gf_OUL=27|ga_OUL=24
+|win_REI=8|draw_REI=7|loss_REI=7|gf_REI=27|ga_REI=22
+|win_KPV=10|draw_KPV=3|loss_KPV=9|gf_KPV=32|ga_KPV=28
+|win_HJK=9|draw_HJK=5|loss_HJK=8|gf_HJK=27|ga_HJK=25
+|win_KIF=8|draw_KIF=6|loss_KIF=8|gf_KIF=37|ga_KIF=29
+|win_MPK=8|draw_MPK=5|loss_MPK=9|gf_MPK=24|ga_MPK=24
+|win_OTP=9|draw_OTP=3|loss_OTP=10|gf_OTP=24|ga_OTP=34
+|win_MPM=6|draw_MPM=3|loss_MPM=13|gf_MPM=22|ga_MPM=40|status_MPM=R
+|win_VPS=2|draw_VPS=4|loss_VPS=16|gf_VPS=18|ga_VPS=63|status_VPS=R
+
+|col_C=#D0F0C0|text_C=
+|result1=C
+|col_U=#BBEBFF|text_U=
+|result2=U
+|col_R=#FFCCCC|text_R=
+|result11=R|result12=R
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=KIF|team4=KPV|team5=KPS
+|team6=MPK|team7=MP|team8=OPS|team9=OTP|team10=REI
+|team11=TPS|team12=VPS
+
+|name_HAK=[[FC Haka]]
+|match_HAK_KPS=3–0
+|match_HAK_TPS=0–0
+|match_HAK_OPS=5–1
+|match_HAK_REI=3–1
+|match_HAK_KPV=4–0
+|match_HAK_HJK=2–1
+|match_HAK_KIF=2–1
+|match_HAK_MPK=2–0
+|match_HAK_OTP=0–1
+|match_HAK_MP=5–3
+|match_HAK_VPS=3–0
+
+|name_KPS=[[KuPS]]
+|match_KPS_HAK=1–2
+|match_KPS_TPS=1–7
+|match_KPS_OPS=1–2
+|match_KPS_REI=2–0
+|match_KPS_KPV=5–1
+|match_KPS_HJK=0–2
+|match_KPS_KIF=3–2
+|match_KPS_MPK=2–3
+|match_KPS_OTP=2–0
+|match_KPS_MP=2–0
+|match_KPS_VPS=6–0
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_HAK=0–0
+|match_TPS_KPS=1–1
+|match_TPS_OPS=1–2
+|match_TPS_REI=2–1
+|match_TPS_KPV=2–0
+|match_TPS_HJK=2–1
+|match_TPS_KIF=5–2
+|match_TPS_MPK=2–0
+|match_TPS_OTP=5–0
+|match_TPS_MP=4–1
+|match_TPS_VPS=5–1
+
+|name_OPS=[[Oulun Palloseura|OPS]]
+|match_OPS_HAK=2–3
+|match_OPS_KPS=5–0
+|match_OPS_TPS=1–0
+|match_OPS_REI=2–0
+|match_OPS_KPV=1–3
+|match_OPS_HJK=1–1
+|match_OPS_KIF=1–0
+|match_OPS_MPK=0–0
+|match_OPS_OTP=2–1
+|match_OPS_MP=1–3
+|match_OPS_VPS=2–0
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_HAK=0–3
+|match_REI_KPS=1–1
+|match_REI_TPS=1–0
+|match_REI_OPS=1–0
+|match_REI_KPV=1–0
+|match_REI_HJK=0–0
+|match_REI_KIF=1–1
+|match_REI_MPK=0–0
+|match_REI_OTP=1–2
+|match_REI_MP=5–1
+|match_REI_VPS=4–0
+
+|name_KPV=[[Kokkolan Palloveikot|KPV]]
+|match_KPV_HAK=1–0
+|match_KPV_KPS=1–2
+|match_KPV_TPS=1–1
+|match_KPV_OPS=1–0
+|match_KPV_REI=1–0
+|match_KPV_HJK=2–3
+|match_KPV_KIF=3–4
+|match_KPV_MPK=2–0
+|match_KPV_OTP=0–1
+|match_KPV_MP=2–0
+|match_KPV_VPS=2–0
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_HAK=1–0
+|match_HJK_KPS=0–1
+|match_HJK_TPS=0–0
+|match_HJK_OPS=2–1
+|match_HJK_REI=0–3
+|match_HJK_KPV=0–5
+|match_HJK_KIF=0–3
+|match_HJK_MPK=2–0
+|match_HJK_OTP=1–0
+|match_HJK_MP=1–1
+|match_HJK_VPS=4–0
+
+|name_KIF=[[Kiffen]]
+|match_KIF_HAK=0–0
+|match_KIF_KPS=1–2
+|match_KIF_TPS=3–1
+|match_KIF_OPS=1–1
+|match_KIF_REI=1–1
+|match_KIF_KPV=1–2
+|match_KIF_HJK=1–0
+|match_KIF_MPK=6–1
+|match_KIF_OTP=2–0
+|match_KIF_MP=3–1
+|match_KIF_VPS=3–1
+
+|name_MPK=[[Mikkelin Pallo-Kissat|MiPK]]
+|match_MPK_HAK=0–1
+|match_MPK_KPS=2–1
+|match_MPK_TPS=4–0
+|match_MPK_OPS=0–0
+|match_MPK_REI=1–1
+|match_MPK_KPV=0–0
+|match_MPK_HJK=0–1
+|match_MPK_KIF=1–0
+|match_MPK_OTP=0–1
+|match_MPK_MP=1–0
+|match_MPK_VPS=7–0
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_HAK=2–1
+|match_OTP_KPS=0–1
+|match_OTP_TPS=0–3
+|match_OTP_OPS=0–0
+|match_OTP_REI=1–2
+|match_OTP_KPV=0–3
+|match_OTP_HJK=1–1
+|match_OTP_KIF=1–1
+|match_OTP_MPK=3–2
+|match_OTP_MP=1–0
+|match_OTP_VPS=4–2
+
+|name_MP=[[Mikkelin Palloilijat|MP]]
+|match_MP_HAK=0–3
+|match_MP_KPS=1–3
+|match_MP_TPS=1–0
+|match_MP_OPS=0–1
+|match_MP_REI=0–2
+|match_MP_KPV=2–1
+|match_MP_HJK=1–0
+|match_MP_KIF=0–0
+|match_MP_MPK=0–1
+|match_MP_OTP=4–2
+|match_MP_VPS=1–0
+
+|name_VPS=[[Vaasan Palloseura|VPS]]
+|match_VPS_HAK=0–1
+|match_VPS_KPS=1–3
+|match_VPS_TPS=4–2
+|match_VPS_OPS=1–1
+|match_VPS_REI=1–1
+|match_VPS_KPV=1–1
+|match_VPS_HJK=1–6
+|match_VPS_KIF=2–1
+|match_VPS_MPK=0–1
+|match_VPS_OTP=1–3
+|match_VPS_MP=2–2
+
+|update=complete|source=
+}}
+
+==Attendances==
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || KuPS || 2,935
+|-
+| 2 || KIF || 2,806
+|-
+| 3 || HJK || 2,438
+|-
+| 4 || Reipas || 2,270
+|-
+| 5 || Haka || 2,189
+|-
+| 6 || MiKi || 1,854
+|-
+| 7 || KPV || 1,712
+|-
+| 8 || MP || 1,641
+|-
+| 9 || OPS || 1,566
+|-
+| 10 || TPS || 1,412
+|-
+| 11 || OTP || 1,368
+|-
+| 12 || VPS || 892
+|}<small>Source:<ref>{{Cite web|url=https://www.european-football-statistics.co.uk/attn/archive/fin/avefin77.htm|title=Historical attendances|website=European-football-statistics.co.uk|access-date=August 9, 2026}}</ref></small>
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesf/finhist.html Finland - List of final tables (RSSSF)]
+
+{{Veikkausliiga seasons}}
+{{1976–77 in European Football (UEFA)}}
+{{1977–78 in European Football (UEFA)}}
+
+[[Category:Mestaruussarja seasons]]
+[[Category:1977 in European association football leagues|Fin]]
+[[Category:1977 in Finnish football|1]]
+
+
+{{Finland-sport-stub}}
+{{Season-footyclub-stub}}

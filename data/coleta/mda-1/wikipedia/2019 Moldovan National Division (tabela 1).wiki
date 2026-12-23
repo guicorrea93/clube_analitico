@@ -1,0 +1,54 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.fmf.md/en/competition/national-division#competition-section-seasons FMF], [http://www.uefa.com/memberassociations/association=mda/domesticleague/standings/index.html UEFA], [https://www.soccerway.com/moldova/super-liga-2019/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=SHE |team2=SFÎ |team3=PET |team4=DIN |team5=MIL |team6=SPE |team7=ZIM |team8=COD
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL1Q |result8=RPO
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_COD=0  |draw_COD=5 |loss_COD=23 |gf_COD=8  |ga_COD=55 <!-- Codru -->
+|win_DIN=12 |draw_DIN=5 |loss_DIN=11 |gf_DIN=38 |ga_DIN=37 <!-- Dinamo-Auto -->
+|win_MIL=10 |draw_MIL=9 |loss_MIL=9  |gf_MIL=30 |ga_MIL=28 <!-- Milsami -->
+|win_PET=14 |draw_PET=8 |loss_PET=6  |gf_PET=34 |ga_PET=21 <!-- Petrocub -->
+|win_SFÎ=16 |draw_SFÎ=5 |loss_SFÎ=7  |gf_SFÎ=40 |ga_SFÎ=28 <!-- Sfîntul Gheorghe -->
+|win_SHE=22 |draw_SHE=4 |loss_SHE=2  |gf_SHE=60 |ga_SHE=9  <!-- Sheriff -->
+|win_SPE=8  |draw_SPE=11|loss_SPE=9  |gf_SPE=29 |ga_SPE=34 <!-- Speranța -->
+|win_ZIM=3  |draw_ZIM=7 |loss_ZIM=18 |gf_ZIM=16 |ga_ZIM=43 <!-- Zimbru -->
+
+<!--Status-->
+|status_SHE=C
+|status_COD=O
+
+<!--Team definitions (wikilinks in table)-->
+|name_COD=[[FC Codru Lozova|Codru Lozova]]
+|name_DIN=[[FC Dinamo-Auto Tiraspol|Dinamo-Auto]]
+|name_MIL=[[FC Milsami Orhei|Milsami Orhei]]
+|name_PET=[[FC Petrocub Hîncești|Petrocub-Hîncești]]
+|name_SFÎ=[[FC Sfântul Gheorghe Suruceni|Sfîntul Gheorghe]]
+|name_SHE=[[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|name_SPE=[[Speranța Nisporeni]]
+|name_ZIM=[[FC Zimbru Chișinău|Zimbru Chișinău]]
+
+|note_res_EL1Q=Since the winners of [[2019–20 Moldovan Cup]], [[FC Petrocub Hîncești|Petrocub-Hîncești]], qualified for European competition based on their league position, the spot awarded to the Cup winner ([[2020–21 UEFA Europa League#First qualifying round|Europa League first qualifying round]]) was passed to the next best-placed team (the fourth-placed team).
+
+<!--Head-to-head-->
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Play-off (only if deciding champion when two teams tied); 3) Head-to-head points; 4) Head-to-head goal difference; 5) Head-to-head away goals scored; 6) Head-to-head goals scored; 7) Matches won; 8) Goal difference; 9) Goals scored; 10) Less red cards; 11) Less yellow cards.<ref name="MoldovaRules">{{cite web|url=https://www.fmf.md/sites/default/files/2019-03/documents/REGULAMENTUL%20CAMPIONATULUI%20R.%20MOLDOVA%20LA%20FOTBAL%2C%20EDIŢIA%202019.pdf|title=Regulamentul campionatului R. Moldova la fotbal ediția 2019|trans-title=Rules Football Championship Edition 2019 Moldova|work=fmf.md|publisher=[[Moldovan Football Federation]]|language=ro}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for the [[2020–21 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2020–21 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO=red2    |text_RPO=Qualification to [[2019 Moldovan National Division#Relegation play-off|Relegation play-off]]
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Moldova football standings templates]]
+</noinclude>

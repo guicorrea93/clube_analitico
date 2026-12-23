@@ -1,0 +1,60 @@
+{{Short description|Faroese football league season}}
+Statistics of [[Faroe Islands Premier League|Meistaradeildin]] in the 1962 season.
+
+==Overview==
+It was contested by 4 teams, and [[B36 Tórshavn]] won the championship.
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=B36|name_B36=[[B36 Tórshavn]]
+|team2=KÍ|name_KÍ=[[KÍ Klaksvík]]
+|team3=HB|name_HB=[[Havnar Bóltfelag]]
+|team4=TB|name_TB=[[TB Tvøroyri]]
+|win_B36=5|draw_B36=0|loss_B36=1|gf_B36=8|ga_B36=3
+|win_KÍ=4|draw_KÍ=0|loss_KÍ=2|gf_KÍ=10|ga_KÍ=5
+|win_HB=2|draw_HB=0|loss_HB=4|gf_HB=6|ga_HB=13
+|win_TB=1|draw_TB=0|loss_TB=5|gf_TB=7|ga_TB=10
+|update=complete|source=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=B36|team2=HB|team3=KÍ|team4=TB
+
+|name_B36=[[B36 Tórshavn]]
+|match_B36_HB=0–0
+|match_B36_KÍ=3–0
+|match_B36_TB=1–0
+
+|name_HB=[[Havnar Bóltfelag|HB]]
+|match_HB_B36=0–2
+|match_HB_KÍ=2–0
+|match_HB_TB=3–2
+
+|name_KÍ=[[KÍ Klaksvík|KÍ]]
+|match_KÍ_B36=3–0
+|match_KÍ_HB=4–0
+|match_KÍ_TB=1–0
+
+|name_TB=[[TB Tvøroyri|TB]]
+|match_TB_B36=0–2
+|match_TB_HB=5–1
+|match_TB_KÍ=0–2
+|match_B36_HB_note=1
+
+|update=complete|source=[https://www.rsssf.org/tablesf/farchamp.html rsssf.com]
+}}
+
+==References==
+*[https://www.rsssf.org/tablesf/farchamp.html RSSSF]
+
+{{Faroe Islands Premier League Football seasons}}
+{{1961–62 in European football (UEFA)}}
+{{1962–63 in European football (UEFA)}}
+
+[[Category:Meistaradeildin seasons]]
+[[Category:1962 in European association football leagues|Faroe]]

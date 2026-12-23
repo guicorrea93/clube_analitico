@@ -1,0 +1,16 @@
+{
+ "slug": "kaz-1",
+ "nome": "Campeonato Cazaque",
+ "nome_curto": "Cazaque",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "KAZ",
+ "pais_nome": "Cazaquistão",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Cazaque",
+ "menu_painel": "Cazaquistão · 1ª divisão",
+ "do_painel": "do Campeonato Cazaque",
+ "o_painel": "o Campeonato Cazaque",
+ "observacao": "A liga do Cazaquistão independente, desde 1992 (a Super Liga de 2002 a 2007 e a Premier Liga desde 2008), sempre no ano civil. 1992 e 1993 em dois grupos e depois os grupos do título e do rebaixamento; 2002, 2010, 2011 e 2013 a 2016 com uma 1ª fase e os grupos finais."
+}

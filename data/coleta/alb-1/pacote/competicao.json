@@ -1,0 +1,16 @@
+{
+ "slug": "alb-1",
+ "nome": "Campeonato Albanês",
+ "nome_curto": "Albanês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "ALB",
+ "pais_nome": "Albânia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Albanês",
+ "menu_painel": "Albânia · 1ª divisão",
+ "do_painel": "do Campeonato Albanês",
+ "o_painel": "o Campeonato Albanês",
+ "observacao": "A 1ª divisão da Albânia desde 1930: o Kampionati Kombëtar (a Kategoria Superiore desde 2003/04). Os 87 títulos oficiais da RSSSF, sem os torneios da ocupação italiana (1939, 1940 e 1942) e sem a 1948/49 anulada; de 1930 a 1993/94 os jogos só têm o placar."
+}

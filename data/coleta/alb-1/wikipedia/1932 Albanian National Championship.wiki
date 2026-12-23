@@ -1,0 +1,139 @@
+{{Infobox football league season
+| name             = [[Kategoria Superiore|Albanian National Championship]]
+| season           = 1931
+| champions        = [[KF Tirana]]
+| top_goalscorer   = 
+| biggest_home_win = 
+| biggest_away_win = 
+| highest_scoring  = 
+| matches          = 
+| goals            = 
+| prev_season = [[1931 Albanian National Championship|1931]]
+| next_season = [[1933 Albanian National Championship|1933]]
+}}
+The '''1932 Albanian National Championship''' was the third season of the [[Kategoria Superiore|Albanian National Championship]], the top professional league for [[association football]] clubs.
+
+==Overview==
+It was contested by 5 teams, and [[KF Tirana]] won the championship.
+
+==League standings==
+{{Location map+|Albania|float=right|width=350|caption=Location of teams in the '''1932 Albanian National Championship'''|places=
+{{Location map~|Albania|lat=42.066667 |long=19.5 |label=[[KS Vllaznia Shkodër|Bashkimi Shkodran]]}}
+{{Location map~|Albania|lat=40.625833 |long=20.782778|label=[[KS Skënderbeu Korçë|Skënderbeu]]|position=left}}
+{{Location map~|Albania|lat=41.316667 |long=19.45 |label=[[KS Teuta Durrës|Teuta]]|position=left}}
+{{Location map~|Albania|lat=41.326 |long=19.816 |label=[[KF Tirana]]|position=right}}
+{{Location map~|Albania|lat=41.1 |long=20.066667 |label=[[KS Elbasani]]}}
+}}
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|update=complete
+|source=[http://www.rsssf.org/tablesa/alba32.html RSSSF.org]
+
+<!--Update team positions here-->
+|team1=TIR |team2=BAS |team3=TEU |team4=SKË |team5=ELB
+
+<!--Update team qualifications here (defined below)-->
+|result1=C
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|win_BAS=4|draw_BAS=3|loss_BAS=1|gf_BAS=15|ga_BAS=6 <!-- Bashkimi Shkodran -->
+|win_ELB=0|draw_ELB=0|loss_ELB=8|gf_ELB=4 |ga_ELB=51<!-- Elbasani -->
+|win_SKË=2|draw_SKË=1|loss_SKË=5|gf_SKË=14|ga_SKË=13<!-- Skënderbeu -->
+|win_TEU=5|draw_TEU=1|loss_TEU=2|gf_TEU=25|ga_TEU=11<!-- Teuta -->
+|win_TIR=5|draw_TIR=3|loss_TIR=0|gf_TIR=29|ga_TIR=6 <!-- Tirana -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_BAS=[[KF Vllaznia Shkodër|Bashkimi Shkodran]]
+|name_ELB=[[KF Elbasani|Elbasani]]
+|name_SKË=[[KF Skënderbeu Korçë|Skënderbeu]]
+|name_TEU=[[KF Teuta Durrës|Teuta]]
+|name_TIR=[[KF Tirana|Tirana]]
+
+<!--Team status-->
+|status_TIR=C
+
+<!--Table settings and rules-->
+|use_goal_ratio=y
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+
+<!-- Points -->
+|winpoints=2
+
+<!--Qualification and relegation column definitions-->
+|col_C=green1|text_C=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BAS|team2=ELB|team3=SKË|team4=TEU|team5=TIR
+
+|name_BAS=[[KF Vllaznia Shkodër|Bashkimi Shkodran]]
+|match_BAS_ELB=6–0
+|match_BAS_SKË=2–1
+|match_BAS_TIR=0–0
+|match_BAS_TEU=2–1
+
+|name_ELB=[[KF Elbasani|Elbasani]]
+|match_ELB_BAS=1–3
+|match_ELB_SKË=1–5
+|match_ELB_TIR=2–9
+|match_ELB_TEU=0–1
+
+|name_SKË=[[KF Skënderbeu Korçë|Skënderbeu]]
+|match_SKË_BAS=0–0
+|match_SKË_ELB=5–0
+|match_SKË_TIR=1–4
+|match_SKË_TEU=0–1
+
+|name_TIR=[[KF Tirana|Tirana]]
+|match_TIR_BAS=1–1
+|match_TIR_ELB=6–0
+|match_TIR_SKË=2–1
+|match_TIR_TEU=6–0
+
+|name_TEU=[[KF Teuta Durrës|Teuta]]
+|match_TEU_BAS=2–1
+|match_TEU_ELB=16–0
+|match_TEU_SKË=3–1
+|match_TEU_TIR=1–1
+
+|update=complete
+|source=[http://www.rsssf.org/tablesa/alba32.html RSSSF.org]
+}}
+
+==Winning Squad of KF Tirana==
+{{Fs start}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Abdullah Shehri]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Bexhet Jolldashi]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Muhamet Agolli]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Vasil Kajani]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Rifat Jolldashij]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Hyse Kusi]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Adem Karapici]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Hasan Maluci]]}}
+{{Fs mid}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Halim Begeja]]}}
+{{Fs player|no=|pos=FW|nat=Albania|name=[[Selman Stermasi]]|other=[[captain (association football)|captain]]}}
+{{Fs player|no=|pos=FW|nat=Albania|name=[[Emil Hajnali]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Isuf Dashi]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Haki Korça]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Hajri Jegeni]]}}
+{{Fs player|no=|pos=|nat=Albania|name=[[Gjon Sabati]]}}
+{{Fs end}}
+:Trainer: [[Selman Stermasi]]
+
+==References==
+*[http://www.giovanniarmillotta.it/albania/calcio/alba32.html Albania - List of final tables (RSSSF)] {{Webarchive|url=https://web.archive.org/web/20111009085420/http://www.giovanniarmillotta.it/albania/calcio/alba32.html |date=2011-10-09 }}
+*[https://web.archive.org/web/20100103033334/http://albania-sport.com/mat.php?idm=9640 Albania Sport, Albanian Superliga] <small>dead link</small>
+
+{{Kategoria Superiore seasons |state=autocollapse}}
+{{1931–32 in European Football (UEFA)}}
+{{1932–33 in European Football (UEFA)}}
+
+[[Category:Kategoria Superiore seasons]]
+[[Category:1932 in Albanian football|1]]
+[[Category:1931–32 in European association football leagues|Albania]]
+[[Category:1932–33 in European men's top-tier association football leagues|Albania]]
+[[sq:Kategoria e Parë 1931]]
+
+{{Albania-footy-competition-stub}}

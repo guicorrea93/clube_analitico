@@ -1,0 +1,283 @@
+{{ infobox football league season
+| image              = 
+| caption            = 
+| name               = [[Mestaruussarja]]
+| season             = 1973
+| champions          = 
+| premiers           = 
+| promoted           = 
+| relegated          = 
+| continental_cup1   = 
+| continental_cup1_qualifiers = 
+| continental_cup2   = 
+| continental_cup2_qualifiers = 
+| matches            = 
+| goals              = 
+| average_goals      = 
+| top_goalscorer     = 
+| biggest_home_win   = 
+| biggest_away_win   = 
+| highest_scoring    = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| highest_attendance = 
+| lowest_attendance  = 
+| average_attendance = 
+| prev_season        = [[1972 Mestaruussarja|1972]]
+| next_season        = [[1974 Mestaruussarja|1974]]
+}}
+The 1973 [[Mestaruussarja]], the premier division of [[Football in Finland|Finnish football]], was contested by 12 teams, and [[HJK Helsinki]] won the championship.
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|sortable_table=y
+|winpoints=2
+
+|team1=HJK|name_HJK=[[HJK Helsinki]]
+|team2=KPV|name_KPV=[[Kokkolan Palloveikot|KPV Kokkola]]
+|team3=REI|name_REI=[[Reipas Lahti]]
+|team4=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|team5=OTP|name_OTP=[[OTP Oulu]]
+|team6=KPT|name_KPT=[[KPT Kuopio]]
+|team7=MPM|name_MPM=[[MP Mikkeli]]
+|team8=LAH|name_LAH=[[FC Lahti|Kuusysi Lahti]]
+|team9=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team10=IKT|name_IKT=[[IKissat Tampere]]
+|team11=PON|name_PON=[[Ponnistus Helsinki]]
+|team12=TPT|name_TPT=[[TaPa]]
+|win_HJK=14|draw_HJK=5|loss_HJK=3|gf_HJK=36|ga_HJK=21|status_HJK=C
+|win_KPV=12|draw_KPV=7|loss_KPV=3|gf_KPV=42|ga_KPV=17
+|win_REI=13|draw_REI=4|loss_REI=5|gf_REI=39|ga_REI=15
+|win_KPS=10|draw_KPS=6|loss_KPS=6|gf_KPS=34|ga_KPS=22
+|win_OTP=9|draw_OTP=8|loss_OTP=5|gf_OTP=29|ga_OTP=30
+|win_KPT=9|draw_KPT=7|loss_KPT=6|gf_KPT=36|ga_KPT=24
+|win_MPM=6|draw_MPM=7|loss_MPM=9|gf_MPM=23|ga_MPM=24
+|win_LAH=7|draw_LAH=4|loss_LAH=11|gf_LAH=31|ga_LAH=38
+|win_TPS=5|draw_TPS=7|loss_TPS=10|gf_TPS=23|ga_TPS=32
+|win_IKT=5|draw_IKT=7|loss_IKT=10|gf_IKT=25|ga_IKT=46
+|win_PON=3|draw_PON=7|loss_PON=12|gf_PON=30|ga_PON=44|status_PON=R
+|win_TPT=2|draw_TPT=5|loss_TPT=15|gf_TPT=20|ga_TPT=55|status_TPT=R
+
+|col_C=#D0F0C0|text_C=
+|result1=C
+|col_U=#BBEBFF|text_U=
+|result2=U
+|col_CC=#CCCCFF|text_CC=
+|result3=CC
+|col_R=#FFCCCC|text_R=
+|result11=R|result12=R
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HJK|team2=IKT|team3=KPT|team4=KPV|team5=KPS
+|team6=LAH|team7=MP|team8=OTP|team9=PON|team10=REI
+|team11=TPT|team12=TPS
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_KPV=0–0
+|match_HJK_REI=2–1
+|match_HJK_KPS=1–0
+|match_HJK_OTP=2–2
+|match_HJK_KPT=2–2
+|match_HJK_MP=2–0
+|match_HJK_LAH=3–2
+|match_HJK_TPS=1–0
+|match_HJK_IKT=3–1
+|match_HJK_PON=2–0
+|match_HJK_TPT=2–0
+
+|name_KPV=[[Kokkolan Palloveikot|KPV]]
+|match_KPV_HJK=1–1
+|match_KPV_REI=3–2
+|match_KPV_KPS=2–1
+|match_KPV_OTP=5–1
+|match_KPV_KPT=2–0
+|match_KPV_MP=2–0
+|match_KPV_LAH=1–0
+|match_KPV_TPS=0–0
+|match_KPV_IKT=3–0
+|match_KPV_PON=2–0
+|match_KPV_TPT=3–1
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_HJK=0–1
+|match_REI_KPV=1–0
+|match_REI_KPS=1–1
+|match_REI_OTP=4–0
+|match_REI_KPT=1–0
+|match_REI_MP=3–0
+|match_REI_LAH=0–1
+|match_REI_TPS=2–0
+|match_REI_IKT=2–0
+|match_REI_PON=1–0
+|match_REI_TPT=6–0
+
+|name_KPS=[[KuPS]]
+|match_KPS_HJK=0–1
+|match_KPS_KPV=1–1
+|match_KPS_REI=1–0
+|match_KPS_OTP=0–0
+|match_KPS_KPT=1–0
+|match_KPS_MP=2–3
+|match_KPS_LAH=1–3
+|match_KPS_TPS=2–0
+|match_KPS_IKT=7–2
+|match_KPS_PON=3–1
+|match_KPS_TPT=1–0
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_HJK=1–0
+|match_OTP_KPV=1–0
+|match_OTP_REI=0–0
+|match_OTP_KPS=0–0
+|match_OTP_KPT=3–2
+|match_OTP_MP=0–0
+|match_OTP_LAH=3–1
+|match_OTP_TPS=0–3
+|match_OTP_IKT=5–1
+|match_OTP_PON=2–1
+|match_OTP_TPT=3–0
+
+|name_KPT=[[KPT Kuopio|KPT]]
+|match_KPT_HJK=3–0
+|match_KPT_KPV=0–0
+|match_KPT_REI=0–2
+|match_KPT_KPS=2–2
+|match_KPT_OTP=5–0
+|match_KPT_MP=0–0
+|match_KPT_LAH=3–0
+|match_KPT_TPS=1–0
+|match_KPT_IKT=0–2
+|match_KPT_PON=0–0
+|match_KPT_TPT=1–1
+
+|name_MP=[[Mikkelin Palloilijat|MP]]
+|match_MP_HJK=1–2
+|match_MP_KPV=0–0
+|match_MP_REI=1–3
+|match_MP_KPS=1–1
+|match_MP_OTP=1–1
+|match_MP_KPT=0–1
+|match_MP_LAH=2–0
+|match_MP_TPS=0–0
+|match_MP_IKT=1–1
+|match_MP_PON=2–1
+|match_MP_TPT=3–1
+
+|name_LAH=[[FC Kuusysi|Lahti-69]]
+|match_LAH_HJK=4–3
+|match_LAH_KPV=1–3
+|match_LAH_REI=2–2
+|match_LAH_KPS=1–2
+|match_LAH_OTP=0–2
+|match_LAH_KPT=1–4
+|match_LAH_MP=0–1
+|match_LAH_TPS=1–1
+|match_LAH_IKT=2–3
+|match_LAH_PON=0–0
+|match_LAH_TPT=3–2
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_HJK=1–2
+|match_TPS_KPV=1–4
+|match_TPS_REI=2–4
+|match_TPS_KPS=2–1
+|match_TPS_OTP=0–0
+|match_TPS_KPT=1–2
+|match_TPS_MP=1–0
+|match_TPS_LAH=0–1
+|match_TPS_IKT=0–0
+|match_TPS_PON=6–3
+|match_TPS_TPT=1–0
+
+|name_IKT=[[IKissat Tampere|IKissat]]
+|match_IKT_HJK=0–2
+|match_IKT_KPV=3–2
+|match_IKT_REI=0–2
+|match_IKT_KPS=0–4
+|match_IKT_OTP=1–1
+|match_IKT_KPT=1–2
+|match_IKT_MP=1–0
+|match_IKT_LAH=0–3
+|match_IKT_TPS=3–3
+|match_IKT_PON=1–1
+|match_IKT_TPT=1–1
+
+|name_PON=[[Ponnistus Helsinki|Ponnistus]]
+|match_PON_HJK=0–2
+|match_PON_KPV=3–3
+|match_PON_REI=1–1
+|match_PON_KPS=1–2
+|match_PON_OTP=2–3
+|match_PON_KPT=2–5
+|match_PON_MP=1–4
+|match_PON_LAH=2–2
+|match_PON_TPS=4–0
+|match_PON_IKT=1–1
+|match_PON_TPT=4–2
+
+|name_TPT=[[TaPa]]
+|match_TPT_HJK=2–2
+|match_TPT_KPV=0–5
+|match_TPT_REI=0–1
+|match_TPT_KPS=2–1
+|match_TPT_OTP=2–1
+|match_TPT_KPT=3–3
+|match_TPT_MP=1–5
+|match_TPT_LAH=0–3
+|match_TPT_TPS=1–1
+|match_TPT_IKT=1–3
+|match_TPT_PON=0–2
+
+|update=complete|source=
+}}
+
+==Attendances==
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || HJK || 3,781
+|-
+| 2 || OTP || 3,687
+|-
+| 3 || Reipas || 2,757
+|-
+| 4 || KPV || 2,729
+|-
+| 5 || KPT || 2,697
+|-
+| 6 || KuPS || 2,608
+|-
+| 7 || TPS || 2,394
+|-
+| 8 || MP || 2,328
+|-
+| 9 || Ponnistus || 2,196
+|-
+| 10 || Lahti-69 || 1,300
+|-
+| 11 || IKissat || 1,144
+|-
+| 12 || TaPa || 797
+|}
+
+<small>Source:<ref>https://www.european-football-statistics.co.uk/attn/archive/fin/avefin73.htm</ref></small>
+
+== References ==
+{{Reflist}}
+*[https://www.rsssf.org/tablesf/finhist.html Finland - List of final tables (RSSSF)]
+
+{{Veikkausliiga seasons}}
+{{1972–73 in European Football (UEFA)}}
+{{1973–74 in European Football (UEFA)}}
+
+[[Category:Mestaruussarja seasons]]
+[[Category:1973 in European association football leagues|Fin]]
+[[Category:1973 in Finnish football|1]]

@@ -1,0 +1,606 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1996/97,Liga,,1,Prishtina,Prishtina,34,26,5,3,89,29,85,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,2,Besa (Pejë),Besa Peja,34,25,0,9,94,39,75,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,3,Gjilani '95,Gjilani,34,19,5,14,71,38,62,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,4,Liria (Prizren),Liria Prizren,34,17,5,12,48,37,56,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,5,Besëlidhja,Besëlidhja Prishtinë,34,16,7,11,59,34,55,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,6,2 Korriku,2 Korriku,34,16,6,12,45,38,54,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,7,Flamurtari (Prishtinë),Flamurtari (Prishtinë),34,13,8,13,34,39,47,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,8,Kosova (Vushtrri),Vushtrria,34,14,5,15,46,55,47,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,9,Llapi (Podujevë),Llapi,34,14,4,16,57,64,46,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,10,Minatori '89,Trepça '89,34,15,1,18,54,66,46,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,11,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,34,12,8,14,52,54,44,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,12,Uniteti,Uniteti,34,14,2,18,49,60,44,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,13,Ballkani,Ballkani,34,13,5,16,51,55,44,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,14,Kitka,Kika,34,12,7,15,48,74,43,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,15,Feronikeli,Feronikeli,34,10,8,16,47,69,38,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,16,Ulpiana,Ulpiana,34,11,4,19,41,68,37,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,17,Dukagjini,Dukagjini,34,9,6,19,41,68,35,https://www.rsssf.org/tablesk/kosovo97.html
+1996/97,Liga,,18,Skenderaj,Skenderaj,34,5,4,25,33,69,19,https://www.rsssf.org/tablesk/kosovo97.html
+1999/00,Liga,,1,Prishtina KF,Prishtina,34,23,7,4,69,24,76,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,2,Drita KF (Gjilan),Drita,34,21,3,10,66,40,66,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,3,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,34,19,3,12,55,42,60,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,4,Gjilani KF,Gjilani,34,17,5,12,65,45,56,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,5,Kosova KF (Prishtinë),Kosova VR Prishtinë,34,15,8,11,51,33,53,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,6,Besiana (Podujevë),Besiana,34,15,5,14,58,37,50,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,7,Besa KF (Pejë),Besa Peja,34,14,8,12,53,45,50,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,8,Minatori '89,Trepça '89,34,15,3,16,53,67,48,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,9,Liria KF (Prizren),Liria Prizren,34,12,11,11,54,41,47,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,10,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),34,13,8,13,47,45,47,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,11,Llapi KF (Podujevë),Llapi,34,14,5,15,47,50,47,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,12,Kosova KF (Vushtrri),Vushtrria,34,14,4,16,71,58,46,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,13,Ferizaj,Ferizaj,34,14,4,16,39,48,46,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,14,Besëlidhja,Besëlidhja Prishtinë,34,12,8,14,44,45,44,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,15,Uniteti,Uniteti,34,13,5,16,39,55,44,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,16,2 Korriku,2 Korriku,34,12,7,15,40,36,43,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,17,Kika,Kika,34,10,4,20,34,70,34,https://www.rsssf.org/tablesk/kosovo00.html
+1999/00,Liga,,18,Ballkani,Ballkani,34,2,4,28,31,135,10,https://www.rsssf.org/tablesk/kosovo00.html
+2000/01,Liga,,1,Prishtina KF,Prishtina,30,18,9,3,53,19,63,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,2,Gjilani KF,Gjilani,30,17,6,7,60,24,57,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,3,Besiana (Podujevë),Besiana,30,16,4,10,62,39,52,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,4,Drita KF (Gjilan),Drita,30,16,6,8,41,25,51,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,5,Liria KF (Prizren),Liria Prizren,30,13,7,10,59,40,46,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,6,Trepça '89 KF (Mitrovicë),Trepça '89,30,14,4,12,45,37,46,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,7,Llapi KF (Podujevë),Llapi,30,15,1,14,36,48,46,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,8,Kosova KF (Prishtinë),Kosova VR Prishtinë,30,13,6,11,47,35,45,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,9,Drenica KF (Skenderaj),Drenica,30,13,5,12,47,41,44,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,10,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),30,13,5,12,39,37,44,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,11,Kosova KF (Vushtrri),Vushtrria,30,14,2,14,41,41,44,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,12,Besa KF (Pejë),Besa Peja,30,13,3,14,50,57,42,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,13,Ferizaj KF,Ferizaj,30,13,3,14,40,52,42,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,14,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,30,13,2,15,36,42,41,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,15,Besëlidhja (Prishtinë),Besëlidhja Prishtinë,30,4,2,24,21,75,14,https://www.rsssf.org/tablesk/kosovo01.html
+2000/01,Liga,,16,Rahoveci KF,Rahoveci,30,1,3,26,18,83,6,https://www.rsssf.org/tablesk/kosovo01.html
+2001/02,Liga,,1,Besiana (Podujevë),Besiana,26,16,5,5,45,20,53,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,2,Trepça '89 KF (Mitrovicë),Trepça '89,26,12,6,8,43,28,42,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,3,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),26,13,3,10,39,34,42,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,4,Drita KF (Gjilan),Drita,26,12,4,10,43,28,40,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,5,Kosova KF (Vushtrri),Vushtrria,26,11,6,9,33,29,39,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,6,Prishtina KF,Prishtina,26,11,5,10,34,23,38,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,7,Besa KF (Pejë),Besa Peja,26,10,7,9,40,36,37,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,8,Drenica KF (Skenderaj),Drenica,26,10,6,10,39,34,36,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,9,Kosova KF (Prishtinë),Kosova VR Prishtinë,26,10,6,10,29,35,36,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,10,Liria KF (Prizren),Liria Prizren,26,10,5,11,39,29,35,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,11,Dukagjini (Klinë),Dukagjini,26,9,8,9,34,38,35,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,12,Gjilani KF,Gjilani,26,10,4,12,33,33,34,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,13,Llapi KF (Podujevë),Llapi,26,9,5,12,31,51,32,https://www.rsssf.org/tablesk/kosovo02.html
+2001/02,Liga,,14,"Vëllazëria (Zhur, Prizren)",Vëllazëria,26,3,2,21,29,93,11,https://www.rsssf.org/tablesk/kosovo02.html
+2002/03,Liga,,1,Drita KF (Gjilan),Drita,26,14,9,3,53,22,51,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,2,Prishtina KF,Prishtina,26,14,8,4,53,14,50,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,3,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,26,14,4,8,40,27,46,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,4,Besiana (Podujevë),Besiana,26,12,5,9,28,30,41,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,5,Besa KF (Pejë),Besa Peja,26,11,6,9,42,29,39,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,6,Kosova KF (Vushtri),Vushtrria,26,10,5,11,30,28,35,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,7,Drenica KF (Skenderaj),Drenica,26,9,7,10,30,49,34,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,8,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),26,8,8,10,30,31,32,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,9,Gjilani KF,Gjilani,26,9,5,12,32,39,32,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,10,Trepça '89 KF (Mitrovicë),Trepça '89,26,9,5,12,31,38,32,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,11,Kosova KF (Prishtinë),Kosova VR Prishtinë,26,8,8,10,31,40,32,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,12,Ferizaji,Ferizaj,26,9,4,13,28,35,31,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,13,Liria KF (Prizren),Liria Prizren,26,8,7,11,27,35,31,https://www.rsssf.org/tablesk/kosovo03.html
+2002/03,Liga,,14,Dukagjini (Klinë),Dukagjini,26,4,5,17,16,54,14,https://www.rsssf.org/tablesk/kosovo03.html
+2003/04,Liga,,1,Prishtina KF,Prishtina,24,16,4,4,41,16,52,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,2,Besa KF (Pejë),Besa Peja,24,13,5,6,51,30,44,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,3,Ferizaji,Ferizaj,24,9,9,6,34,23,36,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,4,Drenica KF (Skenderaj),Drenica,24,11,2,11,39,36,35,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,5,Trepça '89 KF (Mitrovicë),Trepça '89,24,11,1,12,35,42,34,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,6,Drita KF (Gjilan),Drita,24,9,6,9,37,33,33,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,7,Getoari (Prizren),Getoari,24,10,3,11,24,27,33,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,8,"KEK-u (Kastriot, Prishtinë)",KEK-u,24,8,7,9,35,30,31,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,9,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),24,9,4,11,27,31,31,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,10,Kosova KF (Prishtinë),Kosova VR Prishtinë,24,9,4,11,29,35,31,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,11,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,24,8,4,12,27,41,28,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,12,Kosova KF (Vushtri),Vushtrria,24,8,3,13,29,48,27,https://www.rsssf.org/tablesk/kosovo04.html
+2003/04,Liga,,13,Besiana (Podujevë),Besiana,24,7,4,13,20,36,25,https://www.rsssf.org/tablesk/kosovo04.html
+2004/05,Fase regular,,1,Trepça '89 KF (Mitrovicë),Trepça '89,22,12,3,7,30,17,39,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,2,Besa KF (Pejë),Besa Peja,22,12,2,8,34,20,38,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,3,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),22,11,3,8,29,28,36,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,4,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,22,10,4,8,29,23,34,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,5,Prishtina KF (Prishtinë),Prishtina,22,10,4,8,26,27,34,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,6,Liria (Prizren),Liria Prizren,22,10,3,9,30,27,33,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,7,Ferizaji (Ferizaj),Ferizaj,22,10,1,11,28,38,31,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,8,Kosova KF (Prishtinë),Kosova VR Prishtinë,22,8,5,9,25,21,29,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,9,Drenica KF (Skenderaj),Drenica,22,9,2,11,31,33,29,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,10,"KEK-u (Kastriot, Prishtinë)",KEK-u,22,8,5,9,27,29,29,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,11,Drita KF (Gjilan),Drita,22,7,3,12,18,31,24,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Fase regular,,12,Llapi (Besianë) (Podujeve),Llapi,22,6,3,13,26,39,21,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo do título,,1,Besa KF (Pejë),Besa Peja,32,18,4,10,50,30,58,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo do título,,2,Trepça '89 KF (Mitrovicë),Trepça '89,32,16,6,10,40,25,54,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo do título,,3,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),32,15,5,12,44,43,50,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo do título,,4,Prishtina KF (Prishtinë),Prishtina,32,14,7,11,35,33,49,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo do título,,5,Liria (Prizren),Liria Prizren,32,12,7,13,40,44,43,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo do título,,6,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,32,12,6,14,37,35,42,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo de rebaixamento,,7,"KEK-u (Kastriot, Prishtinë)",KEK-u,32,13,7,12,39,39,46,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo de rebaixamento,,8,Kosova KF (Prishtinë),Kosova VR Prishtinë,32,11,9,12,37,33,42,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo de rebaixamento,,9,Drenica KF (Skenderaj),Drenica,32,13,3,16,47,50,42,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo de rebaixamento,,10,Ferizaji (Ferizaj),Ferizaj,32,13,3,16,40,56,42,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo de rebaixamento,,11,Drita KF (Gjilan),Drita,32,13,3,16,37,44,42,https://www.rsssf.org/tablesk/kosovo05.html
+2004/05,Grupo de rebaixamento,,12,Llapi (Besianë) (Podujeve),Llapi,32,10,4,18,39,53,34,https://www.rsssf.org/tablesk/kosovo05.html
+2005/06,Fase regular,,1,Besa KF (Pejë),Besa Peja,22,15,6,1,55,16,51,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,2,Prishtina KF (Prishtinë),Prishtina,22,15,4,3,31,8,49,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,3,Liria (Prizren),Liria Prizren,22,11,4,7,40,27,37,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,4,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),22,11,3,8,31,29,36,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,5,Drenica KF (Skenderaj),Drenica,22,9,5,8,29,26,32,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,6,Ferizaji (Ferizaj),Ferizaj,22,8,5,9,25,27,29,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,7,Besiana (Podujevë),Besiana,22,8,5,9,28,39,29,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,8,Trepça '89 KF (Mitrovicë),Trepça '89,22,7,8,7,28,26,29,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,9,"KEK-u (Kastriot, Prishtinë)",KEK-u,22,6,7,9,18,28,25,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,10,Gjilani KF (Gjilan),Gjilani,22,5,8,9,11,21,23,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,11,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,22,4,5,13,11,28,17,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Fase regular,,12,Kosova KF (Prishtinë),Kosova VR Prishtinë,22,2,2,18,7,39,8,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo do título,,1,Besa KF (Pejë),Besa Peja,32,23,6,3,80,26,75,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo do título,,2,Prishtina KF (Prishtinë),Prishtina,32,22,6,4,53,19,72,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo do título,,3,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),32,15,6,11,49,43,51,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo do título,,4,Liria (Prizren),Liria Prizren,32,13,7,12,53,43,46,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo do título,,5,Drenica KF (Skenderaj),Drenica,32,12,6,14,40,52,42,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo do título,,6,Ferizaji (Ferizaj),Ferizaj,32,8,8,16,39,53,32,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo de rebaixamento,,7,Trepça '89 KF (Mitrovicë),Trepça '89,32,12,10,10,42,36,46,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo de rebaixamento,,8,Gjilani KF (Gjilan),Gjilani,32,11,10,11,31,30,43,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo de rebaixamento,,9,Besiana (Podujevë),Besiana,32,12,7,13,41,53,43,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo de rebaixamento,,10,"KEK-u (Kastriot, Prishtinë)",KEK-u,32,10,8,14,33,43,38,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo de rebaixamento,,11,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,32,9,5,18,21,42,32,https://www.rsssf.org/tablesk/kosovo06.html
+2005/06,Grupo de rebaixamento,,12,Kosova KF (Prishtinë),Kosova VR Prishtinë,32,4,3,25,19,61,15,https://www.rsssf.org/tablesk/kosovo06.html
+2006/07,Liga,,1,Besa KF (Pejë),Besa Peja,30,21,4,5,72,28,67,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,2,Prishtina KF (Prishtinë),Prishtina,30,18,7,5,60,26,61,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,3,Trepça '89 KF (Mitrovicë),Trepça '89,30,17,5,8,54,28,56,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,4,Drenica KF (Skenderaj),Drenica,30,13,7,10,52,47,46,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,5,"KEK-u (Kastriot, Prishtinë)",KEK-u,30,13,4,13,53,43,43,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,6,Hysi (Milloshevë),Hysi,30,12,7,11,42,39,43,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,7,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),30,12,7,11,40,37,43,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,8,Kosova KF (Vushtri),Vushtrria,30,11,9,10,37,32,42,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,9,Shqiponja Kosova Steel (Pejë),Shqiponja,30,12,5,13,49,43,41,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,10,Gjilani KF (Gjilan),Gjilani,30,11,7,12,35,43,40,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,11,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,30,11,6,13,44,43,39,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,12,Trepça (Mitrovicë),Trepça,30,10,9,11,39,41,39,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,13,Besiana (Podujevë),Besiana,30,12,3,15,35,55,39,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,14,Liria (Prizren),Liria Prizren,30,10,8,12,41,49,35,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,15,Ferizaji (Ferizaj),Ferizaj,30,7,7,16,23,55,28,https://www.rsssf.org/tablesk/kosovo07.html
+2006/07,Liga,,16,Kosova KF (Prishtinë),Kosova VR Prishtinë,30,1,3,26,25,92,6,https://www.rsssf.org/tablesk/kosovo07.html
+2007/08,Liga,,1,Prishtina,Prishtina,30,20,5,5,61,19,65,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,2,Vëllaznimi,Vëllaznimi Gjakovë,30,19,4,7,65,32,61,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,3,Besa Pejë,Besa Peja,30,18,4,8,77,43,58,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,4,Gjilani,Gjilani,30,16,8,6,48,25,56,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,5,Hysi,Hysi,30,13,6,11,32,30,45,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,6,Flamurtari,Flamurtari (Prishtinë),30,12,7,11,52,55,43,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,7,2 Korriku,2 Korriku,30,12,5,13,46,54,41,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,8,Kosova Vushtrri,Vushtrria,30,11,7,12,44,34,40,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,9,Trepça,Trepça,30,10,10,10,40,36,40,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,10,Drenica,Drenica,30,11,6,13,33,43,39,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,11,Trepça'89,Trepça '89,30,11,6,13,52,47,39,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,12,Drita,Drita,30,10,8,12,39,48,38,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,13,Besiana,Besiana,30,10,7,13,31,49,37,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,14,Fushë Kosova,Fushë Kosova,30,10,7,13,40,45,37,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,15,Shqiponja,Shqiponja,30,4,5,21,33,87,17,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,16,KEK,KEK-u,30,3,5,22,22,68,14,https://en.wikipedia.org/wiki/2007–08_Football_Superleague_of_Kosovo
+2007/08,Liga,,1,Prishtina KF (Prishtinë),Prishtina,30,20,5,5,61,19,65,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,2,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,30,19,4,7,65,32,61,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,3,Besa KF (Pejë),Besa Peja,30,18,4,8,77,43,58,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,4,Gjilani KF (Gjilan),Gjilani,30,16,8,6,48,25,56,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,5,Hysi (Podujevë),Hysi,30,13,6,11,32,30,45,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,6,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),30,12,7,11,52,55,43,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,7,2 Korriku Kastriot (Prishtinë),2 Korriku,30,12,5,13,46,54,41,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,8,Kosova KF (Vushtri),Vushtrria,30,11,7,12,44,34,40,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,9,Trepça (Mitrovicë),Trepça,30,10,10,10,40,36,40,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,10,Trepça '89 KF (Mitrovicë),Trepça '89,30,11,6,13,52,47,39,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,11,Drenica KF (Skenderaj),Drenica,30,11,6,13,33,43,39,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,12,Drita KF (Gjilan),Drita,30,10,8,12,39,48,38,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,13,Fushë Kosova (Fushë Kosovë),Fushë Kosova,30,10,7,13,40,45,37,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,14,Besiana (Podujevë),Besiana,30,10,7,13,31,49,37,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,15,Shqiponja Kosova Steel (Pejë),Shqiponja,30,4,5,21,33,87,17,https://www.rsssf.org/tablesk/kosovo08.html
+2007/08,Liga,,16,"KEK-u (Kastriot, Prishtinë)",KEK-u,30,3,5,22,22,68,14,https://www.rsssf.org/tablesk/kosovo08.html
+2008/09,Liga,,1,Prishtina,Prishtina,30,16,9,5,46,25,57,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,2,Besa,Besa Peja,30,14,8,8,43,31,50,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,3,Vëllaznimi,Vëllaznimi Gjakovë,30,13,10,7,43,30,49,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,4,Trepça,Trepça,30,14,7,9,46,44,49,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,5,Kosova Vushtrri,Vushtrria,30,13,9,8,42,30,48,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,6,Gjilani,Gjilani,30,14,5,11,40,32,47,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,7,Hysi,Hysi,30,13,7,10,53,35,46,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,8,Ferizaj,Ferizaj,30,14,4,12,56,51,46,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,9,Flamurtari,Flamurtari (Prishtinë),30,14,4,12,45,45,46,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,10,Drenica,Drenica,30,13,6,11,49,39,45,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,11,Trepça'89,Trepça '89,30,11,9,10,36,31,42,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,12,Ulpiana,Ulpiana,30,11,3,16,35,47,36,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,13,Istogu,Istogu,30,9,5,16,38,53,32,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,14,2 Korriku,2 Korriku,30,8,5,17,38,56,29,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,15,Besiana,Besiana,30,8,2,20,26,69,26,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,16,Drita,Drita,30,6,5,19,34,52,23,https://en.wikipedia.org/wiki/2008–09_Football_Superleague_of_Kosovo
+2008/09,Liga,,1,Prishtina KF (Prishtinë),Prishtina,30,16,9,5,46,25,57,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,2,Besa KF (Pejë),Besa Peja,30,14,8,8,43,31,50,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,3,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,30,13,10,7,43,30,49,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,4,Trepça (Mitrovicë),Trepça,30,14,7,9,46,44,49,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,5,Kosova KF (Vushtri),Vushtrria,30,13,9,8,42,30,48,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,6,Gjilani KF (Gjilan),Gjilani,30,14,5,11,40,32,47,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,7,Hysi (Podujevë),Hysi,30,13,7,10,53,35,46,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,8,Ferizaj (Ferizaj),Ferizaj,30,14,4,12,56,51,46,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,9,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),30,14,4,12,45,45,46,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,10,Drenica KF (Skenderaj),Drenica,30,13,6,11,49,39,45,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,11,Trepça '89 KF (Mitrovicë),Trepça '89,30,11,9,10,36,31,42,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,12,Ulpiana (Lypian),Ulpiana,30,11,3,16,35,47,36,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,13,Istogu (Burim),Istogu,30,9,5,16,38,53,32,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,14,2 Korriku Kastriot (Prishtinë),2 Korriku,30,8,5,17,38,56,29,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,15,Besiana (Podujevë),Besiana,30,8,2,20,26,69,26,https://www.rsssf.org/tablesk/kosovo09.html
+2008/09,Liga,,16,Drita KF (Gjilan),Drita,30,6,5,19,34,52,23,https://www.rsssf.org/tablesk/kosovo09.html
+2009/10,Liga,,1,Trepça,Trepça,33,16,11,6,46,27,59,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,2,Prishtina,Prishtina,33,16,7,10,38,32,55,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,3,KEK,KEK-u,33,15,8,10,50,33,53,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,4,Besa,Besa Peja,33,15,6,12,43,38,51,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,5,Drenica,Drenica,33,14,7,12,43,28,49,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,6,Hysi,Hysi,33,14,5,14,51,41,47,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,7,Flamurtari,Flamurtari (Prishtinë),33,12,11,10,42,44,47,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,8,Liria,Liria Prizren,33,12,8,13,38,35,44,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,9,Ferizaj,Ferizaj,33,12,6,15,28,42,42,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,10,Vëllaznimi,Vëllaznimi Gjakovë,33,12,6,15,33,42,42,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,11,Kosova Vushtrri,Vushtrria,33,9,7,17,28,43,34,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,12,Gjilani,Gjilani,33,5,10,18,28,52,25,https://en.wikipedia.org/wiki/2009–10_Football_Superleague_of_Kosovo
+2009/10,Liga,,1,Trepça (Mitrovicë),Trepça,33,16,11,6,46,27,59,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,2,Prishtina KF (Prishtinë),Prishtina,33,16,7,10,38,32,55,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,3,"KEK-u (Kastriot, Prishtinë)",KEK-u,33,15,8,10,50,33,53,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,4,Besa KF (Pejë),Besa Peja,33,15,6,12,43,28,51,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,5,Drenica KF (Skenderaj),Drenica,33,14,7,12,38,44,49,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,6,Hysi (Podujevë),Hysi,33,14,5,14,51,41,47,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,7,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),33,12,11,10,42,44,47,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,8,Liria (Prizren),Liria Prizren,33,12,8,13,38,35,44,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,9,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,33,12,6,15,34,42,42,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,10,Ferizaj (Ferizaj),Ferizaj,33,12,6,15,28,42,42,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,11,Kosova KF (Vushtri),Vushtrria,33,9,7,17,28,43,34,https://www.rsssf.org/tablesk/kosovo2010.html
+2009/10,Liga,,12,Gjilani KF (Gjilan),Gjilani,33,5,10,18,28,53,25,https://www.rsssf.org/tablesk/kosovo2010.html
+2010/11,Liga,,1,Hysi,Hysi,33,23,4,6,73,35,73,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,2,Prishtina,Prishtina,33,21,6,6,56,23,69,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,3,Liria,Liria Prizren,33,13,8,12,56,49,47,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,4,Drenica,Drenica,33,13,5,15,44,42,44,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,5,Besa,Besa Peja,33,12,7,14,47,44,43,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,6,KEK,KEK-u,33,12,7,14,45,50,43,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,7,Trepça'89,Trepça '89,33,12,7,14,40,45,43,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,8,Trepça,Trepça,33,11,9,13,37,48,42,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,9,Vëllaznimi,Vëllaznimi Gjakovë,33,12,5,16,40,52,41,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,10,Ballkani,Ballkani,33,11,8,14,40,47,41,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,11,Flamurtari,Flamurtari (Prishtinë),33,11,6,16,39,46,39,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,12,Ferizaj,Ferizaj,33,7,8,18,28,64,29,https://en.wikipedia.org/wiki/2010–11_Football_Superleague_of_Kosovo
+2010/11,Liga,,1,Hysi (Podujevë),Hysi,33,23,4,6,73,35,73,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,2,Prishtina KF (Prishtinë),Prishtina,33,21,6,6,56,23,69,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,3,Liria (Prizren),Liria Prizren,33,13,8,12,56,48,47,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,4,Drenica KF (Skenderaj),Drenica,33,13,5,15,43,42,44,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,5,Besa KF (Pejë),Besa Peja,33,12,7,14,47,44,43,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,6,"KEK-u (Kastriot, Prishtinë)",KEK-u,33,12,7,14,45,50,43,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,7,Trepca 89 (Mitrovicë),Trepça '89,33,12,7,14,40,45,43,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,8,Trepca (Mitrovicë),Trepça,33,11,9,13,37,43,42,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,9,Vllaznimi (Gjakovë),Vëllaznimi Gjakovë,33,12,5,16,40,52,41,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,10,Ballkani (Therandë),Ballkani,33,11,8,14,33,47,41,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,11,Flamurtari KF (Prishtinë),Flamurtari (Prishtinë),33,11,6,16,39,46,39,https://www.rsssf.org/tablesk/kosovo2011.html
+2010/11,Liga,,12,Ferizaj (Ferizaj),Ferizaj,33,7,8,18,28,62,29,https://www.rsssf.org/tablesk/kosovo2011.html
+2011/12,Liga,,1,Prishtina,Prishtina,33,19,8,6,63,31,65,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,2,Trepça'89,Trepça '89,33,17,10,6,54,29,61,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,3,Vëllaznimi,Vëllaznimi Gjakovë,33,15,10,8,43,38,55,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,4,Besa,Besa Peja,33,13,9,11,46,40,48,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,5,Hysi,Hysi,33,14,5,14,50,41,47,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,6,Drita,Drita,33,13,8,12,44,42,47,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,7,Drenica,Drenica,33,13,7,13,42,32,46,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,8,Liria,Liria Prizren,33,13,5,15,44,50,44,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,9,Trepça,Trepça,33,12,7,14,39,44,43,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,10,Lepenci,Lepenci,33,11,9,13,35,42,42,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,11,KEK,KEK-u,33,7,7,19,38,66,28,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,12,Gjilani,Gjilani,33,6,5,22,25,68,23,https://en.wikipedia.org/wiki/2011–12_Football_Superleague_of_Kosovo
+2011/12,Liga,,1,Prishtina KF (Prishtinë),Prishtina,33,19,8,6,63,31,65,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,2,Trepça'89 (Mitrovicë),Trepça '89,33,17,10,6,54,29,61,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,3,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,33,15,10,8,43,38,55,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,4,Besa KF (Pejë),Besa Peja,33,13,9,11,46,40,48,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,5,Hysi (Podujevë),Hysi,33,14,5,14,50,41,47,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,6,Drita (Gjilan),Drita,33,13,8,12,44,42,47,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,7,Drenica KF (Skenderaj),Drenica,33,13,7,13,42,32,46,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,8,Liria (Prizren),Liria Prizren,33,13,5,15,44,50,44,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,9,Trepça (Mitrovicë),Trepça,33,12,7,14,39,44,43,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,10,Lepenci (Kaçanik),Lepenci,33,11,9,13,35,42,42,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,11,"KEK-u (Kastriot, Prishtinë)",KEK-u,33,7,7,19,38,66,28,https://www.rsssf.org/tablesk/kosovo2012.html
+2011/12,Liga,,12,Gjilani (Gjilan),Gjilani,33,6,5,22,25,68,23,https://www.rsssf.org/tablesk/kosovo2012.html
+2012/13,Liga,,1,Prishtina,Prishtina,33,22,7,4,66,26,73,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,2,Trepça'89,Trepça '89,33,16,10,7,43,25,58,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,3,Besa Pejë,Besa Peja,33,14,9,10,38,37,51,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,4,Hajvalia,Hajvalia,33,12,10,11,43,40,46,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,5,Feronikeli,Feronikeli,33,12,10,11,33,45,46,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,6,Trepça,Trepça,33,12,9,12,35,34,45,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,7,Drita,Drita,33,11,12,10,44,45,45,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,8,Drenica,Drenica,33,10,13,10,37,38,43,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,9,Hysi,Hysi,33,11,9,13,34,31,42,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,10,Kosova Vushtrri,Vushtrria,33,10,12,11,41,34,42,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,11,Vëllaznimi,Vëllaznimi Gjakovë,33,6,9,18,23,43,27,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,12,Liria,Liria Prizren,33,2,10,21,22,61,16,https://en.wikipedia.org/wiki/2012–13_Football_Superleague_of_Kosovo
+2012/13,Liga,,1,Prishtina KF (Prishtinë),Prishtina,33,22,7,4,66,26,73,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,2,Trepça'89 (Mitrovicë),Trepça '89,33,16,10,7,43,25,58,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,3,Besa KF (Pejë),Besa Peja,33,14,9,10,38,37,51,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,4,Hajvalia,Hajvalia,33,12,10,11,43,40,46,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,5,Feronikeli (Drenas),Feronikeli,33,12,10,11,33,45,46,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,6,Drita (Gjilan),Drita,33,11,12,10,44,45,45,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,7,Trepça (Mitrovicë),Trepça,33,12,9,12,35,34,45,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,8,Drenica KF (Skenderaj),Drenica,33,10,13,10,37,38,43,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,9,Hysi (Podujevë),Hysi,33,11,9,13,34,31,42,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,10,Llamkos Kosova (Vushtrri),Vushtrria,33,10,12,11,41,34,42,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,11,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,33,6,9,18,23,43,27,https://www.rsssf.org/tablesk/kosovo2013.html
+2012/13,Liga,,12,Liria (Prizren),Liria Prizren,33,2,10,21,22,61,16,https://www.rsssf.org/tablesk/kosovo2013.html
+2013/14,Liga,,1,Kosova Vushtrri,Vushtrria,33,19,7,7,48,22,64,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,2,Trepça'89,Trepça '89,33,16,5,12,45,31,53,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,3,Prishtina,Prishtina,33,17,6,10,39,26,57,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,4,Ferizaj,Ferizaj,33,15,6,12,43,35,51,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,5,Besa,Besa Peja,33,15,4,14,37,36,49,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,6,Hajvalia,Hajvalia,33,13,8,12,40,32,47,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,7,Drita,Drita,33,12,11,10,43,37,47,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,8,Drenica,Drenica,33,12,9,12,45,42,45,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,9,Feronikeli,Feronikeli,33,10,11,12,28,33,41,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,10,Trepça,Trepça,33,9,9,15,25,32,36,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,11,Fushë Kosova,Fushë Kosova,33,8,8,17,29,49,32,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,12,Hysi,Hysi,33,8,4,21,21,68,28,https://en.wikipedia.org/wiki/2013–14_Football_Superleague_of_Kosovo
+2013/14,Liga,,1,Llamkos Kosova (Vushtri),Vushtrria,33,19,7,7,48,22,64,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,2,Prishtina KF (Prishtinë),Prishtina,33,17,6,10,39,26,57,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,3,Trepça'89 (Mitrovicë),Trepça '89,33,16,5,12,45,31,53,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,4,Ferizaj (Ferizaj),Ferizaj,33,15,6,12,43,35,51,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,5,Besa KF (Pejë),Besa Peja,33,15,4,14,37,36,49,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,6,Hajvalia,Hajvalia,33,13,8,12,40,32,47,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,7,Drita (Gjilan),Drita,33,12,11,10,43,37,47,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,8,Drenica KF (Skenderaj),Drenica,33,12,9,12,45,42,45,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,9,Feronikeli (Drenas),Feronikeli,33,10,11,12,28,33,41,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,10,Trepça (Mitrovicë),Trepça,33,9,9,15,25,32,36,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,11,Fushë Kosova (Fushë Kosovë),Fushë Kosova,33,8,8,17,29,49,32,https://www.rsssf.org/tablesk/kosovo2014.html
+2013/14,Liga,,12,Hysi (Podujevë),Hysi,33,8,4,21,21,68,28,https://www.rsssf.org/tablesk/kosovo2014.html
+2014/15,Liga,,1,Feronikeli,Feronikeli,33,19,10,4,51,25,67,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,2,Besa,Besa Peja,33,20,6,7,51,37,66,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,3,Prishtina,Prishtina,33,15,11,7,43,28,56,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,4,Hajvalia,Hajvalia,33,15,9,9,46,32,54,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,5,Kosova Vushtrri,Vushtrria,33,13,11,9,36,27,50,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,6,Trepça'89,Trepça '89,33,12,12,9,52,36,48,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,7,Drenica,Drenica,33,12,8,13,39,35,44,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,8,Istogu,Istogu,33,12,7,14,41,45,43,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,9,Drita,Drita,33,10,9,14,30,38,39,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,10,Vëllaznimi,Vëllaznimi Gjakovë,33,8,10,15,24,38,34,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,11,Ferizaj,Ferizaj,33,5,6,22,22,55,21,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,12,Trepça,Trepça,33,4,7,22,18,57,19,https://en.wikipedia.org/wiki/2014–15_Football_Superleague_of_Kosovo
+2014/15,Liga,,1,Feronikeli (Drenas),Feronikeli,33,19,10,4,51,25,67,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,2,Besa KF (Pejë),Besa Peja,33,20,6,7,51,37,66,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,3,Prishtina KF (Prishtinë),Prishtina,33,15,11,7,43,28,56,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,4,Hajvalia,Hajvalia,33,15,9,9,46,32,54,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,5,Llamkos Kosova (Vushtri),Vushtrria,33,13,11,9,36,27,50,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,6,Trepça'89 (Mitrovicë),Trepça '89,33,12,12,9,52,36,48,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,7,Drenica KF (Skenderaj),Drenica,33,12,8,13,39,35,44,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,8,Istogu,Istogu,33,12,7,14,41,45,43,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,9,Drita (Gjilan),Drita,33,10,9,14,30,38,39,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,10,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,33,8,10,15,24,38,34,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,11,Ferizaj (Ferizaj),Ferizaj,33,5,6,22,22,55,21,https://www.rsssf.org/tablesk/kosovo2015.html
+2014/15,Liga,,12,Trepça (Mitrovicë),Trepça,33,4,7,22,18,57,19,https://www.rsssf.org/tablesk/kosovo2015.html
+2015/16,Liga,,1,Feronikeli,Feronikeli,33,21,6,6,53,27,69,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,2,Hajvalia,Hajvalia,33,17,8,8,44,26,59,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,3,Trepça'89,Trepça '89,33,16,8,9,53,30,56,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,4,Besa,Besa Peja,33,16,5,12,37,27,53,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,5,Gjilani,Gjilani,33,14,7,12,29,27,49,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,6,Llapi,Llapi,33,12,8,13,44,44,44,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,7,Liria,Liria Prizren,33,12,8,13,35,45,44,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,8,Prishtina,Prishtina,33,12,7,14,29,34,43,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,9,Drenica,Drenica,33,12,4,17,38,48,40,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,10,Drita,Drita,33,9,9,15,33,43,36,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,11,Istogu,Istogu,33,10,4,19,24,40,34,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,12,Vushtrria,Vushtrria,33,6,8,19,24,52,26,https://en.wikipedia.org/wiki/2015–16_Football_Superleague_of_Kosovo
+2015/16,Liga,,1,Feronikeli (Drenas),Feronikeli,33,21,6,6,53,27,69,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,2,Hajvalia,Hajvalia,33,17,8,8,44,26,59,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,3,Trepça'89 (Mitrovicë),Trepça '89,33,16,8,9,53,30,56,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,4,Besa KF (Pejë),Besa Peja,33,16,5,12,37,27,53,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,5,Gjilani (Gjilan),Gjilani,33,14,7,12,29,27,49,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,6,Llapi (Besianë) (Podujevë),Llapi,33,12,8,13,44,44,44,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,7,Liria (Prizren),Liria Prizren,33,12,8,13,35,45,44,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,8,Prishtina KF (Prishtinë),Prishtina,33,12,7,14,29,34,43,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,9,Drenica KF (Skenderaj),Drenica,33,12,4,17,38,48,40,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,10,Drita (Gjilan),Drita,33,9,9,15,33,43,36,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,11,Istogu,Istogu,33,10,4,19,24,40,34,https://www.rsssf.org/tablesk/kosovo2016.html
+2015/16,Liga,,12,Vushtrria (Vushtrri),Vushtrria,33,6,8,19,24,52,26,https://www.rsssf.org/tablesk/kosovo2016.html
+2016/17,Liga,,1,Trepça'89,Trepça '89,33,24,5,4,72,24,77,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,2,Prishtina,Prishtina,33,22,6,5,46,18,72,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,3,Llapi,Llapi,33,21,5,7,44,30,68,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,4,Feronikeli,Feronikeli,33,20,5,8,61,27,65,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,5,Gjilani,Gjilani,33,13,9,11,36,28,48,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,6,Besa,Besa Peja,33,13,8,12,42,39,47,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,7,Drenica,Drenica,33,10,10,13,37,47,40,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,8,Liria,Liria Prizren,33,10,7,16,41,39,37,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,9,Drita,Drita,33,9,8,16,21,34,35,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,10,Ferizaj,Ferizaj,33,6,13,14,24,36,31,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,11,Trepça,Trepça,33,5,8,20,37,64,23,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,12,Hajvalia,Hajvalia,33,1,4,28,12,87,7,https://en.wikipedia.org/wiki/2016–17_Football_Superleague_of_Kosovo
+2016/17,Liga,,1,Trepça'89 (Mitrovicë),Trepça '89,33,24,5,4,72,24,77,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,2,Prishtina KF (Prishtinë),Prishtina,33,22,6,5,46,18,72,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,3,Llapi (Besianë) (Podujevë),Llapi,33,21,5,7,44,30,68,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,4,Feronikeli (Drenas),Feronikeli,33,20,5,8,61,27,65,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,5,Gjilani (Gjilan),Gjilani,33,13,9,11,36,28,48,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,6,Besa KF (Pejë),Besa Peja,33,13,8,12,42,39,47,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,7,Drenica KF (Skenderaj),Drenica,33,10,10,13,37,47,40,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,8,Liria (Prizren),Liria Prizren,33,10,7,16,41,39,37,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,9,Drita (Gjilan),Drita,33,9,8,16,21,34,35,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,10,Ferizaj (Ferizaj),Ferizaj,33,6,13,14,24,36,31,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,11,Trepça (Mitrovicë),Trepça,33,5,8,20,37,64,23,https://www.rsssf.org/tablesk/kosovo2017.html
+2016/17,Liga,,12,Hajvalia,Hajvalia,33,1,4,28,12,87,7,https://www.rsssf.org/tablesk/kosovo2017.html
+2017/18,Liga,,1,Drita,Drita,33,18,13,2,53,21,67,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,2,Prishtina,Prishtina,33,18,10,5,39,18,64,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,3,Llapi,Llapi,33,16,6,11,51,41,54,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,4,Trepça'89,Trepça '89,33,14,11,8,41,25,53,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,5,Liria,Liria Prizren,33,13,9,11,34,30,48,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,6,Feronikeli,Feronikeli,33,10,18,5,32,18,48,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,7,Drenica,Drenica,33,13,9,11,34,27,48,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,8,Gjilani,Gjilani,33,10,16,7,29,21,46,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,9,Vëllaznimi,Vëllaznimi Gjakovë,33,10,14,9,29,28,44,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,10,Flamurtari,Flamurtari (Prishtinë),33,6,7,20,28,53,25,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,11,Besa Pejë,Besa Peja,33,6,4,23,28,64,22,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,12,Vllaznia Pozheran,Vllaznia Pozheran,33,3,5,25,16,68,14,https://en.wikipedia.org/wiki/2017–18_Football_Superleague_of_Kosovo
+2017/18,Liga,,1,Drita (Gjilan),Drita,33,18,13,2,53,21,67,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,2,Prishtina KF (Prishtinë),Prishtina,33,18,10,5,39,18,64,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,3,Llapi (Besianë) (Podujevë),Llapi,33,16,6,11,51,41,54,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,4,Trepça'89 (Mitrovicë),Trepça '89,33,14,11,8,41,25,53,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,5,Feronikeli (Drenas),Feronikeli,33,10,18,5,32,18,48,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,6,Drenica KF (Skenderaj),Drenica,33,13,9,11,34,27,48,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,7,Liria (Prizren),Liria Prizren,33,13,9,11,34,30,48,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,8,Gjilani (Gjilan),Gjilani,33,10,16,7,29,21,46,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,9,Vëllaznimi (Gjakovë),Vëllaznimi Gjakovë,33,10,14,9,29,28,44,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,10,Flamurtari (Prishtinë),Flamurtari (Prishtinë),33,6,7,20,28,53,25,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,11,Besa KF (Pejë),Besa Peja,33,6,4,23,28,64,22,https://www.rsssf.org/tablesk/kosovo2018.html
+2017/18,Liga,,12,Vllaznia (Pozhoran),Vllaznia Pozheran,33,3,5,25,16,68,14,https://www.rsssf.org/tablesk/kosovo2018.html
+2018/19,Liga,,1,Feronikeli,Feronikeli,33,25,5,3,64,14,80,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,2,Prishtina,Prishtina,33,23,6,4,49,12,75,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,3,Llapi,Llapi,33,22,3,8,54,24,69,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,4,Drita,Drita,33,14,6,13,47,39,48,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,5,Ferizaj,Ferizaj,33,14,4,15,39,41,46,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,6,Flamurtari,Flamurtari (Prishtinë),33,12,9,12,33,39,45,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,7,Drenica,Drenica,33,11,10,12,41,34,43,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,8,Ballkani,Ballkani,33,12,7,14,35,36,43,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,9,Trepça'89,Trepça '89,33,11,9,13,40,45,42,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,10,Gjilani,Gjilani,33,10,8,15,28,37,38,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,11,Liria,Liria Prizren,33,8,4,21,31,60,28,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,12,KEK-u,KEK-u,33,0,1,32,24,104,1,https://en.wikipedia.org/wiki/2018–19_Football_Superleague_of_Kosovo
+2018/19,Liga,,1,Feronikeli (Drenas),Feronikeli,33,25,5,3,64,14,80,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,2,Prishtina KF (Prishtinë),Prishtina,33,23,6,4,49,12,75,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,3,Llapi (Besianë) (Podujevë),Llapi,33,22,3,8,54,24,69,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,4,Drita (Gjilan),Drita,33,14,6,13,47,39,48,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,5,Ferizaj (Ferizaj),Ferizaj,33,14,4,15,39,41,46,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,6,Flamurtari (Prishtinë),Flamurtari (Prishtinë),33,12,9,12,33,39,45,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,7,Drenica KF (Skenderaj),Drenica,33,11,10,12,41,34,43,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,8,Ballkani (Suharekë),Ballkani,33,12,7,14,35,36,43,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,9,Trepça'89 (Mitrovicë),Trepça '89,33,11,9,13,40,45,42,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,10,Gjilani (Gjilan),Gjilani,33,10,8,15,28,37,38,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,11,Liria (Prizren),Liria Prizren,33,8,4,21,31,60,28,https://www.rsssf.org/tablesk/kosovo2019.html
+2018/19,Liga,,12,KEK-u (Kastrioti),KEK-u,33,0,1,32,24,104,1,https://www.rsssf.org/tablesk/kosovo2019.html
+2019/20,Liga,,1,Drita,Drita,33,21,5,7,57,23,68,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,2,Gjilani,Gjilani,33,21,5,7,61,27,68,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,3,Ballkani,Ballkani,33,19,10,4,59,25,67,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,4,Prishtina,Prishtina,33,18,8,7,59,25,62,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,5,Feronikeli,Feronikeli,33,14,5,14,50,40,47,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,6,Llapi,Llapi,33,13,6,14,51,62,45,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,7,Trepça '89,Trepça '89,33,12,8,13,55,55,44,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,8,Drenica,Drenica,33,12,8,13,39,40,44,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,9,Flamurtari,Flamurtari (Prishtinë),33,12,7,14,42,56,43,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,10,Ferizaj,Ferizaj,33,9,2,22,34,70,29,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,11,Vushtrria,Vushtrria,33,5,6,22,34,76,21,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,12,Dukagjini,Dukagjini,33,5,4,24,27,69,19,https://en.wikipedia.org/wiki/2019–20_Football_Superleague_of_Kosovo
+2019/20,Liga,,1,Drita (Gjilan),Drita,33,21,5,7,57,23,68,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,2,Gjilani (Gjilan),Gjilani,33,21,5,7,61,27,68,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,3,Ballkani (Suharekë),Ballkani,33,19,10,4,59,25,67,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,4,Prishtina KF (Prishtinë),Prishtina,33,18,8,7,59,25,62,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,5,Feronikeli (Drenas),Feronikeli,33,14,5,14,50,40,47,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,6,Llapi (Besianë) (Podujevë),Llapi,33,13,6,14,51,62,45,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,7,Trepça'89 (Mitrovicë),Trepça '89,33,12,8,13,55,55,44,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,8,Drenica KF (Skenderaj),Drenica,33,12,8,13,39,40,44,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,9,Flamurtari (Prishtinë),Flamurtari (Prishtinë),33,12,7,14,42,56,43,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,10,Ferizaj (Ferizaj),Ferizaj,33,9,2,22,34,70,29,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,11,Vushtrria (Vushtrri),Vushtrria,33,5,6,22,34,76,21,https://www.rsssf.org/tablesk/kosovo2020.html
+2019/20,Liga,,12,Dukagjini (Klinë),Dukagjini,33,5,4,24,27,69,19,https://www.rsssf.org/tablesk/kosovo2020.html
+2020/21,Liga,,1,Prishtina,Prishtina,36,24,6,6,65,27,78,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,2,Drita,Drita,36,22,10,4,59,28,76,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,3,Ballkani,Ballkani,36,23,5,8,79,43,74,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,4,Gjilani,Gjilani,36,12,12,12,37,38,48,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,5,Llapi,Llapi,36,13,4,19,49,56,43,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,6,Drenica,Drenica,36,10,12,14,34,48,42,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,7,Feronikeli,Feronikeli,36,10,12,14,44,36,42,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,8,Trepça '89,Trepça '89,36,12,6,18,38,54,42,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,9,Arbëria,Arbëria,36,11,7,18,42,58,40,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,10,Besa Pejë,Besa Peja,36,3,6,27,27,86,15,https://en.wikipedia.org/wiki/2020–21_Football_Superleague_of_Kosovo
+2020/21,Liga,,1,Prishtina KF (Prishtinë),Prishtina,36,24,6,6,65,27,78,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,2,Drita (Gjilan),Drita,36,22,10,4,59,28,76,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,3,Ballkani (Suharekë),Ballkani,36,23,5,8,79,43,74,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,4,Gjilani (Gjilan),Gjilani,36,12,12,12,37,38,48,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,5,Llapi (Besianë) (Podujevë),Llapi,36,13,4,19,49,56,43,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,6,Feronikeli (Drenas),Feronikeli,36,10,12,14,44,36,42,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,7,Drenica KF (Skenderaj),Drenica,36,10,12,14,34,48,42,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,8,Trepça'89 (Mitrovicë),Trepça '89,36,12,6,18,38,54,42,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,9,Arbëria (Dobrajë),Arbëria,36,11,7,18,42,58,40,https://www.rsssf.org/tablesk/kosovo2021.html
+2020/21,Liga,,10,Besa KF (Pejë),Besa Peja,36,3,6,27,27,86,15,https://www.rsssf.org/tablesk/kosovo2021.html
+2021/22,Liga,,1,Ballkani,Ballkani,36,23,7,6,61,26,76,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,2,Drita,Drita,36,18,10,8,56,25,64,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,3,Gjilani,Gjilani,36,16,14,6,57,36,62,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,4,Llapi,Llapi,36,15,9,12,57,44,54,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,5,Prishtina,Prishtina,36,14,9,13,49,37,51,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,6,Drenica,Drenica,36,14,8,14,51,48,50,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,7,Dukagjini,Dukagjini,36,12,14,10,37,34,50,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,8,Malisheva,Malisheva,36,13,9,14,45,43,48,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,9,Ulpiana,Ulpiana,36,6,9,21,34,72,27,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,10,Feronikeli,Feronikeli,36,3,3,30,16,98,12,https://en.wikipedia.org/wiki/2021–22_Football_Superleague_of_Kosovo
+2021/22,Liga,,1,Ballkani (Suharekë),Ballkani,36,23,7,6,61,26,76,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,3,Drita (Gjilan),Drita,36,18,10,8,56,25,64,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,2,Gjilani (Gjilan),Gjilani,36,16,14,6,57,36,62,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,4,Llapi (Besianë) (Podujevë),Llapi,36,15,9,12,57,44,54,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,5,Prishtina KF (Prishtinë),Prishtina,36,14,9,13,49,37,51,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,6,Drenica KF (Skenderaj),Drenica,36,14,8,14,51,48,50,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,7,Dukagjini (Klinë),Dukagjini,36,12,14,10,37,34,50,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,8,Malisheva,Malisheva,36,13,9,14,45,43,48,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,9,Ulpiana (Lipljan),Ulpiana,36,6,9,21,34,72,27,https://www.rsssf.org/tablesk/kosovo2022.html
+2021/22,Liga,,10,Feronikeli (Drenas),Feronikeli,36,3,3,30,16,98,12,https://www.rsssf.org/tablesk/kosovo2022.html
+2022/23,Liga,,1,Ballkani,Ballkani,36,20,13,3,62,32,73,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,2,Drita,Drita,36,20,10,6,63,31,70,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,3,Gjilani,Gjilani,36,13,15,8,34,34,54,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,4,Dukagjini,Dukagjini,36,14,8,14,41,37,50,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,5,Prishtina,Prishtina,36,12,12,12,46,36,48,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,6,Malisheva,Malisheva,36,12,10,14,52,52,46,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,7,Llapi,Llapi,36,11,10,15,44,50,43,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,8,Ferizaj,Ferizaj,36,10,11,15,31,50,41,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,9,Trepça '89,Trepça '89,36,10,10,16,46,62,40,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,10,Drenica,Drenica,36,6,5,25,27,62,23,https://en.wikipedia.org/wiki/2022–23_Football_Superleague_of_Kosovo
+2022/23,Liga,,1,Ballkani (Suharekë),Ballkani,36,20,13,3,62,32,73,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,2,Drita (Gjilan),Drita,36,20,10,6,63,31,70,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,3,Gjilani (Gjilan),Gjilani,36,13,15,8,34,34,54,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,4,Dukagjini (Klinë),Dukagjini,36,14,8,14,41,37,50,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,5,Prishtina KF (Prishtinë),Prishtina,36,12,12,12,46,36,48,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,6,Malisheva,Malisheva,36,12,10,14,52,52,46,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,7,Llapi (Besianë) (Podujevë),Llapi,36,11,10,15,44,50,43,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,8,Ferizaj (Ferizaj),Ferizaj,36,10,11,15,31,50,41,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,9,Trepça'89 (Mitrovicë),Trepça '89,36,10,10,16,46,62,40,https://www.rsssf.org/tablesk/kosovo2023.html
+2022/23,Liga,,10,Drenica KF (Skenderaj),Drenica,36,6,5,25,27,62,23,https://www.rsssf.org/tablesk/kosovo2023.html
+2023/24,Liga,,1,Ballkani,Ballkani,36,23,9,4,62,26,78,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,2,Llapi,Llapi,36,21,8,7,56,27,71,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,3,Drita,Drita,36,19,10,7,49,27,67,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,4,Malisheva,Malisheva,36,17,6,13,58,45,57,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,5,Prishtina,Prishtina,36,11,16,9,41,32,49,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,6,Gjilani,Gjilani,36,11,12,13,43,38,45,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,7,Dukagjini,Dukagjini,36,10,15,11,38,48,45,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,8,Feronikeli,Feronikeli,36,12,8,16,39,47,44,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,9,Fushë Kosova,Fushë Kosova,36,4,8,24,20,64,20,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,10,Liria Prizren,Liria Prizren,36,2,8,26,26,78,14,https://en.wikipedia.org/wiki/2023–24_Football_Superleague_of_Kosovo
+2023/24,Liga,,1,Ballkani (Suharekë),Ballkani,36,23,9,4,62,26,78,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,2,Llapi (Besianë) (Podujevë),Llapi,36,21,8,7,56,27,71,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,3,Drita (Gjilan),Drita,36,19,10,7,49,27,67,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,4,Malisheva,Malisheva,36,17,6,13,58,45,57,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,5,Prishtina KF (Prishtinë),Prishtina,36,11,16,9,41,32,49,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,6,Gjilani (Gjilan),Gjilani,36,11,12,13,43,38,45,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,7,Dukagjini (Klinë),Dukagjini,36,10,15,11,38,48,45,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,8,Feronikeli (Drenas),Feronikeli,36,12,8,16,39,47,44,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,9,Fushë Kosova (Fushë Kosovë),Fushë Kosova,36,4,8,24,20,64,20,https://www.rsssf.org/tablesk/kosovo2024.html
+2023/24,Liga,,10,Liria (Prizren),Liria Prizren,36,2,8,26,26,78,14,https://www.rsssf.org/tablesk/kosovo2024.html
+2024/25,Liga,,1,Drita,Drita,36,22,8,6,59,26,74,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,2,Ballkani,Ballkani,36,17,11,8,61,39,62,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,3,Malisheva,Malisheva,36,14,11,11,44,39,53,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,4,Gjilani,Gjilani,36,13,12,11,48,47,51,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,5,Ferizaj,Ferizaj,36,14,8,14,42,47,50,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,6,Prishtina,Prishtina,36,11,15,10,42,36,48,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,7,Dukagjini,Dukagjini,36,13,9,14,35,45,48,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,8,Llapi,Llapi,36,12,11,13,42,41,47,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,9,Suhareka,Suhareka,36,12,7,17,49,62,43,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,10,Feronikeli,Feronikeli,36,3,6,27,24,64,15,https://en.wikipedia.org/wiki/2024–25_Football_Superleague_of_Kosovo
+2024/25,Liga,,1,Drita (Gjilan),Drita,36,22,8,6,59,26,74,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,2,Ballkani (Suharekë),Ballkani,36,17,11,8,61,39,62,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,3,Malisheva,Malisheva,36,14,11,11,44,39,53,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,4,Gjilani (Gjilan),Gjilani,36,13,12,11,48,47,51,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,5,Ferizaj (Ferizaj),Ferizaj,36,14,8,14,42,47,50,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,6,Prishtina KF (Prishtinë),Prishtina,36,11,15,10,42,36,48,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,7,Dukagjini (Klinë),Dukagjini,36,13,9,14,35,45,48,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,8,Llapi (Besianë) (Podujevë),Llapi,36,12,11,13,42,41,47,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,9,Suhareka (Suharekë),Suhareka,36,12,7,17,49,62,43,https://www.rsssf.org/tablesk/kosovo2025.html
+2024/25,Liga,,10,Feronikeli (Drenas),Feronikeli,36,3,6,27,24,64,15,https://www.rsssf.org/tablesk/kosovo2025.html
+2025/26,Liga,,1,Drita,Drita,36,20,6,10,50,35,66,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,2,Malisheva,Malisheva,36,18,5,13,58,50,59,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,3,Ballkani,Ballkani,36,17,7,12,61,41,58,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,4,Dukagjini,Dukagjini,36,13,12,11,42,36,51,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,5,Gjilani,Gjilani,36,14,9,13,47,48,51,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,6,Drenica,Drenica,36,15,5,16,46,55,50,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,7,Prishtina,Prishtina,36,13,10,13,52,51,49,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,8,Llapi,Llapi,36,13,10,13,46,50,49,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,9,Ferizaj,Ferizaj,36,9,9,18,40,55,36,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,10,Prishtina e Re,Prishtina e Re,36,8,7,21,39,60,31,https://en.wikipedia.org/wiki/2025–26_Football_Superleague_of_Kosovo
+2025/26,Liga,,1,Drita (Gjilan),Drita,36,20,6,10,50,35,66,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,2,Malisheva,Malisheva,36,18,5,13,58,50,59,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,3,Ballkani (Suharekë),Ballkani,36,17,7,12,61,41,58,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,4,Dukagjini (Klinë),Dukagjini,36,13,12,11,42,36,51,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,5,Gjilani (Gjilan),Gjilani,36,14,9,13,47,48,51,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,6,Drenica KF (Skenderaj),Drenica,36,15,5,16,46,55,50,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,7,Prishtina KF (Prishtinë),Prishtina,36,13,10,13,52,51,49,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,8,Llapi (Besianë) (Podujevë),Llapi,36,13,10,13,46,50,49,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,9,Ferizaj (Ferizaj),Ferizaj,36,9,9,18,40,55,36,https://www.rsssf.org/tablesk/kosovo2026.html
+2025/26,Liga,,10,Prishtina e Re (Hajvali),Prishtina e Re,36,8,7,21,39,60,31,https://www.rsssf.org/tablesk/kosovo2026.html

@@ -1,0 +1,532 @@
+{{ infobox football league season
+| image              = 
+| caption            = 
+| name               = [[Mestaruussarja]]
+| season             = 1980
+| champions          = 
+| premiers           = 
+| promoted           = 
+| relegated          = 
+| continental_cup1   = 
+| continental_cup1_qualifiers = 
+| continental_cup2   = 
+| continental_cup2_qualifiers = 
+| matches            = 
+| goals              = 
+| average_goals      = 
+| top_goalscorer     = 
+| biggest_home_win   = 
+| biggest_away_win   = 
+| highest_scoring    = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| highest_attendance = 
+| lowest_attendance  = 
+| average_attendance = 
+| prev_season        = [[1979 Mestaruussarja|1979]]
+| next_season        = [[1981 Mestaruussarja|1981]]
+}}
+Statistics of [[Mestaruussarja]] in the 1980 season.
+
+==Overview==
+Preliminary Stage is performed in 12 teams, and higher 8 teams go into Championship Group. Lower 4 teams fought in promotion/relegation group with higher 4 teams of [[Ykkönen]].
+
+[[Oulun Palloseura|OPS Oulu]] won the championship.
+
+==Preliminary stage==
+===Table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=OUL|name_OUL=[[Oulun Palloseura|OPS Oulu]]
+|team2=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team3=HJK|name_HJK=[[HJK Helsinki]]
+|team4=HAK|name_HAK=[[FC Haka|Haka Valkeakoski]]
+|team5=KTP|name_KTP=[[KTP Kotka]]
+|team6=ILV|name_ILV=[[Ilves|Ilves Tampere]]
+|team7=S78|name_S78=[[Sepsi-78]]
+|team8=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|team9=OTP|name_OTP=[[OTP Oulu]]
+|team10=REI|name_REI=[[Reipas Lahti]]
+|team11=KPT|name_KPT=[[KPT Kuopio]]
+|team12=KPV|name_KPV=[[Kokkolan Palloveikot|KPV Kokkola]]
+|win_OUL=13|draw_OUL=8|loss_OUL=1|gf_OUL=49|ga_OUL=15
+|win_TPS=12|draw_TPS=7|loss_TPS=3|gf_TPS=38|ga_TPS=17
+|win_HJK=12|draw_HJK=6|loss_HJK=4|gf_HJK=39|ga_HJK=22
+|win_HAK=13|draw_HAK=4|loss_HAK=5|gf_HAK=41|ga_HAK=30
+|win_KTP=7|draw_KTP=10|loss_KTP=5|gf_KTP=24|ga_KTP=23
+|win_ILV=5|draw_ILV=9|loss_ILV=8|gf_ILV=30|ga_ILV=34
+|win_S78=7|draw_S78=5|loss_S78=10|gf_S78=36|ga_S78=48
+|win_KPS=7|draw_KPS=3|loss_KPS=12|gf_KPS=28|ga_KPS=45
+|win_OTP=6|draw_OTP=4|loss_OTP=12|gf_OTP=24|ga_OTP=47
+|win_REI=5|draw_REI=5|loss_REI=12|gf_REI=27|ga_REI=32
+|win_KPT=5|draw_KPT=5|loss_KPT=12|gf_KPT=29|ga_KPT=36
+|win_KPV=2|draw_KPV=10|loss_KPV=10|gf_KPV=20|ga_KPV=36
+
+|col_CG=#D0F0C0|text_CG=
+|result1=CG|result2=CG|result3=CG|result4=CG|result5=CG|result6=CG|result7=CG|result8=CG
+|col_RG=#FFE6E6|text_RG=
+|result9=RG|result10=RG|result11=RG|result12=RG
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=ILV|team4=KPT|team5=KPV
+|team6=KTP|team7=KPS|team8=OPS|team9=OTP|team10=REI
+|team11=S78|team12=TPS
+
+|name_OPS=[[Oulun Palloseura|OPS]]
+|match_OPS_TPS=1–1
+|match_OPS_HJK=0–0
+|match_OPS_HAK=4–0
+|match_OPS_KTP=3–0
+|match_OPS_ILV=2–1
+|match_OPS_S78=6–2
+|match_OPS_KPS=1–0
+|match_OPS_OTP=3–0
+|match_OPS_REI=4–1
+|match_OPS_KPT=6–0
+|match_OPS_KPV=1–1
+
+|name_TPS=[[Turun Palloseura|TPS]]
+|match_TPS_OPS=1–1
+|match_TPS_HJK=3–0
+|match_TPS_HAK=3–1
+|match_TPS_KTP=1–1
+|match_TPS_ILV=1–1
+|match_TPS_S78=3–1
+|match_TPS_KPS=1–0
+|match_TPS_OTP=6–1
+|match_TPS_REI=2–1
+|match_TPS_KPT=3–1
+|match_TPS_KPV=0–1
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_OPS=1–0
+|match_HJK_TPS=1–2
+|match_HJK_HAK=1–1
+|match_HJK_KTP=1–1
+|match_HJK_ILV=4–2
+|match_HJK_S78=6–0
+|match_HJK_KPS=4–1
+|match_HJK_OTP=3–0
+|match_HJK_REI=0–5
+|match_HJK_KPT=2–2
+|match_HJK_KPV=2–0
+
+|name_HAK=[[FC Haka]]
+|match_HAK_OPS=0–0
+|match_HAK_TPS=0–0
+|match_HAK_HJK=1–0
+|match_HAK_KTP=2–0
+|match_HAK_ILV=2–2
+|match_HAK_S78=2–5
+|match_HAK_KPS=4–2
+|match_HAK_OTP=4–1
+|match_HAK_REI=1–0
+|match_HAK_KPT=2–0
+|match_HAK_KPV=4–2
+
+|name_KTP=[[KTP Kotka|KTP]]
+|match_KTP_OPS=2–4
+|match_KTP_TPS=0–0
+|match_KTP_HJK=0–1
+|match_KTP_HAK=1–0
+|match_KTP_ILV=1–1
+|match_KTP_S78=5–1
+|match_KTP_KPS=3–0
+|match_KTP_OTP=1–1
+|match_KTP_REI=2–1
+|match_KTP_KPT=1–0
+|match_KTP_KPV=1–0
+
+|name_ILV=[[Ilves (football)|Ilves]]
+|match_ILV_OPS=0–1
+|match_ILV_TPS=0–0
+|match_ILV_HJK=0–1
+|match_ILV_HAK=1–4
+|match_ILV_KTP=0–2
+|match_ILV_S78=2–1
+|match_ILV_KPS=5–0
+|match_ILV_OTP=1–0
+|match_ILV_REI=2–2
+|match_ILV_KPT=3–1
+|match_ILV_KPV=2–2
+
+|name_S78=[[Sepsi-78]]
+|match_S78_OPS=2–2
+|match_S78_TPS=1–3
+|match_S78_HJK=0–3
+|match_S78_HAK=0–3
+|match_S78_KTP=1–1
+|match_S78_ILV=2–1
+|match_S78_KPS=5–1
+|match_S78_OTP=1–2
+|match_S78_REI=1–0
+|match_S78_KPT=4–2
+|match_S78_KPV=1–1
+
+|name_KPS=[[KuPS]]
+|match_KPS_OPS=0–5
+|match_KPS_TPS=2–1
+|match_KPS_HJK=0–1
+|match_KPS_HAK=2–3
+|match_KPS_KTP=0–0
+|match_KPS_ILV=5–1
+|match_KPS_S78=1–3
+|match_KPS_OTP=4–1
+|match_KPS_REI=1–0
+|match_KPS_KPT=3–1
+|match_KPS_KPV=1–1
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_OPS=0–1
+|match_OTP_TPS=1–0
+|match_OTP_HJK=1–1
+|match_OTP_HAK=5–2
+|match_OTP_KTP=0–0
+|match_OTP_ILV=1–3
+|match_OTP_S78=2–1
+|match_OTP_KPS=2–3
+|match_OTP_REI=1–3
+|match_OTP_KPT=0–4
+|match_OTP_KPV=3–1
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_OPS=0–1
+|match_REI_TPS=1–4
+|match_REI_HJK=1–3
+|match_REI_HAK=1–2
+|match_REI_KTP=1–1
+|match_REI_ILV=2–2
+|match_REI_S78=1–3
+|match_REI_KPS=0–0
+|match_REI_OTP=0–0
+|match_REI_KPT=1–0
+|match_REI_KPV=3–0
+
+|name_KPT=[[KPT Kuopio|KPT]]
+|match_KPT_OPS=1–1
+|match_KPT_TPS=0–1
+|match_KPT_HJK=0–2
+|match_KPT_HAK=0–1
+|match_KPT_KTP=5–1
+|match_KPT_ILV=0–0
+|match_KPT_S78=1–1
+|match_KPT_KPS=0–1
+|match_KPT_OTP=4–0
+|match_KPT_REI=2–1
+|match_KPT_KPV=1–1
+
+|name_KPV=[[Kokkolan Palloveikot|KPV]]
+|match_KPV_OPS=2–2
+|match_KPV_TPS=1–2
+|match_KPV_HJK=2–2
+|match_KPV_HAK=0–2
+|match_KPV_KTP=0–0
+|match_KPV_ILV=0–0
+|match_KPV_S78=0–0
+|match_KPV_KPS=3–1
+|match_KPV_OTP=1–2
+|match_KPV_REI=0–2
+|match_KPV_KPT=1–4
+
+|update=complete|source=
+}}
+
+==Championship group==
+===Table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+|winpoints=2
+
+|team1=OUL|name_OUL=[[Oulun Palloseura|OPS Oulu]]
+|team2=HAK|name_HAK=[[FC Haka|Haka Valkeakoski]]
+|team3=HJK|name_HJK=[[HJK Helsinki]]
+|team4=TPS|name_TPS=[[Turun Palloseura|TPS Turku]]
+|team5=KTP|name_KTP=[[KTP Kotka]]
+|team6=ILV|name_ILV=[[Ilves|Ilves Tampere]]
+|team7=S78|name_S78=[[Sepsi-78]]
+|team8=KPS|name_KPS=[[KuPS|KuPS Kuopio]]
+|win_OUL=15|draw_OUL=13|loss_OUL=1|gf_OUL=70|ga_OUL=30|status_OUL=C
+|win_HAK=16|draw_HAK=8|loss_HAK=5|gf_HAK=57|ga_HAK=37
+|win_HJK=15|draw_HJK=9|loss_HJK=5|gf_HJK=48|ga_HJK=29
+|win_TPS=14|draw_TPS=10|loss_TPS=5|gf_TPS=48|ga_TPS=29
+|win_KTP=9|draw_KTP=13|loss_KTP=7|gf_KTP=36|ga_KTP=39
+|win_ILV=8|draw_ILV=11|loss_ILV=10|gf_ILV=48|ga_ILV=44
+|win_S78=9|draw_S78=5|loss_S78=15|gf_S78=47|ga_S78=67
+|win_KPS=7|draw_KPS=5|loss_KPS=17|gf_KPS=35|ga_KPS=63
+
+|adjust_points_OUL=-17
+|adjust_points_HAK=-15
+|adjust_points_HJK=-15
+|adjust_points_TPS=-15
+|adjust_points_KTP=-12
+|adjust_points_ILV=-9
+|adjust_points_S78=-9
+|adjust_points_KPS=-8
+
+|col_C=#D0F0C0|text_C=
+|result1=C
+|col_U=#BBEBFF|text_U=
+|result2=U
+|col_CC=#CCCCFF|text_CC=
+|result5=CC
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+The points were halved (rounded upwards in uneven cases) after the preliminary stage.
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=HAK|team2=HJK|team3=ILV|team4=KTP|team5=KPS
+|team6=OPS|team7=S78|team8=TPS
+
+|name_OPS=[[Oulun Palloseura|OPS]]
+|match_OPS_HAK=1–1
+|match_OPS_HJK=null
+|match_OPS_TPS=2–2
+|match_OPS_KTP=null
+|match_OPS_ILV=null
+|match_OPS_S78=3–2
+|match_OPS_KPS=7–2
+
+|name_HAK=[[FC Haka]]
+|match_HAK_OPS=null
+|match_HAK_HJK=null
+|match_HAK_TPS=3–0
+|match_HAK_KTP=1–1
+|match_HAK_ILV=null
+|match_HAK_S78=5–1
+|match_HAK_KPS=2–2
+
+|name_HJK=[[HJK Helsinki]]
+|match_HJK_OPS=2–2
+|match_HJK_HAK=1–1
+|match_HJK_TPS=null
+|match_HJK_KTP=null
+|match_HJK_ILV=3–2
+|match_HJK_S78=1–0
+|match_HJK_KPS=null
+
+|name_TPS=[[Turun Palloseura|TPS Turku]]
+|match_TPS_OPS=null
+|match_TPS_HAK=null
+|match_TPS_HJK=0–0
+|match_TPS_KTP=3–1
+|match_TPS_ILV=1–1
+|match_TPS_S78=null
+|match_TPS_KPS=2–0
+
+|name_KTP=[[KTP Kotka|KTP]]
+|match_KTP_OPS=4–4
+|match_KTP_HAK=null
+|match_KTP_HJK=1–0
+|match_KTP_TPS=null
+|match_KTP_ILV=1–5
+|match_KTP_S78=null
+|match_KTP_KPS=null
+
+|name_ILV=[[Ilves (football)|Ilves]]
+|match_ILV_OPS=2–2
+|match_ILV_HAK=1–3
+|match_ILV_HJK=null
+|match_ILV_TPS=null
+|match_ILV_KTP=null
+|match_ILV_S78=6–0
+|match_ILV_KPS=null
+
+|name_S78=[[Sepsi-78]]
+|match_S78_OPS=null
+|match_S78_HAK=null
+|match_S78_HJK=null
+|match_S78_TPS=5–2
+|match_S78_KTP=1–2
+|match_S78_ILV=null
+|match_S78_KPS=2–0
+
+|name_KPS=[[KuPS]]
+|match_KPS_OPS=null
+|match_KPS_HAK=null
+|match_KPS_HJK=1–2
+|match_KPS_TPS=null
+|match_KPS_KTP=2–2
+|match_KPS_ILV=0–1
+|match_KPS_S78=null
+
+|update=complete|source=
+}}
+
+==Promotion and relegation group==
+===Table===
+{{#invoke:sports table|main|style=WDL
+|res_col_header=PR
+|sortable_table=y
+|winpoints=2
+
+|team1=KPT|name_KPT=[[KPT Kuopio]]
+|team2=RPS|name_RPS=[[RoPS Rovaniemi]]
+|team3=MPM|name_MPM=[[MP Mikkeli]]
+|team4=MPK|name_MPK=[[Mikkelin Pallo-Kissat|MiPK Mikkeli]]
+|team5=LAH|name_LAH=[[FC Lahti|Kuusysi Lahti]]
+|team6=KPV|name_KPV=[[Kokkolan Palloveikot|KPV Kokkola]]
+|team7=OTP|name_OTP=[[OTP Oulu]]
+|team8=REI|name_REI=[[Reipas Lahti]]
+|win_KPT=3|draw_KPT=3|loss_KPT=1|gf_KPT=12|ga_KPT=7
+|win_RPS=3|draw_RPS=2|loss_RPS=2|gf_RPS=14|ga_RPS=11|status_RPS=P
+|win_MPM=3|draw_MPM=1|loss_MPM=3|gf_MPM=12|ga_MPM=9|status_MPM=P
+|win_MPK=4|draw_MPK=1|loss_MPK=2|gf_MPK=14|ga_MPK=12|status_MPK=P
+|win_LAH=3|draw_LAH=2|loss_LAH=2|gf_LAH=16|ga_LAH=10
+|win_KPV=4|draw_KPV=0|loss_KPV=3|gf_KPV=11|ga_KPV=15|status_KPV=R
+|win_OTP=2|draw_OTP=1|loss_OTP=4|gf_OTP=9|ga_OTP=16|status_OTP=R
+|win_REI=1|draw_REI=0|loss_REI=6|gf_REI=14|ga_REI=22|status_REI=R
+
+|show_bonus_points=y
+|adjust_points_KPT=2
+|adjust_points_RPS=3
+|adjust_points_MPM=4
+|adjust_points_MPK=2
+|adjust_points_LAH=1
+|adjust_points_KPV=1
+|adjust_points_OTP=4
+|adjust_points_REI=3
+
+|col_P=#ACE1AF|text_P=
+|result2=P|result3=P|result4=P
+|col_R=#FFCCCC|text_R=
+|result6=R|result7=R|result8=R
+|update=complete|source=[https://www.rsssf.org/tablesf/finhist.html rsssf.com]
+}}
+The teams obtained bonus points on the basis of their preliminary stage position.
+
+===Results===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=KPV|team2=KPT|team3=KUU|team4=MPK|team5=MPM
+|team6=OTP|team7=REI|team8=RPS
+
+|name_KPT=[[KPT Kuopio|KPT]]
+|match_KPT_RPS=null
+|match_KPT_MPM=null
+|match_KPT_MPK=null
+|match_KPT_KUU=1–1
+|match_KPT_KPV=1–2
+|match_KPT_OTP=null
+|match_KPT_REI=4–1
+
+|name_RPS=[[RoPS Rovaniemi|RoPS]]
+|match_RPS_KPT=1–1
+|match_RPS_MPM=null
+|match_RPS_MPK=null
+|match_RPS_KUU=4–2
+|match_RPS_KPV=2–1
+|match_RPS_OTP=null
+|match_RPS_REI=3–0
+
+|name_MPM=[[MP Mikkeli|MP]]
+|match_MPM_KPT=1–3
+|match_MPM_RPS=3–1
+|match_MPM_MPK=2–1
+|match_MPM_KUU=0–0
+|match_MPM_KPV=null
+|match_MPM_OTP=null
+|match_MPM_REI=null
+
+|name_MPK=[[Mikkelin Pallo-Kissat|MiPK]]
+|match_MPK_KPT=1–1
+|match_MPK_RPS=2–1
+|match_MPK_MPM=null
+|match_MPK_KUU=3–2
+|match_MPK_KPV=null
+|match_MPK_OTP=null
+|match_MPK_REI=null
+
+|name_KUU=[[FC Lahti|Kuusysi]]
+|match_KUU_KPT=null
+|match_KUU_RPS=null
+|match_KUU_MPM=null
+|match_KUU_MPK=null
+|match_KUU_KPV=4–0
+|match_KUU_OTP=4–0
+|match_KUU_REI=3–2
+
+|name_KPV=[[Kokkolan Palloveikot|KPV]]
+|match_KPV_KPT=null
+|match_KPV_RPS=null
+|match_KPV_MPM=1–0
+|match_KPV_MPK=4–1
+|match_KPV_KUU=null
+|match_KPV_OTP=3–1
+|match_KPV_REI=null
+
+|name_OTP=[[OTP Oulu|OTP]]
+|match_OTP_KPT=0–1
+|match_OTP_RPS=2–2
+|match_OTP_MPM=1–0
+|match_OTP_MPK=1–4
+|match_OTP_KUU=null
+|match_OTP_KPV=null
+|match_OTP_REI=null
+
+|name_REI=[[Reipas Lahti|Reipas]]
+|match_REI_KPT=null
+|match_REI_RPS=null
+|match_REI_MPM=2–6
+|match_REI_MPK=1–2
+|match_REI_KUU=null
+|match_REI_KPV=6–0
+|match_REI_OTP=2–4
+
+|update=complete|source=
+}}
+
+==Attendances==
+
+{| class="wikitable sortable"
+! No. !! Club !! Average
+|-
+| 1 || KTP || 2,980
+|-
+| 2 || HJK || 2,930
+|-
+| 3 || Ilves || 2,762
+|-
+| 4 || KuPS || 2,177
+|-
+| 5 || Haka || 2,055
+|-
+| 6 || OPS || 2,036
+|-
+| 7 || Koparit || 2,013
+|-
+| 8 || TPS || 1,754
+|-
+| 9 || Sepsi || 1,632
+|-
+| 10 || KPV || 1,621
+|-
+| 11 || Reipas || 1,565
+|-
+| 12 || OTP || 1,253
+|}<small>Source:<ref>{{Cite web|url=https://www.european-football-statistics.co.uk/attn/archive/fin/avefin80.htm|title=Historical attendances|website=European-football-statistics.co.uk|access-date=September 28, 2026}}</ref></small>
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesf/finhist.html Finland - List of final tables (RSSSF)]
+
+{{Veikkausliiga seasons}}
+{{1979–80 in European Football (UEFA)}}
+{{1980–81 in European Football (UEFA)}}
+
+[[Category:Mestaruussarja seasons]]
+[[Category:1980 in European association football leagues|Fin]]
+[[Category:1980 in Finnish football|1]]

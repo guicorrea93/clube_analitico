@@ -1,0 +1,214 @@
+{{Infobox football league season
+| name             = [[Kategoria Superiore|Albanian National Championship]]
+| season           = 1931
+| champions        = [[KF Tirana]]
+| top_goalscorer   = [[Aristotel Samsuri]] ([[Skënderbeu Korçë|Skënderbeu]])
+| biggest_home_win = [[Skënderbeu]] 7-0 [[FK Tomori Berat|SK Muzaka]]
+| biggest_away_win = 0-2 by 3 teams
+| highest_scoring  = [[Skënderbeu Korçë|Skënderbeu]] 7-0 [[FK Tomori Berat|SK Muzaka]] & [[KS Elbasani|SK Elbasani]] 6-1 [[FK Tomori Berat|SK Muzaka]]
+| matches          = 18
+| goals            = 54
+| prev_season = [[1930 Albanian National Championship|1930]]
+| next_season = [[1932 Albanian National Championship|1932]]
+}}
+
+The '''1931 Albanian National Championship''' was the second edition of the [[Kategoria Superiore|Albanian National Championship]], the top professional league for [[association football]] clubs.
+
+==Teams==
+
+{| class="wikitable sortable"
+|-
+! Team name !! Location 
+!Name Changes
+|-
+| style="text-align:center"| [[Flamurtari Vlorë|Flamurtari]] || [[Vlorë]], [[Vlorë County]]
+|
+|-
+| style="text-align:center"| [[Skënderbeu Korçë|Skënderbeu]] || [[Korçë]], [[Korçë County]] 
+|
+|-
+| style="text-align:center"| [[Teuta Durrës|Teuta]] || [[Durrës]], [[Durrës County]]
+|
+|-
+| style="text-align:center"| [[KF Tirana]] || [[Tirana]], [[Tirana County]] 
+|
+|-
+| style="text-align:center"| [[Bashkimi Shkodran]] || [[Shkodër]], [[Shkodër County]]
+|
+|-
+| style="text-align:center"|[[KS Elbasani|SK Elbasani]] ||[[Elbasan]], [[Elbasan County]]
+|Urani changed name to SK. Elbasani
+|-
+| style="text-align:center"|[[FK Tomori Berat|SK Muzaka]] ||[[Berat]], [[Berat County]]
+|
+|}
+
+===Team locations===
+{{location map+ |Albania |float=right|width=400|caption=Location of the teams in the '''1931 Albanian National Championship'''|places=
+{{location map~ |Albania |lat=40.455922 |long=19.488986 |label=[[Flamurtari Vlorë|Flamurtari]]|position=right}}
+{{location map~ |Albania |lat=40.625833 |long=20.782778 |label=[[Skënderbeu Korçë|Skënderbeu]]|position=right}}
+{{location map~ |Albania |lat=41.326081 |long=19.449856 |label=[[Teuta Durrës|Teuta]]|position=left}}
+{{location map~ |Albania |lat=41.319 |long=19.811 |label=[[KF Tirana|SK Tirana]]|position=top}}
+{{location map~ |Albania |lat=42.070031 |long=19.506558 |label=[[Bashkimi Shkodran]]|position=right}}
+{{location map~ |Albania |lat=41.1 |long=20.066667|label=[[KS Elbasani|SK Elbasani]]|position=left}}
+{{location map~ |Albania |lat=40.7 |long=19.95 |label=[[FK Tomori Berat|SK Muzaka]]|position=right}}
+}}
+
+==Overview==
+It was contested by 7 teams. The tournament ran from April 19 to July 5, 1931. [[KF Tirana|SK Tirana]] won the championship. For the 1931 season the league was divided into two groups, Group A consisted of [[KF Tirana|SK Tirana]], [[Vllaznia|Bashkimi Shkodran]] from [[Shkodër]] and [[Flamurtari|Sportklub Vlora]] from [[Vlorë]]. Group B consisted of [[Teuta Durrës|Teuta]] from [[Durrës]], [[Skënderbeu]] from [[Korçë]], [[KS Elbasani|SK Elbasani]] and [[FK Tomori Berat|SK Muzaka]] from [[Berat]]. Urani changed their name to SK Elbasani for this season.
+
+==Regular season==
+
+===Group A===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|update=complete
+|source=[https://www.rsssf.org/tablesa/alba31.html RSSSF.org]
+
+<!--Update team positions here-->
+|team1=TIR |team2=BAS |team3=SKV
+
+<!--Update team qualifications here (defined below)-->
+|result1=Q
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|win_BAS=2|draw_BAS=1|loss_BAS=1|gf_BAS=4|ga_BAS=3<!-- Bashkimi Shkodran -->
+|win_SKV=1|draw_SKV=0|loss_SKV=3|gf_SKV=4|ga_SKV=9<!-- Sportklub Vlora -->
+|win_TIR=2|draw_TIR=1|loss_TIR=1|gf_TIR=6|ga_TIR=2<!-- Tirana -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_BAS=[[KF Vllaznia Shkodër|Bashkimi Shkodran]]
+|name_SKV=[[Flamurtari Vlorë|Sportklub Vlora]]
+|name_TIR=[[KF Tirana|Tirana]]
+
+<!--Team status-->
+|status_TIR=Q
+
+<!--Table settings and rules-->
+|use_goal_ratio=y
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+
+<!-- Points -->
+|winpoints=2
+
+<!--Qualification and relegation column definitions-->
+|col_Q=green1|text_Q=
+
+<!-- Results -->
+|matches_style=FBR|solid_cell=grey
+|show_matches=yes
+
+|match_TIR_BAS=0–0
+|match_TIR_SKV=4–1
+
+|match_BAS_TIR=1–0
+|match_BAS_SKV=2–1
+
+|match_SKV_TIR=0–2
+|match_SKV_BAS=2–1
+
+}}</onlyinclude>
+
+===Group B===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|update=complete
+|source=[https://www.rsssf.org/tablesa/alba31.html RSSSF.org]
+
+<!--Update team positions here-->
+|team1=TEU |team2=SKË |team3=ELB |team4=MUZ
+
+<!--Update team qualifications here (defined below)-->
+|result1=Q
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|win_ELB=3|draw_ELB=0|loss_ELB=3|gf_ELB=10|ga_ELB=6 <!-- Elbasani -->
+|win_MUZ=0|draw_MUZ=1|loss_MUZ=5|gf_MUZ=2 |ga_MUZ=20<!-- SK Muzaka -->
+|win_SKË=2|draw_SKË=2|loss_SKË=2|gf_SKË=13|ga_SKË=7 <!-- Skënderbeu -->
+|win_TEU=5|draw_TEU=1|loss_TEU=0|gf_TEU=15|ga_TEU=2 <!-- Teuta -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_ELB=[[KF Elbasani|Elbasani]]
+|name_MUZ=[[FK Tomori Berat|Muzaka]]
+|name_SKË=[[KF Skënderbeu Korçë|Skënderbeu]]
+|name_TEU=[[KF Teuta Durrës|Teuta]]
+
+<!--Team status-->
+|status_TEU=Q
+
+<!--Table settings and rules-->
+|use_goal_ratio=y
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+
+<!-- Points -->
+|winpoints=2
+
+<!--Qualification and relegation column definitions-->
+|col_Q=green1|text_Q=
+
+<!-- Results -->
+|matches_style=FBR|solid_cell=grey
+|show_matches=yes
+
+|match_TEU_SKË=2–0
+|match_TEU_ELB=4–0
+|match_TEU_MUZ=3–0
+
+|match_SKË_TEU=2–2
+|match_SKË_ELB=3–0
+|match_SKË_MUZ=7–0
+
+|match_ELB_TEU=0–2
+|match_ELB_SKË=2–0
+|match_ELB_MUZ=6–1
+
+|match_MUZ_TEU=0–2
+|match_MUZ_SKË=1–1
+|match_MUZ_ELB=0–1
+}}</onlyinclude>
+<small> Note: 'Bashkimi Shkodran' is the previous name for [[KF Vllaznia Shkodër|Vllaznia]], 'Sportklub Vlora' is the previous name for [[Flamurtari Vlorë|Flamurtari]] and 'SK Muzaka' is the previous name for [[FK Tomori Berat|Tomori]]</small>
+
+==Championship final==
+*[[KF Tirana|SK Tirana]] 1-1 [[Teuta Durrës|Teuta]]
+*[[Teuta Durrës|Teuta]] 0-3 [[KF Tirana|SK Tirana]]
+
+==Top Goal Scorer==
+* [[Aristotel Samsuri]] - [[Skënderbeu Korçë|Skënderbeu]] - 9 goals <ref>[https://www.rsssf.org/tablesa/alba31.html ] Albania - List of final tables (RSSSF)</ref>
+
+==Winning Squad of SK Tirana==
+{{Fs start}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Rudolf Gurashi]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Vasfi Samimi]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Abdullah Sherri]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Sabit Coku]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Vasil Kajano]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Bexhet Jolldashi]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Irfan Gjinali]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Muhamet Agolli]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Gjon Sabati]]}}
+{{Fs mid}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Adem Karapici]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Isuf Dashi]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Hysen Kusi]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Hilmi Kosova]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Mark Gurashi]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Halim Begeja]]}}
+{{Fs player|no=|pos=FW|nat=Albania|natvar=1928|name=[[Emil Hajnali]]}}
+{{Fs player|no=|pos=|nat=Albania|natvar=1928|name=[[Llazar Miha]]}}
+{{Fs player|no=|pos=FW|nat=Albania|natvar=1928|name=[[Selman Stermasi]]|other=[[captain (association football)|captain]]}}
+{{Fs end}}
+:Trainer: [[Selman Stermasi]]
+
+==References==
+{{Reflist}}
+*[http://www.giovanniarmillotta.it/albania/calcio/alba31.html Unofficial Site of Albanian Football (Giovanni Armillotta)] {{Webarchive|url=https://web.archive.org/web/20150924022250/http://www.giovanniarmillotta.it/albania/calcio/alba31.html |date=2015-09-24 }}
+*[https://www.rsssf.org/tablesa/alba31.html Albania - List of final tables from RSSSF website]
+
+{{Kategoria Superiore seasons |state=autocollapse}}
+{{1930–31 in European Football (UEFA)}}
+{{1931–32 in European Football (UEFA)}}
+
+[[Category:Kategoria Superiore seasons]]
+[[Category:1931 in Albanian football|1]]
+[[Category:1931–32 in European association football leagues|Albania]]
+[[Category:1930–31 in European association football leagues|Albania]]

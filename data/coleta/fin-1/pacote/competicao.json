@@ -1,0 +1,16 @@
+{
+ "slug": "fin-1",
+ "nome": "Campeonato Finlandês",
+ "nome_curto": "Finlandês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "FIN",
+ "pais_nome": "Finlândia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Finlandês",
+ "menu_painel": "Finlândia · 1ª divisão",
+ "do_painel": "do Campeonato Finlandês",
+ "o_painel": "o Campeonato Finlandês",
+ "observacao": "O campeonato da Finlândia desde 1908: em copa (Mestaruuskilpailu) até 1929 e em 1940 e 1942; a Mestaruussarja desde 1930 (de 1945 a 1947, com a fase final entre os clubes da SPL e do TUL), a Futisliiga em 1990 e 1991 e a Veikkausliiga desde 1992. 1914 e 1943 não foram disputados."
+}

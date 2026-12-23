@@ -1,0 +1,16 @@
+{
+ "slug": "mkd-1",
+ "nome": "Campeonato Macedônio",
+ "nome_curto": "Macedônio",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MKD",
+ "pais_nome": "Macedônia do Norte",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Macedônio",
+ "menu_painel": "Macedônia do Norte · 1ª divisão",
+ "do_painel": "do Campeonato Macedônio",
+ "o_painel": "o Campeonato Macedônio",
+ "observacao": "A Prva Liga da Macedônia (do Norte, desde 2019) independente, desde 1992/93. O campeonato macedônio de antes, a liga da república iugoslava, era regional (a liga nacional da época é a iugoslava)."
+}

@@ -1,0 +1,16 @@
+{
+ "slug": "mda-1",
+ "nome": "Campeonato Moldavo",
+ "nome_curto": "Moldavo",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MDA",
+ "pais_nome": "Moldávia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Moldavo",
+ "menu_painel": "Moldávia · 1ª divisão",
+ "do_painel": "do Campeonato Moldavo",
+ "o_painel": "o Campeonato Moldavo",
+ "observacao": "A liga da Moldávia independente, desde 1992 (Divizia Națională até 2021/22, Super Liga de 2022/23 a 2024/25, Liga em 2025/26): a primavera de 1992, outono-primavera de 1992/93 a 2016/17, o outono de transição de 2017, ano civil em 2018 e 2019 e outono-primavera desde 2020/21."
+}

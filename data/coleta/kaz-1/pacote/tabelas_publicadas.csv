@@ -1,0 +1,1290 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992,Primeira fase,A,1,Kairat,Kairat,20,16,2,2,49,10,34,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,2,Fosfor,Taraz,20,12,3,5,36,19,27,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,3,Tselinnik Tselinograd,Zhenis,20,10,4,6,35,26,24,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,4,Zhiger,Zhiger (Shymkent),20,9,6,5,35,21,24,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,5,Gornyak,Gornyak,20,10,3,7,24,22,23,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,6,Khimik,Tobol,20,9,2,9,30,26,20,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,7,Aktyubinets,Aktobe,20,7,6,7,22,19,20,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,8,Aktau,Caspiy,20,8,2,10,27,33,18,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,9,Uralets,Akzhayik,20,5,3,12,15,39,13,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,10,Kokshetau,Okzhetpes,20,5,1,14,15,39,11,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,11,Arman,Arman,20,3,0,17,24,58,6,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,A,1,Kairat Alma-Ata,Kairat,20,16,2,2,49,10,34,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,2,Fosfor Dzhambul,Taraz,20,12,3,5,36,19,27,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,3,Selinnik Selinograd,Zhenis,20,10,4,6,35,26,24,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,4,Zhiger Chymkent,Zhiger (Shymkent),20,9,6,5,35,21,24,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,5,Gorniak Hromtau,Gornyak,20,10,3,7,24,22,23,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,6,Himik Kustanai,Tobol,20,9,2,9,30,26,20,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,7,Aktiubinez Aktiubinsk,Aktobe,20,7,6,7,22,19,20,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,8,FC Aktau,Caspiy,20,8,2,10,27,33,18,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,9,Uralez Uralsk,Akzhayik,20,5,3,12,15,39,13,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,10,Koksheatau Kokchetav,Okzhetpes,20,5,1,14,15,39,11,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,A,11,Arman Kentau,Arman,20,3,0,17,24,58,6,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,1,Batyr,Ekibastuzets,24,16,2,6,35,17,34,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,2,Shakhter Karagandy,Shakhter Karagandy,24,13,8,3,46,17,34,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,3,Traktor,Irtysh Pavlodar,24,14,5,5,47,26,33,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,4,Kaisar,Kaisar,24,14,1,9,33,20,29,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,5,Arsenal-SKIF,Ordabasy,24,12,5,7,38,21,29,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,6,Vostok,Vostok,24,13,1,10,39,26,27,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,7,Spartak,Yelimay,24,12,3,9,42,41,27,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,8,Bolat,Shakhter-Bulat,24,9,7,8,32,23,25,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,9,Metallist,Kyzylzhar,24,9,6,9,41,41,24,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,10,Montazhnik,Turkestan,24,6,7,11,32,39,19,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,11,Zhetysu,Zhetysu,24,5,6,13,31,35,16,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,12,Zenit Kokshetau,Azhar,24,4,1,19,14,60,9,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,13,CSKA,CSKA Almaty,23,3,0,20,27,91,6,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Primeira fase,B,1,Escibastusez Ekibastuz,Ekibastuzets,24,16,2,6,35,17,34,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,2,Shahter Karaganda,Shakhter Karagandy,24,13,8,3,46,17,34,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,3,Traktor Pavlodar,Irtysh Pavlodar,24,14,5,5,47,26,33,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,4,Kaisar Kzyl-Orda,Kaisar,24,14,1,9,33,20,29,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,5,Arsenal-SKIF Chymkent,Ordabasy,24,12,5,7,38,21,29,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,6,Vostok Ust-Kamenogorsk,Vostok,24,13,1,10,39,26,27,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,7,Spartak Semipalatinsk,Yelimay,24,12,3,9,42,41,27,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,8,Bulat Temirtau,Shakhter-Bulat,24,9,7,8,32,23,25,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,9,Metallist Petropavlovsk,Kyzylzhar,24,9,6,9,41,41,24,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,10,Montazhnik Turkestan,Turkestan,24,6,7,11,32,39,19,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,11,Zhetysu Taldy-Kurgan,Zhetysu,24,5,6,13,31,35,16,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,12,Zenit Kokchetav,Azhar,24,4,1,19,14,60,9,https://www.rsssf.org/tablesk/kaz92.html
+1992,Primeira fase,B,13,CSKA Alma-Ata,CSKA Almaty,24,3,0,20,27,91,6,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,1,Kairat,Kairat,26,16,5,5,48,22,37,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,2,Arsenal-SKIF,Ordabasy,26,14,8,4,39,21,36,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,3,Traktor,Irtysh Pavlodar,26,14,8,4,39,22,36,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,4,Batyr,Ekibastuzets,26,14,6,6,39,24,34,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,5,Fosfor,Taraz,26,12,5,9,40,29,29,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,6,Zhiger,Zhiger (Shymkent),26,9,10,7,33,32,28,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,7,Shakhter Karagandy,Shakhter Karagandy,26,8,12,6,24,22,28,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,8,Gornyak,Gornyak,26,8,7,11,24,29,23,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,9,Tselinnik Tselinograd,Zhenis,26,7,9,10,32,37,23,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,10,Kaisar,Kaisar,26,9,2,15,25,29,20,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,11,Vostok,Vostok,26,8,4,14,29,35,20,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,12,Aktyubinets,Aktobe,26,4,12,10,12,31,20,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,13,Khimik,Tobol,26,7,3,16,29,45,17,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,14,Spartak,Yelimay,26,5,3,18,25,60,13,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo do título,,1,Kairat Alma-Ata,Kairat,26,16,5,5,48,22,37,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,2,Arsenal-SKIF Chymkent,Ordabasy,26,14,8,4,39,21,36,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,3,Traktor Pavlodar,Irtysh Pavlodar,26,14,8,4,39,22,36,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,4,Eskibastusez Ekibastuz,Ekibastuzets,26,14,6,6,39,24,34,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,5,Fosfor Dzhambul,Taraz,26,12,5,9,40,29,29,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,6,Zhiger Chymkent,Zhiger (Shymkent),26,9,10,7,33,32,28,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,7,Shahter Karaganda,Shakhter Karagandy,26,8,12,6,24,22,28,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,8,Gorniak Hromtau,Gornyak,26,8,7,11,24,29,23,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,9,Selinnik Selinograd,Zhenis,26,7,9,10,32,37,23,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,10,Kaisar Kzyl-Orda,Kaisar,26,9,2,15,25,29,20,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,11,Vostok Ust-Kamenogorsk,Vostok,26,8,4,14,29,35,20,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,12,Aktiubinez Aktiubinsk,Aktobe,26,4,12,10,12,31,20,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,13,Himik Kustanai,Tobol,26,7,3,16,29,45,17,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo do título,,14,Spartak Semipalatinsk,Yelimay,26,5,3,18,25,60,13,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,1,Aktau,Caspiy,18,13,1,4,48,19,27,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,2,Uralets,Akzhayik,18,13,0,5,42,17,26,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,3,Bolat,Shakhter-Bulat,18,10,4,4,37,12,24,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,4,Montazhnik,Turkestan,18,9,5,4,32,23,23,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,5,Metallist,Kyzylzhar,18,9,2,7,43,26,20,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,6,Kokshetau,Okzhetpes,18,9,1,8,30,28,19,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,7,Zhetysu,Zhetysu,18,8,3,7,32,20,19,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,8,Arman,Arman,18,6,0,12,35,41,12,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,9,Zenit Kokshetau,Azhar,18,2,2,14,12,61,6,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,10,CSKA,CSKA Almaty,18,2,0,16,15,79,4,https://en.wikipedia.org/wiki/1992_Kazakhstan_Premier_League
+1992,Grupo de rebaixamento,,15,FK Aktau,Caspiy,18,13,1,4,48,19,27,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,16,Uralez Uralsk,Akzhayik,18,13,0,5,42,17,26,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,17,Bulat Temirtau,Shakhter-Bulat,18,10,4,4,37,12,24,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,18,Montazhnik Turkestan,Turkestan,18,9,5,4,32,23,23,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,19,Metallist Petropavlovsk,Kyzylzhar,18,9,2,7,43,26,7,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,20,Kokshetau Kokchetav,Okzhetpes,18,9,1,8,30,28,19,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,21,Zhetysu Taldy-Kurgan,Zhetysu,18,8,3,7,32,20,19,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,22,Arman Kentau,Arman,18,6,0,12,35,41,12,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,23,Zenit Kokchetav,Azhar,18,2,2,14,12,61,6,https://www.rsssf.org/tablesk/kaz92.html
+1992,Grupo de rebaixamento,,24,CSKA Alma-Ata,CSKA Almaty,18,2,0,16,15,79,4,https://www.rsssf.org/tablesk/kaz92.html
+1993,Primeira fase,A,1,Dostyk,Dostyk (Almaty),24,14,5,5,58,25,33,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,2,Kairat,Kairat,24,13,5,6,45,21,31,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,3,Gornyak,Gornyak,24,13,4,7,31,29,30,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,4,SKIF-Ordabasy,Ordabasy,24,11,7,6,41,20,29,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,5,Zhiger,Zhiger (Shymkent),24,11,6,7,47,31,28,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,6,Aktyubinets,Aktobe,24,11,6,7,33,24,28,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,7,Munaishy,Caspiy,24,12,2,10,43,41,26,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,8,Uralets-Arma,Akzhayik,24,11,4,9,26,21,26,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,9,Fosfor,Taraz,24,10,4,10,41,36,24,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,10,Yassi,Turkestan,24,7,3,14,33,54,17,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,11,Karachaganak,BGS,24,6,4,14,28,62,16,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,12,Kaisar,Kaisar,24,5,4,15,22,43,14,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,13,Taldykorgan,Zhetysu,24,3,4,17,26,67,10,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,A,1,Dostyk Alma-Ata,Dostyk (Almaty),24,14,5,5,58,25,33,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,2,Kairat Alma-Ata,Kairat,24,13,5,6,45,21,31,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,3,Gornyak Khromtau,Gornyak,24,13,4,7,31,29,30,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,4,SKIF-Ordabasy Shimkent,Ordabasy,24,11,7,6,41,20,29,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,5,Zhiger Shimkent,Zhiger (Shymkent),24,11,6,7,47,31,28,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,6,Aktyubinets Aktyubinsk,Aktobe,24,11,6,7,33,24,28,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,7,Munaishi Aktau,Caspiy,24,12,2,10,43,41,26,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,8,Uralets-ARMA Uralsk,Akzhayik,24,11,4,9,26,21,26,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,9,Taraz Dzhambul,Taraz,24,10,4,10,41,36,24,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,10,Yassy Turkestan,Turkestan,24,7,3,14,33,54,17,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,11,Karachaganak Aksai,BGS,24,6,4,14,28,62,16,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,12,Kaisar Kzyl-Orda,Kaisar,24,5,4,15,22,43,14,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,A,13,Taldykorgan Taldy-Kurgan,Zhetysu,24,3,4,17,26,67,10,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,1,Ansat,Irtysh Pavlodar,22,13,4,5,51,26,30,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,2,Batyr,Ekibastuzets,22,13,3,6,48,24,29,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,3,Shakhter Karagandy,Shakhter Karagandy,22,11,6,5,24,12,28,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,4,Khimik,Tobol,22,11,6,5,35,20,28,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,5,Vostok,Vostok,22,12,3,7,31,21,27,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,6,Tselinnik Tselinograd,Zhenis,22,11,5,6,32,21,27,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,7,Azhar Kokshetau,Azhar,22,12,2,8,35,31,26,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,8,Bolat,Shakhter-Bulat,22,11,3,8,43,23,25,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,9,Dinamo Almaty,Dinamo Alma-Ata,22,9,3,10,34,35,21,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,10,Namys Almaty,Namys Almaty,22,5,2,15,18,62,12,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,11,Yelimay,Yelimay,22,2,4,16,19,50,8,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,12,Metallist,Ulytau,22,1,1,20,18,63,3,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Primeira fase,B,1,Ansat Pavlodar,Irtysh Pavlodar,22,13,4,5,51,26,30,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,2,Batyr Ekibastuz,Ekibastuzets,22,13,3,6,48,24,29,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,3,Shakhtyor Karaganda,Shakhter Karagandy,22,11,6,5,24,12,28,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,4,Khimik Kustanai,Tobol,22,11,6,5,35,20,28,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,5,Vostok Ust-Kamenogorsk,Vostok,22,12,3,7,31,21,27,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,6,Tselinnik Akmola,Zhenis,22,11,5,6,32,21,27,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,7,Azhar Kokchetav,Azhar,22,12,2,8,35,31,26,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,8,Bulat Temirtau,Shakhter-Bulat,22,11,3,8,43,23,25,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,9,Dinamo Alma-Ata,Dinamo Alma-Ata,22,9,3,10,34,35,21,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,10,Namys Alma-Ata,Namys Almaty,22,5,2,15,18,62,12,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,11,Spartak Semipalatinsk,Yelimay,22,2,4,16,19,50,8,https://www.rsssf.org/tablesk/kaz93.html
+1993,Primeira fase,B,12,Yenbek Dzheskazgan,Ulytau,22,1,1,20,18,63,3,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,1,Ansat,Irtysh Pavlodar,22,14,6,2,43,15,34,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,2,Batyr,Ekibastuzets,22,13,4,5,41,20,30,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,3,Gornyak,Gornyak,22,12,6,4,36,28,30,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,4,Zhiger,Zhiger (Shymkent),22,11,7,4,43,28,29,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,5,SKIF-Ordabasy,Ordabasy,22,9,6,7,27,25,24,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,6,Shakhter Karagandy,Shakhter Karagandy,22,8,6,8,25,29,22,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,7,Dostyk,Dostyk (Almaty),22,9,1,12,26,34,19,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,8,Khimik,Tobol,22,7,5,10,26,31,19,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,9,Aktyubinets,Aktobe,22,5,7,10,27,31,17,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,10,Vostok,Vostok,22,7,2,13,26,40,16,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,11,Kairat,Kairat,22,5,3,14,23,41,13,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,12,Tselinnik Tselinograd,Zhenis,22,4,3,15,21,42,11,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo do título,,1,Ansat Pavlodar,Irtysh Pavlodar,22,14,6,2,43,15,34,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,2,Batyr Ekibastuz,Ekibastuzets,22,13,4,5,41,20,30,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,3,Gornyak Khromtau,Gornyak,22,12,6,4,36,28,30,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,4,Zhiger Shimkent,Zhiger (Shymkent),22,11,7,4,43,28,29,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,5,SKIF-Ordabasy Shimkent,Ordabasy,22,9,6,7,27,25,24,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,6,Shakhtyor Karaganda,Shakhter Karagandy,22,8,6,8,25,29,22,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,7,Dostyk Alma-Ata,Dostyk (Almaty),22,9,1,12,26,34,19,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,8,Khimik Kustanai,Tobol,22,7,5,10,26,31,19,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,9,Aktyubinets Aktyubinsk,Aktobe,22,5,7,10,27,31,17,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,10,Vostok Ust-Kamenogorsk,Vostok,22,7,2,13,26,40,16,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,11,Kairat Alma-Ata,Kairat,22,5,3,14,23,41,13,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo do título,,12,Tselinnik Akmola,Zhenis,22,4,3,15,21,42,11,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,1,Bolat,Shakhter-Bulat,24,16,5,3,43,15,37,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,2,Fosfor,Taraz,24,16,4,4,51,29,36,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,3,Uralets-Arma,Akzhayik,24,14,5,5,41,12,33,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,4,Yassi,Turkestan,24,15,3,6,44,30,33,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,5,Yelimay,Yelimay,24,13,4,7,32,35,30,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,6,Dinamo Almaty,Dinamo Alma-Ata,24,10,9,5,43,29,29,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,7,Azhar Kokshetau,Azhar,24,11,6,7,49,30,28,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,8,Munaishy,Caspiy,24,11,3,10,41,36,25,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,9,Kaisar,Kaisar,24,10,2,12,30,42,22,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,10,Metallist,Ulytau,24,4,6,14,14,34,14,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,11,Namys Almaty,Namys Almaty,24,3,3,18,21,55,9,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,12,Karachaganak,BGS,24,3,3,18,26,49,9,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,13,Taldykorgan,Zhetysu,23,2,3,18,16,55,7,https://en.wikipedia.org/wiki/1993_Kazakhstan_Premier_League
+1993,Grupo de rebaixamento,,13,Bulat Temirtau,Shakhter-Bulat,24,16,5,3,43,15,37,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,14,Taraz Dzhambul,Taraz,24,16,4,4,51,29,36,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,15,Uralets-ARMA Uralsk,Akzhayik,24,14,5,5,41,12,33,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,16,Yassy Turkestan,Turkestan,24,15,3,6,44,30,33,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,17,Spartak Semipalatinsk,Yelimay,24,13,4,7,32,35,30,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,18,Dinamo Alma-Ata,Dinamo Alma-Ata,24,10,9,5,43,29,29,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,19,Azhar Kokchetav,Azhar,24,11,6,7,49,30,28,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,20,Munaishi Aktau,Caspiy,24,11,3,10,41,36,25,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,21,Kaisar Kzyl-Orda,Kaisar,24,10,2,12,30,42,22,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,22,Yenbek Dzheskazgan,Ulytau,24,4,6,14,14,34,14,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,23,Namys Alma-Ata,Namys Almaty,24,3,3,18,21,55,9,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,24,Karachaganak Aksai,BGS,24,3,3,18,26,49,9,https://www.rsssf.org/tablesk/kaz93.html
+1993,Grupo de rebaixamento,,25,Taldykorgan Taldy-Kurgan,Zhetysu,24,2,3,19,16,55,7,https://www.rsssf.org/tablesk/kaz93.html
+1994,Liga,,1,Yelimay,Yelimay,30,20,7,3,70,29,47,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,2,Ansat,Irtysh Pavlodar,30,17,7,6,57,14,41,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,3,Zhiger,Zhiger (Shymkent),30,16,8,6,63,30,40,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,4,Aktyubinets,Aktobe,30,15,10,5,45,23,40,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,5,SKIF-Ordabasy,Ordabasy,30,14,8,8,41,29,36,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,6,Shakhter Karagandy,Shakhter Karagandy,30,11,12,7,45,38,34,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,7,Bolat,Shakhter-Bulat,30,13,7,10,31,34,33,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,8,Taraz,Taraz,30,12,7,11,42,34,31,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,9,Batyr,Ekibastuzets,30,10,8,12,36,34,28,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,10,Khimik,Tobol,30,11,5,14,42,37,27,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,11,Kairat,Kairat,30,10,6,14,36,42,26,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,12,Gornyak,Gornyak,30,8,6,16,29,60,22,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,13,Vostok,Vostok,30,8,6,16,39,58,22,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,14,Tsesna Akmola,Zhenis,30,6,7,17,24,48,19,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,15,Yassi,Turkestan,30,8,1,21,22,76,17,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,16,Uralets-Arma,Akzhayik,30,4,9,17,20,56,17,https://en.wikipedia.org/wiki/1994_Kazakhstan_Premier_League
+1994,Liga,,1,Yelimay Semipalatinsk,Yelimay,30,20,7,3,70,29,47,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,2,Ansat Pavlodar,Irtysh Pavlodar,30,17,7,6,57,14,41,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,3,Zhiger Chimkent,Zhiger (Shymkent),30,16,8,6,63,30,40,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,4,Aktyubinets Aktyubinsk,Aktobe,30,15,10,5,45,23,40,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,5,SKIF Ordabasy Chimkent,Ordabasy,30,14,8,8,41,29,36,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,6,Shakhtyor Karaganda,Shakhter Karagandy,30,11,12,7,45,38,34,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,7,Bulat Temirtau,Shakhter-Bulat,30,13,7,10,31,34,33,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,8,Taraz Jambul,Taraz,30,12,7,11,42,34,31,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,9,Batyr Ekibastuz,Ekibastuzets,30,10,8,12,36,34,28,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,10,Khimik Kustanay,Tobol,30,11,5,14,42,37,27,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,11,Kayrat Almaty,Kairat,30,10,6,14,36,42,26,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,12,Gornyak Khromtau,Gornyak,30,8,6,16,29,60,22,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,13,Vostok Ust-Kanenogorsk,Vostok,30,8,6,16,39,58,22,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,14,Tsesna Aktmolinsk,Zhenis,30,6,7,17,24,48,19,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,15,Yassy Turkestan,Turkestan,30,8,1,21,22,76,17,https://www.rsssf.org/tablesk/kaz94.html
+1994,Liga,,16,Uralets-Arma Uralsk,Akzhayik,30,4,9,16,20,56,17,https://www.rsssf.org/tablesk/kaz94.html
+1995,Liga,,1,Yelimay,Yelimay,30,21,4,5,68,23,67,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,2,Taraz,Taraz,30,20,2,8,61,34,62,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,3,Shakhter Karagandy,Shakhter Karagandy,30,18,6,6,43,24,60,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,4,Zhiger,Zhiger (Shymkent),30,16,4,10,59,34,52,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,5,Gornyak,Gornyak,30,14,8,8,49,27,50,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,6,Kainar,Zhetysu,30,13,6,11,33,32,45,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,7,Ansat,Irtysh Pavlodar,30,12,9,9,38,28,45,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,8,Vostok,Vostok,30,13,3,14,40,41,42,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,9,Kairat,Kairat,30,13,2,15,37,35,41,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,10,Tsesna Akmola,Zhenis,30,11,6,13,36,42,39,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,11,Batyr,Ekibastuzets,30,10,7,13,22,32,37,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,12,Tobol,Tobol,30,10,6,14,30,37,36,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,13,SKIF-Ordabasy,Ordabasy,30,8,8,14,28,33,32,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,14,Aktyubinets,Aktobe,30,9,5,16,26,45,32,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,15,Bolat,Shakhter-Bulat,30,8,5,17,34,45,29,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,16,Munaishy,Caspiy,30,1,5,24,15,107,8,https://en.wikipedia.org/wiki/1995_Kazakhstan_Premier_League
+1995,Liga,,1,Yelimay Semipalatinsk,Yelimay,30,21,4,5,68,23,67,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,2,Taraz Jambul,Taraz,30,20,2,8,61,34,62,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,3,Shakhtyor Karaganda,Shakhter Karagandy,30,18,6,6,43,24,60,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,4,Zhiger Chimkent,Zhiger (Shymkent),30,16,4,10,59,34,52,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,5,Gornyak Khromtau,Gornyak,30,14,8,8,49,27,50,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,6,Kaysar Taldy-Kurgan,Zhetysu,30,13,6,11,33,32,45,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,7,Ansat Pavlodar,Irtysh Pavlodar,30,12,9,9,38,28,45,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,8,Vostok Ust-Kamenogorsk,Vostok,30,13,3,14,40,41,42,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,9,Kayrat Almaty,Kairat,30,13,2,15,37,35,41,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,10,Tsesna Aktyubinsk,Zhenis,30,11,6,13,36,42,39,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,11,Batyr Ekibastuz,Ekibastuzets,30,10,7,13,22,32,37,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,12,Tobol Kustanay,Tobol,30,10,6,14,30,37,36,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,13,SKIF Ordabasy Chimkent,Ordabasy,30,8,8,14,28,33,32,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,14,Aktyubinets Aktyubinsk,Aktobe,30,9,5,16,26,45,32,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,15,Bulat Temirtau,Shakhter-Bulat,30,8,5,17,34,45,29,https://www.rsssf.org/tablesk/kaz95.html
+1995,Liga,,16,Munaishi Aktau,Caspiy,30,1,5,24,15,107,8,https://www.rsssf.org/tablesk/kaz95.html
+1996,Liga,,1,Taraz,Taraz,34,23,7,4,56,14,76,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,2,Irtysh Pavlodar,Irtysh Pavlodar,34,23,5,6,60,22,74,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,3,Yelimay,Yelimay,34,22,8,4,64,17,74,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,4,Munaishy,Caspiy,34,18,9,7,54,26,63,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,5,Batyr,Ekibastuzets,34,18,9,7,43,22,63,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,6,Kairat,Kairat,34,19,5,10,61,30,62,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,7,Kaisar-Munai,Kaisar,34,15,11,8,39,25,56,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,8,Shakhter Karagandy,Shakhter Karagandy,34,14,10,10,52,40,52,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,9,Kainar,Zhetysu,34,14,6,14,35,40,48,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,10,Aktobemunai,Aktobe,34,13,6,15,42,48,45,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,11,Tobol,Tobol,34,10,15,9,35,35,45,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,12,Vostok,Vostok,34,12,8,14,34,35,44,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,13,Tselinnik Akmola,Zhenis,34,12,3,19,44,61,39,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,14,Zhiger,Zhiger (Shymkent),34,9,9,16,39,50,36,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,15,Metallist,Ulytau,34,8,3,23,24,70,27,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,16,SKIF-Ordabasy,Ordabasy,34,6,6,22,29,61,24,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,17,Bolat,Shakhter-Bulat,34,5,2,27,26,76,17,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,18,Kokshe,Okzhetpes,34,2,4,28,12,77,10,https://en.wikipedia.org/wiki/1996_Kazakhstan_Premier_League
+1996,Liga,,1,Taraz Jambul,Taraz,34,23,7,4,56,14,76,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,2,Irtysh Pavlodar,Irtysh Pavlodar,34,23,5,6,60,22,74,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,3,Yelimay Semipalatinsk,Yelimay,34,22,8,4,64,17,74,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,4,Munayshi Aktau,Caspiy,34,18,9,7,54,26,63,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,5,Batyr Ekibastuz,Ekibastuzets,34,18,9,7,43,22,63,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,6,Kayrat Almaty,Kairat,34,19,5,10,61,30,62,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,7,Kaysar Kzyl-Orda,Kaisar,34,15,11,8,39,25,56,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,8,Shakhtyor Karaganda,Shakhter Karagandy,34,14,10,10,52,40,52,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,9,Kaynar Taldy-Kurgan,Zhetysu,34,14,6,14,35,40,48,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,10,Aktobemunay Aktyubinsk,Aktobe,34,13,6,15,42,48,45,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,11,Tobol Kustanay,Tobol,34,10,15,9,35,35,45,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,12,Vostok Ust-Kamenogorsk,Vostok,34,12,8,14,34,35,44,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,13,Tselinnik Akmola,Zhenis,34,12,3,19,44,61,39,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,14,Zhiger Chimkent,Zhiger (Shymkent),34,9,9,16,39,50,36,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,15,Yenbek Jezkazgan,Ulytau,34,8,3,23,24,70,27,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,16,SKIF Ordabasy Chimkent,Ordabasy,34,6,6,22,29,61,24,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,17,Bulat Temirtau,Shakhter-Bulat,34,5,2,27,26,76,17,https://www.rsssf.org/tablesk/kaz96.html
+1996,Liga,,18,Kokshetau,Okzhetpes,34,2,4,28,12,77,10,https://www.rsssf.org/tablesk/kaz96.html
+1997,Liga,,1,Irtysh Pavlodar,Irtysh Pavlodar,26,17,5,4,46,15,56,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,2,Taraz,Taraz,26,18,2,6,49,18,56,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,3,Kairat,Kairat,26,16,5,5,52,14,53,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,4,Shakhter-Ispat-Karmet,Shakhter Karagandy,26,16,4,6,40,22,52,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,5,Vostok Adil,Vostok,26,14,8,4,42,16,50,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,6,Batyr,Ekibastuzets,26,15,2,9,38,22,47,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,7,Yelimay,Yelimay,26,13,7,6,41,26,46,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,8,Kaisar-Hurricane,Kaisar,26,13,5,8,39,23,44,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,9,Astana,Zhenis,26,11,4,11,32,21,37,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,10,Zhiger,Zhiger (Shymkent),26,8,5,13,27,40,29,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,11,Avtomobilist,Okzhetpes,26,5,0,21,23,68,15,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,12,Aktobe,Aktobe,26,4,3,19,16,56,15,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,13,Bolat,Shakhter-Bulat,26,3,5,18,13,47,14,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,14,Ulytau,Ulytau,26,1,1,24,4,74,4,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,1,Taraz,Taraz,26,18,2,6,49,18,56,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,2,Irtysh Pavlodar,Irtysh Pavlodar,26,17,5,4,46,15,56,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,3,Kayrat Almaty,Kairat,26,16,5,5,52,14,53,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,4,Shakhtyor Karaganda,Shakhter Karagandy,26,16,4,6,40,22,52,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,5,Vostok Ust'-Kamenogorsk,Vostok,26,14,8,4,42,16,50,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,6,Batyr Ekibastuz,Ekibastuzets,26,15,2,9,38,22,47,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,7,Yelimay Semipalatinsk,Yelimay,26,13,7,6,41,26,46,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,8,Kaysar Kzyl-Orda,Kaisar,26,13,5,8,39,23,44,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,9,Astana Akmola,Zhenis,26,11,4,11,32,21,37,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,10,Zhiger Chimkent,Zhiger (Shymkent),26,8,5,13,27,40,29,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,11,Avtomobilist Shortandy,Okzhetpes,26,5,0,21,23,68,15,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,12,Aktobemunay Aktyubinsk,Aktobe,26,4,3,19,16,56,15,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,13,Bulat Temirtau,Shakhter-Bulat,26,3,5,18,13,47,14,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,14,Ulytau Jezkazgan,Ulytau,26,1,1,24,4,74,4,https://www.rsssf.org/tablesk/kaz97.html
+1998,Liga,,1,Yelimay,Yelimay,26,20,3,3,60,20,63,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,2,Batyr,Ekibastuzets,26,18,5,3,50,17,59,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,3,Irtysh Pavlodar,Irtysh Pavlodar,26,17,6,3,44,15,57,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,4,Kaisar-Hurricane,Kaisar,26,16,5,5,42,17,53,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,5,Vostok,Vostok,26,17,1,8,49,25,52,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,6,Astana,Zhenis,26,15,6,5,45,22,51,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,7,CSKA Kairat,CSKA Almaty,26,13,4,9,45,32,43,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,8,Khimik,Okzhetpes,26,7,8,11,22,33,29,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,9,Shakhter-Ispat-Karmet,Shakhter Karagandy,26,8,4,14,29,32,28,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,10,Taraz,Taraz,26,7,6,13,33,35,27,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,11,Zhiger,Zhiger (Shymkent),26,6,4,16,31,49,22,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,12,Nasha Kampaniya,Nasha Kampaniya,26,3,6,17,15,50,15,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,13,Bolat,Shakhter-Bulat,26,3,3,20,10,60,12,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,14,Naryn,Akzhayik,26,0,3,23,11,73,3,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,1,Yelimay Semipalatinsk,Yelimay,26,20,3,3,60,20,63,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,2,Batyr Ekibastuz,Ekibastuzets,26,18,5,3,50,17,59,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,3,Irtysh Pavlodar,Irtysh Pavlodar,26,17,6,3,44,15,57,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,4,Kaysar Hurricane Kzyl-Orda,Kaisar,26,16,5,5,42,17,53,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,5,Vostok Ust'-Kamenogorsk,Vostok,26,17,1,8,49,25,52,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,6,Astana Akmola,Zhenis,26,15,6,5,45,22,51,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,7,Kayrat CSKA Almaty,CSKA Almaty,26,13,4,9,45,32,43,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,8,Khimik Stepnogorsk,Okzhetpes,26,7,8,11,22,33,29,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,9,Shakhtyor-Ispat-Karmet Karaganda,Shakhter Karagandy,26,8,4,14,29,32,28,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,10,Taraz,Taraz,26,7,6,13,33,35,27,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,11,Zhiger Chimkent,Zhiger (Shymkent),26,6,4,16,31,49,22,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,12,Nasha Kompaniya Akmola,Nasha Kampaniya,26,3,6,17,15,50,15,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,13,Bulat Temirtau,Shakhter-Bulat,26,3,3,20,10,66,12,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,14,Naryn Ural'sk,Akzhayik,26,0,3,23,11,73,3,https://www.rsssf.org/tablesk/kaz98.html
+1999,Liga,,1,Irtysh Pavlodar,Irtysh Pavlodar,30,24,4,2,69,19,76,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,2,Access-Esil,Kyzylzhar,30,23,3,4,56,19,72,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,3,Kairat,Kairat,30,21,1,8,62,19,64,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,4,Zhenis Astana,Zhenis,30,18,5,7,60,25,59,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,5,Kaisar-Hurricane,Kaisar,30,17,7,6,47,19,58,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,6,Sintez,Ordabasy,30,17,5,8,48,31,56,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,7,Vostok Altyn,Vostok,30,14,4,12,32,33,46,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,8,Tobol,Tobol,30,12,5,13,28,29,41,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,9,Yelimay,Yelimay,30,12,4,14,35,36,40,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,10,Shakhter-Ispat-Karmet,Shakhter Karagandy,30,11,4,15,28,35,37,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,11,Batyr,Ekibastuzets,30,11,1,18,36,54,34,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,12,CSKA Kairat,CSKA Almaty,30,9,4,17,35,52,31,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,13,Zhiger,Zhiger (Shymkent),30,8,4,18,33,60,28,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,14,Taraz,Taraz,30,6,5,19,25,64,23,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,15,Zhetysu,Zhetysu,30,3,4,23,18,68,13,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,16,Akmola,Okzhetpes,30,2,4,24,19,68,10,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,1,Irtysh Bastau Pavlodar,Irtysh Pavlodar,30,24,4,2,69,19,76,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,2,Access Yesil Petropavlovsk,Kyzylzhar,30,23,3,4,56,19,72,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,3,SOPFK Kayrat Almaty,Kairat,30,21,1,8,62,19,64,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,4,Zhenis Astana,Zhenis,30,18,5,7,60,25,59,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,5,Kaysar Hurricane Kyzylorda,Kaisar,30,17,7,6,47,19,58,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,6,Sintez FK ShNOS Shymkent,Ordabasy,30,17,5,8,48,31,56,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,7,Vostok Altyn Ust'-Kamenogorsk,Vostok,30,14,4,12,32,33,46,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,8,Tobol Kostanay,Tobol,30,12,5,13,28,29,41,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,9,AES Yelimay Semipalatinsk,Yelimay,30,12,4,14,35,36,40,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,10,Shakhtyor-Ispat-Karmet Karaganda,Shakhter Karagandy,30,11,4,15,28,35,37,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,11,Batyr Ekibastuz,Ekibastuzets,30,11,1,18,36,54,34,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,12,CSKA Kayrat Almaty,CSKA Almaty,30,9,4,17,35,52,31,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,13,Zhiger Shymkent,Zhiger (Shymkent),30,8,4,18,33,60,28,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,14,Taraz,Taraz,30,6,5,19,25,64,23,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,15,Zhetysu Taldykorgan,Zhetysu,30,3,4,23,18,68,13,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,16,Akmola Stepnogorsk,Okzhetpes,30,2,4,24,19,68,10,https://www.rsssf.org/tablesk/kaz99.html
+2000,Liga,,1,Zhenis Astana,Zhenis,28,24,2,2,69,20,74,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,2,Access-Golden Grain,Kyzylzhar,28,24,2,2,59,10,74,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,3,Irtysh Pavlodar,Irtysh Pavlodar,28,19,3,6,50,26,60,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,4,Kairat,Kairat,28,18,6,4,48,17,60,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,5,Shakhter-Ispat-Karmet,Shakhter Karagandy,28,14,6,8,38,26,48,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,6,Kaisar-Hurricane,Kaisar,28,12,7,9,36,23,43,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,7,Tobol,Tobol,28,13,3,12,42,39,42,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,8,Yelimay,Yelimay,28,12,5,11,43,33,41,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,9,CSKA Kairat,CSKA Almaty,28,12,3,13,39,35,36,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,10,Akmola,Okzhetpes,28,8,5,15,25,34,29,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,11,Vostok Altyn,Vostok,28,8,4,16,30,45,28,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,12,Taraz,Taraz,28,7,5,16,22,47,26,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,13,Dostyk,Ordabasy,28,5,4,19,24,53,19,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,14,Zhetysu,Zhetysu,28,4,2,22,15,73,14,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2000,Liga,,15,Zhiger,Zhiger (Shymkent),28,1,1,26,13,72,4,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
+2001,Liga,,1,Zhenis Astana,Zhenis,32,26,3,3,78,30,81,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,2,Atyrau,Atyrau,32,21,7,4,53,16,70,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,3,Esil Bogatyr,Kyzylzhar,32,21,6,5,51,16,69,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,4,Irtysh,Irtysh Pavlodar,32,17,9,6,48,22,60,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,5,Kairat,Kairat,32,15,7,10,42,33,52,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,6,Tobol,Tobol,32,15,4,13,48,43,49,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,7,Yelimay,Yelimay,32,14,6,12,47,42,48,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,8,Aktobe-Lento,Aktobe,32,13,6,13,33,40,45,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,9,Vostok Altyn,Vostok,32,13,5,14,42,43,44,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,10,Esil,Okzhetpes,32,12,8,12,35,37,44,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,11,Kaisar,Kaisar,32,11,7,14,33,40,40,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,12,Shakhter-Ispat-Karmet,Shakhter Karagandy,32,10,10,12,31,37,40,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,13,Ekibastuzets-NK,Ekibastuzets,32,10,7,15,30,49,37,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,14,Zhetysu,Zhetysu,32,7,5,20,38,57,26,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,15,Taraz,Taraz,32,6,3,23,26,57,21,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,16,Dostyk,Ordabasy,32,4,9,19,28,58,21,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,17,Mangystau,Caspiy,32,3,6,23,16,59,15,https://en.wikipedia.org/wiki/2001_Kazakhstan_Premier_League
+2001,Liga,,1,Zhenis Astana,Zhenis,32,26,3,3,78,30,81,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,2,FK Atyrau,Atyrau,32,21,7,4,53,16,70,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,3,Yesil Bogatyr Petropavlovsk,Kyzylzhar,32,21,6,5,51,16,69,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,4,Irtysh Pavlodar,Irtysh Pavlodar,32,17,9,6,48,22,60,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,5,Kairat Almaty,Kairat,32,15,7,10,42,33,52,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,6,Tobol Kostanai,Tobol,32,15,4,13,48,43,49,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,7,Yelimai Semei,Yelimay,32,14,6,12,47,42,48,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,8,FK Aktobe Lento,Aktobe,32,13,6,13,33,40,45,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,9,Vostok Altyn Oskemen,Vostok,32,13,5,14,42,43,44,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,10,Yesil Kokshetau,Okzhetpes,32,12,8,12,35,37,44,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,11,Kaisar Kyzylorda,Kaisar,32,11,7,14,33,40,40,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,12,Shakhtyor-Ispat-Karmet Karagandy,Shakhter Karagandy,32,10,10,12,31,37,40,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,13,Ekibastuzets NK Ekibastuz,Ekibastuzets,32,10,7,15,30,49,37,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,14,Zhetysu Taldykorgan,Zhetysu,32,7,5,20,38,57,26,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,15,FK Taraz,Taraz,32,6,3,23,26,57,21,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,16,Dostyk Shymkent,Ordabasy,32,4,9,19,28,58,21,https://www.rsssf.org/tablesk/kaz01.html
+2001,Liga,,17,Mangystau Aktau,Caspiy,32,3,6,23,16,59,15,https://www.rsssf.org/tablesk/kaz01.html
+2002,Fase regular,,1,Irtysh,Irtysh Pavlodar,22,16,4,2,46,9,52,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,2,Atyrau,Atyrau,22,15,3,4,28,14,48,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,3,Zhenis Astana,Zhenis,22,11,7,4,32,14,40,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,4,Tobol,Tobol,22,11,4,7,33,27,37,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,5,Shakhter Karagandy,Shakhter Karagandy,22,10,6,6,35,21,36,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,6,Aktobe-Lento,Aktobe,22,10,4,8,25,26,34,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,7,Yelimay,Yelimay,22,9,6,7,26,28,33,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,8,Esil Bogatyr,Kyzylzhar,22,6,7,9,18,25,25,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,9,Kairat,Kairat,22,6,6,10,24,29,24,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,10,Vostok Altyn,Vostok,22,6,1,15,17,31,19,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,11,Kaisar,Kaisar,22,3,2,17,13,46,11,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,12,Esil,Okzhetpes,22,2,4,16,13,40,10,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Fase regular,,1,Irtysh Pavlodar,Irtysh Pavlodar,22,16,4,2,46,9,52,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,2,FK Atyrau,Atyrau,22,15,3,4,30,14,48,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,3,Zhenis Astana,Zhenis,22,11,7,4,32,14,40,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,4,Tobol Qostanai,Tobol,22,11,4,7,33,27,37,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,5,Shakhtyor Qaraghandy,Shakhter Karagandy,22,10,6,6,35,21,36,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,6,FK Aqtobe Lento,Aktobe,22,10,4,8,27,26,34,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,7,Yelimai Semei,Yelimay,22,9,6,7,26,28,33,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,8,Yesil Bogatyr Petropavlovsk,Kyzylzhar,22,6,7,9,18,25,25,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,9,Kairat Almaty,Kairat,22,6,6,10,24,29,24,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,10,Vostok Altyn Oskemen,Vostok,22,6,1,15,17,35,19,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,11,Kaisar Qyzylorda,Kaisar,22,3,2,17,13,46,11,https://www.rsssf.org/tablesk/kaz02.html
+2002,Fase regular,,12,Yesil Kokshetau,Okzhetpes,22,2,4,16,13,40,10,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo do título,,1,Irtysh,Irtysh Pavlodar,32,21,8,3,63,14,71,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo do título,,2,Atyrau,Atyrau,32,19,6,7,43,22,63,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo do título,,3,Tobol,Tobol,32,15,7,10,45,43,52,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo do título,,4,Zhenis Astana,Zhenis,32,14,10,8,40,23,52,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo do título,,5,Shakhter Karagandy,Shakhter Karagandy,32,13,7,12,37,40,46,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo do título,,6,Aktobe-Lento,Aktobe,32,11,10,11,45,39,43,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo do título,,1,Irtysh Pavlodar,Irtysh Pavlodar,32,21,8,3,63,14,71,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo do título,,2,FK Atyrau,Atyrau,32,19,6,7,43,22,63,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo do título,,3,Tobol Qostanai,Tobol,32,15,7,10,45,43,52,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo do título,,4,Zhenis Astana,Zhenis,32,14,10,8,40,23,52,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo do título,,5,FK Aqtobe Lento,Aktobe,32,13,7,12,37,40,46,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo do título,,6,Shakhtyor Qaraghandy,Shakhter Karagandy,32,11,10,11,45,39,43,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo de rebaixamento,,1,Kairat,Kairat,32,13,7,12,41,36,46,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo de rebaixamento,,2,Yelimay,Yelimay,32,11,6,15,33,51,39,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo de rebaixamento,,3,Esil Bogatyr,Kyzylzhar,32,10,7,15,31,35,37,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo de rebaixamento,,4,Kaisar,Kaisar,32,10,2,20,31,55,32,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo de rebaixamento,,5,Vostok Altyn,Vostok,32,10,2,20,27,47,32,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo de rebaixamento,,6,Esil,Okzhetpes,32,6,6,20,25,56,24,https://en.wikipedia.org/wiki/2002_Kazakhstan_Premier_League
+2002,Grupo de rebaixamento,,7,Kairat Almaty,Kairat,32,13,7,12,41,36,46,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo de rebaixamento,,8,Yelimai Semei,Yelimay,32,11,6,15,33,51,39,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo de rebaixamento,,9,Yesil Bogatyr Petropavlovsk,Kyzylzhar,32,10,7,15,31,35,37,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo de rebaixamento,,10,Kaisar Qyzylorda,Kaisar,32,10,2,20,31,55,32,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo de rebaixamento,,11,Vostok Altyn Oskemen,Vostok,32,10,2,20,27,47,32,https://www.rsssf.org/tablesk/kaz02.html
+2002,Grupo de rebaixamento,,12,Yesil Kokshetau,Okzhetpes,32,6,6,20,25,56,24,https://www.rsssf.org/tablesk/kaz02.html
+2003,Liga,,1,Irtysh,Irtysh Pavlodar,32,25,3,4,59,20,78,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,2,Tobol,Tobol,32,24,4,4,55,19,76,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,3,Zhenis Astana,Zhenis,32,20,4,8,65,33,64,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,4,Atyrau,Atyrau,32,16,5,11,48,42,53,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,5,Aktobe-Lento,Aktobe,32,13,12,7,40,29,51,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,6,Ordabasy,Ordabasy,32,15,4,13,33,29,49,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,7,Kairat,Kairat,32,14,7,11,51,42,49,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,8,Zhetysu,Zhetysu,32,14,6,12,46,38,48,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,9,Yelimay,Yelimay,32,12,7,13,35,35,43,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,10,Shakhter Karagandy,Shakhter Karagandy,32,10,12,10,37,29,42,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,11,Esil Bogatyr,Kyzylzhar,32,10,6,16,42,53,36,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,12,Taraz,Taraz,32,10,4,18,35,45,34,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,13,Kaisar,Kaisar,32,9,7,16,26,42,34,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,14,Vostok,Vostok,32,8,8,16,34,46,32,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,15,Ekibastuzets,Ekibastuzets,32,8,4,20,30,56,28,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,16,Batys,Akzhayik,32,8,2,22,25,74,26,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,17,Esil,Okzhetpes,32,4,9,19,13,42,15,https://en.wikipedia.org/wiki/2003_Kazakhstan_Premier_League
+2003,Liga,,1,Irtysh Pavlodar,Irtysh Pavlodar,32,25,3,4,59,20,78,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,2,Tobol Qostanay,Tobol,32,24,4,4,55,19,76,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,3,Jenis Astana,Zhenis,32,20,4,8,65,33,64,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,4,FK Atyrau,Atyrau,32,16,5,11,48,42,53,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,5,FK Aqtobe LenTo,Aktobe,32,13,12,7,40,29,51,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,6,Ordabasy Shymkent,Ordabasy,32,15,4,13,33,29,49,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,7,Qayrat Almaty,Kairat,32,14,7,11,51,42,49,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,8,Jetisu Taldyqorghan,Zhetysu,32,14,6,12,46,38,48,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,9,Yelimay Semey,Yelimay,32,12,7,13,35,35,43,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,10,Shakhtyor Qaraghandy,Shakhter Karagandy,32,10,12,10,37,29,42,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,11,Yesil Bogatyr Petropavl,Kyzylzhar,32,10,6,16,42,53,36,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,12,FK Taraz,Taraz,32,10,4,18,35,45,34,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,13,Qaysar Qyzylorda,Kaisar,32,9,7,16,26,42,34,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,14,Vostok Oskemen,Vostok,32,8,8,16,34,46,32,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,15,Yekibastuzets Yekibastuz,Ekibastuzets,32,8,4,20,30,56,28,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,16,Batys Oral,Akzhayik,32,8,2,22,25,74,26,https://www.rsssf.org/tablesk/kaz03.html
+2003,Liga,,17,Yesil Kokshetau,Okzhetpes,32,4,9,19,13,42,15,https://www.rsssf.org/tablesk/kaz03.html
+2004,Liga,,1,Kairat,Kairat,36,25,8,3,70,21,83,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,2,Irtysh,Irtysh Pavlodar,36,24,7,5,56,16,79,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,3,Tobol,Tobol,36,22,11,3,87,27,77,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,4,Aktobe-Lento,Aktobe,36,22,8,6,52,19,74,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,5,Atyrau,Atyrau,36,20,11,5,49,31,71,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,6,Esil Bogatyr,Kyzylzhar,36,18,5,13,53,40,59,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,7,Taraz,Taraz,36,16,11,9,35,23,59,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,8,Ekibastuzets,Ekibastuzets,36,17,7,12,42,27,58,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,9,Shakhter Karagandy,Shakhter Karagandy,36,16,9,11,44,28,57,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,10,Zhenis Astana,Zhenis,36,15,6,15,45,44,48,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,11,Okzhetpes,Okzhetpes,36,10,13,13,26,39,43,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,12,Vostok,Vostok,36,11,7,18,42,54,40,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,13,Zhetysu,Zhetysu,36,11,7,18,34,55,40,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,14,Ordabasy,Ordabasy,36,11,7,18,37,43,40,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,15,Yassi-Sairam,Turkestan,36,9,8,19,30,49,35,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,16,Kaisar,Kaisar,36,9,4,23,24,61,31,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,17,Akzhayik,Akzhayik,36,7,4,25,24,83,25,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,18,Alma-Ata,Alma-Ata,36,4,8,24,22,53,20,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,19,Semey,Yelimay,36,4,1,31,25,84,13,https://en.wikipedia.org/wiki/2004_Kazakhstan_Premier_League
+2004,Liga,,1,Qayrat QTJ Almaty,Kairat,36,25,8,3,70,21,83,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,2,Irtysh Pavlodar,Irtysh Pavlodar,36,24,7,5,56,16,79,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,3,Tobol Qostanay,Tobol,36,22,11,3,87,27,77,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,4,FK Aqtobe LenTo,Aktobe,36,22,8,6,52,19,74,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,5,FK Atyrau,Atyrau,36,20,11,5,49,31,71,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,6,Yesil Bogatyr Petropavl,Kyzylzhar,36,18,5,13,53,40,59,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,7,FK Taraz,Taraz,36,16,11,9,35,23,59,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,8,Yekibastuzets Yekibastuz,Ekibastuzets,36,17,7,12,42,27,58,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,9,Shakhtyor Qaraghandy,Shakhter Karagandy,36,16,9,11,44,28,57,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,10,Jenis Astana,Zhenis,36,15,6,15,45,44,48,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,11,Oqjetpes Kokshetau,Okzhetpes,36,10,13,13,26,39,43,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,12,Vostok Oskemen,Vostok,36,11,7,18,42,54,40,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,13,Ordabasy Shymkent,Ordabasy,36,11,7,18,37,43,40,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,14,Jetisu Taldyqorghan,Zhetysu,36,11,7,18,34,55,40,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,15,Yassy Sayram,Turkestan,36,9,8,19,30,49,35,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,16,FK Almaty,Alma-Ata,36,4,8,24,22,53,20,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,17,FK Semey,Yelimay,36,4,1,31,25,84,13,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,18,-.Qaysar Qyzylorda,Kaisar,36,9,4,23,24,61,31,https://www.rsssf.org/tablesk/kaz04.html
+2004,Liga,,19,-.Aq Jayiq Oral,Akzhayik,36,7,4,25,24,83,25,https://www.rsssf.org/tablesk/kaz04.html
+2005,Liga,,1,Aktobe,Aktobe,30,22,4,4,50,27,70,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,2,Tobol,Tobol,30,21,6,3,53,21,69,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,3,Kairat,Kairat,30,18,8,4,56,22,62,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,4,Shakhter Karagandy,Shakhter Karagandy,30,19,2,9,37,22,59,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,5,Irtysh,Irtysh Pavlodar,30,18,3,9,51,24,57,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,6,Ordabasy,Ordabasy,30,14,7,9,30,27,49,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,7,Esil Bogatyr,Kyzylzhar,30,15,3,12,38,25,48,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,8,Zhenis Astana,Zhenis,30,11,10,9,35,23,43,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,9,Okzhetpes,Okzhetpes,30,11,4,15,26,32,37,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,10,Atyrau,Atyrau,30,10,7,13,32,36,37,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,11,Taraz,Taraz,30,10,6,14,32,36,36,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,12,Ekibastuzets,Ekibastuzets,30,8,10,12,30,32,34,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,13,Almaty,Alma-Ata,30,9,3,18,30,43,30,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,14,Vostok,Vostok,30,9,1,20,24,49,28,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,15,Zhetysu,Zhetysu,30,4,7,19,28,60,19,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,16,Bulat-MST,Shakhter-Bulat,30,0,1,29,15,88,1,https://en.wikipedia.org/wiki/2005_Kazakhstan_Premier_League
+2005,Liga,,1,FK Aqtobe LenTo,Aktobe,30,22,4,4,50,27,70,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,2,Tobol Qostanay,Tobol,30,21,6,3,53,21,69,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,3,Qayrat QTJ Almaty,Kairat,30,18,8,4,56,22,62,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,4,Shakhtyor Qaraghandy,Shakhter Karagandy,30,19,2,9,37,22,59,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,5,Irtysh Pavlodar,Irtysh Pavlodar,30,18,3,9,51,24,57,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,6,Ordabasy Shymkent,Ordabasy,30,14,7,9,30,27,49,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,7,Yesil Bogatyr Petropavl,Kyzylzhar,30,15,3,12,38,25,48,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,8,Jenis Astana,Zhenis,30,11,10,9,35,23,43,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,9,Oqjetpes Kokshetau,Okzhetpes,30,11,4,15,26,32,37,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,10,FK Atyrau,Atyrau,30,10,7,13,32,36,37,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,11,FK Taraz,Taraz,30,10,6,14,32,36,36,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,12,Yekibastuzets Yekibastuz,Ekibastuzets,30,8,10,12,30,32,34,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,13,FK Almaty,Alma-Ata,30,9,3,18,30,43,30,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,14,Vostok Oskemen,Vostok,30,9,1,20,24,49,28,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,15,Jetisu Taldyqorghan,Zhetysu,30,4,7,19,28,60,19,https://www.rsssf.org/tablesk/kaz05.html
+2005,Liga,,16,Bolat Temirtau,Shakhter-Bulat,30,0,1,29,15,88,1,https://www.rsssf.org/tablesk/kaz05.html
+2006,Liga,,1,Astana,Zhenis,30,19,7,4,45,23,64,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,2,Aktobe,Aktobe,30,18,6,6,48,21,60,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,3,Tobol,Tobol,30,16,8,6,43,22,56,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,4,Shakhter Karagandy,Shakhter Karagandy,30,15,5,10,35,24,50,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,5,Alma-Ata,Alma-Ata,30,13,9,8,36,29,48,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,6,Irtysh,Irtysh Pavlodar,30,13,8,9,34,24,47,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,7,Kairat,Kairat,30,12,10,8,39,30,46,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,8,Ekibastuzets,Ekibastuzets,30,12,6,12,29,28,42,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,9,Vostok,Vostok,30,9,8,13,33,40,35,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,10,Taraz,Taraz,30,9,6,15,32,34,33,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,11,Okzhetpes,Okzhetpes,30,8,9,13,23,36,33,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,12,Esil Bogatyr,Kyzylzhar,30,8,9,13,20,37,33,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,13,Ordabasy,Ordabasy,30,8,8,14,29,36,32,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,14,Atyrau,Atyrau,30,8,5,17,25,47,29,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,15,Kaisar,Kaisar,30,8,4,18,29,53,28,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,16,Energetic,Ekibastuz,30,6,8,16,28,44,26,https://en.wikipedia.org/wiki/2006_Kazakhstan_Premier_League
+2006,Liga,,1,FK Astana,Zhenis,30,19,7,4,45,23,64,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,2,FK Aqtöbe,Aktobe,30,18,6,6,48,21,60,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,3,Tobil Qostanay,Tobol,30,16,8,6,43,22,56,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,4,Shakhtyor Qaraghandi,Shakhter Karagandy,30,15,5,10,35,24,50,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,5,FK Almati,Alma-Ata,30,13,9,8,36,29,48,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,6,Yertis Pavlodar,Irtysh Pavlodar,30,13,8,9,34,24,47,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,7,Qayrat QTJ Almati,Kairat,30,12,10,8,39,30,46,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,8,Yekibastuzets Yekibastuz,Ekibastuzets,30,12,6,12,29,28,42,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,9,Vostok Öskemen,Vostok,30,9,8,13,33,40,35,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,10,FK Taraz,Taraz,30,9,6,15,32,34,33,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,11,Oqjetpes Kökshetau,Okzhetpes,30,8,9,13,23,36,33,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,12,Yesil Bogatyr Petropavl,Kyzylzhar,30,8,9,13,20,37,33,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,13,Ordabasi Shimkent,Ordabasy,30,8,8,14,29,36,32,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,14,FK Atirau,Atyrau,30,8,5,17,25,47,29,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,15,Qaysar Qizilorda,Kaisar,30,8,4,18,29,53,28,https://www.rsssf.org/tablesk/kaz06.html
+2006,Liga,,16,Energetik Pavlodar,Ekibastuz,30,6,10,16,28,44,26,https://www.rsssf.org/tablesk/kaz06.html
+2007,Liga,,1,Aktobe,Aktobe,30,22,6,2,55,12,72,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,2,Tobol,Tobol,30,19,7,4,60,20,64,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,3,Shakhter Karagandy,Shakhter Karagandy,30,17,7,6,45,23,58,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,4,Irtysh,Irtysh Pavlodar,30,16,4,10,34,27,52,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,5,Zhetysu,Zhetysu,30,13,7,10,33,32,46,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,6,Alma-Ata,Alma-Ata,30,13,5,12,35,32,44,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,7,Vostok,Vostok,30,12,5,13,30,38,41,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,8,Astana,Zhenis,30,11,8,11,34,25,38,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,9,Ordabasy,Ordabasy,30,9,11,10,28,29,38,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,10,Kaisar,Kaisar,30,10,7,13,27,37,37,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,11,Esil Bogatyr,Kyzylzhar,30,8,13,9,24,28,37,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,12,Ekibastuzets,Ekibastuzets,30,8,8,14,28,38,32,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,13,Kairat,Kairat,30,9,3,18,23,43,30,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,14,Atyrau,Atyrau,30,8,6,16,29,39,30,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,15,Okzhetpes,Okzhetpes,30,8,5,17,26,56,29,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,16,Taraz,Taraz,30,3,6,21,16,50,15,https://en.wikipedia.org/wiki/2007_Kazakhstan_Premier_League
+2007,Liga,,1,FK Aqtöbe,Aktobe,30,22,6,2,55,12,72,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,2,Tobil Qostanay,Tobol,30,19,7,4,60,20,64,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,3,Shakhtyor Qaraghandi,Shakhter Karagandy,30,17,7,6,45,23,58,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,4,Yertis Pavlodar,Irtysh Pavlodar,30,16,4,10,34,27,52,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,5,Jetisu Taldiqorghan,Zhetysu,30,13,7,10,33,32,46,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,6,FK Almati,Alma-Ata,30,13,5,12,35,32,44,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,7,Vostok Öskemen,Vostok,30,12,5,13,30,38,41,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,8,FK Astana,Zhenis,30,11,8,11,34,25,41,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,9,Ordabasi Shimkent,Ordabasy,30,9,11,10,28,29,38,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,10,Qaysar Qizilorda,Kaisar,30,10,7,13,27,37,37,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,11,Yesil Bogatyr Petropavl,Kyzylzhar,30,8,13,9,24,28,37,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,12,Yekibastuzets Yekibastuz,Ekibastuzets,30,8,8,14,28,38,32,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,13,Qayrat Almati,Kairat,30,9,3,18,23,43,30,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,14,FK Atirau,Atyrau,30,8,6,16,29,39,30,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,15,Oqjetpes Kökshetau,Okzhetpes,30,8,5,17,26,56,29,https://www.rsssf.org/tablesk/kaz07.html
+2007,Liga,,16,FK Taraz,Taraz,30,3,6,21,18,50,15,https://www.rsssf.org/tablesk/kaz07.html
+2008,Liga,,1,Aktobe,Aktobe,30,20,7,3,61,18,67,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,2,Tobol,Tobol,30,20,7,3,58,21,67,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,3,Irtysh Pavlodar,Irtysh Pavlodar,30,18,8,4,58,28,62,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,4,Kaisar,Kaisar,30,13,10,7,29,22,49,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,5,Megasport,Megasport,30,12,6,12,33,38,42,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,6,Zhetysu,Zhetysu,30,11,8,11,28,27,41,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,7,Shakhter Karagandy,Shakhter Karagandy,29,11,13,5,41,26,37,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,8,Alma-Ata,Alma-Ata,30,10,7,13,33,39,37,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,9,Okzhetpes,Okzhetpes,30,10,5,15,32,48,35,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,10,Kairat,Kairat,30,9,10,11,25,28,34,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,11,Astana,Zhenis,30,8,11,11,37,33,32,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,12,Ordabasy,Ordabasy,30,7,9,14,25,44,30,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,13,Esil Bogatyr,Kyzylzhar,30,4,12,14,21,42,24,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,14,Energetik-2,Ekibastuz,30,5,8,17,21,43,23,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,15,Atyrau,Atyrau,30,3,10,17,22,54,19,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,16,Vostok,Vostok,29,10,5,14,35,48,35,https://en.wikipedia.org/wiki/2008_Kazakhstan_Premier_League
+2008,Liga,,1,FK Aqtöbe,Aktobe,30,20,7,3,61,18,67,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,2,Tobil Qostanay,Tobol,30,20,7,3,58,21,67,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,3,Yertis Pavlodar,Irtysh Pavlodar,30,18,8,4,58,28,62,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,4,Qaysar Qizilorda,Kaisar,30,13,10,7,29,22,49,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,5,MegaSport Almati,Megasport,30,12,6,12,33,38,42,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,6,Jetisu Taldiqorghan,Zhetysu,30,11,8,11,28,27,41,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,7,Shakhtyor Qaraghandi,Shakhter Karagandy,29,11,13,5,41,26,37,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,8,FK Almati,Alma-Ata,30,10,7,13,33,39,37,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,9,Oqjetpes Kökshetau,Okzhetpes,30,10,5,15,32,48,35,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,10,Qayrat Almati,Kairat,30,9,10,11,25,28,34,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,11,FK Astana,Zhenis,30,8,11,11,37,33,32,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,12,Ordabasi Shimkent,Ordabasy,30,7,9,14,25,44,30,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,13,Yesil-Bogatyr Petropavl,Kyzylzhar,30,4,12,14,21,42,24,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,14,Energetik-2 Yekibastuz,Ekibastuz,30,5,8,17,21,43,23,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,15,FK Atirau,Atyrau,30,3,10,17,22,54,19,https://www.rsssf.org/tablesk/kaz08.html
+2008,Liga,,16,-.Vostok Öskemen,Vostok,29,10,5,14,35,48,35,https://www.rsssf.org/tablesk/kaz08.html
+2009,Liga,,1,Aktobe,Aktobe,26,21,2,3,65,19,65,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,2,Lokomotiv,Astana,26,20,0,6,54,24,60,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,3,Shakhter Karagandy,Shakhter Karagandy,26,18,3,5,50,18,57,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,4,Tobol,Tobol,26,14,9,3,54,23,51,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,5,Zhetysu,Zhetysu,26,13,5,8,33,26,44,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,6,Atyrau,Atyrau,26,11,7,8,37,29,40,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,7,Ordabasy,Ordabasy,26,10,6,10,33,30,36,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,8,Taraz,Taraz,26,9,6,11,37,36,33,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,9,Irtysh Pavlodar,Irtysh Pavlodar,26,8,5,13,24,31,29,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,10,Vostok,Vostok,26,7,5,14,32,56,23,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,11,Okzhetpes,Okzhetpes,26,6,4,16,22,48,22,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,12,Kazakhmys,Kazakhmys,26,7,3,16,32,61,21,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,13,Kaisar,Kaisar,26,3,5,18,15,45,14,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,14,Kyzylzhar,Kyzylzhar,26,3,4,19,14,56,6,https://en.wikipedia.org/wiki/2009_Kazakhstan_Premier_League
+2009,Liga,,1,FK Aqtöbe,Aktobe,26,21,2,3,65,19,65,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,2,Lokomotiv Astana,Astana,26,20,0,6,54,24,60,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,3,Shakhtyor Qaraghandi,Shakhter Karagandy,26,18,3,5,50,18,57,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,4,Tobil Qostanay,Tobol,26,14,9,3,54,23,51,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,5,Jetisu Taldiqorghan,Zhetysu,26,13,5,8,33,26,44,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,6,FK Atirau,Atyrau,26,11,7,8,37,29,40,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,7,Ordabasi Shimkent,Ordabasy,26,10,6,10,33,30,36,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,8,FK Taraz,Taraz,26,9,6,11,37,36,33,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,9,Yertis Pavlodar,Irtysh Pavlodar,26,8,5,13,24,31,29,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,10,Vostok Öskemen,Vostok,26,7,5,14,32,56,23,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,11,Oqjetpes Kökshetau,Okzhetpes,26,6,4,16,22,48,22,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,12,Qazaqmis Sätbayev,Kazakhmys,26,7,3,16,32,61,21,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,13,Qaysar Qizilorda,Kaisar,26,3,5,18,15,45,14,https://www.rsssf.org/tablesk/kaz09.html
+2009,Liga,,14,Qyzyljar Petropavl,Kyzylzhar,26,3,4,19,14,56,6,https://www.rsssf.org/tablesk/kaz09.html
+2010,Fase regular,,1,Tobol,Tobol,22,14,5,3,37,15,47,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,2,Irtysh Pavlodar,Irtysh Pavlodar,22,12,7,3,30,16,43,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,3,Aktobe,Aktobe,22,11,4,7,32,22,37,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,4,Shakhter Karagandy,Shakhter Karagandy,22,11,4,7,28,19,37,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,5,Lokomotiv,Astana,22,11,3,8,33,21,36,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,6,Atyrau,Atyrau,22,11,3,8,29,26,36,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,7,Zhetysu,Zhetysu,22,9,7,6,22,16,34,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,8,Ordabasy,Ordabasy,22,8,6,8,20,20,30,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,9,Kairat,Kairat,22,4,8,10,11,22,20,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,10,Taraz,Taraz,22,4,6,12,21,33,18,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,11,Akzhayik,Akzhayik,22,3,5,14,19,43,14,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,12,Okzhetpes,Okzhetpes,22,3,4,15,16,45,13,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Fase regular,,1,Tobil Qostanay,Tobol,22,14,5,3,37,15,47,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,2,Yertis Pavlodar,Irtysh Pavlodar,22,12,7,3,30,16,43,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,3,Shakhtyor Qaraghandi,Shakhter Karagandy,22,11,4,7,28,19,37,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,4,FK Aqtöbe,Aktobe,22,11,4,7,32,22,37,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,5,Lokomotiv Astana,Astana,22,11,3,8,33,21,36,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,6,FK Atirau,Atyrau,22,11,3,8,29,26,36,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,7,Jetisu Taldiqorghan,Zhetysu,22,9,7,6,22,16,34,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,8,Ordabasi Shimkent,Ordabasy,22,8,6,8,20,20,30,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,9,Qayrat Almati,Kairat,22,4,8,10,11,22,20,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,10,FK Taraz,Taraz,22,4,6,12,21,33,18,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,11,Aqjayiq Oral,Akzhayik,22,3,5,14,19,43,14,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Fase regular,,12,Oqjetpes Kökshetau,Okzhetpes,22,3,4,15,16,45,13,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo do título,,1,Tobol,Tobol,32,19,7,6,53,25,64,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo do título,,2,Aktobe,Aktobe,32,19,6,7,56,30,63,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo do título,,3,Irtysh Pavlodar,Irtysh Pavlodar,32,16,8,8,39,30,56,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo do título,,4,Lokomotiv,Astana,32,14,8,10,41,28,50,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo do título,,5,Atyrau,Atyrau,32,13,5,14,36,44,44,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo do título,,6,Shakhter Karagandy,Shakhter Karagandy,32,11,8,13,32,30,41,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo do título,,1,Tobil Qostanay,Tobol,32,19,7,6,53,25,64,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo do título,,2,FK Aqtöbe,Aktobe,32,19,6,7,56,30,63,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo do título,,3,Yertis Pavlodar,Irtysh Pavlodar,32,16,8,8,39,30,56,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo do título,,4,Lokomotiv Astana,Astana,32,14,8,10,41,28,50,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo do título,,5,FK Atirau,Atyrau,32,13,5,14,36,44,44,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo do título,,6,Shakhtyor Qaraghandi,Shakhter Karagandy,32,11,8,13,32,30,41,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo de rebaixamento,,7,Zhetysu,Zhetysu,32,13,10,9,36,26,49,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo de rebaixamento,,8,Ordabasy,Ordabasy,32,12,9,11,37,34,45,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo de rebaixamento,,9,Taraz,Taraz,32,9,10,13,36,40,37,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo de rebaixamento,,10,Kairat,Kairat,32,6,11,15,17,38,29,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo de rebaixamento,,11,Akzhayik,Akzhayik,32,7,5,20,33,58,26,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo de rebaixamento,,12,Okzhetpes,Okzhetpes,32,6,7,19,24,57,25,https://en.wikipedia.org/wiki/2010_Kazakhstan_Premier_League
+2010,Grupo de rebaixamento,,7,Jetisu Taldiqorghan,Zhetysu,32,13,10,9,36,26,49,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo de rebaixamento,,8,Ordabasi Shimkent,Ordabasy,32,12,9,11,37,34,45,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo de rebaixamento,,9,FK Taraz,Taraz,32,9,10,13,36,40,37,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo de rebaixamento,,10,Qayrat Almati,Kairat,32,6,11,15,17,38,29,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo de rebaixamento,,11,Aqjayiq Oral,Akzhayik,32,7,5,20,33,58,26,https://www.rsssf.org/tablesk/kaz2010.html
+2010,Grupo de rebaixamento,,12,Oqjetpes Kökshetau,Okzhetpes,32,6,7,19,24,57,25,https://www.rsssf.org/tablesk/kaz2010.html
+2011,Fase regular,,1,Zhetysu,Zhetysu,22,15,4,3,39,16,49,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,2,Astana,Astana,22,13,6,3,35,19,45,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,3,Shakhter Karagandy,Shakhter Karagandy,22,13,3,6,35,20,42,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,4,Aktobe,Aktobe,22,12,5,5,39,19,41,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,5,Irtysh Pavlodar,Irtysh Pavlodar,22,11,3,8,38,34,36,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,6,Ordabasy,Ordabasy,22,8,7,7,28,19,31,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,7,Tobol,Tobol,22,8,3,11,30,28,27,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,8,Taraz,Taraz,22,6,3,13,15,24,21,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,9,Kairat,Kairat,22,5,5,12,20,37,20,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,10,Atyrau,Atyrau,22,4,8,10,15,30,20,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,11,Vostok,Vostok,22,3,9,10,15,32,18,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,12,Kaisar,Kaisar,22,4,4,14,13,44,16,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Fase regular,,1,Jetisu Taldiqorghan,Zhetysu,22,15,4,3,39,16,49,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,2,FK Astana,Astana,22,13,6,3,35,19,45,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,3,Shakhtyor Qaraghandi,Shakhter Karagandy,22,13,3,6,35,20,42,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,4,FK Aqtöbe,Aktobe,22,12,5,5,39,19,41,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,5,Yertis Pavlodar,Irtysh Pavlodar,22,11,3,8,38,34,36,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,6,Ordabasi Shimkent,Ordabasy,22,8,7,7,28,19,31,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,7,Tobil Qostanay,Tobol,22,8,3,11,30,28,27,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,8,FK Taraz,Taraz,22,6,3,13,15,24,21,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,9,FK Atirau,Atyrau,22,4,8,10,15,30,20,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,10,Qayrat Almati,Kairat,22,5,5,12,20,37,20,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,11,Vostok Öskemen,Vostok,22,3,9,10,15,32,18,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Fase regular,,12,Qaysar Qizilorda,Kaisar,22,4,4,14,13,44,16,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo do título,,1,Shakhter Karagandy,Shakhter Karagandy,32,19,6,7,52,29,42,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo do título,,2,Zhetysu,Zhetysu,32,19,5,8,51,27,38,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo do título,,3,Aktobe,Aktobe,32,15,9,8,53,31,34,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo do título,,4,Astana,Astana,32,16,7,9,50,37,33,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo do título,,5,Irtysh Pavlodar,Irtysh Pavlodar,32,15,5,12,50,50,32,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo do título,,6,Ordabasy,Ordabasy,32,11,10,11,41,36,28,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo do título,,1,Shakhtyor Qaraghandi,Shakhter Karagandy,32,19,6,7,52,29,42,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo do título,,2,Jetisu Taldiqorghan,Zhetysu,32,19,5,8,51,27,38,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo do título,,3,FK Astana,Astana,32,16,7,9,50,37,33,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo do título,,4,FK Aqtöbe,Aktobe,32,15,9,8,53,31,34,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo do título,,5,Yertis Pavlodar,Irtysh Pavlodar,32,15,5,12,50,50,32,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo do título,,6,Ordabasi Shimkent,Ordabasy,32,11,10,11,41,36,28,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo de rebaixamento,,7,Tobol,Tobol,32,14,3,15,48,44,32,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo de rebaixamento,,8,Kaisar,Kaisar,32,10,5,17,29,53,27,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo de rebaixamento,,9,Taraz,Taraz,32,10,5,17,30,39,25,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo de rebaixamento,,10,Atyrau,Atyrau,32,8,10,14,28,43,24,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo de rebaixamento,,11,Kairat,Kairat,32,8,8,16,30,49,22,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo de rebaixamento,,12,Vostok,Vostok,32,5,11,16,23,47,17,https://en.wikipedia.org/wiki/2011_Kazakhstan_Premier_League
+2011,Grupo de rebaixamento,,7,Tobil Qostanay,Tobol,32,14,3,15,48,44,32,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo de rebaixamento,,8,Qaysar Qizilorda,Kaisar,32,10,5,17,29,53,27,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo de rebaixamento,,9,FK Taraz,Taraz,32,10,5,17,30,39,25,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo de rebaixamento,,10,FK Atirau,Atyrau,32,8,10,14,28,43,24,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo de rebaixamento,,11,Qayrat Almati,Kairat,32,8,8,16,30,49,22,https://www.rsssf.org/tablesk/kaz2011.html
+2011,Grupo de rebaixamento,,12,Vostok Öskemen,Vostok,32,5,11,16,23,47,14,https://www.rsssf.org/tablesk/kaz2011.html
+2012,Liga,,1,Shakhter Karagandy,Shakhter Karagandy,26,17,2,7,48,15,53,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,2,Irtysh Pavlodar,Irtysh Pavlodar,26,15,6,5,46,20,51,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,3,Aktobe,Aktobe,26,15,5,6,44,22,50,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,4,Taraz,Taraz,26,14,4,8,32,30,46,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,5,Astana,Astana,26,13,7,6,34,24,46,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,6,Tobol,Tobol,26,13,6,7,42,27,45,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,7,Ordabasy,Ordabasy,26,10,9,7,29,24,39,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,8,Akzhayik,Akzhayik,26,10,4,12,34,39,34,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,9,Kaisar,Kaisar,26,8,6,12,21,33,30,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,10,Kairat,Kairat,26,7,8,11,23,34,29,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,11,Atyrau,Atyrau,26,7,6,13,16,32,27,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,12,Zhetysu,Zhetysu,26,6,5,15,27,45,23,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,13,Sunkar,Sunkar,26,5,8,13,16,31,23,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,14,Okzhetpes,Okzhetpes,26,3,2,21,20,56,11,https://en.wikipedia.org/wiki/2012_Kazakhstan_Premier_League
+2012,Liga,,1,Shakhtyor Qaraghandi,Shakhter Karagandy,26,17,2,7,48,15,53,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,2,Yertis Pavlodar,Irtysh Pavlodar,26,15,6,5,46,20,51,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,3,FK Aqtöbe,Aktobe,26,15,5,6,44,22,50,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,4,FK Taraz,Taraz,26,14,4,8,32,30,46,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,5,FK Astana,Astana,26,13,7,6,34,24,46,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,6,Tobil Qostanay,Tobol,26,13,6,7,42,27,45,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,7,Ordabasi Shimkent,Ordabasy,26,10,9,7,29,24,39,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,8,Aqjayiq Oral,Akzhayik,26,10,4,12,34,39,31,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,9,Qaysar Qizilorda,Kaisar,26,8,6,12,21,33,30,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,10,Qayrat Almati,Kairat,26,7,8,11,23,34,29,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,11,FK Atirau,Atyrau,26,7,6,13,16,32,27,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,12,Jetisu Taldiqorghan,Zhetysu,26,6,5,15,27,45,23,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,13,Sunkar Qaskeleng,Sunkar,26,5,8,13,16,31,23,https://www.rsssf.org/tablesk/kaz2012.html
+2012,Liga,,14,Oqjetpes Kökshetau,Okzhetpes,26,3,2,21,20,56,11,https://www.rsssf.org/tablesk/kaz2012.html
+2013,Fase regular,,1,Aktobe,Aktobe,22,14,5,3,30,12,47,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,2,Astana,Astana,22,12,5,5,35,24,41,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,3,Shakhter Karagandy,Shakhter Karagandy,22,10,5,7,31,23,35,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,4,Irtysh Pavlodar,Irtysh Pavlodar,22,9,7,6,24,20,34,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,5,Kairat,Kairat,22,7,10,5,28,24,31,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,6,Ordabasy,Ordabasy,22,8,6,8,20,20,30,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,7,Atyrau,Atyrau,22,7,6,9,18,28,27,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,8,Tobol,Tobol,22,7,5,10,30,27,26,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,9,Vostok,Vostok,22,5,8,9,12,24,23,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,10,Zhetysu,Zhetysu,22,4,12,6,20,25,21,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,11,Taraz,Taraz,22,4,6,12,19,29,18,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,12,Akzhayik,Akzhayik,22,4,7,11,24,35,13,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Fase regular,,1,FK Aqtöbe,Aktobe,22,14,5,3,30,12,47,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,2,FK Astana,Astana,22,12,5,5,35,24,41,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,3,Shakhtyor Qaraghandi,Shakhter Karagandy,22,10,5,7,31,23,35,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,4,Yertis Pavlodar,Irtysh Pavlodar,22,9,7,6,24,20,34,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,5,Qayrat Almati,Kairat,22,7,10,5,28,24,31,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,6,Ordabasi Shimkent,Ordabasy,22,8,6,8,20,20,30,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,7,FK Atirau,Atyrau,22,7,6,9,18,28,27,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,8,Tobil Qostanay,Tobol,22,7,5,10,30,27,26,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,9,Vostok Öskemen,Vostok,22,5,8,9,12,24,23,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,10,Jetisu Taldiqorghan,Zhetysu,22,4,12,6,20,25,21,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,11,FK Taraz,Taraz,22,4,6,12,19,29,18,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Fase regular,,12,Aqjayiq Oral,Akzhayik,22,4,7,11,24,35,13,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo do título,,1,Aktobe,Aktobe,32,20,6,6,46,22,43,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo do título,,2,Astana,Astana,32,19,5,8,54,35,42,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo do título,,3,Kairat,Kairat,32,12,12,8,44,38,33,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo do título,,4,Irtysh Pavlodar,Irtysh Pavlodar,32,12,8,12,41,39,27,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo do título,,5,Shakhter Karagandy,Shakhter Karagandy,32,12,7,13,43,45,26,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo do título,,6,Ordabasy,Ordabasy,32,11,8,13,33,34,23,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo do título,,1,FK Aqtöbe,Aktobe,32,20,6,6,46,22,43,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo do título,,2,FK Astana,Astana,32,19,5,8,54,35,42,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo do título,,3,Qayrat Almati,Kairat,32,12,12,8,44,38,33,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo do título,,4,Shakhtyor Qaraghandi,Shakhter Karagandy,32,12,7,13,43,45,26,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo do título,,5,Ordabasi Shimkent,Ordabasy,32,11,8,13,33,37,26,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo do título,,6,Yertis Pavlodar,Irtysh Pavlodar,32,12,8,12,41,39,24,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo de rebaixamento,,1,Tobol,Tobol,32,14,6,12,48,33,35,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo de rebaixamento,,2,Atyrau,Atyrau,32,10,11,11,26,38,28,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo de rebaixamento,,3,Zhetysu,Zhetysu,32,6,17,9,22,32,22,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo de rebaixamento,,4,Taraz,Taraz,32,7,9,16,30,38,21,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo de rebaixamento,,5,Vostok,Vostok,32,6,13,13,20,37,20,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo de rebaixamento,,6,Akzhayik,Akzhayik,32,7,10,15,37,50,19,https://en.wikipedia.org/wiki/2013_Kazakhstan_Premier_League
+2013,Grupo de rebaixamento,,7,Tobil Qostanay,Tobol,32,14,6,12,48,33,35,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo de rebaixamento,,8,FK Atirau,Atyrau,32,10,11,11,26,38,28,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo de rebaixamento,,9,Jetisu Taldiqorghan,Zhetysu,32,6,17,9,22,32,22,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo de rebaixamento,,10,FK Taraz,Taraz,32,7,9,16,30,38,21,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo de rebaixamento,,11,Vostok Öskemen,Vostok,32,6,13,13,20,37,20,https://www.rsssf.org/tablesk/kaz2013.html
+2013,Grupo de rebaixamento,,12,Aqjayiq Oral,Akzhayik,32,7,10,15,37,50,19,https://www.rsssf.org/tablesk/kaz2013.html
+2014,Fase regular,,1,Aktobe,Aktobe,22,12,7,3,34,17,43,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,2,Kairat,Kairat,22,13,3,6,41,20,42,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,3,Astana,Astana,22,10,9,3,34,17,39,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,4,Shakhter Karagandy,Shakhter Karagandy,22,11,3,8,33,27,36,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,5,Ordabasy,Ordabasy,22,10,5,7,24,22,35,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,6,Kaisar,Kaisar,22,8,8,6,23,23,32,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,7,Zhetysu,Zhetysu,22,7,6,9,15,18,27,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,8,Tobol,Tobol,22,6,8,8,22,29,26,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,9,Irtysh Pavlodar,Irtysh Pavlodar,22,6,6,10,28,35,24,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,10,Atyrau,Atyrau,22,6,6,10,19,27,24,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,11,Taraz,Taraz,22,5,4,13,21,34,19,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,12,Spartak Semey,Yelimay,22,3,5,14,16,41,14,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Fase regular,,1,FK Aqtöbe,Aktobe,22,12,7,3,34,17,43,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,2,Qayrat Almati,Kairat,22,13,3,6,41,20,42,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,3,FK Astana,Astana,22,10,9,3,34,17,39,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,4,Shakhtyor Qaraghandi,Shakhter Karagandy,22,11,3,8,33,27,36,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,5,Ordabasi Shimkent,Ordabasy,22,10,5,7,24,22,35,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,6,Qaysar Qizilorda,Kaisar,22,8,8,6,23,23,32,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,7,Jetisu Taldiqorghan,Zhetysu,22,7,6,9,15,18,27,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,8,Tobil Qostanay,Tobol,22,6,8,8,22,29,26,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,9,Yertis Pavlodar,Irtysh Pavlodar,22,6,6,10,28,35,24,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,10,FK Atirau,Atyrau,22,6,6,10,19,27,24,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,11,FK Taraz,Taraz,22,5,4,13,21,34,19,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Fase regular,,12,Spartak Semey,Yelimay,22,3,5,14,16,41,14,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo do título,,1,Astana,Astana,32,18,10,4,63,26,45,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo do título,,2,Aktobe,Aktobe,32,17,10,5,52,31,40,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo do título,,3,Kairat,Kairat,32,18,5,9,58,31,38,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo do título,,4,Ordabasy,Ordabasy,32,13,5,14,34,44,27,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo do título,,5,Kaisar,Kaisar,32,10,13,9,30,34,27,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo do título,,6,Shakhter Karagandy,Shakhter Karagandy,32,11,6,15,41,49,21,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo do título,,1,FK Astana,Astana,32,18,10,4,63,26,45,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo do título,,2,FK Aqtöbe,Aktobe,32,17,10,5,54,31,40,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo do título,,3,Qayrat Almati,Kairat,32,18,5,9,58,33,38,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo do título,,4,Ordabasi Shimkent,Ordabasy,32,13,5,14,34,44,27,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo do título,,5,Qaysar Qizilorda,Kaisar,32,10,13,9,30,34,27,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo do título,,6,Shakhtyor Qaraghandi,Shakhter Karagandy,32,11,6,15,41,49,21,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo de rebaixamento,,1,Tobol,Tobol,32,10,12,10,35,35,26,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo de rebaixamento,,2,Zhetysu,Zhetysu,32,10,8,14,21,31,25,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo de rebaixamento,,3,Atyrau,Atyrau,32,10,7,15,30,43,25,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo de rebaixamento,,4,Irtysh Pavlodar,Irtysh Pavlodar,32,9,10,13,39,44,25,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo de rebaixamento,,5,Taraz,Taraz,32,9,7,16,32,45,25,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo de rebaixamento,,6,Spartak Semey,Yelimay,32,7,7,18,30,52,21,https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League
+2014,Grupo de rebaixamento,,7,Tobil Qostanay,Tobol,32,10,12,10,35,35,26,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo de rebaixamento,,8,Jetisu Taldiqorghan,Zhetysu,32,10,8,14,21,31,25,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo de rebaixamento,,9,FK Atirau,Atyrau,32,10,7,15,30,43,25,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo de rebaixamento,,10,Yertis Pavlodar,Irtysh Pavlodar,32,9,10,13,39,44,25,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo de rebaixamento,,11,FK Taraz,Taraz,32,9,7,16,32,45,25,https://www.rsssf.org/tablesk/kaz2014.html
+2014,Grupo de rebaixamento,,12,Spartak Semey,Yelimay,32,7,7,18,30,52,21,https://www.rsssf.org/tablesk/kaz2014.html
+2015,Fase regular,,1,Kairat,Kairat,22,13,5,4,43,14,44,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,2,Aktobe,Aktobe,22,12,8,2,27,12,44,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,3,Astana,Astana,22,12,7,3,40,19,43,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,4,Atyrau,Atyrau,22,9,10,3,25,19,37,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,5,Ordabasy,Ordabasy,22,9,8,5,21,18,35,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,6,Irtysh Pavlodar,Irtysh Pavlodar,22,7,9,6,26,23,30,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,7,Okzhetpes,Okzhetpes,22,8,2,12,24,33,26,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,8,Tobol,Tobol,22,7,4,11,22,32,25,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,9,Taraz,Taraz,22,7,3,12,17,25,24,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,10,Shakhter Karagandy,Shakhter Karagandy,22,5,3,14,16,38,18,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,11,Zhetysu,Zhetysu,22,4,5,13,17,32,17,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,12,Kaisar,Kaisar,22,3,8,11,12,25,17,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Fase regular,,1,Qayrat Almati,Kairat,22,13,5,4,43,14,44,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,2,FK Aqtöbe,Aktobe,22,12,8,2,27,12,44,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,3,FK Astana,Astana,22,12,7,3,40,19,43,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,4,FK Atirau,Atyrau,22,9,10,3,25,19,37,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,5,Ordabasi Shimkent,Ordabasy,22,9,8,5,21,18,35,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,6,Yertis Pavlodar,Irtysh Pavlodar,22,7,9,6,26,23,30,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,7,Oqjetpes Kökshetau,Okzhetpes,22,8,2,12,24,33,26,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,8,Tobil Qostanay,Tobol,22,7,4,11,22,32,25,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,9,FK Taraz,Taraz,22,7,3,12,17,25,24,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,10,Shakhtyor Qaraghandi,Shakhter Karagandy,22,5,3,14,16,38,18,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,11,Jetisu Taldiqorghan,Zhetysu,22,4,5,13,17,32,17,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Fase regular,,12,Qaysar Qizilorda,Kaisar,22,3,8,11,12,25,17,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo do título,,1,Astana,Astana,32,20,7,5,55,26,46,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo do título,,2,Kairat,Kairat,32,20,7,5,60,19,45,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo do título,,3,Aktobe,Aktobe,32,15,9,8,35,25,32,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo do título,,4,Ordabasy,Ordabasy,32,12,10,10,32,31,29,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo do título,,5,Atyrau,Atyrau,32,11,12,9,31,33,27,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo do título,,6,Irtysh Pavlodar,Irtysh Pavlodar,32,10,10,12,37,39,25,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo do título,,1,FK Astana,Astana,32,20,7,5,55,26,46,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo do título,,2,Qayrat Almati,Kairat,32,20,7,5,60,19,45,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo do título,,3,FK Aqtöbe,Aktobe,32,15,9,8,35,25,32,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo do título,,4,Ordabasi Shimkent,Ordabasy,32,12,10,10,32,31,29,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo do título,,5,FK Atirau,Atyrau,32,11,12,9,31,33,27,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo do título,,6,Yertis Pavlodar,Irtysh Pavlodar,32,10,10,12,37,39,25,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo de rebaixamento,,1,Tobol,Tobol,32,12,6,14,32,42,30,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo de rebaixamento,,2,Okzhetpes,Okzhetpes,32,12,6,14,36,41,29,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo de rebaixamento,,3,Taraz,Taraz,32,10,8,14,25,33,26,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo de rebaixamento,,4,Shakhter Karagandy,Shakhter Karagandy,32,9,5,18,27,47,23,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo de rebaixamento,,5,Zhetysu,Zhetysu,32,8,6,18,28,46,22,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo de rebaixamento,,6,Kaisar,Kaisar,32,4,12,16,20,36,16,https://en.wikipedia.org/wiki/2015_Kazakhstan_Premier_League
+2015,Grupo de rebaixamento,,7,Tobil Qostanay,Tobol,32,12,6,14,32,42,30,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo de rebaixamento,,8,Oqjetpes Kökshetau,Okzhetpes,32,12,6,14,36,41,29,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo de rebaixamento,,9,FK Taraz,Taraz,32,10,8,14,25,33,26,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo de rebaixamento,,10,Shakhtyor Qaraghandi,Shakhter Karagandy,32,9,5,18,27,47,23,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo de rebaixamento,,11,Jetisu Taldiqorghan,Zhetysu,32,8,6,18,28,46,22,https://www.rsssf.org/tablesk/kaz2015.html
+2015,Grupo de rebaixamento,,12,Qaysar Qizilorda,Kaisar,32,4,12,16,20,36,16,https://www.rsssf.org/tablesk/kaz2015.html
+2016,Fase regular,,1,Astana,Astana,22,17,2,3,34,14,53,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,2,Kairat,Kairat,22,14,4,4,50,22,46,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,3,Irtysh Pavlodar,Irtysh Pavlodar,22,12,5,5,37,18,41,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,4,Okzhetpes,Okzhetpes,22,11,4,7,33,23,37,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,5,Ordabasy,Ordabasy,22,9,6,7,26,27,33,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,6,Aktobe,Aktobe,22,7,7,8,23,32,28,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,7,Atyrau,Atyrau,22,7,7,8,21,23,28,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,8,Tobol,Tobol,22,8,4,10,28,26,28,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,9,Zhetysu,Zhetysu,22,6,5,11,22,32,23,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,10,Shakhter Karagandy,Shakhter Karagandy,22,5,6,11,10,27,21,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,11,Taraz,Taraz,22,5,4,13,22,30,19,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,12,Akzhayik,Akzhayik,22,3,2,17,12,44,11,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Fase regular,,1,FK Astana,Astana,22,17,2,3,34,14,53,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,2,Qayrat Almati,Kairat,22,14,4,4,50,22,46,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,3,Yertis Pavlodar,Irtysh Pavlodar,22,12,5,5,37,18,41,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,4,Oqjetpes Kökshetau,Okzhetpes,22,11,4,7,33,23,37,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,5,Ordabasi Shimkent,Ordabasy,22,9,6,7,26,27,33,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,6,FK Aqtöbe,Aktobe,22,7,7,8,23,32,28,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,7,FK Atirau,Atyrau,22,7,7,8,21,23,28,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,8,Tobil Qostanay,Tobol,22,8,4,10,28,26,28,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,9,Jetisu Taldiqorghan,Zhetysu,22,6,5,11,22,32,23,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,10,Shakhtyor Qaraghandi,Shakhter Karagandy,22,5,6,11,10,27,21,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,11,FK Taraz,Taraz,22,5,4,13,22,30,19,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Fase regular,,12,Aqjayiq Oral,Akzhayik,22,3,2,17,12,44,11,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo do título,,1,Astana,Astana,32,23,4,5,47,21,73,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo do título,,2,Kairat,Kairat,32,22,5,5,75,30,71,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo do título,,3,Irtysh Pavlodar,Irtysh Pavlodar,32,14,7,11,52,36,49,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo do título,,4,Ordabasy,Ordabasy,32,13,9,10,41,44,48,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo do título,,5,Okzhetpes,Okzhetpes,32,13,6,13,42,44,45,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo do título,,6,Aktobe,Aktobe,32,9,9,14,37,52,36,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo do título,,1,FK Astana,Astana,32,23,4,5,47,21,73,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo do título,,2,Qayrat Almati,Kairat,32,22,5,5,75,30,71,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo do título,,3,Yertis Pavlodar,Irtysh Pavlodar,32,14,7,11,52,36,49,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo do título,,4,Ordabasi Shimkent,Ordabasy,32,13,9,10,41,44,48,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo do título,,5,Oqjetpes Kökshetau,Okzhetpes,32,13,6,13,42,44,45,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo do título,,6,FK Aqtöbe,Aktobe,32,9,9,14,37,52,36,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo de rebaixamento,,1,Tobol,Tobol,32,12,5,15,40,40,41,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo de rebaixamento,,2,Atyrau,Atyrau,32,10,9,13,35,39,39,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo de rebaixamento,,3,Shakhter Karagandy,Shakhter Karagandy,32,10,6,16,25,40,36,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo de rebaixamento,,4,Akzhayik,Akzhayik,32,11,2,19,27,50,35,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo de rebaixamento,,5,Taraz,Taraz,32,10,5,17,33,42,35,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo de rebaixamento,,6,Zhetysu,Zhetysu,32,8,7,17,37,53,31,https://en.wikipedia.org/wiki/2016_Kazakhstan_Premier_League
+2016,Grupo de rebaixamento,,7,Tobil Qostanay,Tobol,32,12,5,15,40,40,41,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo de rebaixamento,,8,FK Atirau,Atyrau,32,10,9,13,35,39,39,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo de rebaixamento,,9,Shakhtyor Qaraghandi,Shakhter Karagandy,32,10,6,16,25,40,36,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo de rebaixamento,,10,Aqjayiq Oral,Akzhayik,32,11,2,19,27,50,35,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo de rebaixamento,,11,FK Taraz,Taraz,32,10,5,17,33,42,35,https://www.rsssf.org/tablesk/kaz2016.html
+2016,Grupo de rebaixamento,,12,Jetisu Taldiqorghan,Zhetysu,32,8,7,17,37,53,31,https://www.rsssf.org/tablesk/kaz2016.html
+2017,Liga,,1,Astana,Astana,33,25,4,4,74,21,79,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,2,Kairat,Kairat,33,23,9,1,75,28,78,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,3,Ordabasy,Ordabasy,33,18,4,11,44,37,58,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,4,Irtysh Pavlodar,Irtysh Pavlodar,33,12,12,9,35,32,48,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,5,Tobol,Tobol,33,12,11,10,36,26,47,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,6,Kaisar,Kaisar,33,11,9,13,30,36,42,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,7,Shakhter Karagandy,Shakhter Karagandy,33,12,4,17,36,50,40,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,8,Atyrau,Atyrau,33,10,8,15,34,54,35,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,9,Aktobe,Aktobe,33,8,9,16,38,46,33,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,10,Akzhayik,Akzhayik,33,7,9,17,29,47,30,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,11,Taraz,Taraz,33,8,8,17,29,50,26,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,12,Okzhetpes,Okzhetpes,33,7,3,23,28,61,24,https://en.wikipedia.org/wiki/2017_Kazakhstan_Premier_League
+2017,Liga,,1,FK Astana,Astana,33,25,4,4,74,21,79,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,2,Qayrat Almati,Kairat,33,23,9,1,75,28,78,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,3,Ordabasi Shimkent,Ordabasy,33,18,4,11,44,37,58,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,4,Yertis Pavlodar,Irtysh Pavlodar,33,12,12,9,35,32,48,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,5,Tobil Qostanay,Tobol,33,12,11,10,36,26,47,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,6,Qaysar Qizilorda,Kaisar,33,11,9,13,30,36,42,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,7,Shakhtyor Qaraghandi,Shakhter Karagandy,33,12,4,17,36,50,40,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,8,FK Atirau,Atyrau,33,10,8,15,34,54,35,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,9,FK Aqtöbe,Aktobe,33,8,9,16,38,46,33,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,10,Aqjayiq Oral,Akzhayik,33,7,9,17,29,47,30,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,11,FK Taraz,Taraz,33,8,8,17,29,50,26,https://www.rsssf.org/tablesk/kaz2017.html
+2017,Liga,,12,Oqjetpes Kökshetau,Okzhetpes,33,7,3,23,28,61,24,https://www.rsssf.org/tablesk/kaz2017.html
+2018,Liga,,1,Astana,Astana,33,24,5,4,66,22,77,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,2,Kairat,Kairat,33,19,5,9,60,33,62,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,3,Tobol,Tobol,33,15,8,10,36,30,53,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,4,Ordabasy,Ordabasy,33,13,7,13,38,44,46,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,5,Kaisar,Kaisar,33,11,12,10,35,31,45,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,6,Zhetysu,Zhetysu,33,11,10,12,36,40,43,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,7,Aktobe,Aktobe,33,13,9,11,51,47,42,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,8,Shakhter Karagandy,Shakhter Karagandy,33,8,12,13,29,36,36,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,9,Atyrau,Atyrau,33,9,9,15,34,47,36,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,10,Irtysh Pavlodar,Irtysh Pavlodar,33,10,5,18,28,45,35,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,11,Kyzylzhar,Kyzylzhar,33,10,5,18,27,48,35,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,12,Akzhayik,Akzhayik,33,7,9,17,31,48,30,https://en.wikipedia.org/wiki/2018_Kazakhstan_Premier_League
+2018,Liga,,1,FK Astana,Astana,33,24,5,4,66,22,77,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,2,Qayrat Almati,Kairat,33,19,5,9,60,33,62,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,3,Tobil Qostanay,Tobol,33,15,8,10,36,30,53,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,4,Ordabasi Shimkent,Ordabasy,33,13,7,13,38,44,46,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,5,Qaysar Qizilorda,Kaisar,33,11,12,10,35,31,45,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,6,Jetisu Taldiqorghan,Zhetysu,33,11,10,12,36,40,43,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,7,FK Aqtöbe,Aktobe,33,13,9,11,51,47,42,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,8,Shakhtyor Qaraghandi,Shakhter Karagandy,33,8,12,13,29,36,36,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,9,FK Atirau,Atyrau,33,9,9,15,34,47,36,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,10,Yertis Pavlodar,Irtysh Pavlodar,33,10,5,18,28,45,35,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,11,Qiziljar SK Petropavl,Kyzylzhar,33,10,5,18,27,48,35,https://www.rsssf.org/tablesk/kaz2018.html
+2018,Liga,,12,Aqjayiq Oral,Akzhayik,33,7,9,17,31,48,30,https://www.rsssf.org/tablesk/kaz2018.html
+2019,Liga,,1,Astana,Astana,33,22,3,8,67,28,69,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,2,Kairat,Kairat,33,22,2,9,65,32,68,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,3,Ordabasy,Ordabasy,33,19,8,6,52,24,65,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,4,Tobol,Tobol,33,19,6,8,45,27,63,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,5,Zhetysu,Zhetysu,33,16,8,9,45,25,56,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,6,Kaisar,Kaisar,33,12,6,15,37,43,42,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,7,Okzhetpes,Okzhetpes,33,11,7,15,44,49,40,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,8,Irtysh Pavlodar,Irtysh Pavlodar,33,11,4,18,30,45,37,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,9,Shakhter Karagandy,Shakhter Karagandy,33,9,8,16,40,47,35,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,10,Taraz,Taraz,33,7,8,18,28,60,29,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,11,Atyrau,Atyrau,33,6,8,19,25,58,26,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,12,Aktobe,Aktobe,33,7,6,20,35,75,15,https://en.wikipedia.org/wiki/2019_Kazakhstan_Premier_League
+2019,Liga,,1,FK Astana Nur-Sultan,Astana,33,22,3,8,67,28,69,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,2,Qayrat Almati,Kairat,33,22,2,9,65,32,68,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,3,Ordabasi Shimkent,Ordabasy,33,19,8,6,52,24,65,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,4,Tobil Qostanay,Tobol,33,19,6,8,45,27,63,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,5,Jetisu Taldiqorghan,Zhetysu,33,16,8,9,45,25,56,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,6,Qaysar Qizilorda,Kaisar,33,12,6,15,37,43,42,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,7,Oqjetpes Kökshetau,Okzhetpes,33,11,7,15,44,49,40,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,8,Yertis Pavlodar,Irtysh Pavlodar,33,11,4,18,30,45,37,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,9,Shakhtyor Qaraghandi,Shakhter Karagandy,33,9,8,16,40,47,35,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,10,FK Taraz,Taraz,33,7,8,18,28,60,29,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,11,FK Atirau,Atyrau,33,6,8,19,25,58,26,https://www.rsssf.org/tablesk/kaz2019.html
+2019,Liga,,12,FK Aqtöbe,Aktobe,33,7,6,20,35,75,15,https://www.rsssf.org/tablesk/kaz2019.html
+2020,Liga,,1,Kairat,Kairat,20,14,3,3,48,19,45,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,2,Tobol,Tobol,20,12,2,6,26,16,38,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,3,Astana,Astana,20,11,3,6,32,21,36,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,4,Shakhter Karagandy,Shakhter Karagandy,20,9,5,6,29,22,32,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,5,Ordabasy,Ordabasy,20,9,4,7,27,26,31,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,6,Zhetysu,Zhetysu,20,9,1,10,27,28,28,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,7,Kaisar,Kaisar,20,6,6,8,20,23,24,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,8,Taraz,Taraz,20,5,8,7,19,23,23,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,9,Kyzylzhar,Kyzylzhar,20,6,5,9,15,24,23,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,10,Caspiy,Caspiy,20,5,2,13,15,34,17,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,11,Okzhetpes,Okzhetpes,20,2,5,13,16,38,11,https://en.wikipedia.org/wiki/2020_Kazakhstan_Premier_League
+2020,Liga,,1,Qayrat Almati,Kairat,20,14,3,3,48,19,45,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,2,Tobil Qostanay,Tobol,20,12,2,6,26,16,38,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,3,FK Astana Nur-Sultan,Astana,20,11,3,6,32,21,36,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,4,Shakhtyor Qaraghandi,Shakhter Karagandy,20,9,5,6,29,22,32,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,5,Ordabasi Shimkent,Ordabasy,20,9,4,7,27,26,31,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,6,Jetisu Taldiqorghan,Zhetysu,20,9,1,10,27,28,28,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,7,Qaysar Qizilorda,Kaisar,20,6,6,8,20,23,24,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,8,FK Taraz,Taraz,20,5,8,7,19,23,23,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,9,Qiziljar SK Petropavl,Kyzylzhar,20,6,5,9,15,24,23,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,10,Kaspiy Aqtau,Caspiy,20,5,2,13,15,34,17,https://www.rsssf.org/tablesk/kaz2020.html
+2020,Liga,,11,Oqjetpes Kökshetau,Okzhetpes,20,2,5,13,16,38,11,https://www.rsssf.org/tablesk/kaz2020.html
+2021,Liga,,1,Tobol,Tobol,26,18,7,1,54,18,61,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,2,Astana,Astana,26,17,6,3,53,25,57,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,3,Kairat,Kairat,26,14,9,3,52,21,51,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,4,Kyzylzhar,Kyzylzhar,26,11,6,9,32,24,39,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,5,Ordabasy,Ordabasy,26,10,8,8,36,35,38,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,6,Shakhter Karagandy,Shakhter Karagandy,26,9,6,11,25,34,33,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,7,Aktobe,Aktobe,26,9,6,11,35,40,33,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,8,Caspiy,Caspiy,26,8,8,10,35,35,32,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,9,Akzhayik,Akzhayik,26,9,5,12,25,31,32,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,10,Taraz,Taraz,26,7,8,11,27,34,29,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,11,Atyrau,Atyrau,26,7,7,12,25,40,28,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,12,Turan,Turan,26,5,11,10,22,40,26,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,13,Kaisar,Kaisar,26,4,7,15,24,44,19,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,14,Zhetysu,Zhetysu,26,5,4,17,23,47,16,https://en.wikipedia.org/wiki/2021_Kazakhstan_Premier_League
+2021,Liga,,1,Tobil Qostanay,Tobol,26,18,7,1,54,18,61,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,2,FK Astana Nur-Sultan,Astana,26,17,6,3,53,25,57,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,3,Qayrat Almati,Kairat,26,14,9,3,52,21,51,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,4,Qiziljar SK Petropavl,Kyzylzhar,26,11,6,9,32,24,39,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,5,Ordabasi Shimkent,Ordabasy,26,10,8,8,36,35,38,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,6,FK Aqtöbe,Aktobe,26,9,6,11,35,40,33,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,7,Shakhtyor Qaraghandi,Shakhter Karagandy,26,9,6,11,25,34,33,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,8,Kaspiy Aqtau,Caspiy,26,8,8,10,35,35,32,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,9,FK Aqjayiq Oral,Akzhayik,26,9,5,12,25,31,32,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,10,FK Taraz,Taraz,26,7,8,11,27,34,29,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,11,FK Atirau,Atyrau,26,7,7,12,25,40,28,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,12,FK Turan Turkistan,Turan,26,5,11,10,22,40,26,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,13,Qaysar Qizilorda,Kaisar,26,4,7,15,24,44,19,https://www.rsssf.org/tablesk/kaz2021.html
+2021,Liga,,14,Jetisu Taldiqorghan,Zhetysu,26,5,4,17,23,47,16,https://www.rsssf.org/tablesk/kaz2021.html
+2022,Liga,,1,Astana,Astana,26,16,5,5,65,24,53,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,2,Aktobe,Aktobe,26,16,4,6,43,28,52,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,3,Tobol,Tobol,26,14,5,7,46,33,47,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,4,Kairat,Kairat,26,12,6,8,34,36,42,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,5,Ordabasy,Ordabasy,26,11,5,10,36,39,38,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,6,Aksu,Aksu,26,11,3,12,32,37,36,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,7,Shakhter Karagandy,Shakhter Karagandy,26,9,5,12,34,35,32,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,8,Maktaaral,Maktaaral,26,8,7,11,28,38,31,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,9,Caspiy,Caspiy,26,9,4,13,26,42,31,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,10,Kyzylzhar,Kyzylzhar,26,7,9,10,33,32,30,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,11,Atyrau,Atyrau,26,7,8,11,30,39,29,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,12,Taraz,Taraz,26,6,10,10,27,29,28,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,13,Turan,Turan,26,6,10,10,25,35,28,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,14,Akzhayik,Akzhayik,26,6,7,13,19,31,25,https://en.wikipedia.org/wiki/2022_Kazakhstan_Premier_League
+2022,Liga,,1,FK Astana,Astana,26,16,5,5,65,24,53,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,2,FK Aqtöbe,Aktobe,26,16,4,6,43,28,52,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,3,Tobıl Qostanaý,Tobol,26,14,5,7,46,33,47,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,4,Qaýrat Almatı,Kairat,26,12,6,8,34,36,42,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,5,Ordabası Şımkent,Ordabasy,26,11,5,10,36,39,38,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,6,FK Aqsw,Aksu,26,11,3,12,32,37,36,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,7,Şaxtyor Qarağandı,Shakhter Karagandy,26,9,5,12,34,35,32,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,8,Maqtaaral Atakent,Maktaaral,26,8,7,11,28,38,31,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,9,Kaspïý Aqtaw,Caspiy,26,9,4,13,26,42,31,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,10,Qızıljar Petropavl,Kyzylzhar,26,7,9,10,33,32,30,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,11,FK Atıraw,Atyrau,26,7,8,11,30,39,29,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,12,FK Taraz,Taraz,26,6,10,10,27,29,28,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,13,Turan Türkistan,Turan,26,6,10,10,25,35,28,https://www.rsssf.org/tablesk/kaz2022.html
+2022,Liga,,14,Aqjaýıq Oral,Akzhayik,26,6,7,13,19,31,25,https://www.rsssf.org/tablesk/kaz2022.html
+2023,Liga,,1,Ordabasy,Ordabasy,26,18,4,4,48,21,58,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,2,Astana,Astana,26,16,5,5,36,24,53,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,3,Aktobe,Aktobe,26,13,11,2,44,23,50,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,4,Kairat,Kairat,26,12,8,6,44,32,44,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,5,Kyzylzhar,Kyzylzhar,26,11,6,9,25,23,39,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,6,Kaisar,Kaisar,26,10,6,10,31,30,36,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,7,Atyrau,Atyrau,26,8,10,8,24,27,34,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,8,Tobol,Tobol,26,9,7,10,29,33,34,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,9,Maktaaral,Maktaaral,26,8,5,13,29,32,29,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,10,Shakhter Karagandy,Shakhter Karagandy,26,7,8,11,31,36,29,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,11,Zhetysu,Zhetysu,26,8,5,13,27,38,29,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,12,Okzhetpes,Okzhetpes,26,7,6,13,26,37,27,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,13,Caspiy,Caspiy,26,4,8,14,28,44,20,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,14,Aksu,Aksu,26,5,3,18,23,45,18,https://en.wikipedia.org/wiki/2023_Kazakhstan_Premier_League
+2023,Liga,,1,Ordabası (Şımkent),Ordabasy,26,18,4,4,48,21,58,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,2,FK Astana,Astana,26,16,5,5,36,24,53,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,3,FK Aqtöbe,Aktobe,26,13,11,2,44,23,50,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,4,Qaýrat (Almatı),Kairat,26,12,8,6,44,32,44,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,5,Qızıljar (Petropavl),Kyzylzhar,26,11,6,9,25,23,39,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,6,Qaýsar (Qızılorda),Kaisar,26,10,6,10,31,30,36,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,7,FK Atıraw,Atyrau,26,8,10,8,24,27,34,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,8,Tobıl (Qostanaý),Tobol,26,9,7,10,29,33,34,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,9,Maqtaaral (Atakent),Maktaaral,26,8,5,13,29,32,29,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,10,Şaxtyor (Qarağandı),Shakhter Karagandy,26,7,8,11,31,36,29,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,11,Jetisw (Taldıqorğan),Zhetysu,26,8,5,13,27,38,29,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,12,Oqjetpes (Kökşetaw),Okzhetpes,26,7,6,13,26,37,27,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,13,Kaspïý (Aqtaw),Caspiy,26,4,8,14,28,44,20,https://www.rsssf.org/tablesk/kaz2023.html
+2023,Liga,,14,FK Aqsw,Aksu,26,5,3,18,23,45,18,https://www.rsssf.org/tablesk/kaz2023.html
+2024,Liga,,1,Kairat,Kairat,24,14,5,5,39,21,47,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,2,Astana,Astana,24,14,4,6,39,19,46,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,3,Aktobe,Aktobe,24,12,7,5,39,26,43,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,4,Ordabasy,Ordabasy,24,12,6,6,36,24,42,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,5,Tobol,Tobol,24,11,6,7,33,23,39,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,6,Elimai,Yelimay,24,10,7,7,35,32,37,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,7,Atyrau,Atyrau,24,9,8,7,28,20,35,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,8,Kaisar,Kaisar,24,9,7,8,28,29,34,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,9,Kyzylzhar,Kyzylzhar,24,8,5,11,29,26,29,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,10,Zhenis,Zhenis,24,6,6,12,18,32,24,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,11,Zhetysu,Zhetysu,24,5,8,11,17,33,23,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,12,Turan,Turan,24,5,5,14,16,39,20,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,13,Shakhter,Shakhter Karagandy,24,2,4,18,12,45,10,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,1,Qaírat (Almaty),Kairat,24,14,5,5,39,21,47,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,2,FK Astana,Astana,24,14,4,6,39,19,46,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,3,FK Aqtöbe,Aktobe,24,12,7,5,39,26,43,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,4,Ordabasy (Şymkent),Ordabasy,24,12,6,6,36,24,42,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,5,Tobyl (Qostanaí),Tobol,24,11,6,7,33,23,39,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,6,Ëlımaí (Semeí),Yelimay,24,10,7,7,35,32,37,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,7,FK Atyrau,Atyrau,24,9,8,7,28,20,35,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,8,Qaísar (Qyzylorda),Kaisar,24,9,7,8,28,29,34,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,9,Qyzyljar (Petropavl),Kyzylzhar,24,8,5,11,29,26,29,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,10,Jeñıs (Astana),Zhenis,24,6,6,12,18,32,24,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,11,Jetısu (Taldyqorğan),Zhetysu,24,5,8,11,17,33,23,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,12,Tūran (Türkıstan),Turan,24,5,5,14,16,39,20,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,13,Şahtör (Qarağandy),Shakhter Karagandy,24,2,4,18,12,45,10,https://www.rsssf.org/tablesk/kaz2024.html
+2025,Liga,,1,Kairat,Kairat,26,18,5,3,53,19,59,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,2,Astana,Astana,26,17,6,3,66,30,57,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,3,Tobol,Tobol,26,16,6,4,45,25,54,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,4,Elimai,Yelimay,26,14,6,6,47,31,48,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,5,Aktobe,Aktobe,26,13,4,9,39,29,43,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,6,Jenis,Zhenis,26,8,12,6,37,30,36,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,7,Ordabasy,Ordabasy,26,9,8,9,37,28,35,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,8,Okzhetpes,Okzhetpes,26,10,5,11,37,43,35,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,9,Kyzylzhar,Kyzylzhar,26,6,9,11,25,32,27,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,10,Ulytau,Ulytau,26,5,8,13,20,41,23,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,11,Kaisar,Kaisar,26,3,13,10,24,42,22,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,12,Zhetysu,Zhetysu,26,4,9,13,19,43,21,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,13,Atyrau,Atyrau,26,4,7,15,22,45,19,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,14,Turan,Turan,26,4,4,18,25,58,16,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,1,Qairat (Almaty),Kairat,26,18,5,3,53,19,59,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,2,FK Astana,Astana,26,17,6,3,66,30,57,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,3,Tobyl (Qostanai),Tobol,26,16,6,4,45,25,54,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,4,Elımai (Semei),Yelimay,26,14,6,6,47,31,48,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,5,FK Aqtöbe,Aktobe,26,13,4,9,39,29,43,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,6,Jeñıs (Astana),Zhenis,26,8,12,6,37,30,36,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,7,Ordabasy (Şymkent),Ordabasy,26,9,8,9,37,28,35,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,8,Oqjetpes (Kökşetau),Okzhetpes,26,10,5,11,37,43,35,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,9,Qyzyljar (Petropavl),Kyzylzhar,26,6,9,11,25,32,27,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,10,Ūlytau (Jezqazğan),Ulytau,26,5,8,13,20,41,23,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,11,Qaisar (Qyzylorda),Kaisar,26,3,13,10,24,42,22,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,12,Jetısu (Taldyqorğan),Zhetysu,26,4,9,13,19,43,21,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,13,FK Atyrau,Atyrau,26,4,7,15,22,45,19,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,14,Tūran (Türkıstan),Turan,26,4,4,18,25,58,16,https://www.rsssf.org/tablesk/kaz2025.html
+2026,Liga,,1,Ordabasy,Ordabasy,30,21,5,4,59,23,68,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,2,Kairat,Kairat,30,19,8,3,60,23,65,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,3,Astana,Astana,30,15,9,6,48,31,54,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,4,Okzhetpes,Okzhetpes,30,16,6,8,49,38,54,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,5,Aktobe,Aktobe,30,14,7,9,47,39,49,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,6,Elimai,Yelimay,30,12,9,9,43,44,45,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,7,Tobol,Tobol,30,12,5,13,42,42,41,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,8,Jenis,Zhenis,30,9,9,12,32,40,36,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,9,Ulytau,Ulytau,30,9,8,13,27,38,35,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,10,Kyzylzhar,Kyzylzhar,30,9,6,15,31,42,33,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,11,Kaspiy,Caspiy,30,9,6,15,32,44,33,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,12,Irtysh,Irtysh Pavlodar,30,8,8,14,31,44,32,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,13,Atyrau,Atyrau,30,6,12,12,27,35,30,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,14,Altai,Altai,30,6,10,14,31,42,28,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,15,Zhetysu,Zhetysu,30,6,9,15,31,49,27,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,16,Kaisar,Kaisar,30,4,13,13,25,41,25,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,1,Ordabası (Şımkent),Ordabasy,30,21,5,4,59,23,68,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,2,Qayrat (Almatı),Kairat,30,19,8,3,60,23,65,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,3,FK Astana,Astana,30,15,9,6,48,31,54,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,4,Oqjetpes (Kökşetaw),Okzhetpes,30,16,6,8,49,38,54,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,5,FK Aqtöbe,Aktobe,30,14,7,9,47,39,49,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,6,Elimay (Semey),Yelimay,30,12,9,9,43,44,45,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,7,Tobıl (Qostanay),Tobol,30,12,5,13,42,42,41,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,8,Jeñis (Astana),Zhenis,30,9,9,12,32,40,36,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,9,Ulıtaw (Jezqazğan),Ulytau,30,9,8,13,27,38,35,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,10,Qızıljar (Petropavl),Kyzylzhar,30,9,6,15,31,42,33,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,11,Kaspiy (Aqtaw),Caspiy,30,9,6,15,32,44,33,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,12,Ertis (Pavlodar),Irtysh Pavlodar,30,8,8,14,31,44,32,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,13,FK Atıraw,Atyrau,30,6,12,12,27,35,30,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,14,Altay (Öskemen),Altai,30,6,10,14,31,42,28,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,15,Jetisuw (Taldıqorğan),Zhetysu,30,6,9,15,31,49,27,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,16,Qaysar (Qızılorda),Kaisar,30,4,13,13,25,41,25,https://www.rsssf.org/tablesk/kaz2026.html

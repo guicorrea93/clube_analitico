@@ -3185,3 +3185,342 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    - os 7 "rebaixados" de 1994/95, pela regra, sem fonte de queda;
    - o Zenica de 1998/99, que a RSSSF dá como rebaixado e que volta como Đerzelez.
 8. **Próxima tarefa:** a que o Guilherme indicar, com o escopo para ele antes.
+
+## Recado de fim de coleta — kvx-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `kvx-1`, Campeonato Kosovar, de 1991/92 a 2025/26 (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026).
+   - São os 33 títulos "as independent entity in football" da RSSSF:
+     - a liga paralela da FFK de 1991/92 a 1996/97, não reconhecida na época;
+     - a Superliga desde 1999/00.
+   - Ficam de fora:
+     - 1997/98, abandonada; a Besa da tabela "Most titles" da Wikipédia fica só como nota;
+     - 1998/99, não disputada;
+     - a liga provincial iugoslava (1945 a 1990/91);
+     - as barragens com a Liga e Parë;
+     - 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:**
+   - 33 edições: 5 só com o campeão, 3 só com a tabela e 25 com os jogos;
+   - 4.904 jogos (4.453 com data, todos com rodada), 12.519 gols, 1.159 gols com autor e 39 clubes;
+   - 44 tabelas conferidas e 4 divergentes; das 25 temporadas com conferência, 22 fecham inteiras;
+   - os 33 campeões batem com a lista da RSSSF;
+   - teste de carga "-> OK"; as varreduras só acusam os 7 "na classificação sem jogar" esperados (as edições sem jogos).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `kvx-1` (pacote em `data/coleta/kvx-1/pacote/`; país KVX);
+   - 1991/92 a 1995/96 vêm sem classificação: o carregador põe o campeão em 1º;
+   - 1996/97, 1999/00 e 2000/01 vêm só com a tabela publicada;
+   - grupos finais ("Grupo do título" e "Grupo de rebaixamento") em 2004/05 e 2005/06, com os pontos da fase regular;
+   - escudos: os do ogol (`data/cache/ogol-kvx-1/`, desde 2016/17).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 2016/17 (as edições de antes vêm vazias); a matriz da Wikipédia de 2007/08 a 2015/16; as rodadas da RSSSF de 2001/02 a 2006/07 (não há artigo na Wikipédia antes de 2007/08);
+   - (b) **RSSSF como 3ª fonte:** com duas passadas em `casar_rsssf`; desde 2016/17, os W.O. (2016/17, 2017/18, 2021/22 e 2024/25) e o jogo que o ogol não tem (Gjilani 0-2 Llapi, 2023/24);
+   - (c) **ogol corrigido em 2017/18:** o 4-0 do Gjilani contra o Vllaznia e o Vllaznia 1-4 Besa que o ogol põe no Vëllaznimi. As datas da 21ª rodada de 2021/22 vêm da RSSSF;
+   - (d) **2003/04:** o Gjilani foi desclassificado e os 13 jogos dele ficam anulados (n/p);
+   - (e) **não caíram** (D-18): Getoari e Gjilani em 2003/04, Ferizaj em 2006/07 (excluído) e Hysi em 2013/14 (desistiu);
+   - (f) **2013/14:** o Prishtina fica com 51 pontos (-6, pela nota da Wikipédia, e em 3º); a RSSSF dá 57, sem a punição;
+   - (g) **2007/08:** a ordem de Trepça '89/Drenica e de Fushë Kosova/Besiana segue a RSSSF, pelo confronto direto e pelo saldo;
+   - (h) **identidade:**
+     - Kosova Vushtrri, Llamkos e Vushtrria juntos;
+     - Minatori '89 com o Trepça '89;
+     - Gjilani '95 com o Gjilani;
+     - "Kitka" no Kika;
+     - Skenderaj e Getoari sem artigo;
+     - "Flamurtari (Prishtinë)" na exibição.
+6. **O que não deu para fazer:**
+   - a tabela e os jogos de 1991/92 a 1995/96;
+   - os jogos de 1996/97 a 2000/01;
+   - a data das rodadas de mais de um dia até 2015/16;
+   - os autores fora de 2003/04 a 2006/07 e os cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2010/11: 3 jogos em que a RSSSF e a Wikipédia discordam;
+   - 2025/26: Prishtina e Re x Drenica, com os números publicados;
+   - 2013/14: os -6 do Prishtina;
+   - 1996/97: a tabela que não fecha;
+   - Kitka/Kika e Skenderaj.
+8. **Próxima tarefa:** a que o Guilherme indicar no plano da Europa.
+
+## Recado de fim de coleta — fin-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `fin-1`, Campeonato Finlandês, de 1908 a 2026 (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026).
+   - São os 117 títulos da lista da RSSSF (finchamp.html); 1914 e 1943 não foram disputados.
+   - 1908 a 1929, 1940 e 1942: copa em mata-mata, com todas as rodadas, inclusive as regionais, pela Wikipédia em finlandês.
+   - Liga (Mestaruussarja) desde 1930. "1941" é a liga de 1940/41 e "1944" a de 1943/44.
+   - 1945 a 1947: a liga interna da SPL como 1ª fase e a fase final contra o TUL, que deu o título.
+   - 1948: só a temporada de outono. Futisliiga em 1990 e 1991, Veikkausliiga desde 1992.
+   - Ficam de fora: os grupos de acesso e rebaixamento com a 2ª divisão (1979 a 1983, 1993, 2002), as barragens, o play-off europeu, as ligas do TUL, a liga interna da SPL de 1947/48 e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:**
+   - 117 edições, 13.060 jogos (5.732 com data, 4.663 com rodada), 40.422 gols (2.830 com autor), 159 clubes.
+   - Tabelas: 215 conferidas e 26 divergentes. Das 94 temporadas com tabela, 82 fecham inteiras.
+   - Era de copa: 67 semifinais e finais iguais às da RSSSF e 5 diferentes.
+   - Os 117 campeões batem com a lista da RSSSF (HJK 33, Haka 9, HPS 9, KuPS 8, TPS 8, HIFK 7, Kuusysi 5).
+   - Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `fin-1` (pacote em `data/coleta/fin-1/pacote/`); país FIN para todos, também os clubes de Viipuri e Sortavala;
+   - fases da copa: "Rodada preliminar", "Oitavas de final", "Quartas de final", "Semifinal", "Final" (1945: "Qualificação", "Qualificação · 2ª rodada", "1ª rodada", "2ª rodada");
+   - fases de 1945 a 1947: "Liga interna da SPL" (grupos "A" e "B" em 1945), "Final da SPL", "Desempate da SPL", "Fase final", "Desempate da final";
+   - fases da liga: "Play-off · ..." em 1984, 1985 e 1990, "Grupo do título" e "Grupo de rebaixamento", e "Desempate";
+   - a varredura dá 4 avisos ("pódio x final" e "classificação x final" em 1945 e em 1947), que estão certos:
+     - em 1945, a final interna da SPL (04/11) é o único jogo com data depois da copa, que não tem datas;
+     - em 1947, o desempate interno da SPL foi jogado em outubro, depois da fase final de julho;
+   - escudos: os do ogol (`data/cache/ogol-fin-1/`, 1991, 1992, 2000, 2001 e desde 2003).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **era de copa:** a Wikipédia em finlandês (tabelas, chaves e fichas, com as datas), conferida com a RSSSF. Quando as duas diferem, fica a finlandesa, que cita os jornais da época. Os casos: 1909 (a semifinal anulada fica n/p), 1911, 1913, 1918 e 1929;
+   - (b) **1945 a 1947:** o campeão é o da fase final, e o campeão interno da SPL fica na observação. A classificação segue a fase decisiva (D-02, D-74 A);
+   - (c) **base da liga:** o ogol onde ele tem os jogos. Nos outros anos, a matriz da Wikipédia (trava do isr-1), com as rodadas da RSSSF em 1998, 1999 e 2002;
+   - (d) **desempates entre clubes da 1ª divisão** (finhist.html: título, rebaixamento, posição): fase "Desempate", fora dos números;
+   - (e) **2019:** as tabelas da RSSSF, porque a Wikipédia só tem a final. **2020:** fase final cancelada; a tabela das 22 rodadas valeu, e a liga não foi interrompida;
+   - (f) **ogol corrigido:** AC Oulu 0-3 Inter em 2022 (W.O. pela RSSSF). O "" do ogol em 2023 e 2024 é o play-off europeu e fica fora;
+   - (g) **não caíram** (D-18): OTP 1991, PK-35 1998, Atlantis 2001, Jokerit 2003, Allianssi 2005, Tampere United e AC Oulu 2010;
+   - (h) **identidade:**
+     - juntos o clube e o futebol de HIFK, Ilves e TPS;
+     - IKissat separado do Ilves, e o Kuusysi do FC Lahti antes de 1996;
+     - o "Suomen Lyseoiden Urheilijat" vira dois clubes (SLU Turku e Joensuun SLU);
+     - "IF Drott (Pietarsaari)" e "Arsenal (Helsinki)" levam a cidade, porque os nomes já existem noutro país.
+6. **O que não deu para fazer:**
+   - datas de 1930 a 1990 e de 1993 a 1997;
+   - autores fora de 1999-2001, 2004-2006 e das fichas finlandesas;
+   - cartões e artilheiros;
+   - 9 temporadas de matriz e a SPL de 1946/47 ficam com os números publicados (as duas tabelas concordam, a matriz não).
+7. **Onde a revisão deve olhar primeiro:**
+   - as 5 diferenças da era de copa com a RSSSF;
+   - os grupos de 2019 (tabelas da RSSSF);
+   - os anos de 2022 a 2024 do ogol;
+   - as exceções de identidade (Ilves, HIFK, TPS, IKissat, Kuusysi, o código 1906 do ogol);
+   - 1945 (88 clubes, a copa sem datas, "Visa" e "T. Yritys" sem link).
+8. **Próxima tarefa:** a próxima liga do plano da Europa, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — kaz-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `kaz-1`, Campeonato Cazaque, de 1992 a 2026: a liga do Cazaquistão independente, os 35 títulos da RSSSF ("as independent championship", kazchamp.html), um por ano civil (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026). Teve vários nomes: Liga Superior até 2001, Super Liga de 2002 a 2007 e Premier Liga desde 2008. Ficam de fora o campeonato da RSS Cazaque (1936 a 1991), as barragens com a 1ª Liga e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:** 35 edições, 7.958 jogos (4.955 com data, 5.342 com rodada), 20.140 gols (5.347 com autor), 41 clubes. Das tabelas, 80 foram conferidas e 29 divergem; 22 das 35 temporadas fecham inteiras. Os 35 campeões batem com a lista da RSSSF: Astana 7, Aktobe 5, Irtysh 5, Kairat 5, Zhenis 3, Yelimay 3, Ordabasy 2, Shakhter 2, Tobol 2 e Taraz 1. Teste de carga "-> OK". As varreduras não acham jogo repetido nem clube com 2 jogos no mesmo dia. Sobram 2 avisos "na classificação sem jogar", que são intencionais: o Batyr em 2000 e o Ertis em 2020, os dois com os resultados anulados.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `kaz-1` (o pacote está em `data/coleta/kaz-1/pacote/`); país KAZ;
+   - fases "Primeira fase" (grupos A e B) e grupos finais em 1992 e 1993;
+   - "Fase regular" com o "Grupo do título" e o "Grupo de rebaixamento" em 2002, 2010, 2011 e de 2013 a 2016; em 2011 e de 2013 a 2016 vale a metade dos pontos, e a diferença fica em `ajuste_pontos`;
+   - a fase "Desempate" tem os jogos de ouro de 1997, 2000 e 2008 (o de 2008 com pênaltis);
+   - a coluna `observacao` do clubes.csv tem o Zhiger (Shymkent) e o Dostyk (Almaty);
+   - escudos: os do ogol (calendários em `data/cache/ogol-kaz-1/`, desde 2007).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **Base:** o ogol desde 2007, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF. Antes, a matriz da Wikipédia com as rodadas da RSSSF (1997 a 2006) e as matrizes da RSSSF (1992 a 1994, `casar_cruzada`, novo) como 3ª fonte. 2016 fica na matriz, com as datas do ogol, porque o calendário dele mistura as fases.
+   - (b) **2 fontes contra 1:** quando a matriz e a RSSSF concordam contra o ogol, fica o placar ou o mando delas, desde que não piore a conferência. Foi o caso de 6 jogos de 2009, em que o ogol trocou placares e mandos de dois jogos do mesmo par.
+   - (c) **W.O. pelas notas da RSSSF** (`awd_rsssf`, também lidas na linha de baixo): o Vostok de 2008 (expulso depois da 25ª rodada) e jogos de 2004, 2014, 2015, 2023 e 2026. Ficaram fora a revogação dos dois W.O. do MegaSport em 2008 e o Shakhter 2-1 Vostok, anulado por manipulação.
+   - (d) **2020:** os "ANU" do ogol ficam fora (a tabela cancelada pela covid e os 2 jogos do Ertis). O Ertis entra no fim da classificação, sem números. O Kairat é o campeão e o Okzhetpes caiu, pela RSSSF.
+   - (e) **2024:** os 26 "ANU" do FK Aksu ficam fora; ele estava no calendário mas foi excluído.
+   - (f) **Pontos e posições da RSSSF:**
+     - 2002: a Wikipédia troca as linhas do Aktobe e do Shakhter no grupo do título;
+     - 2012: o Akzhayik com -3;
+     - 2013: a punição de 3 pontos é do Irtysh, não do Ordabasy.
+   - (g) **Não caíram** (D-18): Okzhetpes 1992, Dostyk (Almaty) 1993, Gornyak 1995, Aktobe e Ulytau 1997 (desistiram), Kairat 1997 (o CSKA Kairat ficou com o lugar), Nasha Kampaniya 1998, Ekibastuzets 1999, CSKA Almaty e Zhiger 2000 (fusões), Kaisar e Akzhayik 2004 (expulsos), Ekibastuzets 2007, MegaSport e Alma-Ata 2008 (fusão), Kairat e Zhenis 2008 (excluídos), Kaisar 2012 e Maktaaral 2023 (sem licença).
+   - (h) **Identidade:**
+     - os dois FK Astana ficam separados: o de 1964 é o Zhenis, o de 2009 é o Astana;
+     - o CSKA Kairat liga ao FC CSKA Almaty;
+     - o Zhiger fica à parte do Ordabasy, pela exceção aprovada;
+     - a chave do Spartak Semey e do Elimai é Yelimay;
+     - o Bolat fica com o Shakhter-Bulat, e o Energetik-2 com o Ekibastuz.
+   - (i) **Autores dos gols:** pelas rodadas da RSSSF de 2000 a 2007 e de 2022 a 2026, quando a conta fecha com o placar, e pelas fichas da Wikipédia nos jogos de ouro.
+6. **O que não deu para fazer:**
+   - datas de 1992 a 1999 e parte das de 2000 a 2006: nenhuma fonte tem;
+   - autores de 1997 a 1999 (outro formato na RSSSF) e de 2008 a 2021 (a RSSSF não tem); cartões;
+   - os clubes de 1996, 1999, 2006 e da 2ª fase de 2002 em que a matriz não fecha: ficam os números publicados.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2011: Aktobe x Astana de 10/09 (1-0 no ogol e na matriz, empate nas duas tabelas);
+   - 2006 e 1999: as matrizes que não fecham;
+   - 2022: a queda do Taraz (a Wikipédia marca "R" sem nota; a RSSSF só marca o Turan e o Akzhayik);
+   - 1992 e 1993: o Kokshetau e o Azhar, em que a RSSSF e os links da Wikipédia discordam;
+   - 2012 e 2013: as punições em que fiquei com a RSSSF.
+8. **Próxima tarefa:** a próxima liga da lista do agente principal (coleta em paralelo de 23/12/2026).
+
+## Recado de fim de coleta — mda-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `mda-1`, Campeonato Moldavo, de 1992 a 2025/26. São os 35 títulos da Moldávia independente na lista da RSSSF (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026). A liga se chamou Divizia Națională de 1992 a 2021/22, Super Liga de 2022/23 a 2024/25 e Liga em 2025/26. Ficam de fora o campeonato da RSS da Moldávia (1940, 1945 a 1991/92), as barragens e os grupos de acesso com a Liga 1, e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:**
+   - 35 edições e 5.365 jogos (3.914 com data, 4.464 com rodada).
+   - 14.174 gols, 4.260 com o autor.
+   - 52 clubes.
+   - Tabelas: 82 conferidas, 77 fecham e 5 divergem. Fecham inteiras 31 das 35 temporadas. Nas outras, a divergência está explicada: digitação da RSSSF em 1992/93, 2001/02 e 2002/03, e a matriz de 1994/95.
+   - Os 35 campeões batem com a lista da RSSSF: Sheriff 21, Zimbru 8, Milsami 2, Petrocub 2, FC Tiraspol (o Constructorul) 1 e Dacia 1.
+   - Teste de carga "-> OK". As varreduras não dão aviso.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `mda-1`; o pacote está em `data/coleta/mda-1/pacote/`.
+   - País MDA para todos os clubes, também os da Transnístria (Sheriff, Tiligul-Tiras, FC Tiraspol, Dinamo-Auto, Iskra-Stal, FC Tighina, Happy End, Energhetic), com a observação no clubes.csv.
+   - Fases: 1998/99 tem "Fase regular", "Grupo do título" e "Grupo de rebaixamento". Desde 2022/23, a Faza 1 é a "Fase regular" e a Faza 2 é o "Grupo do título". A classificação traz os pontos da Faza 2 e a diferença vai para `ajuste_pontos`. Em 2025/26, isso inclui o bônus da Faza 1.
+   - Jogos de ouro, na fase "Desempate": 2015/16 e 2016/17 (este com os pênaltis).
+   - Escudos: os do ogol, desde 2007/08 (em `data/cache/ogol-mda-1/`).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **Base:** o ogol desde 2007/08, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF, que votam. Antes, a matriz, com a rodada, a data e o 3º placar da RSSSF (`casar_rsssf`). Desde 2022/23, a matriz das duas fases com a data do ogol.
+   - (b) **ogol incompleto:** em 2008/09, 2010/11 e 2014/15 o calendário para em março. O resto vem da matriz, com a data e a rodada da RSSSF.
+   - (c) **Autores dos gols (novo, `autores_rs`):** vêm das rodadas da RSSSF nos vários formatos (parênteses, colchetes, ";" e "-", com e sem minuto). Só entram quando a conta fecha com o placar.
+   - (d) **Anulados fora, como na tabela oficial (`FORA_ANULADOS`):** o Rapid Ghidighici em 2007/08 e o Costuleni e o Veris em 2014/15, como aprovado. Também o FC Hîncești em 2002/03, pela mesma regra.
+   - (e) **Jogos de ouro:** 2016/17, como aprovado. Também 2015/16 (Dacia 0-1 Sheriff, 29/05/2016), pela mesma regra.
+   - (f) **Não caíram (D-18):**
+     - Spumante (1996/97);
+     - Unisport (1998/99, fusão);
+     - Haiduc-Sporting (2000/01);
+     - Tiligul-Tiras (2008/09);
+     - Iskra-Stal (2012/13);
+     - Rapid (2013/14, excluído);
+     - FC Tiraspol (2014/15, dissolvido);
+     - Academia e Saksan (2016/17);
+     - Dacia (2017);
+     - Dacia Buiucani e Speranța (2020/21);
+     - Florești (2021/22, excluído);
+     - Sfîntul Gheorghe e Dinamo-Auto (2022/23; o Dinamo-Auto ficou sem a licença).
+   - (g) **Correções com fonte:**
+     - no ogol: 2 placares (Iskra-Stal 1-0 Nistru em 2011/12; Zimbru 3-1 FC Tiraspol em 2014/15) e 2 datas e 2 rodadas trocadas (2016/17 e 2020/21);
+     - na matriz: FC Tiraspol 4-0 Dinamo-Auto (2014/15);
+     - uma data impossível da RSSSF (1998/99) fica sem data.
+   - (h) **Identidade (links e redirecionamentos de 23/12/2026):**
+     - o Constructorul fica no FC Tiraspol;
+     - o Olimpia e o Zaria ficam no FC Bălți;
+     - o Victoria Cahul de 1996 a 1998 e o CSCA-Steaua de 2007/08 ficam no Rapid Ghidighici;
+     - o Steaua de 2004/05 fica no "Rapid Ghidighici (2005–2008)";
+     - o Haiduc-Sporting fica no Politehnica UTM;
+     - o FC Hîncești fica no Petrocub.
+   - (i) **Artilheiros:** pela RSSSF (moldtops.html).
+6. **O que não deu para fazer:**
+   - datas de 1992 a 1995/96 e de parte de 1996/97 e 1997/98;
+   - 91 datas de 2010/11;
+   - autores de 1992 a 1996/97 e de 2009/10 a 2021/22 (a RSSSF não os tem);
+   - cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - os links que juntam clubes (Victoria Cahul, Haiduc-Sporting e os dois Rapid Ghidighici);
+   - os jogos que vêm da matriz e da RSSSF nos anos sem o ogol completo;
+   - a pontuação da Faza 2 desde 2022/23.
+8. **Próxima tarefa:** a que o Guilherme indicar para a fila europeia.
+
+## Recado de fim de coleta — fro-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `fro-1`, Campeonato Faroês, de 1942 a 2026: os 84 títulos da lista da RSSSF (farchamp.html), um por ano. O escopo A e a identidade 1 foram aprovados pelo Guilherme em 23/12/2026. 1944 não foi disputado, por falta de bolas na ocupação britânica. A liga se chamou Meistaradeildin até 1975, 1. deild de 1976 a 2004 e teve os nomes de patrocínio de 2005 a 2025 (Formuladeildin, Vodafonedeildin, Effodeildin e Betrideildin); em 2026 voltou a ser Meistaradeildin. De 1942 a 1946 entra o torneio inteiro: as fases regionais (Eystan, Sunnan, Vestan e Miðjan), a inter-regional e a nacional. Ficam de fora as barragens entre o 9º da 1ª e o 2º da 2ª divisão (1995 a 2005) e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:** 84 edições e 5.703 jogos (5.093 com data e 5.276 com rodada), com 19.248 gols (10.002 com autor), 32 clubes e 49 artilheiros. As tabelas: 142 conferidas e 18 divergentes. Das 80 temporadas de liga, 65 fecham inteiras. Em 12 das outras, uma das duas tabelas tem erro de digitação e a outra fecha com os jogos. Em 1980 e 1985, cada tabela erra clubes diferentes. Em 1994 nenhuma fecha (sem 3ª fonte; ficam os números publicados). Os 84 campeões batem com a lista da RSSSF: HB 24, KÍ 22, B36 11, TB 7, GÍ 6, B68 3, Víkingur 3, EB/Streymur 2, NSÍ 2, B71 1, ÍF 1, SÍ 1 e VB 1. Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `fro-1` (pacote em `data/coleta/fro-1/pacote/`), país FRO;
+   - de 1942 a 1946, as fases "Fase regional" (grupo = região, como "Sunnan · semifinal" e "Vestan · desempate"), "Fase inter-regional" (só em 1942), "Semifinal", "Final" e "Desempate da final" (o jogo extra de 1943). Os grupos de 1943, 1945 e 1946 têm só a tabela (fase sem jogos). A classificação traz o campeão e o vice pela final e os outros pela fase a que chegaram;
+   - 1948 e 1949: os reservas "HB (reservas)" e "B36 (reservas)", clubes à parte;
+   - a varredura acusa "clube com 2 jogos no mesmo dia" em 1960, 1966, 1970, 1971 e 1978. São as datas da RSSSF: não há outra fonte e está explicado no relatório. Acusa também "rodada antes da anterior" em 14 jogos antecipados;
+   - escudos: os do ogol (calendários em `data/cache/ogol-fro-1/`, desde 2005).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** de 1942 a 1946, a farhist da RSSSF. De 1947 a 2004, a matriz da Wikipédia, com a rodada, a data e o 3º placar da RSSSF; o placar da RSSSF só fica quando fecha melhor com as tabelas (31 jogos). Desde 2005, o ogol, conferido com a matriz (trava do isr-1) e com a RSSSF (voto, datas e autores);
+   - (b) **pontos:** 2-1-0 até 1994 e 3-1-0 desde 1995. Em 1952, o KÍ foi campeão pela média de gols;
+   - (c) **W.O.:** o "w/o" e o "o/w" da farhist não dizem sempre quem ganhou. O vencedor é o da Wikipédia, que cita as fichas do FaroeSoccer.com (`WO_TORNEIO`). Desde 1947, a célula vazia da matriz recebe o vencedor do "awarded 0-0 win to ..." da RSSSF. Nos dois casos, o placar é 3-0 sem os gols nas tabelas. Em 2017 (TB/FC Suðuroy/Royn 3-0 ÍF, de campo 2-1) e em 2022 (B36 0-3 B68, de campo 3-1), as tabelas contam o placar dado pelo tribunal;
+   - (d) **fora do pacote, como nas tabelas oficiais:** os 4 jogos anulados do VB em 1953, os 2 do KÍ em 1964 e o TB x VB de 1973 (abandonado aos 80 minutos e anulado);
+   - (e) **não caíram** (D-18): até 1975 não havia acesso nem rebaixamento. Nas fusões, VB 2004 (o VB/Sumba), GÍ 2007 (o Víkingur) e TB 2016 (o TB/FC Suðuroy/Royn); e o TB/FC Suðuroy/Royn 2018, porque a fusão acabou;
+   - (f) **ordem oficial pela RSSSF**, que fecha com os jogos: em 1983, TB 5º, LÍF 6º e B36 7º; em 2004, EB/Streymur 5º, NSÍ 6º e VB 7º (saldo, o critério das outras temporadas);
+   - (g) **correções de texto da RSSSF:** "B36 2- EB/Streymur" (2026), "TB 3-1" sem visitante (1967) e "[May 289" (2000);
+   - (h) **identidade** (um clube por artigo da Wikipédia): GÍ e LÍF separados do Víkingur; VB separado do Suðuroy (o VB/Sumba de 2005 a 2009); SÍF e MB separados do 07 Vestur (o FS Vágar de 1995 a 2003, com o nome da época); EB separado do EB/Streymur; TB separado do TB/FC Suðuroy/Royn. O Sumba de 1991 a 2000 é o SÍ Sumba. Em 2005 e 2006, a tabela da Wikipédia liga o "VB Vágur": é o VB/Sumba (`LINK_TEMPORADA`). Chaves: a sigla com a cidade nos artigos de nome por extenso ("HB Tórshavn", "KÍ Klaksvík"), e o título sem o FC ou o ÍF nos outros ("Suðuroy", "Skála", "Hoyvík");
+   - (i) **artilheiros:** pela RSSSF (fartops.html, de 1980 a 2025, sem 1985).
+6. **O que não deu para fazer:**
+   - as datas de 1991 a 1996 e de parte de 1997 e 1998;
+   - os jogos dos grupos de 1943, 1945 e 1946;
+   - os autores dos gols de 1942 a 1961, de 1991 a 2003 e de 2011 a 2018;
+   - os cartões: a ESPN e o football-data não têm a liga, e o faroesoccer.com bloqueia o acesso.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1994, sem 3ª fonte;
+   - os W.O. do torneio de 1943 (o "o/w" do Sumba x VB);
+   - as ordens de 1983 e 2004 pela RSSSF;
+   - as datas da RSSSF com um clube em dois jogos no mesmo dia (1960, 1966, 1970, 1971 e 1978);
+   - o nome de 2026 (a Wikipédia diz Meistaradeildin; a far2026.html, Betrideildin).
+8. **Próxima tarefa:** a próxima liga do plano da Europa, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — alb-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `alb-1`, Campeonato Albanês, de 1930 a 2025/26: os 87 títulos oficiais da RSSSF (albachamp.html, "87; does not include tournaments 1939-1942"; escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026). É o Kampionati Kombëtar até 2002/03 e a Kategoria Superiore desde 2003/04. Ficam de fora os torneios da ocupação italiana (1939, 1940 e 1942), a 1948/49 anulada, as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:**
+   - 87 edições e 13.820 jogos (5.828 com data, 6.263 com rodada), com 33.206 gols (3.909 com autor) e 47 clubes;
+   - tabelas: 142 conferidas e 65 divergentes; 56 das 87 temporadas fecham inteiras;
+   - as divergentes são quase todas de 1930 a 1991/92, em que a matriz da Wikipédia é a única fonte jogo a jogo; ali a classificação fica com os números publicados (53 linhas em 21 temporadas);
+   - os 87 campeões batem com a lista da RSSSF (Tirana 26, Dinamo City 18, Partizani Tirana 17, Vllaznia 9, Skënderbeu 8, Egnatia 3, Elbasani 2, Teuta 2, Flamurtari 1, Kukësi 1);
+   - teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `alb-1` (pacote em `data/coleta/alb-1/pacote/`); país ALB, 47 clubes novos;
+   - fases com grupos:
+     - "Primeira fase" com grupos A, B e C, mais a "Final" (1931, 1945, 1946 e 1948);
+     - "Grupo do título", "Grupo de rebaixamento" e "Grupo intermediário" (1950 dentro da "Liga", 1952, 1976/77, 1987/88, 1988/89 e 1996/97);
+     - o Final Four de 2023/24 e 2024/25 ("Semifinal", "Disputa do 3º lugar", "Final");
+     - o grupo dos 4 de 2025/26, com a metade dos pontos em `ajuste_pontos`;
+   - a fase "Desempate" traz os desempates pelo título, pela queda e pela Intertoto;
+   - a varredura acusa "pódio x final" e "classificação x final" em 1937, 1977/78, 2002/03 e 2005/06. Nessas quatro temporadas a última fase é o desempate pela queda entre dois clubes da 1ª divisão, e não a decisão do título;
+   - escudos: os do ogol (calendários em `data/cache/ogol-alb-1/`, desde 1997/98).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 1997/98 (as edições de antes vêm vazias), conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. Antes de 1997/98, a matriz da Wikipédia, com a rodada e a data das rodadas da RSSSF de 1994/95 a 1996/97;
+   - (b) **mando de 1930 a 1949:** em 55 pares (110 jogos), a matriz da Wikipédia, que cita a RSSSF, põe os dois jogos do par trocados de casa. Os resultados são os mesmos e as tabelas não mudam. Nesses pares fica o mando da matriz da RSSSF;
+   - (c) **pontos:** 2 por vitória até 1995/96 e 3 desde 1996/97. Em 1989/90, um ponto a mais pela vitória por 3 gols ou mais e um a menos pela derrota assim; em 1995/96, um a mais pela vitória fora. Os dois bônus estão em `ajuste_pontos`;
+   - (d) **decisões depois da tabela:**
+     - entram as finais e os desempates pelo título aprovados;
+     - entra o desempate da queda de 1937;
+     - pela mesma regra (dois clubes da 1ª divisão), entram também os desempates pelo título de 1957, 1961 e 1965/66, os pela queda de 1977/78, 2002/03 e 2005/06 e o da Intertoto de 1999/00;
+   - (e) **não caíram** (D-18):
+     - sem 2ª divisão em campo: SK Vlora e Muzaka em 1931, Elbasani em 1932;
+     - a guerra: Bardhyli e Dragoi em 1937;
+     - dissolvidos ou desistentes: Liria e Ylli em 1945; Besa, Apolonia, Erzeni e Spartaku Kuçova em 1946; Lezha em 1950; Dinamo Durrës, Dinamo Shkodra, Luftëtari Tiranë e Tekstilisti em 1955;
+     - excluídos ou substituídos: a Vlora em 1948 (excluída da liga de 1949); Dinamo Vlora em 1952 (substituída); Bylis em 2013/14 e Kamza em 2018/19 (excluídos);
+   - (f) **ogol corrigido**, com a fonte:
+     - 2 placares de 2009/10;
+     - 3 mandos: 2008/09 e 2016/17;
+     - 1 jogo repetido de 1999/00, que vira o Bylis 2-1 Dinamo City da RSSSF;
+   - (g) **derrota para os dois:** 1965/66 (Labinoti x Traktori) e 1966/67 (17 Nëntori x Partizani), pela RSSSF e pela nota da matriz;
+   - (h) **identidade** (um clube por artigo da Wikipédia):
+     - os nomes do regime comunista ficam com o clube de hoje, com o nome da época;
+     - a Dinamo Durrës fica separada do Teuta (exceção aprovada);
+     - o AF Elbasani fica separado do KF Elbasani;
+     - os links vermelhos ficam como clubes à parte;
+   - (i) **artilheiros:** os das 13 páginas da RSSSF que os trazem.
+6. **O que não deu para fazer:**
+   - datas e rodadas de 1930 a 1993/94 (nenhuma fonte as tem); só a rodada em 1995/96;
+   - uma 2ª fonte jogo a jogo de 1950 a 1993/94;
+   - autores dos gols fora de 1999/00 a 2008/09;
+   - cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - as 30 temporadas de 1930 a 1991/92 em que a matriz não fecha com as tabelas (1966/67 tem Tirana e Partizani excluídos no meio da temporada);
+   - o mando de 1930 a 1949 pela RSSSF;
+   - 1950 (a tabela final é acumulada e a RSSSF não é conferida);
+   - o 1952 do zero;
+   - a lista dos desempates que entraram além dos aprovados;
+   - o Final Four, que fica com o mando do ogol em campo neutro.
+8. **Próxima tarefa:** a próxima liga da lista da Europa, com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — mkd-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `mkd-1`, Campeonato Macedônio, de 1992/93 a 2025/26: a Prva Liga da Macedônia (do Norte, desde 2019) independente (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026). São os 33 títulos da lista da RSSSF (fyromchamp.html) mais 2019/20, interrompida pela covid-19 e sem campeão, como na RSSSF. Ficam de fora o campeonato macedônio de antes da independência (a liga da república iugoslava; a liga nacional da época é a `yug-1`), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 7 ligas (kvx-1, fin-1, kaz-1, mda-1, fro-1, alb-1, mkd-1)"), junto com as outras seis ligas da coleta em paralelo (2º lote).
+3. **Números:** 34 edições e 6.492 jogos (5.202 com data, 5.310 com rodada, 3.072 com hora). 17.308 gols, 6.029 deles com autor (RSSSF, de 2000/01 a 2014/15). 47 clubes. Tabelas: 71 conferidas e 9 divergentes; 28 das 34 temporadas fecham inteiras. Nas outras: em 1993/94, 1995/96 e 1997/98 a matriz não fecha, sem 3ª fonte, e ficam os números publicados; em 1996/97 e 2025/26 uma das duas tabelas erra; em 2009/10 é a regra dos excluídos, com 0 ponto. Os 33 campeões batem com a lista da RSSSF: Vardar 11, Shkëndija 5, Rabotnički 4, Sileks 3, Sloga Jugomagnat 3, Pobeda (1941) 2, Struga 2, Makedonija G.P., Renova e Shkupi 1 cada. Teste de carga "-> OK".
+4. **Pedidos ao banco e ao painel:**
+   - carregar `mkd-1` (pacote em `data/coleta/mkd-1/pacote/`), país MKD;
+   - grupos finais ("Fase regular", "Grupo do título" e "Grupo de rebaixamento") em 2001/02, 2014/15 e 2015/16, com os pontos acumulados; em 2001/02, só os dos jogos entre os do mesmo grupo;
+   - 1993/94: a barragem contra a queda entre o 14º e o 15º, fase "Desempate" (Borec 1-1 Karaorman, 3-2 nos pênaltis), fora dos números da liga;
+   - 2019/20: sem campeão e sem vice;
+   - 2009/10: o Pobeda (1941) aparece no fim da classificação, sem números (todos os resultados anulados);
+   - Vardar, Pelister, Rabotnički e Teteks têm a mesma chave do `clubes_yug.py`: quando a `yug-1` estiver no banco, são os mesmos clubes;
+   - a varredura dá 4 avisos esperados: em 1993/94, "pódio x final" e "classificação x final" (a última fase é a barragem contra a queda); em 2009/10, "na classificação sem jogar" (o Pobeda); em 2014/15, "classificação x fase final" (a última fase é o grupo de rebaixamento de 4 clubes);
+   - escudos: os do ogol (calendários em `data/cache/ogol-mkd-1/`, desde 2005/06).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 2005/06 (as edições de antes vêm vazias), conferido com a matriz (trava do isr-1) e com as rodadas da RSSSF. Antes disso, a matriz da Wikipédia, e também em 2014/15 (o ogol só tem as rodadas 1 a 18) e em 2015/16 (três turnos mais os grupos), sempre com as datas do ogol onde o jogo casa;
+   - (b) **RSSSF rodada a rodada:** desde 1997/98 ela dá a rodada, a data, o 3º placar e os autores (o placar dela só fica quando fecha melhor: 11 jogos trocados). Na era do ogol, ela vota, dá a data que falta (2010/11 inteira) e corrige o jogo do ogol quando concorda com a matriz (os 10 mandos trocados das rodadas 19 e 20 de 2018/19, que a trava não via);
+   - (c) **pontos:** 2-1-0 em 1992/93 e 1993/94, 3-1-0 desde 1994/95;
+   - (d) **jogos anulados fora**, como na tabela oficial: 1997/98, os do Bregalnica Štip desde a 14ª rodada; 2009/10, todos os do Pobeda e os das rodadas 12 e 13 do Makedonija G.P. e do Sloga. Esses dois perderam os pontos das rodadas 1 a 11 (0 ponto, como na RSSSF; a Wikipédia dá 19 e 11), e o Milano fica em 9º. Em 2024/25 nada foi anulado: os jogos que faltavam ao Gostivari e ao Voska Sport valeram 3-0 para os adversários (a matriz, a RSSSF e a tabela com 33 jogos);
+   - (e) **2019/20:** interrompida depois da 23ª rodada, sem campeão e sem rebaixamento, como na RSSSF. Fica a nota de que a federação, segundo a Wikipédia, deu o título ao Vardar, e de que o Sileks foi à Liga dos Campeões porque o Vardar não tinha a licença;
+   - (f) **não caíram** (D-18): o Bregalnica Štip em 1997/98, o Makedonija G.P., o Sloga e o Pobeda em 2009/10 (os excluídos) e o Gostivari e o Voska Sport em 2024/25 (desistiram e foram banidos). O Vardar em 2010/11 caiu em campo e ficou com a vaga do Miravci, por isso está sem a marca;
+   - (g) **ogol corrigido:** o Milano na página do FK Kumanovo (2007/08 a 2009/10); 5 cópias sem fase da 19ª rodada de 2016/17; a data do Vardar x Shkëndija da 27ª rodada de 2015/16 (o ogol deu o dia do jogo do grupo do título); os 22 "ANU" do Renova em 2022/23, que desistiu antes do início;
+   - (h) **identidade** (um clube por artigo da Wikipédia, 47 artigos): o Pobeda (1941) separado do Pobeda (2010), o Bashkimi (1947) do Bashkimi 1947, o Bregalnica Štip do Bregalnica Delčevo, o Sloga Jugomagnat do Shkupi e o Milano do Kumanovo; os refundados do mesmo nome são separados pela temporada (o ogol usa um código só);
+   - (i) **artilheiros:** os da Wikipédia (a ficha e a tabela "Top goalscorers"), conferidos com a RSSSF (fyromtops.html). A RSSSF completou o clube de 1997/98, os 20 gols de 2010/11 e o empatado de 1996/97.
+6. **O que não deu para fazer:** datas e rodadas de 1992/93 a 1996/97 (nenhuma fonte as tem); a data de 14 das 26 rodadas de 1997/98 e das rodadas 23 a 25 de 2002/03; a hora fora do ogol (e no ogol de 2009/10 e 2010/11); os autores dos gols antes de 2000/01 e desde 2015/16, e os cartões (a ESPN e o football-data não têm a liga).
+7. **Onde a revisão deve olhar primeiro:** as tabelas de 1993/94, 1995/96 e 1997/98 (a matriz não fecha e não há 3ª fonte); os excluídos de 2009/10 (os pontos e a ordem); o Vardar em 2010/11; o mando corrigido nas rodadas 19 e 20 de 2018/19; os W.O. de 2024/25. Dos alertas da pesquisa, ficam para o cadastro búlgaro: a bul-1 usa "Vardar Skopje" e "Makedonia Skopje" onde o yug usa "Vardar" e "Gragjanski Skopje", e o "Gotse Delchev Prilep" da bul-1 pode ser o Pobeda (1941).
+8. **Próxima tarefa:** nenhuma nesta liga; o agente principal junta os arquivos comuns (MANUAL do notas_wiki.py, documentar.py, COMECE-AQUI e este recado) e refaz a carga antes do commit.

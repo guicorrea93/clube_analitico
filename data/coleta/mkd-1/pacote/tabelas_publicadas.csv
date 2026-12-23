@@ -1,0 +1,905 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992/93,Liga,,1,Vardar,Vardar,34,27,7,0,119,16,61,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,2,Sileks,Sileks,34,17,6,11,72,50,40,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,3,Balkan,Balkan Skopje,34,15,10,9,36,21,40,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,4,Pelister,Pelister,34,14,8,12,47,36,36,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,5,Sasa,Sasa,34,14,8,12,41,44,36,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,6,Sloga Jugomagnat,Sloga Jugomagnat,34,13,8,13,46,37,34,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,7,Tikvesh,Tikvesh,34,12,10,12,52,50,34,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,8,Osogovo,Osogovo,34,13,8,13,39,41,34,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,9,Rudar Probishtip,Rudar Probištip,34,15,4,15,44,47,34,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,10,Belasica,Belasica,34,12,10,12,41,44,34,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,11,Pobeda,Pobeda (1941),34,14,5,15,51,48,33,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,12,Borec,Borec,34,12,8,14,42,43,32,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,13,FCU 55,Cementarnica 55,34,13,6,15,37,53,32,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,14,Makedonija,Makedonija G.P.,34,10,12,12,31,51,32,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,15,Metalurg,Metalurg Skopje,34,12,7,15,37,42,31,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,16,Bregalnica Shtip,Bregalnica Štip,34,11,8,15,38,45,30,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,17,Teteks,Teteks,34,12,6,16,35,56,30,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,18,Vardarski,Vardarski,34,2,5,27,16,100,9,https://en.wikipedia.org/wiki/1992–93_Macedonian_First_Football_League
+1992/93,Liga,,1,Vardar Skopje,Vardar,34,27,7,0,119,16,61,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,2,Sileks Kratovo,Sileks,34,17,6,11,72,50,40,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,3,Balkan St. Skopje,Balkan Skopje,34,15,10,9,36,21,40,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,4,Pelister Bitola,Pelister,34,14,8,12,47,36,36,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,5,Sasa Make. Kamenica,Sasa,34,14,8,12,41,44,36,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,6,Sloga Jug. Skopje,Sloga Jugomagnat,34,13,8,13,46,37,34,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,7,Tikves Kavadarci,Tikvesh,34,12,10,12,52,50,34,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,8,Osogovo Kocani,Osogovo,34,13,8,13,39,41,34,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,9,Rudar Probistip,Rudar Probištip,34,15,4,15,44,47,34,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,10,Belasica Strumica,Belasica,34,12,10,12,41,44,34,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,11,Pobeda Vit. Prilep,Pobeda (1941),34,14,5,15,51,48,33,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,12,Borec Titov Veles,Borec,34,12,8,14,42,43,32,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,13,F.C.U. Skopje,Cementarnica 55,34,13,6,15,37,53,32,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,14,Makedonia Skopje,Makedonija G.P.,34,10,12,12,31,51,32,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,15,Metalurg Skopje,Metalurg Skopje,34,12,7,15,37,42,31,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,16,Bregalnica Stip,Bregalnica Štip,34,11,8,15,38,45,30,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,17,Teteks Tetovo,Teteks,34,12,6,16,35,56,30,https://www.rsssf.org/tablesf/fyrom93.html
+1992/93,Liga,,18,Vardarski Bogdanci,Vardarski,34,2,5,27,16,100,9,https://www.rsssf.org/tablesf/fyrom93.html
+1993/94,Liga,,1,Vardar,Vardar,30,23,5,2,85,16,51,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,2,Sileks,Sileks,30,18,8,4,56,19,44,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,3,Balkan,Balkan Skopje,30,14,9,7,47,32,37,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,4,Pelister,Pelister,30,14,8,8,49,31,36,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,5,Ljuboten,Ljuboten,30,11,11,8,46,35,30,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,6,Pobeda,Pobeda (1941),30,11,8,11,38,37,30,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,7,Sasa,Sasa,30,9,12,9,38,41,30,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,8,Sloga Jugomagnat,Sloga Jugomagnat,30,7,13,10,29,30,27,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,9,Osogovo,Osogovo,30,9,9,12,33,44,27,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,10,FCU 55,Cementarnica 55,30,9,8,13,36,40,26,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,11,Tikvesh,Tikvesh,30,9,8,13,31,42,26,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,12,Belasica,Belasica,30,7,12,11,35,48,26,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,13,Rudar Probishtip,Rudar Probištip,30,8,10,12,29,49,26,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,14,Borec,Borec,30,9,9,12,31,43,24,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,15,Karaorman,Karaorman,30,9,6,15,37,75,24,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,16,Makedonija,Makedonija G.P.,30,2,6,22,17,55,10,https://en.wikipedia.org/wiki/1993–94_Macedonian_First_Football_League
+1993/94,Liga,,1,Vardar Skopje,Vardar,30,23,5,2,85,16,51,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,2,Sileks Kratovo,Sileks,30,18,8,4,56,19,44,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,3,Balkan Stokokomerc,Balkan Skopje,30,14,9,7,47,32,37,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,4,Pelister Bitola,Pelister,30,14,8,8,49,31,36,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,5,Ljuboten Tetovo,Ljuboten,30,11,11,8,46,35,30,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,6,Pobeda Vitaminka Prilep,Pobeda (1941),30,11,8,11,38,37,30,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,7,Sasa Makedonska Kamenica,Sasa,30,9,12,9,38,41,30,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,8,Sloga Jugomagnat Skopje,Sloga Jugomagnat,30,7,13,10,29,30,27,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,9,Osogovo Kocani,Osogovo,30,9,9,12,33,44,27,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,10,FCU Skopje,Cementarnica 55,30,9,8,13,36,40,26,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,11,Tikves Kavadarci,Tikvesh,30,9,8,13,31,42,26,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,12,Belasica Strumica,Belasica,30,7,12,11,35,48,26,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,13,Rudar Probistip,Rudar Probištip,30,8,10,12,29,49,26,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,14,Borec Titov Veles,Borec,30,9,9,12,31,43,24,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,15,Karaorman Struga,Karaorman,30,9,6,15,37,75,24,https://www.rsssf.org/tablesf/fyrom94.html
+1993/94,Liga,,16,Makedonija Skopje,Makedonija G.P.,30,2,6,22,17,55,10,https://www.rsssf.org/tablesf/fyrom94.html
+1994/95,Liga,,1,Vardar,Vardar,30,23,7,0,79,17,76,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,2,Sileks,Sileks,30,18,6,6,66,28,60,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,3,Sloga Jugomagnat,Sloga Jugomagnat,30,17,7,6,43,26,58,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,4,Pobeda,Pobeda (1941),30,16,5,9,55,35,53,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,5,Pelister,Pelister,30,15,6,9,57,40,51,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,6,Osogovo,Osogovo,30,11,9,10,53,34,42,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,7,Sasa,Sasa,30,11,8,11,39,30,41,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,8,Ohrid,Ohrid,30,11,5,14,45,43,38,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,9,Balkan,Balkan Skopje,30,11,5,14,48,51,38,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,10,Belasica,Belasica,30,11,4,15,48,62,37,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,11,Tikvesh,Tikvesh,30,11,4,15,35,53,37,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,12,Rudar Probishtip,Rudar Probištip,30,10,4,16,32,45,34,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,13,Ljuboten,Ljuboten,30,10,4,16,37,54,34,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,14,FCU 55,Cementarnica 55,30,9,6,15,31,40,33,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,15,Borec,Borec,30,9,6,15,28,57,33,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,16,Kozhuf,Kozhuf,30,2,4,24,18,99,7,https://en.wikipedia.org/wiki/1994–95_Macedonian_First_Football_League
+1994/95,Liga,,1,Vardar,Vardar,30,23,7,0,79,17,76,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,2,Sileks,Sileks,30,18,6,6,66,28,60,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,3,Sloga Jugomagnat,Sloga Jugomagnat,30,17,7,6,43,26,58,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,4,Pobeda Vitaminka,Pobeda (1941),30,16,5,9,55,35,53,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,5,Pelister,Pelister,30,15,6,9,57,40,51,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,6,Osogovo,Osogovo,30,11,9,10,53,34,42,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,7,Sasa,Sasa,30,11,8,11,39,30,41,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,8,Ohrid,Ohrid,30,11,5,14,45,43,38,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,9,Balkan Bisi,Balkan Skopje,30,11,5,14,48,51,38,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,10,Belasica,Belasica,30,11,4,15,48,62,37,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,11,Tikves,Tikvesh,30,11,4,15,35,53,37,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,12,Rudar,Rudar Probištip,30,10,4,16,32,45,34,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,13,Ljuboten,Ljuboten,30,10,4,16,37,54,34,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,14,FCU 55,Cementarnica 55,30,9,6,15,31,40,33,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,15,Borec,Borec,30,9,6,15,28,57,33,https://www.rsssf.org/tablesf/fyrom95.html
+1994/95,Liga,,16,Kozuv Vinojug,Kozhuf,30,2,4,24,18,99,7,https://www.rsssf.org/tablesf/fyrom95.html
+1995/96,Liga,,1,Sileks,Sileks,28,21,7,0,74,20,70,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,2,Sloga Jugomagnat,Sloga Jugomagnat,28,18,4,6,48,19,58,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,3,Vardar,Vardar,28,17,6,5,60,22,57,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,4,Pobeda,Pobeda (1941),28,12,8,8,52,34,44,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,5,Pelister,Pelister,28,13,4,11,51,40,43,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,6,Sasa,Sasa,28,10,7,11,36,38,37,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,7,Makedonija,Makedonija G.P.,28,10,7,11,35,37,37,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,8,Balkan,Balkan Skopje,28,9,7,12,31,39,34,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,9,Belasica,Belasica,28,9,6,13,34,38,33,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,10,Tikvesh,Tikvesh,28,8,8,12,37,46,32,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,11,FCU 55,Cementarnica 55,28,9,5,14,36,52,32,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,12,Rudar Probishtip,Rudar Probištip,28,9,5,14,31,48,32,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,13,Ohrid,Ohrid,28,8,7,13,29,39,31,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,14,Osogovo,Osogovo,28,6,8,14,31,53,26,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,15,Ljuboten,Ljuboten,28,6,1,21,27,87,19,https://en.wikipedia.org/wiki/1995–96_Macedonian_First_Football_League
+1995/96,Liga,,1,Sileks Kratovo,Sileks,28,21,7,0,74,19,70,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,2,Sloga Skopje,Sloga Jugomagnat,28,18,4,6,48,19,58,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,3,Vardar Skopje,Vardar,28,17,6,5,60,22,57,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,4,Pobeda Prilep,Pobeda (1941),28,12,8,8,54,34,44,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,5,Pelister Bitola,Pelister,28,13,4,11,51,40,43,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,6,Sasa Mak. Kamenica,Sasa,28,10,7,11,36,38,37,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,7,Makedonia Skopje,Makedonija G.P.,28,10,7,11,35,35,37,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,8,Balkan Skopje,Balkan Skopje,28,9,7,12,31,39,34,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,9,Belasica Strumica,Belasica,28,9,6,13,34,38,33,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,10,Tikves Kvadarci,Tikvesh,28,8,8,12,37,48,32,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,11,FCU Skopje,Cementarnica 55,28,9,5,14,36,52,32,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,12,Rudar Probistip,Rudar Probištip,28,9,5,14,30,48,32,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,13,Ohrid,Ohrid,28,8,7,13,29,39,31,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,14,Osogovo Kocani,Osogovo,28,6,8,14,29,53,26,https://www.rsssf.org/tablesf/fyrom96.html
+1995/96,Liga,,15,Ljuboten Tetovo,Ljuboten,28,6,1,21,27,87,19,https://www.rsssf.org/tablesf/fyrom96.html
+1996/97,Liga,,1,Sileks,Sileks,26,19,5,2,83,23,62,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,2,Pobeda,Pobeda (1941),26,17,3,6,55,26,54,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,3,Sloga Jugomagnat,Sloga Jugomagnat,26,13,7,6,42,25,46,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,4,Vardar,Vardar,26,11,10,5,32,15,40,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,5,Sasa,Sasa,26,10,7,9,36,31,37,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,6,Bregalnica Shtip,Bregalnica Štip,26,10,5,11,30,33,35,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,7,Makedonija,Makedonija G.P.,26,10,4,12,38,30,34,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,8,Balkan,Balkan Skopje,26,8,9,9,31,26,33,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,9,Pelister,Pelister,26,9,6,11,36,35,33,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,10,Belasica,Belasica,26,9,6,11,32,41,33,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,11,Tikvesh,Tikvesh,26,8,8,10,33,39,32,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,12,Cementarnica 55,Cementarnica 55,26,8,5,13,32,39,29,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,13,Shkëndija,Shkëndija,26,8,5,13,27,48,29,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,14,Rudar Probishtip,Rudar Probištip,26,1,2,23,15,111,5,https://en.wikipedia.org/wiki/1996–97_Macedonian_First_Football_League
+1996/97,Liga,,1,Sileks Kratovo,Sileks,26,19,5,2,81,24,62,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,2,Pobeda Prilep,Pobeda (1941),26,17,3,6,57,25,54,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,3,Sloga Skopje,Sloga Jugomagnat,26,12,6,8,42,30,42,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,4,Vardar Skopje,Vardar,26,11,10,5,34,15,40,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,5,Sasa Mak. Kamenica,Sasa,26,10,8,8,35,28,38,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,6,Bregalnica Stip,Bregalnica Štip,26,10,5,11,29,35,35,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,7,Makedonija Skopje,Makedonija G.P.,26,10,4,12,37,31,34,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,8,Belasica Strumica,Belasica,26,9,6,11,32,43,33,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,9,Tikves Kvadarci,Tikvesh,26,8,8,10,34,38,32,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,10,Balkan Skopje,Balkan Skopje,26,7,10,9,29,25,31,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,11,Pelister Bitola,Pelister,26,8,7,11,33,34,31,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,12,Cementarnica Skopje,Cementarnica 55,26,9,4,13,33,40,31,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,13,Shkendija Tetovo,Shkëndija,26,8,5,13,27,47,29,https://www.rsssf.org/tablesf/fyrom97.html
+1996/97,Liga,,14,Rudar Probistip,Rudar Probištip,26,2,3,21,18,106,9,https://www.rsssf.org/tablesf/fyrom97.html
+1997/98,Liga,,1,Sileks,Sileks,25,15,3,7,40,21,48,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,2,Sloga Jugomagnat,Sloga Jugomagnat,25,12,7,6,25,16,43,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,3,Makedonija,Makedonija G.P.,25,12,6,7,34,21,42,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,4,Vardar,Vardar,25,12,5,8,34,25,41,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,5,Pobeda,Pobeda (1941),25,11,6,8,29,21,39,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,6,Pelister,Pelister,25,10,7,8,31,24,37,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,7,Borec,Borec,25,9,6,10,28,30,33,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,8,Balkan,Balkan Skopje,25,8,7,10,20,21,31,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,9,Cementarnica 55,Cementarnica 55,25,9,3,13,28,32,30,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,10,Skopje,Skopje,25,9,3,13,31,45,30,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,11,Tikvesh,Tikvesh,25,7,8,10,23,27,29,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,12,Sasa,Sasa,25,8,5,12,21,32,29,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,13,Belasica,Belasica,25,8,4,13,25,35,28,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,14,Bregalnica Shtip,Bregalnica Štip,13,4,0,9,13,32,12,https://en.wikipedia.org/wiki/1997–98_Macedonian_First_Football_League
+1997/98,Liga,,1,Sileks Kratovo,Sileks,25,15,3,7,40,21,48,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,2,Sloga Jugomagnat Skopje,Sloga Jugomagnat,25,12,7,6,25,16,43,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,3,FK Makedonija Skopje,Makedonija G.P.,25,12,6,7,34,21,42,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,4,Vardar Skopje,Vardar,25,12,5,8,34,25,41,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,5,Pobeda Prilep,Pobeda (1941),25,11,6,8,29,21,39,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,6,Pelister Bitola,Pelister,25,10,7,8,31,24,37,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,7,Borec MHK Skopje,Borec,25,9,6,10,28,30,33,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,8,Balkan BISI Skopje,Balkan Skopje,25,8,7,10,20,21,31,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,9,Cementarnica Skopje,Cementarnica 55,25,9,3,13,28,32,30,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,10,SK Skopje,Skopje,25,9,3,13,31,45,30,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,11,Tikves Kavadarci,Tikvesh,25,7,8,10,23,27,29,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,12,Sasa Makedonska Kamenica,Sasa,25,8,5,12,21,32,29,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,13,Belasica Strumica,Belasica,25,8,4,13,25,35,28,https://www.rsssf.org/tablesf/fyrom98.html
+1997/98,Liga,,14,Bregalnica Stip,Bregalnica Štip,13,4,0,9,13,32,12,https://www.rsssf.org/tablesf/fyrom98.html
+1998/99,Liga,,1,Sloga Jugomagnat,Sloga Jugomagnat,26,19,3,4,41,12,60,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,2,Sileks,Sileks,26,17,6,3,63,22,57,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,3,Pobeda,Pobeda (1941),26,17,2,7,51,18,53,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,4,Vardar,Vardar,26,15,4,7,61,32,49,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,5,Cementarnica 55,Cementarnica 55,26,14,2,10,47,37,44,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,6,Makedonija,Makedonija G.P.,26,10,7,9,44,40,37,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,7,Tikvesh,Tikvesh,26,10,6,10,34,37,36,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,8,Borec,Borec,26,8,8,10,31,35,32,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,9,Rabotnichki Kometal,Rabotnički,26,9,5,12,38,46,32,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,10,Pelister,Pelister,26,7,8,11,30,50,29,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,11,Sasa,Sasa,26,7,5,14,28,38,26,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,12,Osogovo,Osogovo,26,7,4,15,27,47,25,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,13,Skopje,Skopje,26,5,2,19,25,59,17,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,14,Balkan,Balkan Skopje,26,4,4,18,14,61,16,https://en.wikipedia.org/wiki/1998–99_Macedonian_First_Football_League
+1998/99,Liga,,1,Sloga Jugomagnat Skopje,Sloga Jugomagnat,26,19,3,4,41,12,60,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,2,Sileks Kratovo,Sileks,26,17,6,3,63,22,57,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,3,Pobeda Prilep,Pobeda (1941),26,17,2,7,51,18,53,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,4,Vardar Skopje,Vardar,26,15,4,7,61,32,49,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,5,Cementarnica 55 Skopje,Cementarnica 55,26,14,2,10,47,37,44,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,6,FK Makedonija Asiba Skopje,Makedonija G.P.,26,10,7,9,44,40,37,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,7,Tikves Kavadarci,Tikvesh,26,10,6,10,34,37,36,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,8,Borec MHK Skopje,Borec,26,8,8,10,31,35,32,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,9,Rabotnicki Kometal Skopje,Rabotnički,26,9,5,12,38,46,32,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,10,Pelister Bitola,Pelister,26,7,8,11,30,50,29,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,11,Sasa Makedonska Kamenica,Sasa,26,7,5,14,28,38,26,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,12,Osogovo Kocani,Osogovo,26,7,4,15,27,47,25,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,13,SK Skopje,Skopje,26,5,2,19,25,59,17,https://www.rsssf.org/tablesf/fyrom99.html
+1998/99,Liga,,14,Balkan BISI Skopje,Balkan Skopje,26,4,4,18,14,61,16,https://www.rsssf.org/tablesf/fyrom99.html
+1999/00,Liga,,1,Sloga Jugomagnat,Sloga Jugomagnat,26,18,7,1,55,13,61,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,2,Pobeda,Pobeda (1941),26,15,7,4,57,23,52,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,3,Rabotnichki Kometal,Rabotnički,26,16,2,8,41,26,50,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,4,Pelister,Pelister,26,14,5,7,48,30,47,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,5,Cementarnica 55,Cementarnica 55,26,14,5,7,43,29,47,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,6,Sileks,Sileks,26,11,7,8,43,29,40,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,7,Makedonija,Makedonija G.P.,26,10,6,10,29,28,36,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,8,Tikvesh,Tikvesh,26,9,4,13,37,54,31,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,9,Borec,Borec,26,8,6,12,30,42,30,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,10,Vardar,Vardar,26,7,8,11,39,38,29,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,11,Sasa,Sasa,26,7,7,12,22,34,28,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,12,Osogovo,Osogovo,26,7,5,14,34,53,26,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,13,Napredok,Napredok,26,4,8,14,30,48,20,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,14,Kumanovo,Kumanovo,26,2,3,21,16,77,9,https://en.wikipedia.org/wiki/1999–2000_Macedonian_First_Football_League
+1999/00,Liga,,1,Sloga Jugomagnat Skopje,Sloga Jugomagnat,26,18,7,1,55,13,61,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,2,Pobeda Prilep,Pobeda (1941),26,15,7,4,57,23,52,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,3,Rabotnicki Kometal Skopje,Rabotnički,26,16,2,8,41,26,50,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,4,Pelister Bitolj,Pelister,26,14,5,7,48,30,47,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,5,Cementarnica 55 Skopje,Cementarnica 55,26,14,5,7,43,29,47,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,6,Sileks Kratovo,Sileks,26,11,7,8,43,29,40,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,7,FK Makedonija Asiba Skopje,Makedonija G.P.,26,10,6,10,29,28,36,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,8,Tikves Kavadarci,Tikvesh,26,9,4,13,37,54,31,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,9,Borec MHK Skopje,Borec,26,8,6,12,30,42,30,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,10,Vardar Skopje,Vardar,26,7,8,11,39,38,29,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,11,Sasa Makedonska Kamenica,Sasa,26,7,7,12,22,34,28,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,12,Osogovo Kocani,Osogovo,26,7,5,14,34,53,26,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,13,Napredok Kicevo,Napredok,26,4,8,14,30,48,20,https://www.rsssf.org/tablesf/fyrom00.html
+1999/00,Liga,,14,FK Kumanovo,Kumanovo,26,2,3,21,16,77,9,https://www.rsssf.org/tablesf/fyrom00.html
+2000/01,Liga,,1,Sloga Jugomagnat,Sloga Jugomagnat,26,20,3,3,61,15,63,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,2,Vardar,Vardar,26,20,3,3,52,16,63,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,3,Pobeda,Pobeda (1941),26,18,2,6,64,27,56,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,4,Belasica,Belasica,26,17,4,5,56,22,55,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,5,Sileks,Sileks,26,14,1,11,52,40,43,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,6,Rabotnichki Kometal,Rabotnički,26,12,3,11,43,36,39,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,7,Cementarnica 55,Cementarnica 55,26,11,3,12,38,31,36,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,8,Pelister,Pelister,26,10,4,12,41,38,34,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,9,Osogovo,Osogovo,26,10,4,12,39,42,34,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,10,Makedonija,Makedonija G.P.,26,9,4,13,46,42,31,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,11,Sasa,Sasa,26,8,5,13,39,47,29,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,12,Shkëndija,Shkëndija,26,9,1,16,34,49,28,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,13,Borec,Borec,26,4,1,21,18,80,13,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,14,Tikvesh,Tikvesh,26,1,0,25,12,110,3,https://en.wikipedia.org/wiki/2000–01_Macedonian_First_Football_League
+2000/01,Liga,,1,Sloga Jugomagnat Skopje,Sloga Jugomagnat,26,20,3,3,61,15,63,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,2,Vardar Skopje,Vardar,26,20,3,3,52,16,63,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,3,Pobeda Prilep,Pobeda (1941),26,18,2,6,64,27,56,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,4,Belasica GC Strumica,Belasica,26,17,4,5,56,22,55,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,5,Sileks Kratovo,Sileks,26,14,1,11,52,40,43,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,6,Rabotnicki Kometal Skopje,Rabotnički,26,12,3,11,43,36,39,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,7,Cementarnica Skopje,Cementarnica 55,26,11,3,12,38,31,36,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,8,Pelister Bitola,Pelister,26,10,4,12,41,38,34,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,9,Osogovo Kocani,Osogovo,26,10,4,12,39,42,34,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,10,Makedonija Asiba Skopje,Makedonija G.P.,26,9,4,13,46,42,31,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,11,Sasa Makedonska Kamenica,Sasa,26,8,5,13,39,47,29,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,12,Skendija HB Tetovo,Shkëndija,26,9,1,16,34,49,28,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,13,Borec MHK Skopje,Borec,26,4,1,21,18,80,13,https://www.rsssf.org/tablesf/fyrom01.html
+2000/01,Liga,,14,Tikves Kavadarci,Tikvesh,26,1,0,25,12,110,3,https://www.rsssf.org/tablesf/fyrom01.html
+2001/02,Fase regular,,1,Pobeda,Pobeda (1941),22,14,2,6,41,23,44,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,2,Belasica,Belasica,22,14,2,6,36,19,44,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,3,Vardar,Vardar,22,13,2,7,29,18,41,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,4,Rabotnichki,Rabotnički,22,12,3,7,40,25,39,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,5,Cementarnica 55,Cementarnica 55,22,10,5,7,32,19,35,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,6,Sloga Jugomagnat,Sloga Jugomagnat,22,9,8,5,32,22,35,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,7,Sileks,Sileks,22,10,3,9,44,35,33,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,8,Kumanovo,Kumanovo,22,10,2,10,27,42,32,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,9,Napredok,Napredok,22,7,3,12,17,33,24,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,10,Pelister,Pelister,22,5,4,13,24,40,19,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,11,Osogovo,Osogovo,22,5,1,16,18,40,16,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,12,Makedonija GP,Makedonija G.P.,22,4,3,15,14,38,15,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Fase regular,,1,Belasica GC Strumica,Belasica,22,14,2,6,36,19,44,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,2,Pobeda Prilep,Pobeda (1941),22,14,2,6,41,23,44,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,3,Vardar Skopje,Vardar,22,13,2,7,29,18,41,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,4,Rabotnicki Kometal Skopje,Rabotnički,22,12,3,7,40,25,39,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,5,Cementarnica Skopje,Cementarnica 55,22,10,5,7,32,19,35,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,6,Sloga Jugomagnat Skopje,Sloga Jugomagnat,22,9,8,5,32,22,35,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,7,Sileks Kratovo,Sileks,22,10,3,9,44,35,33,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,8,Kumanovo,Kumanovo,22,10,2,10,27,42,32,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,9,Napredok Kicevo,Napredok,22,7,3,12,17,33,24,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,10,Pelister Bitola,Pelister,22,5,4,13,24,40,19,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,11,Osogovo Kocani,Osogovo,22,5,1,16,18,40,16,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Fase regular,,12,Makedonija GP Skopje,Makedonija G.P.,22,4,3,15,14,38,15,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo do título,,1,Vardar,Vardar,20,11,4,5,28,16,37,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo do título,,2,Belasica,Belasica,20,11,3,6,29,22,36,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo do título,,3,Cementarnica 55,Cementarnica 55,20,8,3,9,33,34,27,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo do título,,4,Pobeda,Pobeda (1941),20,7,4,9,28,28,25,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo do título,,5,Sloga Jugomagnat,Sloga Jugomagnat,20,6,5,9,18,25,23,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo do título,,6,Rabotnichki,Rabotnički,20,6,3,11,30,41,21,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo do título,,1,Vardar Skopje,Vardar,20,11,4,5,28,16,37,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo do título,,2,Belasica GC Strumica,Belasica,20,11,3,6,29,22,36,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo do título,,3,Cementarnica Skopje,Cementarnica 55,20,8,3,9,33,34,27,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo do título,,4,Pobeda Prilep,Pobeda (1941),20,7,4,9,28,28,25,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo do título,,5,Sloga Jugomagnat Skopje,Sloga Jugomagnat,20,6,5,9,18,25,23,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo do título,,6,Rabotnicki Kometal Skopje,Rabotnički,20,6,3,11,30,41,21,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo de rebaixamento,,1,Sileks,Sileks,20,11,2,7,48,35,35,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo de rebaixamento,,2,Napredok,Napredok,20,11,2,7,34,33,35,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo de rebaixamento,,3,Kumanovo,Kumanovo,20,10,2,8,35,36,32,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo de rebaixamento,,4,Pelister,Pelister,20,8,3,9,37,35,27,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo de rebaixamento,,5,Makedonija G.P.,Makedonija G.P.,20,7,3,10,29,28,24,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo de rebaixamento,,6,Osogovo,Osogovo,20,5,4,11,22,38,19,https://en.wikipedia.org/wiki/2001–02_Macedonian_First_Football_League
+2001/02,Grupo de rebaixamento,,7,Sileks Kratovo,Sileks,20,11,2,7,48,35,35,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo de rebaixamento,,8,Napredok Kicevo,Napredok,20,11,2,7,34,33,35,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo de rebaixamento,,9,Kumanovo,Kumanovo,20,10,2,8,35,36,32,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo de rebaixamento,,10,Pelister Bitola,Pelister,20,8,3,9,37,35,27,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo de rebaixamento,,11,Makedonija GP Skopje,Makedonija G.P.,20,7,3,10,29,28,24,https://www.rsssf.org/tablesf/fyrom02.html
+2001/02,Grupo de rebaixamento,,12,Osogovo Kocani,Osogovo,20,5,4,11,22,38,19,https://www.rsssf.org/tablesf/fyrom02.html
+2002/03,Liga,,1,Vardar,Vardar,33,22,6,5,73,37,72,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,2,Belasica,Belasica,33,20,9,4,50,32,69,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,3,Pobeda,Pobeda (1941),33,20,5,8,55,33,65,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,4,Rabotnichki Kometal,Rabotnički,33,16,6,11,41,35,54,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,5,Sloga Jugomagnat,Sloga Jugomagnat,33,15,6,12,62,50,51,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,6,Sileks,Sileks,33,14,4,15,40,35,46,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,7,Napredok,Napredok,33,13,3,17,39,41,42,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,8,Cementarnica 55,Cementarnica 55,33,11,9,13,45,39,42,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,9,Tikvesh,Tikvesh,33,11,4,18,37,58,37,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,10,Bregalnica Delchevo,Bregalnica Delčevo,33,10,6,17,44,49,36,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,11,Pelister,Pelister,33,7,7,19,30,60,28,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,12,Kumanovo,Kumanovo,33,4,5,24,24,71,17,https://en.wikipedia.org/wiki/2002–03_Macedonian_First_Football_League
+2002/03,Liga,,1,Vardar Skopje,Vardar,33,22,6,5,73,37,72,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,2,Belasica GC Strumica,Belasica,33,20,9,4,50,32,69,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,3,Pobeda Prilep,Pobeda (1941),33,20,5,8,55,33,65,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,4,Rabotnicki Kometal Skopje,Rabotnički,33,16,6,11,41,35,54,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,5,Sloga Jugomagnat Skopje,Sloga Jugomagnat,33,15,6,12,62,50,51,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,6,Sileks Kratovo,Sileks,33,14,4,15,40,35,46,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,7,Napredok Kicevo,Napredok,33,13,3,17,39,41,42,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,8,Cementarnica Skopje,Cementarnica 55,33,11,9,13,45,39,42,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,9,Tikves Kavadarci,Tikvesh,33,11,4,18,37,58,37,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,10,Bregalnica Delcevo,Bregalnica Delčevo,33,10,6,17,44,49,36,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,11,Pelister Bitola,Pelister,33,7,7,19,30,60,28,https://www.rsssf.org/tablesf/fyrom03.html
+2002/03,Liga,,12,Kumanovo,Kumanovo,33,4,5,24,24,71,17,https://www.rsssf.org/tablesf/fyrom03.html
+2003/04,Liga,,1,Pobeda,Pobeda (1941),33,22,5,6,78,42,71,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,2,Sileks,Sileks,33,20,6,7,67,32,66,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,3,Vardar,Vardar,33,17,9,7,66,39,60,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,4,Rabotnichki Kometal,Rabotnički,33,16,10,7,58,40,58,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,5,Sloga Jugomagnat,Sloga Jugomagnat,33,17,6,10,69,36,57,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,6,Madjari Solidarnost,Madžari Solidarnost,33,14,8,11,44,30,50,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,7,Cementarnica 55,Cementarnica 55,33,11,12,10,48,41,45,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,8,Bashkimi,Bashkimi (1947),33,14,1,18,44,54,43,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,9,Napredok,Napredok,33,12,5,16,51,52,41,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,10,Belasica,Belasica,33,10,6,17,37,55,36,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,11,Tikvesh,Tikvesh,33,5,4,24,25,62,19,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,12,Bregalnica Delchevo,Bregalnica Delčevo,33,2,4,27,20,124,7,https://en.wikipedia.org/wiki/2003–04_Macedonian_First_Football_League
+2003/04,Liga,,1,Pobeda (Prilep),Pobeda (1941),33,22,5,6,78,42,71,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,2,Sileks (Kratovo),Sileks,33,20,6,7,67,32,66,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,3,Vardar (Skopje),Vardar,33,17,9,7,66,39,60,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,4,Rabotnicki Kometal (Skopje),Rabotnički,33,16,10,7,58,40,58,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,5,Sloga Jugomagnat (Skopje),Sloga Jugomagnat,33,17,6,10,69,36,57,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,6,Madzari Solidarnost (Skopje),Madžari Solidarnost,33,14,8,11,44,30,50,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,7,Cementarnica 55 (Skopje),Cementarnica 55,33,11,12,10,48,41,45,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,8,Baskimi (Kumanovo),Bashkimi (1947),33,14,1,18,44,54,43,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,9,Napredok (Kicevo),Napredok,33,12,5,16,51,52,41,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,10,Belasica (Strumica),Belasica,33,10,6,17,37,55,36,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,11,Tikves (Kavadarci),Tikvesh,33,5,4,24,25,62,19,https://www.rsssf.org/tablesf/fyrom04.html
+2003/04,Liga,,12,Bregalnica (Delcevo),Bregalnica Delčevo,33,2,4,27,20,124,7,https://www.rsssf.org/tablesf/fyrom04.html
+2004/05,Liga,,1,Rabotnichki Kometal,Rabotnički,33,25,3,5,66,23,78,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,2,Vardar,Vardar,33,22,6,5,68,34,72,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,3,Pobeda,Pobeda (1941),33,16,7,10,59,49,55,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,4,Sileks,Sileks,33,15,6,12,56,37,51,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,5,Shkëndija,Shkëndija,33,15,5,13,59,40,50,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,6,Bashkimi,Bashkimi (1947),33,14,7,12,53,47,49,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,7,Belasica,Belasica,33,14,6,13,53,47,48,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,8,Bregalnica Kraun,Bregalnica Štip,33,14,6,13,55,60,48,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,9,Cementarnica 55,Cementarnica 55,33,13,7,13,54,50,43,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,10,Madjari Solidarnost,Madžari Solidarnost,33,12,5,16,35,46,41,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,11,Sloga Jugomagnat,Sloga Jugomagnat,33,5,2,26,37,80,17,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,12,Napredok,Napredok,33,1,4,28,17,99,7,https://en.wikipedia.org/wiki/2004–05_Macedonian_First_Football_League
+2004/05,Liga,,1,Rabotnicki Kometal (Skopje),Rabotnički,33,25,3,5,66,23,78,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,2,Vardar (Skopje),Vardar,33,22,6,5,68,34,72,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,3,Pobeda (Prilep),Pobeda (1941),33,16,7,10,59,49,55,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,4,Sileks (Kratovo),Sileks,33,15,6,12,56,37,51,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,5,Shkendija 79 (Tetovo),Shkëndija,33,15,5,13,59,40,50,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,6,Bashkimi (Kumanovo),Bashkimi (1947),33,14,7,12,53,47,49,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,7,Belasica (Strumica),Belasica,33,14,6,13,53,47,48,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,8,Bregalnica Kraun (Stip),Bregalnica Štip,33,14,6,13,55,60,48,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,9,Cementarnica 55 (Skopje),Cementarnica 55,33,13,7,13,54,50,43,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,10,Madzari Solidarnost (Skopje),Madžari Solidarnost,33,12,5,16,35,46,41,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,11,Sloga Jugomagnat (Skopje),Sloga Jugomagnat,33,5,2,26,37,80,17,https://www.rsssf.org/tablesf/fyrom05.html
+2004/05,Liga,,12,Napredok (Kicevo),Napredok,33,1,4,28,17,99,7,https://www.rsssf.org/tablesf/fyrom05.html
+2005/06,Liga,,1,Rabotnichki Kometal,Rabotnički,33,21,9,3,64,26,72,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,2,Makedonija G.P.,Makedonija G.P.,33,21,6,6,55,23,69,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,3,Vardar,Vardar,33,19,7,7,42,19,64,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,4,Pobeda,Pobeda (1941),33,16,6,11,58,46,54,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,5,Shkëndija,Shkëndija,33,15,4,14,48,47,49,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,6,Bashkimi,Bashkimi (1947),33,13,6,14,50,49,45,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,7,Renova,Renova,33,13,5,15,45,49,44,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,8,Vëllazërimi,Vëllazërimi 77,33,13,4,16,44,57,43,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,9,Sileks,Sileks,33,10,11,12,54,58,41,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,10,Bregalnica Kraun,Bregalnica Štip,33,10,6,17,44,55,36,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,11,Cementarnica 55,Cementarnica 55,33,8,8,17,38,51,32,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,12,Belasica,Belasica,33,2,2,29,22,84,8,https://en.wikipedia.org/wiki/2005–06_Macedonian_First_Football_League
+2005/06,Liga,,1,Rabotnicki Kometal (Skopje),Rabotnički,33,21,9,3,64,26,72,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,2,Makedonija Gorce Petrov (Skopje),Makedonija G.P.,33,21,6,6,55,23,69,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,3,Vardar (Skopje),Vardar,33,19,7,7,42,19,64,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,4,Pobeda (Prilep),Pobeda (1941),33,16,6,11,58,46,54,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,5,Skendija 79 (Tetovo),Shkëndija,33,15,4,14,48,47,49,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,6,Baskimi (Kumanovo),Bashkimi (1947),33,13,6,14,50,49,45,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,7,Renova (Cepciste),Renova,33,13,5,15,45,49,44,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,8,Vlazrimi (Kicevo),Vëllazërimi 77,33,13,4,16,44,57,43,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,9,Sileks (Kratovo),Sileks,33,10,11,12,54,58,41,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,10,Bregalnica Kraun (Stip),Bregalnica Štip,33,10,6,17,44,55,36,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,11,Cementarnica 55 (Skopje),Cementarnica 55,33,8,8,17,38,51,32,https://www.rsssf.org/tablesf/fyrom06.html
+2005/06,Liga,,12,Belasica (Strumica),Belasica,33,2,2,29,22,84,8,https://www.rsssf.org/tablesf/fyrom06.html
+2006/07,Liga,,1,Pobeda,Pobeda (1941),33,21,8,4,73,42,71,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,2,Rabotnichki Kometal,Rabotnički,33,19,10,4,75,25,67,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,3,Makedonija G.P.,Makedonija G.P.,33,18,10,5,65,29,64,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,4,Vardar,Vardar,33,17,8,8,63,34,59,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,5,Renova,Renova,33,17,8,8,54,31,59,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,6,Pelister,Pelister,33,14,3,16,37,32,45,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,7,Napredok,Napredok,33,12,9,12,50,47,45,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,8,Bashkimi,Bashkimi (1947),33,12,6,15,54,60,42,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,9,Sileks,Sileks,33,12,5,16,54,50,41,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,10,Shkëndija,Shkëndija,33,10,8,15,39,63,38,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,11,Bregalnica Kraun,Bregalnica Štip,33,3,4,26,19,97,13,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,12,Vëllazërimi,Vëllazërimi 77,33,2,3,28,22,95,9,https://en.wikipedia.org/wiki/2006–07_Macedonian_First_Football_League
+2006/07,Liga,,1,Pobeda (Prilep),Pobeda (1941),33,21,8,4,73,42,71,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,2,Rabotnički Kometal (Skopje),Rabotnički,33,19,10,4,75,25,67,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,3,Makedonija Gorče Petrov (Skopje),Makedonija G.P.,33,18,10,5,65,29,64,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,4,Vardar (Skopje),Vardar,33,17,8,8,63,34,59,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,5,Renova (Čepčište),Renova,33,17,8,8,54,31,59,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,6,Pelister (Bitola),Pelister,33,14,3,16,37,32,45,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,7,Napredok (Kičevo),Napredok,33,12,9,12,50,47,45,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,8,Baškimi (Kumanovo),Bashkimi (1947),33,12,6,15,54,60,42,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,9,Sileks (Kratovo),Sileks,33,12,5,16,54,50,41,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,10,Škendija 79 (Tetovo),Shkëndija,33,10,8,15,39,63,38,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,11,Bregalnica Kraun (Štip),Bregalnica Štip,33,3,4,26,19,97,13,https://www.rsssf.org/tablesf/fyrom07.html
+2006/07,Liga,,12,Vlazrimi (Kičevo),Vëllazërimi 77,33,2,3,28,22,95,9,https://www.rsssf.org/tablesf/fyrom07.html
+2007/08,Liga,,1,Rabotnichki Kometal,Rabotnički,33,24,7,2,51,11,79,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,2,Milano,Milano Kumanovë,33,21,3,9,74,36,66,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,3,Pelister,Pelister,33,17,7,9,42,27,58,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,4,Vardar,Vardar,33,12,11,10,45,40,47,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,5,Renova,Renova,33,13,8,12,34,34,47,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,6,Pobeda,Pobeda (1941),33,12,9,12,48,48,45,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,7,Makedonija G.P.,Makedonija G.P.,33,13,5,15,34,42,44,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,8,Napredok,Napredok,33,11,9,13,38,49,42,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,9,Sileks,Sileks,33,10,11,12,33,36,41,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,10,Bashkimi,Bashkimi (1947),33,8,6,19,40,63,30,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,11,Shkëndija,Shkëndija,33,7,5,21,26,57,26,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,12,Cementarnica 55,Cementarnica 55,33,5,9,19,24,46,24,https://en.wikipedia.org/wiki/2007–08_Macedonian_First_Football_League
+2007/08,Liga,,1,Rabotnički Kometal (Skopje),Rabotnički,33,24,7,2,51,11,79,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,2,Milano (Kumanovo),Milano Kumanovë,33,21,3,9,74,36,66,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,3,Pelister (Bitola),Pelister,33,17,7,9,42,27,58,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,4,Vardar (Skopje),Vardar,33,12,11,10,45,40,47,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,5,Renova (Čepčište),Renova,33,13,8,12,34,34,47,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,6,Pobeda (Prilep),Pobeda (1941),33,12,9,12,48,48,45,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,7,Makedonija Gorče Petrov (Skopje),Makedonija G.P.,33,13,5,15,34,42,44,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,8,Napredok (Kičevo),Napredok,33,11,9,13,38,49,42,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,9,Sileks (Kratovo),Sileks,33,10,11,12,33,36,41,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,10,Baškimi (Kumanovo),Bashkimi (1947),33,8,6,19,40,63,30,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,11,Škendija 79 (Tetovo),Shkëndija,33,7,5,21,26,57,26,https://www.rsssf.org/tablesf/fyrom08.html
+2007/08,Liga,,12,Cementarnica 55 (Skopje),Cementarnica 55,33,5,9,19,24,46,24,https://www.rsssf.org/tablesf/fyrom08.html
+2008/09,Liga,,1,Makedonija G.P.,Makedonija G.P.,30,17,10,3,46,15,61,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,2,Milano,Milano Kumanovë,30,17,4,9,48,35,55,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,3,Renova,Renova,30,14,12,4,41,26,54,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,4,Rabotnichki,Rabotnički,30,13,8,9,40,25,47,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,5,Vardar,Vardar,30,11,12,7,35,23,45,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,6,Horizont Turnovo,Horizont Turnovo,30,9,10,11,25,39,37,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,7,Sileks,Sileks,30,9,9,12,38,41,36,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,8,Pobeda,Pobeda (1941),30,8,8,14,31,47,32,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,9,Metalurg,Metalurg Skopje,30,6,11,13,25,35,29,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,10,Pelister,Pelister,30,7,7,16,25,42,28,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,11,Napredok,Napredok,30,4,9,17,26,52,21,https://en.wikipedia.org/wiki/2008–09_Macedonian_First_Football_League
+2008/09,Liga,,1,Makedonija Gorče Petrov (Skopje),Makedonija G.P.,30,17,10,3,46,15,61,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,2,Milano (Kumanovo),Milano Kumanovë,30,17,4,9,48,35,55,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,3,Renova (Čepčište),Renova,30,14,12,4,41,26,54,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,4,Rabotnički (Skopje),Rabotnički,30,13,8,9,40,25,47,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,5,Vardar (Skopje),Vardar,30,11,12,7,35,23,45,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,6,Horizont Turnovo (Turnovo),Horizont Turnovo,30,9,10,11,25,39,37,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,7,Sileks (Kratovo),Sileks,30,9,9,12,38,41,36,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,8,Pobeda (Prilep),Pobeda (1941),30,8,8,14,31,47,32,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,9,Metalurg (Skopje),Metalurg Skopje,30,6,11,13,25,35,29,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,10,Pelister (Bitola),Pelister,30,7,7,16,25,42,28,https://www.rsssf.org/tablesf/fyrom09.html
+2008/09,Liga,,11,Napredok (Kičevo),Napredok,30,4,9,17,26,52,21,https://www.rsssf.org/tablesf/fyrom09.html
+2009/10,Liga,,1,Renova,Renova,26,17,4,5,45,21,55,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,2,Rabotnichki,Rabotnički,26,15,5,6,38,20,50,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,3,Metalurg,Metalurg Skopje,26,12,11,3,35,16,47,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,4,Pelister,Pelister,26,11,6,9,28,27,39,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,5,Sileks,Sileks,26,8,8,10,29,33,32,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,6,Vardar,Vardar,26,9,6,11,31,28,30,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,7,Teteks,Teteks,26,8,6,12,31,30,30,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,8,Horizont Turnovo,Horizont Turnovo,26,8,5,13,27,35,26,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,9,Makedonija G.P.,Makedonija G.P.,10,5,4,1,23,5,19,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,10,Sloga Jugomagnat,Sloga Jugomagnat,10,3,2,5,9,14,11,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,11,Milano,Milano Kumanovë,26,1,3,22,14,81,6,https://en.wikipedia.org/wiki/2009–10_Macedonian_First_Football_League
+2009/10,Liga,,1,Renova (Čepčište),Renova,26,17,4,5,45,21,55,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,2,Rabotnički (Skopje),Rabotnički,26,15,5,6,38,20,50,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,3,Metalurg (Skopje),Metalurg Skopje,26,12,11,3,35,16,47,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,4,Pelister (Bitola),Pelister,26,11,6,9,28,27,39,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,5,Sileks (Kratovo),Sileks,26,8,8,10,29,33,32,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,6,Vardar (Skopje),Vardar,26,9,6,11,31,28,30,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,7,Teteks (Tetovo),Teteks,26,8,6,12,31,30,30,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,8,Horizont Turnovo (Turnovo),Horizont Turnovo,26,8,5,13,27,35,26,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,9,Milano (Kumanovo),Milano Kumanovë,26,1,3,22,14,81,6,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,10,-.Makedonija Gorče Petrov (Skopje),Makedonija G.P.,10,5,4,1,23,5,0,https://www.rsssf.org/tablesf/fyrom2010.html
+2009/10,Liga,,11,-.Sloga Jugomagnat (Skopje),Sloga Jugomagnat,10,3,2,5,9,14,0,https://www.rsssf.org/tablesf/fyrom2010.html
+2010/11,Liga,,1,Shkëndija,Shkëndija,33,21,9,3,65,23,72,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,2,Metalurg,Metalurg Skopje,33,17,10,6,48,24,61,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,3,Renova,Renova,33,17,9,7,54,31,60,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,4,Rabotnichki,Rabotnički,33,15,10,8,53,31,55,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,5,Sileks,Sileks,33,13,8,12,39,38,47,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,6,Horizont Turnovo,Horizont Turnovo,33,13,6,14,35,35,45,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,7,Teteks,Teteks,33,12,8,13,38,36,44,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,8,Bregalnica Shtip,Bregalnica Štip,33,12,5,16,33,49,41,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,9,Skopje,Skopje,33,9,10,14,36,39,37,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,10,Napredok,Napredok,33,10,7,16,30,48,37,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,11,Vardar,Vardar,33,9,5,19,24,44,29,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,12,Pelister,Pelister,33,5,3,25,25,82,18,https://en.wikipedia.org/wiki/2010–11_Macedonian_First_Football_League
+2010/11,Liga,,1,Škendija GB (Tetovo),Shkëndija,33,21,9,3,65,23,72,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,2,Metalurg (Skopje),Metalurg Skopje,33,17,10,6,48,24,61,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,3,Renova (Čepčište),Renova,33,17,9,7,54,31,60,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,4,Rabotnički (Skopje),Rabotnički,33,15,10,8,53,31,55,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,5,Sileks (Kratovo),Sileks,33,13,8,12,39,38,47,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,6,Horizont Turnovo (Turnovo),Horizont Turnovo,33,13,6,14,35,35,45,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,7,Teteks (Tetovo),Teteks,33,12,8,13,38,36,44,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,8,Bregalnica 2008 (Štip),Bregalnica Štip,33,12,5,16,33,49,41,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,9,Skopje (Skopje),Skopje,33,9,10,14,36,39,37,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,10,Napredok (Kičevo),Napredok,33,10,7,16,30,48,37,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,11,Vardar (Skopje),Vardar,33,9,5,19,24,44,29,https://www.rsssf.org/tablesf/fyrom2011.html
+2010/11,Liga,,12,Pelister (Bitola),Pelister,33,5,3,25,25,82,18,https://www.rsssf.org/tablesf/fyrom2011.html
+2011/12,Liga,,1,Vardar,Vardar,33,22,10,1,50,15,76,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,2,Metalurg,Metalurg Skopje,33,19,10,4,53,16,67,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,3,Shkëndija,Shkëndija,33,20,6,7,53,28,66,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,4,Renova,Renova,33,13,13,7,56,38,52,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,5,Bregalnica Shtip,Bregalnica Štip,33,13,6,14,51,47,45,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,6,Sileks,Sileks,33,13,3,17,42,51,42,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,7,Napredok,Napredok,33,12,6,15,37,51,42,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,8,Rabotnichki,Rabotnički,33,11,8,14,50,45,41,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,9,Horizont Turnovo,Horizont Turnovo,33,10,8,15,34,42,38,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,10,Teteks,Teteks,33,8,11,14,23,48,35,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,11,Ohrid,Ohrid,33,6,8,19,26,62,26,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,12,11 Oktomvri,11 Oktomvri,33,3,7,23,26,58,16,https://en.wikipedia.org/wiki/2011–12_Macedonian_First_Football_League
+2011/12,Liga,,1,Vardar (Skopje),Vardar,33,22,10,1,50,15,76,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,2,Metalurg (Skopje),Metalurg Skopje,33,19,10,4,53,16,67,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,3,Škendija GB (Tetovo),Shkëndija,33,20,6,7,53,28,66,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,4,Renova (Čepčište),Renova,33,13,13,7,56,38,52,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,5,Bregalnica 2008 (Štip),Bregalnica Štip,33,13,6,14,51,47,45,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,6,Sileks (Kratovo),Sileks,33,13,3,17,42,51,42,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,7,Napredok (Kičevo),Napredok,33,12,6,15,37,51,42,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,8,Rabotnički (Skopje),Rabotnički,33,11,8,14,50,45,41,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,9,Horizont Turnovo (Turnovo),Horizont Turnovo,33,10,8,15,34,42,38,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,10,Teteks (Tetovo),Teteks,33,8,11,14,23,48,35,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,11,Ohrid 2004 (Ohrid),Ohrid,33,6,8,19,26,62,26,https://www.rsssf.org/tablesf/fyrom2012.html
+2011/12,Liga,,12,11 Oktomvri (Prilep),11 Oktomvri,33,3,7,23,26,58,16,https://www.rsssf.org/tablesf/fyrom2012.html
+2012/13,Liga,,1,Vardar,Vardar,33,20,8,5,71,21,68,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,2,Metalurg,Metalurg Skopje,33,18,9,6,48,28,63,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,3,Horizont Turnovo,Horizont Turnovo,33,17,12,4,49,31,63,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,4,Rabotnichki,Rabotnički,33,16,5,12,47,42,53,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,5,Shkëndija,Shkëndija,33,13,8,12,52,49,44,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,6,Bregalnica Shtip,Bregalnica Štip,33,12,7,14,37,35,43,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,7,Napredok,Napredok,33,12,7,14,29,39,43,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,8,Renova,Renova,33,12,7,14,35,46,43,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,9,Drita,Drita Bogovinë,33,11,7,15,35,50,40,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,10,Pelister,Pelister,33,9,10,14,27,36,37,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,11,Teteks,Teteks,33,6,7,20,22,47,25,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,12,Sileks,Sileks,33,6,5,22,33,61,23,https://en.wikipedia.org/wiki/2012–13_Macedonian_First_Football_League
+2012/13,Liga,,1,Vardar (Skopje),Vardar,33,20,8,5,71,21,68,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,2,Metalurg (Skopje),Metalurg Skopje,33,18,9,6,48,28,63,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,3,Horizont Turnovo (Turnovo),Horizont Turnovo,33,17,12,4,49,31,63,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,4,Rabotnički (Skopje),Rabotnički,33,16,5,12,47,42,53,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,5,Škendija GB (Tetovo),Shkëndija,33,13,8,12,52,49,44,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,6,Bregalnica 2008 (Štip),Bregalnica Štip,33,12,7,14,37,35,43,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,7,Napredok (Kičevo),Napredok,33,12,7,14,29,39,43,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,8,Renova (Čepčište),Renova,33,12,7,14,35,46,43,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,9,Drita (Bogovinje),Drita Bogovinë,33,11,7,15,35,50,40,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,10,Pelister (Bitola),Pelister,33,9,10,14,27,36,37,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,11,Teteks (Tetovo),Teteks,33,6,7,20,22,47,25,https://www.rsssf.org/tablesf/fyrom2013.html
+2012/13,Liga,,12,Sileks (Kratovo),Sileks,33,6,5,22,33,61,23,https://www.rsssf.org/tablesf/fyrom2013.html
+2013/14,Liga,,1,Rabotnichki,Rabotnički,33,18,8,7,66,35,62,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,2,Horizont Turnovo,Horizont Turnovo,33,18,6,9,61,33,60,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,3,Metalurg,Metalurg Skopje,33,16,11,6,48,29,59,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,4,Shkëndija,Shkëndija,33,16,9,8,53,32,57,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,5,Vardar,Vardar,33,15,11,7,55,32,56,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,6,Pelister,Pelister,33,14,10,9,40,40,52,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,7,Bregalnica Shtip,Bregalnica Štip,33,11,11,11,34,34,44,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,8,Renova,Renova,33,10,14,9,42,46,44,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,9,Euromilk Gorno Lisiche,Gorno Lisiče,33,9,12,12,34,37,39,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,10,Makedonija G.P.,Makedonija G.P.,33,9,5,19,40,56,32,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,11,Napredok,Napredok,33,3,9,21,27,75,18,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,12,Gostivar,Gostivari,33,3,6,24,19,70,15,https://en.wikipedia.org/wiki/2013–14_Macedonian_First_Football_League
+2013/14,Liga,,1,Rabotnički (Skopje),Rabotnički,33,18,8,7,66,35,62,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,2,Horizont Turnovo (Turnovo),Horizont Turnovo,33,18,6,9,61,33,60,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,3,Metalurg (Skopje),Metalurg Skopje,33,16,11,6,48,29,59,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,4,Shkëndija (Tetovo),Shkëndija,33,16,9,8,53,32,57,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,5,Vardar (Skopje),Vardar,33,15,11,7,55,32,56,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,6,Pelister (Bitola),Pelister,33,14,10,9,40,40,52,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,7,Bregalnica 2008 (Štip),Bregalnica Štip,33,11,11,11,34,34,44,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,8,Renova (Čepčište),Renova,33,10,14,9,42,46,44,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,9,Euromilk Gorno Lisiče,Gorno Lisiče,33,9,12,12,34,37,39,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,10,Makedonija GP (Skopje),Makedonija G.P.,33,9,5,19,40,56,32,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,11,Napredok (Kičevo),Napredok,33,3,9,21,27,75,18,https://www.rsssf.org/tablesf/fyrom2014.html
+2013/14,Liga,,12,Gostivari (Gostivar),Gostivari,33,3,6,24,19,70,15,https://www.rsssf.org/tablesf/fyrom2014.html
+2014/15,Fase regular,,1,Vardar,Vardar,27,18,7,2,46,15,61,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,2,Rabotnichki,Rabotnički,27,17,4,6,43,23,55,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,3,Shkëndija,Shkëndija,27,14,5,8,49,27,47,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,4,Renova,Renova,27,12,8,7,34,27,44,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,5,Sileks,Sileks,27,8,10,9,26,34,34,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,6,Metalurg,Metalurg Skopje,27,8,9,10,31,31,33,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,7,Bregalnica Shtip,Bregalnica Štip,27,7,9,11,22,28,30,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,8,Horizont Turnovo,Horizont Turnovo,27,7,9,11,21,30,30,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,9,Pelister,Pelister,27,5,8,14,16,28,23,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,10,Teteks,Teteks,27,2,5,20,17,62,11,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Fase regular,,1,Vardar (Skopje),Vardar,27,18,7,2,46,15,61,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,2,Rabotnički (Skopje),Rabotnički,27,17,4,6,43,23,55,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,3,Shkëndija (Tetovo),Shkëndija,27,14,5,8,49,27,47,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,4,Renova (Čepčište),Renova,27,12,8,7,34,27,44,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,5,Sileks (Kratovo),Sileks,27,8,10,9,26,34,34,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,6,Metalurg (Skopje),Metalurg Skopje,27,8,9,10,31,31,33,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,7,Bregalnica 2008 (Štip),Bregalnica Štip,27,7,9,11,22,28,30,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,8,Horizont Turnovo (Turnovo),Horizont Turnovo,27,7,9,11,21,30,30,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,9,Pelister (Bitola),Pelister,27,5,8,14,16,28,23,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Fase regular,,10,Teteks (Tetovo),Teteks,27,2,5,20,17,62,11,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo do título,,1,Vardar,Vardar,32,20,9,3,56,21,69,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo do título,,2,Rabotnichki,Rabotnički,32,20,6,6,55,30,66,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo do título,,3,Shkëndija,Shkëndija,32,18,5,9,58,31,59,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo do título,,4,Renova,Renova,32,13,9,10,41,39,48,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo do título,,5,Sileks,Sileks,32,10,11,11,33,42,41,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo do título,,6,Metalurg,Metalurg Skopje,32,8,9,15,34,42,33,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo do título,,1,Vardar (Skopje),Vardar,32,20,9,3,56,21,69,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo do título,,2,Rabotnički (Skopje),Rabotnički,32,20,6,6,55,30,66,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo do título,,3,Shkëndija (Tetovo),Shkëndija,32,18,5,9,58,31,59,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo do título,,4,Renova (Čepčište),Renova,32,13,9,10,41,39,48,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo do título,,5,Sileks (Kratovo),Sileks,32,10,11,11,33,42,41,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo do título,,6,Metalurg (Skopje),Metalurg Skopje,32,8,9,15,34,42,33,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo de rebaixamento,,1,Bregalnica Shtip,Bregalnica Štip,33,13,9,11,33,29,48,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo de rebaixamento,,2,Horizont Turnovo,Horizont Turnovo,33,9,9,15,26,37,36,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo de rebaixamento,,3,Pelister,Pelister,33,7,9,17,21,35,30,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo de rebaixamento,,4,Teteks,Teteks,33,3,6,24,22,73,15,https://en.wikipedia.org/wiki/2014–15_Macedonian_First_Football_League
+2014/15,Grupo de rebaixamento,,7,Bregalnica 2008 (Štip),Bregalnica Štip,33,13,9,11,33,29,48,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo de rebaixamento,,8,Horizont Turnovo (Turnovo),Horizont Turnovo,33,9,9,15,26,37,36,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo de rebaixamento,,9,Pelister (Bitola),Pelister,33,7,9,17,21,35,30,https://www.rsssf.org/tablesf/fyrom2015.html
+2014/15,Grupo de rebaixamento,,10,Teteks (Tetovo),Teteks,33,3,6,24,22,73,15,https://www.rsssf.org/tablesf/fyrom2015.html
+2015/16,Fase regular,,1,Vardar,Vardar,27,20,5,2,59,15,65,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,2,Shkëndija,Shkëndija,27,19,6,2,62,21,63,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,3,Sileks,Sileks,27,11,7,9,32,32,40,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,4,Shkupi,Shkupi,27,9,11,7,28,25,38,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,5,Rabotnichki,Rabotnički,27,8,12,7,32,26,36,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,6,Bregalnica Shtip,Bregalnica Štip,27,9,6,12,38,43,33,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,7,Horizont Turnovo,Horizont Turnovo,27,8,9,10,32,42,33,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,8,Renova,Renova,27,8,7,12,33,37,31,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,9,Metalurg,Metalurg Skopje,27,4,4,19,20,48,16,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,10,Mladost Carev Dvor,Mladost Carev Dvor,27,5,1,21,18,65,16,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Fase regular,,1,Vardar (Skopje),Vardar,27,20,5,2,59,15,65,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,2,Shkëndija (Tetovo),Shkëndija,27,19,6,2,62,21,63,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,3,Sileks (Kratovo),Sileks,27,11,7,9,32,32,40,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,4,Shkupi (Skopje),Shkupi,27,9,11,7,28,25,38,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,5,Rabotnički (Skopje),Rabotnički,27,8,12,7,32,26,36,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,6,Bregalnica 2008 (Štip),Bregalnica Štip,27,9,6,12,38,43,33,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,7,Horizont Turnovo (Turnovo),Horizont Turnovo,27,8,9,10,32,42,33,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,8,Renova (Čepčište),Renova,27,8,7,12,33,37,31,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,9,Metalurg (Skopje),Metalurg Skopje,27,4,4,19,20,48,16,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Fase regular,,10,Mladost (Carev Dvor),Mladost Carev Dvor,27,5,1,21,18,65,16,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo do título,,1,Vardar,Vardar,32,25,5,2,67,17,80,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo do título,,2,Shkëndija,Shkëndija,32,23,6,3,74,24,75,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo do título,,3,Sileks,Sileks,32,12,8,12,35,40,44,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo do título,,4,Rabotnichki,Rabotnički,32,10,13,9,36,30,43,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo do título,,5,Bregalnica Shtip,Bregalnica Štip,32,10,8,14,42,49,38,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo do título,,6,Shkupi,Shkupi,32,9,11,12,29,34,38,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo do título,,1,Vardar (Skopje),Vardar,32,25,5,2,67,17,80,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo do título,,2,Shkëndija (Tetovo),Shkëndija,32,23,6,3,74,24,75,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo do título,,3,Sileks (Kratovo),Sileks,32,12,8,12,35,40,44,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo do título,,4,Rabotnički (Skopje),Rabotnički,32,10,13,9,36,30,43,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo do título,,5,Shkupi (Skopje),Shkupi,32,9,11,12,29,34,38,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo do título,,6,Bregalnica 2008 (Štip),Bregalnica Štip,32,10,8,14,42,49,38,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo de rebaixamento,,1,Renova,Renova,33,13,8,12,49,42,47,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo de rebaixamento,,2,Horizont Turnovo,Horizont Turnovo,33,12,10,11,45,43,46,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo de rebaixamento,,3,Metalurg,Metalurg Skopje,33,5,4,24,27,66,19,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo de rebaixamento,,4,Mladost Carev Dvor,Mladost Carev Dvor,33,6,1,26,22,81,19,https://en.wikipedia.org/wiki/2015–16_Macedonian_First_Football_League
+2015/16,Grupo de rebaixamento,,7,Renova (Čepčište),Renova,33,13,8,12,49,42,47,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo de rebaixamento,,8,Horizont Turnovo (Turnovo),Horizont Turnovo,33,12,10,11,45,43,46,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo de rebaixamento,,9,Metalurg (Skopje),Metalurg Skopje,33,5,4,24,27,66,19,https://www.rsssf.org/tablesf/fyrom2016.html
+2015/16,Grupo de rebaixamento,,10,Mladost (Carev Dvor),Mladost Carev Dvor,33,6,1,26,22,81,19,https://www.rsssf.org/tablesf/fyrom2016.html
+2016/17,Liga,,1,Vardar,Vardar,36,25,8,3,75,24,83,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,2,Shkëndija,Shkëndija,36,20,10,6,71,39,70,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,3,Rabotnički,Rabotnički,36,14,12,10,49,41,54,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,4,Pelister,Pelister,36,14,10,12,44,35,52,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,5,Renova,Renova,36,13,13,10,42,37,52,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,6,Sileks,Sileks,36,11,14,11,41,43,47,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,7,Pobeda,Pobeda,36,10,11,15,34,50,41,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,8,Shkupi,Shkupi,36,8,13,15,27,39,37,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,9,Bregalnica,Bregalnica Štip,36,4,12,20,39,69,24,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,10,Makedonija G.P.,Makedonija G.P.,36,4,11,21,35,80,23,https://en.wikipedia.org/wiki/2016–17_Macedonian_First_Football_League
+2016/17,Liga,,1,Vardar (Skopje),Vardar,36,25,8,3,75,24,83,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,2,Shkëndija (Tetovo),Shkëndija,36,20,10,6,71,39,70,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,3,Rabotnički (Skopje),Rabotnički,36,14,12,10,49,41,54,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,4,Pelister (Bitola),Pelister,36,14,10,12,44,35,52,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,5,Renova (Čepčište),Renova,36,13,13,10,42,37,52,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,6,Sileks (Kratovo),Sileks,36,11,14,11,41,43,47,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,7,Pobeda (Prilep),Pobeda,36,10,11,15,34,50,41,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,8,Shkupi (Skopje),Shkupi,36,8,13,15,27,39,37,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,9,Bregalnica 2008 (Štip),Bregalnica Štip,36,4,12,20,39,69,24,https://www.rsssf.org/tablesf/fyrom2017.html
+2016/17,Liga,,10,Makedonija GP (Skopje),Makedonija G.P.,36,4,11,21,35,80,23,https://www.rsssf.org/tablesf/fyrom2017.html
+2017/18,Liga,,1,Shkëndija,Shkëndija,36,29,4,3,101,27,91,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,2,Vardar,Vardar,36,16,8,12,53,41,56,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,3,Rabotnički,Rabotnički,36,14,10,12,50,43,52,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,4,Shkupi,Shkupi,36,13,12,11,51,46,51,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,5,Sileks,Sileks,36,13,11,12,30,37,50,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,6,Akademija Pandev,AP Brera Strumica,36,10,12,14,43,47,42,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,7,Renova,Renova,36,10,11,15,36,53,41,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,8,Pobeda,Pobeda,36,10,8,18,36,56,38,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,9,Skopje,Skopje,36,7,14,15,24,43,35,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,10,Pelister,Pelister,36,8,10,18,37,68,34,https://en.wikipedia.org/wiki/2017–18_Macedonian_First_Football_League
+2017/18,Liga,,1,Shkëndija (Tetovo),Shkëndija,36,29,4,3,101,27,91,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,2,Vardar (Skopje),Vardar,36,16,8,12,53,41,56,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,3,Rabotnički (Skopje),Rabotnički,36,14,10,12,50,43,52,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,4,Shkupi-1927 (Skopje),Shkupi,36,13,12,11,51,46,51,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,5,Sileks (Kratovo),Sileks,36,13,11,12,30,37,50,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,6,Akademija Pandev (Strumica),AP Brera Strumica,36,10,12,14,43,47,42,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,7,Renova (Čepčište),Renova,36,10,11,15,36,53,41,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,8,Pobeda (Prilep),Pobeda,36,10,8,18,36,56,38,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,9,Skopje (Skopje),Skopje,36,7,14,15,24,43,35,https://www.rsssf.org/tablesf/fyrom2018.html
+2017/18,Liga,,10,Pelister (Bitola),Pelister,36,8,10,18,37,68,34,https://www.rsssf.org/tablesf/fyrom2018.html
+2018/19,Liga,,1,Shkëndija,Shkëndija,36,24,7,5,80,29,79,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,2,Vardar,Vardar,36,17,13,6,45,23,64,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,3,Akademija Pandev,AP Brera Strumica,36,17,7,12,45,35,58,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,4,Shkupi,Shkupi,36,13,9,14,40,42,48,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,5,Makedonija G.P.,Makedonija G.P.,36,12,11,13,45,50,47,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,6,Renova,Renova,36,12,11,13,53,49,47,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,7,Rabotnički,Rabotnički,36,13,7,16,43,49,46,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,8,Sileks,Sileks,36,11,11,14,27,39,44,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,9,Belasica,Belasica,36,9,11,16,37,49,38,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,10,Pobeda,Pobeda,36,6,5,25,26,76,23,https://en.wikipedia.org/wiki/2018–19_Macedonian_First_Football_League
+2018/19,Liga,,1,Shkëndija (Tetovo),Shkëndija,36,24,7,5,80,29,79,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,2,Vardar (Skopje),Vardar,36,17,13,6,45,23,64,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,3,Akademija Pandev (Strumica),AP Brera Strumica,36,17,7,12,45,35,58,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,4,Shkupi-1927 (Skopje),Shkupi,36,13,9,14,40,42,48,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,5,Makedonija GP 1932 (Skopje),Makedonija G.P.,36,12,11,13,45,50,47,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,6,Renova (Čepčište),Renova,36,12,11,13,53,49,47,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,7,Rabotnički (Skopje),Rabotnički,36,13,7,16,43,49,46,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,8,Sileks (Kratovo),Sileks,36,11,11,14,27,39,44,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,9,Belasica (Strumica),Belasica,36,9,11,16,37,49,38,https://www.rsssf.org/tablesf/fyrom2019.html
+2018/19,Liga,,10,Pobeda (Prilep),Pobeda,36,6,5,25,26,76,23,https://www.rsssf.org/tablesf/fyrom2019.html
+2019/20,Liga,,1,Vardar,Vardar,23,13,7,3,33,14,46,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,2,Sileks,Sileks,23,10,6,7,24,21,36,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,3,Shkëndija,Shkëndija,23,10,5,8,38,20,35,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,4,Renova,Renova,23,9,4,10,25,33,31,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,5,Shkupi,Shkupi,23,7,8,8,28,28,29,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,6,Makedonija G.P.,Makedonija G.P.,23,7,8,8,24,28,29,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,7,Akademija Pandev,AP Brera Strumica,23,7,7,9,20,20,28,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,8,Rabotnički,Rabotnički,23,8,4,11,21,29,28,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,9,Borec,Borec,23,7,6,10,20,31,27,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,10,Struga,Struga,23,6,7,10,19,28,25,https://en.wikipedia.org/wiki/2019–20_Macedonian_First_Football_League
+2019/20,Liga,,1,Vardar (Skopje),Vardar,23,13,7,3,33,14,46,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,2,Sileks (Kratovo),Sileks,23,10,6,7,24,21,36,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,3,Shkëndija (Tetovo),Shkëndija,23,10,5,8,38,20,35,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,4,Renova (Čepčište),Renova,23,9,4,10,25,33,31,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,5,Shkupi-1927 (Skopje),Shkupi,23,7,8,8,28,28,29,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,6,Makedonija GP 1932 (Skopje),Makedonija G.P.,23,7,8,8,24,28,29,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,7,Akademija Pandev (Strumica),AP Brera Strumica,23,7,7,9,20,20,28,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,8,Rabotnički (Skopje),Rabotnički,23,8,4,11,21,29,28,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,9,Borec 1919 (Veles),Borec,23,7,6,10,20,31,27,https://www.rsssf.org/tablesn/nmkd2020.html
+2019/20,Liga,,10,Struga Trim & Lum (Struga),Struga,23,6,7,10,19,28,25,https://www.rsssf.org/tablesn/nmkd2020.html
+2020/21,Liga,,1,Shkëndija,Shkëndija,33,22,9,2,69,26,75,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,2,Shkupi,Shkupi,33,16,11,6,41,24,59,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,3,Struga,Struga,33,15,12,6,39,24,57,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,4,Makedonija G.P.,Makedonija G.P.,33,16,7,10,53,43,55,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,5,Rabotnički,Rabotnički,33,11,15,7,45,39,48,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,6,Pelister,Pelister,33,12,9,12,34,38,45,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,7,Akademija Pandev,AP Brera Strumica,33,12,5,16,32,36,41,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,8,Borec,Borec,33,11,7,15,32,36,40,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,9,Sileks,Sileks,33,10,6,17,49,45,36,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,10,Renova,Renova,33,8,12,13,36,46,36,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,11,Vardar,Vardar,33,7,10,16,32,60,31,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,12,Belasica,Belasica,33,4,5,24,23,68,17,https://en.wikipedia.org/wiki/2020–21_Macedonian_First_Football_League
+2020/21,Liga,,1,Shkëndija (Tetovo),Shkëndija,33,22,9,2,69,26,75,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,2,Shkupi-1927 (Skopje),Shkupi,33,16,11,6,41,24,59,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,3,Struga Trim & Lum (Struga),Struga,33,15,12,6,39,24,57,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,4,Makedonija GP 1932 (Skopje),Makedonija G.P.,33,16,7,10,53,43,55,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,5,Rabotnički (Skopje),Rabotnički,33,11,15,7,45,39,48,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,6,Pelister (Bitola),Pelister,33,12,9,12,34,38,45,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,7,Akademija Pandev (Strumica),AP Brera Strumica,33,12,5,16,32,36,41,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,8,Borec 1919 (Veles),Borec,33,11,7,15,32,36,40,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,9,Sileks (Kratovo),Sileks,33,10,6,17,49,45,36,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,10,Renova (Čepčište),Renova,33,8,12,13,36,46,36,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,11,Vardar (Skopje),Vardar,33,7,10,16,32,60,31,https://www.rsssf.org/tablesn/nmkd2021.html
+2020/21,Liga,,12,Belasica (Strumica),Belasica,33,4,5,24,23,68,17,https://www.rsssf.org/tablesn/nmkd2021.html
+2021/22,Liga,,1,Shkupi,Shkupi,33,23,7,3,66,21,76,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,2,Akademija Pandev,AP Brera Strumica,33,19,7,7,55,32,64,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,3,Shkëndija,Shkëndija,33,16,13,4,49,25,61,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,4,Makedonija G.P.,Makedonija G.P.,33,17,6,10,46,44,57,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,5,Renova,Renova,33,12,12,9,42,29,48,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,6,Struga,Struga,33,12,11,10,33,33,47,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,7,Bregalnica,Bregalnica Štip,33,12,9,12,45,47,45,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,8,Rabotnički,Rabotnički,33,13,4,16,29,35,43,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,9,Skopje,Skopje,33,9,8,16,27,45,35,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,10,Tikvesh,Tikvesh,33,9,7,17,36,38,34,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,11,Borec,Borec,33,5,6,22,25,66,21,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,12,Pelister,Pelister,33,2,8,23,16,54,14,https://en.wikipedia.org/wiki/2021–22_Macedonian_First_Football_League
+2021/22,Liga,,1,Shkupi-1927 (Skopje),Shkupi,33,23,7,3,66,21,76,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,2,Akademija Pandev (Strumica),AP Brera Strumica,33,19,7,7,55,32,64,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,3,Shkëndija (Tetovo),Shkëndija,33,16,13,4,49,25,61,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,4,Makedonija GP 1932 (Skopje),Makedonija G.P.,33,17,6,10,46,44,57,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,5,Renova (Čepčište),Renova,33,12,12,9,42,29,48,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,6,Struga Trim & Lum (Struga),Struga,33,12,11,10,33,33,47,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,7,Bregalnica 2008 (Štip),Bregalnica Štip,33,12,9,12,45,47,45,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,8,Rabotnički (Skopje),Rabotnički,33,13,4,16,29,35,43,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,9,Skopje (Skopje),Skopje,33,9,8,16,27,45,35,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,10,Tikveš 1930 (Kavadarci),Tikvesh,33,9,7,17,36,38,34,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,11,Borec 1919 (Veles),Borec,33,5,6,22,25,66,21,https://www.rsssf.org/tablesn/nmkd2022.html
+2021/22,Liga,,12,Pelister (Bitola),Pelister,33,2,8,23,16,54,14,https://www.rsssf.org/tablesn/nmkd2022.html
+2022/23,Liga,,1,Struga,Struga,30,20,8,2,53,19,68,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,2,Shkupi,Shkupi,30,17,7,6,62,27,58,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,3,Shkëndija,Shkëndija,30,16,9,5,43,23,57,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,4,Sileks,Sileks,30,13,9,8,41,34,48,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,5,Bregalnica,Bregalnica Štip,30,10,11,9,33,34,41,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,6,Tikvesh,Tikvesh,30,11,7,12,40,37,40,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,7,Makedonija G.P.,Makedonija G.P.,30,10,9,11,37,33,39,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,8,Rabotnički,Rabotnički,30,11,4,15,37,48,37,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,9,Akademija Pandev,AP Brera Strumica,30,6,10,14,34,38,28,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,10,Skopje,Skopje,30,4,10,16,17,44,22,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,11,Pobeda,Pobeda,30,3,4,23,18,78,13,https://en.wikipedia.org/wiki/2022–23_Macedonian_First_Football_League
+2022/23,Liga,,1,Struga Trim & Lum (Struga),Struga,30,20,8,2,53,19,68,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,2,Shkupi-1927 (Skopje),Shkupi,30,17,7,6,62,27,58,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,3,Shkëndija (Tetovo),Shkëndija,30,16,9,5,43,23,57,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,4,Sileks (Kratovo),Sileks,30,13,9,8,41,34,48,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,5,Bregalnica 2008 (Štip),Bregalnica Štip,30,10,11,9,33,34,41,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,6,Tikveš 1930 (Kavadarci),Tikvesh,30,11,7,12,40,37,40,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,7,Makedonija GP 1932 (Skopje),Makedonija G.P.,30,10,9,11,37,33,39,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,8,Rabotnički (Skopje),Rabotnički,30,11,4,15,37,48,37,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,9,Akademija Pandev (Strumica),AP Brera Strumica,30,6,10,14,34,38,28,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,10,Skopje (Skopje),Skopje,30,4,10,16,17,44,22,https://www.rsssf.org/tablesn/nmkd2023.html
+2022/23,Liga,,11,Pobeda (Prilep),Pobeda,30,3,4,23,18,78,13,https://www.rsssf.org/tablesn/nmkd2023.html
+2023/24,Liga,,1,Struga,Struga,33,20,4,9,56,33,64,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,2,Shkëndija,Shkëndija,33,18,10,5,55,27,64,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,3,Shkupi,Shkupi,33,17,11,5,42,23,62,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,4,Tikvesh,Tikvesh,33,12,8,13,41,40,44,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,5,Sileks,Sileks,33,10,13,10,36,40,43,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,6,Gostivar,Gostivari,33,9,15,9,32,38,42,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,7,AP Brera,AP Brera Strumica,33,11,9,13,34,33,42,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,8,Rabotnički,Rabotnički,33,12,6,15,29,34,42,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,9,Voska Sport,Voska Sport,33,10,12,11,37,41,42,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,10,Vardar,Vardar,33,10,7,16,28,43,37,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,11,Makedonija G.P.,Makedonija G.P.,33,8,5,20,29,44,29,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,12,Bregalnica,Bregalnica Štip,33,6,10,17,27,50,28,https://en.wikipedia.org/wiki/2023–24_Macedonian_First_Football_League
+2023/24,Liga,,1,Struga Trim & Lum (Struga),Struga,33,20,4,9,56,33,64,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,2,Shkëndija (Tetovo),Shkëndija,33,18,10,5,55,27,64,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,3,Shkupi-1927 (Skopje),Shkupi,33,17,11,5,42,23,62,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,4,Tikveš 1930 (Kavadarci),Tikvesh,33,12,8,13,41,40,44,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,5,Sileks (Kratovo),Sileks,33,10,13,10,36,40,43,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,6,Gostivari (Gostivar),Gostivari,33,9,15,9,32,38,42,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,7,AP Brera (Strumica),AP Brera Strumica,33,11,9,13,34,33,42,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,8,Rabotnički (Skopje),Rabotnički,33,12,6,15,29,34,42,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,9,Voska Sport (Ohrid),Voska Sport,33,10,12,11,37,41,42,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,10,Vardar (Skopje),Vardar,33,10,7,16,28,43,37,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,11,Makedonija GP 1932 (Skopje),Makedonija G.P.,33,8,5,20,29,44,29,https://www.rsssf.org/tablesn/nmkd2024.html
+2023/24,Liga,,12,Bregalnica 2008 (Štip),Bregalnica Štip,33,6,10,17,27,50,28,https://www.rsssf.org/tablesn/nmkd2024.html
+2024/25,Liga,,1,Shkëndija,Shkëndija,33,20,10,3,59,30,70,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,2,Sileks,Sileks,33,19,10,4,57,19,67,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,3,Rabotnichki,Rabotnički,33,15,11,7,38,21,56,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,4,Struga,Struga,33,13,12,8,41,37,51,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,5,Vardar,Vardar,33,12,9,12,39,37,45,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,6,Pelister,Pelister,33,10,9,14,26,38,39,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,7,Shkupi,Shkupi,33,10,8,15,47,47,38,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,8,Tikvesh,Tikvesh,33,7,13,13,25,33,34,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,9,AP Brera,AP Brera Strumica,33,9,7,17,41,56,34,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,10,Besa,Besa Dobërdoll,33,9,6,18,34,53,33,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,11,Gostivar,Gostivari,33,12,12,9,36,34,30,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,12,Voska Sport,Voska Sport,33,5,7,21,25,63,4,https://en.wikipedia.org/wiki/2024–25_Macedonian_First_Football_League
+2024/25,Liga,,1,Shkëndija (Tetovo),Shkëndija,33,20,10,3,59,30,70,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,2,Sileks (Kratovo),Sileks,33,19,10,4,57,19,67,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,3,Rabotnički (Skopje),Rabotnički,33,15,11,7,38,21,56,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,4,Struga Trim & Lum (Struga),Struga,33,13,12,8,41,37,51,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,5,Vardar (Skopje),Vardar,33,12,9,12,39,37,45,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,6,Pelister (Bitola),Pelister,33,10,9,14,26,38,39,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,7,Shkupi-1927 (Skopje),Shkupi,33,10,8,15,47,47,38,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,8,Tikveš 1930 (Kavadarci),Tikvesh,33,7,13,13,25,33,34,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,9,AP Brera (Strumica),AP Brera Strumica,33,9,7,17,41,56,34,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,10,Besa 1976 (Dobri Dol),Besa Dobërdoll,33,9,6,18,34,53,33,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,11,-.Gostivari (Gostivar),Gostivari,33,12,12,9,36,34,30,https://www.rsssf.org/tablesn/nmkd2025.html
+2024/25,Liga,,12,-.Voska Sport (Ohrid),Voska Sport,33,5,7,21,25,63,4,https://www.rsssf.org/tablesn/nmkd2025.html
+2025/26,Liga,,1,Vardar,Vardar,33,26,5,2,80,21,83,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,2,Shkëndija,Shkëndija,33,23,5,5,67,30,74,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,3,Struga,Struga,33,19,5,9,68,28,62,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,4,Sileks,Sileks,33,16,5,12,59,36,53,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,5,Tikvesh,Tikvesh,33,14,6,13,59,47,48,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,6,Arsimi,Arsimi,33,13,7,13,50,53,46,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,7,Bashkimi,Bashkimi,33,11,9,13,40,54,42,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,8,Pelister,Pelister,33,10,10,13,40,42,40,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,9,Brera,AP Brera Strumica,33,10,10,13,46,56,40,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,10,Makedonija G.P.,Makedonija G.P.,33,9,7,17,42,57,34,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,11,Rabotnički,Rabotnički,33,9,6,18,45,58,33,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,12,Shkupi,Shkupi,33,0,1,32,15,130,1,https://en.wikipedia.org/wiki/2025–26_Macedonian_First_Football_League
+2025/26,Liga,,1,Vardar (Skopje),Vardar,33,26,5,2,80,21,83,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,2,Shkëndija (Tetovo),Shkëndija,33,23,5,5,67,30,74,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,3,Struga Trim & Lum (Struga),Struga,33,19,5,9,68,28,62,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,4,Sileks (Kratovo),Sileks,33,16,5,12,59,36,53,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,5,Tikveš 1930 (Kavadarci),Tikvesh,33,14,6,13,59,47,48,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,6,Arsimi (Chegran),Arsimi,33,13,7,13,50,53,46,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,7,Bashkimi 1947 (Kumanovo),Bashkimi,33,11,9,13,40,54,42,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,8,Pelister (Bitola),Pelister,33,10,10,13,41,42,40,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,9,AP Brera (Strumica),AP Brera Strumica,33,10,10,13,46,56,40,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,10,Makedonija GP 1932 (Skopje),Makedonija G.P.,33,9,7,17,42,57,34,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,11,Rabotnički (Skopje),Rabotnički,33,9,6,18,45,58,33,https://www.rsssf.org/tablesn/nmkd2026.html
+2025/26,Liga,,12,Shkupi-1927 (Skopje),Shkupi,33,0,1,32,15,130,1,https://www.rsssf.org/tablesn/nmkd2026.html

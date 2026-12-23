@@ -1,0 +1,152 @@
+{{Infobox football league season
+| name        = [[Kategoria Superiore|Albanian National Championship]]
+| season      = 1936
+| champions   = [[KF Tirana]]
+| prev_season = [[1934 Albanian National Championship|1934]]
+| next_season = [[1937 Albanian National Championship|1937]]
+}}
+The '''1936 Albanian National Championship''' was the sixth season of the [[Kategoria Superiore|Albanian National Championship]], the top professional league for [[association football]] clubs, since its establishment in 1930.
+
+==Overview==
+It was contested by 8 teams, and [[KF Tirana]] won the championship.
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|update=complete
+|source=[http://www.rsssf.org/tablesa/alba36.html RSSSF.org]
+
+<!--Update team positions here-->
+|team1=TIR |team2=VLL |team3=BES |team4=SKE |team5=DRR |team6=DRA |team7=IQ |team8=BE
+
+<!--Update team qualifications here (defined below)-->
+|result1=C
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|win_BE =3 |draw_BE =2|loss_BE =9|gf_BE =12|ga_BE =24
+|win_BES=4 |draw_BES=5|loss_BES=5|gf_BES=21|ga_BES=22
+|win_DRA=4 |draw_DRA=1|loss_DRA=9|gf_DRA=11|ga_DRA=31
+|win_DRR=3 |draw_DRR=5|loss_DRR=6|gf_DRR=14|ga_DRR=19
+|win_IQ =3 |draw_IQ =3|loss_IQ =8|gf_IQ =14|ga_IQ =35
+|win_SKE=5 |draw_SKE=4|loss_SKE=5|gf_SKE=20|ga_SKE=18
+|win_TIR=11|draw_TIR=3|loss_TIR=0|gf_TIR=50|ga_TIR=8
+|win_VLL=10|draw_VLL=3|loss_VLL=1|gf_VLL=27|ga_VLL=12
+
+<!--Team definitions (wikilinks in table)-->
+|name_BE =[[KF Elbasani|Bashkimi Elbasanas]]
+|name_BES=[[Besa Kavajë|Besa]]
+|name_DRA=[[KF Pogradeci|Dragoj]]
+|name_DRR=[[KF Teuta Durrës|Durrësi]]
+|name_IQ =[[Flamurtari Vlorë|Ismail Qemali]]
+|name_SKE=[[KF Skënderbeu Korçë|Skënderbeu]]
+|name_TIR=[[KF Tirana|Tirana]]
+|name_VLL=[[KF Vllaznia Shkodër|Vllaznia]]
+
+<!--Team status-->
+|status_TIR=C
+
+<!--Table settings and rules-->
+|use_goal_ratio=y
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+
+<!-- Points -->
+|winpoints=2
+
+<!--Qualification and relegation column definitions-->
+|col_C=green1|text_C=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=BEL|team2=BES|team3=DRA|team4=DUR|team5=IQE
+|team6=SKË|team7=TIR|team8=VLL
+
+|name_TIR=[[KF Tirana|Tirana]]
+|match_TIR_VLL=4–1
+|match_TIR_BES=3–1
+|match_TIR_DUR=2–0
+|match_TIR_SKË=5–0
+|match_TIR_IQE=11–0
+|match_TIR_BEL=3–0
+|match_TIR_DRA=3–0
+
+|name_VLL=[[KF Vllaznia Shkodër|Vllaznia]]
+|match_VLL_TIR=2–2
+|match_VLL_BES=2–0
+|match_VLL_DUR=1–1
+|match_VLL_SKË=2–0
+|match_VLL_IQE=4–2
+|match_VLL_BEL=2–0
+|match_VLL_DRA=4–1
+
+|name_BES=[[Besa Kavajë|Besa]]
+|match_BES_TIR=0–3
+|match_BES_VLL=1–1
+|match_BES_DUR=1–1
+|match_BES_SKË=2–1
+|match_BES_IQE=4–0
+|match_BES_BEL=3–1
+|match_BES_DRA=1–1
+
+|name_DUR=[[KF Teuta Durrës|Durrësi]]
+|match_DUR_TIR=1–4
+|match_DUR_VLL=0–1
+|match_DUR_BES=1–1
+|match_DUR_SKË=2–2
+|match_DUR_IQE=2–1
+|match_DUR_BEL=2–0
+|match_DUR_DRA=2–0
+
+|name_SKË=[[KF Skënderbeu Korçë|Skënderbeu]]
+|match_SKË_TIR=0–0
+|match_SKË_VLL=0–2
+|match_SKË_BES=0–2
+|match_SKË_DUR=2–0
+|match_SKË_IQE=6–0
+|match_SKË_BEL=1–0
+|match_SKË_DRA=4–0
+
+|name_IQE=[[Flamurtari Vlorë|Ismail Qemali]]
+|match_IQE_TIR=2–2
+|match_IQE_VLL=0–1
+|match_IQE_BES=3–1
+|match_IQE_DUR=1–1
+|match_IQE_SKË=0–0
+|match_IQE_BEL=2–0
+|match_IQE_DRA=1–2
+
+|name_BEL=[[KF Elbasani|Bashkimi Elbasanas]]
+|match_BEL_TIR=1–3
+|match_BEL_VLL=1–2
+|match_BEL_BES=2–2
+|match_BEL_DUR=1–0
+|match_BEL_SKË=2–2
+|match_BEL_IQE=0–2
+|match_BEL_DRA=2–0
+
+|name_DRA=[[KF Pogradeci|Dragoj]]
+|match_DRA_TIR=0–5
+|match_DRA_VLL=0–2
+|match_DRA_BES=3–0
+|match_DRA_DUR=2–1
+|match_DRA_SKË=1–4
+|match_DRA_IQE=1–0
+|match_DRA_BEL=0–2
+
+|update=complete
+|source=[http://www.rsssf.org/tablesa/alba36.html RSSSF.org]
+}}
+
+==References==
+*[http://www.giovanniarmillotta.it/albania/calcio/alba36.html Albania - List of final tables (RSSSF)] {{Webarchive|url=https://web.archive.org/web/20111009084956/http://www.giovanniarmillotta.it/albania/calcio/alba36.html |date=2011-10-09 }}
+
+{{Albanian Superliga seasons |state=autocollapse}}
+{{1935–36 in European Football (UEFA)}}
+{{1936–37 in European Football (UEFA)}}
+
+[[Category:Kategoria Superiore seasons]]
+[[Category:1936 in Albanian football|1]]
+[[Category:1935–36 in European men's top-tier association football leagues|Albania]]
+[[Category:1936–37 in European men's top-tier association football leagues|Albania]]
+{{Albania-footy-competition-stub}}

@@ -1,0 +1,59 @@
+{{Short description|Faroese football league season}}
+Statistics of [[Faroe Islands Premier League|Meistaradeildin]] in the 1960 season.
+
+==Overview==
+It was contested by 4 teams, and [[Havnar Bóltfelag]] won the championship.
+
+==League table==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|res_col_header=QR
+|winpoints=2
+
+|team1=HB|name_HB=[[Havnar Bóltfelag]]
+|team2=B36|name_B36=[[B36 Tórshavn]]
+|team3=KÍ|name_KÍ=[[KÍ Klaksvík]]
+|team4=TB|name_TB=[[TB Tvøroyri]]
+|win_HB=4|draw_HB=1|loss_HB=1|gf_HB=13|ga_HB=8
+|win_B36=2|draw_B36=3|loss_B36=1|gf_B36=12|ga_B36=11
+|win_KÍ=2|draw_KÍ=2|loss_KÍ=2|gf_KÍ=11|ga_KÍ=7
+|win_TB=1|draw_TB=0|loss_TB=5|gf_TB=6|ga_TB=16
+|update=complete|source=
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=B36|team2=HB|team3=KÍ|team4=TB
+
+|name_B36=[[B36 Tórshavn]]
+|match_B36_HB=1–5
+|match_B36_KÍ=1–1
+|match_B36_TB=3–1
+
+|name_HB=[[Havnar Bóltfelag|HB]]
+|match_HB_B36=1–1
+|match_HB_KÍ=0–3
+|match_HB_TB=5–3
+
+|name_KÍ=[[KÍ Klaksvík|KÍ]]
+|match_KÍ_B36=3–3
+|match_KÍ_HB=0–1
+|match_KÍ_TB=3–0
+
+|name_TB=[[TB Tvøroyri|TB]]
+|match_TB_B36=0–3
+|match_TB_HB=0–1
+|match_TB_KÍ=2–1
+
+|update=complete|source=[https://www.rsssf.org/tablesf/farchamp.html rsssf.com]
+}}
+
+==References==
+*[https://www.rsssf.org/tablesf/farchamp.html RSSSF]
+
+{{Faroe Islands Premier League Football seasons}}
+{{1959–60 in European football (UEFA)}}
+{{1960–61 in European football (UEFA)}}
+
+[[Category:Meistaradeildin seasons]]
+[[Category:1960 in European association football leagues|Faroe]]

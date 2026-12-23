@@ -1138,6 +1138,216 @@ MANUAL: dict[str, str | None] = {
     "game against Posušje":
         "Sloboda: 3 pontos a menos porque os jogadores deixaram o campo em protesto contra a arbitragem no jogo com o "
         "Posušje",
+    # Kosovo (kvx-1)
+    "FC Prishtina deducted 6 points, for not playing against Kosova Vushtrri in the 33rd round according to "
+    "borozani.com":
+        "Prishtina com 6 pontos a menos, por não ter jogado contra o Kosova Vushtrri na 33ª rodada, segundo o "
+        "borozani.com",
+    "Ranked on head-to-head points (goal difference): Gjilani 5 (+1), Dukagjini 5 (–1)":
+        "Classificados pelos pontos no confronto direto (saldo de gols): Gjilani 5 (+1), Dukagjini 5 (–1)",
+    # Finlândia (fin-1)
+    "Because of the tie between two top teams, a replay match was played between HIFK Helsinki and TPS Turku. "
+    "HIFK Helsinki won the match 4–1":
+        "Por causa do empate entre os dois primeiros, houve um jogo extra entre o HIFK e o TPS; o HIFK venceu "
+        "por 4–1",
+    # Cazaquistão (kaz-1)
+    "Aktobe had six points deducted on 18 February 2019 as a punishment for unpaid debts to former player Dele "
+    "Adeleye. On 14 March 2019, Aktobe were handed a further six point deduction for unpaid debts to former "
+    "player Nemanja Nikolić":
+        "o Aktobe perdeu 6 pontos em 18/02/2019, por dívidas com o ex-jogador Dele Adeleye; em 14/03/2019, "
+        "perdeu mais 6, por dívidas com o ex-jogador Nemanja Nikolić",
+    "Aktobe had six points deducted on 27 April 2018 as a punishment for unpaid debts to former player Danilo "
+    "Neco":
+        "o Aktobe perdeu 6 pontos em 27/04/2018, por dívidas com o ex-jogador Danilo Neco",
+    "Akzhayik were penalized with two technical losses, due to not paying player salaries":
+        "o Akzhayik foi punido com duas derrotas técnicas, por não pagar os salários dos jogadores",
+    "Astana began the season as \"Lokomotiv Astana\" before being renamed in May 2011":
+        "o Astana começou a temporada como \"Lokomotiv Astana\" e mudou de nome em maio de 2011",
+    "Astana were docked three points for not paying transfer money to Okzhetpes and Alma-Ata, and for not paying "
+    "salary to former manager Aleksandr Irkhin":
+        "o Astana perdeu 3 pontos por não pagar transferências ao Okzhetpes e ao Alma-Ata e o salário do "
+        "ex-técnico Aleksandr Irkhin",
+    "Atyrau started the season with –9 points as a punishment for unpaid debts to former manager Zoran "
+    "Filipović. On 24 April 2017, Atyrau had six points returned to after they cleared their debt to Filipović, "
+    "with three points retained due to debts to Jonathas":
+        "o Atyrau começou a temporada com -9 pontos, por dívidas com o ex-técnico Zoran Filipović; em "
+        "24/04/2017, recebeu 6 pontos de volta, depois de pagar Filipović, e ficaram os 3 de punição pelas "
+        "dívidas com Jonathas",
+    "Atyrau were penalized with a technical loss due to fielding an in-eligible player":
+        "o Atyrau foi punido com uma derrota técnica por escalar um jogador irregular",
+    "Championship was decided in a decision game":
+        "o título foi decidido num jogo de desempate",
+    "CSKA Kairat deducted 3 points for not paying participation fee":
+        "o CSKA Kairat perdeu 3 pontos por não pagar a taxa de inscrição",
+    "Ekibastuzets were expelled from the Premier League for Match fixing, and as a result Okzheptes spared "
+    "relegation":
+        "o Ekibastuzets foi expulso da Premier Liga por manipulação de resultados, e com isso o Okzhetpes "
+        "escapou do rebaixamento",
+    "Esil were deducted 6 points due to a violation of transfer rules, whilst their last four games were awarded "
+    "as technical losses due to being suspended on 23 October":
+        "o Esil perdeu 6 pontos por violar as regras de transferência, e os últimos quatro jogos dele foram "
+        "dados como derrotas técnicas, depois da suspensão de 23 de outubro",
+    "Head-to-head record; Taraz–Akzhayik 0–1, Akzhayik–Taraz 2–1, Akzhayik–Taraz 2–0, Taraz–Akzhayik 2–1":
+        "confronto direto: Taraz 0-1 Akzhayik, Akzhayik 2-1 Taraz, Akzhayik 2-0 Taraz, Taraz 2-1 Akzhayik",
+    "Irtysh were penalized with two technical losses due to fielding an in-eligible player":
+        "o Irtysh foi punido com duas derrotas técnicas por escalar um jogador irregular",
+    "Kairat were docked three points for not paying back existing debts in a timely manner":
+        "o Kairat perdeu 3 pontos por não pagar dívidas no prazo",
+    "Kaisar were penalized with ten technical losses, due to leaving a match unfinished":
+        "o Kaisar foi punido com dez derrotas técnicas, por abandonar um jogo antes do fim",
+    "Kyzylzhar were docked seven points due to unpaid debts to FFK":
+        "o Kyzylzhar perdeu 7 pontos por dívidas com a federação",
+    "Okzhetpes were penalized with a technical loss (0-3), due to fielding an ineligible player":
+        "o Okzhetpes foi punido com uma derrota técnica (0-3) por escalar um jogador irregular",
+    "On 16 November 2008 FFK board decided not to change the competition format for the 2009 season, what meant "
+    "that it would feature the same number of teams (16). Since there were four teams originally scheduled to be "
+    "relegated at the end of the season, the board decided to save from relegation Esil Bogatyr (due to higher "
+    "number of points) and Vostok (due to importance of the team for the development of football in the East "
+    "region of Kazakhstan). However, after two withdrawals the 2009 season features 14 teams":
+        "em 16/11/2008 a federação decidiu manter o formato em 2009, com 16 clubes; dos quatro que iam cair, "
+        "salvou o Esil Bogatyr (pelo número de pontos) e o Vostok (pela importância do clube para o futebol no "
+        "leste do Cazaquistão); depois de duas desistências, 2009 teve 14 clubes",
+    "On 2 October 2008, the FFK revisited their decisions upon Shakhter and Vostok for playing a fixed match "
+    "from 16 September 2008. Shakhter were docked nine points while Vostok were immediately expelled from the "
+    "competition. The result of the game in question has been cancelled and all remaining Vostok games were "
+    "counted as won by 3–0 for their opponents. The expulsion of Vostok from Kazakhstan Cup 2008 has been revoked":
+        "em 02/10/2008 a federação reviu as punições do Shakhter e do Vostok pelo jogo manipulado de 16/09/2008: "
+        "o Shakhter perdeu 9 pontos e o Vostok foi expulso na hora; o resultado do jogo foi anulado e os jogos "
+        "restantes do Vostok foram dados por 3-0 aos adversários; a expulsão do Vostok da Copa do Cazaquistão de "
+        "2008 foi revogada",
+    "Taraz had six points deducted as a punishment for unpaid debts to former player Obiora Odita":
+        "o Taraz perdeu 6 pontos por dívidas com o ex-jogador Obiora Odita",
+    "Tobol have had 3 point(s) deducted":
+        "o Tobol perdeu 3 pontos",
+    "Vostok and Kazakhmys were both deducted three points due to unpaid debts to FFK":
+        "o Vostok e o Kazakhmys perderam 3 pontos cada, por dívidas com a federação",
+    "Zhenis deducted 3 points due to a violation of transfer rules":
+        "o Zhenis perdeu 3 pontos por violar as regras de transferência",
+    "Zhetysu and Akmola were initially relegated, but were later re-accepted to the league":
+        "o Zhetysu e o Akmola tinham caído, mas depois foram aceitos de volta na liga",
+    "Zhetysu had three points deducted on 10 March 2021 as a punishment for the unavailability of their "
+    "nominated reserve stadium for their second match-day fixture":
+        "o Zhetysu perdeu 3 pontos em 10/03/2021 porque o estádio reserva indicado por ele não estava disponível "
+        "para o jogo da 2ª rodada",
+    # Moldávia (mda-1)
+    "According to section 10.5 of the Moldovan Football Championship Regulations, 2015-2016 Edition, an extra "
+    "match was played to determine the Moldovan champions. The match was played on 29 May 2016 and was won by "
+    "Sheriff Tiraspol who became league champions":
+        "pelo artigo 10.5 do regulamento do campeonato de 2015/16, houve um jogo extra pelo título, em "
+        "29/05/2016, vencido pelo Sheriff Tiraspol, que ficou com o título",
+    "According to section 10.5 of the Moldovan Football Championship Regulations, 2016-2017 Edition, an extra "
+    "match was played to determine the Moldovan champions. The match was played on 30 May 2017 and was won by "
+    "Sheriff Tiraspol who became league champions":
+        "pelo artigo 10.5 do regulamento do campeonato de 2016/17, houve um jogo extra pelo título, em "
+        "30/05/2017, vencido pelo Sheriff Tiraspol, que ficou com o título",
+    "Constructorul changed name to Constructorul-93 and were relocated from Chișinău to Cioburciu":
+        "o Constructorul passou a se chamar Constructorul-93 e mudou-se de Chișinău para Cioburciu",
+    "Constructorul-93 changed name to FC Tiraspol and were relocated from Cioburciu to Tiraspol":
+        "o Constructorul-93 passou a se chamar FC Tiraspol e mudou-se de Cioburciu para Tiraspol",
+    "Dinamo-Auto had 6 points deducted for match-fixing allegations":
+        "Dinamo-Auto: 6 pontos a menos, por suspeita de manipulação de resultados",
+    "Florești had 6 points deducted for alleged match-fixing":
+        "Florești: 6 pontos a menos, por suspeita de manipulação de resultados",
+    "Goal difference: Petrocub : +11, Bălți : +9":
+        "saldo de gols: Petrocub +11, Bălți +9",
+    "ISK: 4 pts, +0 gl; OLI: 4 pts, +0 gl":
+        "confronto direto: Iskra-Stal 4 pontos, saldo 0; Olimpia 4 pontos, saldo 0",
+    "NIS: 4 pts, +0 gl; SFÎ: 4 pts, +0 gl":
+        "confronto direto: Nistru 4 pontos, saldo 0; Sfîntul Gheorghe 4 pontos, saldo 0",
+    "Newly promoted side Petrocub-Condor from Sărata Galbenă changed name to FC Hîncești and relocated to "
+    "Hîncești":
+        "o Petrocub-Condor, de Sărata Galbenă, recém-promovido, passou a se chamar FC Hîncești e mudou-se para "
+        "Hîncești",
+    "Rapid Ghidighici were deducted two points because of debts owed to players Ovidiu Mendizov and Vladimir "
+    "Livșiț":
+        "Rapid Ghidighici: 2 pontos a menos, por dívidas com os jogadores Ovidiu Mendizov e Vladimir Livșiț",
+    "Sportul Studențesc (Chișinău) merged with Universul (Trușeni) to form Unisport (Chișinău)":
+        "o Sportul Studențesc (Chișinău) fundiu-se com o Universul (Trușeni) e formou o Unisport (Chișinău)",
+    "Spumante Cricova were expelled from the championship after their second failure to show up for a match (in "
+    "round 21 at Attila); they had disappeared at the end of the season":
+        "o Spumante Cricova foi expulso do campeonato depois de faltar pela 2ª vez a um jogo (na 21ª rodada, "
+        "contra o Attila) e acabou no fim da temporada",
+    "Tighina (Bender) changed name to Dinamo (they are now the police team)":
+        "o Tighina (Bender) passou a se chamar Dinamo (agora é o time da polícia)",
+    "Victoria Cahul are exempt from relegation (because of the bus accident in round 9 on the way to Bălți)":
+        "Victoria Cahul isento do rebaixamento (pelo acidente de ônibus a caminho de Bălți, na 9ª rodada)",
+    # Albânia (alb-1)
+    "Tied on head to head points. Head to head goal difference: Egnatia +3, Elbasani –3":
+        "Empatados nos pontos do confronto direto. Saldo de gols no confronto direto: Egnatia +3, Elbasani –3",
+    "Albania Tabak were changed name back to Sopoti during the interruption":
+        "O Albania Tabak voltou ao nome de Sopoti durante a interrupção",
+    "Bylis was excluded from the league and relegated to the Albanian First Division for the next season, after "
+    "a violent incident during a match against Laçi in the 24th round":
+        "Bylis excluído da liga e mandado para a 2ª divisão na temporada seguinte, depois de um incidente "
+        "violento no jogo contra o Laçi na 24ª rodada",
+    "Dinamo Tirana were deducted three points for not paying Dario Bodrušić":
+        "Dinamo Tirana com 3 pontos a menos, por não ter pago Dario Bodrušić",
+    "Elbasani were deducted three points for unpaid salaries to former player Darko Perić":
+        "Elbasani com 3 pontos a menos, por salários não pagos ao ex-jogador Darko Perić",
+    "Flamurtari were deducted four points for the crowd trouble in the last round":
+        "Flamurtari com 4 pontos a menos, pela confusão da torcida na última rodada",
+    "Flamurtari were deducted six points for failing to fulfill financial obligations":
+        "Flamurtari com 6 pontos a menos, por não cumprir obrigações financeiras",
+    "Flamurtari were deducted three points for leaving a match without finishing it":
+        "Flamurtari com 3 pontos a menos, por ter abandonado um jogo antes do fim",
+    "Flamurtari, Dinamo Tirana and 17 Nëntori were deducted three points":
+        "Flamurtari, Dinamo Tirana e 17 Nëntori com 3 pontos a menos",
+    "Kamza was excluded from the league and relegated to the Kategoria e Dytë for the next season, after a "
+    "violent incident during a match against Laçi in the 24th round":
+        "Kamza excluído da liga e mandado para a Kategoria e Dytë na temporada seguinte, depois de um incidente "
+        "violento no jogo contra o Laçi na 24ª rodada",
+    "Kastrioti were deducted three points because their players voluntarily left the pitch before the end of the "
+    "match":
+        "Kastrioti com 3 pontos a menos, porque os jogadores deixaram o campo antes do fim do jogo",
+    "Laçi were deducted six points for crowd trouble":
+        "Laçi com 6 pontos a menos, por confusão da torcida",
+    "Pogradeci were deducted three points for crowd trouble":
+        "Pogradeci com 3 pontos a menos, por confusão da torcida",
+    "Ranked on head-to-head points (goal difference): Tirana 5 (+1), Teuta 5 (–1)":
+        "Classificados pelos pontos no confronto direto (saldo de gols): Tirana 5 (+1), Teuta 5 (–1)",
+    "Ranked on head-to-head points: Egnatia 6, Partizani 3":
+        "Classificados pelos pontos no confronto direto: Egnatia 6, Partizani 3",
+    "Shqiponja were withdrew before start of the final phase":
+        "O Shqiponja desistiu antes do início da fase final",
+    # Macedônia do Norte (mkd-1)
+    "Vardar were deducted 3 points and fined 48,000 German marks for fielding a suspended player in the match "
+    "against Sloga Jugomagnat in the 1st round":
+        "3 pontos a menos e multa de 48.000 marcos alemães por escalar um jogador suspenso no jogo com o Sloga "
+        "Jugomagnat na 1ª rodada",
+    "Bregalnica Shtip were withdraw from First League after 18th round due to unknown reasons. Their matches "
+    "from 14th round onwards were annulled":
+        "saiu da 1ª divisão depois da 18ª rodada, por motivos desconhecidos; os jogos dele desde a 14ª rodada "
+        "foram anulados",
+    "Bregalnica Delchevo were deducted three points for not showing up for the match against Napredok in the 8th "
+    "round":
+        "3 pontos a menos por não ter ido ao jogo com o Napredok na 8ª rodada",
+    "Cementarnica 55 were deducted three points for walking off at the match against Sileks in the 32nd round":
+        "3 pontos a menos por abandonar o campo no jogo com o Sileks na 32ª rodada",
+    "Horizont Turnovo were deducted three points for not showing up for the match against Metalurg in the 14th "
+    "round":
+        "3 pontos a menos por não ter ido ao jogo com o Metalurg na 14ª rodada",
+    "Vardar were deducted three points for not showing up for the match against Metalurg in the 18th round":
+        "3 pontos a menos por não ter ido ao jogo com o Metalurg na 18ª rodada",
+    "Makedonija G.P. and Sloga Jugomagnat were suspended and expelled from Prva Liga for not appearing in two "
+    "consecutive matches in the championship. Their matches from the 12th round onwards were expunged":
+        "o Makedonija G.P. e o Sloga Jugomagnat foram suspensos e excluídos da Prva Liga por não irem a dois "
+        "jogos seguidos; os jogos deles desde a 12ª rodada foram anulados",
+    "Vardar were deducted three points for not showing up at the match against Turnovo in 4th round":
+        "3 pontos a menos por não ter ido ao jogo com o Turnovo na 4ª rodada",
+    "Shkëndija were deducted three points for leaving the pitch in the match against Teteks in the 19th round":
+        "3 pontos a menos por abandonar o campo no jogo com o Teteks na 19ª rodada",
+    "Gostivar were deducted 9 points due to the leaving of pitch at the 29th round match against Rabotnički. "
+    "Later the club withdrew their participation. Since the club failed to appear for the second time in a row, "
+    "a further nine points were deducted":
+        "9 pontos a menos por abandonar o campo no jogo com o Rabotnički na 29ª rodada; depois, o clube "
+        "abandonou o campeonato e, por não ir ao jogo pela segunda vez seguida, perdeu mais 9 pontos",
+    "Voska Sport were deducted 9 points due to the leaving of pitch at the 28th round match against Vardar. "
+    "Later the club withdrew their participation. Since the club failed to appear for the second time in a row, "
+    "a further nine points were deducted":
+        "9 pontos a menos por abandonar o campo no jogo com o Vardar na 28ª rodada; depois, o clube abandonou o "
+        "campeonato e, por não ir ao jogo pela segunda vez seguida, perdeu mais 9 pontos",
+    "Pobeda were suspended and expelled from Prva Liga. All their matches were expunged":
+        "suspenso e excluído da Prva Liga; todos os jogos dele foram anulados",
 }
 
 

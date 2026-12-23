@@ -1,0 +1,71 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.uefa.com/memberassociations/association=kaz/domesticleague/standings/index.html UEFA], [https://www.soccerway.com/kazakhstan/premier-league-2019/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=AST |team2=KRT |team3=ORD |team4=TOB |team5=ZHE |team6=KSR |team7=OKZ |team8=IRT |team9=SHA |team10=TAR |team11=ATY |team12=AKT
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result6=EL2Q |result10=RPO |result11=REL |result12=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKT=7 |draw_AKT=6 |loss_AKT=20|gf_AKT=35|ga_AKT=75<!-- Aktobe -->
+|win_AST=22|draw_AST=3 |loss_AST=8 |gf_AST=67|ga_AST=28<!-- Astana -->
+|win_ATY=6 |draw_ATY=8 |loss_ATY=19|gf_ATY=25|ga_ATY=58<!-- Atyrau -->
+|win_IRT=11|draw_IRT=4 |loss_IRT=18|gf_IRT=30|ga_IRT=45<!-- Irtysh Pavlodar -->
+|win_KRT=22|draw_KRT=2 |loss_KRT=9 |gf_KRT=65|ga_KRT=32<!-- Kairat -->
+|win_KSR=12|draw_KSR=6 |loss_KSR=15|gf_KSR=37|ga_KSR=43<!-- Kaisar -->
+|win_OKZ=11|draw_OKZ=7 |loss_OKZ=15|gf_OKZ=44|ga_OKZ=49<!-- Okzhetpes -->
+|win_ORD=19|draw_ORD=8 |loss_ORD=6 |gf_ORD=52|ga_ORD=24<!-- Ordabasy -->
+|win_SHA=9 |draw_SHA=8 |loss_SHA=16|gf_SHA=40|ga_SHA=47<!-- Shakhter Karagandy -->
+|win_TAR=7 |draw_TAR=8 |loss_TAR=18|gf_TAR=28|ga_TAR=60<!-- Taraz -->
+|win_TOB=19|draw_TOB=6 |loss_TOB=8 |gf_TOB=45|ga_TOB=27<!-- Tobol -->
+|win_ZHE=16|draw_ZHE=8 |loss_ZHE=9 |gf_ZHE=45|ga_ZHE=25<!-- Zhetysu -->
+
+<!--Head-to-head-->
+
+<!-- Points modification -->
+|startpoints_AKT=-12
+
+<!--Team definitions (wikili″″nks in table)-->
+|name_AKT=[[FC Aktobe|Aktobe]]
+|name_AST=[[FC Astana|Astana]]
+|name_ATY=[[FC Atyrau|Atyrau]]
+|name_IRT=[[FC Irtysh Pavlodar|Irtysh Pavlodar]]
+|name_KRT=[[FC Kairat|Kairat]]
+|name_KSR=[[FC Kaisar|Kaisar]]
+|name_OKZ=[[FC Okzhetpes|Okzhetpes]]
+|name_ORD=[[FC Ordabasy|Ordabasy]]
+|name_SHA=[[FC Shakhter Karagandy|Shakhter Karagandy]]
+|name_TAR=[[FC Taraz|Taraz]]
+|name_TOB=[[FC Tobol|Tobol]]
+|name_ZHE=[[FC Zhetysu|Zhetysu]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Matches won; 4) Goals scored; 5) Away goals scored; 6) Head-to-head points; 7) Head-to-head matches won; 8) Head-to-head goal difference; 9) Head-to-head goals scored; 10) Head-to-head away goals scored; 11) Draw.<ref>{{cite web|url=https://www.pflk.kz/userfiles/premier_liga_2018.pdf|title=РЕГЛАМЕНТ ЧЕМПИОНАТА РЕСПУБЛИКИ КАЗАХСТАН ПО ФУТБОЛУ СРЕДИ КЛУБОВ ПРЕМЬЕР-ЛИГИ НА 2018 год|trans-title=Regulations of the Championship of the Republic of Kazakhstan on football among clubs of the prime league for 2018|work=[[Kazakhstan Premier League]]|language=ru|access-date=11 November 2018}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for the [[2020–21 UEFA Champions League#First qualifying round|Champions League first qualifying round]]
+|col_EL2Q=blue1  |text_EL2Q=Qualification for the [[2020–21 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_EL1Q=blue2  |text_EL1Q=Qualification for the [[2020–21 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_RPO= red2 |text_RPO=Qualification for the [[2019 Kazakhstan Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1 |text_REL=Relegation to the [[Kazakhstan First Division]]
+
+|note_AKT=Aktobe had six points deducted on 18 February 2019 as a punishment for unpaid debts to former player [[Dele Adeleye]].<ref>{{cite web|title=С «Актобе» официально снято 6 очков |url=https://www.sports.kz/news/s-aktobe-ofitsialno-snyato-6-ochkov |website=sports.kz|publisher=Sports KZ|access-date=18 February 2019|language=ru|date=18 February 2019}}</ref> On 14 March 2019, Aktobe were handed a further six point deduction for unpaid debts to former player [[Nemanja Nikolić (footballer, born 1992)|Nemanja Nikolić]].<ref>{{cite web |title=FIFA снимает с ФК Актобе 6 очков |url=https://pflk.kz/rus/news/5137#league=2 |website=pflk.kz/ |publisher=Kazakhstan Professional Football League |access-date=15 March 2019 |language=ru |date=14 March 2019}}</ref>
+
+|status_AST=C
+|status_TAR=O
+|status_ATY=R
+|status_AKT=R
+
+|note_res_EL2Q=[[FC Kaisar|Kaisar]] qualified for the [[2020–21 UEFA Europa League#Second qualifying round|Europa League second qualifying round]] by winning the [[2019 Kazakhstan Cup]].
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Kazakhstan football standings templates]]
+[[Category:2019 association football standings in Europe templates|Kazakhstan]]
+</noinclude>

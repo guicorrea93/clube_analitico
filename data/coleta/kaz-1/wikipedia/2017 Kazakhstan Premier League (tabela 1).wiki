@@ -1,0 +1,73 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.uefa.com/memberassociations/association=kaz/domesticleague/standings/index.html UEFA], [https://www.soccerway.com/kazakhstan/premier-league-2017/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=AST |team2=KRT |team3=ORD |team4=IRT |team5=TOB |team6=KSR |team7=SHA |team8=ATY |team9=AKT |team10=AKZ |team11=TAR |team12=OKZ
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Qcup |result4=EL1Q|result5=EL1Q |result10=RPO |result11=REL |result12=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_AKT=8 |draw_AKT=9 |loss_AKT=16|gf_AKT=38|ga_AKT=46<!-- Aktobe -->
+|win_AKZ=7 |draw_AKZ=9 |loss_AKZ=17|gf_AKZ=29|ga_AKZ=47<!-- Akzhayik -->
+|win_AST=25|draw_AST=4 |loss_AST=4 |gf_AST=74|ga_AST=21<!-- Astana -->
+|win_ATY=10|draw_ATY=8 |loss_ATY=15|gf_ATY=34|ga_ATY=54<!-- Atyrau -->
+|win_IRT=12|draw_IRT=12|loss_IRT=9 |gf_IRT=35|ga_IRT=32<!-- Irtysh Pavlodar -->
+|win_KRT=23|draw_KRT=9 |loss_KRT=1 |gf_KRT=75|ga_KRT=28<!-- Kairat -->
+|win_KSR=11|draw_KSR=9 |loss_KSR=13|gf_KSR=30|ga_KSR=36<!-- Kaisar -->
+|win_OKZ=7 |draw_OKZ=3 |loss_OKZ=23|gf_OKZ=28|ga_OKZ=61<!-- Okzhetpes -->
+|win_ORD=18|draw_ORD=4 |loss_ORD=11|gf_ORD=44|ga_ORD=37<!-- Ordabasy -->
+|win_SHA=12|draw_SHA=4 |loss_SHA=17|gf_SHA=36|ga_SHA=50<!-- Shakhter Karagandy -->
+|win_TAR=8 |draw_TAR=8 |loss_TAR=17|gf_TAR=29|ga_TAR=50<!-- Taraz -->
+|win_TOB=12|draw_TOB=11|loss_TOB=10|gf_TOB=36|ga_TOB=26<!-- Tobol -->
+
+|status_AST=C
+|status_AKZ=O
+|status_TAR=R
+|status_OKZ=R
+
+<!--- Head to Head --->
+
+<!-- Points modification -->
+|startpoints_ATY=-3
+|startpoints_TAR=-6
+
+<!--Team definitions (wikilinks in table)-->
+|name_AKT=[[FC Aktobe|Aktobe]]
+|name_AKZ=[[FC Akzhayik|Akzhayik]]
+|name_AST=[[FC Astana|Astana]]
+|name_ATY=[[FC Atyrau|Atyrau]]
+|name_IRT=[[FC Irtysh Pavlodar|Irtysh Pavlodar]]
+|name_KRT=[[FC Kairat|Kairat]]
+|name_KSR=[[FC Kaisar|Kaisar]]
+|name_OKZ=[[FC Okzhetpes|Okzhetpes]]
+|name_ORD=[[FC Ordabasy|Ordabasy]]
+|name_SHA=[[FC Shakhter Karagandy|Shakhter Karagandy]]
+|name_TAR=[[FC Taraz|Taraz]]
+|name_TOB=[[FC Tobol|Tobol]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Head-to-head points; 3) Head-to-head matches won; 4) Head-to-head goal difference; 5) Head-to-head goals scored; 6) Head-to-head away goals scored; 7) Goal difference; 8) Matches won; 9) Goals scored; 10) Away goals scored; 11) Draw.<ref>{{cite web|url=http://pflk.kz/userfiles/regl_champ_2017.pdf|title=РЕГЛАМЕНТ ЧЕМПИОНАТА РЕСПУБЛИКИ КАЗАХСТАН ПО ФУТБОЛУ СРЕДИ КЛУБОВ ПРЕМЬЕР-ЛИГИ НА 2017 год|trans-title=Regulations of the Championship of the Republic of Kazakhstan on football among clubs of the prime league for 2017|work=[[Kazakhstan Premier League]]|language=ru|access-date=10 November 2017}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=Qualification for the [[2018–19 UEFA Champions League#First qualifying round|Champions League first qualifying round ]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round ]]
+|col_EL1Qcup=blue1  |text_EL1Qcup=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round ]]
+|col_RPO=red2 |text_RPO=Qualification for the [[2017 Kazakhstan Premier League#Relegation play-offs|relegation play-offs]]
+|col_REL=red1 |text_REL=Relegation to the [[Kazakhstan First Division]]
+
+|note_res_EL1Qcup=[[FC Kairat|Kairat]] qualified for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning the [[2017 Kazakhstan Cup]]. 
+|note_res_EL1Q= Ordabasy would have qualified too, but they failed to obtain a licence, so [[FC Tobol|Tobol]] took their place.
+
+|note_ATY=Atyrau started the season with –9 points as a punishment for unpaid debts to former manager [[Zoran Filipović]].<ref>{{cite web|title=Официальное заявление ФК «Атырау» о снятии с команды очков|trans-title=Official statement of FC Atyrau on the withdrawal from the team points|url=http://www.rfcatyrau.kz/rus/press_center//1796|website=rfcatyrau.kz|publisher=FC Atyrau|access-date=12 March 2017|language=ru|date=1 March 2017}}</ref> On 24 April 2017, Atyrau had six points returned to after they cleared their debt to Filipović, with three points retained due to debts to [[Jonathas Ricardo Souza da Costa|Jonathas]].<ref>{{cite web|title=НовостиФК Атырау возвращено 6 очков|url=http://www.pflk.kz/rus/news/3930/#league=2|trans-title=FC Atyrau returned 6 points|work=[[Kazakhstan Premier League]]|access-date=8 May 2017|language=ru|date=24 April 2017}}</ref>
+|note_TAR=Taraz had six points deducted as a punishment for unpaid debts to former player [[Obiora Odita]].<ref>{{cite web|title=FIFA снимает 6 очков с «Тараза»|trans-title=FIFA removes 6 points from Taraz|url=https://www.sports.kz/news/fifa-snyal-ochki-s-taraza|date=11 October 2017|language=ru}}</ref>
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Kazakhstan football standings templates]]
+</noinclude>
