@@ -1,0 +1,196 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2003-0001,Mon-Uran,Enchžargal,16,,normal,RSSSF
+2003-0002,Udriin Od,Batbold,26,,normal,RSSSF
+2003-0002,Udriin Od,Batbold,79,,normal,RSSSF
+2003-0002,Udriin Od,Batžargal,56,,contra,RSSSF
+2003-0002,Ulaanbaataryn Mazaalaynuud,Enchbadrach,52,,normal,RSSSF
+2003-0003,Khangarid,Idersajchan,20,,normal,RSSSF
+2003-0003,Khangarid,Idersajchan,48,,normal,RSSSF
+2003-0003,Khangarid,Idersajchan,61,,normal,RSSSF
+2003-0003,Khangarid,Idersajchan,70,,normal,RSSSF
+2003-0003,Khangarid,Bajarzorig,8,,normal,RSSSF
+2003-0003,Khangarid,Buman Ucral,16,,normal,RSSSF
+2003-0003,Khangarid,Erdenesajchan,34,,normal,RSSSF
+2003-0003,Khangarid,Menchbat,44,,normal,RSSSF
+2003-0004,Erchim,Purevsuch,4,,normal,RSSSF
+2003-0004,Erchim,Otgonbaatar,90,1,normal,RSSSF
+2003-0004,Udriin Od,Ariunbaatar,34,,normal,RSSSF
+2003-0004,Udriin Od,Ariunbaatar,57,,normal,RSSSF
+2003-0004,Udriin Od,Batbold,21,,normal,RSSSF
+2003-0005,Khangarid,Bajarzorig,36,,normal,RSSSF
+2003-0005,Khangarid,Bajarzorig,65,,normal,RSSSF
+2003-0005,Khangarid,Buman Ucral,85,,normal,RSSSF
+2003-0005,Khangarid,Erdenesajchan,90,,normal,RSSSF
+2003-0005,Erchim,Boldbaatar,58,,normal,RSSSF
+2003-0005,Erchim,Boldbaatar,74,,normal,RSSSF
+2003-0006,Mon-Uran,Erdenebat,12,,normal,RSSSF
+2003-0006,Mon-Uran,Erdenebat,14,,normal,RSSSF
+2003-0006,Mon-Uran,Jardel,73,,normal,RSSSF
+2003-0007,Erchim,A.Tamir,50,,normal,RSSSF
+2003-0007,Erchim,A.Tamir,53,,normal,RSSSF
+2003-0007,Erchim,A.Tamir,88,,normal,RSSSF
+2003-0007,Ulaanbaataryn Mazaalaynuud,Garmagnaj,58,,normal,RSSSF
+2003-0008,Mon-Uran,Erdenebat,42,,normal,RSSSF
+2003-0008,Mon-Uran,Erdenebat,47,,normal,RSSSF
+2003-0008,Mon-Uran,Menchbaatar,88,,normal,RSSSF
+2003-0008,Khangarid,Bajarzorig,57,,normal,RSSSF
+2003-0008,Khangarid,Menchbat,63,,normal,RSSSF
+2003-0009,Mon-Uran,Jardel,43,,normal,RSSSF
+2003-0009,Mon-Uran,Jardel,45,,normal,RSSSF
+2003-0009,Mon-Uran,Jardel,61,,normal,RSSSF
+2003-0009,Mon-Uran,Jardel,73,,normal,RSSSF
+2003-0009,Mon-Uran,Erdenebat,22,,normal,RSSSF
+2003-0009,Mon-Uran,,63,,contra,RSSSF
+2003-0010,Khangarid,Menchbajar,13,,normal,RSSSF
+2003-0010,Udriin Od,Ariunbaatar,15,,normal,RSSSF
+2003-0010,Udriin Od,Ariunbaatar,77,,normal,RSSSF
+2003-0011,Ulaanbaataryn Mazaalaynuud,Cinbat,14,,normal,RSSSF
+2003-0011,Ulaanbaataryn Mazaalaynuud,Olzij,67,,normal,RSSSF
+2003-0011,Ulaanbaataryn Mazaalaynuud,Ganzorig,80,,normal,RSSSF
+2003-0011,Udriin Od,Cinzorig,31,,normal,RSSSF
+2003-0011,Udriin Od,Cinzorig,41,,normal,RSSSF
+2003-0011,Udriin Od,Cinzorig,58,,normal,RSSSF
+2003-0011,Udriin Od,Ariunbaatar,6,,normal,RSSSF
+2003-0011,Udriin Od,Ariunbaatar,63,,normal,RSSSF
+2003-0012,Erchim,Purevsuch,55,,normal,RSSSF
+2003-0012,Erchim,Purevsuch,86,,normal,RSSSF
+2003-0012,Erchim,Batnasan,70,,normal,RSSSF
+2003-0012,Mon-Uran,Erdenebat,36,,normal,RSSSF
+2003-0012,Mon-Uran,Erdenebat,82,,normal,RSSSF
+2003-0012,Mon-Uran,Jardel,76,,normal,RSSSF
+2003-0013,Khangarid,Bajarzorig,2,,normal,RSSSF
+2003-0013,Khangarid,Bajarzorig,9,,normal,RSSSF
+2003-0013,Khangarid,Bajarzorig,36,,normal,RSSSF
+2003-0013,Khangarid,Bajarzorig,62,,normal,RSSSF
+2003-0013,Khangarid,Erdenesajchan,34,,normal,RSSSF
+2003-0013,Khangarid,Erdenesajchan,39,,normal,RSSSF
+2003-0013,Khangarid,Erdenesajchan,67,,normal,RSSSF
+2003-0013,Khangarid,Erdenesajchan,80,,normal,RSSSF
+2003-0013,Khangarid,Erdenebileg,11,,normal,RSSSF
+2003-0013,Khangarid,Erdenebileg,21,,normal,RSSSF
+2003-0013,Khangarid,Idersajchan,19,,normal,RSSSF
+2003-0013,Khangarid,Idersajchan,23,,normal,RSSSF
+2003-0013,Khangarid,Menchbajar,72,,normal,RSSSF
+2003-0013,Khangarid,Menchbajar,73,,normal,RSSSF
+2003-0013,Ulaanbaataryn Mazaalaynuud,Ganzorig,69,,normal,RSSSF
+2003-0013,Ulaanbaataryn Mazaalaynuud,Ganzorig,87,,normal,RSSSF
+2003-0014,Udriin Od,Ariunbaatar,18,,normal,RSSSF
+2003-0014,Erchim,Purevsuch,32,,normal,RSSSF
+2003-0014,Erchim,Purevsuch,34,,normal,RSSSF
+2003-0015,Erchim,Purevsuch,6,,normal,RSSSF
+2003-0015,Khangarid,Bajarzorig,45,,normal,RSSSF
+2003-0015,Khangarid,Bajarzorig,57,,normal,RSSSF
+2003-0015,Khangarid,Bajarzorig,58,,normal,RSSSF
+2003-0015,Khangarid,Bajarzorig,68,,normal,RSSSF
+2003-0015,Khangarid,Erdenebajar,85,,normal,RSSSF
+2003-0016,Mon-Uran,Ganbold,87,,normal,RSSSF
+2003-0016,Udriin Od,Tunbajar,63,,normal,RSSSF
+2003-0017,Ulaanbaataryn Mazaalaynuud,Ganzorig,1,,normal,RSSSF
+2003-0017,Ulaanbaataryn Mazaalaynuud,Ganzorig,30,,normal,RSSSF
+2003-0017,Ulaanbaataryn Mazaalaynuud,Ganzorig,58,,normal,RSSSF
+2003-0017,Ulaanbaataryn Mazaalaynuud,Ganzorig,69,,normal,RSSSF
+2003-0017,Ulaanbaataryn Mazaalaynuud,Gardmagnaj,67,,normal,RSSSF
+2003-0017,Erchim,Tegsbajar,25,,normal,RSSSF
+2003-0017,Erchim,Tegsbajar,36,,normal,RSSSF
+2003-0017,Erchim,Tegsbajar,57,,normal,RSSSF
+2003-0017,Erchim,A.Tamir,23,,normal,RSSSF
+2003-0017,Erchim,Batnasan,37,,normal,RSSSF
+2003-0017,Erchim,Ariunbajar,60,,contra,RSSSF
+2003-0018,Khangarid,Bajarzorig,45,,normal,RSSSF
+2003-0018,Mon-Uran,Erdenebat,22,,normal,RSSSF
+2003-0019,Mon-Uran,Ganbold,15,,normal,RSSSF
+2003-0019,Mon-Uran,Ganbold,62,,normal,RSSSF
+2003-0019,Mon-Uran,Jardel,80,,normal,RSSSF
+2003-0019,Mon-Uran,Ganzorig,83,,normal,RSSSF
+2003-0019,Ulaanbaataryn Mazaalaynuud,Enchbaatar,31,,normal,RSSSF
+2003-0020,Khangarid,Bajarzorig,60,,normal,RSSSF
+2003-0020,Khangarid,Bajarzorig,72,,normal,RSSSF
+2003-0021,Udriin Od,Gerelt-Od,17,,normal,RSSSF
+2003-0021,Udriin Od,Cinzorig,58,,normal,RSSSF
+2003-0021,Ulaanbaataryn Mazaalaynuud,Ganzorig,20,,normal,RSSSF
+2003-0022,Mon-Uran,Erdenebat,8,,normal,RSSSF
+2003-0022,Mon-Uran,Erdenebat,20,,normal,RSSSF
+2003-0022,Mon-Uran,Bat-Jalalt,78,,normal,RSSSF
+2003-0022,Mon-Uran,Ganbold,90,1,normal,RSSSF
+2003-0022,Erchim,Purevsuch,19,,normal,RSSSF
+2003-0022,Erchim,Purevsuch,32,,normal,RSSSF
+2003-0023,Ulaanbaataryn Mazaalaynuud,Ariunbajar,61,,normal,RSSSF
+2003-0023,Ulaanbaataryn Mazaalaynuud,Ganzorig,77,,normal,RSSSF
+2003-0023,Khangarid,Mench-Od,4,,normal,RSSSF
+2003-0023,Khangarid,Mench-Od,30,,normal,RSSSF
+2003-0023,Khangarid,Idersajchan,65,,normal,RSSSF
+2003-0023,Khangarid,Idersajchan,66,,normal,RSSSF
+2003-0023,Khangarid,Ganzajaa,6,,normal,RSSSF
+2003-0023,Khangarid,Menchbajar,44,,normal,RSSSF
+2003-0023,Khangarid,Bajarzajaa,47,,normal,RSSSF
+2003-0024,Erchim,Purevsuch,45,,normal,RSSSF
+2003-0024,Udriin Od,Batbold,51,,normal,RSSSF
+2003-0024,Udriin Od,Bat-Erdene,77,,normal,RSSSF
+2003-0025,Khangarid,Bajarzorig,6,,normal,RSSSF
+2003-0025,Khangarid,Bajarzorig,22,,normal,RSSSF
+2003-0025,Khangarid,Bajarzorig,65,,normal,RSSSF
+2003-0025,Khangarid,Bajarzorig,79,,normal,RSSSF
+2003-0025,Erchim,Batzorig,19,,normal,RSSSF
+2003-0025,Erchim,Batzorig,50,,normal,RSSSF
+2003-0025,Erchim,A.Tamir,76,,normal,RSSSF
+2003-0026,Mon-Uran,Jardel,7,,normal,RSSSF
+2003-0026,Mon-Uran,Jardel,87,,normal,RSSSF
+2003-0026,Mon-Uran,Erdenebat,32,,normal,RSSSF
+2003-0026,Mon-Uran,Erdene-ocir,35,,normal,RSSSF
+2003-0026,Mon-Uran,Baatarsuren,89,,normal,RSSSF
+2003-0027,Ulaanbaataryn Mazaalaynuud,Ganzorig,13,,normal,RSSSF
+2003-0027,Ulaanbaataryn Mazaalaynuud,Ganzorig,41,,normal,RSSSF
+2003-0027,Ulaanbaataryn Mazaalaynuud,Gardmagnaj,43,,normal,RSSSF
+2003-0028,Mon-Uran,Altantogos,41,,contra,RSSSF
+2003-0028,Mon-Uran,Bat-Jalalt,49,,normal,RSSSF
+2003-0028,Mon-Uran,Baatarsuren,87,,normal,RSSSF
+2003-0028,Khangarid,Bajarzorig,10,,normal,RSSSF
+2003-0028,Khangarid,Menchbat,72,,normal,RSSSF
+2003-0029,Mon-Uran,Lumbengarav,63,,normal,RSSSF
+2003-0029,Mon-Uran,Baatarsuren,68,,normal,RSSSF
+2003-0029,Mon-Uran,Jardel,75,,normal,RSSSF
+2003-0029,Mon-Uran,Erdenebat,85,,normal,RSSSF
+2003-0029,Mon-Uran,Bat-Erdene,88,,normal,RSSSF
+2003-0029,Ulaanbaataryn Mazaalaynuud,Sodbajar,32,,normal,RSSSF
+2003-0030,Khangarid,Bajarzorig,10,,normal,RSSSF
+2003-0030,Khangarid,Bajarzorig,24,,normal,RSSSF
+2003-0030,Khangarid,Bajarzorig,80,,normal,RSSSF
+2003-0030,Khangarid,Idersajchan,25,,normal,RSSSF
+2003-0030,Khangarid,Idersajchan,52,,normal,RSSSF
+2003-0030,Khangarid,Mench-Od,50,,normal,RSSSF
+2003-0030,Khangarid,Bajarzajaa,59,,normal,RSSSF
+2003-0030,Khangarid,Menchbat,89,,normal,RSSSF
+2003-0030,Udriin Od,Cinzorig,47,,normal,RSSSF
+2003-0030,Udriin Od,Tunbajar,68,,normal,RSSSF
+2003-0031,Mon-Uran,Bat-Jalalt,23,,normal,RSSSF
+2003-0031,Mon-Uran,Jardel,40,,normal,RSSSF
+2003-0031,Mon-Uran,Ganbold,89,,normal,RSSSF
+2003-0031,Erchim,Cingis,37,,contra,RSSSF
+2003-0031,Erchim,Purevsuch,67,,normal,RSSSF
+2003-0032,Khangarid,Erdenesajchan,37,,normal,RSSSF
+2003-0032,Khangarid,Mench-Od,59,,normal,RSSSF
+2003-0032,Khangarid,Buman-Ucral,83,,normal,RSSSF
+2003-0032,Khangarid,Ganzajaa,89,,normal,RSSSF
+2003-0033,Erchim,Tegsbajar,11,,normal,RSSSF
+2003-0033,Erchim,Tegsbajar,26,,normal,RSSSF
+2003-0033,Erchim,Tegsbajar,36,,normal,RSSSF
+2003-0033,Erchim,Tegsbajar,90,,normal,RSSSF
+2003-0033,Erchim,A.Tamir,51,,normal,RSSSF
+2003-0033,Erchim,A.Tamir,90,1,normal,RSSSF
+2003-0033,Erchim,Batnasan,42,,normal,RSSSF
+2003-0033,Erchim,Purevsuch,86,,normal,RSSSF
+2003-0033,Udriin Od,Menchbat,53,,normal,RSSSF
+2003-0034,Khangarid,Bajarzorig,40,,normal,RSSSF
+2003-0034,Khangarid,Buman Ucral,41,,normal,RSSSF
+2003-0034,Mon-Uran,Menchbaatar,16,,normal,RSSSF
+2004-0004,Khangarid,D.Buman-Uchral,80,,normal,RSSSF
+2005-0004,Khoromkhon,P. Purevsukh,18,,normal,RSSSF
+2007-0077,Khoromkhon,B.Batgerel,81,,normal,RSSSF
+2007-0078,Erchim,B.Garidmagnai,55,,normal,RSSSF
+2008-0001,Ulaanbaataryn Unaganuud,A.Chinzorig,21,,penalti,RSSSF
+2008-0001,Erchim,G.Togsbayar,16,,normal,RSSSF
+2008-0001,Erchim,G.Togsbayar,72,,normal,RSSSF
+2008-0001,Erchim,G.Togsbayar,90,,normal,RSSSF
+2009-0039,Ulaanbaataryn Unaganuud,P.Altantulga,47,,normal,RSSSF
+2009-0039,Ulaanbaataryn Unaganuud,N.Cedenbal,75,,normal,RSSSF
+2011-0062,FC Ulaanbaatar,B.Amarbayasgalan,90,24,normal,RSSSF

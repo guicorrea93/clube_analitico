@@ -1,0 +1,57 @@
+{{Short description|Football league season in Mongolia}}
+Statistics of the [[Mongolian Premier League|Mongolia Premier League]] for the 2008 season.
+
+==Overview==
+[[Erchim]] won the championship.
+
+==League standings==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+
+|team1=ERC|name_ERC=[[Erchim]]
+|team2=KHO|name_KHO=[[Khoromkhon]]
+|team3=KHS|name_KHS=[[Khasiin Khulguud]]
+|team4=SEL|name_SEL=[[Selenge Press]]
+|team5=KHN|name_KHN=[[Khangarid]]
+|team6=ULB|name_ULB=[[Ulaanbaatar University]]
+|team7=MAZ|name_MAZ=[[Mazaalai]]
+|team8=KHR|name_KHR=[[Kharaatsai]]
+|win_ERC=13|draw_ERC=0|loss_ERC=1|gf_ERC=55|ga_ERC=19
+|win_KHO=10|draw_KHO=1|loss_KHO=3|gf_KHO=32|ga_KHO=25
+|win_KHS=9|draw_KHS=0|loss_KHS=5|gf_KHS=38|ga_KHS=31
+|win_SEL=8|draw_SEL=0|loss_SEL=6|gf_SEL=38|ga_SEL=28
+|win_KHN=5|draw_KHN=3|loss_KHN=6|gf_KHN=34|ga_KHN=33
+|win_ULB=4|draw_ULB=1|loss_ULB=9|gf_ULB=40|ga_ULB=51
+|win_MAZ=1|draw_MAZ=3|loss_MAZ=10|gf_MAZ=11|ga_MAZ=24
+|win_KHR=2|draw_KHR=0|loss_KHR=12|gf_KHR=20|ga_KHR=57
+
+|adjust_points_ULB=-3|hth_ULB=-3 points?
+|adjust_points_MAZ=3|hth_MAZ=+3 points?
+
+|update=complete|source=[https://www.rsssf.org/tablesm/mongchamp.html rsssf.com]
+}}
+
+==Playoff==
+===Bracket===
+{{Round4-with third |RD1=Semi-finals
+|RD2=Final
+|Consol=Third-place
+<!--Date-Place|Team 1|Score 1|Team 2|Score 2 -->
+<!--semi-finals -->
+| | '''[[Khoromkhon]]''' ([[Penalty shootout (football)|pen.]])|'''2 (4)'''| [[Khasiin Khulguud]] |2 (3)
+| | '''[[Erchim]]''' |'''5'''| [[Selenge Press]] |1
+<!--final -->
+| | '''[[Erchim]]''' |'''3'''| [[Khoromkhon]] |1
+<!--third place -->
+| | '''[[Khasiin Khulguud]]''' ([[Penalty shootout (football)|pen.]])|'''3 (5)'''| [[Selenge Press]] |3 (4)
+}}
+
+==References==
+*[https://www.rsssf.org/tablesm/mongchamp.html RSSSF]
+
+{{Mongolia Premier League seasons}}
+
+[[Category:Mongolia Premier League seasons]]
+[[Category:2008 in Mongolian sport|football]]
+[[Category:2008 in Asian men's top-tier association football leagues|Mongolia]]

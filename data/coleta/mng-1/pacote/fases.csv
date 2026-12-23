@@ -1,0 +1,68 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1987,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1989,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1997,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, gols fora de casa, pênaltis"
+1997,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2003,2,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2004,1,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2004,2,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2004,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2005,1,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2005,2,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2005,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2006,1,Primeira fase,grupos,3,pontos_corridos,"pontos, saldo de gols, gols pró"
+2006,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2006,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2006,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2007,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2007,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, gols fora de casa, pênaltis"
+2007,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2007,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2008,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2008,2,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2008,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2008,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2009,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2009,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2009,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2009,4,Disputa do 5º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2009,5,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2009,6,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2010,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2010,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2010,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2010,4,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2010,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2011,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2011,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, gols fora de casa, pênaltis"
+2011,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2011,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2012,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2013,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2013,2,Disputa da 4ª vaga,mata_mata,,jogo_unico,prorrogação e pênaltis
+2013,3,Semifinais,mata_mata,,ida_volta,"gols no agregado, gols fora de casa, pênaltis"
+2013,4,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2013,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2014,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014,2,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2014,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2014,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2015,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2016,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2017,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2018,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2019,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2019,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2020,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021/22,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2022/23,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2023/24,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2024/25,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2025/26,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2025/26,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"

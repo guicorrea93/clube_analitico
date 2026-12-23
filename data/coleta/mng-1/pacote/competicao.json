@@ -1,0 +1,16 @@
+{
+ "slug": "mng-1",
+ "nome": "Campeonato Mongol",
+ "nome_curto": "Mongol",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MNG",
+ "pais_nome": "Mongólia",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Mongol",
+ "menu_painel": "Mongólia · 1ª divisão",
+ "do_painel": "do Campeonato Mongol",
+ "o_painel": "o Campeonato Mongol",
+ "observacao": "o campeonato nacional desde 1955 (National Championship até 1995, só com os campeões e alguns pódios) e a MFF League desde 1996 (Niislel Lig de 2012 a 2014, National Premier League desde 2015); 2006 sem campeão (a MFF não conta o título); a temporada de transição de 2026 não entra"
+}

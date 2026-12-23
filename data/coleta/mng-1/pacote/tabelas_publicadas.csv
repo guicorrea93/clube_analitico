@@ -1,0 +1,242 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1997,Primeira fase,,1,Erchim,Erchim,12,8,2,2,52,15,26,RSSSF (mong97: Primeira fase)
+1997,Primeira fase,,2,Delger,Delger,12,7,3,2,31,14,24,RSSSF (mong97: Primeira fase)
+1997,Primeira fase,,3,ITR Bank,ITR Bank,12,5,4,3,34,20,19,RSSSF (mong97: Primeira fase)
+1997,Primeira fase,,4,"Selenge ""CBB""",Selenge CBB,12,5,4,3,28,26,19,RSSSF (mong97: Primeira fase)
+1997,Primeira fase,,5,Udriin Od,Udriin Od,12,5,3,4,17,19,18,RSSSF (mong97: Primeira fase)
+1997,Primeira fase,,6,Hurmastyn Ezed,Hurmastyn Ezed,12,2,1,9,11,37,7,RSSSF (mong97: Primeira fase)
+1997,Primeira fase,,7,"Erdenet ""Ninj""",Erdenet Ninj,12,1,1,10,12,54,4,RSSSF (mong97: Primeira fase)
+2003,Primeira fase,,1,Mon-Uran,Mon-Uran,12,9,3,0,39,13,30,RSSSF (mong03: Primeira fase)
+2003,Primeira fase,,2,Khangarid,Khangarid,12,8,1,3,58,21,25,RSSSF (mong03: Primeira fase)
+2003,Primeira fase,,3,Ordiin-Od,Udriin Od,12,6,1,5,21,30,19,RSSSF (mong03: Primeira fase)
+2003,Primeira fase,,4,Erchim,Erchim,12,3,1,8,25,36,10,RSSSF (mong03: Primeira fase)
+2003,Primeira fase,,5,Mazaalai,Ulaanbaataryn Mazaalaynuud,12,1,0,11,20,63,3,RSSSF (mong03: Primeira fase)
+2006,Primeira fase,Grupo A,1,Khoromkhon,Khoromkhon,3,2,1,0,18,1,7,"RSSSF (mong06: Primeira fase, Grupo A)"
+2006,Primeira fase,Grupo A,2,Zamchin,Zamchin,3,1,2,0,11,5,5,"RSSSF (mong06: Primeira fase, Grupo A)"
+2006,Primeira fase,Grupo A,3,Darkhan,Darkhan,3,1,1,1,16,9,4,"RSSSF (mong06: Primeira fase, Grupo A)"
+2006,Primeira fase,Grupo A,4,Khotol,Khötöl,3,0,0,3,2,32,0,"RSSSF (mong06: Primeira fase, Grupo A)"
+2006,Primeira fase,Grupo B,1,Selenge Press,SP Falcons,3,1,2,0,10,5,5,"RSSSF (mong06: Primeira fase, Grupo B)"
+2006,Primeira fase,Grupo B,2,Mazaalai,Ulaanbaataryn Mazaalaynuud,3,1,2,0,5,2,5,"RSSSF (mong06: Primeira fase, Grupo B)"
+2006,Primeira fase,Grupo B,3,Khasiin Khulguud,Khasiin Khulguud,3,0,3,0,5,5,3,"RSSSF (mong06: Primeira fase, Grupo B)"
+2006,Primeira fase,Grupo B,4,Ulaanbaatar,Ulaanbaataryn Unaganuud,3,0,1,2,4,12,1,"RSSSF (mong06: Primeira fase, Grupo B)"
+2006,Primeira fase,Grupo C,1,Khangarid,Khangarid,3,3,0,0,27,1,9,"RSSSF (mong06: Primeira fase, Grupo C)"
+2006,Primeira fase,Grupo C,2,Kharaatsai,Kharaatsai,3,2,0,1,11,8,6,"RSSSF (mong06: Primeira fase, Grupo C)"
+2006,Primeira fase,Grupo C,3,Baganoor,Baganuur,3,1,0,2,11,18,3,"RSSSF (mong06: Primeira fase, Grupo C)"
+2006,Primeira fase,Grupo C,4,Zamin uud,Zamyn-Üüd,3,0,0,3,1,23,0,"RSSSF (mong06: Primeira fase, Grupo C)"
+2006,Segunda fase,Grupo D,1,Khoromkhon,Khoromkhon,3,3,0,0,9,1,9,"RSSSF (mong06: Segunda fase, Grupo D)"
+2006,Segunda fase,Grupo D,2,Khangarid,Khangarid,3,2,0,1,9,4,6,"RSSSF (mong06: Segunda fase, Grupo D)"
+2006,Segunda fase,Grupo D,3,Darkhan,Darkhan,3,1,0,2,3,11,3,"RSSSF (mong06: Segunda fase, Grupo D)"
+2006,Segunda fase,Grupo D,4,Mazaalai,Ulaanbaataryn Mazaalaynuud,3,0,0,3,2,7,0,"RSSSF (mong06: Segunda fase, Grupo D)"
+2006,Segunda fase,Grupo E,1,Khasiin Khulguud,Khasiin Khulguud,3,3,0,0,6,3,9,"RSSSF (mong06: Segunda fase, Grupo E)"
+2006,Segunda fase,Grupo E,2,Kharaatsai,Kharaatsai,3,2,0,1,8,6,6,"RSSSF (mong06: Segunda fase, Grupo E)"
+2006,Segunda fase,Grupo E,3,Zamchin,Zamchin,3,1,0,2,6,6,3,"RSSSF (mong06: Segunda fase, Grupo E)"
+2006,Segunda fase,Grupo E,4,Selenge Press,SP Falcons,3,0,0,3,2,7,0,"RSSSF (mong06: Segunda fase, Grupo E)"
+2007,Primeira fase,,1,Khangarid,Khangarid,16,11,3,2,57,23,36,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,2,Erchim,Erchim,16,10,3,3,48,14,33,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,3,Khoromkhon,Khoromkhon,16,8,2,6,38,31,26,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,4,Cowboys,Cowboys,16,7,3,6,26,25,24,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,5,Khasiin Khulguud,Khasiin Khulguud,16,7,2,7,42,21,23,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,6,Ulaanbaatar College,Ulaanbaataryn Unaganuud,16,6,5,5,38,32,23,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,7,Kharaatsai,Kharaatsai,16,5,4,7,42,36,19,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,8,Mazaalai,Ulaanbaataryn Mazaalaynuud,16,3,4,9,25,43,13,RSSSF (mong07: Primeira fase)
+2007,Primeira fase,,9,UB United,UB United,16,2,0,14,16,107,6,RSSSF (mong07: Primeira fase)
+2008,Primeira fase,,1,Erchim,Erchim,14,13,0,1,55,19,39,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,2,Khoromkhon,Khoromkhon,14,10,1,3,32,25,31,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,3,Khasiin Khulguud,Khasiin Khulguud,14,9,0,5,38,31,27,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,4,Selenge Press,SP Falcons,14,8,0,6,38,28,24,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,5,Khangarid,Khangarid,14,5,3,6,34,33,18,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,6,Ulaanbaatar Univ.,Ulaanbaataryn Unaganuud,14,4,1,9,40,51,10,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,7,Mazaalai,Ulaanbaataryn Mazaalaynuud,14,1,3,10,11,24,9,RSSSF (mong08: Primeira fase)
+2008,Primeira fase,,8,Kharaatsai,Kharaatsai,14,2,0,12,20,57,6,RSSSF (mong08: Primeira fase)
+2009,Primeira fase,,1,Khasiin Khulguud,Khasiin Khulguud,7,4,3,0,18,8,15,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,2,Selenge Press,SP Falcons,7,4,1,2,18,11,13,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,3,Khoromkhon,Khoromkhon,7,4,1,2,17,11,13,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,4,Ulaanbaatar DS,Ulaanbaataryn Unaganuud,7,4,1,2,17,14,13,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,5,Erchim,Erchim,7,3,1,3,16,15,10,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,6,Khangarid,Khangarid,7,3,0,4,17,21,9,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,7,Kharaatsai,Kharaatsai,7,2,0,5,13,21,6,RSSSF (mong09: Primeira fase)
+2009,Primeira fase,,8,Mazaalai,Ulaanbaataryn Mazaalaynuud,7,0,1,6,5,20,1,RSSSF (mong09: Primeira fase)
+2009,Segunda fase,Grupo A,1,Khasiin Khulguud,Khasiin Khulguud,2,1,1,0,3,2,4,"RSSSF (mong09: Segunda fase, Grupo A)"
+2009,Segunda fase,Grupo A,2,Erchim,Erchim,2,1,1,0,3,2,4,"RSSSF (mong09: Segunda fase, Grupo A)"
+2009,Segunda fase,Grupo A,3,Khoromkhon,Khoromkhon,2,0,0,2,0,2,0,"RSSSF (mong09: Segunda fase, Grupo A)"
+2009,Segunda fase,Grupo B,1,Selenge Press,SP Falcons,2,1,0,1,4,4,3,"RSSSF (mong09: Segunda fase, Grupo B)"
+2009,Segunda fase,Grupo B,2,Ulaanbaatar DS,Ulaanbaataryn Unaganuud,2,1,0,1,4,4,3,"RSSSF (mong09: Segunda fase, Grupo B)"
+2009,Segunda fase,Grupo B,3,Khangarid,Khangarid,2,1,0,1,3,3,3,"RSSSF (mong09: Segunda fase, Grupo B)"
+2010,Primeira fase,,1,Khangarid,Khangarid,6,4,1,1,13,5,13,RSSSF (mong2010: Primeira fase)
+2010,Primeira fase,,2,Mazaalai,Ulaanbaataryn Mazaalaynuud,6,4,1,1,12,7,13,RSSSF (mong2010: Primeira fase)
+2010,Primeira fase,,3,Erchim,Erchim,6,3,2,1,8,6,11,RSSSF (mong2010: Primeira fase)
+2010,Primeira fase,,4,Khoromkhon,Khoromkhon,6,2,1,3,6,10,7,RSSSF (mong2010: Primeira fase)
+2010,Primeira fase,,5,Ulaanbaatar DS,Ulaanbaataryn Unaganuud,6,2,0,4,9,11,6,RSSSF (mong2010: Primeira fase)
+2010,Primeira fase,,6,Selenge Press,SP Falcons,6,2,0,4,12,18,6,RSSSF (mong2010: Primeira fase)
+2010,Primeira fase,,7,Khasiin Khulguud,Khasiin Khulguud,6,1,1,4,11,14,4,RSSSF (mong2010: Primeira fase)
+2010,Segunda fase,Grupo A,1,Ulaanbaatar DS,Ulaanbaataryn Unaganuud,2,1,0,1,3,1,3,"RSSSF (mong2010: Segunda fase, Grupo A)"
+2010,Segunda fase,Grupo A,2,Khangarid,Khangarid,2,1,0,1,2,3,3,"RSSSF (mong2010: Segunda fase, Grupo A)"
+2010,Segunda fase,Grupo A,3,Erchim,Erchim,2,1,0,1,1,2,3,"RSSSF (mong2010: Segunda fase, Grupo A)"
+2010,Segunda fase,Grupo B,1,Selenge Press,SP Falcons,2,2,0,0,7,3,6,"RSSSF (mong2010: Segunda fase, Grupo B)"
+2010,Segunda fase,Grupo B,2,Mazaalai,Ulaanbaataryn Mazaalaynuud,2,1,0,1,4,3,3,"RSSSF (mong2010: Segunda fase, Grupo B)"
+2010,Segunda fase,Grupo B,3,Khoromkhon,Khoromkhon,2,0,0,2,3,8,0,"RSSSF (mong2010: Segunda fase, Grupo B)"
+2011,Primeira fase,,1,Ulaanbaatar DS,Ulaanbaataryn Unaganuud,14,7,3,4,23,15,24,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,2,Khasiin Khulguud,Khasiin Khulguud,14,7,1,6,27,24,22,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,3,FC Ulaanbaatar,FC Ulaanbaatar,14,6,3,5,35,24,21,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,4,Khoromkhon,Khoromkhon,14,5,6,3,20,22,21,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,5,Erchim,Erchim,14,6,3,5,23,20,21,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,6,Selenge Press,SP Falcons,14,5,3,6,30,33,18,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,7,Khangarid,Khangarid,14,3,5,6,20,26,14,RSSSF (mong2011: Primeira fase)
+2011,Primeira fase,,8,Ulaanbaataryi Mazaalainuud,Ulaanbaataryn Mazaalaynuud,14,2,6,6,9,23,12,RSSSF (mong2011: Primeira fase)
+2012,Liga,,1,Erchim,Erchim,12,8,3,1,35,11,27,RSSSF (mong2012: Final Table:)
+2012,Liga,,2,Khoromkhon,Khoromkhon,12,7,3,2,25,14,24,RSSSF (mong2012: Final Table:)
+2012,Liga,,3,Ulaanbaatar DS,Ulaanbaataryn Unaganuud,12,7,2,3,38,25,23,RSSSF (mong2012: Final Table:)
+2012,Liga,,4,Khasiin Khulguud,Khasiin Khulguud,12,5,1,6,29,24,16,RSSSF (mong2012: Final Table:)
+2012,Liga,,5,Khangarid,Khangarid,12,5,1,6,21,23,16,RSSSF (mong2012: Final Table:)
+2012,Liga,,6,FC Ulaanbaatar,FC Ulaanbaatar,12,4,0,8,17,32,12,RSSSF (mong2012: Final Table:)
+2012,Liga,,7,Selenge Press,SP Falcons,12,1,0,11,18,54,3,RSSSF (mong2012: Final Table:)
+2013,Primeira fase,,1,Erchim,Erchim,12,8,2,2,31,11,26,RSSSF (mong2013: Primeira fase)
+2013,Primeira fase,,2,Khangarid,Khangarid,12,5,4,3,26,22,19,RSSSF (mong2013: Primeira fase)
+2013,Primeira fase,,3,FC Ulaanbaatar,FC Ulaanbaatar,12,5,2,5,21,23,17,RSSSF (mong2013: Primeira fase)
+2013,Primeira fase,,4,Ulaanbaatar IS,Ulaanbaataryn Unaganuud,12,4,4,4,20,20,16,RSSSF (mong2013: Primeira fase)
+2013,Primeira fase,,5,Selenge Press,SP Falcons,12,5,1,6,25,28,16,RSSSF (mong2013: Primeira fase)
+2013,Primeira fase,,6,Khasiin Khulguud,Khasiin Khulguud,12,4,3,5,17,18,15,RSSSF (mong2013: Primeira fase)
+2013,Primeira fase,,7,Khoromkhon,Khoromkhon,12,2,2,8,23,41,8,RSSSF (mong2013: Primeira fase)
+2014,Primeira fase,,1,Erchim,Erchim,12,8,4,0,34,10,28,RSSSF (mong2014: Primeira fase)
+2014,Primeira fase,,2,Khoromkhon,Khoromkhon,12,8,4,0,27,11,28,RSSSF (mong2014: Primeira fase)
+2014,Primeira fase,,3,Ulaanbaatar IS,Ulaanbaataryn Unaganuud,12,7,2,3,25,12,23,RSSSF (mong2014: Primeira fase)
+2014,Primeira fase,,4,Khangarid,Khangarid,12,5,1,6,18,27,16,RSSSF (mong2014: Primeira fase)
+2014,Primeira fase,,5,FC Ulaanbaatar,FC Ulaanbaatar,12,4,1,7,25,22,13,RSSSF (mong2014: Primeira fase)
+2014,Primeira fase,,6,Selenge Press,SP Falcons,12,4,0,8,22,24,12,RSSSF (mong2014: Primeira fase)
+2014,Primeira fase,,7,Mazaalainuud,Ulaanbaataryn Mazaalaynuud,12,0,0,12,7,52,0,RSSSF (mong2014: Primeira fase)
+2015,Liga,,1,Erchim,Erchim,16,12,1,3,62,15,37,RSSSF (mong2015: Final Table:)
+2015,Liga,,2,FC Ulaanbaatar,FC Ulaanbaatar,16,11,0,5,40,24,33,RSSSF (mong2015: Final Table:)
+2015,Liga,,3,Selenge Press,SP Falcons,16,10,2,4,40,19,32,RSSSF (mong2015: Final Table:)
+2015,Liga,,4,Khoromkhon,Khoromkhon,16,9,2,5,50,28,29,RSSSF (mong2015: Final Table:)
+2015,Liga,,5,Khangarid,Khangarid,16,9,1,6,46,26,28,RSSSF (mong2015: Final Table:)
+2015,Liga,,6,Ulaanbaataryi Unaganuud,Ulaanbaataryn Unaganuud,16,8,2,6,49,30,26,RSSSF (mong2015: Final Table:)
+2015,Liga,,7,Deren,Deren,16,2,3,11,24,56,9,RSSSF (mong2015: Final Table:)
+2015,Liga,,8,Ulaanbaataryi Mazaalaynuud,Ulaanbaataryn Mazaalaynuud,16,2,2,12,20,60,8,RSSSF (mong2015: Final Table:)
+2015,Liga,,9,Soëmbyn Barsuud,Soyombiin Barsuud,16,2,1,13,9,82,7,RSSSF (mong2015: Final Table:)
+2016,Liga,,1,Erchim,Erchim,18,17,0,1,70,12,51,RSSSF (mong2016: Final Table:)
+2016,Liga,,2,Khangarid,Khangarid,18,14,1,3,54,23,43,RSSSF (mong2016: Final Table:)
+2016,Liga,,3,Khoromkhon,Khoromkhon,18,10,2,6,42,25,32,RSSSF (mong2016: Final Table:)
+2016,Liga,,4,Ulaanbaataryi Unaganuud,Ulaanbaataryn Unaganuud,18,10,2,6,40,28,32,RSSSF (mong2016: Final Table:)
+2016,Liga,,5,Deren,Deren,18,8,1,9,28,27,25,RSSSF (mong2016: Final Table:)
+2016,Liga,,6,FC Ulaanbaatar,FC Ulaanbaatar,18,6,5,7,33,41,23,RSSSF (mong2016: Final Table:)
+2016,Liga,,7,Selenge Press FC,SP Falcons,18,6,4,8,43,40,22,RSSSF (mong2016: Final Table:)
+2016,Liga,,8,Ulaanbaatar City,Ulaanbaatar City,18,6,3,9,32,32,21,RSSSF (mong2016: Final Table:)
+2016,Liga,,9,SM Bayangol FC,New Mongol Bayangol,18,2,3,13,24,57,9,RSSSF (mong2016: Final Table:)
+2016,Liga,,10,Ulaanbaataryi Mazaalaynuud,Ulaanbaataryn Mazaalaynuud,18,0,1,17,9,90,1,RSSSF (mong2016: Final Table:)
+2017,Liga,,1,Erchim,Erchim,18,13,3,2,47,15,42,RSSSF (mong2017: Final Table:)
+2017,Liga,,2,Ulaanbaatar City,Ulaanbaatar City,18,12,2,4,38,15,38,RSSSF (mong2017: Final Table:)
+2017,Liga,,3,Athletic 220 FC,Athletic 220,18,10,4,4,32,21,34,RSSSF (mong2017: Final Table:)
+2017,Liga,,4,Deren,Deren,18,9,2,7,18,15,29,RSSSF (mong2017: Final Table:)
+2017,Liga,,5,Khangarid,Khangarid,18,7,6,5,29,27,27,RSSSF (mong2017: Final Table:)
+2017,Liga,,6,Selenge Press FC,SP Falcons,18,6,3,9,25,37,21,RSSSF (mong2017: Final Table:)
+2017,Liga,,7,Goyo FC,Anduud City,18,5,5,8,18,25,20,RSSSF (mong2017: Final Table:)
+2017,Liga,,8,FC Ulaanbaatar,FC Ulaanbaatar,18,5,2,11,26,31,17,RSSSF (mong2017: Final Table:)
+2017,Liga,,9,Khoromkhon,Khoromkhon,18,4,3,11,20,44,15,RSSSF (mong2017: Final Table:)
+2017,Liga,,10,Ulaanbaataryi Unaganuud,Ulaanbaataryn Unaganuud,18,2,4,12,11,34,10,RSSSF (mong2017: Final Table:)
+2018,Liga,,1,Erchim,Erchim,18,12,5,1,52,17,41,RSSSF (mong2018: Final Table:)
+2018,Liga,,2,FC Ulaanbaatar,FC Ulaanbaatar,18,10,7,1,41,17,37,RSSSF (mong2018: Final Table:)
+2018,Liga,,3,Anduud City,Anduud City,18,10,5,3,31,18,35,RSSSF (mong2018: Final Table:)
+2018,Liga,,4,Athletic 220 FC,Athletic 220,18,9,6,3,39,15,33,RSSSF (mong2018: Final Table:)
+2018,Liga,,5,Deren,Deren,18,8,7,3,41,15,31,RSSSF (mong2018: Final Table:)
+2018,Liga,,6,Ulaanbaatar City,Ulaanbaatar City,18,7,5,6,30,28,26,RSSSF (mong2018: Final Table:)
+2018,Liga,,7,Khangarid,Khangarid,18,4,6,8,24,26,18,RSSSF (mong2018: Final Table:)
+2018,Liga,,8,Selenge Press FC,SP Falcons,18,3,4,11,22,41,13,RSSSF (mong2018: Final Table:)
+2018,Liga,,9,Arvis FC,Arvis,18,2,4,12,24,62,10,RSSSF (mong2018: Final Table:)
+2018,Liga,,10,Gepro FC,Sumida-Gepro,18,0,1,17,8,73,1,RSSSF (mong2018: Final Table:)
+2019,Primeira fase,,1,Erchim,Erchim,18,13,2,3,57,23,41,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,2,Ulaanbaatar City,Ulaanbaatar City,18,12,3,3,48,19,39,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,3,Athletic 220 FC,Athletic 220,18,10,4,4,47,27,34,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,4,Khangarid,Khangarid,18,11,1,6,57,39,34,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,5,Deren,Deren,18,9,4,5,37,21,31,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,6,SP Falcons,SP Falcons,18,10,0,8,44,25,30,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,7,Anduud City,Anduud City,18,8,1,9,30,45,25,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,8,FC Ulaanbaatar,FC Ulaanbaatar,18,5,4,9,32,32,19,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,9,Khoromkhon,Khoromkhon,18,2,0,16,13,85,6,RSSSF (mong2019: Primeira fase)
+2019,Primeira fase,,10,Khaan Khuns Titem,Khaan Khuns Titem,18,0,1,17,15,64,1,RSSSF (mong2019: Primeira fase)
+2019,Segunda fase,Grupo do título,1,Ulaanbaatar City,Ulaanbaatar City,22,15,3,4,60,24,48,"RSSSF (mong2019: Segunda fase, Grupo do título)"
+2019,Segunda fase,Grupo do título,2,Erchim,Erchim,22,15,3,4,65,28,48,"RSSSF (mong2019: Segunda fase, Grupo do título)"
+2019,Segunda fase,Grupo do título,3,Khangarid,Khangarid,22,13,1,8,62,45,40,"RSSSF (mong2019: Segunda fase, Grupo do título)"
+2019,Segunda fase,Grupo do título,4,Athletic 220 FC,Athletic 220,22,10,6,6,52,38,36,"RSSSF (mong2019: Segunda fase, Grupo do título)"
+2019,Segunda fase,Grupo do título,5,Deren,Deren,22,10,5,7,41,28,35,"RSSSF (mong2019: Segunda fase, Grupo do título)"
+2019,Segunda fase,Grupo do rebaixamento,6,SP Falcons,SP Falcons,22,12,2,8,65,31,38,"RSSSF (mong2019: Segunda fase, Grupo do rebaixamento)"
+2019,Segunda fase,Grupo do rebaixamento,7,FC Ulaanbaatar,FC Ulaanbaatar,22,8,5,9,47,37,29,"RSSSF (mong2019: Segunda fase, Grupo do rebaixamento)"
+2019,Segunda fase,Grupo do rebaixamento,8,Anduud City,Anduud City,22,9,1,12,38,63,28,"RSSSF (mong2019: Segunda fase, Grupo do rebaixamento)"
+2019,Segunda fase,Grupo do rebaixamento,9,Khaan Khuns Titem,Khaan Khuns Titem,22,2,2,18,23,67,8,"RSSSF (mong2019: Segunda fase, Grupo do rebaixamento)"
+2019,Segunda fase,Grupo do rebaixamento,10,Khoromkhon,Khoromkhon,22,2,0,20,18,110,6,"RSSSF (mong2019: Segunda fase, Grupo do rebaixamento)"
+2020,Liga,,1,Athletic 220 FC,Athletic 220,18,12,4,2,56,14,40,RSSSF (mong2020: Final Table:)
+2020,Liga,,2,FC Ulaanbaatar,FC Ulaanbaatar,18,12,2,4,56,22,38,RSSSF (mong2020: Final Table:)
+2020,Liga,,3,Khangarid FC,Khangarid,18,11,3,4,52,24,36,RSSSF (mong2020: Final Table:)
+2020,Liga,,4,Khaan Khuns-Erchim FC,Erchim,18,11,2,5,64,20,35,RSSSF (mong2020: Final Table:)
+2020,Liga,,5,SP Falcons FC,SP Falcons,18,11,2,5,49,18,35,RSSSF (mong2020: Final Table:)
+2020,Liga,,6,Deren FC,Deren,18,10,3,5,40,21,33,RSSSF (mong2020: Final Table:)
+2020,Liga,,7,Ulaanbaatar City FC,Ulaanbaatar City,18,7,3,8,38,28,24,RSSSF (mong2020: Final Table:)
+2020,Liga,,8,Anduud City FC,Anduud City,18,3,1,14,21,72,10,RSSSF (mong2020: Final Table:)
+2020,Liga,,9,Ulaanbaataryi Mazaalaynuud,Ulaanbaataryn Mazaalaynuud,18,3,0,15,10,77,9,RSSSF (mong2020: Final Table:)
+2020,Liga,,10,FC Sumida-Gepro,Sumida-Gepro,18,0,0,18,7,97,0,RSSSF (mong2020: Final Table:)
+2021,Liga,,1,Athletic 220 FC,Athletic 220,18,13,1,4,42,20,40,RSSSF (mong2021: Final Table:)
+2021,Liga,,2,Deren FC,Deren,18,11,2,5,32,19,35,RSSSF (mong2021: Final Table:)
+2021,Liga,,3,SP Falcons FC,SP Falcons,18,11,2,5,38,24,35,RSSSF (mong2021: Final Table:)
+2021,Liga,,4,FC Ulaanbaatar,FC Ulaanbaatar,18,9,6,3,34,16,33,RSSSF (mong2021: Final Table:)
+2021,Liga,,5,Khaan Khuns-Erchim FC,Erchim,18,9,3,6,33,19,30,RSSSF (mong2021: Final Table:)
+2021,Liga,,6,Ulaanbaatar City FC,Ulaanbaatar City,18,9,2,7,42,40,29,RSSSF (mong2021: Final Table:)
+2021,Liga,,7,Khangarid FC,Khangarid,18,5,3,10,30,45,18,RSSSF (mong2021: Final Table:)
+2021,Liga,,8,BCH Lions,BCH Lions,18,5,2,11,36,51,17,RSSSF (mong2021: Final Table:)
+2021,Liga,,9,Khoromkhon,Khoromkhon,18,5,2,11,31,47,17,RSSSF (mong2021: Final Table:)
+2021,Liga,,10,Ulaanbaataryi Mazaalaynuud,Ulaanbaataryn Mazaalaynuud,18,0,3,15,12,49,3,RSSSF (mong2021: Final Table:)
+2021/22,Liga,,1,Khaan Khuns-Erchim FC,Erchim,18,14,2,2,63,15,44,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,2,FC Ulaanbaatar,FC Ulaanbaatar,18,13,2,3,56,18,41,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,3,Ulaanbaatar City FC,Ulaanbaatar City,18,10,3,5,51,28,33,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,4,Deren FC,Deren,18,10,2,6,42,26,32,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,5,Tuv Buganuud,Central Stallions,18,9,3,6,38,33,30,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,6,SP Falcons FC,SP Falcons,18,9,2,7,39,33,29,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,7,Athletic 220 FC,Athletic 220,18,3,5,10,18,31,14,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,8,Khangarid FC,Khangarid,18,3,3,12,19,44,12,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,9,Khovd Club,Khovdyn Khuleguud,18,3,2,13,25,69,11,RSSSF (mong2022: Final Table:)
+2021/22,Liga,,10,BCH Lions,BCH Lions,18,2,4,12,19,73,10,RSSSF (mong2022: Final Table:)
+2022/23,Liga,,1,FC Ulaanbaatar,FC Ulaanbaatar,24,21,2,1,108,15,62,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,2,Deren FC,Deren,24,15,3,6,76,29,48,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,3,SP Falcons FC,SP Falcons,24,14,4,6,68,29,46,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,4,Khovd Club,Khovdyn Khuleguud,24,15,3,6,86,37,42,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,5,Tuv Azarganuud-Tuv Buganuud,Central Stallions,24,12,0,12,73,66,30,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,6,Khangarid FC,Khangarid,24,7,2,15,43,96,23,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,7,Khaan Khuns-Erchim FC,Erchim,24,8,1,15,55,61,22,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,8,Khoromkhon,Khoromkhon,24,5,2,17,33,84,17,RSSSF (mong2023: Final Table:)
+2022/23,Liga,,9,BCH Lions,BCH Lions,24,2,1,21,31,156,7,RSSSF (mong2023: Final Table:)
+2023/24,Liga,,1,Bulgan SP Falcons FC,SP Falcons,27,21,2,4,88,19,65,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,2,Khangarid FC,Khangarid,27,18,5,4,71,36,59,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,3,Deren FC,Deren,27,15,6,6,80,32,51,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,4,FC Ulaanbaatar,FC Ulaanbaatar,27,15,1,11,70,40,46,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,5,Tuv Azarganuud,Central Stallions,27,14,3,10,72,47,45,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,6,Khoromkhon,Khoromkhon,27,14,1,12,69,66,43,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,7,Khaan Khuns-Erchim FC,Erchim,27,11,7,9,72,70,40,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,8,Brera Ilch,Brera Ilch,27,8,0,19,51,85,24,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,9,Khovd Club,Khovdyn Khuleguud,27,3,2,22,32,89,11,RSSSF (mong2024: Final Table:)
+2023/24,Liga,,10,Bavarians FC,Bavarians,27,2,1,24,33,154,7,RSSSF (mong2024: Final Table:)
+2024/25,Liga,,1,SP Falcons FC,SP Falcons,27,21,4,2,104,19,67,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,2,Khangarid FC,Khangarid,27,18,3,6,66,32,57,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,3,FC Ulaanbaatar,FC Ulaanbaatar,27,15,6,6,65,40,51,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,4,Deren FC,Deren,27,15,5,7,83,30,50,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,5,Bishrelt Khoromkhon,Khoromkhon,27,11,1,15,58,89,34,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,6,Khovdyn Khuleguud,Khovdyn Khuleguud,27,9,5,13,72,61,32,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,7,Hunters Mongolia,Hunters,27,8,5,14,38,49,29,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,8,Erchim FC,Erchim,27,7,6,14,54,64,27,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,9,Tuv Azarganuud,Central Stallions,27,7,1,19,31,156,22,RSSSF (mong2025: Final Table:)
+2024/25,Liga,,10,Brera Ilch,Brera Ilch,27,4,4,19,43,74,16,RSSSF (mong2025: Final Table:)
+2025/26,Primeira fase,,1,FC Ulaanbaatar,FC Ulaanbaatar,16,13,2,1,65,9,41,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,2,Central Stallions,Central Stallions,16,12,3,1,54,14,39,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,3,Khangarid FC,Khangarid,16,10,3,3,59,19,33,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,4,Deren FC,Deren,16,9,3,4,57,16,30,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,5,Hunters Mongolia,Hunters,16,7,3,6,44,27,24,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,6,Khovd Western,Khovd Western,16,5,3,8,29,36,18,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,7,Khovdyn Khuleguud,Khovdyn Khuleguud,16,4,0,12,28,73,12,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,8,Bishrelt Khoromkhon,Khoromkhon,16,2,0,14,27,86,6,RSSSF (mong2026: Primeira fase)
+2025/26,Primeira fase,,9,Ulaangom City,Ulaangom City,16,1,1,14,16,99,4,RSSSF (mong2026: Primeira fase)
+2025/26,Segunda fase,Grupo do título,1,FC Ulaanbaatar,FC Ulaanbaatar,22,17,2,3,81,19,53,"RSSSF (mong2026: Segunda fase, Grupo do título)"
+2025/26,Segunda fase,Grupo do título,2,Central Stallions,Central Stallions,22,14,4,4,60,26,46,"RSSSF (mong2026: Segunda fase, Grupo do título)"
+2025/26,Segunda fase,Grupo do título,3,Deren FC,Deren,22,14,3,5,70,23,45,"RSSSF (mong2026: Segunda fase, Grupo do título)"
+2025/26,Segunda fase,Grupo do título,4,Khangarid FC,Khangarid,22,10,4,8,68,34,34,"RSSSF (mong2026: Segunda fase, Grupo do título)"
+2025/26,Segunda fase,Grupo de baixo,5,Hunters Mongolia,Hunters,20,11,3,6,72,29,36,"RSSSF (mong2026: Segunda fase, Grupo de baixo)"
+2025/26,Segunda fase,Grupo de baixo,6,Khovd Western,Khovd Western,20,7,3,10,37,42,24,"RSSSF (mong2026: Segunda fase, Grupo de baixo)"
+2025/26,Segunda fase,Grupo de baixo,7,Khovdyn Khuleguud,Khovdyn Khuleguud,20,5,1,14,39,86,16,"RSSSF (mong2026: Segunda fase, Grupo de baixo)"
+2025/26,Segunda fase,Grupo de baixo,8,Ulaangom City,Ulaangom City,20,3,2,15,27,117,11,"RSSSF (mong2026: Segunda fase, Grupo de baixo)"
+2025/26,Segunda fase,Grupo de baixo,9,Bishrelt Khoromkhon,Khoromkhon,20,2,0,18,31,109,6,"RSSSF (mong2026: Segunda fase, Grupo de baixo)"
