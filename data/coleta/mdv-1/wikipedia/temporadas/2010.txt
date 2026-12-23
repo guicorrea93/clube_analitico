@@ -1,0 +1,98 @@
+{{context|date=October 2014}}
+{{Infobox football league season
+|name=[[Dhivehi League]]
+|season=2010
+|champions=[[VB Sports Club]]<br>2nd Dhivehi League title
+|relegated=[[Thoddoo FC]]
+|continental_cup1=[[2011 AFC Cup|AFC Cup]]
+|continental_cup1_qualifiers=[[VB Sports Club]]
+|top_goalscorer=[[Ali Ashfaq]]
+|highest_scoring=
+|goals=
+|longest_winning_run=
+|longest_unbeaten_run=21 games<br />[[VB Sports Club]]
+|longest_winless_run=
+|longest_losing_run=
+|prev_season=[[2009 Dhivehi League|2009]]
+|next_season=[[2011 Dhivehi League|2011]]
+
+}}
+
+Statistics of [[Dhivehi League]] in the 2010 season.
+
+==Clubs==
+*[[All Youth Linkage FC]]
+*[[Club Valencia]]
+*[[Maaziya SRC]]
+*[[New Radiant SC]] 
+*[[Thoddoo FC]] (name changed from Kalhaidhoo ZJ)
+*[[VB Sports]]
+*[[Victory Sports Club]]
+*[[Vyansa]] 
+
+==League table==
+<!--To include this table in a page, use
+{{:2010 Dhivehi League|transcludesection=League table}}
+-->{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+
+|team1=VBS|name_VBS=[[VB Sports Club]]
+|team2=VIC|name_VIC=[[Victory Sports Club]]
+|team3=MAA|name_MAA=[[Maziya S&RC]]
+|team4=NRA|name_NRA=[[New Radiant]]
+|team5=VLC|name_VLC=[[Club Valencia]]
+|team6=VYA|name_VYA=[[Vyansa]]
+|team7=THO|name_THO=[[Thoddoo FC]]
+|team8=AYL|name_AYL=[[Club All Youth Linkage]]
+
+|win_VBS=16|draw_VBS=5|loss_VBS=0|gf_VBS=66|ga_VBS=17
+|win_VIC=12|draw_VIC=6|loss_VIC=3|gf_VIC=35|ga_VIC=16
+|win_MAA=10|draw_MAA=8|loss_MAA=3|gf_MAA=35|ga_MAA=17
+|win_NRA=11|draw_NRA=3|loss_NRA=7|gf_NRA=44|ga_NRA=31
+|win_VLC=8|draw_VLC=6|loss_VLC=7|gf_VLC=34|ga_VLC=32
+|win_VYA=4|draw_VYA=5|loss_VYA=12|gf_VYA=19|ga_VYA=37
+|win_THO=4|draw_THO=0|loss_THO=17|gf_THO=16|ga_THO=60
+|win_AYL=1|draw_AYL=3|loss_AYL=17|gf_AYL=16|ga_AYL=55
+
+|col_ACPC=#ccffcc|text_ACPC=[[2011 AFC Cup]]<br>[[#President's Cup|President's Cup]]
+|note_res_ACPC=Victory SC qualified for the 2011 AFC Cup as [[2010 Maldives FA Cup]] winners. 
+|result1=ACPC
+|result2=ACPC
+|col_PC=#ffffcc|text_PC=[[#President's Cup|President's Cup]]
+|result3=PC|result4=PC
+|col_QR=#ffcccc|text_QR=[[#Promotion/relegation playoff|Promotion/relegation playoff]]
+|result7=QR|result8=QR
+|update=complete|source=[https://www.rsssf.org/tablesm/maled2010.html RSSSF.com]
+}}
+
+==2011 Dhivehi League promotion/relegation play-off==
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|sortable_table=y
+
+|team1=AYL|name_AYL=[[Club All Youth Linkage]]
+|team2=EAG|name_EAG=[[Club Eagles]]
+|team3=THO|name_THO=[[Thoddoo FC]]
+|win_AYL=1|draw_AYL=1|loss_AYL=0|gf_AYL=2|ga_AYL=0
+|win_EAG=1|draw_EAG=1|loss_EAG=0|gf_EAG=1|ga_EAG=0
+|win_THO=0|draw_THO=0|loss_THO=2|gf_THO=0|ga_THO=3
+
+|col_DL=#ccccff|text_DL=[[2011 Dhivehi League]]
+|result1=DL|result2=DL
+|update=complete|source=[https://www.rsssf.org/tablesm/maled2010.html rsssf.com]
+}}
+
+==External links==
+*[https://web.archive.org/web/20111105005234/http://www.rsssf.com/tablesm/maled2010.html Maldives 2010], RSSSF.com
+
+{{Dhivehi League seasons}}
+{{2010 in Asian Football (AFC)}}
+
+[[Category:Dhivehi League seasons]]
+[[Category:2009–10 in Asian association football leagues|Maldives]]
+[[Category:2010–11 in Asian association football leagues|Maldives]]
+[[Category:2010 in Maldivian football|1]]
+
+
+{{Maldives-footy-competition-stub}}

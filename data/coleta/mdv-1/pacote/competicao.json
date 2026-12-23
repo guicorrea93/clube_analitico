@@ -1,0 +1,16 @@
+{
+ "slug": "mdv-1",
+ "nome": "Campeonato Maldívio",
+ "nome_curto": "Maldívio",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MDV",
+ "pais_nome": "Maldivas",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Maldívio",
+ "menu_painel": "Maldivas · 1ª divisão",
+ "do_painel": "do Campeonato Maldívio",
+ "o_painel": "o Campeonato Maldívio",
+ "observacao": "liga nacional desde 2000: Dhivehi League (2000-2014; até 2008 a fase classificatória do playoff nacional, o National Championship / President's Cup) e Dhivehi Premier League (desde 2015); 2024 e 2025 sem campeonato; o National Championship (1946-2005) e a President's Cup não entram"
+}

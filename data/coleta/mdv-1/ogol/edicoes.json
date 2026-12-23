@@ -1,0 +1,202 @@
+[
+{
+"id": 91829,
+"rotulo": "2000",
+"temporada": "2000",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91828,
+"rotulo": "2001",
+"temporada": "2001",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91827,
+"rotulo": "2002",
+"temporada": "2002",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91826,
+"rotulo": "2003",
+"temporada": "2003",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91825,
+"rotulo": "2004",
+"temporada": "2004",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91824,
+"rotulo": "2005",
+"temporada": "2005",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91823,
+"rotulo": "2006",
+"temporada": "2006",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91822,
+"rotulo": "2007",
+"temporada": "2007",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91821,
+"rotulo": "2008",
+"temporada": "2008",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91837,
+"rotulo": "2009",
+"temporada": "2009",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91836,
+"rotulo": "2010",
+"temporada": "2010",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91835,
+"rotulo": "2011",
+"temporada": "2011",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91834,
+"rotulo": "2012",
+"temporada": "2012",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91833,
+"rotulo": "2013",
+"temporada": "2013",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91832,
+"rotulo": "2014",
+"temporada": "2014",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 93106,
+"rotulo": "2015",
+"temporada": "2015",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101882,
+"rotulo": "2016",
+"temporada": "2016",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 125433,
+"rotulo": "2017",
+"temporada": "2017",
+"jogos": 56,
+"primeira": "2017-08-04",
+"ultima": "2017-11-25"
+},
+{
+"id": 129044,
+"rotulo": "2018",
+"temporada": "2018",
+"jogos": 52,
+"primeira": "2018-06-26",
+"ultima": "2018-10-26"
+},
+{
+"id": 142374,
+"rotulo": "2019",
+"temporada": "2019/20",
+"jogos": 87,
+"primeira": "2019-06-14",
+"ultima": "2020-03-02"
+},
+{
+"id": 160466,
+"rotulo": "2020",
+"temporada": "fora",
+"jogos": 50,
+"primeira": "2019-01-08",
+"ultima": "2019-10-25"
+},
+{
+"id": 154233,
+"rotulo": "2021",
+"temporada": "2020/21",
+"jogos": 56,
+"primeira": "2020-12-13",
+"ultima": "2021-05-02"
+},
+{
+"id": 168528,
+"rotulo": "2022",
+"temporada": "2022",
+"jogos": 84,
+"primeira": "2022-02-16",
+"ultima": "2022-08-01"
+},
+{
+"id": 177420,
+"rotulo": "2023",
+"temporada": "2023",
+"jogos": 56,
+"primeira": "2023-05-08",
+"ultima": "2023-12-19"
+},
+{
+"id": 208244,
+"rotulo": "2025/26",
+"temporada": "2025/26",
+"jogos": 90,
+"primeira": "2025-09-18",
+"ultima": "2026-02-06"
+}
+]
