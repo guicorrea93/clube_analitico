@@ -38,7 +38,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | 180e9d4c | 0 | [ben-1](ben-1.md) |
 | Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | dcbea6b9 | 0 | [gab-1](gab-1.md) |
 | Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | 777c73d9 | 0 | [com-1](com-1.md) |
-| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | — | 0 | [gam-1](gam-1.md) |
+| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | 843f3d65 | 0 | [gam-1](gam-1.md) |
+| Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | — | 0 | [eqg-1](eqg-1.md) |
 
 ## Pendências de todas as competições
 
@@ -216,6 +217,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **gam-1:** 54 jogos só com o vencedor ("bt"/"lt") de 1998/99 a 2007; os "Missing Matches" de 1999/00 entram com o mando que a própria página diz não saber; em 2025/26 falta o resultado do play-off do rebaixamento (Today Makes Tomorrow, 14º). O ogol dá outro placar em 6 jogos e datas um mês antes em 2023 e 2025/26: fica a RSSSF, que fecha com as tabelas.
 - **gam-1:** Artilheiros: nenhum com duas fontes (COD1-009). A Wikipédia en dá 8 anos; a RSSSF só o nome em 2001/02 (Pa Amadou Gai, sem os gols). Autores dos gols em parte dos jogos de 2007 a 2023; cartões, nenhum.
 - **gam-1:** Identidade a conferir: Africell = Sait Matty ("changed name" em 08/04/2009; o nome de exibição é o último); GPA como um clube só (o de 1973 e o refeito do Falcons FC em 1996); Real de Banjul = Benson and Hedges; Adonis = Arrance; Starlight Banjul = Starlight Gunners; Samger = Cherno Samba Academy. Separados: o Mass Sosseh e o Joggifans (1994/95), e o Falcons de Abuko e o GPA. O ogol chama o Elite United de 2021/22 de "Sporting Real FC".
+- **eqg-1:** 1979 a 1999 pela lista de campeões e pelas poucas páginas da RSSSF (1979, 1987, 1990, 1997 a 1999): só o campeão, o vice em 1998 e 1999 e a tabela insular de 1990 (só jogos e pontos); de 2000 a 2014 só parte dos jogos (2000, 2003 a 2005, 2007, 2008, 2010 a 2014), a ordem final da liguilla em 2001, 2002 e 2004 e só o campeão em 2001, 2006 e 2009; 2017/18 só com as tabelas "reportadas" de 05/08; 2018/19 e 2026 só com os jogos da liguilla. Fonte que resolveria: o arquivo da FEGUIFUT ou a imprensa de Malabo.
+- **eqg-1:** Decisões do Guilherme (23/12, opção A em todas): a era colonial (1948/49 a 1978), 1993 a 1995 (campeão desconhecido) e 2020/21 (não disputada) fora; de 2000 em diante os grupos regionais (Continental e Insular) e a Liguilla Nacional; 2019/20 sem campeão, com as tabelas da interrupção; 1990 com a tabela insular e 1987 só com o campeão; 1997 Deportivo Mongomo; os rótulos da RSSSF. Fora também os play-offs de acesso de 2015 e 2015/16.
+- **eqg-1:** 2016/17 com uma divergência sem terceira fonte (Racing de Micomeseng x Real Bumudi: a tabela fecha com o placar invertido), seis desclassificados depois da 2ª rodada com os jogos anulados e a liguilla com só 11 dos 18 jogos (sem vice); 2023 com a liguilla completada por 2 jogos do ogol e a ordem calculada pelos 15 jogos. A Wikipédia es dá o The Panther campeão de 2025/26, sem fonte (RSSSF e Wikipédia en: 15 de Agosto).
+- **eqg-1:** Nenhum artilheiro (o único da RSSSF, Marc Kawale em 2014, não tem segunda fonte; COD1-009); autores dos gols em 3 gols; cartões, nenhum.
+- **eqg-1:** Identidade a conferir: Sony de Elá Nguema = CD Elá Nguema = Deportivo Elá Nguema (1990); Diablo Rojo de Niefang = UD Estrella Roja (separada da Estrella Roja de 1990); Futuro Kings = Estrellas del Futuro (separada da Estrella de Futuro de 2023 em diante); Deportivo Mongomo x AD Mongomo; Unión Vesper x Inter Vesper; o Real Rebola de 1979 e o de 2017/18 em diante como um só. O Akonanguí fica sem cidade (a RSSSF dá Malabo, Bata e Ebebiyin). O ogol só tem as liguillas de 2018/19, 2021/22 e 2023 (45 jogos casados, sem mando trocado).
 
 ## Próximas competições
 

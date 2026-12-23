@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -646,6 +646,30 @@ PENDENCIAS: dict[str, list[str]] = {
         "Adonis = Arrance; Starlight Banjul = Starlight Gunners; Samger = Cherno Samba Academy. Separados: o Mass "
         "Sosseh e o Joggifans (1994/95), e o Falcons de Abuko e o GPA. O ogol chama o Elite United de 2021/22 de "
         "\"Sporting Real FC\".",
+    ],
+    "eqg-1": [
+        "1979 a 1999 pela lista de campeões e pelas poucas páginas da RSSSF (1979, 1987, 1990, 1997 a 1999): só o "
+        "campeão, o vice em 1998 e 1999 e a tabela insular de 1990 (só jogos e pontos); de 2000 a 2014 só parte dos "
+        "jogos (2000, 2003 a 2005, 2007, 2008, 2010 a 2014), a ordem final da liguilla em 2001, 2002 e 2004 e só o "
+        "campeão em 2001, 2006 e 2009; 2017/18 só com as tabelas \"reportadas\" de 05/08; 2018/19 e 2026 só com os "
+        "jogos da liguilla. Fonte que resolveria: o arquivo da FEGUIFUT ou a imprensa de Malabo.",
+        "Decisões do Guilherme (23/12, opção A em todas): a era colonial (1948/49 a 1978), 1993 a 1995 (campeão "
+        "desconhecido) e 2020/21 (não disputada) fora; de 2000 em diante os grupos regionais (Continental e Insular) "
+        "e a Liguilla Nacional; 2019/20 sem campeão, com as tabelas da interrupção; 1990 com a tabela insular e 1987 "
+        "só com o campeão; 1997 Deportivo Mongomo; os rótulos da RSSSF. Fora também os play-offs de acesso de 2015 e "
+        "2015/16.",
+        "2016/17 com uma divergência sem terceira fonte (Racing de Micomeseng x Real Bumudi: a tabela fecha com o "
+        "placar invertido), seis desclassificados depois da 2ª rodada com os jogos anulados e a liguilla com só 11 "
+        "dos 18 jogos (sem vice); 2023 com a liguilla completada por 2 jogos do ogol e a ordem calculada pelos 15 "
+        "jogos. A Wikipédia es dá o The Panther campeão de 2025/26, sem fonte (RSSSF e Wikipédia en: 15 de Agosto).",
+        "Nenhum artilheiro (o único da RSSSF, Marc Kawale em 2014, não tem segunda fonte; COD1-009); autores dos gols"
+        " em 3 gols; cartões, nenhum.",
+        "Identidade a conferir: Sony de Elá Nguema = CD Elá Nguema = Deportivo Elá Nguema (1990); Diablo Rojo de "
+        "Niefang = UD Estrella Roja (separada da Estrella Roja de 1990); Futuro Kings = Estrellas del Futuro "
+        "(separada da Estrella de Futuro de 2023 em diante); Deportivo Mongomo x AD Mongomo; Unión Vesper x Inter "
+        "Vesper; o Real Rebola de 1979 e o de 2017/18 em diante como um só. O Akonanguí fica sem cidade (a RSSSF dá "
+        "Malabo, Bata e Ebebiyin). O ogol só tem as liguillas de 2018/19, 2021/22 e 2023 (45 jogos casados, sem mando"
+        " trocado).",
     ],
 }
 

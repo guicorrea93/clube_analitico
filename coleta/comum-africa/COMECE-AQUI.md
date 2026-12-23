@@ -108,7 +108,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 31 | — | 87 | Gabão (GAB) | `gab-1` | pronto |
 | 32 | — | 105 | Comores (COM) | `com-1` | pronto |
 | 33 | — | 107 | Gâmbia (GAM) | `gam-1` | pronto |
-| 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` |  |
+| 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` | pronto |
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` |  |
 | 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` |  |
 | 37 | — | 125 | Ruanda (RWA) | `rwa-1` |  |
@@ -164,7 +164,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `ben-1` Beninense | 49 (1969–2025/26) | 5.708 | 61 | "Coleta Benin (ben-1)..." (23/12; teste OK) | sim (23/12) |
 | `gab-1` Gabonês | 47 (1977/78–2026) | 3.588 | 67 | "Coleta Gabão (gab-1)..." (23/12; teste OK) | sim (23/12) |
 | `com-1` Comorense | 34 (1979/80–2025/26) | 89 | 24 | "Coleta Comores (com-1)..." (23/12; teste OK) | sim (23/12) |
-| `gam-1` Gambiano | 60 (1965/66–2025/26) | 3.604 | 43 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `gam-1` Gambiano | 60 (1965/66–2025/26) | 3.604 | 43 | "Coleta Gâmbia (gam-1)..." (23/12; teste OK) | sim (23/12) |
+| `eqg-1` Equato-Guineense | 44 (1979–2026) | 1.529 | 74 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -263,7 +264,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13t. `gam-1` (Gâmbia): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. Vai de 1965/66 a 2025/26:
     60 edições, 57 campeões e 1988/89, 1990/91 e 2019/20 sem campeão. Ficam fora a era colonial, 1989/90 e o play-off de
     acesso; de 1965/66 a 1993/94 só o campeão; GPA um clube só. Pacote pronto em 23/12 (teste de carga OK; recado no fim
-    de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    de `docs/coleta/pedidos-africa.md`); no GitHub (843f3d65).
+13u. `eqg-1` (Guiné Equatorial): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1979 a 2026, 44
+    edições: 43 campeões e a 2019/20 sem campeão; a era colonial, 1993 a 1995, 2020/21 e 2026/27 fora; de 2000 em diante
+    os grupos regionais e a Liguilla Nacional; até 2012 quase só o campeão). Pacote pronto em 23/12 (teste de carga OK;
+    recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -521,6 +526,14 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Guiné Equatorial (`eqg-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a Primera División desde 1979 (o primeiro ano com as ligas de europeus e de locais unidas), como a lista da RSSSF (`tablese/eqguineachamp.html`; o radical é "eqguinea") e as Wikipédias en, fr, pt e es: 44 edições, 43 com campeão e a 2019/20 sem (abandonada pela Covid-19, com as tabelas e os jogos da interrupção). Temporadas: ano civil de 1979 a 2015, duas metades de 2015/16 a 2021/22 (a 2018/19 e a 2019/20 jogadas inteiras no ano de fim: `ANO_UNICO`), "2023" em ano civil, 2023/24 e 2024/25 em duas metades, "2026" em ano civil (no papel a 2025/26). Fora: as copas, a supercopa, os troféus e a 2ª e a 3ª divisões.
+- **Decisões do Guilherme (23/12, opção A):** a era colonial (1948/49 a 1978) fica de fora; 1993, 1994 e 1995 (campeão "not known", nenhum dado) ficam de fora; de 2000 em diante entram os grupos regionais da 1ª fase e a Liguilla Nacional (em 2015/16 também o Top 4, a semifinal e a final); 2019/20 sem campeão; 1990 com a tabela insular como classificação incompleta e 1987 só com o campeão; 1997 Deportivo Mongomo; os rótulos da RSSSF. Pela mesma regra ficam fora a 2020/21 (não disputada), a 2026/27 (em curso) e os play-offs de acesso de 2015 e 2015/16 (`trechos` em duas partes no `edicoes.py`).
+- As regiões ("Región Continental", "Región Insular") viram os grupos "Continental" e "Insular" (`ler_rsssf.linhas`); dentro da liguilla o título da região é lista de participantes e sai. Fases: "First Stage" = 1ª fase; "Top 4" = segunda fase; "Liguilla", "Final stage", "National Playoff" = fase final. Anos com só parte dos jogos: `incompleta`; classificação incompleta da página (`parcial`) em 1990, 2001, 2002 e 2004; 2017/18 só com as tabelas "reportadas" (`Edicao.tabelas`); vice da página em 1998, 1999 e 2017/18 (`VICE_PAGINA`). Nas incompletas o vice fica vazio, salvo quando a ordem final ou os jogos completos da liguilla estão na página (`VICE_DA_TABELA`: 2001, 2002, 2004, 2018/19, 2023, 2026; `SEM_VICE`: 2016/17). Tabelas depois de poucas rodadas ficam fora (`TABELAS_FORA`; o `conferir.py` marca como parciais "Halfway Table", "Table (Apr 20)", "Tables (rd 10)", "Top of Table"). 2 pontos por vitória em 1990; 3 de 2000 em diante.
+- Casos especiais: 2003 (jogo com adversário incerto: `CORRIGE` descarta); 2016/17 (seis desclassificados depois da 2ª rodada: `ANULA_CLUBE`; a liguilla soma os pontos da 1ª fase e só tem 11 dos 18 jogos); 2023 (os 2 jogos da última rodada da liguilla vêm do ogol: `EXTRAS`; ordem pelos 15 jogos: `ORDEM_FINAL`); 2024/25 (Atlético Semu e Estrella de Futuro desistiram sem jogar; Inter Litoral expulso depois da temporada); rebaixados que a tabela não marca em 2012, 2013, 2015, 2015/16, 2016/17 e 2017/18 (`SITUACAO_FIXA`).
+- Identidade pelas notas das páginas ("renamed", "changed name"; ver `clubes_eqg.py`). Nomes genéricos levam a cidade da RSSSF ou o país; cidade só quando a RSSSF dá (o Akonanguí fica sem cidade).
+- ogol ("Liga Guiné Equatorial", `ogol.com.br/competicao/liga-guine-equatorial/1577`, canonical conferido): os links das edições de 1979 a 2023, mas só as liguillas de 2019 (a 2018/19), 2022 (a 2021/22) e 2023 têm jogos; o casamento só usa os jogos da fase final (`outras_fontes.ogol`). Wikipédia: a lista "Previous winners" do artigo en "Equatoguinean Primera División" (2ª fonte do campeão, com o quadro do topo para a 2026; bate em 43 de 43); não há artigos de temporada nem artilheiros.
 
 **Gâmbia (`gam-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência (GFA League First Division, GFF League First Division), como a lista da RSSSF (`tablesg/gambchamp.html`, "Championships (57; since independence only)"). São 60 edições: 57 com campeão e 1988/89, 1990/91 e 2019/20 sem campeão.
@@ -1326,6 +1339,12 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Guiné Equatorial):**
+- O radical da pasta `tablese/` é "eqguinea" (não "eqguichamp"); a página de 1997 é a `eqguineacup97`; de 2015/16 em diante a página leva o ano do fim (`eqguinea2016` é a 2015/16, `eqguinea2022` a 2021/22, `eqguinea2026` a "2026"). Antes de 2000 só existem 1979, 1987, 1990 e 1997 a 1999.
+- A 1ª divisão começa no título ("Campeonato de Liga", "Primera División", "Liga Profesional", "Liga Nacional de Fútbol SEGESA", "Liga Nacional de Fútbol"); de 2010 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros. Acaba na Copa de S.E., na Supercopa, nos troféus ("Trofeo", "TNO Cup"), na 2ª e na 3ª divisões, na liga de Annobón e nos "Known Results" de 2000 (jogos de outra competição, talvez feminina).
+- "Región Continental" e "Región Insular" são os grupos (às vezes com a data entre colchetes); na liguilla, a mesma linha é a lista dos classificados. "[0-3 awarded both teams; ...]" é derrota para os dois (vira "against both"); "X awd Y [awarded to X, Y dns]" vem sem placar (vira vitória sem gols); "15 de Agosto" vira "Quinze de Agosto" na leitura (o número quebrava a linha do jogo).
+- A tabela final insular de 2013 vem sem os gols ("9  5  3  1  -  18") e não é lida; as tabelas "reportadas" de 2017/18, 2018/19 e 2023 não fecham nem com elas mesmas (as notas "total goal difference +5"); a nota "2 more losses than wins as one match was awarded 0-3 against both clubs" (2016/17) era lida como jogo (`IGNORAR`); em 2010 o "Sony de  Elá Nguema" tem espaço duplo (`CONSERTA_TEXTO`).
 
 **RSSSF (Gâmbia):**
 - A 1ª divisão começa no título. Os títulos variam:
