@@ -1,0 +1,619 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2009-10-0001,St Lucian Stars,Bradley Henry,20,,normal,RSSSF
+2009-10-0001,St Lucian Stars,Lee Evans,88,,normal,RSSSF
+2009-10-0001,Wolues FC,Phil Graham,47,,normal,RSSSF
+2009-10-0001,Wolues FC,David Grant,,,normal,RSSSF
+2009-10-0002,Islanders FC,Fitzroy Daley,,,normal,RSSSF
+2009-10-0002,Islanders FC,Rohan Lennon,,,normal,RSSSF
+2009-10-0002,Islanders FC,Rohan Lennon,,,normal,RSSSF
+2009-10-0002,Islanders FC,Rohan Lennon,,,normal,RSSSF
+2009-10-0002,Islanders FC,Rohan Lennon,,,normal,RSSSF
+2009-10-0002,Islanders FC,Chesley Miller,,,normal,RSSSF
+2009-10-0002,Islanders FC,Dwayne Ross,,,normal,RSSSF
+2009-10-0003,St Lucian Stars,Lee Jacobs,7,,normal,RSSSF
+2009-10-0003,St Lucian Stars,Matthew Charles,36,,normal,RSSSF
+2009-10-0003,Sugar Boys FC,Lionel Grimes,46,,normal,RSSSF
+2009-10-0003,Sugar Boys FC,C. Russell,65,,normal,RSSSF
+2009-10-0003,Sugar Boys FC,A. Hilloira,79,,normal,RSSSF
+2009-10-0004,VG Ballstars,Carlos Septus,15,,normal,RSSSF
+2009-10-0004,VG Ballstars,Carlos Septus,30,,normal,RSSSF
+2009-10-0004,Virgin Gorda United,Danny Joseph,85,,normal,RSSSF
+2009-10-0005,Virgin Gorda United,Deran William,,,normal,RSSSF
+2009-10-0005,Virgin Gorda United,Howard Hemmings,,,normal,RSSSF
+2009-10-0005,Wolues FC,Clive Gibbons,,,normal,RSSSF
+2009-10-0005,Wolues FC,Walter Bellot,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Terry Baptiste,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Terry Baptiste,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Terry Baptiste,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Terry Baptiste,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Keldon King,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Keldon King,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Cedric Mars,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Tyron Noble,,,normal,RSSSF
+2009-10-0007,Hairoun Stars,Lenard Davies,,,normal,RSSSF
+2009-10-0007,VG Ballstars,Jared Younis,,,normal,RSSSF
+2009-10-0007,VG Ballstars,Jared Younis,,,normal,RSSSF
+2009-10-0008,Islanders FC,Fitzroy Daley,,,normal,RSSSF
+2009-10-0008,Islanders FC,Ranalie Caine,,,normal,RSSSF
+2009-10-0008,Islanders FC,Ranalie Caine,,,normal,RSSSF
+2009-10-0009,Islanders FC,Dwanye Ross,,,normal,RSSSF
+2009-10-0009,Islanders FC,Dwanye Ross,,,normal,RSSSF
+2009-10-0009,Islanders FC,Henroy Mitchell,,,normal,RSSSF
+2009-10-0009,Islanders FC,Henroy Mitchell,,,normal,RSSSF
+2009-10-0010,St Lucian Stars,Troy Williams,,,normal,RSSSF
+2009-10-0010,St Lucian Stars,Troy Williams,85,,normal,RSSSF
+2009-10-0010,Virgin Gorda United,Brenton Douglas,,,normal,RSSSF
+2009-10-0012,Hairoun Stars,Caswell Pondt,17,,normal,RSSSF
+2009-10-0012,Sugar Boys FC,Derrol Redhead,21,,normal,RSSSF
+2009-10-0012,Sugar Boys FC,Arthur Hicks,51,,normal,RSSSF
+2009-10-0015,St Lucian Stars,Troy Williams,,,normal,RSSSF
+2009-10-0015,St Lucian Stars,Troy Williams,42,,normal,RSSSF
+2009-10-0015,St Lucian Stars,Quincy Wells,,,normal,RSSSF
+2009-10-0015,St Lucian Stars,Andreas Bailey,,,normal,RSSSF
+2009-10-0015,St Lucian Stars,Robert Raynald,,,normal,RSSSF
+2009-10-0015,VG Ballstars,James McCoy,22,,normal,RSSSF
+2009-10-0015,VG Ballstars,Carlos Septus,,,normal,RSSSF
+2009-10-0015,VG Ballstars,Ronaldo Codner,,,normal,RSSSF
+2009-10-0017,Islanders FC,Ranalie Caine,,,normal,RSSSF
+2009-10-0017,Islanders FC,Ranalie Caine,,,normal,RSSSF
+2009-10-0017,Islanders FC,Nano Ottley,,,normal,RSSSF
+2009-10-0017,Islanders FC,Jock Rafferty,,,contra,RSSSF
+2009-10-0017,Islanders FC,Noel Isaacs,,,normal,RSSSF
+2009-10-0017,Islanders FC,Andy Davis,,,normal,RSSSF
+2009-10-0017,Islanders FC,Fitzroy Daley,,,normal,RSSSF
+2009-10-0017,Islanders FC,Henroy Mitchell,,,normal,RSSSF
+2010-11-0008,Panthers FC,Chris Lewin,,,penalti,RSSSF
+2010-11-0008,Panthers FC,Walter Bellot,,,normal,RSSSF
+2010-11-0008,St Lucian Stars,Lesley Sheppard,15,,penalti,RSSSF
+2010-11-0009,Islanders FC,Henroy Mitchell,67,,normal,RSSSF
+2010-11-0009,Islanders FC,Odaine Johnson,71,,normal,RSSSF
+2010-11-0010,One Love United,Colin Green,21,,normal,RSSSF
+2010-11-0010,One Love United,Douglas Braeton,38,,normal,RSSSF
+2010-11-0010,One Love United,Eric Campbell,,,normal,RSSSF
+2010-11-0010,One Love United,Richard Margon,83,,normal,RSSSF
+2010-11-0016,Islanders FC,Henroy Mitchell,73,,normal,RSSSF
+2010-11-0016,Islanders FC,Henroy Mitchell,89,,normal,RSSSF
+2010-11-0016,Islanders FC,Ranalie Cane,80,,penalti,RSSSF
+2010-11-0016,One Love United,Colin Green,85,,normal,RSSSF
+2010-11-0017,Sugar Boys FC,Terry Baptiste,2,,normal,RSSSF
+2010-11-0017,Virgin Gorda United,David Baptiste,18,,normal,RSSSF
+2010-11-0017,Virgin Gorda United,Joel Williams,63,,penalti,RSSSF
+2010-11-0052,One Love United,Neville Wilson,45,,normal,RSSSF
+2010-11-0052,One Love United,Fitzroy Thompson,51,,normal,RSSSF
+2010-11-0052,Wolues FC,Marco Gamboa,27,,normal,RSSSF
+2010-11-0052,Wolues FC,Marco Gamboa,65,,normal,RSSSF
+2010-11-0053,St Lucian Stars,Randolf Wooley,32,,normal,RSSSF
+2010-11-0053,St Lucian Stars,Wendel Nuhels,48,,normal,RSSSF
+2010-11-0053,St Lucian Stars,Alron St Viele,68,,normal,RSSSF
+2010-11-0053,St Lucian Stars,Louis Buckley,89,,contra,RSSSF
+2010-11-0053,Panthers FC,Horace Cole,59,,normal,RSSSF
+2010-11-0053,Panthers FC,Walter Bellot,61,,normal,RSSSF
+2010-11-0053,Panthers FC,Stenneth Williams,86,,normal,RSSSF
+2010-11-0054,VG Ballstars,Trevor Peters,47,,normal,RSSSF
+2010-11-0054,VG Ballstars,Jared Younis,90,1,normal,RSSSF
+2010-11-0054,Islanders FC,Henroy Mitchell,64,,normal,RSSSF
+2010-11-0054,Islanders FC,Henroy Mitchell,83,,normal,RSSSF
+2010-11-0054,Islanders FC,Henroy Mitchell,87,,normal,RSSSF
+2010-11-0054,Islanders FC,Avondale Williams,67,,normal,RSSSF
+2010-11-0055,Sugar Boys FC,Andrew Kings,1,,normal,RSSSF
+2010-11-0055,Sugar Boys FC,Jemmick Minga,36,,normal,RSSSF
+2010-11-0055,Sugar Boys FC,Terry Baptiste,45,3,normal,RSSSF
+2010-11-0056,Islanders FC,Sheldon Harry,35,,normal,RSSSF
+2010-11-0056,Islanders FC,Sheldon Harry,78,,normal,RSSSF
+2010-11-0056,Islanders FC,Henroy Mitchell,81,,normal,RSSSF
+2010-11-0057,Panthers FC,Colin Olliverre,31,,normal,RSSSF
+2010-11-0057,Panthers FC,Stenneth Williams,85,,normal,RSSSF
+2010-11-0057,VG Ballstars,Andaes Norford,49,,normal,RSSSF
+2010-11-0057,VG Ballstars,Lee Evans-Jacob,92,,normal,RSSSF
+2010-11-0058,Wolues FC,Ale Palladino,7,,normal,RSSSF
+2010-11-0058,Wolues FC,Martin Cooke,21,,normal,RSSSF
+2010-11-0058,Virgin Gorda United,Joel Williams,85,,normal,RSSSF
+2010-11-0060,Old Madrid,Kenmore Stevens,15,,normal,RSSSF
+2010-11-0060,Old Madrid,Gareth Ferron,83,,normal,RSSSF
+2010-11-0060,One Love United,Carl Stewart,21,,normal,RSSSF
+2010-11-0060,One Love United,Brian Smith,29,,normal,RSSSF
+2010-11-0060,One Love United,Richard Margon,59,,normal,RSSSF
+2010-11-0060,One Love United,Odaine Reid,77,,normal,RSSSF
+2010-11-0060,One Love United,Shauaughon Williams,90,1,normal,RSSSF
+2010-11-0061,St Lucian Stars,Cedric Mars,39,,normal,RSSSF
+2010-11-0061,St Lucian Stars,Mervin Dainty,65,,penalti,RSSSF
+2010-11-0061,VG Ballstars,Andreas Norford,20,,normal,RSSSF
+2010-11-0062,Panthers FC,Stenneth Williams,85,,normal,RSSSF
+2010-11-0062,Panthers FC,David Grant,86,,normal,RSSSF
+2010-11-0062,Sugar Boys FC,Dermall Redhaed,74,,normal,RSSSF
+2010-11-0062,Sugar Boys FC,Andrew King,78,,normal,RSSSF
+2010-11-0063,Islanders FC,Henroy Mitchell,40,,normal,RSSSF
+2010-11-0063,Islanders FC,Henroy Mitchell,46,,normal,RSSSF
+2010-11-0063,Islanders FC,Odaine Johnson,70,,normal,RSSSF
+2010-11-0064,Wolues FC,Ben Drummond,7,,normal,RSSSF
+2010-11-0064,Sugar Boys FC,Terry Baptiste,51,,normal,RSSSF
+2010-11-0065,Old Madrid,Kenmore Peters,33,,normal,RSSSF
+2010-11-0065,Old Madrid,Franklyn James,42,,normal,RSSSF
+2010-11-0065,St Lucian Stars,Alvin St Ville,17,,normal,RSSSF
+2010-11-0065,St Lucian Stars,Alvin St Ville,44,,normal,RSSSF
+2010-11-0068,Islanders FC,Dwayne Ross,10,,normal,RSSSF
+2010-11-0068,Islanders FC,Henroy Mitchell,22,,normal,RSSSF
+2010-11-0068,Islanders FC,Henroy Mitchell,25,,normal,RSSSF
+2010-11-0068,Islanders FC,Henroy Mitchell,33,,normal,RSSSF
+2010-11-0068,Islanders FC,Henroy Mitchell,47,,normal,RSSSF
+2010-11-0068,Islanders FC,Henroy Mitchell,55,,normal,RSSSF
+2010-11-0068,Islanders FC,Odaine Johnson,32,,normal,RSSSF
+2010-11-0069,One Love United,Fitzroy Thomas,4,,normal,RSSSF
+2010-11-0069,One Love United,Richard Margon,17,,normal,RSSSF
+2010-11-0069,One Love United,Otis Chin,31,,normal,RSSSF
+2010-11-0069,One Love United,Chavoghn Williams,57,,normal,RSSSF
+2010-11-0069,One Love United,Brian Smith,66,,normal,RSSSF
+2010-11-0071,Sugar Boys FC,Andrew King,70,,normal,RSSSF
+2010-11-0072,Panthers FC,Gregory James,7,,normal,RSSSF
+2010-11-0072,Panthers FC,Shommun Courteer,26,,normal,RSSSF
+2010-11-0072,Panthers FC,Collin Olleiciane,79,,normal,RSSSF
+2010-11-0072,Wolues FC,Marco Gamboa,12,,normal,RSSSF
+2010-11-0072,Wolues FC,Steven Pollard,61,,normal,RSSSF
+2012-13-0061,Islanders FC,Carlos Septus,50,,normal,RSSSF
+2012-13-0061,Islanders FC,Andy Williams,65,,normal,RSSSF
+2012-13-0061,Islanders FC,Valdo Anderson,,,penalti,RSSSF
+2012-13-0062,VG Ballstars,Trevor Ellis,23,,normal,RSSSF
+2012-13-0062,VG Ballstars,Trevor Mongra,63,,normal,RSSSF
+2012-13-0062,VG Ballstars,Trevor Mongra,71,,normal,RSSSF
+2012-13-0062,VG Ballstars,Nigel Charlemagne,,,normal,RSSSF
+2012-13-0063,Islanders FC,Rohan Lenon,4,,normal,RSSSF
+2012-13-0063,Islanders FC,Rohan Lenon,9,,normal,RSSSF
+2012-13-0063,Islanders FC,Valdo Andersen,33,,normal,RSSSF
+2012-13-0063,One Love United,Richard Morgan,6,,normal,RSSSF
+2012-13-0063,One Love United,David Grant,,,normal,RSSSF
+2016-17-0001,Sugar Boys FC,Roger Roberts,84,,normal,RSSSF
+2016-17-0002,One Love United,Howard Hemmings,43,,normal,RSSSF
+2016-17-0002,Islanders FC,Julian Davidson,29,,normal,RSSSF
+2016-17-0002,Islanders FC,James McTair,78,,normal,RSSSF
+2016-17-0003,Wolues FC,Christopher Farmer,64,,normal,RSSSF
+2016-17-0003,Wolues FC,Noel Maxwell,68,,normal,RSSSF
+2016-17-0003,Wolues FC,James Drury,87,,normal,RSSSF
+2016-17-0003,Old Madrid,Kenmore Peters,35,,normal,RSSSF
+2016-17-0003,Old Madrid,Kenmore Peters,80,,normal,RSSSF
+2016-17-0004,Rebels FC,Michael Baptichon,,,normal,RSSSF
+2016-17-0004,Rebels FC,Michael Baptichon,80,,normal,RSSSF
+2016-17-0004,Rebels FC,Howard Johnson,65,,normal,RSSSF
+2016-17-0004,Virgin Gorda United,John Xavier,64,,normal,RSSSF
+2016-17-0005,Panthers FC,Kenny Emmanuel,66,,normal,RSSSF
+2016-17-0005,One Love United,Uriah Jnr. Baptiste,33,,normal,RSSSF
+2016-17-0005,One Love United,Richard Morgan,,,normal,RSSSF
+2016-17-0005,One Love United,Richard Morgan,,,normal,RSSSF
+2016-17-0006,Islanders FC,Kevin Fisher,,,normal,RSSSF
+2016-17-0006,Islanders FC,Nano Ottley,,,normal,RSSSF
+2016-17-0035,Rebels FC,Atebe Creese,48,,normal,RSSSF
+2016-17-0035,Rebels FC,Elijah Toulan,57,,normal,RSSSF
+2016-17-0035,Rebels FC,Elijah Toulan,66,,normal,RSSSF
+2016-17-0036,Panthers FC,Garnet Ferron,,,normal,RSSSF
+2016-17-0036,Panthers FC,Jaleel Rodriquez,,,normal,RSSSF
+2016-17-0037,Sugar Boys FC,Deron Daniel,43,,normal,RSSSF
+2016-17-0037,Sugar Boys FC,Michael Castillo,49,,normal,RSSSF
+2016-17-0037,Sugar Boys FC,Allon Williams,52,,normal,RSSSF
+2016-17-0039,One Love United,Andre Thomas,,,normal,RSSSF
+2018-0001,Rebels FC,Chadwick Evans,19,,normal,RSSSF
+2018-0001,Rebels FC,Chadwick Evans,42,,normal,RSSSF
+2018-0001,One Love United,Trevor Ellis,17,,normal,RSSSF
+2018-0001,One Love United,Carl Stewart,60,,normal,RSSSF
+2018-0001,One Love United,Richard Morgan,80,,normal,RSSSF
+2018-0002,Sugar Boys FC,Andres Bailey,7,,normal,RSSSF
+2018-0002,Sugar Boys FC,Mohammed Kachour,79,,normal,RSSSF
+2018-0002,Islanders FC,Nano Ottley,69,,normal,RSSSF
+2018-0072,Wolues FC,Simon Cross,9,,normal,RSSSF
+2018-0072,Wolues FC,Tim Parsons,19,,normal,RSSSF
+2018-0072,Wolues FC,Tim Parsons,45,,normal,RSSSF
+2018-0072,Wolues FC,Tim Parsons,45,,normal,RSSSF
+2018-0072,Wolues FC,Tim Parsons,59,,normal,RSSSF
+2018-0072,Wolues FC,Tim Parsons,72,,normal,RSSSF
+2018-0072,Wolues FC,Tim Parsons,74,,normal,RSSSF
+2018-0072,Wolues FC,Christopher Smith,24,,normal,RSSSF
+2018-0072,Wolues FC,Phil Nelson,41,,penalti,RSSSF
+2018-0072,Wolues FC,Phil Nelson,57,,normal,RSSSF
+2018-0072,Wolues FC,Phil Nelson,82,,normal,RSSSF
+2018-0072,Wolues FC,Phil Nelson,88,,normal,RSSSF
+2018-0072,Wolues FC,James Drury,65,,normal,RSSSF
+2018-0072,Wolues FC,Rory Greenan,89,,normal,RSSSF
+2018-0072,Wolues FC,Kieran Bown,90,,normal,RSSSF
+2019-20-0001,Lion Heart (Ilhas Virgens Britânicas),Sheldon Brown,11,,normal,RSSSF
+2019-20-0001,Lion Heart (Ilhas Virgens Britânicas),Dwayne Smith,54,,normal,RSSSF
+2019-20-0001,Old Madrid,Sheldon Harry,77,,normal,RSSSF
+2019-20-0001,Old Madrid,Sheldon Harry,92,,normal,RSSSF
+2019-20-0003,Sugar Boys FC,Joshua Mathurn,10,,normal,RSSSF
+2019-20-0003,Sugar Boys FC,Micheal Castello,14,,normal,RSSSF
+2019-20-0003,Sugar Boys FC,Mohammad Kachour,29,,normal,RSSSF
+2019-20-0003,Sugar Boys FC,Alcise Savery,30,,normal,RSSSF
+2019-20-0007,Islanders FC,Rohan Lennon,24,,normal,RSSSF
+2019-20-0007,Islanders FC,Oswort Holder,39,,normal,RSSSF
+2019-20-0007,Islanders FC,Charles Bonnick,44,,normal,RSSSF
+2019-20-0007,Islanders FC,Kevin Fisher-Daniel,63,,normal,RSSSF
+2019-20-0007,Islanders FC,Sheldon Harry,74,,normal,RSSSF
+2019-20-0007,Islanders FC,McTair James,88,,normal,RSSSF
+2019-20-0007,Rebels FC,Charles Bonnick,88,,contra,RSSSF
+2019-20-0008,One Caribbean,Webster Pryce,25,,normal,RSSSF
+2019-20-0008,One Caribbean,Webster Pryce,43,,normal,RSSSF
+2019-20-0008,One Caribbean,Kelvin Glasgow,39,,normal,RSSSF
+2019-20-0008,One Caribbean,Kelvin Glasgow,44,,normal,RSSSF
+2019-20-0008,One Caribbean,Prudent Rosier,50,,normal,RSSSF
+2019-20-0008,One Caribbean,McKoy Blake,52,,contra,RSSSF
+2019-20-0008,One Caribbean,Dameion Webb,57,,normal,RSSSF
+2019-20-0008,One Caribbean,Ramon De La Cruz,68,,normal,RSSSF
+2019-20-0009,One Love United,Okeyne Thenstead,66,,normal,RSSSF
+2019-20-0009,One Love United,Lenroy Murray,69,,normal,RSSSF
+2019-20-0009,One Love United,Michael Baptichon,72,,normal,RSSSF
+2019-20-0009,One Love United,Oral Perry,78,,normal,RSSSF
+2019-20-0010,Wolues FC,Joshua Rampersaud,9,,normal,RSSSF
+2019-20-0010,Wolues FC,Ian Chambers,39,,normal,RSSSF
+2019-20-0010,Wolues FC,Darren Rhodes,56,,normal,RSSSF
+2019-20-0010,Wolues FC,Philip Nelson,71,,normal,RSSSF
+2019-20-0010,Wolues FC,Christopher Farmer,87,,normal,RSSSF
+2019-20-0011,Islanders FC,Kevin Fisher-Daniel,37,,normal,RSSSF
+2019-20-0011,Islanders FC,Kevin Fisher-Daniel,59,,normal,RSSSF
+2019-20-0011,Islanders FC,Devron Medica,93,,normal,RSSSF
+2019-20-0011,Panthers FC,Nigel Sanderson,15,,normal,RSSSF
+2019-20-0016,One Love United,Braeton Douglas,66,,normal,RSSSF
+2019-20-0016,One Caribbean,Chadrick Evans,70,,normal,RSSSF
+2019-20-0016,One Caribbean,Chadrick Evans,88,,normal,RSSSF
+2019-20-0017,Rebels FC,Theodor Brooks,17,,normal,RSSSF
+2019-20-0018,Panthers FC,Nigel Sanderson,4,,normal,RSSSF
+2019-20-0018,Panthers FC,Nigel Sanderson,15,,normal,RSSSF
+2019-20-0018,Panthers FC,Nigel Sanderson,46,,normal,RSSSF
+2019-20-0018,Panthers FC,Louisnel Timthe,21,,normal,RSSSF
+2019-20-0018,Panthers FC,Vanrick Dephesche,27,,normal,RSSSF
+2019-20-0018,Panthers FC,Prevell Asson,79,,normal,RSSSF
+2019-20-0019,Virgin Gorda United,Trujillo Diomer,31,,normal,RSSSF
+2019-20-0019,Virgin Gorda United,Kwai Samuel,33,,normal,RSSSF
+2019-20-0019,Wolues FC,Phillip Nelson,7,,normal,RSSSF
+2019-20-0020,Lion Heart (Ilhas Virgens Britânicas),Andrew Thomas,61,,normal,RSSSF
+2019-20-0020,Sugar Boys FC,Andres Bailey,63,,normal,RSSSF
+2019-20-0021,One Love United,Howard Hemming,2,,normal,RSSSF
+2019-20-0021,One Love United,Davesta George,32,,normal,RSSSF
+2019-20-0021,One Love United,Riaul Robets,81,,normal,RSSSF
+2019-20-0021,Rebels FC,Renrick Haynes,56,,normal,RSSSF
+2019-20-0021,Rebels FC,Okeyne Thenstead,58,,normal,RSSSF
+2019-20-0022,Old Madrid,Sheldon Harry,32,,normal,RSSSF
+2019-20-0022,Old Madrid,Sheldon Harry,36,,normal,RSSSF
+2019-20-0022,Old Madrid,Kenmore Peters,50,,normal,RSSSF
+2019-20-0022,Panthers FC,Nigel Sanderson,17,,normal,RSSSF
+2019-20-0022,Panthers FC,Nigel Sanderson,38,,normal,RSSSF
+2019-20-0022,Panthers FC,Julaine Jake,79,,normal,RSSSF
+2019-20-0023,Islanders FC,Sheldon Harry,8,,normal,RSSSF
+2019-20-0023,Islanders FC,Sheldon Harry,79,,normal,RSSSF
+2019-20-0023,Islanders FC,Sheldon Harry,86,,normal,RSSSF
+2019-20-0023,Islanders FC,Rohan Lennon,79,,normal,RSSSF
+2019-20-0023,Islanders FC,Rohan Lennon,83,,normal,RSSSF
+2019-20-0024,One Caribbean,Chadrick Evans,30,,normal,RSSSF
+2019-20-0024,Wolues FC,Philip Nelson,20,,normal,RSSSF
+2019-20-0024,Wolues FC,Timothy Parsons,50,,normal,RSSSF
+2019-20-0041,Wolues FC,Ian Chambers,,,normal,RSSSF
+2019-20-0041,Wolues FC,Christopher Farmer,,,normal,RSSSF
+2019-20-0041,Wolues FC,Christopher Brown,,,normal,RSSSF
+2019-20-0041,Wolues FC,Phillip Nelson,,,normal,RSSSF
+2019-20-0041,Wolues FC,Noel Issacs,,,contra,RSSSF
+2019-20-0041,Islanders FC,Kevin Fisher-Daniel,,,normal,RSSSF
+2019-20-0042,Lion Heart (Ilhas Virgens Britânicas),Akeem Salmon,54,,normal,RSSSF
+2019-20-0042,Lion Heart (Ilhas Virgens Britânicas),Jeffrey Smith,69,,normal,RSSSF
+2019-20-0042,Lion Heart (Ilhas Virgens Britânicas),Jeffrey Smith,86,,normal,RSSSF
+2019-20-0056,Sugar Boys FC,Herman Gonzalez,,,normal,RSSSF
+2019-20-0056,Sugar Boys FC,Herman Gonzalez,,,normal,RSSSF
+2019-20-0056,Sugar Boys FC,Herman Gonzalez,,,normal,RSSSF
+2019-20-0056,Sugar Boys FC,Terrance Nanton,,,normal,RSSSF
+2019-20-0056,Sugar Boys FC,Romaine Henry,,,normal,RSSSF
+2019-20-0056,One Caribbean,Chadwick Evans,,,normal,RSSSF
+2019-20-0056,One Caribbean,Jean Charles Jr,,,normal,RSSSF
+2019-20-0057,Panthers FC,Wayne Phillip,48,,normal,RSSSF
+2019-20-0057,Wolues FC,Ian Chambers,52,,normal,RSSSF
+2019-20-0057,Wolues FC,Daniel Griffin,90,,normal,RSSSF
+2019-20-0058,Islanders FC,Kevin Fisher-Daniel,,,normal,RSSSF
+2019-20-0058,Islanders FC,Kevin Fisher-Daniel,,,normal,RSSSF
+2019-20-0059,One Caribbean,Chadwick Evans,,,normal,RSSSF
+2019-20-0059,One Caribbean,Rickson Augustin,,,normal,RSSSF
+2019-20-0060,Wolues FC,Ian Chambers,,,normal,RSSSF
+2019-20-0060,Wolues FC,Carl Moran,,,normal,RSSSF
+2019-20-0062,Sugar Boys FC,Andres Bailey,15,,normal,RSSSF
+2019-20-0062,Sugar Boys FC,Rawl Hoyte,77,,normal,RSSSF
+2019-20-0063,Islanders FC,Ranalie Cain,45,,penalti,RSSSF
+2019-20-0063,Islanders FC,Devron Medica,59,,normal,RSSSF
+2019-20-0063,Islanders FC,Oswart Holder,65,,normal,RSSSF
+2019-20-0064,Wolues FC,Noel Maxwell,7,,normal,RSSSF
+2019-20-0064,Wolues FC,William Green,69,,normal,RSSSF
+2019-20-0064,Virgin Gorda United,Sheldon Toney,34,,normal,RSSSF
+2019-20-0064,Virgin Gorda United,Marknique Williams,58,,normal,RSSSF
+2019-20-0065,Rebels FC,Curtly Peters,77,,normal,RSSSF
+2019-20-0065,Rebels FC,Julian Davidson,82,,penalti,RSSSF
+2019-20-0065,One Caribbean,Chadwick Evans,12,,normal,RSSSF
+2019-20-0065,One Caribbean,Chadwick Evans,53,,normal,RSSSF
+2019-20-0065,One Caribbean,Kelvin Glasgow,,,normal,RSSSF
+2019-20-0065,One Caribbean,NN,,,contra,RSSSF
+2019-20-0066,Virgin Gorda United,Jevonne Demming,,,normal,RSSSF
+2019-20-0067,One Love United,Kenmore Peters,9,,normal,RSSSF
+2019-20-0067,Old Madrid,Richard Morgan,50,,normal,RSSSF
+2019-20-0068,Lion Heart (Ilhas Virgens Britânicas),Sheldon Brown,65,,normal,RSSSF
+2019-20-0068,Islanders FC,Kevin Fisher-Daniel,56,,normal,RSSSF
+2019-20-0068,Islanders FC,Sheldon Harry,89,,normal,RSSSF
+2019-20-0069,Wolues FC,Noel Maxwell,25,,normal,RSSSF
+2019-20-0069,Wolues FC,Chester James,78,,normal,RSSSF
+2019-20-0073,Sugar Boys FC,Terry Nanton,11,,normal,RSSSF
+2019-20-0073,Sugar Boys FC,Magrath Baptiste,70,,penalti,RSSSF
+2019-20-0073,Sugar Boys FC,Rolland Roberts,85,,normal,RSSSF
+2019-20-0074,Islanders FC,Kevin Fisher-Daniel,68,,normal,RSSSF
+2019-20-0075,Rebels FC,Enrico Bowen,14,,normal,RSSSF
+2019-20-0075,Rebels FC,Denvin Jones,22,,normal,RSSSF
+2019-20-0075,Rebels FC,Denvin Jones,62,,normal,RSSSF
+2019-20-0075,Rebels FC,Jamal Sargeant,25,,normal,RSSSF
+2019-20-0075,Rebels FC,Curtly Peters,82,,normal,RSSSF
+2019-20-0076,Panthers FC,Louisnel Timothe,4,,normal,RSSSF
+2019-20-0076,Panthers FC,Sheldon Harry,32,,normal,RSSSF
+2019-20-0076,Panthers FC,Wayne Phillip,90,,normal,RSSSF
+2019-20-0076,One Caribbean,Carlos Septus,45,,normal,RSSSF
+2019-20-0078,Sugar Boys FC,Andres Bailey,81,,normal,RSSSF
+2019-20-0078,Wolues FC,Luca Reich,84,,normal,RSSSF
+2019-20-0078,Wolues FC,Noel Maxwell,90,,normal,RSSSF
+2019-20-0079,Islanders FC,Sheldon Harry,,,normal,RSSSF
+2019-20-0079,Islanders FC,Kevin Fisher-Daniel,,,normal,RSSSF
+2019-20-0080,Rebels FC,Elwin Feinty,,,normal,RSSSF
+2019-20-0081,Virgin Gorda United,Sheldon Tomey,,,normal,RSSSF
+2019-20-0081,Virgin Gorda United,T'Khoi Richardson,,,normal,RSSSF
+2019-20-0081,Virgin Gorda United,Marknique Williams,,,normal,RSSSF
+2019-20-0081,Virgin Gorda United,Jevon Demming,,,normal,RSSSF
+2019-20-0082,Panthers FC,Vanrick Depesche,,,normal,RSSSF
+2019-20-0082,One Love United,Rushedo Robinson,,,normal,RSSSF
+2019-20-0082,One Love United,Richard Morgan,,,normal,RSSSF
+2019-20-0082,One Love United,Mauricio Guevara Villanueva,,,normal,RSSSF
+2019-20-0082,One Love United,Carl Stewart,,,normal,RSSSF
+2019-20-0083,Wolues FC,Ian Chambers,,,normal,RSSSF
+2019-20-0083,Wolues FC,Ian Chambers,7,,normal,RSSSF
+2019-20-0083,Wolues FC,Noel Maxwell,,,normal,RSSSF
+2019-20-0083,Wolues FC,Noel Maxwell,88,,normal,RSSSF
+2019-20-0083,Wolues FC,Noel Maxwell,89,,normal,RSSSF
+2019-20-0083,Wolues FC,Luca Reich,62,,normal,RSSSF
+2019-20-0083,Wolues FC,Luca Reich,72,,normal,RSSSF
+2019-20-0083,Wolues FC,Christopher Farmer,91,,normal,RSSSF
+2019-20-0083,One Caribbean,Johnny Bissainthe,17,,normal,RSSSF
+2019-20-0083,One Caribbean,Erol Van Der Meulen,75,,penalti,RSSSF
+2019-20-0084,Rebels FC,Curtly Peters,15,,penalti,RSSSF
+2019-20-0084,Rebels FC,Austin Prentice,34,,normal,RSSSF
+2019-20-0084,Virgin Gorda United,Marknique Williams,39,,normal,RSSSF
+2019-20-0084,Virgin Gorda United,Johnathon Gonzalez,96,,normal,RSSSF
+2019-20-0090,One Caribbean,Rickson Augustin,5,,normal,RSSSF
+2019-20-0090,One Caribbean,Kelvin Glasgow,22,,normal,RSSSF
+2019-20-0090,One Caribbean,Kelvin Glasgow,40,,normal,RSSSF
+2019-20-0090,One Love United,Santos Caines,8,,normal,RSSSF
+2019-20-0090,One Love United,Richard Morgan,30,,normal,RSSSF
+2019-20-0091,Islanders FC,Kevin Fisher-Daniel,32,,normal,RSSSF
+2019-20-0091,Wolues FC,Robert Green,67,,normal,RSSSF
+2019-20-0092,Panthers FC,Nigel Sanderson,,,normal,RSSSF
+2019-20-0092,Panthers FC,Nigel Sanderson,75,,penalti,RSSSF
+2019-20-0092,Old Madrid,Nano Ottley,,,normal,RSSSF
+2019-20-0093,Lion Heart (Ilhas Virgens Britânicas),Shevaugn Thomas,76,,normal,RSSSF
+2019-20-0093,Virgin Gorda United,Jevonne Demming,45,,normal,RSSSF
+2021-0004,One Caribbean,Kelvin Glasgow,90,,normal,RSSSF
+2021-0005,Wolues FC,Tim Parson,19,,normal,RSSSF
+2021-0005,Wolues FC,Phil Nelson,27,,normal,RSSSF
+2021-0005,Islanders FC,Knru Charles,6,,normal,RSSSF
+2021-0007,Virgin Gorda United,T'Khoi Richardson,50,,normal,RSSSF
+2021-0007,Virgin Gorda United,Levon Williams,90,,normal,RSSSF
+2021-0013,Sugar Boys FC,Derrol Redhead,36,,normal,RSSSF
+2021-0021,Wolues FC,Noel Maxwell,30,,normal,RSSSF
+2021-0021,Wolues FC,Noel Maxwell,34,,normal,RSSSF
+2021-0021,Wolues FC,Noel Maxwell,90,,normal,RSSSF
+2021-0022,Lion Heart (Ilhas Virgens Britânicas),Sheldon Brown,59,,normal,RSSSF
+2021-0022,Sugar Boys FC,Derol Redhead,69,,normal,RSSSF
+2021-0023,One Love United,Abner Villanueva,43,,penalti,RSSSF
+2021-0023,Virgin Gorda United,Devante Samuel,15,,normal,RSSSF
+2021-0035,Panthers FC,Nigel Sanderson,,,normal,RSSSF
+2021-0035,Panthers FC,Nigel Sanderson,,,normal,RSSSF
+2021-0035,Panthers FC,Nigel Sanderson,,,normal,RSSSF
+2021-0036,Virgin Gorda United,Sheldon Toney,26,,normal,RSSSF
+2021-0036,Virgin Gorda United,Devante Samuel,39,,normal,RSSSF
+2021-0036,Virgin Gorda United,Devante Samuel,86,,normal,RSSSF
+2021-0037,Islanders FC,Ranalie Cain,17,,penalti,RSSSF
+2021-0061,Sugar Boys FC,German Gonzalez,38,,normal,RSSSF
+2021-0061,Sugar Boys FC,Derol Redhead,81,,normal,RSSSF
+2021-0061,Sugar Boys FC,McGraw Baptiste,90,,penalti,RSSSF
+2021-0061,Lion Heart (Ilhas Virgens Britânicas),Dwayne Smith,36,,normal,RSSSF
+2021-0061,Lion Heart (Ilhas Virgens Britânicas),Dwayne Smith,62,,penalti,RSSSF
+2021-0061,Lion Heart (Ilhas Virgens Britânicas),Nicarious Watt,74,,normal,RSSSF
+2021-0062,Sugar Boys FC,McGraw Baptiste,53,,penalti,RSSSF
+2021-0062,Sugar Boys FC,German Gonzalez,87,,normal,RSSSF
+2021-22-0001,Panthers FC,Wayne Phillip,2,,normal,RSSSF
+2021-22-0001,Panthers FC,Wayne Phillip,42,,normal,RSSSF
+2021-22-0001,Panthers FC,Wayne Phillip,84,,normal,RSSSF
+2021-22-0001,Panthers FC,Sheldon Harry,77,,normal,RSSSF
+2021-22-0002,Virgin Gorda United,Levon Williams,23,,normal,RSSSF
+2021-22-0002,Virgin Gorda United,Devante Samuel,73,,normal,RSSSF
+2021-22-0002,Virgin Gorda United,Thomas Albert,94,,penalti,RSSSF
+2021-22-0002,Rebels FC,Curtly Peters,3,,normal,RSSSF
+2021-22-0002,Rebels FC,Austin Prentice,42,,normal,RSSSF
+2021-22-0003,Islanders FC,Humphrey Leue,81,,normal,RSSSF
+2021-22-0003,Old Madrid,Patrick Glasgow,65,,normal,RSSSF
+2021-22-0007,Islanders FC,Shamar Lawden,24,,normal,RSSSF
+2021-22-0007,Islanders FC,Shamar Lawden,63,,normal,RSSSF
+2021-22-0007,Islanders FC,Oswort Holder,80,,normal,RSSSF
+2021-22-0008,Wolues FC,Luca Reich,,,normal,RSSSF
+2021-22-0008,Wolues FC,Noel Maxwell,,,normal,RSSSF
+2021-22-0008,Wolues FC,Paul Edwards,,,normal,RSSSF
+2021-22-0008,Rebels FC,Ikyjah Williams,,,normal,RSSSF
+2021-22-0008,Rebels FC,Ikyjah Williams,,,normal,RSSSF
+2021-22-0015,Panthers FC,Louisnel Timothe,63,,normal,RSSSF
+2021-22-0015,Sugar Boys FC,McGraw Baptiste,26,,penalti,RSSSF
+2021-22-0015,Sugar Boys FC,McGraw Baptiste,78,,normal,RSSSF
+2021-22-0015,Sugar Boys FC,Derol Redhead,41,,normal,RSSSF
+2021-22-0017,One Caribbean,Kelvin Glasgow,10,,normal,RSSSF
+2021-22-0017,One Caribbean,Carlos Septus,28,,normal,RSSSF
+2021-22-0017,One Caribbean,Johari Lacey,46,,normal,RSSSF
+2021-22-0017,Wolues FC,Phil Nelson,2,,normal,RSSSF
+2021-22-0017,Wolues FC,Phil Nelson,65,,normal,RSSSF
+2021-22-0017,Wolues FC,Ian Chambers,4,,normal,RSSSF
+2021-22-0017,Wolues FC,Calum McCarthy,34,,normal,RSSSF
+2021-22-0017,Wolues FC,Paul Edwards,88,,normal,RSSSF
+2021-22-0018,Lion Heart (Ilhas Virgens Britânicas),Daveian Barnum,27,,normal,RSSSF
+2021-22-0018,Lion Heart (Ilhas Virgens Britânicas),Akele Campbell,59,,normal,RSSSF
+2021-22-0020,Islanders FC,Devon Letten,2,,normal,RSSSF
+2021-22-0020,Islanders FC,McTair James,16,,normal,RSSSF
+2021-22-0020,Islanders FC,Oswort Holder,45,,normal,RSSSF
+2021-22-0022,Lion Heart (Ilhas Virgens Britânicas),Steven Williams,,,normal,RSSSF
+2021-22-0022,Panthers FC,Wayne Phillip,,,normal,RSSSF
+2021-22-0022,Panthers FC,Wayne Phillip,,,normal,RSSSF
+2021-22-0023,Rebels FC,Terrence Nanton,11,,normal,RSSSF
+2021-22-0023,Sugar Boys FC,Curtly Peters,13,,normal,RSSSF
+2021-22-0024,One Love United,Richard Morgan,30,,normal,RSSSF
+2021-22-0024,One Love United,Richard Morgan,55,,normal,RSSSF
+2021-22-0024,Islanders FC,Rogel Noel,89,,normal,RSSSF
+2021-22-0025,Panthers FC,Dervon Medica,36,,normal,RSSSF
+2021-22-0025,Panthers FC,Wayne Phillip,60,,normal,RSSSF
+2021-22-0025,Panthers FC,Wayne Phillip,76,,normal,RSSSF
+2021-22-0025,Panthers FC,Nigel Sanderson,90,,normal,RSSSF
+2021-22-0025,Old Madrid,Rohan Sweeney,58,,normal,RSSSF
+2021-22-0026,Virgin Gorda United,Levon Williams,11,,normal,RSSSF
+2021-22-0026,Virgin Gorda United,Levon Williams,60,,normal,RSSSF
+2021-22-0026,Virgin Gorda United,Devonte Samuel,18,,normal,RSSSF
+2021-22-0026,Virgin Gorda United,Sheldon Harry,81,,normal,RSSSF
+2021-22-0026,Virgin Gorda United,Thomas Albert,84,,normal,RSSSF
+2021-22-0028,Wolues FC,Paul Edwards,3,,normal,RSSSF
+2021-22-0028,Wolues FC,Paul Edwards,14,,normal,RSSSF
+2021-22-0028,Wolues FC,Alessandro Palladino,34,,normal,RSSSF
+2021-22-0028,Wolues FC,Scott Kirk,90,,normal,RSSSF
+2021-22-0028,Lion Heart (Ilhas Virgens Britânicas),Akele Campbell,5,,normal,RSSSF
+2021-22-0028,Lion Heart (Ilhas Virgens Britânicas),Michael Butt,18,,normal,RSSSF
+2021-22-0063,Virgin Gorda United,Thomas Albert,25,,penalti,RSSSF
+2021-22-0063,Virgin Gorda United,Devante Samuels,29,,normal,RSSSF
+2021-22-0063,Virgin Gorda United,Deshawn Richardson,68,,normal,RSSSF
+2021-22-0063,Virgin Gorda United,Mekyle Williams,86,,normal,RSSSF
+2021-22-0063,Virgin Gorda United,Mekyle Williams,88,,normal,RSSSF
+2021-22-0064,One Love United,Richard Morgan,58,,normal,RSSSF
+2021-22-0064,One Love United,Richard Morgan,67,,normal,RSSSF
+2021-22-0064,Sugar Boys FC,Derrol Redhead,45,,normal,RSSSF
+2021-22-0065,Wolues FC,Paul Edwards,12,,normal,RSSSF
+2021-22-0065,Wolues FC,Paul Edwards,28,,normal,RSSSF
+2021-22-0065,Wolues FC,Keiran Brown,53,,normal,RSSSF
+2021-22-0065,Wolues FC,Philip Nelson,90,,normal,RSSSF
+2021-22-0068,Wolues FC,Noel Maxwell,13,,normal,RSSSF
+2021-22-0068,Wolues FC,Noel Maxwell,68,,normal,RSSSF
+2021-22-0069,One Caribbean,Shane Prince,,,normal,RSSSF
+2021-22-0069,One Caribbean,Brent Bowman,27,,normal,RSSSF
+2021-22-0069,One Caribbean,Dion Thompson,85,,normal,RSSSF
+2021-22-0069,One Love United,Kelvin Glasgow,25,,normal,RSSSF
+2021-22-0069,One Love United,Kelvin Glasgow,29,,normal,RSSSF
+2021-22-0069,One Love United,Adrian Padilla,31,,normal,RSSSF
+2021-22-0069,One Love United,Chavaughn Williams,88,,normal,RSSSF
+2021-22-0070,Rebels FC,Webster Pryce,25,,normal,RSSSF
+2021-22-0070,Rebels FC,Curtly Peters,64,,normal,RSSSF
+2021-22-0070,Rebels FC,Curtly Peters,89,,normal,RSSSF
+2021-22-0070,Rebels FC,Shemar Lowden,70,,normal,RSSSF
+2021-22-0070,Rebels FC,Ikyjah Williams,91,,normal,RSSSF
+2021-22-0072,Panthers FC,Wayne Phillips,89,,normal,RSSSF
+2021-22-0072,Panthers FC,Nigel Sanderson,89,,normal,RSSSF
+2021-22-0073,One Caribbean,Kelvin Glasgow,5,,normal,RSSSF
+2021-22-0073,One Caribbean,Adrian Padilla,44,,normal,RSSSF
+2021-22-0073,Old Madrid,Coy Robinson,8,,normal,RSSSF
+2021-22-0074,Sugar Boys FC,Jorge Gonzalez,15,,normal,RSSSF
+2021-22-0074,Virgin Gorda United,Deshawn Richardson,92,,normal,RSSSF
+2021-22-0075,Lion Heart (Ilhas Virgens Britânicas),Owen Bertram,75,,normal,RSSSF
+2021-22-0075,One Caribbean,Pierre Jeans,,,normal,RSSSF
+2021-22-0076,Sugar Boys FC,Rolland Roberts,29,,normal,RSSSF
+2021-22-0076,Sugar Boys FC,German Gonzalez,31,,normal,RSSSF
+2021-22-0077,Islanders FC,Charles Bonnick,28,,normal,RSSSF
+2021-22-0077,Islanders FC,Deandre Rodgers,56,,normal,RSSSF
+2021-22-0077,Islanders FC,Romario Dennie,86,,normal,RSSSF
+2021-22-0077,Virgin Gorda United,Bernardo Cumberbatch,76,,normal,RSSSF
+2021-22-0078,Wolues FC,Noel Maxwell,45,,normal,RSSSF
+2021-22-0078,One Love United,Zeron Samuel,17,,normal,RSSSF
+2021-22-0078,One Love United,Alcise Savery,75,,normal,RSSSF
+2021-22-0079,Sugar Boys FC,Terry Nanton,16,,normal,RSSSF
+2021-22-0079,Sugar Boys FC,Terry Nanton,56,,normal,RSSSF
+2021-22-0079,Sugar Boys FC,Rolland Roberts,45,,normal,RSSSF
+2021-22-0079,Sugar Boys FC,Rolland Roberts,70,,normal,RSSSF
+2021-22-0079,Sugar Boys FC,Derrol Redhead,48,,normal,RSSSF
+2021-22-0079,Sugar Boys FC,Jorge Gonzalez,60,,normal,RSSSF
+2021-22-0081,Virgin Gorda United,Sheldon Harry,38,,normal,RSSSF
+2021-22-0081,Virgin Gorda United,Bernard Cumberbatch,70,,normal,RSSSF
+2021-22-0081,Virgin Gorda United,Marvin Browne,84,,normal,RSSSF
+2021-22-0082,Lion Heart (Ilhas Virgens Britânicas),kele Campbell,22,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Bernard Cumberbatch,3,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Sheldon Harry,8,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Sheldon Harry,35,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Joel Mars,44,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Devante Samuel,48,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Devante Samuel,67,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Devante Samuel,69,,normal,RSSSF
+2021-22-0082,Virgin Gorda United,Sheldon Toney,76,,normal,RSSSF
+2021-22-0083,One Caribbean,Carlos Septus,3,,penalti,RSSSF
+2021-22-0083,One Caribbean,Carlos Septus,85,,penalti,RSSSF
+2021-22-0083,One Caribbean,Adrian Padilla,82,,normal,RSSSF
+2021-22-0083,One Caribbean,Kelvin Glasgow,89,,normal,RSSSF
+2021-22-0083,Panthers FC,Wayne Phillips,4,,normal,RSSSF
+2021-22-0083,Panthers FC,Wayne Phillips,25,,normal,RSSSF
+2021-22-0083,Panthers FC,Wayne Phillips,94,,normal,RSSSF
+2021-22-0083,Panthers FC,Nigel Sanderson,19,,normal,RSSSF
+2021-22-0083,Panthers FC,Nigel Sanderson,54,,normal,RSSSF
+2021-22-0084,Islanders FC,DeAndre Rogers,74,,normal,RSSSF
+2021-22-0084,One Love United,Alcise Savery,35,,normal,RSSSF
+2021-22-0084,One Love United,Dion Thompson,70,,normal,RSSSF
+2021-22-0084,One Love United,Chavaughn Williams,87,,normal,RSSSF
+2022-23-0066,Wolues FC,Gethin Jones,33,,normal,RSSSF
+2022-23-0066,Wolues FC,Marcus Robinson,69,,normal,RSSSF
+2022-23-0066,One Love United,Collin Lavia,45,,normal,RSSSF
+2022-23-0067,Rebels FC,Johari Laceyh,,,normal,RSSSF
+2022-23-0067,Rebels FC,Johari Laceyh,,,normal,RSSSF
+2022-23-0067,Rebels FC,Johari Laceyh,,,normal,RSSSF
+2022-23-0067,Rebels FC,Johari Laceyh,,,normal,RSSSF
+2022-23-0067,Rebels FC,Ervince Lockhart,,,normal,RSSSF
+2022-23-0067,Rebels FC,Ervince Lockhart,,,normal,RSSSF
+2022-23-0067,Rebels FC,Kelvin Glasgow,,,normal,RSSSF
+2022-23-0067,Rebels FC,Kelvin Glasgow,,,normal,RSSSF
+2022-23-0067,Rebels FC,Sheldon Harry,,,normal,RSSSF
+2022-23-0067,Rebels FC,Curtly Peters,,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Joel Mars,10,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Joel Mars,34,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Joel Mars,50,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Kijuan Nimblett,22,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Adrian Adams,42,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Adrian Adams,56,,normal,RSSSF
+2022-23-0068,Virgin Gorda United,Jadon Abrams,47,,penalti,RSSSF
+2022-23-0068,Virgin Gorda United,T'Khoy Morton,61,,normal,RSSSF
+2022-23-0069,Panthers FC,Jhon Samuel,,,normal,RSSSF
+2022-23-0069,Islanders FC,Martino Rossier,,,normal,RSSSF
+2022-23-0069,Islanders FC,Martino Rossier,,,normal,RSSSF
+2022-23-0069,Islanders FC,Shemar Lawden,,,normal,RSSSF
+2022-23-0069,Islanders FC,Enrico Bowens,,,normal,RSSSF
+2022-23-0069,Islanders FC,Antonio Rodney,,,normal,RSSSF
+2022-23-0070,Lion Heart (Ilhas Virgens Britânicas),Lennox Reid,45,,normal,RSSSF
+2022-23-0070,Sugar Boys FC,Derol Redheads,,,normal,RSSSF
+2022-23-0071,Islanders FC,Shamar Lawden,17,,normal,RSSSF
+2022-23-0073,Lion Heart (Ilhas Virgens Britânicas),Jhon Samuel,4,,normal,RSSSF
+2022-23-0073,Lion Heart (Ilhas Virgens Britânicas),Prevell Asson,46,,normal,RSSSF
+2022-23-0073,Panthers FC,Bishan Edwards,22,,penalti,RSSSF
+2022-23-0073,Panthers FC,Bishan Edwards,53,,penalti,RSSSF
+2022-23-0073,Panthers FC,Ezra Alleyne,84,,normal,RSSSF
+2022-23-0074,Sugar Boys FC,Derol Redhead,24,,normal,RSSSF
+2022-23-0074,Sugar Boys FC,Oswort Holder,39,,normal,RSSSF
+2022-23-0074,Sugar Boys FC,Alejandro Sanchez,68,,normal,RSSSF
+2022-23-0074,Sugar Boys FC,Rashad Boyce,91,,normal,RSSSF
+2022-23-0080,Virgin Gorda United,Kijuan Nimblett,,,normal,RSSSF
+2022-23-0080,Virgin Gorda United,Jadon Adams,,,normal,RSSSF
+2022-23-0080,Sugar Boys FC,Roshad Boyce,,,normal,RSSSF
+2022-23-0080,Sugar Boys FC,Keron Daniels,,,normal,RSSSF
+2022-23-0085,Sugar Boys FC,Derol Redhead,,,normal,RSSSF
+2022-23-0085,Sugar Boys FC,Derol Redhead,,,normal,RSSSF
+2022-23-0088,Rebels FC,Curtly Peters,,,normal,RSSSF
+2022-23-0088,Sugar Boys FC,Derol Redhead,,,normal,RSSSF
+2022-23-0088,Sugar Boys FC,Derol Redhead,,,normal,RSSSF
+2022-23-0088,Sugar Boys FC,Terrence Nanton,,,normal,RSSSF
+2022-23-0097,One Love United,Jermaine May,6,,normal,RSSSF
+2022-23-0097,One Love United,Collin Lavia,27,,normal,RSSSF
+2022-23-0097,One Love United,Alcise Savary,28,,normal,RSSSF
+2022-23-0097,One Love United,Alcise Savary,41,,normal,RSSSF
+2022-23-0097,One Love United,Alcise Savary,45,,normal,RSSSF
+2022-23-0097,One Love United,Alcise Savary,57,,normal,RSSSF
+2022-23-0097,One Love United,Julian Davidson,61,,normal,RSSSF
+2022-23-0097,One Love United,Shyane Prince,85,,normal,RSSSF
+2022-23-0097,Sugar Boys FC,Derol Redhead,79,,normal,RSSSF
+2022-23-0097,Sugar Boys FC,Derol Redhead,88,,normal,RSSSF
+2023-24-0002,Islanders FC,Lushane Williams,7,,normal,RSSSF
+2023-24-0002,Islanders FC,Enrico Bowen,28,,normal,RSSSF
+2023-24-0002,Islanders FC,Cardinal Hall,79,,normal,RSSSF
+2023-24-0002,Islanders FC,Cardinal Hall,80,,normal,RSSSF
+2023-24-0002,Lion Heart (Ilhas Virgens Britânicas),Oswort Holder,17,,normal,RSSSF
+2023-24-0003,Sugar Boys FC,Andres Bailey,5,,normal,RSSSF
+2023-24-0003,Sugar Boys FC,Andres Bailey,59,,normal,RSSSF
+2023-24-0003,Sugar Boys FC,Alejandro Sanchez,17,,normal,RSSSF
+2023-24-0003,Sugar Boys FC,Alejandro Sanchez,88,,normal,RSSSF
+2023-24-0003,Sugar Boys FC,Michael Castillo,41,,normal,RSSSF

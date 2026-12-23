@@ -1,0 +1,410 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1994-95-0036,Yobbo Rangers,Frc,4,,normal,RSSSF
+2001-02-0117,George Town SC,Gary Whittaker,,,normal,RSSSF
+2001-02-0117,George Town SC,Gary Whittaker,,,normal,RSSSF
+2001-02-0117,Future SC,Arden Rivers,,,normal,RSSSF
+2007-08-0001,Tigers FC,Norman Montoya,,,normal,RSSSF
+2007-08-0002,Latinos FC,Nemroy Forbes,,,normal,RSSSF
+2007-08-0002,Latinos FC,Nemroy Forbes,,,normal,RSSSF
+2007-08-0002,Latinos FC,Victor Chicas,,,normal,RSSSF
+2007-08-0002,Latinos FC,Jose Luis Bush,,,normal,RSSSF
+2007-08-0002,Latinos FC,Allean Grant,,,normal,RSSSF
+2007-08-0002,Latinos FC,Cesar Fajardo,,,normal,RSSSF
+2007-08-0002,Elite SC,Derrin Ebanks,,,normal,RSSSF
+2007-08-0004,Sunset FC,Eric Brown,,,normal,RSSSF
+2007-08-0006,George Town SC,Lee Ramon,,,normal,RSSSF
+2007-08-0006,George Town SC,Lee Ramon,,,normal,RSSSF
+2007-08-0006,George Town SC,Carson Fagan,,,normal,RSSSF
+2007-08-0006,George Town SC,Justin Pierre,,,normal,RSSSF
+2007-08-0007,Bodden Town FC,Kareen James,22,,normal,RSSSF
+2007-08-0007,Tigers FC,Toni Carter,65,,normal,RSSSF
+2007-08-0007,Tigers FC,Carlos Powery,72,,penalti,RSSSF
+2007-08-0007,Tigers FC,Laren Bennett,77,,normal,RSSSF
+2007-08-0009,East End United,Bryan Lewis,12,,normal,RSSSF
+2007-08-0009,East End United,Rico Bodden,52,,normal,RSSSF
+2007-08-0010,Scholars International,Maurice Brown,50,,normal,RSSSF
+2007-08-0010,Scholars International,Renee Carter,88,,normal,RSSSF
+2007-08-0011,Sunset FC,Martin Ward,85,,normal,RSSSF
+2007-08-0011,Tigers FC,Arnold Andrade,48,,normal,RSSSF
+2007-08-0012,Roma United,Greg Carridice,75,,normal,RSSSF
+2007-08-0013,Future SC,Mark Ebanks,76,,normal,RSSSF
+2007-08-0014,Sunset FC,Eric Brown,76,,normal,RSSSF
+2007-08-0014,East End United,Rico Bodden,81,,normal,RSSSF
+2007-08-0016,Elite SC,Jairo Sanchez,87,,normal,RSSSF
+2007-08-0016,Tigers FC,Morris Borden,42,,normal,RSSSF
+2007-08-0016,Tigers FC,Dabson Dias,55,,penalti,RSSSF
+2007-08-0016,Tigers FC,Carlos Povery,75,,normal,RSSSF
+2007-08-0016,Tigers FC,Carlos Povery,77,,normal,RSSSF
+2007-08-0017,Roma United,Amar Mundale,39,,normal,RSSSF
+2007-08-0017,Academy SC,Jermaine Seymour,86,,penalti,RSSSF
+2007-08-0017,Academy SC,Jermaine Seymour,88,,normal,RSSSF
+2007-08-0018,Future SC,Donavan Ferron,77,,normal,RSSSF
+2007-08-0018,East End United,Bryan Lewis,41,,penalti,RSSSF
+2007-08-0018,East End United,Bryan Lewis,68,,normal,RSSSF
+2007-08-0028,George Town SC,Carson Fagan,89,,normal,RSSSF
+2007-08-0028,Sunset FC,Dwight Moxam,80,,normal,RSSSF
+2007-08-0029,Elite SC,Gabriel Godet,37,,normal,RSSSF
+2007-08-0029,Elite SC,Jason Ebanks,90,,normal,RSSSF
+2007-08-0029,Bodden Town FC,Lurgi Hernandez,41,,normal,RSSSF
+2007-08-0029,Bodden Town FC,Kareem James,44,,normal,RSSSF
+2007-08-0030,Academy SC,Nicolas Kerr,68,,normal,RSSSF
+2007-08-0030,Future SC,Michael Johnson,80,,normal,RSSSF
+2007-08-0032,Latinos FC,Nemroy Forbes,32,,normal,RSSSF
+2007-08-0034,Academy SC,Gregory Allen,87,,normal,RSSSF
+2007-08-0034,Tigers FC,Lauren Bennett,82,,normal,RSSSF
+2007-08-0035,George Town SC,Garth Anderson,12,,penalti,RSSSF
+2007-08-0035,George Town SC,Garth Anderson,34,,normal,RSSSF
+2007-08-0035,George Town SC,Lee Ramoon,20,,normal,RSSSF
+2007-08-0035,George Town SC,Lee Ramoon,85,,normal,RSSSF
+2007-08-0035,George Town SC,Carson Fagan,26,,normal,RSSSF
+2007-08-0035,Roma United,Kevin McField,46,,penalti,RSSSF
+2007-08-0040,Sunset FC,Ronan Guilfoyle,29,,normal,RSSSF
+2007-08-0040,Sunset FC,Ronan Guilfoyle,63,,normal,RSSSF
+2007-08-0041,Sunset FC,James Green,73,,normal,RSSSF
+2007-08-0041,Sunset FC,James Green,90,,normal,RSSSF
+2007-08-0041,Latinos FC,Jose Luis Bush,35,,normal,RSSSF
+2007-08-0041,Latinos FC,Alexis Espinal,54,,normal,RSSSF
+2007-08-0041,Latinos FC,Marshall Forbes,78,,normal,RSSSF
+2007-08-0050,Future SC,Otis Myer,32,,normal,RSSSF
+2007-08-0050,Roma United,Craig Carridice,49,,normal,RSSSF
+2007-08-0051,Latinos FC,Jose Luis Bush,75,,normal,RSSSF
+2007-08-0051,Latinos FC,Chicas Victor,80,,normal,RSSSF
+2007-08-0051,Latinos FC,Marlon Moore,90,,normal,RSSSF
+2007-08-0051,George Town SC,Ricardo Beckford,45,,normal,RSSSF
+2007-08-0051,George Town SC,Ricardo Beckford,65,,normal,RSSSF
+2007-08-0058,Scholars International,David Harding,24,,normal,RSSSF
+2007-08-0058,Scholars International,David Harding,75,,normal,RSSSF
+2007-08-0058,Scholars International,Oniel Taylor,69,,normal,RSSSF
+2007-08-0058,George Town SC,Justin Pierre,90,,normal,RSSSF
+2007-08-0061,Scholars International,Nikolhai Hill,,,normal,RSSSF
+2007-08-0061,Scholars International,Nikolhai Hill,,,normal,RSSSF
+2007-08-0061,Scholars International,Nikolhai Hill,,,normal,RSSSF
+2007-08-0061,Scholars International,David Harding,,,normal,RSSSF
+2007-08-0061,Scholars International,David Harding,,,normal,RSSSF
+2007-08-0061,Scholars International,Naun Rodgriguez,,,normal,RSSSF
+2007-08-0066,Future SC,Mark Ebanks,,,normal,RSSSF
+2007-08-0066,Future SC,Mark Ebanks,,,normal,RSSSF
+2007-08-0068,Scholars International,Nikolai Hill,48,,normal,RSSSF
+2007-08-0068,Latinos FC,Allean Grant,90,,penalti,RSSSF
+2007-08-0093,Elite SC,Jairo Sanchez,48,,normal,RSSSF
+2007-08-0093,Elite SC,Calvin Jefford,59,,normal,RSSSF
+2008-09-0001,Elite SC,Gabriel Godet,53,,normal,RSSSF
+2008-09-0002,Tigers FC,Carlos Garcia,87,,normal,RSSSF
+2008-09-0003,Sunset FC,Tom Elliot,70,,normal,RSSSF
+2008-09-0009,Sunset FC,Declan Cassidy,39,,normal,RSSSF
+2008-09-0009,Sunset FC,Gareth Thacker,44,,normal,RSSSF
+2008-09-0009,Sunset FC,Eric Brown,48,,normal,RSSSF
+2008-09-0009,George Town SC,Jermaine Seymour,1,,normal,RSSSF
+2008-09-0009,George Town SC,Jermaine Seymour,52,,normal,RSSSF
+2008-09-0010,Roma United,Dunk Marlon,26,,normal,RSSSF
+2008-09-0010,Elite SC,Arden Rivers,3,,normal,RSSSF
+2008-09-0010,Elite SC,Arden Rivers,65,,normal,RSSSF
+2008-09-0011,Latinos FC,Victor Chicas,3,,normal,RSSSF
+2008-09-0014,George Town SC,Justin Pierre,40,,normal,RSSSF
+2008-09-0014,George Town SC,Donald Solomon Jr,74,,normal,RSSSF
+2008-09-0014,Elite SC,Dave Mclaughlin,43,,normal,RSSSF
+2008-09-0014,Elite SC,Calvin Jefford,81,,normal,RSSSF
+2008-09-0014,Elite SC,Arden Rivers,90,,normal,RSSSF
+2008-09-0015,Tigers FC,Carlos Garcia,27,,normal,RSSSF
+2008-09-0015,Sunset FC,Declan Cassidy,42,,normal,RSSSF
+2008-09-0016,Future SC,Mark Ebanks,48,,normal,RSSSF
+2008-09-0016,Future SC,Mark Ebanks,84,,normal,RSSSF
+2008-09-0017,Roma United,Dwayne Smith,87,,normal,RSSSF
+2008-09-0017,George Town SC,Justin Pierre,15,,normal,RSSSF
+2008-09-0017,George Town SC,Justin Pierre,67,,normal,RSSSF
+2008-09-0017,George Town SC,Garth Anderson,20,,normal,RSSSF
+2008-09-0018,Tigers FC,Carlos Powery,7,,penalti,RSSSF
+2008-09-0018,Tigers FC,Carlos Powery,63,,normal,RSSSF
+2008-09-0018,Elite SC,Gabriel Godet,14,,normal,RSSSF
+2008-09-0018,Elite SC,Arden Rivers,18,,normal,RSSSF
+2008-09-0018,Elite SC,Jason Ebanks,21,,normal,RSSSF
+2008-09-0020,Latinos FC,Allean Grant,7,,normal,RSSSF
+2008-09-0020,Sunset FC,Eric Brown,18,,normal,RSSSF
+2008-09-0020,Sunset FC,Eric Brown,73,,normal,RSSSF
+2008-09-0020,Sunset FC,Chris Brown,44,,normal,RSSSF
+2008-09-0022,Elite SC,Hank Parchment,15,,normal,RSSSF
+2008-09-0022,Elite SC,Arden Rivers,65,,normal,RSSSF
+2008-09-0022,Scholars International,Nahun Rodriquez,4,,normal,RSSSF
+2008-09-0022,Scholars International,Fabian Malcolm,17,,normal,RSSSF
+2008-09-0023,George Town SC,Tex Whitelocke,27,,normal,RSSSF
+2008-09-0023,George Town SC,Lee Ramoon,36,,normal,RSSSF
+2008-09-0023,George Town SC,Garth Anderson,88,,normal,RSSSF
+2008-09-0023,Sunset FC,Eric Brown,29,,normal,RSSSF
+2008-09-0023,Sunset FC,Eric Brown,77,,normal,RSSSF
+2008-09-0024,Latinos FC,Armando Mejia,67,,normal,RSSSF
+2008-09-0024,Latinos FC,Victor Chicas,88,,normal,RSSSF
+2008-09-0025,Scholars International,Mario Watler,31,,normal,RSSSF
+2008-09-0025,Scholars International,Fabian Malcolm,53,,normal,RSSSF
+2008-09-0025,Scholars International,Lennox Bryan,82,,normal,RSSSF
+2008-09-0025,Scholars International,O'Neil Taylor,87,,normal,RSSSF
+2008-09-0026,George Town SC,Mitchie Williams,7,,normal,RSSSF
+2008-09-0026,George Town SC,Lee Ramoon,54,,normal,RSSSF
+2008-09-0026,Future SC,Dion Brandon,77,,normal,RSSSF
+2008-09-0027,Roma United,Wayne Smith,62,,normal,RSSSF
+2008-09-0027,Latinos FC,Victor Chicas,43,,normal,RSSSF
+2008-09-0029,Roma United,Philbert Ross,27,,normal,RSSSF
+2008-09-0030,Tigers FC,Gabre Dickens,,,normal,RSSSF
+2008-09-0030,George Town SC,Garth Anderson,13,,normal,RSSSF
+2008-09-0030,George Town SC,Garth Anderson,35,,normal,RSSSF
+2008-09-0030,George Town SC,Justin Pierre,50,,normal,RSSSF
+2008-09-0031,Latinos FC,Allean Grant,26,,normal,RSSSF
+2008-09-0031,Latinos FC,Luis Jose Bush,32,,normal,RSSSF
+2008-09-0031,Latinos FC,Alfredo Challenger,90,,normal,RSSSF
+2008-09-0031,Elite SC,Rene Carter,18,,normal,RSSSF
+2008-09-0031,Elite SC,Donavan Godet,33,,normal,RSSSF
+2008-09-0031,Elite SC,Donavan Godet,65,,normal,RSSSF
+2008-09-0031,Elite SC,Jairo Sanchez,49,,normal,RSSSF
+2008-09-0031,Elite SC,Calvin Jefford,76,,normal,RSSSF
+2008-09-0032,Scholars International,David Harding,,,normal,RSSSF
+2008-09-0034,Sunset FC,Roy Forbes,33,,normal,RSSSF
+2008-09-0034,Sunset FC,Gareth Thacker,72,,normal,RSSSF
+2008-09-0036,Latinos FC,Jose Bush,37,,normal,RSSSF
+2008-09-0036,Latinos FC,Victor Chicas,48,,normal,RSSSF
+2008-09-0036,Scholars International,Nahun Rodriquez,25,,normal,RSSSF
+2008-09-0036,Scholars International,Fabian Malcolm,69,,normal,RSSSF
+2008-09-0036,Scholars International,Fabian Malcolm,90,,normal,RSSSF
+2008-09-0036,Scholars International,O'Neil Taylor,89,,normal,RSSSF
+2008-09-0037,Sunset FC,Chris Brown,18,,normal,RSSSF
+2008-09-0037,Sunset FC,Chris Brown,36,,normal,RSSSF
+2008-09-0037,Sunset FC,Chris Brown,51,,normal,RSSSF
+2008-09-0037,Sunset FC,Gareth Thacker,85,,normal,RSSSF
+2008-09-0037,Sunset FC,Roy Forbes,87,,normal,RSSSF
+2008-09-0037,Tigers FC,Carlos Powery,39,,normal,RSSSF
+2008-09-0037,Tigers FC,Carlos Powery,88,,normal,RSSSF
+2008-09-0037,Tigers FC,Tony Carter,45,,normal,RSSSF
+2008-09-0037,Tigers FC,Everton Parker,53,,normal,RSSSF
+2008-09-0038,Future SC,Ormond Moore,,,normal,RSSSF
+2008-09-0038,Scholars International,David Harding,52,,normal,RSSSF
+2008-09-0039,Elite SC,Derrin Ebanks,40,,normal,RSSSF
+2008-09-0039,Elite SC,Derrin Ebanks,88,,normal,RSSSF
+2008-09-0039,Elite SC,Jairo Sanchez,53,,normal,RSSSF
+2008-09-0039,Roma United,Wayne Smith,87,,normal,RSSSF
+2008-09-0041,Latinos FC,Alfredo Challenger,26,,penalti,RSSSF
+2008-09-0041,Latinos FC,Victor Chicas,33,,normal,RSSSF
+2008-09-0041,Latinos FC,Marlon Moore,54,,normal,RSSSF
+2008-09-0041,Latinos FC,Allean Grant,90,,penalti,RSSSF
+2008-09-0041,Roma United,Wayne Smith,16,,normal,RSSSF
+2008-09-0041,Roma United,Damalay Howelle,79,,normal,RSSSF
+2008-09-0043,Elite SC,Rene Carter,84,,normal,RSSSF
+2008-09-0044,George Town SC,Justin Pierre,24,,normal,RSSSF
+2008-09-0044,George Town SC,Bryan Sheldon,33,,normal,RSSSF
+2008-09-0044,Sunset FC,Chris Brown,34,,normal,RSSSF
+2008-09-0045,Sunset FC,Thomas Elliott,51,,normal,RSSSF
+2008-09-0045,Roma United,Damaley Howelle,38,,normal,RSSSF
+2008-09-0046,Future SC,James Ebanks,84,,normal,RSSSF
+2008-09-0046,Elite SC,Gabriel Godet,16,,normal,RSSSF
+2008-09-0046,Elite SC,Donavan Godet,78,,normal,RSSSF
+2008-09-0047,Latinos FC,Luis Bust,43,,normal,RSSSF
+2008-09-0048,Scholars International,Chris Douglas,28,,normal,RSSSF
+2008-09-0048,George Town SC,Lee Ramoon,61,,normal,RSSSF
+2008-09-0049,Roma United,Wayne Smith,33,,normal,RSSSF
+2008-09-0049,Roma United,Desmond Wright,85,,normal,RSSSF
+2008-09-0049,Tigers FC,Norman Montoya,62,,normal,RSSSF
+2008-09-0049,Tigers FC,Carlos Powery,65,,normal,RSSSF
+2008-09-0049,Tigers FC,Carlos Powery,72,,normal,RSSSF
+2008-09-0049,Tigers FC,Kirk Rowe,78,,normal,RSSSF
+2008-09-0049,Tigers FC,Everton Parker,80,,normal,RSSSF
+2008-09-0049,Tigers FC,Rolly Bodden,83,,normal,RSSSF
+2008-09-0050,Future SC,Mark Ebanks,4,,normal,RSSSF
+2008-09-0050,Future SC,Mark Ebanks,15,,normal,RSSSF
+2008-09-0050,Latinos FC,f Alfredo Challenger,90,3,normal,RSSSF
+2008-09-0051,Sunset FC,Eric Brown,68,,normal,RSSSF
+2008-09-0051,Sunset FC,Roy Forbes,85,,normal,RSSSF
+2008-09-0051,Scholars International,David Harding,15,,normal,RSSSF
+2008-09-0051,Scholars International,Fabian Malcolm,72,,normal,RSSSF
+2008-09-0052,Elite SC,Donavan Godet,62,,normal,RSSSF
+2008-09-0052,Elite SC,Arden Rivers,85,,normal,RSSSF
+2008-09-0052,George Town SC,Lee Ramoon,40,,normal,RSSSF
+2008-09-0055,George Town SC,Lee Ramoon,21,,normal,RSSSF
+2008-09-0055,George Town SC,Lee Ramoon,51,,normal,RSSSF
+2008-09-0055,George Town SC,Ormond Moore,27,,normal,RSSSF
+2008-09-0056,Scholars International,Nikolai Hill,24,,normal,RSSSF
+2008-09-0056,Scholars International,Lorenzo Brown,74,,normal,RSSSF
+2008-09-0056,Scholars International,Lennox Bryan,82,,normal,RSSSF
+2008-09-0057,George Town SC,Donald Solomon,16,,normal,RSSSF
+2008-09-0057,George Town SC,Jessus Ebanks,29,,normal,RSSSF
+2008-09-0057,George Town SC,Lee Ramoon,77,,normal,RSSSF
+2008-09-0058,Elite SC,Calvin Jefford,56,,normal,RSSSF
+2008-09-0058,Sunset FC,Eric Brown,5,,normal,RSSSF
+2008-09-0058,Sunset FC,Eric Brown,40,,penalti,RSSSF
+2008-09-0059,Future SC,Demion Williams,28,,normal,RSSSF
+2008-09-0059,Future SC,Otis Miles,30,,normal,RSSSF
+2008-09-0059,Future SC,Paul Brown,72,,normal,RSSSF
+2008-09-0060,Scholars International,Nahun Rodriquez,31,,normal,RSSSF
+2008-09-0060,Latinos FC,Victor Chicas,64,,normal,RSSSF
+2008-09-0065,Elite SC,Donavan Godet,85,,normal,RSSSF
+2008-09-0068,Tigers FC,Lende Carter,30,,normal,RSSSF
+2008-09-0068,Tigers FC,Lende Carter,33,,normal,RSSSF
+2008-09-0068,Tigers FC,Kirk Rowe,59,,normal,RSSSF
+2008-09-0068,Sunset FC,Gareth Thacker,45,,normal,RSSSF
+2008-09-0068,Sunset FC,Chris Ordolis,72,,normal,RSSSF
+2008-09-0068,Sunset FC,Chris Day,75,,normal,RSSSF
+2008-09-0069,Tigers FC,Montoya,14,,normal,RSSSF
+2008-09-0069,Tigers FC,Carlos Powery,48,,penalti,RSSSF
+2008-09-0069,Tigers FC,Carlos Powery,80,,normal,RSSSF
+2008-09-0070,Roma United,Philbert Ross,,,normal,RSSSF
+2008-09-0070,Roma United,Philbert Ross,39,,normal,RSSSF
+2008-09-0070,Roma United,Philbert Ross,90,,normal,RSSSF
+2008-09-0070,George Town SC,Garth Anderson,78,,normal,RSSSF
+2008-09-0072,Scholars International,Leon Whittaker,32,,normal,RSSSF
+2008-09-0072,Scholars International,Leon Whittaker,87,,normal,RSSSF
+2008-09-0072,Sunset FC,Chris Ordolis,47,,normal,RSSSF
+2008-09-0073,Scholars International,Nikolai Hill,48,,normal,RSSSF
+2008-09-0073,Scholars International,Daina Heaven,56,,normal,RSSSF
+2008-09-0073,Scholars International,Daina Heaven,77,,normal,RSSSF
+2008-09-0073,Scholars International,Mario Watler,82,,normal,RSSSF
+2008-09-0073,Tigers FC,Everton Parker,3,,normal,RSSSF
+2008-09-0073,Tigers FC,Everton Parker,69,,normal,RSSSF
+2008-09-0073,Tigers FC,Carlos Powery,5,,normal,RSSSF
+2008-09-0073,Tigers FC,Carlos Powery,60,,normal,RSSSF
+2008-09-0073,Tigers FC,Kirk Rowe,61,,normal,RSSSF
+2008-09-0074,Latinos FC,lfredo Challenger,,,penalti,RSSSF
+2008-09-0074,Latinos FC,Victor Chicas,,,penalti,RSSSF
+2008-09-0075,Sunset FC,Eric Brown,32,,normal,RSSSF
+2008-09-0075,Sunset FC,Chris Ordolis,54,,normal,RSSSF
+2008-09-0075,Sunset FC,Chris Ordolis,62,,normal,RSSSF
+2008-09-0076,George Town SC,Charles Rowe,63,,normal,RSSSF
+2008-09-0076,George Town SC,Garth Anderson,80,,normal,RSSSF
+2009-10-0001,Tigers FC,Keigel Atkinson,24,,normal,RSSSF
+2009-10-0001,Tigers FC,Keigel Atkinson,29,,normal,RSSSF
+2009-10-0001,Tigers FC,Keigel Atkinson,90,,normal,RSSSF
+2009-10-0001,Roma United,Dwayne Wright,1,,normal,RSSSF
+2009-10-0006,Scholars International,Nikolai Hill,10,,normal,RSSSF
+2009-10-0006,Scholars International,Nikolai Hill,45,,normal,RSSSF
+2009-10-0006,Scholars International,Nahun Rodriquez,66,,normal,RSSSF
+2009-10-0006,Scholars International,Roy Forbes,90,,normal,RSSSF
+2009-10-0007,Sunset FC,Richard Addison,,,normal,RSSSF
+2009-10-0008,George Town SC,David Harding,6,,normal,RSSSF
+2009-10-0008,George Town SC,Charles Rowe,73,,normal,RSSSF
+2009-10-0008,Tigers FC,Carlos Powery,59,,penalti,RSSSF
+2009-10-0008,Tigers FC,Kiegel Atkinson,76,,normal,RSSSF
+2009-10-0009,Roma United,Dwayne Wright,74,,normal,RSSSF
+2009-10-0009,Scholars International,Roy Forbes,29,,normal,RSSSF
+2009-10-0009,Scholars International,Nahun Rodriquez,43,,normal,RSSSF
+2009-10-0009,Scholars International,Chris Douglas,55,,normal,RSSSF
+2009-10-0010,Elite SC,Donavan Godet,81,,normal,RSSSF
+2009-10-0010,Elite SC,Donavan Godet,88,,normal,RSSSF
+2009-10-0010,George Town SC,David Harding,39,,normal,RSSSF
+2009-10-0010,George Town SC,David Harding,55,,normal,RSSSF
+2009-10-0012,Bodden Town FC,Kareem James,,,normal,RSSSF
+2009-10-0012,Sunset FC,Damion Smith,,,normal,RSSSF
+2009-10-0015,Scholars International,Fabian Malcolm,25,,normal,RSSSF
+2009-10-0015,Scholars International,Fabian Malcolm,39,,normal,RSSSF
+2009-10-0015,Scholars International,Fabian Malcolm,70,,normal,RSSSF
+2009-10-0015,Scholars International,Michael Thorton,40,,contra,RSSSF
+2009-10-0015,George Town SC,Tex Whitelock,90,,normal,RSSSF
+2009-10-0021,Elite SC,Rene Carter,,,normal,RSSSF
+2009-10-0021,Elite SC,Derrin Ebanks,,,normal,RSSSF
+2009-10-0021,Tigers FC,Norman Montoya,,,normal,RSSSF
+2009-10-0022,Future SC,James Ebanks,,,penalti,RSSSF
+2009-10-0022,Bodden Town FC,Abraham Frederick,,,normal,RSSSF
+2009-10-0023,Scholars International,Oniel Taylor,,,normal,RSSSF
+2009-10-0023,Scholars International,Jermaine Brown,,,normal,RSSSF
+2009-10-0024,Sunset FC,Ritchie Addison,,,normal,RSSSF
+2009-10-0024,George Town SC,Tex Whitelocke,,,normal,RSSSF
+2009-10-0024,George Town SC,Tex Whitelocke,,,normal,RSSSF
+2009-10-0025,Future SC,Michael Ebanks,,,normal,RSSSF
+2009-10-0026,Roma United,Ronald Emmanuel,,,normal,RSSSF
+2009-10-0026,George Town SC,Gustavo Aluisio,,,normal,RSSSF
+2009-10-0027,Elite SC,Jason Ebanks,,,normal,RSSSF
+2009-10-0029,Future SC,Mark Ebanks,3,,normal,RSSSF
+2009-10-0029,Future SC,Michael Ebanks,63,,penalti,RSSSF
+2009-10-0029,Scholars International,Morris Brown,39,,normal,RSSSF
+2009-10-0029,Scholars International,Fabian Malcolm,90,,normal,RSSSF
+2009-10-0030,Sunset FC,Ryan MacMillan,14,,normal,RSSSF
+2009-10-0030,Roma United,Ronald Emmanuel,19,,normal,RSSSF
+2009-10-0030,Roma United,Robb Morris,46,,normal,RSSSF
+2009-10-0033,Tigers FC,Carlos Powery,37,,normal,RSSSF
+2009-10-0033,Tigers FC,Carlos Powery,57,,normal,RSSSF
+2009-10-0033,Tigers FC,Kirk Rowe,88,,normal,RSSSF
+2009-10-0033,Tigers FC,Kiegel Atkinson,90,3,normal,RSSSF
+2009-10-0034,George Town SC,David Harding,26,,normal,RSSSF
+2009-10-0034,George Town SC,Lenox Bryan,57,,normal,RSSSF
+2009-10-0035,Bodden Town FC,Theron Wood,7,,normal,RSSSF
+2009-10-0035,Bodden Town FC,Charlo McLean,26,,normal,RSSSF
+2009-10-0035,Bodden Town FC,Charlo McLean,88,,normal,RSSSF
+2009-10-0036,Scholars International,O'Neil Taylor,42,,normal,RSSSF
+2009-10-0036,Scholars International,Chris Douglas,45,2,normal,RSSSF
+2009-10-0036,Scholars International,Nahun Rodriquez,65,,penalti,RSSSF
+2009-10-0036,Scholars International,Jermaine Haughton,90,4,normal,RSSSF
+2009-10-0036,Elite SC,Jedd Ebanks,52,,normal,RSSSF
+2009-10-0036,Elite SC,Donovan Godet,73,,normal,RSSSF
+2009-10-0036,Elite SC,Rene Carter,90,3,normal,RSSSF
+2009-10-0037,Tigers FC,Moises Goodman,34,,normal,RSSSF
+2009-10-0037,Tigers FC,Lende Carter,51,,normal,RSSSF
+2009-10-0037,Tigers FC,Rolly Bodden,90,,normal,RSSSF
+2009-10-0037,Sunset FC,Ian Lamas,49,,normal,RSSSF
+2009-10-0038,Scholars International,Kingsley Wellington,45,,normal,RSSSF
+2009-10-0038,Scholars International,Nahun Rodriguez,65,,penalti,RSSSF
+2009-10-0038,Scholars International,Nahun Rodriguez,69,,penalti,RSSSF
+2009-10-0038,Scholars International,Fabian Welcome,83,,normal,RSSSF
+2009-10-0038,Bodden Town FC,Charlo McLean,6,,normal,RSSSF
+2009-10-0038,Bodden Town FC,unknown,,,normal,RSSSF
+2009-10-0038,Bodden Town FC,Romeo Thomas,90,,contra,RSSSF
+2009-10-0038,Bodden Town FC,Kareem James,90,1,normal,RSSSF
+2009-10-0039,Roma United,Kenroy Graham,25,,normal,RSSSF
+2009-10-0039,Roma United,Kemar Boothe,90,3,normal,RSSSF
+2009-10-0039,Future SC,Michael Ebanks,32,,normal,RSSSF
+2009-10-0039,Future SC,Andre McFarlene,76,,normal,RSSSF
+2009-10-0040,George Town SC,Gustava Heringer Aluisio,32,,normal,RSSSF
+2009-10-0040,George Town SC,Tex Whitlock,78,,normal,RSSSF
+2009-10-0040,Elite SC,Derrin Ebanks,11,,normal,RSSSF
+2009-10-0040,Elite SC,Donavan Godet,81,,normal,RSSSF
+2009-10-0041,Roma United,Dwayne Wright,24,,normal,RSSSF
+2009-10-0041,Roma United,Ronald Emanuel,50,,normal,RSSSF
+2009-10-0042,Future SC,Michael Ebanks,36,,normal,RSSSF
+2009-10-0042,Future SC,Michael Ebanks,61,,normal,RSSSF
+2009-10-0042,Tigers FC,Kiegel Atkinson,90,,normal,RSSSF
+2009-10-0043,Bodden Town FC,Danu Smith,85,,normal,RSSSF
+2009-10-0053,Elite SC,Jairo Sanchez,26,,normal,RSSSF
+2009-10-0053,Elite SC,Donovan Godet,38,,normal,RSSSF
+2009-10-0053,Elite SC,Michael McLaughlin,56,,normal,RSSSF
+2009-10-0053,Elite SC,Nahun Scott,90,,normal,RSSSF
+2009-10-0053,Future SC,Paul Brown,70,,normal,RSSSF
+2009-10-0055,Bodden Town FC,Charlo McLean,11,,normal,RSSSF
+2009-10-0055,Bodden Town FC,Charlo McLean,18,,normal,RSSSF
+2009-10-0055,Bodden Town FC,Arvid Harris,27,,normal,RSSSF
+2009-10-0055,Bodden Town FC,Jerome Graham,66,,normal,RSSSF
+2009-10-0055,Roma United,Kenroy Graham,26,,normal,RSSSF
+2009-10-0055,Roma United,Phillip Gayle,54,,normal,RSSSF
+2009-10-0058,Elite SC,Hank Parchman,66,,normal,RSSSF
+2009-10-0058,Elite SC,Jairo Sanchez,75,,penalti,RSSSF
+2009-10-0058,Tigers FC,Carlos Powery,14,,penalti,RSSSF
+2009-10-0058,Tigers FC,Richard Grant,17,,normal,RSSSF
+2009-10-0058,Tigers FC,Lende Carter,34,,normal,RSSSF
+2009-10-0058,Tigers FC,Eric Brown,49,,normal,RSSSF
+2009-10-0059,Bodden Town FC,Charlo Mclean,16,,normal,RSSSF
+2009-10-0059,Bodden Town FC,Theron Wood,46,,normal,RSSSF
+2009-10-0059,Bodden Town FC,Theron Wood,82,,normal,RSSSF
+2009-10-0059,Bodden Town FC,Dwayne Connor,55,,normal,RSSSF
+2009-10-0059,Sunset FC,Junior Fisher,19,,normal,RSSSF
+2009-10-0060,Scholars International,Nemroy Forbes,54,,normal,RSSSF
+2009-10-0060,Scholars International,Nemroy Forbes,58,,normal,RSSSF
+2009-10-0060,Scholars International,Nahun Rodriquez,70,,normal,RSSSF
+2009-10-0060,Future SC,Damian Williams,87,,normal,RSSSF
+2009-10-0061,George Town SC,Justin Pierre,32,,normal,RSSSF
+2009-10-0061,George Town SC,Tex Whitelock,39,,normal,RSSSF
+2009-10-0061,George Town SC,Tex Whitelock,58,,normal,RSSSF
+2009-10-0061,George Town SC,Tex Whitelock,83,,normal,RSSSF
+2009-10-0061,Roma United,Dwayne Wright,90,,normal,RSSSF
+2009-10-0063,Tigers FC,Carlos Powery,15,,normal,RSSSF
+2009-10-0063,Tigers FC,Richard Grant,34,,normal,RSSSF
+2009-10-0063,Sunset FC,Christopher Ordolis,53,,normal,RSSSF
+2009-10-0064,Roma United,Ronald Emanuel,80,,normal,RSSSF
+2009-10-0066,Roma United,Kenroy Graham,39,,normal,RSSSF
+2009-10-0066,Roma United,Dwayne Wright,,,penalti,RSSSF
+2009-10-0067,Bodden Town FC,Mark Ebanks,22,,normal,RSSSF
+2009-10-0067,Future SC,Gerome Graham,48,,normal,RSSSF
+2009-10-0068,Scholars International,Oshane Facey,69,,normal,RSSSF
+2009-10-0068,Scholars International,Christopher Peart,80,,normal,RSSSF
+2009-10-0068,Elite SC,Donovan Godet,39,,normal,RSSSF
+2009-10-0068,Elite SC,Donovan Godet,43,,normal,RSSSF
+2009-10-0068,Elite SC,Hank Parchman,62,,normal,RSSSF
+2009-10-0069,George Town SC,Ted Whitelock,24,,normal,RSSSF
+2009-10-0069,George Town SC,Ted Whitelock,54,,normal,RSSSF
+2009-10-0069,George Town SC,Gustavo Aluisio,51,,normal,RSSSF
+2009-10-0069,George Town SC,Fabian Malcolm,79,,normal,RSSSF
+2009-10-0069,George Town SC,Fabian Malcolm,87,,normal,RSSSF
+2009-10-0069,Tigers FC,Jose Bush,3,,normal,RSSSF
+2009-10-0069,Tigers FC,Kirk Rowe,45,,normal,RSSSF
+2009-10-0069,Tigers FC,Carlos Powery,48,,normal,RSSSF

@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1", "pur-1", "cub-1", "lca-1", "atg-1", "vin-1", "grn-1", "ber-1", "brb-1", "msr-1", "blz-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
-PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn", "pur-1": "pur", "cub-1": "cub", "lca-1": "lca", "atg-1": "atg", "vin-1": "vin", "grn-1": "grn", "ber-1": "ber", "brb-1": "brb", "msr-1": "msr", "blz-1": "blz"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["mex-1", "usa-1", "crc-1", "hon-1", "gua-1", "slv-1", "pan-1", "can-1", "jam-1", "cuw-1", "hai-1", "tri-1", "sur-1", "nca-1", "dom-1", "guy-1", "skn-1", "pur-1", "cub-1", "lca-1", "atg-1", "vin-1", "grn-1", "ber-1", "brb-1", "msr-1", "blz-1", "aru-1", "dma-1", "cay-1", "tca-1", "vir-1", "bah-1", "vgb-1", "aia-1"]   # slugs prontos, na ordem da coleta (mex-1, usa-1, ...)
+PAIS: dict[str, str] = {"mex-1": "mex", "usa-1": "usa", "crc-1": "crc", "hon-1": "hon", "gua-1": "gua", "slv-1": "slv", "pan-1": "pan", "can-1": "can", "jam-1": "jam", "cuw-1": "cuw", "hai-1": "hai", "tri-1": "tri", "sur-1": "sur", "nca-1": "nca", "dom-1": "dom", "guy-1": "guy", "skn-1": "skn", "pur-1": "pur", "cub-1": "cub", "lca-1": "lca", "atg-1": "atg", "vin-1": "vin", "grn-1": "grn", "ber-1": "ber", "brb-1": "brb", "msr-1": "msr", "blz-1": "blz", "aru-1": "aru", "dma-1": "dma", "cay-1": "cay", "tca-1": "tca", "vir-1": "vir", "bah-1": "bah", "vgb-1": "vgb", "aia-1": "aia"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -302,6 +302,54 @@ PENDENCIAS: dict[str, list[str]] = {
         "Fora: a liga de Belize City (1919/20 a 1978/79) e a Inter-District (1952 a 1979/80), que podem virar competições "
         "próprias (só os campeões na lista); o torneio \"A\" da federação (2002/03 e 2003/04); o Clausura 2026/27, em "
         "andamento. A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-blz-1/, só o Opening).",
+    ],
+    "aru-1": [
+        "Sem página da RSSSF, 22 anos ficam só com o campeão (e o vice, quando a lista dá): 1938 a 1948 (menos 1942 e 1947), 1952/53, 1957, 1971/72, 1979, 1980, 1982, 1986 a 1988, 1992 e 1995 a 1997. Em 1930/31 e 1989 a página não tem resultados, e em 1944 o campeão é desconhecido (Aruba Juniors ou Hollandia). Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher; El Despertador e Arubaanse Courant, na Biblioteca Nacional de Aruba).",
+        "21 edições têm só a tabela final: 1942, 1949, 1951, 1953/54, 1955/56, 1956, 1958, 1959 a 1970/71, 1973, 1974 e 1976. Outras 18 têm só parte dos jogos: 1933/34, 1975, 1977, 1978, 1981, 1983, 1984, 1990, 1991, 1993, 1994, 1998 a 2002, 2004/05 (só o 1º turno) e 2011/12. Nelas a classificação é a tabela da fase final, completada pela da fase regular (COMPLETA_COM no importar.py).",
+        "Identidades decididas sem fonte que as ligue: Lasalle = La Salle (1964/65); o Arsenal de 1947-1953/54 (entrou no R.C.A.) separado do SV Arsenal de 1990-91; Jong San Nicolas e FC San Nicolas separados do San Nicolas Juniors; o Independiente Porto Caravel (fusão de 2018/19) separado do Independiente Caravel; \"Estrellas\" (2008/09) = Estrella.",
+        "Ficam fora a LIPROF de 1990 (liga dissidente; jogos parciais em aruba90.html#liprof), o Torneo AVB 2021, o futebol da refinaria de Lago e a repescagem com a 2ª divisão. O ogol tem só a Division di Honor 2026/27 (/edicao/aruban-division-di-honor-2026-27/227247), em andamento: sem escudos pelo ogol (a página dessa edição traz o menu de temporadas da liga alemã).",
+    ],
+    "dma-1": [
+        "11 títulos só com o campeão, sem página da RSSSF (1961, 1981, 1983, 1985, 1989 e 1991 a 1996). Mais 6 páginas só com o campeão (1958, 1959, 1976, 1998, 2003/04 e 2007/08) e 4 só com a tabela (1987, 1997, 2001 e 2001/02). Fonte que resolveria: a DFA (Dominica Football Association) ou os jornais da época (The Chronicle, Dominica Star, The Sun).",
+        "27 edições com parte dos jogos: os 'Known results' de 1963 a 1979, os jogos soltos de 1962, 1968, 1975, 1986, 1999, 2000, 2002/03 e 2004/05, e 2005/06, 2006/07, 2009, 2009/10, 2011/12 e 2013/14. Os empates sem placar ('drw') e os 'bt'/'lt' sem gols deixam 2016/17 e 2018/19 sem fechar com a tabela. Só 1 gol com autor; hora, estádio e cartões não existem na fonte.",
+        "Identidades a confirmar: Bottlers Saint Joseph (1987-88) = Kubuli All Stars (ligado pelo padrão de nome); Guinness Stars x Blue Stars (a Mackeson de 1986 tem um 'Guinness Blue Stars'); Superwoods United (Dublanc, vice de 1999) x Dublanc FC; JD Rocks x Black Rocks; o 'Portsmouth' de 1978 x Portsmouth Bombers. Ficaram fora a 2022 ('not held', só a Patrick John's Cup), 1980 e 2010/11 (fora da lista), as copas e as divisões de baixo.",
+        "ogol: a liga está em /competicao/liga-dominica/2630 (a edição de 2026 é /edicao/liga-dominica-2026/212927), com rótulos de ano deslocados ('1964-65', '1980-81') e edições soltas ('premier-league-2014-2015', 'premier-league-2020', 'dominica-premier-league-2012'): só para os escudos, baixado pelo baixar_ogol.py (46 temporadas, 1964/65 a 2025, em data/cache/ogol-dma-1/).",
+    ],
+    "cay-1": [
+        "Ilhas Cayman (cay-1): 35 das 55 edições têm só parte dos jogos. A fonte da RSSSF até 2007/08 é o jornal (Caymanian Weekly, Cayman Compass), com jogos sem placar e tabelas do meio do campeonato; 2000/01, 2011/12 e 2024/25 têm só a tabela final, e 2002/03 só 14 jogos.",
+        "Fonte que resolveria: o arquivo do Cayman Compass (Cayman Compass Archives, que a RSSSF já usa) e a CIFA. Para 2022, 2022/23 e 2024/25, o site da CIFA ou o ogol (1970/71 a 2025/26, baixado só para os escudos, em data/cache/ogol-cay-1/).",
+        "Identidades presumidas ou separadas por falta de fonte: Bodden Town Nissan = Nissan United; PC East End = East End United; o Commodity Strikers (1978/79) separado do Strikers FC; o Cable & Wireless (1971/72) separado do Cable & Wireless Exiles (1978/79); o Barclays, o Barclays Eagles e o West Bay Eagles à parte.",
+        "Ficaram fora: as copas, a 2ª divisão, as ligas de Cayman Brac e das comunidades, a CIFA Master League 2006 e a 2026/27 (entra depois do fim da temporada). Não há hora, estádio nem cartões; os artilheiros das páginas (\"Topscorers\") não foram lidos; os gols com autor são só de 2007/08 a 2009/10.",
+    ],
+    "tca-1": [
+        "2000 com 9 dos 12 jogos (os outros 3 só com um placar provável) e uma tabela que a própria página diz que não fecha; 2005/06 só até a 9ª rodada; 2007/08 só a tabela final; em 2001, 5 jogos só com o vencedor e um empate sem placar. Fonte que resolveria: a TCIFA (Turks and Caicos Islands Football Association) ou os jornais da época (Turks and Caicos Weekly News, Turks and Caicos Sun).",
+        "Identidades a confirmar com uma 2ª fonte: a lista da RSSSF soma AFC Academy, Academy e Academy Jaguars no Academy Eagles de hoje; o Academy Eagles júnior de 2018 a 2019/20 ficou à parte (\"Academy Eagles (2018)\"), mas pode ter sido ele quem seguiu de 2021/22 em diante. Tropic All Stars, Caribbean All Stars e Provo Haitian Stars ficaram separados, e também Masters e RMC Master Hammer.",
+        "Tabelas da página que não fecham com os jogos, explicadas no relatório: 2001 (o \"drw\" sem placar Allegro x Atlas; a tabela sem os gols sofridos ficou com os gols dos resultados conhecidos) e 2002/03 (o 9-0 do Master Hammer tirado da tabela de um lado só).",
+        "A ESPN não cobre a liga; o ogol tem 1998/99 a 2025/26 (pelo menu da edição 2026/27), baixado só para os escudos (data/cache/ogol-tca-1/): sem 2ª fonte dos jogos.",
+    ],
+    "vir-1": [
+        "Só a fase nacional: 4 jogos por edição na maioria (semifinais, 3º lugar e final). A 1997/98 tem só o campeão e o vice da lista, e na 2001/02 a disputa do 3º lugar está sem clubes e sem placar. Fonte que resolveria: a USVISA (U.S. Virgin Islands Soccer Association) ou o Virgin Islands Daily News / St. Croix Avis da época.",
+        "Dúvidas da própria página, explicadas no relatório: em 2004/05 o Rovers 4-1 Positive Vibes vem com \"[1-4?]\" (fica o 4-1, e os autores seguem a ordem da página); em 2006/07 o 3º lugar é \"bt\", sem placar; na 2019/20, abandonada, entram 26 jogos disputados e 15 \"n/p\".",
+        "Identidades: United We Stand = UWS Upsetters (como a lista conta); Helenites = Hellenites; Unique = Unique and Tropical; Laraza = LRVI. Ficam separados por falta de fonte: Positive Vibes, Haitian Victory e Positive Vibes Victory (2016/17), e também Haitian Stars.",
+        "Fora: as ligas de Saint Croix (1968/69 a 2025) e de Saint Thomas/Saint John (1971 a 2025), que podem virar competições regionais próprias (as páginas já estão em data/coleta/vir-1/rsssf/), e as copas. A ESPN não cobre a liga e o ogol não tem a liga (sem escudos pelo ogol).",
+    ],
+    "bah-1": [
+        "Quatro edições da era da final nacional têm só o campeão, sem página da RSSSF: 1993/94, 1994/95, 1996/97 e 1997/98; nas de 1992/93 e 1998/99 a página não traz a final, e a de 1995/96 vem sem data. Também falta parte dos jogos de 2009/10 (47 de 72), 2015/16 (6 jogos) e 2016/17 (a 2ª fase quase toda), além dos playoffs de 2014/15. Fonte que resolveria: a BFA (Bahamas Football Association), os jornais The Tribune e The Nassau Guardian, e o ogol para 1991/92 a 2002/03.",
+        "A tabela final de 2013/14 não fecha com os jogos: depois de 23/03/2014 faltam uns 4 jogos, há 2 sem resultado ('unk') e o abandonado COB x Lyford Cay FC não tem destino. A classificação é a tabela final da página, ordenada por pontos por jogo.",
+        "Identidades das notas da RSSSF: Bears FC = IM Bears = Beck's Bears = Tropigas; United FC = JS Johnson United = Britam United ('apparently'); University of the Bahamas FC = College of the Bahamas = UB Mingoes; Lyford Cay FC = Westside SC-Renegades; Western Warriors SC = Western Warriors Titans. Ficam separados por falta de fonte: Future Titans FC (2020) e Future Stars, IM Cubs e Bears, Caledonia FC e os Caledonia da NPFL.",
+        "Ficam de fora: as 5 temporadas sem final nacional (2001/02, 2003/04, 2005, 2005/06 e 2007), que têm a tabela e os jogos da NPFL (escopo B); a Grand Bahama FL; a NPFL antiga; a liga de Abaco; e 2026/27, em andamento. A ESPN não cobre a liga. O ogol tem 1991/92 a 2023 (/competicao/liga-bahamas/589), baixado só para os escudos (data/cache/ogol-bah-1/); o Caledonia Celtic do ogol (2008) ficou sem clube: nada o liga ao Caledonia FC de 2008/09.",
+    ],
+    "vgb-1": [
+        "2009/10, 2011/12 (só da 8ª rodada em diante, tabela final sem gols) e 2013/14 (tabelas 'based on known results') têm parte dos jogos. Os dois torneios de 9 por lado (2014/15 e 2015/16) têm só parte dos grupos e o mata-mata. A fonte que resolveria é a BVIFA (bvifa.com) ou os jornais BVI Beacon / Island Sun da época.",
+        "Autores dos gols só onde a página dá (618 gols com autor de 4.555): faltam quase todos de 2024/25 e 2025/26. Também faltam hora, estádio e cartões.",
+        "Identidades a confirmar: Wolues FC (Tortola, pelas páginas de 2009/10 e 2010/11, ou Virgin Gorda, pela lista? É o antigo VP Wolves de Tortola?); Panthers FC = HBA Panthers = Police Panthers (a lista junta, as páginas não dizem).",
+        "Ficam fora do escopo A: a liga de Tortola (1968-2005, 27 títulos conhecidos e 2 abandonados) e a de Virgin Gorda (1996-2008). O ogol tem 2009/10 a 2025/26 (pelo menu da /edicao/bvifa-national-league-2026-27/228095), baixado só para os escudos (data/cache/ogol-vgb-1/), não para os jogos; o Rhe Vibe CT105 do ogol (2022/23) ficou sem clube (seria o Positive FC só por eliminação).",
+    ],
+    "aia-1": [
+        "1997/98, 2002/03, 2011/12 e 2013/14 só com o campeão; 1998/99, 2000/01 e 2001/02 só com a tabela (1998/99 só a ordem final); 2010/11 só o topo da tabela; 2004, 2005/06, 2006/07 a 2009/10 e 2016/17 com parte dos jogos; 2019 abandonada sem nenhum placar. Fonte que resolveria: a AFA (Anguilla Football Association), o anguillasports.com ou The Anguillian da época.",
+        "Identidade a confirmar: o ALHCS Spartans Int'l (2017/18 em diante) ficou como continuação do ALHCS Spartans (o time da escola Albena Lake-Hodge), separado do Spartans International campeão de 1997/98 e 2004. Se houve fusão, ligar os dois em clubes_aia.py (regras 'spartan').",
+        "Consertos e escolhas explicados no relatório: a linha do Attackers em 2026 (13-4-3 em 18 jogos, corrigida para 13-2-3); os 7 pontos do Caribbean All Stars em 2000/01 (a página duvida, \"[8 points?]\"); a tabela da parada de 2021 como final; 2016/17 sem vice (a tabela é de 4 rodadas).",
+        "Fora: as copas (Knock-Out, President's Cup, Soccerama, Commissioner's Cup), a Digicel Champions League 2020, a AFL Champions League e a Development League 2022, a Super Four 2026, o Preseason Tournament 2021 e o torneio Orlando Johnson. A ESPN não cobre a liga e o ogol não a tem (sem escudos pelo ogol).",
     ],
 }
 
@@ -635,8 +683,8 @@ def main() -> None:
             idx.append(f"- **{slug}:** {p}")
     idx += ["", "## Próximas competições", "",
             "- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da "
-            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Aruba "
-            "(`aru-1`); depois Dominica... Antes de cada uma, o escopo ao Guilherme.",
+            "CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). As 35 do ranking estão "
+            "feitas (as 8 últimas em paralelo, 22/12); depois os 6 territórios fora do ranking, se houver fonte... Antes de cada uma, o escopo ao Guilherme.",
             "- Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.",
             "- A MLS 2026 entra na `usa-1` depois da final (18/12/2026).", ""]
     (SAIDA / "README.md").write_text("\n".join(idx), encoding="utf-8")

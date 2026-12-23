@@ -70,6 +70,11 @@ APELIDOS = {
     "brb-1": {"Empire Club": "Empire", "Kick Start FC": "Kickstart Rush", "Pinelands United": "Pinelands",
               "Porey Springs United": "Porey Springs", "S. Johns Sonnets": "St John Sonnets", "St. Andrews Lions": "St. Andrew Lions"},
     "blz-1": {"Belize Def. Force": "Belize Defence Force", "Paradise/Freed. Fighters": "Freedom Fighters"},
+    # 22/12/2026 (multiagente): GB = RC Grand Bazaar Dublanc; Sam Martin é um dos nomes do Pointe Michel FC
+    "dma-1": {"DS Football Club": "DS FC", "GB Dublanc": "Dublanc FC", "Mahaut Soca": "Mahaut Soca Strikers",
+              "Portsmouth Bombers FC": "Bombers", "Sagicor South East Utd": "South East FC", "Sam Martin": "Pointe Michel"},
+    "tca-1": {"Gran Turk United": "Grand Turk United FC"},
+    "bah-1": {"University of Bahamas": "University of the Bahamas FC"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

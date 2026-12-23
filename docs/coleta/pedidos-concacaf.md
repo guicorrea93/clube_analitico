@@ -1517,3 +1517,336 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    2000/01, o FC Belize excluído em 2015 Apertura); os 16 que ficam são esperados (edições só com o campeão ou com parte dos
    jogos, jogos anulados de quem desistiu, 2011 Clausura abandonado antes da final, as duas datas repetidas da página).
 8. **Próxima competição:** Aruba (`aru-1`), com o escopo antes.
+
+## Recado de fim de coleta — aru-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Arubano (`aru-1`), 89 edições: os 87 títulos da A.V.B. na lista de campeões da RSSSF (`arubachamp.html`, com o vice), de 1930/31 a 2025/26, e 1933/34 e 2019/20, abandonados sem campeão. 1944 entra com o campeão desconhecido (Aruba Juniors ou Hollandia), sem classificação. São 2.481 jogos, 49 clubes e 803 gols com autor. Fonte: RSSSF, com as páginas da temporada (`arubaAA.html`, `arubaAAAA.html`) e as seções de Aruba das páginas das Antilhas Holandesas (`nedantAA.html`, de 1959 a 1984). A ESPN não cobre a liga. O campeão bate com a lista em todas as edições, e as 26 edições com todos os jogos fecham com as tabelas da página.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `aru-1: 89 edições, 2481 jogos, 49 clubes novos -> OK` (0 clubes fora da classificação; 13 linhas de tabela não
+   lidas, de outras competições das páginas, como a Copa Richmond 2003, a C-Klasse de 1955 e a Kopa Antiano, ou de
+   tabelas de outro momento, como a da metade de 1954 e a de 1934/35 com os anulados).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/aru-1/pacote/`;
+   - **país novo: Aruba (`ARU`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - sem escudos pelo ogol: ele só tem a Division di Honor 2026/27, em andamento (e a página dessa edição traz o menu
+     de temporadas da liga alemã: a `aru-1` ficou fora do `baixar_ogol.py`);
+   - a edição 1944 não tem classificação (campeão desconhecido): o painel deve mostrar "campeão desconhecido", não um buraco.
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme):
+   - entram as três eras da lista: o Escudo Rodger (1930/31 a 1959), a era das Antilhas (1960 a 1985) e o campeonato depois do status aparte (1986 a 2025/26);
+   - das páginas das Antilhas, só a seção "Aruba <temporada>": a Kopa Antiano, Curaçao e Bonaire ficam de fora;
+   - também ficam fora a LIPROF de 1990 (a liga dissidente, em itálico na lista), o Torneo AVB 2021 (não oficial), o futebol da refinaria de Lago, as copas, as divisões de baixo, a repescagem com a 2ª divisão (Promotion/Relegation, Silver League) e a 2026/27 (em andamento);
+   - identidades: Racing Club Aruba = R.C.A. = RCA Solito; Deportivo Nacional = Nacional; Juventud Tanki Leendert = JTL = Tanki Leendert; Independiente Caravel = Caravel;
+   - ficam separados: o Independiente Porto Caravel (fusão de 2018/19), o Arsenal que entrou no R.C.A. em 1954 e o SV Arsenal de 1990-91, e o Jong San Nicolas e o FC San Nicolas, cada um à parte do San Nicolas Juniors;
+   - homônimos com o país: Estrella, Deportivo Nacional, Hollandia, Trappers, Republiek, Jong Holland, Volharding, Velocitas, Atomic, Lasalle, Universal, Estudiantes, Sporting, Standard e os dois Arsenal (Aruba).
+6. **O que não deu para coletar:**
+   - 22 anos sem página da RSSSF, só com o campeão (e o vice); 1930/31 e 1989 têm página, mas sem resultados;
+   - 21 anos só com a tabela final (1942 a 1976);
+   - 18 anos com parte dos jogos (1933/34, 1975 a 1984, 1990, 1991, 1993, 1994, 1998 a 2002, 2004/05 e 2011/12);
+   - hora, estádio e cartões.
+   Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher; El Despertador e Arubaanse Courant, na Biblioteca Nacional de Aruba) ou a A.V.B.
+7. **Onde a revisão deve olhar primeiro:**
+   - as classificações montadas com a tabela da fase final e a da fase regular, nas edições com parte dos jogos: 1973, 1976, 1977, 1981, 1993, 1994, 2002 e 2011/12 (`COMPLETA_COM` no `importar.py`);
+   - as identidades sem fonte (Lasalle = La Salle; os dois Arsenal; os San Nicolas);
+   - as finais decididas fora de campo: 1983 (o 1º jogo, abandonado e dado ao Dakota) e 1985 (a final jogada de novo e abandonada; o título dado ao Estrella);
+   - 2003/04: o desempate do 2º lugar, depois da fase final.
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 80 achados; 16 viraram consertos (datas que os jogos herdavam da linha de cima: o 3º jogo n/p da melhor de três de 1934/35, as datas de 22/06 e 29/06 de 1954 escondidas ao lado de uma nota em quatro linhas, '[June ?]' em 1999 e '[Jun/Jul]', '[Jul]', '[?]' e '[Aug]' em 2001; mais duas que a varredura não pegou, '[Aiug 13]' em 1991 e '[tba]' em 2010/11); os 64 que ficam são esperados (51 edições só com o campeão, só com a tabela ou com parte dos jogos; 9 clubes que desistiram ou foram expulsos, com os jogos anulados, ou edições só com a tabela do topo ou da fase final, como 1991, 1999 e 2000; 1954 sem final, com o campeão da tabela e o desempate do vice; e as finais de 1985, jogada de novo, e de 2012/13, melhor de cinco). Também: em 2001 o "Nacional 5-3 Brazil Jrs." aparece duas vezes na página (linhas 42 e 70); a tabela "based on known results" conta os dois, por isso ficaram, mas pode ser a mesma linha repetida.
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — dma-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Dominiquense (`dma-1`), 62 edições: os 59 títulos da lista de campeões da RSSSF (`domichamp.html`, 1958 a 2026; 1985 dividido entre Kensborough United e Harlem Bombers), e 1975, 2017/18 e 2021, abandonados sem campeão. 1.343 jogos, 50 clubes, 1 gol com autor. Fonte: RSSSF (a ESPN não cobre a liga). O campeão bate com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `dma-1: 62 edições, 1343 jogos, 50 clubes novos -> OK` (0 clubes fora da classificação; 3 linhas de tabela não lidas, de outras competições da página: o grupo da Nation Cup 2018 e a Division II de 1964).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/dma-1/pacote/`;
+   - **país novo: Dominica (`DMA`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - **título dividido em 1985** (D-07): coluna `co_campeao` do `edicoes.csv` (Harlem United), com o Kensborough United no campeão; os dois com situação "campeao" na classificação, sem vice;
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `dma-1` (calendários em `data/cache/ogol-dma-1/`, 46
+     temporadas, de 1964/65 a 2025; 16 clubes com nome no ogol).
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme):
+   - "Division I" até 1987 e "Premier League" depois são o mesmo campeonato;
+   - a temporada leva o nome da página ("2001/02" é o "2002" da lista, "2009/10" é o "2010"; 2009 e 2009/10 são temporadas diferentes; "2020" é a página "2019/20");
+   - ficam fora os anos "unknown", 2022 ("not held"), 1980 e 2010/11 (fora da lista), as copas e as divisões de baixo;
+   - pontos: 2 por vitória até 1979 e 3 de 1987 em diante.
+
+   Identidades pelas notas da RSSSF:
+   - Harlem United = Harlem Rovers = Harlem Bombers;
+   - Cedar United = Thunderbirds = Domfruit Rovers;
+   - Combermere SC = LIAT = Emeralds;
+   - Kensborough United = Antilles/RIC Kensbro (o ACS Kens é outro clube);
+   - Bath Estate FC = Centre Bath Estate;
+   - Dublanc FC = Dublanc Strikers;
+   - South East FC = Sagicor South East;
+   - Portsmouth Bombers = Northern Concrete & Steel/LA Enterprises Bombers (não é o Harlem Bombers);
+   - Aicons FC = Quick Zone Icons;
+   - Kubuli All Stars = St. Joseph = Bottlers Saint Joseph.
+
+   Homônimos com o país: Arsenal, Empire, Shamrock, Blackburns e Portsmouth (Dominica).
+6. **O que não deu para coletar:**
+   - os jogos dos 11 títulos sem página (1961, 1981, 1983, 1985, 1989, 1991 a 1996);
+   - os jogos das páginas só com o campeão (1958, 1959, 1976, 1998, 2003/04, 2007/08) ou só com a tabela (1987, 1997, 2001, 2001/02);
+   - a maior parte dos jogos de 1963-1979 (só os "Known results"), de 1999 a 2011/12 e de 2013/14;
+   - os placares dos "bt"/"lt" e dos "drw";
+   - autores dos gols (só 1), hora, estádio e cartões.
+
+   Fonte que resolveria: a DFA ou os jornais da época (The Chronicle, Dominica Star, The Sun).
+7. **Onde a revisão deve olhar primeiro:**
+   - **Identidades que a RSSSF não liga:** Bottlers Saint Joseph (1987-88) = Kubuli All Stars, ligado só pelo padrão de nome; Guinness Stars x Blue Stars; Superwoods United (vice de 1999) x Dublanc; JD Rocks x Black Rocks.
+   - **1974:** Harlem Rovers x Spartans "awd", sem dizer a quem.
+   - **1977:** a página dá o Harlem Rovers como "presumably annulled", mas a tabela ainda o conta.
+   - **1979:** um jogo repetido (o mesmo jogo com o mando trocado), descartado.
+   - **2001/02:** a classificação junta o playoff final e os dois grupos.
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 36 achados; 1 virou conserto (1999: a última rodada, sem data, herdava a data de 19/9 e deixava o Harlem com 2 jogos no mesmo dia; agora fica '[date unknown]'); os 35 que ficam são esperados (edições só com o campeão ou só com a tabela, jogos soltos ou parciais com a classificação da lista de campeões ou do topo da tabela, e 1975 abandonado sem classificação). Também: 2006/07 traz o 7º e o 8º do "Top of Final Table" sem números (o ACS Zebbians rebaixado fica só no relatório); em 1968 só dois clubes jogaram a Div. I, mas a página não chama o Combermere SC de vice.
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — cay-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Caimanês (`cay-1`), 55 edições: a liga nacional da CIFA de 1970/71 a 2025/26, os 55 títulos da lista de campeões da RSSSF (`caymanchamp.html`, sem vice; 1982/83 não teve liga). Os playoffs de campeonato entram como fases. 3.074 jogos, 75 clubes, 409 gols com autor (quase todos de 2007/08 a 2009/10), nenhum cartão. Fonte: RSSSF; a ESPN não cobre a liga e o ogol só entra nos escudos. O campeão bate com a lista em todas as edições. 19 das 20 edições com os jogos completos fecham com as tabelas da página; as outras 35 têm só parte dos jogos.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `cay-1: 55 edições, 3074 jogos, 75 clubes novos -> OK` (0 clubes fora da classificação; 12 linhas de tabela não
+   lidas, das tabelas da 2ª divisão e de outros torneios das páginas).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/cay-1/pacote/`;
+   - **país novo: Ilhas Cayman (`CAY`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `cay-1` (calendários em `data/cache/ogol-cay-1/`, 34
+     temporadas, de 1970/71 a 2025/26; 16 clubes com nome no ogol);
+   - 35 edições têm "jogos incompletos" (fonte de jornal). A classificação delas é a tabela mais completa da página. Às vezes os números são de outro momento da temporada: a coluna `fonte` diz qual tabela. Às vezes ela tem só o topo: 1984/85 fica com 3 clubes, os do "Top Final Table".
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme):
+   - 1987, 1988 e 2022 são de um ano só, como na lista; em 1978/79, "Division One/Two" são as duas metades da própria liga depois do 1º turno (fases da edição);
+   - pontos: 2 por vitória até 1993/94, com 1987 de 3; 3 de 1994/95 em diante; de 1997/98 a 1999/00 o empate ia aos pênaltis, com ponto a mais para quem ganhava;
+   - fora: a 2ª divisão (também a "Division One" de 2008/09 em diante), os playoffs de acesso, as copas, as ligas de Cayman Brac e das comunidades e a CIFA Master League 2006;
+   - em 1970/71, 1971/72, 2001/02 e 2006/07 quem desistiu ou foi expulso tem os jogos anulados (ficam sem valer) e fica fora da classificação;
+   - 1970/71: os dois empates Scotia x Police ("drw") entram como 2-2, pela tabela de confrontos e pela nota da página;
+   - 2018/19: a derrota dada aos dois clubes em Tigers x North Side fica sem vencedor; a classificação é a tabela da página;
+   - identidades pelas notas da RSSSF: Scholars International = Western Scholars; By-Rite Stars = Benfica; Hadsphaltic Eagles = Royal Eagles = Eagles United; Strikers FC = PC/SR/RC Strikers (o George Town SC fica à parte); Innkeepers = Holiday Inn Strikers = DJ Lions; Western Union FC = Money Express = WD United; Cayman National Bank = CNB (com a fusão de 1997);
+   - homônimos com o país: Juventus, Saprissa, Celtic, Ajax, Boca Juniors, Police, Strikers FC, Barclays, Cable & Wireless, Leeds United e Honduras (Ilhas Cayman).
+6. **O que não deu para coletar:**
+   - os jogos que faltam nas 35 edições com parte deles (fonte de jornal até 2007/08);
+   - 2000/01, 2011/12 e 2024/25 só com a tabela final, e 2002/03 sem tabela final;
+   - os autores com "?" (o jogo fica com o texto); os artilheiros das páginas; hora, estádio e cartões.
+
+   Fonte que resolveria: o arquivo do Cayman Compass (que a RSSSF usa) e a CIFA.
+7. **Onde a revisão deve olhar primeiro:**
+   - as identidades presumidas: Bodden Town Nissan = Nissan United; PC East End = East End United;
+   - as separadas por falta de fonte: Commodity Strikers x Strikers FC; Cable & Wireless (1971/72) x Cable & Wireless Exiles (1978/79); Barclays, Barclays Eagles e West Bay Eagles;
+   - o CNB depois da fusão de 1997 com o West Bay United;
+   - a classificação das edições com parte dos jogos, que junta o "Top Final Table" com os números de uma tabela de outro momento;
+   - 1984/85, só com 3 clubes; 1988/89, o CNB sem campanha ("no record given") fica fora;
+   - os 2-2 de 1970/71.
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 62 achados; 40 sumiram com os consertos (datas herdadas da linha de cima em 1971/72, 1973/74, 1985/86, 2001/02, 2002/03 e 2003/04, que viraram "[date unknown]" ou perderam a nota grudada; dois jogos do WD United, expulso, que ainda contavam em 2006/07, agora anulados; um jogo da 2ª divisão listado na 1ª em 1993/94, que saiu); os 22 que ficam são esperados (clubes que desistiram ou foram expulsos, com jogos anulados ou n/p; clubes sem campanha na página, como NETFA, CNB e Boca Juniors; 1984/85 só com o topo da tabela; tabelas sem os jogos em 2000/01, 2002/03, 2011/12 e 2024/25; 1987 sem final; 3º lugar e final no mesmo dia em 1988; dois jogos do Scholars no mesmo dia na página de 2006/07). Também: o "Ramoons Rangers" de 1983/84 (dois jogos, fora da tabela de 13/02; seria o Ropers Rovers?) e o Boca Juniors de 1992/93, que desistiu sem a página dizer se os jogos foram anulados (ficaram valendo).
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — tca-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Turco-Caicense (`tca-1`), 27 edições: os 27 títulos da lista de campeões da RSSSF
+   (`turkscaicoschamp.html`), de 1999 a 2025/26, cada um uma edição (2020/21 não teve campeonato). 2001 é a Micro Soccer
+   League (jogos de menos de 30 minutos, com mata-mata) e 2002 o Men's Summer Tournament (grupos e mata-mata). De 2019/20 em
+   diante, Apertura, Clausura e a final da PPL são fases da temporada. São 885 jogos, 45 clubes e 21 gols com autor. Fonte:
+   RSSSF (a ESPN não cobre a liga). Campeão batendo com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `tca-1: 27 edições, 885 jogos, 45 clubes novos -> OK` (0 clubes fora da classificação; 1 linha de tabela não
+   lida: o Blue Hills FC de 2022/23, que desistiu).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/tca-1/pacote/`;
+   - **país novo: Turks e Caicos (`TCA`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `tca-1` (calendários em `data/cache/ogol-tca-1/`, 28
+     temporadas, de 1998/99 a 2025/26; 16 clubes com nome no ogol);
+   - 2014 e 2014/15, 2019 e 2019/20 são duas edições que começam no mesmo ano civil (o painel conta a participação uma vez
+     por ano, EC-019);
+   - 2007/08 tem só a tabela final; 2000 e 2005/06 têm parte dos jogos.
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme): os 27 títulos da lista, com a Micro Soccer League de
+   2001 e o torneio de verão de 2002. Ficam de fora as copas (President's/Turks Head/PPL Cup, CMBS, Fidelity, FA Cup), o
+   KPMG Provo 7 Championship de 2001 e o 2026/27 (em andamento). Em 2019/20 o SWA Sharks foi declarado campeão como vencedor
+   do Apertura: o Clausura foi abandonado pela covid-19 e o playoff cancelado. Identidades como a contagem de títulos da lista:
+   Academy Eagles = AFC Academy = Academy = Academy Jaguars; o Academy Eagles júnior de 2018 a 2019/20 fica à parte
+   ("Academy Eagles (2018)"); PWC Athletic = KPMG United; Teachers FC = Pedagogue FC; Provopool FC = ProvoPool Celtic;
+   Trailblazers FC = Mango Reef Trailblazers. Separados por falta de fonte: Tropic All Stars, Caribbean All Stars e Provo
+   Haitian Stars; Masters e RMC Master Hammer. Homônimo com o país: Police FC (Turks e Caicos).
+6. **O que não deu para coletar:** 3 jogos de 2000 (só um placar provável) e as últimas rodadas de 2005/06; os jogos de
+   2007/08 (só a tabela); o placar de 5 jogos de 2001 (a página diz só quem venceu); hora, estádio e cartões; quase todos os
+   autores dos gols. Fonte que resolveria: a TCIFA ou os jornais da época (Turks and Caicos Weekly News, Turks and Caicos
+   Sun).
+7. **Onde a revisão deve olhar primeiro:**
+   - as identidades da Academy (Jaguars x Eagles júnior em 2018, 2019 e 2019/20; qual dos dois seguiu de 2021/22 em diante);
+   - os três "All Stars" separados;
+   - 2001 (a tabela sem os gols sofridos ficou com os gols dos resultados conhecidos);
+   - 2002/03 (o 9-0 tirado da tabela de um lado só; o Master Hammer fica com o ajuste de -3);
+   - 2014/15 e o Apertura 2022/23 (os jogos anulados de quem desistiu ficam fora das edições).
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 22 achados; nenhum virou conserto; os 22 que ficam são esperados (13 de clube com 2 jogos no mesmo dia, como a página dá: a Micro Soccer League de 2001, com jogos curtos e semifinal, 3º lugar e final em 31/03, os dois HAB x SWA Sharks de 07/04/2012, o Grand Turk United, de outra ilha, com dois jogos por visita em 2016, e um jogo não disputado em 2014/15; 6 de fase fora de ordem, pódio x final e classificação x final em 2002 e 2017, das disputas de colocação no dia da final; 2007/08 só com a tabela final; clubes que desistiram com os jogos anulados: Flamingo e Trailblazers em 2014/15, Blue Hills em 2022/23).
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — vir-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Virginense Americano (`vir-1`), 19 edições: o título nacional das Ilhas Virgens
+   Americanas, como a seção "Overall championship" da lista de campeões da RSSSF (`usamaagdchamp.html`), com os 18 títulos
+   de 1997/98 a 2025 (com o vice) e a 2019/20, abandonada pela covid-19, sem campeão. São 150 jogos (135 disputados e 15
+   "n/p" da 2019/20), 18 clubes, 74 gols com autor e 1 artilheiro da página (Amon Bascome, UWS, 30 gols em 2018/19).
+   Fonte: RSSSF (a ESPN e o ogol não têm a liga). O campeão bate com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `vir-1: 19 edições, 150 jogos, 18 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/vir-1/pacote/`;
+   - **país novo: Ilhas Virgens Americanas (`VIR`)**, em `paises.csv`; **baixar a bandeira** (não há em
+     `painel/bandeiras/`; no banco só existe `VIN`, de São Vicente);
+   - sem escudos pelo ogol (a página do país no ogol não tem nenhuma edição);
+   - liga de dado mínimo: quase todas as edições têm só 4 jogos (semifinais, 3º lugar e final; em 2013/14 a final em ida e
+     volta, com 2 clubes). Só 2018/19 e 2019/20 têm fase de liga. Talvez não valha mostrar no site antes de ter as ligas das
+     ilhas (decisão do Guilherme).
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme): entra só a fase nacional, o quadrangular final entre
+   os 2 primeiros de Saint Croix e os 2 de Saint Thomas/Saint John ("Association Club Championship", "Federation Cup",
+   "USVI Championship"; "Premier League Championship" em 2024 e 2025, com o mesmo formato), e a Premier League com as duas
+   ilhas em 2018/19 e 2019/20. A 1997/98 entra só com o campeão e o vice da lista. Ficam de fora as ligas de Saint Croix e
+   de Saint Thomas, os anos sem disputa, os torneios não oficiais da lista (UWS Upsetters em 2000/01 e Waitikubuli em
+   2002/03) e as copas. Identidades: United We Stand = UWS = UWS Upsetters (como a lista conta); Helenites = Hellenites;
+   Unique = Unique and Tropical = Unique Tropical; Laraza = La Raza = LRVI FC; Waitikubuli United = TSG Kairi United;
+   Skills = Consumer Skills. Homônimos com o país: Rovers e Haitian Stars (Ilhas Virgens Americanas; o Haitian Stars também existe nas Ilhas
+   Virgens Britânicas).
+6. **O que não deu para coletar:** o 3º lugar de 2001/02 (sem clubes e sem placar), o placar do 3º lugar de 2006/07 ("bt"),
+   as datas de 1999/00, os jogos da fase nacional de 1997/98 e o local da maioria dos jogos (o leitor não tira o estádio
+   do título da rodada); hora e cartões. Fonte que resolveria: a USVISA ou o Virgin Islands Daily News / St. Croix Avis
+   da época.
+7. **Onde a revisão deve olhar primeiro:** o "Positive Vibes Victory" de 2016/17, que fica separado do Positive Vibes e do
+   Haitian Victory (pode ser a fusão dos dois); Haitian Stars x Haitian Victory; o Rovers 4-1 Positive Vibes de 2004/05,
+   que a página marca com "[1-4?]" (o autor do 1º gol, Collister Fahie, jogava no Positive Vibes). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 25 achados; 0 viraram consertos; os 25 que ficam são esperados (24 de "pódio x final" e "classificação x final" em 12 edições, porque a disputa do 3º lugar e a final têm a mesma data na página da RSSSF e a varredura toma o 3º lugar como última fase; 1 de "na classificação sem jogar" na 1997/98, que tem só o campeão e o vice da lista, sem jogos da fase nacional). Datas repetidas: 0 edições.
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — bah-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Bahamense (`bah-1`), 27 edições: os 26 títulos nacionais da lista de campeões da RSSSF (`bahamachamp.html`, de 1991/92 a 2025/26) e 2020, abandonado sem campeão (covid-19). São 916 jogos, 29 clubes e 122 gols com autor. Fonte: RSSSF (a ESPN não cobre a liga). O campeão bate com a lista em todas as edições.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `bah-1: 27 edições, 916 jogos, 29 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/bah-1/pacote/`;
+   - **país novo: Bahamas (`BAH`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `bah-1` (calendários em `data/cache/ogol-bah-1/`, 26
+     temporadas, de 1991/92 a 2023; 14 clubes com nome no ogol; o "Caledonia Celtic" de 2008 ficou sem clube: nada o liga
+     ao Caledonia FC de 2008/09);
+   - de 1991/92 a 2002/03 as edições são só a final nacional (1 jogo) ou só o campeão: o painel não deve tratá-las como liga de pontos corridos.
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme):
+   - De 1991/92 a 2002/03 o título saía de uma final entre o campeão da liga de New Providence (Nassau) e o da liga de Grand Bahama. A edição é só essa final, como a Coupe Vincent do Haiti; as duas ligas regionais ficam de fora.
+   - De 2008/09 em diante é a BFA Senior League. As temporadas têm o rótulo da lista: "2011" é a temporada 2010/11 e "2013" é o ano civil.
+   - Ficam de fora as 5 temporadas sem final nacional, 2008, 2021, a Grand Bahama FL, a NPFL antiga, a liga de Abaco e 2026/27.
+   - A final de 1999/00 ficou em 22/10/2000: a página dá só "[Oct 22]", e em outubro de 1999 a liga de 1999/2000 nem tinha começado.
+   - 2024/25 (fase final em duas divisões) e 2016/17 (2ª fase em Championship e Shield): a classificação é a ordem das duas tabelas, uma depois da outra.
+   - 2014/15 e 2016/17, com o campeão só noticiado, ficam sem vice.
+   - Em 2013 só o VBS fica rebaixado: a página diz que todos os outros jogaram a 2013/14.
+   - Identidades: Bears FC = IM Bears = Beck's Bears = Tropigas; United FC = JS Johnson United = Britam United ("apparently"); Freeport RFC = Pub on the Mall Red Dogs; University of the Bahamas FC = College of the Bahamas = UB Mingoes; Lyford Cay FC = Westside SC-Renegades; Western Warriors SC = Western Warriors Titans; Inter Nassau FC U-17 = Seventeen FC.
+   - As reservas são clubes à parte: Lyford Cay Warriors, Western Warriors Gladiators e Baha Juniors Yellow.
+   - Homônimos com o país: Boca FC (Bahamas), Future Stars (Bahamas) e University of the West Indies (Bahamas), por
+     causa do de Barbados.
+6. **O que não deu para coletar:**
+   - a final de 1992/93 a 1994/95 e de 1996/97 a 1998/99 (só o campeão);
+   - os jogos que faltam em 2009/10 (dos 72, 13 só com o vencedor, 23 sem resultado e 1 empate sem placar);
+   - quase todos os jogos de 2015/16 e da 2ª fase de 2016/17;
+   - os playoffs de 2014/15;
+   - uns 4 jogos de 2013/14;
+   - hora, estádio e cartões.
+
+   Fonte que resolveria: a BFA, os jornais The Tribune e The Nassau Guardian, e o ogol para a era da final nacional.
+7. **Onde a revisão deve olhar primeiro:**
+   - as identidades que a RSSSF dá como "apparently" (United FC = JS Johnson United = Britam United) ou que não liga (Future Titans FC x Future Stars; IM Cubs x Bears; Caledonia FC);
+   - a tabela final de 2013/14, que não fecha;
+   - as tabelas noticiadas e inconsistentes de 2016/17;
+   - a ordem de 2024/25 (as divisões da fase final).
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 7 achados; 0 viraram consertos; os 7 que ficam são esperados (6 'na classificação sem jogar' nas edições que só têm o campeão: United FC em 1992/93 a 1994/95 e Cavalier FC em 1996/97 a 1998/99, sem a final na RSSSF; e o Kickers FC em 2017/18, que desistiu e teve os 4 jogos anulados, 'withdrew; results annulled', por isso fica fora da classificação). Nenhuma edição tem datas repetidas.
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — vgb-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato das Ilhas Virgens Britânicas (`vgb-1`), 16 edições: a liga nacional de 2009/10 a
+   2025/26, os 16 títulos da seção "BVI Championship" da lista de campeões da RSSSF (`brmaagdchamp.html`), com os dois
+   torneios de 9 por lado (2014/15 e 2015/16). São 1.034 jogos, 18 clubes e 618 gols com autor. Fonte: RSSSF (a ESPN não cobre a
+   liga). O campeão bate com a lista em todas as edições, e as 11 edições com todos os jogos fecham com as tabelas da página.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `vgb-1: 16 edições, 1034 jogos, 18 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/vgb-1/pacote/`;
+   - **país novo: Ilhas Virgens Britânicas (`VGB`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `vgb-1` (calendários em `data/cache/ogol-vgb-1/`, 12
+     temporadas, de 2009/10 a 2025/26; 13 clubes com nome no ogol; o "Rhe Vibe CT105" de 2022/23 ficou sem clube: seria
+     o Positive FC só por eliminação);
+   - nome da competição: "Campeonato das Ilhas Virgens Britânicas". O gentílico "virginense" serviria também para as Ilhas
+     Virgens Americanas (`vir-1`).
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme):
+   - entram os torneios de 9 por lado de 2014/15 e 2015/16, que a lista põe na liga nacional com a nota "(9-a-side)". A
+     contagem de títulos da RSSSF (14) os deixa de fora; aqui o nome oficial leva "(9 por lado)";
+   - "2018" e "2021" são os rótulos da lista (a Wikipédia: 2017-18 e 2020-21); 2018/19 não foi disputado;
+   - ficam de fora a liga de Tortola (1968-2005), a de Virgin Gorda (1996-2008), as copas, a First Division de 2014 e a
+     2026/27 (em andamento);
+   - identidades pelas páginas: Sugar Boys = Sugar Boyz; St Lucian Stars = Lucian Stars; VG Ballstars = Ball Stars =
+     Ballstarz; Virgin Gorda United = VG United; Panthers FC = HBA Panthers = Police Panthers; One Love United = One Love;
+   - Wolues FC fica com "u", como em todas as páginas;
+   - homônimos com o país: Lion Heart (Ilhas Virgens Britânicas), por causa do Lion Heart de Samoa Americana, e
+     Haitian Stars (Ilhas Virgens Britânicas), por causa do das Ilhas Virgens Americanas;
+   - 2021 (Super Six): as vitórias e derrotas nos pênaltis entram como empates;
+   - 2019/20: as datas de julho a dezembro de 2020 levam o ano à mão (a liga parou pela covid-19).
+6. **O que não deu para coletar:**
+   - parte dos jogos de 2009/10, de 2011/12 (a página começa na 8ª rodada) e de 2013/14;
+   - os grupos dos torneios de 9 por lado;
+   - os autores da maioria dos gols (quase nenhum em 2024/25 e 2025/26);
+   - hora, estádio e cartões.
+
+   Fonte que resolveria: a BVIFA ou os jornais BVI Beacon / Island Sun.
+7. **Onde a revisão deve olhar primeiro:**
+   - Wolues FC: a ilha fica em branco, porque a página de 2009/10 diz "[from Tortola]" e a lista diz "Virgin Gorda". Também
+     falta saber se é o antigo VP Wolves;
+   - a classificação das edições com parte dos jogos: 2009/10, 2014/15 e 2015/16 vão pela fase alcançada;
+   - os clubes que saíram e ficam em último com os resultados valendo: Sea Argo em 2019/20, One Caribbean em 2022/23 e
+     Positive em 2025/26;
+   - as notas de duas linhas consertadas em `explicacoes.CONSERTA_TEXTO`.
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 5 achados; 0 viraram consertos; os 5 que ficam são esperados (em 2012/13 e 2015/16, 4 achados: a disputa do 3º lugar foi no mesmo dia da final, segundo a página, e a varredura toma o 3º lugar como a última fase, mas a final do banco bate com o campeão e o vice; em 2025/26, 1 achado: o Wolues tem dois jogos em 15/03/2026 na página, um deles um W.O. contra o Positive, que desistiu).
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — aia-1 — 22/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Anguilano (`aia-1`), 27 edições: os 26 títulos da lista de campeões da RSSSF
+   (`anguillachamp.html`, 1997/98 a 2026, sem o vice) e 2019, abandonada sem campeão ("apparently abandoned"). 653 jogos,
+   22 clubes, 12 gols com autor, 1 artilheiro (Glenville Allen, Kicks United, 14 em 2010/11). Fonte: RSSSF (a ESPN e o ogol
+   não têm a liga). Campeão batendo com a lista em todas as edições; as 11 edições com todos os jogos (2012/13, 2014/15,
+   2015/16 e 2018 a 2026) fecham com as tabelas da página.
+2. **Commit:** o deste recado (`Coleta CONCACAF: as 8 últimas do ranking (aru-1, dma-1, cay-1, tca-1, vir-1, bah-1, vgb-1, aia-1)`).
+3. **Teste de carga:** `aia-1: 27 edições, 653 jogos, 22 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/aia-1/pacote/`;
+   - **país novo: Anguila (`AIA`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - sem escudos pelo ogol (o ogol tem só a página do país, sem a liga);
+   - 2000/01 tem 5 pontos por vitória e 3 pelo empate (`pontos_vitoria` = 5 em `edicoes.csv`; a classificação é a tabela
+     da página);
+   - fase nova "Disputa do 5º lugar" (playoff de 2022);
+   - liga de dado mínimo até 2011/12 (quase só o campeão e o topo da tabela).
+5. **Decisões** (22/12, opção A do escopo, escolhida pelo Guilherme): os 26 títulos e 2019; 1999/00 não disputada (furacão
+   Lenny); "2018" e "2019" como a lista (as páginas dizem 2017/18 e 2018/19); 2021, abandonada pela covid-19, com o Roaring
+   Lions campeão declarado (classificação = tabela da parada); em 2004 a final única, em 2005/06 a final mata-mata e em 2020 e
+   2022 o playoff decidiram o título; fora as copas, a Digicel/AFL Champions League, a Development League, a Super Four 2026
+   (pós-temporada: o campeão é o Attackers, 1º da tabela), o Preseason Tournament 2021 e o torneio Orlando Johnson.
+   Identidades: Spartans International e ALHCS Spartans são dois clubes; o ALHCS Spartans Int'l (2017/18 em diante) fica
+   como continuação do ALHCS; Attackers = Sunset Attackers = Sunset Homes Attackers; Enforcers = Police FC; Uprising = Up
+   Rising. Homônimo com o país: Attackers (Anguila).
+6. **O que não deu para coletar:** os jogos de 1997/98 a 2011/12 e de 2013/14 (só o campeão, a tabela, o topo dela ou parte
+   dos jogos); os placares de 2019; o artilheiro de 2007/08 (sem o número de gols); hora, estádio e cartões. Fonte que
+   resolveria: a AFA, o anguillasports.com ou The Anguillian da época.
+7. **Onde a revisão deve olhar primeiro:** o ALHCS Spartans Int'l x Spartans International (fusão ou continuação do
+   ALHCS); 2019 (a WFR dá o Kicks United campeão); a linha do Attackers corrigida em 2026; 2016/17 sem vice (tabela de 4
+   rodadas). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 14 achados; nenhum virou conserto; os 14 que ficam são esperados (10 de "na classificação sem jogar" em edições que a página dá só com o campeão ou a tabela, sem jogos — 1997/98, 1998/99, 2000/01, 2001/02, 2002/03, 2010/11, 2011/12, 2013/14 —, no Jam Boyz de 2006/07, que desistiu antes das rodadas conhecidas, e em 2019, abandonada sem placar; 2 de "jogou e não está na classificação" em 2008/09 e 2009/10, em que a página tem só o topo da tabela final; e "pódio x final" e "classificação x final" em 2020, em que a disputa do 3º lugar e a final foram no mesmo dia, 12/07, e a varredura pega a fase errada como a última).
+8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.

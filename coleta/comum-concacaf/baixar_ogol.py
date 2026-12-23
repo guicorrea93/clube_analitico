@@ -50,6 +50,13 @@ EDICAO_ATUAL = {
     "brb-1": "/edicao/liga-barbados-2026/211640",   # 22/12/2026 (da página da liga, /competicao/liga-barbados)
     "blz-1": "/edicao/belize-league-opening-2026-27/222521",   # 22/12/2026 (da página do país, /pais/belize; o Closing é
     # outra competição no ogol, /competicao/belize-league-closing/4940: os escudos saem do Opening)
+    # 22/12/2026, achadas pela página do país (/pais/<país>) na etapa 1 do multiagente; a vir-1 e a aia-1 não estão no ogol, e
+    # a aru-1 só tem a 2026/27, em andamento (a página dela no ogol traz o menu de temporadas de outra liga, a alemã)
+    "dma-1": "/edicao/liga-dominica-2026/212927",
+    "cay-1": "/edicao/liga-ilhas-caimao-2026-27/225028",
+    "tca-1": "/edicao/liga-ilhas-turcas-e-caicos-2026-27/228475",
+    "bah-1": "/edicao/liga-bahamas-2023/179277",
+    "vgb-1": "/edicao/bvifa-national-league-2026-27/228095",
     "usa-1": "/edicao/major-league-soccer-2026/210285",   # USA1-015 (10/12/2026; só a MLS: a NASL e a ASL não estão no ogol)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)

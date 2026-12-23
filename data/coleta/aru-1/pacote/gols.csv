@@ -1,0 +1,803 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-0018,Estrella (Aruba),Carlos Geerman,21,,normal,RSSSF
+2000-0018,Dakota,Ivan Farro,13,,normal,RSSSF
+2000-0019,Deportivo Nacional (Aruba),Chofilo Diaz,3,,normal,RSSSF
+2000-0019,Deportivo Nacional (Aruba),Aison Para,57,,normal,RSSSF
+2000-0019,Deportivo Nacional (Aruba),Sonny Hooi,74,,normal,RSSSF
+2000-0019,Deportivo Nacional (Aruba),Sonny Hooi,87,,normal,RSSSF
+2000-0019,Deportivo Nacional (Aruba),Sonny Hooi,90,,normal,RSSSF
+2000-0019,Independiente Caravel,Yuri Suarez,80,,normal,RSSSF
+2000-0022,Estrella (Aruba),Lesley Felomina,28,,normal,RSSSF
+2000-0022,Estrella (Aruba),Richard Jacobs,43,,normal,RSSSF
+2000-0022,Estrella (Aruba),Carlos Geerman,70,,normal,RSSSF
+2001-0030,Deportivo Nacional (Aruba),Sep,,,normal,RSSSF
+2006-07-0103,Deportivo Nacional (Aruba),Valdo Leocadio,51,,penalti,RSSSF
+2006-07-0104,Racing Club Aruba,Jean Luc Bergen,5,,normal,RSSSF
+2006-07-0104,Racing Club Aruba,Alberto Roldan Soto,14,,normal,RSSSF
+2006-07-0104,Racing Club Aruba,Maurice Escalona,29,,normal,RSSSF
+2006-07-0104,Racing Club Aruba,Maurice Escalona,41,,normal,RSSSF
+2006-07-0105,Deportivo Nacional (Aruba),Valdo Leocadio,4,,normal,RSSSF
+2007-08-0001,Britannia,Gregory Lake,62,,penalti,RSSSF
+2007-08-0002,Dakota,Alexis Sierra Jr,53,,normal,RSSSF
+2007-08-0002,Estrella (Aruba),Diego Quintero,42,,normal,RSSSF
+2007-08-0003,Jong Aruba,Jhon Mesa,53,,normal,RSSSF
+2007-08-0004,Riverplate,Albert Grovell,17,,normal,RSSSF
+2007-08-0004,Riverplate,Anwar Hamadi Sedek,53,,normal,RSSSF
+2007-08-0004,Estudiantes (Aruba),Egbert Kock,67,,normal,RSSSF
+2007-08-0004,Estudiantes (Aruba),Rodney Orman,,,normal,RSSSF
+2007-08-0005,Racing Club Aruba,Giovanni Thode,44,,normal,RSSSF
+2007-08-0005,La Fama,Sylvester Schwengle,73,,normal,RSSSF
+2007-08-0006,Deportivo Nacional (Aruba),Willy's Hernandez,46,,normal,RSSSF
+2007-08-0006,Riverplate,Albert Grovell,44,,normal,RSSSF
+2007-08-0007,Dakota,Dwight Williams,26,,normal,RSSSF
+2007-08-0008,Estudiantes (Aruba),Rodney Orman,64,,normal,RSSSF
+2007-08-0008,Estudiantes (Aruba),Raymond Davelaar,70,,normal,RSSSF
+2007-08-0008,Britannia,Javier Schoop,31,,normal,RSSSF
+2007-08-0008,Britannia,Urvin Faro,45,,normal,RSSSF
+2007-08-0008,Britannia,Glenroy Lake,89,,normal,RSSSF
+2007-08-0009,Estrella (Aruba),Diego Quintero,13,,normal,RSSSF
+2007-08-0009,Estrella (Aruba),Diego Quintero,58,,normal,RSSSF
+2007-08-0009,Estrella (Aruba),Victor Campas,67,,normal,RSSSF
+2007-08-0009,Jong Aruba,Ridderbos,,,normal,RSSSF
+2007-08-0009,Jong Aruba,Alberto Lopez,72,,normal,RSSSF
+2007-08-0010,La Fama,Rigmar Lodowik,22,,normal,RSSSF
+2007-08-0010,La Fama,Sylvester Schwegle,65,,normal,RSSSF
+2007-08-0011,Riverplate,Carlos Batleman Quandt,60,,normal,RSSSF
+2007-08-0011,Estrella (Aruba),Diego Quintero,90,,normal,RSSSF
+2007-08-0012,Deportivo Nacional (Aruba),Nelson Romano,40,,normal,RSSSF
+2007-08-0012,Deportivo Nacional (Aruba),Valdo Leocadio na,77,,normal,RSSSF
+2007-08-0012,Deportivo Nacional (Aruba),Gregory Richardson,85,,normal,RSSSF
+2007-08-0012,Independiente Caravel,Chicas Vargas,91,,normal,RSSSF
+2007-08-0013,Britannia,Jermeen Robert,27,,normal,RSSSF
+2007-08-0013,Britannia,Glenroy Lake,34,,normal,RSSSF
+2007-08-0013,Britannia,Glenroy Lake,39,,normal,RSSSF
+2007-08-0013,Britannia,Richard Rojas,43,,normal,RSSSF
+2007-08-0014,La Fama,Joel Rodriquez,6,,normal,RSSSF
+2007-08-0014,La Fama,Elielton Colcalves,59,,normal,RSSSF
+2007-08-0014,La Fama,Rigmar Lodowivca,82,,normal,RSSSF
+2007-08-0015,Racing Club Aruba,Alberto Roldan Soto,47,,normal,RSSSF
+2007-08-0015,Racing Club Aruba,Alberto Roldan Soto,90,,normal,RSSSF
+2007-08-0015,Racing Club Aruba,Ivan Puriel,70,,normal,RSSSF
+2007-08-0015,Racing Club Aruba,Ivan Puriel,79,,normal,RSSSF
+2007-08-0015,Racing Club Aruba,Juan Santos,84,,normal,RSSSF
+2007-08-0015,Racing Club Aruba,Juan Santos,88,,normal,RSSSF
+2007-08-0015,Jong Aruba,Jeamir Howell Brokken,82,,normal,RSSSF
+2007-08-0015,Jong Aruba,Hermanus Ridderbos,86,,normal,RSSSF
+2007-08-0016,La Fama,Sylvester Schwengle,12,,normal,RSSSF
+2007-08-0016,La Fama,Elielton Concaleves,39,,normal,RSSSF
+2007-08-0016,La Fama,Almanzo Bundel,44,,normal,RSSSF
+2007-08-0016,La Fama,Koen Eskens,57,,normal,RSSSF
+2007-08-0016,La Fama,Rigmar Lodowika,71,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Maurice Escalona,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Maurice Escalona,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Maurice Escalona,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Maurice Escalona,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Juan Santos Ponce,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Juan Santos Ponce,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Juan Santos Ponce,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Alberto Roldan,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Eduardo Ponce,,,normal,RSSSF
+2007-08-0017,Racing Club Aruba,Ivan Puriel,,,normal,RSSSF
+2007-08-0018,Dakota,Ezra Bosnie,,,normal,RSSSF
+2007-08-0019,Jong Aruba,Hermanus Ridderbos,11,,normal,RSSSF
+2007-08-0019,Jong Aruba,Hermanus Ridderbos,45,,normal,RSSSF
+2007-08-0019,Jong Aruba,Alberto Lopez,44,,normal,RSSSF
+2007-08-0019,Riverplate,Carlos Battleman Quandt,53,,normal,RSSSF
+2007-08-0019,Riverplate,Jelano Cruden,90,,normal,RSSSF
+2007-08-0020,Estrella (Aruba),Diego Quintero,3,,normal,RSSSF
+2007-08-0020,Britannia,Egmard Gijsberth,21,,normal,RSSSF
+2007-08-0021,Deportivo Nacional (Aruba),Marlison Hooi,6,,normal,RSSSF
+2007-08-0021,Deportivo Nacional (Aruba),Marlison Hooi,63,,normal,RSSSF
+2007-08-0022,Jong Aruba,Hermanus Ridderbos,21,,normal,RSSSF
+2007-08-0022,Jong Aruba,Hermanus Ridderbos,29,,normal,RSSSF
+2007-08-0022,Jong Aruba,Albert Lopez,42,,normal,RSSSF
+2007-08-0022,Jong Aruba,Albert Lopez,59,,normal,RSSSF
+2007-08-0022,Jong Aruba,Albert Lopez,63,,normal,RSSSF
+2007-08-0022,Jong Aruba,Jeamir Howell Brokken,71,,normal,RSSSF
+2007-08-0023,La Fama,Rigmar Lodowica,9,,normal,RSSSF
+2007-08-0023,La Fama,Elielton Concales,21,,normal,RSSSF
+2007-08-0023,La Fama,Elielton Concales,38,,normal,RSSSF
+2007-08-0023,La Fama,Almanzo Bundel,69,,normal,RSSSF
+2007-08-0023,La Fama,Wessel Schaling,87,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Kenricl Lopez,3,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Diego Quintero,15,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Diego Quintero,23,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Jean Carlos Ras,37,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Freddy Pinzon,70,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Ikel Lopez,78,,normal,RSSSF
+2007-08-0024,Estrella (Aruba),Gareth Werleman,83,,normal,RSSSF
+2007-08-0025,Britannia,Jonathan Lake,50,,normal,RSSSF
+2007-08-0025,Britannia,Jonathan Lake,54,,normal,RSSSF
+2007-08-0025,Britannia,Jonathan Lake,72,,normal,RSSSF
+2007-08-0025,Britannia,Urvin Farro,84,,normal,RSSSF
+2007-08-0029,Jong Aruba,Francisco Duque,13,,normal,RSSSF
+2007-08-0029,Jong Aruba,Alberto Lopez,46,,normal,RSSSF
+2007-08-0029,Jong Aruba,Jeamir Howell Brokken,90,,normal,RSSSF
+2007-08-0029,Deportivo Nacional (Aruba),Roderick Lampe,68,,normal,RSSSF
+2007-08-0036,La Fama,Rigmar Lodowika,21,,normal,RSSSF
+2007-08-0036,La Fama,Almanzo Bundel,38,,normal,RSSSF
+2007-08-0036,La Fama,Sylvester Schwengle,44,,normal,RSSSF
+2007-08-0037,Dakota,Johan Puriel,55,,normal,RSSSF
+2007-08-0039,Estrella (Aruba),Jerwin Giel,19,,normal,RSSSF
+2007-08-0039,Estrella (Aruba),Garichi Werleman,62,,normal,RSSSF
+2007-08-0039,Estrella (Aruba),Garichi Werleman,79,,normal,RSSSF
+2007-08-0039,Estrella (Aruba),Jean Carlos Ras,81,,normal,RSSSF
+2007-08-0042,Racing Club Aruba,Juan Santos,14,,normal,RSSSF
+2007-08-0042,Racing Club Aruba,Juan Santos,30,,normal,RSSSF
+2007-08-0042,Racing Club Aruba,Maurice Escalona,16,,normal,RSSSF
+2007-08-0042,Estrella (Aruba),Jonathan Oduber,56,,normal,RSSSF
+2007-08-0046,Estudiantes (Aruba),Sabino Martinez,3,,normal,RSSSF
+2007-08-0046,Riverplate,Alberto Grovell,5,,normal,RSSSF
+2007-08-0046,Riverplate,Albert Grovell,30,,normal,RSSSF
+2007-08-0047,Jong Aruba,Jairzinho Mendez,21,,normal,RSSSF
+2007-08-0047,Jong Aruba,Alberto Lopez,68,,normal,RSSSF
+2007-08-0047,Independiente Caravel,Ramon Kock,29,,normal,RSSSF
+2007-08-0048,La Fama,Raymbert Bikker,15,,normal,RSSSF
+2007-08-0048,La Fama,Elielton Concalves,90,3,penalti,RSSSF
+2007-08-0048,Racing Club Aruba,Juan Santos Ponce,50,,normal,RSSSF
+2007-08-0049,Britannia,Gregory Lake,48,,normal,RSSSF
+2007-08-0049,Britannia,Gregory Lake,83,,normal,RSSSF
+2007-08-0054,Britannia,Jermeen Robert,3,,normal,RSSSF
+2007-08-0054,Britannia,Jonathan Lake,14,,normal,RSSSF
+2007-08-0054,Britannia,Jonathan Lake,45,,normal,RSSSF
+2007-08-0054,Britannia,Jonathan Lake,76,,normal,RSSSF
+2007-08-0054,Britannia,De Lange,58,,normal,RSSSF
+2007-08-0054,Britannia,De Lange,77,,normal,RSSSF
+2007-08-0054,Britannia,Urvin Faro,85,,normal,RSSSF
+2007-08-0054,Estudiantes (Aruba),Remy Davelaar,65,,normal,RSSSF
+2007-08-0056,Racing Club Aruba,Maurice Escalona,43,,normal,RSSSF
+2007-08-0056,Racing Club Aruba,Raymond Pimienta,75,,normal,RSSSF
+2007-08-0056,Racing Club Aruba,Juan Santos Ponce,87,,normal,RSSSF
+2007-08-0056,Jong Aruba,Alberto Lopez,30,,normal,RSSSF
+2007-08-0057,La Fama,Mickel Martis,10,,normal,RSSSF
+2007-08-0057,La Fama,Leslie Felomina,31,,normal,RSSSF
+2007-08-0057,La Fama,Wessel Schaling,35,,normal,RSSSF
+2007-08-0057,La Fama,Elielton Concalves,59,,normal,RSSSF
+2007-08-0057,La Fama,Elielton Concalves,69,,normal,RSSSF
+2007-08-0057,La Fama,Ramses Vrolijk,81,,normal,RSSSF
+2007-08-0058,Britannia,Gregory Lake,25,,normal,RSSSF
+2007-08-0058,Britannia,Jonathan Lake,37,,normal,RSSSF
+2007-08-0060,Riverplate,A. Grovell,9,,normal,RSSSF
+2007-08-0060,Riverplate,Jelano Cruden,70,,penalti,RSSSF
+2007-08-0060,Estrella (Aruba),Anuar Kock,74,,normal,RSSSF
+2007-08-0061,Deportivo Nacional (Aruba),Theric Ruiz,6,,normal,RSSSF
+2007-08-0061,Deportivo Nacional (Aruba),Theric Ruiz,73,,normal,RSSSF
+2007-08-0061,Deportivo Nacional (Aruba),Leocadio Valdo,71,,penalti,RSSSF
+2007-08-0061,La Fama,Angelo Cornelis,46,,normal,RSSSF
+2007-08-0063,Britannia,Gregory Lake,39,,normal,RSSSF
+2007-08-0063,Britannia,Jermeen Robert,88,,normal,RSSSF
+2007-08-0065,Jong Aruba,Alberto Lopez,79,,normal,RSSSF
+2007-08-0066,Britannia,Chando de Lange,78,,normal,RSSSF
+2007-08-0066,Racing Club Aruba,Maurice Escalona,56,,normal,RSSSF
+2007-08-0067,Jong Aruba,Hermanus Ridderbos,12,,normal,RSSSF
+2007-08-0067,Jong Aruba,Hermanus Ridderbos,67,,normal,RSSSF
+2007-08-0067,Jong Aruba,Hermanus Ridderbos,81,,normal,RSSSF
+2007-08-0067,Jong Aruba,Jeamir Howell Brokken,64,,normal,RSSSF
+2007-08-0067,Jong Aruba,Alberto Lopez,78,,normal,RSSSF
+2007-08-0067,Estudiantes (Aruba),Giovanni Davelaar,89,,normal,RSSSF
+2007-08-0068,Deportivo Nacional (Aruba),Theric Ruiz,13,,normal,RSSSF
+2007-08-0068,Deportivo Nacional (Aruba),Marlison Hooi,62,,normal,RSSSF
+2007-08-0069,Riverplate,Jelano Cruden,84,,normal,RSSSF
+2007-08-0070,Estrella (Aruba),Junior Rasmijn,21,,normal,RSSSF
+2007-08-0070,Estrella (Aruba),Junior Rasmijn,46,,normal,RSSSF
+2007-08-0070,Estrella (Aruba),Junior Rasmijn,62,,normal,RSSSF
+2007-08-0070,Estrella (Aruba),Garreth Werleman,33,,normal,RSSSF
+2007-08-0071,Britannia,Jonathan Lake,90,,normal,RSSSF
+2007-08-0071,Riverplate,Jelano Cruden,16,,normal,RSSSF
+2007-08-0073,La Fama,Filomena,65,,normal,RSSSF
+2007-08-0073,Estrella (Aruba),Garreth Werleman,6,,normal,RSSSF
+2007-08-0076,Deportivo Nacional (Aruba),Theric Ruiz,14,,penalti,RSSSF
+2007-08-0078,La Fama,Lionel Tromp,,,normal,RSSSF
+2007-08-0078,La Fama,Almanzo Bundel,,,normal,RSSSF
+2007-08-0078,Britannia,Gregory Lake,,,normal,RSSSF
+2007-08-0079,Dakota,Johan Pourier,54,,penalti,RSSSF
+2007-08-0079,Dakota,Markwin Ignacio,60,,normal,RSSSF
+2007-08-0081,Estrella (Aruba),Angelixcino Croes,12,,normal,RSSSF
+2007-08-0081,Estrella (Aruba),Jethro Croes,20,,normal,RSSSF
+2007-08-0082,Dakota,Ezra Bosnie,,,normal,RSSSF
+2007-08-0083,Racing Club Aruba,Giovanni Thode,,,normal,RSSSF
+2007-08-0086,La Fama,Raymbert Bikker,24,,normal,RSSSF
+2007-08-0086,La Fama,Alex Rojas,25,,normal,RSSSF
+2007-08-0086,La Fama,Wessel Schaling,75,,normal,RSSSF
+2007-08-0087,Riverplate,Albert Grovell,28,,normal,RSSSF
+2007-08-0087,Riverplate,Carlos Battleman Quandt,52,,normal,RSSSF
+2007-08-0087,Independiente Caravel,Sander Werleman,31,,normal,RSSSF
+2007-08-0088,Britannia,Jermeen Robert,13,,normal,RSSSF
+2007-08-0088,Britannia,Chando De Lange,26,,normal,RSSSF
+2007-08-0088,Britannia,Gregory Lake,56,,normal,RSSSF
+2007-08-0088,Britannia,Jonathan Lake,75,,normal,RSSSF
+2007-08-0090,Racing Club Aruba,Maurice Escalona,18,,normal,RSSSF
+2007-08-0090,Racing Club Aruba,Maurice Escalona,87,,normal,RSSSF
+2007-08-0090,Estrella (Aruba),Jonathan Oduber,47,,normal,RSSSF
+2007-08-0090,Estrella (Aruba),Jonathan Oduber,75,,normal,RSSSF
+2007-08-0091,Britannia,Jermeen Robert,61,,normal,RSSSF
+2007-08-0091,Britannia,Carlos Geerman,82,,normal,RSSSF
+2007-08-0091,Racing Club Aruba,Erik Santos,72,,normal,RSSSF
+2007-08-0092,Deportivo Nacional (Aruba),Teric Ruiz,27,,normal,RSSSF
+2007-08-0092,Deportivo Nacional (Aruba),Marlison Hooi,73,,normal,RSSSF
+2007-08-0093,Britannia,Gregory Lake,90,,normal,RSSSF
+2007-08-0094,La Fama,Elton Concalves,1,,normal,RSSSF
+2007-08-0094,La Fama,Shwengle,37,,normal,RSSSF
+2007-08-0094,Racing Club Aruba,Mauricio Escalona,,,penalti,RSSSF
+2007-08-0094,Racing Club Aruba,Mauricio Escalona,31,,normal,RSSSF
+2007-08-0095,Racing Club Aruba,Jesus Paesch,50,,normal,RSSSF
+2007-08-0096,Britannia,Jermain Roberts,18,,normal,RSSSF
+2007-08-0096,Britannia,Jermain Roberts,21,,normal,RSSSF
+2007-08-0096,Britannia,Jermain Roberts,28,,normal,RSSSF
+2007-08-0096,La Fama,Lionel Tromp,33,,normal,RSSSF
+2007-08-0098,Deportivo Nacional (Aruba),Theric Ruiz,90,,normal,RSSSF
+2007-08-0099,Deportivo Nacional (Aruba),Edmond Eckmeyer,48,,normal,RSSSF
+2007-08-0099,Deportivo Nacional (Aruba),Theric Ruiz,58,,normal,RSSSF
+2007-08-0099,Britannia,Jonathan Lake,77,,normal,RSSSF
+2007-08-0100,Racing Club Aruba,Ronald Gomez,59,,normal,RSSSF
+2007-08-0101,Britannia,Stallone Iseni,10,,normal,RSSSF
+2007-08-0101,Britannia,Marlon Andrea,53,,normal,RSSSF
+2007-08-0101,Britannia,Marlon Andrea,62,,normal,RSSSF
+2007-08-0102,Racing Club Aruba,Mauricio Escalona,18,,normal,RSSSF
+2007-08-0102,Racing Club Aruba,Mauricio Escalona,44,,normal,RSSSF
+2007-08-0103,Racing Club Aruba,Jean Luc Bergen,18,,normal,RSSSF
+2007-08-0103,Racing Club Aruba,Jean Luc Bergen,47,,normal,RSSSF
+2007-08-0103,Britannia,Jermeen Roberts,32,,normal,RSSSF
+2007-08-0104,Britannia,Jonathan Lake,36,,normal,RSSSF
+2007-08-0104,Racing Club Aruba,Jean Luc Bergen,55,,normal,RSSSF
+2007-08-0104,Racing Club Aruba,Juan Santo,71,,normal,RSSSF
+2008-09-0001,Britannia,Lionell Stacie,40,,normal,RSSSF
+2008-09-0001,Britannia,Chando de Lange,48,,normal,RSSSF
+2008-09-0001,Britannia,Chando de Lange,87,,normal,RSSSF
+2008-09-0002,Estrella (Aruba),Diego Quintero,7,,normal,RSSSF
+2008-09-0002,Estrella (Aruba),Diego Quintero,78,,normal,RSSSF
+2008-09-0002,Estrella (Aruba),Ulises Nunez Garcia,41,,normal,RSSSF
+2008-09-0002,Estrella (Aruba),Francois Croes,85,,normal,RSSSF
+2008-09-0003,Deportivo Nacional (Aruba),Daihmy Caton,67,,normal,RSSSF
+2008-09-0003,La Fama,Hermanus Ridderbos,49,,normal,RSSSF
+2008-09-0004,Trupial,Jean Sanvilus,20,,normal,RSSSF
+2008-09-0004,Sportboys,Edmar Goeloe,17,,normal,RSSSF
+2008-09-0005,Dakota,Theophile Jackson,39,,normal,RSSSF
+2008-09-0005,Dakota,Theophile Jackson,46,,normal,RSSSF
+2008-09-0005,Dakota,Dwight Williams,50,,normal,RSSSF
+2008-09-0005,Dakota,Markwin Ignacio,74,,normal,RSSSF
+2008-09-0005,Dakota,Urvin Faro,,,normal,RSSSF
+2008-09-0005,Jong Aruba,Alberto Lopez,55,,normal,RSSSF
+2008-09-0006,Trupial,Joseph Frantz,11,,normal,RSSSF
+2008-09-0007,Racing Club Aruba,Maurice Escalona,42,,normal,RSSSF
+2008-09-0007,Racing Club Aruba,Maurice Escalona,79,,normal,RSSSF
+2008-09-0007,Racing Club Aruba,Roman Aparicio,70,,normal,RSSSF
+2008-09-0007,Racing Club Aruba,one scorer unknown,,,normal,RSSSF
+2008-09-0008,La Fama,Marinus Ridderbos,70,,normal,RSSSF
+2008-09-0008,La Fama,Marinus Ridderbos,89,,normal,RSSSF
+2008-09-0008,La Fama,Jermeen Robert,81,,normal,RSSSF
+2008-09-0009,Riverplate,Raul Aparicio,47,,normal,RSSSF
+2008-09-0009,Riverplate,Carlos B Quandt,,,normal,RSSSF
+2008-09-0009,Deportivo Nacional (Aruba),Jeamir Howell Brokken,1,,normal,RSSSF
+2008-09-0009,Deportivo Nacional (Aruba),Leocadio Valdo,30,,normal,RSSSF
+2008-09-0009,Deportivo Nacional (Aruba),Daihmy Caton,81,,normal,RSSSF
+2008-09-0009,Deportivo Nacional (Aruba),Marlion Hooi,,,normal,RSSSF
+2008-09-0010,Estrella (Aruba),Diego Quintero,41,,penalti,RSSSF
+2008-09-0010,Estrella (Aruba),Jonathan Oduber,59,,normal,RSSSF
+2008-09-0010,Estrella (Aruba),Jonathan Oduber,63,,normal,RSSSF
+2008-09-0010,Estrella (Aruba),Jonathan Oduber,76,,normal,RSSSF
+2008-09-0010,Britannia,Glenroy Lake,51,,normal,RSSSF
+2008-09-0011,La Fama,Hermanus Ridderbos,66,,normal,RSSSF
+2008-09-0011,La Fama,Leslie Felomina,85,,normal,RSSSF
+2008-09-0013,Britannia,Rodney Lake,68,,normal,RSSSF
+2008-09-0013,Dakota,Markwin Ignacio,73,,normal,RSSSF
+2008-09-0015,Racing Club Aruba,Maurice Escalona,12,,normal,RSSSF
+2008-09-0015,Racing Club Aruba,Maurice Escalona,34,,normal,RSSSF
+2008-09-0015,Racing Club Aruba,Maurice Escalona,64,,normal,RSSSF
+2008-09-0015,Racing Club Aruba,David D'Isle,56,,normal,RSSSF
+2008-09-0015,Racing Club Aruba,Carlos Melchor Rua,89,,normal,RSSSF
+2008-09-0016,Dakota,Dwight Williams,54,,normal,RSSSF
+2008-09-0016,La Fama,Hermanus Ridderbos,90,,normal,RSSSF
+2008-09-0017,Sportboys,Daniel Geerman,14,,normal,RSSSF
+2008-09-0017,Sportboys,Mackay Jorick,88,,normal,RSSSF
+2008-09-0021,Estrella (Aruba),Jonathan Oduber,74,,normal,RSSSF
+2008-09-0021,Estrella (Aruba),Anuar Kock,80,,normal,RSSSF
+2008-09-0022,Britannia,Gregory Lake,23,,normal,RSSSF
+2008-09-0022,Britannia,Chando de Lange,33,,normal,RSSSF
+2008-09-0022,Britannia,Chando de Lange,63,,normal,RSSSF
+2008-09-0022,Britannia,Chando de Lange,77,,normal,RSSSF
+2008-09-0022,Britannia,Glenroy Lake,85,,normal,RSSSF
+2008-09-0023,Dakota,Jilmer Aviles,45,,normal,RSSSF
+2008-09-0028,Dakota,Dwight Williams,19,,normal,RSSSF
+2008-09-0028,Sportboys,Norwin Werleman,26,,normal,RSSSF
+2008-09-0029,Estrella (Aruba),Diego Quintero,26,,normal,RSSSF
+2008-09-0029,Estrella (Aruba),Diego Quintero,88,,normal,RSSSF
+2008-09-0030,Deportivo Nacional (Aruba),Theric Ruiz,4,,normal,RSSSF
+2008-09-0030,Deportivo Nacional (Aruba),Marlison Hooi,22,,normal,RSSSF
+2008-09-0030,Britannia,Glenroy Lake,41,,normal,RSSSF
+2008-09-0030,Britannia,Glenroy Lake,90,,normal,RSSSF
+2008-09-0030,Britannia,Mark Mackay,57,,normal,RSSSF
+2008-09-0031,Britannia,Glenroy Lake,2,,normal,RSSSF
+2008-09-0031,Britannia,Glenroy Lake,45,,normal,RSSSF
+2008-09-0031,Britannia,Glenroy Lake,72,,normal,RSSSF
+2008-09-0031,Britannia,Glenroy Lake,84,,normal,RSSSF
+2008-09-0031,Britannia,Glenroy Lake,90,,normal,RSSSF
+2008-09-0031,Britannia,Chando de Lange,9,,normal,RSSSF
+2008-09-0031,Britannia,Pedro Archilla,63,,normal,RSSSF
+2008-09-0031,Britannia,Alvin Poppen,75,,normal,RSSSF
+2008-09-0032,Estrella (Aruba),Diego Quintero,57,,normal,RSSSF
+2008-09-0032,Estrella (Aruba),Diego Quintero,90,,normal,RSSSF
+2008-09-0032,Estrella (Aruba),Pancho Croes,64,,normal,RSSSF
+2008-09-0032,Estrella (Aruba),Anuar Kock,74,,normal,RSSSF
+2008-09-0032,Estrella (Aruba),Marion Lopez Guitterez,89,,normal,RSSSF
+2008-09-0032,Jong Aruba,Alberto Lopez,23,,normal,RSSSF
+2008-09-0032,Jong Aruba,Alberto Lopez,39,,normal,RSSSF
+2008-09-0032,Jong Aruba,Alberto Lopez,65,,normal,RSSSF
+2008-09-0033,Deportivo Nacional (Aruba),Marlison Hooi,46,,normal,RSSSF
+2008-09-0033,Deportivo Nacional (Aruba),Marlison Hooi,80,,normal,RSSSF
+2008-09-0033,Deportivo Nacional (Aruba),Daimhy Caton,61,,normal,RSSSF
+2008-09-0035,Riverplate,Carlos Quandt,5,,normal,RSSSF
+2008-09-0035,Riverplate,Jahruby Morris,6,,normal,RSSSF
+2008-09-0035,Riverplate,Jahruby Morris,89,,normal,RSSSF
+2008-09-0035,Riverplate,Albert Grovell,71,,normal,RSSSF
+2008-09-0038,La Fama,Aki Schwengle,26,,penalti,RSSSF
+2008-09-0038,La Fama,Aki Schwengle,68,,penalti,RSSSF
+2008-09-0038,La Fama,Jermain Roberts,90,,normal,RSSSF
+2008-09-0038,Britannia,Jonathan Lake,43,,normal,RSSSF
+2008-09-0040,Riverplate,Albert Grovell,50,,normal,RSSSF
+2008-09-0040,Riverplate,Javier Penate,80,,normal,RSSSF
+2008-09-0041,Britannia,Elvin Poppen,5,,normal,RSSSF
+2008-09-0041,Britannia,Glenroy Lake,37,,normal,RSSSF
+2008-09-0041,Britannia,Moreno van Leeuwen,61,,normal,RSSSF
+2008-09-0042,Riverplate,Batleman Quandt,24,,normal,RSSSF
+2008-09-0042,Racing Club Aruba,Maurice Escalona,,,normal,RSSSF
+2008-09-0043,Deportivo Nacional (Aruba),Jeamir Howell Brokken,13,,normal,RSSSF
+2008-09-0043,Deportivo Nacional (Aruba),Theric Ruiz,46,,normal,RSSSF
+2008-09-0043,Dakota,Markwin Ignacio,63,,normal,RSSSF
+2008-09-0043,Dakota,Markwin Ignacio,65,,normal,RSSSF
+2008-09-0045,La Fama,Igmar Gijsbertha,33,,normal,RSSSF
+2008-09-0045,La Fama,Igmar Gijsbertha,72,,normal,RSSSF
+2008-09-0045,La Fama,Lionel Tromp,37,,normal,RSSSF
+2008-09-0045,La Fama,Lionel Tromp,85,,normal,RSSSF
+2008-09-0045,La Fama,Jeffrey Werleman,,,normal,RSSSF
+2008-09-0046,Sportboys,Julio Dirksz,42,,normal,RSSSF
+2008-09-0047,Jong Aruba,Lisandro Roza,45,,normal,RSSSF
+2008-09-0047,Dakota,Bryan Dubero,6,,normal,RSSSF
+2008-09-0048,La Fama,Sylvester Schwengle,65,,normal,RSSSF
+2008-09-0048,Deportivo Nacional (Aruba),Theric Ruiz,83,,normal,RSSSF
+2008-09-0049,Britannia,Mark Mackay,75,,normal,RSSSF
+2008-09-0049,Racing Club Aruba,Maurcio Escalona,45,,normal,RSSSF
+2008-09-0049,Racing Club Aruba,Maurcio Escalona,57,,normal,RSSSF
+2008-09-0050,Riverplate,Milano van Dinter,78,,normal,RSSSF
+2008-09-0050,Estrella (Aruba),Diego Quintero,63,,normal,RSSSF
+2008-09-0051,Dakota,Marc Milrose,88,,normal,RSSSF
+2008-09-0052,Britannia,Rodney Lake,17,,normal,RSSSF
+2008-09-0052,Britannia,Jonathan Lake,72,,normal,RSSSF
+2008-09-0052,Britannia,Jonathan Lake,90,,normal,RSSSF
+2008-09-0052,Estrella (Aruba),Diego Quintero,31,,normal,RSSSF
+2008-09-0053,La Fama,Hermanus Ridderbos,77,,normal,RSSSF
+2008-09-0054,Deportivo Nacional (Aruba),Theric Ruiz,38,,normal,RSSSF
+2008-09-0054,Riverplate,Anwar Hamadi,70,,normal,RSSSF
+2008-09-0055,Racing Club Aruba,Maurice Escalona,17,,normal,RSSSF
+2008-09-0055,Racing Club Aruba,Erik Santos,45,,normal,RSSSF
+2008-09-0055,Racing Club Aruba,Sebastian Montoya Cano,55,,normal,RSSSF
+2008-09-0055,Racing Club Aruba,Whaldi Mejia,73,,normal,RSSSF
+2008-09-0056,Britannia,Rodney Lake,45,,penalti,RSSSF
+2008-09-0056,Britannia,Rodney Lake,68,,normal,RSSSF
+2008-09-0056,Britannia,Chando de Lange,73,,normal,RSSSF
+2008-09-0056,Britannia,Jonathan Lake,87,,normal,RSSSF
+2008-09-0057,Estrella (Aruba),Diego Quintero,35,,normal,RSSSF
+2008-09-0057,La Fama,Roderick Rodriquez,48,,normal,RSSSF
+2008-09-0058,Racing Club Aruba,Carlos Melchior,12,,normal,RSSSF
+2008-09-0058,Racing Club Aruba,Maurice Escalona,45,,normal,RSSSF
+2008-09-0058,Racing Club Aruba,Maurice Escalona,90,,normal,RSSSF
+2008-09-0058,Racing Club Aruba,Roman Aparicio,58,,normal,RSSSF
+2008-09-0058,Racing Club Aruba,Roman Aparicio,73,,normal,RSSSF
+2008-09-0058,Trupial,Antoine Forbe,24,,normal,RSSSF
+2008-09-0061,La Fama,Lionel Tromp,10,,normal,RSSSF
+2008-09-0061,Dakota,Fransley de Cuba,7,,contra,RSSSF
+2008-09-0061,Dakota,Tyrone Rafael,78,,normal,RSSSF
+2008-09-0062,Estrella (Aruba),Ulises Nunez,21,,normal,RSSSF
+2008-09-0062,Estrella (Aruba),Ulises Nunez,52,,normal,RSSSF
+2008-09-0062,Estrella (Aruba),Kenrick Lopez,25,,normal,RSSSF
+2008-09-0062,Estrella (Aruba),Diego Quintero,36,,normal,RSSSF
+2008-09-0063,Britannia,Gregor Lake,57,,penalti,RSSSF
+2008-09-0063,Britannia,Jonathan Lake,71,,normal,RSSSF
+2008-09-0066,Racing Club Aruba,Aparico Roman,53,,normal,RSSSF
+2008-09-0066,Racing Club Aruba,Javier Schoop,90,,normal,RSSSF
+2008-09-0068,Britannia,Marlon Andrea,,,normal,RSSSF
+2008-09-0068,Britannia,Marlon Andrea,,,normal,RSSSF
+2008-09-0068,Britannia,Chando de Lange,,,normal,RSSSF
+2008-09-0068,Britannia,Yaron Curc,,,normal,RSSSF
+2008-09-0068,Britannia,Marc Mackay,,,normal,RSSSF
+2008-09-0069,La Fama,Manny,5,,normal,RSSSF
+2008-09-0070,Deportivo Nacional (Aruba),Daihmy Canton,40,,normal,RSSSF
+2008-09-0070,Estrella (Aruba),Diego,58,,normal,RSSSF
+2008-09-0070,Estrella (Aruba),Kendrick Lopez,75,,normal,RSSSF
+2008-09-0076,Racing Club Aruba,Sebastian Montoya,8,,normal,RSSSF
+2008-09-0076,Racing Club Aruba,Sebastian Montoya,23,,normal,RSSSF
+2008-09-0076,Racing Club Aruba,Maurice Escalona,65,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Kenrick Lopez,18,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Kenrick Lopez,39,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Kenrick Lopez,76,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Kenrick Lopez,79,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Luis Rasmijn,27,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Ikel Lopez,59,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Garetth Werleman,69,,normal,RSSSF
+2008-09-0077,Estrella (Aruba),Garetth Werleman,82,,normal,RSSSF
+2008-09-0080,Dakota,John Lugay,45,,normal,RSSSF
+2008-09-0080,Dakota,John Lugay,78,,normal,RSSSF
+2008-09-0080,Dakota,John Lugay,91,,normal,RSSSF
+2008-09-0080,Riverplate,Albert Grovell,5,,normal,RSSSF
+2008-09-0080,Riverplate,Albert Grovell,55,,normal,RSSSF
+2008-09-0080,Riverplate,Jelano Cruden,23,,normal,RSSSF
+2008-09-0080,Riverplate,Jelano Cruden,93,,normal,RSSSF
+2008-09-0081,Racing Club Aruba,Maurice Escalona,7,,normal,RSSSF
+2008-09-0081,Racing Club Aruba,Maurice Escalona,84,,normal,RSSSF
+2008-09-0081,Riverplate,Jelano Cruden,1,,normal,RSSSF
+2008-09-0081,Riverplate,Giovanni Thode,58,,contra,RSSSF
+2008-09-0081,Riverplate,Albert Grovell,64,,normal,RSSSF
+2008-09-0085,La Fama,Rigmar Lodowika,,,normal,RSSSF
+2008-09-0085,La Fama,Robert Jermain,,,normal,RSSSF
+2008-09-0085,La Fama,Tromp Lionel,,,normal,RSSSF
+2008-09-0085,La Fama,Tromp Lionel,,,normal,RSSSF
+2008-09-0085,La Fama,Leslie Felomina,,,normal,RSSSF
+2008-09-0089,Riverplate,Jelano Gruden,45,,normal,RSSSF
+2008-09-0089,Riverplate,Jelano Gruden,54,,normal,RSSSF
+2008-09-0089,Riverplate,Connor,48,,normal,RSSSF
+2008-09-0089,Riverplate,van Dinter,87,,normal,RSSSF
+2008-09-0090,Jong Aruba,Lopes,67,,normal,RSSSF
+2008-09-0090,Sportboys,J.Dirksz,14,,normal,RSSSF
+2008-09-0090,Sportboys,J.Mackay,67,,normal,RSSSF
+2008-09-0090,Sportboys,J.Mackay,84,,normal,RSSSF
+2008-09-0090,Sportboys,G.Werleman,89,,normal,RSSSF
+2008-09-0091,Britannia,Jonathan Lake,17,,normal,RSSSF
+2008-09-0091,Racing Club Aruba,Maurice Escalona,16,,normal,RSSSF
+2008-09-0092,La Fama,Rigmar Lodowica,14,,normal,RSSSF
+2008-09-0092,La Fama,Rigmar Lodowica,26,,normal,RSSSF
+2008-09-0092,La Fama,Hermanus Ridderbos,54,,normal,RSSSF
+2008-09-0093,Britannia,Marlon Andrea,1,,normal,RSSSF
+2008-09-0093,Britannia,Rodney Gregory Lake,77,,normal,RSSSF
+2008-09-0093,La Fama,Lionel Tromp,66,,normal,RSSSF
+2008-09-0093,La Fama,Elielton Concalves,89,,normal,RSSSF
+2008-09-0094,Estrella (Aruba),Ikel Lopez,18,,normal,RSSSF
+2008-09-0094,Estrella (Aruba),Gareth Werleman,37,,normal,RSSSF
+2008-09-0094,Estrella (Aruba),Anuar Kock,61,,normal,RSSSF
+2008-09-0096,La Fama,Lesley Felomina,90,,normal,RSSSF
+2008-09-0097,Britannia,Jonathan Lake,84,,normal,RSSSF
+2008-09-0098,La Fama,Deleka,62,,penalti,RSSSF
+2008-09-0099,Britannia,Rodney Lake,90,,penalti,RSSSF
+2008-09-0100,Racing Club Aruba,Steven,22,,normal,RSSSF
+2008-09-0100,Estrella (Aruba),Mairon Lopez,4,,normal,RSSSF
+2008-09-0100,Estrella (Aruba),Diego Quintero,26,,penalti,RSSSF
+2008-09-0100,Estrella (Aruba),Alexandre,,,normal,RSSSF
+2008-09-0101,Estrella (Aruba),Diego Quintero,31,,normal,RSSSF
+2008-09-0101,Estrella (Aruba),Diego Quintero,71,,normal,RSSSF
+2008-09-0101,Estrella (Aruba),Alexandre,78,,normal,RSSSF
+2008-09-0101,Britannia,Gregory Lake,49,,normal,RSSSF
+2008-09-0101,Britannia,Jonathan Lake,66,,penalti,RSSSF
+2008-09-0101,Britannia,Jonathan Lake,73,,normal,RSSSF
+2008-09-0102,La Fama,Jermeen Robert,10,,normal,RSSSF
+2008-09-0102,La Fama,Jermeen Robert,50,,normal,RSSSF
+2008-09-0102,La Fama,Ricangel de Lecca,56,,normal,RSSSF
+2008-09-0102,La Fama,Elielton Gonçalves,80,,normal,RSSSF
+2008-09-0102,Racing Club Aruba,Erik Santos,31,,normal,RSSSF
+2008-09-0102,Racing Club Aruba,Maurice Escalona,34,,normal,RSSSF
+2008-09-0102,Racing Club Aruba,Marco Tromp,91,,normal,RSSSF
+2008-09-0103,Britannia,Gregory Lake,75,,normal,RSSSF
+2008-09-0104,La Fama,Sylvester Schwengle,50,,normal,RSSSF
+2008-09-0105,Britannia,Koen,85,,normal,RSSSF
+2009-10-0001,Britannia,Mark Mackay,76,,normal,RSSSF
+2009-10-0001,Britannia,Gregory Lake,90,,normal,RSSSF
+2009-10-0002,Sportboys,Junior Rasmijn,50,,normal,RSSSF
+2009-10-0002,Sportboys,Garrichi Werleman,68,,normal,RSSSF
+2009-10-0003,Bubali,Marlison Hooi,12,,normal,RSSSF
+2009-10-0003,Bubali,Marlison Hooi,26,,normal,RSSSF
+2009-10-0003,Bubali,John Villamarin,36,,normal,RSSSF
+2009-10-0003,Bubali,Miquel Carrasquilla,90,,normal,RSSSF
+2009-10-0004,Racing Club Aruba,Beatle Nadal,58,,contra,RSSSF
+2009-10-0004,Racing Club Aruba,Darrel Nelson,69,,normal,RSSSF
+2009-10-0004,Riverplate,Jorge Sanguino,68,,normal,RSSSF
+2009-10-0005,Deportivo Nacional (Aruba),Mervin Richardson,13,,normal,RSSSF
+2009-10-0006,Racing Club Aruba,Darryl Nelson,55,,normal,RSSSF
+2009-10-0007,Britannia,Gregory Lake,9,,normal,RSSSF
+2009-10-0007,Britannia,Gregory Lake,22,,normal,RSSSF
+2009-10-0007,Britannia,Gregory Lake,26,,normal,RSSSF
+2009-10-0007,Britannia,Derwin Donato,39,,normal,RSSSF
+2009-10-0008,Brazil Juniors,Davis Andrew,89,,normal,RSSSF
+2009-10-0008,Bubali,Gilberto Leest,14,,normal,RSSSF
+2009-10-0008,Bubali,John Villamarin,32,,normal,RSSSF
+2009-10-0008,Bubali,Antonio Lopez,75,,normal,RSSSF
+2009-10-0009,Dakota,Markwin Ignacio,78,,normal,RSSSF
+2009-10-0009,Dakota,Hermanus Ridderbos,90,,normal,RSSSF
+2009-10-0010,Estrella (Aruba),Denrick Kock,45,,normal,RSSSF
+2009-10-0010,La Fama,Jermeen Robert,90,,normal,RSSSF
+2009-10-0010,La Fama,Sylvester Schwengle,90,4,normal,RSSSF
+2009-10-0013,La Fama,Robert Jermeen,10,,normal,RSSSF
+2009-10-0013,La Fama,Rigmar Lodowika,25,,normal,RSSSF
+2009-10-0013,La Fama,Rigmar Lodowika,46,,normal,RSSSF
+2009-10-0013,La Fama,Lionel Tromp,64,,normal,RSSSF
+2009-10-0013,La Fama,Lionel Tromp,70,,normal,RSSSF
+2009-10-0013,La Fama,Diandy Koolman,89,,normal,RSSSF
+2009-10-0013,Deportivo Nacional (Aruba),Joseph Frantz,7,,normal,RSSSF
+2009-10-0013,Deportivo Nacional (Aruba),Theric Ruiz,22,,normal,RSSSF
+2009-10-0013,Deportivo Nacional (Aruba),Theric Ruiz,78,,normal,RSSSF
+2009-10-0013,Deportivo Nacional (Aruba),Roderic Lampe,23,,normal,RSSSF
+2009-10-0014,Dakota,Hermanus Ridderbos,78,,normal,RSSSF
+2009-10-0015,Racing Club Aruba,Javier Schoop,28,,normal,RSSSF
+2009-10-0015,Racing Club Aruba,Erik Santos,72,,normal,RSSSF
+2009-10-0015,Britannia,Giovanni Thode,51,,normal,RSSSF
+2009-10-0017,Riverplate,Rufino Rodriquez,70,,normal,RSSSF
+2009-10-0017,Riverplate,Carlos Battle Quandt,74,,normal,RSSSF
+2009-10-0017,Estrella (Aruba),Albiero,55,,normal,RSSSF
+2009-10-0018,Brazil Juniors,Lesley Doyle,71,,normal,RSSSF
+2009-10-0018,Britannia,Marlon Andrea,7,,normal,RSSSF
+2009-10-0018,Britannia,Rodney Lake,12,,normal,RSSSF
+2009-10-0018,Britannia,Sebastian Montoya Cano,22,,normal,RSSSF
+2009-10-0018,Britannia,Alejandro De Lange,75,,normal,RSSSF
+2009-10-0018,Britannia,Ulises,90,,normal,RSSSF
+2009-10-0018,Britannia,Rubio,90,,contra,RSSSF
+2009-10-0019,La Fama,Lionel Tromp,3,,normal,RSSSF
+2009-10-0019,La Fama,Lionel Tromp,8,,normal,RSSSF
+2009-10-0019,La Fama,Lionel Tromp,90,,normal,RSSSF
+2009-10-0019,La Fama,Rigmar Lodowika,67,,normal,RSSSF
+2009-10-0019,La Fama,Diandy Koolman,79,,normal,RSSSF
+2009-10-0022,La Fama,Fransley De Cuba,16,,normal,RSSSF
+2009-10-0023,Britannia,Jonathan Lake,65,,normal,RSSSF
+2009-10-0026,Racing Club Aruba,Erik Dos Santos,5,,normal,RSSSF
+2009-10-0026,Racing Club Aruba,Oslin Geerman,54,,normal,RSSSF
+2009-10-0026,Racing Club Aruba,Raul Aparicio,70,,normal,RSSSF
+2009-10-0027,Sportboys,Garichi Werleman,40,,normal,RSSSF
+2009-10-0027,Brazil Juniors,D. Banton,85,,penalti,RSSSF
+2009-10-0029,Britannia,Dedo,9,,normal,RSSSF
+2009-10-0029,Britannia,Dedo,90,,normal,RSSSF
+2009-10-0029,Britannia,Chando,21,,normal,RSSSF
+2009-10-0029,Britannia,Sebastian,59,,normal,RSSSF
+2009-10-0029,Britannia,Sebastian,73,,normal,RSSSF
+2009-10-0029,Britannia,Sebastian,82,,normal,RSSSF
+2009-10-0029,Estrella (Aruba),Diego Quintero,34,,normal,RSSSF
+2009-10-0030,Dakota,Dwight,50,,normal,RSSSF
+2009-10-0030,La Fama,Jean Carlos Ras,5,,normal,RSSSF
+2009-10-0030,La Fama,Lionel Tromp,80,,normal,RSSSF
+2009-10-0031,Racing Club Aruba,Erik Dos Santos,57,,normal,RSSSF
+2009-10-0031,La Fama,Jermeen Roberts,27,,normal,RSSSF
+2009-10-0034,Bubali,Maurice Escalona,68,,normal,RSSSF
+2009-10-0034,Bubali,Maurice Escalona,81,,penalti,RSSSF
+2009-10-0034,Britannia,Glenroy Lake,53,,normal,RSSSF
+2009-10-0036,La Fama,Gijsberta,,,normal,RSSSF
+2009-10-0037,Sportboys,Matthew Leonardo,4,,normal,RSSSF
+2009-10-0038,Dakota,Dwight Williams,8,,normal,RSSSF
+2009-10-0038,Deportivo Nacional (Aruba),Damian,20,,normal,RSSSF
+2009-10-0038,Deportivo Nacional (Aruba),Marvin Richardson,49,,normal,RSSSF
+2009-10-0038,Deportivo Nacional (Aruba),"Josef ""Tutu""",79,,normal,RSSSF
+2009-10-0039,Racing Club Aruba,Carlos Melchior Rua,12,,normal,RSSSF
+2009-10-0039,Racing Club Aruba,Roman Aparicio,32,,normal,RSSSF
+2009-10-0039,Racing Club Aruba,Erik Santos,,,normal,RSSSF
+2009-10-0040,Bubali,Alberto Gabriel,49,,normal,RSSSF
+2009-10-0040,Bubali,Maurice Escalona,89,,penalti,RSSSF
+2009-10-0041,Riverplate,Connor,,,normal,RSSSF
+2009-10-0041,Brazil Juniors,Deffrey Banton,85,,normal,RSSSF
+2009-10-0042,Racing Club Aruba,Javier Schoop,30,,normal,RSSSF
+2009-10-0042,Racing Club Aruba,Javier Schoop,86,,normal,RSSSF
+2009-10-0042,Racing Club Aruba,Erik Santos,59,,normal,RSSSF
+2009-10-0042,Racing Club Aruba,Darryl Nelson,88,,normal,RSSSF
+2009-10-0043,Estrella (Aruba),Tumainy Taylor,17,,normal,RSSSF
+2009-10-0043,Estrella (Aruba),Albeiro Acosta,33,,normal,RSSSF
+2009-10-0043,Deportivo Nacional (Aruba),Theric Ruiz,74,,penalti,RSSSF
+2009-10-0044,Bubali,Alberto Gabriel,90,,normal,RSSSF
+2009-10-0044,La Fama,Rigmar Lodowica,72,,normal,RSSSF
+2009-10-0045,Britannia,Marlon Andrea,22,,normal,RSSSF
+2009-10-0045,Britannia,Marlon Andrea,25,,normal,RSSSF
+2009-10-0045,Britannia,Glenroy Lake,72,,normal,RSSSF
+2009-10-0045,Dakota,Giovanni Thode,,,contra,RSSSF
+2009-10-0045,Dakota,George Tromp,88,,penalti,RSSSF
+2009-10-0046,Riverplate,Carlos battle Quandt,52,,normal,RSSSF
+2009-10-0046,Racing Club Aruba,Carlos Melchio Rua,18,,normal,RSSSF
+2009-10-0047,Sportboys,Graig Wever,23,,normal,RSSSF
+2009-10-0047,Sportboys,Graig Wever,27,,normal,RSSSF
+2009-10-0047,Estrella (Aruba),Anuar Kock,11,,normal,RSSSF
+2009-10-0047,Estrella (Aruba),Albeiro Acosta,18,,normal,RSSSF
+2009-10-0047,Estrella (Aruba),Albeiro Acosta,89,,normal,RSSSF
+2009-10-0048,Brazil Juniors,Banton Deffery,,,normal,RSSSF
+2009-10-0048,Deportivo Nacional (Aruba),Sherwin Richardson,,,normal,RSSSF
+2009-10-0048,Deportivo Nacional (Aruba),Edgard Tromp,,,normal,RSSSF
+2009-10-0049,Bubali,Raymond Eckmeyer,15,,normal,RSSSF
+2009-10-0049,Bubali,Maurice Escalona,29,,penalti,RSSSF
+2009-10-0049,Bubali,Rundolfo Jacobs,34,,normal,RSSSF
+2009-10-0049,Bubali,Marlison Hooi,90,,normal,RSSSF
+2009-10-0050,La Fama,Rigmar Lodowika,6,,normal,RSSSF
+2009-10-0050,Britannia,Rodney Lake,33,,normal,RSSSF
+2009-10-0051,Racing Club Aruba,Roman Aparicio,17,,normal,RSSSF
+2009-10-0051,Racing Club Aruba,Jomar Martis,45,,normal,RSSSF
+2009-10-0051,Deportivo Nacional (Aruba),Joseph Frantz,34,,normal,RSSSF
+2009-10-0051,Deportivo Nacional (Aruba),Roderick Lampe,36,,normal,RSSSF
+2009-10-0051,Deportivo Nacional (Aruba),Theric Ruiz,76,,normal,RSSSF
+2009-10-0052,Bubali,Ricson Tromp,25,,normal,RSSSF
+2009-10-0052,Bubali,Maurice Escalona,62,,normal,RSSSF
+2009-10-0052,Bubali,Maurice Escalona,71,,normal,RSSSF
+2009-10-0052,Brazil Juniors,Khasheef Hutchinson,,,normal,RSSSF
+2009-10-0055,Estrella (Aruba),Alexander Conceicao,90,1,normal,RSSSF
+2010-11-0103,Racing Club Aruba,Ronald Gomez,,,normal,RSSSF
+2010-11-0104,Deportivo Nacional (Aruba),Roderick Lampe,,,normal,RSSSF
+2010-11-0105,Racing Club Aruba,Erik Santos,36,,normal,RSSSF
+2013-14-0103,Racing Club Aruba,Maurice Escalona,,,normal,RSSSF
+2013-14-0103,Britannia,Sebastian Montoya,,,normal,RSSSF
+2013-14-0103,Britannia,Luis Estrada,,,normal,RSSSF
+2015-16-0103,Racing Club Aruba,Ronald Gomez,45,,normal,RSSSF
+2015-16-0104,Racing Club Aruba,Jean-Luc Bergen,40,,normal,RSSSF
+2021-22-0103,Dakota,Camilo Peña,35,,normal,RSSSF
+2021-22-0103,Dakota,Sebastian Montoya,42,,normal,RSSSF
+2021-22-0103,Dakota,Fernando de Sousa,51,,penalti,RSSSF
+2021-22-0103,Dakota,Ricky Hodge,67,,normal,RSSSF
+2021-22-0103,Racing Club Aruba,Francis Albert,45,,normal,RSSSF
+2021-22-0103,Racing Club Aruba,Jhon Silva,90,,penalti,RSSSF
+2021-22-0104,Racing Club Aruba,Jean Luc Bergen,63,,penalti,RSSSF
+2021-22-0104,Racing Club Aruba,Jean Luc Bergen,74,,penalti,RSSSF
+2021-22-0104,Dakota,Fernando de Sousa,6,,normal,RSSSF
+2021-22-0104,Dakota,Fernando de Sousa,85,,normal,RSSSF
+2022-23-0001,Britannia,Stiven Melchor,84,,normal,RSSSF
+2022-23-0001,Britannia,Litmar Lacle,90,,normal,RSSSF
+2022-23-0001,Deportivo Nacional (Aruba),Devis Oliveros,14,,normal,RSSSF
+2022-23-0001,Deportivo Nacional (Aruba),Gendrick Meye,38,,normal,RSSSF
+2022-23-0001,Deportivo Nacional (Aruba),Fladimy Francois,49,,normal,RSSSF
+2022-23-0002,Independiente Porto Caravel,Miguel Vielma,22,,normal,RSSSF
+2022-23-0002,Estrella (Aruba),Egbert Tromp,84,,normal,RSSSF
+2022-23-0002,Estrella (Aruba),Joseluis Rodriquez,90,4,normal,RSSSF
+2022-23-0003,SC United,Olivier Engelen,60,,normal,RSSSF
+2022-23-0003,SC United,Antonio Fawcett,67,,normal,RSSSF
+2022-23-0003,SC United,Antonio Fawcett,69,,penalti,RSSSF
+2022-23-0003,Dakota,Owen van der Wĳne,24,,normal,RSSSF
+2022-23-0003,Dakota,Ricky Hodge,36,,normal,RSSSF
+2022-23-0003,Dakota,Ricky Hodge,55,,normal,RSSSF
+2022-23-0003,Dakota,Shermar Monticeuex,49,,normal,RSSSF
+2022-23-0003,Dakota,Daniel Briceño,74,,normal,RSSSF
+2022-23-0003,Dakota,Joshua Gross,76,,normal,RSSSF
+2022-23-0003,Dakota,Daryl Nelson,79,,normal,RSSSF
+2022-23-0003,Dakota,Camilo Peña,84,,penalti,RSSSF
+2022-23-0004,Racing Club Aruba,John Silva,25,,normal,RSSSF
+2022-23-0004,Racing Club Aruba,Mark Jacobs,42,,normal,RSSSF
+2022-23-0004,Racing Club Aruba,Francis van der Linden,77,,normal,RSSSF
+2022-23-0004,Atletico Santa Fe,Deffery Banton,11,,normal,RSSSF
+2022-23-0004,Atletico Santa Fe,Judah Gumbs,70,,normal,RSSSF
+2022-23-0005,Riverplate,Julnes Plet,23,,penalti,RSSSF
+2022-23-0005,Riverplate,Siljean Vrolĳk,29,,normal,RSSSF
+2022-23-0005,Riverplate,Carlos B Quandt,90,,normal,RSSSF
+2022-23-0005,Riverplate,Johndrick Kelly,90,,normal,RSSSF
+2022-23-0006,Deportivo Nacional (Aruba),Devis Oliveros,14,,normal,RSSSF
+2022-23-0006,Deportivo Nacional (Aruba),Fladimy Francois,53,,normal,RSSSF
+2022-23-0006,Deportivo Nacional (Aruba),Glenbert Croes,65,,normal,RSSSF
+2022-23-0006,Independiente Porto Caravel,Walter Rangel,87,,normal,RSSSF
+2022-23-0007,Dakota,Ricky Hodge,24,,normal,RSSSF
+2022-23-0007,Britannia,Stiven Melchor,14,,normal,RSSSF
+2022-23-0007,Britannia,Juel Balentien,36,,normal,RSSSF
+2022-23-0007,Britannia,Juel Balentien,63,,normal,RSSSF
+2022-23-0007,Britannia,Pieter Susebeek,47,,normal,RSSSF
+2022-23-0008,Atletico Santa Fe,Deffery Banton,1,,normal,RSSSF
+2022-23-0008,Atletico Santa Fe,Pudens Belzius,45,,normal,RSSSF
+2022-23-0009,SC United,Michael van der Lee,14,,normal,RSSSF
+2022-23-0009,SC United,Antonio Fawcett,22,,penalti,RSSSF
+2022-23-0009,SC United,Antonio Fawcett,68,,normal,RSSSF
+2022-23-0009,SC United,Gregory Gomez,34,,normal,RSSSF
+2022-23-0010,Estrella (Aruba),Melrick Dabian,29,,penalti,RSSSF
+2022-23-0010,Estrella (Aruba),Travis Faro,45,2,normal,RSSSF
+2022-23-0010,Racing Club Aruba,Daniel Lindscheer,17,,normal,RSSSF
+2022-23-0010,Racing Club Aruba,Albert Francis,84,,normal,RSSSF
+2022-23-0011,La Fama,Davidson Kaarsbaan,71,,normal,RSSSF
+2022-23-0012,Dakota,Camilo Peña,3,,normal,RSSSF
+2022-23-0012,Dakota,Camilo Peña,14,,normal,RSSSF
+2022-23-0012,Dakota,Camilo Peña,45,,normal,RSSSF
+2022-23-0012,Dakota,Ricky Hodge,16,,normal,RSSSF
+2022-23-0012,Dakota,Ricky Hodge,77,,normal,RSSSF
+2022-23-0012,Dakota,Randall Gross,73,,normal,RSSSF
+2022-23-0012,Dakota,Randall Gross,90,1,normal,RSSSF
+2022-23-0012,Dakota,Daryl Nelson,82,,normal,RSSSF
+2022-23-0013,Racing Club Aruba,John Silva,8,,normal,RSSSF
+2022-23-0013,Deportivo Nacional (Aruba),Ronaldo Valderrama,15,,penalti,RSSSF
+2022-23-0013,Deportivo Nacional (Aruba),Hugo Robert,30,,normal,RSSSF
+2022-23-0014,Estrella (Aruba),Trevor Faro,14,,normal,RSSSF
+2022-23-0015,Britannia,Stiven Melchor,36,,normal,RSSSF
+2022-23-0015,Riverplate,John-Rick Kelly,61,,normal,RSSSF
+2022-23-0015,Riverplate,Siljean Vrolĳk,90,,penalti,RSSSF
+2022-23-0016,Dakota,Ricky Hodge,58,,normal,RSSSF
+2022-23-0016,Racing Club Aruba,Daniel Linscheer,71,,normal,RSSSF
+2022-23-0016,Racing Club Aruba,Albert Francis,87,,penalti,RSSSF
+2022-23-0017,Estrella (Aruba),Trevor Faro,11,,normal,RSSSF
+2022-23-0018,Britannia,Pieter Susebeek,2,,normal,RSSSF
+2022-23-0018,Britannia,Stiven Melchor,43,,normal,RSSSF
+2022-23-0020,Riverplate,Albert Grovell,86,,normal,RSSSF
+2022-23-0020,Independiente Porto Caravel,Mairon Guitierrez,78,,normal,RSSSF
+2022-23-0020,Independiente Porto Caravel,Makanaki Tromp,81,,normal,RSSSF
+2022-23-0021,SC United,Oliver Engelen,59,,normal,RSSSF
+2022-23-0022,Racing Club Aruba,Daniel Linscheer,53,,normal,RSSSF
+2022-23-0022,Racing Club Aruba,Evander Nedd,64,,normal,RSSSF
+2022-23-0022,Racing Club Aruba,Francis v.d. Linden,88,,normal,RSSSF
+2022-23-0022,Racing Club Aruba,John Silva,89,,normal,RSSSF
+2022-23-0023,Dakota,Fernando De Sousa,51,,normal,RSSSF
+2022-23-0023,Dakota,Owen van der Wĳne,88,,normal,RSSSF
+2022-23-0023,Dakota,Daniel Briceño,90,,normal,RSSSF
+2022-23-0025,Estrella (Aruba),Trevor Farro,68,,normal,RSSSF
+2022-23-0025,Deportivo Nacional (Aruba),Glenbert Croes,11,,normal,RSSSF
+2022-23-0025,Deportivo Nacional (Aruba),Glenbert Croes,89,,normal,RSSSF
+2022-23-0025,Deportivo Nacional (Aruba),Fladimy Francois,48,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Daniel Linscheer,16,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Daniel Linscheer,39,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Daniel Linscheer,54,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,John Silva,19,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,John Silva,45,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Albert Francis,36,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Erik Santos,38,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Alexon Simmons,47,,normal,RSSSF
+2022-23-0026,Racing Club Aruba,Ludgenson de Cuba,82,,normal,RSSSF
+2022-23-0027,Riverplate,Shandrey Vrolĳk,7,,normal,RSSSF
+2022-23-0028,La Fama,Denrick Lopez,72,,normal,RSSSF
+2022-23-0029,Dakota,Ricky Hodge,50,,normal,RSSSF
+2022-23-0029,Dakota,Owen van der Wĳne,79,,normal,RSSSF
+2022-23-0029,Estrella (Aruba),Bryaden Koolman,60,,normal,RSSSF
+2022-23-0029,Estrella (Aruba),Trevor Faro,88,,normal,RSSSF
+2022-23-0029,Estrella (Aruba),Naibert Elisabeth,90,,normal,RSSSF
+2022-23-0030,Britannia,Pieter Susebeek,16,,normal,RSSSF
+2022-23-0030,Britannia,Pieter Susebeek,88,,normal,RSSSF
+2022-23-0030,Britannia,Joel Geerman,27,,normal,RSSSF
+2022-23-0030,Britannia,Juel Balentien,47,,normal,RSSSF
+2022-23-0030,Britannia,Juel Balentien,60,,normal,RSSSF
+2022-23-0030,Britannia,Stiven Melchor,69,,normal,RSSSF
+2022-23-0031,Estrella (Aruba),Trevor Faro,85,,normal,RSSSF
+2022-23-0031,Estrella (Aruba),Trevor Faro,90,,normal,RSSSF
+2022-23-0031,Riverplate,Marc Milrose,33,,penalti,RSSSF
+2022-23-0031,Riverplate,Shandrey Vrolĳk,63,,normal,RSSSF
+2022-23-0033,Racing Club Aruba,Daniel Linscheer,21,,normal,RSSSF
+2022-23-0033,Racing Club Aruba,Albert Francis,61,,normal,RSSSF
+2022-23-0033,Britannia,Pieter Susebeek,24,,normal,RSSSF
+2022-23-0034,Independiente Porto Caravel,Jean Marc Farro,9,,normal,RSSSF
+2022-23-0034,Independiente Porto Caravel,Marlon Andrea,85,,normal,RSSSF
+2022-23-0034,La Fama,Shanika Godoy,7,,normal,RSSSF
+2022-23-0034,La Fama,Denrick Lopez,36,,normal,RSSSF
+2022-23-0034,La Fama,Chrisler Cicilia,61,,normal,RSSSF
+2022-23-0035,Atletico Santa Fe,Kenroy Ranger,11,,normal,RSSSF
+2022-23-0035,Atletico Santa Fe,Kenroy Ranger,36,,normal,RSSSF
+2022-23-0035,Atletico Santa Fe,Kenroy Ranger,69,,normal,RSSSF
+2022-23-0035,Atletico Santa Fe,Kenroy Ranger,89,,normal,RSSSF
+2022-23-0035,Atletico Santa Fe,Judah Gumbs,59,,normal,RSSSF
+2022-23-0035,SC United,Antonio Fawcett,45,1,normal,RSSSF
+2022-23-0035,SC United,Ciaran Mac,45,2,normal,RSSSF
+2022-23-0036,Deportivo Nacional (Aruba),William Pardo,70,,normal,RSSSF
+2022-23-0036,Dakota,Camilo Peña,30,,normal,RSSSF
+2022-23-0036,Dakota,Ricky Hodge,73,,normal,RSSSF
+2022-23-0036,Dakota,Ricky Hodge,86,,normal,RSSSF
+2022-23-0036,Dakota,Ricky Hodge,90,2,normal,RSSSF
+2022-23-0037,Independiente Porto Caravel,Andrea Marlon,74,,normal,RSSSF
+2022-23-0037,Racing Club Aruba,Jhon Silva,7,,normal,RSSSF
+2022-23-0037,Racing Club Aruba,Daniel Linscheer,19,,normal,RSSSF
+2022-23-0037,Racing Club Aruba,Daniel Linscheer,79,,normal,RSSSF
+2022-23-0037,Racing Club Aruba,Jean-Luc Bergen,27,,normal,RSSSF
+2022-23-0037,Racing Club Aruba,Jean-Luc Bergen,52,,normal,RSSSF
+2022-23-0037,Racing Club Aruba,Albert Francis,72,,normal,RSSSF
+2022-23-0038,Britannia,Stiven Melchor,45,,normal,RSSSF
+2022-23-0038,Britannia,Pieter Susebeek,82,,penalti,RSSSF
+2022-23-0038,Britannia,Pieter Susebeek,86,,normal,RSSSF
+2022-23-0038,Atletico Santa Fe,Camilo Gomez,6,,normal,RSSSF
+2022-23-0038,Atletico Santa Fe,Kenroy Ranger,35,,normal,RSSSF
+2022-23-0038,Atletico Santa Fe,Belzius Pudens,76,,normal,RSSSF
+2022-23-0039,Riverplate,Carlos Quandt,78,,normal,RSSSF
+2022-23-0040,Dakota,Joshua Gross,27,,normal,RSSSF
+2022-23-0040,Dakota,Sebastian Montoya,35,,normal,RSSSF
+2022-23-0040,Dakota,Chrisler Cicilia,41,,contra,RSSSF
+2022-23-0040,Dakota,Ricky Hodge,58,,normal,RSSSF
+2022-23-0040,Dakota,Ricky Hodge,69,,normal,RSSSF
+2022-23-0040,Dakota,Owen van der Wĳne,78,,normal,RSSSF
+2022-23-0041,SC United,Alfredo Hernandez,40,,normal,RSSSF
+2022-23-0041,SC United,Antonio Jose Fawcett,65,,normal,RSSSF
+2022-23-0041,Estrella (Aruba),Travis Faro,72,,normal,RSSSF
+2022-23-0041,Estrella (Aruba),Norwin Werleman,77,,normal,RSSSF
+2022-23-0042,Dakota,Fernando de Sousa,15,,penalti,RSSSF
+2022-23-0042,Dakota,Camilo Peña,60,,normal,RSSSF
+2022-23-0042,Riverplate,Albert Grovell,20,,normal,RSSSF
+2022-23-0042,Riverplate,Carlos Quandt,55,,normal,RSSSF
+2022-23-0043,Atletico Santa Fe,Jair Farro,2,,normal,RSSSF
+2022-23-0043,Independiente Porto Caravel,Miguel Vielma,13,,normal,RSSSF
+2022-23-0043,Independiente Porto Caravel,Marlon Andrea,56,,normal,RSSSF
+2022-23-0044,Racing Club Aruba,Jhon Silva,79,,normal,RSSSF
+2022-23-0044,La Fama,Davidson Kaarsbaan,90,2,penalti,RSSSF
+2022-23-0045,Estrella (Aruba),Trevor Farro,49,,penalti,RSSSF
+2022-23-0045,Estrella (Aruba),Trevor Farro,78,,penalti,RSSSF
+2022-23-0045,Britannia,Pieter Susebeek,15,,normal,RSSSF
+2022-23-0045,Britannia,Pieter Susebeek,68,,normal,RSSSF
+2022-23-0045,Britannia,Stiven Rua,57,,normal,RSSSF
+2022-23-0046,Deportivo Nacional (Aruba),Glenbert Croes,15,,normal,RSSSF
+2022-23-0046,Deportivo Nacional (Aruba),Ronaldo Valderrama,17,,normal,RSSSF
+2022-23-0046,Deportivo Nacional (Aruba),Devis Oliveros,85,,normal,RSSSF
+2022-23-0046,Deportivo Nacional (Aruba),Devis Oliveros,88,,normal,RSSSF
+2022-23-0046,SC United,Ciaran Mac,57,,normal,RSSSF
+2022-23-0046,SC United,Dylan Ignacio,65,,normal,RSSSF
+2023-24-0082,Dakota,Over Garcia,18,,normal,RSSSF
+2023-24-0082,Britannia,Pieter Susebeek,16,,normal,RSSSF
