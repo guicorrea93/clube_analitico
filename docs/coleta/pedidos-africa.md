@@ -2169,3 +2169,75 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Gabão (GAB).
+
+## Recado de fim de coleta — com-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `com-1` (Campeonato Comorense): 34 edições de 1979/80 a 2025/26, todas com campeão (são os 34 títulos conhecidos da lista da RSSSF).
+   - 89 jogos, todos da RSSSF: 2 decididos fora de campo, 1 não jogado e 3 decididos nos pênaltis.
+   - 224 gols, 55 com autor; 0 cartões.
+   - 24 clubes, todos novos.
+   - Nenhum ano tem artilheiro. Não há lista da fase nacional, e a contagem dos gols com autor só daria empates de 1 gol.
+   - Fontes:
+     - RSSSF: a lista de campeões, com o vice só em 1992/93, e a fase nacional das páginas de temporada. De 1979/80 a 1998/99 não há página; de 2000/01 a 2005 as páginas só dão o campeão; 2006 tem só a final; de 2007 a 2025/26 estão todos os jogos.
+     - ogol (Campeonato das Ilhas Comores): os 33 jogos de 2016 a 2022/23, para conferir. Todos casaram, sem mando trocado e sem placar diferente.
+     - Wikipédia: a lista de campeões do artigo en e o palmarès do fr, como 2ª e 3ª fontes do campeão; os artigos de temporada en de 2016 a 2019, como 3ª fonte da tabela.
+2. **Commit:** o deste recado (`Coleta Comores (com-1): 34 edições, 89 jogos`).
+3. **Teste de carga:** `com-1: 34 edições, 89 jogos, 24 clubes novos -> OK` (numa cópia do banco base, com o `coleta/comum-africa/testar_carga.py`).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `com-1`; **país novo: COM (Comores, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas** com rótulos mistos, como na lista da RSSSF:
+     - duas metades até 2003/04 (com buracos: só os anos com campeão conhecido);
+     - ano civil de 2005 a 2019;
+     - duas metades de 2019/20 a 2025/26 (as páginas dizem "Championnat des Comores 2020" ... "2026");
+     - a 2019 (junho de 2019) e a 2019/20 (setembro de 2020) são edições diferentes;
+     - nas edições de duas metades, as datas caem no ano do fim;
+   - **13 edições sem jogos**, só com o campeão: de 1979/80 a 2005 (a 1992/93 também com o vice, o Faigaffe Club);
+   - é só a **fase nacional**, o torneio entre os campeões das três ilhas:
+     - 2006: só a final (edição incompleta);
+     - 2007 e 2008: semifinais e final; em 2007 também a disputa do 3º lugar, dada ao Ngazi Sport;
+     - de 2009 a 2018: turno e returno entre 3 clubes;
+     - 2013: ida e volta entre 2 clubes (o Mwali não teve representante);
+     - de 2019 a 2025/26: turno único entre 3 clubes;
+   - **2018**: 3 pontos tirados do Fomboni FC e do Volcan Club (ajuste_pontos -3) e o desempate do título dado 0-3 ao Volcan;
+   - 3 pontos por vitória em todas as edições; a coluna `regiao` dos clubes é a ilha (Ngazidja, Ndzuani ou Mwali).
+5. **Decisões tomadas:** o escopo e as decisões do Guilherme (23/12, opção A em todas):
+   - os anos "not known" ficam de fora, inclusive 1997/98 (a Wikipédia e o ogol dão a US Zilimadjou);
+   - 2003/04: Belle Lumière, como na lista da RSSSF (a página como04, a Wikipédia en e o ogol dão o Elan Club);
+   - 1992/93: US Zilimadjou, com a nota "unclear whether 1993 title was official";
+   - 2005: só o campeão (Coin Nord), sem a "Coupe de Champions 2005";
+   - só a fase nacional; a 1999/00 fica de fora;
+   - 2006 entra com o único jogo, como incompleta;
+   - 2018 entra com a dedução e com o desempate;
+   - rótulos da RSSSF.
+
+   Pela mesma regra, a disputa do 3º lugar de 2007 entra como W.O. para o Ngazi (`CORRIGE`); o 1-0 de campo fica na observação.
+
+   Identidade:
+   - Apache = Apaches Club; Komorozine = AS Komorozine = Comorozine; Djabal FC = Djabal Club = Tout Puissant Djabal; Fomboni Club = Fomboni FC; Ngazi Sport = Ngazi Sports;
+   - o Etoile du Sud é de Foumbouni (Ngazidja), não do Fomboni (a Wikipédia en confunde os dois);
+   - nomes genéricos ou repetidos levam a cidade, sem colisão hoje: Coin Nord de Mitsamiouli, Etoile du Sud de Foumbouni, Etoile d'Or de Mirontsy, Etoile du Centre de Salamani, Ngazi Sport de Mirontsy (há um Ngazi em Ngazidja), FCN Espoir de Nioumachoua, Ouragan Club de Bangoma, Belle Lumière de Djoiezi, Volcan Club de Moroni, Elan Club de Mitsoudjé, Apaches Club de Mitsamiouli, Komorozine de Domoni e Steal Nouvel de Sima.
+
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1979/80 a 2005: a RSSSF não tem página até 1998/99, e de 1999/00 a 2005 as páginas não trazem jogos da fase nacional (o torneio de 2003/04, em Moroni em julho de 2004, não tem resultados);
+   - os outros jogos de 2006: o Elan Club, campeão de Ngazidja, é citado mas não aparece jogando;
+   - os campeões de 13 temporadas ("not known");
+   - o placar dado na disputa do 3º lugar de 2007;
+   - quase todos os autores dos gols (55 de 224) e os cartões;
+   - os estádios: vêm no cabeçalho da data e não foram lidos.
+
+   Fonte que resolveria: o arquivo da Fédération de Football des Comores ou a imprensa (Al-Watwan).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2003/04: o campeão (lista da RSSSF x página como04, Wikipédia en e ogol);
+   - 1992/93: título talvez não oficial;
+   - 2005: Coin Nord x "other sources: Elan Club or Chirazienne", e a Coupe de Champions;
+   - 2007: o 3º lugar dado ao Ngazi;
+   - 2008: o 3º e o 4º calculados (Fomboni e Ouragan); o Mwali, como sede, teve 2 clubes;
+   - 2018: a dedução e o desempate;
+   - 2013: só 2 clubes;
+   - a identidade do Etoile du Sud de Foumbouni (a en liga "Étoile du Sud de Fomboni") e do Ngazi Sport de Mirontsy.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Comores (COM).

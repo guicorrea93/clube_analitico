@@ -1,0 +1,47 @@
+[
+{
+"id": "9975320",
+"data": "2023-06-14",
+"hora": null,
+"mandante": "Fomboni Club",
+"visitante": "Djabal Club",
+"mandante_id": "101222",
+"visitante_id": "82919",
+"gols_mandante": 1,
+"gols_visitante": 4,
+"resultado": "1-4",
+"fase": "C",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2023-06-14-fomboni-club-djabal-club/9975320"
+},
+{
+"id": "9975321",
+"data": "2023-06-16",
+"hora": null,
+"mandante": "Steal Nouvel",
+"visitante": "Fomboni Club",
+"mandante_id": "115590",
+"visitante_id": "101222",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "C",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2023-06-16-steal-nouvel-fomboni-club/9975321"
+},
+{
+"id": "9975322",
+"data": "2023-06-18",
+"hora": null,
+"mandante": "Steal Nouvel",
+"visitante": "Djabal Club",
+"mandante_id": "115590",
+"visitante_id": "82919",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "C",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2023-06-18-steal-nouvel-djabal-club/9975322"
+}
+]

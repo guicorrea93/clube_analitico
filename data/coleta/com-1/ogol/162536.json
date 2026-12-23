@@ -1,0 +1,47 @@
+[
+{
+"id": "8563433",
+"data": "2021-08-21",
+"hora": null,
+"mandante": "Ngazi",
+"visitante": "FCN Espoir",
+"mandante_id": "224540",
+"visitante_id": "269866",
+"gols_mandante": 3,
+"gols_visitante": 2,
+"resultado": "3-2",
+"fase": "R1",
+"rodada": 1,
+"url": "https://www.ogol.com.br/jogo/2021-08-21-ngazi-fcn-espoir/8563433"
+},
+{
+"id": "8563434",
+"data": "2021-08-23",
+"hora": null,
+"mandante": "FCN Espoir",
+"visitante": "US Zilimadjou",
+"mandante_id": "269866",
+"visitante_id": "101708",
+"gols_mandante": 0,
+"gols_visitante": 3,
+"resultado": "0-3",
+"fase": "R2",
+"rodada": 2,
+"url": "https://www.ogol.com.br/jogo/2021-08-23-fcn-espoir-us-zilimadjou/8563434"
+},
+{
+"id": "8563435",
+"data": "2021-08-25",
+"hora": null,
+"mandante": "US Zilimadjou",
+"visitante": "Ngazi",
+"mandante_id": "101708",
+"visitante_id": "224540",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "R3",
+"rodada": 3,
+"url": "https://www.ogol.com.br/jogo/2021-08-25-us-zilimadjou-ngazi/8563435"
+}
+]

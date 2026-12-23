@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3588 (3516 com placar); **gols:** 8317; **gols com autor:** 79 (1%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 488 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** dcbea6b9.
 - **Observação da competição:** Campeonato nacional do Gabão (Championnat National, Championnat National Professionnel, National Foot 1) de 1977/78 a 2026, como a lista de campeões da RSSSF: 47 edições, 44 com campeão (1997, 2020 e 2022/23 abandonadas, sem campeão). A era regional do Championnat de l'Estuaire (1966/67 a 1976/77) fica de fora. De 1977/78 a 1983/84, a fase final entre os campeões provinciais.
 
 ## 2. Edições, fontes e regras

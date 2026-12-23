@@ -1,0 +1,56 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2009-0002,Apaches Club de Mitsamiouli,Omar Minihadji,,,normal,RSSSF
+2009-0002,Apaches Club de Mitsamiouli,Adinane Moumine,,,normal,RSSSF
+2009-0002,Apaches Club de Mitsamiouli,Adinane Moumine,,,normal,RSSSF
+2009-0005,Apaches Club de Mitsamiouli,Omar Minihadji,5,,normal,RSSSF
+2009-0005,Apaches Club de Mitsamiouli,Omar Minihadji,46,,normal,RSSSF
+2009-0005,Apaches Club de Mitsamiouli,Adinane Moumine,90,4,normal,RSSSF
+2009-0006,Apaches Club de Mitsamiouli,Ahmad Rajab,15,,normal,RSSSF
+2009-0006,Apaches Club de Mitsamiouli,Saïd Maoulida,38,,normal,RSSSF
+2009-0006,Apaches Club de Mitsamiouli,Saïd Maoulida,46,,normal,RSSSF
+2009-0006,Apaches Club de Mitsamiouli,Andhum Ali,44,,normal,RSSSF
+2009-0006,Apaches Club de Mitsamiouli,Abdoul-Anziz Ahmed,54,,normal,RSSSF
+2009-0006,Belle Lumière de Djoiezi,Abdoulfahou Kadafi,,,normal,RSSSF
+2009-0006,Belle Lumière de Djoiezi,Damine Abdoulhaniou,,,normal,RSSSF
+2009-0006,Belle Lumière de Djoiezi,Bakir,75,,normal,RSSSF
+2010-0001,Elan Club de Mitsoudjé,Moustakim Mmadi,,,normal,RSSSF
+2010-0001,Fomboni FC,Chadida Mmadi Mbalia,,,normal,RSSSF
+2010-0002,Elan Club de Mitsoudjé,Mohamed Moegni,,,normal,RSSSF
+2010-0002,Elan Club de Mitsoudjé,Inzdine Ali Mbaé,,,normal,RSSSF
+2010-0003,Fomboni FC,Nasser Boura,,,normal,RSSSF
+2010-0003,Komorozine de Domoni,Youssouf Djabir,,,normal,RSSSF
+2010-0003,Komorozine de Domoni,Jeandonné Rakoto,,,normal,RSSSF
+2010-0004,Fomboni FC,Rasolomon Dieudonné Paul,,,normal,RSSSF
+2010-0004,Elan Club de Mitsoudjé,Mohamed Moegni,,,normal,RSSSF
+2010-0004,Elan Club de Mitsoudjé,Abdoulkarim Sandjema,,,normal,RSSSF
+2010-0005,Komorozine de Domoni,Youssouf Djabir,,,normal,RSSSF
+2010-0005,Komorozine de Domoni,Jeandonné Rakoto,,,normal,RSSSF
+2010-0005,Elan Club de Mitsoudjé,Moustakim Mmadi,,,normal,RSSSF
+2010-0005,Elan Club de Mitsoudjé,Mahamoud Mohamed,,,normal,RSSSF
+2011-0001,Steal Nouvel de Sima,Miki,,,normal,RSSSF
+2011-0003,Coin Nord de Mitsamiouli,Moussa Ali,,,normal,RSSSF
+2011-0003,Coin Nord de Mitsamiouli,Moussa Ali,,,normal,RSSSF
+2011-0004,Coin Nord de Mitsamiouli,Djamal,,,normal,RSSSF
+2011-0004,Coin Nord de Mitsamiouli,Mahamoud Koné,,,normal,RSSSF
+2012-0001,Fomboni FC,Kassim Ahmed,28,,contra,RSSSF
+2012-0001,Steal Nouvel de Sima,"Ibrahim Soualimane ""Olmeta""",31,,normal,RSSSF
+2012-0001,Steal Nouvel de Sima,Kassim Ahmed,36,,normal,RSSSF
+2013-0001,Komorozine de Domoni,Jeandonné Rakoto,85,,normal,RSSSF
+2013-0001,Enfants des Comores,Hakim,50,,normal,RSSSF
+2013-0002,Komorozine de Domoni,Rakotonirina Jean,73,,normal,RSSSF
+2018-0006,Fomboni FC,Saïd Abdallah Sadad,2,,normal,RSSSF
+2018-0006,Volcan Club de Moroni,Nabil Ali Mchangama,56,,normal,RSSSF
+2020-21-0001,Ngazi Sport de Mirontsy,Immadoudine Ben Ali Soufiane,6,,normal,RSSSF
+2020-21-0001,Ngazi Sport de Mirontsy,Antoisse Naïmdine,50,,normal,RSSSF
+2020-21-0001,Ngazi Sport de Mirontsy,Mohamed Anzilène,83,,normal,RSSSF
+2020-21-0001,FCN Espoir de Nioumachoua,Tinah Claude Aimé Randriamanantena,28,,normal,RSSSF
+2020-21-0001,FCN Espoir de Nioumachoua,Hachimo Hamidouna,56,,normal,RSSSF
+2020-21-0002,US Zilimadjou,Nassim Ali Mchangama,37,,normal,RSSSF
+2020-21-0002,US Zilimadjou,Patrick Malbrouk,42,,normal,RSSSF
+2020-21-0002,US Zilimadjou,Hachim Abdou,90,1,normal,RSSSF
+2020-21-0003,US Zilimadjou,Mohamed Youssouf,1,,normal,RSSSF
+2020-21-0003,Ngazi Sport de Mirontsy,Fadhula Corin Batomanga,18,,normal,RSSSF
+2021-22-0001,Volcan Club de Moroni,Misbahou Mohamed,12,,normal,RSSSF
+2021-22-0002,Volcan Club de Moroni,Fayad Fahar,14,,normal,RSSSF
+2023-24-0001,US Zilimadjou,Nassurdine Hadji Idari,44,,normal,RSSSF
+2023-24-0001,US Zilimadjou,Soulaimana Mohamed,46,,normal,RSSSF

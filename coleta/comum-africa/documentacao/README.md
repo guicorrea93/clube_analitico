@@ -23,10 +23,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | sim | cc1fde25 | 20 | [lby-1](lby-1.md) |
 | Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 27 | [cgo-1](cgo-1.md) |
 | Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 27 | [zam-1](zam-1.md) |
-| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | não | 529901ab | 18 | [gui-1](gui-1.md) |
-| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | não | eed56045 | 20 | [mtn-1](mtn-1.md) |
-| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | não | 1b976e58 | 16 | [bot-1](bot-1.md) |
-| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | não | ecd6e9c8 | 24 | [sen-1](sen-1.md) |
+| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | sim | 529901ab | 18 | [gui-1](gui-1.md) |
+| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | sim | eed56045 | 20 | [mtn-1](mtn-1.md) |
+| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | sim | 1b976e58 | 16 | [bot-1](bot-1.md) |
+| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | sim | ecd6e9c8 | 24 | [sen-1](sen-1.md) |
 | Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | dfcdbe1c | 0 | [ken-1](ken-1.md) |
 | Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | 7258a226 | 0 | [uga-1](uga-1.md) |
 | Campeonato Moçambicano | 49 (1976–2026) | 2 | 5164 | 91 | 0 | 89 | 32 / 1 | não | bd42ba16 | 0 | [moz-1](moz-1.md) |
@@ -36,7 +36,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | 18006a11 | 0 | [bfa-1](bfa-1.md) |
 | Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | ce8cd037 | 0 | [cpv-1](cpv-1.md) |
 | Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | 180e9d4c | 0 | [ben-1](ben-1.md) |
-| Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | — | 0 | [gab-1](gab-1.md) |
+| Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | dcbea6b9 | 0 | [gab-1](gab-1.md) |
+| Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | — | 0 | [com-1](com-1.md) |
 
 ## Pendências de todas as competições
 
@@ -203,6 +204,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **gab-1:** Divergências que ficam (sem terceira fonte): 2001 (a tabela do jornal não fecha com os jogos em 10 clubes; a tabela da RSSSF dos jogos conhecidos e deduzidos não fecha em 4), 2002 (falta o 2º jogo JS Libreville x US Bitam; gols do AO Evizo e do Aigles de Bélinga) e 2006 (um jogo a mais do Stade Mandji e um a menos do Sogéa FC). 2008/09 pela tabela da LINAF: as 5 derrotas de 0-3 dadas ao Mangasport, que a FEGAFOOT revogou; a tabela da FEGAFOOT fica fora.
 - **gab-1:** Artilheiros com duas fontes em 5 anos: 1985/86, 1987/88, 2001, 2007/08 e 2015/16 (COD1-009; 1977/78 diverge). Autores em 79 gols; cartões, nenhum. A lista de campeões da Wikipédia en bate com a da RSSSF nos 44 anos com campeão (1997 diverge). O ogol casa 765 jogos em 8 edições, sem nenhum com o mando trocado.
 - **gab-1:** Identidade a conferir: FC 105 = ASMO = Football Canon 105; JAC = AS OPRAG (o AS Douanes de 1989/90 e 1990/91 separado); Mbilinga FC = Shellsport FC; O'Mbilia Nzami = USM; Delta Téléstar = Delta Sports FC = AS OPT = Gabon Télécom FC = En Avant Estuaire FC; JS Libreville = Ndella Energie; Stade Mandji = Royal FC (2005); Sogéa FC = Faucons FC; AS Pélican = Lambaréné AC; Vautour Club Mangoungou (o de 1977/78 a 1988/89 e o de 2022/23 em diante, ligados só pelo nome); separados o CF Mounana (Libreville) e o ASCM (Moanda), o Stade Mandji e o Olympique de Mandji, o US Oyem e o Oyem AC (o ogol junta os dois em 2025/26). Nome com o país: AS Douanes (Gabão), porque o da mtn-1 e o da nig-1 já existem.
+- **com-1:** 1979/80 a 2005 só com o campeão da lista da RSSSF (13 edições). De 1979/80 a 1998/99 a RSSSF não tem página; de 1999/00 a 2005 as páginas não trazem jogos da fase nacional. 2006 só com a final (o Elan Club, campeão de Ngazidja, é citado mas não aparece jogando). As 13 temporadas com o campeão "not known" ficam de fora. Fonte que resolveria: o arquivo da Fédération de Football des Comores ou a imprensa (Al-Watwan).
+- **com-1:** Decisões do Guilherme (23/12, opção A em todas): os anos "not known" ficam de fora, inclusive 1997/98 (a Wikipédia e o ogol dão a US Zilimadjou); 2003/04 com a Belle Lumière; 1992/93 com a nota "unclear whether 1993 title was official"; 2005 só com o campeão, sem a Coupe de Champions; só a fase nacional; 1999/00 fora; 2006 incompleta; 2018 com a dedução e o desempate; rótulos da RSSSF.
+- **com-1:** Campeões a conferir: em 2003/04 a lista da RSSSF e a Wikipédia fr dão a Belle Lumière, e a página como04 da própria RSSSF, a Wikipédia en e o ogol dão o Elan Club. Em 1998/99 a Wikipédia fr e a pt não dão campeão. Em 2005 a página diz "other sources: Elan Club or Chirazienne".
+- **com-1:** 2007: a disputa do 3º lugar (Fomboni Club 1-0 Ngazi Sport em campo) foi dada ao Ngazi, sem placar dado, e entra como W.O. pelo CORRIGE. 2008 não teve disputa do 3º lugar: o 3º e o 4º são calculados. 2018 entra com a dedução de 3 pontos dos dois primeiros e o desempate dado 0-3 ao Volcan.
+- **com-1:** Artilheiros: nenhum. Não há lista da fase nacional (a da Wikipédia en, de 2022–23, é da liga de Ngazidja), e a contagem dos gols com autor só daria empates de 1 gol. Autores dos gols em 55 de 224 gols; cartões, nenhum. Os estádios vêm no cabeçalho da data e não foram lidos.
+- **com-1:** Identidade a conferir: o Etoile du Sud de Foumbouni (a Wikipédia en liga o artigo "Étoile du Sud de Fomboni") e o Ngazi Sport de Mirontsy (há um Ngazi de Mvuni em Ngazidja). O ogol bate nos 33 jogos de 2016 a 2022/23, sem mando trocado e sem placar diferente.
 
 ## Próximas competições
 

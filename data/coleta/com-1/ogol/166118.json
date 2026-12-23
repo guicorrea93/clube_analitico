@@ -1,0 +1,47 @@
+[
+{
+"id": "8748604",
+"data": "2022-06-20",
+"hora": null,
+"mandante": "Steal Nouvel",
+"visitante": "Volcan Club",
+"mandante_id": "115590",
+"visitante_id": "56633",
+"gols_mandante": 0,
+"gols_visitante": 1,
+"resultado": "0-1",
+"fase": "R1",
+"rodada": 1,
+"url": "https://www.ogol.com.br/jogo/2022-06-20-steal-nouvel-volcan-club/8748604"
+},
+{
+"id": "8748605",
+"data": "2022-06-23",
+"hora": null,
+"mandante": "Fomboni Club",
+"visitante": "Volcan Club",
+"mandante_id": "101222",
+"visitante_id": "56633",
+"gols_mandante": 0,
+"gols_visitante": 1,
+"resultado": "0-1",
+"fase": "R2",
+"rodada": 2,
+"url": "https://www.ogol.com.br/jogo/2022-06-23-fomboni-club-volcan-club/8748605"
+},
+{
+"id": "8748606",
+"data": "2022-06-26",
+"hora": null,
+"mandante": "Fomboni Club",
+"visitante": "Steal Nouvel",
+"mandante_id": "101222",
+"visitante_id": "115590",
+"gols_mandante": 0,
+"gols_visitante": 2,
+"resultado": "0-2",
+"fase": "R3",
+"rodada": 3,
+"url": "https://www.ogol.com.br/jogo/2022-06-26-fomboni-club-steal-nouvel/8748606"
+}
+]

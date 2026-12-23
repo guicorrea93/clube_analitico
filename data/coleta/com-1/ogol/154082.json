@@ -1,0 +1,47 @@
+[
+{
+"id": "7960911",
+"data": "2020-09-01",
+"hora": null,
+"mandante": "US Zilimadjou",
+"visitante": "FC Ouani",
+"mandante_id": "101708",
+"visitante_id": "102535",
+"gols_mandante": 1,
+"gols_visitante": 0,
+"resultado": "1-0",
+"fase": "R1",
+"rodada": 1,
+"url": "https://www.ogol.com.br/jogo/2020-09-01-us-zilimadjou-fc-ouani/7960911"
+},
+{
+"id": "7960912",
+"data": "2020-09-03",
+"hora": null,
+"mandante": "Fomboni Club",
+"visitante": "US Zilimadjou",
+"mandante_id": "101222",
+"visitante_id": "101708",
+"gols_mandante": 1,
+"gols_visitante": 2,
+"resultado": "1-2",
+"fase": "R2",
+"rodada": 2,
+"url": "https://www.ogol.com.br/jogo/2020-09-03-fomboni-club-us-zilimadjou/7960912"
+},
+{
+"id": "7960913",
+"data": "2020-09-05",
+"hora": null,
+"mandante": "FC Ouani",
+"visitante": "Fomboni Club",
+"mandante_id": "102535",
+"visitante_id": "101222",
+"gols_mandante": 0,
+"gols_visitante": 2,
+"resultado": "0-2",
+"fase": "R3",
+"rodada": 3,
+"url": "https://www.ogol.com.br/jogo/2020-09-05-fc-ouani-fomboni-club/7960913"
+}
+]

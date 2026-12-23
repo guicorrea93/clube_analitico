@@ -106,7 +106,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 29 | — | 71 | Cabo Verde (CPV) | `cpv-1` | pronto |
 | 30 | — | 85 | Benin (BEN) | `ben-1` | pronto |
 | 31 | — | 87 | Gabão (GAB) | `gab-1` | pronto |
-| 32 | — | 105 | Comores (COM) | `com-1` | **próximo** |
+| 32 | — | 105 | Comores (COM) | `com-1` | pronto |
 | 33 | — | 107 | Gâmbia (GAM) | `gam-1` |  |
 | 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` |  |
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` |  |
@@ -162,7 +162,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `bfa-1` Burquinense | 64 (1960/61–2025/26) | 5.502 | 48 | "Coleta Burkina Faso (bfa-1)..." (23/12; teste OK) | sim (23/12) |
 | `cpv-1` Cabo-Verdiano | 45 (1976–2026) | 989 | 68 | "Coleta Cabo Verde (cpv-1)..." (23/12; teste OK) | sim (23/12) |
 | `ben-1` Beninense | 49 (1969–2025/26) | 5.708 | 61 | "Coleta Benin (ben-1)..." (23/12; teste OK) | sim (23/12) |
-| `gab-1` Gabonês | 47 (1977/78–2026) | 3.588 | 67 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `gab-1` Gabonês | 47 (1977/78–2026) | 3.588 | 67 | "Coleta Gabão (gab-1)..." (23/12; teste OK) | sim (23/12) |
+| `com-1` Comorense | 34 (1979/80–2025/26) | 89 | 24 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -252,7 +253,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13r. `gab-1` (Gabão): escopo aprovado pelo Guilherme em 23/12 (1977/78 a 2026, 47 edições: 44 campeões e 1997, 2020 e
     2022/23 sem campeão; o Championnat de l'Estuaire, 1966/67 a 1976/77, fora; de 1977/78 a 1983/84 só a fase final;
     opção A em todas as decisões). Pacote pronto em 23/12 (teste de carga OK; recado no fim de
-    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `com-1` (Comores): escopo antes.
+    `docs/coleta/pedidos-africa.md`); no GitHub (dcbea6b9).
+13s. `com-1` (Comores): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. Vai de 1979/80 a 2025/26:
+    34 edições, todas com campeão (os títulos conhecidos da lista da RSSSF). Ficam fora os anos "not known", inclusive
+    1997/98. Só a fase nacional, o torneio entre os campeões das ilhas; de 1979/80 a 2005 só o campeão; 2003/04 com a
+    Belle Lumière. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit
+    e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -510,6 +516,50 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Comores (`com-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):**
+  - a fase nacional do campeonato, o torneio entre os campeões das ilhas de Ngazidja, Ndzuani e Mwali, como na lista da RSSSF (`tablesc/comochamp.html`, "Number of Known Titles (34)");
+  - 34 edições, de 1979/80 a 2025/26, todas com campeão;
+  - rótulos como na lista: duas metades até 2003/04, ano civil de 2005 a 2019 e duas metades de 2019/20 em diante (as páginas de 2020 a 2026 dizem "Championnat des Comores 2020" ... "2026");
+  - fora: os 13 anos com o campeão "not known" (1980/81 a 1984/85, 1986/87 a 1988/89, 1993/94, 1996/97, 1997/98, 1999/00 e 2002/03), a 2026/27, as ligas das ilhas, a Coupe des Comores e os torneios.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - os anos "not known" ficam de fora;
+  - 1997/98 fica de fora: a Wikipédia en, fr e pt e o ogol dão a US Zilimadjou, talvez o título de Ngazidja;
+  - 2003/04: Belle Lumière, pela lista da RSSSF e pela Wikipédia fr (a página como04, a en e o ogol dão o Elan Club);
+  - 1992/93: US Zilimadjou, com a nota "unclear whether 1993 title was official";
+  - 2005: só o campeão (Coin Nord), sem a "Coupe de Champions 2005";
+  - só a fase nacional;
+  - 1999/00 fica de fora (é uma tabela parcial de Ngazidja);
+  - 2006 entra com o único jogo, a final, como `incompleta`;
+  - 2018 entra com a dedução de 3 pontos e com o desempate dado 0-3;
+  - rótulos da RSSSF.
+- **Leitura:**
+  - trechos pela seção da página (`ler_rsssf.secao` e `FIM_SEMPRE`);
+  - de 1979/80 a 2005 não há jogos, só o campeão (o que a página diz vai na `obs`);
+  - fases pelo `FASES`: Semifinal, Disputa do 3º lugar, Desempate do título e Final; em 2013, "First Leg" = Final (`Edicao.fases`);
+  - 3 pontos por vitória em todas as edições;
+  - nas edições de duas metades, as datas vão para o ano do fim (`ler_rsssf.ler`);
+  - o artilheiro pela contagem só entra com 2 gols ou mais (`importar.py`): nas edições de 2 ou 3 jogos, o "artilheiro" de 1 gol era o empate de todos os que marcaram.
+- **Casos especiais (`explicacoes.py`):**
+  - 2007: a disputa do 3º lugar foi dada ao Ngazi, sem placar dado (`CORRIGE`);
+  - 2008: 4 clubes (o Mwali, como sede, teve dois); o 3º e o 4º são calculados;
+  - 2016: Fomboni x Steal Nouvel não foi jogado ("n/p");
+  - 2018: a tabela tira 3 pontos dos dois primeiros; o Volcan fica em 1º pelo desempate.
+- **Identidade** (ver `clubes_com.py`):
+  - Apache = Apaches; Komorozine = AS Komorozine = Comorozine; Djabal FC = Tout Puissant Djabal = Djabal Club; Fomboni Club = Fomboni FC;
+  - o Etoile du Sud é de Foumbouni, não do Fomboni;
+  - a região é a ilha;
+  - nomes genéricos ou repetidos levam a cidade (Coin Nord de Mitsamiouli, Etoile d'Or de Mirontsy, Ngazi Sport de Mirontsy, FCN Espoir de Nioumachoua...), sem colisão hoje.
+- **ogol** ("Campeonato das Ilhas Comores", `ogol.com.br/competicao/campeonato-das-ilhas-comores/3262`; o seletor vem da página da edição 2023, `/edicao/-/184181`):
+  - os rótulos são os da RSSSF até 2019 e depois o ano do fim ("2020" = 2019/20: `_OGOL_ROTULO`);
+  - a 2ª entrada "2020" (154181) é a liga da Somália e fica de fora;
+  - só tem jogos de 2016 a 2022/23: 33, todos casados, sem mando trocado e sem placar diferente;
+  - devolve com frequência outra competição ou a página "Competições" (o `baixar_ogol` confere e tenta de novo).
+- **Wikipédia:**
+  - a lista "Previous winners" do artigo en "Comoros Premier League": 2ª fonte do campeão, bate em 33 de 34 (2003/04 diverge);
+  - o palmarès do artigo fr "Championnat des Comores de football": 3ª fonte, com o vice; bate em 33 de 34 (1998/99 sem campeão);
+  - os artigos de temporada en de 2016 a 2019: 3ª fonte da tabela (nos de 2018 e 2019 vale só a seção "National championship").
 
 **Gabão (`gab-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o Championnat National desde a primeira edição jogada (1977/78), como a parte "Championnat National" da lista da RSSSF (`tablesg/gabchamp.html`, "Number of Titles (since 1977; 44)"). São 47 edições: 44 com campeão e 3 sem (1997, 2020 e 2022/23, abandonadas).
@@ -1231,6 +1281,29 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Comores):**
+- **Lista e páginas:**
+  - a lista é `tablesc/comochamp.html`: vale o bloco "Champions Comoros" até as notas "[*1]"; os campeões das três ilhas, que vêm depois, ficam de fora;
+  - o vice só aparece em 1992/93 ("; Faigaffe Club (Ouani) runners-up");
+  - as páginas de temporada vão de `como00` a `como09` e de `como2010` a `como2026`; de 1979/80 a 1998/99 não há página;
+  - a `como93` existe, mas só tem um jogo da liga de Ngazidja;
+  - a `como2020` é a 2019/20, e assim por diante até a `como2026`, que é a 2025/26.
+- **Codificação:** as páginas de 2011, 2013, 2014, 2016 e 2017 vêm em UTF-16 com BOM (o `rsssf_africa.texto` já lê); as outras vêm em latin-1.
+- **Começo e fim da fase nacional:**
+  - começa no título: "Championship" (2006), "Championship 2007", "Championship 2008", "Championnat des Comores 2009" ... "2026" e "Phase Nationale" (2009);
+  - de 2009 em diante o topo repete os títulos num índice: vale o último dos 45 primeiros (a página de 2024 põe antes os "Jeux des Comores 2024");
+  - acaba na Coupe des Comores, nas copas e ligas das ilhas ("Regional Leagues"; "Mwali (Mohéli)" em 2008), na Super Coupe e nos torneios;
+  - "Ngazidja Stage", "Mwali Stage" e "Ndzuani Stage" (2010) são da fase nacional: dizem a sede de cada jogo.
+- **Tabelas:**
+  - na maioria dos anos a tabela final aparece duas vezes, antes e depois dos jogos: conta uma vez;
+  - em 2018 a 2ª linha vem sem posição (empate no 1º, com "[-3]").
+- **Outras leituras:**
+  - os autores dos gols às vezes continuam por duas ou três linhas (2009): o `_limpa` junta;
+  - "Etoile d'Or" vira "Etoile d Or": o leitor comum recusava o mandante com apóstrofo;
+  - "Third Place Match" é a disputa do 3º lugar e "Championship Playoff" (2018) é o desempate do título;
+  - "[awarded to Ngazi; originally 1-0 ...]" (2007) não tem o placar dado: o leitor comum tomava o 1-0 pelo placar oficial (`CORRIGE`).
+- **Datas:** a fase nacional é jogada dentro de um ano (de junho a dezembro). Nas edições de duas metades, o ano das datas é o do fim.
 
 **RSSSF (Gabão):**
 - **Páginas:** `gab78` a `gab92` são 1977/78 a 1991/92 (o ano do fim); `gab93` a `gab06` são 1993 a 2006; `gab07` a `gab09` são 2006/07 a 2008/09; de `gab2010` em diante, o ano do fim (`gab2015` é a 2015 e `gab2016` é a 2015/16). A `gab2021` não existe; a `gab77` e a `gab2024` são baixadas e ficam fora.

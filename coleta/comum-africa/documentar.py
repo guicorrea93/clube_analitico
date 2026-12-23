@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -601,6 +601,28 @@ PENDENCIAS: dict[str, list[str]] = {
         "2022/23 em diante, ligados só pelo nome); separados o CF Mounana (Libreville) e o ASCM (Moanda), o Stade "
         "Mandji e o Olympique de Mandji, o US Oyem e o Oyem AC (o ogol junta os dois em 2025/26). Nome com o país: AS"
         " Douanes (Gabão), porque o da mtn-1 e o da nig-1 já existem.",
+    ],
+    "com-1": [
+        "1979/80 a 2005 só com o campeão da lista da RSSSF (13 edições). De 1979/80 a 1998/99 a RSSSF não tem página;"
+        " de 1999/00 a 2005 as páginas não trazem jogos da fase nacional. 2006 só com a final (o Elan Club, campeão "
+        "de Ngazidja, é citado mas não aparece jogando). As 13 temporadas com o campeão \"not known\" ficam de fora. "
+        "Fonte que resolveria: o arquivo da Fédération de Football des Comores ou a imprensa (Al-Watwan).",
+        "Decisões do Guilherme (23/12, opção A em todas): os anos \"not known\" ficam de fora, inclusive 1997/98 (a "
+        "Wikipédia e o ogol dão a US Zilimadjou); 2003/04 com a Belle Lumière; 1992/93 com a nota \"unclear whether "
+        "1993 title was official\"; 2005 só com o campeão, sem a Coupe de Champions; só a fase nacional; 1999/00 fora;"
+        " 2006 incompleta; 2018 com a dedução e o desempate; rótulos da RSSSF.",
+        "Campeões a conferir: em 2003/04 a lista da RSSSF e a Wikipédia fr dão a Belle Lumière, e a página como04 da "
+        "própria RSSSF, a Wikipédia en e o ogol dão o Elan Club. Em 1998/99 a Wikipédia fr e a pt não dão campeão. Em"
+        " 2005 a página diz \"other sources: Elan Club or Chirazienne\".",
+        "2007: a disputa do 3º lugar (Fomboni Club 1-0 Ngazi Sport em campo) foi dada ao Ngazi, sem placar dado, e "
+        "entra como W.O. pelo CORRIGE. 2008 não teve disputa do 3º lugar: o 3º e o 4º são calculados. 2018 entra com "
+        "a dedução de 3 pontos dos dois primeiros e o desempate dado 0-3 ao Volcan.",
+        "Artilheiros: nenhum. Não há lista da fase nacional (a da Wikipédia en, de 2022–23, é da liga de Ngazidja), e"
+        " a contagem dos gols com autor só daria empates de 1 gol. Autores dos gols em 55 de 224 gols; cartões, "
+        "nenhum. Os estádios vêm no cabeçalho da data e não foram lidos.",
+        "Identidade a conferir: o Etoile du Sud de Foumbouni (a Wikipédia en liga o artigo \"Étoile du Sud de "
+        "Fomboni\") e o Ngazi Sport de Mirontsy (há um Ngazi de Mvuni em Ngazidja). O ogol bate nos 33 jogos de 2016 a"
+        " 2022/23, sem mando trocado e sem placar diferente.",
     ],
 }
 
