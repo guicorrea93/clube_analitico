@@ -1,0 +1,62 @@
+{{Infobox football league season
+| season = 1966-67
+| champions = [[Al-Arabi SC (Kuwait)|Al-Arabi]]
+| prev_season=[[1965–66 Kuwaiti Premier League|1965–66]]
+| next_season=[[1967–68 Kuwaiti Premier League|1967–68]]
+}}
+'''1966–67 [[Kuwaiti Premier League]]''' was the 6th season of the First League Division.
+
+==Overview==
+[[Al-Arabi SC (Kuwait)|Al-Arabi]] won the championship.
+
+== League table ==
+{{#invoke:Sports table|main|style=WDL
+|section=League table
+|winpoints=2
+|source=[https://www.rsssf.org/tablesk/kuw60s.html#67]
+
+<!--Update team positions here-->
+|team1=ARA |team2=QAD |team3=KUW |team4=SAL |team5=FAH |team6=KHA
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_ARA=7  |draw_ARA=2 |loss_ARA=1  |gf_ARA=22 |ga_ARA=6 |status_ARA=C <!-- Al-Arabi -->
+|win_KUW=6 |draw_KUW=0 |loss_KUW=4  |gf_KUW=21 |ga_KUW=23 |status_KUW= <!-- Al-Kuwait -->
+|win_FAH=2  |draw_FAH=1 |loss_FAH=7 |gf_FAH=11 |ga_FAH=26 |status_FAH= <!-- Al-Fahaheel SC -->
+|win_QAD=6 |draw_QAD=2 |loss_QAD=2  |gf_QAD=29 |ga_QAD=14 |status_QAD= <!-- Al-Qadsia -->
+|win_SAL=4  |draw_SAL=1 |loss_SAL=5  |gf_SAL=25 |ga_SAL=21 |status_SAL= <!-- Al-Salmiya -->
+|win_KHA=1  |draw_KHA=2 |loss_KHA=7 |gf_KHA=8 |ga_KHA=26 |status_KHA= <!-- Khaitan -->
+
+<!--Update team qualifications here (defined below)-->
+|result1= CHA|result6= REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARA=[[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|name_FAH=[[Al-Fahaheel FC|Al-Fahaheel]]
+|name_KUW=[[Kuwait SC|Al-Kuwait]]
+|name_QAD=[[Qadsia SC|Al-Qadsia]]
+|name_SAL=[[Al-Salmiya SC|Al-Salmiya]]
+|name_KHA=[[Khaitan SC|Khaitan]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CHA=green2 |text_CHA=Champions
+|col_REL=red1 |text_REL=Relegated
+}}
+
+==References==
+*[https://www.rsssf.org/tablesk/kuwchamp.html RSSSF]
+{{Reflist}}
+
+{{Kuwaiti Premier League seasons}}
+
+{{DEFAULTSORT:Kuwaiti Premier League}}
+[[Category:Kuwait Premier League seasons|1966–67]]
+[[Category:1966–67 in Kuwaiti football leagues|1]]
+[[Category:1966–67 in Asian men's top-tier association football leagues|Kuwait]]
+
+{{Kuwait-footy-competition-stub}}

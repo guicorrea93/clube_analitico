@@ -1,0 +1,16 @@
+{
+ "slug": "kuw-1",
+ "nome": "Campeonato Kuwaitiano",
+ "nome_curto": "Kuwaitiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "KUW",
+ "pais_nome": "Kuwait",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Kuwaitiano",
+ "menu_painel": "Kuwait · 1ª divisão",
+ "do_painel": "do Campeonato Kuwaitiano",
+ "o_painel": "o Campeonato Kuwaitiano",
+ "observacao": "a liga nacional desde 1961/62 (Kuwaiti League; hoje Kuwaiti Premier League); a liga não oficial de 1953 a 1961 não entra; 1990/91 não houve (Guerra do Golfo)"
+}

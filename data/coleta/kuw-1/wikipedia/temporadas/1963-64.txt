@@ -1,0 +1,83 @@
+{{Infobox football league season
+| season = 1963–64
+| champions = [[Al-Arabi SC (Kuwait)|Al-Arabi]]<br><small>(3rd title)</small>
+| dates ={{nowrap|18 October 1963 – 24 April 1964}}
+| highest_scoring = {{nowrap|Al-Arabi 9–0 Al-Shorta}}<br>(18 October 1963)<br>{{nowrap|Thanwit Al-Shoike 8–1 Al-Kalia Al-Saneia}}<br>(18 October 1963)<br>{{nowrap|Al-Shorta 5–4 Thanwit Al-Shoike}}<br>(4 March 1964)
+| top_goalscorer = [[:ar:عثمان العصيمي|Othman Al-Ossimi]] (17 goals)
+| matches = 30
+| goals = 137
+| prev_season=[[1962–63 Kuwaiti Premier League|1962–63]]
+| next_season=[[1964–65 Kuwaiti Premier League|1964–65]]
+}}
+'''1963–64 [[Kuwaiti Premier League]]''' was the 3rd season of the First League Division.
+
+==Overview==
+In the third season, it almost witnessed the end of [[Al-Arabi SC (Kuwait)|Al Arabi's]] monopoly on the title after a great competition with [[Qadsia SC|Al-Qadsia]] and the participation of the same six teams in [[1962–63 Kuwaiti Premier League|the previous season]]. Al-Arabi and Al-Qadsia were equal on points after Al-Qadsia inflicted the first defeat of Al-Arabi 2–0 in the last match in the league, and they were equal on points with 18 points for both teams, with Al-Arabi an advantage by goal difference. In the deciding match to determine the league champion, Al-Arabi managed to maintain its title after defeating Al-Qadsia 2–1 to achieve the third title in a row, scoring 42 goals and conceding 9 goals.
+
+==League table==
+<onlyinclude><!--To include this table in a page, use
+{{:1963–64 Kuwaiti Premier League|transcludesection=League table}}
+-->{{#invoke:Sports table|main|style=WDL
+|section=League table
+|winpoints=2
+|source=[https://www.goalzz.com/main.aspx?c=1977 Goalzz]
+
+<!--Update team positions here-->
+|team1=ARA |team2=QAD |team3=KUW |team4=THS |team5=SHO |team6=KSN
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_ARA=9  |draw_ARA=0 |loss_ARA=1  |gf_ARA=40 |ga_ARA=8 |status_ARA=C <!-- Al-Arabi -->
+|win_KUW=4 |draw_KUW=2 |loss_KUW=4  |gf_KUW=12 |ga_KUW=14 |status_KUW= <!-- Al-Kuwait -->
+|win_KSN=0  |draw_KSN=2 |loss_KSN=8  |gf_KSN=9 |ga_KSN=42 |status_KSN= <!-- Al-Kalia Al-Saneia -->
+|win_QAD=9 |draw_QAD=0 |loss_QAD=1  |gf_QAD=34 |ga_QAD=7 |status_QAD= <!-- Al-Qadsia -->
+|win_THS=3  |draw_THS=2 |loss_THS=5  |gf_THS=29 |ga_THS=25 |status_THS= <!-- Thanwit Al-Shoike -->
+|win_SHO=1  |draw_SHO=2 |loss_SHO=7 |gf_SHO=13 |ga_SHO=41 |status_SHO= <!-- Al-Shorta -->
+
+<!--Update team qualifications here (defined below)-->
+|result1= CPO|result2= CPO
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARA=[[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|name_KSN=Al-Kalia Al-Saneia
+|name_KUW=[[Kuwait SC|Al-Kuwait]]
+|name_THS=Thanwit Al-Shoike
+|name_SHO=Al-Shorta
+|name_QAD=[[Qadsia SC|Al-Qadsia]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CPO=green2 |text_CPO=Participants in the [[1963–64 Kuwaiti Premier League#Championship play-off|Championship play-off]]
+
+}}</onlyinclude>
+
+==Championship play-off==
+<onlyinclude>{{Football box
+|date       = {{Start date|1964|5|1|df=y}}
+|time       = 
+|team1      = [[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|score      = 2–1
+|report     = 
+|team2      = [[Qadsia SC|Qadsia]]
+|goals1     =
+|goals2     =
+|stadium    = 
+|attendance =
+|referee    = 
+}}</onlyinclude>
+
+==References==
+*[https://www.rsssf.org/tablesk/kuwchamp.html RSSSF]
+
+{{Kuwaiti Premier League seasons}}
+
+{{DEFAULTSORT:Kuwaiti Premier League}}
+[[Category:Kuwait Premier League seasons|1963–64]]
+[[Category:1963–64 in Kuwaiti football leagues|Premier League]]
+[[Category:1963–64 in Asian men's top-tier association football leagues|Kuwait]]
+
+{{Kuwait-footy-competition-stub}}

@@ -1,0 +1,631 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1961/62,1,Al-Arabi de Kuwait City,12,12,0,0,42,10,24,,campeao,RSSSF (com o campeão da lista em cima),
+1961/62,2,Al-Qadsia de Kuwait City,12,8,1,3,39,17,17,,,RSSSF (com o campeão da lista em cima),
+1961/62,3,Al-Kuwait,12,7,0,5,43,24,14,,,RSSSF (com o campeão da lista em cima),
+1961/62,4,Thanwit Al-Shoike,12,5,0,7,30,33,10,,,RSSSF (com o campeão da lista em cima),
+1961/62,5,Al-Kalia Al-Saneia,12,4,1,7,39,38,9,,,RSSSF (com o campeão da lista em cima),
+1961/62,6,Al-Shorta de Kuwait City,12,3,1,8,27,37,7,,,RSSSF (com o campeão da lista em cima),
+1961/62,7,Thanwit Kifan,12,1,1,10,12,73,3,,,RSSSF (com o campeão da lista em cima),
+1962/63,1,Al-Arabi de Kuwait City,10,8,2,0,45,6,18,,campeao,RSSSF (com o campeão da lista em cima),
+1962/63,2,Al-Qadsia de Kuwait City,10,7,1,2,26,11,15,,,RSSSF (com o campeão da lista em cima),
+1962/63,3,Al-Kuwait,10,5,1,4,30,21,11,,,RSSSF (com o campeão da lista em cima),
+1962/63,4,Thanwit Al-Shoike,10,3,2,5,21,27,8,,,RSSSF (com o campeão da lista em cima),
+1962/63,5,Al-Shorta de Kuwait City,10,2,1,7,11,36,5,,,RSSSF (com o campeão da lista em cima),
+1962/63,6,Al-Kalia Al-Saneia,10,1,1,8,14,46,3,,,RSSSF (com o campeão da lista em cima),
+1963/64,1,Al-Arabi de Kuwait City,10,9,0,1,40,8,18,,campeao,RSSSF (com o campeão da lista em cima),
+1963/64,2,Al-Qadsia de Kuwait City,10,9,0,1,34,7,18,,,RSSSF (com o campeão da lista em cima),
+1963/64,3,Al-Kuwait,10,4,2,4,12,14,10,,,RSSSF (com o campeão da lista em cima),
+1963/64,4,Thanwit Al-Shoike,10,3,2,5,29,25,8,,,RSSSF (com o campeão da lista em cima),
+1963/64,5,Al-Shorta de Kuwait City,10,1,2,7,13,41,4,,,RSSSF (com o campeão da lista em cima),
+1963/64,6,Al-Kalia Al-Saneia,10,0,2,8,9,42,2,,,RSSSF (com o campeão da lista em cima),
+1964/65,1,Al-Kuwait,10,7,3,0,44,9,17,,campeao,RSSSF (com o campeão da lista em cima),
+1964/65,2,Al-Qadsia de Kuwait City,10,6,3,1,35,7,15,,,RSSSF (com o campeão da lista em cima),
+1964/65,3,Al-Arabi de Kuwait City,10,6,0,4,32,13,12,,,RSSSF (com o campeão da lista em cima),
+1964/65,4,Al-Salmiya,10,4,1,5,15,30,9,,,RSSSF (com o campeão da lista em cima),
+1964/65,5,Al-Fahaheel,10,2,0,8,8,44,4,,,RSSSF (com o campeão da lista em cima),
+1964/65,6,Al-Shabab de Ahmadi,10,1,1,8,10,41,3,,,RSSSF (com o campeão da lista em cima),
+1965/66,1,Al-Arabi de Kuwait City,10,9,1,0,38,5,19,,campeao,RSSSF (com o campeão da lista em cima),
+1965/66,2,Al-Qadsia de Kuwait City,10,6,3,1,35,9,15,,,RSSSF (com o campeão da lista em cima),
+1965/66,3,Al-Kuwait,10,4,4,2,21,12,12,,,RSSSF (com o campeão da lista em cima),
+1965/66,4,Al-Salmiya,10,3,1,6,14,31,7,,,RSSSF (com o campeão da lista em cima),
+1965/66,5,Al-Fahaheel,10,2,2,6,20,25,6,,,RSSSF (com o campeão da lista em cima),
+1965/66,6,Al-Shabab de Ahmadi,10,0,1,9,6,52,1,,rebaixado,RSSSF (com o campeão da lista em cima),
+1966/67,1,Al-Arabi de Kuwait City,10,7,2,1,22,6,16,,campeao,RSSSF (com o campeão da lista em cima),
+1966/67,2,Al-Qadsia de Kuwait City,10,6,2,2,29,14,14,,,RSSSF (com o campeão da lista em cima),
+1966/67,3,Al-Kuwait,10,6,0,4,21,23,12,,,RSSSF (com o campeão da lista em cima),
+1966/67,4,Al-Salmiya,10,4,1,5,25,21,9,,,RSSSF (com o campeão da lista em cima),
+1966/67,5,Al-Fahaheel,10,2,1,7,11,26,5,,,RSSSF (com o campeão da lista em cima),
+1966/67,6,Khaitan,10,1,2,7,8,26,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+1967/68,1,Al-Kuwait,10,7,2,1,15,8,16,,campeao,RSSSF (com o campeão da lista em cima),
+1967/68,2,Al-Arabi de Kuwait City,10,5,4,1,17,7,14,,,RSSSF (com o campeão da lista em cima),
+1967/68,3,Al-Salmiya,10,5,2,3,18,11,12,,,RSSSF (com o campeão da lista em cima),
+1967/68,4,Al-Qadsia de Kuwait City,10,5,2,3,16,13,12,,,RSSSF (com o campeão da lista em cima),
+1967/68,5,Al-Fahaheel,10,1,3,6,7,17,5,,,RSSSF (com o campeão da lista em cima),
+1967/68,6,Al-Tadamon de Farwaniya,10,0,1,9,6,23,1,,rebaixado,RSSSF (com o campeão da lista em cima),
+1968/69,1,Al-Qadsia de Kuwait City,10,5,5,0,20,9,15,,campeao,RSSSF (com o campeão da lista em cima),
+1968/69,2,Al-Arabi de Kuwait City,10,6,1,3,18,11,13,,,RSSSF (com o campeão da lista em cima),
+1968/69,3,Al-Salmiya,10,4,2,4,14,13,10,,,RSSSF (com o campeão da lista em cima),
+1968/69,4,Al-Kuwait,10,4,2,4,10,10,10,,,RSSSF (com o campeão da lista em cima),
+1968/69,5,Al-Yarmouk de Mishref,10,4,0,6,9,14,8,,,RSSSF (com o campeão da lista em cima),
+1968/69,6,Al-Fahaheel,10,2,0,8,6,20,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+1969/70,1,Al-Arabi de Kuwait City,10,7,1,2,21,12,15,,campeao,RSSSF (com o campeão da lista em cima),
+1969/70,2,Al-Kuwait,10,6,1,3,19,11,13,,,RSSSF (com o campeão da lista em cima),
+1969/70,3,Al-Qadsia de Kuwait City,10,3,3,4,20,21,9,,,RSSSF (com o campeão da lista em cima),
+1969/70,4,Kazma,10,3,3,4,14,18,9,,,RSSSF (com o campeão da lista em cima),
+1969/70,5,Al-Yarmouk de Mishref,10,3,2,5,11,17,8,,,RSSSF (com o campeão da lista em cima),
+1969/70,6,Al-Salmiya,10,3,0,7,11,17,6,,rebaixado,RSSSF (com o campeão da lista em cima),
+1970/71,1,Al-Qadsia de Kuwait City,10,8,1,1,24,9,17,,campeao,RSSSF (com o campeão da lista em cima),
+1970/71,2,Al-Arabi de Kuwait City,10,5,4,1,17,6,14,,,RSSSF (com o campeão da lista em cima),
+1970/71,3,Al-Kuwait,10,5,2,3,17,11,12,,,RSSSF (com o campeão da lista em cima),
+1970/71,4,Kazma,10,3,2,5,18,18,8,,,RSSSF (com o campeão da lista em cima),
+1970/71,5,Al-Yarmouk de Mishref,10,1,3,6,13,26,5,,,RSSSF (com o campeão da lista em cima),
+1970/71,6,Al-Fahaheel,10,1,2,7,7,26,4,,,RSSSF (com o campeão da lista em cima),
+1971/72,1,Al-Kuwait,12,9,2,1,24,7,20,,campeao,RSSSF (com o campeão da lista em cima),
+1971/72,2,Al-Qadsia de Kuwait City,12,9,2,1,25,6,20,,,RSSSF (com o campeão da lista em cima),
+1971/72,3,Al-Yarmouk de Mishref,12,7,0,5,21,13,14,,,RSSSF (com o campeão da lista em cima),
+1971/72,4,Al-Arabi de Kuwait City,12,5,4,3,16,11,14,,,RSSSF (com o campeão da lista em cima),
+1971/72,5,Kazma,12,3,3,6,24,21,9,,,RSSSF (com o campeão da lista em cima),
+1971/72,6,Khaitan,12,1,3,8,8,24,5,,,RSSSF (com o campeão da lista em cima),
+1971/72,7,Al-Fahaheel,12,0,2,10,3,39,2,,rebaixado,RSSSF (com o campeão da lista em cima),
+1972/73,1,Al-Qadsia de Kuwait City,12,8,3,1,30,12,19,,campeao,RSSSF (com o campeão da lista em cima),
+1972/73,2,Al-Arabi de Kuwait City,12,6,3,3,30,22,15,,,RSSSF (com o campeão da lista em cima),
+1972/73,3,Kazma,12,4,5,3,20,14,13,,,RSSSF (com o campeão da lista em cima),
+1972/73,4,Al-Kuwait,12,4,5,3,15,13,13,,,RSSSF (com o campeão da lista em cima),
+1972/73,5,Al-Yarmouk de Mishref,12,4,4,4,24,23,12,,,RSSSF (com o campeão da lista em cima),
+1972/73,6,Al-Salmiya,12,3,4,5,20,22,10,,,RSSSF (com o campeão da lista em cima),
+1972/73,7,Khaitan,12,0,2,10,11,44,2,,rebaixado,RSSSF (com o campeão da lista em cima),
+1973/74,1,Al-Kuwait,12,7,3,2,21,6,17,,campeao,RSSSF (com o campeão da lista em cima),
+1973/74,2,Al-Arabi de Kuwait City,12,7,2,3,16,9,16,,,RSSSF (com o campeão da lista em cima),
+1973/74,3,Al-Qadsia de Kuwait City,12,4,5,3,29,17,13,,,RSSSF (com o campeão da lista em cima),
+1973/74,4,Al-Salmiya,12,4,3,5,18,20,11,,,RSSSF (com o campeão da lista em cima),
+1973/74,5,Al-Fahaheel,12,4,2,6,13,28,10,,,RSSSF (com o campeão da lista em cima),
+1973/74,6,Kazma,12,2,5,5,11,18,9,,,RSSSF (com o campeão da lista em cima),
+1973/74,7,Al-Yarmouk de Mishref,12,3,2,7,16,26,8,,,RSSSF (com o campeão da lista em cima),
+1974/75,1,Al-Qadsia de Kuwait City,14,12,0,2,49,22,24,,campeao,RSSSF (com o campeão da lista em cima),
+1974/75,2,Al-Kuwait,14,7,4,3,24,16,18,,,RSSSF (com o campeão da lista em cima),
+1974/75,3,Al-Arabi de Kuwait City,14,7,3,4,28,21,17,,,RSSSF (com o campeão da lista em cima),
+1974/75,4,Al-Salmiya,14,4,6,4,18,15,14,,,RSSSF (com o campeão da lista em cima),
+1974/75,5,Al-Yarmouk de Mishref,14,4,4,6,26,28,12,,,RSSSF (com o campeão da lista em cima),
+1974/75,6,Al-Tadamon de Farwaniya,14,3,5,6,23,30,11,,,RSSSF (com o campeão da lista em cima),
+1974/75,7,Kazma,14,3,3,8,17,20,9,,,RSSSF (com o campeão da lista em cima),
+1974/75,8,Al-Fahaheel,14,2,3,9,14,47,7,,rebaixado,RSSSF (com o campeão da lista em cima),
+1975/76,1,Al-Qadsia de Kuwait City,14,10,4,0,44,14,24,,campeao,RSSSF (com o campeão da lista em cima),
+1975/76,2,Al-Kuwait,14,11,0,3,38,11,22,,,RSSSF (com o campeão da lista em cima),
+1975/76,3,Al-Arabi de Kuwait City,14,6,4,4,15,13,16,,,RSSSF (com o campeão da lista em cima),
+1975/76,4,Al-Salmiya,14,5,1,8,12,23,11,,,RSSSF (com o campeão da lista em cima),
+1975/76,5,Al-Shabab de Ahmadi,14,5,1,8,18,35,11,,,RSSSF (com o campeão da lista em cima),
+1975/76,6,Al-Yarmouk de Mishref,14,4,2,8,13,19,10,,,RSSSF (com o campeão da lista em cima),
+1975/76,7,Kazma,14,3,4,7,11,19,10,,,RSSSF (com o campeão da lista em cima),
+1975/76,8,Al-Tadamon de Farwaniya,14,3,2,9,8,25,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+1976/77,1,Al-Kuwait,14,11,2,1,35,13,24,,campeao,RSSSF (com o campeão da lista em cima),
+1976/77,2,Al-Qadsia de Kuwait City,14,10,2,2,37,17,22,,,RSSSF (com o campeão da lista em cima),
+1976/77,3,Al-Salmiya,14,6,4,4,30,26,16,,,RSSSF (com o campeão da lista em cima),
+1976/77,4,Kazma,14,5,3,6,23,26,13,,,RSSSF (com o campeão da lista em cima),
+1976/77,5,Al-Yarmouk de Mishref,14,2,7,5,15,23,11,,,RSSSF (com o campeão da lista em cima),
+1976/77,6,Al-Arabi de Kuwait City,14,3,4,7,15,22,10,,,RSSSF (com o campeão da lista em cima),
+1976/77,7,Al-Shabab de Ahmadi,14,3,3,8,18,29,9,,,RSSSF (com o campeão da lista em cima),
+1976/77,8,Al-Fahaheel,14,1,5,8,8,25,7,,rebaixado,RSSSF (com o campeão da lista em cima),
+1977/78,1,Al-Qadsia de Kuwait City,14,10,1,3,29,9,21,,campeao,RSSSF (com o campeão da lista em cima),
+1977/78,2,Kazma,14,8,4,2,22,10,20,,,RSSSF (com o campeão da lista em cima),
+1977/78,3,Al-Kuwait,14,8,2,4,26,11,18,,,RSSSF (com o campeão da lista em cima),
+1977/78,4,Al-Arabi de Kuwait City,14,6,5,3,19,16,17,,,RSSSF (com o campeão da lista em cima),
+1977/78,5,Al-Salmiya,14,4,5,5,18,22,13,,,RSSSF (com o campeão da lista em cima),
+1977/78,6,Al-Yarmouk de Mishref,14,4,1,9,22,38,9,,,RSSSF (com o campeão da lista em cima),
+1977/78,7,Al-Shabab de Ahmadi,14,2,3,9,14,23,7,,,RSSSF (com o campeão da lista em cima),
+1977/78,8,Al-Sulaibikhat,14,2,3,9,7,28,7,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem interna do rebaixamento (Al-Shabab 3-2 Solaybeekhat, 18/4/1978; RSSSF), que fica fora do pacote"
+1978/79,1,Al-Kuwait,14,9,3,2,20,7,21,,campeao,RSSSF (com o campeão da lista em cima),
+1978/79,2,Al-Arabi de Kuwait City,14,8,4,2,29,11,20,,,RSSSF (com o campeão da lista em cima),
+1978/79,3,Al-Qadsia de Kuwait City,14,7,6,1,23,14,20,,,RSSSF (com o campeão da lista em cima),
+1978/79,4,Kazma,14,6,2,6,16,14,14,,,RSSSF (com o campeão da lista em cima),
+1978/79,5,Al-Nasr de Jleeb Al-Shuyoukh,14,5,3,6,14,13,13,,,RSSSF (com o campeão da lista em cima),
+1978/79,6,Al-Salmiya,14,5,2,7,19,16,12,,,RSSSF (com o campeão da lista em cima),
+1978/79,7,Al-Yarmouk de Mishref,14,2,3,9,7,32,7,,,RSSSF (com o campeão da lista em cima),
+1978/79,8,Al-Shabab de Ahmadi,14,1,3,10,9,30,5,,,RSSSF (com o campeão da lista em cima),
+1979/80,1,Al-Arabi de Kuwait City,26,19,6,1,70,17,44,,campeao,RSSSF (com o campeão da lista em cima),
+1979/80,2,Al-Qadsia de Kuwait City,26,19,5,2,86,19,43,,,RSSSF (com o campeão da lista em cima),
+1979/80,3,Kazma,26,18,6,2,60,14,42,,,RSSSF (com o campeão da lista em cima),
+1979/80,4,Al-Kuwait,26,18,2,6,57,23,38,,,RSSSF (com o campeão da lista em cima),
+1979/80,5,Al-Salmiya,26,16,5,5,45,26,37,,,RSSSF (com o campeão da lista em cima),
+1979/80,6,Al-Fahaheel,26,12,6,8,41,26,30,,,RSSSF (com o campeão da lista em cima),
+1979/80,7,Al-Yarmouk de Mishref,26,10,4,12,31,42,24,,,RSSSF (com o campeão da lista em cima),
+1979/80,8,Al-Tadamon de Farwaniya,26,8,6,12,34,37,22,,,RSSSF (com o campeão da lista em cima),
+1979/80,9,Al-Shabab de Ahmadi,26,8,5,13,20,43,21,,,RSSSF (com o campeão da lista em cima),
+1979/80,10,Al-Nasr de Jleeb Al-Shuyoukh,26,5,4,17,25,64,14,,,RSSSF (com o campeão da lista em cima),
+1979/80,11,Khaitan,26,5,3,18,24,59,13,,,RSSSF (com o campeão da lista em cima),
+1979/80,12,Al-Sahel de Abu Halifa,26,4,4,18,23,53,12,,,RSSSF (com o campeão da lista em cima),
+1979/80,13,Al-Sulaibikhat,26,4,4,18,18,62,12,,,RSSSF (com o campeão da lista em cima),
+1979/80,14,Al-Jahra,26,5,2,19,22,71,12,,,RSSSF (com o campeão da lista em cima),
+1980/81,1,Al-Salmiya,24,19,4,1,53,14,42,,campeao,RSSSF (com o campeão da lista em cima),
+1980/81,2,Al-Arabi de Kuwait City,24,19,4,1,69,14,42,,,RSSSF (com o campeão da lista em cima),
+1980/81,3,Kazma,24,16,4,4,60,22,36,,,RSSSF (com o campeão da lista em cima),
+1980/81,4,Al-Qadsia de Kuwait City,24,17,2,5,54,23,36,,,RSSSF (com o campeão da lista em cima),
+1980/81,5,Al-Yarmouk de Mishref,24,12,2,10,37,41,26,,,RSSSF (com o campeão da lista em cima),
+1980/81,6,Al-Kuwait,24,9,6,9,38,29,24,,,RSSSF (com o campeão da lista em cima),
+1980/81,7,Al-Fahaheel,24,10,3,11,45,47,23,,,RSSSF (com o campeão da lista em cima),
+1980/81,8,Al-Nasr de Jleeb Al-Shuyoukh,24,8,5,11,28,34,21,,,RSSSF (com o campeão da lista em cima),
+1980/81,9,Al-Sahel de Abu Halifa,24,7,5,12,26,42,19,,,RSSSF (com o campeão da lista em cima),
+1980/81,10,Al-Shabab de Ahmadi,24,2,5,17,21,63,9,,,RSSSF (com o campeão da lista em cima),
+1980/81,11,Khaitan,24,2,2,20,27,79,6,,,RSSSF (com o campeão da lista em cima),
+1980/81,12,Al-Jahra,24,2,2,20,17,69,6,,,RSSSF (com o campeão da lista em cima),
+1980/81,13,Al-Tadamon de Farwaniya,13,6,3,4,19,14,15,,,RSSSF (com o campeão da lista em cima),excluído no meio da temporada (RSSSF: sem posição)
+1980/81,14,Al-Sulaibikhat,13,3,3,7,21,24,9,,,RSSSF (com o campeão da lista em cima),excluído no meio da temporada (RSSSF: sem posição)
+1981/82,1,Al-Arabi de Kuwait City,26,18,6,2,50,12,42,,campeao,RSSSF (com o campeão da lista em cima),
+1981/82,2,Al-Qadsia de Kuwait City,26,14,9,3,41,22,37,,,RSSSF (com o campeão da lista em cima),
+1981/82,3,Al-Salmiya,26,14,9,3,38,22,37,,,RSSSF (com o campeão da lista em cima),
+1981/82,4,Al-Kuwait,26,12,8,6,55,35,32,,,RSSSF (com o campeão da lista em cima),
+1981/82,5,Al-Fahaheel,26,10,12,4,35,23,32,,,RSSSF (com o campeão da lista em cima),
+1981/82,6,Kazma,26,11,7,8,49,32,29,,,RSSSF (com o campeão da lista em cima),
+1981/82,7,Al-Tadamon de Farwaniya,26,12,5,9,42,32,29,,,RSSSF (com o campeão da lista em cima),
+1981/82,8,Al-Sulaibikhat,26,8,9,9,30,44,25,,,RSSSF (com o campeão da lista em cima),
+1981/82,9,Al-Nasr de Jleeb Al-Shuyoukh,26,9,4,13,31,35,22,,,RSSSF (com o campeão da lista em cima),
+1981/82,10,Al-Yarmouk de Mishref,26,7,8,11,27,46,22,,,RSSSF (com o campeão da lista em cima),
+1981/82,11,Al-Jahra,26,5,7,14,28,49,17,,,RSSSF (com o campeão da lista em cima),
+1981/82,12,Khaitan,26,6,4,16,19,41,16,,,RSSSF (com o campeão da lista em cima),
+1981/82,13,Al-Sahel de Abu Halifa,26,4,7,15,25,34,15,,,RSSSF (com o campeão da lista em cima),
+1981/82,14,Al-Shabab de Ahmadi,26,2,5,19,25,68,9,,,RSSSF (com o campeão da lista em cima),
+1982/83,1,Al-Arabi de Kuwait City,26,20,3,3,61,21,43,,campeao,RSSSF (com o campeão da lista em cima),
+1982/83,2,Kazma,26,20,2,4,51,16,42,,,RSSSF (com o campeão da lista em cima),
+1982/83,3,Al-Kuwait,26,17,6,3,53,25,40,,,RSSSF (com o campeão da lista em cima),
+1982/83,4,Al-Tadamon de Farwaniya,26,17,3,6,57,31,37,,,RSSSF (com o campeão da lista em cima),
+1982/83,5,Al-Qadsia de Kuwait City,26,14,5,7,47,24,33,,,RSSSF (com o campeão da lista em cima),
+1982/83,6,Al-Salmiya,26,15,3,8,43,29,33,,,RSSSF (com o campeão da lista em cima),
+1982/83,7,Al-Nasr de Jleeb Al-Shuyoukh,26,12,4,10,34,35,28,,,RSSSF (com o campeão da lista em cima),
+1982/83,8,Al-Sulaibikhat,26,9,4,13,42,42,22,,,RSSSF (com o campeão da lista em cima),
+1982/83,9,Al-Fahaheel,26,7,6,13,37,49,20,,,RSSSF (com o campeão da lista em cima),
+1982/83,10,Al-Shabab de Ahmadi,26,6,3,17,27,64,15,,,RSSSF (com o campeão da lista em cima),
+1982/83,11,Al-Sahel de Abu Halifa,26,5,4,17,18,35,14,,,RSSSF (com o campeão da lista em cima),
+1982/83,12,Khaitan,26,5,4,17,22,50,14,,,RSSSF (com o campeão da lista em cima),
+1982/83,13,Al-Yarmouk de Mishref,26,5,2,19,26,62,12,,,RSSSF (com o campeão da lista em cima),
+1982/83,14,Al-Jahra,26,3,5,18,15,50,11,,,RSSSF (com o campeão da lista em cima),
+1983/84,1,Al-Arabi de Kuwait City,26,20,5,1,67,13,65,,campeao,RSSSF (com o campeão da lista em cima),
+1983/84,2,Al-Salmiya,26,19,5,2,43,16,62,,,RSSSF (com o campeão da lista em cima),
+1983/84,3,Kazma,26,17,5,4,68,20,56,,,RSSSF (com o campeão da lista em cima),
+1983/84,4,Al-Kuwait,26,16,6,4,53,21,54,,,RSSSF (com o campeão da lista em cima),
+1983/84,5,Al-Qadsia de Kuwait City,26,14,7,5,49,26,49,,,RSSSF (com o campeão da lista em cima),
+1983/84,6,Al-Tadamon de Farwaniya,26,12,5,9,40,35,41,,,RSSSF (com o campeão da lista em cima),
+1983/84,7,Al-Shabab de Ahmadi,26,7,9,10,39,46,30,,,RSSSF (com o campeão da lista em cima),
+1983/84,8,Al-Nasr de Jleeb Al-Shuyoukh,26,5,13,8,27,33,28,,,RSSSF (com o campeão da lista em cima),
+1983/84,9,Al-Fahaheel,26,7,6,13,25,45,27,,,RSSSF (com o campeão da lista em cima),
+1983/84,10,Al-Sahel de Abu Halifa,26,6,5,15,24,44,23,,,RSSSF (com o campeão da lista em cima),
+1983/84,11,Al-Sulaibikhat,26,6,3,17,35,59,21,,,RSSSF (com o campeão da lista em cima),
+1983/84,12,Al-Yarmouk de Mishref,26,5,5,16,26,56,20,,,RSSSF (com o campeão da lista em cima),
+1983/84,13,Khaitan,26,4,8,14,18,48,20,,,RSSSF (com o campeão da lista em cima),
+1983/84,14,Al-Jahra,26,0,6,20,17,69,6,,,RSSSF (com o campeão da lista em cima),
+1984/85,1,Al-Arabi de Kuwait City,26,21,4,1,47,7,67,,campeao,RSSSF (com o campeão da lista em cima),
+1984/85,2,Al-Kuwait,26,18,8,0,65,13,62,,,RSSSF (com o campeão da lista em cima),
+1984/85,3,Kazma,26,16,6,4,44,22,54,,,RSSSF (com o campeão da lista em cima),
+1984/85,4,Al-Salmiya,26,12,8,6,41,24,44,,,RSSSF (com o campeão da lista em cima),
+1984/85,5,Al-Qadsia de Kuwait City,26,12,5,9,55,32,41,,,RSSSF (com o campeão da lista em cima),
+1984/85,6,Al-Tadamon de Farwaniya,26,11,7,8,35,33,40,,,RSSSF (com o campeão da lista em cima),
+1984/85,7,Al-Jahra,26,10,7,9,37,33,37,,,RSSSF (com o campeão da lista em cima),
+1984/85,8,Al-Yarmouk de Mishref,26,10,5,11,32,37,35,,,RSSSF (com o campeão da lista em cima),
+1984/85,9,Al-Fahaheel,26,7,10,9,32,31,31,,,RSSSF (com o campeão da lista em cima),
+1984/85,10,Al-Shabab de Ahmadi,26,8,6,12,35,42,30,,,RSSSF (com o campeão da lista em cima),
+1984/85,11,Al-Sahel de Abu Halifa,26,6,4,16,21,45,22,,,RSSSF (com o campeão da lista em cima),
+1984/85,12,Al-Nasr de Jleeb Al-Shuyoukh,26,4,5,17,30,57,17,,,RSSSF (com o campeão da lista em cima),
+1984/85,13,Khaitan,26,3,7,16,24,57,16,,,RSSSF (com o campeão da lista em cima),
+1984/85,14,Al-Sulaibikhat,26,2,2,22,14,79,8,,,RSSSF (com o campeão da lista em cima),
+1985/86,1,Kazma,12,8,2,2,21,8,26,,campeao,RSSSF (com o campeão da lista em cima),
+1985/86,2,Al-Qadsia de Kuwait City,12,7,3,2,20,10,24,,,RSSSF (com o campeão da lista em cima),
+1985/86,3,Al-Arabi de Kuwait City,12,5,4,3,11,10,19,,,RSSSF (com o campeão da lista em cima),
+1985/86,4,Al-Kuwait,12,4,4,4,16,17,16,,,RSSSF (com o campeão da lista em cima),
+1985/86,5,Al-Fahaheel,12,4,2,6,13,15,14,,,RSSSF (com o campeão da lista em cima),
+1985/86,6,Al-Salmiya,12,2,5,5,7,14,11,,,RSSSF (com o campeão da lista em cima),
+1985/86,7,Al-Yarmouk de Mishref,12,1,2,9,10,24,5,,,RSSSF (com o campeão da lista em cima),
+1986/87,1,Kazma,14,11,1,2,20,7,34,,campeao,RSSSF (com o campeão da lista em cima),
+1986/87,2,Al-Arabi de Kuwait City,14,9,1,4,20,11,28,,,RSSSF (com o campeão da lista em cima),
+1986/87,3,Al-Kuwait,14,8,3,3,20,14,27,,,RSSSF (com o campeão da lista em cima),
+1986/87,4,Al-Qadsia de Kuwait City,14,6,3,5,16,14,21,,,RSSSF (com o campeão da lista em cima),
+1986/87,5,Al-Fahaheel,14,4,4,6,13,19,16,,,RSSSF (com o campeão da lista em cima),
+1986/87,6,Al-Yarmouk de Mishref,14,4,1,9,13,22,13,,,RSSSF (com o campeão da lista em cima),
+1986/87,7,Al-Salmiya,14,3,3,8,12,17,12,,,RSSSF (com o campeão da lista em cima),
+1986/87,8,Al-Tadamon de Farwaniya,14,2,2,10,9,19,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+1987/88,1,Al-Arabi de Kuwait City,14,9,4,1,17,5,31,,campeao,RSSSF (com o campeão da lista em cima),
+1987/88,2,Al-Kuwait,14,9,3,2,23,13,30,,,RSSSF (com o campeão da lista em cima),
+1987/88,3,Al-Salmiya,14,9,1,4,21,14,28,,,RSSSF (com o campeão da lista em cima),
+1987/88,4,Kazma,14,8,3,3,22,9,27,,,RSSSF (com o campeão da lista em cima),
+1987/88,5,Al-Fahaheel,14,4,1,9,16,20,13,,,RSSSF (com o campeão da lista em cima),
+1987/88,6,Al-Nasr de Jleeb Al-Shuyoukh,14,4,1,9,14,26,13,,,RSSSF (com o campeão da lista em cima),
+1987/88,7,Al-Qadsia de Kuwait City,14,3,2,9,22,33,11,,,RSSSF (com o campeão da lista em cima),
+1987/88,8,Al-Yarmouk de Mishref,14,1,3,10,11,26,6,,rebaixado,RSSSF (com o campeão da lista em cima),
+1988/89,1,Al-Arabi de Kuwait City,14,12,2,0,17,1,38,,campeao,RSSSF (com o campeão da lista em cima),
+1988/89,2,Kazma,14,7,3,4,13,6,24,,,RSSSF (com o campeão da lista em cima),
+1988/89,3,Al-Qadsia de Kuwait City,14,6,2,6,19,14,20,,,RSSSF (com o campeão da lista em cima),
+1988/89,4,Al-Kuwait,14,5,5,4,17,12,20,,,RSSSF (com o campeão da lista em cima),
+1988/89,5,Al-Salmiya,14,5,4,5,10,10,19,,,RSSSF (com o campeão da lista em cima),
+1988/89,6,Al-Jahra,14,3,5,6,10,15,14,,,RSSSF (com o campeão da lista em cima),
+1988/89,7,Al-Nasr de Jleeb Al-Shuyoukh,14,3,2,9,9,22,11,,,RSSSF (com o campeão da lista em cima),
+1988/89,8,Al-Fahaheel,14,2,3,9,6,21,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+1989/90,1,Al-Jahra,21,11,7,3,20,8,40,,campeao,RSSSF (com o campeão da lista em cima),
+1989/90,2,Al-Arabi de Kuwait City,21,10,7,4,27,15,37,,,RSSSF (com o campeão da lista em cima),
+1989/90,3,Kazma,21,8,8,5,24,16,32,,,RSSSF (com o campeão da lista em cima),
+1989/90,4,Al-Kuwait,21,6,10,5,18,17,28,,,RSSSF (com o campeão da lista em cima),
+1989/90,5,Al-Qadsia de Kuwait City,21,7,6,8,19,19,27,,,RSSSF (com o campeão da lista em cima),
+1989/90,6,Al-Salmiya,21,6,9,6,18,18,27,,,RSSSF (com o campeão da lista em cima),
+1989/90,7,Al-Yarmouk de Mishref,21,3,8,10,15,28,17,,,RSSSF (com o campeão da lista em cima),
+1989/90,8,Al-Nasr de Jleeb Al-Shuyoukh,21,2,7,12,13,33,13,,,RSSSF (com o campeão da lista em cima),
+1991/92,1,Al-Qadsia de Kuwait City,12,7,2,3,16,6,23,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+1991/92,2,Al-Yarmouk de Mishref,12,8,2,2,10,3,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+1991/92,3,Al-Salmiya,12,8,4,0,21,7,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+1991/92,4,Al-Arabi de Kuwait City,12,8,3,1,17,8,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+1991/92,5,Al-Jahra,12,4,7,1,11,4,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+1991/92,6,Al-Shabab de Ahmadi,12,5,1,6,16,17,16,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+1991/92,7,Kazma,12,5,4,3,8,7,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+1991/92,8,Al-Nasr de Jleeb Al-Shuyoukh,12,4,4,4,11,12,16,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+1991/92,9,Al-Kuwait,12,4,3,5,20,16,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+1991/92,10,Khaitan,12,3,4,5,5,12,13,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+1991/92,11,Al-Tadamon de Farwaniya,12,3,3,6,5,10,12,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+1991/92,12,Al-Sahel de Abu Halifa,12,2,3,7,7,14,9,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+1991/92,13,Al-Sulaibikhat,12,1,2,9,8,26,5,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+1991/92,14,Al-Fahaheel,12,0,2,10,5,18,2,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+1992/93,1,Al-Arabi de Kuwait City,14,8,5,1,19,6,29,,campeao,RSSSF (com o campeão da lista em cima),
+1992/93,2,Al-Salmiya,14,8,3,3,29,7,27,,,RSSSF (com o campeão da lista em cima),
+1992/93,3,Al-Qadsia de Kuwait City,14,7,6,1,21,10,27,,,RSSSF (com o campeão da lista em cima),
+1992/93,4,Kazma,14,4,8,2,11,9,20,,,RSSSF (com o campeão da lista em cima),
+1992/93,5,Al-Jahra,14,3,6,5,12,18,15,,,RSSSF (com o campeão da lista em cima),
+1992/93,6,Al-Kuwait,14,3,5,6,18,22,14,,,RSSSF (com o campeão da lista em cima),
+1992/93,7,Al-Yarmouk de Mishref,14,2,5,7,5,18,11,,,RSSSF (com o campeão da lista em cima),
+1992/93,8,Al-Fahaheel,14,0,4,10,6,31,4,,,RSSSF (com o campeão da lista em cima),
+1993/94,1,Kazma,6,3,2,1,13,6,11,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+1993/94,2,Al-Qadsia de Kuwait City,6,4,0,2,13,8,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+1993/94,3,Al-Jahra,6,2,2,2,9,8,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+1993/94,4,Al-Arabi de Kuwait City,6,3,2,1,9,4,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+1993/94,5,Al-Salmiya,6,2,2,2,5,5,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+1993/94,6,Al-Tadamon de Farwaniya,6,2,2,2,3,4,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
+1993/94,7,Al-Nasr de Jleeb Al-Shuyoukh,6,1,2,3,5,11,5,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+1993/94,8,Al-Yarmouk de Mishref,6,0,2,4,1,12,2,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
+1994/95,1,Al-Salmiya,26,20,3,3,55,17,63,,campeao,RSSSF (com o campeão da lista em cima),
+1994/95,2,Al-Qadsia de Kuwait City,26,17,5,4,51,23,56,,,RSSSF (com o campeão da lista em cima),
+1994/95,3,Kazma,26,14,8,4,44,21,50,,,RSSSF (com o campeão da lista em cima),
+1994/95,4,Al-Jahra,26,14,7,5,50,22,49,,,RSSSF (com o campeão da lista em cima),
+1994/95,5,Al-Kuwait,26,11,8,7,36,28,41,,,RSSSF (com o campeão da lista em cima),
+1994/95,6,Al-Arabi de Kuwait City,26,10,10,6,38,29,40,,,RSSSF (com o campeão da lista em cima),
+1994/95,7,Al-Yarmouk de Mishref,26,8,8,10,32,35,32,,,RSSSF (com o campeão da lista em cima),
+1994/95,8,Khaitan,26,8,7,11,40,43,31,,,RSSSF (com o campeão da lista em cima),
+1994/95,9,Al-Tadamon de Farwaniya,26,7,7,12,38,41,28,,,RSSSF (com o campeão da lista em cima),
+1994/95,10,Al-Sahel de Abu Halifa,26,6,8,12,21,41,26,,,RSSSF (com o campeão da lista em cima),
+1994/95,11,Al-Fahaheel,26,5,10,11,27,41,25,,,RSSSF (com o campeão da lista em cima),
+1994/95,12,Al-Nasr de Jleeb Al-Shuyoukh,26,5,9,12,21,33,24,,,RSSSF (com o campeão da lista em cima),
+1994/95,13,Al-Sulaibikhat,26,6,6,14,29,54,24,,,RSSSF (com o campeão da lista em cima),
+1994/95,14,Al-Shabab de Ahmadi,26,0,6,20,12,66,6,,,RSSSF (com o campeão da lista em cima),
+1995/96,1,Kazma,23,15,6,2,52,10,54,3,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 1º"
+1995/96,2,Al-Salmiya,23,12,7,4,41,24,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º"
+1995/96,3,Al-Qadsia de Kuwait City,23,11,7,5,37,32,42,2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º"
+1995/96,4,Al-Arabi de Kuwait City,23,9,7,7,29,25,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º"
+1995/96,5,Khaitan,23,8,9,6,25,28,34,1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º"
+1995/96,6,Al-Nasr de Jleeb Al-Shuyoukh,23,6,8,9,29,29,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º"
+1995/96,7,Al-Yarmouk de Mishref,13,5,4,4,22,13,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º"
+1995/96,8,Al-Tadamon de Farwaniya,13,5,2,6,21,22,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º"
+1995/96,9,Al-Sahel de Abu Halifa,13,5,2,6,14,18,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º"
+1995/96,10,Al-Kuwait,13,4,4,5,15,18,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º"
+1995/96,11,Al-Jahra,13,4,3,6,18,16,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º"
+1995/96,12,Al-Fahaheel,13,4,1,8,9,22,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º"
+1995/96,13,Al-Shabab de Ahmadi,13,1,1,11,5,29,4,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º"
+1995/96,14,Al-Sulaibikhat,13,1,1,11,8,39,4,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º"
+1996/97,1,Al-Arabi de Kuwait City,24,15,3,6,37,24,48,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+1996/97,2,Al-Nasr de Jleeb Al-Shuyoukh,24,13,7,4,41,19,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+1996/97,3,Kazma,24,14,5,5,41,23,47,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+1996/97,4,Al-Salmiya,24,13,6,5,39,22,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+1996/97,5,Al-Kuwait,24,11,6,7,33,28,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º"
+1996/97,6,Al-Yarmouk de Mishref,24,5,12,7,31,34,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º"
+1996/97,7,Al-Tadamon de Farwaniya,24,7,6,11,26,37,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º"
+1996/97,8,Al-Sahel de Abu Halifa,24,6,8,10,29,32,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º"
+1996/97,9,Khaitan,24,7,5,12,21,29,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º"
+1996/97,10,Al-Jahra,24,7,5,12,36,46,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º"
+1996/97,11,Al-Fahaheel,24,8,2,14,30,46,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º"
+1996/97,12,Al-Shabab de Ahmadi,24,5,8,11,28,45,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º"
+1996/97,13,Al-Sulaibikhat,24,5,7,12,29,36,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º"
+1997/98,1,Al-Salmiya,26,20,4,2,65,18,64,,campeao,RSSSF (com o campeão da lista em cima),
+1997/98,2,Kazma,26,17,4,5,54,24,55,,,RSSSF (com o campeão da lista em cima),
+1997/98,3,Al-Qadsia de Kuwait City,26,15,5,6,39,20,50,,,RSSSF (com o campeão da lista em cima),
+1997/98,4,Al-Nasr de Jleeb Al-Shuyoukh,26,14,3,9,39,33,45,,,RSSSF (com o campeão da lista em cima),
+1997/98,5,Al-Tadamon de Farwaniya,26,11,7,8,40,32,40,,,RSSSF (com o campeão da lista em cima),
+1997/98,6,Al-Yarmouk de Mishref,26,10,10,6,29,22,40,,,RSSSF (com o campeão da lista em cima),
+1997/98,7,Al-Kuwait,26,11,5,10,34,27,38,,,RSSSF (com o campeão da lista em cima),
+1997/98,8,Al-Jahra,26,11,4,11,30,30,37,,,RSSSF (com o campeão da lista em cima),
+1997/98,9,Al-Arabi de Kuwait City,26,9,8,9,40,28,35,,,RSSSF (com o campeão da lista em cima),
+1997/98,10,Khaitan,26,8,7,11,34,43,31,,,RSSSF (com o campeão da lista em cima),
+1997/98,11,Al-Sahel de Abu Halifa,26,5,7,14,32,55,22,,,RSSSF (com o campeão da lista em cima),
+1997/98,12,Al-Fahaheel,26,6,4,16,24,54,22,,,RSSSF (com o campeão da lista em cima),
+1997/98,13,Al-Sulaibikhat,26,5,5,16,23,53,20,,,RSSSF (com o campeão da lista em cima),
+1997/98,14,Al-Shabab de Ahmadi,26,2,3,21,10,54,9,,,RSSSF (com o campeão da lista em cima),
+1998/99,1,Al-Qadsia de Kuwait City,19,11,5,3,30,14,41,3,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+1998/99,2,Al-Tadamon de Farwaniya,19,8,6,5,23,18,32,2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+1998/99,3,Al-Kuwait,19,8,6,5,39,27,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+1998/99,4,Al-Salmiya,21,10,5,6,36,28,38,3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+1998/99,5,Al-Arabi de Kuwait City,21,9,5,7,31,22,34,2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1998/99,6,Al-Sahel de Abu Halifa,21,8,8,5,32,24,34,2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1998/99,7,Al-Yarmouk de Mishref,21,10,3,8,29,28,34,1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1998/99,8,Al-Nasr de Jleeb Al-Shuyoukh,19,8,3,8,28,28,28,1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1998/99,9,Kazma,21,9,4,8,38,23,34,3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
+1998/99,10,Al-Jahra,21,9,3,9,28,32,31,1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+1998/99,11,Al-Shabab de Ahmadi,21,6,8,7,28,30,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1998/99,12,Al-Fahaheel,21,4,4,13,24,47,15,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1998/99,13,Al-Sulaibikhat,21,7,1,13,23,47,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
+1998/99,14,Khaitan,21,3,5,13,16,37,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
+1999/00,1,Al-Salmiya,23,13,6,4,51,23,45,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 1º"
+1999/00,2,Al-Qadsia de Kuwait City,23,12,5,6,35,23,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 2º"
+1999/00,3,Al-Kuwait,23,9,9,5,38,28,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 3º"
+1999/00,4,Kazma,23,10,4,9,37,27,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 4º"
+1999/00,5,Al-Jahra,23,9,4,10,38,41,31,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 5º"
+1999/00,6,Al-Tadamon de Farwaniya,23,9,2,12,32,44,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 6º"
+1999/00,7,Al-Arabi de Kuwait City,27,14,11,2,57,18,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 7º"
+1999/00,8,Al-Nasr de Jleeb Al-Shuyoukh,27,13,11,3,48,29,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 8º"
+1999/00,9,Al-Shabab de Ahmadi,27,10,6,11,33,37,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 9º"
+1999/00,10,Al-Sahel de Abu Halifa,27,6,7,14,29,47,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 10º"
+1999/00,11,Khaitan,27,6,10,11,33,41,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 11º"
+1999/00,12,Al-Yarmouk de Mishref,27,9,8,10,29,36,35,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 12º"
+1999/00,13,Al-Fahaheel,27,6,9,12,35,47,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 13º"
+1999/00,14,Al-Sulaibikhat,27,2,6,19,26,80,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 14º"
+2000/01,1,Al-Kuwait,14,8,4,2,22,11,28,,campeao,RSSSF (com o campeão da lista em cima),
+2000/01,2,Al-Salmiya,14,7,3,4,21,15,24,,,RSSSF (com o campeão da lista em cima),
+2000/01,3,Al-Arabi de Kuwait City,14,6,6,2,15,10,24,,,RSSSF (com o campeão da lista em cima),
+2000/01,4,Kazma,14,5,6,3,15,11,21,,,RSSSF (com o campeão da lista em cima),
+2000/01,5,Al-Qadsia de Kuwait City,14,5,4,5,21,17,19,,,RSSSF (com o campeão da lista em cima),
+2000/01,6,Al-Nasr de Jleeb Al-Shuyoukh,14,5,2,7,11,15,17,,,RSSSF (com o campeão da lista em cima),
+2000/01,7,Al-Tadamon de Farwaniya,14,4,4,6,16,20,16,,,RSSSF (com o campeão da lista em cima),
+2000/01,8,Al-Jahra,14,0,3,11,10,32,3,,rebaixado,RSSSF (com o campeão da lista em cima),
+2001/02,1,Al-Arabi de Kuwait City,14,8,2,4,21,16,26,,campeao,RSSSF (com o campeão da lista em cima),
+2001/02,2,Al-Qadsia de Kuwait City,14,7,4,3,21,13,25,,,RSSSF (com o campeão da lista em cima),
+2001/02,3,Al-Salmiya,14,6,5,3,26,20,23,,,RSSSF (com o campeão da lista em cima),
+2001/02,4,Al-Kuwait,14,6,2,6,21,15,20,,,RSSSF (com o campeão da lista em cima),
+2001/02,5,Kazma,14,4,6,4,24,23,18,,,RSSSF (com o campeão da lista em cima),
+2001/02,6,Al-Nasr de Jleeb Al-Shuyoukh,14,3,6,5,19,19,15,,,RSSSF (com o campeão da lista em cima),
+2001/02,7,Al-Sahel de Abu Halifa,14,3,5,6,15,25,14,,,RSSSF (com o campeão da lista em cima),
+2001/02,8,Al-Tadamon de Farwaniya,14,2,4,8,15,30,10,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002/03,1,Al-Qadsia de Kuwait City,14,9,1,4,22,12,28,,campeao,RSSSF (com o campeão da lista em cima),
+2002/03,2,Al-Arabi de Kuwait City,14,7,5,2,21,12,26,,,RSSSF (com o campeão da lista em cima),
+2002/03,3,Kazma,14,7,3,4,14,7,24,,,RSSSF (com o campeão da lista em cima),
+2002/03,4,Al-Kuwait,14,6,4,4,25,16,22,,,RSSSF (com o campeão da lista em cima),
+2002/03,5,Al-Salmiya,14,5,4,5,23,23,19,,,RSSSF (com o campeão da lista em cima),
+2002/03,6,Al-Shabab de Ahmadi,14,4,4,6,14,18,16,,,RSSSF (com o campeão da lista em cima),
+2002/03,7,Al-Nasr de Jleeb Al-Shuyoukh,14,4,2,8,20,27,14,,,RSSSF (com o campeão da lista em cima),
+2002/03,8,Al-Sahel de Abu Halifa,14,1,3,10,17,41,6,,,RSSSF (com o campeão da lista em cima),
+2003/04,1,Al-Qadsia de Kuwait City,13,10,1,2,27,8,31,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
+2003/04,2,Al-Salmiya,13,8,3,2,23,7,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
+2003/04,3,Al-Arabi de Kuwait City,13,9,2,2,24,9,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
+2003/04,4,Al-Kuwait,13,7,4,2,26,9,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
+2003/04,5,Kazma,13,8,1,4,18,15,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),5º lugar
+2003/04,6,Al-Shabab de Ahmadi,13,4,4,5,17,17,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),6º lugar
+2003/04,7,Al-Tadamon de Farwaniya,13,5,4,4,20,19,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),7º lugar
+2003/04,8,Al-Jahra,13,4,4,5,15,16,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),8º lugar
+2003/04,9,Khaitan,13,4,1,8,14,20,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º"
+2003/04,10,Al-Yarmouk de Mishref,13,3,4,6,8,18,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º"
+2003/04,11,Al-Sahel de Abu Halifa,13,3,2,8,10,20,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º"
+2003/04,12,Al-Fahaheel,13,3,2,8,10,26,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º"
+2003/04,13,Al-Sulaibikhat,13,2,3,8,13,34,9,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º"
+2003/04,14,Al-Nasr de Jleeb Al-Shuyoukh,13,1,5,7,14,21,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º"
+2004/05,1,Al-Qadsia de Kuwait City,16,12,1,3,39,14,40,3,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 1º"
+2004/05,2,Al-Kuwait,16,10,3,3,37,16,35,2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 2º"
+2004/05,3,Al-Arabi de Kuwait City,16,9,3,4,29,16,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 3º"
+2004/05,4,Al-Yarmouk de Mishref,16,8,1,7,30,29,26,1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 4º"
+2004/05,5,Al-Salmiya,16,7,4,5,26,14,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do 5º ao 8º lugar, 5º"
+2004/05,6,Kazma,16,8,3,5,20,13,29,2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do 5º ao 8º lugar, 6º"
+2004/05,7,Al-Nasr de Jleeb Al-Shuyoukh,16,8,1,7,17,20,26,1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do 5º ao 8º lugar, 7º"
+2004/05,8,Al-Sahel de Abu Halifa,16,7,3,6,23,22,27,3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do 5º ao 8º lugar, 8º"
+2004/05,9,Al-Fahaheel,13,4,3,6,20,29,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º"
+2004/05,10,Al-Tadamon de Farwaniya,13,4,2,7,21,34,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 10º"
+2004/05,11,Al-Sulaibikhat,13,4,1,8,14,22,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º"
+2004/05,12,Al-Jahra,13,3,4,6,11,21,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º"
+2004/05,13,Khaitan,13,3,2,8,16,28,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º"
+2004/05,14,Al-Shabab de Ahmadi,13,0,1,12,9,34,1,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º"
+2005/06,1,Al-Kuwait,26,21,3,2,63,10,66,,campeao,RSSSF (com o campeão da lista em cima),
+2005/06,2,Al-Qadsia de Kuwait City,26,19,5,2,67,14,62,,,RSSSF (com o campeão da lista em cima),
+2005/06,3,Al-Salmiya,26,18,4,4,78,24,58,,,RSSSF (com o campeão da lista em cima),
+2005/06,4,Al-Arabi de Kuwait City,26,17,5,4,58,15,56,,,RSSSF (com o campeão da lista em cima),
+2005/06,5,Kazma,26,14,8,4,47,19,50,,,RSSSF (com o campeão da lista em cima),
+2005/06,6,Al-Tadamon de Farwaniya,26,10,9,7,34,30,39,,,RSSSF (com o campeão da lista em cima),
+2005/06,7,Al-Sahel de Abu Halifa,26,8,7,11,23,36,31,,,RSSSF (com o campeão da lista em cima),
+2005/06,8,Al-Fahaheel,26,8,7,11,20,41,31,,,RSSSF (com o campeão da lista em cima),
+2005/06,9,Al-Yarmouk de Mishref,26,7,8,11,32,42,29,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005/06,10,Al-Nasr de Jleeb Al-Shuyoukh,26,6,6,14,21,36,24,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005/06,11,Al-Jahra,26,6,6,14,21,43,24,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005/06,12,Khaitan,26,3,4,19,14,68,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005/06,13,Al-Shabab de Ahmadi,26,3,3,20,25,69,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+2005/06,14,Al-Sulaibikhat,26,3,3,20,15,71,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+2006/07,1,Al-Kuwait,14,10,2,2,24,12,32,,campeao,RSSSF (com o campeão da lista em cima),
+2006/07,2,Kazma,14,10,2,2,23,8,32,,,RSSSF (com o campeão da lista em cima),
+2006/07,3,Al-Salmiya,14,10,1,3,33,15,31,,,RSSSF (com o campeão da lista em cima),
+2006/07,4,Al-Qadsia de Kuwait City,14,8,1,5,27,19,25,,,RSSSF (com o campeão da lista em cima),
+2006/07,5,Al-Sahel de Abu Halifa,14,3,3,8,14,31,12,,,RSSSF (com o campeão da lista em cima),
+2006/07,6,Al-Arabi de Kuwait City,14,1,6,7,11,21,9,,,RSSSF (com o campeão da lista em cima),
+2006/07,7,Al-Tadamon de Farwaniya,14,2,3,9,15,28,9,,,RSSSF (com o campeão da lista em cima),
+2006/07,8,Al-Fahaheel,14,2,2,10,8,21,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,1,Al-Kuwait,16,11,2,3,25,10,35,,campeao,RSSSF (com o campeão da lista em cima),
+2007/08,2,Al-Qadsia de Kuwait City,16,10,4,2,33,11,34,,,RSSSF (com o campeão da lista em cima),
+2007/08,3,Al-Salmiya,16,10,4,2,29,14,34,,,RSSSF (com o campeão da lista em cima),
+2007/08,4,Al-Arabi de Kuwait City,16,8,3,5,25,13,27,,,RSSSF (com o campeão da lista em cima),
+2007/08,5,Kazma,16,8,3,5,28,18,27,,,RSSSF (com o campeão da lista em cima),
+2007/08,6,Al-Tadamon de Farwaniya,16,4,4,8,13,26,16,,,RSSSF (com o campeão da lista em cima),
+2007/08,7,Al-Nasr de Jleeb Al-Shuyoukh,16,4,3,9,16,31,15,,,RSSSF (com o campeão da lista em cima),
+2007/08,8,Al-Sahel de Abu Halifa,16,2,2,12,10,32,8,,rebaixado,RSSSF (com o campeão da lista em cima),
+2007/08,9,Al-Jahra,16,1,3,12,13,37,6,,rebaixado,RSSSF (com o campeão da lista em cima),
+2008/09,1,Al-Qadsia de Kuwait City,21,12,4,5,32,22,40,,campeao,RSSSF (com o campeão da lista em cima),
+2008/09,2,Kazma,21,11,3,7,23,22,36,,,RSSSF (com o campeão da lista em cima),
+2008/09,3,Al-Kuwait,21,10,5,6,34,23,35,,,RSSSF (com o campeão da lista em cima),
+2008/09,4,Al-Salmiya,21,8,7,6,25,25,31,,,RSSSF (com o campeão da lista em cima),
+2008/09,5,Al-Arabi de Kuwait City,21,8,6,7,24,18,30,,,RSSSF (com o campeão da lista em cima),
+2008/09,6,Al-Nasr de Jleeb Al-Shuyoukh,21,7,5,9,24,28,26,,,RSSSF (com o campeão da lista em cima),
+2008/09,7,Al-Tadamon de Farwaniya,21,4,7,10,19,30,19,,,RSSSF (com o campeão da lista em cima),
+2008/09,8,Al-Shabab de Ahmadi,21,2,7,12,22,35,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009/10,1,Al-Qadsia de Kuwait City,21,15,3,3,49,14,48,,campeao,RSSSF (com o campeão da lista em cima),
+2009/10,2,Al-Kuwait,21,14,4,3,42,16,46,,,RSSSF (com o campeão da lista em cima),
+2009/10,3,Al-Nasr de Jleeb Al-Shuyoukh,21,12,5,4,29,21,41,,,RSSSF (com o campeão da lista em cima),
+2009/10,4,Kazma,21,11,4,6,40,26,37,,,RSSSF (com o campeão da lista em cima),
+2009/10,5,Al-Arabi de Kuwait City,21,7,9,5,31,17,30,,,RSSSF (com o campeão da lista em cima),
+2009/10,6,Al-Salmiya,21,5,5,11,24,44,20,,,RSSSF (com o campeão da lista em cima),
+2009/10,7,Al-Tadamon de Farwaniya,21,2,2,17,13,45,8,,,RSSSF (com o campeão da lista em cima),
+2009/10,8,Al-Sulaibikhat,21,2,0,19,15,60,6,,rebaixado,RSSSF (com o campeão da lista em cima),
+2010/11,1,Al-Qadsia de Kuwait City,21,16,3,2,47,10,51,,campeao,RSSSF (com o campeão da lista em cima),
+2010/11,2,Al-Kuwait,21,14,5,2,46,17,47,,,RSSSF (com o campeão da lista em cima),
+2010/11,3,Al-Arabi de Kuwait City,21,12,3,6,28,19,39,,,RSSSF (com o campeão da lista em cima),
+2010/11,4,Kazma,21,11,5,5,28,14,38,,,RSSSF (com o campeão da lista em cima),
+2010/11,5,Al-Jahra,21,5,4,12,14,31,19,,,RSSSF (com o campeão da lista em cima),
+2010/11,6,Al-Nasr de Jleeb Al-Shuyoukh,21,4,4,13,18,34,16,,,RSSSF (com o campeão da lista em cima),
+2010/11,7,Al-Salmiya,21,3,5,13,17,36,14,,,RSSSF (com o campeão da lista em cima),
+2010/11,8,Al-Sahel de Abu Halifa,21,3,3,15,16,53,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,1,Al-Qadsia de Kuwait City,21,16,3,2,40,10,51,,campeao,RSSSF (com o campeão da lista em cima),
+2011/12,2,Al-Kuwait,21,11,7,3,29,19,40,,,RSSSF (com o campeão da lista em cima),
+2011/12,3,Al-Arabi de Kuwait City,21,9,6,6,27,20,33,,,RSSSF (com o campeão da lista em cima),
+2011/12,4,Al-Salmiya,21,7,4,10,26,34,25,,,RSSSF (com o campeão da lista em cima),
+2011/12,5,Al-Jahra,21,4,12,5,25,30,24,,,RSSSF (com o campeão da lista em cima),
+2011/12,6,Kazma,21,5,7,9,31,38,22,,,RSSSF (com o campeão da lista em cima),
+2011/12,7,Al-Nasr de Jleeb Al-Shuyoukh,21,4,5,12,23,35,17,,,RSSSF (com o campeão da lista em cima),
+2011/12,8,Al-Shabab de Ahmadi,21,2,8,11,20,35,14,,rebaixado,RSSSF (com o campeão da lista em cima),
+2012/13,1,Al-Kuwait,21,16,5,0,54,13,53,,campeao,RSSSF (com o campeão da lista em cima),
+2012/13,2,Al-Qadsia de Kuwait City,21,11,8,2,39,16,41,,,RSSSF (com o campeão da lista em cima),
+2012/13,3,Al-Arabi de Kuwait City,21,11,6,4,35,20,39,,,RSSSF (com o campeão da lista em cima),
+2012/13,4,Al-Nasr de Jleeb Al-Shuyoukh,21,6,4,11,20,29,22,,,RSSSF (com o campeão da lista em cima),
+2012/13,5,Al-Jahra,21,5,6,10,15,26,21,,,RSSSF (com o campeão da lista em cima),
+2012/13,6,Al-Salmiya,21,4,7,10,15,30,19,,,RSSSF (com o campeão da lista em cima),
+2012/13,7,Al-Sulaibikhat,21,5,4,12,18,47,19,,,RSSSF (com o campeão da lista em cima),
+2012/13,8,Kazma,21,3,6,12,17,32,15,,,RSSSF (com o campeão da lista em cima),
+2013/14,1,Al-Qadsia de Kuwait City,26,21,5,0,66,14,68,,campeao,RSSSF (com o campeão da lista em cima),
+2013/14,2,Al-Kuwait,26,20,4,2,67,19,64,,,RSSSF (com o campeão da lista em cima),
+2013/14,3,Al-Jahra,26,17,4,5,46,35,55,,,RSSSF (com o campeão da lista em cima),
+2013/14,4,Kazma,26,15,7,4,42,26,52,,,RSSSF (com o campeão da lista em cima),
+2013/14,5,Al-Arabi de Kuwait City,26,12,7,7,53,29,43,,,RSSSF (com o campeão da lista em cima),
+2013/14,6,Al-Salmiya,26,11,4,11,54,47,37,,,RSSSF (com o campeão da lista em cima),
+2013/14,7,Al-Tadamon de Farwaniya,26,11,3,12,45,47,36,,,RSSSF (com o campeão da lista em cima),
+2013/14,8,Al-Nasr de Jleeb Al-Shuyoukh,26,9,6,11,40,42,33,,,RSSSF (com o campeão da lista em cima),
+2013/14,9,Khaitan,26,8,4,14,23,44,28,,,RSSSF (com o campeão da lista em cima),
+2013/14,10,Al-Yarmouk de Mishref,26,7,6,13,21,41,27,,,RSSSF (com o campeão da lista em cima),
+2013/14,11,Al-Sulaibikhat,26,4,7,15,27,51,19,,,RSSSF (com o campeão da lista em cima),
+2013/14,12,Al-Sahel de Abu Halifa,26,5,3,18,28,51,18,,,RSSSF (com o campeão da lista em cima),
+2013/14,13,Al-Shabab de Ahmadi,26,4,6,16,19,48,18,,,RSSSF (com o campeão da lista em cima),
+2013/14,14,Al-Fahaheel,26,3,4,19,21,58,13,,,RSSSF (com o campeão da lista em cima),
+2014/15,1,Al-Kuwait,26,20,6,0,70,12,66,,campeao,RSSSF (com o campeão da lista em cima),
+2014/15,2,Al-Arabi de Kuwait City,26,21,3,2,66,12,66,,,RSSSF (com o campeão da lista em cima),
+2014/15,3,Al-Jahra,26,17,6,3,57,23,57,,,RSSSF (com o campeão da lista em cima),
+2014/15,4,Al-Qadsia de Kuwait City,26,17,5,4,61,21,56,,,RSSSF (com o campeão da lista em cima),
+2014/15,5,Al-Salmiya,26,16,6,4,70,25,54,,,RSSSF (com o campeão da lista em cima),
+2014/15,6,Kazma,26,16,5,5,60,30,53,,,RSSSF (com o campeão da lista em cima),
+2014/15,7,Al-Sulaibikhat,26,9,6,11,26,34,33,,,RSSSF (com o campeão da lista em cima),
+2014/15,8,Khaitan,26,8,6,12,32,40,30,,,RSSSF (com o campeão da lista em cima),
+2014/15,9,Al-Nasr de Jleeb Al-Shuyoukh,26,6,5,15,25,41,23,,,RSSSF (com o campeão da lista em cima),
+2014/15,10,Al-Shabab de Ahmadi,26,4,7,15,21,58,19,,,RSSSF (com o campeão da lista em cima),
+2014/15,11,Al-Yarmouk de Mishref,26,3,8,15,26,50,17,,,RSSSF (com o campeão da lista em cima),
+2014/15,12,Al-Sahel de Abu Halifa,26,3,5,18,25,73,14,,,RSSSF (com o campeão da lista em cima),
+2014/15,13,Al-Fahaheel,26,3,4,19,24,70,13,,,RSSSF (com o campeão da lista em cima),
+2014/15,14,Al-Tadamon de Farwaniya,26,2,2,22,15,89,8,,,RSSSF (com o campeão da lista em cima),
+2015/16,1,Al-Qadsia de Kuwait City,24,20,2,2,75,12,62,,campeao,RSSSF (com o campeão da lista em cima),
+2015/16,2,Al-Salmiya,24,19,3,2,52,19,60,,,RSSSF (com o campeão da lista em cima),
+2015/16,3,Al-Kuwait,24,17,5,2,54,16,56,,,RSSSF (com o campeão da lista em cima),
+2015/16,4,Kazma,24,12,8,4,55,32,44,,,RSSSF (com o campeão da lista em cima),
+2015/16,5,Al-Arabi de Kuwait City,24,10,6,8,49,31,36,,,RSSSF (com o campeão da lista em cima),
+2015/16,6,Khaitan,24,9,3,12,28,46,30,,,RSSSF (com o campeão da lista em cima),
+2015/16,7,Al-Fahaheel,24,6,9,9,29,39,27,,,RSSSF (com o campeão da lista em cima),
+2015/16,8,Al-Jahra,24,8,3,13,31,54,27,,,RSSSF (com o campeão da lista em cima),
+2015/16,9,Al-Sulaibikhat,24,6,6,12,28,46,24,,,RSSSF (com o campeão da lista em cima),
+2015/16,10,Al-Sahel de Abu Halifa,24,6,6,12,22,41,24,,,RSSSF (com o campeão da lista em cima),
+2015/16,11,Al-Shabab de Ahmadi,24,7,3,14,24,49,24,,,RSSSF (com o campeão da lista em cima),
+2015/16,12,Al-Yarmouk de Mishref,24,3,4,17,22,46,13,,,RSSSF (com o campeão da lista em cima),
+2015/16,13,Al-Nasr de Jleeb Al-Shuyoukh,24,1,4,19,12,56,7,,,RSSSF (com o campeão da lista em cima),
+2016/17,1,Al-Kuwait,28,21,6,1,70,17,69,,campeao,RSSSF (com o campeão da lista em cima),
+2016/17,2,Al-Qadsia de Kuwait City,28,21,4,3,57,17,67,,,RSSSF (com o campeão da lista em cima),
+2016/17,3,Al-Nasr de Jleeb Al-Shuyoukh,28,18,3,7,49,30,57,,,RSSSF (com o campeão da lista em cima),
+2016/17,4,Al-Arabi de Kuwait City,28,14,9,5,55,36,51,,,RSSSF (com o campeão da lista em cima),
+2016/17,5,Kazma,28,12,10,6,54,36,46,,,RSSSF (com o campeão da lista em cima),
+2016/17,6,Al-Salmiya,28,12,7,9,47,33,43,,,RSSSF (com o campeão da lista em cima),
+2016/17,7,Al-Jahra,28,12,4,12,52,51,40,,,RSSSF (com o campeão da lista em cima),
+2016/17,8,Al-Tadamon de Farwaniya,28,10,9,9,39,37,39,,,RSSSF (com o campeão da lista em cima),
+2016/17,9,Al-Fahaheel,28,11,5,12,39,43,38,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,10,Al-Shabab de Ahmadi,28,6,11,11,39,46,29,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,11,Al-Yarmouk de Mishref,28,6,9,13,37,46,27,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,12,Khaitan,28,6,4,18,25,56,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,13,Al-Sahel de Abu Halifa,28,5,7,16,27,61,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,14,Al-Sulaibikhat,28,5,6,17,27,41,21,,rebaixado,RSSSF (com o campeão da lista em cima),
+2016/17,15,Burgan,28,3,2,23,23,90,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2017/18,1,Al-Kuwait,21,15,4,2,51,18,49,,campeao,RSSSF (com o campeão da lista em cima),
+2017/18,2,Al-Salmiya,21,10,3,8,31,32,33,,,RSSSF (com o campeão da lista em cima),
+2017/18,3,Al-Qadsia de Kuwait City,21,9,6,6,37,25,33,,,RSSSF (com o campeão da lista em cima),
+2017/18,4,Kazma,21,6,11,4,29,28,29,,,RSSSF (com o campeão da lista em cima),
+2017/18,5,Al-Arabi de Kuwait City,21,7,6,8,30,29,27,,,RSSSF (com o campeão da lista em cima),
+2017/18,6,Al-Nasr de Jleeb Al-Shuyoukh,21,8,2,11,30,39,26,,,RSSSF (com o campeão da lista em cima),
+2017/18,7,Al-Jahra,21,8,2,11,38,40,26,,,RSSSF (com o campeão da lista em cima),
+2017/18,8,Al-Tadamon de Farwaniya,21,2,4,15,33,68,10,,,RSSSF (com o campeão da lista em cima),
+2018/19,1,Al-Kuwait,18,13,3,2,52,14,42,,campeao,RSSSF (com o campeão da lista em cima),
+2018/19,2,Al-Qadsia de Kuwait City,18,11,3,4,34,15,36,,,RSSSF (com o campeão da lista em cima),
+2018/19,3,Al-Salmiya,18,9,6,3,31,23,33,,,RSSSF (com o campeão da lista em cima),
+2018/19,4,Kazma,18,7,7,4,30,24,28,,,RSSSF (com o campeão da lista em cima),
+2018/19,5,Al-Arabi de Kuwait City,18,7,6,5,27,24,27,,,RSSSF (com o campeão da lista em cima),
+2018/19,6,Al-Nasr de Jleeb Al-Shuyoukh,18,4,6,8,16,26,18,,,RSSSF (com o campeão da lista em cima),
+2018/19,7,Al-Tadamon de Farwaniya,18,4,5,9,18,27,17,,,RSSSF (com o campeão da lista em cima),
+2018/19,8,Al-Shabab de Ahmadi,18,4,4,10,18,39,16,,,RSSSF (com o campeão da lista em cima),
+2018/19,9,Al-Jahra,18,4,3,11,16,29,15,,rebaixado,RSSSF (com o campeão da lista em cima),
+2018/19,10,Al-Fahaheel,18,2,7,9,21,42,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+2019/20,1,Al-Kuwait,18,13,4,1,49,12,43,,campeao,RSSSF (com o campeão da lista em cima),
+2019/20,2,Al-Qadsia de Kuwait City,18,10,6,2,29,11,36,,,RSSSF (com o campeão da lista em cima),
+2019/20,3,Al-Salmiya,18,11,2,5,42,26,35,,,RSSSF (com o campeão da lista em cima),
+2019/20,4,Al-Arabi de Kuwait City,18,9,4,5,26,21,31,,,RSSSF (com o campeão da lista em cima),
+2019/20,5,Kazma,18,9,1,8,29,25,28,,,RSSSF (com o campeão da lista em cima),
+2019/20,6,Al-Nasr de Jleeb Al-Shuyoukh,18,6,3,9,18,22,21,,,RSSSF (com o campeão da lista em cima),
+2019/20,7,Al-Sahel de Abu Halifa,18,4,6,8,16,36,18,,,RSSSF (com o campeão da lista em cima),
+2019/20,8,Al-Shabab de Ahmadi,18,4,5,9,17,32,17,,,RSSSF (com o campeão da lista em cima),
+2019/20,9,Al-Tadamon de Farwaniya,18,3,4,11,21,39,13,,,RSSSF (com o campeão da lista em cima),
+2019/20,10,Al-Yarmouk de Mishref,18,1,5,12,16,39,8,,,RSSSF (com o campeão da lista em cima),
+2020/21,1,Al-Arabi de Kuwait City,32,19,9,4,58,33,66,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 1º"
+2020/21,2,Al-Qadsia de Kuwait City,32,20,8,4,60,30,68,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º"
+2020/21,3,Al-Kuwait,32,16,10,6,62,36,58,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º"
+2020/21,4,Kazma,32,14,11,7,52,32,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º"
+2020/21,5,Al-Nasr de Jleeb Al-Shuyoukh,32,16,6,10,46,28,54,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º"
+2020/21,6,Al-Salmiya,32,14,7,11,55,45,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º"
+2020/21,7,Al-Shabab de Ahmadi,32,10,11,11,35,41,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 7º"
+2020/21,8,Al-Fahaheel,32,8,10,14,34,48,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 8º"
+2020/21,9,Khaitan,32,8,8,16,37,65,32,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 9º"
+2020/21,10,Al-Sahel de Abu Halifa,32,8,6,18,35,51,30,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 10º"
+2020/21,11,Burgan,14,4,5,5,13,16,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º"
+2020/21,12,Al-Jahra,14,2,5,7,13,20,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º"
+2020/21,13,Al-Yarmouk de Mishref,14,2,2,10,22,36,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º"
+2020/21,14,Al-Tadamon de Farwaniya,14,2,2,10,14,31,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º"
+2020/21,15,Al-Sulaibikhat,14,1,2,11,9,33,5,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 15º"
+2021/22,1,Al-Kuwait,18,13,3,2,37,11,42,,campeao,RSSSF (com o campeão da lista em cima),
+2021/22,2,Kazma,18,10,5,3,24,17,35,,,RSSSF (com o campeão da lista em cima),
+2021/22,3,Al-Arabi de Kuwait City,18,10,2,6,32,23,32,,,RSSSF (com o campeão da lista em cima),
+2021/22,4,Al-Salmiya,18,9,4,5,32,24,31,,,RSSSF (com o campeão da lista em cima),
+2021/22,5,Al-Qadsia de Kuwait City,18,9,3,6,25,23,30,,,RSSSF (com o campeão da lista em cima),
+2021/22,6,Al-Nasr de Jleeb Al-Shuyoukh,18,7,3,8,28,24,24,,,RSSSF (com o campeão da lista em cima),
+2021/22,7,Al-Fahaheel,18,4,6,8,16,26,18,,,RSSSF (com o campeão da lista em cima),
+2021/22,8,Al-Tadamon de Farwaniya,18,4,4,10,30,41,16,,,RSSSF (com o campeão da lista em cima),
+2021/22,9,Al-Yarmouk de Mishref,18,3,3,12,20,35,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+2021/22,10,Al-Shabab de Ahmadi,18,3,3,12,9,29,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+2022/23,1,Al-Kuwait,28,15,10,3,65,33,55,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2022/23,2,Al-Arabi de Kuwait City,28,13,10,5,53,34,49,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2022/23,3,Kazma,28,13,7,8,51,47,46,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2022/23,4,Al-Qadsia de Kuwait City,28,11,8,9,44,44,41,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2022/23,5,Al-Fahaheel,28,9,4,15,44,51,31,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2022/23,6,Al-Salmiya,28,7,9,12,37,46,30,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2022/23,7,Al-Nasr de Jleeb Al-Shuyoukh,24,9,7,8,41,47,34,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2022/23,8,Al-Jahra,24,8,6,10,28,36,30,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2022/23,9,Al-Tadamon de Farwaniya,24,6,5,13,28,47,23,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2022/23,10,Al-Sahel de Abu Halifa,24,5,6,13,31,37,21,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2023/24,1,Al-Kuwait,28,21,6,1,72,21,69,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2023/24,2,Al-Arabi de Kuwait City,28,17,8,3,62,27,59,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2023/24,3,Al-Qadsia de Kuwait City,28,15,9,4,51,25,54,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2023/24,4,Al-Salmiya,28,9,9,10,35,41,36,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2023/24,5,Al-Fahaheel,28,8,9,11,37,44,33,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2023/24,6,Al-Nasr de Jleeb Al-Shuyoukh,28,7,4,17,42,60,25,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2023/24,7,Kazma,24,10,5,9,38,39,35,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2023/24,8,Khaitan,24,5,6,13,17,39,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2023/24,9,Al-Shabab de Ahmadi,24,6,2,16,18,50,20,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2023/24,10,Al-Jahra,24,4,2,18,28,54,14,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2024/25,1,Al-Kuwait,23,19,3,1,67,15,60,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2024/25,2,Al-Arabi de Kuwait City,23,17,4,2,45,17,55,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2024/25,3,Al-Qadsia de Kuwait City,23,12,2,9,41,37,38,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2024/25,4,Al-Salmiya,23,10,6,7,42,40,36,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2024/25,5,Al-Fahaheel,23,9,8,6,45,37,35,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2024/25,6,Al-Tadamon de Farwaniya,23,6,3,14,27,52,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2024/25,7,Kazma,21,5,6,10,24,30,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2024/25,8,Al-Nasr de Jleeb Al-Shuyoukh,21,5,4,12,26,41,19,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2024/25,9,Khaitan,21,2,6,13,14,36,12,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2024/25,10,Al-Yarmouk de Mishref,21,2,6,13,25,51,12,,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2025/26,1,Al-Kuwait,23,15,8,0,56,15,53,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2025/26,2,Al-Arabi de Kuwait City,23,11,6,6,37,17,39,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2025/26,3,Al-Qadsia de Kuwait City,23,11,6,6,38,20,39,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2025/26,4,Kazma,23,10,8,5,28,21,38,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2025/26,5,Al-Salmiya,23,10,7,6,29,22,37,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2025/26,6,Al-Fahaheel,23,6,4,13,23,48,22,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2025/26,7,Al-Tadamon de Farwaniya,21,6,4,11,19,32,22,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2025/26,8,Al-Nasr de Jleeb Al-Shuyoukh,21,5,6,10,22,26,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2025/26,9,Al-Shabab de Ahmadi,21,5,6,10,16,39,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2025/26,10,Al-Jahra,21,3,3,15,14,42,12,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento

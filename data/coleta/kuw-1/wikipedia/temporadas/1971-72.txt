@@ -1,0 +1,79 @@
+{{Infobox football league season
+| season = 1971-72
+| champions = [[Kuwait SC|Al-Kuwait]]
+| prev_season=[[1970–71 Kuwaiti Premier League|1970–71]]
+| next_season=[[1972–73 Kuwaiti Premier League|1972–73]]
+}}
+'''1971-72 [[Kuwaiti Premier League]]''' was the 11th season of the First League Division.
+
+==Overview==
+[[Kuwait SC|Al-Kuwait]] won the championship.
+
+== League table ==
+{{#invoke:Sports table|main|style=WDL
+|section=League table
+|winpoints=2
+|source=[https://www.rsssf.org/tablesk/kuw70s.html#72]
+
+<!--Update team positions here-->
+|team1=QAD |team2=KUW |team3=YAR |team4=ARA |team5=KAZ |team6=KHA |team7=FAH
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_ARA=5  |draw_ARA=4 |loss_ARA=3  |gf_ARA=16 |ga_ARA=11 |status_ARA=
+|win_KUW=9 |draw_KUW=2 |loss_KUW=1  |gf_KUW=24 |ga_KUW=7 |status_KUW=C
+|win_QAD=9 |draw_QAD=2 |loss_QAD=1  |gf_QAD=25 |ga_QAD=6 |status_QAD=
+|win_KAZ=3  |draw_KAZ=3 |loss_KAZ=6 |gf_KAZ=24 |ga_KAZ=21 |status_KAZ=
+|win_YAR=7  |draw_YAR=0 |loss_YAR=5 |gf_YAR=21 |ga_YAR=13 |status_YAR=
+|win_FAH=0  |draw_FAH=2 |loss_FAH=10  |gf_FAH=3 |ga_FAH=39 |status_FAH=R
+|win_KHA=1  |draw_KHA=3 |loss_KHA=8  |gf_KHA=8 |ga_KHA=24 |status_KHA=
+
+<!--Update team qualifications here (defined below)-->
+|result1= CHA|result2= CHA|result7= REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARA=[[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|name_KAZ=[[Kazma SC|Kazma]]
+|name_KUW=[[Kuwait SC|Al-Kuwait]]
+|name_QAD=[[Qadsia SC|Al-Qadsia]]
+|name_FAH=[[Al-Fahaheel FC|Fahaheel]]
+|name_YAR=[[Al-Yarmouk SC (Kuwait)|Al-Yarmouk]]
+|name_KHA=[[Khaitan SC|Khaitan]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CHA=green2 |text_CHA=Participants in the [[1971–72 Kuwaiti Premier League#Championship play-off|Championship play-off]]
+|col_REL=red1 |text_REL=Relegated
+}}
+
+==Championship play-off==
+<onlyinclude>{{Football box
+|date       = {{Start date|1972|5|2|df=y}}
+|time       = 
+|team1      = [[Kuwait SC|Al-Kuwait]]
+|score      = 1–0
+|report     = 
+|team2      = [[Qadsia SC|Qadsia]]
+|goals1     =
+|goals2     =
+|stadium    = 
+|attendance =
+|referee    = 
+}}</onlyinclude>
+
+==References==
+*[https://www.rsssf.org/tablesk/kuwchamp.html RSSSF]
+{{Reflist}}
+
+{{Kuwaiti Premier League seasons}}
+
+{{DEFAULTSORT:Kuwaiti Premier League}}
+[[Category:Kuwait Premier League seasons|1971–72]]
+[[Category:1971–72 in Kuwaiti football leagues|1]]
+[[Category:1971–72 in Asian men's top-tier association football leagues|Kuwait]]
+
+{{Kuwait-footy-competition-stub}}

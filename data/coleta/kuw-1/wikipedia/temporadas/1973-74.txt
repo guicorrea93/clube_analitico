@@ -1,0 +1,66 @@
+{{Infobox football league season
+| season = 1973–74
+| dates =
+| champions = 
+| prev_season=[[1972–73 Kuwaiti Premier League|1972–73]]
+| next_season=[[1974–75 Kuwaiti Premier League|1974–75]]
+}}
+Statistics of [[Kuwaiti Premier League]] in the 1973–74 season.
+
+==Overview==
+[[Al Kuwait Kaifan]] won the championship.
+
+== League table ==
+{{#invoke:Sports table|main|style=WDL
+|section=League table
+|winpoints=2
+|source=[https://www.rsssf.org/tablesk/kuw70s.html#74]
+
+<!--Update team positions here-->
+|team1=KUW|team2=ARA|team3=QAD|team4=SAL|team5=FAH|team6=KAZ|team7=YAR
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_ARA=7  |draw_ARA=2 |loss_ARA=3  |gf_ARA=16|ga_ARA=9|status_ARA=
+|win_KUW=7 |draw_KUW=3 |loss_KUW=2  |gf_KUW=21|ga_KUW=6|status_KUW=C
+|win_QAD=4 |draw_QAD=5 |loss_QAD=3  |gf_QAD=29|ga_QAD=17|status_QAD=
+|win_KAZ=2  |draw_KAZ=5 |loss_KAZ=5 |gf_KAZ=11|ga_KAZ=18|status_KAZ=
+|win_YAR=3  |draw_YAR=2 |loss_YAR=7 |gf_YAR=16|ga_YAR=26|status_YAR=R
+|win_FAH=4  |draw_FAH=2 |loss_FAH=6  |gf_FAH=13|ga_FAH=28|status_FAH=
+|win_SAL=4 |draw_SAL=3 |loss_SAL=5 |gf_SAL=18|ga_SAL=20|status_SAL=
+
+<!--Update team qualifications here (defined below)-->
+|result1=CHA |result7=REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARA=[[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|name_KAZ=[[Kazma SC|Kazma]]
+|name_KUW=[[Kuwait SC|Al-Kuwait]]
+|name_QAD=[[Qadsia SC|Al-Qadsia]]
+|name_YAR=[[Al-Yarmouk SC (Kuwait)|Al-Yarmouk]]
+|name_SAL=[[Al Salmiya Club]]
+|name_FAH=[[Al-Fahaheel FC|Fahaheel]]
+
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CHA=green2 |text_CHA=Champions
+|col_REL=red1 |text_REL=Relegated
+}}
+
+
+==References==
+*[https://www.rsssf.org/tablesk/kuwchamp.html RSSSF]
+
+{{Kuwaiti Premier League seasons}}
+
+{{DEFAULTSORT:Kuwaiti Premier League}}
+[[Category:Kuwait Premier League seasons|1973–74]]
+[[Category:1973–74 in Kuwaiti football leagues|1]]
+[[Category:1973–74 in Asian men's top-tier association football leagues|Kuwait]]
+
+{{Kuwait-footy-competition-stub}}

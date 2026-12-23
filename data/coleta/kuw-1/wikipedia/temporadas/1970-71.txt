@@ -1,0 +1,61 @@
+{{Infobox football league season
+| season = 1970-71
+| champions = [[Qadsia SC|Al-Qadsia]]
+| prev_season=[[1969–70 Kuwaiti Premier League|1969–70]]
+| next_season=[[1971–72 Kuwaiti Premier League|1971–72]]
+}}
+'''1970-71 [[Kuwaiti Premier League]]''' was the 10th season of the First League Division.
+
+==Overview==
+[[Qadsia SC|Al-Qadsia]] won the championship.
+
+== League table ==
+{{#invoke:Sports table|main|style=WDL
+|section=League table
+|winpoints=2
+|source=[https://www.rsssf.org/tablesk/kuw70s.html#71]
+
+<!--Update team positions here-->
+|team1=QAD |team2=ARA |team3=KUW |team4=KAZ |team5=YAR |team6=FAH
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_ARA=5  |draw_ARA=4 |loss_ARA=1  |gf_ARA=17 |ga_ARA=6 |status_ARA=
+|win_KUW=5 |draw_KUW=2 |loss_KUW=3  |gf_KUW=17 |ga_KUW=11 |status_KUW=
+|win_QAD=8 |draw_QAD=1 |loss_QAD=1  |gf_QAD=24 |ga_QAD=9 |status_QAD=C
+|win_KAZ=3  |draw_KAZ=2 |loss_KAZ=5 |gf_KAZ=18 |ga_KAZ=18 |status_KAZ=
+|win_YAR=1  |draw_YAR=3 |loss_YAR=6 |gf_YAR=13 |ga_YAR=26 |status_YAR=
+|win_FAH=1  |draw_FAH=2 |loss_FAH=7  |gf_FAH=7 |ga_FAH=26 |status_FAH=
+
+<!--Update team qualifications here (defined below)-->
+|result1= CHA|result6= 
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARA=[[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|name_KAZ=[[Kazma SC|Kazma]]
+|name_KUW=[[Kuwait SC|Al-Kuwait]]
+|name_QAD=[[Qadsia SC|Al-Qadsia]]
+|name_FAH=[[Al-Fahaheel FC|Fahaheel]]
+|name_YAR=[[Al-Yarmouk SC (Kuwait)|Al-Yarmouk]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CHA=green2 |text_CHA=Champions
+}}
+
+==References==
+*[https://www.rsssf.org/tablesk/kuwchamp.html RSSSF]
+{{Reflist}}
+
+{{Kuwaiti Premier League seasons}}
+
+{{DEFAULTSORT:Kuwaiti Premier League}}
+[[Category:Kuwait Premier League seasons|1970–71]]
+[[Category:1970–71 in Kuwaiti football leagues|1]]
+[[Category:1970–71 in Asian men's top-tier association football leagues|Kuwait]]
+
+{{Kuwait-footy-competition-stub}}

@@ -1,0 +1,65 @@
+temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols_com_autor,observacao
+1961/62,0,,0,0,0,0,
+1962/63,0,,0,0,0,0,
+1963/64,1,,0,0,3,0,
+1964/65,0,,0,0,0,0,
+1965/66,0,,0,0,0,0,
+1966/67,0,,0,0,0,0,
+1967/68,0,,0,0,0,0,
+1968/69,0,,0,0,0,0,
+1969/70,0,,0,0,0,0,
+1970/71,0,,0,0,0,0,
+1971/72,1,,0,0,1,0,
+1972/73,0,,0,0,0,0,
+1973/74,0,,0,0,0,0,
+1974/75,0,,0,0,0,0,
+1975/76,0,,0,0,0,0,
+1976/77,0,,0,0,0,0,
+1977/78,0,,0,0,0,0,
+1978/79,0,,0,0,0,0,
+1979/80,0,,0,0,0,0,
+1980/81,1,,0,0,5,0,
+1981/82,0,,0,0,0,0,
+1982/83,0,,0,0,0,0,
+1983/84,182,182,1,0,531,0,
+1984/85,182,182,1,0,512,0,
+1985/86,42,42,1,0,98,0,
+1986/87,56,56,1,0,123,0,
+1987/88,56,56,1,0,146,0,
+1988/89,56,56,1,0,101,0,
+1989/90,84,84,1,0,154,0,
+1991/92,6,,0,0,10,2,
+1992/93,0,,0,0,0,0,
+1993/94,2,,0,0,4,0,
+1994/95,0,,0,0,0,0,
+1995/96,12,121,0,0,40,23,
+1996/97,6,,0,0,12,0,
+1997/98,0,,0,0,0,0,
+1998/99,151,151,1,0,430,5,
+1999/00,177,177,1,0,521,298,
+2000/01,56,56,1,0,131,131,
+2001/02,56,56,1,1,161,156,"tabela, Al-Sahel de Abu Halifa: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 15, 'gols_contra': 25}, jogos {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 14, 'gols_contra': 25}"
+2002/03,56,56,1,0,156,4,
+2003/04,103,103,1,0,272,234,
+2004/05,103,103,1,0,312,292,
+2005/06,182,182,1,0,518,423,
+2006/07,57,56,1,0,157,2,
+2007/08,72,72,1,0,192,0,"tabela RSSSF x Wikipédia, Al-Nasr de Jleeb Al-Shuyoukh: 16 4-3-9 16-31 x 16 4-3-9 16-30; tabela RSSSF x Wikipédia, Al-Sahel de Abu Halifa: 16 2-2-12 10-32 x 16 2-2-12 9-32"
+2008/09,84,84,1,0,203,0,"tabela RSSSF x Wikipédia, Al-Qadsia de Kuwait City: 21 12-4-5 32-22 x 21 12-4-5 31-23; tabela RSSSF x Wikipédia, Al-Tadamon de Farwaniya: 21 4-7-10 19-30 x 21 4-7-10 18-29; tabela RSSSF x Wikipédia, Al-Shabab de Ahmadi: 21 2-7-12 22-35 x 21 2-7-12 21-34"
+2009/10,84,84,1,0,243,0,
+2010/11,84,84,1,0,214,0,
+2011/12,84,84,1,0,221,0,"tabela RSSSF x Wikipédia, Al-Qadsia de Kuwait City: 21 16-3-2 40-10 x 21 16-3-2 39-10; tabela RSSSF x Wikipédia, Al-Salmiya: 21 7-4-10 26-34 x 21 7-4-10 26-33; tabela RSSSF x Wikipédia, Kazma: 21 5-7-9 31-38 x 21 5-7-9 31-37"
+2012/13,84,84,1,0,213,0,
+2013/14,182,182,1,0,552,0,2014-02-01 Al-Shabab de Ahmadi 1-1 Al-Sulaibikhat (ogol 0-0)
+2014/15,182,182,1,0,578,0,2014-09-19 Al-Fahaheel 1-3 Al-Arabi de Kuwait City (ogol 0-1); 2015-02-28 Al-Arabi de Kuwait City 1-0 Al-Fahaheel (ogol 3-1); 2015-05-09 Al-Fahaheel 1-4 Khaitan (ogol 0-3)
+2015/16,156,156,1,0,484,0,"tabela RSSSF x Wikipédia, Al-Kuwait: 24 17-5-2 54-16 x 24 17-5-2 52-19; tabela RSSSF x Wikipédia, Al-Sahel de Abu Halifa: 24 6-6-12 22-41 x 24 7-6-11 22-41; tabela RSSSF x Wikipédia, Al-Nasr de Jleeb Al-Shuyoukh: 24 1-4-19 12-56 x 24 1-4-19 13-55"
+2016/17,210,210,1,0,640,0,"2016-11-18 Al-Arabi de Kuwait City 1-2 Al-Kuwait (ogol 3-0); 2017-05-24 Al-Sulaibikhat 0-0 Al-Yarmouk de Mishref (ogol 5-3); tabela RSSSF x Wikipédia, Al-Yarmouk de Mishref: 28 6-9-13 37-46 x 28 6-8-14 40-51"
+2017/18,84,84,1,0,279,0,2018-04-10 Kazma 4-2 Al-Nasr de Jleeb Al-Shuyoukh (ogol 1-1)
+2018/19,90,90,1,0,263,0,
+2019/20,90,90,1,0,263,0,
+2020/21,195,195,1,0,545,0,
+2021/22,90,90,1,0,253,0,
+2022/23,132,132,1,0,422,0,2023-03-04 Al-Salmiya 3-1 Al-Jahra (ogol 0-0)
+2023/24,132,132,1,0,400,0,
+2024/25,111,111,1,0,356,0,
+2025/26,111,111,1,0,282,0,2026-05-25 Al-Tadamon de Farwaniya 0-1 Al-Qadsia de Kuwait City (Wikipédia 1-0)
