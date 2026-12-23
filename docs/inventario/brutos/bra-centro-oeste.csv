@@ -1,0 +1,69 @@
+pais;escopo;uf;nome;divisao;tipo;inicio;fim;situacao;observacao;fonte
+BRA;estadual;DF;Campeonato Brasiliense;1;liga;1959;atual;ativo;Campeonato Candango / Candangão / 1959 como Campeonato Metropolitano / amador 1959-1975 (tentativa profissional 1964-1966) / profissional desde 1976;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol
+BRA;estadual;DF;Campeonato Brasiliense - Segunda Divisão;2;liga;1960;atual;intermitente;Candangão Segunda Divisão / amadora 1960-1963 (sem 1962) / volta em 1997;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol_-_Segunda_Divisão
+BRA;estadual;DF;Campeonato Brasiliense - Terceira Divisão;3;liga;2006;2009;extinto;Candangão Terceira Divisão / 4 edições / extinta em 2010;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol_-_Terceira_Divisão
+BRA;estadual;DF;Campeonato Brasiliense de Profissionais (Departamento Autônomo da FDB);1;liga;1964;1966;extinto;divisão profissional paralela ao campeonato amador na tentativa de profissionalização;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol
+BRA;estadual;DF;Torneio Início do Distrito Federal;;amistoso;1959;;extinto;1959 Torneio Início Bernardo Sayão / edições de amadores e de profissionais / ao menos até 1986;https://rsssfbrasil.com/tablesae/dfcampin.htm
+BRA;estadual;DF;Troféu Israel Pinheiro;;amistoso;1959;1959;extinto;torneio da temporada inaugural da FDB;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol
+BRA;estadual;DF;Troféu Danton Jobim;;amistoso;1959;1959;extinto;torneio da temporada inaugural da FDB;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol
+BRA;estadual;DF;Taça Governador Roberto Silveira;;amistoso;1960;1960;extinto;ligada ao Torneio Início da Divisão de Amadores;https://pt.wikipedia.org/wiki/Campeonato_Brasiliense_de_Futebol
+BRA;estadual;DF;Torneio Roquette Reis;;amistoso;1975;1975;extinto;edição única conhecida;https://historiafutebolbrasiliense.blogspot.com/
+BRA;estadual;DF;Torneio Imprensa;;amistoso;1975;1976;extinto;1975 quadrangular com Botafogo-RJ / 1976 primeira competição do profissionalismo (substituiu a Taça Brasília);https://historiafutebolbrasiliense.blogspot.com/search/label/Torneio%20Imprensa
+BRA;estadual;DF;Torneio Incentivo;;copa;1978;1978;extinto;turno e returno com final / só a edição de 1978 documentada;https://historiafutebolbrasiliense.blogspot.com/search/label/Torneio%20Incentivo
+BRA;estadual;DF;Torneio Seletivo;;copa;1979;1990;intermitente;seletiva para o Brasileiro / edições 1979 1981 1990;https://historiafutebolbrasiliense.blogspot.com/search/label/Torneio%20Seletivo
+BRA;estadual;DF;Torneio 23º Aniversário de Brasília;;amistoso;1983;1983;extinto;edição única;https://rsssfbrasil.com/tablessz/t23ab83.htm
+BRA;estadual;DF;Taça Brasília;;copa;2004;2004;extinto;I Taça Brasília / seletiva para a Série C 2004;https://historiafutebolbrasiliense.blogspot.com/search/label/Ta%C3%A7a%20Bras%C3%ADlia
+BRA;estadual;GO;Campeonato Goiano;1;liga;1944;atual;ativo;Goianão / Divisão Especial / 1944-1961 é o Campeonato Citadino de Goiânia (amador) / profissional desde 1962-63;https://pt.wikipedia.org/wiki/Campeonato_Goiano_de_Futebol
+BRA;estadual;GO;Campeonato Goiano - Divisão de Acesso;2;liga;1959;atual;intermitente;Segunda Divisão / Segundona / Primeira Divisão quando a elite era Divisão Especial / 1959-1961 era a 2ª divisão do Citadino de Goiânia / sem edições 1962-63 e 1970-79;https://pt.wikipedia.org/wiki/Campeonato_Goiano_de_Futebol_-_Segunda_Divisão
+BRA;estadual;GO;Campeonato Goiano - Terceira Divisão;3;liga;2002;atual;ativo;Goianão Terceira Divisão / sem 2020;https://pt.wikipedia.org/wiki/Campeonato_Goiano_de_Futebol_-_Terceira_Divisão
+BRA;estadual;GO;Campeonato Citadino de Goiânia;1;liga;1938;1961;extinto;Campeonato Goianiense / Campeonato da Cidade / 1938-1943 precursor (1938 e 1939 não oficiais) / 1944-1961 contado como Campeonato Goiano;https://pt.wikipedia.org/wiki/Torneio_Citadino_de_Goiânia
+BRA;estadual;GO;Campeonato Citadino de Anápolis;1;liga;1949;1960;extinto;Liga Anapolina / liga paralela cujo campeão ia à fase estadual;https://futeboldegoyaz.com.br/campeonatos/73/campeonato
+BRA;estadual;GO;Campeonato Estadual de Goiás (Supercampeonato);;amador;1947;1961;extinto;Supercampeonato Goiano / reunia campeões da capital do interior e de Anápolis / edições 1947 1957 1959 1960 1961 / não reconhecido pela FGF;https://pt.wikipedia.org/wiki/Super_Campeonato_Goiano_de_Futebol
+BRA;estadual;GO;Campeonato Goiano do Interior;;amador;1947;1964;extinto;edições 1947 e 1956-1964 (sem 1958);https://pt.wikipedia.org/wiki/Campeonato_Goiano_do_Interior_de_Futebol
+BRA;estadual;GO;Supercampeonato Goiânia-Anápolis;;supercopa;1952;1952;extinto;edição única;https://futeboldegoyaz.com.br/campeonatos/179/campeonato
+BRA;estadual;GO;Torneio Início de Goiás;;amistoso;1940;1984;extinto;1940 Torneio Início de Goiânia / estadual 1946-1984;https://rsssfbrasil.com/tablesfq/gocampin.htm
+BRA;estadual;GO;Torneio Início de Anápolis;;amistoso;1962;1962;extinto;só a edição de 1962 documentada;https://rsssfbrasil.com/tablesfq/goanin1962.htm
+BRA;estadual;GO;Taça Cidade de Goiânia;;amistoso;1960;1980;intermitente;Taça Diários Associados / edições 1960-1966 1971 1972 1980;https://futeboldegoyaz.com.br/campeonatos/36/campeonato
+BRA;estadual;GO;Taça Cidade de Anápolis;;amistoso;;;extinto;anos não levantados;https://futeboldegoyaz.com.br/campeonatos/75/campeonato
+BRA;estadual;GO;Torneio Sizelísio Simões de Lima;;amistoso;1962;1962;extinto;edição única;https://rsssfbrasil.com/tablesfq/go1962sslima.htm
+BRA;estadual;GO;Torneio Gilberto Alves;;amistoso;1965;1976;intermitente;quadrangular / edições 1965 e 1976;https://futeboldegoyaz.com.br/campeonatos/52/campeonato
+BRA;estadual;GO;Copa Goiás;;copa;1967;1998;intermitente;edições 1967 1968(?) 1969 1971 1976 1993 1998 / 1993 também chamada Copa Iris Rezende Machado e 1998 Copa Goiânia;https://rsssfbrasil.com/tablesae/cgocamp.htm
+BRA;estadual;GO;Copa Anhanguera;;copa;1968;1968;extinto;edição única;https://futeboldegoyaz.com.br/campeonatos/121/campeonato
+BRA;estadual;GO;Torneio Domingos Garcia Filho;;amistoso;1970;1970;extinto;edição única;https://rsssfbrasil.com/tablesfq/go1970tdomgafil.htm
+BRA;estadual;GO;Seletiva do Campeonato Goiano;;copa;1971;1995;intermitente;seletiva de acesso à elite / 1971-I 1971-II 1984-I 1984-II 1988 1995;https://futeboldegoyaz.com.br/campeonatos/28/campeonato
+BRA;estadual;GO;Copa Vale do Paranaíba;;copa;1971;1972;extinto;regional do sul goiano;https://futeboldegoyaz.com.br/campeonatos/150/campeonato
+BRA;estadual;GO;Copa Sul Goiana;;copa;1972;1972;extinto;edição única;https://futeboldegoyaz.com.br/campeonatos/114/campeonato
+BRA;estadual;GO;Torneio Ibsen Henrique de Castro;;amistoso;1972;1974;extinto;;https://rsssfbrasil.com/tablesfq/gocamptihc.htm
+BRA;estadual;GO;Torneio Baltazar de Castro;;amistoso;1973;1973;extinto;edição única;https://rsssfbrasil.com/tablesfq/go1973tbc.htm
+BRA;estadual;GO;Copa Leonino Caiado;;amistoso;1973;1973;extinto;Torneio Quadrangular Leonino Caiado;https://rsssfbrasil.com/tablesfq/go1973lc.htm
+BRA;estadual;GO;Torneio Imprensa;;amistoso;1974;1974;extinto;edição única;https://futeboldegoyaz.com.br/campeonatos/127/campeonato
+BRA;estadual;GO;Torneio Incentivo;;copa;1975;1980;extinto;edições 1975 1976 1977 1979 1980;https://futeboldegoyaz.com.br/campeonatos/116/campeonato
+BRA;estadual;GO;Taça Adalberto Pereira dos Santos;;amistoso;1975;1975;extinto;edição única;https://rsssfbrasil.com/tablessz/tapsgo1975.htm
+BRA;estadual;GO;Torneio Quadrangular de Goiânia;;amistoso;1975;1975;extinto;edição única;https://rsssfbrasil.com/tablessz/tqg1975.htm
+BRA;estadual;GO;Torneio Governador Otávio Lage Siqueira;;amistoso;1978;1978;extinto;edição única;https://rsssfbrasil.com/tablessz/tigootavio1978.htm
+BRA;estadual;GO;Copa Araguaia;;copa;1979;1979;extinto;edição única;https://futeboldegoyaz.com.br/campeonatos/178/campeonato
+BRA;estadual;GO;Copa Iris Rezende Machado;;copa;1985;1985;extinto;a edição de 1993 é contada como Copa Goiás;https://futeboldegoyaz.com.br/campeonatos/38/campeonato
+BRA;estadual;GO;Seletiva para o Campeonato Brasileiro;;copa;1987;;intermitente;1987 Torneio Seletivo para o Módulo Azul/Série C / também seletivas para Série B Copa Centro-Oeste e Copa dos Campeões (anos não levantados);https://futeboldegoyaz.com.br/campeonatos/29/campeonato
+BRA;estadual;GO;Torneio Octogonal Goiânia-Anápolis;;amistoso;;;extinto;anos não levantados;https://futeboldegoyaz.com.br/campeonatos/122/campeonato
+BRA;estadual;GO;Taça Maguito Vilela;;amistoso;1997;1997;extinto;edição única / natureza (turno ou torneio) a confirmar;https://futeboldegoyaz.com.br/campeonatos/41/campeonato
+BRA;estadual;GO;Pequi League;;amador;2026;atual;ativo;campeonato goiano amador intermunicipal da FGF;https://www.maisgoias.com.br/esportes/fgf-lanca-pequi-league-maior-competicao-de-futebol-amador-de-goias-com-previsao-de-128-equipes/
+BRA;estadual;MT;Campeonato Mato-Grossense;1;liga;1943;atual;ativo;sucessor do Campeonato de Cuiabá / 1929 e 1936-1942 não oficiais / até 1978 incluía clubes do atual MS;https://pt.wikipedia.org/wiki/Campeonato_Mato-Grossense_de_Futebol
+BRA;estadual;MT;Campeonato Mato-Grossense - Segunda Divisão;2;liga;1960;atual;intermitente;edições 1960 1987-1991 2008-2015 2018-atual;https://en.wikipedia.org/wiki/Campeonato_Mato-Grossense_Second_Division
+BRA;estadual;MT;Campeonato Mato-Grossense - Terceira Divisão;3;liga;1999;2008;intermitente;edições 1999 2003 2007 2008 / parte com clubes amadores e seleções municipais;https://rsssfbrasil.com/tablesfq/mt3camp.htm
+BRA;estadual;MT;Copa FMF;;copa;2004;atual;intermitente;Copa Governador de Mato Grosso / Copa Mato Grosso / sub-21 de 2015 a 2021 / sem 2014 2020 2025;https://pt.wikipedia.org/wiki/Copa_Federação_Mato-Grossense_de_Futebol
+BRA;estadual;MT;Torneio dos Campeões de Mato Grosso;;copa;1962;1965;extinto;Torneio dos Campeões do Estado / edições 1962 1964 1965;https://rsssfbrasil.com/tablesfq/mt1962tcamp.htm
+BRA;estadual;MT;Torneio Início de Mato Grosso;;amistoso;1969;1969;extinto;só a edição de 1969 documentada;https://rsssfbrasil.com/tablesfq/mt1969in.htm
+BRA;estadual;MT;Copa Cuiabá;;amistoso;1972;1972;extinto;edição única;https://rsssfbrasil.com/tablessz/tcgb1972.htm
+BRA;estadual;MT;Copa Integração Presidente Médici;;amistoso;1973;1973;extinto;edição única;https://rsssfbrasil.com/tablesfq/mt1973cipm.htm
+BRA;estadual;MT;Taça Maria Lígia Borges Neto;;amistoso;1975;1975;extinto;edição única;https://rsssfbrasil.com/tablessz/tmarialigia1975.htm
+BRA;estadual;MT;Torneio Incentivo;;copa;1975;;extinto;ao menos 1975 1976 1979;https://rsssfbrasil.com/tablesfq/mtcampinc.htm
+BRA;estadual;MT;Torneio Quadrangular do Mato Grosso;;amistoso;1976;1976;extinto;edição única;https://rsssfbrasil.com/tablessz/torneioqdmt1976.htm
+BRA;estadual;MT;Copa Sul;;copa;;;extinto;anos não levantados;https://rsssfbrasil.com/tablesfq/mtcampscup.htm
+BRA;estadual;MT;Campeonato Estadual de Seleções Amadoras;;amador;2007;;intermitente;Campeonato Estadual Amador de Seleções Municipais / V edição em 2011;https://rsssfbrasil.com/tablesfq/mt3camp.htm
+BRA;estadual;MT;Copa Pantanal;;copa;2011;2012;extinto;;https://rsssfbrasil.com/tablesae/cpantanal.htm
+BRA;estadual;MS;Campeonato Sul-Mato-Grossense;1;liga;1979;atual;ativo;Série A / antes de 1979 os clubes jogavam o Mato-Grossense;https://pt.wikipedia.org/wiki/Campeonato_Sul-Mato-Grossense_de_Futebol
+BRA;estadual;MS;Campeonato Sul-Mato-Grossense - Série B;2;liga;1987;atual;intermitente;edições 1987-1989 2001 2004-atual / FFMS só reconhece desde 2004;https://en.wikipedia.org/wiki/Campeonato_Sul-Mato-Grossense_S%C3%A9rie_B
+BRA;estadual;MS;Campeonato Sul-Mato-Grossense - Série C;3;liga;2008;2008;extinto;edição única com amadores e filiados irregulares;https://en.wikipedia.org/wiki/Campeonato_Sul-Mato-Grossense_S%C3%A9rie_C
+BRA;estadual;MS;Copa MS;;copa;2010;atual;intermitente;2010 seletiva para a Série D / volta em 2026 com vaga na Copa do Brasil;https://en.wikipedia.org/wiki/Copa_MS
+BRA;estadual;MS;Copa Campo Grande;;copa;2007;2007;extinto;edição única documentada;https://rsssfbrasil.com/tablesfq/ms2007ccg.htm
+BRA;estadual;MS;Torneio Quadrangular de Campo Grande;;amistoso;1987;1987;extinto;edição única;https://rsssfbrasil.com/tablesfq/quadcg87.htm

@@ -1,0 +1,266 @@
+"""Monta docs/inventario/inventario.html: a lista de todas as competições (masculino adulto) que existem ou existiram,
+para ver o que o Clube Analítico já tem, o que falta e em que ordem buscar. Só a lista: nome, divisão, tipo, período e
+fonte; a pesquisa de cada uma (edições, jogos) é trabalho dos agentes de coleta depois.
+
+Fonte: docs/inventario/competicoes.csv (ponto-e-vírgula; uma linha por competição e divisão). Colunas próprias:
+  - slug: liga a linha à competição do projeto; a situação sai sozinha dela:
+      no site (LIBERADAS ou Série A/B), no banco (ainda não no site), coletada (pacote em data/coleta, fora do banco),
+      falta (sem slug ou slug sem nada);
+  - parte_de: id da competição de que esta é parte (turno, liga paralela, edição homologada, fase). Não é campeonato à
+    parte: conta à parte nos totais, e relacao diz o que ela representa. Se já está no site dentro do pai, o slug é o do pai.
+
+Fora do inventário (decisão do Guilherme, 23/12/2026): amistosos, torneios de convite e campeonatos amadores
+(juntar_inventario.py já os tira).
+
+Prioridade (para a ordem de coleta), de 1 a 7:
+  1 ativas nacionais e continentais; 2 ativas regionais e 1ª divisão dos estaduais; 3 ativas de acesso e copas
+  estaduais; 4 extintas de alcance nacional ou regional; 5 extintas estaduais; 6 de times reservas;
+  7 partes de outras competições. Dentro de cada uma: alcance (continental,
+  nacional, regional, estadual), tipo (liga antes de copa), divisão e anos de história (mais longa primeiro).
+
+Uso: python -X utf8 futebol/montar_inventario.py
+"""
+import csv
+import html
+import json
+import sqlite3
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PASTA = ROOT / "docs" / "inventario"
+sys.path.insert(0, str(ROOT))
+
+PAISES = {"BRA": "Brasil", "ARG": "Argentina", "URU": "Uruguai", "CHI": "Chile", "COL": "Colômbia", "PAR": "Paraguai",
+          "PER": "Peru", "ECU": "Equador", "BOL": "Bolívia", "VEN": "Venezuela", "CONMEBOL": "América do Sul (continental)"}
+ESCOPOS = ["continental", "nacional", "regional", "estadual"]
+ESCOPO_NOME = {"continental": "Continentais", "nacional": "Nacionais", "regional": "Regionais e interestaduais",
+               "estadual": "Estaduais"}
+UFS = {"AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "Bahia", "CE": "Ceará", "DF": "Distrito Federal",
+       "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão", "MT": "Mato Grosso", "MS": "Mato Grosso do Sul",
+       "MG": "Minas Gerais", "PA": "Pará", "PB": "Paraíba", "PR": "Paraná", "PE": "Pernambuco", "PI": "Piauí",
+       "RJ": "Rio de Janeiro", "RN": "Rio Grande do Norte", "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima",
+       "SC": "Santa Catarina", "SP": "São Paulo", "SE": "Sergipe", "TO": "Tocantins"}
+TIPOS = ["liga", "copa", "supercopa", "selecoes", "amador", "turno", "amistoso"]
+TIPO_NOME = {"liga": "liga", "copa": "copa", "supercopa": "supercopa", "selecoes": "seleções", "amador": "amador",
+             "amistoso": "amistoso", "turno": "turno"}
+SITUACAO = {"site": "no site", "banco": "no banco", "coletada": "coletada", "falta": "falta"}
+NIVEIS = {1: "Ativas · nacionais e continentais", 2: "Ativas · regionais e 1ª divisão dos estaduais",
+          3: "Ativas · divisões de acesso e copas estaduais", 4: "Extintas de alcance nacional ou regional",
+          5: "Extintas estaduais", 6: "Times reservas",
+          7: "Partes de outras competições (turnos, ligas paralelas, fases)"}
+NIVEL_DICA = {1: "o topo de cada país e as copas nacionais que seguem vivas",
+              2: "as copas regionais vivas e a elite de cada estado",
+              3: "segunda divisão para baixo e as copas e supercopas estaduais vivas",
+              4: "o que já acabou mas valia para o país ou para uma região inteira",
+              5: "divisões, copas e supercopas estaduais que acabaram",
+              6: "campeonatos de times reservas (aspirantes, segundos quadros)",
+              7: "não são campeonatos à parte: cada uma diz de qual faz parte e o que representa",
+}
+ANO = 2026
+
+
+def situacoes() -> dict[str, str]:
+    """slug -> site | banco | coletada."""
+    import gerar_dashboard_v2 as g
+    no_site = set(g.LIBERADAS) | set(g.COMPETICOES)
+    no_banco = {s for (s,) in sqlite3.connect(g.DB).execute("SELECT slug FROM competicao")}
+    coletadas = {json.loads(f.read_text(encoding="utf-8"))["slug"] for f in (ROOT / "data" / "coleta").glob("*/pacote/competicao.json")}
+    saida = {s: "coletada" for s in coletadas}
+    saida.update({s: "banco" for s in no_banco})
+    saida.update({s: "site" for s in no_site if s in no_banco})
+    return saida
+
+
+def anos(x: dict) -> int:
+    i = int(x["inicio"]) if x["inicio"].isdigit() else None
+    f = ANO if x["fim"] == "atual" else int(x["fim"]) if x["fim"].isdigit() else i
+    return (f - i + 1) if i and f else 0
+
+
+def prioridade(x: dict) -> int:
+    reservas = x["tipo"] == "reservas" or any(p in x["nome"] for p in ("Aspirantes", "Segundos Quadros"))
+    if x["parte_de"]:
+        return 7
+    if reservas:
+        return 6
+    if x["fim"] == "atual":
+        if x["escopo"] in ("nacional", "continental"):
+            return 1
+        return 2 if x["escopo"] == "regional" or (x["tipo"] == "liga" and x["divisao"] == "1") else 3
+    return 4 if x["escopo"] in ("nacional", "regional", "continental") or x["tipo"] == "selecoes" else 5
+
+
+def ordem(x: dict):
+    return (ESCOPOS.index(x["escopo"]) if x["escopo"] in ESCOPOS else 9, TIPOS.index(x["tipo"]) if x["tipo"] in TIPOS else 9,
+            int(x["divisao"]) if x["divisao"].isdigit() else 99, -anos(x), x["nome"])
+
+
+def main() -> None:
+    linhas = list(csv.DictReader(open(PASTA / "competicoes.csv", encoding="utf-8"), delimiter=";"))
+    por_id = {x["id"]: x for x in linhas}
+    sit = situacoes()
+    for x in linhas:
+        x["sit"] = sit.get(x["slug"].strip(), "falta") if x["slug"].strip() else "falta"
+        x["p"] = prioridade(x)
+    inteiras = [x for x in linhas if not x["parte_de"]]
+    total = Counter(x["sit"] for x in inteiras)
+    e = html.escape
+
+    def periodo(x: dict) -> str:
+        i, f = x["inicio"].strip(), x["fim"].strip()
+        f = "hoje" if f == "atual" else f
+        return f"{i}–{f}" if i and f and f != i else i or ("até " + f if f else "")
+
+    def onde(x: dict) -> str:
+        pais = PAISES.get(x["pais"], x["pais"])
+        return f"{pais} · {UFS.get(x['uf'], x['uf'])}" if x["escopo"] == "estadual" else f"{pais} · {x['escopo']}"
+
+    def linha(x: dict, com_onde: bool) -> str:
+        div = f'<span class="div">{e(x["divisao"])}ª div.</span>' if x["divisao"].strip() else ""
+        obs = f'<small>{e(x["observacao"])}</small>' if x["observacao"].strip() else ""
+        pai = por_id.get(x["parte_de"])
+        rel = (f'<small class="rel">↳ parte de <b>{e(pai["nome"])}</b>{" (" + e(UFS.get(pai["uf"], "")) + ")" if pai["uf"] else ""}: '
+               f'{e(x["relacao"])}</small>') if pai else ""
+        lugar = f'<span class="onde">{e(onde(x))}</span>' if com_onde else ""
+        fonte = f'<a href="{e(x["fonte"])}" target="_blank" rel="noopener">fonte</a>' if x["fonte"].strip() else ""
+        busca = " ".join((x["nome"], x["observacao"], x["relacao"], x["uf"], UFS.get(x["uf"], ""), PAISES.get(x["pais"], x["pais"]))).lower()
+        return (f'<li class="c s-{x["sit"]}{" filho" if pai else ""}" data-sit="{x["sit"]}" data-tipo="{e(x["tipo"])}" '
+                f'data-parte="{1 if pai else 0}" data-busca="{e(busca)}">'
+                f'<span class="sit">{SITUACAO[x["sit"]]}</span>'
+                f'<span class="nome"><b>{e(x["nome"])}</b>{div}<span class="tipo t-{e(x["tipo"])}">{e(TIPO_NOME.get(x["tipo"], x["tipo"]))}</span>'
+                f'<span class="pri p{x["p"]}" title="{e(NIVEIS[x["p"]])}">P{x["p"]}</span>{lugar}{rel}{obs}</span>'
+                f'<span class="per">{e(periodo(x))}{" · extinta" if x["fim"] not in ("atual", "") else ""}</span>{fonte}</li>')
+
+    def resumo(xs: list) -> str:
+        ints = [x for x in xs if not x["parte_de"]]
+        c = Counter(x["sit"] for x in ints)
+        partes = len(xs) - len(ints)
+        return (f'<span class="res">{len(ints)} · temos {len(ints) - c["falta"]} · falta {c["falta"]}'
+                f'{f" · +{partes} partes" if partes else ""}</span>')
+
+    def em_ordem(xs: list) -> list:
+        """Na visão por local: cada parte logo abaixo da competição de que faz parte (quando ela está no grupo)."""
+        ids = {x["id"] for x in xs}
+        filhos = defaultdict(list)
+        for x in xs:
+            if x["parte_de"] in ids:
+                filhos[x["parte_de"]].append(x)
+        saida = []
+        for x in sorted((x for x in xs if x["parte_de"] not in ids), key=ordem):
+            saida.append(x)
+            saida += sorted(filhos[x["id"]], key=ordem)
+        return saida
+
+    # visão por prioridade
+    pri = []
+    for n, nome in NIVEIS.items():
+        xs = sorted((x for x in linhas if x["p"] == n), key=ordem)
+        pri.append(f'<section class="nivel"><h2><span class="pri p{n}">P{n}</span> {e(nome)} {resumo(xs)}</h2>'
+                   f'<p class="dica">{e(NIVEL_DICA[n])}</p><ul>' + "".join(linha(x, True) for x in xs) + "</ul></section>")
+
+    # visão por local
+    loc = []
+    por_pais = defaultdict(list)
+    for x in linhas:
+        por_pais[x["pais"]].append(x)
+    for pais in sorted(por_pais, key=lambda p: list(PAISES).index(p) if p in PAISES else 99):
+        xs = por_pais[pais]
+        loc.append(f'<section class="pais"><h2>{e(PAISES.get(pais, pais))} {resumo(xs)}</h2>')
+        for esc_ in ESCOPOS:
+            ys = [x for x in xs if x["escopo"] == esc_]
+            if not ys:
+                continue
+            loc.append(f'<h3>{ESCOPO_NOME[esc_]} {resumo(ys)}</h3>')
+            if esc_ == "estadual":
+                por_uf = defaultdict(list)
+                for y in ys:
+                    por_uf[y["uf"]].append(y)
+                for uf in sorted(por_uf, key=lambda u: UFS.get(u, u)):
+                    loc.append(f'<details open><summary>{e(UFS.get(uf, uf))} {resumo(por_uf[uf])}</summary><ul>'
+                               + "".join(linha(z, False) for z in em_ordem(por_uf[uf])) + "</ul></details>")
+            else:
+                loc.append("<ul>" + "".join(linha(y, False) for y in em_ordem(ys)) + "</ul>")
+        loc.append("</section>")
+
+    niveis_tot = Counter(x["p"] for x in linhas)
+    faltam_nivel = Counter(x["p"] for x in linhas if x["sit"] == "falta")
+    quadro = "".join(f'<tr><td><span class="pri p{n}">P{n}</span></td><td>{e(nome)}</td><td>{niveis_tot[n]}</td><td>{faltam_nivel[n]}</td></tr>'
+                     for n, nome in NIVEIS.items())
+
+    pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventário de competições</title><style>
+:root{{--bg:#f6f7f4;--card:#fff;--txt:#17201a;--sub:#5d6b62;--linha:#e2e7e1;--site:#15803d;--banco:#2563eb;--colet:#b45309;--falta:#b91c1c;--rel:#7c3aed}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#0d1511;--card:#131e18;--txt:#e7efe9;--sub:#93a59a;--linha:#22332a;--site:#4ade80;--banco:#60a5fa;--colet:#fbbf24;--falta:#f87171;--rel:#c4b5fd}}}}
+*{{box-sizing:border-box}}[hidden]{{display:none!important}}body{{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--txt)}}
+main{{max-width:1000px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-left))}}
+h1{{font-size:22px;margin:0 0 4px}}p.sub{{color:var(--sub);margin:0 0 14px;max-width:75ch}}
+.filtros{{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;background:var(--bg)}}
+.filtros input{{flex:1 1 220px;font:inherit;padding:8px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--card);color:var(--txt)}}
+.filtros button{{font:inherit;font-size:13px;padding:7px 11px;border:1px solid var(--linha);border-radius:999px;background:var(--card);color:var(--txt);cursor:pointer}}
+.filtros button.on{{border-color:currentColor;font-weight:700}}.filtros .sep{{width:1px;background:var(--linha)}}
+.tot{{display:flex;flex-wrap:wrap;gap:14px;margin:4px 0 8px;color:var(--sub)}}.tot b{{color:var(--txt)}}
+table.quadro{{border-collapse:collapse;margin:6px 0 4px;font-size:13px}}table.quadro td{{padding:3px 10px 3px 0;border-bottom:1px solid var(--linha)}}
+table.quadro td:nth-child(n+3){{text-align:right;font-variant-numeric:tabular-nums}}table.quadro th{{text-align:left;font-size:11px;color:var(--sub);padding-right:10px}}
+section.pais,section.nivel{{margin-top:22px}}h2{{font-size:18px;border-bottom:2px solid var(--linha);padding-bottom:4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}}
+h3{{font-size:15px;margin:16px 0 6px}}.dica{{color:var(--sub);margin:-4px 0 6px;font-size:13px}}
+.res{{font-size:12px;font-weight:600;color:var(--sub);margin-left:6px}}
+details{{background:var(--card);border:1px solid var(--linha);border-radius:10px;margin:6px 0;padding:4px 10px}}summary{{cursor:pointer;font-weight:700;padding:4px 0}}
+ul{{list-style:none;margin:0;padding:0}}
+li.c{{display:grid;grid-template-columns:78px minmax(0,1fr) auto auto;gap:10px;align-items:baseline;padding:6px 2px;border-top:1px solid var(--linha)}}
+li.c:first-child{{border-top:0}}li.filho{{padding-left:18px;opacity:.92}}
+.sit{{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}}
+.s-site .sit{{color:var(--site)}}.s-banco .sit{{color:var(--banco)}}.s-coletada .sit{{color:var(--colet)}}.s-falta .sit{{color:var(--falta)}}
+.nome b{{font-weight:650}}.nome small{{display:block;color:var(--sub);font-size:12px}}.nome small.rel{{color:var(--rel)}}
+.div,.tipo,.onde{{font-size:11px;margin-left:6px;padding:1px 6px;border-radius:6px;border:1px solid var(--linha);color:var(--sub);white-space:nowrap}}
+.t-amistoso,.t-turno{{border-style:dashed}}.onde{{border:0;padding:0}}
+.pri{{display:inline-block;font-size:10.5px;font-weight:800;margin-left:6px;padding:1px 6px;border-radius:6px;color:#fff}}
+h2 .pri,table .pri{{margin-left:0}}
+.p1{{background:#b91c1c}}.p2{{background:#c2410c}}.p3{{background:#a16207}}.p4{{background:#4d7c0f}}.p5{{background:#0f766e}}
+.p6{{background:#1d4ed8}}.p7{{background:#6d28d9}}
+.per{{color:var(--sub);font-size:12.5px;white-space:nowrap}}a{{color:var(--banco);font-size:12px}}
+@media (max-width:640px){{li.c{{grid-template-columns:62px minmax(0,1fr)}}.per,li.c a{{grid-column:2}}}}
+</style></head><body><main>
+<h1>Inventário de competições</h1>
+<p class="sub">Masculino adulto: todas as competições que existem ou existiram, para ver o que o Clube Analítico já tem, o que falta e em que ordem buscar.
+Sem amistosos, torneios de convite e campeonatos amadores. O que é parte de outra competição (turno, liga paralela, edição homologada)
+aparece com <span style="color:var(--rel)">↳ parte de</span> e o que representa, e não conta como campeonato à parte.</p>
+<div class="tot"><span><b>{len(inteiras)}</b> competições</span><span style="color:var(--site)"><b>{total['site']}</b> no site</span>
+<span style="color:var(--banco)"><b>{total['banco']}</b> no banco</span><span style="color:var(--colet)"><b>{total['coletada']}</b> coletadas</span>
+<span style="color:var(--falta)"><b>{total['falta']}</b> faltam</span><span style="color:var(--rel)"><b>{len(linhas) - len(inteiras)}</b> partes de outras</span></div>
+<table class="quadro"><tr><th>Prioridade</th><th></th><th>linhas</th><th>faltam</th></tr>{quadro}</table>
+<div class="filtros"><input id="q" type="search" placeholder="Buscar competição ou estado">
+<button data-v="pri" class="on">Por prioridade</button><button data-v="loc">Por local</button><span class="sep"></span>
+<button data-f="" class="on">Todas</button><button data-f="falta">Faltam</button><button data-f="temos">Já temos</button>
+<button data-t="oficial">Sem partes</button></div>
+<div id="v-pri">{''.join(pri)}</div><div id="v-loc" hidden>{''.join(loc)}</div>
+</main><script>
+const q = document.getElementById('q'); let f = '', t = '';
+function filtrar() {{
+  const s = q.value.trim().toLowerCase();
+  document.querySelectorAll('li.c').forEach(li => {{
+    const sit = li.dataset.sit, ok = (!f || (f === 'falta' ? sit === 'falta' : sit !== 'falta'))
+      && (!t || li.dataset.parte !== '1') && (!s || li.dataset.busca.includes(s));
+    li.hidden = !ok;
+  }});
+  document.querySelectorAll('details, ul').forEach(d => {{ d.hidden = !d.querySelector('li.c:not([hidden])'); }});
+  document.querySelectorAll('section.nivel').forEach(d => {{ d.hidden = !d.querySelector('li.c:not([hidden])'); }});
+  document.querySelectorAll('h3').forEach(h => {{ let n = h.nextElementSibling, vivo = false;
+    while (n && n.tagName !== 'H3') {{ if (!n.hidden) vivo = true; n = n.nextElementSibling; }} h.hidden = !vivo; }});
+}}
+document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => {{
+  document.querySelectorAll('[data-v]').forEach(x => x.classList.toggle('on', x === b));
+  document.getElementById('v-pri').hidden = b.dataset.v !== 'pri'; document.getElementById('v-loc').hidden = b.dataset.v !== 'loc'; }});
+document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => {{ f = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.classList.toggle('on', x === b)); filtrar(); }});
+document.querySelector('[data-t]').onclick = ev => {{ t = t ? '' : 'oficial'; ev.target.classList.toggle('on', !!t); filtrar(); }};
+q.oninput = filtrar;
+</script></body></html>
+"""
+    (PASTA / "inventario.html").write_text(pagina, encoding="utf-8")
+    print(f"docs/inventario/inventario.html: {len(inteiras)} competições + {len(linhas) - len(inteiras)} partes "
+          f"({dict(total)}); prioridades {dict(sorted(niveis_tot.items()))}")
+
+
+if __name__ == "__main__":
+    main()

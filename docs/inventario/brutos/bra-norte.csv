@@ -1,0 +1,68 @@
+pais;escopo;uf;nome;divisao;tipo;inicio;fim;situacao;observacao;fonte
+BRA;estadual;AC;Campeonato Acriano;1;liga;1919;atual;ativo;Campeonato Riobranquense 1919-1920 (LAET desde 1921 e FAD desde 1947) - amador até 1988 e profissional desde 1989 - em 1962 houve edições do Território e do Estado - Acreanão;https://pt.wikipedia.org/wiki/Campeonato_Acriano_de_Futebol
+BRA;estadual;AC;Campeonato Acriano - Segunda Divisão;2;liga;1951;atual;intermitente;fase amadora 1951-1987 com lacunas - profissional 2011-2018 e desde 2025 (parado 2019-2024);https://pt.wikipedia.org/wiki/Campeonato_Acriano_de_Futebol_-_Segunda_Divisão
+BRA;estadual;AC;Torneio Início do Acre;;amistoso;1921;2013;extinto;organizado pela ACEA (antes FAD) - não houve 2008-2010 - substituído em 2014 pelo Torneio do Povo e da Imprensa;https://pt.wikipedia.org/wiki/Torneio_Início_do_Acre
+BRA;estadual;AC;Torneio do Povo;;amistoso;1973;2014;extinto;1973-1986 - retomado em 2014 como Torneio do Povo e da Imprensa;https://www.rsssfbrasil.com/tablesae/accamptpov.htm
+BRA;estadual;AP;Campeonato Amapaense;1;liga;1944;atual;ativo;Amapazão - amador 1944-1990 e profissional desde 1991 - não houve 1996;https://pt.wikipedia.org/wiki/Campeonato_Amapaense_de_Futebol
+BRA;estadual;AP;Campeonato Amapaense - Série B;2;liga;1955;atual;intermitente;Segunda Divisão ou Segundinha - amador 1955-1990 - profissional em 1991 2005 2007 e desde 2024;https://pt.wikipedia.org/wiki/Campeonato_Amapaense_de_Futebol_-_Série_B
+BRA;estadual;AP;Torneio Início do Amapá;;amistoso;1964;2006;intermitente;edições conhecidas 1964 1965 e 2006 (Torneio Abertura);https://www.rsssfbrasil.com/tablesae/ap2006in.htm
+BRA;estadual;AP;Torneio Seletivo para a Série C;;copa;2004;2004;extinto;seletiva estadual para o Brasileiro Série C;https://www.rsssfbrasil.com/historicn.htm
+BRA;estadual;AP;Copa Amapá;;copa;;atual;intermitente;listada no calendário da FAF em 2023 - edições não confirmadas;https://pt.wikipedia.org/wiki/Federação_Amapaense_de_Futebol
+BRA;estadual;AP;Campeonato Amapaense Amador;;amador;1991;atual;intermitente;campeões amadores após a profissionalização de 1991 - Amador Masculino da FAF;https://www.rsssfbrasil.com/tablesae/apamcamp.htm
+BRA;estadual;AP;Campeonato Intermunicipal do Amapá;;amador;;atual;intermitente;seleções municipais - a FAF lista junto com o Campeão dos Campeões;https://pt.wikipedia.org/wiki/Federação_Amapaense_de_Futebol
+BRA;estadual;AM;Campeonato Amazonense;1;liga;1914;atual;ativo;Barezão - LAFB 1914-1915 LASA 1916-1917 FADA 1918-1965 FAF desde 1966 - amador até 1963 e profissional desde 1964 - não houve 1924-1925 e 1967;https://pt.wikipedia.org/wiki/Campeonato_Amazonense_de_Futebol
+BRA;estadual;AM;Campeonato Amazonense - Série B;2;liga;1914;atual;intermitente;Segunda Divisão e Chave B - com acesso até 1963 e depois só amador - profissional desde 2007 - não houve 2012 2015 2016 2020;https://pt.wikipedia.org/wiki/Campeonato_Amazonense_de_Futebol_-_Segunda_Divisão
+BRA;estadual;AM;Campeonato Amazonense dissidente da AMSA;1;liga;1929;1929;extinto;Associação Manauense de Sports Athleticos após cisão com a FADA - não concluído;https://pt.wikipedia.org/wiki/Campeonato_Amazonense_de_Futebol
+BRA;estadual;AM;Torneio da CBD de 1966;1;liga;1966;1966;extinto;organizado pela CBD com clubes que deixaram a FADA - campeão XV de Agosto - o da FAF não foi reconhecido;https://pt.wikipedia.org/wiki/Campeonato_Amazonense_de_Futebol
+BRA;estadual;AM;Torneio Extra de 1926;;copa;1926;1926;extinto;disputado no lugar do estadual cancelado;https://pt.wikipedia.org/wiki/Campeonato_Amazonense_de_Futebol
+BRA;estadual;AM;Copa Amazonas;;copa;1954;2015;extinto;Taça Amazonas - Torneio Dr. Adelino Cabral Costa em 1964 - foi 1º turno do estadual em 1973-1977 - FADA até 1966 e depois FAF;https://pt.wikipedia.org/wiki/Copa_Amazonas_de_Futebol
+BRA;estadual;AM;Taça Estado do Amazonas;;turno;1963;2020;extinto;1º turno do Campeonato Amazonense;https://pt.wikipedia.org/wiki/Taça_Estado_do_Amazonas_de_Futebol
+BRA;estadual;AM;Taça Cidade de Manaus;;turno;1963;2019;extinto;2º turno do Campeonato Amazonense - Taça do Segundo Turno;https://pt.wikipedia.org/wiki/Taça_Cidade_de_Manaus_de_Futebol
+BRA;estadual;AM;Taça Terceiro Turno;;turno;1965;2000;extinto;3º turno do Campeonato Amazonense nos anos de três turnos;https://portalamazonia.com/cultura/futebol-amazonia-1-especial-amazonas/
+BRA;estadual;AM;Taça FAF;;turno;2010;2013;extinto;1ª fase da Série B;https://rsssfbrasil.com/tablesae/am2013l2.htm
+BRA;estadual;AM;Torneio Início do Amazonas;;amistoso;1920;2017;extinto;organizado pela ACLEA - não houve 1991 2003 e 2009-2016;https://www.rsssfbrasil.com/tablesae/amcampin.htm
+BRA;estadual;AM;Copa dos Rios;;amador;1995;2007;extinto;torneio amador de seleções e clubes do interior;https://www.rsssfbrasil.com/tablesae/amcrcamp.htm
+BRA;estadual;AM;Copa da Floresta;;amador;2023;atual;ativo;seleções das ligas municipais do interior filiadas à FAF;https://portalamazonia.com/cultura/curiosidades-copa-da-floresta/
+BRA;estadual;AM;Taça Silvio Franco;;amistoso;1930;1930;extinto;edição única conhecida;https://portalamazonia.com/cultura/futebol-amazonia-1-especial-amazonas/
+BRA;estadual;AM;Torneio João Havelange;;amistoso;1960;1960;extinto;edição única conhecida;https://portalamazonia.com/cultura/futebol-amazonia-1-especial-amazonas/
+BRA;estadual;AM;Torneio Duque de Caxias;;amistoso;1970;1970;extinto;edição única conhecida;https://portalamazonia.com/cultura/futebol-amazonia-1-especial-amazonas/
+BRA;estadual;AM;Torneio Danilo Areosa;;amistoso;1971;1971;extinto;edição única conhecida;https://portalamazonia.com/cultura/futebol-amazonia-1-especial-amazonas/
+BRA;estadual;AM;Torneio de Integração do Amazonas;;copa;1988;1988;extinto;edição única conhecida;https://portalamazonia.com/cultura/futebol-amazonia-1-especial-amazonas/
+BRA;estadual;PA;Campeonato Paraense;1;liga;1908;atual;ativo;Série A1 - Parazão - 1906 não concluído - Liga Paraense de Foot-Ball 1913 LPET 1917 FPD 1928 AFP 1938 e FPF desde 1970;https://pt.wikipedia.org/wiki/Campeonato_Paraense_de_Futebol
+BRA;estadual;PA;Campeonato Paraense - Série A2;2;liga;1913;atual;intermitente;Segunda Divisão - Série B (2021) - Série B1 (2023-2024) - Série A2 (desde 2025) - Segundinha - amador 1915-1989 e profissional desde 1994;https://pt.wikipedia.org/wiki/Campeonato_Paraense_de_Futebol_-_Segunda_Divisão
+BRA;estadual;PA;Campeonato Paraense - Série A3;3;liga;2023;atual;ativo;Série B2 (2023-2024) - Terceira Divisão - pode ter fase Pré-A3;https://en.wikipedia.org/wiki/Campeonato_Paraense_S%C3%A9rie_A3
+BRA;estadual;PA;Campeonato Paraense da Liga Atlética Paraense;1;liga;1932;1932;extinto;campeonato dissidente de 1932 (Liga Esportiva Paraense) vencido pelo Remo;https://pt.wikipedia.org/wiki/Campeonato_Paraense_de_Futebol
+BRA;estadual;PA;Torneio Início do Pará;;amistoso;1917;1998;extinto;não houve 1935-1936 1946 1973-1978 e 1985;https://www.rsssfbrasil.com/tablesfq/pacampin.htm
+BRA;estadual;PA;Taça Cidade de Belém;;turno;1974;;intermitente;1º turno do Campeonato Paraense;https://www.rsssfbrasil.com/tablesfq/pacamptcb.htm
+BRA;estadual;PA;Taça Estado do Pará;;turno;;;intermitente;2º turno do Campeonato Paraense;https://en.wikipedia.org/wiki/2014_Campeonato_Paraense
+BRA;estadual;PA;Taça ACLEP;;turno;2001;2015;extinto;fase classificatória e de rebaixamento do Parazão;https://pt.wikipedia.org/wiki/Campeonato_Paraense_de_Futebol
+BRA;estadual;PA;Copa Grão-Pará;;copa;2024;atual;ativo;eliminados nas quartas e semifinais do Parazão - vaga na Copa do Brasil;https://pt.wikipedia.org/wiki/Copa_Grão-Pará
+BRA;estadual;PA;Super Copa Grão-Pará;;supercopa;2024;atual;ativo;campeão do Parazão x campeão da Copa Grão-Pará - em 2024 foi A1 x A2;https://pt.wikipedia.org/wiki/Super_Copa_Grão-Pará
+BRA;estadual;PA;Intermunicipal de Seleções do Pará;;amador;1955;atual;ativo;Intermunicipal Amador - Copão Pará de Seleções 1989-1999 - Intermunicipal de Seleções desde 2000;https://www.rsssfbrasil.com/tablesfq/pacampintm.htm
+BRA;estadual;PA;Torneio General Calvis Moreira;;amistoso;1977;1977;extinto;clubes menores de Belém e Castanhal;https://www.rsssfbrasil.com/tablesae/cpa1977.htm
+BRA;estadual;PA;Torneio Governadora Lúcia Penedo;;amistoso;2007;2007;extinto;Paysandu x Tuna Luso;https://www.rsssfbrasil.com/tablesfq/pa2007tgov.htm
+BRA;estadual;PA;Copa Centenário FPF;;amistoso;2008;2008;extinto;centenário do Parazão com os quatro campeões estaduais;https://www.rsssfbrasil.com/tablesae/cpa2008.htm
+BRA;estadual;RO;Campeonato Rondoniense;1;liga;1945;atual;ativo;Campeonato Municipal de Porto Velho (C.M.P.V.) 1945-1990 como título territorial (Território do Guaporé até 1956) - profissional desde 1991 - antes Liga Desportiva Porto-Velhense 1923-1943;https://pt.wikipedia.org/wiki/Campeonato_Rondoniense_de_Futebol
+BRA;estadual;RO;Campeonato Estadual de Rondônia (amador);1;liga;1982;1990;extinto;Torneio Estadual (T.E.R.) 1982 e C.E.R. 1983-1990 da FDR em paralelo ao C.M.P.V. - não houve 1986 1987 1989;https://pt.wikipedia.org/wiki/Campeonato_Rondoniense_de_Futebol
+BRA;estadual;RO;Campeonato Rondoniense - Série B;2;liga;1980;atual;intermitente;Segunda Divisão - amador em 1980 e 1983 - profissional desde 2005 - não houve 2010 e 2013-2020;https://pt.wikipedia.org/wiki/Campeonato_Rondoniense_de_Futebol_-_Segunda_Divisão
+BRA;estadual;RO;Torneio Territorial de Rondônia;;copa;1965;1974;extinto;campeões de Porto Velho x Guajará-Mirim - não reconhecido como estadual;https://pt.wikipedia.org/wiki/Campeonato_Rondoniense_de_Futebol
+BRA;estadual;RO;Copa Ministro Arnaldo Prieto;;copa;1975;1975;extinto;seletiva para o Torneio de Integração da Amazônia;https://pt.wikipedia.org/wiki/Campeonato_Rondoniense_de_Futebol
+BRA;estadual;RO;Taça Cidade de Porto Velho;;turno;1982;1989;extinto;fase do C.E.R. de 1983 e campeonato de Porto Velho paralelo ao estadual;https://www.rsssfbrasil.com/tablesr/rocamptpvh.htm
+BRA;estadual;RO;Copa Rondônia;;copa;2001;2003;extinto;vaga na Série C - não houve 2002;https://www.rsssfbrasil.com/tablesr/roinfo.htm
+BRA;estadual;RO;Torneio Início de Rondônia;;amistoso;1975;1976;extinto;edições conhecidas 1975 e 1976;https://www.rsssfbrasil.com/tablesr/ro1975in.htm
+BRA;estadual;RO;Campeonato Rondoniense Amador;;amador;2000;;intermitente;Campeões Amadores da Nova Era;https://www.rsssfbrasil.com/tablesr/rocampam.htm
+BRA;estadual;RR;Campeonato Roraimense;1;liga;1946;atual;ativo;Campeonato Riobranquense (Território do Rio Branco) 1946-1961 pela FRD - FRD Roraima 1962-1973 - FRF desde 1974 - profissional desde 1995 - antes Campeonato de Boa Vista c.1924-1942 - 1971 cancelado;https://pt.wikipedia.org/wiki/Campeonato_Roraimense_de_Futebol
+BRA;estadual;RR;Taça Boa Vista;;turno;1996;;intermitente;1º turno do Campeonato Roraimense;https://portalamazonia.com/cultura/futebol-amazonia-3-especial-roraima/
+BRA;estadual;RR;Taça Roraima;;turno;1964;;intermitente;2º turno do Campeonato Roraimense;https://en.wikipedia.org/wiki/2013_Campeonato_Roraimense
+BRA;estadual;RR;Torneio Início de Roraima;;amistoso;1948;1989;extinto;edições conhecidas 1948-1951 1961 1963 1964 1971 1976 1986 1987 1989;https://www.rsssfbrasil.com/tablesr/rrcampin.htm
+BRA;estadual;RR;Torneio Sesquicentenário;;amistoso;1972;1972;extinto;disputado após o cancelamento do estadual de 1971;https://www.rsssfbrasil.com/tablesr/rr1972ts.htm
+BRA;estadual;RR;Torneio Compensação;;amistoso;1972;1972;extinto;disputado após o cancelamento do estadual de 1971;https://pt.wikipedia.org/wiki/Campeonato_Roraimense_de_Futebol
+BRA;estadual;RR;Torneio Arídio Martins Magalhães;;amistoso;1984;1984;extinto;edição única conhecida;https://www.rsssfbrasil.com/tablesr/rr1984tamm.htm
+BRA;estadual;RR;Torneio de Mucajaí;;amistoso;2008;2008;extinto;Troféu Zé da Usina;https://www.rsssfbrasil.com/tablesr/rr2008muc.htm
+BRA;estadual;RR;Campeonato Intermunicipal de Futebol Amador de Roraima;;amador;1992;2008;intermitente;não houve 1993-2004 e 2007;https://www.rsssfbrasil.com/tablesr/rrintcamp.htm
+BRA;estadual;TO;Campeonato Tocantinense;1;liga;1989;atual;ativo;amador 1989-1992 (não reconhecido pela FTF) - profissional desde 1993;https://pt.wikipedia.org/wiki/Campeonato_Tocantinense_de_Futebol
+BRA;estadual;TO;Campeonato Tocantinense - Segunda Divisão;2;liga;2009;atual;ativo;Segundona;https://en.wikipedia.org/wiki/Campeonato_Tocantinense_Second_Division
+BRA;estadual;TO;Torneio da Integração do Norte;1;liga;1978;1982;extinto;norte de Goiás antes da criação do Tocantins - antecessor do estadual - não reconhecido;https://www.rsssfbrasil.com/tablessz/tocamptin.htm
+BRA;estadual;TO;Copa Tocantins;;copa;1993;1998;extinto;vaga na Série C e na Copa do Brasil;https://www.rsssfbrasil.com/tablesae/ctocamp.htm
+BRA;estadual;TO;Campeonato Estadual de Futebol Amador do Tocantins;;amador;2014;atual;intermitente;não houve 2016 e 2020;https://www.rsssfbrasil.com/historicn.htm
+BRA;estadual;TO;Copão Tocantins de Futebol Amador;;amador;2022;atual;ativo;promovido pelo governo estadual em etapas regionais;https://conexaoto.com.br/2025/03/14/lancado-oficialmente-4a-copao-tocantins-percorrera-132-municipios-previsao-de-385-partidas

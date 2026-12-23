@@ -1,0 +1,247 @@
+pais;escopo;uf;nome;divisao;tipo;inicio;fim;situacao;observacao;fonte
+BRA;nacional;;Campeonato Brasileiro Série A;1;liga;1971;atual;ativo;Campeonato Nacional de Clubes 1971-74 / Copa Brasil 1975-79 / Taça de Ouro 1980-84 / Copa União 1987 / Copa João Havelange Módulo Azul 2000 / CBF unificou Taça Brasil e Robertão em 2010 (linhas próprias);https://rsssfbrasil.com/tablesae/brcamp.htm
+BRA;nacional;;Campeonato Brasileiro Série B;2;liga;1971;atual;ativo;2ª divisão 1971-72 / sem disputa 1973-79 / Taça de Prata 1980-83 / Taça CBF 1985 / Torneio Paralelo 1986 não oficial / Módulo Amarelo 1987 e 2000 (Copa João Havelange);https://rsssfbrasil.com/tablesae/br234hist.htm
+BRA;nacional;;Campeonato Brasileiro Série C;3;liga;1981;atual;ativo;Taça de Bronze 1981 / sem disputa 1982-86 1989 1991 / Módulos Azul e Branco 1987 / Módulos Verde e Branco 2000 (Copa João Havelange);https://rsssfbrasil.com/tablesae/br3camp.htm
+BRA;nacional;;Campeonato Brasileiro Série D;4;liga;2009;atual;ativo;criada com a divisão da Série C;https://rsssfbrasil.com/tablesae/br4camp.htm
+BRA;nacional;;Taça Brasil;;copa;1959;1968;extinto;unificada ao Campeonato Brasileiro pela CBF em 2010;https://rsssfbrasil.com/tablesae/brcamp.htm
+BRA;nacional;;Torneio Roberto Gomes Pedrosa;;liga;1967;1970;extinto;Robertão / Taça de Prata 1968-70 / unificado ao Brasileiro pela CBF em 2010;https://en.wikipedia.org/wiki/Torneio_Roberto_Gomes_Pedrosa
+BRA;nacional;;Copa dos Campeões Estaduais;;copa;1920;1937;extinto;1920 Campeonato Brasileiro de Clubes Campeões (CBD) / 1937 Torneio dos Campeões da FBF reconhecido como Brasileiro pela CBF em 2023;https://en.wikipedia.org/wiki/Copa_dos_Campe%C3%B5es_Estaduais_(1920%E2%80%931937)
+BRA;nacional;;Copa do Brasil;;copa;1989;atual;ativo;;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Supercopa do Brasil;;supercopa;1990;atual;ativo;1990-91 e desde 2020 / chamada Supercopa Rei nos anos recentes;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Copa dos Campeões;;copa;2000;2002;extinto;campeões das copas regionais (Norte Nordeste Centro-Oeste Sul-Minas Rio-SP);https://en.wikipedia.org/wiki/Copa_dos_Campe%C3%B5es
+BRA;nacional;;Torneio dos Campeões da CBD;;copa;1969;1969;extinto;Campeonato Nacional 1969 / final entre campeões do Centro-Sul e do Norte-Nordeste;https://en.wikipedia.org/wiki/Torneio_dos_Campe%C3%B5es_da_CBD
+BRA;nacional;;Copa dos Campeões da Copa Brasil;;copa;1978;1978;extinto;Torneio dos Campeões Brasileiros / Copa dos Campeões do Brasil (ex-campeões brasileiros) CBD;https://en.wikipedia.org/wiki/Copa_dos_Campe%C3%B5es_da_Copa_Brasil
+BRA;nacional;;Torneio dos Campeões;;copa;1982;1982;extinto;organizado pela CBF;https://en.wikipedia.org/wiki/Torneio_dos_Campe%C3%B5es
+BRA;nacional;;Taça Brahma dos Campeões;;copa;1992;1992;extinto;organizador a confirmar;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Torneio do Povo;;copa;1971;1973;extinto;convite da CBD aos clubes de maior torcida;https://en.wikipedia.org/wiki/Torneio_do_Povo
+BRA;nacional;;Torneio Heleno Nunes;;copa;1984;1984;extinto;eliminados do Brasileiro 1984 / FPF com chancela da CBF;https://en.wikipedia.org/wiki/Torneio_Heleno_Nunes
+BRA;nacional;;Campeonato Brasileiro de Seleções Estaduais;;selecoes;1922;1987;extinto;Campeonato Brasileiro de Seleções / Taça de Ouro 1935 / edições até 1962 e uma em 1987;https://en.wikipedia.org/wiki/Campeonato_Brasileiro_de_Sele%C3%A7%C3%B5es_Estaduais
+BRA;nacional;;Campeonato Brasileiro de Seleções Amadoras;;amador;1942;1970;extinto;Campeonato Brasileiro de Futebol Amador / edições 1942 1954 1955 1961 1962 1965 1967 1970 (fontes divergem);https://rsssfbrasil.com/tablesae/brselcampam.htm
+BRA;nacional;;Copa Arizona de Futebol Amador;;amador;1975;1980;extinto;Copa Dreher / clubes amadores / escopo a confirmar;https://rsssfbrasil.com/tablesae/carizcamp.htm
+BRA;nacional;;Torneio de Integração Nacional;;amistoso;1971;1971;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Torneio Hexagonal Governador Nunes Freire;;amistoso;1976;1976;extinto;Torneio Nunes Freire / São Luís / CBD;https://en.wikipedia.org/wiki/Torneio_Nunes_Freire
+BRA;nacional;;Torneio Ministro Ney Braga;;amistoso;1976;1976;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Torneio João Havelange;;amistoso;1993;1993;extinto;natureza a confirmar;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Copa Denner;;amistoso;1994;1994;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;nacional;;Copa dos Campeões Mundiais;;amistoso;1995;1997;extinto;Copa dos Clubes Brasileiros Campeões Mundiais / SBT com chancela CBF;https://en.wikipedia.org/wiki/Copa_dos_Campe%C3%B5es_Mundiais
+BRA;nacional;;Festival Brasileiro de Futebol;;amistoso;1997;1997;extinto;eliminados do Brasileiro 1997 / SBT;https://en.wikipedia.org/wiki/Festival_Brasileiro_de_Futebol
+BRA;nacional;;Copa Rio;;amistoso;1951;1952;extinto;Torneio Internacional de Clubes Campeões / internacional sediado no Brasil (CBD);https://en.wikipedia.org/wiki/Copa_Rio_(international_tournament)
+BRA;nacional;;Torneio Octogonal Rivadávia Corrêa Meyer;;amistoso;1953;1953;extinto;internacional no Rio de Janeiro;https://rsssf.org/tablesr/rio8rcm53.html
+BRA;nacional;;Torneio Luis Aranha;;amistoso;1940;1940;extinto;internacional / local a confirmar;https://rsssf.org/intclub-friend.html
+BRA;nacional;;Torneio Triangular Internacional do Rio de Janeiro;;amistoso;1954;1954;extinto;internacional;https://rsssf.org/tablesr/riotri54.html
+BRA;nacional;;Torneio Internacional Gilberto Cardoso;;amistoso;1955;1955;extinto;internacional no Rio de Janeiro;https://rsssf.org/tablesc/cardoso55.html
+BRA;nacional;;Taça Charles Miller;;amistoso;1955;1955;extinto;internacional / local a confirmar;https://rsssf.org/tablesc/charlesmiller55.html
+BRA;nacional;;Torneio Roberto Gomes Pedrosa (1956);;amistoso;1956;1956;extinto;Torneio Internacional Roberto Gomes Pedrosa / não confundir com o Robertão;https://rsssf.org/tablesr/rgp56.html
+BRA;nacional;;Taça Morumbi;;amistoso;1957;1957;extinto;internacional;https://rsssf.org/tablest/taca-morumbi57.html
+BRA;nacional;;Torneios internacionais do Rio Grande do Sul;;amistoso;1959;1968;extinto;vários torneios agrupados pela RSSSF;https://rsssf.org/tablesr/rgs-tournaments.html
+BRA;nacional;;Torneios do IV Centenário do Rio de Janeiro;;amistoso;1965;1965;extinto;dois torneios internacionais;https://rsssf.org/tablesc/centenario-rio65.html
+BRA;nacional;;Copa João Havelange (São Paulo);;amistoso;1966;1966;extinto;internacional em São Paulo;https://rsssf.org/tablesj/joaohavelange-sp66.html
+BRA;nacional;;Torneio Internacional João Havelange (Belo Horizonte);;amistoso;1966;1966;extinto;internacional em Belo Horizonte;https://rsssf.org/tablesb/belohorizonte66.html
+BRA;nacional;;Torneio Governador Negrão de Lima;;amistoso;1967;1967;extinto;internacional no Rio de Janeiro;https://rsssf.org/tablesn/negraolima67.html
+BRA;nacional;;Torneio de Campinas;;amistoso;1968;1968;extinto;internacional;https://rsssf.org/tablesc/campinas68.html
+BRA;nacional;;Torneios de Verão de Curitiba;;amistoso;1968;1971;extinto;internacional;https://rsssf.org/tablesc/curitiba-summer.html
+BRA;nacional;;Torneio dos Gigantes;;amistoso;1969;1969;extinto;internacional;https://rsssf.org/tablest/torneiogigantes69.html
+BRA;nacional;;Torneio de Verão do Rio de Janeiro;;amistoso;1970;1973;extinto;Copa Verão 1970 / Torneio de Verão 1973 / internacional;https://rsssf.org/tablesr/rioverao73.html
+BRA;nacional;;Taça do Atlântico (clubes);;amistoso;1971;1971;extinto;internacional em Porto Alegre;https://rsssf.org/tablesa/atlantico71.html
+BRA;nacional;;Torneio de Porto Alegre;;amistoso;1971;1971;extinto;internacional;https://rsssf.org/tablesp/portoalegre71.html
+BRA;nacional;;Taça Atlântico Sul;;amistoso;1973;1974;extinto;internacional em Porto Alegre;https://rsssf.org/tablest/taca-atlanticosul73.html
+BRA;nacional;;Taça Cidade de Salvador;;amistoso;1972;1975;extinto;internacional 1972 / interestadual 1975;https://rsssf.org/tablest/tacasalvador72.html
+BRA;nacional;;Copa São Paulo (1975);;amistoso;1975;1975;extinto;internacional / não é a Copinha;https://rsssf.org/tablesc/copasaopaulo75.html
+BRA;nacional;;Taça Cidade de São Paulo;;amistoso;1940;1977;extinto;edições 1940 1942-52 1976 1977 / algumas internacionais;https://rsssf.org/tablesc/cidadesaopaulo77.html
+BRA;nacional;;Taça 20º Aniversário do Mineirão;;amistoso;1985;1985;extinto;internacional em Belo Horizonte;https://rsssf.org/tablest/taca20min85.html
+BRA;nacional;;Torneio Internacional 25 anos do Beira-Rio;;amistoso;1994;1994;extinto;Porto Alegre;https://rsssf.org/tablesb/beirario25-94.html
+BRA;nacional;;Triangular Eduardo Paes;;amistoso;1994;1994;extinto;internacional no Rio de Janeiro;https://rsssf.org/tablese/eduardopaes94.html
+BRA;nacional;;Torneio Mercosul (Florianópolis);;amistoso;1995;1995;extinto;internacional;https://rsssf.org/tablesm/mercosul95.html
+BRA;nacional;;Troféu Humberto Tozzi;;amistoso;1995;1995;extinto;internacional em Campinas;https://rsssf.org/tablest/tozzi95.html
+BRA;nacional;;Copa Renner;;amistoso;1996;1997;extinto;internacional em Cidreira-RS e Recife;https://rsssf.org/tablesr/renner.html
+BRA;nacional;;Copa Centenário de Belo Horizonte;;amistoso;1997;1997;extinto;internacional;https://rsssf.org/tablesc/cent-belohoriz97.html
+BRA;nacional;;Torneio Constantino Cury;;amistoso;2000;2000;extinto;internacional em São Paulo;https://rsssf.org/tablesc/constantinocury00.html
+BRA;regional;;Torneio Rio-São Paulo;1;liga;1933;2002;extinto;RJ SP (MG em edições finais) / não disputado 1956 1967-92 1994-96 / 1940 não concluído;https://rsssfbrasil.com/tablessz/setorn.htm
+BRA;regional;;Torneio Ricardo Teixeira;2;liga;1993;1993;extinto;2ª divisão do Torneio Rio-São Paulo;https://rsssfbrasil.com/tablessz/setorn.htm
+BRA;regional;;Torneio Início do Rio-São Paulo;;copa;1951;1951;extinto;RJ SP;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Quinela de Ouro;;amistoso;1940;1942;extinto;Rio-São Paulo não oficial;https://rsssfbrasil.com/tablessz/setorn.htm
+BRA;regional;;Taça dos Campeões Estaduais Rio-São Paulo;;supercopa;1912;1987;extinto;campeão RJ x campeão SP / Taça Joaquim de Lamare 1912 e outros nomes por edição;https://en.wikipedia.org/wiki/Ta%C3%A7a_dos_Campe%C3%B5es_Estaduais_Rio_%E2%80%93_S%C3%A3o_Paulo
+BRA;regional;;Taça Ioduran;;supercopa;1917;1919;extinto;campeões RJ x SP;https://rsssfbrasil.com/tablessz/setorn.htm
+BRA;regional;;Taça Salutaris;;copa;1911;1911;extinto;RJ SP;https://en.wikipedia.org/wiki/Ta%C3%A7a_Salutaris
+BRA;regional;;Taça Brasil (1907);;amistoso;1907;1907;extinto;interestadual / não confundir com a Taça Brasil 1959-68;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Troféu Interestadual;;amistoso;1910;1912;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular Maranhão-Piauí-Pará;;amistoso;1917;1918;extinto;MA PI PA;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Delfim Moreira;;amistoso;1917;1920;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Minas;;copa;1967;1967;extinto;Torneio dos Campeões 1967 / MG RJ SP / FMF;https://en.wikipedia.org/wiki/1967_Copa_Minas
+BRA;regional;;Torneio Centro-Sul;;copa;1968;1969;extinto;Copa Centro-Sul / 2º nível não oficial / 1969 não concluído;https://en.wikipedia.org/wiki/Torneio_Centro-Sul
+BRA;regional;;Copa Norte-Nordeste;;copa;1968;1970;extinto;Torneio Norte-Nordeste / 2º nível não oficial;https://rsssfbrasil.com/tablesae/compnne.htm
+BRA;regional;;Torneio Norte-Nordeste (antigo);;copa;1946;1976;extinto;edições 1946 1948 1952 1973 1976 / Copa dos Campeões do Nordeste 1948 / Copa dos Campeões do Norte-Nordeste 1952;https://rsssfbrasil.com/tablesae/compnne.htm
+BRA;regional;;Torneio do Norte;;copa;1968;1971;extinto;PA AM MA PI / classificatório do Norte-Nordeste (CBD);https://en.wikipedia.org/wiki/Torneio_do_Norte
+BRA;regional;;Copa dos Campeões do Norte;;copa;1966;1966;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Campeão dos Campeões do Norte;;amistoso;1948;1948;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça da Amazônia;;copa;1964;1964;extinto;;https://rsssfbrasil.com/tablesae/compn.htm
+BRA;regional;;Torneio de Integração da Amazônia;;copa;1975;2003;extinto;edições irregulares 1975-1990 e 2003;https://rsssfbrasil.com/tablesae/compn.htm
+BRA;regional;;Liga Independente do Norte;;liga;1987;1987;extinto;;https://rsssfbrasil.com/tablesfq/lin1987.htm
+BRA;regional;;Copa Norte;;copa;1997;atual;ativo;Liga do Norte / 1997-2002 / volta em 2026 como conferência da Copa Verde;https://rsssfbrasil.com/tablesae/compn.htm
+BRA;regional;;Copa do Nordeste;;copa;1994;atual;ativo;Torneio do Nordeste 1994 / Campeonato do Nordeste / Liga do Nordeste / sem disputa 1995-96 2004-09 2011-12;https://rsssfbrasil.com/tablesae/compne.htm
+BRA;regional;;Campeonato Regional do Nordeste (2006);;copa;2006;2006;extinto;natureza a confirmar;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Verde;;copa;2014;atual;ativo;N CO e ES / desde 2026 final entre Copa Norte e Copa Centro-Oeste;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Centro-Oeste;;copa;1999;atual;ativo;1999-2002 / volta em 2026 como conferência da Copa Verde;https://rsssfbrasil.com/tablesae/compco.htm
+BRA;regional;;Torneio Centro-Oeste;;copa;1976;1984;extinto;Copa Centro-Oeste 1976 / edições 1976 1981 1984;https://rsssfbrasil.com/tablesae/compco.htm
+BRA;regional;;Copa Brasil Central;;copa;1967;1969;extinto;edições 1967 e 1969;https://rsssfbrasil.com/tablesae/compco.htm
+BRA;regional;;Copa Sul-Sudeste;;copa;2026;atual;ativo;SP MG RJ PR SC RS (ES a confirmar) / criada no calendário CBF 2026;https://www.cbf.com.br/a-cbf/noticias/informes-cbf/a/cbf-anuncia-novo-calendario-do-futebol-profissional-masculino
+BRA;regional;;Copa Sul-Minas;;copa;1999;2002;extinto;Copa Sul 1999 (RS PR SC) / Sul-Minas 2000-02 com MG;https://rsssfbrasil.com/tablessz/storn.htm
+BRA;regional;;Primeira Liga;;copa;2016;2017;extinto;Liga Sul-Minas-Rio / Copa Sul-Minas-Rio / Sul MG RJ CE;https://en.wikipedia.org/wiki/Primeira_Liga_(Brazil)
+BRA;regional;;Campeonato Sul-Brasileiro;;liga;1962;1962;extinto;RS PR SC;https://en.wikipedia.org/wiki/1962_Campeonato_Sul-Brasileiro
+BRA;regional;;Torneio da Legalidade;;copa;1963;1963;extinto;RS PR SC;https://rsssfbrasil.com/tablessz/storn.htm
+BRA;regional;;Torneio Integração Paraná-Santa Catarina;;copa;1972;1972;extinto;PR SC;https://rsssfbrasil.com/tablessz/storn.htm
+BRA;regional;;Torneio Brasil Sul;;copa;1986;1986;extinto;PR RS SC;https://rsssfbrasil.com/tablessz/storn.htm
+BRA;regional;;Recopa Sul-Brasileira;;supercopa;2007;2010;extinto;campeões das copas estaduais SP PR SC RS;https://en.wikipedia.org/wiki/Recopa_Sul-Brasileira
+BRA;regional;;Campeonato Sul-Brasileiro de Futebol Amador;;amador;1988;2014;extinto;Sul;https://rsssfbrasil.com/tablessz/sbramcamp.htm
+BRA;regional;;Taça Asa Branca;;supercopa;2016;2017;extinto;campeão da Copa do Nordeste x campeão da Copa Verde / Liga do Nordeste;https://en.wikipedia.org/wiki/Ta%C3%A7a_Asa_Branca
+BRA;regional;;Copa Integração;;amistoso;2005;2009;extinto;pré-temporada no Nordeste / Torneio Integração PB-CE-PE(-PI);https://en.wikipedia.org/wiki/Copa_Integra%C3%A7%C3%A3o
+BRA;regional;;Copa Alagipe;;amistoso;2005;2005;extinto;AL SE;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Rubro-Verde;;amistoso;2018;2019;extinto;Portuguesas RJ SP PR (2019 com Marítimo);https://en.wikipedia.org/wiki/Copa_Rubro%E2%80%93Verde
+BRA;regional;;Super Series Manaus;;amistoso;2015;2015;extinto;Torneio de Verão de Manaus;https://en.wikipedia.org/wiki/Super_Series_Manaus
+BRA;regional;;Torneio Rei Dadá;;amistoso;1995;1995;extinto;Uberlândia;https://en.wikipedia.org/wiki/Torneio_Rei_Dad%C3%A1
+BRA;regional;;Torneio Maria Quitéria;;amistoso;1996;1998;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Almir;;amistoso;1973;1973;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Jogos Sul-Brasileiros;;amistoso;1951;1957;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneios Amistosos Nacionais em Santa Catarina;;amistoso;1934;1977;extinto;conjunto de torneios com clubes de fora de SC;https://rsssfbrasil.com/tablessz/tansc.htm
+BRA;regional;;Torneio Coronel Murad;;amistoso;1959;1959;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio da Imprensa;;amistoso;1943;1943;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Cidade de Natal (1946);;amistoso;1946;1946;extinto;não confundir com a copa estadual do RN;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Belo Horizonte;;amistoso;1948;1967;extinto;edições 1948 1951 1952 1953 1955 1960 1964 1967;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Pentagonal Roberto Monteiro;;amistoso;1949;1949;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Prefeito Lineu Prestes;;amistoso;1950;1950;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Octávio Mangabeira;;amistoso;1951;1951;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Salvador;;amistoso;1950;1971;extinto;edições irregulares;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular de Porto Alegre;;amistoso;1951;1957;extinto;edições 1951 1957;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Juiz de Fora;;amistoso;1951;1987;extinto;inclui Torneio de Juiz de Fora 1986-87;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular da Bahia;;amistoso;1952;1952;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Armando Arruda Pereira;;amistoso;1952;1952;extinto;Torneio Quadrangular de São Paulo;https://en.wikipedia.org/wiki/Ta%C3%A7a_Armando_Arruda_Pereira
+BRA;regional;;Torneio Triangular de Campinas;;amistoso;1952;1952;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Interestadual do Paraná;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Jânio Quadros;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio José Nozain;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Paraná-São Paulo-Rio de Janeiro;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Paraíba-Pernambuco;;amistoso;1953;1962;extinto;edições 1953 1961 1962;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Boulanger Fonseca;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Campinas;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Curitiba;;amistoso;1953;1953;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Régis Pacheco;;amistoso;1953;1955;extinto;edições 1953 1955;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular de Uberaba;;amistoso;1953;1958;extinto;edições 1953 1954 1958;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Paraná-São Paulo;;amistoso;1954;1954;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Belém;;amistoso;1954;1964;extinto;edições 1954 1962 1964;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de João Pessoa;;amistoso;1954;1954;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Orlando Gomes;;amistoso;1954;1954;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Interestadual;;amistoso;1954;1954;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Vivaldo Tavares;;amistoso;1955;1955;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Recife;;amistoso;1955;1961;extinto;edições 1955 1961;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio do Trabalhador de Belo Horizonte;;amistoso;1956;1957;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Bahia-Pernambuco;;amistoso;1956;1956;extinto;BA PE;https://rsssfbrasil.com/tablesae/compne.htm
+BRA;regional;;Torneio Miguel Couto Filho;;amistoso;1956;1956;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular (1956);;amistoso;1956;1956;extinto;nome genérico na RSSSF;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular do Rio de Janeiro;;amistoso;1957;1957;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Silvio Pacheco;;amistoso;1957;1957;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Natal;;amistoso;1958;1958;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Brasília;;amistoso;1958;1958;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Rio-Goiás;;amistoso;1958;1958;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular José Feliciano Ferreira;;amistoso;1959;1959;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Roberto Ugolini;;amistoso;1959;1960;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Feira de Santana;;amistoso;1961;1961;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de São Luís;;amistoso;1961;1972;extinto;edições 1961 1972;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Rio Grande do Norte-Paraíba;;amistoso;1961;1983;extinto;edições 1961 1962 1980 1983;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Rubro-Negro;;amistoso;1962;1962;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Walter Passos;;amistoso;1962;1962;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Sizelísio Simões de Lima;;amistoso;1962;1962;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Fortaleza;;amistoso;1962;1964;extinto;edições 1962 1964;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Centenário de Campina Grande;;amistoso;1964;1964;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Cinquentenário do Ceará;;amistoso;1964;1964;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio da Amizade;;amistoso;1965;1965;extinto;Torneio Quadrangular de Vitória;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Gilberto Alves;;amistoso;1965;1976;extinto;edições 1965 1976;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Ribeirão Preto;;amistoso;1965;1997;extinto;edições 1965 1997 / inclui Quadrangular de Ribeirão Preto 1967?;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Hexagonal do Bispo;;amistoso;1965;1965;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Pentagonal do Recife;;amistoso;1965;1965;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular de Belo Horizonte;;amistoso;1965;1965;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Pentagonal de Belo Horizonte;;amistoso;1966;1966;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Pentagonal de Fortaleza;;amistoso;1966;1966;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Quadrangular Pará-Guanabara;;amistoso;1966;1966;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Paraná-Rio Grande do Sul;;amistoso;1966;1966;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Teresina;;amistoso;1966;1966;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Ciro Machado;;amistoso;1967;1967;extinto;ES;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Festival da Bola;;amistoso;1967;1967;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Quadrangular de Ribeirão Preto;;amistoso;1967;1967;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Hexagonal Norte-Nordeste;;amistoso;1967;1967;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Luiz Viana Filho;;amistoso;1967;1971;extinto;edições 1967 1968 1971;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio João Durval Carneiro;;amistoso;1967;1967;extinto;Taça Cidade de Feira de Santana;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular Otávio Lage;;amistoso;1967;1978;extinto;inclui Torneio Governador Otávio Lage Siqueira 1978 (Goiânia);https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Presidente Costa e Silva;;amistoso;1968;1968;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Cidade de Aracaju;;amistoso;1968;1968;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio de Verão (1968);;amistoso;1968;1968;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular de Maringá;;amistoso;1968;1976;extinto;edições 1968 1976;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio 20 anos da FRD;;amistoso;1968;1968;extinto;Roraima;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Gilmar dos Santos Neves;;amistoso;1969;1969;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Otávio Pinto Guimarães;;amistoso;1969;1986;extinto;edições 1969 1986;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Norte Novo;;amistoso;1969;1969;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Garrastazu Médici;;amistoso;1969;1969;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Cidade de São José dos Campos;;amistoso;1970;1970;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Domingos Garcia Filho;;amistoso;1970;1970;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Antônio Carlos Magalhães;;amistoso;1970;1970;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Laudo Natel;;amistoso;1970;1970;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio da Inconfidência;;amistoso;1970;1970;extinto;MG;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Triangular de Verão;;amistoso;1970;1971;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Paraíba-Ceará;;amistoso;1972;1972;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Pará-Maranhão;;amistoso;1972;1973;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Pará-Goiás;;amistoso;1972;1973;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Newton Barreira;;amistoso;1972;1972;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Goiás-Maranhão;;amistoso;1972;1972;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Aloízio Cherubini;;amistoso;1972;1972;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Mossoró-Teresina;;amistoso;1972;1972;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Ibsen Henrique de Castro;;amistoso;1972;1974;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Baltasar de Castro;;amistoso;1973;1973;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular Leonino Caiado;;amistoso;1973;1973;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Independência do Brasil;;amistoso;1974;1974;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Adalberto Pereira dos Santos;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Quadrangular de Poços de Caldas;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Governador Cortez Pereira;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Florianópolis;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Goiânia;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Maria Lígia Borges Neto;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Jundiaí;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Roquete Reis;;amistoso;1975;1975;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio José Américo de Almeida Filho;;amistoso;1975;1976;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Quadrangular Interestadual do Norte;;amistoso;1976;1976;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular do Mato Grosso;;amistoso;1976;1976;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Heleno Nunes (Vitória);;amistoso;1976;1976;extinto;não confundir com o de 1984;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Couto Pereira;;amistoso;1977;1977;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Governador Faria Lima;;amistoso;1977;1977;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Vale do Paraíba;;amistoso;1977;1977;extinto;Taça Flávio Marques;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Imprensa (MG);;amistoso;1978;1978;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Cidade de Sobradinho;;amistoso;1979;1979;extinto;DF;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Troféu Imprensa;;amistoso;1979;1979;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio José Fernandes;;amistoso;1980;1980;extinto;Manaus;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio do Trabalhador;;amistoso;1981;1981;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio 23º Aniversário de Brasília;;amistoso;1983;1983;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Cidade de Porto Alegre;;amistoso;1983;1983;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Rio Grande do Norte-Pernambuco;;amistoso;1983;1983;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Maurício Fruet;;amistoso;1985;1985;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Quadrangular de Manaus;;amistoso;1985;1985;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Vitória da Conquista;;amistoso;1985;1985;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Campo Grande;;amistoso;1987;1987;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Troféu Paraíso do Norte;;amistoso;1988;1988;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Varginha;;amistoso;1990;1990;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio de Maceió;;amistoso;1994;1994;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio de Verão (Santos);;amistoso;1996;1996;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Rio-Brasília;;amistoso;1996;1996;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio de Verão (1997);;amistoso;1997;1997;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Quadrangular de Brasília;;amistoso;1997;1997;extinto;Copa Rede Bandeirantes;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Juiz de Fora;;amistoso;1997;1997;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio da Paz e Solidariedade;;amistoso;1998;1998;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Rio Grande do Norte-Ceará;;amistoso;1999;1999;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Cidade da Serra;;amistoso;2001;2001;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Cidade de Cachoeiro;;amistoso;2001;2001;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Maranhão-Pará-Tocantins;;amistoso;2002;2002;extinto;MA PA TO;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Taça Cidade de Marília;;amistoso;2002;2002;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio Solidário AM-RR;;amistoso;2005;2005;extinto;AM RR;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Torneio de Verão de Paraíba do Sul;;amistoso;2005;2005;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Integração do Petróleo;;amistoso;2006;2006;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa SERBA;;amistoso;2006;2006;extinto;SE BA;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa da Hora;;amistoso;2010;2010;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Cidade de Londrina;;amistoso;2010;2010;extinto;;https://rsssfbrasil.com/historical.htm
+BRA;regional;;Copa Pantanal;;amistoso;2011;2012;extinto;MT;https://rsssfbrasil.com/historical.htm

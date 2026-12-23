@@ -1,0 +1,61 @@
+pais;escopo;uf;nome;divisao;tipo;inicio;fim;situacao;observacao;fonte
+BRA;estadual;RJ;Campeonato Carioca - Série A;1;liga;1906;atual;ativo;organizadores LMF/LMSA/LMDT/AMEA/LCF/FMD/LFRJ/FMF/FCF/FERJ - Campeonato da Guanabara 1960-1974 - estadual unificado desde 1979 (1979 teve Especial) - também chamada Série A1;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Campeonato Carioca da AFRJ;1;liga;1912;1912;extinto;liga paralela à LMSA criada por dissidência do Botafogo - edição única;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Campeonato Carioca da LMDT (dissidência AMEA);1;liga;1924;1932;extinto;LMDT seguiu paralela após a criação da AMEA em 1924 - títulos de 1925-1932 não reconhecidos;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Campeonato Carioca da LCF (profissional);1;liga;1933;1936;extinto;Liga Carioca de Football - paralela à AMEA/FMD - fundiu-se em 1937 (LFRJ);https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Campeonato Carioca da AMEA/FMD;1;liga;1933;1936;extinto;AMEA amadora 1933-1934 e Federação Metropolitana de Desportos 1935-1936 - paralela à LCF;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Campeonato Carioca - Série A2;2;liga;1906;atual;intermitente;Segunda Divisão - Série B - Grupo B da Primeira Divisão - Módulo Intermediário - Módulo Especial - Módulo Extra - Série B1 (2017-2020) - A2 desde 2021;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_-_S%C3%A9rie_A2
+BRA;estadual;RJ;Campeonato Carioca - Série B1;3;liga;1914;atual;intermitente;Terceira Divisão DF 1914-1920 e 1981-1993 - Segunda Divisão 1994-1995 - Divisão Intermediária 1996-1998 - Módulo Especial 1999-2004 - Terceira Divisão 2005-2008 - Série C 2009-2016 - Série B2 2017-2020;https://en.wikipedia.org/wiki/Campeonato_Carioca_(lower_levels)
+BRA;estadual;RJ;Campeonato Carioca - Série B2;4;liga;1994;atual;intermitente;Terceira Divisão 1994-1995 - Segunda Divisão 1996-2000 - Série C 2017-2019 - B2 desde 2021;https://en.wikipedia.org/wiki/Campeonato_Carioca_S%C3%A9rie_B2
+BRA;estadual;RJ;Campeonato Carioca - Série C;5;liga;2021;atual;ativo;quinto nível criado na reforma de 2021;https://en.wikipedia.org/wiki/Campeonato_Carioca_S%C3%A9rie_C
+BRA;estadual;RJ;Campeonato Fluminense;1;liga;1915;1978;extinto;antigo estado do Rio - LSF/AFEA/FFE/FFD/FFF - sem edições 1928-1940 - Campeonato Fluminense de Profissionais (DEP 1951-1956);https://pt.wikipedia.org/wiki/Campeonato_Fluminense_de_Futebol
+BRA;estadual;RJ;Campeonato Fluminense - Segunda Divisão;2;liga;1923;1978;intermitente;antigo estado do Rio - edições 1923-1924 e 1976-1978;https://pt.wikipedia.org/wiki/Campeonato_Fluminense_de_Futebol
+BRA;estadual;RJ;Campeonato Fluminense de Seleções;;copa;1928;1974;extinto;seleções municipais do antigo estado do Rio;https://pt.wikipedia.org/wiki/Campeonato_Fluminense_de_Futebol
+BRA;estadual;RJ;Supercampeonato Fluminense;;supercopa;1953;1955;extinto;campeões do DEP x Niterói/Campos - edições 1953 e 1955;https://pt.wikipedia.org/wiki/Campeonato_Fluminense_de_Futebol
+BRA;estadual;RJ;Torneio Início Fluminense;;amistoso;1918;1953;intermitente;1918-1927 e 1952-1953;https://pt.wikipedia.org/wiki/Campeonato_Fluminense_de_Futebol
+BRA;estadual;RJ;Campeonato Fluminense de Amadores;;amador;1942;1996;intermitente;antigo estado do Rio;https://pt.wikipedia.org/wiki/Campeonato_Fluminense_de_Futebol
+BRA;estadual;RJ;Taça Guanabara;;turno;1965;atual;ativo;competição independente 1965-1971 e 1980 - 1º turno desde 1972 - Taça Luiz Aranha em 1979 Especial;https://pt.wikipedia.org/wiki/Ta%C3%A7a_Guanabara
+BRA;estadual;RJ;Taça Rio;;turno;1982;atual;intermitente;2º turno 1982-1993 e 1996-2020 - torneio de consolação desde 2021 - não houve 1994-1995;https://pt.wikipedia.org/wiki/Ta%C3%A7a_Rio
+BRA;estadual;RJ;Taça João Baptista Coelho Netto;;turno;1980;1980;extinto;1º turno do Carioca de 1980;https://pt.wikipedia.org/wiki/Ta%C3%A7a_Guanabara
+BRA;estadual;RJ;Taça Domingos Moro;;turno;2017;2017;extinto;Quadrangular Extra de consolação de 2017;https://pt.wikipedia.org/wiki/Ta%C3%A7a_Rio
+BRA;estadual;RJ;Troféu Washington Rodrigues;;turno;;;ativo;citado na Wikipédia entre os troféus de consolação - anos a confirmar;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Taça Santos Dumont;2;turno;;atual;ativo;turno/1ª fase da Série A2;https://en.wikipedia.org/wiki/Template:Football_in_Rio_de_Janeiro
+BRA;estadual;RJ;Taça Corcovado;2;turno;;;intermitente;turno da Série A2;https://en.wikipedia.org/wiki/Template:Football_in_Rio_de_Janeiro
+BRA;estadual;RJ;Torneio Independência;;copa;2022;2023;extinto;Taça Independência - clubes da Série A menos os 4 grandes - vagas na Copa do Brasil;https://en.wikipedia.org/wiki/2022_Campeonato_Carioca
+BRA;estadual;RJ;Torneio Super Clássicos;;turno;;;extinto;seção na Wikipédia sem anos legíveis - a confirmar;https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol
+BRA;estadual;RJ;Copa Rio;;copa;1991;atual;intermitente;não houve 1996-1997 - 2001-2004 - 2006 - 2020 - Campeonato do Interior dentro dela 1991-1995;https://en.wikipedia.org/wiki/Copa_Rio_(state_cup)
+BRA;estadual;RJ;Copa do Interior;;copa;1996;1997;extinto;substituiu a Copa Rio - só clubes do interior;https://en.wikipedia.org/wiki/Copa_Rio_(state_cup)
+BRA;estadual;RJ;Torneio Início Carioca;;amistoso;1916;1977;extinto;47 edições;https://en.wikipedia.org/wiki/Torneio_In%C3%ADcio_Carioca
+BRA;estadual;RJ;Torneio Municipal do Rio de Janeiro;;amistoso;1938;1951;intermitente;Taça da Prefeitura do Distrito Federal - 1938 e 1943-1951;https://en.wikipedia.org/wiki/Ta%C3%A7a_da_Prefeitura_do_Distrito_Federal
+BRA;estadual;RJ;Torneio Extra;;amistoso;1934;1941;intermitente;LCF 1934 - edições 1934 1938 1941;https://en.wikipedia.org/wiki/1934_Torneio_Extra
+BRA;estadual;RJ;Torneio Aberto;;amistoso;1935;1937;extinto;edição de 1937 não terminou;https://netvasco.com.br/mauroprais/futrio/toutros.html
+BRA;estadual;RJ;Torneio Relâmpago;;amistoso;1943;1946;extinto;5 grandes do Rio;https://netvasco.com.br/mauroprais/futrio/toutros.html
+BRA;estadual;RJ;Campeonato do Departamento Autônomo;;amador;1949;;extinto;amadores da FMF do Distrito Federal;https://diariodorio.com/andre-luiz-pereira-nunes-federacao-atletica-suburbana-um-simbolo-de-organizacao-esportiva/
+BRA;estadual;RJ;Campeonato Carioca de Futebol Amador da Capital;;amador;;;extinto;FERJ;https://en.wikipedia.org/wiki/Template:Football_in_Rio_de_Janeiro
+BRA;estadual;MG;Campeonato Mineiro - Módulo I;1;liga;1915;atual;ativo;Campeonato da Cidade até 1957 - profissional desde 1933 - LMSA/LMDT/FMF - sem disputa em 1925;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol
+BRA;estadual;MG;Campeonato Mineiro da AMET;1;liga;1926;1926;extinto;liga dissidente do Palestra Itália - título não reconhecido;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol
+BRA;estadual;MG;Campeonato Mineiro da AMEG;1;liga;1932;1932;extinto;paralela à LMDT - dois campeões reconhecidos em 1932;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol
+BRA;estadual;MG;Campeonato Mineiro - fase Estadual;1;liga;1933;1934;extinto;trilha estadual com clubes do interior paralela à da Cidade;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol
+BRA;estadual;MG;Campeonato Mineiro - Módulo II;2;liga;1915;atual;intermitente;Segunda Divisão amadora - Primeira Divisão de Profissionais 1961-1968 - Divisão de Acesso 1969 - Primeira Divisão 1977-1978 - Segunda Divisão 1981-1993 - Módulo II desde 1994;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol_-_M%C3%B3dulo_II
+BRA;estadual;MG;Campeonato Mineiro - Segunda Divisão;3;liga;1969;atual;intermitente;terceiro nível - em 1969 Primeira Divisão de Profissionais;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol_-_Segunda_Divis%C3%A3o
+BRA;estadual;MG;Taça Minas Gerais;;copa;1973;2012;intermitente;fase do Mineiro em 1979 e 1982-1987 - só interior em 1999-2000;https://en.wikipedia.org/wiki/Ta%C3%A7a_Minas_Gerais
+BRA;estadual;MG;Troféu Inconfidência;;turno;2020;atual;ativo;Taça Inconfidência - 5º a 8º do Módulo I;https://en.wikipedia.org/wiki/Trof%C3%A9u_Inconfid%C3%AAncia
+BRA;estadual;MG;Recopa Mineira;;supercopa;2021;atual;ativo;1ª edição em 2021 referente à temporada 2020;https://en.wikipedia.org/wiki/Recopa_Mineira
+BRA;estadual;MG;Campeonato do Interior Mineiro;;turno;;;intermitente;título de melhor do interior - anos a confirmar;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol
+BRA;estadual;MG;Torneio Início Mineiro;;amistoso;1919;1983;intermitente;;https://rsssfbrasil.com/tablesfq/mg1919in.htm
+BRA;estadual;MG;Torneio Incentivo Mineiro;;copa;1975;1983;intermitente;FMF;https://rsssfbrasil.com/tablesfq/mginccamp.htm
+BRA;estadual;MG;Torneio Santos Dumont da FMF;;copa;1973;1974;extinto;edição 1973/1974;https://rsssfbrasil.com/tablesfq/mg1973tsd.htm
+BRA;estadual;MG;Copa Minas;;amistoso;1948;1967;extinto;Torneio dos Campeões - interestadual em BH - 9 edições;https://en.wikipedia.org/wiki/1967_Copa_dos_Campe%C3%B5es
+BRA;estadual;MG;Supercampeonato Mineiro;;copa;2002;2002;extinto;clubes da Copa Sul-Minas + Caldense - não reconhecido pela FMF;https://rsssf.org/tablesm/migchamp.html
+BRA;estadual;MG;Copa Belo Horizonte;;copa;;;extinto;consta como extinta no navbox - anos a confirmar;https://pt.wikipedia.org/wiki/Campeonato_Mineiro_de_Futebol
+BRA;estadual;MG;Campeonato Mineiro Amador;;amador;;atual;ativo;FMF;https://esumula.fmf.com.br/Arquivos/ArquivosCompeticao/1897/Arquivo_18972859.pdf
+BRA;estadual;MG;Copa Itatiaia;;amador;1962;atual;ativo;Rádio Itatiaia com licença da FMF - 1ª edição 1961/62;https://www.itatiaia.com.br/copaitatiaia/
+BRA;estadual;ES;Campeonato Capixaba - Série A;1;liga;1917;atual;ativo;Taça Cidade de Vitória 1917-1929 - Taça Estadual 1930-1961 - Campeonato Capixaba desde 1962 - LSES/FES;https://pt.wikipedia.org/wiki/Campeonato_Capixaba_de_Futebol
+BRA;estadual;ES;Taça Cidade de Vitória;;liga;1930;1972;extinto;liga da capital - 1917-1929 conta como estadual - separada até 1972;https://en.wikipedia.org/wiki/Campeonato_Capixaba
+BRA;estadual;ES;Campeonato Sulino;;liga;1930;1953;intermitente;interior sul - campeão ia à Taça Estadual - 1930 1936 1944 1950-1953;https://pt.wikipedia.org/wiki/Campeonato_Capixaba_de_Futebol
+BRA;estadual;ES;Campeonato Capixaba - Série B;2;liga;1917;atual;intermitente;Segunda Divisão;https://pt.wikipedia.org/wiki/Campeonato_Capixaba_de_Futebol_-_S%C3%A9rie_B
+BRA;estadual;ES;Copa Espírito Santo;;copa;2003;atual;ativo;Copa ES - não houve 2020;https://pt.wikipedia.org/wiki/Copa_Esp%C3%ADrito_Santo_de_Futebol
+BRA;estadual;ES;Copa dos Campeões do Espírito Santo;;supercopa;2013;2015;extinto;campeão capixaba x campeão da Copa ES - 2015 sem campeão;https://pt.wikipedia.org/wiki/Copa_dos_Campe%C3%B5es_do_Esp%C3%ADrito_Santo
+BRA;estadual;ES;Supercopa dos Campeões Capixabas;;supercopa;2026;atual;ativo;1ª edição em jan/2026 - caráter oficial ou amistoso diverge;https://www.folhavitoria.com.br/esportes/vitoria-goleia-o-rio-branco-e-conquista-a-supercopa-dos-campeoes-veja-gols/
+BRA;estadual;ES;Torneio Início Capixaba;;amistoso;1918;1970;intermitente;anos tirados da lista de títulos do Rio Branco;https://en.wikipedia.org/wiki/Rio_Branco_Atl%C3%A9tico_Clube
+BRA;estadual;ES;Copa Sesport de Futebol Amador;;amador;;atual;ativo;Secretaria de Esportes do ES (não é da FES);https://www.es.gov.br/Noticia/afonso-claudio-no-feminino-e-iuna-no-masculino-conquistam-a-copa-sesport-2024
