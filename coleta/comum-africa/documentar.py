@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -428,6 +428,33 @@ PENDENCIAS: dict[str, list[str]] = {
         "ENH (o Vilankulo FC de 2010 a 2013 separado); Migração da Beira x Migração da Namaacha; Matchedje de Maputo x "
         "Matchedje de Mocuba. O ogol chama o FC Lichinga de 2002 a 2005 de \"UP de Niassa\" e troca o mando em 28 "
         "jogos de 2010 a 2026.",
+    ],
+    "tog-1": [
+        "1961 a 2000 sem jogos (só 2 jogos do play-off do rebaixamento de 2000). As tabelas finais estão completas só"
+        " em 1980/81, 1995, 1997 e 2011/12; a ordem e os pontos sem os jogos em 1983, 1989, 1990 e 2002. Só o topo e "
+        "os outros participantes, sem posição, em 1984, 1988, 1992, 1993, 1994 e 1996. Só o campeão de 1961 a 1978, "
+        "1982, 1985, 1986 e 1987; o campeão e o vice em 1979 e 1980; 1999 com as tabelas incompletas dos grupos. "
+        "Fonte que resolveria: o arquivo da Fédération Togolaise de Football ou a imprensa de Lomé (Togo-Presse).",
+        "Decisões do Guilherme (23/12, opção A em todas): fica fora a era colonial (1934 a 1960); ficam fora 1963 e "
+        "os anos sem competição (1977, 1991, 1998, 2008, 2010 e 2015). 2000 entra sem campeão, com as duas poules na "
+        "interrupção. O Lomé 1 (fusão de 1974 a 1977) é um clube próprio, com 3 títulos; AS Douane = AS OTR. Rótulos "
+        "da RSSSF (1980/81 e 2021); 1979 e 1980 com o campeão e o vice.",
+        "Jogos incompletos em 2001 (a 1ª fase sem as rodadas 4, 6 e 7; a classificação dos que não foram à Super "
+        "Division sai das tabelas dos grupos, com o saldo no lugar dos gols) e em 2002 (a 16ª rodada sem resultados; "
+        "a classificação é a tabela final só com os pontos). 2009: dois jogos dados aos adversários do Maranatha e "
+        "revogados pelo CAS (vale o placar de campo). 2019/20: parado pela Covid depois da 20ª rodada, ASKO campeão. "
+        "Uma divergência que fica: o OC Agaza na poule A de 2004/05 (erro da tabela). 2 pontos por vitória até 1993 "
+        "(1992 e 1993 sem números: a confirmar).",
+        "Artilheiros com duas fontes só em 2000 (Mohamed Dini, OC Agaza, 8) e 2013 (Saibou Badarou, AS OTR, 14) "
+        "(COD1-009). Os outros anos ficam de fora: 2004/05 e 2006/07 não têm os gols; 2017/18 está só na RSSSF; "
+        "2011/12, 2016/17, 2021/22, 2022/23 e 2023/24 estão só na Wikipédia. Autores dos gols em 5 gols; cartões, "
+        "nenhum.",
+        "Identidade a conferir: AS OTR = AS Douane (nota da RSSSF de 2016/17). AC Barracuda = AS Togo-Port (\"AS "
+        "Togo-Port were renamed AC Barracuda\", 2023/24; o título de 2016/17 fica com o AC Barracuda). O Lomé 1 é "
+        "separado do Etoile Filante, do Modèle e do Dynamic Togolais. O ASKO Kara e o ASC Kara são separados. Kakadlé"
+        " = \"Kakadl FC (Doufelgou)\" e \"Kakadi\" no ogol. Nome com a cidade: Etoile Filante de Lomé (há o de Koutiala "
+        "no mli-1). O ogol dá datas erradas: um ano depois em 15 jogos de 2017/18 e semanas antes em 39 de 2023/24. "
+        "Ele também dá 0-0 em 13 jogos de 2024/25 que a RSSSF tem com outro placar.",
     ],
 }
 

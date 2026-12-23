@@ -1676,3 +1676,76 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `tog-1` (Togo), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Moçambique (MOZ).
+
+## Recado de fim de coleta — tog-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:**
+   - `tog-1` (Campeonato Togolês): 56 edições de 1961 a 2025/26, 55 com campeão e 2000 sem campeão.
+   - 3.593 jogos, todos da RSSSF: 94 decididos fora de campo, 17 abandonados, 3 não jogados e 1 só com o vencedor.
+   - 6.757 gols, 5 com autor; 0 cartões.
+   - 41 clubes, todos novos.
+   - Artilheiros em 2 anos (os de duas fontes, como no COD1-009).
+   - Fontes:
+     - RSSSF: a lista de campeões, com o vice só em 1982, e as páginas de temporada de 1979 a 2025/26. De 1979 a 2000 há só tabelas, classificações incompletas ou o campeão; os jogos vão de 2001 em diante.
+     - ogol (Campeonato do Togo): todos os jogos de 2017/18 a 2025/26, para conferir.
+     - Wikipédia en: a lista de campeões e a de artilheiros, e os artigos de temporada como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Togo (tog-1): 56 edições, 3.593 jogos`).
+3. **Teste de carga:** `tog-1: 56 edições, 3593 jogos, 41 clubes novos -> OK` (numa cópia do banco base).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `tog-1`; **país novo: TOG (Togo, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: rótulos mistos, como na RSSSF:
+     - ano civil de 1961 a 1980, 1980/81 e ano civil de 1982 a 2002 (a "1999" é a página 1998/99);
+     - duas metades de 2003/04 a 2006/07;
+     - 2009, 2011/12, 2013 e 2014;
+     - duas metades de 2016/17 a 2019/20, 2021 (abril a junho) e duas metades de 2021/22 a 2025/26;
+     - não há edição de 1963, 1977, 1991, 1998, 2008, 2010 nem 2015;
+   - **2 pontos por vitória até 1993**, 3 de 1994 em diante;
+   - **jogos só de 2001 em diante.** Antes:
+     - tabela final em 1980/81, 1995 e 1997 (e em 2011/12);
+     - classificação incompleta em 1983, 1984, 1988, 1989, 1990, 1992, 1993, 1994, 1996 e 2002, com os participantes sem posição depois, na ordem da página;
+     - só o campeão (e o vice em 1979, 1980 e 1982) nos outros anos;
+   - **formatos**:
+     - 2001: dois grupos + Super Division;
+     - 2004/05: quatro poules + "Second Stage";
+     - 2021: duas poules + semifinais, 3º lugar e final;
+     - 2021/22: duas poules + playoff de 6 em liga;
+   - **2000**: sem campeão (a Super-Division não foi jogada), com as duas poules na interrupção;
+   - **2019/20**: parado pela Covid depois da 20ª rodada, ASKO campeão pela tabela;
+   - **2009**: o Maranatha campeão pelo CAS (os dois jogos dados aos adversários valem com o placar de campo).
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas):
+     - a era colonial, 1963 e os anos sem competição ficam fora;
+     - 2000 entra sem campeão;
+     - o Lomé 1 é um clube próprio, com 3 títulos;
+     - AS Douane = AS OTR;
+     - os rótulos são os da RSSSF (1980/81 e 2021);
+     - 1979 e 1980 entram com o campeão e o vice.
+   - Pelas notas da RSSSF:
+     - AC Barracuda = AS Togo-Port ("renamed", 2023/24; o título de 2016/17 vai para o AC Barracuda);
+     - ASKO Kara e ASC Kara são separados;
+     - o Etoile Filante leva a cidade (Etoile Filante de Lomé), porque há o do Mali.
+   - Consertos:
+     - 1997: a linha do Gbohloé-Su soma 21 jogos em 22, consertada para 9 derrotas pelos pontos e pela tabela;
+     - 1984, 1988, 1992 e 1993 ficam sem vice (tabela antes do fim ou só participantes);
+     - placares dados pela tabela em 2001, 2005/06, 2013 e 2014 (`CORRIGE`).
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - todos os jogos de 1961 a 2000 (só 2 de 2000) e a maior parte das tabelas antes de 2001;
+   - parte da 1ª fase de 2001 e a 16ª rodada de 2002;
+   - a tabela do playoff de 1999;
+   - quase todos os autores dos gols e os cartões;
+   - os pontos de 1992 e 1993.
+   - Fonte que resolveria: o arquivo da Fédération Togolaise de Football ou a imprensa de Lomé (Togo-Presse).
+7. **Onde a revisão deve olhar primeiro:**
+   - 1997 (a linha consertada do Gbohloé-Su);
+   - 2000 (a ordem das duas poules);
+   - 2001 (a classificação pelas tabelas com saldo);
+   - 2004/05 (o OC Agaza na poule A: a tabela dá 4-8, os jogos 4-9);
+   - 2009 (os jogos do Maranatha e o CAS);
+   - a identidade do AC Barracuda (AS Togo-Port) e do AS OTR (AS Douane);
+   - as datas do ogol em 2017/18 e 2023/24 e os 0-0 do ogol em 2024/25.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Togo (TOG).

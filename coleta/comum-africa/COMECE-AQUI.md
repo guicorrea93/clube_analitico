@@ -99,7 +99,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 22 | 21 | 115 | Quênia (KEN) | `ken-1` | pronto |
 | 23 | 23 | 89 | Uganda (UGA) | `uga-1` | pronto |
 | 24 | 23 | 98 | Moçambique (MOZ) | `moz-1` | pronto |
-| 25 | 23 | 113 | Togo (TOG) | `tog-1` | **próximo** |
+| 25 | 23 | 113 | Togo (TOG) | `tog-1` | pronto |
 | 26 | 26 | 114 | Níger (NIG) | `nig-1` |  |
 | 27 | 26 | 166 | Essuatíni (SWZ) | `swz-1` |  |
 | 28 | — | 59 | Burkina Faso (BFA) | `bfa-1` |  |
@@ -155,7 +155,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `sen-1` Senegalês | 64 (1959/60–2025/26) | 6.232 | 62 | "Coleta Senegal (sen-1)..." (16/12; teste OK) | sim (16/12) |
 | `ken-1` Queniano | 65 (1961–2025/26) | 8.789 | 131 | "Coleta Quênia (ken-1)..." (22/12; teste OK) | sim (22/12) |
 | `uga-1` Ugandense | 59 (1968/69–2025/26) | 5.990 | 137 | "Coleta Uganda (uga-1)..." (22/12; teste OK) | sim (22/12) |
-| `moz-1` Moçambicano | 49 (1976–2026) | 5.164 | 89 | pronto em 22/12, sem commit (teste de carga OK) | não |
+| `moz-1` Moçambicano | 49 (1976–2026) | 5.164 | 89 | "Coleta Moçambique (moz-1)..." (22/12; teste OK) | sim (22/12) |
+| `tog-1` Togolês | 56 (1961–2025/26) | 3.593 | 41 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -216,8 +217,13 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     1973 sem campeão; antes de 1968 fora; 2012/13 só com a liga oficial). Pacote pronto em 22/12 (teste de carga OK;
     recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (7258a226).
 13k. `moz-1` (Moçambique): escopo aprovado pelo Guilherme em 22/12 (1976 a 2026, 49 edições, todas com campeão; a era
-    colonial, 1998 e 2020 fora; de 1976 a 1999 as zonas e a fase final). Pacote pronto em 22/12 (teste de carga OK; recado
-    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `tog-1` (Togo): escopo antes.
+    colonial, 1998 e 2020 fora; de 1976 a 1999 as zonas e a fase final). Pacote pronto em 22/12 (teste de carga OK;
+    recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (bd42ba16).
+13l. `tog-1` (Togo): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 56 edições de 1961 a
+    2025/26: 55 campeões e 2000 sem campeão (a Super-Division não foi jogada). Ficam fora a era colonial, 1963 e os anos
+    sem competição (1977, 1991, 1998, 2008, 2010 e 2015). O Lomé 1 é um clube próprio; AS Douane = AS OTR; jogos só de
+    2001 em diante. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit
+    e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -475,6 +481,43 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Togo (`tog-1`):**
+- **Escopo (pesquisa de 22/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência (Championnat National de 1ère Division), como a lista da RSSSF (`tablest/togochamp.html`, "Championships (55; since independence (April 1960))"). São 56 edições de 1961 a 2025/26: 55 com campeão e 2000 sem campeão ("not finished": a Super-Division não foi jogada).
+  - Temporadas como a RSSSF: ano civil de 1961 a 1980, 1980/81, ano civil de 1982 a 2002 (a "1999" é a página 1998/99), duas metades de 2003/04 a 2006/07, 2009, 2011/12, 2013, 2014, duas metades de 2016/17 a 2019/20, 2021 (ano civil) e duas metades de 2021/22 a 2025/26.
+  - Fora: as copas, as supercopas, os torneios de pré-temporada, a 2ª e a 3ª divisões.
+- **Decisões do Guilherme (23/12, opção A):**
+  - a era colonial (1934 a 1960, 17 títulos) fica de fora;
+  - 1963 ("not known") e os anos sem competição (1977, 1991, 1998, 2008, 2010 e 2015) ficam de fora;
+  - 2000 entra sem campeão, com as duas poules na interrupção (`Edicao.parcial`, pela posição na poule e pelos pontos) e os 2 jogos do play-off do rebaixamento;
+  - o Lomé 1 (fusão de 1974 a 1977) é um clube próprio, com 3 títulos;
+  - AS Douane = AS OTR;
+  - 1979 e 1980 entram com o campeão e o vice (`VICE_PAGINA`).
+- **Sem jogos até 2000.**
+  - Tabelas (`Edicao.tabelas`) em 1980/81, 1995, 1997, 1999 (os grupos incompletos, com `SO_CAMPEAO`) e 2011/12.
+  - Classificação incompleta (`Edicao.parcial`, com o `parcial()` do Togo) em 1983, 1984, 1988, 1989, 1990, 1992, 1993, 1994, 1996 e 2002. Os participantes sem posição ("Other participants", " .Clube") vêm depois, na ordem da página, com a observação, e não são vice. 1984 fica sem vice (`SEM_VICE`: a tabela é de três rodadas antes do fim).
+  - Jogos de 2001 em diante. 2001 e 2002 são `incompleta`. Em 2001, a Super Division é conferida (`conferir.FASES_COMPLETAS`), e os outros 10 clubes saem das tabelas dos grupos com o saldo no lugar dos gols (`TABELAS_SALDO`, `ler_rsssf.tabela_saldo`).
+- 2 pontos por vitória até 1993; 3 de 1994 em diante (1992 e 1993 sem números).
+- Casos especiais:
+  - 1997: a linha do Gbohloé-Su soma 21 jogos em 22 (`CONSERTA_TEXTO`);
+  - 2004/05: a "Second Stage" dá as 8 primeiras posições (`TABELAS_CLASS`);
+  - 2005/06: Kakadlé desistiu (`ANULA_CLUBE` e `SITUACAO_FIXA`); o "n/p" com "3-0 awarded" vai pelo `CORRIGE`;
+  - 2009: dois jogos dados aos adversários do Maranatha e revogados pelo CAS (`CORRIGE` com "oficial": None);
+  - 2013: "0-3 [apparently awarded; originally reported 0-1]" (`CORRIGE` com "campo");
+  - 2014: derrota por 0-3 para os dois (`CORRIGE` com "gc_ambos");
+  - 2019/20: parado pela Covid depois da 20ª rodada;
+  - 2021: poules + mata-mata (`ORDEM_FINAL`);
+  - 2021 e 2021/22: as rodadas misturam as duas poules (`GRUPO_PELA_TABELA`).
+- Identidade pelas notas da RSSSF (ver `clubes_tog.py`): AS OTR = AS Douane; AC Barracuda = AS Togo-Port ("renamed", 2023/24); o Lomé 1 é um clube próprio; ASKO Kara e ASC Kara são separados; Etoile Filante de Lomé (há o de Koutiala no mli-1).
+- ogol:
+  - competição "Campeonato do Togo", id 4898; o menu vem da página da edição 2025/26, id 209721;
+  - os jogos de 2017/18 a 2025/26, todos casados; a 2021 é a "2020/21";
+  - devolve páginas de outra competição e precisou de várias tentativas com pausa;
+  - nenhum mando invertido;
+  - datas um ano depois em 15 jogos de 2017/18 e semanas antes em 39 de 2023/24, casadas pelo 3º passo do `outras_fontes` (par de clubes e placar); 0-0 em 13 jogos de 2024/25 que a RSSSF tem com outro placar (`EXPLICACOES`).
+- Wikipédia:
+  - a lista "Previous winners" do artigo en "Togolese Championnat National" (2ª fonte do campeão: bate em 55 de 55) e a lista "Top goalscorers" (artilheiros com duas fontes em 2000 e 2013);
+  - artigos de temporada só em 2016/17, 2017/18, 2018/19 e 2022/23.
 
 **Moçambique (`moz-1`):**
 - **Escopo (pesquisa de 22/12; o Guilherme aprovou em 22/12):** o campeonato nacional desde a independência (Campeonato
@@ -930,6 +973,25 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Togo):**
+- **Lista e páginas:**
+  - A lista (`tablest/togochamp.html`) separa "before independence" de "since independence". Os anos sem campeão aparecem como "not known" (1963), "no competition" e "not finished" (2000). O vice está entre colchetes só em 1982 ("[runners-up: ASFOSA (Lomé)]").
+  - As páginas não seguem um padrão de nome: togo79 ... togo99 e togo00 ... togo09 (togo03 = 2003/04, togo05 = 2004/05, togo06 = 2005/06, togo07 = 2006/07, togo09 = 2009); depois, togo2012 = 2011/12 e togo2016 ... togo2026 pelo ano do fim. togo59 e togo61, da era colonial, só aparecem na navegação.
+- **Onde a 1ª divisão começa e acaba:**
+  - Começa em "Première Division" (2000 a 2002) ou em "Championnat National de 1ère Division" (2003/04 em diante, com o sublinhado "=====" e, em 2009, com o ano). De 2009 em diante o topo repete o título num índice: vale o último dos 40 primeiros.
+  - Acaba nas copas ("Coupe du Togo", "Coupe Nationale", "Coupe de l'Indépendance", "Royals Cup", "Coupe de la Fédération", "Cup Tournaments"), nas supercopas ("Super Coupe", "Supercoupe", "Trophée des Champions"), nos torneios de pré-temporada, na 2ª e na 3ª divisões ("Deuxième Division", "Championnat National de 2ème Division", "Second Level", "2. Division", "Division 3").
+- **Formatos que o leitor comum não pega sozinho:**
+  - "Poule A", "Poule A (Zone Sud)" e "Poule B [Sep 18]" viram "Group A" (`linhas()`).
+  - "Halfway Table" e a tabela do meio da temporada de 2002 (só a 15ª rodada) ficam fora da conferência.
+  - As páginas antigas trazem "Top Final Table" com "Other participants" sem posição e linhas " .Clube"; em 2000 o formato é "14  28  GD: + 8". O `parcial()` do Togo lê esses formatos.
+  - Em 2001, as tabelas dos grupos trazem o saldo no lugar dos gols.
+  - Em 2017/18 há uma "Cross-Table", que sai: os jogos vêm das rodadas.
+- **Notas que mudam a leitura:**
+  - "[3-0 awarded; ...]" vira "[awarded 3-0", para o leitor pegar o placar dado.
+  - "n/p ... [3-0 awarded]" (2005/06) é vitória dada.
+  - "awd ... [awarded 0-3 against both clubs]" (2014) é derrota com 3 gols contra para cada.
+  - "awarded revoked by CAS" (2009): vale o placar de campo.
 
 **RSSSF (Moçambique):**
 - A página de 2026 vem em UTF-16 com BOM: o `rsssf_africa.texto` passou a ler esse formato em 22/12 (nenhuma página das
