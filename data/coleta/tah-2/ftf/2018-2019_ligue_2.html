@@ -1,0 +1,3380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>TPS </title>
+	
+	<link rel="stylesheet" href="/build/css/all-1c2db3c9e3.css">
+	<link rel="stylesheet" href="https://tps.ftf.pf/css/custom.css">
+
+	<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.1/morris.css">
+	<script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+	<script src="//cdnjs.cloudflare.com/ajax/libs/raphael/2.1.0/raphael-min.js"></script>
+	<script src="//cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.1/morris.min.js"></script>
+	
+	<!-- Fonts -->
+	<link href='//fonts.googleapis.com/css?family=Roboto:700,400,300' rel='stylesheet' type='text/css'>
+
+	
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-switch/3.3.4/css/bootstrap3/bootstrap-switch.min.css">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-switch/3.3.4/js/bootstrap-switch.min.js"></script>
+
+	
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!--[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+
+	<![endif]-->
+</head>
+<body class="nav-md">
+
+	<div class="container body">
+		<div class="main_container">
+			<div class="col-md-3 left_col menu_fixed">
+				<div class="left_col scroll-view">
+					<div class="navbar nav_title" style="border: 0;">
+					<a href="https://tps.ftf.pf" class="site_title">
+						<img src="/images/logo_ftf_2017.png" class="site_logo"/>
+						<span>TPS</span></a>
+					</div>
+					<div class="clearfix"></div>
+					<!-- sidebar menu -->
+<div id="sidebar-menu" class="main_menu_side hidden-print main_menu">
+    <div class="menu_section">
+        
+        <ul class="nav side-menu">
+                
+                                                <li class=""><a href="https://tps.ftf.pf"><i class="fa fa-calendar"></i> Agenda FTF</a>
+                <li class="active"><a><i class="fa fa-cubes"></i> Comp&eacute;titions<span class="fa fa-chevron-down"></span></a>
+                    <ul class="nav child_menu" style="display:block;">
+                        <li class=""><a href="https://tps.ftf.pf/competitions"><i class="fa fa-sitemap"></i> Par Cat&eacute;gorie</a></li>
+                        
+                        
+                                                                    </ul>
+                </li>
+
+                
+				
+				<!-- TODO remplacer  Auth::user()->role->users_read par un autre role->formation_read -->
+                                    <li class=""><a><i class="fa fa-graduation-cap"></i> Formations<span class="fa fa-chevron-down"></span></a>
+                        <ul class="nav child_menu" style="">
+
+                            <li class=""><a href="https://tps.ftf.pf/formations">Sessions de Formation</a></li>
+
+                        </ul>
+                    </li>
+                                
+				
+				
+                                
+            </ul>
+                    
+                    </div>
+
+
+    </div>
+    <!-- /sidebar menu -->					
+				</div>
+			</div>			
+			<!-- top navigation -->
+        	<div class="top_nav">
+          		<div class="nav_menu">
+					<nav>
+						<div class="nav toggle">
+							<a id="menu_toggle"><i class="fa fa-bars"></i></a>
+						</div>
+
+						<ul class="nav navbar-nav navbar-right">
+							
+															<li><a href="https://tps.ftf.pf/login">Se connecter</a></li>
+								
+														<li><a href="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">2026-2027 <span class="fa fa-angle-down"></span></a>
+								<ul class="dropdown-menu pull-right">
+
+																												<li class="list-group-item">
+											<a href="https://tps.ftf.pf/changeSeason/26">
+												2027-2028  
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/24">
+												2025-2026 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/23">
+												2024-2025 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/22">
+												2023-2024 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/21">
+												2022-2023 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/20">
+												2021-2022 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/19">
+												2020-2021 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/18">
+												2019-2020 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/17">
+												2018-2019 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/16">
+												2017-2018 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/15">
+												2016-2017 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/14">
+												2015-2016 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/13">
+												2014-2015 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/12">
+												2013-2014 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/11">
+												2012-2013 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/10">
+												2011-2012 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/9">
+												2010-2011 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/8">
+												2009-2010 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/7">
+												2008-2009 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/6">
+												2007-2008 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/5">
+												2006-2007 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/4">
+												2005-2006 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/3">
+												2004-2005 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/2">
+												2003-2004 
+											</a>
+										</li>
+																			
+																		 
+										<li class="list-group-item list-group-item-warning">
+											<a href="https://tps.ftf.pf/changeSeason/1">
+												2002-2003 
+											</a>
+										</li>
+																			
+																	</ul>
+							</li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+			<!-- /top navigation -->
+
+			<!-- page content -->
+        	<div class="right_col" role="main">
+				<div class="container">
+	<div class="row">
+    	<div class="col-md-12">
+			<div class="page-header">
+			  <h3>LIGUE 2
+				  <small>Seniors Masculin - Civil</small>
+
+			  						</h3>
+			</div>
+
+			<ul class="nav nav-tabs" role="tablist">
+				<li role="presentation" class="active">
+					<a href="#tab_standings" aria-controls="home" role="tab" data-toggle="tab">
+												Classement						</a></li>
+							<li role="presentation">
+					<a href="#tab_top_scorers" aria-controls="profile" role="tab" data-toggle="tab">
+						Top Buteurs</a></li>
+						</ul>
+
+			<div class="tab-content">
+				<div role="tabpanel" class="tab-pane active" id="tab_standings">
+					<!-- Table -->
+					<table class="table table-striped table-condensed">
+						<thead>
+							<tr>
+								<th>#</th>
+								<th>Equipe</th>
+																<th>Points</th>
+								<th>MJ</th>
+								<th>G</th>
+																	<th><abbr title="Matchs nuls">N</abbr></th>
+								
+								<th>P</th>
+								<th>Bp</th>
+								<th>Bc</th>
+								<th>+/-</th>
+								<th>B</th>
+								<th>F</th>
+								<th>Pe</th>
+																							</tr>
+						</thead>
+						<tbody>
+							
+																<tr>
+									<td>1</td>
+									<th scope="row">AS TAC</th>
+																		<th>85</th>
+									<td>24</td>
+									<td>20</td>
+																			<td>3</td>
+																		<td>1</td>
+									<td>108</td>
+									<td>37</td>
+									<td>71</td>
+									<td>0</td>
+									<td>0</td>
+									<td>2</td>
+																										</tr>
+															
+																<tr>
+									<td>2</td>
+									<th scope="row">AS OL.MAHINA</th>
+																		<th>72</th>
+									<td>24</td>
+									<td>13</td>
+																			<td>9</td>
+																		<td>2</td>
+									<td>69</td>
+									<td>32</td>
+									<td>37</td>
+									<td>0</td>
+									<td>0</td>
+									<td>0</td>
+																										</tr>
+															
+																<tr>
+									<td>3</td>
+									<th scope="row">AS TEFANA</th>
+																		<th>63</th>
+									<td>24</td>
+									<td>12</td>
+																			<td>4</td>
+																		<td>8</td>
+									<td>62</td>
+									<td>50</td>
+									<td>12</td>
+									<td>0</td>
+									<td>0</td>
+									<td>1</td>
+																										</tr>
+															
+																<tr>
+									<td>4</td>
+									<th scope="row">AS EXCELSIOR</th>
+																		<th>61</th>
+									<td>24</td>
+									<td>11</td>
+																			<td>6</td>
+																		<td>7</td>
+									<td>60</td>
+									<td>43</td>
+									<td>17</td>
+									<td>0</td>
+									<td>0</td>
+									<td>2</td>
+																										</tr>
+															
+																<tr>
+									<td>5</td>
+									<th scope="row">AS MATAIEA</th>
+																		<th>58</th>
+									<td>24</td>
+									<td>10</td>
+																			<td>4</td>
+																		<td>10</td>
+									<td>73</td>
+									<td>75</td>
+									<td>-2</td>
+									<td>0</td>
+									<td>0</td>
+									<td>0</td>
+																										</tr>
+															
+																<tr>
+									<td>6</td>
+									<th scope="row">AS PUNARUU</th>
+																		<th>54</th>
+									<td>24</td>
+									<td>8</td>
+																			<td>6</td>
+																		<td>10</td>
+									<td>50</td>
+									<td>54</td>
+									<td>-4</td>
+									<td>0</td>
+									<td>0</td>
+									<td>0</td>
+																										</tr>
+															
+																<tr>
+									<td>7</td>
+									<th scope="row">AS VAIETE</th>
+																		<th>49</th>
+									<td>24</td>
+									<td>9</td>
+																			<td>2</td>
+																		<td>13</td>
+									<td>59</td>
+									<td>63</td>
+									<td>-4</td>
+									<td>0</td>
+									<td>0</td>
+									<td>4</td>
+																										</tr>
+															
+																<tr>
+									<td>8</td>
+									<th scope="row">AS PAPENOO</th>
+																		<th>33</th>
+									<td>24</td>
+									<td>4</td>
+																			<td>5</td>
+																		<td>15</td>
+									<td>47</td>
+									<td>82</td>
+									<td>-35</td>
+									<td>0</td>
+									<td>1</td>
+									<td>7</td>
+																										</tr>
+															
+																<tr>
+									<td>9</td>
+									<th scope="row">AS PAPARA FC</th>
+																		<th>25</th>
+									<td>24</td>
+									<td>1</td>
+																			<td>1</td>
+																		<td>22</td>
+									<td>37</td>
+									<td>129</td>
+									<td>-92</td>
+									<td>0</td>
+									<td>2</td>
+									<td>1</td>
+																										</tr>
+															
+																<tr>
+								<td>-</td>
+								<th scope="row">AS TEVA FC</th>
+								<td colspan="11">FORFAIT GENERAL</td>
+								</tr>
+																					</tbody>
+					</table>
+				</div><!-- #tab_standings -->
+
+							<div role="tabpanel" class="tab-pane" id="tab_top_scorers">
+					<!-- Table -->
+			        <table class="table table-striped table-condensed">
+			            <thead>
+			              <tr>
+			                <th class="text-center"><small>#</small></th>
+			                <th><small>Nom</small></th>
+			                <th><small>Prénom</small></th>
+			                <th><small>Club</small></th>
+			                <th class="text-center"><small>Buts</small></th>
+			              </tr>
+			            </thead>
+			            <tbody>
+			              			              			              			              <tr>
+			                <td class="text-center">1.</td>
+			                <td>DOOM</td>
+			                <td>AMAITERAI</td>
+			                <td>
+														  																	  																	  																	  																	  												  AS MATAIEA
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">33</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">2.</td>
+			                <td>TIHONI</td>
+			                <td>YOHANN</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS PUEU
+																							  																	  																		</td>
+			                <td class="text-center">32</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">3.</td>
+			                <td>CHAN</td>
+			                <td>LEON TAHARIA</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS EXCELSIOR
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">21</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">4.</td>
+			                <td>MANARII</td>
+			                <td>BENSON</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  												  AS VAIETE
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">18</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">5.</td>
+			                <td>TEIHOARII</td>
+			                <td>TEUAURA</td>
+			                <td>
+														  																	  																	  												  AS PUEU
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">16</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">6.</td>
+			                <td>AH SAM</td>
+			                <td>TEIKIUKUMOANA ROBERT</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS EXCELSIOR
+																							  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">14</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">6.</td>
+			                <td>TUPAHURURU</td>
+			                <td>TEIHOARII TEFA</td>
+			                <td>
+														  																	  																	  																	  												  AS PAPARA FC
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">14</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">6.</td>
+			                <td>HOROI</td>
+			                <td>STEEVE</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS PUEU
+																								</td>
+			                <td class="text-center">14</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">7.</td>
+			                <td>KAIHA</td>
+			                <td>DENJI, TEHEIPUAIKI, MIGUEL</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS OLYMPIC DE MAHINA
+																							  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">13</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">8.</td>
+			                <td>ARIIOEHAU</td>
+			                <td>ARIINUI</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  												  AS TAMARII PUNARUU
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">12</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">9.</td>
+			                <td>GIOVANNETTI</td>
+			                <td>TEMANA, NOLAN, GERONIMO</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS TEFANA
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">11</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">9.</td>
+			                <td>TETUAROA</td>
+			                <td>ROMANO</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS OLYMPIC DE MAHINA
+																							  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">11</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">10.</td>
+			                <td>PAPAURA</td>
+			                <td>JASON PUNUATUA</td>
+			                <td>
+														  																	  												  AS PUEU
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">10</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">10.</td>
+			                <td>CHANG KOEI CHANG</td>
+			                <td>DAVID</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  												  AS TEFANA
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">10</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">11.</td>
+			                <td>ETAETA</td>
+			                <td>HEIPUARII</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS OLYMPIC DE MAHINA
+																							  																	  																	  																	  																		</td>
+			                <td class="text-center">8</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">12.</td>
+			                <td>TETUAROA</td>
+			                <td>VEHIA, RONALDO</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS OLYMPIC DE MAHINA
+																							  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">7</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">12.</td>
+			                <td>BARSINAS</td>
+			                <td>TEHAUNUI AUGUSTIN</td>
+			                <td>
+														  												  AS VAIETE
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">7</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">12.</td>
+			                <td>ORI</td>
+			                <td>TEHAUNUI, REMUERA</td>
+			                <td>
+														  																	  																	  																	  																	  																	  												  AS MATAIEA
+																							  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																		</td>
+			                <td class="text-center">7</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">13.</td>
+			                <td>PARKER</td>
+			                <td>TINIARII JORDAN</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS PUEU
+																							  																		</td>
+			                <td class="text-center">6</td>
+			              </tr>
+			              			              			              			              <tr>
+			                <td class="text-center">13.</td>
+			                <td>TUHARIUA</td>
+			                <td>LEVY, HITIAVA</td>
+			                <td>
+														  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  																	  												  AS PAPENOO
+																							  																	  																	  																		</td>
+			                <td class="text-center">6</td>
+			              </tr>
+			              			              			            </tbody>
+			        </table>
+			    </div> <!-- end panel -->
+			
+			</div><!-- tab-content -->
+
+		</div><!-- col-md-12 -->
+
+	</div><!-- row -->
+
+	<h4>Calendrier</h4>
+
+	<div class="row">
+		
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J1 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>29/09</td>
+										<td>TARAVAO</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7631/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>29/09</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7632/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>29/09</td>
+										<td>HOTUMARU</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7633/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>29/09</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																					</th>
+										<td>
+																																			<a href='/games/7634/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>29/09</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7635/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J2 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>06/10</td>
+										<td>TAVANA REIA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7641/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>06/10</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																					</th>
+										<td>
+																																			<a href='/games/7643/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												7
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>06/10</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7644/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>07/10</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7642/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>06/11</td>
+										<td>TERRAIN PAUL TEHAAMONA</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7640/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J3 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>12/10</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7680/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>12/10</td>
+										<td>TERRAIN PAUL TEHAAMONA</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7679/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>13/10</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7682/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>13/10</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7681/'>
+																																		
+																							6
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS TEVA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>14/10</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7683/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J4 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>20/10</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7684/'>
+																																		
+																							6
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>20/10</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7685/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>20/10</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7686/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>20/10</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7687/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>21/10</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																					</th>
+										<td>
+																																			<a href='/games/7688/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J5 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>27/10</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7691/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>27/10</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7692/'>
+																																		
+																							6
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>27/10</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7690/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>28/10</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7693/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>10/11</td>
+										<td>TAVANA REIA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7689/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS TEVA FC
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J6 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>02/11</td>
+										<td>TERRAIN PAUL TEHAAMONA</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7694/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>02/11</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7695/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>03/11</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7696/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>03/11</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7698/'>
+																																		
+																							6
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS TEVA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>07/11</td>
+										<td>PAPARA</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7697/'>
+																																		
+																							6
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J7 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>17/11</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7701/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>17/11</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																					</th>
+										<td>
+																																			<a href='/games/7702/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												7
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>17/11</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7703/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>18/11</td>
+										<td>TERRAIN PAUL TEHAAMONA</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7699/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>18/11</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7700/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J8 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>23/11</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7704/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>24/11</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7706/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS TEVA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>24/11</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7708/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>25/11</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7705/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>11/12</td>
+										<td>TERRAIN PAUL TEHAAMONA</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7707/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J9 PHASE 1</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>30/11</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7711/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>30/11</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7709/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>30/11</td>
+										<td>HOTUMARU</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7710/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												9
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>01/12</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																					</th>
+										<td>
+																																			<a href='/games/7712/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												7
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>01/12</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7713/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J1 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>06/12</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7791/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>07/12</td>
+										<td>TERRAIN PAUL TEHAAMONA</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7792/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>07/12</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7793/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>09/12</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7794/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>19/12</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																						<br />(FORF)
+																					</th>
+										<td>
+																																			<a href='/games/7795/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												3
+																							
+																							<br /><span class="label label-danger">Forfait</span>
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J2 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>14/12</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7937/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>15/12</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7939/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												0
+																							
+																							<br /><span class="label label-danger">Forfait</span>
+											
+																					</a>
+										<th>
+											AS TEVA FC
+																						<br />(FORF)
+																					</th>
+									</tr>
+																	<tr>
+										<td>15/12</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7940/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>15/12</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7938/'>
+																																		
+																							7
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>20/12</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7941/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J3 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>12/01</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7942/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>12/01</td>
+										<td>PAPEARI</td>
+										<th>
+											AS TEVA FC
+																						<br />(FORF)
+																					</th>
+										<td>
+																																			<a href='/games/7943/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												3
+																							
+																							<br /><span class="label label-danger">Forfait</span>
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>12/01</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7944/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>12/01</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7946/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>09/02</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7945/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J4 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>19/01</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7949/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												7
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>19/01</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7950/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>19/01</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7951/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>20/01</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7948/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J5 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>25/01</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/7952/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>26/01</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7955/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>26/01</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7956/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>26/01</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7953/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J6 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>02/02</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7958/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>02/02</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7960/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												9
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>02/02</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7959/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>03/02</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7961/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J7 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>16/02</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/7963/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>16/02</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7964/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>15/03</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7962/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>16/03</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7965/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J8 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>22/02</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7968/'>
+																																		
+																							10
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>23/02</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7967/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												4
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>23/02</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/7969/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>23/02</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7970/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J9 PHASE 2</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>28/02</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/7982/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												8
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>02/03</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/7977/'>
+																																		
+																							8
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>02/03</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7980/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>03/03</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7981/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J1 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>08/03</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/7990/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												5
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>09/03</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/7993/'>
+																																		
+																							7
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>09/03</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/7995/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												0
+																							
+																							<br /><span class="label label-danger">Forfait</span>
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																						<br />(FORF)
+																					</th>
+									</tr>
+																	<tr>
+										<td>09/03</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/7991/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J2 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>22/03</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/8005/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>23/03</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/8008/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												7
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>23/03</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/8010/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												7
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>23/03</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/8015/'>
+																																		
+																							12
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J3 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>29/03</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/8016/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>30/03</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/8019/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>30/03</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/8020/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												0
+																							
+																							<br /><span class="label label-danger">Forfait</span>
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																						<br />(FORF)
+																					</th>
+									</tr>
+																	<tr>
+										<td>30/03</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/8017/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J4 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>06/04</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/8023/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>06/04</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/8025/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>01/05</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/8022/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>24/05</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/8021/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J5 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>20/04</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/8027/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>20/04</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/8028/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>08/05</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/8030/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>19/05</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/8029/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J6 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>26/04</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/8031/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>26/04</td>
+										<td>Stade de Mahina</td>
+										<th>
+											AS OL.MAHINA
+																					</th>
+										<td>
+																																			<a href='/games/8032/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS TEFANA
+																					</th>
+									</tr>
+																	<tr>
+										<td>27/04</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/8035/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												0
+																							
+																							<br /><span class="label label-danger">Forfait</span>
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																						<br />(FORF)
+																					</th>
+									</tr>
+																	<tr>
+										<td>28/04</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/8034/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J7 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>03/05</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/8038/'>
+																																		
+																							4
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>03/05</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/8036/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																	<tr>
+										<td>04/05</td>
+										<td>PAPENOO</td>
+										<th>
+											AS PAPENOO
+																					</th>
+										<td>
+																																			<a href='/games/8037/'>
+																																		
+																							7
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PAPARA FC
+																					</th>
+									</tr>
+																	<tr>
+										<td>05/05</td>
+										<td>PUNARUU</td>
+										<th>
+											AS PUNARUU
+																					</th>
+										<td>
+																																			<a href='/games/8040/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												1
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J8 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>10/05</td>
+										<td>VAIETE</td>
+										<th>
+											AS VAIETE
+																					</th>
+										<td>
+																																			<a href='/games/8041/'>
+																																		
+																							0
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS TAC
+																					</th>
+									</tr>
+																	<tr>
+										<td>10/05</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/8042/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																	<tr>
+										<td>11/05</td>
+										<td>MATAIEA</td>
+										<th>
+											AS MATAIEA
+																					</th>
+										<td>
+																																			<a href='/games/8044/'>
+																																		
+																							5
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS EXCELSIOR
+																					</th>
+									</tr>
+																	<tr>
+										<td>11/05</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/8045/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												6
+																							
+											
+																					</a>
+										<th>
+											AS OL.MAHINA
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+				<div class="col-md-6 col-sm-12">
+					<div class="panel panel-default">
+						<!-- Default panel contents -->
+						<div class="panel-heading"><b>J9 PHASE 3</b></div>
+
+						<!-- Table -->
+						<table class="table table-striped">
+							<tbody>
+																									<tr>
+										<td>17/05</td>
+										<td>PUURAI</td>
+										<th>
+											AS TEFANA
+																					</th>
+										<td>
+																																			<a href='/games/8048/'>
+																																		
+																							1
+												&nbsp; - &nbsp;
+												0
+																							
+											
+																					</a>
+										<th>
+											AS VAIETE
+																					</th>
+									</tr>
+																	<tr>
+										<td>18/05</td>
+										<td>PUEU</td>
+										<th>
+											AS TAC
+																					</th>
+										<td>
+																																			<a href='/games/8050/'>
+																																		
+																							6
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS PAPENOO
+																					</th>
+									</tr>
+																	<tr>
+										<td>21/05</td>
+										<td>PAPARA</td>
+										<th>
+											AS PAPARA FC
+																					</th>
+										<td>
+																																			<a href='/games/8047/'>
+																																		
+																							2
+												&nbsp; - &nbsp;
+												3
+																							
+											
+																					</a>
+										<th>
+											AS MATAIEA
+																					</th>
+									</tr>
+																	<tr>
+										<td>24/05</td>
+										<td>MISSION</td>
+										<th>
+											AS EXCELSIOR
+																					</th>
+										<td>
+																																			<a href='/games/8046/'>
+																																		
+																							3
+												&nbsp; - &nbsp;
+												2
+																							
+											
+																					</a>
+										<th>
+											AS PUNARUU
+																					</th>
+									</tr>
+																							</tbody>
+						</table>
+
+					</div> <!-- end panel -->
+				</div><!-- end col-md-6 col-sm-12 -->
+			
+		
+	</div> <!-- end row -->
+</div>
+			</div>
+			<!-- /page content -->
+
+			<!-- footer content -->
+			<footer>
+				<div class="pull-right">
+					TPS Football Management System developed by <a href="https://www.isi.pf">ISI.PF</a>
+				</div>
+				<div class="clearfix"></div>
+			</footer>
+			<!-- /footer content -->
+		</div>
+	</div>
+
+	<script src="/build/js/app-8a06b1d81e.js"></script>
+	<script src="/js/html_encoder.js"></script>
+	<script type="text/javascript" src="/js/jscolor.js"></script>
+	<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
+	
+
+	
+</body>
+</html>

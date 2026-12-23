@@ -1,0 +1,56 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1985,1,Primeira fase,grupos,3,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+1985,2,Fase final,liga,,pontos_corridos,os campeões das zonas em pontos corridos; o 1º é o campeão
+1986,1,Primeira fase,grupos,3,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+1986,2,Fase final,liga,,pontos_corridos,os campeões das zonas em pontos corridos; o 1º é o campeão
+1998,1,Fase única,liga,,pontos_corridos,todos contra todos; o 1º é o campeão
+1999,1,Fase única,liga,,pontos_corridos,todos contra todos; o 1º é o campeão
+2003,1,Primeira fase,grupos,1,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2003,2,Playoff de Viti Levu,liga,,pontos_corridos,os classificados das zonas de Viti Levu em pontos corridos; o 1º joga a final
+2003,3,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2004,1,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2005,1,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2006,1,Final de Viti Levu,mata_mata,,ida_volta,os campeões das zonas de Viti Levu; o vencedor joga a final
+2006,2,Final de Vanua Levu,mata_mata,,ida_volta,o vencedor é o campeão de Vanua Levu e joga a final
+2006,3,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2007,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2007,2,Final de Viti Levu,mata_mata,,ida_volta,os campeões das zonas de Viti Levu; o vencedor joga a final
+2007,3,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2008,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2008,2,Final de Viti Levu,mata_mata,,ida_volta,os campeões das zonas de Viti Levu; o vencedor joga a final
+2008,3,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2009,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2009,2,Final de Viti Levu,mata_mata,,ida_volta,os campeões das zonas de Viti Levu; o vencedor joga a final
+2009,3,Final de Vanua Levu,mata_mata,,ida_volta,o vencedor é o campeão de Vanua Levu e joga a final
+2009,4,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2010,1,Primeira fase,grupos,4,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2010,2,Final de Viti Levu,mata_mata,,ida_volta,os campeões das zonas de Viti Levu; o vencedor joga a final
+2010,3,Semifinal de Vanua Levu,mata_mata,,jogo_unico,os dois primeiros de cada grupo de Vanua Levu
+2010,4,Final de Vanua Levu,mata_mata,,jogo_unico,o vencedor é o campeão de Vanua Levu e joga a final
+2010,5,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2013,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2013,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2014,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2014,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2015,1,Primeira fase,grupos,4,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2015,2,Final de Viti Levu,mata_mata,,ida_volta,os campeões das zonas de Viti Levu; o vencedor joga a final
+2015,3,Final de Vanua Levu,mata_mata,,ida_volta,o vencedor é o campeão de Vanua Levu e joga a final
+2015,4,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2016,1,Primeira fase,grupos,3,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2016,2,Triangular de acesso,liga,,pontos_corridos,os campeões das zonas em turno único; o 1º é o campeão e sobe
+2017,1,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2019,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2019,2,Quadrangular de acesso,liga,,pontos_corridos,os dois primeiros de cada zona em turno e returno; o 1º é o campeão e sobe
+2020,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2020,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2021,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2022,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2022,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2023,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2023,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2024,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2024,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2025,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2025,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão
+2026,1,Primeira fase,grupos,2,pontos_corridos,as zonas em paralelo (pontos corridos); o 1º de cada uma (ou os dois primeiros) segue
+2026,2,Final,mata_mata,,ida_volta,os campeões de Viti Levu e de Vanua Levu; o vencedor é o campeão

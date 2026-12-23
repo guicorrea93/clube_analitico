@@ -1,0 +1,6 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2012,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão; o 1º e o 2º ao playoff de acesso com o 7º e o 8º da Divisão 1 (sem dados)
+2013,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único); o 1º é o campeão e sobe; o 2º joga o playoff de acesso com o 7º da Divisão 1
+2013,2,Desempate da promoção (contra a 1ª divisão),mata_mata,,jogo_unico,o 2º da Divisão 2 contra o 7º da Divisão 1; quem vence fica com a vaga na Divisão 1
+2014,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão e sobe
+2015,1,Fase única,liga,,pontos_corridos,todos contra todos (o formato depois da 4ª rodada não é conhecido); o 1º é o campeão

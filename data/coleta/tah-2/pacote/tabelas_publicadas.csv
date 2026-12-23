@@ -1,0 +1,387 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1969,Fase única,,1,Racing,AS Racing,12,10,1,1,40,20,33,"RSSSF (tahiti69, linha 256)"
+1969,Fase única,,2,Paea,AS Manu-Ura,12,8,1,3,39,25,29,"RSSSF (tahiti69, linha 256)"
+1969,Fase única,,3,A.S.P.T,AS PTT,12,5,4,3,35,23,26,"RSSSF (tahiti69, linha 256)"
+1969,Fase única,,4,Aorai,AS Aorai,12,5,1,6,23,29,23,"RSSSF (tahiti69, linha 256)"
+1969,Fase única,,5,Vaiete,AS Vaiete,12,4,1,7,29,43,21,"RSSSF (tahiti69, linha 256)"
+1969,Fase única,,6,Teahupoo,AS Teahupoo,12,2,3,7,32,38,19,"RSSSF (tahiti69, linha 256)"
+1969,Fase única,,7,Papeari,Papeari,12,2,1,9,16,36,16,"RSSSF (tahiti69, linha 256)"
+1970,Fase única,,1,Paea,AS Manu-Ura,14,9,1,4,45,19,33,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,2,Vaiete,AS Vaiete,14,9,1,4,40,20,33,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,3,Entente Tefana/C.S.A. (Faaa),Entente Tefana/CSA,14,9,0,5,36,20,32,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,4,Aorai,AS Aorai,14,7,3,4,28,22,31,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,5,Pirae,AS Pirae,14,7,1,6,30,25,29,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,6,A.S.P.T,AS PTT,14,6,2,6,24,25,28,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,7,Tautira,AS Tautira,14,4,2,8,22,30,24,"RSSSF (tahiti70, linha 273)"
+1970,Fase única,,8,Teahupoo,AS Teahupoo,14,0,0,14,18,76,14,"RSSSF (tahiti70, linha 273)"
+1971,Fase única,,1,Excelsior,AS Excelsior,14,9,4,1,26,13,36,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,2,A.S.P.T,AS PTT,14,8,3,3,33,22,33,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,3,Entente Tefana/C.S.A. (Faaa),Entente Tefana/CSA,14,6,4,4,26,12,30,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,4,Pirae,AS Pirae,14,5,4,5,33,24,28,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,5,Aorai,AS Aorai,14,5,4,5,28,25,28,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,6,Tautira,AS Tautira,14,5,4,5,25,25,28,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,7,Papeari,Papeari,14,2,3,9,18,41,21,"RSSSF (tahiti71, linha 207)"
+1971,Fase única,,8,Racing,AS Racing,14,3,0,11,16,43,20,"RSSSF (tahiti71, linha 207)"
+2005/06,Fase única,,1,AS Venus,AS Vénus,22,15,5,2,70,12,72,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,2,AS Vairao,AS Vairao,22,14,4,4,52,23,68,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,3,AS Jeunes Tahitiens,AS Jeunes Tahitiens,22,11,3,8,48,28,58,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,4,AS Roniu,AS Roniu,22,10,6,6,52,33,58,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,5,AS Mataiea,AS Mataiea,22,9,7,6,44,45,56,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,6,AS Excelsior,AS Excelsior,22,9,6,7,37,31,55,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,7,AS Punaruu,AS Tamarii Punaruu,22,7,10,5,33,19,53,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,8,AS Olympic Mahina,AS Olympic Mahina,22,7,8,7,38,43,51,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,9,AS Papenoo,AS Papenoo,22,5,8,9,29,41,45,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,10,AS Papara,AS Papara,22,5,8,9,43,67,45,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,11,AS Fei Pi,AS Fei Pi,22,2,7,13,36,70,35,"RSSSF (tahiti06, linha 523)"
+2005/06,Fase única,,12,AS Arue,AS Arue,22,1,2,19,15,85,27,"RSSSF (tahiti06, linha 523)"
+2006/07,Fase única,,1,AS Aorai,AS Aorai,22,16,5,1,69,23,75,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,2,AS Jeunes Tahitiens,AS Jeunes Tahitiens,22,16,3,3,60,21,73,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,3,AS Central Sport,Central Sport,22,14,6,2,56,26,70,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,4,AS Excelsior,AS Excelsior,21,13,5,3,50,19,65,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,5,AS Papenoo,AS Papenoo,22,11,4,7,44,29,59,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,6,AS Roniu,AS Roniu,22,9,4,9,39,30,53,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,7,AS Punaruu,AS Tamarii Punaruu,22,8,3,11,41,44,49,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,8,AS Mataiea,AS Mataiea,21,6,2,13,32,64,41,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,9,AS Olympic Mahina,AS Olympic Mahina,22,4,5,13,29,48,39,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,10,AS Vaiete,AS Vaiete,22,4,4,14,34,57,38,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,11,AS Vaihi,AS Vaihi,22,2,6,14,31,67,34,"RSSSF (tahiti07, linha 550)"
+2006/07,Fase única,,12,AS Vaiotaha,AS Vaiotaha,22,2,5,15,22,79,33,"RSSSF (tahiti07, linha 550)"
+2007/08,Fase única,,1,AS Vaiete,AS Vaiete,22,17,3,2,72,21,59,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,2,AS Excelsior,AS Excelsior,22,15,4,3,76,23,56,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,3,AS Punaruu,AS Tamarii Punaruu,22,12,6,4,58,21,52,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,4,AS Vénus,AS Vénus,22,11,7,4,61,24,51,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,5,AS Papenoo,AS Papenoo,22,12,4,6,49,35,50,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,6,AS Vairao,AS Vairao,22,10,5,7,42,21,47,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,7,AS Roniu,AS Roniu,22,9,4,9,44,31,44,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,8,AS Olympic Mahina,AS Olympic Mahina,22,8,4,10,52,40,42,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,9,AS Papara,AS Papara,21,6,4,11,45,52,35,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,10,AS Vaiarii Nui,AS Vaiari Nui,22,3,4,15,27,65,31,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,11,AS Vaiotaha,AS Vaiotaha,22,2,3,17,26,96,29,"RSSSF (tahiti08, linha 590)"
+2007/08,Fase única,,12,AS Hitiaa,AS Hitiaa,21,2,0,19,26,149,25,"RSSSF (tahiti08, linha 590)"
+2008/09,Fase regular,,1,AS Tamarii Punaruu,AS Tamarii Punaruu,18,10,4,4,28,15,52,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,2,AS Aorai,AS Aorai,18,9,5,4,44,22,50,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,3,AS Vénus,AS Vénus,18,9,5,4,35,19,49,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,4,AS Central Sport,Central Sport,18,9,2,7,38,28,47,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,5,AS Olympic Mahina,AS Olympic Mahina,18,7,8,3,31,18,47,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,6,AS Vairao,AS Vairao,18,7,6,5,27,19,45,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,7,AS Arue,AS Arue,18,6,3,9,15,27,38,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,8,AS Vaiarii Nui,AS Vaiari Nui,18,4,4,10,14,43,34,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,9,AS Papenoo,AS Papenoo,18,3,5,10,23,46,32,"RSSSF (tahiti09, linha 767)"
+2008/09,Fase regular,,10,AS Roniu,AS Roniu,18,3,2,13,20,38,29,"RSSSF (tahiti09, linha 767)"
+2008/09,Playoff de acesso,,1,AS Vaiete,AS Vaiete,14,10,3,1,40,18,49,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,2,AS Tamarii Faaa,AS Tamarii Faa'a,14,8,2,4,28,16,44,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,3,AS Vénus,AS Vénus,14,6,5,3,25,17,38,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,4,AS Jeunes Tahitiens,AS Jeunes Tahitiens,14,5,8,1,13,6,37,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,5,AS Aorai,AS Aorai,14,5,4,5,18,20,35,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,6,AS Central Sport,Central Sport,14,3,4,7,20,32,27,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,7,AS Tamarii Punaruu,AS Tamarii Punaruu,14,2,2,10,14,31,26,"RSSSF (tahiti09, linha 985)"
+2008/09,Playoff de acesso,,8,AS Excelsior,AS Excelsior,14,1,4,9,17,35,22,"RSSSF (tahiti09, linha 985)"
+2008/09,Grupo do rebaixamento,,5,AS Vairao,AS Vairao,28,13,10,5,50,31,77,"RSSSF (tahiti09, linha 1266)"
+2008/09,Grupo do rebaixamento,,6,AS Olympic Mahina,AS Olympic Mahina,28,13,10,5,59,31,77,"RSSSF (tahiti09, linha 1266)"
+2008/09,Grupo do rebaixamento,,7,AS Arue,AS Arue,28,9,6,13,27,44,60,"RSSSF (tahiti09, linha 1266)"
+2008/09,Grupo do rebaixamento,,8,AS Roniu,AS Roniu,28,8,6,14,50,53,58,"RSSSF (tahiti09, linha 1266)"
+2008/09,Grupo do rebaixamento,,9,AS Vaiarii Nui,AS Vaiari Nui,28,4,7,17,26,74,47,"RSSSF (tahiti09, linha 1266)"
+2008/09,Grupo do rebaixamento,,10,AS Papenoo,AS Papenoo,28,4,7,17,37,77,40,"RSSSF (tahiti09, linha 1266)"
+2009/10,Fase regular,,1,AS Vairao,AS Vairao,18,12,2,4,41,21,58,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,2,AS Central Sport,Central Sport,18,11,3,4,41,14,58,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,3,AS Excelsior,AS Excelsior,18,9,6,3,38,21,55,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,4,AS Aorai,AS Aorai,18,10,4,4,41,21,54,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,5,AS Roniu,AS Roniu,18,10,3,5,35,19,53,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,6,AS Olympic Mahina,AS Olympic Mahina,18,8,5,5,22,17,51,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,7,AS Tamarii Punaruu,AS Tamarii Punaruu,18,6,2,10,26,30,38,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,8,AS Vaiarii Nui,AS Vaiari Nui,18,4,1,13,18,48,32,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,9,AS Arue,AS Arue,18,4,0,14,16,42,30,"RSSSF (tahiti2010, linha 271)"
+2009/10,Fase regular,,10,AS Papenoo,AS Papenoo,18,3,0,15,10,55,25,"RSSSF (tahiti2010, linha 271)"
+2009/10,Playoff de acesso,,1,AS Vénus,AS Vénus,14,12,0,2,25,11,56,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,2,AS Excelsior,AS Excelsior,14,7,4,3,27,18,42,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,3,AS Vairao,AS Vairao,14,6,3,5,32,19,41,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,4,AS Central Sport,Central Sport,14,5,4,5,24,18,37,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,5,AS Taravao AC,AS Taravao AC,14,6,2,6,27,25,37,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,6,AS Roniu,AS Roniu,14,4,5,5,20,20,33,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,7,AS Aorai,AS Aorai,14,3,4,7,21,34,29,"RSSSF (tahiti2010, linha 784)"
+2009/10,Playoff de acesso,,8,AS Jeunes Tahitiens,AS Jeunes Tahitiens,14,1,2,11,10,41,23,"RSSSF (tahiti2010, linha 784)"
+2009/10,Play-down,,1,AS Olympic Mahina,AS Olympic Mahina,8,6,2,0,27,10,36,"RSSSF (tahiti2010, linha 937)"
+2009/10,Play-down,,2,AS Arue,AS Arue,8,4,2,2,22,11,22,"RSSSF (tahiti2010, linha 937)"
+2009/10,Play-down,,3,AS Papenoo,AS Papenoo,8,3,2,3,13,18,21,"RSSSF (tahiti2010, linha 937)"
+2009/10,Play-down,,4,AS Tamarii Punaruu,AS Tamarii Punaruu,8,2,3,3,20,21,19,"RSSSF (tahiti2010, linha 937)"
+2009/10,Play-down,,5,AS Vaiarii Nui,AS Vaiari Nui,8,0,1,7,9,31,11,"RSSSF (tahiti2010, linha 937)"
+2011/12,Playoff de acesso,,1,AS Vénus,AS Vénus,12,7,4,1,26,16,37,"RSSSF (tahiti2012, linha 66)"
+2011/12,Playoff de acesso,,2,AS Vaiete,AS Vaiete,12,4,6,2,27,22,30,"RSSSF (tahiti2012, linha 66)"
+2011/12,Playoff de acesso,,3,AS Olympic Mahina,AS Olympic Mahina,12,5,2,5,20,17,29,"RSSSF (tahiti2012, linha 66)"
+2011/12,Playoff de acesso,,4,AS Punaruu,AS Tamarii Punaruu,12,4,4,4,18,20,28,"RSSSF (tahiti2012, linha 66)"
+2011/12,Playoff de acesso,,5,AS Excelsior,AS Excelsior,12,4,2,6,23,26,26,"RSSSF (tahiti2012, linha 66)"
+2011/12,Playoff de acesso,,6,AS Aorai,AS Aorai,12,4,2,6,20,23,26,"RSSSF (tahiti2012, linha 66)"
+2011/12,Playoff de acesso,,7,AS Vairao,AS Vairao,12,3,2,7,14,24,23,"RSSSF (tahiti2012, linha 66)"
+2012/13,Fase regular,,1,AS Taravao AC,AS Taravao AC,7,5,1,1,27,8,23,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,2,AS Excelsior,AS Excelsior,7,5,0,2,19,8,22,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,3,AS Vairao,AS Vairao,7,4,1,2,23,11,20,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,4,AS Aorai,AS Aorai,7,4,1,2,17,13,20,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,5,AS Arue,AS Arue,7,3,1,3,23,14,17,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,6,AS Jeunes Tahitiens,AS Jeunes Tahitiens,7,3,1,3,16,17,17,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,7,AS Papenoo,AS Papenoo,7,1,1,5,8,16,11,"RSSSF (tahiti2013, linha 461)"
+2012/13,Fase regular,,8,AS Toanui,AS Toanui,7,0,0,7,6,52,6,"RSSSF (tahiti2013, linha 461)"
+2012/13,Playoff de acesso,,1,AS Pirae,AS Pirae,9,8,1,0,47,11,34,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,2,AS Vairao,AS Vairao,9,5,3,1,25,9,27,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,3,AS Excelsior,AS Excelsior,9,5,2,2,23,11,26,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,4,AS Tamarii Punaruu,AS Tamarii Punaruu,8,5,1,2,37,13,24,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,5,AS Vénus,AS Vénus,8,5,1,2,21,9,24,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,6,AS Central Sport,Central Sport,9,4,2,3,33,10,23,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,7,AS Vaiete,AS Vaiete,9,4,1,4,38,25,22,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,8,AS Olympic Mahina,AS Olympic Mahina,7,4,2,1,14,8,21,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,9,AS Aorai,AS Aorai,8,3,1,4,28,13,18,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,10,AS Taravao AC,AS Taravao AC,9,2,3,4,23,22,18,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,11,AS Arue,AS Arue,9,2,3,4,12,18,18,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,12,AS Jeunes Tahitiens,AS Jeunes Tahitiens,9,1,4,4,11,18,16,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,13,AS Papenoo,AS Papenoo,9,0,0,9,6,73,9,"RSSSF (tahiti2013, linha 288)"
+2012/13,Playoff de acesso,,14,AS Toanui,AS Toanui,8,0,0,8,5,83,7,"RSSSF (tahiti2013, linha 288)"
+2013/14,Fase regular,,1,AS Aorai,AS Aorai,8,6,2,0,20,7,28,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,2,AS Arue,AS Arue,8,4,4,0,8,2,24,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,3,AS Tefana B,AS Tefana B,8,4,3,1,25,5,23,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,4,AS Central Sport,Central Sport,8,4,2,2,13,9,22,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,5,AS Taravao AC,AS Taravao AC,8,2,4,2,15,11,18,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,6,AS Vaiete,AS Vaiete,8,2,3,3,10,20,17,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,7,AS Tamarii Punaruu,AS Tamarii Punaruu,8,2,2,4,16,22,16,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,8,AS Jeunes Tahitiens,AS Jeunes Tahitiens,8,1,1,6,9,23,12,"RSSSF (tahiti2014, linha 266)"
+2013/14,Fase regular,,9,AS Papenoo,AS Papenoo,8,0,1,7,7,24,9,"RSSSF (tahiti2014, linha 266)"
+2013/14,Playoff de acesso,,1,AS Tamarii Faaa,AS Tamarii Faa'a,11,8,1,2,34,13,36,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,2,AS Tefana B,AS Tefana B,11,7,2,2,40,19,34,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,3,AS Central Sport,Central Sport,11,7,2,2,28,12,34,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,4,AS Tamarii Punaruu,AS Tamarii Punaruu,11,7,1,3,23,12,33,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,5,AS Excelsior,AS Excelsior,11,6,2,3,23,16,31,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,6,AS Aorai,AS Aorai,12,4,4,4,16,21,28,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,7,AS Taravao AC,AS Taravao AC,11,4,4,3,21,19,27,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,8,AS Arue,AS Arue,11,4,3,4,16,14,26,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,9,AS Olympic Mahina,AS Olympic Mahina,11,2,6,3,21,21,23,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,10,AS Jeunes Tahitiens,AS Jeunes Tahitiens,11,2,3,6,14,19,20,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,11,AS Vairao,AS Vairao,11,2,3,6,15,27,20,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,12,AS Papenoo,AS Papenoo,11,2,2,7,11,29,19,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2013/14,Playoff de acesso,,13,AS Vaiete,AS Vaiete,11,0,1,10,12,52,12,"RSSSF (tahiti2014, linha 378) (tabela de 1º de maio, antes do fim)"
+2014/15,Fase regular,,1,AS Tefana B,AS Tefana B,8,7,0,1,30,13,29,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,2,AS Aorai,AS Aorai,8,6,0,2,21,11,26,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,3,AS Vairao,AS Vairao,8,4,2,2,19,12,22,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,4,AS Arue,AS Arue,8,4,1,3,11,11,21,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,5,AS Olympic Mahina,AS Olympic Mahina,8,4,0,4,13,13,20,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,6,AS Jeunes Tahitiens,AS Jeunes Tahitiens,8,2,2,4,12,13,16,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,7,AS Papenoo,AS Papenoo,8,2,2,4,12,15,16,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,8,AS Taravao AC,AS Taravao AC,8,1,2,5,10,28,13,"RSSSF (tahiti2015, linha 412)"
+2014/15,Fase regular,,9,AS Tamarii Punaruu,AS Tamarii Punaruu,8,0,3,5,11,23,3,"RSSSF (tahiti2015, linha 412)"
+2014/15,Playoff de acesso,,1,AS Vénus,AS Vénus,10,7,2,1,39,11,37,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,2,AS Aorai,AS Aorai,10,6,3,1,21,12,35,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,3,AS Olympic Mahina,AS Olympic Mahina,10,6,2,2,29,15,34,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,4,AS Tefana B,AS Tefana B,10,7,3,0,32,15,33,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,5,AS Arue,AS Arue,10,3,4,3,18,17,29,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,6,AS Excelsior,AS Excelsior,10,4,1,5,19,33,27,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,7,AS Jeunes Tahitiens,AS Jeunes Tahitiens,10,2,3,5,13,18,25,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,8,AS Tamarii Punaruu,AS Tamarii Punaruu,10,2,3,5,17,22,25,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,9,AS Vairao,AS Vairao,10,3,1,6,19,23,24,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,10,AS Taravao AC,AS Taravao AC,10,0,5,5,23,34,17,"RSSSF (tahiti2015, linha 247)"
+2014/15,Playoff de acesso,,11,AS Papenoo,AS Papenoo,10,0,3,7,12,42,17,"RSSSF (tahiti2015, linha 247)"
+2015/16,Fase única,,1,AS Tefana B,AS Tefana B,24,16,6,2,85,27,78,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,2,AS Arue,AS Arue,24,14,4,6,57,25,76,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,3,AS Olympic Mahina,AS Olympic Mahina,24,14,5,5,62,34,75,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,4,AS Jeunes Tahitiens,AS Jeunes Tahitiens,24,12,9,3,66,24,71,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,5,AS Taravao AC,AS Taravao AC,24,12,7,5,83,35,69,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,6,AS Papenoo,AS Papenoo,24,7,3,14,40,63,50,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,7,AS Tamarii Punaruu,AS Tamarii Punaruu,24,5,0,19,31,119,49,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,8,AS Taiarapu FC B,AS Taiarapu B,24,6,1,17,30,92,43,"RSSSF (tahiti2016, linha 270)"
+2015/16,Fase única,,9,AS Excelsior,AS Excelsior,24,2,5,17,28,63,37,"RSSSF (tahiti2016, linha 270)"
+2016/17,Fase única,,1,AS Tamarii Punaruu,AS Tamarii Punaruu,21,12,6,3,57,22,69,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,2,AS Tefana B,AS Tefana B,21,14,4,3,70,28,67,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,3,AS Aorai,AS Aorai,21,11,6,4,64,25,62,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,4,AS Jeunes Tahitiens,AS Jeunes Tahitiens,21,11,3,7,51,39,55,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,5,AS Excelsior,AS Excelsior,21,6,7,8,34,37,48,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,6,AS Taiarapu FC B,AS Taiarapu B,21,7,1,13,40,59,42,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,7,AS Vaiete,AS Vaiete,21,5,5,11,39,72,38,"RSSSF (tahiti2017, linha 325)"
+2016/17,Fase única,,8,AS Papenoo,AS Papenoo,21,1,2,18,18,91,20,"RSSSF (tahiti2017, linha 325)"
+2017/18,Fase única,,1,AS JT,AS Jeunes Tahitiens,21,14,4,3,86,19,71,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,2,AS ARUE,AS Arue,21,13,3,5,55,27,65,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,3,AS OL.MAHINA,AS Olympic Mahina,21,10,4,7,42,39,57,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,4,AS PAPENOO,AS Papenoo,21,8,6,7,46,39,53,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,5,AS TEFANA B,AS Tefana B,21,10,2,9,48,45,53,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,6,AS EXCELSIOR,AS Excelsior,21,8,3,10,52,53,50,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,7,AS TAIARAPU FC B,AS Taiarapu B,21,4,1,16,37,90,34,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,8,AS VAIETE,AS Vaiete,21,5,1,15,34,88,31,FTF (2017-2018_ligue_2)
+2017/18,Fase única,,1,AS Jeunes Tahitiens,AS Jeunes Tahitiens,21,14,4,3,86,19,71,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,2,AS Arue,AS Arue,21,13,3,5,55,27,65,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,3,AS Olympic Mahina,AS Olympic Mahina,21,10,4,7,42,39,57,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,4,AS Papenoo,AS Papenoo,21,8,6,7,46,39,53,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,5,AS Tefana B,AS Tefana B,21,10,2,9,48,45,53,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,6,AS Excelsior,AS Excelsior,21,8,3,10,52,53,50,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,7,AS Taiarapu FC B,AS Taiarapu B,21,4,1,16,37,90,34,"RSSSF (tahiti2018, linha 331)"
+2017/18,Fase única,,8,AS Vaiete,AS Vaiete,21,5,1,15,34,88,31,"RSSSF (tahiti2018, linha 331)"
+2018/19,Fase única,,1,AS TAC,AS Taravao AC,24,20,3,1,108,37,85,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,2,AS OL.MAHINA,AS Olympic Mahina,24,13,9,2,69,32,72,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,3,AS TEFANA,AS Tefana B,24,12,4,8,62,50,63,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,4,AS EXCELSIOR,AS Excelsior,24,11,6,7,60,43,61,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,5,AS MATAIEA,AS Mataiea,24,10,4,10,73,75,58,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,6,AS PUNARUU,AS Tamarii Punaruu,24,8,6,10,50,54,54,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,7,AS VAIETE,AS Vaiete,24,9,2,13,59,63,49,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,8,AS PAPENOO,AS Papenoo,24,4,5,15,47,82,33,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,9,AS PAPARA FC,AS Papara,24,1,1,22,37,129,25,FTF (2018-2019_ligue_2)
+2018/19,Fase única,,1,AS Taravao AC,AS Taravao AC,24,20,3,1,108,37,85,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,2,AS Olympic Mahina,AS Olympic Mahina,24,13,9,2,69,32,72,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,3,AS Tefana B,AS Tefana B,24,12,4,8,62,50,63,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,4,AS Excelsior,AS Excelsior,24,11,6,7,60,43,61,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,5,AS Mataiea,AS Mataiea,24,10,4,10,73,75,58,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,6,AS Tamarii Punaruu,AS Tamarii Punaruu,24,8,6,10,50,54,54,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,7,AS Vaiete,AS Vaiete,24,9,2,13,59,63,49,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,8,AS Papenoo,AS Papenoo,24,4,5,15,47,82,33,"RSSSF (tahiti2019, linha 340)"
+2018/19,Fase única,,9,AS Papara FC,AS Papara,24,1,1,22,37,129,25,"RSSSF (tahiti2019, linha 340)"
+2019/20,Fase única,,1,AS EXCELSIOR,AS Excelsior,12,9,3,0,41,14,42,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,2,ARUE,AS Arue,14,7,4,3,28,16,39,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,3,AS TEFANA,AS Tefana B,14,8,1,5,32,31,39,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,4,AS MATAIEA,AS Mataiea,14,7,3,4,53,28,38,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,5,AS PUNARUU,AS Tamarii Punaruu,14,6,3,5,27,25,35,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,6,AS TFC,AS Taiarapu,13,6,1,6,48,30,32,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,7,AS PAPENOO,AS Papenoo,14,3,1,10,26,54,20,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,8,AS PAPARA FC,AS Papara,13,0,0,13,11,68,13,FTF (2019-2020_ligue_2)
+2019/20,Fase única,,1,AS Excelsior,AS Excelsior,12,9,3,0,41,14,42,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,2,AS Arue,AS Arue,14,7,4,3,28,16,39,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,3,AS Tefana B,AS Tefana B,14,8,1,5,32,31,39,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,4,AS Mataiea,AS Mataiea,14,7,3,4,53,28,38,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,5,AS Tamarii Punaruu,AS Tamarii Punaruu,14,6,3,5,27,25,35,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,6,AS Taiarapu FC,AS Taiarapu,13,6,1,6,48,30,32,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,7,AS Papenoo,AS Papenoo,14,3,1,10,26,54,20,"RSSSF (tahiti2020, linha 255)"
+2019/20,Fase única,,8,AS Papara FC,AS Papara,13,0,0,13,11,68,13,"RSSSF (tahiti2020, linha 255)"
+2020/21,Fase regular,,1,AS PUNARUU,AS Tamarii Punaruu,12,11,1,0,58,7,46,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,2,AS TEMANAVA,AS Tamarii Temanava,12,9,2,1,97,20,41,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,3,AS TEFANA 2,AS Tefana B,12,9,1,2,49,20,40,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,4,AS TFC,AS Taiarapu,12,9,0,3,45,19,39,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,5,AS VENUS 2,AS Vénus B,12,8,0,4,54,22,36,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,6,AS PIRAE 2,AS Pirae B,12,7,1,4,72,37,34,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,7,AS PAPARA,AS Papara,12,5,0,7,30,36,27,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,8,AS CENTRAL SPORT 2,Central Sport B,12,4,1,7,25,54,25,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,9,AS PAPENOO,AS Papenoo,12,3,3,6,43,42,24,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,10,AS MATAIEA 2,AS Mataiea B,12,3,1,8,24,56,21,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,11,AS OM 2,AS Olympic Mahina B,12,2,1,9,22,63,19,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,12,AS MANU URA 2,AS Manu-Ura B,12,2,1,9,21,54,18,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,13,AS EXCELSIOR 2,AS Excelsior B,12,0,0,12,8,118,11,FTF (2020-2021_ligue_2)
+2020/21,Fase regular,,1,AS Tamarii Punaruu,AS Tamarii Punaruu,12,11,1,0,58,7,46,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,2,AS Tamarii Temanava,AS Tamarii Temanava,12,9,2,1,97,20,41,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,3,AS Tefana 2,AS Tefana B,12,9,1,2,49,20,40,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,4,AS Taiarapu FC,AS Taiarapu,12,9,0,3,45,19,39,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,5,AS Vénus 2,AS Vénus B,12,8,0,4,54,22,36,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,6,AS Pirae 2,AS Pirae B,12,7,1,4,72,37,34,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,7,AS Papara FC,AS Papara,12,5,0,7,30,36,27,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,8,AS Central Sport 2,Central Sport B,12,4,1,7,25,54,25,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,9,AS Papenoo,AS Papenoo,12,3,3,6,43,42,24,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,10,AS Mataiea 2,AS Mataiea B,12,3,1,8,24,56,21,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,11,AS Olympic Mahina 2,AS Olympic Mahina B,12,2,1,9,22,63,19,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,12,AS Manu Ura 2,AS Manu-Ura B,12,2,1,9,21,54,18,"RSSSF (tahiti2021, linha 430)"
+2020/21,Fase regular,,13,AS Excelsior 2,AS Excelsior B,12,0,0,12,8,118,11,"RSSSF (tahiti2021, linha 430)"
+2020/21,Play-in,,1,AS PUNARUU,AS Tamarii Punaruu,6,6,0,0,24,8,26,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,2,AS TEMANAVA,AS Tamarii Temanava,6,5,0,1,35,15,21,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,3,AS PIRAE 2,AS Pirae B,6,2,1,3,16,22,13,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,4,AS TEFANA 2,AS Tefana B,6,2,1,3,13,17,13,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,5,AS VENUS 2,AS Vénus B,6,2,1,3,13,20,13,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,6,AS PAPARA,AS Papara,6,1,3,2,11,17,12,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,7,AS TFC,AS Taiarapu,6,0,0,6,8,21,5,FTF (2020-2021_ligue_2_play_in)
+2020/21,Play-in,,1,AS Tamarii Punaruu,AS Tamarii Punaruu,6,6,0,0,24,8,26,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-in,,2,AS Tamarii Temanava,AS Tamarii Temanava,6,5,0,1,35,15,21,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-in,,3,AS Pirae 2,AS Pirae B,6,2,1,3,16,22,13,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-in,,4,AS Tefana 2,AS Tefana B,6,2,1,3,13,17,13,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-in,,5,AS Vénus 2,AS Vénus B,6,2,1,3,13,20,13,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-in,,6,AS Papara FC,AS Papara,6,1,3,2,11,17,12,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-in,,7,AS Taiarapu FC,AS Taiarapu,6,0,0,6,8,21,5,"RSSSF (tahiti2021, linha 453)"
+2020/21,Play-down,,1,AS PAPENOO,AS Papenoo,4,4,0,0,17,3,16,FTF (2020-2021_ligue_2_play_down)
+2020/21,Play-down,,2,AS EXCELSIOR 2,AS Excelsior B,4,2,1,1,13,11,11,FTF (2020-2021_ligue_2_play_down)
+2020/21,Play-down,,3,AS MANU URA 2,AS Manu-Ura B,4,1,2,1,9,9,9,FTF (2020-2021_ligue_2_play_down)
+2020/21,Play-down,,4,AS MATAIEA 2,AS Mataiea B,4,1,1,2,9,12,8,FTF (2020-2021_ligue_2_play_down)
+2020/21,Play-down,,5,AS OM 2,AS Olympic Mahina B,4,1,0,3,8,16,7,FTF (2020-2021_ligue_2_play_down)
+2020/21,Play-down,,6,AS CENTRAL 2,Central Sport B,4,1,0,3,6,11,7,FTF (2020-2021_ligue_2_play_down)
+2020/21,Play-down,,8,AS Papenoo,AS Papenoo,5,5,0,0,20,3,20,"RSSSF (tahiti2021, linha 469)"
+2020/21,Play-down,,9,AS Excelsior 2,AS Excelsior B,5,2,1,2,14,16,12,"RSSSF (tahiti2021, linha 469)"
+2020/21,Play-down,,10,AS Mataiea 2,AS Mataiea B,5,2,1,2,12,12,12,"RSSSF (tahiti2021, linha 469)"
+2020/21,Play-down,,11,AS Central Sport 2,Central Sport B,5,2,0,3,11,12,11,"RSSSF (tahiti2021, linha 469)"
+2020/21,Play-down,,12,AS Manu Ura 2,AS Manu-Ura B,5,1,2,2,9,12,10,"RSSSF (tahiti2021, linha 469)"
+2020/21,Play-down,,13,AS Olympic Mahina 2,AS Olympic Mahina B,5,1,0,4,8,19,7,"RSSSF (tahiti2021, linha 469)"
+2021/22,Fase única,,1,AS TAIARAPU FC,AS Taiarapu,22,17,3,2,82,16,76,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,2,AS TEFANA 2,AS Tefana B,22,15,2,5,75,32,69,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,3,AS PAPENOO FC,AS Papenoo,22,14,5,3,62,27,69,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,4,AS JEUNES TAHITIENS,AS Jeunes Tahitiens,22,14,5,3,67,31,69,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,5,AS ARUE,AS Arue,22,12,5,5,47,28,62,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,6,AS TAMARII PUNARUU 2,AS Tamarii Punaruu B,22,11,3,8,46,34,57,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,7,AS VENUS 2,AS Vénus B,22,8,2,12,52,54,47,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,8,AS DRAGON 2,AS Dragon B,22,8,2,12,73,66,47,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,9,AS VAIETE,AS Vaiete,22,8,2,12,40,64,47,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,10,AS CENTRAL SPORT 2,Central Sport B,22,6,1,15,40,89,41,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,11,AS MANU URA,AS Manu-Ura,22,2,3,17,25,84,31,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,12,AS OLYMPIC DE MAHINA 2,AS Olympic Mahina B,22,0,1,21,26,110,23,FTF (2021-2022_ligue_2)
+2021/22,Fase única,,1,AS Taiarapu FC,AS Taiarapu,22,17,3,2,85,16,76,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,2,AS Tefana 2,AS Tefana B,22,15,2,5,75,32,69,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,3,AS Papenoo,AS Papenoo,22,14,5,3,62,27,69,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,4,AS Jeunes Tahitiens,AS Jeunes Tahitiens,22,14,5,3,67,31,69,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,5,AS Arue,AS Arue,21,12,4,5,45,29,60,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,6,AS Tam. Punaruu 2,AS Tamarii Punaruu B,22,11,3,8,46,37,57,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,7,AS Dragon 2,AS Dragon B,22,8,2,12,73,66,47,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,8,AS Vénus 2,AS Vénus B,22,8,2,12,55,57,47,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,9,AS Vaiete,AS Vaiete,21,8,1,12,38,65,45,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,10,AS Central Sport 2,Central Sport B,22,6,1,15,43,89,41,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,11,AS Manu Ura,AS Manu-Ura,22,2,3,17,28,84,31,"RSSSF (tahiti2022, linha 334)"
+2021/22,Fase única,,12,AS Olympic Mahina 2,AS Olympic Mahina B,22,0,1,21,26,110,23,"RSSSF (tahiti2022, linha 334)"
+2022/23,Fase única,,1,AS TEFANA 2,AS Tefana B,20,16,2,2,85,17,70,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,2,AS PAPENOO FC,AS Papenoo,20,15,2,3,70,32,67,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,3,AS MANU URA,AS Manu-Ura,20,12,5,3,60,21,60,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,4,AS ARUE,AS Arue,20,12,6,2,53,17,59,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,5,AS TAMARII PUNARUU 2,AS Tamarii Punaruu B,20,10,5,5,46,28,55,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,6,AS MATAIEA,AS Mataiea,20,9,4,7,58,34,50,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,7,AS CENTRAL SPORT 2,Central Sport B,20,7,0,13,36,62,39,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,8,AS DRAGON 2,AS Dragon B,20,4,2,14,41,70,33,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,9,AS TAIARAPU FC 2,AS Taiarapu B,20,4,1,15,32,100,33,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,10,AS VENUS 2,AS Vénus B,20,4,0,16,39,78,30,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,11,AS HITIA'A FC,AS Hitiaa,20,3,1,16,23,84,29,FTF (2022-2023_ligue_2)
+2022/23,Fase única,,1,AS Tefana 2,AS Tefana B,20,16,2,2,85,17,70,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,2,AS Papenoo,AS Papenoo,20,15,2,3,70,32,67,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,3,AS Manu Ura,AS Manu-Ura,19,12,4,3,60,21,59,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,4,AS Arue,AS Arue,19,12,5,2,53,17,58,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,5,AS Tam. Punaruu 2,AS Tamarii Punaruu B,20,10,5,5,46,28,55,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,6,AS Mataiea,AS Mataiea,20,9,4,7,58,34,50,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,7,AS Central Sport 2,Central Sport B,20,7,0,13,36,62,39,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,8,AS Dragon 2,AS Dragon B,20,4,2,14,41,70,33,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,9,AS Taiarapu FC 2,AS Taiarapu B,20,4,1,15,32,100,33,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,10,AS Vénus 2,AS Vénus B,20,4,0,16,39,78,30,"RSSSF (tahiti2023, linha 389)"
+2022/23,Fase única,,11,AS Hitiaa FC,AS Hitiaa,20,3,1,16,23,84,29,"RSSSF (tahiti2023, linha 389)"
+2023/24,Fase única,,1,AS MIRA,AS Mira,16,14,1,1,84,17,59,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,2,AS TEFANA 2,AS Tefana B,16,13,0,3,77,17,55,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,3,AS MANU URA,AS Manu-Ura,16,11,1,4,59,28,50,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,4,AS EXCLESIOR,AS Excelsior,16,9,3,4,51,21,46,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,5,AS TAIARAPU FC 2,AS Taiarapu B,16,6,2,8,32,55,36,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,6,AS MATAIEA,AS Mataiea,16,4,2,10,35,95,29,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,7,AS TAMARII PUNARUU 2,AS Tamarii Punaruu B,16,3,3,10,28,56,27,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,8,AS ARUE,AS Arue,16,2,3,11,38,63,23,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,9,AS VENUS 2,AS Vénus B,16,1,3,12,18,70,21,FTF (2023-2024_ligue_2)
+2023/24,Fase única,,1,AS Mira,AS Mira,16,14,1,1,84,17,59,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,2,AS Tefana 2,AS Tefana B,16,13,0,3,77,17,55,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,3,AS Manu Ura,AS Manu-Ura,16,11,1,4,59,28,50,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,4,AS Excelsior,AS Excelsior,16,9,3,4,51,21,46,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,5,AS Taiarapu FC 2,AS Taiarapu B,16,6,2,8,32,55,36,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,6,AS Mataiea,AS Mataiea,16,4,2,10,35,95,29,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,7,AS Tam. Punaruu 2,AS Tamarii Punaruu B,16,3,3,10,28,56,27,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,8,AS Arue,AS Arue,16,2,3,11,38,63,23,"RSSSF (tahiti2024, linha 391)"
+2023/24,Fase única,,9,AS Vénus 2,AS Vénus B,16,1,3,12,18,70,21,"RSSSF (tahiti2024, linha 391)"
+2024/25,Fase única,,1,AS TEFANA 2,AS Tefana B,18,13,4,1,75,19,60,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,2,AS JEUNES TAHITIENS,AS Jeunes Tahitiens,18,12,3,3,61,26,57,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,3,AS TAMARII PUNARUU 2,AS Tamarii Punaruu B,18,8,6,4,45,33,48,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,4,AS PAPENOO,AS Papenoo,18,6,3,9,37,48,38,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,5,AS ARUE,AS Arue,18,5,4,9,30,56,37,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,6,AS VENUS 2,AS Vénus B,18,3,3,12,20,58,29,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,7,AS EXCELSIOR,AS Excelsior,18,2,5,11,27,55,28,FTF (2024-2025_ligue_2)
+2024/25,Fase única,,1,AS Tefana 2,AS Tefana B,18,13,4,1,75,19,60,"RSSSF (tahiti2025, linha 345)"
+2024/25,Fase única,,2,AS Jeunes Tahitiens,AS Jeunes Tahitiens,18,12,3,3,61,26,57,"RSSSF (tahiti2025, linha 345)"
+2024/25,Fase única,,3,AS Tam. Punaruu 2,AS Tamarii Punaruu B,18,8,6,4,45,33,48,"RSSSF (tahiti2025, linha 345)"
+2024/25,Fase única,,4,AS Papenoo,AS Papenoo,18,6,3,9,37,48,38,"RSSSF (tahiti2025, linha 345)"
+2024/25,Fase única,,5,AS Arue,AS Arue,18,5,4,9,30,56,37,"RSSSF (tahiti2025, linha 345)"
+2024/25,Fase única,,6,AS Vénus 2,AS Vénus B,18,3,3,12,20,58,29,"RSSSF (tahiti2025, linha 345)"
+2024/25,Fase única,,7,AS Excelsior,AS Excelsior,18,2,5,11,27,55,28,"RSSSF (tahiti2025, linha 345)"
+2024/25,Barragem,,1,TAIARAPU FC,AS Taiarapu,1,1,0,0,8,1,4,FTF (2024-2025_match_de_barrages)
+2024/25,Barragem,,2,AS PAPENOO,AS Papenoo,1,0,0,1,1,8,1,FTF (2024-2025_match_de_barrages)
+2025/26,Fase única,,1,AS ARUE,AS Arue,16,10,4,2,40,19,50,FTF (2025-2026_ligue_2)
+2025/26,Fase única,,2,AS EXCELSIOR,AS Excelsior,16,9,3,4,48,31,46,FTF (2025-2026_ligue_2)
+2025/26,Fase única,,3,AS TEFANA 2,AS Tefana B,16,10,1,5,49,25,45,FTF (2025-2026_ligue_2)
+2025/26,Fase única,,4,AS TAMARII PUNARUU 2,AS Tamarii Punaruu B,16,3,2,11,27,43,27,FTF (2025-2026_ligue_2)
+2025/26,Fase única,,5,AS MANU URA,AS Manu-Ura,16,2,2,12,20,66,23,FTF (2025-2026_ligue_2)
+2025/26,Fase única,,1,AS Arue,AS Arue,16,10,4,2,40,19,50,"RSSSF (tahiti2026, linha 416)"
+2025/26,Fase única,,2,AS Excelsior,AS Excelsior,16,9,3,4,48,31,46,"RSSSF (tahiti2026, linha 416)"
+2025/26,Fase única,,3,AS Tefana 2,AS Tefana B,16,10,1,5,49,25,45,"RSSSF (tahiti2026, linha 416)"
+2025/26,Fase única,,4,AS Tam. Punaruu 2,AS Tamarii Punaruu B,16,3,2,11,27,43,27,"RSSSF (tahiti2026, linha 416)"
+2025/26,Fase única,,5,AS Manu Ura,AS Manu-Ura,16,2,2,12,20,66,23,"RSSSF (tahiti2026, linha 416)"

@@ -1,0 +1,64 @@
+temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1985,1,Tailevu Naitasiri,2,1,1,0,4,3,3,,campeao,"RSSSF (fiji85, linha 52)",campanha na fase final
+1985,2,Savusavu,2,0,2,0,4,4,2,,vice,"RSSSF (fiji85, linha 52)",campanha na fase final
+1985,3,Rakiraki,2,0,1,1,3,4,1,,,"RSSSF (fiji85, linha 52)",campanha na fase final
+1986,1,Navua,2,1,1,0,4,1,3,,campeao,"RSSSF (fiji86, linha 62)",campanha na fase final
+1986,2,Tavua,2,1,0,1,2,4,2,,vice,"RSSSF (fiji86, linha 62)",campanha na fase final
+1986,3,Taveuni,2,0,1,1,2,3,1,,,"RSSSF (fiji86, linha 62)",campanha na fase final
+1998,1,Nasinu,,,,,,,25,,campeao,"RSSSF (fiji98, linha 175)",
+1998,2,Savusavu,,,,,,,21,,vice,"RSSSF (fiji98, linha 175)",
+1998,3,Nadroga,,,,,,,17,,,"RSSSF (fiji98, linha 175)",
+1998,4,Levuka,,,,,,,11,,,"RSSSF (fiji98, linha 175)",
+1998,5,Rakiraki,,,,,,,9,,,"RSSSF (fiji98, linha 175)",
+1998,6,Seaqaqa,,,,,,,0,,,"RSSSF (fiji98, linha 175)",
+1999,1,Nadroga,9,6,2,1,23,9,20,,campeao,"RSSSF (fiji99, linha 335)",
+1999,2,Rewa,9,6,0,3,27,14,18,,vice,"RSSSF (fiji99, linha 335)",
+1999,3,Savusavu,8,4,0,4,11,16,12,,,"RSSSF (fiji99, linha 335)",
+1999,4,Levuka,8,3,1,4,10,18,10,,,"RSSSF (fiji99, linha 335)",
+1999,5,Vatukoula,7,2,0,5,12,16,6,,,"RSSSF (fiji99, linha 335)",
+1999,6,Rakiraki,7,1,1,5,9,19,4,,,"RSSSF (fiji99, linha 335)",
+2003,1,Rakiraki,,,,,,,,,campeao,RSSSF,
+2003,2,Dreketi,,,,,,,,,vice,RSSSF,perdeu a final
+2004,1,Tailevu Naitasiri,,,,,,,,,campeao,RSSSF,
+2004,2,Savusavu,,,,,,,,,vice,RSSSF,perdeu a final
+2005,1,Tailevu Naitasiri,,,,,,,,,campeao,RSSSF,
+2005,2,Taveuni,,,,,,,,,vice,RSSSF,perdeu a final
+2006,1,Savusavu,,,,,,,,,campeao,RSSSF,
+2006,2,Rakiraki,,,,,,,,,vice,RSSSF,perdeu a final
+2007,1,Savusavu,,,,,,,,,campeao,RSSSF,
+2007,2,Rakiraki,,,,,,,,,vice,RSSSF,perdeu a final
+2008,1,Tailevu Naitasiri,,,,,,,,,campeao,RSSSF,
+2008,2,Dreketi,,,,,,,,,vice,RSSSF,perdeu a final
+2009,1,Savusavu,,,,,,,,,campeao,RSSSF,
+2009,2,Tailevu Naitasiri,,,,,,,,,vice,RSSSF,perdeu a final
+2010,1,Savusavu,,,,,,,,,campeao,RSSSF,
+2010,2,Tailevu Naitasiri,,,,,,,,,vice,RSSSF,perdeu a final
+2013,1,Dreketi,,,,,,,,,campeao,RSSSF,
+2013,2,Nasinu,,,,,,,,,vice,RSSSF,perdeu a final
+2014,1,Tailevu Naitasiri,,,,,,,,,campeao,RSSSF,
+2014,2,Savusavu,,,,,,,,,vice,RSSSF,perdeu a final
+2015,1,Dreketi,,,,,,,,,campeao,RSSSF,
+2015,2,Nasinu,,,,,,,,,vice,RSSSF,perdeu a final
+2016,1,Rakiraki,2,2,0,0,4,1,6,,campeao,"RSSSF (fiji2016, linha 228)",campanha na triangular de acesso
+2016,2,Bua,2,1,0,1,1,1,3,,vice,"RSSSF (fiji2016, linha 228)",campanha na triangular de acesso
+2016,3,Lami,2,0,0,2,1,4,0,,,"RSSSF (fiji2016, linha 228)",campanha na triangular de acesso
+2017,1,Tavua,,,,,,,,,campeao,RSSSF,
+2017,2,Seaqaqa,,,,,,,,,vice,RSSSF,perdeu a final
+2018,1,Nasinu,,,,,,,,,campeao,"RSSSF (fiji2018: ""Promoted: Nasinu"")",
+2019,1,Navua,6,6,0,0,20,2,18,,campeao,"RSSSF (fiji2019, linha 228)",campanha na quadrangular de acesso
+2019,2,Lami,6,3,1,2,13,9,10,,vice,"RSSSF (fiji2019, linha 228)",campanha na quadrangular de acesso
+2019,3,Savusavu,6,1,2,3,4,13,5,,,"RSSSF (fiji2019, linha 228)",campanha na quadrangular de acesso
+2019,4,Dreketi,6,0,1,5,3,16,1,,,"RSSSF (fiji2019, linha 228)",campanha na quadrangular de acesso
+2020,1,Nadroga,,,,,,,,,campeao,RSSSF,
+2020,2,Bua,,,,,,,,,vice,RSSSF,perdeu a final
+2021,1,Tailevu Naitasiri,,,,,,,,,campeao,RSSSF,
+2022,1,Tavua,,,,,,,,,campeao,RSSSF,
+2022,2,Seaqaqa,,,,,,,,,vice,RSSSF,perdeu a final
+2023,1,Nasinu,,,,,,,,,campeao,RSSSF,
+2023,2,Savusavu,,,,,,,,,vice,RSSSF,perdeu a final
+2024,1,Tavua,,,,,,,,,campeao,RSSSF,
+2024,2,Bua,,,,,,,,,vice,RSSSF,perdeu a final
+2025,1,Tailevu Naitasiri,,,,,,,,,campeao,RSSSF,
+2025,2,Seaqaqa,,,,,,,,,vice,RSSSF,perdeu a final
+2026,1,Seaqaqa,,,,,,,,,campeao,RSSSF,
+2026,2,Tavua,,,,,,,,,vice,RSSSF,perdeu a final

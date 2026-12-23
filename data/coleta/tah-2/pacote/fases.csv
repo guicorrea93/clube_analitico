@@ -1,0 +1,49 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1969,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+1969,2,Barragem com a Division d'Honneur,mata_mata,,ida_volta,barragem com os da Division d'Honneur (1ª divisão) pela vaga nela
+1969,3,Barragem com a Deuxième Division,mata_mata,,ida_volta,barragem com os da Deuxième Division (3ª divisão) pela vaga na 2ª
+1970,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+1970,2,Barragem com a Division d'Honneur,mata_mata,,ida_volta,barragem com os da Division d'Honneur (1ª divisão) pela vaga nela
+1970,3,Barragem com a Deuxième Division,mata_mata,,ida_volta,barragem com os da Deuxième Division (3ª divisão) pela vaga na 2ª
+1971,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+1971,2,Barragem com a Division d'Honneur,mata_mata,,ida_volta,barragem com os da Division d'Honneur (1ª divisão) pela vaga nela
+1971,3,Barragem com a Deuxième Division,mata_mata,,ida_volta,barragem com os da Deuxième Division (3ª divisão) pela vaga na 2ª
+2001/02,1,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2004/05,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2005/06,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2006/07,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2007/08,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2008/09,1,Fase regular,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão; depois os de cima vão ao playoff de acesso e os de baixo ao grupo do rebaixamento
+2008/09,2,Playoff de acesso,liga,,pontos_corridos,playoff misto: os últimos da 1ª divisão e os primeiros da 2ª (com bônus pela fase regular); os de cima jogam a 1ª divisão na temporada seguinte
+2008/09,3,Grupo do rebaixamento,liga,,pontos_corridos,os de baixo da fase regular; os últimos caem para a 3ª divisão
+2009/10,1,Fase regular,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão; depois os de cima vão ao playoff de acesso e os de baixo ao grupo do rebaixamento
+2009/10,2,Playoff de acesso,liga,,pontos_corridos,playoff misto: os últimos da 1ª divisão e os primeiros da 2ª (com bônus pela fase regular); os de cima jogam a 1ª divisão na temporada seguinte
+2009/10,3,Play-down,liga,,pontos_corridos,os 6 últimos da fase regular
+2011/12,1,Playoff de acesso,liga,,pontos_corridos,playoff misto: os últimos da 1ª divisão e os primeiros da 2ª (com bônus pela fase regular); os de cima jogam a 1ª divisão na temporada seguinte
+2012/13,1,Fase regular,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão; depois os de cima vão ao playoff de acesso e os de baixo ao grupo do rebaixamento
+2012/13,2,Playoff de acesso,liga,,pontos_corridos,playoff misto: os últimos da 1ª divisão e os primeiros da 2ª (com bônus pela fase regular); os de cima jogam a 1ª divisão na temporada seguinte
+2013/14,1,Fase regular,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão; depois os de cima vão ao playoff de acesso e os de baixo ao grupo do rebaixamento
+2013/14,2,Playoff de acesso,liga,,pontos_corridos,playoff misto: os últimos da 1ª divisão e os primeiros da 2ª (com bônus pela fase regular); os de cima jogam a 1ª divisão na temporada seguinte
+2014/15,1,Fase regular,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão; depois os de cima vão ao playoff de acesso e os de baixo ao grupo do rebaixamento
+2014/15,2,Playoff de acesso,liga,,pontos_corridos,playoff misto: os últimos da 1ª divisão e os primeiros da 2ª (com bônus pela fase regular); os de cima jogam a 1ª divisão na temporada seguinte
+2015/16,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2015/16,2,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2016/17,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2016/17,2,Barragem com a Deuxième Division,mata_mata,,jogo_unico,barragem com os da Deuxième Division (3ª divisão) pela vaga na 2ª
+2017/18,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2017/18,2,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2018/19,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2018/19,2,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2019/20,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2020/21,1,Fase regular,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão; depois os de cima vão ao playoff de acesso e os de baixo ao grupo do rebaixamento
+2020/21,2,Play-in,liga,,pontos_corridos,"os 7 primeiros da fase regular: o 1º sobe, o 2º vai à barragem com a 1ª divisão"
+2020/21,3,Play-down,liga,,pontos_corridos,os 6 últimos da fase regular
+2020/21,4,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2021/22,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2022/23,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2022/23,2,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2023/24,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2023/24,2,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2024/25,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão
+2024/25,2,Barragem,mata_mata,,jogo_unico,barragem entre um clube da 1ª divisão e um da 2ª pela vaga na 1ª
+2025/26,1,Fase única,liga,,pontos_corridos,pontos corridos; o 1º é o campeão da 2ª divisão

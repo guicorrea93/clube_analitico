@@ -1,0 +1,23 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2009/10,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2010/11,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2011/12,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2012/13,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2013/14,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2014/15,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2016,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2016,2,Desempate da vaga (Top-4),liga,,pontos_corridos,"os 4 primeiros da fase única, em turno único; o 1º fica com a vaga na Liga dos Campeões da OFC; fora da tabela, não muda o campeão"
+2017,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2017,2,Desempate da vaga (Top-4),mata_mata,,jogo_unico,"mata-mata entre os 4 primeiros da fase única (qualificatórias, semifinal e final); o vencedor fica com a vaga na Liga dos Campeões da OFC (2019/20: no campeonato nacional); fora da tabela, não muda o campeão"
+2017/18,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2017/18,2,Desempate da vaga (Top-4),mata_mata,,jogo_unico,"mata-mata entre os 4 primeiros da fase única (qualificatórias, semifinal e final); o vencedor fica com a vaga na Liga dos Campeões da OFC (2019/20: no campeonato nacional); fora da tabela, não muda o campeão"
+2018/19,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2018/19,2,Desempate da vaga (Top-4),mata_mata,,jogo_unico,"mata-mata entre os 4 primeiros da fase única (qualificatórias, semifinal e final); o vencedor fica com a vaga na Liga dos Campeões da OFC (2019/20: no campeonato nacional); fora da tabela, não muda o campeão"
+2019/20,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2019/20,2,Desempate da vaga (Top-4),mata_mata,,jogo_unico,"mata-mata entre os 4 primeiros da fase única (qualificatórias, semifinal e final); o vencedor fica com a vaga na Liga dos Campeões da OFC (2019/20: no campeonato nacional); fora da tabela, não muda o campeão"
+2020/21,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2021/22,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2022/23,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2024,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único); o 1º é o campeão
+2024/25,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2025/26,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão

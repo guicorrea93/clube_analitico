@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/12/2026 (`nzl-2` completa, 1970-2026; escopos da fase 3 dos outros países pesquisados, à espera do Guilherme).
+Última atualização: 23/12/2026 (**fase 3 concluída**: nzl-2 e mais 7 segundas divisões feitas por multiagente; 5 países pulados).
 
 ## 1. Escopo e regras
 
@@ -44,7 +44,14 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
 | `tuv-1` Tuvaluano | 35 (1980–1990, 2001–2023, 2026; 12 com jogos ou tabela) | 183 | 13 | 47bf8c84 | não |
 | `kir-1` Kiribatiano (Te Runga) | 17 (1984–2025, só anos com campeão conhecido; 9 com jogos) | 431 | 50 | 823027d5 | não |
-| `nzl-2` Ligas regionais da NZ (2º nível) | 57 (1970–2026; campeão só em 1970-1975 e 2000-2002) | 20.670 | 246 | parte 1 0403fba9; partes 2-4 "Ligas regionais da Nova Zelândia (nzl-2), partes 2 a 4" | não |
+| `nzl-2` Ligas regionais da NZ (2º nível) | 57 (1970–2026; campeão só em 1970-1975 e 2000-2002) | 20.670 | 246 | parte 1 0403fba9; partes 2-4 4acc7d5d | não |
+| `fij-2` 2ª Divisão Fijiana | 26 (1985–2026) | 526 | 18 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `ncl-2` Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 1.288 | 108 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `tah-2` Segunda Divisão Taitiana | 31 (1965–2025/26) | 1.803 | 48 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `van-2` Liga de Port Vila | 17 (2009/10–2025/26) | 1.011 | 20 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `sam-2` Segunda Divisão Samoana | 13 (1984–2023) | 288 | 49 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `asa-2` Segunda Divisão Samoano-Americana | 4 (2012–2015) | 102 | 13 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
+| `tga-2` Segunda Divisão Tonganesa | 6 (2009–2023) | 61 | 35 | "Coleta Oceania: fase 3, sete segundas divisões" | não |
 | `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 14a3c3a7 | parte 1 |
 | `sol-copa` Knockout Championship (copa) | 2 (2011 e 2012) | 24 | 8 (os da sol-1) | "Knockout Championship das Ilhas Salomão (sol-copa)" | não |
 | `fij-copa` FACT (copa) | 35 (1991–2026, sem 2021) | 518 | 14 (os da fij-1) | 8212d77b | não |
@@ -107,23 +114,24 @@ Fase 3 (2ªs divisões, `<pais>-2`), na mesma ordem, começada em 22/12, com pes
 
 | OFC | Seleção | 2º nível | Slug | Estado |
 |---|---|---|---|---|
-| 1 | Nova Zelândia | ligas regionais e das federações em paralelo, como grupos | `nzl-2` | pronta em 22/12: parte 1 (1970-1992, 0403fba9) e partes 2 a 4 (1993-2026, commit "Ligas regionais da Nova Zelândia (nzl-2), partes 2 a 4") |
-| 2 | Ilhas Salomão | não há 2ª divisão nacional (liga de Honiara em paralelo à S-League) | — | escopo proposto 22/12: pular |
-| 3 | Fiji | zonas do 2º nível + final nacional (26 edições, 1985-2026) | `fij-2` | escopo proposto 22/12 |
-| 4 | Nova Caledônia | Promotion d'Honneur (Nord, Sud, Îles; 2002-2026) | `ncl-2` | escopo proposto 22/12 (2 partes) |
-| 5 | Taiti | 2ª divisão de Tahiti (1965-2025/26) | `tah-2` | escopo proposto 22/12 |
-| 6 | Vanuatu | 1ª liga de Port Vila como feeder do nacional (2009/10-2025/26) | `van-2` | escopo proposto 22/12 |
-| 7 | Papua-Nova Guiné | não há 2ª divisão nacional (NSL/PSL fechada) | — | escopo proposto 22/12: pular |
-| 8 | Ilhas Cook | liga de reservas extinta (só campeões) | — | escopo proposto 22/12: pular |
-| 9 | Samoa | 2º nível de Upolu (13 edições, 1984-2023) | `sam-2` | escopo proposto 22/12 |
-| 10 | Samoa Americana | Division 2 da FFAS Senior League (2012-2015) | `asa-2` | escopo proposto 22/12 |
-| 11 | Tonga | 2ª divisão de Tongatapu com acesso (6 edições, 2009-2023) | `tga-2` | escopo proposto 22/12 |
-| — | Tuvalu | B e C-Division são ligas de times B e C, sem acesso | — | escopo proposto 22/12: pular |
-| — | Kiribati | não há 2º nível com fonte | — | escopo proposto 22/12: pular |
+| 1 | Nova Zelândia | ligas regionais e das federações em paralelo, como grupos | `nzl-2` | pronta em 22/12: parte 1 (1970-1992, 0403fba9) e partes 2 a 4 (1993-2026, 4acc7d5d) |
+| 2 | Ilhas Salomão | não há 2ª divisão nacional (liga de Honiara em paralelo à S-League) | — | pulada (aprovado 23/12) |
+| 3 | Fiji | zonas do 2º nível + final nacional (26 edições, 1985-2026) | `fij-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 4 | Nova Caledônia | Promotion d'Honneur (Nord, Sud, Îles; 2002-2026) | `ncl-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 5 | Taiti | 2ª divisão de Tahiti (1965-2025/26) | `tah-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 6 | Vanuatu | 1ª liga de Port Vila como feeder do nacional (2009/10-2025/26) | `van-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 7 | Papua-Nova Guiné | não há 2ª divisão nacional (NSL/PSL fechada) | — | pulada (aprovado 23/12) |
+| 8 | Ilhas Cook | liga de reservas extinta (só campeões) | — | pulada (aprovado 23/12) |
+| 9 | Samoa | 2º nível de Upolu (13 edições, 1984-2023) | `sam-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 10 | Samoa Americana | Division 2 da FFAS Senior League (2012-2015) | `asa-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| 11 | Tonga | 2ª divisão de Tongatapu com acesso (6 edições, 2009-2023) | `tga-2` | pronta em 23/12 (multiagente; commit "Coleta Oceania: fase 3, sete segundas divisões") |
+| — | Tuvalu | B e C-Division são ligas de times B e C, sem acesso | — | pulada (aprovado 23/12) |
+| — | Kiribati | não há 2º nível com fonte | — | pulada (aprovado 23/12) |
 
 Pesquisas de escopo dos outros países (workflow multiagente de 22/12): `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`,
-com recomendação, alternativas e as decisões de cada um. Próximo: o Guilherme aprova os escopos; depois construir, um
-commit por competição.
+com recomendação, alternativas e as decisões de cada um. Aprovadas pelo Guilherme em 23/12 (todas as recomendações);
+construídas no mesmo dia por um multiagente (um subagente por competição). **Fase 3 concluída.** Próximo: a fase 4
+(o resto: ver as notas "fase 4" nas seções de escopo), com pesquisa e escopo antes.
 
 ### Estado de cada competição
 
@@ -244,6 +252,17 @@ commit por competição.
 33. **Fase 3, os outros países (22/12):** pesquisas de escopo em `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`
    (8 subagentes); propostas: pular Ilhas Salomão, PNG, Ilhas Cook, Tuvalu e Kiribati; fazer fij-2, ncl-2, tah-2, van-2,
    sam-2, asa-2 e tga-2. **Aprovadas pelo Guilherme em 23/12 (todas as recomendações, inclusive as das decisões menores).**
+34. **Fase 3, as 7 segundas divisões (23/12): prontas**, feitas por subagentes (workflow multiagente) e conferidas pelo
+   agente (carga OK das 7 juntas numa cópia do banco; nenhuma mexeu fora das suas pastas). Recados no fim de
+   `docs/coleta/pedidos-oceania.md`; escopos abaixo, em "<país>: escopo da 2ª divisão":
+   - `fij-2` (2ª Divisão Fijiana): 26 edições. 526 jogos. 18 clubes;
+   - `ncl-2` (Promotion d'Honneur da Nova Caledônia): 21 edições. 1.288 jogos. 108 clubes;
+   - `tah-2` (Segunda Divisão Taitiana): 31 edições. 1.803 jogos. 48 clubes;
+   - `van-2` (Liga de Port Vila): 17 edições. 1.011 jogos. 20 clubes;
+   - `sam-2` (Segunda Divisão Samoana): 13 edições. 288 jogos. 49 clubes;
+   - `asa-2` (Segunda Divisão Samoano-Americana): 4 edições. 102 jogos. 13 clubes;
+   - `tga-2` (Segunda Divisão Tonganesa): 6 edições. 61 jogos. 35 clubes;
+   - pulados (aprovado 23/12): Ilhas Salomão, Papua-Nova Guiné, Ilhas Cook, Tuvalu e Kiribati. **Fase 3 concluída.**
 
 ### Decisões do Guilherme (23/11)
 
@@ -395,6 +414,60 @@ commit por competição.
   (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
   "1978").
 - O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
+### Fiji: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+`fij-2` = o 2º nível da liga dos distritos de Fiji: Senior Division, Premier League (Second Level), Premier Division e, desde 2015, Senior League. São 26 edições, os anos em que as zonas ou a final aparecem numa fonte: 1985, 1986, 1998, 1999, 2003-2010 e 2013-2026. As zonas são os grupos da 1ª fase; as finais de zona, o triangular/quadrangular e a final nacional são as fases seguintes; o campeão é o vencedor da final. Fica fora a repescagem com o último da 1ª divisão (só na observação), e também os 9 anos que só têm a repescagem (1982, 1984, 1991, 1993, 1994, 1996, 2001, 2011, 2012), o IDC, o Battle of the Giants, o campeonato de clubes de 2005, o "Second Level Tournament" de 2004 e as ligas locais. Fontes: RSSSF (as páginas da fij-1), a plataforma de resultados da federação e da OFC (zonas de 2019 Vanua Levu, 2020, 2025, 2026; hora e estádio em 2024) e a Wikipédia (matriz de Viti Levu de 2019; vencedores das zonas desde 2014). Código: `coleta/fij-2/baixar.py`, `plataforma.py` (leitor da plataforma e das matrizes da Wikipédia) e `importar.py` (trechos em `EDICOES`; clubes pelo `clubes_fij.py` da fij-1, carregado com importlib, mais os 9 novos).
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
+
+### Nova Caledônia: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+`ncl-2` = a Promotion d'Honneur, de 2002 a 2026, sem 2011, 2012, 2021, 2024 e 2025, numa edição por temporada com os nomes da ncl-1. Os grupos da fase "Promotion d'Honneur" são a PH Nord e a PH Sud da Grande Terre (a PH Grande Terre única em 2013-2015), o Championnat des Îles desde 2012 e as PH de Lifou, Maré e Ouvéa só em 2022 e 2026. A "Barragem" com a Super Ligue entra em 2016, 2018, 2019, 2022 e 2023, e o "Playoff das PH" em 2020. Nenhuma edição tem campeão (D-31); o 1º de cada grupo está na tabela publicada. Ficam de fora tudo antes de 2002, o 3º nível, as copas e as PH das ilhas fora de 2022 e 2026. A fonte é a RSSSF (newcal02 a newcal2026, copiadas da ncl-1; a newcal2026 foi baixada de novo em 23/12). O código está em `coleta/ncl-2/importar.py` (trechos, tabelas, `MANUAL`, `CONSERTA`, `OBS`) e `clubes_ncl2.py` (copa + EXTRA).
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
+
+### Taiti: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+a `tah-2` é a 2ª divisão da ilha de Tahiti, de 1965 a 2025/26, em 31 edições. Teve vários nomes: Première Division, Division 1, Division d'Excellence, Division 2, Ligue Vini e Ligue 2. Entram os playoffs mistos e as barragens com a 1ª divisão (e com a 3ª) como fase final. O campeão é o 1º da 2ª divisão, mesmo time B sem acesso. Ficam fora Mooréa e as outras ilhas, a Deuxième Division e as copas da 2ª divisão. Fontes: a RSSSF (as páginas da tah-1 mais a tahiti65) e a FTF (tps.ftf.pf, de 2017/18 a 2025/26, fonte principal). O código está em `coleta/tah-2/`: `ftf.py`, `clubes_tah2.py`, `explicacoes.py` e `importar.py`, mais os dois `baixar_*.py`.
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
+
+### Vanuatu: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+`van-2` é a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super League desde 2024/25), que é o 2º nível de Vanuatu e alimenta o nacional (`van-1`). Vai de 2009/10 a 2025/26, com uma edição por título da lista da RSSSF (17). O campeão é o da temporada regular. O Top-4 de 2016 a 2019/20 entra como fase "Desempate da vaga (Top-4)", fora da tabela. Ficam fora as repescagens, a 2ª divisão de Port Vila, Luganville e as províncias; as edições de 1975 a 2009 ficam para a fase 4. A fonte são só as páginas da RSSSF da `van-1`. Clubes como na `van-1`, mais 10 novos de Port Vila, entre eles o "Siaraga Port Vila". O código está em `coleta/van-2/`: `edicoes.py` (trechos e `LINHA_ANO_FIM`), `ler.py` (leitura e conferência), `clubes_van2.py` (que carrega o `clubes_van.py` pelo caminho), `explicacoes.py` e `importar.py`.
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
+
+### Samoa: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+- `sam-2` = o 2º nível de Upolu, abaixo da sam-1, com acesso e rebaixamento: 13 edições com campeão ou tabela (1984, 2001, 2004, 2010/11, 2012/13, 2014/15, 2016, 2017, 2018, 2020, 2021, 2022, 2023).
+- Jogos completos em 2004, 2010/11 e 2018; só a tabela em 2014/15, 2016, 2021 (a revisada, com a original na observação), 2022 e 2023 (dois grupos, sem campeão, D-31); só o topo em 2017 e 2020 (Samoa Observer); só o campeão em 1984, 2001 e 2012/13.
+- Times B dos clubes da Premier à parte ("Kiwi B"); os outros clubes com os nomes da sam-1 (`clubes_sam.py`).
+- Fora: o 3º nível (Division Three de 1984, Second Division de 2004, 2021 e 2022), Savai'i, os anos só com fragmentos (2000, 2002, 2003, 2005, 2007, 2008) e os playoffs de acesso (na observação). Ilhas Cook: sem 2ª divisão (liga de reservas extinta), pulada.
+- Fontes: RSSSF (as páginas da sam-1, copiadas para `data/coleta/sam-2/rsssf/`) e o Samoa Observer (sport/75329 de 2020; sport/16667 de 2018).
+- Código: tudo em `coleta/sam-2/importar.py`.
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
+
+### Samoa Americana: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+`asa-2` = a Division 2 da FFAS Senior League, de 2012 a 2015 (4 edições). Antes de 2012 e desde 2016 houve uma liga só. 2012 e 2013 estão completas. O playoff de 2013 (Vaiala Tongan 3-1 Black Roses) é a fase "Desempate da promoção (contra a 1ª divisão)", e o de 2012 fica na observação, porque não tem placar. 2014 e 2015 entram como "jogos incompletos". Em 2015, os jogos do Tafuna Jets, que foi excluído, ficam "n/p". Fora ficam a Divisão 1 (asa-1), a President's Cup (asa-copa) e o "Shield"/"Cup Match". As fontes são a RSSSF (amsamoa2012 a amsamoa2016, copiadas para `data/coleta/asa-2/rsssf/`). Os clubes vêm de `coleta/asa-1/clubes_asa.py`, carregado com importlib. Todo o código está em `coleta/asa-2/importar.py`, com o leitor comum.
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
+
+### Tonga: escopo da 2ª divisão (aprovado pelo Guilherme em 23/12/2026, depois de pesquisa a fundo)
+
+`tga-2` é o 2º nível da TFA Major League em Tongatapu, nos anos com acesso documentado e com campeão ou jogos: 2009 e 2010/11 (First Division), 2013/14 (Division 1, sem campeão, D-31), 2019 (Division I), 2021 (Division II da Stage II) e 2023 (Men's Division II, só a final). Ficam fora 2015 e 2022 (sem campeão e sem jogos), 2006 (não se sabe qual é a 2ª divisão), os anos 1970-2002 (escopo B), as divisões de baixo, a Stage I de 2021 e os playoffs de acesso sem resultado. As fontes são as páginas da RSSSF já baixadas pela tga-1 (tonga09, tonga2011, tonga2014, tonga2019, tonga2021), a federação para 2023 (cópia em `data/coleta/tga-2/tfa/`) e o Oceania Football Center para conferir 2019. O código está todo em `coleta/tga-2/importar.py`: leitor comum `rsssf_oce` e nomes por `clubes_tga`, carregado com importlib.
+
+Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e números: recado de 23/12 em
+`docs/coleta/pedidos-oceania.md`.
 
 ### Nova Zelândia: escopo da 2ª divisão (aprovado pelo Guilherme em 22/12/2026, depois de pesquisa a fundo)
 
@@ -829,3 +902,63 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     RSSSF quando a tabela não fecha com os jogos de dois times ao mesmo tempo;
   - o quadro de honra tem mais de uma tabela na página: vale a 1ª;
   - o "Courier Rangers" (Auckland) e o Christchurch Rangers são dois clubes (corrigido na nzl-1 e na nzl-copa em 22/12).
+- **Fiji, 2ª divisão (`fij-2`, 23/12):**
+  - **"Forfeit" na plataforma:** o placar mostrado é o de campo, e a tabela da própria plataforma (copiada pela RSSSF) conta o placar dado. Há placares dados também sem nota nenhuma (2025, Seaqaqa 1-1 Taveuni). Confira sempre a tabela da plataforma.
+  - **Pênaltis somados:** a plataforma soma os pênaltis ao placar das finais (2026: "8:9" = 2-2 e 6-7). As finais vêm da RSSSF.
+  - **Matriz da Wikipédia de 2019:** também mostra o placar de campo; a tabela da própria página conta outro (Tailevu Naitasiri x Tailevu North).
+  - **Título de jogo com 70 caracteres ou mais:** o leitor comum não pega a data ("First Leg [Jul 12, Fiji Football Association Academy ground, ...]"). A data com lugar ("[Sep 2, Ra]") vira autores do jogo de cima. `importar._trecho` deixa só a data e guarda estádio, cidade e público.
+  - **"Ovalau" no nome do lugar:** casava com "oval" no padrão de estádio. Use `\boval\b`.
+  - **Jogos sem placar ("A  -  B"):** o leitor comum não os devolve; `ler_rsssf` os acha e lista (ou põe como n/p).
+  - **2010, Vanua Levu:** os jogos dos dois grupos vêm antes dos títulos "Pool 1/Pool 2". O grupo sai da tabela de cada clube (grupo "*Vanua Levu" no trecho).
+  - **"drw [4-2 pen]":** convertido antes de ler, vira "emp" com os pênaltis.
+- **Nova Caledônia, 2ª divisão (`ncl-2`, 23/12):**
+  - Uma linha só com "[played later]", "[later]", "[ppd]", "[date?]" ou "[Mar]" vira "autores" do jogo de cima, e o jogo de baixo herda a data. O `prep` troca essas linhas por "[date unknown, ...]".
+  - Uma linha de tabela com erro de digitação (V+E+D diferente de J) some sem aviso, e a conta dos jogos esperados encolhe. Confira o número de linhas da tabela.
+  - Nas temporadas que cruzam o ano, com rodadas fora de ordem (abril e depois novembro), o leitor comum erra o ano. Vale a regra de julho a dezembro no 1º ano.
+  - "Horizon Patho 2" (nome com número) quebra a linha da tabela. Troquei por "II" no `CONSERTA`.
+  - Uma nota que continua ao lado do jogo de baixo ("later annulled]", 2005/06) vai parar no jogo errado.
+  - O "OC Hmeleck" de Lifou e o de Nouméa jogam PH diferentes no mesmo ano.
+  - "Central Sport" é homônimo do clube do Taiti no banco.
+- **Taiti, 2ª divisão (`tah-2`, 23/12):**
+  - **"Hitia'a":** o apóstrofo no fim do nome do mandante é lido como minuto, como já acontecia com "Faa'a"; troco por "Hitiaa".
+  - **Time "2" na tabela da RSSSF** ("Tam. Punaruu 2 22 ..."): o 2 vira a coluna de jogos e a tabela é cortada. Troco por "_2" antes de ler a linha.
+  - **"[date?]" e "[dates?]":** viravam autores do jogo de cima. Troco por "[date unknown]".
+  - **"Round 14 [Feb 15-17]":** o leitor comum dava o 1º dia a todos os jogos da rodada.
+  - **"Table at start"** (o grupo do rebaixamento de 2008/09 parte da fase regular) não é tabela final.
+  - **Calendário da FTF:**
+    - jogo remarcado aparece duas vezes na mesma rodada, uma delas sem placar;
+    - jogo repetido aparece duas vezes, com placares diferentes;
+    - "(FORF)" marca W.O. com 3-0;
+    - os clubes que desistiram têm placar no calendário, mas não entram no classement;
+    - o classement de 2021/22 conta o W.O. sem os gols, e o do play-down de 2020/21 parou na 4ª rodada.
+  - **Heredoc no Git Bash:** comeu `\1` duas vezes neste trabalho. Código com regex só pelo Edit ou Write.
+- **Vanuatu, 2ª divisão (`van-2`, 23/12):**
+  - **Temporadas de mais de 12 meses** (2019/20, 2021/22, 2022/23): a regra "julho a dezembro no 1º ano" erra o ano. `edicoes.LINHA_ANO_FIM` diz a linha da página a partir da qual tudo é do ano final.
+  - **Nota que continua à direita do jogo de baixo** ("[awarded 0-3; originally 0-1, Ifira" e, na linha seguinte, "Erakor ... 1-1 Shepherds United      fielded ineligible players]"): o pedaço da direita sobe para o jogo de cima (`ler.linhas`).
+  - **"[date?]" logo abaixo dos autores** vira autor do jogo de cima, e o jogo de baixo herda a data anterior. A troca por "[date unknown]" resolve.
+  - **Linhas de "rodada desconhecida"** ("[Sep-Nov]", "Moved Match"): o leitor punha os jogos na rodada anterior, com a data dela. A troca por "Round 99" resolve, e a rodada fica vazia.
+  - **Os trocas de texto (`CONSERTA_TEXTO`) têm de ser aplicadas antes de limpar as datas.** A limpeza transforma "[Mar 2,3?]" em "[Mar 2]".
+  - **O cabeçalho "Semifinal [Jul 1]" não pode virar só a data** (a regra da `van-1` faz isso): o nome da etapa do Top-4 sai do título da seção.
+  - **2024/25: a página chama de "Premia Divisen 2024/25" a Premier League**, que é o 2º nível. A Super League é a seção de cima.
+- **Samoa, 2ª divisão (`sam-2`, 23/12):**
+  - **A virada de ano do leitor comum erra em 2010/11.** As rodadas não estão em ordem de data (Jan 12 na rodada 3, Oct 12 na rodada 4), então o `rsssf_oce.ler` vira o ano e não volta. O `importar.py` refaz o ano pelo mês: julho a dezembro no 1º ano. Não mexi no leitor comum.
+  - **Nota de jogo abandonado espalhada (samoa04, linhas 556-558).** A nota continua à direita dos dois jogos de baixo e sujava as notas deles. Corrigi pelo `TROCA`.
+  - **"n/p [neither showed]" é derrota para os dois.** A tabela de 2004 conta o jogo para os dois clubes.
+  - **Linhas "-." não são lidas por `linha_tabela`.** Valem para os excluídos de 2018 e os anulados de 2021 ("[record annulled]"); leio com o regex `_EXCLUIDO`.
+  - **O sufixo de time B vem antes ou depois do SC/FC.** Aparece como "Moataa B SC", "Vailima Kiwi FC B" e "BSL Vaitele Uta SC B": tiro SC/FC dos dois lados antes de separar o B.
+  - **Marcas da RSSSF de 2021 em diante.** "[P]" = recém-promovido, "[R]" = rebaixado da Premier, "[N]" = clube novo.
+  - **Time B ou principal: confira antes.** Veja se o clube está na sam-1 da mesma temporada; o "Lupe o le Soaga" de 2010/11 é o principal.
+  - **Copiar só as páginas usadas na leitura deixava as de "só o campeão" para trás.** O importador agora copia também essas e confere se a linha do campeão ainda diz o mesmo.
+- **Samoa Americana, 2ª divisão (`asa-2`, 23/12):**
+  - "Rounds 5 [Sep 15]" (2012, com "s") não é reconhecido como rodada: troque por "Round 5" antes de ler.
+  - "Rounds 7-9 not available" (2014) é lido como jogo ("Rounds" 7-9 "not available"): vira nota antes da leitura.
+  - As tabelas finais sem os gols, com só parte dos clubes ("Final Table" de 2014, "Final Ranking" de 2015), não são lidas pelo leitor comum. Elas entram à mão (`FINAL_MANUAL`).
+  - Clube excluído com os jogos anulados (Tafuna Jets em 2015): a página traz os placares, mas a tabela não os conta. Confira pela tabela antes de dar o placar como válido.
+- **Tonga, 2ª divisão (`tga-2`, 23/12):**
+  - O leitor comum descarta o jogo quando o nome do mandante tem apóstrofo nos 4 últimos caracteres ("Ahau'", "Ngele'ia"). Na tga-2, os apóstrofos viram U+02BC durante a leitura e voltam depois, para manter a grafia original nos `nomes_fonte`.
+  - "Round 5 [Oct 26/27]" não é data única: o jogo fica sem data, com a observação.
+  - "Other known result" herda a rodada de cima: zerada pelo `CORRIGE`.
+  - A tabela só com saldo ("+83", "-111") não é achada pelo leitor comum: lida pelo `_SALDO`.
+  - Em 2010/11 a RSSSF não marca os segundos times da First Division: um clube que também está na tga-1 na mesma temporada vira "B".
+  - O texto da federação traz "21<sup>st</sup>&nbsp;October" e aspas "‘": normalizar espaços e aspas antes de buscar.
+  - A disputa do 3º lugar de 2021 está escrita "Marist - Marist" na RSSSF: fica fora.

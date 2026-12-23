@@ -1,0 +1,57 @@
+"""Correções e decisões da coleta da liga de Port Vila (van-2), sempre com o motivo.
+
+- CONSERTA_TEXTO: (página, linha) -> (trecho, troca, motivo): texto da página trocado antes da leitura;
+- CORRIGE: (página, linha) -> ({campo: valor}, motivo), ou None para descartar o jogo;
+- REBAIXADOS: temporada -> {clube: motivo}, quando a tabela não marca "Relegated";
+- EXPLICACOES: temporada -> texto das divergências entre os jogos e a tabela que ficam (erro ou lacuna da própria página).
+"""
+from __future__ import annotations
+
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("vanuatu09", 239): ("[Sep-Nov]", "Round 99", "jogos de rodadas desconhecidas, entre setembro e novembro de 2009: sem isso "
+                                                  "o leitor os punha na 1ª rodada, com a data dela, e o \"Sep-Nov\" ia para os "
+                                                  "autores do jogo de cima"),
+    ("vanuatu09", 246): ("[date?]", "[date unknown]", "data desconhecida: sem isso o \"[date?]\" ia para os autores do jogo de cima "
+                                                      "e o jogo de baixo herdava a data anterior"),
+    ("vanuatu09", 272): ("[date?]", "[date unknown]", "data desconhecida: sem isso o \"[date?]\" ia para os autores do jogo de cima "
+                                                      "e o jogo de baixo herdava a data anterior"),
+    ("vanuatu09", 287): ("Moved Match [Mar 2]", "Round 99 [Mar 2]", "jogo remarcado, de rodada desconhecida (o leitor o punha "
+                                                                    "na 13ª)"),
+    ("vanuatu2018", 149): ("[Mar 2,3?]", "[Mar 2 or 3]", "dois dias possíveis: os jogos ficam sem data, com \"data: 2 ou 3/03\" "
+                                                         "na observação (antes ficavam com 02/03)"),
+}
+
+NOTAS: dict[tuple[str, int], str] = {
+    **{("vanuatu09", n): "rodada desconhecida (jogado entre setembro e novembro de 2009, RSSSF)" for n in (240, 241, 242, 243)},
+    ("vanuatu09", 288): "jogo remarcado (\"Moved Match\"), de rodada desconhecida",
+}
+
+CORRIGE: dict[tuple, tuple[dict, str] | None] = {
+    ("vanuatu2018", 154): ({"gm_of": 0, "gv_of": 3}, "W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a "
+                                                    "de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo "
+                                                    "(nota da página; a tabela final conta o 0-3)"),
+}
+
+_REFORMA = ("foi para a Premier League, o novo 2º nível de Port Vila, na reforma de 2024/25 (só os 6 primeiros formaram a "
+            "Super League; nota da RSSSF)")
+REBAIXADOS: dict[str, dict[str, str]] = {
+    "2009/10": {c: "caiu na repescagem com a 2ª divisão (\"Challengers Battle\", fora daqui; nota da RSSSF)"
+                for c in ("Seveners United", "Westtan Broncos")},
+    "2010/11": {"Yatel": "\"Relegated: Yatel FC\" (nota da RSSSF)"},
+    "2011/12": {"Teouma Academy": "\"Relegated: Teouma Academy\" (nota da RSSSF)"},
+    "2013/14": {"Yatel": "\"Yatel relegated\" (nota da RSSSF)"},
+    "2017/18": {"Siaraga Port Vila": "perdeu a repescagem com o Yatel, da 2ª divisão (0-1 e 2-2, fora daqui; nota da RSSSF)"},
+    "2018/19": {"Shepherds United": "caiu, provavelmente na repescagem (\"presumably after playoff against Shepherds, who were "
+                                    "relegated\", nota da RSSSF)"},
+    "2020/21": {"Seveners United": "perdeu a repescagem com o Mauriki, da 2ª divisão (2-5 e 0-1, fora daqui; nota da RSSSF)"},
+    "2024": {c: _REFORMA for c in ("Erakor Golden Star", "Pango Green Bird", "Tafea", "Seveners United", "Yatel")},
+}
+
+# notas da RSSSF em inglês -> observação em português
+TRADUZ: list[tuple[str, str]] = [
+    (r"^also reported (\d+-\d+)$", r"a RSSSF diz que também foi publicado \1"),
+    (r"^replay(; jogo repetido \(o primeiro foi suspenso\))?$", "jogo repetido"),
+    (r"^award of 3-0 revoked$", "o W.O. de 3-0 foi revogado: vale o placar de campo (RSSSF)"),
+]
+
+EXPLICACOES: dict[str, str] = {}

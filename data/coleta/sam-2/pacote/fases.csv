@@ -1,0 +1,9 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+2004,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único); o 1º é o campeão
+2010/11,1,Fase única,liga,,pontos_corridos,todos contra todos (turno e returno); o 1º é o campeão
+2014/15,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2016,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2018,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único); o 1º é o campeão
+2021,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2022,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2023,1,Fase de grupos,grupos,2,pontos_corridos,"dois grupos (Pool A com 9 clubes, Pool B com 8), sem final; os primeiros sobem"

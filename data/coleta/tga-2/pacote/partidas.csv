@@ -1,0 +1,62 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2009-0001,2009,Fase única,,,2009-06-20,,Nukuleka,Vaolongolongo,0,2,,,,,,,RSSSF,rsssf:tonga09:63,,
+2009-0002,2009,Fase única,,,2009-06-20,,Longoteme,Ha'amoko United,0,0,,,,,,,RSSSF,rsssf:tonga09:64,,
+2010-11-0001,2010/11,Fase regular,,6,2010-12-18,,Hakautapu,Houmakelikao,5,0,,,,,,,RSSSF,rsssf:tonga2011:135,,
+2010-11-0002,2010/11,Fase regular,,6,2010-12-18,,Popua,Kolofo'ou B,8,0,,,,,,,RSSSF,rsssf:tonga2011:136,,
+2010-11-0003,2010/11,Fase regular,,6,2010-12-18,,Lapaha,Manuka B,5,2,,,,,,,RSSSF,rsssf:tonga2011:137,,
+2010-11-0004,2010/11,Fase regular,,6,2010-12-18,,Longoteme B,Ha'amoko United B,1,0,,,,,,,RSSSF,rsssf:tonga2011:138,,
+2010-11-0005,2010/11,Fase regular,,6,2010-12-18,,Folaha,Halafuoleva,4,3,,,,,,,RSSSF,rsssf:tonga2011:139,,
+2010-11-0006,2010/11,Fase regular,,6,2010-12-18,,Navutoka,Veitongo,0,2,,,,,,,RSSSF,rsssf:tonga2011:140,,
+2010-11-0007,2010/11,Disputa do 3º lugar,,,2011-04-09,,Folaha,Navutoka,2,0,,,,,,,RSSSF,rsssf:tonga2011:145,,
+2010-11-0008,2010/11,Final,,,2011-04-09,,Veitongo,Popua,1,0,,,,,,,RSSSF,rsssf:tonga2011:148,,na prorrogação
+2013-14-0001,2013/14,Fase de grupos,A,5,,,Ngele'ia,Halafuoleva,2,0,,,,,,,RSSSF,rsssf:tonga2014:52,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0002,2013/14,Fase de grupos,A,5,,,Tokomololo,Fasi moe Afi,4,0,,,,,,,RSSSF,rsssf:tonga2014:53,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0003,2013/14,Fase de grupos,A,5,,,Kolomotu'a,Nukuleka,2,0,,,,,,,RSSSF,rsssf:tonga2014:54,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0004,2013/14,Fase de grupos,A,5,,,Maamaloa Boys,Popua,2,6,,,,,,,RSSSF,rsssf:tonga2014:55,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0005,2013/14,Fase de grupos,A,,,,Nukuleka,Maamaloa Boys,,,,,emp,,,,RSSSF,rsssf:tonga2014:58,,"empate sem placar conhecido (a RSSSF diz só que foi empate); sem rodada nem data na RSSSF (""Other known result"")"
+2013-14-0006,2013/14,Fase de grupos,B,5,,,Matalangifualu,Folaha,2,3,,,,,,,RSSSF,rsssf:tonga2014:74,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0007,2013/14,Fase de grupos,B,5,,,Longoteme,Longolongo,3,1,,,,,,,RSSSF,rsssf:tonga2014:75,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0008,2013/14,Fase de grupos,B,5,,,Lapaha,Manuka,0,5,,,,,,,RSSSF,rsssf:tonga2014:76,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2019-0001,2019,Quartas de final,,,,,Houmakelikao Steelers,Houmakelikao Zion,3,1,,,,,,,RSSSF,rsssf:tonga2019:156,,
+2019-0002,2019,Quartas de final,,,,,Nukuhetulu,Longolongo,6,1,,,,,,,RSSSF,rsssf:tonga2019:157,,
+2019-0003,2019,Quartas de final,,,,,Longoteme B,Kolomotu'a,1,0,,,,,,,RSSSF,rsssf:tonga2019:158,,
+2019-0004,2019,Quartas de final,,,,,Fua'amotu,'Ahau,1,3,,,,,,,RSSSF,rsssf:tonga2019:159,,
+2019-0005,2019,Semifinal,,,,,Houmakelikao Steelers,'Ahau,0,1,,,,,,,RSSSF,rsssf:tonga2019:162,,
+2019-0006,2019,Semifinal,,,,,Nukuhetulu,Longoteme B,3,0,,,,,,,RSSSF,rsssf:tonga2019:163,,
+2019-0007,2019,Final,,,,,Nukuhetulu,'Ahau,2,1,,,,,,,RSSSF,rsssf:tonga2019:166,,
+2021-0001,2021,Fase regular,,1,2021-10-02,,Ha'amoko United,Longoteme,4,1,,,,,,,RSSSF,rsssf:tonga2021:285,,
+2021-0002,2021,Fase regular,,1,2021-10-02,,Havelu,Halafuoleva,4,1,,,,,,,RSSSF,rsssf:tonga2021:286,,
+2021-0003,2021,Fase regular,,1,2021-10-02,,Longolongo,Hihifo Young Stars,1,0,,,,,,,RSSSF,rsssf:tonga2021:287,,
+2021-0004,2021,Fase regular,,1,2021-10-02,,Marist (Tonga),Nukuhetulu,2,1,,,,,,,RSSSF,rsssf:tonga2021:288,,
+2021-0005,2021,Fase regular,,2,2021-10-09,,Marist (Tonga),Halafuoleva,5,2,,,,,,,RSSSF,rsssf:tonga2021:291,,
+2021-0006,2021,Fase regular,,2,2021-10-09,,Havelu,Longoteme,2,0,,,,,,,RSSSF,rsssf:tonga2021:292,,
+2021-0007,2021,Fase regular,,2,2021-10-09,,Longolongo,Nukuhetulu,1,2,,,,,,,RSSSF,rsssf:tonga2021:293,,
+2021-0008,2021,Fase regular,,2,2021-10-09,,Ha'amoko United,Hihifo Young Stars,5,1,,,,,,,RSSSF,rsssf:tonga2021:294,,
+2021-0009,2021,Fase regular,,3,2021-10-16,,Marist (Tonga),Havelu,4,0,,,,,,,RSSSF,rsssf:tonga2021:297,,
+2021-0010,2021,Fase regular,,3,2021-10-16,,Longolongo,Halafuoleva,9,2,,,,,,,RSSSF,rsssf:tonga2021:298,,
+2021-0011,2021,Fase regular,,3,2021-10-16,,Ha'amoko United,Nukuhetulu,0,2,,,,,,,RSSSF,rsssf:tonga2021:299,,
+2021-0012,2021,Fase regular,,3,2021-10-16,,Longoteme,Hihifo Young Stars,3,0,,,awd,,,,RSSSF,rsssf:tonga2021:300,,W.O.: o Hihifo Young Stars não compareceu; placar dado 3-0
+2021-0013,2021,Fase regular,,4,2021-10-23,,Nukuhetulu,Longoteme,1,2,,,,,,,RSSSF,rsssf:tonga2021:303,,
+2021-0014,2021,Fase regular,,4,2021-10-23,,Ha'amoko United,Halafuoleva,3,0,,,awd,,,,RSSSF,rsssf:tonga2021:304,,W.O.: o Halafuoleva não compareceu; placar dado 3-0
+2021-0015,2021,Fase regular,,4,2021-10-23,,Longolongo,Marist (Tonga),2,1,,,,,,,RSSSF,rsssf:tonga2021:305,,
+2021-0016,2021,Fase regular,,4,2021-10-23,,Havelu,Hihifo Young Stars,5,1,,,,,,,RSSSF,rsssf:tonga2021:306,,
+2021-0017,2021,Fase regular,,5,2021-10-27,,Halafuoleva,Longoteme,0,7,,,,,,,RSSSF,rsssf:tonga2021:310,,
+2021-0018,2021,Fase regular,,5,2021-10-28,,Nukuhetulu,Hihifo Young Stars,2,1,,,,,,,RSSSF,rsssf:tonga2021:312,,
+2021-0019,2021,Fase regular,,5,2021-11-13,,Longolongo,Havelu,5,2,,,,,,,RSSSF,rsssf:tonga2021:314,,
+2021-0020,2021,Fase regular,,5,2021-11-13,,Marist (Tonga),Ha'amoko United,1,0,,,,,,,RSSSF,rsssf:tonga2021:316,,
+2021-0021,2021,Fase regular,,6,2021-11-13,,Halafuoleva,Hihifo Young Stars,3,3,,,,,,,RSSSF,rsssf:tonga2021:320,,
+2021-0022,2021,Fase regular,,6,2021-11-20,,Marist (Tonga),Longoteme,5,1,,,,,,,RSSSF,rsssf:tonga2021:322,,
+2021-0023,2021,Fase regular,,6,2021-11-20,,Havelu,Nukuhetulu,1,4,,,,,,,RSSSF,rsssf:tonga2021:323,,
+2021-0024,2021,Fase regular,,6,2021-11-20,,Ha'amoko United,Longolongo,0,2,,,,,,,RSSSF,rsssf:tonga2021:324,,
+2021-0025,2021,Fase regular,,7,2021-11-23,,Halafuoleva,Nukuhetulu,3,2,,,,,,,RSSSF,rsssf:tonga2021:328,,
+2021-0026,2021,Fase regular,,7,2021-11-27,,Havelu,Ha'amoko United,2,1,,,,,,,RSSSF,rsssf:tonga2021:330,,
+2021-0027,2021,Fase regular,,7,2021-11-27,,Longolongo,Longoteme,3,1,,,,,,,RSSSF,rsssf:tonga2021:331,,
+2021-0028,2021,Fase regular,,7,2021-11-27,,Hihifo Young Stars,Marist (Tonga),0,3,,,awd,,,,RSSSF,rsssf:tonga2021:332,,W.O.: o Hihifo Young Stars não compareceu; placar dado 0-3
+2021-0029,2021,Quartas de final,,,2021-12-04,,Nukuhetulu,Longoteme,4,0,,,,,,,RSSSF,rsssf:tonga2021:350,,
+2021-0030,2021,Quartas de final,,,2021-12-04,,Longolongo,Hihifo Young Stars,3,0,,,awd,,,,RSSSF,rsssf:tonga2021:351,,W.O.: o Hihifo Young Stars não compareceu; placar dado 3-0
+2021-0031,2021,Quartas de final,,,2021-12-04,,Marist (Tonga),Halafuoleva,3,0,,,,,,,RSSSF,rsssf:tonga2021:352,,
+2021-0032,2021,Quartas de final,,,2021-12-04,,Havelu,Ha'amoko United,1,4,,,,,,,RSSSF,rsssf:tonga2021:353,,
+2021-0033,2021,Semifinal,,,2021-12-11,,Longolongo,Ha'amoko United,,,,,wo,,,,RSSSF,rsssf:tonga2021:356,,vitória do Ha'amoko United sem placar conhecido (a RSSSF diz só quem venceu)
+2021-0034,2021,Semifinal,,,2021-12-11,,Marist (Tonga),Nukuhetulu,,,,,wo,,,,RSSSF,rsssf:tonga2021:357,,vitória do Nukuhetulu sem placar conhecido (a RSSSF diz só quem venceu)
+2021-0035,2021,Final,,,2021-12-18,,Nukuhetulu,Ha'amoko United,,,,,wo,,,,RSSSF,rsssf:tonga2021:363,,vitória do Nukuhetulu sem placar conhecido (a RSSSF diz só quem venceu)
+2023-0001,2023,Final,,,2023-10-21,,Ha'amoko United,Longoteme,4,2,,,,Loto-Tonga Football Centre,,,federação (tongafootball.to),tongafootball.to:rising-star-scores-hat-trick-to-win-haamoko-the-mens-division-ii-competition-2023,"Nikolasi Vakatapu 15, Toni Kendler 20, Toni Kendler, Toni Kendler; Viliami Taula 12, 'Atu Fili pen","pelo site da federação (tongafootball.to); 2-2 no intervalo; o gol do Vakatapu ""3 minutos"" depois do 1º do Longoteme (12'); o pênalti do Fili no fim do 1º tempo e os dois gols do Kendler no 2º tempo, sem o minuto"

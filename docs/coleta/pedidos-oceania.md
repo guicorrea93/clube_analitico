@@ -942,3 +942,316 @@ clubes novos -> OK`; `nzl-copa: 98 edições, 8360 jogos, 1 clubes novos -> OK`.
    United x Tauranga City (mantidos separados, como na nzl-copa).
 8. **Próxima competição:** a fase 3 dos outros países, com os escopos já pesquisados
    (`coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`), depois do ok do Guilherme.
+
+## Recado de fim de coleta — fij-2 — 23/12/2026
+
+1. O que foi feito: a 2ª divisão de Fiji (o 2º nível da liga dos distritos), 26 edições (1985, 1986, 1998, 1999,
+   2003-2010, 2013-2026), 526 jogos, 1.617 gols (17 com autor), 18 clubes (9 novos). As zonas são os grupos da
+   1ª fase; as finais de zona, o triangular/quadrangular e a final nacional são as fases seguintes. Jogos completos
+   em 2013 e de 2019 a 2026, menos 2022. Fontes: RSSSF (as páginas da fij-1), a plataforma de resultados da
+   federação e da OFC (2019 Vanua Levu, 2020, 2025, 2026; em 2024, hora e estádio) e a Wikipédia (matriz de Viti
+   Levu de 2019; vencedores das zonas).
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. Teste de carga: fij-2: 26 edições, 526 jogos, 9 clubes novos -> OK.
+4. Pedidos ao banco e ao painel: carregar a fij-2; tipo "liga", nível 2, país FIJ; menu "Fiji · 2ª divisão"
+   (rótulo "Fijiano 2ª divisão"). Nenhum país novo. Os 9 clubes novos não têm escudo.
+5. Decisões:
+   - do escopo (aprovado em 23/12): as 26 edições; zonas como grupos e a final nacional; a repescagem com o último
+     da 1ª fora (só na observação); 2013 = Dreketi (sem acesso), 2021 = Tailevu Naitasiri (sem final), 2018 = Nasinu
+     (só o campeão), 2004 = Tailevu Naitasiri (no tribunal), 1999 = Nadroga (o Rewa também subiu); os clubes pelo
+     clubes_fij.py; Tailevu North = Northland Tailevu, separado do Tailevu Naitasiri; ficam fora o IDC, o Battle of
+     the Giants, o campeonato de clubes de 2005 e o "Second Level Tournament" de 2004;
+   - novas (minhas):
+     a) 2003: "Naitasiri" = Tailevu Naitasiri e "Tailevu" = Tailevu North;
+     b) cinco jogos em que a tabela publicada conta outro placar viraram "awd" com o placar da tabela (o de campo
+        na observação): 2019 Bua 3-2 Seaqaqa vale 0-3; 2019 Tailevu Naitasiri 0-1 Tailevu North vale 3-0;
+        2020 Rakiraki 2-3 Tavua vale 3-0; 2025 Nadogo 2-3 Dreketi vale 0-0; 2025 Seaqaqa 1-1 Taveuni vale 3-0;
+     c) 2019 Dreketi x Bua: W.O. 3-0, pela Wikipédia;
+     d) 2021 Dreketi x Nadogo ("possibly cancelled"): n/p;
+     e) 1998: 3 pontos por vitória;
+     f) 2026: ficam os placares dos jogos, mesmo com 5 linhas da tabela sem fechar.
+6. O que não deu: os 9 anos só com a repescagem e os anos sem nada; jogos das zonas de 1985, 1986, 1998,
+   2004-2006, 2014-2017 e 2022; parte dos jogos de 1999, 2003 e 2007-2010; Vanua Levu de 2007-2009 só com o
+   vencedor; 10 jogos da RSSSF sem placar; público, cartões e artilheiros (a plataforma tem os das zonas).
+7. Onde a revisão deve olhar primeiro: os cinco "awd" deduzidos das tabelas (item 5b); as divergências de 2026; a
+   identidade de 2003; 2018 (Nasinu só por "Promoted") e 2021 (campeão sem final).
+8. Próxima competição: a próxima da fase 3, pelo ranking.
+
+## Recado de fim de coleta — ncl-2 — 23/12/2026
+
+1. **O que foi feito.** A ncl-2 é a Promotion d'Honneur, o 2º nível da Nova Caledônia, de 2002 a 2026 (sem 2011, 2012, 2021, 2024 e 2025), em duas partes no mesmo pacote. Uma edição por temporada, com os nomes da ncl-1.
+   - **Grupos da fase "Promotion d'Honneur":** PH Nord e PH Sud, ou a PH Grande Terre única em 2013-2015; o Championnat des Îles; e as PH de Lifou, Maré e Ouvéa em 2022 e 2026.
+   - **"Barragem":** fase final com a Super Ligue em 2016, 2018, 2019, 2022 e 2023.
+   - **"Playoff das PH":** 2ª fase de 2020.
+   - Nenhuma edição tem campeão (D-31).
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. **Teste de carga:** `ncl-2: 21 edições, 1288 jogos, 28 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel.**
+   - Carregar a competição nova ncl-2: tipo "liga", nível 2, país NCL (Nova Caledônia, já existe), menu "Nova Caledônia · 2ª divisão", rótulo "Neocaledônio 2ª divisão".
+   - São 28 clubes novos e nenhum país novo.
+   - Todas as edições estão sem campeão e sem classificação; o 1º de cada grupo está em `tabelas_publicadas`.
+   - 2013 e 2015 não têm jogos (só promovidos). 2019 e 2023 têm só a barragem.
+5. **Decisões.**
+   - **Do escopo (aprovado em 23/12):**
+     - 2002-2026, fora 2011, 2012, 2021, 2024 e 2025;
+     - grupos regionais em paralelo; barragem como fase final; playoffs de 2020 como 2ª fase;
+     - sem campeão (D-31);
+     - ilhas como grupos só em 2022 e 2026; Lifou fora até 2011;
+     - pontuação 4-2-1, e 3-1-0 na PH Nord de 2022 e 2026;
+     - tabelas só com o topo entram sem conferência;
+     - times B à parte; clubes pela ncl-copa;
+     - fora: antes de 2002, o 3º nível e as copas.
+   - **Novas, minhas:**
+     - 2019 (Lifou, Maré) e 2020 (jogos das ilhas antes do Championnat des Îles) ficam só na observação, porque a recomendação limitou as ilhas a 2022 e 2026.
+     - Promovidos sem posição conhecida entram na tabela com posição vazia (2013, 2015, 2016); os "winners" de 2018, 2019 e 2023 entram em 1º.
+     - 2015 vai num grupo "PH Grande Terre", porque a RSSSF não diz se a PH foi única.
+     - O Championnat des Îles, que é mata-mata, entra como grupo, com a etapa na observação e sem rodada.
+     - 2016, 2018 e 2020 têm `ano_fim` 2017, 2019 e 2021 (jogos do ano seguinte).
+     - "bt"/"lt" viram "wo" sem gols e "drw" vira "emp".
+     - Jogo anulado vira "n/p" com o placar de campo na observação.
+     - "n/p [awarded 3-0, X dns]" vira "awd" 3-0; "[probably awarded 3-0]" fica "n/p".
+     - As tabelas parciais de 2010 servem só para a conferência e não entram no pacote.
+     - A tabela da PH Sud de 2026 entra mesmo sendo de 01/12.
+     - Corrigi um erro de digitação da RSSSF: o Boulouparis de 2009 aparece com 9-2-10 e a conta de jogos e pontos dá 9-2-7.
+     - **Identidade dos clubes:**
+       - "AS Wet"/"AS Wetr" da PH Sud até 2010 = AS Wet (a separação da copa); a partir de 2013 é o AS Wetr.
+       - O "AS Auteuil" de 2007/08 = FC Auteuil.
+       - Ficam à parte: FC Thuahaïck (do SC Thuahaïck), Frégate Nakéty, UF Païta, ESN (do Entente du Sud) e "OC Hmeleck (Lifou)" (do OC Hmeleck de Nouméa).
+       - Juntei: AS Lito com FC Lito Gaitcha ("FC Lito"); AS Weneky com Wénéki; ES Nengone com CS Nengone; Olympique Nea com Olympique Nouméa; Tonnerre Tchami com Tonnerre de Tchamba; FC Mahamate com AS Mahamaté.
+6. **O que não deu para coletar.**
+   - Nenhuma fonte tem 2011, 2012, 2021, 2024 e 2025.
+   - Faltam os jogos sem placar ("-", "ppd") de 2002 a 2010 e as rodadas 4 a 18 de 2010.
+   - De 2013 a 2025 não há jogos da PH Nord e da PH Sud (nem em 2026).
+   - Há só o topo das tabelas finais de 2003/04 a 2007/08, e a PH Nord de 2006/07 e 2007/08 não tem tabela final.
+   - A PH Maré de 2022 só tem os nomes dos clubes.
+   - Não há autores de gols, cartões nem público.
+7. **Onde a revisão deve olhar primeiro.**
+   - **AS Wet x AS Wetr:** pode ser um clube só; a RSSSF de 2007/08 escreve "AS Wet [aka AS Wetr]".
+   - **ncl-copa 2022 (não mexi):** a copa põe no OC Hmeleck de Nouméa o jogo da fase de Lifou ("OC Hmeleck 0-1 SJB Hnathalo").
+   - **Identidades sem fonte:** ESN, FC/SC Thuahaïck, ES/CS Nengone, Wénéki e FC Lito.
+   - **2002 Nord:** a nota da RSSSF diz que subiu o FC Koh "em 2º", mas a tabela o põe em 3º.
+   - **2002/03 Sud:** o campeão da RSSSF é o Gaïtcha, 2º na tabela.
+   - **2005/06:** o Gaïtcha aparece com 13+4+2 jogos, que não dá 17.
+   - **2026 Lifou:** a tabela não bate com os jogos (10 gols).
+   - **A pesquisa de 22/12 superestimou a cobertura:** 2002/03 tem 55 jogos com resultado, não ~150; 2003/04 só tem tabelas parciais; a PH Nord de 2007/08 não tem tabela final.
+8. **Próxima competição:** a próxima da fase 3, pelo ranking.
+
+## Recado de fim de coleta — tah-2 — 23/12/2026
+
+1. **O que foi feito:** a 2ª divisão de Tahiti, de 1965 a 2025/26, com estas partes:
+   - os anos só com o campeão ou o promovido: 1965, 1968, 1985, 1999/00, 2001/02 e 2002/03;
+   - as tabelas de 1969-1971, 2015/16 e 2016/17;
+   - os jogos da RSSSF de 2005/06 a 2014/15 e os da FTF de 2017/18 a 2025/26;
+   - os playoffs mistos e as barragens com a 1ª divisão, como fase final;
+   - os campeões batem com a Wikipédia, salvo nos anos em que ela põe o campeão de Mooréa.
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. **Teste de carga:** `tah-2: 31 edições, 1803 jogos, 11 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar a tah-2: tipo "liga", nível 2, país TAH (Taiti), menu "Taiti · 2ª divisão";
+   - não há país novo, então não há bandeira a baixar;
+   - pôr a tah-2 no `documentar.py` (LIGAS, PAIS e PENDENCIAS), que não é meu.
+5. **Decisões do escopo (a recomendação da pesquisa, aprovada em 23/12):**
+   - só a ilha de Tahiti, de 1965 a 2025/26, numa parte só. Mooréa e as outras ilhas ficam fora, como a 3ª divisão e as copas;
+   - o campeão é o 1º da tabela, mesmo quando é time B sem direito ao acesso. O Tefana B foi campeão em 2014/15, 2015/16, 2022/23 e 2024/25, com o promovido na observação;
+   - times B e 2 são clubes à parte, com o sufixo "B";
+   - 2019/20: o Excelsior é campeão pela média de pontos da RSSSF, e a edição leva "jogos incompletos";
+   - de 2017/18 em diante a FTF é a fonte principal, também em 2023/24.
+   
+   **Decisões novas minhas** (onde a pesquisa não dizia nada, escolhi a opção mais conservadora):
+   - sem campeão (D-31) em 2003/04 (só os dois promovidos), 2004/05 (só o líder no meio da temporada, mais um jogo) e 2011/12 (só a tabela do playoff misto);
+   - nos anos com playoff misto, o campeão é o 1º da fase só da 2ª divisão. A classificação segue a fase regular, reordenada pelo grupo do rebaixamento ou play-down e, em 2020/21, pelo play-in;
+   - as barragens com a 3ª divisão (1969-1971 e 2016/17) entram também, como fase final;
+   - os jogos dos clubes que desistiram entram como "n/p", com o placar de campo na observação: Teva FC em 2018/19, Vaiete em 2019/20, Mataiea B e Pirae B em 2021/22, Pirae B em 2022/23;
+   - 2021/22: o Arue x Dragon B de 08/04 foi jogado de novo em 07/05 e fica "n/p";
+   - 2021/22: o Vaiete x Arue de 03/07 vale, pela FTF, embora a RSSSF diga que foi anulado;
+   - 2022/23: o Arue x Manu-Ura que a RSSSF diz anulado vale, pela FTF;
+   - "A.S.P.T." (1969-1971) é o AS PTT, porque a RSSSF escreve "aka A.S. Postes";
+   - 1965 sai com o top-3 sem números;
+   - as rodadas com intervalo de datas ficam sem data, com o intervalo na observação.
+6. **O que não deu para coletar:**
+   - não há fonte para 1948-1964, 1966-1967, 1972-1984, 1986-1998/99, 2000/01 e 2010/11;
+   - faltam os jogos de 1965-1985, 1999/00-2004/05, 2011/12, 2015/16 e 2016/17;
+   - a fase 2 de 2013/14 só tem a tabela de 1º de maio, e a Super Ligue Vini de 2012/13 parou antes do fim;
+   - os 2 jogos de 2019/20 parados pela covid ficaram sem placar;
+   - faltam os autores dos gols da FTF: o "Top Buteurs" lista o clube-mãe, não o time B. Faltam também hora, público e cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - os anos do Tefana B campeão;
+   - 2008/09, em especial o Roniu x Arue com derrota para os dois;
+   - 2021/22 e 2022/23 (os jogos anulados e a diferença com a RSSSF);
+   - os jogos dos clubes que desistiram, marcados "n/p";
+   - em 2023/24, o "Mira x Vénus B" da RSSSF, que na FTF é Mira x Excelsior;
+   - o nome de fonte "AS TEFANA" da FTF (2018-2020) aponta para o Tefana B.
+8. **Próxima competição:** a próxima da fase 3, pelo ranking.
+
+**Achado fora das minhas pastas (não mexi):** na tah-copa, o "ASPT" de 1969/70 ficou como clube à parte, mas é o AS PTT (tahiti69, linha 270; tahiti70, linha 289).
+
+## Recado de fim de coleta — van-2 — 23/12/2026
+
+1. O que foi feito: van-2 = a 1ª divisão da liga de Port Vila (PVFA Premia Divisen; Super League desde 2024/25), 2º nível
+   do país (alimenta o nacional, a van-1), de 2009/10 a 2025/26: 17 edições, uma por título da lista da RSSSF; 1.011 jogos
+   (22 do Top-4), 3.201 gols (107 com autor), 20 clubes (10 novos). Jogos completos em 15 edições; 2009/10 com 27 dos 55
+   jogos; 2011/12 só a tabela. A soma dos jogos fecha com a tabela publicada em todas as edições completas.
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. Teste de carga: "van-2: 17 edições, 1011 jogos, 10 clubes novos -> OK".
+4. Pedidos ao banco e ao painel: carregar a van-2, com tipo "liga", nível 2, país VAN (Vanuatu), menu "Vanuatu · 2ª divisão",
+   rótulo "Vanuatuense 2ª divisão". A fase "Desempate da vaga (Top-4)" (2016 a 2019/20) fica fora da tabela e da Corrida,
+   pela regra do nome "Desempate...". 10 clubes já estão no banco pela van-1 (mesmos nomes); 10 são novos.
+5. Decisões.
+   Do escopo (aprovadas em 23/12):
+   - opção A: só a 1ª de Port Vila, de 2009/10 a 2025/26;
+   - campeão pela lista da RSSSF (temporada regular; é sempre o 1º da tabela da página);
+   - Top-4 como fase à parte, sem mudar o campeão;
+   - repescagens fora;
+   - a Super League é a mesma competição;
+   - 1975-2009 fica para a fase 4; a 2ª divisão de Port Vila fica fora;
+   - edições com o nome do título da página ("2016", "2017", "2017/18", "2024", "2024/25");
+   - 3-1-0; tabelas como publicadas.
+   Novas, minhas:
+   - "Siaraga Port Vila" é um clube à parte do Siaraga de Luganville da van-1 (a RSSSF de 2006 tem os dois no mesmo ano);
+   - o Top-4 ganhou o nome "Desempate da vaga (Top-4)": em 2016 é liga (turno único, com tabela); de 2017 a 2019/20 é
+     mata-mata, com a etapa na observação;
+   - "bt"/"lt" viram W.O. sem gols ("wo"), como na tuv-1 (2009/10 e 2018/19);
+   - abandonado e jogado de novo = "abd" + o replay; anulado = "n/p" + o replay;
+   - "rebaixado" para quem a tabela marca "Relegated" e quem a nota da página dá como rebaixado, também na repescagem
+     (2009/10, 2010/11, 2011/12, 2013/14, 2017/18, 2018/19, 2020/21);
+   - 2024: o 7º ao 11º ficam "rebaixado", porque foram para a Premier League (o novo 2º nível de Port Vila) na reforma;
+   - 2017/18: o W.O. Erakor x Shepherds fica 0-3 (a decisão de 17/05), não o 0-1 da nota.
+6. O que não deu para coletar: metade de 2009/10; os jogos de 2011/12; quase todos os autores; artilheiros, cartões,
+   estádio e público. Sem segunda fonte independente do campeão (o ogol "Liga Vanuatu", 1748, não foi baixado; a lista da
+   Wikipédia tem títulos trocados). Escudos sem a grafia do ogol.
+7. Onde a revisão deve olhar primeiro:
+   - Siaraga Port Vila x Siaraga (Luganville);
+   - os rebaixados de 2024 por causa da reforma;
+   - as datas das temporadas de mais de um ano civil: 2019/20, 2021/22 e 2022/23 (de uma linha da página em diante, tudo
+     no ano final);
+   - 2017/18: título no saldo, depois de o W.O. passar a 0-3.
+8. Próxima competição: a próxima da fase 3, pelo ranking.
+
+## Recado de fim de coleta — sam-2 — 23/12/2026
+
+1. O que foi feito: a sam-2, o 2º nível de Upolu (Division Two em 1984; Division One/First Division de 2001 a 2013;
+   Upolu First Division de 2014/15 a 2023), pelo escopo aprovado em 23/12 (a recomendação da pesquisa de 22/12). São 13
+   edições (1984, 2001, 2004, 2010/11, 2012/13, 2014/15, 2016, 2017, 2018, 2020, 2021, 2022, 2023), 288 jogos, 1.373
+   gols e 49 clubes (24 novos, quase todos times B). Jogos completos em 2004 (45), 2010/11 (123 disputados; 9 não foram
+   jogados) e 2018 (120, 16 decididos na mesa); as três tabelas fecham com os jogos. 2023 fica sem campeão (D-31), com
+   as tabelas dos dois grupos.
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. Teste de carga: "sam-2: 13 edições, 288 jogos, 24 clubes novos -> OK" (sem clubes apagados e sem homônimo).
+4. Pedidos ao banco e ao painel: carregar a sam-2: tipo "liga", nível 2, país SAM (Samoa), menu "Samoa · 2ª divisão"
+   (rótulo "Samoano 2ª divisão"). Não há país novo (bandeira de Samoa já existe).
+5. Decisões:
+   Do escopo (aprovadas): as 13 edições; campeão pelo 1º da tabela em 2014/15 (Vaiusu), 2016 (Togafuafua, pelo saldo)
+   e 2022 (Moata'a); 2021 pela tabela revisada (Lepea), com a original (Moaula 1º) na observação; 2023 com os dois
+   grupos e sem campeão; 2020 com o "Lupe ole Soaga B" pelo Samoa Observer; times B e C à parte; playoffs de acesso só na
+   observação; clubes com os nomes da sam-1; 3-1-0.
+   Novas, minhas:
+   a) 2017 e 2020 entram com a ordem do topo como classificação sem números (campeão, vice e os outros), como a aia-1;
+      2001 só com o campeão (a RSSSF dá os outros 3 dos 4 primeiros sem ordem: na observação);
+   b) 2004 "Vikings n/p Togafuafua [neither showed]" = derrota para os dois ("awd", sem gols), como a tabela conta;
+      "Vaitoloa 2-3 Maagao" abandonado, com o resultado mantido; os W.O. de 2004 sem gols ("no goals are awarded");
+   c) 2010/11 não leva "jogos incompletos": os 9 que faltam não foram disputados e a tabela fecha;
+   d) 2018: os três excluídos (Adidas B, Marist Saint Joseph, Togafuafua B) em 14º a 16º, com a nota; 2021: o USP B,
+      o Alamagoto e o Sogi B (resultados anulados) só na tabela publicada, sem posição e fora da classificação
+      (num_clubes 12);
+   e) "acesso" só onde a página diz "Promoted" (2017 Moata'a; 2022 Alamagoto, Lotopa e Togafuafua);
+   f) "Moamoa Roosters" (2018) = One Way Wind e "One Way Win" (2010/11) = One Way Wind, pela regra da sam-1; "YVAM"
+      (2014/15) = YWAM; "Marist Saint Joseph" (aka Marist Brothers) como clube novo, sem juntar com nenhum Marist;
+      o "Lupe o le Soaga" de 2010/11 é o time principal (não estava na 1ª divisão);
+   g) 1984 sem pontuação (só o campeão); o artilheiro de 2020 (Fredly Nipiko, do USP, sem o número de gols) só na
+      observação.
+6. O que não deu para coletar: os jogos de 2014/15, 2016, 2021, 2022 e 2023; as tabelas de 1984, 2001, 2012/13, 2017 e
+   2020; as temporadas sem nada na RSSSF (1985-1999, 2006, 2009/10, 2011/12, 2013/14, 2019, 2024-2026); os anos só com
+   fragmentos (fora pelo escopo); os playoffs de acesso; autores, cartões, estádio e público. Segunda fonte do campeão só
+   em 2018 (Samoa Observer).
+7. Onde a revisão deve olhar primeiro: 2020 (campeão só pelo jornal, e a leitura de time B); a tabela de 2016 (saldo
+   absurdo do Vaitele-Uta B e uma derrota a mais); a de 2014/15 (12 clubes com 10 jogos); a identidade do One Way Wind
+   / Moamoa Roosters em 2018; e se o Lion of Judah (3º em 2020 pelo jornal) é o mesmo "clube novo" da Premier de 2021.
+8. Próxima competição: a próxima da fase 3, pelo ranking.
+
+## Recado de fim de coleta — asa-2 — 23/12/2026
+
+1. **O que foi feito:** a `asa-2` (Segunda Divisão Samoano-Americana) é a Division 2 da FFAS Senior League, de 2012 a 2015, a única 2ª divisão nacional que o país teve. São 4 edições e 102 jogos, todos da RSSSF (páginas copiadas da asa-1).
+   - 2012 e 2013 estão completas, e a tabela final fecha com os jogos.
+   - O playoff de acesso de 2013 entra como fase da asa-2: Vaiala Tongan 3-1 Black Roses, com data aproximada de 14/12.
+   - 2014 e 2015 entram como "jogos incompletos".
+   - Os clubes são os da asa-1, sem nenhum novo.
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. **Teste de carga:** `asa-2: 4 edições, 102 jogos, 0 clubes novos -> OK`. Nenhum clube apagado e nenhum homônimo. As tabelas fecham com os jogos: as finais de 2012 e 2013, a de 2014 depois da 6ª rodada e a de 2015 depois da 4ª.
+4. **Pedidos ao banco e ao painel:** carregar a `asa-2`, com tipo "liga", nível 2, país ASA (Samoa Americana) e menu "Samoa Americana · 2ª divisão". O rótulo é "Samoano-Americano 2ª divisão". Não há país novo nem bandeira para baixar.
+5. **Decisões**
+   - **Do escopo (aprovado em 23/12):**
+     - as 4 edições;
+     - 2014 e 2015 como "jogos incompletos";
+     - o playoff de 2013 como fase "Desempate da promoção (contra a 1ª divisão)";
+     - o playoff de 2012 só na observação, porque não tem placar;
+     - os clubes e os times B como na asa-1.
+   - **Novas, minhas (a opção mais conservadora):**
+     - 2015: os 2 jogos que o Tafuna Jets jogou (3-0 no Black Roses e 2-3 para o Green Bay) ficam "n/p", com o placar de campo na observação. A tabela da página não os conta, por causa da exclusão do Tafuna Jets.
+     - 2015: os 2 W.O. do Tafuna Jets também ficam "n/p", com a nota.
+     - "bt"/"lt" viram W.O. sem gols (`wo`), como na tuv-1.
+     - As tabelas do meio da temporada (2014 e 2015) ficam fora das tabelas publicadas, mas foram conferidas com os jogos.
+     - A classificação de 2014 e 2015 é a da página: só os números que ela dá. Os dois excluídos de 2015 ficam em 4º e 5º, com a nota.
+     - O jogo de 07/11/2015 fica sem rodada.
+6. **O que não deu para coletar:**
+   - os jogos do playoff de acesso de 2012;
+   - as rodadas 7 a 9 de 2014;
+   - a 2ª metade de 2015;
+   - os números completos das tabelas finais de 2014 e 2015;
+   - autores dos gols, cartões, estádios e público.
+7. **Onde a revisão deve olhar primeiro:**
+   - A classificação final de 2015: o Pago Youth tem 12 pontos, mas perdeu do Black Roses ("bt"), e o formato da 2ª metade não é conhecido.
+   - Os "n/p" de 2015.
+   - A data aproximada do playoff de 2013.
+   - Um achado sobre a asa-1, onde não mexi:
+     - o Vaitogi United foi 6º da Divisão 1 em 2012, fora da zona do playoff, mas jogou a Divisão 2 em 2013;
+     - o Pago Youth B foi 8º e continuou na Divisão 1;
+     - o Kiwi Soccers sumiu.
+8. **Próxima competição:** a próxima da fase 3, pelo ranking.
+
+## Recado de fim de coleta — tga-2 — 23/12/2026
+
+1. **O que foi feito:** a 2ª divisão de Tonga (`tga-2`), uma competição só, com o nome de cada ano:
+   - First Division em 2009 e 2010/11;
+   - Division 1 em 2013/14, sem campeão (D-31), com as tabelas parciais de 26/10;
+   - Division I em 2019;
+   - Division II da 2ª etapa em 2021;
+   - Men's Division II em 2023, só a final, pela federação.
+   - Campeões: Longoteme, Veitongo, Nukuhetulu, Nukuhetulu e Ha'amoko United.
+   - Ao todo: 6 edições, 61 jogos, 228 gols e 35 clubes.
+2. **Commit:** "Coleta Oceania: fase 3, sete segundas divisões (fij-2, ncl-2, tah-2, van-2, sam-2, asa-2, tga-2)", um só para as sete.
+3. **Teste de carga:** `tga-2: 6 edições, 61 jogos, 18 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `tga-2` com tipo "liga", nível 2, país TGA e menu "Tonga · 2ª divisão".
+   - País novo: nenhum.
+5. **Decisões**
+   - Do escopo aprovado:
+     - Escopo A com as 6 edições.
+     - O Veitongo de 2010/11 é o clube da vila, separado do Lotoha'apai United.
+     - 2013/14 entra sem campeão, só com as tabelas parciais.
+     - Uma competição só, com o nome de cada ano.
+     - Segundos times à parte e os nomes da tga-1.
+     - Tuvalu e Kiribati ficam de fora.
+   - Novas, minhas:
+     - Em 2010/11, Kolofo'ou, Manuka, Longoteme e Ha'amoko viraram "B", porque o 1º time deles jogava a Premier na mesma temporada (regra automática no código).
+     - O "(2nd)" da RSSSF em 2019 virou "B".
+     - "Navutoka Punjas" = Navutoka.
+     - "Warlord"/"Warlords" (2013/14) = Ngele'ia.
+     - "Houmakelikao Steeler" e "Houmakelikao Zion" ficaram como dois clubes novos, separados entre si e do Houmakelikao.
+     - "Hihifo Young Stars" fica separado do Hihifo Gents (que é o Fahefa).
+     - Classificação: campeão e vice pela final, depois os eliminados do mata-mata ordenados pela tabela, com os números da fase regular. 2009 tem só os 3 primeiros e 2010/11 só os 4 do mata-mata.
+     - Na final de 2023, o minuto 15 do Vakatapu foi deduzido do texto ("3 minutos" depois do 12'). O pênalti do Fili e dois gols do Kendler ficaram sem minuto.
+     - Os jogos de 2013/14 ficaram sem data ("26 ou 27/10").
+     - Os W.O. com "awarded 3-0" entram como `awd` 3-0. As vitórias "bt"/"lt" entram como `wo`, sem placar.
+6. **O que não deu para coletar:**
+   - 2009: quase todos os jogos e o playoff de acesso.
+   - 2010/11: as rodadas 1 a 5 e 7 em diante, e as semifinais.
+   - 2013/14: o resto da temporada e o campeão.
+   - 2019: os 90 jogos da fase regular e as datas do playoff.
+   - 2021: os placares das semifinais e da final, e o 3º lugar.
+   - Em geral: cartões e público.
+7. **Onde a revisão deve olhar primeiro:**
+   - Os segundos times de 2010/11.
+   - "Warlords" = Ngele'ia.
+   - Os dois Houmakelikao de 2019.
+   - A tabela de 2019, que só traz o saldo e não fecha.
+8. **Próxima competição:** a próxima da fase 3, pelo ranking.

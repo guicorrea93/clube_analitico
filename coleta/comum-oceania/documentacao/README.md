@@ -28,7 +28,14 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 5dd5645e | 0 | [tga-copa](tga-copa.md) |
 | Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | 47bf8c84 | 0 | [tuv-1](tuv-1.md) |
 | Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | 823027d5 | 0 | [kir-1](kir-1.md) |
-| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 246 | 20 / 37 | não | 0403fba9 | 0 | [nzl-2](nzl-2.md) |
+| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 246 | 20 / 37 | não | 4acc7d5d | 0 | [nzl-2](nzl-2.md) |
+| 2ª Divisão Fijiana | 26 (1985–2026) | 3 | 526 | 17 | 0 | 18 | 12 / 1 | não | — | 0 | [fij-2](fij-2.md) |
+| Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 2 | 1288 | 0 | 0 | 108 | 5 / 3 | não | — | 0 | [ncl-2](ncl-2.md) |
+| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1803 | 169 | 0 | 48 | 17 / 0 | não | — | 0 | [tah-2](tah-2.md) |
+| Liga de Port Vila | 17 (2009/10–2025/26) | 1 | 1011 | 107 | 0 | 20 | 15 / 0 | não | — | 0 | [van-2](van-2.md) |
+| Segunda Divisão Samoana | 13 (1984–2023) | 10 | 288 | 0 | 0 | 49 | 3 / 0 | não | — | 0 | [sam-2](sam-2.md) |
+| Segunda Divisão Samoano-Americana | 4 (2012–2015) | 0 | 102 | 0 | 0 | 13 | 4 / 0 | não | — | 0 | [asa-2](asa-2.md) |
+| Segunda Divisão Tonganesa | 6 (2009–2023) | 0 | 61 | 6 | 0 | 35 | 1 / 0 | não | — | 0 | [tga-2](tga-2.md) |
 
 ## Pendências de todas as competições
 
@@ -122,6 +129,27 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **nzl-2:** Sem os jogos: Central League 1978-1979, Southern League 1970-1979 (salvo o playoff de 1974), a zona Sul de 1984, Canterbury e Nelson 2023-2025 (só a tabela); fora Canterbury e Nelson de 2022 e 2026 (só o campeão, na observação); o playoff de acesso de 1983-1985 e 1991 (sem os jogos na fonte).
 - **nzl-2:** 2000: campeão o Caversham, vencedor da série entre os campeões de zona, que depois perdeu o jogo de acesso para o Metro (último da liga nacional): confirmado pelo Guilherme em 23/12.
 - **nzl-2:** Achados para decidir (não mexidos): a nzl-copa junta FC Nelson e Nelson Suburbs; "Woolston Working Mens Club" (nzl-2) x "Woolston" (nzl-1, nzl-copa); Queenstown x Queenstown Rovers, Red Sox x Red Sox Riverside x Red Sox Manawatu, Tauranga City United x Tauranga City, separados como na nzl-copa.
+- **fij-2:** 26 edições (1985, 1986, 1998, 1999, 2003-2010, 2013-2026): zonas como grupos e a final nacional; a repescagem com o último da 1ª só na observação; fora os 9 anos só com a repescagem.
+- **fij-2:** Cinco jogos viraram "awd" com o placar da tabela publicada (2019, 2020, 2025), sem o motivo na fonte: confirmar.
+- **fij-2:** 2026: 5 linhas da tabela não fecham com os jogos da plataforma da federação (ficam os placares dos jogos); 2018 só com o campeão (Nasinu, "Promoted"); 2021 com campeão sem final.
+- **fij-2:** Os artilheiros das zonas da plataforma (2019-2026) não entraram.
+- **ncl-2:** Promotion d'Honneur, 2002-2026 (sem 2011, 2012, 2021, 2024, 2025), em duas partes: sem campeão em todas as edições (D-31); 2013 e 2015 só com os promovidos, 2019 e 2023 só com a barragem.
+- **ncl-2:** Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone; a ncl-copa põe no OC Hmeleck de Nouméa o jogo de Lifou de 2022.
+- **ncl-2:** Tabelas só com o topo em 2003/04-2007/08; a tabela da PH Sud de 2026 é de 01/12/2026.
+- **tah-2:** 2ª divisão de Tahiti, 1965-2025/26 (31 edições), com os playoffs mistos e as barragens como fase final; o campeão é o 1º mesmo sendo time B sem acesso.
+- **tah-2:** 2003/04, 2004/05 e 2011/12 sem campeão (D-31); em 2021/22 e 2022/23 a RSSSF anula um jogo que a FTF conta (vale a FTF).
+- **tah-2:** A fase 2 de 2013/14 só tem a tabela parcial, e a Super Ligue Vini de 2012/13 parou antes do fim; faltam os autores dos gols da FTF.
+- **van-2:** A 1ª liga de Port Vila (Premia Divisen; Super League desde 2024/25) como 2º nível, 2009/10-2025/26 (17 edições); o Top-4 de 2016-2019/20 como fase à parte; as edições de 1975-2009 ficam para a fase 4.
+- **van-2:** 2009/10 com 27 dos 55 jogos e 2011/12 só com a tabela (limite da RSSSF).
+- **van-2:** Siaraga Port Vila separado do Siaraga de Luganville (van-1): confirmar; sem segunda fonte do campeão (o ogol 1748 não foi baixado; a Wikipédia tem títulos trocados).
+- **sam-2:** 2º nível de Upolu, 13 edições (1984-2023); jogos completos em 2004, 2010/11 e 2018; 2023 sem campeão (dois grupos sem final, D-31).
+- **sam-2:** Campeão de 2020 só pelo Samoa Observer (a RSSSF não tem o 2º nível de 2020); 2021 pela tabela revisada.
+- **sam-2:** Tabela de 2016 com saldo absurdo do Vaitele-Uta B (17-5) e uma derrota a mais (provável W.O. duplo); a de 2014/15 tem 12 clubes com 10 jogos cada.
+- **asa-2:** Division 2 da FFAS Senior League, 2012-2015 (4 edições); o playoff de 2013 como fase; o de 2012 sem placar, só na observação (FC SKBC e Taputimu Youth estão na Divisão 1 de 2013).
+- **asa-2:** 2014 sem as rodadas 7 a 9 e a tabela final só com os 3 primeiros; 2015 só com as rodadas 1 a 4 e um jogo de 07/11, e a classificação só com os pontos dos 2 primeiros (o Pago Youth com 12 não fecha com os jogos conhecidos).
+- **tga-2:** 2º nível de Tongatapu nos anos com acesso documentado: 2009, 2010/11, 2013/14 (sem campeão, D-31, só as tabelas parciais de 26/10), 2019, 2021 e 2023 (só a final, pela federação).
+- **tga-2:** Identidades a confirmar: "Warlords" (2013/14) = Ngele'ia; "Houmakelikao Steelers" e "Houmakelikao Zion" (2019) separados do Houmakelikao; os "B" de 2010/11 (Kolofo'ou, Manuka, Longoteme, Ha'amoko), postos porque o 1º time jogava a Premier.
+- **tga-2:** A tabela de 2019 só traz o saldo e não fecha.
 
 ## Próximas competições
 
