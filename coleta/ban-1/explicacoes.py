@@ -1,0 +1,128 @@
+"""Correções e casos especiais da liga de Bangladesh, com a prova de cada um.
+
+- CONSERTA_TEXTO: erros de digitação e trechos fora do lugar da página da RSSSF, corrigidos antes da leitura: chave
+  (temporada, nº) -> (texto da página, texto corrigido, motivo).
+- OGOL_CORRIGE: clubes com o nome errado no calendário do ogol: chave (temporada, nome no ogol) -> {"clube": clube
+  certo, "motivo": a prova}.
+- AWD: jogos decididos fora de campo: chave (temporada, mandante, visitante) -> {"gm", "gv" (o placar dado), "campo"
+  (o de campo, quando o ogol tem outro), "motivo"}.
+- JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
+  ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
+  com a divergência.
+- ANULADOS_RSSSF: jogos da página que não contam (anulados e repetidos): chave (temporada, mandante, visitante, data)
+  -> motivo.
+- TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
+  "temporada/assunto" para uma segunda nota).
+"""
+from __future__ import annotations
+
+CONSERTA_TEXTO: dict = {
+    ("1987", 1): ("  {Samrat Hossain Emily 19, Emeka Ezeugo 55]", "  [Samrat Hossain Emily 19, Emeka Ezeugo 55]",
+                  "o colchete dos autores do jogo extra do título abre com \"{\""),
+    ("1986", 1): ("19.Dhanmondi Club ", "10.Dhanmondi Club ",
+                  "a posição do Dhanmondi Club na tabela está como \"19.\" (é a 10ª: a \"Single Round League\" vai do 9º "
+                  "ao 12º)"),
+    ("1986", 2): ("10.East End Club ", "16.East End Club ",
+                  "a posição do East End Club na tabela está como \"10.\" (é a 16ª, a última da \"Relegation League\", do "
+                  "13º ao 16º)"),
+    ("1994", 1): (" 5.Wari SC               18   7  4  7  16-29  18", " 5.Wari SC               18   7  4  7  16-20  18",
+                  "os gols sofridos do Wari Club estão como 29; a própria RSSSF avisa \"[total GD -9]\" (a soma dos saldos "
+                  "dá -9), e a Wikipédia dá 16-20, que zera a soma"),
+    ("1996", 1): (" 1.Mohammedan SC         18  15  3  0  30- 6  48", " 1.Mohammedan SC         18  15  3  0  36- 9  48",
+                  "os gols do Mohammedan estão como 30-6 e os do Abahani como 31-11; a própria RSSSF avisa \"7 more goals "
+                  "conceded than scored\", e a Wikipédia dá 36-9 e 36-12, que fecham a soma (205 a 205)"),
+    ("1996", 2): (" 2.Abahani KC            18  13  4  1  31-11  43", " 2.Abahani KC            18  13  4  1  36-12  43",
+                  "os gols do Abahani (ver a correção anterior)"),
+    ("1999", 1): ("        Replay   2-2", "Badda Jagarani   2-2   Rahmatganj      [replay]",
+                  "grupo do rebaixamento, 12ª rodada: o jogo repetido do Badda Jagarani com o Rahmatganj (o primeiro foi "
+                  "abandonado com 1-1 pela chuva) está numa linha só com \"Replay 2-2\", sem os clubes"),
+    ("2005", 1): ("[Sep m6]", "[Sep 6]", "a data da 18ª rodada está como \"[Sep m6]\""),
+    ("2003/04", 1): ("Mohammedan             awd      Muktijoddha        [abandoned at 1-1 in 84';\n"
+                     "   Mohammedan walked off protesting Mutkijoddha's equaliser; awarded 0-2,\n"
+                     "   with an additional 1-point deduction for Mohammedan]",
+                     "Mohammedan             awd      Muktijoddha        [awarded 0-2; abandoned at 1-1 in 84', Mohammedan "
+                     "walked off protesting Muktijoddha's equaliser, with an additional 1-point deduction for Mohammedan]",
+                     "8ª rodada: o placar dado (\"awarded 0-2\") está na 2ª linha da nota do jogo abandonado; juntadas numa "
+                     "linha só para o leitor achar o placar dado"),
+    ("2007", 1): ("11.Abahani Ltd. (Chittagong)", "10.Abahani Ltd. (Chittagong)",
+                  "a posição do Abahani de Chittagong está como \"11.\" (é o 10º; o Rahmatganj é o 11º)"),
+}
+OGOL_CORRIGE: dict = {}
+AWD: dict = {}
+JOGO_CORRIGE: dict = {}
+# jogos da página que não contam: (temporada, mandante, visitante, data) -> motivo
+ANULADOS_RSSSF: dict = {
+    ("1987", "Abahani de Dhaka", "Mohammedan de Dhaka", "1987-09-09"):
+        "o jogo do título de 09/09/1987 (0-0) foi anulado: os dois clubes se recusaram a jogar a prorrogação e se "
+        "declararam campeões juntos; a federação e o comitê da liga não aceitaram, suspenderam os dois capitães por um "
+        "ano e mandaram repetir o jogo de portões fechados (RSSSF); fica só o jogo extra de 26/10/1987",
+}
+# temporadas retomadas no ano seguinte: temporada -> (primeira rodada da retomada, motivo)
+RETOMADA: dict = {}
+AWD_SEM_GOLS: set = set()
+# rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
+SEM_DATA_RODADA: dict = {}
+# o vice da lista de campeões trocado por outra fonte: temporada -> (vice, motivo)
+VICE: dict = {
+    "1962": ("Dhaka Wanderers", "a lista da RSSSF dá o Mohammedan, mas a tabela da Wikipédia (do Pakistan Observer, que "
+                                "fecha com as fichas dos jogos) tem o Dhaka Wanderers em 2º com 35 pontos e o Mohammedan em "
+                                "3º com 34, e a lista de campeões da Wikipédia também dá o Dhaka Wanderers"),
+}
+# placares da matriz de resultados da Wikipédia trocados (1997/98, a primeira fase): (temporada, mandante, visitante) ->
+# (gm, gv, motivo)
+MATRIZ_CORRIGE: dict = {
+    ("1997/98", "Abahani de Dhaka", "Agrani Bank SC"): (
+        1, 0, "a matriz da Wikipédia dá 0-0, o placar do jogo de 10/12/1997, abandonado aos 87 minutos (RSSSF: \"[abd 87' "
+              "min]\"); o jogo foi repetido em 13/12/1997, 1-0 para o Abahani (RSSSF: \"[replay 10-12 match]\"), e com ele "
+              "a tabela da RSSSF fecha (Abahani com 11 vitórias e 6 empates)"),
+}
+# grafias do mesmo autor nas listas da RSSSF de 2008/09 e 2009/10 (o mesmo clube, o mesmo jogador): grafia -> a mais
+# usada; com elas o artilheiro de 2008/09 é o Alamu Bukola Olalekan, 18 gols, como na lista de campeões da Wikipédia
+GRAFIA_AUTOR: dict = {
+    "Alamu Bukola Olaleken": "Alamu Bukola Olalekan", "Alamu Bukola Olalelkan": "Alamu Bukola Olalekan",
+    "Alamu Bukola": "Alamu Bukola Olalekan", "Emeka Christian": "Emeka Christian Jbe",
+    "Zahid Hassan Emily": "Zahid Hasan Emily", "Henry Quae": "Henry Quaye", "Emeka Lucky": "Emeka Lucky Uti",
+    "Mohamed Rokunuzzaman Kanchan": "Mohamed Rokonuzzaman Kanchan", "Imtiaz Hossein Zitu": "Imtiaz Hossain Zitu",
+    "Sheriff Din Mohammed": "Sheriff Deen Mohammed", "Eugene Jiah Gray": "Eugene Gray",
+    "Towhidul Alam Sonuj": "Towhidul Alam Sobuj",
+}
+TABELA_RSSSF: dict = {
+    "1969": "a tabela da Wikipédia (124 jogos) não fecha com as 121 fichas do mesmo artigo: faltam fichas de alguns "
+            "jogos e há diferenças de placar em 11 clubes (o Mohammedan, 19-1-0 e 107-15 na tabela, 18-2-0 e 101-14 nas "
+            "fichas); ficam as duas como estão, a classificação pela tabela",
+    "1997/98": "a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias e 60 derrotas): o Abahani tem 11-6-1, com a "
+               "vitória do jogo repetido contra o Agrani Bank (13/12/1997), e o Agrani 2-8-8, com o empate do jogo "
+               "abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 "
+               "gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do "
+               "Brothers Union e do Farashganj não batem com a 1ª fase (\"[17-24]\", \"[18-33]\"), e o grupo do "
+               "rebaixamento só tem 5 dos 10 jogos (\"Rahmatganj - Victoria\" e \"Fakirerpool draw Agrani Bank\" sem "
+               "placar)",
+    "1999": "o grupo do rebaixamento: a RSSSF tem a tabela depois da 12ª rodada e mais dois jogos de 18/09/1999 "
+            "(Rahmatganj 3-1 Fakirerpool e Mirpur Chalantika 3-2 Fakirerpool, os dois no mesmo dia), com os pontos finais "
+            "de só três clubes (\"Rahmatganj MFS 17 23\", \"Fakirerpool SC 17 14\", \"Mirpur Chalantika SC 17 4\"); a "
+            "classificação do 5º ao 10º é a da tabela da 12ª rodada",
+    "2000": "a RSSSF põe dois jogos do Rahmatganj em 06/09/2000 (a 2ª rodada contra o Abahani e a 3ª contra o Mohammedan; "
+            "a 3ª rodada vai de 6 a 11/09) e dois do Brothers Union em 24/11/2000 (\"[Nov 24]\" e \"[Nov 24?]\" na fase "
+            "final do rebaixamento); as datas ficam como estão. O jogo da 12ª rodada Farashganj x Arambagh (\"drw\", "
+            "\"Farashganj on pen\") entra sem placar: a tabela conta o empate sem os gols (\"[*12] w/o goals rd 12\")",
+    "2003/04": "a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é um W.O. sem gols (\"bt\", \"[*] w/o goals rd "
+               "8\"): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0",
+    "1986/pontos": "o Brothers Union perdeu 1 ponto por indisciplina (RSSSF: \"1 point deducted for disciplinary "
+                   "reasons\")",
+    "1989/90/pontos": "o Dhaka Wanderers e o Sadharan Bima perderam 1 ponto cada por combinar o resultado (2-2) do jogo "
+                      "entre eles (RSSSF: \"1 point deducted for fixing the result\")",
+    "1996/pontos": "a RSSSF dá 33 pontos ao Muktijoddha com 10 vitórias e 2 empates (seriam 32); a Wikipédia também; fica "
+                   "o número da fonte, sem explicação",
+    "1997/98/pontos": "a RSSSF dá 36 pontos ao Abahani na 1ª fase com 11 vitórias e 6 empates (seriam 39) e 42 na tabela "
+                      "final (seriam 45); a Wikipédia também; sem explicação (talvez uma punição)",
+    "2003/04/pontos": "o Mohammedan perdeu 1 ponto além do jogo dado ao Muktijoddha, por abandonar o campo na 8ª rodada "
+                      "(RSSSF: \"with an additional 1-point deduction for Mohammedan\")",
+    "2017/18/pontos": "o Mohammedan e o Sheikh Russel perderam 3 pontos cada depois do fim da temporada, por ordem da FIFA "
+                      "(RSSSF: \"3 points deducted after the end of the season due to directions from FIFA\")",
+    "2013/14": "três turnos (27 rodadas, cada par se enfrenta três vezes): o mesmo mando aparece duas vezes em cada par",
+    "2013/14/ogol": "os 4 placares do ogol diferentes da RSSSF são de pares que se enfrentam três vezes, com os placares "
+                    "trocados entre os jogos; a RSSSF fecha a tabela final",
+    "2017/18/ogol": "os 10 placares do ogol diferentes da RSSSF são de jogos de ida e volta com os placares trocados entre "
+                    "os dois turnos (Muktijoddha x Rahmatganj 3-2 em agosto e 2-2 em novembro; o ogol dá 2-2 e 2-3); a "
+                    "RSSSF fecha a tabela final",
+}
