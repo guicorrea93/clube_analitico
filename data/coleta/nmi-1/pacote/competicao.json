@@ -1,0 +1,16 @@
+{
+ "slug": "nmi-1",
+ "nome": "Campeonato Norte-Marianense",
+ "nome_curto": "Norte-Marianense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "NMI",
+ "pais_nome": "Ilhas Marianas do Norte",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Norte-Marianense",
+ "menu_painel": "Ilhas Marianas do Norte · 1ª divisão",
+ "do_painel": "do Campeonato Norte-Marianense",
+ "o_painel": "o Campeonato Norte-Marianense",
+ "observacao": "a liga nacional da NMIFA: o Invitational Championship e a Men's League (2006/07 a 2011), a M-League Division 1 (2012 a 2020) e a Marianas Soccer League 1 (2021 em diante); um torneio (Spring ou Fall) por edição, dois por ano de 2012 a 2025; 2018 Fall e 2020 Spring abandonadas, sem campeão"
+}

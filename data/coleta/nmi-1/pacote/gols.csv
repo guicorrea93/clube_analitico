@@ -1,0 +1,78 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2012-fall-0001,Latte,Li Guang Lin,,,normal,RSSSF
+2012-fall-0001,Latte,Panapa Peteru,,,normal,RSSSF
+2012-fall-0002,KFAS,Sung Ho Kang,10,,normal,RSSSF
+2012-fall-0002,KFAS,Scott Kim,13,,normal,RSSSF
+2012-fall-0002,KFAS,Byung In Lee,75,,normal,RSSSF
+2012-fall-0002,KFAS,Byung In Lee,81,,normal,RSSSF
+2012-fall-0003,Paire,Tyler Wilsey,59,,normal,RSSSF
+2012-fall-0003,Inter Godfather's,Peter Loken,78,,normal,RSSSF
+2012-fall-0003,Inter Godfather's,Peter Loken,82,,normal,RSSSF
+2012-fall-0004,Wild Bill's,Tanapon Unsa,40,,normal,RSSSF
+2012-fall-0004,Wild Bill's,Jack Thoensaket,42,,normal,RSSSF
+2012-fall-0004,Wild Bill's,Jack Thoensaket,77,,normal,RSSSF
+2012-fall-0004,Latte,Sung Su,36,,normal,RSSSF
+2012-fall-0004,Latte,Lee Epperson,48,,normal,RSSSF
+2012-fall-0005,Wild Bill's,Tanapon Unsa,59,,normal,RSSSF
+2012-fall-0005,Inter Godfather's,Peter Loken,81,,penalti,RSSSF
+2012-fall-0006,Latte,Ho Man Cheng,,,normal,RSSSF
+2012-fall-0006,KFAS,Chong Koo Gil,,,normal,RSSSF
+2012-fall-0007,Inter Godfather's,Masatoshi Otsuka,,,normal,RSSSF
+2012-fall-0007,Latte,Wai Wo Lee,,,normal,RSSSF
+2012-fall-0007,Latte,Wai Wo Lee,,,normal,RSSSF
+2012-fall-0008,Paire,Steve McKagan,3,,normal,RSSSF
+2012-fall-0008,Paire,Steve McKagan,32,,normal,RSSSF
+2012-fall-0008,Paire,Daniel Agulto,24,,normal,RSSSF
+2012-fall-0008,Paire,Trey Dunn,55,,normal,RSSSF
+2012-fall-0008,Paire,Juanito Tiamzon,62,,normal,RSSSF
+2012-fall-0008,KFAS,Brian Lee,8,,normal,RSSSF
+2012-fall-0009,Inter Godfather's,Ryu Tanzawa,29,,normal,RSSSF
+2012-fall-0009,Inter Godfather's,Masatoshi Otsuka,70,,normal,RSSSF
+2012-fall-0010,Latte,Wai Wo Lee,42,,normal,RSSSF
+2012-fall-0010,Latte,Wai Wo Lee,87,,normal,RSSSF
+2012-fall-0010,Latte,Li Guang Lin,,,normal,RSSSF
+2012-fall-0011,Latte,Wai Wo Lee,38,,normal,RSSSF
+2012-fall-0011,Paire,Timothy Tawanpiy,87,,normal,RSSSF
+2012-fall-0015,Wild Bill's,Jeeraphong Thoensak,11,,normal,RSSSF
+2012-fall-0015,Wild Bill's,Tanapon Unsa,37,,normal,RSSSF
+2012-fall-0015,Wild Bill's,James McAllister,65,,normal,RSSSF
+2012-fall-0016,Latte,Jun Jie Cui,3,,normal,RSSSF
+2012-fall-0017,Latte,Russelle Zapanta,63,,normal,RSSSF
+2012-fall-0019,Paire,Tyler Wilsey,24,,normal,RSSSF
+2012-fall-0019,Paire,Timothy Tawanpiy,81,,normal,RSSSF
+2012-fall-0019,Wild Bill's,Adul Detdon,46,,normal,RSSSF
+2012-fall-0020,Inter Godfather's,Peter Houk,19,,normal,RSSSF
+2012-fall-0020,Inter Godfather's,Ropati Tonu'u,21,,normal,RSSSF
+2012-fall-0020,Inter Godfather's,Ropati Tonu'u,32,,normal,RSSSF
+2012-fall-0020,Inter Godfather's,Shunji Nagayasu,66,,normal,RSSSF
+2012-fall-0020,Inter Godfather's,Masatoshi Otsuka,83,,normal,RSSSF
+2012-fall-0020,KFAS,Chong Koo Gil,22,,normal,RSSSF
+2012-fall-0020,KFAS,Jin Koo Cho,43,,normal,RSSSF
+2012-fall-0020,KFAS,Sang Ho Choi,47,,normal,RSSSF
+2012-fall-0020,KFAS,Sung Ho Kang,51,,normal,RSSSF
+2014-fall-0017,Inter Godfather's,Semisi Betevua,21,,normal,RSSSF
+2014-fall-0017,MP United,Jehn Joyner,79,,normal,RSSSF
+2017-fall-0025,Latte,Martin Jambor,90,3,normal,RSSSF
+2017-fall-0025,Latte,Lukas Jambor,95,,normal,RSSSF
+2017-fall-0025,Teen Ayuyu,Sunjoon Tenorio,86,,normal,RSSSF
+2018-spring-0033,Paire,Daniel Agulto,90,,normal,RSSSF
+2018-spring-0034,MP United,Raymond Mercado,54,,normal,RSSSF
+2018-spring-0034,MP United,Raymond Mercado,90,,normal,RSSSF
+2018-spring-0036,MP United,Louie Calayag,113,,normal,RSSSF
+2019-spring-0028,Teen Ayuyu,Skyler Poon,,,normal,RSSSF
+2019-spring-0028,Teen Ayuyu,Skyler Poon,,,normal,RSSSF
+2019-spring-0028,Teen Ayuyu,Sunjoon Tenorio,,,normal,RSSSF
+2019-spring-0028,Teen Ayuyu,Sunjoon Tenorio,,,normal,RSSSF
+2019-spring-0028,Teen Ayuyu,Sunjoon Tenorio,,,normal,RSSSF
+2021-fall-0005,Latte,Sunjoon Tenorio,81,,normal,RSSSF
+2021-fall-0005,Latte,Sunjoon Tenorio,90,,normal,RSSSF
+2021-fall-0005,Teen Ayuyu,Richard Steele,17,,normal,RSSSF
+2021-fall-0005,Teen Ayuyu,Richard Steele,72,,normal,RSSSF
+2023-spring-0024,Matansa,Sunjoon Tenorio,42,,normal,RSSSF
+2023-spring-0024,Matansa,Sunjoon Tenorio,,,normal,RSSSF
+2023-spring-0024,MP United,Dylan Mister,25,,normal,RSSSF
+2024-fall-0016,Matansa,Sunjoon Tenorio,26,,penalti,RSSSF
+2024-fall-0016,Matansa,Sunjoon Tenorio,90,4,normal,RSSSF
+2024-fall-0016,Matansa,Joe Miller,83,,normal,RSSSF
+2024-fall-0016,Kanoa,Brian Lubao,43,,normal,RSSSF
+2024-fall-0016,Kanoa,Daniell Pablo,60,,penalti,RSSSF

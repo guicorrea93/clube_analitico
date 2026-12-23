@@ -1,0 +1,34 @@
+temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols_com_autor,observacao
+2006/07,22,22,1,0,88,0,
+2007,14,14,1,0,69,0,
+2008 Spring,26,27,1,0,145,0,
+2008 Fall,4,,1,0,8,0,
+2009,42,42,1,0,232,0,
+2010,36,56,1,1,151,0,"tabela, MP United: RSSSF {'jogos': 14, 'v': 13, 'e': 1, 'd': 0, 'pontos': 40, 'gp': 64, 'gc': 8}, jogos {'jogos': 10, 'v': 9, 'e': 1, 'd': 0, 'pontos': 28, 'gp': 39, 'gc': 6}; tabela, KFAS: RSSSF {'jogos': 14, 'v': 10, 'e': 2, 'd': 2, 'pontos': 32}, jogos {'jogos': 9, 'v': 7, 'e': 0, 'd': 2, 'pontos': 21}; tabela, Inter Godfather's: RSSSF {'jogos': 14, 'v': 8, 'e': 1, 'd': 5, 'pontos': 25}, jogos {'jogos': 10, 'v': 6, 'e': 1, 'd': 3, 'pontos': 19}"
+2011,26,,1,0,102,0,"o ogol (edição ""2011"", só com o campeão) dá MP United"
+2012 Spring,20,20,1,0,73,0,
+2012 Fall,20,20,1,0,59,51,
+2013 Spring,0,,1,0,0,0,
+2013/14,55,84,1,1,224,0,"tabela, Wild Bill's: RSSSF {'jogos': 21, 'v': 17, 'e': 4, 'd': 0, 'pontos': 55}, jogos {'jogos': 16, 'v': 12, 'e': 4, 'd': 0, 'pontos': 40}; tabela, Latte: RSSSF {'jogos': 21, 'v': 14, 'e': 2, 'd': 5, 'pontos': 44}, jogos {'jogos': 13, 'v': 8, 'e': 2, 'd': 3, 'pontos': 26}; tabela, Inter Godfather's: RSSSF {'jogos': 21, 'v': 13, 'e': 2, 'd': 6, 'pontos': 41}, jogos {'jogos': 14, 'v': 7, 'e': 1, 'd': 6, 'pontos': 22}"
+2014 Fall,17,17,1,0,60,2,
+2015 Spring,30,30,1,0,134,0,
+2016 Spring,0,,1,0,0,0,
+2016 Fall,15,,1,1,54,0,"tabela, MP United: RSSSF {'jogos': 7, 'v': 6, 'e': 0, 'd': 1, 'pontos': 18}, jogos {'jogos': 6, 'v': 6, 'e': 0, 'd': 0, 'pontos': 18}; tabela, Paire: RSSSF {'pontos': 7}, jogos {'pontos': 4}; tabela, KFAS: RSSSF {'pontos': 3}, jogos {'pontos': 0}"
+2017 Spring,30,30,1,0,112,0,
+2017 Fall,25,25,1,0,105,3,
+2018 Spring,36,36,1,0,155,4,
+2018 Fall,6,6,1,0,37,0,
+2019 Spring,28,28,1,0,211,5,"o ogol (edição ""2019"", só com o campeão) dá NMI Women National Team"
+2019 Fall,20,20,1,0,117,0,"o ogol (edição ""2019"", só com o campeão) dá NMI Women National Team"
+2020 Spring,9,9,1,0,67,0,
+2021 Spring,56,56,1,0,223,0,
+2021 Fall,5,,1,0,16,4,
+2022 Spring,8,14,1,1,58,0,"tabela, Latte: RSSSF {'jogos': 6, 'v': 6, 'e': 0, 'd': 0, 'pontos': 18}, jogos {'jogos': 4, 'v': 4, 'e': 0, 'd': 0, 'pontos': 12}; tabela, Paire: RSSSF {'jogos': 5, 'v': 3, 'e': 0, 'd': 2, 'pontos': 9}, jogos {'jogos': 3, 'v': 1, 'e': 0, 'd': 2, 'pontos': 3}; tabela, Matansa: RSSSF {'jogos': 5, 'v': 2, 'e': 1, 'd': 2, 'pontos': 7}, jogos {'jogos': 3, 'v': 2, 'e': 0, 'd': 1, 'pontos': 6}"
+2022 Fall,13,13,1,0,59,0,
+2023 Spring,24,,0,0,85,3,
+2023 Fall,8,30,1,1,43,0,"tabela, Matansa: RSSSF {'jogos': 10, 'v': 8, 'e': 2, 'd': 0, 'pontos': 26}, jogos {'jogos': 4, 'v': 3, 'e': 1, 'd': 0, 'pontos': 10}"
+2024 Spring,19,24,1,1,89,0,"tabela, Kanoa: RSSSF {'jogos': 8, 'v': 6, 'e': 2, 'd': 0, 'pontos': 20}, jogos {'jogos': 7, 'v': 6, 'e': 1, 'd': 0, 'pontos': 19}; tabela, MP United: RSSSF {'jogos': 8, 'v': 4, 'e': 3, 'd': 1, 'pontos': 15}, jogos {'jogos': 6, 'v': 4, 'e': 1, 'd': 1, 'pontos': 13}; tabela, Matansa: RSSSF {'jogos': 8, 'v': 3, 'e': 3, 'd': 2, 'pontos': 12}, jogos {'jogos': 5, 'v': 1, 'e': 2, 'd': 2, 'pontos': 5}"
+2024 Fall,16,16,1,0,80,5,
+2025 Spring,25,25,1,0,124,0,"tabela RSSSF x Wikipédia, Kanoa: {'jogos': 8, 'v': 8, 'e': 0, 'd': 0, 'gp': 34, 'gc': 3} x {'jogos': 8, 'v': 8, 'e': 0, 'd': 0, 'gp': 42, 'gc': 3}; tabela RSSSF x Wikipédia, MP United: {'jogos': 8, 'v': 4, 'e': 0, 'd': 4, 'gp': 22, 'gc': 20} x {'jogos': 8, 'v': 4, 'e': 0, 'd': 4, 'gp': 34, 'gc': 21}; tabela RSSSF x Wikipédia, Marianas Development Team: {'jogos': 8, 'v': 1, 'e': 1, 'd': 6, 'gp': 5, 'gc': 28} x {'jogos': 8, 'v': 1, 'e': 1, 'd': 6, 'gp': 6, 'gc': 28}"
+2025 Fall,18,18,1,0,106,0,
+2026,30,30,1,0,165,0,

@@ -1,0 +1,314 @@
+{{infobox football league season
+|season = 2025
+|name = [[Marianas Soccer League 1]]
+|matches = 23
+|goals = 148
+|top_goalscorer = '''Spring:'''<br />Paul Lizama<br>(12 goals)
+|biggest_home_win ='''Spring:'''<br />[[MP United (Northern Mariana Islands)|MP United]] 14–0 Men's Development Team 2
+|biggest_away_win ='''Spring:'''<br/> Men's Development Team 2 0–13 [[Kanoa FC|Kanoa]]
+|highest_scoring = '''Spring:'''<br/>[[MP United (Northern Mariana Islands)|MP United]] 14–0 Men's Development Team 2
+|champions = '''Spring''':<br/>[[Kanoa FC|Kanoa]]
+|relegated =
+|continental_cup1 =
+|continental_cup1_qualifiers =
+|prev_season = [[2024 Marianas Soccer League 1|2024]]
+|next_season = [[2026 Marianas Soccer League 1|2026]]
+|updated = 
+}}
+
+The '''2025 Marianas Soccer League 1''' is the 5th season of the [[Marianas Soccer League 1]] and the 20th season overall of top-flight domestic football in [[Football in Northern Mariana Islands|Northern Mariana Islands]].<ref>[https://www.rsssf.org/tablesn/nmarianaschamp.html RSSSF Northern Mariana Islands]</ref>
+
+==Teams==
+Five teams competed in the league, two of which being development teams employed by the [[Northern Mariana Islands Football Association]].<ref>[https://nmifa.powerupsports.com/index.php?page=STANDINGS&p= NMIFA poweruopsports, standings]</ref>
+
+{{#invoke:Location map/multi|container|Northern Mariana Islands|width=300 |float=center |caption=Location of clubs that competed in the 2025 season
+|places=
+<!--Saipan-->
+{{#invoke:Location map|mark|1=Northern Mariana Islands|lat=15.155159|long=145.737099|label_size=80|label='''Saipan'''|position=right}}
+
+{{Location map~ |New Zealand |mark=TransparentPlaceholder.png |marksize=1 |lat=-34.885158 |long=166.630608  |label_size=80|label={{nowrap|'''[[Saipan, Northern Mariana Islands|Saipan]]&nbsp;teams:'''<br>
+[[Kanoa FC|Kanoa]]<br>
+[[MP United FC (Northern Mariana Islands)|MP United]]<br>
+[[Matansa FC|Matansa]]<br>
+Men's Development Team 1<br>Men's Development Team 2}}
+}}
+}}
+
+==Spring League==
+===Regular season===
+<onlyinclude><!--To include this table in a page, use
+{{:2024 Marianas Soccer League 1|transcludesection=Spring league}}-->
+{{#invoke:Sports table|main|style=WDL
+|section=Spring League
+|source=[https://nmifa.powerupsports.com/index.php?page=STANDINGS&p= NMIFA powerupsports]
+
+<!--UPDATE standings below (including date)-->
+|update=complete
+|win_KAN=8|draw_KAN=0|loss_KAN=0|gf_KAN=42|ga_KAN=3 |status_KAN=Q<!--Kanoa-->
+|win_MAT=6|draw_MAT=0|loss_MAT=2|gf_MAT=33|ga_MAT=11<!--Matansa-->
+|win_MPU=4|draw_MPU=0|loss_MPU=4|gf_MPU=34|ga_MPU=21<!--MP United-->
+|win_MDO=1|draw_MDO=1|loss_MDO=6|gf_MDO=6|ga_MDO=28<!--Men's Development Team 1-->
+|win_MDT=0|draw_MDT=1|loss_MDT=7|gf_MDT=3|ga_MDT=55<!--Men's Development Team 2-->
+
+<!--UPDATE positions below (check tiebreakers)-->
+|team_order = KAN, MAT, MPU, MDO, MDT
+
+<!--Team definitions (wikilinks in table)-->
+|name_KAN=[[Kanoa FC|Kanoa]]
+|name_MAT=[[Matansa FC|Matansa]]
+|name_MPU=[[MP United (Northern Mariana Islands)|MP United]]
+|name_MDO=Marianas Development Team 1
+|name_MDT=Marianas Development Team 2
+
+<!--Promotion, qualification and relegation column definitions-->
+|res_col_header=Qualification
+|result1=PO |result2=PO |result3=PO
+|col_PO=green1 |text_PO=Qualification to Spring Playoffs
+|result4=PI |result5=PI
+|col_PI=blue1 |text_PI=Qualification to Spring Playins
+}}
+
+</onlyinclude>
+
+===Results===
+{{#invoke:sports results|main
+| source        = [https://nmifa.powerupsports.com/index.php?page=GAME_RESULTS&sid=5372 NMIFA MSL1 Regular Season Results]
+| update        = complete
+| matches_style = FBR
+|team1=KAN|team2=MAT|team3=MPU|team4=MDO|team5=MDT
+
+|name_KAN=[[Kanoa FC|Kanoa]]
+|name_MAT=[[Matansa FC|Matansa]]
+|name_MPU=[[MP United (Northern Mariana Islands)|MP United]]
+|name_MDO=Marianas {{nobr|Development Team 1}}
+|name_MDT=Marianas {{nobr|Development Team 1}}
+
+|match_KAN_MAT=4–1
+|match_KAN_MPU=3–0
+|match_KAN_MDO=5–1
+|match_KAN_MDT=5–0
+
+|match_MAT_KAN=1–3
+|match_MAT_MPU=7–0
+|match_MAT_MDO=6–1
+|match_MAT_MDT=5–0
+
+|match_MPU_KAN=0–5
+|match_MPU_MAT=3–5
+|match_MPU_MDO=2–1
+|match_MPU_MDT=14–0
+
+|match_MDO_KAN=0–4
+|match_MDO_MAT=0–5
+|match_MDO_MPU=0–5
+|match_MDO_MDT=1–1
+
+|match_MDT_KAN=0–13
+|match_MDT_MAT=0–5
+|match_MDT_MPU=2–10
+|match_MDT_MDO=0–2
+}}
+
+===Playoffs===
+The new season format saw the bottom 2 teams play a [[Play-in game|play-in]] match to determine who qualifies for the semi-final while the top three teams gets automatic qualification to the semi-final.
+
+The winner of the play-in match gets the fourth seed in the semi finals. The playoffs started on 4 May 2025.
+
+{{5TeamBracket|legs1/1/1/1|aggregate=y
+|seeds=y
+|team-width = 120
+|RD1 = Play-in
+|RD2 = Semi-finals
+|RD3 = Finals
+|RD4 = Third-place playoff
+
+|boldwinner = high
+
+|RD1-team1 = {{nowrap|Marianas Development Team 1}}
+|RD1-score1 = 5
+|RD1-team2 = Marianas Development Team 2
+|RD1-score2 = 1
+
+|RD2-team1 = [[Kanoa FC|Kanoa]]
+|RD2-score1 = 8
+|RD2-seed2 = 4
+|RD2-team2 = {{nowrap|Marianas Development Team 1}}
+|RD2-score2 = 0
+
+|RD2-team3 = [[Matansa FC|Matansa]]
+|RD2-score3 = 1
+|RD2-team4 = [[MP United FC (Northern Mariana Islands)|MP United]]
+|RD2-score4 = 4
+
+|RD3-team1 = [[Kanoa FC|Kanoa]]
+|RD3-score1 = 4
+|RD3-team2 = [[MP United (Northern Mariana Islands)|MP United]]
+|RD3-score2 = 0
+
+|RD4-team1 = {{nowrap|Marianas Development Team 1}}
+|RD4-score1 = 1
+|RD4-team2 = [[Matansa FC|Matansa]]
+|RD4-score2 = 6
+}}
+
+====Play-in====
+{{football box
+|id =
+|date = 4 May 2025
+|time = 19:05
+|team1 = Marianas {{nobr|Development Team 1}}
+|score = 5–1
+|report =
+|team2 = Marianas {{nobr|Development Team 2}}
+|goals1 =
+|goals2 =
+|stadium = Northern Mariana Islands Training Center
+|location = [[Saipan]]
+}}
+
+====Semi-finals====
+{{football box
+| id = 
+| date = 7 May 2025
+| time = 18:15
+| team1 = [[Matansa FC|Matansa]]
+| score = 1–4
+| report = 
+| team2 = [[MP United (Northern Mariana Islands)|MP United]]
+| goals1 = 
+| goals2 = 
+| stadium = Northern Mariana Islands Training Center
+| location = [[Saipan]]
+}}
+{{football box
+| id = 
+| date = 14 May 2025
+| time = 18:30
+| team1 = [[Kanoa FC|Kanoa]]
+| score = 8–0
+| report = 
+| team2 = Marianas {{nobr|Development Team 1}}
+| goals1 = 
+| goals2 = 
+| stadium = Northern Mariana Islands Training Center
+| location = [[Saipan]]
+}}
+
+====Third-place playoff====
+{{football box
+| id = 
+| date = 18 May 2025
+| time = 19:00
+| team1 = Marianas {{nobr|Development Team 1}}
+| score = 1–6
+| report = 
+| team2 = [[Matansa FC|Matansa]]
+| goals1 = 
+| goals2 = 
+| stadium = Northern Mariana Islands Training Center
+| location = [[Saipan]]
+}}
+
+====Finals====
+{{football box
+| id = 
+| date = 18 May 2025
+| time = 19:00
+| team1 = [[Kanoa FC|Kanoa]]
+| score = 4–0
+| report = 
+| team2 = [[MP United (Northern Mariana Islands)|MP United]]
+| goals1 = 
+| goals2 = 
+| stadium = Northern Mariana Islands Training Center
+| location = [[Saipan]]
+}}
+
+==Season statistics==
+
+===Top goalscorers===
+{{updated|14 May 2025}}
+{| class="wikitable"
+! Rank !! Player !! Team !! Goals
+|-
+|rowspan="1" style="text-align:center;"|1
+|{{flagicon|NMI}} Paul Lizama ||[[Kanoa FC|Kanoa]]
+|rowspan="1" style="text-align:center;"|12
+|-
+|rowspan="1" style="text-align:center;"|2
+|{{flagicon|NMI}} [[Sunjoon Tenorio]] ||[[Matansa FC|Matansa]]
+|rowspan="1" style="text-align:center;"|10
+|-
+|rowspan="1" style="text-align:center;"|3
+|{{flagicon|NMI}} Tyler Wess Omelau ||[[Kanoa FC|Kanoa]]
+|rowspan="1" style="text-align:center;"|8
+|-
+|rowspan="1" style="text-align:center;"|4
+|{{flagicon|NMI}} Wataru Kadokura ||[[MP United (Northern Mariana Islands)|MP United]]
+|rowspan="1" style="text-align:center;"|7
+|-
+|rowspan="2" style="text-align:center;"|5
+|{{flagicon|NMI}} Chanseo Yeom ||[[MP United (Northern Mariana Islands)|MP United]]
+|rowspan="2" style="text-align:center;"|6
+|-
+|{{flagicon|NMI}} Takeru Jim||[[MP United (Northern Mariana Islands)|MP United]]
+|-
+|rowspan="1" style="text-align:center;"|7
+|{{flagicon|NMI}} Dev Bachani ||[[MP United (Northern Mariana Islands)|MP United]]
+|rowspan="1" style="text-align:center;"|5
+|-
+|rowspan="3" style="text-align:center;"|8
+|{{flagicon|NMI}} [[Joe Wang Miller]] || [[Matansa FC|Matansa]]
+|rowspan="3" style="text-align:center;"|4
+|-
+|{{flagicon|NMI}} Akira Kadokura ||[[Matansa FC|Matansa]]
+|-
+|{{flagicon|NMI}} Brian Lubao ||[[Kanoa FC|Kanoa]]
+|}
+
+===Own Goals===
+{{updated|12 March 2025}}
+{| class="wikitable"
+! Rank !! Player !! Team !! Own goals
+|-
+|rowspan="1" style="text-align:center;"|1
+|{{flagicon|NMI}} Travis Jr. Kileleman Hix ||Marianas Development Team 2
+|rowspan="1" style="text-align:center;"|1
+|}
+
+=== Hat-tricks ===
+{{updated|7 May 2025}}
+{| class="wikitable"
+|-
+! Player !! For !! Against !! Result !! Date
+|-
+|{{flagicon|NMI}} Dev Bachani
+|rowspan="4"|[[MP United (Northern Mariana Islands)|MP United]]
+|Marianas Development Team 1
+|'''5'''–0 (A)
+|26 February 2025
+|-
+|{{flagicon|NMI}} Chanseo Yeom
+|rowspan="2"|Marianas Development Team 2
+|rowspan="2"|'''10'''–2 (A)
+|rowspan="2"|9 April 2025
+|-
+|{{flagicon|NMI}} Wataru Kadokura<sup>4</sup>
+|-
+|{{flagicon|NMI}} Takeru Jim
+|[[Matansa FC|Matansa]]
+|'''4'''–1 (A)
+|7 May 2025
+|}
+<sup>4</sup> Player scored 4 goals.
+
+==References==
+{{reflist}}
+
+{{Northern Mariana Championship}}
+{{2024–25 in Asian football (AFC)}}
+{{2025–26 in Asian football (AFC)}}
+
+{{DEFAULTSORT:2025 M League Division 1}}
+[[Category:Marianas Soccer League seasons]]
+[[Category:2025 in Asian association football leagues|Northern Mariana Islands]]

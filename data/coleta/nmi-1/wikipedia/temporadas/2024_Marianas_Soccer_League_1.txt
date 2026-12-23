@@ -1,0 +1,157 @@
+{{Short description|Football league season}}
+{{Infobox football league season
+|season = 2024
+|name = [[Marianas Soccer League 1]]
+|champions = '''Spring''':<br>[[Kanoa FC|Kanoa]]<ref>{{cite web|title = Kanoa FC bags MSL1 and MSL2 titles |url=https://www.nmifa.com/single-post/kanoa-fc-bags-msl-1-and-2-titles |work = [[Northern Mariana Islands Football Association]] |date=May 29, 2024}}</ref><br>'''Fall''':<br>[[Matansa FC|Matansa]]<ref>{{cite web|title = Matansa wins MSL1 title |url=https://www.mvariety.com/sports/localsports/matansa-wins-msl-1-title/article_ec7d85a6-a659-11ef-807b-bf9f60f0cc2e.html#:~:text=THE%20Matansa%20Football%20Club%20rallied,both%20teams%20were%20equally%20matched. |work = Marianas Variety |first1 = James |last1 = Sablan Jr. |date = November 20, 2024}}</ref>
+|relegated =
+|prev_season = [[2023 Marianas Soccer League 1|2023]]
+|next_season = [[2025 Marianas Soccer League 1|2025]]
+}}
+
+The '''2024 Marianas Soccer League 1''' is the 4th season of the [[Marianas Soccer League 1]]. The top-level [[association football|football]] tournament played in the [[Northern Mariana Islands]]. It Consists of two tournaments, ''Spring'' and ''Fall'',  that function like the [[Apertura and Clausura]] format used by [[Latin America|Latin American]] leagues.<ref name=NMI>[https://www.rsssf.org/tablesn/nmi2024.html Northern Marianas 2024], RSSSF.com</ref>
+
+==Teams==
+A total of five teams competed in the league, [[Paire FC|Paire]] didn't participate the following fall league.
+
+{{#invoke:Location map/multi|container|Northern Mariana Islands|width=300 |float=center |caption=Location of clubs that competed in the 2024 season
+|places=
+<!--Saipan-->
+{{#invoke:Location map|mark|1=Northern Mariana Islands|lat=15.155159|long=145.737099|label_size=80|label='''Saipan'''|position=right}}
+
+{{Location map~ |New Zealand |mark=TransparentPlaceholder.png |marksize=1 |lat=-34.885158 |long=166.630608  |label_size=80|label={{nowrap|'''[[Saipan, Northern Mariana Islands|Saipan]]&nbsp;teams:'''<br>
+[[Kanoa FC|Kanoa]]<br>
+[[MP United FC (Northern Mariana Islands)|MP United]]<br>
+[[Matansa FC|Matansa]]<br>
+[[Paire FC|Paire]]<br>
+Men's Development Team}}
+}}
+}}
+
+==Spring league==
+===Regular season===
+<onlyinclude><!--To include this table in a page, use
+{{:2024 Marianas Soccer League 1|transcludesection=Spring league}}-->
+{{#invoke:Sports table|main|style=WDL
+|section=Spring League
+|source=[https://www.rsssf.org/tablesn/nmi2024.html#spring RSSSF]
+
+<!--UPDATE standings below (including date)-->
+|update=complete
+|win_KAN=6|draw_KAN=2|loss_KAN=0|gf_KAN=29|ga_KAN=9|status_KAN=C<!--Kanoa-->
+|win_MAT=3|draw_MAT=3|loss_MAT=2|gf_MAT=21|ga_MAT=12<!--Matansa-->
+|win_MPU=4|draw_MPU=3|loss_MPU=1|gf_MPU=21|ga_MPU=12
+|win_MDT=1|draw_MDT=0|loss_MDT=7|gf_MDT=6|ga_MDT=32
+|win_PAI=2|draw_PAI=0|loss_PAI=6|gf_PAI=16|ga_PAI=28
+
+<!--UPDATE positions below (check tiebreakers)-->
+|team_order = KAN, MPU, MAT, PAI, MDT
+
+<!--Team definitions (wikilinks in table)-->
+|name_KAN=[[Kanoa FC|Kanoa]]
+|name_MAT=[[Matansa FC|Matansa]]
+|name_MPU=[[MP United (Northern Mariana Islands)|MP United]]
+|name_MDT=Marianas Development Team
+|name_PAI=[[Paire FC|Paire]]
+
+<!--Promotion, qualification and relegation column definitions-->
+|res_col_header=Qualification
+|result1=PO |result2=PO |result3=PO |result4=PO
+|col_PO=yellow1 |text_PO=Qualification to Spring Playoffs
+}}</onlyinclude>
+
+===Playoffs===
+The qualified teams are seeded based on their placement on the regular season. The playoffs started on May 19, 2024.<ref name=NMI/>
+
+{{4TeamBracket|legs=1/1/1|aggregate=y|seeds=y
+| team-width = <!--90-->
+| RD1 = Semi-finals
+| RD2 = Finals
+| RD3 = Third-place Playoff
+
+|RD1-team1 = '''[[Kanoa FC|Kanoa]]'''
+|RD1-score1 = '''5'''
+|RD1-team2 = [[Paire FC|Paire]]
+|RD1-score2 = 0
+
+|RD1-team3 = '''[[Matansa FC|Matansa]]'''
+|RD1-score3 = '''2(5)'''
+|RD1-team4 = [[MP United (Northern Mariana Islands)|MP United]]
+|RD1-score4 = 2(3)
+
+|RD2-team1 = '''[[Kanoa FC|Kanoa]]'''
+|RD2-score1 = '''4'''
+|RD2-team2 = [[Matansa FC|Matansa]]
+|RD2-score2 = 2
+
+|RD3-team1 = '''[[MP United (Northern Mariana Islands)|MP United]]'''
+|RD3-score1 = '''4'''
+|RD3-team2 = [[Paire FC|Paire]]
+|RD3-score2 = 1
+}}
+
+==Fall league==
+===Regular season===
+<onlyinclude><!--To include this table in a page, use
+{{:2024 Marianas Soccer League 1|transcludesection=Fall league}}-->
+{{#invoke:Sports table|main|style=WDL
+|section=Fall League
+|source=[https://www.rsssf.org/tablesn/nmi2024.html#fall RSSSF]
+
+|update=complete
+|win_KAN=4|draw_KAN=0|loss_KAN=2|gf_KAN=21|ga_KAN=6<!--Kanoa-->
+|win_MAT=6|draw_MAT=0|loss_MAT=0|gf_MAT=25|ga_MAT=5|status_MAT=C<!--Matansa-->
+|win_MPU=2|draw_MPU=0|loss_MPU=4|gf_MPU=14|ga_MPU=19
+|win_MDT=0|draw_MDT=0|loss_MDT=6|gf_MDT=0|ga_MDT=30
+
+<!--UPDATE positions below (check tiebreakers)-->
+|team_order = MAT, KAN, MPU, MDT
+
+|name_KAN=[[Kanoa FC|Kanoa]]
+|name_MAT=[[Matansa FC|Matansa]]
+|name_MPU=[[MP United (Northern Mariana Islands)|MP United]]
+|name_MDT=Marianas Development Team
+
+<!--Promotion, qualification and relegation column definitions-->
+|res_col_header=Qualification
+|result1=PO |result2=PO |result3=PO |result4=PO
+|col_PO=yellow1 |text_PO=Advance to Fall Playoffs
+}}</onlyinclude>
+
+===Playoffs===
+The teams were seeded using their placement in the regular season. The playoffs started on November 10, 2024.<ref>[https://nmifa.powerupsports.com/index.php?page=SCHEDULES&sid=5163 Schedules], NMIFA Power up sports.</ref>
+
+{{4TeamBracket|legs=1/1/1|aggregate=y|seeds=y
+| team-width = <!--90-->
+| RD1 = Semi-finals
+| RD2 = Finals
+| RD3 = Third-place Playoff
+
+|RD1-team1 = '''[[Matansa FC|Matansa]]'''
+|RD1-score1 = '''7'''
+|RD1-team2 = Marianas Development Team
+|RD1-score2 = 1
+
+|RD1-team3 = [[MP United (Northern Mariana Islands)|MP United]]
+|RD1-score3 = 2
+|RD1-team4 = '''[[Kanoa FC|Kanoa]]'''
+|RD1-score4 = '''3'''
+
+|RD2-team1 = '''[[Matansa FC|Matansa]]'''
+|RD2-score1 = '''3'''
+|RD2-team2 = [[Kanoa FC|Kanoa]]
+|RD2-score2 = 2
+
+|RD3-team1 = Marianas Development Team
+|RD3-score1 = 0
+|RD3-team2 = '''[[MP United (Northern Mariana Islands)|MP United]]'''
+|RD3-score2 = '''3'''
+}}
+
+==References==
+{{Reflist}}
+
+{{Northern Mariana Championship}}
+
+{{DEFAULTSORT:2024 M League Division 1}}
+[[Category:Marianas Soccer League seasons]]
+[[Category:2024 in Asian association football leagues|Northern Mariana Islands]]
