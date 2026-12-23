@@ -1,0 +1,474 @@
+[
+{
+"id": 4517,
+"nome": "syrian-soccer-league-2008-2009",
+"rotulo": "2008/09",
+"jogos": 150,
+"primeira": "2008-10-10",
+"ultima": "2009-04-17"
+},
+{
+"id": 12039,
+"nome": "syrian-league-2009-2010",
+"rotulo": "2009/10",
+"jogos": 182,
+"primeira": "2009-10-09",
+"ultima": "2010-05-07"
+},
+{
+"id": 41298,
+"nome": "liga-siria-2010-11",
+"rotulo": "2010/11",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41299,
+"nome": "liga-siria-2007-08",
+"rotulo": "2007/08",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41300,
+"nome": "liga-siria-2006-07",
+"rotulo": "2006/07",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41301,
+"nome": "liga-siria-2005-06",
+"rotulo": "2005/06",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41302,
+"nome": "liga-siria-2004-05",
+"rotulo": "2004/05",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41303,
+"nome": "liga-siria-2003-04",
+"rotulo": "2003/04",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41304,
+"nome": "liga-siria-1999-00",
+"rotulo": "1999/00",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41305,
+"nome": "liga-siria-1996-97",
+"rotulo": "1996/97",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41306,
+"nome": "liga-siria-1995-96",
+"rotulo": "1995/96",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41307,
+"nome": "liga-siria-1994-95",
+"rotulo": "1994/95",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41308,
+"nome": "liga-siria-1993-94",
+"rotulo": "1993/94",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41309,
+"nome": "liga-siria-1992-93",
+"rotulo": "1992/93",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41310,
+"nome": "liga-siria-1991-92",
+"rotulo": "1991/92",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41311,
+"nome": "liga-siria-1990-91",
+"rotulo": "1990/91",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41312,
+"nome": "liga-siria-1989-90",
+"rotulo": "1989/90",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41313,
+"nome": "liga-siria-1988-89",
+"rotulo": "1988/89",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41314,
+"nome": "liga-siria-1987-88",
+"rotulo": "1987/88",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41315,
+"nome": "liga-siria-1986-87",
+"rotulo": "1986/87",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41316,
+"nome": "liga-siria-1983-84",
+"rotulo": "1983/84",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41317,
+"nome": "liga-siria-1982-83",
+"rotulo": "1982/83",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41318,
+"nome": "liga-siria-1981-82",
+"rotulo": "1981/82",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41319,
+"nome": "liga-siria-1980-81",
+"rotulo": "1980/81",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41320,
+"nome": "liga-siria-1979-80",
+"rotulo": "1979/80",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41321,
+"nome": "liga-siria-1977-78",
+"rotulo": "1977/78",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41322,
+"nome": "liga-siria-1976-77",
+"rotulo": "1976/77",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41323,
+"nome": "liga-siria-1974-75",
+"rotulo": "1974/75",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41324,
+"nome": "liga-siria-1973-74",
+"rotulo": "1973/74",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41325,
+"nome": "liga-siria-1971-72",
+"rotulo": "1971/72",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41326,
+"nome": "liga-siria-1970-71",
+"rotulo": "1970/71",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41327,
+"nome": "liga-siria-1967-68",
+"rotulo": "1967/68",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41328,
+"nome": "liga-siria-1966-67",
+"rotulo": "1966/67",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41508,
+"nome": "liga-siria-2002-03",
+"rotulo": "2002/03",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41509,
+"nome": "liga-siria-2001-02",
+"rotulo": "2001/02",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41510,
+"nome": "liga-siria-2000-01",
+"rotulo": "2000/01",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41511,
+"nome": "liga-siria-1998-99",
+"rotulo": "1998/99",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41512,
+"nome": "liga-siria-1997-98",
+"rotulo": "1997/98",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41513,
+"nome": "liga-siria-1985-86",
+"rotulo": "1985/86",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41514,
+"nome": "liga-siria-1984-85",
+"rotulo": "1984/85",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41515,
+"nome": "liga-siria-1978-79",
+"rotulo": "1978/79",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41516,
+"nome": "liga-siria-1975-76",
+"rotulo": "1975/76",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 41517,
+"nome": "liga-siria-1972-73",
+"rotulo": "1972/73",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 55897,
+"nome": "liga-siria-2011-12",
+"rotulo": "2011/12",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77729,
+"nome": "liga-siria-2013-14",
+"rotulo": "2013/14",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77730,
+"nome": "liga-siria-2012-13",
+"rotulo": "2012/13",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 90153,
+"nome": "liga-siria-2014-15",
+"rotulo": "2014/15",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101972,
+"nome": "liga-siria-2015-16",
+"rotulo": "2015/16",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 119593,
+"nome": "liga-siria-1969-70",
+"rotulo": "1969/70",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 119594,
+"nome": "liga-siria-1968-69",
+"rotulo": "1968/69",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 126466,
+"nome": "syria-first-division-2016-17",
+"rotulo": "2016/17",
+"jogos": 240,
+"primeira": "2016-12-23",
+"ultima": "2017-08-18"
+},
+{
+"id": 126469,
+"nome": "syria-first-division-2017-18",
+"rotulo": "2017/18",
+"jogos": 182,
+"primeira": "2017-10-20",
+"ultima": "2018-05-16"
+},
+{
+"id": 129042,
+"nome": "syria-first-division-2018-19",
+"rotulo": "2018/19",
+"jogos": 91,
+"primeira": "2018-09-21",
+"ultima": "2018-12-14"
+},
+{
+"id": 150980,
+"nome": "first-division-2019-20",
+"rotulo": "2019/20",
+"jogos": 182,
+"primeira": "2019-10-20",
+"ultima": "2020-07-28"
+},
+{
+"id": 159712,
+"nome": "first-division-2020-21",
+"rotulo": "2020/21",
+"jogos": 182,
+"primeira": "2020-10-21",
+"ultima": "2021-05-09"
+},
+{
+"id": 159714,
+"nome": "first-division-2021-22",
+"rotulo": "2021/22",
+"jogos": 182,
+"primeira": "2021-01-18",
+"ultima": "2022-05-07"
+},
+{
+"id": 166808,
+"nome": "first-division-2022-23",
+"rotulo": "2022/23",
+"jogos": 122,
+"primeira": "2022-09-02",
+"ultima": "2023-05-31"
+},
+{
+"id": 184135,
+"nome": "first-division-2023-24",
+"rotulo": "2023/24",
+"jogos": 132,
+"primeira": "2023-09-22",
+"ultima": "2024-04-27"
+},
+{
+"id": 202574,
+"nome": "syria-premier-league-2024-25",
+"rotulo": "2024/25",
+"jogos": 72,
+"primeira": "2024-10-25",
+"ultima": "2025-07-12"
+}
+]

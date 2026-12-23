@@ -1,0 +1,2763 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+199899-0001,Al-Jaish de Damasco,Sayyed Bayazid,27,,penalti,RSSSF
+199899-0001,Al-Jaish de Damasco,Sayyed Bayazid,46,,normal,RSSSF
+199899-0001,Al-Jaish de Damasco,Sayyed Bayazid,58,,normal,RSSSF
+199899-0001,Al-Jaish de Damasco,Sayyed Bayazid,62,,normal,RSSSF
+199899-0001,Al-Jaish de Damasco,Raghdan Shehade,73,,normal,RSSSF
+199899-0002,Al-Horriya,Mohannad Sheikh-Dib,42,,normal,RSSSF
+199899-0002,Al-Horriya,Mohamed Shaikhali,45,,normal,RSSSF
+199899-0003,Teshrin,Abdullah Mando,90,,normal,RSSSF
+199899-0003,Al-Wahda de Damasco,Louay Taleb,75,,normal,RSSSF
+199899-0004,Al-Ahli de Damasco,Mahmoud al-Youssouf,4,,normal,RSSSF
+199899-0005,Al-Ittihad de Alepo,Mohamed Hammo,38,,normal,RSSSF
+199899-0007,Al-Mayadin,Saddam al-Rahmo,1,,normal,RSSSF
+199899-0007,Al-Mayadin,Maher Al-Rahbawi,20,,normal,RSSSF
+199899-0007,Al-Mayadin,Hafez al-Sahw,40,,penalti,RSSSF
+199899-0007,Homs Al-Fidaa,Mohamed Shaherli,33,,normal,RSSSF
+199899-0008,Al-Shorta de Alepo,Amer Qara-Ali,70,,normal,RSSSF
+199899-0008,Al-Shorta de Alepo,Ahmed Da'ada'a,85,,normal,RSSSF
+199899-0008,Al-Jaish de Damasco,Abdulmonhem Ahmad,8,,contra,RSSSF
+199899-0008,Al-Jaish de Damasco,Ahmad Azzam,26,,normal,RSSSF
+199899-0009,Homs Al-Fidaa,Tamam Hourani,24,,normal,RSSSF
+199899-0009,Homs Al-Fidaa,Tamam Hourani,58,,normal,RSSSF
+199899-0009,Homs Al-Fidaa,Hassan Ibrahim,42,,penalti,RSSSF
+199899-0009,Homs Al-Fidaa,Hassan Ibrahim,79,,penalti,RSSSF
+199899-0009,Al-Ittihad de Alepo,Anas Sari,25,,normal,RSSSF
+199899-0009,Al-Ittihad de Alepo,Mohamed Hammo,28,,normal,RSSSF
+199899-0010,Al-Jihad,Dawood Yaaqoub,44,,normal,RSSSF
+199899-0010,Al-Karama,Tamer al-Lawz,13,,normal,RSSSF
+199899-0010,Al-Karama,Mohannad Shamma,76,,normal,RSSSF
+199899-0011,Al-Wahda de Damasco,Mahmoud Mahmalji,45,,normal,RSSSF
+199899-0011,Al-Shorta de Damasco,Mohamed Attar,42,,normal,RSSSF
+199899-0012,Jabala,Ussama al-Basha,28,,normal,RSSSF
+199899-0012,Jabala,Ussama al-Basha,52,,normal,RSSSF
+199899-0012,Jabala,Mazen Assa'ad,48,,normal,RSSSF
+199899-0012,Jabala,Laurence Shémali,87,,normal,RSSSF
+199899-0012,Teshrin,Abdullah Mando,89,,normal,RSSSF
+199899-0013,Hottin,Ziad Sha'abo,10,,normal,RSSSF
+199899-0014,Al-Ahli de Damasco,Nabil al-Shahma,45,,normal,RSSSF
+199899-0014,Al-Ahli de Damasco,Nabil al-Shahma,48,,normal,RSSSF
+199899-0014,Al-Ahli de Damasco,Mohamed Shéblaq,84,,normal,RSSSF
+199899-0014,Al-Mayadin,Hafez al-Sahw,79,,penalti,RSSSF
+199899-0015,Al-Horriya,Mahmoud Rahin,26,,normal,RSSSF
+199899-0015,Al-Wahda de Damasco,Ibrahim Kabtoul,90,,normal,RSSSF
+199899-0016,Al-Karama,Abdulbasset Najjar,1,,normal,RSSSF
+199899-0016,Al-Karama,Ahmad Ghreir,20,,normal,RSSSF
+199899-0016,Al-Karama,Ahmad Ghreir,38,,normal,RSSSF
+199899-0016,Al-Karama,Sobhi Aqoul,60,,normal,RSSSF
+199899-0016,Al-Mayadin,Zoheir Owain,69,,penalti,RSSSF
+199899-0017,Homs Al-Fidaa,Hassan Ibrahim,43,,normal,RSSSF
+199899-0018,Al-Ittihad de Alepo,Anas Sabouni,27,,normal,RSSSF
+199899-0018,Al-Ittihad de Alepo,Mohannad al-Boushi,57,,normal,RSSSF
+199899-0018,Al-Ittihad de Alepo,Mohannad al-Boushi,82,,normal,RSSSF
+199899-0018,Al-Ittihad de Alepo,Youssouf Sheikh al-Ashra,62,,normal,RSSSF
+199899-0018,Al-Ittihad de Alepo,Fathallah al-Tawil,78,,normal,RSSSF
+199899-0018,Al-Ahli de Damasco,Nabil al-Shahma,22,,normal,RSSSF
+199899-0018,Al-Ahli de Damasco,Ibrahim Mohamed,65,,normal,RSSSF
+199899-0019,Al-Jaish de Damasco,Maher Melki,1,,normal,RSSSF
+199899-0019,Al-Jaish de Damasco,Tareq Jabban,79,,normal,RSSSF
+199899-0019,Hottin,Talal Shouman,37,,normal,RSSSF
+199899-0019,Hottin,Talal Shouman,90,,normal,RSSSF
+199899-0021,Al-Jihad,Haytham Kajjo,90,,normal,RSSSF
+199899-0022,Al-Ahli de Damasco,Maher Shamlas,53,,contra,RSSSF
+199899-0022,Al-Ahli de Damasco,Nabil Shahma,62,,normal,RSSSF
+199899-0022,Al-Ahli de Damasco,Nabil Shahma,76,,normal,RSSSF
+199899-0022,Teshrin,Salem Baraka,90,,normal,RSSSF
+199899-0023,Al-Mayadin,Nasser al-Kashash,67,,normal,RSSSF
+199899-0023,Al-Mayadin,Saddam Rahmo,84,,normal,RSSSF
+199899-0023,Al-Ittihad de Alepo,Anas Sari,63,,normal,RSSSF
+199899-0024,Jabala,Khaled Jadiba,90,,normal,RSSSF
+199899-0025,Homs Al-Fidaa,Hassan Ibrahim,12,,normal,RSSSF
+199899-0025,Al-Shorta de Damasco,Mohannad Eissa,70,,normal,RSSSF
+199899-0026,Al-Shorta de Alepo,Amer al-Ali,73,,normal,RSSSF
+199899-0026,Al-Karama,Fawwaz Mando,17,,normal,RSSSF
+199899-0026,Al-Karama,Fawwaz Mando,27,,normal,RSSSF
+199899-0027,Hottin,Talal Shouman,12,,penalti,RSSSF
+199899-0027,Al-Jihad,Abdulghani Abdulrazzaq,80,,normal,RSSSF
+199899-0029,Al-Shorta de Alepo,Abdulmonhem Ahmed,17,,normal,RSSSF
+199899-0029,Al-Shorta de Alepo,Wahid Oways,20,,normal,RSSSF
+199899-0029,Al-Shorta de Alepo,Ghazi Kathibi,78,,normal,RSSSF
+199899-0029,Hottin,Shehab Berro,60,,normal,RSSSF
+199899-0030,Al-Karama,Ahmad Ghreir,24,,normal,RSSSF
+199899-0030,Al-Karama,Tamer al-Lawz,55,,normal,RSSSF
+199899-0030,Al-Ittihad de Alepo,Anas Sabouni,40,,normal,RSSSF
+199899-0031,Al-Shorta de Damasco,Mohamed Attar,34,,normal,RSSSF
+199899-0032,Teshrin,Abdullah Mando,12,,normal,RSSSF
+199899-0032,Teshrin,Ali Sheikh-Dib,60,,normal,RSSSF
+199899-0032,Teshrin,Salem Baraka,86,,normal,RSSSF
+199899-0032,Al-Mayadin,Saddam Rahmo,22,,normal,RSSSF
+199899-0032,Al-Mayadin,Bashar al-Sheikh,49,,normal,RSSSF
+199899-0034,Al-Horriya,Mohamed Shaikhali,73,,normal,RSSSF
+199899-0035,Al-Wahda de Damasco,Mahmoud Mahmalji,18,,normal,RSSSF
+199899-0035,Al-Wahda de Damasco,Mahmoud Mahmalji,23,,normal,RSSSF
+199899-0035,Al-Shorta de Alepo,Amer al-Ali,84,,normal,RSSSF
+199899-0036,Al-Karama,Hossam Mousalli,47,,normal,RSSSF
+199899-0037,Homs Al-Fidaa,Mohamed Shaherli,47,,normal,RSSSF
+199899-0037,Al-Jaish de Damasco,Maher al-Sayyed,19,,normal,RSSSF
+199899-0037,Al-Jaish de Damasco,Maher al-Sayyed,87,,normal,RSSSF
+199899-0037,Al-Jaish de Damasco,Sayyed Bayazid,22,,normal,RSSSF
+199899-0038,Al-Ittihad de Alepo,Ammar Rihawi,3,,normal,RSSSF
+199899-0038,Al-Ittihad de Alepo,Anas Sari,56,,normal,RSSSF
+199899-0038,Teshrin,Ussama Zouzou,45,,normal,RSSSF
+199899-0039,Jabala,Mazen Assa'ad,75,,normal,RSSSF
+199899-0039,Al-Jihad,Dawood Ya'aqoub,7,,normal,RSSSF
+199899-0040,Al-Mayadin,Abdou al-Dabal,53,,normal,RSSSF
+199899-0040,Al-Shorta de Damasco,Mohamed Attar,78,,normal,RSSSF
+199899-0042,Al-Jaish de Damasco,Imad Shéhadé,1,,normal,RSSSF
+199899-0042,Al-Jaish de Damasco,Mohamed Khalaf,41,,normal,RSSSF
+199899-0042,Al-Jaish de Damasco,Massa'ab Mohamed,68,,normal,RSSSF
+199899-0042,Al-Jaish de Damasco,Maher Melki,90,,normal,RSSSF
+199899-0042,Al-Ahli de Damasco,Nabil al-Shahma,87,,normal,RSSSF
+199899-0044,Al-Karama,Ahmad Turkmani,7,,normal,RSSSF
+199899-0044,Al-Karama,Ahmad Ghreir,64,,normal,RSSSF
+199899-0044,Teshrin,Salem Baraka,29,,normal,RSSSF
+199899-0045,Al-Shorta de Damasco,Mohannad Eissa,45,,normal,RSSSF
+199899-0045,Al-Ittihad de Alepo,Ammar Rihawi,15,,normal,RSSSF
+199899-0046,Al-Shorta de Alepo,Ahmad Da'ada'a,75,,normal,RSSSF
+199899-0047,Al-Jihad,Haytham Kajjo,16,,normal,RSSSF
+199899-0047,Al-Jihad,Haytham Kajjo,77,,normal,RSSSF
+199899-0047,Al-Jihad,Ghandi Hussein,45,,normal,RSSSF
+199899-0048,Al-Horriya,Mohamed Shaikhali,19,,normal,RSSSF
+199899-0048,Al-Horriya,Mustapha Homsi,63,,normal,RSSSF
+199899-0048,Al-Mayadin,Saddam al-Rahmo,48,,normal,RSSSF
+199899-0050,Al-Wahda de Damasco,Assaf Khalifa,11,,normal,RSSSF
+199899-0050,Al-Karama,Hassan al-Masri,82,,normal,RSSSF
+199899-0051,Al-Jaish de Damasco,Imad Shéhadé,14,,normal,RSSSF
+199899-0051,Al-Jaish de Damasco,Maher Malki,26,,normal,RSSSF
+199899-0051,Al-Jaish de Damasco,Badr al-Ali,72,,normal,RSSSF
+199899-0051,Al-Jaish de Damasco,Maher al-Sayyed,74,,normal,RSSSF
+199899-0052,Al-Ittihad de Alepo,Anas Sari,17,,normal,RSSSF
+199899-0052,Al-Horriya,Mustapha Homsi,52,,penalti,RSSSF
+199899-0053,Jabala,Mazen Assa'ad,30,,normal,RSSSF
+199899-0053,Hottin,Aref al-Agha,87,,normal,RSSSF
+199899-0054,Homs Al-Fidaa,Hassan Ibrahim,67,,normal,RSSSF
+199899-0054,Al-Shorta de Alepo,Mustapha Qadir,80,,normal,RSSSF
+199899-0055,Teshrin,Abdullah Mando,55,,normal,RSSSF
+199899-0055,Al-Shorta de Damasco,Mohamed Gharibeh,32,,normal,RSSSF
+199899-0055,Al-Shorta de Damasco,Samir Shibani,39,,normal,RSSSF
+199899-0055,Al-Shorta de Damasco,Maher Mustapha,65,,normal,RSSSF
+199899-0058,Al-Jaish de Damasco,Nouhad Al-Hajj Mustapha,7,,normal,RSSSF
+199899-0058,Al-Jaish de Damasco,Mohannad Bitar,85,,normal,RSSSF
+199899-0060,Hottin,Ammar Yassin,35,,normal,RSSSF
+199899-0060,Hottin,Aref Al-Agha,90,,penalti,RSSSF
+199899-0060,Al-Ittihad de Alepo,Anas Sari,9,,normal,RSSSF
+199899-0060,Al-Ittihad de Alepo,Youssouf Al-Hassan,72,,normal,RSSSF
+199899-0060,Al-Ittihad de Alepo,Yasser Lababidi,85,,normal,RSSSF
+199899-0061,Al-Wahda de Damasco,Louay Taleb,47,,normal,RSSSF
+199899-0061,Al-Wahda de Damasco,Louay Taleb,90,,normal,RSSSF
+199899-0061,Al-Wahda de Damasco,Mahmoud Mahmalji,57,,normal,RSSSF
+199899-0061,Al-Wahda de Damasco,Mahmoud Mahmalji,65,,normal,RSSSF
+199899-0061,Al-Wahda de Damasco,Mahmoud Mahmalji,75,,normal,RSSSF
+199899-0061,Al-Mayadin,Omar Al-Hamash,83,,normal,RSSSF
+199899-0062,Al-Jihad,Haytham Kajjo,73,,normal,RSSSF
+199899-0062,Al-Shorta de Damasco,Samir Shibani,83,,normal,RSSSF
+199899-0063,Al-Jaish de Damasco,Nouhad Al-Hajj Mustapha,23,,normal,RSSSF
+199899-0063,Al-Jaish de Damasco,Ahmed Azzam,36,,normal,RSSSF
+199899-0063,Al-Shorta de Damasco,Maher Mustapha,43,,normal,RSSSF
+199899-0070,Al-Shorta de Damasco,Ayyad Abdulkarim,22,,normal,RSSSF
+199899-0070,Al-Shorta de Damasco,Rami Bastanli,60,,normal,RSSSF
+199899-0070,Al-Shorta de Alepo,Nader Hallaq,21,,normal,RSSSF
+199899-0070,Al-Shorta de Alepo,Nader Hallaq,90,,normal,RSSSF
+199899-0070,Al-Shorta de Alepo,Ahmed Daada'a,40,,normal,RSSSF
+199899-0072,Al-Wahda de Damasco,Mahmoud Mahmalji,15,,normal,RSSSF
+199899-0073,Teshrin,Amjad Hajj Abdou,2,,normal,RSSSF
+199899-0073,Teshrin,Adel Jouni,27,,normal,RSSSF
+199899-0074,Homs Al-Fidaa,Hassan Ibrahim,9,,normal,RSSSF
+199899-0074,Homs Al-Fidaa,Hassan Ibrahim,58,,normal,RSSSF
+199899-0074,Homs Al-Fidaa,Hassan Ibrahim,59,,normal,RSSSF
+199899-0074,Homs Al-Fidaa,Tamam Hourani,44,,normal,RSSSF
+199899-0074,Al-Ahli de Damasco,Nabil Al-Shahma,13,,normal,RSSSF
+199899-0074,Al-Ahli de Damasco,Nabil Al-Shahma,85,,normal,RSSSF
+199899-0075,Jabala,Mazen Assa'ad,59,,normal,RSSSF
+199899-0077,Al-Wahda de Damasco,Jamal Ma'ao,58,,normal,RSSSF
+199899-0077,Teshrin,Al-Youssouf,37,,normal,RSSSF
+199899-0078,Al-Karama,Hassan Abbas,30,,normal,RSSSF
+199899-0078,Al-Karama,Fawwaz Mando,70,,normal,RSSSF
+199899-0078,Al-Karama,Akram Ghreir,90,,normal,RSSSF
+199899-0079,Al-Ittihad de Alepo,Laurence Shémali,83,,contra,RSSSF
+199899-0080,Al-Jihad,Abdulghani Albulrazzaq,32,,normal,RSSSF
+199899-0080,Al-Jaish de Damasco,Mohannad Bitar,12,,normal,RSSSF
+199899-0080,Al-Jaish de Damasco,Ahmad Koussa,28,,normal,RSSSF
+199899-0080,Al-Jaish de Damasco,Sayyed Bayazid,36,,normal,RSSSF
+199899-0080,Al-Jaish de Damasco,Sayyed Bayazid,85,,penalti,RSSSF
+199899-0081,Homs Al-Fidaa,Tamam Hourani,20,,normal,RSSSF
+199899-0081,Al-Mayadin,Hisham Khalaf,65,,normal,RSSSF
+199899-0082,Hottin,Talal Shouman,4,,normal,RSSSF
+199899-0082,Hottin,Aref Al-Agha,82,,normal,RSSSF
+199899-0083,Al-Shorta de Alepo,Nader Hallaq,35,,normal,RSSSF
+199899-0083,Al-Horriya,Abdulkarim Al-Saleh,43,,normal,RSSSF
+199899-0083,Al-Horriya,Mahmoud Rahim,53,,normal,RSSSF
+199899-0086,Teshrin,Mohamed Al-Youssouf,78,,penalti,RSSSF
+199899-0086,Teshrin,Ahmed Kerdeghli,90,,normal,RSSSF
+199899-0086,Jabala,Hossam Rifayi,47,,normal,RSSSF
+199899-0087,Al-Horriya,Abdulkarim Saleh,35,,normal,RSSSF
+199899-0087,Al-Horriya,Mustapha Homsi,48,,penalti,RSSSF
+199899-0087,Al-Horriya,Mustapha Homsi,52,,normal,RSSSF
+199899-0087,Hottin,Aref Al-Agha,42,,normal,RSSSF
+199899-0087,Hottin,Aref Al-Agha,80,,normal,RSSSF
+199899-0088,Al-Karama,Tamer Al-Lawz,41,,normal,RSSSF
+199899-0088,Al-Karama,Fawwaz Mando,90,,normal,RSSSF
+199899-0089,Al-Mayadin,Mahib Al-Sayer,36,,normal,RSSSF
+199899-0089,Al-Mayadin,Mahib Al-Sayer,63,,normal,RSSSF
+199899-0089,Al-Ahli de Damasco,Nabil Al-Shahma,53,,normal,RSSSF
+199899-0090,Al-Shorta de Damasco,Hussein Damiriyyeh,53,,normal,RSSSF
+199899-0091,Al-Wahda de Damasco,Tareq Mallah,90,,normal,RSSSF
+199899-0091,Al-Horriya,Mohamed Mustapha,20,,normal,RSSSF
+199899-0091,Al-Horriya,Mohannad Al-Sheikh Dib,60,,normal,RSSSF
+199899-0093,Homs Al-Fidaa,Ayyad Mando,7,,normal,RSSSF
+199899-0093,Homs Al-Fidaa,Hassan Ibrahim,51,,normal,RSSSF
+199899-0093,Homs Al-Fidaa,Mohamed Shahérli,60,,normal,RSSSF
+199899-0093,Teshrin,Amjad Salah Abdu,71,,normal,RSSSF
+199899-0093,Teshrin,Salem Baraka,84,,normal,RSSSF
+199899-0093,Teshrin,Mohamed Al-Youssouf,90,1,normal,RSSSF
+199899-0093,Teshrin,Ahmed Kerdeghli,90,2,normal,RSSSF
+199899-0094,Al-Ittihad de Alepo,Fathallah Al-Tawil,19,,normal,RSSSF
+199899-0094,Al-Ittihad de Alepo,Anas Sari,45,,normal,RSSSF
+199899-0094,Al-Ittihad de Alepo,Anas Sari,49,,penalti,RSSSF
+199899-0094,Al-Ittihad de Alepo,Samer Hozam,58,,normal,RSSSF
+199899-0094,Al-Ittihad de Alepo,Jamal Hamami,83,,normal,RSSSF
+199899-0095,Al-Jihad,Hassan Jajan,52,,penalti,RSSSF
+199899-0096,Al-Karama,Shadi Hajj-Beik,75,,normal,RSSSF
+199899-0097,Jabala,Mazen Assa'ad,90,,normal,RSSSF
+199899-0099,Al-Ittihad de Alepo,Mohannad Al-Boushi,5,,normal,RSSSF
+199899-0099,Al-Ittihad de Alepo,Anas Sari,12,,normal,RSSSF
+199899-0099,Al-Ittihad de Alepo,Anas Sari,40,,normal,RSSSF
+199899-0099,Al-Ittihad de Alepo,Mahmoud Hammo,65,,normal,RSSSF
+199899-0100,Al-Jaish de Damasco,Ahmad Azzam,65,,normal,RSSSF
+199899-0100,Al-Jaish de Damasco,Tareq Jabban,78,,normal,RSSSF
+199899-0100,Al-Wahda de Damasco,Safwan Habayeb,73,,normal,RSSSF
+199899-0101,Al-Karama,Shadi Hajj-Beik,61,,normal,RSSSF
+199899-0101,Al-Karama,Fawwaz Mando,69,,normal,RSSSF
+199899-0101,Al-Shorta de Alepo,Nader Hallaq,57,,normal,RSSSF
+199899-0102,Jabala,Mazen Assa'ad,83,,normal,RSSSF
+199899-0103,Teshrin,Amjad Hajj-Abdou,63,,normal,RSSSF
+199899-0103,Teshrin,Mohamed Al-Youssouf,73,,penalti,RSSSF
+199899-0103,Al-Ahli de Damasco,Nabil Shahma,40,,normal,RSSSF
+199899-0105,Al-Shorta de Damasco,Maher Mustapha,63,,normal,RSSSF
+199899-0106,Al-Ittihad de Alepo,Mohannad Al-Boushi,40,,normal,RSSSF
+199899-0106,Al-Ittihad de Alepo,Mohannad Al-Boushi,51,,normal,RSSSF
+199899-0106,Al-Karama,Akram Ghreir,78,,normal,RSSSF
+199899-0106,Al-Karama,Ahmad Ghreir,90,,normal,RSSSF
+199899-0108,Al-Wahda de Damasco,Jamal Maoud,36,,normal,RSSSF
+199899-0108,Al-Jihad,Jawhar Damous,71,,normal,RSSSF
+199899-0109,Homs Al-Fidaa,Mahamed Bakkour,10,,contra,RSSSF
+199899-0109,Homs Al-Fidaa,Hassan Ibrahim,73,,penalti,RSSSF
+199899-0109,Al-Horriya,Mustapha Homsi,49,,penalti,RSSSF
+199899-0110,Al-Shorta de Alepo,Wahid Owayyes,56,,normal,RSSSF
+199899-0111,Al-Mayadin,Hisham Khalaf,82,,normal,RSSSF
+199899-0111,Teshrin,Abdullah Mando,63,,normal,RSSSF
+199899-0112,Al-Jaish de Damasco,Tareq Jabban,46,,normal,RSSSF
+199899-0112,Al-Jaish de Damasco,Maher Al-Sayyed,77,,normal,RSSSF
+199899-0112,Homs Al-Fidaa,Hassan Ibrahim,57,,penalti,RSSSF
+199899-0113,Al-Wahda de Damasco,Ismail Fatout,32,,normal,RSSSF
+199899-0114,Teshrin,Abdullah Mando,30,,normal,RSSSF
+199899-0114,Teshrin,Abdullah Mando,33,,penalti,RSSSF
+199899-0114,Al-Ittihad de Alepo,Ammar Rihawi,75,,normal,RSSSF
+199899-0115,Al-Karama,Ahmad Ghreir,63,,normal,RSSSF
+199899-0116,Al-Shorta de Damasco,Khalil Shawi,10,,normal,RSSSF
+199899-0116,Al-Shorta de Damasco,Maher Mustapha,60,,normal,RSSSF
+199899-0116,Al-Mayadin,Omar Al-Hamash,7,,normal,RSSSF
+199899-0116,Al-Mayadin,Omar Al-Hamash,81,,normal,RSSSF
+199899-0117,Al-Horriya,Mohamed Shaikhali,33,,normal,RSSSF
+199899-0118,Al-Jihad,Abdulghani Saleh,27,,normal,RSSSF
+199899-0119,Al-Wahda de Damasco,Safwan Habayeb,18,,normal,RSSSF
+199899-0119,Al-Wahda de Damasco,Ismail Fatout,42,,normal,RSSSF
+199899-0120,Teshrin,Shadi Marhi,53,,normal,RSSSF
+199899-0120,Al-Karama,Tamer Al-Lawz,82,,normal,RSSSF
+199899-0121,Al-Ahli de Damasco,Sharif Kurdiyyeh,6,,contra,RSSSF
+199899-0121,Al-Jaish de Damasco,Sayyed Bayazid,25,,normal,RSSSF
+199899-0121,Al-Jaish de Damasco,Sayyed Bayazid,49,,normal,RSSSF
+199899-0121,Al-Jaish de Damasco,Sayyed Bayazid,90,,normal,RSSSF
+199899-0121,Al-Jaish de Damasco,Mohamed Khalaf,40,,normal,RSSSF
+199899-0121,Al-Jaish de Damasco,Sharif Kurdiyyeh,70,,normal,RSSSF
+199899-0121,Al-Jaish de Damasco,Yamen Shibli,78,,normal,RSSSF
+199899-0123,Homs Al-Fidaa,Ayyad Mando,67,,normal,RSSSF
+199899-0124,Jabala,Ali Moussa,23,,normal,RSSSF
+199899-0124,Jabala,Ahmad Najjar,27,,normal,RSSSF
+199899-0124,Jabala,Ammar Shémali,55,,normal,RSSSF
+199899-0125,Al-Mayadin,Saddam Al-Rahmo,23,,normal,RSSSF
+199899-0125,Al-Horriya,Mohamed Mustapha,61,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Sayyed Bayazid,5,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Sayyed Bayazid,55,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Sayyed Bayazid,60,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,28,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Maher Al-Sayyed,45,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Yamen Shebli,75,,normal,RSSSF
+199899-0126,Al-Jaish de Damasco,Ahmad Koussa,86,,normal,RSSSF
+199899-0126,Al-Mayadin,Saddam Al-Rahmo,20,,normal,RSSSF
+199899-0126,Al-Mayadin,Walid Al-Ali,25,,normal,RSSSF
+199899-0127,Al-Shorta de Alepo,Nader Hallaq,42,,normal,RSSSF
+199899-0128,Al-Horriya,Mohamed Shaikhali,36,,normal,RSSSF
+199899-0128,Al-Horriya,Mustapha Homsi,90,,normal,RSSSF
+199899-0128,Al-Ittihad de Alepo,Anas Sari,72,,penalti,RSSSF
+199899-0128,Al-Ittihad de Alepo,Mohamed Hammoud,76,,normal,RSSSF
+199899-0130,Teshrin,Oussama Zouzou,86,,normal,RSSSF
+199899-0131,Hottin,Aref Agha,5,,normal,RSSSF
+199899-0131,Hottin,Talal Shouman,27,,normal,RSSSF
+199899-0131,Hottin,Talal Shouman,53,,normal,RSSSF
+199899-0131,Hottin,Ziad Sha'abo,40,,normal,RSSSF
+199899-0131,Hottin,Wafi Taha,82,,normal,RSSSF
+199899-0131,Jabala,Mazen Assa'ad,6,,normal,RSSSF
+199899-0132,Al-Jihad,Qazzafi Ismat,7,,normal,RSSSF
+199899-0132,Al-Jihad,Jomarad Moussa,69,,normal,RSSSF
+199899-0133,Al-Ahli de Damasco,Omar Khalil,63,,normal,RSSSF
+199899-0133,Al-Ahli de Damasco,Omar Khalil,66,,normal,RSSSF
+199899-0134,Al-Ittihad de Alepo,Ammar Rihawi,34,,normal,RSSSF
+199899-0134,Al-Jaish de Damasco,Ahmed Koussa,42,,normal,RSSSF
+199899-0135,Al-Karama,Tamer Al-Lawz,23,,normal,RSSSF
+199899-0135,Al-Karama,Tamer Al-Lawz,90,,normal,RSSSF
+199899-0136,Teshrin,Salem Baraka,9,,normal,RSSSF
+199899-0136,Teshrin,Amjad Hajj Abdou,65,,normal,RSSSF
+199899-0136,Al-Horriya,Mustapha Homsi,25,,normal,RSSSF
+199899-0137,Jabala,Mazen Assa'ad,69,,normal,RSSSF
+199899-0137,Jabala,Laurence Shémali,79,,normal,RSSSF
+199899-0137,Al-Wahda de Damasco,Zakariya Alloush,60,,normal,RSSSF
+199899-0138,Homs Al-Fidaa,Tamam Hourani,7,,normal,RSSSF
+199899-0138,Homs Al-Fidaa,Mohamed Shahérli,42,,normal,RSSSF
+199899-0138,Hottin,Ziad Sha'abo,17,,normal,RSSSF
+199899-0138,Hottin,Ziad Sha'abo,83,,normal,RSSSF
+199899-0139,Al-Mayadin,Omar Al-Hamash,74,,normal,RSSSF
+199899-0139,Al-Jihad,Haytham Kajjo,30,,normal,RSSSF
+199899-0139,Al-Jihad,Malek Sahdo,50,,normal,RSSSF
+199899-0140,Al-Wahda de Damasco,Assaf Khalifa,23,,normal,RSSSF
+199899-0140,Al-Wahda de Damasco,Assaf Khalifa,58,,normal,RSSSF
+199899-0140,Al-Wahda de Damasco,Rashid Al-Halabi,36,,normal,RSSSF
+199899-0140,Al-Wahda de Damasco,Rashid Al-Halabi,74,,normal,RSSSF
+199899-0140,Al-Wahda de Damasco,Jamal Mao,87,,normal,RSSSF
+199899-0141,Al-Shorta de Alepo,Nader Halaq,27,,normal,RSSSF
+199899-0141,Al-Shorta de Alepo,Abdullah Dabbah,71,,normal,RSSSF
+199899-0141,Al-Mayadin,Bashar Al-Sheikh,53,,normal,RSSSF
+199899-0142,Al-Jaish de Damasco,Sayyed Bayazid,2,,normal,RSSSF
+199899-0142,Al-Jaish de Damasco,Mohamed Khalaf,8,,normal,RSSSF
+199899-0142,Al-Jaish de Damasco,Ahmed Koussa,54,,normal,RSSSF
+199899-0143,Al-Karama,Samer Ouyoun Al-Soud,86,,normal,RSSSF
+199899-0143,Jabala,Ali Moussa,46,,normal,RSSSF
+199899-0143,Jabala,Mazen Assa'ad,48,,normal,RSSSF
+199899-0143,Jabala,Laurence Shémali,68,,normal,RSSSF
+199899-0143,Jabala,Ahmed al-Najjar,90,,normal,RSSSF
+199899-0144,Al-Jihad,Haytham Kajjo,30,,normal,RSSSF
+199899-0144,Al-Jihad,Haytham Kajjo,60,,normal,RSSSF
+199899-0144,Al-Jihad,Malek Sahdo,45,,normal,RSSSF
+199899-0144,Al-Jihad,Abdulghani Abdulrazzaq,63,,normal,RSSSF
+199899-0144,Al-Jihad,Abdulghani Abdulrazzaq,89,,normal,RSSSF
+199899-0145,Al-Horriya,Mustapha Homsi,18,,normal,RSSSF
+199899-0145,Al-Horriya,Mohamed Shaikhali,42,,normal,RSSSF
+199899-0146,Hottin,Aref Al-Agha,1,,normal,RSSSF
+199899-0146,Hottin,Aref Al-Agha,42,,normal,RSSSF
+199899-0146,Hottin,Talal Shouman,72,,normal,RSSSF
+199899-0146,Hottin,Talal Shouman,90,,normal,RSSSF
+199899-0148,Jabala,Laurence Shémali,13,,normal,RSSSF
+199899-0148,Jabala,Laurence Shémali,16,,normal,RSSSF
+199899-0149,Teshrin,Abdullah Mando,1,,penalti,RSSSF
+199899-0149,Teshrin,Abdullah Mando,74,,normal,RSSSF
+199899-0149,Teshrin,Salem Baraka,62,,normal,RSSSF
+199899-0149,Al-Shorta de Alepo,Ahmad Daada'a,46,,normal,RSSSF
+199899-0150,Al-Jaish de Damasco,Maher Al-Sayyed,50,,normal,RSSSF
+199899-0150,Al-Jaish de Damasco,Maher Al-Sayyed,81,,normal,RSSSF
+199899-0150,Al-Jaish de Damasco,Mohamed Koussa,77,,contra,RSSSF
+199899-0151,Al-Karama,Hassan Abbas,20,,normal,RSSSF
+199899-0151,Al-Karama,Tamer Al-Lawz,69,,normal,RSSSF
+199899-0151,Homs Al-Fidaa,Ayyad Mando,47,,normal,RSSSF
+199899-0152,Al-Ittihad de Alepo,Nouhad Al-Boushi,55,,normal,RSSSF
+199899-0152,Hottin,Talal Shouman,38,,normal,RSSSF
+199899-0152,Hottin,Bilal Sari,79,,normal,RSSSF
+199899-0153,Al-Wahda de Damasco,Assaf Khalifa,50,,normal,RSSSF
+199899-0154,Al-Shorta de Damasco,Mohamed Attar,45,,normal,RSSSF
+199899-0154,Al-Jaish de Damasco,Mohamed Khalaf,60,,normal,RSSSF
+199899-0155,Al-Ittihad de Alepo,Anas Sari,70,,normal,RSSSF
+199899-0155,Al-Ittihad de Alepo,Anas Sari,83,,penalti,RSSSF
+199899-0155,Al-Ittihad de Alepo,Nouhad al-Boushi,80,,normal,RSSSF
+199899-0158,Al-Jihad,Haytham Kajjo,34,,normal,RSSSF
+199899-0158,Teshrin,Salem Baraka,77,,normal,RSSSF
+199899-0159,Al-Horriya,Mohamed Shaikhali,9,,normal,RSSSF
+199899-0159,Al-Horriya,Ahmad Basla,52,,normal,RSSSF
+199899-0159,Al-Horriya,Haji Qader,70,,normal,RSSSF
+199899-0159,Al-Karama,Tamer al-Lawz,11,,normal,RSSSF
+199899-0160,Hottin,Ziad Sha'abo,39,,normal,RSSSF
+199899-0160,Hottin,Talal Shouman,84,,normal,RSSSF
+199899-0160,Al-Mayadin,Omar al-Hamash,87,,normal,RSSSF
+199899-0161,Al-Ahli de Damasco,Nabil Shahma,57,,normal,RSSSF
+199899-0161,Homs Al-Fidaa,Mohamed Shahérli,73,,normal,RSSSF
+199899-0163,Al-Wahda de Damasco,Louay Taleb,24,,normal,RSSSF
+199899-0163,Al-Wahda de Damasco,Zakariya Alloush,74,,normal,RSSSF
+199899-0164,Al-Jihad,Jomrad Moussa,13,,normal,RSSSF
+199899-0169,Al-Shorta de Alepo,Ahmad Daada'a,71,,normal,RSSSF
+199899-0169,Al-Shorta de Alepo,Amer al-Ali,83,,normal,RSSSF
+199899-0169,Al-Ahli de Damasco,Nabil al-Shahma,36,,normal,RSSSF
+199899-0170,Al-Wahda de Damasco,Ismail Fatout,75,,normal,RSSSF
+199899-0171,Al-Jaish de Damasco,Badr al-Ali,33,,normal,RSSSF
+199899-0171,Al-Jaish de Damasco,Ahmad Azzam,40,,normal,RSSSF
+199899-0171,Al-Jaish de Damasco,Ahmad Azzam,55,,normal,RSSSF
+199899-0171,Al-Jaish de Damasco,Tareq Jabban,77,,penalti,RSSSF
+199899-0171,Al-Jaish de Damasco,Maher al-Sayyed,79,,normal,RSSSF
+199899-0171,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,89,,normal,RSSSF
+199899-0171,Al-Jaish de Damasco,Maher Malki,90,,normal,RSSSF
+199899-0171,Al-Ittihad de Alepo,Samer Hozam,4,,normal,RSSSF
+199899-0171,Al-Ittihad de Alepo,Mohannad al-Boushi,45,,normal,RSSSF
+199899-0171,Al-Ittihad de Alepo,Mohannad al-Boushi,63,,normal,RSSSF
+199899-0172,Al-Horriya,Mohamed Shaikhali,35,,normal,RSSSF
+199899-0172,Al-Horriya,Mohamed Shaikhali,81,,normal,RSSSF
+199899-0172,Al-Horriya,Mohamed Shaikhali,87,,normal,RSSSF
+199899-0173,Al-Karama,Fares Shahin,66,,normal,RSSSF
+199899-0173,Al-Karama,Hossam Janyat,79,,normal,RSSSF
+199899-0173,Al-Shorta de Damasco,Hatem al-Ghayeb,85,,normal,RSSSF
+199899-0174,Hottin,Aref al-Agha,10,,normal,RSSSF
+199899-0174,Homs Al-Fidaa,Hassan Ibrahim,27,,normal,RSSSF
+199899-0174,Homs Al-Fidaa,Mohamed Shaherli,65,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,25,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,47,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,51,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,65,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,71,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,72,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,74,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,75,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,85,,normal,RSSSF
+199899-0175,Al-Jihad,Haytham Kajjo,88,,normal,RSSSF
+199899-0175,Al-Jihad,Dawood Ya'aqoub,53,,normal,RSSSF
+199899-0175,Al-Jihad,Ghanem Shabo,80,,normal,RSSSF
+199899-0176,Al-Shorta de Damasco,Samir Shibani,15,,normal,RSSSF
+199899-0177,Al-Ahli de Damasco,Nabil al-Shahma,11,,normal,RSSSF
+199899-0177,Hottin,Talal Shouman,59,,normal,RSSSF
+199899-0178,Jabala,Mazen Assa'ad,10,,normal,RSSSF
+199899-0178,Al-Karama,Fawwaz Mando,14,,normal,RSSSF
+199899-0178,Al-Karama,Jihad Qassab,65,,normal,RSSSF
+199899-0178,Al-Karama,Riyadh al-Masri,90,,normal,RSSSF
+199899-0179,Teshrin,Marwan Nahluos,49,,normal,RSSSF
+199899-0179,Al-Jaish de Damasco,Ahmad Koussa,25,,normal,RSSSF
+199899-0179,Al-Jaish de Damasco,Mohamed Khalaf,84,,normal,RSSSF
+199899-0181,Homs Al-Fidaa,Hassan Ibrahim,70,,penalti,RSSSF
+199899-0181,Homs Al-Fidaa,Hassan Ibrahim,85,,normal,RSSSF
+199899-0181,Al-Wahda de Damasco,Assaf Khalifa,23,,normal,RSSSF
+199899-0181,Al-Wahda de Damasco,Safwan Habayeb,27,,normal,RSSSF
+199899-0181,Al-Wahda de Damasco,Mahmoud Mahmakli,90,,normal,RSSSF
+199899-0182,Al-Mayadin,Bashar al-Sheikh,32,,normal,RSSSF
+199899-0182,Al-Mayadin,Maher Rahbawi,90,,normal,RSSSF
+199899-0182,Al-Shorta de Alepo,Nazmi Hassan,39,,normal,RSSSF
+199899-0182,Al-Shorta de Alepo,Ahmad Da'ada'a,46,,normal,RSSSF
+199900-0001,Al-Karama,Nizar Al-Hussein,29,,normal,RSSSF
+199900-0002,Al-Mouhafaza,Hussein Qishani,13,,normal,RSSSF
+199900-0002,Al-Wahda de Damasco,Mahmoud Mahmalji,1,,normal,RSSSF
+199900-0002,Al-Wahda de Damasco,Mahmoud Mahmalji,83,,normal,RSSSF
+199900-0002,Al-Wahda de Damasco,Assaf Khalifa,71,,normal,RSSSF
+199900-0002,Al-Wahda de Damasco,Assaf Khalifa,90,,normal,RSSSF
+199900-0002,Al-Wahda de Damasco,Louay Taleb,89,,normal,RSSSF
+199900-0003,Hottin,Jamal Kazem,20,,normal,RSSSF
+199900-0003,Hottin,Aref Al-Agha,38,,normal,RSSSF
+199900-0003,Hottin,Aref Al-Agha,43,,normal,RSSSF
+199900-0003,Al-Jihad,Marwan Taher,22,,normal,RSSSF
+199900-0004,Jabala,Hassan Hamidoush,67,,normal,RSSSF
+199900-0004,Jabala,Ousama Al-Basha,77,,normal,RSSSF
+199900-0004,Teshrin,Marwan Nahlous,69,,normal,RSSSF
+199900-0004,Teshrin,Salem Baraka,88,,normal,RSSSF
+199900-0005,Homs Al-Fidaa,Ayyad Mando,18,,normal,RSSSF
+199900-0005,Al-Horriya,Mohannad Sheikh-Dib,60,,normal,RSSSF
+199900-0006,Al-Ittihad de Alepo,Radwan Al-Abrash,7,,normal,RSSSF
+199900-0006,Al-Ittihad de Alepo,Anas Sabouni,87,,penalti,RSSSF
+199900-0007,Al-Wahda de Damasco,Assaf Khalifa,44,,normal,RSSSF
+199900-0008,Al-Mouhafaza,Mohamed Zaghal,25,,normal,RSSSF
+199900-0008,Al-Jaish de Damasco,Nabil Al-Shahma,35,,normal,RSSSF
+199900-0008,Al-Jaish de Damasco,Eyyad Abdulkarim,90,,normal,RSSSF
+199900-0009,Al-Karama,Ahmed Turkmani,5,,normal,RSSSF
+199900-0009,Al-Karama,Khodor Mohamed,31,,normal,RSSSF
+199900-0009,Al-Karama,Riyadh Al-Masri,76,,normal,RSSSF
+199900-0009,Al-Karama,Hassan Abbas,82,,normal,RSSSF
+199900-0009,Al-Ittihad de Alepo,Mohannad Al-Boushi,32,,normal,RSSSF
+199900-0009,Al-Ittihad de Alepo,Radwan Al-Abrash,33,,normal,RSSSF
+199900-0010,Teshrin,Abdullah Mando,47,,normal,RSSSF
+199900-0011,Al-Foutoua,Ahmad Abdulfattah,9,,normal,RSSSF
+199900-0011,Al-Foutoua,Hammam Hamzawi,75,,normal,RSSSF
+199900-0011,Al-Foutoua,Haydar Abdulaziz,89,,normal,RSSSF
+199900-0011,Homs Al-Fidaa,Tha'er Ibrahim,16,,normal,RSSSF
+199900-0014,Al-Mouhafaza,Youssouf Rabah,45,,normal,RSSSF
+199900-0014,Teshrin,Abdullah Mando,55,,normal,RSSSF
+199900-0014,Teshrin,Fouad Rihawi,75,,normal,RSSSF
+199900-0015,Al-Horriya,Youssouf Al-Youssouf,59,,normal,RSSSF
+199900-0015,Al-Horriya,Haji Qader,68,,normal,RSSSF
+199900-0015,Al-Horriya,Mahmoud Rahim,90,,normal,RSSSF
+199900-0016,Al-Shorta de Damasco,Youssouf Al-Qaissi,50,,normal,RSSSF
+199900-0016,Al-Wahda de Damasco,Louay Taleb,60,,normal,RSSSF
+199900-0017,Al-Karama,Riyadh Al-Masri,42,,normal,RSSSF
+199900-0017,Al-Karama,Ahmad Gharir,50,,normal,RSSSF
+199900-0017,Al-Karama,Ahmad Turkmani,67,,normal,RSSSF
+199900-0018,Al-Ittihad de Alepo,Bakri Sabouni,10,,normal,RSSSF
+199900-0018,Al-Ittihad de Alepo,Anas Sabouni,80,,penalti,RSSSF
+199900-0019,Hottin,Salim Jablawi,35,,normal,RSSSF
+199900-0019,Hottin,Aref Al-Agha,59,,normal,RSSSF
+199900-0019,Al-Jaish de Damasco,Ahmad Koussa,82,,normal,RSSSF
+199900-0020,Jabala,Ammar Shemali,49,,normal,RSSSF
+199900-0020,Jabala,Hossam Rifayi,72,,normal,RSSSF
+199900-0020,Jabala,Ayham Shemali,90,,normal,RSSSF
+199900-0020,Homs Al-Fidaa,Hassan Ibrahim,10,,normal,RSSSF
+199900-0022,Al-Wahda de Damasco,Mahmoud Mahmalji,30,,normal,RSSSF
+199900-0022,Al-Ittihad de Alepo,Radwan Al-Abrash,78,,normal,RSSSF
+199900-0023,Al-Jihad,Ghanem Shabo,56,,normal,RSSSF
+199900-0024,Teshrin,Moussa Al-Hayek,40,,normal,RSSSF
+199900-0024,Hottin,Aref Al-Agha,21,,normal,RSSSF
+199900-0024,Hottin,Aref Al-Agha,55,,normal,RSSSF
+199900-0024,Hottin,Ali Taha,90,,normal,RSSSF
+199900-0025,Al-Ahli de Damasco,Mohannad Assa'ad,63,,normal,RSSSF
+199900-0027,Al-Horriya,Mahmoud Rahim,35,,normal,RSSSF
+199900-0027,Al-Horriya,Youssouf Al-Youssouf,40,,normal,RSSSF
+199900-0027,Al-Horriya,Mohamed Shaikhali,76,,normal,RSSSF
+199900-0027,Al-Horriya,Mohamed Shaikhali,90,,normal,RSSSF
+199900-0027,Al-Mouhafaza,Mohamed Za'al,55,,normal,RSSSF
+199900-0028,Al-Shorta de Damasco,Mohannad Eissa,51,,normal,RSSSF
+199900-0028,Al-Shorta de Damasco,Hatem Al-Ghayeb,90,,penalti,RSSSF
+199900-0028,Teshrin,Moussa Al-Hayek,45,,normal,RSSSF
+199900-0028,Teshrin,Zakaria Ramadan,57,,normal,RSSSF
+199900-0028,Teshrin,Salam Baraka,84,,normal,RSSSF
+199900-0029,Al-Ittihad de Alepo,Mahmoud Hammo,68,,normal,RSSSF
+199900-0029,Al-Jaish de Damasco,Ahmad Azzam,43,,normal,RSSSF
+199900-0030,Al-Mouhafaza,Youssouf Rabah,47,,normal,RSSSF
+199900-0030,Homs Al-Fidaa,Bashar Mando,45,,normal,RSSSF
+199900-0030,Homs Al-Fidaa,Talal Wadouh,84,,normal,RSSSF
+199900-0032,Al-Ahli de Damasco,Mohamed Taha,45,,normal,RSSSF
+199900-0032,Al-Ahli de Damasco,Mohannad Bitar,88,,penalti,RSSSF
+199900-0032,Jabala,Lawrence Shémali,10,,normal,RSSSF
+199900-0032,Jabala,Lawrence Shémali,74,,normal,RSSSF
+199900-0032,Jabala,Hossam Al-Rifayi,64,,normal,RSSSF
+199900-0033,Hottin,Aref Al-Agha,60,,normal,RSSSF
+199900-0033,Hottin,Aref Al-Agha,82,,normal,RSSSF
+199900-0034,Al-Jihad,Imad Hassan,45,,normal,RSSSF
+199900-0034,Al-Foutoua,Haydar Abdulaziz,50,,normal,RSSSF
+199900-0035,Homs Al-Fidaa,Hassan Ibrahim,90,,penalti,RSSSF
+199900-0036,Al-Wahda de Damasco,Safwan Habayeb,45,,normal,RSSSF
+199900-0036,Al-Wahda de Damasco,Jamal Mao,90,,normal,RSSSF
+199900-0036,Al-Jihad,Qazzafi Ismat,35,,normal,RSSSF
+199900-0037,Teshrin,Abdullah Mando,12,,normal,RSSSF
+199900-0037,Teshrin,Salem Baraka,68,,penalti,RSSSF
+199900-0037,Teshrin,Fouad Rihawi,70,,normal,RSSSF
+199900-0037,Teshrin,Ma'az Qabbani,84,,normal,RSSSF
+199900-0037,Al-Ittihad de Alepo,Radwan Al-Abrash,73,,normal,RSSSF
+199900-0038,Al-Horriya,Youssouf Al-Youssouf,69,,normal,RSSSF
+199900-0038,Al-Shorta de Damasco,Salem Al-Sitt,12,,normal,RSSSF
+199900-0038,Al-Shorta de Damasco,Mohannad Eissa,79,,normal,RSSSF
+199900-0039,Jabala,Mazen Assa'ad,23,,normal,RSSSF
+199900-0039,Jabala,Hassan Hamidoush,90,,normal,RSSSF
+199900-0039,Al-Mouhafaza,Mohamed Loubani,50,,normal,RSSSF
+199900-0041,Al-Shorta de Damasco,Mohamed Al-Attar,59,,normal,RSSSF
+199900-0041,Al-Shorta de Damasco,Mohamed Al-Attar,87,,normal,RSSSF
+199900-0041,Al-Shorta de Damasco,Youssouf Qaissi,72,,normal,RSSSF
+199900-0041,Homs Al-Fidaa,Tammam Hourani,10,,normal,RSSSF
+199900-0041,Homs Al-Fidaa,Hassan Ibrahim,28,,normal,RSSSF
+199900-0042,Hottin,Ali Al-Soufi,47,,normal,RSSSF
+199900-0043,Al-Karama,Sobhi Aqoul,74,,normal,RSSSF
+199900-0043,Teshrin,Fouad Rihawi,5,,normal,RSSSF
+199900-0043,Teshrin,Salem Baraka,50,,penalti,RSSSF
+199900-0043,Teshrin,Salem Baraka,66,,normal,RSSSF
+199900-0044,Al-Foutoua,Mahmoud Habash,7,,normal,RSSSF
+199900-0044,Al-Foutoua,Mo'men Khalaf,38,,normal,RSSSF
+199900-0045,Al-Ahli de Damasco,Omar Khalil,26,,normal,RSSSF
+199900-0045,Al-Ahli de Damasco,Saeed Awda,30,,normal,RSSSF
+199900-0045,Al-Mouhafaza,Mohamed Loubani,78,,penalti,RSSSF
+199900-0047,Al-Mouhafaza,Hussein Qishani,90,,normal,RSSSF
+199900-0047,Al-Foutoua,Mahmoud Habash,6,,normal,RSSSF
+199900-0047,Al-Foutoua,Haydar Abdulaziz,67,,normal,RSSSF
+199900-0048,Hottin,Jamal Kazem,5,,normal,RSSSF
+199900-0048,Hottin,Salim Jablawi,26,,normal,RSSSF
+199900-0048,Hottin,Ali Taha,78,,normal,RSSSF
+199900-0048,Hottin,Afi Taha,84,,normal,RSSSF
+199900-0049,Al-Jaish de Damasco,Mohamed Za'atari,20,,normal,RSSSF
+199900-0049,Al-Jaish de Damasco,Raghdan Shehade,60,,normal,RSSSF
+199900-0050,Jabala,Lawrence Shemali,23,,normal,RSSSF
+199900-0051,Homs Al-Fidaa,Ayyad Mondo,8,,normal,RSSSF
+199900-0052,Teshrin,Salem Baraka,11,,normal,RSSSF
+199900-0054,Al-Wahda de Damasco,Assa'ad Zahaliq,35,,normal,RSSSF
+199900-0054,Al-Wahda de Damasco,Mahmoud Mahmalji,80,,normal,RSSSF
+199900-0054,Teshrin,Fouad Rihawi,14,,normal,RSSSF
+199900-0055,Al-Jaish de Damasco,Maher Al-Sayyed,37,,normal,RSSSF
+199900-0055,Al-Jaish de Damasco,Maher Al-Sayyed,52,,normal,RSSSF
+199900-0055,Al-Foutoua,Mahmoud Habash,17,,normal,RSSSF
+199900-0055,Al-Foutoua,Hammam Hamzawi,77,,normal,RSSSF
+199900-0056,Al-Shorta de Damasco,Mohamed Shaar,35,,contra,RSSSF
+199900-0056,Al-Shorta de Damasco,Mohamed Al-Attar,69,,normal,RSSSF
+199900-0056,Al-Ahli de Damasco,Hatem Al-Ghayeb,15,,contra,RSSSF
+199900-0057,Al-Karama,Ahmad Turkmani,62,,normal,RSSSF
+199900-0057,Al-Karama,Nizar Al-Hussein,71,,normal,RSSSF
+199900-0058,Hottin,Jamal Kazem,28,,normal,RSSSF
+199900-0058,Hottin,Aref Al-Agha,38,,normal,RSSSF
+199900-0058,Hottin,Aref Al-Agha,50,,normal,RSSSF
+199900-0058,Hottin,Aref Al-Agha,85,,penalti,RSSSF
+199900-0058,Hottin,Ziad Sha'abo,52,,normal,RSSSF
+199900-0059,Al-Jihad,Haytham Kajjo,29,,normal,RSSSF
+199900-0059,Al-Jihad,Haytham Kajjo,81,,normal,RSSSF
+199900-0059,Al-Jihad,Qazzafi Esmat,89,,normal,RSSSF
+199900-0060,Al-Ahli de Damasco,Mohamed Mekdad,37,,normal,RSSSF
+199900-0061,Teshrin,Marwan Nahlous,88,,normal,RSSSF
+199900-0062,Al-Foutoua,Hammam Hamzawi,88,,normal,RSSSF
+199900-0063,Al-Horriya,Zakariya Al-Hussein,60,,normal,RSSSF
+199900-0063,Al-Wahda de Damasco,Mahmoud Mahmalji,61,,normal,RSSSF
+199900-0064,Al-Jihad,Ghanem Shabo,36,,penalti,RSSSF
+199900-0065,Al-Shorta de Damasco,Hatem Al-Ghayeb,35,,normal,RSSSF
+199900-0065,Al-Shorta de Damasco,Mohamed Shedid,90,,normal,RSSSF
+199900-0066,Al-Jaish de Damasco,Ahmad Azzam,11,,normal,RSSSF
+199900-0066,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,52,,penalti,RSSSF
+199900-0066,Al-Horriya,Mahmoud Al-Ali,52,,normal,RSSSF
+199900-0067,Al-Shorta de Damasco,Youssouf Al-Qaissi,43,,normal,RSSSF
+199900-0067,Al-Shorta de Damasco,Youssouf Al-Qaissi,48,,normal,RSSSF
+199900-0067,Hottin,Ammar Yassine,88,,normal,RSSSF
+199900-0068,Teshrin,Salem Baraka,21,,normal,RSSSF
+199900-0069,Al-Wahda de Damasco,Yanal Abaza,90,,normal,RSSSF
+199900-0070,Al-Karama,Sobhi Aqqoul,31,,normal,RSSSF
+199900-0070,Al-Karama,Ahmad Turkmani,50,,normal,RSSSF
+199900-0070,Al-Karama,Ahmad Turkmani,86,,normal,RSSSF
+199900-0070,Al-Karama,Hossam Janiat,67,,normal,RSSSF
+199900-0070,Al-Karama,Riyadh Al-Masri,76,,normal,RSSSF
+199900-0070,Al-Karama,Riyadh Al-Masri,79,,normal,RSSSF
+199900-0070,Al-Karama,Riyadh Al-Masri,85,,normal,RSSSF
+199900-0071,Al-Ittihad de Alepo,Jamal Hamami,65,,normal,RSSSF
+199900-0072,Al-Jihad,Haytham Kajjo,18,,normal,RSSSF
+199900-0072,Jabala,Mazen Assa'ad,75,,normal,RSSSF
+199900-0073,Al-Karama,Hossam Mousalli,90,,normal,RSSSF
+199900-0074,Hottin,Bashar Srour,85,,normal,RSSSF
+199900-0074,Hottin,Shehab Berro,89,,normal,RSSSF
+199900-0075,Al-Foutoua,Hammam Hamzawi,13,,normal,RSSSF
+199900-0075,Al-Foutoua,Hammam Hamzawi,58,,normal,RSSSF
+199900-0075,Al-Foutoua,Akram Al-Hamshari,67,,normal,RSSSF
+199900-0078,Homs Al-Fidaa,Abdulalim Fashoul,14,,normal,RSSSF
+199900-0078,Homs Al-Fidaa,Hassan Ibrahim,90,,penalti,RSSSF
+199900-0078,Al-Jaish de Damasco,Nabil Al-Shahma,12,,normal,RSSSF
+199900-0078,Al-Jaish de Damasco,Nabil Al-Shahma,45,,normal,RSSSF
+199900-0078,Al-Jaish de Damasco,Ahmad Koussa,48,,normal,RSSSF
+199900-0078,Al-Jaish de Damasco,Mohamed Khalaf,67,,normal,RSSSF
+199900-0078,Al-Jaish de Damasco,Jomarad Moussa,87,,normal,RSSSF
+199900-0079,Al-Ahli de Damasco,Mohamed Ayyoub,10,,normal,RSSSF
+199900-0079,Al-Jihad,Haytham Kajjo,59,,normal,RSSSF
+199900-0080,Al-Jihad,Haytham Kajjo,5,,normal,RSSSF
+199900-0080,Al-Jihad,Haytham Kajjo,60,,penalti,RSSSF
+199900-0080,Al-Jihad,Imad Hassan,32,,normal,RSSSF
+199900-0080,Al-Jihad,Imad Hassan,42,,normal,RSSSF
+199900-0080,Al-Jihad,Abdulghani Abdulrazzaq,68,,normal,RSSSF
+199900-0080,Al-Jihad,Qazzafi Ismat,80,,normal,RSSSF
+199900-0080,Al-Jihad,Haytham Hajji,90,,normal,RSSSF
+199900-0081,Al-Shorta de Damasco,Samir Ashlaq,74,,normal,RSSSF
+199900-0081,Al-Ittihad de Alepo,Youssouf Rabih Al-Hassan,29,,normal,RSSSF
+199900-0082,Homs Al-Fidaa,Bashar Mando,5,,normal,RSSSF
+199900-0082,Homs Al-Fidaa,Mohannad Turkmani,62,,normal,RSSSF
+199900-0082,Teshrin,Salem Baraka,41,,normal,RSSSF
+199900-0083,Jabala,Akram Ali,19,,normal,RSSSF
+199900-0083,Jabala,Mazen Assa'ad,45,,normal,RSSSF
+199900-0084,Hottin,Shehab Berro,32,,normal,RSSSF
+199900-0085,Al-Wahda de Damasco,Louay Taleb,60,,normal,RSSSF
+199900-0085,Al-Ahli de Damasco,Ammar Anraout,43,,normal,RSSSF
+199900-0086,Al-Horriya,Youssouf Al-Youssouf,35,,normal,RSSSF
+199900-0086,Al-Foutoua,Mahmoud Habash,37,,normal,RSSSF
+199900-0086,Al-Foutoua,Ahmad Abdulfattah,45,,normal,RSSSF
+199900-0086,Al-Foutoua,Hammam Hamzawi,55,,normal,RSSSF
+199900-0086,Al-Foutoua,Ahmad Al-Jallad,77,,normal,RSSSF
+199900-0086,Al-Foutoua,Hussein Al-Asmar,88,,normal,RSSSF
+199900-0089,Al-Jaish de Damasco,Nabil Al-Shahma,44,,normal,RSSSF
+199900-0089,Al-Jaish de Damasco,Nabil Al-Shahma,88,,normal,RSSSF
+199900-0090,Homs Al-Fidaa,Mohannad Turkmani,53,,normal,RSSSF
+199900-0091,Jabala,Lawrence Shemali,10,,normal,RSSSF
+199900-0092,Al-Ittihad de Alepo,Radwan Al-Abrash,64,,normal,RSSSF
+199900-0093,Al-Ahli de Damasco,Omar Khalil,8,,normal,RSSSF
+199900-0093,Al-Ahli de Damasco,Omar Khalil,25,,normal,RSSSF
+199900-0093,Al-Ahli de Damasco,Mohannad Bitar,29,,normal,RSSSF
+199900-0093,Teshrin,Moussa Al-Hayek,72,,normal,RSSSF
+199900-0094,Al-Wahda de Damasco,Assaf Khalifa,85,,normal,RSSSF
+199900-0094,Al-Wahda de Damasco,Assa'ad Zahaliq,90,,normal,RSSSF
+199900-0095,Al-Jaish de Damasco,Jomarad Moussa,2,,normal,RSSSF
+199900-0095,Hottin,Aref Al-Agha,56,,normal,RSSSF
+199900-0095,Hottin,Jamal Kazem,84,,normal,RSSSF
+199900-0096,Jabala,Akram Al-Ali,90,,normal,RSSSF
+199900-0097,Teshrin,Salem Baraka,12,,normal,RSSSF
+199900-0097,Teshrin,Moussa Al-Hayek,27,,normal,RSSSF
+199900-0097,Teshrin,Oussama Zouzou,52,,normal,RSSSF
+199900-0097,Al-Mouhafaza,Mohamed Loubani,80,,penalti,RSSSF
+199900-0098,Al-Horriya,Mahmoud Rahim,32,,normal,RSSSF
+199900-0098,Al-Horriya,Mohannad Sheikh-Dib,39,,normal,RSSSF
+199900-0098,Al-Horriya,Mohamed Hamidi,47,,normal,RSSSF
+199900-0098,Al-Horriya,Mohamed Hamidi,79,,normal,RSSSF
+199900-0098,Al-Ahli de Damasco,Omar Khalil,10,,normal,RSSSF
+199900-0098,Al-Ahli de Damasco,Omar Khalil,90,,normal,RSSSF
+199900-0098,Al-Ahli de Damasco,Mohamed Ayyoub,82,,normal,RSSSF
+199900-0099,Al-Karama,Hossam Mousalli,67,,normal,RSSSF
+199900-0100,Al-Jihad,MGhanem Shabo,7,,normal,RSSSF
+199900-0100,Al-Jihad,Haytham Kajjo,71,,normal,RSSSF
+199900-0100,Al-Ittihad de Alepo,Ali Sheikh-Dib,4,,normal,RSSSF
+199900-0100,Al-Ittihad de Alepo,Ali Sheikh-Dib,49,,normal,RSSSF
+199900-0101,Al-Ahli de Damasco,Jamal Darwish,42,,normal,RSSSF
+199900-0101,Al-Ahli de Damasco,Omar Khalil,89,,normal,RSSSF
+199900-0101,Al-Foutoua,Ahmed Abdulfattah,46,,normal,RSSSF
+199900-0102,Jabala,Ousama Al-Basha,63,,normal,RSSSF
+199900-0102,Jabala,Monaf Ramadan,79,,normal,RSSSF
+199900-0103,Hottin,Jamal Kazem,1,,normal,RSSSF
+199900-0103,Hottin,Ali Taha,55,,normal,RSSSF
+199900-0103,Hottin,Ali Taha,57,,normal,RSSSF
+199900-0103,Hottin,Aref Al-Agha,70,,normal,RSSSF
+199900-0103,Hottin,Aref Al-Agha,81,,normal,RSSSF
+199900-0103,Homs Al-Fidaa,Abdulhakim Youssouf,60,,normal,RSSSF
+199900-0105,Al-Ittihad de Alepo,Jamal Hamami,54,,normal,RSSSF
+199900-0105,Teshrin,Fouad Rihawi,78,,normal,RSSSF
+199900-0107,Al-Karama,Anas Khoja,25,,normal,RSSSF
+199900-0107,Al-Jaish de Damasco,Nabil Al-Shahma,19,,normal,RSSSF
+199900-0107,Al-Jaish de Damasco,Nabil Al-Shahma,60,,normal,RSSSF
+199900-0107,Al-Jaish de Damasco,Nabil Al-Shahma,62,,normal,RSSSF
+199900-0107,Al-Jaish de Damasco,Nouhad Hajj-Moustapha,24,,normal,RSSSF
+199900-0107,Al-Jaish de Damasco,Jomarad Moussa,44,,normal,RSSSF
+199900-0108,Al-Ahli de Damasco,Ammar Arnaout,19,,penalti,RSSSF
+199900-0108,Al-Ahli de Damasco,Mohamed Sheblaq,45,,normal,RSSSF
+199900-0109,Al-Wahda de Damasco,Kamal A'aji,59,,normal,RSSSF
+199900-0111,Jabala,Hossam Al-Rifayi,90,,normal,RSSSF
+199900-0111,Hottin,Aref Al-Agha,17,,normal,RSSSF
+199900-0112,Teshrin,Fouad Rihawi,61,,normal,RSSSF
+199900-0112,Teshrin,Salem Baraka,81,,normal,RSSSF
+199900-0112,Al-Karama,Hossam Janian,14,,normal,RSSSF
+199900-0114,Al-Jaish de Damasco,Jomarad Moussa,63,,normal,RSSSF
+199900-0114,Al-Jaish de Damasco,Sharif Kurdiyyah,66,,normal,RSSSF
+199900-0114,Al-Jaish de Damasco,Raghdan Shehade,83,,penalti,RSSSF
+199900-0114,Al-Jihad,Haytham Kajjo,50,,normal,RSSSF
+199900-0115,Al-Ittihad de Alepo,Mohamed Hammo,30,,normal,RSSSF
+199900-0115,Al-Ittihad de Alepo,Mohannad Al-Boushi,34,,normal,RSSSF
+199900-0115,Al-Ittihad de Alepo,Anas Sabouni,67,,normal,RSSSF
+199900-0115,Homs Al-Fidaa,Tammam Hourani,43,,normal,RSSSF
+199900-0115,Homs Al-Fidaa,Hassan Ibrahim,54,,normal,RSSSF
+199900-0115,Homs Al-Fidaa,Ayyad Mando,70,,normal,RSSSF
+199900-0115,Homs Al-Fidaa,Mohamed Shaherli,90,,normal,RSSSF
+199900-0116,Al-Karama,Mohannad Shamma,82,,normal,RSSSF
+199900-0118,Teshrin,Mohamed Al-Youssouf,53,,normal,RSSSF
+199900-0119,Al-Jaish de Damasco,Ahmad Azzam,81,,normal,RSSSF
+199900-0119,Al-Wahda de Damasco,Assa'ad Zahalik,73,,normal,RSSSF
+199900-0120,Hottin,Talal Shouman,8,,normal,RSSSF
+199900-0120,Hottin,Aref Al-Agha,38,,penalti,RSSSF
+199900-0120,Hottin,Aref Al-Agha,61,,normal,RSSSF
+199900-0120,Hottin,Jamal Kazem,40,,normal,RSSSF
+199900-0120,Hottin,Ali Taha,52,,normal,RSSSF
+199900-0120,Al-Ahli de Damasco,Jamal Darwish,22,,normal,RSSSF
+199900-0121,Al-Shorta de Damasco,Victor Dahdal,69,,normal,RSSSF
+199900-0121,Al-Shorta de Damasco,Samir Al-Ashlaq,83,,normal,RSSSF
+199900-0121,Jabala,Khaled Hawayni,26,,normal,RSSSF
+199900-0121,Jabala,Khaled Hawayni,56,,normal,RSSSF
+199900-0121,Jabala,Akram Ali,70,,normal,RSSSF
+199900-0122,Al-Mouhafaza,Aref Hamade,74,,normal,RSSSF
+199900-0122,Al-Mouhafaza,Ibrahim Al-Hariri,77,,normal,RSSSF
+199900-0122,Hottin,Aref Al-Agha,23,,normal,RSSSF
+199900-0122,Hottin,Bashar Srour,45,,normal,RSSSF
+199900-0122,Hottin,Talal Shouman,57,,normal,RSSSF
+199900-0122,Hottin,Fadi Mastou,66,,normal,RSSSF
+199900-0123,Teshrin,Fouad Rihawi,41,,normal,RSSSF
+199900-0123,Teshrin,Fouad Rihawi,66,,normal,RSSSF
+199900-0123,Al-Wahda de Damasco,Mahmoud Mahmalji,61,,normal,RSSSF
+199900-0124,Al-Foutoua,Mahmoud Habash,90,,normal,RSSSF
+199900-0124,Al-Jaish de Damasco,Maher Al-Sayyed,1,,normal,RSSSF
+199900-0124,Al-Jaish de Damasco,Ahmad Koussa,48,,normal,RSSSF
+199900-0125,Al-Ahli de Damasco,Mohamed Sheblaq,71,,normal,RSSSF
+199900-0125,Al-Shorta de Damasco,Maher Mustapha,18,,normal,RSSSF
+199900-0126,Homs Al-Fidaa,Hassan Ibrahim,45,,normal,RSSSF
+199900-0126,Al-Karama,Firas Al-Masri,56,,normal,RSSSF
+199900-0127,Al-Horriya,Mohamed Hammidi,21,,normal,RSSSF
+199900-0127,Al-Horriya,Zakariya Hussein,80,,normal,RSSSF
+199900-0128,Jabala,Ousama Al-Basha,80,,normal,RSSSF
+199900-0129,Al-Mouhafaza,Hussein Damiriyyeh,76,,normal,RSSSF
+199900-0129,Al-Mouhafaza,Riyadh Derqawi,90,,normal,RSSSF
+199900-0129,Al-Shorta de Damasco,Mohannad Eissa,4,,normal,RSSSF
+199900-0129,Al-Shorta de Damasco,Samir Ashlaq,32,,normal,RSSSF
+199900-0129,Al-Shorta de Damasco,Hatem Al-Ghayeb,56,,normal,RSSSF
+199900-0129,Al-Shorta de Damasco,Samer Bustanli,84,,normal,RSSSF
+199900-0130,Al-Wahda de Damasco,Louay Taleb,14,,normal,RSSSF
+199900-0130,Al-Wahda de Damasco,Louay Taleb,26,,normal,RSSSF
+199900-0130,Al-Horriya,Youssouf Al-Youssouf,32,,normal,RSSSF
+199900-0131,Al-Ittihad de Alepo,Ali Sheikh-Deeb,47,,normal,RSSSF
+199900-0131,Al-Ittihad de Alepo,Ali Sheikh-Deeb,88,,normal,RSSSF
+199900-0131,Al-Ahli de Damasco,Omar Khalil,65,,penalti,RSSSF
+199900-0132,Al-Jihad,Haytham Kajjo,61,,normal,RSSSF
+199900-0132,Al-Jihad,Mowaffaq Hussein,67,,normal,RSSSF
+199900-0132,Al-Jihad,Qazzafi Ismat,71,,normal,RSSSF
+199900-0132,Al-Jihad,Abdulghani Abdulrazzaq,83,,normal,RSSSF
+199900-0132,Homs Al-Fidaa,Ayyad Mando,57,,normal,RSSSF
+199900-0132,Homs Al-Fidaa,Ayyad Mando,73,,normal,RSSSF
+199900-0132,Homs Al-Fidaa,Hassan Ibrahim,71,,normal,RSSSF
+199900-0133,Hottin,Aref Al-Agha,1,,normal,RSSSF
+199900-0133,Al-Foutoua,Mahmoud Habash,14,,normal,RSSSF
+199900-0134,Jabala,Walid Hammo,3,,normal,RSSSF
+199900-0134,Jabala,Mazen Assa'ad,70,,normal,RSSSF
+199900-0135,Al-Jaish de Damasco,Mohamed Khalaf,9,,normal,RSSSF
+199900-0135,Al-Jaish de Damasco,Nabil Al-Shahma,21,,normal,RSSSF
+199900-0135,Teshrin,Abdullah Mando,77,,penalti,RSSSF
+199900-0135,Teshrin,Abdullah Mando,83,,normal,RSSSF
+199900-0136,Al-Horriya,Ibrahim Al-Hassan,69,,normal,RSSSF
+199900-0136,Al-Jaish de Damasco,Maher Al-Sayyed,39,,normal,RSSSF
+199900-0137,Hottin,Jamal Kazem,16,,normal,RSSSF
+199900-0138,Al-Foutoua,Ahmed Jallad,4,,normal,RSSSF
+199900-0138,Al-Foutoua,Ahmed Jallad,30,,normal,RSSSF
+199900-0138,Al-Foutoua,Haydar Abdulaziz,42,,normal,RSSSF
+199900-0138,Teshrin,Fouad Rihawi,32,,normal,RSSSF
+199900-0138,Teshrin,Salem Baraka,65,,normal,RSSSF
+199900-0139,Homs Al-Fidaa,Hassan Ibrahim,26,,normal,RSSSF
+199900-0139,Homs Al-Fidaa,Hassan Ibrahim,29,,normal,RSSSF
+199900-0139,Homs Al-Fidaa,Hassan Ibrahim,35,,normal,RSSSF
+199900-0139,Homs Al-Fidaa,Tammam Hourani,37,,normal,RSSSF
+199900-0139,Homs Al-Fidaa,Rami Jablawi,56,,normal,RSSSF
+199900-0139,Homs Al-Fidaa,Mohamed Shaherli,82,,normal,RSSSF
+199900-0139,Al-Wahda de Damasco,Yanal Abaza,3,,normal,RSSSF
+199900-0139,Al-Wahda de Damasco,Yanal Abaza,78,,normal,RSSSF
+199900-0139,Al-Wahda de Damasco,Louay Taleb,20,,normal,RSSSF
+199900-0139,Al-Wahda de Damasco,Mahmoud Mahmalji,90,,normal,RSSSF
+199900-0140,Al-Ahli de Damasco,Mohannad Bitar,49,,normal,RSSSF
+199900-0140,Al-Ahli de Damasco,Ammar Arnaout,82,,normal,RSSSF
+199900-0141,Al-Ittihad de Alepo,Jamal Hamami,43,,normal,RSSSF
+199900-0141,Al-Ittihad de Alepo,Abdulnasser Dashash,77,,normal,RSSSF
+199900-0141,Al-Ittihad de Alepo,Abdulmonhem Shawka,86,,normal,RSSSF
+199900-0141,Al-Ittihad de Alepo,Abdulmonhem Shawka,90,,normal,RSSSF
+199900-0142,Jabala,Khaled Jadiba,38,,normal,RSSSF
+199900-0143,Al-Wahda de Damasco,Mahmoud Mahmalji,37,,normal,RSSSF
+199900-0144,Teshrin,Fouad Rimawi,90,,normal,RSSSF
+199900-0144,Homs Al-Fidaa,Abed Al-Nasser,34,,normal,RSSSF
+199900-0144,Homs Al-Fidaa,Hassan Ibrahim,42,,normal,RSSSF
+199900-0145,Al-Jihad,Haytham Kajjo,45,,normal,RSSSF
+199900-0145,Al-Jihad,Haytham Kajjo,79,,normal,RSSSF
+199900-0147,Al-Ittihad de Alepo,Mohannad Al-Boushi,57,,normal,RSSSF
+199900-0147,Al-Ittihad de Alepo,Nouhad Al-Boushi,68,,normal,RSSSF
+199900-0147,Al-Shorta de Damasco,Victor Dahdal,88,,normal,RSSSF
+199900-0148,Al-Foutoua,Haydar Abdulaziz,20,,normal,RSSSF
+199900-0148,Al-Foutoua,Mahmoud Habash,88,,normal,RSSSF
+199900-0148,Al-Horriya,ohamed Koussa,74,,normal,RSSSF
+199900-0149,Al-Jaish de Damasco,Ahmad Azzam,28,,penalti,RSSSF
+199900-0149,Jabala,Ousama Al-Basha,30,,normal,RSSSF
+199900-0150,Al-Ahli de Damasco,Mohannad Al-Bitar,88,,normal,RSSSF
+199900-0150,Al-Jaish de Damasco,Ahmad Azzam,49,,normal,RSSSF
+199900-0150,Al-Jaish de Damasco,Maher Al-Sayyed,54,,normal,RSSSF
+199900-0150,Al-Jaish de Damasco,Maher Al-Sayyed,68,,normal,RSSSF
+199900-0150,Al-Jaish de Damasco,Mohamed Mansour,82,,normal,RSSSF
+199900-0151,Al-Jaish de Damasco,Ahmad Koussa,28,,normal,RSSSF
+199900-0152,Al-Ittihad de Alepo,Fathallah Al-Tawil,53,,normal,RSSSF
+199900-0152,Al-Ittihad de Alepo,Jamal Hamami,81,,normal,RSSSF
+199900-0153,Al-Jihad,Marwan Taher,23,,normal,RSSSF
+199900-0153,Al-Jihad,Haytham Kajjo,58,,normal,RSSSF
+199900-0153,Al-Jaish de Damasco,Sharif Kurdiyyah,76,,normal,RSSSF
+199900-0154,Jabala,Mazen Assa'ad,53,,normal,RSSSF
+199900-0154,Jabala,Ammar Shemali,88,,normal,RSSSF
+199900-0154,Al-Karama,Riyadh Al-Masri,28,,normal,RSSSF
+199900-0154,Al-Karama,Ahmad Ghreir,58,,normal,RSSSF
+199900-0154,Al-Karama,Ahmad Fadel,72,,normal,RSSSF
+199900-0155,Al-Karama,Ahmed Gharir,50,,normal,RSSSF
+199900-0155,Al-Shorta de Damasco,Maher Mustapha,78,,normal,RSSSF
+199900-0156,Al-Jihad,Loutfi Nouaymasa,4,,normal,RSSSF
+199900-0156,Al-Jihad,Haytham Kajjo,5,,normal,RSSSF
+199900-0156,Al-Jihad,Haytham Kajjo,12,,penalti,RSSSF
+199900-0156,Hottin,Aref Al-Agha,24,,normal,RSSSF
+199900-0156,Hottin,Aref Al-Agha,62,,normal,RSSSF
+199900-0157,Teshrin,Mohamed Al-Youssouf,87,,normal,RSSSF
+199900-0158,Al-Horriya,Abdulkarim Al-Saleh,65,,normal,RSSSF
+199900-0158,Al-Horriya,Haji Qader,70,,normal,RSSSF
+199900-0158,Al-Horriya,Haji Qader,89,,normal,RSSSF
+199900-0158,Homs Al-Fidaa,Hassan Ibrahim,53,,normal,RSSSF
+199900-0159,Al-Foutoua,Mahmoud Habash,25,,normal,RSSSF
+199900-0160,Al-Jaish de Damasco,Jomarad Moussa,2,,normal,RSSSF
+199900-0161,Al-Wahda de Damasco,Mahmoud Mahmalji,47,,normal,RSSSF
+199900-0161,Al-Wahda de Damasco,Ismail Fatout,90,,normal,RSSSF
+199900-0161,Al-Wahda de Damasco,Louay Taleb,90,,normal,RSSSF
+199900-0161,Al-Mouhafaza,Hussein Qishani,57,,normal,RSSSF
+199900-0162,Al-Mouhafaza,Mohamed Za'al,72,,normal,RSSSF
+199900-0162,Al-Horriya,Ghassan Al-Youssouf,22,,normal,RSSSF
+199900-0162,Al-Horriya,Issam Khaddam Al-Jameh,60,,contra,RSSSF
+199900-0162,Al-Horriya,Mohannad Sheikh-Dib,79,,normal,RSSSF
+199900-0162,Al-Horriya,Youssouf Al-Youssouf,83,,normal,RSSSF
+199900-0163,Al-Jaish de Damasco,Nabil Al-Shahma,17,,normal,RSSSF
+199900-0163,Al-Jaish de Damasco,Mohamed Mansour,34,,normal,RSSSF
+199900-0163,Al-Shorta de Damasco,Tarek Mallah,60,,normal,RSSSF
+199900-0164,Al-Karama,Ahmad Gharir,23,,penalti,RSSSF
+199900-0164,Al-Jihad,Haytham Kajjo,63,,penalti,RSSSF
+199900-0166,Jabala,Ousama Al-Basha,19,,normal,RSSSF
+199900-0166,Jabala,Ousama Al-Basha,69,,normal,RSSSF
+199900-0167,Homs Al-Fidaa,Tammam Hourani,48,,normal,RSSSF
+199900-0167,Homs Al-Fidaa,Ayyad Mando,83,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Tammam Hourani,3,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Tammam Hourani,5,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Tha'er Ibrahim,17,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Hassan Ibrahim,25,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Hassan Ibrahim,32,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Hassan Ibrahim,52,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Hassan Ibrahim,67,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Hassan Ibrahim,85,,penalti,RSSSF
+199900-0169,Homs Al-Fidaa,Majed Al-Ali,69,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Ayyad Mando,70,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Mohamed Shaherli,78,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Mohamed Shaherli,80,,normal,RSSSF
+199900-0169,Homs Al-Fidaa,Fawwaz Tawakkol,87,,normal,RSSSF
+199900-0170,Al-Horriya,Ghassan Youssouf,1,,normal,RSSSF
+199900-0170,Al-Horriya,Youssouf Al-Youssouf,7,,normal,RSSSF
+199900-0170,Al-Horriya,Mohamed Hammidi,57,,normal,RSSSF
+199900-0170,Hottin,Bashar Srour,89,,normal,RSSSF
+199900-0171,Jabala,Ammar Shemali,68,,normal,RSSSF
+199900-0172,Teshrin,Salem Baraka,11,,normal,RSSSF
+199900-0172,Teshrin,Salem Baraka,45,,normal,RSSSF
+199900-0172,Teshrin,Salem Baraka,90,,normal,RSSSF
+199900-0172,Al-Shorta de Damasco,Victor Dahdal,65,,normal,RSSSF
+199900-0173,Al-Foutoua,Khaled Hamshari,58,,penalti,RSSSF
+199900-0173,Al-Jihad,Dawood Yaakoub,48,,normal,RSSSF
+199900-0174,Al-Wahda de Damasco,Anas Kojah,60,,normal,RSSSF
+199900-0175,Al-Jaish de Damasco,Nouhad Hajj-Moustapha,4,,normal,RSSSF
+199900-0175,Al-Jaish de Damasco,Maher Al-Sayyed,90,,normal,RSSSF
+199900-0176,Al-Karama,Riyadh Al-Masri,25,,normal,RSSSF
+199900-0176,Al-Karama,Riyadh Al-Masri,30,,normal,RSSSF
+199900-0176,Al-Karama,Fawwaz Mando,59,,normal,RSSSF
+199900-0177,Hottin,Ali Taha,63,,normal,RSSSF
+199900-0177,Hottin,Aref Al-Agha,86,,normal,RSSSF
+199900-0178,Al-Wahda de Damasco,Assaf Khalifa,9,,normal,RSSSF
+199900-0178,Al-Wahda de Damasco,Walid Al-Sharif,13,,normal,RSSSF
+199900-0178,Al-Wahda de Damasco,Mahmoud Mahmalji,64,,normal,RSSSF
+199900-0178,Jabala,Lawrence Shemali,90,,normal,RSSSF
+199900-0179,Teshrin,Abdulrahmen Al-Zein,25,,normal,RSSSF
+199900-0179,Teshrin,Salem Baraka,77,,normal,RSSSF
+199900-0179,Teshrin,Salem Baraka,90,,normal,RSSSF
+199900-0181,Al-Jaish de Damasco,Ahmed Azzam,11,,normal,RSSSF
+199900-0181,Homs Al-Fidaa,Hassan Ibrahim,59,,normal,RSSSF
+200001-0001,Al-Ittihad de Alepo,Nouhad Al-Boushi,17,,normal,RSSSF
+200001-0001,Al-Ittihad de Alepo,Anas Sari,52,,normal,RSSSF
+200001-0001,Al-Ittihad de Alepo,Jamal Hamami,59,,normal,RSSSF
+200001-0002,Al-Horriya,Mustapha Homsi,70,,normal,RSSSF
+200001-0002,Al-Horriya,Ali Hammidi,75,,normal,RSSSF
+200001-0003,Homs Al-Fidaa,Imad Hassan,79,,normal,RSSSF
+200001-0003,Al-Jihad,Hytham Kajjo,84,,normal,RSSSF
+200001-0004,Hottin,Ziad Sha'abo,65,,normal,RSSSF
+200001-0004,Hottin,Salim Jablawi,90,,normal,RSSSF
+200001-0004,Teshrin,Fadi Mebayyadh,45,,normal,RSSSF
+200001-0004,Teshrin,Moussa Al-Hayek,90,2,normal,RSSSF
+200001-0005,Al-Shorta de Alepo,Youssouf Shababat,33,,normal,RSSSF
+200001-0005,Al-Shorta de Alepo,Ahmed Helou,64,,normal,RSSSF
+200001-0005,Al-Foutoua,Mahmoud Habash,13,,normal,RSSSF
+200001-0006,Jabala,Monaf Ramadan,16,,normal,RSSSF
+200001-0007,Al-Wahda de Damasco,Jamal Mao,53,,normal,RSSSF
+200001-0007,Al-Jaish de Damasco,Nabil Al-Shahma,65,,normal,RSSSF
+200001-0008,Al-Horriya,Youssouf Al-Youssouf,70,,normal,RSSSF
+200001-0009,Al-Jaish de Damasco,Jomarad Moussa,45,,normal,RSSSF
+200001-0009,Al-Jaish de Damasco,Mohamed Mansour,62,,normal,RSSSF
+200001-0009,Hottin,Ammar Yassine,23,,normal,RSSSF
+200001-0010,Homs Al-Fidaa,Walid Hammo,46,,contra,RSSSF
+200001-0010,Jabala,Walid Hammo,90,,normal,RSSSF
+200001-0011,Al-Ittihad de Alepo,Anas Sari,18,,normal,RSSSF
+200001-0011,Al-Ittihad de Alepo,Anas Sari,30,,normal,RSSSF
+200001-0011,Al-Ittihad de Alepo,Anas Sari,55,,normal,RSSSF
+200001-0011,Al-Ittihad de Alepo,Jamal Hamami,55,,normal,RSSSF
+200001-0011,Al-Ittihad de Alepo,Yasser Sibayi,75,,normal,RSSSF
+200001-0011,Al-Shorta de Alepo,Mustapha Qadir,60,,normal,RSSSF
+200001-0011,Al-Shorta de Alepo,Ahmed Al-Helou,85,,normal,RSSSF
+200001-0012,Teshrin,Abdulqader Biok,9,,normal,RSSSF
+200001-0012,Teshrin,Abdulqader Biok,71,,normal,RSSSF
+200001-0012,Teshrin,Fouad Rihawi,70,,normal,RSSSF
+200001-0012,Al-Shorta de Damasco,Tareq Mallah,82,,normal,RSSSF
+200001-0013,Al-Foutoua,Mahmoud Habash,41,,normal,RSSSF
+200001-0013,Al-Karama,Firas Khatib,78,,penalti,RSSSF
+200001-0014,Al-Jihad,Maher Malki,14,,normal,RSSSF
+200001-0014,Al-Jihad,Maher Malki,68,,normal,RSSSF
+200001-0014,Al-Jihad,Maher Malki,71,,normal,RSSSF
+200001-0014,Al-Jihad,Maher Malki,90,,normal,RSSSF
+200001-0014,Al-Jihad,Haytham Kajjo,41,,normal,RSSSF
+200001-0014,Al-Jihad,Haytham Kajjo,61,,normal,RSSSF
+200001-0014,Al-Jihad,Haytham Kajjo,65,,normal,RSSSF
+200001-0014,Al-Yaqaza,Ayman Al-Aswad,37,,normal,RSSSF
+200001-0015,Al-Wahda de Damasco,Safwan Habayeb,50,,normal,RSSSF
+200001-0016,Hottin,Ali Taha,49,,normal,RSSSF
+200001-0016,Al-Horriya,Mustapha Homsi,16,,normal,RSSSF
+200001-0016,Al-Horriya,Mustapha Homsi,88,,normal,RSSSF
+200001-0016,Al-Horriya,Mohamed Mustapha,40,,normal,RSSSF
+200001-0016,Al-Horriya,Ahmed Barakat,60,,normal,RSSSF
+200001-0017,Al-Shorta de Alepo,Mohamed Bou-Dakka,49,,penalti,RSSSF
+200001-0017,Al-Shorta de Alepo,Moqaddam Abbas,61,,normal,RSSSF
+200001-0017,Al-Shorta de Alepo,Amer Al-Ali,85,,normal,RSSSF
+200001-0018,Al-Karama,Ahmed Ghreir,6,,normal,RSSSF
+200001-0018,Al-Karama,Nizar Al-Hussein,54,,normal,RSSSF
+200001-0018,Al-Karama,Riyadh Al-Masri,57,,normal,RSSSF
+200001-0018,Al-Ittihad de Alepo,Anas Sari,44,,penalti,RSSSF
+200001-0019,Jabala,Monaf Ramadan,42,,normal,RSSSF
+200001-0020,Al-Jaish de Damasco,Ahmed Azzam,34,,penalti,RSSSF
+200001-0020,Al-Jaish de Damasco,Mossa'ab Mohamed,43,,normal,RSSSF
+200001-0020,Al-Jaish de Damasco,Jomarad Moussa,45,,normal,RSSSF
+200001-0021,Homs Al-Fidaa,Nader Jokhadar,25,,normal,RSSSF
+200001-0021,Homs Al-Fidaa,Fouad Al-Masri,85,,normal,RSSSF
+200001-0022,Al-Ittihad de Alepo,Jamal Hamami,18,,normal,RSSSF
+200001-0022,Al-Ittihad de Alepo,Jamal Hamami,67,,normal,RSSSF
+200001-0022,Al-Ittihad de Alepo,Anas Sari,56,,normal,RSSSF
+200001-0022,Al-Ittihad de Alepo,Walid Shahine,83,,normal,RSSSF
+200001-0022,Al-Foutoua,Ahmed Jallad,65,,penalti,RSSSF
+200001-0023,Al-Horriya,Mohannad Sheikh-Dib,90,,normal,RSSSF
+200001-0023,Al-Shorta de Damasco,Yamen Shalabi,31,,normal,RSSSF
+200001-0023,Al-Shorta de Damasco,Mohannad Eissa,83,,normal,RSSSF
+200001-0024,Al-Jaish de Damasco,Ahmed Azzam,18,,normal,RSSSF
+200001-0024,Al-Jaish de Damasco,Sharif Kurdiyyah,66,,normal,RSSSF
+200001-0025,Homs Al-Fidaa,Fouad Al-Masri,15,,normal,RSSSF
+200001-0026,Teshrin,Mohamed Al-Youssouf,34,,normal,RSSSF
+200001-0026,Al-Karama,Firas Al-Khatib,77,,normal,RSSSF
+200001-0027,Al-Yaqaza,Mohamed Kheir-Mustapha,10,,normal,RSSSF
+200001-0027,Al-Yaqaza,Mohamed Kheir-Mustapha,81,,normal,RSSSF
+200001-0027,Al-Yaqaza,Ahmed Jada'an,36,,normal,RSSSF
+200001-0027,Jabala,Jamal Rifayi,55,,normal,RSSSF
+200001-0028,Al-Jihad,Haytham Kajjo,6,,penalti,RSSSF
+200001-0028,Al-Jihad,Maher Malki,85,,normal,RSSSF
+200001-0029,Al-Jihad,Haytham Kajjo,45,,penalti,RSSSF
+200001-0029,Al-Jihad,Haytham Kajjo,65,,normal,RSSSF
+200001-0029,Al-Jihad,Maher Malki,60,,normal,RSSSF
+200001-0030,Al-Karama,Ahmed Turkmani,76,,normal,RSSSF
+200001-0030,Al-Jaish de Damasco,Ahmed Azzam,4,,normal,RSSSF
+200001-0031,Al-Wahda de Damasco,Jamal Mao,5,,normal,RSSSF
+200001-0031,Al-Wahda de Damasco,Mohamed Ja'afar,27,,normal,RSSSF
+200001-0031,Al-Wahda de Damasco,Mohamed Mahmalji,90,,normal,RSSSF
+200001-0031,Al-Yaqaza,Akram Mahmoud,37,,penalti,RSSSF
+200001-0032,Al-Horriya,Haji Qader,45,,penalti,RSSSF
+200001-0032,Al-Horriya,Mohamed Mustapha,79,,normal,RSSSF
+200001-0032,Al-Horriya,Abdulkarim Saleh,86,,normal,RSSSF
+200001-0033,Hottin,Jamal Kazem,4,,normal,RSSSF
+200001-0033,Homs Al-Fidaa,Ayyad Al-Nasser,34,,normal,RSSSF
+200001-0035,Al-Foutoua,Mahmoud Habash,15,,normal,RSSSF
+200001-0035,Teshrin,Marwan Nahlous,71,,normal,RSSSF
+200001-0036,Al-Jaish de Damasco,Nabil Al-Shahma,45,,normal,RSSSF
+200001-0037,Al-Wahda de Damasco,Ismail Fatout,14,,normal,RSSSF
+200001-0037,Al-Wahda de Damasco,Ibrahim Kabtoul,38,,normal,RSSSF
+200001-0037,Al-Wahda de Damasco,Mohamed Ja'afar,48,,normal,RSSSF
+200001-0037,Al-Wahda de Damasco,Walid Al-Sharif,86,,normal,RSSSF
+200001-0038,Al-Horriya,Mohamed Mustapha,54,,normal,RSSSF
+200001-0038,Al-Horriya,Mohannad Sheikh-Dib,69,,normal,RSSSF
+200001-0038,Al-Karama,Ahmed Turkmani,90,,normal,RSSSF
+200001-0039,Homs Al-Fidaa,Nader Jokhdar,40,,normal,RSSSF
+200001-0040,Al-Jihad,Najmar Othman,27,,normal,RSSSF
+200001-0041,Al-Ittihad de Alepo,Anas Sari,46,,normal,RSSSF
+200001-0042,Al-Yaqaza,Mohamed Al-Hamad,25,,normal,RSSSF
+200001-0042,Hottin,Talal Shouman,10,,normal,RSSSF
+200001-0042,Hottin,Ziad Sha'abo,67,,normal,RSSSF
+200001-0043,Al-Shorta de Alepo,Ahmed Al-Helou,3,,normal,RSSSF
+200001-0043,Al-Shorta de Alepo,Ahmed Al-Ali,45,,normal,RSSSF
+200001-0043,Al-Shorta de Alepo,Ahmed Najjar,60,,normal,RSSSF
+200001-0043,Al-Shorta de Alepo,Abdulmonhem Ahmed,80,,normal,RSSSF
+200001-0043,Homs Al-Fidaa,Ayyad Mando,66,,penalti,RSSSF
+200001-0044,Al-Jaish de Damasco,Ahmed Azzam,12,,normal,RSSSF
+200001-0045,Al-Karama,Tamer Al-Lawz,23,,normal,RSSSF
+200001-0045,Al-Karama,Ahmed Ghreir,58,,penalti,RSSSF
+200001-0046,Hottin,Hisham Abdin,23,,normal,RSSSF
+200001-0046,Hottin,Ziad Sha'abo,49,,normal,RSSSF
+200001-0046,Hottin,Ziad Sha'abo,57,,normal,RSSSF
+200001-0046,Al-Wahda de Damasco,Louay Taleb,90,,penalti,RSSSF
+200001-0047,Al-Shorta de Damasco,Mohannad Eissa,35,,normal,RSSSF
+200001-0047,Al-Shorta de Damasco,Youssouf Al-Qaissi,53,,normal,RSSSF
+200001-0047,Al-Yaqaza,Mohamed Kheir-Mustapha,73,,normal,RSSSF
+200001-0047,Al-Yaqaza,Ahmed Jada'an,76,,normal,RSSSF
+200001-0047,Al-Yaqaza,Mohamed Obaid,81,,normal,RSSSF
+200001-0048,Al-Jaish de Damasco,Maher Al-Sayyed,34,,normal,RSSSF
+200001-0048,Al-Jaish de Damasco,Sharif Kurdiyyah,87,,normal,RSSSF
+200001-0048,Teshrin,Tareq Abdulhaqq,61,,normal,RSSSF
+200001-0049,Al-Jihad,Haytham Kajjo,8,,normal,RSSSF
+200001-0049,Al-Jihad,Haytham Kajjo,86,,normal,RSSSF
+200001-0049,Al-Jihad,Maher Malki,55,,normal,RSSSF
+200001-0050,Al-Wahda de Damasco,Mohamed Ja'afar,45,,normal,RSSSF
+200001-0050,Al-Wahda de Damasco,Ibrahim Kabtoul,61,,normal,RSSSF
+200001-0052,Al-Yaqaza,Akram Mahmoud,67,,normal,RSSSF
+200001-0052,Al-Shorta de Alepo,Amer Al-Ali,55,,normal,RSSSF
+200001-0052,Al-Shorta de Alepo,Amer Al-Ali,66,,normal,RSSSF
+200001-0052,Al-Shorta de Alepo,Yamen Aboud,75,,normal,RSSSF
+200001-0054,Jabala,Jamal Al-Rifayi,18,,normal,RSSSF
+200001-0054,Al-Jaish de Damasco,Tareq Jabban,45,,normal,RSSSF
+200001-0054,Al-Jaish de Damasco,Mohamed Mansour,88,,normal,RSSSF
+200001-0055,Al-Ittihad de Alepo,Radwan Al-Abrash,35,,normal,RSSSF
+200001-0055,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashrah,87,,normal,RSSSF
+200001-0055,Al-Jihad,Mowaffaq Al-Hussein,81,,normal,RSSSF
+200001-0056,Hottin,Ziad Sha'abo,10,,normal,RSSSF
+200001-0056,Hottin,Talal Shouman,77,,normal,RSSSF
+200001-0057,Al-Karama,Ahmed Ghreir,32,,normal,RSSSF
+200001-0057,Al-Karama,Firas Al-Khatib,39,,normal,RSSSF
+200001-0057,Al-Karama,Nizar Al-Hussein,67,,normal,RSSSF
+200001-0057,Al-Karama,Nizar Al-Hussein,90,,normal,RSSSF
+200001-0058,Al-Foutoua,Mahmoud Habash,51,,normal,RSSSF
+200001-0058,Al-Foutoua,Mahmoud Habash,55,,normal,RSSSF
+200001-0058,Homs Al-Fidaa,Ayyad Mando,10,,normal,RSSSF
+200001-0058,Homs Al-Fidaa,Ayyad Mando,45,,normal,RSSSF
+200001-0058,Homs Al-Fidaa,Hassan Ibrahim,34,,normal,RSSSF
+200001-0059,Al-Horriya,Mohamed Hammidi,30,,normal,RSSSF
+200001-0060,Jabala,Maher Youssouf,45,,normal,RSSSF
+200001-0060,Teshrin,Moussa Al-Hayek,90,,normal,RSSSF
+200001-0061,Al-Horriya,Mohamed Hammidi,10,,normal,RSSSF
+200001-0062,Al-Wahda de Damasco,Ismail Fatout,55,,normal,RSSSF
+200001-0062,Al-Wahda de Damasco,Mahmoud Mahmalji,82,,normal,RSSSF
+200001-0062,Al-Wahda de Damasco,Mahmoud Mahmalji,90,,normal,RSSSF
+200001-0063,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,70,,normal,RSSSF
+200001-0063,Al-Jaish de Damasco,Maher Al-Sayyed,81,,penalti,RSSSF
+200001-0063,Al-Jaish de Damasco,Mohamed Mansour,90,,normal,RSSSF
+200001-0064,Homs Al-Fidaa,Mohamed Shaherli,90,,normal,RSSSF
+200001-0065,Al-Jihad,Abdulghani Abdulrazzaq,29,,normal,RSSSF
+200001-0065,Al-Jihad,Abdulghani Abdulrazzaq,69,,normal,RSSSF
+200001-0065,Al-Jihad,Hytham Kajjo,58,,normal,RSSSF
+200001-0065,Al-Jihad,Hytham Kajjo,63,,normal,RSSSF
+200001-0065,Teshrin,Ahmed Kerdeghli,90,,normal,RSSSF
+200001-0066,Hottin,Bashar Srour,65,,normal,RSSSF
+200001-0066,Hottin,Abdullah Mikkiyya,88,,normal,RSSSF
+200001-0067,Al-Yaqaza,Mohamed Hamad,63,,normal,RSSSF
+200001-0067,Al-Foutoua,Haydar Abdulaziz,68,,normal,RSSSF
+200001-0068,Al-Shorta de Damasco,Youssouf Al-Qaissi,89,,normal,RSSSF
+200001-0069,Al-Ittihad de Alepo,Nouhad Al-Boushi,14,,normal,RSSSF
+200001-0069,Al-Ittihad de Alepo,Nouhad Al-Boushi,75,,normal,RSSSF
+200001-0069,Al-Ittihad de Alepo,Jamal Hamami,42,,normal,RSSSF
+200001-0070,Al-Jaish de Damasco,Maher Al-Sayyed,77,,normal,RSSSF
+200001-0071,Jabala,Monaf Ramadan,23,,penalti,RSSSF
+200001-0071,Jabala,Maher Al-Youssouf,73,,normal,RSSSF
+200001-0071,Al-Horriya,Mohamed Mustapha,26,,normal,RSSSF
+200001-0071,Al-Horriya,Mohamed Mustapha,27,,normal,RSSSF
+200001-0071,Al-Horriya,Youssouf Al-Youssouf,83,,normal,RSSSF
+200001-0073,Teshrin,Abdullah Mando,9,,normal,RSSSF
+200001-0073,Teshrin,Abdullah Mando,50,,normal,RSSSF
+200001-0073,Teshrin,Mohamed Al-Youssouf,59,,normal,RSSSF
+200001-0073,Teshrin,Abdulqader Bash-Biouk,90,,normal,RSSSF
+200001-0073,Homs Al-Fidaa,Ayyad Mando,46,,normal,RSSSF
+200001-0073,Homs Al-Fidaa,Hassan Ibrahim,90,,penalti,RSSSF
+200001-0074,Al-Karama,Tamer Al-Lawz,3,,normal,RSSSF
+200001-0074,Al-Karama,Tamer Al-Lawz,15,,normal,RSSSF
+200001-0074,Al-Karama,Akram Ghreir,47,,normal,RSSSF
+200001-0075,Al-Shorta de Damasco,Youssouf Al-Qaissi,50,,normal,RSSSF
+200001-0075,Al-Shorta de Damasco,Salem Al-Sett,68,,normal,RSSSF
+200001-0076,Al-Shorta de Damasco,Youssouf Al-Qaissi,52,,normal,RSSSF
+200001-0076,Al-Karama,Ahmed Ghreir,45,,normal,RSSSF
+200001-0076,Al-Karama,Ahmed Ghreir,62,,normal,RSSSF
+200001-0077,Al-Wahda de Damasco,Ra'afat Mohamed,47,,normal,RSSSF
+200001-0077,Al-Ittihad de Alepo,Nouhad Al-Boushi,68,,normal,RSSSF
+200001-0078,Homs Al-Fidaa,Tammam Hourani,41,,normal,RSSSF
+200001-0078,Homs Al-Fidaa,Mohamed Shaherli,48,,normal,RSSSF
+200001-0078,Al-Jaish de Damasco,Nabil Al-Shahma,90,2,normal,RSSSF
+200001-0078,Al-Jaish de Damasco,Ahmed Hariri,90,3,normal,RSSSF
+200001-0080,Hottin,Ziad Sha'abo,27,,normal,RSSSF
+200001-0080,Hottin,Talal Abdou,41,,normal,RSSSF
+200001-0080,Hottin,Ammar Yassine,78,,normal,RSSSF
+200001-0080,Hottin,Salim Jabalawi,84,,normal,RSSSF
+200001-0081,Al-Yaqaza,Ahmed Jada'ane,23,,normal,RSSSF
+200001-0081,Al-Yaqaza,Mohamed Al-Hamad,80,,normal,RSSSF
+200001-0081,Teshrin,Mohamed Al-Youssouf,16,,normal,RSSSF
+200001-0082,Al-Jihad,Haytham Kajjo,12,,normal,RSSSF
+200001-0082,Al-Jihad,Maher Malki,90,3,normal,RSSSF
+200001-0082,Al-Horriya,Mohamed Mustapha,68,,normal,RSSSF
+200001-0083,Hottin,Ammar Yassine,62,,normal,RSSSF
+200001-0084,Al-Horriya,Haji Qader,15,,normal,RSSSF
+200001-0084,Al-Horriya,Mohamed Mustapha,42,,normal,RSSSF
+200001-0084,Al-Horriya,Mohamed Mustapha,76,,normal,RSSSF
+200001-0084,Al-Ittihad de Alepo,Khaled A'arian,29,,normal,RSSSF
+200001-0085,Al-Horriya,Mohamed Hammidi,21,,normal,RSSSF
+200001-0085,Homs Al-Fidaa,Rami Jabalawi,62,,normal,RSSSF
+200001-0086,Al-Jaish de Damasco,Ahmed Hariri,4,,normal,RSSSF
+200001-0086,Al-Jaish de Damasco,Nabil Al-Shahma,16,,normal,RSSSF
+200001-0086,Al-Jaish de Damasco,Ayyad Abdulkarim,83,,normal,RSSSF
+200001-0087,Jabala,Lawrence Shemali,12,,normal,RSSSF
+200001-0087,Jabala,Jamal Rifayi,41,,normal,RSSSF
+200001-0087,Al-Jihad,Haytham Kajjo,78,,normal,RSSSF
+200001-0087,Al-Jihad,Suleyman Youssouf,90,,normal,RSSSF
+200001-0087,Al-Jihad,Maher Malki,90,1,normal,RSSSF
+200001-0088,Al-Ittihad de Alepo,Mohamed Sheikhali,8,,normal,RSSSF
+200001-0088,Al-Ittihad de Alepo,Mohamed Sheikhali,36,,normal,RSSSF
+200001-0088,Al-Ittihad de Alepo,Mohamed Sheikhali,70,,normal,RSSSF
+200001-0089,Al-Karama,Firas Al-Khatib,6,,normal,RSSSF
+200001-0089,Al-Karama,Firas Al-Khatib,50,,normal,RSSSF
+200001-0089,Al-Karama,Tamer Al-Lawz,16,,normal,RSSSF
+200001-0090,Teshrin,Tareq Abdulhaq,88,,normal,RSSSF
+200001-0090,Al-Wahda de Damasco,Ra'afat Mohamed,26,,penalti,RSSSF
+200001-0091,Al-Foutoua,Haydar Abdulaziz,19,,normal,RSSSF
+200001-0091,Al-Foutoua,Mahmoud Habash,58,,normal,RSSSF
+200001-0091,Al-Shorta de Damasco,Khaled Aqla,20,,normal,RSSSF
+200001-0092,Al-Horriya,Mustapha Homsi,4,,normal,RSSSF
+200001-0092,Al-Horriya,Mustapha Homsi,27,,normal,RSSSF
+200001-0092,Al-Horriya,Mustapha Homsi,34,,normal,RSSSF
+200001-0092,Al-Horriya,Mustapha Homsi,79,,normal,RSSSF
+200001-0092,Al-Horriya,Mohamed Mustapha,6,,penalti,RSSSF
+200001-0092,Al-Horriya,Abdulkarim Al-Saleh,25,,normal,RSSSF
+200001-0092,Al-Horriya,Abdulkarim Al-Saleh,45,,normal,RSSSF
+200001-0092,Al-Horriya,Youssouf Al-Youssouf,65,,normal,RSSSF
+200001-0092,Al-Yaqaza,Ahmed Radawi,10,,normal,RSSSF
+200001-0092,Al-Yaqaza,Ayman Al-Aswad,76,,normal,RSSSF
+200001-0093,Al-Jaish de Damasco,Massa'ab Mohamed,42,,normal,RSSSF
+200001-0094,Al-Karama,Fares Shahine,15,,normal,RSSSF
+200001-0094,Al-Karama,Khodor Al-Mohamed,19,,normal,RSSSF
+200001-0094,Al-Karama,Tamer Al-Lawz,53,,normal,RSSSF
+200001-0094,Al-Karama,Tamer Al-Lawz,73,,normal,RSSSF
+200001-0094,Al-Karama,Ahmed Turkmani,81,,normal,RSSSF
+200001-0094,Jabala,Monaf Ramadan,3,,normal,RSSSF
+200001-0094,Jabala,Maher Al-Youssouf,56,,normal,RSSSF
+200001-0095,Teshrin,Ahmed Kerdeghli,22,,normal,RSSSF
+200001-0095,Hottin,Hisham Abdin,71,,normal,RSSSF
+200001-0096,Al-Jihad,Maher Malki,1,,normal,RSSSF
+200001-0096,Al-Jihad,Haytham Kajjo,35,,normal,RSSSF
+200001-0096,Al-Jihad,Haytham Kajjo,68,,normal,RSSSF
+200001-0096,Homs Al-Fidaa,Hassan Ibrahim,20,,normal,RSSSF
+200001-0097,Al-Foutoua,Mahmoud Habash,67,,penalti,RSSSF
+200001-0097,Al-Shorta de Alepo,Mohamed Boudaqqa,23,,penalti,RSSSF
+200001-0098,Al-Ittihad de Alepo,Walid Shahine,87,,normal,RSSSF
+200001-0098,Al-Ittihad de Alepo,Samer Hozam,90,5,normal,RSSSF
+200001-0098,Al-Shorta de Damasco,Samir Ashlaq,85,,normal,RSSSF
+200001-0100,Al-Wahda de Damasco,Mahmoud Mahmalji,2,,normal,RSSSF
+200001-0100,Al-Wahda de Damasco,Mahmoud Mahmalji,28,,normal,RSSSF
+200001-0100,Al-Wahda de Damasco,Mahmoud Mahmalji,40,,normal,RSSSF
+200001-0100,Al-Horriya,Mustapha Homsi,35,,normal,RSSSF
+200001-0101,Al-Karama,Firas Al-Khatib,45,,normal,RSSSF
+200001-0101,Al-Karama,Firas Al-Khatib,57,,normal,RSSSF
+200001-0102,Jabala,Lawrence Shemali,56,,normal,RSSSF
+200001-0102,Jabala,Walid Hammo,89,,normal,RSSSF
+200001-0102,Homs Al-Fidaa,Hassan Ibrahim,20,,normal,RSSSF
+200001-0102,Homs Al-Fidaa,Fouad Al-Masry,60,,normal,RSSSF
+200001-0102,Homs Al-Fidaa,Ayyad Mando,90,,normal,RSSSF
+200001-0103,Al-Shorta de Alepo,Ahmed Al-Helou,38,,normal,RSSSF
+200001-0103,Al-Ittihad de Alepo,Nader Hallaq,5,,normal,RSSSF
+200001-0103,Al-Ittihad de Alepo,Nader Hallaq,20,,normal,RSSSF
+200001-0103,Al-Ittihad de Alepo,Mohamed Shaikhali,65,,normal,RSSSF
+200001-0104,Al-Shorta de Damasco,Samer Bastanli,34,,normal,RSSSF
+200001-0104,Teshrin,Abdulqader Bash-Biouk,49,,normal,RSSSF
+200001-0104,Teshrin,Mohamed Al-Youssouf,66,,normal,RSSSF
+200001-0105,Al-Jihad,Maher Malki,1,,normal,RSSSF
+200001-0105,Al-Jihad,Maher Malki,25,,normal,RSSSF
+200001-0105,Al-Jihad,Haytham Kajjo,19,,normal,RSSSF
+200001-0105,Al-Jihad,Qazzafi Ismat,49,,normal,RSSSF
+200001-0106,Homs Al-Fidaa,Tammam Hourani,3,,normal,RSSSF
+200001-0106,Homs Al-Fidaa,Tammam Hourani,52,,normal,RSSSF
+200001-0106,Homs Al-Fidaa,Mohamed Shaherli,22,,normal,RSSSF
+200001-0106,Homs Al-Fidaa,Ayyad Mando,49,,normal,RSSSF
+200001-0107,Al-Shorta de Damasco,Khaled Akla,65,,normal,RSSSF
+200001-0107,Al-Jaish de Damasco,Tareq Jabban,45,,normal,RSSSF
+200001-0107,Al-Jaish de Damasco,Nabil Al-Shahma,76,,normal,RSSSF
+200001-0108,Al-Foutoua,Mahmoud Khaled,25,,normal,RSSSF
+200001-0108,Al-Foutoua,Mahmoud Habash,66,,normal,RSSSF
+200001-0108,Al-Foutoua,Mahmoud Habash,83,,normal,RSSSF
+200001-0108,Al-Foutoua,Mahmoud Habash,90,,normal,RSSSF
+200001-0108,Jabala,Oussama Al-Basha,76,,normal,RSSSF
+200001-0109,Teshrin,Ahmed Kerdeghli,25,,normal,RSSSF
+200001-0110,Al-Horriya,Mustapha Homsi,15,,normal,RSSSF
+200001-0110,Al-Horriya,Youssouf Al-Youssouf,29,,normal,RSSSF
+200001-0110,Al-Horriya,Mohannad Sheikh-Dib,63,,normal,RSSSF
+200001-0111,Al-Jihad,Qazzafi Ismat,80,,normal,RSSSF
+200001-0112,Al-Ittihad de Alepo,Samer Hozam,17,,normal,RSSSF
+200001-0113,Al-Shorta de Damasco,Samer Bastanli,30,,normal,RSSSF
+200001-0113,Al-Horriya,Ibrahim Al-Hassan,69,,normal,RSSSF
+200001-0114,Al-Foutoua,Ahmed Jallad,15,,normal,RSSSF
+200001-0114,Al-Foutoua,Mahmoud Habash,85,,penalti,RSSSF
+200001-0114,Al-Ittihad de Alepo,Nader Hallaq,14,,normal,RSSSF
+200001-0114,Al-Ittihad de Alepo,Nader Hallaq,73,,normal,RSSSF
+200001-0115,Al-Jihad,Haytham Kajjo,12,,normal,RSSSF
+200001-0116,Al-Wahda de Damasco,Assaf Khalifa,65,,normal,RSSSF
+200001-0117,Al-Karama,Ahmed Turkmani,50,,normal,RSSSF
+200001-0118,Jabala,Oussama Al-Basha,5,,normal,RSSSF
+200001-0118,Jabala,Monaf Ramadan,25,,normal,RSSSF
+200001-0118,Al-Yaqaza,Hassan Al-Hussein,73,,normal,RSSSF
+200001-0119,Al-Jaish de Damasco,Maher Al-Sayyed,6,,normal,RSSSF
+200001-0119,Al-Jaish de Damasco,Nabil Al-Shahma,15,,normal,RSSSF
+200001-0121,Al-Yaqaza,Firas Mashhour,13,,normal,RSSSF
+200001-0122,Hottin,Salim Jabalawi,15,,normal,RSSSF
+200001-0122,Hottin,Talal Shouman,46,,normal,RSSSF
+200001-0123,Teshrin,Ahmed Kerdeghli,27,,normal,RSSSF
+200001-0123,Teshrin,Abdulqader Bash-Biouk,78,,normal,RSSSF
+200001-0124,Al-Jihad,Maher Malki,45,,normal,RSSSF
+200001-0124,Al-Jihad,Maher Malki,46,,normal,RSSSF
+200001-0124,Al-Jihad,Haytham Kajjo,58,,penalti,RSSSF
+200001-0127,Al-Shorta de Alepo,Amer Al-Ali,30,,normal,RSSSF
+200001-0127,Al-Shorta de Alepo,Mohamed Bou-Daqqa,90,,penalti,RSSSF
+200001-0127,Al-Jihad,Haytham Kajjo,44,,normal,RSSSF
+200001-0127,Al-Jihad,Haytham Kajjo,51,,normal,RSSSF
+200001-0127,Al-Jihad,Maher Malki,75,,normal,RSSSF
+200001-0128,Homs Al-Fidaa,Hassan Ibrahim,51,,normal,RSSSF
+200001-0129,Al-Karama,Tamer Al-Lawz,60,,normal,RSSSF
+200001-0130,Al-Ittihad de Alepo,Oussama Haddad,75,,normal,RSSSF
+200001-0130,Teshrin,Abdulqader Bash-Biouk,78,,normal,RSSSF
+200001-0131,Jabala,Hossam Al-Rifayi,58,,normal,RSSSF
+200001-0132,Al-Foutoua,Hammam Hamzawi,30,,normal,RSSSF
+200001-0132,Al-Foutoua,Hammam Hamzawi,66,,normal,RSSSF
+200001-0132,Al-Jaish de Damasco,Jomarad Moussa,16,,normal,RSSSF
+200001-0132,Al-Jaish de Damasco,Ahmed Hariri,22,,normal,RSSSF
+200001-0132,Al-Jaish de Damasco,Mohamed Mansour,57,,normal,RSSSF
+200001-0133,Hottin,Talal Shouman,21,,normal,RSSSF
+200001-0133,Hottin,Talal Shouman,80,,normal,RSSSF
+200001-0133,Hottin,Ziad Sha'abo,45,,normal,RSSSF
+200001-0133,Hottin,Ziad Sha'abo,56,,normal,RSSSF
+200001-0133,Hottin,Salim Jabalawi,59,,normal,RSSSF
+200001-0133,Hottin,Jamal Kazem,77,,normal,RSSSF
+200001-0133,Al-Yaqaza,Firas Mashhour,76,,normal,RSSSF
+200001-0136,Al-Horriya,Mohamed Mustapha,32,,normal,RSSSF
+200001-0136,Al-Horriya,Firas Al-Teit,65,,normal,RSSSF
+200001-0136,Al-Foutoua,Aktham Hamsherine,22,,normal,RSSSF
+200001-0137,Al-Wahda de Damasco,Jamal Mao,90,,normal,RSSSF
+200001-0137,Hottin,Bashar Srour,42,,normal,RSSSF
+200001-0137,Hottin,Ziad Sha'abo,64,,normal,RSSSF
+200001-0138,Homs Al-Fidaa,Tammam Hourani,55,,normal,RSSSF
+200001-0139,Al-Yaqaza,Akram Mahmoud,43,,penalti,RSSSF
+200001-0139,Al-Yaqaza,Ahmed Radawi,45,,normal,RSSSF
+200001-0139,Al-Shorta de Damasco,Yamen Shebli,20,,normal,RSSSF
+200001-0139,Al-Shorta de Damasco,Mohannad Eissa,55,,normal,RSSSF
+200001-0139,Al-Shorta de Damasco,Mohannad Eissa,80,,normal,RSSSF
+200001-0140,Al-Ittihad de Alepo,Oussama Haddad,62,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Ahmed Hariri,17,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Jomarad Moussa,45,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Jomarad Moussa,52,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Nabil Al-Shahma,73,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Ayyad Abdulkarim,75,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Raghdan Shehade,85,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Ahmed Koussa,89,,normal,RSSSF
+200001-0140,Al-Jaish de Damasco,Tareq Jabban,90,,normal,RSSSF
+200001-0141,Al-Shorta de Alepo,Ismail Al-Tibi,10,,normal,RSSSF
+200001-0142,Teshrin,Mohamed Al-Youssouf,51,,normal,RSSSF
+200001-0143,Al-Foutoua,Hussein Al-Asmar,16,,normal,RSSSF
+200001-0143,Al-Jihad,Abdulghani Abdulrazzaq,86,,normal,RSSSF
+200001-0144,Al-Karama,Tamer Al-Lawz,45,,normal,RSSSF
+200001-0144,Al-Karama,Tamer Al-Lawz,50,,normal,RSSSF
+200001-0144,Al-Karama,Firas Al-Khatib,71,,normal,RSSSF
+200001-0145,Al-Wahda de Damasco,Mohamed Ja'afar,19,,normal,RSSSF
+200001-0147,Hottin,Talal Shouman,32,,normal,RSSSF
+200001-0148,Al-Jaish de Damasco,Ahmed Al-Hariri,51,,normal,RSSSF
+200001-0148,Al-Jaish de Damasco,Ahmed Koussa,84,,normal,RSSSF
+200001-0148,Jabala,Monaf Ramadan,57,,normal,RSSSF
+200001-0149,Hottin,Talal Shouman,18,,normal,RSSSF
+200001-0149,Hottin,Salim Jabalawi,87,,normal,RSSSF
+200001-0149,Hottin,Ziad Sha'abo,90,,normal,RSSSF
+200001-0150,Al-Jihad,Haytham Kajjo,74,,normal,RSSSF
+200001-0150,Al-Ittihad de Alepo,Nader Hallaq,87,,normal,RSSSF
+200001-0150,Al-Ittihad de Alepo,Samer Hozam,88,,normal,RSSSF
+200001-0151,Al-Foutoua,Samer Khalaf,56,,normal,RSSSF
+200001-0151,Al-Foutoua,Mahmoud Habash,88,,normal,RSSSF
+200001-0152,Al-Shorta de Alepo,Ahmed Al-Helou,80,,normal,RSSSF
+200001-0153,Al-Horriya,Mohannad Sheikh-Dib,17,,normal,RSSSF
+200001-0153,Teshrin,Fouad Tantawi,85,,normal,RSSSF
+200001-0154,Al-Karama,Firas Al-Khatib,35,,normal,RSSSF
+200001-0154,Al-Karama,Firas Al-Khatib,41,,normal,RSSSF
+200001-0154,Al-Karama,Firas Al-Khatib,90,,normal,RSSSF
+200001-0154,Al-Karama,Ahmed Turkmani,59,,normal,RSSSF
+200001-0154,Al-Karama,Ahmed Turkmani,66,,normal,RSSSF
+200001-0155,Al-Jaish de Damasco,Ahmed Hariri,17,,normal,RSSSF
+200001-0155,Al-Jaish de Damasco,Raghdan Shehade,40,,penalti,RSSSF
+200001-0155,Al-Jaish de Damasco,Ayyad Abdulkarim,83,,normal,RSSSF
+200001-0155,Al-Horriya,Youssouf Al-Youssouf,7,,normal,RSSSF
+200001-0155,Al-Horriya,Mohamed Hammidi,62,,normal,RSSSF
+200001-0156,Al-Karama,Ahmed Turkmani,45,,normal,RSSSF
+200001-0157,Al-Shorta de Alepo,Ismail Al-Tibi,20,,normal,RSSSF
+200001-0157,Hottin,Salim Jabalawi,30,,penalti,RSSSF
+200001-0158,Jabala,Lawrence Shemali,23,,normal,RSSSF
+200001-0159,Al-Foutoua,Hammam Hamzawi,20,,normal,RSSSF
+200001-0159,Al-Foutoua,Haydar Abdulaziz,68,,normal,RSSSF
+200001-0159,Al-Foutoua,Mahmoud Habash,70,,normal,RSSSF
+200001-0159,Al-Yaqaza,Firas Mashhour,85,,normal,RSSSF
+200001-0160,Teshrin,Abdullah Mando,87,,penalti,RSSSF
+200001-0160,Al-Jihad,Maher Malki,54,,normal,RSSSF
+200001-0161,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashra,38,,penalti,RSSSF
+200001-0161,Al-Ittihad de Alepo,Nader Hallaq,65,,normal,RSSSF
+200001-0161,Al-Ittihad de Alepo,Mohamed Shaikhali,77,,normal,RSSSF
+200001-0161,Homs Al-Fidaa,Mohamed Shaherli,25,,normal,RSSSF
+200001-0161,Homs Al-Fidaa,Tammam Hourani,29,,normal,RSSSF
+200001-0162,Al-Shorta de Damasco,Samer Bestanli,19,,normal,RSSSF
+200001-0162,Al-Shorta de Alepo,Samer Bestanli,55,,contra,RSSSF
+200001-0162,Al-Shorta de Alepo,Ahmed Al-Helou,67,,normal,RSSSF
+200001-0163,Al-Jihad,Haytham Kajjo,31,,normal,RSSSF
+200001-0163,Al-Jihad,Maher Malki,68,,penalti,RSSSF
+200001-0163,Al-Jihad,Qazzafi Ismat,90,,normal,RSSSF
+200001-0163,Al-Jaish de Damasco,Tareq Jabban,65,,penalti,RSSSF
+200001-0164,Al-Wahda de Damasco,Jamal Mao,16,,normal,RSSSF
+200001-0164,Al-Wahda de Damasco,Raed Kurdi,47,,normal,RSSSF
+200001-0164,Al-Foutoua,Samer Khalaf,58,,normal,RSSSF
+200001-0165,Homs Al-Fidaa,Hassan Ibrahim,6,,normal,RSSSF
+200001-0165,Homs Al-Fidaa,Ayyad Mado,26,,normal,RSSSF
+200001-0165,Homs Al-Fidaa,Ayyad Mado,86,,normal,RSSSF
+200001-0165,Teshrin,Abdullah Mando,63,,normal,RSSSF
+200001-0166,Jabala,Oussama Al-Basha,20,,normal,RSSSF
+200001-0167,Hottin,Ziad Sha'abo,48,,normal,RSSSF
+200001-0168,Al-Yaqaza,Ahad Al-Saeed,80,,normal,RSSSF
+200001-0168,Al-Ittihad de Alepo,Radwan Al-Abrash,4,,normal,RSSSF
+200001-0168,Al-Ittihad de Alepo,Walid Shahine,75,,normal,RSSSF
+200001-0169,Al-Foutoua,Hammam Hamzawi,15,,normal,RSSSF
+200001-0169,Al-Foutoua,Hammam Hamzawi,43,,normal,RSSSF
+200001-0169,Al-Foutoua,Mahmoud Habash,30,,normal,RSSSF
+200001-0169,Hottin,Bashar Srour,50,,normal,RSSSF
+200001-0169,Hottin,Bashar Srour,72,,normal,RSSSF
+200001-0170,Al-Jaish de Damasco,Jomarad Moussa,36,,penalti,RSSSF
+200001-0170,Homs Al-Fidaa,Hassan Ibrahim,42,,normal,RSSSF
+200001-0171,Jabala,Lawrence Shemali,72,,normal,RSSSF
+200001-0172,Al-Karama,Firas Al-Khatib,21,,normal,RSSSF
+200001-0172,Al-Karama,Firas Al-Khatib,53,,normal,RSSSF
+200001-0172,Al-Karama,Tamer Al-Lawz,90,,normal,RSSSF
+200001-0173,Teshrin,Abdullah Mando,27,,normal,RSSSF
+200001-0173,Teshrin,Abdullah Mando,42,,normal,RSSSF
+200001-0173,Teshrin,Amjad Hajj-Abdou,44,,normal,RSSSF
+200001-0173,Teshrin,Ghassan Qarah-Ali,67,,penalti,RSSSF
+200001-0173,Teshrin,Bilal Makkawi,82,,normal,RSSSF
+200001-0173,Teshrin,Anwar Al-Sahou,87,,penalti,RSSSF
+200001-0173,Al-Yaqaza,Ayman Al-Aswad,89,,normal,RSSSF
+200001-0173,Al-Yaqaza,Ahad Al-Saeed,90,,normal,RSSSF
+200001-0175,Al-Horriya,Ahmed Barakat,18,,normal,RSSSF
+200001-0175,Al-Horriya,Youssouf Al-Youssouf,63,,normal,RSSSF
+200001-0175,Al-Jihad,Maher Malki,44,,normal,RSSSF
+200001-0176,Al-Wahda de Damasco,Raed Al-Kurdi,59,,normal,RSSSF
+200001-0178,Homs Al-Fidaa,Mohamed Shaherli,49,,normal,RSSSF
+200001-0178,Homs Al-Fidaa,Mohamed Shaherli,72,,normal,RSSSF
+200001-0178,Al-Horriya,Salah Aliko,47,,normal,RSSSF
+200001-0178,Al-Horriya,Ibrahim Hussein,60,,normal,RSSSF
+200001-0178,Al-Horriya,Haji Qader,71,,normal,RSSSF
+200001-0178,Al-Horriya,Mohannad Sheikh-Dib,78,,normal,RSSSF
+200001-0179,Al-Shorta de Alepo,Ahmed Al-Helou,6,,normal,RSSSF
+200001-0179,Al-Karama,Tamer Al-Lawz,16,,normal,RSSSF
+200001-0179,Al-Karama,Abdulqader Al-Rifayi,47,,penalti,RSSSF
+200001-0179,Al-Karama,Firas Al-Khatib,83,,normal,RSSSF
+200001-0180,Al-Ittihad de Alepo,Nouhad Al-Boushi,56,,normal,RSSSF
+200001-0180,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashra,73,,normal,RSSSF
+200001-0181,Al-Jaish de Damasco,Ahmed Hariri,62,,normal,RSSSF
+200001-0181,Al-Jaish de Damasco,Raghdan Shehade,89,,penalti,RSSSF
+200001-0182,Jabala,Monaf Ramadan,1,,normal,RSSSF
+200102-0001,Al-Ahli de Damasco,Raja Rafe'e,60,,normal,RSSSF
+200102-0001,Jabala,Oussama Al-Basha,44,,normal,RSSSF
+200102-0001,Jabala,Akram Ali,64,,normal,RSSSF
+200102-0002,Homs Al-Fidaa,Majed Al-Ali,44,,normal,RSSSF
+200102-0002,Homs Al-Fidaa,Hassan Ibrahim,50,,penalti,RSSSF
+200102-0002,Al-Horriya,Youssouf Al-Youssouf,24,,normal,RSSSF
+200102-0002,Al-Horriya,Mustapha Homsi,30,,normal,RSSSF
+200102-0003,Al-Ittihad de Alepo,Anas Sari,53,,normal,RSSSF
+200102-0003,Al-Ittihad de Alepo,Radwan Al-Abrash,65,,normal,RSSSF
+200102-0003,Al-Karama,Ahmed Turkmani,22,,normal,RSSSF
+200102-0004,Al-Jaish de Damasco,Jomarad Moussa,36,,normal,RSSSF
+200102-0004,Al-Jaish de Damasco,Raghdan Shehade,47,,normal,RSSSF
+200102-0004,Al-Jaish de Damasco,Mohamed Mansour,62,,normal,RSSSF
+200102-0004,Al-Jaish de Damasco,Ahmed Hariri,81,,normal,RSSSF
+200102-0005,Al-Jaish de Damasco,Mohamed Mansour,3,,normal,RSSSF
+200102-0006,Al-Karama,Firas Al-Masry,43,,normal,RSSSF
+200102-0006,Al-Karama,Nizar Al-Hussein,54,,normal,RSSSF
+200102-0006,Al-Karama,Hassan Al-Masry,60,,normal,RSSSF
+200102-0007,Al-Horriya,Mohamed Hammidi,14,,normal,RSSSF
+200102-0009,Al-Wahda de Damasco,Ismail Fatout,59,,normal,RSSSF
+200102-0009,Al-Karama,Ali Khalil,38,,contra,RSSSF
+200102-0009,Al-Karama,Ahmed Turkmani,66,,normal,RSSSF
+200102-0010,Al-Ittihad de Alepo,Radwan Al-Abrash,25,,normal,RSSSF
+200102-0010,Al-Ittihad de Alepo,Radwan Al-Abrash,83,,normal,RSSSF
+200102-0010,Jabala,Laurence Shemali,64,,normal,RSSSF
+200102-0011,Umayya,Saeed Yaziji,75,,normal,RSSSF
+200102-0011,Al-Horriya,Bassel Youssouf,72,,normal,RSSSF
+200102-0012,Homs Al-Fidaa,Ayyad Mando,24,,normal,RSSSF
+200102-0012,Al-Jaish de Damasco,Ahmed Hariri,15,,normal,RSSSF
+200102-0014,Al-Karama,Tamer Al-Lawz,45,,normal,RSSSF
+200102-0014,Umayya,Nader Harbali,44,,normal,RSSSF
+200102-0015,Al-Horriya,Mustapha Homsi,68,,normal,RSSSF
+200102-0015,Al-Ahli de Damasco,Yasser Hammo,58,,normal,RSSSF
+200102-0016,Jabala,Jamal Rifayi,12,,normal,RSSSF
+200102-0016,Jabala,Jamal Rifayi,49,,normal,RSSSF
+200102-0016,Jabala,Oussama Al-Basha,56,,normal,RSSSF
+200102-0016,Homs Al-Fidaa,Bassem Rajab,32,,normal,RSSSF
+200102-0017,Al-Jaish de Damasco,Yahya Al-Rashed,17,,normal,RSSSF
+200102-0018,Al-Wahda de Damasco,Ismail Fatout,67,,normal,RSSSF
+200102-0019,Hottin,Nizar Al-Khatib,85,,normal,RSSSF
+200102-0019,Al-Horriya,Youssouf Al-Youssouf,62,,normal,RSSSF
+200102-0020,Al-Ahli de Damasco,Ammar Arnaout,27,,normal,RSSSF
+200102-0020,Al-Karama,Ahmed Turkmani,30,,normal,RSSSF
+200102-0020,Al-Karama,Ahmed Turkmani,89,,normal,RSSSF
+200102-0021,Al-Horriya,Mohamed Hammidi,21,,normal,RSSSF
+200102-0021,Al-Ittihad de Alepo,Radwan Al-Abrash,29,,penalti,RSSSF
+200102-0021,Al-Ittihad de Alepo,Radwan Al-Abrash,72,,normal,RSSSF
+200102-0021,Al-Ittihad de Alepo,Radwan Al-Abrash,88,,normal,RSSSF
+200102-0021,Al-Ittihad de Alepo,Oussama Haddad,65,,normal,RSSSF
+200102-0022,Al-Jaish de Damasco,Ahmed Hariri,14,,normal,RSSSF
+200102-0022,Al-Jaish de Damasco,Mohamed Mansour,80,,normal,RSSSF
+200102-0024,Umayya,Hazem Harba,20,,normal,RSSSF
+200102-0024,Umayya,Hazem Harba,90,,normal,RSSSF
+200102-0024,Umayya,Mohamed Hammo,53,,normal,RSSSF
+200102-0024,Umayya,Mohamed Hammo,70,,normal,RSSSF
+200102-0025,Al-Wahda de Damasco,Jamal Mao,1,,normal,RSSSF
+200102-0025,Al-Wahda de Damasco,Mohamed Ja'afar,77,,normal,RSSSF
+200102-0026,Al-Jaish de Damasco,Ayyad Abdulkarim,85,,normal,RSSSF
+200102-0027,Al-Ittihad de Alepo,Annas Sari,17,,normal,RSSSF
+200102-0027,Hottin,Abdullah Makkiyya,89,,normal,RSSSF
+200102-0028,Umayya,Mohamed Hammo,10,,normal,RSSSF
+200102-0028,Al-Ahli de Damasco,Raja Rafe'e,63,,normal,RSSSF
+200102-0029,Al-Ahli de Damasco,Abdulhadi Hariri,82,,normal,RSSSF
+200102-0029,Homs Al-Fidaa,Bassem Rajab,21,,normal,RSSSF
+200102-0029,Homs Al-Fidaa,Fouad Al-Masry,57,,normal,RSSSF
+200102-0029,Homs Al-Fidaa,Abdulhakim Youssouf,84,,normal,RSSSF
+200102-0029,Homs Al-Fidaa,Mohamed Shaherli,90,,normal,RSSSF
+200102-0030,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashra,31,,normal,RSSSF
+200102-0030,Al-Ittihad de Alepo,Radwan Al-Abrash,64,,normal,RSSSF
+200102-0030,Al-Ittihad de Alepo,Radwan Al-Abrash,82,,normal,RSSSF
+200102-0031,Hottin,Marwan Mona,45,,normal,RSSSF
+200102-0031,Hottin,Salim Jabalawi,80,,normal,RSSSF
+200102-0031,Umayya,Nader Harbali,75,,normal,RSSSF
+200102-0032,Jabala,Jamal Rifayi,10,,normal,RSSSF
+200102-0032,Jabala,Jamal Rifayi,60,,normal,RSSSF
+200102-0032,Jabala,Walid Hammo,90,,normal,RSSSF
+200102-0032,Al-Horriya,Youssouf Al-Youssouf,45,,normal,RSSSF
+200102-0032,Al-Horriya,Mohamed Hammidi,65,,normal,RSSSF
+200102-0033,Al-Horriya,Youssouf Al-Youssouf,60,,normal,RSSSF
+200102-0033,Al-Jaish de Damasco,Stefan Chubano,34,,normal,RSSSF
+200102-0033,Al-Jaish de Damasco,Mohamed Mansour,57,,normal,RSSSF
+200102-0033,Al-Jaish de Damasco,Nabil Al-Shahma,83,,normal,RSSSF
+200102-0033,Al-Jaish de Damasco,Nabil Al-Shahma,85,,normal,RSSSF
+200102-0034,Al-Ittihad de Alepo,Radwan Al-Abrash,85,,normal,RSSSF
+200102-0035,Al-Wahda de Damasco,Ayyad Mando,54,,normal,RSSSF
+200102-0035,Al-Wahda de Damasco,Hassan Ibrahim,58,,normal,RSSSF
+200102-0035,Al-Ahli de Damasco,Ziad Sha'abo,26,,normal,RSSSF
+200102-0035,Al-Ahli de Damasco,Marwan Mona,60,,normal,RSSSF
+200102-0039,Homs Al-Fidaa,Abdulhakim Youssouf,90,,normal,RSSSF
+200102-0039,Al-Ittihad de Alepo,Samer Hozam,56,,normal,RSSSF
+200102-0040,Hottin,Talal Shouman,45,,normal,RSSSF
+200102-0040,Hottin,Hisham Abdin,60,,normal,RSSSF
+200102-0040,Hottin,Salim Jabalawi,67,,normal,RSSSF
+200102-0040,Hottin,Salim Jabalawi,68,,normal,RSSSF
+200102-0041,Al-Horriya,Mohamed Hammidi,78,,normal,RSSSF
+200102-0042,Umayya,Yasser Hawwash,1,,normal,RSSSF
+200102-0042,Umayya,Samer Hamada,57,,penalti,RSSSF
+200102-0042,Umayya,Nader Harbali,65,,normal,RSSSF
+200102-0042,Homs Al-Fidaa,Thaer Ibrahim,35,,normal,RSSSF
+200102-0043,Al-Ittihad de Alepo,Radwan Al-Abrash,12,,normal,RSSSF
+200102-0043,Al-Ittihad de Alepo,Radwan Al-Abrash,77,,normal,RSSSF
+200102-0043,Al-Ahli de Damasco,Omar Khalil,59,,normal,RSSSF
+200102-0043,Al-Ahli de Damasco,Abdulhadi Hariri,63,,normal,RSSSF
+200102-0044,Al-Karama,Hassan Al-Masry,86,,normal,RSSSF
+200102-0044,Jabala,Oussama Al-Basha,8,,normal,RSSSF
+200102-0045,Hottin,Salim Jabalawi,22,,normal,RSSSF
+200102-0045,Al-Wahda de Damasco,Kevin Motali,14,,normal,RSSSF
+200102-0045,Al-Wahda de Damasco,Kevin Motali,75,,normal,RSSSF
+200102-0045,Al-Wahda de Damasco,Mohamed Ja'afar,61,,normal,RSSSF
+200102-0046,Hottin,Salim Jabalawi,17,,normal,RSSSF
+200102-0046,Al-Jaish de Damasco,Jomarad Moussa,66,,normal,RSSSF
+200102-0047,Al-Ittihad de Alepo,Samer Hozam,40,,normal,RSSSF
+200102-0048,Al-Horriya,Mustapha Homsi,34,,normal,RSSSF
+200102-0048,Homs Al-Fidaa,Ayyad Mando,7,,normal,RSSSF
+200102-0048,Homs Al-Fidaa,Tammam Hourani,90,,normal,RSSSF
+200102-0049,Jabala,Jamal Darwish,4,,normal,RSSSF
+200102-0049,Jabala,Jamal Darwish,20,,normal,RSSSF
+200102-0049,Al-Ahli de Damasco,Walid Hammo,57,,normal,RSSSF
+200102-0049,Al-Ahli de Damasco,Oussama Al-Basha,63,,normal,RSSSF
+200102-0051,Al-Ittihad de Alepo,Ali Sheikh-Dib,90,4,normal,RSSSF
+200102-0052,Homs Al-Fidaa,Thaer Ibrahim,29,,normal,RSSSF
+200102-0052,Al-Karama,Abdulqader Al-Rifayi,17,,normal,RSSSF
+200102-0052,Al-Karama,Abdulqader Al-Rifayi,87,,penalti,RSSSF
+200102-0052,Al-Karama,Sobhi Aqoul,78,,normal,RSSSF
+200102-0053,Hottin,Hisham Abdin,54,,normal,RSSSF
+200102-0053,Hottin,Talal Shouman,82,,normal,RSSSF
+200102-0053,Hottin,Dida Iliescu,87,,normal,RSSSF
+200102-0053,Jabala,Hassan Hamidoush,9,,normal,RSSSF
+200102-0054,Jabala,Mouwaffaq Al-Youssouf,83,,normal,RSSSF
+200102-0054,Al-Ittihad de Alepo,Ali Sheikh-Dib,71,,normal,RSSSF
+200102-0054,Al-Ittihad de Alepo,Radwan Al-Abrash,88,,penalti,RSSSF
+200102-0055,Al-Jaish de Damasco,Mohamed Khalaf,47,,normal,RSSSF
+200102-0055,Al-Jaish de Damasco,Ahmed Hariri,65,,normal,RSSSF
+200102-0055,Al-Jaish de Damasco,Jomarad Moussa,70,,normal,RSSSF
+200102-0055,Al-Jaish de Damasco,Ahmed Azzam,77,,normal,RSSSF
+200102-0055,Al-Jaish de Damasco,Stefan Dumitrescu,89,,normal,RSSSF
+200102-0056,Al-Karama,Abdulqader Al-Rifayi,58,,normal,RSSSF
+200102-0056,Al-Karama,Abdulqader Al-Rifayi,90,,penalti,RSSSF
+200102-0056,Al-Wahda de Damasco,Walid Al-Sharif,68,,normal,RSSSF
+200102-0057,Al-Horriya,Salah Aliko,32,,normal,RSSSF
+200102-0057,Umayya,Hazem Harba,84,,normal,RSSSF
+200102-0057,Umayya,Mohannad Sheikh-Dib,90,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Zakaria Al-Hussein,3,,contra,RSSSF
+200102-0058,Al-Ahli de Damasco,Abdulhadi Al-Hariri,24,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Raja Fafe'e,50,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Raja Fafe'e,59,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Ahmed Ayyoub,52,,normal,RSSSF
+200102-0058,Al-Horriya,Youssouf Al-Youssouf,10,,normal,RSSSF
+200102-0058,Al-Horriya,Omar Bakarli,51,,normal,RSSSF
+200102-0058,Al-Horriya,Omar Bakarli,66,,normal,RSSSF
+200102-0058,Al-Horriya,Hassan Al-Shoufi,78,,penalti,RSSSF
+200102-0060,Umayya,Mustapha Boukarkour,70,,normal,RSSSF
+200102-0060,Umayya,Saeed Yaziji,84,,normal,RSSSF
+200102-0060,Al-Karama,Fawwaz Mando,52,,normal,RSSSF
+200102-0060,Al-Karama,Fawwaz Mando,82,,normal,RSSSF
+200102-0061,Homs Al-Fidaa,Mohamed Shaherli,48,,normal,RSSSF
+200102-0061,Homs Al-Fidaa,Thaer Ibrahim,50,,normal,RSSSF
+200102-0061,Homs Al-Fidaa,Tammam Hourani,90,,normal,RSSSF
+200102-0061,Jabala,Jamal Rifayi,66,,normal,RSSSF
+200102-0062,Al-Wahda de Damasco,Walid Al-Sharif,78,,normal,RSSSF
+200102-0062,Jabala,Oussama Al-Basha,90,,normal,RSSSF
+200102-0064,Al-Karama,Abdulqader Al-Rifayi,16,,normal,RSSSF
+200102-0064,Al-Ahli de Damasco,Raja Rafe'e,33,,normal,RSSSF
+200102-0064,Al-Ahli de Damasco,Raja Rafe'e,53,,normal,RSSSF
+200102-0064,Al-Ahli de Damasco,Raja Rafe'e,71,,normal,RSSSF
+200102-0065,Al-Horriya,Omar Diar-Bakarli,37,,normal,RSSSF
+200102-0065,Al-Horriya,Omar Diar-Bakarli,85,,normal,RSSSF
+200102-0065,Al-Horriya,Salah Aliko,60,,normal,RSSSF
+200102-0065,Al-Horriya,Bassel Youssouf,90,,normal,RSSSF
+200102-0065,Hottin,Salah Aliko,25,,contra,RSSSF
+200102-0065,Hottin,Ziad Sha'abo,35,,normal,RSSSF
+200102-0066,Umayya,Samer Hammadi,57,,penalti,RSSSF
+200102-0066,Umayya,Samer Hammadi,86,,normal,RSSSF
+200102-0067,Al-Ittihad de Alepo,Radwan Al-Abrash,30,,normal,RSSSF
+200102-0067,Al-Horriya,Youssouf Al-Youssouf,41,,normal,RSSSF
+200102-0068,Al-Jaish de Damasco,Mohamed Khalaf,42,,normal,RSSSF
+200102-0068,Al-Jaish de Damasco,Jomarad Moussa,45,,normal,RSSSF
+200102-0068,Al-Ahli de Damasco,Jamal Darwish,18,,normal,RSSSF
+200102-0068,Al-Ahli de Damasco,Samer Awad,60,,normal,RSSSF
+200102-0069,Al-Karama,Nizar Al-Hussein,5,,normal,RSSSF
+200102-0069,Al-Karama,Nizar Al-Hussein,78,,normal,RSSSF
+200102-0069,Al-Karama,Ahmed Amir,35,,normal,RSSSF
+200102-0069,Hottin,Shehab Berro,27,,normal,RSSSF
+200102-0069,Hottin,Salim Jabalawi,75,,normal,RSSSF
+200102-0070,Hottin,Ziad Sha'abo,61,,normal,RSSSF
+200102-0070,Hottin,Ziad Sha'abo,90,,normal,RSSSF
+200102-0070,Al-Ittihad de Alepo,Anas Sari,81,,normal,RSSSF
+200102-0071,Homs Al-Fidaa,Ayyad Mando,7,,normal,RSSSF
+200102-0071,Homs Al-Fidaa,Ayyad Mando,76,,normal,RSSSF
+200102-0071,Homs Al-Fidaa,Tammam Hourani,45,,normal,RSSSF
+200102-0071,Al-Wahda de Damasco,Kevin Motali,53,,normal,RSSSF
+200102-0071,Al-Wahda de Damasco,Kevin Motali,90,,normal,RSSSF
+200102-0072,Al-Ahli de Damasco,Bashar Qaddour,63,,normal,RSSSF
+200102-0072,Umayya,Nader Harbali,36,,normal,RSSSF
+200102-0072,Umayya,Nader Harbali,86,,normal,RSSSF
+200102-0072,Umayya,Saeed Yaziji,50,,normal,RSSSF
+200102-0072,Umayya,Hazem Harba,55,,normal,RSSSF
+200102-0072,Umayya,Yasser Yaziji,88,,normal,RSSSF
+200102-0073,Al-Jaish de Damasco,Raghdan Shehade,53,,normal,RSSSF
+200102-0074,Al-Ahli de Damasco,Bashar Qadour,34,,normal,RSSSF
+200102-0074,Al-Ahli de Damasco,Abdulhadi Hariri,78,,normal,RSSSF
+200102-0076,Umayya,Saeed Yaziji,90,,normal,RSSSF
+200102-0076,Hottin,Ilia Chuba,2,,normal,RSSSF
+200102-0077,Al-Wahda de Damasco,Kevin Motali,34,,normal,RSSSF
+200102-0078,Al-Jaish de Damasco,Nabil Al-Shahma,14,,normal,RSSSF
+200102-0078,Al-Jaish de Damasco,Nabil Al-Shahma,30,,normal,RSSSF
+200102-0078,Al-Jaish de Damasco,Yahya Al-Rashed,36,,normal,RSSSF
+200102-0078,Al-Jaish de Damasco,Mohamed Khalaf,45,,normal,RSSSF
+200102-0079,Al-Ittihad de Alepo,Ammar Rihawi,28,,normal,RSSSF
+200102-0079,Al-Ittihad de Alepo,Ammar Rihawi,72,,normal,RSSSF
+200102-0079,Al-Ittihad de Alepo,Anas Sari,33,,penalti,RSSSF
+200102-0079,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashra,90,,normal,RSSSF
+200102-0079,Al-Ittihad de Alepo,Radwan Al-Abrash,90,1,normal,RSSSF
+200102-0080,Al-Wahda de Damasco,Ismail Fatout,12,,normal,RSSSF
+200102-0080,Al-Wahda de Damasco,Ismail Fatout,38,,normal,RSSSF
+200102-0080,Al-Wahda de Damasco,Walid Al-Sharif,68,,penalti,RSSSF
+200102-0080,Al-Ahli de Damasco,Ammar Arnaout,71,,normal,RSSSF
+200102-0081,Hottin,Hisham Abdin,32,,normal,RSSSF
+200102-0081,Hottin,Salim Jabalawi,53,,normal,RSSSF
+200102-0081,Hottin,Salim Jabalawi,86,,normal,RSSSF
+200102-0081,Hottin,Ilia Chuba,90,,normal,RSSSF
+200102-0082,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,35,,penalti,RSSSF
+200102-0082,Al-Jaish de Damasco,Yahya Al-Rashed,41,,normal,RSSSF
+200102-0083,Al-Ittihad de Alepo,Ammar Habib,23,,normal,RSSSF
+200102-0083,Homs Al-Fidaa,Fouad Al-Masry,3,,normal,RSSSF
+200102-0084,Al-Wahda de Damasco,Kevin Motali,12,,normal,RSSSF
+200102-0084,Al-Wahda de Damasco,Ismail Fatout,66,,normal,RSSSF
+200102-0085,Hottin,Ilia Chuba,74,,normal,RSSSF
+200102-0085,Hottin,Ziad Sha'abo,90,,normal,RSSSF
+200102-0085,Al-Ahli de Damasco,Raja Nafe'e,3,,normal,RSSSF
+200102-0085,Al-Ahli de Damasco,Mohamed Ayyoub,76,,normal,RSSSF
+200102-0086,Al-Karama,Hassan Al-Masry,9,,normal,RSSSF
+200102-0086,Al-Karama,Hassan Al-Masry,37,,normal,RSSSF
+200102-0086,Al-Karama,Firas Ma'asarani,62,,normal,RSSSF
+200102-0086,Al-Horriya,Mohamed Hammidi,53,,normal,RSSSF
+200102-0087,Homs Al-Fidaa,Ayyad Mando,21,,normal,RSSSF
+200102-0087,Umayya,Samer Hamada,10,,normal,RSSSF
+200102-0087,Umayya,Samer Yaziji,65,,normal,RSSSF
+200102-0087,Umayya,Samer Yaziji,68,,normal,RSSSF
+200102-0088,Al-Ittihad de Alepo,Anas Sari,40,,normal,RSSSF
+200102-0089,Jabala,Jamal Rifayi,39,,penalti,RSSSF
+200102-0089,Jabala,Akram Ali,76,,normal,RSSSF
+200203-0037,Al-Jaish de Damasco,Amer Al-Abtah,65,,normal,RSSSF
+200203-0037,Al-Jaish de Damasco,Raghdan Shehade,75,,penalti,RSSSF
+200203-0037,Al-Jaish de Damasco,Mohamed Khalaf,81,,normal,RSSSF
+200203-0038,Al-Ittihad de Alepo,Ammar Rihawi,43,,normal,RSSSF
+200203-0038,Al-Ittihad de Alepo,Anas Sari,80,,normal,RSSSF
+200203-0038,Al-Ittihad de Alepo,Mohamed Boudaqqa,82,,normal,RSSSF
+200203-0039,Qardaha,Ammar Shemali,63,,normal,RSSSF
+200203-0039,Qardaha,Ammar Shemali,85,,normal,RSSSF
+200203-0040,Hottin,Jamal Kazem,68,,normal,RSSSF
+200203-0041,Al-Karama,Ayham Al-Khatib,82,,normal,RSSSF
+200203-0041,Al-Horriya,Amrou Diar-Bakarli,39,,normal,RSSSF
+200203-0041,Al-Horriya,Samir Bakri,88,,normal,RSSSF
+200203-0042,Al-Shorta de Damasco,Imad Ali,41,,normal,RSSSF
+200203-0042,Al-Shorta de Damasco,Mahmoud Abullah,67,,normal,RSSSF
+200203-0042,Al-Karama,Ahmed Turkmani,16,,normal,RSSSF
+200203-0042,Al-Karama,Ahmed Turkmani,66,,normal,RSSSF
+200203-0042,Al-Karama,Ahmed Turkmani,87,,normal,RSSSF
+200203-0043,Al-Horriya,Yamen Abboud,18,,normal,RSSSF
+200203-0043,Al-Horriya,Samir Bakri,53,,normal,RSSSF
+200203-0043,Al-Horriya,Amrou Diar-Bakarli,88,,normal,RSSSF
+200203-0043,Al-Yaqaza,Mohammd Al-Hamad,50,,normal,RSSSF
+200203-0044,Hottin,Aref Al-Agha,29,,normal,RSSSF
+200203-0044,Hottin,Aref Al-Agha,51,,normal,RSSSF
+200203-0044,Hottin,Aref Al-Agha,90,,normal,RSSSF
+200203-0046,Al-Wahda de Damasco,Omar Al-Aqel,15,,normal,RSSSF
+200203-0046,Al-Wahda de Damasco,Omar Al-Aqel,69,,normal,RSSSF
+200203-0046,Al-Wahda de Damasco,Mohammed Ja'afar,65,,normal,RSSSF
+200203-0046,Al-Wahda de Damasco,Mohannad Kharrat,90,,normal,RSSSF
+200203-0047,Al-Ahli de Damasco,Bashar Qaddour,70,,normal,RSSSF
+200203-0049,Al-Wahda de Damasco,Yanal Abaza,41,,normal,RSSSF
+200203-0049,Al-Wahda de Damasco,Mohamed Ja'afar,45,,normal,RSSSF
+200203-0049,Jabala,Akram Ali,75,,normal,RSSSF
+200203-0050,Qardaha,Samer Ouyoun Al-Soud,17,,normal,RSSSF
+200203-0050,Qardaha,Ammar Ghazal,79,,normal,RSSSF
+200203-0050,Al-Horriya,Amrou Diar-Bakarli,57,,normal,RSSSF
+200203-0051,Al-Yaqaza,Ahad Al-Saeed,40,,normal,RSSSF
+200203-0051,Al-Yaqaza,Abdulajabbar Abdullah,85,,normal,RSSSF
+200203-0051,Al-Shorta de Damasco,Ayman Al-Aswad,39,,contra,RSSSF
+200203-0051,Al-Shorta de Damasco,Mohamed Zaynou,47,,normal,RSSSF
+200203-0052,Al-Karama,Tareq Jabban,14,,contra,RSSSF
+200203-0053,Al-Ittihad de Alepo,Radwan Al-Abrash,9,,normal,RSSSF
+200203-0053,Al-Ittihad de Alepo,Radwan Al-Abrash,26,,normal,RSSSF
+200203-0053,Al-Ittihad de Alepo,Radwan Al-Abrash,68,,normal,RSSSF
+200203-0053,Hottin,Ilia Chuba,17,,normal,RSSSF
+200203-0053,Hottin,Aref Al-Agha,62,,normal,RSSSF
+200203-0054,Al-Jaish de Damasco,Ziad Sha'abo,38,,normal,RSSSF
+200203-0054,Al-Jaish de Damasco,Ziad Sha'abo,39,,normal,RSSSF
+200203-0054,Al-Jaish de Damasco,Mohamed Al-Hamad,51,,contra,RSSSF
+200203-0054,Al-Jaish de Damasco,Jomarad Moussa,66,,normal,RSSSF
+200203-0055,Al-Shorta de Damasco,Yamen Shebli,75,,normal,RSSSF
+200203-0055,Al-Shorta de Damasco,Khaled Aqla,90,,normal,RSSSF
+200203-0055,Qardaha,Mohamed Hammidi,25,,normal,RSSSF
+200203-0055,Qardaha,Samer Ouyoun Al-Sood,28,,normal,RSSSF
+200203-0055,Qardaha,Younes Suleyman,78,,normal,RSSSF
+200203-0056,Al-Horriya,Mohannad Sheikh Deeb,10,,normal,RSSSF
+200203-0056,Al-Horriya,Youssouf Al-Youssouf,63,,normal,RSSSF
+200203-0057,Hottin,Ilia Chuba,14,,normal,RSSSF
+200203-0057,Al-Wahda de Damasco,Mohamed Ja'far,45,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Raja Nafe'e,42,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Raja Nafe'e,62,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Raja Nafe'e,71,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Omar Khalil,79,,normal,RSSSF
+200203-0060,Al-Ahli de Damasco,Abdulhadi Hariri,75,,normal,RSSSF
+200203-0060,Jabala,Oussama Al-Basha,15,,normal,RSSSF
+200203-0060,Jabala,Oussama Al-Basha,57,,normal,RSSSF
+200203-0060,Jabala,Oussama Al-Basha,87,,normal,RSSSF
+200203-0060,Jabala,Oussama Al-Basha,90,,normal,RSSSF
+200203-0061,Umayya,Samer Yaziji,20,,normal,RSSSF
+200203-0061,Umayya,Samer Yaziji,42,,normal,RSSSF
+200203-0061,Umayya,Samer Yaziji,90,,normal,RSSSF
+200203-0061,Umayya,Adnan Mohamed,65,,normal,RSSSF
+200203-0061,Hottin,Ilia Chuba,25,,normal,RSSSF
+200203-0061,Hottin,Ilia Chuba,40,,normal,RSSSF
+200203-0061,Hottin,Ilia Chuba,45,,normal,RSSSF
+200203-0061,Hottin,Aref Al-Agha,44,,normal,RSSSF
+200203-0062,Al-Horriya,Mahmoud Al-Amneh,60,,normal,RSSSF
+200203-0063,Al-Ittihad de Alepo,Nouhad Al-Boushi,82,,normal,RSSSF
+200203-0065,Qardaha,Ammar Shemali,21,,normal,RSSSF
+200203-0065,Qardaha,Mohamed Hammidi,61,,normal,RSSSF
+200203-0068,Al-Jaish de Damasco,Ziad Sha'abo,27,,normal,RSSSF
+200203-0068,Al-Jaish de Damasco,Ziad Sha'abo,51,,normal,RSSSF
+200203-0068,Al-Ittihad de Alepo,Anas Sari,43,,normal,RSSSF
+200203-0069,Al-Horriya,Mohamed Istambouli,28,,normal,RSSSF
+200203-0069,Al-Horriya,Mohamed Koussa,59,,normal,RSSSF
+200203-0069,Al-Horriya,Youssouf Al-Youssouf,89,,normal,RSSSF
+200203-0069,Al-Horriya,Imad Jaqalan,90,,normal,RSSSF
+200203-0069,Umayya,Hazem Harba,56,,normal,RSSSF
+200203-0071,Jabala,Wafi Darwishe,75,,normal,RSSSF
+200203-0071,Homs Al-Fidaa,Mohammed Turkmani,43,,normal,RSSSF
+200203-0071,Homs Al-Fidaa,Talal Shouman,56,,normal,RSSSF
+200203-0072,Al-Horriya,Mahmoud Amneh,67,,normal,RSSSF
+200203-0072,Al-Horriya,Mahmoud Amneh,75,,normal,RSSSF
+200203-0074,Homs Al-Fidaa,Mohamed Shaherli,20,,normal,RSSSF
+200203-0075,Umayya,Hazem Harba,26,,normal,RSSSF
+200203-0075,Umayya,Samer Yaziji,43,,normal,RSSSF
+200203-0075,Al-Shorta de Damasco,Mohamed Zeino,86,,normal,RSSSF
+200203-0076,Al-Jaish de Damasco,Ziad Sha'abo,78,,normal,RSSSF
+200203-0076,Al-Wahda de Damasco,Mohannad Kharrat,88,,normal,RSSSF
+200203-0077,Al-Ittihad de Alepo,Samer Hozam,42,,normal,RSSSF
+200203-0077,Al-Ittihad de Alepo,Oussama Haddad,87,,normal,RSSSF
+200203-0078,Al-Shorta de Damasco,Mohamed Zaynou,5,,normal,RSSSF
+200203-0078,Al-Ahli de Damasco,Mahmoud Mahmalji,32,,normal,RSSSF
+200203-0078,Al-Ahli de Damasco,Raja Rafe'e,37,,normal,RSSSF
+200203-0080,Al-Horriya,Ahmed Barakat,23,,normal,RSSSF
+200203-0080,Al-Horriya,Samir Bakri,49,,normal,RSSSF
+200203-0080,Al-Horriya,Yamen Abboud,65,,normal,RSSSF
+200203-0080,Al-Horriya,Mahmoud Amneh,78,,normal,RSSSF
+200203-0080,Al-Horriya,Mahmoud Rahim,84,,normal,RSSSF
+200203-0081,Al-Wahda de Damasco,Mohannad Kharrat,85,,normal,RSSSF
+200203-0082,Al-Jaish de Damasco,Ziad Sha'abo,27,,normal,RSSSF
+200203-0082,Al-Jaish de Damasco,Ziad Sha'abo,58,,normal,RSSSF
+200203-0082,Al-Jaish de Damasco,Ahmed Omayr,85,,normal,RSSSF
+200203-0082,Al-Jaish de Damasco,Ahmed Omayr,90,,normal,RSSSF
+200203-0082,Al-Jaish de Damasco,Ahmed Koussa,89,,normal,RSSSF
+200203-0083,Al-Ittihad de Alepo,Mohannad Al--Boushi,31,,normal,RSSSF
+200203-0084,Al-Ittihad de Alepo,Mohannad Al-Boushi,44,,normal,RSSSF
+200203-0084,Qardaha,Ammar Shemail,4,,normal,RSSSF
+200203-0085,Al-Wahda de Damasco,Omar Al-Aqel,8,,normal,RSSSF
+200203-0085,Al-Wahda de Damasco,Nabil Al-Shahma,19,,normal,RSSSF
+200203-0085,Al-Wahda de Damasco,Ayyad Mando,37,,normal,RSSSF
+200203-0085,Al-Wahda de Damasco,Ayyad Mando,48,,normal,RSSSF
+200203-0085,Al-Yaqaza,Mohamed Al-Hamad,45,,penalti,RSSSF
+200203-0086,Al-Ahli de Damasco,Yazan Al-Sayyed,88,,normal,RSSSF
+200203-0086,Al-Jaish de Damasco,Ziad Sha'abo,39,,normal,RSSSF
+200203-0086,Al-Jaish de Damasco,Ziad Sha'abo,66,,penalti,RSSSF
+200203-0086,Al-Jaish de Damasco,Hossam Zenko,82,,normal,RSSSF
+200203-0088,Umayya,Adnan Mohamed,10,,normal,RSSSF
+200203-0088,Umayya,Adnan Mohamed,68,,penalti,RSSSF
+200203-0088,Umayya,Samer Harba,43,,normal,RSSSF
+200203-0088,Umayya,Saeed Yaziji,75,,normal,RSSSF
+200203-0088,Al-Karama,Hassan Al-Masry,55,,penalti,RSSSF
+200203-0088,Al-Karama,Hassan Al-Masry,59,,normal,RSSSF
+200203-0089,Homs Al-Fidaa,Firas Qashoush,1,,normal,RSSSF
+200203-0089,Homs Al-Fidaa,Mohamed Shaherli,44,,normal,RSSSF
+200203-0089,Homs Al-Fidaa,Mohamed Shaherli,60,,normal,RSSSF
+200203-0090,Hottin,Aref Al-Agha,76,,normal,RSSSF
+200203-0091,Al-Jaish de Damasco,Ahmed Ameer,7,,normal,RSSSF
+200203-0092,Al-Karama,Hassan Al-Masry,68,,normal,RSSSF
+200203-0092,Al-Ahli de Damasco,Omar Khalil,80,,normal,RSSSF
+200203-0093,Al-Yaqaza,Mohamed Al-Hamad,62,,normal,RSSSF
+200203-0094,Qardaha,Bassem Sheikh-Youssouf,50,,normal,RSSSF
+200203-0094,Al-Wahda de Damasco,Nabil Al-Shahma,4,,normal,RSSSF
+200203-0094,Al-Wahda de Damasco,Maher Mustapha,10,,normal,RSSSF
+200203-0096,Al-Ittihad de Alepo,Samer Hozam,54,,normal,RSSSF
+200203-0097,Al-Ahli de Damasco,Raja Rafe'e,39,,normal,RSSSF
+200203-0097,Al-Ahli de Damasco,Raja Rafe'e,79,,normal,RSSSF
+200203-0099,Hottin,Aref Al-Agha,18,,penalti,RSSSF
+200203-0099,Hottin,Aref Al-Agha,55,,normal,RSSSF
+200203-0099,Al-Shorta de Damasco,Mohamed Zaynou,19,,normal,RSSSF
+200203-0100,Homs Al-Fidaa,Firas Qashoush,2,,normal,RSSSF
+200203-0100,Homs Al-Fidaa,Mohannad Turkmani,39,,normal,RSSSF
+200203-0100,Al-Karama,Nizar Al-Hussein,18,,normal,RSSSF
+200203-0101,Qardaha,Younes Suleyman,20,,normal,RSSSF
+200203-0101,Qardaha,Raed Kurdi,19,,normal,RSSSF
+200203-0101,Qardaha,Raed Kurdi,67,,normal,RSSSF
+200203-0102,Al-Shorta de Damasco,Mohannad Barakat,85,,normal,RSSSF
+200203-0102,Al-Horriya,Amrou Bakarli,53,,normal,RSSSF
+200203-0102,Al-Horriya,Youssouf Al-Youssouf,67,,normal,RSSSF
+200203-0103,Al-Ittihad de Alepo,Mohamed Boudaqqa,21,,normal,RSSSF
+200203-0104,Al-Karama,Nizar Al-Hussein,88,,normal,RSSSF
+200203-0105,Al-Jaish de Damasco,Ziad Sha'abo,36,,normal,RSSSF
+200203-0105,Al-Jaish de Damasco,Ziad Sha'abo,57,,normal,RSSSF
+200203-0105,Al-Jaish de Damasco,Jomarad Moussa,88,,normal,RSSSF
+200203-0105,Hottin,Omran Al-Agha,86,,normal,RSSSF
+200203-0107,Qardaha,Younes Suleyman,20,,normal,RSSSF
+200203-0107,Qardaha,Samer Ouyoun Al-Soud,58,,normal,RSSSF
+200203-0107,Qardaha,Moqawwam Abbas,69,,normal,RSSSF
+200203-0108,Al-Jaish de Damasco,Ahmed Omayr,57,,normal,RSSSF
+200203-0108,Al-Jaish de Damasco,Raghdan Shehade,87,,normal,RSSSF
+200203-0109,Al-Ahli de Damasco,Mahmoud Majmalji,26,,normal,RSSSF
+200203-0109,Al-Ahli de Damasco,Samer Awad,80,,normal,RSSSF
+200203-0109,Al-Ittihad de Alepo,Radwan Al-Abrash,10,,normal,RSSSF
+200203-0109,Al-Ittihad de Alepo,Anas Sari,25,,normal,RSSSF
+200203-0109,Al-Ittihad de Alepo,Mohamed Boudaqqa,53,,normal,RSSSF
+200203-0109,Al-Ittihad de Alepo,Ammar Rihawi,68,,normal,RSSSF
+200203-0110,Hottin,Hisham Abdin,41,,normal,RSSSF
+200203-0110,Hottin,Salim Jabalawi,62,,normal,RSSSF
+200203-0110,Hottin,Aref Al-Agha,84,,normal,RSSSF
+200203-0110,Al-Karama,Ahmed Turkmani,87,,normal,RSSSF
+200203-0111,Homs Al-Fidaa,Moqawwam Abbas,16,,normal,RSSSF
+200203-0111,Homs Al-Fidaa,Idriss Darwishe,57,,normal,RSSSF
+200203-0111,Qardaha,Ammar Shemali,32,,normal,RSSSF
+200203-0111,Qardaha,Ahmed Ghazal,35,,normal,RSSSF
+200203-0111,Qardaha,Mohamed Hammidi,60,,normal,RSSSF
+200203-0111,Qardaha,Mohamed Hammidi,63,,normal,RSSSF
+200203-0112,Jabala,Walid Hammo,45,,normal,RSSSF
+200203-0112,Jabala,Wafi Darwishe,65,,normal,RSSSF
+200203-0114,Al-Jaish de Damasco,Ziad Sha'abo,17,,normal,RSSSF
+200203-0114,Al-Jaish de Damasco,Ahmed Azzam,30,,normal,RSSSF
+200203-0114,Al-Jaish de Damasco,Bassel Sha'ar,90,,normal,RSSSF
+200203-0114,Al-Jaish de Damasco,Jomarad Moussa,90,,normal,RSSSF
+200203-0114,Al-Shorta de Damasco,Youssouf Al-Qaissi,45,,normal,RSSSF
+200203-0114,Al-Shorta de Damasco,Youssouf Al-Qaissi,75,,normal,RSSSF
+200203-0115,Homs Al-Fidaa,Firas Qashoush,34,,normal,RSSSF
+200203-0115,Al-Ittihad de Alepo,Mohamed Boudaqqa,44,,normal,RSSSF
+200203-0115,Al-Ittihad de Alepo,Ammar Rihawi,79,,normal,RSSSF
+200203-0116,Qardaha,Yoounes Suleyman,90,,normal,RSSSF
+200203-0117,Hottin,Salim Jabalawi,60,,normal,RSSSF
+200203-0117,Hottin,Abdullatif Al-Helou,85,,normal,RSSSF
+200203-0118,Al-Wahda de Damasco,Ayyad Mando,1,,normal,RSSSF
+200203-0118,Al-Wahda de Damasco,Walid Al-Sharif,52,,normal,RSSSF
+200203-0118,Al-Wahda de Damasco,Walid Al-Sharif,59,,penalti,RSSSF
+200203-0118,Al-Ahli de Damasco,Samer Awad,45,,normal,RSSSF
+200203-0118,Al-Ahli de Damasco,Mahmoud Mahmalji,63,,normal,RSSSF
+200203-0118,Al-Ahli de Damasco,Omar Khalil,86,,normal,RSSSF
+200203-0120,Umayya,Samer Yaziji,14,,normal,RSSSF
+200203-0120,Umayya,Samer Yaziji,24,,normal,RSSSF
+200203-0120,Umayya,Samer Hammadi,38,,penalti,RSSSF
+200203-0120,Al-Ahli de Damasco,Omar Khalil,28,,normal,RSSSF
+200203-0120,Al-Ahli de Damasco,Raja Rafe'e,32,,normal,RSSSF
+200203-0121,Al-Ittihad de Alepo,Mohannad Al-Boushi,66,,normal,RSSSF
+200203-0121,Al-Ittihad de Alepo,Mohamed Boudaqqa,82,,normal,RSSSF
+200203-0121,Jabala,Mohamed Idriss,17,,normal,RSSSF
+200203-0122,Qardaha,Ammar Shemali,33,,normal,RSSSF
+200203-0122,Qardaha,Samer Ouyoun Al-Soud,88,,normal,RSSSF
+200203-0122,Hottin,Aref Al-Agha,61,,normal,RSSSF
+200203-0123,Homs Al-Fidaa,Bilal Mogharbel,44,,normal,RSSSF
+200203-0124,Al-Yaqaza,Mahmoud Al-Naza'a,71,,normal,RSSSF
+200203-0125,Al-Karama,Abdulqader Al-Rifayi,47,,normal,RSSSF
+200203-0126,Hottin,Aref Al-Agha,25,,penalti,RSSSF
+200203-0126,Hottin,Jamal Kazem,63,,normal,RSSSF
+200203-0126,Hottin,Salim Jabalawi,68,,normal,RSSSF
+200203-0126,Al-Ittihad de Alepo,Anas Sari,23,,normal,RSSSF
+200203-0126,Al-Ittihad de Alepo,Anas Sari,67,,normal,RSSSF
+200203-0127,Al-Horriya,Zakaria Al-Hussein,37,,normal,RSSSF
+200203-0127,Al-Horriya,Mustapha Homsi,78,,normal,RSSSF
+200203-0127,Qardaha,Ahmed Ghazal,17,,normal,RSSSF
+200203-0128,Al-Jaish de Damasco,Ahmed Azzam,48,,normal,RSSSF
+200203-0128,Al-Jaish de Damasco,Ziad Sha'abo,90,,normal,RSSSF
+200203-0129,Jabala,Akram Ali,84,,normal,RSSSF
+200203-0129,Al-Wahda de Damasco,Darrar Radawi,65,,normal,RSSSF
+200203-0129,Al-Wahda de Damasco,Ra'afat Mohamed,80,,normal,RSSSF
+200203-0129,Al-Wahda de Damasco,Mo'atassem Alaya,90,,normal,RSSSF
+200203-0130,Homs Al-Fidaa,Mohamed Shaherli,28,,normal,RSSSF
+200203-0131,Al-Shorta de Damasco,Mohamed Barakat,45,,normal,RSSSF
+200203-0131,Al-Yaqaza,Mohamed Al-Naza'a,66,,normal,RSSSF
+200203-0132,Al-Shorta de Damasco,Mohamed Camara,49,,normal,RSSSF
+200203-0132,Al-Shorta de Damasco,Mohamed Mansour,52,,normal,RSSSF
+200203-0132,Al-Shorta de Damasco,Ahmed Mulla Hassan,86,,normal,RSSSF
+200203-0132,Homs Al-Fidaa,Talal Shouman,28,,penalti,RSSSF
+200203-0132,Homs Al-Fidaa,Talal Shouman,77,,normal,RSSSF
+200203-0133,Qardaha,Ammar Shemali,14,,normal,RSSSF
+200203-0133,Al-Ittihad de Alepo,Mohamed Boudaqqa,40,,penalti,RSSSF
+200203-0133,Al-Ittihad de Alepo,Anas Sari,57,,normal,RSSSF
+200203-0134,Al-Jaish de Damasco,Ziad Sha'abo,1,,normal,RSSSF
+200203-0134,Al-Jaish de Damasco,Ziad Sha'abo,65,,normal,RSSSF
+200203-0134,Al-Jaish de Damasco,Ziad Sha'abo,82,,normal,RSSSF
+200203-0134,Al-Jaish de Damasco,Yahya Al-Rashed,45,,normal,RSSSF
+200203-0134,Al-Jaish de Damasco,Ahmed Azzam,70,,normal,RSSSF
+200203-0134,Al-Ahli de Damasco,Bashar Qaddour,13,,penalti,RSSSF
+200203-0134,Al-Ahli de Damasco,Omar Khalil,77,,normal,RSSSF
+200203-0134,Al-Ahli de Damasco,Omar Khalil,90,,normal,RSSSF
+200203-0135,Al-Horriya,Bassel Al-Youssouf,4,,normal,RSSSF
+200203-0135,Al-Horriya,Bassel Al-Youssouf,85,,normal,RSSSF
+200203-0135,Al-Horriya,Mahmoud Rahim,39,,penalti,RSSSF
+200203-0135,Jabala,Wafi Darwishe,27,,normal,RSSSF
+200203-0136,Al-Karama,Ahmed Turkmani,21,,normal,RSSSF
+200203-0136,Al-Karama,Ahmed Turkmani,55,,normal,RSSSF
+200203-0136,Umayya,Abdulmonhem Ahmed,30,,normal,RSSSF
+200203-0136,Umayya,Abdulmonhem Ahmed,33,,normal,RSSSF
+200203-0136,Umayya,Hazem Harba,41,,normal,RSSSF
+200203-0137,Al-Yaqaza,Hekmat Na'asane,36,,normal,RSSSF
+200203-0137,Al-Wahda de Damasco,Mohamed Ja'afar,90,,normal,RSSSF
+200203-0138,Hottin,Abdullatif Al-Helou,12,,normal,RSSSF
+200203-0138,Hottin,Salim Jabalawi,35,,normal,RSSSF
+200203-0138,Hottin,Salim Jabalawi,37,,normal,RSSSF
+200203-0138,Hottin,Aref Al-Agha,44,,normal,RSSSF
+200203-0138,Hottin,Ammar Yassin,50,,normal,RSSSF
+200203-0138,Al-Horriya,Mahmoud Amneh,21,,normal,RSSSF
+200203-0138,Al-Horriya,Bassel Al-Youssouf,33,,normal,RSSSF
+200203-0138,Al-Horriya,Mohannad Sheikh,65,,normal,RSSSF
+200203-0138,Al-Horriya,Mahmoud Rahim,80,,normal,RSSSF
+200203-0139,Homs Al-Fidaa,Mahmoud Badawi,11,,normal,RSSSF
+200203-0139,Homs Al-Fidaa,Ziad Majzoub,32,,normal,RSSSF
+200203-0139,Al-Jaish de Damasco,Majed Al-Hajj,11,,normal,RSSSF
+200203-0139,Al-Jaish de Damasco,Yahya Al-Rashed,13,,normal,RSSSF
+200203-0139,Al-Jaish de Damasco,Amer Al-Abtah,37,,normal,RSSSF
+200203-0139,Al-Jaish de Damasco,Ziad Sha'abo,63,,normal,RSSSF
+200203-0140,Al-Ahli de Damasco,Raja Rafe'e,5,,normal,RSSSF
+200203-0140,Al-Ahli de Damasco,Raja Rafe'e,78,,normal,RSSSF
+200203-0140,Al-Ahli de Damasco,Samer Awadh,55,,normal,RSSSF
+200203-0140,Al-Ahli de Damasco,Mahmoud Mahmalji,65,,normal,RSSSF
+200203-0141,Jabala,Khaled Jadiba,23,,normal,RSSSF
+200203-0142,Umayya,Hazem Harba,9,,normal,RSSSF
+200203-0142,Umayya,Nader Harbali,37,,normal,RSSSF
+200203-0142,Umayya,Samer Hamada,65,,normal,RSSSF
+200203-0142,Al-Yaqaza,Yasser Assef,67,,normal,RSSSF
+200203-0143,Al-Wahda de Damasco,Omar Al-Aqel,90,,normal,RSSSF
+200203-0143,Qardaha,Ammar Shemali,11,,normal,RSSSF
+200203-0144,Al-Shorta de Damasco,Youssouf Al-Qaissi,66,,normal,RSSSF
+200203-0144,Al-Shorta de Damasco,Mohannad Barakat,88,,normal,RSSSF
+200203-0145,Al-Yaqaza,Ayman Al-Aswad,17,,normal,RSSSF
+200203-0145,Al-Yaqaza,Akram Mahmoud,34,,penalti,RSSSF
+200203-0145,Al-Yaqaza,Ghannam Al-Eissa,90,,normal,RSSSF
+200203-0145,Al-Ahli de Damasco,Ibrahim Kabtoul,1,,normal,RSSSF
+200203-0145,Al-Ahli de Damasco,Raja Rafe'e,6,,normal,RSSSF
+200203-0145,Al-Ahli de Damasco,Raja Rafe'e,69,,normal,RSSSF
+200203-0145,Al-Ahli de Damasco,Hisham Sharbini,89,,normal,RSSSF
+200203-0146,Al-Jaish de Damasco,Ziad Sha'abo,77,,normal,RSSSF
+200203-0147,Al-Wahda de Damasco,Ayyad Mando,5,,normal,RSSSF
+200203-0147,Al-Wahda de Damasco,Ali Khalil,80,,normal,RSSSF
+200203-0147,Al-Wahda de Damasco,Ali Khalil,84,,normal,RSSSF
+200203-0148,Al-Karama,Adbulqader Al-Rifayi,17,,normal,RSSSF
+200203-0148,Al-Karama,Jihad Al-Hussein,45,,normal,RSSSF
+200203-0148,Homs Al-Fidaa,Ala'a Bahri,90,,normal,RSSSF
+200203-0149,Qardaha,Ahmed Ghazal,32,,normal,RSSSF
+200203-0150,Al-Jaish de Damasco,Ayyad Abdulkarim,33,,normal,RSSSF
+200203-0150,Al-Jaish de Damasco,Ziad Sha'abo,55,,normal,RSSSF
+200203-0150,Al-Jaish de Damasco,Raghdan Shehade,73,,normal,RSSSF
+200203-0151,Al-Ittihad de Alepo,Anas Sari,42,,normal,RSSSF
+200203-0151,Al-Ittihad de Alepo,Radwan Al-Abrash,63,,normal,RSSSF
+200203-0151,Al-Ittihad de Alepo,Oussama Haddad,80,,normal,RSSSF
+200203-0151,Al-Ahli de Damasco,Raja Rafe'e,48,,normal,RSSSF
+200203-0151,Al-Ahli de Damasco,Raja Rafe'e,67,,normal,RSSSF
+200203-0152,Qardaha,Lawrence Shemali,13,,normal,RSSSF
+200203-0152,Qardaha,Ammar Shemali,55,,normal,RSSSF
+200203-0152,Qardaha,Ammar Shemali,76,,normal,RSSSF
+200203-0152,Homs Al-Fidaa,Tamam Hourani,60,,penalti,RSSSF
+200203-0152,Homs Al-Fidaa,Bilal Mogharbel,80,,normal,RSSSF
+200203-0153,Al-Wahda de Damasco,Omar Al-Aqel,1,,normal,RSSSF
+200203-0153,Al-Wahda de Damasco,Walid Al-Sharif,68,,penalti,RSSSF
+200203-0153,Umayya,Hazem Harba,24,,normal,RSSSF
+200203-0154,Al-Karama,Ahmed Turkmani,2,,normal,RSSSF
+200203-0154,Al-Karama,Atef Jeniat,58,,normal,RSSSF
+200203-0154,Al-Karama,Atef Jeniat,80,,normal,RSSSF
+200203-0154,Hottin,Aref Al-Agha,9,,normal,RSSSF
+200203-0154,Hottin,Aref Al-Agha,30,,normal,RSSSF
+200203-0154,Hottin,Salim Jabalawi,25,,normal,RSSSF
+200203-0154,Hottin,Salim Jabalawi,59,,normal,RSSSF
+200304-0001,Al-Jaish de Damasco,Ayyad Abdulkarim,54,,normal,RSSSF
+200304-0001,Al-Jaish de Damasco,Richard Filho,69,,normal,RSSSF
+200304-0001,Al-Ahli de Damasco,Ali Rifayi,29,,normal,RSSSF
+200304-0001,Al-Ahli de Damasco,Samer Awadh,45,,normal,RSSSF
+200304-0002,Al-Wahda de Damasco,Ayyad Mando,83,,normal,RSSSF
+200304-0003,Al-Foutoua,Amer Al-Dlimi,27,,penalti,RSSSF
+200304-0003,Al-Foutoua,Amer Al-Dlimi,70,,normal,RSSSF
+200304-0003,Al-Ittihad de Alepo,Abdulfattah Al-Agha,51,,normal,RSSSF
+200304-0003,Al-Ittihad de Alepo,Abdulfattah Al-Agha,63,,normal,RSSSF
+200304-0004,Hottin,Marwan Sida,15,,normal,RSSSF
+200304-0004,Hottin,Ali Taha,51,,normal,RSSSF
+200304-0004,Hottin,Aref Al-Agha,70,,normal,RSSSF
+200304-0006,Al-Yaqaza,Ghannam Al-Eissa,23,,normal,RSSSF
+200304-0006,Al-Yaqaza,Ghannam Al-Eissa,54,,normal,RSSSF
+200304-0007,Al-Horriya,Omar Diarbakarli,63,,normal,RSSSF
+200304-0007,Teshrin,Mahmoud Majid,27,,penalti,RSSSF
+200304-0008,Qardaha,Younes Suleyman,7,,normal,RSSSF
+200304-0008,Qardaha,Maher Akla,52,,normal,RSSSF
+200304-0008,Umayya,Samer Hammadi,26,,penalti,RSSSF
+200304-0010,Teshrin,Mahmoud Majid,18,,normal,RSSSF
+200304-0012,Al-Karama,Maher Al-Dlimi,26,,contra,RSSSF
+200304-0012,Al-Karama,Ahmed Turkmani,75,,normal,RSSSF
+200304-0012,Al-Foutoua,Saeed Anzoun,90,,normal,RSSSF
+200304-0013,Homs Al-Fidaa,Hossam Jeniat,60,,normal,RSSSF
+200304-0015,Al-Ahli de Damasco,Omar Khalil,12,,penalti,RSSSF
+200304-0015,Al-Ahli de Damasco,Omar Khalil,15,,normal,RSSSF
+200304-0015,Al-Ahli de Damasco,Raja Rafe'e,62,,normal,RSSSF
+200304-0015,Al-Ahli de Damasco,Raja Rafe'e,88,,normal,RSSSF
+200304-0015,Al-Ahli de Damasco,Bashar Qaddour,79,,normal,RSSSF
+200304-0016,Homs Al-Fidaa,Nader Jokhdar,78,,normal,RSSSF
+200304-0016,Homs Al-Fidaa,Arkan Hamza,82,,normal,RSSSF
+200304-0016,Homs Al-Fidaa,Arkan Hamza,90,,normal,RSSSF
+200304-0016,Teshrin,Mahmoud Majid,30,,normal,RSSSF
+200304-0016,Teshrin,Mahmoud Majid,64,,normal,RSSSF
+200304-0016,Teshrin,Salem Baraka,37,,normal,RSSSF
+200304-0016,Teshrin,Mohamed Al-Youssouf,88,,normal,RSSSF
+200304-0017,Al-Ittihad de Alepo,Yahya Al-Rashed,14,,normal,RSSSF
+200304-0017,Al-Ittihad de Alepo,Anas Sari,25,,normal,RSSSF
+200304-0017,Al-Ittihad de Alepo,Anas Sari,90,,normal,RSSSF
+200304-0019,Umayya,Mohamed Shaherli,30,,normal,RSSSF
+200304-0019,Umayya,Saleh Jaber,57,,normal,RSSSF
+200304-0019,Umayya,Saeed Yaziji,79,,normal,RSSSF
+200304-0019,Umayya,Nader Harbali,88,,normal,RSSSF
+200304-0020,Al-Foutoua,Saeed Zanzoun,38,,normal,RSSSF
+200304-0021,Al-Jaish de Damasco,Ahmed Azzam,31,,normal,RSSSF
+200304-0021,Jabala,Akram Ali,13,,normal,RSSSF
+200304-0022,Qardaha,Maher Akla,42,,normal,RSSSF
+200304-0022,Qardaha,Raed Kurdi,44,,normal,RSSSF
+200304-0022,Al-Wahda de Damasco,Ayyad Mando,67,,normal,RSSSF
+200304-0023,Teshrin,Mahmoud Majid,84,,penalti,RSSSF
+200304-0023,Hottin,Salim Jabalawi,27,,normal,RSSSF
+200304-0024,Al-Jaish de Damasco,Youssouf Rabih Hassan,25,,normal,RSSSF
+200304-0025,Al-Foutoua,Saeed Zanzoun,38,,penalti,RSSSF
+200304-0025,Al-Foutoua,Ahmed Al-Khaled,84,,normal,RSSSF
+200304-0026,Al-Ahli de Damasco,Raja Rafe'e,14,,normal,RSSSF
+200304-0026,Al-Ahli de Damasco,Raja Rafe'e,70,,normal,RSSSF
+200304-0026,Umayya,Samer Al-Yaziji,90,,normal,RSSSF
+200304-0027,Jabala,Jamal Al-Rifayi,22,,normal,RSSSF
+200304-0027,Jabala,Akram Ali,40,,normal,RSSSF
+200304-0027,Homs Al-Fidaa,Rami Jabalawi,79,,normal,RSSSF
+200304-0029,Al-Jihad,Mustapha Al-Ahmed,82,,normal,RSSSF
+200304-0029,Qardaha,Moqawwam Abbas,29,,normal,RSSSF
+200304-0029,Qardaha,Mohamed Mansour,50,,normal,RSSSF
+200304-0029,Qardaha,Maher Akla,59,,normal,RSSSF
+200304-0029,Qardaha,Maher Akla,88,,normal,RSSSF
+200304-0029,Qardaha,Maher Akla,90,,normal,RSSSF
+200304-0029,Qardaha,Younes Suleyman,68,,normal,RSSSF
+200304-0029,Qardaha,Mohannad Assa'ad,78,,normal,RSSSF
+200304-0030,Umayya,Samer Hamada,18,,normal,RSSSF
+200304-0030,Umayya,Saleh Jaber,55,,normal,RSSSF
+200304-0030,Teshrin,Mahmoud Majid,70,,normal,RSSSF
+200304-0031,Al-Wahda de Damasco,Maher Al-Sayyed,40,,normal,RSSSF
+200304-0031,Al-Wahda de Damasco,Ayyad Mando,47,,normal,RSSSF
+200304-0031,Al-Wahda de Damasco,Omar Al-Aqel,55,,normal,RSSSF
+200304-0031,Al-Wahda de Damasco,Moatassem Alaya,75,,normal,RSSSF
+200304-0031,Al-Wahda de Damasco,Safwan Habayeb,83,,normal,RSSSF
+200304-0032,Hottin,Mihai Ilie,12,,normal,RSSSF
+200304-0032,Hottin,Ali Hassouna,74,,normal,RSSSF
+200304-0033,Homs Al-Fidaa,Maher Jokhdar,73,,normal,RSSSF
+200304-0033,Homs Al-Fidaa,Hossam Jeniat,80,,normal,RSSSF
+200304-0033,Al-Horriya,Haji Qader,45,,normal,RSSSF
+200304-0036,Al-Ittihad de Alepo,Mahmoud Amneh,59,,normal,RSSSF
+200304-0037,Al-Wahda de Damasco,Omar Al-Aqel,13,,normal,RSSSF
+200304-0037,Al-Wahda de Damasco,Darko Bursha,77,,normal,RSSSF
+200304-0038,Al-Horriya,Mohamed Estambouli,45,,normal,RSSSF
+200304-0038,Al-Horriya,Bassel Al-Youssouf,86,,normal,RSSSF
+200304-0038,Al-Horriya,Omar Diarbakarli,90,,normal,RSSSF
+200304-0039,Al-Yaqaza,Omar Abdullah,24,,penalti,RSSSF
+200304-0039,Al-Yaqaza,Zein Al-Fandi,89,,normal,RSSSF
+200304-0039,Al-Jihad,Qazzafi Ismat,13,,normal,RSSSF
+200304-0039,Al-Jihad,Qazzafi Ismat,47,,penalti,RSSSF
+200304-0041,Al-Jaish de Damasco,Ahmed Azzam,44,,normal,RSSSF
+200304-0042,Teshrin,Samir Fayyoudh,10,,normal,RSSSF
+200304-0042,Teshrin,Mahmoud Majid,20,,normal,RSSSF
+200304-0042,Al-Foutoua,Safa Dawood,33,,normal,RSSSF
+200304-0043,Al-Ittihad de Alepo,Radwan Al-Abrash,22,,normal,RSSSF
+200304-0043,Al-Ittihad de Alepo,Radwan Al-Abrash,35,,normal,RSSSF
+200304-0043,Al-Ittihad de Alepo,Radwan Al-Abrash,75,,normal,RSSSF
+200304-0043,Al-Ittihad de Alepo,Haydar Abduljabbar,44,,normal,RSSSF
+200304-0044,Al-Wahda de Damasco,Nabil Al-Shahma,25,,normal,RSSSF
+200304-0044,Teshrin,Mohamed Al-Youssouf,39,,normal,RSSSF
+200304-0045,Jabala,Oussama Al-Basha,10,,normal,RSSSF
+200304-0045,Al-Foutoua,Yasser Al-Hassan,13,,normal,RSSSF
+200304-0045,Al-Foutoua,Maher Al-Dlimi,90,,normal,RSSSF
+200304-0046,Al-Karama,Anas Khoja,19,,normal,RSSSF
+200304-0046,Al-Karama,Mohamed Al-Hamawi,61,,normal,RSSSF
+200304-0046,Al-Karama,Hassan Al-Masry,82,,contra,RSSSF
+200304-0047,Al-Ahli de Damasco,Raja Rafe'e,21,,normal,RSSSF
+200304-0047,Al-Ahli de Damasco,Raja Rafe'e,86,,normal,RSSSF
+200304-0047,Al-Ahli de Damasco,Omar Khalil,52,,normal,RSSSF
+200304-0048,Hottin,Aref Al-Agha,57,,normal,RSSSF
+200304-0048,Al-Jaish de Damasco,Ahmed Hariri,68,,normal,RSSSF
+200304-0049,Umayya,Saeed Al-Yaziji,51,,normal,RSSSF
+200304-0049,Al-Horriya,Ali Al-Sheikh-Deeb,82,,normal,RSSSF
+200304-0051,Al-Jaish de Damasco,Ahmed Hariri,80,,normal,RSSSF
+200304-0053,Teshrin,Mouayyed Joudi,90,,normal,RSSSF
+200304-0054,Homs Al-Fidaa,Nader Jokhdar,87,,normal,RSSSF
+200304-0054,Hottin,Aref Al-Agha,49,,penalti,RSSSF
+200304-0054,Hottin,Mohamed Fares,90,,normal,RSSSF
+200304-0055,Al-Horriya,Abdulrazzaq Al-Hussein,88,,normal,RSSSF
+200304-0056,Al-Yaqaza,Akram Mahmoud,54,,normal,RSSSF
+200304-0056,Al-Karama,Atef Jeniat,14,,normal,RSSSF
+200304-0056,Al-Karama,Abdulqader Al-Rifayi,63,,normal,RSSSF
+200304-0056,Al-Karama,Anas Khoja,67,,normal,RSSSF
+200304-0056,Al-Karama,Ayham Al-Khatib,76,,normal,RSSSF
+200304-0056,Al-Karama,Jihad Al-Hussein,81,,normal,RSSSF
+200304-0056,Al-Karama,Sobhi Aqqoul,86,,normal,RSSSF
+200304-0056,Al-Karama,Mohamed Al-Hamawi,90,,normal,RSSSF
+200304-0059,Qardaha,Maher Akla,10,,normal,RSSSF
+200304-0059,Qardaha,Maher Akla,24,,normal,RSSSF
+200304-0059,Qardaha,Ahmed Khodair,25,,normal,RSSSF
+200304-0059,Al-Yaqaza,Akram Mahmoud,48,,penalti,RSSSF
+200304-0060,Al-Karama,Jihad Al-Hussein,32,,normal,RSSSF
+200304-0060,Al-Karama,Shadi Hajj-Beik,73,,normal,RSSSF
+200304-0060,Al-Ahli de Damasco,Omar Khalil,37,,normal,RSSSF
+200304-0061,Al-Wahda de Damasco,Ayyad Mando,6,,normal,RSSSF
+200304-0061,Al-Wahda de Damasco,Ayyad Mando,48,,normal,RSSSF
+200304-0061,Al-Wahda de Damasco,Omar Al-Aqel,45,,normal,RSSSF
+200304-0062,Al-Ittihad de Alepo,Mohannad Al-Boushi,20,,normal,RSSSF
+200304-0062,Al-Ittihad de Alepo,Yahya Al-Rashed,51,,normal,RSSSF
+200304-0063,Al-Foutoua,Moammar Al-Hamshari,18,,normal,RSSSF
+200304-0064,Al-Ahli de Damasco,Alexei,7,,penalti,RSSSF
+200304-0064,Al-Ahli de Damasco,Ali Diab,37,,normal,RSSSF
+200304-0064,Al-Ahli de Damasco,Omar Khalil,61,,penalti,RSSSF
+200304-0064,Qardaha,Abdulhadi Hariri,28,,normal,RSSSF
+200304-0065,Hottin,Aref Al-Agha,90,,normal,RSSSF
+200304-0065,Umayya,Hazem Harba,8,,normal,RSSSF
+200304-0065,Umayya,Nader Harbali,70,,normal,RSSSF
+200304-0066,Teshrin,Samer Nahlous,45,,normal,RSSSF
+200304-0066,Teshrin,Moussa Al-Hayek,51,,normal,RSSSF
+200304-0066,Al-Karama,Mohamed Al-Hamawi,17,,normal,RSSSF
+200304-0066,Al-Karama,Jihad Al-Hussein,80,,penalti,RSSSF
+200304-0070,Al-Horriya,Ali Al-Sheikh-Deeb,59,,normal,RSSSF
+200304-0070,Al-Jihad,Mouqaffaq Al-Hussein,45,,normal,RSSSF
+200304-0071,Al-Karama,Mohamed Al-Hamawi,20,,normal,RSSSF
+200304-0071,Al-Karama,Mohamed Al-Hamawi,44,,normal,RSSSF
+200304-0071,Al-Karama,Mohamed Al-Hamawi,67,,normal,RSSSF
+200304-0071,Al-Karama,Jihad Al-Hussein,45,,normal,RSSSF
+200304-0071,Al-Jaish de Damasco,Abbas Rahim,45,,normal,RSSSF
+200304-0072,Al-Ittihad de Alepo,Mohamed Bou-Daqqa,12,,normal,RSSSF
+200304-0072,Al-Ittihad de Alepo,Mohamed Bou-Daqqa,48,,normal,RSSSF
+200304-0072,Al-Ittihad de Alepo,Ibrahim Aziza,48,,normal,RSSSF
+200304-0072,Al-Ittihad de Alepo,Anas Sari,60,,normal,RSSSF
+200304-0072,Al-Ittihad de Alepo,Mohannad Al-Boushi,75,,normal,RSSSF
+200304-0072,Homs Al-Fidaa,Hossam Jeniat,90,,penalti,RSSSF
+200304-0073,Hottin,Bilal Sari,45,,normal,RSSSF
+200304-0073,Hottin,Arkan Moubayyadh,71,,normal,RSSSF
+200304-0074,Al-Yaqaza,Hikmat Na'asan,53,,normal,RSSSF
+200304-0074,Jabala,Abdulkarim Joudi,44,,normal,RSSSF
+200304-0074,Jabala,Jamal Al-Rifayi,59,,normal,RSSSF
+200304-0074,Jabala,Rifa'at Nassour,90,,normal,RSSSF
+200304-0075,Al-Wahda de Damasco,Maher Mustapha,8,,normal,RSSSF
+200304-0075,Al-Wahda de Damasco,Walid Al-Sharif,87,,penalti,RSSSF
+200304-0075,Umayya,Mustapha Homsi,12,,normal,RSSSF
+200304-0075,Umayya,Saleh Jaber,64,,normal,RSSSF
+200304-0076,Al-Ahli de Damasco,Abdulhadi Hariri,13,,normal,RSSSF
+200304-0076,Al-Ahli de Damasco,Ali Al-Rifayi,75,,normal,RSSSF
+200304-0076,Teshrin,Moataz Kilouni,35,,normal,RSSSF
+200304-0076,Teshrin,Mahmoud Majid,41,,normal,RSSSF
+200304-0078,Al-Foutoua,Safa Adnan,32,,normal,RSSSF
+200304-0078,Al-Foutoua,Saeed Zanzoun,59,,normal,RSSSF
+200304-0078,Al-Foutoua,Saeed Zanzoun,87,,normal,RSSSF
+200304-0078,Hottin,Hisham Abdeen,81,,normal,RSSSF
+200304-0078,Hottin,Mihai Ilie,90,,normal,RSSSF
+200304-0079,Al-Horriya,Firas Al-Tit,85,,normal,RSSSF
+200304-0080,Al-Wahda de Damasco,Kamal Aji,13,,normal,RSSSF
+200304-0080,Al-Wahda de Damasco,Maher Mustapha,81,,normal,RSSSF
+200304-0081,Al-Ahli de Damasco,Abdulhadi Hariri,52,,normal,RSSSF
+200304-0081,Al-Ahli de Damasco,Anas Makhlouf,90,,normal,RSSSF
+200304-0082,Teshrin,Adib Barakat,7,,normal,RSSSF
+200304-0082,Teshrin,Mahmoud Majid,52,,normal,RSSSF
+200304-0082,Teshrin,Mahmoud Majid,80,,normal,RSSSF
+200304-0083,Al-Jaish de Damasco,Ahmed Kazem,28,,normal,RSSSF
+200304-0083,Al-Jaish de Damasco,Richard Filho,90,,normal,RSSSF
+200304-0083,Al-Jihad,Mohamed Abdullah,66,,normal,RSSSF
+200304-0084,Al-Karama,Jihad Al-Hussein,6,,normal,RSSSF
+200304-0084,Al-Karama,Hassan Al-Masry,45,,penalti,RSSSF
+200304-0084,Al-Karama,Atef Jeniat,80,,normal,RSSSF
+200304-0084,Jabala,Hossam Ghader,49,,normal,RSSSF
+200304-0084,Jabala,Ali Hussein,79,,normal,RSSSF
+200304-0085,Al-Karama,Atef Jeniat,2,,normal,RSSSF
+200304-0085,Al-Horriya,Mohamed Idriss,90,,normal,RSSSF
+200304-0086,Teshrin,Abdulqader Bash-Biouk,8,,normal,RSSSF
+200304-0086,Teshrin,Abdulqader Bash-Biouk,13,,normal,RSSSF
+200304-0086,Teshrin,Abdulqader Bash-Biouk,24,,normal,RSSSF
+200304-0086,Teshrin,Ahmed Kerdeghli,77,,normal,RSSSF
+200304-0087,Jabala,Akram Ali,2,,normal,RSSSF
+200304-0088,Umayya,Saeed Yaziji,3,,normal,RSSSF
+200304-0088,Umayya,Nader Harbali,8,,normal,RSSSF
+200304-0089,Homs Al-Fidaa,Nader Jokhdar,58,,normal,RSSSF
+200304-0089,Al-Jihad,Yasser Hammo,55,,normal,RSSSF
+200304-0090,Al-Ittihad de Alepo,Yahya Al-Rashed,12,,normal,RSSSF
+200304-0090,Al-Ittihad de Alepo,Abdulfattah Al-Agha,65,,normal,RSSSF
+200304-0090,Al-Ittihad de Alepo,Mohannad Al-Boushi,78,,normal,RSSSF
+200304-0091,Al-Wahda de Damasco,Kamal Aji,88,,normal,RSSSF
+200304-0092,Al-Foutoua,Mahmoud Habash,65,,normal,RSSSF
+200304-0092,Al-Foutoua,Ahmed Al-Khala,72,,normal,RSSSF
+200304-0092,Al-Foutoua,Saeed Zanzoun,87,,normal,RSSSF
+200304-0092,Al-Wahda de Damasco,Maher Al-Sayyed,32,,normal,RSSSF
+200304-0092,Al-Wahda de Damasco,Hossam Al-Sayyed,75,,normal,RSSSF
+200304-0093,Al-Karama,Walid Kurdi,74,,contra,RSSSF
+200304-0093,Al-Karama,Abdulqader Al-Rifayi,76,,normal,RSSSF
+200304-0094,Hottin,Mihai Ilie,51,,normal,RSSSF
+200304-0095,Al-Jaish de Damasco,Jomarad Moussa,79,,normal,RSSSF
+200304-0095,Qardaha,Raed Kurdi,90,,penalti,RSSSF
+200304-0097,Al-Jihad,Mouwaffaq Al-Hussein,31,,normal,RSSSF
+200304-0097,Al-Jihad,Mouwaffaq Al-Hussein,89,,normal,RSSSF
+200304-0098,Al-Horriya,Bassel Youssouf,23,,normal,RSSSF
+200304-0098,Al-Horriya,Bassel Youssouf,81,,normal,RSSSF
+200304-0098,Al-Horriya,Omar Diar-Bakarli,35,,normal,RSSSF
+200304-0098,Al-Horriya,Abdullatif Al-Helou,65,,normal,RSSSF
+200304-0099,Al-Karama,Jihad Al-Hussein,27,,penalti,RSSSF
+200304-0099,Al-Karama,Jihad Al-Hussein,90,,penalti,RSSSF
+200304-0099,Hottin,Salim Jabalawi,59,,normal,RSSSF
+200304-0100,Al-Ahli de Damasco,Raja Rafe'e,11,,normal,RSSSF
+200304-0100,Al-Ahli de Damasco,Omar Khalil,41,,penalti,RSSSF
+200304-0100,Al-Horriya,Bassel Youssouf,14,,normal,RSSSF
+200304-0100,Al-Horriya,Ali Sheikh-Deeb,90,,normal,RSSSF
+200304-0101,Teshrin,Mahmoud Majid,3,,penalti,RSSSF
+200304-0101,Teshrin,Moussa Al-Hayek,83,,normal,RSSSF
+200304-0101,Jabala,Oussama Al-Basha,62,,normal,RSSSF
+200304-0102,Al-Ittihad de Alepo,Mohannad Al-Boushi,31,,normal,RSSSF
+200304-0102,Al-Ittihad de Alepo,Mohannad Al-Boushi,78,,normal,RSSSF
+200304-0103,Al-Jaish de Damasco,Ziad Sha'abo,11,,normal,RSSSF
+200304-0103,Al-Jaish de Damasco,Ziad Sha'abo,29,,normal,RSSSF
+200304-0103,Al-Jaish de Damasco,Ziad Sha'abo,66,,normal,RSSSF
+200304-0105,Al-Karama,Jihad Al-Hussein,18,,normal,RSSSF
+200304-0105,Al-Karama,Jihad Al-Hussein,89,,normal,RSSSF
+200304-0106,Al-Ittihad de Alepo,Anas Sari,15,,normal,RSSSF
+200304-0106,Al-Ittihad de Alepo,Hisham Mohamed,27,,normal,RSSSF
+200304-0106,Al-Ittihad de Alepo,Abdulfattah Al-Agha,90,,normal,RSSSF
+200304-0106,Al-Foutoua,Saeed Zanzoun,43,,normal,RSSSF
+200304-0107,Teshrin,Mahmoud Majid,64,,normal,RSSSF
+200304-0108,Al-Jaish de Damasco,Ahmed Omayr,44,,normal,RSSSF
+200304-0108,Al-Jaish de Damasco,Ahmed Omayr,86,,normal,RSSSF
+200304-0108,Al-Jaish de Damasco,Ahmed Omayr,90,,normal,RSSSF
+200304-0109,Hottin,Aref Al-Agha,39,,normal,RSSSF
+200304-0109,Hottin,Aref Al-Agha,57,,normal,RSSSF
+200304-0110,Al-Yaqaza,Ma'az Al-Karak,47,,normal,RSSSF
+200304-0110,Homs Al-Fidaa,Mahmoud Mansour,84,,normal,RSSSF
+200304-0110,Homs Al-Fidaa,Diab Majzoub,90,,normal,RSSSF
+200304-0111,Al-Jihad,Saleh Suleyman,40,,normal,RSSSF
+200304-0111,Al-Jihad,Qazzadi Ismat,72,,normal,RSSSF
+200304-0111,Al-Jihad,Mouwaffaq Hussein,89,,normal,RSSSF
+200304-0111,Al-Wahda de Damasco,Ayyad Mando,14,,normal,RSSSF
+200304-0111,Al-Wahda de Damasco,Ayyad Mando,30,,normal,RSSSF
+200304-0111,Al-Wahda de Damasco,Nabil Al-Shahma,21,,normal,RSSSF
+200304-0111,Al-Wahda de Damasco,Nabil Al-Shahma,53,,normal,RSSSF
+200304-0111,Al-Wahda de Damasco,Maher Al-Sayyed,83,,normal,RSSSF
+200304-0112,Hottin,Salim Jabalawi,3,,normal,RSSSF
+200304-0112,Hottin,Aref Al-Agha,25,,normal,RSSSF
+200304-0112,Hottin,Aref Al-Agha,35,,penalti,RSSSF
+200304-0112,Hottin,Aref Al-Agha,70,,normal,RSSSF
+200304-0112,Hottin,Bashar Srour,50,,normal,RSSSF
+200304-0112,Al-Yaqaza,Ghannam Al-Eissa,5,,normal,RSSSF
+200304-0113,Qardaha,Younes Suleyman,1,,normal,RSSSF
+200304-0113,Qardaha,Ahmed Ghazal,58,,normal,RSSSF
+200304-0113,Qardaha,Mustapha Zeidan,70,,penalti,RSSSF
+200304-0114,Homs Al-Fidaa,Hassan Ibrahim,7,,normal,RSSSF
+200304-0114,Homs Al-Fidaa,Mohannad Turkmani,90,,normal,RSSSF
+200304-0114,Al-Ahli de Damasco,Samer Awadh,57,,normal,RSSSF
+200304-0114,Al-Ahli de Damasco,Samer Awadh,90,,normal,RSSSF
+200304-0114,Al-Ahli de Damasco,Raja Rafe'e,76,,normal,RSSSF
+200304-0115,Al-Horriya,Ali Sheikh-Deeb,64,,normal,RSSSF
+200304-0115,Al-Horriya,Mohamed Haji-Qader,78,,normal,RSSSF
+200304-0116,Al-Jaish de Damasco,Ziad Sha'abo,10,,normal,RSSSF
+200304-0116,Al-Jaish de Damasco,Majed Al-Hajj,25,,normal,RSSSF
+200304-0116,Al-Jaish de Damasco,Ahmed Omayr,55,,normal,RSSSF
+200304-0116,Teshrin,Mahmoud Majid,31,,penalti,RSSSF
+200304-0116,Teshrin,Mahmoud Majid,45,,normal,RSSSF
+200304-0116,Teshrin,Youssouf Al-Youssouf,42,,normal,RSSSF
+200304-0116,Teshrin,Youssouf Al-Youssouf,75,,normal,RSSSF
+200304-0116,Teshrin,Moataz Kilouni,87,,normal,RSSSF
+200304-0116,Teshrin,Moataz Kilouni,90,,normal,RSSSF
+200304-0116,Teshrin,Mohamed Youssouf,90,,normal,RSSSF
+200304-0117,Al-Wahda de Damasco,Maher Al-Sayyed,22,,normal,RSSSF
+200304-0117,Al-Wahda de Damasco,Maher Al-Sayyed,82,,normal,RSSSF
+200304-0117,Al-Ittihad de Alepo,Mohamed Bou-Daqqa,76,,normal,RSSSF
+200304-0118,Al-Foutoua,Ahmed Jallad,90,,normal,RSSSF
+200304-0118,Al-Karama,Jihad Al-Hussein,64,,normal,RSSSF
+200304-0119,Umayya,Mustapha Homsi,67,,normal,RSSSF
+200304-0121,Al-Ahli de Damasco,Isssam Ezzeddine,7,,normal,RSSSF
+200304-0121,Al-Ahli de Damasco,Raja Rafe'e,90,,normal,RSSSF
+200304-0121,Hottin,Aref Al-Agha,61,,normal,RSSSF
+200304-0122,Al-Ittihad de Alepo,Hisham Mohamed,45,,normal,RSSSF
+200304-0122,Al-Ittihad de Alepo,Hisham Mohamed,62,,normal,RSSSF
+200304-0123,Qardaha,Alex Marian,90,,normal,RSSSF
+200304-0124,Al-Wahda de Damasco,Maher Al-Sayyed,17,,normal,RSSSF
+200304-0125,Al-Wahda de Damasco,Walid Al-Sharif,90,,penalti,RSSSF
+200304-0126,Teshrin,Ahmed Al-Masry,19,,normal,RSSSF
+200304-0126,Teshrin,Mahmoud Majid,29,,penalti,RSSSF
+200304-0128,Al-Foutoua,Amer Al-Dlimi,20,,normal,RSSSF
+200304-0128,Al-Foutoua,Saeed Zanzoun,42,,normal,RSSSF
+200304-0128,Al-Foutoua,Ahmed Jallad,57,,normal,RSSSF
+200304-0128,Al-Foutoua,Samer Al-Khalaf,70,,normal,RSSSF
+200304-0128,Al-Foutoua,Samer Al-Khalaf,89,,normal,RSSSF
+200304-0128,Al-Yaqaza,Mustapha Hamza,61,,penalti,RSSSF
+200304-0129,Al-Ahli de Damasco,Raja Rafe'e,31,,normal,RSSSF
+200304-0129,Al-Ahli de Damasco,Raja Rafe'e,80,,normal,RSSSF
+200304-0129,Al-Ahli de Damasco,Omar Khalil,36,,normal,RSSSF
+200304-0130,Al-Jaish de Damasco,Rabih Hassan,88,,normal,RSSSF
+200304-0130,Al-Jaish de Damasco,Jalal Al-Abdali,90,,normal,RSSSF
+200304-0130,Al-Horriya,Ali Sheikh-Deeb,20,,penalti,RSSSF
+200304-0131,Al-Jihad,Qazzafi Ismat,81,,normal,RSSSF
+200304-0131,Al-Karama,Samer Ouyoun Al-Soud,85,,normal,RSSSF
+200304-0132,Jabala,Mouwaffaq Youssouf,14,,normal,RSSSF
+200304-0132,Jabala,Jamal Al-Rifayi,33,,normal,RSSSF
+200304-0132,Jabala,Walid Hammo,82,,normal,RSSSF
+200304-0132,Al-Jaish de Damasco,Ahmed Omayr,16,,normal,RSSSF
+200304-0132,Al-Jaish de Damasco,Ziad Sha'abo,34,,penalti,RSSSF
+200304-0133,Al-Karama,Mohamed Al-Hamawi,31,,normal,RSSSF
+200304-0133,Al-Ittihad de Alepo,Radwan Al-Abrash,81,,normal,RSSSF
+200304-0134,Teshrin,Abdulqader Bash-Biouk,25,,normal,RSSSF
+200304-0134,Teshrin,Mahmoud Majid,48,,normal,RSSSF
+200304-0134,Teshrin,Mahmoud Majid,72,,normal,RSSSF
+200304-0134,Teshrin,Moataz Kilouni,50,,normal,RSSSF
+200304-0134,Umayya,Samer Yaziji,38,,normal,RSSSF
+200304-0134,Umayya,Shadi Njouri,54,,normal,RSSSF
+200304-0134,Umayya,Hossam Qaddour,76,,normal,RSSSF
+200304-0135,Al-Ahli de Damasco,Raja Rafe'e,83,,normal,RSSSF
+200304-0135,Al-Ahli de Damasco,Raja Rafe'e,90,,normal,RSSSF
+200304-0135,Al-Foutoua,Saed Zanzoun,22,,normal,RSSSF
+200304-0136,Al-Horriya,Abdullatif Al-Helou,55,,normal,RSSSF
+200304-0136,Al-Horriya,Abdullatif Al-Helou,86,,normal,RSSSF
+200304-0136,Al-Horriya,Mohamed Idriss,65,,normal,RSSSF
+200304-0136,Al-Horriya,Mohamed Idriss,77,,normal,RSSSF
+200304-0136,Homs Al-Fidaa,Thaer Ibrahim,90,,penalti,RSSSF
+200304-0137,Qardaha,Walid Hammo,45,,normal,RSSSF
+200304-0137,Qardaha,Ahmed Khodair,57,,normal,RSSSF
+200304-0137,Al-Jihad,Yasser Hammo,30,,normal,RSSSF
+200304-0138,Al-Wahda de Damasco,Nabil Al-Shahma,8,,normal,RSSSF
+200304-0138,Al-Wahda de Damasco,Nabil Al-Shahma,28,,normal,RSSSF
+200304-0138,Al-Wahda de Damasco,Jamal Mao,11,,normal,RSSSF
+200304-0138,Al-Wahda de Damasco,Maher Al-Sayyed,33,,normal,RSSSF
+200304-0139,Jabala,Rifa'at Nassour,17,,normal,RSSSF
+200304-0139,Hottin,Ali Taha,66,,normal,RSSSF
+200304-0140,Qardaha,Younes Suleyman,85,,normal,RSSSF
+200304-0142,Hottin,Salim Jabalawi,7,,normal,RSSSF
+200304-0142,Hottin,Aref Al-Agha,55,,normal,RSSSF
+200304-0142,Al-Horriya,Jamal Hamami,4,,normal,RSSSF
+200304-0142,Al-Horriya,Firas Al-Teet,21,,normal,RSSSF
+200304-0143,Al-Foutoua,Saeed Zanzoun,18,,normal,RSSSF
+200304-0143,Al-Foutoua,Amer Al-Dlimi,47,,normal,RSSSF
+200304-0143,Teshrin,Ammar Al-Shemali,12,,normal,RSSSF
+200304-0143,Teshrin,Ammar Al-Shemali,59,,normal,RSSSF
+200304-0143,Teshrin,Mahmoud Majid,14,,normal,RSSSF
+200304-0143,Teshrin,Youssouf Al-Youssouf,76,,normal,RSSSF
+200304-0144,Al-Jihad,Qazzafi Ismat,23,,normal,RSSSF
+200304-0145,Al-Wahda de Damasco,Moussa Traoré,32,,normal,RSSSF
+200304-0145,Al-Wahda de Damasco,Maher Al-Sayyed,55,,normal,RSSSF
+200304-0145,Al-Wahda de Damasco,Jamal Mao,85,,normal,RSSSF
+200304-0145,Al-Ahli de Damasco,Omar Khalil,9,,normal,RSSSF
+200304-0145,Al-Ahli de Damasco,Ma'an Rashed,76,,normal,RSSSF
+200304-0146,Homs Al-Fidaa,Nader Jokhdar,86,,normal,RSSSF
+200304-0146,Homs Al-Fidaa,Hassan Ibrahim,90,,normal,RSSSF
+200304-0146,Al-Jaish de Damasco,Ziad Sha'abo,45,,normal,RSSSF
+200304-0146,Al-Jaish de Damasco,Ziad Sha'abo,90,,normal,RSSSF
+200304-0146,Al-Jaish de Damasco,Majed Al-Hajj,47,,normal,RSSSF
+200304-0147,Al-Horriya,Abdullatif Al-Helou,71,,normal,RSSSF
+200304-0149,Teshrin,Mahmoud Majid,26,,penalti,RSSSF
+200304-0149,Al-Wahda de Damasco,Ayyad Mando,8,,normal,RSSSF
+200304-0149,Al-Wahda de Damasco,Ayyad Mando,71,,normal,RSSSF
+200304-0150,Al-Ahli de Damasco,Raja Rafe'e,73,,normal,RSSSF
+200304-0151,Al-Yaqaza,Abduljabbar Abdullah,33,,normal,RSSSF
+200304-0151,Al-Ittihad de Alepo,Hisham Mohamed,3,,normal,RSSSF
+200304-0151,Al-Ittihad de Alepo,Hisham Mohamed,39,,normal,RSSSF
+200304-0151,Al-Ittihad de Alepo,Hisham Mohamed,48,,normal,RSSSF
+200304-0151,Al-Ittihad de Alepo,Mohannad Al-Boushi,8,,penalti,RSSSF
+200304-0152,Qardaha,Maher Akla,87,,penalti,RSSSF
+200304-0152,Al-Karama,Abdulrahman Akari,25,,normal,RSSSF
+200304-0152,Al-Karama,Mohamed Hamawi,55,,normal,RSSSF
+200405-0001,Qardaha,Moqawwam Abbas,34,,normal,RSSSF
+200405-0001,Qardaha,Ammar Al-Shemali,69,,normal,RSSSF
+200405-0001,Hottin,Omar Khalil,13,,normal,RSSSF
+200405-0002,Al-Taliya,Yamen Abboud,5,,normal,RSSSF
+200405-0002,Al-Foutoua,Ahmed Al-Khaled,73,,normal,RSSSF
+200405-0003,Teshrin,Samir Fayyoudh,33,,normal,RSSSF
+200405-0003,Teshrin,Moatazz Kilouni,80,,normal,RSSSF
+200405-0004,Al-Karama,Ahmed Omayr,87,,normal,RSSSF
+200405-0005,Al-Jaish de Damasco,Ziad Sha'abo,33,,normal,RSSSF
+200405-0005,Al-Jaish de Damasco,Amer Al-Abtah,73,,normal,RSSSF
+200405-0006,Al-Ittihad de Alepo,Yahya Al-Rashed,3,,normal,RSSSF
+200405-0006,Al-Ittihad de Alepo,Yahya Al-Rashed,18,,normal,RSSSF
+200405-0006,Al-Ittihad de Alepo,Anas Sari,69,,normal,RSSSF
+200405-0006,Al-Ittihad de Alepo,Anas Sari,89,,normal,RSSSF
+200405-0006,Al-Ittihad de Alepo,Abdulfattah Al-Agha,76,,normal,RSSSF
+200405-0008,Al-Foutoua,Ahmed Al-Khaled,52,,normal,RSSSF
+200405-0008,Teshrin,Mahmoud Majid,23,,penalti,RSSSF
+200405-0009,Hottin,Salim Abalawi,42,,normal,RSSSF
+200405-0009,Hottin,Marwan Sayydeh,90,,normal,RSSSF
+200405-0009,Al-Karama,Ahmed Omayr,30,,normal,RSSSF
+200405-0009,Al-Karama,Ahmed Turkmani,60,,normal,RSSSF
+200405-0009,Al-Karama,Nizar Hussein,90,,normal,RSSSF
+200405-0010,Al-Taliya,Hassan Ibrahim,53,,normal,RSSSF
+200405-0010,Al-Taliya,Hassan Ibrahim,58,,normal,RSSSF
+200405-0010,Al-Taliya,Hassan Ibrahim,57,,normal,RSSSF
+200405-0011,Al-Ittihad de Alepo,Mahmoud Amneh,39,,penalti,RSSSF
+200405-0012,Al-Ahli de Damasco,Issam Ezzeddine,88,,normal,RSSSF
+200405-0012,Qardaha,Ilia Mihai,68,,normal,RSSSF
+200405-0012,Qardaha,Idriss Darwishe,86,,normal,RSSSF
+200405-0013,Al-Shorta de Damasco,Khodor Al-Nabza,6,,normal,RSSSF
+200405-0013,Al-Shorta de Damasco,Mohannad Eissa,8,,normal,RSSSF
+200405-0013,Hottin,Salem Baraka,72,,normal,RSSSF
+200405-0014,Qardaha,Lawrence Shemali,90,,normal,RSSSF
+200405-0014,Al-Horriya,Omar Ddiar-Bakarli,49,,normal,RSSSF
+200405-0014,Al-Horriya,Samir Bakri,52,,normal,RSSSF
+200405-0015,Al-Ittihad de Alepo,Mohamed Afash,52,,normal,RSSSF
+200405-0015,Jabala,Mouwaffaq Youssouf,2,,normal,RSSSF
+200405-0016,Al-Ahli de Damasco,Issam Ezzeddine,21,,normal,RSSSF
+200405-0016,Al-Ahli de Damasco,Issam Ezzeddine,68,,normal,RSSSF
+200405-0016,Al-Ahli de Damasco,Issam Ezzeddine,75,,normal,RSSSF
+200405-0016,Al-Ahli de Damasco,Raaja Rafe'e,71,,normal,RSSSF
+200405-0016,Al-Ahli de Damasco,Mohamed Mansour,90,,normal,RSSSF
+200405-0017,Al-Wahda de Damasco,Yanal Abaza,41,,normal,RSSSF
+200405-0018,Al-Karama,Jihad Al-Hussein,59,,penalti,RSSSF
+200405-0018,Al-Karama,Ayham Al-Khatib,76,,normal,RSSSF
+200405-0018,Al-Foutoua,Ahmed Al-Khaled,4,,normal,RSSSF
+200405-0019,Teshrin,Maher Akla,5,,normal,RSSSF
+200405-0019,Teshrin,Mohamed Hammidi,66,,normal,RSSSF
+200405-0019,Al-Jaish de Damasco,Adib Barakat,60,,normal,RSSSF
+200405-0019,Al-Jaish de Damasco,Ziad Sha'abo,87,,normal,RSSSF
+200405-0021,Al-Ittihad de Alepo,Abdulqader Jbeili,37,,normal,RSSSF
+200405-0021,Al-Ittihad de Alepo,Abdulqader Jbeili,70,,penalti,RSSSF
+200405-0021,Al-Ittihad de Alepo,Mohannad Al-Boushi,83,,normal,RSSSF
+200405-0022,Umayya,Riyad Shaqra,58,,normal,RSSSF
+200405-0022,Umayya,Riyad Shaqra,86,,normal,RSSSF
+200405-0022,Qardaha,Idriss Darwsihe,11,,normal,RSSSF
+200405-0022,Qardaha,Raed Kurdi,78,,normal,RSSSF
+200405-0022,Qardaha,Ammar Shemali,81,,normal,RSSSF
+200405-0023,Hottin,Marwan Sayydeh,46,,normal,RSSSF
+200405-0023,Al-Ahli de Damasco,Issam Ezzeddine,9,,penalti,RSSSF
+200405-0024,Al-Wahda de Damasco,Ayyad Mando,37,,normal,RSSSF
+200405-0024,Al-Wahda de Damasco,Maher Al-Sayyed,79,,normal,RSSSF
+200405-0024,Teshrin,Samir Fayyoudh,49,,normal,RSSSF
+200405-0025,Jabala,Jamal Al-Rifayi,10,,normal,RSSSF
+200405-0025,Jabala,Jamal Al-Rifayi,55,,normal,RSSSF
+200405-0026,Al-Jaish de Damasco,Raghdan Shehade,23,,normal,RSSSF
+200405-0026,Al-Jaish de Damasco,Mohamed Zayno,90,,normal,RSSSF
+200405-0026,Al-Shorta de Damasco,Yazen Al-Sayyed,49,,normal,RSSSF
+200405-0027,Al-Karama,Atef Jeniat,19,,normal,RSSSF
+200405-0027,Al-Wahda de Damasco,Ayyad Mando,90,,normal,RSSSF
+200405-0028,Al-Ittihad de Alepo,Madio Konati,23,,normal,RSSSF
+200405-0028,Al-Jaish de Damasco,Mohamed Zeino,65,,normal,RSSSF
+200405-0029,Al-Horriya,Samir Bakri,20,,normal,RSSSF
+200405-0029,Al-Horriya,Samir Bakri,36,,normal,RSSSF
+200405-0031,Jabala,David Kabore,13,,normal,RSSSF
+200405-0032,Al-Taliya,Hassan Ibrahim,37,,normal,RSSSF
+200405-0032,Al-Taliya,Yamen Abboud,59,,normal,RSSSF
+200405-0032,Al-Taliya,Ayman Al-Khaled,68,,normal,RSSSF
+200405-0032,Teshrin,Mahmoud Majid,53,,penalti,RSSSF
+200405-0032,Teshrin,Mohamed Hamada,66,,normal,RSSSF
+200405-0033,Al-Ahli de Damasco,Mohamed Mansour,67,,normal,RSSSF
+200405-0033,Al-Foutoua,Ahmed Al-Khaled,70,,normal,RSSSF
+200405-0034,Teshrin,Yassine Aqraa,58,,normal,RSSSF
+200405-0034,Teshrin,Moataz Kilouni,78,,normal,RSSSF
+200405-0035,Al-Horriya,Hossam Al-Rifayi,71,,contra,RSSSF
+200405-0036,Umayya,Hossam Hajj-Qaddour,11,,normal,RSSSF
+200405-0036,Umayya,Riyadh Shaqra,88,,normal,RSSSF
+200405-0036,Hottin,Salim Jabalawi,7,,normal,RSSSF
+200405-0038,Jabala,Talal Shouman,44,,normal,RSSSF
+200405-0038,Al-Karama,Jihad Al-Hussein,45,,normal,RSSSF
+200405-0038,Al-Karama,Ayham Al-Khatib,64,,normal,RSSSF
+200405-0039,Al-Shorta de Damasco,Yazan Al-Sayyed,66,,normal,RSSSF
+200405-0040,Al-Karama,Abdulqader Al-Rifayi,37,,normal,RSSSF
+200405-0040,Al-Karama,Mohamed Hamawi,61,,normal,RSSSF
+200405-0041,Umayya,Samer Yazeji,27,,normal,RSSSF
+200405-0041,Umayya,Salah Aliko,90,,normal,RSSSF
+200405-0041,Al-Foutoua,Ali Al-Sheikh-Deeb,49,,normal,RSSSF
+200405-0041,Al-Foutoua,Samer Khalaf,68,,normal,RSSSF
+200405-0042,Hottin,Ammar Yassine,69,,normal,RSSSF
+200405-0042,Jabala,David,78,,normal,RSSSF
+200405-0043,Al-Ittihad de Alepo,Mohannad Al-Boushi,29,,normal,RSSSF
+200405-0043,Al-Ittihad de Alepo,Mohannad Al-Boushi,69,,normal,RSSSF
+200405-0043,Al-Ittihad de Alepo,Mahmoud Amneh,29,,normal,RSSSF
+200405-0043,Al-Taliya,Hassan Ibrahim,76,,normal,RSSSF
+200405-0044,Al-Ahli de Damasco,Raja Rafee,54,,normal,RSSSF
+200405-0044,Al-Ahli de Damasco,Raja Rafee,81,,normal,RSSSF
+200405-0045,Qardaha,Lawrence Al-Shemali,5,,normal,RSSSF
+200405-0045,Qardaha,Tareq Jabban,28,,contra,RSSSF
+200405-0045,Al-Jaish de Damasco,Ziad Shaabo,49,,penalti,RSSSF
+200405-0045,Al-Jaish de Damasco,Tareq Jabban,74,,normal,RSSSF
+200405-0046,Al-Taliya,Ali Nassar,5,,normal,RSSSF
+200405-0046,Al-Taliya,Firas Qashoush,50,,normal,RSSSF
+200405-0046,Al-Taliya,Hassan Ibrahim,58,,normal,RSSSF
+200405-0047,Qardaha,Walid Hammo,39,,normal,RSSSF
+200405-0048,Al-Foutoua,Ali Sheikh-Deeb,65,,normal,RSSSF
+200405-0048,Hottin,Sayyed Bayazid,13,,normal,RSSSF
+200405-0048,Hottin,Omar Khalil,81,,normal,RSSSF
+200405-0049,Al-Ittihad de Alepo,Madio Konati,67,,normal,RSSSF
+200405-0049,Al-Ittihad de Alepo,Mohannad Al-Boushi,76,,normal,RSSSF
+200405-0050,Al-Horriya,Mohamed Haji-Qader,37,,normal,RSSSF
+200405-0050,Al-Horriya,Firas Al-Ahmed,45,,normal,RSSSF
+200405-0050,Al-Horriya,Samir Bakri,77,,normal,RSSSF
+200405-0050,Umayya,Samer Yazeji,48,,normal,RSSSF
+200405-0051,Al-Karama,Mohamed Hamawi,90,,normal,RSSSF
+200405-0052,Al-Ahli de Damasco,Samer Awadh,11,,normal,RSSSF
+200405-0052,Al-Ahli de Damasco,Samer Awadh,19,,normal,RSSSF
+200405-0052,Al-Ahli de Damasco,Samer Awadh,77,,normal,RSSSF
+200405-0052,Al-Ahli de Damasco,Raja Rafee,27,,normal,RSSSF
+200405-0052,Al-Ahli de Damasco,Raja Rafee,79,,normal,RSSSF
+200405-0054,Al-Karama,Ahmed Turkmani,20,,normal,RSSSF
+200405-0054,Al-Ittihad de Alepo,Mohamed Afash,49,,normal,RSSSF
+200405-0054,Al-Ittihad de Alepo,Anas Sari,90,,normal,RSSSF
+200405-0055,Al-Horriya,Samir Bakri,36,,normal,RSSSF
+200405-0055,Al-Horriya,Mahmoud Rahim,70,,normal,RSSSF
+200405-0056,Al-Ahli de Damasco,Raja Rafee,68,,normal,RSSSF
+200405-0056,Teshrin,Moataz Kilouni,66,,normal,RSSSF
+200405-0057,Umayya,Samer Yazeji,90,,normal,RSSSF
+200405-0057,Al-Wahda de Damasco,Maher Al-Sayyed,24,,normal,RSSSF
+200405-0058,Qardaha,Lawrence Shemali,2,,normal,RSSSF
+200405-0058,Qardaha,Idriss Darwishe,83,,normal,RSSSF
+200405-0059,Al-Foutoua,Ali Shaeikh-Deeb,7,,normal,RSSSF
+200405-0060,Al-Wahda de Damasco,Moussa Traore,63,,normal,RSSSF
+200405-0061,Al-Jaish de Damasco,hmed Hariri,2,,normal,RSSSF
+200405-0061,Al-Jaish de Damasco,Ziad Sha'abo,63,,normal,RSSSF
+200405-0061,Al-Jaish de Damasco,Mohamed Zeino,72,,normal,RSSSF
+200405-0062,Al-Ittihad de Alepo,Majd Homsi,10,,normal,RSSSF
+200405-0062,Al-Ittihad de Alepo,Ammar Rihawi,25,,normal,RSSSF
+200405-0062,Al-Ittihad de Alepo,Ammar Rihawi,27,,normal,RSSSF
+200405-0062,Al-Shorta de Damasco,Jamal Hamami,43,,penalti,RSSSF
+200405-0063,Al-Jaish de Damasco,Mohamed Zeino,77,,normal,RSSSF
+200405-0063,Al-Ahli de Damasco,Raja Rafe'e,34,,normal,RSSSF
+200405-0063,Al-Ahli de Damasco,Raja Rafe'e,55,,normal,RSSSF
+200405-0064,Al-Taliya,Firas QasHoush,2,,normal,RSSSF
+200405-0064,Al-Taliya,Ali Nassar,54,,normal,RSSSF
+200405-0064,Al-Karama,Atef Jeniat,27,,normal,RSSSF
+200405-0064,Al-Karama,Ahmed Turkmani,34,,normal,RSSSF
+200405-0064,Al-Karama,Ayham Al-Khatib,85,,normal,RSSSF
+200405-0065,Al-Foutoua,Mahmoud Habash,90,,penalti,RSSSF
+200405-0065,Al-Horriya,Firas Teet,34,,normal,RSSSF
+200405-0065,Al-Horriya,Hazem Harba,40,,normal,RSSSF
+200405-0067,Jabala,Talal Shouman,35,,normal,RSSSF
+200405-0067,Umayya,Saeed Yazeji,17,,normal,RSSSF
+200405-0067,Umayya,Radwan Al-Abrash,40,,normal,RSSSF
+200405-0070,Hottin,Ammar Yassine,75,,normal,RSSSF
+200405-0071,Al-Jaish de Damasco,Ahmed Al-Hariri,41,,normal,RSSSF
+200405-0072,Al-Foutoua,Mahmoud Al-Khaled,43,,normal,RSSSF
+200405-0073,Umayya,Mustapha Homsi,58,,normal,RSSSF
+200405-0073,Teshrin,Fouad Jawad,57,,normal,RSSSF
+200405-0074,Al-Shorta de Damasco,Imad Suleyman,65,,contra,RSSSF
+200405-0075,Qardaha,Ahmed Ghazal,27,,normal,RSSSF
+200405-0076,Al-Ahli de Damasco,Abdulhadi Hariri,9,,normal,RSSSF
+200405-0076,Al-Ittihad de Alepo,Madio Konati,24,,normal,RSSSF
+200405-0076,Al-Ittihad de Alepo,Yahya Al-Rashed,46,,normal,RSSSF
+200405-0076,Al-Ittihad de Alepo,Anas Sari,53,,normal,RSSSF
+200405-0078,Hottin,Sayyed Bayazid,46,,normal,RSSSF
+200405-0078,Hottin,Sayyed Bayazid,90,,normal,RSSSF
+200405-0079,Al-Ittihad de Alepo,Majd Homsi,5,,normal,RSSSF
+200405-0079,Al-Ittihad de Alepo,Yousouf Sheikh Al-Ashra,41,,normal,RSSSF
+200405-0079,Al-Ittihad de Alepo,Madio Konati,43,,normal,RSSSF
+200405-0079,Qardaha,Lawrence Shemali,35,,normal,RSSSF
+200405-0080,Al-Wahda de Damasco,Nabil Al-Shahma,20,,normal,RSSSF
+200405-0080,Al-Wahda de Damasco,Ra'afat Mohamed,88,,normal,RSSSF
+200405-0080,Al-Horriya,Firas Teet,90,,normal,RSSSF
+200405-0081,Al-Taliya,Yamen Abboud,2,,normal,RSSSF
+200405-0081,Al-Ahli de Damasco,Ali Al-Rifayi,80,,normal,RSSSF
+200405-0083,Jabala,Jamal Al-Rifayi,20,,normal,RSSSF
+200405-0083,Al-Foutoua,Najm Saghyour,45,,normal,RSSSF
+200405-0083,Al-Foutoua,Najm Saghyour,75,,normal,RSSSF
+200405-0085,Umayya,Radwan Al-Abrash,55,,normal,RSSSF
+200405-0085,Al-Taliya,Yamen Abboud,29,,normal,RSSSF
+200405-0085,Al-Taliya,Yamen Abboud,89,,normal,RSSSF
+200405-0085,Al-Taliya,Ayman Al-Khaled,61,,normal,RSSSF
+200405-0086,Hottin,Sayyed Bayazid,69,,normal,RSSSF
+200405-0087,Al-Karama,Mohamed Al-Ashqar,19,,contra,RSSSF
+200405-0087,Al-Karama,Safir Atassi,75,,normal,RSSSF
+200405-0088,Al-Foutoua,Rami Al-Hassan,88,,normal,RSSSF
+200405-0089,Teshrin,Maher Akla,90,,normal,RSSSF
+200405-0090,Qardaha,Lawrence Shemali,2,,normal,RSSSF
+200405-0090,Qardaha,Raed Kurdi,12,,normal,RSSSF
+200405-0090,Qardaha,Ilie Mihai,25,,normal,RSSSF
+200405-0090,Qardaha,Raed Kurdi,68,,normal,RSSSF
+200405-0090,Qardaha,Ammar Shemali,81,,normal,RSSSF
+200405-0090,Al-Shorta de Damasco,Khodor Al-Nabza,47,,normal,RSSSF
+200405-0090,Al-Shorta de Damasco,Yazan Al-Sayyed,74,,normal,RSSSF
+200405-0091,Al-Wahda de Damasco,Nabil Al-Shahma,10,,normal,RSSSF
+200405-0091,Al-Wahda de Damasco,Mohamed Ja'afar,90,,normal,RSSSF
+200405-0091,Al-Wahda de Damasco,Moussa Traoré,90,,normal,RSSSF
+200405-0091,Jabala,Mohannad Turkmani,31,,normal,RSSSF
+200405-0092,Umayya,Radwan Al-Abrash,50,,normal,RSSSF
+200405-0092,Umayya,Radwan Al-Abrash,66,,normal,RSSSF
+200405-0092,Al-Karama,Atef Jeniat,18,,normal,RSSSF
+200405-0092,Al-Karama,Fahad Awda,49,,normal,RSSSF
+200405-0094,Hottin,Nizar Al-Khatib,62,,normal,RSSSF
+200405-0094,Qardaha,Walid Hammo,67,,normal,RSSSF
+200405-0094,Qardaha,Raed Kurdi,72,,normal,RSSSF
+200405-0096,Al-Wahda de Damasco,Maher Mustapha,24,,normal,RSSSF
+200405-0096,Al-Wahda de Damasco,Maher Mustapha,86,,normal,RSSSF
+200405-0096,Al-Jaish de Damasco,Firas Ismail,83,,normal,RSSSF
+200405-0097,Al-Ahli de Damasco,Abdullah Awda,62,,normal,RSSSF
+200405-0097,Al-Ahli de Damasco,Hossam Al-Rifayi,73,,normal,RSSSF
+200405-0097,Al-Shorta de Damasco,Dara Mohamed,6,,normal,RSSSF
+200405-0099,Teshrin,Abdulqader Bash-Biouk,44,,normal,RSSSF
+200405-0099,Al-Foutoua,Ali Sheikh-Dib,14,,normal,RSSSF
+200405-0100,Al-Karama,Ahmed Omayr,45,,normal,RSSSF
+200405-0100,Al-Karama,Jihad Al-Hussein,79,,normal,RSSSF
+200405-0101,Al-Ittihad de Alepo,Majd Homsi,43,,normal,RSSSF
+200405-0101,Al-Ittihad de Alepo,Abdulqader Jubayli,90,,normal,RSSSF
+200405-0103,Al-Shorta de Damasco,Dara Mohamed,52,,normal,RSSSF
+200405-0103,Al-Wahda de Damasco,Maher Al-Sayyed,31,,normal,RSSSF
+200405-0104,Al-Jaish de Damasco,Raghdan Shehade,22,,normal,RSSSF
+200405-0104,Al-Jaish de Damasco,Mohamed Zeino,55,,normal,RSSSF
+200405-0104,Al-Jaish de Damasco,Ziad Shaabo,61,,normal,RSSSF
+200405-0104,Al-Jaish de Damasco,Majed Al-Hajj,68,,normal,RSSSF
+200405-0105,Qardaha,Ahmed Ghazal,69,,normal,RSSSF
+200405-0106,Al-Wahda de Damasco,Maher Al-Sayyed,50,,normal,RSSSF
+200405-0107,Al-Ahli de Damasco,Samer Awad,90,,normal,RSSSF
+200405-0108,Al-Jaish de Damasco,Firas Ismail,33,,normal,RSSSF
+200405-0108,Al-Jaish de Damasco,Ziad Sha'abo,82,,normal,RSSSF
+200405-0108,Teshrin,Fouad Jawad,76,,penalti,RSSSF
+200405-0110,Hottin,Marwan Sayydeh,67,,normal,RSSSF
+200405-0112,Al-Ittihad de Alepo,Yahya Al-Rashed,9,,normal,RSSSF
+200405-0112,Al-Ittihad de Alepo,Yahya Al-Rashed,56,,normal,RSSSF
+200405-0112,Al-Ittihad de Alepo,Mahmoud Amneh,54,,normal,RSSSF
+200405-0113,Al-Ittihad de Alepo,Mohamed Afash,45,,normal,RSSSF
+200405-0113,Al-Ittihad de Alepo,Anas Sari,53,,normal,RSSSF
+200405-0113,Al-Ittihad de Alepo,Madio Konate,85,,normal,RSSSF
+200405-0114,Al-Ahli de Damasco,Ali Al-Rifayi,62,,normal,RSSSF
+200405-0114,Al-Ahli de Damasco,Raja Rafe'e,90,,normal,RSSSF
+200405-0115,Qardaha,Bilal Al-Masry,23,,normal,RSSSF
+200405-0116,Al-Karama,Ahmed Omayr,3,,normal,RSSSF
+200405-0116,Al-Karama,Mohamed Istambouli,60,,contra,RSSSF
+200405-0116,Al-Horriya,Omar Diar-Bakarli,10,,normal,RSSSF
+200405-0117,Al-Taliya,Khaled Al-Baba,10,,normal,RSSSF
+200405-0117,Al-Taliya,Talal Abdou,45,,normal,RSSSF
+200405-0118,Teshrin,Fouad Jawad,24,,normal,RSSSF
+200405-0118,Al-Wahda de Damasco,Maher Mustapha,58,,normal,RSSSF
+200405-0120,Al-Taliya,Ali Nassar,9,,normal,RSSSF
+200405-0121,Umayya,Radwan Al-Abrash,63,,normal,RSSSF
+200405-0121,Umayya,Haydar Abou-Bakar,90,,normal,RSSSF
+200405-0122,Al-Horriya,Mahmoud Rahim,21,,penalti,RSSSF
+200405-0122,Al-Horriya,Hazem Harba,76,,normal,RSSSF
+200405-0122,Hottin,Yasser Akra,50,,normal,RSSSF
+200405-0123,Al-Foutoua,Hani Nawwara,17,,normal,RSSSF
+200405-0123,Al-Ahli de Damasco,Raja Rafe'e,71,,normal,RSSSF
+200405-0124,Al-Wahda de Damasco,Maher Al-Sayyed,57,,normal,RSSSF
+200405-0124,Al-Wahda de Damasco,Moussa Traoré,74,,normal,RSSSF
+200405-0124,Al-Wahda de Damasco,Nabil Al-Shahma,87,,normal,RSSSF
+200405-0124,Al-Karama,Ahmed Omayr,65,,normal,RSSSF
+200405-0126,Al-Jaish de Damasco,Mohamed Zeino,55,,normal,RSSSF
+200405-0127,Al-Shorta de Damasco,Yazan Al-Sayyed,15,,normal,RSSSF
+200405-0127,Al-Shorta de Damasco,Yazan Al-Sayyed,75,,normal,RSSSF
+200405-0127,Teshrin,Jamil Mahmoud,63,,normal,RSSSF
+200405-0127,Teshrin,Fouad Jawad,87,,normal,RSSSF
+200405-0128,Al-Karama,Ahmed Omayr,87,,normal,RSSSF
+200405-0128,Jabala,Ayyad Abdulkarim,90,,normal,RSSSF
+200405-0129,Al-Ittihad de Alepo,Madio Konati,44,,normal,RSSSF
+200405-0129,Al-Ittihad de Alepo,Mohannad Al-Boushi,90,,normal,RSSSF
+200405-0129,Al-Wahda de Damasco,Hussein Qishani,48,,normal,RSSSF
+200405-0129,Al-Wahda de Damasco,Mohamed Ja'afar,85,,normal,RSSSF
+200405-0130,Al-Taliya,Yamen Abboud,58,,normal,RSSSF
+200405-0131,Hottin,Salim Jabalawi,55,,normal,RSSSF
+200405-0131,Umayya,Haydar Abou-Bakar,77,,normal,RSSSF
+200405-0132,Qardaha,Raed Kurdi,70,,normal,RSSSF
+200405-0134,Al-Jaish de Damasco,Mohamed Khalaf,30,,normal,RSSSF
+200405-0134,Al-Jaish de Damasco,Tareq Jabban,71,,normal,RSSSF
+200405-0134,Al-Jaish de Damasco,Mohamed Zeyno,78,,normal,RSSSF
+200405-0134,Qardaha,Ahmed Ghazal,55,,normal,RSSSF
+200405-0135,Al-Foutoua,Ali Sheikh-Deeb,48,,normal,RSSSF
+200405-0135,Al-Foutoua,Hani Nawwara,87,,normal,RSSSF
+200405-0135,Umayya,Radwan Al-Abrash,39,,normal,RSSSF
+200405-0135,Umayya,Radwan Al-Abrash,80,,normal,RSSSF
+200405-0138,Al-Wahda de Damasco,Maher Al-Sayyed,27,,normal,RSSSF
+200405-0138,Al-Wahda de Damasco,Nabil Al-Shahma,48,,normal,RSSSF
+200405-0138,Al-Wahda de Damasco,Mohannad Kharrat,90,,normal,RSSSF
+200405-0138,Al-Ahli de Damasco,Adulhadi Hariri,50,,normal,RSSSF
+200405-0138,Al-Ahli de Damasco,Raja Rafee,77,,normal,RSSSF
+200405-0139,Al-Taliya,Firas Qashoush,39,,normal,RSSSF
+200405-0139,Al-Taliya,Yamen Abboud,47,,normal,RSSSF
+200405-0139,Al-Ittihad de Alepo,Anas Sari,12,,normal,RSSSF
+200405-0139,Al-Ittihad de Alepo,Madio Konati,52,,penalti,RSSSF
+200405-0140,Jabala,Hassan Hamidoush,26,,penalti,RSSSF
+200405-0140,Jabala,Ousama Abdulsattar,76,,normal,RSSSF
+200405-0142,Al-Ahli de Damasco,Raja Rafee,90,,normal,RSSSF
+200405-0143,Al-Ittihad de Alepo,Madio Konati,38,,normal,RSSSF
+200405-0143,Teshrin,Fouad Jawad,5,,normal,RSSSF
+200405-0143,Teshrin,Fouad Jawad,74,,normal,RSSSF
+200405-0144,Al-Shorta de Damasco,Mohannad Eissa,3,,normal,RSSSF
+200405-0144,Al-Shorta de Damasco,Yazan Al-Sayyed,19,,normal,RSSSF
+200405-0144,Al-Taliya,Firas Qashoush,11,,normal,RSSSF
+200405-0144,Al-Taliya,Firas Qashoush,62,,normal,RSSSF
+200405-0144,Al-Taliya,Firas Qashoush,90,,normal,RSSSF
+200405-0145,Umayya,Mustapha Homsi,3,,normal,RSSSF
+200405-0145,Umayya,Borhan Sahyouni,51,,normal,RSSSF
+200405-0145,Al-Horriya,Firas Teet,34,,normal,RSSSF
+200405-0145,Al-Horriya,Firas Al-Ahmed,81,,normal,RSSSF
+200405-0146,Al-Karama,Abdulrahman Akkari,81,,normal,RSSSF
+200405-0147,Al-Wahda de Damasco,Moussa Traoré,45,,normal,RSSSF
+200405-0147,Al-Wahda de Damasco,Maher Mustapha,54,,normal,RSSSF
+200405-0147,Al-Wahda de Damasco,Maher Al-Sayyed,77,,normal,RSSSF
+200405-0148,Al-Taliya,Firas Qashoush,75,,normal,RSSSF
+200405-0149,Al-Foutoua,Rami Al-Hassan,15,,normal,RSSSF
+200405-0150,Teshrin,Abdulqader Bash-Biouk,48,,normal,RSSSF
+200405-0150,Al-Ahli de Damasco,Abdullah Awda,14,,normal,RSSSF
+200405-0151,Al-Ittihad de Alepo,Majd Homsi,40,,normal,RSSSF
+200405-0151,Al-Karama,Ahmed Turkmani,45,,normal,RSSSF
+200405-0152,Jabala,Mohamed Anwar,42,,normal,RSSSF
+200405-0152,Al-Horriya,Firas Al-Teet,30,,normal,RSSSF
+200405-0153,Al-Wahda de Damasco,Yanal Abaza,19,,normal,RSSSF
+200405-0153,Al-Wahda de Damasco,Ra'afat Mohamed,59,,normal,RSSSF
+200405-0153,Al-Wahda de Damasco,Ayyad Mando,90,,normal,RSSSF
+200405-0154,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,4,,normal,RSSSF
+200405-0154,Al-Jaish de Damasco,Mohamed Zeyno,77,,normal,RSSSF
+200405-0155,Al-Taliya,Firas Qasoush,44,,normal,RSSSF
+200405-0155,Al-Taliya,Firas Qasoush,45,,normal,RSSSF
+200405-0155,Al-Taliya,Jalal Al-Abdi,23,,normal,RSSSF
+200405-0155,Al-Taliya,Jalal Al-Abdi,90,,normal,RSSSF
+200405-0156,Al-Shorta de Damasco,Khaled Aqla,56,,normal,RSSSF
+200405-0156,Al-Shorta de Damasco,Khaled Aqla,73,,normal,RSSSF
+200405-0156,Al-Ittihad de Alepo,Madio Konati,5,,normal,RSSSF
+200405-0156,Al-Ittihad de Alepo,Madio Konati,51,,normal,RSSSF
+200405-0156,Al-Ittihad de Alepo,Madio Konati,68,,normal,RSSSF
+200405-0157,Hottin,Aref Al-Agha,30,,normal,RSSSF
+200405-0157,Hottin,Sayyed Bayazid,41,,normal,RSSSF
+200405-0157,Hottin,Salim Jabalawi,66,,normal,RSSSF
+200405-0157,Al-Wahda de Damasco,Maher Al-Sayyed,11,,normal,RSSSF
+200405-0157,Al-Wahda de Damasco,Ammar Yassine,44,,contra,RSSSF
+200405-0159,Al-Horriya,Firas Teet,29,,normal,RSSSF
+200405-0159,Al-Horriya,Emmanuel Agu,45,,normal,RSSSF
+200405-0159,Al-Horriya,Raed Bakro,50,,normal,RSSSF
+200405-0160,Qardaha,Raed Kurdi,53,,normal,RSSSF
+200405-0160,Qardaha,Ahmed Ghazal,90,,normal,RSSSF
+200405-0160,Teshrin,Bilal Makkaoui,51,,penalti,RSSSF
+200405-0161,Al-Ahli de Damasco,Raja Rafe'e,39,,normal,RSSSF
+200405-0162,Al-Taliya,Firas Al-Ali,17,,normal,RSSSF
+200405-0162,Al-Taliya,Yamen Abboud,86,,normal,RSSSF
+200405-0162,Hottin,Aref Al-Agha,9,,normal,RSSSF
+200405-0163,Al-Jaish de Damasco,Ahmed Al-Hariri,61,,normal,RSSSF
+200405-0164,Al-Karama,Abdulqader Al-Rifayi,15,,normal,RSSSF
+200405-0165,Al-Wahda de Damasco,Maher Al-Sayyed,31,,penalti,RSSSF
+200405-0165,Al-Foutoua,Jassem Al-Nowayhi,73,,normal,RSSSF
+200405-0166,Umayya,Ammar Zakkour,7,,normal,RSSSF
+200405-0167,Al-Ittihad de Alepo,Madio Konati,21,,penalti,RSSSF
+200405-0167,Al-Ahli de Damasco,Issam Ezzeddine,90,,normal,RSSSF
+200405-0168,Jabala,Wahid Hammo,60,,normal,RSSSF
+200405-0168,Jabala,Ousama Abdulsattar,90,,normal,RSSSF
+200405-0169,Teshrin,Abdulqader Bash-Biouk,51,,normal,RSSSF
+200405-0170,Jabala,Jamal Al-Rifayi,48,,normal,RSSSF
+200405-0170,Jabala,Hassan Hamidoush,56,,normal,RSSSF
+200405-0171,Umayya,Mustapha Homsi,45,,normal,RSSSF
+200405-0171,Al-Jaish de Damasco,Tareq Jabban,66,,normal,RSSSF
+200405-0172,Al-Shorta de Damasco,Yazan Al-Sayyed,77,,normal,RSSSF
+200405-0172,Al-Karama,Fahad Awda,7,,normal,RSSSF
+200405-0172,Al-Karama,Abdulrahman Akkari,40,,normal,RSSSF
+200405-0172,Al-Karama,Abdulrahman Akkari,68,,normal,RSSSF
+200405-0172,Al-Karama,Abdulrahman Akkari,85,,normal,RSSSF
+200405-0172,Al-Karama,Mohamed Ali,90,,normal,RSSSF
+200405-0173,Al-Horriya,Firas Teet,66,,normal,RSSSF
+200405-0173,Al-Wahda de Damasco,Maher Al-Sayyed,65,,normal,RSSSF
+200405-0173,Al-Wahda de Damasco,Maher Al-Sayyed,81,,normal,RSSSF
+200405-0174,Al-Ahli de Damasco,Ali Al-Rifayi,51,,normal,RSSSF
+200405-0174,Al-Ahli de Damasco,Raja Rafee,52,,normal,RSSSF
+200405-0174,Al-Taliya,Bilal Tattan,22,,normal,RSSSF
+200405-0174,Al-Taliya,Ali Nassar,42,,normal,RSSSF
+200405-0175,Qardaha,Ahmed Ghazal,37,,normal,RSSSF
+200405-0175,Al-Ittihad de Alepo,Anas Sari,40,,normal,RSSSF
+200405-0175,Al-Ittihad de Alepo,Mahmoud Amneh,45,,normal,RSSSF
+200405-0175,Al-Ittihad de Alepo,Mahmoud Amneh,70,,normal,RSSSF
+200405-0176,Al-Karama,Ahmed Turkmani,37,,normal,RSSSF
+200405-0176,Al-Ahli de Damasco,Ahmed Hariri,17,,normal,RSSSF
+200405-0177,Al-Taliya,Ayman Al-Khaled,10,,normal,RSSSF
+200405-0177,Al-Taliya,Yamen Abboud,59,,normal,RSSSF
+200405-0177,Umayya,Nader Harbali,50,,normal,RSSSF
+200405-0178,Al-Shorta de Damasco,Mohamed Yasser,90,,normal,RSSSF
+200405-0178,Qardaha,Ammar Al-Shemali,25,,penalti,RSSSF
+200405-0178,Qardaha,Ammar Al-Shemali,72,,normal,RSSSF
+200405-0178,Qardaha,Ahmed Ghazal,72,,normal,RSSSF
+200405-0179,Jabala,Ousama Abdulsattar,21,,normal,RSSSF
+200405-0180,Al-Jaish de Damasco,Firas Ismail,35,,normal,RSSSF
+200405-0180,Al-Jaish de Damasco,Firas Ismail,66,,normal,RSSSF
+200405-0180,Al-Foutoua,Jassem Al-Nowayhi,24,,normal,RSSSF
+200405-0181,Al-Ittihad de Alepo,Anas Sari,20,,normal,RSSSF
+200405-0181,Al-Ittihad de Alepo,Mahmoud Amneh,77,,normal,RSSSF
+200405-0182,Teshrin,Nadim Al-Sabbagh,35,,normal,RSSSF
+200405-0182,Teshrin,Ahmed Kerdeghli,41,,normal,RSSSF
+200405-0182,Teshrin,Ahmed Kerdeghli,79,,normal,RSSSF
+200405-0182,Teshrin,Mohamed Hammidi,47,,normal,RSSSF
+200405-0182,Al-Horriya,Firas Teet,10,,normal,RSSSF
+200405-0182,Al-Horriya,Hazem Harba,50,,normal,RSSSF
+200405-0182,Al-Horriya,Emmanuel Agu,55,,normal,RSSSF
+2014-0034,Al-Jaish de Damasco,tba,,,normal,RSSSF
+2014-0158,Al-Wahda de Damasco,Majid al-Haj,83,,normal,RSSSF
