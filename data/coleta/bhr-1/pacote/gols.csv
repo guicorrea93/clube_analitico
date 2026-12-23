@@ -1,0 +1,307 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+200304-0002,Busaiteen,Esam Attallah,34,,normal,RSSSF
+200304-0002,Al-Shabab de Manama,Ebrahim Hassan,9,,normal,RSSSF
+200304-0002,Al-Shabab de Manama,Saheb Abbas,74,,normal,RSSSF
+200304-0003,Al-Ahli de Manama,Mosa Abdulamair,,,normal,RSSSF
+200304-0003,Al-Ahli de Manama,Ali Sangoor,,,normal,RSSSF
+200304-0003,Bahrain Club,Mahmoud Hanafi,,,normal,RSSSF
+200304-0003,Bahrain Club,Mahmoud Hanafi,,,normal,RSSSF
+200304-0003,Bahrain Club,Mohammed Jassim,,,normal,RSSSF
+200304-0004,Al-Riffa,Salim Khalifa,,,normal,RSSSF
+200304-0004,Al-Riffa,Salim Khalifa,,,normal,RSSSF
+200304-0004,Al-Hidd,Muhannad Zaidan,,,normal,RSSSF
+200304-0005,Al-Muharraq,Hamad Abdulla,,,normal,RSSSF
+200304-0005,Al-Muharraq,Da'aej Nasser,,,normal,RSSSF
+200304-0005,Al-Muharraq,Ali Amer,,,normal,RSSSF
+200304-0005,Al-Muharraq,Abdulrahman M. Al-malki,,,normal,RSSSF
+200304-0006,Bahrain Club,Mahmoud Hanafi,,,normal,RSSSF
+200304-0006,Al-Hidd,Easa Abduljallil,,,normal,RSSSF
+200304-0006,Al-Hidd,Zafer Faraj,,,normal,RSSSF
+200304-0007,Busaiteen,Dua'aej Sami,,,normal,RSSSF
+200304-0007,East Riffa,Khalid Jassim,,,normal,RSSSF
+200304-0007,East Riffa,Majid Adnan,,,normal,RSSSF
+200304-0008,Al-Muharraq,Abdulaziz Bu-Karkour,55,,normal,RSSSF
+200304-0008,Al-Muharraq,Ebrahim Almoshakhis,66,,normal,RSSSF
+200304-0008,Al-Muharraq,Da'aej Nasser,67,,normal,RSSSF
+200304-0009,Al-Ahli de Manama,Ali Ahmed Habib,5,,normal,RSSSF
+200304-0009,Al-Ahli de Manama,Hasan Abdulkareem Al-mula,20,,normal,RSSSF
+200304-0009,Al-Ahli de Manama,Hasan Abdulkareem Al-mula,90,1,normal,RSSSF
+200304-0009,Al-Hala,Mohammed Abdulkarim,85,,normal,RSSSF
+200304-0010,Al-Riffa,Salim Khalifa,13,,normal,RSSSF
+200304-0010,Al-Riffa,Hamad Al-Khozami,,,normal,RSSSF
+200304-0010,Al-Riffa,James Deba,75,,normal,RSSSF
+200304-0011,Busaiteen,Khalid Aldossary,35,,normal,RSSSF
+200304-0011,Al-Ahli de Manama,Hasan Abdulkareem Al-mula,19,,normal,RSSSF
+200304-0011,Al-Ahli de Manama,Mosa Abdulamair,79,,normal,RSSSF
+200304-0013,Al-Hala,Mohammed Abdulkarim,71,,normal,RSSSF
+200304-0013,Al-Hidd,Easa Abduljallil,73,,normal,RSSSF
+200304-0014,Al-Muharraq,Da'aej Nasser,,,normal,RSSSF
+200304-0014,Al-Muharraq,Da'aej Nasser,,,normal,RSSSF
+200304-0015,Al-Riffa,James Deba,40,,normal,RSSSF
+200304-0015,Al-Riffa,James Deba,83,,normal,RSSSF
+200304-0023,Al-Hidd,Muhannad Zaidan,24,,normal,RSSSF
+200304-0023,Al-Muharraq,Mohammed Ja'afar,4,,normal,RSSSF
+200304-0023,Al-Muharraq,Abdullah Adnan,71,,normal,RSSSF
+200304-0023,Al-Muharraq,Ali Amer,88,,penalti,RSSSF
+200304-0024,Al-Riffa,Salim Khalifa,11,,normal,RSSSF
+200304-0024,Al-Riffa,Hamad Al-Khozami,14,,normal,RSSSF
+200304-0024,Al-Riffa,James Deba,38,,normal,RSSSF
+200304-0024,Al-Riffa,Mohammed Salman,73,,normal,RSSSF
+200304-0024,Al-Hala,Yousif Zowaid,35,,normal,RSSSF
+200304-0024,Al-Hala,Mohammed Nabil,73,,normal,RSSSF
+200304-0026,Al-Shabab de Manama,Jasim Dawood,45,,normal,RSSSF
+200304-0026,Al-Shabab de Manama,Jasim Dawood,90,1,normal,RSSSF
+200506-0001,Malkiya,Hassan Eissa,41,,normal,RSSSF
+200506-0001,Busaiteen,Issam Eddine,31,,normal,RSSSF
+200506-0002,East Riffa,Ahmed Abdullah,32,,normal,RSSSF
+200506-0002,Al-Muharraq,Adnan Sesrili,29,,normal,RSSSF
+200506-0002,Al-Muharraq,Nelson Silva,59,,normal,RSSSF
+200506-0002,Al-Muharraq,Nelson Silva,73,,normal,RSSSF
+200506-0003,Al-Najma de Manama,Rashed Jamal,6,,normal,RSSSF
+200506-0003,Al-Najma de Manama,Emmanuel Obegi,82,,normal,RSSSF
+200506-0003,Sitra,Jaafar Touq,35,,normal,RSSSF
+200506-0003,Sitra,Jaafar Touq,48,,normal,RSSSF
+200506-0003,Sitra,Sadeq Marhoun,80,,normal,RSSSF
+200506-0003,Sitra,Sadeq Marhoun,87,,normal,RSSSF
+200506-0004,Al-Ahli de Manama,Jesse John,21,,normal,RSSSF
+200506-0005,Al-Riffa,Abdulrahman Mubarak,75,,normal,RSSSF
+200506-0006,Busaiteen,Nayef Al-Khater,39,,normal,RSSSF
+200506-0006,Al-Najma de Manama,Emmanuel Obegi,30,,normal,RSSSF
+200506-0006,Al-Najma de Manama,Emmanuel Obegi,32,,normal,RSSSF
+200506-0006,Al-Najma de Manama,Emmanuel Obegi,90,,normal,RSSSF
+200506-0006,Al-Najma de Manama,Rashed Jamal,34,,normal,RSSSF
+200506-0007,Sitra,Sadeq Marhoun,42,,normal,RSSSF
+200506-0007,Al-Shabab de Manama,Ahmed Rashed,13,,normal,RSSSF
+200506-0007,Al-Shabab de Manama,Ahmed Rashed,77,,normal,RSSSF
+200506-0008,Al-Ahli de Manama,Ali Ahmed Habib,85,,penalti,RSSSF
+200506-0008,Al-Riffa,Ahmed Hassan,71,,normal,RSSSF
+200506-0008,Al-Riffa,Abdulrahman Mubarak,73,,normal,RSSSF
+200506-0008,Al-Riffa,Abdulrahman Mubarak,76,,normal,RSSSF
+200506-0009,Bahrain Club,Walid Faysal,23,,normal,RSSSF
+200506-0009,Bahrain Club,Walid Faysal,89,,normal,RSSSF
+200506-0009,Bahrain Club,Abbas Obaid,30,,penalti,RSSSF
+200506-0009,East Riffa,Moussa Mubarak,90,,normal,RSSSF
+200506-0010,Al-Muharraq,Rashed Al-Dossari,45,,normal,RSSSF
+200506-0010,Al-Muharraq,Abdullah Al-Dakhil,49,,normal,RSSSF
+200506-0010,Malkiya,Hassan Al-Sayyed Eissa,47,,penalti,RSSSF
+200506-0011,Sitra,Jaafar Touq,89,,penalti,RSSSF
+200506-0011,Al-Ahli de Manama,Jesse John,10,,normal,RSSSF
+200506-0011,Al-Ahli de Manama,Alaa Ayyad,53,,normal,RSSSF
+200506-0011,Al-Ahli de Manama,Ali Ahmed Habib,61,,normal,RSSSF
+200506-0011,Al-Ahli de Manama,Hassan Hamida,85,,normal,RSSSF
+200506-0012,Busaiteen,Kazem Haytham,66,,normal,RSSSF
+200506-0013,Al-Najma de Manama,Ali Amer,35,,contra,RSSSF
+200506-0013,Al-Muharraq,Abdullah Al-Dakhil,30,,normal,RSSSF
+200506-0013,Al-Muharraq,Abdullah Al-Dakhil,58,,normal,RSSSF
+200506-0014,Al-Riffa,Abdulrahman Mubarak,32,,normal,RSSSF
+200506-0014,Al-Riffa,Razzaq Farhan,67,,normal,RSSSF
+200506-0014,Al-Riffa,Razzaq Farhan,75,,normal,RSSSF
+200506-0014,Al-Riffa,Ahmed Hassan,86,,normal,RSSSF
+200506-0015,Bahrain Club,Abbas Obaid,45,,penalti,RSSSF
+200506-0017,Sitra,Jaafar Touq,38,,penalti,RSSSF
+200506-0017,Sitra,Mohamed Ali Ibrahim,79,,normal,RSSSF
+200506-0020,Al-Ahli de Manama,Jesse John,14,,normal,RSSSF
+200506-0020,Al-Ahli de Manama,Jesse John,66,,normal,RSSSF
+200506-0020,East Riffa,Fawaz Boushaqar,40,,normal,RSSSF
+200506-0020,East Riffa,David Masombe,90,,normal,RSSSF
+200506-0021,Al-Shabab de Manama,Mohamed Al-Haddar,71,,normal,RSSSF
+200506-0021,Al-Shabab de Manama,Ammar Abdulhassan,84,,normal,RSSSF
+200506-0022,Sitra,Ali Al-Baqiri,90,,normal,RSSSF
+200506-0022,Al-Muharraq,Nelson Silva,23,,normal,RSSSF
+200506-0022,Al-Muharraq,Ibrahim Al-Maqla,68,,normal,RSSSF
+200506-0022,Al-Muharraq,Adnan Sesrili,87,,normal,RSSSF
+200506-0023,Al-Najma de Manama,Rashed Jamal,70,,normal,RSSSF
+200506-0023,Al-Riffa,Hamad Al-Rumayhi,88,,normal,RSSSF
+200506-0024,Busaiteen,Kazem Haytham,6,,normal,RSSSF
+200506-0024,Al-Ahli de Manama,Ali Sanqour,78,,penalti,RSSSF
+200506-0025,Malkiya,Hassan Al-Sayyed Eissa,38,,normal,RSSSF
+200506-0025,East Riffa,Boushaib Zanzoun,22,,contra,RSSSF
+200506-0026,Al-Riffa,Mohamed Salman,1,,normal,RSSSF
+200506-0026,Al-Shabab de Manama,Mahmoud Al-Ojaymi,3,,normal,RSSSF
+200506-0027,Sitra,Jaafar Touq,75,,normal,RSSSF
+200506-0027,Sitra,Jaafar Touq,90,,normal,RSSSF
+200506-0028,East Riffa,Abdulaziz Bouqarqour,55,,normal,RSSSF
+200506-0028,East Riffa,Moussa Mubarak,57,,normal,RSSSF
+200506-0028,East Riffa,Loutfi Al-Traboulsi,82,,penalti,RSSSF
+200506-0028,Al-Najma de Manama,Salem Saeed,41,,penalti,RSSSF
+200506-0029,Al-Muharraq,Ibrahim Al-Maqla,11,,normal,RSSSF
+200506-0029,Al-Muharraq,Nelson Silva,30,,normal,RSSSF
+200506-0030,Al-Ahli de Manama,Jesse John,28,,normal,RSSSF
+200506-0030,Al-Ahli de Manama,Jesse John,61,,normal,RSSSF
+200506-0030,Al-Ahli de Manama,Hassan Hamida,52,,normal,RSSSF
+200506-0030,Al-Ahli de Manama,Abiodan Tondo,73,,normal,RSSSF
+200506-0030,Malkiya,Habib Mohamed Ali,18,,normal,RSSSF
+200506-0030,Malkiya,Kazem Hamid,37,,normal,RSSSF
+200506-0031,Sitra,Mehdi Al-Binaa,34,,normal,RSSSF
+200506-0031,Sitra,Jaafar Touq,45,,penalti,RSSSF
+200506-0031,Al-Riffa,Saleh Farhan,44,,normal,RSSSF
+200506-0032,Busaiteen,Kazem Haytham,51,,normal,RSSSF
+200506-0032,Busaiteen,Kazem Haytham,90,,normal,RSSSF
+200506-0033,Al-Shabab de Manama,Ammar Abdulhassan,34,,penalti,RSSSF
+200506-0033,Al-Shabab de Manama,Mohamed Eissa Ayyad,56,,normal,RSSSF
+200506-0033,Al-Shabab de Manama,Jassem Dawood,81,,normal,RSSSF
+200506-0033,East Riffa,Loutfi Al-Traboulsi,43,,normal,RSSSF
+200506-0033,East Riffa,Hassan Abdulaziz,58,,normal,RSSSF
+200506-0033,East Riffa,Mohamed Abdulnabi,90,,normal,RSSSF
+200506-0033,East Riffa,Faysal Mahmoud,90,,normal,RSSSF
+200506-0034,Al-Najma de Manama,Rashed Jamal,71,,normal,RSSSF
+200506-0034,Al-Najma de Manama,Rashed Jamal,90,,normal,RSSSF
+200506-0034,Malkiya,Mohamed Ali,19,,normal,RSSSF
+200506-0035,Al-Muharraq,Adnan Sesrili,35,,normal,RSSSF
+200506-0035,Al-Ahli de Manama,Abiodan Tondo,45,,normal,RSSSF
+200506-0036,Busaiteen,Kazem Haytham,84,,normal,RSSSF
+200506-0037,East Riffa,Hassan Abdulaziz,26,,normal,RSSSF
+200506-0037,Sitra,Jaafar Touq,61,,normal,RSSSF
+200506-0038,Malkiya,Jamal Faqeer,12,,normal,RSSSF
+200506-0038,Malkiya,Jamal Faqeer,19,,normal,RSSSF
+200506-0038,Malkiya,Jamal Faqeer,29,,penalti,RSSSF
+200506-0038,Malkiya,Hussein Khalaf,41,,normal,RSSSF
+200506-0039,Al-Muharraq,Ali Amer,84,,penalti,RSSSF
+200506-0040,Al-Ahli de Manama,Jesse John,16,,normal,RSSSF
+200506-0040,Al-Ahli de Manama,Hassan Hamida,83,,normal,RSSSF
+200506-0040,Al-Najma de Manama,Rashed Jamal,76,,normal,RSSSF
+200506-0040,Al-Najma de Manama,Youssef Al-Yassi,80,,normal,RSSSF
+200506-0041,Sitra,Jaafar Touq,17,,normal,RSSSF
+200506-0041,Malkiya,Jaafar Darwishe,45,,normal,RSSSF
+200506-0041,Malkiya,Jamal Faqeer,62,,normal,RSSSF
+200506-0042,Busaiteen,Bassel Sultan,77,,penalti,RSSSF
+200506-0042,East Riffa,Hassan Abdulaziz,12,,normal,RSSSF
+200506-0042,East Riffa,Faysal Mahmoud,83,,normal,RSSSF
+200506-0042,East Riffa,Faysal Mahmoud,90,,normal,RSSSF
+200506-0042,East Riffa,Abdulaziz Bouqarqour,90,,normal,RSSSF
+200506-0043,Al-Shabab de Manama,Ammar Abdulhassan,19,,normal,RSSSF
+200506-0043,Al-Shabab de Manama,Majed Mulla Zein,44,,normal,RSSSF
+200506-0043,Al-Najma de Manama,Ali Saeed,67,,normal,RSSSF
+200506-0044,Al-Ahli de Manama,Hassan Hamida,3,,normal,RSSSF
+200506-0044,Al-Ahli de Manama,Abbas Ayyad,9,,normal,RSSSF
+200506-0044,Al-Ahli de Manama,Jesse John,29,,normal,RSSSF
+200506-0044,Al-Ahli de Manama,Jesse John,50,,normal,RSSSF
+200506-0044,Al-Ahli de Manama,Mohamed Hussein,90,,penalti,RSSSF
+200506-0045,Al-Muharraq,Ali Amer,63,,penalti,RSSSF
+200506-0045,Al-Riffa,Hussein Salman,5,,normal,RSSSF
+200506-0045,Al-Riffa,Abdulrahman Al-Maliki,89,,normal,RSSSF
+200506-0045,Al-Riffa,Abdulrahman Al-Maliki,90,,normal,RSSSF
+200506-0046,Al-Ahli de Manama,Jesse John,11,,normal,RSSSF
+200506-0046,Al-Ahli de Manama,Jesse John,39,,normal,RSSSF
+200506-0046,Al-Ahli de Manama,Ali Ahmed Habib,28,,normal,RSSSF
+200506-0046,Al-Ahli de Manama,Abiodan Tondo,62,,normal,RSSSF
+200506-0047,Al-Shabab de Manama,Mohamed Al-Haddar,61,,normal,RSSSF
+200506-0047,Al-Shabab de Manama,Haytham Kazem,65,,normal,RSSSF
+200506-0047,Al-Muharraq,Nelson Silva,25,,normal,RSSSF
+200506-0047,Al-Muharraq,Nelson Silva,27,,normal,RSSSF
+200506-0047,Al-Muharraq,Ali Amer,53,,normal,RSSSF
+200506-0047,Al-Muharraq,Ali Amer,90,,penalti,RSSSF
+200506-0047,Al-Muharraq,Abdullah Al-Dakhil,63,,normal,RSSSF
+200506-0048,East Riffa,Abdulaziz Bouqarqour,59,,normal,RSSSF
+200506-0048,Malkiya,Jamal Faqeer,22,,normal,RSSSF
+200506-0049,Al-Riffa,Santos Silva,17,,normal,RSSSF
+200506-0049,Al-Riffa,Abdulrahman Mubarak,39,,normal,RSSSF
+200506-0049,Al-Riffa,Hussein Salman,49,,normal,RSSSF
+200506-0049,Al-Najma de Manama,Rashed Jamal,89,,penalti,RSSSF
+200506-0051,Al-Muharraq,Ali Amer,50,,normal,RSSSF
+200506-0051,Al-Muharraq,Hassan Zaher,76,,normal,RSSSF
+200506-0051,Bahrain Club,Kamal Salhi,56,,normal,RSSSF
+200506-0051,Bahrain Club,Jassem Al-Hayki,90,,normal,RSSSF
+200506-0052,Busaiteen,Ali Al-Nounou,19,,normal,RSSSF
+200506-0052,Busaiteen,Ghazi Al-Kowari,75,,normal,RSSSF
+200506-0052,Al-Riffa,Santos Silva,47,,normal,RSSSF
+200506-0052,Al-Riffa,Hamad Al-Enazi,20,,normal,RSSSF
+200506-0053,Al-Najma de Manama,Khaled Jassem,89,,normal,RSSSF
+200506-0055,Al-Shabab de Manama,Ammar Abdulhassan,21,,normal,RSSSF
+200506-0055,Al-Shabab de Manama,Haytham Kazem,83,,normal,RSSSF
+200506-0055,Sitra,Ali Al-Baqiri,39,,normal,RSSSF
+200506-0055,Sitra,Ahmed Abbas Al-Khayyat,90,,normal,RSSSF
+200506-0055,Sitra,Mohamed Eissa,90,,normal,RSSSF
+200506-0056,Al-Shabab de Manama,Ammar Abdulhasan,21,,normal,RSSSF
+200506-0056,Al-Shabab de Manama,Haytham Kazem,37,,normal,RSSSF
+200506-0057,Al-Muharraq,Ali Amer,66,,normal,RSSSF
+200506-0058,Al-Najma de Manama,Emmanuel Obegi,47,,normal,RSSSF
+200506-0058,Al-Najma de Manama,Emmanuel Obegi,57,,normal,RSSSF
+200506-0058,Al-Ahli de Manama,Hassan Hamida,15,,normal,RSSSF
+200506-0058,Al-Ahli de Manama,Jesse John,44,,normal,RSSSF
+200506-0058,Al-Ahli de Manama,Hassan Turki,64,,normal,RSSSF
+200506-0058,Al-Ahli de Manama,Abiodan Tondo,81,,normal,RSSSF
+200506-0059,East Riffa,David Masombe,37,,normal,RSSSF
+200506-0059,East Riffa,David Masombe,81,,normal,RSSSF
+200506-0059,East Riffa,Hassan Abdulaziz,48,,normal,RSSSF
+200506-0059,Busaiteen,Ghanem Hamarsha,2,,normal,RSSSF
+200506-0060,Al-Riffa,Abdulrahman Mohamed Al-Maliki,31,,normal,RSSSF
+200506-0060,Al-Riffa,Santos Silva,42,,normal,RSSSF
+200506-0060,Al-Riffa,Abdulrahman Mubarak,90,,normal,RSSSF
+200506-0061,Al-Ahli de Manama,Jesse John,37,,normal,RSSSF
+200506-0061,Al-Ahli de Manama,Hassan Hamida,40,,normal,RSSSF
+200506-0061,Al-Ahli de Manama,Hussein Al-Shakar,85,,normal,RSSSF
+200506-0061,Busaiteen,Ghanem Hamarsha,4,,normal,RSSSF
+200506-0062,Al-Najma de Manama,Mohamed Noureddine,21,,normal,RSSSF
+200506-0062,Al-Najma de Manama,Mohamed Noureddine,88,,normal,RSSSF
+200506-0062,Al-Najma de Manama,Khaled Jassem,90,,normal,RSSSF
+200506-0063,Al-Riffa,Keita,2,,normal,RSSSF
+200506-0063,Al-Riffa,Ahmed Hassan,27,,normal,RSSSF
+200506-0063,Al-Riffa,Santos Silva,52,,penalti,RSSSF
+200506-0063,Al-Riffa,Abdulrahman Mohamed Al-Maliki,77,,normal,RSSSF
+200506-0063,East Riffa,Adel Akila,49,,normal,RSSSF
+200506-0064,Malkiya,Zoheir Darwishe,59,,normal,RSSSF
+200506-0065,Sitra,Jassem Thamer,19,,normal,RSSSF
+200506-0065,Sitra,Mohamed Ali Ibrahim Touq,34,,penalti,RSSSF
+200506-0065,Sitra,Ahmed Al-Khayyat,38,,normal,RSSSF
+200506-0065,Bahrain Club,Hussein Ayyoub,32,,normal,RSSSF
+200506-0065,Bahrain Club,Bassam Al-Zaouidi,37,,normal,RSSSF
+200506-0066,Al-Riffa,Haydar Obaid,50,,normal,RSSSF
+200506-0066,Al-Riffa,Haydar Obaid,90,,normal,RSSSF
+200506-0066,Al-Ahli de Manama,Abiodan Tondo,30,,normal,RSSSF
+200506-0066,Al-Ahli de Manama,Mahmoud Abbas,51,,normal,RSSSF
+200506-0066,Al-Ahli de Manama,Hassan Turki,86,,normal,RSSSF
+200506-0067,Bahrain Club,Sayyed Adnan Sharaf,41,,normal,RSSSF
+200506-0067,Bahrain Club,Yasser Rajab Al-Arimi,82,,normal,RSSSF
+200506-0067,Malkiya,Hassan Al-Sayyed Eissa,13,,normal,RSSSF
+200506-0067,Malkiya,Hassan Al-Sayyed Eissa,24,,penalti,RSSSF
+200506-0067,Malkiya,Alaa Moussa,48,,normal,RSSSF
+200506-0067,Malkiya,Jamal Faqeer,75,,normal,RSSSF
+200506-0067,Malkiya,Ali Al-Sayyed Eissa,81,,normal,RSSSF
+200506-0068,Al-Najma de Manama,Emmanuel Obegi,70,,normal,RSSSF
+200506-0068,Al-Najma de Manama,Khaled Jassem,87,,penalti,RSSSF
+200506-0068,Al-Shabab de Manama,Mohamed Jassem Al-Haddar,48,,normal,RSSSF
+200506-0069,Sitra,Sayyed Kazem Radhi,11,,normal,RSSSF
+200506-0069,Sitra,Sami bin-Mohamed,90,,normal,RSSSF
+200506-0069,East Riffa,Mohamed Abdullah,45,,normal,RSSSF
+200506-0069,East Riffa,Abdulaziz Bouqarqour,90,,penalti,RSSSF
+200506-0070,Busaiteen,Doaij Sami,59,,normal,RSSSF
+200506-0070,Al-Muharraq,Nelson Silva,19,,normal,RSSSF
+200506-0070,Al-Muharraq,Hassan Zaher,37,,normal,RSSSF
+200506-0071,Malkiya,Hassan Al-Sayyed Eissa,17,,normal,RSSSF
+200506-0071,Malkiya,Hassan Al-Sayyed Eissa,68,,normal,RSSSF
+200506-0071,Malkiya,Alaa Moussa,57,,normal,RSSSF
+200506-0071,Malkiya,Jamal Faqeer,81,,normal,RSSSF
+200506-0073,Al-Ahli de Manama,Jesse John,54,,normal,RSSSF
+200506-0075,Busaiteen,Doaij Sami,19,,normal,RSSSF
+200506-0075,Busaiteen,Ghanem Hamarsha,66,,normal,RSSSF
+200506-0075,Al-Shabab de Manama,Haytham Kazem,29,,normal,RSSSF
+200506-0075,Al-Shabab de Manama,Haytham Kazem,58,,normal,RSSSF
+200506-0076,Bahrain Club,Yasser Rajab Al-Arimi,32,,normal,RSSSF
+200506-0077,Al-Ahli de Manama,Hassan Turki,22,,penalti,RSSSF
+200506-0077,Al-Ahli de Manama,Hassan Hamida,45,,normal,RSSSF
+200506-0077,Sitra,Ahmed Abbas Al-Khayyat,33,,normal,RSSSF
+200506-0077,Sitra,Mohamed Ali Al-Touq,45,,normal,RSSSF
+200506-0078,Malkiya,Jaafar Darwishe,19,,normal,RSSSF
+200506-0078,Malkiya,Jaafar Darwishe,48,,normal,RSSSF
+200506-0078,Al-Najma de Manama,Hussein Abou-Dhoum,21,,normal,RSSSF
+200506-0078,Al-Najma de Manama,Rashed Jamal,45,,penalti,RSSSF
+200506-0078,Al-Najma de Manama,Hussein Abdukarim,70,,normal,RSSSF
+200506-0079,Al-Shabab de Manama,Mahmoud Al-Ojaymi,89,,normal,RSSSF
+200506-0079,Al-Riffa,Ahmed Menajed,45,,normal,RSSSF
+200506-0079,Al-Riffa,Ahmed Menajed,81,,normal,RSSSF
+200506-0079,Al-Riffa,Ibrahima Keita,78,,normal,RSSSF
+200506-0079,Al-Riffa,Ibrahima Keita,80,,normal,RSSSF
+200506-0079,Al-Riffa,Hamad Al-Khozami,90,,normal,RSSSF
+200506-0080,Al-Muharraq,Ali Amer,63,,normal,RSSSF
+200506-0080,Al-Muharraq,Ibrahim Al-Maqla,90,,normal,RSSSF
+200506-0081,Busaiteen,Ghanem Hamarsha,24,,normal,RSSSF
+200506-0081,Busaiteen,Doaij Sami,77,,normal,RSSSF
+200506-0081,Malkiya,Jaafar Darwishe,51,,normal,RSSSF
+200506-0082,Al-Najma de Manama,Saleh Abdulhamid,83,,normal,RSSSF
+200506-0082,Al-Najma de Manama,Rashed Jamal,90,,normal,RSSSF
+200506-0083,Bahrain Club,Walid Faysal,45,,normal,RSSSF
+200506-0083,Al-Riffa,Hamad Al-Enazi,71,,normal,RSSSF
+200506-0084,Al-Ahli de Manama,Ali Sanqour,45,,penalti,RSSSF
+200506-0084,Al-Muharraq,Nelson Silva,60,,normal,RSSSF
+200506-0085,Al-Shabab de Manama,Mohamed Jassem Al-Haddar,59,,normal,RSSSF

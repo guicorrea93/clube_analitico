@@ -1,0 +1,16 @@
+{
+ "slug": "bhr-1",
+ "nome": "Campeonato Bareinita",
+ "nome_curto": "Bareinita",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BHR",
+ "pais_nome": "Bahrein",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Bareinita",
+ "menu_painel": "Bahrein · 1ª divisão",
+ "do_painel": "do Campeonato Bareinita",
+ "o_painel": "o Campeonato Bareinita",
+ "observacao": "liga nacional desde 1956/57 (Bahraini Premier League; liga de classificação em 2002 e 2008/09; First Division League de 2009/10 a 2016/17); de 1956/57 a 1982/83 e em vários anos dos 80 e 90 só os campeões"
+}
