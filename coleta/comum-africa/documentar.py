@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -905,6 +905,40 @@ PENDENCIAS: dict[str, list[str]] = {
         "Wikipédia en trata os dois como um só); MC Breweries = Monrovia Breweries International; Monrovia Black Star"
         " = os \"Black Stars\" de 1989 a 1994 e o \"L. Black Star\" de 2010/11. O ogol chama o Nimba FC de 2019 de \"Nimba"
         " Kwadoe\" e troca o mando em 6 jogos (2022/23 e 2023/24).",
+    ],
+    "eth-1": [
+        "1944 a 1997 pela lista de campeões da RSSSF e as poucas páginas de temporada: só o campeão em 43 anos (de "
+        "1948 a 1995; as páginas de 1948, 1985, 1988 e 1989 só trazem o campeão); alguns jogos soltos em 1944 (a "
+        "final, só o vencedor), 1953 (a final), 1964 (a mini-liga dos 4 campeões regionais), 1996 (a final e o 3º "
+        "lugar) e 1997 (semifinais e final); só a tabela em 1984 e a classificação incompleta em 1972 (só o saldo) e "
+        "1994 (a ordem e alguns pontos). Da National League: 2000/01 (151 dos 182 jogos), 2005/06 (os resultados "
+        "reportados e o topo da tabela) e 2007/08 (18 jogos e a tabela de 25 clubes só com o saldo) incompletas; "
+        "2010/11 e 2011/12 só com a tabela. Fonte que resolveria: o arquivo da Ethiopian Football Federation ou a "
+        "imprensa de Addis Abeba (Ethiopian Herald, Addis Zemen).",
+        "Decisões do Guilherme (23/12, opção A em todas): começa em 1944 (80 edições, 79 campeões); as ligas "
+        "regionais italianas (1938/39 e 1939/40) e o campeonato de Shoa fora; os clubes de Asmara e da Eritreia "
+        "(Asmara Brewery = Hamassien = GS Asmara, Embassoyra = Akale Guzay, Tele SC e Key Baher) com país ERI: o "
+        "futuro eri-1 terá de usar os mesmos nomes de exibição; 2019/20 sem campeão, com a tabela da interrupção; "
+        "1991, 1992 e 2006/07 com o campeão dado pela federação (em 2006/07 o Hawassa City em 1º, acima do Saint "
+        "George); 2007/08 com a tabela de 25 clubes; 2005/06 com o topo da tabela; o play-off de 2020/21 e os 3 "
+        "clubes de Tigré sem jogos fora; St. George = Brewery.",
+        "Tabelas conferidas com a soma dos jogos em 24 anos (de 1997/98 a 2025/26), 21 fechando. Ficam sem terceira "
+        "fonte 1999/00 (a tabela não fecha consigo mesma: 381 gols pró e 383 contra) e 2001/02 (Muger Cement e "
+        "Ethiopia Medhin, 1 gol); em 2006/07 o Air Force 7-0 Metehara Sugar vem depois da tabela da interrupção. Em "
+        "2000/01 a linha do Wonji Sugar soma 23 jogos e não 26. 2004/05 está completa (a pesquisa a dava como "
+        "incompleta). As tabelas da Wikipédia en de 2010/11 e 2011/12 (os anos só com a tabela) diferem da RSSSF em 6"
+        " e 10 linhas; fica a RSSSF.",
+        "Artilheiros com duas fontes em 4 anos (2001/02, 2004/05, 2007/08 e 2011/12; COD1-009): a RSSSF dá o "
+        "artilheiro em poucos anos; em 2011/12 a Wikipédia en dá 22 gols ao Adane Girma e a RSSSF e a pt, 23. Autores"
+        " dos gols em 6 de 11.356 gols; cartões, nenhum.",
+        "Identidade a conferir: Saint George = Brewery; Mekelakeya = Army = Mechal = Ground Forces = Defence; Ethio "
+        "Electric = Mebrat Hail = EELPA = EEPCO; Ethiopian Coffee = Ethio-Bunna; Ethiopia Medhin = Insurance; "
+        "Commercial Bank of Ethiopia = Banks = CBE; Dire Dawa Railway = Medr Babur; Jimma Aba Jifar = Jimma City (o "
+        "Jimma Aba Coffee separado); Midre Genet Shire = Suhul Shire; Arba Minch City = Arba Minch Textile (promovido"
+        " em 2010/11). Juntados sem nota explícita: o Police de 1984 com o Omedla, o Woldya City com o Woldia SC, o "
+        "Banks de 1994 com o CBE; o 3º de 1994 (\"Textiles\") sem identidade, como \"Textiles (Etiópia)\". O ogol chama o"
+        " Jimma Aba Coffee de 2016/17 de \"Jimma Aba Jifar\" (o mesmo código 229511: cuidado com o escudo), troca o "
+        "mando em 6 jogos (2016/17, 2021/22, 2022/23 e 2025/26) e o clube em 6 jogos de 2022/23 e 2024/25.",
     ],
 }
 

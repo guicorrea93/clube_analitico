@@ -118,7 +118,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 41 | — | 131 | Serra Leoa (SLE) | `sle-1` | pronto |
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` | pronto |
 | 43 | — | 143 | Libéria (LBR) | `lbr-1` | pronto |
-| 44 | — | 144 | Etiópia (ETH) | `eth-1` |  |
+| 44 | — | 144 | Etiópia (ETH) | `eth-1` | pronto |
 | 45 | — | 147 | Lesoto (LES) | `les-1` |  |
 | 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` |  |
 | 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` |  |
@@ -174,7 +174,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `mwi-1` Malauiano | 42 (1983–2025) | 4.898 | 65 | "Coleta Malawi (mwi-1)..." (23/12; teste OK) | sim (23/12) |
 | `sle-1` Serra-Leonês | 38 (1980–2025/26) | 2.384 | 43 | "Coleta Serra Leoa (sle-1)..." (23/12; teste OK) | sim (23/12) |
 | `bdi-1` Burundiano | 62 (1963–2025/26) | 3.762 | 65 | "Coleta Burundi (bdi-1)..." (23/12; teste OK) | sim (23/12) |
-| `lbr-1` Liberiano | 55 (1963–2025/26) | 2.296 | 75 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `lbr-1` Liberiano | 55 (1963–2025/26) | 2.296 | 75 | "Coleta Libéria (lbr-1)..." (23/12; teste OK) | sim (23/12) |
+| `eth-1` Etíope | 80 (1944–2025/26) | 5.175 | 75 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -324,8 +325,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13ad. `lbr-1` (Libéria): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 55 edições de 1963 a
     2025/26: 52 campeões, e 1969, 2003 e 2019/20 sem campeão. Ficam fora 1956-62, os anos sem competição e a 2026/27.
     Até 2000/01 só há tabelas, classificações incompletas ou o campeão. Na 2025/26 os jogos do Jubilee ficam de fora.
-    Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok
-    do Guilherme.
+    Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (c68ce93e).
+13ae. `eth-1` (Etiópia): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1944 a 2025/26, 80
+    edições: 79 campeões e 2019/20 sem campeão; as ligas regionais italianas, 1945 a 1947, o campeonato de Shoa, o
+    play-off de 2020/21 e a 2026/27 fora; os clubes de Asmara e da Eritreia com país ERI; 1991, 1992 e 2006/07 com o
+    campeão dado pela federação; 2005/06 e 2007/08 com classificação parcial). Pacote pronto em 23/12 (teste de carga
+    OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -583,6 +588,14 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Etiópia (`eth-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde 1944 (o National Championship, os playoffs entre os campeões regionais, de 1944 a 1997; a National League e a Premier League desde 1997/98), como a lista da RSSSF (`tablese/ethichamp.html`, "Number of Titles (79; ...)") e as Wikipédias en, fr e pt: 80 edições, 79 com campeão e a 2019/20 sem campeão (anulada pela Covid-19, com a tabela da interrupção). Temporadas: ano civil de 1944 a 1997 (1945 a 1947 não houve) e duas metades de 1997/98 a 2025/26 (a lista usa o ano do fim: `ROTULO_LISTA`); o 1997 (o playoff) e o 1997/98 (a 1ª National League) são edições diferentes. Fora: as ligas regionais da ocupação italiana (1938/39 e 1939/40), o campeonato de Shoa e as ligas regionais das páginas, o play-off de acesso e rebaixamento de 2020/21, a 2026/27, as copas e a 2ª divisão.
+- **Decisões do Guilherme (23/12, opção A em todas):** começa em 1944; os clubes de Asmara e da Eritreia têm país ERI (`clubes_eth.PAIS` e o `paises.csv` do pacote; o `eri-1` terá de usar os mesmos nomes de exibição: Asmara Brewery, Embassoyra, Tele SC e Key Baher); 1991, 1992 e 2006/07 (abandonados, título dado pela federação) entram com o campeão (em 2006/07 o Hawassa City fica em 1º, acima do Saint George, com a tabela da interrupção); 2007/08 com a tabela de 25 clubes só com o saldo (`parcial`) e 18 jogos; 2005/06 com os resultados reportados e o topo da tabela (St. George 56, Coffee 52; `parcial`); o St. George e o "Brewery" são o mesmo clube.
+- De 1944 a 1997 os trechos vêm por linha (`_TRECHOS` em `edicoes.py`): a final de 1944 (só o vencedor), a de 1953, a mini-liga de 1964, a final e o 3º lugar de 1996 e as semifinais e a final de 1997; só a tabela em 1984 (`Edicao.tabelas`); classificação incompleta (`parcial`) em 1972 (só o saldo) e 1994; só o campeão nos outros 43 anos. 1997/98 pela tabela de confrontos (`matriz_nomes`). Incompletas: 2000/01 (151 de 182 jogos; a tabela final é a classificação pelo `parcial`, porque a linha do Wonji Sugar soma 23 jogos e não 26 e o leitor comum a recusava), 2005/06 e 2007/08; 2004/05 está completa (182 jogos, a soma fecha; a pesquisa a dava como incompleta). Só a tabela em 2010/11 e 2011/12. 2 pontos por vitória até 1993 (as tabelas de 1964, 1972 e 1984), 3 de 1994 em diante (em 1994 o St. George tem 33 pontos numa liga de 7).
+- Casos especiais: 2006/07 (o Air Force 7-0 Metehara Sugar de junho vem depois da tabela da interrupção; o "[Jun ?]" não zerava a data e o jogo ficava com a de 20/05: `CORRIGE`); 2007/08 (os 11 últimos rebaixados: `SITUACAO_FIXA`); 2024/25 (o Wolkite City excluído depois de dois W.O.: `ANULA_CLUBE`); 2020/21 (os 3 clubes de Tigré sem jogos, fora da tabela); 1996 (os autores com apóstrofo) e 2006/07 (o "[tba]" lido como autor): `CONSERTA_TEXTO`; 2000/01 e 2005/06: `TABELAS_FORA`; 1999/00 e 2001/02: divergências sem terceira fonte (`EXPLICACOES`).
+- Identidade pelas notas da lista e das páginas ("includes", "now called", "aka", "renamed", "former"; ver `clubes_eth.py`): Saint George = Brewery; Mekelakeya = Army = Mechal = Ground Forces = Defence; Ethio Electric = Mebrat Hail = EELPA = EEPCO; Ethiopian Coffee = Ethio-Bunna; Ethiopia Medhin = Insurance; Commercial Bank of Ethiopia = Banks = CBE; Hawassa City = Awassa Kenema; Dire Dawa Railway = Medr Babur; Jimma Aba Jifar = Jimma City (o Jimma Aba Coffee é outro); Midre Genet Shire = Suhul Shire; Arba Minch City = Arba Minch Textile. Juntados sem nota (pendência): o Police de 1984 e o Omedla, o Woldya City e o Woldia SC, o Banks de 1994 e o CBE; o 3º de 1994 ("Textiles") fica "Textiles (Etiópia)". "Kenema", "Ketema" e "Kanema" valem "City" (`_K`). Nomes genéricos com a cidade: Air Force de Debre Zeit, Fortitudo de Addis Abeba, Cotton de Dire Dawa, Southern Police de Hawassa.
+- ogol ("Campeonato da Etiópia", id 3445, `ogol.com.br/competicao/campeonato-da-etiopia`; o seletor vem da página da competição): rótulos em duas metades ("1943/44" é a 1944, "1996/97" a 1997); os jogos de 2015/16 a 2018/19 e de 2020/21 a 2025/26 e as finais de 1953 e 1997 (2.462 de 2.478 casados). Devolve páginas de outra competição com frequência: 5 edições precisaram de nova tentativa. Chama o Jimma Aba Coffee de 2016/17 de "Jimma Aba Jifar" (código 229511, o do Jimma Aba Jifar: regra só de 2016 no `clubes_eth.py`), troca o mando em 6 jogos e o clube em 6 (o Ethio Electric pelo Ethiopia Medhin em 4 de 2022/23; 2 de 2024/25) e dá a data marcada da rodada em 125 jogos de 2017/18, 2018/19 e 2021/22 (`EXPLICACOES`). Wikipédia: a lista "Previous winners" do artigo en "Ethiopian Premier League" (2ª fonte do campeão: bate em 80 de 80, com a 2019/20 sem campeão; a fr e a pt também batem, só com outros nomes), artilheiros com duas fontes em 4 anos (RSSSF e en; pt em 2011/12) e artigos de temporada de 2008/09 a 2024/25 (3ª fonte; em 2010/11 e 2011/12, só com a tabela, diferem da RSSSF em 6 e 10 linhas).
 
 **Libéria (`lbr-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):**
@@ -1695,6 +1708,11 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Etiópia):**
+- A lista de campeões é a `tablese/ethichamp.html` (o padrão de 4 letras, "ethi"; "ethchamp" e "ethiochamp" dão 404). De 1998 em diante a lista usa o ano do fim ("1998" é a 1997/98); as páginas usam duas metades e o nome do arquivo, o ano do fim (`ethi98` é a 1997/98, `ethi2026` a 2025/26). De 1944 a 1997 só há 12 páginas (`ethi44`, `ethi48`, `ethi53`, `ethi64`, `ethi72`, `ethi84`, `ethi85`, `ethi88`, `ethi89`, `ethi94`, `ethi96`, `ethi97`), mais as da era italiana (`ethi38` a `ethi41`, fora).
+- A 1ª divisão começa em "National League" (1997/98 e 1998/99), "Premier League" (1999/00 a 2006/07), "Midroc Millennium Ethiopia Premier League" (2007/08) e "Ethiopia Premier League" (2008/09 em diante, repetido no índice do topo: vale o último dos 40 primeiros; em 2011/12 e 2012/13 o índice também traz "National League", a 2ª divisão). A tabela final vem no começo e de novo no fim. Acaba nas copas (Cup, EFF Cup, League Cup, Super Cup, Addis Ababa City Cup, Sidama Gofere Cup), na 2ª divisão (First Division, Second Level, National League, Ethiopia Higher League), na "Run-Away League" de 2007/08, no "Promotion/Relegation Playoff" de 2020/21 e nas ligas regionais.
+- Formatos: a data "26-Apr-64" no começo da linha do jogo (1964) e "[17-Nov-96]" com o ano de dois dígitos (1994, 1996), que o `linhas()` leva ao formato do leitor; a tabela de 1997/98 é uma matriz com siglas no cabeçalho e o nome escrito na linha ("Awassa  xxx 1-1 ..."); 1972 e 2007/08 só com o saldo no lugar dos gols; "Inter-Group Stage" (2025/26) era lido pelo leitor comum como grupo "Interzonal" e sai; "ppd?" (adiado), "A  -  B" (sem resultado), "bye" e "unk" não são jogo; "[tba]" é data a definir (2006/07); em 2004/05 os placares usam o travessão ("2–1"). Tabelas intermediárias marcadas como parciais no `conferir.py`: "Halfway Table", "based on known/reported results", "compiled by EFF", "Reported Table", "Top of Table" e "Table (May 19)".
 
 **RSSSF (Libéria):**
 - **Onde começa a 1ª divisão:** no título ("First Division 1992", "Championship 1993", "First Division 1999/2000", "National Football Championship League", "National Premiership League", "First Division 2016"). De 2010/11 em diante, o topo repete os títulos num índice e vale o último dos 40 primeiros. Em 2010/11 e 2012, o "First Division" do índice é a 2ª divisão.

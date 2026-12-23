@@ -2836,3 +2836,24 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Libéria (LBR).
+
+## Recado de fim de coleta — eth-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `eth-1` (Campeonato Etíope), 80 edições de 1944 a 2025/26, 79 com campeão e 2019/20 sem campeão (anulada pela Covid-19); 5.175 jogos (todos da RSSSF; 19 decididos fora de campo, 19 só com o vencedor, 20 não jogados, 11 abandonados, 6 empates sem placar); 11.356 gols, 6 com autor; 0 cartões; 75 clubes, todos novos (71 da Etiópia e 4 da Eritreia); artilheiros em 4 anos (os de duas fontes, como no COD1-009). Fontes: RSSSF (lista de campeões, sem vice; as páginas de temporada: de 1944 a 1997 só alguns jogos soltos, a tabela de 1984 e as classificações incompletas de 1972 e 1994; a temporada inteira de 1997/98 em diante, menos 2000/01, 2005/06 e 2007/08, incompletas, e 2010/11 e 2011/12, só com a tabela), ogol (Campeonato da Etiópia: os jogos de 2015/16 a 2018/19 e de 2020/21 a 2025/26 e as finais de 1953 e 1997, para conferir: 2.462 de 2.478 casados), Wikipédia (a lista de campeões do artigo en, a de artilheiros do en e do pt, artigos de temporada de 2008/09 a 2024/25 como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Etiópia (eth-1): 80 edições, 5.175 jogos`).
+3. **Teste de carga:** `eth-1: 80 edições, 5175 jogos, 75 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `eth-1`; **país novo: ETH (Etiópia, CAF)**, criado pelo `competicao.json` (conferir a bandeira); **também ERI (Eritreia, CAF)**, criado pelo `paises.csv` do pacote, para os 4 clubes de Asmara e da Eritreia (Asmara Brewery, Embassoyra, Tele SC e Key Baher; decisão do Guilherme): conferir a bandeira;
+   - **temporadas**: ano civil de 1944 a 1997 (não há 1945, 1946 nem 1947) e duas metades de 1997/98 a 2025/26; o 1997 (o playoff) e o 1997/98 (a 1ª National League) são edições diferentes;
+   - **2 pontos por vitória até 1993**, 3 de 1994 em diante;
+   - **43 edições só com o campeão** (de 1948 a 1995); jogos incompletos em 1944, 1953, 1964, 1996 e 1997 (os poucos jogos dos playoffs), 2000/01, 2005/06 e 2007/08; só a tabela em 1984, 2010/11 e 2011/12; classificação incompleta da página em 1972 (só o saldo), 1994, 2000/01 (a tabela final, com uma linha que não soma), 2005/06 (só os 2 primeiros) e 2007/08 (25 clubes, só o saldo);
+   - **2019/20** sem campeão (a tabela da interrupção, 17 rodadas); **1991, 1992 e 2006/07** abandonados, com o título dado pela federação (em 2006/07 o Hawassa City fica em 1º, acima do Saint George, que tinha mais pontos na interrupção);
+   - **2024/25**: o Wolkite City, excluído depois de dois W.O., fica no fim da classificação com 0 jogos (os 18 jogos dele "não jogados").
+5. **Decisões tomadas:** escopo e as decisões do Guilherme (23/12, opção A em todas); pela mesma regra, fora o play-off de acesso e rebaixamento de 2020/21 e os 3 clubes de Tigré sem jogos; identidade pelas notas da lista e das páginas ("includes", "now called", "aka", "renamed"): Saint George = Brewery, Mekelakeya = Army = Mechal = Defence, Ethio Electric = Mebrat Hail = EELPA = EEPCO, Ethiopian Coffee = Ethio-Bunna, Ethiopia Medhin = Insurance, Commercial Bank of Ethiopia = Banks, Dire Dawa Railway = Medr Babur, Jimma Aba Jifar = Jimma City, Midre Genet Shire = Suhul Shire, Arba Minch City = Arba Minch Textile; juntados sem nota explícita o Police de 1984 e o Omedla, o Woldya City e o Woldia SC; o 3º de 1994 ("Textiles") sem identidade, como "Textiles (Etiópia)"; 2004/05 completa (a pesquisa a dava como incompleta); 1944 com a final "BMME bt Fortitudo" (só o vencedor). Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1944 a 1996 (só alguns soltos; de 1948 a 1995 quase só o campeão), parte de 2000/01, 2005/06 e 2007/08 e os jogos de 2010/11 e 2011/12; fonte que resolveria: o arquivo da Ethiopian Football Federation ou a imprensa de Addis Abeba (Ethiopian Herald, Addis Zemen); quase todos os autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 1999/00 (a tabela não fecha consigo mesma: 381 gols pró e 383 contra) e 2001/02 (Muger Cement e Ethiopia Medhin); 2006/07 (o jogo depois da tabela da interrupção e o campeão abaixo em pontos); 2000/01 (a linha do Wonji Sugar); 2010/11 e 2011/12 (a Wikipédia en difere em 6 e 10 linhas); a identidade do Police de 1984, do Woldya City, do Arba Minch Textile e do "Textiles" de 1994; o ogol, que chama o Jimma Aba Coffee de 2016/17 de "Jimma Aba Jifar" (o mesmo código 229511: cuidado com o escudo).
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Etiópia (ETH).
