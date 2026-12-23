@@ -1,0 +1,693 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+200001-0048,Lam Pak,Wan Hou In,24,,normal,RSSSF
+200001-0048,Lam Pak,Keong Tai,51,,normal,RSSSF
+200001-0048,Lam Pak,Keong Tai,75,,normal,RSSSF
+200001-0048,Lam Pak,Keong Tai,80,,normal,RSSSF
+200001-0048,Lam Pak,Che Chi Man,65,,normal,RSSSF
+200304-0010,Polícia de Segurança Pública,Cahu Koi Wá,,,normal,RSSSF
+200304-0010,Monte Carlo,Chiang Ioi,,,normal,RSSSF
+200304-0010,Monte Carlo,Chian Kin Hou,,,normal,RSSSF
+2005-0014,Polícia de Segurança Pública,Chong Kit Leong,47,,normal,RSSSF
+2005-0014,Monte Carlo,Ho Wai Tong,17,,normal,RSSSF
+2005-0017,Polícia de Segurança Pública,Ka Li Man,26,,penalti,RSSSF
+2005-0017,Polícia de Segurança Pública,Leong Cheng Peng,90,,normal,RSSSF
+200708-0001,Polícia de Segurança Pública,Cheung Kit Leung,78,,normal,RSSSF
+200708-0002,Lam Pak,Ung Chong Fai,52,,penalti,RSSSF
+200708-0002,Hoi Fan,Wong Ga Fuk,89,,normal,RSSSF
+200708-0003,Monte Carlo,Wamba,86,,normal,RSSSF
+200708-0004,Vong Chiu,Lei Fu Weng,1,,normal,RSSSF
+200708-0004,Vong Chiu,Chiu Chong Man,74,,normal,RSSSF
+200708-0004,Vá Luen,Choi Weng Sam,36,,normal,RSSSF
+200708-0004,Vá Luen,Choi Weng Sam,70,,normal,RSSSF
+200708-0005,Monte Carlo,Lee,,,normal,RSSSF
+200708-0005,Monte Carlo,Chung Wong Khan,42,,normal,RSSSF
+200708-0005,Monte Carlo,Gong Chen Ho,71,,normal,RSSSF
+200708-0005,MFA Development,Ung Kit San,,,normal,RSSSF
+200708-0005,MFA Development,Wong Wa Lun,41,,normal,RSSSF
+200708-0006,Hoi Fan,Hugo,10,,normal,RSSSF
+200708-0006,Hoi Fan,Hugo,68,,normal,RSSSF
+200708-0006,Hoi Fan,Vasco,62,,normal,RSSSF
+200708-0007,Lam Pak,Chan Chi Yeung,3,,normal,RSSSF
+200708-0007,Lam Pak,Chan Chi Yeung,6,,normal,RSSSF
+200708-0007,Lam Pak,Yeung Hei Ji,16,,normal,RSSSF
+200708-0007,Lam Pak,Yeung Hei Ji,83,,normal,RSSSF
+200708-0007,Lam Pak,Cheng Chi Man,42,,normal,RSSSF
+200708-0007,Lam Pak,Woo Yie Kin,50,,normal,RSSSF
+200708-0008,Polícia de Segurança Pública,Lei Fu Weng,17,,normal,RSSSF
+200708-0008,Polícia de Segurança Pública,Jiu Chong Man,,,normal,RSSSF
+200708-0008,Vong Chiu,Leong Lap Sam,3,,normal,RSSSF
+200708-0008,Vong Chiu,Leong Lap Sam,22,,normal,RSSSF
+200708-0008,Vong Chiu,Cheong Kit Leong,32,,normal,RSSSF
+200708-0013,Polícia de Segurança Pública,Cheong Kit Leong,53,,normal,RSSSF
+200708-0013,Lam Pak,Chong Fei,6,,normal,RSSSF
+200708-0013,Lam Pak,Chong Fei,56,,normal,RSSSF
+200708-0013,Lam Pak,Leong Hou Ka,25,,normal,RSSSF
+200708-0013,Lam Pak,Leong Hou Ka,62,,normal,RSSSF
+200708-0013,Lam Pak,Ieng Chi Pang,72,,normal,RSSSF
+200708-0014,Vong Chiu,Jorge Galeano,3,,normal,RSSSF
+200708-0015,Vá Luen,Lei Hoi Van,73,,normal,RSSSF
+200708-0015,Vá Luen,Ng Chi Leong,75,,normal,RSSSF
+200708-0015,MFA Development,Wong Wa Lun,19,,normal,RSSSF
+200708-0015,MFA Development,Wong Wa Lun,25,,normal,RSSSF
+200708-0015,MFA Development,Lam Ga Chun,90,,normal,RSSSF
+200708-0016,Monte Carlo,Chan Kin Seng,6,,normal,RSSSF
+200708-0016,Monte Carlo,Samiro,52,,normal,RSSSF
+200708-0016,Monte Carlo,Allison Brito,65,,normal,RSSSF
+200708-0016,Monte Carlo,Kong Seng Ho,90,2,normal,RSSSF
+200708-0017,Lam Pak,Iun Cheong Fai,9,,normal,RSSSF
+200708-0017,Lam Pak,Iun Cheong Fai,19,,normal,RSSSF
+200708-0017,Lam Pak,Iun Cheong Fai,29,,normal,RSSSF
+200708-0017,Lam Pak,Iun Cheong Fai,47,,normal,RSSSF
+200708-0017,Lam Pak,Iun Cheong Fai,59,,normal,RSSSF
+200708-0017,Lam Pak,Tseng Tak Hin,16,,normal,RSSSF
+200708-0017,Lam Pak,Ian Chi Pang,73,,normal,RSSSF
+200708-0018,MFA Development,Lei Chi Seng,70,,normal,RSSSF
+200708-0018,Vong Chiu,Iou Hok Man,5,,normal,RSSSF
+200708-0018,Vong Chiu,Iou Hok Man,78,,normal,RSSSF
+200708-0018,Vong Chiu,Jiu Lai Pang,35,,normal,RSSSF
+200708-0018,Vong Chiu,Iec Kim Pang,48,,normal,RSSSF
+200708-0019,Monte Carlo,Chan Kin Seng,7,,normal,RSSSF
+200708-0019,Monte Carlo,Chan Kin Seng,10,,normal,RSSSF
+200708-0019,Monte Carlo,Chan Kin Seng,36,,normal,RSSSF
+200708-0019,Monte Carlo,Alison Brito,32,,normal,RSSSF
+200708-0019,Monte Carlo,Lam Chiu Meng,45,,normal,RSSSF
+200708-0019,Monte Carlo,Chong Kun Khan,79,,normal,RSSSF
+200708-0022,Lam Pak,Iun Cheong Fai,20,,normal,RSSSF
+200708-0022,Lam Pak,Iun Cheong Fai,41,,normal,RSSSF
+200708-0022,Lam Pak,Iun Cheong Fai,49,,normal,RSSSF
+200708-0022,Lam Pak,Leong Hang,85,,normal,RSSSF
+200708-0022,Lam Pak,Leong Hang,89,,normal,RSSSF
+200708-0023,Vong Chiu,Iek Kin Pang,2,,normal,RSSSF
+200708-0023,Vong Chiu,Jiu Lai Pang,43,,normal,RSSSF
+200708-0023,Vong Chiu,Nwardou,81,,normal,RSSSF
+200708-0023,Vong Chiu,Hang Man,84,,normal,RSSSF
+200708-0023,Monte Carlo,Chan Pa Chun,87,,normal,RSSSF
+200708-0023,Monte Carlo,Oseas,90,,normal,RSSSF
+200708-0023,Monte Carlo,Chan Kin Seng,90,3,normal,RSSSF
+200708-0024,Hoi Fan,Leong Chong Chun,12,,normal,RSSSF
+200708-0024,Hoi Fan,Leong Chong Chun,,,normal,RSSSF
+200708-0024,Hoi Fan,Hugo Afonso,19,,normal,RSSSF
+200708-0024,Hoi Fan,Hugo Afonso,75,,normal,RSSSF
+200708-0025,MFA Development,Ien Kai Sung,80,,penalti,RSSSF
+200708-0025,Heng Tai,So Hoi Tim,26,,normal,RSSSF
+200708-0026,Monte Carlo,Kong Seng Ho,9,,normal,RSSSF
+200708-0026,Monte Carlo,Lam Chiu Meng,20,,normal,RSSSF
+200708-0026,Monte Carlo,Chan Kin Seng,24,,normal,RSSSF
+200708-0026,Monte Carlo,Chan Kin Seng,70,,normal,RSSSF
+200708-0026,Monte Carlo,Allison Brito,74,,normal,RSSSF
+200708-0026,Lam Pak,Iun Cheong Fai,37,,penalti,RSSSF
+200708-0027,Hoi Fan,Hugo,27,,normal,RSSSF
+200708-0028,Vá Luen,Choi Weng,57,,normal,RSSSF
+200708-0028,Vá Luen,Lei Hoi Fat,90,3,normal,RSSSF
+200708-0029,Vong Chiu,Lei Fu Weng,17,,normal,RSSSF
+200708-0030,Lam Pak,Iun Cheong Fai,47,,normal,RSSSF
+200708-0030,Lam Pak,Iun Cheong Fai,66,,normal,RSSSF
+200708-0031,Monte Carlo,Nuno Peres,5,,normal,RSSSF
+200708-0031,Monte Carlo,Nuno Peres,39,,normal,RSSSF
+200708-0031,Monte Carlo,Nuno Peres,59,,normal,RSSSF
+200708-0031,Monte Carlo,Nuno Peres,65,,normal,RSSSF
+200708-0031,Monte Carlo,Nuno Peres,71,,normal,RSSSF
+200708-0031,Monte Carlo,Alison Brito,12,,normal,RSSSF
+200708-0031,Monte Carlo,Chan Kin Seng,34,,normal,RSSSF
+200708-0031,Heng Tai,Cheng Ka Wai,60,,normal,RSSSF
+200708-0031,Heng Tai,Cheng Ka Wai,,,normal,RSSSF
+200708-0032,Polícia de Segurança Pública,Cheong Kit Pang,47,,normal,RSSSF
+200708-0032,Polícia de Segurança Pública,Cheong Kit Pang,62,,normal,RSSSF
+200708-0033,Vong Chiu,Jorge Galeano,90,,normal,RSSSF
+200708-0034,Lam Pak,Ion Hei Chi,84,,normal,RSSSF
+200708-0035,Heng Tai,Souza,90,,normal,RSSSF
+200708-0035,Hoi Fan,Vasco,,,normal,RSSSF
+200708-0035,Hoi Fan,Chan Chon Weng,57,,normal,RSSSF
+200708-0036,Monte Carlo,Alison Brito,41,,normal,RSSSF
+200708-0036,Monte Carlo,Alison Brito,51,,normal,RSSSF
+200708-0036,Monte Carlo,Alison Brito,60,,normal,RSSSF
+200708-0041,Lam Pak,Ieng Hei Chi,46,,normal,RSSSF
+200708-0041,Lam Pak,Leong Hong,51,,normal,RSSSF
+200708-0042,Vong Chiu,Iu Hok Man,20,,normal,RSSSF
+200708-0042,Vong Chiu,Iu Hok Man,39,,normal,RSSSF
+200708-0042,Vong Chiu,Sin Ka Iu,42,,normal,RSSSF
+200708-0042,Vong Chiu,Cheang Kin Man,77,,normal,RSSSF
+200708-0043,MFA Development,Lei Ka Ho,89,,normal,RSSSF
+200708-0043,Vá Luen,Sousa,28,,normal,RSSSF
+200708-0043,Vá Luen,Cheng Mao Weng,48,,normal,RSSSF
+200708-0043,Vá Luen,Cheng Mao Weng,90,,normal,RSSSF
+200708-0043,Vá Luen,Choi Weng Sang,71,,normal,RSSSF
+200708-0043,Vá Luen,Kuok Kin Lung,73,,normal,RSSSF
+200708-0044,Monte Carlo,Chan Kin Seng,3,,normal,RSSSF
+200708-0044,Monte Carlo,Chan Kin Seng,46,,normal,RSSSF
+200708-0044,Monte Carlo,Lam Chiu Meng,10,,normal,RSSSF
+200708-0044,Monte Carlo,Tseung Wai Keong,68,,normal,RSSSF
+200708-0044,Monte Carlo,Kong Ching Ho,74,,normal,RSSSF
+200708-0045,Lam Pak,Ian Chi Pang,15,,normal,RSSSF
+200708-0045,Lam Pak,Leong Hong,39,,normal,RSSSF
+200708-0045,Lam Pak,Iun Cheong Fai,58,,normal,RSSSF
+200708-0045,Lam Pak,Iun Cheong Fai,71,,normal,RSSSF
+200708-0045,Lam Pak,Hou U Kin,77,,normal,RSSSF
+200708-0045,Lam Pak,Hou U Kin,87,,normal,RSSSF
+200708-0045,Heng Tai,DéDé,69,,normal,RSSSF
+200708-0046,Vong Chiu,Iu Hok Man,14,,normal,RSSSF
+200708-0046,Vong Chiu,Iu Hok Man,17,,normal,RSSSF
+200708-0046,MFA Development,Lei Chi Seng,38,,normal,RSSSF
+200708-0046,MFA Development,Lei Chi Seng,90,,normal,RSSSF
+200708-0046,MFA Development,Lei Chi Seng,90,3,normal,RSSSF
+200708-0047,Monte Carlo,Alsion Brito,39,,normal,RSSSF
+200708-0047,Monte Carlo,Alsion Brito,47,,normal,RSSSF
+200708-0047,Monte Carlo,Samiro Soares,63,,normal,RSSSF
+200708-0048,Polícia de Segurança Pública,Zao Wai Chi,87,,normal,RSSSF
+200708-0048,Hoi Fan,Fok Iao Leng,45,,normal,RSSSF
+200708-0048,Hoi Fan,Fok Iao Leng,64,,normal,RSSSF
+200708-0049,Monte Carlo,Allison Brito,17,,normal,RSSSF
+200708-0049,Monte Carlo,Chan Pa Chun,35,,normal,RSSSF
+200708-0049,Monte Carlo,Chan Kin Seng,72,,normal,RSSSF
+200708-0049,Monte Carlo,Chan Kin Seng,90,,normal,RSSSF
+200708-0051,Heng Tai,Mandinho,27,,normal,RSSSF
+200708-0051,Polícia de Segurança Pública,Ho Kin Tong,24,,normal,RSSSF
+200708-0051,Polícia de Segurança Pública,Sou Chi Kin,33,,normal,RSSSF
+200708-0051,Polícia de Segurança Pública,Zhou Kow Wa,72,,normal,RSSSF
+200708-0052,MFA Development,Lei Chi Seng,31,,normal,RSSSF
+200708-0052,Lam Pak,Iun Cheong Fai,56,,normal,RSSSF
+200708-0052,Lam Pak,Cheong Tak Kin,75,,normal,RSSSF
+200708-0054,Polícia de Segurança Pública,Leong Lap Sam,41,,normal,RSSSF
+200708-0054,Vá Luen,Chen Ma Wen,75,,normal,RSSSF
+200708-0055,Lam Pak,Iun Cheong Fai,26,,normal,RSSSF
+200708-0055,Lam Pak,Ion Hei Chi,90,,normal,RSSSF
+200708-0055,Monte Carlo,Kong Cheng Ho,25,,normal,RSSSF
+200708-0055,Monte Carlo,Allison Brito,65,,normal,RSSSF
+200708-0056,Vong Chiu,Chiu Lai Pang,35,,penalti,RSSSF
+200708-0056,Vong Chiu,Hoi Wai Cheong,40,,normal,RSSSF
+200708-0056,Hoi Fan,Fok Iat Leng,20,,penalti,RSSSF
+200708-0056,Hoi Fan,Wu Kam Fai,52,,normal,RSSSF
+2009-0001,MFA Development,Chong Chi Chio,18,,normal,RSSSF
+2009-0001,MFA Development,Chong Chi Chio,24,,normal,RSSSF
+2009-0002,Vong Chiu,Sit Kuok Hou,68,,normal,RSSSF
+2009-0002,Lam Pak,Mok Kin Fong,14,,normal,RSSSF
+2009-0002,Lam Pak,Cheng Tak Kin,27,,normal,RSSSF
+2009-0002,Lam Pak,Chieng Hui,73,,normal,RSSSF
+2009-0002,Lam Pak,Chieng Hui,75,,normal,RSSSF
+2009-0002,Lam Pak,Chieng Hui,77,,normal,RSSSF
+2009-0002,Lam Pak,Chieng Hui,90,,normal,RSSSF
+2009-0003,Hong Lok,Lei Weng Kit,90,,normal,RSSSF
+2009-0003,Hoi Fan,Lai Tek Meng,30,,normal,RSSSF
+2009-0003,Hoi Fan,Vong Ka Fu,42,,normal,RSSSF
+2009-0003,Hoi Fan,Kwok Siu Tin,60,,normal,RSSSF
+2009-0004,Ka I,Hugo Afonso,70,,normal,RSSSF
+2009-0005,Lam Pak,Ieng Ioi,76,,normal,RSSSF
+2009-0007,Hoi Fan,Lai Tek Meng,73,,normal,RSSSF
+2009-0007,Hoi Fan,Sze Meng Wa,90,,normal,RSSSF
+2009-0009,MFA Development,Loi Wai Hong,46,,normal,RSSSF
+2009-0009,MFA Development,Chong Chi Chio,53,,normal,RSSSF
+2009-0009,Hong Lok,Lei Weng Kit,73,,normal,RSSSF
+2009-0011,Polícia de Segurança Pública,Chau Koi Wa,33,,normal,RSSSF
+2009-0011,Polícia de Segurança Pública,Herculano Monteiro Soares,65,,normal,RSSSF
+2009-0012,Lam Pak,Chiang Ka Chon,61,,normal,RSSSF
+2009-0013,Ka I,Chan Kin Seng,90,,normal,RSSSF
+2009-0013,MFA Development,Chao Wai Hou,66,,normal,RSSSF
+2009-0014,Lam Pak,Chieng Hui,10,,normal,RSSSF
+2009-0014,Lam Pak,Chieng Hui,14,,normal,RSSSF
+2009-0014,Lam Pak,Chieng Hui,40,,normal,RSSSF
+2009-0014,Lam Pak,Geofredo de Sousa Cheung,37,,normal,RSSSF
+2009-0014,Lam Pak,Boakye Kwesi,51,,normal,RSSSF
+2009-0014,Lam Pak,Plíneo Tomas Vong de Souza,68,,normal,RSSSF
+2009-0016,Vong Chiu,Idris Abdullah Oshioke,82,,normal,RSSSF
+2009-0017,MFA Development,Hou Man Hou,44,,normal,RSSSF
+2009-0017,MFA Development,Hou Man Hou,74,,normal,RSSSF
+2009-0017,MFA Development,Sio Ka Un,90,,normal,RSSSF
+2009-0018,Polícia de Segurança Pública,Herculano Monteiro Soares,12,,normal,RSSSF
+2009-0019,Artilheiros,Fousseyni Tangar,55,,normal,RSSSF
+2009-0019,Ka I,Chan Kin Seng,4,,normal,RSSSF
+2009-0019,Ka I,Chan Kin Seng,11,,normal,RSSSF
+2009-0019,Ka I,Kong Cheng Hou,44,,normal,RSSSF
+2009-0020,Lam Pak,Plíneo Tomas Vong de Souza,32,,normal,RSSSF
+2009-0020,Lam Pak,Chieng Hui,85,,normal,RSSSF
+2009-0021,Ka I,Iek Kim Pang,29,,normal,RSSSF
+2009-0021,Ka I,Ngai Wai Peng,60,,normal,RSSSF
+2009-0021,Vong Chiu,Nwaorou Ibe Christopher,70,,normal,RSSSF
+2009-0022,MFA Development,Lee Keng Pan,10,,penalti,RSSSF
+2009-0023,Lam Pak,Mok Kin Fong,10,,normal,RSSSF
+2009-0023,Lam Pak,Mok Kin Fong,35,,normal,RSSSF
+2009-0023,Lam Pak,Mok Kin Fong,50,,normal,RSSSF
+2009-0023,Lam Pak,Mok Kin Fong,85,,normal,RSSSF
+2009-0023,Lam Pak,Che Chi Man,17,,normal,RSSSF
+2009-0023,Lam Pak,Che Chi Man,86,,normal,RSSSF
+2009-0023,Lam Pak,Chieng Hui,33,,normal,RSSSF
+2009-0023,Lam Pak,Chieng Hui,45,,normal,RSSSF
+2009-0023,Lam Pak,Plíneo Tomas Vong de Souza,38,,normal,RSSSF
+2009-0023,Lam Pak,Kou Chon Seng,90,,normal,RSSSF
+2009-0025,Polícia de Segurança Pública,Chau Koi Wa,81,,normal,RSSSF
+2009-0026,Lam Pak,Iun Chong Fai,30,,normal,RSSSF
+2009-0026,Lam Pak,Ieng Ioi,57,,normal,RSSSF
+2009-0026,Lam Pak,John Boakye Kwesi,,,normal,RSSSF
+2009-0026,MFA Development,Tam Ah Fook,12,,normal,RSSSF
+2009-0027,Artilheiros,Lau Ting Sun,23,,normal,RSSSF
+2009-0027,Artilheiros,Lau Ting Sun,51,,normal,RSSSF
+2009-0027,Artilheiros,Wen Xia Ming,90,,normal,RSSSF
+2009-0028,Hoi Fan,Ian Chi Ioi,,,normal,RSSSF
+2009-0028,Hoi Fan,Kuok Iao Chio,63,,normal,RSSSF
+2009-0028,Ka I,Ito Dan,,,normal,RSSSF
+2009-0028,Ka I,Chan Pak Chun,59,,normal,RSSSF
+2009-0028,Ka I,Chan Pak Chun,71,,normal,RSSSF
+2009-0028,Ka I,Ho Hai Fai,69,,normal,RSSSF
+2009-0029,Hoi Fan,Lai Tek Meng,4,,normal,RSSSF
+2009-0029,Hoi Fan,Lai Tek Meng,73,,normal,RSSSF
+2009-0029,Hoi Fan,Fan Wong Wai,88,,normal,RSSSF
+2009-0029,Hong Lok,Ng Siu Hang,50,,normal,RSSSF
+2009-0030,Artilheiros,Yang Peng Feng,50,,normal,RSSSF
+2009-0030,MFA Development,Ho Man Hou,85,,normal,RSSSF
+2009-0031,Lam Pak,John Boakye Kwesi,43,,normal,RSSSF
+2009-0031,Lam Pak,Plíneo Tomas Vong de Souza,73,,normal,RSSSF
+2009-0031,Lam Pak,Kou Chon Seng,78,,normal,RSSSF
+2009-0031,Vong Chiu,Coulibaly Bourahima,55,,normal,RSSSF
+2009-0032,Ka I,Ito Dan,53,,normal,RSSSF
+2009-0032,Ka I,Ito Dan,90,,normal,RSSSF
+2009-0032,Ka I,Chan Kin Seng,63,,normal,RSSSF
+2009-0033,Ka I,Chan Kin,1,,normal,RSSSF
+2009-0033,Ka I,Chun Pak Chun,13,,normal,RSSSF
+2009-0033,Ka I,Ito Dan,38,,normal,RSSSF
+2009-0033,Ka I,Lao Pak Kin,65,,normal,RSSSF
+2009-0034,MFA Development,Hou Man Hou,65,,normal,RSSSF
+2009-0034,MFA Development,Hou Man Hou,77,,normal,RSSSF
+2009-0034,MFA Development,Hou Man Hou,88,,normal,RSSSF
+2009-0034,Hoi Fan,Fan Weng Wei,80,,normal,RSSSF
+2009-0035,Vong Chiu,Sit Kuok Hou,22,,normal,RSSSF
+2009-0035,Vong Chiu,Abdullai Idris,,,normal,RSSSF
+2009-0035,Artilheiros,Wen Xia Ming,26,,normal,RSSSF
+2009-0035,Artilheiros,Wen Xia Ming,,,normal,RSSSF
+2009-0035,Artilheiros,Wen Xia Ming,41,,normal,RSSSF
+2009-0035,Artilheiros,Yang Peng Feng,63,,normal,RSSSF
+2009-0035,Artilheiros,Yang Peng Feng,77,,normal,RSSSF
+2009-0035,Artilheiros,Yang Peng Feng,81,,normal,RSSSF
+2009-0036,Polícia de Segurança Pública,Lam Man Leong,24,,normal,RSSSF
+2009-0036,Lam Pak,Lam Kin Meng,82,,normal,RSSSF
+2009-0036,Lam Pak,Lam Kin Meng,89,,normal,RSSSF
+2009-0040,Ka I,Cheong Kun Kan,6,,normal,RSSSF
+2009-0040,Ka I,Chan Kin,61,,normal,RSSSF
+2009-0040,Lam Pak,Geofredo de Sousa,21,,normal,RSSSF
+2009-0041,Polícia de Segurança Pública,Leong Lap San,39,,normal,RSSSF
+2009-0041,Polícia de Segurança Pública,Ho Kin Tong,43,,normal,RSSSF
+2009-0041,Polícia de Segurança Pública,Herculano Monteiro Soares,74,,normal,RSSSF
+2009-0041,Polícia de Segurança Pública,Herculano Monteiro Soares,79,,normal,RSSSF
+2009-0041,Hoi Fan,Mok Chi Weng,23,,normal,RSSSF
+2009-0042,Vong Chiu,Lao Wang Tou,4,,normal,RSSSF
+2009-0042,Vong Chiu,Lao Wang Tou,67,,normal,RSSSF
+2009-0042,Vong Chiu,Sin Ka Yu,18,,normal,RSSSF
+2009-0042,Vong Chiu,Bourahima Koulibaly,51,,normal,RSSSF
+2009-0042,Vong Chiu,Bourahima Koulibaly,86,,normal,RSSSF
+2009-0042,Vong Chiu,Abdullai Idris,79,,normal,RSSSF
+2009-0042,Hong Lok,Lei Weng Kit,63,,normal,RSSSF
+2009-0043,MFA Development,Lee Keng Pang,23,,normal,RSSSF
+2009-0043,Ka I,Chan Kin Seng,40,,normal,RSSSF
+2009-0043,Ka I,Chan Kin Seng,56,,normal,RSSSF
+2009-0056,Lam Pak,Iun Cheong Fai,30,,normal,RSSSF
+2009-0056,Lam Pak,Iun Cheong Fai,81,,normal,RSSSF
+2009-0056,Lam Pak,Cheong Hui,51,,normal,RSSSF
+2009-0056,Lam Pak,Chan Yeung,88,,normal,RSSSF
+2011-0001,FC Porto de Macau,Marquinhos,36,,normal,RSSSF
+2011-0001,Monte Carlo,Paulo Cheang,14,,normal,RSSSF
+2011-0002,Polícia de Segurança Pública,Herculano Monteiro Soares,89,,normal,RSSSF
+2011-0003,Hong Ngai,Chan Hou Wan,77,,normal,RSSSF
+2011-0003,Lam Pak,Vernon Wong,12,,normal,RSSSF
+2011-0003,Lam Pak,Hou Man Hou,17,,normal,RSSSF
+2011-0003,Lam Pak,Hou Man Hou,88,,normal,RSSSF
+2011-0003,Lam Pak,Lin Lei Yi,52,,normal,RSSSF
+2011-0003,Lam Pak,Lin Lei Yi,55,,normal,RSSSF
+2011-0003,Lam Pak,Lin Lei Yi,86,,normal,RSSSF
+2011-0004,MFA Development,Cheong Kin Cheong,10,,normal,RSSSF
+2011-0004,MFA Development,Leong Ka Hang,32,,normal,RSSSF
+2011-0004,MFA Development,Leong Ka Hang,44,,normal,RSSSF
+2011-0004,MFA Development,Choi Chan In,55,,normal,RSSSF
+2011-0007,MFA Development,Leong Ka Hang,6,,normal,RSSSF
+2011-0007,MFA Development,Leong Ka Hang,16,,normal,RSSSF
+2011-0007,Hoi Fan,Un Tak Ian,18,,normal,RSSSF
+2011-0008,FC Porto de Macau,Éder Arruda,22,,normal,RSSSF
+2011-0008,FC Porto de Macau,Éder Arruda,41,,normal,RSSSF
+2011-0008,FC Porto de Macau,Éder Arruda,90,,normal,RSSSF
+2011-0008,Artilheiros,Gao Jia Liang,32,,normal,RSSSF
+2011-0008,Artilheiros,Gao Jia Liang,63,,normal,RSSSF
+2011-0008,Artilheiros,Gao Jia Liang,73,,normal,RSSSF
+2011-0009,Lam Ieng,Lam Ka Chon,60,,normal,RSSSF
+2011-0009,Lam Pak,Vernon Wong,42,,normal,RSSSF
+2011-0009,Lam Pak,Vernon Wong,46,,normal,RSSSF
+2011-0009,Lam Pak,Vernon Wong,80,,normal,RSSSF
+2011-0009,Lam Pak,Che Chi Man,50,,normal,RSSSF
+2011-0010,Hong Ngai,Chan Iu Kau,18,,normal,RSSSF
+2011-0010,Hong Ngai,Mak Ka Chon,54,,normal,RSSSF
+2011-0010,Ka I,Christopher Nwardou,19,,normal,RSSSF
+2011-0010,Ka I,William Gomes,28,,normal,RSSSF
+2011-0010,Ka I,William Gomes,81,,normal,RSSSF
+2011-0010,Ka I,Chan Him,44,,normal,RSSSF
+2011-0010,Ka I,Lao Pak Kin,50,,normal,RSSSF
+2011-0010,Ka I,Alex Sampaio,90,,normal,RSSSF
+2014-0001,Benfica de Macau,Bruno Martinho,65,,normal,Wikipédia
+2014-0002,Lai Chi,Can Tin Lok,54,,normal,Wikipédia
+2014-0002,Lai Chi,Au Ip Nam,63,,normal,Wikipédia
+2014-0002,Lai Chi,Au Ip Nam,88,,normal,Wikipédia
+2014-0002,Lai Chi,Pang Chi Hang,70,,normal,Wikipédia
+2014-0003,Sporting de Macau,Bruno Logo,35,,normal,Wikipédia
+2014-0003,Sporting de Macau,Luis Carlos Pereira Ferreira,39,,penalti,Wikipédia
+2014-0004,Must IPO,Aureo Neto,32,,normal,Wikipédia
+2014-0004,Must IPO,Aureo Neto,83,,normal,Wikipédia
+2014-0004,Must IPO,Diego Silva Patriota,45,,penalti,Wikipédia
+2014-0004,Must IPO,Cheong Kin Chong,50,,normal,Wikipédia
+2014-0005,Sporting de Macau,Alexandre Matos,14,,normal,Wikipédia
+2014-0005,Sporting de Macau,Rodrigo Veloso Ferreira,80,,normal,Wikipédia
+2014-0007,Kei Lun,Zhao Jian,61,,normal,Wikipédia
+2014-0007,Kei Lun,Chang Gaohang,66,,normal,Wikipédia
+2014-0007,Must IPO,Mayckol Savinio,5,,normal,Wikipédia
+2014-0007,Must IPO,Mayckol Savinio,50,,normal,Wikipédia
+2014-0007,Must IPO,Mayckol Savinio,73,,normal,Wikipédia
+2014-0007,Must IPO,Diego Silva Patriota,45,,normal,Wikipédia
+2014-0007,Must IPO,Cheong Kin Chong,72,,normal,Wikipédia
+2014-0007,Must IPO,Cheong Kin Chong,90,,normal,Wikipédia
+2014-0007,Must IPO,Chu Su Cheok,80,,normal,Wikipédia
+2014-0008,Polícia de Segurança Pública,Hoi Wai Tong,43,,normal,Wikipédia
+2014-0008,Monte Carlo,Rafael Medeiros,39,,normal,Wikipédia
+2014-0009,Ka I,Gustavo Roberto Xavier de Oliveira,8,,normal,Wikipédia
+2014-0009,Ka I,Ho Man Hou,30,,normal,Wikipédia
+2014-0009,Ka I,Lee Keng Pan,44,,normal,Wikipédia
+2014-0009,Ka I,Christopher Nwaorou Ibe,50,,normal,Wikipédia
+2014-0009,Ka I,Agues Alison Brito,90,2,normal,Wikipédia
+2014-0009,Lai Chi,Kong Hou Chi,3,,normal,Wikipédia
+2014-0010,MFA Development,Ho Ka Seng,38,,normal,Wikipédia
+2014-0011,Benfica de Macau,Mario De Almeida,33,,normal,Wikipédia
+2014-0011,Monte Carlo,Francisco Rodrigo,31,,penalti,Wikipédia
+2014-0011,Monte Carlo,Francisco Falcao,74,,normal,Wikipédia
+2014-0012,Sporting de Macau,Antonio Lobo,68,,normal,Wikipédia
+2014-0012,Sporting de Macau,Antonio Lobo,72,,normal,Wikipédia
+2014-0012,Sporting de Macau,Luis Carlos Pereira Ferreira,75,,normal,Wikipédia
+2014-0013,Polícia de Segurança Pública,Leong Chan Pong,16,,normal,Wikipédia
+2014-0013,Polícia de Segurança Pública,Un Tak Ian,58,,normal,Wikipédia
+2014-0013,Kei Lun,Cai Haojian,90,,normal,Wikipédia
+2014-0014,Lai Chi,Au Ip Nam,81,,normal,Wikipédia
+2014-0014,Must IPO,Cheong Kin Cheong,42,,normal,Wikipédia
+2014-0014,Must IPO,Diego Silva Patriota,66,,normal,Wikipédia
+2014-0014,Must IPO,Mayckol Savino,69,,normal,Wikipédia
+2014-0014,Must IPO,Mayckol Savino,90,,normal,Wikipédia
+2014-0015,Ka I,Ho Man Hou,80,,normal,Wikipédia
+2014-0015,Monte Carlo,Braz Anderson Cardona Fernandes,5,,normal,Wikipédia
+2014-0015,Monte Carlo,Braz Anderson Cardona Fernandes,71,,normal,Wikipédia
+2014-0016,Benfica de Macau,Jose Luis Da Cruz,5,,normal,Wikipédia
+2014-0016,Benfica de Macau,Lei Kam Hong,64,,normal,Wikipédia
+2014-0016,Benfica de Macau,Filipe Duarde,82,,normal,Wikipédia
+2014-0017,Ka I,Vernon,90,,normal,Wikipédia
+2014-0018,Monte Carlo,Rodrigo Francisco do Carmo,16,,normal,Wikipédia
+2014-0018,Monte Carlo,Rodrigo Francisco do Carmo,24,,normal,Wikipédia
+2014-0018,Monte Carlo,Rodrigo Francisco do Carmo,43,,normal,Wikipédia
+2014-0018,Monte Carlo,Rafael Francisco de Medeiros,18,,penalti,Wikipédia
+2014-0018,Monte Carlo,Leong Ka Hang,35,,normal,Wikipédia
+2014-0018,Monte Carlo,Leong Ka Hang,39,,normal,Wikipédia
+2014-0018,Monte Carlo,Leong Ka Hang,85,,normal,Wikipédia
+2014-0018,Monte Carlo,Júlio César Tavares de Souza,69,,normal,Wikipédia
+2014-0018,Monte Carlo,Júlio César Tavares de Souza,78,,normal,Wikipédia
+2014-0018,Monte Carlo,Chao Wai Fong,87,,normal,Wikipédia
+2014-0019,Lai Chi,Pang Chi Hang,49,,normal,Wikipédia
+2014-0019,Sporting de Macau,Bruno António Lobo Brito,17,,normal,Wikipédia
+2014-0019,Sporting de Macau,Bruno António Lobo Brito,84,,normal,Wikipédia
+2014-0019,Sporting de Macau,Luis Carlos Pereira Ferreira,39,,normal,Wikipédia
+2014-0019,Sporting de Macau,Luis Carlos Pereira Ferreira,58,,normal,Wikipédia
+2014-0020,Benfica de Macau,William Carlos,10,,normal,Wikipédia
+2014-0020,Benfica de Macau,William Carlos,13,,normal,Wikipédia
+2014-0020,Benfica de Macau,William Carlos,61,,normal,Wikipédia
+2014-0020,Benfica de Macau,William Carlos,64,,normal,Wikipédia
+2014-0020,Benfica de Macau,Lei Kam Hong,16,,normal,Wikipédia
+2014-0020,Benfica de Macau,Bruno Guilherme Silva Martinho,35,,normal,Wikipédia
+2014-0020,Benfica de Macau,Bruno Guilherme Silva Martinho,41,,normal,Wikipédia
+2014-0020,Benfica de Macau,Bruno Guilherme Silva Martinho,46,,normal,Wikipédia
+2014-0020,Benfica de Macau,Fabrício Araújo Lima,47,,normal,Wikipédia
+2014-0020,Benfica de Macau,Pak Chun Chan,49,,normal,Wikipédia
+2014-0020,Benfica de Macau,Edgar Jesus Pereira Oliveira Teixeira,59,,normal,Wikipédia
+2014-0021,Monte Carlo,Leong Ka Hang,2,,normal,Wikipédia
+2014-0021,Monte Carlo,Chan Man,13,,normal,Wikipédia
+2014-0021,Monte Carlo,Francisco Falcao de Marins,24,,normal,Wikipédia
+2014-0021,Monte Carlo,Rafael Francisco de Medeiros,32,,normal,Wikipédia
+2014-0021,Monte Carlo,Rodrigo Francisco do Carmo,65,,normal,Wikipédia
+2014-0021,Monte Carlo,Rodrigo Francisco do Carmo,82,,normal,Wikipédia
+2014-0021,Kei Lun,Lei Ka Wa,88,,normal,Wikipédia
+2014-0023,Ka I,Alison Brito,13,,normal,Wikipédia
+2014-0023,Ka I,Alison Brito,71,,normal,Wikipédia
+2014-0023,Ka I,Gustavo Roberto Xavier De Oliveira,15,,penalti,Wikipédia
+2014-0023,Ka I,Gustavo Roberto Xavier De Oliveira,82,,normal,Wikipédia
+2014-0023,Ka I,Adilson Sousa Da Silva,40,,normal,Wikipédia
+2014-0023,Ka I,Adilson Sousa Da Silva,51,,normal,Wikipédia
+2014-0023,Ka I,Adilson Sousa Da Silva,60,,normal,Wikipédia
+2014-0023,Ka I,Carlos Reginaldo da Silva,45,,normal,Wikipédia
+2014-0023,Ka I,Lee Keng Pan,49,,normal,Wikipédia
+2014-0023,Ka I,Christopher Ibe Nwaorou,78,,normal,Wikipédia
+2014-0024,Lai Chi,Tam Kai Hong,77,,normal,Wikipédia
+2014-0024,Polícia de Segurança Pública,William Shek,50,,normal,Wikipédia
+2014-0024,Polícia de Segurança Pública,Leong Lap San,86,,penalti,Wikipédia
+2014-0025,Benfica de Macau,Bruno Guilherme de Silva Martinho,4,,normal,Wikipédia
+2014-0025,Benfica de Macau,Pak Chun Chan,8,,normal,Wikipédia
+2014-0025,Benfica de Macau,Fabrício Araújo Lima,18,,normal,Wikipédia
+2014-0025,Benfica de Macau,Fabrício Araújo Lima,29,,normal,Wikipédia
+2014-0025,Benfica de Macau,Filipe Miguel Cordeiro Duarte,33,,normal,Wikipédia
+2014-0025,Benfica de Macau,Filipe Miguel Cordeiro Duarte,51,,normal,Wikipédia
+2014-0025,Benfica de Macau,Nicholas Torrão,45,,normal,Wikipédia
+2014-0025,Benfica de Macau,William Carlos,58,,normal,Wikipédia
+2014-0025,Benfica de Macau,William Carlos,62,,normal,Wikipédia
+2014-0026,MFA Development,Kuan Io Lo,40,,normal,Wikipédia
+2014-0026,MFA Development,Lo Ka Hou,50,,normal,Wikipédia
+2014-0026,MFA Development,Ho Ka Seng,64,,penalti,Wikipédia
+2014-0026,MFA Development,Mok Koi Hei,79,,normal,Wikipédia
+2014-0026,Kei Lun,Wong Ka Wai,23,,normal,Wikipédia
+2014-0026,Kei Lun,Wong Ka Wai,51,,normal,Wikipédia
+2014-0026,Kei Lun,Chan Kin Seng,80,,normal,Wikipédia
+2014-0027,Must IPO,Mayckol Savino,25,,normal,Wikipédia
+2014-0027,Polícia de Segurança Pública,Leong Chon Kit,15,,normal,Wikipédia
+2014-0028,Ka I,Kim Young-Bin,17,,normal,Wikipédia
+2014-0028,Sporting de Macau,Bruno António Lobo Brito,72,,normal,Wikipédia
+2014-0029,Sporting de Macau,Rodrigo Ferreira Veloso,42,,normal,Wikipédia
+2014-0030,Benfica de Macau,Bruno Guilherme Silva Martinho,15,,normal,Wikipédia
+2014-0030,Benfica de Macau,William Carlos,40,,normal,Wikipédia
+2014-0030,Benfica de Macau,Nicholas Torrão,72,,normal,Wikipédia
+2014-0031,Monte Carlo,Anderson Cardona Fernandes Braz,23,,normal,Wikipédia
+2014-0031,Monte Carlo,Rodrigo Francisco do Carmo,87,,normal,Wikipédia
+2014-0032,Ka I,Ho Man Hou,53,,normal,Wikipédia
+2014-0032,Ka I,Kim Young-Bin,68,,normal,Wikipédia
+2014-0032,Ka I,Kim Young-Bin,79,,normal,Wikipédia
+2014-0032,Ka I,Carlos Reginaldo da Silva,90,,normal,Wikipédia
+2014-0032,Kei Lun,Yougeng Hu,71,,normal,Wikipédia
+2014-0033,Monte Carlo,Leong Ka Hang,78,,normal,Wikipédia
+2014-0034,Lai Chi,Cheok Ka Fai,12,,normal,Wikipédia
+2014-0034,Lai Chi,Pun Keng Lam,32,,normal,Wikipédia
+2014-0035,Benfica de Macau,Alves Vinicio de Jesus Morais,56,,normal,Wikipédia
+2014-0035,Benfica de Macau,William,76,,penalti,Wikipédia
+2014-0035,Benfica de Macau,Nicholas Torrão,83,,penalti,Wikipédia
+2014-0036,Ka I,Alison Brito,85,,normal,Wikipédia
+2014-0036,Polícia de Segurança Pública,Choi Tak Seng,61,,normal,Wikipédia
+2014-0037,Benfica de Macau,Alves Vinicio de Jesus Morais,31,,normal,Wikipédia
+2014-0037,Benfica de Macau,Alves Vinicio de Jesus Morais,60,,normal,Wikipédia
+2014-0037,Benfica de Macau,Filipe Miguel Cordeiro Duarte,44,,normal,Wikipédia
+2014-0038,Lai Chi,Chi Hang Pang,2,,normal,Wikipédia
+2014-0038,Lai Chi,Chi Hang Pang,21,,normal,Wikipédia
+2014-0038,Lai Chi,Chi Hang Pang,41,,normal,Wikipédia
+2014-0038,Lai Chi,Chi Hang Pang,65,,normal,Wikipédia
+2014-0038,Lai Chi,Tin Lok Chan,24,,normal,Wikipédia
+2014-0039,Must IPO,Eduardo Antonio Pedro Tong,47,,normal,Wikipédia
+2014-0039,Must IPO,Mayckol Savino,52,,normal,Wikipédia
+2014-0039,Must IPO,Mayckol Savino,63,,normal,Wikipédia
+2014-0039,Must IPO,Kin Chong Cheong,77,,normal,Wikipédia
+2014-0040,Monte Carlo,Braz Anderson Cardona Fernandes,48,,normal,Wikipédia
+2014-0040,Monte Carlo,Leong Ka Hang,90,,normal,Wikipédia
+2014-0040,Sporting de Macau,Bruno António Lobo Brito,47,,normal,Wikipédia
+2014-0040,Sporting de Macau,Bruno António Lobo Brito,70,,normal,Wikipédia
+2014-0040,Sporting de Macau,Edgar Miguel Souza e Silva,52,,normal,Wikipédia
+2014-0040,Sporting de Macau,Gaspard Laplaine,58,,normal,Wikipédia
+2014-0040,Sporting de Macau,Alexandre Raposo de Matos,67,,normal,Wikipédia
+2014-0041,Benfica de Macau,Bruno Guilherme de Silva Martinho,22,,penalti,Wikipédia
+2014-0043,Monte Carlo,Leong Ka Hang,11,,normal,Wikipédia
+2014-0043,Monte Carlo,Rafael Francisco de Medeiros,63,,normal,Wikipédia
+2014-0043,Monte Carlo,Rafael Francisco de Medeiros,80,,normal,Wikipédia
+2014-0043,Monte Carlo,Rafael Francisco de Medeiros,90,,normal,Wikipédia
+2014-0044,Sporting de Macau,Luís Carlos Pereira Ferreira,55,,normal,Wikipédia
+2014-0045,Lai Chi,Ip Nam Au,27,,normal,Wikipédia
+2014-0045,Lai Chi,Pang Chi Hang,56,,normal,Wikipédia
+2014-0045,Lai Chi,Kai Hong Tam,79,,normal,Wikipédia
+2014-0045,Ka I,Christopher Ibe Nwaorou,2,,normal,Wikipédia
+2014-0045,Ka I,Kim Young-bin,69,,normal,Wikipédia
+2014-0045,Ka I,Lee Keng Pan,73,,normal,Wikipédia
+2014-0045,Ka I,Samuel Thabo,85,,normal,Wikipédia
+2014-0046,Monte Carlo,Braz Anderson Cardona Fernandes,43,,normal,Wikipédia
+2014-0046,Benfica de Macau,Filipe Miguel Cordeiro Duarte,16,,normal,Wikipédia
+2014-0047,Polícia de Segurança Pública,Tak Seng Choi,37,,normal,Wikipédia
+2014-0047,Polícia de Segurança Pública,Tak Seng Choi,72,,normal,Wikipédia
+2014-0047,Polícia de Segurança Pública,Loi Cheong,38,,normal,Wikipédia
+2014-0047,Polícia de Segurança Pública,Loi Cheong,63,,normal,Wikipédia
+2014-0047,Polícia de Segurança Pública,William Shek,85,,normal,Wikipédia
+2014-0048,Sporting de Macau,Gaspard Laplaine,24,,normal,Wikipédia
+2014-0048,Sporting de Macau,Bruno Brito,42,,penalti,Wikipédia
+2014-0048,Sporting de Macau,Rodrigo Ferreira Veloso,47,,normal,Wikipédia
+2014-0048,Sporting de Macau,Junior Pascoal,65,,normal,Wikipédia
+2014-0048,Sporting de Macau,Chico Cunha,82,,normal,Wikipédia
+2014-0048,Sporting de Macau,Oswaldo Marco Mascarenhas Noronha,89,,normal,Wikipédia
+2014-0049,Monte Carlo,Braz Anderson Cardona Fernandes,54,,normal,Wikipédia
+2014-0049,Monte Carlo,Braz Anderson Cardona Fernandes,70,,normal,Wikipédia
+2014-0049,Ka I,Samuel Thabo,45,,normal,Wikipédia
+2014-0049,Ka I,Alison Brito,75,,normal,Wikipédia
+2014-0050,Must IPO,Kwok Siu Tin,51,,normal,Wikipédia
+2014-0050,Lai Chi,Pang Chi Hang,47,,normal,Wikipédia
+2014-0051,Benfica de Macau,Iuri Capelo,1,,normal,Wikipédia
+2014-0051,Benfica de Macau,Iuri Capelo,29,,normal,Wikipédia
+2014-0051,Benfica de Macau,Iuri Capelo,37,,normal,Wikipédia
+2014-0051,Benfica de Macau,Marcus Vinicius Tavares,10,,normal,Wikipédia
+2014-0051,Benfica de Macau,Marcus Vinicius Tavares,15,,normal,Wikipédia
+2014-0051,Benfica de Macau,Zé Lopes,38,,normal,Wikipédia
+2014-0052,Polícia de Segurança Pública,Leong Chan Pong,8,,normal,Wikipédia
+2014-0052,Polícia de Segurança Pública,Leong Chan Pong,84,,normal,Wikipédia
+2014-0052,Polícia de Segurança Pública,Wai Tong Hoi,61,,normal,Wikipédia
+2014-0052,Polícia de Segurança Pública,Chan Weng Son,65,,normal,Wikipédia
+2014-0052,Polícia de Segurança Pública,William Shek,75,,normal,Wikipédia
+2014-0052,Polícia de Segurança Pública,Tak Ian Un,90,3,normal,Wikipédia
+2014-0053,Must IPO,Pedro Lopes Pereira,52,,normal,Wikipédia
+2014-0053,Ka I,Kim Young-bin,8,,normal,Wikipédia
+2014-0053,Ka I,Kim Young-bin,9,,normal,Wikipédia
+2014-0053,Ka I,Adilson Silva,23,,normal,Wikipédia
+2014-0053,Ka I,Ho Man Hou,45,,normal,Wikipédia
+2014-0054,MFA Development,Lam Ka Seng,70,,normal,Wikipédia
+2014-0054,Monte Carlo,Julio Cesár Tavares de Souza,3,,normal,Wikipédia
+2014-0054,Monte Carlo,Francisco Falcão de Marins,12,,normal,Wikipédia
+2014-0054,Monte Carlo,Rodrigo Francisco do Carmo,82,,normal,Wikipédia
+2014-0055,Sporting de Macau,Luís Carlos Pereira Ferreira,14,,normal,Wikipédia
+2014-0055,Sporting de Macau,Bruno António Lobo Brito,34,,normal,Wikipédia
+2014-0055,Sporting de Macau,Bruno António Lobo Brito,89,,normal,Wikipédia
+2014-0055,Sporting de Macau,Gaspard Laplaine,62,,normal,Wikipédia
+2014-0055,Lai Chi,Au Ip Man,38,,normal,Wikipédia
+2014-0056,Benfica de Macau,Nicholas Torrão,8,,normal,Wikipédia
+2014-0056,Benfica de Macau,Nicholas Torrão,13,,normal,Wikipédia
+2014-0056,Benfica de Macau,Nicholas Torrão,87,,normal,Wikipédia
+2014-0056,Benfica de Macau,Iuri Capelo,10,,normal,Wikipédia
+2014-0056,Benfica de Macau,Vinício Alves,14,,normal,Wikipédia
+2014-0056,Benfica de Macau,Vinício Alves,50,,normal,Wikipédia
+2014-0056,Benfica de Macau,William Carlos,36,,normal,Wikipédia
+2014-0056,Benfica de Macau,William Carlos,89,,normal,Wikipédia
+2014-0057,MFA Development,Ho Ka Seng,5,,normal,Wikipédia
+2014-0057,Ka I,Kim Young-bin,26,,normal,Wikipédia
+2014-0057,Ka I,Gustavo Oliveira,29,,normal,Wikipédia
+2014-0057,Ka I,Lee Keng Pan,60,,normal,Wikipédia
+2014-0057,Ka I,Samuel Thabo,78,,normal,Wikipédia
+2014-0058,Sporting de Macau,Luís Carlos Pereira Ferreira,20,,normal,Wikipédia
+2014-0058,Sporting de Macau,Luís Carlos Pereira Ferreira,58,,normal,Wikipédia
+2014-0058,Sporting de Macau,Maximin Wamba Yetegha,27,,normal,Wikipédia
+2014-0058,Sporting de Macau,Henrique Cunha Mesquita Ferreira,51,,normal,Wikipédia
+2014-0059,Kei Lun,Mak Keng Hou,47,,normal,Wikipédia
+2014-0059,Monte Carlo,Rodrigo Francisco do Carmo,9,,penalti,Wikipédia
+2014-0059,Monte Carlo,Rodrigo Francisco do Carmo,41,,normal,Wikipédia
+2014-0059,Monte Carlo,Rodrigo Francisco do Carmo,56,,normal,Wikipédia
+2014-0059,Monte Carlo,Rodrigo Francisco do Carmo,61,,normal,Wikipédia
+2014-0059,Monte Carlo,Rafael Francisco de Medeiros,54,,normal,Wikipédia
+2014-0059,Monte Carlo,Rafael Francisco de Medeiros,84,,normal,Wikipédia
+2014-0059,Monte Carlo,Chan Man,58,,normal,Wikipédia
+2014-0059,Monte Carlo,Chao Wang Fong,79,,normal,Wikipédia
+2014-0060,Polícia de Segurança Pública,Ho Kin Tong,24,,normal,Wikipédia
+2014-0060,Polícia de Segurança Pública,Ho Kin Tong,64,,normal,Wikipédia
+2014-0060,Polícia de Segurança Pública,Loi Cheong,56,,normal,Wikipédia
+2014-0060,Polícia de Segurança Pública,Loi Cheong,88,,normal,Wikipédia
+2014-0061,Polícia de Segurança Pública,Lap San Leong,13,,normal,Wikipédia
+2014-0061,Must IPO,Diego Silva Patriota,45,,penalti,Wikipédia
+2014-0063,Sporting de Macau,Bruno Brito,10,,normal,Wikipédia
+2014-0063,Sporting de Macau,Luís Carlos Pereira Ferreira,25,,normal,Wikipédia
+2014-0063,Ka I,Adilson Sousa da Silva,45,,normal,Wikipédia
+2014-0065,Ka I,Leonardo Im de Abrantes,22,,normal,Wikipédia
+2014-0065,Ka I,Bruno Figueiredo,28,,normal,Wikipédia
+2014-0065,Ka I,Carlos Reginaldo da Silva,29,,normal,Wikipédia
+2014-0065,Ka I,Carlos Reginaldo da Silva,66,,normal,Wikipédia
+2014-0065,Ka I,Christopher Ibe Nwaorou,32,,normal,Wikipédia
+2014-0065,Ka I,Adilson Sousa Da Silva,42,,normal,Wikipédia
+2014-0066,Benfica de Macau,Bruno Martinho,42,,penalti,Wikipédia
+2014-0066,Benfica de Macau,Bruno Martinho,61,,penalti,Wikipédia
+2014-0066,Must IPO,Diego Silva Patriota,11,,normal,Wikipédia
+2014-0067,Sporting de Macau,Edgar Miguel Souza e Silva,18,,normal,Wikipédia
+2014-0067,Sporting de Macau,Rodrigo Veloso,24,,normal,Wikipédia
+2014-0067,Sporting de Macau,Rodrigo Veloso,81,,normal,Wikipédia
+2014-0067,Sporting de Macau,Bruno Brito,28,,normal,Wikipédia
+2014-0067,Sporting de Macau,Bruno Brito,37,,normal,Wikipédia
+2014-0068,Lai Chi,Kai Hong Tam,10,,normal,Wikipédia
+2014-0068,Monte Carlo,Chan Man,3,,normal,Wikipédia
+2014-0068,Monte Carlo,Sio Ka Un,32,,normal,Wikipédia
+2014-0068,Monte Carlo,Sio Ka Un,90,,normal,Wikipédia
+2014-0069,Polícia de Segurança Pública,Man Leong Lam,53,,normal,Wikipédia
+2014-0069,Ka I,Adilson Sousa da Silva,42,,normal,Wikipédia
+2014-0069,Ka I,Carlos Reginaldo da Silva,45,,normal,Wikipédia
+2014-0069,Ka I,Ho Man Hou,51,,normal,Wikipédia
+2014-0070,Lai Chi,Au Chi Kun,7,,normal,Wikipédia
+2014-0070,Lai Chi,Kai Hong Tam,47,,normal,Wikipédia
+2014-0070,Lai Chi,Ka Fai Cheok,50,,normal,Wikipédia
+2014-0070,Lai Chi,Chan In Choi,70,,normal,Wikipédia
+2014-0070,Lai Chi,Ip Nam Au,90,,normal,Wikipédia
+2014-0070,MFA Development,Kam Chi Hou,79,,normal,Wikipédia
+2015-0001,Monte Carlo,Thiago Silva,68,,normal,Wikipédia
+2015-0001,Monte Carlo,Thiago Silva,84,,normal,Wikipédia
+2015-0001,Monte Carlo,Paulo Henrique,90,2,normal,Wikipédia
+2015-0002,MFA Development,Cheong Ka Chon,67,,normal,Wikipédia
+2015-0002,Lai Chi,Tin Lok Chan,12,,normal,Wikipédia
+2015-0004,Benfica de Macau,William,3,,normal,Wikipédia
+2015-0004,Benfica de Macau,Tang Hou Fai,56,,normal,Wikipédia
+2015-0004,Ka I,C. Nwaorou,53,,normal,Wikipédia
+2015-0005,Must IPO,Bruno Figueiredo,23,,normal,Wikipédia
+2015-0005,Must IPO,Bruno Figueiredo,47,,normal,Wikipédia
+2015-0005,Must IPO,Leong Tak Wai,26,,normal,Wikipédia
+2015-0005,Must IPO,Leong Tak Wai,32,,normal,Wikipédia
+2015-0005,Must IPO,R. Carissimo,39,,normal,Wikipédia
+2015-0005,Must IPO,Diego Patriota,82,,normal,Wikipédia
+2015-0006,Ka I,Ronieli Silva do Nascimento,2,,normal,Wikipédia
+2015-0006,Ka I,Christopher Ibe Nwaorou,7,,normal,Wikipédia
+2015-0006,Ka I,Alexandre Matos,35,,normal,Wikipédia
+2015-0006,Ka I,Milton de Oliveira Carneiro,70,,normal,Wikipédia
+2015-0006,Ka I,Bruno Martinho,77,,normal,Wikipédia
+2015-0006,Ka I,Junior Pascoal Lose Maria,85,,normal,Wikipédia
+2015-0006,Chuac Lun,Chan Tsz Young,69,,normal,Wikipédia
+2015-0007,Must IPO,Bruno Nogueira,24,,normal,Wikipédia
+2015-0007,Must IPO,Ho Ka Seng,32,,normal,Wikipédia
+2015-0007,Must IPO,Diego Silva Patriota,37,,normal,Wikipédia
+2015-0007,Must IPO,Diego Silva Patriota,90,,normal,Wikipédia
+2015-0007,Must IPO,Choi Weng Hou,70,,normal,Wikipédia
+2015-0007,Casa de Portugal,Miguel Botelho,49,,normal,Wikipédia
+2016-0001,Benfica de Macau,Carlos Leonel,12,,normal,Wikipédia
+2016-0001,Benfica de Macau,Carlos Leonel,29,,normal,Wikipédia
+2016-0001,Benfica de Macau,Carlos Leonel,34,,normal,Wikipédia
+2016-0001,Benfica de Macau,Carlos Leonel,37,,normal,Wikipédia
+2016-0001,Benfica de Macau,Lei Kam Hong,90,2,normal,Wikipédia
+2016-0002,Chuac Lun,Abrantes,16,,normal,Wikipédia
+2016-0002,Chuac Lun,Abrantes,48,,normal,Wikipédia
+2016-0002,Chuac Lun,Jun Hosaka,88,,penalti,Wikipédia
+2016-0002,Casa de Portugal,Gene Yu Mak,54,,normal,Wikipédia
+2016-0002,Casa de Portugal,Milton José Carneiro,59,,normal,Wikipédia
+2016-0002,Casa de Portugal,Vilar,90,1,normal,Wikipédia
+2016-0003,Ka I,Fabrício,20,,normal,Wikipédia
+2016-0003,Ka I,William,32,,normal,Wikipédia
+2016-0003,Ka I,William,46,,normal,Wikipédia
+2016-0003,Ka I,William,61,,normal,Wikipédia
+2016-0003,Ka I,Bruno Pacheco Leite,37,,normal,Wikipédia
+2016-0004,Monte Carlo,Amarildo Ristof,43,,normal,Wikipédia
+2016-0004,Monte Carlo,Jullyan,56,,normal,Wikipédia
+2016-0004,Must IPO,Roni Silva,42,,normal,Wikipédia
+2016-0004,Must IPO,Roni Silva,64,,normal,Wikipédia
+2016-0004,Must IPO,Ronald Cabrera,90,2,normal,Wikipédia
+2016-0005,Lai Chi,Tam Kai Hong,71,,normal,Wikipédia
+2016-0005,Sporting de Macau,Pio Júnior,13,,normal,Wikipédia
+2016-0005,Sporting de Macau,Lei Ka Man,45,2,normal,Wikipédia
+2016-0005,Sporting de Macau,Juninho,72,,normal,Wikipédia
+2016-0005,Sporting de Macau,Juninho,75,,normal,Wikipédia
+2016-0006,Casa de Portugal,Duarte Torres,3,,normal,Wikipédia
+2016-0006,Casa de Portugal,Miguel Angelo Couto,71,,normal,Wikipédia
+2016-0006,Lai Chi,Kin Long Ao Ieong,9,,normal,Wikipédia
+2016-0006,Lai Chi,Ka Un Sio,11,,normal,Wikipédia
+2016-0006,Lai Chi,Ka Un Sio,13,,normal,Wikipédia
+2016-0006,Lai Chi,Ka Un Sio,88,,normal,Wikipédia
+2016-0006,Lai Chi,Lei Ka Kei,42,,normal,Wikipédia
+2016-0006,Lai Chi,Tam Kai Hong,48,,normal,Wikipédia
+2016-0007,Sporting de Macau,Wilson Lay,40,,normal,Wikipédia
+2016-0007,Sporting de Macau,Juninho,52,,normal,Wikipédia
+2016-0008,Benfica de Macau,Alison Brito,80,,normal,Wikipédia
+2016-0009,Must IPO,Diego Patriota,1,,normal,Wikipédia
+2016-0009,Must IPO,Diego Patriota,65,,normal,Wikipédia
+2016-0009,Must IPO,Cheong Kin Chong,57,,normal,Wikipédia
+2016-0009,Must IPO,Roni Silva,71,,normal,Wikipédia
+2016-0009,Must IPO,Ronald Cabrera,86,,normal,Wikipédia
+2016-0010,Ka I,Falcao De Oliveira,72,,normal,Wikipédia
+2016-0010,Chuac Lun,Ieong Ka Hong,67,,normal,Wikipédia
+2016-0011,Must IPO,Eduardo Tong,18,,normal,Wikipédia
+2016-0011,Must IPO,Diego Patriota,35,,normal,Wikipédia
+2016-0011,Must IPO,Roni Silva,66,,normal,Wikipédia
+2016-0011,Must IPO,Roni Silva,68,,normal,Wikipédia
+2016-0011,Must IPO,Roni Silva,75,,normal,Wikipédia
+2016-0011,Must IPO,Chong Cheong Kim,87,,normal,Wikipédia

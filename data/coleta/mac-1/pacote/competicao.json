@@ -1,0 +1,16 @@
+{
+ "slug": "mac-1",
+ "nome": "Campeonato Macaense",
+ "nome_curto": "Macaense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MAC",
+ "pais_nome": "Macau",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Macaense",
+ "menu_painel": "Macau · 1ª divisão",
+ "do_painel": "do Campeonato Macaense",
+ "o_painel": "o Campeonato Macaense",
+ "observacao": "a 1ª divisão de Macau desde 1984/85, como a contagem de títulos da RSSSF (Campeonato da 1ª Divisão do Futebol; Liga de Elite desde 2017); de 1984/85 a 1998/99 só o campeão; 2020 não oficial (a Macau Cup, na covid-19); os campeões soltos de antes de 1984 não entram"
+}
