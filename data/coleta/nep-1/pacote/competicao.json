@@ -1,0 +1,16 @@
+{
+ "slug": "nep-1",
+ "nome": "Campeonato Nepalês",
+ "nome_curto": "Nepalês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "NEP",
+ "pais_nome": "Nepal",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Nepalês",
+ "menu_painel": "Nepal · 1ª divisão",
+ "do_painel": "do Campeonato Nepalês",
+ "o_painel": "o Campeonato Nepalês",
+ "observacao": "a Martyr's Memorial A-Division League, a liga de Kathmandu (a 1ª divisão de fato), de 1954/55 a 2023: as 45 edições da lista de campeões da RSSSF; de 1954/55 a 1998 quase só o campeão; a National League e a Nepal Super League ficam fora"
+}

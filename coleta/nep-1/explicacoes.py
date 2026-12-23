@@ -1,0 +1,94 @@
+"""Correções e casos especiais da liga do Nepal, com a prova de cada um.
+
+- CONSERTA_TEXTO: erros de digitação da página da RSSSF, corrigidos antes da leitura: chave (temporada, nº) -> (texto
+  da página, texto corrigido, motivo).
+- JOGO_FORA: linhas de jogo da RSSSF que não entram (o mesmo jogo listado duas vezes): (temporada, data, mandante,
+  visitante) -> motivo.
+- JOGO_CORRIGE: jogos da RSSSF com placar, mando ou data a corrigir (ou só a divergência anotada): chave (temporada,
+  data, mandante, visitante) -> {"gm", "gv", "data", "mandante", "visitante" (os que mudam), "motivo"}.
+- CAMPO: temporadas em que o jogo dado ("awd") fica com o placar de campo (decisão do Guilherme), com a nota.
+- TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos ou as outras fontes que ficam (explicadas), por temporada.
+- ARTILHEIRO: o artilheiro publicado (a lista "Topscorers" da RSSSF; o quadro de campeões do artigo da liga na Wikipédia).
+"""
+from __future__ import annotations
+
+CONSERTA_TEXTO: dict = {
+    ("2010", 1): ("[Santosh Nepali 2; Ganesh Lawoti 38; Top Bahadur Bista 68]",
+                  "[Santosh Nepali 2; Ganesh Lawoti 38, Top Bahadur Bista 68]",
+                  "Tribhuvan Army 1-2 APF (rodada 20): o segundo \";\" dos autores é vírgula; o 1-2 dá um gol ao Army e dois "
+                  "ao APF, e o Ganesh Lawati e o Top Bahadur Bista marcaram pelo APF em outros jogos da página (rodada 3: "
+                  "\"Ganesh Lawati 87\"; rodada 18: \"Top Bahadur Bista 90\")"),
+}
+JOGO_FORA: dict = {
+    ("2010", "2010-04-29", "Friends Club", "New Road Team"):
+        "a linha de 29/04 (\"2-3 [abandoned at 0-2 in 38' due to bad weather]\") é o começo do jogo que foi completado em "
+        "30/04 (\"2-3 [remaining 52']\"): fica um jogo só, o de 30/04, com a data de 29/04",
+}
+JOGO_CORRIGE: dict = {
+    ("2010", "2010-04-30", "Friends Club", "New Road Team"): {
+        "data": "2010-04-29",
+        "motivo": "o jogo começou em 29/04 e foi interrompido aos 38', com 0-2, pelo mau tempo; os 52 minutos restantes "
+                  "foram jogados em 30/04 (RSSSF: \"[remaining 52']\"); o 2-3 é o placar final, e os autores são os da "
+                  "linha de 30/04"},
+}
+CAMPO: dict = {
+    "2023": "o placar de campo (1-0 para o Three Star, em 10/06/2023), como a tabela final de 11/06/2023 da RSSSF, decisão do "
+            "Guilherme de 23/12/2026; em 17/06/2025 o comitê de apelação da ANFA deu o jogo por 3-0 ao Jawalakhel (protesto "
+            "do APF: o Three Star teria escalado dois estrangeiros com o visto e a permissão de trabalho vencidos), o que "
+            "rebaixava o Three Star no lugar do APF; em 25/02/2026 o Tribunal Superior de Patan revogou a decisão e mandou "
+            "julgar de novo (RSSSF: \"awd [awarded 3-0; originally 0-1]\")",
+}
+# as diferenças que ficam explicadas
+TABELA_RSSSF: dict = {
+    "1997": "a tabela da RSSSF (\"Kathmandu Martyr's Memorial League\", página 1996/97) não fecha nos pontos de dois clubes: o "
+            "Three Star tem 8-3-0 e 24 pontos (seriam 27 com 3 por vitória) e o Friends Club 7-1-3 e 15 pontos (seriam 22); "
+            "os outros 10 fecham com 3 por vitória, e as somas de vitórias, derrotas e gols batem; ficam os números da RSSSF, "
+            "com a diferença em ajuste_pontos (a causa não é conhecida)",
+    "2005/06": "a tabela da Wikipédia dá 46-46 de gols ao Friends Club (a RSSSF 27-46, que os 210 jogos da RSSSF confirmam; "
+               "a soma dos gols pró da Wikipédia passa a soma dos gols contra em 19); fica a RSSSF",
+    "2018/19": "o ogol tem os 91 jogos com os mesmos placares, mas dá aos jogos de cada rodada uma data só "
+               "(62 datas diferentes: 60 com 1 ou 2 dias de diferença, e os 2 jogos da 1ª rodada jogados em 29 e 30/09 com a data do "
+               "resto da rodada, 10/10); fica a data da RSSSF",
+    "2019/20": "o ogol tem os 91 jogos com os mesmos placares, mas dá a todos os jogos de cada rodada a data do primeiro dela "
+               "(66 datas diferentes, até 4 dias antes); fica a data da RSSSF",
+    "2023": "o ogol dá outro placar em 3 jogos (Nepal Police 0-0 Tribhuvan Army, 21/04: ogol 1-0; Sankata 1-1 New Road "
+            "Team, 10/06: ogol 0-0; Machhindra 3-1 Manang Marshyangdi, 10/06: ogol 0-1) e o resultado invertido em 3 "
+            "(Three Star 1-0 Satdobato, 13/03; Friends 2-1 Jawalakhel, 14/03; APF 1-0 Tribhuvan Army, 15/03: o ogol dá a "
+            "vitória ao outro clube); a matriz de resultados da Wikipédia confirma a RSSSF nos 6, e os placares da RSSSF "
+            "fecham a tabela; em outros 18 jogos o ogol só põe o outro clube como mandante (todos os jogos no Dasharath; "
+            "fica o mando da RSSSF); a matriz da Wikipédia dá Khumaltar 3-1 Tribhuvan Army no 1º turno (RSSSF e ogol "
+            "Tribhuvan Army 2-3 Khumaltar, 15/04) e tem as duas casas de Khumaltar x Sankata do 2º turno diferentes "
+            "(3-0 e 0-3; a RSSSF e o ogol 0-3, 04/06); a tabela da Wikipédia é a da decisão de 2025 (Jawalakhel 11-7-8, "
+            "40-32; Three Star 6-11-9, 17-19); fica a RSSSF",
+}
+ARTILHEIRO: dict = {
+    "2000": [{"jogador": "Niranjan Rayamajhi", "clube": "Ranipokhari Corner Team", "gols": 23,
+              "fonte": "RSSSF (nepal00: \"Topscorers (incomplete): 23 Niranjan Rayamajhi (Rani Pokhari)\"; a Wikipédia dá "
+                       "Nirajan Rayamajhi com 15)"}],
+    "2003": [{"jogador": "Surendra Tamang", "clube": "Three Star Club", "gols": 15,
+              "fonte": "RSSSF (nepal03: \"Surendra Tamang (3SC) 15\"; a Wikipédia também)"}],
+    "2004": [{"jogador": "Basanta Thapa", "clube": "Manang Marshyangdi Club", "gols": 20,
+              "fonte": "RSSSF (nepal04: \"Topscorers: Basanta Thapa (MMC) 20\", com a Super League; a Wikipédia também)"}],
+    "2005/06": [{"jogador": "Junior Obagbemiro", "clube": "Brigade Boys Club", "gols": 27,
+                 "fonte": "RSSSF (nepal05: \"Topscorers (Feb 19): 27 Obagbemiro Junior (Brigade Boys), Rishi Rai (RCT)\"; "
+                          "a ANFA tirou o prêmio depois do 8-9 de 13/02, em que o Rishi Rai fez 8 gols; a Wikipédia dá os "
+                          "dois com 27)"},
+                {"jogador": "Rishi Rai", "clube": "Ranipokhari Corner Team", "gols": 27,
+                 "fonte": "RSSSF (nepal05, empatado com o Obagbemiro; a Wikipédia também)"}],
+    "2006/07": [{"jogador": "Anil Gurung", "clube": "", "gols": 31, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2010": [{"jogador": "Santosh Sahukhala", "clube": "", "gols": 19, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2011": [{"jogador": "Ju Manu Rai", "clube": "", "gols": 21, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2012/13": [{"jogador": "Santosh Sahukhala", "clube": "", "gols": 17,
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2013/14": [{"jogador": "Karna Limbu", "clube": "", "gols": 11, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2018/19": [{"jogador": "Afeez Olawale Oladipo", "clube": "", "gols": 7,
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga, empatados)"},
+                {"jogador": "Bharat Khawas", "clube": "", "gols": 7, "fonte": "Wikipédia (idem)"},
+                {"jogador": "Ranjit Dhimal", "clube": "", "gols": 7, "fonte": "Wikipédia (idem)"}],
+    "2019/20": [{"jogador": "Aashish Lama", "clube": "", "gols": 9, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2021/22": [{"jogador": "Jomoul Francois", "clube": "", "gols": 7,
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga: a ANFA deu o prêmio ao Jomoul Francois, empatado "
+                          "com o Messouke Oloumou em 7, por ter marcado em menos tempo)"}],
+    "2023": [{"jogador": "Afeez Olawale Oladipo", "clube": "", "gols": 23,
+              "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+}

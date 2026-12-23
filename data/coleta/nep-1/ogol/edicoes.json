@@ -1,0 +1,408 @@
+[
+{
+"id": 91917,
+"rotulo": "1961",
+"nome": "liga-nepal-1961",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91916,
+"rotulo": "1963",
+"nome": "liga-nepal-1963",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91915,
+"rotulo": "1968",
+"nome": "liga-nepal-1968",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91914,
+"rotulo": "1972",
+"nome": "liga-nepal-1972",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91913,
+"rotulo": "1973",
+"nome": "liga-nepal-1973",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91912,
+"rotulo": "1974",
+"nome": "liga-nepal-1974",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91911,
+"rotulo": "1975",
+"nome": "liga-nepal-1975",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77857,
+"rotulo": "1978",
+"nome": "liga-nepal-1978",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91910,
+"rotulo": "1979",
+"nome": "liga-nepal-1979",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77856,
+"rotulo": "1980",
+"nome": "liga-nepal-1980",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91909,
+"rotulo": "1981",
+"nome": "liga-nepal-1981",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77855,
+"rotulo": "1983",
+"nome": "liga-nepal-1983",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 91908,
+"rotulo": "1984",
+"nome": "liga-nepal-1984",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77854,
+"rotulo": "1985",
+"nome": "liga-nepal-1985",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77853,
+"rotulo": "1986",
+"nome": "liga-nepal-1986",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77852,
+"rotulo": "1987",
+"nome": "liga-nepal-1987",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77851,
+"rotulo": "1988",
+"nome": "liga-nepal-1988",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77850,
+"rotulo": "1989",
+"nome": "liga-nepal-1989",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77849,
+"rotulo": "1990",
+"nome": "liga-nepal-1990",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77848,
+"rotulo": "1991",
+"nome": "liga-nepal-1991",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77847,
+"rotulo": "1992",
+"nome": "liga-nepal-1992",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77846,
+"rotulo": "1993",
+"nome": "liga-nepal-1993",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77845,
+"rotulo": "1994",
+"nome": "liga-nepal-1994",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77844,
+"rotulo": "1995",
+"nome": "liga-nepal-1995",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77843,
+"rotulo": "1996",
+"nome": "liga-nepal-1996",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77842,
+"rotulo": "1997",
+"nome": "liga-nepal-1997",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77841,
+"rotulo": "1998",
+"nome": "liga-nepal-1998",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77840,
+"rotulo": "1999",
+"nome": "liga-nepal-1999",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77839,
+"rotulo": "2000",
+"nome": "liga-nepal-2000",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77838,
+"rotulo": "2001",
+"nome": "liga-nepal-2001",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77837,
+"rotulo": "2002",
+"nome": "liga-nepal-2002",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77836,
+"rotulo": "2003",
+"nome": "liga-nepal-2003",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77835,
+"rotulo": "2004",
+"nome": "liga-nepal-2004",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77834,
+"rotulo": "2005",
+"nome": "liga-nepal-2005",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77833,
+"rotulo": "2006",
+"nome": "liga-nepal-2006",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 150939,
+"rotulo": "2007",
+"nome": "liga-nepal-2007",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77832,
+"rotulo": "2008",
+"nome": "liga-nepal-2008",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77831,
+"rotulo": "2009",
+"nome": "liga-nepal-2009",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77830,
+"rotulo": "2010",
+"nome": "liga-nepal-2010",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77829,
+"rotulo": "2011",
+"nome": "liga-nepal-2011",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 50190,
+"rotulo": "2012",
+"nome": "nepal-national-league-2012",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77828,
+"rotulo": "2013",
+"nome": "liga-nepal-2013",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77827,
+"rotulo": "2013/14",
+"nome": "liga-nepal-2014",
+"jogos": 0,
+"inteiro": true,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 125985,
+"rotulo": "2014/15",
+"nome": "red-bull-national-league-2015",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 92149,
+"rotulo": "2014/15",
+"nome": "liga-nepal-2015",
+"jogos": null,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 130997,
+"rotulo": "2017/18",
+"nome": "a-division-league-2018",
+"jogos": 91,
+"inteiro": true,
+"primeira": "2018-10-10",
+"ultima": "2019-01-06"
+},
+{
+"id": 142451,
+"rotulo": "2019/20",
+"nome": "a-division-league-2019-20",
+"jogos": 91,
+"inteiro": true,
+"primeira": "2019-12-14",
+"ultima": "2020-02-13"
+},
+{
+"id": 165089,
+"rotulo": "2021/22",
+"nome": "a-division-league-2021-22",
+"jogos": 91,
+"inteiro": true,
+"primeira": "2021-11-19",
+"ultima": "2022-02-26"
+},
+{
+"id": 179409,
+"rotulo": "2022/23",
+"nome": "a-division-league-2023",
+"jogos": 182,
+"inteiro": true,
+"primeira": "2023-03-03",
+"ultima": "2023-06-10"
+}
+]
