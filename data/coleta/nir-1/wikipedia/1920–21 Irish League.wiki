@@ -1,0 +1,129 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1920–21
+|dates= 6 November 1920 –<br>9 May 1921
+|champions= [[Glentoran F.C.|Glentoran]]<br />6th [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 20
+|goals= 54
+|top_goalscorer=
+|biggest_home_win= [[Glentoran F.C.|Glentoran]] 5–1 [[Lisburn Distillery F.C.|Distillery]]
+|biggest_away_win= [[Lisburn Distillery F.C.|Distillery]] 0–3 [[Glentoran F.C.|Glentoran]]
+|highest_scoring= [[Glenavon F.C.|Glenavon]] 4–3 [[Lisburn Distillery F.C.|Distillery]] 
+|prev_season= [[1919–20 Irish League|1919–20]]
+|next_season= [[1921–22 Irish League|1921–22]]
+}}
+
+The '''1920–21 Irish League''' was the 27th edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Ireland|Irish]] [[association football|football]]. 
+
+The league comprised five teams, and [[Glentoran F.C.|Glentoran]] won the championship for the 6th time.
+
+==Season summary==
+Although the Dublin-based teams that had competed [[1919–20 Irish League|the previous season]] had withdrawn from the league for this edition, this was the final season in which the [[Irish Football Association]]/Irish League had jurisdiction over the entire island of Ireland. The [[partition of Ireland]] process began in May 1921, and the [[League of Ireland]] was subsequently founded as an equivalent league competition for teams in [[Southern Ireland (1921–22)|Southern Ireland]] (present-day [[Republic of Ireland]]) for the [[1921–22 League of Ireland|following season]]. The Irish League continued as the highest level of league competition solely for teams based in [[Northern Ireland]].<ref name=Graham>{{cite book|title=Football in Northern Ireland: A Statistical Record 1881-2005|author=Alex Graham|year=2005|pages=38–39}}</ref>
+
+==Teams and locations==
+{{Location map+ |County Down |float=right |width=300 |caption=Location of teams in the 1920–21 Irish League |places=
+{{Location map~ |County Down |lat=54.602945 |long=-5.891278 |label=Belfast|position=right}}
+{{Location map~ |County Down |lat=54.453889 |long=-6.336389 |label=[[Glenavon F.C.|Glenavon]]|position=right}}
+{{Location map~ |County Down |mark=TransparentPlaceholder.png |marksize=1 |lat=54.7 |long=-6.48 |label={{nowrap|'''Belfast teams'''}}<small><br>[[Cliftonville F.C.|Cliftonville]]<br>[[Lisburn Distillery F.C.|Distillery]]<br>[[Glentoran F.C.|Glentoran]]<br>[[Linfield F.C.|Linfield]]</small>}}
+}}
+
+{{Location map+ |Greater Belfast |float=right |width=300 |caption=Location of Belfast teams in the 1920–21 Irish League |places=
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=left|label=[[Cliftonville F.C.|Cliftonville]]}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=[[Glentoran F.C.|Glentoran]]}}
+{{Location map~ |Greater Belfast |lat=54.57083 |long=-5.963302 |position=bottom|label=[[Linfield F.C.|Linfield]]}}
+{{Location map~ |Greater Belfast |mark=TransparentPlaceholder.png |marksize=1 |lat=54.69 |long=-6.18 |label='''No home ground'''<small><br>[[Lisburn Distillery F.C.|Distillery]]</small>}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || colspan=2|No home ground
+|-
+| [[Glenavon F.C.|Glenavon]] || Lurgan || [[Mourneview Park]]
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || [[Windsor Park]]
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|winpoints=2
+|use_goal_ratio=y
+
+|status_GLT=C|col_C=green1|text_C=Champions|result1=C
+
+|team1=GLT|name_GLT=[[Glentoran F.C.|Glentoran]]
+|team2=GLV|name_GLV=[[Glenavon F.C.|Glenavon]]
+|team3=LIN|name_LIN=[[Linfield F.C.|Linfield]]
+|team4=CLI|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|team5=DIS|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|win_GLT=7|draw_GLT=0|loss_GLT=1|gf_GLT=20|ga_GLT=6
+|win_GLV=5|draw_GLV=2|loss_GLV=1|gf_GLV=14|ga_GLV=8
+|win_LIN=3|draw_LIN=3|loss_LIN=2|gf_LIN=8|ga_LIN=6
+|win_CLI=1|draw_CLI=1|loss_CLI=6|gf_CLI=5|ga_CLI=15
+|win_DIS=1|draw_DIS=0|loss_DIS=7|gf_DIS=7|ga_DIS=19
+|update=complete|source=[https://www.rsssf.org/tablesn/nilhist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLI|team2=DIS|team3=GLV|team4=GLT|team5=LIN
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_GLV=3–0
+|match_GLT_LIN=1–0
+|match_GLT_CLI=2–0
+|match_GLT_DIS=5–1
+
+|name_GLV=[[Glenavon F.C.|Glenavon]]
+|match_GLV_GLT=3–1
+|match_GLV_LIN=0–0
+|match_GLV_CLI=3–0
+|match_GLV_DIS=4–3
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_GLT=2–3
+|match_LIN_GLV=1–1
+|match_LIN_CLI=3–1
+|match_LIN_DIS=1–1
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_GLT=0–2
+|match_CLI_GLV=0–2
+|match_CLI_LIN=0–0
+|match_CLI_DIS=4–1
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_GLT=0–3
+|match_DIS_GLV=0–1
+|match_DIS_LIN=0–1
+|match_DIS_CLI=2–0
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1920–21 in Irish association football}}
+{{1920–21 in European football (UEFA)}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:1920-21 Irish League}}
+[[Category:NIFL Premiership seasons]]
+[[Category:1920–21 in European association football leagues|North]]
+[[Category:1920–21 in Irish association football|Irish]]

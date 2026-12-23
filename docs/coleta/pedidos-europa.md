@@ -3928,3 +3928,350 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 ## Correção — kvx-1 — 23/12/2026
 
 Para o agente 1 (banco e painel). O `data/coleta/kvx-1/pacote/paises.csv` do commit 611a50a9 trazia a Bósnia (BIH), uma herança do importador da bih-1; o país da liga é o Kosovo (KVX), que ainda não está no banco. O importador foi corrigido (`tab["paises"]` em `coleta/kvx-1/importar.py`) e o pacote foi refeito: só o paises.csv mudou, agora com `KVX,Kosovo,UEFA`. Achado pelo agente da gib-1 na coleta do 3º lote. Commit: o do 3º lote ("Coleta Europa: 7 ligas (blr-1, ltu-1, gib-1, and-1, mlt-1, est-1, geo-1)").
+
+## Recado de fim de coleta — nir-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `nir-1`, Campeonato Norte-Irlandês, de 1890/91 a 2025/26 (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026).
+   - Entram as 125 temporadas oficiais da lista da RSSSF (nilchamp.html): 1890/91 a 1914/15, 1919/20 a 1939/40 e 1947/48 a 2025/26.
+   - Até 1920/21, a Irish League da ilha inteira, com os clubes de Dublin; depois, a liga da Irlanda do Norte (Irish League, Irish Premier League, IFA Premiership e NIFL Premiership).
+   - Ficam de fora as 11 temporadas não oficiais das guerras, as barragens com a 2ª divisão, os play-offs da vaga europeia e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)"), junto com as outras cinco ligas da coleta em paralelo (4º lote).
+3. **Números:**
+   - 125 edições e 18.005 jogos (6.414 com data, 6.544 com rodada e 3.875 com hora).
+   - 61.650 gols, dos quais 6.105 com autor; 47 clubes; 37 cartões.
+   - 218 tabelas conferidas e 31 divergentes: 106 das 125 temporadas fecham inteiras.
+   - Os 125 campeões batem com a lista da RSSSF (126 títulos com o dividido de 1905/06): Linfield 57, Glentoran 23, Belfast Celtic 14, Crusaders 7...
+   - Teste de carga "-> OK" e varreduras sem avisos.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `nir-1` (pacote em `data/coleta/nir-1/pacote/`).
+   - Países: NIR; IRL para Bohemian, Shelbourne e Tritonville.
+   - Bohemian, Shelbourne e Derry City usam as mesmas chaves e os mesmos nomes do irl-1. O teste os contou entre os 47 "clubes novos": conferir que se juntam aos do irl-1 quando os dois estiverem no banco.
+   - 1905/06: título dividido (`co_campeao` = Lisburn Distillery).
+   - O split (desde 2008/09 e em 2002/03) tem as fases "Fase regular", "Grupo do título" e "Grupo de rebaixamento", com os pontos acumulados; a classificação final é a de 38 jogos.
+   - Fase "Desempate": 11 jogos pelo título em 9 temporadas.
+   - Escudos: os do ogol (`data/cache/ogol-nir-1/`, desde 2003/04).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1), com a RSSSF (voto) e com a ESPN. Antes, a matriz, com a rodada e a data da RSSSF desde 1995/96 (`casar_rsssf`).
+   - (b) **pontos:** 2 por vitória até 1985/86 e 3 desde 1986/87.
+   - (c) **desempates:** pelas fichas da Wikipédia (data, estádio e autores), conferidas com a nilhist. Em 1905/06, o 2º jogo fica 2-2, como na ficha, que cita o Belfast News Letter de 31/05/1906 e os quatro autores; a nilhist dá 3-3.
+   - (d) **split:** 2002/03 também, porque teve o mesmo formato (33 + 5 rodadas). Os jogos entre seções diferentes, ou além dos 5 de cada clube, são os play-offs da vaga europeia e saem.
+   - (e) **2019/20:** interrompida na 31ª rodada; o Linfield foi campeão pela média, e o rebaixamento do Institute valeu.
+   - (f) **não caíram (D-18):** quem saiu até 1993/94 (os clubes eram eleitos). Em 2007/08: Larne (não se candidatou), Portadown (perdeu o prazo) e Donegal Celtic (13º na lista de entrada). Armagh City e Limavady United, os dois últimos e sem a licença, ficam como rebaixados.
+   - (g) **correções** (cada uma com a fonte no importador):
+     - na matriz: os rótulos trocados de 1914/15 e 1967/68, o Portadown de 1950/51 e o Ballymena de 1928/29 a 1933/34;
+     - no ogol: 9 jogos com data, placar ou mando copiados de outro jogo e um repetido de 2010/11 fora;
+     - os W.O. de 2016/17 e a derrota para os dois de 2014/15, que entra com os 3 gols contra.
+   - (h) **identidade:**
+     - Belfast Celtic (o "Celtic FC" da RSSSF) e Lisburn Distillery.
+     - Newry City (1923) e Newry City separados; Ballymena e Ballymena United também.
+     - "YMCA (Belfast)", "Royal Scots (Belfast)" e "King's Own Scottish Borderers (Belfast)", porque os nomes já existem no irl-1 e no hkg-1.
+     - Os regimentos britânicos com o país NIR, a cidade Belfast e uma nota.
+   - (i) **hora:** só a do ogol; a da ESPN não entra, para não misturar fusos.
+6. **O que não deu para fazer:**
+   - Datas de 1890/91 a 1995/96.
+   - Autores dos gols fora de 2004/05, de 2008/09 a 2015/16 e de 2020/21.
+   - Um jogo do split de 2010/11 sem data.
+7. **Onde a revisão deve olhar primeiro:**
+   - As 13 temporadas antigas em que a matriz não fecha.
+   - Os descontos de pontos de 1983/84 (Larne) e 1993/94 (Omagh Town): a Wikipédia desconta e a RSSSF não.
+   - O 2-2 x 3-3 de 1905/06.
+   - Os não rebaixados de 2007/08.
+   - As correções do ogol de 2016/17 e de 2025/26.
+8. **Próxima tarefa:** as outras ligas do lote 4, sem campeonato novo antes da ordem do Guilherme.
+
+## Recado de fim de coleta — lux-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `lux-1`, Campeonato Luxemburguês, de 1909/10 a 2025/26 (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026).
+   - É a 1ª divisão do país: Championnat, Première Division, Division d'Honneur e Division Nationale (BGL Ligue desde 2007/08).
+   - Entram os 111 títulos da RSSSF (luxchamp.html), cada um com todas as fases:
+     - as 5 séries e o mata-mata do título de 1914/15;
+     - a Coupe de la Libération de 1944/45;
+     - a fase final e o rebaixamento de 1987/88 a 1993/94 e de 1999/2000 a 2005/06;
+     - os desempates entre clubes da 1ª divisão.
+   - Ficam de fora:
+     - 1912/13 e 1940/41 a 1943/44, não disputados (a Gauliga Moselland também);
+     - 2019/20, abandonada;
+     - as barragens com a 2ª divisão;
+     - 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)"), junto com as outras cinco ligas da coleta em paralelo (4º lote).
+3. **Números:**
+   - 111 edições e 13.757 jogos: 5.100 com data e 5.546 com rodada.
+   - 48.323 gols, 2.720 com autor (de 2004/05 a 2009/10). 64 clubes.
+   - 278 tabelas conferidas e 18 divergentes; 95 das 109 temporadas com tabela conferida fecham inteiras.
+   - Os 30 jogos das chaves da Wikipédia são iguais aos do pacote.
+   - Os 111 campeões batem com a RSSSF: Jeunesse Esch 28, F91 Dudelange 16, Spora 11, Stade Dudelange 10, Fola 8, Red Boys, Union e Avenir 6, US Hollerich 5, Progrès e Aris 3, Sporting Club e Differdange 03 2, e Racing Club, Schifflange 95, Grevenmacher, Swift e Atert Bissen 1.
+   - Teste de carga "-> OK".
+   - As varreduras dão 6 avisos, todos explicados: a 1909/10, que só tem a tabela, e de 1987/88 a 1991/92 os clubes da 2ª divisão nos grupos de rebaixamento.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `lux-1` (pacote em `data/coleta/lux-1/pacote/`); país LUX;
+   - de 1987/88 a 1993/94 e de 1999/2000 a 2005/06, as fases são "Primeira fase", "Grupo do título" e "Grupo de rebaixamento" (grupos A e B);
+   - de 1987/88 a 1993/94, a classificação traz os pontos oficiais do grupo do título (a metade da 1ª fase mais os da fase final). Com meio ponto, `pontos` e `ajuste_pontos` ficam vazios, com o valor na observação (20 linhas);
+   - nesses anos, os clubes da 2ª divisão jogam nos grupos de rebaixamento, mas não estão na classificação;
+   - 1914/15 tem as fases "Primeira fase" (grupos A a E), "Jogos do título" e "Final"; 1944/45 tem "Qualificação", "Quartas de final", "Semifinal" e "Final". As duas têm a classificação de copa (D-02);
+   - a 1916/17 tem uma derrota para os dois, com os gols vazios;
+   - a hora é a do ogol, sem converter o fuso;
+   - escudos: os do ogol (calendários em `data/cache/ogol-lux-1/`, desde 2006/07).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** de 1910/11 a 1998/99, a matriz da RSSSF, conferida com a da Wikipédia. Nas 153 diferenças fica a base, que fecha com as tabelas. Depois, a matriz da Wikipédia com as rodadas da RSSSF e o ogol (26 trocas de placar pelas tabelas);
+   - (b) **W.O.:** pelas notas da RSSSF (`AWD`), com os gols de campo que as tabelas contam. O "0a3" é o placar dado. Em 2010/11, F91 x Käerjéng, fica o placar dado pela federação;
+   - (c) **anulados:** o Jeunesse Echternach (1910/11), o SC Differdange (1911/12), o Stade Dudelange e o S.Vg. Esch (1913/14) e os jogos do Sporting no mata-mata de 1914/15. Neste último caso, o título fica com o US Hollerich, como na RSSSF; a Wikipédia dá o Sporting;
+   - (d) **rótulos da matriz da RSSSF corrigidos:** 1946/47 (US Dudelange e Progrès), 1996/97 (Aris e Avenir) e a fase final de 1993/94;
+   - (e) **1924/25:** o Spora é campeão pela federação (o livro dá 20 pontos ao Stade), como na RSSSF e na Wikipédia;
+   - (f) **rebaixamento:**
+     - até 1914/15, sem queda em campo;
+     - o Alliance Dudelange de 1959/60 não caiu (punição disciplinar, D-18);
+     - o Aris de 1987/88 caiu na redução para 10 clubes;
+   - (g) **ogol corrigido:** 2 duplicatas fora (a 22ª rodada de 2024/25 e a 20ª de 2025/26). A data de 29/04/2001 da RSSSF (Rodange x Rumelange) foi tirada;
+   - (h) **identidade:**
+     - as junções da Wikipédia: AS Differdange no Differdange 03, The National no Schifflange 95, Olympique Eischen no Alliance Äischdall, RM Hamm Benfica no Luxembourg City;
+     - a exceção aprovada: o Alliance e o US Dudelange, e o Chiers e o Racing Rodange, separados pelo nome;
+     - o Sporting Mertzig tem chave própria;
+     - os antecessores ficam separados;
+   - (i) **artilheiros:** pela RSSSF (luxtops.html, desde 1987/88).
+6. **O que não deu para fazer:**
+   - as datas de 1916/17 a 1995/96 e parte das de 1996/97 a 2005/06;
+   - os autores dos gols fora de 2004/05 a 2009/10, e os cartões;
+   - os jogos dos grupos de rebaixamento de 1992/93 e 1993/94 e das séries de 1944/45;
+   - o meio ponto, que o banco não guarda.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1921/22 (a matriz a 2 gols das tabelas);
+   - 1924/25 (o campeão pela federação);
+   - 1914/15 (o protesto);
+   - os grupos com a 2ª divisão de 1987/88 a 1993/94;
+   - 1910/11 a 1915/16, onde a Wikipédia copia o fussball-lux e diverge da RSSSF.
+8. **Próxima tarefa:** as outras ligas do lote 4, com o agente principal juntando os arquivos comuns.
+
+## Recado de fim de coleta — mne-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `mne-1`, Campeonato Montenegrino, de 2006/07 a 2025/26: a Prva CFL de Montenegro independente (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026).
+   - Entram os 20 títulos "since independence" da lista de campeões da RSSSF (montegchamp.html), todos com jogos.
+   - Ficam de fora: as ligas regionais e da república na Iugoslávia (1922-1940 e 1946-2005/06), a fase na Sérvia e Montenegro (1992/93 a 2005/06, já no `srb-1`), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)"), junto com as outras cinco ligas da coleta em paralelo (4º lote).
+3. **Números:**
+   - 20 edições e 3.773 jogos, todos com data e rodada (3.196 com hora).
+   - 8.821 gols, dos quais 416 com autor; 23 clubes.
+   - 35 tabelas conferidas e 5 divergentes: 16 das 20 temporadas fecham inteiras.
+   - Os 20 campeões batem com a lista da RSSSF: Budućnost 7, Sutjeska 6, Mogren 2, Rudar 2, Dečić, OFK Titograd (Mladost Podgorica) e Zeta 1.
+   - Teste de carga "-> OK", com 23 clubes novos (o `srb-1` e o `yug-1` ainda não estão no banco).
+   - As varreduras saíram limpas.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `mne-1` (pacote em `data/coleta/mne-1/pacote/`); o único país é MNE.
+   - Budućnost Podgorica, Sutjeska Nikšić, Zeta, Mogren, Kom, Rudar Pljevlja e Jedinstvo Bijelo Polje têm as mesmas chaves do `srb-1` (Budućnost e Sutjeska também as do `yug-1`). Ao carregar as três ligas, o histórico do clube se junta.
+   - 2019/20 tem 155 jogos (31 rodadas de 36): foi abandonada pela covid, com campeão e rebaixados.
+   - O OFK Titograd tem o nome da época "Mladost Podgorica" de 2006/07 a 2017/18 (`epoca:` no `nomes_fonte`); foi campeão em 2015/16 com esse nome.
+   - Escudos: os do ogol (calendários em `data/cache/ogol-mne-1/`).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol em todas as temporadas, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF.
+   - (b) **voto da RSSSF:** conta só o jogo da mesma rodada. Na liga de três turnos, o par tem dois jogos com o mesmo mando, e o placar do outro jogo não é voto.
+   - (c) **W.O.:** 11 jogos marcados "awd". Dez vêm das rodadas da RSSSF, com o motivo e o placar de campo: Zeta x Budućnost (2006/07), Mornar x Kom (2009/10), Mogren x Mladost (2012/13), Budućnost x Dečić (2024/25, 0-0 no ogol, fica 0-3) e outros. Um vem da nota da matriz (Budućnost x Lovćen, 2011/12).
+   - (d) **pontos:** o Zeta fica com 78 em 2006/07, com 1 a menos pelo W.O. (RSSSF; a Wikipédia dá 79). Berane -1 (2011/12), Mogren -1 (2012/13) e as outras punições vêm das tabelas da Wikipédia.
+   - (e) **2019/20:** o Budućnost é campeão pela tabela do abandono. Caíram o Grbalj (último) e o Kom (barragem), pela RSSSF e pela Wikipédia. Os 25 jogos "ANU" do ogol ficam fora.
+   - (f) **não caiu** (D-18): o Čelik em 2013/14, que desistiu antes de 2014/15 (o Mornar ficou com a vaga).
+   - (g) **ogol corrigido:**
+     - o Kom x Petrovac de 2007/08: o 3-0 foi revogado, e o jogo foi disputado em 28/11/2007 (1-0);
+     - os 2 "SUSP" de 2017/18, com o placar da RSSSF e da matriz;
+     - a data do Sutjeska x OFK Titograd de 2018/19;
+     - 2 jogos repetidos de 2025/26, que saíram;
+     - as barragens ("POff"/"POut"), fora.
+   - (h) **identidade:**
+     - os três Mladost de Podgorica separados pelo código do ogol (OFK Titograd 8804, FK Podgorica 105528, Mladost Donja Gorica 246190);
+     - "OFK Titograd" fica com a sigla, como o OFK Beograd;
+     - "Arsenal Tivat" (o Arsenal é o inglês).
+   - (i) **artilheiros:** pela Wikipédia, conferidos com a RSSSF (montegtops.html). Em 2012/13 sai o Korać, que só a ficha do artigo dá empatado.
+6. **O que não deu para fazer:**
+   - Autores dos gols e cartões fora de 2006/07 e da 1ª rodada de 2007/08 (só a RSSSF os tem).
+   - Hora em 2006/07 e em parte de 2007/08 a 2012/13.
+   - Rodadas da RSSSF de 2011/12 e 2025/26: ela só tem a tabela.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2008/09: as duas tabelas discordam entre si, e ficaram os placares do ogol.
+   - As 3 temporadas com uma tabela divergente: 2006/07, 2012/13 e 2024/25.
+   - A chave "OFK Titograd".
+   - O Korać de 2023/24: 16 gols na Wikipédia e 18 na RSSSF (ficou a Wikipédia).
+8. **Próxima tarefa:** a próxima liga do lote 4, quando o Guilherme mandar.
+
+## Recado de fim de coleta — wal-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `wal-1`, Campeonato Galês, de 1992/93 a 2025/26: League of Wales (até 2001/02), Welsh Premier League (2002/03 a 2018/19) e Cymru Premier (desde 2019/20). Escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026.
+   - Entram os 34 títulos da RSSSF (walchamp.html). Até 2009/10, turno e returno; desde 2010/11, a fase regular e o split (grupo do título e grupo de rebaixamento, com os pontos acumulados).
+   - Ficam de fora os play-offs de vaga europeia, as barragens e promoções com a 2ª divisão, as ligas regionais de antes de 1992 e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)"), junto com as outras cinco ligas da coleta em paralelo (4º lote).
+3. **Números:**
+   - 34 edições e 8.963 jogos: 7.327 com data, 6.923 com rodada e 386 com público (1995/96).
+   - 28.192 gols, 11.603 com autor (3.248 da RSSSF e 8.355 da ESPN). 44 clubes.
+   - 105 tabelas conferidas e 13 divergentes; 24 das 34 temporadas fecham inteiras. Nas outras, a outra tabela fecha com os jogos, menos em 1999/00, que está explicada.
+   - Os 34 campeões batem com a RSSSF: The New Saints 18, Barry Town 7, Bangor City 3, Connah's Quay 2, Rhyl 2, Cwmbran 1 e Llanelli 1.
+   - Teste de carga "-> OK"; as varreduras não acusam nada.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `wal-1` (pacote em `data/coleta/wal-1/pacote/`); país WAL;
+   - desde 2010/11, as fases "Primeira fase", "Grupo do título" e "Grupo de rebaixamento"; os grupos levam os jogos e os pontos da fase regular;
+   - 2019/20 é INTERROMPIDA: a ordem é pela média de pontos por jogo (vai na observação da linha), há jogos a menos, e o campeão foi declarado;
+   - a hora é a do ogol, sem converter o fuso, como nas outras ligas;
+   - escudos: os do ogol (calendários em `data/cache/ogol-wal-1/`).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** a matriz da Wikipédia. O ogol (1993/94 e desde 1999/00) e a RSSSF (as rodadas desde 1998/99, os jogos por data de 1995/96 e a matriz de 1997/98) entram casados par a par. O placar que fecha melhor com as tabelas fica (19 trocas);
+   - (b) **mando:** o da matriz só muda quando o ogol e a RSSSF concordam com a outra casa (5 jogos). Com uma fonte só contra, fica o da matriz, com a observação;
+   - (c) **split:** a tabela da Wikipédia é a da temporada inteira, e os 6 primeiros formam o grupo do título. Em 2024/25 e 2025/26 ela vem em três tabelas, e o ogol de 2025/26 numera o split de 1 a 10 (o importador separa pela data);
+   - (d) **2019/20:** os jogos do split vêm da RSSSF, com a data do ogol; os 3 não disputados saem. A classificação é pela média de pontos, com o Connah's Quay campeão e Carmarthen e Airbus rebaixados;
+   - (e) **punições:** as da Wikipédia, conferidas com a RSSSF: 1992/93 Mold -3; 1999/00 Inter Cardiff -1 e Conwy -3; 2004/05 Afan Lido -3; 2005/06 Cwmbran -13, Newtown -5 e Grange Quins -1; 2006/07 Porthmadog -3; 2008/09 Caernarfon -3; 2011/12 Newtown -3 e Aberystwyth -1; 2012/13 Connah's Quay -1; 2013/14 Aberystwyth -3 e Airbus -1; 2018/19 Carmarthen -3; 2021/22 Connah's Quay -18; 2022/23 Airbus -6 e Penybont -6; 2023/24 Pontypridd -9, Penybont -6 e Cardiff Met -3;
+   - (f) **não caíram** (D-18): Ton Pentre 1996/97 (desistiu), Ebbw Vale 1997/98 (excluído e fechado), Inter Cardiff 1999/00 e Oswestry Town 2002/03 (fusões), e Rhyl 2009/10, Neath 2011/12, Port Talbot 2015/16 e Bangor City 2017/18 (sem a licença). O Cefn Druids de 2004/05 e os outros que escaparam ficam só com a observação;
+   - (g) **correções com fonte:** dois jogos da RSSSF (2003/04 e 2005/06); um jogo repetido do ogol (2016/17); uma data do ogol tirada (2000/01); 7 datas da RSSSF onde o ogol repete a de outra rodada;
+   - (h) **identidade:** TNS, Llansantffraid e Total Network Solutions são um clube só (The New Saints). Barry Town fica no Barry Town United, Llanelli no Llanelli Town e Conwy United no Conwy Borough. O Inter Cardiff (1990-2000) fica separado do Cardiff Met (UWIC Inter Cardiff desde 2000/01); a Wikipédia liga o Inter Cardiff de três temporadas ao UWIC, e isso foi corrigido. O Briton Ferry Athletic fica separado do Briton Ferry Llansawel. Não há nome repetido com outros países;
+   - (i) **autores:** pela RSSSF e pela ESPN (2010/11 a 2024/25), só nos jogos em que os gols fecham com o placar.
+6. **O que não deu para fazer:**
+   - datas de 1992/93, 1994/95, 1996/97 e 1997/98;
+   - rodadas antes de 1998/99, fora 1993/94;
+   - autores dos gols de 2025/26 e de boa parte de antes de 2010/11;
+   - cartões, artilheiros, estádio e árbitro.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1998/99 (12 placares do Caersws trocados pela RSSSF);
+   - 1999/00 (as tabelas do Rhayader e do Conwy);
+   - o país do The New Saints e do Oswestry Town (WAL, com sede em Oswestry, na Inglaterra);
+   - 2025/26 (a data só do ogol, com o split separado pela data);
+   - a regra do mando (diferente da do mlt-1).
+8. **Próxima tarefa:** as outras ligas do lote 4, com o agente principal juntando os arquivos comuns.
+
+## Recado de fim de coleta — smr-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `smr-1`, Campeonato Samarinês, de 1985/86 a 2025/26: os 41 títulos da lista de campeões da RSSSF (sanmchamp.html; opção A e identidade 1, aprovadas pelo Guilherme em 23/12/2026). Cada temporada entra com as fases que decidem o título:
+   - a liga única em 1985/86 e desde 2022/23 (o campeão é o 1º);
+   - a Serie A1 e o play-off do título de 1986/87 a 1995/96, com os clubes da Serie A2 que o jogaram;
+   - os dois grupos e o play-off em eliminação dupla de 1996/97 a 2017/18;
+   - as três fases em 2018/19 e 2019/20 (2019/20 interrompida pela covid-19);
+   - a liga e o play-off em 2020/21 e 2021/22.
+   Ficam de fora a tabela da Serie A2, o play-off do 2º lugar e da vaga europeia de 2022/23 a 2025/26 (como no mlt-1) e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)"), junto com as outras cinco ligas da coleta em paralelo (4º lote).
+3. **Números:**
+   - 41 edições e 6.074 jogos (5.721 da fase de liga e 353 do play-off); 4.559 com data, 1.720 com hora e 5.030 com rodada.
+   - 17.878 gols, 645 com o autor (RSSSF, 499 de 2004/05).
+   - 19 clubes.
+   - Tabelas: 132 comparadas com os jogos, 123 batem e 9 divergem. Fecham inteiras 33 das 38 temporadas com jogos na fase de liga. As 5 que não fecham são 1985/86, 1986/87 e 1992/93 (só a matriz da Wikipédia, que não fecha com as duas tabelas, iguais entre si) e 1998/99 e 2007/08 (erro de digitação numa das tabelas; a outra fecha).
+   - Os 41 campeões batem com a lista da RSSSF: Tre Fiori 9, La Fiorita 6, Tre Penne 5, Folgore Falciano 5, Domagnano 4, Faetano 3, Murata 3, Virtus 2; Libertas, Cosmos, Pennarossa e Montevito/Fiorentino 1 cada. Os vices batem em 38 de 40 (veja o item 5h).
+   - Teste de carga "-> OK". As varreduras dão só 3 avisos "na classificação sem jogar" (veja o item 4). O datas_repetidas não dá nenhum.
+4. **Pedidos ao banco e ao painel:**
+   - Carregar `smr-1`; o pacote está em `data/coleta/smr-1/pacote/`. País SMR, só ele.
+   - Nomes de exibição "Aurora (San Marino)" e "Cosmos (San Marino)", porque o bol-1 e o pan-1 já têm "Aurora" e "Cosmos".
+   - Fases:
+     - "Liga" e "Fase regular";
+     - "Fase de grupos", com os grupos A e B; os jogos entre grupos ficam sem grupo e contam na tabela dos dois;
+     - "Primeira fase" (grupos A e B) e "Segunda fase" (grupos Q1 e Q2), em 2018/19 e 2019/20;
+     - no play-off: "Eliminatória" (a eliminação dupla, com a rodada), "Fase preliminar", "Quartas de final", "Semifinal", os jogos do 5º ao 8º lugar de 2018/19, "Disputa do 3º lugar" e "Final".
+   - 1987/88, 1988/89 e 1989/90 só têm a tabela da fase de liga e os jogos do play-off. A varredura acusa "na classificação sem jogar" nessas três, como esperado.
+   - De 1987/88 a 1995/96, a classificação traz os clubes da Serie A2 que jogaram o play-off, com uma observação. O vice de 1987/88 (Virtus) é um deles.
+   - 2019/20 não tem vice.
+   - Escudos: os do ogol, em `data/cache/ogol-smr-1/` (2008/09, 2012/13 e desde 2018/19).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **Base:** em cada fase de liga, a fonte completa que fecha melhor com as tabelas publicadas; no empate, a RSSSF, depois o ogol, depois a matriz. Fica assim: a RSSSF em quase todas as fases desde 1995/96; a matriz de 1985/86 a 1994/95 e em 2010/11 e 2011/12; o ogol em 2025/26. As outras fontes dão a data, a hora e a rodada. Um placar de outra fonte só fica se fecha melhor com as tabelas, com a trava do isr-1.
+   - (b) **Pares repetidos na RSSSF:** quando a RSSSF dá o mesmo par duas vezes com o mesmo mando, fica o mando da matriz (8 jogos de 1996/97 a 2006/07). Em 2008/09 (Cosmos x Cailungo) e 2012/13 (Tre Penne x San Giovanni) ficam os dois jogos, porque o ogol também os repete.
+   - (c) **Números publicados:** em 1985/86, 1986/87 e 1992/93, a classificação final fica com os números da tabela publicada (a observação vai na linha), porque a matriz não fecha com as tabelas e não há 3ª fonte.
+   - (d) **Ordem dos empatados:** fica a da Wikipédia, ou a da RSSSF quando ela mostra o confronto direto e a Wikipédia não o segue (2014/15 grupo A, 2018/19 grupo Q1, 2020/21).
+   - (e) **Play-off:** vem da RSSSF, conferido com a Wikipédia e o ogol. O ogol só casa pelo mesmo placar; em 2021/22, as duas semifinais dele caem no mesmo dia, e fica a data da RSSSF. Em 2020/21 e 2021/22, o empate em jogo único classifica o mais bem colocado na liga (observação no jogo).
+   - (f) **Classificação (D-02):** os clubes do play-off pela fase alcançada, depois a última fase de liga. Os números somam todos os jogos.
+   - (g) **2019/20:** INTERROMPIDA e CAMPEAO_DECLARADO: o Tre Fiori, 1º do grupo 1 da 2ª fase. Os 38 jogos "ANU" e "ADI" do ogol ficam fora.
+   - (h) **Vice de 2022/23 e 2023/24:** o 2º da liga. A RSSSF dá o vencedor do play-off do 2º lugar, que está fora do escopo.
+   - (i) **Identidade:**
+     - o Montevito é o FC Fiorentino (redirecionamento);
+     - Juvenes e Dogana ficam separados até a fusão de 2000 (exceção aprovada), e a fusão não é queda (NAO_REBAIXADOS);
+     - o San Marino Academy U-22 tem chave própria.
+   - (j) **Pontos e rebaixamento:** 2 pontos por vitória até 1994/95 e 3 desde 1995/96. Rebaixado é quem não está na Serie A1 seguinte (até 1994/95); desde 1996/97 não há rebaixamento.
+6. **O que não deu para fazer:**
+   - datas de 1985/86 a 1997/98 e de 2010/11 e 2011/12;
+   - a hora fora dos anos do ogol;
+   - os jogos da fase de liga de 1987/88 a 1989/90;
+   - autores dos gols fora de 2004/05 e de alguns jogos; cartões e artilheiros.
+7. **Onde a revisão deve olhar primeiro:**
+   - a matriz de 1985/86, 1986/87 e 1992/93, e as tabelas de 1986/87 a 1992/93, que não fecham nos gols;
+   - os mandos dos pares repetidos da RSSSF;
+   - a matriz de 2007/08 (121 placares diferentes da RSSSF);
+   - o mando de 5 jogos da 1ª rodada de 1985/86;
+   - as semifinais de 2021/22;
+   - os pênaltis da final de 1987/88 (3-2 na página da temporada, 6-5 na lista de campeões);
+   - os clubes da Serie A2 na classificação de 1987/88 a 1995/96.
+8. **Próxima tarefa:** as outras ligas do 4º lote (Irlanda do Norte, Luxemburgo, Montenegro, País de Gales e URSS), com o escopo já aprovado.
+
+## Recado de fim de coleta — urs-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `urs-1`, Campeonato Soviético, de 1936 a 1991 (escopo A e identidade 1, aprovados pelo Guilherme em 23/12/2026).
+   - Entram os 54 títulos "National First Division" da lista de campeões da RSSSF.
+   - São duas edições em 1936 e duas em 1976: "1936 primavera", "1936 outono", "1976 primavera" e "1976 outono".
+   - Cada edição tem todas as fases da 1ª divisão: as duas fases de 1960, 1961, 1962 e 1969, os desempates pelo título de 1964 e 1970 e o desempate de permanência de 1964 (Torpedo Kutaisi x Volga Gorky), estes três na fase "Desempate".
+   - Ficam de fora:
+     - o 1941 (abandonado) e 1942 a 1944 (não jogados);
+     - os torneios de seleções de 1922 a 1935;
+     - as barragens com a 1ª Liga, as divisões de baixo e a Copa.
+2. **Commit:** o deste recado ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)"), junto com as outras cinco ligas da coleta em paralelo (4º lote).
+3. **Números:**
+   - 54 edições e 12.296 jogos, todos com data: 12.292 com rodada, 5.333 com hora e 9.498 com público.
+   - 31.307 gols, dos quais 31.249 com autor.
+   - 64 clubes: 24 novos e 40 com a chave de outros cadastros.
+   - 132 tabelas conferidas e 4 divergentes. 50 das 54 temporadas fecham inteiras. Nas outras 4 (1938, 1960, 1983 e 1985), uma das tabelas tem erro e a outra fecha com os jogos.
+   - Os 54 campeões batem com a RSSSF: Dynamo Kyiv 13, Spartak 12, Dynamo Moscow 11, CSKA 7, Torpedo 3, Dinamo Tbilisi 2, Dnipro 2, e Ararat, Dinamo Minsk, Zorya e Zenit 1 cada.
+   - Teste de carga "-> OK". As varreduras dão só "jogou e não está na classificação" para os dois desistentes com jogos anulados (Lokomotiv Tbilisi 1940 e Žalgiris 1990).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `urs-1` (pacote em `data/coleta/urs-1/pacote/`):
+     - a competição tem o país URS;
+     - os clubes ficam com o país de hoje: RUS, UKR, GEO, BLR, ARM, AZE, KAZ, UZB, TJK, MDA, LTU, LVA e EST;
+   - chaves iguais às da rus-1, ukr-1, geo-1, blr-1, arm-1, aze-1, kaz-1, mda-1, ltu-1, lva-1, est-1, uzb-1 e tjk-1. O histórico do clube junta a liga soviética com a do país;
+   - 1960, 1961, 1962 e 1969:
+     - fases "Primeira fase" (grupos "1" e "2") e "Segunda fase" (grupos "1º ao 6º"...);
+     - a classificação final segue os grupos de colocação, com os números da 2ª fase como as tabelas os contam;
+   - "Desempate" em 1964 (dois jogos) e 1970 (o 0-0 e o jogo extra): o painel os tira da tabela;
+   - 1973: pontos_empate 0 e o ponto dos pênaltis em `ajuste_pontos`;
+   - 1978 a 1988: o limite de empates em `ajuste_pontos` negativo;
+   - escudos: os do ogol (calendários em `data/cache/ogol-urs-1/`, de 1970 a 1991).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:**
+     - a RSSSF jogo a jogo, conferida com a matriz e a tabela da Wikipédia (trava do isr-1);
+     - o ogol como 3ª fonte de 1970 a 1991: dele vêm a hora, como ele dá, e o código do jogo. Ele confirma a RSSSF em quase todas as diferenças com a matriz.
+   - (b) **fora de campo:**
+     - os "Awarded" da RSSSF (1938, 1947, 1961), o "–:+" da matriz em 1960 e os "+:-" de 1940 e 1976 ficam como W.O. sem gols, como as tabelas soviéticas os contam;
+     - n/p: os 20 jogos do Lokomotiv Tbilisi em 1940 e o do Žalgiris em 1990 (este pelo ogol e pela nota da Wikipédia);
+     - os jogos do CDSA (1952) e do MVO (1953) não estão nas fontes.
+   - (c) **mando e placar:**
+     - 5 jogos com o mando da matriz, porque a RSSSF repete o mando do par (1939, 1940, 1953, 1965 e 1972);
+     - 2 placares da matriz (1984 e 1985), confirmados pelo ogol.
+   - (d) **duas fases:** os jogos levados da 1ª fase pela regra que reproduz o número de jogos das tabelas:
+     - nenhum em 1960;
+     - todos em 1961 e no grupo do 15º ao 20º de 1969;
+     - os jogos entre os clubes do grupo em 1962 e no grupo do 1º ao 14º de 1969.
+   - (e) **não caíram (D-18):**
+     - Dinamo Tbilisi 1989 e Žalgiris 1990: saíram para as ligas nacionais;
+     - Admiralteyets 1961: dissolvido;
+     - CDKA 1936 outono: voltou ao Grupo A em 1937.
+     - Em 1940, os rebaixados saem pela marca da RSSSF, porque 1941 a 1944 ficam fora. Em 1991 ninguém caiu, porque as tabelas não marcam rebaixados.
+   - (f) **identidade** (um clube por artigo da Wikipédia):
+     - CDKA, CDSA, CSK MO e CSKA são um clube;
+     - Stalinets e Zenit Leningrad são o Zenit; em 1938, quando os dois jogaram, o "Zenit Leningrad" fica à parte;
+     - Krasnaya Zarya e Elektrik formam o Elektrosila, à parte do Zenit;
+     - os links vermelhos ficam pelo nome do link (Admiralteyets, Trudovyye Rezervy, Krylia Sovetov Moscow...);
+     - o MVO fica como "MVO Moscow";
+     - o Pamir fica com a chave "Pamir Dushanbe" do tjk-1;
+     - o Tavriya fica com UKR.
+   - (g) **critério de desempate:** o que reproduz a ordem publicada (média de gols, saldo, vitórias ou confronto direto). A ordem final é sempre a publicada.
+6. **O que não deu para fazer:**
+   - hora antes de 1970, no outono de 1976 e em 1991;
+   - público de 1949 a 1962 (a RSSSF não dá);
+   - cartões e árbitros;
+   - os jogos anulados do CDSA (1952) e do MVO (1953).
+7. **Onde a revisão deve olhar primeiro:**
+   - a matriz da Wikipédia de 1980 (91 placares diferentes da RSSSF e do ogol);
+   - a tabela da RSSSF de 1960 (conta como empate o CSKA x Dinamo Kiev que a Wikipédia dá ao Dinamo);
+   - os dois Zenit de 1938;
+   - a chave do Pamir (o link vai ao CSKA Pamir);
+   - as datas do ogol de 1991 (15 diferentes da RSSSF, jogos adiados).
+8. **Próxima tarefa:** as outras ligas do lote, com o escopo para o Guilherme antes.
+
+## Correção — mkd-1 — 23/12/2026
+
+Para o agente 1 (banco e painel). A observação de 2009/10 em `data/coleta/mkd-1/pacote/edicoes.csv` (commit 611a50a9) dizia "pontos oficiais da RSSSF e do magyarfutball", um texto herdado do importador do hun-1; o magyarfutball não é fonte da Macedônia do Norte. O texto passou a "pontos oficiais" (`coleta/mkd-1/importar.py`) e o pacote foi refeito: só o edicoes.csv mudou. Achado pelo agente do mne-1 na coleta do 4º lote. Commit: o do 4º lote ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)").

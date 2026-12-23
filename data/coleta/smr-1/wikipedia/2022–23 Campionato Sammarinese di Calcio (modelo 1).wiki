@@ -1,0 +1,66 @@
+<!-- Template:2022–23 Campionato Sammarinese di Calcio table -->
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.flashscore.com/football/san-marino/campionato-sammarinese/#/UVPrTqBC/table/overall Flashscore]
+
+<!--Update team positions here-->
+|team1=TPE |team2=COS |team3=LFI |team4=VIR |team5=TFI |team6=LIB |team7=FOL |team8=MUR |team9=JUV |team10=DOM |team11=FAE |team12=PEN |team13=SGI |team14=FTO |team15=CAI
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLPR |result2=SP |result3=SP |result4=SP |result5=SP |result6=SP |result7=SP |result8=PO |result9=PO |result10=PO |result11=PO
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_CAI=4 |draw_CAI=6 |loss_CAI=18|gf_CAI=29|ga_CAI=69<!-- Cailungo -->
+|win_COS=20|draw_COS=7 |loss_COS=1 |gf_COS=64|ga_COS=13<!-- Cosmos -->
+|win_DOM=6 |draw_DOM=8 |loss_DOM=14|gf_DOM=36|ga_DOM=48<!-- Domagnano -->
+|win_FAE=7 |draw_FAE=4 |loss_FAE=17|gf_FAE=35|ga_FAE=63<!-- Faetano -->
+|win_FTO=5 |draw_FTO=8 |loss_FTO=15|gf_FTO=37|ga_FTO=58<!-- Fiorentino -->
+|win_FOL=9 |draw_FOL=4 |loss_FOL=15|gf_FOL=32|ga_FOL=49<!-- Folgore -->
+|win_JUV=8 |draw_JUV=5 |loss_JUV=15|gf_JUV=40|ga_JUV=46<!-- Juvenes/Dogana -->
+|win_LFI=18|draw_LFI=6 |loss_LFI=4 |gf_LFI=41|ga_LFI=17<!-- La Fiorita -->
+|win_LIB=12|draw_LIB=11|loss_LIB=5 |gf_LIB=49|ga_LIB=33<!-- Libertas -->
+|win_MUR=9 |draw_MUR=3 |loss_MUR=16|gf_MUR=41|ga_MUR=57<!-- Murata -->
+|win_PEN=7 |draw_PEN=4 |loss_PEN=17|gf_PEN=39|ga_PEN=57<!-- Pennarossa -->
+|win_SGI=6 |draw_SGI=5 |loss_SGI=17|gf_SGI=28|ga_SGI=54<!-- San Giovanni -->
+|win_TFI=17|draw_TFI=5 |loss_TFI=6 |gf_TFI=45|ga_TFI=21<!-- Tre Fiori -->
+|win_TPE=21|draw_TPE=5 |loss_TPE=2 |gf_TPE=60|ga_TPE=19<!-- Tre Penne -->
+|win_VIR=16|draw_VIR=9 |loss_VIR=3 |gf_VIR=53|ga_VIR=25<!-- Virtus -->
+
+<!--Status-->
+|status_TPE=C
+|status_COS=O
+
+|status_text_X=Assured of at least play-offs quarterfinals, but may still qualify for Champions League
+|status_text_Y=Assured of at least play-offs first round, but may still qualify for Champions League
+|status_text_Z=Assured of at least play-offs first round, but may still qualify for play-offs quarterfinals
+
+<!--Team definitions (wikilinks in table)-->
+|name_CAI=[[S.P. Cailungo|Cailungo]]
+|name_COS=[[S.S. Cosmos|Cosmos]]
+|name_DOM=[[F.C. Domagnano|Domagnano]]
+|name_FAE=[[S.C. Faetano|Faetano]]
+|name_FTO=[[F.C. Fiorentino|Fiorentino]]
+|name_FOL=[[S.S. Folgore Falciano Calcio|Folgore]]
+|name_JUV=[[A.C. Juvenes/Dogana|Juvenes/Dogana]]
+|name_LFI=[[S.P. La Fiorita|La Fiorita]]
+|name_LIB=[[A.C. Libertas|Libertas]]
+|name_MUR=[[S.S. Murata|Murata]]
+|name_PEN=[[S.S. Pennarossa|Pennarossa]]
+|name_SGI=[[A.S. San Giovanni|San Giovanni]]
+|name_TFI=[[Tre Fiori F.C.|Tre Fiori]]
+|name_TPE=[[S.P. Tre Penne|Tre Penne]]
+|name_VIR=[[A.C. Virtus|Virtus]]
+
+<!--Table settings and rules-->
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored; 4) Head-to-head points; 5) head-to-head goal difference; 6) Head-to-head goals scored.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_CLPR=green1   |text_CLPR=Qualification for the [[2023–24 UEFA Champions League#Preliminary round|Champions League preliminary round]]
+|col_SP=yellow1 |text_SP=Qualification for the [[#Play-offs|Play-offs quarterfinals]] to [[2023–24 UEFA Europa Conference League|Europa Conference League]]
+|col_PO=yellow2 |text_PO=Qualification for the [[#Play–offs|Play-offs first round]] to [[2023–24 UEFA Europa Conference League|Europa Conference League]]
+}}</onlyinclude><noinclude>
+
+[[Category:San Marino football templates]]
+[[Category:San Marino football league templates]]
+</noinclude>

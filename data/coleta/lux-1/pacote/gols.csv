@@ -1,0 +1,2721 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2004-05-0001,Grevenmacher,Morocutti,8,,normal,RSSSF
+2004-05-0001,Grevenmacher,Albrecht,19,,normal,RSSSF
+2004-05-0001,Grevenmacher,Huss,92,,normal,RSSSF
+2004-05-0002,Swift Hesperange,Abdelkadous,54,,normal,RSSSF
+2004-05-0002,Swift Hesperange,Dürrer,77,,normal,RSSSF
+2004-05-0003,Etzella Ettelbruck,Grettnich,23,,penalti,RSSSF
+2004-05-0003,Etzella Ettelbruck,Grettnich,61,,normal,RSSSF
+2004-05-0003,Etzella Ettelbruck,Mischo,49,,normal,RSSSF
+2004-05-0003,Etzella Ettelbruck,Mischo,56,,normal,RSSSF
+2004-05-0003,Etzella Ettelbruck,Da Luz,82,,normal,RSSSF
+2004-05-0004,F91 Dudelange,Martine,52,,normal,RSSSF
+2004-05-0004,F91 Dudelange,Martine,61,,normal,RSSSF
+2004-05-0004,F91 Dudelange,Mouny,75,,normal,RSSSF
+2004-05-0005,Racing FC Union Luxembourg,Mendes,13,,normal,RSSSF
+2004-05-0005,Racing FC Union Luxembourg,Mendes,60,,normal,RSSSF
+2004-05-0005,Racing FC Union Luxembourg,Pupovac,86,,normal,RSSSF
+2004-05-0005,Pétange,Dutheil,35,,normal,RSSSF
+2004-05-0005,Pétange,Soraire,75,,normal,RSSSF
+2004-05-0006,Etzella Ettelbruck,Grettnich,2,,normal,RSSSF
+2004-05-0006,Etzella Ettelbruck,Grettnich,66,,normal,RSSSF
+2004-05-0006,Etzella Ettelbruck,Grettnich,78,,normal,RSSSF
+2004-05-0006,Etzella Ettelbruck,Mischo,14,,normal,RSSSF
+2004-05-0006,Etzella Ettelbruck,Mischo,35,,normal,RSSSF
+2004-05-0007,F91 Dudelange,Martine,2,,normal,RSSSF
+2004-05-0007,F91 Dudelange,Zerrouki,20,,normal,RSSSF
+2004-05-0007,Grevenmacher,Hug,41,,normal,RSSSF
+2004-05-0008,Pétange,Dutheil,54,,normal,RSSSF
+2004-05-0008,Jeunesse Esch,Cardoni,4,,normal,RSSSF
+2004-05-0008,Jeunesse Esch,Braun,12,,normal,RSSSF
+2004-05-0008,Jeunesse Esch,Lassine,69,,normal,RSSSF
+2004-05-0009,Spora Luxembourg,Proietti,31,,penalti,RSSSF
+2004-05-0009,Spora Luxembourg,Bei,86,,normal,RSSSF
+2004-05-0009,Wiltz 71,Libambu,81,,normal,RSSSF
+2004-05-0010,Swift Hesperange,Dürrer,36,,normal,RSSSF
+2004-05-0010,Swift Hesperange,Di Domenico,82,,normal,RSSSF
+2004-05-0010,Union Luxembourg,Bigard,85,,normal,RSSSF
+2004-05-0010,Union Luxembourg,Reiter,95,,normal,RSSSF
+2004-05-0011,Victoria Rosport,Zöllner,66,,penalti,RSSSF
+2004-05-0011,Victoria Rosport,Zöllner,83,,penalti,RSSSF
+2004-05-0011,Victoria Rosport,Wagner,88,,normal,RSSSF
+2004-05-0012,Victoria Rosport,F. Wagner,94,,normal,RSSSF
+2004-05-0013,F91 Dudelange,Hug,36,,penalti,RSSSF
+2004-05-0013,F91 Dudelange,Hug,90,,normal,RSSSF
+2004-05-0013,F91 Dudelange,Martine,39,,normal,RSSSF
+2004-05-0013,F91 Dudelange,Martine,50,,normal,RSSSF
+2004-05-0013,F91 Dudelange,Gruszczynski,71,,normal,RSSSF
+2004-05-0013,F91 Dudelange,Gruszczynski,84,,normal,RSSSF
+2004-05-0013,F91 Dudelange,Camara,76,,normal,RSSSF
+2004-05-0015,Jeunesse Esch,Pellegrino,45,,normal,RSSSF
+2004-05-0015,Jeunesse Esch,Pouget,48,,penalti,RSSSF
+2004-05-0015,Jeunesse Esch,Pouget,78,,normal,RSSSF
+2004-05-0016,Racing FC Union Luxembourg,Pupovac,4,,normal,RSSSF
+2004-05-0016,Etzella Ettelbruck,Da Luz,11,,normal,RSSSF
+2004-05-0016,Etzella Ettelbruck,Posing,41,,normal,RSSSF
+2004-05-0016,Etzella Ettelbruck,Grettnich,45,,penalti,RSSSF
+2004-05-0016,Etzella Ettelbruck,Grettnich,63,,penalti,RSSSF
+2004-05-0017,Wiltz 71,Fautré,63,,normal,RSSSF
+2004-05-0018,Avenir Beggen,Nekaa,52,,normal,RSSSF
+2004-05-0018,Avenir Beggen,Chaussy,70,,penalti,RSSSF
+2004-05-0018,Avenir Beggen,Schmit,87,,normal,RSSSF
+2004-05-0018,Swift Hesperange,Medina,24,,normal,RSSSF
+2004-05-0018,Swift Hesperange,Medina,59,,normal,RSSSF
+2004-05-0018,Swift Hesperange,Di Domenico,63,,normal,RSSSF
+2004-05-0018,Swift Hesperange,Dürrer,86,,normal,RSSSF
+2004-05-0019,F91 Dudelange,Gruszczynski,44,,normal,RSSSF
+2004-05-0019,F91 Dudelange,Gruszczynski,58,,normal,RSSSF
+2004-05-0020,Etzella Ettelbruck,Grettnich,40,,penalti,RSSSF
+2004-05-0020,Etzella Ettelbruck,Grettnich,72,,normal,RSSSF
+2004-05-0020,Etzella Ettelbruck,Mischo,50,,normal,RSSSF
+2004-05-0020,Jeunesse Esch,Pouget,32,,normal,RSSSF
+2004-05-0021,Spora Luxembourg,Belli,67,,normal,RSSSF
+2004-05-0021,Union Luxembourg,Magen,1,,normal,RSSSF
+2004-05-0021,Union Luxembourg,Reiter,85,,penalti,RSSSF
+2004-05-0022,Swift Hesperange,Medina,13,,normal,RSSSF
+2004-05-0022,Racing FC Union Luxembourg,Pupovac,59,,normal,RSSSF
+2004-05-0023,Victoria Rosport,Zöllner,44,,normal,RSSSF
+2004-05-0023,Victoria Rosport,Zöllner,73,,normal,RSSSF
+2004-05-0023,Grevenmacher,Huss,3,,normal,RSSSF
+2004-05-0024,Wiltz 71,Fichant,23,,contra,RSSSF
+2004-05-0024,Wiltz 71,Fautré,27,,normal,RSSSF
+2004-05-0024,Wiltz 71,Pasqualino,33,,normal,RSSSF
+2004-05-0024,Avenir Beggen,Krings,57,,normal,RSSSF
+2004-05-0024,Avenir Beggen,Ayyildiz,86,,normal,RSSSF
+2004-05-0025,Avenir Beggen,Ayyildiz,26,,normal,RSSSF
+2004-05-0026,F91 Dudelange,Gruszczynski,70,,normal,RSSSF
+2004-05-0026,F91 Dudelange,Milak,73,,normal,RSSSF
+2004-05-0026,F91 Dudelange,Milak,92,,normal,RSSSF
+2004-05-0026,F91 Dudelange,Martine,84,,normal,RSSSF
+2004-05-0026,Victoria Rosport,Zöllner,32,,normal,RSSSF
+2004-05-0026,Victoria Rosport,F. Wagner,39,,normal,RSSSF
+2004-05-0027,Etzella Ettelbruck,Da Luz,57,,normal,RSSSF
+2004-05-0029,Pétange,Dutheil,31,,normal,RSSSF
+2004-05-0029,Spora Luxembourg,Mendoza,21,,normal,RSSSF
+2004-05-0029,Spora Luxembourg,De Castro,39,,normal,RSSSF
+2004-05-0030,Racing FC Union Luxembourg,Tavares,46,,normal,RSSSF
+2004-05-0031,F91 Dudelange,Martine,25,,normal,RSSSF
+2004-05-0032,Swift Hesperange,Abdelkadous,15,,normal,RSSSF
+2004-05-0032,Grevenmacher,Huss,2,,penalti,RSSSF
+2004-05-0032,Grevenmacher,Huss,36,,normal,RSSSF
+2004-05-0032,Grevenmacher,Huss,57,,normal,RSSSF
+2004-05-0032,Grevenmacher,Huss,71,,normal,RSSSF
+2004-05-0032,Grevenmacher,El Aouad,90,,normal,RSSSF
+2004-05-0033,Racing FC Union Luxembourg,Pupovac,56,,normal,RSSSF
+2004-05-0034,Victoria Rosport,Schiltz,66,,normal,RSSSF
+2004-05-0035,Wiltz 71,Pasqualino,52,,normal,RSSSF
+2004-05-0035,Jeunesse Esch,S. Wagner,57,,normal,RSSSF
+2004-05-0035,Jeunesse Esch,Pouget,85,,penalti,RSSSF
+2004-05-0035,Jeunesse Esch,Braun,90,,normal,RSSSF
+2004-05-0036,Spora Luxembourg,De Castro,9,,normal,RSSSF
+2004-05-0036,Spora Luxembourg,Proietti,52,,normal,RSSSF
+2004-05-0036,Spora Luxembourg,Pujade,67,,normal,RSSSF
+2004-05-0037,Pétange,Peinado,78,,normal,RSSSF
+2004-05-0037,Etzella Ettelbruck,A. Leweck,4,,normal,RSSSF
+2004-05-0037,Etzella Ettelbruck,A. Leweck,10,,normal,RSSSF
+2004-05-0037,Etzella Ettelbruck,Mischo,54,,normal,RSSSF
+2004-05-0037,Etzella Ettelbruck,Da Mota,86,,normal,RSSSF
+2004-05-0038,F91 Dudelange,Remy,24,,normal,RSSSF
+2004-05-0038,F91 Dudelange,Remy,70,,normal,RSSSF
+2004-05-0038,Swift Hesperange,Dürrer,87,,normal,RSSSF
+2004-05-0039,Grevenmacher,Huss,13,,normal,RSSSF
+2004-05-0039,Grevenmacher,Huss,23,,normal,RSSSF
+2004-05-0039,Grevenmacher,Albrecht,48,,normal,RSSSF
+2004-05-0040,Jeunesse Esch,Cardoni,12,,normal,RSSSF
+2004-05-0040,Jeunesse Esch,J. Wagner,24,,normal,RSSSF
+2004-05-0040,Jeunesse Esch,Schaaf,88,,normal,RSSSF
+2004-05-0040,Union Luxembourg,Antonicelli,58,,normal,RSSSF
+2004-05-0041,Racing FC Union Luxembourg,Szymanski,11,,penalti,RSSSF
+2004-05-0041,Racing FC Union Luxembourg,Szymanski,35,,penalti,RSSSF
+2004-05-0041,Avenir Beggen,G. Lopes,31,,normal,RSSSF
+2004-05-0041,Avenir Beggen,Alijaj,89,,normal,RSSSF
+2004-05-0042,Victoria Rosport,Schiltz,19,,normal,RSSSF
+2004-05-0042,Spora Luxembourg,Proietti,12,,penalti,RSSSF
+2004-05-0043,Jeunesse Esch,Amodio,5,,normal,RSSSF
+2004-05-0043,Jeunesse Esch,Braun,28,,normal,RSSSF
+2004-05-0043,Jeunesse Esch,Cardoni,59,,normal,RSSSF
+2004-05-0043,Jeunesse Esch,S. Wagner,73,,normal,RSSSF
+2004-05-0044,Etzella Ettelbruck,Ferron,48,,penalti,RSSSF
+2004-05-0044,Etzella Ettelbruck,Da Mota,52,,normal,RSSSF
+2004-05-0044,Etzella Ettelbruck,Da Luz,90,,normal,RSSSF
+2004-05-0044,Victoria Rosport,F. Wagner,67,,normal,RSSSF
+2004-05-0045,Spora Luxembourg,Da Costa,42,,normal,RSSSF
+2004-05-0045,Spora Luxembourg,Fabbri,43,,normal,RSSSF
+2004-05-0045,Racing FC Union Luxembourg,Gbene,58,,normal,RSSSF
+2004-05-0045,Racing FC Union Luxembourg,Pupovac,75,,normal,RSSSF
+2004-05-0045,Racing FC Union Luxembourg,Pupovac,86,,normal,RSSSF
+2004-05-0045,Racing FC Union Luxembourg,Pupovac,94,,normal,RSSSF
+2004-05-0046,Swift Hesperange,Di Domenico,13,,normal,RSSSF
+2004-05-0046,Swift Hesperange,Crapa,43,,normal,RSSSF
+2004-05-0046,Swift Hesperange,Medina,71,,normal,RSSSF
+2004-05-0046,Pétange,Benchamma,56,,normal,RSSSF
+2004-05-0046,Pétange,Benchamma,79,,normal,RSSSF
+2004-05-0046,Pétange,Ramdedovic,76,,normal,RSSSF
+2004-05-0047,Grevenmacher,Babacic,2,,contra,RSSSF
+2004-05-0047,Grevenmacher,El Aouad,52,,normal,RSSSF
+2004-05-0047,Grevenmacher,Schmitt,72,,normal,RSSSF
+2004-05-0048,F91 Dudelange,Hug,40,,normal,RSSSF
+2004-05-0048,F91 Dudelange,Gruszczynski,45,,normal,RSSSF
+2004-05-0049,F91 Dudelange,Martine,82,,normal,RSSSF
+2004-05-0049,Union Luxembourg,Biver,34,,normal,RSSSF
+2004-05-0050,Grevenmacher,Huss,57,,normal,RSSSF
+2004-05-0050,Grevenmacher,El Aouad,64,,normal,RSSSF
+2004-05-0050,Avenir Beggen,Krings,49,,normal,RSSSF
+2004-05-0051,Pétange,Dutheil,16,,normal,RSSSF
+2004-05-0051,Pétange,Dutheil,48,,normal,RSSSF
+2004-05-0051,Pétange,Benchamma,56,,normal,RSSSF
+2004-05-0051,Pétange,Peinado,85,,normal,RSSSF
+2004-05-0052,Jeunesse Esch,S. Wagner,24,,normal,RSSSF
+2004-05-0052,Jeunesse Esch,Heinz,44,,normal,RSSSF
+2004-05-0052,Racing FC Union Luxembourg,Enger,19,,normal,RSSSF
+2004-05-0052,Racing FC Union Luxembourg,Pupovac,55,,normal,RSSSF
+2004-05-0053,Victoria Rosport,Schiltz,29,,normal,RSSSF
+2004-05-0053,Swift Hesperange,Abdelkadous,26,,normal,RSSSF
+2004-05-0053,Swift Hesperange,Medina,90,,normal,RSSSF
+2004-05-0054,Etzella Ettelbruck,Da Luz,18,,normal,RSSSF
+2004-05-0054,Etzella Ettelbruck,Da Luz,40,,normal,RSSSF
+2004-05-0054,Etzella Ettelbruck,Holtz,90,,normal,RSSSF
+2004-05-0055,Racing FC Union Luxembourg,Enger,22,,normal,RSSSF
+2004-05-0055,Grevenmacher,Huss,27,,normal,RSSSF
+2004-05-0056,F91 Dudelange,Remy,93,,normal,RSSSF
+2004-05-0057,Jeunesse Esch,Braun,8,,normal,RSSSF
+2004-05-0057,Jeunesse Esch,S. Wagner,22,,normal,RSSSF
+2004-05-0057,Jeunesse Esch,S. Wagner,65,,normal,RSSSF
+2004-05-0057,Jeunesse Esch,S. Wagner,84,,normal,RSSSF
+2004-05-0058,Etzella Ettelbruck,Mischo,51,,normal,RSSSF
+2004-05-0059,Pétange,Dutheil,29,,normal,RSSSF
+2004-05-0059,Pétange,Dutheil,61,,normal,RSSSF
+2004-05-0059,Pétange,Latic,34,,normal,RSSSF
+2004-05-0059,Pétange,Soraire,88,,normal,RSSSF
+2004-05-0060,Wiltz 71,Fautré,21,,normal,RSSSF
+2004-05-0060,Victoria Rosport,F. Wagner,48,,normal,RSSSF
+2004-05-0060,Victoria Rosport,F. Wagner,70,,normal,RSSSF
+2004-05-0061,F91 Dudelange,Cicchirillo,12,,normal,RSSSF
+2004-05-0061,F91 Dudelange,Cicchirillo,82,,normal,RSSSF
+2004-05-0061,F91 Dudelange,Martine,25,,normal,RSSSF
+2004-05-0062,Etzella Ettelbruck,Mischo,26,,normal,RSSSF
+2004-05-0062,Etzella Ettelbruck,Mischo,72,,normal,RSSSF
+2004-05-0063,Grevenmacher,El Aouad,64,,normal,RSSSF
+2004-05-0063,Jeunesse Esch,J. Wagner,53,,normal,RSSSF
+2004-05-0064,Pétange,Carème,81,,normal,RSSSF
+2004-05-0065,Swift Hesperange,Crapa,27,,normal,RSSSF
+2004-05-0065,Swift Hesperange,Medina,66,,normal,RSSSF
+2004-05-0066,Victoria Rosport,Gaspar,30,,normal,RSSSF
+2004-05-0066,Victoria Rosport,Zöllner,54,,normal,RSSSF
+2004-05-0066,Victoria Rosport,Zöllner,75,,normal,RSSSF
+2004-05-0066,Victoria Rosport,F. Wagner,63,,normal,RSSSF
+2004-05-0066,Victoria Rosport,F. Wagner,88,,normal,RSSSF
+2004-05-0066,Union Luxembourg,Magen,81,,normal,RSSSF
+2004-05-0067,Avenir Beggen,Vieira,21,,normal,RSSSF
+2004-05-0067,Etzella Ettelbruck,Da Luz,16,,normal,RSSSF
+2004-05-0067,Etzella Ettelbruck,Da Luz,76,,normal,RSSSF
+2004-05-0067,Etzella Ettelbruck,Da Luz,83,,normal,RSSSF
+2004-05-0067,Etzella Ettelbruck,Lariccia,17,,contra,RSSSF
+2004-05-0067,Etzella Ettelbruck,Mannon,90,,normal,RSSSF
+2004-05-0068,Grevenmacher,Huss,8,,normal,RSSSF
+2004-05-0068,F91 Dudelange,Kabongo,12,,normal,RSSSF
+2004-05-0068,F91 Dudelange,Gruszczynski,30,,normal,RSSSF
+2004-05-0068,F91 Dudelange,Remy,35,,normal,RSSSF
+2004-05-0068,F91 Dudelange,Martine,69,,normal,RSSSF
+2004-05-0068,F91 Dudelange,Martine,88,,normal,RSSSF
+2004-05-0069,Pétange,Dutheil,36,,normal,RSSSF
+2004-05-0069,Pétange,Dutheil,47,,normal,RSSSF
+2004-05-0069,Pétange,Latic,67,,normal,RSSSF
+2004-05-0070,Racing FC Union Luxembourg,Pupovac,5,,normal,RSSSF
+2004-05-0070,Victoria Rosport,F. Wagner,7,,normal,RSSSF
+2004-05-0070,Victoria Rosport,Schiltz,33,,normal,RSSSF
+2004-05-0070,Victoria Rosport,Schiltz,92,,normal,RSSSF
+2004-05-0071,Swift Hesperange,Stegmann,59,,normal,RSSSF
+2004-05-0071,Swift Hesperange,Medina,83,,normal,RSSSF
+2004-05-0072,Wiltz 71,Barbosa,70,,normal,RSSSF
+2004-05-0072,Wiltz 71,Fautré,86,,normal,RSSSF
+2004-05-0073,Etzella Ettelbruck,Holtz,40,,normal,RSSSF
+2004-05-0073,Etzella Ettelbruck,C. Leweck,76,,normal,RSSSF
+2004-05-0073,Racing FC Union Luxembourg,Pupovac,20,,normal,RSSSF
+2004-05-0073,Racing FC Union Luxembourg,Pupovac,26,,normal,RSSSF
+2004-05-0073,Racing FC Union Luxembourg,Pupovac,88,,normal,RSSSF
+2004-05-0073,Racing FC Union Luxembourg,Pupovac,90,,normal,RSSSF
+2004-05-0074,Pétange,Peinado,8,,normal,RSSSF
+2004-05-0074,Pétange,Dutheil,80,,normal,RSSSF
+2004-05-0074,Pétange,Carème,92,,normal,RSSSF
+2004-05-0074,Grevenmacher,Huss,3,,normal,RSSSF
+2004-05-0075,F91 Dudelange,Cicchirillo,20,,normal,RSSSF
+2004-05-0075,F91 Dudelange,Martine,62,,normal,RSSSF
+2004-05-0075,F91 Dudelange,Martine,67,,normal,RSSSF
+2004-05-0075,F91 Dudelange,Martine,70,,normal,RSSSF
+2004-05-0076,Swift Hesperange,Di Domenico,62,,penalti,RSSSF
+2004-05-0076,Avenir Beggen,Chaussy,45,,penalti,RSSSF
+2004-05-0076,Avenir Beggen,Ayyildiz,74,,normal,RSSSF
+2004-05-0076,Avenir Beggen,Ayyildiz,92,,normal,RSSSF
+2004-05-0078,Wiltz 71,Fautré,81,,normal,RSSSF
+2004-05-0079,Union Luxembourg,Baum,89,,normal,RSSSF
+2004-05-0080,F91 Dudelange,Cicchirillo,64,,normal,RSSSF
+2004-05-0080,F91 Dudelange,Camara,90,,normal,RSSSF
+2004-05-0081,Victoria Rosport,Zöllner,44,,normal,RSSSF
+2004-05-0081,Victoria Rosport,Schiltz,78,,normal,RSSSF
+2004-05-0082,Jeunesse Esch,Pouget,39,,normal,RSSSF
+2004-05-0082,Jeunesse Esch,S. Wagner,55,,normal,RSSSF
+2004-05-0082,Etzella Ettelbruck,A. Leweck,47,,normal,RSSSF
+2004-05-0082,Etzella Ettelbruck,Da Mota,64,,normal,RSSSF
+2004-05-0083,Swift Hesperange,Dürrer,5,,normal,RSSSF
+2004-05-0084,Victoria Rosport,Schiltz,54,,normal,RSSSF
+2004-05-0084,Victoria Rosport,F. Wagner,65,,normal,RSSSF
+2004-05-0084,F91 Dudelange,Milak,17,,normal,RSSSF
+2004-05-0084,F91 Dudelange,Remy,50,,normal,RSSSF
+2004-05-0085,Etzella Ettelbruck,Mischo,17,,normal,RSSSF
+2004-05-0085,Etzella Ettelbruck,Holtz,52,,normal,RSSSF
+2004-05-0085,Grevenmacher,Zerrouki,75,,normal,RSSSF
+2004-05-0086,Pétange,Dutheil,24,,normal,RSSSF
+2004-05-0086,Pétange,Dutheil,84,,normal,RSSSF
+2004-05-0086,Pétange,Sabotic,59,,normal,RSSSF
+2004-05-0086,Pétange,Ramdedovic,80,,normal,RSSSF
+2004-05-0087,Jeunesse Esch,Pouget,83,,normal,RSSSF
+2004-05-0088,Union Luxembourg,Bigard,54,,normal,RSSSF
+2004-05-0088,Union Luxembourg,Babacic,58,,normal,RSSSF
+2004-05-0088,Avenir Beggen,Calvaruso,59,,normal,RSSSF
+2004-05-0088,Avenir Beggen,G. Lopes,90,,normal,RSSSF
+2004-05-0089,Wiltz 71,Fautré,83,,normal,RSSSF
+2004-05-0090,Etzella Ettelbruck,A. Leweck,44,,normal,RSSSF
+2004-05-0091,Grevenmacher,El Aouad,16,,normal,RSSSF
+2004-05-0091,Grevenmacher,El Aouad,70,,normal,RSSSF
+2004-05-0091,Grevenmacher,Huss,90,,normal,RSSSF
+2004-05-0092,Jeunesse Esch,Pouget,57,,normal,RSSSF
+2004-05-0093,Pétange,Dutheil,32,,normal,RSSSF
+2004-05-0093,Pétange,Soraire,81,,normal,RSSSF
+2004-05-0093,Victoria Rosport,Zöllner,18,,normal,RSSSF
+2004-05-0093,Victoria Rosport,Huwer,47,,normal,RSSSF
+2004-05-0093,Victoria Rosport,Huwer,88,,normal,RSSSF
+2004-05-0094,Racing FC Union Luxembourg,Pupovac,67,,normal,RSSSF
+2004-05-0094,Racing FC Union Luxembourg,Spogen,69,,normal,RSSSF
+2004-05-0094,Racing FC Union Luxembourg,Mendes,89,,normal,RSSSF
+2004-05-0094,Union Luxembourg,Muhovic,29,,normal,RSSSF
+2004-05-0095,Wiltz 71,Florkin,7,,normal,RSSSF
+2004-05-0095,Wiltz 71,Florkin,62,,normal,RSSSF
+2004-05-0095,Wiltz 71,Fautré,82,,normal,RSSSF
+2004-05-0096,Jeunesse Esch,S. Wagner,53,,normal,RSSSF
+2004-05-0096,Jeunesse Esch,Amodio,58,,normal,RSSSF
+2004-05-0096,Jeunesse Esch,Pouget,60,,normal,RSSSF
+2004-05-0097,Racing FC Union Luxembourg,Pupovac,59,,normal,RSSSF
+2004-05-0097,Racing FC Union Luxembourg,Bernard,87,,normal,RSSSF
+2004-05-0098,Etzella Ettelbruck,Da Mota,22,,normal,RSSSF
+2004-05-0098,Etzella Ettelbruck,Da Mota,73,,normal,RSSSF
+2004-05-0098,Etzella Ettelbruck,Da Mota,74,,normal,RSSSF
+2004-05-0098,Pétange,Dervisevic,59,,normal,RSSSF
+2004-05-0099,Spora Luxembourg,Belli,23,,normal,RSSSF
+2004-05-0099,Spora Luxembourg,Da Costa,88,,normal,RSSSF
+2004-05-0099,Victoria Rosport,Schiltz,9,,normal,RSSSF
+2004-05-0099,Victoria Rosport,Schiltz,28,,normal,RSSSF
+2004-05-0099,Victoria Rosport,Schiltz,63,,normal,RSSSF
+2004-05-0099,Victoria Rosport,F. Wagner,43,,normal,RSSSF
+2004-05-0099,Victoria Rosport,Zöllner,74,,penalti,RSSSF
+2004-05-0100,Swift Hesperange,Medina,54,,normal,RSSSF
+2004-05-0100,Swift Hesperange,Medina,83,,normal,RSSSF
+2004-05-0100,F91 Dudelange,Saboga,90,,normal,RSSSF
+2004-05-0101,Wiltz 71,Barbosa,45,,normal,RSSSF
+2004-05-0101,Wiltz 71,Pasqualino,90,,normal,RSSSF
+2004-05-0101,Grevenmacher,C. Pauly,33,,normal,RSSSF
+2004-05-0101,Grevenmacher,El Aouad,71,,normal,RSSSF
+2004-05-0102,Avenir Beggen,Melo,54,,normal,RSSSF
+2004-05-0102,Spora Luxembourg,Belli,1,,penalti,RSSSF
+2004-05-0103,F91 Dudelange,Zeghdane,70,,normal,RSSSF
+2004-05-0103,F91 Dudelange,Hug,90,,normal,RSSSF
+2004-05-0103,F91 Dudelange,Remy,92,,normal,RSSSF
+2004-05-0104,Grevenmacher,Huss,4,,normal,RSSSF
+2004-05-0104,Grevenmacher,Rodrigues,42,,normal,RSSSF
+2004-05-0104,Grevenmacher,Schmitt,50,,normal,RSSSF
+2004-05-0104,Grevenmacher,Morocutti,71,,normal,RSSSF
+2004-05-0104,Grevenmacher,L. Thimmesch,87,,normal,RSSSF
+2004-05-0105,Jeunesse Esch,Amodio,35,,penalti,RSSSF
+2004-05-0105,Jeunesse Esch,Amodio,76,,normal,RSSSF
+2004-05-0105,Jeunesse Esch,S. Wagner,45,,normal,RSSSF
+2004-05-0105,Jeunesse Esch,Heinz,50,,normal,RSSSF
+2004-05-0105,Spora Luxembourg,Gomes,61,,normal,RSSSF
+2004-05-0105,Spora Luxembourg,Douane,89,,normal,RSSSF
+2004-05-0106,Pétange,Carème,90,,normal,RSSSF
+2004-05-0106,Union Luxembourg,Simões,52,,normal,RSSSF
+2004-05-0108,Etzella Ettelbruck,Da Mota,16,,normal,RSSSF
+2004-05-0108,Etzella Ettelbruck,Da Mota,20,,normal,RSSSF
+2004-05-0108,Etzella Ettelbruck,Da Mota,77,,normal,RSSSF
+2004-05-0109,Wiltz 71,Kopecky,20,,normal,RSSSF
+2004-05-0109,Wiltz 71,Kopecky,87,,normal,RSSSF
+2004-05-0109,Wiltz 71,Teixeira,79,,normal,RSSSF
+2004-05-0109,Etzella Ettelbruck,A. Leweck,39,,normal,RSSSF
+2004-05-0109,Etzella Ettelbruck,A. Leweck,51,,normal,RSSSF
+2004-05-0109,Etzella Ettelbruck,Holtz,50,,normal,RSSSF
+2004-05-0109,Etzella Ettelbruck,Da Luz,69,,normal,RSSSF
+2004-05-0110,Avenir Beggen,Melo,70,,normal,RSSSF
+2004-05-0110,Pétange,Dutheil,41,,normal,RSSSF
+2004-05-0110,Pétange,Dutheil,68,,normal,RSSSF
+2004-05-0110,Pétange,Boukellal,43,,normal,RSSSF
+2004-05-0110,Pétange,Carème,83,,normal,RSSSF
+2004-05-0111,Grevenmacher,Huss,68,,normal,RSSSF
+2004-05-0111,Grevenmacher,El Aouad,83,,normal,RSSSF
+2004-05-0112,F91 Dudelange,Cangini,46,,normal,RSSSF
+2004-05-0112,F91 Dudelange,Bellini,74,,normal,RSSSF
+2004-05-0113,Swift Hesperange,Collette,25,,normal,RSSSF
+2004-05-0113,Swift Hesperange,Molitor,37,,normal,RSSSF
+2004-05-0115,F91 Dudelange,Gruszczynski,17,,normal,RSSSF
+2004-05-0115,F91 Dudelange,Gruszczynski,64,,normal,RSSSF
+2004-05-0115,F91 Dudelange,Pellegrino,35,,contra,RSSSF
+2004-05-0115,F91 Dudelange,Camara,67,,normal,RSSSF
+2004-05-0115,F91 Dudelange,Cangini,73,,normal,RSSSF
+2004-05-0115,Jeunesse Esch,Schauls,45,,normal,RSSSF
+2004-05-0116,Grevenmacher,Ziehl,78,,normal,RSSSF
+2004-05-0116,Spora Luxembourg,Gomes,6,,normal,RSSSF
+2004-05-0117,Racing FC Union Luxembourg,Pupovac,44,,normal,RSSSF
+2004-05-0117,Racing FC Union Luxembourg,Pupovac,54,,normal,RSSSF
+2004-05-0117,Racing FC Union Luxembourg,Pupovac,66,,normal,RSSSF
+2004-05-0118,Swift Hesperange,Molitor,18,,normal,RSSSF
+2004-05-0118,Wiltz 71,Pasqualino,59,,normal,RSSSF
+2004-05-0118,Wiltz 71,Pasqualino,82,,normal,RSSSF
+2004-05-0119,Etzella Ettelbruck,Da Mota,35,,normal,RSSSF
+2004-05-0119,Etzella Ettelbruck,Da Mota,74,,normal,RSSSF
+2004-05-0119,Etzella Ettelbruck,Mannon,78,,normal,RSSSF
+2004-05-0120,Victoria Rosport,Gaspar,61,,normal,RSSSF
+2004-05-0120,Avenir Beggen,Chaussy,29,,penalti,RSSSF
+2004-05-0121,F91 Dudelange,Hug,40,,normal,RSSSF
+2004-05-0121,F91 Dudelange,Kabongo,78,,normal,RSSSF
+2004-05-0121,F91 Dudelange,Baudry,86,,normal,RSSSF
+2004-05-0121,Wiltz 71,Fautré,51,,normal,RSSSF
+2004-05-0122,Grevenmacher,Santos,84,,normal,RSSSF
+2004-05-0122,Union Luxembourg,Magassouba,20,,normal,RSSSF
+2004-05-0122,Union Luxembourg,Magalhães,90,,normal,RSSSF
+2004-05-0123,Jeunesse Esch,Heinz,77,,normal,RSSSF
+2004-05-0123,Avenir Beggen,Ayyildiz,54,,normal,RSSSF
+2004-05-0124,Pétange,Dutheil,74,,normal,RSSSF
+2004-05-0124,Pétange,Dutheil,84,,normal,RSSSF
+2004-05-0125,Racing FC Union Luxembourg,Pupovac,59,,normal,RSSSF
+2004-05-0125,Racing FC Union Luxembourg,Pupovac,90,,normal,RSSSF
+2004-05-0125,Spora Luxembourg,Gomes,29,,normal,RSSSF
+2004-05-0125,Spora Luxembourg,Gomes,54,,normal,RSSSF
+2004-05-0125,Spora Luxembourg,Gomes,74,,normal,RSSSF
+2004-05-0125,Spora Luxembourg,Belli,42,,normal,RSSSF
+2004-05-0125,Spora Luxembourg,Da Costa,78,,normal,RSSSF
+2004-05-0126,Victoria Rosport,Wagner,23,,normal,RSSSF
+2004-05-0126,Victoria Rosport,Schiltz,37,,normal,RSSSF
+2004-05-0126,Victoria Rosport,Weber,62,,normal,RSSSF
+2004-05-0126,Victoria Rosport,Zöllner,93,,penalti,RSSSF
+2004-05-0126,Etzella Ettelbruck,Mischo,71,,normal,RSSSF
+2004-05-0127,Avenir Beggen,Henrot,7,,contra,RSSSF
+2004-05-0127,Grevenmacher,Huss,52,,normal,RSSSF
+2004-05-0127,Grevenmacher,Huss,75,,normal,RSSSF
+2004-05-0127,Grevenmacher,El Aouad,80,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Braun,2,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Lombardelli,26,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Lombardelli,41,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Sabotic,33,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Cardoni,62,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Cardoni,77,,normal,RSSSF
+2004-05-0128,Jeunesse Esch,Sagramola,73,,normal,RSSSF
+2004-05-0129,Spora Luxembourg,Gomes,36,,normal,RSSSF
+2004-05-0129,Spora Luxembourg,Belli,65,,normal,RSSSF
+2004-05-0130,Swift Hesperange,Dürrer,5,,normal,RSSSF
+2004-05-0130,Victoria Rosport,Gaspar,46,,normal,RSSSF
+2004-05-0131,F91 Dudelange,Borbiconi,55,,normal,RSSSF
+2004-05-0132,Wiltz 71,Pasqualino,7,,normal,RSSSF
+2004-05-0132,Wiltz 71,Florkin,45,,penalti,RSSSF
+2004-05-0132,Pétange,Carème,49,,normal,RSSSF
+2004-05-0133,F91 Dudelange,Camara,13,,normal,RSSSF
+2004-05-0133,F91 Dudelange,Camara,16,,normal,RSSSF
+2004-05-0133,F91 Dudelange,Martine,40,,normal,RSSSF
+2004-05-0133,F91 Dudelange,Gruszczynski,90,,normal,RSSSF
+2004-05-0134,Victoria Rosport,Zöllner,13,,normal,RSSSF
+2004-05-0134,Etzella Ettelbruck,Mannon,30,,normal,RSSSF
+2004-05-0134,Etzella Ettelbruck,Mischo,58,,normal,RSSSF
+2004-05-0134,Etzella Ettelbruck,Grettnich,71,,normal,RSSSF
+2004-05-0136,Jeunesse Esch,Habte,5,,contra,RSSSF
+2004-05-0136,Jeunesse Esch,S. Wagner,8,,normal,RSSSF
+2004-05-0136,Jeunesse Esch,Pouget,34,,normal,RSSSF
+2004-05-0137,Etzella Ettelbruck,Grettnich,25,,penalti,RSSSF
+2004-05-0137,Jeunesse Esch,Amodio,10,,normal,RSSSF
+2004-05-0138,F91 Dudelange,Martine,15,,normal,RSSSF
+2004-05-0138,F91 Dudelange,Martine,48,,penalti,RSSSF
+2004-05-0138,F91 Dudelange,Martine,62,,normal,RSSSF
+2004-05-0138,F91 Dudelange,Camara,66,,normal,RSSSF
+2004-05-0138,F91 Dudelange,Saboga,80,,normal,RSSSF
+2004-05-0139,F91 Dudelange,Martine,59,,normal,RSSSF
+2004-05-0139,Etzella Ettelbruck,Grettnich,49,,normal,RSSSF
+2004-05-0140,Victoria Rosport,Habte,41,,normal,RSSSF
+2004-05-0141,Jeunesse Esch,S. Wagner,15,,normal,RSSSF
+2004-05-0141,Jeunesse Esch,S. Wagner,26,,normal,RSSSF
+2004-05-0141,Jeunesse Esch,Amodio,58,,normal,RSSSF
+2004-05-0141,Etzella Ettelbruck,Engeldinger,36,,normal,RSSSF
+2004-05-0141,Etzella Ettelbruck,Grettnich,61,,normal,RSSSF
+2004-05-0141,Etzella Ettelbruck,Grettnich,77,,normal,RSSSF
+2004-05-0141,Etzella Ettelbruck,C. Leweck,64,,normal,RSSSF
+2004-05-0142,F91 Dudelange,Borbiconi,89,,normal,RSSSF
+2004-05-0143,Etzella Ettelbruck,Mischo,38,,normal,RSSSF
+2004-05-0143,Etzella Ettelbruck,Grettnich,80,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Remy,8,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Remy,71,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Camara,22,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Gruszczynski,52,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Mouny,57,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Baudry,75,,normal,RSSSF
+2004-05-0144,F91 Dudelange,Martine,79,,normal,RSSSF
+2004-05-0144,Jeunesse Esch,Sagramola,59,,normal,RSSSF
+2004-05-0145,Grevenmacher,L. Thimmesch,42,,normal,RSSSF
+2004-05-0145,Grevenmacher,Huss,87,,normal,RSSSF
+2004-05-0145,Racing FC Union Luxembourg,Szymanski,22,,normal,RSSSF
+2004-05-0145,Racing FC Union Luxembourg,Bernard,69,,normal,RSSSF
+2004-05-0145,Racing FC Union Luxembourg,Pupovac,73,,normal,RSSSF
+2004-05-0146,Union Luxembourg,Biver,34,,normal,RSSSF
+2004-05-0146,Union Luxembourg,Biver,47,,normal,RSSSF
+2004-05-0146,Union Luxembourg,Biver,53,,normal,RSSSF
+2004-05-0146,Union Luxembourg,Antonicelli,90,,normal,RSSSF
+2004-05-0146,Wiltz 71,Fautré,39,,normal,RSSSF
+2004-05-0146,Wiltz 71,Teixeira,61,,normal,RSSSF
+2004-05-0147,Racing FC Union Luxembourg,Szymanki,73,,normal,RSSSF
+2004-05-0147,Racing FC Union Luxembourg,Pupovac,89,,normal,RSSSF
+2004-05-0148,Grevenmacher,El Aouad,43,,normal,RSSSF
+2004-05-0148,Grevenmacher,Santos,84,,penalti,RSSSF
+2004-05-0148,Union Luxembourg,Magalhães,8,,normal,RSSSF
+2004-05-0148,Union Luxembourg,Magalhães,66,,normal,RSSSF
+2004-05-0148,Union Luxembourg,Alomerovic,40,,penalti,RSSSF
+2004-05-0149,Racing FC Union Luxembourg,Mendes,7,,normal,RSSSF
+2004-05-0149,Racing FC Union Luxembourg,Mendes,24,,normal,RSSSF
+2004-05-0149,Racing FC Union Luxembourg,Mendes,67,,normal,RSSSF
+2004-05-0149,Union Luxembourg,Bigard,71,,normal,RSSSF
+2004-05-0150,Grevenmacher,L. Thimmesch,1,,normal,RSSSF
+2004-05-0150,Grevenmacher,L. Thimmesch,23,,normal,RSSSF
+2004-05-0150,Grevenmacher,Simão,37,,normal,RSSSF
+2004-05-0150,Grevenmacher,Simão,63,,normal,RSSSF
+2004-05-0150,Grevenmacher,El Aouad,71,,normal,RSSSF
+2004-05-0151,Racing FC Union Luxembourg,Enger,25,,normal,RSSSF
+2004-05-0151,Racing FC Union Luxembourg,Enger,46,,normal,RSSSF
+2004-05-0151,Racing FC Union Luxembourg,Pupovac,80,,normal,RSSSF
+2004-05-0151,Racing FC Union Luxembourg,Mendes,88,,normal,RSSSF
+2004-05-0152,Union Luxembourg,Babacic,17,,normal,RSSSF
+2004-05-0152,Union Luxembourg,Simões,67,,normal,RSSSF
+2004-05-0152,Grevenmacher,Huss,70,,normal,RSSSF
+2004-05-0152,Grevenmacher,El Aouad,80,,normal,RSSSF
+2004-05-0153,Grevenmacher,L. Thimmesch,48,,normal,RSSSF
+2004-05-0153,Grevenmacher,Huss,55,,normal,RSSSF
+2004-05-0153,Grevenmacher,Braun,89,,normal,RSSSF
+2004-05-0153,Grevenmacher,El Aouad,94,,normal,RSSSF
+2004-05-0153,Wiltz 71,Fautré,54,,normal,RSSSF
+2004-05-0153,Wiltz 71,Teixeira,58,,normal,RSSSF
+2004-05-0153,Wiltz 71,Teixeira,62,,normal,RSSSF
+2004-05-0154,Union Luxembourg,Biver,17,,normal,RSSSF
+2004-05-0154,Union Luxembourg,Antonicelli,35,,normal,RSSSF
+2004-05-0155,Racing FC Union Luxembourg,Pupovac,23,,normal,RSSSF
+2004-05-0155,Racing FC Union Luxembourg,Mendes,44,,normal,RSSSF
+2004-05-0155,Grevenmacher,Huss,12,,normal,RSSSF
+2004-05-0155,Grevenmacher,Schmitt,18,,normal,RSSSF
+2004-05-0157,Avenir Beggen,Melo,86,,normal,RSSSF
+2004-05-0158,Pétange,Carème,27,,normal,RSSSF
+2004-05-0158,Pétange,Carème,55,,normal,RSSSF
+2004-05-0158,Pétange,Carvalho,60,,normal,RSSSF
+2004-05-0158,Pétange,Sabotic,70,,normal,RSSSF
+2004-05-0158,Swift Hesperange,Dürrer,40,,normal,RSSSF
+2004-05-0158,Swift Hesperange,Dürrer,45,,normal,RSSSF
+2004-05-0158,Swift Hesperange,Peters,87,,penalti,RSSSF
+2004-05-0159,Pétange,Peinado,87,,normal,RSSSF
+2004-05-0159,Avenir Beggen,Ayyildiz,25,,normal,RSSSF
+2004-05-0159,Avenir Beggen,Calvaruso,39,,normal,RSSSF
+2004-05-0159,Avenir Beggen,Melo,63,,normal,RSSSF
+2004-05-0160,Spora Luxembourg,Alen Dautbasic,3,,normal,RSSSF
+2004-05-0160,Spora Luxembourg,Belli,87,,normal,RSSSF
+2004-05-0160,Swift Hesperange,Dürrer,37,,normal,RSSSF
+2004-05-0160,Swift Hesperange,Dürrer,77,,normal,RSSSF
+2004-05-0160,Swift Hesperange,Di Domenico,59,,penalti,RSSSF
+2004-05-0161,Pétange,Carème,28,,normal,RSSSF
+2004-05-0161,Pétange,Teixeira,42,,normal,RSSSF
+2004-05-0161,Pétange,Benchamma,70,,normal,RSSSF
+2004-05-0162,Avenir Beggen,Melo,56,,normal,RSSSF
+2004-05-0162,Avenir Beggen,Melo,84,,normal,RSSSF
+2004-05-0162,Avenir Beggen,Melo,89,,normal,RSSSF
+2004-05-0163,Avenir Beggen,Melo,31,,normal,RSSSF
+2004-05-0163,Avenir Beggen,Melo,81,,normal,RSSSF
+2004-05-0163,Avenir Beggen,Lariccia,33,,normal,RSSSF
+2004-05-0163,Pétange,Carème,17,,normal,RSSSF
+2004-05-0163,Pétange,Carème,21,,normal,RSSSF
+2004-05-0163,Pétange,Dutheil,27,,normal,RSSSF
+2004-05-0164,Swift Hesperange,Medina,84,,normal,RSSSF
+2004-05-0164,Spora Luxembourg,Proietti,61,,penalti,RSSSF
+2004-05-0165,Avenir Beggen,Calvaruso,36,,normal,RSSSF
+2004-05-0165,Avenir Beggen,Lariccia,76,,normal,RSSSF
+2004-05-0165,Swift Hesperange,Dürrer,50,,normal,RSSSF
+2004-05-0165,Swift Hesperange,Dürrer,90,,normal,RSSSF
+2004-05-0165,Swift Hesperange,Di Domenico,71,,normal,RSSSF
+2004-05-0166,Pétange,Dutheil,27,,penalti,RSSSF
+2004-05-0166,Spora Luxembourg,Gomes,67,,normal,RSSSF
+2004-05-0167,Spora Luxembourg,Gomes,56,,penalti,RSSSF
+2004-05-0167,Avenir Beggen,G. Lopes,7,,normal,RSSSF
+2004-05-0167,Avenir Beggen,Melo,19,,normal,RSSSF
+2004-05-0167,Avenir Beggen,Melo,53,,normal,RSSSF
+2004-05-0167,Avenir Beggen,Rodrigues,65,,normal,RSSSF
+2004-05-0167,Avenir Beggen,Ayyildiz,68,,normal,RSSSF
+2004-05-0168,Swift Hesperange,Dürrer,29,,normal,RSSSF
+2005-06-0004,Etzella Ettelbruck,Daniel da Mota,42,,normal,RSSSF
+2005-06-0004,Etzella Ettelbruck,Grettnich,66,,normal,RSSSF
+2005-06-0004,Grevenmacher,Huss,55,,normal,RSSSF
+2005-06-0005,F91 Dudelange,Baudry,12,,penalti,RSSSF
+2005-06-0005,F91 Dudelange,Di Gregorio,77,,normal,RSSSF
+2005-06-0005,F91 Dudelange,Martine,84,,normal,RSSSF
+2005-06-0006,Käerjéng 97,Pace,13,,normal,RSSSF
+2005-06-0006,Käerjéng 97,Pace,21,,normal,RSSSF
+2005-06-0006,Käerjéng 97,Pace,45,,normal,RSSSF
+2005-06-0006,Pétange,Dervisevic,29,,normal,RSSSF
+2005-06-0007,Avenir Beggen,Alijaj,56,,normal,RSSSF
+2005-06-0007,Etzella Ettelbruck,Da Luz,36,,normal,RSSSF
+2005-06-0007,Etzella Ettelbruck,Hoffmann,47,,normal,RSSSF
+2005-06-0007,Etzella Ettelbruck,Daniel da Mota,92,,normal,RSSSF
+2005-06-0008,F91 Dudelange,Martine,1,,normal,RSSSF
+2005-06-0008,F91 Dudelange,Hug,12,,normal,RSSSF
+2005-06-0009,Victoria Rosport,Buschmann,90,,normal,RSSSF
+2005-06-0010,Pétange,Kefert,77,,normal,RSSSF
+2005-06-0010,Racing FC Union Luxembourg,Bigard,31,,normal,RSSSF
+2005-06-0010,Racing FC Union Luxembourg,Pupovac,64,,normal,RSSSF
+2005-06-0011,Rumelange,Dillmann,86,,normal,RSSSF
+2005-06-0011,Jeunesse Esch,Stoklosa,18,,normal,RSSSF
+2005-06-0011,Jeunesse Esch,Pouget,29,,normal,RSSSF
+2005-06-0011,Jeunesse Esch,Pouget,39,,normal,RSSSF
+2005-06-0011,Jeunesse Esch,Deharchies,62,,normal,RSSSF
+2005-06-0013,Etzella Ettelbruck,Févry,27,,normal,RSSSF
+2005-06-0013,Etzella Ettelbruck,Grettnich,52,,normal,RSSSF
+2005-06-0013,Etzella Ettelbruck,Mischo,82,,normal,RSSSF
+2005-06-0013,Etzella Ettelbruck,Mischo,85,,normal,RSSSF
+2005-06-0013,Etzella Ettelbruck,Mischo,90,,normal,RSSSF
+2005-06-0014,Grevenmacher,Sözen,10,,normal,RSSSF
+2005-06-0014,Grevenmacher,L. Thimmesch,51,,normal,RSSSF
+2005-06-0014,Grevenmacher,Müller,53,,contra,RSSSF
+2005-06-0014,Grevenmacher,Huss,88,,normal,RSSSF
+2005-06-0015,F91 Dudelange,Martine,32,,normal,RSSSF
+2005-06-0015,F91 Dudelange,Martine,35,,normal,RSSSF
+2005-06-0015,F91 Dudelange,Martine,77,,normal,RSSSF
+2005-06-0015,F91 Dudelange,El Aouad,86,,penalti,RSSSF
+2005-06-0016,Racing FC Union Luxembourg,Bigard,12,,normal,RSSSF
+2005-06-0016,Racing FC Union Luxembourg,Pupovac,62,,normal,RSSSF
+2005-06-0016,Racing FC Union Luxembourg,Schnell,83,,normal,RSSSF
+2005-06-0017,Victoria Rosport,Mannon,58,,normal,RSSSF
+2005-06-0017,Victoria Rosport,Schiltz,78,,normal,RSSSF
+2005-06-0017,Victoria Rosport,Huwer,84,,penalti,RSSSF
+2005-06-0018,Wiltz 71,C.Teixeira,67,,penalti,RSSSF
+2005-06-0018,Jeunesse Esch,Reiter,39,,penalti,RSSSF
+2005-06-0018,Jeunesse Esch,Sagramola,80,,normal,RSSSF
+2005-06-0018,Jeunesse Esch,N.Wagner,90,,normal,RSSSF
+2005-06-0019,Grevenmacher,Sözen,5,,normal,RSSSF
+2005-06-0019,Grevenmacher,Sözen,20,,normal,RSSSF
+2005-06-0019,Grevenmacher,Sözen,25,,normal,RSSSF
+2005-06-0019,Grevenmacher,Sözen,45,,normal,RSSSF
+2005-06-0019,Grevenmacher,Sözen,70,,normal,RSSSF
+2005-06-0019,Grevenmacher,Huss,30,,normal,RSSSF
+2005-06-0019,Grevenmacher,Huss,86,,normal,RSSSF
+2005-06-0019,Grevenmacher,Martin,31,,normal,RSSSF
+2005-06-0019,Grevenmacher,Martin,83,,normal,RSSSF
+2005-06-0019,Grevenmacher,Bozic,56,,normal,RSSSF
+2005-06-0019,Grevenmacher,Bozic,66,,normal,RSSSF
+2005-06-0020,Rumelange,Bekaddour,92,,normal,RSSSF
+2005-06-0020,Wiltz 71,Remacle,77,,normal,RSSSF
+2005-06-0020,Wiltz 71,Remacle,90,,normal,RSSSF
+2005-06-0020,Wiltz 71,Ipoua,81,,normal,RSSSF
+2005-06-0021,F91 Dudelange,Di Gregorio,10,,normal,RSSSF
+2005-06-0021,F91 Dudelange,Kabongo,61,,normal,RSSSF
+2005-06-0021,F91 Dudelange,El Aouad,68,,normal,RSSSF
+2005-06-0021,F91 Dudelange,Martine,87,,normal,RSSSF
+2005-06-0021,F91 Dudelange,Gruszczynski,89,,penalti,RSSSF
+2005-06-0022,Jeunesse Esch,Pouget,51,,normal,RSSSF
+2005-06-0022,Jeunesse Esch,Lombardelli,59,,normal,RSSSF
+2005-06-0023,Pétange,Kefert,37,,normal,RSSSF
+2005-06-0023,Pétange,Michel,54,,normal,RSSSF
+2005-06-0024,Swift Hesperange,Medina,26,,normal,RSSSF
+2005-06-0024,Swift Hesperange,Collette,59,,normal,RSSSF
+2005-06-0024,Etzella Ettelbruck,Grettnich,9,,normal,RSSSF
+2005-06-0024,Etzella Ettelbruck,Daniel da Mota,11,,normal,RSSSF
+2005-06-0024,Etzella Ettelbruck,Mischo,87,,normal,RSSSF
+2005-06-0025,Avenir Beggen,Calvaruso,55,,normal,RSSSF
+2005-06-0025,Rumelange,Da Costa,29,,normal,RSSSF
+2005-06-0025,Rumelange,Charlet,39,,normal,RSSSF
+2005-06-0026,Jeunesse Esch,Ernad Sabotic,86,,normal,RSSSF
+2005-06-0027,Etzella Ettelbruck,C. Leweck,94,,normal,RSSSF
+2005-06-0028,Grevenmacher,Sözen,65,,normal,RSSSF
+2005-06-0028,Grevenmacher,Huss,72,,normal,RSSSF
+2005-06-0028,Pétange,Boukellal,50,,normal,RSSSF
+2005-06-0029,Käerjéng 97,Thill,28,,normal,RSSSF
+2005-06-0029,Käerjéng 97,Fassbender,89,,normal,RSSSF
+2005-06-0030,Victoria Rosport,Gaspar,12,,normal,RSSSF
+2005-06-0030,Victoria Rosport,Gaspar,28,,normal,RSSSF
+2005-06-0030,Victoria Rosport,Huwer,38,,penalti,RSSSF
+2005-06-0030,Victoria Rosport,Görres,68,,normal,RSSSF
+2005-06-0030,Swift Hesperange,De Oliveira,1,,penalti,RSSSF
+2005-06-0030,Swift Hesperange,Collette,37,,normal,RSSSF
+2005-06-0030,Swift Hesperange,Di Domenico,89,,penalti,RSSSF
+2005-06-0031,Rumelange,Bekaddour,6,,normal,RSSSF
+2005-06-0031,Rumelange,Neis,8,,penalti,RSSSF
+2005-06-0031,Rumelange,Linker,11,,normal,RSSSF
+2005-06-0031,Käerjéng 97,Fassbender,5,,normal,RSSSF
+2005-06-0031,Käerjéng 97,Pace,13,,penalti,RSSSF
+2005-06-0031,Käerjéng 97,Pace,43,,penalti,RSSSF
+2005-06-0031,Käerjéng 97,Pace,83,,normal,RSSSF
+2005-06-0031,Käerjéng 97,Mukenge,18,,normal,RSSSF
+2005-06-0032,Wiltz 71,Sarmento,58,,contra,RSSSF
+2005-06-0032,Racing FC Union Luxembourg,Pupovac,10,,normal,RSSSF
+2005-06-0032,Racing FC Union Luxembourg,Kreins,66,,normal,RSSSF
+2005-06-0033,F91 Dudelange,Hug,10,,normal,RSSSF
+2005-06-0033,F91 Dudelange,Martine,59,,normal,RSSSF
+2005-06-0033,F91 Dudelange,Martine,81,,normal,RSSSF
+2005-06-0034,Jeunesse Esch,Pouget,35,,normal,RSSSF
+2005-06-0034,Jeunesse Esch,S. Wagner,87,,normal,RSSSF
+2005-06-0034,Jeunesse Esch,Marchal,90,,normal,RSSSF
+2005-06-0035,Pétange,Dutheil,70,,normal,RSSSF
+2005-06-0035,Pétange,Kefert,88,,normal,RSSSF
+2005-06-0036,Swift Hesperange,Hamdaoui,66,,normal,RSSSF
+2005-06-0036,Swift Hesperange,Medina,86,,normal,RSSSF
+2005-06-0036,Swift Hesperange,Medina,88,,normal,RSSSF
+2005-06-0036,Grevenmacher,L. Thimmesch,1,,normal,RSSSF
+2005-06-0037,Avenir Beggen,Ayyildiz,78,,penalti,RSSSF
+2005-06-0037,Swift Hesperange,Molitor,27,,normal,RSSSF
+2005-06-0037,Swift Hesperange,Cravo Roxo,36,,normal,RSSSF
+2005-06-0037,Swift Hesperange,Cravo Roxo,49,,normal,RSSSF
+2005-06-0037,Swift Hesperange,Medina,56,,normal,RSSSF
+2005-06-0037,Swift Hesperange,Collette,60,,normal,RSSSF
+2005-06-0038,Racing FC Union Luxembourg,Belli,76,,penalti,RSSSF
+2005-06-0039,Victoria Rosport,Mannon,86,,normal,RSSSF
+2005-06-0040,Grevenmacher,Huss,5,,normal,RSSSF
+2005-06-0040,F91 Dudelange,Di Gregorio,77,,normal,RSSSF
+2005-06-0041,Etzella Ettelbruck,Févry,12,,normal,RSSSF
+2005-06-0041,Wiltz 71,Rosamilia,10,,normal,RSSSF
+2005-06-0041,Wiltz 71,Kopecky,42,,normal,RSSSF
+2005-06-0042,Pétange,Boukellal,3,,normal,RSSSF
+2005-06-0042,Pétange,Peinado,40,,normal,RSSSF
+2005-06-0042,Pétange,Dutheil,45,,normal,RSSSF
+2005-06-0042,Pétange,Enver Sabotic,93,,normal,RSSSF
+2005-06-0042,Rumelange,Charlet,17,,normal,RSSSF
+2005-06-0042,Rumelange,Lahéry,46,,normal,RSSSF
+2005-06-0043,F91 Dudelange,Di Gregorio,11,,normal,RSSSF
+2005-06-0043,F91 Dudelange,Di Gregorio,60,,normal,RSSSF
+2005-06-0043,F91 Dudelange,Martine,43,,penalti,RSSSF
+2005-06-0043,F91 Dudelange,Antonicelli,91,,normal,RSSSF
+2005-06-0043,Avenir Beggen,Birrou,56,,normal,RSSSF
+2005-06-0044,Rumelange,Neis,50,,normal,RSSSF
+2005-06-0044,Racing FC Union Luxembourg,Muhovic,88,,normal,RSSSF
+2005-06-0045,Swift Hesperange,Di Domenico,38,,normal,RSSSF
+2005-06-0045,Pétange,Enver Sabotic,57,,normal,RSSSF
+2005-06-0046,Wiltz 71,Rosamilia,42,,normal,RSSSF
+2005-06-0046,Wiltz 71,Rosamilia,86,,normal,RSSSF
+2005-06-0046,Wiltz 71,Rosamilia,90,,normal,RSSSF
+2005-06-0047,Jeunesse Esch,Pouget,16,,normal,RSSSF
+2005-06-0047,Jeunesse Esch,Pouget,87,,normal,RSSSF
+2005-06-0047,Jeunesse Esch,Schauls,26,,normal,RSSSF
+2005-06-0047,Jeunesse Esch,Ernad Sabotic,72,,normal,RSSSF
+2005-06-0047,Grevenmacher,Albrecht,27,,normal,RSSSF
+2005-06-0047,Grevenmacher,Sözen,42,,normal,RSSSF
+2005-06-0048,Käerjéng 97,Thill,47,,normal,RSSSF
+2005-06-0048,Käerjéng 97,Delobel,60,,normal,RSSSF
+2005-06-0048,Etzella Ettelbruck,Daniel da Mota,58,,normal,RSSSF
+2005-06-0048,Etzella Ettelbruck,Févry,74,,normal,RSSSF
+2005-06-0049,Jeunesse Esch,Pouget,58,,normal,RSSSF
+2005-06-0050,Etzella Ettelbruck,Daniel da Mota,4,,normal,RSSSF
+2005-06-0050,Racing FC Union Luxembourg,Belli,34,,penalti,RSSSF
+2005-06-0050,Racing FC Union Luxembourg,Bernard,80,,normal,RSSSF
+2005-06-0050,Racing FC Union Luxembourg,Pupovac,84,,normal,RSSSF
+2005-06-0051,Grevenmacher,Sözen,4,,normal,RSSSF
+2005-06-0051,Grevenmacher,Huss,70,,normal,RSSSF
+2005-06-0051,Grevenmacher,Huss,84,,normal,RSSSF
+2005-06-0051,Wiltz 71,Rosamilia,91,,normal,RSSSF
+2005-06-0052,F91 Dudelange,Di Gregorio,93,,normal,RSSSF
+2005-06-0053,Swift Hesperange,Cravo Roxo,93,,normal,RSSSF
+2005-06-0054,Victoria Rosport,Schiltz,28,,normal,RSSSF
+2005-06-0054,Käerjéng 97,Matos,57,,normal,RSSSF
+2005-06-0055,F91 Dudelange,Gruszczynski,47,,normal,RSSSF
+2005-06-0055,F91 Dudelange,Di Gregorio,60,,normal,RSSSF
+2005-06-0055,F91 Dudelange,Di Gregorio,73,,normal,RSSSF
+2005-06-0055,Swift Hesperange,Cravo Roxo,57,,normal,RSSSF
+2005-06-0056,Pétange,Peinado,74,,normal,RSSSF
+2005-06-0057,Käerjéng 97,Thill,3,,normal,RSSSF
+2005-06-0057,Käerjéng 97,Mukenge,5,,normal,RSSSF
+2005-06-0057,Käerjéng 97,Pires,61,,normal,RSSSF
+2005-06-0057,Käerjéng 97,Kivunghe,72,,normal,RSSSF
+2005-06-0057,Käerjéng 97,Tana,82,,normal,RSSSF
+2005-06-0057,Grevenmacher,Huss,12,,normal,RSSSF
+2005-06-0058,Racing FC Union Luxembourg,Pupovac,14,,normal,RSSSF
+2005-06-0058,Racing FC Union Luxembourg,Pupovac,55,,normal,RSSSF
+2005-06-0058,Racing FC Union Luxembourg,Enger,39,,normal,RSSSF
+2005-06-0058,Racing FC Union Luxembourg,Weber,67,,contra,RSSSF
+2005-06-0058,Racing FC Union Luxembourg,Omerovic,87,,normal,RSSSF
+2005-06-0059,Etzella Ettelbruck,Hoffmann,76,,penalti,RSSSF
+2005-06-0059,Etzella Ettelbruck,Févry,83,,normal,RSSSF
+2005-06-0060,Wiltz 71,Pasqualino,15,,normal,RSSSF
+2005-06-0060,Wiltz 71,Remacle,18,,normal,RSSSF
+2005-06-0060,Wiltz 71,Rosamilia,24,,penalti,RSSSF
+2005-06-0060,Wiltz 71,Rosamilia,88,,normal,RSSSF
+2005-06-0061,Käerjéng 97,Marinelli,53,,normal,RSSSF
+2005-06-0061,Käerjéng 97,Marinelli,82,,normal,RSSSF
+2005-06-0061,Käerjéng 97,Mukenge,70,,normal,RSSSF
+2005-06-0062,F91 Dudelange,Di Gregorio,7,,normal,RSSSF
+2005-06-0062,F91 Dudelange,Gruszczynski,56,,normal,RSSSF
+2005-06-0062,F91 Dudelange,Gruszczynski,57,,normal,RSSSF
+2005-06-0062,F91 Dudelange,Gruszczynski,65,,normal,RSSSF
+2005-06-0062,F91 Dudelange,Gruszczynski,85,,normal,RSSSF
+2005-06-0062,F91 Dudelange,Mazurier,62,,normal,RSSSF
+2005-06-0062,Rumelange,Lahéry,35,,normal,RSSSF
+2005-06-0063,Racing FC Union Luxembourg,Pupovac,34,,normal,RSSSF
+2005-06-0063,Racing FC Union Luxembourg,Pupovac,43,,normal,RSSSF
+2005-06-0064,Pétange,Soraire,7,,normal,RSSSF
+2005-06-0064,Wiltz 71,Rosamilia,83,,normal,RSSSF
+2005-06-0065,Swift Hesperange,Di Domenico,82,,penalti,RSSSF
+2005-06-0065,Swift Hesperange,Medina,89,,normal,RSSSF
+2005-06-0065,Jeunesse Esch,Pouget,86,,normal,RSSSF
+2005-06-0066,Victoria Rosport,Mannon,92,,normal,RSSSF
+2005-06-0066,Etzella Ettelbruck,A. Leweck,42,,normal,RSSSF
+2005-06-0066,Etzella Ettelbruck,Daniel da Mota,50,,normal,RSSSF
+2005-06-0067,Etzella Ettelbruck,Daniel da Mota,17,,normal,RSSSF
+2005-06-0067,Etzella Ettelbruck,Daniel da Mota,88,,penalti,RSSSF
+2005-06-0067,Etzella Ettelbruck,Févry,22,,normal,RSSSF
+2005-06-0067,Etzella Ettelbruck,Févry,37,,normal,RSSSF
+2005-06-0067,Etzella Ettelbruck,C. Leweck,39,,normal,RSSSF
+2005-06-0068,Jeunesse Esch,Marchal,15,,normal,RSSSF
+2005-06-0068,Jeunesse Esch,Marchal,48,,normal,RSSSF
+2005-06-0068,Jeunesse Esch,Marchal,64,,penalti,RSSSF
+2005-06-0068,Jeunesse Esch,S. Wagner,54,,normal,RSSSF
+2005-06-0068,Jeunesse Esch,S. Wagner,67,,normal,RSSSF
+2005-06-0069,Käerjéng 97,(Matos,71,,normal,RSSSF
+2005-06-0069,Swift Hesperange,Peters,38,,normal,RSSSF
+2005-06-0070,Racing FC Union Luxembourg,Pupovac,32,,normal,RSSSF
+2005-06-0070,Pétange,Soraire,12,,normal,RSSSF
+2005-06-0070,Pétange,Boukellal,16,,normal,RSSSF
+2005-06-0070,Pétange,D.Teixeira,58,,normal,RSSSF
+2005-06-0071,Victoria Rosport,Weber,17,,normal,RSSSF
+2005-06-0071,Grevenmacher,Albrecht,62,,normal,RSSSF
+2005-06-0071,Grevenmacher,Huss,69,,normal,RSSSF
+2005-06-0071,Grevenmacher,Huss,87,,penalti,RSSSF
+2005-06-0071,Grevenmacher,Sözen,76,,normal,RSSSF
+2005-06-0072,Wiltz 71,Rosamilia,18,,normal,RSSSF
+2005-06-0072,F91 Dudelange,Di Gregorio,38,,normal,RSSSF
+2005-06-0073,Avenir Beggen,Ayyildiz,5,,normal,RSSSF
+2005-06-0073,Victoria Rosport,Schmidt,22,,normal,RSSSF
+2005-06-0074,F91 Dudelange,Mazurier,12,,normal,RSSSF
+2005-06-0074,F91 Dudelange,Remy,44,,normal,RSSSF
+2005-06-0074,F91 Dudelange,Gruszczynski,81,,normal,RSSSF
+2005-06-0074,F91 Dudelange,El Aouad,90,,normal,RSSSF
+2005-06-0075,Jeunesse Esch,Marchal,50,,normal,RSSSF
+2005-06-0075,Wiltz 71,Remacle,35,,normal,RSSSF
+2005-06-0076,Pétange,Dutheil,76,,normal,RSSSF
+2005-06-0076,Etzella Ettelbruck,Da Luz,45,,normal,RSSSF
+2005-06-0076,Etzella Ettelbruck,Mischo,49,,normal,RSSSF
+2005-06-0076,Etzella Ettelbruck,Daniel da Mota,57,,normal,RSSSF
+2005-06-0077,Grevenmacher,Sözen,16,,normal,RSSSF
+2005-06-0077,Grevenmacher,Sözen,26,,normal,RSSSF
+2005-06-0077,Grevenmacher,Sözen,33,,normal,RSSSF
+2005-06-0077,Grevenmacher,Huss,50,,penalti,RSSSF
+2005-06-0077,Grevenmacher,Huss,53,,normal,RSSSF
+2005-06-0077,Grevenmacher,Huss,75,,normal,RSSSF
+2005-06-0078,Swift Hesperange,Cravo Roxo,2,,normal,RSSSF
+2005-06-0078,Swift Hesperange,Medina,54,,normal,RSSSF
+2005-06-0078,Swift Hesperange,Collette,77,,normal,RSSSF
+2005-06-0078,Racing FC Union Luxembourg,Bernard,15,,normal,RSSSF
+2005-06-0078,Racing FC Union Luxembourg,Pupovac,62,,normal,RSSSF
+2005-06-0079,Etzella Ettelbruck,A. Leweck,32,,normal,RSSSF
+2005-06-0079,Etzella Ettelbruck,A. Leweck,57,,normal,RSSSF
+2005-06-0079,Swift Hesperange,Di Domenico,45,,penalti,RSSSF
+2005-06-0080,Grevenmacher,Huss,46,,penalti,RSSSF
+2005-06-0080,Grevenmacher,Schmitt,65,,normal,RSSSF
+2005-06-0081,Käerjéng 97,Mukenge,43,,normal,RSSSF
+2005-06-0081,Jeunesse Esch,Marchal,17,,penalti,RSSSF
+2005-06-0081,Jeunesse Esch,Marchal,30,,normal,RSSSF
+2005-06-0081,Jeunesse Esch,Marchal,65,,normal,RSSSF
+2005-06-0081,Jeunesse Esch,Deharchies,72,,normal,RSSSF
+2005-06-0082,Racing FC Union Luxembourg,Pupovac,18,,normal,RSSSF
+2005-06-0083,Victoria Rosport,Schmidt,89,,normal,RSSSF
+2005-06-0084,Wiltz 71,Kopecky,32,,normal,RSSSF
+2005-06-0085,Avenir Beggen,Vieira,87,,normal,RSSSF
+2005-06-0085,Pétange,Ramcilovic,62,,normal,RSSSF
+2005-06-0085,Pétange,Dervisevic,93,,normal,RSSSF
+2005-06-0086,Etzella Ettelbruck,Daniel da Mota,20,,normal,RSSSF
+2005-06-0086,Etzella Ettelbruck,Daniel da Mota,70,,normal,RSSSF
+2005-06-0086,Jeunesse Esch,Marchal,81,,normal,RSSSF
+2005-06-0087,Grevenmacher,Peters,38,,contra,RSSSF
+2005-06-0087,Grevenmacher,Sözen,80,,normal,RSSSF
+2005-06-0087,Grevenmacher,Albrecht,90,,normal,RSSSF
+2005-06-0088,Käerjéng 97,Pires,74,,normal,RSSSF
+2005-06-0089,Racing FC Union Luxembourg,Belli,8,,penalti,RSSSF
+2005-06-0089,Racing FC Union Luxembourg,Mendes,87,,normal,RSSSF
+2005-06-0089,Wiltz 71,Rosamilia,59,,normal,RSSSF
+2005-06-0089,Wiltz 71,Rosamilia,63,,penalti,RSSSF
+2005-06-0090,Käerjéng 97,Pires,17,,normal,RSSSF
+2005-06-0090,Käerjéng 97,Marinelli,24,,normal,RSSSF
+2005-06-0090,Racing FC Union Luxembourg,Belli,79,,normal,RSSSF
+2005-06-0091,F91 Dudelange,Martine,9,,normal,RSSSF
+2005-06-0091,Grevenmacher,Sözen,33,,normal,RSSSF
+2005-06-0091,Grevenmacher,Sözen,91,,normal,RSSSF
+2005-06-0092,Wiltz 71,Rosamilia,33,,normal,RSSSF
+2005-06-0092,Wiltz 71,Rosamilia,94,,normal,RSSSF
+2005-06-0092,Wiltz 71,Libambu,39,,normal,RSSSF
+2005-06-0092,Wiltz 71,Ferron,49,,contra,RSSSF
+2005-06-0092,Etzella Ettelbruck,Mischo,51,,normal,RSSSF
+2005-06-0092,Etzella Ettelbruck,Holtz,84,,normal,RSSSF
+2005-06-0092,Etzella Ettelbruck,Fernandes,88,,normal,RSSSF
+2005-06-0093,Jeunesse Esch,Deharchies,52,,normal,RSSSF
+2005-06-0093,Jeunesse Esch,Reiter,75,,normal,RSSSF
+2005-06-0094,Rumelange,Dillmann,64,,normal,RSSSF
+2005-06-0094,Pétange,Enver Sabotic,13,,normal,RSSSF
+2005-06-0094,Pétange,Dutheil,41,,normal,RSSSF
+2005-06-0094,Pétange,Dervisevic,75,,normal,RSSSF
+2005-06-0095,Swift Hesperange,Di Domenico,52,,penalti,RSSSF
+2005-06-0095,Avenir Beggen,Krings,81,,normal,RSSSF
+2005-06-0096,Victoria Rosport,Zöllner,40,,normal,RSSSF
+2005-06-0096,Victoria Rosport,Mannon,74,,normal,RSSSF
+2005-06-0096,F91 Dudelange,Di Gregorio,5,,normal,RSSSF
+2005-06-0096,F91 Dudelange,Di Gregorio,9,,normal,RSSSF
+2005-06-0096,F91 Dudelange,Di Gregorio,56,,normal,RSSSF
+2005-06-0096,F91 Dudelange,El Aouad,72,,normal,RSSSF
+2005-06-0097,Pétange,Dutheil,53,,normal,RSSSF
+2005-06-0098,Jeunesse Esch,Lombardelli,36,,normal,RSSSF
+2005-06-0098,Jeunesse Esch,Sagramola,65,,normal,RSSSF
+2005-06-0098,Jeunesse Esch,Marchal,73,,normal,RSSSF
+2005-06-0098,Jeunesse Esch,Marchal,87,,normal,RSSSF
+2005-06-0099,F91 Dudelange,Di Gregorio,22,,normal,RSSSF
+2005-06-0099,F91 Dudelange,Di Gregorio,69,,normal,RSSSF
+2005-06-0099,F91 Dudelange,Martine,83,,penalti,RSSSF
+2005-06-0099,Etzella Ettelbruck,Daniel da Mota,52,,normal,RSSSF
+2005-06-0100,Rumelange,Lahéry,25,,normal,RSSSF
+2005-06-0100,Rumelange,Dillmann,31,,normal,RSSSF
+2005-06-0100,Rumelange,Dillmann,33,,normal,RSSSF
+2005-06-0100,Rumelange,Bekaddour,58,,normal,RSSSF
+2005-06-0100,Avenir Beggen,Calvaruso,16,,normal,RSSSF
+2005-06-0101,Wiltz 71,Schaack,35,,normal,RSSSF
+2005-06-0101,Wiltz 71,Theissen,48,,normal,RSSSF
+2005-06-0101,Wiltz 71,Rosamilia,69,,penalti,RSSSF
+2005-06-0101,Käerjéng 97,Kivunghe,30,,normal,RSSSF
+2005-06-0102,Swift Hesperange,Collette,10,,normal,RSSSF
+2005-06-0102,Swift Hesperange,Di Domenico,86,,penalti,RSSSF
+2005-06-0102,Victoria Rosport,Gaspar,37,,normal,RSSSF
+2005-06-0102,Victoria Rosport,Schmidt,48,,normal,RSSSF
+2005-06-0103,Avenir Beggen,Lazaar,88,,normal,RSSSF
+2005-06-0103,F91 Dudelange,Di Gregorio,69,,normal,RSSSF
+2005-06-0104,Jeunesse Esch,Morocutti,80,,penalti,RSSSF
+2005-06-0104,Jeunesse Esch,De Sousa,85,,normal,RSSSF
+2005-06-0105,Pétange,Dutheil,45,,normal,RSSSF
+2005-06-0106,Rumelange,Dillmann,70,,normal,RSSSF
+2005-06-0106,Rumelange,Dillmann,82,,penalti,RSSSF
+2005-06-0107,Victoria Rosport,Noske,7,,normal,RSSSF
+2005-06-0107,Victoria Rosport,Schmidt,27,,normal,RSSSF
+2005-06-0107,Wiltz 71,Remacle,45,,normal,RSSSF
+2005-06-0107,Wiltz 71,Rosamilia,83,,penalti,RSSSF
+2005-06-0108,Wiltz 71,Rosamilia,11,,normal,RSSSF
+2005-06-0108,Wiltz 71,Rosamilia,26,,normal,RSSSF
+2005-06-0108,Wiltz 71,Schaack,14,,normal,RSSSF
+2005-06-0108,Wiltz 71,Remacle,56,,normal,RSSSF
+2005-06-0108,Wiltz 71,Remacle,83,,normal,RSSSF
+2005-06-0109,Etzella Ettelbruck,Daniel da Mota,11,,normal,RSSSF
+2005-06-0109,Etzella Ettelbruck,Daniel da Mota,25,,penalti,RSSSF
+2005-06-0109,Etzella Ettelbruck,Févry,68,,normal,RSSSF
+2005-06-0109,Etzella Ettelbruck,Grettnich,90,,penalti,RSSSF
+2005-06-0109,Rumelange,Bekaddour,31,,normal,RSSSF
+2005-06-0110,Grevenmacher,Sözen,26,,normal,RSSSF
+2005-06-0110,Grevenmacher,Oliveira,57,,normal,RSSSF
+2005-06-0110,Käerjéng 97,Kivunghe,29,,normal,RSSSF
+2005-06-0111,Pétange,Dutheil,9,,normal,RSSSF
+2005-06-0111,Jeunesse Esch,De Sousa,36,,normal,RSSSF
+2005-06-0111,Jeunesse Esch,Morocutti,61,,normal,RSSSF
+2005-06-0112,Swift Hesperange,Borges,8,,normal,RSSSF
+2005-06-0112,F91 Dudelange,Zeghdane,27,,normal,RSSSF
+2005-06-0112,F91 Dudelange,Gruszczynski,36,,normal,RSSSF
+2005-06-0112,F91 Dudelange,Di Gregorio,53,,normal,RSSSF
+2005-06-0112,F91 Dudelange,El Aouad,70,,normal,RSSSF
+2005-06-0112,F91 Dudelange,Kabongo,81,,normal,RSSSF
+2005-06-0112,F91 Dudelange,Cicchirillo,88,,normal,RSSSF
+2005-06-0113,Victoria Rosport,Berens,72,,normal,RSSSF
+2005-06-0113,Racing FC Union Luxembourg,Pupovac,8,,normal,RSSSF
+2005-06-0113,Racing FC Union Luxembourg,Pupovac,90,,normal,RSSSF
+2005-06-0113,Racing FC Union Luxembourg,Schnell,31,,normal,RSSSF
+2005-06-0114,Etzella Ettelbruck,Daniel da Mota,82,,penalti,RSSSF
+2005-06-0114,Käerjéng 97,Thill,29,,normal,RSSSF
+2005-06-0114,Käerjéng 97,Pace,41,,normal,RSSSF
+2005-06-0114,Käerjéng 97,Pace,47,,penalti,RSSSF
+2005-06-0115,Etzella Ettelbruck,Da Luz,52,,normal,RSSSF
+2005-06-0115,Etzella Ettelbruck,Da Luz,62,,normal,RSSSF
+2005-06-0115,Etzella Ettelbruck,Févry,60,,normal,RSSSF
+2005-06-0115,Etzella Ettelbruck,A. Leweck,89,,normal,RSSSF
+2005-06-0115,Victoria Rosport,Zöllner,33,,normal,RSSSF
+2005-06-0115,Victoria Rosport,Noske,47,,normal,RSSSF
+2005-06-0116,Jeunesse Esch,Stoklosa,46,,normal,RSSSF
+2005-06-0116,Swift Hesperange,Peters,89,,normal,RSSSF
+2005-06-0117,Käerjéng 97,Zampa,66,,contra,RSSSF
+2005-06-0117,Käerjéng 97,Pace,79,,penalti,RSSSF
+2005-06-0117,Käerjéng 97,Delobel,85,,normal,RSSSF
+2005-06-0118,Grevenmacher,Bigard,12,,contra,RSSSF
+2005-06-0118,Grevenmacher,Huss,51,,normal,RSSSF
+2005-06-0119,F91 Dudelange,Gruszczynski,33,,normal,RSSSF
+2005-06-0119,F91 Dudelange,Gruszczynski,50,,normal,RSSSF
+2005-06-0119,F91 Dudelange,Crapa,82,,normal,RSSSF
+2005-06-0119,F91 Dudelange,Cicchirillo,90,,normal,RSSSF
+2005-06-0121,Avenir Beggen,Minas,94,,normal,RSSSF
+2005-06-0121,Racing FC Union Luxembourg,Bigard,62,,normal,RSSSF
+2005-06-0122,F91 Dudelange,Martine,30,,normal,RSSSF
+2005-06-0122,F91 Dudelange,Martine,37,,normal,RSSSF
+2005-06-0123,Grevenmacher,Schmitt,3,,normal,RSSSF
+2005-06-0123,Grevenmacher,Huss,17,,normal,RSSSF
+2005-06-0123,Grevenmacher,Sözen,22,,normal,RSSSF
+2005-06-0123,Grevenmacher,Sözen,80,,normal,RSSSF
+2005-06-0123,Etzella Ettelbruck,Da Luz,6,,normal,RSSSF
+2005-06-0124,Pétange,Dutheil,2,,normal,RSSSF
+2005-06-0124,Pétange,Ramcilovic,20,,normal,RSSSF
+2005-06-0124,Käerjéng 97,Pace,69,,normal,RSSSF
+2005-06-0125,Swift Hesperange,Ramos,57,,normal,RSSSF
+2005-06-0125,Swift Hesperange,Borges,87,,normal,RSSSF
+2005-06-0126,Victoria Rosport,Görres,22,,normal,RSSSF
+2005-06-0127,F91 Dudelange,Gruszczynski,34,,normal,RSSSF
+2005-06-0127,F91 Dudelange,Gruszczynski,91,,normal,RSSSF
+2005-06-0127,F91 Dudelange,Crapa,78,,normal,RSSSF
+2005-06-0127,F91 Dudelange,Di Gregorio,82,,normal,RSSSF
+2005-06-0127,F91 Dudelange,Antonicelli,87,,normal,RSSSF
+2005-06-0127,Pétange,Dutheil,69,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,Marchal,2,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,Marchal,23,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,Marchal,50,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,Marchal,85,,penalti,RSSSF
+2005-06-0128,Jeunesse Esch,Stoklosa,20,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,Sagramola,58,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,S. Wagner,65,,normal,RSSSF
+2005-06-0128,Jeunesse Esch,Reiter,68,,normal,RSSSF
+2005-06-0129,Käerjéng 97,Pace,79,,normal,RSSSF
+2005-06-0130,Racing FC Union Luxembourg,Pupovac,69,,normal,RSSSF
+2005-06-0131,Rumelange,Santos,5,,normal,RSSSF
+2005-06-0131,Swift Hesperange,Tavares,91,,normal,RSSSF
+2006-07-0001,Grevenmacher,Wagner,5,,normal,RSSSF
+2006-07-0001,Grevenmacher,Benachour,22,,normal,RSSSF
+2006-07-0001,Grevenmacher,Huss,44,,normal,RSSSF
+2006-07-0001,Grevenmacher,Di Domenico,86,,normal,RSSSF
+2006-07-0002,Differdange 03,Christophe,37,,penalti,RSSSF
+2006-07-0002,Differdange 03,Christophe,44,,normal,RSSSF
+2006-07-0002,Differdange 03,Piskor,45,,normal,RSSSF
+2006-07-0002,Differdange 03,Piskor,49,,normal,RSSSF
+2006-07-0002,Progrès Niederkorn,Chaillou,32,,normal,RSSSF
+2006-07-0002,Progrès Niederkorn,Chaillou,63,,normal,RSSSF
+2006-07-0002,Progrès Niederkorn,Camara,74,,normal,RSSSF
+2006-07-0003,Jeunesse Esch,Marchal,69,,penalti,RSSSF
+2006-07-0003,Racing FC Union Luxembourg,De Oliveira,50,,normal,RSSSF
+2006-07-0004,Pétange,Dutheil,5,,normal,RSSSF
+2006-07-0004,Pétange,Lukic,68,,normal,RSSSF
+2006-07-0004,Pétange,Lukic,70,,normal,RSSSF
+2006-07-0004,Pétange,Ramcilovic,89,,normal,RSSSF
+2006-07-0005,Swift Hesperange,Peters,36,,normal,RSSSF
+2006-07-0005,Swift Hesperange,Tavares,71,,normal,RSSSF
+2006-07-0007,Wiltz 71,Rosamilia,11,,normal,RSSSF
+2006-07-0007,Wiltz 71,Libambu,48,,normal,RSSSF
+2006-07-0007,Wiltz 71,Belabed,86,,normal,RSSSF
+2006-07-0007,Etzella Ettelbruck,Da Mota,66,,normal,RSSSF
+2006-07-0007,Etzella Ettelbruck,C. Leweck,83,,normal,RSSSF
+2006-07-0008,Etzella Ettelbruck,Holtz,6,,normal,RSSSF
+2006-07-0008,Etzella Ettelbruck,Holtz,39,,normal,RSSSF
+2006-07-0008,Etzella Ettelbruck,Da Mota,53,,normal,RSSSF
+2006-07-0008,Etzella Ettelbruck,Da Mota,87,,normal,RSSSF
+2006-07-0008,Etzella Ettelbruck,Hoffmann,64,,normal,RSSSF
+2006-07-0008,Differdange 03,Piskor,68,,normal,RSSSF
+2006-07-0009,F91 Dudelange,Talon,36,,contra,RSSSF
+2006-07-0009,F91 Dudelange,Martine,38,,normal,RSSSF
+2006-07-0009,F91 Dudelange,Martine,66,,penalti,RSSSF
+2006-07-0009,F91 Dudelange,Di Gregorio,47,,normal,RSSSF
+2006-07-0009,F91 Dudelange,Bentivegna,81,,contra,RSSSF
+2006-07-0009,Mamer 32,Piron,18,,normal,RSSSF
+2006-07-0010,Grevenmacher,Di Domenico,65,,normal,RSSSF
+2006-07-0010,Grevenmacher,Muñoz,81,,normal,RSSSF
+2006-07-0010,Jeunesse Esch,Schauls,89,,normal,RSSSF
+2006-07-0011,Progrès Niederkorn,Bilon,51,,normal,RSSSF
+2006-07-0011,Progrès Niederkorn,Chaillou,93,,penalti,RSSSF
+2006-07-0011,Swift Hesperange,Diakhaté,45,,normal,RSSSF
+2006-07-0011,Swift Hesperange,Diakhaté,47,,normal,RSSSF
+2006-07-0012,Racing FC Union Luxembourg,Bianchini,53,,normal,RSSSF
+2006-07-0012,Racing FC Union Luxembourg,Baudry,60,,normal,RSSSF
+2006-07-0012,Racing FC Union Luxembourg,Pupovac,68,,normal,RSSSF
+2006-07-0014,Pétange,Ramcilovic,25,,normal,RSSSF
+2006-07-0014,Mondercange,Palamar,19,,normal,RSSSF
+2006-07-0015,Etzella Ettelbruck,Da Mota,12,,normal,RSSSF
+2006-07-0015,Etzella Ettelbruck,Da Mota,66,,normal,RSSSF
+2006-07-0015,Etzella Ettelbruck,Hoffmann,87,,normal,RSSSF
+2006-07-0016,Grevenmacher,Huss,11,,normal,RSSSF
+2006-07-0016,Grevenmacher,Sözen,93,,normal,RSSSF
+2006-07-0017,Käerjéng 97,Marinelli,39,,normal,RSSSF
+2006-07-0017,Käerjéng 97,Pace,70,,normal,RSSSF
+2006-07-0017,F91 Dudelange,Di Gregorio,24,,normal,RSSSF
+2006-07-0017,F91 Dudelange,Di Gregorio,84,,normal,RSSSF
+2006-07-0017,F91 Dudelange,Gruszczynski,34,,normal,RSSSF
+2006-07-0017,F91 Dudelange,Gruszczynski,42,,normal,RSSSF
+2006-07-0017,F91 Dudelange,Remy,37,,normal,RSSSF
+2006-07-0018,Mondercange,Even,90,,normal,RSSSF
+2006-07-0018,Wiltz 71,Dos Santos,35,,normal,RSSSF
+2006-07-0018,Wiltz 71,Libambu,40,,normal,RSSSF
+2006-07-0018,Wiltz 71,Schinker,60,,contra,RSSSF
+2006-07-0018,Wiltz 71,Balabed,73,,normal,RSSSF
+2006-07-0018,Wiltz 71,Rosamilia,86,,normal,RSSSF
+2006-07-0019,Progrès Niederkorn,Camara,1,,normal,RSSSF
+2006-07-0019,Progrès Niederkorn,Camara,11,,normal,RSSSF
+2006-07-0019,Progrès Niederkorn,Masi,32,,normal,RSSSF
+2006-07-0019,Progrès Niederkorn,Chaillou,45,,normal,RSSSF
+2006-07-0019,Progrès Niederkorn,Peneda,88,,normal,RSSSF
+2006-07-0019,Mamer 32,Piron,49,,normal,RSSSF
+2006-07-0020,Pétange,Boukellal,45,,normal,RSSSF
+2006-07-0021,Racing FC Union Luxembourg,Baudry,17,,penalti,RSSSF
+2006-07-0021,Racing FC Union Luxembourg,De Oliveira,55,,normal,RSSSF
+2006-07-0021,Swift Hesperange,Roncen,27,,normal,RSSSF
+2006-07-0021,Swift Hesperange,Medina,32,,normal,RSSSF
+2006-07-0022,Differdange 03,Christophe,17,,normal,RSSSF
+2006-07-0022,Differdange 03,Christophe,19,,penalti,RSSSF
+2006-07-0022,Differdange 03,Piskor,66,,normal,RSSSF
+2006-07-0022,Differdange 03,Carème,85,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Di Gregorio,3,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Di Gregorio,33,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Martine,26,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Bellini,36,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Bellini,61,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Lecote,90,,normal,RSSSF
+2006-07-0023,F91 Dudelange,Lecote,91,,normal,RSSSF
+2006-07-0023,Progrès Niederkorn,Camara,19,,normal,RSSSF
+2006-07-0023,Progrès Niederkorn,Camara,44,,normal,RSSSF
+2006-07-0024,Etzella Ettelbruck,Federspiel,21,,normal,RSSSF
+2006-07-0024,Etzella Ettelbruck,Theis,32,,normal,RSSSF
+2006-07-0024,Etzella Ettelbruck,Fernandes,73,,normal,RSSSF
+2006-07-0024,Etzella Ettelbruck,Da Mota,81,,penalti,RSSSF
+2006-07-0025,Swift Hesperange,Baba,4,,normal,RSSSF
+2006-07-0025,Swift Hesperange,Oliveira,40,,normal,RSSSF
+2006-07-0025,Grevenmacher,Huss,67,,normal,RSSSF
+2006-07-0025,Grevenmacher,Albrecht,75,,normal,RSSSF
+2006-07-0026,Victoria Rosport,Wagner,79,,normal,RSSSF
+2006-07-0026,Racing FC Union Luxembourg,Pupovac,10,,normal,RSSSF
+2006-07-0026,Racing FC Union Luxembourg,Pupovac,81,,normal,RSSSF
+2006-07-0026,Racing FC Union Luxembourg,Belli,48,,normal,RSSSF
+2006-07-0026,Racing FC Union Luxembourg,Mischo,51,,normal,RSSSF
+2006-07-0026,Racing FC Union Luxembourg,Mischo,55,,normal,RSSSF
+2006-07-0026,Racing FC Union Luxembourg,Bianchini,83,,normal,RSSSF
+2006-07-0027,Wiltz 71,Florkin,57,,normal,RSSSF
+2006-07-0027,Jeunesse Esch,Marchal,15,,normal,RSSSF
+2006-07-0027,Jeunesse Esch,Marchal,39,,normal,RSSSF
+2006-07-0027,Jeunesse Esch,Collette,61,,normal,RSSSF
+2006-07-0029,Etzella Ettelbruck,Da Mota,16,,normal,RSSSF
+2006-07-0029,Etzella Ettelbruck,A. Leweck,81,,normal,RSSSF
+2006-07-0030,Victoria Rosport,Schiltz,16,,normal,RSSSF
+2006-07-0030,Victoria Rosport,Schiltz,32,,normal,RSSSF
+2006-07-0030,Victoria Rosport,Zöllner,29,,normal,RSSSF
+2006-07-0031,Jeunesse Esch,Marchal,89,,penalti,RSSSF
+2006-07-0031,Differdange 03,Piskor,3,,normal,RSSSF
+2006-07-0031,Differdange 03,Piskor,45,,normal,RSSSF
+2006-07-0032,Swift Hesperange,Medina,66,,normal,RSSSF
+2006-07-0032,Swift Hesperange,Medina,69,,normal,RSSSF
+2006-07-0032,Swift Hesperange,Roncen,71,,penalti,RSSSF
+2006-07-0033,Progrès Niederkorn,Bilon,7,,normal,RSSSF
+2006-07-0033,Progrès Niederkorn,Camara,17,,normal,RSSSF
+2006-07-0033,Progrès Niederkorn,Chaillou,29,,penalti,RSSSF
+2006-07-0033,Progrès Niederkorn,Chaillou,80,,normal,RSSSF
+2006-07-0034,Pétange,Dutheil,5,,normal,RSSSF
+2006-07-0034,Pétange,Dutheil,65,,normal,RSSSF
+2006-07-0034,Wiltz 71,Florkin,84,,normal,RSSSF
+2006-07-0035,Racing FC Union Luxembourg,Pupovac,67,,normal,RSSSF
+2006-07-0036,Differdange 03,Christophe,18,,normal,RSSSF
+2006-07-0036,Differdange 03,Christophe,85,,normal,RSSSF
+2006-07-0036,Differdange 03,Piskor,65,,normal,RSSSF
+2006-07-0037,F91 Dudelange,Hug,58,,normal,RSSSF
+2006-07-0037,F91 Dudelange,Remy,63,,normal,RSSSF
+2006-07-0037,Racing FC Union Luxembourg,Pupovac,84,,normal,RSSSF
+2006-07-0037,Racing FC Union Luxembourg,Baudry,90,,normal,RSSSF
+2006-07-0038,Käerjéng 97,Mukenge,20,,normal,RSSSF
+2006-07-0038,Käerjéng 97,Da Costa,26,,normal,RSSSF
+2006-07-0038,Käerjéng 97,Pace,79,,normal,RSSSF
+2006-07-0038,Etzella Ettelbruck,Facques,63,,contra,RSSSF
+2006-07-0039,Grevenmacher,Sözen,53,,normal,RSSSF
+2006-07-0039,Grevenmacher,Albrecht,76,,normal,RSSSF
+2006-07-0042,Victoria Rosport,Schiltz,37,,normal,RSSSF
+2006-07-0042,Victoria Rosport,Görres,62,,normal,RSSSF
+2006-07-0042,Mondercange,Krings,6,,normal,RSSSF
+2006-07-0042,Mondercange,Mansouri,43,,normal,RSSSF
+2006-07-0042,Mondercange,Mansouri,57,,normal,RSSSF
+2006-07-0043,Differdange 03,Amodio,87,,normal,RSSSF
+2006-07-0043,Racing FC Union Luxembourg,Bianchini,56,,normal,RSSSF
+2006-07-0044,F91 Dudelange,Bigard,3,,normal,RSSSF
+2006-07-0044,F91 Dudelange,Di Gregorio,13,,normal,RSSSF
+2006-07-0044,F91 Dudelange,Martine,45,,normal,RSSSF
+2006-07-0044,F91 Dudelange,Martine,84,,normal,RSSSF
+2006-07-0044,Pétange,Lukic,90,,normal,RSSSF
+2006-07-0045,Mondercange,Palamar,71,,normal,RSSSF
+2006-07-0045,Mondercange,Laroche,86,,normal,RSSSF
+2006-07-0046,Käerjéng 97,Rolandi,34,,normal,RSSSF
+2006-07-0046,Käerjéng 97,Kivunghe,84,,normal,RSSSF
+2006-07-0046,Käerjéng 97,Fassbender,89,,normal,RSSSF
+2006-07-0047,Swift Hesperange,Peters,9,,normal,RSSSF
+2006-07-0047,Etzella Ettelbruck,Da Luz,26,,normal,RSSSF
+2006-07-0048,Victoria Rosport,Schiltz,9,,normal,RSSSF
+2006-07-0048,Victoria Rosport,Görres,60,,normal,RSSSF
+2006-07-0048,Progrès Niederkorn,Camara,24,,normal,RSSSF
+2006-07-0048,Progrès Niederkorn,Chaillou,37,,normal,RSSSF
+2006-07-0049,Grevenmacher,Albrecht,50,,normal,RSSSF
+2006-07-0050,Etzella Ettelbruck,Raus,7,,contra,RSSSF
+2006-07-0050,Etzella Ettelbruck,Da Mota,16,,normal,RSSSF
+2006-07-0050,Etzella Ettelbruck,Da Mota,70,,normal,RSSSF
+2006-07-0050,Etzella Ettelbruck,Da Mota,89,,normal,RSSSF
+2006-07-0050,Etzella Ettelbruck,Masi,72,,contra,RSSSF
+2006-07-0050,Etzella Ettelbruck,Févry,90,,normal,RSSSF
+2006-07-0052,Jeunesse Esch,Moreira de Sousa,21,,normal,RSSSF
+2006-07-0052,Jeunesse Esch,Marchal,29,,penalti,RSSSF
+2006-07-0053,Mamer 32,Bentivegna,87,,normal,RSSSF
+2006-07-0054,Pétange,Dutheil,10,,normal,RSSSF
+2006-07-0054,Pétange,Dutheil,40,,normal,RSSSF
+2006-07-0054,Differdange 03,Christophe,53,,penalti,RSSSF
+2006-07-0054,Differdange 03,Christophe,70,,normal,RSSSF
+2006-07-0054,Differdange 03,Piskor,58,,normal,RSSSF
+2006-07-0055,Racing FC Union Luxembourg,Bianchini,45,,normal,RSSSF
+2006-07-0055,Racing FC Union Luxembourg,Pupovac,90,,normal,RSSSF
+2006-07-0056,Swift Hesperange,Küschling,26,,normal,RSSSF
+2006-07-0057,Käerjéng 97,Marinelli,26,,normal,RSSSF
+2006-07-0057,Käerjéng 97,Da Costa,66,,normal,RSSSF
+2006-07-0057,Grevenmacher,Ramdedovic,40,,contra,RSSSF
+2006-07-0057,Grevenmacher,Di Domenico,56,,normal,RSSSF
+2006-07-0058,Victoria Rosport,Görres,64,,normal,RSSSF
+2006-07-0059,Etzella Ettelbruck,C. Leweck,62,,normal,RSSSF
+2006-07-0059,Etzella Ettelbruck,Holtz,89,,normal,RSSSF
+2006-07-0059,Pétange,Lukic,69,,normal,RSSSF
+2006-07-0060,F91 Dudelange,Bellini,44,,normal,RSSSF
+2006-07-0060,F91 Dudelange,Di Gregorio,55,,normal,RSSSF
+2006-07-0060,F91 Dudelange,Martine,90,,normal,RSSSF
+2006-07-0061,Jeunesse Esch,Marchal,32,,normal,RSSSF
+2006-07-0062,Progrès Niederkorn,Chaillou,20,,penalti,RSSSF
+2006-07-0062,Progrès Niederkorn,Chaillou,90,,normal,RSSSF
+2006-07-0062,Racing FC Union Luxembourg,Bianchini,8,,normal,RSSSF
+2006-07-0062,Racing FC Union Luxembourg,Chaillou,23,,contra,RSSSF
+2006-07-0063,Swift Hesperange,Medina,78,,normal,RSSSF
+2006-07-0063,Differdange 03,Chalmandrier,87,,normal,RSSSF
+2006-07-0064,Differdange 03,Piskor,49,,normal,RSSSF
+2006-07-0064,Differdange 03,Piskor,53,,normal,RSSSF
+2006-07-0064,Differdange 03,Soraire,87,,normal,RSSSF
+2006-07-0065,Grevenmacher,Sözen,16,,normal,RSSSF
+2006-07-0065,Grevenmacher,Di Domenico,80,,penalti,RSSSF
+2006-07-0065,Progrès Niederkorn,Camara,3,,normal,RSSSF
+2006-07-0065,Progrès Niederkorn,Chaillou,29,,normal,RSSSF
+2006-07-0065,Progrès Niederkorn,Chaillou,85,,penalti,RSSSF
+2006-07-0065,Progrès Niederkorn,Bilon,40,,penalti,RSSSF
+2006-07-0066,F91 Dudelange,Reiter,73,,contra,RSSSF
+2006-07-0066,F91 Dudelange,Martine,85,,penalti,RSSSF
+2006-07-0067,Mondercange,Laroche,35,,normal,RSSSF
+2006-07-0067,Käerjéng 97,Mukenge,3,,normal,RSSSF
+2006-07-0067,Käerjéng 97,Matos,45,,normal,RSSSF
+2006-07-0067,Käerjéng 97,Kivunghe,81,,normal,RSSSF
+2006-07-0068,Pétange,Lukic,69,,normal,RSSSF
+2006-07-0068,Pétange,Lukic,93,,normal,RSSSF
+2006-07-0068,Swift Hesperange,Mendes,25,,normal,RSSSF
+2006-07-0068,Swift Hesperange,Mendes,33,,normal,RSSSF
+2006-07-0069,Racing FC Union Luxembourg,Schnell,1,,normal,RSSSF
+2006-07-0069,Racing FC Union Luxembourg,Schnell,39,,normal,RSSSF
+2006-07-0069,Etzella Ettelbruck,Hoffmann,56,,normal,RSSSF
+2006-07-0070,Wiltz 71,Remacle,4,,normal,RSSSF
+2006-07-0071,F91 Dudelange,Remy,29,,normal,RSSSF
+2006-07-0071,F91 Dudelange,Crapa,31,,normal,RSSSF
+2006-07-0071,F91 Dudelange,Bellini,60,,normal,RSSSF
+2006-07-0071,F91 Dudelange,Martine,64,,penalti,RSSSF
+2006-07-0071,F91 Dudelange,Di Gregorio,67,,normal,RSSSF
+2006-07-0071,F91 Dudelange,Di Gregorio,70,,normal,RSSSF
+2006-07-0071,F91 Dudelange,Mouny,76,,normal,RSSSF
+2006-07-0071,Wiltz 71,Alves,34,,normal,RSSSF
+2006-07-0072,Etzella Ettelbruck,Da Mota,66,,normal,RSSSF
+2006-07-0072,Grevenmacher,Wagner,10,,normal,RSSSF
+2006-07-0072,Grevenmacher,Huss,85,,normal,RSSSF
+2006-07-0073,Käerjéng 97,Pace,13,,normal,RSSSF
+2006-07-0073,Käerjéng 97,Rolandi,80,,normal,RSSSF
+2006-07-0073,Jeunesse Esch,Matos,33,,contra,RSSSF
+2006-07-0073,Jeunesse Esch,Marchal,37,,normal,RSSSF
+2006-07-0073,Jeunesse Esch,Marchal,65,,normal,RSSSF
+2006-07-0073,Jeunesse Esch,Marchal,90,,normal,RSSSF
+2006-07-0074,Differdange 03,Christophe,5,,normal,RSSSF
+2006-07-0074,Differdange 03,Christophe,41,,normal,RSSSF
+2006-07-0074,Differdange 03,Lebresne,19,,normal,RSSSF
+2006-07-0074,Differdange 03,Piskor,26,,normal,RSSSF
+2006-07-0074,Differdange 03,Piskor,33,,normal,RSSSF
+2006-07-0074,Differdange 03,Piskor,63,,normal,RSSSF
+2006-07-0074,Differdange 03,Piskor,65,,normal,RSSSF
+2006-07-0074,Differdange 03,Piskor,91,,normal,RSSSF
+2006-07-0075,Progrès Niederkorn,Camara,11,,normal,RSSSF
+2006-07-0075,Progrès Niederkorn,Chaillou,17,,normal,RSSSF
+2006-07-0076,Racing FC Union Luxembourg,Pupovac,10,,normal,RSSSF
+2006-07-0076,Racing FC Union Luxembourg,Belli,62,,penalti,RSSSF
+2006-07-0076,Racing FC Union Luxembourg,Bianchini,86,,normal,RSSSF
+2006-07-0077,Swift Hesperange,Medina,36,,normal,RSSSF
+2006-07-0077,Swift Hesperange,Medina,85,,normal,RSSSF
+2006-07-0078,Differdange 03,Soraire,57,,normal,RSSSF
+2006-07-0078,F91 Dudelange,Gruszczynski,65,,normal,RSSSF
+2006-07-0078,F91 Dudelange,Remy,81,,normal,RSSSF
+2006-07-0079,Grevenmacher,Wagner,9,,normal,RSSSF
+2006-07-0079,Grevenmacher,Sözen,52,,normal,RSSSF
+2006-07-0079,Grevenmacher,Huss,75,,normal,RSSSF
+2006-07-0079,Grevenmacher,Huss,85,,normal,RSSSF
+2006-07-0080,Progrès Niederkorn,Camara,3,,normal,RSSSF
+2006-07-0080,Progrès Niederkorn,Bilon,68,,normal,RSSSF
+2006-07-0080,Progrès Niederkorn,Bilon,69,,normal,RSSSF
+2006-07-0081,Mondercange,Nardecchia,19,,normal,RSSSF
+2006-07-0081,Etzella Ettelbruck,Daniel da Mota,13,,normal,RSSSF
+2006-07-0081,Etzella Ettelbruck,Daniel da Mota,64,,normal,RSSSF
+2006-07-0081,Etzella Ettelbruck,Theis,44,,normal,RSSSF
+2006-07-0082,Pétange,Habte,34,,contra,RSSSF
+2006-07-0082,Pétange,Dutheil,78,,normal,RSSSF
+2006-07-0082,Victoria Rosport,Wagner,11,,normal,RSSSF
+2006-07-0083,Swift Hesperange,Peters,61,,normal,RSSSF
+2006-07-0083,Swift Hesperange,Oliveira,69,,normal,RSSSF
+2006-07-0083,Swift Hesperange,Medina,80,,normal,RSSSF
+2006-07-0083,Mamer 32,Ribeiro,58,,normal,RSSSF
+2006-07-0083,Mamer 32,Van de Sande,87,,contra,RSSSF
+2006-07-0084,Wiltz 71,S. Mujkic,51,,normal,RSSSF
+2006-07-0084,Wiltz 71,Florkin,80,,penalti,RSSSF
+2006-07-0084,Wiltz 71,Alves,90,,normal,RSSSF
+2006-07-0085,Etzella Ettelbruck,C. Leweck,35,,normal,RSSSF
+2006-07-0085,Etzella Ettelbruck,Daniel da Mota,64,,penalti,RSSSF
+2006-07-0086,F91 Dudelange,Di Gregorio,34,,normal,RSSSF
+2006-07-0086,F91 Dudelange,Di Gregorio,73,,normal,RSSSF
+2006-07-0087,Grevenmacher,Huss,3,,normal,RSSSF
+2006-07-0088,Käerjéng 97,Rolandi,30,,penalti,RSSSF
+2006-07-0088,Käerjéng 97,Pace,43,,normal,RSSSF
+2006-07-0088,Käerjéng 97,Kivunghe,74,,normal,RSSSF
+2006-07-0088,Differdange 03,Diop,37,,normal,RSSSF
+2006-07-0088,Differdange 03,Zamoum,61,,contra,RSSSF
+2006-07-0088,Differdange 03,Soraire,82,,normal,RSSSF
+2006-07-0088,Differdange 03,Amodio,88,,normal,RSSSF
+2006-07-0089,Mamer 32,Ribeiro,73,,normal,RSSSF
+2006-07-0089,Victoria Rosport,Giese,78,,normal,RSSSF
+2006-07-0090,Wiltz 71,Dos Santos,69,,normal,RSSSF
+2006-07-0090,Wiltz 71,Rosamilia,90,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,De Oliveira,11,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,Bianchini,34,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,Bianchini,42,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,Bianchini,52,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,Bianchini,79,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,Pupovac,82,,normal,RSSSF
+2006-07-0091,Racing FC Union Luxembourg,Pupovac,91,,normal,RSSSF
+2006-07-0091,Mondercange,Laroche,36,,normal,RSSSF
+2006-07-0091,Mondercange,Kerac,64,,penalti,RSSSF
+2006-07-0092,Differdange 03,Christophe,43,,normal,RSSSF
+2006-07-0092,Differdange 03,Amodio,46,,normal,RSSSF
+2006-07-0092,Etzella Ettelbruck,Daniel da Mota,14,,normal,RSSSF
+2006-07-0092,Etzella Ettelbruck,Posing,88,,normal,RSSSF
+2006-07-0093,Jeunesse Esch,Collette,24,,normal,RSSSF
+2006-07-0093,Grevenmacher,Di Domenico,38,,penalti,RSSSF
+2006-07-0094,Mondercange,Kerac,63,,penalti,RSSSF
+2006-07-0094,Pétange,Lukic,26,,normal,RSSSF
+2006-07-0094,Pétange,Lukic,77,,normal,RSSSF
+2006-07-0094,Pétange,Teixeira,56,,normal,RSSSF
+2006-07-0095,Progrès Niederkorn,Camara,5,,normal,RSSSF
+2006-07-0096,Victoria Rosport,Wagner,39,,normal,RSSSF
+2006-07-0096,Victoria Rosport,Zöllner,82,,penalti,RSSSF
+2006-07-0096,Käerjéng 97,Pires,55,,normal,RSSSF
+2006-07-0097,Wiltz 71,Rosamilia,82,,normal,RSSSF
+2006-07-0097,Racing FC Union Luxembourg,Schnell,29,,penalti,RSSSF
+2006-07-0098,Etzella Ettelbruck,Posing,66,,normal,RSSSF
+2006-07-0099,Wiltz 71,Dos Santos,8,,normal,RSSSF
+2006-07-0099,Wiltz 71,M. Mujkic,39,,normal,RSSSF
+2006-07-0100,Käerjéng 97,Da Silva,13,,normal,RSSSF
+2006-07-0100,Käerjéng 97,Da Silva,33,,normal,RSSSF
+2006-07-0100,Käerjéng 97,Pires,54,,normal,RSSSF
+2006-07-0100,Käerjéng 97,Matos,90,,normal,RSSSF
+2006-07-0101,Mondercange,Lambinet,53,,normal,RSSSF
+2006-07-0101,Jeunesse Esch,Deidda,87,,normal,RSSSF
+2006-07-0102,Progrès Niederkorn,Camara,22,,normal,RSSSF
+2006-07-0102,Progrès Niederkorn,Bilon,79,,normal,RSSSF
+2006-07-0102,Progrès Niederkorn,Chaillou,92,,normal,RSSSF
+2006-07-0102,Victoria Rosport,Eberhard,39,,normal,RSSSF
+2006-07-0102,Victoria Rosport,F. Wagner,59,,normal,RSSSF
+2006-07-0103,F91 Dudelange,Bigard,70,,normal,RSSSF
+2006-07-0103,F91 Dudelange,Hug,90,,normal,RSSSF
+2006-07-0104,Racing FC Union Luxembourg,Rodrigues,55,,normal,RSSSF
+2006-07-0104,Differdange 03,Piskor,42,,normal,RSSSF
+2006-07-0105,F91 Dudelange,Gruszczynski,25,,normal,RSSSF
+2006-07-0105,F91 Dudelange,Zeghdane,59,,normal,RSSSF
+2006-07-0106,Differdange 03,Amodio,39,,normal,RSSSF
+2006-07-0106,Differdange 03,Heinz,45,,contra,RSSSF
+2006-07-0106,Grevenmacher,Kordian,53,,normal,RSSSF
+2006-07-0106,Grevenmacher,Helbig,65,,normal,RSSSF
+2006-07-0107,F91 Dudelange,Zeghdane,42,,normal,RSSSF
+2006-07-0107,F91 Dudelange,Di Gregorio,62,,normal,RSSSF
+2006-07-0107,F91 Dudelange,Remy,82,,penalti,RSSSF
+2006-07-0108,Jeunesse Esch,Marchal,47,,normal,RSSSF
+2006-07-0108,Jeunesse Esch,Marchal,60,,normal,RSSSF
+2006-07-0109,Swift Hesperange,Medina,29,,normal,RSSSF
+2006-07-0109,Swift Hesperange,Medina,60,,normal,RSSSF
+2006-07-0109,Swift Hesperange,Mendes,54,,normal,RSSSF
+2006-07-0109,Swift Hesperange,Baba,80,,normal,RSSSF
+2006-07-0109,Racing FC Union Luxembourg,Bianchini,49,,normal,RSSSF
+2006-07-0111,Mamer 32,Ribeiro,62,,normal,RSSSF
+2006-07-0111,Mamer 32,Backes,89,,normal,RSSSF
+2006-07-0111,Progrès Niederkorn,Bilon,66,,normal,RSSSF
+2006-07-0111,Progrès Niederkorn,Camara,78,,normal,RSSSF
+2006-07-0112,Victoria Rosport,Berens,75,,normal,RSSSF
+2006-07-0112,Etzella Ettelbruck,A. Leweck,24,,normal,RSSSF
+2006-07-0112,Etzella Ettelbruck,Févry,60,,normal,RSSSF
+2006-07-0113,Etzella Ettelbruck,Mannon,17,,normal,RSSSF
+2006-07-0113,Etzella Ettelbruck,Daniel da Mota,32,,penalti,RSSSF
+2006-07-0114,Grevenmacher,Sözen,55,,normal,RSSSF
+2006-07-0114,Swift Hesperange,Medina,53,,normal,RSSSF
+2006-07-0115,Wiltz 71,Remacle,10,,normal,RSSSF
+2006-07-0115,Wiltz 71,Rosamilia,28,,normal,RSSSF
+2006-07-0116,Mondercange,Laroche,37,,normal,RSSSF
+2006-07-0116,Mondercange,Nigra,45,,penalti,RSSSF
+2006-07-0116,Differdange 03,Soraire,77,,normal,RSSSF
+2006-07-0116,Differdange 03,Piskor,90,,normal,RSSSF
+2006-07-0117,Progrès Niederkorn,Joly,82,,contra,RSSSF
+2006-07-0117,F91 Dudelange,Di Gregorio,11,,normal,RSSSF
+2006-07-0117,F91 Dudelange,Di Gregorio,51,,normal,RSSSF
+2006-07-0117,F91 Dudelange,Gruszczynski,42,,normal,RSSSF
+2006-07-0118,Pétange,Traore,6,,normal,RSSSF
+2006-07-0118,Pétange,Dutheil,43,,normal,RSSSF
+2006-07-0118,Käerjéng 97,Matos,55,,normal,RSSSF
+2006-07-0118,Käerjéng 97,Rolandi,89,,penalti,RSSSF
+2006-07-0120,Differdange 03,Amodio,49,,normal,RSSSF
+2006-07-0120,Differdange 03,Amodio,65,,normal,RSSSF
+2006-07-0120,Differdange 03,Piskor,53,,normal,RSSSF
+2006-07-0120,Differdange 03,Piskor,74,,normal,RSSSF
+2006-07-0120,Jeunesse Esch,Stocklosa,51,,normal,RSSSF
+2006-07-0121,F91 Dudelange,Martine,20,,normal,RSSSF
+2006-07-0121,F91 Dudelange,Gruszczynski,26,,normal,RSSSF
+2006-07-0121,F91 Dudelange,Gruszczynski,62,,penalti,RSSSF
+2006-07-0121,F91 Dudelange,Di Grgorio,32,,normal,RSSSF
+2006-07-0121,Etzella Ettelbruck,C. Leweck,8,,normal,RSSSF
+2006-07-0122,Progrès Niederkorn,Chaillou,19,,normal,RSSSF
+2006-07-0122,Progrès Niederkorn,Camara,94,,normal,RSSSF
+2006-07-0123,Racing FC Union Luxembourg,Belli,11,,penalti,RSSSF
+2006-07-0123,Racing FC Union Luxembourg,Pupovac,48,,normal,RSSSF
+2006-07-0123,Racing FC Union Luxembourg,Babacic,68,,normal,RSSSF
+2006-07-0124,Swift Hesperange,Mendes,24,,normal,RSSSF
+2006-07-0124,Swift Hesperange,Medina,60,,normal,RSSSF
+2006-07-0124,Swift Hesperange,Roncen,88,,normal,RSSSF
+2006-07-0125,Victoria Rosport,Habte,28,,normal,RSSSF
+2006-07-0125,Victoria Rosport,Görres,51,,normal,RSSSF
+2006-07-0126,Wiltz 71,Dos Santos,48,,normal,RSSSF
+2006-07-0126,Wiltz 71,Remacle,74,,normal,RSSSF
+2006-07-0126,Pétange,Traore,67,,normal,RSSSF
+2006-07-0127,Pétange,Lukic,60,,normal,RSSSF
+2006-07-0128,Etzella Ettelbruck,Daniel da Mota,65,,normal,RSSSF
+2006-07-0128,Käerjéng 97,Pace,57,,normal,RSSSF
+2006-07-0128,Käerjéng 97,Boulahfari,88,,normal,RSSSF
+2006-07-0129,Grevenmacher,Helbig,44,,normal,RSSSF
+2006-07-0129,Grevenmacher,Huss,71,,normal,RSSSF
+2006-07-0129,Grevenmacher,Muñoz,80,,normal,RSSSF
+2006-07-0129,Grevenmacher,S. Wagner,85,,normal,RSSSF
+2006-07-0129,Mamer 32,Jungbluth,78,,normal,RSSSF
+2006-07-0130,Swift Hesperange,Medina,70,,normal,RSSSF
+2006-07-0132,Racing FC Union Luxembourg,Pupovac,58,,normal,RSSSF
+2006-07-0133,Wiltz 71,Alves,53,,normal,RSSSF
+2006-07-0133,Differdange 03,Soraire,39,,normal,RSSSF
+2006-07-0133,Differdange 03,Piskor,44,,normal,RSSSF
+2006-07-0133,Differdange 03,Christophe,56,,penalti,RSSSF
+2006-07-0134,Käerjéng 97,Marinelli,33,,normal,RSSSF
+2006-07-0134,Käerjéng 97,Boulahfari,51,,normal,RSSSF
+2006-07-0134,Käerjéng 97,Mateos,79,,normal,RSSSF
+2006-07-0134,Racing FC Union Luxembourg,Pupovac,23,,normal,RSSSF
+2006-07-0134,Racing FC Union Luxembourg,Belli,90,,penalti,RSSSF
+2006-07-0135,Mamer 32,Piron,1,,normal,RSSSF
+2006-07-0135,Mondercange,Nardecchia,87,,normal,RSSSF
+2006-07-0136,Pétange,Lukic,4,,normal,RSSSF
+2006-07-0137,F91 Dudelange,Martine,80,,normal,RSSSF
+2006-07-0137,F91 Dudelange,Di Gregorio,86,,penalti,RSSSF
+2006-07-0137,Grevenmacher,Benlaribi,74,,normal,RSSSF
+2006-07-0138,Progrès Niederkorn,Bilon,38,,normal,RSSSF
+2006-07-0138,Progrès Niederkorn,Chaillou,51,,normal,RSSSF
+2006-07-0138,Etzella Ettelbruck,Bembele Gabriel,33,,normal,RSSSF
+2006-07-0138,Etzella Ettelbruck,Bembele Gabriel,49,,normal,RSSSF
+2006-07-0138,Etzella Ettelbruck,Daniel da Mota,35,,penalti,RSSSF
+2006-07-0138,Etzella Ettelbruck,C. Leweck,79,,normal,RSSSF
+2006-07-0139,Swift Hesperange,Mendes,19,,normal,RSSSF
+2006-07-0139,Swift Hesperange,Oliveira,85,,normal,RSSSF
+2006-07-0140,Victoria Rosport,Gaspar Morais,42,,normal,RSSSF
+2006-07-0141,Differdange 03,Lebresne,54,,normal,RSSSF
+2006-07-0141,Differdange 03,Piskor,66,,normal,RSSSF
+2006-07-0141,Swift Hesperange,Baba,56,,normal,RSSSF
+2006-07-0142,Käerjéng 97,Pace,46,,normal,RSSSF
+2006-07-0142,Käerjéng 97,Kivunghe,83,,normal,RSSSF
+2006-07-0143,Jeunesse Esch,Marchal,12,,normal,RSSSF
+2006-07-0143,Jeunesse Esch,Martin,57,,normal,RSSSF
+2006-07-0143,Mamer 32,Bellini,85,,normal,RSSSF
+2006-07-0144,Mondercange,Mansouri,46,,normal,RSSSF
+2006-07-0144,F91 Dudelange,Gruszczynski,61,,penalti,RSSSF
+2006-07-0144,F91 Dudelange,Martine,84,,penalti,RSSSF
+2006-07-0144,F91 Dudelange,Borbiconi,93,,normal,RSSSF
+2006-07-0145,Pétange,Lukic,59,,normal,RSSSF
+2006-07-0145,Etzella Ettelbruck,Mannon,80,,normal,RSSSF
+2006-07-0146,Racing FC Union Luxembourg,De Cae,27,,normal,RSSSF
+2006-07-0146,Progrès Niederkorn,Bilon,30,,normal,RSSSF
+2006-07-0146,Progrès Niederkorn,Bilon,35,,normal,RSSSF
+2006-07-0146,Progrès Niederkorn,Bilon,39,,normal,RSSSF
+2006-07-0147,Wiltz 71,Kopecky,53,,normal,RSSSF
+2006-07-0147,Victoria Rosport,Drageljevic,41,,normal,RSSSF
+2006-07-0148,Käerjéng 97,Pace,41,,normal,RSSSF
+2006-07-0149,F91 Dudelange,Di Gregorio,40,,normal,RSSSF
+2006-07-0151,Progrès Niederkorn,Chaillou,18,,normal,RSSSF
+2006-07-0151,Progrès Niederkorn,Camara,64,,normal,RSSSF
+2006-07-0151,Progrès Niederkorn,Bilon,66,,normal,RSSSF
+2006-07-0151,Progrès Niederkorn,Vaz Portal,86,,normal,RSSSF
+2006-07-0151,Grevenmacher,Huss,11,,normal,RSSSF
+2006-07-0151,Grevenmacher,Huss,35,,normal,RSSSF
+2006-07-0151,Grevenmacher,Benlaribi,44,,normal,RSSSF
+2006-07-0151,Grevenmacher,Muñoz,50,,normal,RSSSF
+2006-07-0151,Grevenmacher,Muñoz,70,,normal,RSSSF
+2006-07-0151,Grevenmacher,Schmitt,59,,normal,RSSSF
+2006-07-0151,Grevenmacher,Sözen,84,,normal,RSSSF
+2006-07-0151,Grevenmacher,S. Wagner,91,,normal,RSSSF
+2006-07-0152,Pétange,Boukellal,90,,normal,RSSSF
+2006-07-0153,Differdange 03,Christophe,16,,normal,RSSSF
+2006-07-0153,Differdange 03,Amodio,63,,normal,RSSSF
+2006-07-0153,Differdange 03,Amodio,88,,normal,RSSSF
+2006-07-0153,Differdange 03,Albanese,76,,normal,RSSSF
+2006-07-0154,Differdange 03,Diop,41,,normal,RSSSF
+2006-07-0154,Differdange 03,Amodio,68,,normal,RSSSF
+2006-07-0154,Differdange 03,Amodio,83,,normal,RSSSF
+2006-07-0154,Differdange 03,Christophe,75,,normal,RSSSF
+2006-07-0154,Differdange 03,Christophe,79,,normal,RSSSF
+2006-07-0154,Mamer 32,Palumbo,56,,normal,RSSSF
+2006-07-0155,Etzella Ettelbruck,Daniel da Mota,43,,penalti,RSSSF
+2006-07-0155,Etzella Ettelbruck,Daniel da Mota,79,,normal,RSSSF
+2006-07-0155,Etzella Ettelbruck,Holtz,76,,normal,RSSSF
+2006-07-0156,Jeunesse Esch,Sabotic,27,,normal,RSSSF
+2006-07-0156,Jeunesse Esch,Deidda,92,,normal,RSSSF
+2006-07-0157,Mondercange,Mansouri,10,,normal,RSSSF
+2006-07-0157,Mondercange,Mansouri,60,,normal,RSSSF
+2006-07-0157,Mondercange,Krings,30,,normal,RSSSF
+2006-07-0157,Progrès Niederkorn,Camara,71,,normal,RSSSF
+2006-07-0158,Racing FC Union Luxembourg,Zennane,9,,normal,RSSSF
+2006-07-0158,Racing FC Union Luxembourg,Bianchini,33,,normal,RSSSF
+2006-07-0158,Racing FC Union Luxembourg,Omerovic,65,,normal,RSSSF
+2006-07-0158,Racing FC Union Luxembourg,Simões Rodrigues,67,,normal,RSSSF
+2006-07-0158,Racing FC Union Luxembourg,Pupovac,72,,normal,RSSSF
+2006-07-0159,Swift Hesperange,Calvaruso,15,,normal,RSSSF
+2006-07-0159,Swift Hesperange,Mendes,24,,normal,RSSSF
+2006-07-0160,F91 Dudelange,Di Gregorio,61,,normal,RSSSF
+2006-07-0160,F91 Dudelange,Zeghdane,93,,normal,RSSSF
+2006-07-0161,Etzella Ettelbruck,Daniel da Mota,70,,normal,RSSSF
+2006-07-0161,Etzella Ettelbruck,Daniel da Mota,80,,normal,RSSSF
+2006-07-0162,F91 Dudelange,Di Gregorio,19,,normal,RSSSF
+2006-07-0162,F91 Dudelange,Gruszczynski,52,,normal,RSSSF
+2006-07-0162,F91 Dudelange,Gruszczynski,73,,normal,RSSSF
+2006-07-0163,Käerjéng 97,Mateos,81,,normal,RSSSF
+2006-07-0164,Mamer 32,Piron,33,,normal,RSSSF
+2006-07-0164,Mamer 32,Foufoué,60,,normal,RSSSF
+2006-07-0164,Swift Hesperange,Medina,39,,normal,RSSSF
+2006-07-0164,Swift Hesperange,Medina,51,,normal,RSSSF
+2006-07-0164,Swift Hesperange,Oliveira,90,,normal,RSSSF
+2006-07-0165,Jeunesse Esch,Sagramola,57,,normal,RSSSF
+2006-07-0166,Grevenmacher,Muñoz,44,,normal,RSSSF
+2006-07-0167,Victoria Rosport,Berens,1,,normal,RSSSF
+2006-07-0167,Victoria Rosport,Schiltz,88,,normal,RSSSF
+2006-07-0168,Differdange 03,J. Wagner,10,,normal,RSSSF
+2006-07-0168,Differdange 03,Piskor,24,,normal,RSSSF
+2006-07-0168,Differdange 03,Piskor,46,,normal,RSSSF
+2006-07-0168,Differdange 03,Soraire,45,,normal,RSSSF
+2006-07-0168,Differdange 03,Amodio,71,,normal,RSSSF
+2006-07-0168,Differdange 03,Albanese,73,,normal,RSSSF
+2006-07-0168,Differdange 03,Diop,84,,normal,RSSSF
+2006-07-0168,Käerjéng 97,Mukenge,39,,normal,RSSSF
+2006-07-0169,Jeunesse Esch,Plein,10,,contra,RSSSF
+2006-07-0169,Jeunesse Esch,Collette,47,,normal,RSSSF
+2006-07-0169,Jeunesse Esch,Stocklasa,69,,normal,RSSSF
+2006-07-0169,Etzella Ettelbruck,Févry,5,,normal,RSSSF
+2006-07-0169,Etzella Ettelbruck,Daniel da Mota,37,,normal,RSSSF
+2006-07-0169,Etzella Ettelbruck,Daniel da Mota,83,,penalti,RSSSF
+2006-07-0170,Mondercange,Nigra,42,,penalti,RSSSF
+2006-07-0170,Racing FC Union Luxembourg,Bianchini,12,,normal,RSSSF
+2006-07-0170,Racing FC Union Luxembourg,Bianchini,22,,normal,RSSSF
+2006-07-0170,Racing FC Union Luxembourg,Bianchini,50,,normal,RSSSF
+2006-07-0170,Racing FC Union Luxembourg,Bianchini,58,,normal,RSSSF
+2006-07-0171,Pétange,Alomerovic,43,,normal,RSSSF
+2006-07-0171,Grevenmacher,S. Wagner,44,,normal,RSSSF
+2006-07-0172,F91 Dudelange,Di Gregorio,12,,normal,RSSSF
+2006-07-0172,F91 Dudelange,Di Gregorio,59,,normal,RSSSF
+2006-07-0173,Victoria Rosport,Görres,19,,normal,RSSSF
+2006-07-0173,Victoria Rosport,Huwer,47,,normal,RSSSF
+2006-07-0173,Victoria Rosport,F. Wagner,54,,normal,RSSSF
+2006-07-0173,Mamer 32,Foufoué,44,,normal,RSSSF
+2006-07-0173,Mamer 32,Palumbo,57,,normal,RSSSF
+2006-07-0173,Mamer 32,Piron,58,,normal,RSSSF
+2006-07-0174,Wiltz 71,Dos Santos,24,,normal,RSSSF
+2006-07-0174,Wiltz 71,Remacle,47,,normal,RSSSF
+2006-07-0174,Wiltz 71,Libambu,53,,normal,RSSSF
+2006-07-0174,Wiltz 71,S. Mujkic,73,,normal,RSSSF
+2006-07-0175,Etzella Ettelbruck,Theis,10,,normal,RSSSF
+2006-07-0175,Etzella Ettelbruck,Holtz,36,,normal,RSSSF
+2007-08-0001,Swift Hesperange,Mendes,45,,normal,RSSSF
+2007-08-0001,Differdange 03,B. Ribeiro,9,,normal,RSSSF
+2007-08-0001,Differdange 03,Piskor,85,,normal,RSSSF
+2007-08-0002,Avenir Beggen,Reisinho,69,,normal,RSSSF
+2007-08-0002,Jeunesse Esch,Sabotic,47,,normal,RSSSF
+2007-08-0002,Jeunesse Esch,Martin,58,,normal,RSSSF
+2007-08-0003,F91 Dudelange,Coquelet,76,,normal,RSSSF
+2007-08-0004,Luxembourg City,Huberty,39,,normal,RSSSF
+2007-08-0004,Luxembourg City,Aouaïchia,85,,normal,RSSSF
+2007-08-0004,Etzella Ettelbruck,C. Leweck,5,,normal,RSSSF
+2007-08-0005,Progrès Niederkorn,Chaillou,61,,penalti,RSSSF
+2007-08-0005,Progrès Niederkorn,Chaillou,92,,penalti,RSSSF
+2007-08-0005,Wiltz 71,Massarat,59,,normal,RSSSF
+2007-08-0005,Wiltz 71,Florkin,83,,penalti,RSSSF
+2007-08-0006,Pétange,Morocutti,24,,normal,RSSSF
+2007-08-0006,Pétange,Morocutti,62,,normal,RSSSF
+2007-08-0006,Racing FC Union Luxembourg,Camara,10,,normal,RSSSF
+2007-08-0006,Racing FC Union Luxembourg,Camara,22,,normal,RSSSF
+2007-08-0007,Victoria Rosport,Görres,16,,normal,RSSSF
+2007-08-0007,Victoria Rosport,F. Wagner,71,,normal,RSSSF
+2007-08-0007,Victoria Rosport,Boussi,88,,normal,RSSSF
+2007-08-0008,Differdange 03,J. Wagner,84,,normal,RSSSF
+2007-08-0008,Differdange 03,J. Wagner,94,,normal,RSSSF
+2007-08-0008,Avenir Beggen,Vaz dos Reis,49,,normal,RSSSF
+2007-08-0008,Avenir Beggen,Lazzar,58,,normal,RSSSF
+2007-08-0008,Avenir Beggen,Gomes,87,,normal,RSSSF
+2007-08-0009,Etzella Ettelbruck,Da Luz,38,,normal,RSSSF
+2007-08-0009,Etzella Ettelbruck,Mannon,46,,normal,RSSSF
+2007-08-0009,Etzella Ettelbruck,Févry,56,,normal,RSSSF
+2007-08-0009,Etzella Ettelbruck,Daniel da Mota,90,,normal,RSSSF
+2007-08-0009,Progrès Niederkorn,Silva Cabral,82,,normal,RSSSF
+2007-08-0009,Progrès Niederkorn,Colleatte,86,,normal,RSSSF
+2007-08-0010,Käerjéng 97,Thill,82,,normal,RSSSF
+2007-08-0010,Swift Hesperange,Medina da Mota,15,,normal,RSSSF
+2007-08-0010,Swift Hesperange,Medina da Mota,28,,normal,RSSSF
+2007-08-0010,Swift Hesperange,Mendes,33,,normal,RSSSF
+2007-08-0010,Swift Hesperange,Tavares,45,,normal,RSSSF
+2007-08-0010,Swift Hesperange,Roncen,86,,normal,RSSSF
+2007-08-0011,Racing FC Union Luxembourg,Pupovac,21,,normal,RSSSF
+2007-08-0011,Racing FC Union Luxembourg,Pupovac,23,,normal,RSSSF
+2007-08-0011,Racing FC Union Luxembourg,Martine,29,,normal,RSSSF
+2007-08-0011,Racing FC Union Luxembourg,Belli,90,,normal,RSSSF
+2007-08-0011,Grevenmacher,Huss,78,,normal,RSSSF
+2007-08-0011,Grevenmacher,Huss,83,,penalti,RSSSF
+2007-08-0012,F91 Dudelange,Di Gregorio,6,,normal,RSSSF
+2007-08-0012,F91 Dudelange,Di Gregorio,22,,penalti,RSSSF
+2007-08-0012,F91 Dudelange,Guthleber,30,,normal,RSSSF
+2007-08-0012,F91 Dudelange,Hug,62,,normal,RSSSF
+2007-08-0012,F91 Dudelange,Gruszczynski,77,,normal,RSSSF
+2007-08-0012,F91 Dudelange,Bigard,84,,normal,RSSSF
+2007-08-0012,F91 Dudelange,Habte,88,,contra,RSSSF
+2007-08-0013,Wiltz 71,Florkin,61,,penalti,RSSSF
+2007-08-0014,Jeunesse Esch,Rougeaux,61,,normal,RSSSF
+2007-08-0014,Luxembourg City,Aouaïchia,58,,normal,RSSSF
+2007-08-0015,Grevenmacher,Huss,24,,normal,RSSSF
+2007-08-0015,Grevenmacher,Thimmesch,35,,normal,RSSSF
+2007-08-0015,Wiltz 71,Florkin,19,,penalti,RSSSF
+2007-08-0015,Wiltz 71,Florkin,48,,penalti,RSSSF
+2007-08-0016,Luxembourg City,Huberty,13,,normal,RSSSF
+2007-08-0016,Luxembourg City,Aouaïchia,56,,penalti,RSSSF
+2007-08-0016,Differdange 03,J. Wagner,62,,normal,RSSSF
+2007-08-0016,Differdange 03,Christophe,70,,normal,RSSSF
+2007-08-0016,Differdange 03,Piskor,88,,penalti,RSSSF
+2007-08-0017,Progrès Niederkorn,Kabran,4,,normal,RSSSF
+2007-08-0017,Progrès Niederkorn,Muller,33,,normal,RSSSF
+2007-08-0017,Progrès Niederkorn,Gilgemann,74,,normal,RSSSF
+2007-08-0017,Jeunesse Esch,Cantonnet,55,,normal,RSSSF
+2007-08-0017,Jeunesse Esch,Sagramola,80,,normal,RSSSF
+2007-08-0018,Pétange,Cangini,68,,normal,RSSSF
+2007-08-0018,Etzella Ettelbruck,Daniel da Mota,65,,normal,RSSSF
+2007-08-0019,Racing FC Union Luxembourg,Schnell,30,,normal,RSSSF
+2007-08-0019,Racing FC Union Luxembourg,Martine,43,,normal,RSSSF
+2007-08-0019,Racing FC Union Luxembourg,Martine,72,,normal,RSSSF
+2007-08-0019,Racing FC Union Luxembourg,Pupovac,63,,normal,RSSSF
+2007-08-0019,Victoria Rosport,Günteppe,11,,normal,RSSSF
+2007-08-0020,F91 Dudelange,Lukic,53,,normal,RSSSF
+2007-08-0020,F91 Dudelange,Gruszczynski,81,,penalti,RSSSF
+2007-08-0021,Avenir Beggen,Gomes,84,,normal,RSSSF
+2007-08-0021,Avenir Beggen,Vaz dos Reis,92,,normal,RSSSF
+2007-08-0021,Käerjéng 97,Marinelli,8,,normal,RSSSF
+2007-08-0022,Wiltz 71,S. Mujkic,18,,normal,RSSSF
+2007-08-0022,Racing FC Union Luxembourg,Camara,14,,normal,RSSSF
+2007-08-0022,Racing FC Union Luxembourg,Feller,52,,normal,RSSSF
+2007-08-0023,Differdange 03,Piskor,51,,normal,RSSSF
+2007-08-0023,Progrès Niederkorn,Pinto Henriques,57,,normal,RSSSF
+2007-08-0023,Progrès Niederkorn,Colleatte,60,,normal,RSSSF
+2007-08-0024,Etzella Ettelbruck,Bernard,62,,normal,RSSSF
+2007-08-0024,Grevenmacher,Heinz,17,,normal,RSSSF
+2007-08-0024,Grevenmacher,Sözen,21,,normal,RSSSF
+2007-08-0024,Grevenmacher,Sözen,90,,normal,RSSSF
+2007-08-0024,Grevenmacher,Fleck,46,,normal,RSSSF
+2007-08-0024,Grevenmacher,Fleck,75,,normal,RSSSF
+2007-08-0025,F91 Dudelange,Bigard,18,,normal,RSSSF
+2007-08-0026,Jeunesse Esch,Stoklosa,38,,normal,RSSSF
+2007-08-0026,Jeunesse Esch,Stoklosa,43,,normal,RSSSF
+2007-08-0026,Jeunesse Esch,Baudry,61,,penalti,RSSSF
+2007-08-0026,Jeunesse Esch,Collette,65,,normal,RSSSF
+2007-08-0026,Pétange,Peinado,7,,normal,RSSSF
+2007-08-0027,Käerjéng 97,Pace,15,,normal,RSSSF
+2007-08-0027,Luxembourg City,Huberty,35,,normal,RSSSF
+2007-08-0027,Luxembourg City,Molinero Liñares,90,,normal,RSSSF
+2007-08-0028,Victoria Rosport,Günteppe,50,,normal,RSSSF
+2007-08-0028,Swift Hesperange,Schiltz,47,,normal,RSSSF
+2007-08-0028,Swift Hesperange,Schmidt,78,,normal,RSSSF
+2007-08-0029,Avenir Beggen,Vaz dos Reis,27,,normal,RSSSF
+2007-08-0029,Swift Hesperange,Diakhaté,14,,normal,RSSSF
+2007-08-0029,Swift Hesperange,Medina da Mota,47,,normal,RSSSF
+2007-08-0029,Swift Hesperange,Medina da Mota,92,,normal,RSSSF
+2007-08-0030,Grevenmacher,Sözen,6,,normal,RSSSF
+2007-08-0030,Grevenmacher,Huss,30,,normal,RSSSF
+2007-08-0030,Grevenmacher,Huss,84,,normal,RSSSF
+2007-08-0030,Grevenmacher,Fleck,68,,normal,RSSSF
+2007-08-0030,Jeunesse Esch,Cantonnet,9,,normal,RSSSF
+2007-08-0030,Jeunesse Esch,Deidda,80,,normal,RSSSF
+2007-08-0031,Luxembourg City,Kehal,62,,normal,RSSSF
+2007-08-0031,F91 Dudelange,Bellini,38,,normal,RSSSF
+2007-08-0031,F91 Dudelange,Coquelet,45,,normal,RSSSF
+2007-08-0031,F91 Dudelange,Coquelet,84,,normal,RSSSF
+2007-08-0031,F91 Dudelange,Guthleber,56,,normal,RSSSF
+2007-08-0031,F91 Dudelange,Lukic,66,,normal,RSSSF
+2007-08-0032,Progrès Niederkorn,Chaillou,74,,penalti,RSSSF
+2007-08-0032,Käerjéng 97,Pace,13,,normal,RSSSF
+2007-08-0032,Käerjéng 97,Matos,19,,normal,RSSSF
+2007-08-0032,Käerjéng 97,Kivunghe,67,,normal,RSSSF
+2007-08-0033,Differdange 03,B. Ribeiro,79,,normal,RSSSF
+2007-08-0034,Racing FC Union Luxembourg,Pupovac,11,,normal,RSSSF
+2007-08-0034,Racing FC Union Luxembourg,Pupovac,64,,normal,RSSSF
+2007-08-0034,Racing FC Union Luxembourg,Pupovac,72,,normal,RSSSF
+2007-08-0034,Etzella Ettelbruck,Mannon,6,,normal,RSSSF
+2007-08-0034,Etzella Ettelbruck,Rocha,92,,normal,RSSSF
+2007-08-0035,Wiltz 71,Caprasse,5,,normal,RSSSF
+2007-08-0035,Wiltz 71,Kopecky,25,,normal,RSSSF
+2007-08-0035,Wiltz 71,Grommen,87,,normal,RSSSF
+2007-08-0036,F91 Dudelange,Louadj,19,,normal,RSSSF
+2007-08-0036,F91 Dudelange,Gruszczynski,20,,normal,RSSSF
+2007-08-0036,F91 Dudelange,Gruszczynski,56,,normal,RSSSF
+2007-08-0036,F91 Dudelange,Bellini,51,,normal,RSSSF
+2007-08-0036,Progrès Niederkorn,Chaillou,21,,normal,RSSSF
+2007-08-0037,Victoria Rosport,Zöllner,27,,normal,RSSSF
+2007-08-0037,Avenir Beggen,Vaz dos Reis,72,,normal,RSSSF
+2007-08-0037,Avenir Beggen,Vaz dos Reis,92,,normal,RSSSF
+2007-08-0037,Avenir Beggen,Reisinho,88,,normal,RSSSF
+2007-08-0038,Grevenmacher,Huss,45,,normal,RSSSF
+2007-08-0038,Grevenmacher,Muñoz,49,,normal,RSSSF
+2007-08-0038,Grevenmacher,Di Domenico,67,,penalti,RSSSF
+2007-08-0039,Etzella Ettelbruck,Lopes,5,,normal,RSSSF
+2007-08-0039,Etzella Ettelbruck,Lopes,42,,normal,RSSSF
+2007-08-0039,Etzella Ettelbruck,Daniel da Mota,45,,normal,RSSSF
+2007-08-0039,Wiltz 71,Grommen,63,,normal,RSSSF
+2007-08-0040,Jeunesse Esch,Cantonnet,38,,normal,RSSSF
+2007-08-0040,Jeunesse Esch,Cantonnet,70,,normal,RSSSF
+2007-08-0041,Käerjéng 97,Mukenge,10,,normal,RSSSF
+2007-08-0041,Käerjéng 97,Boulahfari,13,,normal,RSSSF
+2007-08-0041,Käerjéng 97,Boulahfari,63,,normal,RSSSF
+2007-08-0042,Swift Hesperange,Mendes,19,,normal,RSSSF
+2007-08-0042,Swift Hesperange,Schmidt,69,,normal,RSSSF
+2007-08-0043,Etzella Ettelbruck,A. Leweck,89,,normal,RSSSF
+2007-08-0043,Victoria Rosport,Weber,58,,normal,RSSSF
+2007-08-0043,Victoria Rosport,Boussi,75,,normal,RSSSF
+2007-08-0044,Grevenmacher,Fleck,71,,normal,RSSSF
+2007-08-0045,Luxembourg City,Huberty,40,,normal,RSSSF
+2007-08-0045,Avenir Beggen,Poirot,4,,normal,RSSSF
+2007-08-0045,Avenir Beggen,Gomes,23,,normal,RSSSF
+2007-08-0045,Avenir Beggen,Vaz dos Reis,70,,normal,RSSSF
+2007-08-0046,Progrès Niederkorn,Chaillou,28,,normal,RSSSF
+2007-08-0046,Progrès Niederkorn,Ghin,62,,normal,RSSSF
+2007-08-0046,Swift Hesperange,Benachour,18,,normal,RSSSF
+2007-08-0046,Swift Hesperange,Benachour,76,,normal,RSSSF
+2007-08-0047,F91 Dudelange,Coquelet,12,,normal,RSSSF
+2007-08-0047,F91 Dudelange,Coquelet,40,,normal,RSSSF
+2007-08-0047,F91 Dudelange,Coquelet,87,,normal,RSSSF
+2007-08-0047,F91 Dudelange,Alves Souto,19,,normal,RSSSF
+2007-08-0049,Jeunesse Esch,Marchal,10,,normal,RSSSF
+2007-08-0049,Jeunesse Esch,Marchal,45,,normal,RSSSF
+2007-08-0049,Jeunesse Esch,Marchal,67,,normal,RSSSF
+2007-08-0049,Jeunesse Esch,Baudry,40,,normal,RSSSF
+2007-08-0050,Swift Hesperange,Diakhaté,31,,normal,RSSSF
+2007-08-0050,Swift Hesperange,Ambari,33,,normal,RSSSF
+2007-08-0050,Pétange,Dervisevic,42,,penalti,RSSSF
+2007-08-0050,Pétange,Dervisevic,51,,penalti,RSSSF
+2007-08-0051,Avenir Beggen,Gomes,66,,normal,RSSSF
+2007-08-0051,Progrès Niederkorn,Chaillou,5,,normal,RSSSF
+2007-08-0051,Progrès Niederkorn,Rigo,65,,normal,RSSSF
+2007-08-0052,Differdange 03,Lebresne,50,,normal,RSSSF
+2007-08-0052,Differdange 03,Pedro Ribeiro,58,,normal,RSSSF
+2007-08-0052,Differdange 03,Piskor,65,,normal,RSSSF
+2007-08-0052,Differdange 03,Piskor,82,,normal,RSSSF
+2007-08-0052,Wiltz 71,Ngoma Muanda,14,,normal,RSSSF
+2007-08-0053,F91 Dudelange,Gruszczynski,81,,normal,RSSSF
+2007-08-0054,Jeunesse Esch,Marchal,23,,normal,RSSSF
+2007-08-0054,Jeunesse Esch,Deidda,82,,normal,RSSSF
+2007-08-0054,Etzella Ettelbruck,Lopes,37,,normal,RSSSF
+2007-08-0054,Etzella Ettelbruck,Da Luz,77,,normal,RSSSF
+2007-08-0055,Racing FC Union Luxembourg,Schnell,33,,penalti,RSSSF
+2007-08-0056,Luxembourg City,Aouaïchia,45,,normal,RSSSF
+2007-08-0057,Käerjéng 97,Fassbender,81,,normal,RSSSF
+2007-08-0058,Etzella Ettelbruck,Hoffmann,20,,penalti,RSSSF
+2007-08-0058,Etzella Ettelbruck,Lopes,27,,normal,RSSSF
+2007-08-0059,Grevenmacher,Muñoz,4,,normal,RSSSF
+2007-08-0059,Swift Hesperange,Mendes,67,,normal,RSSSF
+2007-08-0059,Swift Hesperange,Diakhaté,91,,normal,RSSSF
+2007-08-0060,Jeunesse Esch,Rougeaux,18,,normal,RSSSF
+2007-08-0060,Jeunesse Esch,Cantonnet,53,,normal,RSSSF
+2007-08-0061,Progrès Niederkorn,Chaillou,20,,normal,RSSSF
+2007-08-0061,Progrès Niederkorn,Chaillou,74,,normal,RSSSF
+2007-08-0061,Progrès Niederkorn,Pinto Henriques,73,,normal,RSSSF
+2007-08-0062,Pétange,Zoglia,60,,normal,RSSSF
+2007-08-0062,Avenir Beggen,Nzita,59,,normal,RSSSF
+2007-08-0062,Avenir Beggen,Vieira,85,,normal,RSSSF
+2007-08-0063,F91 Dudelange,Louadj,22,,normal,RSSSF
+2007-08-0063,F91 Dudelange,Bellini,53,,normal,RSSSF
+2007-08-0064,Avenir Beggen,Alomerovic,54,,normal,RSSSF
+2007-08-0064,Grevenmacher,Huss,7,,normal,RSSSF
+2007-08-0064,Grevenmacher,Sözen,17,,normal,RSSSF
+2007-08-0065,Differdange 03,Piskor,13,,normal,RSSSF
+2007-08-0065,Differdange 03,Kintzinger,46,,normal,RSSSF
+2007-08-0065,Differdange 03,Christophe,48,,normal,RSSSF
+2007-08-0066,F91 Dudelange,Alves Souto,26,,normal,RSSSF
+2007-08-0068,Pétange,Derra,54,,normal,RSSSF
+2007-08-0068,Pétange,Zoglia,65,,normal,RSSSF
+2007-08-0069,Swift Hesperange,Medina da Mota,27,,normal,RSSSF
+2007-08-0069,Racing FC Union Luxembourg,Belabed,57,,normal,RSSSF
+2007-08-0069,Racing FC Union Luxembourg,Belabed,80,,normal,RSSSF
+2007-08-0069,Racing FC Union Luxembourg,Feller,90,,normal,RSSSF
+2007-08-0069,Racing FC Union Luxembourg,Pupovac,94,,normal,RSSSF
+2007-08-0070,Victoria Rosport,Habte,9,,normal,RSSSF
+2007-08-0070,Victoria Rosport,F. Wagner,31,,normal,RSSSF
+2007-08-0070,Progrès Niederkorn,Colleatte,25,,normal,RSSSF
+2007-08-0071,Etzella Ettelbruck,Daniel da Mota,3,,normal,RSSSF
+2007-08-0071,F91 Dudelange,Louadj,35,,normal,RSSSF
+2007-08-0071,F91 Dudelange,Louadj,82,,normal,RSSSF
+2007-08-0071,F91 Dudelange,Guthleber,50,,normal,RSSSF
+2007-08-0072,Pétange,Morocutti,64,,normal,RSSSF
+2007-08-0072,Progrès Niederkorn,Chaillou,45,,normal,RSSSF
+2007-08-0072,Progrès Niederkorn,Pinto Henriques,87,,normal,RSSSF
+2007-08-0073,Racing FC Union Luxembourg,Schnell,22,,penalti,RSSSF
+2007-08-0073,Avenir Beggen,Babacic,1,,contra,RSSSF
+2007-08-0073,Avenir Beggen,Vaz dos Reis,29,,normal,RSSSF
+2007-08-0073,Avenir Beggen,Vaz dos Reis,58,,normal,RSSSF
+2007-08-0073,Avenir Beggen,Vieira,61,,normal,RSSSF
+2007-08-0074,Wiltz 71,Libambu,52,,normal,RSSSF
+2007-08-0074,Wiltz 71,Alves,63,,normal,RSSSF
+2007-08-0074,Swift Hesperange,Peters,54,,normal,RSSSF
+2007-08-0075,Avenir Beggen,Lazaar,41,,normal,RSSSF
+2007-08-0075,Wiltz 71,Alves,10,,normal,RSSSF
+2007-08-0075,Wiltz 71,Florkin,77,,normal,RSSSF
+2007-08-0076,F91 Dudelange,Remy,2,,normal,RSSSF
+2007-08-0076,F91 Dudelange,Remy,28,,normal,RSSSF
+2007-08-0076,F91 Dudelange,Gruszczynski,4,,penalti,RSSSF
+2007-08-0076,F91 Dudelange,Coquelet,38,,normal,RSSSF
+2007-08-0076,F91 Dudelange,Nascimento Carvalho,63,,normal,RSSSF
+2007-08-0076,F91 Dudelange,Biver,88,,normal,RSSSF
+2007-08-0076,Jeunesse Esch,Marchal,20,,normal,RSSSF
+2007-08-0076,Jeunesse Esch,Piron,49,,normal,RSSSF
+2007-08-0077,Käerjéng 97,Martins,89,,normal,RSSSF
+2007-08-0077,Käerjéng 97,Bianchini,91,,normal,RSSSF
+2007-08-0077,Differdange 03,Christophe,47,,normal,RSSSF
+2007-08-0077,Differdange 03,Piskor,65,,normal,RSSSF
+2007-08-0078,Racing FC Union Luxembourg,Camara,61,,normal,RSSSF
+2007-08-0078,Racing FC Union Luxembourg,Pupovac,66,,normal,RSSSF
+2007-08-0078,Racing FC Union Luxembourg,Pupovac,81,,normal,RSSSF
+2007-08-0079,Progrès Niederkorn,Chaillou,86,,normal,RSSSF
+2007-08-0079,Grevenmacher,Huss,27,,normal,RSSSF
+2007-08-0079,Grevenmacher,Huss,78,,penalti,RSSSF
+2007-08-0079,Grevenmacher,Sözen,87,,normal,RSSSF
+2007-08-0080,Swift Hesperange,Medina da Mota,24,,normal,RSSSF
+2007-08-0080,Etzella Ettelbruck,Hoffmann,30,,normal,RSSSF
+2007-08-0080,Etzella Ettelbruck,A. Leweck,57,,normal,RSSSF
+2007-08-0080,Etzella Ettelbruck,A. Leweck,78,,normal,RSSSF
+2007-08-0080,Etzella Ettelbruck,Daniel da Mota,89,,normal,RSSSF
+2007-08-0080,Etzella Ettelbruck,C. Leweck,90,,normal,RSSSF
+2007-08-0081,Victoria Rosport,F. Gaspar Morais,6,,normal,RSSSF
+2007-08-0081,Victoria Rosport,Boussi,22,,normal,RSSSF
+2007-08-0081,Pétange,Dervisevic,52,,normal,RSSSF
+2007-08-0082,Differdange 03,Christophe,51,,normal,RSSSF
+2007-08-0082,Differdange 03,Piskor,84,,penalti,RSSSF
+2007-08-0082,F91 Dudelange,Gruszczynski,14,,normal,RSSSF
+2007-08-0082,F91 Dudelange,Coquelet,25,,normal,RSSSF
+2007-08-0082,F91 Dudelange,Coquelet,91,,normal,RSSSF
+2007-08-0082,F91 Dudelange,Alves Souto,45,,normal,RSSSF
+2007-08-0083,Etzella Ettelbruck,C. Leweck,18,,normal,RSSSF
+2007-08-0083,Etzella Ettelbruck,Rocha,35,,normal,RSSSF
+2007-08-0083,Avenir Beggen,Nzita,42,,normal,RSSSF
+2007-08-0083,Avenir Beggen,Lazaar,71,,normal,RSSSF
+2007-08-0084,Grevenmacher,Lörig,12,,normal,RSSSF
+2007-08-0084,Grevenmacher,Fleck,27,,normal,RSSSF
+2007-08-0084,Grevenmacher,Huss,87,,normal,RSSSF
+2007-08-0084,Pétange,Dervisevic,56,,penalti,RSSSF
+2007-08-0085,Jeunesse Esch,Marchal,4,,normal,RSSSF
+2007-08-0085,Jeunesse Esch,Marchal,20,,normal,RSSSF
+2007-08-0085,Jeunesse Esch,Marchal,54,,normal,RSSSF
+2007-08-0085,Jeunesse Esch,Martin,23,,normal,RSSSF
+2007-08-0085,Swift Hesperange,Lehnen,10,,contra,RSSSF
+2007-08-0086,Käerjéng 97,Scholer,65,,normal,RSSSF
+2007-08-0086,Victoria Rosport,Halimovic,80,,normal,RSSSF
+2007-08-0087,Racing FC Union Luxembourg,Pupovac,11,,normal,RSSSF
+2007-08-0087,Racing FC Union Luxembourg,Schnell,59,,normal,RSSSF
+2007-08-0087,Racing FC Union Luxembourg,Martine,94,,normal,RSSSF
+2007-08-0087,Progrès Niederkorn,Chaillou,41,,penalti,RSSSF
+2007-08-0088,Wiltz 71,Rosamilia,63,,normal,RSSSF
+2007-08-0088,Wiltz 71,Rosamilia,65,,normal,RSSSF
+2007-08-0088,Wiltz 71,Florkin,69,,normal,RSSSF
+2007-08-0088,Luxembourg City,Aouaïchia,37,,normal,RSSSF
+2007-08-0088,Luxembourg City,Aouaïchia,46,,normal,RSSSF
+2007-08-0088,Luxembourg City,Aouaïchia,72,,normal,RSSSF
+2007-08-0089,Avenir Beggen,Gomes,91,,normal,RSSSF
+2007-08-0090,F91 Dudelange,Gruszczynski,59,,normal,RSSSF
+2007-08-0090,F91 Dudelange,Louadj,63,,penalti,RSSSF
+2007-08-0090,F91 Dudelange,Coquelet,80,,penalti,RSSSF
+2007-08-0091,Grevenmacher,Di Domenico,16,,penalti,RSSSF
+2007-08-0091,Racing FC Union Luxembourg,Schnell,51,,penalti,RSSSF
+2007-08-0092,Jeunesse Esch,Cantonnet,6,,normal,RSSSF
+2007-08-0093,Etzella Ettelbruck,A. Leweck,10,,normal,RSSSF
+2007-08-0093,Etzella Ettelbruck,Daniel da Mota,30,,normal,RSSSF
+2007-08-0093,Etzella Ettelbruck,Rocha,75,,normal,RSSSF
+2007-08-0094,Pétange,Dervisevic,11,,normal,RSSSF
+2007-08-0094,Pétange,Derra,40,,normal,RSSSF
+2007-08-0094,Pétange,Morocutti,82,,normal,RSSSF
+2007-08-0094,Wiltz 71,Grommen,15,,normal,RSSSF
+2007-08-0094,Wiltz 71,Grommen,67,,normal,RSSSF
+2007-08-0095,Käerjéng 97,Fassbender,51,,normal,RSSSF
+2007-08-0095,Käerjéng 97,Kivunghe,69,,normal,RSSSF
+2007-08-0096,Differdange 03,Peiffer,42,,normal,RSSSF
+2007-08-0096,Differdange 03,Pedro Ribeiro,90,,normal,RSSSF
+2007-08-0096,Victoria Rosport,Gabriel Gaspar,36,,normal,RSSSF
+2007-08-0097,Jeunesse Esch,Piron,26,,normal,RSSSF
+2007-08-0097,Jeunesse Esch,Baudry,46,,normal,RSSSF
+2007-08-0097,Käerjéng 97,Mukenge,58,,normal,RSSSF
+2007-08-0097,Käerjéng 97,Mukenge,61,,normal,RSSSF
+2007-08-0097,Käerjéng 97,Bianchini,74,,normal,RSSSF
+2007-08-0098,Etzella Ettelbruck,Hoffmann,31,,normal,RSSSF
+2007-08-0098,Etzella Ettelbruck,Daniel da Mota,62,,penalti,RSSSF
+2007-08-0098,Etzella Ettelbruck,Daniel da Mota,73,,normal,RSSSF
+2007-08-0098,Pétange,Morocutti,44,,normal,RSSSF
+2007-08-0099,F91 Dudelange,Guthleber,81,,normal,RSSSF
+2007-08-0099,F91 Dudelange,Louadj,93,,normal,RSSSF
+2007-08-0101,Käerjéng 97,Ramdedovic,38,,penalti,RSSSF
+2007-08-0101,Käerjéng 97,Boulahfari,45,,normal,RSSSF
+2007-08-0101,Käerjéng 97,Rolandi,75,,normal,RSSSF
+2007-08-0101,Avenir Beggen,Vaz dos Reis,9,,normal,RSSSF
+2007-08-0101,Avenir Beggen,Alomerovic,15,,normal,RSSSF
+2007-08-0101,Avenir Beggen,Gomes,57,,normal,RSSSF
+2007-08-0102,Victoria Rosport,F. Wagner,3,,normal,RSSSF
+2007-08-0102,Racing FC Union Luxembourg,Schnell,58,,penalti,RSSSF
+2007-08-0103,Wiltz 71,Kopecky,37,,normal,RSSSF
+2007-08-0103,Grevenmacher,Wolff,67,,normal,RSSSF
+2007-08-0105,Differdange 03,Lopez,17,,contra,RSSSF
+2007-08-0105,Differdange 03,Albanese,62,,normal,RSSSF
+2007-08-0105,Luxembourg City,Kehal,45,,normal,RSSSF
+2007-08-0105,Luxembourg City,Kehal,89,,normal,RSSSF
+2007-08-0105,Luxembourg City,Aouaïchia,49,,normal,RSSSF
+2007-08-0106,Avenir Beggen,Vaz dos Reis,58,,normal,RSSSF
+2007-08-0107,Etzella Ettelbruck,Rocha,37,,normal,RSSSF
+2007-08-0108,Luxembourg City,Kehal,2,,normal,RSSSF
+2007-08-0108,Luxembourg City,Calado da Silva Ventura,30,,normal,RSSSF
+2007-08-0109,Progrès Niederkorn,Chaillou,58,,normal,RSSSF
+2007-08-0110,Pétange,Steger,33,,normal,RSSSF
+2007-08-0110,Pétange,Morocutti,77,,normal,RSSSF
+2007-08-0110,Jeunesse Esch,Piron,12,,normal,RSSSF
+2007-08-0110,Jeunesse Esch,Martin,81,,normal,RSSSF
+2007-08-0111,Racing FC Union Luxembourg,Belabed,58,,normal,RSSSF
+2007-08-0111,Racing FC Union Luxembourg,Schnell,67,,normal,RSSSF
+2007-08-0111,Racing FC Union Luxembourg,Martine,89,,normal,RSSSF
+2007-08-0111,Wiltz 71,Remacle,45,,normal,RSSSF
+2007-08-0113,Differdange 03,Piskor,8,,normal,RSSSF
+2007-08-0113,Differdange 03,Joachim,85,,normal,RSSSF
+2007-08-0113,Pétange,Derra,44,,normal,RSSSF
+2007-08-0114,Etzella Ettelbruck,Da Luz,71,,normal,RSSSF
+2007-08-0114,Etzella Ettelbruck,Da Mota Daniel,86,,normal,RSSSF
+2007-08-0114,Racing FC Union Luxembourg,Martine,35,,normal,RSSSF
+2007-08-0114,Racing FC Union Luxembourg,Belabed,80,,normal,RSSSF
+2007-08-0115,F91 Dudelange,Di Gregorio,43,,normal,RSSSF
+2007-08-0115,F91 Dudelange,Di Gregorio,75,,normal,RSSSF
+2007-08-0115,F91 Dudelange,Lukic,80,,normal,RSSSF
+2007-08-0116,Jeunesse Esch,Piron,23,,normal,RSSSF
+2007-08-0116,Jeunesse Esch,Rougeaux,33,,normal,RSSSF
+2007-08-0116,Grevenmacher,Muñoz,63,,normal,RSSSF
+2007-08-0117,Käerjéng 97,Fassbender,34,,normal,RSSSF
+2007-08-0117,Progrès Niederkorn,Chaillou,88,,normal,RSSSF
+2007-08-0118,Swift Hesperange,Diakhaté,65,,normal,RSSSF
+2007-08-0118,Swift Hesperange,Calvaruso,84,,normal,RSSSF
+2007-08-0118,Avenir Beggen,Oliveira M.,29,,normal,RSSSF
+2007-08-0119,Victoria Rosport,Zöllner,7,,normal,RSSSF
+2007-08-0119,Victoria Rosport,Wagner,70,,normal,RSSSF
+2007-08-0119,Wiltz 71,Rosamilia,9,,normal,RSSSF
+2007-08-0119,Wiltz 71,Rosamilia,31,,normal,RSSSF
+2007-08-0121,Avenir Beggen,Alomerovic Asmir,6,,normal,RSSSF
+2007-08-0121,Avenir Beggen,Vaz dos Reis,32,,normal,RSSSF
+2007-08-0121,Avenir Beggen,Vaz dos Reis,62,,normal,RSSSF
+2007-08-0121,Avenir Beggen,Stojadinovic,89,,normal,RSSSF
+2007-08-0121,Victoria Rosport,Wagner,73,,normal,RSSSF
+2007-08-0123,Progrès Niederkorn,Chaillou,74,,normal,RSSSF
+2007-08-0123,F91 Dudelange,Coquelet,8,,normal,RSSSF
+2007-08-0123,F91 Dudelange,Coquelet,17,,normal,RSSSF
+2007-08-0123,F91 Dudelange,Coquelet,55,,normal,RSSSF
+2007-08-0123,F91 Dudelange,Palazzo,43,,contra,RSSSF
+2007-08-0123,F91 Dudelange,Zeghdane,72,,normal,RSSSF
+2007-08-0124,Racing FC Union Luxembourg,Martine,18,,normal,RSSSF
+2007-08-0124,Racing FC Union Luxembourg,Pupovac,58,,normal,RSSSF
+2007-08-0124,Racing FC Union Luxembourg,Camara,73,,normal,RSSSF
+2007-08-0125,Wiltz 71,Rosamilia,35,,normal,RSSSF
+2007-08-0125,Etzella Ettelbruck,Leweck C.,53,,normal,RSSSF
+2007-08-0125,Etzella Ettelbruck,Holtz,68,,normal,RSSSF
+2007-08-0125,Etzella Ettelbruck,Da Mota Daniel,79,,normal,RSSSF
+2007-08-0126,Avenir Beggen,Stojadinovic,49,,normal,RSSSF
+2007-08-0126,Avenir Beggen,Toyisson,51,,normal,RSSSF
+2007-08-0126,Avenir Beggen,Vaz dos Reis,74,,normal,RSSSF
+2007-08-0126,Luxembourg City,Kehal,35,,normal,RSSSF
+2007-08-0127,Differdange 03,Schauls,15,,normal,RSSSF
+2007-08-0127,Differdange 03,Joachim,60,,normal,RSSSF
+2007-08-0127,Differdange 03,Albanese,92,,normal,RSSSF
+2007-08-0127,Racing FC Union Luxembourg,De Cae,31,,normal,RSSSF
+2007-08-0128,F91 Dudelange,Coquelet,69,,normal,RSSSF
+2007-08-0129,Jeunesse Esch,Cantonnet,7,,normal,RSSSF
+2007-08-0129,Jeunesse Esch,Rougeaux,16,,normal,RSSSF
+2007-08-0129,Jeunesse Esch,Martin,24,,normal,RSSSF
+2007-08-0129,Jeunesse Esch,Marchal,26,,normal,RSSSF
+2007-08-0129,Wiltz 71,Remacle,36,,normal,RSSSF
+2007-08-0130,Käerjéng 97,Mukenge,80,,normal,RSSSF
+2007-08-0130,Käerjéng 97,Bianchini,86,,normal,RSSSF
+2007-08-0130,Grevenmacher,Schmitt V.,18,,normal,RSSSF
+2007-08-0131,Swift Hesperange,Schiltz,82,,normal,RSSSF
+2007-08-0133,Grevenmacher,Huss,18,,normal,RSSSF
+2007-08-0133,Grevenmacher,Siebenaler,64,,normal,RSSSF
+2007-08-0133,Grevenmacher,Lörig,91,,normal,RSSSF
+2007-08-0133,Differdange 03,Joachim,6,,normal,RSSSF
+2007-08-0133,Differdange 03,Wagner,37,,normal,RSSSF
+2007-08-0134,Etzella Ettelbruck,Da Luz,23,,normal,RSSSF
+2007-08-0134,Etzella Ettelbruck,Da Luz,38,,normal,RSSSF
+2007-08-0134,Etzella Ettelbruck,Da Mota Daniel,26,,normal,RSSSF
+2007-08-0134,Etzella Ettelbruck,Da Mota Daniel,90,,normal,RSSSF
+2007-08-0134,Etzella Ettelbruck,Leweck C.,88,,normal,RSSSF
+2007-08-0134,Jeunesse Esch,Stoklosa,33,,normal,RSSSF
+2007-08-0134,Jeunesse Esch,Baudry,49,,normal,RSSSF
+2007-08-0134,Jeunesse Esch,Martin,51,,normal,RSSSF
+2007-08-0134,Jeunesse Esch,Cantonnet,60,,normal,RSSSF
+2007-08-0135,F91 Dudelange,Hug,58,,normal,RSSSF
+2007-08-0135,F91 Dudelange,Di Gregorio,68,,normal,RSSSF
+2007-08-0136,Luxembourg City,Aouaïchia,33,,normal,RSSSF
+2007-08-0136,Luxembourg City,Kehal,76,,normal,RSSSF
+2007-08-0136,Victoria Rosport,Berens,77,,normal,RSSSF
+2007-08-0136,Victoria Rosport,Wagner,90,,normal,RSSSF
+2007-08-0137,Progrès Niederkorn,Pinto Henriques,86,,normal,RSSSF
+2007-08-0137,Progrès Niederkorn,Ghin,89,,normal,RSSSF
+2007-08-0137,Avenir Beggen,Nzita,64,,normal,RSSSF
+2007-08-0138,Pétange,Steger,73,,normal,RSSSF
+2007-08-0138,Swift Hesperange,Mendes,89,,normal,RSSSF
+2007-08-0138,Swift Hesperange,Diakhaté,69,,normal,RSSSF
+2007-08-0138,Swift Hesperange,Schiltz,85,,normal,RSSSF
+2007-08-0139,Racing FC Union Luxembourg,Belabed,81,,normal,RSSSF
+2007-08-0139,Racing FC Union Luxembourg,Martine,89,,normal,RSSSF
+2007-08-0140,Wiltz 71,Rosamilia,21,,normal,RSSSF
+2007-08-0140,Wiltz 71,Kalabic,46,,normal,RSSSF
+2007-08-0140,Wiltz 71,Kalabic,92,,normal,RSSSF
+2007-08-0141,F91 Dudelange,Gruszczynski,10,,normal,RSSSF
+2007-08-0141,Racing FC Union Luxembourg,Martine,1,,normal,RSSSF
+2007-08-0142,Avenir Beggen,Reisinho Olivera,40,,normal,RSSSF
+2007-08-0142,Pétange,Steger,38,,normal,RSSSF
+2007-08-0143,Differdange 03,Joachim,61,,normal,RSSSF
+2007-08-0143,Differdange 03,Joachim,65,,normal,RSSSF
+2007-08-0143,Differdange 03,Amodio,64,,normal,RSSSF
+2007-08-0143,Etzella Ettelbruck,Da Mota,75,,normal,RSSSF
+2007-08-0144,Käerjéng 97,Fassbender,1,,normal,RSSSF
+2007-08-0144,Käerjéng 97,Fassbender,14,,normal,RSSSF
+2007-08-0144,Wiltz 71,Caprasse,25,,normal,RSSSF
+2007-08-0145,Luxembourg City,Hergott,8,,normal,RSSSF
+2007-08-0145,Luxembourg City,Aouaïchia,64,,normal,RSSSF
+2007-08-0145,Luxembourg City,Aouaïchia,78,,normal,RSSSF
+2007-08-0145,Progrès Niederkorn,Chaillou,80,,normal,RSSSF
+2007-08-0146,Swift Hesperange,Schiltz,13,,normal,RSSSF
+2007-08-0146,Grevenmacher,Huss,80,,normal,RSSSF
+2007-08-0147,Jeunesse Esch,Cantonnet,53,,normal,RSSSF
+2007-08-0148,Jeunesse Esch,Piron,55,,normal,RSSSF
+2007-08-0148,Jeunesse Esch,Piron,82,,normal,RSSSF
+2007-08-0149,Käerjéng 97,Mukenge,23,,normal,RSSSF
+2007-08-0149,Käerjéng 97,Mukenge,32,,normal,RSSSF
+2007-08-0149,Käerjéng 97,Mukenge,77,,normal,RSSSF
+2007-08-0152,Pétange,Morocutti,5,,normal,RSSSF
+2007-08-0152,Luxembourg City,Aouaïchia,63,,normal,RSSSF
+2007-08-0152,Luxembourg City,Aouaïchia,89,,normal,RSSSF
+2007-08-0153,Racing FC Union Luxembourg,Camara,13,,normal,RSSSF
+2007-08-0153,Swift Hesperange,Peters,65,,normal,RSSSF
+2007-08-0154,F91 Dudelange,Coquelet,26,,normal,RSSSF
+2007-08-0154,F91 Dudelange,Nascimento Carvalho,42,,normal,RSSSF
+2007-08-0156,Jeunesse Esch,Rougeaux,45,,normal,RSSSF
+2007-08-0159,Swift Hesperange,Peters,31,,normal,RSSSF
+2007-08-0159,Wiltz 71,Remacle,49,,normal,RSSSF
+2007-08-0160,Victoria Rosport,Boussi,33,,normal,RSSSF
+2007-08-0160,Victoria Rosport,Zöllner,60,,normal,RSSSF
+2007-08-0160,Victoria Rosport,Pott,71,,normal,RSSSF
+2007-08-0160,Differdange 03,Piskor,17,,normal,RSSSF
+2007-08-0160,Differdange 03,Schauls,41,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Coquelet,27,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Coquelet,37,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Zeghdane,45,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Franceschi,59,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Gruszczynski,73,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Gruszczynski,80,,normal,RSSSF
+2007-08-0161,F91 Dudelange,Gruszczynski,85,,normal,RSSSF
+2007-08-0161,Etzella Ettelbruck,Da Mota Daniel,89,,normal,RSSSF
+2007-08-0162,Differdange 03,Wagner,9,,normal,RSSSF
+2007-08-0162,Differdange 03,Joachim,26,,normal,RSSSF
+2007-08-0162,Differdange 03,Bukvic,61,,normal,RSSSF
+2007-08-0162,Differdange 03,Christophe,74,,normal,RSSSF
+2007-08-0162,Differdange 03,Carème,91,,normal,RSSSF
+2007-08-0163,Etzella Ettelbruck,Da Mota Daniel,64,,normal,RSSSF
+2007-08-0163,Etzella Ettelbruck,Da Luz,65,,normal,RSSSF
+2007-08-0163,Swift Hesperange,Mendes,74,,normal,RSSSF
+2007-08-0164,Grevenmacher,Huss,27,,normal,RSSSF
+2007-08-0164,Grevenmacher,Huss,31,,normal,RSSSF
+2007-08-0164,Progrès Niederkorn,Kabran,7,,normal,RSSSF
+2007-08-0164,Progrès Niederkorn,Kabran,53,,normal,RSSSF
+2007-08-0165,Jeunesse Esch,Rougeaux,31,,normal,RSSSF
+2007-08-0165,F91 Dudelange,Bellini,73,,normal,RSSSF
+2007-08-0166,Pétange,Fiorentino,34,,normal,RSSSF
+2007-08-0166,Pétange,Fiorentino,40,,normal,RSSSF
+2007-08-0166,Pétange,Morocutti,64,,normal,RSSSF
+2007-08-0166,Victoria Rosport,Halimovic,85,,normal,RSSSF
+2007-08-0166,Victoria Rosport,Halimovic,90,,normal,RSSSF
+2007-08-0167,Racing FC Union Luxembourg,Camarea,22,,normal,RSSSF
+2007-08-0167,Racing FC Union Luxembourg,Camarea,92,,normal,RSSSF
+2007-08-0167,Racing FC Union Luxembourg,Martine,33,,normal,RSSSF
+2007-08-0168,Avenir Beggen,Olavo,21,,normal,RSSSF
+2007-08-0168,Avenir Beggen,Vaz dos Reis,91,,normal,RSSSF
+2007-08-0169,Etzella Ettelbruck,Da Mota Daniel,64,,normal,RSSSF
+2007-08-0169,Etzella Ettelbruck,Da Mota David,78,,normal,RSSSF
+2007-08-0170,F91 Dudelange,Bellini,60,,normal,RSSSF
+2007-08-0170,F91 Dudelange,Remy,85,,normal,RSSSF
+2007-08-0171,Luxembourg City,Aouaïchia,11,,normal,RSSSF
+2007-08-0171,Wiltz 71,Kalabic,3,,normal,RSSSF
+2007-08-0172,Racing FC Union Luxembourg,Belabed,47,,normal,RSSSF
+2007-08-0173,Pétange,Steger,34,,normal,RSSSF
+2007-08-0173,Pétange,Steger,91,,normal,RSSSF
+2007-08-0173,Grevenmacher,Muñoz,80,,normal,RSSSF
+2007-08-0174,Swift Hesperange,Diakhaté,35,,normal,RSSSF
+2007-08-0174,Jeunesse Esch,Piron,36,,normal,RSSSF
+2007-08-0177,Etzella Ettelbruck,Da Luz,35,,normal,RSSSF
+2007-08-0177,Etzella Ettelbruck,Da Mota Daniel,78,,normal,RSSSF
+2007-08-0177,Etzella Ettelbruck,Fernandes,79,,normal,RSSSF
+2007-08-0178,Grevenmacher,Muñoz,2,,normal,RSSSF
+2007-08-0178,Grevenmacher,Muñoz,73,,normal,RSSSF
+2007-08-0178,Grevenmacher,Muñoz,86,,normal,RSSSF
+2007-08-0178,Grevenmacher,Huss,46,,normal,RSSSF
+2007-08-0178,Grevenmacher,Sözen,59,,normal,RSSSF
+2007-08-0178,Grevenmacher,Thimmesch,77,,normal,RSSSF
+2007-08-0179,Jeunesse Esch,Rougeaux,55,,normal,RSSSF
+2007-08-0179,Jeunesse Esch,Piron,75,,normal,RSSSF
+2007-08-0179,Jeunesse Esch,Cantonnet,75,,normal,RSSSF
+2007-08-0180,F91 Dudelange,Coquelet,32,,normal,RSSSF
+2007-08-0180,F91 Dudelange,Coquelet,39,,normal,RSSSF
+2007-08-0180,F91 Dudelange,Coquelet,87,,normal,RSSSF
+2007-08-0180,F91 Dudelange,Lukic,37,,normal,RSSSF
+2007-08-0181,Racing FC Union Luxembourg,Pupovac,11,,normal,RSSSF
+2007-08-0181,Racing FC Union Luxembourg,Camara,73,,normal,RSSSF
+2007-08-0181,Racing FC Union Luxembourg,Camara,88,,normal,RSSSF
+2007-08-0181,Racing FC Union Luxembourg,Martine,80,,normal,RSSSF
+2007-08-0182,Wiltz 71,Libambu,19,,normal,RSSSF
+2008-09-0001,F91 Dudelange,Gruszczynski,9,,normal,RSSSF
+2008-09-0001,F91 Dudelange,Gruszczynski,28,,normal,RSSSF
+2008-09-0001,F91 Dudelange,Louadj,60,,normal,RSSSF
+2008-09-0001,F91 Dudelange,Pellegrino og,80,,normal,RSSSF
+2008-09-0002,Fola Esch,Hadji,82,,normal,RSSSF
+2008-09-0002,Etzella Ettelbruck,Leweck C.,8,,normal,RSSSF
+2008-09-0002,Etzella Ettelbruck,Leweck C.,79,,normal,RSSSF
+2008-09-0002,Etzella Ettelbruck,Leweck C.,85,,normal,RSSSF
+2008-09-0002,Etzella Ettelbruck,Lopes,35,,normal,RSSSF
+2008-09-0003,Käerjéng 97,Boulahfari,5,,normal,RSSSF
+2008-09-0003,Steinfort,Eeckhaut,65,,normal,RSSSF
+2008-09-0003,Steinfort,Eeckhaut,79,,normal,RSSSF
+2008-09-0004,Progrès Niederkorn,Proietti,2,,normal,RSSSF
+2008-09-0004,Progrès Niederkorn,Chaillou,66,,normal,RSSSF
+2008-09-0004,Differdange 03,May,47,,normal,RSSSF
+2008-09-0004,Differdange 03,Piskor,56,,normal,RSSSF
+2008-09-0004,Differdange 03,Amodio,87,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Camara,13,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Bilon,24,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Bilon,79,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Pupovac,40,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Pupovac,60,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Pupovac,83,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,Belabed,56,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,D'Exelle,71,,normal,RSSSF
+2008-09-0007,Racing FC Union Luxembourg,D'Exelle,87,,normal,RSSSF
+2008-09-0008,Differdange 03,Piskor,40,,normal,RSSSF
+2008-09-0008,Differdange 03,Piskor,90,,normal,RSSSF
+2008-09-0009,Jeunesse Esch,Cantonnet,10,,normal,RSSSF
+2008-09-0009,Jeunesse Esch,Laroche,26,,normal,RSSSF
+2008-09-0009,Jeunesse Esch,Peters,45,,normal,RSSSF
+2008-09-0009,Jeunesse Esch,Rougeaux,78,,normal,RSSSF
+2008-09-0010,Luxembourg City,Ramirez Santos Lopes,41,,normal,RSSSF
+2008-09-0010,F91 Dudelange,Hug,50,,normal,RSSSF
+2008-09-0011,Progrès Niederkorn,Proietti,9,,normal,RSSSF
+2008-09-0011,Progrès Niederkorn,Zewe,15,,normal,RSSSF
+2008-09-0011,Progrès Niederkorn,Chaillou,51,,normal,RSSSF
+2008-09-0011,Rumelange,Bensi,40,,normal,RSSSF
+2008-09-0011,Rumelange,Bensi,63,,normal,RSSSF
+2008-09-0011,Rumelange,Bastos,93,,normal,RSSSF
+2008-09-0012,Racing FC Union Luxembourg,Bilon,56,,normal,RSSSF
+2008-09-0012,Racing FC Union Luxembourg,Pupovac,63,,normal,RSSSF
+2008-09-0012,Racing FC Union Luxembourg,Pupovac,91,,normal,RSSSF
+2008-09-0012,Etzella Ettelbruck,Leweck C.,61,,normal,RSSSF
+2008-09-0013,Steinfort,Mandefu,78,,normal,RSSSF
+2008-09-0013,Grevenmacher,Thimmesch,9,,normal,RSSSF
+2008-09-0013,Grevenmacher,Di Domenico,14,,normal,RSSSF
+2008-09-0013,Grevenmacher,Di Domenico,64,,normal,RSSSF
+2008-09-0013,Grevenmacher,Hoffmann,45,,normal,RSSSF
+2008-09-0013,Grevenmacher,Hoffmann,54,,normal,RSSSF
+2008-09-0014,Fola Esch,Kitenge,54,,normal,RSSSF
+2008-09-0015,Progrès Niederkorn,Caldieri,30,,normal,RSSSF
+2008-09-0015,Progrès Niederkorn,Zewe,38,,normal,RSSSF
+2008-09-0015,Progrès Niederkorn,Chaillou,68,,normal,RSSSF
+2008-09-0016,Differdange 03,Piskor,18,,normal,RSSSF
+2008-09-0016,Differdange 03,Barbosa,86,,normal,RSSSF
+2008-09-0016,Etzella Ettelbruck,Leweck,4,,normal,RSSSF
+2008-09-0017,F91 Dudelange,Gruszczynski,21,,normal,RSSSF
+2008-09-0017,F91 Dudelange,Mouny,72,,normal,RSSSF
+2008-09-0017,F91 Dudelange,Vairelles,77,,normal,RSSSF
+2008-09-0017,Rumelange,Dall'o,26,,normal,RSSSF
+2008-09-0017,Rumelange,Bensi,50,,normal,RSSSF
+2008-09-0018,Fola Esch,Crapa,72,,normal,RSSSF
+2008-09-0018,Fola Esch,El Aouad,90,,normal,RSSSF
+2008-09-0018,Steinfort,Macau Manita,5,,normal,RSSSF
+2008-09-0018,Steinfort,Macau Manita,8,,normal,RSSSF
+2008-09-0018,Steinfort,Mandefu,45,,normal,RSSSF
+2008-09-0018,Steinfort,Cognoli,56,,normal,RSSSF
+2008-09-0019,Grevenmacher,Steimetz,55,,normal,RSSSF
+2008-09-0019,Jeunesse Esch,Cantonnet,94,,normal,RSSSF
+2008-09-0020,Käerjéng 97,Mukenge,4,,normal,RSSSF
+2008-09-0020,Käerjéng 97,Duarte,74,,normal,RSSSF
+2008-09-0020,Luxembourg City,Kehal,52,,normal,RSSSF
+2008-09-0021,Racing FC Union Luxembourg,Bilon,68,,normal,RSSSF
+2008-09-0022,Käerjéng 97,Polidori,9,,normal,RSSSF
+2008-09-0022,Käerjéng 97,Polidori,27,,normal,RSSSF
+2008-09-0022,Käerjéng 97,Boulahfari,53,,normal,RSSSF
+2008-09-0022,Käerjéng 97,Duarte,83,,normal,RSSSF
+2008-09-0022,Käerjéng 97,Leite,90,,normal,RSSSF
+2008-09-0024,Jeunesse Esch,Cantonnet,33,,normal,RSSSF
+2008-09-0024,Fola Esch,Kitenge,62,,normal,RSSSF
+2008-09-0025,Luxembourg City,Milak,42,,normal,RSSSF
+2008-09-0025,Luxembourg City,Kehal,51,,normal,RSSSF
+2008-09-0025,Grevenmacher,Huss,31,,normal,RSSSF
+2008-09-0025,Grevenmacher,Steimetz,35,,normal,RSSSF
+2008-09-0026,Progrès Niederkorn,Kaufmann,87,,normal,RSSSF
+2008-09-0026,F91 Dudelange,Gruszczynski,51,,normal,RSSSF
+2008-09-0027,Racing FC Union Luxembourg,Bilon,33,,normal,RSSSF
+2008-09-0027,Racing FC Union Luxembourg,Camara,54,,normal,RSSSF
+2008-09-0028,Swift Hesperange,Sözen,4,,normal,RSSSF
+2008-09-0028,Differdange 03,Piskor,23,,normal,RSSSF
+2008-09-0028,Differdange 03,Piskor,54,,normal,RSSSF
+2008-09-0028,Differdange 03,Piskor,58,,normal,RSSSF
+2008-09-0029,Etzella Ettelbruck,Moukouri,47,,normal,RSSSF
+2008-09-0029,Etzella Ettelbruck,Leweck A.,68,,normal,RSSSF
+2008-09-0029,Etzella Ettelbruck,Leweck A.,73,,normal,RSSSF
+2008-09-0029,Etzella Ettelbruck,Leweck A.,92,,normal,RSSSF
+2008-09-0029,Progrès Niederkorn,Zewe,11,,normal,RSSSF
+2008-09-0029,Progrès Niederkorn,Zewe,77,,normal,RSSSF
+2008-09-0029,Progrès Niederkorn,Caldieri,28,,normal,RSSSF
+2008-09-0029,Progrès Niederkorn,Caldieri,38,,normal,RSSSF
+2008-09-0030,Grevenmacher,Huss,72,,normal,RSSSF
+2008-09-0030,Rumelange,Bensi,60,,normal,RSSSF
+2008-09-0030,Rumelange,Bensi,63,,normal,RSSSF
+2008-09-0030,Rumelange,Bensi,90,,normal,RSSSF
+2008-09-0031,Jeunesse Esch,Peters,65,,normal,RSSSF
+2008-09-0031,Jeunesse Esch,De Sousa Moreira,67,,normal,RSSSF
+2008-09-0032,Avenir Beggen,Almeida Ferreira,7,,normal,RSSSF
+2008-09-0032,Swift Hesperange,Sözen,2,,normal,RSSSF
+2008-09-0032,Swift Hesperange,Mendes,55,,normal,RSSSF
+2008-09-0032,Swift Hesperange,Tavares,95,,normal,RSSSF
+2008-09-0033,Differdange 03,Piskor,91,,normal,RSSSF
+2008-09-0033,Steinfort,Macau Manita,30,,normal,RSSSF
+2008-09-0034,Fola Esch,Kitenge,37,,normal,RSSSF
+2008-09-0035,F91 Dudelange,Mouny,42,,normal,RSSSF
+2008-09-0035,F91 Dudelange,Vairelles,73,,normal,RSSSF
+2008-09-0035,F91 Dudelange,Da Mota,81,,normal,RSSSF
+2008-09-0036,F91 Dudelange,Da Mota,77,,normal,RSSSF
+2008-09-0036,Grevenmacher,Huss,6,,normal,RSSSF
+2008-09-0036,Grevenmacher,Huss,80,,normal,RSSSF
+2008-09-0036,Grevenmacher,Steimetz,83,,normal,RSSSF
+2008-09-0037,Jeunesse Esch,Piron,89,,normal,RSSSF
+2008-09-0037,Differdange 03,Joachim,59,,normal,RSSSF
+2008-09-0038,Racing FC Union Luxembourg,Simões Rodrigues,50,,normal,RSSSF
+2008-09-0038,Racing FC Union Luxembourg,Schnell,76,,normal,RSSSF
+2008-09-0039,Progrès Niederkorn,Chaillou,27,,normal,RSSSF
+2008-09-0039,Progrès Niederkorn,Caldieri,45,,normal,RSSSF
+2008-09-0039,Käerjéng 97,Duarte,76,,normal,RSSSF
+2008-09-0040,Rumelange,Ramires Rocha,5,,normal,RSSSF
+2008-09-0040,Rumelange,Bensi,48,,normal,RSSSF
+2008-09-0040,Rumelange,Bensi,53,,normal,RSSSF
+2008-09-0040,Rumelange,Le Bail,84,,normal,RSSSF
+2008-09-0040,Fola Esch,Hadji,38,,normal,RSSSF
+2008-09-0041,Steinfort,Colantoio,12,,normal,RSSSF
+2008-09-0041,Steinfort,Mandefu,70,,normal,RSSSF
+2008-09-0041,Steinfort,Macau Manita,80,,normal,RSSSF
+2008-09-0041,Avenir Beggen,Molitor,42,,normal,RSSSF
+2008-09-0043,Jeunesse Esch,Cantonnet,30,,normal,RSSSF
+2008-09-0043,Jeunesse Esch,Cantonnet,78,,normal,RSSSF
+2008-09-0044,Differdange 03,Piskor,23,,normal,RSSSF
+2008-09-0044,Differdange 03,Albanese,80,,normal,RSSSF
+2008-09-0045,Etzella Ettelbruck,Leweck C.,50,,normal,RSSSF
+2008-09-0045,Etzella Ettelbruck,Moukouri,62,,normal,RSSSF
+2008-09-0046,F91 Dudelange,Gruszczynski,64,,normal,RSSSF
+2008-09-0046,F91 Dudelange,Vairelles,80,,normal,RSSSF
+2008-09-0047,Grevenmacher,Makhloufi,9,,normal,RSSSF
+2008-09-0047,Grevenmacher,Muñoz,24,,normal,RSSSF
+2008-09-0047,Grevenmacher,Huss,54,,normal,RSSSF
+2008-09-0047,Käerjéng 97,Pasaoglu,30,,normal,RSSSF
+2008-09-0047,Käerjéng 97,Pasaoglu,38,,normal,RSSSF
+2008-09-0047,Käerjéng 97,Pasaoglu,57,,normal,RSSSF
+2008-09-0048,Racing FC Union Luxembourg,Belli,25,,normal,RSSSF
+2008-09-0048,Racing FC Union Luxembourg,Willemin,34,,normal,RSSSF
+2008-09-0048,Racing FC Union Luxembourg,Centrone,75,,normal,RSSSF
+2008-09-0048,Rumelange,Bensi,7,,normal,RSSSF
+2008-09-0048,Rumelange,Bastos,20,,normal,RSSSF
+2008-09-0048,Rumelange,Rohmann,57,,normal,RSSSF
+2008-09-0048,Rumelange,Le Bail,90,,normal,RSSSF
+2008-09-0049,Progrès Niederkorn,Chaillou,58,,normal,RSSSF
+2008-09-0049,Progrès Niederkorn,Chaillou,84,,normal,RSSSF
+2008-09-0049,Progrès Niederkorn,Zewe,66,,normal,RSSSF
+2008-09-0049,Progrès Niederkorn,Zewe,69,,normal,RSSSF
+2008-09-0050,F91 Dudelange,Vairelles,13,,normal,RSSSF
+2008-09-0050,F91 Dudelange,Vairelles,63,,normal,RSSSF
+2008-09-0050,F91 Dudelange,Mouny,39,,normal,RSSSF
+2008-09-0050,F91 Dudelange,Walter,54,,normal,RSSSF
+2008-09-0050,F91 Dudelange,Remy,68,,normal,RSSSF
+2008-09-0050,F91 Dudelange,Gruszczynski,77,,normal,RSSSF
+2008-09-0051,Jeunesse Esch,Rougeaux,41,,normal,RSSSF
+2008-09-0051,Jeunesse Esch,Fullenwarth,67,,normal,RSSSF
+2008-09-0051,Jeunesse Esch,Piron,80,,normal,RSSSF
+2008-09-0051,Etzella Ettelbruck,Federspiel,92,,normal,RSSSF
+2008-09-0052,Fola Esch,Di Gregorio,40,,normal,RSSSF
+2008-09-0053,Luxembourg City,Kehal,20,,normal,RSSSF
+2008-09-0053,Luxembourg City,Aouaïchia,36,,normal,RSSSF
+2008-09-0053,Luxembourg City,Aouaïchia,50,,normal,RSSSF
+2008-09-0053,Luxembourg City,Ramirez Santos Lopes,70,,normal,RSSSF
+2008-09-0053,Luxembourg City,Milak,92,,normal,RSSSF
+2008-09-0054,Progrès Niederkorn,Chaillou,66,,normal,RSSSF
+2008-09-0054,Grevenmacher,Huss,22,,normal,RSSSF
+2008-09-0054,Grevenmacher,Huss,78,,normal,RSSSF
+2008-09-0054,Grevenmacher,Di Domenico,40,,normal,RSSSF
+2008-09-0054,Grevenmacher,Hoffmann,91,,normal,RSSSF
+2008-09-0055,Rumelange,Bensi,23,,normal,RSSSF
+2008-09-0055,Differdange 03,Piskor,58,,normal,RSSSF
+2008-09-0055,Differdange 03,Piskor,81,,normal,RSSSF
+2008-09-0055,Differdange 03,Joachim,89,,normal,RSSSF
+2008-09-0056,Steinfort,Mandefu,58,,normal,RSSSF
+2008-09-0056,Swift Hesperange,Baba,50,,normal,RSSSF
+2008-09-0057,Jeunesse Esch,Laroche,71,,normal,RSSSF
+2008-09-0057,Jeunesse Esch,Collette,75,,normal,RSSSF
+2008-09-0057,Jeunesse Esch,Faustino (own goal),91,,normal,RSSSF
+2008-09-0058,Rumelange,Le Bail,56,,normal,RSSSF
+2008-09-0058,Rumelange,Kleber,95,,normal,RSSSF
+2008-09-0059,Differdange 03,Piskor,47,,normal,RSSSF
+2008-09-0059,F91 Dudelange,Remy,22,,normal,RSSSF
+2008-09-0059,F91 Dudelange,Vairelles,58,,normal,RSSSF
+2008-09-0059,F91 Dudelange,Vairelles,81,,normal,RSSSF
+2008-09-0059,F91 Dudelange,Bellini,63,,normal,RSSSF
+2008-09-0060,Etzella Ettelbruck,Da Luz,20,,normal,RSSSF
+2008-09-0060,Luxembourg City,Molinero Liñares,56,,normal,RSSSF
+2008-09-0062,Racing FC Union Luxembourg,Bilon,6,,normal,RSSSF
+2008-09-0062,Käerjéng 97,Mandefu,39,,normal,RSSSF
+2008-09-0062,Käerjéng 97,Santos Pires,42,,normal,RSSSF
+2008-09-0062,Käerjéng 97,Boulahfari,75,,normal,RSSSF
+2008-09-0062,Käerjéng 97,Pasaoglu,91,,normal,RSSSF
+2008-09-0064,F91 Dudelange,Bellini,9,,normal,RSSSF
+2008-09-0064,F91 Dudelange,Bellini,24,,normal,RSSSF
+2008-09-0064,F91 Dudelange,Gruszczynski,29,,normal,RSSSF
+2008-09-0064,F91 Dudelange,Gruszczynski,37,,normal,RSSSF
+2008-09-0064,F91 Dudelange,Nascimento Carvalho,83,,normal,RSSSF
+2008-09-0067,Käerjéng 97,Zydko,74,,normal,RSSSF
+2008-09-0067,Differdange 03,Piskor,68,,normal,RSSSF
+2008-09-0067,Differdange 03,Peiffer,78,,normal,RSSSF
+2008-09-0067,Differdange 03,Lebresne,85,,normal,RSSSF
+2008-09-0068,Luxembourg City,Schiltz,67,,normal,RSSSF
+2008-09-0068,Swift Hesperange,Vas Dos Reis,8,,normal,RSSSF
+2008-09-0068,Swift Hesperange,Mendes,40,,normal,RSSSF
+2008-09-0068,Swift Hesperange,Stoklosa,64,,normal,RSSSF
+2008-09-0069,Progrès Niederkorn,Chaillou,37,,normal,RSSSF
+2008-09-0069,Progrès Niederkorn,Caldieri,45,,normal,RSSSF
+2008-09-0069,Progrès Niederkorn,Zewe,73,,normal,RSSSF
+2008-09-0069,Progrès Niederkorn,Marques Soares,77,,normal,RSSSF
+2008-09-0071,Avenir Beggen,Molitor,68,,normal,RSSSF
+2008-09-0071,Käerjéng 97,Duarte,69,,normal,RSSSF
+2008-09-0072,Differdange 03,Piskor,9,,normal,RSSSF
+2008-09-0072,Differdange 03,Piskor,10,,normal,RSSSF
+2008-09-0072,Grevenmacher,Steimetz,15,,normal,RSSSF
+2008-09-0072,Grevenmacher,Huss,48,,normal,RSSSF
+2008-09-0073,F91 Dudelange,Guthleber,22,,normal,RSSSF
+2008-09-0073,F91 Dudelange,Vairelles,36,,normal,RSSSF
+2008-09-0073,F91 Dudelange,Gruszczynski,73,,normal,RSSSF
+2008-09-0075,Racing FC Union Luxembourg,Simões Rodrigues,12,,normal,RSSSF
+2008-09-0075,Racing FC Union Luxembourg,Camara,67,,normal,RSSSF
+2008-09-0075,Fola Esch,Bossi,9,,normal,RSSSF
+2008-09-0075,Fola Esch,Crapa,87,,normal,RSSSF
+2008-09-0076,Luxembourg City,Vas Dos Reis,55,,normal,RSSSF
+2008-09-0078,F91 Dudelange,Walter,8,,normal,RSSSF
+2008-09-0078,F91 Dudelange,Vairelles,14,,normal,RSSSF
+2008-09-0078,F91 Dudelange,Guthleber,45,,normal,RSSSF
+2008-09-0078,F91 Dudelange,Nascimento Carvalho,49,,normal,RSSSF
+2008-09-0078,Swift Hesperange,Sözen,39,,normal,RSSSF
+2008-09-0078,Swift Hesperange,Twimumu,70,,normal,RSSSF
+2008-09-0079,Fola Esch,Di Gregorio,53,,normal,RSSSF
+2008-09-0079,Fola Esch,Kitenge,62,,normal,RSSSF
+2008-09-0079,Differdange 03,May,18,,normal,RSSSF
+2008-09-0079,Differdange 03,Piskor,24,,normal,RSSSF
+2008-09-0079,Differdange 03,Piskor,74,,normal,RSSSF
+2008-09-0080,Grevenmacher,Hoffmann,2,,normal,RSSSF
+2008-09-0080,Grevenmacher,Huss,7,,normal,RSSSF
+2008-09-0080,Grevenmacher,Huss,33,,normal,RSSSF
+2008-09-0080,Grevenmacher,Huss,60,,normal,RSSSF
+2008-09-0080,Grevenmacher,Huss,62,,normal,RSSSF
+2008-09-0080,Grevenmacher,Jänisch,25,,normal,RSSSF
+2008-09-0080,Avenir Beggen,Ferreira,58,,normal,RSSSF
+2008-09-0081,Käerjéng 97,Duarte,30,,normal,RSSSF
+2008-09-0081,Käerjéng 97,Scholer,83,,normal,RSSSF
+2008-09-0081,Etzella Ettelbruck,Bernard,70,,normal,RSSSF
+2008-09-0081,Etzella Ettelbruck,Da Luz,77,,normal,RSSSF
+2008-09-0081,Etzella Ettelbruck,Da Luz,81,,normal,RSSSF
+2008-09-0082,Luxembourg City,Alomerovic,70,,normal,RSSSF
+2008-09-0082,Jeunesse Esch,Laroche,78,,normal,RSSSF
+2008-09-0083,Progrès Niederkorn,Caldieri,14,,normal,RSSSF
+2008-09-0083,Progrès Niederkorn,Chaillou,15,,normal,RSSSF
+2008-09-0083,Progrès Niederkorn,Chaillou,73,,normal,RSSSF
+2008-09-0083,Racing FC Union Luxembourg,Camara,50,,normal,RSSSF
+2008-09-0083,Racing FC Union Luxembourg,Belabed,74,,normal,RSSSF
+2008-09-0083,Racing FC Union Luxembourg,Teixeita da Silva,86,,normal,RSSSF
+2008-09-0084,Rumelange,Le Bail,72,,normal,RSSSF
+2008-09-0084,Rumelange,Le Bail,92,,normal,RSSSF
+2008-09-0084,Steinfort,Perazzoli,87,,normal,RSSSF
+2008-09-0085,Avenir Beggen,Almeida Ferreira,87,,normal,RSSSF
+2008-09-0085,Fola Esch,Di Gregorio,22,,normal,RSSSF
+2008-09-0085,Fola Esch,Bossi,40,,normal,RSSSF
+2008-09-0085,Fola Esch,Pires,55,,normal,RSSSF
+2008-09-0085,Fola Esch,Pires,65,,normal,RSSSF
+2008-09-0086,Differdange 03,Piskor,39,,normal,RSSSF
+2008-09-0086,Differdange 03,Piskor,48,,normal,RSSSF
+2008-09-0086,Racing FC Union Luxembourg,Bilon,17,,normal,RSSSF
+2008-09-0086,Racing FC Union Luxembourg,Pupovac,77,,normal,RSSSF
+2008-09-0087,Etzella Ettelbruck,Bernard,5,,normal,RSSSF
+2008-09-0087,Etzella Ettelbruck,Heinz (og),16,,normal,RSSSF
+2008-09-0087,Etzella Ettelbruck,Moukouri,21,,normal,RSSSF
+2008-09-0089,Luxembourg City,Aouaïchia,5,,normal,RSSSF
+2008-09-0089,Luxembourg City,Aouaïchia,76,,normal,RSSSF
+2008-09-0089,Luxembourg City,Kehal,27,,normal,RSSSF
+2008-09-0090,F91 Dudelange,Gruszczynski,35,,normal,RSSSF
+2008-09-0090,F91 Dudelange,Gruszczynski,41,,normal,RSSSF
+2008-09-0090,F91 Dudelange,Da Mota,88,,normal,RSSSF
+2008-09-0091,Swift Hesperange,Sözen,73,,normal,RSSSF
+2008-09-0091,Swift Hesperange,Sözen,74,,normal,RSSSF
+2008-09-0092,Differdange 03,Piskor,83,,normal,RSSSF
+2008-09-0092,Avenir Beggen,Tavares,53,,normal,RSSSF
+2008-09-0093,Etzella Ettelbruck,Da Luz,18,,normal,RSSSF
+2008-09-0093,Etzella Ettelbruck,Bilon,36,,normal,RSSSF
+2008-09-0093,Etzella Ettelbruck,d'Exelle,90,,normal,RSSSF
+2008-09-0093,Racing FC Union Luxembourg,Camara,10,,normal,RSSSF
+2008-09-0093,Racing FC Union Luxembourg,Leweck C.,77,,normal,RSSSF
+2008-09-0093,Racing FC Union Luxembourg,Leweck C.,79,,normal,RSSSF
+2008-09-0094,F91 Dudelange,Vairelles,90,,normal,RSSSF
+2008-09-0094,Luxembourg City,Molinero Liñares,92,,normal,RSSSF
+2008-09-0095,Fola Esch,Crapa,22,,normal,RSSSF
+2008-09-0095,Fola Esch,Kitenge,26,,normal,RSSSF
+2008-09-0095,Fola Esch,Pires,77,,normal,RSSSF
+2008-09-0095,Swift Hesperange,Twimumu,36,,normal,RSSSF
+2008-09-0096,Grevenmacher,Huss,22,,normal,RSSSF
+2008-09-0096,Grevenmacher,Huss,89,,normal,RSSSF
+2008-09-0096,Grevenmacher,Fleck,74,,normal,RSSSF
+2008-09-0096,Grevenmacher,Fleck,92,,normal,RSSSF
+2008-09-0097,Käerjéng 97,Lukic,80,,normal,RSSSF
+2008-09-0097,Jeunesse Esch,Laroche,34,,normal,RSSSF
+2008-09-0097,Jeunesse Esch,Baudry,59,,normal,RSSSF
+2008-09-0097,Jeunesse Esch,Cantonnet,76,,normal,RSSSF
+2008-09-0097,Jeunesse Esch,Martin,88,,normal,RSSSF
+2008-09-0098,Rumelange,Bensi,11,,normal,RSSSF
+2008-09-0098,Progrès Niederkorn,Caldieri,5,,normal,RSSSF
+2008-09-0098,Progrès Niederkorn,Caldieri,77,,normal,RSSSF
+2008-09-0098,Progrès Niederkorn,Chaillou,34,,normal,RSSSF
+2008-09-0098,Progrès Niederkorn,Chaillou,92,,normal,RSSSF
+2008-09-0098,Progrès Niederkorn,Furst (og),90,,normal,RSSSF
+2008-09-0099,Etzella Ettelbruck,Moukouri,27,,normal,RSSSF
+2008-09-0099,Etzella Ettelbruck,Remacle,45,,normal,RSSSF
+2008-09-0099,Etzella Ettelbruck,Da Luz,78,,normal,RSSSF
+2008-09-0099,Differdange 03,Piskor,19,,normal,RSSSF
+2008-09-0100,Etzella Ettelbruck,Da Luz,40,,normal,RSSSF
+2008-09-0101,Differdange 03,Joachim,12,,normal,RSSSF
+2008-09-0101,Differdange 03,Piskor,78,,normal,RSSSF
+2008-09-0101,Swift Hesperange,Baba,64,,normal,RSSSF
+2008-09-0102,F91 Dudelange,Ghin o.g.,37,,normal,RSSSF
+2008-09-0102,F91 Dudelange,Gruszczynski,44,,normal,RSSSF
+2008-09-0102,F91 Dudelange,Gruszczynski,89,,normal,RSSSF
+2008-09-0103,Fola Esch,Kitenge,50,,normal,RSSSF
+2008-09-0103,Fola Esch,Silva Helena,65,,normal,RSSSF
+2008-09-0103,Fola Esch,Hadji,80,,normal,RSSSF
+2008-09-0104,Grevenmacher,Benichou,88,,normal,RSSSF
+2008-09-0105,Käerjéng 97,Duarte,17,,normal,RSSSF
+2008-09-0105,Käerjéng 97,Polidori,83,,normal,RSSSF
+2008-09-0105,Käerjéng 97,Boulahfari,92,,normal,RSSSF
+2008-09-0106,Racing FC Union Luxembourg,D'Exelle,5,,normal,RSSSF
+2008-09-0106,Racing FC Union Luxembourg,Pupovac,50,,normal,RSSSF
+2008-09-0106,Racing FC Union Luxembourg,Muhovic,58,,normal,RSSSF
+2008-09-0106,Steinfort,Mandefu,85,,normal,RSSSF
+2008-09-0107,Jeunesse Esch,Tremont,53,,normal,RSSSF
+2008-09-0107,Jeunesse Esch,Cantonnet,87,,normal,RSSSF
+2008-09-0107,Jeunesse Esch,Piron,93,,normal,RSSSF
+2008-09-0107,Grevenmacher,Huss,40,,normal,RSSSF
+2008-09-0108,Luxembourg City,Kabongo,17,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Chaillou,5,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Chaillou,62,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Caldieri,13,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Caldieri,29,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Caldieri,56,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Zewe,56,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Zewe,59,,normal,RSSSF
+2008-09-0109,Progrès Niederkorn,Marques Soares,85,,normal,RSSSF
+2008-09-0110,F91 Dudelange,Franceschi,93,,normal,RSSSF
+2008-09-0111,Fola Esch,Kharif,22,,normal,RSSSF
+2008-09-0111,Fola Esch,Kitenge,58,,normal,RSSSF
+2008-09-0112,Swift Hesperange,Baba,47,,normal,RSSSF
+2008-09-0112,Swift Hesperange,Sözen,81,,normal,RSSSF
+2008-09-0112,Swift Hesperange,Sözen,84,,normal,RSSSF
+2008-09-0112,Racing FC Union Luxembourg,Belabed,46,,normal,RSSSF
+2008-09-0113,F91 Dudelange,Gruszczynski,8,,normal,RSSSF
+2008-09-0113,F91 Dudelange,Gruszczynski,58,,normal,RSSSF
+2008-09-0113,F91 Dudelange,Da Mota,81,,normal,RSSSF
+2008-09-0113,Käerjéng 97,Mandefu,77,,normal,RSSSF
+2008-09-0114,Jeunesse Esch,Cantonnet,61,,normal,RSSSF
+2008-09-0114,Jeunesse Esch,Martin,82,,normal,RSSSF
+2008-09-0114,Racing FC Union Luxembourg,Camara,44,,normal,RSSSF
+2008-09-0115,Luxembourg City,Hergott,19,,normal,RSSSF
+2008-09-0115,Luxembourg City,Kehal,64,,normal,RSSSF
+2008-09-0115,Fola Esch,Kitenge,45,,normal,RSSSF
+2008-09-0115,Fola Esch,Crapa,91,,normal,RSSSF
+2008-09-0116,Progrès Niederkorn,Chaillou,79,,normal,RSSSF
+2008-09-0116,Progrès Niederkorn,Chaillou,88,,normal,RSSSF
+2008-09-0116,Etzella Ettelbruck,Thimmesch,49,,normal,RSSSF
+2008-09-0116,Etzella Ettelbruck,Da Luz,81,,normal,RSSSF
+2008-09-0117,Rumelange,Dall'o,25,,normal,RSSSF
+2008-09-0117,Grevenmacher,Muñoz,55,,normal,RSSSF
+2008-09-0118,Differdange 03,Ribeiro Alves,8,,normal,RSSSF
+2008-09-0118,Differdange 03,Ribeiro Alves,52,,normal,RSSSF
+2008-09-0118,Differdange 03,May,70,,normal,RSSSF
+2008-09-0125,Käerjéng 97,Kivunghe,19,,normal,RSSSF
+2008-09-0125,Käerjéng 97,Boulahfari,70,,normal,RSSSF
+2008-09-0125,Käerjéng 97,Lukic,79,,normal,RSSSF
+2008-09-0125,Progrès Niederkorn,Proietti,42,,normal,RSSSF
+2008-09-0127,F91 Dudelange,Remy,38,,normal,RSSSF
+2008-09-0127,F91 Dudelange,Walter,45,,normal,RSSSF
+2008-09-0127,F91 Dudelange,Franceschi,74,,normal,RSSSF
+2008-09-0127,F91 Dudelange,Franceschi,91,,normal,RSSSF
+2008-09-0127,Fola Esch,Hadji,31,,normal,RSSSF
+2008-09-0127,Fola Esch,Silva Helena,57,,normal,RSSSF
+2008-09-0127,Fola Esch,Pires,68,,normal,RSSSF
+2008-09-0129,Grevenmacher,Jänisch,21,,normal,RSSSF
+2008-09-0129,Grevenmacher,Huss,67,,normal,RSSSF
+2008-09-0130,Differdange 03,Piskor,70,,normal,RSSSF
+2008-09-0132,Rumelange,Furst,15,,normal,RSSSF
+2008-09-0132,Racing FC Union Luxembourg,Camara,46,,normal,RSSSF
+2008-09-0132,Racing FC Union Luxembourg,Camara,83,,normal,RSSSF
+2008-09-0133,Steinfort,Kudimbana,3,,normal,RSSSF
+2008-09-0133,Etzella Ettelbruck,Da Luz,17,,normal,RSSSF
+2008-09-0134,Luxembourg City,Aouaïchia,33,,normal,RSSSF
+2008-09-0134,Luxembourg City,Milak,56,,normal,RSSSF
+2008-09-0134,Luxembourg City,Ramirez Santos Lopez,85,,normal,RSSSF
+2008-09-0134,Luxembourg City,Mujkic,93,,normal,RSSSF
+2008-09-0135,Differdange 03,Amodio,50,,normal,RSSSF
+2008-09-0135,Differdange 03,Piskor,74,,normal,RSSSF
+2008-09-0135,Rumelange,Arend,22,,normal,RSSSF
+2008-09-0136,Etzella Ettelbruck,Moukouri,31,,normal,RSSSF
+2008-09-0136,Etzella Ettelbruck,Lopes,60,,normal,RSSSF
+2008-09-0136,Jeunesse Esch,Piron,50,,normal,RSSSF
+2008-09-0136,Jeunesse Esch,Leoni,85,,normal,RSSSF
+2008-09-0137,Käerjéng 97,Mandefu,14,,normal,RSSSF
+2008-09-0139,F91 Dudelange,Coquelet,57,,normal,RSSSF
+2008-09-0139,F91 Dudelange,Mouny,80,,normal,RSSSF
+2008-09-0140,Swift Hesperange,A. Mendes,29,,normal,RSSSF
+2008-09-0140,Swift Hesperange,Sözen,40,,normal,RSSSF
+2008-09-0141,F91 Dudelange,Coquelet,11,,normal,RSSSF
+2008-09-0141,Differdange 03,Joachim,18,,normal,RSSSF
+2008-09-0141,Differdange 03,Joachim,65,,normal,RSSSF
+2008-09-0142,Grevenmacher,Hoffmann,22,,normal,RSSSF
+2008-09-0142,Fola Esch,Hadji,27,,normal,RSSSF
+2008-09-0144,Käerjéng 97,Mandefu,53,,normal,RSSSF
+2008-09-0144,Käerjéng 97,Scholer,79,,normal,RSSSF
+2008-09-0144,Racing FC Union Luxembourg,Camara,54,,normal,RSSSF
+2008-09-0145,Luxembourg City,Aouaïchia,33,,normal,RSSSF
+2008-09-0145,Luxembourg City,Aouaïchia,45,,normal,RSSSF
+2008-09-0145,Luxembourg City,Kehal,79,,normal,RSSSF
+2008-09-0145,Etzella Ettelbruck,Moukouri,12,,normal,RSSSF
+2008-09-0146,Progrès Niederkorn,Zewe,12,,normal,RSSSF
+2008-09-0146,Progrès Niederkorn,Caldieri,41,,normal,RSSSF
+2008-09-0146,Progrès Niederkorn,Chaillou,73,,normal,RSSSF
+2008-09-0147,Rumelange,Barbosa Lourenco,22,,normal,RSSSF
+2008-09-0147,Rumelange,Goettling,41,,normal,RSSSF
+2008-09-0147,Rumelange,Dall'o,60,,normal,RSSSF
+2008-09-0148,F91 Dudelange,Gruszczynski,34,,normal,RSSSF
+2008-09-0148,F91 Dudelange,Da Mota,69,,normal,RSSSF
+2008-09-0149,Differdange 03,Diop,33,,normal,RSSSF
+2008-09-0149,Käerjéng 97,Boulahfari,16,,normal,RSSSF
+2008-09-0149,Käerjéng 97,Rolandi,26,,normal,RSSSF
+2008-09-0149,Käerjéng 97,Polidori,63,,normal,RSSSF
+2008-09-0149,Käerjéng 97,Duarte,81,,normal,RSSSF
+2008-09-0150,Rumelange,Pesce,33,,normal,RSSSF
+2008-09-0150,Rumelange,Barbosa Lourenco,91,,normal,RSSSF
+2008-09-0151,Fola Esch,Di Gregorio,63,,normal,RSSSF
+2008-09-0151,Fola Esch,Hadji,70,,normal,RSSSF
+2008-09-0152,Racing FC Union Luxembourg,Belabed,48,,normal,RSSSF
+2008-09-0152,Grevenmacher,Huss,21,,normal,RSSSF
+2008-09-0152,Grevenmacher,Bozic,86,,normal,RSSSF
+2008-09-0152,Grevenmacher,Muñoz,92,,normal,RSSSF
+2008-09-0153,Jeunesse Esch,Sabotic,53,,normal,RSSSF
+2008-09-0153,Jeunesse Esch,Laroche,71,,normal,RSSSF
+2008-09-0153,Jeunesse Esch,Martin,86,,normal,RSSSF
+2008-09-0154,Swift Hesperange,Sözen,24,,normal,RSSSF
+2008-09-0154,Luxembourg City,Kehal,20,,normal,RSSSF
+2008-09-0154,Luxembourg City,Kehal,85,,normal,RSSSF
+2008-09-0154,Luxembourg City,Milak,49,,normal,RSSSF
+2008-09-0155,F91 Dudelange,Vairelles,55,,normal,RSSSF
+2008-09-0155,F91 Dudelange,Alves Souto,72,,normal,RSSSF
+2008-09-0156,Fola Esch,Hadji,32,,normal,RSSSF
+2008-09-0156,Fola Esch,Di Gregorio,50,,normal,RSSSF
+2008-09-0156,Fola Esch,Di Gregorio,52,,normal,RSSSF
+2008-09-0157,Grevenmacher,Muñoz,82,,normal,RSSSF
+2008-09-0157,Grevenmacher,Fleck,92,,normal,RSSSF
+2008-09-0158,Käerjéng 97,Rolandi,4,,normal,RSSSF
+2008-09-0158,Käerjéng 97,Mandefu,39,,normal,RSSSF
+2008-09-0160,Progrès Niederkorn,Kabran,17,,normal,RSSSF
+2008-09-0160,Progrès Niederkorn,Zewe,52,,normal,RSSSF
+2008-09-0160,Jeunesse Esch,Martin,57,,normal,RSSSF
+2008-09-0160,Jeunesse Esch,Peters,90,,normal,RSSSF
+2008-09-0161,Swift Hesperange,Schiltz,79,,normal,RSSSF
+2008-09-0162,Avenir Beggen,Da Silva J.,58,,normal,RSSSF
+2008-09-0162,Grevenmacher,Huss,88,,normal,RSSSF
+2008-09-0162,Grevenmacher,Muñoz,94,,normal,RSSSF
+2008-09-0163,Differdange 03,Piskor,9,,normal,RSSSF
+2008-09-0163,Differdange 03,Ribeiro B.,67,,normal,RSSSF
+2008-09-0163,Fola Esch,Silva Helena,19,,normal,RSSSF
+2008-09-0163,Fola Esch,Crapa,25,,normal,RSSSF
+2008-09-0163,Fola Esch,Kharif,39,,normal,RSSSF
+2008-09-0164,Etzella Ettelbruck,Lopes,53,,normal,RSSSF
+2008-09-0164,Käerjéng 97,Facques,44,,normal,RSSSF
+2008-09-0165,Jeunesse Esch,Laroche,79,,normal,RSSSF
+2008-09-0166,Progrès Niederkorn,Zewe,89,,normal,RSSSF
+2008-09-0167,Steinfort,Colantonio,28,,normal,RSSSF
+2008-09-0167,Steinfort,Kudimbana,39,,normal,RSSSF
+2008-09-0167,Steinfort,Causier,93,,normal,RSSSF
+2008-09-0168,F91 Dudelange,Walter,89,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Walter,9,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Walter,14,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Walter,48,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Remy,36,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Vairelles T.,43,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Vairelles T.,66,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Guthleber,74,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Coquelet,79,,normal,RSSSF
+2008-09-0169,F91 Dudelange,Da Mota,85,,normal,RSSSF
+2008-09-0170,Fola Esch,Di Gregorio,54,,normal,RSSSF
+2008-09-0170,Fola Esch,Pires,69,,normal,RSSSF
+2008-09-0170,Fola Esch,Bossi,84,,normal,RSSSF
+2008-09-0170,Avenir Beggen,Varela,19,,normal,RSSSF
+2008-09-0171,Grevenmacher,Hoffmann S.,14,,normal,RSSSF
+2008-09-0171,Grevenmacher,Fleck,29,,normal,RSSSF
+2008-09-0171,Grevenmacher,Fleck,60,,normal,RSSSF
+2008-09-0171,Grevenmacher,Huss,44,,normal,RSSSF
+2008-09-0171,Grevenmacher,Huss,83,,normal,RSSSF
+2008-09-0171,Grevenmacher,Lörig,85,,normal,RSSSF
+2008-09-0173,Luxembourg City,Milak,55,,normal,RSSSF
+2008-09-0173,Luxembourg City,Milak,58,,normal,RSSSF
+2008-09-0174,Racing FC Union Luxembourg,Feller,32,,normal,RSSSF
+2008-09-0174,Racing FC Union Luxembourg,Belabed,56,,normal,RSSSF
+2008-09-0174,Differdange 03,Piskor,48,,normal,RSSSF
+2008-09-0174,Differdange 03,Piskor,61,,normal,RSSSF
+2008-09-0176,Avenir Beggen,Shoffner,45,,normal,RSSSF
+2008-09-0177,Differdange 03,Albanese,35,,normal,RSSSF
+2008-09-0177,Differdange 03,Albanese,77,,normal,RSSSF
+2008-09-0177,Differdange 03,Piskor,44,,normal,RSSSF
+2008-09-0177,Differdange 03,Piskor,54,,normal,RSSSF
+2008-09-0178,Etzella Ettelbruck,Rocha,9,,normal,RSSSF
+2008-09-0178,Etzella Ettelbruck,Rocha,57,,normal,RSSSF
+2008-09-0178,Etzella Ettelbruck,Moukouri,21,,normal,RSSSF
+2008-09-0179,Jeunesse Esch,Peters,12,,normal,RSSSF
+2008-09-0179,F91 Dudelange,Da Mota,76,,normal,RSSSF
+2008-09-0180,Luxembourg City,Kehal,43,,normal,RSSSF
+2008-09-0180,Luxembourg City,Kehal,48,,normal,RSSSF
+2008-09-0180,Luxembourg City,Alves de Sousa,60,,normal,RSSSF
+2008-09-0180,Luxembourg City,Alves de Sousa,80,,normal,RSSSF
+2008-09-0180,Rumelange,Kleber,21,,normal,RSSSF
+2008-09-0180,Rumelange,Santos de Sousa,82,,normal,RSSSF
+2008-09-0181,Steinfort,Calantonio,68,,normal,RSSSF
+2008-09-0181,Steinfort,Kudimbana,88,,normal,RSSSF
+2008-09-0181,Käerjéng 97,Sagramola,56,,normal,RSSSF
+2008-09-0182,Swift Hesperange,Schiltz,39,,normal,RSSSF
+2008-09-0182,Grevenmacher,Hoffmann,50,,normal,RSSSF
+2008-09-0182,Grevenmacher,Heinz T.,67,,normal,RSSSF
+2008-09-0182,Grevenmacher,Steimetz,91,,normal,RSSSF
+2009-10-0001,Grevenmacher,Müller,52,,normal,RSSSF
+2009-10-0001,Grevenmacher,Huss,61,,normal,RSSSF
+2009-10-0001,Grevenmacher,Traore,83,,normal,RSSSF
+2009-10-0001,Etzella Ettelbruck,Plein,77,,normal,RSSSF
+2009-10-0003,Swift Hesperange,Casafina,63,,normal,RSSSF
+2009-10-0003,Swift Hesperange,Rodrigues Pinto,91,,normal,RSSSF
+2009-10-0004,Mondercange,Chaillou,76,,normal,RSSSF
+2009-10-0004,Progrès Niederkorn,Proietti,60,,normal,RSSSF
+2009-10-0005,Luxembourg City,Milak,79,,normal,RSSSF
+2009-10-0006,Differdange 03,Joachim,17,,normal,RSSSF
+2009-10-0007,Jeunesse Esch,Cantonnet,29,,normal,RSSSF
+2009-10-0008,Differdange 03,Siebenaler,65,,normal,RSSSF
+2009-10-0008,Differdange 03,Pace,83,,normal,RSSSF
+2009-10-0008,Käerjéng 97,Boulahfari,34,,normal,RSSSF
+2009-10-0010,F91 Dudelange,Françoise,11,,normal,RSSSF
+2009-10-0010,F91 Dudelange,Françoise,92,,normal,RSSSF
+2009-10-0010,F91 Dudelange,Gruszczynski,85,,normal,RSSSF
+2009-10-0011,Jeunesse Esch,Collette,17,,normal,RSSSF
+2009-10-0011,Jeunesse Esch,Collette,36,,normal,RSSSF
+2009-10-0011,Jeunesse Esch,Goncalves Fernandes,29,,normal,RSSSF
+2009-10-0011,Jeunesse Esch,Cantonnet,66,,normal,RSSSF
+2009-10-0011,Jeunesse Esch,Fullenwart,74,,normal,RSSSF
+2009-10-0011,Racing FC Union Luxembourg,Bilon,65,,normal,RSSSF
+2009-10-0012,Progrès Niederkorn,Kabran,91,,normal,RSSSF
+2009-10-0012,Fola Esch,Strasser,75,,normal,RSSSF
+2009-10-0014,Swift Hesperange,Maric,41,,normal,RSSSF
+2009-10-0014,Grevenmacher,Sampaio Miranda,15,,normal,RSSSF
+2009-10-0014,Grevenmacher,Huss,63,,normal,RSSSF
+2009-10-0014,Grevenmacher,Huss,92,,normal,RSSSF
+2009-10-0015,F91 Dudelange,Alves Souto,20,,normal,RSSSF
+2009-10-0015,F91 Dudelange,Da Mota,57,,normal,RSSSF
+2009-10-0016,Fola Esch,Di Gregorio,7,,normal,RSSSF
+2009-10-0016,Fola Esch,Di Gregorio,16,,normal,RSSSF
+2009-10-0016,Fola Esch,Di Gregorio,48,,normal,RSSSF
+2009-10-0016,Fola Esch,Bernard,13,,normal,RSSSF
+2009-10-0016,Fola Esch,Silva Helena,18,,normal,RSSSF
+2009-10-0016,Etzella Ettelbruck,Camara,21,,normal,RSSSF
+2009-10-0016,Etzella Ettelbruck,Rocha,64,,normal,RSSSF
+2009-10-0016,Etzella Ettelbruck,Rocha,79,,normal,RSSSF
+2009-10-0016,Etzella Ettelbruck,Bastos,74,,normal,RSSSF
+2009-10-0017,Grevenmacher,Müller,72,,normal,RSSSF
+2009-10-0017,Grevenmacher,Huss,90,,normal,RSSSF
+2009-10-0020,Swift Hesperange,Dampaio Miranda,11,,normal,RSSSF
+2009-10-0020,Swift Hesperange,Dampaio Miranda,55,,normal,RSSSF
+2009-10-0021,Racing FC Union Luxembourg,Bilon,59,,normal,RSSSF
+2009-10-0021,Racing FC Union Luxembourg,Bilon,91,,normal,RSSSF
+2009-10-0021,Racing FC Union Luxembourg,Lidar,87,,normal,RSSSF
+2009-10-0022,Progrès Niederkorn,Caldieri,3,,normal,RSSSF
+2009-10-0022,Progrès Niederkorn,Nsangu,58,,normal,RSSSF
+2009-10-0022,Progrès Niederkorn,Nsangu,90,,normal,RSSSF
+2009-10-0022,Progrès Niederkorn,Proietti,72,,normal,RSSSF
+2009-10-0022,F91 Dudelange,Defays,29,,normal,RSSSF
+2009-10-0022,F91 Dudelange,Hareau,81,,normal,RSSSF
+2009-10-0023,Differdange 03,Albanese,58,,normal,RSSSF
+2009-10-0024,Etzella Ettelbruck,Bastos Silva,53,,normal,RSSSF
+2009-10-0024,Luxembourg City,Ramirez Santos Lopes,55,,normal,RSSSF
+2009-10-0025,Jeunesse Esch,Cantonnet,29,,normal,RSSSF
+2009-10-0025,Jeunesse Esch,Goncalves Fernandes,84,,normal,RSSSF
+2009-10-0026,Pétange,Pjanic,29,,normal,RSSSF
+2009-10-0026,Pétange,Pjanic,25,,normal,RSSSF
+2009-10-0026,Pétange,Steger,42,,normal,RSSSF
+2009-10-0026,Pétange,Wang,87,,normal,RSSSF
+2009-10-0026,Racing FC Union Luxembourg,Molinero Linares,52,,normal,RSSSF
+2009-10-0027,Rumelange,Bastos,3,,normal,RSSSF
+2009-10-0027,Rumelange,Bitti,42,,normal,RSSSF
+2009-10-0027,Käerjéng 97,Zewe,25,,normal,RSSSF
+2009-10-0027,Käerjéng 97,Zewe,40,,normal,RSSSF
+2009-10-0027,Käerjéng 97,Zewe,51,,normal,RSSSF
+2009-10-0028,Fola Esch,Di Gregorio,32,,normal,RSSSF
+2009-10-0029,Fola Esch,Albanese,58,,normal,RSSSF
+2009-10-0029,Differdange 03,Di Gregorio,65,,normal,RSSSF
+2009-10-0030,Pétange,Pjanic,45,,normal,RSSSF
+2009-10-0031,F91 Dudelange,Bendaha,26,,normal,RSSSF
+2009-10-0031,Etzella Ettelbruck,Leweck A.,92,,normal,RSSSF
+2009-10-0032,Grevenmacher,Müller,21,,normal,RSSSF
+2009-10-0032,Grevenmacher,Boussi,33,,normal,RSSSF
+2009-10-0032,Grevenmacher,Boussi,77,,normal,RSSSF
+2009-10-0032,Grevenmacher,Huss,38,,normal,RSSSF
+2009-10-0032,Rumelange,Pesce,43,,normal,RSSSF
+2009-10-0033,Käerjéng 97,Zewe,58,,normal,RSSSF
+2009-10-0033,Racing FC Union Luxembourg,Martine,72,,normal,RSSSF
+2009-10-0033,Racing FC Union Luxembourg,Martine,80,,normal,RSSSF
+2009-10-0033,Racing FC Union Luxembourg,Schnell,88,,normal,RSSSF
+2009-10-0035,Mondercange,Cerullo,39,,normal,RSSSF
+2009-10-0035,Jeunesse Esch,Collette,41,,normal,RSSSF
+2009-10-0036,Differdange 03,Mendes,72,,normal,RSSSF
+2009-10-0037,Etzella Ettelbruck,Pietrasik,56,,normal,RSSSF
+2009-10-0037,Etzella Ettelbruck,Leweck A.,92,,normal,RSSSF
+2009-10-0037,Progrès Niederkorn,Caldieri,60,,normal,RSSSF
+2009-10-0037,Progrès Niederkorn,Rigo,84,,normal,RSSSF
+2009-10-0038,Jeunesse Esch,Pupovac,53,,normal,RSSSF
+2009-10-0039,Pétange,Steger,1,,normal,RSSSF
+2009-10-0039,Pétange,Wang,38,,normal,RSSSF
+2009-10-0039,Pétange,Texeira Cacador,80,,normal,RSSSF
+2009-10-0039,Käerjéng 97,Zewe,36,,normal,RSSSF
+2009-10-0040,Racing FC Union Luxembourg,D'Exelle,89,,normal,RSSSF
+2009-10-0040,Racing FC Union Luxembourg,D'Exelle,93,,normal,RSSSF
+2009-10-0040,Grevenmacher,Habte,29,,normal,RSSSF
+2009-10-0041,Rumelange,Pesce,46,,normal,RSSSF
+2009-10-0041,Rumelange,Furst,90,,normal,RSSSF
+2009-10-0042,F91 Dudelange,Hammami,67,,normal,RSSSF
+2009-10-0042,F91 Dudelange,Françoise,88,,normal,RSSSF

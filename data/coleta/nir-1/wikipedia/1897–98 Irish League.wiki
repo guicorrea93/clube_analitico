@@ -1,0 +1,145 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1897–98
+|dates= 4 September 1897 –<br>21 May 1898
+|champions= [[Linfield F.C.|Linfield]]<br />5th [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 30
+|goals= 117
+|top_goalscorer=
+|biggest_home_win= {{nowrap|[[Cliftonville F.C.|Cliftonville]] 8–0 [[North Staffordshire Regiment F.C.|North Staffs]]}}
+|biggest_away_win= [[Lisburn Distillery F.C.|Distillery]] 0–6 [[Glentoran F.C.|Glentoran]]
+|highest_scoring= [[Cliftonville F.C.|Cliftonville]] 8–0 [[North Staffordshire Regiment F.C.|North Staffs]]
+|prev_season= [[1896–97 Irish League|1896–97]]
+|next_season= [[1898–99 Irish League|1898–99]]
+}}
+
+The '''1897–98 Irish League''' was the 8th edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Ireland|Irish]] [[association football|football]].
+
+The league comprised six teams, and [[Linfield F.C.|Linfield]] won the championship for the 5th time.
+
+==Teams and locations==
+{{Location map+ |Greater Belfast |width=350 |float=right |caption=Location of teams in the 1897–98 Irish League; all matches were played in Belfast |places=
+{{Location map~ |Greater Belfast |lat=54.59063 |long=-5.972700 |position=left|label=<small>[[Belfast Celtic F.C.|Celtic]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=right|label=<small>[[Cliftonville F.C.|Cliftonville]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.59285 |long=-5.945363 |position=top|label=<small>[[Lisburn Distillery F.C.|Distillery]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=<small>[[Glentoran F.C.|Glentoran]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.57083 |long=-5.963302 |position=right|label=<small>[[Linfield F.C.|Linfield]]</small>}}
+{{Location map~ |Greater Belfast |mark=TransparentPlaceholder.png |marksize=1 |lat=54.69 |long=-6.18 |label={{nowrap|'''No home ground'''}} <small><br>{{nowrap|[[North Staffordshire Regiment F.C.|North Staffordshire Regiment]]}}</small>}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Belfast Celtic F.C.|Celtic]] || Belfast || [[Celtic Park, Belfast|Celtic Park]]
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || Belfast || Grosvenor Park
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || Balmoral
+|-
+| [[North Staffordshire Regiment F.C.|North Staffordshire Regiment]] || colspan=2|No home ground
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|winpoints=2
+|use_goal_ratio=y
+
+|status_LIN=C
+|col_C=green1|text_C=Champions
+|result1=C
+
+|team1=LIN|name_LIN=[[Linfield F.C.|Linfield]]
+|team2=CLI|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|team3=GLE|name_GLE=[[Glentoran F.C.|Glentoran]]
+|team4=CEL|name_CEL=[[Belfast Celtic F.C.|Celtic]]
+|team5=DIS|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|team6=NSR|name_NSR=[[North Staffordshire Regiment F.C.|North Staffordshire Regiment]]
+|win_LIN=8|draw_LIN=1|loss_LIN=1|gf_LIN=22|ga_LIN=10
+|win_CLI=6|draw_CLI=1|loss_CLI=3|gf_CLI=23|ga_CLI=17
+|win_GLE=6|draw_GLE=1|loss_GLE=3|gf_GLE=31|ga_GLE=12
+|win_CEL=3|draw_CEL=1|loss_CEL=6|gf_CEL=15|ga_CEL=19
+|win_DIS=2|draw_DIS=1|loss_DIS=7|gf_DIS=13|ga_DIS=28
+|win_NSR=2|draw_NSR=1|loss_NSR=7|gf_NSR=13|ga_NSR=31
+|update=complete|source=[https://www.rsssf.org/tablesn/nilhist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+===League===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CEL|team2=CLI|team3=DIS|team4=GLT|team5=LIN
+|team6=NSR
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_CLI=2–4
+|match_LIN_GLT=2–1
+|match_LIN_CEL=2–1
+|match_LIN_DIS=1–0
+|match_LIN_NSR=3–0
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_LIN=0–1
+|match_CLI_GLT=1–1
+|match_CLI_CEL=1–0
+|match_CLI_DIS=4–3
+|match_CLI_NSR=8-0
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_LIN=2–4
+|match_GLT_CLI=3–0
+|match_GLT_CEL=1–0
+|match_GLT_DIS=6–0
+|match_GLT_NSR=5-2
+
+|name_CEL=[[Belfast Celtic F.C.|Celtic]]
+|match_CEL_LIN=0–3
+|match_CEL_CLI=1–2
+|match_CEL_GLT=1–5
+|match_CEL_DIS=5–1
+|match_CEL_NSR=3-3
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_LIN=1–1
+|match_DIS_CLI=5–0
+|match_DIS_GLT=0–6
+|match_DIS_CEL=0–2
+|match_DIS_NSR=1-3
+
+|name_NSR=[[North Staffordshire Regiment F.C.|North Staffordshire]]
+|match_NSR_LIN=1–3
+|match_NSR_CLI=1-3
+|match_NSR_GLT=2–1
+|match_NSR_CEL=1-2
+|match_NSR_DIS=0-2
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+===2nd/3rd place play-off===
+*[[Cliftonville F.C.|Cliftonville]] 2–0 [[Glentoran F.C.|Glentoran]]<ref>{{citeweb|url=https://www.irishleaguearchive.org/irish-league-tables|title=Irish League Tables|accessdate=30 March 2025}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1897–98 in Irish association football}}
+{{1897–98 in European football (UEFA)}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:Irish League 1897-98}}
+[[Category:NIFL Premiership seasons|1897-98]]
+[[Category:1897–98 in domestic association football leagues]]
+[[Category:1897–98 in Irish association football|Lea]]

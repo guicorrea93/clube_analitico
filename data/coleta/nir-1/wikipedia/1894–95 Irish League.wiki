@@ -1,0 +1,110 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1894–95
+|dates= 1 September 1894 –<br>6 October 1894
+|champions= [[Linfield F.C.|Linfield]]<br />4th [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 12
+|goals= 50
+|top_goalscorer= [[George Gaukrodger]]<br>Joe McAllen<br>(4 goals each)
+|biggest_home_win= [[Linfield F.C.|Linfield]] 3–0 [[Glentoran F.C.|Glentoran]]
+|biggest_away_win= [[Cliftonville F.C.|Cliftonville]] 0–5 [[Linfield F.C.|Linfield]]
+|highest_attendance = [[Lisburn Distillery F.C.|Distillery]] 4–3 [[Cliftonville F.C.|Cliftonville]]
+|prev_season= [[1893–94 Irish League|1893–94]]
+|next_season= [[1895–96 Irish League|1895–96]]
+}}
+The '''1894–95 Irish League''' was the 5th edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Ireland|Irish]] [[association football|football]].
+
+The league comprised four teams and [[Linfield F.C.|Linfield]] won the championship for the fourth time.
+
+==Season summary==
+Both [[Ligoniel F.C.|Ligoniel]] and [[Ulster F.C.|Ulster]], who had competed in the previous season, did not participate this season. No new teams were elected, meaning the league proceeded with its smallest ever number of clubs with just four.<ref name=Graham>{{citebook|title=Football in Northern Ireland: A Statistical Record 1881-2005|author=Alex Graham|year=2005|page=12}}</ref>
+
+==Teams and locations==
+{{Location map+ |Greater Belfast |width=350 |float=right |caption=Location of the teams in the 1894–95 Irish League; all matches were played in Belfast |places=
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=left|label=<small>[[Cliftonville F.C.|Cliftonville]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.59285 |long=-5.945363 |position=left|label=<small>[[Lisburn Distillery F.C.|Distillery]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=<small>[[Glentoran F.C.|Glentoran]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.58491 |long=-5.942852 |position=right|label=<small>[[Linfield F.C.|Linfield]]</small>}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || Belfast || Grosvenor Park
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || Ulsterville
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|use_goal_ratio=y
+|winpoints=2
+
+|status_LIN=C
+|col_C=green1|text_C=Champions
+|result1=C
+
+|team1=LIN|name_LIN=[[Linfield F.C.|Linfield]]
+|team2=DIS|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|team3=GLE|name_GLE=[[Glentoran F.C.|Glentoran]]
+|team4=CLI|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|win_LIN=4|draw_LIN=2|loss_LIN=0|gf_LIN=18|ga_LIN=6
+|win_DIS=3|draw_DIS=1|loss_DIS=2|gf_DIS=13|ga_DIS=13
+|win_GLE=1|draw_GLE=2|loss_GLE=3|gf_GLE=9|ga_GLE=14
+|win_CLI=1|draw_CLI=1|loss_CLI=4|gf_CLI=10|ga_CLI=17
+|update=complete|source=[https://www.rsssf.org/tablesn/nilhist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLI|team2=DIS|team3=GLT|team4=LIN
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_DIS=3–1
+|match_LIN_GLT=3–0
+|match_LIN_CLI=3–1
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_LIN=2–2
+|match_DIS_GLT=3–1
+|match_DIS_CLI=4–3
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_LIN=2–2
+|match_GLT_DIS=3–1
+|match_GLT_CLI=1–3
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_LIN=0–5
+|match_CLI_DIS=1–2
+|match_CLI_GLT=2–2
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1894–95 in Irish association football}}
+{{1894–95 in European football (UEFA)}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:Irish League 1894-95}}
+[[Category:NIFL Premiership seasons|1894-95]]
+[[Category:1894–95 in domestic association football leagues]]
+[[Category:1894–95 in Irish association football|Lea]]

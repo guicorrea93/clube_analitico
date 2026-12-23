@@ -1,0 +1,149 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1900–01
+|dates= 1 September 1900 –<br>16 March 1901
+|champions= [[Lisburn Distillery FC|Distillery]]<br />3rd [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 30
+|goals= 109
+|top_goalscorer=
+|biggest_home_win= [[Lisburn Distillery F.C.|Distillery]] 9–0 [[Derry Celtic F.C.|Derry Celtic]]
+|biggest_away_win= [[Derry Celtic F.C.|Derry Celtic]] 0–6 [[Lisburn Distillery F.C.|Distillery]]
+|highest_scoring= [[Lisburn Distillery F.C.|Distillery]] 9–0 [[Derry Celtic F.C.|Derry Celtic]]
+|prev_season= [[1899–1900 Irish League|1899–1900]]
+|next_season= [[1901–02 Irish League|1901–02]]
+}}
+
+The '''1900–01 Irish League''' was the 11th edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Ireland|Irish]] [[association football|football]].
+
+The league comprised six teams, and [[Lisburn Distillery F.C.|Distillery]] won the championship for the 3rd time.
+
+==Season summary==
+With the withdrawal of the [[Royal Scots F.C.|Royal Scots]] during the previous season, there were only five teams left in membership of the league. As a result [[Derry Celtic F.C.|Derry Celtic]] were elected to the league in time for the 1900–01 league season, bringing back senior league football to Derry for the first time since the [[1892–93 Irish League|1892–93 season]] when [[Derry Olympic F.C.|Derry Olympic]] competed.<ref name=Graham>{{citebook|title=Football in Northern Ireland: A Statistical Record 1881-2005|author=Alex Graham|year=2005|page=18}}</ref>
+
+==Teams and locations==
+{{Location map+ |island of Ireland |float=right |width=300 |caption=Location of teams in the 1900–01 Irish League |places=
+{{Location map~ |island of Ireland |lat=54.602945 |long=-5.891278 |label=Belfast |position=top}}
+{{Location map~ |island of Ireland |lat=54.990633 |long=-7.336 |label=[[Derry Celtic F.C.|Derry Celtic]]}}
+{{Location map~ |island of Ireland |mark=TransparentPlaceholder.png |marksize=1 |lat=55.43 |long=-10.93 |label={{nowrap|'''Belfast teams'''}}<br><small>[[Belfast Celtic F.C.|Celtic]]<br>[[Cliftonville F.C.|Cliftonville]]<br>[[Lisburn Distillery F.C.|Distillery]]<br>[[Glentoran F.C.|Glentoran]]<br>[[Linfield F.C.|Linfield]]</small>}}
+}}
+
+{{Location map+ |Greater Belfast |width=300 |float=right |caption=Location of Belfast teams in the 1900–01 Irish League |places=
+{{Location map~ |Greater Belfast |lat=54.59063 |long=-5.972700 |position=left|label=<small>[[Belfast Celtic F.C.|Celtic]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=right|label=<small>[[Cliftonville F.C.|Cliftonville]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.59285 |long=-5.945363 |position=top|label=<small>[[Lisburn Distillery F.C.|Distillery]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=<small>[[Glentoran F.C.|Glentoran]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.57083 |long=-5.963302 |position=right|label=<small>[[Linfield F.C.|Linfield]]</small>}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Belfast Celtic F.C.|Celtic]] || Belfast || [[Celtic Park, Belfast|Celtic Park]]
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Derry Celtic F.C.|Derry Celtic]] || Derry || [[Brandywell Stadium|Brandywell]]
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || Belfast || Grosvenor Park
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || Balmoral
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|winpoints=2
+|use_goal_ratio=y
+
+|status_DIS=C
+|col_C=green1|text_C=Champions
+|result1=C
+
+|team1=DIS|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|team2=GLE|name_GLE=[[Glentoran F.C.|Glentoran]]
+|team3=CEL|pos_CEL=|name_CEL=[[Belfast Celtic F.C.|Celtic]]
+|team4=CLI|pos_CLI=|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|team5=LIN|name_LIN=[[Linfield F.C.|Linfield]]
+|team6=DER|name_DER=[[Derry Celtic F.C.|Derry Celtic]]
+|win_DIS=7|draw_DIS=2|loss_DIS=1|gf_DIS=33|ga_DIS=10
+|win_GLE=7|draw_GLE=1|loss_GLE=2|gf_GLE=24|ga_GLE=13
+|win_CEL=4|draw_CEL=2|loss_CEL=4|gf_CEL=13|ga_CEL=13
+|win_CLI=3|draw_CLI=4|loss_CLI=3|gf_CLI=17|ga_CLI=18
+|win_LIN=3|draw_LIN=2|loss_LIN=5|gf_LIN=10|ga_LIN=12
+|win_DER=0|draw_DER=1|loss_DER=9|gf_DER=12|ga_DER=43
+|update=complete|source=[https://www.rsssf.org/tablesn/nilhist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CEL|team2=CLI|team3=DCE|team4=DIS|team5=GLT
+|team6=LIN
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_GLT=3–1
+|match_DIS_CEL=4–1
+|match_DIS_CLI=1–1
+|match_DIS_LIN=3–0
+|match_DIS_DCE=9–0
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_DIS=3–1
+|match_GLT_CEL=3–1
+|match_GLT_CLI=3–1
+|match_GLT_LIN=0–0
+|match_GLT_DCE=3–1
+
+|name_CEL=[[Belfast Celtic F.C.|Celtic]]
+|match_CEL_DIS=1–1
+|match_CEL_GLT=1–0
+|match_CEL_CLI=1–1
+|match_CEL_LIN=1–0
+|match_CEL_DCE=6–2
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_DIS=3–4
+|match_CLI_GLT=2–4
+|match_CLI_CEL=1–0
+|match_CLI_LIN=0–0
+|match_CLI_DCE=3–3
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_DIS=0–1
+|match_LIN_GLT=1–3
+|match_LIN_CEL=1–0
+|match_LIN_CLI=0–2
+|match_LIN_DCE=4–1
+
+|name_DCE=[[Derry Celtic F.C.|Derry Celtic]]
+|match_DCE_DIS=0–6
+|match_DCE_GLT=2–4
+|match_DCE_CEL=0–1
+|match_DCE_CLI=2–3
+|match_DCE_LIN=1–4
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1900–01 in Irish association football}}
+{{1900–01 in European football (UEFA)}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:Irish League 1900-01}}
+[[Category:NIFL Premiership seasons|1900-01]]
+[[Category:1900–01 in European association football leagues|Ireland]]
+[[Category:1900–01 in Irish association football|Irish]]

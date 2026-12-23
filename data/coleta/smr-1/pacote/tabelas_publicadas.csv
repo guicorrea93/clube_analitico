@@ -1,0 +1,1207 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1985/86,Liga,,1,S.C. Faetano,Faetano,16,10,6,0,48,15,26,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,2,S.S. San Giovanni,San Giovanni,16,10,5,1,20,5,25,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,3,S.P. La Fiorita,La Fiorita,16,10,4,2,34,9,24,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,4,S.S. Montevito,Fiorentino,16,10,3,3,27,12,23,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,5,S.P. Cailungo,Cailungo,16,7,5,4,34,22,19,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,6,A.C. Libertas,Libertas,16,5,9,2,20,17,19,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,7,S.P. Tre Penne,Tre Penne,16,7,4,5,20,18,18,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,8,G.S. Dogana,Dogana,16,5,7,4,21,21,17,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,9,S.S. Murata,Murata,16,7,2,7,18,21,16,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,10,S.S. Folgore/Falciano,Folgore Falciano,16,4,6,6,20,25,14,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,11,S.P. Domagnano,Domagnano,16,4,6,6,12,19,14,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,12,S.S. Cosmos,Cosmos (San Marino),16,4,5,7,20,23,13,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,13,S.P. Tre Fiori,Tre Fiori,16,3,7,6,17,21,13,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,14,S.P. Aurora,Aurora (San Marino),16,2,6,8,20,44,10,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,15,S.S. Pennarossa,Pennarossa,16,2,5,9,10,23,9,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,16,S.S. Virtus,Virtus,16,1,6,9,10,34,8,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,17,S.S. Juvenes,Juvenes,16,0,4,12,13,35,4,https://en.wikipedia.org/wiki/1985–86_Campionato_Sammarinese_di_Calcio
+1985/86,Liga,,1,SC Faetano (Faetano),Faetano,16,10,6,0,48,15,26,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,2,SS San Giovanni (San Giovanni),San Giovanni,16,10,5,1,20,5,25,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,3,SP La Fiorita (Montegiardino),La Fiorita,16,10,4,2,34,9,24,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,4,SS Montevito (Fiorentino),Fiorentino,16,10,3,3,27,12,23,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,5,SP Cailungo (Borgo Maggiore),Cailungo,16,7,5,4,34,22,19,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,6,SP Libertas (Borgo Maggiore),Libertas,16,5,9,2,20,17,19,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,7,SP Tre Penne (San Marino),Tre Penne,16,7,4,5,20,18,18,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,8,GS Dogana (Dogana),Dogana,16,5,7,4,21,21,17,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,9,SS Murata (Murata),Murata,16,7,2,7,18,21,16,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,10,SS Folgore Falciano (Falciano),Folgore Falciano,16,4,6,6,20,25,14,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,11,SP Domagnano (Domagnano),Domagnano,16,4,6,6,12,19,14,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,12,SP Cosmos (Falciano),Cosmos (San Marino),16,4,5,7,20,23,13,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,13,SP Tre Fiori (Fiorentino),Tre Fiori,16,3,7,6,17,21,13,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,14,SP Aurora (San Marino),Aurora (San Marino),16,2,6,8,20,44,10,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,15,SS Pennarossa (Chiesanuova),Pennarossa,16,2,5,9,10,23,9,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,16,SC Virtus (Acquaviva),Virtus,16,1,6,9,10,34,8,https://www.rsssf.org/tabless/sanm86.html
+1985/86,Liga,,17,SS Juvenes (Serravalle),Juvenes,16,0,4,12,13,35,4,https://www.rsssf.org/tabless/sanm86.html
+1986/87,Fase regular,,1,S.C. Faetano,Faetano,16,9,6,1,33,12,24,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,2,S.S. Montevito,Fiorentino,16,8,5,3,35,19,21,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,3,S.P. La Fiorita,La Fiorita,16,7,6,3,21,12,20,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,4,G.S. Dogana,Dogana,16,6,7,3,27,19,19,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,5,S.S. Murata,Murata,16,5,6,5,23,24,16,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,6,A.C. Libertas,Libertas,16,3,8,5,20,24,14,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,7,S.P. Cailungo,Cailungo,16,3,5,8,17,28,11,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,8,S.S. San Giovanni,San Giovanni,16,3,5,8,16,24,11,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,9,S.P. Tre Penne,Tre Penne,16,2,4,10,19,47,7,https://en.wikipedia.org/wiki/1986–87_Campionato_Sammarinese_di_Calcio
+1986/87,Fase regular,,1,S.Calcio Faetano (Faetano),Faetano,16,9,6,1,33,12,24,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,2,SS Montevito (Fiorentino),Fiorentino,16,8,5,3,35,19,21,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,3,SP La Fiorita (Montegiardino),La Fiorita,16,7,6,3,21,12,20,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,4,SGS Dogana (Dogana),Dogana,16,6,7,3,27,19,19,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,5,SS Murata (Murata),Murata,16,5,6,5,23,24,16,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,6,SP Libertas (Borgo Maggiore),Libertas,16,3,8,5,20,24,14,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,7,SP Cailungo (Borgo Maggiore),Cailungo,16,3,5,8,17,28,11,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,8,SS San Giovanni (San Giovanni),San Giovanni,16,3,5,8,16,24,11,https://www.rsssf.org/tabless/sanm87.html
+1986/87,Fase regular,,9,SP Tre Penne (San Marino),Tre Penne,16,2,4,10,19,47,7,https://www.rsssf.org/tabless/sanm87.html
+1987/88,Fase regular,,1,S.P. Tre Fiori,Tre Fiori,18,11,3,4,27,14,25,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,2,S.S. Folgore/Falciano,Folgore Falciano,18,10,3,5,27,15,23,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,3,S.C. Faetano,Faetano,18,8,5,5,31,20,21,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,4,A.C. Libertas,Libertas,18,8,4,6,34,26,20,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,5,S.P. Domagnano,Domagnano,18,5,9,4,27,27,19,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,6,S.P. La Fiorita,La Fiorita,18,6,6,6,24,25,18,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,7,G.S. Dogana,Dogana,18,6,6,6,18,25,18,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,8,S.S. Montevito,Fiorentino,18,4,8,6,17,21,16,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,9,S.S. Murata,Murata,18,3,8,7,23,26,14,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,10,S.P. Cailungo,Cailungo,18,1,3,14,17,43,5,https://en.wikipedia.org/wiki/1987–88_Campionato_Sammarinese_di_Calcio
+1987/88,Fase regular,,1,SP Tre Fiori (Fiorentino),Tre Fiori,18,11,3,4,27,14,25,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,2,SS Folgore Falciano (Falciano),Folgore Falciano,18,10,3,5,27,15,23,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,3,S. Calcio Faetano (Faetano),Faetano,18,8,5,5,31,20,21,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,4,SP Libertas (Borgo Maggiore),Libertas,18,8,4,6,34,26,20,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,5,SP Domagnano (Domagnano),Domagnano,18,5,9,4,27,27,19,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,6,SP La Fiorita (Montegiardino),La Fiorita,18,6,6,6,24,25,18,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,7,SGS Dogana (Dogana),Dogana,18,6,6,6,18,25,18,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,8,SS Montevito (Fiorentino),Fiorentino,18,4,8,6,17,21,16,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,9,SS Murata (Murata),Murata,18,3,8,7,23,26,14,https://www.rsssf.org/tabless/sanm88.html
+1987/88,Fase regular,,10,SP Cailungo (Borgo Maggiore),Cailungo,18,1,3,14,17,43,5,https://www.rsssf.org/tabless/sanm88.html
+1988/89,Fase regular,,1,A.C. Libertas,Libertas,18,9,7,2,32,14,25,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,2,S.P. La Fiorita,La Fiorita,18,9,7,2,22,8,25,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,3,S.P. Domagnano,Domagnano,18,8,8,2,27,13,24,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,4,S.C. Faetano,Faetano,18,8,5,5,26,17,21,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,5,G.S. Dogana,Dogana,18,6,9,3,21,15,21,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,6,S.S. Folgore/Falciano,Folgore Falciano,18,6,7,5,22,19,19,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,7,S.S. Virtus,Virtus,18,5,7,6,20,25,17,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,8,S.P. Tre Fiori,Tre Fiori,18,4,7,7,16,18,15,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,9,S.S. Montevito,Fiorentino,18,4,3,11,15,37,11,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,10,S.S. San Giovanni,San Giovanni,18,2,2,14,11,38,6,https://en.wikipedia.org/wiki/1988–89_Campionato_Sammarinese_di_Calcio
+1988/89,Fase regular,,1,SP Libertas (Borgo Maggiore),Libertas,18,9,7,2,32,14,25,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,2,SP La Fiorita (Montegiardino),La Fiorita,18,9,7,2,22,8,25,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,3,SP Domagnano (Domagnano),Domagnano,18,8,8,2,27,13,24,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,4,S. Calcio Faetano (Faetano),Faetano,18,8,5,5,26,17,21,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,5,SGS Dogana (Dogana),Dogana,18,6,9,3,21,15,21,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,6,SS Folgore Falciano (Falciano),Folgore Falciano,18,6,7,5,22,19,19,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,7,SS Virtus (Acquaviva),Virtus,18,5,7,6,20,25,17,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,8,SP Tre Fiori (Fiorentino),Tre Fiori,18,4,7,7,16,18,15,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,9,SS Montevito (Fiorentino),Fiorentino,18,4,3,11,15,37,11,https://www.rsssf.org/tabless/sanm89.html
+1988/89,Fase regular,,10,SS San Giovanni (San Giovanni),San Giovanni,18,2,2,14,11,38,6,https://www.rsssf.org/tabless/sanm89.html
+1989/90,Fase regular,,1,S.P. La Fiorita,La Fiorita,18,12,5,1,37,14,29,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,2,S.P. Tre Fiori,Tre Fiori,18,7,11,0,30,21,25,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,3,S.P. Domagnano,Domagnano,18,8,7,3,25,18,23,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,4,A.C. Libertas,Libertas,18,8,6,4,32,21,22,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,5,S.S. Murata,Murata,18,7,6,5,30,24,20,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,6,S.S. Folgore/Falciano,Folgore Falciano,18,5,9,4,20,14,19,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,7,S.C. Faetano,Faetano,18,6,4,8,31,23,16,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,8,S.S. Virtus,Virtus,18,5,3,10,22,32,13,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,9,G.S. Dogana,Dogana,18,2,3,13,23,44,7,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,10,S.P. Cailungo,Cailungo,18,0,2,16,13,66,2,https://en.wikipedia.org/wiki/1989–90_Campionato_Sammarinese_di_Calcio
+1989/90,Fase regular,,1,SP La Fiorita (Montegiardino),La Fiorita,18,12,5,1,37,14,29,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,2,SP Tre Fiori (Fiorentino),Tre Fiori,18,7,11,0,30,21,25,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,3,SP Domagnano (Domagnano),Domagnano,18,8,7,3,25,18,23,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,4,SP Libertas (Borgo Maggiore),Libertas,18,8,6,4,32,21,22,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,5,SS Murata (Murata),Murata,18,7,6,5,30,24,20,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,6,SS Folgore Falciano (Falciano),Folgore Falciano,18,5,9,4,20,14,19,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,7,S. Calcio Faetano (Faetano),Faetano,18,6,4,8,31,23,16,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,8,SS Virtus (Acquaviva),Virtus,18,5,3,10,22,32,13,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,9,SGS Dogana (Dogana),Dogana,18,2,3,13,23,44,7,https://www.rsssf.org/tabless/sanm90.html
+1989/90,Fase regular,,10,SP Cailungo (Borgo Maggiore),Cailungo,18,0,2,16,13,66,2,https://www.rsssf.org/tabless/sanm90.html
+1990/91,Fase regular,,1,S.P. Tre Fiori,Tre Fiori,18,11,4,3,34,18,26,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,2,S.S. Montevito,Fiorentino,18,9,5,4,32,22,23,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,3,S.C. Faetano,Faetano,18,9,4,5,36,22,22,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,4,S.S. Folgore/Falciano,Folgore Falciano,18,8,6,4,23,17,22,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,5,S.P. Domagnano,Domagnano,18,8,5,5,35,19,21,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,6,S.S. Cosmos,Cosmos (San Marino),18,7,6,5,30,26,20,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,7,A.C. Libertas,Libertas,18,4,9,5,21,22,17,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,8,S.S. Murata,Murata,18,3,9,6,22,30,15,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,9,S.P. La Fiorita,La Fiorita,18,2,3,13,16,46,7,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,10,S.S. Virtus,Virtus,18,1,5,12,22,49,7,https://en.wikipedia.org/wiki/1990–91_Campionato_Sammarinese_di_Calcio
+1990/91,Fase regular,,1,SP Tre Fiori (Fiorentino),Tre Fiori,18,11,4,3,34,18,26,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,2,SS Montevito (Fiorentino),Fiorentino,18,9,5,4,32,22,23,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,3,S.Calcio Faetano (Faetano),Faetano,18,9,4,5,36,22,22,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,4,SS Folgore Falciano (Falciano),Folgore Falciano,18,8,6,4,23,17,22,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,5,SP Domagnano (Domagnano),Domagnano,18,8,5,5,35,19,21,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,6,SP Cosmos (Falciano),Cosmos (San Marino),18,7,6,5,30,26,20,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,7,SP Libertas (Borgo Maggiore),Libertas,18,4,9,5,21,22,17,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,8,SS Murata (Murata),Murata,18,3,9,6,22,30,15,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,9,SP La Fiorita (Montegiardino),La Fiorita,18,2,3,13,16,46,7,https://www.rsssf.org/tabless/sanm91.html
+1990/91,Fase regular,,10,SS Virtus (Acquaviva),Virtus,18,1,5,12,22,49,7,https://www.rsssf.org/tabless/sanm91.html
+1991/92,Fase regular,,1,S.S. Montevito,Fiorentino,18,10,5,3,28,22,25,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,2,S.P. Tre Fiori,Tre Fiori,18,8,7,3,27,14,23,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,3,A.C. Libertas,Libertas,18,8,4,6,23,20,20,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,4,S.P. Cailungo,Cailungo,18,7,6,5,26,25,20,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,5,S.S. Murata,Murata,18,7,5,6,21,22,19,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,6,S.P. Domagnano,Domagnano,18,6,6,6,29,23,18,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,7,S.S. Juvenes,Juvenes,18,5,6,7,28,23,16,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,8,S.C. Faetano,Faetano,18,5,5,8,22,25,15,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,9,S.S. Cosmos,Cosmos (San Marino),18,6,3,9,21,30,15,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,10,S.S. Folgore/Falciano,Folgore Falciano,18,1,7,10,12,33,9,https://en.wikipedia.org/wiki/1991–92_Campionato_Sammarinese_di_Calcio
+1991/92,Fase regular,,1,SS Montevito (Fiorentino),Fiorentino,18,10,5,3,28,22,25,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,2,SP Tre Fiori (Fiorentino),Tre Fiori,18,8,7,3,27,14,23,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,3,SP Libertas (Borgo Maggiore),Libertas,18,8,4,6,23,20,20,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,4,SP Cailungo (Borgo Maggiore),Cailungo,18,7,6,5,26,25,20,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,5,SS Murata (Murata),Murata,18,7,5,6,21,22,19,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,6,SP Domagnano (Domagnano),Domagnano,18,6,6,6,29,23,18,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,7,SS Juvenes (Serravalle),Juvenes,18,5,6,7,28,23,16,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,8,S.Calcio Faetano (Faetano),Faetano,18,5,5,8,22,25,15,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,9,SP Cosmos (Falciano),Cosmos (San Marino),18,6,3,9,21,30,15,https://www.rsssf.org/tabless/sanm92.html
+1991/92,Fase regular,,10,SS Folgore Falciano (Falciano),Folgore Falciano,18,1,7,10,12,33,9,https://www.rsssf.org/tabless/sanm92.html
+1992/93,Fase regular,,1,S.P. Tre Fiori,Tre Fiori,18,11,4,3,35,11,26,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,2,F.C. Domagnano,Domagnano,18,9,6,3,23,13,24,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,3,S.P. Cailungo,Cailungo,18,8,6,4,27,21,22,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,4,A.C. Libertas,Libertas,18,9,4,5,42,24,22,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,5,S.C. Faetano,Faetano,18,8,4,6,22,17,20,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,6,S.S. Montevito,Fiorentino,18,6,7,5,25,26,19,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,7,S.S. Murata,Murata,18,3,10,5,13,24,16,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,8,S.S. Juvenes,Juvenes,18,5,3,10,22,13,13,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,9,S.P. Tre Penne,Tre Penne,18,3,4,11,27,41,10,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,10,S.S. Virtus,Virtus,18,2,4,12,16,49,8,https://en.wikipedia.org/wiki/1992–93_Campionato_Sammarinese_di_Calcio
+1992/93,Fase regular,,1,Tre Fiori,Tre Fiori,18,11,4,3,35,11,26,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,2,Domagnano,Domagnano,18,9,6,3,23,13,24,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,3,Cailungo,Cailungo,18,8,6,4,27,21,22,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,4,Libertas,Libertas,18,9,4,5,42,24,22,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,5,Faetano,Faetano,18,8,4,6,22,17,20,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,6,Montevito,Fiorentino,18,6,7,5,25,26,19,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,7,Murata,Murata,18,3,10,5,13,24,16,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,8,Juvenes,Juvenes,18,5,3,10,22,13,13,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,9,Tre Penne,Tre Penne,18,3,4,11,27,41,10,https://www.rsssf.org/tabless/sanm93.html
+1992/93,Fase regular,,10,Virtus,Virtus,18,2,4,12,16,49,8,https://www.rsssf.org/tabless/sanm93.html
+1993/94,Fase regular,,1,S.P. Tre Fiori,Tre Fiori,18,11,5,2,44,17,27,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,2,S.C. Faetano,Faetano,18,9,6,3,19,15,24,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,3,F.C. Domagnano,Domagnano,18,8,6,4,25,12,22,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,4,S.S. Murata,Murata,18,7,6,5,23,23,20,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,5,S.S. Juvenes,Juvenes,18,7,4,7,21,17,18,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,6,A.C. Libertas,Libertas,18,5,6,7,25,26,16,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,7,S.S. Cosmos,Cosmos (San Marino),18,6,4,8,26,42,16,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,8,S.P. Cailungo,Cailungo,18,4,6,8,20,30,14,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,9,S.S. Folgore/Falciano,Folgore Falciano,18,3,6,9,13,23,12,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,10,S.S. Montevito,Fiorentino,18,1,9,8,16,27,11,https://en.wikipedia.org/wiki/1993–94_Campionato_Sammarinese_di_Calcio
+1993/94,Fase regular,,1,Tre Fiori,Tre Fiori,18,11,5,2,44,17,27,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,2,Faetano,Faetano,18,9,6,3,19,15,24,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,3,Domagnano,Domagnano,18,8,6,4,25,12,22,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,4,Murata,Murata,18,7,6,5,23,23,20,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,5,Juvenes,Juvenes,18,7,4,7,21,17,18,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,6,Libertas,Libertas,18,5,6,7,25,26,16,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,7,Cosmos,Cosmos (San Marino),18,6,4,8,26,42,16,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,8,Cailungo,Cailungo,18,4,6,8,20,30,14,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,9,Folgore,Folgore Falciano,18,3,6,9,13,23,12,https://www.rsssf.org/tabless/sanm94.html
+1993/94,Fase regular,,10,Montevito,Fiorentino,18,1,9,8,16,27,11,https://www.rsssf.org/tabless/sanm94.html
+1994/95,Fase regular,,1,S.P. Tre Fiori,Tre Fiori,18,12,2,4,36,15,26,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,2,S.S. Cosmos,Cosmos (San Marino),18,9,6,3,29,20,24,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,3,F.C. Domagnano,Domagnano,18,9,5,4,29,17,23,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,4,S.P. La Fiorita,La Fiorita,18,10,3,5,24,25,23,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,5,S.S. Murata,Murata,18,8,6,4,22,16,22,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,6,S.P. Cailungo,Cailungo,18,4,6,8,18,26,14,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,7,S.S. Virtus,Virtus,18,3,8,7,12,20,14,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,8,S.C. Faetano,Faetano,18,5,3,10,26,24,13,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,9,A.C. Libertas,Libertas,18,4,5,9,25,32,13,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,10,S.S. Juvenes,Juvenes,18,2,4,12,18,44,8,https://en.wikipedia.org/wiki/1994–95_Campionato_Sammarinese_di_Calcio
+1994/95,Fase regular,,1,Tre Fiori,Tre Fiori,18,12,2,4,36,15,26,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,2,Cosmos,Cosmos (San Marino),18,9,6,3,29,20,24,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,3,Domagnano,Domagnano,18,9,5,4,29,17,23,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,4,Fiorita,La Fiorita,18,10,3,5,24,25,23,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,5,Murata,Murata,18,8,6,4,22,16,22,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,6,Cailungo,Cailungo,18,4,6,8,18,26,14,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,7,Virtus,Virtus,18,3,8,7,12,20,14,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,8,Faetano,Faetano,18,5,3,10,26,24,13,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,9,Libertas,Libertas,18,4,5,9,25,32,13,https://www.rsssf.org/tabless/sanm95.html
+1994/95,Fase regular,,10,Juvenes,Juvenes,18,2,4,12,18,44,8,https://www.rsssf.org/tabless/sanm95.html
+1995/96,Fase regular,,1,S.S. Cosmos,Cosmos (San Marino),18,10,3,5,29,20,33,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,2,S.S. Murata,Murata,18,8,7,3,29,15,31,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,3,S.P. La Fiorita,La Fiorita,18,8,5,5,23,17,29,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,4,S.S. San Giovanni,San Giovanni,18,7,7,4,26,24,28,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,5,S.S. Folgore/Falciano,Folgore Falciano,18,7,6,5,22,18,27,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,6,F.C. Domagnano,Domagnano,18,7,5,6,22,16,26,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,7,S.P. Tre Fiori,Tre Fiori,18,8,2,8,23,25,26,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,8,S.S. Virtus,Virtus,18,5,6,7,22,26,21,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,9,S.P. Cailungo,Cailungo,18,3,6,9,20,32,15,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,10,S.C. Faetano,Faetano,18,3,1,14,16,39,10,https://en.wikipedia.org/wiki/1995–96_Campionato_Sammarinese_di_Calcio
+1995/96,Fase regular,,1,Societa Polisportiva Cosmos,Cosmos (San Marino),18,10,3,5,29,20,33,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,2,Societa Sportiva Murata,Murata,18,8,7,3,29,15,31,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,3,Societa Polisportiva La Fiorita,La Fiorita,18,8,5,5,23,17,29,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,4,Societa Sportiva San Giovanni,San Giovanni,18,7,7,4,26,24,28,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,5,Societa Sportiva Folgore Falciano,Folgore Falciano,18,7,6,5,22,18,27,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,6,Societa Polisportiva Domagnano,Domagnano,18,7,5,6,22,16,26,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,7,Societa Polisportiva Tre Fiori,Tre Fiori,18,8,2,8,23,25,26,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,8,Societa Sportiva Virtus,Virtus,18,5,6,7,22,26,21,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,9,Societa Polisportiva Cailungo,Cailungo,18,3,6,9,20,32,15,https://www.rsssf.org/tabless/sanm96.html
+1995/96,Fase regular,,10,Societa Calcio Faetano,Faetano,18,3,1,14,16,39,10,https://www.rsssf.org/tabless/sanm96.html
+1996/97,Fase de grupos,A,1,S.S. Folgore/Falciano,Folgore Falciano,22,15,3,4,42,24,48,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,2,S.P. La Fiorita,La Fiorita,22,11,5,6,37,17,38,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,3,S.P. Cailungo,Cailungo,22,9,8,5,38,19,35,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,4,S.P. Tre Penne,Tre Penne,22,9,8,5,25,20,35,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,5,S.P. Tre Fiori,Tre Fiori,22,8,10,4,42,24,34,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,6,S.S. Cosmos,Cosmos (San Marino),22,7,9,6,28,24,30,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,7,S.S. Juvenes,Juvenes,22,4,6,12,19,37,18,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,8,G.S. Dogana,Dogana,22,0,4,18,11,73,4,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,A,1,Folgore,Folgore Falciano,22,15,3,4,42,24,48,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,2,Fiorita,La Fiorita,22,11,5,6,37,17,38,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,3,Cailungo,Cailungo,22,9,8,5,38,19,35,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,4,Tre Penne,Tre Penne,22,9,8,5,25,20,35,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,5,Tre Fiori,Tre Fiori,22,8,10,4,42,24,34,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,6,Cosmos,Cosmos (San Marino),22,7,9,6,28,24,30,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,7,Juvenes,Juvenes,22,4,6,12,19,37,18,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,A,8,Dogana,Dogana,22,0,4,18,11,73,4,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,1,S.S. Virtus,Virtus,22,14,5,3,35,16,47,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,2,S.C. Faetano,Faetano,22,11,5,6,39,22,38,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,3,A.C. Libertas,Libertas,22,11,4,7,41,25,37,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,4,S.S. Murata,Murata,22,10,6,6,43,17,36,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,5,F.C. Domagnano,Domagnano,22,7,9,6,21,20,30,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,6,S.S. Pennarossa,Pennarossa,22,8,5,9,34,33,29,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,7,S.S. Montevito,Fiorentino,22,2,8,12,23,43,14,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,8,S.S. San Giovanni,San Giovanni,22,1,3,18,12,76,6,https://en.wikipedia.org/wiki/1996–97_Campionato_Sammarinese_di_Calcio
+1996/97,Fase de grupos,B,1,Virtus,Virtus,22,14,5,3,35,16,47,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,2,Faetano,Faetano,22,11,5,6,39,22,38,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,3,Libertas,Libertas,22,11,4,7,41,25,37,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,4,Murata,Murata,22,10,6,6,43,17,36,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,5,Domagnano,Domagnano,22,7,9,6,21,20,30,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,6,Pennarossa,Pennarossa,22,8,5,9,34,33,29,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,7,Montevito,Fiorentino,22,2,8,12,23,43,14,https://www.rsssf.org/tabless/sanm97.html
+1996/97,Fase de grupos,B,8,San Giovanni,San Giovanni,22,1,3,18,12,76,6,https://www.rsssf.org/tabless/sanm97.html
+1997/98,Fase de grupos,A,1,S.P. Tre Fiori,Tre Fiori,22,16,1,5,48,22,49,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,2,S.C. Faetano,Faetano,22,11,7,4,37,13,40,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,3,S.S. Folgore/Falciano,Folgore Falciano,22,11,7,4,24,16,40,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,4,S.S. Murata,Murata,22,11,4,7,55,32,37,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,5,S.S. San Giovanni,San Giovanni,22,8,7,7,32,29,31,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,6,S.S. Juvenes,Juvenes,22,5,6,11,25,36,21,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,7,S.S. Pennarossa,Pennarossa,22,4,7,11,31,46,19,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,8,S.P. Cailungo,Cailungo,22,2,4,16,19,54,10,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,A,1,Tre Fiori,Tre Fiori,22,16,1,5,48,22,49,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,2,Faetano,Faetano,22,11,7,4,37,13,40,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,3,Folgore,Folgore Falciano,22,11,7,4,24,16,40,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,4,Murata,Murata,22,11,4,7,55,32,37,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,5,San Giovanni,San Giovanni,22,8,7,7,32,29,31,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,6,Juvenes,Juvenes,22,5,6,11,25,36,21,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,7,Pennarossa,Pennarossa,22,4,7,11,31,46,19,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,A,8,Cailungo,Cailungo,22,2,4,16,19,54,10,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,1,S.S. Virtus,Virtus,22,15,3,4,52,20,48,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,2,S.S. Montevito,Fiorentino,22,11,5,6,34,30,38,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,3,S.P. Tre Penne,Tre Penne,22,10,7,5,41,30,37,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,4,S.S. Cosmos,Cosmos (San Marino),22,9,9,4,37,24,36,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,5,A.C. Libertas,Libertas,22,8,3,11,26,37,27,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,6,S.P. La Fiorita,La Fiorita,22,6,6,10,30,37,24,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,7,G.S. Dogana,Dogana,22,5,7,10,29,41,22,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,8,F.C. Domagnano,Domagnano,22,1,3,18,15,68,6,https://en.wikipedia.org/wiki/1997–98_Campionato_Sammarinese_di_Calcio
+1997/98,Fase de grupos,B,1,Virtus,Virtus,22,15,3,4,52,20,48,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,2,Montevito,Fiorentino,22,11,5,6,34,30,38,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,3,Tre Penne,Tre Penne,22,10,7,5,41,30,37,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,4,Cosmos,Cosmos (San Marino),22,9,9,4,37,24,36,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,5,Libertas,Libertas,22,8,3,11,26,37,27,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,6,Fiorita,La Fiorita,22,6,6,10,30,37,24,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,7,Dogana,Dogana,22,5,7,10,29,41,22,https://www.rsssf.org/tabless/sanm98.html
+1997/98,Fase de grupos,B,8,Domagnano,Domagnano,22,1,3,18,15,68,6,https://www.rsssf.org/tabless/sanm98.html
+1998/99,Fase de grupos,A,1,S.S. Folgore/Falciano,Folgore Falciano,22,12,7,3,52,30,43,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,2,F.C. Domagnano,Domagnano,22,12,6,4,44,28,42,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,3,S.S. Cosmos,Cosmos (San Marino),22,12,5,5,38,22,41,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,4,S.P. Tre Fiori,Tre Fiori,22,10,6,6,45,34,36,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,5,S.P. La Fiorita,La Fiorita,22,10,4,8,29,32,34,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,6,S.S. Pennarossa,Pennarossa,22,8,5,9,42,50,29,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,7,S.S. Montevito,Fiorentino,22,7,6,9,32,37,27,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,8,S.S. San Giovanni,San Giovanni,22,3,6,13,21,47,15,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,A,1,Folgore,Folgore Falciano,22,12,7,3,52,30,43,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,2,Domagnano,Domagnano,22,12,6,4,44,28,42,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,3,Cosmos,Cosmos (San Marino),22,12,5,5,38,22,41,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,4,Tre Fiori,Tre Fiori,22,10,6,6,45,34,36,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,5,Fiorita,La Fiorita,22,10,4,8,29,32,34,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,6,Pennarossa,Pennarossa,22,8,5,9,42,50,29,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,7,Montevito,Fiorentino,22,7,6,9,32,37,27,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,A,8,San Giovanni,San Giovanni,22,3,6,12,21,47,15,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,1,S.S. Murata,Murata,22,17,2,3,61,34,53,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,2,S.P. Tre Penne,Tre Penne,22,11,6,5,51,41,39,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,3,S.C. Faetano,Faetano,22,11,5,6,32,16,38,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,4,S.S. Virtus,Virtus,22,8,4,10,46,37,28,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,5,G.S. Dogana,Dogana,22,5,6,11,21,33,21,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,6,S.S. Juvenes,Juvenes,22,4,5,13,20,40,17,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,7,A.C. Libertas,Libertas,22,2,6,14,25,57,12,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,8,S.P. Cailungo,Cailungo,22,2,5,15,22,43,11,https://en.wikipedia.org/wiki/1998–99_Campionato_Sammarinese_di_Calcio
+1998/99,Fase de grupos,B,1,Murata,Murata,22,17,2,3,61,34,53,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,2,Tre Penne,Tre Penne,22,11,6,5,51,41,39,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,3,Faetano,Faetano,22,11,5,6,32,16,38,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,4,Virtus,Virtus,22,8,4,10,46,37,28,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,5,Dogana,Dogana,22,5,6,11,21,33,21,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,6,Juvenes,Juvenes,22,4,5,13,20,40,17,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,7,Libertas,Libertas,22,2,6,14,25,57,12,https://www.rsssf.org/tabless/sanm99.html
+1998/99,Fase de grupos,B,8,Cailungo,Cailungo,22,2,5,15,22,43,11,https://www.rsssf.org/tabless/sanm99.html
+1999/00,Fase de grupos,A,1,S.S. Folgore/Falciano,Folgore Falciano,22,15,3,4,53,24,48,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,2,S.P. Cailungo,Cailungo,22,14,4,4,40,21,46,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,3,S.S. Virtus,Virtus,22,13,5,4,47,24,44,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,4,S.S. Cosmos,Cosmos (San Marino),22,10,9,3,40,14,39,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,5,S.S. Pennarossa,Pennarossa,22,8,5,9,30,40,29,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,6,S.P. Tre Penne,Tre Penne,22,7,3,12,39,58,24,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,7,S.S. Juvenes,Juvenes,22,2,6,14,24,61,12,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,8,S.P. La Fiorita,La Fiorita,22,2,4,16,17,50,10,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,A,1,Folgore,Folgore Falciano,22,15,3,4,53,24,48,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,2,Cailungo,Cailungo,22,14,4,4,40,21,46,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,3,Virtus,Virtus,22,13,5,4,47,24,44,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,4,Cosmos,Cosmos (San Marino),22,10,9,3,40,14,39,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,5,Pennarossa,Pennarossa,22,8,5,9,30,40,29,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,6,Tre Penne,Tre Penne,22,7,3,12,39,58,24,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,7,Juvenes,Juvenes,22,2,6,14,24,61,12,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,A,8,Fiorita,La Fiorita,22,2,4,16,17,50,10,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,1,F.C. Domagnano,Domagnano,22,12,6,4,59,27,42,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,2,S.P. Tre Fiori,Tre Fiori,22,11,6,5,55,38,39,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,3,A.C. Libertas,Libertas,22,11,4,7,38,34,37,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,4,S.C. Faetano,Faetano,22,8,7,7,30,25,31,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,5,S.S. Murata,Murata,22,9,4,9,49,49,31,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,6,G.S. Dogana,Dogana,22,5,6,11,19,33,21,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,7,S.S. Montevito,Fiorentino,22,6,3,13,27,46,21,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,8,S.S. San Giovanni,San Giovanni,22,3,5,14,21,44,14,https://en.wikipedia.org/wiki/1999–2000_Campionato_Sammarinese_di_Calcio
+1999/00,Fase de grupos,B,1,Domagnano,Domagnano,22,12,6,4,59,27,42,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,2,Tre Fiori,Tre Fiori,22,11,6,5,55,38,39,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,3,Libertas,Libertas,22,11,4,7,38,34,37,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,4,Faetano,Faetano,22,8,7,7,30,25,31,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,5,Murata,Murata,22,9,4,9,49,49,31,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,6,Dogana,Dogana,22,5,6,11,19,33,21,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,7,Montevito,Fiorentino,22,6,3,13,27,46,21,https://www.rsssf.org/tabless/sanm00.html
+1999/00,Fase de grupos,B,8,San Giovanni,San Giovanni,22,3,5,14,21,44,14,https://www.rsssf.org/tabless/sanm00.html
+2000/01,Fase de grupos,A,1,Cosmos,Cosmos (San Marino),21,12,4,5,38,18,40,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,2,Faetano,Faetano,21,10,6,5,38,26,36,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,3,Tre Penne,Tre Penne,21,10,5,6,36,27,35,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,4,Domagnano,Domagnano,21,8,8,5,36,27,32,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,5,Cailungo,Cailungo,21,7,5,9,34,27,26,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,6,Libertas,Libertas,21,7,5,9,46,47,26,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,7,Montevito,Fiorentino,21,7,5,9,21,38,26,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,8,La Fiorita,La Fiorita,21,2,6,13,24,51,12,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,A,1,Cosmos,Cosmos (San Marino),21,12,4,5,38,18,40,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,2,Faetano,Faetano,21,10,6,5,38,26,36,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,3,Tre Penne,Tre Penne,21,10,5,6,36,27,35,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,4,Domagnano,Domagnano,21,8,8,5,36,27,32,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,5,Cailungo,Cailungo,21,7,5,9,34,27,26,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,6,Libertas,Libertas,21,7,5,9,46,47,26,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,7,Montevito,Fiorentino,21,7,5,9,21,38,26,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,A,8,Fiorita,La Fiorita,21,2,6,13,24,51,12,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,1,Virtus,Virtus,20,12,6,2,45,23,42,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,2,Murata,Murata,20,10,5,5,25,22,35,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,3,Folgore/Falciano,Folgore Falciano,20,9,6,5,34,19,33,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,4,Pennarossa,Pennarossa,20,9,4,7,39,30,31,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,5,San Giovanni,San Giovanni,20,7,7,6,27,32,28,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,6,Tre Fiori,Tre Fiori,20,2,4,14,25,50,10,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,7,Juvenes/Dogana,Juvenes/Dogana,20,2,4,14,15,46,10,https://en.wikipedia.org/wiki/2000–01_Campionato_Sammarinese_di_Calcio
+2000/01,Fase de grupos,B,1,Virtus,Virtus,20,12,6,2,45,23,42,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,2,Murata,Murata,20,10,5,5,25,22,35,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,3,Folgore,Folgore Falciano,20,9,6,5,34,19,33,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,4,Pennarossa,Pennarossa,20,9,4,7,39,30,31,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,5,San Giovanni,San Giovanni,20,7,7,6,27,32,28,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,6,Tre Fiori,Tre Fiori,20,2,4,14,25,50,10,https://www.rsssf.org/tabless/sanm01.html
+2000/01,Fase de grupos,B,7,Juvenes/Dogana,Juvenes/Dogana,20,2,4,14,15,46,10,https://www.rsssf.org/tabless/sanm01.html
+2001/02,Fase de grupos,A,1,Cailungo,Cailungo,21,11,7,3,31,18,40,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,2,Domagnano,Domagnano,21,10,6,5,36,27,36,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,3,Faetano,Faetano,21,10,5,6,27,22,35,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,4,Virtus,Virtus,21,10,5,6,40,24,35,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,5,Folgore/Falciano,Folgore Falciano,21,8,4,9,37,37,28,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,6,San Giovanni,San Giovanni,21,6,6,9,27,35,24,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,7,La Fiorita,La Fiorita,21,1,6,14,12,42,9,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,8,Juvenes/Dogana,Juvenes/Dogana,21,0,3,18,13,59,3,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,A,1,Cailungo,Cailungo,21,11,7,3,31,18,40,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,2,Domagnano,Domagnano,21,10,6,5,36,27,36,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,3,Faetano,Faetano,21,10,5,6,27,22,35,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,4,Virtus,Virtus,21,10,5,6,40,24,35,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,5,Folgore,Folgore Falciano,21,8,4,9,37,37,28,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,6,San Giovanni,San Giovanni,21,6,6,9,27,35,24,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,7,Fiorita,La Fiorita,21,1,6,14,12,42,9,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,A,8,Juvenes/Dogana,Juvenes/Dogana,21,0,3,18,13,59,3,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,1,Cosmos,Cosmos (San Marino),20,15,4,1,46,16,49,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,2,Pennarossa,Pennarossa,20,14,4,2,41,19,46,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,3,Libertas,Libertas,20,13,3,4,38,18,42,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,4,Murata,Murata,20,10,3,7,40,27,33,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,5,Tre Fiori,Tre Fiori,20,5,3,12,21,30,18,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,6,Montevito,Fiorentino,20,4,6,10,27,38,18,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,7,Tre Penne,Tre Penne,20,1,7,12,16,40,10,https://en.wikipedia.org/wiki/2001–02_Campionato_Sammarinese_di_Calcio
+2001/02,Fase de grupos,B,1,Cosmos,Cosmos (San Marino),20,15,4,1,46,16,49,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,2,Pennarossa,Pennarossa,20,14,4,2,41,19,46,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,3,Libertas,Libertas,20,13,3,4,38,18,42,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,4,Murata,Murata,20,10,3,7,40,27,33,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,5,Tre Fiori,Tre Fiori,20,5,3,12,21,30,18,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,6,Montevito,Fiorentino,20,4,6,10,27,38,18,https://www.rsssf.org/tabless/sanm02.html
+2001/02,Fase de grupos,B,7,Tre Penne,Tre Penne,20,1,7,12,16,40,10,https://www.rsssf.org/tabless/sanm02.html
+2002/03,Fase de grupos,A,1,Pennarossa,Pennarossa,20,12,4,4,48,22,40,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,2,Murata,Murata,20,11,6,3,41,25,39,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,3,Cailungo,Cailungo,20,10,8,2,40,19,38,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,4,Faetano,Faetano,20,10,6,4,31,19,36,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,5,Folgore/Falciano,Folgore Falciano,20,6,7,7,24,27,25,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,6,Montevito,Fiorentino,20,1,6,13,21,48,9,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,7,La Fiorita,La Fiorita,20,2,1,17,11,54,7,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,A,1,Pennarossa (Chiesanuova),Pennarossa,20,12,4,4,48,22,40,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,A,2,SS Murata,Murata,20,11,6,3,41,25,39,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,A,3,SP Cailungo,Cailungo,20,10,8,2,40,19,38,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,A,4,SC Faetano,Faetano,20,10,6,4,31,19,36,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,A,5,SS Folgore/Falciano,Folgore Falciano,20,6,7,7,24,27,25,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,A,6,Montevito (Fiorentino),Fiorentino,20,1,6,13,21,48,9,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,A,7,SP La Fiorita (Montegiardino),La Fiorita,20,2,1,17,11,54,7,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,1,Domagnano,Domagnano,21,11,6,4,32,18,39,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,2,Libertas,Libertas,21,10,4,7,32,22,34,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,3,Virtus,Virtus,21,8,8,5,32,27,32,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,4,Tre Penne,Tre Penne,21,7,9,5,30,27,30,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,5,Cosmos,Cosmos (San Marino),21,5,10,6,29,38,25,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,6,Juvenes/Dogana,Juvenes/Dogana,21,4,11,6,23,28,23,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,7,Tre Fiori,Tre Fiori,21,4,8,9,25,32,20,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,8,San Giovanni,San Giovanni,21,4,4,13,24,37,16,https://en.wikipedia.org/wiki/2002–03_Campionato_Sammarinese_di_Calcio
+2002/03,Fase de grupos,B,1,SP Domagnano,Domagnano,21,11,6,4,32,18,39,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,2,SP Libertas (Borgo Maggiore),Libertas,21,10,4,7,32,22,34,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,3,Virtus (Acquaviva),Virtus,21,8,8,5,32,27,32,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,4,SP Tre Penne (San Marino),Tre Penne,21,7,9,5,30,27,30,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,5,Cosmos (Serravalle),Cosmos (San Marino),21,5,10,6,29,38,25,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,6,Juvenes/Dogana,Juvenes/Dogana,21,4,11,6,23,28,23,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,7,Tre Fiori (Fiorentino),Tre Fiori,21,4,8,9,25,32,20,https://www.rsssf.org/tabless/sanm03.html
+2002/03,Fase de grupos,B,8,SS San Giovanni,San Giovanni,21,4,4,13,24,37,16,https://www.rsssf.org/tabless/sanm03.html
+2003/04,Fase de grupos,A,1,Pennarossa,Pennarossa,21,14,4,3,41,20,46,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,2,Juvenes/Dogana,Juvenes/Dogana,21,13,5,3,49,18,44,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,3,Cailungo,Cailungo,21,13,1,7,43,22,40,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,4,Libertas,Libertas,21,9,6,6,29,20,33,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,5,Tre Penne,Tre Penne,21,7,2,12,22,35,23,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,6,San Giovanni,San Giovanni,21,5,7,9,23,37,22,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,7,La Fiorita,La Fiorita,21,5,6,10,24,33,21,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,8,Folgore/Falciano,Folgore Falciano,21,1,4,16,15,58,7,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,A,1,Pennarossa (Chiesanuova),Pennarossa,21,14,4,3,41,20,46,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,2,Juvenes/Dogana,Juvenes/Dogana,21,13,5,3,49,18,44,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,3,SP Cailungo,Cailungo,21,13,1,7,43,22,40,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,4,SP Libertas (Borgo Maggiore),Libertas,21,9,6,6,29,20,33,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,5,SP Tre Penne (San Marino),Tre Penne,21,7,2,12,22,35,23,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,6,SS San Giovanni,San Giovanni,21,5,7,9,23,37,22,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,7,SP La Fiorita (Montegiardino),La Fiorita,21,5,6,10,24,33,21,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,A,8,SS Folgore/Falciano,Folgore Falciano,21,1,4,16,15,58,7,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,1,Domagnano,Domagnano,20,12,5,3,39,23,41,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,2,Murata,Murata,20,12,5,3,32,14,41,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,3,Virtus,Virtus,20,11,5,4,48,24,38,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,4,Tre Fiori,Tre Fiori,20,10,5,5,35,20,35,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,5,Faetano,Faetano,20,5,6,9,23,28,21,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,6,Cosmos,Cosmos (San Marino),20,3,2,15,15,48,11,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,7,Montevito,Fiorentino,20,1,3,16,16,54,6,https://en.wikipedia.org/wiki/2003–04_Campionato_Sammarinese_di_Calcio
+2003/04,Fase de grupos,B,1,SP Domagnano,Domagnano,20,12,5,3,39,23,41,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,2,SS Murata,Murata,20,12,5,3,32,14,41,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,3,Virtus (Acquaviva),Virtus,20,11,5,4,48,24,38,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,4,Tre Fiori (Fiorentino),Tre Fiori,20,10,5,5,35,20,35,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,5,SC Faetano,Faetano,20,5,6,9,23,28,21,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,6,Cosmos (Serravalle),Cosmos (San Marino),20,3,2,15,15,48,11,https://www.rsssf.org/tabless/sanm04.html
+2003/04,Fase de grupos,B,7,Montevito (Fiorentino),Fiorentino,20,1,3,16,16,54,6,https://www.rsssf.org/tabless/sanm04.html
+2004/05,Fase de grupos,A,1,Tre Penne,Tre Penne,20,14,2,4,43,23,44,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,2,Murata,Murata,20,11,6,3,39,23,39,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,3,Tre Fiori,Tre Fiori,20,10,4,6,38,24,34,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,4,Pennarossa,Pennarossa,20,9,7,4,40,26,34,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,5,La Fiorita,La Fiorita,20,6,7,7,27,28,25,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,6,Cailungo,Cailungo,20,4,5,11,27,42,17,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,7,Cosmos,Cosmos (San Marino),20,1,2,17,16,71,5,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,A,1,SP Tre Penne (San Marino),Tre Penne,20,14,2,4,43,23,44,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,A,2,SS Murata,Murata,20,11,6,3,39,23,39,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,A,3,Tre Fiori (Fiorentino),Tre Fiori,20,10,4,6,38,24,34,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,A,4,Pennarossa (Chiesanuova),Pennarossa,20,9,7,4,40,26,34,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,A,5,SP La Fiorita (Montegiardino),La Fiorita,20,6,7,7,27,28,25,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,A,6,SP Cailungo,Cailungo,20,4,5,11,27,42,17,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,A,7,Cosmos (Serravalle),Cosmos (San Marino),20,1,2,17,16,71,5,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,1,Libertas,Libertas,21,15,3,3,46,22,48,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,2,Domagnano,Domagnano,21,11,7,3,50,25,40,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,3,Virtus,Virtus,21,11,4,6,37,22,37,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,4,Faetano,Faetano,21,9,6,6,42,27,33,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,5,Juvenes/Dogana,Juvenes/Dogana,21,9,6,6,35,22,33,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,6,Folgore/Falciano,Folgore Falciano,21,4,6,11,26,40,18,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,7,Montevito,Fiorentino,21,3,6,12,22,40,15,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,8,San Giovanni,San Giovanni,21,1,1,19,16,69,4,https://en.wikipedia.org/wiki/2004–05_Campionato_Sammarinese_di_Calcio
+2004/05,Fase de grupos,B,1,SP Libertas (Borgo Maggiore),Libertas,21,15,3,3,46,22,48,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,2,SP Domagnano,Domagnano,21,11,7,3,50,25,40,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,3,Virtus (Acquaviva),Virtus,21,11,4,6,37,22,37,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,4,SC Faetano,Faetano,21,9,6,6,42,27,33,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,5,Juvenes/Dogana,Juvenes/Dogana,21,9,6,6,35,22,33,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,6,SS Folgore/Falciano,Folgore Falciano,21,4,6,11,26,40,18,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,7,Montevito (Fiorentino),Fiorentino,21,3,6,12,22,40,15,https://www.rsssf.org/tabless/sanm05.html
+2004/05,Fase de grupos,B,8,SS San Giovanni,San Giovanni,21,1,1,19,16,69,4,https://www.rsssf.org/tabless/sanm05.html
+2005/06,Fase de grupos,A,1,Tre Fiori,Tre Fiori,21,14,5,2,37,12,47,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,2,Domagnano,Domagnano,21,12,6,3,52,23,42,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,3,Tre Penne,Tre Penne,21,11,6,4,27,15,39,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,4,Folgore/Falciano,Folgore Falciano,21,9,4,8,22,25,31,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,5,La Fiorita,La Fiorita,21,7,7,7,31,35,28,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,6,Faetano,Faetano,21,6,3,12,32,40,21,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,7,Cosmos,Cosmos (San Marino),21,5,5,11,13,22,20,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,8,San Giovanni,San Giovanni,21,1,2,18,13,60,5,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,A,1,Tre Fiori (Fiorentino),Tre Fiori,21,14,5,2,37,12,47,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,2,SP Domagnano,Domagnano,21,12,6,3,52,23,42,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,3,SP Tre Penne (San Marino),Tre Penne,21,11,6,4,27,15,39,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,4,SS Folgore/Falciano,Folgore Falciano,21,9,4,8,22,25,31,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,5,SP La Fiorita (Montegiardino),La Fiorita,21,7,7,7,31,35,28,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,6,SC Faetano,Faetano,21,6,3,12,32,40,21,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,7,Cosmos (Serravalle),Cosmos (San Marino),21,5,5,11,13,22,20,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,A,8,SS San Giovanni,San Giovanni,21,1,2,18,13,60,5,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,1,Murata,Murata,20,15,4,1,49,20,49,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,2,Pennarossa,Pennarossa,20,12,6,2,38,19,42,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,3,Libertas,Libertas,20,10,3,7,42,22,33,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,4,Virtus,Virtus,20,7,4,9,23,33,25,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,5,Juvenes/Dogana,Juvenes/Dogana,20,3,8,9,27,44,17,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,6,Cailungo,Cailungo,20,4,4,12,11,25,16,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,7,Fiorentino,Fiorentino,20,3,3,14,30,52,12,https://en.wikipedia.org/wiki/2005–06_Campionato_Sammarinese_di_Calcio
+2005/06,Fase de grupos,B,1,SS Murata,Murata,20,15,4,1,49,20,49,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,2,Pennarossa (Chiesanuova),Pennarossa,20,12,6,2,38,19,42,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,3,SP Libertas (Borgo Maggiore),Libertas,20,10,3,7,42,22,33,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,4,Virtus (Acquaviva),Virtus,20,7,4,9,23,33,25,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,5,Juvenes/Dogana,Juvenes/Dogana,20,3,8,9,27,44,17,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,6,SP Cailungo,Cailungo,20,4,4,12,11,25,16,https://www.rsssf.org/tabless/sanm06.html
+2005/06,Fase de grupos,B,7,Fiorentino,Fiorentino,20,3,3,14,30,52,12,https://www.rsssf.org/tabless/sanm06.html
+2006/07,Fase de grupos,A,1,Tre Fiori,Tre Fiori,20,16,1,3,45,17,49,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,2,La Fiorita,La Fiorita,20,11,3,6,38,23,36,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,3,Pennarossa,Pennarossa,20,10,4,6,30,24,34,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,4,Virtus,Virtus,20,9,3,8,35,30,30,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,5,Tre Penne,Tre Penne,20,9,3,8,30,26,30,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,6,Cosmos,Cosmos (San Marino),20,6,4,10,34,42,22,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,7,Cailungo,Cailungo,20,2,6,12,19,42,12,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,A,1,Tre Fiori (Fiorentino),Tre Fiori,20,16,1,3,45,17,49,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,A,2,SP La Fiorita (Montegiardino),La Fiorita,20,11,3,6,38,23,36,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,A,3,Pennarossa (Chiesanuova),Pennarossa,20,10,4,6,30,24,34,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,A,4,Virtus (Acquaviva),Virtus,20,9,3,8,35,30,30,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,A,5,SP Tre Penne (San Marino),Tre Penne,20,9,3,8,30,26,30,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,A,6,Cosmos (Serravalle),Cosmos (San Marino),20,6,4,10,34,42,22,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,A,7,SP Cailungo,Cailungo,20,2,6,12,19,42,12,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,1,Libertas,Libertas,21,14,1,6,57,26,43,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,2,Domagnano,Domagnano,21,12,6,3,42,20,42,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,3,Murata,Murata,21,11,5,5,45,21,38,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,4,Folgore/Falciano,Folgore Falciano,21,9,6,6,32,32,33,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,5,Faetano,Faetano,21,7,3,11,27,46,24,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,6,Juvenes/Dogana,Juvenes/Dogana,21,6,5,10,28,39,23,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,7,San Giovanni,San Giovanni,21,4,1,16,27,61,13,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,8,Fiorentino,Fiorentino,21,1,3,17,23,63,6,https://en.wikipedia.org/wiki/2006–07_Campionato_Sammarinese_di_Calcio
+2006/07,Fase de grupos,B,1,SP Libertas (Borgo Maggiore),Libertas,21,14,1,6,57,26,43,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,2,SP Domagnano,Domagnano,21,12,6,3,42,20,42,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,3,SS Murata,Murata,21,11,5,5,45,21,38,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,4,SS Folgore/Falciano,Folgore Falciano,21,9,6,6,32,32,33,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,5,SC Faetano,Faetano,21,7,3,11,27,46,24,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,6,Juvenes/Dogana,Juvenes/Dogana,21,6,5,10,28,39,23,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,7,SS San Giovanni,San Giovanni,21,4,1,16,27,61,13,https://www.rsssf.org/tabless/sanm07.html
+2006/07,Fase de grupos,B,8,Fiorentino,Fiorentino,21,1,3,17,23,63,6,https://www.rsssf.org/tabless/sanm07.html
+2007/08,Fase de grupos,A,1,Tre Penne,Tre Penne,21,13,5,3,51,22,44,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,2,Tre Fiori,Tre Fiori,21,10,6,5,35,26,36,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,21,10,6,5,31,18,36,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,4,Cailungo,Cailungo,21,10,6,5,37,24,36,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,5,Pennarossa,Pennarossa,21,7,4,10,33,42,25,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,6,Folgore/Falciano,Folgore Falciano,21,6,4,11,21,37,22,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,7,Domagnano,Domagnano,21,4,5,12,36,54,17,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,8,Fiorentino,Fiorentino,21,1,1,19,17,60,4,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,A,1,SP Tre Penne (San Marino),Tre Penne,21,13,5,3,51,22,43,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,2,Tre Fiori (Fiorentino),Tre Fiori,21,10,6,5,35,26,36,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,21,10,6,5,31,18,36,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,4,SP Cailungo,Cailungo,21,10,6,5,37,24,36,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,5,Pennarossa (Chiesanuova),Pennarossa,21,7,4,10,33,42,25,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,6,SS Folgore/Falciano,Folgore Falciano,21,6,4,11,21,37,22,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,7,SP Domagnano,Domagnano,21,4,5,12,36,54,17,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,A,8,Fiorentino,Fiorentino,21,1,1,19,17,60,4,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,1,Murata,Murata,20,12,7,1,46,15,43,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,2,La Fiorita,La Fiorita,20,12,6,2,39,24,42,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,3,Faetano,Faetano,20,11,4,5,45,18,37,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,4,Virtus,Virtus,20,9,7,4,34,23,34,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,5,Cosmos,Cosmos (San Marino),20,6,5,9,21,33,23,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,6,Libertas,Libertas,20,5,6,9,27,36,21,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,7,San Giovanni,San Giovanni,17,1,2,14,15,56,5,https://en.wikipedia.org/wiki/2007–08_Campionato_Sammarinese_di_Calcio
+2007/08,Fase de grupos,B,1,SS Murata,Murata,20,12,7,1,46,15,43,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,2,SP La Fiorita (Montegiardino),La Fiorita,20,12,6,2,39,24,42,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,3,SC Faetano,Faetano,20,11,4,5,45,18,37,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,4,Virtus (Acquaviva),Virtus,20,9,7,4,34,23,34,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,5,Cosmos (Serravalle),Cosmos (San Marino),20,6,5,9,21,33,23,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,6,SP Libertas (Borgo Maggiore),Libertas,20,5,6,9,27,36,21,https://www.rsssf.org/tabless/sanm08.html
+2007/08,Fase de grupos,B,7,SS San Giovanni,San Giovanni,20,1,2,17,15,56,5,https://www.rsssf.org/tabless/sanm08.html
+2008/09,Fase de grupos,A,1,Virtus,Virtus,20,10,5,5,34,22,35,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,2,Tre Penne,Tre Penne,20,9,8,3,35,24,35,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,20,9,7,4,25,13,34,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,4,Pennarossa,Pennarossa,20,10,4,6,35,24,34,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,5,La Fiorita,La Fiorita,20,9,4,7,35,28,31,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,6,Libertas,Libertas,20,8,4,8,30,31,28,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,7,Domagnano,Domagnano,20,5,2,13,23,38,17,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,A,1,Virtus (Acquaviva),Virtus,20,10,5,5,34,22,35,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,A,2,SP Tre Penne (San Marino),Tre Penne,20,9,8,3,35,24,35,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,20,9,7,4,25,13,34,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,A,4,Pennarossa (Chiesanuova),Pennarossa,20,10,4,6,35,24,34,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,A,5,SP La Fiorita (Montegiardino),La Fiorita,20,9,4,7,35,28,31,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,A,6,SP Libertas (Borgo Maggiore),Libertas,20,8,4,8,30,31,28,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,A,7,SP Domagnano,Domagnano,20,5,2,13,23,38,17,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,1,Tre Fiori,Tre Fiori,21,14,5,2,53,20,47,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,2,Murata,Murata,21,11,5,5,38,20,38,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,3,Faetano,Faetano,21,9,7,5,39,34,34,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,4,Cosmos,Cosmos (San Marino),21,11,1,9,44,37,34,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,5,Folgore,Folgore Falciano,21,6,6,9,28,30,24,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,6,Cailungo,Cailungo,21,6,5,10,23,30,23,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,7,Fiorentino,Fiorentino,21,3,2,16,21,61,11,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,8,San Giovanni,San Giovanni,21,0,3,18,19,70,3,https://en.wikipedia.org/wiki/2008–09_Campionato_Sammarinese_di_Calcio
+2008/09,Fase de grupos,B,1,Tre Fiori (Fiorentino),Tre Fiori,21,14,5,2,53,20,47,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,2,SS Murata,Murata,21,11,5,5,38,20,38,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,3,SC Faetano,Faetano,21,9,7,5,39,34,34,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,4,Cosmos (Serravalle),Cosmos (San Marino),21,11,1,9,44,37,34,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,5,SS Folgore/Falciano,Folgore Falciano,21,6,6,9,28,30,24,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,6,SP Cailungo,Cailungo,21,6,5,10,23,30,23,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,7,Fiorentino,Fiorentino,21,3,2,16,21,61,11,https://www.rsssf.org/tabless/sanm09.html
+2008/09,Fase de grupos,B,8,SS San Giovanni,San Giovanni,21,0,3,18,19,70,3,https://www.rsssf.org/tabless/sanm09.html
+2009/10,Fase de grupos,A,1,Cosmos,Cosmos (San Marino),21,11,5,5,32,24,38,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,2,Domagnano,Domagnano,21,10,7,4,32,21,37,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,21,10,6,5,34,20,36,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,4,Murata,Murata,21,9,6,6,35,21,33,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,5,La Fiorita,La Fiorita,21,8,8,5,33,30,32,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,6,Virtus,Virtus,21,7,5,9,27,29,26,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,7,Cailungo,Cailungo,21,2,3,16,12,43,9,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,8,San Giovanni,San Giovanni,21,1,5,15,18,50,8,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,A,1,Cosmos (Serravalle),Cosmos (San Marino),21,11,5,5,32,24,38,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,2,SP Domagnano,Domagnano,21,10,7,4,32,21,37,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,21,10,6,5,34,20,36,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,4,SS Murata,Murata,21,9,6,6,35,21,33,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,5,SP La Fiorita (Montegiardino),La Fiorita,21,8,8,5,33,30,32,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,6,Virtus (Acquaviva),Virtus,21,7,5,9,27,29,26,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,7,SP Cailungo,Cailungo,21,2,3,16,12,43,9,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,A,8,SS San Giovanni,San Giovanni,21,1,5,15,18,50,8,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,1,Tre Penne,Tre Penne,20,15,3,2,55,22,48,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,2,Faetano,Faetano,20,12,4,4,41,20,40,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,3,Tre Fiori,Tre Fiori,20,11,5,4,26,14,38,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,4,Pennarossa,Pennarossa,20,9,7,4,30,25,34,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,5,Libertas,Libertas,20,3,10,7,22,29,19,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,6,Fiorentino,Fiorentino,20,4,1,15,17,45,13,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,7,Folgore,Folgore Falciano,20,2,5,13,21,42,11,https://en.wikipedia.org/wiki/2009–10_Campionato_Sammarinese_di_Calcio
+2009/10,Fase de grupos,B,1,SP Tre Penne (San Marino),Tre Penne,20,15,3,2,55,22,48,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,2,SC Faetano,Faetano,20,12,4,4,41,20,40,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,3,Tre Fiori (Fiorentino),Tre Fiori,20,11,5,4,26,14,38,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,4,Pennarossa (Chiesanuova),Pennarossa,20,9,7,4,30,25,34,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,5,SP Libertas (Borgo Maggiore),Libertas,20,3,10,7,22,29,19,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,6,Fiorentino,Fiorentino,20,4,1,15,17,45,13,https://www.rsssf.org/tabless/sanm2010.html
+2009/10,Fase de grupos,B,7,SS Folgore/Falciano,Folgore Falciano,20,2,5,13,21,42,11,https://www.rsssf.org/tabless/sanm2010.html
+2010/11,Fase de grupos,A,1,Pennarossa,Pennarossa,20,13,3,4,31,15,42,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,2,La Fiorita,La Fiorita,20,10,6,4,44,28,36,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,3,Cosmos,Cosmos (San Marino),20,11,3,6,22,22,36,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,4,Juvenes/Dogana,Juvenes/Dogana,20,8,5,7,37,31,29,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,5,Faetano,Faetano,20,7,3,10,30,33,24,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,6,Fiorentino,Fiorentino,20,5,4,11,22,37,19,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,7,Cailungo,Cailungo,20,2,4,14,17,40,10,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,A,1,Pennarossa (Chiesanuova),Pennarossa,20,13,3,4,31,15,42,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,A,2,SP La Fiorita (Montegiardino),La Fiorita,20,10,6,4,44,28,36,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,A,3,Cosmos (Serravalle),Cosmos (San Marino),20,11,3,6,22,22,36,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,A,4,Juvenes/Dogana,Juvenes/Dogana,20,8,5,7,37,31,29,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,A,5,SC Faetano,Faetano,20,7,3,10,30,33,24,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,A,6,Fiorentino,Fiorentino,20,5,4,11,22,37,19,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,A,7,SP Cailungo,Cailungo,20,2,4,14,17,40,10,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,1,Tre Fiori,Tre Fiori,21,11,6,4,41,26,39,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,2,Libertas,Libertas,21,10,7,4,26,13,37,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,3,Tre Penne,Tre Penne,21,10,6,5,32,19,36,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,4,Murata,Murata,21,9,8,4,34,19,35,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,5,Virtus,Virtus,21,8,6,7,32,32,30,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,6,San Giovanni,San Giovanni,21,9,2,10,29,34,29,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,7,Folgore,Folgore Falciano,21,3,4,14,21,44,13,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,8,Domagnano,Domagnano,21,0,9,12,17,42,9,https://en.wikipedia.org/wiki/2010–11_Campionato_Sammarinese_di_Calcio
+2010/11,Fase de grupos,B,1,Tre Fiori (Fiorentino),Tre Fiori,21,11,6,4,41,26,39,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,2,SP Libertas (Borgo Maggiore),Libertas,21,10,7,4,26,13,37,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,3,SP Tre Penne (San Marino),Tre Penne,21,10,6,5,32,19,36,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,4,SS Murata,Murata,21,9,8,4,34,19,35,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,5,Virtus (Acquaviva),Virtus,21,8,6,7,32,32,30,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,6,SS San Giovanni,San Giovanni,21,9,2,10,29,34,29,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,7,SS Folgore/Falciano,Folgore Falciano,21,3,4,14,21,44,13,https://www.rsssf.org/tabless/sanm2011.html
+2010/11,Fase de grupos,B,8,SP Domagnano,Domagnano,21,0,9,12,17,42,9,https://www.rsssf.org/tabless/sanm2011.html
+2011/12,Fase de grupos,A,1,Libertas,Libertas,21,10,9,2,37,24,39,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,2,Cosmos,Cosmos (San Marino),21,10,5,6,29,23,35,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,3,Faetano,Faetano,21,10,3,8,32,34,33,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,4,Pennarossa,Pennarossa,21,9,3,9,25,28,30,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,5,Murata,Murata,21,9,3,9,30,32,30,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,6,San Giovanni,San Giovanni,21,5,7,9,32,29,22,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,7,Cailungo,Cailungo,21,4,7,10,21,29,19,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,8,Domagnano,Domagnano,21,2,3,16,11,45,9,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,A,1,SP Libertas (Borgo Maggiore),Libertas,21,10,9,2,37,24,39,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,2,Cosmos (Serravalle),Cosmos (San Marino),21,10,5,6,29,23,35,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,3,SC Faetano,Faetano,21,10,3,8,32,34,33,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,4,Pennarossa (Chiesanuova),Pennarossa,21,9,3,9,25,28,30,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,5,SS Murata,Murata,21,9,3,9,30,32,30,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,6,SS San Giovanni,San Giovanni,21,5,7,9,32,29,22,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,7,SP Cailungo,Cailungo,21,4,7,10,21,29,19,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,A,8,SP Domagnano,Domagnano,21,2,3,16,11,45,9,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,1,Tre Fiori,Tre Fiori,20,15,4,1,44,14,49,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,2,La Fiorita,La Fiorita,20,12,5,3,42,20,41,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,3,Tre Penne,Tre Penne,20,11,3,6,37,24,36,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,4,Virtus,Virtus,20,9,3,8,25,25,30,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,5,Fiorentino,Fiorentino,20,8,3,9,30,33,27,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,6,Juvenes/Dogana,Juvenes/Dogana,20,3,9,8,23,31,18,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,7,Folgore,Folgore Falciano,20,2,3,15,14,41,9,https://en.wikipedia.org/wiki/2011–12_Campionato_Sammarinese_di_Calcio
+2011/12,Fase de grupos,B,1,Tre Fiori (Fiorentino),Tre Fiori,20,15,4,1,44,14,49,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,2,SP La Fiorita (Montegiardino),La Fiorita,20,12,5,3,42,20,41,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,3,SP Tre Penne (San Marino),Tre Penne,20,11,3,6,37,24,36,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,4,Virtus (Acquaviva),Virtus,20,9,3,8,25,25,30,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,5,Fiorentino,Fiorentino,20,8,3,9,30,33,27,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,6,Juvenes/Dogana,Juvenes/Dogana,20,3,9,8,23,31,18,https://www.rsssf.org/tabless/sanm2012.html
+2011/12,Fase de grupos,B,7,SS Folgore/Falciano,Folgore Falciano,20,2,3,15,14,41,9,https://www.rsssf.org/tabless/sanm2012.html
+2012/13,Fase de grupos,A,1,Libertas,Libertas,20,13,6,1,36,13,45,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,2,La Fiorita,La Fiorita,20,13,3,4,35,21,42,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,3,Murata,Murata,20,11,3,6,31,19,36,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,4,Cailungo,Cailungo,20,6,5,9,30,37,23,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,5,Faetano,Faetano,20,5,6,9,20,26,21,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,6,Juvenes/Dogana,Juvenes/Dogana,20,5,3,12,24,36,18,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,7,Virtus,Virtus,20,3,3,14,15,35,12,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,A,1,SP Libertas (Borgo Maggiore),Libertas,20,13,6,1,36,13,45,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,A,2,SP La Fiorita (Montegiardino),La Fiorita,20,13,3,4,35,21,42,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,A,3,SS Murata,Murata,20,11,3,6,31,19,36,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,A,4,SP Cailungo,Cailungo,20,6,5,9,30,37,23,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,A,5,SC Faetano,Faetano,20,5,6,9,20,26,21,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,A,6,Juvenes/Dogana,Juvenes/Dogana,20,5,3,12,24,36,18,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,A,7,Virtus (Acquaviva),Virtus,20,3,3,14,15,35,12,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,1,Folgore,Folgore Falciano,21,10,9,2,25,17,39,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,2,Tre Penne,Tre Penne,21,11,2,8,24,18,35,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,3,Cosmos,Cosmos (San Marino),21,9,8,4,27,19,35,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,4,Fiorentino,Fiorentino,21,7,8,6,36,25,29,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,5,San Giovanni,San Giovanni,21,6,9,6,35,39,27,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,6,Domagnano,Domagnano,21,5,8,8,24,30,23,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,7,Pennarossa,Pennarossa,21,5,5,11,23,38,20,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,8,Tre Fiori,Tre Fiori,21,5,2,14,22,34,17,https://en.wikipedia.org/wiki/2012–13_Campionato_Sammarinese_di_Calcio
+2012/13,Fase de grupos,B,1,SS Folgore/Falciano,Folgore Falciano,21,10,9,2,25,17,39,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,2,SP Tre Penne (San Marino),Tre Penne,21,11,2,8,24,18,35,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,3,Cosmos (Serravalle),Cosmos (San Marino),21,9,8,4,27,19,35,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,4,Fiorentino,Fiorentino,21,7,8,6,36,25,29,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,5,SS San Giovanni,San Giovanni,21,6,9,6,35,39,27,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,6,SP Domagnano,Domagnano,21,5,8,8,24,30,23,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,7,Pennarossa (Chiesanuova),Pennarossa,21,5,5,11,23,38,20,https://www.rsssf.org/tabless/sanm2013.html
+2012/13,Fase de grupos,B,8,Tre Fiori (Fiorentino),Tre Fiori,21,5,2,14,22,34,17,https://www.rsssf.org/tabless/sanm2013.html
+2013/14,Fase de grupos,A,1,Tre Fiori,Tre Fiori,21,12,5,4,34,20,41,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,2,Tre Penne,Tre Penne,21,10,7,4,25,15,37,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,3,Faetano,Faetano,21,10,6,5,35,27,36,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,4,Libertas,Libertas,21,8,7,6,26,18,31,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,5,Virtus,Virtus,21,3,7,11,21,35,16,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,6,Fiorentino,Fiorentino,21,4,4,13,25,45,16,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,7,Murata,Murata,21,3,3,15,13,34,12,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,8,Domagnano,Domagnano,21,2,3,16,16,46,9,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,A,1,Tre Fiori (Fiorentino),Tre Fiori,21,12,5,4,34,20,41,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,2,SP Tre Penne (San Marino),Tre Penne,21,10,7,4,25,15,37,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,3,SC Faetano,Faetano,21,10,6,5,35,27,36,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,4,SP Libertas (Borgo Maggiore),Libertas,21,8,7,6,26,18,31,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,5,Virtus (Acquaviva),Virtus,21,3,7,11,21,35,16,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,6,Fiorentino,Fiorentino,21,4,4,13,25,45,16,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,7,SS Murata,Murata,21,3,3,15,13,34,12,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,A,8,SP Domagnano,Domagnano,21,2,3,16,16,46,9,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,1,La Fiorita,La Fiorita,20,14,4,2,47,18,46,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,2,Cosmos,Cosmos (San Marino),20,12,2,6,44,26,38,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,3,Folgore,Folgore Falciano,20,11,5,4,36,18,38,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,4,Juvenes/Dogana,Juvenes/Dogana,20,10,7,3,35,20,37,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,5,Pennarossa,Pennarossa,20,10,4,6,28,19,34,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,6,Cailungo,Cailungo,20,5,5,10,27,42,20,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,7,San Giovanni,San Giovanni,20,3,5,12,23,52,14,https://en.wikipedia.org/wiki/2013–14_Campionato_Sammarinese_di_Calcio
+2013/14,Fase de grupos,B,1,SP La Fiorita (Montegiardino),La Fiorita,20,14,4,2,47,18,46,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,2,Cosmos (Serravalle),Cosmos (San Marino),20,12,2,6,44,26,38,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,3,SS Folgore/Falciano,Folgore Falciano,20,11,5,4,36,18,38,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,4,Juvenes/Dogana,Juvenes/Dogana,20,10,7,3,35,20,37,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,5,Pennarossa (Chiesanuova),Pennarossa,20,10,4,6,28,19,34,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,6,SP Cailungo,Cailungo,20,5,5,10,27,42,20,https://www.rsssf.org/tabless/sanm2014.html
+2013/14,Fase de grupos,B,7,SS San Giovanni,San Giovanni,20,3,5,12,23,52,14,https://www.rsssf.org/tabless/sanm2014.html
+2014/15,Fase de grupos,A,1,Juvenes/Dogana,Juvenes/Dogana,20,12,4,4,35,15,40,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,2,Tre Fiori,Tre Fiori,20,12,2,6,36,17,38,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,3,Faetano,Faetano,20,9,5,6,26,21,32,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,4,Cailungo,Cailungo,20,8,4,8,28,29,28,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,5,Virtus,Virtus,20,8,4,8,27,28,28,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,6,Murata,Murata,20,5,5,10,26,34,20,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,7,Cosmos,Cosmos (San Marino),20,0,5,15,13,48,5,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,A,1,Juvenes/Dogana,Juvenes/Dogana,20,12,4,4,35,15,40,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,A,2,Tre Fiori (Fiorentino),Tre Fiori,20,12,2,6,36,17,38,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,A,3,SC Faetano,Faetano,20,9,5,6,26,21,32,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,A,4,Virtus (Acquaviva),Virtus,20,8,4,8,27,28,28,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,A,5,SP Cailungo,Cailungo,20,8,4,8,28,29,28,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,A,6,SS Murata,Murata,20,5,5,10,26,34,20,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,A,7,Cosmos (Serravalle),Cosmos (San Marino),20,0,5,15,13,48,5,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,1,Folgore,Folgore Falciano,21,13,5,3,41,19,44,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,2,La Fiorita,La Fiorita,21,11,5,5,37,25,38,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,3,Domagnano,Domagnano,21,11,3,7,28,23,36,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,4,Libertas,Libertas,21,8,8,5,23,16,32,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,5,Fiorentino,Fiorentino,21,9,5,7,24,22,32,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,6,Pennarossa,Pennarossa,21,9,3,9,33,26,30,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,7,Tre Penne,Tre Penne,21,5,3,13,24,43,18,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,8,San Giovanni,San Giovanni,21,2,3,16,21,56,9,https://en.wikipedia.org/wiki/2014–15_Campionato_Sammarinese_di_Calcio
+2014/15,Fase de grupos,B,1,SS Folgore/Falciano,Folgore Falciano,21,13,5,3,41,19,44,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,2,SP La Fiorita (Montegiardino),La Fiorita,21,11,5,5,37,25,38,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,3,SP Domagnano,Domagnano,21,11,3,7,28,23,36,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,4,SP Libertas (Borgo Maggiore),Libertas,21,8,8,5,23,16,32,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,5,Fiorentino,Fiorentino,21,9,5,7,24,22,32,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,6,Pennarossa (Chiesanuova),Pennarossa,21,9,3,9,33,26,30,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,7,SP Tre Penne (San Marino),Tre Penne,21,5,3,13,24,43,18,https://www.rsssf.org/tabless/sanm2015.html
+2014/15,Fase de grupos,B,8,SS San Giovanni,San Giovanni,21,2,3,16,21,56,9,https://www.rsssf.org/tabless/sanm2015.html
+2015/16,Fase de grupos,A,1,La Fiorita,La Fiorita,21,13,2,6,56,25,41,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,2,Pennarossa,Pennarossa,21,9,8,4,32,20,35,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,21,9,4,8,34,27,31,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,4,Libertas,Libertas,21,7,6,8,23,26,27,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,5,Cosmos,Cosmos (San Marino),21,3,8,10,25,37,17,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,6,Cailungo,Cailungo,21,4,4,13,19,50,16,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,7,Faetano,Faetano,21,3,6,12,18,35,15,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,8,San Giovanni,San Giovanni,21,1,3,17,13,63,6,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,A,1,SP La Fiorita (Montegiardino),La Fiorita,21,13,2,6,56,25,41,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,2,Pennarossa (Chiesanuova),Pennarossa,21,9,8,4,32,20,35,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,21,9,4,8,34,27,31,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,4,SP Libertas (Borgo Maggiore),Libertas,21,7,6,8,23,26,27,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,5,Cosmos (Serravalle),Cosmos (San Marino),21,3,8,10,25,37,17,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,6,SP Cailungo,Cailungo,21,4,4,13,19,50,16,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,7,SC Faetano,Faetano,21,3,6,12,18,35,15,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,A,8,SS San Giovanni,San Giovanni,21,1,3,17,13,63,6,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,1,Tre Penne,Tre Penne,20,15,3,2,50,14,48,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,2,Tre Fiori,Tre Fiori,20,13,1,6,37,27,40,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,3,Folgore,Folgore Falciano,20,12,3,5,44,25,39,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,4,Fiorentino,Fiorentino,20,11,2,7,30,24,35,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,5,Domagnano,Domagnano,20,9,3,8,33,32,30,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,6,Virtus,Virtus,20,8,4,8,37,36,28,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,7,Murata,Murata,20,7,3,10,35,45,24,https://en.wikipedia.org/wiki/2015–16_Campionato_Sammarinese_di_Calcio
+2015/16,Fase de grupos,B,1,SP Tre Penne (San Marino),Tre Penne,20,15,3,2,50,14,48,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,2,Tre Fiori (Fiorentino),Tre Fiori,20,13,1,6,37,27,40,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,3,SS Folgore/Falciano,Folgore Falciano,20,12,3,5,44,25,39,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,4,Fiorentino,Fiorentino,20,11,2,7,30,24,35,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,5,SP Domagnano,Domagnano,20,9,3,8,33,32,30,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,6,Virtus (Acquaviva),Virtus,20,8,4,8,37,36,28,https://www.rsssf.org/tabless/sanm2016.html
+2015/16,Fase de grupos,B,7,SS Murata,Murata,20,7,3,10,35,45,24,https://www.rsssf.org/tabless/sanm2016.html
+2016/17,Fase de grupos,A,1,La Fiorita,La Fiorita,20,14,2,4,51,22,44,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,2,Virtus,Virtus,20,12,5,3,38,19,41,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,20,8,7,5,27,22,31,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,4,Fiorentino,Fiorentino,20,7,9,4,22,18,30,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,5,Cosmos,Cosmos (San Marino),20,8,4,8,36,36,28,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,6,Tre Fiori,Tre Fiori,20,6,4,10,31,41,22,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,7,Faetano,Faetano,20,4,4,12,16,33,16,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,A,1,SP La Fiorita (Montegiardino),La Fiorita,20,14,2,4,51,22,44,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,A,2,Virtus (Acquaviva),Virtus,20,12,5,3,38,19,41,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,A,3,Juvenes/Dogana,Juvenes/Dogana,20,8,7,5,27,22,31,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,A,4,Fiorentino,Fiorentino,20,7,9,4,22,18,30,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,A,5,Cosmos (Serravalle),Cosmos (San Marino),20,8,4,8,36,36,28,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,A,6,Tre Fiori (Fiorentino),Tre Fiori,20,6,4,10,31,41,22,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,A,7,SC Faetano,Faetano,20,4,4,12,16,33,16,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,1,Libertas,Libertas,21,14,5,2,37,13,47,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,2,Tre Penne,Tre Penne,21,12,7,2,43,15,43,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,3,Folgore,Folgore Falciano,21,13,4,4,53,15,43,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,4,Domagnano,Domagnano,21,11,3,7,44,26,36,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,5,Murata,Murata,21,6,2,13,28,50,20,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,6,Pennarossa,Pennarossa,21,2,4,15,23,61,10,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,7,Cailungo,Cailungo,21,2,3,16,20,52,9,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,8,San Giovanni,San Giovanni,21,1,5,15,15,61,8,https://en.wikipedia.org/wiki/2016–17_Campionato_Sammarinese_di_Calcio
+2016/17,Fase de grupos,B,1,SP Libertas (Borgo Maggiore),Libertas,21,14,5,2,37,13,47,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,2,SP Tre Penne (San Marino),Tre Penne,21,12,7,2,43,15,43,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,3,SS Folgore/Falciano,Folgore Falciano,21,13,4,4,53,15,43,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,4,SP Domagnano,Domagnano,21,11,3,7,44,26,36,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,5,SS Murata,Murata,21,6,2,13,28,50,20,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,6,Pennarossa (Chiesanuova),Pennarossa,21,2,4,15,23,61,10,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,7,SP Cailungo,Cailungo,21,2,3,16,20,52,9,https://www.rsssf.org/tabless/sanm2017.html
+2016/17,Fase de grupos,B,8,SS San Giovanni,San Giovanni,21,1,5,15,15,61,8,https://www.rsssf.org/tabless/sanm2017.html
+2017/18,Fase de grupos,A,1,La Fiorita,La Fiorita,21,16,2,3,60,16,50,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,2,Tre Penne,Tre Penne,21,16,2,3,52,13,50,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,3,Domagnano,Domagnano,21,11,4,6,40,35,37,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,4,Juvenes/Dogana,Juvenes/Dogana,21,9,4,8,38,34,31,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,5,Cosmos,Cosmos (San Marino),21,7,7,7,42,30,28,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,6,Pennarossa,Pennarossa,21,6,7,8,21,36,25,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,7,Faetano,Faetano,21,5,4,12,36,47,19,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,8,San Giovanni,San Giovanni,21,4,1,16,18,61,13,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,A,1,SP La Fiorita (Montegiardino),La Fiorita,21,16,2,3,60,16,50,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,2,SP Tre Penne (San Marino),Tre Penne,21,16,2,3,52,13,50,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,3,SP Domagnano,Domagnano,21,11,4,6,40,35,37,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,4,Juvenes/Dogana,Juvenes/Dogana,21,9,4,8,38,34,31,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,5,Cosmos (Serravalle),Cosmos (San Marino),21,7,7,7,42,30,28,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,6,Pennarossa (Chiesanuova),Pennarossa,21,6,7,8,21,36,25,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,7,SC Faetano,Faetano,21,5,4,12,36,47,19,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,A,8,SS San Giovanni,San Giovanni,21,4,1,16,18,61,13,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,1,Folgore,Folgore Falciano,20,13,5,2,35,11,44,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,2,Libertas,Libertas,20,14,2,4,42,15,44,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,3,Tre Fiori,Tre Fiori,20,11,5,4,45,24,38,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,4,Cailungo,Cailungo,20,6,4,10,21,29,22,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,5,Virtus,Virtus,20,5,4,11,25,41,19,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,6,Fiorentino,Fiorentino,20,4,2,14,13,39,14,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,7,Murata,Murata,20,0,1,19,11,68,1,https://en.wikipedia.org/wiki/2017–18_Campionato_Sammarinese_di_Calcio
+2017/18,Fase de grupos,B,1,SS Folgore/Falciano,Folgore Falciano,20,13,5,2,35,11,44,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,2,SP Libertas (Borgo Maggiore),Libertas,20,14,2,4,42,15,44,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,3,Tre Fiori (Fiorentino),Tre Fiori,20,11,5,4,45,24,38,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,4,SP Cailungo,Cailungo,20,6,4,10,21,29,22,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,5,Virtus (Acquaviva),Virtus,20,5,4,11,25,41,19,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,6,Fiorentino,Fiorentino,20,4,2,14,13,39,14,https://www.rsssf.org/tabless/sanm2018.html
+2017/18,Fase de grupos,B,7,SS Murata,Murata,20,0,1,19,11,68,1,https://www.rsssf.org/tabless/sanm2018.html
+2018/19,Primeira fase,A,1,Tre Fiori,Tre Fiori,7,6,0,1,21,8,18,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,2,Folgore,Folgore Falciano,7,5,1,1,18,5,16,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,3,Pennarossa,Pennarossa,7,4,0,3,9,11,12,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,4,Murata,Murata,7,3,2,2,11,12,11,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,5,Juvenes/Dogana,Juvenes/Dogana,7,3,1,3,12,11,10,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,6,Tre Penne,Tre Penne,7,3,0,4,19,9,9,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,7,San Giovanni,San Giovanni,7,0,3,4,2,16,3,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,8,Virtus,Virtus,7,0,1,6,4,24,1,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,A,1,Tre Fiori (Fiorentino),Tre Fiori,7,6,0,1,21,8,18,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,2,SS Folgore/Falciano,Folgore Falciano,7,5,1,1,18,5,16,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,3,Pennarossa (Chiesanuova),Pennarossa,7,4,0,3,9,11,12,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,4,SS Murata,Murata,7,3,2,2,11,12,11,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,5,Juvenes/Dogana,Juvenes/Dogana,7,3,1,3,12,11,10,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,6,SP Tre Penne (San Marino),Tre Penne,7,3,0,4,19,9,9,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,7,SS San Giovanni,San Giovanni,7,0,3,4,2,16,3,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,A,8,Virtus (Acquaviva),Virtus,7,0,1,6,4,24,1,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,1,La Fiorita,La Fiorita,6,5,1,0,14,4,16,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,2,Domagnano,Domagnano,6,4,1,1,8,3,13,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,3,Fiorentino,Fiorentino,6,3,3,0,11,6,12,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,4,Libertas,Libertas,6,2,2,2,9,11,8,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,5,Cailungo,Cailungo,6,2,0,4,7,9,6,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,6,Cosmos,Cosmos (San Marino),6,1,1,4,9,14,4,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,7,Faetano,Faetano,6,0,0,6,2,13,0,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Primeira fase,B,1,SP La Fiorita (Montegiardino),La Fiorita,6,5,1,0,14,4,16,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,2,SP Domagnano,Domagnano,6,4,1,1,8,3,13,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,3,Fiorentino,Fiorentino,6,3,3,0,11,6,12,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,4,SP Libertas (Borgo Maggiore),Libertas,6,2,2,2,9,11,8,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,5,SP Cailungo,Cailungo,6,2,0,4,7,9,6,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,6,Cosmos (Serravalle),Cosmos (San Marino),6,1,1,4,9,14,4,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Primeira fase,B,7,SC Faetano,Faetano,6,0,0,6,2,13,0,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,1,La Fiorita,La Fiorita,14,12,1,1,48,10,37,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,2,Tre Fiori,Tre Fiori,14,6,4,4,32,23,22,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,3,Folgore,Folgore Falciano,14,6,4,4,23,20,22,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,4,Libertas,Libertas,14,3,6,5,23,23,15,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,5,Fiorentino,Fiorentino,14,3,6,5,20,24,15,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,6,Murata,Murata,14,4,3,7,12,30,15,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,7,Pennarossa,Pennarossa,14,4,2,8,13,27,14,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,8,Domagnano,Domagnano,14,3,4,7,21,35,13,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q1,1,SP La Fiorita (Montegiardino),La Fiorita,14,12,1,1,48,10,37,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,2,SS Folgore/Falciano,Folgore Falciano,14,6,4,4,23,20,22,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,3,Tre Fiori (Fiorentino),Tre Fiori,14,6,4,4,32,23,22,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,4,SS Murata,Murata,14,4,3,7,12,30,15,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,5,SP Libertas (Borgo Maggiore),Libertas,14,3,6,5,23,23,15,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,6,Fiorentino,Fiorentino,14,3,6,5,20,24,15,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,7,Pennarossa (Chiesanuova),Pennarossa,14,4,2,8,13,27,14,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q1,8,SP Domagnano,Domagnano,14,3,4,7,21,35,13,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,1,Tre Penne,Tre Penne,12,11,1,0,34,6,34,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,2,Juvenes/Dogana,Juvenes/Dogana,12,6,4,2,27,14,22,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,3,Cosmos,Cosmos (San Marino),12,5,3,4,13,14,18,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,4,Faetano,Faetano,12,5,2,5,24,17,17,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,5,Cailungo,Cailungo,12,4,5,3,18,21,17,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,6,San Giovanni,San Giovanni,12,2,2,8,6,22,8,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,7,Virtus,Virtus,12,0,1,11,9,37,1,https://en.wikipedia.org/wiki/2018–19_Campionato_Sammarinese_di_Calcio
+2018/19,Segunda fase,Q2,1,SP Tre Penne (San Marino),Tre Penne,12,11,1,0,34,6,34,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,2,Juvenes/Dogana,Juvenes/Dogana,12,6,4,2,27,14,22,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,3,Cosmos (Serravalle),Cosmos (San Marino),12,5,3,4,13,14,18,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,4,SC Faetano,Faetano,12,5,2,5,24,17,17,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,5,SP Cailungo,Cailungo,12,4,5,3,18,21,17,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,6,SS San Giovanni,San Giovanni,12,2,2,8,6,22,8,https://www.rsssf.org/tabless/sanm2019.html
+2018/19,Segunda fase,Q2,7,Virtus (Acquaviva),Virtus,12,0,1,11,9,37,1,https://www.rsssf.org/tabless/sanm2019.html
+2019/20,Primeira fase,A,1,La Fiorita,La Fiorita,7,5,2,0,10,3,17,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,2,Tre Fiori,Tre Fiori,7,4,2,1,15,7,14,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,3,Murata,Murata,7,4,1,2,11,8,13,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,4,Folgore,Folgore Falciano,7,3,3,1,15,6,12,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,5,Pennarossa,Pennarossa,7,4,0,3,11,11,12,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,6,Domagnano,Domagnano,7,2,1,4,8,13,7,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,7,Faetano,Faetano,7,1,1,5,6,11,4,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,8,Juvenes/Dogana,Juvenes/Dogana,7,0,0,7,5,22,0,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,A,1,SP La Fiorita (Montegiardino),La Fiorita,7,5,2,0,10,3,17,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,2,Tre Fiori (Fiorentino),Tre Fiori,7,4,2,1,15,7,14,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,3,SS Murata,Murata,7,4,1,2,11,8,13,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,4,SS Folgore/Falciano,Folgore Falciano,7,3,3,1,15,6,12,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,5,Pennarossa (Chiesanuova),Pennarossa,7,4,0,3,11,11,12,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,6,SP Domagnano,Domagnano,7,2,1,4,8,13,7,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,7,SC Faetano,Faetano,7,1,1,5,6,11,4,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,A,8,Juvenes/Dogana,Juvenes/Dogana,7,0,0,7,5,22,0,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,1,Tre Penne,Tre Penne,6,6,0,0,20,5,18,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,2,Libertas,Libertas,6,5,0,1,16,6,15,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,3,Cailungo,Cailungo,6,4,0,2,7,7,12,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,4,Virtus,Virtus,6,2,1,3,10,11,7,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,5,San Giovanni,San Giovanni,6,2,0,4,6,13,6,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,6,Fiorentino,Fiorentino,6,1,1,4,8,13,4,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,7,Cosmos,Cosmos (San Marino),6,0,0,6,4,16,0,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Primeira fase,B,1,SP Tre Penne (San Marino),Tre Penne,6,6,0,0,20,5,18,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,2,SP Libertas (Borgo Maggiore),Libertas,6,5,0,1,16,6,15,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,3,SP Cailungo,Cailungo,6,4,0,2,7,7,12,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,4,Virtus (Acquaviva),Virtus,6,2,1,3,10,11,7,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,5,SS San Giovanni,San Giovanni,6,2,0,4,6,13,6,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,6,Fiorentino,Fiorentino,6,1,1,4,8,13,4,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Primeira fase,B,7,Cosmos (Serravalle),Cosmos (San Marino),6,0,0,6,4,16,0,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,1,Tre Fiori,Tre Fiori,8,6,2,0,23,11,20,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,2,Folgore,Folgore Falciano,8,4,4,0,14,3,16,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,3,Tre Penne,Tre Penne,8,4,3,1,13,8,15,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,4,La Fiorita,La Fiorita,8,4,2,2,13,8,14,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,5,Virtus,Virtus,8,2,1,5,14,18,7,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,6,Murata,Murata,8,2,1,5,10,17,7,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,7,Libertas,Libertas,8,1,2,5,5,17,5,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,8,Cailungo,Cailungo,8,1,1,6,9,19,4,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q1,1,Tre Fiori (Fiorentino),Tre Fiori,8,6,2,0,23,11,20,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,2,SS Folgore/Falciano,Folgore Falciano,8,4,4,0,14,3,16,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,3,SP Tre Penne (San Marino),Tre Penne,8,4,3,1,13,8,15,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,4,SP La Fiorita (Montegiardino),La Fiorita,8,4,2,2,13,8,14,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,5,Virtus (Acquaviva),Virtus,8,2,1,5,14,18,7,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,6,SS Murata,Murata,8,2,1,5,10,17,7,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,7,SP Libertas (Borgo Maggiore),Libertas,8,1,2,5,5,17,5,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q1,8,SP Cailungo,Cailungo,8,1,1,6,9,19,4,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,1,Faetano,Faetano,7,6,1,0,17,6,19,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,2,Pennarossa,Pennarossa,7,4,2,1,22,12,14,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,3,Domagnano,Domagnano,7,4,1,2,12,6,13,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,4,Cosmos,Cosmos (San Marino),6,2,2,2,10,12,8,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,5,Fiorentino,Fiorentino,7,1,2,4,9,21,5,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,6,San Giovanni,San Giovanni,7,0,3,4,6,12,3,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,7,Juvenes/Dogana,Juvenes/Dogana,7,0,3,4,4,11,3,https://en.wikipedia.org/wiki/2019–20_Campionato_Sammarinese_di_Calcio
+2019/20,Segunda fase,Q2,1,SC Faetano,Faetano,7,6,1,0,17,6,19,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,2,Pennarossa (Chiesanuova),Pennarossa,7,4,2,1,22,12,14,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,3,SP Domagnano,Domagnano,7,4,1,2,12,6,13,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,4,Cosmos (Serravalle),Cosmos (San Marino),6,2,2,2,10,12,8,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,5,Fiorentino,Fiorentino,7,1,2,4,9,21,5,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,6,SS San Giovanni,San Giovanni,7,0,3,4,6,12,3,https://www.rsssf.org/tabless/sanm2020.html
+2019/20,Segunda fase,Q2,7,Juvenes/Dogana,Juvenes/Dogana,7,0,3,4,4,11,3,https://www.rsssf.org/tabless/sanm2020.html
+2020/21,Fase regular,,1,La Fiorita,La Fiorita,14,12,1,1,34,5,37,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,2,Libertas,Libertas,14,9,2,3,21,11,29,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,3,Folgore,Folgore Falciano,14,8,3,3,25,10,27,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,4,Tre Penne,Tre Penne,14,9,0,5,30,20,27,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,5,Tre Fiori,Tre Fiori,14,7,5,2,26,11,26,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,6,Pennarossa,Pennarossa,14,6,3,5,15,15,21,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,7,San Giovanni,San Giovanni,14,5,4,5,17,20,19,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,8,Juvenes/Dogana,Juvenes/Dogana,14,6,1,7,23,34,19,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,9,Murata,Murata,14,4,6,4,14,9,18,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,10,Virtus,Virtus,14,4,6,4,14,12,18,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,11,Fiorentino,Fiorentino,14,4,4,6,18,26,16,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,12,Domagnano,Domagnano,14,2,6,6,16,26,12,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,13,Faetano,Faetano,14,2,4,8,14,26,10,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,14,Cailungo,Cailungo,14,2,2,10,17,29,8,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,15,Cosmos,Cosmos (San Marino),14,1,1,12,10,40,4,https://en.wikipedia.org/wiki/2020–21_Campionato_Sammarinese_di_Calcio
+2020/21,Fase regular,,1,SP La Fiorita (Montegiardino),La Fiorita,14,12,1,1,34,5,37,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,2,SP Libertas (Borgo Maggiore),Libertas,14,9,2,3,21,11,29,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,3,SS Folgore/Falciano,Folgore Falciano,14,8,3,3,25,10,27,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,4,SP Tre Penne (San Marino),Tre Penne,14,9,0,5,30,20,27,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,5,Tre Fiori (Fiorentino),Tre Fiori,14,7,5,2,26,11,26,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,6,Pennarossa (Chiesanuova),Pennarossa,14,6,3,5,15,15,21,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,7,Juvenes/Dogana,Juvenes/Dogana,14,6,1,7,23,34,19,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,8,SS San Giovanni,San Giovanni,14,5,4,5,17,20,19,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,9,SS Murata,Murata,14,4,6,4,14,9,18,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,10,Virtus (Acquaviva),Virtus,14,4,6,4,14,12,18,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,11,Fiorentino,Fiorentino,14,4,4,6,18,26,16,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,12,SP Domagnano,Domagnano,14,2,6,6,16,26,12,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,13,SC Faetano,Faetano,14,2,4,8,14,26,10,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,14,SP Cailungo,Cailungo,14,2,2,10,17,29,8,https://www.rsssf.org/tabless/sanm2021.html
+2020/21,Fase regular,,15,Cosmos (Serravalle),Cosmos (San Marino),14,1,1,12,10,40,4,https://www.rsssf.org/tabless/sanm2021.html
+2021/22,Fase regular,,1,La Fiorita,La Fiorita,28,17,9,2,43,16,60,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,2,Tre Penne,Tre Penne,28,17,8,3,65,29,59,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,3,Tre Fiori,Tre Fiori,28,14,10,4,46,28,52,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,4,Virtus,Virtus,28,15,7,6,32,18,52,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,5,Pennarossa,Pennarossa,28,12,11,5,30,22,47,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,6,Faetano,Faetano,28,13,7,8,39,26,46,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,7,Libertas,Libertas,28,13,5,10,48,40,44,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,8,Folgore,Folgore Falciano,28,10,10,8,36,23,40,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,9,Fiorentino,Fiorentino,28,9,9,10,43,37,36,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,10,Domagnano,Domagnano,28,8,6,14,28,40,30,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,11,San Giovanni,San Giovanni,28,6,11,11,29,34,29,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,12,Murata,Murata,28,5,10,13,20,32,25,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,13,Cailungo,Cailungo,28,4,10,14,26,46,22,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,14,Juvenes/Dogana,Juvenes/Dogana,28,5,6,17,24,63,21,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,15,Cosmos,Cosmos (San Marino),28,0,5,23,9,64,5,https://en.wikipedia.org/wiki/2021–22_Campionato_Sammarinese_di_Calcio
+2021/22,Fase regular,,1,SP La Fiorita (Montegiardino),La Fiorita,28,17,9,2,43,16,60,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,2,SP Tre Penne (San Marino),Tre Penne,28,17,8,3,65,29,59,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,3,Tre Fiori (Fiorentino),Tre Fiori,28,14,10,4,46,28,52,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,4,Virtus (Acquaviva),Virtus,28,15,7,6,32,18,52,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,5,Pennarossa (Chiesanuova),Pennarossa,28,12,11,5,30,22,47,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,6,SC Faetano,Faetano,28,13,7,8,39,26,46,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,7,SP Libertas (Borgo Maggiore),Libertas,28,13,5,10,48,40,44,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,8,SS Folgore/Falciano,Folgore Falciano,28,10,10,8,36,23,40,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,9,Fiorentino,Fiorentino,28,9,9,10,43,37,36,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,10,SP Domagnano,Domagnano,28,8,6,14,28,40,30,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,11,SS San Giovanni,San Giovanni,28,6,11,11,29,34,29,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,12,SS Murata,Murata,28,5,10,13,20,32,25,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,13,SP Cailungo,Cailungo,28,4,10,14,26,46,22,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,14,Juvenes/Dogana,Juvenes/Dogana,28,5,6,17,24,63,21,https://www.rsssf.org/tabless/sanm2022.html
+2021/22,Fase regular,,15,Cosmos (Serravalle),Cosmos (San Marino),28,0,5,23,9,64,5,https://www.rsssf.org/tabless/sanm2022.html
+2022/23,Liga,,1,Tre Penne,Tre Penne,28,21,5,2,60,19,68,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,2,Cosmos,Cosmos (San Marino),28,20,7,1,64,13,67,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,3,La Fiorita,La Fiorita,28,18,6,4,41,17,60,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,4,Virtus,Virtus,28,16,9,3,53,25,57,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,5,Tre Fiori,Tre Fiori,28,17,5,6,45,21,56,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,6,Libertas,Libertas,28,12,11,5,49,33,47,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,7,Folgore,Folgore Falciano,28,9,4,15,32,49,31,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,8,Murata,Murata,28,9,3,16,41,57,30,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,9,Juvenes/Dogana,Juvenes/Dogana,28,8,5,15,40,46,29,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,10,Domagnano,Domagnano,28,6,8,14,36,48,26,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,11,Faetano,Faetano,28,7,4,17,35,63,25,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,12,Pennarossa,Pennarossa,28,7,4,17,39,57,25,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,13,San Giovanni,San Giovanni,28,6,5,17,28,54,23,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,14,Fiorentino,Fiorentino,28,5,8,15,37,58,23,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,15,Cailungo,Cailungo,28,4,6,18,29,69,18,https://en.wikipedia.org/wiki/2022–23_Campionato_Sammarinese_di_Calcio
+2022/23,Liga,,1,SP Tre Penne (San Marino),Tre Penne,28,21,5,2,60,19,68,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,2,Cosmos (Serravalle),Cosmos (San Marino),28,20,7,1,64,13,67,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,3,SP La Fiorita (Montegiardino),La Fiorita,28,18,6,4,41,17,60,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,4,Virtus (Acquaviva),Virtus,28,16,9,3,53,25,57,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,5,Tre Fiori (Fiorentino),Tre Fiori,28,17,5,6,45,21,56,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,6,SP Libertas (Borgo Maggiore),Libertas,28,12,11,5,49,33,47,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,7,SS Folgore/Falciano,Folgore Falciano,28,9,4,15,32,49,31,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,8,SS Murata,Murata,28,9,3,16,41,57,30,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,9,Juvenes/Dogana,Juvenes/Dogana,28,8,5,15,40,46,29,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,10,SP Domagnano,Domagnano,28,6,8,14,36,48,26,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,11,SC Faetano,Faetano,28,7,4,17,35,63,25,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,12,Pennarossa (Chiesanuova),Pennarossa,28,7,4,17,39,57,25,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,13,SS San Giovanni,San Giovanni,28,6,5,17,28,54,23,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,14,Fiorentino,Fiorentino,28,5,8,15,37,58,23,https://www.rsssf.org/tabless/sanm2023.html
+2022/23,Liga,,15,SP Cailungo,Cailungo,28,4,6,18,29,69,18,https://www.rsssf.org/tabless/sanm2023.html
+2023/24,Liga,,1,Virtus,Virtus,30,26,1,3,61,20,79,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,2,La Fiorita,La Fiorita,30,25,2,3,71,18,77,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,3,Tre Penne,Tre Penne,30,20,3,7,76,30,63,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,4,Cosmos,Cosmos (San Marino),30,18,6,6,78,28,60,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,5,Murata,Murata,30,19,2,9,56,22,59,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,6,Tre Fiori,Tre Fiori,30,17,6,7,56,30,57,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,7,San Giovanni,San Giovanni,30,14,3,13,55,42,45,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,8,Juvenes/Dogana,Juvenes/Dogana,30,14,3,13,44,47,45,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,9,Folgore,Folgore Falciano,30,11,6,13,44,37,39,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,10,Fiorentino,Fiorentino,30,11,5,14,40,55,38,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,11,Domagnano,Domagnano,30,9,8,13,31,42,35,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,12,Faetano,Faetano,30,8,2,20,44,79,26,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,13,Libertas,Libertas,30,6,5,19,32,56,23,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,14,San Marino Academy U22,San Marino Academy U-22,30,6,4,20,32,74,22,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,15,Cailungo,Cailungo,30,4,2,24,15,77,14,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,16,Pennarossa,Pennarossa,30,2,2,26,18,96,8,https://en.wikipedia.org/wiki/2023–24_Campionato_Sammarinese_di_Calcio
+2023/24,Liga,,1,Virtus (Acquaviva),Virtus,30,26,1,3,61,20,79,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,2,SP La Fiorita (Montegiardino),La Fiorita,30,25,2,3,71,18,77,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,3,SP Tre Penne (San Marino),Tre Penne,30,20,3,7,76,30,63,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,4,Cosmos (Serravalle),Cosmos (San Marino),30,18,6,6,78,28,60,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,5,SS Murata,Murata,30,19,2,9,56,22,59,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,6,Tre Fiori (Fiorentino),Tre Fiori,30,17,6,7,56,30,57,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,7,SS San Giovanni,San Giovanni,30,14,3,13,55,42,45,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,8,Juvenes/Dogana,Juvenes/Dogana,30,14,3,13,44,47,45,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,9,SS Folgore/Falciano,Folgore Falciano,30,11,6,13,44,37,39,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,10,Fiorentino,Fiorentino,30,11,5,14,40,55,38,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,11,SP Domagnano,Domagnano,30,9,8,13,31,42,35,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,12,SC Faetano,Faetano,30,8,2,20,44,79,26,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,13,SP Libertas (Borgo Maggiore),Libertas,30,6,5,19,32,56,23,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,14,San Marino Academy U-22,San Marino Academy U-22,30,6,4,20,32,74,22,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,15,SP Cailungo,Cailungo,30,4,2,24,15,77,14,https://www.rsssf.org/tabless/sanm2024.html
+2023/24,Liga,,16,Pennarossa (Chiesanuova),Pennarossa,30,2,2,26,18,96,8,https://www.rsssf.org/tabless/sanm2024.html
+2024/25,Liga,,1,Virtus,Virtus,30,24,5,1,66,18,77,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,2,La Fiorita,La Fiorita,30,22,7,1,74,19,73,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,3,Tre Fiori,Tre Fiori,30,17,5,8,61,28,56,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,4,Folgore,Folgore Falciano,30,15,8,7,41,31,53,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,5,Cosmos,Cosmos (San Marino),30,14,8,8,61,36,50,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,6,Tre Penne,Tre Penne,30,12,13,5,48,33,49,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,7,San Giovanni,San Giovanni,30,13,10,7,58,37,49,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,8,Fiorentino,Fiorentino,30,13,6,11,33,34,45,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,9,Murata,Murata,30,11,6,13,33,33,39,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,10,Faetano,Faetano,30,9,4,17,32,62,31,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,11,Juvenes/Dogana,Juvenes/Dogana,30,8,6,16,24,35,30,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,12,Domagnano,Domagnano,30,6,11,13,29,44,29,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,13,Libertas,Libertas,30,6,8,16,29,60,26,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,14,Cailungo,Cailungo,30,6,5,19,35,66,23,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,15,Pennarossa,Pennarossa,30,3,8,19,26,76,17,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,16,San Marino Academy U22,San Marino Academy U-22,30,4,4,22,30,68,16,https://en.wikipedia.org/wiki/2024–25_Campionato_Sammarinese_di_Calcio
+2024/25,Liga,,1,Virtus (Acquaviva),Virtus,30,24,5,1,66,18,77,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,2,SP La Fiorita (Montegiardino),La Fiorita,30,22,7,1,74,19,73,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,3,Tre Fiori (Fiorentino),Tre Fiori,30,17,5,8,61,28,56,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,4,SS Folgore/Falciano,Folgore Falciano,30,15,8,7,41,31,53,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,5,Cosmos (Serravalle),Cosmos (San Marino),30,14,8,8,61,36,50,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,6,SP Tre Penne (San Marino),Tre Penne,30,12,13,5,48,33,49,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,7,SS San Giovanni,San Giovanni,30,13,10,7,58,37,49,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,8,Fiorentino,Fiorentino,30,13,6,11,33,34,45,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,9,SS Murata,Murata,30,11,6,13,33,33,39,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,10,SC Faetano,Faetano,30,9,4,17,32,62,31,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,11,Juvenes/Dogana,Juvenes/Dogana,30,8,6,16,24,35,30,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,12,SP Domagnano,Domagnano,30,6,11,13,29,44,29,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,13,SP Libertas (Borgo Maggiore),Libertas,30,6,8,16,29,60,26,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,14,SP Cailungo,Cailungo,30,6,5,19,35,66,23,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,15,Pennarossa (Chiesanuova),Pennarossa,30,3,8,19,26,76,17,https://www.rsssf.org/tabless/sanm2025.html
+2024/25,Liga,,16,San Marino Academy U-22,San Marino Academy U-22,30,4,4,22,30,68,16,https://www.rsssf.org/tabless/sanm2025.html
+2025/26,Liga,,1,Tre Fiori,Tre Fiori,30,22,7,1,63,13,73,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,2,Virtus,Virtus,30,22,6,2,76,20,72,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,3,Tre Penne,Tre Penne,30,21,7,2,71,18,70,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,4,La Fiorita,La Fiorita,30,17,11,2,64,25,57,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,5,Folgore,Folgore Falciano,30,16,9,5,67,33,57,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,6,Domagnano,Domagnano,30,14,7,9,59,36,49,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,7,Fiorentino,Fiorentino,30,14,4,12,37,42,46,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,8,Cosmos,Cosmos (San Marino),30,11,9,10,30,23,42,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,9,Juvenes/Dogana,Juvenes/Dogana,30,9,10,11,36,38,37,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,10,Libertas,Libertas,30,9,8,13,32,63,35,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,11,Pennarossa,Pennarossa,30,8,8,14,29,53,32,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,12,San Giovanni,San Giovanni,30,7,10,13,24,43,31,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,13,Faetano,Faetano,30,6,4,20,22,55,22,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,14,San Marino Academy U22,San Marino Academy U-22,30,3,7,20,23,60,16,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,15,Cailungo,Cailungo,30,2,5,23,23,71,11,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,16,Murata,Murata,30,1,4,25,20,83,-2,https://en.wikipedia.org/wiki/2025–26_Campionato_Sammarinese_di_Calcio
+2025/26,Liga,,1,Tre Fiori (Fiorentino),Tre Fiori,30,22,7,1,63,13,73,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,2,Virtus (Acquaviva),Virtus,30,22,6,2,76,20,72,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,3,SP Tre Penne (San Marino),Tre Penne,30,21,7,2,71,18,70,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,4,SP La Fiorita (Montegiardino),La Fiorita,30,17,11,2,64,25,57,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,5,SS Folgore/Falciano,Folgore Falciano,30,16,9,5,67,33,57,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,6,SP Domagnano,Domagnano,30,14,7,9,59,36,49,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,7,Fiorentino,Fiorentino,30,14,4,12,37,42,46,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,8,Cosmos (Serravalle),Cosmos (San Marino),30,11,9,10,30,23,42,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,9,Juvenes/Dogana,Juvenes/Dogana,30,9,10,11,36,38,37,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,10,SP Libertas (Borgo Maggiore),Libertas,30,9,8,13,32,63,35,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,11,Pennarossa (Chiesanuova),Pennarossa,30,8,8,14,29,53,32,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,12,SS San Giovanni,San Giovanni,30,7,10,13,24,43,31,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,13,SC Faetano,Faetano,30,6,4,20,22,55,22,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,14,San Marino Academy U-22,San Marino Academy U-22,30,3,7,20,23,60,16,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,15,SP Cailungo,Cailungo,30,2,5,23,23,71,11,https://www.rsssf.org/tabless/sanm2026.html
+2025/26,Liga,,16,SS Murata,Murata,30,1,4,25,20,83,-2,https://www.rsssf.org/tabless/sanm2026.html

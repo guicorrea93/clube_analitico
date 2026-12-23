@@ -1,0 +1,160 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1892–93
+|dates= 3 September 1892 –<br>3 April 1893
+|champions= [[Linfield F.C.|Linfield]]<br />3rd [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 26
+|goals= 116
+|top_goalscorer= Robert Hill<br>James Percy<br>(9 goals each)
+|biggest_home_win={{nowrap|[[Cliftonville F.C.|Cliftonville]] 8–1 [[Derry Olympic F.C.|Derry Olympic]]}}<br>[[Lisburn Distillery F.C.|Distillery]] 7–0 [[Ulster F.C.|Ulster]]
+|biggest_away_win=[[Derry Olympic F.C.|Derry Olympic]] 0–9 [[Lisburn Distillery F.C.|Distillery]]
+|highest_scoring = [[Cliftonville F.C.|Cliftonville]] 8–1 [[Derry Olympic F.C.|Derry Olympic]]<br>[[Derry Olympic F.C.|Derry Olympic]] 0–9 [[Lisburn Distillery F.C.|Distillery]]
+|prev_season= [[1891–92 Irish League|1891–92]]
+|next_season= [[1893–94 Irish League|1893–94]]
+}}
+The '''1892–93 Irish League''' was the 3rd edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Ireland|Irish]] [[association football|football]].
+
+The league comprised six teams, a reduction from the ten of the previous season. [[Linfield F.C.|Linfield]] won the championship for the third year in a row.
+
+==Season summary==
+The number of teams reduced from ten the previous season to six for this season. [[Lancashire Fusiliers F.C.|Lancashire Fusiliers]] withdrew before this season began, while [[YMCA F.C. (Belfast)|YMCA]] and [[Oldpark F.C.|Oldpark]] had withdrew before the previous season finished. [[Ligoniel F.C.|Ligoniel]] and [[Milltown F.C.|Milltown]] were excluded from the league for this season, while [[Derry Olympic F.C.|Derry Olympic]] were elected.<ref name=Graham>{{citebook|title=Football in Northern Ireland: A Statistical Record 1881-2005|author=Alex Graham|year=2005|page=10}}</ref>
+
+==Teams and locations==
+{{Location map+ |island of Ireland |width=350 |float=right |caption=Location of teams in the 1892–93 Irish League |places=
+{{Location map~ |island of Ireland |lat=54.602945 |long=-5.891278 |position=top|label=Belfast}}
+{{Location map~ |island of Ireland |lat=54.990633 |long=-7.336 |position=bottom|label=[[Derry Olympic F.C.|Derry Olympic]]}}
+{{Location map~ |island of Ireland |mark=TransparentPlaceholder.png |marksize=1 |lat=55.43 |long=-10.93 |label='''Belfast&nbsp;teams''' <small><br>[[Cliftonville F.C.|Cliftonville]]<br>[[Lisburn Distillery F.C.|Distillery]]<br>[[Glentoran F.C.|Glentoran]]<br>[[Linfield F.C.|Linfield]]<br>[[Ulster F.C.|Ulster]]</small>}}
+}}
+
+{{Location map+ |Greater Belfast |width=350 |float=right |caption=Location of the Belfast teams in the 1892–93 Irish League |places=
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=left|label=<small>[[Cliftonville F.C.|Cliftonville]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.59285 |long=-5.945363 |position=left|label=<small>[[Lisburn Distillery F.C.|Distillery]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.58491 |long=-5.942852 |position=left|label=<small>[[Linfield F.C.|Linfield]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=<small>[[Glentoran F.C.|Glentoran]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.57732 |long=-5.916030 |position=right|label=<small>[[Ulster F.C.|Ulster]]</small>}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Derry Olympic F.C.|Derry Olympic]] || Derry || Brandywell Road
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || Belfast || Grosvenor Park
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || Ulsterville
+|-
+| [[Ulster F.C.|Ulster]] || Belfast || [[Ulster Cricket Ground]]
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|use_goal_ratio=y
+|winpoints=2
+
+|team1=LIN|name_LIN=[[Linfield F.C.|Linfield]]
+|team2=CLI|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|team3=DIS|pos_DIS=|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|team4=GLE|pos_GLE=|name_GLE=[[Glentoran F.C.|Glentoran]]
+|team5=ULS|name_ULS=[[Ulster F.C.|Ulster]]
+|team6=DER|name_DER=[[Derry Olympic F.C.|Derry Olympic]]{{efn|[[Derry Olympic F.C.|Derry Olympic]] resigned from the league after six league games; their remaining fixtures were awarded to their opponents with a 0–0 scoreline being registered.<ref name=Graham></ref>}}
+
+|win_LIN=8|draw_LIN=2|loss_LIN=0|gf_LIN=27|ga_LIN=7
+|win_CLI=7|draw_CLI=1|loss_CLI=2|gf_CLI=28|ga_CLI=18
+|win_DIS=5|draw_DIS=2|loss_DIS=3|gf_DIS=31|ga_DIS=18
+|win_GLE=4|draw_GLE=0|loss_GLE=6|gf_GLE=13|ga_GLE=17
+|win_ULS=3|draw_ULS=0|loss_ULS=7|gf_ULS=10|ga_ULS=30
+|win_DER=0|draw_DER=1|loss_DER=9|gf_DER=7|ga_DER=26
+
+|status_LIN=C
+|col_C=green1|text_C=Champions
+|result1=C
+|col_WD=red1|text_WD=Withdrew
+|result6=WD
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league-tables Irish League Archive]
+}}</onlyinclude>
+
+{{notelist}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLI|team2=DOL|team3=DIS|team4=GLT|team5=LIN
+|team6=ULS
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_CLI=3–3
+|match_LIN_DIS=3–0
+|match_LIN_GLT=2-1
+|match_LIN_ULS=3–1
+|match_LIN_DOL=–
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_LIN=0–3
+|match_CLI_DIS=3–2
+|match_CLI_GLT=3–1
+|match_CLI_ULS=1-0
+|match_CLI_DOL=8–1
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_LIN=1–1
+|match_DIS_CLI=5–3
+|match_DIS_GLT=1–4
+|match_DIS_ULS=7–0
+|match_DIS_DOL=2–2
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_LIN=0-5
+|match_GLT_CLI=1–2
+|match_GLT_DIS=0-1
+|match_GLT_ULS=3–0
+|match_GLT_DOL=–
+
+|name_ULS=[[Ulster F.C.|Ulster]]
+|match_ULS_LIN=1–7
+|match_ULS_CLI=1-3
+|match_ULS_DIS=2–3
+|match_ULS_GLT=2–1
+|match_ULS_DOL=–
+
+|name_DOL=[[Derry Olympic F.C.|Derry Olympic]]
+|match_DOL_LIN=–
+|match_DOL_CLI=1–2
+|match_DOL_DIS=0–9
+|match_DOL_GLT=1–2
+|match_DOL_ULS=2–3
+
+|match_LIN_DOL_note=Derry Olympic withdrew after six games. The remaining four matches were scored with a goalless victory for the opponents. 
+|match_GLT_DOL_note=LIN_DOL
+|match_ULS_DOL_note=LIN_DOL
+|match_DOL_LIN_note=LIN_DOL
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20080509140523/http://www.irishpremierleague.com/ Irish Premier League Website]
+* [https://web.archive.org/web/20090602211627/http://home.online.no/~smogols/ifcp/UntitledFrameset-15.htm Irish Football Club Project]
+* [https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1892–93 in Irish association football}}
+{{1892–93 in European football (UEFA)}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:1892-93 Irish League}}
+[[Category:NIFL Premiership seasons|1892-93]]
+[[Category:1892–93 in domestic association football leagues]]
+[[Category:1892–93 in Irish association football]]

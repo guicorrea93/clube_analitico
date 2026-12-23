@@ -1,0 +1,16 @@
+{
+ "slug": "nir-1",
+ "nome": "Campeonato Norte-Irlandês",
+ "nome_curto": "Norte-Irlandês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "NIR",
+ "pais_nome": "Irlanda do Norte",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Norte-Irlandês",
+ "menu_painel": "Irlanda do Norte · 1ª divisão",
+ "do_painel": "do Campeonato Norte-Irlandês",
+ "o_painel": "o Campeonato Norte-Irlandês",
+ "observacao": "A Irish League desde 1890/91 (até 1920/21, a da ilha inteira, com os clubes de Dublin), depois a liga da Irlanda do Norte: Irish League (até 2002/03), Irish Premier League (2003/04 a 2007/08), IFA Premiership (2008/09 a 2012/13) e NIFL Premiership (desde 2013/14). Sem as temporadas não oficiais das guerras (1915/16 a 1918/19 e 1940/41 a 1946/47)."
+}

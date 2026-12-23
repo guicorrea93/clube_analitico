@@ -1578,6 +1578,174 @@ MANUAL: dict[str, str | None] = {
         "o Zestaponi foi retirado oficialmente da liga em 20/04/2015",
     "Shukura deducted 6 points due to violating the league's financial rules":
         "6 pontos a menos ao Shukura por violar as regras financeiras da liga",
+    # Irlanda do Norte (nir-1)
+    "After 33 games, clubs in the bottom half of the table at the split cannot climb into the top half, "
+    "regardless of the number of points earned during matches 34–38":
+        "depois de 33 rodadas, os 6 de baixo no split não podem passar os 6 de cima, quaisquer que sejam os "
+        "pontos dos jogos 34 a 38",
+    "After 33 games, clubs in the bottom half of the table at the split cannot climb into the top half, "
+    "regardless of the results during matches 34–38":
+        "depois de 33 rodadas, os 6 de baixo no split não podem passar os 6 de cima, quaisquer que sejam os "
+        "resultados dos jogos 34 a 38",
+    "Coleraine and Institute both fielded an ineligible player in the same match. The original 4–0 Coleraine win "
+    "was voided with a 3–0 loss being recorded for both clubs, resulting in the final league table having two "
+    "more losses than wins, and an overall goal difference of –6":
+        "Coleraine e Institute escalaram um jogador irregular no mesmo jogo: a vitória de 4-0 do Coleraine foi "
+        "anulada e o jogo contou como derrota de 0-3 para os dois (por isso a tabela tem duas derrotas a mais "
+        "que vitórias e saldo total de -6)",
+    "Portadown were deducted 12 points for a player registration breach":
+        "12 pontos a menos por irregularidade no registro de jogadores",
+    "The promotion/relegation play-off was cancelled due to the COVID-19 pandemic in Northern Ireland. "
+    "Warrenpoint Town were reprieved from relegation":
+        "a barragem de acesso e rebaixamento foi cancelada pela pandemia de covid-19 na Irlanda do Norte, e o "
+        "Warrenpoint Town escapou do rebaixamento",
+    # Montenegro (mne-1)
+    "Sutjeska were docked 3 points for not playing match against Zeta in the 13th round":
+        "3 pontos a menos ao Sutjeska por não ter jogado contra o Zeta na 13ª rodada",
+    "Zeta were docked a total of 10 points over two separate incidents during the season.First, they were docked "
+    "9 points because of their decision to field reserve players in their match against Mogren.Furthermore, they "
+    "were docked one more point due to an incident in their match against Sutjeska. The referee refused to enter "
+    "the pitch before the start of the match due to alleged verbal threats by Radojica Božović, Zeta's chairman, "
+    "about Zeta must having to win in that match. Božović was also punished with a lifetime ban on performing "
+    "any functions within competitions overseen by the Football Association of Montenegro (FSCG)":
+        "10 pontos a menos ao Zeta por dois casos na temporada: 9 por ter escalado os reservas no jogo com o "
+        "Mogren e 1 pelo jogo com o Sutjeska, em que o árbitro se recusou a entrar em campo por supostas ameaças "
+        "do presidente do Zeta, Radojica Božović (banido para sempre das competições da federação montenegrina)",
+    "Mornar were docked 1 point because they used ineligible player in the match against Kom":
+        "1 ponto a menos ao Mornar por ter escalado um jogador irregular no jogo com o Kom",
+    "Berane was deducted one point due to not appearing in the game of the 18th round, against Dečić":
+        "1 ponto a menos ao Berane por não ter comparecido ao jogo da 18ª rodada, contra o Dečić",
+    "Grbalj were deducted three points by FAM":
+        "3 pontos a menos ao Grbalj, pela federação montenegrina",
+    "Mogren were deducted three points by FAM":
+        "3 pontos a menos ao Mogren, pela federação montenegrina",
+    "Although they were lost the relegation play-offs, Mornar were saved from the relegation due to the "
+    "withdrawal of Čelik":
+        "o Mornar perdeu a barragem, mas ficou na 1ª divisão com a desistência do Čelik",
+    "Zeta were deducted a total of six points for two separate disciplinary breaches":
+        "6 pontos a menos ao Zeta, por duas infrações disciplinares",
+    "Zeta were deducted 2 points for leaving the pitch in the round 9th match. This was later reduced to 1 point":
+        "2 pontos a menos ao Zeta por ter deixado o campo no jogo da 9ª rodada, depois reduzidos a 1",
+    "Head to head points :Petrovac 6, Dečić 3":
+        "pontos no confronto direto: Petrovac 6, Dečić 3",
+    "Head to head points : Mladost Donja Gorica 7, Arsenal Tivat 4":
+        "pontos no confronto direto: Mladost Donja Gorica 7, Arsenal Tivat 4",
+    # País de Gales (wal-1)
+    "Mold Alexandra were docked three points for entering administration":
+        "3 pontos a menos por entrar em administração judicial",
+    "Inter Cardiff deducted one point for not fulfilling a fixture":
+        "1 ponto a menos por não cumprir um jogo",
+    "Conwy United deducted three points for not fulfilling a fixture":
+        "3 pontos a menos por não cumprir um jogo",
+    "Afan Lido deducted three points for fielding a suspended player":
+        "3 pontos a menos por escalar um jogador suspenso",
+    "Newtown deducted five points for fielding ineligible player":
+        "5 pontos a menos por escalar jogador irregular",
+    "Cwmbran Town deducted 13 points for fielding two ineligible players":
+        "13 pontos a menos por escalar dois jogadores irregulares",
+    "Cardiff Grange Quins deducted one point":
+        "1 ponto a menos",
+    "Porthmadog deducted 3 points":
+        "3 pontos a menos",
+    "Caernarfon Town were docked 3 points for fielding an ineligible player on 16 August 2008":
+        "3 pontos a menos por escalar jogador irregular em 16/08/2008",
+    "Aberystwyth Town deducted 1 point for fielding ineligible player":
+        "1 ponto a menos por escalar jogador irregular",
+    "Newtown deducted 3 points for fielding ineligible players":
+        "3 pontos a menos por escalar jogadores irregulares",
+    "Gap Connah's Quay deducted one point for fielding ineligible player":
+        "1 ponto a menos por escalar jogador irregular",
+    "Airbus UK Broughton were deducted one point over a registration of a player":
+        "1 ponto a menos pelo registro de um jogador",
+    "Aberystwyth Town were deducted three points for fielding a player under a yellow card suspension":
+        "3 pontos a menos por escalar um jogador suspenso por cartões amarelos",
+    "Carmarthen Town were deducted 3 points after fielding an ineligible player":
+        "3 pontos a menos por escalar jogador irregular",
+    "Connah's Quay Nomads were deducted 18 points for fielding an ineligible player in six matches":
+        "18 pontos a menos por escalar jogador irregular em seis jogos",
+    "Penybont were deducted six points for fielding ineligible players against Airbus UK Broughton on 3 January "
+    "2023 and Cardiff Metropolitan University on 17 February 2023":
+        "6 pontos a menos por escalar jogadores irregulares contra o Airbus UK Broughton em 03/01/2023 e o "
+        "Cardiff Metropolitan University em 17/02/2023",
+    "Airbus UK Broughton were deducted six points for fielding ineligible players against Caernarfon Town on 2 "
+    "September 2022 and Pontypridd United on 11 February 2023":
+        "6 pontos a menos por escalar jogadores irregulares contra o Caernarfon Town em 02/09/2022 e o "
+        "Pontypridd United em 11/02/2023",
+    "Cardiff Metropolitan University were deducted three points for fielding an ineligible player against Bala "
+    "Town on 3 February 2024":
+        "3 pontos a menos por escalar jogador irregular contra o Bala Town em 03/02/2024",
+    "Penybont were deducted six points for fielding ineligible players":
+        "6 pontos a menos por escalar jogadores irregulares",
+    "Pontypridd United were deducted nine points for failing to pay players on time, failing to comply with "
+    "contractual player obligations, failing to register players correctly, and fielding ineligible players":
+        "9 pontos a menos por atrasar o pagamento dos jogadores, descumprir obrigações contratuais com eles, "
+        "registrá-los de forma irregular e escalar jogadores irregulares",
+    # San Marino (smr-1)
+    "J/D 3–0 PEN; PEN 2–0 J/D":
+        "confronto direto: Juvenes/Dogana 3-0 Pennarossa e Pennarossa 2-0 Juvenes/Dogana",
+    "La Florita were deducted 5 points due to administrative irregularities":
+        "5 pontos a menos à La Fiorita por irregularidades administrativas",
+    "Murata were deducted 9 points due to administrative irregularities":
+        "9 pontos a menos ao Murata por irregularidades administrativas",
+    # URSS (urs-1)
+    "1 point deducted (8 draw limit)":
+        "1 ponto a menos (limite de 8 empates)",
+    "1 point deducted (10 draw limit)":
+        "1 ponto a menos (limite de 10 empates)",
+    "2 points deducted (8 draw limit)":
+        "2 pontos a menos (limite de 8 empates)",
+    "2 points deducted (10 draw limit)":
+        "2 pontos a menos (limite de 10 empates)",
+    "3 points deducted (8 draw limit)":
+        "3 pontos a menos (limite de 8 empates)",
+    "3 points deducted (10 draw limit)":
+        "3 pontos a menos (limite de 10 empates)",
+    "4 points deducted (8 draw limit)":
+        "4 pontos a menos (limite de 8 empates)",
+    "4 points deducted (10 draw limit)":
+        "4 pontos a menos (limite de 10 empates)",
+    "5 points deducted (8 draw limit)":
+        "5 pontos a menos (limite de 8 empates)",
+    "6 points deducted (8 draw limit)":
+        "6 pontos a menos (limite de 8 empates)",
+    "1 point deducted (10 draw limited)":
+        "1 ponto a menos (limite de 10 empates)",
+    "2 points deducted (10 draw limited)":
+        "2 pontos a menos (limite de 10 empates)",
+    "No draw limit for Spartak M and Dinamo Mn":
+        "sem limite de empates para o Spartak Moscou e o Dinamo Minsk",
+    "Stalinets Leningrad merged with Zenit in 1939":
+        "o Stalinets Leningrad se juntou ao Zenit em 1939",
+    "CDKA Moscow was relegated to the Group B (second tier) for the next season, however, soon after playing "
+    "only three games in the 1937 season, the team was returned to the top tier for the next 1937 season":
+        "o CDKA caiu para o Grupo B, mas voltou ao Grupo A depois de 3 jogos da temporada de 1937",
+    "Lokomoyiv Moscow beat Dinamo Tbilisi in the Cup final 2:0. The first Soviet Cup edition took place exactly "
+    "between the spring and the fall parts of 1936 seasons":
+        "o Lokomotiv venceu o Dinamo Tbilisi por 2-0 na final da Copa; a primeira Copa da URSS foi jogada entre "
+        "a primavera e o outono de 1936",
+    "Admiralteets Leningrad were disbanded after the season and they were replaced by Dynamo Leningrad":
+        "o Admiralteyets Leningrad foi dissolvido depois da temporada e o Dinamo Leningrad ficou com a vaga",
+    "Krylia Sovetov Kuybyshev were relegated because they were a worst ranked team from Russia":
+        "o Krylia Sovetov caiu por ser o pior colocado entre os clubes da Rússia",
+    "Trud Voronezh were relegated because they were a worst ranked team from Russia":
+        "o Trud Voronezh caiu por ser o pior colocado entre os clubes da Rússia",
+    "Shakhtyor Stalino played a relegation play-out match because they were a worst ranked team from Ukraine":
+        "o Shakhtyor Stalino jogou a barragem de rebaixamento por ser o pior colocado entre os clubes da Ucrânia",
+    "Pakhtakor Tashkent avoided relegation as it received a three-year guarantee of no relegation after the 1979 "
+    "airplane crash":
+        "o Pakhtakor não caiu: tinha a garantia de 3 anos sem rebaixamento depois do acidente aéreo de 1979",
+    "Head-to-head goals ratio: Zaria advantage":
+        "média de gols no confronto direto: vantagem do Zorya",
+    "Dinamo Minsk wins head-to-head against Torpedo":
+        "o Dinamo Minsk fica à frente do Torpedo pelo confronto direto",
+    "Zenit had more head-to-head points than CSKA":
+        "o Zenit fica à frente do CSKA pelos pontos no confronto direto",
+    "Neftchi had more head-to-head points than Dynamo Moscow":
+        "o Neftçi fica à frente do Dynamo Moscou pelos pontos no confronto direto",
+    "Metallurg received more head-to-head points against Pakhtakor":
+        "o Metalurh fica à frente do Pakhtakor pelos pontos no confronto direto",
+    "Metallist placed last in total wins tie-breaker to Metallurg and Pakhtakor":
+        "o Metalist fica atrás do Metalurh e do Pakhtakor pelo número de vitórias",
 }
 
 

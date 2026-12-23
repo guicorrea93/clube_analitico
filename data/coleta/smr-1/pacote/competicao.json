@@ -1,0 +1,16 @@
+{
+ "slug": "smr-1",
+ "nome": "Campeonato Samarinês",
+ "nome_curto": "Samarinês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SMR",
+ "pais_nome": "San Marino",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Samarinês",
+ "menu_painel": "San Marino · 1ª divisão",
+ "do_painel": "do Campeonato Samarinês",
+ "o_painel": "o Campeonato Samarinês",
+ "observacao": "O Campionato Sammarinese di Calcio, a liga da federação de San Marino (FSGC), desde 1985/86 (a lista de campeões da RSSSF): outono-primavera, com o título decidido num play-off de 1986/87 a 2021/22 (a Serie A1 até 1995/96; os dois grupos, com jogos entre eles, de 1996/97 a 2017/18) e pela liga desde 2022/23."
+}

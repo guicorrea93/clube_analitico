@@ -1,0 +1,2743 @@
+temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1995/96,1,Domagnano,1,3,1,1,0,0,4,0,titulo
+1995/96,1,Folgore Falciano,2,3,1,1,0,0,3,0,meio
+1995/96,1,Cosmos (San Marino),3,3,1,1,0,0,2,1,meio
+1995/96,1,Cailungo,4,1,1,0,1,0,1,1,meio
+1995/96,1,La Fiorita,5,1,1,0,1,0,1,1,meio
+1995/96,1,Murata,6,1,1,0,1,0,0,0,meio
+1995/96,1,San Giovanni,7,1,1,0,1,0,0,0,meio
+1995/96,1,Virtus,8,0,1,0,0,1,1,2,meio
+1995/96,1,Tre Fiori,9,0,1,0,0,1,0,3,meio
+1995/96,1,Faetano,10,0,1,0,0,1,0,4,meio
+1995/96,2,Cosmos (San Marino),1,6,2,2,0,0,5,2,titulo
+1995/96,2,Domagnano,2,4,2,1,1,0,5,1,meio
+1995/96,2,Cailungo,3,4,2,1,1,0,2,1,meio
+1995/96,2,San Giovanni,4,4,2,1,1,0,1,0,meio
+1995/96,2,Folgore Falciano,5,3,2,1,0,1,4,3,meio
+1995/96,2,Murata,6,2,2,0,2,0,1,1,meio
+1995/96,2,Virtus,7,1,2,0,1,1,2,3,meio
+1995/96,2,La Fiorita,8,1,2,0,1,1,1,2,meio
+1995/96,2,Faetano,9,1,2,0,1,1,1,5,meio
+1995/96,2,Tre Fiori,10,0,2,0,0,2,0,4,meio
+1995/96,3,Cosmos (San Marino),1,7,3,2,1,0,6,3,titulo
+1995/96,3,Folgore Falciano,2,6,3,2,0,1,5,3,meio
+1995/96,3,Cailungo,3,5,3,1,2,0,3,2,meio
+1995/96,3,Murata,4,5,3,1,2,0,2,1,meio
+1995/96,3,San Giovanni,5,5,3,1,2,0,1,0,meio
+1995/96,3,Domagnano,6,4,3,1,1,1,6,4,meio
+1995/96,3,La Fiorita,7,4,3,1,1,1,4,3,meio
+1995/96,3,Virtus,8,2,3,0,2,1,2,3,meio
+1995/96,3,Faetano,9,1,3,0,1,2,1,6,meio
+1995/96,3,Tre Fiori,10,0,3,0,0,3,0,5,meio
+1995/96,4,Domagnano,1,7,4,2,1,1,7,4,titulo
+1995/96,4,La Fiorita,2,7,4,2,1,1,6,3,meio
+1995/96,4,Cosmos (San Marino),3,7,4,2,1,1,6,4,meio
+1995/96,4,Folgore Falciano,4,7,4,2,1,1,5,3,meio
+1995/96,4,Murata,5,6,4,1,3,0,3,2,meio
+1995/96,4,San Giovanni,6,6,4,1,3,0,1,0,meio
+1995/96,4,Cailungo,7,5,4,1,2,1,4,4,meio
+1995/96,4,Faetano,8,4,4,1,1,2,3,7,meio
+1995/96,4,Virtus,9,3,4,0,3,1,3,4,meio
+1995/96,4,Tre Fiori,10,0,4,0,0,4,0,7,meio
+1995/96,5,Cosmos (San Marino),1,10,5,3,1,1,9,4,titulo
+1995/96,5,San Giovanni,2,9,5,2,3,0,3,0,meio
+1995/96,5,La Fiorita,3,8,5,2,2,1,8,5,meio
+1995/96,5,Folgore Falciano,4,8,5,2,2,1,7,5,meio
+1995/96,5,Domagnano,5,7,5,2,1,2,7,6,meio
+1995/96,5,Murata,6,7,5,1,4,0,3,2,meio
+1995/96,5,Virtus,7,6,5,1,3,1,5,4,meio
+1995/96,5,Cailungo,8,6,5,1,3,1,4,4,meio
+1995/96,5,Faetano,9,4,5,1,1,3,3,9,meio
+1995/96,5,Tre Fiori,10,0,5,0,0,5,0,10,meio
+1995/96,6,Cosmos (San Marino),1,13,6,4,1,1,13,5,titulo
+1995/96,6,La Fiorita,2,11,6,3,2,1,9,5,meio
+1995/96,6,Domagnano,3,10,6,3,1,2,10,6,meio
+1995/96,6,Folgore Falciano,4,9,6,2,3,1,8,6,meio
+1995/96,6,San Giovanni,5,9,6,2,3,1,4,4,meio
+1995/96,6,Murata,6,8,6,1,5,0,4,3,meio
+1995/96,6,Virtus,7,7,6,1,4,1,6,5,meio
+1995/96,6,Cailungo,8,7,6,1,4,1,5,5,meio
+1995/96,6,Faetano,9,4,6,1,1,4,3,10,meio
+1995/96,6,Tre Fiori,10,0,6,0,0,6,0,13,meio
+1995/96,7,Cosmos (San Marino),1,16,7,5,1,1,16,6,titulo
+1995/96,7,Domagnano,2,13,7,4,1,2,11,6,meio
+1995/96,7,Murata,3,11,7,2,5,0,8,3,meio
+1995/96,7,La Fiorita,4,11,7,3,2,2,10,8,meio
+1995/96,7,Virtus,5,10,7,2,4,1,9,5,meio
+1995/96,7,Cailungo,6,10,7,2,4,1,9,7,meio
+1995/96,7,Folgore Falciano,7,9,7,2,3,2,10,10,meio
+1995/96,7,San Giovanni,8,9,7,2,3,2,4,5,meio
+1995/96,7,Faetano,9,4,7,1,1,5,3,14,meio
+1995/96,7,Tre Fiori,10,0,7,0,0,7,0,16,meio
+1995/96,8,Cosmos (San Marino),1,19,8,6,1,1,17,6,titulo
+1995/96,8,Domagnano,2,14,8,4,2,2,13,8,meio
+1995/96,8,La Fiorita,3,14,8,4,2,2,12,9,meio
+1995/96,8,Virtus,4,13,8,3,4,1,11,5,meio
+1995/96,8,Murata,5,11,8,2,5,1,9,5,meio
+1995/96,8,Cailungo,6,11,8,2,5,1,11,9,meio
+1995/96,8,San Giovanni,7,10,8,2,4,2,6,7,meio
+1995/96,8,Folgore Falciano,8,9,8,2,3,3,10,12,meio
+1995/96,8,Faetano,9,4,8,1,1,6,3,15,meio
+1995/96,8,Tre Fiori,10,1,8,0,1,7,2,18,meio
+1995/96,9,Cosmos (San Marino),1,22,9,7,1,1,19,7,titulo
+1995/96,9,La Fiorita,2,17,9,5,2,2,13,9,meio
+1995/96,9,Domagnano,3,15,9,4,3,2,13,8,meio
+1995/96,9,Virtus,4,13,9,3,4,2,11,6,meio
+1995/96,9,San Giovanni,5,13,9,3,4,2,8,7,meio
+1995/96,9,Murata,6,11,9,2,5,2,10,7,meio
+1995/96,9,Cailungo,7,11,9,2,5,2,11,11,meio
+1995/96,9,Folgore Falciano,8,10,9,2,4,3,10,12,meio
+1995/96,9,Faetano,9,4,9,1,1,7,3,16,meio
+1995/96,9,Tre Fiori,10,4,9,1,1,7,3,18,meio
+1995/96,10,Cosmos (San Marino),1,23,10,7,2,1,20,8,titulo
+1995/96,10,Domagnano,2,18,10,5,3,2,15,8,meio
+1995/96,10,La Fiorita,3,18,10,5,3,2,14,10,meio
+1995/96,10,San Giovanni,4,16,10,4,4,2,11,9,meio
+1995/96,10,Virtus,5,14,10,3,5,2,12,7,meio
+1995/96,10,Cailungo,6,12,10,2,6,2,12,12,meio
+1995/96,10,Murata,7,11,10,2,5,3,12,10,meio
+1995/96,10,Folgore Falciano,8,10,10,2,4,4,10,13,meio
+1995/96,10,Tre Fiori,9,7,10,2,1,7,4,18,meio
+1995/96,10,Faetano,10,4,10,1,1,8,3,18,meio
+1995/96,11,Cosmos (San Marino),1,23,11,7,2,2,20,11,titulo
+1995/96,11,La Fiorita,2,21,11,6,3,2,18,11,meio
+1995/96,11,Domagnano,3,19,11,5,4,2,15,8,meio
+1995/96,11,San Giovanni,4,16,11,4,4,3,12,13,meio
+1995/96,11,Virtus,5,14,11,3,5,3,13,15,meio
+1995/96,11,Folgore Falciano,6,13,11,3,4,4,13,13,meio
+1995/96,11,Murata,7,12,11,2,6,3,12,10,meio
+1995/96,11,Cailungo,8,12,11,2,6,3,13,16,meio
+1995/96,11,Tre Fiori,9,10,11,3,1,7,8,19,meio
+1995/96,11,Faetano,10,7,11,2,1,8,11,19,meio
+1995/96,12,Cosmos (San Marino),1,23,12,7,2,3,20,12,titulo
+1995/96,12,Domagnano,2,22,12,6,4,2,16,8,meio
+1995/96,12,La Fiorita,3,21,12,6,3,3,18,12,meio
+1995/96,12,San Giovanni,4,17,12,4,5,3,14,15,meio
+1995/96,12,Folgore Falciano,5,16,12,4,4,4,14,13,meio
+1995/96,12,Murata,6,15,12,3,6,3,16,12,meio
+1995/96,12,Virtus,7,15,12,3,6,3,15,17,meio
+1995/96,12,Cailungo,8,15,12,3,6,3,14,16,meio
+1995/96,12,Tre Fiori,9,10,12,3,1,8,10,23,meio
+1995/96,12,Faetano,10,7,12,2,1,9,11,20,meio
+1995/96,13,Cosmos (San Marino),1,26,13,8,2,3,21,12,titulo
+1995/96,13,Domagnano,2,22,13,6,4,3,16,9,meio
+1995/96,13,La Fiorita,3,22,13,6,4,3,19,13,meio
+1995/96,13,San Giovanni,4,20,13,5,5,3,15,15,meio
+1995/96,13,Murata,5,18,13,4,6,3,17,12,meio
+1995/96,13,Folgore Falciano,6,16,13,4,4,5,14,14,meio
+1995/96,13,Cailungo,7,15,13,3,6,4,15,18,meio
+1995/96,13,Virtus,8,15,13,3,6,4,15,18,meio
+1995/96,13,Tre Fiori,9,11,13,3,2,8,11,24,meio
+1995/96,13,Faetano,10,10,13,3,1,9,13,21,meio
+1995/96,14,Cosmos (San Marino),1,26,14,8,2,4,21,14,titulo
+1995/96,14,La Fiorita,2,23,14,6,5,3,20,14,meio
+1995/96,14,San Giovanni,3,23,14,6,5,3,20,17,meio
+1995/96,14,Domagnano,4,22,14,6,4,4,16,10,meio
+1995/96,14,Murata,5,21,14,5,6,3,20,13,meio
+1995/96,14,Virtus,6,18,14,4,6,4,16,18,meio
+1995/96,14,Folgore Falciano,7,17,14,4,5,5,15,15,meio
+1995/96,14,Cailungo,8,15,14,3,6,5,16,21,meio
+1995/96,14,Tre Fiori,9,14,14,4,2,8,13,24,meio
+1995/96,14,Faetano,10,10,14,3,1,10,15,26,meio
+1995/96,15,Cosmos (San Marino),1,27,15,8,3,4,22,15,titulo
+1995/96,15,La Fiorita,2,26,15,7,5,3,21,14,meio
+1995/96,15,San Giovanni,3,24,15,6,6,3,21,18,meio
+1995/96,15,Murata,4,22,15,5,7,3,21,14,meio
+1995/96,15,Domagnano,5,22,15,6,4,5,16,11,meio
+1995/96,15,Virtus,6,21,15,5,6,4,21,20,meio
+1995/96,15,Folgore Falciano,7,18,15,4,6,5,16,16,meio
+1995/96,15,Tre Fiori,8,17,15,5,2,8,14,24,meio
+1995/96,15,Cailungo,9,15,15,3,6,6,18,26,meio
+1995/96,15,Faetano,10,10,15,3,1,11,15,27,meio
+1995/96,16,Cosmos (San Marino),1,30,16,9,3,4,24,15,titulo
+1995/96,16,La Fiorita,2,26,16,7,5,4,21,16,meio
+1995/96,16,Murata,3,25,16,6,7,3,24,14,meio
+1995/96,16,San Giovanni,4,25,16,6,7,3,23,20,meio
+1995/96,16,Domagnano,5,23,16,6,5,5,18,13,meio
+1995/96,16,Folgore Falciano,6,21,16,5,6,5,17,16,meio
+1995/96,16,Virtus,7,21,16,5,6,5,21,21,meio
+1995/96,16,Tre Fiori,8,20,16,6,2,8,15,24,meio
+1995/96,16,Cailungo,9,15,16,3,6,7,18,27,meio
+1995/96,16,Faetano,10,10,16,3,1,12,15,30,meio
+1995/96,17,Cosmos (San Marino),1,33,17,10,3,4,28,16,titulo
+1995/96,17,Murata,2,28,17,7,7,3,25,14,meio
+1995/96,17,Domagnano,3,26,17,7,5,5,21,14,meio
+1995/96,17,La Fiorita,4,26,17,7,5,5,21,17,meio
+1995/96,17,San Giovanni,5,25,17,6,7,4,24,23,meio
+1995/96,17,Folgore Falciano,6,24,17,6,6,5,20,17,meio
+1995/96,17,Tre Fiori,7,23,17,7,2,8,18,25,meio
+1995/96,17,Virtus,8,21,17,5,6,6,22,24,meio
+1995/96,17,Cailungo,9,15,17,3,6,8,19,30,meio
+1995/96,17,Faetano,10,10,17,3,1,13,16,34,meio
+1995/96,18,Cosmos (San Marino),1,33,18,10,3,5,29,20,titulo
+1995/96,18,Murata,2,31,18,8,7,3,29,15,meio
+1995/96,18,La Fiorita,3,29,18,8,5,5,23,17,meio
+1995/96,18,San Giovanni,4,28,18,7,7,4,26,24,meio
+1995/96,18,Folgore Falciano,5,27,18,7,6,5,22,18,meio
+1995/96,18,Domagnano,6,26,18,7,5,6,22,16,meio
+1995/96,18,Tre Fiori,7,26,18,8,2,8,23,25,meio
+1995/96,18,Virtus,8,21,18,5,6,7,22,26,meio
+1995/96,18,Cailungo,9,15,18,3,6,9,20,32,meio
+1995/96,18,Faetano,10,10,18,3,1,14,16,39,meio
+2020/21,1,Tre Penne,1,3,1,1,0,0,4,2,titulo
+2020/21,1,Pennarossa,2,3,1,1,0,0,2,0,meio
+2020/21,1,La Fiorita,3,3,1,1,0,0,1,0,meio
+2020/21,1,San Giovanni,4,3,1,1,0,0,1,0,meio
+2020/21,1,Cailungo,5,1,1,0,1,0,1,1,meio
+2020/21,1,Fiorentino,6,1,1,0,1,0,1,1,meio
+2020/21,1,Juvenes/Dogana,7,1,1,0,1,0,1,1,meio
+2020/21,1,Murata,8,1,1,0,1,0,1,1,meio
+2020/21,1,Domagnano,9,1,1,0,1,0,0,0,meio
+2020/21,1,Virtus,10,1,1,0,1,0,0,0,meio
+2020/21,1,Cosmos (San Marino),11,0,1,0,0,1,0,1,meio
+2020/21,1,Libertas,12,0,1,0,0,1,0,1,meio
+2020/21,1,Faetano,13,0,1,0,0,1,2,4,meio
+2020/21,1,Folgore Falciano,14,0,1,0,0,1,0,2,meio
+2020/21,2,Tre Penne,1,6,2,2,0,0,8,2,titulo
+2020/21,2,La Fiorita,2,6,2,2,0,0,2,0,meio
+2020/21,2,San Giovanni,3,6,2,2,0,0,2,0,meio
+2020/21,2,Domagnano,4,4,2,1,1,0,2,1,meio
+2020/21,2,Libertas,5,3,2,1,0,1,2,1,meio
+2020/21,2,Tre Fiori,6,3,1,1,0,0,6,1,meio
+2020/21,2,Pennarossa,7,3,2,1,0,1,2,2,meio
+2020/21,2,Virtus,8,2,2,0,2,0,2,2,meio
+2020/21,2,Juvenes/Dogana,9,1,1,0,1,0,1,1,meio
+2020/21,2,Murata,10,1,2,0,1,1,2,3,meio
+2020/21,2,Cailungo,11,1,2,0,1,1,1,2,meio
+2020/21,2,Fiorentino,12,1,2,0,1,1,1,5,meio
+2020/21,2,Faetano,13,1,2,0,1,1,4,6,meio
+2020/21,2,Folgore Falciano,14,0,2,0,0,2,0,3,meio
+2020/21,2,Cosmos (San Marino),15,0,2,0,0,2,1,7,meio
+2020/21,3,Tre Penne,1,9,3,3,0,0,11,3,titulo
+2020/21,3,La Fiorita,2,9,3,3,0,0,9,2,meio
+2020/21,3,Libertas,3,6,3,2,0,1,4,2,meio
+2020/21,3,San Giovanni,4,6,3,2,0,1,2,4,meio
+2020/21,3,Virtus,5,5,3,1,2,0,4,2,meio
+2020/21,3,Domagnano,6,5,3,1,2,0,2,1,meio
+2020/21,3,Tre Fiori,7,4,2,1,1,0,6,1,meio
+2020/21,3,Murata,8,4,3,1,1,1,6,3,meio
+2020/21,3,Pennarossa,9,3,3,1,0,2,3,5,meio
+2020/21,3,Cosmos (San Marino),10,3,3,1,0,2,3,8,meio
+2020/21,3,Fiorentino,11,1,2,0,1,1,1,5,meio
+2020/21,3,Cailungo,12,1,3,0,1,2,3,9,meio
+2020/21,3,Juvenes/Dogana,13,1,2,0,1,1,1,3,meio
+2020/21,3,Faetano,14,1,3,0,1,2,5,8,meio
+2020/21,3,Folgore Falciano,15,0,3,0,0,3,1,5,meio
+2020/21,4,Tre Penne,1,12,4,4,0,0,14,5,titulo
+2020/21,4,La Fiorita,2,9,3,3,0,0,9,2,meio
+2020/21,4,San Giovanni,3,9,4,3,0,1,3,4,meio
+2020/21,4,Libertas,4,9,4,3,0,1,6,2,meio
+2020/21,4,Virtus,5,8,4,2,2,0,7,3,meio
+2020/21,4,Tre Fiori,6,7,3,2,1,0,9,1,meio
+2020/21,4,Domagnano,7,5,4,1,2,1,2,3,meio
+2020/21,4,Murata,8,5,4,1,2,1,6,3,meio
+2020/21,4,Juvenes/Dogana,9,4,3,1,1,1,3,3,meio
+2020/21,4,Pennarossa,10,3,4,1,0,3,3,6,meio
+2020/21,4,Cosmos (San Marino),11,3,4,1,0,3,3,10,meio
+2020/21,4,Fiorentino,12,1,3,0,1,2,2,8,meio
+2020/21,4,Cailungo,13,1,4,0,1,3,5,12,meio
+2020/21,4,Folgore Falciano,14,1,4,0,1,3,1,5,meio
+2020/21,4,Faetano,15,1,4,0,1,3,5,11,meio
+2020/21,5,La Fiorita,1,12,4,4,0,0,10,2,titulo
+2020/21,5,Tre Penne,2,12,5,4,0,1,15,7,meio
+2020/21,5,Libertas,3,12,5,4,0,1,9,4,meio
+2020/21,5,Virtus,4,9,5,2,3,0,8,4,meio
+2020/21,5,San Giovanni,5,9,5,3,0,2,4,7,meio
+2020/21,5,Domagnano,6,8,5,2,2,1,5,4,meio
+2020/21,5,Tre Fiori,7,7,4,2,1,1,9,2,meio
+2020/21,5,Juvenes/Dogana,8,7,4,2,1,1,5,4,meio
+2020/21,5,Murata,9,6,5,1,3,1,7,4,meio
+2020/21,5,Folgore Falciano,10,4,5,1,1,3,2,5,meio
+2020/21,5,Fiorentino,11,4,4,1,1,2,3,8,meio
+2020/21,5,Pennarossa,12,3,5,1,0,4,3,7,meio
+2020/21,5,Cosmos (San Marino),13,3,4,1,0,3,3,10,meio
+2020/21,5,Faetano,14,1,5,0,1,4,5,12,meio
+2020/21,5,Cailungo,15,1,5,0,1,4,7,15,meio
+2020/21,6,La Fiorita,1,15,5,5,0,0,13,2,titulo
+2020/21,6,Libertas,2,15,6,5,0,1,12,4,meio
+2020/21,6,Tre Penne,3,12,5,4,0,1,15,7,meio
+2020/21,6,Virtus,4,10,6,2,4,0,9,5,meio
+2020/21,6,San Giovanni,5,10,6,3,1,2,5,8,meio
+2020/21,6,Domagnano,6,9,6,2,3,1,6,5,meio
+2020/21,6,Tre Fiori,7,8,5,2,2,1,9,2,meio
+2020/21,6,Murata,8,7,6,1,4,1,7,4,meio
+2020/21,6,Juvenes/Dogana,9,7,5,2,1,2,5,7,meio
+2020/21,6,Folgore Falciano,10,7,6,2,1,3,3,5,meio
+2020/21,6,Pennarossa,11,6,6,2,0,4,4,7,meio
+2020/21,6,Fiorentino,12,4,5,1,1,3,3,9,meio
+2020/21,6,Cosmos (San Marino),13,4,5,1,1,3,4,11,meio
+2020/21,6,Cailungo,14,1,6,0,1,5,7,16,meio
+2020/21,6,Faetano,15,1,6,0,1,5,5,15,meio
+2020/21,7,La Fiorita,1,18,6,6,0,0,16,2,titulo
+2020/21,7,Libertas,2,18,7,6,0,1,14,5,meio
+2020/21,7,Tre Penne,3,12,6,4,0,2,15,8,meio
+2020/21,7,San Giovanni,4,11,7,3,2,2,6,9,meio
+2020/21,7,Virtus,5,10,6,2,4,0,9,5,meio
+2020/21,7,Folgore Falciano,6,10,7,3,1,3,4,5,meio
+2020/21,7,Tre Fiori,7,9,6,2,3,1,10,3,meio
+2020/21,7,Domagnano,8,9,7,2,3,2,6,8,meio
+2020/21,7,Pennarossa,9,9,7,3,0,4,5,7,meio
+2020/21,7,Fiorentino,10,7,6,2,1,3,7,11,meio
+2020/21,7,Murata,11,7,7,1,4,2,7,5,meio
+2020/21,7,Juvenes/Dogana,12,7,6,2,1,3,7,11,meio
+2020/21,7,Cailungo,13,4,7,1,1,5,10,16,meio
+2020/21,7,Cosmos (San Marino),14,4,6,1,1,4,4,14,meio
+2020/21,7,Faetano,15,1,7,0,1,6,6,17,meio
+2020/21,8,La Fiorita,1,21,7,7,0,0,19,2,titulo
+2020/21,8,Libertas,2,18,8,6,0,2,14,8,meio
+2020/21,8,Tre Penne,3,15,7,5,0,2,18,8,meio
+2020/21,8,Folgore Falciano,4,13,8,4,1,3,6,5,meio
+2020/21,8,Tre Fiori,5,12,7,3,3,1,11,3,meio
+2020/21,8,San Giovanni,6,11,8,3,2,3,7,11,meio
+2020/21,8,Virtus,7,10,7,2,4,1,9,6,meio
+2020/21,8,Fiorentino,8,10,7,3,1,3,12,13,meio
+2020/21,8,Murata,9,10,8,2,4,2,9,6,meio
+2020/21,8,Juvenes/Dogana,10,10,7,3,1,3,9,12,meio
+2020/21,8,Pennarossa,11,9,7,3,0,4,5,7,meio
+2020/21,8,Domagnano,12,9,8,2,3,3,6,11,meio
+2020/21,8,Cailungo,13,4,8,1,1,6,11,18,meio
+2020/21,8,Cosmos (San Marino),14,4,7,1,1,5,6,19,meio
+2020/21,8,Faetano,15,1,8,0,1,7,6,19,meio
+2020/21,9,La Fiorita,1,24,8,8,0,0,20,2,titulo
+2020/21,9,Libertas,2,21,9,7,0,2,15,8,meio
+2020/21,9,Tre Fiori,3,15,8,4,3,1,15,3,meio
+2020/21,9,Tre Penne,4,15,8,5,0,3,18,9,meio
+2020/21,9,San Giovanni,5,14,9,4,2,3,11,12,meio
+2020/21,9,Virtus,6,13,8,3,4,1,10,6,meio
+2020/21,9,Folgore Falciano,7,13,8,4,1,3,6,5,meio
+2020/21,9,Pennarossa,8,10,8,3,1,4,7,9,meio
+2020/21,9,Juvenes/Dogana,9,10,8,3,1,4,9,16,meio
+2020/21,9,Domagnano,10,10,9,2,4,3,8,13,meio
+2020/21,9,Fiorentino,11,10,8,3,1,4,13,17,meio
+2020/21,9,Murata,12,10,9,2,4,3,9,7,meio
+2020/21,9,Cosmos (San Marino),13,4,8,1,1,6,6,20,meio
+2020/21,9,Faetano,14,4,9,1,1,7,7,19,meio
+2020/21,9,Cailungo,15,4,9,1,1,7,11,19,meio
+2020/21,10,La Fiorita,1,27,9,9,0,0,22,3,titulo
+2020/21,10,Libertas,2,21,9,7,0,2,15,8,meio
+2020/21,10,Tre Penne,3,18,9,6,0,3,20,10,meio
+2020/21,10,Tre Fiori,4,16,9,4,4,1,17,5,meio
+2020/21,10,Virtus,5,14,9,3,5,1,11,7,meio
+2020/21,10,Folgore Falciano,6,14,9,4,2,3,7,6,meio
+2020/21,10,San Giovanni,7,14,10,4,2,4,12,14,meio
+2020/21,10,Pennarossa,8,13,9,4,1,4,9,10,meio
+2020/21,10,Fiorentino,9,11,9,3,2,4,15,19,meio
+2020/21,10,Domagnano,10,11,10,2,5,3,10,15,meio
+2020/21,10,Murata,11,10,10,2,4,4,10,9,meio
+2020/21,10,Juvenes/Dogana,12,10,9,3,1,5,10,18,meio
+2020/21,10,Cailungo,13,7,10,2,1,7,14,19,meio
+2020/21,10,Faetano,14,5,10,1,2,7,9,21,meio
+2020/21,10,Cosmos (San Marino),15,4,9,1,1,7,6,23,meio
+2020/21,11,La Fiorita,1,27,10,9,0,1,22,4,titulo
+2020/21,11,Libertas,2,21,10,7,0,3,17,11,meio
+2020/21,11,Tre Fiori,3,19,10,5,4,1,20,7,meio
+2020/21,11,Tre Penne,4,18,10,6,0,4,22,14,meio
+2020/21,11,Folgore Falciano,5,17,10,5,2,3,12,6,meio
+2020/21,11,San Giovanni,6,17,11,5,2,4,16,16,meio
+2020/21,11,Pennarossa,7,16,10,5,1,4,10,10,meio
+2020/21,11,Virtus,8,14,10,3,5,2,11,8,meio
+2020/21,11,Fiorentino,9,14,10,4,2,4,17,20,meio
+2020/21,11,Murata,10,13,11,3,4,4,11,9,meio
+2020/21,11,Juvenes/Dogana,11,13,10,4,1,5,13,20,meio
+2020/21,11,Domagnano,12,11,11,2,5,4,11,17,meio
+2020/21,11,Cailungo,13,7,10,2,1,7,14,19,meio
+2020/21,11,Faetano,14,5,11,1,2,8,11,24,meio
+2020/21,11,Cosmos (San Marino),15,4,10,1,1,8,6,28,meio
+2020/21,12,La Fiorita,1,30,11,10,0,1,28,4,titulo
+2020/21,12,Libertas,2,24,11,8,0,3,20,11,meio
+2020/21,12,Tre Penne,3,21,11,7,0,4,24,15,meio
+2020/21,12,Folgore Falciano,4,20,11,6,2,3,15,6,meio
+2020/21,12,Tre Fiori,5,20,11,5,5,1,21,8,meio
+2020/21,12,San Giovanni,6,17,12,5,2,5,16,19,meio
+2020/21,12,Pennarossa,7,17,11,5,2,4,11,11,meio
+2020/21,12,Virtus,8,17,11,4,5,2,13,9,meio
+2020/21,12,Fiorentino,9,15,11,4,3,4,17,20,meio
+2020/21,12,Murata,10,14,12,3,5,4,11,9,meio
+2020/21,12,Juvenes/Dogana,11,13,11,4,1,6,13,26,meio
+2020/21,12,Domagnano,12,11,12,2,5,5,11,20,meio
+2020/21,12,Cailungo,13,7,11,2,1,8,15,21,meio
+2020/21,12,Faetano,14,5,11,1,2,8,11,24,meio
+2020/21,12,Cosmos (San Marino),15,4,11,1,1,9,7,30,meio
+2020/21,13,La Fiorita,1,33,12,11,0,1,32,4,titulo
+2020/21,13,Libertas,2,25,12,8,1,3,20,11,meio
+2020/21,13,Tre Penne,3,24,12,8,0,4,25,15,meio
+2020/21,13,Folgore Falciano,4,23,12,7,2,3,21,7,meio
+2020/21,13,Tre Fiori,5,23,12,6,5,1,24,9,meio
+2020/21,13,Pennarossa,6,20,12,6,2,4,13,12,meio
+2020/21,13,San Giovanni,7,18,13,5,3,5,16,19,meio
+2020/21,13,Virtus,8,17,12,4,5,3,13,10,meio
+2020/21,13,Murata,9,15,13,3,6,4,11,9,meio
+2020/21,13,Fiorentino,10,15,12,4,3,5,17,24,meio
+2020/21,13,Juvenes/Dogana,11,13,12,4,1,7,14,32,meio
+2020/21,13,Domagnano,12,11,12,2,5,5,11,20,meio
+2020/21,13,Cailungo,13,7,12,2,1,9,16,24,meio
+2020/21,13,Faetano,14,6,12,1,3,8,11,24,meio
+2020/21,13,Cosmos (San Marino),15,4,12,1,1,10,8,32,meio
+2020/21,14,La Fiorita,1,36,13,12,0,1,33,4,titulo
+2020/21,14,Libertas,2,28,13,9,1,3,21,11,meio
+2020/21,14,Tre Penne,3,27,13,9,0,4,29,18,meio
+2020/21,14,Folgore Falciano,4,26,13,8,2,3,23,8,meio
+2020/21,14,Tre Fiori,5,23,13,6,5,2,24,10,meio
+2020/21,14,Pennarossa,6,21,13,6,3,4,14,13,meio
+2020/21,14,San Giovanni,7,19,14,5,4,5,17,20,meio
+2020/21,14,Virtus,8,17,13,4,5,4,13,11,meio
+2020/21,14,Juvenes/Dogana,9,16,13,5,1,7,19,34,meio
+2020/21,14,Murata,10,15,13,3,6,4,11,9,meio
+2020/21,14,Fiorentino,11,15,13,4,3,6,18,26,meio
+2020/21,14,Domagnano,12,11,13,2,5,6,14,24,meio
+2020/21,14,Cailungo,13,8,13,2,2,9,17,25,meio
+2020/21,14,Faetano,14,7,13,1,4,8,12,25,meio
+2020/21,14,Cosmos (San Marino),15,4,13,1,1,11,10,37,meio
+2020/21,15,La Fiorita,1,37,14,12,1,1,34,5,titulo
+2020/21,15,Libertas,2,29,14,9,2,3,21,11,meio
+2020/21,15,Folgore Falciano,3,27,14,8,3,3,25,10,meio
+2020/21,15,Tre Penne,4,27,14,9,0,5,30,20,meio
+2020/21,15,Tre Fiori,5,26,14,7,5,2,26,11,meio
+2020/21,15,Pennarossa,6,21,14,6,3,5,15,15,meio
+2020/21,15,Juvenes/Dogana,7,19,14,6,1,7,23,34,meio
+2020/21,15,San Giovanni,8,19,14,5,4,5,17,20,meio
+2020/21,15,Murata,9,18,14,4,6,4,14,9,meio
+2020/21,15,Virtus,10,18,14,4,6,4,14,12,meio
+2020/21,15,Fiorentino,11,16,14,4,4,6,18,26,meio
+2020/21,15,Domagnano,12,12,14,2,6,6,16,26,meio
+2020/21,15,Faetano,13,10,14,2,4,8,14,26,meio
+2020/21,15,Cailungo,14,8,14,2,2,10,17,29,meio
+2020/21,15,Cosmos (San Marino),15,4,14,1,1,12,10,40,meio
+2021/22,1,La Fiorita,1,3,1,1,0,0,5,0,titulo
+2021/22,1,San Giovanni,2,3,1,1,0,0,4,0,meio
+2021/22,1,Fiorentino,3,3,1,1,0,0,3,0,meio
+2021/22,1,Tre Penne,4,3,1,1,0,0,2,0,meio
+2021/22,1,Tre Fiori,5,3,1,1,0,0,2,1,meio
+2021/22,1,Domagnano,6,3,1,1,0,0,1,0,meio
+2021/22,1,Pennarossa,7,3,1,1,0,0,1,0,meio
+2021/22,1,Murata,8,0,1,0,0,1,1,2,meio
+2021/22,1,Faetano,9,0,1,0,0,1,0,1,meio
+2021/22,1,Folgore Falciano,10,0,1,0,0,1,0,1,meio
+2021/22,1,Virtus,11,0,1,0,0,1,0,2,meio
+2021/22,1,Cailungo,12,0,1,0,0,1,0,3,meio
+2021/22,1,Juvenes/Dogana,13,0,1,0,0,1,0,4,meio
+2021/22,1,Libertas,14,0,1,0,0,1,0,5,meio
+2021/22,2,La Fiorita,1,6,2,2,0,0,6,0,titulo
+2021/22,2,Domagnano,2,6,2,2,0,0,4,0,meio
+2021/22,2,Tre Penne,3,6,2,2,0,0,3,0,meio
+2021/22,2,Pennarossa,4,6,2,2,0,0,2,0,meio
+2021/22,2,Fiorentino,5,4,2,1,1,0,4,1,meio
+2021/22,2,San Giovanni,6,3,2,1,0,1,4,1,meio
+2021/22,2,Tre Fiori,7,3,1,1,0,0,2,1,meio
+2021/22,2,Virtus,8,3,2,1,0,1,2,2,meio
+2021/22,2,Libertas,9,3,2,1,0,1,4,7,meio
+2021/22,2,Folgore Falciano,10,1,2,0,1,1,1,2,meio
+2021/22,2,Murata,11,0,2,0,0,2,1,3,meio
+2021/22,2,Cosmos (San Marino),12,0,1,0,0,1,0,2,meio
+2021/22,2,Faetano,13,0,2,0,0,2,2,5,meio
+2021/22,2,Juvenes/Dogana,14,0,2,0,0,2,0,5,meio
+2021/22,2,Cailungo,15,0,2,0,0,2,0,6,meio
+2021/22,3,La Fiorita,1,9,3,3,0,0,8,0,titulo
+2021/22,3,Domagnano,2,9,3,3,0,0,7,0,meio
+2021/22,3,Tre Penne,3,9,3,3,0,0,6,0,meio
+2021/22,3,Pennarossa,4,9,3,3,0,0,4,1,meio
+2021/22,3,Virtus,5,6,3,2,0,1,4,3,meio
+2021/22,3,Libertas,6,6,3,2,0,1,6,8,meio
+2021/22,3,Fiorentino,7,4,3,1,1,1,4,4,meio
+2021/22,3,Folgore Falciano,8,4,3,1,1,1,3,3,meio
+2021/22,3,San Giovanni,9,3,2,1,0,1,4,1,meio
+2021/22,3,Tre Fiori,10,3,2,1,0,1,3,3,meio
+2021/22,3,Faetano,11,0,3,0,0,3,3,7,meio
+2021/22,3,Cosmos (San Marino),12,0,2,0,0,2,0,4,meio
+2021/22,3,Murata,13,0,3,0,0,3,1,6,meio
+2021/22,3,Juvenes/Dogana,14,0,3,0,0,3,1,7,meio
+2021/22,3,Cailungo,15,0,3,0,0,3,1,8,meio
+2021/22,4,La Fiorita,1,12,4,4,0,0,10,1,titulo
+2021/22,4,Domagnano,2,12,4,4,0,0,9,1,meio
+2021/22,4,Tre Penne,3,12,4,4,0,0,8,1,meio
+2021/22,4,Pennarossa,4,10,4,3,1,0,4,1,meio
+2021/22,4,Libertas,5,9,4,3,0,1,8,8,meio
+2021/22,4,Virtus,6,6,4,2,0,2,5,5,meio
+2021/22,4,Fiorentino,7,5,4,1,2,1,4,4,meio
+2021/22,4,Folgore Falciano,8,4,3,1,1,1,3,3,meio
+2021/22,4,San Giovanni,9,3,3,1,0,2,4,3,meio
+2021/22,4,Faetano,10,3,4,1,0,3,6,7,meio
+2021/22,4,Tre Fiori,11,3,3,1,0,2,4,5,meio
+2021/22,4,Murata,12,1,4,0,1,3,1,6,meio
+2021/22,4,Juvenes/Dogana,13,1,4,0,1,3,1,7,meio
+2021/22,4,Cosmos (San Marino),14,0,3,0,0,3,0,7,meio
+2021/22,4,Cailungo,15,0,4,0,0,4,2,10,meio
+2021/22,5,La Fiorita,1,15,5,5,0,0,11,1,titulo
+2021/22,5,Domagnano,2,12,5,4,0,1,10,3,meio
+2021/22,5,Tre Penne,3,12,5,4,0,1,8,2,meio
+2021/22,5,Pennarossa,4,10,5,3,1,1,5,3,meio
+2021/22,5,Libertas,5,9,5,3,0,2,8,9,meio
+2021/22,5,Folgore Falciano,6,7,4,2,1,1,5,4,meio
+2021/22,5,San Giovanni,7,6,4,2,0,2,5,3,meio
+2021/22,5,Tre Fiori,8,6,4,2,0,2,6,6,meio
+2021/22,5,Virtus,9,6,4,2,0,2,5,5,meio
+2021/22,5,Fiorentino,10,6,5,1,3,1,4,4,meio
+2021/22,5,Murata,11,4,5,1,1,3,2,6,meio
+2021/22,5,Juvenes/Dogana,12,4,5,1,1,3,3,8,meio
+2021/22,5,Faetano,13,3,5,1,0,4,6,8,meio
+2021/22,5,Cosmos (San Marino),14,1,4,0,1,3,0,7,meio
+2021/22,5,Cailungo,15,0,5,0,0,5,3,12,meio
+2021/22,6,La Fiorita,1,16,6,5,1,0,11,1,titulo
+2021/22,6,Tre Penne,2,15,6,5,0,1,11,4,meio
+2021/22,6,Domagnano,3,12,6,4,0,2,12,7,meio
+2021/22,6,Pennarossa,4,10,5,3,1,1,5,3,meio
+2021/22,6,Tre Fiori,5,9,5,3,0,2,10,8,meio
+2021/22,6,Fiorentino,6,9,6,2,3,1,5,4,meio
+2021/22,6,Libertas,7,9,6,3,0,3,10,12,meio
+2021/22,6,Folgore Falciano,8,8,5,2,2,1,5,4,meio
+2021/22,6,San Giovanni,9,7,5,2,1,2,5,3,meio
+2021/22,6,Virtus,10,7,5,2,1,2,5,5,meio
+2021/22,6,Murata,11,7,6,2,1,3,4,6,meio
+2021/22,6,Faetano,12,4,6,1,1,4,6,8,meio
+2021/22,6,Juvenes/Dogana,13,4,6,1,1,4,3,9,meio
+2021/22,6,Cailungo,14,1,6,0,1,5,3,12,meio
+2021/22,6,Cosmos (San Marino),15,1,5,0,1,4,0,9,meio
+2021/22,7,Tre Penne,1,18,7,6,0,1,13,4,titulo
+2021/22,7,La Fiorita,2,17,7,5,2,0,13,3,meio
+2021/22,7,Pennarossa,3,13,6,4,1,1,8,5,meio
+2021/22,7,Tre Fiori,4,12,6,4,0,2,14,10,meio
+2021/22,7,Domagnano,5,12,7,4,0,3,13,9,meio
+2021/22,7,Virtus,6,10,6,3,1,2,6,5,meio
+2021/22,7,Murata,7,10,7,3,1,3,6,7,meio
+2021/22,7,Fiorentino,8,9,7,2,3,2,7,7,meio
+2021/22,7,Libertas,9,9,6,3,0,3,10,12,meio
+2021/22,7,Folgore Falciano,10,8,6,2,2,2,5,5,meio
+2021/22,7,San Giovanni,11,7,6,2,1,3,7,7,meio
+2021/22,7,Faetano,12,7,7,2,1,4,8,9,meio
+2021/22,7,Juvenes/Dogana,13,5,7,1,2,4,5,11,meio
+2021/22,7,Cailungo,14,1,7,0,1,6,4,14,meio
+2021/22,7,Cosmos (San Marino),15,1,6,0,1,5,0,11,meio
+2021/22,8,Tre Penne,1,21,8,7,0,1,16,4,titulo
+2021/22,8,La Fiorita,2,17,8,5,2,1,13,5,meio
+2021/22,8,Pennarossa,3,16,7,5,1,1,9,5,meio
+2021/22,8,Virtus,4,13,7,4,1,2,8,5,meio
+2021/22,8,Libertas,5,12,7,4,0,3,16,12,meio
+2021/22,8,Domagnano,6,12,8,4,0,4,13,10,meio
+2021/22,8,Tre Fiori,7,12,7,4,0,3,14,13,meio
+2021/22,8,Folgore Falciano,8,11,7,3,2,2,7,5,meio
+2021/22,8,Murata,9,11,8,3,2,3,6,7,meio
+2021/22,8,Fiorentino,10,10,8,2,4,2,9,9,meio
+2021/22,8,Faetano,11,8,8,2,2,4,10,11,meio
+2021/22,8,San Giovanni,12,7,7,2,1,4,7,9,meio
+2021/22,8,Juvenes/Dogana,13,6,8,1,3,4,5,11,meio
+2021/22,8,Cailungo,14,1,7,0,1,6,4,14,meio
+2021/22,8,Cosmos (San Marino),15,1,7,0,1,6,0,17,meio
+2021/22,9,Tre Penne,1,22,9,7,1,1,19,7,titulo
+2021/22,9,La Fiorita,2,20,9,6,2,1,15,6,meio
+2021/22,9,Pennarossa,3,17,8,5,2,1,10,6,meio
+2021/22,9,Tre Fiori,4,15,8,5,0,3,19,13,meio
+2021/22,9,Libertas,5,15,8,5,0,3,17,12,meio
+2021/22,9,Murata,6,14,9,4,2,3,8,7,meio
+2021/22,9,Virtus,7,13,8,4,1,3,8,6,meio
+2021/22,9,Folgore Falciano,8,12,8,3,3,2,8,6,meio
+2021/22,9,Domagnano,9,12,9,4,0,5,13,12,meio
+2021/22,9,Faetano,10,11,9,3,2,4,13,12,meio
+2021/22,9,Fiorentino,11,10,8,2,4,2,9,9,meio
+2021/22,9,San Giovanni,12,8,8,2,2,4,10,12,meio
+2021/22,9,Juvenes/Dogana,13,6,9,1,3,5,6,14,meio
+2021/22,9,Cailungo,14,1,8,0,1,7,5,16,meio
+2021/22,9,Cosmos (San Marino),15,1,8,0,1,7,0,22,meio
+2021/22,10,Tre Penne,1,25,10,8,1,1,23,9,titulo
+2021/22,10,La Fiorita,2,21,10,6,3,1,15,6,meio
+2021/22,10,Tre Fiori,3,18,9,6,0,3,22,15,meio
+2021/22,10,Pennarossa,4,18,9,5,3,1,11,7,meio
+2021/22,10,Virtus,5,16,9,5,1,3,10,7,meio
+2021/22,10,Libertas,6,15,9,5,0,4,19,15,meio
+2021/22,10,Murata,7,15,10,4,3,3,9,8,meio
+2021/22,10,Fiorentino,8,13,9,3,4,2,12,11,meio
+2021/22,10,Domagnano,9,12,9,4,0,5,13,12,meio
+2021/22,10,Faetano,10,12,10,3,3,4,13,12,meio
+2021/22,10,Folgore Falciano,11,12,9,3,3,3,10,10,meio
+2021/22,10,San Giovanni,12,11,9,3,2,4,15,13,meio
+2021/22,10,Juvenes/Dogana,13,6,10,1,3,6,7,16,meio
+2021/22,10,Cailungo,14,1,9,0,1,8,7,19,meio
+2021/22,10,Cosmos (San Marino),15,1,9,0,1,8,1,27,meio
+2021/22,11,Tre Penne,1,28,11,9,1,1,26,9,titulo
+2021/22,11,La Fiorita,2,22,11,6,4,1,16,7,meio
+2021/22,11,Tre Fiori,3,21,10,7,0,3,25,15,meio
+2021/22,11,Virtus,4,19,10,6,1,3,12,8,meio
+2021/22,11,Pennarossa,5,18,10,5,3,2,11,10,meio
+2021/22,11,Libertas,6,16,10,5,1,4,20,16,meio
+2021/22,11,Folgore Falciano,7,15,10,4,3,3,13,10,meio
+2021/22,11,Murata,8,15,11,4,3,4,9,11,meio
+2021/22,11,Domagnano,9,13,10,4,1,5,13,12,meio
+2021/22,11,Fiorentino,10,13,10,3,4,3,13,13,meio
+2021/22,11,San Giovanni,11,12,10,3,3,4,16,14,meio
+2021/22,11,Faetano,12,12,11,3,3,5,13,15,meio
+2021/22,11,Juvenes/Dogana,13,6,10,1,3,6,7,16,meio
+2021/22,11,Cailungo,14,2,10,0,2,8,8,20,meio
+2021/22,11,Cosmos (San Marino),15,2,10,0,2,8,1,27,meio
+2021/22,12,Tre Penne,1,31,12,10,1,1,31,11,titulo
+2021/22,12,La Fiorita,2,25,12,7,4,1,18,8,meio
+2021/22,12,Tre Fiori,3,22,11,7,1,3,25,15,meio
+2021/22,12,Virtus,4,22,11,7,1,3,13,8,meio
+2021/22,12,Libertas,5,19,11,6,1,4,27,17,meio
+2021/22,12,Pennarossa,6,18,11,5,3,3,11,11,meio
+2021/22,12,Folgore Falciano,7,16,11,4,4,3,13,10,meio
+2021/22,12,Murata,8,16,12,4,4,4,10,12,meio
+2021/22,12,San Giovanni,9,13,11,3,4,4,17,15,meio
+2021/22,12,Domagnano,10,13,11,4,1,6,14,14,meio
+2021/22,12,Fiorentino,11,13,11,3,4,4,15,18,meio
+2021/22,12,Faetano,12,12,11,3,3,5,13,15,meio
+2021/22,12,Juvenes/Dogana,13,6,11,1,3,7,8,23,meio
+2021/22,12,Cailungo,14,5,11,1,2,8,10,21,meio
+2021/22,12,Cosmos (San Marino),15,2,11,0,2,9,2,29,meio
+2021/22,13,Tre Penne,1,34,13,11,1,1,37,11,titulo
+2021/22,13,Tre Fiori,2,25,12,8,1,3,28,16,meio
+2021/22,13,La Fiorita,3,25,12,7,4,1,18,8,meio
+2021/22,13,Virtus,4,23,12,7,2,3,13,8,meio
+2021/22,13,Libertas,5,20,12,6,2,4,28,18,meio
+2021/22,13,Pennarossa,6,19,12,5,4,3,12,12,meio
+2021/22,13,Folgore Falciano,7,17,12,4,5,3,13,10,meio
+2021/22,13,Murata,8,16,13,4,4,5,11,14,meio
+2021/22,13,Faetano,9,15,12,4,3,5,15,16,meio
+2021/22,13,San Giovanni,10,14,12,3,5,4,17,15,meio
+2021/22,13,Fiorentino,11,13,12,3,4,5,16,21,meio
+2021/22,13,Domagnano,12,13,12,4,1,7,14,20,meio
+2021/22,13,Juvenes/Dogana,13,7,12,1,4,7,9,24,meio
+2021/22,13,Cailungo,14,6,12,1,3,8,10,21,meio
+2021/22,13,Cosmos (San Marino),15,3,12,0,3,9,3,30,meio
+2021/22,14,Tre Penne,1,35,14,11,2,1,37,11,titulo
+2021/22,14,Tre Fiori,2,26,13,8,2,3,29,17,meio
+2021/22,14,La Fiorita,3,26,13,7,5,1,18,8,meio
+2021/22,14,Virtus,4,24,13,7,3,3,14,9,meio
+2021/22,14,Libertas,5,20,13,6,2,5,29,21,meio
+2021/22,14,Folgore Falciano,6,20,13,5,5,3,15,10,meio
+2021/22,14,Pennarossa,7,20,13,5,5,3,12,12,meio
+2021/22,14,San Giovanni,8,17,13,4,5,4,18,15,meio
+2021/22,14,Faetano,9,16,13,4,4,5,15,16,meio
+2021/22,14,Murata,10,16,13,4,4,5,11,14,meio
+2021/22,14,Domagnano,11,16,13,5,1,7,17,21,meio
+2021/22,14,Fiorentino,12,13,13,3,4,6,16,22,meio
+2021/22,14,Cailungo,13,9,13,2,3,8,14,21,meio
+2021/22,14,Juvenes/Dogana,14,7,13,1,4,8,9,28,meio
+2021/22,14,Cosmos (San Marino),15,3,13,0,3,10,3,32,meio
+2021/22,15,Tre Penne,1,35,14,11,2,1,37,11,titulo
+2021/22,15,Tre Fiori,2,29,14,9,2,3,31,17,meio
+2021/22,15,La Fiorita,3,27,14,7,6,1,18,8,meio
+2021/22,15,Virtus,4,27,14,8,3,3,16,10,meio
+2021/22,15,Pennarossa,5,23,14,6,5,3,15,12,meio
+2021/22,15,Libertas,6,21,14,6,3,5,31,23,meio
+2021/22,15,Folgore Falciano,7,21,14,5,6,3,17,12,meio
+2021/22,15,Faetano,8,19,14,5,4,5,19,16,meio
+2021/22,15,San Giovanni,9,18,14,4,6,4,18,15,meio
+2021/22,15,Domagnano,10,17,14,5,2,7,17,21,meio
+2021/22,15,Murata,11,16,14,4,4,6,12,16,meio
+2021/22,15,Fiorentino,12,14,14,3,5,6,16,22,meio
+2021/22,15,Cailungo,13,9,14,2,3,9,14,25,meio
+2021/22,15,Juvenes/Dogana,14,7,14,1,4,9,9,30,meio
+2021/22,15,Cosmos (San Marino),15,3,14,0,3,11,3,35,meio
+2021/22,16,Tre Penne,1,35,15,11,2,2,38,13,titulo
+2021/22,16,Tre Fiori,2,30,15,9,3,3,31,17,meio
+2021/22,16,La Fiorita,3,30,15,8,6,1,21,8,meio
+2021/22,16,Virtus,4,30,15,9,3,3,18,11,meio
+2021/22,16,Pennarossa,5,23,15,6,5,4,15,14,meio
+2021/22,16,Faetano,6,22,15,6,4,5,21,16,meio
+2021/22,16,Libertas,7,21,15,6,3,6,31,26,meio
+2021/22,16,Folgore Falciano,8,21,15,5,6,4,17,13,meio
+2021/22,16,Domagnano,9,20,15,6,2,7,18,21,meio
+2021/22,16,San Giovanni,10,18,15,4,6,5,19,19,meio
+2021/22,16,Fiorentino,11,17,15,4,5,6,20,22,meio
+2021/22,16,Murata,12,17,15,4,5,6,12,16,meio
+2021/22,16,Juvenes/Dogana,13,10,15,2,4,9,13,31,meio
+2021/22,16,Cailungo,14,9,15,2,3,10,14,29,meio
+2021/22,16,Cosmos (San Marino),15,3,14,0,3,11,3,35,meio
+2021/22,17,Tre Penne,1,38,16,12,2,2,45,14,titulo
+2021/22,17,La Fiorita,2,33,16,9,6,1,22,8,meio
+2021/22,17,Virtus,3,33,16,10,3,3,20,11,meio
+2021/22,17,Tre Fiori,4,30,15,9,3,3,31,17,meio
+2021/22,17,Libertas,5,24,16,7,3,6,33,27,meio
+2021/22,17,Pennarossa,6,24,16,6,6,4,16,15,meio
+2021/22,17,Faetano,7,22,16,6,4,6,22,18,meio
+2021/22,17,Folgore Falciano,8,22,16,5,7,4,17,13,meio
+2021/22,17,Domagnano,9,21,16,6,3,7,19,22,meio
+2021/22,17,San Giovanni,10,19,16,4,7,5,20,20,meio
+2021/22,17,Fiorentino,11,18,16,4,6,6,20,22,meio
+2021/22,17,Murata,12,17,16,4,5,7,12,17,meio
+2021/22,17,Cailungo,13,10,16,2,4,10,15,30,meio
+2021/22,17,Juvenes/Dogana,14,10,16,2,4,10,14,38,meio
+2021/22,17,Cosmos (San Marino),15,3,15,0,3,12,3,37,meio
+2021/22,18,Tre Penne,1,39,17,12,3,2,46,15,titulo
+2021/22,18,La Fiorita,2,36,17,10,6,1,24,8,meio
+2021/22,18,Virtus,3,34,17,10,4,3,20,11,meio
+2021/22,18,Tre Fiori,4,33,16,10,3,3,34,18,meio
+2021/22,18,Folgore Falciano,5,25,17,6,7,4,21,13,meio
+2021/22,18,Pennarossa,6,25,17,6,7,4,17,16,meio
+2021/22,18,Libertas,7,24,17,7,3,7,34,30,meio
+2021/22,18,Domagnano,8,24,17,7,3,7,22,23,meio
+2021/22,18,Faetano,9,23,17,6,5,6,22,18,meio
+2021/22,18,San Giovanni,10,19,16,4,7,5,20,20,meio
+2021/22,18,Fiorentino,11,18,17,4,6,7,21,25,meio
+2021/22,18,Murata,12,18,17,4,6,7,13,18,meio
+2021/22,18,Cailungo,13,11,17,2,5,10,16,31,meio
+2021/22,18,Juvenes/Dogana,14,10,17,2,4,11,14,42,meio
+2021/22,18,Cosmos (San Marino),15,3,16,0,3,13,3,39,meio
+2021/22,19,Tre Penne,1,42,18,13,3,2,48,16,titulo
+2021/22,19,La Fiorita,2,37,18,10,7,1,27,11,meio
+2021/22,19,Virtus,3,35,18,10,5,3,20,11,meio
+2021/22,19,Tre Fiori,4,34,17,10,4,3,37,21,meio
+2021/22,19,Pennarossa,5,28,18,7,7,4,19,16,meio
+2021/22,19,Libertas,6,27,18,8,3,7,35,30,meio
+2021/22,19,Faetano,7,26,18,7,5,6,23,18,meio
+2021/22,19,Folgore Falciano,8,25,17,6,7,4,21,13,meio
+2021/22,19,Domagnano,9,25,18,7,4,7,22,23,meio
+2021/22,19,Fiorentino,10,21,18,5,6,7,24,27,meio
+2021/22,19,San Giovanni,11,19,17,4,7,6,20,21,meio
+2021/22,19,Murata,12,18,18,4,6,8,15,21,meio
+2021/22,19,Cailungo,13,11,18,2,5,11,17,33,meio
+2021/22,19,Juvenes/Dogana,14,10,18,2,4,12,14,44,meio
+2021/22,19,Cosmos (San Marino),15,3,17,0,3,14,3,40,meio
+2021/22,20,Tre Penne,1,42,19,13,3,3,50,19,titulo
+2021/22,20,La Fiorita,2,40,19,11,7,1,30,13,meio
+2021/22,20,Tre Fiori,3,35,18,10,5,3,38,22,meio
+2021/22,20,Virtus,4,35,18,10,5,3,20,11,meio
+2021/22,20,Libertas,5,30,19,9,3,7,38,30,meio
+2021/22,20,Faetano,6,29,19,8,5,6,25,19,meio
+2021/22,20,Pennarossa,7,29,19,7,8,4,20,17,meio
+2021/22,20,Folgore Falciano,8,25,18,6,7,5,21,14,meio
+2021/22,20,Domagnano,9,25,19,7,4,8,22,25,meio
+2021/22,20,Fiorentino,10,24,19,6,6,7,27,27,meio
+2021/22,20,San Giovanni,11,19,18,4,7,7,21,23,meio
+2021/22,20,Murata,12,18,19,4,6,9,15,24,meio
+2021/22,20,Cailungo,13,14,19,3,5,11,18,33,meio
+2021/22,20,Juvenes/Dogana,14,13,19,3,4,12,16,44,meio
+2021/22,20,Cosmos (San Marino),15,3,18,0,3,15,3,43,meio
+2021/22,21,Tre Penne,1,43,20,13,4,3,51,20,titulo
+2021/22,21,La Fiorita,2,40,20,11,7,2,30,15,meio
+2021/22,21,Virtus,3,38,19,11,5,3,22,11,meio
+2021/22,21,Tre Fiori,4,36,19,10,6,3,39,23,meio
+2021/22,21,Libertas,5,31,20,9,4,7,39,31,meio
+2021/22,21,Faetano,6,29,20,8,5,7,25,20,meio
+2021/22,21,Pennarossa,7,29,19,7,8,4,20,17,meio
+2021/22,21,Folgore Falciano,8,28,19,7,7,5,22,14,meio
+2021/22,21,Fiorentino,9,27,20,7,6,7,32,27,meio
+2021/22,21,Domagnano,10,26,20,7,5,8,23,26,meio
+2021/22,21,Murata,11,21,20,5,6,9,18,24,meio
+2021/22,21,San Giovanni,12,20,19,4,8,7,22,24,meio
+2021/22,21,Cailungo,13,15,20,3,6,11,19,34,meio
+2021/22,21,Juvenes/Dogana,14,13,20,3,4,13,16,49,meio
+2021/22,21,Cosmos (San Marino),15,3,19,0,3,16,3,46,meio
+2021/22,22,Tre Penne,1,46,21,14,4,3,54,21,titulo
+2021/22,22,La Fiorita,2,43,21,12,7,2,34,15,meio
+2021/22,22,Virtus,3,41,20,12,5,3,24,12,meio
+2021/22,22,Tre Fiori,4,39,20,11,6,3,40,23,meio
+2021/22,22,Faetano,5,32,21,9,5,7,28,21,meio
+2021/22,22,Pennarossa,6,32,20,8,8,4,22,18,meio
+2021/22,22,Libertas,7,31,20,9,4,7,39,31,meio
+2021/22,22,Folgore Falciano,8,28,20,7,7,6,23,16,meio
+2021/22,22,Fiorentino,9,27,21,7,6,8,33,29,meio
+2021/22,22,Domagnano,10,26,21,7,5,9,24,29,meio
+2021/22,22,Murata,11,22,21,5,7,9,18,24,meio
+2021/22,22,San Giovanni,12,20,20,4,8,8,22,25,meio
+2021/22,22,Cailungo,13,16,21,3,7,11,19,34,meio
+2021/22,22,Juvenes/Dogana,14,13,21,3,4,14,16,53,meio
+2021/22,22,Cosmos (San Marino),15,3,20,0,3,17,4,49,meio
+2021/22,23,Tre Penne,1,47,22,14,5,3,55,22,titulo
+2021/22,23,La Fiorita,2,46,22,13,7,2,35,15,meio
+2021/22,23,Virtus,3,41,21,12,5,4,25,14,meio
+2021/22,23,Tre Fiori,4,40,21,11,7,3,41,24,meio
+2021/22,23,Faetano,5,35,22,10,5,7,30,21,meio
+2021/22,23,Pennarossa,6,35,21,9,8,4,23,18,meio
+2021/22,23,Libertas,7,34,21,10,4,7,40,31,meio
+2021/22,23,Folgore Falciano,8,28,21,7,7,7,23,17,meio
+2021/22,23,Fiorentino,9,27,22,7,6,9,33,31,meio
+2021/22,23,Domagnano,10,26,22,7,5,10,24,30,meio
+2021/22,23,San Giovanni,11,23,21,5,8,8,24,26,meio
+2021/22,23,Murata,12,22,22,5,7,10,18,25,meio
+2021/22,23,Cailungo,13,16,21,3,7,11,19,34,meio
+2021/22,23,Juvenes/Dogana,14,16,22,4,4,14,17,53,meio
+2021/22,23,Cosmos (San Marino),15,3,21,0,3,18,4,50,meio
+2021/22,24,Tre Penne,1,50,23,15,5,3,57,23,titulo
+2021/22,24,La Fiorita,2,49,23,14,7,2,37,15,meio
+2021/22,24,Virtus,3,44,22,13,5,4,28,14,meio
+2021/22,24,Tre Fiori,4,41,22,11,8,3,41,24,meio
+2021/22,24,Faetano,5,38,23,11,5,7,32,22,meio
+2021/22,24,Pennarossa,6,36,22,9,9,4,24,19,meio
+2021/22,24,Libertas,7,34,22,10,4,8,40,34,meio
+2021/22,24,Folgore Falciano,8,29,22,7,8,7,24,18,meio
+2021/22,24,Fiorentino,9,27,22,7,6,9,33,31,meio
+2021/22,24,Domagnano,10,27,23,7,6,10,24,30,meio
+2021/22,24,San Giovanni,11,23,22,5,8,9,25,28,meio
+2021/22,24,Murata,12,23,23,5,8,10,18,25,meio
+2021/22,24,Cailungo,13,16,22,3,7,12,19,36,meio
+2021/22,24,Juvenes/Dogana,14,16,23,4,4,15,18,55,meio
+2021/22,24,Cosmos (San Marino),15,4,22,0,4,18,4,50,meio
+2021/22,25,Tre Penne,1,51,24,15,6,3,57,23,titulo
+2021/22,25,La Fiorita,2,50,24,14,8,2,37,15,meio
+2021/22,25,Virtus,3,45,23,13,6,4,28,14,meio
+2021/22,25,Tre Fiori,4,42,23,11,9,3,41,24,meio
+2021/22,25,Faetano,5,39,24,11,6,7,32,22,meio
+2021/22,25,Pennarossa,6,37,23,9,10,4,24,19,meio
+2021/22,25,Libertas,7,34,23,10,4,9,41,37,meio
+2021/22,25,Folgore Falciano,8,30,23,7,9,7,24,18,meio
+2021/22,25,Fiorentino,9,30,23,8,6,9,36,32,meio
+2021/22,25,Domagnano,10,27,23,7,6,10,24,30,meio
+2021/22,25,San Giovanni,11,24,23,5,9,9,25,28,meio
+2021/22,25,Murata,12,24,24,5,9,10,18,25,meio
+2021/22,25,Cailungo,13,17,23,3,8,12,19,36,meio
+2021/22,25,Juvenes/Dogana,14,17,24,4,5,15,18,55,meio
+2021/22,25,Cosmos (San Marino),15,5,23,0,5,18,4,50,meio
+2021/22,26,La Fiorita,1,53,25,15,8,2,40,15,titulo
+2021/22,26,Tre Penne,2,52,25,15,7,3,58,24,meio
+2021/22,26,Virtus,3,46,24,13,7,4,29,15,meio
+2021/22,26,Tre Fiori,4,45,24,12,9,3,42,24,meio
+2021/22,26,Faetano,5,39,25,11,6,8,32,23,meio
+2021/22,26,Pennarossa,6,38,24,9,11,4,25,20,meio
+2021/22,26,Libertas,7,35,24,10,5,9,42,38,meio
+2021/22,26,Folgore Falciano,8,33,24,8,9,7,27,18,meio
+2021/22,26,Fiorentino,9,31,24,8,7,9,37,33,meio
+2021/22,26,Domagnano,10,30,24,8,6,10,25,30,meio
+2021/22,26,San Giovanni,11,24,24,5,9,10,25,31,meio
+2021/22,26,Murata,12,24,25,5,9,11,18,28,meio
+2021/22,26,Cailungo,13,18,24,3,9,12,20,37,meio
+2021/22,26,Juvenes/Dogana,14,17,24,4,5,15,18,55,meio
+2021/22,26,Cosmos (San Marino),15,5,24,0,5,19,4,51,meio
+2021/22,27,La Fiorita,1,56,26,16,8,2,42,16,titulo
+2021/22,27,Tre Penne,2,55,26,16,7,3,62,27,meio
+2021/22,27,Virtus,3,46,25,13,7,5,29,17,meio
+2021/22,27,Tre Fiori,4,45,25,12,9,4,42,28,meio
+2021/22,27,Pennarossa,5,41,25,10,11,4,27,20,meio
+2021/22,27,Faetano,6,39,25,11,6,8,32,23,meio
+2021/22,27,Libertas,7,38,25,11,5,9,44,39,meio
+2021/22,27,Folgore Falciano,8,36,25,9,9,7,31,18,meio
+2021/22,27,Fiorentino,9,31,25,8,7,10,40,37,meio
+2021/22,27,Domagnano,10,30,25,8,6,11,26,32,meio
+2021/22,27,San Giovanni,11,25,25,5,10,10,25,31,meio
+2021/22,27,Murata,12,25,26,5,10,11,18,28,meio
+2021/22,27,Cailungo,13,21,25,4,9,12,23,38,meio
+2021/22,27,Juvenes/Dogana,14,17,25,4,5,16,19,57,meio
+2021/22,27,Cosmos (San Marino),15,5,25,0,5,20,5,54,meio
+2021/22,28,Tre Penne,1,58,27,17,7,3,65,29,titulo
+2021/22,28,La Fiorita,2,56,26,16,8,2,42,16,meio
+2021/22,28,Virtus,3,49,26,14,7,5,31,17,meio
+2021/22,28,Tre Fiori,4,46,26,12,10,4,42,28,meio
+2021/22,28,Pennarossa,5,44,26,11,11,4,28,20,meio
+2021/22,28,Faetano,6,42,26,12,6,8,35,25,meio
+2021/22,28,Libertas,7,38,26,11,5,10,44,40,meio
+2021/22,28,Folgore Falciano,8,37,26,9,10,7,31,18,meio
+2021/22,28,Fiorentino,9,32,26,8,8,10,40,37,meio
+2021/22,28,Domagnano,10,30,26,8,6,12,28,35,meio
+2021/22,28,San Giovanni,11,26,26,5,11,10,25,31,meio
+2021/22,28,Murata,12,25,27,5,10,12,20,31,meio
+2021/22,28,Cailungo,13,21,26,4,9,13,23,40,meio
+2021/22,28,Juvenes/Dogana,14,20,26,5,5,16,22,58,meio
+2021/22,28,Cosmos (San Marino),15,5,26,0,5,21,6,57,meio
+2021/22,29,Tre Penne,1,59,28,17,8,3,65,29,titulo
+2021/22,29,La Fiorita,2,59,27,17,8,2,43,16,meio
+2021/22,29,Tre Fiori,3,49,27,13,10,4,43,28,meio
+2021/22,29,Virtus,4,49,27,14,7,6,31,18,meio
+2021/22,29,Pennarossa,5,44,27,11,11,5,28,21,meio
+2021/22,29,Faetano,6,43,27,12,7,8,35,25,meio
+2021/22,29,Libertas,7,41,27,12,5,10,45,40,meio
+2021/22,29,Folgore Falciano,8,40,27,10,10,7,36,20,meio
+2021/22,29,Fiorentino,9,35,27,9,8,10,43,37,meio
+2021/22,29,Domagnano,10,30,27,8,6,13,28,36,meio
+2021/22,29,San Giovanni,11,26,27,5,11,11,25,34,meio
+2021/22,29,Murata,12,25,27,5,10,12,20,31,meio
+2021/22,29,Cailungo,13,22,27,4,10,13,25,42,meio
+2021/22,29,Juvenes/Dogana,14,21,27,5,6,16,24,60,meio
+2021/22,29,Cosmos (San Marino),15,5,27,0,5,22,8,62,meio
+2021/22,30,La Fiorita,1,60,28,17,9,2,43,16,titulo
+2021/22,30,Tre Penne,2,59,28,17,8,3,65,29,meio
+2021/22,30,Tre Fiori,3,52,28,14,10,4,46,28,meio
+2021/22,30,Virtus,4,52,28,15,7,6,32,18,meio
+2021/22,30,Pennarossa,5,47,28,12,11,5,30,22,meio
+2021/22,30,Faetano,6,46,28,13,7,8,39,26,meio
+2021/22,30,Libertas,7,44,28,13,5,10,48,40,meio
+2021/22,30,Folgore Falciano,8,40,28,10,10,8,36,23,meio
+2021/22,30,Fiorentino,9,36,28,9,9,10,43,37,meio
+2021/22,30,Domagnano,10,30,28,8,6,14,28,40,meio
+2021/22,30,San Giovanni,11,29,28,6,11,11,29,34,meio
+2021/22,30,Murata,12,25,28,5,10,13,20,32,meio
+2021/22,30,Cailungo,13,22,28,4,10,14,26,46,meio
+2021/22,30,Juvenes/Dogana,14,21,28,5,6,17,24,63,meio
+2021/22,30,Cosmos (San Marino),15,5,28,0,5,23,9,64,meio
+2022/23,1,Juvenes/Dogana,1,3,1,1,0,0,4,0,titulo
+2022/23,1,Pennarossa,2,3,1,1,0,0,4,0,meio
+2022/23,1,Tre Fiori,3,3,1,1,0,0,4,0,meio
+2022/23,1,Cosmos (San Marino),4,3,1,1,0,0,4,1,meio
+2022/23,1,La Fiorita,5,3,1,1,0,0,2,0,meio
+2022/23,1,Virtus,6,3,1,1,0,0,2,1,meio
+2022/23,1,Folgore Falciano,7,1,1,0,1,0,0,0,meio
+2022/23,1,Libertas,8,1,1,0,1,0,0,0,meio
+2022/23,1,Domagnano,9,0,1,0,0,1,1,2,meio
+2022/23,1,Cailungo,10,0,1,0,0,1,0,2,meio
+2022/23,1,Murata,11,0,1,0,0,1,1,4,meio
+2022/23,1,Faetano,12,0,1,0,0,1,0,4,meio
+2022/23,1,Fiorentino,13,0,1,0,0,1,0,4,meio
+2022/23,1,San Giovanni,14,0,1,0,0,1,0,4,meio
+2022/23,2,Pennarossa,1,6,2,2,0,0,8,2,titulo
+2022/23,2,Cosmos (San Marino),2,6,2,2,0,0,7,1,meio
+2022/23,2,Tre Fiori,3,6,2,2,0,0,6,1,meio
+2022/23,2,La Fiorita,4,6,2,2,0,0,3,0,meio
+2022/23,2,Juvenes/Dogana,5,4,2,1,1,0,5,1,meio
+2022/23,2,Libertas,6,4,2,1,1,0,3,1,meio
+2022/23,2,Tre Penne,7,3,1,1,0,0,2,0,meio
+2022/23,2,Virtus,8,3,2,1,0,1,3,3,meio
+2022/23,2,Domagnano,9,1,2,0,1,1,2,3,meio
+2022/23,2,Folgore Falciano,10,1,2,0,1,1,0,1,meio
+2022/23,2,Cailungo,11,0,2,0,0,2,0,4,meio
+2022/23,2,Fiorentino,12,0,1,0,0,1,0,4,meio
+2022/23,2,Murata,13,0,2,0,0,2,3,8,meio
+2022/23,2,Faetano,14,0,2,0,0,2,1,7,meio
+2022/23,2,San Giovanni,15,0,2,0,0,2,0,7,meio
+2022/23,3,Pennarossa,1,9,3,3,0,0,12,2,titulo
+2022/23,3,Cosmos (San Marino),2,9,3,3,0,0,11,1,meio
+2022/23,3,La Fiorita,3,9,3,3,0,0,4,0,meio
+2022/23,3,Tre Fiori,4,7,3,2,1,0,8,3,meio
+2022/23,3,Tre Penne,5,6,2,2,0,0,4,0,meio
+2022/23,3,Virtus,6,6,3,2,0,1,5,4,meio
+2022/23,3,Juvenes/Dogana,7,4,3,1,1,1,5,2,meio
+2022/23,3,Libertas,8,4,2,1,1,0,3,1,meio
+2022/23,3,Murata,9,3,3,1,0,2,5,8,meio
+2022/23,3,Domagnano,10,1,3,0,1,2,2,5,meio
+2022/23,3,Cailungo,11,1,3,0,1,2,2,6,meio
+2022/23,3,Folgore Falciano,12,1,3,0,1,2,0,5,meio
+2022/23,3,Fiorentino,13,0,2,0,0,2,1,6,meio
+2022/23,3,San Giovanni,14,0,3,0,0,3,0,9,meio
+2022/23,3,Faetano,15,0,3,0,0,3,1,11,meio
+2022/23,4,La Fiorita,1,12,4,4,0,0,6,0,titulo
+2022/23,4,Pennarossa,2,9,3,3,0,0,12,2,meio
+2022/23,4,Cosmos (San Marino),3,9,4,3,0,1,11,3,meio
+2022/23,4,Tre Penne,4,9,3,3,0,0,6,1,meio
+2022/23,4,Tre Fiori,5,7,4,2,1,1,9,5,meio
+2022/23,4,Virtus,6,7,4,2,1,1,6,5,meio
+2022/23,4,Murata,7,6,4,2,0,2,7,8,meio
+2022/23,4,Libertas,8,5,3,1,2,0,4,2,meio
+2022/23,4,Juvenes/Dogana,9,4,4,1,1,2,5,4,meio
+2022/23,4,Folgore Falciano,10,4,4,1,1,2,3,5,meio
+2022/23,4,San Giovanni,11,3,4,1,0,3,3,9,meio
+2022/23,4,Domagnano,12,2,4,0,2,2,3,6,meio
+2022/23,4,Fiorentino,13,1,3,0,1,2,2,7,meio
+2022/23,4,Cailungo,14,1,4,0,1,3,2,9,meio
+2022/23,4,Faetano,15,0,4,0,0,4,1,14,meio
+2022/23,5,La Fiorita,1,15,5,5,0,0,7,0,titulo
+2022/23,5,Cosmos (San Marino),2,12,5,4,0,1,12,3,meio
+2022/23,5,Tre Penne,3,12,4,4,0,0,10,2,meio
+2022/23,5,Virtus,4,10,5,3,1,1,9,6,meio
+2022/23,5,Pennarossa,5,9,4,3,0,1,12,3,meio
+2022/23,5,Libertas,6,8,4,2,2,0,6,3,meio
+2022/23,5,Tre Fiori,7,7,5,2,1,2,10,7,meio
+2022/23,5,Murata,8,6,5,2,0,3,8,12,meio
+2022/23,5,San Giovanni,9,6,5,2,0,3,5,10,meio
+2022/23,5,Juvenes/Dogana,10,4,5,1,1,3,6,7,meio
+2022/23,5,Folgore Falciano,11,4,5,1,1,3,4,7,meio
+2022/23,5,Faetano,12,3,5,1,0,4,6,16,meio
+2022/23,5,Domagnano,13,2,5,0,2,3,3,7,meio
+2022/23,5,Cailungo,14,1,4,0,1,3,2,9,meio
+2022/23,5,Fiorentino,15,1,4,0,1,3,4,12,meio
+2022/23,6,La Fiorita,1,15,6,5,0,1,7,2,titulo
+2022/23,6,Cosmos (San Marino),2,13,6,4,1,1,13,4,meio
+2022/23,6,Tre Penne,3,13,5,4,1,0,12,4,meio
+2022/23,6,Virtus,4,13,6,4,1,1,11,6,meio
+2022/23,6,Tre Fiori,5,10,6,3,1,2,11,7,meio
+2022/23,6,Pennarossa,6,9,5,3,0,2,12,4,meio
+2022/23,6,Libertas,7,9,5,2,3,0,7,4,meio
+2022/23,6,San Giovanni,8,9,6,3,0,3,9,13,meio
+2022/23,6,Folgore Falciano,9,7,6,2,1,3,8,8,meio
+2022/23,6,Murata,10,6,6,2,0,4,9,16,meio
+2022/23,6,Juvenes/Dogana,11,5,6,1,2,3,8,9,meio
+2022/23,6,Domagnano,12,3,6,0,3,3,3,7,meio
+2022/23,6,Faetano,13,3,5,1,0,4,6,16,meio
+2022/23,6,Cailungo,14,2,5,0,2,3,2,9,meio
+2022/23,6,Fiorentino,15,1,5,0,1,4,7,16,meio
+2022/23,7,Cosmos (San Marino),1,16,7,5,1,1,15,4,titulo
+2022/23,7,Tre Penne,2,16,6,5,1,0,13,4,meio
+2022/23,7,La Fiorita,3,15,7,5,0,2,7,3,meio
+2022/23,7,Tre Fiori,4,13,7,4,1,2,12,7,meio
+2022/23,7,Virtus,5,13,6,4,1,1,11,6,meio
+2022/23,7,Pennarossa,6,9,6,3,0,3,13,6,meio
+2022/23,7,Libertas,7,9,6,2,3,1,9,7,meio
+2022/23,7,San Giovanni,8,9,7,3,0,4,9,14,meio
+2022/23,7,Folgore Falciano,9,7,7,2,1,4,9,10,meio
+2022/23,7,Faetano,10,6,6,2,0,4,8,16,meio
+2022/23,7,Domagnano,11,6,7,1,3,3,5,8,meio
+2022/23,7,Murata,12,6,7,2,0,5,9,18,meio
+2022/23,7,Juvenes/Dogana,13,5,7,1,2,4,8,11,meio
+2022/23,7,Cailungo,14,5,6,1,2,3,4,10,meio
+2022/23,7,Fiorentino,15,4,6,1,1,4,10,18,meio
+2022/23,8,La Fiorita,1,18,8,6,0,2,8,3,titulo
+2022/23,8,Tre Penne,2,17,7,5,2,0,13,4,meio
+2022/23,8,Cosmos (San Marino),3,16,7,5,1,1,15,4,meio
+2022/23,8,Tre Fiori,4,16,8,5,1,2,13,7,meio
+2022/23,8,Virtus,5,14,7,4,2,1,11,6,meio
+2022/23,8,Pennarossa,6,10,7,3,1,3,15,8,meio
+2022/23,8,Libertas,7,10,7,2,4,1,10,8,meio
+2022/23,8,Faetano,8,9,7,3,0,4,10,16,meio
+2022/23,8,San Giovanni,9,9,8,3,0,5,9,16,meio
+2022/23,8,Juvenes/Dogana,10,8,8,2,2,4,10,12,meio
+2022/23,8,Domagnano,11,7,8,1,4,3,7,10,meio
+2022/23,8,Folgore Falciano,12,7,8,2,1,5,10,12,meio
+2022/23,8,Cailungo,13,6,7,1,3,3,5,11,meio
+2022/23,8,Murata,14,6,8,2,0,6,9,19,meio
+2022/23,8,Fiorentino,15,4,7,1,1,5,10,19,meio
+2022/23,9,La Fiorita,1,21,9,7,0,2,9,3,titulo
+2022/23,9,Cosmos (San Marino),2,19,8,6,1,1,17,5,meio
+2022/23,9,Tre Fiori,3,19,9,6,1,2,15,7,meio
+2022/23,9,Tre Penne,4,18,8,5,3,0,14,5,meio
+2022/23,9,Virtus,5,17,8,5,2,1,14,7,meio
+2022/23,9,Faetano,6,12,8,4,0,4,12,17,meio
+2022/23,9,San Giovanni,7,12,9,4,0,5,11,17,meio
+2022/23,9,Pennarossa,8,10,8,3,1,4,16,10,meio
+2022/23,9,Libertas,9,10,8,2,4,2,10,9,meio
+2022/23,9,Juvenes/Dogana,10,8,9,2,2,5,11,14,meio
+2022/23,9,Domagnano,11,7,9,1,4,4,8,12,meio
+2022/23,9,Folgore Falciano,12,7,9,2,1,6,10,14,meio
+2022/23,9,Cailungo,13,6,8,1,3,4,6,14,meio
+2022/23,9,Murata,14,6,8,2,0,6,9,19,meio
+2022/23,9,Fiorentino,15,5,8,1,2,5,11,20,meio
+2022/23,10,La Fiorita,1,24,10,8,0,2,11,4,titulo
+2022/23,10,Cosmos (San Marino),2,22,9,7,1,1,21,5,meio
+2022/23,10,Tre Fiori,3,22,10,7,1,2,17,8,meio
+2022/23,10,Tre Penne,4,21,9,6,3,0,15,5,meio
+2022/23,10,Virtus,5,20,9,6,2,1,16,8,meio
+2022/23,10,Faetano,6,13,9,4,1,4,15,20,meio
+2022/23,10,San Giovanni,7,12,9,4,0,5,11,17,meio
+2022/23,10,Pennarossa,8,10,9,3,1,5,17,12,meio
+2022/23,10,Libertas,9,10,9,2,4,3,10,10,meio
+2022/23,10,Folgore Falciano,10,10,10,3,1,6,14,15,meio
+2022/23,10,Juvenes/Dogana,11,9,10,2,3,5,14,17,meio
+2022/23,10,Domagnano,12,7,10,1,4,5,9,14,meio
+2022/23,10,Murata,13,6,9,2,0,7,10,21,meio
+2022/23,10,Cailungo,14,6,9,1,3,5,7,18,meio
+2022/23,10,Fiorentino,15,5,9,1,2,6,11,24,meio
+2022/23,11,La Fiorita,1,27,11,9,0,2,15,4,titulo
+2022/23,11,Tre Fiori,2,25,11,8,1,2,20,8,meio
+2022/23,11,Tre Penne,3,24,10,7,3,0,18,6,meio
+2022/23,11,Cosmos (San Marino),4,23,10,7,2,1,21,5,meio
+2022/23,11,Virtus,5,21,10,6,3,1,16,8,meio
+2022/23,11,Faetano,6,13,10,4,1,5,15,24,meio
+2022/23,11,San Giovanni,7,12,10,4,0,6,12,20,meio
+2022/23,11,Juvenes/Dogana,8,12,11,3,3,5,17,18,meio
+2022/23,11,Libertas,9,11,10,2,5,3,11,11,meio
+2022/23,11,Pennarossa,10,10,10,3,1,6,18,15,meio
+2022/23,11,Folgore Falciano,11,10,10,3,1,6,14,15,meio
+2022/23,11,Cailungo,12,9,10,2,3,5,11,19,meio
+2022/23,11,Domagnano,13,8,11,1,5,5,10,15,meio
+2022/23,11,Murata,14,6,10,2,0,8,11,25,meio
+2022/23,11,Fiorentino,15,5,10,1,2,7,11,27,meio
+2022/23,12,La Fiorita,1,30,12,10,0,2,17,5,titulo
+2022/23,12,Cosmos (San Marino),2,26,11,8,2,1,22,5,meio
+2022/23,12,Tre Fiori,3,25,11,8,1,2,20,8,meio
+2022/23,12,Tre Penne,4,24,11,7,3,1,18,7,meio
+2022/23,12,Virtus,5,22,11,6,4,1,17,9,meio
+2022/23,12,Faetano,6,16,11,5,1,5,18,24,meio
+2022/23,12,Libertas,7,14,11,3,5,3,13,12,meio
+2022/23,12,San Giovanni,8,13,11,4,1,6,13,21,meio
+2022/23,12,Juvenes/Dogana,9,12,12,3,3,6,18,20,meio
+2022/23,12,Pennarossa,10,11,11,3,2,6,19,16,meio
+2022/23,12,Folgore Falciano,11,11,11,3,2,6,15,16,meio
+2022/23,12,Domagnano,12,9,12,1,6,5,11,16,meio
+2022/23,12,Cailungo,13,9,11,2,3,6,11,22,meio
+2022/23,12,Murata,14,6,11,2,0,9,12,27,meio
+2022/23,12,Fiorentino,15,6,11,1,3,7,12,28,meio
+2022/23,13,La Fiorita,1,31,13,10,1,2,19,7,titulo
+2022/23,13,Tre Fiori,2,28,12,9,1,2,21,8,meio
+2022/23,13,Cosmos (San Marino),3,27,12,8,3,1,22,5,meio
+2022/23,13,Virtus,4,25,12,7,4,1,20,10,meio
+2022/23,13,Tre Penne,5,24,12,7,3,2,19,9,meio
+2022/23,13,Faetano,6,16,12,5,1,6,19,27,meio
+2022/23,13,Libertas,7,15,12,3,6,3,16,15,meio
+2022/23,13,San Giovanni,8,14,12,4,2,6,15,23,meio
+2022/23,13,Folgore Falciano,9,14,12,4,2,6,17,17,meio
+2022/23,13,Juvenes/Dogana,10,12,13,3,3,7,18,21,meio
+2022/23,13,Pennarossa,11,12,12,3,3,6,22,19,meio
+2022/23,13,Cailungo,12,10,12,2,4,6,11,22,meio
+2022/23,13,Domagnano,13,9,12,1,6,5,11,16,meio
+2022/23,13,Fiorentino,14,9,12,2,3,7,13,28,meio
+2022/23,13,Murata,15,6,12,2,0,10,12,28,meio
+2022/23,14,La Fiorita,1,32,14,10,2,2,20,8,titulo
+2022/23,14,Cosmos (San Marino),2,30,13,9,3,1,26,5,meio
+2022/23,14,Tre Fiori,3,29,13,9,2,2,22,9,meio
+2022/23,14,Virtus,4,28,13,8,4,1,22,10,meio
+2022/23,14,Tre Penne,5,27,13,8,3,2,23,10,meio
+2022/23,14,Libertas,6,18,13,4,6,3,19,17,meio
+2022/23,14,Faetano,7,16,13,5,1,7,20,31,meio
+2022/23,14,San Giovanni,8,14,13,4,2,7,15,25,meio
+2022/23,14,Folgore Falciano,9,14,13,4,2,7,17,21,meio
+2022/23,14,Juvenes/Dogana,10,12,13,3,3,7,18,21,meio
+2022/23,14,Domagnano,11,12,13,2,6,5,15,17,meio
+2022/23,14,Pennarossa,12,12,13,3,3,7,23,23,meio
+2022/23,14,Cailungo,13,11,13,2,5,6,13,24,meio
+2022/23,14,Fiorentino,14,10,13,2,4,7,15,30,meio
+2022/23,14,Murata,15,6,13,2,0,11,14,31,meio
+2022/23,15,La Fiorita,1,32,14,10,2,2,20,8,titulo
+2022/23,15,Cosmos (San Marino),2,31,14,9,4,1,27,6,meio
+2022/23,15,Tre Penne,3,30,14,9,3,2,25,10,meio
+2022/23,15,Tre Fiori,4,30,14,9,3,2,23,10,meio
+2022/23,15,Virtus,5,28,14,8,4,2,22,11,meio
+2022/23,15,Libertas,6,21,14,5,6,3,20,17,meio
+2022/23,15,Faetano,7,16,14,5,1,8,20,33,meio
+2022/23,15,Pennarossa,8,15,14,4,3,7,24,23,meio
+2022/23,15,Folgore Falciano,9,15,14,4,3,7,18,22,meio
+2022/23,15,San Giovanni,10,14,14,4,2,8,15,26,meio
+2022/23,15,Cailungo,11,14,14,3,5,6,15,24,meio
+2022/23,15,Domagnano,12,13,14,2,7,5,17,19,meio
+2022/23,15,Juvenes/Dogana,13,12,14,3,3,8,18,23,meio
+2022/23,15,Fiorentino,14,11,14,2,5,7,16,31,meio
+2022/23,15,Murata,15,7,14,2,1,11,16,33,meio
+2022/23,16,La Fiorita,1,35,15,11,2,2,21,8,titulo
+2022/23,16,Cosmos (San Marino),2,34,15,10,4,1,30,8,meio
+2022/23,16,Tre Fiori,3,33,15,10,3,2,25,11,meio
+2022/23,16,Virtus,4,31,15,9,4,2,27,13,meio
+2022/23,16,Tre Penne,5,30,14,9,3,2,25,10,meio
+2022/23,16,Libertas,6,24,15,6,6,3,23,19,meio
+2022/23,16,Faetano,7,16,15,5,1,9,21,35,meio
+2022/23,16,Pennarossa,8,16,15,4,4,7,25,24,meio
+2022/23,16,San Giovanni,9,15,15,4,3,8,16,27,meio
+2022/23,16,Folgore Falciano,10,15,15,4,3,8,20,25,meio
+2022/23,16,Cailungo,11,14,15,3,5,7,15,25,meio
+2022/23,16,Fiorentino,12,14,15,3,5,7,18,32,meio
+2022/23,16,Domagnano,13,13,15,2,7,6,19,24,meio
+2022/23,16,Juvenes/Dogana,14,12,15,3,3,9,19,25,meio
+2022/23,16,Murata,15,7,15,2,1,12,18,36,meio
+2022/23,17,La Fiorita,1,38,16,12,2,2,23,8,titulo
+2022/23,17,Cosmos (San Marino),2,37,16,11,4,1,34,8,meio
+2022/23,17,Tre Fiori,3,34,16,10,4,2,26,12,meio
+2022/23,17,Tre Penne,4,33,15,10,3,2,28,10,meio
+2022/23,17,Virtus,5,32,16,9,5,2,28,14,meio
+2022/23,17,Libertas,6,27,16,7,6,3,25,20,meio
+2022/23,17,Faetano,7,16,16,5,1,10,22,37,meio
+2022/23,17,Pennarossa,8,16,16,4,4,8,27,27,meio
+2022/23,17,San Giovanni,9,15,16,4,3,9,16,31,meio
+2022/23,17,Juvenes/Dogana,10,15,16,4,3,9,22,26,meio
+2022/23,17,Folgore Falciano,11,15,16,4,3,9,20,27,meio
+2022/23,17,Cailungo,12,14,16,3,5,8,15,28,meio
+2022/23,17,Fiorentino,13,14,15,3,5,7,18,32,meio
+2022/23,17,Domagnano,14,13,16,2,7,7,20,27,meio
+2022/23,17,Murata,15,10,16,3,1,12,21,38,meio
+2022/23,18,La Fiorita,1,41,17,13,2,2,24,8,titulo
+2022/23,18,Cosmos (San Marino),2,40,17,12,4,1,36,8,meio
+2022/23,18,Tre Fiori,3,37,17,11,4,2,29,12,meio
+2022/23,18,Tre Penne,4,36,16,11,3,2,30,11,meio
+2022/23,18,Virtus,5,33,17,9,6,2,29,15,meio
+2022/23,18,Libertas,6,27,16,7,6,3,25,20,meio
+2022/23,18,Folgore Falciano,7,18,17,5,3,9,22,28,meio
+2022/23,18,Faetano,8,16,17,5,1,11,22,39,meio
+2022/23,18,Pennarossa,9,16,17,4,4,9,28,29,meio
+2022/23,18,San Giovanni,10,15,17,4,3,10,17,34,meio
+2022/23,18,Juvenes/Dogana,11,15,17,4,3,10,22,27,meio
+2022/23,18,Fiorentino,12,15,16,3,6,7,19,33,meio
+2022/23,18,Cailungo,13,14,17,3,5,9,15,31,meio
+2022/23,18,Domagnano,14,13,17,2,7,8,21,29,meio
+2022/23,18,Murata,15,13,17,4,1,12,24,39,meio
+2022/23,19,La Fiorita,1,42,18,13,3,2,25,9,titulo
+2022/23,19,Cosmos (San Marino),2,41,18,12,5,1,37,9,meio
+2022/23,19,Tre Penne,3,39,17,12,3,2,32,12,meio
+2022/23,19,Tre Fiori,4,37,18,11,4,3,30,14,meio
+2022/23,19,Virtus,5,34,18,9,7,2,31,17,meio
+2022/23,19,Libertas,6,28,17,7,7,3,27,22,meio
+2022/23,19,Folgore Falciano,7,19,18,5,4,9,22,28,meio
+2022/23,19,Faetano,8,17,18,5,2,11,22,39,meio
+2022/23,19,San Giovanni,9,16,18,4,4,10,18,35,meio
+2022/23,19,Juvenes/Dogana,10,16,18,4,4,10,24,29,meio
+2022/23,19,Pennarossa,11,16,17,4,4,9,28,29,meio
+2022/23,19,Fiorentino,12,16,17,3,7,7,19,33,meio
+2022/23,19,Cailungo,13,15,18,3,6,9,16,32,meio
+2022/23,19,Domagnano,14,14,18,2,8,8,21,29,meio
+2022/23,19,Murata,15,14,18,4,2,12,26,41,meio
+2022/23,20,Cosmos (San Marino),1,44,19,13,5,1,41,9,titulo
+2022/23,20,Tre Penne,2,42,18,13,3,2,34,12,meio
+2022/23,20,La Fiorita,3,42,19,13,3,3,27,12,meio
+2022/23,20,Tre Fiori,4,38,19,11,5,3,30,14,meio
+2022/23,20,Virtus,5,37,19,10,7,2,32,17,meio
+2022/23,20,Libertas,6,29,18,7,8,3,27,22,meio
+2022/23,20,Folgore Falciano,7,22,19,6,4,9,25,30,meio
+2022/23,20,Fiorentino,8,19,18,4,7,7,21,33,meio
+2022/23,20,Domagnano,9,17,19,3,8,8,24,31,meio
+2022/23,20,Faetano,10,17,19,5,2,12,22,41,meio
+2022/23,20,Pennarossa,11,16,18,4,4,10,28,33,meio
+2022/23,20,San Giovanni,12,16,19,4,4,11,20,38,meio
+2022/23,20,Juvenes/Dogana,13,16,19,4,4,11,24,30,meio
+2022/23,20,Cailungo,14,15,18,3,6,9,16,32,meio
+2022/23,20,Murata,15,14,19,4,2,13,26,43,meio
+2022/23,21,Cosmos (San Marino),1,47,20,14,5,1,42,9,titulo
+2022/23,21,Tre Penne,2,45,19,14,3,2,35,12,meio
+2022/23,21,La Fiorita,3,42,20,13,3,4,27,13,meio
+2022/23,21,Tre Fiori,4,41,20,12,5,3,32,14,meio
+2022/23,21,Virtus,5,40,20,11,7,2,33,17,meio
+2022/23,21,Libertas,6,29,19,7,8,4,27,23,meio
+2022/23,21,Folgore Falciano,7,25,20,7,4,9,27,30,meio
+2022/23,21,Domagnano,8,20,20,4,8,8,27,31,meio
+2022/23,21,San Giovanni,9,19,20,5,4,11,23,39,meio
+2022/23,21,Fiorentino,10,19,19,4,7,8,22,36,meio
+2022/23,21,Faetano,11,17,19,5,2,12,22,41,meio
+2022/23,21,Juvenes/Dogana,12,16,20,4,4,12,24,31,meio
+2022/23,21,Pennarossa,13,16,19,4,4,11,28,35,meio
+2022/23,21,Cailungo,14,15,19,3,6,10,16,35,meio
+2022/23,21,Murata,15,14,20,4,2,14,26,45,meio
+2022/23,22,Cosmos (San Marino),1,50,21,15,5,1,46,9,titulo
+2022/23,22,Tre Penne,2,46,20,14,4,2,36,13,meio
+2022/23,22,Tre Fiori,3,44,21,13,5,3,34,14,meio
+2022/23,22,La Fiorita,4,43,21,13,4,4,28,14,meio
+2022/23,22,Virtus,5,40,20,11,7,2,33,17,meio
+2022/23,22,Libertas,6,30,20,7,9,4,30,26,meio
+2022/23,22,Folgore Falciano,7,25,21,7,4,10,27,32,meio
+2022/23,22,Domagnano,8,23,21,5,8,8,29,31,meio
+2022/23,22,Fiorentino,9,20,20,4,8,8,25,39,meio
+2022/23,22,Pennarossa,10,19,20,5,4,11,31,35,meio
+2022/23,22,San Giovanni,11,19,21,5,4,12,23,41,meio
+2022/23,22,Murata,12,17,21,5,2,14,31,47,meio
+2022/23,22,Faetano,13,17,20,5,2,13,24,46,meio
+2022/23,22,Juvenes/Dogana,14,16,21,4,4,13,24,35,meio
+2022/23,22,Cailungo,15,15,20,3,6,11,16,38,meio
+2022/23,23,Cosmos (San Marino),1,50,21,15,5,1,46,9,titulo
+2022/23,23,Tre Penne,2,49,21,15,4,2,38,14,meio
+2022/23,23,La Fiorita,3,46,22,14,4,4,31,15,meio
+2022/23,23,Tre Fiori,4,44,22,13,5,4,34,15,meio
+2022/23,23,Virtus,5,40,21,11,7,3,34,19,meio
+2022/23,23,Libertas,6,33,21,8,9,4,32,27,meio
+2022/23,23,Folgore Falciano,7,25,22,7,4,11,27,34,meio
+2022/23,23,Domagnano,8,23,22,5,8,9,29,32,meio
+2022/23,23,Pennarossa,9,22,21,6,4,11,32,35,meio
+2022/23,23,San Giovanni,10,22,22,6,4,12,24,41,meio
+2022/23,23,Fiorentino,11,20,21,4,8,9,26,42,meio
+2022/23,23,Murata,12,20,22,6,2,14,32,47,meio
+2022/23,23,Juvenes/Dogana,13,19,22,5,4,13,26,35,meio
+2022/23,23,Faetano,14,17,21,5,2,14,24,47,meio
+2022/23,23,Cailungo,15,15,21,3,6,12,17,40,meio
+2022/23,24,Cosmos (San Marino),1,53,22,16,5,1,48,9,titulo
+2022/23,24,Tre Penne,2,52,22,16,4,2,43,15,meio
+2022/23,24,Tre Fiori,3,47,23,14,5,4,36,15,meio
+2022/23,24,La Fiorita,4,47,23,14,5,4,32,16,meio
+2022/23,24,Virtus,5,43,22,12,7,3,38,21,meio
+2022/23,24,Libertas,6,34,22,8,10,4,33,28,meio
+2022/23,24,Folgore Falciano,7,25,23,7,4,12,27,36,meio
+2022/23,24,Domagnano,8,23,23,5,8,10,29,34,meio
+2022/23,24,Juvenes/Dogana,9,22,23,6,4,13,27,35,meio
+2022/23,24,Pennarossa,10,22,22,6,4,12,32,37,meio
+2022/23,24,San Giovanni,11,22,23,6,4,13,24,42,meio
+2022/23,24,Fiorentino,12,20,22,4,8,10,27,47,meio
+2022/23,24,Faetano,13,20,22,6,2,14,26,47,meio
+2022/23,24,Murata,14,20,22,6,2,14,32,47,meio
+2022/23,24,Cailungo,15,15,22,3,6,13,19,44,meio
+2022/23,25,Cosmos (San Marino),1,56,23,17,5,1,49,9,titulo
+2022/23,25,Tre Penne,2,55,23,17,4,2,47,15,meio
+2022/23,25,Tre Fiori,3,50,24,15,5,4,39,16,meio
+2022/23,25,La Fiorita,4,50,24,15,5,4,34,16,meio
+2022/23,25,Virtus,5,46,23,13,7,3,43,21,meio
+2022/23,25,Libertas,6,34,23,8,10,5,33,32,meio
+2022/23,25,Folgore Falciano,7,28,24,8,4,12,31,38,meio
+2022/23,25,Juvenes/Dogana,8,23,24,6,5,13,29,37,meio
+2022/23,25,Domagnano,9,23,24,5,8,11,30,37,meio
+2022/23,25,Pennarossa,10,22,23,6,4,13,32,39,meio
+2022/23,25,San Giovanni,11,22,23,6,4,13,24,42,meio
+2022/23,25,Faetano,12,21,23,6,3,14,28,49,meio
+2022/23,25,Fiorentino,13,20,23,4,8,11,27,48,meio
+2022/23,25,Murata,14,20,23,6,2,15,32,52,meio
+2022/23,25,Cailungo,15,15,23,3,6,14,21,48,meio
+2022/23,26,Tre Penne,1,58,24,18,4,2,50,17,titulo
+2022/23,26,Cosmos (San Marino),2,57,24,17,6,1,50,10,meio
+2022/23,26,Tre Fiori,3,53,25,16,5,4,41,17,meio
+2022/23,26,La Fiorita,4,53,25,16,5,4,37,16,meio
+2022/23,26,Virtus,5,47,24,13,8,3,44,22,meio
+2022/23,26,Libertas,6,37,24,9,10,5,36,32,meio
+2022/23,26,Folgore Falciano,7,28,24,8,4,12,31,38,meio
+2022/23,26,Juvenes/Dogana,8,26,25,7,5,13,33,38,meio
+2022/23,26,Domagnano,9,23,25,5,8,12,30,40,meio
+2022/23,26,Murata,10,23,24,7,2,15,34,53,meio
+2022/23,26,Pennarossa,11,22,24,6,4,14,33,43,meio
+2022/23,26,San Giovanni,12,22,24,6,4,14,26,45,meio
+2022/23,26,Faetano,13,21,24,6,3,15,28,52,meio
+2022/23,26,Fiorentino,14,20,24,4,8,12,28,50,meio
+2022/23,26,Cailungo,15,15,24,3,6,15,22,50,meio
+2022/23,27,Tre Penne,1,59,25,18,5,2,52,19,titulo
+2022/23,27,Cosmos (San Marino),2,58,25,17,7,1,52,12,meio
+2022/23,27,La Fiorita,3,56,26,17,5,4,39,16,meio
+2022/23,27,Tre Fiori,4,53,25,16,5,4,41,17,meio
+2022/23,27,Virtus,5,50,25,14,8,3,46,22,meio
+2022/23,27,Libertas,6,40,25,10,10,5,39,32,meio
+2022/23,27,Folgore Falciano,7,28,25,8,4,13,31,40,meio
+2022/23,27,Juvenes/Dogana,8,26,26,7,5,14,33,41,meio
+2022/23,27,Domagnano,9,26,26,6,8,12,33,40,meio
+2022/23,27,Pennarossa,10,25,25,7,4,14,38,45,meio
+2022/23,27,Murata,11,23,25,7,2,16,34,55,meio
+2022/23,27,San Giovanni,12,22,25,6,4,15,26,48,meio
+2022/23,27,Faetano,13,21,25,6,3,16,30,57,meio
+2022/23,27,Fiorentino,14,20,25,4,8,13,30,55,meio
+2022/23,27,Cailungo,15,18,25,4,6,15,27,52,meio
+2022/23,28,Tre Penne,1,62,26,19,5,2,56,19,titulo
+2022/23,28,Cosmos (San Marino),2,61,26,18,7,1,57,13,meio
+2022/23,28,La Fiorita,3,57,27,17,6,4,40,17,meio
+2022/23,28,Tre Fiori,4,56,26,17,5,4,45,18,meio
+2022/23,28,Virtus,5,51,26,14,9,3,48,24,meio
+2022/23,28,Libertas,6,43,26,11,10,5,46,32,meio
+2022/23,28,Folgore Falciano,7,28,26,8,4,14,31,44,meio
+2022/23,28,Murata,8,26,26,8,2,16,36,56,meio
+2022/23,28,Juvenes/Dogana,9,26,27,7,5,15,34,45,meio
+2022/23,28,Domagnano,10,26,26,6,8,12,33,40,meio
+2022/23,28,Pennarossa,11,25,26,7,4,15,38,52,meio
+2022/23,28,San Giovanni,12,23,26,6,5,15,27,49,meio
+2022/23,28,Faetano,13,22,26,6,4,16,32,59,meio
+2022/23,28,Fiorentino,14,20,26,4,8,14,31,57,meio
+2022/23,28,Cailungo,15,18,26,4,6,16,28,57,meio
+2022/23,29,Tre Penne,1,65,27,20,5,2,58,19,titulo
+2022/23,29,Cosmos (San Marino),2,64,27,19,7,1,62,13,meio
+2022/23,29,La Fiorita,3,60,28,18,6,4,41,17,meio
+2022/23,29,Tre Fiori,4,56,27,17,5,5,45,19,meio
+2022/23,29,Virtus,5,54,27,15,9,3,50,24,meio
+2022/23,29,Libertas,6,44,27,11,11,5,46,32,meio
+2022/23,29,Folgore Falciano,7,28,27,8,4,15,31,49,meio
+2022/23,29,Murata,8,27,27,8,3,16,36,56,meio
+2022/23,29,Juvenes/Dogana,9,26,27,7,5,15,34,45,meio
+2022/23,29,Domagnano,10,26,27,6,8,13,35,43,meio
+2022/23,29,Faetano,11,25,27,7,4,16,35,61,meio
+2022/23,29,Pennarossa,12,25,27,7,4,16,38,54,meio
+2022/23,29,San Giovanni,13,23,27,6,5,16,27,51,meio
+2022/23,29,Fiorentino,14,23,27,5,8,14,37,57,meio
+2022/23,29,Cailungo,15,18,27,4,6,17,28,63,meio
+2022/23,30,Tre Penne,1,68,28,21,5,2,60,19,titulo
+2022/23,30,Cosmos (San Marino),2,67,28,20,7,1,64,13,meio
+2022/23,30,La Fiorita,3,60,28,18,6,4,41,17,meio
+2022/23,30,Virtus,4,57,28,16,9,3,53,25,meio
+2022/23,30,Tre Fiori,5,56,28,17,5,6,45,21,meio
+2022/23,30,Libertas,6,47,28,12,11,5,49,33,meio
+2022/23,30,Folgore Falciano,7,31,28,9,4,15,32,49,meio
+2022/23,30,Murata,8,30,28,9,3,16,41,57,meio
+2022/23,30,Juvenes/Dogana,9,29,28,8,5,15,40,46,meio
+2022/23,30,Domagnano,10,26,28,6,8,14,36,48,meio
+2022/23,30,Faetano,11,25,28,7,4,17,35,63,meio
+2022/23,30,Pennarossa,12,25,28,7,4,17,39,57,meio
+2022/23,30,San Giovanni,13,23,28,6,5,17,28,54,meio
+2022/23,30,Fiorentino,14,23,28,5,8,15,37,58,meio
+2022/23,30,Cailungo,15,18,28,4,6,18,29,69,meio
+2023/24,1,Murata,1,3,1,1,0,0,5,0,titulo
+2023/24,1,Cosmos (San Marino),2,3,1,1,0,0,4,1,meio
+2023/24,1,La Fiorita,3,3,1,1,0,0,3,1,meio
+2023/24,1,San Giovanni,4,3,1,1,0,0,3,1,meio
+2023/24,1,Folgore Falciano,5,3,1,1,0,0,2,0,meio
+2023/24,1,Fiorentino,6,3,1,1,0,0,1,0,meio
+2023/24,1,Virtus,7,3,1,1,0,0,1,0,meio
+2023/24,1,Juvenes/Dogana,8,1,1,0,1,0,1,1,meio
+2023/24,1,Tre Penne,9,1,1,0,1,0,1,1,meio
+2023/24,1,Pennarossa,10,0,1,0,0,1,0,1,meio
+2023/24,1,Tre Fiori,11,0,1,0,0,1,0,1,meio
+2023/24,1,Libertas,12,0,1,0,0,1,1,3,meio
+2023/24,1,San Marino Academy U-22,13,0,1,0,0,1,1,3,meio
+2023/24,1,Cailungo,14,0,1,0,0,1,0,2,meio
+2023/24,1,Domagnano,15,0,1,0,0,1,1,4,meio
+2023/24,1,Faetano,16,0,1,0,0,1,0,5,meio
+2023/24,2,Murata,1,6,2,2,0,0,9,1,titulo
+2023/24,2,La Fiorita,2,6,2,2,0,0,7,2,meio
+2023/24,2,Virtus,3,6,2,2,0,0,2,0,meio
+2023/24,2,Cosmos (San Marino),4,4,2,1,1,0,4,1,meio
+2023/24,2,Juvenes/Dogana,5,4,2,1,1,0,4,1,meio
+2023/24,2,Tre Penne,6,4,2,1,1,0,4,2,meio
+2023/24,2,Folgore Falciano,7,4,2,1,1,0,2,0,meio
+2023/24,2,San Giovanni,8,3,2,1,0,1,3,2,meio
+2023/24,2,Fiorentino,9,3,2,1,0,1,1,1,meio
+2023/24,2,Tre Fiori,10,3,2,1,0,1,1,1,meio
+2023/24,2,Cailungo,11,3,2,1,0,1,1,2,meio
+2023/24,2,Pennarossa,12,0,2,0,0,2,0,2,meio
+2023/24,2,San Marino Academy U-22,13,0,2,0,0,2,2,6,meio
+2023/24,2,Libertas,14,0,2,0,0,2,2,7,meio
+2023/24,2,Domagnano,15,0,2,0,0,2,1,7,meio
+2023/24,2,Faetano,16,0,2,0,0,2,1,9,meio
+2023/24,3,Murata,1,9,3,3,0,0,10,1,titulo
+2023/24,3,La Fiorita,2,9,3,3,0,0,8,2,meio
+2023/24,3,Virtus,3,9,3,3,0,0,4,1,meio
+2023/24,3,Tre Penne,4,7,3,2,1,0,8,3,meio
+2023/24,3,Tre Fiori,5,6,3,2,0,1,2,1,meio
+2023/24,3,Cosmos (San Marino),6,5,3,1,2,0,4,1,meio
+2023/24,3,Juvenes/Dogana,7,4,3,1,1,1,5,3,meio
+2023/24,3,San Giovanni,8,4,3,1,1,1,3,2,meio
+2023/24,3,Folgore Falciano,9,4,3,1,1,1,2,1,meio
+2023/24,3,San Marino Academy U-22,10,3,3,1,0,2,6,6,meio
+2023/24,3,Fiorentino,11,3,3,1,0,2,1,2,meio
+2023/24,3,Libertas,12,3,3,1,0,2,4,8,meio
+2023/24,3,Cailungo,13,3,3,1,0,2,2,6,meio
+2023/24,3,Pennarossa,14,0,3,0,0,3,0,6,meio
+2023/24,3,Domagnano,15,0,3,0,0,3,1,8,meio
+2023/24,3,Faetano,16,0,3,0,0,3,2,11,meio
+2023/24,4,Murata,1,12,4,4,0,0,11,1,titulo
+2023/24,4,La Fiorita,2,12,4,4,0,0,9,2,meio
+2023/24,4,Virtus,3,12,4,4,0,0,6,2,meio
+2023/24,4,Tre Penne,4,10,4,3,1,0,14,4,meio
+2023/24,4,Tre Fiori,5,9,4,3,0,1,5,1,meio
+2023/24,4,Cosmos (San Marino),6,6,4,1,3,0,7,4,meio
+2023/24,4,Cailungo,7,6,4,2,0,2,3,6,meio
+2023/24,4,Folgore Falciano,8,5,4,1,2,1,3,2,meio
+2023/24,4,Juvenes/Dogana,9,4,4,1,1,2,5,4,meio
+2023/24,4,San Giovanni,10,4,4,1,1,2,3,3,meio
+2023/24,4,Fiorentino,11,4,4,1,1,2,4,5,meio
+2023/24,4,San Marino Academy U-22,12,3,4,1,0,3,6,7,meio
+2023/24,4,Libertas,13,3,4,1,0,3,5,10,meio
+2023/24,4,Domagnano,14,1,4,0,1,3,2,9,meio
+2023/24,4,Pennarossa,15,0,4,0,0,4,0,9,meio
+2023/24,4,Faetano,16,0,4,0,0,4,3,17,meio
+2023/24,5,La Fiorita,1,15,5,5,0,0,11,3,titulo
+2023/24,5,Virtus,2,15,5,5,0,0,10,2,meio
+2023/24,5,Tre Penne,3,13,5,4,1,0,19,4,meio
+2023/24,5,Murata,4,12,5,4,0,1,12,3,meio
+2023/24,5,Tre Fiori,5,12,5,4,0,1,8,2,meio
+2023/24,5,Cosmos (San Marino),6,9,5,2,3,0,10,4,meio
+2023/24,5,Juvenes/Dogana,7,7,5,2,1,2,7,5,meio
+2023/24,5,Cailungo,8,6,5,2,0,3,3,9,meio
+2023/24,5,Folgore Falciano,9,5,5,1,2,2,4,5,meio
+2023/24,5,San Marino Academy U-22,10,4,5,1,1,3,8,9,meio
+2023/24,5,Libertas,11,4,5,1,1,3,7,12,meio
+2023/24,5,Fiorentino,12,4,5,1,1,3,4,9,meio
+2023/24,5,San Giovanni,13,4,5,1,1,3,3,8,meio
+2023/24,5,Faetano,14,3,5,1,0,4,7,20,meio
+2023/24,5,Domagnano,15,1,5,0,1,4,5,13,meio
+2023/24,5,Pennarossa,16,0,5,0,0,5,1,11,meio
+2023/24,6,Virtus,1,18,6,6,0,0,13,2,titulo
+2023/24,6,Tre Penne,2,16,6,5,1,0,22,6,meio
+2023/24,6,La Fiorita,3,16,6,5,1,0,12,4,meio
+2023/24,6,Murata,4,15,6,5,0,1,15,3,meio
+2023/24,6,Tre Fiori,5,13,6,4,1,1,11,5,meio
+2023/24,6,Cosmos (San Marino),6,10,6,2,4,0,11,5,meio
+2023/24,6,Juvenes/Dogana,7,10,6,3,1,2,8,5,meio
+2023/24,6,Folgore Falciano,8,8,6,2,2,2,6,6,meio
+2023/24,6,Cailungo,9,6,6,2,0,4,3,12,meio
+2023/24,6,San Marino Academy U-22,10,4,6,1,1,4,8,12,meio
+2023/24,6,Libertas,11,4,6,1,1,4,7,13,meio
+2023/24,6,Fiorentino,12,4,6,1,1,4,4,10,meio
+2023/24,6,San Giovanni,13,4,6,1,1,4,4,10,meio
+2023/24,6,Domagnano,14,4,6,1,1,4,6,13,meio
+2023/24,6,Faetano,15,4,6,1,1,4,10,23,meio
+2023/24,6,Pennarossa,16,0,6,0,0,6,3,14,meio
+2023/24,7,Virtus,1,21,7,7,0,0,15,3,titulo
+2023/24,7,Tre Penne,2,19,7,6,1,0,25,6,meio
+2023/24,7,Tre Fiori,3,16,7,5,1,1,16,5,meio
+2023/24,7,La Fiorita,4,16,7,5,1,1,13,6,meio
+2023/24,7,Murata,5,15,7,5,0,2,15,6,meio
+2023/24,7,Juvenes/Dogana,6,11,7,3,2,2,10,7,meio
+2023/24,7,Cosmos (San Marino),7,10,7,2,4,1,11,10,meio
+2023/24,7,Folgore Falciano,8,9,7,2,3,2,8,8,meio
+2023/24,7,Cailungo,9,9,7,3,0,4,7,13,meio
+2023/24,7,San Giovanni,10,7,7,2,1,4,6,10,meio
+2023/24,7,Domagnano,11,7,7,2,1,4,8,14,meio
+2023/24,7,San Marino Academy U-22,12,5,7,1,2,4,10,14,meio
+2023/24,7,Libertas,13,5,7,1,2,4,9,15,meio
+2023/24,7,Fiorentino,14,4,7,1,1,5,4,12,meio
+2023/24,7,Faetano,15,4,7,1,1,5,11,27,meio
+2023/24,7,Pennarossa,16,0,7,0,0,7,4,16,meio
+2023/24,8,Virtus,1,24,8,8,0,0,16,3,titulo
+2023/24,8,Tre Penne,2,20,8,6,2,0,26,7,meio
+2023/24,8,Tre Fiori,3,19,8,6,1,1,21,6,meio
+2023/24,8,La Fiorita,4,19,8,6,1,1,16,6,meio
+2023/24,8,Murata,5,18,8,6,0,2,20,6,meio
+2023/24,8,Cosmos (San Marino),6,11,8,2,5,1,12,11,meio
+2023/24,8,Juvenes/Dogana,7,11,8,3,2,3,11,12,meio
+2023/24,8,Folgore Falciano,8,9,8,2,3,3,9,12,meio
+2023/24,8,Cailungo,9,9,8,3,0,5,8,15,meio
+2023/24,8,Libertas,10,8,8,2,2,4,11,16,meio
+2023/24,8,Domagnano,11,7,8,2,1,5,8,15,meio
+2023/24,8,Fiorentino,12,7,8,2,1,5,7,14,meio
+2023/24,8,San Giovanni,13,7,8,2,1,5,6,13,meio
+2023/24,8,Faetano,14,7,8,2,1,5,15,28,meio
+2023/24,8,San Marino Academy U-22,15,5,8,1,2,5,12,17,meio
+2023/24,8,Pennarossa,16,0,8,0,0,8,4,21,meio
+2023/24,9,Virtus,1,27,9,9,0,0,22,4,titulo
+2023/24,9,Tre Penne,2,23,9,7,2,0,32,7,meio
+2023/24,9,Tre Fiori,3,22,9,7,1,1,23,7,meio
+2023/24,9,La Fiorita,4,22,9,7,1,1,19,6,meio
+2023/24,9,Murata,5,21,9,7,0,2,22,6,meio
+2023/24,9,Cosmos (San Marino),6,14,9,3,5,1,16,11,meio
+2023/24,9,Juvenes/Dogana,7,11,9,3,2,4,11,16,meio
+2023/24,9,Cailungo,8,10,9,3,1,5,9,16,meio
+2023/24,9,Libertas,9,9,9,2,3,4,12,17,meio
+2023/24,9,Folgore Falciano,10,9,9,2,3,4,9,14,meio
+2023/24,9,Domagnano,11,8,9,2,2,5,9,16,meio
+2023/24,9,San Giovanni,12,8,9,2,2,5,7,14,meio
+2023/24,9,Fiorentino,13,7,9,2,1,6,7,20,meio
+2023/24,9,Faetano,14,7,9,2,1,6,16,34,meio
+2023/24,9,San Marino Academy U-22,15,5,9,1,2,6,13,19,meio
+2023/24,9,Pennarossa,16,0,9,0,0,9,4,24,meio
+2023/24,10,Virtus,1,30,10,10,0,0,24,4,titulo
+2023/24,10,La Fiorita,2,25,10,8,1,1,20,6,meio
+2023/24,10,Tre Penne,3,24,10,7,3,0,32,7,meio
+2023/24,10,Murata,4,24,10,8,0,2,26,7,meio
+2023/24,10,Tre Fiori,5,22,10,7,1,2,23,8,meio
+2023/24,10,Cosmos (San Marino),6,17,10,4,5,1,20,11,meio
+2023/24,10,Cailungo,7,11,10,3,2,5,9,16,meio
+2023/24,10,Juvenes/Dogana,8,11,10,3,2,5,12,20,meio
+2023/24,10,Fiorentino,9,10,10,3,1,6,8,20,meio
+2023/24,10,Faetano,10,10,10,3,1,6,18,34,meio
+2023/24,10,Libertas,11,9,10,2,3,5,12,18,meio
+2023/24,10,Domagnano,12,9,10,2,3,5,9,16,meio
+2023/24,10,Folgore Falciano,13,9,10,2,3,5,9,16,meio
+2023/24,10,San Giovanni,14,8,10,2,2,6,7,16,meio
+2023/24,10,San Marino Academy U-22,15,5,10,1,2,7,13,23,meio
+2023/24,10,Pennarossa,16,1,10,0,1,9,4,24,meio
+2023/24,11,Virtus,1,33,11,11,0,0,26,4,titulo
+2023/24,11,La Fiorita,2,28,11,9,1,1,23,7,meio
+2023/24,11,Tre Penne,3,27,11,8,3,0,34,8,meio
+2023/24,11,Tre Fiori,4,25,11,8,1,2,25,9,meio
+2023/24,11,Murata,5,24,11,8,0,3,26,9,meio
+2023/24,11,Cosmos (San Marino),6,20,11,5,5,1,25,12,meio
+2023/24,11,Folgore Falciano,7,12,11,3,3,5,10,16,meio
+2023/24,11,San Giovanni,8,11,11,3,2,6,9,16,meio
+2023/24,11,Cailungo,9,11,11,3,2,6,10,18,meio
+2023/24,11,Juvenes/Dogana,10,11,11,3,2,6,12,21,meio
+2023/24,11,Fiorentino,11,10,11,3,1,7,9,23,meio
+2023/24,11,Faetano,12,10,11,3,1,7,18,36,meio
+2023/24,11,Libertas,13,9,11,2,3,6,13,20,meio
+2023/24,11,Domagnano,14,9,11,2,3,6,9,18,meio
+2023/24,11,San Marino Academy U-22,15,8,11,2,2,7,15,23,meio
+2023/24,11,Pennarossa,16,1,11,0,1,10,5,29,meio
+2023/24,12,Virtus,1,33,12,11,0,1,26,7,titulo
+2023/24,12,La Fiorita,2,31,12,10,1,1,26,8,meio
+2023/24,12,Tre Penne,3,30,12,9,3,0,36,8,meio
+2023/24,12,Tre Fiori,4,26,12,8,2,2,25,9,meio
+2023/24,12,Murata,5,25,12,8,1,3,26,9,meio
+2023/24,12,Cosmos (San Marino),6,23,12,6,5,1,28,12,meio
+2023/24,12,San Giovanni,7,14,12,4,2,6,14,16,meio
+2023/24,12,Faetano,8,13,12,4,1,7,20,36,meio
+2023/24,12,Libertas,9,12,12,3,3,6,14,20,meio
+2023/24,12,Folgore Falciano,10,12,12,3,3,6,10,18,meio
+2023/24,12,Juvenes/Dogana,11,11,12,3,2,7,12,22,meio
+2023/24,12,Cailungo,12,11,12,3,2,7,10,23,meio
+2023/24,12,Fiorentino,13,11,12,3,2,7,11,25,meio
+2023/24,12,Domagnano,14,10,12,2,4,6,11,20,meio
+2023/24,12,San Marino Academy U-22,15,8,12,2,2,8,16,26,meio
+2023/24,12,Pennarossa,16,1,12,0,1,11,5,31,meio
+2023/24,13,Virtus,1,36,13,12,0,1,29,7,titulo
+2023/24,13,La Fiorita,2,34,13,11,1,1,28,9,meio
+2023/24,13,Tre Penne,3,30,13,9,3,1,37,10,meio
+2023/24,13,Tre Fiori,4,29,13,9,2,2,27,10,meio
+2023/24,13,Cosmos (San Marino),5,26,13,7,5,1,30,13,meio
+2023/24,13,Murata,6,25,13,8,1,4,27,11,meio
+2023/24,13,San Giovanni,7,17,13,5,2,6,17,16,meio
+2023/24,13,Folgore Falciano,8,15,13,4,3,6,12,19,meio
+2023/24,13,Juvenes/Dogana,9,14,13,4,2,7,15,23,meio
+2023/24,13,Domagnano,10,13,13,3,4,6,14,21,meio
+2023/24,13,Faetano,11,13,13,4,1,8,21,39,meio
+2023/24,13,Libertas,12,12,13,3,3,7,15,22,meio
+2023/24,13,Fiorentino,13,11,13,3,2,8,12,27,meio
+2023/24,13,Cailungo,14,11,13,3,2,8,10,26,meio
+2023/24,13,San Marino Academy U-22,15,8,13,2,2,9,17,29,meio
+2023/24,13,Pennarossa,16,1,13,0,1,12,5,34,meio
+2023/24,14,Virtus,1,39,14,13,0,1,31,8,titulo
+2023/24,14,La Fiorita,2,37,14,12,1,1,34,10,meio
+2023/24,14,Tre Fiori,3,32,14,10,2,2,30,10,meio
+2023/24,14,Tre Penne,4,30,14,9,3,2,37,13,meio
+2023/24,14,Cosmos (San Marino),5,29,14,8,5,1,33,14,meio
+2023/24,14,Murata,6,28,14,9,1,4,29,11,meio
+2023/24,14,Folgore Falciano,7,18,14,5,3,6,20,19,meio
+2023/24,14,San Giovanni,8,17,14,5,2,7,18,18,meio
+2023/24,14,Juvenes/Dogana,9,17,14,5,2,7,16,23,meio
+2023/24,14,Fiorentino,10,14,14,4,2,8,13,27,meio
+2023/24,14,Domagnano,11,13,14,3,4,7,15,27,meio
+2023/24,14,Faetano,12,13,14,4,1,9,21,40,meio
+2023/24,14,Libertas,13,12,14,3,3,8,16,25,meio
+2023/24,14,Cailungo,14,11,14,3,2,9,10,27,meio
+2023/24,14,San Marino Academy U-22,15,8,14,2,2,10,17,31,meio
+2023/24,14,Pennarossa,16,1,14,0,1,13,5,42,meio
+2023/24,15,La Fiorita,1,40,15,13,1,1,41,10,titulo
+2023/24,15,Virtus,2,39,15,13,0,2,32,10,meio
+2023/24,15,Tre Penne,3,33,15,10,3,2,39,14,meio
+2023/24,15,Tre Fiori,4,33,15,10,3,2,32,12,meio
+2023/24,15,Cosmos (San Marino),5,32,15,9,5,1,40,15,meio
+2023/24,15,Murata,6,28,15,9,1,5,30,13,meio
+2023/24,15,Folgore Falciano,7,21,15,6,3,6,24,19,meio
+2023/24,15,Juvenes/Dogana,8,20,15,6,2,7,19,25,meio
+2023/24,15,San Giovanni,9,17,15,5,2,8,20,21,meio
+2023/24,15,Fiorentino,10,17,15,5,2,8,15,28,meio
+2023/24,15,Libertas,11,15,15,4,3,8,20,26,meio
+2023/24,15,Domagnano,12,14,15,3,5,7,17,29,meio
+2023/24,15,Faetano,13,13,15,4,1,10,22,47,meio
+2023/24,15,Cailungo,14,11,15,3,2,10,10,34,meio
+2023/24,15,San Marino Academy U-22,15,8,15,2,2,11,17,35,meio
+2023/24,15,Pennarossa,16,1,15,0,1,14,6,46,meio
+2023/24,16,La Fiorita,1,43,16,14,1,1,44,10,titulo
+2023/24,16,Virtus,2,42,16,14,0,2,33,10,meio
+2023/24,16,Cosmos (San Marino),3,35,16,10,5,1,43,16,meio
+2023/24,16,Tre Penne,4,33,16,10,3,3,41,17,meio
+2023/24,16,Tre Fiori,5,33,16,10,3,3,32,13,meio
+2023/24,16,Murata,6,29,16,9,2,5,30,13,meio
+2023/24,16,Folgore Falciano,7,24,16,7,3,6,27,19,meio
+2023/24,16,Juvenes/Dogana,8,23,16,7,2,7,22,27,meio
+2023/24,16,San Giovanni,9,20,16,6,2,8,25,21,meio
+2023/24,16,Fiorentino,10,20,16,6,2,8,19,28,meio
+2023/24,16,Libertas,11,15,16,4,3,9,20,29,meio
+2023/24,16,Domagnano,12,14,16,3,5,8,18,32,meio
+2023/24,16,Faetano,13,14,16,4,2,10,22,47,meio
+2023/24,16,Cailungo,14,11,16,3,2,11,10,37,meio
+2023/24,16,San Marino Academy U-22,15,8,16,2,2,12,17,40,meio
+2023/24,16,Pennarossa,16,1,16,0,1,15,6,50,meio
+2023/24,17,La Fiorita,1,46,17,15,1,1,46,11,titulo
+2023/24,17,Virtus,2,45,17,15,0,2,37,11,meio
+2023/24,17,Cosmos (San Marino),3,38,17,11,5,1,45,17,meio
+2023/24,17,Tre Penne,4,36,17,11,3,3,46,18,meio
+2023/24,17,Tre Fiori,5,36,17,11,3,3,35,14,meio
+2023/24,17,Murata,6,32,17,10,2,5,31,13,meio
+2023/24,17,Juvenes/Dogana,7,26,17,8,2,7,23,27,meio
+2023/24,17,Folgore Falciano,8,24,17,7,3,7,28,21,meio
+2023/24,17,Fiorentino,9,23,17,7,2,8,22,28,meio
+2023/24,17,San Giovanni,10,20,17,6,2,9,26,24,meio
+2023/24,17,Libertas,11,15,17,4,3,10,20,30,meio
+2023/24,17,Domagnano,12,14,17,3,5,9,18,33,meio
+2023/24,17,Faetano,13,14,17,4,2,11,23,49,meio
+2023/24,17,Cailungo,14,11,17,3,2,12,10,40,meio
+2023/24,17,San Marino Academy U-22,15,8,17,2,2,13,18,45,meio
+2023/24,17,Pennarossa,16,1,17,0,1,16,7,54,meio
+2023/24,18,Virtus,1,48,18,16,0,2,39,12,titulo
+2023/24,18,La Fiorita,2,46,18,15,1,2,46,12,meio
+2023/24,18,Cosmos (San Marino),3,41,18,12,5,1,48,17,meio
+2023/24,18,Tre Penne,4,39,18,12,3,3,50,18,meio
+2023/24,18,Tre Fiori,5,36,18,11,3,4,36,16,meio
+2023/24,18,Murata,6,35,18,11,2,5,32,13,meio
+2023/24,18,Folgore Falciano,7,27,18,8,3,7,29,21,meio
+2023/24,18,Fiorentino,8,26,18,8,2,8,24,29,meio
+2023/24,18,Juvenes/Dogana,9,26,18,8,2,8,24,29,meio
+2023/24,18,San Giovanni,10,20,18,6,2,10,26,27,meio
+2023/24,18,Faetano,11,17,18,5,2,11,26,50,meio
+2023/24,18,Libertas,12,15,18,4,3,11,21,33,meio
+2023/24,18,Domagnano,13,14,18,3,5,10,18,34,meio
+2023/24,18,San Marino Academy U-22,14,11,18,3,2,13,19,45,meio
+2023/24,18,Cailungo,15,11,18,3,2,13,10,44,meio
+2023/24,18,Pennarossa,16,1,18,0,1,17,7,55,meio
+2023/24,19,Virtus,1,51,19,17,0,2,41,12,titulo
+2023/24,19,La Fiorita,2,49,19,16,1,2,50,12,meio
+2023/24,19,Cosmos (San Marino),3,44,19,13,5,1,52,19,meio
+2023/24,19,Tre Penne,4,42,19,13,3,3,53,19,meio
+2023/24,19,Tre Fiori,5,39,19,12,3,4,39,16,meio
+2023/24,19,Murata,6,35,19,11,2,6,32,14,meio
+2023/24,19,Folgore Falciano,7,27,19,8,3,8,29,22,meio
+2023/24,19,Fiorentino,8,26,19,8,2,9,26,33,meio
+2023/24,19,Juvenes/Dogana,9,26,19,8,2,9,24,33,meio
+2023/24,19,San Giovanni,10,23,19,7,2,10,27,27,meio
+2023/24,19,Domagnano,11,17,19,4,5,10,19,34,meio
+2023/24,19,Faetano,12,17,19,5,2,12,27,53,meio
+2023/24,19,Libertas,13,15,19,4,3,12,21,35,meio
+2023/24,19,San Marino Academy U-22,14,14,19,4,2,13,21,46,meio
+2023/24,19,Cailungo,15,11,19,3,2,14,11,46,meio
+2023/24,19,Pennarossa,16,1,19,0,1,18,7,58,meio
+2023/24,20,La Fiorita,1,52,20,17,1,2,52,13,titulo
+2023/24,20,Virtus,2,51,20,17,0,3,42,15,meio
+2023/24,20,Cosmos (San Marino),3,47,20,14,5,1,61,19,meio
+2023/24,20,Tre Penne,4,45,20,14,3,3,56,20,meio
+2023/24,20,Tre Fiori,5,42,20,13,3,4,40,16,meio
+2023/24,20,Murata,6,35,20,11,2,7,33,16,meio
+2023/24,20,Fiorentino,7,29,20,9,2,9,29,34,meio
+2023/24,20,Juvenes/Dogana,8,29,20,9,2,9,27,34,meio
+2023/24,20,Folgore Falciano,9,27,20,8,3,9,29,23,meio
+2023/24,20,San Giovanni,10,23,20,7,2,11,28,30,meio
+2023/24,20,Domagnano,11,20,20,5,5,10,20,34,meio
+2023/24,20,Faetano,12,17,20,5,2,13,27,54,meio
+2023/24,20,Libertas,13,16,20,4,4,12,22,36,meio
+2023/24,20,San Marino Academy U-22,14,15,20,4,3,13,22,47,meio
+2023/24,20,Cailungo,15,11,20,3,2,15,11,55,meio
+2023/24,20,Pennarossa,16,1,20,0,1,19,8,61,meio
+2023/24,21,La Fiorita,1,55,21,18,1,2,53,13,titulo
+2023/24,21,Virtus,2,54,21,18,0,3,45,17,meio
+2023/24,21,Tre Penne,3,48,21,15,3,3,61,20,meio
+2023/24,21,Cosmos (San Marino),4,47,21,14,5,2,61,20,meio
+2023/24,21,Tre Fiori,5,45,21,14,3,4,44,18,meio
+2023/24,21,Murata,6,38,21,12,2,7,36,17,meio
+2023/24,21,Fiorentino,7,30,21,9,3,9,30,35,meio
+2023/24,21,Juvenes/Dogana,8,30,21,9,3,9,28,35,meio
+2023/24,21,Folgore Falciano,9,27,21,8,3,10,30,25,meio
+2023/24,21,San Giovanni,10,26,21,8,2,11,30,31,meio
+2023/24,21,Domagnano,11,23,21,6,5,10,22,34,meio
+2023/24,21,Faetano,12,17,21,5,2,14,29,58,meio
+2023/24,21,Libertas,13,16,21,4,4,13,22,38,meio
+2023/24,21,San Marino Academy U-22,14,15,21,4,3,14,24,50,meio
+2023/24,21,Cailungo,15,11,21,3,2,16,12,58,meio
+2023/24,21,Pennarossa,16,1,21,0,1,20,8,66,meio
+2023/24,22,Virtus,1,57,22,19,0,3,46,17,titulo
+2023/24,22,La Fiorita,2,55,22,18,1,3,53,14,meio
+2023/24,22,Tre Penne,3,51,22,16,3,3,63,20,meio
+2023/24,22,Cosmos (San Marino),4,48,22,14,6,2,62,21,meio
+2023/24,22,Tre Fiori,5,46,22,14,4,4,45,19,meio
+2023/24,22,Murata,6,38,22,12,2,8,36,19,meio
+2023/24,22,Juvenes/Dogana,7,33,22,10,3,9,30,36,meio
+2023/24,22,Fiorentino,8,31,22,9,4,9,31,36,meio
+2023/24,22,Folgore Falciano,9,28,22,8,4,10,31,26,meio
+2023/24,22,San Giovanni,10,27,22,8,3,11,31,32,meio
+2023/24,22,Domagnano,11,24,22,6,6,10,22,34,meio
+2023/24,22,Faetano,12,20,22,6,2,14,31,58,meio
+2023/24,22,Libertas,13,17,22,4,5,13,23,39,meio
+2023/24,22,San Marino Academy U-22,14,15,22,4,3,15,25,52,meio
+2023/24,22,Cailungo,15,11,22,3,2,17,12,60,meio
+2023/24,22,Pennarossa,16,2,22,0,2,20,8,66,meio
+2023/24,23,La Fiorita,1,58,23,19,1,3,55,15,titulo
+2023/24,23,Virtus,2,58,23,19,1,3,46,17,meio
+2023/24,23,Tre Penne,3,54,23,17,3,3,64,20,meio
+2023/24,23,Cosmos (San Marino),4,48,23,14,6,3,62,22,meio
+2023/24,23,Tre Fiori,5,46,23,14,4,5,46,21,meio
+2023/24,23,Murata,6,41,23,13,2,8,39,19,meio
+2023/24,23,Juvenes/Dogana,7,36,23,11,3,9,32,37,meio
+2023/24,23,Folgore Falciano,8,31,23,9,4,10,35,27,meio
+2023/24,23,Fiorentino,9,31,23,9,4,10,31,38,meio
+2023/24,23,San Giovanni,10,27,23,8,3,12,32,34,meio
+2023/24,23,Domagnano,11,25,23,6,7,10,22,34,meio
+2023/24,23,Libertas,12,20,23,5,5,13,24,39,meio
+2023/24,23,Faetano,13,20,23,6,2,15,32,62,meio
+2023/24,23,San Marino Academy U-22,14,18,23,5,3,15,27,52,meio
+2023/24,23,Cailungo,15,11,23,3,2,18,12,61,meio
+2023/24,23,Pennarossa,16,2,23,0,2,21,8,69,meio
+2023/24,24,La Fiorita,1,61,24,20,1,3,58,15,titulo
+2023/24,24,Virtus,2,61,24,20,1,3,49,19,meio
+2023/24,24,Tre Penne,3,57,24,18,3,3,68,20,meio
+2023/24,24,Cosmos (San Marino),4,51,24,15,6,3,64,23,meio
+2023/24,24,Tre Fiori,5,46,24,14,4,6,47,24,meio
+2023/24,24,Murata,6,44,24,14,2,8,40,19,meio
+2023/24,24,Juvenes/Dogana,7,36,24,11,3,10,33,39,meio
+2023/24,24,Folgore Falciano,8,31,24,9,4,11,35,28,meio
+2023/24,24,Fiorentino,9,31,24,9,4,11,31,42,meio
+2023/24,24,San Giovanni,10,30,24,9,3,12,34,35,meio
+2023/24,24,Domagnano,11,28,24,7,7,10,25,34,meio
+2023/24,24,San Marino Academy U-22,12,21,24,6,3,15,30,53,meio
+2023/24,24,Libertas,13,20,24,5,5,14,25,41,meio
+2023/24,24,Faetano,14,20,24,6,2,16,34,65,meio
+2023/24,24,Cailungo,15,11,24,3,2,19,12,64,meio
+2023/24,24,Pennarossa,16,2,24,0,2,22,8,72,meio
+2023/24,25,Virtus,1,64,25,21,1,3,51,19,titulo
+2023/24,25,La Fiorita,2,62,25,20,2,3,59,16,meio
+2023/24,25,Tre Penne,3,57,25,18,3,4,68,22,meio
+2023/24,25,Cosmos (San Marino),4,54,25,16,6,3,69,23,meio
+2023/24,25,Tre Fiori,5,47,25,14,5,6,48,25,meio
+2023/24,25,Murata,6,47,25,15,2,8,44,21,meio
+2023/24,25,Juvenes/Dogana,7,36,25,11,3,11,35,43,meio
+2023/24,25,Fiorentino,8,34,25,10,4,11,35,45,meio
+2023/24,25,San Giovanni,9,33,25,10,3,12,36,36,meio
+2023/24,25,Folgore Falciano,10,31,25,9,4,12,35,30,meio
+2023/24,25,Domagnano,11,31,25,8,7,10,27,34,meio
+2023/24,25,San Marino Academy U-22,12,21,25,6,3,16,30,58,meio
+2023/24,25,Libertas,13,20,25,5,5,15,28,45,meio
+2023/24,25,Faetano,14,20,25,6,2,17,35,67,meio
+2023/24,25,Cailungo,15,14,25,4,2,19,14,64,meio
+2023/24,25,Pennarossa,16,2,25,0,2,23,8,74,meio
+2023/24,26,Virtus,1,67,26,22,1,3,52,19,titulo
+2023/24,26,La Fiorita,2,65,26,21,2,3,61,16,meio
+2023/24,26,Tre Penne,3,60,26,19,3,4,71,23,meio
+2023/24,26,Cosmos (San Marino),4,57,26,17,6,3,75,25,meio
+2023/24,26,Tre Fiori,5,50,26,15,5,6,51,26,meio
+2023/24,26,Murata,6,47,26,15,2,9,44,22,meio
+2023/24,26,San Giovanni,7,36,26,11,3,12,39,37,meio
+2023/24,26,Juvenes/Dogana,8,36,26,11,3,12,35,44,meio
+2023/24,26,Folgore Falciano,9,34,26,10,4,12,36,30,meio
+2023/24,26,Fiorentino,10,34,26,10,4,12,35,47,meio
+2023/24,26,Domagnano,11,31,26,8,7,11,28,37,meio
+2023/24,26,Faetano,12,23,26,7,2,17,38,68,meio
+2023/24,26,San Marino Academy U-22,13,21,26,6,3,17,31,61,meio
+2023/24,26,Libertas,14,20,26,5,5,16,29,48,meio
+2023/24,26,Cailungo,15,14,26,4,2,20,15,67,meio
+2023/24,26,Pennarossa,16,2,26,0,2,24,10,80,meio
+2023/24,27,Virtus,1,70,27,23,1,3,53,19,titulo
+2023/24,27,La Fiorita,2,68,27,22,2,3,64,16,meio
+2023/24,27,Tre Penne,3,63,27,20,3,4,73,24,meio
+2023/24,27,Cosmos (San Marino),4,57,27,17,6,4,75,26,meio
+2023/24,27,Tre Fiori,5,50,27,15,5,7,51,27,meio
+2023/24,27,Murata,6,50,27,16,2,9,45,22,meio
+2023/24,27,San Giovanni,7,39,27,12,3,12,43,37,meio
+2023/24,27,Juvenes/Dogana,8,39,27,12,3,12,39,45,meio
+2023/24,27,Fiorentino,9,37,27,11,4,12,37,47,meio
+2023/24,27,Folgore Falciano,10,34,27,10,4,13,37,32,meio
+2023/24,27,Domagnano,11,31,27,8,7,12,28,39,meio
+2023/24,27,Faetano,12,23,27,7,2,18,41,72,meio
+2023/24,27,San Marino Academy U-22,13,21,27,6,3,18,31,64,meio
+2023/24,27,Libertas,14,20,27,5,5,17,30,52,meio
+2023/24,27,Cailungo,15,14,27,4,2,21,15,71,meio
+2023/24,27,Pennarossa,16,5,27,1,2,24,14,83,meio
+2023/24,28,Virtus,1,73,28,24,1,3,56,19,titulo
+2023/24,28,La Fiorita,2,71,28,23,2,3,67,18,meio
+2023/24,28,Tre Penne,3,63,28,20,3,5,75,27,meio
+2023/24,28,Cosmos (San Marino),4,57,28,17,6,5,75,27,meio
+2023/24,28,Tre Fiori,5,53,28,16,5,7,53,28,meio
+2023/24,28,Murata,6,53,28,17,2,9,46,22,meio
+2023/24,28,San Giovanni,7,42,28,13,3,12,52,37,meio
+2023/24,28,Juvenes/Dogana,8,42,28,13,3,12,42,45,meio
+2023/24,28,Fiorentino,9,38,28,11,5,12,39,49,meio
+2023/24,28,Folgore Falciano,10,35,28,10,5,13,39,34,meio
+2023/24,28,Domagnano,11,34,28,9,7,12,30,39,meio
+2023/24,28,Faetano,12,23,28,7,2,19,41,75,meio
+2023/24,28,San Marino Academy U-22,13,21,28,6,3,19,31,66,meio
+2023/24,28,Libertas,14,20,28,5,5,18,31,54,meio
+2023/24,28,Cailungo,15,14,28,4,2,22,15,74,meio
+2023/24,28,Pennarossa,16,5,28,1,2,25,14,92,meio
+2023/24,29,Virtus,1,76,29,25,1,3,60,20,titulo
+2023/24,29,La Fiorita,2,74,29,24,2,3,69,18,meio
+2023/24,29,Tre Penne,3,63,29,20,3,6,76,29,meio
+2023/24,29,Cosmos (San Marino),4,57,29,17,6,6,75,28,meio
+2023/24,29,Murata,5,56,29,18,2,9,53,22,meio
+2023/24,29,Tre Fiori,6,56,29,17,5,7,55,29,meio
+2023/24,29,Juvenes/Dogana,7,45,29,14,3,12,43,45,meio
+2023/24,29,San Giovanni,8,42,29,13,3,13,53,41,meio
+2023/24,29,Folgore Falciano,9,38,29,11,5,13,43,36,meio
+2023/24,29,Fiorentino,10,38,29,11,5,13,40,52,meio
+2023/24,29,Domagnano,11,34,29,9,7,13,30,41,meio
+2023/24,29,Faetano,12,26,29,8,2,19,44,76,meio
+2023/24,29,Libertas,13,23,29,6,5,18,32,54,meio
+2023/24,29,San Marino Academy U-22,14,21,29,6,3,20,31,73,meio
+2023/24,29,Cailungo,15,14,29,4,2,23,15,75,meio
+2023/24,29,Pennarossa,16,5,29,1,2,26,16,96,meio
+2023/24,30,Virtus,1,79,30,26,1,3,61,20,titulo
+2023/24,30,La Fiorita,2,77,30,25,2,3,71,18,meio
+2023/24,30,Tre Penne,3,63,30,20,3,7,76,30,meio
+2023/24,30,Cosmos (San Marino),4,60,30,18,6,6,78,28,meio
+2023/24,30,Murata,5,59,30,19,2,9,56,22,meio
+2023/24,30,Tre Fiori,6,57,30,17,6,7,56,30,meio
+2023/24,30,San Giovanni,7,45,30,14,3,13,55,42,meio
+2023/24,30,Juvenes/Dogana,8,45,30,14,3,13,44,47,meio
+2023/24,30,Folgore Falciano,9,39,30,11,6,13,44,37,meio
+2023/24,30,Fiorentino,10,38,30,11,5,14,40,55,meio
+2023/24,30,Domagnano,11,35,30,9,8,13,31,42,meio
+2023/24,30,Faetano,12,26,30,8,2,20,44,79,meio
+2023/24,30,Libertas,13,23,30,6,5,19,32,56,meio
+2023/24,30,San Marino Academy U-22,14,22,30,6,4,20,32,74,meio
+2023/24,30,Cailungo,15,14,30,4,2,24,15,77,meio
+2023/24,30,Pennarossa,16,8,30,2,2,26,18,96,meio
+2024/25,1,Cosmos (San Marino),1,3,1,1,0,0,4,0,titulo
+2024/25,1,Murata,2,3,1,1,0,0,3,0,meio
+2024/25,1,Domagnano,3,3,1,1,0,0,2,1,meio
+2024/25,1,Tre Fiori,4,3,1,1,0,0,2,1,meio
+2024/25,1,Faetano,5,3,1,1,0,0,1,0,meio
+2024/25,1,La Fiorita,6,1,1,0,1,0,1,1,meio
+2024/25,1,San Giovanni,7,1,1,0,1,0,1,1,meio
+2024/25,1,Tre Penne,8,1,1,0,1,0,1,1,meio
+2024/25,1,Virtus,9,1,1,0,1,0,1,1,meio
+2024/25,1,Fiorentino,10,1,1,0,1,0,0,0,meio
+2024/25,1,Juvenes/Dogana,11,1,1,0,1,0,0,0,meio
+2024/25,1,Folgore Falciano,12,0,1,0,0,1,1,2,meio
+2024/25,1,San Marino Academy U-22,13,0,1,0,0,1,1,2,meio
+2024/25,1,Cailungo,14,0,1,0,0,1,0,1,meio
+2024/25,1,Pennarossa,15,0,1,0,0,1,0,3,meio
+2024/25,1,Libertas,16,0,1,0,0,1,0,4,meio
+2024/25,2,Tre Fiori,1,6,2,2,0,0,6,1,titulo
+2024/25,2,Murata,2,6,2,2,0,0,4,0,meio
+2024/25,2,Tre Penne,3,4,2,1,1,0,5,1,meio
+2024/25,2,La Fiorita,4,4,2,1,1,0,5,3,meio
+2024/25,2,Virtus,5,4,2,1,1,0,3,2,meio
+2024/25,2,Fiorentino,6,4,2,1,1,0,1,0,meio
+2024/25,2,Cosmos (San Marino),7,3,2,1,0,1,4,1,meio
+2024/25,2,Folgore Falciano,8,3,2,1,0,1,4,2,meio
+2024/25,2,Domagnano,9,3,2,1,0,1,3,3,meio
+2024/25,2,Faetano,10,3,2,1,0,1,1,4,meio
+2024/25,2,Juvenes/Dogana,11,2,2,0,2,0,1,1,meio
+2024/25,2,San Giovanni,12,1,2,0,1,1,1,2,meio
+2024/25,2,Libertas,13,1,2,0,1,1,1,5,meio
+2024/25,2,Cailungo,14,0,2,0,0,2,2,5,meio
+2024/25,2,San Marino Academy U-22,15,0,2,0,0,2,1,6,meio
+2024/25,2,Pennarossa,16,0,2,0,0,2,0,6,meio
+2024/25,3,La Fiorita,1,7,3,2,1,0,12,4,titulo
+2024/25,3,Murata,2,7,3,2,1,0,7,3,meio
+2024/25,3,Virtus,3,7,3,2,1,0,4,2,meio
+2024/25,3,Fiorentino,4,7,3,2,1,0,3,1,meio
+2024/25,3,Tre Fiori,5,6,3,2,0,1,7,3,meio
+2024/25,3,Cosmos (San Marino),6,6,3,2,0,1,9,1,meio
+2024/25,3,Folgore Falciano,7,6,3,2,0,1,6,3,meio
+2024/25,3,Tre Penne,8,5,3,1,2,0,5,1,meio
+2024/25,3,Domagnano,9,4,3,1,1,1,6,6,meio
+2024/25,3,Libertas,10,4,3,1,1,1,3,6,meio
+2024/25,3,Faetano,11,3,3,1,0,2,2,11,meio
+2024/25,3,Juvenes/Dogana,12,2,3,0,2,1,1,2,meio
+2024/25,3,San Giovanni,13,1,3,0,1,2,2,4,meio
+2024/25,3,Pennarossa,14,1,3,0,1,2,0,6,meio
+2024/25,3,San Marino Academy U-22,15,0,3,0,0,3,2,8,meio
+2024/25,3,Cailungo,16,0,3,0,0,3,2,10,meio
+2024/25,4,La Fiorita,1,10,4,3,1,0,14,5,titulo
+2024/25,4,Virtus,2,10,4,3,1,0,8,2,meio
+2024/25,4,Murata,3,10,4,3,1,0,8,3,meio
+2024/25,4,Cosmos (San Marino),4,9,4,3,0,1,13,1,meio
+2024/25,4,Folgore Falciano,5,9,4,3,0,1,9,3,meio
+2024/25,4,Libertas,6,7,4,2,1,1,4,6,meio
+2024/25,4,Fiorentino,7,7,4,2,1,1,3,5,meio
+2024/25,4,Tre Penne,8,6,4,1,3,0,5,1,meio
+2024/25,4,Tre Fiori,9,6,4,2,0,2,8,5,meio
+2024/25,4,Domagnano,10,5,4,1,2,1,6,6,meio
+2024/25,4,San Giovanni,11,4,4,1,1,2,4,4,meio
+2024/25,4,Faetano,12,3,4,1,0,3,2,13,meio
+2024/25,4,Juvenes/Dogana,13,2,4,0,2,2,1,3,meio
+2024/25,4,Pennarossa,14,1,4,0,1,3,0,10,meio
+2024/25,4,San Marino Academy U-22,15,0,4,0,0,4,2,9,meio
+2024/25,4,Cailungo,16,0,4,0,0,4,2,13,meio
+2024/25,5,La Fiorita,1,13,5,4,1,0,16,6,titulo
+2024/25,5,Cosmos (San Marino),2,12,5,4,0,1,16,2,meio
+2024/25,5,Libertas,3,10,5,3,1,1,5,6,meio
+2024/25,5,Folgore Falciano,4,10,5,3,1,1,10,4,meio
+2024/25,5,Virtus,5,10,5,3,1,1,9,5,meio
+2024/25,5,Murata,6,10,5,3,1,1,8,4,meio
+2024/25,5,Tre Fiori,7,9,5,3,0,2,11,5,meio
+2024/25,5,Fiorentino,8,8,5,2,2,1,4,6,meio
+2024/25,5,Tre Penne,9,7,5,1,4,0,7,3,meio
+2024/25,5,San Giovanni,10,7,5,2,1,2,7,4,meio
+2024/25,5,Faetano,11,6,5,2,0,3,5,15,meio
+2024/25,5,Domagnano,12,5,5,1,2,2,6,9,meio
+2024/25,5,Juvenes/Dogana,13,2,5,0,2,3,1,6,meio
+2024/25,5,Cailungo,14,1,5,0,1,4,4,15,meio
+2024/25,5,Pennarossa,15,1,5,0,1,4,1,12,meio
+2024/25,5,San Marino Academy U-22,16,0,5,0,0,5,4,12,meio
+2024/25,6,Cosmos (San Marino),1,15,6,5,0,1,19,2,titulo
+2024/25,6,La Fiorita,2,14,6,4,2,0,16,6,meio
+2024/25,6,Folgore Falciano,3,13,6,4,1,1,11,4,meio
+2024/25,6,Murata,4,13,6,4,1,1,10,5,meio
+2024/25,6,Virtus,5,11,6,3,2,1,9,5,meio
+2024/25,6,Libertas,6,11,6,3,2,1,6,7,meio
+2024/25,6,Fiorentino,7,11,6,3,2,1,6,7,meio
+2024/25,6,Tre Fiori,8,9,6,3,0,3,12,7,meio
+2024/25,6,Tre Penne,9,8,6,1,5,0,8,4,meio
+2024/25,6,San Giovanni,10,8,6,2,2,2,9,6,meio
+2024/25,6,Faetano,11,6,6,2,0,4,5,17,meio
+2024/25,6,Domagnano,12,5,6,1,2,3,6,12,meio
+2024/25,6,Pennarossa,13,4,6,1,1,4,3,12,meio
+2024/25,6,Juvenes/Dogana,14,2,6,0,2,4,1,7,meio
+2024/25,6,San Marino Academy U-22,15,1,6,0,1,5,6,14,meio
+2024/25,6,Cailungo,16,1,6,0,1,5,5,17,meio
+2024/25,7,Cosmos (San Marino),1,18,7,6,0,1,21,2,titulo
+2024/25,7,Folgore Falciano,2,16,7,5,1,1,13,4,meio
+2024/25,7,La Fiorita,3,15,7,4,3,0,17,7,meio
+2024/25,7,Virtus,4,14,7,4,2,1,11,6,meio
+2024/25,7,Fiorentino,5,14,7,4,2,1,10,7,meio
+2024/25,7,Murata,6,13,7,4,1,2,11,7,meio
+2024/25,7,Libertas,7,12,7,3,3,1,7,8,meio
+2024/25,7,San Giovanni,8,11,7,3,2,2,14,7,meio
+2024/25,7,Tre Fiori,9,10,7,3,1,3,13,8,meio
+2024/25,7,Tre Penne,10,9,7,1,6,0,9,5,meio
+2024/25,7,Domagnano,11,6,7,1,3,3,7,13,meio
+2024/25,7,Faetano,12,6,7,2,0,5,5,19,meio
+2024/25,7,Pennarossa,13,4,7,1,1,5,3,16,meio
+2024/25,7,Juvenes/Dogana,14,3,7,0,3,4,2,8,meio
+2024/25,7,San Marino Academy U-22,15,1,7,0,1,6,6,16,meio
+2024/25,7,Cailungo,16,1,7,0,1,6,6,22,meio
+2024/25,8,Cosmos (San Marino),1,19,8,6,1,1,23,4,titulo
+2024/25,8,Virtus,2,17,8,5,2,1,12,6,meio
+2024/25,8,La Fiorita,3,16,8,4,4,0,19,9,meio
+2024/25,8,Folgore Falciano,4,16,8,5,1,2,13,5,meio
+2024/25,8,Fiorentino,5,14,8,4,2,2,10,8,meio
+2024/25,8,San Giovanni,6,14,8,4,2,2,19,7,meio
+2024/25,8,Tre Fiori,7,13,8,4,1,3,15,8,meio
+2024/25,8,Murata,8,13,8,4,1,3,11,9,meio
+2024/25,8,Tre Penne,9,12,8,2,6,0,10,5,meio
+2024/25,8,Libertas,10,12,8,3,3,2,8,11,meio
+2024/25,8,Domagnano,11,9,8,2,3,3,10,14,meio
+2024/25,8,Faetano,12,9,8,3,0,5,8,20,meio
+2024/25,8,San Marino Academy U-22,13,4,8,1,1,6,7,16,meio
+2024/25,8,Pennarossa,14,4,8,1,1,6,3,21,meio
+2024/25,8,Juvenes/Dogana,15,3,8,0,3,5,2,9,meio
+2024/25,8,Cailungo,16,1,8,0,1,7,7,25,meio
+2024/25,9,Cosmos (San Marino),1,20,9,6,2,1,24,5,titulo
+2024/25,9,Virtus,2,20,9,6,2,1,15,7,meio
+2024/25,9,La Fiorita,3,19,9,5,4,0,21,10,meio
+2024/25,9,Folgore Falciano,4,19,9,6,1,2,14,5,meio
+2024/25,9,Fiorentino,5,17,9,5,2,2,11,8,meio
+2024/25,9,Tre Fiori,6,16,9,5,1,3,16,8,meio
+2024/25,9,San Giovanni,7,14,9,4,2,3,20,9,meio
+2024/25,9,Libertas,8,13,9,3,4,2,10,13,meio
+2024/25,9,Tre Penne,9,13,9,2,7,0,11,6,meio
+2024/25,9,Murata,10,13,9,4,1,4,11,10,meio
+2024/25,9,Domagnano,11,10,9,2,4,3,11,15,meio
+2024/25,9,Faetano,12,10,9,3,1,5,9,21,meio
+2024/25,9,Pennarossa,13,5,9,1,2,6,5,23,meio
+2024/25,9,San Marino Academy U-22,14,4,9,1,1,7,8,19,meio
+2024/25,9,Juvenes/Dogana,15,3,9,0,3,6,2,10,meio
+2024/25,9,Cailungo,16,1,9,0,1,8,7,26,meio
+2024/25,10,Virtus,1,23,10,7,2,1,22,7,titulo
+2024/25,10,La Fiorita,2,22,10,6,4,0,23,10,meio
+2024/25,10,Folgore Falciano,3,20,10,6,2,2,15,6,meio
+2024/25,10,Fiorentino,4,20,10,6,2,2,14,9,meio
+2024/25,10,Cosmos (San Marino),5,20,10,6,2,2,25,7,meio
+2024/25,10,Tre Fiori,6,19,10,6,1,3,22,9,meio
+2024/25,10,San Giovanni,7,17,10,5,2,3,22,10,meio
+2024/25,10,Murata,8,16,10,5,1,4,15,11,meio
+2024/25,10,Tre Penne,9,14,10,2,8,0,12,7,meio
+2024/25,10,Faetano,10,13,10,4,1,5,10,21,meio
+2024/25,10,Libertas,11,13,10,3,4,3,11,16,meio
+2024/25,10,Domagnano,12,10,10,2,4,4,11,17,meio
+2024/25,10,Pennarossa,13,5,10,1,2,7,6,29,meio
+2024/25,10,San Marino Academy U-22,14,4,10,1,1,8,9,23,meio
+2024/25,10,Juvenes/Dogana,15,3,10,0,3,7,2,11,meio
+2024/25,10,Cailungo,16,1,10,0,1,9,7,33,meio
+2024/25,11,Virtus,1,26,11,8,2,1,27,9,titulo
+2024/25,11,La Fiorita,2,25,11,7,4,0,26,10,meio
+2024/25,11,Cosmos (San Marino),3,23,11,7,2,2,29,8,meio
+2024/25,11,Fiorentino,4,23,11,7,2,2,15,9,meio
+2024/25,11,Tre Fiori,5,22,11,7,1,3,24,10,meio
+2024/25,11,Folgore Falciano,6,20,11,6,2,3,16,10,meio
+2024/25,11,San Giovanni,7,18,11,5,3,3,23,11,meio
+2024/25,11,Murata,8,16,11,5,1,5,15,12,meio
+2024/25,11,Tre Penne,9,15,11,2,9,0,13,8,meio
+2024/25,11,Faetano,10,13,11,4,1,6,11,23,meio
+2024/25,11,Libertas,11,13,11,3,4,4,13,21,meio
+2024/25,11,Domagnano,12,11,11,2,5,4,12,18,meio
+2024/25,11,Juvenes/Dogana,13,6,11,1,3,7,4,11,meio
+2024/25,11,Pennarossa,14,6,11,1,3,7,7,30,meio
+2024/25,11,San Marino Academy U-22,15,4,11,1,1,9,9,26,meio
+2024/25,11,Cailungo,16,1,11,0,1,10,7,35,meio
+2024/25,12,Virtus,1,29,12,9,2,1,29,10,titulo
+2024/25,12,La Fiorita,2,28,12,8,4,0,28,11,meio
+2024/25,12,Cosmos (San Marino),3,24,12,7,3,2,31,10,meio
+2024/25,12,Fiorentino,4,23,12,7,2,3,16,11,meio
+2024/25,12,Tre Fiori,5,23,12,7,2,3,26,12,meio
+2024/25,12,Folgore Falciano,6,23,12,7,2,3,18,10,meio
+2024/25,12,San Giovanni,7,19,12,5,4,3,24,12,meio
+2024/25,12,Murata,8,17,12,5,2,5,16,13,meio
+2024/25,12,Tre Penne,9,15,12,2,9,1,14,10,meio
+2024/25,12,Domagnano,10,14,12,3,5,4,15,18,meio
+2024/25,12,Faetano,11,13,12,4,1,7,11,25,meio
+2024/25,12,Libertas,12,13,12,3,4,5,13,24,meio
+2024/25,12,Juvenes/Dogana,13,9,12,2,3,7,6,11,meio
+2024/25,12,Pennarossa,14,6,12,1,3,8,7,32,meio
+2024/25,12,Cailungo,15,4,12,1,1,10,11,36,meio
+2024/25,12,San Marino Academy U-22,16,4,12,1,1,10,10,30,meio
+2024/25,13,Virtus,1,32,13,10,2,1,32,10,titulo
+2024/25,13,La Fiorita,2,29,13,8,5,0,29,12,meio
+2024/25,13,Cosmos (San Marino),3,27,13,8,3,2,34,11,meio
+2024/25,13,Fiorentino,4,26,13,8,2,3,18,11,meio
+2024/25,13,Tre Fiori,5,26,13,8,2,3,33,12,meio
+2024/25,13,Folgore Falciano,6,24,13,7,3,3,19,11,meio
+2024/25,13,San Giovanni,7,22,13,6,4,3,26,13,meio
+2024/25,13,Tre Penne,8,18,13,3,9,1,18,12,meio
+2024/25,13,Murata,9,17,13,5,2,6,18,17,meio
+2024/25,13,Domagnano,10,14,13,3,5,5,15,20,meio
+2024/25,13,Faetano,11,13,13,4,1,8,11,28,meio
+2024/25,13,Libertas,12,13,13,3,4,6,14,26,meio
+2024/25,13,Juvenes/Dogana,13,9,13,2,3,8,7,14,meio
+2024/25,13,San Marino Academy U-22,14,7,13,2,1,10,12,31,meio
+2024/25,13,Pennarossa,15,6,13,1,3,9,8,34,meio
+2024/25,13,Cailungo,16,4,13,1,1,11,11,43,meio
+2024/25,14,Virtus,1,35,14,11,2,1,34,10,titulo
+2024/25,14,La Fiorita,2,32,14,9,5,0,32,13,meio
+2024/25,14,Fiorentino,3,29,14,9,2,3,20,12,meio
+2024/25,14,Cosmos (San Marino),4,27,14,8,3,3,35,13,meio
+2024/25,14,Folgore Falciano,5,27,14,8,3,3,20,11,meio
+2024/25,14,Tre Fiori,6,26,14,8,2,4,33,14,meio
+2024/25,14,San Giovanni,7,23,14,6,5,3,27,14,meio
+2024/25,14,Tre Penne,8,21,14,4,9,1,21,14,meio
+2024/25,14,Murata,9,17,14,5,2,7,18,18,meio
+2024/25,14,Faetano,10,16,14,5,1,8,12,28,meio
+2024/25,14,Domagnano,11,15,14,3,6,5,16,21,meio
+2024/25,14,Libertas,12,13,14,3,4,7,14,27,meio
+2024/25,14,Juvenes/Dogana,13,9,14,2,3,9,8,17,meio
+2024/25,14,Cailungo,14,7,14,2,1,11,15,43,meio
+2024/25,14,San Marino Academy U-22,15,7,14,2,1,11,14,34,meio
+2024/25,14,Pennarossa,16,6,14,1,3,10,8,38,meio
+2024/25,15,Virtus,1,38,15,12,2,1,36,11,titulo
+2024/25,15,La Fiorita,2,35,15,10,5,0,35,13,meio
+2024/25,15,Fiorentino,3,32,15,10,2,3,21,12,meio
+2024/25,15,Folgore Falciano,4,30,15,9,3,3,21,11,meio
+2024/25,15,Tre Fiori,5,29,15,9,2,4,35,14,meio
+2024/25,15,Cosmos (San Marino),6,27,15,8,3,4,37,16,meio
+2024/25,15,Tre Penne,7,24,15,5,9,1,23,15,meio
+2024/25,15,San Giovanni,8,23,15,6,5,4,27,16,meio
+2024/25,15,Murata,9,17,15,5,2,8,18,21,meio
+2024/25,15,Faetano,10,16,15,5,1,9,12,29,meio
+2024/25,15,Domagnano,11,15,15,3,6,6,16,22,meio
+2024/25,15,Libertas,12,14,15,3,5,7,16,29,meio
+2024/25,15,San Marino Academy U-22,13,10,15,3,1,11,17,36,meio
+2024/25,15,Juvenes/Dogana,14,9,15,2,3,10,9,19,meio
+2024/25,15,Cailungo,15,8,15,2,2,11,17,45,meio
+2024/25,15,Pennarossa,16,6,15,1,3,11,9,40,meio
+2024/25,16,Virtus,1,41,16,13,2,1,38,11,titulo
+2024/25,16,La Fiorita,2,38,16,11,5,0,37,13,meio
+2024/25,16,Folgore Falciano,3,33,16,10,3,3,22,11,meio
+2024/25,16,Fiorentino,4,33,16,10,3,3,21,12,meio
+2024/25,16,Tre Fiori,5,29,16,9,2,5,35,15,meio
+2024/25,16,Cosmos (San Marino),6,28,16,8,4,4,39,18,meio
+2024/25,16,Tre Penne,7,24,16,5,9,2,23,17,meio
+2024/25,16,San Giovanni,8,23,16,6,5,5,27,18,meio
+2024/25,16,Murata,9,20,16,6,2,8,22,21,meio
+2024/25,16,Domagnano,10,16,16,3,7,6,16,22,meio
+2024/25,16,Faetano,11,16,16,5,1,10,12,30,meio
+2024/25,16,Libertas,12,15,16,3,6,7,18,31,meio
+2024/25,16,Cailungo,13,11,16,3,2,11,18,45,meio
+2024/25,16,San Marino Academy U-22,14,11,16,3,2,11,17,36,meio
+2024/25,16,Juvenes/Dogana,15,10,16,2,4,10,9,19,meio
+2024/25,16,Pennarossa,16,6,16,1,3,12,9,44,meio
+2024/25,17,Virtus,1,44,17,14,2,1,41,11,titulo
+2024/25,17,La Fiorita,2,41,17,12,5,0,40,13,meio
+2024/25,17,Folgore Falciano,3,34,17,10,4,3,24,13,meio
+2024/25,17,Fiorentino,4,33,17,10,3,4,21,14,meio
+2024/25,17,Tre Fiori,5,32,17,10,2,5,39,15,meio
+2024/25,17,Cosmos (San Marino),6,28,17,8,4,5,39,20,meio
+2024/25,17,Tre Penne,7,27,17,6,9,2,28,17,meio
+2024/25,17,San Giovanni,8,26,17,7,5,5,29,18,meio
+2024/25,17,Murata,9,23,17,7,2,8,24,21,meio
+2024/25,17,Domagnano,10,16,17,3,7,7,16,25,meio
+2024/25,17,Faetano,11,16,17,5,1,11,12,35,meio
+2024/25,17,Libertas,12,15,17,3,6,8,18,32,meio
+2024/25,17,Juvenes/Dogana,13,13,17,3,4,10,10,19,meio
+2024/25,17,Cailungo,14,11,17,3,2,12,18,48,meio
+2024/25,17,San Marino Academy U-22,15,11,17,3,2,12,17,40,meio
+2024/25,17,Pennarossa,16,7,17,1,4,12,11,46,meio
+2024/25,18,Virtus,1,47,18,15,2,1,43,11,titulo
+2024/25,18,La Fiorita,2,44,18,13,5,0,44,13,meio
+2024/25,18,Fiorentino,3,36,18,11,3,4,23,15,meio
+2024/25,18,Tre Fiori,4,35,18,11,2,5,43,15,meio
+2024/25,18,Folgore Falciano,5,34,18,10,4,4,25,16,meio
+2024/25,18,San Giovanni,6,29,18,8,5,5,32,19,meio
+2024/25,18,Cosmos (San Marino),7,29,18,8,5,5,41,22,meio
+2024/25,18,Tre Penne,8,28,18,6,10,2,28,17,meio
+2024/25,18,Murata,9,24,18,7,3,8,24,21,meio
+2024/25,18,Domagnano,10,17,18,3,8,7,16,25,meio
+2024/25,18,Faetano,11,16,18,5,1,12,12,39,meio
+2024/25,18,Libertas,12,15,18,3,6,9,18,36,meio
+2024/25,18,Juvenes/Dogana,13,13,18,3,4,11,10,21,meio
+2024/25,18,Cailungo,14,12,18,3,3,12,20,50,meio
+2024/25,18,San Marino Academy U-22,15,11,18,3,2,13,18,42,meio
+2024/25,18,Pennarossa,16,8,18,1,5,12,11,46,meio
+2024/25,19,Virtus,1,50,19,16,2,1,45,11,titulo
+2024/25,19,La Fiorita,2,45,19,13,6,0,44,13,meio
+2024/25,19,Folgore Falciano,3,37,19,11,4,4,28,17,meio
+2024/25,19,Fiorentino,4,36,19,11,3,5,23,17,meio
+2024/25,19,Tre Fiori,5,36,19,11,3,5,43,15,meio
+2024/25,19,Cosmos (San Marino),6,32,19,9,5,5,44,24,meio
+2024/25,19,Tre Penne,7,31,19,7,10,2,31,18,meio
+2024/25,19,San Giovanni,8,30,19,8,6,5,35,22,meio
+2024/25,19,Murata,9,27,19,8,3,8,25,21,meio
+2024/25,19,Libertas,10,18,19,4,6,9,21,37,meio
+2024/25,19,Domagnano,11,17,19,3,8,8,17,28,meio
+2024/25,19,Faetano,12,17,19,5,2,12,15,42,meio
+2024/25,19,Juvenes/Dogana,13,13,19,3,4,12,10,22,meio
+2024/25,19,Cailungo,14,12,19,3,3,13,21,53,meio
+2024/25,19,San Marino Academy U-22,15,11,19,3,2,14,19,45,meio
+2024/25,19,Pennarossa,16,8,19,1,5,13,13,49,meio
+2024/25,20,Virtus,1,53,20,17,2,1,48,13,titulo
+2024/25,20,La Fiorita,2,48,20,14,6,0,47,13,meio
+2024/25,20,Folgore Falciano,3,38,20,11,5,4,30,19,meio
+2024/25,20,Fiorentino,4,37,20,11,4,5,25,19,meio
+2024/25,20,Tre Fiori,5,36,20,11,3,6,43,16,meio
+2024/25,20,Tre Penne,6,34,20,8,10,2,33,19,meio
+2024/25,20,San Giovanni,7,33,20,9,6,5,38,24,meio
+2024/25,20,Cosmos (San Marino),8,32,20,9,5,6,46,27,meio
+2024/25,20,Murata,9,30,20,9,3,8,26,21,meio
+2024/25,20,Domagnano,10,20,20,4,8,8,18,28,meio
+2024/25,20,Faetano,11,20,20,6,2,12,16,42,meio
+2024/25,20,Libertas,12,18,20,4,6,10,21,38,meio
+2024/25,20,Juvenes/Dogana,13,13,20,3,4,13,12,25,meio
+2024/25,20,Cailungo,14,12,20,3,3,14,22,55,meio
+2024/25,20,San Marino Academy U-22,15,11,20,3,2,15,19,46,meio
+2024/25,20,Pennarossa,16,8,20,1,5,14,13,52,meio
+2024/25,21,Virtus,1,54,21,17,3,1,49,14,titulo
+2024/25,21,La Fiorita,2,49,21,14,7,0,48,14,meio
+2024/25,21,Folgore Falciano,3,41,21,12,5,4,31,19,meio
+2024/25,21,Fiorentino,4,38,21,11,5,5,26,20,meio
+2024/25,21,Tre Fiori,5,37,21,11,4,6,44,17,meio
+2024/25,21,Tre Penne,6,37,21,9,10,2,35,19,meio
+2024/25,21,San Giovanni,7,34,21,9,7,5,39,25,meio
+2024/25,21,Cosmos (San Marino),8,33,21,9,6,6,46,27,meio
+2024/25,21,Murata,9,30,21,9,3,9,26,22,meio
+2024/25,21,Faetano,10,23,21,7,2,12,18,43,meio
+2024/25,21,Domagnano,11,21,21,4,9,8,18,28,meio
+2024/25,21,Libertas,12,18,21,4,6,11,21,40,meio
+2024/25,21,Cailungo,13,15,21,4,3,14,23,55,meio
+2024/25,21,Juvenes/Dogana,14,13,21,3,4,14,12,26,meio
+2024/25,21,San Marino Academy U-22,15,12,21,3,3,15,20,47,meio
+2024/25,21,Pennarossa,16,8,21,1,5,15,14,54,meio
+2024/25,22,Virtus,1,57,22,18,3,1,50,14,titulo
+2024/25,22,La Fiorita,2,52,22,15,7,0,54,14,meio
+2024/25,22,Folgore Falciano,3,44,22,13,5,4,34,20,meio
+2024/25,22,Tre Fiori,4,40,22,12,4,6,47,18,meio
+2024/25,22,Fiorentino,5,38,22,11,5,6,26,21,meio
+2024/25,22,San Giovanni,6,37,22,10,7,5,42,25,meio
+2024/25,22,Tre Penne,7,37,22,9,10,3,36,22,meio
+2024/25,22,Cosmos (San Marino),8,36,22,10,6,6,48,27,meio
+2024/25,22,Murata,9,30,22,9,3,10,26,23,meio
+2024/25,22,Faetano,10,23,22,7,2,13,18,45,meio
+2024/25,22,Domagnano,11,22,22,4,10,8,18,28,meio
+2024/25,22,Libertas,12,18,22,4,6,12,21,46,meio
+2024/25,22,Cailungo,13,15,22,4,3,15,23,58,meio
+2024/25,22,Juvenes/Dogana,14,14,22,3,5,14,12,26,meio
+2024/25,22,San Marino Academy U-22,15,12,22,3,3,16,21,50,meio
+2024/25,22,Pennarossa,16,11,22,2,5,15,15,54,meio
+2024/25,23,Virtus,1,60,23,19,3,1,52,14,titulo
+2024/25,23,La Fiorita,2,55,23,16,7,0,57,14,meio
+2024/25,23,Folgore Falciano,3,44,23,13,5,5,34,22,meio
+2024/25,23,Tre Fiori,4,43,23,13,4,6,49,18,meio
+2024/25,23,Fiorentino,5,39,23,11,6,6,26,21,meio
+2024/25,23,San Giovanni,6,38,23,10,8,5,44,27,meio
+2024/25,23,Tre Penne,7,38,23,9,11,3,36,22,meio
+2024/25,23,Cosmos (San Marino),8,36,23,10,6,7,48,30,meio
+2024/25,23,Murata,9,30,23,9,3,11,26,25,meio
+2024/25,23,Faetano,10,26,23,8,2,13,22,47,meio
+2024/25,23,Domagnano,11,25,23,5,10,8,19,28,meio
+2024/25,23,Libertas,12,18,23,4,6,13,23,50,meio
+2024/25,23,Juvenes/Dogana,13,17,23,4,5,14,14,27,meio
+2024/25,23,Cailungo,14,15,23,4,3,16,23,59,meio
+2024/25,23,San Marino Academy U-22,15,12,23,3,3,17,22,52,meio
+2024/25,23,Pennarossa,16,12,23,2,6,15,17,56,meio
+2024/25,24,Virtus,1,63,24,20,3,1,54,14,titulo
+2024/25,24,La Fiorita,2,58,24,17,7,0,59,15,meio
+2024/25,24,Folgore Falciano,3,47,24,14,5,5,35,22,meio
+2024/25,24,Tre Fiori,4,46,24,14,4,6,50,18,meio
+2024/25,24,Fiorentino,5,39,24,11,6,7,26,23,meio
+2024/25,24,Cosmos (San Marino),6,39,24,11,6,7,50,30,meio
+2024/25,24,San Giovanni,7,38,24,10,8,6,45,29,meio
+2024/25,24,Tre Penne,8,38,24,9,11,4,36,24,meio
+2024/25,24,Murata,9,30,24,9,3,12,26,26,meio
+2024/25,24,Faetano,10,29,24,9,2,13,25,49,meio
+2024/25,24,Domagnano,11,25,24,5,10,9,21,31,meio
+2024/25,24,Libertas,12,19,24,4,7,13,24,51,meio
+2024/25,24,Cailungo,13,18,24,5,3,16,25,59,meio
+2024/25,24,Juvenes/Dogana,14,17,24,4,5,15,14,28,meio
+2024/25,24,Pennarossa,15,13,24,2,7,15,18,57,meio
+2024/25,24,San Marino Academy U-22,16,12,24,3,3,18,22,54,meio
+2024/25,25,Virtus,1,66,25,21,3,1,56,14,titulo
+2024/25,25,La Fiorita,2,61,25,18,7,0,62,15,meio
+2024/25,25,Tre Fiori,3,49,25,15,4,6,53,18,meio
+2024/25,25,Folgore Falciano,4,48,25,14,6,5,36,23,meio
+2024/25,25,San Giovanni,5,41,25,11,8,6,47,29,meio
+2024/25,25,Tre Penne,6,39,25,9,12,4,37,25,meio
+2024/25,25,Cosmos (San Marino),7,39,25,11,6,8,50,32,meio
+2024/25,25,Fiorentino,8,39,25,11,6,8,27,25,meio
+2024/25,25,Murata,9,33,25,10,3,12,28,27,meio
+2024/25,25,Faetano,10,29,25,9,2,14,26,51,meio
+2024/25,25,Domagnano,11,25,25,5,10,10,21,34,meio
+2024/25,25,Libertas,12,22,25,5,7,13,26,52,meio
+2024/25,25,Juvenes/Dogana,13,20,25,5,5,15,16,29,meio
+2024/25,25,Cailungo,14,18,25,5,3,17,25,61,meio
+2024/25,25,Pennarossa,15,13,25,2,7,16,18,60,meio
+2024/25,25,San Marino Academy U-22,16,12,25,3,3,19,23,56,meio
+2024/25,26,Virtus,1,69,26,22,3,1,58,14,titulo
+2024/25,26,La Fiorita,2,64,26,19,7,0,66,16,meio
+2024/25,26,Tre Fiori,3,52,26,16,4,6,56,19,meio
+2024/25,26,Folgore Falciano,4,49,26,14,7,5,37,24,meio
+2024/25,26,Tre Penne,5,42,26,10,12,4,40,27,meio
+2024/25,26,San Giovanni,6,41,26,11,8,7,49,32,meio
+2024/25,26,Cosmos (San Marino),7,40,26,11,7,8,51,33,meio
+2024/25,26,Fiorentino,8,39,26,11,6,9,27,26,meio
+2024/25,26,Murata,9,36,26,11,3,12,29,27,meio
+2024/25,26,Faetano,10,29,26,9,2,15,27,54,meio
+2024/25,26,Domagnano,11,25,26,5,10,11,23,38,meio
+2024/25,26,Juvenes/Dogana,12,23,26,6,5,15,18,30,meio
+2024/25,26,Libertas,13,22,26,5,7,14,26,54,meio
+2024/25,26,Cailungo,14,18,26,5,3,18,26,63,meio
+2024/25,26,Pennarossa,15,16,26,3,7,16,22,62,meio
+2024/25,26,San Marino Academy U-22,16,12,26,3,3,20,24,60,meio
+2024/25,27,Virtus,1,72,27,23,3,1,60,14,titulo
+2024/25,27,La Fiorita,2,67,27,20,7,0,69,16,meio
+2024/25,27,Tre Fiori,3,52,27,16,4,7,57,22,meio
+2024/25,27,Folgore Falciano,4,50,27,14,8,5,38,25,meio
+2024/25,27,Cosmos (San Marino),5,43,27,12,7,8,54,34,meio
+2024/25,27,Tre Penne,6,42,27,10,12,5,40,29,meio
+2024/25,27,San Giovanni,7,42,27,11,9,7,49,32,meio
+2024/25,27,Fiorentino,8,39,27,11,6,10,27,29,meio
+2024/25,27,Murata,9,37,27,11,4,12,29,27,meio
+2024/25,27,Faetano,10,30,27,9,3,15,28,55,meio
+2024/25,27,Juvenes/Dogana,11,26,27,7,5,15,19,30,meio
+2024/25,27,Domagnano,12,25,27,5,10,12,23,39,meio
+2024/25,27,Libertas,13,25,27,6,7,14,27,54,meio
+2024/25,27,Cailungo,14,19,27,5,4,18,27,64,meio
+2024/25,27,Pennarossa,15,16,27,3,7,17,22,63,meio
+2024/25,27,San Marino Academy U-22,16,13,27,3,4,20,25,61,meio
+2024/25,28,Virtus,1,75,28,24,3,1,62,14,titulo
+2024/25,28,La Fiorita,2,70,28,21,7,0,71,16,meio
+2024/25,28,Tre Fiori,3,55,28,17,4,7,59,23,meio
+2024/25,28,Folgore Falciano,4,50,28,14,8,6,38,27,meio
+2024/25,28,San Giovanni,5,45,28,12,9,7,52,34,meio
+2024/25,28,Cosmos (San Marino),6,44,28,12,8,8,54,34,meio
+2024/25,28,Tre Penne,7,43,28,10,13,5,42,31,meio
+2024/25,28,Fiorentino,8,42,28,12,6,10,30,29,meio
+2024/25,28,Murata,9,38,28,11,5,12,31,29,meio
+2024/25,28,Faetano,10,30,28,9,3,16,28,57,meio
+2024/25,28,Juvenes/Dogana,11,27,28,7,6,15,19,30,meio
+2024/25,28,Domagnano,12,25,28,5,10,13,23,42,meio
+2024/25,28,Libertas,13,25,28,6,7,15,29,57,meio
+2024/25,28,Cailungo,14,19,28,5,4,19,28,66,meio
+2024/25,28,San Marino Academy U-22,15,16,28,4,4,20,28,62,meio
+2024/25,28,Pennarossa,16,16,28,3,7,18,23,66,meio
+2024/25,29,Virtus,1,76,29,24,4,1,63,15,titulo
+2024/25,29,La Fiorita,2,70,29,21,7,1,72,19,meio
+2024/25,29,Tre Fiori,3,56,29,17,5,7,60,24,meio
+2024/25,29,Folgore Falciano,4,53,29,15,8,6,41,27,meio
+2024/25,29,Cosmos (San Marino),5,47,29,13,8,8,57,34,meio
+2024/25,29,Tre Penne,6,46,29,11,13,5,44,31,meio
+2024/25,29,San Giovanni,7,46,29,12,10,7,54,36,meio
+2024/25,29,Fiorentino,8,42,29,12,6,11,30,32,meio
+2024/25,29,Murata,9,39,29,11,6,12,33,31,meio
+2024/25,29,Faetano,10,31,29,9,4,16,30,59,meio
+2024/25,29,Juvenes/Dogana,11,30,29,8,6,15,22,31,meio
+2024/25,29,Domagnano,12,26,29,5,11,13,25,44,meio
+2024/25,29,Libertas,13,25,29,6,7,16,29,60,meio
+2024/25,29,Cailungo,14,22,29,6,4,19,35,66,meio
+2024/25,29,San Marino Academy U-22,15,16,29,4,4,21,28,64,meio
+2024/25,29,Pennarossa,16,16,29,3,7,19,23,73,meio
+2024/25,30,Virtus,1,77,30,24,5,1,66,18,titulo
+2024/25,30,La Fiorita,2,73,30,22,7,1,74,19,meio
+2024/25,30,Tre Fiori,3,56,30,17,5,8,61,28,meio
+2024/25,30,Folgore Falciano,4,53,30,15,8,7,41,31,meio
+2024/25,30,Cosmos (San Marino),5,50,30,14,8,8,61,36,meio
+2024/25,30,Tre Penne,6,49,30,12,13,5,48,33,meio
+2024/25,30,San Giovanni,7,49,30,13,10,7,58,37,meio
+2024/25,30,Fiorentino,8,45,30,13,6,11,33,34,meio
+2024/25,30,Murata,9,39,30,11,6,13,33,33,meio
+2024/25,30,Faetano,10,31,30,9,4,17,32,62,meio
+2024/25,30,Juvenes/Dogana,11,30,30,8,6,16,24,35,meio
+2024/25,30,Domagnano,12,29,30,6,11,13,29,44,meio
+2024/25,30,Libertas,13,26,30,6,8,16,29,60,meio
+2024/25,30,Cailungo,14,23,30,6,5,19,35,66,meio
+2024/25,30,Pennarossa,15,17,30,3,8,19,26,76,meio
+2024/25,30,San Marino Academy U-22,16,16,30,4,4,22,30,68,meio
+2025/26,1,Domagnano,1,3,1,1,0,0,4,0,titulo
+2025/26,1,Folgore Falciano,2,3,1,1,0,0,3,0,meio
+2025/26,1,Faetano,3,3,1,1,0,0,2,0,meio
+2025/26,1,Tre Penne,4,3,1,1,0,0,2,0,meio
+2025/26,1,Tre Fiori,5,3,1,1,0,0,1,0,meio
+2025/26,1,Virtus,6,1,1,0,1,0,2,2,meio
+2025/26,1,Libertas,7,1,1,0,1,0,1,1,meio
+2025/26,1,San Marino Academy U-22,8,1,1,0,1,0,1,1,meio
+2025/26,1,Juvenes/Dogana,9,1,1,0,1,0,0,0,meio
+2025/26,1,San Giovanni,10,1,1,0,1,0,0,0,meio
+2025/26,1,Cosmos (San Marino),11,0,1,0,0,1,0,1,meio
+2025/26,1,Fiorentino,12,0,1,0,0,1,0,2,meio
+2025/26,1,Cailungo,13,0,1,0,0,1,0,3,meio
+2025/26,1,Pennarossa,14,0,1,0,0,1,0,4,meio
+2025/26,1,La Fiorita,15,-4,1,0,1,0,2,2,meio
+2025/26,1,Murata,16,-9,1,0,0,1,0,2,meio
+2025/26,2,Tre Penne,1,6,2,2,0,0,8,0,titulo
+2025/26,2,Domagnano,2,6,2,2,0,0,9,2,meio
+2025/26,2,Tre Fiori,3,6,2,2,0,0,5,0,meio
+2025/26,2,Virtus,4,4,2,1,1,0,4,3,meio
+2025/26,2,Juvenes/Dogana,5,4,2,1,1,0,1,0,meio
+2025/26,2,Folgore Falciano,6,3,2,1,0,1,4,2,meio
+2025/26,2,Fiorentino,7,3,2,1,0,1,2,2,meio
+2025/26,2,Faetano,8,3,2,1,0,1,2,6,meio
+2025/26,2,Libertas,9,1,2,0,1,1,3,6,meio
+2025/26,2,Cailungo,10,1,2,0,1,1,1,4,meio
+2025/26,2,San Giovanni,11,1,2,0,1,1,0,4,meio
+2025/26,2,San Marino Academy U-22,12,1,2,0,1,1,1,6,meio
+2025/26,2,Cosmos (San Marino),13,0,2,0,0,2,0,2,meio
+2025/26,2,Pennarossa,14,0,2,0,0,2,0,6,meio
+2025/26,2,La Fiorita,15,-1,2,1,1,0,7,2,meio
+2025/26,2,Murata,16,-8,2,0,1,1,1,3,meio
+2025/26,3,Tre Penne,1,9,3,3,0,0,9,0,titulo
+2025/26,3,Tre Fiori,2,9,3,3,0,0,6,0,meio
+2025/26,3,Domagnano,3,7,3,2,1,0,9,2,meio
+2025/26,3,Virtus,4,7,3,2,1,0,7,3,meio
+2025/26,3,Folgore Falciano,5,6,3,2,0,1,6,2,meio
+2025/26,3,Fiorentino,6,4,3,1,1,1,3,3,meio
+2025/26,3,Juvenes/Dogana,7,4,3,1,1,1,1,1,meio
+2025/26,3,Cailungo,8,4,3,1,1,1,2,4,meio
+2025/26,3,Faetano,9,3,3,1,0,2,2,8,meio
+2025/26,3,La Fiorita,10,2,3,2,1,0,10,3,meio
+2025/26,3,San Giovanni,11,2,3,0,2,1,1,5,meio
+2025/26,3,Cosmos (San Marino),12,1,3,0,1,2,0,2,meio
+2025/26,3,Libertas,13,1,3,0,1,2,3,7,meio
+2025/26,3,San Marino Academy U-22,14,1,3,0,1,2,1,7,meio
+2025/26,3,Pennarossa,15,0,3,0,0,3,0,9,meio
+2025/26,3,Murata,16,-8,3,0,1,2,2,6,meio
+2025/26,4,Tre Fiori,1,12,4,4,0,0,9,1,titulo
+2025/26,4,Tre Penne,2,10,4,3,1,0,10,1,meio
+2025/26,4,Virtus,3,10,4,3,1,0,9,3,meio
+2025/26,4,Folgore Falciano,4,9,4,3,0,1,8,2,meio
+2025/26,4,Domagnano,5,8,4,2,2,0,9,2,meio
+2025/26,4,Juvenes/Dogana,6,7,4,2,1,1,3,1,meio
+2025/26,4,Fiorentino,7,5,4,1,2,1,3,3,meio
+2025/26,4,Libertas,8,4,4,1,1,2,4,7,meio
+2025/26,4,Cailungo,9,4,4,1,1,2,2,6,meio
+2025/26,4,La Fiorita,10,3,4,2,2,0,11,4,meio
+2025/26,4,Faetano,11,3,4,1,0,3,3,10,meio
+2025/26,4,Pennarossa,12,3,4,1,0,3,2,10,meio
+2025/26,4,San Giovanni,13,2,4,0,2,2,1,6,meio
+2025/26,4,Cosmos (San Marino),14,1,4,0,1,3,0,4,meio
+2025/26,4,San Marino Academy U-22,15,1,4,0,1,3,2,10,meio
+2025/26,4,Murata,16,-8,4,0,1,3,2,8,meio
+2025/26,5,Tre Fiori,1,15,5,5,0,0,10,1,titulo
+2025/26,5,Tre Penne,2,13,5,4,1,0,12,1,meio
+2025/26,5,Virtus,3,13,5,4,1,0,11,3,meio
+2025/26,5,Folgore Falciano,4,12,5,4,0,1,11,2,meio
+2025/26,5,Domagnano,5,8,5,2,2,1,9,3,meio
+2025/26,5,Juvenes/Dogana,6,8,5,2,2,1,5,3,meio
+2025/26,5,Faetano,7,6,5,2,0,3,4,10,meio
+2025/26,5,Libertas,8,5,5,1,2,2,5,8,meio
+2025/26,5,Fiorentino,9,5,5,1,2,2,3,6,meio
+2025/26,5,La Fiorita,10,4,5,2,3,0,13,6,meio
+2025/26,5,Cosmos (San Marino),11,4,5,1,1,3,3,4,meio
+2025/26,5,Cailungo,12,4,5,1,1,3,2,7,meio
+2025/26,5,Pennarossa,13,3,5,1,0,4,2,12,meio
+2025/26,5,San Giovanni,14,2,5,0,2,3,1,9,meio
+2025/26,5,San Marino Academy U-22,15,1,5,0,1,4,2,12,meio
+2025/26,5,Murata,16,-7,5,0,2,3,3,9,meio
+2025/26,6,Tre Fiori,1,18,6,6,0,0,12,2,titulo
+2025/26,6,Virtus,2,16,6,5,1,0,15,3,meio
+2025/26,6,Tre Penne,3,13,6,4,1,1,12,4,meio
+2025/26,6,Folgore Falciano,4,12,6,4,0,2,12,4,meio
+2025/26,6,Domagnano,5,11,6,3,2,1,12,4,meio
+2025/26,6,Juvenes/Dogana,6,8,6,2,2,2,6,6,meio
+2025/26,6,La Fiorita,7,7,6,3,3,0,16,6,meio
+2025/26,6,Cosmos (San Marino),8,7,6,2,1,3,6,4,meio
+2025/26,6,Faetano,9,7,6,2,1,3,5,11,meio
+2025/26,6,Libertas,10,6,6,1,3,2,6,9,meio
+2025/26,6,Pennarossa,11,6,6,2,0,4,4,13,meio
+2025/26,6,Fiorentino,12,5,6,1,2,3,3,10,meio
+2025/26,6,Cailungo,13,4,6,1,1,4,2,10,meio
+2025/26,6,San Giovanni,14,2,6,0,2,4,2,11,meio
+2025/26,6,San Marino Academy U-22,15,1,6,0,1,5,3,17,meio
+2025/26,6,Murata,16,-4,6,1,2,3,8,10,meio
+2025/26,7,Virtus,1,19,7,6,1,0,17,4,titulo
+2025/26,7,Tre Fiori,2,19,7,6,1,0,12,2,meio
+2025/26,7,Folgore Falciano,3,15,7,5,0,2,15,4,meio
+2025/26,7,Domagnano,4,14,7,4,2,1,18,4,meio
+2025/26,7,Tre Penne,5,14,7,4,2,1,12,4,meio
+2025/26,7,La Fiorita,6,10,7,4,3,0,19,7,meio
+2025/26,7,Cosmos (San Marino),7,10,7,3,1,3,9,5,meio
+2025/26,7,Juvenes/Dogana,8,9,7,2,3,2,7,7,meio
+2025/26,7,Faetano,9,7,7,2,1,4,6,13,meio
+2025/26,7,Libertas,10,6,7,1,3,3,7,12,meio
+2025/26,7,Fiorentino,11,6,7,1,3,3,4,11,meio
+2025/26,7,Pennarossa,12,6,7,2,0,5,4,16,meio
+2025/26,7,San Giovanni,13,5,7,1,2,4,5,12,meio
+2025/26,7,Cailungo,14,4,7,1,1,5,3,13,meio
+2025/26,7,San Marino Academy U-22,15,1,7,0,1,6,4,20,meio
+2025/26,7,Murata,16,-4,7,1,2,4,8,16,meio
+2025/26,8,Virtus,1,22,8,7,1,0,19,4,titulo
+2025/26,8,Tre Fiori,2,22,8,7,1,0,14,2,meio
+2025/26,8,Folgore Falciano,3,18,8,6,0,2,21,5,meio
+2025/26,8,Domagnano,4,17,8,5,2,1,21,4,meio
+2025/26,8,Tre Penne,5,15,8,4,3,1,13,5,meio
+2025/26,8,La Fiorita,6,13,8,5,3,0,21,8,meio
+2025/26,8,Cosmos (San Marino),7,11,8,3,2,3,10,6,meio
+2025/26,8,Juvenes/Dogana,8,10,8,2,4,2,8,8,meio
+2025/26,8,Pennarossa,9,9,8,3,0,5,7,17,meio
+2025/26,8,Faetano,10,7,8,2,1,5,7,15,meio
+2025/26,8,Fiorentino,11,6,8,1,3,4,4,13,meio
+2025/26,8,Libertas,12,6,8,1,3,4,8,18,meio
+2025/26,8,San Giovanni,13,5,8,1,2,5,5,14,meio
+2025/26,8,Cailungo,14,4,8,1,1,6,3,16,meio
+2025/26,8,San Marino Academy U-22,15,1,8,0,1,7,5,23,meio
+2025/26,8,Murata,16,-3,8,1,3,4,9,17,meio
+2025/26,9,Virtus,1,25,9,8,1,0,22,4,titulo
+2025/26,9,Tre Fiori,2,25,9,8,1,0,18,3,meio
+2025/26,9,Folgore Falciano,3,19,9,6,1,2,23,7,meio
+2025/26,9,Domagnano,4,18,9,5,3,1,21,4,meio
+2025/26,9,Tre Penne,5,16,9,4,4,1,13,5,meio
+2025/26,9,La Fiorita,6,14,9,5,4,0,23,10,meio
+2025/26,9,Cosmos (San Marino),7,14,9,4,2,3,11,6,meio
+2025/26,9,Juvenes/Dogana,8,10,9,2,4,3,8,11,meio
+2025/26,9,Pennarossa,9,10,9,3,1,5,9,19,meio
+2025/26,9,Faetano,10,8,9,2,2,5,8,16,meio
+2025/26,9,Libertas,11,7,9,1,4,4,10,20,meio
+2025/26,9,San Giovanni,12,6,9,1,3,5,5,14,meio
+2025/26,9,Fiorentino,13,6,9,1,3,5,4,14,meio
+2025/26,9,Cailungo,14,4,9,1,1,7,4,20,meio
+2025/26,9,San Marino Academy U-22,15,2,9,0,2,7,6,24,meio
+2025/26,9,Murata,16,-2,9,1,4,4,9,17,meio
+2025/26,10,Virtus,1,26,10,8,2,0,22,4,titulo
+2025/26,10,Tre Fiori,2,26,10,8,2,0,18,3,meio
+2025/26,10,Domagnano,3,21,10,6,3,1,24,4,meio
+2025/26,10,Folgore Falciano,4,20,10,6,2,2,24,8,meio
+2025/26,10,Tre Penne,5,19,10,5,4,1,15,5,meio
+2025/26,10,La Fiorita,6,17,10,6,4,0,28,10,meio
+2025/26,10,Cosmos (San Marino),7,15,10,4,3,3,12,7,meio
+2025/26,10,Juvenes/Dogana,8,13,10,3,4,3,11,12,meio
+2025/26,10,Pennarossa,9,10,10,3,1,6,9,24,meio
+2025/26,10,Fiorentino,10,9,10,2,3,5,5,14,meio
+2025/26,10,Libertas,11,8,10,1,5,4,11,21,meio
+2025/26,10,Faetano,12,8,10,2,2,6,9,19,meio
+2025/26,10,San Giovanni,13,7,10,1,4,5,6,15,meio
+2025/26,10,Cailungo,14,4,10,1,1,8,4,21,meio
+2025/26,10,San Marino Academy U-22,15,2,10,0,2,8,6,27,meio
+2025/26,10,Murata,16,-2,10,1,4,5,9,19,meio
+2025/26,11,Tre Fiori,1,27,11,8,3,0,20,5,titulo
+2025/26,11,Virtus,2,26,11,8,2,1,22,5,meio
+2025/26,11,Domagnano,3,24,11,7,3,1,25,4,meio
+2025/26,11,Tre Penne,4,22,11,6,4,1,18,6,meio
+2025/26,11,Folgore Falciano,5,20,11,6,2,3,25,11,meio
+2025/26,11,La Fiorita,6,18,11,6,5,0,30,12,meio
+2025/26,11,Cosmos (San Marino),7,16,11,4,4,3,14,9,meio
+2025/26,11,Juvenes/Dogana,8,16,11,4,4,3,13,12,meio
+2025/26,11,Pennarossa,9,13,11,4,1,6,11,25,meio
+2025/26,11,Fiorentino,10,12,11,3,3,5,6,14,meio
+2025/26,11,Faetano,11,11,11,3,2,6,10,19,meio
+2025/26,11,Libertas,12,8,11,1,5,5,11,22,meio
+2025/26,11,San Giovanni,13,7,11,1,4,6,6,16,meio
+2025/26,11,Cailungo,14,5,11,1,2,8,6,23,meio
+2025/26,11,San Marino Academy U-22,15,2,11,0,2,9,6,29,meio
+2025/26,11,Murata,16,-2,11,1,4,6,10,21,meio
+2025/26,12,Tre Fiori,1,30,12,9,3,0,24,5,titulo
+2025/26,12,Virtus,2,29,12,9,2,1,24,6,meio
+2025/26,12,Domagnano,3,27,12,8,3,1,29,5,meio
+2025/26,12,Tre Penne,4,22,12,6,4,2,19,8,meio
+2025/26,12,La Fiorita,5,21,12,7,5,0,32,12,meio
+2025/26,12,Folgore Falciano,6,20,12,6,2,4,25,12,meio
+2025/26,12,Cosmos (San Marino),7,19,12,5,4,3,15,9,meio
+2025/26,12,Juvenes/Dogana,8,16,12,4,4,4,13,13,meio
+2025/26,12,Pennarossa,9,16,12,5,1,6,13,25,meio
+2025/26,12,Fiorentino,10,15,12,4,3,5,7,14,meio
+2025/26,12,Libertas,11,11,12,2,5,5,12,22,meio
+2025/26,12,Faetano,12,11,12,3,2,7,11,23,meio
+2025/26,12,San Giovanni,13,7,12,1,4,7,6,18,meio
+2025/26,12,Cailungo,14,5,12,1,2,9,6,25,meio
+2025/26,12,San Marino Academy U-22,15,2,12,0,2,10,6,30,meio
+2025/26,12,Murata,16,-2,12,1,4,7,10,25,meio
+2025/26,13,Tre Fiori,1,33,13,10,3,0,28,5,titulo
+2025/26,13,Virtus,2,32,13,10,2,1,26,6,meio
+2025/26,13,Domagnano,3,28,13,8,4,1,30,6,meio
+2025/26,13,Tre Penne,4,25,13,7,4,2,21,8,meio
+2025/26,13,La Fiorita,5,22,13,7,6,0,33,13,meio
+2025/26,13,Folgore Falciano,6,21,13,6,3,4,26,13,meio
+2025/26,13,Cosmos (San Marino),7,20,13,5,5,3,16,10,meio
+2025/26,13,Fiorentino,8,18,13,5,3,5,10,14,meio
+2025/26,13,Juvenes/Dogana,9,17,13,4,5,4,14,14,meio
+2025/26,13,Pennarossa,10,17,13,5,2,6,14,26,meio
+2025/26,13,Libertas,11,11,13,2,5,6,12,26,meio
+2025/26,13,Faetano,12,11,13,3,2,8,11,26,meio
+2025/26,13,San Giovanni,13,8,13,1,5,7,7,19,meio
+2025/26,13,Cailungo,14,5,13,1,2,10,6,27,meio
+2025/26,13,San Marino Academy U-22,15,3,13,0,3,10,7,31,meio
+2025/26,13,Murata,16,-2,13,1,4,8,10,27,meio
+2025/26,14,Tre Fiori,1,36,14,11,3,0,31,5,titulo
+2025/26,14,Virtus,2,35,14,11,2,1,32,6,meio
+2025/26,14,Domagnano,3,29,14,8,5,1,31,7,meio
+2025/26,14,Tre Penne,4,28,14,8,4,2,26,8,meio
+2025/26,14,La Fiorita,5,25,14,8,6,0,34,13,meio
+2025/26,14,Folgore Falciano,6,24,14,7,3,4,29,13,meio
+2025/26,14,Fiorentino,7,21,14,6,3,5,13,14,meio
+2025/26,14,Cosmos (San Marino),8,20,14,5,5,4,16,11,meio
+2025/26,14,Juvenes/Dogana,9,20,14,5,5,4,16,15,meio
+2025/26,14,Pennarossa,10,17,14,5,2,7,15,28,meio
+2025/26,14,Faetano,11,11,14,3,2,9,11,29,meio
+2025/26,14,Libertas,12,11,14,2,5,7,12,31,meio
+2025/26,14,San Giovanni,13,9,14,1,6,7,8,20,meio
+2025/26,14,Cailungo,14,5,14,1,2,11,6,33,meio
+2025/26,14,San Marino Academy U-22,15,3,14,0,3,11,7,34,meio
+2025/26,14,Murata,16,-2,14,1,4,9,10,30,meio
+2025/26,15,Virtus,1,38,15,12,2,1,35,7,titulo
+2025/26,15,Tre Fiori,2,37,15,11,4,0,31,5,meio
+2025/26,15,Tre Penne,3,31,15,9,4,2,28,8,meio
+2025/26,15,Domagnano,4,29,15,8,5,2,32,9,meio
+2025/26,15,Folgore Falciano,5,27,15,8,3,4,31,14,meio
+2025/26,15,La Fiorita,6,25,15,8,6,1,34,14,meio
+2025/26,15,Fiorentino,7,24,15,7,3,5,14,14,meio
+2025/26,15,Juvenes/Dogana,8,23,15,6,5,4,21,16,meio
+2025/26,15,Cosmos (San Marino),9,21,15,5,6,4,16,11,meio
+2025/26,15,Pennarossa,10,18,15,5,3,7,15,28,meio
+2025/26,15,Faetano,11,12,15,3,3,9,11,29,meio
+2025/26,15,Libertas,12,11,15,2,5,8,13,34,meio
+2025/26,15,San Giovanni,13,9,15,1,6,8,8,22,meio
+2025/26,15,Cailungo,14,6,15,1,3,11,7,34,meio
+2025/26,15,San Marino Academy U-22,15,4,15,0,4,11,8,35,meio
+2025/26,15,Murata,16,-2,15,1,4,10,11,35,meio
+2025/26,16,Tre Fiori,1,40,16,12,4,0,34,5,titulo
+2025/26,16,Virtus,2,39,16,12,3,1,36,8,meio
+2025/26,16,Tre Penne,3,34,16,10,4,2,34,8,meio
+2025/26,16,Domagnano,4,30,16,8,6,2,33,10,meio
+2025/26,16,Folgore Falciano,5,30,16,9,3,4,32,14,meio
+2025/26,16,La Fiorita,6,26,16,8,7,1,35,15,meio
+2025/26,16,Juvenes/Dogana,7,24,16,6,6,4,22,17,meio
+2025/26,16,Fiorentino,8,24,16,7,3,6,14,20,meio
+2025/26,16,Cosmos (San Marino),9,21,16,5,6,5,16,14,meio
+2025/26,16,Pennarossa,10,19,16,5,4,7,16,29,meio
+2025/26,16,Faetano,11,15,16,4,3,9,13,29,meio
+2025/26,16,Libertas,12,11,16,2,5,9,13,36,meio
+2025/26,16,San Giovanni,13,10,16,1,7,8,9,23,meio
+2025/26,16,San Marino Academy U-22,14,7,16,1,4,11,10,35,meio
+2025/26,16,Cailungo,15,6,16,1,3,12,7,35,meio
+2025/26,16,Murata,16,-2,16,1,4,11,11,37,meio
+2025/26,17,Tre Fiori,1,43,17,13,4,0,38,5,titulo
+2025/26,17,Virtus,2,42,17,13,3,1,38,9,meio
+2025/26,17,Tre Penne,3,37,17,11,4,2,37,8,meio
+2025/26,17,Domagnano,4,30,17,8,6,3,34,12,meio
+2025/26,17,Folgore Falciano,5,30,17,9,3,5,33,16,meio
+2025/26,17,La Fiorita,6,29,17,9,7,1,37,15,meio
+2025/26,17,Juvenes/Dogana,7,27,17,7,6,4,23,17,meio
+2025/26,17,Fiorentino,8,27,17,8,3,6,18,22,meio
+2025/26,17,Cosmos (San Marino),9,21,17,5,6,6,16,15,meio
+2025/26,17,Pennarossa,10,19,17,5,4,8,18,33,meio
+2025/26,17,Faetano,11,15,17,4,3,10,13,32,meio
+2025/26,17,Libertas,12,14,17,3,5,9,15,37,meio
+2025/26,17,San Giovanni,13,10,17,1,7,9,9,27,meio
+2025/26,17,Cailungo,14,9,17,2,3,12,9,35,meio
+2025/26,17,San Marino Academy U-22,15,7,17,1,4,12,10,37,meio
+2025/26,17,Murata,16,-2,17,1,4,12,11,39,meio
+2025/26,18,Tre Fiori,1,46,18,14,4,0,40,5,titulo
+2025/26,18,Virtus,2,45,18,14,3,1,41,10,meio
+2025/26,18,Tre Penne,3,40,18,12,4,2,40,10,meio
+2025/26,18,Folgore Falciano,4,33,18,10,3,5,35,16,meio
+2025/26,18,La Fiorita,5,32,18,10,7,1,39,15,meio
+2025/26,18,Domagnano,6,30,18,8,6,4,34,15,meio
+2025/26,18,Juvenes/Dogana,7,27,18,7,6,5,23,19,meio
+2025/26,18,Fiorentino,8,27,18,8,3,7,18,23,meio
+2025/26,18,Cosmos (San Marino),9,24,18,6,6,6,19,15,meio
+2025/26,18,Pennarossa,10,19,18,5,4,9,19,36,meio
+2025/26,18,Libertas,11,17,18,4,5,9,17,38,meio
+2025/26,18,Faetano,12,15,18,4,3,11,13,34,meio
+2025/26,18,San Giovanni,13,13,18,2,7,9,10,27,meio
+2025/26,18,Cailungo,14,9,18,2,3,13,10,37,meio
+2025/26,18,San Marino Academy U-22,15,7,18,1,4,13,12,40,meio
+2025/26,18,Murata,16,-2,18,1,4,13,11,41,meio
+2025/26,19,Tre Fiori,1,49,19,15,4,0,42,5,titulo
+2025/26,19,Virtus,2,46,19,14,4,1,41,10,meio
+2025/26,19,Tre Penne,3,43,19,13,4,2,42,10,meio
+2025/26,19,Folgore Falciano,4,36,19,11,3,5,38,18,meio
+2025/26,19,La Fiorita,5,32,19,10,7,2,39,17,meio
+2025/26,19,Domagnano,6,30,19,8,6,5,36,18,meio
+2025/26,19,Fiorentino,7,30,19,9,3,7,21,25,meio
+2025/26,19,Juvenes/Dogana,8,28,19,7,7,5,24,20,meio
+2025/26,19,Cosmos (San Marino),9,25,19,6,7,6,19,15,meio
+2025/26,19,Pennarossa,10,20,19,5,5,9,19,36,meio
+2025/26,19,Libertas,11,18,19,4,6,9,18,39,meio
+2025/26,19,Faetano,12,16,19,4,4,11,13,34,meio
+2025/26,19,San Giovanni,13,14,19,2,8,9,11,28,meio
+2025/26,19,Cailungo,14,10,19,2,4,13,11,38,meio
+2025/26,19,San Marino Academy U-22,15,7,19,1,4,14,12,42,meio
+2025/26,19,Murata,16,-2,19,1,4,14,13,44,meio
+2025/26,20,Tre Fiori,1,52,20,16,4,0,44,5,titulo
+2025/26,20,Virtus,2,49,20,15,4,1,44,10,meio
+2025/26,20,Tre Penne,3,46,20,14,4,2,44,11,meio
+2025/26,20,Folgore Falciano,4,39,20,12,3,5,42,18,meio
+2025/26,20,La Fiorita,5,35,20,11,7,2,41,18,meio
+2025/26,20,Domagnano,6,30,20,8,6,6,36,20,meio
+2025/26,20,Fiorentino,7,30,20,9,3,8,21,29,meio
+2025/26,20,Cosmos (San Marino),8,28,20,7,7,6,20,15,meio
+2025/26,20,Juvenes/Dogana,9,28,20,7,7,6,25,22,meio
+2025/26,20,Libertas,10,21,20,5,6,9,21,40,meio
+2025/26,20,Pennarossa,11,20,20,5,5,10,20,38,meio
+2025/26,20,Faetano,12,19,20,5,4,11,16,36,meio
+2025/26,20,San Giovanni,13,14,20,2,8,10,11,29,meio
+2025/26,20,Cailungo,14,10,20,2,4,14,13,41,meio
+2025/26,20,San Marino Academy U-22,15,7,20,1,4,15,12,45,meio
+2025/26,20,Murata,16,-2,20,1,4,15,14,47,meio
+2025/26,21,Tre Fiori,1,53,21,16,5,0,46,7,titulo
+2025/26,21,Virtus,2,52,21,16,4,1,47,10,meio
+2025/26,21,Tre Penne,3,47,21,14,5,2,45,12,meio
+2025/26,21,Folgore Falciano,4,40,21,12,4,5,44,20,meio
+2025/26,21,La Fiorita,5,38,21,12,7,2,44,18,meio
+2025/26,21,Domagnano,6,33,21,9,6,6,40,21,meio
+2025/26,21,Fiorentino,7,30,21,9,3,9,21,32,meio
+2025/26,21,Cosmos (San Marino),8,29,21,7,8,6,21,16,meio
+2025/26,21,Juvenes/Dogana,9,28,21,7,7,7,26,26,meio
+2025/26,21,Libertas,10,24,21,6,6,9,23,41,meio
+2025/26,21,Pennarossa,11,20,21,5,5,11,20,41,meio
+2025/26,21,Faetano,12,19,21,5,4,12,17,38,meio
+2025/26,21,San Giovanni,13,17,21,3,8,10,14,29,meio
+2025/26,21,San Marino Academy U-22,14,10,21,2,4,15,16,46,meio
+2025/26,21,Cailungo,15,10,21,2,4,15,13,44,meio
+2025/26,21,Murata,16,-2,21,1,4,16,15,51,meio
+2025/26,22,Virtus,1,55,22,17,4,1,49,10,titulo
+2025/26,22,Tre Fiori,2,53,22,16,5,1,46,9,meio
+2025/26,22,Tre Penne,3,50,22,15,5,2,47,12,meio
+2025/26,22,Folgore Falciano,4,43,22,13,4,5,47,22,meio
+2025/26,22,La Fiorita,5,39,22,12,8,2,46,20,meio
+2025/26,22,Domagnano,6,36,22,10,6,6,45,21,meio
+2025/26,22,Fiorentino,7,33,22,10,3,9,23,33,meio
+2025/26,22,Cosmos (San Marino),8,32,22,8,8,6,22,16,meio
+2025/26,22,Juvenes/Dogana,9,28,22,7,7,8,27,28,meio
+2025/26,22,Libertas,10,25,22,6,7,9,25,43,meio
+2025/26,22,San Giovanni,11,20,22,4,8,10,16,30,meio
+2025/26,22,Pennarossa,12,20,22,5,5,12,22,44,meio
+2025/26,22,Faetano,13,19,22,5,4,13,17,40,meio
+2025/26,22,San Marino Academy U-22,14,10,22,2,4,16,16,47,meio
+2025/26,22,Cailungo,15,10,22,2,4,16,14,46,meio
+2025/26,22,Murata,16,-2,22,1,4,17,15,56,meio
+2025/26,23,Virtus,1,56,23,17,5,1,50,11,titulo
+2025/26,23,Tre Fiori,2,56,23,17,5,1,48,9,meio
+2025/26,23,Tre Penne,3,53,23,16,5,2,50,13,meio
+2025/26,23,Folgore Falciano,4,46,23,14,4,5,51,24,meio
+2025/26,23,La Fiorita,5,42,23,13,8,2,49,21,meio
+2025/26,23,Domagnano,6,39,23,11,6,6,47,22,meio
+2025/26,23,Cosmos (San Marino),7,35,23,9,8,6,25,16,meio
+2025/26,23,Fiorentino,8,33,23,10,3,10,23,35,meio
+2025/26,23,Juvenes/Dogana,9,28,23,7,7,9,28,31,meio
+2025/26,23,Libertas,10,25,23,6,7,10,27,47,meio
+2025/26,23,San Giovanni,11,21,23,4,9,10,17,31,meio
+2025/26,23,Pennarossa,12,21,23,5,6,12,23,45,meio
+2025/26,23,Faetano,13,19,23,5,4,14,18,43,meio
+2025/26,23,San Marino Academy U-22,14,11,23,2,5,16,17,48,meio
+2025/26,23,Cailungo,15,10,23,2,4,17,15,48,meio
+2025/26,23,Murata,16,-2,23,1,4,18,15,59,meio
+2025/26,24,Virtus,1,59,24,18,5,1,52,11,titulo
+2025/26,24,Tre Fiori,2,59,24,18,5,1,51,11,meio
+2025/26,24,Tre Penne,3,56,24,17,5,2,52,14,meio
+2025/26,24,Folgore Falciano,4,47,24,14,5,5,52,25,meio
+2025/26,24,La Fiorita,5,43,24,13,9,2,50,22,meio
+2025/26,24,Domagnano,6,39,24,11,6,7,48,24,meio
+2025/26,24,Fiorentino,7,36,24,11,3,10,24,35,meio
+2025/26,24,Cosmos (San Marino),8,35,24,9,8,7,25,17,meio
+2025/26,24,Juvenes/Dogana,9,28,24,7,7,10,28,33,meio
+2025/26,24,Libertas,10,28,24,7,7,10,28,47,meio
+2025/26,24,San Giovanni,11,24,24,5,9,10,19,32,meio
+2025/26,24,Pennarossa,12,21,24,5,6,13,23,46,meio
+2025/26,24,Faetano,13,19,24,5,4,15,20,47,meio
+2025/26,24,San Marino Academy U-22,14,14,24,3,5,16,21,50,meio
+2025/26,24,Cailungo,15,10,24,2,4,18,17,51,meio
+2025/26,24,Murata,16,-2,24,1,4,19,16,61,meio
+2025/26,25,Tre Fiori,1,62,25,19,5,1,55,12,titulo
+2025/26,25,Tre Penne,2,59,25,18,5,2,56,14,meio
+2025/26,25,Virtus,3,59,25,18,5,2,53,15,meio
+2025/26,25,Folgore Falciano,4,48,25,14,6,5,54,27,meio
+2025/26,25,La Fiorita,5,46,25,14,9,2,55,22,meio
+2025/26,25,Domagnano,6,42,25,12,6,7,50,25,meio
+2025/26,25,Fiorentino,7,39,25,12,3,10,27,36,meio
+2025/26,25,Cosmos (San Marino),8,35,25,9,8,8,25,18,meio
+2025/26,25,Juvenes/Dogana,9,31,25,8,7,10,29,33,meio
+2025/26,25,Libertas,10,31,25,8,7,10,29,47,meio
+2025/26,25,San Giovanni,11,25,25,5,10,10,21,34,meio
+2025/26,25,Pennarossa,12,21,25,5,6,14,23,51,meio
+2025/26,25,Faetano,13,19,25,5,4,16,20,48,meio
+2025/26,25,San Marino Academy U-22,14,14,25,3,5,17,22,52,meio
+2025/26,25,Cailungo,15,10,25,2,4,19,18,54,meio
+2025/26,25,Murata,16,-2,25,1,4,20,16,65,meio
+2025/26,26,Tre Fiori,1,63,26,19,6,1,55,12,titulo
+2025/26,26,Virtus,2,62,26,19,5,2,56,17,meio
+2025/26,26,Tre Penne,3,60,26,18,6,2,57,15,meio
+2025/26,26,Folgore Falciano,4,49,26,14,7,5,55,28,meio
+2025/26,26,La Fiorita,5,47,26,14,10,2,55,22,meio
+2025/26,26,Domagnano,6,42,26,12,6,8,52,28,meio
+2025/26,26,Fiorentino,7,40,26,12,4,10,28,37,meio
+2025/26,26,Cosmos (San Marino),8,38,26,10,8,8,27,19,meio
+2025/26,26,Juvenes/Dogana,9,32,26,8,8,10,29,33,meio
+2025/26,26,Libertas,10,32,26,8,8,10,30,48,meio
+2025/26,26,San Giovanni,11,28,26,6,10,10,23,34,meio
+2025/26,26,Pennarossa,12,24,26,6,6,14,25,51,meio
+2025/26,26,Faetano,13,19,26,5,4,17,20,50,meio
+2025/26,26,San Marino Academy U-22,14,15,26,3,6,17,22,52,meio
+2025/26,26,Cailungo,15,10,26,2,4,20,19,56,meio
+2025/26,26,Murata,16,-2,26,1,4,21,16,67,meio
+2025/26,27,Tre Fiori,1,66,27,20,6,1,58,12,titulo
+2025/26,27,Virtus,2,63,27,19,6,2,57,18,meio
+2025/26,27,Tre Penne,3,61,27,18,7,2,58,16,meio
+2025/26,27,La Fiorita,4,50,27,15,10,2,58,22,meio
+2025/26,27,Folgore Falciano,5,50,27,14,8,5,55,28,meio
+2025/26,27,Domagnano,6,45,27,13,6,8,53,28,meio
+2025/26,27,Fiorentino,7,43,27,13,4,10,31,37,meio
+2025/26,27,Cosmos (San Marino),8,39,27,10,9,8,27,19,meio
+2025/26,27,Libertas,9,35,27,9,8,10,31,48,meio
+2025/26,27,Juvenes/Dogana,10,32,27,8,8,11,29,34,meio
+2025/26,27,San Giovanni,11,28,27,6,10,11,23,37,meio
+2025/26,27,Pennarossa,12,27,27,7,6,14,27,52,meio
+2025/26,27,Faetano,13,19,27,5,4,18,20,51,meio
+2025/26,27,San Marino Academy U-22,14,15,27,3,6,18,22,55,meio
+2025/26,27,Cailungo,15,10,27,2,4,21,20,58,meio
+2025/26,27,Murata,16,-2,27,1,4,22,16,70,meio
+2025/26,28,Tre Fiori,1,69,28,21,6,1,61,12,titulo
+2025/26,28,Virtus,2,66,28,20,6,2,61,19,meio
+2025/26,28,Tre Penne,3,64,28,19,7,2,64,17,meio
+2025/26,28,La Fiorita,4,51,28,15,11,2,59,23,meio
+2025/26,28,Folgore Falciano,5,51,28,14,9,5,57,30,meio
+2025/26,28,Domagnano,6,46,28,13,7,8,54,29,meio
+2025/26,28,Fiorentino,7,43,28,13,4,11,32,39,meio
+2025/26,28,Cosmos (San Marino),8,39,28,10,9,9,27,20,meio
+2025/26,28,Libertas,9,35,28,9,8,11,31,51,meio
+2025/26,28,Juvenes/Dogana,10,33,28,8,9,11,31,36,meio
+2025/26,28,San Giovanni,11,31,28,7,10,11,24,37,meio
+2025/26,28,Pennarossa,12,30,28,8,6,14,28,52,meio
+2025/26,28,Faetano,13,22,28,6,4,18,22,52,meio
+2025/26,28,San Marino Academy U-22,14,15,28,3,6,19,22,56,meio
+2025/26,28,Cailungo,15,10,28,2,4,22,21,64,meio
+2025/26,28,Murata,16,-2,28,1,4,23,17,74,meio
+2025/26,29,Tre Fiori,1,72,29,22,6,1,62,12,titulo
+2025/26,29,Virtus,2,69,29,21,6,2,67,20,meio
+2025/26,29,Tre Penne,3,67,29,20,7,2,67,18,meio
+2025/26,29,La Fiorita,4,54,29,16,11,2,62,24,meio
+2025/26,29,Folgore Falciano,5,54,29,15,9,5,60,30,meio
+2025/26,29,Domagnano,6,49,29,14,7,8,56,29,meio
+2025/26,29,Fiorentino,7,46,29,14,4,11,36,40,meio
+2025/26,29,Cosmos (San Marino),8,39,29,10,9,10,28,23,meio
+2025/26,29,Libertas,9,35,29,9,8,12,32,54,meio
+2025/26,29,Juvenes/Dogana,10,34,29,8,10,11,31,36,meio
+2025/26,29,San Giovanni,11,31,29,7,10,12,24,39,meio
+2025/26,29,Pennarossa,12,31,29,8,7,14,28,52,meio
+2025/26,29,Faetano,13,22,29,6,4,19,22,53,meio
+2025/26,29,San Marino Academy U-22,14,15,29,3,6,20,22,59,meio
+2025/26,29,Cailungo,15,10,29,2,4,23,22,70,meio
+2025/26,29,Murata,16,-2,29,1,4,24,18,78,meio
+2025/26,30,Tre Fiori,1,73,30,22,7,1,63,13,titulo
+2025/26,30,Virtus,2,72,30,22,6,2,76,20,meio
+2025/26,30,Tre Penne,3,70,30,21,7,2,71,18,meio
+2025/26,30,La Fiorita,4,57,30,17,11,2,64,25,meio
+2025/26,30,Folgore Falciano,5,57,30,16,9,5,67,33,meio
+2025/26,30,Domagnano,6,49,30,14,7,9,59,36,meio
+2025/26,30,Fiorentino,7,46,30,14,4,12,37,42,meio
+2025/26,30,Cosmos (San Marino),8,42,30,11,9,10,30,23,meio
+2025/26,30,Juvenes/Dogana,9,37,30,9,10,11,36,38,meio
+2025/26,30,Libertas,10,35,30,9,8,13,32,63,meio
+2025/26,30,Pennarossa,11,32,30,8,8,14,29,53,meio
+2025/26,30,San Giovanni,12,31,30,7,10,13,24,43,meio
+2025/26,30,Faetano,13,22,30,6,4,20,22,55,meio
+2025/26,30,San Marino Academy U-22,14,16,30,3,7,20,23,60,meio
+2025/26,30,Cailungo,15,11,30,2,5,23,23,71,meio
+2025/26,30,Murata,16,-2,30,1,4,25,20,83,meio

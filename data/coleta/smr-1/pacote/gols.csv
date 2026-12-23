@@ -1,0 +1,646 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1991-92-0098,Fiorentino,Aversa,5,,normal,RSSSF
+1991-92-0098,Fiorentino,Aversa,41,,normal,RSSSF
+1991-92-0098,Fiorentino,Aversa,72,,normal,RSSSF
+1991-92-0098,Fiorentino,De Carli,80,,normal,RSSSF
+1991-92-0098,Libertas,Ghiotti,24,,normal,RSSSF
+1991-92-0098,Libertas,90+,1,,normal,RSSSF
+1996-97-0186,Folgore Falciano,S.Bianchi,38,,normal,RSSSF
+1996-97-0186,Folgore Falciano,A.Bianchi,86,,normal,RSSSF
+1996-97-0186,La Fiorita,Aliaj,55,,normal,RSSSF
+2001-02-0155,Domagnano,Durelli,41,,normal,RSSSF
+2001-02-0155,Domagnano,N.Bacciocchi,81,,normal,RSSSF
+2001-02-0155,Domagnano,Morri,97,,normal,RSSSF
+2001-02-0155,Domagnano,Fambri,107,,normal,RSSSF
+2001-02-0155,Libertas,Macina,19,,normal,RSSSF
+2001-02-0155,Libertas,D.Toccaceli,40,,normal,RSSSF
+2001-02-0156,Pennarossa,Calcagnini,105,,normal,RSSSF
+2001-02-0156,Faetano,Mazzoli,118,,normal,RSSSF
+2001-02-0156,Faetano,P.Donati,120,,normal,RSSSF
+2001-02-0157,Cailungo,Tosi,29,,normal,RSSSF
+2001-02-0157,Cailungo,De Luigi,56,,normal,RSSSF
+2001-02-0157,Cailungo,Romani,65,,normal,RSSSF
+2001-02-0158,Cosmos (San Marino),Protti,63,,normal,RSSSF
+2001-02-0159,Domagnano,Fambri,103,,normal,RSSSF
+2001-02-0160,Faetano,A.Mazzoli,88,,normal,RSSSF
+2001-02-0160,Libertas,A.Toccaceli,6,,normal,RSSSF
+2001-02-0160,Libertas,D.Toccaceli,87,,normal,RSSSF
+2001-02-0161,Cailungo,Andreini,36,,normal,RSSSF
+2001-02-0161,Cailungo,Andreini,90,,normal,RSSSF
+2001-02-0161,Cosmos (San Marino),A.Pierini,80,,normal,RSSSF
+2001-02-0162,Libertas,A.Toccaceli,77,,normal,RSSSF
+2001-02-0162,Domagnano,Fambri,53,,normal,RSSSF
+2001-02-0162,Domagnano,Fambri,73,,normal,RSSSF
+2001-02-0162,Domagnano,Fambri,79,,normal,RSSSF
+2001-02-0163,Domagnano,Fambri,85,,normal,RSSSF
+2001-02-0164,Domagnano,Bonifazi Luca,55,,normal,RSSSF
+2003-04-0155,Juvenes/Dogana,Marko Mancinella,86,,normal,RSSSF
+2003-04-0155,Virtus,Mirko Montali,38,,normal,RSSSF
+2003-04-0155,Virtus,Andrea Bartoli,54,,normal,RSSSF
+2003-04-0155,Virtus,Evert Zavoli,90,3,normal,RSSSF
+2003-04-0156,Murata,Nicola Albani,26,,normal,RSSSF
+2003-04-0156,Murata,Stefano Bullini,55,,normal,RSSSF
+2003-04-0156,Cailungo,Francesco Rossi,67,,penalti,RSSSF
+2003-04-0157,Domagnano,Andrea Ugolini,12,,contra,RSSSF
+2003-04-0157,Domagnano,Giacomo Fambri,97,,normal,RSSSF
+2003-04-0157,Virtus,Andrea Ugolini,30,,normal,RSSSF
+2003-04-0158,Pennarossa,Ivan Bonci,40,,penalti,RSSSF
+2003-04-0158,Pennarossa,Ivan Bonci,61,,normal,RSSSF
+2003-04-0158,Pennarossa,Alessandro Pancotti,51,,normal,RSSSF
+2003-04-0158,Pennarossa,Khalid Zaboul,74,,normal,RSSSF
+2003-04-0158,Pennarossa,Giacomo Bologna,87,,normal,RSSSF
+2003-04-0158,Murata,Daniele Palanghi,8,,normal,RSSSF
+2003-04-0158,Murata,Daniele Palanghi,39,,penalti,RSSSF
+2003-04-0158,Murata,Pietro Tamai,78,,normal,RSSSF
+2003-04-0159,Cailungo,Francesco Rossi,30,,penalti,RSSSF
+2003-04-0159,Cailungo,Francesco Rossi,50,,normal,RSSSF
+2003-04-0159,Cailungo,Andrea Tosi,56,,normal,RSSSF
+2003-04-0159,Cailungo,Matteo Andreini,57,,normal,RSSSF
+2003-04-0159,Virtus,Mirko Montali,23,,normal,RSSSF
+2003-04-0159,Virtus,Andrea Bartoli,35,,normal,RSSSF
+2003-04-0161,Pennarossa,Alessandro Pancotti,18,,normal,RSSSF
+2003-04-0161,Domagnano,Nicola Bacciocchi,6,,normal,RSSSF
+2003-04-0161,Domagnano,Nicola Bacciocchi,108,,normal,RSSSF
+2003-04-0161,Domagnano,Giacomo Fambri,93,,normal,RSSSF
+2003-04-0161,Domagnano,Alessandro Zanotti,112,,normal,RSSSF
+2003-04-0162,Cailungo,Francesco Rossi,41,,normal,RSSSF
+2003-04-0162,Cailungo,Loris Baldacci,75,,normal,RSSSF
+2003-04-0162,Cailungo,Alessandro Mongioj,85,,normal,RSSSF
+2003-04-0162,Murata,Marco de Luigi,81,,normal,RSSSF
+2003-04-0163,Pennarossa,Nicola Ciacci,44,,normal,RSSSF
+2003-04-0163,Pennarossa,Alessandro Pancotti,82,,normal,RSSSF
+2003-04-0163,Pennarossa,Mohammed Zaboul,90,,penalti,RSSSF
+2003-04-0164,Domagnano,Giacomo Fambri,27,,normal,RSSSF
+2003-04-0164,Domagnano,Federico Donati,101,,normal,RSSSF
+2003-04-0164,Pennarossa,Nicola Ciacci,65,,normal,RSSSF
+2003-04-0164,Pennarossa,Mohammed Zaboul,96,,penalti,RSSSF
+2004-05-0001,Murata,Marco de Luigi,45,,normal,RSSSF
+2004-05-0001,Murata,Marco de Luigi,66,,normal,RSSSF
+2004-05-0001,Murata,Nicola Albani,90,,normal,RSSSF
+2004-05-0001,Tre Penne,Enea Zucchi,47,,normal,RSSSF
+2004-05-0001,Tre Penne,Enea Zucchi,54,,normal,RSSSF
+2004-05-0003,Fiorentino,Matteo Pazzaglia,16,,penalti,RSSSF
+2004-05-0003,Fiorentino,Matteo Pazzaglia,72,,normal,RSSSF
+2004-05-0004,Virtus,Massimiliano Gianni,9,,normal,RSSSF
+2004-05-0005,Cailungo,Tomas Romani,76,,normal,RSSSF
+2004-05-0005,Pennarossa,Fabio Vannoni,58,,normal,RSSSF
+2004-05-0005,Pennarossa,Mohammed Zaboul,68,,normal,RSSSF
+2004-05-0005,Pennarossa,Nicola Ciacci,78,,normal,RSSSF
+2004-05-0006,Domagnano,Daniele Palanghi,32,,penalti,RSSSF
+2004-05-0006,Domagnano,Marco Casadei,78,,normal,RSSSF
+2004-05-0006,Libertas,Sandro Macerata,13,,normal,RSSSF
+2004-05-0006,Libertas,Sandro Macerata,27,,normal,RSSSF
+2004-05-0006,Libertas,Michelangelo Bernardi,66,,normal,RSSSF
+2004-05-0006,Libertas,Oscar Bianchi,83,,normal,RSSSF
+2004-05-0007,Juvenes/Dogana,Massimiliano Manetta,33,,normal,RSSSF
+2004-05-0008,Cosmos (San Marino),Gino Brembs,45,,normal,RSSSF
+2004-05-0008,Cailungo,Domenico di Paolo,70,,normal,RSSSF
+2004-05-0009,Pennarossa,Mohammed Zaboul,48,,normal,RSSSF
+2004-05-0009,Tre Fiori,Alan Toccaceli,16,,normal,RSSSF
+2004-05-0009,Tre Fiori,Davide Lodovichetti,31,,penalti,RSSSF
+2004-05-0009,Tre Fiori,Luca Mariotti,90,,normal,RSSSF
+2004-05-0010,Fiorentino,Matteo Pazzaglia,36,,normal,RSSSF
+2004-05-0010,Fiorentino,Matteo Pazzaglia,63,,normal,RSSSF
+2004-05-0010,Faetano,D. Mularoni,82,,normal,RSSSF
+2004-05-0010,Faetano,Vittorio Valentini,90,,normal,RSSSF
+2004-05-0011,Juvenes/Dogana,Alessandro Pini,59,,penalti,RSSSF
+2004-05-0011,Virtus,Diego Gasperoni,16,,normal,RSSSF
+2004-05-0011,Virtus,A. Bartoli,84,,penalti,RSSSF
+2004-05-0012,San Giovanni,Michele Lisi,87,,normal,RSSSF
+2004-05-0012,San Giovanni,Michele Lisi,90,,normal,RSSSF
+2004-05-0012,Libertas,Fabio Francini,36,,normal,RSSSF
+2004-05-0012,Libertas,Sandro Macerata,67,,normal,RSSSF
+2004-05-0012,Libertas,Pier Angelo Manzaroli,70,,normal,RSSSF
+2004-05-0013,Tre Penne,Marco Protti,35,,normal,RSSSF
+2004-05-0013,Tre Penne,Michael Coufal,74,,penalti,RSSSF
+2004-05-0014,Domagnano,Gianluca Ugolini,5,,normal,RSSSF
+2004-05-0014,Domagnano,Elton Shabani,45,,normal,RSSSF
+2004-05-0014,Domagnano,Elton Shabani,51,,normal,RSSSF
+2004-05-0014,Domagnano,Elton Shabani,85,,normal,RSSSF
+2004-05-0014,Domagnano,Simone Celli,48,,normal,RSSSF
+2004-05-0016,Tre Fiori,Gianluca Bollini,51,,normal,RSSSF
+2004-05-0016,Tre Fiori,Davide Lodovichetti,71,,penalti,RSSSF
+2004-05-0016,Tre Fiori,Davide Lodovichetti,75,,normal,RSSSF
+2004-05-0016,Tre Fiori,Alan Toccaceli,90,,normal,RSSSF
+2004-05-0016,La Fiorita,Fabio Cocci,21,,normal,RSSSF
+2004-05-0016,La Fiorita,Simon Parma,33,,penalti,RSSSF
+2004-05-0017,Tre Penne,Maurizio di Giuli,33,,normal,RSSSF
+2004-05-0017,Tre Penne,Maurizio di Giuli,60,,normal,RSSSF
+2004-05-0017,Tre Penne,Maurizio di Giuli,93,,normal,RSSSF
+2004-05-0017,Tre Penne,Marco Protti,35,,normal,RSSSF
+2004-05-0017,Tre Penne,MircoRupi,78,,normal,RSSSF
+2004-05-0017,Cosmos (San Marino),Volpinari,25,,normal,RSSSF
+2004-05-0018,Domagnano,Bacciocchi,3,,normal,RSSSF
+2004-05-0018,Domagnano,Bacciocchi,80,,normal,RSSSF
+2004-05-0018,Domagnano,Marco Casadei,39,,normal,RSSSF
+2004-05-0018,Domagnano,Marco Casadei,64,,normal,RSSSF
+2004-05-0018,Domagnano,Marco Casadei,75,,normal,RSSSF
+2004-05-0018,Domagnano,Samuele Bugli,77,,normal,RSSSF
+2004-05-0018,Domagnano,Simone Celli,84,,normal,RSSSF
+2004-05-0018,Domagnano,Simone Celli,92,,normal,RSSSF
+2004-05-0018,San Giovanni,Daniele Berardi,41,,normal,RSSSF
+2004-05-0019,Faetano,La Pia,13,,normal,RSSSF
+2004-05-0019,Faetano,La Pia,57,,normal,RSSSF
+2004-05-0019,Faetano,Giancarlo Carnevali,40,,normal,RSSSF
+2004-05-0019,Juvenes/Dogana,Paolo Montagna,15,,normal,RSSSF
+2004-05-0020,Virtus,Andrea Ugolini,4,,normal,RSSSF
+2004-05-0020,Virtus,Diego Gasperoni,44,,normal,RSSSF
+2004-05-0020,Virtus,A. Bartoli,93,,normal,RSSSF
+2004-05-0021,Tre Penne,Enea Zucchi,1,,normal,RSSSF
+2004-05-0021,Tre Penne,Maurizio di Giuli,50,,normal,RSSSF
+2004-05-0021,Tre Fiori,,59,,contra,RSSSF
+2004-05-0021,Tre Fiori,Luca Bonifazi,78,,normal,RSSSF
+2004-05-0022,Murata,Matteo Cecchini,3,,normal,RSSSF
+2004-05-0022,Murata,Stefano Bullini,34,,penalti,RSSSF
+2004-05-0022,La Fiorita,Simon Parma,39,,penalti,RSSSF
+2004-05-0022,La Fiorita,Lorenzo Forcellini,48,,normal,RSSSF
+2004-05-0023,Domagnano,Elton Shabani,4,,normal,RSSSF
+2004-05-0023,Fiorentino,Matteo Pazzaglia,26,,normal,RSSSF
+2004-05-0024,Faetano,Maggiore,35,,normal,RSSSF
+2004-05-0024,Faetano,Maggiore,65,,normal,RSSSF
+2004-05-0024,Faetano,Giancarlo Carnevali,48,,normal,RSSSF
+2004-05-0024,Folgore Falciano,Pratelli,1,,normal,RSSSF
+2004-05-0025,Virtus,A. Bartoli,38,,normal,RSSSF
+2004-05-0025,Virtus,Andrea Raffaelli,89,,normal,RSSSF
+2004-05-0026,Pennarossa,Alessandro Pancotti,1,,normal,RSSSF
+2004-05-0026,Pennarossa,Alessandro Pancotti,19,,normal,RSSSF
+2004-05-0026,Pennarossa,Nicola Ciacci,27,,normal,RSSSF
+2004-05-0026,Pennarossa,Nicola Ciacci,48,,normal,RSSSF
+2004-05-0026,Pennarossa,Mohammed Zaboul,55,,normal,RSSSF
+2004-05-0026,Pennarossa,Giacomo Bologna,60,,normal,RSSSF
+2004-05-0026,Pennarossa,Enrico Esposito,69,,normal,RSSSF
+2004-05-0027,Juvenes/Dogana,Paolo Montagna,32,,normal,RSSSF
+2004-05-0027,Juvenes/Dogana,Marco Fantini,60,,normal,RSSSF
+2004-05-0027,Libertas,Massimo Ghiotti,63,,normal,RSSSF
+2004-05-0028,Libertas,,79,,contra,RSSSF
+2004-05-0030,La Fiorita,Simon Parma,44,,normal,RSSSF
+2004-05-0030,Pennarossa,Franco Santi,77,,normal,RSSSF
+2004-05-0031,Tre Penne,Maurizio di Giuli,12,,normal,RSSSF
+2004-05-0031,Tre Penne,Maurizio di Giuli,28,,normal,RSSSF
+2004-05-0031,Tre Penne,Maurizio di Giuli,32,,normal,RSSSF
+2004-05-0031,Tre Penne,Maurizio di Giuli,44,,normal,RSSSF
+2004-05-0031,Cailungo,Domenico di Paolo,75,,penalti,RSSSF
+2004-05-0032,Libertas,Mirko Manzaroli,76,,normal,RSSSF
+2004-05-0032,Libertas,Mirko Manzaroli,91,,normal,RSSSF
+2004-05-0032,Fiorentino,Demetrios Agostini,12,,normal,RSSSF
+2004-05-0033,Virtus,A. Bartoli,31,,normal,RSSSF
+2004-05-0033,Virtus,A. Bartoli,76,,normal,RSSSF
+2004-05-0033,Folgore Falciano,Stefano Diana,43,,normal,RSSSF
+2004-05-0034,Tre Fiori,Luca Bonifazi,24,,normal,RSSSF
+2004-05-0034,Tre Fiori,Alan Toccaceli,30,,normal,RSSSF
+2004-05-0034,Murata,Marco de Luigi,3,,normal,RSSSF
+2004-05-0034,Murata,Matteo Cecchini,13,,normal,RSSSF
+2004-05-0035,Faetano,La Pia,2,,normal,RSSSF
+2004-05-0035,Faetano,Maggiore,49,,normal,RSSSF
+2004-05-0035,Faetano,Moroni,59,,normal,RSSSF
+2004-05-0035,Faetano,Moroni,92,,normal,RSSSF
+2004-05-0035,Faetano,Mularoni,79,,normal,RSSSF
+2004-05-0035,San Giovanni,Michele Lisi,8,,normal,RSSSF
+2004-05-0035,San Giovanni,Mirco Righi,51,,normal,RSSSF
+2004-05-0036,Fiorentino,Matteo Pazzaglia,46,,penalti,RSSSF
+2004-05-0036,Folgore Falciano,Pratelli,70,,normal,RSSSF
+2004-05-0037,Cosmos (San Marino),Simone Grana,90,,normal,RSSSF
+2004-05-0037,Murata,Fretta,37,,normal,RSSSF
+2004-05-0037,Murata,Marco de Luigi,68,,normal,RSSSF
+2004-05-0038,La Fiorita,Maurizio Pedrelli,3,,normal,RSSSF
+2004-05-0038,La Fiorita,Simon Parma,29,,normal,RSSSF
+2004-05-0038,La Fiorita,Simon Parma,90,,normal,RSSSF
+2004-05-0038,La Fiorita,Fabio Cocci,56,,normal,RSSSF
+2004-05-0038,Cailungo,Domenico di Paolo,12,,normal,RSSSF
+2004-05-0039,Faetano,Maggiore,74,,normal,RSSSF
+2004-05-0039,Faetano,Giancarlo Carnevali,90,,normal,RSSSF
+2004-05-0039,Domagnano,Marco Casadei,11,,normal,RSSSF
+2004-05-0040,San Giovanni,Michele Lisi,13,,penalti,RSSSF
+2004-05-0040,Juvenes/Dogana,Claudio Zonzini,2,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Federico Nanni,31,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Federico Nanni,80,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Federico Nanni,92,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Cristian Giardi,51,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Marco Fantini,61,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Marco Fantini,77,,normal,RSSSF
+2004-05-0040,Juvenes/Dogana,Paolo Montagna,79,,normal,RSSSF
+2004-05-0041,Pennarossa,Alessandro Pancotti,86,,normal,RSSSF
+2004-05-0041,Tre Penne,Mattia Bartoli,68,,normal,RSSSF
+2004-05-0041,Tre Penne,Matteo Mazza,91,,normal,RSSSF
+2004-05-0042,Libertas,Federico Santini,2,,penalti,RSSSF
+2004-05-0042,Libertas,Oscar Bianchi,82,,penalti,RSSSF
+2004-05-0042,Virtus,Diego Gasperoni,21,,normal,RSSSF
+2004-05-0042,Virtus,Andrea Raffaelli,32,,normal,RSSSF
+2004-05-0043,Libertas,Semprini,15,,normal,RSSSF
+2004-05-0043,Libertas,,76,,contra,RSSSF
+2004-05-0044,La Fiorita,Mauro Marin,75,,normal,RSSSF
+2004-05-0044,La Fiorita,Simon Parma,87,,normal,RSSSF
+2004-05-0045,Murata,Marco de Luigi,52,,normal,RSSSF
+2004-05-0045,Murata,Marco de Luigi,64,,normal,RSSSF
+2004-05-0045,Murata,Fretta,90,,normal,RSSSF
+2004-05-0045,Pennarossa,Gianluca Gualtieri,59,,normal,RSSSF
+2004-05-0045,Pennarossa,Gianluca Gualtieri,91,,normal,RSSSF
+2004-05-0045,Pennarossa,Fabio Vannoni,71,,normal,RSSSF
+2004-05-0046,Fiorentino,Matteo Pazzaglia,65,,penalti,RSSSF
+2004-05-0046,Juvenes/Dogana,Paolo Montagna,27,,normal,RSSSF
+2004-05-0046,Juvenes/Dogana,Marco Fantini,33,,normal,RSSSF
+2004-05-0046,Juvenes/Dogana,Marco Fantini,72,,normal,RSSSF
+2004-05-0046,Juvenes/Dogana,Federico Pelliccioni,92,,normal,RSSSF
+2004-05-0047,Cailungo,Andrea Tosi,6,,normal,RSSSF
+2004-05-0047,Tre Fiori,Alan Tocccaceli,32,,normal,RSSSF
+2004-05-0048,San Giovanni,,86,,contra,RSSSF
+2004-05-0048,Folgore Falciano,Pratelli,17,,normal,RSSSF
+2004-05-0048,Folgore Falciano,Paolo Berti,70,,normal,RSSSF
+2004-05-0049,Domagnano,Marco Casadei,12,,normal,RSSSF
+2004-05-0049,Domagnano,Paolo Marinelli,19,,normal,RSSSF
+2004-05-0049,Domagnano,Elton Shabani,45,,normal,RSSSF
+2004-05-0049,Domagnano,Massimo Rossi,48,,normal,RSSSF
+2004-05-0049,Domagnano,Daniele Palanghi,58,,normal,RSSSF
+2004-05-0049,Cosmos (San Marino),Gino Brembs,53,,normal,RSSSF
+2004-05-0049,Cosmos (San Marino),Gino Brembs,72,,normal,RSSSF
+2004-05-0049,Cosmos (San Marino),Alessandro Ghinelli,90,,normal,RSSSF
+2004-05-0050,Libertas,Oscar Bianchi,42,,normal,RSSSF
+2004-05-0051,Tre Penne,Enea Zucchi,38,,normal,RSSSF
+2004-05-0052,Faetano,A. La Pia,89,,normal,RSSSF
+2004-05-0053,Folgore Falciano,Pratelli,32,,normal,RSSSF
+2004-05-0053,Folgore Falciano,Pratelli,57,,normal,RSSSF
+2004-05-0053,Murata,Michele Montironi,87,,normal,RSSSF
+2004-05-0054,Cailungo,Andrea Tosi,29,,normal,RSSSF
+2004-05-0054,Cailungo,Andrea Tosi,45,,normal,RSSSF
+2004-05-0054,Cailungo,Andrea Tosi,54,,normal,RSSSF
+2004-05-0054,Cailungo,Domenico di Paolo,50,,penalti,RSSSF
+2004-05-0054,Cailungo,Gianluca Gerloni,57,,normal,RSSSF
+2004-05-0054,San Giovanni,Federico Francini,76,,penalti,RSSSF
+2004-05-0055,Folgore Falciano,Devis Guidi,63,,normal,RSSSF
+2004-05-0055,Folgore Falciano,Nicola Moretti,68,,normal,RSSSF
+2004-05-0055,Folgore Falciano,Fabrizio Amati,85,,normal,RSSSF
+2004-05-0056,Tre Fiori,Davide Lodovichetti,12,,normal,RSSSF
+2004-05-0056,Tre Fiori,Davide Lodovichetti,75,,penalti,RSSSF
+2004-05-0057,Tre Penne,Enea Zucchi,65,,normal,RSSSF
+2004-05-0057,Faetano,La Pia,90,,normal,RSSSF
+2004-05-0058,La Fiorita,[Massimo Molinari,48,,normal,RSSSF
+2004-05-0058,La Fiorita,Fabio Cocci,82,,normal,RSSSF
+2004-05-0058,Fiorentino,Matteo Pazzaglia,33,,normal,RSSSF
+2004-05-0059,Virtus,Diego Gasperoni,29,,normal,RSSSF
+2004-05-0059,Pennarossa,Fabio Vannoni,51,,normal,RSSSF
+2004-05-0059,Pennarossa,Mohammed Zaboul,90,,normal,RSSSF
+2004-05-0060,Juvenes/Dogana,Paolo Montagna,45,,normal,RSSSF
+2004-05-0060,Murata,Marco de Luigi,4,,normal,RSSSF
+2004-05-0060,Murata,Nicola Albani,47,,normal,RSSSF
+2004-05-0060,Murata,Luca Nanni,50,,normal,RSSSF
+2004-05-0061,Domagnano,Nicola Bacciocchi,10,,normal,RSSSF
+2004-05-0061,Domagnano,Elton Shabani,18,,normal,RSSSF
+2004-05-0061,Domagnano,Elton Shabani,66,,normal,RSSSF
+2004-05-0061,Cailungo,Domenico di Paolo,51,,normal,RSSSF
+2004-05-0062,Pennarossa,Fabio Vannoni,62,,penalti,RSSSF
+2004-05-0062,Pennarossa,Marco Tomassoni,87,,normal,RSSSF
+2004-05-0062,Libertas,Oscar Bianchi,12,,normal,RSSSF
+2004-05-0062,Libertas,Oscar Bianchi,43,,normal,RSSSF
+2004-05-0062,Libertas,Marco Semprini,61,,normal,RSSSF
+2004-05-0063,Juvenes/Dogana,Alessandro Pini,74,,normal,RSSSF
+2004-05-0064,Cosmos (San Marino),,46,,contra,RSSSF
+2004-05-0064,Fiorentino,Matteo Pazzaglia,69,,normal,RSSSF
+2004-05-0064,Fiorentino,Matteo Pazzaglia,80,,normal,RSSSF
+2004-05-0064,Fiorentino,Matteo Pazzaglia,85,,penalti,RSSSF
+2004-05-0065,Murata,Matteo Cecchini,12,,normal,RSSSF
+2004-05-0066,La Fiorita,Simon Parma,3,,normal,RSSSF
+2004-05-0066,La Fiorita,Simon Parma,63,,penalti,RSSSF
+2004-05-0066,La Fiorita,Morris Casali,46,,normal,RSSSF
+2004-05-0066,La Fiorita,Fabio Cocci,71,,normal,RSSSF
+2004-05-0067,Tre Fiori,Davide Lodovchetti,12,,normal,RSSSF
+2004-05-0067,Tre Fiori,Lorenzo Canini,22,,normal,RSSSF
+2004-05-0067,Tre Fiori,Alan Toccaceli,25,,normal,RSSSF
+2004-05-0067,Tre Fiori,Alan Toccaceli,35,,normal,RSSSF
+2004-05-0067,Tre Fiori,Bollini,28,,normal,RSSSF
+2004-05-0068,Libertas,Davide Montanari,10,,normal,RSSSF
+2004-05-0069,Fiorentino,Matteo Pazzaglia,47,,normal,RSSSF
+2004-05-0069,Cailungo,Andrea Tosi,6,,normal,RSSSF
+2004-05-0069,Cailungo,Andrea Tosi,30,,normal,RSSSF
+2004-05-0070,Domagnano,Zanotti Mirco,60,,normal,RSSSF
+2004-05-0071,Pennarossa,,8,,contra,RSSSF
+2004-05-0071,Pennarossa,,56,,contra,RSSSF
+2004-05-0071,Folgore Falciano,Pratelli,73,,normal,RSSSF
+2004-05-0071,Folgore Falciano,Nicola Moretti,87,,normal,RSSSF
+2004-05-0072,Tre Penne,Enea Zucchi,42,,normal,RSSSF
+2004-05-0072,Tre Penne,Maurizio di Giuli,90,,penalti,RSSSF
+2004-05-0072,San Giovanni,Mirco Righi,32,,normal,RSSSF
+2004-05-0073,Cosmos (San Marino),Gino Brembs,30,,normal,RSSSF
+2004-05-0073,Faetano,Domenico Della Valle,20,,normal,RSSSF
+2004-05-0073,Faetano,Maggiore,35,,normal,RSSSF
+2004-05-0073,Faetano,Maggiore,65,,normal,RSSSF
+2004-05-0073,Faetano,Maggiore,74,,normal,RSSSF
+2004-05-0073,Faetano,Maggiore,85,,normal,RSSSF
+2004-05-0073,Faetano,Vittorio Valentini,47,,normal,RSSSF
+2004-05-0073,Faetano,Stefano De Luigi,56,,normal,RSSSF
+2004-05-0073,Faetano,Alessandro Casadei,60,,normal,RSSSF
+2004-05-0073,Faetano,Casade,81,,normal,RSSSF
+2004-05-0073,Faetano,Eletto,86,,normal,RSSSF
+2004-05-0074,Juvenes/Dogana,Paolo Montagna,71,,normal,RSSSF
+2004-05-0075,Domagnano,Daniele Palanghi,6,,penalti,RSSSF
+2004-05-0075,Domagnano,M.Zanotti,75,,normal,RSSSF
+2004-05-0076,Fiorentino,Matteo Pazzaglia,90,,normal,RSSSF
+2004-05-0076,Pennarossa,Zavoli,24,,normal,RSSSF
+2004-05-0076,Pennarossa,Bonci,67,,penalti,RSSSF
+2004-05-0077,San Giovanni,Vitelli,57,,normal,RSSSF
+2004-05-0077,San Giovanni,Vitelli,90,,normal,RSSSF
+2004-05-0077,San Giovanni,Vanni,83,,normal,RSSSF
+2004-05-0077,Tre Fiori,Toccaceli,19,,normal,RSSSF
+2004-05-0077,Tre Fiori,Toccaceli,25,,normal,RSSSF
+2004-05-0077,Tre Fiori,Bonifazi,33,,normal,RSSSF
+2004-05-0077,Tre Fiori,Macina,78,,normal,RSSSF
+2004-05-0078,Faetano,Calogero Maggiore,47,,normal,RSSSF
+2004-05-0078,La Fiorita,Fabio Cocci,75,,penalti,RSSSF
+2004-05-0079,Juvenes/Dogana,Christian Sensoli,54,,normal,RSSSF
+2004-05-0079,Juvenes/Dogana,Alessandro Pini,75,,normal,RSSSF
+2004-05-0079,Juvenes/Dogana,Massimiliano Manetta,90,,normal,RSSSF
+2004-05-0080,Tre Penne,Marco Protti,22,,normal,RSSSF
+2004-05-0080,Tre Penne,Marco Protti,77,,normal,RSSSF
+2004-05-0081,Murata,Stefano Bullini,34,,normal,RSSSF
+2004-05-0081,Murata,Matteo Cecchini,61,,normal,RSSSF
+2004-05-0081,Murata,Albani,75,,normal,RSSSF
+2004-05-0082,Cailungo,Giancarlo Falcone,51,,normal,RSSSF
+2004-05-0082,Virtus,Andrea Ugolini,56,,normal,RSSSF
+2004-05-0082,Virtus,Bartoli,84,,normal,RSSSF
+2004-05-0083,Tre Fiori,Alan Toccaceli,2,,normal,RSSSF
+2004-05-0083,Libertas,Manzaroli,4,,normal,RSSSF
+2004-05-0083,Libertas,Michelangelo Bernardi,28,,normal,RSSSF
+2004-05-0084,Pennarossa,Franco Santi,89,,normal,RSSSF
+2004-05-0084,Domagnano,Nicola Bacciocchi,39,,normal,RSSSF
+2004-05-0085,Libertas,Mazaroli,6,,normal,RSSSF
+2004-05-0085,Libertas,Michelangelo Bernardi,15,,normal,RSSSF
+2004-05-0085,Libertas,Bologna,47,,normal,RSSSF
+2004-05-0085,Libertas,Bologna,65,,normal,RSSSF
+2004-05-0085,Libertas,Bologna,88,,normal,RSSSF
+2004-05-0085,Libertas,Montanari,76,,penalti,RSSSF
+2004-05-0086,Domagnano,Marco Casadei,53,,normal,RSSSF
+2004-05-0086,Domagnano,Marco Casadei,75,,normal,RSSSF
+2004-05-0086,Tre Penne,Enea Zucchi,24,,normal,RSSSF
+2004-05-0087,Juvenes/Dogana,Marco Fantini,70,,normal,RSSSF
+2004-05-0087,Pennarossa,Fabio Vannoni,83,,normal,RSSSF
+2004-05-0088,La Fiorita,Simon Parma,47,,normal,RSSSF
+2004-05-0088,La Fiorita,Simon Parma,79,,normal,RSSSF
+2004-05-0088,Virtus,Bartoli,80,,normal,RSSSF
+2004-05-0089,Tre Fiori,Davide Lodovichetti,15,,normal,RSSSF
+2004-05-0089,Tre Fiori,Davide Lodovichetti,34,,normal,RSSSF
+2004-05-0089,Tre Fiori,Massimo D'Angeli,90,,normal,RSSSF
+2004-05-0089,Fiorentino,Matteo Pazzaglia,79,,normal,RSSSF
+2004-05-0090,Faetano,Maggiore,80,,normal,RSSSF
+2004-05-0090,Faetano,Alessandro Casadei,90,,normal,RSSSF
+2004-05-0090,Murata,Federico Donati,33,,normal,RSSSF
+2004-05-0090,Murata,Luca Nanni,86,,normal,RSSSF
+2004-05-0091,Folgore Falciano,Daniele Zattoni,53,,normal,RSSSF
+2004-05-0091,Folgore Falciano,Luca Casadei,90,,normal,RSSSF
+2004-05-0091,Cailungo,Domenico di Paolo,61,,penalti,RSSSF
+2004-05-0091,Cailungo,Daniele Cellini,75,,normal,RSSSF
+2004-05-0091,Cailungo,Marcello Belluzzi,77,,normal,RSSSF
+2004-05-0092,Faetano,Shabani,46,,normal,RSSSF
+2004-05-0092,Pennarossa,Alessandro Pancotti,36,,normal,RSSSF
+2004-05-0092,Pennarossa,Alessandro Pancotti,57,,normal,RSSSF
+2004-05-0093,Folgore Falciano,Pratelli,11,,penalti,RSSSF
+2004-05-0093,Tre Penne,Enea Zucchi,33,,normal,RSSSF
+2004-05-0093,Tre Penne,Maurizio di Giuli,60,,normal,RSSSF
+2004-05-0093,Tre Penne,MircoRupi,89,,normal,RSSSF
+2004-05-0094,Murata,Stefano Bullini,43,,normal,RSSSF
+2004-05-0094,Murata,Zanotti,57,,normal,RSSSF
+2004-05-0094,Fiorentino,Buccolo,51,,normal,RSSSF
+2004-05-0095,Virtus,Andrea Ugolini,8,,normal,RSSSF
+2004-05-0095,Tre Fiori,Federico Macina,12,,normal,RSSSF
+2004-05-0097,San Giovanni,Daniele Berardi,23,,normal,RSSSF
+2004-05-0097,San Giovanni,Mauro Comanducci,46,,normal,RSSSF
+2004-05-0098,Libertas,M. Semprini,75,,normal,RSSSF
+2004-05-0100,Tre Fiori,Lodovichetti,63,,normal,RSSSF
+2004-05-0100,Tre Fiori,Lodovichetti,90,,normal,RSSSF
+2004-05-0100,Tre Fiori,Toccaceli,85,,normal,RSSSF
+2004-05-0101,La Fiorita,Parma,65,,normal,RSSSF
+2004-05-0101,La Fiorita,Cocci,85,,normal,RSSSF
+2004-05-0101,Folgore Falciano,Pratelli,29,,normal,RSSSF
+2004-05-0102,Pennarossa,Pancotti,17,,normal,RSSSF
+2004-05-0102,Pennarossa,Broccoli,70,,normal,RSSSF
+2004-05-0103,Cosmos (San Marino),Tamai,17,,normal,RSSSF
+2004-05-0103,Virtus,Gianni,3,,normal,RSSSF
+2004-05-0103,Virtus,Gianni,9,,normal,RSSSF
+2004-05-0103,Virtus,Bartoli,14,,normal,RSSSF
+2004-05-0103,Virtus,Bartoli,68,,normal,RSSSF
+2004-05-0103,Virtus,,26,,contra,RSSSF
+2004-05-0103,Virtus,Bianchi,45,,normal,RSSSF
+2004-05-0103,Virtus,Ugolini,64,,normal,RSSSF
+2004-05-0104,Murata,Cechini,42,,normal,RSSSF
+2004-05-0104,Murata,Pierini,65,,normal,RSSSF
+2004-05-0104,Domagnano,Fambri,59,,normal,RSSSF
+2004-05-0104,Domagnano,Bacciocchi,48,,normal,RSSSF
+2004-05-0106,Tre Fiori,Lodovichetti,82,,normal,RSSSF
+2004-05-0107,Tre Penne,Protti,32,,normal,RSSSF
+2004-05-0107,Tre Penne,Protti,37,,normal,RSSSF
+2004-05-0107,Tre Penne,Di Giuli,50,,penalti,RSSSF
+2004-05-0108,Fiorentino,Buccolo,52,,normal,RSSSF
+2004-05-0108,Fiorentino,Pazzaglia,69,,normal,RSSSF
+2004-05-0110,San Giovanni,Righi,61,,normal,RSSSF
+2004-05-0110,Domagnano,M. Casadei,57,,normal,RSSSF
+2004-05-0110,Domagnano,M. Casadei,84,,normal,RSSSF
+2004-05-0110,Domagnano,Palanghi,71,,normal,RSSSF
+2004-05-0111,Murata,Pierini,57,,normal,RSSSF
+2004-05-0111,Murata,Donati,73,,normal,RSSSF
+2004-05-0111,Murata,Bullini,87,,normal,RSSSF
+2004-05-0111,Cailungo,Romani,42,,normal,RSSSF
+2004-05-0112,Libertas,G. Semprini,45,,normal,RSSSF
+2004-05-0112,Libertas,D.Toccaceli,46,,normal,RSSSF
+2004-05-0112,Libertas,Bologna,74,,penalti,RSSSF
+2004-05-0113,Cosmos (San Marino),Ceccoli,80,,penalti,RSSSF
+2004-05-0113,Pennarossa,Pancotti,30,,normal,RSSSF
+2004-05-0113,Pennarossa,Pancotti,74,,normal,RSSSF
+2004-05-0114,Tre Penne,Protti,82,,normal,RSSSF
+2004-05-0115,Domagnano,Ugolini,30,,normal,RSSSF
+2004-05-0115,Domagnano,Palanghi,80,,normal,RSSSF
+2004-05-0115,Domagnano,M. Casadei,88,,normal,RSSSF
+2004-05-0116,Virtus,Gianni,35,,normal,RSSSF
+2004-05-0116,Virtus,Zavoli,45,,penalti,RSSSF
+2004-05-0116,Virtus,Bartoli,46,,normal,RSSSF
+2004-05-0116,Virtus,Bartoli,48,,normal,RSSSF
+2004-05-0117,Murata,Agostini,32,,normal,RSSSF
+2004-05-0117,Murata,Agostini,89,,normal,RSSSF
+2004-05-0117,Murata,Teodorani,48,,normal,RSSSF
+2004-05-0117,Murata,Cecchini,53,,normal,RSSSF
+2004-05-0118,Folgore Falciano,Zattoni,25,,normal,RSSSF
+2004-05-0118,Faetano,La Pia,18,,normal,RSSSF
+2004-05-0119,Libertas,Semprini,54,,normal,RSSSF
+2004-05-0120,Cailungo,Romani,3,,normal,RSSSF
+2004-05-0120,Cailungo,Felici,80,,normal,RSSSF
+2004-05-0120,Tre Penne,Zucchi,35,,normal,RSSSF
+2004-05-0120,Tre Penne,Protti,46,,penalti,RSSSF
+2004-05-0120,Tre Penne,Di Giuli,75,,normal,RSSSF
+2004-05-0120,Tre Penne,Di Giuli,90,,normal,RSSSF
+2004-05-0121,Murata,Agostini,19,,normal,RSSSF
+2004-05-0122,Domagnano,Casadei,25,,normal,RSSSF
+2004-05-0122,Domagnano,Casadei,55,,normal,RSSSF
+2004-05-0122,Domagnano,Celli,28,,normal,RSSSF
+2004-05-0122,Domagnano,Celli,81,,normal,RSSSF
+2004-05-0122,Domagnano,Palanghi,48,,normal,RSSSF
+2004-05-0122,Juvenes/Dogana,Giardi,19,,normal,RSSSF
+2004-05-0123,Fiorentino,Pazzaglia,71,,normal,RSSSF
+2004-05-0123,Libertas,Semprini,36,,normal,RSSSF
+2004-05-0123,Libertas,Bologna,38,,normal,RSSSF
+2004-05-0123,Libertas,Bologna,82,,normal,RSSSF
+2004-05-0123,Libertas,Montanari,42,,penalti,RSSSF
+2004-05-0123,Libertas,Francni,49,,normal,RSSSF
+2004-05-0124,Folgore Falciano,Pratelli,20,,normal,RSSSF
+2004-05-0124,Virtus,Bartoli,52,,normal,RSSSF
+2004-05-0124,Virtus,Bartoli,79,,normal,RSSSF
+2004-05-0125,Pennarossa,Tomassoni,49,,normal,RSSSF
+2004-05-0125,La Fiorita,Mariotti,90,,normal,RSSSF
+2004-05-0127,Murata,Fretta,16,,normal,RSSSF
+2004-05-0127,Murata,Fretta,80,,normal,RSSSF
+2004-05-0128,Domagnano,M. Casadei,51,,normal,RSSSF
+2004-05-0129,Virtus,Ugolini,11,,normal,RSSSF
+2004-05-0129,Virtus,Bartoli,40,,normal,RSSSF
+2004-05-0129,Libertas,D.Toccaceli,9,,normal,RSSSF
+2004-05-0129,Libertas,Bologna,30,,normal,RSSSF
+2004-05-0131,Pennarossa,Zaboul,19,,normal,RSSSF
+2004-05-0131,Pennarossa,Zaboul,39,,normal,RSSSF
+2004-05-0131,Pennarossa,Zaboul,61,,normal,RSSSF
+2004-05-0132,Folgore Falciano,Pratelli,17,,penalti,RSSSF
+2004-05-0132,Folgore Falciano,Pratelli,47,,normal,RSSSF
+2004-05-0132,Fiorentino,Pazzaglia,74,,penalti,RSSSF
+2004-05-0132,Fiorentino,Pazzaglia,90,,normal,RSSSF
+2004-05-0133,Juvenes/Dogana,Nanni,10,,normal,RSSSF
+2004-05-0133,Juvenes/Dogana,Fantini,27,,normal,RSSSF
+2004-05-0133,Juvenes/Dogana,Pini,90,,penalti,RSSSF
+2004-05-0133,San Giovanni,Rapanelli,62,,normal,RSSSF
+2004-05-0134,Pennarossa,Broccoli,42,,normal,RSSSF
+2004-05-0134,Cailungo,Cellini,54,,normal,RSSSF
+2004-05-0135,Tre Penne,Zucchi,75,,normal,RSSSF
+2004-05-0135,Tre Penne,Bellemo,78,,normal,RSSSF
+2004-05-0135,Murata,Agostini,27,,normal,RSSSF
+2004-05-0136,Virtus,Ugolini,65,,normal,RSSSF
+2004-05-0136,Virtus,Bartoli,81,,normal,RSSSF
+2004-05-0138,Libertas,Bologna,8,,normal,RSSSF
+2004-05-0138,Domagnano,Celli,81,,normal,RSSSF
+2004-05-0139,Tre Fiori,Toccaceli,6,,normal,RSSSF
+2004-05-0139,Tre Fiori,Canarezza,20,,normal,RSSSF
+2004-05-0141,Domagnano,Bugli,20,,normal,RSSSF
+2004-05-0141,Domagnano,Marco Casadei,43,,normal,RSSSF
+2004-05-0141,Folgore Falciano,Matteo Casadei,11,,normal,RSSSF
+2004-05-0141,Folgore Falciano,Matteo Casadei,43,,normal,RSSSF
+2004-05-0142,Cailungo,Romani,40,,normal,RSSSF
+2004-05-0142,Cailungo,Gerloni,52,,normal,RSSSF
+2004-05-0142,Cailungo,Gualandra,64,,normal,RSSSF
+2004-05-0142,Cailungo,Cellini,87,,normal,RSSSF
+2004-05-0142,Cosmos (San Marino),Ghinelli,54,,normal,RSSSF
+2004-05-0143,Tre Fiori,Bollini,53,,normal,RSSSF
+2004-05-0143,Pennarossa,Tomassoni,87,,normal,RSSSF
+2004-05-0143,Pennarossa,Zecchini,90,,normal,RSSSF
+2004-05-0144,Faetano,Shabani,76,,normal,RSSSF
+2004-05-0144,Faetano,Moroni,90,,normal,RSSSF
+2004-05-0145,Libertas,G. Semprini,9,,normal,RSSSF
+2004-05-0146,Tre Penne,Bartoli,40,,normal,RSSSF
+2004-05-0146,Tre Penne,Salvatori,50,,normal,RSSSF
+2004-05-0146,Tre Penne,Zucchi,76,,normal,RSSSF
+2004-05-0146,Tre Penne,Mazza,83,,normal,RSSSF
+2004-05-0146,La Fiorita,Pasquali,38,,normal,RSSSF
+2004-05-0146,La Fiorita,Forcellini,47,,normal,RSSSF
+2004-05-0147,Virtus,Zavoli,69,,penalti,RSSSF
+2004-05-0148,Domagnano,Palanghi,28,,normal,RSSSF
+2004-05-0148,Domagnano,Palanghi,87,,penalti,RSSSF
+2004-05-0148,Virtus,Bartoli,54,,normal,RSSSF
+2004-05-0148,Virtus,Francioni,66,,normal,RSSSF
+2004-05-0149,Faetano,Shabani,9,,normal,RSSSF
+2004-05-0149,Faetano,Shabani,17,,normal,RSSSF
+2004-05-0149,Faetano,Shabani,18,,normal,RSSSF
+2004-05-0149,Faetano,Shabani,90,,normal,RSSSF
+2004-05-0149,Libertas,Bologna,29,,penalti,RSSSF
+2004-05-0149,Libertas,Rattini,36,,normal,RSSSF
+2004-05-0149,Libertas,Manzaroli,90,,normal,RSSSF
+2004-05-0150,Folgore Falciano,M. Casadei,10,,penalti,RSSSF
+2004-05-0150,Folgore Falciano,M. Casadei,59,,normal,RSSSF
+2004-05-0150,Folgore Falciano,Pratelli,20,,normal,RSSSF
+2004-05-0150,Folgore Falciano,Pratelli,23,,normal,RSSSF
+2004-05-0151,Juvenes/Dogana,Nanni,82,,normal,RSSSF
+2004-05-0151,Fiorentino,Pazzaglia,58,,normal,RSSSF
+2004-05-0152,La Fiorita,Parma,34,,normal,RSSSF
+2004-05-0152,La Fiorita,Parma,71,,normal,RSSSF
+2004-05-0152,Cosmos (San Marino),Brembs,56,,normal,RSSSF
+2004-05-0152,Cosmos (San Marino),Ghinelli,57,,normal,RSSSF
+2004-05-0153,Pennarossa,Zaboul,65,,normal,RSSSF
+2004-05-0153,Murata,Agostini,8,,normal,RSSSF
+2004-05-0153,Murata,Agostini,20,,normal,RSSSF
+2004-05-0154,Tre Fiori,Crescentini,67,,normal,RSSSF
+2004-05-0154,Tre Fiori,Toccaceli,78,,normal,RSSSF
+2004-05-0154,Tre Fiori,Amici,87,,normal,RSSSF
+2004-05-0154,Cailungo,,1,,contra,RSSSF
+2004-05-0157,Libertas,Bologna,103,,normal,RSSSF
+2004-05-0158,Tre Penne,Di Giuli,41,,normal,RSSSF
+2004-05-0158,Domagnano,Bacciocchi,5,,normal,RSSSF
+2004-05-0161,Domagnano,Daniele Palanghi,92,,normal,RSSSF
+2004-05-0161,Domagnano,Daniele Palanghi,117,,normal,RSSSF
+2004-05-0161,Domagnano,Marco Casadei,96,,normal,RSSSF
+2004-05-0162,Murata,Donati,10,,normal,RSSSF
+2004-05-0163,Libertas,Montanari,87,,normal,RSSSF
+2004-05-0163,Murata,Cecchini,69,,normal,RSSSF
+2004-05-0164,Domagnano,Marco Casadei,51,,normal,RSSSF
+2004-05-0164,Domagnano,Giacomo Fambri,74,,normal,RSSSF
+2004-05-0164,Murata,Matteo Cecchini,57,,normal,RSSSF
+2005-06-0164,Murata,Alex Gasperoni,18,,normal,RSSSF
+2006-07-0155,Domagnano,Nicola Bacciocchi,48,,normal,RSSSF
+2006-07-0155,Domagnano,Simone Amadori,99,,normal,RSSSF
+2006-07-0155,Domagnano,Simone Amadori,113,,normal,RSSSF
+2006-07-0155,Pennarossa,Nicola Ciacci,10,,normal,RSSSF
+2006-07-0155,Pennarossa,Nicola Ciacci,111,,penalti,RSSSF
+2006-07-0155,Pennarossa,Moris Tamburini,117,,normal,RSSSF
+2006-07-0156,Murata,Carlo Valentini,5,,normal,RSSSF
+2006-07-0156,Murata,Carlo Valentini,77,,normal,RSSSF
+2006-07-0156,Murata,Massimo Agostini,33,,normal,RSSSF
+2006-07-0156,Murata,Massimo Agostini,67,,normal,RSSSF
+2006-07-0157,Libertas,Francesco Cevoli,45,,normal,RSSSF
+2006-07-0157,Libertas,Cristian Baldelli,67,,normal,RSSSF
+2006-07-0157,Murata,Massimo Agostini,78,,normal,RSSSF
+2006-07-0158,Tre Fiori,Matteo Andreini,48,,normal,RSSSF
+2006-07-0158,Tre Fiori,Alan Toccaceli,59,,normal,RSSSF
+2006-07-0158,Tre Fiori,Alessandro Giunta,86,,normal,RSSSF
+2006-07-0159,Domagnano,Eliberto Pinca,4,,normal,RSSSF
+2006-07-0159,La Fiorita,Martin Rodriguez,18,,normal,RSSSF
+2006-07-0160,Murata,Christian Protti,15,,normal,RSSSF
+2006-07-0160,Murata,Christian Protti,48,,normal,RSSSF
+2006-07-0160,Murata,Massimo Agostini,18,,normal,RSSSF
+2006-07-0161,Tre Fiori,Alessandro Giunta,25,,normal,RSSSF
+2006-07-0162,Murata,Carlo Valentini,28,,normal,RSSSF
+2006-07-0162,Murata,Carlo Valentini,47,,normal,RSSSF
+2006-07-0162,Murata,Carlo Valentini,61,,normal,RSSSF
+2006-07-0162,Murata,Christian Protti,54,,normal,RSSSF
+2006-07-0163,Murata,Roberto Teodorani,3,,normal,RSSSF
+2006-07-0163,Murata,Christian Protti,34,,normal,RSSSF
+2006-07-0163,Murata,Carlo Valentini,51,,penalti,RSSSF
+2006-07-0163,Murata,Manuel Marani,71,,normal,RSSSF
+2006-07-0163,Murata,Fabio Bollini,89,,normal,RSSSF
+2007-08-0156,Tre Fiori,Sossio Aruta,60,,normal,RSSSF
+2007-08-0157,Murata,Manuel Marani,60,,penalti,RSSSF
+2007-08-0157,Murata,Marzio Di Giuli,79,,normal,RSSSF
+2007-08-0157,Tre Fiori,Matteo Andreini,35,,normal,RSSSF
+2007-08-0157,Tre Fiori,Sossio Aruta,48,,normal,RSSSF
+2007-08-0158,Tre Penne,Marco Protti,14,,normal,RSSSF
+2007-08-0158,Juvenes/Dogana,Giacomo Gamberini,11,,normal,RSSSF
+2007-08-0158,Juvenes/Dogana,Giacomo Gamberini,57,,normal,RSSSF
+2007-08-0158,Juvenes/Dogana,Giacomo Gamberini,75,,normal,RSSSF
+2007-08-0158,Juvenes/Dogana,Francesco Ceci,29,,normal,RSSSF
+2007-08-0158,Juvenes/Dogana,Riccardo Santini,73,,normal,RSSSF
+2007-08-0159,Tre Fiori,Sossio Aruta,71,,normal,RSSSF
+2007-08-0160,Tre Penne,Marco Protti (pen) 1-,1,,normal,RSSSF
+2007-08-0160,Faetano,Alex Olivieri 0-,1,,normal,RSSSF
+2007-08-0160,Faetano,Moroni 1-,2,,normal,RSSSF
+2007-08-0161,Murata,Cristian Protti,39,,normal,RSSSF
+2007-08-0161,Murata,Maurizio Di Giuli,90,,normal,RSSSF
+2007-08-0162,Faetano,Vittorio Valentini,33,,normal,RSSSF
+2007-08-0162,Faetano,Octavio Folli,42,,normal,RSSSF
+2007-08-0162,Tre Fiori,Federico Amici,39,,normal,RSSSF
+2007-08-0163,Juvenes/Dogana,Riccardo Santini,98,,normal,RSSSF
+2009-10-0164,Tre Penne,Mirko Palazzi,80,,normal,RSSSF
+2009-10-0164,Tre Fiori,Sossio Aruta,18,,normal,RSSSF
+2009-10-0164,Tre Fiori,Sossio Aruta,103,,normal,RSSSF
+2012-13-0155,La Fiorita,Federico Emmanuel Rinaldi,98,,normal,RSSSF
+2012-13-0155,Cosmos (San Marino),Andrea Lazzarini,94,,normal,RSSSF
+2012-13-0156,Tre Penne,Enrico Cibelli,67,,normal,RSSSF
+2012-13-0156,Murata,Cristian Protti,78,,normal,RSSSF
+2012-13-0156,Murata,Andrea Tellinai,96,,normal,RSSSF
+2012-13-0157,La Fiorita,Sossio Aruta,78,,normal,RSSSF
+2012-13-0157,Murata,Marco Casadei,90,1,normal,RSSSF
+2012-13-0159,Libertas,Marco Fantini,64,,normal,RSSSF
+2012-13-0159,Libertas,Gian Luca Morelli,83,,normal,RSSSF
+2012-13-0160,Tre Penne,Gabriele Cardini,12,,normal,RSSSF
+2012-13-0160,Tre Penne,Enrico Cibelli,60,,penalti,RSSSF
+2012-13-0161,Libertas,Gian Luca Morelli,81,,normal,RSSSF
+2012-13-0162,Tre Penne,Enrico Cibelli,82,,normal,RSSSF
+2012-13-0162,Tre Penne,Matteo Valli,89,,normal,RSSSF
+2012-13-0163,Tre Penne,Vladimir Mikhaylovskiy,76,,normal,RSSSF

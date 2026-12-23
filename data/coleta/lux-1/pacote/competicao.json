@@ -1,0 +1,16 @@
+{
+ "slug": "lux-1",
+ "nome": "Campeonato Luxemburguês",
+ "nome_curto": "Luxemburguês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "LUX",
+ "pais_nome": "Luxemburgo",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Luxemburguês",
+ "menu_painel": "Luxemburgo · 1ª divisão",
+ "do_painel": "do Campeonato Luxemburguês",
+ "o_painel": "o Campeonato Luxemburguês",
+ "observacao": "A 1ª divisão de Luxemburgo desde 1909/10 (Division Nationale; BGL Ligue desde 2007/08). Os 111 títulos da RSSSF, sem as temporadas não disputadas (1912/13 e 1940/41 a 1943/44) e sem a 2019/20 (abandonada sem campeão); até 1995/96 os jogos só têm o placar."
+}

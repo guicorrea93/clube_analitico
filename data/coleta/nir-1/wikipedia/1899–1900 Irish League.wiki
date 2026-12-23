@@ -1,0 +1,152 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1899–1900
+|dates= 2 September 1899 –<br>20 January 1900
+|champions= [[Belfast Celtic F.C.|Celtic]]<br />1st [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 27
+|goals= 95 
+|top_goalscorer=
+|biggest_home_win= [[Linfield F.C.|Linfield]] 5–0 [[Royal Scots F.C.|Royal Scots]]
+|biggest_away_win= [[Cliftonville F.C.|Cliftonville]] 0–4 [[Linfield F.C.|Linfield]]
+|highest_scoring= [[Glentoran F.C.|Glentoran]] 4–4 [[Linfield F.C.|Linfield]] 
+|prev_season= [[1898–99 Irish League|1898–99]]
+|next_season= [[1900–01 Irish League|1900–01]]
+}}
+
+The '''1899–1900 Irish League''' was the 10th edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Ireland|Irish]] [[association football|football]].
+
+The league comprised six teams, and [[Belfast Celtic F.C.|Celtic]] won the championship for the 1st time.
+
+==Season summary==
+The [[North Staffordshire Regiment F.C.|North Staffordshire Regiment]], who had competed in the league since the [[1896–97 Irish League|1896–97 season]], were unable to compete this season due to being deployed to South Africa. They were replaced by another British Army team, the [[Royal Scots F.C.|Royal Scots]]. However Royal Scots themselves had to resign from the league after seven games due to the regiment also being posted to South Africa to serve in the [[Second Boer War]]. Their remaining matches were left unplayed with no points awarded.<ref name=Graham>{{citebook|title=Football in Northern Ireland: A Statistical Record 1881-2005|author=Alex Graham|year=2005|page=17-18}}</ref>
+
+==Teams and locations==
+{{Location map+ |Greater Belfast |width=350 |float=right |caption=Location of teams in the 1899–1900 Irish League; all matches were played in Belfast |places=
+{{Location map~ |Greater Belfast |lat=54.59063 |long=-5.972700 |position=left|label=<small>[[Belfast Celtic F.C.|Celtic]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=right|label=<small>[[Cliftonville F.C.|Cliftonville]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.59285 |long=-5.945363 |position=top|label=<small>[[Lisburn Distillery F.C.|Distillery]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=<small>[[Glentoran F.C.|Glentoran]]</small>}}
+{{Location map~ |Greater Belfast |lat=54.57083 |long=-5.963302 |position=right|label=<small>[[Linfield F.C.|Linfield]]</small>}}
+{{Location map~ |Greater Belfast |mark=TransparentPlaceholder.png |marksize=1 |lat=54.69 |long=-6.18 |label={{nowrap|'''No home ground'''}} <small><br>{{nowrap|[[Royal Scots F.C.|Royal Scots]]}}</small>}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Belfast Celtic F.C.|Celtic]] || Belfast || [[Celtic Park, Belfast|Celtic Park]]
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || Belfast || Grosvenor Park
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || Balmoral
+|-
+| [[Royal Scots F.C.|Royal Scots]] || colspan=2|No home ground
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|winpoints=2
+|use_goal_ratio=y
+
+|team1=CEL|name_CEL=[[Belfast Celtic F.C.|Celtic]]
+|team2=LIN|pos_LIN=|name_LIN=[[Linfield F.C.|Linfield]]
+|team3=DIS|pos_DIS=|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|team4=CLI|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|team5=RSC|name_RSC=[[Royal Scots F.C.|Royal Scots]]{{efn|Royal Scots withdrew after seven games due to being posted to serve in the [[Second Boer War]]; their remaining fixtures were left unplayed with no points awarded}}
+|team6=GLE|name_GLE=[[Glentoran F.C.|Glentoran]]
+|win_CEL=6|draw_CEL=1|loss_CEL=2|gf_CEL=19|ga_CEL=11
+|win_LIN=4|draw_LIN=4|loss_LIN=1|gf_LIN=21|ga_LIN=10
+|win_DIS=4|draw_DIS=4|loss_DIS=2|gf_DIS=17|ga_DIS=13
+|win_CLI=3|draw_CLI=4|loss_CLI=3|gf_CLI=19|ga_CLI=22
+|win_RSC=2|draw_RSC=1|loss_RSC=4|gf_RSC=10|ga_RSC=17
+|win_GLE=0|draw_GLE=2|loss_GLE=7|gf_GLE=9|ga_GLE=22
+
+|status_CEL=C
+|col_C=green1|text_C=Champions
+|result1=C
+|col_R=red1|text_R=Withdrew
+|result5=R
+|update=complete|source=[https://www.rsssf.org/tablesn/nilhist.html rsssf.com]
+}}</onlyinclude>
+
+{{notelist}}
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CEL|team2=CLI|team3=DIS|team4=GLT|team5=LIN
+|team6=RSC
+
+|name_CEL=[[Belfast Celtic F.C.|Celtic]]
+|match_CEL_LIN=2–0
+|match_CEL_DIS=3–1
+|match_CEL_CLI=5–1
+|match_CEL_RSC=1–0
+|match_CEL_GLT=2–1
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_CEL=4–2
+|match_LIN_DIS=0–0
+|match_LIN_CLI=1–1
+|match_LIN_RSC=5–0
+|match_LIN_GLT=2–0
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_CEL=4–3
+|match_DIS_LIN=1–1
+|match_DIS_CLI=3–3
+|match_DIS_RSC=4–0
+|match_DIS_GLT=0–0
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_CEL=0–0
+|match_CLI_LIN=0–4
+|match_CLI_DIS=3–1
+|match_CLI_RSC=2–2
+|match_CLI_GLT=4–1
+
+|name_RSC=[[Royal Scots F.C.|Royal Scots]]
+|match_RSC_CEČ=–
+|match_RSC_LIN=–
+|match_RSC_DIS=0–2
+|match_RSC_CLI=4–1
+|match_RSC_GLT=–
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_CEL=0–1
+|match_GLT_LIN=4–4
+|match_GLT_DIS=0–1
+|match_GLT_CLI=1–4
+|match_GLT_RSC=2–4
+
+|match_RSC_CEL_note=Matches unplayed, no points awarded
+|match_RSC_LIN_note=RSC_CEL
+|match_RSC_GLT_note=RSC_CEL
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1899–1900 in Irish association football}}
+{{1899–1900 in European football (UEFA)}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:Irish League 1899-1900}}
+[[Category:NIFL Premiership seasons|1899-1900]]
+[[Category:1899–1900 in domestic association football leagues]]
+[[Category:1899–1900 in Irish association football|Lea]]

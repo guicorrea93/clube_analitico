@@ -1,0 +1,16 @@
+{
+ "slug": "wal-1",
+ "nome": "Campeonato Galês",
+ "nome_curto": "Galês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "WAL",
+ "pais_nome": "País de Gales",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Galês",
+ "menu_painel": "País de Gales · 1ª divisão",
+ "do_painel": "do Campeonato Galês",
+ "o_painel": "o Campeonato Galês",
+ "observacao": "A liga nacional do País de Gales desde 1992/93: League of Wales (até 2001/02), Welsh Premier League (2002/03 a 2018/19) e Cymru Premier (desde 2019/20). Os 34 títulos da RSSSF; desde 2010/11, a fase regular e o split (grupo do título e grupo de rebaixamento, com os pontos acumulados), sem os play-offs de vaga europeia."
+}

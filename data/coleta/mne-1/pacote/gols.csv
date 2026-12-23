@@ -1,0 +1,417 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2006-07-0001,Grbalj,Victor Agboh,47,,normal,RSSSF
+2006-07-0001,Grbalj,Goran Burzanović,83,,normal,RSSSF
+2006-07-0001,Grbalj,Dušan Ivanović,86,,normal,RSSSF
+2006-07-0002,Zeta,Bojan Ivanović,2,,normal,RSSSF
+2006-07-0003,Mogren,Nemanja Vukašinović,20,,normal,RSSSF
+2006-07-0003,Dečić,Edin Lekić,14,,normal,RSSSF
+2006-07-0004,OFK Titograd,Mirza Ljumić,16,,normal,RSSSF
+2006-07-0004,OFK Titograd,Mirza Ljumić,80,,normal,RSSSF
+2006-07-0004,Berane,Admir Adrović,90,,normal,RSSSF
+2006-07-0005,Budućnost Podgorica,Ivan Čarapić,6,,normal,RSSSF
+2006-07-0005,Budućnost Podgorica,Igor Burzanović,90,,penalti,RSSSF
+2006-07-0006,Sutjeska Nikšić,Mehmed Divanović,38,,normal,RSSSF
+2006-07-0006,Petrovac,Marko Nenezić,47,,contra,RSSSF
+2006-07-0007,Berane,Lalević,30,,normal,RSSSF
+2006-07-0008,Budućnost Podgorica,Perišić,36,,normal,RSSSF
+2006-07-0008,Budućnost Podgorica,Delić,64,,normal,RSSSF
+2006-07-0008,Budućnost Podgorica,Balša Božović,83,,normal,RSSSF
+2006-07-0009,Grbalj,Dragan Bošković,46,,normal,RSSSF
+2006-07-0009,Grbalj,Dragan Bošković,52,,normal,RSSSF
+2006-07-0009,Grbalj,Dragan Bošković,55,,normal,RSSSF
+2006-07-0010,Kom,Novović,50,,normal,RSSSF
+2006-07-0010,Kom,B. Brnović,60,,normal,RSSSF
+2006-07-0010,Kom,Tomić,64,,normal,RSSSF
+2006-07-0010,Petrovac,Divanović,84,,normal,RSSSF
+2006-07-0012,Zeta,Ćetković,16,,normal,RSSSF
+2006-07-0012,Zeta,Korać,62,,normal,RSSSF
+2006-07-0012,Zeta,Šćepanović,75,,normal,RSSSF
+2006-07-0012,Zeta,Nikić,88,,penalti,RSSSF
+2006-07-0012,Jedinstvo Bijelo Polje,Madžgalj,28,,normal,RSSSF
+2006-07-0012,Jedinstvo Bijelo Polje,Drašković,54,,normal,RSSSF
+2006-07-0015,Kom,Maraš,5,,normal,RSSSF
+2006-07-0015,Berane,Lalević,47,,normal,RSSSF
+2006-07-0017,Rudar Pljevlja,Čakar,73,,penalti,RSSSF
+2006-07-0017,Zeta,A. Kaluderović,3,,normal,RSSSF
+2006-07-0017,Zeta,Ćetković,12,,normal,RSSSF
+2006-07-0018,Sutjeska Nikšić,Ćiraković,42,,normal,RSSSF
+2006-07-0019,Dečić,Popović,85,,penalti,RSSSF
+2006-07-0019,Grbalj,Đuković,50,,normal,RSSSF
+2006-07-0020,Jedinstvo Bijelo Polje,R. Vukotić,65,,normal,RSSSF
+2006-07-0021,Mogren,Vukašinović,48,,normal,RSSSF
+2006-07-0022,Sutjeska Nikšić,Milenko Nerić,8,,normal,RSSSF
+2006-07-0023,Petrovac,Mihailović,16,,normal,RSSSF
+2006-07-0025,Budućnost Podgorica,Sekulić,11,,normal,RSSSF
+2006-07-0025,Budućnost Podgorica,Sekulić,14,,normal,RSSSF
+2006-07-0025,Budućnost Podgorica,Sekulić,75,,normal,RSSSF
+2006-07-0026,Grbalj,Radulović,15,,contra,RSSSF
+2006-07-0026,Grbalj,Bošković,45,,normal,RSSSF
+2006-07-0026,Zeta,Sadžakov,13,,contra,RSSSF
+2006-07-0027,Jedinstvo Bijelo Polje,Vukotić,40,,normal,RSSSF
+2006-07-0027,Mogren,Vukašinović,60,,normal,RSSSF
+2006-07-0028,Kom,Vukčević,36,,normal,RSSSF
+2006-07-0028,OFK Titograd,Lučić,45,,penalti,RSSSF
+2006-07-0028,OFK Titograd,Lučić,66,,penalti,RSSSF
+2006-07-0029,Rudar Pljevlja,Čakar,18,,penalti,RSSSF
+2006-07-0030,Sutjeska Nikšić,Međedović,25,,normal,RSSSF
+2006-07-0031,Budućnost Podgorica,Sekulić,21,,normal,RSSSF
+2006-07-0031,Budućnost Podgorica,Burzanović,75,,normal,RSSSF
+2006-07-0032,Zeta,Korać,4,,normal,RSSSF
+2006-07-0032,Zeta,Korać,15,,normal,RSSSF
+2006-07-0032,Zeta,Stjepanović,25,,normal,RSSSF
+2006-07-0032,Zeta,Tumbasović,64,,normal,RSSSF
+2006-07-0033,Mogren,Vukašinović,12,,normal,RSSSF
+2006-07-0033,Mogren,Vukašinović,27,,normal,RSSSF
+2006-07-0033,Mogren,Gušić,83,,normal,RSSSF
+2006-07-0033,Rudar Pljevlja,Čakar,25,,penalti,RSSSF
+2006-07-0034,OFK Titograd,Čađenović,40,,normal,RSSSF
+2006-07-0034,OFK Titograd,Čađenović,55,,normal,RSSSF
+2006-07-0034,OFK Titograd,Bukilić,72,,normal,RSSSF
+2006-07-0035,Grbalj,Miljan Radović,37,,normal,RSSSF
+2006-07-0035,Grbalj,Miljan Radović,79,,normal,RSSSF
+2006-07-0037,Budućnost Podgorica,Igor Burzanović,69,,normal,RSSSF
+2006-07-0038,Grbalj,Bošković,82,,normal,RSSSF
+2006-07-0039,Jedinstvo Bijelo Polje,Vukotić,15,,normal,RSSSF
+2006-07-0039,Jedinstvo Bijelo Polje,Kaljević,64,,normal,RSSSF
+2006-07-0039,Sutjeska Nikšić,Janjušević,56,,penalti,RSSSF
+2006-07-0039,Sutjeska Nikšić,Radović,75,,normal,RSSSF
+2006-07-0040,Dečić,Lekić,55,,penalti,RSSSF
+2006-07-0041,Rudar Pljevlja,Vuković,26,,normal,RSSSF
+2006-07-0041,Rudar Pljevlja,Čakar,37,,penalti,RSSSF
+2006-07-0041,Rudar Pljevlja,Minić,75,,normal,RSSSF
+2006-07-0041,Rudar Pljevlja,Bojović,85,,normal,RSSSF
+2006-07-0042,Zeta,Korać,76,,normal,RSSSF
+2006-07-0042,Zeta,Ćetković,90,,normal,RSSSF
+2006-07-0042,Petrovac,Divanović,45,,normal,RSSSF
+2006-07-0043,Berane,Lalević,70,,normal,RSSSF
+2006-07-0043,Zeta,Stjepanović,39,,normal,RSSSF
+2006-07-0043,Zeta,Korać,49,,normal,RSSSF
+2006-07-0043,Zeta,Đurović,52,,normal,RSSSF
+2006-07-0043,Zeta,Nikić,74,,normal,RSSSF
+2006-07-0045,Kom,N.Vukčević,56,,penalti,RSSSF
+2006-07-0045,Kom,N.Vukčević,68,,penalti,RSSSF
+2006-07-0045,Kom,Golubović,60,,normal,RSSSF
+2006-07-0045,Kom,Vučinić,90,,normal,RSSSF
+2006-07-0045,Jedinstvo Bijelo Polje,Čindrak,50,,normal,RSSSF
+2006-07-0046,Mogren,Gušić,44,,normal,RSSSF
+2006-07-0046,Grbalj,Agbo,68,,normal,RSSSF
+2006-07-0047,Budućnost Podgorica,Burzanović,11,,normal,RSSSF
+2006-07-0047,Budućnost Podgorica,Burzanović,41,,normal,RSSSF
+2006-07-0047,Budućnost Podgorica,Delić,90,,normal,RSSSF
+2006-07-0048,Sutjeska Nikšić,Nerić,34,,normal,RSSSF
+2006-07-0049,Budućnost Podgorica,Igor Burzanović,31,,normal,RSSSF
+2006-07-0050,OFK Titograd,Ljumić,43,,normal,RSSSF
+2006-07-0051,Jedinstvo Bijelo Polje,Čindrak,54,,normal,RSSSF
+2006-07-0052,Petrovac,Zvicer,71,,normal,RSSSF
+2006-07-0053,Rudar Pljevlja,Čakar,25,,penalti,RSSSF
+2006-07-0053,Rudar Pljevlja,Minić,32,,normal,RSSSF
+2006-07-0053,Kom,N.Vukčević,69,,normal,RSSSF
+2006-07-0054,Zeta,A.Kaluđerović,8,,normal,RSSSF
+2006-07-0054,Zeta,A.Kaluđerović,13,,normal,RSSSF
+2006-07-0054,Zeta,Stjepanović,24,,normal,RSSSF
+2006-07-0054,Zeta,Stjepanović,32,,normal,RSSSF
+2006-07-0055,Dečić,Radović,26,,normal,RSSSF
+2006-07-0055,Dečić,Raković,76,,normal,RSSSF
+2006-07-0055,Berane,Leposavić,9,,normal,RSSSF
+2006-07-0055,Berane,D.Ćulafić,23,,normal,RSSSF
+2006-07-0056,Jedinstvo Bijelo Polje,Čindrak,48,,normal,RSSSF
+2006-07-0056,Rudar Pljevlja,Nestorović,39,,normal,RSSSF
+2006-07-0057,Kom,Novović,75,,normal,RSSSF
+2006-07-0057,Budućnost Podgorica,Milić,3,,normal,RSSSF
+2006-07-0058,Mogren,Gušić,50,,normal,RSSSF
+2006-07-0058,Petrovac,Bojić,46,,normal,RSSSF
+2006-07-0058,Petrovac,Dragićević,72,,normal,RSSSF
+2006-07-0059,OFK Titograd,Lučić,6,,normal,RSSSF
+2006-07-0059,Zeta,Radulović,29,,normal,RSSSF
+2006-07-0061,Berane,Lalević,37,,normal,RSSSF
+2006-07-0061,Berane,Drndar,59,,normal,RSSSF
+2006-07-0062,Budućnost Podgorica,Raičević,16,,normal,RSSSF
+2006-07-0062,Budućnost Podgorica,Čarapić,18,,normal,RSSSF
+2006-07-0062,Budućnost Podgorica,Vujović,45,,penalti,RSSSF
+2006-07-0062,Budućnost Podgorica,Milić,52,,normal,RSSSF
+2006-07-0063,Kom,Vukčević,70,,penalti,RSSSF
+2006-07-0064,Petrovac,Divanović,59,,normal,RSSSF
+2006-07-0064,Petrovac,Jablan,90,2,normal,RSSSF
+2006-07-0064,OFK Titograd,Čađenović,74,,normal,RSSSF
+2006-07-0065,Rudar Pljevlja,Čakar,49,,normal,RSSSF
+2006-07-0065,Rudar Pljevlja,Damjanović,60,,normal,RSSSF
+2006-07-0065,Rudar Pljevlja,Minić,81,,normal,RSSSF
+2006-07-0066,Zeta,Korać,74,,penalti,RSSSF
+2006-07-0067,Berane,Lutovac,16,,normal,RSSSF
+2006-07-0067,Berane,Lutovac,29,,normal,RSSSF
+2006-07-0067,Berane,Drndar,59,,normal,RSSSF
+2006-07-0067,OFK Titograd,Lučić,72,,penalti,RSSSF
+2006-07-0068,Budućnost Podgorica,Burzanović,9,,normal,RSSSF
+2006-07-0071,Petrovac,Jablan,19,,normal,RSSSF
+2006-07-0072,Zeta,Radulović,5,,normal,RSSSF
+2006-07-0073,Budućnost Podgorica,Burzanović,9,,normal,RSSSF
+2006-07-0073,Budućnost Podgorica,Burzanović,10,,normal,RSSSF
+2006-07-0073,Budućnost Podgorica,B.Božović,71,,normal,RSSSF
+2006-07-0073,Dečić,A.Camaj,47,,normal,RSSSF
+2006-07-0073,Dečić,A.Camaj,80,,normal,RSSSF
+2006-07-0074,Zeta,Ivanović,30,,normal,RSSSF
+2006-07-0074,Zeta,Korać,49,,penalti,RSSSF
+2006-07-0074,Zeta,Korać,59,,penalti,RSSSF
+2006-07-0077,Rudar Pljevlja,Čakar,83,,penalti,RSSSF
+2006-07-0078,Sutjeska Nikšić,Ćuzović,36,,normal,RSSSF
+2006-07-0079,Berane,Drndar,89,,normal,RSSSF
+2006-07-0079,Kom,Vučinić,53,,normal,RSSSF
+2006-07-0080,Dečić,Camaj,18,,normal,RSSSF
+2006-07-0080,Dečić,E.Đoković,70,,normal,RSSSF
+2006-07-0080,Dečić,H.Đoković,77,,normal,RSSSF
+2006-07-0081,Grbalj,Đalac,84,,normal,RSSSF
+2006-07-0081,Budućnost Podgorica,Đurišić,6,,normal,RSSSF
+2006-07-0081,Budućnost Podgorica,Đurišić,18,,normal,RSSSF
+2006-07-0082,Mogren,Gušić,37,,normal,RSSSF
+2006-07-0084,Zeta,Stjepanović,5,,normal,RSSSF
+2006-07-0084,Zeta,Stjepanović,64,,normal,RSSSF
+2006-07-0086,Grbalj,Radović,23,,penalti,RSSSF
+2006-07-0086,Grbalj,Radović,83,,penalti,RSSSF
+2006-07-0086,Dečić,Ljumović,73,,normal,RSSSF
+2006-07-0087,Jedinstvo Bijelo Polje,Janković,26,,normal,RSSSF
+2006-07-0087,Berane,Drndar,34,,normal,RSSSF
+2006-07-0087,Berane,Drndar,57,,normal,RSSSF
+2006-07-0089,Rudar Pljevlja,Čakar,26,,penalti,RSSSF
+2006-07-0089,Rudar Pljevlja,Karadžić,60,,normal,RSSSF
+2006-07-0090,Sutjeska Nikšić,Karadžić,12,,normal,RSSSF
+2006-07-0090,Sutjeska Nikšić,Bubanja,42,,normal,RSSSF
+2006-07-0090,Sutjeska Nikšić,Međedović,44,,normal,RSSSF
+2006-07-0090,OFK Titograd,Tomić,8,,normal,RSSSF
+2006-07-0090,OFK Titograd,Vujačić,16,,contra,RSSSF
+2006-07-0090,OFK Titograd,Ljumić,38,,normal,RSSSF
+2006-07-0090,OFK Titograd,Bukilić,88,,normal,RSSSF
+2006-07-0090,OFK Titograd,Bukilić,90,,normal,RSSSF
+2006-07-0092,Dečić,Albino Camaj,55,,normal,RSSSF
+2006-07-0093,Mogren,Delić,30,,penalti,RSSSF
+2006-07-0093,Jedinstvo Bijelo Polje,Madžgalj,27,,normal,RSSSF
+2006-07-0095,Petrovac,Nikola Mihailović,75,,normal,RSSSF
+2006-07-0095,Budućnost Podgorica,Milan Đurišić,33,,normal,RSSSF
+2006-07-0096,Zeta,Žarko Korać,75,,normal,RSSSF
+2006-07-0097,Budućnost Podgorica,Čarapić,6,,normal,RSSSF
+2006-07-0097,Budućnost Podgorica,Sekulić,32,,normal,RSSSF
+2006-07-0097,Budućnost Podgorica,Burzanović,48,,penalti,RSSSF
+2006-07-0097,Budućnost Podgorica,Burzanović,50,,normal,RSSSF
+2006-07-0100,Kom,Brnović,72,,penalti,RSSSF
+2006-07-0101,Rudar Pljevlja,Sekulić,66,,penalti,RSSSF
+2006-07-0102,Zeta,Ćetković,46,,normal,RSSSF
+2006-07-0102,Zeta,Radulović,76,,normal,RSSSF
+2006-07-0103,Berane,Đukić,37,,normal,RSSSF
+2006-07-0103,Berane,Drndar,59,,normal,RSSSF
+2006-07-0104,Dečić,Ajković,40,,normal,RSSSF
+2006-07-0104,Dečić,A.Camaj,63,,normal,RSSSF
+2006-07-0104,Kom,Vuković,33,,normal,RSSSF
+2006-07-0104,Kom,Vuković,70,,normal,RSSSF
+2006-07-0105,Mogren,Đukić,36,,normal,RSSSF
+2006-07-0106,OFK Titograd,Šćepanović,72,,normal,RSSSF
+2006-07-0107,Petrovac,Zvicer,48,,normal,RSSSF
+2006-07-0108,Sutjeska Nikšić,Radović,65,,normal,RSSSF
+2006-07-0109,Budućnost Podgorica,D.Milić,11,,normal,RSSSF
+2006-07-0109,Budućnost Podgorica,Sekulić,42,,normal,RSSSF
+2006-07-0109,Budućnost Podgorica,Đurišić,74,,normal,RSSSF
+2006-07-0109,Budućnost Podgorica,Čarapić,90,2,normal,RSSSF
+2006-07-0109,OFK Titograd,Šćepanović,52,,normal,RSSSF
+2006-07-0109,OFK Titograd,Šćepanović,85,,normal,RSSSF
+2006-07-0109,OFK Titograd,Vukićević,83,,normal,RSSSF
+2006-07-0110,Grbalj,Pejović,74,,normal,RSSSF
+2006-07-0111,Jedinstvo Bijelo Polje,Radisavljević,73,,normal,RSSSF
+2006-07-0112,Dečić,A.Camaj,54,,normal,RSSSF
+2006-07-0113,Rudar Pljevlja,Čakar,3,,normal,RSSSF
+2006-07-0113,Rudar Pljevlja,Minić,19,,normal,RSSSF
+2006-07-0116,Dečić,Jovanović,27,,normal,RSSSF
+2006-07-0116,Jedinstvo Bijelo Polje,Čindrak,7,,normal,RSSSF
+2006-07-0117,Kom,Vlahović,45,,normal,RSSSF
+2006-07-0117,Kom,Vlahović,56,,normal,RSSSF
+2006-07-0118,Mogren,Mešter,55,,normal,RSSSF
+2006-07-0118,Zeta,Korać,69,,normal,RSSSF
+2006-07-0119,OFK Titograd,Đukić,27,,normal,RSSSF
+2006-07-0119,OFK Titograd,Ljumić,71,,normal,RSSSF
+2006-07-0121,Berane,Adrović,68,,normal,RSSSF
+2006-07-0121,Berane,Aković,79,,normal,RSSSF
+2006-07-0122,Budućnost Podgorica,Perišić,40,,normal,RSSSF
+2006-07-0122,Budućnost Podgorica,Čarapić,58,,normal,RSSSF
+2006-07-0123,Grbalj,Bošković,27,,normal,RSSSF
+2006-07-0124,Mogren,Vukašinović,31,,normal,RSSSF
+2006-07-0124,Mogren,Zec,50,,normal,RSSSF
+2006-07-0125,Rudar Pljevlja,Vraneš,66,,normal,RSSSF
+2006-07-0125,Rudar Pljevlja,Čakar,67,,normal,RSSSF
+2006-07-0125,Rudar Pljevlja,Minić,90,,normal,RSSSF
+2006-07-0126,Zeta,Korać,14,,normal,RSSSF
+2006-07-0126,Zeta,Knežević,63,,normal,RSSSF
+2006-07-0126,Zeta,Tumbasević,90,2,normal,RSSSF
+2006-07-0127,Dečić,A.Camaj,85,,normal,RSSSF
+2006-07-0127,Rudar Pljevlja,Popović,21,,contra,RSSSF
+2006-07-0127,Rudar Pljevlja,Minić,78,,normal,RSSSF
+2006-07-0127,Rudar Pljevlja,Duraković,88,,normal,RSSSF
+2006-07-0129,Kom,Lakić,90,4,normal,RSSSF
+2006-07-0130,Mogren,Radović,40,,normal,RSSSF
+2006-07-0130,Mogren,Zec,69,,normal,RSSSF
+2006-07-0130,Mogren,Nikezić,89,,normal,RSSSF
+2006-07-0132,Zeta,Stjepanović,53,,normal,RSSSF
+2006-07-0132,Zeta,B.Ivanović,81,,normal,RSSSF
+2006-07-0133,Budućnost Podgorica,D.Milić,88,,normal,RSSSF
+2006-07-0133,Jedinstvo Bijelo Polje,Babača,63,,normal,RSSSF
+2006-07-0134,Grbalj,Agbo,51,,normal,RSSSF
+2006-07-0134,Grbalj,Agbo,80,,normal,RSSSF
+2006-07-0135,OFK Titograd,Šćepanović,19,,normal,RSSSF
+2006-07-0135,OFK Titograd,Đukić,90,5,normal,RSSSF
+2006-07-0135,Mogren,Zec,39,,normal,RSSSF
+2006-07-0135,Mogren,Zec,65,,normal,RSSSF
+2006-07-0136,Petrovac,Zvicer,73,,normal,RSSSF
+2006-07-0136,Petrovac,Zvicer,90,2,normal,RSSSF
+2006-07-0136,Kom,Vukčević,81,,penalti,RSSSF
+2006-07-0136,Kom,Vukčević,84,,penalti,RSSSF
+2006-07-0136,Kom,Tomić,88,,normal,RSSSF
+2006-07-0137,Rudar Pljevlja,Minić,70,,normal,RSSSF
+2006-07-0137,Berane,B.Cimbaljević,85,,normal,RSSSF
+2006-07-0138,Zeta,Tumbasević,28,,normal,RSSSF
+2006-07-0138,Zeta,Stjepanović,86,,normal,RSSSF
+2006-07-0139,Berane,Đukić,75,,normal,RSSSF
+2006-07-0139,Grbalj,Tonković,36,,normal,RSSSF
+2006-07-0139,Grbalj,Bošković,39,,normal,RSSSF
+2006-07-0139,Grbalj,Nedović,66,,normal,RSSSF
+2006-07-0141,Jedinstvo Bijelo Polje,Vukotić,70,,normal,RSSSF
+2006-07-0142,Kom,Tiodorović,6,,normal,RSSSF
+2006-07-0142,Kom,Vukčević,48,,normal,RSSSF
+2006-07-0143,Sutjeska Nikšić,Kalezić,45,,normal,RSSSF
+2006-07-0144,Budućnost Podgorica,Đurišić,43,,normal,RSSSF
+2006-07-0145,Grbalj,Bošković,17,,normal,RSSSF
+2006-07-0145,Grbalj,Tonković,41,,normal,RSSSF
+2006-07-0145,Grbalj,Popović,72,,normal,RSSSF
+2006-07-0145,Dečić,Đoković,70,,normal,RSSSF
+2006-07-0146,Mogren,Vukašinović,30,,normal,RSSSF
+2006-07-0146,Mogren,Zec,72,,normal,RSSSF
+2006-07-0147,OFK Titograd,Pavićević,61,,normal,RSSSF
+2006-07-0147,Sutjeska Nikšić,Kasalica,48,,normal,RSSSF
+2006-07-0148,Petrovac,Divanović,50,,normal,RSSSF
+2006-07-0148,Petrovac,Divanović,75,,normal,RSSSF
+2006-07-0148,Berane,Đukić,65,,normal,RSSSF
+2006-07-0150,Zeta,Korać,9,,normal,RSSSF
+2006-07-0150,Zeta,B.Ivanović,26,,normal,RSSSF
+2006-07-0150,Zeta,Knežević,69,,normal,RSSSF
+2006-07-0150,Zeta,Ćetković,71,,normal,RSSSF
+2006-07-0150,Zeta,Ćetković,90,,normal,RSSSF
+2006-07-0150,Jedinstvo Bijelo Polje,Mekić,42,,normal,RSSSF
+2006-07-0151,Berane,Đukić,86,,normal,RSSSF
+2006-07-0151,OFK Titograd,Krstović,23,,normal,RSSSF
+2006-07-0151,OFK Titograd,Krstović,53,,normal,RSSSF
+2006-07-0151,OFK Titograd,Šćepanović,67,,normal,RSSSF
+2006-07-0152,Budućnost Podgorica,B.Milić,17,,normal,RSSSF
+2006-07-0152,Budućnost Podgorica,Vujović,34,,penalti,RSSSF
+2006-07-0152,Budućnost Podgorica,Đurišić,45,,normal,RSSSF
+2006-07-0152,Budućnost Podgorica,Mugoša,89,,penalti,RSSSF
+2006-07-0152,Budućnost Podgorica,Sekulić,90,3,normal,RSSSF
+2006-07-0152,Grbalj,Agbo,44,,normal,RSSSF
+2006-07-0153,Dečić,A.Camaj,31,,normal,RSSSF
+2006-07-0153,Petrovac,Vukotić,10,,normal,RSSSF
+2006-07-0155,Sutjeska Nikšić,Međedović,51,,penalti,RSSSF
+2006-07-0155,Mogren,Zec,9,,normal,RSSSF
+2006-07-0155,Mogren,Vukašinović,84,,normal,RSSSF
+2006-07-0156,Zeta,Ćetković,34,,normal,RSSSF
+2006-07-0157,Grbalj,Bošković,78,,penalti,RSSSF
+2006-07-0157,Grbalj,Kocić,86,,normal,RSSSF
+2006-07-0157,Zeta,Stjepanović,37,,normal,RSSSF
+2006-07-0157,Zeta,Ćetković,54,,normal,RSSSF
+2006-07-0157,Zeta,Knežević,65,,normal,RSSSF
+2006-07-0158,Sutjeska Nikšić,Marić,31,,normal,RSSSF
+2006-07-0160,OFK Titograd,Krstović,76,,normal,RSSSF
+2006-07-0160,OFK Titograd,Ljumović,90,2,penalti,RSSSF
+2006-07-0160,Dečić,A.Camaj,13,,normal,RSSSF
+2006-07-0160,Dečić,A.Camaj,90,3,penalti,RSSSF
+2006-07-0160,Dečić,Đoković,45,,normal,RSSSF
+2006-07-0160,Dečić,Pelević,58,,normal,RSSSF
+2006-07-0161,Budućnost Podgorica,Milić,27,,normal,RSSSF
+2006-07-0161,Budućnost Podgorica,Vujović,69,,normal,RSSSF
+2006-07-0162,Rudar Pljevlja,Lukovac,73,,normal,RSSSF
+2006-07-0162,Rudar Pljevlja,Čakar,89,,normal,RSSSF
+2006-07-0162,Jedinstvo Bijelo Polje,Babača,74,,normal,RSSSF
+2006-07-0163,Berane,Bajović,73,,normal,RSSSF
+2006-07-0164,Budućnost Podgorica,Sekulić,64,,normal,RSSSF
+2006-07-0164,Budućnost Podgorica,Đurišić,66,,normal,RSSSF
+2006-07-0165,Dečić,A.Camaj,22,,normal,RSSSF
+2006-07-0165,Dečić,Ljumović,53,,normal,RSSSF
+2006-07-0166,Jedinstvo Bijelo Polje,Stefanović,42,,normal,RSSSF
+2006-07-0166,Jedinstvo Bijelo Polje,Stefanović,90,1,normal,RSSSF
+2006-07-0166,Sutjeska Nikšić,Kalezić,36,,normal,RSSSF
+2006-07-0166,Sutjeska Nikšić,Nerić,75,,normal,RSSSF
+2006-07-0167,Grbalj,Bošković,83,,normal,RSSSF
+2006-07-0167,Grbalj,Pejović,90,,normal,RSSSF
+2006-07-0168,Zeta,Radulović,45,3,normal,RSSSF
+2006-07-0168,Zeta,Stjepanović,47,,normal,RSSSF
+2006-07-0168,Zeta,Boljević,51,,normal,RSSSF
+2006-07-0168,Zeta,Korać,70,,normal,RSSSF
+2006-07-0169,Grbalj,Bošković,22,,penalti,RSSSF
+2006-07-0169,Grbalj,Ivanišević,90,2,normal,RSSSF
+2006-07-0170,Kom,Tiodorović,54,,normal,RSSSF
+2006-07-0171,Zeta,Knežević,57,,normal,RSSSF
+2006-07-0171,Zeta,Korać,63,,normal,RSSSF
+2006-07-0171,Zeta,Stjepanović,70,,penalti,RSSSF
+2006-07-0171,Zeta,Nikić,90,4,normal,RSSSF
+2006-07-0172,Petrovac,Zvicer,32,,normal,RSSSF
+2006-07-0172,Petrovac,Dragićević,90,,normal,RSSSF
+2006-07-0173,Sutjeska Nikšić,Međedović,60,,penalti,RSSSF
+2006-07-0173,Sutjeska Nikšić,Kasalica,81,,normal,RSSSF
+2006-07-0175,Budućnost Podgorica,Đurišić,64,,normal,RSSSF
+2006-07-0175,Budućnost Podgorica,Raičević,79,,normal,RSSSF
+2006-07-0176,Dečić,Ljumović,32,,normal,RSSSF
+2006-07-0176,Dečić,Ljumović,64,,normal,RSSSF
+2006-07-0176,Sutjeska Nikšić,Marić,15,,normal,RSSSF
+2006-07-0177,Grbalj,Ivanović,68,,normal,RSSSF
+2006-07-0177,Grbalj,Nedović,89,,normal,RSSSF
+2006-07-0178,Jedinstvo Bijelo Polje,Edis Ćindrak,80,,normal,RSSSF
+2006-07-0178,Jedinstvo Bijelo Polje,Franca,88,,normal,RSSSF
+2006-07-0179,Rudar Pljevlja,Čakar,45,,normal,RSSSF
+2006-07-0179,Rudar Pljevlja,Čakar,81,,normal,RSSSF
+2006-07-0179,Rudar Pljevlja,Karadžić,73,,normal,RSSSF
+2006-07-0179,OFK Titograd,Bukilić,83,,normal,RSSSF
+2006-07-0180,Zeta,Boljević,55,,normal,RSSSF
+2006-07-0181,Berane,Lalević,87,,normal,RSSSF
+2006-07-0181,Dečić,A.Camaj,45,,normal,RSSSF
+2006-07-0181,Dečić,A.Camaj,75,,normal,RSSSF
+2006-07-0183,Mogren,Mikijelj,9,,normal,RSSSF
+2006-07-0183,Rudar Pljevlja,Lukovac,56,,normal,RSSSF
+2006-07-0183,Rudar Pljevlja,J.Reljić,90,,normal,RSSSF
+2006-07-0184,OFK Titograd,Ljumović,44,,penalti,RSSSF
+2006-07-0184,OFK Titograd,Vukićević,46,,normal,RSSSF
+2006-07-0185,Petrovac,Marčić,6,,penalti,RSSSF
+2006-07-0185,Petrovac,Nenezić,41,,normal,RSSSF
+2006-07-0186,Sutjeska Nikšić,Marić,58,,normal,RSSSF
+2006-07-0186,Budućnost Podgorica,Mugoša,84,,normal,RSSSF
+2006-07-0187,Budućnost Podgorica,Delić,16,,normal,RSSSF
+2006-07-0187,Budućnost Podgorica,Delić,51,,normal,RSSSF
+2006-07-0187,Budućnost Podgorica,Raičević,78,,normal,RSSSF
+2006-07-0188,Mogren,Zec,33,,normal,RSSSF
+2006-07-0189,Jedinstvo Bijelo Polje,Radisavljević,68,,normal,RSSSF
+2006-07-0189,Jedinstvo Bijelo Polje,Radisavljević,77,,normal,RSSSF
+2006-07-0189,Jedinstvo Bijelo Polje,Mekić,83,,normal,RSSSF
+2006-07-0191,Rudar Pljevlja,Čakar,48,,normal,RSSSF
+2006-07-0191,Rudar Pljevlja,Čakar,58,,normal,RSSSF
+2006-07-0191,Rudar Pljevlja,Čakar,85,,normal,RSSSF
+2006-07-0192,Zeta,Knežević,14,,normal,RSSSF
+2006-07-0192,Zeta,Korać,58,,normal,RSSSF
+2006-07-0193,Zeta,Korać,26,,normal,RSSSF
+2006-07-0193,Zeta,Peličić,88,,normal,RSSSF
+2006-07-0194,Budućnost Podgorica,B.Milić,37,,normal,RSSSF
+2006-07-0195,Kom,Tiodorović,37,,normal,RSSSF
+2006-07-0195,Kom,Novović,85,,normal,RSSSF
+2006-07-0195,Grbalj,Đalac,48,,normal,RSSSF
+2006-07-0195,Grbalj,Videkanić,68,,normal,RSSSF
+2006-07-0196,Mogren,Vukašinović,37,,normal,RSSSF
+2006-07-0196,Mogren,Vukašinović,41,,normal,RSSSF
+2006-07-0197,OFK Titograd,Tomić,13,,normal,RSSSF
+2006-07-0197,Jedinstvo Bijelo Polje,Vukotić,36,,normal,RSSSF
+2006-07-0198,Sutjeska Nikšić,Kalezić,35,,normal,RSSSF
+2006-07-0198,Sutjeska Nikšić,Radović,73,,normal,RSSSF
+2006-07-0198,Rudar Pljevlja,Damjanović,56,,normal,RSSSF
+2007-08-0001,Dečić,Lekić,85,,normal,RSSSF
+2007-08-0001,Mogren,Zec,43,,normal,RSSSF
+2007-08-0002,Grbalj,Djalac,81,,normal,RSSSF
+2007-08-0002,Zeta,Ivanović,11,,normal,RSSSF
+2007-08-0002,Zeta,Colakovic,13,,normal,RSSSF
+2007-08-0003,Lovćen,Jablan,54,,normal,RSSSF
+2007-08-0003,Lovćen,Cetkovic,81,,normal,RSSSF
+2007-08-0003,Petrovac,Burzanovic,62,,normal,RSSSF
+2007-08-0003,Petrovac,Burzanovic,78,,normal,RSSSF
+2007-08-0004,Kom,Lumic,82,,normal,RSSSF
+2007-08-0004,Kom,Tomić,90,,normal,RSSSF
+2007-08-0006,Sutjeska Nikšić,Marko Kasalica,23,,normal,RSSSF
+2007-08-0006,Budućnost Podgorica,Milan Djurisic,7,,normal,RSSSF

@@ -1,0 +1,16 @@
+{
+ "slug": "mne-1",
+ "nome": "Campeonato Montenegrino",
+ "nome_curto": "Montenegrino",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "MNE",
+ "pais_nome": "Montenegro",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Montenegrino",
+ "menu_painel": "Montenegro · 1ª divisão",
+ "do_painel": "do Campeonato Montenegrino",
+ "o_painel": "o Campeonato Montenegrino",
+ "observacao": "A Prva CFL de Montenegro independente, desde 2006/07. A liga da república na Iugoslávia era regional (a liga nacional da época é a iugoslava), e de 1992/93 a 2005/06 os clubes montenegrinos jogaram a liga da Sérvia e Montenegro (no Campeonato Sérvio)."
+}

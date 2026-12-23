@@ -1,0 +1,16 @@
+{
+ "slug": "urs-1",
+ "nome": "Campeonato Soviético",
+ "nome_curto": "Soviético",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "URS",
+ "pais_nome": "União Soviética",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Soviético",
+ "menu_painel": "União Soviética · 1ª divisão",
+ "do_painel": "do Campeonato Soviético",
+ "o_painel": "o Campeonato Soviético",
+ "observacao": "Campeonato da União Soviética de 1936 a 1991: o Grupo A (1936 a 1940, com duas temporadas em 1936), o Primeiro Grupo (1945 a 1949), a Classe A (1950 a 1969) e a Liga Superior (1970 a 1991, com duas temporadas em 1976). Os clubes ficam com o país de hoje. Depois de 1991: as ligas da Rússia (rus-1, a sucessora), da Ucrânia, da Geórgia, da Belarus e das outras ex-repúblicas."
+}

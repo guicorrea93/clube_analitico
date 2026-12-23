@@ -1,0 +1,144 @@
+{{Infobox football league season
+|name= Irish League
+|season= 1922–23
+|dates= 2 September 1922 –<br>4 November 1922
+|champions= [[Linfield F.C.|Linfield]]<br />14th [[Northern Ireland Football League#List of champions and runners-up|Irish title]]
+|matches= 30
+|goals= 86
+|top_goalscorer=
+|biggest_home_win= [[Glenavon F.C.|Glenavon]] 4–1 [[Cliftonville F.C.|Cliftonville]]<br>[[Glentoran F.C.|Glentoran]] 3–0 [[Cliftonville F.C.|Cliftonville]]<br>[[Linfield F.C.|Linfield]] 4–1 [[Glenavon F.C.|Glenavon]]<br>[[Linfield F.C.|Linfield]] 3–0 [[Queen's Island F.C.|Queen's Island]]
+|biggest_away_win= [[Queen's Island F.C.|Queen's Island]] 0–6 [[Linfield F.C.|Linfield]]
+|highest_scoring= {{nowrap|[[Queen's Island F.C.|Queen's Island]] 4–2 [[Cliftonville F.C.|Cliftonville]]}}<br>[[Queen's Island F.C.|Queen's Island]] 4–2 [[Glenavon F.C.|Glenavon]]<br>[[Queen's Island F.C.|Queen's Island]] 0–6 [[Linfield F.C.|Linfield]]
+|prev_season= [[1921–22 Irish League|1921–22]]
+|next_season= [[1923–24 Irish League|1923–24]]
+}}
+
+The '''1922–23 Irish League''' was the 29th edition of the [[Northern Ireland Football League|Irish League]], the highest level of league competition in [[Northern Irish]] [[association football|football]]. 
+
+The league comprised six teams, and [[Linfield F.C.|Linfield]] won the championship for the 14th time and 2nd season in a row.<ref name=Graham>{{citebook|title=Football in Northern Ireland: A Statistical Record 1881-2005|author=Alex Graham|year=2005|page=43}}</ref>
+
+==Teams and locations==
+{{Location map+ |County Down |float=right |width=300 |caption=Location of teams in the 1922–23 Irish League |places=
+{{Location map~ |County Down |lat=54.602945 |long=-5.891278 |label=Belfast|position=right}}
+{{Location map~ |County Down |lat=54.453889 |long=-6.336389 |label=[[Glenavon F.C.|Glenavon]]|position=right}}
+{{Location map~ |County Down |mark=TransparentPlaceholder.png |marksize=1 |lat=54.7 |long=-6.48 |label={{nowrap|'''Belfast teams'''}}<small><br>[[Cliftonville F.C.|Cliftonville]]<br>[[Lisburn Distillery F.C.|Distillery]]<br>[[Glentoran F.C.|Glentoran]]<br>[[Linfield F.C.|Linfield]]<br>[[Queen's Island F.C.|Queen's Island]]</small>}}
+}}
+
+{{Location map+ |Greater Belfast |float=right |width=300 |caption=Location of Belfast teams in the 1922–23 Irish League |places=
+{{Location map~ |Greater Belfast |lat=54.619250 |long=-5.947383 |position=left|label=[[Cliftonville F.C.|Cliftonville]]}}
+{{Location map~ |Greater Belfast |lat=54.62634 |long=-5.922253 |position=top|label=[[Lisburn Distillery F.C.|Distillery]]}}
+{{Location map~ |Greater Belfast |lat=54.60270 |long=-5.893478 |position=right|label=[[Glentoran F.C.|Glentoran]] /<br>{{nowrap|[[Queen's Island F.C.|Queen's Island]]}}}}
+{{Location map~ |Greater Belfast |lat=54.57083 |long=-5.963302 |position=bottom|label=[[Linfield F.C.|Linfield]]}}
+}}
+
+{| class="wikitable sortable"
+|-
+! Team
+! Town
+! Home Ground
+|-
+| [[Cliftonville F.C.|Cliftonville]] || Belfast || [[Solitude]]
+|-
+| [[Lisburn Distillery F.C.|Distillery]] || Belfast || York Park
+|-
+| [[Glenavon F.C.|Glenavon]] || Lurgan || [[Mourneview Park]]
+|-
+| [[Glentoran F.C.|Glentoran]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|-
+| [[Linfield F.C.|Linfield]] || Belfast || [[Windsor Park]]
+|-
+| [[Queen's Island F.C.|Queen's Island]] || Belfast || [[The Oval (Belfast)|The Oval]]
+|}
+
+==League standings==
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=Result
+|winpoints=2
+|use_goal_ratio=y
+
+|status_LIN=C|col_C=green1|text_C=Champions|result1=C
+
+|team1=LIN|name_LIN=[[Linfield F.C.|Linfield]]
+|team2=QUE|name_QUE=[[Queens Island F.C.|Queen's Island]]
+|team3=GLT|name_GLT=[[Glentoran F.C.|Glentoran]]
+|team4=DIS|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|team5=CLI|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|team6=GLV|name_GLV=[[Glenavon F.C.|Glenavon]]
+|win_LIN=7|draw_LIN=2|loss_LIN=1|gf_LIN=20|ga_LIN=5
+|win_QUE=5|draw_QUE=2|loss_QUE=3|gf_QUE=17|ga_QUE=21
+|win_GLT=4|draw_GLT=3|loss_GLT=3|gf_GLT=14|ga_GLT=9
+|win_DIS=4|draw_DIS=2|loss_DIS=4|gf_DIS=12|ga_DIS=13
+|win_CLI=2|draw_CLI=2|loss_CLI=6|gf_CLI=11|ga_CLI=19
+|win_GLV=2|draw_GLV=1|loss_GLV=7|gf_GLV=12|ga_GLV=19
+|update=complete|source=[https://www.rsssf.org/tablesn/nilhist.html rsssf.com]
+}}</onlyinclude>
+
+==Results==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=CLI|team2=DIS|team3=GLV|team4=GLT|team5=LIN
+|team6=QIS
+
+|name_LIN=[[Linfield F.C.|Linfield]]
+|match_LIN_QIS=3–0
+|match_LIN_GLT=1–1
+|match_LIN_DIS=1–0
+|match_LIN_CLI=1–0
+|match_LIN_GLV=4–1
+
+|name_QIS=[[Queens Island F.C.|Queen's Island]]
+|match_QIS_LIN=0–6
+|match_QIS_GLT=1–1
+|match_QIS_DIS=2–2
+|match_QIS_CLI=4–2
+|match_QIS_GLV=4–2
+
+|name_GLT=[[Glentoran F.C.|Glentoran]]
+|match_GLT_LIN=1–2
+|match_GLT_QIS=2–0
+|match_GLT_DIS=1–0
+|match_GLT_CLI=3–0
+|match_GLT_GLV=3–1
+
+|name_DIS=[[Lisburn Distillery F.C.|Distillery]]
+|match_DIS_LIN=1–0
+|match_DIS_QIS=2–3
+|match_DIS_GLT=1–0
+|match_DIS_CLI=2–2
+|match_DIS_GLV=1–0
+
+|name_CLI=[[Cliftonville F.C.|Cliftonville]]
+|match_CLI_LIN=1–2
+|match_CLI_QIS=1–2
+|match_CLI_GLT=1–1
+|match_CLI_DIS=2–0
+|match_CLI_GLV=1–0
+
+|name_GLV=[[Glenavon F.C.|Glenavon]]
+|match_GLV_LIN=0–0
+|match_GLV_QIS=0–1
+|match_GLV_GLT=2–1
+|match_GLV_DIS=2–3
+|match_GLV_CLI=4–1
+
+|update=complete|source=[https://www.irishleaguearchive.org/irish-league Irish League Archive]
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.rsssf.org/tablesn/nilhist.html Northern Ireland - List of final tables (RSSSF)]
+
+{{IFA Premiership seasons}}
+{{1922–23 in Northern Ireland association football}}
+{{1922–23 in European football (UEFA)}}
+{{Association football in Northern Ireland}}
+
+{{Portal bar|Association football|Northern Ireland}}
+
+{{DEFAULTSORT:1922-23 Irish League}}
+[[Category:NIFL Premiership seasons]]
+[[Category:1922–23 in European association football leagues|North]]
+[[Category:1922–23 in Northern Ireland association football]]

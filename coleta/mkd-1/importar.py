@@ -3000,7 +3000,7 @@ def main() -> None:
             f"punições: {pun}" if pun else "",
             f"pontos de bônus {BONUS.get(t, '')} (em ajuste_pontos): "
             + "; ".join(f"{c} {v}" for c, v in bonus.items()) if bonus else "",
-            "pontos oficiais da RSSSF e do magyarfutball: " + "; ".join(f"{c}, {pt} ({m})" for (t_, c), (pt, m)
+            "pontos oficiais: " + "; ".join(f"{c}, {pt} ({m})" for (t_, c), (pt, m)
                                                                            in PONTOS_OFICIAIS.items() if t_ == t)
             if any(t_ == t for t_, _ in PONTOS_OFICIAIS) else "",
             "; ".join(f"{c}: {m}" for (t_, c), m in PUNICAO_DEVOLVIDA.items() if t_ == t),
