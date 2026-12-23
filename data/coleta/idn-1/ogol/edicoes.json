@@ -1,0 +1,282 @@
+[
+{
+"id": 101869,
+"nome": "liga-indonesia-1984-85",
+"rotulo": "1984/85",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101868,
+"nome": "liga-indonesia-1986-87",
+"rotulo": "1986/87",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101867,
+"nome": "liga-indonesia-1987-88",
+"rotulo": "1987/88",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101866,
+"nome": "liga-indonesia-1988-89",
+"rotulo": "1988/89",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101865,
+"nome": "liga-indonesia-1989-90",
+"rotulo": "1989/90",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101864,
+"nome": "liga-indonesia-1991-92",
+"rotulo": "1991/92",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101863,
+"nome": "liga-indonesia-1992-93",
+"rotulo": "1992/93",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101862,
+"nome": "liga-indonesia-1993-94",
+"rotulo": "1993/94",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101861,
+"nome": "liga-indonesia-1994-95",
+"rotulo": "1994/95",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101860,
+"nome": "liga-indonesia-1995-96",
+"rotulo": "1995/96",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101859,
+"nome": "liga-indonesia-1996-97",
+"rotulo": "1996/97",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101858,
+"nome": "liga-indonesia-1998-99",
+"rotulo": "1998/99",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101857,
+"nome": "liga-indonesia-1999-00",
+"rotulo": "1999/00",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101856,
+"nome": "liga-indonesia-2000-01",
+"rotulo": "2000/01",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101855,
+"nome": "liga-indonesia-2001-02",
+"rotulo": "2001/02",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101854,
+"nome": "liga-indonesia-2002-03",
+"rotulo": "2002/03",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101853,
+"nome": "liga-indonesia-2003-04",
+"rotulo": "2003/04",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101852,
+"nome": "liga-indonesia-2004-05",
+"rotulo": "2004/05",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101851,
+"nome": "liga-indonesia-2005-06",
+"rotulo": "2005/06",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 101850,
+"nome": "liga-indonesia-2006-07",
+"rotulo": "2006/07",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 7709,
+"nome": "indonesia-super-league-2008-09",
+"rotulo": "2008/09",
+"jogos": 306,
+"primeira": "2008-07-12",
+"ultima": "2009-06-10"
+},
+{
+"id": 11761,
+"nome": "indonesia-super-league-2009-10",
+"rotulo": "2009/10",
+"jogos": 306,
+"primeira": "2009-10-11",
+"ultima": "2010-05-30"
+},
+{
+"id": 47861,
+"nome": "indonesia-super-league-2010-11",
+"rotulo": "2010/11",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 47860,
+"nome": "liga-indonesia-2011-12",
+"rotulo": "2011/12",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77744,
+"nome": "liga-indonesia-2012-13",
+"rotulo": "2013",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 77743,
+"nome": "liga-indonesia-2013-14",
+"rotulo": "2014",
+"jogos": 0,
+"primeira": null,
+"ultima": null
+},
+{
+"id": 107250,
+"nome": "liga-1-2017",
+"rotulo": "2017",
+"jogos": 306,
+"primeira": "2017-04-15",
+"ultima": "2017-11-12"
+},
+{
+"id": 123029,
+"nome": "liga-1-2018",
+"rotulo": "2018",
+"jogos": 306,
+"primeira": "2018-03-23",
+"ultima": "2018-12-09"
+},
+{
+"id": 133691,
+"nome": "liga-1-2019",
+"rotulo": "2019",
+"jogos": 306,
+"primeira": "2019-05-15",
+"ultima": "2019-12-22"
+},
+{
+"id": 142503,
+"nome": "liga-1-2020",
+"rotulo": "2019/20",
+"jogos": 306,
+"primeira": "2020-02-29",
+"ultima": "2020-11-19"
+},
+{
+"id": 155971,
+"nome": "liga-1-2021-2022",
+"rotulo": "2021/22",
+"jogos": 306,
+"primeira": "2021-08-27",
+"ultima": "2022-03-31"
+},
+{
+"id": 166351,
+"nome": "liga-1-2022-23",
+"rotulo": "2022/23",
+"jogos": 306,
+"primeira": "2022-07-23",
+"ultima": "2023-04-16"
+},
+{
+"id": 175426,
+"nome": "liga-1-2023-24",
+"rotulo": "2023/24",
+"jogos": 314,
+"primeira": "2023-07-01",
+"ultima": "2024-05-31"
+},
+{
+"id": 188447,
+"nome": "liga-1-2024-25",
+"rotulo": "2024/25",
+"jogos": 306,
+"primeira": "2024-08-09",
+"ultima": "2025-05-24"
+},
+{
+"id": 202869,
+"nome": "liga-1-2025-26",
+"rotulo": "2025/26",
+"jogos": 306,
+"primeira": "2025-08-08",
+"ultima": "2026-05-23"
+}
+]

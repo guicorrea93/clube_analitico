@@ -1,0 +1,16 @@
+{
+ "slug": "idn-1",
+ "nome": "Campeonato Indonésio",
+ "nome_curto": "Indonésio",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "IDN",
+ "pais_nome": "Indonésia",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Indonésio",
+ "menu_painel": "Indonésia · 1ª divisão",
+ "do_painel": "do Campeonato Indonésio",
+ "o_painel": "o Campeonato Indonésio",
+ "observacao": "a liga nacional de clubes desde 1979/80: a Galatama (semiprofissional, 1979/80 a 1993/94), a Liga Indonesia (1994/95 a 2007), a Indonesia Super League (2008/09 a 2015), o Torabika Soccer Championship de 2016 (não oficial) e a Liga 1/Super League (2017 em diante); a Perserikatan amadora (1951-1994) e a LPI rebelde (2011-2013) não entram"
+}

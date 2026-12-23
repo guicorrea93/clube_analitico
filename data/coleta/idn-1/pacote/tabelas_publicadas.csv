@@ -1,0 +1,957 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1979/80,Liga,,1,Warna Agung (Jakarta),Warna Agung,25,17,4,4,62,24,38,RSSSF (indo80: Final Table:)
+1979/80,Liga,,2,Jayakarta (Jakarta),Jayakarta,25,14,9,2,36,8,37,RSSSF (indo80: Final Table:)
+1979/80,Liga,,3,Indonesia Muda (Jakarta),Indonesia Muda,25,15,6,4,62,28,36,RSSSF (indo80: Final Table:)
+1979/80,Liga,,4,NIAC Mitra (Surabaya),Mitra Kukar,25,13,8,4,62,19,34,RSSSF (indo80: Final Table:)
+1979/80,Liga,,5,Pardedetex (Medan),Pardedetex,25,10,8,7,37,21,28,RSSSF (indo80: Final Table:)
+1979/80,Liga,,6,Jaka Utama (Tanjungkarang),Yanita Utama,25,10,5,10,30,33,25,RSSSF (indo80: Final Table:)
+1979/80,Liga,,7,Perkesa '78 (Bogor),Mataram Putra,25,10,4,11,33,30,24,RSSSF (indo80: Final Table:)
+1979/80,Liga,,8,Arseto (Jakarta),Arseto,25,7,10,8,34,33,24,RSSSF (indo80: Final Table:)
+1979/80,Liga,,9,Tunas Inti (Jakarta),Tunas Inti,25,7,7,11,34,39,21,RSSSF (indo80: Final Table:)
+1979/80,Liga,,10,Sari Bumi Raya (Bandung),Sari Bumi Raya,25,7,7,11,26,42,21,RSSSF (indo80: Final Table:)
+1979/80,Liga,,11,Cahaya Kita (Jakarta),Cahaya Kita,25,8,5,12,28,58,21,RSSSF (indo80: Final Table:)
+1979/80,Liga,,12,Tidar Sakti (Magelang),Tidar Sakti,25,4,5,16,30,74,13,RSSSF (indo80: Final Table:)
+1979/80,Liga,,13,Buana Putra (Jakarta),Buana Putra,25,3,6,16,19,52,12,RSSSF (indo80: Final Table:)
+1979/80,Liga,,,BBSA Tama (Jakarta),BBSA Tama,13,2,0,11,10,42,4,RSSSF (indo80: Final Table:)
+1980/82,Liga,,1,NIAC Mitra (Surabaya),Mitra Kukar,34,26,5,3,102,21,57,RSSSF (indo82: Final Table:)
+1980/82,Liga,,2,Jayakarta (Jakarta),Jayakarta,34,22,8,4,50,12,52,RSSSF (indo82: Final Table:)
+1980/82,Liga,,3,Indonesia Muda (Jakarta),Indonesia Muda,34,21,9,4,66,18,51,RSSSF (indo82: Final Table:)
+1980/82,Liga,,4,Warna Agung (Jakarta),Warna Agung,34,18,9,7,74,30,45,RSSSF (indo82: Final Table:)
+1980/82,Liga,,5,Pardedetex (Medan),Pardedetex,34,17,10,7,54,21,44,RSSSF (indo82: Final Table:)
+1980/82,Liga,,6,Mercu Buana (Medan),Mercu Buana,34,16,11,7,45,29,43,RSSSF (indo82: Final Table:)
+1980/82,Liga,,7,Perkesa 78 (Sidoarjo),Mataram Putra,34,14,11,9,48,34,39,RSSSF (indo82: Final Table:)
+1980/82,Liga,,8,Makassar Utama (Ujungpandang),Makassar Utama,34,13,13,8,34,26,39,RSSSF (indo82: Final Table:)
+1980/82,Liga,,9,Arseto (Jakarta),Arseto,34,14,7,13,53,41,35,RSSSF (indo82: Final Table:)
+1980/82,Liga,,10,UMS 80 (Jakarta),UMS 80,34,14,7,13,48,38,35,RSSSF (indo82: Final Table:)
+1980/82,Liga,,11,Tunas Inti (Jakarta),Tunas Inti,34,13,9,12,46,41,35,RSSSF (indo82: Final Table:)
+1980/82,Liga,,12,Jaka Utama (Tanjungkarang),Yanita Utama,34,8,16,10,44,45,32,RSSSF (indo82: Final Table:)
+1980/82,Liga,,13,Angkasa (Bekasi),Angkasa,34,10,9,15,35,44,29,RSSSF (indo82: Final Table:)
+1980/82,Liga,,14,Sari Bumi Raya (Yogyakarta),Sari Bumi Raya,34,5,10,19,29,75,20,RSSSF (indo82: Final Table:)
+1980/82,Liga,,15,Bintang Timur (Cirebon),Bintang Timur,34,5,9,20,19,53,18,RSSSF (indo82: Final Table:)
+1980/82,Liga,,16,Tidar Sakti (Magelang),Tidar Sakti,34,3,12,19,23,75,18,RSSSF (indo82: Final Table:)
+1980/82,Liga,,17,Buana Putra (Jakarta),Buana Putra,34,2,10,22,23,73,14,RSSSF (indo82: Final Table:)
+1980/82,Liga,,18,Cahaya Kita (Jakarta),Cahaya Kita,34,1,3,30,23,140,5,RSSSF (indo82: Final Table:)
+1982/83,Liga,,1,NIAC Mitra (Surabaya),Mitra Kukar,28,18,6,4,57,18,42,RSSSF (indo83: Final Table:)
+1982/83,Liga,,2,UMS '80 (Jakarta),UMS 80,28,15,9,4,40,21,39,RSSSF (indo83: Final Table:)
+1982/83,Liga,,3,Pardedetex (Medan),Pardedetex,28,16,7,5,38,20,39,RSSSF (indo83: Final Table:)
+1982/83,Liga,,4,Warna Agung (Jakarta),Warna Agung,28,14,7,7,45,23,35,RSSSF (indo83: Final Table:)
+1982/83,Liga,,5,Indonesia Muda (Jakarta),Indonesia Muda,28,15,4,9,42,29,34,RSSSF (indo83: Final Table:)
+1982/83,Liga,,6,Perkesa '78 (Sidoarjo),Mataram Putra,28,11,11,6,27,22,33,RSSSF (indo83: Final Table:)
+1982/83,Liga,,7,Tunas Inti (Jakarta),Tunas Inti,28,12,8,8,37,30,32,RSSSF (indo83: Final Table:)
+1982/83,Liga,,8,Arseto (Jakarta),Arseto,28,9,11,8,42,37,29,RSSSF (indo83: Final Table:)
+1982/83,Liga,,9,Makassar Utama (Ujungpandang),Makassar Utama,28,10,7,11,26,21,27,RSSSF (indo83: Final Table:)
+1982/83,Liga,,10,Mercu Buana (Medan),Mercu Buana,28,7,12,9,24,25,26,RSSSF (indo83: Final Table:)
+1982/83,Liga,,11,Jaka Utama (Tanjungkarang),Yanita Utama,28,9,4,15,26,40,22,RSSSF (indo83: Final Table:)
+1982/83,Liga,,12,Sari Bumi Raya (Yogyakarta),Sari Bumi Raya,28,7,7,14,25,41,21,RSSSF (indo83: Final Table:)
+1982/83,Liga,,13,Angkasa (Bekasi),Angkasa,28,4,8,16,18,46,16,RSSSF (indo83: Final Table:)
+1982/83,Liga,,14,Jayakarta (Jakarta),Jayakarta,28,0,13,15,11,43,13,RSSSF (indo83: Final Table:)
+1982/83,Liga,,15,Bintang Timur (Cirebon),Bintang Timur,28,3,6,19,23,65,12,RSSSF (indo83: Final Table:)
+1984,Liga,,1,Yanita Utama,Yanita Utama,22,12,7,3,37,17,31,RSSSF (indo84: Final Table:)
+1984,Liga,,2,U.M.S. 80,UMS 80,22,11,7,4,36,16,29,RSSSF (indo84: Final Table:)
+1984,Liga,,3,Makasar Utama,Makassar Utama,22,9,11,2,25,14,29,RSSSF (indo84: Final Table:)
+1984,Liga,,4,Tunas Inti,Tunas Inti,22,11,5,6,30,19,27,RSSSF (indo84: Final Table:)
+1984,Liga,,5,Warna Agung,Warna Agung,22,9,7,6,28,16,25,RSSSF (indo84: Final Table:)
+1984,Liga,,6,Semen Padang,Semen Padang,22,9,5,8,22,21,23,RSSSF (indo84: Final Table:)
+1984,Liga,,7,Mercu Buana,Mercu Buana,22,6,9,7,24,20,21,RSSSF (indo84: Final Table:)
+1984,Liga,,8,Perkesa 78,Mataram Putra,22,7,7,8,28,25,21,RSSSF (indo84: Final Table:)
+1984,Liga,,9,Indonesia Muda,Indonesia Muda,22,7,5,10,25,29,19,RSSSF (indo84: Final Table:)
+1984,Liga,,10,NIAC Mitra,Mitra Kukar,22,4,8,10,17,24,16,RSSSF (indo84: Final Table:)
+1984,Liga,,11,Arseto,Arseto,22,5,3,14,18,34,13,RSSSF (indo84: Final Table:)
+1984,Liga,,12,Bali Yudha,Bali Yudha,22,3,4,15,13,68,10,RSSSF (indo84: Final Table:)
+1985,Liga,,1,Krama Yudha Tiga Berlian,Krama Yudha Tiga Berlian,14,10,2,2,20,5,22,RSSSF (indo85: Final Table:)
+1985,Liga,,2,Arseto,Arseto,14,9,1,4,19,11,19,RSSSF (indo85: Final Table:)
+1985,Liga,,3,Perkesa 78,Mataram Putra,14,5,5,4,13,13,15,RSSSF (indo85: Final Table:)
+1985,Liga,,4,Makassar Utama,Makassar Utama,14,6,2,6,13,13,14,RSSSF (indo85: Final Table:)
+1985,Liga,,5,Semen Padang,Semen Padang,14,4,6,4,13,14,14,RSSSF (indo85: Final Table:)
+1985,Liga,,6,NIAC Mitra,Mitra Kukar,14,4,4,6,14,17,12,RSSSF (indo85: Final Table:)
+1985,Liga,,7,Warna Agung,Warna Agung,14,1,8,5,8,16,10,RSSSF (indo85: Final Table:)
+1985,Liga,,8,Tunas Inti,Tunas Inti,14,2,2,10,5,16,6,RSSSF (indo85: Final Table:)
+1986/87,Liga,,1,Kramayudha Tiga Berlian (P'bang),Krama Yudha Tiga Berlian,16,10,4,2,26,7,34,RSSSF (indo87: Final Table:)
+1986/87,Liga,,2,Pelita Jaya (Jakarta),Pelita Jaya,16,10,3,3,22,13,33,RSSSF (indo87: Final Table:)
+1986/87,Liga,,3,Arseto (Solo),Arseto,16,7,6,3,22,13,31,RSSSF (indo87: Final Table:)
+1986/87,Liga,,4,NIAC Mitra (Surabaya),Mitra Kukar,16,6,7,4,19,17,26,RSSSF (indo87: Final Table:)
+1986/87,Liga,,5,Makassar Utama (Ujungpandang),Makassar Utama,16,5,3,8,14,13,20,RSSSF (indo87: Final Table:)
+1986/87,Liga,,6,Semen Padang (Padang),Semen Padang,16,5,4,7,15,25,20,RSSSF (indo87: Final Table:)
+1986/87,Liga,,7,Perkesa 78 (Sidoarjo),Mataram Putra,16,4,7,5,12,14,19,RSSSF (indo87: Final Table:)
+1986/87,Liga,,8,Warna Agung (Bengkulu),Warna Agung,16,2,8,6,8,19,17,RSSSF (indo87: Final Table:)
+1986/87,Liga,,9,Tunas Inti (Jakarta),Tunas Inti,16,1,4,12,10,32,7,RSSSF (indo87: Final Table:)
+1987/88,Liga,,1,NIAC Mitra (Surabaya),Mitra Kukar,26,19,4,3,44,13,61,RSSSF (indo88: Final Table:)
+1987/88,Liga,,2,Pelita Jaya (Jakarta),Pelita Jaya,26,18,3,5,51,20,57,RSSSF (indo88: Final Table:)
+1987/88,Liga,,3,Arseto (Solo),Arseto,26,13,9,4,50,18,48,RSSSF (indo88: Final Table:)
+1987/88,Liga,,4,Krama Yudha Tiga Berlian (Pbg.),Krama Yudha Tiga Berlian,26,11,8,7,21,15,41,RSSSF (indo88: Final Table:)
+1987/88,Liga,,5,Makassar Utama (Ujungpandang),Makassar Utama,26,12,5,9,21,24,41,RSSSF (indo88: Final Table:)
+1987/88,Liga,,6,Arema (Malang),Arema,26,10,10,6,33,20,40,RSSSF (indo88: Final Table:)
+1987/88,Liga,,7,Palu Putra (Palu),Palu Putra,26,10,10,6,25,15,40,RSSSF (indo88: Final Table:)
+1987/88,Liga,,8,Semen Padang (Padang),Semen Padang,26,11,4,11,27,30,37,RSSSF (indo88: Final Table:)
+1987/88,Liga,,9,Perkesa Mataram (Yogyakarta),Mataram Putra,26,8,9,9,26,27,33,RSSSF (indo88: Final Table:)
+1987/88,Liga,,10,Medan Jaya (Medan),Medan Jaya,26,6,6,14,18,32,24,RSSSF (indo88: Final Table:)
+1987/88,Liga,,11,Pusri (Palembang),Pusri,26,5,6,15,22,52,21,RSSSF (indo88: Final Table:)
+1987/88,Liga,,12,Lampung Putra (Bandar Lampung),Lampung Putra,26,5,5,16,17,42,20,RSSSF (indo88: Final Table:)
+1987/88,Liga,,13,Warna Agung (Bengkulu),Warna Agung,26,4,7,15,11,33,19,RSSSF (indo88: Final Table:)
+1987/88,Liga,,14,Bandung Raya (Bandung),Bandung Raya,26,4,6,16,20,45,17,RSSSF (indo88: Final Table:)
+1988/89,Liga,,1,Pelita Jaya,Pelita Jaya,34,17,12,5,51,21,46,RSSSF (indo89: Final Table:)
+1988/89,Liga,,2,Niac Mitra,Mitra Kukar,34,18,10,6,44,21,46,RSSSF (indo89: Final Table:)
+1988/89,Liga,,3,Arseto,Arseto,34,16,9,9,38,24,41,RSSSF (indo89: Final Table:)
+1988/89,Liga,,4,Petrokimia Putra,Petrokimia Putra,34,15,10,9,32,26,40,RSSSF (indo89: Final Table:)
+1988/89,Liga,,5,Medan Jaya,Medan Jaya,34,14,10,10,41,32,38,RSSSF (indo89: Final Table:)
+1988/89,Liga,,6,Semen Padang,Semen Padang,34,14,9,11,35,27,37,RSSSF (indo89: Final Table:)
+1988/89,Liga,,7,Bandung Raya,Bandung Raya,34,13,10,11,33,27,36,RSSSF (indo89: Final Table:)
+1988/89,Liga,,8,Arema Malang,Arema,34,14,8,12,33,32,36,RSSSF (indo89: Final Table:)
+1988/89,Liga,,9,Pupuk Kaltim,Bontang,34,11,12,11,26,28,34,RSSSF (indo89: Final Table:)
+1988/89,Liga,,10,Makassar Utama,Makassar Utama,34,12,10,12,29,38,34,RSSSF (indo89: Final Table:)
+1988/89,Liga,,11,Krama Yudha Tiga Berlian,Krama Yudha Tiga Berlian,34,9,14,11,36,31,32,RSSSF (indo89: Final Table:)
+1988/89,Liga,,12,Warna Agung,Warna Agung,34,10,12,12,24,33,32,RSSSF (indo89: Final Table:)
+1988/89,Liga,,13,Pusri Palembang,Pusri,34,12,7,15,28,34,31,RSSSF (indo89: Final Table:)
+1988/89,Liga,,14,B.P.D. Jateng,BPD Jateng,34,10,10,14,28,31,30,RSSSF (indo89: Final Table:)
+1988/89,Liga,,15,Palu Putra,Palu Putra,34,8,13,13,19,30,29,RSSSF (indo89: Final Table:)
+1988/89,Liga,,16,Perkesa Mataram,Mataram Putra,34,8,13,13,20,35,29,RSSSF (indo89: Final Table:)
+1988/89,Liga,,17,Lampung Putra,Lampung Putra,34,8,11,15,23,37,27,RSSSF (indo89: Final Table:)
+1988/89,Liga,,18,Barito Putra,Barito Putera,34,3,8,23,14,47,14,RSSSF (indo89: Final Table:)
+1990,Liga,,1,Pelita Jaya (Jakarta),Pelita Jaya,34,16,14,4,45,19,46,RSSSF (indo90: Final Table:)
+1990,Liga,,2,Kramayudha Tiga Berlian (Bekasi),Krama Yudha Tiga Berlian,34,19,6,9,53,27,44,RSSSF (indo90: Final Table:)
+1990,Liga,,3,PKT (Bontang),Bontang,34,15,11,8,36,19,41,RSSSF (indo90: Final Table:)
+1990,Liga,,4,Arema (Malang),Arema,34,15,11,8,31,26,41,RSSSF (indo90: Final Table:)
+1990,Liga,,5,Arseto (Solo),Arseto,34,14,12,8,38,28,40,RSSSF (indo90: Final Table:)
+1990,Liga,,6,NIAC Mitra (Surabaya),Mitra Kukar,34,15,8,11,43,31,38,RSSSF (indo90: Final Table:)
+1990,Liga,,7,Semen Padang (Padang),Semen Padang,34,14,10,10,43,32,38,RSSSF (indo90: Final Table:)
+1990,Liga,,8,Pusri (Palembang),Pusri,34,11,12,11,37,37,34,RSSSF (indo90: Final Table:)
+1990,Liga,,9,Petrokimia Putra (Gresik),Petrokimia Putra,34,13,8,13,32,32,34,RSSSF (indo90: Final Table:)
+1990,Liga,,10,Lampung Putra (Bandar Lampung),Lampung Putra,34,10,13,11,28,32,33,RSSSF (indo90: Final Table:)
+1990,Liga,,11,Palu Iradat Putra (Palu),Palu Putra,34,12,9,13,33,39,33,RSSSF (indo90: Final Table:)
+1990,Liga,,12,Medan Jaya (Medan),Medan Jaya,34,11,10,13,38,40,32,RSSSF (indo90: Final Table:)
+1990,Liga,,13,BPD Jateng (Semarang),BPD Jateng,34,11,7,16,37,39,29,RSSSF (indo90: Final Table:)
+1990,Liga,,14,Makassar Utama (Ujungpandang),Makassar Utama,34,7,15,12,27,37,29,RSSSF (indo90: Final Table:)
+1990,Liga,,15,Perkesa Mataram (Yogyakarta),Mataram Putra,34,6,14,14,25,33,26,RSSSF (indo90: Final Table:)
+1990,Liga,,16,Barito Putra (Banjarmasin),Barito Putera,34,8,10,16,30,47,26,RSSSF (indo90: Final Table:)
+1990,Liga,,17,Bandung Raya (Bandung),Bandung Raya,34,8,9,17,38,56,25,RSSSF (indo90: Final Table:)
+1990,Liga,,18,Warna Agung (Jakarta),Warna Agung,34,7,9,18,24,51,23,RSSSF (indo90: Final Table:)
+1990/92,Liga,,1,Arseto,Arseto,37,23,7,7,46,21,53,RSSSF (indo92: Final Table:)
+1990/92,Liga,,2,Pupuk Kaltim,Bontang,37,22,7,8,50,24,51,RSSSF (indo92: Final Table:)
+1990/92,Liga,,3,Pelita Jaya,Pelita Jaya,37,19,10,8,42,24,48,RSSSF (indo92: Final Table:)
+1990/92,Liga,,4,Arema,Arema,37,18,11,8,54,29,47,RSSSF (indo92: Final Table:)
+1990/92,Liga,,5,Petrokimia Putra,Petrokimia Putra,37,15,16,6,42,24,46,RSSSF (indo92: Final Table:)
+1990/92,Liga,,6,Medan Jaya,Medan Jaya,37,17,10,10,44,28,44,RSSSF (indo92: Final Table:)
+1990/92,Liga,,7,Barito Putra,Barito Putera,37,13,16,8,37,25,42,RSSSF (indo92: Final Table:)
+1990/92,Liga,,8,Gelora Dewata,Deltras,37,13,13,11,34,27,39,RSSSF (indo92: Final Table:)
+1990/92,Liga,,9,Perkesa Mataram,Mataram Putra,37,13,11,13,25,30,37,RSSSF (indo92: Final Table:)
+1990/92,Liga,,10,Mitra,Mitra Kukar,37,11,14,12,38,30,36,RSSSF (indo92: Final Table:)
+1990/92,Liga,,11,Semen Padang,Semen Padang,37,12,12,13,35,32,36,RSSSF (indo92: Final Table:)
+1990/92,Liga,,12,BPD Jateng,BPD Jateng,37,12,12,13,28,36,36,RSSSF (indo92: Final Table:)
+1990/92,Liga,,13,ASGG Salim Grup Galatama,Assyabaab,37,12,9,16,41,47,33,RSSSF (indo92: Final Table:)
+1990/92,Liga,,14,Bentoel Galatama,Bentoel Galatama,37,9,14,14,21,32,32,RSSSF (indo92: Final Table:)
+1990/92,Liga,,15,Putra Mahakam,Putra Samarinda,37,8,14,15,32,47,30,RSSSF (indo92: Final Table:)
+1990/92,Liga,,16,Aceh Putra,Aceh Putra,37,8,12,17,24,57,28,RSSSF (indo92: Final Table:)
+1990/92,Liga,,17,Bandung Raya,Bandung Raya,37,8,10,19,23,39,26,RSSSF (indo92: Final Table:)
+1990/92,Liga,,18,Gajah Mungkur Muria Tama,Gajah Mungkur Muria Tama,37,6,11,20,20,52,23,RSSSF (indo92: Final Table:)
+1990/92,Liga,,19,Kramayudha Tiga Berlian,Krama Yudha Tiga Berlian,19,7,5,7,25,17,19,RSSSF (indo92: Final Table:)
+1990/92,Liga,,20,Warna Agung,Warna Agung,37,6,4,27,20,60,16,RSSSF (indo92: Final Table:)
+1992/93,Liga,,1,Arema (Malang),Arema,32,18,9,5,53,22,45,RSSSF (indo93: Final Table:)
+1992/93,Liga,,2,Pupuk Kaltim (Bontang),Bontang,32,17,7,8,48,23,41,RSSSF (indo93: Final Table:)
+1992/93,Liga,,3,Barito Putra (Banjarmasin),Barito Putera,32,17,6,9,36,21,40,RSSSF (indo93: Final Table:)
+1992/93,Liga,,4,Assyabaab Salim Grup Surabaya (Surabaya),Assyabaab,32,14,10,8,41,32,38,RSSSF (indo93: Final Table:)
+1992/93,Liga,,5,Gelora Dewata (Denpasar),Deltras,32,12,14,6,33,24,38,RSSSF (indo93: Final Table:)
+1992/93,Liga,,6,Pelita Jaya (Jakarta),Pelita Jaya,32,14,8,10,32,26,36,RSSSF (indo93: Final Table:)
+1992/93,Liga,,7,BPD Jateng (Semarang),BPD Jateng,32,10,15,7,34,23,35,RSSSF (indo93: Final Table:)
+1992/93,Liga,,8,Semen Padang (Padang),Semen Padang,32,11,13,8,29,30,33,RSSSF (indo93: Final Table:)
+1992/93,Liga,,9,Aceh Putra (Lhokseumawe),Aceh Putra,32,9,14,9,29,31,32,RSSSF (indo93: Final Table:)
+1992/93,Liga,,10,Mitra Surabaya (Surabaya),Mitra Kukar,32,12,7,13,39,34,31,RSSSF (indo93: Final Table:)
+1992/93,Liga,,11,Arseto (Solo),Arseto,32,8,14,10,25,27,30,RSSSF (indo93: Final Table:)
+1992/93,Liga,,12,Petrokimia Putra (Gresik),Petrokimia Putra,32,8,12,12,32,33,28,RSSSF (indo93: Final Table:)
+1992/93,Liga,,13,Medan Jaya (Medan),Medan Jaya,32,11,6,15,24,39,28,RSSSF (indo93: Final Table:)
+1992/93,Liga,,14,Mataram Putra (Yogyakarta),Mataram Putra,32,6,14,12,24,34,26,RSSSF (indo93: Final Table:)
+1992/93,Liga,,15,Putra Mahakam (Samarinda),Putra Samarinda,32,7,12,13,20,31,24,RSSSF (indo93: Final Table:)
+1992/93,Liga,,16,Bandung Raya (Bandung),Bandung Raya,32,6,9,17,23,51,21,RSSSF (indo93: Final Table:)
+1992/93,Liga,,17,Warna Agung (Jakarta),Warna Agung,32,3,8,21,15,56,14,RSSSF (indo93: Final Table:)
+1993/94,Primeira fase,Grupo Oeste,1,Medan Jaya (Medan),Medan Jaya,32,18,10,4,37,17,46,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,2,Pelita Jaya (Jakarta),Pelita Jaya,32,17,10,5,49,23,44,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,3,Semen Padang (Padang),Semen Padang,32,16,9,7,50,23,41,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,4,Arseto (Solo),Arseto,32,15,6,11,41,35,36,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,5,Mataram Putra (Yogyakarta),Mataram Putra,32,11,10,11,23,31,32,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,6,BPD Jawa Tengah (Semarang),BPD Jateng,32,9,10,13,34,41,28,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,7,Aceh Putra (Aceh),Aceh Putra,32,6,14,12,27,34,26,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,8,Bandung Raya (Bandung),Bandung Raya,32,5,12,15,23,34,22,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Oeste,9,Warna Agung (Jakarta),Warna Agung,32,4,5,23,19,66,13,"RSSSF (indo94: Primeira fase, Grupo Oeste)"
+1993/94,Primeira fase,Grupo Leste,1,Pupuk Kaltim (Bontang),Bontang,28,12,11,5,32,19,36,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,2,Gelora Dewata '89 (Denpasar),Deltras,28,11,11,6,29,21,33,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,3,Assyabaab Salim Group (Surabaya),Assyabaab,28,10,12,6,30,24,32,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,4,Mitra Surabaya (Surabaya),Mitra Kukar,28,7,13,8,35,36,27,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,5,Barito Putra (Banjarmasin),Barito Putera,28,8,11,9,26,35,27,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,6,Arema (Malang),Arema,28,5,17,6,19,23,27,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,7,Petrokimia Putra (Gresik),Petrokimia Putra,28,6,12,10,26,31,24,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Primeira fase,Grupo Leste,8,Putra Samarinda (Samarinda),Putra Samarinda,28,5,9,14,26,34,19,"RSSSF (indo94: Primeira fase, Grupo Leste)"
+1993/94,Fase final,,1,Pelita Jaya (Jakarta),Pelita Jaya,3,2,0,1,2,1,6,RSSSF (indo94: Fase final)
+1993/94,Fase final,,2,Gelora Dewata '89 (Denpasar),Deltras,3,1,2,0,2,1,5,RSSSF (indo94: Fase final)
+1993/94,Fase final,,3,Pupuk Kaltim (Bontang),Bontang,3,0,2,1,3,4,2,RSSSF (indo94: Fase final)
+1993/94,Fase final,,4,Medan Jaya (Medan),Medan Jaya,3,0,2,1,2,3,2,RSSSF (indo94: Fase final)
+1994/95,Primeira fase,Grupo Oeste,1,Pelita Jaya,Pelita Jaya,32,24,5,3,78,25,77,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,2,Persib,Persib Bandung,32,20,9,3,54,15,69,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,3,Bandung Raya,Bandung Raya,32,19,10,3,68,26,67,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,4,Medan Jaya,Medan Jaya,32,15,11,6,44,29,56,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,5,Semen Padang,Semen Padang,32,14,10,8,45,25,52,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,6,Persiraja,Persiraja Banda Aceh,32,14,10,8,37,41,52,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,7,Arseto,Arseto,32,14,6,12,46,38,48,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,8,Persita,Persita Tangerang,32,13,6,13,44,41,45,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,9,PSMS,PSMS Medan,32,11,8,13,37,36,41,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,10,PSDS,PSDS Deli Serdang,32,10,11,11,38,46,41,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,11,Mataram Putra,Mataram Putra,32,11,6,15,24,31,39,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,12,Persiku,Persiku Kudus,32,10,7,15,30,35,37,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,13,Persija,Persija Jakarta,32,11,5,16,42,51,35,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,14,BPD Jateng,BPD Jateng,32,8,10,14,42,50,34,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,15,Persijatim,Persijatim,32,6,6,20,29,71,24,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,16,PS Bengkulu,PS Bengkulu,32,5,5,22,28,69,20,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Oeste,17,Warna Agung,Warna Agung,32,2,5,25,24,81,11,"RSSSF (indo95: Primeira fase, Grupo Oeste)"
+1994/95,Primeira fase,Grupo Leste,1,Petrokimia Putra,Petrokimia Putra,32,17,9,6,62,31,60,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,2,PKT,Bontang,32,15,12,5,58,27,57,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,3,ASGS,Assyabaab,32,17,6,9,57,45,57,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,4,Barito Putra,Barito Putera,32,17,5,10,51,31,56,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,5,Gelora Dewata,Deltras,32,15,9,8,50,27,54,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,6,Arema,Arema,32,15,7,10,44,41,52,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,7,Mitra Surabaya,Mitra Kukar,32,15,5,12,45,34,50,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,8,Persipura,Persipura Jayapura,32,13,9,10,40,42,48,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,9,Persebaya,Persebaya Surabaya,32,12,10,10,45,40,46,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,10,PSM,PSM Makassar,32,11,10,11,31,32,43,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,11,Putra Samarinda,Putra Samarinda,32,11,8,13,32,41,41,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,12,Persema,Persema Malang,32,11,6,15,33,43,39,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,13,PSIS,PSIS Semarang,32,10,9,13,28,43,39,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,14,Persegres,Persegres Gresik,32,8,8,16,33,49,32,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,15,Persiba,Persiba Balikpapan,32,8,6,18,26,49,30,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,16,PSIR,PSIR Rembang,32,5,9,18,26,53,21,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Primeira fase,Grupo Leste,17,PSIM,PSIM Yogyakarta,32,2,12,18,15,48,18,"RSSSF (indo95: Primeira fase, Grupo Leste)"
+1994/95,Segunda fase,Grupo A,1,Pupuk Kaltim,Bontang,3,1,2,0,3,2,5,"RSSSF (indo95: Segunda fase, Grupo A)"
+1994/95,Segunda fase,Grupo A,2,Barito Putra,Barito Putera,3,1,2,0,3,2,5,"RSSSF (indo95: Segunda fase, Grupo A)"
+1994/95,Segunda fase,Grupo A,3,Bandung Raya,Bandung Raya,3,1,1,1,4,3,4,"RSSSF (indo95: Segunda fase, Grupo A)"
+1994/95,Segunda fase,Grupo A,4,Pelita Jaya,Pelita Jaya,3,0,1,2,2,5,1,"RSSSF (indo95: Segunda fase, Grupo A)"
+1994/95,Segunda fase,Grupo B,1,Persib Bandung,Persib Bandung,3,2,1,0,5,1,7,"RSSSF (indo95: Segunda fase, Grupo B)"
+1994/95,Segunda fase,Grupo B,2,Petrokimia Putra,Petrokimia Putra,3,1,2,0,5,2,5,"RSSSF (indo95: Segunda fase, Grupo B)"
+1994/95,Segunda fase,Grupo B,3,Assyabaab SGS,Assyabaab,3,1,1,1,4,6,4,"RSSSF (indo95: Segunda fase, Grupo B)"
+1994/95,Segunda fase,Grupo B,4,Medan Jaya,Medan Jaya,3,0,0,3,2,7,0,"RSSSF (indo95: Segunda fase, Grupo B)"
+1995/96,Primeira fase,Grupo Oeste,1,Mastrans Bandung Raya,Bandung Raya,28,18,7,3,57,17,61,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,2,Pelita Jaya,Pelita Jaya,28,16,7,5,47,21,55,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,3,Persib Bandung,Persib Bandung,28,13,11,4,31,15,50,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,4,Persita Tangerang,Persita Tangerang,28,13,8,7,41,26,47,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,5,Persikab,Persikab Bandung,28,13,6,9,41,27,45,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,6,Mataram Indocement,Mataram Putra,28,12,9,7,32,27,45,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,7,Persiraja,Persiraja Banda Aceh,28,11,10,7,35,24,43,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,8,PSDS Lubuk Pakam,PSDS Deli Serdang,28,7,13,8,25,26,34,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,9,Semen Padang,Semen Padang,28,9,5,14,32,33,32,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,10,Medan Jaya,Medan Jaya,28,8,8,12,22,30,32,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,11,PSMS Medan,PSMS Medan,28,6,10,12,15,30,28,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,12,Persijatim,Persijatim,28,7,6,15,22,54,27,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,13,Arseto,Arseto,28,5,9,14,17,39,24,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,14,Persija Pusat,Persija Jakarta,28,5,8,15,17,39,23,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Oeste,15,BPD Jateng,BPD Jateng,28,5,7,16,27,53,22,"RSSSF (indo96: Primeira fase, Grupo Oeste)"
+1995/96,Primeira fase,Grupo Leste,1,PSM Makassar,PSM Makassar,30,17,6,7,58,26,57,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,2,Mitra Surabaya,Mitra Kukar,30,15,9,6,49,31,54,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,3,Pupuk Kaltim,Bontang,30,16,7,7,56,31,52,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,4,Gelora Dewata,Deltras,30,14,8,8,47,27,50,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,5,Persipura Jayapura,Persipura Jayapura,30,14,7,9,47,32,49,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,6,Putra Samarinda,Putra Samarinda,30,14,6,10,44,39,48,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,7,Persebaya Surabaya,Persebaya Surabaya,30,12,11,7,45,35,47,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,8,Petrokimia Putra,Petrokimia Putra,30,13,6,11,47,34,45,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,9,Assyabaab SGS,Assyabaab,30,12,4,14,38,48,40,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,10,PSIS Semarang,PSIS Semarang,30,10,7,13,37,41,37,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,11,Persma Manado,Persma Manado,30,11,7,12,31,46,37,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,12,Arema Malang,Arema,30,8,11,11,19,25,35,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,13,Persema Malang,Persema Malang,30,8,7,15,26,55,31,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,14,Persiba Balikpapan,Persiba Balikpapan,30,8,5,17,24,43,29,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,15,Barito Putra,Barito Putera,30,9,5,16,22,42,29,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Primeira fase,Grupo Leste,16,Persegres Gresik,Persegres Gresik,30,3,6,21,23,58,15,"RSSSF (indo96: Primeira fase, Grupo Leste)"
+1995/96,Segunda fase,Grupo A,1,Mastrans Bandung Raya,Bandung Raya,3,3,0,0,9,1,9,"RSSSF (indo96: Segunda fase, Grupo A)"
+1995/96,Segunda fase,Grupo A,2,Persikab,Persikab Bandung,3,1,1,1,4,4,4,"RSSSF (indo96: Segunda fase, Grupo A)"
+1995/96,Segunda fase,Grupo A,3,Pupuk Kaltim,Bontang,3,1,0,2,1,4,3,"RSSSF (indo96: Segunda fase, Grupo A)"
+1995/96,Segunda fase,Grupo A,4,Putra Samarinda,Putra Samarinda,3,0,1,2,2,7,1,"RSSSF (indo96: Segunda fase, Grupo A)"
+1995/96,Segunda fase,Grupo B,1,Mitra Surabaya,Mitra Kukar,3,2,1,0,5,1,7,"RSSSF (indo96: Segunda fase, Grupo B)"
+1995/96,Segunda fase,Grupo B,2,Gelora Dewata,Deltras,3,1,2,0,4,3,5,"RSSSF (indo96: Segunda fase, Grupo B)"
+1995/96,Segunda fase,Grupo B,3,Pelita Jaya,Pelita Jaya,3,1,0,2,6,6,3,"RSSSF (indo96: Segunda fase, Grupo B)"
+1995/96,Segunda fase,Grupo B,4,Persita Tangerang,Persita Tangerang,3,0,1,2,2,7,1,"RSSSF (indo96: Segunda fase, Grupo B)"
+1995/96,Segunda fase,Grupo C,1,PSM Makassar,PSM Makassar,3,3,0,0,3,0,9,"RSSSF (indo96: Segunda fase, Grupo C)"
+1995/96,Segunda fase,Grupo C,2,Persipura Jayapura,Persipura Jayapura,3,2,0,1,6,2,6,"RSSSF (indo96: Segunda fase, Grupo C)"
+1995/96,Segunda fase,Grupo C,3,Persib Bandung,Persib Bandung,3,1,0,2,3,3,3,"RSSSF (indo96: Segunda fase, Grupo C)"
+1995/96,Segunda fase,Grupo C,4,Mataram Indocement,Mataram Putra,3,0,0,3,0,7,0,"RSSSF (indo96: Segunda fase, Grupo C)"
+1996/97,Primeira fase,Grupo Oeste,1,Persebaya,Persebaya Surabaya,20,13,4,3,62,18,43,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,2,Bandung Raya,Bandung Raya,20,11,2,7,30,17,35,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,3,Arema,Arema,20,10,5,5,26,20,35,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,4,Persiraja,Persiraja Banda Aceh,20,10,2,8,23,16,32,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,5,Persita,Persita Tangerang,20,10,2,8,24,22,32,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,6,PSBL,PSBL Bandar Lampung,20,8,7,5,19,16,31,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,7,Semen Padang,Semen Padang,20,8,6,6,20,17,30,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,8,Persikab,Persikab Bandung,20,6,7,7,17,19,25,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,9,Medan Jaya,Medan Jaya,20,6,7,7,24,25,25,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,10,Persija Pusat,Persija Jakarta,20,4,3,13,23,31,12,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Oeste,11,Persijatim,Persijatim,20,0,3,17,8,75,3,"RSSSF (indo97: Primeira fase, Grupo Oeste)"
+1996/97,Primeira fase,Grupo Centro,1,Persib,Persib Bandung,20,8,10,2,22,14,34,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,2,Pelita Jaya Mastrans,Pelita Jaya,20,9,6,5,36,21,33,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,3,Mitra,Mitra Kukar,20,8,8,4,25,11,32,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,4,Barito Putra,Barito Putera,20,8,5,7,23,24,29,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,5,PSP,PSP Padang,20,8,5,7,22,25,29,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,6,PSIS,PSIS Semarang,20,7,5,8,21,20,26,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,7,Arseto,Arseto,20,7,5,8,15,20,26,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,8,PSB,PSB Bogor,20,6,7,7,20,20,22,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,8,PSDS Deli Serdang,PSDS Deli Serdang,20,5,7,8,13,25,22,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,10,PSMS,PSMS Medan,20,3,10,7,10,19,19,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Centro,11,Mataram Indocement,Mataram Putra,20,4,6,10,13,21,18,"RSSSF (indo97: Primeira fase, Grupo Centro)"
+1996/97,Primeira fase,Grupo Leste,1,PSM,PSM Makassar,20,14,1,5,48,21,43,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,2,Gelora Dewata,Deltras,20,12,2,6,37,27,38,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,3,Persma,Persma Manado,20,11,3,6,33,21,36,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,4,Persipura,Persipura Jayapura,20,11,2,7,31,22,35,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,5,Putra Samarinda,Putra Samarinda,20,10,2,8,28,28,32,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,6,Petrokimia Putra,Petrokimia Putra,20,10,2,8,21,26,32,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,7,Pupuk Kaltim (PKT),Bontang,20,10,0,10,39,22,30,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,8,Persema,Persema Malang,20,7,1,12,30,37,22,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,9,Persiba,Persiba Balikpapan,20,6,3,11,25,35,21,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,10,Assyabaab SGS,Assyabaab,20,5,2,13,26,43,17,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Primeira fase,Grupo Leste,11,Persedikab,Persedikab Kediri,20,3,4,13,15,51,13,"RSSSF (indo97: Primeira fase, Grupo Leste)"
+1996/97,Segunda fase,Grupo A,1,Persebaya Surabaya,Persebaya Surabaya,3,3,0,0,14,4,9,"RSSSF (indo97: Segunda fase, Grupo A)"
+1996/97,Segunda fase,Grupo A,2,Mitra Surabaya,Mitra Kukar,3,2,0,1,9,7,6,"RSSSF (indo97: Segunda fase, Grupo A)"
+1996/97,Segunda fase,Grupo A,3,Persiraja,Persiraja Banda Aceh,3,1,0,2,4,9,3,"RSSSF (indo97: Segunda fase, Grupo A)"
+1996/97,Segunda fase,Grupo A,4,Gelora Dewata,Deltras,3,0,0,3,3,10,0,"RSSSF (indo97: Segunda fase, Grupo A)"
+1996/97,Segunda fase,Grupo B,1,Bandung Raya,Bandung Raya,3,2,1,0,5,0,7,"RSSSF (indo97: Segunda fase, Grupo B)"
+1996/97,Segunda fase,Grupo B,2,Persib Bandung,Persib Bandung,3,1,2,0,1,0,5,"RSSSF (indo97: Segunda fase, Grupo B)"
+1996/97,Segunda fase,Grupo B,3,Persma Manado,Persma Manado,3,0,2,1,2,5,2,"RSSSF (indo97: Segunda fase, Grupo B)"
+1996/97,Segunda fase,Grupo B,4,Barito Putra,Barito Putera,3,0,1,2,2,5,1,"RSSSF (indo97: Segunda fase, Grupo B)"
+1996/97,Segunda fase,Grupo C,1,PSM Ujungpandang,PSM Makassar,3,3,0,0,5,2,9,"RSSSF (indo97: Segunda fase, Grupo C)"
+1996/97,Segunda fase,Grupo C,2,Pelita Mastrans,Pelita Jaya,3,2,0,1,4,3,6,"RSSSF (indo97: Segunda fase, Grupo C)"
+1996/97,Segunda fase,Grupo C,3,Arema Malang,Arema,3,1,0,2,4,5,3,"RSSSF (indo97: Segunda fase, Grupo C)"
+1996/97,Segunda fase,Grupo C,4,Persipura Jayapura,Persipura Jayapura,3,0,0,3,3,6,0,"RSSSF (indo97: Segunda fase, Grupo C)"
+1997/98,Primeira fase,Grupo Oeste,1,Persebaya,Persebaya Surabaya,14,8,4,2,17,8,28,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,2,Persija,Persija Jakarta,15,8,3,4,26,15,27,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,3,Persiraja,Persiraja Banda Aceh,15,7,5,3,21,17,26,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,4,Persita,Persita Tangerang,15,7,3,5,22,15,24,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,5,PSBL,PSBL Bandar Lampung,15,5,6,4,21,23,21,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,6,Arema,Arema,14,4,6,4,9,9,18,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,7,Persikabo,Persikabo Bogor,15,5,2,8,17,21,17,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,8,Persikab,Persikab Bandung,15,5,2,8,12,19,17,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,9,Semen Padang,Semen Padang,15,4,3,8,11,18,15,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Oeste,10,Medan Jaya,Medan Jaya,15,3,2,10,13,24,11,"RSSSF (indo98: Primeira fase, Grupo Oeste)"
+1997/98,Primeira fase,Grupo Centro,1,PSMS,PSMS Medan,16,9,4,3,28,15,31,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,2,Pelita Jakarta,Pelita Jaya,14,8,3,3,36,12,27,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,3,Persikota,Persikota Tangerang,15,8,3,4,22,17,27,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,4,Barito Putra,Barito Putera,17,6,6,5,17,16,24,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,5,Persib,Persib Bandung,15,6,4,5,14,8,22,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,6,PSIS,PSIS Semarang,16,4,8,4,17,24,20,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,7,PSB,PSB Bogor,15,5,4,6,12,15,19,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,8,PSDS,PSDS Deli Serdang,15,6,0,9,14,25,18,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,9,PSP,PSP Padang,16,3,7,6,14,22,16,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,10,PSIM,PSIM Yogyakarta,15,3,5,7,10,24,14,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Centro,11,Arseto,Arseto,14,3,2,9,10,16,11,"RSSSF (indo98: Primeira fase, Grupo Centro)"
+1997/98,Primeira fase,Grupo Leste,1,PSM,PSM Makassar,15,9,3,3,33,8,30,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,2,Persma,Persma Manado,15,6,6,3,17,10,24,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,3,Gelora Dewata,Deltras,15,6,5,4,16,16,23,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,4,Putra Samarinda,Putra Samarinda,15,6,4,5,11,15,22,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,5,Persema,Persema Malang,15,6,4,5,14,20,22,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,6,Mitra Surabaya,Mitra Kukar,15,5,4,6,17,15,19,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,7,Persipura,Persipura Jayapura,16,4,6,6,24,23,18,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,8,Pupuk Kaltim,Bontang,15,5,3,7,17,23,18,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,9,Petrokimia Putra,Petrokimia Putra,14,4,4,6,9,18,16,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1997/98,Primeira fase,Grupo Leste,10,Persiba,Persiba Balikpapan,15,3,3,9,12,22,12,"RSSSF (indo98: Primeira fase, Grupo Leste)"
+1998/99,Primeira fase,Grupo A,1,PSMS,PSMS Medan,10,6,2,2,17,14,20,"RSSSF (indo99: Primeira fase, Grupo A)"
+1998/99,Primeira fase,Grupo A,2,Semen Padang,Semen Padang,10,5,3,2,16,8,18,"RSSSF (indo99: Primeira fase, Grupo A)"
+1998/99,Primeira fase,Grupo A,3,PSDS,PSDS Deli Serdang,10,4,4,2,17,11,16,"RSSSF (indo99: Primeira fase, Grupo A)"
+1998/99,Primeira fase,Grupo A,4,Medan Jaya,Medan Jaya,10,3,2,5,6,14,11,"RSSSF (indo99: Primeira fase, Grupo A)"
+1998/99,Primeira fase,Grupo A,5,PSP,PSP Padang,10,1,5,4,10,11,8,"RSSSF (indo99: Primeira fase, Grupo A)"
+1998/99,Primeira fase,Grupo A,6,Persiraja,Persiraja Banda Aceh,10,1,4,5,8,16,4,"RSSSF (indo99: Primeira fase, Grupo A)"
+1998/99,Primeira fase,Grupo B,1,Persija Pusat,Persija Jakarta,8,4,3,1,13,4,15,"RSSSF (indo99: Primeira fase, Grupo B)"
+1998/99,Primeira fase,Grupo B,2,Petrokimia Putra,Petrokimia Putra,8,3,4,1,13,15,13,"RSSSF (indo99: Primeira fase, Grupo B)"
+1998/99,Primeira fase,Grupo B,3,Persib,Persib Bandung,8,3,1,4,9,10,10,"RSSSF (indo99: Primeira fase, Grupo B)"
+1998/99,Primeira fase,Grupo B,4,PSBL,PSBL Bandar Lampung,8,1,4,3,9,10,7,"RSSSF (indo99: Primeira fase, Grupo B)"
+1998/99,Primeira fase,Grupo B,5,Persita,Persita Tangerang,8,1,4,3,9,14,7,"RSSSF (indo99: Primeira fase, Grupo B)"
+1998/99,Primeira fase,Grupo Centro,1,Persikota,Persikota Tangerang,10,6,2,2,14,7,20,"RSSSF (indo99: Primeira fase, Grupo Centro)"
+1998/99,Primeira fase,Grupo Centro,2,Pelita Bakrie,Pelita Jaya,10,6,2,2,14,8,20,"RSSSF (indo99: Primeira fase, Grupo Centro)"
+1998/99,Primeira fase,Grupo Centro,3,Arema,Arema,10,4,3,3,10,6,15,"RSSSF (indo99: Primeira fase, Grupo Centro)"
+1998/99,Primeira fase,Grupo Centro,4,Persikab,Persikab Bandung,10,3,4,3,9,12,10,"RSSSF (indo99: Primeira fase, Grupo Centro)"
+1998/99,Primeira fase,Grupo Centro,5,PSIM,PSIM Yogyakarta,10,2,2,6,7,11,8,"RSSSF (indo99: Primeira fase, Grupo Centro)"
+1998/99,Primeira fase,Grupo Centro,6,Persikabo,Persikabo Bogor,10,1,3,6,8,18,6,"RSSSF (indo99: Primeira fase, Grupo Centro)"
+1998/99,Primeira fase,Grupo D,1,Persebaya,Persebaya Surabaya,8,5,2,1,13,5,17,"RSSSF (indo99: Primeira fase, Grupo D)"
+1998/99,Primeira fase,Grupo D,2,PSIS,PSIS Semarang,8,3,2,3,10,7,11,"RSSSF (indo99: Primeira fase, Grupo D)"
+1998/99,Primeira fase,Grupo D,3,Barito Putra,Barito Putera,8,3,1,4,8,10,10,"RSSSF (indo99: Primeira fase, Grupo D)"
+1998/99,Primeira fase,Grupo D,4,Persema,Persema Malang,8,2,3,3,10,13,9,"RSSSF (indo99: Primeira fase, Grupo D)"
+1998/99,Primeira fase,Grupo D,5,Gelora Dewata,Deltras,8,2,2,4,7,13,8,"RSSSF (indo99: Primeira fase, Grupo D)"
+1998/99,Primeira fase,Grupo E,1,Pupuk Kaltim,Bontang,10,5,2,3,11,9,17,"RSSSF (indo99: Primeira fase, Grupo E)"
+1998/99,Primeira fase,Grupo E,2,PSM,PSM Makassar,10,5,1,4,13,11,16,"RSSSF (indo99: Primeira fase, Grupo E)"
+1998/99,Primeira fase,Grupo E,3,Persma,Persma Manado,10,5,1,4,13,12,16,"RSSSF (indo99: Primeira fase, Grupo E)"
+1998/99,Primeira fase,Grupo E,4,Putra Samarinda,Putra Samarinda,10,4,0,6,14,15,12,"RSSSF (indo99: Primeira fase, Grupo E)"
+1998/99,Primeira fase,Grupo E,5,Persipura,Persipura Jayapura,10,3,3,4,15,16,12,"RSSSF (indo99: Primeira fase, Grupo E)"
+1998/99,Primeira fase,Grupo E,6,Persiba,Persiba Balikpapan,10,3,3,4,10,13,12,"RSSSF (indo99: Primeira fase, Grupo E)"
+1998/99,Segunda fase,Grupo P,1,Persebaya,Persebaya Surabaya,4,3,1,0,9,3,10,"RSSSF (indo99: Segunda fase, Grupo P)"
+1998/99,Segunda fase,Grupo P,2,PSIS,PSIS Semarang,4,2,1,1,6,6,7,"RSSSF (indo99: Segunda fase, Grupo P)"
+1998/99,Segunda fase,Grupo P,3,Semen Padang,Semen Padang,4,1,3,0,10,5,6,"RSSSF (indo99: Segunda fase, Grupo P)"
+1998/99,Segunda fase,Grupo P,4,Persikota,Persikota Tangerang,4,0,2,2,3,5,2,"RSSSF (indo99: Segunda fase, Grupo P)"
+1998/99,Segunda fase,Grupo P,5,Petrokimia Putra,Petrokimia Putra,4,0,1,3,2,11,1,"RSSSF (indo99: Segunda fase, Grupo P)"
+1998/99,Segunda fase,Grupo Q,1,Persija Pusat,Persija Jakarta,4,2,2,0,6,4,8,"RSSSF (indo99: Segunda fase, Grupo Q)"
+1998/99,Segunda fase,Grupo Q,2,PSMS,PSMS Medan,4,1,3,0,3,2,6,"RSSSF (indo99: Segunda fase, Grupo Q)"
+1998/99,Segunda fase,Grupo Q,3,Pelita Bakrie,Pelita Jaya,4,1,2,1,4,2,5,"RSSSF (indo99: Segunda fase, Grupo Q)"
+1998/99,Segunda fase,Grupo Q,4,Pupuk Kaltim,Bontang,4,1,1,2,3,6,4,"RSSSF (indo99: Segunda fase, Grupo Q)"
+1998/99,Segunda fase,Grupo Q,5,PSM,PSM Makassar,4,0,2,2,1,3,2,"RSSSF (indo99: Segunda fase, Grupo Q)"
+1999/00,Primeira fase,Grupo Oeste,1,Persija (Jakarta),Persija Jakarta,26,14,9,3,48,27,51,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,2,Persijatim (Jakarta),Persijatim,26,14,4,8,49,27,46,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,3,Persikota (Tangerang),Persikota Tangerang,26,13,6,7,40,21,45,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,4,PSMS (Medan),PSMS Medan,26,12,9,5,34,21,45,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,5,PSPS (Pekanbaru),PSPS Pekanbaru,26,13,6,7,41,36,45,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,6,Semen Padang,Semen Padang,26,11,11,4,38,20,44,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,7,Persiraja (Banda Aceh),Persiraja Banda Aceh,26,12,2,12,31,33,38,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,8,Persib (Bandung),Persib Bandung,26,8,8,10,22,21,32,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,9,PSBL (Bandar Lumpung),PSBL Bandar Lampung,26,8,6,12,23,39,30,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,10,PSDS (Lubuk Pakam),PSDS Deli Serdang,26,7,7,12,38,42,28,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,11,Persikab (Bandung),Persikab Bandung,26,7,7,12,24,37,28,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,12,PSP (Padang),PSP Padang,26,6,8,12,21,31,26,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,13,Indocement (Cirebon),Mataram Putra,26,6,7,13,22,36,25,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Oeste,14,Medan Jaya (Medan),Medan Jaya,26,4,4,18,19,59,16,"RSSSF (indo00: Primeira fase, Grupo Oeste)"
+1999/00,Primeira fase,Grupo Leste,1,PSM (Ujung Padang),PSM Makassar,26,16,8,2,41,13,56,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,2,Arema (Malang),Arema,26,14,5,7,31,18,47,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,3,Pupuk Kaltim (Bontang),Bontang,26,15,3,8,45,25,45,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,4,Pelita (Solo),Pelita Jaya,26,12,9,5,31,18,45,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,5,Persipura (Jayapura),Persipura Jayapura,26,11,7,8,37,24,40,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,6,Persebaya (Surabaya),Persebaya Surabaya,26,9,8,9,31,25,35,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,7,Persma (Manado),Persma Manado,26,10,5,11,34,29,35,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,8,Persema (Malang),Persema Malang,26,8,10,8,27,26,34,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,9,Barito Putra (Banjarmasin),Barito Putera,26,9,5,12,22,35,32,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,10,Petrokimia Putra (Gresik),Petrokimia Putra,26,8,7,11,27,38,31,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,11,Putra (Samarinda),Putra Samarinda,26,8,4,14,28,42,28,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,12,Gelora Dewata (Denpasar),Deltras,26,7,6,13,25,41,27,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,13,PSIS (Semarang),PSIS Semarang,26,6,6,14,22,32,24,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Primeira fase,Grupo Leste,14,PSIM (Yogjakarta),PSIM Yogyakarta,26,4,7,15,15,50,19,"RSSSF (indo00: Primeira fase, Grupo Leste)"
+1999/00,Segunda fase,Grupo Leste,1,PSM (Ujung Padang),PSM Makassar,3,3,0,0,8,4,9,"RSSSF (indo00: Segunda fase, Grupo Leste)"
+1999/00,Segunda fase,Grupo Leste,2,Pupuk Kaltim (Bontang),Bontang,3,1,1,1,4,4,4,"RSSSF (indo00: Segunda fase, Grupo Leste)"
+1999/00,Segunda fase,Grupo Leste,3,Persijatim (Jakarta),Persijatim,3,0,2,1,3,5,2,"RSSSF (indo00: Segunda fase, Grupo Leste)"
+1999/00,Segunda fase,Grupo Leste,4,PSMS (Medan),PSMS Medan,3,0,1,2,2,4,1,"RSSSF (indo00: Segunda fase, Grupo Leste)"
+1999/00,Segunda fase,Grupo Oeste,1,Persikota (Tangerang),Persikota Tangerang,3,1,2,0,3,2,5,"RSSSF (indo00: Segunda fase, Grupo Oeste)"
+1999/00,Segunda fase,Grupo Oeste,2,Persija (Jakarta),Persija Jakarta,3,1,1,1,4,4,4,"RSSSF (indo00: Segunda fase, Grupo Oeste)"
+1999/00,Segunda fase,Grupo Oeste,3,Arema (Malang),Arema,3,1,1,1,3,5,4,"RSSSF (indo00: Segunda fase, Grupo Oeste)"
+1999/00,Segunda fase,Grupo Oeste,4,Pelita (Solo),Pelita Jaya,3,1,0,2,4,3,3,"RSSSF (indo00: Segunda fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,1,PSMS (Medan),PSMS Medan,26,16,4,6,38,24,52,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,2,Persija (Jakarta),Persija Jakarta,26,15,6,5,47,18,51,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,3,Persib (Bandung),Persib Bandung,26,15,2,9,23,18,47,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,4,Persita (Tangerang),Persita Tangerang,26,13,3,10,39,28,42,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,5,Persikota (Kabup. Tangerang),Persikota Tangerang,26,11,8,7,37,22,41,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,6,PSPS (Pekanbaru),PSPS Pekanbaru,26,10,10,6,27,24,40,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,7,Semen Padang,Semen Padang,26,9,9,8,35,26,36,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,8,Jakarta F.C.,Persijatim,26,9,7,10,30,36,34,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,9,PSBL (Bandar Lumpung),PSBL Bandar Lampung,26,8,8,10,28,30,32,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,10,PSDS (Lubuk Pakam),PSDS Deli Serdang,26,7,8,11,24,33,29,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,11,Persikab (Kabupaten Bandung),Persikab Bandung,26,7,8,11,26,36,29,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,12,Persiraja (Banda Aceh),Persiraja Banda Aceh,26,6,7,13,27,49,25,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,13,PSP (Padang),PSP Padang,26,6,4,16,22,36,22,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Oeste,14,Persikabo (Kabupaten Bogor),Persikabo Bogor,26,5,6,15,22,45,21,"RSSSF (indo01: Primeira fase, Grupo Oeste)"
+2001,Primeira fase,Grupo Leste,1,"PSM (Makassar,Ujungpandang)",PSM Makassar,25,16,6,3,36,12,54,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,2,Persebaya (Surabaya),Persebaya Surabaya,25,15,6,4,44,11,51,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,3,Arema (Malang),Arema,25,14,4,7,29,23,46,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,4,Barito Putra (Banjarmasin),Barito Putera,25,12,7,6,32,22,43,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,5,Pupuk Kaltim (Bontang),Bontang,25,12,2,11,34,29,38,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,6,Petrokimia Putra (Gresik),Petrokimia Putra,25,8,10,7,34,30,34,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,7,Malang United,Persema Malang,25,8,9,8,23,24,33,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,8,Persipura (Jayapura),Persipura Jayapura,25,10,2,13,30,37,32,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,9,Gelora Delta Putra (Sidoarjo),Deltras,25,6,9,10,26,35,27,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,10,PSS (Sleman),PSS Sleman,25,8,3,14,22,40,27,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,11,Pelita (Solo),Pelita Jaya,25,7,4,14,33,35,25,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,12,Persijap (Japara),Persijap Jepara,25,6,5,14,27,46,23,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,13,Persma (Manado),Persma Manado,25,6,5,14,21,39,20,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Primeira fase,Grupo Leste,14,Putra (Samarinda),Putra Samarinda,13,4,2,7,13,21,14,"RSSSF (indo01: Primeira fase, Grupo Leste)"
+2001,Segunda fase,Grupo A,1,PSMS (Medan),PSMS Medan,3,3,0,0,5,2,9,"RSSSF (indo01: Segunda fase, Grupo A)"
+2001,Segunda fase,Grupo A,2,Persebaya (Surabaya),Persebaya Surabaya,3,2,0,1,3,2,6,"RSSSF (indo01: Segunda fase, Grupo A)"
+2001,Segunda fase,Grupo A,3,Persib (Bandung),Persib Bandung,3,1,0,2,2,3,3,"RSSSF (indo01: Segunda fase, Grupo A)"
+2001,Segunda fase,Grupo A,4,Barito Putra (Banjarmasin),Barito Putera,3,0,0,3,2,5,0,"RSSSF (indo01: Segunda fase, Grupo A)"
+2001,Segunda fase,Grupo B,1,Persija (Jakarta),Persija Jakarta,3,2,1,0,5,3,7,"RSSSF (indo01: Segunda fase, Grupo B)"
+2001,Segunda fase,Grupo B,2,"PSM (Makassar,Ujungpandang)",PSM Makassar,3,2,0,1,4,1,6,"RSSSF (indo01: Segunda fase, Grupo B)"
+2001,Segunda fase,Grupo B,3,Persita (Tangerang),Persita Tangerang,3,1,1,1,6,4,4,"RSSSF (indo01: Segunda fase, Grupo B)"
+2001,Segunda fase,Grupo B,4,Arema (Malang),Arema,3,0,0,3,2,9,0,"RSSSF (indo01: Segunda fase, Grupo B)"
+2002,Primeira fase,Grupo Oeste,1,Semen Padang,Semen Padang,22,13,2,7,36,21,41,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,2,Arema (Malang),Arema,22,11,5,6,31,25,38,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,3,Persija (Jakarta),Persija Jakarta,22,10,7,5,29,18,37,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,4,Persita (Tangerang),Persita Tangerang,22,10,5,7,44,25,35,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,5,PSPS (Pekanbaru),PSPS Pekanbaru,22,9,7,6,34,16,34,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,6,Persikota (Kabup. Tangerang),Persikota Tangerang,22,8,10,4,27,18,34,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,7,Pelita Krakatau Steel (Cilegon),Pelita Jaya,22,10,3,9,28,24,33,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,8,Persib (Bandung),Persib Bandung,22,9,5,8,26,24,32,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,9,PSDS (Lubuk Pakam),PSDS Deli Serdang,22,9,2,11,30,38,29,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,10,PSBL (Bandar Lumpung),PSBL Bandar Lampung,22,7,5,10,15,26,26,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,11,PSMS (Medan),PSMS Medan,22,7,3,12,21,31,24,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Oeste,12,Persikab (Kabupaten Bandung),Persikab Bandung,22,1,2,19,11,66,5,"RSSSF (indo02: Primeira fase, Grupo Oeste)"
+2002,Primeira fase,Grupo Leste,1,Petrokimia Putra (Gresik),Petrokimia Putra,22,12,7,3,42,22,43,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,2,Barito Putra (Banjarmasin),Barito Putera,22,11,6,5,30,25,39,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,3,Persipura (Jayapura),Persipura Jayapura,22,10,4,8,43,25,34,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,4,"PSM (Makassar,Ujungpandang)",PSM Makassar,22,10,4,8,31,29,34,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,5,Gelora Delta Putra (Sidoarjo),Deltras,22,9,5,8,31,32,32,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,6,Pupuk Kaltim (Bontang),Bontang,22,8,6,8,34,26,30,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,7,PSS (Sleman),PSS Sleman,22,8,6,8,22,19,30,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,8,PSIS (Semarang),PSIS Semarang,22,8,6,8,20,25,30,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,9,Persijatim (Jakarta Timur),Persijatim,22,9,2,11,36,38,29,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,10,Persema (Malang),Persema Malang,22,8,5,9,24,27,29,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,11,Persebaya (Surabaya),Persebaya Surabaya,22,6,5,11,24,31,20,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Primeira fase,Grupo Leste,12,Persedikab (Kabupaten Kediri),Persedikab Kediri,22,2,6,14,22,60,12,"RSSSF (indo02: Primeira fase, Grupo Leste)"
+2002,Segunda fase,Grupo K,1,Persita (Tangerang),Persita Tangerang,3,3,0,0,4,1,9,"RSSSF (indo02: Segunda fase, Grupo K)"
+2002,Segunda fase,Grupo K,2,Petrokimia Putra (Gresik),Petrokimia Putra,3,1,0,2,3,2,3,"RSSSF (indo02: Segunda fase, Grupo K)"
+2002,Segunda fase,Grupo K,3,Persipura (Jayapura),Persipura Jayapura,3,1,0,2,2,3,3,"RSSSF (indo02: Segunda fase, Grupo K)"
+2002,Segunda fase,Grupo K,4,Arema (Malang),Arema,3,1,0,2,1,4,3,"RSSSF (indo02: Segunda fase, Grupo K)"
+2002,Segunda fase,Grupo L,1,Semen Padang,Semen Padang,3,3,0,0,8,2,9,"RSSSF (indo02: Segunda fase, Grupo L)"
+2002,Segunda fase,Grupo L,2,"PSM (Makassar,Ujungpandang)",PSM Makassar,3,2,0,1,5,4,6,"RSSSF (indo02: Segunda fase, Grupo L)"
+2002,Segunda fase,Grupo L,3,Persija (Jakarta),Persija Jakarta,3,1,0,2,2,5,3,"RSSSF (indo02: Segunda fase, Grupo L)"
+2002,Segunda fase,Grupo L,4,Barito Putra (Banjarmasin),Barito Putera,3,0,0,3,2,6,0,"RSSSF (indo02: Segunda fase, Grupo L)"
+2003,Liga,,1,Persik (Kediri),Persik Kediri,38,18,13,7,72,32,67,RSSSF (indo03: Final Table:)
+2003,Liga,,2,"PSM (Makassar,Ujungpandang)",PSM Makassar,38,18,8,12,68,48,62,RSSSF (indo03: Final Table:)
+2003,Liga,,3,Persita (Tangerang),Persita Tangerang,38,16,14,8,47,33,62,RSSSF (indo03: Final Table:)
+2003,Liga,,4,"PSS (Sleman, Yogyakarta)",PSS Sleman,38,16,12,10,48,43,60,RSSSF (indo03: Final Table:)
+2003,Liga,,5,Persipura (Jayapura),Persipura Jayapura,38,17,7,14,66,51,58,RSSSF (indo03: Final Table:)
+2003,Liga,,6,Persikota (Kabup. Tangerang),Persikota Tangerang,38,16,10,12,59,45,58,RSSSF (indo03: Final Table:)
+2003,Liga,,7,Persija (Jakarta),Persija Jakarta,38,15,10,13,59,46,55,RSSSF (indo03: Final Table:)
+2003,Liga,,8,Semen Padang,Semen Padang,38,15,10,13,44,54,55,RSSSF (indo03: Final Table:)
+2003,Liga,,9,PSPS (Pekanbaru),PSPS Pekanbaru,38,14,12,12,49,46,54,RSSSF (indo03: Final Table:)
+2003,Liga,,10,Pupuk Kaltim (Bontang),Bontang,38,16,5,17,49,49,53,RSSSF (indo03: Final Table:)
+2003,Liga,,11,Persijatim Solo FC (Solo),Persijatim,38,14,11,13,47,47,53,RSSSF (indo03: Final Table:)
+2003,Liga,,12,Deltras (Sidoarjo),Deltras,38,14,9,15,49,55,51,RSSSF (indo03: Final Table:)
+2003,Liga,,13,PSIS (Semarang),PSIS Semarang,38,14,8,16,43,45,50,RSSSF (indo03: Final Table:)
+2003,Liga,,14,Pelita Krakatau Steel (Cilegon),Pelita Jaya,38,15,5,18,48,56,50,RSSSF (indo03: Final Table:)
+2003,Liga,,15,Perseden (Denpasar),Perseden Denpasar,38,14,6,18,46,56,48,RSSSF (indo03: Final Table:)
+2003,Liga,,16,Persib (Bandung),Persib Bandung,38,12,9,17,35,48,45,RSSSF (indo03: Final Table:)
+2003,Liga,,17,Arema (Malang),Arema,38,11,11,16,39,59,44,RSSSF (indo03: Final Table:)
+2003,Liga,,18,Petrokimia Putra (Gresik),Petrokimia Putra,38,11,9,18,52,72,42,RSSSF (indo03: Final Table:)
+2003,Liga,,19,PSDS (Lubuk Pakam),PSDS Deli Serdang,38,11,8,19,43,56,41,RSSSF (indo03: Final Table:)
+2003,Liga,,20,Barito Putra (Banjarmasin),Barito Putera,38,9,11,18,30,52,38,RSSSF (indo03: Final Table:)
+2004,Liga,,1,Persebaya (Surabaya),Persebaya Surabaya,34,17,10,7,55,26,61,RSSSF (indo04: Final Table:)
+2004,Liga,,2,PSM (Makassar),PSM Makassar,34,17,10,7,46,28,61,RSSSF (indo04: Final Table:)
+2004,Liga,,3,Persija (Jakarta),Persija Jakarta,34,18,6,10,49,30,60,RSSSF (indo04: Final Table:)
+2004,Liga,,4,"PSS (Sleman, Yogyakarta)",PSS Sleman,34,14,11,9,39,37,53,RSSSF (indo04: Final Table:)
+2004,Liga,,5,Persikota (Kabup. Tangerang),Persikota Tangerang,34,14,8,12,48,41,50,RSSSF (indo04: Final Table:)
+2004,Liga,,6,Persib (Bandung),Persib Bandung,34,12,13,9,38,37,49,RSSSF (indo04: Final Table:)
+2004,Liga,,7,PSMS (Medan),PSMS Medan,34,14,5,15,34,37,47,RSSSF (indo04: Final Table:)
+2004,Liga,,8,Persita (Tangerang),Persita Tangerang,34,13,7,14,45,40,46,RSSSF (indo04: Final Table:)
+2004,Liga,,9,Persik (Kediri),Persik Kediri,34,14,4,16,41,39,46,RSSSF (indo04: Final Table:)
+2004,Liga,,10,PSIS (Semarang),PSIS Semarang,34,12,10,12,35,34,46,RSSSF (indo04: Final Table:)
+2004,Liga,,11,PKT (Bontang),Bontang,34,12,9,13,40,42,45,RSSSF (indo04: Final Table:)
+2004,Liga,,12,Persela (Lamongan),Persela Lamongan,34,13,5,16,39,53,44,RSSSF (indo04: Final Table:)
+2004,Liga,,13,Persipura (Jayapura),Persipura Jayapura,34,11,10,13,39,43,43,RSSSF (indo04: Final Table:)
+2004,Liga,,14,Persijatim Solo FC (Solo),Persijatim,34,11,9,14,35,43,42,RSSSF (indo04: Final Table:)
+2004,Liga,,15,Semen Padang,Semen Padang,34,11,8,15,32,48,41,RSSSF (indo04: Final Table:)
+2004,Liga,,16,PSPS (Pekanbaru),PSPS Pekanbaru,34,10,10,14,35,41,40,RSSSF (indo04: Final Table:)
+2004,Liga,,17,Pelita Krakatau Steel (Cilegon),Pelita Jaya,34,10,9,15,32,36,39,RSSSF (indo04: Final Table:)
+2004,Liga,,18,Deltras (Sidoarjo),Deltras,34,9,4,21,31,58,31,RSSSF (indo04: Final Table:)
+2005,Primeira fase,Grupo Oeste,1,Persija (Jakarta),Persija Jakarta,26,15,4,7,42,21,49,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,2,Arema (Malang),Arema,26,13,7,6,42,20,46,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,3,PSIS (Semarang),PSIS Semarang,26,10,12,4,36,21,42,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,4,PSMS (Medan),PSMS Medan,26,12,6,8,30,26,42,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,5,Persib (Bandung),Persib Bandung,26,10,8,8,32,26,38,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,6,Persekabpas (Pasuruan),Persekabpas Pasuruan,26,11,4,11,30,37,37,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,7,"PSS (Sleman, Yogyakarta)",PSS Sleman,26,10,4,12,22,32,34,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,8,Persita (Tangerang),Persita Tangerang,26,8,8,10,31,26,32,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,9,Sriwijaya FC (Palembang),Sriwijaya,26,9,5,12,30,34,32,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,10,Semen Padang,Semen Padang,26,9,5,12,24,30,32,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,11,Persikota (Kabup. Tangerang),Persikota Tangerang,26,7,10,9,25,35,31,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,12,PSDS (Lubuk Pakam),PSDS Deli Serdang,26,8,6,12,32,45,30,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,13,Delta Putra Sidoarjo,Deltras,26,7,8,11,33,43,29,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Oeste,14,PSPS (Pekanbaru),PSPS Pekanbaru,26,6,7,13,29,42,25,"RSSSF (indo05: Primeira fase, Grupo Oeste)"
+2005,Primeira fase,Grupo Leste,1,Persipura (Jayapura),Persipura Jayapura,26,14,4,8,31,17,46,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,2,PSM (Makassar),PSM Makassar,26,14,3,9,42,29,45,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,3,Persik (Kediri),Persik Kediri,26,13,4,9,44,28,43,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,4,Persebaya (Surabaya),Persebaya Surabaya,26,12,7,7,31,22,43,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,5,Persiba (Balikpapan),Persiba Balikpapan,26,13,2,11,29,26,41,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,6,PKT (Bontang),Bontang,26,10,6,10,29,32,36,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,7,Persema (Malang),Persema Malang,26,11,3,12,30,34,36,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,8,Persela (Lamongan),Persela Lamongan,26,9,8,9,27,29,35,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,9,Persmin (Minahasa),Persmin Minahasa,26,10,4,12,24,28,34,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,10,Persegi (Gianyar),Persegi,26,10,4,12,27,37,34,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,11,Persibom (Kotamobagu),Persibom Bolaang Mongondow,26,10,4,12,21,30,31,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,12,Persijap (Jepara),Persijap Jepara,26,7,9,10,25,29,30,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,13,Pelita Krakatau Steel (Cilegon),Pelita Jaya,26,8,5,13,28,38,29,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Primeira fase,Grupo Leste,14,Petrokimia (Gresik),Petrokimia Putra,26,7,5,14,32,41,26,"RSSSF (indo05: Primeira fase, Grupo Leste)"
+2005,Segunda fase,Grupo Oeste,1,Persija (Jakarta),Persija Jakarta,3,2,1,0,5,1,7,"RSSSF (indo05: Segunda fase, Grupo Oeste)"
+2005,Segunda fase,Grupo Oeste,2,PSIS (Semarang),PSIS Semarang,3,2,0,1,3,1,6,"RSSSF (indo05: Segunda fase, Grupo Oeste)"
+2005,Segunda fase,Grupo Oeste,3,PSM (Makassar),PSM Makassar,3,0,2,1,3,5,2,"RSSSF (indo05: Segunda fase, Grupo Oeste)"
+2005,Segunda fase,Grupo Oeste,4,Persebaya (Surabaya),Persebaya Surabaya,3,0,1,2,2,6,1,"RSSSF (indo05: Segunda fase, Grupo Oeste)"
+2005,Segunda fase,Grupo Leste,1,Persipura (Jayapura),Persipura Jayapura,3,3,0,0,3,0,9,"RSSSF (indo05: Segunda fase, Grupo Leste)"
+2005,Segunda fase,Grupo Leste,2,PSMS (Medan),PSMS Medan,3,1,1,1,2,2,4,"RSSSF (indo05: Segunda fase, Grupo Leste)"
+2005,Segunda fase,Grupo Leste,3,Persik (Kediri),Persik Kediri,3,1,0,2,3,3,3,"RSSSF (indo05: Segunda fase, Grupo Leste)"
+2005,Segunda fase,Grupo Leste,4,Arema (Malang),Arema,3,0,1,2,0,3,1,"RSSSF (indo05: Segunda fase, Grupo Leste)"
+2006,Primeira fase,Grupo Oeste,1,Arema (Malang),Arema,26,13,8,5,39,17,47,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,2,Persija (Jakarta),Persija Jakarta,26,13,8,5,26,16,47,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,3,PSIS (Semarang),PSIS Semarang,26,13,5,8,33,27,44,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,4,Persekabpas (Pasuruan),Persekabpas Pasuruan,26,12,6,8,35,27,42,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,5,PSMS (Medan),PSMS Medan,26,12,3,11,31,27,39,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,6,Sriwijaya FC (Palembang),Sriwijaya,26,8,10,8,29,24,34,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,7,Persikota (Kabup. Tangerang),Persikota Tangerang,26,9,7,10,34,37,34,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,8,Persitara (Jakarta Utara),Persitara Jakarta Utara,26,10,4,12,29,34,34,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,9,Persijap (Jepara),Persijap Jepara,26,8,9,9,25,27,33,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,10,Persita (Tangerang),Persita Tangerang,26,8,8,10,25,30,32,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,11,Semen Padang,Semen Padang,26,8,6,12,20,24,30,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,12,Persib (Bandung),Persib Bandung,26,7,8,11,23,30,29,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,13,PSDS (Lubuk Pakam),PSDS Deli Serdang,26,8,5,13,32,41,29,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Oeste,14,PSIM (Yogyakarta),PSIM Yogyakarta,26,7,5,14,23,43,26,"RSSSF (indo06: Primeira fase, Grupo Oeste)"
+2006,Primeira fase,Grupo Leste,1,Persmin (Minahasa),Persmin Minahasa,26,16,2,8,37,26,50,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,2,Persik (Kediri),Persik Kediri,26,14,5,7,53,24,47,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,3,PSM (Makassar),PSM Makassar,26,12,6,8,44,32,42,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,4,Persiba (Balikpapan),Persiba Balikpapan,26,12,5,9,35,28,41,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,5,Persiwa (Wamena),Persiwa Wamena,26,11,7,8,34,34,40,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,6,Persela (Lamongan),Persela Lamongan,26,10,8,8,23,23,38,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,7,Persema (Malang),Persema Malang,26,11,3,12,39,37,36,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,8,Persipura (Jayapura),Persipura Jayapura,26,9,8,9,27,23,35,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,9,Persiter (Ternate),Persiter Ternate,26,10,5,11,33,34,35,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,10,PKT (Bontang),Bontang,26,10,5,11,33,42,35,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,11,Persibom (Kotamobagu),Persibom Bolaang Mongondow,26,9,6,11,35,46,33,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,12,Delta Putra Sidoarjo,Deltras,26,9,5,12,35,32,32,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,13,"PSS (Sleman, Yogyakarta)",PSS Sleman,26,6,5,15,18,40,23,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Primeira fase,Grupo Leste,14,Persegi (Mojokerto),Persegi,26,5,6,15,24,49,21,"RSSSF (indo06: Primeira fase, Grupo Leste)"
+2006,Segunda fase,Grupo Oeste,1,Persik (Kediri),Persik Kediri,3,2,1,0,4,1,7,"RSSSF (indo06: Segunda fase, Grupo Oeste)"
+2006,Segunda fase,Grupo Oeste,2,PSIS (Semarang),PSIS Semarang,3,2,0,1,3,3,6,"RSSSF (indo06: Segunda fase, Grupo Oeste)"
+2006,Segunda fase,Grupo Oeste,3,Arema (Malang),Arema,3,1,0,2,3,2,3,"RSSSF (indo06: Segunda fase, Grupo Oeste)"
+2006,Segunda fase,Grupo Oeste,4,Persiba (Balikpapan),Persiba Balikpapan,3,0,1,2,0,4,1,"RSSSF (indo06: Segunda fase, Grupo Oeste)"
+2006,Segunda fase,Grupo Leste,1,Persekabpas (Pasuruan),Persekabpas Pasuruan,3,2,1,0,10,4,7,"RSSSF (indo06: Segunda fase, Grupo Leste)"
+2006,Segunda fase,Grupo Leste,2,Persmin (Minahasa),Persmin Minahasa,3,0,3,0,4,4,3,"RSSSF (indo06: Segunda fase, Grupo Leste)"
+2006,Segunda fase,Grupo Leste,3,Persija (Jakarta),Persija Jakarta,3,0,2,1,1,3,2,"RSSSF (indo06: Segunda fase, Grupo Leste)"
+2006,Segunda fase,Grupo Leste,4,PSM (Makassar),PSM Makassar,3,0,2,1,3,7,2,"RSSSF (indo06: Segunda fase, Grupo Leste)"
+2007,Primeira fase,Grupo Oeste,1,Sriwijaya FC (Palembang),Sriwijaya,34,20,6,8,59,31,66,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,2,Persija (Jakarta),Persija Jakarta,34,18,7,9,55,40,61,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,3,PSMS (Medan),PSMS Medan,34,17,7,10,44,28,58,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,4,Persik (Kediri),Persik Kediri,34,17,5,12,61,51,56,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,5,Persib (Bandung),Persib Bandung,34,15,9,10,45,29,54,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,6,Persela (Lamongan),Persela Lamongan,34,15,9,10,41,34,54,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,7,Persitara (Jakarta Utara),Persitara Jakarta Utara,34,15,8,11,39,33,53,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,8,Pelita Jaya (Purwakarta),Pelita Jaya,34,15,7,12,43,30,52,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,9,Persita (Tangerang),Persita Tangerang,34,13,11,10,33,36,50,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,10,PSIS (Semarang),PSIS Semarang,34,13,10,11,44,34,49,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,11,Persikabo (Bogor),Persikabo Bogor,34,12,12,10,46,38,48,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,12,"PSS (Sleman, Yogyakarta)",PSS Sleman,34,12,10,12,42,43,46,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,13,Persema (Malang),Persema Malang,34,12,9,13,35,46,45,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,14,PSDS (Lubuk Pakam),PSDS Deli Serdang,34,12,8,14,39,40,44,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,15,Persikota (Kabup. Tangerang),Persikota Tangerang,34,6,12,16,26,41,30,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,16,Semen Padang,Semen Padang,34,7,6,21,21,44,27,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,17,Persiraja (Banda Aceh),Persiraja Banda Aceh,34,6,8,20,18,59,26,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Oeste,18,PSSB (Bireuen),PSSB Bireuen,34,6,6,22,26,60,24,"RSSSF (indo07: Primeira fase, Grupo Oeste)"
+2007,Primeira fase,Grupo Leste,1,Persipura (Jayapura),Persipura Jayapura,34,19,7,8,54,24,64,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,2,Persiwa (Wamena),Persiwa Wamena,34,18,5,11,56,30,59,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,3,Delta Putra Sidoarjo,Deltras,34,17,8,9,47,30,59,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,4,Arema (Malang),Arema,34,15,12,7,45,28,57,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,5,PSM (Makassar),PSM Makassar,34,17,6,11,43,33,57,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,6,Persiter (Ternate),Persiter Ternate,34,17,6,11,33,28,57,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,7,Persiba (Balikpapan),Persiba Balikpapan,34,16,7,11,48,35,55,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,8,Persmin (Minahasa),Persmin Minahasa,34,14,11,9,43,34,53,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,9,Persijap (Jepara),Persijap Jepara,34,15,7,12,38,36,52,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,10,Persibom (Kotamobagu),Persibom Bolaang Mongondow,34,13,7,14,41,47,46,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,11,Persis (Solo),Persis Solo,34,12,7,15,43,43,43,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,12,Persma (Manado),Persma Manado,34,10,11,13,32,50,41,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,13,PKT (Bontang),Bontang,34,10,9,15,33,42,39,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,14,Persebaya (Surabaya),Persebaya Surabaya,34,11,6,17,36,50,39,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,15,PSIM (Yogyakarta),PSIM Yogyakarta,34,8,8,18,30,45,32,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,16,Persekabpas (Pasuruan),Persekabpas Pasuruan,34,8,8,18,34,52,32,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,17,Perseman (Manokwari),Perseman Manokwari,34,8,8,18,28,55,32,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Primeira fase,Grupo Leste,18,Persegi Bali FC (Gianyar),Persegi,34,6,11,17,24,46,29,"RSSSF (indo07: Primeira fase, Grupo Leste)"
+2007,Segunda fase,Grupo Oeste,1,Sriwijaya FC (Palembang),Sriwijaya,3,1,2,0,4,2,5,"RSSSF (indo07: Segunda fase, Grupo Oeste)"
+2007,Segunda fase,Grupo Oeste,2,PSMS (Medan),PSMS Medan,3,1,1,1,4,4,4,"RSSSF (indo07: Segunda fase, Grupo Oeste)"
+2007,Segunda fase,Grupo Oeste,3,Arema (Malang),Arema,3,1,1,1,3,4,4,"RSSSF (indo07: Segunda fase, Grupo Oeste)"
+2007,Segunda fase,Grupo Oeste,4,Persiwa (Wamena),Persiwa Wamena,3,0,2,1,3,4,2,"RSSSF (indo07: Segunda fase, Grupo Oeste)"
+2007,Segunda fase,Grupo Leste,1,Persipura (Jayapura),Persipura Jayapura,3,2,1,0,8,1,7,"RSSSF (indo07: Segunda fase, Grupo Leste)"
+2007,Segunda fase,Grupo Leste,2,Persija (Jakarta),Persija Jakarta,3,1,2,0,3,2,5,"RSSSF (indo07: Segunda fase, Grupo Leste)"
+2007,Segunda fase,Grupo Leste,3,Persik (Kediri),Persik Kediri,3,1,1,1,4,6,4,"RSSSF (indo07: Segunda fase, Grupo Leste)"
+2007,Segunda fase,Grupo Leste,4,Delta Putra Sidoarjo,Deltras,3,0,0,3,0,6,0,"RSSSF (indo07: Segunda fase, Grupo Leste)"
+2008/09,Liga,,1,Persipura (Jayapura),Persipura Jayapura,34,25,5,4,81,25,80,RSSSF (indo08: Final Table:)
+2008/09,Liga,,2,Persiwa (Wamena),Persiwa Wamena,34,21,3,10,57,32,66,RSSSF (indo08: Final Table:)
+2008/09,Liga,,3,Persib (Bandung),Persib Bandung,34,20,6,8,63,40,66,RSSSF (indo08: Final Table:)
+2008/09,Liga,,4,Persik (Kediri),Persik Kediri,34,16,7,11,53,46,55,RSSSF (indo08: Final Table:)
+2008/09,Liga,,5,Sriwijaya FC (Palembang),Sriwijaya,34,15,9,10,60,45,54,RSSSF (indo08: Final Table:)
+2008/09,Liga,,6,Persela (Lamongan),Persela Lamongan,34,16,6,12,41,35,54,RSSSF (indo08: Final Table:)
+2008/09,Liga,,7,Persija (Jakarta),Persija Jakarta,34,15,8,11,61,48,53,RSSSF (indo08: Final Table:)
+2008/09,Liga,,8,PSM (Makassar),PSM Makassar,34,13,12,9,42,44,51,RSSSF (indo08: Final Table:)
+2008/09,Liga,,9,Pelita Jaya (Bandung),Pelita Jaya,34,14,7,13,36,35,49,RSSSF (indo08: Final Table:)
+2008/09,Liga,,10,Arema (Malang),Arema,34,13,8,13,40,42,47,RSSSF (indo08: Final Table:)
+2008/09,Liga,,11,Persijap (Jepara),Persijap Jepara,34,12,10,12,42,40,46,RSSSF (indo08: Final Table:)
+2008/09,Liga,,12,Persiba (Balikpapan),Persiba Balikpapan,34,13,7,14,40,42,46,RSSSF (indo08: Final Table:)
+2008/09,Liga,,13,PKT (Bontang),Bontang,34,9,10,15,43,54,37,RSSSF (indo08: Final Table:)
+2008/09,Liga,,14,Persitara (Jakarta Utara),Persitara Jakarta Utara,34,9,9,16,41,50,36,RSSSF (indo08: Final Table:)
+2008/09,Liga,,15,PSMS (Medan),PSMS Medan,34,6,13,15,41,54,31,RSSSF (indo08: Final Table:)
+2008/09,Liga,,16,Delta Putra Sidoarjo,Deltras,34,7,8,19,30,55,29,RSSSF (indo08: Final Table:)
+2008/09,Liga,,17,Persita (Tangerang),Persita Tangerang,34,6,7,21,26,65,25,RSSSF (indo08: Final Table:)
+2008/09,Liga,,18,PSIS (Semarang),PSIS Semarang,34,4,9,21,17,62,21,RSSSF (indo08: Final Table:)
+2009/10,Liga,,1,Arema (Malang),Arema,34,23,4,7,57,22,73,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,2,Persipura (Jayapura),Persipura Jayapura,34,18,13,3,62,32,67,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,3,Persiba (Balikpapan),Persiba Balikpapan,34,15,9,10,44,31,54,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,4,Persib (Bandung),Persib Bandung,34,16,5,13,50,36,53,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,5,Persija (Jakarta),Persija Jakarta,34,14,10,10,41,36,52,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,6,Persiwa (Wamena),Persiwa Wamena,34,15,5,14,57,56,50,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,7,PSPS (Pekanbaru),PSPS Pekanbaru,34,14,7,13,43,37,49,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,8,Sriwijaya FC (Palembang),Sriwijaya,34,14,6,14,48,49,48,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,9,Persijap (Jepara),Persijap Jepara,34,13,7,14,40,45,46,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,10,Persema (Malang),Persema Malang,34,13,6,15,43,52,45,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,11,Bontang FC (Bontang),Bontang,34,12,8,14,53,52,44,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,12,Persisam Putera (Samarinda),Putra Samarinda,34,12,8,14,38,41,44,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,13,PSM (Makassar),PSM Makassar,34,12,7,15,31,46,43,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,14,Persela (Lamongan),Persela Lamongan,34,12,6,16,45,55,42,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,15,Pelita Jaya Jawa Barat (Karawang),Pelita Jaya,34,10,9,15,42,53,39,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,16,Persik (Kediri),Persik Kediri,34,10,9,15,41,55,39,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,17,Persebaya (Surabaya),Persebaya Surabaya,34,10,6,18,42,58,36,RSSSF (indo2010: Final Table:)
+2009/10,Liga,,18,Persitara (Jakarta Utara),Persitara Jakarta Utara,34,7,7,20,36,57,28,RSSSF (indo2010: Final Table:)
+2010/11,Liga,,1,Persipura (Jayapura),Persipura Jayapura,28,17,9,2,63,23,60,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,2,Arema (Malang),Arema,28,15,7,6,52,25,52,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,3,Persija (Jakarta),Persija Jakarta,28,15,7,6,52,28,52,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,4,Semen Padang,Semen Padang,28,12,12,4,41,27,48,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,5,Sriwijaya FC (Palembang),Sriwijaya,28,13,7,8,43,32,46,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,6,Persisam Putera (Samarinda),Putra Samarinda,28,13,3,12,39,45,42,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,7,Persib (Bandung),Persib Bandung,28,11,6,11,44,43,39,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,8,Persiwa (Wamena),Persiwa Wamena,28,10,8,10,43,50,38,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,9,Persela (Lamongan),Persela Lamongan,28,10,7,11,30,31,37,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,10,Persiba (Balikpapan),Persiba Balikpapan,28,9,7,12,41,44,34,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,11,PSPS (Pekanbaru),PSPS Pekanbaru,28,10,3,15,38,47,33,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,12,Pelita Jaya Jawa Barat (Karawang),Pelita Jaya,28,8,5,15,31,36,29,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,13,Delta Putra Sidoarjo,Deltras,28,9,2,17,34,52,29,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,14,Persijap (Jepara),Persijap Jepara,28,7,7,14,28,50,28,RSSSF (indo2011: Final Table:)
+2010/11,Liga,,15,Bontang FC (Bontang),Bontang,28,3,6,19,33,79,15,RSSSF (indo2011: Final Table:)
+2011/12,Liga,,1,Sriwijaya FC (Palembang),Sriwijaya,34,25,4,5,71,31,79,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,2,Persipura (Jayapura),Persipura Jayapura,34,20,8,6,65,35,68,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,3,Persiwa (Wamena),Persiwa Wamena,34,19,4,11,59,41,61,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,4,Persela (Lamongan),Persela Lamongan,34,15,11,8,58,42,56,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,5,Persija (Jakarta),Persija Jakarta,34,14,10,10,53,36,52,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,6,Pelita Jaya Jawa Barat (Karawang),Pelita Jaya,34,15,6,13,68,51,51,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,7,Persiba (Balikpapan),Persiba Balikpapan,34,14,9,11,60,55,51,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,8,Persib (Bandung),Persib Bandung,34,14,7,13,49,49,49,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,9,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,34,14,5,15,57,56,47,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,10,Persidafon (Dafonsoro),Persidafon Dafonsoro,34,13,7,14,57,65,46,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,11,Persisam Putera (Samarinda),Putra Samarinda,34,12,7,15,44,42,43,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,12,Arema (Malang),Arema,34,10,8,16,45,51,38,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,13,PSPS (Pekanbaru),PSPS Pekanbaru,34,11,5,18,40,54,38,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,14,Persiram (Raja Ampat),Persiram Raja Ampat,34,10,8,16,45,63,38,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,15,Gresik United,Gresik United,34,11,5,18,35,69,38,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,16,PSMS (Medan),PSMS Medan,34,9,9,16,43,62,36,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,17,Delta Putra Sidoarjo,Deltras,34,9,8,17,34,48,35,RSSSF (indo2012: Final Table:)
+2011/12,Liga,,18,PSAP (Sigli),PSAP Sigli,34,6,9,19,32,65,27,RSSSF (indo2012: Final Table:)
+2013,Liga,,1,Persipura (Jayapura),Persipura Jayapura,34,25,7,2,82,18,82,RSSSF (indo2013: Final Table:)
+2013,Liga,,2,Arema Indonesia (Malang),Arema,34,21,6,7,70,33,69,RSSSF (indo2013: Final Table:)
+2013,Liga,,3,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,34,19,8,7,60,42,65,RSSSF (indo2013: Final Table:)
+2013,Liga,,4,Persib (Bandung),Persib Bandung,34,18,9,7,72,43,63,RSSSF (indo2013: Final Table:)
+2013,Liga,,5,Sriwijaya FC (Palembang),Sriwijaya,34,17,6,11,56,61,57,RSSSF (indo2013: Final Table:)
+2013,Liga,,6,PS Barito Putera (Banjarmasin),Barito Putera,34,15,9,10,55,40,54,RSSSF (indo2013: Final Table:)
+2013,Liga,,7,Persisam Putera (Samarinda),Putra Samarinda,34,14,8,12,59,51,50,RSSSF (indo2013: Final Table:)
+2013,Liga,,8,Persiram (Raja Ampat),Persiram Raja Ampat,34,11,12,11,41,37,45,RSSSF (indo2013: Final Table:)
+2013,Liga,,9,Gresik United,Gresik United,34,12,9,13,41,45,45,RSSSF (indo2013: Final Table:)
+2013,Liga,,10,Persepam Madura United (Pamekasan),Persepam Madura Utama,34,12,7,15,42,51,43,RSSSF (indo2013: Final Table:)
+2013,Liga,,11,Persija (Jakarta),Persija Jakarta,34,12,6,16,46,45,42,RSSSF (indo2013: Final Table:)
+2013,Liga,,12,Persela (Lamongan),Persela Lamongan,34,10,11,13,56,46,41,RSSSF (indo2013: Final Table:)
+2013,Liga,,13,Persiba (Balikpapan),Persiba Balikpapan,34,10,10,14,42,48,40,RSSSF (indo2013: Final Table:)
+2013,Liga,,14,Persita (Tangerang),Persita Tangerang,34,9,11,14,34,52,38,RSSSF (indo2013: Final Table:)
+2013,Liga,,15,Pelita Bandung Raya,Pelita Jaya,34,7,13,14,44,51,34,RSSSF (indo2013: Final Table:)
+2013,Liga,,16,Persidafon (Dafonsoro),Persidafon Dafonsoro,34,8,6,20,39,66,30,RSSSF (indo2013: Final Table:)
+2013,Liga,,17,Persiwa (Wamena),Persiwa Wamena,34,9,3,22,33,62,30,RSSSF (indo2013: Final Table:)
+2013,Liga,,18,PSPS (Pekanbaru),PSPS Pekanbaru,34,4,5,25,26,107,17,RSSSF (indo2013: Final Table:)
+2014,Primeira fase,Grupo Oeste,1,Arema Cronus Indonesia (Malang),Arema,20,14,4,2,49,13,46,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,2,Persib (Bandung),Persib Bandung,20,12,5,3,42,20,41,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,3,Semen Padang,Semen Padang,20,11,5,4,30,17,38,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,4,Pelita Bandung Raya,Pelita Jaya,20,10,5,5,30,21,35,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,5,Persija (Jakarta),Persija Jakarta,20,9,7,4,27,15,34,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,6,Sriwijaya FC (Palembang),Sriwijaya,20,6,5,9,22,29,23,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,7,PS Barito Putera (Banjarmasin),Barito Putera,20,6,4,10,23,31,22,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,8,Persik (Kediri),Persik Kediri,20,6,3,11,29,36,21,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,9,Gresik United,Gresik United,20,4,9,7,20,32,21,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,10,Persita (Tangerang),Persita Tangerang,20,4,3,13,21,35,15,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Oeste,11,Persijap (Jepara),Persijap Jepara,20,2,2,16,11,55,8,"RSSSF (indo2014: Primeira fase, Grupo Oeste)"
+2014,Primeira fase,Grupo Leste,1,Persebaya (Surabaya),Bhayangkara,20,14,4,2,47,13,43,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,2,Persipura (Jayapura),Persipura Jayapura,20,10,9,1,29,15,39,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,3,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,20,11,4,5,34,18,37,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,4,Persela (Lamongan),Persela Lamongan,20,8,4,8,28,33,28,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,5,Persiba (Balikpapan),Persiba Balikpapan,20,7,4,9,21,28,25,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,6,Persisam Putera (Samarinda),Putra Samarinda,20,6,7,7,29,22,25,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,7,PSM (Makassar),PSM Makassar,20,7,4,9,22,26,25,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,8,Perseru (Serui),Badak Lampung,20,6,5,9,21,29,23,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,9,Persiram (Raja Ampat),Persiram Raja Ampat,20,6,5,9,17,21,23,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,10,Persepam Madura United (Pamekasan),Persepam Madura Utama,20,6,5,9,28,35,23,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Primeira fase,Grupo Leste,11,Persiba (Bantul),Persiba Bantul,20,2,3,15,17,53,9,"RSSSF (indo2014: Primeira fase, Grupo Leste)"
+2014,Segunda fase,Grupo 1,1,Persipura (Jayapura),Persipura Jayapura,6,4,0,2,9,6,12,"RSSSF (indo2014: Segunda fase, Grupo 1)"
+2014,Segunda fase,Grupo 1,2,Arema Cronus Indonesia (Malang),Arema,6,3,2,1,14,7,11,"RSSSF (indo2014: Segunda fase, Grupo 1)"
+2014,Segunda fase,Grupo 1,3,Semen Padang,Semen Padang,6,3,1,2,10,8,10,"RSSSF (indo2014: Segunda fase, Grupo 1)"
+2014,Segunda fase,Grupo 1,4,Persela (Lamongan),Persela Lamongan,6,0,1,5,6,18,1,"RSSSF (indo2014: Segunda fase, Grupo 1)"
+2014,Segunda fase,Grupo 2,1,Persib (Bandung),Persib Bandung,6,4,1,1,11,7,13,"RSSSF (indo2014: Segunda fase, Grupo 2)"
+2014,Segunda fase,Grupo 2,2,Pelita Bandung Raya,Pelita Jaya,6,2,2,2,4,4,8,"RSSSF (indo2014: Segunda fase, Grupo 2)"
+2014,Segunda fase,Grupo 2,3,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,6,1,2,3,8,10,5,"RSSSF (indo2014: Segunda fase, Grupo 2)"
+2014,Segunda fase,Grupo 2,4,Persebaya (Surabaya),Bhayangkara,6,0,5,1,7,9,5,"RSSSF (indo2014: Segunda fase, Grupo 2)"
+2015,Liga,,1,Gresik United,Gresik United,3,3,0,0,6,3,9,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,2,Persipura (Jayapura),Persipura Jayapura,2,2,0,0,7,2,6,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,3,Persib (Bandung),Persib Bandung,2,2,0,0,4,0,6,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,4,PSM (Makassar),PSM Makassar,2,1,1,0,7,3,4,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,5,Arema Cronus Indonesia (Malang),Arema,2,1,1,0,5,4,4,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,6,Perseru (Serui),Badak Lampung,2,1,1,0,3,2,4,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,7,Persebaya (Surabaya),Bhayangkara,2,1,1,0,2,1,4,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,8,Sriwijaya FC (Palembang),Sriwijaya,3,0,3,0,6,6,3,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,9,PS Barito Putera (Banjarmasin),Barito Putera,3,1,0,2,2,2,3,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,10,Persela (Lamongan),Persela Lamongan,2,1,0,1,1,2,3,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,11,Persija (Jakarta),Persija Jakarta,2,0,1,1,4,5,1,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,12,Pusamania Borneo FC (Samarinda),Borneo Samarinda,2,0,1,1,2,3,1,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,13,Semen Padang,Semen Padang,2,0,1,1,2,3,1,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,14,Persiram (Raja Ampat),Persiram Raja Ampat,2,0,1,1,1,3,1,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,15,Pelita Bandung Raya,Pelita Jaya,2,0,1,1,1,4,1,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,16,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,2,0,0,2,2,4,0,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,17,Bali United Pusam (Gianyar),Bali United,2,0,0,2,3,7,0,RSSSF (indo2015: Table at abandonment:)
+2015,Liga,,18,Persiba (Balikpapan),Persiba Balikpapan,1,0,0,1,0,4,0,RSSSF (indo2015: Table at abandonment:)
+2016,Liga,,1,Persipura (Jayapura),Persipura Jayapura,34,20,8,6,53,27,68,RSSSF (indo2016: Final Table:)
+2016,Liga,,2,Arema Cronus (Malang),Arema,34,18,10,6,46,22,64,RSSSF (indo2016: Final Table:)
+2016,Liga,,3,Madura United FC (Pamekasan),Madura United,34,18,7,9,56,40,61,RSSSF (indo2016: Final Table:)
+2016,Liga,,4,Sriwijaya FC (Palembang),Sriwijaya,34,15,11,8,62,39,56,RSSSF (indo2016: Final Table:)
+2016,Liga,,5,Persib (Bandung),Persib Bandung,34,15,10,9,45,33,55,RSSSF (indo2016: Final Table:)
+2016,Liga,,6,Bhayangkara FC (Sidoarjo),Bhayangkara,34,15,9,10,50,34,54,RSSSF (indo2016: Final Table:)
+2016,Liga,,7,PSM (Makassar),PSM Makassar,34,16,6,12,52,46,54,RSSSF (indo2016: Final Table:)
+2016,Liga,,8,Semen Padang,Semen Padang,34,15,7,12,46,34,52,RSSSF (indo2016: Final Table:)
+2016,Liga,,9,Pusamania Borneo FC (Samarinda),Borneo Samarinda,34,14,8,12,62,41,50,RSSSF (indo2016: Final Table:)
+2016,Liga,,10,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,34,13,10,11,47,43,49,RSSSF (indo2016: Final Table:)
+2016,Liga,,11,Perseru (Serui),Badak Lampung,34,13,7,14,38,51,46,RSSSF (indo2016: Final Table:)
+2016,Liga,,12,Bali United FC (Gianyar),Bali United,34,10,10,14,36,52,40,RSSSF (indo2016: Final Table:)
+2016,Liga,,13,Persiba (Balikpapan),Persiba Balikpapan,34,9,8,17,38,52,35,RSSSF (indo2016: Final Table:)
+2016,Liga,,14,Persija (Jakarta),Persija Jakarta,34,8,11,15,25,42,35,RSSSF (indo2016: Final Table:)
+2016,Liga,,15,Persela (Lamongan),Persela Lamongan,34,9,8,17,40,59,35,RSSSF (indo2016: Final Table:)
+2016,Liga,,16,PS Barito Putera (Banjarmasin),Barito Putera,34,8,9,17,40,50,33,RSSSF (indo2016: Final Table:)
+2016,Liga,,17,Persegres Gresik United,Gresik United,34,7,8,19,30,63,29,RSSSF (indo2016: Final Table:)
+2016,Liga,,18,PS.TNI (Bandung),Persikabo 1973,34,7,5,22,37,75,26,RSSSF (indo2016: Final Table:)
+2017,Liga,,1,Bhayangkara FC (Bekasi),Bhayangkara,34,22,2,10,61,40,68,RSSSF (indo2017: Final Table:)
+2017,Liga,,2,Bali United FC (Gianyar),Bali United,34,21,5,8,76,38,68,RSSSF (indo2017: Final Table:)
+2017,Liga,,3,PSM (Makassar),PSM Makassar,34,19,8,7,67,38,65,RSSSF (indo2017: Final Table:)
+2017,Liga,,4,Persija (Jakarta),Persija Jakarta,34,17,10,7,46,24,61,RSSSF (indo2017: Final Table:)
+2017,Liga,,6,Madura United FC (Pamekasan),Madura United,34,17,9,8,58,44,60,RSSSF (indo2017: Final Table:)
+2017,Liga,,5,Persipura (Jayapura),Persipura Jayapura,34,17,9,8,64,37,60,RSSSF (indo2017: Final Table:)
+2017,Liga,,7,PS Barito Putera (Banjarmasin),Barito Putera,34,15,8,11,48,44,53,RSSSF (indo2017: Final Table:)
+2017,Liga,,8,Borneo FC (Samarinda),Borneo Samarinda,34,15,7,12,50,39,52,RSSSF (indo2017: Final Table:)
+2017,Liga,,9,Arema FC (Malang),Arema,34,13,10,11,43,44,49,RSSSF (indo2017: Final Table:)
+2017,Liga,,10,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,34,13,4,17,49,74,43,RSSSF (indo2017: Final Table:)
+2017,Liga,,11,Sriwijaya FC (Palembang),Sriwijaya,34,11,9,14,50,50,42,RSSSF (indo2017: Final Table:)
+2017,Liga,,12,PS.TNI (Pakansari),Persikabo 1973,34,12,6,16,46,58,42,RSSSF (indo2017: Final Table:)
+2017,Liga,,13,Persib (Bandung),Persib Bandung,34,9,14,11,39,34,41,RSSSF (indo2017: Final Table:)
+2017,Liga,,14,Persela (Lamongan),Persela Lamongan,34,12,4,18,49,55,40,RSSSF (indo2017: Final Table:)
+2017,Liga,,15,Perseru (Serui),Badak Lampung,34,10,7,17,35,45,37,RSSSF (indo2017: Final Table:)
+2017,Liga,,16,Semen Padang,Semen Padang,34,9,8,17,34,52,35,RSSSF (indo2017: Final Table:)
+2017,Liga,,17,Persiba (Balikpapan),Persiba Balikpapan,34,7,6,21,41,62,27,RSSSF (indo2017: Final Table:)
+2017,Liga,,18,Persegres Gresik United,Gresik United,34,2,4,28,26,104,10,RSSSF (indo2017: Final Table:)
+2018,Liga,,1,Persija (Jakarta),Persija Jakarta,34,18,8,8,53,36,62,RSSSF (indo2018: Final Table:)
+2018,Liga,,2,PSM (Makassar),PSM Makassar,34,17,10,7,57,42,61,RSSSF (indo2018: Final Table:)
+2018,Liga,,3,Bhayangkara FC (Jakarta Timur),Bhayangkara,34,15,8,11,41,39,53,RSSSF (indo2018: Final Table:)
+2018,Liga,,4,Persib (Bandung),Persib Bandung,34,14,10,10,49,41,52,RSSSF (indo2018: Final Table:)
+2018,Liga,,5,Persebaya (Surabaya),Persebaya Surabaya,34,14,8,12,60,48,50,RSSSF (indo2018: Final Table:)
+2018,Liga,,6,Arema FC (Malang),Arema,34,14,8,12,53,42,50,RSSSF (indo2018: Final Table:)
+2018,Liga,,7,Borneo FC (Samarinda),Borneo Samarinda,34,14,6,14,50,49,48,RSSSF (indo2018: Final Table:)
+2018,Liga,,8,Madura United FC (Pamekasan),Madura United,34,13,9,12,47,50,48,RSSSF (indo2018: Final Table:)
+2018,Liga,,9,PS Barito Putera (Banjarmasin),Barito Putera,34,12,11,11,52,55,47,RSSSF (indo2018: Final Table:)
+2018,Liga,,10,PSIS (Semarang),PSIS Semarang,34,13,7,14,39,42,46,RSSSF (indo2018: Final Table:)
+2018,Liga,,11,Bali United FC (Gianyar),Bali United,34,12,9,13,44,48,45,RSSSF (indo2018: Final Table:)
+2018,Liga,,12,Persipura (Jayapura),Persipura Jayapura,34,12,8,14,49,46,44,RSSSF (indo2018: Final Table:)
+2018,Liga,,13,Persela (Lamongan),Persela Lamongan,34,11,10,13,53,52,43,RSSSF (indo2018: Final Table:)
+2018,Liga,,14,Perseru (Serui),Badak Lampung,34,11,9,14,34,41,42,RSSSF (indo2018: Final Table:)
+2018,Liga,,15,PS.TIRA (Bantul),Persikabo 1973,34,12,6,16,48,57,42,RSSSF (indo2018: Final Table:)
+2018,Liga,,16,Mitra Kukar (Kutai Kartanegara),Mitra Kukar,34,12,3,19,45,58,39,RSSSF (indo2018: Final Table:)
+2018,Liga,,17,Sriwijaya FC (Palembang),Sriwijaya,34,11,6,17,48,56,39,RSSSF (indo2018: Final Table:)
+2018,Liga,,18,PSMS (Medan),PSMS Medan,34,11,4,19,50,70,37,RSSSF (indo2018: Final Table:)
+2019,Liga,,1,Bali United FC (Gianyar),Bali United,34,19,7,8,48,35,64,RSSSF (indo2019: Final Table:)
+2019,Liga,,2,Persebaya (Surabaya),Persebaya Surabaya,34,14,12,8,57,43,54,RSSSF (indo2019: Final Table:)
+2019,Liga,,3,Persipura (Jayapura),Persipura Jayapura,34,14,11,9,47,38,53,RSSSF (indo2019: Final Table:)
+2019,Liga,,4,Bhayangkara FC (Jakarta Timur),Bhayangkara,34,14,11,9,51,43,53,RSSSF (indo2019: Final Table:)
+2019,Liga,,5,Madura United FC (Pamekasan),Madura United,34,15,8,11,55,44,53,RSSSF (indo2019: Final Table:)
+2019,Liga,,6,Persib (Bandung),Persib Bandung,34,13,12,9,49,39,51,RSSSF (indo2019: Final Table:)
+2019,Liga,,7,Borneo FC (Samarinda),Borneo Samarinda,34,12,15,7,55,42,51,RSSSF (indo2019: Final Table:)
+2019,Liga,,8,PSS (Sleman),PSS Sleman,34,12,12,10,45,42,48,RSSSF (indo2019: Final Table:)
+2019,Liga,,9,Arema FC (Malang),Arema,34,13,7,14,59,62,46,RSSSF (indo2019: Final Table:)
+2019,Liga,,10,Persija (Jakarta),Persija Jakarta,34,11,11,12,43,42,44,RSSSF (indo2019: Final Table:)
+2019,Liga,,11,Persela (Lamongan),Persela Lamongan,34,11,11,12,47,45,44,RSSSF (indo2019: Final Table:)
+2019,Liga,,12,PSM (Makassar),PSM Makassar,34,13,5,16,50,50,44,RSSSF (indo2019: Final Table:)
+2019,Liga,,13,PS Barito Putera (Banjarmasin),Barito Putera,34,11,10,13,45,51,43,RSSSF (indo2019: Final Table:)
+2019,Liga,,14,PSIS (Semarang),PSIS Semarang,34,12,7,15,36,41,43,RSSSF (indo2019: Final Table:)
+2019,Liga,,15,TIRA-Persikabo (Bogor),Persikabo 1973,34,10,12,12,51,57,42,RSSSF (indo2019: Final Table:)
+2019,Liga,,16,Badak Lampung FC (Bandar Lampung),Badak Lampung,34,8,9,17,35,65,33,RSSSF (indo2019: Final Table:)
+2019,Liga,,17,Semen Padang FC,Semen Padang,34,7,11,16,32,45,32,RSSSF (indo2019: Final Table:)
+2019,Liga,,18,Kalteng Putera FC (Palangkaraya),Kalteng Putra,34,8,7,19,33,54,31,RSSSF (indo2019: Final Table:)
+2020,Liga,,1,Persib (Bandung),Persib Bandung,3,3,0,0,7,2,9,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,2,Bali United FC (Gianyar),Bali United,3,2,1,0,5,2,7,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,3,Borneo FC (Samarinda),Borneo Samarinda,3,2,0,1,6,4,6,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,4,Persipura (Jayapura),Persipura Jayapura,3,2,0,1,6,5,6,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,5,PSIS (Semarang),PSIS Semarang,3,2,0,1,5,4,6,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,6,PSM (Makassar),PSM Makassar,3,1,2,0,4,3,5,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,7,Persiraja (Banda Aceh),Persiraja Banda Aceh,3,1,2,0,1,0,5,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,8,Madura United FC (Pamekasan),Madura United,3,1,1,1,5,3,4,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,9,Persija (Jakarta),Persija Jakarta,2,1,1,0,5,4,4,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,10,Persikabo 1973 (Bogor),Persikabo 1973,3,1,1,1,3,3,4,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,11,Bhayangkara FC (Jakarta Timur),Bhayangkara,3,0,3,0,3,3,3,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,12,Arema FC (Malang),Arema,3,1,0,2,3,4,3,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,13,Persik (Kediri),Persik Kediri,3,0,2,1,2,3,2,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,14,Persita (Tangerang),Persita Tangerang,3,0,2,1,2,4,2,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,15,Persebaya (Surabaya),Persebaya Surabaya,2,0,1,1,4,5,1,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,16,PSS (Sleman),PSS Sleman,3,0,1,2,2,4,1,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,17,PS Barito Putera (Banjarmasin),Barito Putera,3,0,1,2,2,7,1,RSSSF (indo2020: Table at abandonment:)
+2020,Liga,,18,Persela (Lamongan),Persela Lamongan,3,0,0,3,3,8,0,RSSSF (indo2020: Table at abandonment:)
+2021/22,Liga,,1,Bali United FC (Gianyar),Bali United,34,23,6,5,57,26,75,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,2,Persib (Bandung),Persib Bandung,34,20,9,5,48,22,69,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,3,Bhayangkara FC (Jakarta Timur),Bhayangkara,34,19,9,6,48,27,66,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,4,Arema FC (Malang),Arema,34,18,11,5,44,25,65,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,5,Persebaya (Surabaya),Persebaya Surabaya,34,18,9,7,56,35,63,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,6,Borneo FC (Samarinda),Borneo Samarinda,34,14,10,10,43,35,52,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,7,PSIS (Semarang),PSIS Semarang,34,11,13,10,35,34,46,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,8,Persija (Jakarta),Persija Jakarta,34,11,12,11,43,40,45,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,9,Madura United FC (Pamekasan),Madura United,34,10,11,13,45,43,41,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,10,TIRA-Persikabo (Bogor),Persikabo 1973,34,10,10,14,49,48,40,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,11,Persik (Kediri),Persik Kediri,34,9,12,13,33,39,39,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,12,Persita (Tangerang),Persita Tangerang,34,9,12,13,39,49,39,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,13,PSS (Sleman),PSS Sleman,34,10,9,15,40,48,39,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,14,PSM (Makassar),PSM Makassar,34,8,14,12,31,41,38,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,15,PS Barito Putera (Banjarmasin),Barito Putera,34,9,9,16,41,49,36,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,16,Persipura (Jayapura),Persipura Jayapura,34,10,9,15,36,47,36,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,17,Persela (Lamongan),Persela Lamongan,34,3,12,19,32,61,21,RSSSF (indo2022: Final Table:)
+2021/22,Liga,,18,Persiraja (Banda Aceh),Persiraja Banda Aceh,34,2,7,25,18,69,13,RSSSF (indo2022: Final Table:)
+2022/23,Liga,,1,PSM (Makassar),PSM Makassar,34,22,9,3,63,28,75,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,2,Persija (Jakarta),Persija Jakarta,34,20,6,8,47,27,66,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,3,Persib (Bandung),Persib Bandung,34,19,5,10,54,50,62,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,4,Borneo FC Samarinda (Samarinda),Borneo Samarinda,34,16,9,9,64,40,57,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,5,Bali United FC (Gianyar),Bali United,34,16,6,12,67,53,54,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,6,Persebaya (Surabaya),Persebaya Surabaya,34,15,7,12,52,45,52,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,7,Bhayangkara FC (Jakarta Timur),Bhayangkara,34,15,6,13,53,44,51,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,8,Madura United FC (Pamekasan),Madura United,34,14,9,11,39,36,51,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,9,Persita (Tangerang),Persita Tangerang,34,13,8,13,43,46,47,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,10,Persis (Solo),Persis Solo,34,11,11,12,50,47,44,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,11,Persik (Kediri),Persik Kediri,34,12,8,14,42,43,44,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,12,Arema FC (Malang),Arema,34,12,6,16,32,40,42,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,13,PSIS (Semarang),PSIS Semarang,34,12,5,17,44,53,41,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,14,TIRA-Persikabo (Bogor),Persikabo 1973,34,11,8,15,43,48,41,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,15,PS Barito Putera (Banjarmasin),Barito Putera,34,10,8,16,44,55,38,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,16,PSS (Sleman),PSS Sleman,34,10,4,20,34,57,34,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,17,Dewa United (Tangerang),Dewa United,34,8,9,17,34,53,33,RSSSF (indo2023: Final Table:)
+2022/23,Liga,,18,RANS Nusantara (Jakarta Utara),RANS Nusantara,34,3,10,21,40,80,19,RSSSF (indo2023: Final Table:)
+2023/24,Primeira fase,,1,Borneo FC Samarinda (Samarinda),Borneo Samarinda,34,21,7,6,53,31,70,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,2,Persib (Bandung),Persib Bandung,34,16,14,4,65,38,62,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,3,Bali United FC (Gianyar),Bali United,34,17,7,10,55,43,58,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,4,Madura United FC (Pamekasan),Madura United,34,15,10,9,58,45,55,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,5,Dewa United (Tangerang),Dewa United,34,14,12,8,59,48,54,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,6,PSIS (Semarang),PSIS Semarang,34,15,8,11,49,41,53,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,7,Persis (Solo),Persis Solo,34,14,8,12,50,47,50,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,8,Persija (Jakarta),Persija Jakarta,34,12,12,10,49,41,48,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,9,Persik (Kediri),Persik Kediri,34,13,9,12,58,55,48,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,10,PS Barito Putera (Banjarmasin),Barito Putera,34,11,13,10,51,48,46,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,11,PSM (Makassar),PSM Makassar,34,11,11,12,44,39,44,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,12,Persebaya (Surabaya),Persebaya Surabaya,34,10,12,12,33,46,42,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,13,PSS (Sleman),PSS Sleman,34,9,12,13,49,53,39,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,14,Persita (Tangerang),Persita Tangerang,34,10,9,15,44,63,39,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,15,Arema FC (Malang),Arema,34,10,8,16,42,60,38,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,16,RANS Nusantara (Jakarta Utara),RANS Nusantara,34,8,11,15,36,52,35,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,17,Bhayangkara PI FC (Jakarta Timur),Bhayangkara,34,5,11,18,42,57,26,RSSSF (indo2024: Primeira fase)
+2023/24,Primeira fase,,18,TIRA-Persikabo (Bogor),Persikabo 1973,34,4,8,22,44,74,20,RSSSF (indo2024: Primeira fase)
+2024/25,Liga,,1,Persib (Bandung),Persib Bandung,34,19,12,3,60,33,69,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,2,Dewa United (Tangerang),Dewa United,34,17,10,7,65,33,61,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,3,Malut United FC (Ternate),Malut United,34,15,12,7,48,33,57,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,4,Persebaya (Surabaya),Persebaya Surabaya,34,15,11,8,41,38,56,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,5,Borneo FC Samarinda (Samarinda),Borneo Samarinda,34,16,8,10,50,38,56,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,6,PSM (Makassar),PSM Makassar,34,13,14,7,47,34,53,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,7,Persija (Jakarta),Persija Jakarta,34,14,9,11,47,38,51,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,8,Bali United FC (Gianyar),Bali United,34,14,8,12,50,41,50,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,9,PSBS (Biak Numfor),PSBS Biak,34,13,9,12,44,47,48,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,10,Arema FC (Malang),Arema,34,13,8,13,53,51,47,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,11,Persita (Tangerang),Persita Tangerang,34,12,7,15,32,43,43,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,12,Persik (Kediri),Persik Kediri,34,10,11,13,40,42,41,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,13,Semen Padang FC,Semen Padang,34,9,9,16,38,60,36,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,14,Persis (Solo),Persis Solo,34,9,9,16,34,46,36,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,15,Madura United FC (Pamekasan),Madura United,34,10,6,18,36,58,36,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,16,PSS (Sleman),PSS Sleman,34,11,4,19,43,50,34,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,17,PS Barito Putera (Banjarmasin),Barito Putera,34,8,10,16,42,57,34,RSSSF (indo2025: Final Table:)
+2024/25,Liga,,18,PSIS (Semarang),PSIS Semarang,34,6,7,21,29,57,25,RSSSF (indo2025: Final Table:)
+2025/26,Liga,,1,Persib (Bandung),Persib Bandung,34,24,7,3,59,22,79,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,2,Borneo FC Samarinda (Samarinda),Borneo Samarinda,34,25,4,5,74,31,79,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,3,Persija (Jakarta),Persija Jakarta,34,22,5,7,65,29,71,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,4,Persebaya (Surabaya),Persebaya Surabaya,34,16,10,8,61,35,58,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,5,Bhayangkara PL (Bandar Lampung),Bhayangkara,34,16,5,13,53,45,53,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,6,Malut United FC (Ternate),Malut United,34,15,8,11,68,53,53,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,7,Dewa United Banten (Serang),Dewa United,34,16,5,13,44,37,53,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,8,Bali United FC (Gianyar),Bali United,34,14,9,11,57,48,51,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,9,Arema FC (Malang),Arema,34,13,9,12,53,47,48,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,10,Persita (Tangerang),Persita Tangerang,34,13,6,15,38,37,45,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,11,PSIM (Yogyakarta),PSIM Yogyakarta,34,11,12,11,43,44,45,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,12,Persik (Kediri),Persik Kediri,34,11,6,17,42,61,39,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,13,Persijap (Jepara),Persijap Jepara,34,9,9,16,31,45,36,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,14,Madura United FC (Pamekasan),Madura United,34,9,8,17,37,54,35,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,15,PSM (Makassar),PSM Makassar,34,8,10,16,39,49,34,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,16,Persis (Solo),Persis Solo,34,8,10,16,39,59,34,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,17,Semen Padang FC,Semen Padang,34,5,5,24,22,65,20,RSSSF (indo2026: Final Table:)
+2025/26,Liga,,18,PSBS (Biak Numfor),PSBS Biak,34,4,6,24,31,95,18,RSSSF (indo2026: Final Table:)

@@ -1,0 +1,86 @@
+temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
+1979/80,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1980/82,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1982/83,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1983/84,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1983/84,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1983/84,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1983/84,4,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+1983/84,5,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1984,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1985,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1986/87,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1987/88,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1988/89,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1990,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1990/92,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1992/93,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1993/94,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1993/94,2,Fase final,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1993/94,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1994/95,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1994/95,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1994/95,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1994/95,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1995/96,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1995/96,2,Segunda fase,grupos,3,pontos_corridos,"pontos, saldo de gols, gols pró"
+1995/96,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1995/96,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1996/97,1,Primeira fase,grupos,3,pontos_corridos,"pontos, saldo de gols, gols pró"
+1996/97,2,Segunda fase,grupos,3,pontos_corridos,"pontos, saldo de gols, gols pró"
+1996/97,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1996/97,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1997/98,1,Primeira fase,grupos,3,pontos_corridos,"pontos, saldo de gols, gols pró"
+1998/99,1,Primeira fase,grupos,5,pontos_corridos,"pontos, saldo de gols, gols pró"
+1998/99,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1998/99,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1998/99,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+1999/00,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1999/00,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+1999/00,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+1999/00,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2001,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2001,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2002,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2002,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2002,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2002,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2003,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2004,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2005,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2005,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2005,3,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2005,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2006,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2006,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2006,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2006,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2007,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2007,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2007,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2007,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2008/09,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2009/10,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2010/11,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2011/12,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2013,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
+2014,3,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2014,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2015,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2016,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2017,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2018,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2019,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2020,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021/22,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2022/23,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2023/24,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2023/24,2,Semifinais,mata_mata,,ida_volta,"gols no agregado, pênaltis"
+2023/24,3,Disputa do 3º lugar,mata_mata,,ida_volta,"gols no agregado, pênaltis"
+2023/24,4,Final,mata_mata,,ida_volta,"gols no agregado, pênaltis"
+2024/25,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2025/26,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
