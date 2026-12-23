@@ -221,6 +221,12 @@ PARTES = {"BRA": [
     ("", "Campeonato Mancomunado Centro", "Campeonato Regional Centro",
      "Edições conjuntas do campeonato regional do Centro com Aragón ou o Sur, de 1931 a 1939; a Federación Castellana as conta "
      "como edições do regional.", False, "MD"),
+    ("", "Campeonato Superregional Levante-Sur", "Campeonato Regional de Levante",
+     "Edição de 1934-35 do superregional de Levante, com 2 clubes de Valencia, 2 de Murcia e 2 do Sur; a es.wikipedia a conta "
+     "no palmarés do Levante.", False, "LEV"),
+    ("", "Campeonato Mancomunado Guipúzcoa-Navarra", "Campeonato Regional de Guipúzcoa",
+     "Nome do Campeonato de Guipúzcoa quando jogado junto com clubes de Navarra e de Aragón; os títulos contam no palmarés "
+     "guipuscoano.", False, "SS"),
     ("GA", "Tercera Federación Grupo I (Galicia)", "Tercera Federación",
      "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
     ("AS", "Tercera Federación Grupo II (Asturias)", "Tercera Federación",

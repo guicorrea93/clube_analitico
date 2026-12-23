@@ -257,7 +257,7 @@ intercontinental), sucessora da Copa Rio. Uma pesquisa em mais fontes mostrou qu
 - CONMEBOL/CONCACAF - Pre-Libertadores México-Venezuela (1998-2003): classificatória entre clubes dos dois países para a Libertadores. NÃO listada, por ser fase classificatória. Decidir se entra. Fonte: https://en.wikipedia.org/wiki/Pre-Libertadores_tournament
 - MUNDO - Supercopa UEFA-CAF / Copa Euroafricana: não encontrei competição oficial de clubes adultos com esse nome (a Meridian Cup era de base). NÃO listada. Fonte: https://en.wikipedia.org/wiki/Afro-Asian_Club_Championship (navbox de intercontinentais)
 - MUNDO - Ficaram de fora por serem amistosos ou convite: Mundialito de Clubes (1983, 1987), Copa Euroamericana (2011-2015) e Pan-Pacific Championship (2008-2009). Fonte: https://en.wikipedia.org/wiki/CONMEBOL
-- MUNDO - A UEFA-CONMEBOL Club Challenge e a Copa Intercontinental Sub-20 são de base. NÃO listadas. A Finalissima é de seleções. Fonte: https://en.wikipedia.org/wiki/CONMEBOL
+- MUNDO - A Copa Intercontinental Sub-20 é de base e a Finalissima é de seleções: NÃO listadas. A UEFA–CONMEBOL Club Challenge é adulta (Sevilla x Independiente del Valle, 2023) e entrou na Europa, bloco 1 (uefa.csv). Fonte: https://en.wikipedia.org/wiki/CONMEBOL
 - CONMEBOL - Copa Ganadores de Copa: 1970-1971, mas a CONMEBOL só lista a edição de 1970 (a de 1971 virou amistosa). Fonte: https://en.wikipedia.org/wiki/Copa_Ganadores_de_Copa
 - Sites fora do ar ou com erro: en.wikipedia.org/wiki/Copa_de_Oro_(CONMEBOL) deu 404 (página com outro nome); usei a es.wikipedia.org/wiki/Copa_de_Oro_Nicolás_Leoz
 
@@ -279,6 +279,70 @@ intercontinental), sucessora da Copa Rio. Uma pesquisa em mais fontes mostrou qu
   para não serem tiradas como repetidas das nacionais.
 - **Anos** pela regra da temporada: a fase final alemã (1902-1962), a Britische Zonenmeisterschaft (1946-1947), as Copas
   de la Liga espanholas (1982), a Copa Eva Duarte (até 1952) e os regionais espanhóis de 1939-40 (fim 1939).
+
+### Revisão das dúvidas do bloco 1 (23/12/2026)
+
+Seis subagentes revisaram as dúvidas abaixo, uma frente cada. As decisões, uma por linha e com fonte, estão em
+`europa-bloco1-decisoes.md`, nesta pasta. O que mudou no inventário (1.511 para 1.525 competições, 174 para 176 partes; com as decisões do Guilherme abaixo, 1.534):
+- **Saíram:**
+  - a Bundesmeisterschaft do ATSB (federação operária, como as afinitárias francesas);
+  - a Nachwuchsoberliga (era sub-21, ou seja, base);
+  - três repetidas: a Niederrheinliga (é a Oberliga Niederrhein antes de 2012), a Amateurliga Saarland do Sarre (é a
+    Saarlandliga) e o Campeonato da Horta (é o Campeonato da AF Horta).
+- **Entraram 21 linhas:**
+  - a supercopa tcheco-eslovaca (2017-2019);
+  - a Football League West (guerra);
+  - seis copas de condado inglesas no período em que foram as principais (Manchester, Wiltshire, Somerset, Suffolk e Devon
+    Senior Cup, e a Gloucestershire Cup de 1887 a 1907);
+  - a linha das segundas categorias regionais espanholas antes de 1940;
+  - na Alemanha: os campeonatos do MFB e do DFuCB em Berlim, as copas do Sul e do Oeste, as Landesligen de Westfalen,
+    Niederrhein e Mittelrhein (1945-1956), a Amateur-Oberliga Berlin e as Bezirksklassen de 1933-1945 e da RDA;
+  - na França: o título de reservas profissionais do CFA (1997-2010) e a 2ª série da USFSA (1895-96).
+- **Partes novas:** o Levante-Sur de 1934-35 (no Campeonato de Levante) e o Mancomunado Guipúzcoa-Navarra (no de Guipúzcoa).
+  A First Division inglesa e os 18 grupos da Tercera Federación continuam partes.
+- **Ficam como estão:**
+  - a Intertoto de 1961-1994 (numa linha só);
+  - as Texaco Cups e a Anglo-Scottish Cup (das ligas, não convite);
+  - a Challenge-Cup (internacional);
+  - a Copa dels Pirineus, a Copa de la Coronación e a Coupe Manier (não são convite);
+  - a Coppa Italia Dilettanti e as 19 fases regionais, sem parte_de (o vencedor ganha vaga na Serie D);
+  - Valencia e Levante separados;
+  - os regionais portugueses até 1947 separados dos distritais;
+  - a Taça Império.
+- **Corrigidas:** cerca de 90 observações e anos, entre eles a linhagem das ligas do topo de cada associação alemã, os anos
+  e a numeração dos grupos da Tercera Federación, os níveis regionais italianos de 1935, a votação da FPF de 29/06/2022 sobre
+  o Campeonato de Portugal e a UEFA–CONMEBOL Club Challenge (extinta, adulta). A nota antiga que a dava como de base foi
+  corrigida nesta página e na decisão 71 da rodada 4.
+- **Critério das copas de condado** (vale para os próximos blocos): ver a seção 3, item 3, do COMECE-AQUI.md.
+- **Gauliga Ostmark:** fica em GER. Na etapa da Áustria, a frente AUT não cria linha: na junção esta linha passa a AUT, como
+  parte da 1ª divisão austríaca. As outras Gauligen dos territórios anexados ficam em GER.
+
+**Decididas pelo Guilherme (23/12/2026):**
+1. **O campo `divisao` é o nível na pirâmide nacional:** numa liga ativa, o nível que ela tem hoje; numa extinta, o mais
+   alto que teve (proposta da frente alemã). Na Europa mudaram 37 linhas: 26 ligas alemãs, as 5 Division d'Honneur ativas
+   (hoje Régional 1, 6º nível), a Southern League (7), a Promozione (6) e a Prima Categoria (7) italianas e os 3
+   campeonatos de ilha dos Açores (6). A prioridade P2 passou a valer para a liga ativa do topo de cada subdivisão (a de
+   menor número), e não mais só para a divisão 1: no Brasil e na América do Sul nada mudou.
+2. **Os níveis históricos abaixo do topo regional entram, uma linha por nível** (como na Itália): a Regional Preferente
+   espanhola e as regionais de 1943-1977, as 2. Amateurligen e Landesligen alemãs, a Promotion d'Honneur francesa e as 2ªs
+   divisões distritais portuguesas. Um subagente montou 9 linhas: Regional Preferente, Primera e Segunda Categoría Regional
+   (1943-1977); 2. Amateurliga (1950-1978), Landesliga (Bayern e Hessen), Landesliga (desde 1978) e Bezirksoberliga
+   (Bayern); Promotion d'Honneur; 2ª Divisão Distrital. As ativas levam o nível de hoje (6 ou 7). Ficam a confirmar os anos
+   por federação, o início da Promotion d'Honneur (vazio) e o 5º nível da Segunda Categoría Regional.
+
+**Continuam abertas (detalhe em `europa-bloco1-decisoes.md`):**
+- Inglaterra: a Conference Championship Shield (sem fonte).
+- Itália: Trieste em 1945-54 (fica para a frente da Iugoslávia).
+- Espanha: o Trofeo Moscardó (falta o organizador).
+- Alemanha:
+  - as associações de Berlim antes de 1903 (BDF, TFB, ADSB);
+  - as copas regionais do Norte e do Sudoeste (1952-1974);
+  - o topo de Schleswig-Holstein e da Baixa Saxônia em 1945-47;
+  - o 2º nível do Sarre (1946-1951).
+- Alemanha: o 5º nível de 1950-1978 (Bezirksliga, A-Klasse) e a Bezirksliga da Baviera de 1963-1978 também estiveram no
+  corte e não têm linha (sem fonte que feche os anos).
+- França: o último ano das 17 Division d'Honneur fundidas em 2016.
+- Portugal: o início dos distritais, das taças das AF e dos campeonatos de ilha dos Açores.
 
 ### Da conferência
 

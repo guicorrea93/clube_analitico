@@ -89,7 +89,7 @@ mesma de uma frente, ela aparece uma vez só, com as duas origens.
 68. MANTER | conmebol-mundo.csv | Derby de las Américas, Copa África-Asia-Pacífico e Copa Challenger | Já são PARTE da Copa Intercontinental de la FIFA | futebol/relacoes_inventario.py
 69. MANTER | conmebol-mundo.csv | Supercopa UEFA-CAF / Copa Euroafricana, não listada | Não existe competição oficial de clubes adultos com esse nome | https://en.wikipedia.org/wiki/Afro-Asian_Club_Championship
 70. SAI | conmebol-mundo.csv | Mundialito de Clubes, Copa Euroamericana e Pan-Pacific Championship | São amistosos ou convites | https://en.wikipedia.org/wiki/CONMEBOL
-71. SAI | conmebol-mundo.csv | UEFA-CONMEBOL Club Challenge, Copa Intercontinental Sub-20 e Finalissima | As duas primeiras são de base, e a Finalissima é de seleções | https://en.wikipedia.org/wiki/CONMEBOL
+71. SAI | conmebol-mundo.csv | Copa Intercontinental Sub-20 e Finalissima | A primeira é de base, e a Finalissima é de seleções (corrigido no bloco 1 da Europa: a UEFA-CONMEBOL Club Challenge é adulta e ficou) | https://en.wikipedia.org/wiki/CONMEBOL
 72. CORRIGE | conmebol-mundo.csv | Copa Ganadores de Copa | fim 1971 → 1970. Em 25/02/1971 a CONMEBOL rebaixou a edição de 1971 a torneio amistoso sem troféu: o Grupo 1 nunca foi jogado, e só o Grupo 2 aconteceu, junto da Libertadores. Na observação: "edição de 1971 rebaixada a amistosa pela CONMEBOL em 25/02/1971 (América de Quito venceu o grupo jogado) / a IFFHS a conta". Também é a dúvida da conferência | https://en.wikipedia.org/wiki/Copa_Ganadores_de_Copa
 
 ## Resumo

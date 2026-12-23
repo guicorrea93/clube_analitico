@@ -80,7 +80,7 @@ TIPO_NOME = {"liga": "liga", "copa": "copa", "supercopa": "supercopa", "selecoes
              "turno": "turno"}
 SITUACAO = {"site": "no site", "banco": "no banco", "coletada": "coletada", "falta": "falta"}
 NIVEIS = {1: "Ativas · globais, intercontinentais, continentais e nacionais",
-          2: "Ativas · internacionais, regionais e 1ª divisão dos estaduais",
+          2: "Ativas · internacionais, regionais e a liga do topo dos estaduais",
           3: "Ativas · divisões de acesso, copas estaduais e ligas de cidade", 4: "Extintas de alcance amplo",
           5: "Extintas estaduais e locais", 6: "Times reservas",
           7: "Partes de outras competições (turnos, ligas paralelas, fases)"}
@@ -135,6 +135,10 @@ def anos(x: dict) -> int:
     return (f - i + 1) if i and f else 0
 
 
+# divisão da liga ativa mais alta de cada subdivisão: a divisao é o nível nacional, então o topo de um estado pode ser 5 ou 6
+TOPO: dict = {}
+
+
 def prioridade(x: dict) -> int:
     reservas = x["tipo"] == "reservas" or any(p in x["nome"] for p in ("Aspirantes", "Segundos Quadros"))
     if x["parte_de"]:
@@ -145,7 +149,7 @@ def prioridade(x: dict) -> int:
         if x["escopo"] in AMPLOS:
             return 1
         return 2 if x["escopo"] in ("internacional", "regional") or (
-            x["escopo"] == "estadual" and x["tipo"] == "liga" and x["divisao"] == "1") else 3
+            x["escopo"] == "estadual" and x["tipo"] == "liga" and x["divisao"] == TOPO.get((x["pais"], x["uf"]))) else 3
     return 4 if x["escopo"] in AMPLOS + ("internacional", "regional") or x["tipo"] == "selecoes" else 5
 
 
@@ -161,6 +165,11 @@ def main() -> None:
     faltam_sub = sorted({(x["pais"], x["uf"]) for x in linhas if x["uf"] and (x["pais"], x["uf"]) not in sub})
     assert not faltam_sub, f"subdivisões fora de subdivisoes.csv: {faltam_sub}"
     sit = situacoes()
+    for x in linhas:
+        if x["escopo"] == "estadual" and x["tipo"] == "liga" and x["fim"] == "atual" and not x["parte_de"] \
+                and x["divisao"].isdigit():
+            k = (x["pais"], x["uf"])
+            TOPO[k] = min(TOPO.get(k, x["divisao"]), x["divisao"], key=int)
     for x in linhas:
         x["sit"] = sit.get(x["slug"].strip(), "falta") if x["slug"].strip() else "falta"
         x["p"] = prioridade(x)

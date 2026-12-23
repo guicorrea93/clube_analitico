@@ -57,6 +57,10 @@ Sem um corte, o mundo não acaba. A regra:
    - classificava para um campeonato nacional; ou
    - é disputado hoje por clubes profissionais ou semiprofissionais (como os estaduais do Brasil).
    Nesses casos entram a 1ª divisão, as de acesso dentro do corte do item 1, as copas e as supercopas da subdivisão.
+   Nas subdivisões numerosas (condados, distritos), entra só a copa principal de cada uma, a dos clubes mais fortes.
+   Quando a subdivisão criou uma copa nova só para os de cima, a antiga também entra, mas só com o período em que foi a
+   principal (fim = a temporada anterior à da copa nova); o resto da vida dela vai na observação (decisão da revisão do
+   bloco 1 da Europa, 23/12/2026).
 4. **Ligas de cidade** (escopo `local`): só se foram o campeonato de fato do país (a liga de Buenos Aires, de Montevidéu,
    de Lima, de Assunção na era amadora) ou se classificavam para um campeonato nacional (as ligas regionais argentinas do
    Torneo Regional). Só a 1ª divisão delas.
@@ -158,7 +162,7 @@ pais;escopo;uf;nome;divisao;tipo;inicio;fim;situacao;observacao;fonte
 | `escopo` | `global`, `intercontinental`, `continental`, `internacional` (vários países, menos que um continente inteiro, ou de dois continentes sem ser oficial), `nacional`, `regional` (várias subdivisões de um país), `estadual` (uma subdivisão: estado, província, departamento, condado...) ou `local` (cidade). |
 | `uf` | Código da subdivisão quando o escopo é `estadual` ou `local`; nos outros casos fica vazio. Use o código ISO 3166-2 sem o prefixo do país (por exemplo, `B` para a província de Buenos Aires). Cada código usado precisa existir em `docs/inventario/subdivisoes.csv` (seção 5.4). |
 | `nome` | Nome oficial mais conhecido, na língua do país (em escrita latina quando o original não for). Os outros nomes vão na observação. |
-| `divisao` | `1`, `2`, `3`... nas ligas; vazio nas copas. |
+| `divisao` | `1`, `2`, `3`... nas ligas; vazio nas copas. É o nível na pirâmide **nacional**: numa liga ativa, o nível que ela tem hoje; numa extinta, o mais alto que teve; a observação dá o nível de cada época (decisão do Guilherme, 23/12/2026). Os estaduais do Brasil, que não ficam na pirâmide nacional, seguem com a divisão do próprio estado. |
 | `tipo` | `liga`, `copa`, `supercopa`, `selecoes`, `reservas` ou `turno`. Os tipos `amador` e `amistoso` existem nos brutos do Brasil, mas o `juntar_inventario.py` os tira (seção 1); não use nos países novos. |
 | `inicio`, `fim` | Ano da 1ª e da última edição. Temporada que cruza o ano usa o ano em que começou. No `fim`, use `atual` se ainda existe; use `?` se não se sabe. |
 | `situacao` | `ativo`, `extinto` ou `intermitente`. |
@@ -238,7 +242,7 @@ As prioridades:
 | Prioridade | O que é |
 |---|---|
 | P1 | Ativas globais, intercontinentais, continentais e nacionais. |
-| P2 | Ativas internacionais e regionais, e a 1ª divisão dos estaduais. |
+| P2 | Ativas internacionais e regionais, e a liga ativa do topo de cada subdivisão (a de menor `divisao`: 1 no Brasil, 5 na Eccellenza). |
 | P3 | As outras ativas: acesso, copas estaduais e locais. |
 | P4 | Extintas de alcance global, intercontinental, continental, internacional, nacional ou regional. |
 | P5 | Extintas estaduais e locais. |
@@ -297,35 +301,46 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 2 (Europa), bloco 1: feito em 23/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+**Etapa 2 (Europa), bloco 1: feito em 23/12/2026.** No GitHub: 4873ed79. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco1.js`): UEFA e internacionais, Inglaterra, Itália, Espanha,
   Alemanha (com a Alemanha Oriental e o Sarre), França e Portugal.
 - 7 arquivos: `uefa`, `eng`, `ita`, `esp`, `ger`, `fra` e `por` (605 linhas depois das saídas).
-- Por país (competições, partes, quantas já temos):
+- Por país, depois da revisão (competições, partes, quantas já temos):
 
 | Onde | Competições | Partes | Já temos |
 |---|---|---|---|
-| Europa (UEFA e internacionais) | 31 | 0 | 0 |
-| Inglaterra | 75 | 1 | 1 |
+| Europa (UEFA e internacionais) | 32 | 0 | 0 |
+| Inglaterra | 82 | 1 | 1 |
 | Itália | 73 | 9 | 1 |
-| Espanha | 59 | 21 | 1 |
-| Alemanha | 128 | 1 | 1 |
+| Espanha | 61 | 23 | 1 |
+| Alemanha | 139 | 1 | 1 |
 | Alemanha Oriental | 41 | 1 | 1 |
-| Sarre | 2 | 0 | 0 |
-| França | 82 | 0 | 1 |
+| Sarre | 1 | 0 | 0 |
+| França | 85 | 0 | 1 |
 | Portugal | 80 | 0 | 1 |
 
 - A frente UEFA trouxe também 1 intercontinental (MUNDO): a UEFA–CONMEBOL Club Challenge de 2023.
-- Total do inventário: 1.685 linhas, com 1.511 competições e 174 partes. A página tem 3,3 MB; passando de 5 MB, gerar um
-  HTML por confederação (seção 5.4).
+- Total do inventário (depois da revisão): 1.710 linhas, com 1.534 competições e 176 partes. A página tem 3,5 MB; passando
+  de 5 MB, gerar um HTML por confederação (seção 5.4).
 - A conferência não achou repetidas. As decisões da junção (saídas, partes, nomes e anos) estão em `duvidas.md`, "Etapa 2,
-  Europa, bloco 1". Lá estão também as dúvidas abertas: 122 linhas das frentes e da conferência, ainda não revistas.
+  Europa, bloco 1". Lá estão também as 122 dúvidas das frentes e da conferência.
+- **Revisão das dúvidas (23/12, 6 subagentes, uma frente cada):** decisões em `europa-bloco1-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 1". Saíram 5 linhas (3 repetidas), entraram 21, 2 viraram partes e cerca de
+  90 observações e anos foram corrigidos.
+- **Decisões do Guilherme (23/12):** o campo `divisao` passa a ser o nível nacional (seção 5.2: 37 linhas da Europa
+  mudaram, e a P2 vale para a liga do topo de cada subdivisão); os níveis históricos abaixo do topo regional entram, uma
+  linha por nível (9 linhas novas na Espanha, na Alemanha, na França e em Portugal).
+- **Para a etapa da Áustria:** a Gauliga Ostmark (GER) passa a AUT, como parte da 1ª divisão austríaca; a frente AUT não
+  cria outra linha. As frentes de TCH, POL, FRA e LUX não criam linhas para as Gauligen dos territórios anexados.
 - O que só existe neste bloco: as fases antigas que davam título (a fase final alemã antes de 1963, as finais italianas
   antes de 1929) e as divisões antigas cujos pacotes já as contam (First Division inglesa, zona soviética de 1948-49) entram
   como partes, mesmo sem unificação formal, porque o pacote do projeto já as tem como o mesmo campeonato.
 
-**Próximo passo:** revisar as dúvidas do bloco 1 (como na 4ª rodada da América do Sul) ou seguir para o bloco 2, na ordem
-do ranking: Bélgica, Holanda, Turquia, Grécia, Tchéquia (com a Tchecoslováquia), Polônia e Noruega com Dinamarca.
+**Pendências do bloco 1:** as abertas, em `duvidas.md`, "Revisão das dúvidas do bloco 1". Nos próximos blocos, as frentes
+já usam o nível nacional no campo `divisao` e listam os níveis históricos abaixo do topo regional, uma linha por nível.
+
+**Próximo passo:** o bloco 2, na ordem do ranking: Bélgica, Holanda, Turquia, Grécia, Tchéquia (com a Tchecoslováquia),
+Polônia e Noruega com Dinamarca.
 
 **22/12/2026, entregue pelo agente 1 (banco e painel).** O primeiro commit está no GitHub: 104b520e (23/12).
 
