@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 201 (199 com placar); **gols:** 944; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
-- **No banco:** sim; **último commit do pacote:** e955be10.
+- **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 1ª divisão de Tonga: o campeonato de clubes da federação (Lion Shield e A Grade nos anos 1970 e 1980; Tongatapu Inter Club Championship de 1984 a 1991; Tonga Club Championship nos anos 1990; Major League desde 2002), de 1969/70 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido e os não disputados não entram; 1971/72 tem o título dividido e 1991 o campeão desconhecido: ficam sem campeão). Quase sempre só o campeão ou parte dos jogos; jogos completos da liga em 2013, 2021 e 2022.
 
 ## 2. Edições, fontes e regras

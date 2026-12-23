@@ -13,9 +13,8 @@ Decisões (1923-1964):
   Wellington Institute; Metro College = Metro FC; Petone Settlers = Petone; Rotowaro Tigers = Rotowaro; Wanganui New
   Settlers = Wanganui Settlers; Wanganui Athletic = Whanganui Athletic; Brigadiers = Invercargill Boys Brigade Old Boys
   = Invercargill Brigadiers; Navy = Royal Navy (Auckland); Pukemiro Junction Athletic = Pukemiro Junction;
-- separados: Tramways, Manurewa e Tramurewa (a fusão dos dois, 1931-1932); Ponsonby e Mt Albert-Ponsonby (fusão de
-  1970); Hospital e Western Suburbs; Swifts (= Karori Swifts) e
-  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Courier Rangers (Auckland, Northern League) e
+- separados: Tramways e Manurewa (o Tramurewa, a fusão dos dois, 1931-1932, é o Manurewa: D-164 B, 23/12/2026); Ponsonby e
+  Mt Albert-Ponsonby (fusão de 1970); Swifts (= Karori Swifts) e Waterside Karori (a fusão de 1988); Courier Rangers (Auckland, Northern League) e
   Christchurch Rangers (Southern League: jogam a mesma copa nos mesmos anos; pela regra da nzl-1, corrigida em 22/12/2026); Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
   Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e o Waterside de Christchurch (que é o Woolston: "FORMED 1944 as Waterside ... Name changed to
@@ -39,7 +38,20 @@ Decisões (1923-1964):
   si; o jogo de 2014 com o FC Nelson está como "Nelson Suburbs" na Wikipédia, erro dela); Christchurch City de 2000-2001
   = o da nzl-1 (fusão), não o Christchurch City AFC; Queenstown = Queenstown Rovers; o Red Sox de 1998-2004 = Red Sox
   Riverside (fusão de 1998; o Red Sox Manawatu é de 2005); Woolston WMC (2002-2006) = Woolston, pela regra da nzl-1;
-- times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B).
+- times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B);
+- decisões do Guilherme de 23/12/2026 (parecer da revisão, pela recomendação):
+  - D-161: o Diamond (1893; Diamond até 1967, Wellington Diamond United em 1968) é o Wellington United da nzl-1, também nos
+    anos 1920; o Wellington United de 1964-1967 (ex-Zealandia), que jogava ao mesmo tempo, fica à parte, como
+    "Wellington United (1964-1967)";
+  - D-163: o Hospital (Mental Hospital AFC, campeão de 1935) é o Western Suburbs (troca de nome em 1956);
+  - D-164 B: o Tramurewa é o Manurewa (troca de nome em 1959); o Tramways fica à parte;
+  - D-165: o FC Nelson (fusão de 2011) continua o Nelson United, com o nome da nzl-1 ("Nelson United"), como o Woolston e o
+    Wellington United;
+- homônimos de outra região, com a região no nome (revisão de 23/12, NZLC-002): "Western Suburbs (Wanganui)" (1966-1968, o
+  Ultimate NZ Soccer escreve o de Wellington com "(Well.)"), "Shamrock (Hawke's Bay)" (1965 e 1969), "Eastern Suburbs
+  (Whangarei)" ("(Wi)", 1999), "Western (Taranaki)" (2008-2009) e "Central SC (Blenheim)" (o "Central SC" da RSSSF e o
+  "Central (Blenheim)" do Ultimate NZ Soccer: o mesmo clube, que recebe o Nelson Suburbs no A&P Showgrounds de Blenheim em
+  2023).
 
 Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo do link da Wikipédia (desfaz "Northern").
 """
@@ -68,7 +80,9 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Christchurch Technical": ("Christchurch", CH), "Christchurch Technical B": ("Christchurch", CH),
     "Christchurch Thistle": ("Christchurch", CH), "Claudelands Rovers": ("Hamilton", WK), "Cobden": ("Cobden", WE),
     "Cobden-Greymouth": ("Greymouth", WE), "Comrades": ("Auckland", AK), "Corinthians (Auckland)": ("Auckland", AK),
-    "Dawbers": ("Foxton", MW), "Denniston Celtic": ("Denniston", BU), "Diamond": ("Wellington", WN), "Dobson": ("Dobson", WE),
+    "Dawbers": ("Foxton", MW), "Denniston Celtic": ("Denniston", BU), "Dobson": ("Dobson", WE),
+    "Wellington United (1964-1967)": ("Wellington", WN), "Western Suburbs (Wanganui)": ("Wanganui", "Wanganui"),
+    "Eastern Suburbs (Whangarei)": ("Whangarei", NO), "Porirua City": ("Porirua", WN), "Western (Taranaki)": ("", TA), "Central SC (Blenheim)": ("Blenheim", NE),
     "Dunedin High School Old Boys": ("Dunedin", OT), "Eastern Suburbs": ("Auckland", AK), "Eastern Union": ("Gisborne", PB),
     "Eastown Workshops": ("Wanganui", "Wanganui"), "Eden": ("Auckland", AK), "Foxton": ("Foxton", MW),
     "Frankton Railways": ("Hamilton", WK), "Gisborne Thistle": ("Gisborne", PB), "Glen Massey": ("Glen Massey", WK),
@@ -76,7 +90,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Greymouth": ("Greymouth", WE), "Greymouth Marist": ("Greymouth", WE), "Hamilton AFC": ("Hamilton", WK),
     "Hamilton AFC B": ("Hamilton", WK), "Hamilton Technical Old Boys": ("Hamilton", WK), "Hamilton United": ("Hamilton", WK),
     "Hamilton Wanderers": ("Hamilton", WK), "Hastings City": ("Hastings", HB), "Hastings United": ("Hastings", HB),
-    "Hellabys": ("Auckland", AK), "Hikurangi": ("Hikurangi", NO), "Hospital": ("Wellington", WN), "Huntly": ("Huntly", WK), "Huntly Thistle": ("Huntly", WK),
+    "Hellabys": ("Auckland", AK), "Hikurangi": ("Hikurangi", NO), "Huntly": ("Huntly", WK), "Huntly Thistle": ("Huntly", WK),
     "Lower Hutt": ("Lower Hutt", WN), "Institute Old Boys": ("Wellington", WN), "Invercargill Thistle": ("Invercargill", SL),
     "Invercargill United": ("Invercargill", SL), "Johnsonville": ("Wellington", WN), "Kahukura": ("Rotorua", BP),
     "Kawerau": ("Kawerau", BP), "Kempthorne Prosser": ("Wellington", WN), "Dunedin Technical": ("Dunedin", OT),
@@ -107,7 +121,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Shamrock (Christchurch)": ("Christchurch", CH), "South Wellington": ("Wellington", WN), "St Albans": ("Christchurch", CH),
     "Starr-Town": ("Huntly", WK), "Stockton": ("Stockton", BU), "Stop Out": ("Lower Hutt", WN), "Sunnyside": ("Christchurch", CH),
     "Karori Swifts": ("Wellington", WN), "Taylorville": ("Taylorville", WE), "Timaru Thistle": ("Timaru", SC),
-    "Tokoroa": ("Tokoroa", WK), "Tramurewa": ("Auckland", AK), "Tramways (Auckland)": ("Auckland", AK),
+    "Tokoroa": ("Tokoroa", WK), "Tramways (Auckland)": ("Auckland", AK),
     "Victoria University": ("Wellington", WN), "Waihopai": ("Invercargill", SL), "Waingawa": ("Masterton", WR),
     "Whanganui Athletic": ("Wanganui", "Wanganui"), "Wanganui Settlers": ("Wanganui", "Wanganui"),
     "Wanganui Technical Old Boys": ("Wanganui", "Wanganui"), "Wanganui United": ("Wanganui", "Wanganui"),
@@ -138,7 +152,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^thistle (christchurch|canterbury)$", "Christchurch Thistle"),
     (r"^corinthians$", "Corinthians (Auckland)"),
     (r"^celtic$", "Celtic (Auckland)"),
-    (r"^diamonds?$", "Diamond"),
+    (r"^diamonds?$", "Wellington United"),   # D-161: a linha do Diamond é o Wellington United (também nos anos 1920)
     (r"^dunedin h ?s ?o ?b$", "Dunedin High School Old Boys"),
     (r"^eden$", "Eden"),
     (r"^gisborne thistle( afc)?$", "Gisborne Thistle"),
@@ -147,7 +161,8 @@ REGRAS: list[tuple[str, str]] = [
     (r"^hamilton b$", "Hamilton AFC B"),
     (r"^hamilton$", "Hamilton AFC"),
     (r"^(hamilton )?tech(nical)?( old boys| ob)? waikato$|^hamilton technical old boys$|^technical old boys waikato$", "Hamilton Technical Old Boys"),
-    (r"^(wellington )?hospital$", "Hospital"),
+    (r"^(wellington )?hospital$", "Western Suburbs"),   # D-163: Mental Hospital AFC, Western Suburbs desde 1956
+    (r"^tramurewa$", "Manurewa"),   # D-164 B: o Tramurewa voltou ao nome Manurewa em 1959
     (r"^huntly thistle$", "Huntly Thistle"),
     (r"^(lower )?hutt$", "Lower Hutt"),
     (r"^(institute old boys|wellington institute)( wellington)?$", "Institute Old Boys"),
@@ -222,9 +237,16 @@ REGRAS_ANO: list[tuple[str, str, int, int]] = [   # (regex sobre a chave, nome, 
     (r"^central$", "Central United", 1962, 2100),   # o Central United (Auckland) nasceu como "Central" em 1962
     (r"^old boys$", "Invercargill Old Boys", 1965, 2100),   # Ultimate NZ Soccer: sempre contra clubes de Southland
     (r"^johnsonville$", "North Wellington", 1972, 2100),   # RSSSF "Johnsonville" = Ultimate NZ Soccer "North Wellington"
-    # o "Diamond" de 1965-1967 (Ultimate NZ Soccer) é o "Wellington Diamond" da RSSSF, depois Wellington Diamond United
-    # (1968) e Wellington United: um clube só, como na nzl-1 (o Diamond dos anos 1920 fica separado)
-    (r"^diamonds?$", "Wellington United", 1965, 2100),
+    # D-161: o "Wellington United" de 1964-1967 é o ex-Zealandia, que jogava ao mesmo tempo que o Diamond ("Wellington
+    # Diamond" na RSSSF); o Wellington United da nzl-1 é a linha do Diamond (fusão de 1968)
+    (r"^wellington united$", "Wellington United (1964-1967)", 1964, 1967),
+    # D-165: o FC Nelson (2011) continua o Nelson United (Wikipédia "FC Nelson"), com o nome da nzl-1
+    (r"^fc nelson$", "Nelson United", 2011, 2100),
+    # homônimos de outra região, pela região que o Ultimate NZ Soccer escreve (revisão de 23/12, NZLC-002)
+    (r"^eastern suburbs (wi|whangarei)$", "Eastern Suburbs (Whangarei)", 1965, 2100),
+    (r"^waterside karori$", "Waterside", 1923, 1987),   # o Waterside Karori é a fusão de 1988 (RC5-141: 1971)
+    (r"^western taranaki$", "Western (Taranaki)", 1965, 2100),
+    (r"^central (sc|blenheim)$|^central sc blenheim$", "Central SC (Blenheim)", 1965, 2100),
     # University-Mount Wellington (fusão de 2000) entra como Mount Wellington, como na nzl-1 (que só vai até 2002)
     (r"^(uni|university) (mt|mount) wellington$", "Mount Wellington", 1998, 2015),
     # de 2016 em diante o Ultimate NZ Soccer tem o "Uni-Mount Bohemian" (o Bohemian Celtic segue à parte) e a Wikipédia
@@ -261,6 +283,10 @@ ERROS = {   # erros de digitação das fontes -> a grafia certa
     # parte 3
     "nz celtic supporters nsu": "NZ Celtic Supporters",   # 2008: o mesmo clube nas 3ª e 4ª fases
     "fc twenty11": "FC Twenty 11", "canterbury universities": "University of Canterbury", "paekakariri": "Paekakariki",
+    # revisão de 23/12 (NZLC-006): o mesmo clube com erro de digitação ou com a nota da fonte grudada no nome
+    "western subrubs": "Western Suburbs", "marist palm north": "Marist Palmerston North", "northern heart": "Northern Hearts",
+    "madhatters": "Mad Hatters", "petone wests": "Petone",   # 2005: "Wests won 3-0 but fielded an ineligible player"
+    "island bay united marist": "Island Bay United",   # 2022: "Marist won 4-3 but fielded ineligible player"
 }
 _ABREV = [(r"\bHSOB\b", "High School Old Boys"), (r"\bBHS\b", "Boys High School"), (r"\bCOB\b", "College Old Boys"),
           (r"\bOB\b", "Old Boys"), (r"\bHS\b", "High School"), (r"\bTech\.", "Technical"), (r"\bMt\.?\s", "Mount "),

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 288 (270 com placar); **gols:** 1373; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 12 edições; **tabelas publicadas guardadas para conferência:** 104 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 0c2fd677.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 2º nível de Samoa: a divisão logo abaixo da liga nacional em Upolu, a ilha da capital (Division Two em 1984, First Division de 2001 a 2013, Upolu First Division de 2014/15 a 2023), com acesso e rebaixamento. Uma edição por temporada com campeão ou tabela conhecidos (13, de 1984 a 2023); jogos completos em 2004, 2010/11 e 2018; times B dos clubes da 1ª divisão como clubes à parte; 2023 em dois grupos, sem campeão.
 
 ## 2. Edições, fontes e regras

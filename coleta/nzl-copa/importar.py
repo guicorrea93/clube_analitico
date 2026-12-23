@@ -7,7 +7,7 @@ Fontes:
 - RSSSF (nzcuphist.html): a lista de finais, segunda fonte do campeão e do placar da final.
 
 Classificação: calculada (fase alcançada; depois pontos, 3 por vitória, saldo e gols pró), como nas outras copas; o W.O.
-conta como vitória sem gols. Edição sem campeão (1952): sem vice nem classificação (D-31).
+conta como vitória sem gols. Título dividido (1952): dois campeões, sem vice (D-162, 23/12/2026).
 
 Uso: python coleta/nzl-copa/importar.py
 """
@@ -26,7 +26,7 @@ sys.path.insert(0, str(AQUI))
 import conferir as conf  # noqa: E402
 import unzs  # noqa: E402
 from clubes_copa import CLUBES, clube  # noqa: E402
-from edicoes import ANO_FIM, ANOS, PACOTE, RELATORIO, SEM_CAMPEAO, SEM_EDICAO, SLUG  # noqa: E402
+from edicoes import ANO_FIM, ANOS, CO_CAMPEOES, PACOTE, RELATORIO, SEM_CAMPEAO, SEM_EDICAO, SLUG  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler import FASES, ler  # noqa: E402
 
@@ -56,8 +56,8 @@ TRADUZ = {   # notas da Wikipédia, em português
 
 
 def vencedor(j) -> str | None:
-    if j.especial in ("wo_m", "wo_v"):
-        return j.mandante if j.especial == "wo_m" else j.visitante
+    if j.especial in ("wo_m", "wo_v", "vit_m", "vit_v"):
+        return j.mandante if j.especial[-1] == "m" else j.visitante
     if j.gm is None or j.especial in ("abd", "anulado"):
         return None
     if j.gm != j.gv:
@@ -84,6 +84,8 @@ def campeao(ano: int) -> tuple[str | None, str | None, str]:
     RSSSF."""
     if ano in SEM_CAMPEAO:
         return None, None, SEM_CAMPEAO[ano]
+    if ano in CO_CAMPEOES:   # título dividido: os dois são campeões, sem vice (D-162)
+        return CO_CAMPEOES[ano][0], None, CO_CAMPEOES[ano][2]
     f = unzs.finais()[ano][-1]
     # a província só desfaz o nome genérico ("Thistle (Auckland)"); sem regra, o nome sozinho (automático, sem ela)
     c = clube(f"{f['vencedor']} ({f['prov_v']})", ano) or clube(f["vencedor"], ano, auto=True)
@@ -108,25 +110,29 @@ def classificacao(ano: int, jogos, camp: str | None, vice: str | None) -> list[d
     for j in jogos:
         for c in (j.mandante, j.visitante):
             s[c]["fase"] = max(s[c]["fase"], nivel[j.fase])
-        if j.especial in ("abd", "anulado") or (j.gm is None and j.especial not in ("wo_m", "wo_v")):
+        if j.especial in ("abd", "anulado") or (j.gm is None and j.especial not in ("wo_m", "wo_v", "vit_m", "vit_v", "awd")):
             continue
-        venc = vencedor(j) if j.especial in ("wo_m", "wo_v") else None
+        venc = vencedor(j) if j.especial in ("wo_m", "wo_v", "vit_m", "vit_v") else None
         for c, a, b in ((j.mandante, j.gm, j.gv), (j.visitante, j.gv, j.gm)):
             r = s[c]
             r["j"] += 1
             if venc:
                 r["v" if c == venc else "d"] += 1
                 continue
+            if a is None:   # "awd" sem placar: derrota para os dois (os dois desclassificados, 2013)
+                r["d"] += 1
+                continue
             r["v" if a > b else "e" if a == b else "d"] += 1
             r["gp"] += a
             r["gc"] += b
-    ordem = sorted(s, key=lambda c: (c != camp, c != vice, -s[c]["fase"], -(3 * s[c]["v"] + s[c]["e"]),
+    co = CO_CAMPEOES.get(ano, (None, None))[1]
+    ordem = sorted(s, key=lambda c: (c != camp, c != co, c != vice, -s[c]["fase"], -(3 * s[c]["v"] + s[c]["e"]),
                                      -(s[c]["gp"] - s[c]["gc"]), -s[c]["gp"], c))
     out = []
     for k, c in enumerate(ordem, 1):
         r = s[c]
         out.append({"pos": k, "clube": c, **{x: r[x] for x in ("j", "v", "e", "d", "gp", "gc")},
-                    "pts": 3 * r["v"] + r["e"], "situacao": "campeao" if c == camp else "vice" if c == vice else "",
+                    "pts": 3 * r["v"] + r["e"], "situacao": "campeao" if c in (camp, co) else "vice" if c == vice else "",
                     "obs": f"alcançou: {FASES[r['fase']].lower()}"})
     return out
 
@@ -161,6 +167,11 @@ def gravar() -> list[dict]:
             if j.especial in ("wo_m", "wo_v"):
                 esp, gm, gv = "wo", None, None
                 obs.append(f"W.O. a favor do {vencedor(j)}")
+            elif j.especial in ("vit_m", "vit_v"):   # vitória sem placar conhecido (código de 23/12)
+                esp, gm, gv = j.especial, None, None
+                obs.append(f"vitória do {vencedor(j)} sem placar conhecido")
+            elif j.especial == "awd":   # decidido fora de campo: os gols são o placar dado (NZLC-016)
+                esp = "awd"
             elif j.especial == "abd":
                 esp, gm, gv = "abd", None, None
                 obs.append("abandonado" + (f" com {j.gm}-{j.gv}" if j.gm is not None else "") + "; jogado de novo")
@@ -207,10 +218,10 @@ def gravar() -> list[dict]:
             cl_l.append([ano, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"], r["pts"], "", r["situacao"],
                          "calculada (fase alcançada, pontos, saldo, gols pró)", r["obs"]])
         clubes_ed = {j.mandante for j in jogos} | {j.visitante for j in jogos}
-        obs_ed = [SEM_CAMPEAO[ano]] if ano in SEM_CAMPEAO else []
+        obs_ed = [SEM_CAMPEAO[ano]] if ano in SEM_CAMPEAO else [CO_CAMPEOES[ano][2]] if ano in CO_CAMPEOES else []
         obs_ed.append("jogos das fases regionais incompletos (só os que a Wikipédia tem)" if ano < 1965 else
                       "todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem")
-        ed_l.append([ano, ano, ANO_FIM.get(ano, ano), f"Chatham Cup {ano}", len(clubes_ed), "", "mata-mata", camp or "", vice or "", "",
+        ed_l.append([ano, ano, ANO_FIM.get(ano, ano), f"Chatham Cup {ano}", len(clubes_ed), "", "mata-mata", camp or "", vice or "", CO_CAMPEOES.get(ano, ("", ""))[1],
                      "Wikipédia + Ultimate NZ Soccer + RSSSF", "; ".join(obs_ed), ""])
         ob = [f"campeão {camp or '(sem campeão)'} ({txt_camp})"]
         if difs:
@@ -248,7 +259,7 @@ def gravar() -> list[dict]:
             "observacao": "Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final "
                           "em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais "
                           "incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas "
-                          "as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida)."}
+                          "as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 com dois campeões (taça dividida, D-162)."}
     (PACOTE / "competicao.json").write_text(json.dumps(comp, ensure_ascii=False, indent=1), encoding="utf-8")
     return resumo
 
@@ -263,7 +274,7 @@ def relatorio(resumo: list[dict]) -> None:
              f"{sum(r['autor'] for r in rs)} com autor;" for k, a, b in ((1, 1923, 1964), (2, 1965, 1997), (3, 1998, 2026))
              for rs in [[r for r in resumo if a <= r['ano'] <= b]]],
            "- Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as "
-           "fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 sem campeão (D-31); escanteios e "
+           "fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 com dois campeões (D-162); escanteios e "
            "cara ou coroa = empate com quem passou na observação; jogos repetidos separados.",
            "- Clubes: o critério da nzl-1 (troca de nome = um clube; fusão = outro); os que estão na nzl-1 com o nome de lá; "
            "o link da Wikipédia não decide (docstring de `coleta/nzl-copa/clubes_copa.py`).", "",

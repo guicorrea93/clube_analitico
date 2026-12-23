@@ -7,11 +7,11 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1928,25,25,0,0,85,80,campeão Petone (Ultimate NZ Soccer: Petone; RSSSF: Petone)
 1929,23,23,0,0,99,80,campeão Tramways (Auckland) (Ultimate NZ Soccer: Tramways (Auckland); RSSSF: Tramways (Auckland))
 1930,7,7,0,1,24,17,campeão Petone (Ultimate NZ Soccer: Petone; RSSSF: Petone); final da ilha Sul: Western 2-0 Port Chalmers pela Wikipédia; 2-1 pelo Ultimate NZ Soccer
-1931,8,8,0,1,33,30,campeão Tramurewa (Ultimate NZ Soccer: Tramurewa; RSSSF: Tramurewa); final da ilha Norte: Tramurewa 2-0 Petone pela Wikipédia; 2-1 pelo Ultimate NZ Soccer
+1931,8,8,0,1,33,30,campeão Manurewa (Ultimate NZ Soccer: Manurewa; RSSSF: Manurewa); final da ilha Norte: Tramurewa 2-0 Petone pela Wikipédia; 2-1 pelo Ultimate NZ Soccer
 1932,12,12,0,0,63,49,campeão Wellington Marist (Ultimate NZ Soccer: Wellington Marist; RSSSF: Wellington Marist)
 1933,37,37,0,0,180,140,campeão Ponsonby (Ultimate NZ Soccer: Ponsonby; RSSSF: Ponsonby)
 1934,3,3,0,1,11,11,"campeão Auckland Thistle (Ultimate NZ Soccer: Auckland Thistle; RSSSF: Auckland Thistle); final da ilha Sul: Christchurch Thistle 3-0 Dobson pela Wikipédia; 1-0 contra o Northern pelo Ultimate NZ Soccer (a RSSSF dá o Northern como representante de Otago, sem o jogo)"
-1935,8,8,0,1,29,29,"campeão Hospital (Ultimate NZ Soccer: Hospital; RSSSF: Hospital); final da ilha Sul: 0-0 e, no jogo repetido, Western 2-1 Millerton All Blacks pela Wikipédia; 8-1 no jogo repetido pelo Ultimate NZ Soccer"
+1935,8,8,0,1,29,29,"campeão Western Suburbs (Ultimate NZ Soccer: Western Suburbs; RSSSF: Western Suburbs); final da ilha Sul: 0-0 e, no jogo repetido, Western 2-1 Millerton All Blacks pela Wikipédia; 8-1 no jogo repetido pelo Ultimate NZ Soccer"
 1936,7,7,0,1,34,34,"campeão Western AFC (Ultimate NZ Soccer: Western AFC; RSSSF: Western AFC); final da ilha Sul: Western 2-1 Millerton All Blacks pela Wikipédia; W.O. do Maori Hill (2-0) pelo Ultimate NZ Soccer (a RSSSF dá o Maori Hill como representante de Otago, sem o jogo)"
 1938,8,8,0,0,41,38,campeão Waterside (Ultimate NZ Soccer: Waterside; RSSSF: Waterside)
 1939,3,3,0,0,17,17,campeão Waterside (Ultimate NZ Soccer: Waterside; RSSSF: Waterside)
@@ -23,7 +23,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1949,20,20,0,0,109,62,campeão Petone (Ultimate NZ Soccer: Petone; RSSSF: Petone)
 1950,7,7,0,0,35,22,campeão Eden (Ultimate NZ Soccer: Eden; RSSSF: Eden)
 1951,7,7,0,0,49,6,campeão Eastern Suburbs (Ultimate NZ Soccer: Eastern Suburbs; RSSSF: Eastern Suburbs)
-1952,8,8,0,0,37,2,"campeão (sem campeão) (taça dividida entre North Shore United e Western (1-1 depois da prorrogação, que contava gols e escanteios; empatado também nos escanteios): a edição fica sem campeão (D-31))"
+1952,8,8,0,0,37,2,"campeão North Shore United (título dividido entre North Shore United e Western (1-1 depois da prorrogação, que contava gols e escanteios; empatado também nos escanteios: ""it was decided that the trophy would be shared""); dois campeões, sem vice (D-162))"
 1953,7,7,0,0,35,7,campeão Eastern Suburbs (Ultimate NZ Soccer: Eastern Suburbs; RSSSF: Eastern Suburbs)
 1954,7,7,0,0,30,10,campeão Onehunga (Ultimate NZ Soccer: Onehunga; RSSSF: Onehunga)
 1955,7,7,0,0,32,13,campeão Western AFC (Ultimate NZ Soccer: Western AFC; RSSSF: Western AFC)
@@ -49,7 +49,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1975,122,122,0,0,534,6,campeão Christchurch United (Ultimate NZ Soccer: Christchurch United; RSSSF: Christchurch United)
 1976,146,146,0,0,636,4,campeão Christchurch United (Ultimate NZ Soccer: Christchurch United; RSSSF: Christchurch United)
 1977,141,141,0,0,596,1,campeão Nelson United (Ultimate NZ Soccer: Nelson United; RSSSF: Nelson United)
-1978,144,144,0,0,601,1,campeão Manurewa (Ultimate NZ Soccer: Manurewa; RSSSF: Manurewa)
+1978,144,144,0,0,602,1,campeão Manurewa (Ultimate NZ Soccer: Manurewa; RSSSF: Manurewa)
 1979,130,130,0,0,512,3,campeão North Shore United (Ultimate NZ Soccer: North Shore United; RSSSF: North Shore United)
 1980,136,136,0,0,547,2,campeão Mount Wellington (Ultimate NZ Soccer: Mount Wellington; RSSSF: Mount Wellington)
 1981,123,123,0,0,487,4,campeão Dunedin City (Ultimate NZ Soccer: Dunedin City; RSSSF: Dunedin City)
@@ -58,7 +58,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1984,127,127,0,0,469,3,campeão Manurewa (Ultimate NZ Soccer: Manurewa; RSSSF: Manurewa)
 1985,140,140,0,0,557,4,campeão Napier City Rovers (Ultimate NZ Soccer: Napier City Rovers; RSSSF: Napier City Rovers)
 1986,143,143,0,0,586,5,campeão North Shore United (Ultimate NZ Soccer: North Shore United; RSSSF: North Shore United)
-1987,141,141,0,0,523,10,campeão Gisborne City (Ultimate NZ Soccer: Gisborne City; RSSSF: final empatada)
+1987,141,141,0,0,520,10,campeão Gisborne City (Ultimate NZ Soccer: Gisborne City; RSSSF: final empatada)
 1988,147,147,0,0,577,6,campeão Waikato United (Ultimate NZ Soccer: Waikato United; RSSSF: final empatada)
 1989,152,152,0,0,646,8,campeão Christchurch United (Ultimate NZ Soccer: Christchurch United; RSSSF: Christchurch United)
 1990,146,146,0,0,572,6,campeão Mount Wellington (Ultimate NZ Soccer: Mount Wellington; RSSSF: final empatada)
@@ -81,19 +81,19 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2007,122,122,0,0,526,0,campeão Central United (Ultimate NZ Soccer: Central United; RSSSF: final empatada)
 2008,131,131,0,0,585,60,campeão East Coast Bays (Ultimate NZ Soccer: East Coast Bays; RSSSF: East Coast Bays)
 2009,129,129,0,0,565,16,campeão Wellington Olympic (Ultimate NZ Soccer: Wellington Olympic; RSSSF: Wellington Olympic)
-2010,132,132,0,0,614,71,campeão Miramar Rangers (Ultimate NZ Soccer: Miramar Rangers; RSSSF: Miramar Rangers)
+2010,132,132,0,0,614,72,campeão Miramar Rangers (Ultimate NZ Soccer: Miramar Rangers; RSSSF: Miramar Rangers)
 2011,119,119,0,0,530,63,campeão Wairarapa United (Ultimate NZ Soccer: Wairarapa United; RSSSF: Wairarapa United)
 2012,123,123,0,0,533,92,campeão Central United (Ultimate NZ Soccer: Central United; RSSSF: Central United)
-2013,130,130,0,0,612,17,campeão Cashmere Technical (Ultimate NZ Soccer: Cashmere Technical; RSSSF: Cashmere Technical)
+2013,130,130,0,0,607,17,campeão Cashmere Technical (Ultimate NZ Soccer: Cashmere Technical; RSSSF: Cashmere Technical)
 2014,125,125,0,0,570,42,campeão Cashmere Technical (Ultimate NZ Soccer: Cashmere Technical; RSSSF: Cashmere Technical)
 2015,124,124,0,0,592,0,campeão Eastern Suburbs (Ultimate NZ Soccer: Eastern Suburbs; RSSSF: Eastern Suburbs)
 2016,131,131,0,0,614,5,campeão Birkenhead United (Ultimate NZ Soccer: Birkenhead United; RSSSF: Birkenhead United)
-2017,126,126,0,0,611,410,campeão Onehunga Sports (Ultimate NZ Soccer: Onehunga Sports; RSSSF: final empatada)
+2017,126,126,0,0,611,404,campeão Onehunga Sports (Ultimate NZ Soccer: Onehunga Sports; RSSSF: final empatada)
 2018,136,136,0,0,639,150,campeão Birkenhead United (Ultimate NZ Soccer: Birkenhead United; RSSSF: final empatada)
 2019,132,132,0,0,687,133,campeão Napier City Rovers (Ultimate NZ Soccer: Napier City Rovers; RSSSF: Napier City Rovers)
 2021,125,125,0,0,567,546,campeão Cashmere Technical (Ultimate NZ Soccer: Cashmere Technical; RSSSF: sem a informação)
 2022,128,128,0,0,602,539,campeão Auckland City (Ultimate NZ Soccer: Auckland City; RSSSF: Auckland City)
-2023,129,129,0,0,619,103,campeão Christchurch United (Ultimate NZ Soccer: Christchurch United; RSSSF: final empatada)
-2024,127,127,0,0,614,16,campeão Wellington Olympic (Ultimate NZ Soccer: Wellington Olympic; RSSSF: final empatada)
+2023,129,129,0,0,619,401,campeão Christchurch United (Ultimate NZ Soccer: Christchurch United; RSSSF: final empatada)
+2024,127,127,0,0,614,23,campeão Wellington Olympic (Ultimate NZ Soccer: Wellington Olympic; RSSSF: final empatada)
 2025,121,121,0,0,533,8,campeão Wellington Olympic (Ultimate NZ Soccer: Wellington Olympic; RSSSF: Wellington Olympic)
 2026,120,120,0,0,530,6,campeão Fencibles United (Ultimate NZ Soccer: Fencibles United; RSSSF: sem a informação)

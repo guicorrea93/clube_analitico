@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1995 (1944 com placar); **gols:** 8715; **gols com autor:** 169 (2%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 403 linhas.
-- **No banco:** ainda não; **último commit do pacote:** b11b18e3.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 2ª divisão da ilha de Tahiti (Polinésia Francesa), abaixo da 1ª divisão, de 1965 a 2025/26, com muitos nomes: Première Division, Division 1, Division d'Excellence, Division 2, Ligue Vini e Ligue 2. Até 2004/05 quase só o campeão; jogos de 2005/06 a 2014/15 (RSSSF) e de 2017/18 a 2025/26 (FTF). Entram os playoffs mistos e as barragens com a 1ª divisão; o campeão é o 1º da 2ª divisão, mesmo quando é um time B sem direito ao acesso. Em 2026/27 a liga acabou: os clubes foram para a 1ª.
 
 ## 2. Edições, fontes e regras

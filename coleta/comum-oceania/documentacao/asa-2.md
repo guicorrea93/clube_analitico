@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 102 (96 com placar); **gols:** 448; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 13; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 4 edições; **tabelas publicadas guardadas para conferência:** 25 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 0c2fd677.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 2ª divisão da Samoa Americana: a Division 2 da FFAS Senior League, a única que o país teve (2012 a 2015; antes e depois, uma liga só). 4 edições, pela RSSSF; 2012 e 2013 completas, com o playoff de acesso de 2013 contra o 7º da Divisão 1; 2014 e 2015 com parte dos jogos.
 
 ## 2. Edições, fontes e regras

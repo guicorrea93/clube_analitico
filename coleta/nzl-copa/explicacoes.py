@@ -25,6 +25,28 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
                           "página dá o Mangakino como representante da federação da Bay of Plenty"),
     "wikipedia:1963:384": ({"gm": 3, "nota": ""},
                            "a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1"),
+    # revisão de 23/12/2026: homônimos de outra região (NZLC-002) e vencedor que não bate com a fase seguinte (NZLC-005)
+    "unzs:1966:3:1": ({"mandante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1966:17:5": ({"visitante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1967:38:5": ({"mandante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1967:48:1": ({"mandante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1967:53:5": ({"visitante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1968:36:5": ({"mandante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1968:42:1": ({"visitante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1968:50:1": ({"visitante": "Western Suburbs (Wanganui)"}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)"),
+    "unzs:1969:13:5": ({"visitante": "Shamrock (Hawke's Bay)"}, "o Shamrock de Napier (RSSSF nz69: \"Napier Shamrock\", na liga de Hawke's Bay), não o de Christchurch, que joga em Canterbury no mesmo ano"),
+    "unzs:2023:21:1": ({"mandante": "Central SC (Blenheim)"}, "o \"Central\" do Ultimate NZ Soccer é o Central SC da RSSSF (o jogo é no A&P Showgrounds de Blenheim), não o Central United de Auckland"),
+    "unzs:1979:15:1": ({"mandante": "Porirua City"}, "RSSSF nz79: \"Porirua City 1-13 Victoria University\" (o Porirua United segue na copa: o Ultimate NZ Soccer trocou os nomes)"),
+    "unzs:1987:30:1": ({"gm": None, "gv": None, "especial": "vit_m"}, "RSSSF nz87: \"Massey University bt Red Sox\" (o Massey joga a 3ª fase); o Ultimate NZ Soccer dá 1-2"),
+    "wikipedia:1947:97": ({"prorrogacao": True}, "RSSSF nzcuphist: \"2-1 *aet\"; a Wikipédia: \"The only goal of extra time "
+                                               "came through Waterside's Toby Janes\" (NZLC-012)"),
+    "wikipedia:1962:124": ({"nota": "o St Kilda passou nos escanteios"}, "Wikipédia: \"* Won on corners by St. Kilda\" (NZLC-018)"),
+    "wikipedia:1962:360": ({"nota": "o Nelson Rangers passou nos escanteios"}, "Wikipédia: \"*Won on corners by Nelson\" (NZLC-018)"),
+    "wikipedia:1976:638": ({"nota": "empate; houve jogo repetido"}, "a semifinal Blockhouse Bay 2-2 Christchurch United foi "
+                                                                   "repetida (0-1) (NZLC-018)"),
+    "unzs:1976:77:1": ({"nota": "jogo repetido"}, "o jogo repetido da semifinal, depois do 2-2 (NZLC-018)"),
+    "unzs:2023:45:5": ({"nota": "em campo, 2-2 e 8-9 nos pênaltis para o Papakura City, desclassificado depois"},
+                       "a Wikipédia e a RSSSF dão \"w/o\" a favor do West Auckland; o Ultimate NZ Soccer, 3-0 (NZLC-003)"),
     # finais de ida e volta (1986-1988): o Ultimate NZ Soccer dá o agregado numa linha só; entram os dois jogos da RSSSF e
     # da Wikipédia
     "unzs:1986:78:1": None, "unzs:1987:79:1": None, "unzs:1988:80:1": None,
@@ -103,7 +125,9 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
                            "o Uni-Mount Bohemian joga a 2ª e a 3ª fase"),
     "unzs:2026:80:1": None,   # página de 2026 do Ultimate NZ Soccer: "Cashmere Technical 1-3 Eastern Suburbs", contra as próprias
                               # semifinais; a página de finais dele e a Wikipédia dão Cashmere Technical 1-2 Fencibles United
-    "unzs:2013:12:1": ({"especial": "", "nota": "os dois foram desclassificados (jogadores sem registro): nenhum passou"},
+    "unzs:2013:12:1": ({"especial": "awd", "gm": None, "gv": None,
+                        "nota": "os dois foram desclassificados (jogadores sem registro): nenhum passou; em campo, 4-1 "
+                                "(derrota para os dois; revisão de 23/12, NZLC-016)"},
                        "o Ultimate NZ Soccer marca só a desclassificação do University of Canterbury, mas o FC Twenty 11 também "
                        "não joga a fase seguinte; a RSSSF: \"both sides used unregistered players and were disqualified\""),
     "rsssf:nz2023:269": ({"visitante": "Uni-Mount Bohemian"},

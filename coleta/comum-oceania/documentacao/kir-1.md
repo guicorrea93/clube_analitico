@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 431 (425 com placar); **gols:** 2028; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 137 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 823027d5.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
 
 ## 2. Edições, fontes e regras

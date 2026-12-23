@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 86 (84 com placar); **gols:** 333; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 8; **artilheiros:** 1 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 28 linhas.
-- **No banco:** ainda não; **último commit do pacote:** b11b18e3.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** A copa do dia da independência de Tuvalu (1º de outubro), jogada em Funafuti desde 1988 pelos clubes que representam as ilhas; só a Divisão A (primeiros times). Desde 2020 os times jogam com o nome da ilha (Funafuti = Nauti, Vaitupu = Tofaga, Nanumea = Lakena United, Nukulaelae = Manu Laeva...): aqui contam para o clube. Títulos pela lista da RSSSF, que separa as ilhas: Nauti 7, Lakena United 6, Tofaga 5, Manu Laeva 4, Vaitupu 2, Haapai 1, Nanumea 1, Nukulaelae 1, Tamanuku 1; somados por clube: Lakena United 7, Nauti 7, Tofaga 7, Manu Laeva 5, Ha'apai United 1, Tamanuku 1. Quase só finais; grupos e mata-mata em 2012, 2013 e 2020-2023.
 
 ## 2. Edições, fontes e regras

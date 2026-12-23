@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 518 (513 com placar); **gols:** 1174; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 14; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 246 linhas.
-- **No banco:** sim; **último commit do pacote:** 8212d77b.
+- **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** A copa nacional de Fiji (Fiji FA Cup Tournament, ou FF Cup), desde 1991, entre os distritos da 1ª divisão: um torneio de poucos dias numa sede só, com dois grupos, semifinais e final. Não houve em 2021 (covid); em 1997 o título foi dividido entre Ba e Labasa.
 
 ## 2. Edições, fontes e regras

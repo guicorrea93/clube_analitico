@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 61 (57 com placar); **gols:** 228; **gols com autor:** 6 (3%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 5 edições; **tabelas publicadas guardadas para conferência:** 33 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 0c2fd677.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 2º nível da TFA Major League (clubes de Tongatapu), com o nome de cada ano: First Division (2009, 2010/11), Division 1 (2013/14), Division I (2019) e Division II (2021, 2023). Só os anos com acesso documentado e com o campeão ou com jogos: 6 edições, quase todas com parte dos jogos (2013/14 sem campeão). Os segundos times dos clubes da 1ª divisão são clubes à parte ("Longoteme B").
 
 ## 2. Edições, fontes e regras

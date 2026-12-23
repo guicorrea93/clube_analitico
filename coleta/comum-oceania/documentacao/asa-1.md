@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 958 (954 com placar); **gols:** 5481; **gols com autor:** 9 (0%); **cartões:** 0.
 - **Clubes:** 39; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 253 linhas.
-- **No banco:** sim; **último commit do pacote:** d31a6580.
+- **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 1ª divisão da Samoa Americana: a liga da federação (ASFA Soccer League; FFAS Senior League desde 2008, com a Divisão 1 de 2012 a 2015; FFAS National League desde 2016), de 1976 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido não entram; 2000 tem o título dividido e fica sem campeão). Até 2005 quase só o campeão; jogos completos em 2007, 2009, 2010, de 2012 a 2014 e de 2018 a 2024 (2025 só a tabela).
 
 ## 2. Edições, fontes e regras

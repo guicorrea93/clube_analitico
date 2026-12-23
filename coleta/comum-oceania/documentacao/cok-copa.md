@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 104 (95 com placar); **gols:** 384; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 8; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 960778f4.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** A copa das Ilhas Cook (o Knock-Out Tournament da federação), entre os clubes da 1ª divisão de Rarotonga. 45 edições com campeão conhecido (1950, 1978-1985, 1991-2026); até 1997 só o campeão.
 
 ## 2. Edições, fontes e regras

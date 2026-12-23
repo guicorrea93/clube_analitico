@@ -5,11 +5,11 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
-- **Jogos:** 8361 (8297 com placar); **gols:** 36721; **gols com autor:** 4501 (12%); **cartões:** 0.
-- **Clubes:** 672; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 97 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** cb2070ad.
-- **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
+- **Jogos:** 8361 (8296 com placar); **gols:** 36714; **gols com autor:** 4801 (13%); **cartões:** 0.
+- **Clubes:** 667; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **No banco:** sim; **último commit do pacote:** 66d93b53.
+- **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 com dois campeões (taça dividida, D-162).
 
 ## 2. Edições, fontes e regras
 
@@ -21,7 +21,8 @@ Edições da Chatham Cup (nzl-copa), a copa nacional da Nova Zelândia, de 1923 
 - todas as edições, salvo as que não houve: 1937 (poucos inscritos), 1941-1944 (guerra) e 2020 (covid); a de 2021 teve a
   final em março de 2022 e fica como "2021";
 - todas as fases que as fontes têm, das eliminatórias regionais à final;
-- 1952: taça dividida entre North Shore United e Western: a edição fica sem campeão (D-31);
+- 1952: taça dividida entre North Shore United e Western: dois campeões, sem vice (D-162, 23/12/2026, como a D-07; antes
+  a edição ficava sem campeão);
 - jogo desempatado nos escanteios ou no cara ou coroa: empate, com quem passou na observação; os jogos repetidos e as finais
   de ida e volta (1986-1988) são jogos separados.
 Coleta em três partes, cada uma com o seu commit: 1923-1964 (fonte principal: Wikipédia), 1965-1997 e 1998-2026 (fonte
@@ -56,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 1409 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
 | 2000s | 10 | 1306 | 9% | 0% | 0% | 2% | 0% | 0% | 7% | 0.0 |
 | 2010s | 10 | 1278 | 67% | 0% | 0% | 62% | 0% | 0% | 16% | 0.0 |
-| 2020s | 6 | 750 | 97% | 0% | 0% | 98% | 81% | 1% | 35% | 0.0 |
+| 2020s | 6 | 750 | 98% | 0% | 0% | 98% | 81% | 1% | 44% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -93,20 +94,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962: 25 clubes
 - 1963: 24 clubes
 - 1964: 57 clubes
-- 1965: 101 clubes
-- 1966: 90 clubes
-- 1967: 93 clubes
-- 1968: 89 clubes
-- 1969: 88 clubes
+- 1965: 102 clubes
+- 1966: 92 clubes
+- 1967: 95 clubes
+- 1968: 90 clubes
+- 1969: 89 clubes
 - 1970: 104 clubes
-- 1971 a 1972: 96 clubes
+- 1971: 95 clubes
+- 1972: 96 clubes
 - 1973: 103 clubes
 - 1974: 115 clubes
 - 1975: 123 clubes
 - 1976: 146 clubes
 - 1977: 143 clubes
 - 1978: 145 clubes
-- 1979: 131 clubes
+- 1979: 132 clubes
 - 1980: 137 clubes
 - 1981: 124 clubes
 - 1982: 125 clubes
@@ -125,32 +127,33 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: 141 clubes
 - 1996: 127 clubes
 - 1997: 135 clubes
-- 1998: 132 clubes
-- 1999: 131 clubes
+- 1998: 131 clubes
+- 1999: 132 clubes
 - 2000: 127 clubes
 - 2001 a 2002: 136 clubes
 - 2003: 131 clubes
-- 2004: 134 clubes
-- 2005: 130 clubes
+- 2004: 133 clubes
+- 2005: 129 clubes
 - 2006: 137 clubes
 - 2007: 123 clubes
-- 2008: 131 clubes
-- 2009: 129 clubes
+- 2008: 132 clubes
+- 2009: 130 clubes
 - 2010: 134 clubes
 - 2011: 120 clubes
 - 2012: 124 clubes
 - 2013: 132 clubes
-- 2014: 127 clubes
+- 2014: 126 clubes
 - 2015: 125 clubes
 - 2016: 132 clubes
 - 2017: 127 clubes
 - 2018: 137 clubes
-- 2019: 132 clubes
+- 2019: 133 clubes
 - 2021: 127 clubes
-- 2022: 130 clubes
-- 2023: 129 clubes
+- 2022: 129 clubes
+- 2023: 130 clubes
 - 2024: 128 clubes
-- 2025 a 2026: 121 clubes
+- 2025: 122 clubes
+- 2026: 121 clubes
 
 **Pontos por vitória:**
 
@@ -267,7 +270,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 97 edições
+- calculada: 98 edições
 
 **Observações das edições:**
 
@@ -295,7 +298,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1949: jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1950: jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1951: jogos das fases regionais incompletos (só os que a Wikipédia tem)
-- 1952: taça dividida entre North Shore United e Western (1-1 depois da prorrogação, que contava gols e escanteios; empatado também nos escanteios): a edição fica sem campeão (D-31); jogos das fases regionais incompletos (só os que a Wikipédia tem)
+- 1952: título dividido entre North Shore United e Western (1-1 depois da prorrogação, que contava gols e escanteios; empatado também nos escanteios: "it was decided that the trophy would be shared"); dois campeões, sem vice (D-162); jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1953: jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1954: jogos das fases regionais incompletos (só os que a Wikipédia tem)
 - 1955: jogos das fases regionais incompletos (só os que a Wikipédia tem)
@@ -377,12 +380,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Christchurch United: 7
 - Mount Wellington: 7
 - Eastern Suburbs: 6
-- North Shore United: 5
+- North Shore United: 6
 - Napier City Rovers: 5
 - Central United: 5
 - Waterside: 4
 - Miramar Rangers: 4
 - Petone: 3
+- Manurewa: 3
+- Western Suburbs: 3
 - Western AFC: 3
 - Waitakere City: 3
 - Wellington Olympic: 3
@@ -391,17 +396,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Wellington Marist: 2
 - Seatoun: 2
 - Northern AFC: 2
-- Western Suburbs: 2
-- Manurewa: 2
 - Birkenhead United: 2
 - Seacliff: 1
 - Auckland Harbour Board: 1
 - Wellington YMCA: 1
 - Sunnyside: 1
 - Tramways (Auckland): 1
-- Tramurewa: 1
 - Auckland Thistle: 1
-- Hospital: 1
 - Christchurch Technical: 1
 - Eden: 1
 - Onehunga: 1
@@ -419,7 +420,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Onehunga Sports: 1
 - Auckland City: 1
 - Fencibles United: 1
-- Sem campeão: 1952
 
 **Campeão e vice de cada edição:**
 
@@ -433,11 +433,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1928 | Petone | Northern AFC |
 | 1929 | Tramways (Auckland) | Seacliff |
 | 1930 | Petone | Western AFC |
-| 1931 | Tramurewa | Nomads United |
+| 1931 | Manurewa | Nomads United |
 | 1932 | Wellington Marist | Millerton All Blacks |
 | 1933 | Ponsonby | Millerton All Blacks |
 | 1934 | Auckland Thistle | Christchurch Thistle |
-| 1935 | Hospital | Western AFC |
+| 1935 | Western Suburbs | Western AFC |
 | 1936 | Western AFC | Auckland Thistle |
 | 1938 | Waterside | Mosgiel |
 | 1939 | Waterside | Western AFC |
@@ -449,7 +449,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1949 | Petone | Northern AFC |
 | 1950 | Eden | Christchurch Technical |
 | 1951 | Eastern Suburbs | Northern AFC |
-| 1952 | — | — |
+| 1952 | North Shore United | — |
 | 1953 | Eastern Suburbs | Northern AFC |
 | 1954 | Onehunga | Western AFC |
 | 1955 | Western AFC | Eastern Suburbs |
@@ -534,7 +534,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 45)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 63)
 
 - **wikipedia:1925:491:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1925:571:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
@@ -544,6 +544,24 @@ Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no rel
 - **wikipedia:1949:148:** ({'grupo': 'Wellington', 'nota': 'jogo repetido (de novo 1-1)'}, 'a RSSSF dá dois empates em 1-1 entre Petone e Waterside na eliminatória de Wellington e o Petone passando nos escanteios (1-0) no segundo; a Wikipédia só tem um dos jogos')
 - **wikipedia:1952:75:** ({'fase': 'Quartas de final', 'grupo': ''}, 'a página põe todos os jogos em "Results", sem a fase; o Mangakino (Bay of Plenty) contra o North Shore (Auckland) uma semana antes da final da ilha Norte é o jogo entre as zonas (quartas de final); a página dá o Mangakino como representante da federação da Bay of Plenty')
 - **wikipedia:1963:384:** ({'gm': 3, 'nota': ''}, 'a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1')
+- **unzs:1966:3:1:** ({'mandante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1966:17:5:** ({'visitante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1967:38:5:** ({'mandante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1967:48:1:** ({'mandante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1967:53:5:** ({'visitante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1968:36:5:** ({'mandante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1968:42:1:** ({'visitante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1968:50:1:** ({'visitante': 'Western Suburbs (Wanganui)'}, "o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu)")
+- **unzs:1969:13:5:** ({'visitante': "Shamrock (Hawke's Bay)"}, 'o Shamrock de Napier (RSSSF nz69: "Napier Shamrock", na liga de Hawke\'s Bay), não o de Christchurch, que joga em Canterbury no mesmo ano')
+- **unzs:2023:21:1:** ({'mandante': 'Central SC (Blenheim)'}, 'o "Central" do Ultimate NZ Soccer é o Central SC da RSSSF (o jogo é no A&P Showgrounds de Blenheim), não o Central United de Auckland')
+- **unzs:1979:15:1:** ({'mandante': 'Porirua City'}, 'RSSSF nz79: "Porirua City 1-13 Victoria University" (o Porirua United segue na copa: o Ultimate NZ Soccer trocou os nomes)')
+- **unzs:1987:30:1:** ({'gm': None, 'gv': None, 'especial': 'vit_m'}, 'RSSSF nz87: "Massey University bt Red Sox" (o Massey joga a 3ª fase); o Ultimate NZ Soccer dá 1-2')
+- **wikipedia:1947:97:** ({'prorrogacao': True}, 'RSSSF nzcuphist: "2-1 *aet"; a Wikipédia: "The only goal of extra time came through Waterside\'s Toby Janes" (NZLC-012)')
+- **wikipedia:1962:124:** ({'nota': 'o St Kilda passou nos escanteios'}, 'Wikipédia: "* Won on corners by St. Kilda" (NZLC-018)')
+- **wikipedia:1962:360:** ({'nota': 'o Nelson Rangers passou nos escanteios'}, 'Wikipédia: "*Won on corners by Nelson" (NZLC-018)')
+- **wikipedia:1976:638:** ({'nota': 'empate; houve jogo repetido'}, 'a semifinal Blockhouse Bay 2-2 Christchurch United foi repetida (0-1) (NZLC-018)')
+- **unzs:1976:77:1:** ({'nota': 'jogo repetido'}, 'o jogo repetido da semifinal, depois do 2-2 (NZLC-018)')
+- **unzs:2023:45:5:** ({'nota': 'em campo, 2-2 e 8-9 nos pênaltis para o Papakura City, desclassificado depois'}, 'a Wikipédia e a RSSSF dão "w/o" a favor do West Auckland; o Ultimate NZ Soccer, 3-0 (NZLC-003)')
 - **unzs:1986:78:1:** None
 - **unzs:1987:79:1:** None
 - **unzs:1988:80:1:** None
@@ -576,7 +594,7 @@ Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no rel
 - **rsssf:nz2014:267:** ({'visitante': 'Hamilton Wanderers', 'mandante': 'Mangere United'}, 'o mesmo jogo do Ultimate NZ Soccer')
 - **wikipedia:2017:115:** ({'visitante': 'Bohemian Celtic'}, 'a Wikipédia dá o Uni-Mount Bohemian Celtic; o Ultimate NZ Soccer dá Warkworth 2-0 Bohemian Celtic, e o Uni-Mount Bohemian joga a 2ª e a 3ª fase')
 - **unzs:2026:80:1:** None
-- **unzs:2013:12:1:** ({'especial': '', 'nota': 'os dois foram desclassificados (jogadores sem registro): nenhum passou'}, 'o Ultimate NZ Soccer marca só a desclassificação do University of Canterbury, mas o FC Twenty 11 também não joga a fase seguinte; a RSSSF: "both sides used unregistered players and were disqualified"')
+- **unzs:2013:12:1:** ({'especial': 'awd', 'gm': None, 'gv': None, 'nota': 'os dois foram desclassificados (jogadores sem registro): nenhum passou; em campo, 4-1 (derrota para os dois; revisão de 23/12, NZLC-016)'}, 'o Ultimate NZ Soccer marca só a desclassificação do University of Canterbury, mas o FC Twenty 11 também não joga a fase seguinte; a RSSSF: "both sides used unregistered players and were disqualified"')
 - **rsssf:nz2023:269:** ({'visitante': 'Uni-Mount Bohemian'}, 'a RSSSF dá "Bohemian Celtic"; o Ultimate NZ Soccer dá Otumoetai 4-2 Uni-Mount Bohemian (o Bohemian Celtic perdeu de 0-9 para o Tauranga City na mesma fase)')
 - **rsssf:nz2023:334:** ({'visitante': 'FC Western'}, 'o "Western" da RSSSF é o FC Western (Ultimate NZ Soccer: Petone 3-0 FC Western)')
 - **wikipedia:2026:311:** ({'visitante': 'Blenheim Rangers'}, 'o "Rangers" da Wikipédia é o Blenheim Rangers (Ultimate NZ Soccer: Golden Bay 0-5 Blenheim Rangers)')
@@ -621,9 +639,8 @@ Decisões (1923-1964):
   Wellington Institute; Metro College = Metro FC; Petone Settlers = Petone; Rotowaro Tigers = Rotowaro; Wanganui New
   Settlers = Wanganui Settlers; Wanganui Athletic = Whanganui Athletic; Brigadiers = Invercargill Boys Brigade Old Boys
   = Invercargill Brigadiers; Navy = Royal Navy (Auckland); Pukemiro Junction Athletic = Pukemiro Junction;
-- separados: Tramways, Manurewa e Tramurewa (a fusão dos dois, 1931-1932); Ponsonby e Mt Albert-Ponsonby (fusão de
-  1970); Hospital e Western Suburbs; Swifts (= Karori Swifts) e
-  Waterside Karori (a fusão de 1988); Diamond e Wellington United; Courier Rangers (Auckland, Northern League) e
+- separados: Tramways e Manurewa (o Tramurewa, a fusão dos dois, 1931-1932, é o Manurewa: D-164 B, 23/12/2026); Ponsonby e
+  Mt Albert-Ponsonby (fusão de 1970); Swifts (= Karori Swifts) e Waterside Karori (a fusão de 1988); Courier Rangers (Auckland, Northern League) e
   Christchurch Rangers (Southern League: jogam a mesma copa nos mesmos anos; pela regra da nzl-1, corrigida em 22/12/2026); Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
   Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e o Waterside de Christchurch (que é o Woolston: "FORMED 1944 as Waterside ... Name changed to
@@ -647,7 +664,20 @@ Decisões (1923-1964):
   si; o jogo de 2014 com o FC Nelson está como "Nelson Suburbs" na Wikipédia, erro dela); Christchurch City de 2000-2001
   = o da nzl-1 (fusão), não o Christchurch City AFC; Queenstown = Queenstown Rovers; o Red Sox de 1998-2004 = Red Sox
   Riverside (fusão de 1998; o Red Sox Manawatu é de 2005); Woolston WMC (2002-2006) = Woolston, pela regra da nzl-1;
-- times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B).
+- times B e reservas são clubes separados (Wellington YMCA B, Nomads B, Hamilton AFC B, Christchurch Technical B);
+- decisões do Guilherme de 23/12/2026 (parecer da revisão, pela recomendação):
+  - D-161: o Diamond (1893; Diamond até 1967, Wellington Diamond United em 1968) é o Wellington United da nzl-1, também nos
+    anos 1920; o Wellington United de 1964-1967 (ex-Zealandia), que jogava ao mesmo tempo, fica à parte, como
+    "Wellington United (1964-1967)";
+  - D-163: o Hospital (Mental Hospital AFC, campeão de 1935) é o Western Suburbs (troca de nome em 1956);
+  - D-164 B: o Tramurewa é o Manurewa (troca de nome em 1959); o Tramways fica à parte;
+  - D-165: o FC Nelson (fusão de 2011) continua o Nelson United, com o nome da nzl-1 ("Nelson United"), como o Woolston e o
+    Wellington United;
+- homônimos de outra região, com a região no nome (revisão de 23/12, NZLC-002): "Western Suburbs (Wanganui)" (1966-1968, o
+  Ultimate NZ Soccer escreve o de Wellington com "(Well.)"), "Shamrock (Hawke's Bay)" (1965 e 1969), "Eastern Suburbs
+  (Whangarei)" ("(Wi)", 1999), "Western (Taranaki)" (2008-2009) e "Central SC (Blenheim)" (o "Central SC" da RSSSF e o
+  "Central (Blenheim)" do Ultimate NZ Soccer: o mesmo clube, que recebe o Nelson Suburbs no A&P Showgrounds de Blenheim em
+  2023).
 
 Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo do link da Wikipédia (desfaz "Northern").
 ```

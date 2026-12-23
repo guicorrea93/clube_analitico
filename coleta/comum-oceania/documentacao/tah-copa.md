@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 612 (561 com placar); **gols:** 2522; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 81 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** e4c545a8.
+- **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** A copa nacional do Taiti e da Polinésia Francesa, da federação (FTF), desde 1938: "Coupe de Tahiti" nos anos 1960 e 1970, "Coupe de Polynésie", "Coupe Tahiti Nui" de 2010 a 2019 e "Coupe de Polynésie" de novo desde 2019/20. O campeão vai à Copa da França. Não houve em 1993; 2020 parou nas quartas (covid). Até 1998 quase só o campeão e a final.
 
 ## 2. Edições, fontes e regras

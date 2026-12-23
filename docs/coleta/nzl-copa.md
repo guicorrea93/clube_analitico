@@ -4,11 +4,11 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 
 ## Resumo
 
-- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8361 jogos, 36721 gols, 4501 com autor.
+- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8361 jogos, 36714 gols, 4801 com autor.
   - parte 1 (1923-1964): 37 edições, 577 jogos, 2808 gols, 1763 com autor;
-  - parte 2 (1965-1997): 33 edições, 4190 jogos, 17553 gols, 152 com autor;
-  - parte 3 (1998-2026): 28 edições, 3594 jogos, 16360 gols, 2586 com autor;
-- Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 sem campeão (D-31); escanteios e cara ou coroa = empate com quem passou na observação; jogos repetidos separados.
+  - parte 2 (1965-1997): 33 edições, 4190 jogos, 17551 gols, 152 com autor;
+  - parte 3 (1998-2026): 28 edições, 3594 jogos, 16355 gols, 2886 com autor;
+- Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 com dois campeões (D-162); escanteios e cara ou coroa = empate com quem passou na observação; jogos repetidos separados.
 - Clubes: o critério da nzl-1 (troca de nome = um clube; fusão = outro); os que estão na nzl-1 com o nome de lá; o link da Wikipédia não decide (docstring de `coleta/nzl-copa/clubes_copa.py`).
 
 ## Fontes
@@ -27,6 +27,24 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 - `wikipedia:1949:148`: a RSSSF dá dois empates em 1-1 entre Petone e Waterside na eliminatória de Wellington e o Petone passando nos escanteios (1-0) no segundo; a Wikipédia só tem um dos jogos.
 - `wikipedia:1952:75`: a página põe todos os jogos em "Results", sem a fase; o Mangakino (Bay of Plenty) contra o North Shore (Auckland) uma semana antes da final da ilha Norte é o jogo entre as zonas (quartas de final); a página dá o Mangakino como representante da federação da Bay of Plenty.
 - `wikipedia:1963:384`: a Wikipédia dá 4-1, mas lista só 3 autores do North Shore; o Ultimate NZ Soccer e a RSSSF dão 3-1.
+- `unzs:1966:3:1`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1966:17:5`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1967:38:5`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1967:48:1`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1967:53:5`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1968:36:5`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1968:42:1`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1968:50:1`: o Western Suburbs de Wanganui (o Ultimate NZ Soccer escreve o de Wellington 'Western Suburbs (Well.)'; a RSSSF de 1967, 'Western Suburbs of Wanganui'; os adversários são de Wanganui e Manawatu).
+- `unzs:1969:13:5`: o Shamrock de Napier (RSSSF nz69: "Napier Shamrock", na liga de Hawke's Bay), não o de Christchurch, que joga em Canterbury no mesmo ano.
+- `unzs:2023:21:1`: o "Central" do Ultimate NZ Soccer é o Central SC da RSSSF (o jogo é no A&P Showgrounds de Blenheim), não o Central United de Auckland.
+- `unzs:1979:15:1`: RSSSF nz79: "Porirua City 1-13 Victoria University" (o Porirua United segue na copa: o Ultimate NZ Soccer trocou os nomes).
+- `unzs:1987:30:1`: RSSSF nz87: "Massey University bt Red Sox" (o Massey joga a 3ª fase); o Ultimate NZ Soccer dá 1-2.
+- `wikipedia:1947:97`: RSSSF nzcuphist: "2-1 *aet"; a Wikipédia: "The only goal of extra time came through Waterside's Toby Janes" (NZLC-012).
+- `wikipedia:1962:124`: Wikipédia: "* Won on corners by St. Kilda" (NZLC-018).
+- `wikipedia:1962:360`: Wikipédia: "*Won on corners by Nelson" (NZLC-018).
+- `wikipedia:1976:638`: a semifinal Blockhouse Bay 2-2 Christchurch United foi repetida (0-1) (NZLC-018).
+- `unzs:1976:77:1`: o jogo repetido da semifinal, depois do 2-2 (NZLC-018).
+- `unzs:2023:45:5`: a Wikipédia e a RSSSF dão "w/o" a favor do West Auckland; o Ultimate NZ Soccer, 3-0 (NZLC-003).
 - `unzs:1986:78:1`: descartado.
 - `unzs:1987:79:1`: descartado.
 - `unzs:1988:80:1`: descartado.
@@ -108,7 +126,7 @@ Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RS
 - 2002, 3ª fase: Halswell United 3-1 Christchurch United (placar 3-1 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 2-1)
 - 2003, 4ª fase: Brooklyn Northern United 0-4 Lower Hutt City (placar 0-4 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 4-0)
 - 2004, 2ª fase: Wellington Marist 0-6 Miramar Rangers (placar 0-6 da RSSSF; o Ultimate NZ Soccer dá 2-6)
-- 2005, 3ª fase: Western Suburbs 0-2 Petone Wests (placar 0-2 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 3-0)
+- 2005, 3ª fase: Western Suburbs 0-2 Petone (placar 0-2 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 3-0)
 - 2007, 2ª fase: Mount Albert Grammar 10-1 Waitemata (placar 10-1 da RSSSF; o Ultimate NZ Soccer dá 9-1)
 - 2008, 3ª fase: NZ Celtic Supporters 2-0 North Shore United (placar do Ultimate NZ Soccer, que tem o NZ Celtic Supporters na fase seguinte; o placar 0-4 da RSSSF dava o contrário)
 - 2012, 3ª fase: Papatoetoe 2-1 Lynn-Avon United (placar 2-1 da Wikipédia; o Ultimate NZ Soccer dá 3-1)
@@ -153,11 +171,11 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1928 | 25 | 85 | 80 | Fase regional, Semifinal, Final | Petone | Northern AFC | final e semifinais iguais nas fontes |
 | 1929 | 23 | 99 | 80 | Fase regional, Quartas de final, Semifinal, Final | Tramways (Auckland) | Seacliff | final e semifinais iguais nas fontes |
 | 1930 | 7 | 24 | 17 | Quartas de final, Semifinal, Final | Petone | Western AFC | divergência explicada |
-| 1931 | 8 | 33 | 30 | Fase regional, Semifinal, Final | Tramurewa | Nomads United | divergência explicada |
+| 1931 | 8 | 33 | 30 | Fase regional, Semifinal, Final | Manurewa | Nomads United | divergência explicada |
 | 1932 | 12 | 63 | 49 | Fase regional, Semifinal, Final | Wellington Marist | Millerton All Blacks | final e semifinais iguais nas fontes |
 | 1933 | 37 | 180 | 140 | Fase regional, Semifinal, Final | Ponsonby | Millerton All Blacks | final e semifinais iguais nas fontes |
 | 1934 | 3 | 11 | 11 | Semifinal, Final | Auckland Thistle | Christchurch Thistle | divergência explicada |
-| 1935 | 8 | 29 | 29 | Fase regional, Semifinal, Final | Hospital | Western AFC | divergência explicada |
+| 1935 | 8 | 29 | 29 | Fase regional, Semifinal, Final | Western Suburbs | Western AFC | divergência explicada |
 | 1936 | 7 | 34 | 34 | Fase regional, Semifinal, Final | Western AFC | Auckland Thistle | divergência explicada |
 | 1938 | 8 | 41 | 38 | Fase regional, Semifinal, Final | Waterside | Mosgiel | final e semifinais iguais nas fontes |
 | 1939 | 3 | 17 | 17 | Semifinal, Final | Waterside | Western AFC | final e semifinais iguais nas fontes |
@@ -169,7 +187,7 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1949 | 20 | 109 | 62 | Fase regional, Quartas de final, Semifinal, Final | Petone | Northern AFC | final e semifinais iguais nas fontes |
 | 1950 | 7 | 35 | 22 | Quartas de final, Semifinal, Final | Eden | Christchurch Technical | final e semifinais iguais nas fontes |
 | 1951 | 7 | 49 | 6 | Quartas de final, Semifinal, Final | Eastern Suburbs | Northern AFC | final e semifinais iguais nas fontes |
-| 1952 | 8 | 37 | 2 | Fase regional, Quartas de final, Semifinal, Final | (sem campeão) |  | final e semifinais iguais nas fontes |
+| 1952 | 8 | 37 | 2 | Fase regional, Quartas de final, Semifinal, Final | North Shore United |  | final e semifinais iguais nas fontes |
 | 1953 | 7 | 35 | 7 | Quartas de final, Semifinal, Final | Eastern Suburbs | Northern AFC | final e semifinais iguais nas fontes |
 | 1954 | 7 | 30 | 10 | Quartas de final, Semifinal, Final | Onehunga | Western AFC | final e semifinais iguais nas fontes |
 | 1955 | 7 | 32 | 13 | Quartas de final, Semifinal, Final | Western AFC | Eastern Suburbs | final e semifinais iguais nas fontes |
@@ -195,7 +213,7 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1975 | 122 | 534 | 6 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Blockhouse Bay | final e semifinais iguais nas fontes |
 | 1976 | 146 | 636 | 4 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Eastern Suburbs | final e semifinais iguais nas fontes |
 | 1977 | 141 | 596 | 1 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Nelson United | Mount Wellington | final e semifinais iguais nas fontes |
-| 1978 | 144 | 601 | 1 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Manurewa | Nelson United | final e semifinais iguais nas fontes |
+| 1978 | 144 | 602 | 1 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Manurewa | Nelson United | final e semifinais iguais nas fontes |
 | 1979 | 130 | 512 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Mount Wellington | final e semifinais iguais nas fontes |
 | 1980 | 136 | 547 | 2 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Dunedin City | final e semifinais iguais nas fontes |
 | 1981 | 123 | 487 | 4 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Dunedin City | Mount Wellington | final e semifinais iguais nas fontes |
@@ -204,7 +222,7 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1984 | 127 | 469 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Manurewa | Gisborne City | final e semifinais iguais nas fontes |
 | 1985 | 140 | 557 | 4 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | North Shore United | final e semifinais iguais nas fontes |
 | 1986 | 143 | 586 | 5 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Mount Maunganui | final e semifinais iguais nas fontes |
-| 1987 | 141 | 523 | 10 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Gisborne City | Christchurch United | final e semifinais iguais nas fontes |
+| 1987 | 141 | 520 | 10 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Gisborne City | Christchurch United | final e semifinais iguais nas fontes |
 | 1988 | 147 | 577 | 6 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Waikato United | Christchurch United | final e semifinais iguais nas fontes |
 | 1989 | 152 | 646 | 8 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Rotorua City | final e semifinais iguais nas fontes |
 | 1990 | 146 | 572 | 6 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Christchurch United | final e semifinais iguais nas fontes |
@@ -227,20 +245,20 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 2007 | 122 | 526 | 0 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Western Suburbs | final e semifinais iguais nas fontes |
 | 2008 | 131 | 585 | 60 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | East Coast Bays | Dunedin Technical | final e semifinais iguais nas fontes |
 | 2009 | 129 | 565 | 16 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wellington Olympic | Three Kings United | final e semifinais iguais nas fontes |
-| 2010 | 132 | 614 | 71 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Miramar Rangers | Bay Olympic | final e semifinais iguais nas fontes |
+| 2010 | 132 | 614 | 72 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Miramar Rangers | Bay Olympic | final e semifinais iguais nas fontes |
 | 2011 | 119 | 530 | 63 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wairarapa United | Napier City Rovers | final e semifinais iguais nas fontes |
 | 2012 | 123 | 533 | 92 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Lower Hutt City | final e semifinais iguais nas fontes |
-| 2013 | 130 | 612 | 17 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Cashmere Technical | Waitakere City | final e semifinais iguais nas fontes |
+| 2013 | 130 | 607 | 17 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Cashmere Technical | Waitakere City | final e semifinais iguais nas fontes |
 | 2014 | 125 | 570 | 42 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Cashmere Technical | Central United | final e semifinais iguais nas fontes |
 | 2015 | 124 | 592 | 0 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Eastern Suburbs | Napier City Rovers | final e semifinais iguais nas fontes |
 | 2016 | 131 | 614 | 5 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Birkenhead United | Waitakere City | final e semifinais iguais nas fontes |
-| 2017 | 126 | 611 | 410 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Onehunga Sports | Central United | final e semifinais iguais nas fontes |
+| 2017 | 126 | 611 | 404 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Onehunga Sports | Central United | final e semifinais iguais nas fontes |
 | 2018 | 136 | 639 | 150 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Birkenhead United | Western Suburbs | final e semifinais iguais nas fontes |
 | 2019 | 132 | 687 | 133 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Melville United | final e semifinais iguais nas fontes |
 | 2021 | 125 | 567 | 546 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Cashmere Technical | Miramar Rangers | final e semifinais iguais nas fontes |
 | 2022 | 128 | 602 | 539 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Auckland City | Eastern Suburbs | final e semifinais iguais nas fontes |
-| 2023 | 129 | 619 | 103 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Melville United | final e semifinais iguais nas fontes |
-| 2024 | 127 | 614 | 16 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wellington Olympic | Auckland City | final e semifinais iguais nas fontes |
+| 2023 | 129 | 619 | 401 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Melville United | final e semifinais iguais nas fontes |
+| 2024 | 127 | 614 | 23 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wellington Olympic | Auckland City | final e semifinais iguais nas fontes |
 | 2025 | 121 | 533 | 8 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wellington Olympic | Auckland United | final e semifinais iguais nas fontes |
 | 2026 | 120 | 530 | 6 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Fencibles United | Cashmere Technical | final e semifinais iguais nas fontes |
 

@@ -51,6 +51,7 @@ def _notas_unzs(j, notas: list[tuple[str, str]]) -> list:
         # "won 4-0 but fielded an ineligible player": o placar da página é o oficial (dado pela federação); o vencedor em
         # campo foi desclassificado (2005, 2008, 2021; quem joga a fase seguinte é o vencedor pelo placar oficial)
         _, m = bf
+        j.especial = "awd"   # o placar da página é o dado pela federação (revisão de 23/12, NZLC-016)
         if j.gm is not None and j.gm != j.gv:
             perdeu = j.visitante if j.gm > j.gv else j.mandante
             j.nota = "; ".join(x for x in (j.nota, f"placar dado pela federação; em campo, o {perdeu} venceu por "
@@ -64,9 +65,11 @@ def _notas_unzs(j, notas: list[tuple[str, str]]) -> list:
     if (df := next((l for l, t in notas if re.search(r"won by default", t, re.I)), None)):   # "* won by default"
         j.especial = "wo_m" if df == "m" else "wo_v"
         return extras
-    if any(re.search(r"fielded (?:an )?ineligible|disqualif", t, re.I) for _, t in notas):
+    if any(re.search(r"fielded (?:an )?ineligible|disqualif", t, re.I) and not re.search(r"replay after", t, re.I)
+           for _, t in notas):
         # "Caversham * fielded ineligible player -" + "disqualified": o time da nota foi desclassificado, o outro passou
-        lado = next(l for l, t in notas if re.search(r"fielded (?:an )?ineligible|disqualif", t, re.I))
+        lado = next(l for l, t in notas if re.search(r"fielded (?:an )?ineligible|disqualif", t, re.I)
+                    and not re.search(r"replay after", t, re.I))
         fora = j.mandante if lado == "m" else j.visitante
         j.especial = "wo_v" if lado == "m" else "wo_m"
         campo = f"placar em campo {j.gm}-{j.gv}; " if j.gm is not None else ""
@@ -142,24 +145,28 @@ def ler_rsssf(ano: int, pagina: Path | None = None):
                len(trecho))
     trecho = trecho[:fim]
     regiao, rodada, ctx = "", "", {}
+    regiao_na_rodada = False   # a região apareceu depois do título da rodada (1979, 1986: "Round 2" + "Northern Region:")
     for k, l in enumerate(trecho):
         s = l.strip()
         if (m := re.match(r"^([A-Z][A-Za-z' .&/()-]+?)(?: Region)?:\s*$", s)) and not re.match(r"^(Final|Replay|SUMMARY)", s):
             regiao = m.group(1).strip()
+            regiao_na_rodada = bool(rodada)
         elif re.match(r"^(Preliminary Round|Round \d+|(First|Second|Third|Fourth|Fifth|Sixth) Round|Quarter-?finals?|"
                       r"Semi-?finals?|Final|Competition Proper|COMPETITION PROPER|Last 16|Round of 16)\b", s, re.I):
             rodada = s
-            if re.match(r"^(Quarter|Semi|Final|Competition|Last 16|Round of 16)", s, re.I):
-                regiao = ""
+            if re.match(r"^(Quarter|Semi|Final|Competition|Last 16|Round of 16)", s, re.I) or regiao_na_rodada:
+                # a rodada sem região depois das rodadas com região ("Round 3" depois do "Southern Region:" da rodada 2) é
+                # nacional: sem o grupo (revisão de 23/12, NZLC-017; antes herdava a última região)
+                regiao, regiao_na_rodada = "", False
         ctx[k] = (regiao, rodada)
     jogos, _ = rsssf_oce.ler(trecho, ano, ano)
     out = []
     for j in jogos:
-        if j.gm is None and j.especial not in ("wo_m", "wo_v"):
+        if j.gm is None and j.especial not in ("wo_m", "wo_v", "vit_m", "vit_v"):
             continue
         reg, rod = ctx.get(j.linha, ("", ""))
         out.append(J(ano, "rsssf", f"rsssf:{p.stem}:{ini[-1] + j.linha}", rod, reg, j.mandante, j.visitante, j.gm, j.gv,
-                     especial=j.especial if j.especial in ("wo_m", "wo_v", "abd") else "", prorrogacao=j.prorrogacao,
+                     especial=j.especial if j.especial in ("wo_m", "wo_v", "vit_m", "vit_v", "abd") else "", prorrogacao=j.prorrogacao,
                      pen_m=j.pen_m, pen_v=j.pen_v, nota=j.nota, nome_m=j.mandante, nome_v=j.visitante))
     return out
 
@@ -342,6 +349,8 @@ def _combina(b) -> None:
         if s.especial in ("wo_m", "wo_v") and not b.especial:
             venc = s.mandante if s.especial == "wo_m" else s.visitante
             b.especial = "wo_m" if venc == b.mandante else "wo_v"
+            if b.gm is not None:   # o 2-0 do Ultimate NZ Soccer é o registro do W.O. (revisão de 23/12, NZLC-003)
+                b.nota = "; ".join(x for x in (b.nota, f"o Ultimate NZ Soccer dá {b.gm}-{b.gv}") if x)
     # a RSSSF às vezes soma os pênaltis ao placar ("6-5" = 1-1 e 5-4 nos pênaltis) ou dá só o dos pênaltis ("3-4" para o
     # 2-2 e 3-4 nos pênaltis): é o mesmo placar da base
     if b.gm is not None and b.gm == b.gv and b.pen_m is not None:

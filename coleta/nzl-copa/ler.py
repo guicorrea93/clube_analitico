@@ -69,9 +69,10 @@ def fase(secao: str, nota: str) -> tuple[str, str]:
         return "Quartas de final", ""
     if re.search(r"(north|south) island final", n, re.I):
         return "Semifinal", ""
-    if re.search(r"^(\d{4} )?(chatham cup )?final( replay)?\b|chatham cup final", n, re.I):
+    # "Final quarter of match played under floodlights" (1929) não é a final (revisão de 23/12, NZLC-007)
+    if re.search(r"^(\d{4} )?(chatham cup )?final( replay)?\b(?! quarter)|chatham cup final", n, re.I):
         return "Final", ""
-    if re.search(r"\b(final|qualifier)s?\b", n, re.I):   # "Canterbury Final", "Wairarapa/Manawatu Final", "Otago Final Replay"
+    if re.search(r"\b(final|qualifier)s?\b(?! quarter)", n, re.I):   # "Canterbury Final", "Wairarapa/Manawatu Final", "Otago Final Replay"
         return REGIONAL, re.sub(r"\s*\b(final|qualifiers?)\b.*$", "", n, flags=re.I).strip()
     if re.fullmatch(r"(\d{4} )?final", s, re.I):
         return "Final", ""

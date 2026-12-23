@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 58 (48 com placar); **gols:** 211; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ff23b43e.
+- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** As copas de clubes em mata-mata da federação de Samoa, que nunca teve uma copa contínua: a Cup de 1997 a 1999, a FA Cup de 2002, a National Cup de 2005 (campeão desconhecido) e a Samoa Cup de 2009/10 a 2014. Quase só finais, salvo 2005 e 2009/10.
 
 ## 2. Edições, fontes e regras

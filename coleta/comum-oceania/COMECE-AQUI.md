@@ -312,7 +312,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    1968) é o Woolston, que mudou de nome em 1969 (Ultimate NZ Soccer, DBSouthern/id77: "FORMED 1944 as Waterside ...
    Name changed to Woolston Working Men's Club in 1969", com a ficha dos jogos de 1965-1968; RSSSF sem conflito). Na
    nzl-copa, 8 jogos passam ao Woolston (o de 1964 está na parte 1, já no banco). Carga OK.
-42. **Correções da revisão de 23/12, parte 1 de 6: código comum (ordem do Guilherme, 23/12).** O parecer da revisão
+42. **Correções da revisão de 23/12, parte 1 de 6: código comum (ordem do Guilherme, 23/12).** No GitHub (66d93b53). O parecer da revisão
    (1ª revisão das 22 competições novas; D-158 a D-175) pediu primeiro o código comum. Feito:
    - **vitória sem placar:** código novo "vit_m"/"vit_v" (nome escolhido pelo Guilherme), no leitor comum ("w-l"/"l-w") e nos
      importadores com leitor próprio (as copas, ncl-2, van-2, asa-2, tga-2, tuv-1, kir-1): 167 jogos deixam de ser "wo";
@@ -329,6 +329,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    que já estão no site (datas, notas, W.O.): o agente 1 precisa recarregar todas. Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 1"). Partes 2 a 6: nzl-copa; nzl-2 (com a nzl-1); kir-1, asa-1,
    tga-1 e tuv-1; as copas; as 2ªs divisões.
+43. **Correções da revisão de 23/12, parte 2 de 6: nzl-copa (ordem do Guilherme, 23/12).** D-161 a D-165 pela
+   recomendação: o Diamond é o Wellington United (o de 1964-1967, ex-Zealandia, fica à parte como "Wellington United
+   (1964-1967)"); 1952 com dois campeões (`edicoes.CO_CAMPEOES`); Hospital = Western Suburbs; Tramurewa = Manurewa; o FC
+   Nelson continua o Nelson United (nome da nzl-1). Homônimos de outra região com a região no nome (Western Suburbs
+   (Wanganui), Shamrock (Hawke's Bay), Eastern Suburbs (Whangarei), Western (Taranaki), Central SC (Blenheim)); 6 nomes
+   duplicados juntados; "Waterside Karori" antes de 1988 = Waterside. Leitores: a nota "Final quarter..." não é a final
+   (1929); o campo "aet" das caixas da Wikipédia; "{{Start date}}", "Sept." e o ano antes do da edição; só a linha com
+   {{goal}} é autor; a região da RSSSF acaba na rodada nacional; o "won N-N but fielded" vira "awd"; o "replay after X
+   fielded" é o jogo repetido (1978); a nota "o Ultimate NZ Soccer dá 2-0" nos W.O. Carga OK; avisos de mata-mata 92 -> 49.
+   Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 2").
 
 ### Decisões do Guilherme (23/11)
 

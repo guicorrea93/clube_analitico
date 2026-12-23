@@ -15,6 +15,7 @@ from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent.parent.parent / "data" / "coleta" / "nzl-copa" / "wikipedia"
 MESES = {m: k for k, m in enumerate("january february march april may june july august september october november december".split(), 1)}
+MESES.update({m[:3]: k for m, k in list(MESES.items())} | {"sept": 9})   # "27 Sept. 1992", "Aug" (revisão de 23/12, NZLC-014)
 _CAIXA = re.compile(r"\{\{\s*(?:football ?box(?: collapsible)?)\s*\|", re.I)
 
 
@@ -97,13 +98,18 @@ def alvo(v: str) -> str | None:
 
 
 def _data(v: str, ano: int) -> str | None:
+    # {{Start date|2022|9|11}} (finais de 2022 em diante; revisão de 23/12, NZLC-014)
+    if (m := re.search(r"\{\{\s*start date\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})", v or "", re.I)):
+        return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
     v = _limpa(v)
-    m = re.search(r"(\d{1,2})\s+([A-Za-z]+)\s*(\d{4})?", v) or None
+    m = re.search(r"(\d{1,2})\s+([A-Za-z]+)\.?\s*(\d{4})?", v) or None
+    # o ano antes do ano da edição é erro da página ("29 July 2022" nas quartas de 2023; NZLC-013): vale o da edição
+    a_ok = lambda a: int(a) if a and int(a) >= ano else ano
     if m and m.group(2).lower() in MESES:
-        return f"{int(m.group(3) or ano):04d}-{MESES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
-    m = re.search(r"([A-Za-z]+)\s+(\d{1,2}),?\s*(\d{4})?", v)
+        return f"{a_ok(m.group(3)):04d}-{MESES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"([A-Za-z]+)\.?\s+(\d{1,2}),?\s*(\d{4})?", v)
     if m and m.group(1).lower() in MESES:
-        return f"{int(m.group(3) or ano):04d}-{MESES[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+        return f"{a_ok(m.group(3)):04d}-{MESES[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
     return None
 
 
@@ -130,6 +136,8 @@ def gols(v: str) -> list[tuple[str, int | None, str]]:
     v = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", v or "", flags=re.S)
     v = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", v)
     v = re.sub(r"\{\{\s*(?:yel|yellow card|sent off|red card|ycard|rcard|suspended|sub on|sub off)[^{}]*\}\}", "", v, flags=re.I)
+    # no box com {{goal}}, a linha sem {{goal}} é só de cartão ("*di Palma {{yel|22}}", 2023): não é autor (NZLC-015)
+    com_goal = bool(re.search(r"\{\{\s*goals?\s*\|", v, re.I))
     out = []
     for item in re.split(r"\n\s*\*|<br\s*/?>|^\s*\*", v, flags=re.I | re.M):
         item = item.strip()
@@ -138,6 +146,8 @@ def gols(v: str) -> list[tuple[str, int | None, str]]:
         g = re.search(r"\{\{\s*goals?\s*\|(.*?)\}\}", item, re.I)
         jog = _limpa(re.sub(r"\{\{.*?\}\}", "", item)).strip(" ,;")
         if not jog or not re.search(r"[A-Za-z]", jog):
+            continue
+        if not g and com_goal:
             continue
         if not g:   # texto corrido: "Cox ×2, Baber", "Hearsey (pen.), C. Dawber", "(Nicholls og.)"; "?" = autor desconhecido
             for pedaco in re.split(r"\s*[,;]\s*|\s+and\s+", jog):
@@ -186,6 +196,7 @@ def jogos(ano: int) -> list[dict]:
         secoes = re.findall(r"^(=+)\s*(.*?)\s*=+\s*$", txt[:m.start()], re.M)
         secao = secoes[-1][1] if secoes else ""
         p = placar(c.get("score", ""))
+        p["aet"] = p["aet"] or _limpa(c.get("aet", "")).lower() not in ("", "no", "n")   # "| aet = 5-3" (1929): prorrogação (revisão de 23/12, NZLC-007)
         out.append({"ano": ano, "pos": m.start(), "linha": txt.count("\n", 0, m.start()) + 1, "secao": secao,
                     "data": _data(c.get("date", ""), ano), "mandante": nome(c.get("team1", "")),
                     "visitante": nome(c.get("team2", "")), "alvo_m": alvo(c.get("team1", "")),

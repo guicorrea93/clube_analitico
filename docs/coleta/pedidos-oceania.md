@@ -1414,3 +1414,71 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
      TGAC-005, NCLC-005 e TAHC-008;
    - **em parte:** NZLC-003 (os 30 W.O.) e ASA2-003 (o jogo de 07/11).
 8. **Próxima:** a parte 2, nzl-copa (NZLC-007, NZLC-008, RC5-141, as D-161 a D-165 e os nomes de clube).
+
+## Revisão de 23/12, parte 2 de 6: nzl-copa (Chatham Cup) — 23/12/2026
+
+1. **O que foi feito:** os achados da 1ª revisão da `nzl-copa` e as decisões D-161 a D-165, pela recomendação do Guilherme.
+   - **D-161 (NZLC-001):** a linha do Diamond é o Wellington United da nzl-1, inclusive o Diamond dos anos 1920. O
+     Wellington United de 1964-1967 (ex-Zealandia) fica à parte, como "Wellington United (1964-1967)".
+   - **D-162 (NZLC-008):** 1952 com dois campeões (North Shore United e Western AFC, `co_campeao`) e sem vice.
+   - **D-163 (NZLC-009):** o Hospital, campeão de 1935, é o Western Suburbs.
+   - **D-164 B (NZLC-010):** o Tramurewa, campeão de 1931, é o Manurewa; o Tramways fica à parte.
+   - **D-165 (NZLC-011):** o FC Nelson continua o Nelson United, campeão de 1977, com o nome da nzl-1.
+   - **NZLC-002 (homônimos de outra região):** "Western Suburbs (Wanganui)" (8 jogos de 1966-1968), "Shamrock (Hawke's
+     Bay)" (1969), "Eastern Suburbs (Whangarei)" (1999), "Western (Taranaki)" (2008-2009) e "Central SC (Blenheim)" (2019,
+     2023 e 2025).
+   - **NZLC-006 (nomes duplicados):** Western Subrubs, Marist Palm. North, Northern Heart, Madhatters, Petone Wests e
+     Island Bay United Marist voltam ao clube certo.
+   - **RC5-141:** o "Waterside Karori" de 1971 é o Waterside (o Waterside Karori é a fusão de 1988).
+   - **NZLC-007:** 1929 Auckland Thistle 5-3 Auckland YMCA volta à fase regional de Auckland, com "depois da prorrogação".
+     A nota "Final quarter of match..." era lida como "Final".
+   - **NZLC-003:** os 30 W.O. da parte 1 ganham a nota "o Ultimate NZ Soccer dá 2-0". Em 2023, West Auckland x Papakura
+     City ganha a nota "em campo, 2-2 e 8-9 nos pênaltis para o Papakura City, desclassificado depois".
+   - **NZLC-004:** 1978 Mount Wellington 1-0 Courier Rangers é o jogo repetido. Antes era um W.O. invertido.
+   - **NZLC-005:** 1979, "Porirua City" 1-13 Victoria University (pela RSSSF); 1987, Massey University "vit_m" Red Sox (a
+     RSSSF dá "bt"; a observação diz que o Ultimate NZ Soccer dá 1-2).
+   - **NZLC-016:** os 6 jogos com "placar dado pela federação" passam a "awd". O de 2013, com os dois desclassificados,
+     fica "awd" sem gols, derrota para os dois.
+   - **NZLC-012:** final de 1947 com prorrogação.
+   - **NZLC-018:** 1962 com dois "passou nos escanteios"; 1976 com o 2-2 e o jogo repetido da semifinal.
+   - **NZLC-013:** quartas de 2023 em 2023-07-29.
+   - **NZLC-014:** as finais de 1992, 2022, 2023 e 2024 ganham a data ("{{Start date}}" e "Sept.").
+   - **NZLC-015:** em 2023, quem só levou cartão sai dos autores; o gols.csv ganha 300 autores.
+   - **Prorrogação:** o campo "aet" das caixas da Wikipédia passa a ser lido, e cerca de 70 jogos ganham "depois da
+     prorrogação".
+   - **NZLC-017:** a região da página da RSSSF não vale mais nas rodadas nacionais (55 jogos a menos com grupo).
+2. **Commit:** "Coleta Oceania: revisão de 23/12, parte 2 (nzl-copa)".
+3. **Teste de carga:** `nzl-copa: 98 edições, 8361 jogos, 6 clubes novos -> OK`.
+   - O aviso de mata-mata cai de 92 para 49 casos, sem nenhum novo.
+   - Saem 10 clubes: Diamond, FC Nelson, Hospital, Tramurewa e os 6 nomes duplicados.
+   - Entram 5: os homônimos de outra região e o Wellington United (1964-1967). O Porirua City já existia como automático
+     e agora ganha cidade e região.
+   - A nzl-1 e a nzl-2 saem iguais.
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar a `nzl-copa` inteira, também a parte 1 (1923-1964), porque
+   mudam Diamond, Hospital, Tramurewa e 1929. É também o NZLC-019.
+5. **Decisões:**
+   - Do Guilherme (23/12): D-161 a D-165, pela recomendação.
+   - Do agente:
+     - na D-165, o clube único fica com o nome da nzl-1, "Nelson United", como o Woolston e o Wellington United. Assim a
+       nzl-1, que está no site, não muda;
+     - o "Central SC" da RSSSF e o "Central (Blenheim)" do Ultimate NZ Soccer são um clube só, "Central SC (Blenheim)":
+       em 2023 ele recebe o Nelson Suburbs no A&P Showgrounds de Blenheim. A revisão sugeria "Central SC (Nelson)" e
+       "Central (Blenheim)" separados;
+     - as desclassificações com placar de campo seguem "wo", com o vencedor e o placar de campo na observação. O plano
+       reserva o "awd" sem gols para a derrota dos dois.
+6. **Ainda não feito:**
+   - **NZLC-005, "a conferir":** 1989, 2000, 1964, 1972 e 1999, e os 49 avisos de mata-mata que restam. A revisão pediu
+     para conferir no Papers Past antes de mexer.
+   - **NZLC-006, "prováveis":** Fury, Maycenvale, Kawerau, Selwyn e South End. Ficam separados: quatro deles têm os dois
+     nomes no mesmo ano, e do Fury não há prova.
+   - **NZLC-017:** os grupos das 4ª e 5ª fases dos anos 1980, que eram regionais de fato. O 1986-0086 é da 3ª fase, com o
+     rótulo da página.
+   - **NZLC-015:** os autores de 1986 e 2007.
+   - **NZLC-014:** as datas de 1997 sem data na página.
+   - **D-165 na nzl-2:** o FC Nelson da nzl-2 tem regra própria e vai na parte 3.
+7. **Ids corrigidos (para a revisão reconferir):**
+   - **completos:** NZLC-001, NZLC-002, NZLC-003 (com a parte 1), NZLC-004, NZLC-007, NZLC-008, NZLC-009, NZLC-010,
+     NZLC-011, NZLC-012, NZLC-013, NZLC-016, NZLC-018 e RC5-141;
+   - **em parte:** NZLC-005 (1979 e 1987), NZLC-006 (os 6 certos), NZLC-014 (as finais), NZLC-015 (2023) e NZLC-017 (os
+     exemplos de 1979 e 1971).
+8. **Próxima:** a parte 3, nzl-2 com a nzl-1 (D-158 a D-160, NZL2-001 a NZL2-012 e o FC Nelson).
