@@ -8,7 +8,11 @@ SLUGS = {"BRA": {("", "Campeonato Brasileiro Série A"): "bra-serie-a", ("", "Ca
                  ("", "Campeonato Brasileiro Série C"): "bra-serie-c", ("", "Campeonato Brasileiro Série D"): "bra-serie-d",
                  ("", "Copa do Brasil"): "bra-copa-do-brasil"},
          # o pacote arg-copa-liga tem também a Copa de la Superliga (2019); o slug fica com a da Liga Profesional
-         "ARG": {("", "Copa Argentina"): "arg-copa", ("", "Copa de la Liga Profesional"): "arg-copa-liga"},
+         "ARG": {("", "Copa Argentina"): "arg-copa", ("", "Copa de la Liga Profesional"): "arg-copa-liga",
+                 ("", "Supercopa Argentina"): "arg-supercopa", ("", "Supercopa Internacional"): "arg-supercopa-internacional",
+                 # o pacote arg-trofeo-campeones tem também o Trofeo de Campeones de la Superliga (2019)
+                 ("", "Trofeo de Campeones de la Liga Profesional"): "arg-trofeo-campeones",
+                 ("", "Copa Campeonato"): "arg-copa-campeonato"},
          "CHI": {("", "Copa Chile"): "chi-copa"},
          "COL": {("", "Copa Colombia"): "col-copa"},
          "ECU": {("", "Copa Ecuador"): "ecu-copa"},   # o pacote tem também a edição de 1970 (linha Copa Ecuador (1970))
@@ -126,11 +130,11 @@ PARTES = {"BRA": [
      "Fase classificatória dos campeões das ligas do interior para o Campeonato Nacional (1967-1985); não é campeonato à parte, "
      "como o Torneio do Norte no Brasil.", False),
     ("S", "Federación Rosarina de Football", "Asociación Rosarina de Fútbol",
-     "Liga dissidente de Rosário em 1913 (ligada à FAF), que voltou à Liga Rosarina em 1914; título paralelo ao de Rosário. "
-     "Falta confirmar se a ARF reconhece.", False),
+     "Liga dissidente de Rosário em 1913 (ligada à FAF), que voltou à Liga Rosarina em 1914; título paralelo ao de Rosário, "
+     "reconhecido pela AFA (es.wiki).", False),
     ("S", "Asociación Amateurs Rosarina de Football", "Asociación Rosarina de Fútbol",
-     "Liga dissidente de Rosário em 1920 e 1921, que voltou à Liga Rosarina em 1922; título paralelo ao de Rosário. "
-     "Falta confirmar se a ARF reconhece.", False),
+     "Liga dissidente de Rosário em 1920 e 1921, que voltou à Liga Rosarina em 1922; título paralelo ao de Rosário, "
+     "reconhecido pela AFA (es.wiki).", False),
     ("S", "Liga Rosarina de Football (amadora, 1931-1934)", "Asociación Rosarina de Fútbol",
      "Campeonato dos clubes que ficaram na Liga Rosarina amadora ao lado da Asociación profissional de 1931 a 1934 (fundidas "
      "em 1934), como o AAF amador na Primera nacional. Falta confirmar quem reconhece.", False),
@@ -146,7 +150,7 @@ PARTES = {"BRA": [
     "PAR": [
     ("", "Campeonato de la Liga Centenario (1911-1917)", "Primera División de Paraguay",
      "Liga dissidente, paralela à Liga Paraguaya na era amadora (Liga Centenario de 1911 a 1915, Asociación Paraguaya de "
-     "Fútbol em 1916 e 1917). Falta confirmar se a APF reconhece os títulos.", False),
+     "Fútbol em 1916 e 1917). A APF não conta os títulos: o historial oficial tem só a Liga Paraguaya nesses anos.", False),
 ],
     "BOL": [
     ("", "Copa Simón Bolívar (campeonato nacional 1960-1976)", "División Profesional del Fútbol Boliviano",

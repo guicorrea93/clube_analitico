@@ -57,6 +57,44 @@ Uma linha por caso, com país e fonte. As dúvidas vão para o Guilherme no fim 
 - **BOL:** a Copa Bolivia de 2023 tem numeração divergente: a es.wiki a conta como 2ª edição; a RSSSF trata a Copa de la
   División Profesional como outra copa. Fonte: https://rsssf.org/tablesb/bolcuphist.html
 
+### Quarta rodada (23/12/2026): as dúvidas das frentes revistas
+
+Quatro subagentes revisaram as dúvidas abaixo (Argentina; o resto do continente; o Brasil pelo RSSSF Brasil, que voltou;
+a Colômbia antes de 1948). As decisões, uma por linha e com fonte, estão em `rodada4-decisoes-arg.md` e
+`rodada4-decisoes-resto.md`, nesta pasta. O que mudou no inventário:
+- **Repetidas:** a Segunda de Ascenso (1939-1996) é a Primera División C do Paraguai (de 1997 em diante, 4º nível); a Liga
+  Central de Santiago (1927-1929) é o campeonato da AFS com outro nome.
+- **Partes e turnos:** o Torneo Plácido Galindo (1989) é fase da Liga 1; a Liguilla Pre-Libertadores peruana (1992-1997), a
+  Copa Campeonato de 1936 e a Liguilla colombiana de 2020 são turnos.
+- **Corte:**
+  - saíram o Torneo Preparación (Uruguai, pré-temporada) e a Taça Brahma dos Campeões (Brasil, jogo único não oficial),
+    marcada como amistoso no bruto;
+  - entraram a Copa Campeón de Campeones de Santa Fe, o Campeonato Relámpago chileno de 1935 e os torneios
+    interprovinciais das 9 associações bolivianas (dão vaga na Copa Simón Bolívar).
+- **As 4 linhas do 3º nível do interior argentino** (Regional, Interior, Argentino A, Federal A) ficam separadas: houve
+  reestruturações, não unificação. O Torneo Regional virou copa classificatória.
+- **Corrigidas:** a Copa Ganadores de Copa termina em 1970 (a CONMEBOL rebaixou a de 1971 a amistosa), a Copa Británica
+  termina em 1948, e a Copa República paraguaia é de 1964-1966. Os anos de Lima foram acertados.
+- **Slugs novos:** `arg-supercopa`, `arg-supercopa-internacional`, `arg-trofeo-campeones` e `arg-copa-campeonato` (pacotes
+  coletados por outros agentes).
+- **Brasil:** 13 linhas do inventário ganharam ano ou correção pelo RSSSF Brasil (das 27 pendentes nos brutos, 24
+  resolvidas).
+- **Colômbia:** o Campeonato Nacional de 1918 virou local (Bogotá); entraram Magdalena e Bolívar antes de 1948; a Copa
+  Restrepo e os Juegos Nacionales ficaram fora.
+
+**Para o Guilherme decidir:** o **Torneio Octogonal Rivadávia Corrêa Meyer (1953)**. As pesquisas divergem: uma diz convite
+(4 estrangeiros convidados); a outra, que a CBD o organizou com autorização da FIFA, no lugar da Copa Rio, e que pela
+seção 3.6 entraria. Está fora.
+
+**Continuam abertas (detalhe nos dois arquivos de decisões):**
+- Paraguai: a Federación Paraguaya de Deportes (1936-1949) e as Copas Italia e Manila de 1920;
+- Peru: a Copa Uruguay e o Interligas de 1928;
+- Chile: o Clausura de 1985-86;
+- Bolívia: as divisões de acesso das associações e a numeração da Copa Bolivia;
+- Venezuela: a Segunda División amadora de 1939;
+- Brasil: os anos de 3 linhas (Copa Amapá, Intermunicipal do Amapá e Mineiro Amador);
+- Argentina: as ligas extintas da era do Regional, a Copa Salta e os 42 anos.
+
 ### Abertas da terceira rodada (23/12/2026)
 
 - **PAR:** entraram as 195 ligas regionais da UFI ativas em 2026, pelo mesmo critério das ligas argentinas. Todas vêm do

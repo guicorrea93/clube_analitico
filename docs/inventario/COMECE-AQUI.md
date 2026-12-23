@@ -297,26 +297,26 @@ contas e acusa erro de JavaScript e rolagem lateral.
 **22/12/2026, entregue pelo agente 1 (banco e painel).** O primeiro commit está no GitHub: 104b520e (23/12).
 
 **Etapa 1 (América do Sul): feita em 23/12/2026 pelo agente do inventário.** No GitHub: 5a87ad37 (1ª rodada) e
-50281e3e (2ª rodada), ambos de 23/12. A 3ª rodada está descrita abaixo.
-- Total do inventário (depois da terceira rodada, abaixo): 1.067 linhas, com 930 competições e 137 partes. Situação:
-  40 no site, 8 no banco, 19 coletadas e 863 faltam.
+50281e3e (2ª rodada) e 96d91a82 (3ª rodada), todos de 23/12. A 4ª rodada está descrita abaixo.
+- Total do inventário (depois da quarta rodada, abaixo): 1.079 linhas, com 938 competições e 141 partes. Situação: 40
+  no site, 8 no banco, 24 coletadas e 866 faltam.
 - Por país (competições, partes, quantas já temos):
 
 | Onde | Competições | Partes | Já temos |
 |---|---|---|---|
 | Mundo | 9 | 3 | 0 |
 | CONMEBOL | 19 | 1 | 0 |
-| Argentina | 301 | 15 | 5 |
-| Colômbia | 15 | 4 | 4 |
-| Uruguai | 26 | 5 | 4 |
+| Argentina | 302 | 16 | 9 |
+| Colômbia | 17 | 5 | 4 |
+| Uruguai | 25 | 5 | 4 |
 | Equador | 36 | 4 | 4 |
-| Paraguai | 209 | 3 | 4 |
+| Paraguai | 208 | 3 | 4 |
 | Venezuela | 9 | 2 | 4 |
 | Chile | 23 | 6 | 4 |
-| Peru | 48 | 7 | 3 |
-| Bolívia | 25 | 6 | 3 |
+| Peru | 47 | 9 | 3 |
+| Bolívia | 34 | 6 | 3 |
 
-- América do Sul sem o Brasil, por prioridade: P1 65, P2 65, P3 449, P4 113, P5 19, P6 9, P7 56.
+- América do Sul sem o Brasil, por prioridade: P1 65, P2 65, P3 458, P4 110, P5 22, P6 9, P7 60.
 - Brutos em 7 arquivos: `arg-nacional`, `arg-regional` (241 ligas de cidade), `uru-par`, `chi-bol`, `col-ven`, `per-ecu` e
   `conmebol-mundo`.
 - A conferência não achou repetidas. Foram ligadas à mão 20 partes (ligas paralelas e dissidentes, Metropolitano e Nacional,
@@ -341,10 +341,14 @@ contas e acusa erro de JavaScript e rolagem lateral.
   - mais 22 anos de ligas argentinas.
   O que funcionou para poupar a cota de buscas foi abrir direto as páginas do futbolinterior (índice por província:
   `interior2.php?cod2=N`).
-- As dúvidas estão em `duvidas.md`: as decididas e as abertas da segunda e da terceira rodadas, depois as das frentes e
-  da conferência.
+- **Quarta rodada (23/12, 4 subagentes):** as dúvidas das frentes, uma a uma (decisões em `rodada4-decisoes-*.md`), o
+  Brasil pelo RSSSF Brasil (que voltou: 13 linhas do inventário corrigidas, a Taça Brahma marcada como amistoso) e a
+  Colômbia antes de 1948. Resumo em `duvidas.md`, "Quarta rodada".
+- As dúvidas estão em `duvidas.md`: as decididas, as abertas de cada rodada, depois as das frentes e da conferência.
 
 **Pendências da América do Sul:**
+- O Octogonal de 1953: o Guilherme decide (`duvidas.md`, "Quarta rodada").
+- As abertas da quarta rodada (lista em `duvidas.md`).
 - 42 ligas e torneios provinciais argentinos sem ano de início (as fichas dizem "Sin datos").
 - As 195 ligas da UFI vêm de uma fonte só, e 167 delas estão sem ano.
 - As abertas da segunda e da terceira rodadas, no `duvidas.md`.
