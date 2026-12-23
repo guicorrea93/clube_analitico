@@ -1,0 +1,16 @@
+{
+ "slug": "arg-supercopa",
+ "nome": "Supercopa Argentina",
+ "nome_curto": "Supercopa Argentina",
+ "rotulo_painel": "Supercopa Argentina",
+ "menu_painel": "Argentina · Supercopa",
+ "do_painel": "da Supercopa Argentina",
+ "o_painel": "a Supercopa Argentina",
+ "observacao": "Jogo único entre o campeão da liga e o campeão da Copa Argentina, desde 2012 (2020 e 2021 sem disputa). Muitas edições foram jogadas no ano seguinte (a de 2019, em 2021).",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "ARG",
+ "pais_nome": "Argentina",
+ "regiao": null,
+ "confederacao": "CONMEBOL"
+}

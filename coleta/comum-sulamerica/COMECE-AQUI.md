@@ -173,7 +173,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **22/12: `chi-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 1981-2026: Tercera División até 2011, Segunda División Profesional de 2012 em diante).** No GitHub (b6c216b1). Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-3` (Peru, 3º nível; escopo antes).
 - **22/12: `per-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: o 3º nível de cada época, 2006-2026: Copa Perú até 2024, Liga 3 de 2025 em diante; opção B: da Copa Perú, só o mata-mata da Etapa Nacional).** No GitHub (811e84e8). Recado no fim de `pedidos-sulamerica.md`. Próxima: `bol-3` (Bolívia, 3º nível; escopo antes).
 - **22/12: `bol-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Copa Bolivia, 2012-2016; o Interprovincial e as ligas departamentais ficam de fora).** No GitHub (952a1422). Recado no fim de `pedidos-sulamerica.md`. Com ela o 3º nível fica pronto nos nove países; depois, ver com o Guilherme (4º nível e abaixo ou letra b).
-- **23/12: `arg-copa-liga` coletada (fase 4, letra b; escopo A, ok do Guilherme em 23/12: a Copa de la Superliga 2019 e 2020, esta abandonada na 1ª rodada e sem campeão, e a Copa de la Liga Profesional 2020-2024; 7 edições).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: `arg-supercopa` (escopo antes).
+- **23/12: `arg-copa-liga` coletada (fase 4, letra b; escopo A, ok do Guilherme em 23/12: a Copa de la Superliga 2019 e 2020, esta abandonada na 1ª rodada e sem campeão, e a Copa de la Liga Profesional 2020-2024; 7 edições).** No GitHub (b536583e). Recado no fim de `pedidos-sulamerica.md`. Próxima: `arg-supercopa` (escopo antes).
+- **23/12: supercopas argentinas coletadas (fase 4, letra b; opção B: uma competição por troféu): `arg-supercopa` (Supercopa Argentina, 12 edições, 2012-2019 e 2022-2025), `arg-trofeo-campeones` (8 edições, 2019-2026; 2020 sem campeão; 2026 pela Wikipédia), `arg-supercopa-internacional` (4 edições, 2022-2025) e `arg-copa-campeonato` (2013/14).** Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: os outros países da letra b, pelo ranking (Colômbia; escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -201,8 +202,10 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 **Fase 4 (decisão de 16/12):** a letra a (3ª divisão e abaixo) na região inteira, pelo ranking, antes das letras b
 (supercopa, copa da liga) e c (regionais). Argentina: `arg-3` pronta (16/12). Uruguai: `uru-3` pronta (16/12). Colômbia: `col-3` pronta (16/12). Equador: `ecu-3` pronta (22/12). Paraguai: `par-3` pronta (22/12). Venezuela: `ven-3` pronta (22/12). Chile: `chi-3` pronta (22/12). Peru: `per-3` pronta (22/12). Bolívia: `bol-3` pronta (22/12): o 3º nível está pronto nos nove países.
 **Letra b (decisão de 23/12, escopo A):** só as modernas agora, uma por vez: Argentina `arg-copa-liga` pronta (23/12;
-Copa de la Superliga e Copa de la LPF, 2019-2024); depois `arg-supercopa` (Supercopa Argentina, Trofeo de Campeones,
-Supercopa Internacional, Copa Campeonato 2013/14; escopo antes). As copas antigas da AFA (Copa de Honor, Copa de
+Copa de la Superliga e Copa de la LPF, 2019-2024); as supercopas prontas (23/12; opção B, recomendação aceita pelo
+Guilherme: uma competição por troféu, como a AFA conta os títulos): `arg-supercopa`, `arg-trofeo-campeones`,
+`arg-supercopa-internacional` e `arg-copa-campeonato`. A letra b da Argentina fica completa nas modernas; os outros
+países da letra b, depois, pelo ranking (escopo antes). As copas antigas da AFA (Copa de Honor, Copa de
 Competencia, Copa Ibarguren, Copa Escobar, Copa Suecia...) ficam para depois, como competições à parte.
 
 Fases 1 e 2 terminadas na região. Antes da fase 3: fechar a D5b (abaixo) no que tiver fonte acessível; o que depender de
@@ -563,6 +566,15 @@ abaixo são o histórico; o que está em aberto é esta lista.
       importador das copas guarda as tabelas sem conferir; as de 2023 têm colunas de desempate e não entram no
       `tabelas_publicadas.csv`). A ficha é o relatório `docs/coleta/arg-copa-liga.md` (as copas não entram no
       `documentar.py`).
+    - **Supercopas argentinas PRONTAS (23/12/2026; fase 4 letra b; opção B, uma competição por troféu).** Jogos de jogo
+      único (2020 e 2022 do Trofeo com semifinal) da seção de cada troféu nas páginas do ano da arg-1 (RSSSF); o Trofeo
+      de Campeones 2026 (River Plate 4-0 Belgrano, 19/12/2026) pela página da edição na Wikipédia em espanhol
+      (`data/coleta/arg-trofeo-campeones/wikipedia/es_2026.txt`; a RSSSF de 2026 ainda não o tem). A edição tem o ano do
+      troféu; o jogo, a data em que foi jogado (muitas no ano seguinte: `anos_leitura`). Campeões conferidos com a
+      Wikipédia em espanhol (artigos "Supercopa Argentina", "Trofeo de Campeones de Primera División" e "Supercopa
+      Internacional"): batem todos. Números: 25 edições, 26 jogos, nenhum clube novo. Código: a configuração comum em
+      `coleta/arg-supercopa/supercopas.py` e um `importar.py` curto na pasta de cada troféu, sobre o `copa_rsssf.py`.
+      Fichas: os relatórios `docs/coleta/<slug>.md`.
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

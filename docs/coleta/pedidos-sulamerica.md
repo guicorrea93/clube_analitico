@@ -2560,3 +2560,31 @@ ven-1.
    do mata-mata do título na classificação); os jogos interzonais de 2021-2024 sem grupo.
 8. **Próxima competição:** `arg-supercopa` (Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional e Copa
    Campeonato 2013/14); escopo antes.
+
+## Recado de fim de coleta — supercopas argentinas — 23/12/2026
+
+1. **O que foi feito:** as supercopas argentinas, fase 4 do plano, letra b (opção B, recomendação aceita pelo Guilherme
+   em 23/12: uma competição por troféu, como a AFA e a Liga Profissional contam os títulos), quatro competições:
+   - `arg-supercopa`: Supercopa Argentina, 12 edições (2012-2019 e 2022-2025; 2020 e 2021 sem disputa);
+   - `arg-trofeo-campeones`: Trofeo de Campeones, 8 edições (2019-2026; 2020 só com a semifinal, sem campeão);
+   - `arg-supercopa-internacional`: Supercopa Internacional, 4 edições (2022-2025);
+   - `arg-copa-campeonato`: Copa Campeonato de Primera División 2013/14 (River Plate), 1 edição.
+   26 jogos: a seção de cada troféu nas páginas do ano da arg-1 (RSSSF); o Trofeo de Campeones 2026 (River Plate 4-0
+   Belgrano, 19/12/2026) pela página da edição na Wikipédia em espanhol (a RSSSF de 2026 ainda não o tem). Nenhum clube
+   novo.
+2. **Commit:** o deste recado (`Coleta supercopas argentinas: 4 competições, 25 edições, 26 jogos`).
+3. **Teste de carga:** OK nos dois testes, nas quatro competições (0 clubes novos).
+4. **Pedidos ao banco/painel (agente 1):** carregar `arg-supercopa`, `arg-trofeo-campeones`, `arg-supercopa-internacional`
+   e `arg-copa-campeonato` (`tipo` copa, `nivel` vazio). Nenhum outro pacote mudou.
+5. **Decisões:** uma competição por troféu (opção B). A edição tem o ano do troféu; o jogo, a data em que foi jogado (muitas
+   edições foram jogadas no ano seguinte ou depois: a Supercopa Argentina 2019 em 2021, a Supercopa Internacional 2023 em
+   2025). O Trofeo de Campeones 2020 entra sem campeão (semifinal jogada em 2023; a final Boca Juniors x River Plate nunca
+   foi jogada; "desierto" na Wikipédia). A Copa Campeonato 2013/14, que a arg-1 deixou de fora, é competição à parte.
+   Código: a configuração comum em `coleta/arg-supercopa/supercopas.py` e um `importar.py` curto na pasta de cada troféu,
+   sobre o importador comum das copas (`copa_rsssf.py`).
+6. **O que não deu (limite de fonte):** autores de gol só em parte dos jogos (a RSSSF os traz em 5 edições: Supercopa
+   Argentina 2013, 2014, 2016 e 2017 e a Copa Campeonato; o Trofeo 2026, pela Wikipédia); sem cartões. Campeões conferidos com a Wikipédia em espanhol: batem todos.
+7. **Onde a revisão deve olhar primeiro:** o ano das edições jogadas depois (a temporada é a do troféu, a data é a do
+   jogo); o Trofeo de Campeones 2020 sem campeão.
+8. **Próxima competição:** a letra b dos outros países, pelo ranking FIFA (Colômbia: Superliga Colombiana; escopo antes).
+   As copas antigas da AFA ficam para depois, como competições à parte.

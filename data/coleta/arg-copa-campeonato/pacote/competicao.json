@@ -1,0 +1,16 @@
+{
+ "slug": "arg-copa-campeonato",
+ "nome": "Copa Campeonato de Primera División",
+ "nome_curto": "Copa Campeonato",
+ "rotulo_painel": "Copa Campeonato",
+ "menu_painel": "Argentina · Copa Campeonato",
+ "do_painel": "da Copa Campeonato",
+ "o_painel": "a Copa Campeonato",
+ "observacao": "Jogo único de 2014 entre os campeões do Torneo Inicial e do Torneo Final de 2013/14 (River Plate campeão).",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "ARG",
+ "pais_nome": "Argentina",
+ "regiao": null,
+ "confederacao": "CONMEBOL"
+}

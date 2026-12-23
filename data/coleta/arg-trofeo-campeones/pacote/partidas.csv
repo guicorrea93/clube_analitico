@@ -1,0 +1,10 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+2019-0001,2019,Final,,,2019-12-14,,Racing Club,Tigre,2,0,,,,,,,RSSSF,rsssf:arg2019:1198,,"José María Minella, Mar del Plata, B"
+2020-0001,2020,Semifinal,,,2023-02-22,,Banfield,River Plate,2,3,,,,,,,RSSSF,rsssf:arg2020:1067,,"Mario Alberto Kempes, Córdoba, X"
+2021-0001,2021,Final,,,2021-12-18,,River Plate,Colón,4,0,,,,,,,RSSSF,rsssf:arg2021:895,,"Único Madre de Ciudades, Santiago del Estero, G"
+2022-0001,2022,Semifinal,,,2022-11-02,,Tigre,Racing Club,2,3,,,,,,,RSSSF,rsssf:arg2022:1243,,"aet, Tomás Adolfo Ducó, Parque Patricios, C"
+2022-0002,2022,Final,,,2022-11-06,,Boca Juniors,Racing Club,1,2,,,,,,,RSSSF,rsssf:arg2022:1246,,"aet, Único del Parque La Pedrera, Villa Mercedes, D"
+2023-0001,2023,Final,,,2023-12-22,,Rosario Central,River Plate,0,2,,,,,,,RSSSF,rsssf:arg2023:1114,,"Único Madre de Ciudades, Santiago del Estero, G"
+2024-0001,2024,Final,,,2024-12-21,,Vélez Sarsfield,Estudiantes,0,3,,,,,,,RSSSF,rsssf:arg2024:1077,,"Estadio Único Madre de Ciudades, Santiago del Estero, G"
+2025-0001,2025,Final,,,2025-12-20,,Estudiantes,Platense,2,1,,,,,,,RSSSF,rsssf:arg2025:1013,,"Estadio San Nicolás, San Nicolás de los Arroyos, B"
+2026-0001,2026,Final,,,2026-12-19,,River Plate,Belgrano,4,0,,,,,,,Wikipédia (es),wikipedia:es_2026:0,,

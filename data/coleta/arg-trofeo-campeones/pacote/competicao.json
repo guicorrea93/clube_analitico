@@ -1,0 +1,16 @@
+{
+ "slug": "arg-trofeo-campeones",
+ "nome": "Trofeo de Campeones",
+ "nome_curto": "Trofeo de Campeones",
+ "rotulo_painel": "Trofeo de Campeones",
+ "menu_painel": "Argentina · Trofeo de Campeones",
+ "do_painel": "do Trofeo de Campeones",
+ "o_painel": "o Trofeo de Campeones",
+ "observacao": "Supercopa da Liga Profissional entre os campeões da temporada (liga e copa da liga; em 2025, Apertura e Clausura), desde 2019. A de 2020 ficou sem campeão (a final nunca foi jogada).",
+ "tipo": "copa",
+ "nivel": null,
+ "pais": "ARG",
+ "pais_nome": "Argentina",
+ "regiao": null,
+ "confederacao": "CONMEBOL"
+}
