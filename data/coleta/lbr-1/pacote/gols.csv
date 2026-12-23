@@ -1,0 +1,409 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2006-0005,LPRC Oilers,Peter Kuoh,,,normal,RSSSF
+2006-0005,LPRC Oilers,Varney Boakai,,,normal,RSSSF
+2006-0005,Mark Professionals,Isaac Saah,,,normal,RSSSF
+2006-0006,NPA Anchors,Francis Carr,,,normal,RSSSF
+2006-0006,NPA Anchors,Rufus Morgan,,,normal,RSSSF
+2007-0005,Mighty Barrolle,Paul Bleteh,68,,normal,RSSSF
+2007-0005,Gedi & Sons,Weakin Wesseh,7,,normal,RSSSF
+2007-0005,Gedi & Sons,Patrick Wleh,15,,normal,RSSSF
+2007-0005,Gedi & Sons,Ardie Harvey,77,,normal,RSSSF
+2007-0006,LPRC Oilers,Alfred Kortu,,,normal,RSSSF
+2007-0007,NPA Anchors,Jacob Blamo,25,,normal,RSSSF
+2007-0007,NPA Anchors,Jasper Kun,,,penalti,RSSSF
+2007-0009,LPRC Oilers,Alfred Kortu,,,normal,RSSSF
+2007-0012,LPRC Oilers,Mardia Rennie,81,,normal,RSSSF
+2007-0012,Roots FC,Sengbe Sayon,43,,normal,RSSSF
+2007-0012,Roots FC,Mustaphy Foboi,68,,normal,RSSSF
+2007-0013,Monrovia Black Star,Jefferson Fallah,74,,contra,RSSSF
+2007-0014,NPA Anchors,Melvin George,,,normal,RSSSF
+2007-0014,LISCR FC,Ben Nyanfore,,,normal,RSSSF
+2007-0014,LISCR FC,Alphonso Carpeh,,,normal,RSSSF
+2007-0015,Gedi & Sons,Wieka Wesseh,,,normal,RSSSF
+2007-0015,Gedi & Sons,Wieka Wesseh,,,normal,RSSSF
+2007-0015,Gedi & Sons,Patrick Wleh,,,normal,RSSSF
+2007-0015,Gedi & Sons,Joseph Mensah,,,normal,RSSSF
+2007-0017,Roots FC,Sangbe Sayon,15,,normal,RSSSF
+2007-0017,Roots FC,Julius Woto,58,,normal,RSSSF
+2007-0017,Roots FC,Roberto,,,normal,RSSSF
+2007-0017,Gedi & Sons,Patrick Wreh,26,,normal,RSSSF
+2007-0017,Gedi & Sons,Patrick Wreh,39,,normal,RSSSF
+2007-0018,NPA Anchors,Jackson Cooper,51,,normal,RSSSF
+2007-0018,NPA Anchors,Jackson Cooper,74,,normal,RSSSF
+2007-0018,NPA Anchors,Alfred Jaryan,52,,normal,RSSSF
+2007-0018,Invincible Eleven,Blamo Weah,46,,normal,RSSSF
+2007-0019,LISCR FC,George Baysah,26,,normal,RSSSF
+2007-0019,LISCR FC,Nuzohn Kulala,64,,normal,RSSSF
+2007-0019,LISCR FC,Roosevel Blaty,68,,normal,RSSSF
+2007-0022,MC Breweries,Rachid Kazouh,,,normal,RSSSF
+2007-0023,LPRC Oilers,Mardia Rennie,,,normal,RSSSF
+2007-0027,Invincible Eleven,Lincoln Gatei,30,,normal,RSSSF
+2007-0027,Invincible Eleven,Joseph Hinneh,51,,normal,RSSSF
+2007-0027,Invincible Eleven,Joseph Hinneh,90,,penalti,RSSSF
+2007-0027,Watanga FC,Hanson Harmon,15,,normal,RSSSF
+2007-0027,Watanga FC,Alex Whitemore,43,,penalti,RSSSF
+2007-0028,Mighty Barrolle,Prince Garwo,66,,normal,RSSSF
+2007-0028,LISCR FC,Leonardo Hiah,36,,normal,RSSSF
+2007-0030,Gedi & Sons,Patrick Wleh,13,,normal,RSSSF
+2007-0030,Gedi & Sons,Patrick Wleh,33,,normal,RSSSF
+2007-0030,Monrovia Black Star,Sengbe Kennedy,43,,normal,RSSSF
+2007-0030,Monrovia Black Star,Sengbe Kennedy,47,,penalti,RSSSF
+2007-0032,NPA Anchors,Ezekiel Doe,,,normal,RSSSF
+2007-0032,NPA Anchors,Jackson Cooper,,,normal,RSSSF
+2007-0032,NPA Anchors,Blamo Swen,,,normal,RSSSF
+2007-0033,Monrovia Black Star,Sengbe Kennedy,,,penalti,RSSSF
+2007-0034,LPRC Oilers,Johnny Blidi,,,normal,RSSSF
+2007-0034,LISCR FC,Nuzozh Kulala,51,,normal,RSSSF
+2007-0036,NPA Anchors,Jackson Cooper,,,normal,RSSSF
+2007-0036,NPA Anchors,Isaac Cole,,,normal,RSSSF
+2007-0036,Gedi & Sons,Alex Moore,,,normal,RSSSF
+2007-0036,Gedi & Sons,Archie Harvey,,,normal,RSSSF
+2007-0036,Gedi & Sons,Wiaka Wesseh,,,normal,RSSSF
+2007-0036,Gedi & Sons,Patrick Wleh,,,normal,RSSSF
+2007-0038,Invincible Eleven,Kelly Miller,76,,normal,RSSSF
+2007-0038,Roots FC,Leroy Wilson,34,,normal,RSSSF
+2007-0039,Invincible Eleven,Ben Cooper,2,,normal,RSSSF
+2007-0040,MC Breweries,Joseph Blamo,37,,normal,RSSSF
+2007-0040,Mighty Blue Angels,Rackie Roberts,49,,normal,RSSSF
+2007-0043,LPRC Oilers,Johnny Bleede,,,normal,RSSSF
+2007-0045,LISCR FC,Taiwo Ayenboyin,18,,normal,RSSSF
+2007-0045,LISCR FC,Nuzohn Kulala,78,,normal,RSSSF
+2007-0046,LISCR FC,Emmanuel Dee,28,,normal,RSSSF
+2007-0046,Roots FC,Sangbe Sayon,58,,normal,RSSSF
+2007-0049,Watanga FC,Alex Whitemore,,,normal,RSSSF
+2007-0049,Watanga FC,Arnold Williams,,,normal,RSSSF
+2007-0050,MC Breweries,Rufus Nyanfore,83,,penalti,RSSSF
+2007-0051,Mighty Blue Angels,Bill Sheriff,,,normal,RSSSF
+2007-0052,LPRC Oilers,Jackson Emmanuel,25,,normal,RSSSF
+2007-0052,LPRC Oilers,Osulgwe Chanwedu,31,,normal,RSSSF
+2007-0052,LPRC Oilers,Osulgwe Chanwedu,51,,normal,RSSSF
+2007-0052,Watanga FC,Alfred Coleman,44,,normal,RSSSF
+2007-0052,Watanga FC,Leon Power,48,,penalti,RSSSF
+2007-0052,Watanga FC,Alex Whitmore,71,,normal,RSSSF
+2007-0054,Invincible Eleven,Joseph Hina,,,normal,RSSSF
+2007-0055,Mighty Barrolle,Sieh Coleman,90,,normal,RSSSF
+2007-0056,Monrovia Black Star,Sengbe Kennedy,,,normal,RSSSF
+2007-0056,Monrovia Black Star,Himmie Freeman,,,normal,RSSSF
+2007-0056,Monrovia Black Star,Sorsor Jeke,,,normal,RSSSF
+2007-0058,Invincible Eleven,Lincoln Gatei,,,normal,RSSSF
+2007-0059,Gedi & Sons,Archie Harvey,10,,normal,RSSSF
+2007-0059,Gedi & Sons,Weaka Wesseh,57,,normal,RSSSF
+2007-0059,LISCR FC,Gissie Dorbor,81,,normal,RSSSF
+2007-0060,Monrovia Black Star,Sorsor Jeke,38,,normal,RSSSF
+2007-0061,LPRC Oilers,Solomon Wesseh,,,normal,RSSSF
+2007-0061,Mark Professionals,Patrick Nimely,52,,normal,RSSSF
+2007-0066,Monrovia Black Star,Sengbe Kennedy,,,normal,RSSSF
+2007-0066,Monrovia Black Star,Rastina Cheezar,,,normal,RSSSF
+2007-0067,Roots FC,Julius Woto,27,,normal,RSSSF
+2007-0067,Watanga FC,Theo Weeks,6,,normal,RSSSF
+2007-0067,Watanga FC,Hanson Harmon,75,,normal,RSSSF
+2007-0067,Watanga FC,Vakee Wilson,90,,normal,RSSSF
+2007-0068,Gedi & Sons,Patrick Wleh,90,,normal,RSSSF
+2007-0068,MC Breweries,Dakpannah Vesselle,47,,normal,RSSSF
+2007-0068,MC Breweries,Rufus Nyanfore,85,,penalti,RSSSF
+2007-0076,LPRC Oilers,Frank Osuigwe,90,,normal,RSSSF
+2007-0076,NPA Anchors,Alfred Jayan,4,,normal,RSSSF
+2007-0078,Monrovia Black Star,Yao Abblode,,,normal,RSSSF
+2007-0078,Monrovia Black Star,Yao Abblode,,,normal,RSSSF
+2007-0078,Monrovia Black Star,Elijah Pierre,,,normal,RSSSF
+2007-0078,Monrovia Black Star,Elijah Pierre,,,normal,RSSSF
+2007-0078,Monrovia Black Star,James Roberts,,,penalti,RSSSF
+2007-0081,Invincible Eleven,Joseph Kaidi Hinneh,56,,normal,RSSSF
+2007-0082,Gedi & Sons,Patrick Wleh,,,normal,RSSSF
+2007-0082,Gedi & Sons,Ndefi Quaye,,,normal,RSSSF
+2007-0082,LPRC Oilers,Swen Kumeh,,,normal,RSSSF
+2007-0084,Invincible Eleven,Kpanyen Doe,44,,normal,RSSSF
+2007-0087,MC Breweries,Rockie Kazouh,30,,normal,RSSSF
+2007-0087,MC Breweries,Korfah Taplah,88,,normal,RSSSF
+2007-0087,LISCR FC,Gizie Dorbor,43,,normal,RSSSF
+2007-0091,Monrovia Black Star,Sengbe Kennedy,,,penalti,RSSSF
+2007-0092,Gedi & Sons,Weaka Wisseh,73,,normal,RSSSF
+2007-0095,LISCR FC,Ben Martin,58,,normal,RSSSF
+2007-0099,Invincible Eleven,Trokon Weeks,43,,normal,RSSSF
+2008-0005,Monrovia Black Star,Soto Roberts,,,normal,RSSSF
+2008-0005,Monrovia Black Star,Soto Roberts,,,normal,RSSSF
+2008-0005,Monrovia Black Star,Dominic Savice,,,normal,RSSSF
+2008-0007,Monrovia Black Star,James Soto Roberts,33,,normal,RSSSF
+2008-0007,Monrovia Black Star,Bill Sheriff,68,,normal,RSSSF
+2008-0007,USA Invaders,Sam Andrews,48,,normal,RSSSF
+2008-0009,Mighty Blue Angels,Albert Tubah,84,,penalti,RSSSF
+2008-0011,Monrovia Black Star,Yao Abblode,19,,normal,RSSSF
+2008-0011,Monrovia Black Star,Bill Sheriff,44,,normal,RSSSF
+2008-0011,Monrovia Black Star,Bill Sheriff,87,,normal,RSSSF
+2008-0011,Gedi & Sons,Tuko Nahn,90,,normal,RSSSF
+2008-0013,Mighty Blue Angels,Alvin Dangan,74,,normal,RSSSF
+2008-0013,Mighty Blue Angels,Michael Stewart,77,,normal,RSSSF
+2008-0013,USA Invaders,Sam Andrews,21,,normal,RSSSF
+2008-0013,USA Invaders,Emmanuel Dee,48,,normal,RSSSF
+2008-0016,Monrovia Black Star,Bill Sheriff,,,normal,RSSSF
+2008-0016,Mighty Barrolle,Wiaka Wesseh,,,normal,RSSSF
+2008-0016,Mighty Barrolle,Little Lewis,,,normal,RSSSF
+2008-0017,Barrack Young Controllers,Mark Jabateh,7,,normal,RSSSF
+2008-0019,Gedi & Sons,Teku Nahn,50,,normal,RSSSF
+2008-0019,Gedi & Sons,Andrew Dolley,59,,normal,RSSSF
+2008-0019,Gedi & Sons,Teku Nahn,79,,normal,RSSSF
+2008-0019,Barrack Young Controllers,Andrew Seweray,6,,normal,RSSSF
+2008-0019,Barrack Young Controllers,Emmanuel Obasi,24,,normal,RSSSF
+2008-0019,Barrack Young Controllers,Emmanuel Obasi,28,,normal,RSSSF
+2008-0020,Monrovia Black Star,Gabriel Nyarko,1,,normal,RSSSF
+2008-0020,Monrovia Black Star,James Soto Roberts,11,,normal,RSSSF
+2008-0023,USA Invaders,Abraham Kparpeh,17,,normal,RSSSF
+2008-0023,Barrack Young Controllers,Emmanuel Labasi,60,,normal,RSSSF
+2008-0024,Monrovia Black Star,James Soto Roberts,,,normal,RSSSF
+2008-0025,Invincible Eleven,Christopher Satiah,25,,normal,RSSSF
+2008-0029,Monrovia Black Star,Gabriel Yankor,3,,normal,RSSSF
+2009-0004,FC AK Liberia,Dewh Allison,2,,normal,RSSSF
+2009-0004,FC AK Liberia,Dewh Allison,15,,normal,RSSSF
+2009-0004,Nimba United,Togar Jackson,28,,normal,RSSSF
+2009-0004,Nimba United,George Kerkolar,65,,normal,RSSSF
+2009-0007,Jubilee FC,Henry Sando,15,,normal,RSSSF
+2009-0007,Jubilee FC,Emmanuel Koffah,25,,normal,RSSSF
+2009-0007,Mighty Barrolle,Dahnnjudu Sarmadal,13,,normal,RSSSF
+2009-0007,Mighty Barrolle,Nuzohn Kulala,33,,normal,RSSSF
+2009-0017,MC Breweries,Henry Johnson,,,normal,RSSSF
+2009-0017,MC Breweries,Bryant Doe,,,normal,RSSSF
+2009-0017,MC Breweries,Arnold Cooper,,,normal,RSSSF
+2009-0017,MC Breweries,Marcus McCauley,,,normal,RSSSF
+2009-0018,Barrack Young Controllers,Matthew Dede,7,,normal,RSSSF
+2009-0018,Barrack Young Controllers,Andrew Swaray,78,,normal,RSSSF
+2009-0018,Mighty Blue Angels,William Joseph,44,,normal,RSSSF
+2009-0019,LPRC Oilers,Johnny Gbelee,,,normal,RSSSF
+2009-0020,LISCR FC,Patrick Wleh,,,normal,RSSSF
+2009-0020,LISCR FC,Patrick Wleh,,,normal,RSSSF
+2009-0021,Jasmine Rangers,Gus Totimeh,50,,normal,RSSSF
+2009-0021,Jasmine Rangers,Gus Totimeh,87,,normal,RSSSF
+2009-0023,Barrack Young Controllers,Andrew Swaray,,,normal,RSSSF
+2009-0024,Mighty Barrolle,Dahnnjudu Sarmadal,,,normal,RSSSF
+2009-0026,Invincible Eleven,Joseph Hinneh,26,,normal,RSSSF
+2009-0026,Invincible Eleven,Joseph Hinneh,85,,normal,RSSSF
+2009-0026,USA Invaders,Joseph Broh,6,,normal,RSSSF
+2009-0026,USA Invaders,Joseph Broh,19,,normal,RSSSF
+2009-0032,Invincible Eleven,Bashlu Saysay,35,,normal,RSSSF
+2009-0032,Mighty Barrolle,Nuzohn Kulala,31,,penalti,RSSSF
+2009-0052,Invincible Eleven,Joseph Kelleh Hina,,,normal,RSSSF
+2009-0052,Invincible Eleven,Joseph Kelleh Hina,,,normal,RSSSF
+2009-0052,Invincible Eleven,Markson Gray,,,normal,RSSSF
+2009-0052,Invincible Eleven,Dede Maclin,,,normal,RSSSF
+2009-0054,MC Breweries,Victor Kumeh,11,,normal,RSSSF
+2009-0055,Mighty Blue Angels,Mohammed Varney,,,normal,RSSSF
+2009-0055,Mighty Blue Angels,Jerry Jimmy,,,normal,RSSSF
+2009-0056,Mighty Barrolle,Little Lewis,,,normal,RSSSF
+2009-0058,Mighty Barrolle,Weaka Wisseh,43,,normal,RSSSF
+2009-0058,Mighty Barrolle,Little Lewis,81,,normal,RSSSF
+2009-0059,Barrack Young Controllers,Andrew Swaray,,,normal,RSSSF
+2009-0059,Barrack Young Controllers,Matthew Dede,,,normal,RSSSF
+2009-0061,LPRC Oilers,William Jerbo,,,normal,RSSSF
+2009-0061,LPRC Oilers,Saylee Swen,,,normal,RSSSF
+2009-0064,Jasmine Rangers,Gus Timoteh,32,,normal,RSSSF
+2009-0064,Jasmine Rangers,Christopher Dargbeh,57,,normal,RSSSF
+2009-0064,Jasmine Rangers,Freeman Mulbah,81,,normal,RSSSF
+2009-0064,Watanga FC,Leon Power,9,,normal,RSSSF
+2009-0064,Watanga FC,Darious Johns,88,,normal,RSSSF
+2009-0069,FC AK Liberia,Sam Johnson,32,,normal,RSSSF
+2009-0069,FC AK Liberia,Sam Johnson,89,,normal,RSSSF
+2009-0069,Invincible Eleven,Lincoln Gartei,51,,penalti,RSSSF
+2009-0073,Mighty Barrolle,Nuzohn Kulala,,,normal,RSSSF
+2009-0073,Mighty Barrolle,Sam Andrew,,,normal,RSSSF
+2009-0073,Mighty Barrolle,David Tweh,,,normal,RSSSF
+2009-0081,LISCR FC,Vitalis Sieh,30,,normal,RSSSF
+2009-0081,LISCR FC,Ghanefo Kromah,89,,normal,RSSSF
+2009-0082,Mighty Blue Angels,Varney Mohamed,,,normal,RSSSF
+2009-0084,Monrovia Black Star,Sengbe Kennedy,,,normal,RSSSF
+2009-0089,NPA Anchors,Namie Nancy,,,normal,RSSSF
+2009-0090,Mighty Blue Angels,Jerry Jimmie,,,normal,RSSSF
+2009-0090,Mighty Blue Angels,Anthony Buogbor,,,normal,RSSSF
+2009-0095,Gedi & Sons,Mohammed,44,,normal,RSSSF
+2009-0095,LISCR FC,Vitalis Siah,,,normal,RSSSF
+2009-0098,Barrack Young Controllers,Andrew Swaray,,,normal,RSSSF
+2009-0098,Barrack Young Controllers,Myers Garlo,87,,normal,RSSSF
+2009-0098,LISCR FC,Zayzay Kollie,,,normal,RSSSF
+2009-0103,LPRC Oilers,Alex Whitmore,25,,normal,RSSSF
+2009-0103,LPRC Oilers,Johnny Blelee,39,,normal,RSSSF
+2009-0109,Invincible Eleven,Dede,,,normal,RSSSF
+2009-0112,LPRC Oilers,Blamo Weah,13,,normal,RSSSF
+2009-0118,LPRC Oilers,Augustine Flomo,37,,normal,RSSSF
+2009-0118,LPRC Oilers,William Jerbo,90,,normal,RSSSF
+2009-0129,Invincible Eleven,Dumuyan,,,normal,RSSSF
+2009-0129,Invincible Eleven,Joseph Kelleh Hina,,,normal,RSSSF
+2009-0129,USA Invaders,Joseph Broh,,,normal,RSSSF
+2009-0130,Jasmine Rangers,Gus Titomeh,,,penalti,RSSSF
+2009-0130,Jasmine Rangers,Christopher Dargbeh,,,normal,RSSSF
+2009-0130,Monrovia Black Star,Cyrus Toomey,19,,normal,RSSSF
+2009-0130,Monrovia Black Star,Sengbeh Kennedy,29,,normal,RSSSF
+2009-0130,Monrovia Black Star,Olu Karyea,,,normal,RSSSF
+2009-0132,Gedi & Sons,Teku Nahn,53,,normal,RSSSF
+2009-0136,Jasmine Rangers,Morris King,2,,normal,RSSSF
+2009-0136,Jasmine Rangers,Ben Smart,30,,normal,RSSSF
+2009-0136,Jasmine Rangers,Clarence Dagbeh,43,,normal,RSSSF
+2009-0136,Jasmine Rangers,Nehemiah Jackson,88,,normal,RSSSF
+2009-0136,Jasmine Rangers,Gus Totimeh,90,,normal,RSSSF
+2009-0136,FC AK Liberia,Dweh Allison,9,,normal,RSSSF
+2009-0138,Gedi & Sons,Teku Nahn,,,normal,RSSSF
+2009-0138,Gedi & Sons,Teku Nahn,,,normal,RSSSF
+2009-0144,LPRC Oilers,Alex Whittmore,,,normal,RSSSF
+2009-0146,MC Breweries,Nimely,51,,normal,RSSSF
+2009-0146,MC Breweries,Kamara,61,,normal,RSSSF
+2009-0147,USA Invaders,Emmett Papa Wleh,2,,normal,RSSSF
+2009-0147,USA Invaders,Joseph Dennis,,,normal,RSSSF
+2009-0147,LPRC Oilers,Josephus Jallah,15,,normal,RSSSF
+2009-0151,Devereux FC,Titus Cooper,75,,normal,RSSSF
+2009-0151,Mighty Barrolle,Weaker Wesseh,6,,normal,RSSSF
+2009-0153,NPA Anchors,Blamo Swen,20,,normal,RSSSF
+2009-0153,NPA Anchors,Namie Yancy,89,,penalti,RSSSF
+2009-0154,LPRC Oilers,Alex Whittemore,13,,normal,RSSSF
+2009-0156,LISCR FC,Amos Kollie,2,,normal,RSSSF
+2009-0156,LISCR FC,Amos Kollie,6,,normal,RSSSF
+2009-0156,LISCR FC,Mohammed Varney,90,,normal,RSSSF
+2009-0157,Barrack Young Controllers,Myer Garlo,20,,normal,RSSSF
+2009-0164,NPA Anchors,Wefia Beyan,,,normal,RSSSF
+2009-0164,NPA Anchors,Geeply Nagbe,53,,normal,RSSSF
+2009-0164,NPA Anchors,Jackson Cooper,80,,normal,RSSSF
+2009-0164,Mighty Barrolle,Nuzohn Kulala,23,,normal,RSSSF
+2009-0165,Barrack Young Controllers,Francis Jallabah,4,,normal,RSSSF
+2009-0165,Barrack Young Controllers,Myers Gailo,,,normal,RSSSF
+2009-0165,Nimba United,Benjamin Lolo,34,,normal,RSSSF
+2009-0166,LPRC Oilers,Saylee Swen,8,,penalti,RSSSF
+2009-0166,Jubilee FC,Alfred Gibson,19,,normal,RSSSF
+2009-0167,Monrovia Black Star,Yao Ablode,,,normal,RSSSF
+2009-0167,Monrovia Black Star,James Soto Roberts,,,normal,RSSSF
+2009-0167,Monrovia Black Star,Martin Bestman,,,normal,RSSSF
+2009-0168,Invincible Eleven,Dedee Mcclain,,,normal,RSSSF
+2009-0168,Invincible Eleven,Dedee Mcclain,,,normal,RSSSF
+2009-0168,Nimba United,Albert,,,normal,RSSSF
+2009-0172,NPA Anchors,Namie Yancy,62,,normal,RSSSF
+2009-0172,MC Breweries,Henry Johnson,28,,normal,RSSSF
+2009-0176,Invincible Eleven,Linclon Garteh,13,,normal,RSSSF
+2009-0176,Monrovia Black Star,Sengbeh Kennedy,29,,normal,RSSSF
+2009-0176,Monrovia Black Star,Clarence Roberts,,,normal,RSSSF
+2009-0177,MC Breweries,Prince Ajayon,39,,normal,RSSSF
+2009-0177,MC Breweries,Marcus McCauley,,,normal,RSSSF
+2009-0177,Mighty Blue Angels,Harris Jimmie,81,,normal,RSSSF
+2009-0178,Mighty Barrolle,Weaka Wisseh,,,normal,RSSSF
+2009-0178,Mighty Barrolle,Weaka Wisseh,,,normal,RSSSF
+2009-0178,Mighty Barrolle,Peter Diggs,,,normal,RSSSF
+2009-0181,Mighty Barrolle,Weaka Wisseh,74,,penalti,RSSSF
+2009-0184,LPRC Oilers,Alex Whittmore,,,normal,RSSSF
+2009-0184,Roots FC,Jimmy Taylue,,,normal,RSSSF
+2009-0186,Mighty Barrolle,Weaka Wisseh,,,normal,RSSSF
+2009-0189,Monrovia Black Star,James Soto Roberts,,,normal,RSSSF
+2009-0189,Monrovia Black Star,Sengbe Kennedy,,,normal,RSSSF
+2009-0190,Barrack Young Controllers,Jacob Goe,75,,normal,RSSSF
+2009-0190,Barrack Young Controllers,Myers Garlo,80,,normal,RSSSF
+2009-0190,LPRC Oilers,Solomon Wesseh,26,,normal,RSSSF
+2009-0193,Watanga FC,Poker Roberts,30,,normal,RSSSF
+2009-0193,Nimba United,George Kerkula,78,,normal,RSSSF
+2009-0193,Nimba United,Kloeter Solunteh,86,,normal,RSSSF
+2009-0194,Barrack Young Controllers,Samuel Thompson,,,normal,RSSSF
+2009-0194,Barrack Young Controllers,Andrew Alperton,,,normal,RSSSF
+2009-0194,Roots FC,Alexander Sayon,,,normal,RSSSF
+2009-0195,LPRC Oilers,Alex Whitemore,,,normal,RSSSF
+2009-0195,LPRC Oilers,Johnny Bledee,,,normal,RSSSF
+2009-0195,Watanga FC,Poka Roberts,,,normal,RSSSF
+2009-0195,Watanga FC,Leon Power,,,normal,RSSSF
+2009-0196,Barrack Young Controllers,Myers Garlo,93,,normal,RSSSF
+2009-0197,Monrovia Black Star,Bill Sheriff,,,normal,RSSSF
+2009-0197,Monrovia Black Star,James Soto Roberts,,,normal,RSSSF
+2009-0198,USA Invaders,Emmett Wleh,75,,normal,RSSSF
+2009-0200,Mighty Barrolle,Weaka Wisseh,,,normal,RSSSF
+2009-0200,Mighty Barrolle,Little Lewis,,,normal,RSSSF
+2009-0200,Mighty Blue Angels,Jerry Jimmypen,,,normal,RSSSF
+2009-0205,Mighty Barrolle,Weaker Wesseh,,,normal,RSSSF
+2009-0205,Mighty Barrolle,Dhanjudu Sawmadah,,,normal,RSSSF
+2009-0206,Jubilee FC,Alfred Gibson,,,normal,RSSSF
+2009-0206,Jubilee FC,Alfred Gibson,,,normal,RSSSF
+2009-0206,Barrack Young Controllers,Andrew Swaray,,,normal,RSSSF
+2010-11-0006,Mighty Barrolle,Freeman Mulbah,,,normal,RSSSF
+2010-11-0006,Mighty Barrolle,Sam Johnson,,,normal,RSSSF
+2010-11-0006,Mighty Barrolle,Archie Harvey,,,normal,RSSSF
+2010-11-0006,Mighty Barrolle,Danjulu Samala,,,normal,RSSSF
+2010-11-0017,Watanga FC,Abel Boima,30,,normal,RSSSF
+2010-11-0020,Barrack Young Controllers,Kpah Sherman,75,,normal,RSSSF
+2010-11-0021,LPRC Oilers,Johnny Bleedee,17,,normal,RSSSF
+2010-11-0021,Devereux FC,Joe Nagbe,84,,normal,RSSSF
+2016-0001,Watanga FC,Abraham Kwateh,14,,normal,RSSSF
+2016-0001,Watanga FC,Kelvin Potis,70,,normal,RSSSF
+2016-0001,LISCR FC,Chris Jackson,10,,normal,RSSSF
+2016-0001,LISCR FC,Dominic Jlateh,55,,normal,RSSSF
+2016-0002,ELWA United,Tronkon Saykiameh,3,,normal,RSSSF
+2016-0002,ELWA United,Ernest Toe,,,normal,RSSSF
+2016-0002,Holder FC,Justino Jackson,45,,normal,RSSSF
+2016-0002,Holder FC,Justino Jackson,90,,normal,RSSSF
+2016-0003,FC Fassell de Sanniquellie,Kesselly Kamara,8,,normal,RSSSF
+2016-0004,Nimba United,Adetu Evanonye,12,,normal,RSSSF
+2016-0004,Nimba United,Edward Dean,55,,normal,RSSSF
+2016-0004,LPRC Oilers,Andrew Dorley,25,,normal,RSSSF
+2016-0004,LPRC Oilers,Mulbah Freeman,52,,normal,RSSSF
+2016-0005,Barrack Young Controllers,Junior Barshall,2,,normal,RSSSF
+2016-0005,Barrack Young Controllers,Junior Barshall,75,,normal,RSSSF
+2016-0005,Barrack Young Controllers,Mark Payne,,,normal,RSSSF
+2016-0005,Barrack Young Controllers,Prince Saydee,,,normal,RSSSF
+2018-0001,Small Town FC,Lawrence Paigar,44,,normal,RSSSF
+2018-0001,MC Breweries,Mitis Mulbah,2,,normal,RSSSF
+2018-0001,MC Breweries,Sampson Giddings,88,,penalti,RSSSF
+2018-0002,Barrack Young Controllers,Trokon Myers,22,,normal,RSSSF
+2018-0002,Barrack Young Controllers,Mustapha Lomell,59,,penalti,RSSSF
+2018-0002,Barrack Young Controllers,Kelvin Potis,91,,normal,RSSSF
+2018-0003,LPRC Oilers,Stanley Whitfield,59,,normal,RSSSF
+2018-0003,LPRC Oilers,Dominic Jlateh,78,,normal,RSSSF
+2018-0004,Keitrace FC,Dauda Kamara,71,,normal,RSSSF
+2018-0004,LISCR FC,Prince Urey,45,,normal,RSSSF
+2018-0004,LISCR FC,Malachi Kromah,77,,contra,RSSSF
+2018-0004,LISCR FC,Varney Sando,90,1,normal,RSSSF
+2018-0005,Jubilee FC,Joseph Mento,84,,normal,RSSSF
+2018-0006,Watanga FC,Godfrey Smith,9,,normal,RSSSF
+2018-0006,Watanga FC,Chauncy Freeman,63,,normal,RSSSF
+2018-0006,MC Breweries,Mitis Mulbah,78,,penalti,RSSSF
+2018-0006,MC Breweries,Festus Blapoh,,,normal,RSSSF
+2018-0007,LISCR FC,Armah Vaikainah,60,,normal,RSSSF
+2018-0007,NPA Anchors,James Richardson,73,,normal,RSSSF
+2018-0010,MC Breweries,Mitis Mulbah,,,normal,RSSSF
+2018-0011,Keitrace FC,Abass Bah,,,normal,RSSSF
+2018-0011,NPA Anchors,Morris Jackson,,,normal,RSSSF
+2018-0013,Small Town FC,Amalu Dorley,,,normal,RSSSF
+2018-0013,Barrack Young Controllers,Kelvin Potis,,,normal,RSSSF
+2018-0013,Barrack Young Controllers,Trokon Myers,,,normal,RSSSF
+2018-0013,Barrack Young Controllers,Trokon Myers,,,normal,RSSSF
+2018-0013,Barrack Young Controllers,Trokon Myers,,,normal,RSSSF
+2018-0013,Barrack Young Controllers,Trokon Myers,,,normal,RSSSF
+2018-0014,MC Breweries,Mitis Mulbah,,,normal,RSSSF
+2018-0014,Jubilee FC,Darlington Weah,,,normal,RSSSF
+2018-0016,LPRC Oilers,Randy Dukuly,,,normal,RSSSF
+2018-0016,LISCR FC,Emmanuel Tarpeh,,,normal,RSSSF
+2018-0016,LISCR FC,Prince Urey,,,normal,RSSSF
+2018-0017,Watanga FC,Ronaldo Dann,,,normal,RSSSF
+2018-0017,Watanga FC,Geoffrey Smith,,,normal,RSSSF
+2018-0017,Small Town FC,Sekou Kiasamba,,,normal,RSSSF
+2018-0018,Jubilee FC,Budu Harris,,,normal,RSSSF
+2018-0018,Barrack Young Controllers,Trokon Myers,,,normal,RSSSF
+2018-0018,Barrack Young Controllers,Yaya Bility,,,normal,RSSSF
+2018-0018,Barrack Young Controllers,Fallah Sheriff,,,normal,RSSSF
+2018-0019,Keitrace FC,Kabineh Swaray,,,normal,RSSSF
+2018-0019,LPRC Oilers,Stanley Whitfield,,,normal,RSSSF
+2018-0019,LPRC Oilers,Randy Dukuly,,,normal,RSSSF
+2018-0019,LPRC Oilers,Randy Dukuly,,,normal,RSSSF
+2018-0020,Nimba United,Darlington Philip,,,normal,RSSSF
+2018-0021,Jubilee FC,Edward Selebah,,,normal,RSSSF
+2018-0023,Nimba United,Harris Ronal,,,normal,RSSSF
+2018-0024,LPRC Oilers,Randy Dukuly,25,,normal,RSSSF
+2018-0024,LPRC Oilers,Ashley Williams,90,,contra,RSSSF
+2018-0025,Watanga FC,Farsedu Logan,,,normal,RSSSF
+2018-0026,MC Breweries,Prince Kennedy,,,normal,RSSSF
+2018-0026,Barrack Young Controllers,Kelvin Potis,,,normal,RSSSF
+2018-0027,NPA Anchors,Abraham Barshall,,,normal,RSSSF
+2018-0027,NPA Anchors,George Dauda,,,normal,RSSSF
+2018-0028,LISCR FC,Alloy Brown,,,normal,RSSSF
+2018-0028,LISCR FC,Alloy Brown,,,normal,RSSSF
+2018-0028,Nimba United,Harris Ronal,,,normal,RSSSF
+2018-0028,Nimba United,Harris Ronal,,,normal,RSSSF
+2018-0028,Nimba United,Nyumah Fayiah,,,normal,RSSSF
+2018-0029,Jubilee FC,Zackie Bannie,,,normal,RSSSF
+2018-0030,Watanga FC,Kelvin Kollie,,,normal,RSSSF
+2018-0030,Watanga FC,Kelvin Kollie,,,normal,RSSSF
+2018-0031,NPA Anchors,Myers Galo,,,normal,RSSSF
+2018-0031,LISCR FC,Varney Sando,,,normal,RSSSF
+2018-0031,LISCR FC,Sam Kollie,,,normal,RSSSF
+2018-0032,LPRC Oilers,Dominic Jarteh,,,normal,RSSSF
+2018-0041,Barrack Young Controllers,William Freeman,3,,normal,RSSSF
+2018-0041,Barrack Young Controllers,Mustapha Lomell,59,,normal,RSSSF
+2018-0041,LPRC Oilers,Ebenezer Solo,24,,penalti,RSSSF
+2018-0041,LPRC Oilers,Augustine Otu,40,,normal,RSSSF

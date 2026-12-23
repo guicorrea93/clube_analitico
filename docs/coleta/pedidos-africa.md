@@ -2764,3 +2764,75 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Burundi (BDI).
+
+## Recado de fim de coleta — lbr-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `lbr-1` (Campeonato Liberiano), 55 edições de 1963 a 2025/26, 52 com campeão e 3 sem (1969, 2003 e 2019/20). Tem 2.296 jogos, todos da RSSSF: 32 decididos fora de campo, 32 só com o vencedor, 4 W.O., 13 empates sem placar, 9 abandonados e 3 não jogados. São 5.805 gols, 408 com autor, e 0 cartões. São 75 clubes, todos novos. Há artilheiros em 2 anos (2018 e 2020/21), os de duas fontes, como no COD1-009. Fontes:
+   - RSSSF: a lista de campeões, sem vice, e as páginas de temporada de 1969 a 2025/26. Até 2000/01 só há tabelas, classificações incompletas, participantes ou o campeão. De 2002 a 2016 há parte dos jogos. A temporada inteira vem de 2013/14 em diante, menos 2015 e 2016.
+   - ogol (Liga Libéria): todos os jogos de 2013/14 a 2024/25, sem 2015, 2016 e 2019/20, para conferir. Foram 1.245 jogos casados.
+   - Wikipédia en: a lista de campeões e a de artilheiros do artigo "LFA First Division", e os artigos de temporada como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Libéria (lbr-1): 55 edições, 2.296 jogos`).
+3. **Teste de carga:** `lbr-1: 55 edições, 2296 jogos, 75 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `lbr-1`; **país novo: LBR (Libéria, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas:**
+     - ano civil até 2009; o "1999" é a página 1998/99 e o "2000/01" é a página 1999/2000;
+     - depois vêm 2010/11, 2012, 2013, 2013/14, 2015, 2016, 2016/17, 2018 e 2019;
+     - de 2019/20 em diante, sempre duas metades;
+     - o "2013" (turno único do 1º semestre de 2013) e o 2013/14 são edições diferentes;
+     - não há edição de 1956-62, 1968, 1970, 1971, 1975, 1977, 1982, 1990 nem 2026/27;
+   - **2 pontos por vitória até 1989** (a soma da tabela de 1989 prova; antes, presumido). São 3 de 1992 em diante; em 1991 não há dados e ficou 3;
+   - **de 1963 a 2000/01 quase não há jogos** (só os 2 de 1969 e os 2 de 2000/01):
+     - 20 edições só com o campeão;
+     - classificação incompleta da página em 1979, 1984, 1986, 1989, 1994, 1996 e 1999. Em 1984, 1986, 1994 e 1999 são os participantes, sem posição, com a observação;
+     - 1992 e 1993 só com as tabelas;
+   - **14 edições com "jogos incompletos"**: 2000/01, 2002, 2004 a 2009, 2010/11, 2013, 2015, 2016, e 1969 e 2003, que não terminaram. A classificação de 2010/11 é só o campeão;
+   - **sem campeão:**
+     - 1969, anulada, sem classificação;
+     - 2003, abandonada pela guerra civil, com a tabela depois de 3 rodadas;
+     - 2019/20, abandonada pela Covid-19, com a tabela da interrupção;
+   - **2025/26:** sem os 28 jogos do Jubilee FC (incluído pela CAS e excluído depois da 24ª rodada); vale a tabela final de 14 clubes;
+   - **finais entre os campeões dos grupos:** em 2015 em ida e volta e em 2018 em jogo único. Os play-offs do rebaixamento entre clubes da 1ª divisão entram (2015 e 2021/22).
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas).
+   - Pela mesma regra:
+     - em 2016 vale a tabela publicada, e a correção sugerida pela RSSSF fica fora;
+     - em 2016/17 vale a tabela de 10/9, depois do W.O. dado ao LPRC Oilers;
+     - em 2008 os W.O. entram com 2-0, pela nota da página;
+     - os "awd" de 2009 sem placar dão a vitória a quem compareceu;
+     - a linha do UMC Roots de 2009 foi corrigida: 12 empates fecham os jogos e os pontos da própria linha.
+   - Identidade pelas notas das páginas ("renamed", "formerly", "known as"). Ficaram unidos:
+     - LISCR FC e Barcelona;
+     - Nimba United e Adorence FC;
+     - Shoes FC e BUSA;
+     - Red Lions FC e Fatu FC;
+     - Ganta Black Stars e International Black Star;
+     - Global Pharma e Borough FC;
+     - FC Fassell, FC Kallon-Liberia e Muscat FC;
+     - MC Breweries e Monrovia Breweries International;
+     - USA Invaders, USA FC e United Soccer Ambassadors.
+   - O FC Fassell de hoje e o FC Fassell de Sanniquellie (2012 a 2019) ficaram separados: os dois se enfrentaram na copa de 2019/20.
+   - Ficaram unidos sem nota explícita (pendência): Roots FC e UMC Roots; Jubilee FC e PYC Jubilee.
+   - Nomes repetidos ou genéricos:
+     - com a cidade: "Cedar United de Monrovia" (há um na dma-1) e "Young Eagles de Monrovia";
+     - com o país, porque as fontes não dão a cidade: "Exodus FC (Libéria)" (há um na dma-1), "Liverpool (Libéria)", "Olympic FC (Libéria)", "Alliance FC (Libéria)" e "St Anthony FC (Libéria)".
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - Todos os jogos de 1963 a 2000/01 (fora 4).
+   - A maior parte das tabelas antigas: 20 anos só com o campeão.
+   - Parte dos jogos de 2002 a 2016: os "---" e " - " sem resultado ficam de fora, e 2012 não tem nenhum jogo.
+   - O ogol não tem jogos antes de 2013/14 nem em 2015, 2016, 2019/20 e 2025/26.
+   - Quase todos os autores dos gols e os cartões.
+   - Fonte que resolveria: o arquivo da Liberia Football Association ou a imprensa de Monrovia (Daily Observer, The New Dawn, FrontPage Africa).
+7. **Onde a revisão deve olhar primeiro:**
+   - 1986, 1994 e 1999: os participantes sem posição.
+   - 1999: a liber00 marca o LPRC Oilers como "champions 98/99", e a Wikipédia também dá o LPRC Oilers.
+   - 2002, 2007, 2008 e 2015: a classificação junta o topo da página com as tabelas da 1ª fase, a tabela da RSSSF com resultados inferidos ou a soma dos jogos.
+   - 2021/22: o "awarded 3-0?" de Nimba United x LPRC Oilers. A tabela da RSSSF conta o 2-1 de campo; a Wikipédia conta o 3-0.
+   - Identidade: Roots FC e UMC Roots; Jubilee FC e PYC Jubilee; os dois FC Fassell (a Wikipédia en trata como um clube só); MC Breweries e Monrovia Breweries International; o Monrovia Black Star com os "Black Stars" de 1989 a 1994 e o "L. Black Star" de 2010/11.
+   - O ogol chama o Nimba FC de 2019 de "Nimba Kwadoe".
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Libéria (LBR).

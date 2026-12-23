@@ -1,0 +1,84 @@
+{{Short description|Association football season in Liberia}}
+There were sixteen teams who competed in the [[Liberian Premier League]] in 2002.<ref name="Liberia 2002">{{cite web |title=Liberia 2002 |url=http://www.rsssf.com/tablesl/liber02.html |publisher=RSSSF |access-date=14 March 2026 |archive-date=23 October 2012 |archive-url=https://web.archive.org/web/20121023163123/http://www.rsssf.com/tablesl/liber02.html |url-status=bot: unknown }}</ref> [[Liberia Petroleum Refining Company Oilers]] from [[Monrovia]] won the championship.<ref>{{cite web |title=Liberia - List of Champions |url=http://rsssf.com/tablesl/liberchamp.html |publisher=Rec.Sport.Soccer Statistics Foundation |access-date=14 March 2026 |archive-date=28 August 2009 |archive-url=https://web.archive.org/web/20090828181108/http://rsssf.com/tablesl/liberchamp.html |url-status=bot: unknown }}</ref>
+
+==Group stage==
+===Group A===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|sortable_table=y
+
+|team1=MIG|name_MIG=[[Mighty Barrolle]]
+|team2=MAR|name_MAR=[[Mark Professionals]]
+|team3=ALL|name_ALL=Alliance FC
+|team4=BUSA|name_BUSA=[[Shoes FC|BUSA]]
+|team5=NPA|name_NPA=[[National Port Authority Anchors]]
+|team6=OLY|name_OLY=[[Olympic FC]]
+|team7=BAS|name_BAS=[[Bassa Defenders]]
+|team8=YSU|name_YSU=[[Young Survivors]]
+
+|win_MIG=9|draw_MIG=2|loss_MIG=3|gf_MIG=29|ga_MIG=18
+|win_MAR=5|draw_MAR=7|loss_MAR=1|gf_MAR=22|ga_MAR=15
+|win_ALL=5|draw_ALL=5|loss_ALL=3|gf_ALL=26|ga_ALL=20
+|win_BUSA=5|draw_BUSA=2|loss_BUSA=4|gf_BUSA=18|ga_BUSA=28
+|win_NPA=3|draw_NPA=4|loss_NPA=4|gf_NPA=21|ga_NPA=15
+|win_OLY=2|draw_OLY=6|loss_OLY=4|gf_OLY=18|ga_OLY=19
+|win_BAS=3|draw_BAS=2|loss_BAS=6|gf_BAS=5|ga_BAS=11
+|win_YSU=0|draw_YSU=3|loss_YSU=8|gf_YSU=5|ga_YSU=18
+
+|adjust_points_YSU=5
+|hth_YSU=1 more loss than win and odd number of draws: record of Young Survivors has errors?
+|update=complete|source=<ref name="Liberia 2002" />
+}}</onlyinclude>
+===Group B===
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|sortable_table=y
+
+|team1=INV|name_INV=[[Invincible Eleven]]
+|team2=LPR|name_LPR=[[Liberia Petroleum Refining Company Oilers]]
+|team3=LSCR|name_LSCR=[[Liberia Ship Corporate Registry Football Club]]
+|team4=MCB|name_MCB=[[Monrovia Club Breweries]]
+|team5=STA|name_STA=[[St Anthony FC]]
+|team6=ROZA|name_ROZA=[[ROZA FC|ROZA]]
+|team7=MBS|name_MBS=[[Monrovia Black Star Football Club]]
+|team8=DEF|name_DEF=[[Defence Invaders]]
+
+|win_INV=10|draw_INV=2|loss_INV=1|gf_INV=16|ga_INV=4
+|win_LPR=6|draw_LPR=5|loss_LPR=2|gf_LPR=16|ga_LPR=11
+|win_LSCR=5|draw_LSCR=5|loss_LSCR=2|gf_LSCR=21|ga_LSCR=10
+|win_MCB=6|draw_MCB=1|loss_MCB=4|gf_MCB=17|ga_MCB=11
+|win_STA=5|draw_STA=1|loss_STA=5|gf_STA=18|ga_STA=15
+|win_ROZA=3|draw_ROZA=3|loss_ROZA=6|gf_ROZA=11|ga_ROZA=14
+|win_MBS=3|draw_MBS=1|loss_MBS=8|gf_MBS=8|ga_MBS=19
+|win_DEF=0|draw_DEF=2|loss_DEF=10|gf_DEF=4|ga_DEF=27
+|update=complete|source=<ref name="Liberia 2002" />
+}}</onlyinclude>
+
+==Final==
+Top 4 clubs only
+{{#invoke:sports table|main|style=WDL
+|only_pld_pts=y
+
+|team1=LPR|name_LPR=[[Liberia Petroleum Refining Company Oilers]]
+|team2=LSCR|name_LSCR=[[Liberia Ship Corporate Registry Football Club]]
+|team3=MCB|name_MCB=[[Monrovia Club Breweries]]
+|team4=MIG|name_MIG=[[Mighty Barrolle]]
+
+|matches_LPR=7|adjust_points_LPR=15
+|matches_LSCR=7|adjust_points_LSCR=14
+|matches_MCB=7|adjust_points_MCB=12
+|matches_MIG=7|adjust_points_MIG=9
+|update=complete|source=<ref name="Liberia 2002" />
+}}
+
+==References==
+{{reflist}}
+
+{{Liberian Premier League seasons}}
+
+[[Category:LFA First Division seasons]]
+[[Category:2002 in Liberian sport|Lea]]
+[[Category:2002 in African association football leagues|Liberia]]
+
+{{liberia-sport-stub}}
+{{Africa-footy-competition-stub}}

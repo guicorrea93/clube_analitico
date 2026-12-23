@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -881,6 +881,30 @@ PENDENCIAS: dict[str, list[str]] = {
         "de 1969 à parte); Les Jeunes Athlétiques separados da Académie Tchité ('possibly a new name'). Nomes com a "
         "cidade nos genéricos (Aigle Noir de Makamba, Royal FC de Muramvya, Santos de Cibitoke, Elite de Bujumbura, "
         "Espoir de Gatumba, FC Touba de Bujumbura).",
+    ],
+    "lbr-1": [
+        "De 1963 a 2000/01, a RSSSF não tem jogos, fora os 2 de 1969 e os 2 de 2000/01: 20 anos só com o campeão; em "
+        "1979, 1984, 1986, 1989, 1994, 1996 e 1999, só a ordem, os pontos, o topo ou os participantes; em 1992 e "
+        "1993, só as tabelas. De 2002 a 2016, só parte dos jogos (2012 sem nenhum; 2010/11 só com o campeão na "
+        "classificação). Fonte que resolveria: o arquivo da Liberia Football Association ou a imprensa de Monrovia "
+        "(Daily Observer, The New Dawn).",
+        "Decisões do Guilherme (23/12, opção A em todas): 1956-62 fora; 1997 e 1999 com o campeão da lista da RSSSF "
+        "(a Wikipédia dá o contrário); os rótulos da lista (\"1999\", \"2000/01\", \"2013\"); 1969 sem campeão, com os 2 "
+        "jogos; as edições só com o campeão entram; 2025/26 sem os jogos do Jubilee FC; a RSSSF é a base e o ogol "
+        "confere.",
+        "2 pontos por vitória até 1989: a soma da tabela de 1989 confirma; antes de 1989 é presumido. 1991 não tem "
+        "dados e ficou com 3. Em 2016 vale a tabela publicada (a correção da RSSSF fica fora); em 2016/17, a de 10/9;"
+        " em 2021/22, o \"awarded 3-0?\" de Nimba United x LPRC Oilers (a tabela da RSSSF conta o 2-1; fica o 3-0, como"
+        " na Wikipédia).",
+        "Artilheiros com duas fontes em 2 anos (COD1-009): 2018 e 2020/21. Divergem ou só têm uma fonte: 1993 (RSSSF:"
+        " Anthony Papie Sumo, 22; Wikipédia: \"Mariconino\", 23), 2002 (só a RSSSF) e 2011-12, 2012-13 e 2021-22 a "
+        "2023-24 (só a Wikipédia). Autores dos gols só em uns poucos jogos (2007, 2008, 2009, 2016, 2018); cartões, "
+        "nenhum.",
+        "Identidade a conferir: Roots FC = UMC Roots e Jubilee FC = PYC Jubilee (unidos sem nota explícita); o FC "
+        "Fassell de hoje (ex-Muscat, ex-FC Kallon-Liberia) separado do FC Fassell de Sanniquellie, de 2012 a 2019 (a "
+        "Wikipédia en trata os dois como um só); MC Breweries = Monrovia Breweries International; Monrovia Black Star"
+        " = os \"Black Stars\" de 1989 a 1994 e o \"L. Black Star\" de 2010/11. O ogol chama o Nimba FC de 2019 de \"Nimba"
+        " Kwadoe\" e troca o mando em 6 jogos (2022/23 e 2023/24).",
     ],
 }
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3762 (3733 com placar); **gols:** 9023; **gols com autor:** 2 (0%); **cartões:** 0.
 - **Clubes:** 65; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 262 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 0c7abe30.
 - **Observação da competição:** Campeonato nacional do Burundi (Championnat National, Ligue A, Primus Ligue) de 1963 a 2025/26, como a lista de campeões da RSSSF: 62 edições, 61 campeões. 1973 e 1993 (sem campeonato) ficam de fora; 2003 (interrompido em agosto) entra sem campeão. De 1963 a 1996 só o campeão; de 2005 a 2007 só a fase nacional; em 2001 e 2004 a liga de Bujumbura.
 
 ## 2. Edições, fontes e regras

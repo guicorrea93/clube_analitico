@@ -117,7 +117,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 40 | — | 130 | Malawi (MWI) | `mwi-1` | pronto |
 | 41 | — | 131 | Serra Leoa (SLE) | `sle-1` | pronto |
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` | pronto |
-| 43 | — | 143 | Libéria (LBR) | `lbr-1` |  |
+| 43 | — | 143 | Libéria (LBR) | `lbr-1` | pronto |
 | 44 | — | 144 | Etiópia (ETH) | `eth-1` |  |
 | 45 | — | 147 | Lesoto (LES) | `les-1` |  |
 | 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` |  |
@@ -173,7 +173,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `nam-1` Namibiano | 36 (1985–2025/26) | 4.174 | 54 | "Coleta Namíbia (nam-1)..." (23/12; teste OK) | sim (23/12) |
 | `mwi-1` Malauiano | 42 (1983–2025) | 4.898 | 65 | "Coleta Malawi (mwi-1)..." (23/12; teste OK) | sim (23/12) |
 | `sle-1` Serra-Leonês | 38 (1980–2025/26) | 2.384 | 43 | "Coleta Serra Leoa (sle-1)..." (23/12; teste OK) | sim (23/12) |
-| `bdi-1` Burundiano | 62 (1963–2025/26) | 3.762 | 65 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `bdi-1` Burundiano | 62 (1963–2025/26) | 3.762 | 65 | "Coleta Burundi (bdi-1)..." (23/12; teste OK) | sim (23/12) |
+| `lbr-1` Liberiano | 55 (1963–2025/26) | 2.296 | 75 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -319,7 +320,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13ac. `bdi-1` (Burundi): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 62 edições de 1963 a
     2025/26: 61 campeões e 2003 sem campeão (interrompido em agosto). Ficam fora 1973, 1993 e a 2026/27. De 1963 a 1996
     só o campeão; de 2005 a 2007 só a fase nacional; em 2001 e 2004 a liga de Bujumbura. Pacote pronto em 23/12 (teste
-    de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (0c7abe30).
+13ad. `lbr-1` (Libéria): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 55 edições de 1963 a
+    2025/26: 52 campeões, e 1969, 2003 e 2019/20 sem campeão. Ficam fora 1956-62, os anos sem competição e a 2026/27.
+    Até 2000/01 só há tabelas, classificações incompletas ou o campeão. Na 2025/26 os jogos do Jubilee ficam de fora.
+    Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok
+    do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -577,6 +583,52 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Libéria (`lbr-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):**
+  - o campeonato nacional (National League, National Premiership League, First Division), como a lista da RSSSF (`tablesl/liberchamp.html`, "Number of (Known) Titles (52)");
+  - 55 edições de 1963 a 2025/26: 52 com campeão e 3 sem (1969 anulada, 2003 abandonada pela guerra civil, 2019/20 abandonada pela Covid-19);
+  - temporadas: ano civil até 2009 (o "1999" é a página 1998/99 e o "2000/01" a página 1999/2000); depois 2010/11, 2012, 2013, 2013/14, 2015, 2016, 2016/17, 2018 e 2019; duas metades de 2019/20 em diante;
+  - fora: 1956-62, os anos sem competição, a 2026/27, as copas, a supercopa, os torneios (County Meet, President's Cup) e as divisões de baixo.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - 1997 e 1999 com o campeão da lista (LPRC Oilers e Invincible Eleven); a Wikipédia dá o contrário;
+  - os rótulos da lista; o "2013" (turno único do 1º semestre) é edição própria;
+  - 1969 entra sem campeão, com os 2 jogos e sem classificação (`SEM_CLASSIFICACAO`);
+  - as edições só com o campeão entram;
+  - 2025/26 sem os jogos do Jubilee FC (`DESCARTA_CLUBE`, no `explicacoes.py` e no `conferir.py`);
+  - a RSSSF é a base e o ogol confere.
+- **Até 2000/01** só há 4 jogos:
+  - classificação incompleta da página (`Edicao.parcial`) em 1979, 1984, 1986, 1989, 1994, 1996 e 1999, lida pelo `ler_rsssf.parcial` da liga. Ela pega a ordem, os pontos, o topo ou os participantes ("Participants (12):" em uma ou duas colunas, com a cidade sem parêntese). Os participantes preenchem as posições que faltam (`importar.parcial_linhas`);
+  - 1992 e 1993 só com as tabelas;
+  - o resto só com o campeão;
+  - 2 pontos por vitória até 1989 (a soma da tabela de 1989 prova) e 3 de 1992 em diante.
+- **De 2002 a 2013, e em 2015 e 2016**, os jogos são incompletos (`incompleta`). As páginas trazem várias tabelas do meio da temporada:
+  - as que valem estão em `TABELA_FINAL` (`explicacoes.py`), e o `conferir.py` marca as outras como parciais;
+  - em 2002, 2005, 2007, 2008, 2012 e 2015 a classificação incompleta da página entra com os jogos. Os clubes que faltam vêm das tabelas da 1ª fase (`TABELAS_FIM`, `NOTA_FIM`) ou da soma dos jogos;
+  - 2010/11 só tem o campeão (`SO_CAMPEAO`, `NUM_CLUBES`);
+  - em 2002 o grupo dos jogos sai das tabelas (`GRUPO_PELA_TABELA`).
+- **Casos especiais:**
+  - 2008: W.O. com 2-0, pela nota "walkovers awarded 2-0 wins" (`CORRIGE`);
+  - 2009: "awd" sem placar com quem não compareceu dá a vitória ao outro (`CORRIGE`); a linha do UMC Roots foi corrigida (`CONSERTA_TEXTO`);
+  - 2015 e 2018: a final entre os campeões dos grupos (`Edicao.fases`);
+  - 2016: vale a tabela publicada, e a correção da RSSSF fica fora;
+  - 2016/17: vale a tabela de 10/9, depois do W.O. dado ao LPRC Oilers;
+  - 2021/22: os dois play-offs do rebaixamento ("Desempate do rebaixamento" e "Grupo do rebaixamento"), com `ORDEM_FINAL` e `SITUACAO_FIXA`;
+  - 2024/25: a página começa pela 4ª rodada (`INICIO_TEMPORADA`).
+- **Identidade** pelas notas das páginas ("renamed", "formerly", "known as"; ver `clubes_lbr.py`):
+  - o FC Fassell de hoje (ex-Muscat FC, ex-FC Kallon-Liberia) e o FC Fassell de Sanniquellie (2012 a 2019) são clubes diferentes;
+  - Roots FC = UMC Roots e Jubilee FC = PYC Jubilee foram unidos sem nota explícita;
+  - nomes com o país quando as fontes não dão a cidade: "Exodus FC (Libéria)", "Liverpool (Libéria)", "Olympic FC (Libéria)", "Alliance FC (Libéria)" e "St Anthony FC (Libéria)".
+- **ogol** ("Liga Libéria", `ogol.com.br/competicao/liga-liberia/2912`):
+  - a competição não está na lista do país; o menu vem da edição 217374;
+  - tem jogos de 2013/14 a 2024/25, sem 2015, 2016 e 2019/20 (a 2025/26 está vazia);
+  - as edições são ligadas pelo id (`OGOL_ID` no `baixar_ogol.py`);
+  - casa 1.245 jogos;
+  - o `outras_fontes` da liga tem dois passos a mais: o mesmo par sem limite de data (o ogol dá outras datas em 2013/14 e 2016/17) e o mando trocado (6 jogos, listados no relatório);
+  - em 2019 o "Nimba Kwadoe" do ogol é o Nimba FC.
+- **Wikipédia:**
+  - a lista "Previous champions" do artigo en "LFA First Division" é a 2ª fonte do campeão: bate em 50 de 52 (1997 e 1999 divergem);
+  - a lista "Top goalscorers" dá os artilheiros com duas fontes em 2018 e 2020/21.
 
 **Burundi (`bdi-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas):** o campeonato nacional desde a independência (Championnat National, Ligue A, Primus Ligue), como a lista da RSSSF (`tablesb/buruchamp.html`, "Number of Titles (61)"). São 62 edições, de 1963 a 2025/26: 61 com campeão e 2003 sem.
@@ -1643,6 +1695,27 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Libéria):**
+- **Onde começa a 1ª divisão:** no título ("First Division 1992", "Championship 1993", "First Division 1999/2000", "National Football Championship League", "National Premiership League", "First Division 2016"). De 2010/11 em diante, o topo repete os títulos num índice e vale o último dos 40 primeiros. Em 2010/11 e 2012, o "First Division" do índice é a 2ª divisão.
+- **Onde acaba:**
+  - nas copas: "Cup Tournaments", "Cups 2007", "LFA Cup", "2004 Knockout Tournament";
+  - nos torneios: Sillah, Year-End, County Meet;
+  - nas divisões de baixo: "Second Level", "Second Division".
+- **Tabelas do meio da temporada:** há muitas ("Table (Apr 10)", "Reported Table (Aug 30)", "Top of Table", "Table (based on known and inferred results)"), algumas com linhas sem números ("?.Mighty Barrolle"). Só valem as de `TABELA_FINAL`.
+- **Jogos:**
+  - "---" e " - " são jogos sem resultado e ficam de fora;
+  - "bt"/"lt" só dão o vencedor;
+  - "awd" com "[awarded to IE]" (as iniciais do clube) ou com "[X dns]" sem placar: o vencedor sai da nota;
+  - "[0-2, awarded; ...]", com vírgula, vira "[awarded 0-2".
+- **Tabelas:**
+  - "4,St Anthony" traz uma vírgula no lugar do ponto da posição;
+  - a cidade entre colchetes no fim da linha ("[Monrovia]", 1993) sai.
+- **Classificações incompletas:** vêm em vários formatos:
+  - "Participants (12):" em duas colunas, com a cidade sem parêntese ("Bame Monrovia", "Lamco Enforcers Yakepa");
+  - " ." e "4?." na posição;
+  - "15 pts";
+  - a tabela sem os gols ("30 17 10 3 61").
 
 **RSSSF (Burundi):**
 - **A lista** (`buruchamp.html`) usa o ano do fim de 2011 em diante (2011 = 2010/11). A nota [*2] ("Vital'ô finished second") é o único vice; a nota [*V] conta a história do Vital'ô (Rwanda Sport, ALTECO, TP Bata, Espoir, Vital'ô).
