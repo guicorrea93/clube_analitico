@@ -172,6 +172,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   co-campeões pela D-07 na Chatham Cup 1952, Fiji 1997, Samoa Americana 2000 e Tonga 1971/72).
 - **D-176 a D-194 (Brasil, 13 estaduais, respondidas em 23/12):** recomendação em todas (D-178 B: Acre 1919-1946 não
   oficiais; D-180 B e D-181 B no Potiguar; D-183 C no Paraibano).
+- **D-195 a D-209 (América do Sul, respondidas em 23/12):** recomendação em todas (D-195 B: Copa de la Superliga à
+  parte, muda o escopo de 23/12; D-199 B, D-202 B, D-203 B, D-204 B e D-205 B).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -2983,6 +2985,285 @@ recomendação.**
 - **Recomendação:** A, com nota "vice pela Wikipédia e pela Bola n@ Área". A regra pede duas fontes que concordem, e
   passam a ser duas; nenhuma fonte contradiz esses 11 vices.
 - **Ids:** BRAP1-006.
+
+## Decisões novas (23/12/2026, América do Sul)
+
+1ªs revisões de 27 competições da América do Sul (2ª divisão do Chile e do Peru, 3º nível de seis países, copas da liga e
+supercopas; recado da coleta de 23/12). A D-195 muda o escopo A de 23/12 da arg-copa-liga. **Todas respondidas em 23/12:
+recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-195 | Copa da Liga Argentina | A Copa de la Superliga (2019 e 2020) fica junto com a Copa de la Liga Profesional (2020-2024)? | B: Copa de la Superliga (2019 e 2020) numa competição à parte (um troféu, uma competição) (**respondida 23/12: recomendação**) |
+| D-196 | 3ª Venezuela | 2005/06: o torneio que deu o título entra na edição? | A: somar o Torneo de Ascenso y Permanencia de 2006 como fase final de 2005/06 (**respondida 23/12: recomendação**) |
+| D-197 | 3ª Venezuela | 2016, 2017 e 2018: classificação final ou nenhuma? | A: classificação de 2016-2018 pela D-02 com as tabelas dos grupos (**respondida 23/12: recomendação**) |
+| D-198 | 2ª Chile | 1954: o campeão é o O'Higgins ou o O'Higgins Braden? | A: O'Higgins Braden, clube à parte, campeão de 1954 (**respondida 23/12: recomendação**) |
+| D-199 | 2ª Chile | Antes de 1952: que torneios e que anos? | B: 'División de Ascenso' em 1943-1948 e mais 1946, 1950 e 1951 (**respondida 23/12: recomendação**) |
+| D-200 | 2ª Chile | Unión Santa Cruz (1983-1997) e Deportes Santa Cruz (2019-2026): o mesmo clube? | A: Unión Santa Cruz e Deportes Santa Cruz um clube só (vale para chi-3 e chi-copa) (**respondida 23/12: recomendação**) |
+| D-201 | 3ª Chile | 1985: dois títulos (Apertura e Clausura) ou um só? | A: 1985 com dois títulos (Apertura e Clausura), como está (**respondida 23/12: recomendação**) |
+| D-202 | 3ª Equador | Quando a lista da RSSSF e a Wikipédia es/en divergem no campeão ou no vice (1975-1982, 2000, 2001) | B: 1977 Milagro; 1978-1982 pela es; os outros vices pela RSSSF, com nota (**respondida 23/12: recomendação**) |
+| D-203 | 3ª Equador | Edições 1971, 1972 e 1974: houve Segunda Categoría nacional? | B: 1971, 1972 e 1974 com aviso, sem título (**respondida 23/12: recomendação**) |
+| D-204 | 3ª Colômbia | Edições 1992, 2002 e 2005 ("not played" na RSSSF): entram? | B: entram 1992 e 2002; 2005 fora (**respondida 23/12: recomendação**) |
+| D-205 | 3ª Colômbia | 2000: campeão Chicó FC (RSSSF) ou El Cerrito (es)? E os vices divergentes | B: 2000 El Cerrito campeão, sem vice, Chicó na observação; outros vices com nota (**respondida 23/12: recomendação**) |
+| D-206 | 2ª Peru | 2008: o vice é o Inti Gas (Olímpico Somos Perú vendido no meio do ano) ou o Sport Águila? | A: 2008 vice Inti Gas (Ayacucho), uma linha com os 27 jogos (**respondida 23/12: recomendação**) |
+| D-207 | 2ª Peru | "Deportivo Yurimaguas" (1ª de 1992, 2ª de 1993 a 1997) é o Hijos de Yurimaguas? | A: Deportivo Yurimaguas = Hijos de Yurimaguas (D-29 a 3) (**respondida 23/12: recomendação**) |
+| D-208 | 3ª Bolívia | Copa Bolivia 2015 e 2016: têm campeão? | A: 2015 e 2016 com o campeão declarado, com nota (**respondida 23/12: recomendação**) |
+| D-209 | 3ª Bolívia | "Escara" (Copa Bolivia 2014) é o Deportivo Escara da bol-2? | A: juntar o Escara ao Deportivo Escara (**respondida 23/12: recomendação**) |
+
+#### D-195 (ARGCL-D1) A Copa de la Superliga (2019 e 2020) fica junto com a Copa de la Liga Profesional (2020-2024)?
+- **Hoje:** o pacote `arg-copa-liga` junta dois troféus numa competição só, como no escopo A aprovado em 23/12: a Copa de
+  la Superliga 2019 (Tigre) e 2020 (abandonada, sem campeão) e a Copa de la Liga Profesional 2020-2024 (Boca, Colón, Boca,
+  Rosario Central, Estudiantes). No mesmo dia, nas supercopas, valeu a opção B: "uma competição por troféu, como a AFA e a
+  Liga Profissional contam os títulos".
+- **Opções:**
+  - A) manter como está (o escopo A aprovado): uma competição "Copa da Liga Argentina" com 7 edições;
+  - B) separar a Copa de la Superliga numa competição própria (2 edições: 2019 Tigre; 2020 sem campeão) e deixar na
+    `arg-copa-liga` só as 5 da Copa de la Liga Profesional, como a opção B das supercopas.
+- **Prova:** a Wikipédia es diz que a Copa de la Liga Profesional "cuya primera edición tomó el nombre de Copa Diego
+  Armando Maradona" (2020) e chama a de 2024 de "quinta y última edición"; a lista de campeões da es e a da en começam em
+  2020 (https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional ; https://en.wikipedia.org/wiki/Copa_de_la_Liga_Profesional).
+  A Copa de la Superliga tem páginas próprias (https://es.wikipedia.org/wiki/Copa_de_la_Superliga_2019 ;
+  https://en.wikipedia.org/wiki/2019_Copa_de_la_Superliga). O inventário (docs/inventario/rodada4-decisoes-arg.md, item 15)
+  já anotava "antecessoras sem unificação". Já no Trofeo de Campeones a es conta a edição de 2019 (Superliga) como a 1ª e
+  a de 2020 como a "II edición" (https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2020), e por isso
+  a `arg-trofeo-campeones` com 2019 não entra nesta pergunta.
+- **Recomendação:** B. É a regra da opção B (um troféu, uma competição) e é como as duas Wikipédias e a Liga contam: o
+  painel não mostraria o Tigre 2019 como campeão da "Copa da Liga". O custo é pequeno: só configuração
+  (`coleta/arg-copa-liga/importar.py`, as duas edições da Superliga num pacote novo); os jogos não mudam. Se preferir A,
+  basta uma nota na competição dizendo que junta os dois troféus.
+- **Ids:** nenhum achado (é escolha de escopo); edições 2019 e "2020 Superliga" da `arg-copa-liga`.
+
+#### D-196 (VEN3-D1) 2005/06: o torneio que deu o título entra na edição?
+- **Hoje:** a edição de 2005/06 tem só a 1ª fase do Aspirantes (6 grupos, set-dez/2005). O campeão Zulia FC não tem
+  nenhum jogo na edição e não está na classificação. O 1º da tabela é o Estrella Roja.
+- **Opções:**
+  - A) somar o "Torneo de Ascenso y Permanencia" de 2006 como fase final da edição. São 2 grupos de 6, com os vencedores
+    dos grupos do Aspirantes e os 6 piores da 2ª divisão, mais a final Zulia FC x Iberoamericano. Os clubes da 2ª entram
+    só nessa fase;
+  - B) deixar só a 1ª fase e o campeão da lista, sem jogos, com a nota "o título saiu do Torneo de Ascenso y Permanencia
+    2006, que tem clubes da 2ª divisão e fica de fora". A classificação fica sem o campeão.
+- **Prova:**
+  - https://www.rsssf.org/tablesv/venez06.html (linhas 1292-1512 do texto): os grupos e a final "Sport Zulia FC 1-1
+    Iberoamericano FC" (22/04/2006) e "Iberoamericano FC 1-2 Sport Zulia FC" (30/04/2006);
+  - https://www.rsssf.org/tablesv/venez3champ.html: "2005/06 Zulia FC / Iberoamericano FC";
+  - https://es.wikipedia.org/wiki/Torneo_Aspirantes: o mesmo campeão e o mesmo vice.
+- **Recomendação:** A. É a fase que decide o título da lista, e a D-02 pede campeão e vice em cima e a fase alcançada
+  depois. Com a B, o painel mostra um campeão que nunca jogou na edição. A ven-2 não tem esses jogos, então não haveria
+  jogo em dobro.
+- **Ids:** VEN3-001.
+
+#### D-197 (VEN3-D2) 2016, 2017 e 2018: classificação final ou nenhuma?
+- **Hoje:** as três edições não têm classificação, embora tenham jogos (41, 409 e 158) e as tabelas publicadas de todos
+  os grupos.
+- **Opções:**
+  - A) classificação pela D-02: campeão e vice; depois os outros dos quadrangulares, pela tabela deles; depois os
+    eliminados na fase de grupos, pela soma das tabelas publicadas de cada grupo (Apertura e Clausura). Os números vêm das
+    tabelas, que têm todos os jogos, mesmo onde a página não lista os jogos;
+  - B) manter sem classificação, só com o campeão e o vice na edição.
+- **Prova:**
+  - https://es.wikipedia.org/wiki/Tercera_Divisi%C3%B3n_de_Venezuela_2017 (e as de 2016 e 2018): uma tabela por grupo;
+    elas já estão em `tabelas_publicadas.csv` do pacote;
+  - na ven-2, a classificação de 2016 só com os 8 clubes dos quadrangulares virou o VEN2-005 (alto).
+- **Recomendação:** A. As tabelas dos grupos cobrem todos os clubes e todos os jogos. É o que a ficha da coleta já diz
+  fazer ("os números delas entram na campanha da classificação"), e não faz.
+- **Ids:** VEN3-013.
+
+#### D-198 (CHI2-D1) 1954: o campeão é o O'Higgins ou o O'Higgins Braden?
+- **Hoje:** campeão de 1954 "O'Higgins" (o clube de Rancagua fundado em 07/04/1955). O `clubes_chi2.py` liga o "O'Higgins
+  Braden" ao O'Higgins porque "a lista da RSSSF soma os títulos" ("O'Higgins [includes O'Higgins-Braden]"); não há decisão
+  sua registrada. O América de Rancagua (vice de 1953 e 1954) já está à parte.
+- **Opções:** A) clube novo "O'Higgins Braden" (Rancagua), campeão de 1954; o O'Higgins fica com o título de 1964;
+  B) como está (o O'Higgins com 2 títulos).
+- **Prova:** https://es.wikipedia.org/wiki/Club_Deportivo_O%27Higgins (fundado em 1955 "tras la fusión de los clubes América y
+  O'Higgins Braden"; Palmarés: Segunda División 1964 só; "Temporadas en 1.ªB: 1964, 1976, 1986-1987, 1997-1998, 2002-2005",
+  sem 1954); as três listas dão "O'Higgins Braden" com artigo próprio:
+  https://en.wikipedia.org/wiki/Campeonato_Nacional_Primera_B#List_of_champions ,
+  https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile#Historial ,
+  https://pt.wikipedia.org/wiki/Campeonato_Chileno_de_Futebol_-_Segunda_Divis%C3%A3o#Campe%C3%B5es ;
+  https://www.rsssf.org/tablesc/chile2champ.html (a soma).
+- **Recomendação:** A. É a D-29 a 4 (fusão em que o clube novo não assume a história de um dos dois = clube novo), o próprio
+  O'Higgins não conta 1954, e é o que se fez com o Green Cross de Santiago (D-25 a), que a RSSSF também soma.
+- **Ids:** CHI2-001
+
+#### D-199 (CHI2-D2) Antes de 1952: que torneios e que anos?
+- **Hoje (escopo A de 16/12, pela lista da RSSSF):** Serie B 1935-1941 (sem 1939) e "División de Honor Amateur" 1943-1949
+  (sem 1946), só com o campeão; "1950-51 not held".
+- **Prova nova** (Wikipédia es, com notas de La Nación e o Almanaque de Gatica; en igual):
+  - a Serie B foi até 1943: 1942 Green Cross "B", 1943 Colo-Colo "B" (https://es.wikipedia.org/wiki/Serie_B_Profesional_de_Chile);
+  - de 1943 a 1951 houve a "División de Ascenso" (ACF até 1945, depois amadora): 1943 Maestranza Central, 1944 Bernardo
+    O'Higgins, 1945 Iberia (subiu), 1946 Fortín Mapocho, 1947 e 1948 Ferroviarios, 1949 Copal y Flecha, 1950 e 1951 Cuarta Zona
+    (https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Ascenso_de_Chile);
+  - a DIVHA só existiu de 1949 a 1953: 1949 Ferroviarios, 1950 Maestranza Central, 1951 Thomas Bata, 1952 Walter Müller,
+    1953 Minas Melón (https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_Amateur ;
+    https://en.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_Amateur_(Chile)).
+- **Opções:**
+  - A) como está (a lista da RSSSF), só trocando o nome de 1943-1948 para "División de Ascenso";
+  - B) A + 1946 Fortín Mapocho (División de Ascenso) e 1950-1951 DIVHA (Maestranza Central, Thomas Bata = Soinca Bata), que
+    era o topo do futebol fora do profissional enquanto não havia 2ª profissional;
+  - C) B + a Serie B de 1942 (Green Cross reservas) e de 1943 (Colo-Colo reservas), como edições à parte.
+- **Recomendação:** B. Fecha os buracos de 1946 e 1950-1951 com o torneio de cada ano, sem duas edições no mesmo ano; a
+  Serie B de 1942-1943 já era quase só de times reservas, paralela à División de Ascenso.
+- **Ids:** CHI2-019 (e CHI2-020, os vices dessas edições)
+
+#### D-200 (CHI2-D3) Unión Santa Cruz (1983-1997) e Deportes Santa Cruz (2019-2026): o mesmo clube?
+- **Hoje:** dois cadastros na chi-2 e na chi-copa (a chi-copa: "Deportes Santa Cruz das edições de 2008 em diante fica à
+  parte"); a chi-3 liga o Unión Comercio (1981-1982) ao Deportes Santa Cruz. Os três pacotes não concordam.
+- **Opções:** A) um clube só (nome de época "Unión Santa Cruz" de 1983 a 1997); B) dois clubes, como está.
+- **Prova:** https://es.wikipedia.org/wiki/Club_de_Deportes_Santa_Cruz (fundado em 1913 como Unión Comercio; "se cambia el
+  nombre a Club Unión Santa Cruz (2 de marzo de 1983)"; "En el año 1998 regresa a la Tercera División con el nombre de
+  Deportes Santa Cruz"; "Temporadas en 1ªB: 16 (1983-1987, 1992-1997, 2019-)"); as páginas es de 1983-1997 ligam "Unión
+  Santa Cruz" a esse artigo.
+- **Recomendação:** A. Troca só de nome na mesma cidade, sem refundação no artigo (D-29 a 3); deixa a chi-1, a chi-2, a
+  chi-3 e a chi-copa iguais.
+- **Ids:** CHI2-021
+
+#### D-201 (CHI3-D1) 1985: dois títulos (Apertura e Clausura) ou um só?
+- **Hoje:** duas edições com campeão, como a lista de campeões da RSSSF: 1985 Apertura (Deportes Laja; vice hoje Deportivo
+  Peumo, errado, ver CHI3-004: o certo é Soinca Bata) e 1985 Clausura (Ñublense, vice Soinca Bata). A coleta decidiu assim
+  (recado de 22/12, item 5), sem registro de decisão do Guilherme.
+- **Opções:** A) como está: duas edições, dois títulos (Laja e Ñublense); B) uma edição só, 1985, campeão Ñublense e vice
+  Soinca Bata, com o Apertura na observação (o Laja sem título de 1985).
+- **Prova:** https://www.rsssf.org/tablesc/chile3champ.html (dois campeões em 1985);
+  https://es.wikipedia.org/wiki/Torneo_Apertura_de_la_Tercera_Divisi%C3%B3n_de_Chile_1985 (campeón Deportes Laja, "ascendió a
+  la Segunda División 1986"; historial es também com Apertura e Clausura);
+  https://en.wikipedia.org/wiki/Tercera_A_(Chile) e
+  https://pt.wikipedia.org/wiki/Campeonato_Chileno_de_Futebol_-_Quarta_Divis%C3%A3o (citando o Almanaque del fútbol chileno):
+  um título só em 1985, Ñublense, vice Soinca Bata.
+- **Recomendação:** A. Os dois torneios tiveram campeão e acesso próprios (o Laja subiu pelo Apertura); duas fontes (RSSSF e
+  es) contra duas (en e pt), e a regra da coleta é "uma competição por troféu".
+- **Ids:** CHI3-020 (e CHI3-004).
+
+#### D-202 (ECU3-D1) Quando a lista da RSSSF e a Wikipédia es/en divergem no campeão ou no vice (1975-1982, 2000, 2001)
+- **Hoje:** vale só a lista da RSSSF (`ecua2champ.html`), que é a única fonte dessas edições no pacote:
+  - 1977: campeão Deportivo Quevedo, vice Milagro SC;
+  - 1975: vice UD Valdez; 1976: vice América de Ambato; 2000: vice LDU de Loja; 2001: vice América de Quito;
+  - 1978-1982: sem vice, porque a RSSSF dá dois nomes ("Macará o Politécnico" etc.).
+- **Opções:**
+  - A) manter a RSSSF em tudo e pôr a versão da es na observação de cada edição;
+  - B) 1977: Milagro campeão, América de Ambato vice (a página es da temporada cita El Comercio e El Telégrafo de
+    1977), com o Quevedo na observação ("subiu como campeão provincial de Los Ríos"). Nos vices de 1975, 1976, 2000 e
+    2001, manter a RSSSF com a divergência na observação. Em 1978-1982, preencher com o nome da es, que é sempre um dos
+    dois da RSSSF, e pôr a dúvida na observação;
+  - C) seguir a es em tudo (campeão de 1977 e os 9 vices).
+- **Prova:** https://www.rsssf.org/tablese/ecua2champ.html (parte "Segunda División (2nd or 3rd level)");
+  https://es.wikipedia.org/wiki/Segunda_Categor%C3%ADa_de_Ecuador (Historial: 1977 Milagro / América de Ambato, com a
+  nota dos 3 cupos para a Serie B 1978); https://es.wikipedia.org/wiki/Segunda_Categor%C3%ADa_de_Ecuador_1977
+  (Ascendidos: Milagro, Dep. Quevedo, Olmedo; refs El Comercio e El Telégrafo 1977);
+  https://en.wikipedia.org/wiki/Segunda_Categor%C3%ADa (List of champions, igual à es). Em 2000 e 2001 só o campeão
+  subia, e o campeão está na ecu-2 seguinte do banco; por isso o acesso não ajuda a decidir o vice.
+- **Recomendação:** B. Em 1977 a es dá fonte da época, e a própria nota do Historial explica por que o Quevedo também
+  subiu: a RSSSF pode ter trocado o campeão da Segunda pelo outro ascendido. Nos vices só há duas listas sem fonte
+  primária, então vale a regra de manter a base com a divergência escrita. Em 1978-1982 a es não contradiz a RSSSF, só
+  escolhe entre os dois nomes que ela dá.
+- **Ids:** ECU3-015, ECU3-016, ECU3-017.
+
+#### D-203 (ECU3-D2) Edições 1971, 1972 e 1974: houve Segunda Categoría nacional?
+- **Hoje:** três edições com título (1971 América de Ambato, vice Guayaquil Sport; 1972 Atlético Riobamba; 1974 Técnico
+  Universitario, vice Libertad de Ambato), tiradas da lista da RSSSF.
+- **Opções:** A) manter as três com a nota "entre 1968 e 1974 só houve torneios provinciais de ascenso (RSSSF e
+  Wikipédia es)"; B) manter as três como edições não oficiais, com aviso e sem contar título (como a D-10); C) tirar as
+  três.
+- **Prova:** https://www.rsssf.org/tablese/ecua2champ.html (a mesma lista traz "NB: between 1968 and 1974 only provincial
+  tournaments to determine the promoted teams were played"); https://es.wikipedia.org/wiki/Segunda_Categor%C3%ADa_de_Ecuador
+  (Historia e Historial: "Entre 1968 y 1974 solo se disputaron torneos provinciales", e a 1975 é chamada de "edición n.º 2").
+  No banco, o campeão de 1971 (América de Ambato) não está na ecu-2 de 1972.
+- **Recomendação:** B. As duas fontes dizem que não houve torneio nacional; os nomes parecem ser os ascendidos dos
+  torneios provinciais. Como a RSSSF os lista como campeões, eles não somem: ficam como edição com aviso. A ecu-2 de
+  1968-1970 usa a mesma NB; se escolher B, vale conferir lá também.
+- **Ids:** ECU3-018.
+
+#### D-204 (COL3-D1) Edições 1992, 2002 e 2005 ("not played" na RSSSF): entram?
+- **Hoje:** não entram. A coleta seguiu a RSSSF, como na per-2, e pediu uma 3ª fonte.
+- **Opções:**
+  - A) como está;
+  - B) entram 1992 (Deportes Quindío "B" campeão, Ferro Club vice) e 2002 (Expreso Rojo campeão, Once Caldas "B" vice),
+    só com campeão e vice e a nota "a RSSSF dá como não disputado". 2005 fica fora;
+  - C) entram as três, com 2005 La Tebaida FC campeão e Ipiales FC vice.
+- **Prova:** https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_C (Historial de campeones; para 1992 cita El Tiempo
+  de 05/12/1992 "EN PEREIRA SE JUGARA" e de 04/03/1993 "ES INCREIBLE!", e a seção Historia conta que a ficha do Quindío B
+  foi vendida à Fiorentina, El Tiempo 21/03/1993; para 2002 cita a página da Difútbol "Definidos los finalistas", com
+  cópia de 11/12/2002 no archive.org; para 2005 só um blog local). **Prova nova:** o acesso fecha. A Fiorentina de
+  Florencia está na col-2 de 1993 do banco, e o Expreso Rojo na col-2 de 2003; a es diz que houve acesso até 2002.
+  https://www.rsssf.org/tablesc/col3champ.html dá "not played" nos três anos.
+- **Recomendação:** B. Para 1992 e 2002 há imprensa ou federação da época, e o clube que subiu aparece na 2ª divisão
+  seguinte do próprio banco. A RSSSF só diz "not played", sem explicar. Para 2005 a fonte é fraca.
+- **Ids:** COL3-001, COL3-002.
+
+#### D-205 (COL3-D2) 2000: campeão Chicó FC (RSSSF) ou El Cerrito (es)? E os vices divergentes
+- **Hoje:** 2000: campeão Boyacá Chicó ("Chicó FC"), vice Real San Jorge. Vices da RSSSF: 1996 Milán FC (Bogotá),
+  1998 Deportivo Junior (Bogotá), 2001 Real San Jorge e 2004 Compensar.
+- **Opções:**
+  - A) como está, com a versão da es na observação;
+  - B) 2000: campeão El Cerrito, sem vice (as fontes divergem: Real San Jorge ou Atlético Bucaramanga B), com o Chicó na
+    observação. Os outros vices ficam como estão, com a divergência na observação;
+  - C) seguir a es em 2000 (El Cerrito e Bucaramanga B) e em todos os vices.
+- **Prova:** https://www.rsssf.org/tablesc/col00.html (a página foi feita antes do fim: só a 1ª rodada do grupo A da
+  semifinal, "Group B did not start yet", e no fim a frase "Chicó FC (Bogotá) were champions of 3rd level 2000");
+  https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_C (2000 El Cerrito F.C. / Atlético Bucaramanga "B"; a Historia
+  diz que o Chicó entrou na Primera B comprando a ficha de um clube da B, El Tiempo de 02/03/2001 "Unión Meta, fuera de
+  la Primera B"); https://www.rsssf.org/tablesc/col01.html (Second Level 2001: "Club Deportivo El Cerrito" e "Chicó FC"
+  entre os participantes; o El Cerrito também está na col-2 de 2001 do banco). A RSSSF repete o Real San Jorge como
+  vice em 2000 e 2001.
+- **Recomendação:** B. O El Cerrito subiu à Primera B 2001, o que só o campeão fazia, e a frase da RSSSF foi escrita numa
+  página incompleta. O Chicó subiu pela compra de ficha. O vice de 2000 fica vazio porque não há fonte boa. Nos outros
+  vices não há 3ª fonte: vale a base, com a divergência escrita.
+- **Ids:** COL3-003, COL3-004.
+
+#### D-206 (PER2-D1) 2008: o vice é o Inti Gas (Olímpico Somos Perú vendido no meio do ano) ou o Sport Águila?
+- **Hoje:** o 2º da tabela de 2008 está partido em dois cadastros: "Olímpico Somos Perú" (10 jogos, antes da venda; 10º) e
+  "Ayacucho" (o Inti Gas Deportes, 17 jogos; 7º). Pela campanha calculada, o vice é o Sport Águila (46 pts).
+- **Opções:** A) classificação de 2008 com uma linha só, Ayacucho (Inti Gas), com os 27 jogos da tabela da RSSSF (50 pts),
+  2º e vice; os 10 jogos de antes da venda continuam com o Olímpico Somos Perú na lista de jogos (com nota); o Olímpico
+  fica fora da classificação de 2008. B) como está (vice Sport Águila; dois clubes na tabela). C) um clube só para sempre
+  (Olímpico Somos Perú = Ayacucho, com os títulos de 2004 e 2005), como a nota da RSSSF.
+- **Prova:** https://www.rsssf.org/tablesp/peru08.html (2. Inti Gas Deportes (Ica) 27 14 8 5 36-20 50 Promoted; nota
+  "Olímpico Somos Perú were renamed Inti Gas Deportes and moved from Lima to Ica during the season");
+  https://en.wikipedia.org/wiki/Liga_2_(Peru) (2008: runner-up Inti Gas); contra a C:
+  https://es.wikipedia.org/wiki/Ayacucho_F%C3%BAtbol_Club ("fundado el 9 de agosto de 2008 ... tras adquirirle la
+  categoría ... al club Olímpico Somos Perú") e https://en.wikipedia.org/wiki/Ayacucho_FC ("took over from").
+- **Recomendação:** A. As duas Wikipédias falam em compra da vaga (D-29 a 2: outro clube, por isso não a C), mas a
+  tabela oficial e as listas de vices dão o 2º lugar e o acesso de 2008 à vaga, já com o nome Inti Gas; o Sport Águila foi
+  3º em todas as fontes.
+- **Ids:** PER2-009.
+
+#### D-207 (PER2-D2) "Deportivo Yurimaguas" (1ª de 1992, 2ª de 1993 a 1997) é o Hijos de Yurimaguas?
+- **Hoje:** dois cadastros: "Hijos de Yurimaguas" (campeão da 2ª em 1990 e 1998; 2ª 1999-2001) e "Deportivo Yurimaguas"
+  (1ª 1992; 2ª 1993-1997, com os vices de 1994 e 1996 e o 3º de 1997; e 1 jogo de 2001, ver PER2-010).
+- **Opções:** A) um clube só, "Hijos de Yurimaguas" (troca de nome, D-29 a 3), com os vices de 1994 e 1996;
+  B) separados, como está.
+- **Prova:** https://en.wikipedia.org/wiki/Liga_2_(Peru) (1994 e 1996: runner-up "Hijos de Yurimaguas"; 1997: 3º "Hijos
+  de Yurimaguas"); as fichas da Wikipédia es de 1993 a 1997 que a coleta baixou ligam "Deportivo Yurimaguas" a
+  [[Club Hijos de Yurimaguas]] (ex.: https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_Peruana_1994);
+  https://www.rsssf.org/tablesp/peru91.html ("Hijos de Yurimaguas" na 1ª) e peru92.html ("Deportivo Yurimaguas" na 1ª,
+  o ano seguinte); https://www.rsssf.org/tablesp/peru01.html usa "Deportivo Yurimaguas", "Yurimaguas" e "Hijos de
+  Yurimaguas" para o mesmo clube na mesma temporada.
+- **Recomendação:** A. Três fontes tratam como o mesmo clube e não há nota de refundação nem de outro clube; a coleta
+  já junta "Yurimaguas" (2000-2001) ao Hijos.
+- **Ids:** PER2-011 (e PER2-010, parte de 2001, que é erro em qualquer opção).
+
+#### D-208 (BOL3-D1) Copa Bolivia 2015 e 2016: têm campeão?
+- **Hoje:** 2015 campeão Royal Pari (vice García Agreda) e 2016 campeão Destroyers (vice Always Ready), pela lista da RSSSF;
+  nas duas o 3º lugar e a final foram cancelados.
+- **Opções:** A) como está: campeão "declarado" (RSSSF), com a nota do cancelamento; B) edições sem campeão (e, pela D-31, sem
+  vice), com os vencedores das séries e os promovidos na observação.
+- **Prova:** https://www.rsssf.org/tablesb/bol2015.html ("final cancelled due to organisatorial problems; Royal Pari Sión
+  declared champions on better goal difference"); https://www.rsssf.org/tablesb/bol2016.html ("Destroyers declared champions on
+  better record than Always Ready"); https://www.rsssf.org/tablesb/bolcuphist.html; a ficha es de 2015 ("primero: Royal Pari");
+  contra: https://es.wikipedia.org/wiki/Copa_Bolivia_(Segunda_Divisi%C3%B3n_de_Bolivia) ("Solo ganadores por zonas, sin campeón
+  general" em 2015 e 2016, mas o mesmo artigo dá 1 título ao Royal Pari e ao Destroyers na "Clasificación general").
+- **Recomendação:** A. A RSSSF diz "declared" (houve declaração de campeão) e a ficha de 2015 concorda; o artigo es se
+  contradiz. Nota na observação das duas edições.
+- **Ids:** BOL3-004.
+
+#### D-209 (BOL3-D2) "Escara" (Copa Bolivia 2014) é o Deportivo Escara da bol-2?
+- **Hoje:** dois cadastros: "Escara" (clube novo da bol-3, Escara, Oruro, 2014) e "Deportivo Escara" (banco, bol-2 2016/17,
+  2017, 2019 e 2026, Escara, Oruro).
+- **Opções:** A) juntar no "Deportivo Escara"; B) como está (separados).
+- **Prova:** https://es.wikipedia.org/wiki/Copa_Bolivia_2014 (participante "Escara", vice de Oruro; o link é o da localidade);
+  bol-2 (Wikipédia es "Copa Simón Bolívar 2016-17" e seguintes, "Deportivo Escara"). Nenhuma fonte diz se é o mesmo clube.
+- **Recomendação:** A. Mesmo município pequeno e mesma associação (Oruro), nomes que só diferem no "Deportivo" (D-29 a, troca
+  só de nome = mesmo clube); separar só se aparecer prova de outro clube.
+- **Ids:** BOL3-010.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

@@ -1,0 +1,26 @@
+===== chi-copa: edições 45 -> 45; clubes 195 -> 196
+  total jogos: 4199 -> 4199
+  total gols: 12743 -> 12743
+  total sem_data: 1380 -> 1380
+  total fora: 0 -> 0
+  total ncls: 1472 -> 1473
+  clube NOVO: General Velásquez de Puchuncaví
+-- por edição (só o que mudou):
+  2010: ncls: 78 -> 79; num_clubes: '78' -> '79'
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  2010: 2 linhas: General Velásquez de Puchuncaví Noneº/NoneJ/Nonep/None -> 32º/4J/3p/; General Velásquez 32º/6J/3p/ -> 79º/2J/0p/
+-- jogos: só em 8c2778dd 4, só no atual 4
+  SAIU: 2010 | Primeira fase | 2010-05-14 General Velásquez 3-1 Municipal La Pintana
+  SAIU: 2010 | Primeira fase | 2010-05-22 Municipal La Pintana 1-0 General Velásquez
+  SAIU: 2010 | Segunda fase | 2010-05-30 General Velásquez 1-2 San Luis de Quillota
+  SAIU: 2010 | Segunda fase | 2010-06-02 San Luis de Quillota 4-1 General Velásquez
+  ENTROU: 2010 | Primeira fase | 2010-05-14 General Velásquez de Puchuncaví 3-1 Municipal La Pintana
+  ENTROU: 2010 | Primeira fase | 2010-05-22 Municipal La Pintana 1-0 General Velásquez de Puchuncaví
+  ENTROU: 2010 | Segunda fase | 2010-05-30 General Velásquez de Puchuncaví 1-2 San Luis de Quillota
+  ENTROU: 2010 | Segunda fase | 2010-06-02 San Luis de Quillota 4-1 General Velásquez de Puchuncaví
+-- placares mudados: 0
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  clube com 2+ jogos no mesmo dia: 6 casos em 3 edições: 1993 (2), 1994 (2), 1996 (2)
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 6 casos em 3 edições: 1993 (2), 1994 (2), 1996 (2)

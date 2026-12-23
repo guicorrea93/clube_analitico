@@ -1,0 +1,37 @@
+===== ven-1: edições 106 -> 106; clubes 108 -> 108
+  total jogos: 13580 -> 13580
+  total gols: 34189 -> 34189
+  total sem_data: 756 -> 756
+  total fora: 22 -> 22
+  total ncls: 990 -> 990
+-- por edição (só o que mudou):
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+-- jogos: só em 8c2778dd 0, só no atual 0
+-- placares mudados: 0
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [('2023', 'Luifer Hernández', '18')] entrou [('2023', 'Luifer Hernández', '17')]
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  data fora da temporada: 1965 1966-01-02 Deportivo Italia 1-1 Tiquire Flores (Fase única)
+  data fora da temporada: 1965 1966-01-02 Lara FC 5-0 Deportivo Galicia (Fase única)
+  data fora da temporada: 1965 1966-01-04 La Salle 0-1 Unión Deportiva Canarias (Fase única)
+  data fora da temporada: 1965 1966-01-06 Deportivo Galicia 1-0 La Salle (Fase única)
+  data fora da temporada: 1965 1966-01-08 Deportivo Italia 0-3 Lara FC (Fase única)
+  data fora da temporada: 1965 1966-01-09 Valencia FC 4-2 Deportivo Portugués (Fase única)
+  data fora da temporada: 1965 1966-01-09 Tiquire Flores 4-1 Unión Deportiva Canarias (Fase única)
+  data fora da temporada: 1965 1966-01-11 Deportivo Portugués 0-0 Lara FC (Fase única)
+  data fora da temporada: 1965 1966-01-13 Deportivo Galicia 0-1 Unión Deportiva Canarias (Fase única)
+  data fora da temporada: 1965 1966-01-15 Tiquire Flores 1-0 Deportivo Portugués (Fase única)
+  data fora da temporada: 1965 1966-01-16 Lara FC 2-1 Valencia FC (Fase única)
+  data fora da temporada: 1965 1966-01-16 La Salle 1-1 Deportivo Italia (Fase única)
+  data fora da temporada: 1965 1966-01-18 Deportivo Galicia 0-1 Deportivo Italia (Fase única)
+  data fora da temporada: 1965 1966-01-20 Tiquire Flores 1-1 Lara FC (Fase única)
+  data fora da temporada: 1965 1966-01-21 Deportivo Portugués 0-2 Unión Deportiva Canarias (Fase única)
+  data fora da temporada: 1965 1966-01-22 Tiquire Flores 1-1 Deportivo Galicia (Fase única)
+  data fora da temporada: 1965 1966-01-22 Valencia FC 4-1 La Salle (Fase única)
+  data fora da temporada: 1965 1966-01-25 Deportivo Portugués 0-1 Deportivo Italia (Fase única)
+  data fora da temporada: 1965 1966-01-28 Deportivo Galicia 2-2 Valencia FC (Fase única)
+  data fora da temporada: 1965 1966-01-30 La Salle 2-3 Tiquire Flores (Fase única)
+  data fora da temporada: 1965 1966-01-30 Lara FC 4-0 Unión Deportiva Canarias (Fase única)
+  data fora da temporada: 1965 1966-01-30 Valencia FC 2-3 Deportivo Italia (Fase única)
+  clube com 2+ jogos no mesmo dia: 2 casos em 2 edições: 1973 (1), 1982 (1)
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 2 casos em 2 edições: 1973 (1), 1982 (1)

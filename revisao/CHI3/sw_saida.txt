@@ -1,0 +1,112 @@
+mapa Arturo Fernandez Vial -> Fernández Vial {'Fernández Vial': 48, 'Deportes Melipilla': 3.5, 'Provincial Osorno': 2.5}
+mapa Atletico Colina -> Deportes Colina {'Deportes Colina': 35, 'Colchagua': 4.5, 'Deportes Linares': 1.5}
+mapa Brujas Salamanca -> Brujas de Salamanca {'Brujas de Salamanca': 16, 'Deportes Linares': 1.5, 'Santiago City': 1.5}
+mapa Colchagua -> Colchagua {'Colchagua': 35, 'Deportes Colina': 4.5, 'Independiente de Cauquenes': 3.0}
+mapa Concon National -> Concón Nacional {'Concón Nacional': 31, 'Trasandino': 1.5, 'Deportes Linares': 1}
+mapa D. Concepcion -> Deportes Concepción {'Deportes Concepción': 85, 'Rodelindo Román': 4.5, 'Lautaro de Buin': 4.5}
+mapa D. Puerto Montt -> Deportes Puerto Montt {'Deportes Puerto Montt': 30, 'General Velásquez': 1, 'Fernández Vial': 1}
+mapa Dep. Linares -> Deportes Linares {'Deportes Linares': 63, 'Lautaro de Buin': 4.0, 'Iberia': 2.5}
+mapa Deportes Rengo -> Deportes Rengo {'Deportes Rengo': 46, 'Deportes Concepción': 2.5, 'Trasandino': 2}
+mapa Deportes Vallenar -> Deportes Vallenar {'Deportes Vallenar': 16, 'Deportes Linares': 1, 'Deportes Recoleta': 1}
+mapa General Velasquez -> General Velásquez {'General Velásquez': 97, 'San Antonio Unido': 6.0, 'Trasandino': 5}
+mapa Iberia -> Iberia {'Iberia': 68, 'San Antonio Unido': 3.5, 'Deportes Linares': 2.5}
+mapa Ind. Cauquenes -> Independiente de Cauquenes {'Independiente de Cauquenes': 51, 'Colchagua': 3.0, 'Deportes Concepción': 3.0}
+mapa Lautaro -> Lautaro de Buin {'Lautaro de Buin': 85, 'San Antonio Unido': 5.0, 'Deportes Concepción': 4.5}
+mapa Limache -> Deportes Limache {'Deportes Limache': 48, 'Trasandino': 3, 'General Velásquez': 2.5}
+mapa Melipilla -> Deportes Melipilla {'Deportes Melipilla': 46, 'Fernández Vial': 3.5, 'Provincial Osorno': 3.5}
+mapa Osorno -> Provincial Osorno {'Provincial Osorno': 46, 'Real San Joaquín': 3.5, 'Deportes Melipilla': 3.5}
+mapa Provincial Ovalle -> Provincial Ovalle {'Provincial Ovalle': 30, 'Deportes Linares': 2, 'San Antonio Unido': 1.5}
+mapa Real San Joaquin -> Real San Joaquín {'Real San Joaquín': 65, 'Deportes Valdivia': 4.0, 'Provincial Osorno': 3.5}
+mapa Recoleta -> Deportes Recoleta {'Deportes Recoleta': 35, 'Lautaro de Buin': 3.0, 'San Antonio Unido': 2.0}
+mapa Rodelindo -> Rodelindo Román {'Rodelindo Román': 35, 'Deportes Concepción': 4.5, 'Iberia': 2.5}
+mapa San Antonio Unido -> San Antonio Unido {'San Antonio Unido': 97, 'Lautaro de Buin': 5.0, 'General Velásquez': 5.0}
+mapa San Marcos de Arica -> San Marcos de Arica {'San Marcos de Arica': 18, 'Deportes Valdivia': 5.0, 'Real San Joaquín': 3}
+mapa Santiago City -> Santiago City {'Santiago City': 18, 'Brujas de Salamanca': 1.5, 'Provincial Osorno': 1}
+mapa Trasandino -> Trasandino {'Trasandino': 65, 'General Velásquez': 5, 'San Antonio Unido': 4.5}
+mapa Valdivia -> Deportes Valdivia {'Deportes Valdivia': 49, 'San Marcos de Arica': 4.5, 'Real San Joaquín': 3.5}
+sem mapa: ['Lota Schwager', 'S. Morning']
+2020	data	2021-02-13	Deportes Colina	Deportes Linares	(2, 1)	pacote 2020-0130 2020-02-13 (Fase única; Wikipédia (es))
+2020	data	2021-02-13	Deportes Concepción	Deportes Vallenar	(0, 2)	pacote 2020-0131 2020-02-13 (Fase única; Wikipédia (es))
+2020	data	2021-02-13	Independiente de Cauquenes	General Velásquez	(0, 2)	pacote 2020-0132 2020-02-13 (Fase única; Wikipédia (es))
+2020	data	2021-02-12	San Antonio Unido	Deportes Recoleta	(3, 3)	pacote 2020-0129 2020-02-12 (Fase única; Wikipédia (es))
+2020	data	2021-02-12	Colchagua	Fernández Vial	(0, 2)	pacote 2020-0127 2020-02-12 (Fase única; Wikipédia (es))
+2020	data	2021-02-12	Lautaro de Buin	Iberia	(1, 1)	pacote 2020-0128 2020-02-12 (Fase única; Wikipédia (es))
+2021	placar	2021-11-02	Lautaro de Buin	General Velásquez	(3, 3)	pacote 2021-0114 2021-11-02 Lautaro de Buin 1-1 General Velásquez (Fase única; Wikipédia (es); )
+2022	placar	2022-05-15	General Velásquez	Deportes Limache	(0, 3)	pacote 2022-0036 2022-05-15 General Velásquez 3-0 Deportes Limache (Fase única; Wikipédia (es); )
+2024	placar	2024-10-31	Deportes Melipilla	Deportes Concepción	(1, 0)	pacote 2024-0060 2024-04-27 Deportes Concepción 1-3 Deportes Melipilla (Fase única; Wikipédia (es); )
+2024	mando	2024-10-31	Deportes Melipilla	Deportes Concepción	(1, 0)	pacote 2024-0060 2024-04-27 Deportes Concepción x Deportes Melipilla (Fase única; Wikipédia (es); )
+2024	data	2024-10-31	Deportes Melipilla	Deportes Concepción	(1, 0)	pacote 2024-0060 2024-04-27 (Fase única; Wikipédia (es))
+2026	sem par no pacote	2026-11-29	Deportes Rengo	Provincial Ovalle	(0, 0)	Round 14
+2026	sem par no pacote	2026-10-03	Provincial Ovalle	Deportes Rengo	(1, 5)	Round 7
+2026	sem par no pacote	2026-11-29	Trasandino	Santiago City	(5, 2)	Round 14
+2026	sem par no pacote	2026-10-03	Santiago City	Trasandino	(1, 1)	Round 7
+2026	sem par no pacote	2026-11-28	Deportes Linares	Brujas de Salamanca	(0, 1)	Round 14
+2026	sem par no pacote	2026-10-04	Brujas de Salamanca	Deportes Linares	(2, 0)	Round 7
+2026	sem par no pacote	2026-11-28	Provincial Osorno	Colchagua	(1, 1)	Round 14
+2026	sem par no pacote	2026-10-04	Colchagua	Provincial Osorno	(2, 0)	Round 7
+2026	sem par no pacote	2026-11-26	Deportes Colina	General Velásquez	(1, 3)	Round 14
+2026	sem par no pacote	2026-10-04	General Velásquez	Deportes Colina	(2, 3)	Round 7
+2026	sem par no pacote	2026-11-23	Real San Joaquín	Deportes Colina	(0, 2)	Round 13
+2026	sem par no pacote	2026-09-27	Deportes Colina	Real San Joaquín	(1, 0)	Round 6
+2026	sem par no pacote	2026-07-12	Deportes Colina	Real San Joaquín	(5, 1)	Round 14
+2026	sem par no pacote	2026-11-22	Brujas de Salamanca	Trasandino	(2, 3)	Round 13
+2026	sem par no pacote	2026-09-12	Trasandino	Brujas de Salamanca	(3, 0)	Round 6
+2026	sem par no pacote	2026-07-11	Trasandino	Brujas de Salamanca	(1, 2)	Round 14
+2026	sem par no pacote	2026-11-22	Santiago City	Provincial Osorno	(0, 4)	Round 13
+2026	sem par no pacote	2026-09-13	Provincial Osorno	Santiago City	(1, 2)	Round 6
+2026	sem par no pacote	2026-11-21	Colchagua	Concón Nacional	(1, 0)	Round 13
+2026	sem par no pacote	2026-09-13	Concón Nacional	Colchagua	(1, 0)	Round 6
+2026	sem par no pacote	2026-11-14	Colchagua	Deportes Linares	(2, 0)	Round 12
+2026	sem par no pacote	2026-09-05	Deportes Linares	Colchagua	(1, 0)	Round 5
+2026	sem par no pacote	2026-07-12	Deportes Linares	Colchagua	(4, 0)	Round 14
+2026	sem par no pacote	2026-11-14	Deportes Colina	Provincial Ovalle	(2, 1)	Round 12
+2026	sem par no pacote	2026-09-07	Provincial Ovalle	Deportes Colina	(1, 0)	Round 5
+2026	sem par no pacote	2026-07-04	Provincial Ovalle	Deportes Colina	(2, 1)	Round 13
+2026	sem par no pacote	2026-11-14	Concón Nacional	Santiago City	(1, 3)	Round 12
+2026	sem par no pacote	2026-09-05	Santiago City	Concón Nacional	(3, 0)	Round 5
+2026	sem par no pacote	2026-07-11	Concón Nacional	Santiago City	(4, 2)	Round 14
+2026	sem par no pacote	2026-11-14	Provincial Osorno	Brujas de Salamanca	(0, 0)	Round 12
+2026	sem par no pacote	2026-09-06	Brujas de Salamanca	Provincial Osorno	(2, 1)	Round 5
+2026	sem par no pacote	2026-11-14	Real San Joaquín	General Velásquez	(0, 4)	Round 12
+2026	sem par no pacote	2026-09-06	General Velásquez	Real San Joaquín	(1, 1)	Round 5
+2026	sem par no pacote	2026-11-08	Trasandino	Provincial Osorno	(2, 1)	Round 11
+2026	sem par no pacote	2026-08-29	Provincial Osorno	Trasandino	(2, 2)	Round 4
+2026	sem par no pacote	2026-11-08	Brujas de Salamanca	Colchagua	(2, 3)	Round 11
+2026	sem par no pacote	2026-09-01	Colchagua	Brujas de Salamanca	(0, 1)	Round 4
+2026	sem par no pacote	2026-11-07	Deportes Linares	Concón Nacional	(1, 1)	Round 11
+2026	sem par no pacote	2026-08-29	Concón Nacional	Deportes Linares	(3, 1)	Round 4
+2026	sem par no pacote	2026-11-07	Deportes Rengo	Real San Joaquín	(3, 3)	Round 11
+2026	sem par no pacote	2026-08-31	Real San Joaquín	Deportes Rengo	(2, 5)	Round 4
+2026	sem par no pacote	2026-11-01	Colchagua	Trasandino	(0, 1)	Round 10
+2026	sem par no pacote	2026-08-22	Trasandino	Colchagua	(0, 0)	Round 3
+2026	sem par no pacote	2026-11-01	Real San Joaquín	Provincial Ovalle	(1, 1)	Round 10
+2026	sem par no pacote	2026-08-22	Provincial Ovalle	Real San Joaquín	(1, 1)	Round 3
+2026	sem par no pacote	2026-10-31	Concón Nacional	Brujas de Salamanca	(0, 0)	Round 10
+2026	sem par no pacote	2026-08-22	Brujas de Salamanca	Concón Nacional	(0, 2)	Round 3
+2026	sem par no pacote	2026-07-05	Brujas de Salamanca	Concón Nacional	(1, 0)	Round 13
+2026	sem par no pacote	2026-10-31	General Velásquez	Deportes Rengo	(1, 0)	Round 10
+2026	sem par no pacote	2026-08-22	Deportes Rengo	General Velásquez	(1, 1)	Round 3
+2026	sem par no pacote	2026-07-12	General Velásquez	Deportes Rengo	(2, 0)	Round 14
+2026	sem par no pacote	2026-10-30	Santiago City	Deportes Linares	(0, 1)	Round 10
+2026	sem par no pacote	2026-08-22	Deportes Linares	Santiago City	(1, 1)	Round 3
+2026	sem par no pacote	2026-10-25	Brujas de Salamanca	Santiago City	(2, 2)	Round 9
+2026	sem par no pacote	2026-09-26	Santiago City	Brujas de Salamanca	(1, 0)	Round 2
+2026	sem par no pacote	2026-10-24	Trasandino	Concón Nacional	(3, 1)	Round 9
+2026	sem par no pacote	2026-08-16	Concón Nacional	Trasandino	(1, 3)	Round 2
+2026	sem par no pacote	2026-10-24	Provincial Ovalle	General Velásquez	(1, 2)	Round 9
+2026	sem par no pacote	2026-08-16	General Velásquez	Provincial Ovalle	(1, 0)	Round 2
+2026	sem par no pacote	2026-10-24	Provincial Osorno	Deportes Linares	(1, 0)	Round 9
+2026	sem par no pacote	2026-08-16	Deportes Linares	Provincial Osorno	(1, 0)	Round 2
+2026	sem par no pacote	2026-10-11	Deportes Rengo	Deportes Colina	(2, 1)	Round 8
+2026	sem par no pacote	2026-08-08	Deportes Colina	Deportes Rengo	(0, 1)	Round 1
+2026	sem par no pacote	2026-10-10	Deportes Linares	Trasandino	(5, 4)	Round 8
+2026	sem par no pacote	2026-08-09	Trasandino	Deportes Linares	(1, 2)	Round 1
+2026	sem par no pacote	2026-10-10	Concón Nacional	Provincial Osorno	(1, 3)	Round 8
+2026	sem par no pacote	2026-08-08	Provincial Osorno	Concón Nacional	(1, 0)	Round 1
+2026	sem par no pacote	2026-10-10	Santiago City	Colchagua	(2, 3)	Round 8
+2026	sem par no pacote	2026-08-09	Colchagua	Santiago City	(0, 1)	Round 1
+2026	sem par no pacote	2026-07-05	Real San Joaquín	Trasandino	(1, 2)	Round 13
+2026	sem par no pacote	2026-07-04	Provincial Osorno	General Velásquez	(3, 0)	Round 13
+2026	sem par no pacote	2026-06-28	Brujas de Salamanca	Real San Joaquín	(0, 0)	Round 12
+2026	sem par no pacote	2026-06-27	Concón Nacional	Deportes Colina	(1, 1)	Round 12
+2026	sem par no pacote	2026-06-27	Deportes Rengo	Colchagua	(0, 1)	Round 12

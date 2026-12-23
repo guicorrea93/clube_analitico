@@ -1,0 +1,294 @@
+===== arg-3: edições 139 -> 140; clubes 107 -> 120
+  total jogos: 14339 -> 14341
+  total gols: 31869 -> 31884
+  total sem_data: 9 -> 37
+  total fora: 0 -> 0
+  total ncls: 790 -> 821
+  clube SUMIU: Nacional (Asociación Amateurs)
+  clube SUMIU: Sportivo Avellaneda (reservas)
+  clube SUMIU: Villa Acassuso
+  clube NOVO: Albion (Argentina)
+  clube NOVO: Almagro (terceiro time)
+  clube NOVO: Argentino de Quilmes (terceiro time)
+  clube NOVO: Barracas Juniors
+  clube NOVO: Colón
+  clube NOVO: Del Plata
+  clube NOVO: General Mitre
+  clube NOVO: Germinal
+  clube NOVO: Gimnasia de Buenos Aires (reservas)
+  clube NOVO: Independiente (reservas)
+  clube NOVO: Leandro N. Alem (1924)
+  clube NOVO: Nacional de Adrogué
+  clube NOVO: Olivos
+  clube NOVO: Platense (terceiro time)
+  clube NOVO: Rañó
+  clube NOVO: Vélez Sarsfield
+-- por edição (só o que mudou):
+  1903: vice: '' -> 'Lomas Juniors'
+  1904: vice: '' -> 'Alumni (terceiro time)'
+  1907: vice: '' -> 'Gimnasia de Buenos Aires (reservas)'
+  1908: vice: '' -> 'Independiente (reservas)'
+  1910: vice: '' -> 'Argentino de Quilmes (terceiro time)'
+  1911: vice: '' -> 'Olivos'
+  1912 Federación: vice: '' -> 'Vélez Sarsfield'
+  1914 Asociación: vice: '' -> 'Germinal'
+  1916: vice: '' -> 'San Telmo'
+  1917: vice: '' -> 'Almagro'
+  1918: vice: '' -> 'Del Plata'
+  1920 Amateurs: vice: '' -> 'Racing Club (terceiro time)'
+  1920 Asociación: campeao: 'Sportivo Avellaneda (reservas)' -> 'Sportivo Dock Sud'; vice: '' -> 'Huracán (terceiro time)'
+  1921 Amateurs: vice: '' -> 'Rañó'
+  1922 Amateurs: campeao: 'Nacional (Asociación Amateurs)' -> 'Nacional de Adrogué'
+  1923 Amateurs: campeao: 'Villa Acassuso' -> 'Sportivo Acassuso'
+  1924 Amateurs: vice: '' -> 'Platense (terceiro time)'
+  1924 Asociación: campeao: 'Leandro N. Alem' -> 'Leandro N. Alem (1924)'
+  1925 Amateurs: vice: '' -> 'Sportivo Palermo'
+  1929: vice: '' -> 'Libertad (Argentina)'
+  1930: vice: '' -> 'Barracas Juniors'
+  1931: vice: '' -> 'Albion (Argentina)'
+  1933: vice: '' -> 'Excursionistas (terceiro time)'
+  1934: vice: '' -> 'Almagro (terceiro time)'
+  1935: vice: '' -> '25 de Mayo'
+  1936: vice: '' -> 'Boulogne (Argentina)'
+  1937: vice: '' -> 'Los Andes'
+  1938: vice: '' -> 'Sportivo Palermo'
+  1939: vice: '' -> 'Nueva Chicago'
+  1940: vice: '' -> 'Sportivo Alsina'
+  1941: vice: '' -> 'Justo José de Urquiza'
+  1942: vice: '' -> 'Social y Deportivo Liniers'
+  1943: vice: '' -> 'Sportivo Alsina'
+  1944: vice: '' -> 'Argentino de Quilmes'
+  1945: vice: '' -> 'Colegiales'
+  1946: vice: '' -> 'Colegiales'
+  1947: vice: '' -> 'Barracas Central'
+  1948: vice: '' -> 'Sportivo Acassuso'
+  1949: vice: '' -> 'Justo José de Urquiza'
+  1950: vice: '' -> 'Tiro Federal'
+  1951: vice: '' -> 'Central Córdoba de Rosario'
+  1952: vice: '' -> 'Colegiales'
+  1953: vice: '' -> 'Flandria'
+  1954: vice: '' -> 'Colegiales'
+  1955: vice: '' -> 'Tiro Federal'
+  1956: vice: '' -> 'Los Andes'
+  1957: vice: '' -> 'Defensores de Belgrano'
+  1958: vice: '' -> 'Argentino de Quilmes'
+  1959: vice: '' -> 'Argentino de Quilmes'
+  1960: vice: '' -> 'Almirante Brown'
+  1961: vice: '' -> 'Colón'
+  1962: vice: '' -> 'Villa Dálmine'
+  1963: vice: '' -> 'All Boys'
+  1964: vice: '' -> 'Defensores de Cambaceres'
+  1965: vice: '' -> 'Estudiantes de Buenos Aires'
+  1966: vice: '' -> 'General Mitre'
+  1968: vice: '' -> 'Justo José de Urquiza'
+  1969: vice: '' -> 'Central Córdoba de Rosario'
+  1970: vice: '' -> 'Argentino de Quilmes'
+  1971: vice: '' -> 'Tigre'
+  1972: vice: '' -> 'Flandria'
+  1973: vice: '' -> 'Sportivo Dock Sud'
+  1974: vice: '' -> 'Sarmiento'
+  1975: vice: '' -> 'El Porvenir'
+  1976: vice: '' -> 'Argentino de Quilmes'
+  1977: vice: '' -> 'Deportivo Español'
+  1978: vice: '' -> 'Deportivo Morón'
+  1979: vice: '' -> 'Deportivo Morón'
+  1980: vice: '' -> 'Central Córdoba de Rosario'
+  1981: vice: '' -> 'Chacarita Juniors'
+  1982: vice: '' -> 'Defensores Unidos'
+  1983: vice: '' -> 'Almagro'
+  1984: vice: '' -> 'Almagro'
+  1985: vice: '' -> 'Tristán Suárez'
+  1987/88: gols: 593 -> 592; sem_data: 0 -> 8; rebaixados: '' -> 'Berazategui'
+  1988/89: jogos: 262 -> 263; gols: 601 -> 604
+  1990/91: rebaixados: '' -> 'Berazategui'
+  1992/93: sem_data: 0 -> 9
+  1995/96: rebaixados: '' -> 'Defensores de Cambaceres'
+  1997/98: gols: 821 -> 824
+  1998/99: p3: 'Temperley' -> 'Tristán Suárez'; gols: 774 -> 778; rebaixados: '' -> 'Deportivo Laferrere, Sportivo Dock Sud'
+  1999/00: vice: 'Deportivo Italiano' -> 'Sarmiento'; p2: 'Deportivo Italiano' -> 'Sarmiento'; rebaixados: '' -> 'General Lamadrid, Leandro N. Alem'
+  2000/01: vice: 'Sarmiento' -> 'Temperley'; p2: 'Sarmiento' -> 'Temperley'; p3: 'San Telmo' -> 'Sarmiento'; gols: 1015 -> 1014; sem_data: 0 -> 8; rebaixados: '' -> 'Berazategui, Colegiales'
+  2001/02: gols: 1251 -> 1256; rebaixados: '' -> 'Deportivo Merlo, Ituzaingó'
+  2002/03: gols: 976 -> 977; rebaixados: '' -> 'Argentino de Rosario, San Miguel (Argentina)'
+  2003/04: rebaixados: '' -> 'Argentino de Quilmes, Colegiales'
+  2004/05: vice: 'Deportivo Morón' -> 'Platense'; p1: 'Platense' -> 'Tigre'; p2: 'Deportivo Morón' -> 'Platense'; p3: 'Tristán Suárez' -> 'Atlanta'; ncls: 7 -> 21; num_clubes: '7' -> '21'; rebaixados: '' -> 'Argentino de Rosario'
+  2005/06: gols: 917 -> 916; rebaixados: '' -> 'Deportivo Laferrere'
+  2006/07: rebaixados: '' -> 'El Porvenir'
+  2007/08: rebaixados: '' -> 'Defensores de Cambaceres'
+  2008/09: rebaixados: '' -> 'Talleres de Remedios de Escalada'
+  2009/10: sem_data: 0 -> 8; rebaixados: '' -> 'Central Córdoba de Rosario'
+  2010/11: rebaixados: '' -> 'Deportivo Español'
+  2011/12: jogos: 431 -> 432; gols: 912 -> 914; rebaixados: 'General Lamadrid' -> 'Deportivo Italiano, General Lamadrid'
+  2014 Grupo A: campeao: 'Chacarita Juniors' -> ''; vice: 'Estudiantes de Buenos Aires' -> ''
+  2014 Grupo B: campeao: 'Los Andes' -> ''; vice: 'Sportivo Acassuso' -> ''
+  2016: rebaixados: '' -> 'Deportivo Armenio'
+  2016/17: rebaixados: '' -> 'Excursionistas'
+  2017/18: rebaixados: '' -> 'Villa San Carlos'
+  2018/19: rebaixados: '' -> 'Deportivo Español'
+  2019/20: campeao: 'Almirante Brown' -> ''; vice: 'Justo José de Urquiza' -> ''; p2: 'Justo José de Urquiza' -> 'Comunicaciones (Argentina)'; jogos: 277 -> 225; gols: 595 -> 475; sem_data: 5 -> 0
+  2020: edição NOVA {'campeao': 'Almirante Brown', 'vice': '', 'p1': 'Almirante Brown', 'p2': 'Justo José de Urquiza', 'p3': 'Tristán Suárez', 'jogos': 52, 'gols': 120, 'ncls': 18, 'sem_data': 0, 'fora': 0, 'num_clubes': '18', 'rebaixados': ''}
+  2022: vice: 'Colegiales' -> 'Villa San Carlos'; p2: 'Colegiales' -> 'Villa San Carlos'
+  2023: ncls: 18 -> 17; num_clubes: '18' -> '17'; rebaixados: '' -> 'Ituzaingó'
+  2024: vice: 'Argentino de Quilmes' -> 'Los Andes'; p2: 'Argentino de Quilmes' -> 'Los Andes'; p3: 'Deportivo Armenio' -> 'Argentino de Quilmes'; rebaixados: '' -> 'Cañuelas'
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  1987/88: 4 linhas: Atlanta 9º/32J/29p/ -> 8º/32J/30p/; Estudiantes de Buenos Aires 8º/34J/32p/ -> 9º/34J/32p/; Berazategui 14º/30J/25p/ -> 14º/30J/25p/rebaixado; Deportivo Laferrere 15º/30J/25p/ -> 15º/30J/24p/
+  1988/89: 3 linhas: Deportivo Morón 9º/34J/33p/ -> 8º/35J/35p/; Deportivo Merlo 8º/36J/39p/ -> 9º/36J/39p/; Arsenal de Sarandí 15º/33J/25p/ -> 15º/34J/25p/
+  1990/91: 1 linhas: Berazategui 14º/30J/25p/ -> 14º/30J/25p/rebaixado
+  1995/96: 1 linhas: Defensores de Cambaceres 17º/36J/35p/ -> 17º/36J/35p/rebaixado
+  1997/98: 3 linhas: Deportivo Armenio 2º/38J/53p/vice -> 2º/38J/55p/vice; Leandro N. Alem 18º/34J/32p/ -> 17º/34J/32p/; San Telmo 17º/34J/32p/ -> 18º/34J/31p/
+  1998/99: 5 linhas: Tristán Suárez 5º/35J/56p/ -> 3º/36J/59p/; Temperley 3º/40J/70p/ -> 4º/40J/70p/; Brown de Adrogué 4º/36J/56p/ -> 5º/36J/56p/; Sportivo Dock Sud 17º/34J/27p/ -> 17º/34J/27p/rebaixado; Deportivo Laferrere 18º/33J/26p/ -> 18º/34J/26p/rebaixado
+  1999/00: 11 linhas: Sarmiento 9º/40J/60p/ -> 2º/40J/60p/vice; Colegiales 7º/38J/56p/ -> 4º/38J/56p/; Deportivo Italiano 2º/36J/62p/vice -> 5º/36J/62p/; San Telmo 5º/36J/56p/ -> 6º/36J/56p/; Defensores de Belgrano 11º/36J/49p/ -> 7º/36J/49p/; Flandria 4º/35J/53p/ -> 8º/35J/53p/ ...
+  2000/01: 13 linhas: Defensores de Belgrano 1º/44J/77p/campeao -> 1º/44J/78p/campeao; Temperley 5º/44J/70p/ -> 2º/44J/70p/vice; Sarmiento 2º/40J/73p/vice -> 3º/40J/73p/; San Telmo 3º/40J/70p/ -> 4º/40J/70p/; Deportivo Italiano 7º/40J/62p/ -> 5º/40J/62p/; Deportivo Español 10º/40J/58p/ -> 6º/40J/58p/ ...
+  2001/02: 10 linhas: Brown de Adrogué 6º/48J/76p/ -> 4º/48J/76p/; Deportivo Italiano 5º/45J/76p/ -> 5º/46J/79p/; Deportivo Armenio 7º/46J/68p/ -> 6º/46J/68p/; Almirante Brown 4º/44J/72p/ -> 7º/44J/72p/; Flandria 11º/44J/60p/ -> 10º/44J/60p/; Temperley 10º/42J/61p/ -> 11º/42J/61p/ ...
+  2002/03: 4 linhas: All Boys 4º/41J/70p/ -> 4º/42J/73p/; Deportivo Laferrere 5º/37J/59p/ -> 5º/38J/59p/; Argentino de Rosario 19º/34J/35p/ -> 19º/34J/35p/rebaixado; San Miguel (Argentina) 22º/34J/29p/ -> 22º/34J/29p/rebaixado
+  2003/04: 2 linhas: Colegiales 16º/42J/48p/ -> 16º/42J/48p/rebaixado; Argentino de Quilmes 22º/42J/26p/ -> 22º/42J/26p/rebaixado
+  2004/05: 21 linhas: Tigre Noneº/NoneJ/Nonep/None -> 1º/40J/93p/campeao; Platense 1º/4J/7p/ -> 2º/44J/80p/vice; Atlanta 7º/2J/1p/ -> 3º/42J/68p/; Deportivo Italiano 6º/4J/4p/ -> 4º/44J/69p/; Los Andes 4º/2J/1p/ -> 5º/42J/65p/; Tristán Suárez 3º/6J/11p/ -> 6º/46J/73p/ ...
+  2005/06: 5 linhas: Central Córdoba de Rosario 7º/37J/58p/ -> 6º/37J/58p/; Deportivo Armenio 8º/35J/52p/ -> 7º/35J/52p/; Estudiantes de Buenos Aires 9º/36J/52p/ -> 8º/36J/52p/; Talleres de Remedios de Escalada 6º/36J/57p/ -> 9º/36J/54p/; Deportivo Laferrere 20º/34J/31p/ -> 20º/34J/31p/rebaixado
+  2006/07: 1 linhas: El Porvenir 22º/42J/40p/ -> 22º/42J/40p/rebaixado
+  2007/08: 1 linhas: Defensores de Cambaceres 21º/40J/26p/ -> 21º/40J/26p/rebaixado
+  2008/09: 1 linhas: Talleres de Remedios de Escalada 13º/40J/49p/ -> 13º/40J/49p/rebaixado
+  2009/10: 1 linhas: Central Córdoba de Rosario 21º/40J/30p/ -> 21º/40J/30p/rebaixado
+  2010/11: 1 linhas: Deportivo Español 21º/42J/35p/ -> 21º/42J/35p/rebaixado
+  2011/12: 4 linhas: Nueva Chicago 5º/44J/78p/ -> 4º/45J/81p/; Brown de Adrogué 4º/41J/69p/ -> 5º/41J/69p/; Sportivo Acassuso 9º/44J/65p/ -> 9º/45J/65p/; Deportivo Italiano 16º/40J/46p/ -> 16º/40J/46p/rebaixado
+  2014 Grupo A: 2 linhas: Chacarita Juniors 1º/20J/42p/campeao -> 1º/20J/42p/; Estudiantes de Buenos Aires 2º/20J/41p/vice -> 2º/20J/41p/
+  2014 Grupo B: 2 linhas: Los Andes 1º/20J/41p/campeao -> 1º/20J/41p/; Sportivo Acassuso 2º/21J/37p/vice -> 2º/21J/37p/
+  2016: 1 linhas: Deportivo Armenio 20º/19J/16p/ -> 20º/19J/16p/rebaixado
+  2016/17: 1 linhas: Excursionistas 19º/36J/31p/ -> 19º/36J/31p/rebaixado
+  2017/18: 1 linhas: Villa San Carlos 16º/34J/38p/ -> 16º/34J/38p/rebaixado
+  2018/19: 1 linhas: Deportivo Español 19º/38J/31p/ -> 19º/38J/31p/rebaixado
+  2019/20: 18 linhas: Almirante Brown 1º/30J/55p/campeao -> 1º/25J/45p/; Comunicaciones (Argentina) 5º/32J/52p/ -> 2º/25J/45p/; Tristán Suárez 3º/33J/58p/ -> 3º/25J/43p/; Villa San Carlos 4º/31J/50p/ -> 4º/25J/43p/; Justo José de Urquiza 2º/31J/52p/vice -> 5º/25J/43p/; Sportivo Acassuso 6º/31J/41p/ -> 6º/25J/38p/ ...
+  2020: 18 linhas: Almirante Brown Noneº/NoneJ/Nonep/None -> 1º/5J/10p/campeao; Justo José de Urquiza Noneº/NoneJ/Nonep/None -> 2º/6J/9p/; Tristán Suárez Noneº/NoneJ/Nonep/None -> 3º/8J/15p/; Villa San Carlos Noneº/NoneJ/Nonep/None -> 4º/6J/7p/; Comunicaciones (Argentina) Noneº/NoneJ/Nonep/None -> 5º/7J/7p/; Sportivo Acassuso Noneº/NoneJ/Nonep/None -> 6º/6J/3p/ ...
+  2022: 8 linhas: Villa San Carlos 6º/37J/58p/ -> 2º/37J/58p/vice; Comunicaciones (Argentina) 5º/33J/50p/ -> 4º/33J/50p/; Fénix (Argentina) 9º/34J/44p/ -> 5º/34J/44p/; Sportivo Acassuso 10º/34J/44p/ -> 6º/34J/44p/; Colegiales 2º/33J/62p/vice -> 7º/33J/62p/; Ituzaingó 4º/33J/52p/ -> 8º/33J/52p/ ...
+  2023: 3 linhas: San Miguel (Argentina) 2º/39J/68p/vice -> 2º/38J/67p/vice; Ituzaingó 17º/32J/29p/ -> 17º/32J/29p/rebaixado; Douglas Haig 18º/1J/1p/ -> Noneº/NoneJ/Nonep/None
+  2024: 4 linhas: Los Andes 4º/48J/74p/ -> 2º/48J/74p/vice; Argentino de Quilmes 2º/48J/93p/vice -> 3º/48J/93p/; Deportivo Armenio 3º/46J/87p/ -> 4º/46J/87p/; Cañuelas 22º/42J/37p/ -> 22º/42J/37p/rebaixado
+-- jogos: só em 5a2fdd07 53, só no atual 55
+  SAIU: 2019/20 | Desempate do 3º acesso (contra o Federal A) | 2021-02-04 San Telmo 0-0 Deportivo Madryn
+  SAIU: 2019/20 | Reducido | 2019-12-06 Argentino de Quilmes 3-1 Colegiales
+  SAIU: 2019/20 | Reducido | 2019-12-19 Argentino de Quilmes 0-0 Flandria
+  SAIU: 2019/20 | Reducido | 2019-12-28 Argentino de Quilmes 2-1 Sacachispas (Argentina)
+  SAIU: 2019/20 | Reducido | 2021-01-05 Colegiales 0-0 Flandria
+  SAIU: 2019/20 | Reducido | 2019-12-13 Colegiales 2-2 UAI Urquiza
+  SAIU: 2019/20 | Reducido | 2019-12-21 Defensores Unidos 2-2 Deportivo Armenio
+  SAIU: 2019/20 | Reducido | 2021-01-04 Defensores Unidos 2-2 San Miguel (Argentina)
+  SAIU: 2019/20 | Reducido | 2019-12-12 Deportivo Armenio 1-1 San Miguel (Argentina)
+  SAIU: 2019/20 | Reducido | 2019-12-28 Deportivo Armenio 1-2 Talleres de Remedios de Escalada
+  SAIU: 2019/20 | Reducido | 2019-12-06 Flandria 1-1 Los Andes
+  SAIU: 2019/20 | Reducido | 2019-12-13 Flandria 2-0 Sacachispas (Argentina)
+  SAIU: 2019/20 | Reducido | 2019-12-27 Flandria 0-1 UAI Urquiza
+  SAIU: 2019/20 | Reducido | 2019-12-06 Fénix (Argentina) 2-0 Defensores Unidos
+  SAIU: 2019/20 | Reducido | 2021-01-04 Fénix (Argentina) 1-1 Deportivo Armenio
+  SAIU: 2019/20 | Reducido | 2019-12-21 Fénix (Argentina) 1-2 Talleres de Remedios de Escalada
+  SAIU: 2019/20 | Reducido | 2019-12-12 Los Andes 1-1 Argentino de Quilmes
+  SAIU: 2019/20 | Reducido | 2019-12-29 Los Andes 2-0 Colegiales
+  SAIU: 2019/20 | Reducido | 2019-12-20 Sacachispas (Argentina) 2-1 Colegiales
+  SAIU: 2019/20 | Reducido | 2021-01-05 Sacachispas (Argentina) 2-0 Los Andes
+  SAIU: 2019/20 | Reducido | 2019-12-06 Sacachispas (Argentina) 1-1 UAI Urquiza
+  SAIU: 2019/20 | Reducido | 2019-12-29 San Miguel (Argentina) 2-1 Fénix (Argentina)
+  SAIU: 2019/20 | Reducido | 2019-12-19 San Miguel (Argentina) 0-0 San Telmo
+  SAIU: 2019/20 | Reducido | 2019-12-05 San Miguel (Argentina) 0-0 Talleres de Remedios de Escalada
+  SAIU: 2019/20 | Reducido | 2019-12-29 San Telmo 4-1 Defensores Unidos
+  SAIU: 2019/20 | Reducido | 2019-12-04 San Telmo 0-2 Deportivo Armenio
+  SAIU: 2019/20 | Reducido | 2019-12-11 San Telmo 2-1 Fénix (Argentina)
+  SAIU: 2019/20 | Reducido | 2019-12-11 Talleres de Remedios de Escalada 1-1 Defensores Unidos
+  SAIU: 2019/20 | Reducido | 2021-01-04 Talleres de Remedios de Escalada 2-3 San Telmo
+  SAIU: 2019/20 | Reducido | 2021-01-05 UAI Urquiza 3-3 Argentino de Quilmes
+  SAIU: 2019/20 | Reducido | 2019-12-20 UAI Urquiza 0-2 Los Andes
+  SAIU: 2019/20 | Reducido: final | 2021-01-25 Tristán Suárez 1-0 San Telmo
+  SAIU: 2019/20 | Reducido: quartas de final | 2021-01-12 Comunicaciones (Argentina) 2-0 Sportivo Acassuso
+  SAIU: 2019/20 | Reducido: quartas de final | 2021-01-12 Tristán Suárez 1-1 Argentino de Quilmes
+  SAIU: 2019/20 | Reducido: quartas de final | 2021-01-12 Villa San Carlos 2-4 San Telmo
+  SAIU: 2019/20 | Reducido: semifinal | 2021-01-18 Justo José de Urquiza 0-4 San Telmo
+  SAIU: 2019/20 | Reducido: semifinal | 2021-01-18 Tristán Suárez 1-0 Comunicaciones (Argentina)
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-19 Almirante Brown 2-0 Comunicaciones (Argentina)
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-27 Almirante Brown 2-1 Sportivo Acassuso
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-04 Almirante Brown 0-0 Tristán Suárez
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-05 Comunicaciones (Argentina) 1-3 Justo José de Urquiza
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-13 Comunicaciones (Argentina) 0-0 Sportivo Acassuso
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-27 Comunicaciones (Argentina) 2-1 Villa San Carlos
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-14 Justo José de Urquiza 1-3 Almirante Brown
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-27 Justo José de Urquiza 1-0 Tristán Suárez
+  SAIU: 2019/20 | Transición: 1º acesso | 2021-01-03 Sportivo Acassuso 0-1 Justo José de Urquiza
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-19 Sportivo Acassuso 0-0 Tristán Suárez
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-06 Sportivo Acassuso 0-0 Villa San Carlos
+  SAIU: 2019/20 | Transición: 1º acesso | 2021-01-03 Tristán Suárez 2-0 Comunicaciones (Argentina)
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-12 Tristán Suárez 2-1 Villa San Carlos
+  SAIU: 2019/20 | Transición: 1º acesso | 2021-01-03 Villa San Carlos 3-0 Almirante Brown
+  SAIU: 2019/20 | Transición: 1º acesso | 2019-12-19 Villa San Carlos 2-1 Justo José de Urquiza
+  SAIU: 2023 | Desempate do 3º acesso | 2023-12-12 Douglas Haig 0-0 San Miguel (Argentina)
+  ENTROU: 1988/89 | Fase única | 1988-12-17 Deportivo Morón 3-0 Arsenal de Sarandí
+  ENTROU: 2011/12 | Fase única | 2012-03-14 Nueva Chicago 2-0 Sportivo Acassuso
+  ENTROU: 2020 | Desempate do 3º acesso (contra o Federal A) | 2021-02-04 San Telmo 0-0 Deportivo Madryn
+  ENTROU: 2020 | Reducido | 2020-12-06 Argentino de Quilmes 3-1 Colegiales
+  ENTROU: 2020 | Reducido | 2020-12-19 Argentino de Quilmes 0-0 Flandria
+  ENTROU: 2020 | Reducido | 2020-12-28 Argentino de Quilmes 2-1 Sacachispas (Argentina)
+  ENTROU: 2020 | Reducido | 2021-01-05 Colegiales 0-0 Flandria
+  ENTROU: 2020 | Reducido | 2020-12-13 Colegiales 2-2 UAI Urquiza
+  ENTROU: 2020 | Reducido | 2020-12-21 Defensores Unidos 2-2 Deportivo Armenio
+  ENTROU: 2020 | Reducido | 2021-01-04 Defensores Unidos 2-2 San Miguel (Argentina)
+  ENTROU: 2020 | Reducido | 2020-12-12 Deportivo Armenio 1-1 San Miguel (Argentina)
+  ENTROU: 2020 | Reducido | 2020-12-28 Deportivo Armenio 1-2 Talleres de Remedios de Escalada
+  ENTROU: 2020 | Reducido | 2020-12-06 Flandria 1-1 Los Andes
+  ENTROU: 2020 | Reducido | 2020-12-13 Flandria 2-0 Sacachispas (Argentina)
+  ENTROU: 2020 | Reducido | 2020-12-27 Flandria 0-1 UAI Urquiza
+  ENTROU: 2020 | Reducido | 2020-12-06 Fénix (Argentina) 2-0 Defensores Unidos
+  ENTROU: 2020 | Reducido | 2021-01-04 Fénix (Argentina) 1-1 Deportivo Armenio
+  ENTROU: 2020 | Reducido | 2020-12-21 Fénix (Argentina) 1-2 Talleres de Remedios de Escalada
+  ENTROU: 2020 | Reducido | 2020-12-12 Los Andes 1-1 Argentino de Quilmes
+  ENTROU: 2020 | Reducido | 2020-12-29 Los Andes 2-0 Colegiales
+  ENTROU: 2020 | Reducido | 2020-12-20 Sacachispas (Argentina) 2-1 Colegiales
+  ENTROU: 2020 | Reducido | 2021-01-05 Sacachispas (Argentina) 2-0 Los Andes
+  ENTROU: 2020 | Reducido | 2020-12-06 Sacachispas (Argentina) 1-1 UAI Urquiza
+  ENTROU: 2020 | Reducido | 2020-12-29 San Miguel (Argentina) 2-1 Fénix (Argentina)
+  ENTROU: 2020 | Reducido | 2020-12-19 San Miguel (Argentina) 0-0 San Telmo
+  ENTROU: 2020 | Reducido | 2020-12-05 San Miguel (Argentina) 0-0 Talleres de Remedios de Escalada
+  ENTROU: 2020 | Reducido | 2020-12-29 San Telmo 4-1 Defensores Unidos
+  ENTROU: 2020 | Reducido | 2020-12-04 San Telmo 0-2 Deportivo Armenio
+  ENTROU: 2020 | Reducido | 2020-12-11 San Telmo 2-1 Fénix (Argentina)
+  ENTROU: 2020 | Reducido | 2020-12-11 Talleres de Remedios de Escalada 1-1 Defensores Unidos
+  ENTROU: 2020 | Reducido | 2021-01-04 Talleres de Remedios de Escalada 2-3 San Telmo
+  ENTROU: 2020 | Reducido | 2021-01-05 UAI Urquiza 3-3 Argentino de Quilmes
+  ENTROU: 2020 | Reducido | 2020-12-20 UAI Urquiza 0-2 Los Andes
+  ENTROU: 2020 | Reducido: final | 2021-01-25 Tristán Suárez 1-0 San Telmo
+  ENTROU: 2020 | Reducido: quartas de final | 2021-01-12 Comunicaciones (Argentina) 2-0 Sportivo Acassuso
+  ENTROU: 2020 | Reducido: quartas de final | 2021-01-12 Tristán Suárez 1-1 Argentino de Quilmes
+  ENTROU: 2020 | Reducido: quartas de final | 2021-01-12 Villa San Carlos 2-4 San Telmo
+  ENTROU: 2020 | Reducido: semifinal | 2021-01-18 Justo José de Urquiza 0-4 San Telmo
+  ENTROU: 2020 | Reducido: semifinal | 2021-01-18 Tristán Suárez 1-0 Comunicaciones (Argentina)
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-19 Almirante Brown 2-0 Comunicaciones (Argentina)
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-27 Almirante Brown 2-1 Sportivo Acassuso
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-04 Almirante Brown 0-0 Tristán Suárez
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-05 Comunicaciones (Argentina) 1-3 Justo José de Urquiza
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-13 Comunicaciones (Argentina) 0-0 Sportivo Acassuso
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-27 Comunicaciones (Argentina) 2-1 Villa San Carlos
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-14 Justo José de Urquiza 1-3 Almirante Brown
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-27 Justo José de Urquiza 1-0 Tristán Suárez
+  ENTROU: 2020 | Transición: 1º acesso | 2021-01-03 Sportivo Acassuso 0-1 Justo José de Urquiza
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-19 Sportivo Acassuso 0-0 Tristán Suárez
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-06 Sportivo Acassuso 0-0 Villa San Carlos
+  ENTROU: 2020 | Transición: 1º acesso | 2021-01-03 Tristán Suárez 2-0 Comunicaciones (Argentina)
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-12 Tristán Suárez 2-1 Villa San Carlos
+  ENTROU: 2020 | Transición: 1º acesso | 2021-01-03 Villa San Carlos 3-0 Almirante Brown
+  ENTROU: 2020 | Transición: 1º acesso | 2020-12-19 Villa San Carlos 2-1 Justo José de Urquiza
+  ENTROU: 2023 | Desempate do 3º acesso (contra o Federal A) | 2023-12-12 Douglas Haig 0-0 San Miguel (Argentina)
+-- placares mudados: 7
+  PLACAR: 1987/88 | Primeira fase | 1988-01-23 Deportivo Laferrere 1-1 -> 0-1 awd Atlanta
+  PLACAR: 1997/98 | Apertura | 1997-10-11 Deportivo Armenio 0-0 -> 3-0 San Telmo
+  PLACAR: 1998/99 | Apertura | 1998-10-24 Tristán Suárez - abd -> 3-1 Deportivo Laferrere
+  PLACAR: 2000/01 | Fase única | 2000-08-05 Defensores de Belgrano 0-1 -> 0-0 Deportivo Morón
+  PLACAR: 2001/02 | Fase única | 2002-03-02 Sarmiento - awd -> 0-5 Deportivo Italiano
+  PLACAR: 2002/03 | Apertura | 2002-09-15 Deportivo Laferrere - abd -> 0-1 All Boys
+  PLACAR: 2005/06 | Fase única | 2006-02-11 San Telmo 0-1 awd -> - awd Talleres de Remedios de Escalada
+-- datas mudadas: 121 em 8 edições
+  1987/88 (8): 1987-12-12->- All Boys x Argentino de Rosario; 1987-12-12->- Berazategui x Deportivo Morón; 1987-12-12->- Deportivo Merlo x Deportivo Laferrere; 1987-12-12->- Estudiantes de Buenos Aires x Almagro; 1987-12-12->- Nueva Chicago x Arsenal de Sarandí; 1987-12-12->- San Miguel (Argentina) x El Porvenir; 1987-12-12->- Talleres de Remedios de Escalada x Defensores de Belgrano; 1987-12-12->- Villa Dálmine x Atlanta
+  1992/93 (9): 1992-12-12->- All Boys x Atlanta; 1992-12-12->- Almagro x Argentino de Rosario; 1992-12-12->- Defensores de Belgrano x Defensores de Cambaceres; 1992-12-12->- Deportivo Armenio x Comunicaciones (Argentina); 1992-12-12->- Los Andes x Chacarita Juniors; 1992-12-12->- San Miguel (Argentina) x Luján; 1992-12-12->- Sarmiento x Deportivo Merlo; 1992-12-12->- Sportivo Dock Sud x El Porvenir; 1992-12-12->- Tigre x Estudiantes de Buenos Aires
+  1997/98 (12): 1997-08-22->1998-08-22 Argentino de Rosario x Tigre; 1997-08-15->1998-08-15 Tigre x Argentino de Rosario; 1997-07-26->1998-07-26 Argentino de Quilmes x Tigre; 1997-08-01->1998-08-01 Argentino de Rosario x Berazategui; 1997-07-26->1998-07-26 Berazategui x Argentino de Rosario; 1997-08-04->1998-08-04 Defensores de Belgrano x Talleres de Remedios de Escalada; 1997-07-26->1998-07-26 Talleres de Remedios de Escalada x Defensores de Belgrano; 1997-08-01->1998-08-01 Tigre x Argentino de Quilmes; 1997-08-12->1998-08-12 Argentino de Rosario x Deportivo Armenio; 1997-08-08->1998-08-08 Defensores de Belgrano x Tigre; 1997-08-08->1998-08-08 Deportivo Armenio x Argentino de Rosario; 1997-08-12->1998-08-12 Tigre x Defensores de Belgrano
+  1998/99 (1): 1998-09-26->1998-09-29 Temperley x Deportivo Laferrere
+  2000/01 (8): 2000-09-12->- Berazategui x Almirante Brown; 2000-09-12->- Deportivo Armenio x Defensores de Belgrano; 2000-09-12->- Deportivo Español x Talleres de Remedios de Escalada; 2000-09-12->- Deportivo Italiano x Colegiales; 2000-09-12->- Deportivo Morón x Brown de Adrogué; 2000-09-12->- Flandria x Argentino de Quilmes; 2000-09-12->- San Telmo x Tristán Suárez; 2000-09-12->- Temperley x Deportivo Merlo
+  2009/10 (8): 2010-04-28->- Almagro x Deportivo Español; 2010-04-28->- Brown de Adrogué x Colegiales; 2010-04-27->- Deportivo Armenio x Estudiantes de Buenos Aires; 2010-04-28->- Flandria x Almirante Brown; 2010-04-27->- Los Andes x Atlanta; 2010-04-27->- Nueva Chicago x Temperley; 2010-04-27->- San Telmo x Central Córdoba de Rosario; 2010-04-28->- Sportivo Acassuso x Sarmiento
+  2017/18 (4): 2018-06-05->2018-05-05 Atlanta x Tristán Suárez; 2018-06-05->2018-05-05 Defensores de Belgrano x Barracas Central; 2018-06-06->2018-05-06 Estudiantes de Buenos Aires x Talleres de Remedios de Escalada; 2018-06-06->2018-05-06 Sportivo Acassuso x UAI Urquiza
+  2019/20 (71): 2021-02-25->2020-02-25 Almirante Brown x Deportivo Armenio; 2021-03-08->2020-03-08 Almirante Brown x Flandria; 2021-02-08->2020-02-08 Almirante Brown x Sacachispas (Argentina); 2021-02-09->2020-02-09 Argentino de Quilmes x Los Andes; 2021-02-22->2020-02-22 Argentino de Quilmes x San Miguel (Argentina); 2021-01-25->2020-01-25 Argentino de Quilmes x San Telmo; 2021-03-08->2020-03-08 Argentino de Quilmes x Villa San Carlos; 2021-02-01->2020-02-01 Colegiales x Almirante Brown; 2021-03-14->2020-03-14 Colegiales x Deportivo Armenio; 2021-02-16->2020-02-16 Colegiales x Sacachispas (Argentina); 2021-03-01->2020-03-01 Colegiales x Tristán Suárez; -->2020-02-29 Comunicaciones (Argentina) x Argentino de Quilmes ...
+-- artilheiros: saiu [] entrou [('2005/06', 'Daniel Vega', '22'), ('2008/09', 'Luciano Lo Bianco', '20'), ('2009/10', 'Luciano Lo Bianco', '19')]
+-- varreduras no pacote atual (NOVO = não havia em 5a2fdd07):
+  clube com 2+ jogos no mesmo dia: 1 casos em 1 edições: 2007/08 (1)
+  [5a2fdd07] clube com 2+ jogos no mesmo dia: 51 casos em 7 edições: 1987/88 (14), 1992/93 (18), 1998/99 (2), 2000/01 (5), 2007/08 (1), 2009/10 (8), 2019/20 (3)
+  [sumiu desde 5a2fdd07] jogo repetido (mesmo dia, mesmos clubes): 1998/99 1998-09-26 Deportivo Laferrere x Temperley
+  [sumiu desde 5a2fdd07] 1º da classificação != campeão da edição: 2004/05 1º Platense campeão Tigre

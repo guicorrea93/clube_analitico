@@ -1,0 +1,36 @@
+===== par-copa: edições 7 -> 7; clubes 110 -> 111
+  total jogos: 296 -> 296
+  total gols: 875 -> 875
+  total sem_data: 0 -> 0
+  total fora: 0 -> 0
+  total ncls: 287 -> 289
+  clube NOVO: General Caballero de Campo Grande
+-- por edição (só o que mudou):
+  2018: ncls: 47 -> 48; num_clubes: '47' -> '48'
+  2022: ncls: 50 -> 51; num_clubes: '50' -> '51'
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  2018: 6 linhas: General Caballero 16º/4J/3p/ -> 16º/3J/3p/; General Caballero de Campo Grande Noneº/NoneJ/Nonep/None -> 44º/1J/0p/; Deportivo Humaitá 44º/1J/0p/ -> 45º/1J/0p/; Deportivo Recoleta 45º/1J/0p/ -> 46º/1J/0p/; Independiente de Campo Grande 46º/1J/0p/ -> 47º/1J/0p/; Deportivo Alto Paraguay 47º/1J/0p/ -> 48º/1J/0p/
+  2019: 2 linhas: General Caballero de Campo Grande Noneº/NoneJ/Nonep/None -> 31º/2J/1p/; General Caballero 31º/2J/1p/ -> Noneº/NoneJ/Nonep/None
+  2021: 2 linhas: General Caballero de Campo Grande Noneº/NoneJ/Nonep/None -> 46º/1J/0p/; General Caballero 46º/1J/0p/ -> Noneº/NoneJ/Nonep/None
+  2022: 18 linhas: Sportivo Iteño 12º/3J/6p/ -> 11º/3J/6p/; General Caballero 11º/4J/7p/ -> 12º/3J/6p/; General Caballero de Campo Grande Noneº/NoneJ/Nonep/None -> 36º/1J/1p/; Independiente de Campo Grande 36º/1J/0p/ -> 37º/1J/0p/; Pastoreo 37º/1J/0p/ -> 38º/1J/0p/; Deportivo Recoleta 38º/1J/0p/ -> 39º/1J/0p/ ...
+  2023: 2 linhas: General Caballero JLM Noneº/NoneJ/Nonep/None -> 24º/1J/0p/; General Caballero 24º/1J/0p/ -> Noneº/NoneJ/Nonep/None
+-- jogos: só em 8c2778dd 6, só no atual 6
+  SAIU: 2018 | Primeira fase | 2018-08-28 General Caballero 0-3 3 de Febrero
+  SAIU: 2019 | Primeira fase | 2019-06-11 19 de Marzo 1-1 General Caballero
+  SAIU: 2019 | Segunda fase | 2019-08-15 Sol de América 4-1 General Caballero
+  SAIU: 2021 | Primeira fase | 2021-08-05 Sport Sastreño 1-0 General Caballero
+  SAIU: 2022 | Segunda fase | 2022-07-13 General Caballero 0-0 Sportivo Luqueño
+  SAIU: 2023 | Dezesseis-avos de final | 2023-08-10 Deportivo Santaní 1-0 General Caballero
+  ENTROU: 2018 | Primeira fase | 2018-08-28 General Caballero de Campo Grande 0-3 3 de Febrero
+  ENTROU: 2019 | Primeira fase | 2019-06-11 19 de Marzo 1-1 General Caballero de Campo Grande
+  ENTROU: 2019 | Segunda fase | 2019-08-15 Sol de América 4-1 General Caballero de Campo Grande
+  ENTROU: 2021 | Primeira fase | 2021-08-05 Sport Sastreño 1-0 General Caballero de Campo Grande
+  ENTROU: 2022 | Segunda fase | 2022-07-13 General Caballero de Campo Grande 0-0 Sportivo Luqueño
+  ENTROU: 2023 | Dezesseis-avos de final | 2023-08-10 Deportivo Santaní 1-0 General Caballero JLM
+-- placares mudados: 0
+-- datas mudadas: 2 em 1 edições
+  2022 (2): 2022-07-13->2022-07-14 1° de Marzo (FDM) x Fernando de la Mora; 2022-07-13->2022-07-14 Olimpia de Itá x Sportivo San Lorenzo
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 

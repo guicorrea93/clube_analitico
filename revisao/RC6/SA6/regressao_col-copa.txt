@@ -1,0 +1,16 @@
+===== col-copa: edições 21 -> 21; clubes 57 -> 57
+  total jogos: 2441 -> 2441
+  total gols: 6037 -> 6037
+  total sem_data: 48 -> 48
+  total fora: 0 -> 0
+  total ncls: 654 -> 654
+-- por edição (só o que mudou):
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+-- jogos: só em 8c2778dd 0, só no atual 0
+-- placares mudados: 0
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  jogo repetido (mesmo dia, mesmos clubes): 2011 2011-07-13 Real Santander x Águilas Doradas
+  clube com 2+ jogos no mesmo dia: 28 casos em 4 edições: 2011 (2), 2012 (12), 2013 (12), 2014 (2)
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 28 casos em 4 edições: 2011 (2), 2012 (12), 2013 (12), 2014 (2)

@@ -1,0 +1,25 @@
+RC6 / SA6 — regressões 8c2778dd (pacote reconferido em 16/12) x pacote atual (23/12/2026)
+Scripts: regressao.py (por competição: regressao_<slug>.txt), renomes.py, nomes_fonte.py, locais_wiki.py, col1_*.py, chi1_1985.py
+
+chi-1: 22.586 jogos (igual); 9 placares (CH-007 1985: 4; CH-013 1986-1990: 5); 1 mando (1985 Audax 1-5 Palestino, CH-007);
+  18 datas novas do ogol (CH-028); classificação 1986 e 1988 (troca de posição entre clubes com os mesmos pontos, pelos
+  placares do CH-013). "Data fora da temporada" NOVO em 1974 (1975-01-19, data nova do ogol; 1974 já tinha 70 jogos em 1975)
+  e 1988 (só mudou o placar). Nada sem explicação.
+col-1: 23.528 -> 23.544 jogos: +14 em 1966 (CO-004), +1 em 1953 e +1 em 2005 Finalización (CO-022); 6 jogos de 1972 trocam
+  de fase para "Triangular de desempate do Finalización" (CO-022); 2 placares (1977 e 1979, CO-015); 1.562 datas novas e
+  1.296 rodadas novas, nenhuma data trocada (CO-020); classificação 1953, 1966 e 2005 Finalización (pelos jogos novos);
+  clubes.csv: só intervalos de nomes_fonte. Nada sem explicação.
+per-1: Deportivo UPAO (2000) e Coopsol (2001-2002) viram Coopsol Trujillo (decisão de 23/12, 2c8553c8): renome puro
+  (partidas, classificação e 23.573 gols iguais com o mapa); +1 jogo 1999 Apertura Juan Aurich 2-0 Alianza Atlético (PE-017).
+ven-1: só o artilheiro de 2023 (Luifer Hernández 18 -> 17, VEN1-007).
+chi-copa: General Velásquez de Puchuncaví separado (4 jogos de 2010; 2c8553c8); 2010 com 79 clubes; nomes_fonte "wikipedia:"
+  (b3df63f7). Os 2 jogos da fase preliminar de 2010 (x Acad. Samuel Reyes, Curicó) ficam no General Velásquez de San Vicente.
+par-copa: General Caballero de Campo Grande (Luque) separado em 5 jogos (2018-2022) e o de 2023 vai ao JLM; 2 datas
+  13/07/2022 -> 14/07/2022 (2c8553c8). Classificação 2018, 2019, 2021, 2022, 2023 reordenada por isso.
+col-copa: só nomes_fonte e estádio de 32 jogos da Wikipédia (16 de 2011 e 16 de 2012; o recado fala em 16) — sem cidade nem
+  hora: SA6-N01.
+ecu-copa: só nomes_fonte. ven-copa: nomes_fonte (b3df63f7) e Academia Rey -> Barquisimeto SC, TFC Maracaibo -> Titanes FC
+  (1cc43352, recado da ven-2 de 16/12; renome puro).
+arg-copa, uru-copa: idênticos byte a byte a 8c2778dd. No commit b3df63f7, também idênticos: par-copa, arg-copa-liga,
+  arg-supercopa, arg-copa-campeonato, col-supercopa, bol-torneo-play-off, per-torneo-inca, per-copa-bicentenario.
+nomes_fonte (chi/col/ecu/ven/par-copa): todo clube-ano com jogo de uma fonte tem nome dessa fonte cobrindo o ano (0 faltas).

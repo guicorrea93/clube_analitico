@@ -1,0 +1,77 @@
+ok  1952 | pacote: Palestino / Rangers de Talca | en: Palestino / Rangers | pt: Palestino / Rangers | es: Palestino / Rangers
+ok  1953 | pacote: Soinca Bata / América de Rancagua | en: Thomas Bata / América | pt: Thomas Bata / América | es: Thomas Bata / América
+DIF 1954 | pacote: O'Higgins / América de Rancagua | en: O'Higgins Braden / América  <== C | pt: O'Higgins Braden / América  <== C | es: O'Higgins Braden / América  <== C
+ok  1955 | pacote: San Luis de Quillota / Unión La Calera | en: San Luis / Unión La Calera | pt: San Luis / Unión La Calera | es: San Luis / Unión La Calera
+ok  1956 | pacote: Universidad Católica / Deportes La Serena | en: Universidad Católica / Deportes La Serena | pt: Universidad Católica / Deportes La Serena | es: Universidad Católica / Deportes La Serena
+ok  1957 | pacote: Deportes La Serena / Santiago Morning | en: Deportes La Serena / Santiago Morning | pt: Deportes La Serena / Santiago Morning | es: Deportes La Serena / Santiago Morning
+ok  1958 | pacote: San Luis de Quillota / Santiago Morning | en: San Luis / Santiago Morning | pt: San Luis / Santiago Morning | es: San Luis / Santiago Morning
+ok  1959 | pacote: Santiago Morning / Green Cross de Santiago | en: Santiago Morning / Green Cross | pt: Santiago Morning / Green Cross | es: Santiago Morning / Green Cross
+ok  1960 | pacote: Green Cross de Santiago / Deportes La Serena | en: Green Cross / Deportes La Serena | pt: Green Cross / Deportes La Serena | es: Green Cross / Deportes La Serena
+ok  1961 | pacote: Unión La Calera / Unión San Felipe | en: Unión La Calera / Unión San Felipe | pt: Unión La Calera / Unión San Felipe | es: Unión La Calera / Unión San Felipe
+ok  1962 | pacote: Coquimbo Unido / San Antonio Unido | en: Coquimbo Unido / San Antonio Unido | pt: Coquimbo Unido / San Antonio Unido | es: Coquimbo Unido / San Antonio Unido
+ok  1963 | pacote: Green Cross de Santiago / Trasandino | en: Green Cross / Trasandino | pt: Green Cross / Trasandino | es: Green Cross / Trasandino
+ok  1964 | pacote: O'Higgins / Deportes Linares | en: O'Higgins / Lister Rossel | pt: O'Higgins / Lister Rossel | es: O'Higgins / Lister Rossel
+ok  1965 | pacote: Ferrobádminton / Huachipato | en: Ferrobadminton / Huachipato | pt: Ferrobádminton / Huachipato | es: Ferrobádminton / Huachipato
+ok  1966 | pacote: Huachipato / Coquimbo Unido | en: Huachipato / Coquimbo Unido | pt: Huachipato / Coquimbo Unido | es: Huachipato / Coquimbo Unido
+ok  1967 | pacote: Deportes Concepción / Lota Schwager | en: Deportes Concepción / Lota Schwager | pt: Deportes Concepción / Lota Schwager | es: Deportes Concepción / Lota Schwager
+ok  1968 | pacote: Deportes Antofagasta / San Luis de Quillota | en: Antofagasta Portuario / San Luis | pt: Antofagasta Portuario / San Luis | es: Antofagasta Portuario / San Luis
+ok  1969 | pacote: Lota Schwager / Ñublense | en: Lota Schwager / Ñublense | pt: Lota Schwager / Ñublense | es: Lota Schwager / Ñublense
+ok  1970 | pacote: Unión San Felipe / Iberia | en: Unión San Felipe / Iberia | pt: Unión San Felipe / Iberia | es: Unión San Felipe / Iberia
+ok  1971 | pacote: Naval de Talcahuano / Ñublense | en: Naval / Ñublense | pt: Naval / Ñublense | es: Naval / Ñublense
+ok  1972 | pacote: Palestino / Ferroviarios | en: Palestino / Ferroviarios | pt: Palestino / Ferroviarios | es: Palestino / Ferroviarios
+DIF 1973 | pacote: Deportes Aviación / Ñublense | en: Deportes Aviación / Ñublense | pt: Deportes Aviación / Ñublense | es: Aviación / Ñublense  <== C
+ok  1974 | pacote: Santiago Morning / Everton de Viña del Mar | en: Santiago Morning / Everton | pt: Santiago Morning / Everton | es: Santiago Morning / Everton
+ok  1975 | pacote: Universidad Católica / Deportes Ovalle | en: Universidad Católica / Ovalle | pt: Universidad Católica / Deportes Ovalle | es: Universidad Católica / Deportes Ovalle
+ok  1976 | pacote: Ñublense / O'Higgins | en: Ñublense / O'Higgins | pt: Ñublense / O'Higgins | es: Ñublense / O'Higgins
+ok  1977 | pacote: Coquimbo Unido / Rangers de Talca | en: Coquimbo Unido / Rangers | pt: Coquimbo Unido / Rangers | es: Coquimbo Unido / Rangers
+ok  1978 | pacote: Santiago Wanderers / Naval de Talcahuano | en: Santiago Wanderers / Naval | pt: Santiago Wanderers / Naval | es: Santiago Wanderers / Naval
+ok  1979 | pacote: Deportes Iquique / Magallanes | en: Deportes Iquique / Magallanes | pt: Deportes Iquique / Magallanes | es: Deportes Iquique / Magallanes
+ok  1980 | pacote: San Luis de Quillota / Ñublense | en: San Luis / Ñublense | pt: San Luis / Ñublense | es: San Luis / Ñublense
+ok  1981 | pacote: San Marcos de Arica / Santiago Morning | en: San Marcos de Arica / Santiago Morning | pt: Deportes Arica / Santiago Morning | es: Deportes Arica / Santiago Morning
+ok  1982 | pacote: Fernández Vial / Everton de Viña del Mar | en: Fernández Vial / Everton | pt: Fernández Vial / Everton | es: Fernández Vial / Everton
+ok  1983 | pacote: Cobresal / San Luis de Quillota | en: Cobresal / San Luis | pt: Cobresal / San Luis | es: Cobresal / San Luis
+DIF 1984 | pacote: Unión La Calera / Unión Santa Cruz | en: Unión La Calera / Deportes Concepción  <== V | pt: Unión La Calera / Deportes Concepción  <== V | es: Unión La Calera / Deportes Concepción  <== V
+DIF 1985 | pacote: Trasandino / Lota Schwager | en: Trasandino / Fernández Vial  <== V | pt: Trasandino / Fernández Vial  <== V | es: Trasandino / Fernández Vial  <== V
+DIF 1986 | pacote: Lota Schwager / Cobreandino | en: Lota Schwager / O'Higgins  <== V | pt: Lota Schwager / O'Higgins  <== V | es: Lota Schwager / O'Higgins  <== V
+ok  1987 | pacote: Deportes La Serena / Deportes Valdivia | en: Deportes La Serena / Deportes Valdivia | pt: Deportes La Serena / Deportes Valdivia | es: Deportes La Serena / Deportes Valdivia
+DIF 1988 | pacote: Rangers de Talca / Cobreandino | en: Rangers / Unión San Felipe  <== V | pt: Rangers / Unión San Felipe  <== V | es: Rangers / Unión San Felipe  <== V
+ok  1989 | pacote: Universidad de Chile / Palestino | en: Universidad de Chile / Palestino | pt: Universidad de Chile / Palestino | es: Universidad de Chile / Palestino
+ok  1990 | pacote: Provincial Osorno / Coquimbo Unido | en: Provincial Osorno / Coquimbo Unido | pt: Provincial Osorno / Coquimbo Unido | es: Provincial Osorno / Coquimbo Unido
+ok  1991 | pacote: Deportes Temuco / Huachipato | en: Deportes Temuco / Huachipato | pt: Deportes Temuco / Huachipato | es: Deportes Temuco / Huachipato
+ok  1992 | pacote: Provincial Osorno / Deportes Iquique | en: Provincial Osorno / Deportes Iquique | pt: Provincial Osorno / Deportes Iquique | es: Provincial Osorno / Deportes Iquique
+ok  1993 | pacote: Rangers de Talca / Cobresal | en: Rangers / Cobresal | pt: Rangers / Cobresal | es: Rangers / Cobresal
+ok  1994 | pacote: Deportes Concepción / Huachipato | en: Deportes Concepción / Huachipato | pt: Deportes Concepción / Huachipato | es: Deportes Concepción / Huachipato
+ok  1995 | pacote: Santiago Wanderers / Audax Italiano | en: Santiago Wanderers / Audax Italiano | pt: Santiago Wanderers / Audax Italiano | es: Santiago Wanderers / Audax Italiano
+ok  1996 | pacote: Deportes La Serena / Deportes Puerto Montt | en: Deportes La Serena / Deportes Puerto Montt | pt: Deportes La Serena / Deportes Puerto Montt | es: Deportes La Serena / Deportes Puerto Montt
+ok  1997 Apertura | pacote: Rangers de Talca / Everton de Viña del Mar | en: - | pt: - | es: -
+ok  1997 Clausura | pacote: Deportes Iquique / Everton de Viña del Mar | en: Deportes Iquique / Everton | pt: - | es: -
+ok  1998 | pacote: Cobresal / O'Higgins | en: - | pt: Cobresal / O'Higgins | es: Cobresal / O'Higgins
+ok  1999 | pacote: Unión Española / Santiago Wanderers | en: Unión Española / Santiago Wanderers | pt: Unión Española / Santiago Wanderers | es: Unión Española / Santiago Wanderers
+ok  2000 | pacote: Unión San Felipe / Rangers de Talca | en: Unión San Felipe / Rangers | pt: Unión San Felipe / Rangers | es: Unión San Felipe / Rangers
+ok  2001 | pacote: Deportes Temuco / Cobresal | en: Deportes Temuco / Cobresal | pt: Deportes Temuco / Cobresal | es: Deportes Temuco / Cobresal
+ok  2002 | pacote: Deportes Puerto Montt / Universidad de Concepción | en: Deportes Puerto Montt / Universidad de Concepción | pt: Deportes Puerto Montt / Universidad de Concepción | es: Deportes Puerto Montt / Universidad de Concepción
+ok  2003 | pacote: Everton de Viña del Mar / Deportes La Serena | en: Everton / La Serena | pt: Everton / Deportes La Serena | es: Everton / Deportes La Serena
+ok  2004 | pacote: Deportes Melipilla / Deportes Concepción | en: Deportes Melipilla / Deportes Concepción | pt: Deportes Melipilla / Deportes Concepción | es: Deportes Melipilla / Deportes Concepción
+ok  2005 | pacote: Santiago Morning / Deportes Antofagasta | en: Santiago Morning / Deportes Antofagasta | pt: Santiago Morning / Deportes Antofagasta | es: Santiago Morning / Deportes Antofagasta
+ok  2006 | pacote: Deportes Melipilla / Ñublense | en: Deportes Melipilla / Ñublense | pt: Deportes Melipilla / Ñublense | es: Deportes Melipilla / Ñublense
+ok  2007 | pacote: Provincial Osorno / Rangers de Talca | en: Provincial Osorno / Rangers | pt: Provincial Osorno / Rangers | es: Provincial Osorno / Rangers
+ok  2008 | pacote: Curicó Unido / Deportes Iquique | en: Curicó Unido / Municipal Iquique | pt: Curicó Unido / Municipal Iquique | es: Curicó Unido / Municipal Iquique
+ok  2009 | pacote: Unión San Felipe / Santiago Wanderers | en: Unión San Felipe / Santiago Wanderers | pt: Unión San Felipe / Santiago Wanderers | es: Unión San Felipe / Santiago Wanderers
+ok  2010 | pacote: Deportes Iquique / Unión La Calera | en: Municipal Iquique / Unión La Calera | pt: Deportes Iquique / Unión La Calera | es: Municipal Iquique / Unión La Calera
+ok  2011 | pacote: Deportes Antofagasta / Rangers de Talca | en: Deportes Antofagasta / Rangers | pt: Deportes Antofagasta / Rangers | es: Deportes Antofagasta / Rangers
+ok  2012 | pacote: San Marcos de Arica / Ñublense | en: San Marcos de Arica / Ñublense | pt: San Marcos de Arica / Ñublense | es: San Marcos de Arica / Ñublense
+ok  2013 Transición | pacote: Universidad de Concepción / Curicó Unido | en: Universidad de Concepción / Curicó Unido | pt: - | es: -
+ok  2013/14 | pacote: San Marcos de Arica / Deportes Barnechea | en: San Marcos de Arica / Barnechea | pt: San Marcos de Arica / Barnechea | es: -
+ok  2014/15 | pacote: San Luis de Quillota / Unión San Felipe | en: San Luis / Unión San Felipe | pt: San Luis / Unión San Felipe | es: San Luis / Unión San Felipe
+ok  2015/16 | pacote: Deportes Temuco / Curicó Unido | en: Deportes Temuco / Curicó Unido | pt: Deportes Temuco / Curicó Unido | es: Deportes Temuco / Curicó Unido
+ok  2016/17 | pacote: Curicó Unido / San Marcos de Arica | en: Curicó Unido / San Marcos de Arica | pt: Curicó Unido / San Marcos de Arica | es: Curicó Unido / San Marcos de Arica
+ok  2017 Transición | pacote: Unión La Calera / Deportes Copiapó | en: Unión La Calera / Deportes Copiapó | pt: - | es: -
+ok  2018 | pacote: Coquimbo Unido / Cobreloa | en: Coquimbo Unido / Cobreloa | pt: Coquimbo Unido / Cobreloa | es: Coquimbo Unido / Cobreloa
+ok  2019 | pacote: Santiago Wanderers / Deportes La Serena | en: Santiago Wanderers / Deportes La Serena | pt: Santiago Wanderers / Deportes La Serena | es: Santiago Wanderers / Deportes La Serena
+ok  2020 | pacote: Ñublense / Unión San Felipe | en: Ñublense / Unión San Felipe | pt: Ñublense / Unión San Felipe | es: Ñublense / Unión San Felipe
+ok  2021 | pacote: Coquimbo Unido / Deportes Copiapó | en: Coquimbo Unido / Deportes Copiapó | pt: Coquimbo Unido / Deportes Copiapó | es: Coquimbo Unido / Deportes Copiapó
+ok  2022 | pacote: Magallanes / Cobreloa | en: Magallanes / Cobreloa | pt: Magallanes / Cobreloa | es: Magallanes / Cobreloa
+DIF 2023 | pacote: Cobreloa / Deportes Iquique | en: Cobreloa / Deportes Iquique | pt: {{Futebol Cobreloa}} / {{Futebol Deportes Iquique}}  <== CV | es: Cobreloa / Deportes Iquique
+DIF 2024 | pacote: Deportes La Serena / Magallanes | en: Deportes La Serena / Magallanes | pt: {{Futebol Deportes La Serena}} / {{Futebol Magallanes}}  <== CV | es: Deportes La Serena / Magallanes
+ok  2025 | pacote: Universidad de Concepción / Deportes Copiapó | en: Universidad de Concepción / Deportes Copiapó | pt: Universidad de Concepción / Deportes Copiapó | es: Universidad de Concepción / Deportes Copiapó
+DIF 2026 | pacote: Cobreloa / San Luis de Quillota | en: Cobreloa / San Luis | pt: {{Futebol Cobreloa}} / San Luis  <== C | es: Cobreloa / San Luis

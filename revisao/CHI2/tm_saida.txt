@@ -1,0 +1,35 @@
+chi-2 2018 (TM CL2B 2017): 143 jogos no pacote, 18 no TM; {'placar igual': 15, 'data igual': 15, 'sem par no TM': 128}
+chi-2 2019 (TM CL2B 2018): 213 jogos no pacote, 213 no TM; {'placar igual': 213, 'data ±1': 71, 'data igual': 142}
+chi-2 2020 (TM CL2B 2019): 210 jogos no pacote, 210 no TM; {'placar igual': 210, 'data igual': 191, 'data ±1': 19}
+chi-2 2021 (TM CL2B 2020): 241 jogos no pacote, 240 no TM; {'placar igual': 238, 'data igual': 165, 'data ±1': 74, 'placar diferente': 1, 'sem par no TM': 2}
+   casamento duvidoso: {'Huachipato': '?'}
+    2021	Primeira fase	2021-07-25	San Marcos de Arica 0-3 Deportes Barnechea	TM: 2021-07-25 San Marcos de Arica 2:1 AC Barnechea [12.Matchday]	PLACAR 
+chi-2 2022 (TM CL2B 2021): 272 jogos no pacote, 272 no TM; {'placar igual': 272, 'data igual': 128, 'data ±1': 143, 'data diferente': 1}
+    2022	Primeira fase	2022-08-12	Magallanes 0-1 Santiago Wanderers	TM: 2022-08-14 Magallanes 0:1 Santiago Wanderers [24.Matchday]	 DATA
+chi-2 2023 (TM CL2B 2022): 240 jogos no pacote, 240 no TM; {'placar igual': 237, 'data igual': 167, 'data ±1': 73, 'placar diferente': 3}
+    2023	Primeira fase	2023-03-06	Deportes Puerto Montt 0-0 Cobreloa	TM: 2023-03-07 CD Puerto Montt 1:2 CD Cobreloa [4.Matchday]	PLACAR 
+    2023	Primeira fase	2023-03-06	San Luis de Quillota 1-0 Deportes Temuco	TM: 2023-03-07 San Luis de Quillota 0:3 Deportes Temuco [4.Matchday]	PLACAR 
+    2023	Primeira fase	2023-09-23	Deportes La Serena 0-3 Deportes Iquique	TM: 2023-09-23 Deportes La Serena 0:0 Club Deportes Iquique [27.Matchday]	PLACAR 
+chi-2 2024 (TM CL2B 2023): 240 jogos no pacote, 240 no TM; {'placar igual': 239, 'data ±1': 53, 'data igual': 181, 'data diferente': 2, 'sem data no pacote': 4, 'placar diferente': 1}
+    2024	Primeira fase	2024-04-12	Deportes Recoleta 0-3 Deportes Limache	TM: 2024-04-14 Deportes Recoleta 0:3 Deportes Limache [8.Matchday]	 DATA
+    2024	Primeira fase	2024-04-27	Santiago Morning 2-1 Universidad de Concepción	TM: 2024-04-29 Santiago Morning 2:1 Universidad de Concepción [10.Matchday]	 DATA
+    2024	Primeira fase	2024-07-31	Deportes La Serena 2-1 Santiago Morning	TM: 2024-08-01 Deportes La Serena 1:0 Santiago Morning [19.Matchday]	PLACAR 
+chi-2 2025 (TM CL2B 2024): 240 jogos no pacote, 240 no TM; {'placar igual': 240, 'data ±1': 47, 'data igual': 193}
+chi-2 2026 (TM CL2B 2025): 240 jogos no pacote, 240 no TM; {'placar igual': 240, 'data ±1': 93, 'data igual': 147}
+chi-2 2019 (TM CL2P 2018): 8 jogos no pacote, 4 no TM; {'placar igual': 4, 'data diferente': 4, 'sem par no TM': 4}
+   casamento duvidoso: {'Deportes La Serena': '?'}
+    2019	Quartas de final	2019-01-11	Ñublense 2-1 Deportes Puerto Montt	TM: 2020-01-11 CD Ñublense 2:1 CD Puerto Montt [All matches Liguilla de Promoción Primera B 2019]	 DATA
+    2019	Quartas de final	2019-01-11	Deportes Barnechea 1-2 Deportes Copiapó	TM: 2020-01-12 AC Barnechea 1:2 Deportes Copiapó [All matches Liguilla de Promoción Primera B 2019]	 DATA
+    2019	Quartas de final	2019-01-12	Deportes Melipilla 2-0 Unión San Felipe	TM: 2020-01-12 Deportes Melipilla 2:0 Unión San Felipe [All matches Liguilla de Promoción Primera B 2019]	 DATA
+    2019	Quartas de final	2019-01-12	Cobreloa 0-2 Deportes Temuco	TM: 2020-01-13 CD Cobreloa 0:2 Deportes Temuco [All matches Liguilla de Promoción Primera B 2019]	 DATA
+chi-2 2020 (TM CL2P 2019): 7 jogos no pacote, 2 no TM; {'placar igual': 2, 'data diferente': 2, 'sem par no TM': 5}
+   casamento duvidoso: {'Unión San Felipe': '?'}
+    2020	Quartas de final	2020-01-20	Deportes Melipilla 2-2 Deportes Puerto Montt	TM: 2021-01-20 Deportes Melipilla 2:2 CD Puerto Montt [All matches Liguilla de Promoción Primera B 2020]	 DATA
+    2020	Quartas de final	2020-01-21	Deportes Temuco 0-1 Rangers de Talca	TM: 2021-01-21 Deportes Temuco 0:1 Rangers de Talca [All matches Liguilla de Promoción Primera B 2020]	 DATA
+chi-2 2023 (TM CL2P 2022): 8 jogos no pacote, 3 no TM; {'sem par no TM': 6, 'placar igual': 2, 'data igual': 1, 'data ±1': 1}
+   casamento duvidoso: {'Deportes Iquique': '?'}
+chi-2 2024 (TM CL2P 2023): 12 jogos no pacote, 3 no TM; {'sem par no TM': 9, 'placar igual': 3, 'data ±1': 1, 'data igual': 2}
+   casamento duvidoso: {'Magallanes': '?'}
+chi-2 2025 (TM CL2P 2024): 12 jogos no pacote, 3 no TM; {'sem par no TM': 9, 'placar igual': 3, 'data ±1': 2, 'data igual': 1}
+   casamento duvidoso: {'Deportes Copiapó': '?'}
+TOTAL {'placar igual': 1918, 'data igual': 1333, 'sem par no TM': 163, 'data ±1': 577, 'placar diferente': 5, 'data diferente': 9, 'sem data no pacote': 4}

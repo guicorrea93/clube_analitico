@@ -1,0 +1,35 @@
+===== ven-copa: edições 66 -> 66; clubes 167 -> 166
+  total jogos: 1457 -> 1457
+  total gols: 4028 -> 4028
+  total sem_data: 643 -> 643
+  total fora: 2 -> 2
+  total ncls: 802 -> 802
+  clube SUMIU: Academia Rey
+  clube SUMIU: TFC Maracaibo
+  clube NOVO: Barquisimeto SC
+-- por edição (só o que mudou):
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  2019: 2 linhas: Titanes FC Noneº/NoneJ/Nonep/None -> 28º/2J/0p/; TFC Maracaibo 28º/2J/0p/ -> Noneº/NoneJ/Nonep/None
+  2024: 2 linhas: Barquisimeto SC Noneº/NoneJ/Nonep/None -> 21º/4J/4p/; Academia Rey 21º/4J/4p/ -> Noneº/NoneJ/Nonep/None
+-- jogos: só em 8c2778dd 6, só no atual 6
+  SAIU: 2019 | Segunda fase |  Academia Puerto Cabello 2-1 TFC Maracaibo
+  SAIU: 2019 | Segunda fase |  TFC Maracaibo 2-3 Academia Puerto Cabello
+  SAIU: 2024 | Fase de grupos |  Academia Rey 2-3 Portuguesa FC
+  SAIU: 2024 | Fase de grupos |  Academia Rey 1-1 Zamora FC
+  SAIU: 2024 | Fase de grupos |  Portuguesa FC 0-1 Academia Rey
+  SAIU: 2024 | Fase de grupos |  Zamora FC 1-0 Academia Rey
+  ENTROU: 2019 | Segunda fase |  Academia Puerto Cabello 2-1 Titanes FC
+  ENTROU: 2019 | Segunda fase |  Titanes FC 2-3 Academia Puerto Cabello
+  ENTROU: 2024 | Fase de grupos |  Barquisimeto SC 2-3 Portuguesa FC
+  ENTROU: 2024 | Fase de grupos |  Barquisimeto SC 1-1 Zamora FC
+  ENTROU: 2024 | Fase de grupos |  Portuguesa FC 0-1 Barquisimeto SC
+  ENTROU: 2024 | Fase de grupos |  Zamora FC 1-0 Barquisimeto SC
+-- placares mudados: 0
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  data fora da temporada: 1935 1936-01-05 Unión SC 4-0 Dos Caminos (Final)
+  data fora da temporada: 1935 1936-01-12 Unión SC 9-3 Dos Caminos (Final)
+  jogo repetido (mesmo dia, mesmos clubes): 1948 1948-10-24 La Salle x Pampero
+  clube com 2+ jogos no mesmo dia: 3 casos em 2 edições: 1948 (2), 2025 (1)
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 3 casos em 2 edições: 1948 (2), 2025 (1)

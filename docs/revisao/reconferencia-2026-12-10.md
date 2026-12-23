@@ -312,3 +312,27 @@ estaduais que nunca tinham sido revisados e dois (BR4, BR5) reconferiram os já 
 `achados.csv` em 23/12 (noite): 2477 achados, 982 abertos (90 altos, 409 médios, 483 baixos), 1180 corrigidos,
 315 `nao-e-erro`. Abertos por dono: África 186, Brasil 172, CONCACAF 133, América do Sul 119, Oceania 116, Ásia 109,
 banco e painel 99, Europa 48.
+
+## 14. América do Sul: 27 competições novas e reconferência das pendências (23/12/2026)
+
+A coleta América do Sul mandou o recado de 23/12 (27 competições novas e as pendências de b3df63f7, 2c8553c8 e 3a80a2e9).
+Nove revisores: sete fizeram a 1ª revisão e dois (SA5, SA6) reconferiram contra o pacote de 16/12 (`8c2778dd`; a arg-3
+contra `5a2fdd07`).
+
+- **Reconferência (SA5, SA6):** 41 ids, 32 corrigidos (os 25 da arg-3 inclusive), 7 abertos, 2 `nao-e-erro`, nenhuma
+  regressão. Novos: RC5-149 a RC5-152; o RC5-150 é médio e está NO AR (arg-1: 148 jogos de 1928 e 1930 no ano seguinte).
+- **1ªs revisões:** chi-2 (30 achados, 9 altos), per-2 (26, 7; no banco na versão anterior), per-3 (12, 1), chi-3 (21, 5),
+  bol-3 (10, 0), ecu-3 (26, 3), col-3 (13, 2), par-3 (13, 0), ven-3 (20, 3), arg-copa-liga (8, 0), as 4 supercopas
+  argentinas (12, 0) e as 13 copas da liga e supercopas dos outros países (34, 0): 225 achados, 30 altos. Nenhuma no site.
+  Relatórios em `docs/revisao/<slug>.md`.
+- **O que se repete (código comum da coleta):** REBAIXADOS vazio copiado de liga para liga; punições nunca em
+  `ajuste_pontos`; leitor de tabela que para na primeira linha estranha; fases que se fundem e tabela somada aos jogos;
+  "Fase final" fora da D-02 (67 edições do banco com a mesma cara); leitor da Wikipédia (placar no link, {{Enlace roto}},
+  identidade pelo nome curto); ano das datas nas copas de dois anos; prorrogação e W.O. não lidos.
+- Decisões D-195 a D-209 respondidas em 23/12 (recomendação; D-195 B separa a Copa de la Superliga e muda o escopo de
+  23/12). Recados: seções "Agente 4, coleta América do Sul (23/12)" e "Agente 1 (banco e painel), sobre a revisão da
+  América do Sul de 23/12" de `recado-rc6-2026-12-15.md`. Roteiro: `revisao/RC6/brutos/brief-sul-23-12.md`.
+
+`achados.csv` em 23/12 (noite): 2706 achados, 1136 abertos (114 altos, 470 médios, 552 baixos), 1212 corrigidos,
+358 `nao-e-erro`. Abertos por dono: América do Sul 270, África 186, Brasil 172, CONCACAF 133, Oceania 116, Ásia 109,
+banco e painel 102, Europa 48.

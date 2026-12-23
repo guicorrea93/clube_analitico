@@ -1,0 +1,78 @@
+===== col-1: edições 101 -> 101; clubes 42 -> 42
+  total jogos: 23528 -> 23544
+  total gols: 62787 -> 62826
+  total sem_data: 7377 -> 5831
+  total fora: 8 -> 8
+  total ncls: 1642 -> 1642
+-- por edição (só o que mudou):
+  1948: sem_data: 48 -> 0
+  1953: jogos: 131 -> 132; gols: 534 -> 535; sem_data: 131 -> 0
+  1955: sem_data: 135 -> 0
+  1957: sem_data: 138 -> 8
+  1958: sem_data: 180 -> 0
+  1959: sem_data: 261 -> 0
+  1960: sem_data: 6 -> 0
+  1963: sem_data: 312 -> 6
+  1966: jogos: 350 -> 364; gols: 1147 -> 1188; sem_data: 0 -> 14
+  1968: sem_data: 364 -> 1
+  1977: gols: 897 -> 896
+  1979: gols: 914 -> 912
+  2005 Finalización: jogos: 187 -> 188
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  1953: 5 linhas: Deportes Quindío 2º/21J/31p/vice -> 2º/22J/33p/vice; Independiente Santa Fe 4º/21J/29p/ -> 4º/22J/29p/; Unión Magdalena 9º/22J/15p/ -> 8º/22J/15p/; Sporting de Barranquilla 10º/22J/15p/ -> 9º/22J/15p/; Junior de Barranquilla 8º/22J/15p/ -> 10º/22J/15p/
+  1966: 14 linhas: Independiente Santa Fe 1º/50J/65p/campeao -> 1º/52J/66p/campeao; Independiente Medellín 2º/49J/60p/vice -> 2º/52J/63p/vice; Deportivo Pereira 3º/49J/58p/ -> 3º/52J/61p/; Once Caldas 4º/50J/56p/ -> 4º/52J/59p/; Millonarios 5º/51J/56p/ -> 5º/52J/58p/; Deportivo Cali 6º/50J/53p/ -> 6º/52J/55p/ ...
+  2005 Finalización: 3 linhas: Once Caldas 6º/23J/34p/ -> 6º/24J/35p/; Atlético Bucaramanga 10º/17J/26p/ -> 9º/18J/27p/; Deportes Tolima 9º/18J/27p/ -> 10º/18J/27p/
+-- jogos: só em 8c2778dd 6, só no atual 22
+  SAIU: 1972 | Finalización |  Atlético Nacional 0-3 Deportivo Cali
+  SAIU: 1972 | Finalización |  Atlético Nacional 0-1 Millonarios
+  SAIU: 1972 | Finalización |  Deportivo Cali 1-0 Atlético Nacional
+  SAIU: 1972 | Finalización |  Deportivo Cali 3-2 Millonarios
+  SAIU: 1972 | Finalización |  Millonarios 1-1 Atlético Nacional
+  SAIU: 1972 | Finalización |  Millonarios 2-0 Deportivo Cali
+  ENTROU: 1953 | Fase única | 1953-09-20 Deportes Quindío 1-0 Independiente Santa Fe
+  ENTROU: 1966 | Fase única |  América de Cali 0-0 Atlético Nacional
+  ENTROU: 1966 | Fase única |  Atlético Bucaramanga 1-0 Unión Magdalena
+  ENTROU: 1966 | Fase única |  Atlético Nacional 2-0 Deportes Quindío
+  ENTROU: 1966 | Fase única |  Cúcuta Deportivo 1-0 Atlético Bucaramanga
+  ENTROU: 1966 | Fase única |  Cúcuta Deportivo 3-3 Deportivo Pereira
+  ENTROU: 1966 | Fase única |  Deportes Tolima 1-0 Deportivo Cali
+  ENTROU: 1966 | Fase única |  Deportivo Cali 3-1 Junior de Barranquilla
+  ENTROU: 1966 | Fase única |  Deportivo Pereira 1-0 Independiente Santa Fe
+  ENTROU: 1966 | Fase única |  Deportivo Pereira 1-2 Once Caldas
+  ENTROU: 1966 | Fase única |  Independiente Medellín 7-1 Atlético Bucaramanga
+  ENTROU: 1966 | Fase única |  Independiente Medellín 3-3 Junior de Barranquilla
+  ENTROU: 1966 | Fase única |  Junior de Barranquilla 1-0 Cúcuta Deportivo
+  ENTROU: 1966 | Fase única |  Millonarios 2-1 Independiente Medellín
+  ENTROU: 1966 | Fase única |  Once Caldas 2-2 Independiente Santa Fe
+  ENTROU: 1972 | Triangular de desempate do Finalización |  Atlético Nacional 0-3 Deportivo Cali
+  ENTROU: 1972 | Triangular de desempate do Finalización |  Atlético Nacional 0-1 Millonarios
+  ENTROU: 1972 | Triangular de desempate do Finalización |  Deportivo Cali 1-0 Atlético Nacional
+  ENTROU: 1972 | Triangular de desempate do Finalización |  Deportivo Cali 3-2 Millonarios
+  ENTROU: 1972 | Triangular de desempate do Finalización |  Millonarios 1-1 Atlético Nacional
+  ENTROU: 1972 | Triangular de desempate do Finalización |  Millonarios 2-0 Deportivo Cali
+  ENTROU: 2005 Finalización | Primeira fase | 2005-09-11 Once Caldas 0-0 Atlético Bucaramanga
+-- placares mudados: 2
+  PLACAR: 1977 | Hexagonal final | 1977-11-16 Atlético Nacional 2-1 -> 2-0 Deportivo Cali
+  PLACAR: 1979 | Quadrangulares semifinais | 1979-11-07 Deportivo Cali 1-1 -> 0-0 Unión Magdalena
+-- datas mudadas: 1560 em 9 edições
+  1948 (48): -->1948-09-19 América de Cali x Atlético Nacional; -->1948-10-31 América de Cali x Once Deportivo; -->1948-08-29 América de Cali x Universidad Nacional de Bogotá; -->1948-11-28 Atlético Nacional x América de Cali; -->1948-11-14 Atlético Nacional x Deportivo Cali ...
+  1953 (131): -->1953-04-19 Atlético Bucaramanga x Atlético Nacional; -->1953-10-04 Atlético Bucaramanga x Boca Juniors de Cali; -->1953-08-16 Atlético Bucaramanga x Cúcuta Deportivo; -->1953-08-30 Atlético Bucaramanga x Deportes Quindío; -->1953-04-26 Atlético Bucaramanga x Deportivo Cali ...
+  1955 (135): -->1955-08-07 América de Cali x Atlético Nacional; -->1955-10-09 América de Cali x Atlético Nacional; -->1955-05-26 América de Cali x Boca Juniors de Cali; -->1955-07-24 América de Cali x Cúcuta Deportivo; -->1955-04-30 América de Cali x Deportes Quindío ...
+  1957 (130): -->1957-07-28 América de Cali x Atlético Bucaramanga; -->1957-08-18 América de Cali x Atlético Nacional; -->1957-09-01 América de Cali x Boca Juniors de Cali; -->1957-05-30 América de Cali x Cúcuta Deportivo; -->1957-07-14 América de Cali x Deportes Quindío ...
+  1958 (180): -->1958-08-08 América de Cali x Atlético Bucaramanga; -->1958-12-07 América de Cali x Atlético Bucaramanga; -->1958-05-11 América de Cali x Atlético Manizales; -->1958-08-24 América de Cali x Atlético Manizales; -->1958-08-17 América de Cali x Atlético Nacional ...
+  1959 (261): -->1959-06-21 América de Cali x Atlético Bucaramanga; -->1959-11-15 América de Cali x Atlético Bucaramanga; -->1959-05-31 América de Cali x Atlético Nacional; -->1959-11-01 América de Cali x Atlético Nacional; -->1959-05-17 América de Cali x Cúcuta Deportivo ...
+  1960 (6): -->1960-03-27 América de Cali x Independiente Medellín; -->1960-03-27 Atlético Nacional x Atlético Bucaramanga; -->1960-03-27 Cúcuta Deportivo x Deportivo Cali; -->1960-03-27 Deportivo Pereira x Deportes Quindío; -->1960-03-27 Independiente Santa Fe x Deportes Tolima ...
+  1963 (306): -->1963-05-26 América de Cali x Atlético Bucaramanga; -->1963-11-03 América de Cali x Atlético Bucaramanga; -->1963-03-31 América de Cali x Atlético Nacional; -->1963-08-25 América de Cali x Atlético Nacional; -->1963-04-26 América de Cali x Cúcuta Deportivo ...
+  1968 (363): -->1968-09-15 América de Cali x Atlético Bucaramanga; -->1968-11-17 América de Cali x Atlético Nacional; -->1968-08-07 América de Cali x Cúcuta Deportivo; -->1968-12-01 América de Cali x Deportes Quindío; -->1968-11-10 América de Cali x Deportes Tolima ...
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  data fora da temporada: 1957 1958-02-16 Cúcuta Deportivo 1-0 Deportes Tolima (Final dos hexagonais)
+  data fora da temporada: 1957 1958-02-23 Deportes Tolima 2-1 Cúcuta Deportivo (Final dos hexagonais)
+  data fora da temporada: 1957 1958-03-15 Cúcuta Deportivo 1-1 Deportes Tolima (Final dos hexagonais)
+  data fora da temporada: 1957 1958-03-19 Cúcuta Deportivo 3-4 Independiente Medellín (Final)
+  data fora da temporada: 1957 1958-03-23 Independiente Medellín 4-0 Cúcuta Deportivo (Final)
+  data fora da temporada: 1971 1972-01-30 Atlético Nacional 0-0 Independiente Santa Fe (Desempate do título)
+  data fora da temporada: 1971 1972-02-03 Independiente Santa Fe 0-0 Atlético Nacional (Desempate do título)
+  data fora da temporada: 1971 1972-02-10 Independiente Santa Fe 3-2 Atlético Nacional (Desempate do título)
+  clube com 2+ jogos no mesmo dia: 51 casos em 3 edições: 1956 (14), 1964 (11), 1975 (26)
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 51 casos em 3 edições: 1956 (14), 1964 (11), 1975 (26)

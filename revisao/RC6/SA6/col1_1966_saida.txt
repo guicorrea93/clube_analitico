@@ -1,0 +1,4 @@
+células na matriz: 182 placares: 364
+DIFERE ('Atlético Nacional', 'Independiente Medellín') wiki {(2, 1): 1, (0, 2): 1} pacote {(1, 3): 1, (0, 2): 1}
+DIFERE ('Independiente Medellín', 'Atlético Nacional') wiki {(3, 1): 2} pacote {(1, 2): 1, (3, 1): 1}
+pares ordenados diferentes: 2

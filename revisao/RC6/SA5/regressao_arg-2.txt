@@ -1,0 +1,966 @@
+===== arg-2: edições 142 -> 143; clubes 205 -> 207
+  total jogos: 38497 -> 39167
+  total gols: 107681 -> 108995
+  total sem_data: 123 -> 123
+  total fora: 270 -> 270
+  total ncls: 2310 -> 2346
+  clube NOVO: Ciudad de Bolívar
+  clube NOVO: Ferrocarril Midland
+-- por edição (só o que mudou):
+  1938: gols: 1051 -> 1055
+  1955: gols: 1112 -> 1113
+  2026: edição NOVA {'campeao': 'Godoy Cruz', 'vice': 'Tristán Suárez', 'p1': 'Godoy Cruz', 'p2': 'Tristán Suárez', 'p3': 'Ferro Carril Oeste', 'jogos': 670, 'gols': 1309, 'ncls': 36, 'sem_data': 0, 'fora': 0, 'num_clubes': '36', 'rebaixados': 'Güemes, Nueva Chicago, San Miguel (Argentina), Sportivo Acassuso'}
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  2026: 36 linhas: Godoy Cruz Noneº/NoneJ/Nonep/None -> 1º/37J/69p/campeao; Tristán Suárez Noneº/NoneJ/Nonep/None -> 2º/41J/67p/vice; Ferro Carril Oeste Noneº/NoneJ/Nonep/None -> 3º/37J/66p/; Atlanta Noneº/NoneJ/Nonep/None -> 4º/41J/67p/; Deportivo Morón Noneº/NoneJ/Nonep/None -> 5º/39J/63p/; Temperley Noneº/NoneJ/Nonep/None -> 6º/37J/61p/ ...
+-- jogos: só em 8c2778dd 0, só no atual 670
+  ENTROU: 2026 | Final | 2026-11-15 Godoy Cruz 3-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Agropecuario 2-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Agropecuario 0-0 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Agropecuario 2-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-03-15 Agropecuario 2-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Agropecuario 1-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-10-17 Agropecuario 0-3 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-02-14 Agropecuario 2-1 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Agropecuario 0-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Agropecuario 1-2 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Agropecuario 1-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-08-08 Agropecuario 3-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-02-28 Agropecuario 0-2 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Agropecuario 1-1 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Agropecuario 0-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Agropecuario 2-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Agropecuario 2-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Agropecuario 0-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-04-04 Agropecuario 0-2 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-07-11 All Boys 1-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-08-10 All Boys 1-1 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-08-30 All Boys 0-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-03-01 All Boys 0-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-09-26 All Boys 0-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-07-26 All Boys 0-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-03-14 All Boys 1-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-05-18 All Boys 1-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-11-02 All Boys 1-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-04-04 All Boys 0-0 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-10-12 All Boys 0-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-05-30 All Boys 0-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-02-14 All Boys 2-1 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-08-17 All Boys 1-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-06-07 All Boys 1-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-04-30 All Boys 1-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-09-12 All Boys 0-1 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-04-18 All Boys 0-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Almagro 2-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-06-20 Almagro 2-0 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Almagro 1-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-10-10 Almagro 2-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Almagro 0-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-09-12 Almagro 2-2 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-03-28 Almagro 2-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Almagro 1-1 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Almagro 1-2 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-08-05 Almagro 0-2 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Almagro 2-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Almagro 0-1 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-04-11 Almagro 0-1 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Almagro 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Almagro 1-2 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Almagro 0-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Almagro 1-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-10-24 Almagro 1-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Almirante Brown 2-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Almirante Brown 1-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Almirante Brown 1-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-08-08 Almirante Brown 2-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-05-30 Almirante Brown 1-1 Colón
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Almirante Brown 0-2 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Almirante Brown 1-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Almirante Brown 1-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Almirante Brown 0-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Almirante Brown 0-0 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Almirante Brown 1-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Almirante Brown 1-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Almirante Brown 3-1 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Almirante Brown 2-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Almirante Brown 1-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-05-16 Almirante Brown 0-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-09-26 Almirante Brown 0-1 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-03-28 Almirante Brown 0-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Atlanta 1-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-07-27 Atlanta 1-3 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-05-16 Atlanta 2-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-04-20 Atlanta 1-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-07-13 Atlanta 1-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-03-16 Atlanta 3-1 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-03-28 Atlanta 0-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Atlanta 0-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-06-06 Atlanta 3-0 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Atlanta 1-1 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-09-12 Atlanta 2-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-04-07 Atlanta 1-2 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-03-02 Atlanta 0-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-02-16 Atlanta 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Atlanta 0-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Atlanta 1-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Atlanta 1-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Atlanta 3-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-04-20 Atlético Rafaela 4-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-02-13 Atlético Rafaela 0-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Atlético Rafaela 2-3 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-08-08 Atlético Rafaela 1-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-06-06 Atlético Rafaela 1-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-08-14 Atlético Rafaela 0-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-07-11 Atlético Rafaela 1-3 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-05-23 Atlético Rafaela 1-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-04-25 Atlético Rafaela 0-0 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-05-09 Atlético Rafaela 1-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Atlético Rafaela 1-2 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-07-25 Atlético Rafaela 1-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-11-02 Atlético Rafaela 0-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-10-16 Atlético Rafaela 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-03-13 Atlético Rafaela 1-0 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-09-19 Atlético Rafaela 4-2 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Atlético Rafaela 1-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-08-29 Atlético Rafaela 2-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-03-22 Central Norte 1-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Central Norte 0-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Central Norte 1-1 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Central Norte 0-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Central Norte 0-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Central Norte 0-1 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Central Norte 2-3 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-08-26 Central Norte 0-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Central Norte 2-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Central Norte 1-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-08-16 Central Norte 0-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Central Norte 1-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Central Norte 1-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Central Norte 1-1 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Central Norte 1-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Central Norte 1-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Central Norte 0-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Central Norte 0-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Chacarita Juniors 2-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Chacarita Juniors 1-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-09-05 Chacarita Juniors 0-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-03-22 Chacarita Juniors 0-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Chacarita Juniors 2-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-10-17 Chacarita Juniors 1-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Chacarita Juniors 0-3 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Chacarita Juniors 1-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Chacarita Juniors 3-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Chacarita Juniors 2-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-08-19 Chacarita Juniors 0-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-11-02 Chacarita Juniors 2-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Chacarita Juniors 1-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Chacarita Juniors 3-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-02-15 Chacarita Juniors 1-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-08-23 Chacarita Juniors 1-2 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Chacarita Juniors 0-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Chacarita Juniors 0-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Chaco For Ever 2-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Chaco For Ever 1-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Chaco For Ever 1-2 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Chaco For Ever 0-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-06-20 Chaco For Ever 1-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Chaco For Ever 2-2 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Chaco For Ever 1-2 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Chaco For Ever 2-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Chaco For Ever 1-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Chaco For Ever 1-2 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-03-27 Chaco For Ever 1-2 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Chaco For Ever 1-1 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Chaco For Ever 1-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Chaco For Ever 1-1 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Chaco For Ever 3-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-08-26 Chaco For Ever 3-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Chaco For Ever 2-2 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Chaco For Ever 1-1 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-03-27 Ciudad de Bolívar 0-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Ciudad de Bolívar 0-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Ciudad de Bolívar 0-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-09-12 Ciudad de Bolívar 0-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-09-26 Ciudad de Bolívar 2-1 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-10-24 Ciudad de Bolívar 0-2 Colón
+  ENTROU: 2026 | Primeira fase | 2026-08-29 Ciudad de Bolívar 1-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Ciudad de Bolívar 1-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Ciudad de Bolívar 1-2 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-06-20 Ciudad de Bolívar 1-2 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Ciudad de Bolívar 2-4 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Ciudad de Bolívar 3-1 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Ciudad de Bolívar 1-1 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Ciudad de Bolívar 0-2 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-08-23 Ciudad de Bolívar 1-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Ciudad de Bolívar 1-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Ciudad de Bolívar 1-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-05-16 Ciudad de Bolívar 1-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-05-30 Colegiales 0-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-04-04 Colegiales 1-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Colegiales 1-0 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-10-24 Colegiales 1-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-09-26 Colegiales 2-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-08-29 Colegiales 1-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-09-02 Colegiales 3-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Colegiales 2-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Colegiales 1-2 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-05-16 Colegiales 4-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-09-12 Colegiales 1-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Colegiales 2-2 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-06-20 Colegiales 3-1 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Colegiales 2-0 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Colegiales 2-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-03-28 Colegiales 0-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Colegiales 1-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-10-10 Colegiales 0-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Colón 3-2 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-10-17 Colón 2-2 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Colón 4-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Colón 0-1 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Colón 0-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Colón 2-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-02-14 Colón 2-1 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-09-05 Colón 1-2 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-10-03 Colón 1-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-02-28 Colón 1-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Colón 0-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Colón 3-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Colón 1-1 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Colón 3-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Colón 1-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-04-04 Colón 3-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Colón 1-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Colón 1-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Defensores de Belgrano 0-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Defensores de Belgrano 0-2 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-03-30 Defensores de Belgrano 1-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-05-02 Defensores de Belgrano 1-1 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-05-18 Defensores de Belgrano 0-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Defensores de Belgrano 0-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Defensores de Belgrano 0-3 Colón
+  ENTROU: 2026 | Primeira fase | 2026-09-14 Defensores de Belgrano 2-1 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Defensores de Belgrano 2-1 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Defensores de Belgrano 1-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Defensores de Belgrano 0-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Defensores de Belgrano 1-1 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-09-09 Defensores de Belgrano 1-1 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Defensores de Belgrano 0-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-09-04 Defensores de Belgrano 3-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-10-26 Defensores de Belgrano 0-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-05-30 Defensores de Belgrano 1-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Defensores de Belgrano 0-3 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Deportivo Madryn 2-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Deportivo Madryn 2-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-09-26 Deportivo Madryn 0-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Deportivo Madryn 1-2 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Deportivo Madryn 3-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Deportivo Madryn 1-2 Colón
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Deportivo Madryn 2-1 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Deportivo Madryn 1-1 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Deportivo Madryn 3-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Deportivo Madryn 0-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-08-25 Deportivo Madryn 2-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Deportivo Madryn 2-1 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-08-21 Deportivo Madryn 4-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Deportivo Madryn 2-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Deportivo Madryn 1-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Deportivo Madryn 2-2 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-10-24 Deportivo Madryn 4-1 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Deportivo Madryn 0-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Deportivo Maipú 2-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Deportivo Maipú 1-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Deportivo Maipú 4-2 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Deportivo Maipú 2-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Deportivo Maipú 3-2 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Deportivo Maipú 3-1 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-03-22 Deportivo Maipú 0-1 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Deportivo Maipú 1-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Deportivo Maipú 0-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Deportivo Maipú 0-1 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Deportivo Maipú 3-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Deportivo Maipú 1-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Deportivo Maipú 0-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-08-23 Deportivo Maipú 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Deportivo Maipú 1-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Deportivo Maipú 0-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Deportivo Maipú 1-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Deportivo Maipú 0-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-10-03 Deportivo Morón 2-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Deportivo Morón 2-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Deportivo Morón 1-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Deportivo Morón 2-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Deportivo Morón 3-2 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Deportivo Morón 2-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Deportivo Morón 2-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-02-14 Deportivo Morón 1-1 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-07-11 Deportivo Morón 2-2 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Deportivo Morón 2-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Deportivo Morón 4-0 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Deportivo Morón 1-2 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-05-09 Deportivo Morón 0-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Deportivo Morón 0-2 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Deportivo Morón 2-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Deportivo Morón 2-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Deportivo Morón 1-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Deportivo Morón 4-1 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Estudiantes de Buenos Aires 2-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Estudiantes de Buenos Aires 0-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-04-04 Estudiantes de Buenos Aires 1-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Estudiantes de Buenos Aires 2-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Estudiantes de Buenos Aires 0-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-07-25 Estudiantes de Buenos Aires 1-2 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-05-16 Estudiantes de Buenos Aires 1-1 Colón
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Estudiantes de Buenos Aires 0-2 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-08-08 Estudiantes de Buenos Aires 0-1 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Estudiantes de Buenos Aires 2-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Estudiantes de Buenos Aires 2-2 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-05-30 Estudiantes de Buenos Aires 1-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Estudiantes de Buenos Aires 1-1 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-07-11 Estudiantes de Buenos Aires 3-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Estudiantes de Buenos Aires 1-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-09-26 Estudiantes de Buenos Aires 2-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-05-02 Estudiantes de Buenos Aires 1-1 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Estudiantes de Buenos Aires 1-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-08-24 Ferro Carril Oeste 1-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-04-28 Ferro Carril Oeste 0-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Ferro Carril Oeste 3-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Ferro Carril Oeste 1-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-10-24 Ferro Carril Oeste 0-3 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-09-19 Ferro Carril Oeste 1-0 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Ferro Carril Oeste 2-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-05-11 Ferro Carril Oeste 2-1 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-10-02 Ferro Carril Oeste 0-2 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Ferro Carril Oeste 1-0 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Ferro Carril Oeste 0-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Ferro Carril Oeste 1-3 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Ferro Carril Oeste 0-2 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-09-04 Ferro Carril Oeste 0-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Ferro Carril Oeste 1-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Ferro Carril Oeste 1-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Ferro Carril Oeste 2-1 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Ferro Carril Oeste 2-1 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Ferrocarril Midland 2-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-03-15 Ferrocarril Midland 1-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Ferrocarril Midland 1-2 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-10-10 Ferrocarril Midland 4-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Ferrocarril Midland 1-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Ferrocarril Midland 2-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-08-07 Ferrocarril Midland 2-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Ferrocarril Midland 1-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Ferrocarril Midland 3-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Ferrocarril Midland 2-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-08-29 Ferrocarril Midland 2-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Ferrocarril Midland 1-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Ferrocarril Midland 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Ferrocarril Midland 0-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Ferrocarril Midland 2-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-04-08 Ferrocarril Midland 1-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-04-04 Ferrocarril Midland 0-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Ferrocarril Midland 0-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-08-31 Gimnasia de Jujuy 1-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Gimnasia de Jujuy 6-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Gimnasia de Jujuy 1-2 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Gimnasia de Jujuy 2-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Gimnasia de Jujuy 1-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-08-16 Gimnasia de Jujuy 1-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-03-15 Gimnasia de Jujuy 2-1 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Gimnasia de Jujuy 1-1 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-02-16 Gimnasia de Jujuy 2-1 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Gimnasia de Jujuy 2-2 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Gimnasia de Jujuy 2-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-06-17 Gimnasia de Jujuy 4-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Gimnasia de Jujuy 2-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Gimnasia de Jujuy 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Gimnasia de Jujuy 2-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Gimnasia de Jujuy 2-2 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Gimnasia de Jujuy 1-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-08-10 Gimnasia de Jujuy 0-2 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-05-04 Gimnasia y Tiro 2-3 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-02-27 Gimnasia y Tiro 2-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-10-16 Gimnasia y Tiro 3-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Gimnasia y Tiro 1-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Gimnasia y Tiro 0-1 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-08-28 Gimnasia y Tiro 1-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-02-13 Gimnasia y Tiro 2-1 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Gimnasia y Tiro 1-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-06-05 Gimnasia y Tiro 1-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Gimnasia y Tiro 1-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Gimnasia y Tiro 1-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Gimnasia y Tiro 2-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Gimnasia y Tiro 1-1 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-11-01 Gimnasia y Tiro 0-1 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-04-03 Gimnasia y Tiro 1-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Gimnasia y Tiro 1-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-03-15 Gimnasia y Tiro 0-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-09-11 Gimnasia y Tiro 0-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Godoy Cruz 4-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Godoy Cruz 2-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Godoy Cruz 2-1 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Godoy Cruz 2-1 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-02-13 Godoy Cruz 1-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Godoy Cruz 2-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Godoy Cruz 1-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Godoy Cruz 0-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Godoy Cruz 1-2 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Godoy Cruz 2-2 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Godoy Cruz 6-3 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Godoy Cruz 2-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Godoy Cruz 2-1 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Godoy Cruz 2-1 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Godoy Cruz 2-1 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Godoy Cruz 0-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Godoy Cruz 3-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-04-04 Godoy Cruz 2-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-03-22 Güemes 1-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Güemes 2-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Güemes 0-2 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-08-24 Güemes 0-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Güemes 2-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-10-04 Güemes 0-1 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-06-07 Güemes 1-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-09-20 Güemes 0-2 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Güemes 1-3 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Güemes 1-3 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Güemes 2-2 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-02-15 Güemes 0-1 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Güemes 1-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Güemes 2-1 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Güemes 0-2 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Güemes 0-2 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Güemes 2-2 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-08-03 Güemes 1-3 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Los Andes 1-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-02-15 Los Andes 0-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Los Andes 0-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Los Andes 2-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-07-11 Los Andes 3-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-05-02 Los Andes 1-1 Colón
+  ENTROU: 2026 | Primeira fase | 2026-02-28 Los Andes 0-1 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Los Andes 0-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Los Andes 2-1 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-06-06 Los Andes 0-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Los Andes 1-2 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-05-16 Los Andes 1-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Los Andes 0-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-05-23 Los Andes 2-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Los Andes 1-1 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Los Andes 0-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-08-31 Los Andes 0-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Los Andes 0-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Mitre de Santiago del Estero 1-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Mitre de Santiago del Estero 0-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Mitre de Santiago del Estero 2-2 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Mitre de Santiago del Estero 0-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-03-15 Mitre de Santiago del Estero 1-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Mitre de Santiago del Estero 0-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Mitre de Santiago del Estero 2-1 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Mitre de Santiago del Estero 1-3 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Mitre de Santiago del Estero 1-3 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-02-23 Mitre de Santiago del Estero 1-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Mitre de Santiago del Estero 0-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Mitre de Santiago del Estero 0-3 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Mitre de Santiago del Estero 1-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Mitre de Santiago del Estero 0-3 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Mitre de Santiago del Estero 1-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Mitre de Santiago del Estero 4-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Mitre de Santiago del Estero 0-2 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Mitre de Santiago del Estero 2-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Nueva Chicago 1-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Nueva Chicago 0-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-05-11 Nueva Chicago 1-2 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Nueva Chicago 0-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-06-23 Nueva Chicago 0-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Nueva Chicago 2-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Nueva Chicago 0-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-10-05 Nueva Chicago 0-1 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-04-13 Nueva Chicago 2-2 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-10-18 Nueva Chicago 0-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-03-23 Nueva Chicago 3-1 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Nueva Chicago 2-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-09-21 Nueva Chicago 1-1 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-09-07 Nueva Chicago 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-10-26 Nueva Chicago 1-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Nueva Chicago 2-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-05-23 Nueva Chicago 1-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Nueva Chicago 0-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Patronato 0-2 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Patronato 0-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-08-26 Patronato 2-0 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Patronato 0-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Patronato 2-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-03-22 Patronato 2-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-03-29 Patronato 0-2 Colón
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Patronato 0-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-06-21 Patronato 1-1 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Patronato 3-3 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Patronato 1-2 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Patronato 2-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Patronato 2-1 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Patronato 3-3 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Patronato 3-0 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-07-05 Patronato 0-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Patronato 0-0 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Patronato 1-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-10-10 Quilmes 0-1 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Quilmes 1-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Quilmes 2-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Quilmes 2-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-05-04 Quilmes 0-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Quilmes 0-1 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Quilmes 2-1 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Quilmes 0-0 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-08-05 Quilmes 2-0 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-06-13 Quilmes 1-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-09-26 Quilmes 2-0 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-04-18 Quilmes 0-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Quilmes 3-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-09-12 Quilmes 1-0 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-10-24 Quilmes 2-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-08-15 Quilmes 3-0 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Quilmes 0-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-05-17 Quilmes 0-1 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Racing de Córdoba 1-2 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-03-13 Racing de Córdoba 2-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-05-15 Racing de Córdoba 1-2 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Racing de Córdoba 2-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-04-05 Racing de Córdoba 0-2 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-08-30 Racing de Córdoba 1-0 Colón
+  ENTROU: 2026 | Primeira fase | 2026-04-19 Racing de Córdoba 3-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-05-03 Racing de Córdoba 2-2 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-09-13 Racing de Córdoba 1-2 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-02-15 Racing de Córdoba 1-0 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-05-29 Racing de Córdoba 0-0 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-09-27 Racing de Córdoba 2-2 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-10-12 Racing de Córdoba 1-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Racing de Córdoba 0-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-08-16 Racing de Córdoba 0-0 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-08-09 Racing de Córdoba 1-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-07-26 Racing de Córdoba 2-1 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-07-12 Racing de Córdoba 3-2 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-06-20 San Martín de San Juan 2-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-10-04 San Martín de San Juan 1-2 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-04-13 San Martín de San Juan 1-2 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-08-01 San Martín de San Juan 1-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-07-05 San Martín de San Juan 0-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-09-20 San Martín de San Juan 2-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-05-23 San Martín de San Juan 2-1 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-09-06 San Martín de San Juan 3-2 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-10-31 San Martín de San Juan 5-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-08-22 San Martín de San Juan 3-1 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-02-21 San Martín de San Juan 2-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-08-26 San Martín de San Juan 1-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-05-09 San Martín de San Juan 1-1 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-04-25 San Martín de San Juan 1-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-03-27 San Martín de San Juan 0-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-03-20 San Martín de San Juan 1-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-10-18 San Martín de San Juan 1-1 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-09-16 San Martín de San Juan 0-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-09-13 San Martín de Tucumán 3-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-07-12 San Martín de Tucumán 3-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-05-24 San Martín de Tucumán 0-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-05-02 San Martín de Tucumán 2-1 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-04-04 San Martín de Tucumán 1-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-11-01 San Martín de Tucumán 0-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-08-16 San Martín de Tucumán 2-2 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-03-01 San Martín de Tucumán 2-2 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-10-18 San Martín de Tucumán 3-2 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-05-12 San Martín de Tucumán 2-0 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-10-04 San Martín de Tucumán 1-0 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-08-30 San Martín de Tucumán 1-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-03-15 San Martín de Tucumán 2-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-02-15 San Martín de Tucumán 0-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-06-07 San Martín de Tucumán 0-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-08-09 San Martín de Tucumán 1-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-07-25 San Martín de Tucumán 1-2 Temperley
+  ENTROU: 2026 | Primeira fase | 2026-04-19 San Martín de Tucumán 0-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-09-19 San Miguel (Argentina) 1-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-05-23 San Miguel (Argentina) 1-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-02-13 San Miguel (Argentina) 1-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-02-28 San Miguel (Argentina) 2-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-10-17 San Miguel (Argentina) 1-2 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-08-15 San Miguel (Argentina) 2-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-08-22 San Miguel (Argentina) 1-2 Colón
+  ENTROU: 2026 | Primeira fase | 2026-06-06 San Miguel (Argentina) 0-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-10-31 San Miguel (Argentina) 0-1 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-04-11 San Miguel (Argentina) 2-1 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-05-09 San Miguel (Argentina) 1-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-07-11 San Miguel (Argentina) 0-1 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-09-06 San Miguel (Argentina) 1-2 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-04-25 San Miguel (Argentina) 0-2 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-10-03 San Miguel (Argentina) 0-2 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-03-21 San Miguel (Argentina) 1-2 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-03-14 San Miguel (Argentina) 1-1 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-07-26 San Miguel (Argentina) 0-0 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-04-25 San Telmo 1-0 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-10-04 San Telmo 3-2 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-10-31 San Telmo 1-0 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-07-11 San Telmo 1-3 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-05-23 San Telmo 0-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-03-22 San Telmo 3-1 Colón
+  ENTROU: 2026 | Primeira fase | 2026-10-19 San Telmo 0-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-06-07 San Telmo 0-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-08-21 San Telmo 2-2 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-09-19 San Telmo 0-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-02-14 San Telmo 0-2 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-04-11 San Telmo 2-0 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-09-05 San Telmo 0-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-05-09 San Telmo 0-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-03-29 San Telmo 0-3 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-06-20 San Telmo 2-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-08-02 San Telmo 1-0 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-03-01 San Telmo 2-3 Sportivo Acassuso
+  ENTROU: 2026 | Primeira fase | 2026-09-05 Sportivo Acassuso 0-1 All Boys
+  ENTROU: 2026 | Primeira fase | 2026-05-10 Sportivo Acassuso 0-0 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-06-06 Sportivo Acassuso 2-1 Central Norte
+  ENTROU: 2026 | Primeira fase | 2026-02-14 Sportivo Acassuso 2-0 Chaco For Ever
+  ENTROU: 2026 | Primeira fase | 2026-10-03 Sportivo Acassuso 0-1 Ciudad de Bolívar
+  ENTROU: 2026 | Primeira fase | 2026-08-01 Sportivo Acassuso 1-1 Colón
+  ENTROU: 2026 | Primeira fase | 2026-05-24 Sportivo Acassuso 1-0 Defensores de Belgrano
+  ENTROU: 2026 | Primeira fase | 2026-10-17 Sportivo Acassuso 0-0 Deportivo Madryn
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Sportivo Acassuso 0-3 Deportivo Morón
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Sportivo Acassuso 0-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Sportivo Acassuso 0-0 Ferro Carril Oeste
+  ENTROU: 2026 | Primeira fase | 2026-08-14 Sportivo Acassuso 1-1 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-08-21 Sportivo Acassuso 0-1 Godoy Cruz
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Sportivo Acassuso 0-1 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-09-19 Sportivo Acassuso 2-0 Mitre de Santiago del Estero
+  ENTROU: 2026 | Primeira fase | 2026-02-21 Sportivo Acassuso 3-0 Racing de Córdoba
+  ENTROU: 2026 | Primeira fase | 2026-06-20 Sportivo Acassuso 0-2 San Miguel (Argentina)
+  ENTROU: 2026 | Primeira fase | 2026-08-26 Sportivo Acassuso 1-2 San Telmo
+  ENTROU: 2026 | Primeira fase | 2026-02-22 Temperley 1-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-09-19 Temperley 3-1 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-03-22 Temperley 2-1 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-07-17 Temperley 2-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-10-25 Temperley 0-1 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-09-06 Temperley 3-1 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-05-09 Temperley 0-5 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-08-23 Temperley 2-1 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-10-03 Temperley 2-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-08-02 Temperley 1-2 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-06-14 Temperley 4-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-08-16 Temperley 3-0 Los Andes
+  ENTROU: 2026 | Primeira fase | 2026-10-11 Temperley 2-1 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-04-25 Temperley 0-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-04-12 Temperley 3-3 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-05-31 Temperley 2-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-06-20 Temperley 1-1 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-07-04 Temperley 1-0 Tristán Suárez
+  ENTROU: 2026 | Primeira fase | 2026-08-22 Tristán Suárez 2-0 Agropecuario
+  ENTROU: 2026 | Primeira fase | 2026-06-06 Tristán Suárez 0-0 Almagro
+  ENTROU: 2026 | Primeira fase | 2026-08-16 Tristán Suárez 3-1 Almirante Brown
+  ENTROU: 2026 | Primeira fase | 2026-09-21 Tristán Suárez 0-0 Atlanta
+  ENTROU: 2026 | Primeira fase | 2026-04-13 Tristán Suárez 0-0 Atlético Rafaela
+  ENTROU: 2026 | Primeira fase | 2026-07-25 Tristán Suárez 1-0 Chacarita Juniors
+  ENTROU: 2026 | Primeira fase | 2026-05-23 Tristán Suárez 0-0 Colegiales
+  ENTROU: 2026 | Primeira fase | 2026-10-31 Tristán Suárez 0-0 Deportivo Maipú
+  ENTROU: 2026 | Primeira fase | 2026-05-09 Tristán Suárez 1-3 Ferrocarril Midland
+  ENTROU: 2026 | Primeira fase | 2026-03-21 Tristán Suárez 3-0 Gimnasia de Jujuy
+  ENTROU: 2026 | Primeira fase | 2026-04-26 Tristán Suárez 2-1 Gimnasia y Tiro
+  ENTROU: 2026 | Primeira fase | 2026-03-14 Tristán Suárez 1-1 Güemes
+  ENTROU: 2026 | Primeira fase | 2026-07-11 Tristán Suárez 1-0 Nueva Chicago
+  ENTROU: 2026 | Primeira fase | 2026-10-17 Tristán Suárez 1-0 Patronato
+  ENTROU: 2026 | Primeira fase | 2026-10-03 Tristán Suárez 0-0 Quilmes
+  ENTROU: 2026 | Primeira fase | 2026-03-01 Tristán Suárez 2-1 San Martín de San Juan
+  ENTROU: 2026 | Primeira fase | 2026-09-05 Tristán Suárez 2-0 San Martín de Tucumán
+  ENTROU: 2026 | Primeira fase | 2026-02-14 Tristán Suárez 0-0 Temperley
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-14 Atlanta 1-1 Estudiantes de Buenos Aires
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-14 Colón 1-0 Ferrocarril Midland
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-14 Deportivo Madryn 3-1 Deportivo Maipú
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-15 Deportivo Morón 1-1 Colegiales
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-15 Ferro Carril Oeste 0-1 Gimnasia y Tiro
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-14 Gimnasia de Jujuy 2-0 Almirante Brown
+  ENTROU: 2026 | Reducido: 1ª fase | 2026-11-14 Temperley 1-2 Ciudad de Bolívar
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-27 Atlanta 0-1 Ciudad de Bolívar
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-21 Ciudad de Bolívar 0-1 Atlanta
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-21 Colón 0-0 Deportivo Morón
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-28 Deportivo Madryn 2-1 Gimnasia de Jujuy
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-27 Deportivo Morón 0-1 Colón
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-21 Gimnasia de Jujuy 1-0 Deportivo Madryn
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-22 Gimnasia y Tiro 0-0 Tristán Suárez
+  ENTROU: 2026 | Reducido: 2ª fase | 2026-11-27 Tristán Suárez 1-1 Gimnasia y Tiro
+  ENTROU: 2026 | Reducido: final | 2026-12-13 Colón 1-1 Deportivo Madryn
+  ENTROU: 2026 | Reducido: final | 2026-12-19 Deportivo Madryn 3-2 Colón
+  ENTROU: 2026 | Reducido: semifinal | 2026-12-06 Atlanta 1-1 Deportivo Madryn
+  ENTROU: 2026 | Reducido: semifinal | 2026-12-02 Colón 1-0 Tristán Suárez
+  ENTROU: 2026 | Reducido: semifinal | 2026-12-02 Deportivo Madryn 2-1 Atlanta
+  ENTROU: 2026 | Reducido: semifinal | 2026-12-06 Tristán Suárez 1-1 Colón
+-- placares mudados: 5
+  PLACAR: 1938 | Primeira fase | 1938-08-27 All Boys 6-0 -> 6-1 Temperley
+  PLACAR: 1938 | Primeira fase | 1938-04-16 Sportivo Acassuso 0-6 -> 2-7 Argentino de Quilmes
+  PLACAR: 1955 | Fase única | 1955-09-10 Almagro 3-0 -> 3-1 Temperley
+  PLACAR: 1955 | Fase única | 1955-09-11 Colón 0-2 -> 0-3 Sarmiento
+  PLACAR: 1955 | Fase única | 1955-12-22 El Porvenir 3-0 -> 2-0 Colón
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [] entrou [('2026', 'Martín Pino', '21')]
+-- varreduras no pacote atual (NOVO = não havia em 8c2778dd):
+  data fora da temporada: 1923 Amateurs 1924-01-13 Liberal Argentino 3-2 Liniers (Asociación Amateurs) (Primeira fase)
+  data fora da temporada: 1923 Amateurs 1924-01-27 Liberal Argentino 1-1 Talleres de Remedios de Escalada (Final)
+  data fora da temporada: 1923 Amateurs 1924-02-03 Liberal Argentino 2-1 Talleres de Remedios de Escalada (Final)
+  data fora da temporada: 1926 Amateurs 1927-01-09 Honor y Patria 0-0 San Telmo (Final)
+  data fora da temporada: 1926 Amateurs 1927-01-16 Honor y Patria 2-1 San Telmo (Final)
+  data fora da temporada: 1927 1928-01-08 Boca Alumni 1-3 Del Plata (Fase única)
+  data fora da temporada: 1927 1928-01-01 El Porvenir - All Boys (Fase única)
+  data fora da temporada: 1927 1928-01-08 Nacional de Adrogué 1-2 El Porvenir (Fase única)
+  data fora da temporada: 1927 1928-01-01 Colegiales 1-0 Nueva Chicago (Fase única)
+  data fora da temporada: 1927 1928-01-01 Temperley 3-0 Boca Alumni (Fase única)
+  data fora da temporada: 1927 1928-01-15 El Porvenir - Colegiales (Fase única)
+  data fora da temporada: 1927 1928-01-08 Nueva Chicago - Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1927 1928-01-01 Del Plata - Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-03-03 Sportivo Balcarce 0-0 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-03-03 Boca Alumni 0-2 Temperley (Fase única)
+  data fora da temporada: 1928 1929-03-03 Honor y Patria 1-2 All Boys (Fase única)
+  data fora da temporada: 1928 1929-03-03 General San Martín 2-2 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-03-03 Del Plata 1-2 Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-03-03 Nacional de Adrogué 4-1 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-03-03 Palermo 2-1 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-03-03 Alvear 1-2 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-03-03 Progresista 3-0 Universal (Fase única)
+  data fora da temporada: 1928 1929-03-10 San Telmo 1-0 Progresista (Fase única)
+  data fora da temporada: 1928 1929-03-10 Universal 4-0 Alvear (Fase única)
+  data fora da temporada: 1928 1929-03-10 Sportivo Dock Sud 4-2 Palermo (Fase única)
+  data fora da temporada: 1928 1929-03-10 Nueva Chicago 2-0 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-03-10 Sportsman 4-1 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-03-10 Gutenberg 1-1 General San Martín (Fase única)
+  data fora da temporada: 1928 1929-03-10 Colegiales 1-0 Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-03-10 All Boys 2-0 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-03-10 Temperley 3-0 Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-06-09 Nacional de Adrogué - Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-06-23 Unión de Caseros 0-0 Temperley (Fase única)
+  data fora da temporada: 1928 1929-06-23 Sportivo Balcarce 2-3 All Boys (Fase única)
+  data fora da temporada: 1928 1929-06-23 Boca Alumni 1-1 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-06-23 Honor y Patria 2-3 Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-06-23 General San Martín 2-1 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-06-23 Del Plata 2-0 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-06-23 Palermo 1-2 Universal (Fase única)
+  data fora da temporada: 1928 1929-06-23 Alvear - San Telmo (Fase única)
+  data fora da temporada: 1928 1929-05-05 Progresista 3-1 Alvear (Fase única)
+  data fora da temporada: 1928 1929-05-05 San Telmo - Palermo (Fase única)
+  data fora da temporada: 1928 1929-05-05 Universal 2-0 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-05-05 Sportivo Dock Sud 3-1 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-05-05 Nueva Chicago 2-1 General San Martín (Fase única)
+  data fora da temporada: 1928 1929-05-05 Sportsman 1-0 Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-05-05 Gutenberg 0-1 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-05-05 Colegiales 3-0 Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-05-05 All Boys 1-2 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-07-14 Temperley 4-0 All Boys (Fase única)
+  data fora da temporada: 1928 1929-07-14 Unión de Caseros 0-5 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-07-14 Sportivo Balcarce - Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-07-14 Boca Alumni 3-0 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-07-14 Honor y Patria 3-1 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-07-14 General San Martín 3-1 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-07-14 Del Plata 1-0 Universal (Fase única)
+  data fora da temporada: 1928 1929-07-14 Nacional de Adrogué - San Telmo (Fase única)
+  data fora da temporada: 1928 1929-07-14 Palermo 2-0 Progresista (Fase única)
+  data fora da temporada: 1928 1929-04-21 Alvear 0-1 Palermo (Fase única)
+  data fora da temporada: 1928 1929-04-21 Progresista 3-1 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-04-21 San Telmo 4-1 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-04-21 Universal 2-1 General San Martín (Fase única)
+  data fora da temporada: 1928 1929-04-21 Sportivo Dock Sud 0-1 Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-04-21 Nueva Chicago 2-0 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-04-21 Sportsman 1-0 Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-04-21 Gutenberg 2-0 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-04-21 Colegiales 0-0 Temperley (Fase única)
+  data fora da temporada: 1928 1929-03-31 Del Plata 1-3 Progresista (Fase única)
+  data fora da temporada: 1928 1929-03-31 General San Martín 1-2 San Telmo (Fase única)
+  data fora da temporada: 1928 1929-03-31 Unión de Caseros 2-1 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-03-31 Sportivo Balcarce 2-1 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-06-30 All Boys 0-0 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-06-30 Boca Alumni 0-0 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-06-30 Temperley - Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-06-30 Honor y Patria - Universal (Fase única)
+  data fora da temporada: 1928 1929-06-30 Nacional de Adrogué - Alvear (Fase única)
+  data fora da temporada: 1928 1929-03-24 Palermo 1-0 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-03-24 Alvear 2-1 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-03-24 Progresista 2-1 General San Martín (Fase única)
+  data fora da temporada: 1928 1929-03-24 San Telmo 1-1 Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-03-24 Universal 0-0 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-03-24 Sportivo Dock Sud 1-0 Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-03-24 Nueva Chicago 3-1 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-03-24 Sportsman 1-0 Temperley (Fase única)
+  data fora da temporada: 1928 1929-03-24 Gutenberg 0-0 All Boys (Fase única)
+  data fora da temporada: 1928 1929-04-14 Colegiales 1-1 Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-04-14 All Boys 3-0 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-04-14 Temperley 3-1 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-04-14 Unión de Caseros 0-1 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-04-14 Sportivo Balcarce 0-0 Universal (Fase única)
+  data fora da temporada: 1928 1929-04-14 Boca Alumni 1-1 San Telmo (Fase única)
+  data fora da temporada: 1928 1929-04-14 Honor y Patria 4-0 Progresista (Fase única)
+  data fora da temporada: 1928 1929-04-14 General San Martín 2-0 Alvear (Fase única)
+  data fora da temporada: 1928 1929-04-14 Del Plata 0-0 Palermo (Fase única)
+  data fora da temporada: 1928 1929-07-07 Nacional de Adrogué 1-2 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-07-07 Palermo 0-0 General San Martín (Fase única)
+  data fora da temporada: 1928 1929-07-07 Alvear - Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-07-07 Progresista 2-0 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-07-07 San Telmo - Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-07-07 Universal 1-0 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-07-07 Sportivo Dock Sud 1-1 Temperley (Fase única)
+  data fora da temporada: 1928 1929-07-07 Nueva Chicago 2-2 All Boys (Fase única)
+  data fora da temporada: 1928 1929-07-07 Sportsman 1-3 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-05-12 Gutenberg 0-3 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-05-12 Colegiales 3-0 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-05-12 All Boys 4-0 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-05-12 Temperley 4-1 Universal (Fase única)
+  data fora da temporada: 1928 1929-05-12 Unión de Caseros - San Telmo (Fase única)
+  data fora da temporada: 1928 1929-05-12 Sportivo Balcarce 1-1 Progresista (Fase única)
+  data fora da temporada: 1928 1929-05-12 Boca Alumni 0-0 Alvear (Fase única)
+  data fora da temporada: 1928 1929-05-12 Honor y Patria 4-0 Palermo (Fase única)
+  data fora da temporada: 1928 1929-05-12 General San Martín 3-3 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-05-19 Del Plata 1-1 General San Martín (Fase única)
+  data fora da temporada: 1928 1929-05-19 Nacional de Adrogué 4-0 Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-05-19 Palermo 1-2 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-05-19 Alvear 1-2 Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-05-19 Progresista 1-0 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-05-19 San Telmo - Temperley (Fase única)
+  data fora da temporada: 1928 1929-05-19 Universal 4-2 All Boys (Fase única)
+  data fora da temporada: 1928 1929-05-19 Sportivo Dock Sud 0-1 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-05-19 Nueva Chicago 4-0 Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-04-28 Sportsman 1-0 Nueva Chicago (Fase única)
+  data fora da temporada: 1928 1929-04-28 Gutenberg 1-0 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-04-28 Colegiales 4-2 Universal (Fase única)
+  data fora da temporada: 1928 1929-04-28 All Boys 2-0 San Telmo (Fase única)
+  data fora da temporada: 1928 1929-04-28 Temperley 1-1 Progresista (Fase única)
+  data fora da temporada: 1928 1929-04-28 Unión de Caseros 4-1 Alvear (Fase única)
+  data fora da temporada: 1928 1929-04-28 Sportivo Balcarce 3-0 Palermo (Fase única)
+  data fora da temporada: 1928 1929-04-28 Boca Alumni 1-0 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-04-28 Honor y Patria 0-1 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-04-07 General San Martín 3-2 Honor y Patria (Fase única)
+  data fora da temporada: 1928 1929-04-07 Del Plata 2-1 Boca Alumni (Fase única)
+  data fora da temporada: 1928 1929-04-07 Nacional de Adrogué 2-1 Sportivo Balcarce (Fase única)
+  data fora da temporada: 1928 1929-04-07 Alvear 2-1 Temperley (Fase única)
+  data fora da temporada: 1928 1929-04-07 Progresista 0-0 All Boys (Fase única)
+  data fora da temporada: 1928 1929-04-07 San Telmo 2-1 Colegiales (Fase única)
+  data fora da temporada: 1928 1929-04-07 Universal 2-2 Gutenberg (Fase única)
+  data fora da temporada: 1928 1929-04-07 Sportivo Dock Sud 4-1 Sportsman (Fase única)
+  data fora da temporada: 1928 1929-06-30 Palermo 1-1 Unión de Caseros (Fase única)
+  data fora da temporada: 1928 1929-03-17 Nueva Chicago 1-0 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1928 1929-03-17 Sportsman 2-1 Universal (Fase única)
+  data fora da temporada: 1928 1929-03-17 Gutenberg 0-1 San Telmo (Fase única)
+  data fora da temporada: 1928 1929-03-17 Colegiales 1-0 Progresista (Fase única)
+  data fora da temporada: 1928 1929-03-17 All Boys 6-0 Alvear (Fase única)
+  data fora da temporada: 1928 1929-03-17 Temperley 5-1 Palermo (Fase única)
+  data fora da temporada: 1928 1929-03-17 Unión de Caseros 1-1 Nacional de Adrogué (Fase única)
+  data fora da temporada: 1928 1929-03-17 Sportivo Balcarce 4-1 Del Plata (Fase única)
+  data fora da temporada: 1928 1929-03-17 Boca Alumni 3-0 General San Martín (Fase única)
+  data fora da temporada: 1929 1930-01-05 General San Martín 3-0 Progresista (Fase única)
+  data fora da temporada: 1929 1930-01-05 Liberal Argentino 0-3 Honor y Patria (Fase única)
+  data fora da temporada: 1929 1930-01-05 Boca Alumni 2-1 Nueva Chicago (Fase única)
+  data fora da temporada: 1929 1930-01-05 Sportivo Acassuso - Sportsman (Fase única)
+  data fora da temporada: 1929 1930-01-05 Unión de Caseros 2-1 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1929 1930-01-05 Del Plata 1-3 Palermo (Fase única)
+  data fora da temporada: 1929 1930-01-05 Gutenberg - Sportivo Balcarce (Fase única)
+  data fora da temporada: 1929 1930-01-05 Temperley 5-0 Alvear (Fase única)
+  data fora da temporada: 1929 1930-01-05 Universal - Nacional de Adrogué (Fase única)
+  data fora da temporada: 1929 1930-01-05 San Telmo - All Boys (Fase única)
+  data fora da temporada: 1929 1930-01-12 Honor y Patria 2-0 Sportsman (Fase única)
+  data fora da temporada: 1929 1930-01-12 Porteño 2-2 Palermo (Fase única)
+  data fora da temporada: 1929 1930-01-12 Boca Alumni 1-0 Alvear (Fase única)
+  data fora da temporada: 1929 1930-01-12 Unión de Caseros 6-1 Universal (Fase única)
+  data fora da temporada: 1929 1930-01-12 Del Plata 0-2 Temperley (Fase única)
+  data fora da temporada: 1929 1930-01-12 All Boys - Gutenberg (Fase única)
+  data fora da temporada: 1929 1930-01-12 Liberal Argentino - Sportivo Balcarce (Fase única)
+  data fora da temporada: 1929 1930-01-12 San Telmo - General San Martín (Fase única)
+  data fora da temporada: 1929 1930-01-12 Nacional de Adrogué - Sportivo Acassuso (Fase única)
+  data fora da temporada: 1929 1930-01-12 Progresista - Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1930 1931-01-03 All Boys 1-0 Temperley (Fase final)
+  data fora da temporada: 1931 1932-01-09 Boca Alumni 3-1 Progresista (Desempate do 2º lugar)
+  data fora da temporada: 1931 1932-01-17 All Boys 3-0 Progresista (Desempate do 2º lugar)
+  data fora da temporada: 1931 1932-01-31 Boca Alumni 0-1 All Boys (Desempate do 2º lugar)
+  data fora da temporada: 1931 1932-02-07 Progresista 2-1 Boca Alumni (Desempate do 2º lugar)
+  data fora da temporada: 1931 1932-02-14 All Boys 5-2 Progresista (Desempate do 2º lugar)
+  data fora da temporada: 1931 1932-02-21 All Boys - Boca Alumni (Desempate do 2º lugar)
+  data fora da temporada: 1939 1940-01-21 All Boys 3-1 Barracas Central (Desempate do 2º lugar)
+  data fora da temporada: 1939 1940-01-07 All Boys 2-2 Temperley (Fase final)
+  data fora da temporada: 1939 1940-01-07 Defensores de Belgrano 1-3 Barracas Central (Fase final)
+  data fora da temporada: 1939 1940-01-07 Sportivo Dock Sud 1-5 Banfield (Fase final)
+  data fora da temporada: 1939 1940-01-14 Defensores de Belgrano 1-0 Banfield (Fase final)
+  data fora da temporada: 1939 1940-01-14 All Boys 5-3 Sportivo Dock Sud (Fase final)
+  data fora da temporada: 1939 1940-01-14 Barracas Central 2-1 Temperley (Fase final)
+  data fora da temporada: 1944 1945-01-06 Colegiales 5-1 Unión (Fase única)
+  data fora da temporada: 1944 1945-01-06 Nueva Chicago 0-1 Quilmes (Fase única)
+  data fora da temporada: 1944 1945-01-06 Temperley 4-2 Central Córdoba de Rosario (Fase única)
+  data fora da temporada: 1944 1945-01-06 Sportivo Acassuso 0-1 Argentinos Juniors (Fase única)
+  data fora da temporada: 1944 1945-01-06 Defensores de Belgrano 0-2 El Porvenir (Fase única)
+  data fora da temporada: 1944 1945-01-06 Talleres de Remedios de Escalada 1-0 Excursionistas (Fase única)
+  data fora da temporada: 1944 1945-01-06 Almagro 6-3 Tigre (Fase única)
+  data fora da temporada: 1944 1945-01-06 Sportivo Dock Sud 8-4 All Boys (Fase única)
+  data fora da temporada: 1944 1945-01-13 Argentino de Rosario 8-0 Los Andes (Fase única)
+  data fora da temporada: 1944 1945-01-13 Tiro Federal 3-2 Estudiantes de Buenos Aires (Fase única)
+  data fora da temporada: 1945 1946-01-05 Estudiantes de Buenos Aires 2-2 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1945 1946-01-05 Central Córdoba de Rosario 5-1 Excursionistas (Fase única)
+  data fora da temporada: 1945 1946-01-05 Sportivo Acassuso 1-0 Tiro Federal (Fase única)
+  data fora da temporada: 1945 1946-01-05 Temperley 5-5 Talleres de Remedios de Escalada (Fase única)
+  data fora da temporada: 1945 1946-01-05 Argentino de Rosario 5-1 Tigre (Fase única)
+  data fora da temporada: 1945 1946-01-05 Defensores de Belgrano 1-1 Unión (Fase única)
+  data fora da temporada: 1945 1946-01-05 Barracas Central 2-0 All Boys (Fase única)
+  data fora da temporada: 1945 1946-01-05 El Porvenir 3-1 Almagro (Fase única)
+  data fora da temporada: 1945 1946-01-06 Nueva Chicago 2-3 Quilmes (Fase única)
+  data fora da temporada: 1945 1946-01-06 Banfield 4-2 Los Andes (Fase única)
+  data fora da temporada: 1946 1947-01-04 Gimnasia La Plata 4-1 Temperley (Fase única)
+  data fora da temporada: 1946 1947-01-04 Quilmes 4-1 Sportivo Acassuso (Fase única)
+  data fora da temporada: 1946 1947-01-04 Unión 5-3 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1946 1947-01-04 Nueva Chicago 3-3 Excursionistas (Fase única)
+  data fora da temporada: 1946 1947-01-04 Estudiantes de Buenos Aires 1-1 Almagro (Fase única)
+  data fora da temporada: 1946 1947-01-04 Banfield 5-1 Central Córdoba de Rosario (Fase única)
+  data fora da temporada: 1946 1947-01-04 Defensores de Belgrano 0-1 Argentinos Juniors (Fase única)
+  data fora da temporada: 1946 1947-01-04 El Porvenir 1-1 Tiro Federal (Fase única)
+  data fora da temporada: 1946 1947-01-04 Los Andes 4-1 Argentino de Quilmes (Fase única)
+  data fora da temporada: 1946 1947-01-08 Argentino de Rosario 0-3 Talleres de Remedios de Escalada (Fase única)
+  data fora da temporada: 1946 1947-01-11 Barracas Central 1-1 Los Andes (Fase única)
+  data fora da temporada: 1946 1947-01-11 Argentino de Quilmes 2-1 El Porvenir (Fase única)
+  data fora da temporada: 1946 1947-01-11 Tiro Federal 5-3 Defensores de Belgrano (Fase única)
+  data fora da temporada: 1946 1947-01-11 Argentinos Juniors 2-1 Banfield (Fase única)
+  data fora da temporada: 1946 1947-01-11 Central Córdoba de Rosario 5-2 Estudiantes de Buenos Aires (Fase única)
+  data fora da temporada: 1946 1947-01-11 Almagro 4-2 Argentino de Rosario (Fase única)
+  data fora da temporada: 1946 1947-01-11 Talleres de Remedios de Escalada 3-2 Nueva Chicago (Fase única)
+  data fora da temporada: 1946 1947-01-11 Excursionistas 1-2 Unión (Fase única)
+  data fora da temporada: 1946 1947-01-11 Sportivo Dock Sud 1-1 Quilmes (Fase única)
+  data fora da temporada: 1946 1947-01-11 Sportivo Acassuso 3-1 Gimnasia La Plata (Fase única)
+  data fora da temporada: 1946 1947-01-18 Temperley 5-2 Sportivo Acassuso (Fase única)
+  data fora da temporada: 1946 1947-01-18 Gimnasia La Plata 1-4 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1946 1947-01-18 Quilmes 3-0 Excursionistas (Fase única)
+  data fora da temporada: 1946 1947-01-18 Unión 1-1 Talleres de Remedios de Escalada (Fase única)
+  data fora da temporada: 1946 1947-01-18 Nueva Chicago 0-1 Almagro (Fase única)
+  data fora da temporada: 1946 1947-01-18 Argentino de Rosario 5-3 Central Córdoba de Rosario (Fase única)
+  data fora da temporada: 1946 1947-01-18 Estudiantes de Buenos Aires 0-5 Argentinos Juniors (Fase única)
+  data fora da temporada: 1946 1947-01-18 Banfield 5-1 Tiro Federal (Fase única)
+  data fora da temporada: 1946 1947-01-18 Defensores de Belgrano 1-1 Argentino de Quilmes (Fase única)
+  data fora da temporada: 1946 1947-01-18 El Porvenir 9-1 Barracas Central (Fase única)
+  data fora da temporada: 1946 1947-01-25 Los Andes 3-1 El Porvenir (Fase única)
+  data fora da temporada: 1946 1947-01-25 Barracas Central 1-1 Defensores de Belgrano (Fase única)
+  data fora da temporada: 1946 1947-01-25 Argentino de Quilmes 3-1 Banfield (Fase única)
+  data fora da temporada: 1946 1947-01-25 Tiro Federal 8-2 Estudiantes de Buenos Aires (Fase única)
+  data fora da temporada: 1946 1947-01-25 Argentinos Juniors 5-0 Argentino de Rosario (Fase única)
+  data fora da temporada: 1946 1947-01-25 Central Córdoba de Rosario 1-1 Nueva Chicago (Fase única)
+  data fora da temporada: 1946 1947-01-25 Almagro 2-2 Unión (Fase única)
+  data fora da temporada: 1946 1947-01-25 Talleres de Remedios de Escalada 2-1 Quilmes (Fase única)
+  data fora da temporada: 1946 1947-01-25 Excursionistas 4-3 Gimnasia La Plata (Fase única)
+  data fora da temporada: 1946 1947-01-25 Sportivo Dock Sud 1-1 Temperley (Fase única)
+  data fora da temporada: 1949 1950-01-07 Unión 0-1 All Boys (Fase única)
+  data fora da temporada: 1949 1950-01-07 Barracas Central 3-5 Argentino de Quilmes (Fase única)
+  data fora da temporada: 1949 1950-01-07 Temperley 4-2 Excursionistas (Fase única)
+  data fora da temporada: 1949 1950-01-07 Talleres de Remedios de Escalada 3-1 Almagro (Fase única)
+  data fora da temporada: 1949 1950-01-07 Argentino de Rosario 3-1 Tiro Federal (Fase única)
+  data fora da temporada: 1949 1950-01-07 Colegiales 1-2 Central Córdoba de Rosario (Fase única)
+  data fora da temporada: 1949 1950-01-07 Estudiantes de Buenos Aires 0-5 El Porvenir (Fase única)
+  data fora da temporada: 1949 1950-01-07 Defensores de Belgrano 3-2 Los Andes (Fase única)
+  data fora da temporada: 1949 1950-01-07 Quilmes 5-0 Sportivo Dock Sud (Fase única)
+  data fora da temporada: 1949 1950-01-07 Argentinos Juniors 2-1 Colón (Fase única)
+  data fora da temporada: 1966 1967-01-03 San Telmo 3-1 Deportivo Italiano (Reducido: 1ª fase)
+  data fora da temporada: 1966 1967-01-03 Tigre 1-0 Los Andes (Reducido: 1ª fase)
+  data fora da temporada: 1966 1967-01-06 Deportivo Italiano 2-5 San Telmo (Reducido: 1ª fase)
+  data fora da temporada: 1966 1967-01-06 Los Andes 1-1 Tigre (Reducido: 1ª fase)
+  data fora da temporada: 1966 1967-01-10 All Boys 1-1 Nueva Chicago (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-10 Deportivo Morón 0-0 Temperley (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-10 San Telmo 1-2 Deportivo Español (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-10 Tigre 2-0 Almagro (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-13 Nueva Chicago 4-2 All Boys (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-13 Temperley 3-3 Deportivo Morón (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-13 Deportivo Español 3-2 San Telmo (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-13 Almagro 4-2 Tigre (Reducido: quartas de final)
+  data fora da temporada: 1966 1967-01-20 Deportivo Español 2-0 Temperley (Reducido: semifinal)
+  data fora da temporada: 1966 1967-01-20 Almagro 1-0 Nueva Chicago (Reducido: semifinal)
+  data fora da temporada: 1966 1967-01-24 Temperley 0-2 Deportivo Español (Reducido: semifinal)
+  data fora da temporada: 1966 1967-01-24 Nueva Chicago 3-0 Almagro (Reducido: semifinal)
+  data fora da temporada: 1966 1967-01-27 Deportivo Español 2-1 Nueva Chicago (Reducido: final)
+  data fora da temporada: 1966 1967-01-30 Nueva Chicago 2-3 Deportivo Español (Reducido: final)
+  clube com 2+ jogos no mesmo dia: 64 casos em 9 edições: 1904 (9), 1905 (7), 1927 (1), 1930 (3), 1931 (12), 1932 (21), 1933 (6), 1934 Asociación (3), 1943 (2)
+  [8c2778dd] clube com 2+ jogos no mesmo dia: 64 casos em 9 edições: 1904 (9), 1905 (7), 1927 (1), 1930 (3), 1931 (12), 1932 (21), 1933 (6), 1934 Asociación (3), 1943 (2)

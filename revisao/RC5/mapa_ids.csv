@@ -147,3 +147,7 @@ RC5-145,BR5-N01,bra-ce-1,alta,banco-painel
 RC5-146,BR5-N02,bra-sp-1,baixa,coleta-brasil
 RC5-147,BR5-N03,bra-ba-1; bra-mt-1; bra-pa-1; bra-al-1,media,coleta-brasil
 RC5-148,BR5-N04,bra-pa-1,media,coleta-brasil
+RC5-149,SA5-N01,arg-2,baixa,coleta-sulamerica
+RC5-150,SA5-N02,arg-1,media,coleta-sulamerica
+RC5-151,SA5-N03,arg-3,baixa,coleta-sulamerica
+RC5-152,SA6-N01,col-copa,baixa,coleta-sulamerica
