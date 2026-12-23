@@ -119,8 +119,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` | pronto |
 | 43 | — | 143 | Libéria (LBR) | `lbr-1` | pronto |
 | 44 | — | 144 | Etiópia (ETH) | `eth-1` | pronto |
-| 45 | — | 147 | Lesoto (LES) | `les-1` |  |
-| 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` |  |
+| 45 | — | 147 | Lesoto (LES) | `les-1` | pronto |
+| 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` | **próximo** |
 | 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` |  |
 | 48 | — | 179 | Maurício (MRI) | `mri-1` |  |
 | 49 | — | 180 | Chade (CHA) | `cha-1` |  |
@@ -175,7 +175,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `sle-1` Serra-Leonês | 38 (1980–2025/26) | 2.384 | 43 | "Coleta Serra Leoa (sle-1)..." (23/12; teste OK) | sim (23/12) |
 | `bdi-1` Burundiano | 62 (1963–2025/26) | 3.762 | 65 | "Coleta Burundi (bdi-1)..." (23/12; teste OK) | sim (23/12) |
 | `lbr-1` Liberiano | 55 (1963–2025/26) | 2.296 | 75 | "Coleta Libéria (lbr-1)..." (23/12; teste OK) | sim (23/12) |
-| `eth-1` Etíope | 80 (1944–2025/26) | 5.175 | 75 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `eth-1` Etíope | 80 (1944–2025/26) | 5.175 | 75 | "Coleta Etiópia (eth-1)..." (23/12; teste OK) | sim (23/12) |
+| `les-1` Lesotiano | 56 (1970–2025/26) | 3.667 | 55 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -330,7 +331,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     edições: 79 campeões e 2019/20 sem campeão; as ligas regionais italianas, 1945 a 1947, o campeonato de Shoa, o
     play-off de 2020/21 e a 2026/27 fora; os clubes de Asmara e da Eritreia com país ERI; 1991, 1992 e 2006/07 com o
     campeão dado pela federação; 2005/06 e 2007/08 com classificação parcial). Pacote pronto em 23/12 (teste de carga
-    OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (59ca8665).
+13af. `les-1` (Lesoto): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1970 a 2025/26, 56
+    edições, todas com campeão; 1969, a era colonial e a 2026/27 fora; de 1970 a 1987, em 1990, 1991 e de 1994 a 1997/98
+    só o campeão; rótulos como as páginas da RSSSF, com 1997/98 e a 2021/22 de dez/2020 a mai/2022). Pacote pronto em
+    23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    Depois, `cta-1` (República Centro-Africana): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -588,6 +594,40 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Lesoto (`les-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a liga nacional desde 1970
+  (National Premier League, Castle, Buddie e Lesotho Premier League), como a lista da RSSSF (`tablesl/lesochamp.html`,
+  "Number of Titles (56)"): 56 edições, todas com campeão. Rótulos como as páginas da RSSSF: ano civil de 1970 a 1997,
+  1997/98 (a lista diz 1998), ano civil em 1999 e 2000, duas metades de 2000/01 a 2019/20, 2021/22 (dez/2020 a
+  mai/2022, a página "Lesotho 2020-22"; ano_inicio 2020) e duas metades de 2022/23 a 2025/26 (`ROTULO_LISTA` em
+  `edicoes.py`). Fora: 1969 ("not considered official"), a era colonial (só copas), a 2026/27, as copas, os play-offs de
+  acesso e rebaixamento e a A-Division.
+- **Decisões do Guilherme (23/12, opção A):** em 1999 o "Championship Playoff" (a Independence Cup de outubro) entra como
+  fase final; as tabelas parciais (os grupos de 2000, 2001/02, 2004/05, 2005/06) não viram classificação (`SO_CAMPEAO`);
+  2004/05 com o Likhopo; 2019/20 com o Bantu, campeão declarado, e os 129 jogos; 2017/18 sem o Sundawana
+  (`DESCARTA_CLUBE`, novo no `explicacoes.py` e no `conferir.py` da liga: os jogos do clube saem do pacote); LPF = RLDF
+  = LDF, LPS = LCS, Maseru United = Maseru Brothers.
+- De 1970 a 1987, em 1990, 1991 e de 1994 a 1997/98 só o campeão; 1988, 1989, 1992, 1993 e 2011/12 só a tabela final
+  (`Edicao.tabelas`); de 1999 a 2006/07 trechos por linha (`_TRECHOS`), "jogos incompletos"; o topo da página em 2000/01
+  e 2002/03 (`parcial`) e só a ordem do topo em 1999 e 2000 (`SO_ORDEM`, novo no `importar.py`); `NUM_CLUBES` dá o
+  número de clubes da página quando a classificação só tem o topo ou o campeão. 2 pontos por vitória até 1993; 3 de 1999
+  em diante.
+- Casos especiais: 1999 (cinco jogos repetidos e "Leribe 1-1 Linare" fora: `CORRIGE` e `EXATOS`; as datas das rodadas e o
+  "[Oct ?]" do playoff: `CONSERTA_TEXTO`); 2000/01 (Matlama x Lerotholi abandonado, pontos ao Lerotholi: `CORRIGE`);
+  2008/09 (a linha do Joy, 12-8-9, consertada pelos jogos nas duas tabelas da página); 2009/10 (3 gols tirados do Rovers:
+  a divergência fica, explicada); 2021/22 (as datas sem ano são de 2021: `ANO_UNICO`); 2025/26 (o 6-1 do Lijabatho, que
+  a liga contou 5-1: `CORRIGE`); 1993 (a linha do Bantu não fecha: `OBS_CLASS`, novo no `importar.py`).
+- Identidade pelas notas da RSSSF ("formerly", "includes", "aka", "were renamed"; ver `clubes_les.py`). Nomes genéricos
+  levam a cidade ("Arsenal de Maseru", "Bantu de Mafeteng", "Roaring Lions de Maputsoe", "Joy de Hlotse") ou o país
+  ("Chelsea (Lesoto)").
+- ogol ("Campeonato do Lesoto", competição 3292; o menu vem da página de vencedores da 2026/27): só responde pela URL com
+  o slug e o canonical conferido (`baixar_ogol.py` tem o seu próprio calendário). Jogos de 2017/18 a 2025/26 e a final de
+  2000 (1.661 casados); erra o ano de várias datas (3º passo do `outras_fontes.casar`: o par de clubes e o placar), troca
+  o mando em 3 jogos e chama o ACE Maseru de "Arsenal Maseru" (2023/24 e 2024/25) e o Limkokwing University de "Likila
+  United" (2023/24) (`EXPLICACOES`). Wikipédia: a lista de campeões do artigo en "Lesotho Premier League" (2ª fonte do
+  campeão: bate em 56 de 56), a lista de artilheiros (duas fontes em 4 anos) e as tabelas dos artigos de temporada en
+  (2015/16 em diante, "Sports table") e fr (2006/07 em diante, "Foot classement").
 
 **Etiópia (`eth-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde 1944 (o National Championship, os playoffs entre os campeões regionais, de 1944 a 1997; a National League e a Premier League desde 1997/98), como a lista da RSSSF (`tablese/ethichamp.html`, "Number of Titles (79; ...)") e as Wikipédias en, fr e pt: 80 edições, 79 com campeão e a 2019/20 sem campeão (anulada pela Covid-19, com a tabela da interrupção). Temporadas: ano civil de 1944 a 1997 (1945 a 1947 não houve) e duas metades de 1997/98 a 2025/26 (a lista usa o ano do fim: `ROTULO_LISTA`); o 1997 (o playoff) e o 1997/98 (a 1ª National League) são edições diferentes. Fora: as ligas regionais da ocupação italiana (1938/39 e 1939/40), o campeonato de Shoa e as ligas regionais das páginas, o play-off de acesso e rebaixamento de 2020/21, a 2026/27, as copas e a 2ª divisão.
@@ -1708,6 +1748,17 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Lesoto):**
+- A 1ª divisão começa no título ("Castle Premier League", "Premier League", "Buddie Premier League", "Lesotho Premier
+  League"); de 2009/10 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros. Acaba em "Cup
+  Tournaments", nas copas (Independence Cup, Top 4, Top 8, Soccer Spectacular, Four Rivers Trading Trophy), na 2ª divisão
+  ("A-Division", "Second Level") e nos play-offs de acesso e rebaixamento. A leso2022 não existe: a 2021/22 é a leso2021.
+- Em 1999 as datas de duas rodadas vêm sem colchetes ("Round  Apr 17,18") e o playoff do título vem com o título de copa
+  ("Independence Cup [Oct 1999]"); notas na linha de baixo do jogo eram lidas como autores ("[tba]", 2012/13; "[first
+  loss for leaders LPS]", 2000/01); a cidade no lugar do adversário ("Leribe", 1999; "Teyateyaneng", 2006/07); a tabela de
+  2008/09 se repete no fim da liga com o mesmo erro; "[... the league included it as 5-1 in the standings]" (2025/26) era
+  lida pelo leitor comum como resultado dado.
 
 **RSSSF (Etiópia):**
 - A lista de campeões é a `tablese/ethichamp.html` (o padrão de 4 letras, "ethi"; "ethchamp" e "ethiochamp" dão 404). De 1998 em diante a lista usa o ano do fim ("1998" é a 1997/98); as páginas usam duas metades e o nome do arquivo, o ano do fim (`ethi98` é a 1997/98, `ethi2026` a 2025/26). De 1944 a 1997 só há 12 páginas (`ethi44`, `ethi48`, `ethi53`, `ethi64`, `ethi72`, `ethi84`, `ethi85`, `ethi88`, `ethi89`, `ethi94`, `ethi96`, `ethi97`), mais as da era italiana (`ethi38` a `ethi41`, fora).

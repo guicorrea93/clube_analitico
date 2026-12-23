@@ -2857,3 +2857,53 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Etiópia (ETH).
+
+## Recado de fim de coleta — les-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `les-1` (Campeonato Lesotiano), 56 edições de 1970 a 2025/26, todas com campeão; 3.667 jogos
+   (todos da RSSSF; 26 decididos fora de campo, 26 abandonados, 3 não jogados, 2 só com o vencedor); 8.237 gols, 3 com
+   autor; 0 cartões; 55 clubes, todos novos; artilheiros em 4 anos (os de duas fontes, como no COD1-009). Fontes: RSSSF
+   (lista de campeões, sem vice; as páginas de temporada: a tabela final em 1988, 1989, 1992, 1993 e 2011/12, parte dos
+   jogos de 1999 a 2006/07, a temporada inteira de 2007/08 em diante), ogol (Campeonato do Lesoto: os jogos de 2017/18 a
+   2025/26 e a final de 2000, para conferir; 1.661 casados), Wikipédia (a lista de campeões e a de artilheiros do artigo
+   en, os artigos de temporada en e fr como 3ª fonte da tabela).
+2. **Commit:** o deste recado (`Coleta Lesoto (les-1): 56 edições, 3.667 jogos`).
+3. **Teste de carga:** `les-1: 56 edições, 3667 jogos, 55 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `les-1`; **país novo: LES (Lesoto, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 1970 a 1997, 1997/98 (a lista da RSSSF diz 1998), ano civil em 1999 e 2000, duas
+     metades de 2000/01 a 2019/20, **2021/22 de dez/2020 a mai/2022** (ano_inicio 2020, ano_fim 2022; a Wikipédia en e o
+     ogol dizem 2020/21) e duas metades de 2022/23 a 2025/26; não há edição 1998 nem 2020/21;
+   - **2 pontos por vitória até 1993**, 3 de 1999 em diante (de 1994 a 1997/98 não há tabela; fica o 3);
+   - **25 edições só com o campeão** (1970 a 1987, 1990, 1991, 1994 a 1997/98) e **5 só com a tabela final** (1988, 1989,
+     1992, 1993 e 2011/12);
+   - **9 edições com "jogos incompletos"** (1999 a 2006/07): a classificação só tem o campeão em 2001/02, 2003/04,
+     2004/05 e 2005/06 (tabelas parciais, decisão do Guilherme) e só o topo em 1999, 2000, 2000/01 e 2002/03; em 2006/07
+     a tabela final de 16 clubes com 37 jogos;
+   - **1999**: a liga parcial e a fase final ("Championship Playoff", 6 jogos, que deu o título ao LDF); **2000**: só a
+     final entre os vencedores dos grupos (LPS 3-1 LDF);
+   - **2019/20**: abandonada pela Covid-19 com 129 jogos, Bantu campeão declarado, sem rebaixados;
+   - **2017/18**: 13 clubes (o Sundawana foi expulso; os jogos dele estão fora do pacote).
+5. **Decisões tomadas:** escopo e as decisões do Guilherme (23/12, opção A em todas); identidade pelas notas da RSSSF:
+   Lesotho Defence Force = RLDF = LPF, Lesotho Correctional Services = LPS, Maseru Brothers = Maseru United, Sundawana =
+   Mpharane Celtics, Likila United = Qalo; juntados sem nota explícita: LMPS = RLMP (1988 a 1993), Roma Rovers = NUL
+   Rovers = Maseru Rovers, Mazenod Swallows = Maseru Swallows, Mphatlalatsane (Maseru e depois Leribe); separados o LMPS
+   de Mafeteng (2006/07) e o Police (Maseru), campeão de 1972; o "Arsenal Maseru" do ogol de 2023/24 e 2024/25 é o ACE
+   Maseru e o "Likila United" de 2023/24 é o Limkokwing University (os jogos batem); 1999 sem os cinco jogos repetidos de
+   9 e 10/08; 2008/09 com a linha do Joy consertada pelos jogos (12-9-9); 2025/26 com o 6-1 do Lijabatho (a liga contou
+   5-1, a tabela da RSSSF conta 6-1). Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1970 a 1998 e a maior parte de 1999 a 2006/07 (a RSSSF só tem o campeão
+   até 1987, tabelas em 4 anos e de 1 a 66 jogos por temporada de 1999 a 2006/07); os jogos de 2011/12; os vices de
+   1970 a 1987, 1990, 1991, 1994 a 1997/98 e de 2001/02, 2003/04, 2004/05 e 2005/06; fonte que resolveria: o arquivo da
+   Lesotho Football Association (LeFA) ou a imprensa de Maseru (Lesotho Times, Public Eye); quase todos os autores dos
+   gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 1999 (a liga parcial, a linha "Leribe 1-1 Linare" e a rodada repetida de 9 e
+   10/08); 2000, 2000/01 e 2002/03 (o topo da classificação); 2008/09 (a linha do Joy); 2009/10 (os 3 gols tirados do
+   Roma Rovers); 1993 (a linha do Bantu, "mistake apparently with Bantu"); a identidade do LMPS e do RLMP, do Roma Rovers
+   e do Maseru Rovers, do Mazenod Swallows e do Maseru Swallows e do Police de 1972; o ACE Maseru (o ogol o chama de
+   "Arsenal Maseru", com o código do Arsenal: seria o mesmo clube?).
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Lesoto (LES).
