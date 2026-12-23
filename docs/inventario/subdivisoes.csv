@@ -139,3 +139,180 @@ BOL;N;Pando;departamento
 BOL;P;Potosí;departamento
 BOL;S;Santa Cruz;departamento
 BOL;T;Tarija;departamento
+ENG;BED;Bedfordshire;condado
+ENG;BBK;Berkshire e Buckinghamshire (Berks & Bucks);condado
+ENG;BIR;Birmingham;condado
+ENG;CAM;Cambridgeshire;condado
+ENG;CHS;Cheshire;condado
+ENG;CON;Cornualha (Cornwall);condado
+ENG;CUM;Cumberland;condado
+ENG;DER;Derbyshire;condado
+ENG;DEV;Devon;condado
+ENG;DOR;Dorset;condado
+ENG;DUR;Durham;condado
+ENG;ERY;East Riding (Yorkshire);condado
+ENG;ESS;Essex;condado
+ENG;GLS;Gloucestershire;condado
+ENG;HAM;Hampshire (com Ilha de Wight e Ilhas do Canal);condado
+ENG;HEF;Herefordshire;condado
+ENG;HRT;Hertfordshire;condado
+ENG;HUN;Huntingdonshire;condado
+ENG;KEN;Kent;condado
+ENG;LAN;Lancashire;condado
+ENG;LEI;Leicestershire e Rutland;condado
+ENG;LIN;Lincolnshire;condado
+ENG;LIV;Liverpool;condado
+ENG;LON;Londres;condado
+ENG;MAN;Manchester;condado
+ENG;MDX;Middlesex;condado
+ENG;NFK;Norfolk;condado
+ENG;NRY;North Riding (Yorkshire);condado
+ENG;NTH;Northamptonshire;condado
+ENG;NBL;Northumberland;condado
+ENG;NTT;Nottinghamshire;condado
+ENG;OXF;Oxfordshire;condado
+ENG;SHH;Sheffield e Hallamshire;condado
+ENG;SHR;Shropshire;condado
+ENG;SOM;Somerset;condado
+ENG;STS;Staffordshire;condado
+ENG;SFK;Suffolk;condado
+ENG;SRY;Surrey;condado
+ENG;SSX;Sussex;condado
+ENG;WRY;West Riding (Yorkshire);condado
+ENG;WES;Westmorland;condado
+ENG;WIL;Wiltshire;condado
+ENG;WOR;Worcestershire;condado
+ITA;65;Abruzzo;região
+ITA;75;Apúlia;região
+ITA;77;Basilicata;região
+ITA;78;Calábria;região
+ITA;72;Campânia;região
+ITA;45;Emília-Romanha;região
+ITA;36;Friul-Veneza Júlia;região
+ITA;42;Ligúria;região
+ITA;25;Lombardia;região
+ITA;62;Lácio;região
+ITA;57;Marcas;região
+ITA;67;Molise;região
+ITA;PVA;Piemonte e Vale de Aosta (código criado: o comitato regionale da LND junta as duas regiões, ISO 21 e 23, porque o Vale de Aosta não tem comitato próprio);região
+ITA;88;Sardenha;região
+ITA;82;Sicília;região
+ITA;52;Toscana;região
+ITA;32;Trentino-Alto Ádige;região
+ITA;34;Vêneto;região
+ITA;55;Úmbria;região
+ESP;AN;Andaluzia (os grupos IX e X da Tercera Federación incluem Melilla e Ceuta);comunidade autônoma
+ESP;AR;Aragão;comunidade autônoma
+ESP;AS;Astúrias;comunidade autônoma
+ESP;BI;Biscaia (Vizcaya);comunidade autônoma
+ESP;CB;Cantábria;comunidade autônoma
+ESP;CN;Canárias;comunidade autônoma
+ESP;CL;Castela e Leão;comunidade autônoma
+ESP;CM;Castela-La Mancha;comunidade autônoma
+ESP;CT;Catalunha;comunidade autônoma
+ESP;VC;Comunidade Valenciana;comunidade autônoma
+ESP;MD;Comunidade de Madri (Federación Castellana/Centro antes de 1940);comunidade autônoma
+ESP;EX;Estremadura (Federación Oeste antes de 1935);comunidade autônoma
+ESP;HM;Federación Hispano-Marroquí (protetorado espanhol no Marrocos, Ceuta e Melilla, 1931-1956): código criado;comunidade autônoma
+ESP;LEV;Federación Levantina (Valência, Castellón, Alicante e Múrcia): código criado;comunidade autônoma
+ESP;NORTE;Federación Regional Norte (Biscaia, Guipúscoa e vizinhas, 1913-1922): código criado;comunidade autônoma
+ESP;GA;Galiza;comunidade autônoma
+ESP;SS;Guipúscoa (Gipuzkoa);comunidade autônoma
+ESP;IB;Ilhas Baleares;comunidade autônoma
+ESP;RI;La Rioja;comunidade autônoma
+ESP;NC;Navarra;comunidade autônoma
+ESP;PV;País Basco;comunidade autônoma
+ESP;MC;Região de Múrcia;comunidade autônoma
+GER;BA;Baden do Norte (Badischer FV), código próprio;associação regional
+GER;SB;Baden do Sul (Südbadischer FV), código próprio;associação regional
+GER;NI;Baixa Saxônia (Niedersächsischer FV);associação regional
+GER;NR;Baixo Reno (Fußballverband Niederrhein), código próprio;associação regional
+GER;BY;Baviera (Bayerischer FV);associação regional
+GER;BE;Berlim (Berliner FV, antes VBB Berlim-Brandemburgo);associação regional
+GER;BB;Brandemburgo (FLB);associação regional
+GER;HB;Bremen (Bremer FV);associação regional
+GER;HH;Hamburgo (Hamburger FV);associação regional
+GER;HE;Hesse (Hessischer FV);associação regional
+GER;MV;Mecklemburgo-Pomerânia Ocidental (LFV MV);associação regional
+GER;MR;Médio Reno (Fußball-Verband Mittelrhein), código próprio;associação regional
+GER;RL;Renânia (Fußballverband Rheinland), código próprio, norte da Renânia-Palatinado;associação regional
+GER;SL;Sarre (Saarländischer FV);associação regional
+GER;SN;Saxônia (Sächsischer FV);associação regional
+GER;ST;Saxônia-Anhalt (FSA);associação regional
+GER;SH;Schleswig-Holstein (SHFV);associação regional
+GER;SW;Sudoeste (Südwestdeutscher FV: Palatinado e Rheinhessen), código próprio;associação regional
+GER;TH;Turíngia (TFV);associação regional
+GER;WF;Vestfália (FLVW), código próprio, parte da Renânia do Norte-Vestfália;associação regional
+GER;WU;Württemberg (Württembergischer FV), código próprio;associação regional
+GDR;BLN;Berlim Oriental;distrito
+GDR;BB;Brandemburgo (zona soviética, 1946-1952);estado (Land)
+GDR;CBS;Cottbus;distrito
+GDR;DRS;Dresden;distrito
+GDR;ERF;Erfurt;distrito
+GDR;FFO;Frankfurt (Oder);distrito
+GDR;GRA;Gera;distrito
+GDR;HAL;Halle;distrito
+GDR;KMS;Karl-Marx-Stadt (Chemnitz até 1953);distrito
+GDR;LPZ;Leipzig;distrito
+GDR;MAG;Magdeburg;distrito
+GDR;MV;Mecklemburgo (zona soviética, 1946-1952);estado (Land)
+GDR;NBG;Neubrandenburg;distrito
+GDR;POT;Potsdam;distrito
+GDR;ROS;Rostock;distrito
+GDR;SN;Saxônia (zona soviética, 1946-1952);estado (Land)
+GDR;ST;Saxônia-Anhalt (zona soviética, 1946-1952);estado (Land)
+GDR;SWN;Schwerin;distrito
+GDR;SUH;Suhl;distrito
+GDR;TH;Turíngia (zona soviética, 1946-1952);estado (Land)
+FRA;ALP;Alpes (comitê USFSA);liga regional
+FRA;ALS;Alsácia (Ligue d'Alsace 1919-2016);liga regional
+FRA;AFN;Alsácia e norte do Franco-Condado, região de Belfort (comitê USFSA, só em 1913-14);liga regional
+FRA;ATL;Atlântico, região de Nantes (comitê USFSA / Ligue Atlantique 1967-2016);liga regional
+FRA;AUV;Auvérnia (comitê USFSA / Ligue d'Auvergne 1922-2016);liga regional
+FRA;BNO;Baixa Normandia (comitê USFSA / Ligue de Basse-Normandie 1979-2016);liga regional
+FRA;BFC;Borgonha-Franco-Condado (comitê USFSA / Ligue de Bourgogne-Franche-Comté, depois Bourgogne);liga regional
+FRA;BBN;Bourbonnais (comitê USFSA);liga regional
+FRA;BRE;Bretanha (comitê USFSA da Bretagne / Ligue de l'Ouest, hoje Ligue de Bretagne);liga regional
+FRA;CEN;Centro (Ligue du Centre, hoje Centre-Val de Loire);liga regional
+FRA;COC;Centro-Oeste (Ligue du Centre-Ouest 1919-2016);liga regional
+FRA;CHA;Champagne (comitê USFSA / Ligue du Nord-Est, depois Champagne-Ardenne);liga regional
+FRA;CHR;Charentes (comitê USFSA);liga regional
+FRA;CAZ;Costa Azul (comitê USFSA da Côte d'Azur);liga regional
+FRA;COR;Córsega (Ligue de Corse);liga regional
+FRA;FCO;Franco-Condado (Ligue de Franche-Comté 1947-2016);liga regional
+FRA;LAN;Languedoc (comitê USFSA / Ligue du Languedoc-Roussillon 1979-2016);liga regional
+FRA;LIT;Litoral, região de Marselha (comitê USFSA do Littoral);liga regional
+FRA;LOR;Lorena (comitê USFSA / Ligue de Lorraine 1920-2016);liga regional
+FRA;LYO;Lyonnais (comitê USFSA / Ligue du Lyonnais, depois Rhône-Alpes);liga regional
+FRA;MAI;Maine (comitê USFSA / Ligue du Maine 1980-2016);liga regional
+FRA;MID;Midi (comitê USFSA / Ligue du Midi, depois Midi-Pyrénées);liga regional
+FRA;NOR;"Nord (comitê USFSA do Nord / Ligue du Nord, depois Nord-Pas-de-Calais; zona proibida 1940-42)";liga regional
+FRA;NMD;Normandia, a Alta Normandia (comitê USFSA / Ligue de Normandie até 2016);liga regional
+FRA;PAR;Paris (comitê USFSA de Paris / Ligue de Paris, hoje Paris-Île-de-France);liga regional
+FRA;PIC;Picardia (comitê USFSA / Ligue de Picardie 1919-1922 e 1967-2016);liga regional
+FRA;MED;Sudeste e Mediterrâneo (Ligue du Sud-Est, depois Méditerranée);liga regional
+FRA;SOU;Sudoeste (comitê USFSA / Ligue du Sud-Ouest, depois Aquitaine);liga regional
+FRA;TOU;Touraine (comitê USFSA);liga regional
+POR;AFG;Associação de Futebol da Guarda;associação distrital
+POR;AFH;Associação de Futebol da Horta (Faial, Pico, Flores e Corvo);associação distrital
+POR;AFM;Associação de Futebol da Madeira (antiga AF Funchal);associação distrital
+POR;AFAH;Associação de Futebol de Angra do Heroísmo (Terceira, Graciosa, São Jorge);associação distrital
+POR;AFA;Associação de Futebol de Aveiro;associação distrital
+POR;AFBJ;Associação de Futebol de Beja;associação distrital
+POR;AFB;Associação de Futebol de Braga;associação distrital
+POR;AFBR;Associação de Futebol de Bragança;associação distrital
+POR;AFCB;Associação de Futebol de Castelo Branco;associação distrital
+POR;AFC;Associação de Futebol de Coimbra;associação distrital
+POR;AFLR;Associação de Futebol de Leiria;associação distrital
+POR;AFL;Associação de Futebol de Lisboa;associação distrital
+POR;AFPD;Associação de Futebol de Ponta Delgada (São Miguel e Santa Maria);associação distrital
+POR;AFPT;Associação de Futebol de Portalegre;associação distrital
+POR;AFS;Associação de Futebol de Santarém;associação distrital
+POR;AFST;Associação de Futebol de Setúbal;associação distrital
+POR;AFVC;Associação de Futebol de Viana do Castelo;associação distrital
+POR;AFVR;Associação de Futebol de Vila Real;associação distrital
+POR;AFV;Associação de Futebol de Viseu;associação distrital
+POR;AFE;Associação de Futebol de Évora;associação distrital
+POR;AFAL;Associação de Futebol do Algarve (distrito de Faro);associação distrital
+POR;AFP;Associação de Futebol do Porto;associação distrital
+POR;ACO;Açores (Região Autónoma, as três associações juntas, ISO PT-20);associação distrital

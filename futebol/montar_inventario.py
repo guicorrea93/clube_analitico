@@ -38,11 +38,36 @@ sys.path.insert(0, str(ROOT))
 # na ordem da página: o mundo, depois cada confederação (as continentais e os países pelo ranking do plano de coleta)
 PAISES = {"MUNDO": "Mundo (globais e intercontinentais)", "CONMEBOL": "América do Sul (continentais e internacionais)",
           "BRA": "Brasil", "ARG": "Argentina", "COL": "Colômbia", "URU": "Uruguai", "ECU": "Equador", "PAR": "Paraguai",
-          "VEN": "Venezuela", "CHI": "Chile", "PER": "Peru", "BOL": "Bolívia"}
-FEMININOS = {"ARG", "COL", "VEN", "BOL"}   # "Províncias da Argentina", "Estados do Brasil"
+          "VEN": "Venezuela", "CHI": "Chile", "PER": "Peru", "BOL": "Bolívia",
+          # UEFA, pelo coeficiente de países (foto de 24/11/2026, coleta/comum-europa/COMECE-AQUI.md); os extintos logo depois
+          # do sucessor
+          "UEFA": "Europa (continentais e internacionais)",
+          "ENG": "Inglaterra", "ITA": "Itália", "ESP": "Espanha", "GER": "Alemanha", "GDR": "Alemanha Oriental",
+          "SAA": "Sarre", "FRA": "França", "POR": "Portugal", "BEL": "Bélgica", "NED": "Holanda", "TUR": "Turquia",
+          "GRE": "Grécia", "CZE": "Tchéquia", "TCH": "Tchecoslováquia", "POL": "Polônia", "NOR": "Noruega",
+          "DEN": "Dinamarca", "CYP": "Chipre", "SUI": "Suíça", "AUT": "Áustria", "HUN": "Hungria", "CRO": "Croácia",
+          "SWE": "Suécia", "SCO": "Escócia", "ROU": "Romênia", "UKR": "Ucrânia", "AZE": "Azerbaijão", "ISR": "Israel",
+          "SVN": "Eslovênia", "SVK": "Eslováquia", "BUL": "Bulgária", "SRB": "Sérvia", "YUG": "Iugoslávia",
+          "RUS": "Rússia", "URS": "União Soviética", "ISL": "Islândia", "IRL": "Irlanda", "ARM": "Armênia",
+          "LVA": "Letônia", "BIH": "Bósnia", "KVX": "Kosovo", "FIN": "Finlândia", "KAZ": "Cazaquistão",
+          "LIE": "Liechtenstein", "MDA": "Moldávia", "FRO": "Ilhas Faroé", "ALB": "Albânia", "MKD": "Macedônia do Norte",
+          "BLR": "Belarus", "LTU": "Lituânia", "GIB": "Gibraltar", "AND": "Andorra", "MLT": "Malta", "EST": "Estônia",
+          "GEO": "Geórgia", "NIR": "Irlanda do Norte", "LUX": "Luxemburgo", "MNE": "Montenegro", "WAL": "País de Gales",
+          "SMR": "San Marino"}
+# a preposição do título ("Províncias da Argentina", "Estados do Brasil", "Distritos de Portugal"); o padrão é "do"
+PREPOSICAO = {"ARG": "da", "COL": "da", "VEN": "da", "BOL": "da",
+              "ENG": "da", "ITA": "da", "ESP": "da", "GER": "da", "GDR": "da", "FRA": "da", "BEL": "da", "HOL": "da",
+              "TUR": "da", "GRE": "da", "CZE": "da", "TCH": "da", "POL": "da", "NOR": "da", "DEN": "da", "SUI": "da",
+              "AUT": "da", "HUN": "da", "CRO": "da", "SWE": "da", "SCO": "da", "ROU": "da", "UKR": "da", "SVN": "da",
+              "SVK": "da", "BUL": "da", "SRB": "da", "YUG": "da", "RUS": "da", "URS": "da", "ISL": "da", "IRL": "da",
+              "ARM": "da", "LVA": "da", "BIH": "da", "FIN": "da", "MDA": "da", "ALB": "da", "MKD": "da", "LTU": "da",
+              "EST": "da", "GEO": "da", "NIR": "da", "NED": "da", "BLR": "de", "POR": "de", "ISR": "de", "KVX": "do",
+              "CYP": "do", "AZE": "do", "KAZ": "do", "LIE": "de", "FRO": "das", "GIB": "de", "AND": "de", "MLT": "de",
+              "LUX": "de", "MNE": "de", "WAL": "do", "SMR": "de", "SAA": "do"}
 CONFEDERACAO = {"MUNDO": "MUNDO", "CONMEBOL": "CONMEBOL", "BRA": "CONMEBOL", "ARG": "CONMEBOL", "COL": "CONMEBOL",
                 "URU": "CONMEBOL", "ECU": "CONMEBOL", "PAR": "CONMEBOL", "VEN": "CONMEBOL", "CHI": "CONMEBOL",
-                "PER": "CONMEBOL", "BOL": "CONMEBOL"}
+                "PER": "CONMEBOL", "BOL": "CONMEBOL",
+                **{p: "UEFA" for p in ("UEFA", "ENG", "ITA", "ESP", "GER", "GDR", "SAA", "FRA", "POR", "BEL", "NED", "TUR", "GRE", "CZE", "TCH", "POL", "NOR", "DEN", "CYP", "SUI", "AUT", "HUN", "CRO", "SWE", "SCO", "ROU", "UKR", "AZE", "ISR", "SVN", "SVK", "BUL", "SRB", "YUG", "RUS", "URS", "ISL", "IRL", "ARM", "LVA", "BIH", "KVX", "FIN", "KAZ", "LIE", "MDA", "FRO", "ALB", "MKD", "BLR", "LTU", "GIB", "AND", "MLT", "EST", "GEO", "NIR", "LUX", "MNE", "WAL", "SMR")}}
 CONF_NOME = {"MUNDO": "Mundo", "CONMEBOL": "CONMEBOL (América do Sul)", "UEFA": "UEFA (Europa)", "CONCACAF": "CONCACAF",
              "AFC": "AFC (Ásia)", "CAF": "CAF (África)", "OFC": "OFC (Oceania)"}
 ESCOPOS = ["global", "intercontinental", "continental", "internacional", "nacional", "regional", "estadual", "local"]
@@ -92,7 +117,15 @@ def subdivisoes() -> tuple[dict, dict]:
 
 
 def plural(termo: str) -> str:
-    t = termo[:-2] + "ões" if termo.endswith("ão") else termo + "s"
+    """"associação regional" -> "Associações regionais", "condado" -> "Condados" (palavra por palavra)."""
+    def uma(w: str) -> str:
+        if w in ("de", "do", "da", "dos", "das"):
+            return w
+        for fim, novo in (("ão", "ões"), ("al", "ais"), ("el", "éis"), ("il", "is"), ("ol", "óis")):
+            if w.endswith(fim):
+                return w[: -len(fim)] + novo
+        return w + "s"
+    t = " ".join(uma(w) for w in termo.split())
     return t[0].upper() + t[1:]
 
 
@@ -209,7 +242,7 @@ def main() -> None:
                 continue
             titulo = ESCOPO_NOME[esc_]
             if esc_ == "estadual" and pais in termo_do_pais:
-                titulo = f'{plural(termo_do_pais[pais])} {"da" if pais in FEMININOS else "do"} {nome_pais(pais)}'
+                titulo = f'{plural(termo_do_pais[pais])} {PREPOSICAO.get(pais, "do")} {nome_pais(pais)}'
             loc.append(f'<h3>{e(titulo)} {resumo(ys)}</h3>')
             if esc_ in ("estadual", "local"):
                 por_uf = defaultdict(list)

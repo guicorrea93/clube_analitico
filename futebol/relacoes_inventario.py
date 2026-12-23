@@ -169,6 +169,95 @@ PARTES = {"BRA": [
      "fundada em 1912 como Liga Peruana de Football) conta esses títulos, sem ato formal de unificação. No pacote per-1, já "
      "são edições.", True, ""),
 ],
+    # Europa, bloco 1 (23/12/2026)
+    "ENG": [
+    ("", "Football League First Division", "Premier League",
+     "1ª divisão inglesa de 1888 a 1992, antes da Premier League. Não houve unificação formal (a Premier League guarda "
+     "estatísticas próprias desde 1992), mas os títulos são contados juntos como campeonato inglês, e o pacote eng-1 já os "
+     "tem como edições.", True),
+],
+    "GER": [
+    ("", "Deutsche Fußballmeisterschaft (Endrunde)", "Bundesliga",
+     "Fase final entre os campeões regionais que deu o título alemão de 1903 a 1963; a DFB conta esses títulos como "
+     "campeonatos alemães, junto com os da Bundesliga. No pacote ger-1, já são edições.", True),
+],
+    "GDR": [
+    ("", "Ostzonenmeisterschaft", "DDR-Oberliga",
+     "Campeonato da zona de ocupação soviética de 1948 e 1949, antes da DDR-Oberliga; as listas de campeões da Alemanha "
+     "Oriental o contam como os dois primeiros títulos. No pacote gdr-1, já são edições.", True),
+],
+    "ITA": [
+    ("", "Girone Finale", "Serie A",
+     "Fase final do campeonato italiano, que deu o título em várias edições até 1913 e em 1926-28; a FIGC conta esses "
+     "títulos como scudetti.", False),
+    ("", "Finale della Lega Nord", "Serie A",
+     "Final da Lega Nord da Prima Divisione de 1922 a 1926, que apontava o finalista do Norte para a Finale Nazionale.", False),
+    ("", "Finale Nazionale", "Serie A",
+     "Final entre o campeão do Norte e o do Centro-Sul, que deu o título de 1913-14 a 1925-26; a FIGC conta os títulos.", False),
+    ("", "Campionato Centro-Meridionale", "Serie A",
+     "Seção Centro-Sul do campeonato italiano de 1912 a 1926; o campeão ia à Finale Nazionale.", False),
+    ("", "Prima Divisione della CCI", "Serie A",
+     "Campeonato paralelo da Confederazione Calcistica Italiana na cisão de 1921-22; a FIGC conta o título da Pro Vercelli "
+     "como scudetto, ao lado do da Novese.", False),
+    ("", "Campionato Federale di Prima Categoria", "Serie A",
+     "Torneio paralelo de 1908, aberto a estrangeiros (Juventus); título anulado pela FIGC: o oficial de 1908 é o do "
+     "Campionato Italiano.", False),
+    ("", "Campionato Italiano di Prima Categoria", "Serie A",
+     "Torneio paralelo de 1909, só com italianos (Juventus); renegado pela federação: o título de 1909 é o do Campionato "
+     "Federale (Pro Vercelli).", False),
+    ("", "Divisione Nazionale 1945-1946", "Serie A",
+     "É a edição de 1945-46 da Serie A, em duas ligas e girone finale; a FIGC conta o título (Torino). No pacote ita-1, já é "
+     "edição.", True),
+    ("", "Scudetto Serie D", "Serie D",
+     "Poule entre os campeões dos grupos que dá o título de campeão da Serie D (Scudetto Dilettanti desde 1992); não é "
+     "campeonato à parte.", False),
+],
+    "ESP": [
+    ("", "Campeonato de España 1910 (UECF)", "Copa del Rey",
+     "Torneio paralelo da Unión Española de Clubs de Football em 1910; a RFEF conta os dois campeões de 1910 como edições da "
+     "Copa del Rey.", False),
+    ("", "Campeonato de España 1913 (UECF)", "Copa del Rey",
+     "Torneio paralelo da UECF em 1913; a RFEF conta os dois campeões de 1913 como edições da Copa del Rey.", False),
+    ("", "Campeonato Mancomunado Centro", "Campeonato Regional Centro",
+     "Edições conjuntas do campeonato regional do Centro com Aragón ou o Sur, de 1931 a 1939; a Federación Castellana as conta "
+     "como edições do regional.", False, "MD"),
+    ("GA", "Tercera Federación Grupo I (Galicia)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("AS", "Tercera Federación Grupo II (Asturias)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("CB", "Tercera Federación Grupo III (Cantabria)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("PV", "Tercera Federación Grupo IV (País Vasco)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("CT", "Tercera Federación Grupo V (Cataluña)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("VC", "Tercera Federación Grupo VI (Comunidad Valenciana)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("MD", "Tercera Federación Grupo VII (Comunidad de Madrid)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("CL", "Tercera Federación Grupo VIII (Castilla y León)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("AN", "Tercera Federación Grupo IX (Andalucía Oriental y Melilla)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("AN", "Tercera Federación Grupo X (Andalucía Occidental y Ceuta)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("IB", "Tercera Federación Grupo XI (Islas Baleares)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("CN", "Tercera Federación Grupo XII (Canarias)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("MC", "Tercera Federación Grupo XIII (Región de Murcia)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("EX", "Tercera Federación Grupo XIV (Extremadura)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("NC", "Tercera Federación Grupo XV (Navarra)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("RI", "Tercera Federación Grupo XVI (La Rioja)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("AR", "Tercera Federación Grupo XVII (Aragón)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+    ("CM", "Tercera Federación Grupo XVIII (Castilla-La Mancha)", "Tercera Federación",
+     "Grupo da divisão nacional do 5º nível (Tercera División até 2021, Tercera Federación desde então), organizada pela RFEF com a federação territorial; não é campeonato à parte.", False, ""),
+],
     "CONMEBOL": [
     ("", "Copa Campeonato del Río de la Plata", "Copa Aldao",
      "Edição paralela da Copa Aldao em 1923, entre os campeões das ligas dissidentes AAm (Argentina) e FUF (Uruguai). "

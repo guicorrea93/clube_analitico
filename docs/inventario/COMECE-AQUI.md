@@ -194,7 +194,10 @@ Como o `juntar` decide sozinho (generalizado em 23/12/2026):
   slug `<pais>-<div>`. Parte de parte é aceita (o Torneo Regional é parte do Nacional, que é parte da Primera).
 - **id:** `<pais>-<uf ou 3 letras do escopo>-<nome>` nos países novos (`arg-nac-primera-division`). O Brasil fica com os ids
   da etapa 0 (`sp-...`, `nac-...`).
-- O script também avisa quando o mesmo nome aparece em escopos ou subdivisões diferentes do mesmo país.
+- O script também avisa quando o mesmo nome aparece em escopos ou subdivisões diferentes do mesmo país, e quando tira uma
+  linha por ter o mesmo nome de outra ("repetida tirada"). Confira sempre esse aviso: a chave ignora acentos, caixa e
+  pontuação, e duas competições diferentes podem cair nela (na Europa, "Promozione Regionale" e "Promozione (regionale)").
+  Dê nomes que se distingam (o período entre parênteses, por exemplo).
 
 A regra continua: **as linhas do Brasil não mudam sem querer.** Antes de mexer nos scripts, guarde uma cópia do
 `competicoes.csv` (ou use o do `git show HEAD:`) e compare as linhas `BRA`. Só mude linhas do Brasil de propósito e conte
@@ -293,6 +296,36 @@ contas e acusa erro de JavaScript e rolagem lateral.
   `MEMORY.md`.
 
 ## 7. Onde parou
+
+**Etapa 2 (Europa), bloco 1: feito em 23/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+- Frentes (workflow `docs/inventario/workflow-europa-bloco1.js`): UEFA e internacionais, Inglaterra, Itália, Espanha,
+  Alemanha (com a Alemanha Oriental e o Sarre), França e Portugal.
+- 7 arquivos: `uefa`, `eng`, `ita`, `esp`, `ger`, `fra` e `por` (605 linhas depois das saídas).
+- Por país (competições, partes, quantas já temos):
+
+| Onde | Competições | Partes | Já temos |
+|---|---|---|---|
+| Europa (UEFA e internacionais) | 31 | 0 | 0 |
+| Inglaterra | 75 | 1 | 1 |
+| Itália | 73 | 9 | 1 |
+| Espanha | 59 | 21 | 1 |
+| Alemanha | 128 | 1 | 1 |
+| Alemanha Oriental | 41 | 1 | 1 |
+| Sarre | 2 | 0 | 0 |
+| França | 82 | 0 | 1 |
+| Portugal | 80 | 0 | 1 |
+
+- A frente UEFA trouxe também 1 intercontinental (MUNDO): a UEFA–CONMEBOL Club Challenge de 2023.
+- Total do inventário: 1.685 linhas, com 1.511 competições e 174 partes. A página tem 3,3 MB; passando de 5 MB, gerar um
+  HTML por confederação (seção 5.4).
+- A conferência não achou repetidas. As decisões da junção (saídas, partes, nomes e anos) estão em `duvidas.md`, "Etapa 2,
+  Europa, bloco 1". Lá estão também as dúvidas abertas: 122 linhas das frentes e da conferência, ainda não revistas.
+- O que só existe neste bloco: as fases antigas que davam título (a fase final alemã antes de 1963, as finais italianas
+  antes de 1929) e as divisões antigas cujos pacotes já as contam (First Division inglesa, zona soviética de 1948-49) entram
+  como partes, mesmo sem unificação formal, porque o pacote do projeto já as tem como o mesmo campeonato.
+
+**Próximo passo:** revisar as dúvidas do bloco 1 (como na 4ª rodada da América do Sul) ou seguir para o bloco 2, na ordem
+do ranking: Bélgica, Holanda, Turquia, Grécia, Tchéquia (com a Tchecoslováquia), Polônia e Noruega com Dinamarca.
 
 **22/12/2026, entregue pelo agente 1 (banco e painel).** O primeiro commit está no GitHub: 104b520e (23/12).
 

@@ -68,6 +68,8 @@ def main() -> None:
             k = (x["pais"], chave(x["nome"]), x["uf"] if x["escopo"] in COM_UF else "")
             k_solto = (x["pais"], chave(x["nome"]))
             if k in vistos or (x["escopo"] != "estadual" and x["tipo"] == "amistoso" and k_solto in vistos):
+                if x["pais"] != "BRA":   # nos países novos, avisa: pode ser uma competição diferente com o mesmo nome
+                    print(f"  repetida tirada (mesmo nome): {f.name} {x['pais']} {x['escopo']} {x['uf']} {x['nome']}")
                 continue
             vistos[k] = vistos[k_solto] = True
             todas.append(x)
