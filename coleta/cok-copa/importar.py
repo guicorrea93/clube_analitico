@@ -4,7 +4,7 @@ docs/coleta/cok-copa.md.
 
 Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: as 45 edições com campeão conhecido na lista da
 RSSSF (1950, 1978-1985, 1991-2026; 1951-1977 e 1986-1990 sem campeão conhecido ficam de fora); anos só com o campeão
-entram assim; finais "bt" como W.O. sem gols; todo o mata-mata das páginas de temporada (a final de 2016 com os dois
+entram assim; finais "bt" como vitória sem placar ("vit_m"/"vit_v"); todo o mata-mata das páginas de temporada (a final de 2016 com os dois
 jogos, o primeiro abandonado); temporada pelo ano da lista ("1998/99" como a RSSSF e a cok-1; a de 1999 teve a final em
 29/01/2000, "officially 1999 edition"). Fora: a Air New Zealand Cup (pré-temporada), o Charity Shield, a copa da 2ª
 divisão, as copas das outras ilhas, o National Football Championship e os Cook Islands Games. Clubes: os da cok-1
@@ -26,6 +26,8 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.classificacao_minima
+import rsssf_oce  # noqa: E402
 RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI))
 import ler as L  # noqa: E402
@@ -80,7 +82,8 @@ def resolver(j: L.Jogo) -> None:
     if (mr := re.match(r"^(\d+)-(\d+)$", j.res)):
         j.gm, j.gv = int(mr[1]), int(mr[2])
     elif j.res in ("bt", "lt"):
-        j.especial = "wo"
+        # vitória sem placar conhecido: jogo disputado, não W.O. (revisão de 23/12: código próprio, com o vencedor)
+        j.especial = "vit_m" if j.res == "bt" else "vit_v"
         j.vencedor = j.mandante if j.res == "bt" else j.visitante
         j.obs.append(f"vitória do {j.vencedor} sem placar conhecido (a RSSSF diz só quem venceu)")
     elif j.res == "drw":
@@ -254,6 +257,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") if a else k for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, regiao, cidade, "COK", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     comp = {"slug": SLUG, "nome": "Cook Islands Cup", "nome_curto": "Cook Islands Cup", "tipo": "copa", "nivel": None,
             "pais": "COK", "pais_nome": "Ilhas Cook", "regiao": None, "confederacao": "OFC",
             "rotulo_painel": "Cook Islands Cup", "menu_painel": "Ilhas Cook · Cook Islands Cup",

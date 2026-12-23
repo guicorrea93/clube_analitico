@@ -1,10 +1,10 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1985-0001,1985,Final,,,,,Ngele'ia,Houmakelikao,,,,,wo,,,,RSSSF,rsssf:tonga85:36,,vitória do Ngele'ia sem placar conhecido (a RSSSF diz só quem venceu)
+1985-0001,1985,Final,,,,,Ngele'ia,Houmakelikao,,,,,vit_m,,,,RSSSF,rsssf:tonga85:36,,vitória do Ngele'ia sem placar conhecido (a RSSSF diz só quem venceu)
 1988-0001,1988,Final,,,,,Ngele'ia,Navutoka,,,,,awd,,,,RSSSF,rsssf:tonga88:20,,3-3 em campo; a taça foi dada ao Ngele'ia porque o Navutoka se recusou a jogar a prorrogação
 1994-0001,1994,Final,,,,,Navutoka,Ngele'ia,1,0,,,,,,,RSSSF,rsssf:tonga94:15,Uame Toluta'u 80,
 1998-0001,1998,Final,,,,,Veitongo,Halapili,5,2,,,,,,,RSSSF,rsssf:tonga98:32,,
 1999-0001,1999,Final,,,,,Lotoha'apai United,Navutoka,3,1,,,,,,,RSSSF,rsssf:tonga99:24,,
-2002-0001,2002,Final,,,2002-10-26,,Ngele'ia,Ma'ufanga,,,,,wo,,,,RSSSF,rsssf:tonga02:24,,vitória do Ngele'ia sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0001,2002,Final,,,2002-10-26,,Ngele'ia,Ma'ufanga,,,,,vit_m,,,,RSSSF,rsssf:tonga02:24,,vitória do Ngele'ia sem placar conhecido (a RSSSF diz só quem venceu)
 2009-0001,2009,1ª fase,,,2009-08-29,,Kolofo'ou,Folaha,3,0,,,,,,,RSSSF,rsssf:tonga09:48,,
 2009-0002,2009,1ª fase,,,2009-08-29,,Ha'amoko United B,Longoteme,,,,,wo,,,,RSSSF,rsssf:tonga09:49,,W.O. a favor do Ha'amoko United B
 2009-0003,2009,1ª fase,,,2009-08-29,,Lotoha'apai United,Navutoka,7,0,,,,,,,RSSSF,rsssf:tonga09:50,,

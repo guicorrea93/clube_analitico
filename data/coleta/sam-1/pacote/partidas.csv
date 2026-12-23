@@ -57,28 +57,28 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0001,2001,Fase única,,,,,Lepea,Moata'a,2,1,,,,,,,RSSSF,rsssf:samoa01:15,,
 2001-0002,2001,Fase única,,,,,Lepea,Maagao,5,0,,,,,,,RSSSF,rsssf:samoa01:16,,
 2001-0003,2001,Fase única,,,,,Lepea,Moaula United,4,2,,,,,,,RSSSF,rsssf:samoa01:17,,
-2001-0004,2001,Fase única,,,,,Lepea,Vaitoloa,3,0,,,,,,,RSSSF,rsssf:samoa01:18,Sep,
-2001-0005,2001,Fase única,,,,,Sogi,Lepea,0,0,,,,,,,RSSSF,rsssf:samoa01:22,,
+2001-0004,2001,Fase única,,,,,Lepea,Vaitoloa,3,0,,,,,,,RSSSF,rsssf:samoa01:18,,
+2001-0005,2001,Fase única,,,,,Sogi,Lepea,0,0,,,,,,,RSSSF,rsssf:samoa01:22,,"data desconhecida (RSSSF: ""Sep"")"
 2001-0006,2001,Fase única,,9,2001-10-06,,Sogi,Moaula United,13,1,,,,,,,RSSSF,rsssf:samoa01:36,,
 2002-0001,2002,Fase única,,5,2002-08-24,,Vaivase-Tai,Kiwi,0,6,,,,,,,RSSSF,rsssf:samoa02:81,,
 2002-0002,2002,Fase única,,5,2002-08-24,,Sogi,Sinamoga,8,0,,,,,,,RSSSF,rsssf:samoa02:82,,
 2002-0003,2002,Fase única,,5,2002-08-24,,Togafuafua,Lepea,1,4,,,,,,,RSSSF,rsssf:samoa02:83,,
 2002-0004,2002,Fase única,,5,2002-08-24,,Adidas,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa02:84,,
-2002-0005,2002,Fase única,,6,2002-09-01,,Moata'a,Sogi,2,1,,,,,,,RSSSF,rsssf:samoa02:88,,
-2002-0006,2002,Fase única,,6,2002-09-01,,Lepea,Adidas,7,1,,,,,,,RSSSF,rsssf:samoa02:89,,
-2002-0007,2002,Fase única,,6,2002-09-01,,Togafuafua,Vaivase-Tai,9,0,,,,,,,RSSSF,rsssf:samoa02:90,,
-2002-0008,2002,Fase única,,6,2002-09-01,,Sinamoga,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa02:92,,
-2002-0009,2002,Fase única,,7,2002-09-08,,Kiwi,Moata'a,4,1,,,,,,,RSSSF,rsssf:samoa02:95,,
-2002-0010,2002,Fase única,,7,2002-09-08,,Lepea,Moamoa,6,1,,,,,,,RSSSF,rsssf:samoa02:96,,
-2002-0011,2002,Fase única,,7,2002-09-08,,Sogi,Togafuafua,5,2,,,,,,,RSSSF,rsssf:samoa02:97,,
+2002-0005,2002,Fase única,,6,2002-09-01,,Moata'a,Sogi,2,1,,,,,,,RSSSF,rsssf:samoa02:88,,data aproximada (RSSSF)
+2002-0006,2002,Fase única,,6,2002-09-01,,Lepea,Adidas,7,1,,,,,,,RSSSF,rsssf:samoa02:89,,data aproximada (RSSSF)
+2002-0007,2002,Fase única,,6,2002-09-01,,Togafuafua,Vaivase-Tai,9,0,,,,,,,RSSSF,rsssf:samoa02:90,,data aproximada (RSSSF)
+2002-0008,2002,Fase única,,6,2002-09-01,,Sinamoga,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa02:92,,data aproximada (RSSSF)
+2002-0009,2002,Fase única,,7,2002-09-08,,Kiwi,Moata'a,4,1,,,,,,,RSSSF,rsssf:samoa02:95,,data aproximada (RSSSF)
+2002-0010,2002,Fase única,,7,2002-09-08,,Lepea,Moamoa,6,1,,,,,,,RSSSF,rsssf:samoa02:96,,data aproximada (RSSSF)
+2002-0011,2002,Fase única,,7,2002-09-08,,Sogi,Togafuafua,5,2,,,,,,,RSSSF,rsssf:samoa02:97,,data aproximada (RSSSF)
 2002-0012,2002,Fase única,,8,,,Sogi,Lepea,0,0,,,,,,,RSSSF,rsssf:samoa02:102,,
 2002-0013,2002,Fase única,,8,,,Adidas,Kiwi,1,3,,,,,,,RSSSF,rsssf:samoa02:103,,
 2002-0014,2002,Fase única,,8,,,Vaivase-Tai,Moamoa,0,3,,,,,,,RSSSF,rsssf:samoa02:104,,
 2002-0015,2002,Fase única,,8,,,Sinamoga,Maagao,3,1,,,,,,,RSSSF,rsssf:samoa02:105,,
-2002-0016,2002,Fase única,,9,2002-09-22,,Vaivase-Tai,Lepea,0,7,,,,,,,RSSSF,rsssf:samoa02:109,,
-2002-0017,2002,Fase única,,9,2002-09-22,,Togafuafua,Adidas,3,4,,,,,,,RSSSF,rsssf:samoa02:110,,
-2002-0018,2002,Fase única,,9,2002-09-22,,Sinamoga,Kiwi,0,4,,,,,,,RSSSF,rsssf:samoa02:111,,
-2002-0019,2002,Fase única,,9,2002-09-22,,Moata'a,Moamoa,2,1,,,,,,,RSSSF,rsssf:samoa02:112,,
+2002-0016,2002,Fase única,,9,2002-09-22,,Vaivase-Tai,Lepea,0,7,,,,,,,RSSSF,rsssf:samoa02:109,,data aproximada (RSSSF)
+2002-0017,2002,Fase única,,9,2002-09-22,,Togafuafua,Adidas,3,4,,,,,,,RSSSF,rsssf:samoa02:110,,data aproximada (RSSSF)
+2002-0018,2002,Fase única,,9,2002-09-22,,Sinamoga,Kiwi,0,4,,,,,,,RSSSF,rsssf:samoa02:111,,data aproximada (RSSSF)
+2002-0019,2002,Fase única,,9,2002-09-22,,Moata'a,Moamoa,2,1,,,,,,,RSSSF,rsssf:samoa02:112,,data aproximada (RSSSF)
 2003-0001,2003,Fase única,,1,2003-07-12,,Sinamoga,Adidas,2,0,,,,,,,RSSSF,rsssf:samoa03:132,,
 2003-0002,2003,Fase única,,1,2003-07-12,,Lupe ole Soaga,Togafuafua,3,1,,,,,,,RSSSF,rsssf:samoa03:133,,
 2003-0003,2003,Fase única,,1,2003-07-12,,Moata'a,Vaivase-Tai,0,0,,,,,,,RSSSF,rsssf:samoa03:134,,
@@ -130,7 +130,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0016,2004,Fase única,,4,2004-08-07,,Lepea,Lupe ole Soaga,4,1,,,,,,,RSSSF,rsssf:samoa04:171,"Des Faaiuaso 15, 2nd half, Junior Ualesi 18, Suki 40; Oalua 4-1",
 2004-0017,2004,Fase única,,4,2004-08-07,,Sinamoga,Hosanna,3,3,,,,,,,RSSSF,rsssf:samoa04:173,,
 2004-0018,2004,Fase única,,4,2004-08-07,,Central United (Samoa),Moamoa,3,0,,,,,,,RSSSF,rsssf:samoa04:174,"Junior Michael, ?, ?",
-2004-0019,2004,Fase única,,4,2004-08-07,,Kiwi,Moata'a,4,0,,,,,,,RSSSF,rsssf:samoa04:176,,abandoned at 4-0; result; corrigido: abandonado com 4-0 para o Kiwi; o resultado ficou (a tabela o conta)
+2004-0019,2004,Fase única,,4,2004-08-07,,Kiwi,Moata'a,4,0,,,,,,,RSSSF,rsssf:samoa04:176,,abandoned at 4-0; result stood; corrigido: abandonado com 4-0 para o Kiwi; o resultado ficou (a tabela o conta)
 2004-0020,2004,Fase única,,4,2004-08-07,,Sogi,Vaivase-Tai,3,0,,,,,,,RSSSF,rsssf:samoa04:178,,
 2004-0021,2004,Fase única,,5,2004-08-14,,Sogi,Lupe ole Soaga,1,1,,,,,,,RSSSF,rsssf:samoa04:182,,
 2004-0022,2004,Fase única,,5,2004-08-14,,Central United (Samoa),Hosanna,3,0,,,,,,,RSSSF,rsssf:samoa04:184,,
@@ -167,7 +167,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0008,2005,Fase única,,3,2005-05-07,,Central United (Samoa),Moamoa,5,1,,,,,,,RSSSF,rsssf:samoa05:44,,
 2005-0009,2005,Fase única,,3,2005-05-07,,Lupe ole Soaga,Fa'atoia United,2,2,,,,,,,RSSSF,rsssf:samoa05:45,,
 2005-0010,2005,Fase única,,4,2005-05-14,,Fa'atoia United,Sogi,2,0,,,,,,,RSSSF,rsssf:samoa05:49,,
-2005-0011,2005,Fase única,,4,2005-05-14,,Vaivase-Tai,Moata'a,,,,,awd,,,,RSSSF,rsssf:samoa05:50,,
+2005-0011,2005,Fase única,,4,2005-05-14,,Vaivase-Tai,Moata'a,,,,,awd,,,,RSSSF,rsssf:samoa05:50,,Moataa dns
 2005-0012,2005,Fase única,,4,2005-05-14,,Central United (Samoa),Kiwi,2,1,,,,,,,RSSSF,rsssf:samoa05:51,,
 2005-0013,2005,Fase única,,4,2005-05-14,,Sinamoga,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa05:52,,
 2005-0014,2005,Fase única,,8,2005-06-18,,Vaivase-Tai,Sogi,3,1,,,,,,,RSSSF,rsssf:samoa05:62,,
@@ -179,10 +179,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0020,2005,Fase única,,9,2005-06-25,,Central United (Samoa),Sogi,1,0,,,,,,,RSSSF,rsssf:samoa05:70,,
 2005-0021,2005,Fase única,,9,2005-06-25,,Kiwi,Lepea,1,0,,,,,,,RSSSF,rsssf:samoa05:71,,
 2005-0022,2005,Fase única,,9,2005-06-25,,Lupe ole Soaga,Sinamoga,2,0,,,,,,,RSSSF,rsssf:samoa05:72,,
-2005-0023,2005,Fase única,,12,2005-07-16,,Central United (Samoa),Moamoa,4,0,,,,,,,RSSSF,rsssf:samoa05:85,,
-2005-0024,2005,Fase única,,12,2005-07-16,,Vaivase-Tai,Sinamoga,2,1,,,,,,,RSSSF,rsssf:samoa05:86,,
-2005-0025,2005,Fase única,,12,2005-07-16,,Lupe ole Soaga,Fa'atoia United,1,0,,,,,,,RSSSF,rsssf:samoa05:87,,
-2005-0026,2005,Fase única,,12,2005-07-16,,Kiwi,Sogi,0,0,,,,,,,RSSSF,rsssf:samoa05:88,,
+2005-0023,2005,Fase única,,12,2005-07-16,,Central United (Samoa),Moamoa,4,0,,,,,,,RSSSF,rsssf:samoa05:85,,data aproximada (RSSSF)
+2005-0024,2005,Fase única,,12,2005-07-16,,Vaivase-Tai,Sinamoga,2,1,,,,,,,RSSSF,rsssf:samoa05:86,,data aproximada (RSSSF)
+2005-0025,2005,Fase única,,12,2005-07-16,,Lupe ole Soaga,Fa'atoia United,1,0,,,,,,,RSSSF,rsssf:samoa05:87,,data aproximada (RSSSF)
+2005-0026,2005,Fase única,,12,2005-07-16,,Kiwi,Sogi,0,0,,,,,,,RSSSF,rsssf:samoa05:88,,data aproximada (RSSSF)
 2005-0027,2005,Fase única,,13,2005-07-23,,Sogi,Fa'atoia United,3,0,,,,,,,RSSSF,rsssf:samoa05:92,,
 2005-0028,2005,Fase única,,13,2005-07-23,,Moata'a,Vaivase-Tai,0,3,,,,,,,RSSSF,rsssf:samoa05:93,,
 2005-0029,2005,Fase única,,13,2005-07-23,,Moamoa,Sinamoga,0,0,,,,,,,RSSSF,rsssf:samoa05:94,,
@@ -236,13 +236,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0028,2009/10,Fase única,,5,2009-10-24,,Togafuafua,USP,1,0,,,,,,,RSSSF,rsssf:samoa2010:76,,
 2009-10-0029,2009/10,Fase única,,5,2009-10-24,,Central United (Samoa),Sogi,0,6,,,,,,,RSSSF,rsssf:samoa2010:77,,
 2009-10-0030,2009/10,Fase única,,5,2009-10-24,,Vaivase-Tai,Apia Youth,1,3,,,,,,,RSSSF,rsssf:samoa2010:78,,
-2009-10-0031,2009/10,Fase única,,6,2009-11-07,,Kiwi,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:81,,jogo não disputado: placar dado pela federação
+2009-10-0031,2009/10,Fase única,,6,2009-11-07,,Kiwi,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:81,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP defaulted"
 2009-10-0032,2009/10,Fase única,,6,2009-11-07,,Moaula United,Togafuafua,12,0,,,,,,,RSSSF,rsssf:samoa2010:82,,
 2009-10-0033,2009/10,Fase única,,6,2009-11-07,,Cruz Azul (Samoa),Sogi,3,2,,,,,,,RSSSF,rsssf:samoa2010:83,,
 2009-10-0034,2009/10,Fase única,,6,2009-11-07,,Adidas,Central United (Samoa),4,3,,,,,,,RSSSF,rsssf:samoa2010:84,,
 2009-10-0035,2009/10,Fase única,,6,2009-11-07,,Lepea,Vaivase-Tai,1,0,,,,,,,RSSSF,rsssf:samoa2010:85,,
 2009-10-0036,2009/10,Fase única,,6,2009-11-07,,Apia Youth,Moata'a,1,0,,,,,,,RSSSF,rsssf:samoa2010:86,,
-2009-10-0037,2009/10,Fase única,,7,2009-11-14,,Moaula United,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:89,,jogo não disputado: placar dado pela federação
+2009-10-0037,2009/10,Fase única,,7,2009-11-14,,Moaula United,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:89,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP defaulted"
 2009-10-0038,2009/10,Fase única,,7,2009-11-14,,Moata'a,Lepea,2,1,,,,,,,RSSSF,rsssf:samoa2010:90,,
 2009-10-0039,2009/10,Fase única,,7,2009-11-14,,Cruz Azul (Samoa),Adidas,10,1,,,,,,,RSSSF,rsssf:samoa2010:91,,
 2009-10-0040,2009/10,Fase única,,7,2009-11-14,,Sogi,Togafuafua,4,1,,,,,,,RSSSF,rsssf:samoa2010:92,,
@@ -252,27 +252,27 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0044,2009/10,Fase única,,8,2009-11-21,,Moaula United,Kiwi,2,3,,,,,,,RSSSF,rsssf:samoa2010:98,,
 2009-10-0045,2009/10,Fase única,,8,2009-11-21,,Lepea,Central United (Samoa),6,0,,,,,,,RSSSF,rsssf:samoa2010:99,,
 2009-10-0046,2009/10,Fase única,,8,2009-11-21,,Togafuafua,Adidas,3,4,,,,,,,RSSSF,rsssf:samoa2010:100,,
-2009-10-0047,2009/10,Fase única,,8,2009-11-21,,Sogi,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:101,,jogo não disputado: placar dado pela federação
+2009-10-0047,2009/10,Fase única,,8,2009-11-21,,Sogi,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:101,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP defaulted"
 2009-10-0048,2009/10,Fase única,,8,2009-11-21,,Apia Youth,Cruz Azul (Samoa),0,2,,,,,,,RSSSF,rsssf:samoa2010:102,,
 2009-10-0049,2009/10,Fase única,,9,2009-12-05,,Kiwi,Moata'a,2,0,,,,,,,RSSSF,rsssf:samoa2010:105,,
 2009-10-0050,2009/10,Fase única,,9,2009-12-05,,Moaula United,Sogi,3,3,,,,,,,RSSSF,rsssf:samoa2010:106,,
 2009-10-0051,2009/10,Fase única,,9,2009-12-05,,Cruz Azul (Samoa),Lepea,3,1,,,,,,,RSSSF,rsssf:samoa2010:107,,
 2009-10-0052,2009/10,Fase única,,9,2009-12-05,,Apia Youth,Togafuafua,3,0,,,,,,,RSSSF,rsssf:samoa2010:108,,
-2009-10-0053,2009/10,Fase única,,9,2009-12-05,,Adidas,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:109,,jogo não disputado: placar dado pela federação
+2009-10-0053,2009/10,Fase única,,9,2009-12-05,,Adidas,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:109,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP defaulted"
 2009-10-0054,2009/10,Fase única,,9,2009-12-05,,Vaivase-Tai,Central United (Samoa),2,1,,,,,,,RSSSF,rsssf:samoa2010:110,,
 2009-10-0055,2009/10,Fase única,,10,2009-12-12,,Moata'a,Central United (Samoa),2,1,,,,,,,RSSSF,rsssf:samoa2010:113,,
 2009-10-0056,2009/10,Fase única,,10,2009-12-12,,Moaula United,Adidas,8,4,,,,,,,RSSSF,rsssf:samoa2010:114,,
 2009-10-0057,2009/10,Fase única,,10,2009-12-12,,Cruz Azul (Samoa),Vaivase-Tai,2,2,,,,,,,RSSSF,rsssf:samoa2010:115,,
 2009-10-0058,2009/10,Fase única,,10,2009-12-12,,Lepea,Togafuafua,2,1,,,,,,,RSSSF,rsssf:samoa2010:116,,
 2009-10-0059,2009/10,Fase única,,10,2009-12-12,,Kiwi,Sogi,0,0,,,,,,,RSSSF,rsssf:samoa2010:117,,
-2009-10-0060,2009/10,Fase única,,10,2009-12-12,,Apia Youth,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:118,,jogo não disputado: placar dado pela federação
+2009-10-0060,2009/10,Fase única,,10,2009-12-12,,Apia Youth,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:118,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP defaulted"
 2009-10-0061,2009/10,Fase única,,11,2009-12-19,,Moaula United,Apia Youth,3,1,,,,,,,RSSSF,rsssf:samoa2010:121,,
 2009-10-0062,2009/10,Fase única,,11,2009-12-19,,Cruz Azul (Samoa),Moata'a,4,1,,,,,,,RSSSF,rsssf:samoa2010:122,,
 2009-10-0063,2009/10,Fase única,,11,2009-12-19,,Sogi,Adidas,1,0,,,,,,,RSSSF,rsssf:samoa2010:123,,
 2009-10-0064,2009/10,Fase única,,11,2009-12-19,,Vaivase-Tai,Togafuafua,3,0,,,,,,,RSSSF,rsssf:samoa2010:124,,
-2009-10-0065,2009/10,Fase única,,11,2009-12-19,,Kiwi,Central United (Samoa),3,0,,,awd,,,,RSSSF,rsssf:samoa2010:125,,jogo não disputado: placar dado pela federação
-2009-10-0066,2009/10,Fase única,,11,2009-12-19,,Lepea,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:126,,jogo não disputado: placar dado pela federação
-2009-10-0067,2009/10,Fase única,,12,2010-01-23,,Moaula United,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:129,,jogo não disputado: placar dado pela federação
+2009-10-0065,2009/10,Fase única,,11,2009-12-19,,Kiwi,Central United (Samoa),3,0,,,awd,,,,RSSSF,rsssf:samoa2010:125,,"jogo não disputado: placar dado pela federação; awarded 3-0, Central defaulted"
+2009-10-0066,2009/10,Fase única,,11,2009-12-19,,Lepea,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:126,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP defaulted"
+2009-10-0067,2009/10,Fase única,,12,2010-01-23,,Moaula United,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:129,,"jogo não disputado: placar dado pela federação; awarded 3-0, Moataa defaulted"
 2009-10-0068,2009/10,Fase única,,12,2010-01-23,,Cruz Azul (Samoa),Sogi,5,1,,,,,,,RSSSF,rsssf:samoa2010:130,,
 2009-10-0069,2009/10,Fase única,,12,2010-01-23,,Kiwi,Togafuafua,7,1,,,,,,,RSSSF,rsssf:samoa2010:131,,
 2009-10-0070,2009/10,Fase única,,12,2010-01-23,,Adidas,Vaivase-Tai,3,0,,,,,,,RSSSF,rsssf:samoa2010:132,,
@@ -288,7 +288,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0080,2009/10,Fase única,,14,2010-02-20,,Vaivase-Tai,Moata'a,2,1,,,,,,,RSSSF,rsssf:samoa2010:146,,
 2009-10-0081,2009/10,Fase única,,14,2010-02-20,,Togafuafua,Adidas,3,1,,,,,,,RSSSF,rsssf:samoa2010:147,,
 2009-10-0082,2009/10,Fase única,,15,2010-03-13,,Cruz Azul (Samoa),Kiwi,1,0,,,,,,,RSSSF,rsssf:samoa2010:150,,
-2009-10-0083,2009/10,Fase única,,15,2010-03-13,,Moaula United,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:151,,jogo não disputado: placar dado pela federação
+2009-10-0083,2009/10,Fase única,,15,2010-03-13,,Moaula United,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:151,,"jogo não disputado: placar dado pela federação; awarded 3-0, Lepea defaulted"
 2009-10-0084,2009/10,Fase única,,15,2010-03-13,,Vaivase-Tai,Togafuafua,3,3,,,,,,,RSSSF,rsssf:samoa2010:152,,
 2009-10-0085,2009/10,Fase única,,15,2010-03-13,,Adidas,Sogi,3,1,,,,,,,RSSSF,rsssf:samoa2010:153,,
 2009-10-0086,2009/10,Fase única,,15,2010-03-13,,Apia Youth,Moata'a,3,1,,,,,,,RSSSF,rsssf:samoa2010:154,,
@@ -296,19 +296,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0088,2009/10,Fase única,,16,2010-03-20,,Togafuafua,Moata'a,3,0,,,,,,,RSSSF,rsssf:samoa2010:158,,
 2009-10-0089,2009/10,Fase única,,16,2010-03-20,,Sogi,Vaivase-Tai,4,2,,,,,,,RSSSF,rsssf:samoa2010:159,,
 2009-10-0090,2009/10,Fase única,,16,2010-03-20,,Kiwi,Apia Youth,8,1,,,,,,,RSSSF,rsssf:samoa2010:160,,
-2009-10-0091,2009/10,Fase única,,16,2010-03-20,,Adidas,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:161,,jogo não disputado: placar dado pela federação
-2009-10-0092,2009/10,Fase única,,17,,,Vaivase-Tai,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:167,,jogo não disputado: placar dado pela federação
+2009-10-0091,2009/10,Fase única,,16,2010-03-20,,Adidas,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:161,,"jogo não disputado: placar dado pela federação; awarded 3-0, Lepea defaulted"
+2009-10-0092,2009/10,Fase única,,17,,,Vaivase-Tai,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:167,,"jogo não disputado: placar dado pela federação; awarded 3-0, Lepea defaulted"
 2009-10-0093,2009/10,Fase única,,18,2010-04-24,,Moaula United,Apia Youth,6,2,,,,,,,RSSSF,rsssf:samoa2010:171,,
 2009-10-0094,2009/10,Fase única,,18,2010-04-24,,Cruz Azul (Samoa),Vaivase-Tai,7,1,,,,,,,RSSSF,rsssf:samoa2010:172,,
 2009-10-0095,2009/10,Fase única,,18,2010-04-24,,Kiwi,Adidas,4,0,,,,,,,RSSSF,rsssf:samoa2010:173,,
 2009-10-0096,2009/10,Fase única,,18,2010-04-24,,Sogi,Togafuafua,5,2,,,,,,,RSSSF,rsssf:samoa2010:174,,
-2009-10-0097,2009/10,Fase única,,18,2010-04-24,,Moata'a,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:175,,jogo não disputado: placar dado pela federação
-2009-10-0098,2009/10,Fase única,,19,,,Togafuafua,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:181,,jogo não disputado: placar dado pela federação
+2009-10-0097,2009/10,Fase única,,18,2010-04-24,,Moata'a,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:175,,"jogo não disputado: placar dado pela federação; awarded 3-0, Lepea defaulted"
+2009-10-0098,2009/10,Fase única,,19,,,Togafuafua,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:181,,"jogo não disputado: placar dado pela federação; awarded 3-0, Lepea defaulted"
 2009-10-0099,2009/10,Fase única,,20,2010-05-08,,Moaula United,Vaivase-Tai,3,0,,,,,,,RSSSF,rsssf:samoa2010:185,,
 2009-10-0100,2009/10,Fase única,,20,2010-05-08,,Adidas,Apia Youth,4,4,,,,,,,RSSSF,rsssf:samoa2010:186,,
 2009-10-0101,2009/10,Fase única,,20,2010-05-08,,Cruz Azul (Samoa),Togafuafua,5,4,,,,,,,RSSSF,rsssf:samoa2010:187,,
 2009-10-0102,2009/10,Fase única,,20,2010-05-08,,Moata'a,Kiwi,1,2,,,,,,,RSSSF,rsssf:samoa2010:188,,
-2009-10-0103,2009/10,Fase única,,20,2010-05-08,,Sogi,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:189,,jogo não disputado: placar dado pela federação
+2009-10-0103,2009/10,Fase única,,20,2010-05-08,,Sogi,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2010:189,,"jogo não disputado: placar dado pela federação; awarded 3-0, Lepea defaulted"
 2010-11-0001,2010/11,Fase única,,1,2010-09-18,,Sogi,Adidas,1,1,,,,,,,RSSSF,rsssf:samoa2011:37|ogol:4333746,,
 2010-11-0002,2010/11,Fase única,,1,2010-09-18,,Moaula United,Vaivase-Tai,9,2,,,,,,,RSSSF,rsssf:samoa2011:38|ogol:4333747,,
 2010-11-0003,2010/11,Fase única,,1,2010-09-18,,Lepea,Kiwi,0,5,,,,,,,RSSSF,rsssf:samoa2011:39|ogol:4333748,,
@@ -428,23 +428,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0027,2014/15,Fase única,,5,2014-11-29,,Adidas,Central United (Samoa),9,0,,,,,,,RSSSF,rsssf:samoa2015:76,,
 2014-15-0028,2014/15,Fase única,,5,2014-11-29,,Vaipuna,One Way Wind,0,1,,,,,,,RSSSF,rsssf:samoa2015:77,,
 2014-15-0029,2014/15,Fase única,,5,2014-11-29,,Kiwi,Vaimoso,3,2,,,,,,,RSSSF,rsssf:samoa2015:78,,
-2014-15-0030,2014/15,Fase única,,5,2014-11-29,,Leauvaa,Vaitoloa,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:79,,jogo não disputado: placar dado pela federação
+2014-15-0030,2014/15,Fase única,,5,2014-11-29,,Leauvaa,Vaitoloa,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:79,,"jogo não disputado: placar dado pela federação; awarded 0-3, Leauvaa forfeited"
 2014-15-0031,2014/15,Fase única,,6,2014-12-06,,Lupe ole Soaga,Moaula United,3,1,,,,,,,RSSSF,rsssf:samoa2015:82,,Shield Match
 2014-15-0032,2014/15,Fase única,,6,2014-12-06,,Central United (Samoa),Vaitele-Uta,1,13,,,,,,,RSSSF,rsssf:samoa2015:83,,
 2014-15-0033,2014/15,Fase única,,6,2014-12-06,,One Way Wind,Adidas,1,6,,,,,,,RSSSF,rsssf:samoa2015:84,,
 2014-15-0034,2014/15,Fase única,,6,2014-12-06,,Vaimoso,Vaipuna,4,3,,,,,,,RSSSF,rsssf:samoa2015:85,,
-2014-15-0035,2014/15,Fase única,,6,2014-12-06,,Leauvaa,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:86,,jogo não disputado: placar dado pela federação
+2014-15-0035,2014/15,Fase única,,6,2014-12-06,,Leauvaa,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:86,,"jogo não disputado: placar dado pela federação; awarded 0-3, Leauvaa forfeited"
 2014-15-0036,2014/15,Fase única,,6,2014-12-06,,Vaivase-Tai,Vaitoloa,1,4,,,,,,,RSSSF,rsssf:samoa2015:87,,
 2014-15-0037,2014/15,Fase única,,7,2014-12-13,,Lupe ole Soaga,Vaivase-Tai,3,1,,,,,,,RSSSF,rsssf:samoa2015:90,,Shield Match
 2014-15-0038,2014/15,Fase única,,7,2014-12-13,,Moaula United,Central United (Samoa),3,0,,,,,,,RSSSF,rsssf:samoa2015:91,,
 2014-15-0039,2014/15,Fase única,,7,2014-12-13,,Vaitele-Uta,One Way Wind,5,1,,,,,,,RSSSF,rsssf:samoa2015:92,,
 2014-15-0040,2014/15,Fase única,,7,2014-12-13,,Adidas,Vaimoso,1,3,,,,,,,RSSSF,rsssf:samoa2015:93,,
-2014-15-0041,2014/15,Fase única,,7,2014-12-13,,Vaipuna,Leauvaa,3,0,,,awd,,,,RSSSF,rsssf:samoa2015:94,,jogo não disputado: placar dado pela federação
+2014-15-0041,2014/15,Fase única,,7,2014-12-13,,Vaipuna,Leauvaa,3,0,,,awd,,,,RSSSF,rsssf:samoa2015:94,,"jogo não disputado: placar dado pela federação; awarded 3-0, Leauvaa forfeited"
 2014-15-0042,2014/15,Fase única,,7,2014-12-13,,Vaitoloa,Kiwi,0,1,,,,,,,RSSSF,rsssf:samoa2015:95,,
-2014-15-0043,2014/15,Fase única,,8,,,Leauvaa,Adidas,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:116,,jogo não disputado: placar dado pela federação
-2014-15-0044,2014/15,Fase única,,9,,,Vaitele-Uta,Leauvaa,3,0,,,awd,,,,RSSSF,rsssf:samoa2015:124,,jogo não disputado: placar dado pela federação
-2014-15-0045,2014/15,Fase única,,10,,,Leauvaa,Moaula United,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:131,,jogo não disputado: placar dado pela federação
-2014-15-0046,2014/15,Fase única,,11,,,Lupe ole Soaga,Leauvaa,3,0,,,awd,,,,RSSSF,rsssf:samoa2015:139,,jogo não disputado: placar dado pela federação
+2014-15-0043,2014/15,Fase única,,8,,,Leauvaa,Adidas,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:116,,"jogo não disputado: placar dado pela federação; awarded 0-3, Leauvaa forfeited"
+2014-15-0044,2014/15,Fase única,,9,,,Vaitele-Uta,Leauvaa,3,0,,,awd,,,,RSSSF,rsssf:samoa2015:124,,"jogo não disputado: placar dado pela federação; awarded 3-0, Leauvaa forfeited"
+2014-15-0045,2014/15,Fase única,,10,,,Leauvaa,Moaula United,0,3,,,awd,,,,RSSSF,rsssf:samoa2015:131,,"jogo não disputado: placar dado pela federação; awarded 0-3, Leauvaa forfeited"
+2014-15-0046,2014/15,Fase única,,11,,,Lupe ole Soaga,Leauvaa,3,0,,,awd,,,,RSSSF,rsssf:samoa2015:139,,"jogo não disputado: placar dado pela federação; awarded 3-0, Leauvaa forfeited"
 2016-0001,2016,Fase única,,1,2016-06-22,,Vaiusu,One Way Wind,3,1,,,,,,,RSSSF,rsssf:samoa2016:47,,
 2016-0002,2016,Fase única,,1,2016-06-23,,Adidas,Central United (Samoa),3,0,,,,,,,RSSSF,rsssf:samoa2016:49,,
 2016-0003,2016,Fase única,,1,2016-07-09,,Lupe ole Soaga,Vaivase-Tai,3,3,,,,,,,RSSSF,rsssf:samoa2016:51,,
@@ -499,7 +499,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0052,2016,Fase única,,11,2016-09-24,,Moaula United,Lupe ole Soaga,2,9,,,,,,,RSSSF,rsssf:samoa2016:166,,Shield Match; Lupe ole Soaga win Shield
 2017-0001,2017,Fase única,,1,2017-09-16,,Kiwi,Vaitoloa,1,0,,,,,,,RSSSF,rsssf:samoa2017:23,,
 2017-0002,2017,Fase única,,1,2017-09-16,,Moaula United,Vaimoso,3,2,,,,,,,RSSSF,rsssf:samoa2017:24,,
-2017-0003,2017,Fase única,,1,2017-09-16,,Togafuafua,Vaipuna,3,0,,,awd,,,,RSSSF,rsssf:samoa2017:25,,jogo não disputado: placar dado pela federação
+2017-0003,2017,Fase única,,1,2017-09-16,,Togafuafua,Vaipuna,3,0,,,awd,,,,RSSSF,rsssf:samoa2017:25,,"jogo não disputado: placar dado pela federação; awarded 3-0, Vaipuna forfeited"
 2017-0004,2017,Fase única,,1,2017-09-16,,Vaitele-Uta,Adidas,2,0,,,,,,,RSSSF,rsssf:samoa2017:26,,
 2017-0005,2017,Fase única,,1,2017-09-16,,Lepea,Vaivase-Tai,5,1,,,,,,,RSSSF,rsssf:samoa2017:27,,
 2017-0006,2017,Fase única,,1,2017-09-16,,Lupe ole Soaga,Vaiusu,7,0,,,,,,,RSSSF,rsssf:samoa2017:28,,Shield Match; Lupe ole Soaga retain Shield
@@ -593,24 +593,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0037,2018,Fase única,,7,2018-10-09,,Moata'a,Adidas,2,0,,,,,,,RSSSF,rsssf:samoa2018:117|ogol:6434595,,
 2018-0038,2018,Fase única,,7,2018-10-10,,Kiwi,Moaula United,2,2,,,,,,,RSSSF,rsssf:samoa2018:119|ogol:6434596,,
 2018-0039,2018,Fase única,,7,2018-10-10,,Vaitele-Uta,Vaiusu,3,3,,,,,,,RSSSF,rsssf:samoa2018:120|ogol:6434597,,
-2018-0040,2018,Fase única,,7,2018-10-11,,Lupe ole Soaga,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:122,,jogo não disputado: placar dado pela federação
+2018-0040,2018,Fase única,,7,2018-10-11,,Lupe ole Soaga,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:122,,jogo não disputado: placar dado pela federação; awarded 3-0
 2018-0041,2018,Fase única,,7,2018-10-12,,Togafuafua,Vaivase-Tai,1,6,,,,,,,RSSSF,rsssf:samoa2018:124|ogol:6434598,,
 2018-0042,2018,Fase única,,7,2018-10-12,,Lepea,Vaipuna,2,3,,,,,,,RSSSF,rsssf:samoa2018:125|ogol:6434599,,
 2018-0043,2018,Fase única,,8,2018-10-18,,Moata'a,Togafuafua,3,2,,,,,,,RSSSF,rsssf:samoa2018:129|ogol:6434600,,
-2018-0044,2018,Fase única,,8,2018-10-19,,Vaitele-Uta,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:131,,jogo não disputado: placar dado pela federação
+2018-0044,2018,Fase única,,8,2018-10-19,,Vaitele-Uta,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:131,,jogo não disputado: placar dado pela federação; awarded 3-0
 2018-0045,2018,Fase única,,8,2018-10-20,,Kiwi,Lupe ole Soaga,1,1,,,,,,,RSSSF,rsssf:samoa2018:133|ogol:6434601,,
 2018-0046,2018,Fase única,,8,2018-10-20,,Moaula United,Vaipuna,1,3,,,,,,,RSSSF,rsssf:samoa2018:134|ogol:6434602,,
 2018-0047,2018,Fase única,,8,2018-10-20,,Vaivase-Tai,Lepea,1,0,,,,,,,RSSSF,rsssf:samoa2018:135|ogol:6434603,,
 2018-0048,2018,Fase única,,8,2018-10-20,,Vaiusu,Adidas,1,1,,,,,,,RSSSF,rsssf:samoa2018:136|ogol:6434604,,
 2018-0049,2018,Fase única,,9,2018-10-23,,Togafuafua,Kiwi,1,10,,,,,,,RSSSF,rsssf:samoa2018:140|ogol:6434605,,
-2018-0050,2018,Fase única,,9,2018-10-23,,Vaimoso,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2018:141,,jogo não disputado: placar dado pela federação
+2018-0050,2018,Fase única,,9,2018-10-23,,Vaimoso,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2018:141,,jogo não disputado: placar dado pela federação; awarded 0-3
 2018-0051,2018,Fase única,,9,2018-10-23,,Lupe ole Soaga,Vaitele-Uta,5,0,,,,,,,RSSSF,rsssf:samoa2018:142|ogol:6434606,,
 2018-0052,2018,Fase única,,9,2018-10-24,,Adidas,Moaula United,1,8,,,,,,,RSSSF,rsssf:samoa2018:144,,
 2018-0053,2018,Fase única,,9,2018-10-24,,Vaipuna,Moata'a,4,1,,,,,,,RSSSF,rsssf:samoa2018:145|ogol:6434608,,
 2018-0054,2018,Fase única,,9,2018-10-24,,Vaivase-Tai,Vaiusu,3,1,,,,,,,RSSSF,rsssf:samoa2018:146|ogol:6434609,,
 2018-0055,2018,Fase única,,10,2018-10-27,,Vaiusu,Togafuafua,2,3,,,,,,,RSSSF,rsssf:samoa2018:149|ogol:6434610,,
 2018-0056,2018,Fase única,,10,2018-10-27,,Vaitele-Uta,Kiwi,0,5,,,,,,,RSSSF,rsssf:samoa2018:150|ogol:6434611,,
-2018-0057,2018,Fase única,,10,2018-10-27,,Adidas,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:151,,jogo não disputado: placar dado pela federação
+2018-0057,2018,Fase única,,10,2018-10-27,,Adidas,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:151,,jogo não disputado: placar dado pela federação; awarded 3-0
 2018-0058,2018,Fase única,,10,2018-10-27,,Vaivase-Tai,Vaipuna,0,3,,,,,,,RSSSF,rsssf:samoa2018:152|ogol:6434612,,
 2018-0059,2018,Fase única,,10,2018-10-27,,Moaula United,Lupe ole Soaga,1,1,,,,,,,RSSSF,rsssf:samoa2018:153|ogol:6434613,,
 2018-0060,2018,Fase única,,10,2018-10-27,,Lepea,Moata'a,10,2,,,,,,,RSSSF,rsssf:samoa2018:154|ogol:6434614,,
@@ -619,7 +619,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0063,2018,Fase única,,11,2018-10-30,,Lupe ole Soaga,Adidas,14,0,,,,,,,RSSSF,rsssf:samoa2018:160|ogol:6434617,,
 2018-0064,2018,Fase única,,11,2018-10-31,,Togafuafua,Moaula United,2,10,,,,,,,RSSSF,rsssf:samoa2018:162|ogol:6434618,,
 2018-0065,2018,Fase única,,11,2018-10-31,,Kiwi,Lepea,6,1,,,,,,,RSSSF,rsssf:samoa2018:163|ogol:6434619,,
-2018-0066,2018,Fase única,,11,2018-10-31,,Vaivase-Tai,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:164,,jogo não disputado: placar dado pela federação
+2018-0066,2018,Fase única,,11,2018-10-31,,Vaivase-Tai,Vaimoso,3,0,,,awd,,,,RSSSF,rsssf:samoa2018:164,,jogo não disputado: placar dado pela federação; awarded 3-0
 2018-0067,2018,Fase única,,12,2018-11-02,,Lupe ole Soaga,Vaipuna,3,3,,,,,,,RSSSF,rsssf:samoa2018:189|ogol:6434620,,
 2018-0068,2018,Fase única,,12,2018-11-03,,Vaivase-Tai,Moata'a,3,4,,,,,,,RSSSF,rsssf:samoa2018:191|ogol:6434621,,
 2018-0069,2018,Fase única,,12,2018-11-03,,Moaula United,Vaitele-Uta,0,0,,,,,,,RSSSF,rsssf:samoa2018:192|ogol:6434622,,
@@ -718,19 +718,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0041,2019,Fase única,,7,2019-10-05,,Lupe ole Soaga,Togafuafua,11,0,,,,,,,RSSSF,rsssf:samoa2019:99|ogol:7669253,,
 2019-0042,2019,Fase única,,7,2019-10-05,,Vaiusu,Vaivase-Tai,2,1,,,,,,,RSSSF,rsssf:samoa2019:100|ogol:7669254,,
 2019-0043,2019,Fase única,,8,2019-10-08,,Vaipuna,Vaivase-Tai,3,2,,,,,,,RSSSF,rsssf:samoa2019:104|ogol:7669255,,
-2019-0044,2019,Fase única,,8,2019-10-08,,Moaula United,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2019:105,,placar em campo 5-1
+2019-0044,2019,Fase única,,8,2019-10-08,,Moaula United,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2019:105,,"placar em campo 5-1; awarded 0-3, originally 5-1"
 2019-0045,2019,Fase única,,8,2019-10-08,,Fa'atoia United,Vaiusu,0,1,,,,,,,RSSSF,rsssf:samoa2019:106|ogol:7669257,,
 2019-0046,2019,Fase única,,8,2019-10-09,,Togafuafua,Moata'a,7,0,,,,,,,RSSSF,rsssf:samoa2019:108|ogol:7669258,,
 2019-0047,2019,Fase única,,8,2019-10-09,,Sogi,Kiwi,3,4,,,,,,,RSSSF,rsssf:samoa2019:109|ogol:7669259,,
 2019-0048,2019,Fase única,,8,2019-10-09,,Vaitele-Uta,Lupe ole Soaga,2,5,,,,,,,RSSSF,rsssf:samoa2019:110|ogol:7669260,,
 2019-0049,2019,Fase única,,9,2019-10-19,,Kiwi,Vaipuna,3,2,,,,,,,RSSSF,rsssf:samoa2019:113|ogol:7669261,,
-2019-0050,2019,Fase única,,9,2019-10-19,,Vaiusu,Moaula United,3,0,,,awd,,,,RSSSF,rsssf:samoa2019:114,,jogo não disputado: placar dado pela federação
+2019-0050,2019,Fase única,,9,2019-10-19,,Vaiusu,Moaula United,3,0,,,awd,,,,RSSSF,rsssf:samoa2019:114,,"jogo não disputado: placar dado pela federação; awarded 3-0, Moaula forfeited"
 2019-0051,2019,Fase única,,9,2019-10-19,,Lupe ole Soaga,Sogi,6,2,,,,,,,RSSSF,rsssf:samoa2019:115|ogol:7669263,,
-2019-0052,2019,Fase única,,9,2019-10-19,,Moata'a,Vaitele-Uta,0,3,,,awd,,,,RSSSF,rsssf:samoa2019:117,,jogo não disputado: placar dado pela federação
+2019-0052,2019,Fase única,,9,2019-10-19,,Moata'a,Vaitele-Uta,0,3,,,awd,,,,RSSSF,rsssf:samoa2019:117,,"jogo não disputado: placar dado pela federação; awarded 0-3, Moataa forfeited"
 2019-0053,2019,Fase única,,9,2019-10-19,,Vaivase-Tai,Fa'atoia United,10,2,,,,,,,RSSSF,rsssf:samoa2019:118|ogol:7669266,,
 2019-0054,2019,Fase única,,10,2019-10-22,,Vaipuna,Fa'atoia United,9,0,,,,,,,RSSSF,rsssf:samoa2019:122|ogol:7669267,,
 2019-0055,2019,Fase única,,10,2019-10-22,,Togafuafua,Vaiusu,2,1,,,,,,,RSSSF,rsssf:samoa2019:123|ogol:7669268,,
-2019-0056,2019,Fase única,,10,2019-10-22,,Moaula United,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2019:124,,placar em campo 1-0
+2019-0056,2019,Fase única,,10,2019-10-22,,Moaula United,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2019:124,,"placar em campo 1-0; awarded 0-3, originally 1-0"
 2019-0057,2019,Fase única,,10,2019-10-23,,Sogi,Moata'a,5,1,,,,,,,RSSSF,rsssf:samoa2019:126|ogol:7669270,,
 2019-0058,2019,Fase única,,10,2019-10-23,,Kiwi,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2019:127|ogol:7669271,,
 2019-0059,2019,Fase única,,10,2019-10-23,,Vaitele-Uta,Lepea,2,1,,,,,,,RSSSF,rsssf:samoa2019:128|ogol:7669272,,
@@ -823,7 +823,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0051,2020,Fase regular,,9,2020-10-14,,Sogi,Kiwi,1,1,,,,,,,RSSSF,rsssf:samoa2020:137|ogol:8394860,,
 2020-0052,2020,Fase regular,,9,2020-10-15,,Moata'a,Moaula United,1,2,,,,,,,RSSSF,rsssf:samoa2020:139|ogol:8394861,,
 2020-0053,2020,Fase regular,,9,2020-10-15,,Vaiusu,Vaivase-Tai,1,3,,,,,,,RSSSF,rsssf:samoa2020:140|ogol:8394862,,
-2020-0054,2020,Fase regular,,9,2020-10-15,,Lepea,Togafuafua,0,3,,,awd,,,,RSSSF,rsssf:samoa2020:141,,placar em campo 1-0
+2020-0054,2020,Fase regular,,9,2020-10-15,,Lepea,Togafuafua,0,3,,,awd,,,,RSSSF,rsssf:samoa2020:141,,"placar em campo 1-0; awarded 0-3, originally 1-0"
 2020-0055,2020,Fase regular,,10,2020-10-21,,Vaitele-Uta,Togafuafua,8,0,,,,,,,RSSSF,rsssf:samoa2020:145|ogol:8394864,,
 2020-0056,2020,Fase regular,,10,2020-10-21,,Vaivase-Tai,Lepea,3,1,,,,,,,RSSSF,rsssf:samoa2020:146|ogol:8394865,,
 2020-0057,2020,Fase regular,,10,2020-10-21,,Moaula United,Vaiusu,2,4,,,,,,,RSSSF,rsssf:samoa2020:147|ogol:8394866,,
@@ -897,7 +897,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0051,2021,Fase única,,9,2021-08-26,,Kiwi,Vaipuna,0,10,,,,,,,RSSSF,rsssf:samoa2021:142|ogol:8548125,,
 2021-0052,2021,Fase única,,9,2021-08-26,,Lion of Judah,Fa'atoia United,3,5,,,,,,,RSSSF,rsssf:samoa2021:143|ogol:8548126,,
 2021-0053,2021,Fase única,,9,2021-08-28,,Sogi,Moata'a,16,1,,,,,,,RSSSF,rsssf:samoa2021:145|ogol:8548127,,
-2021-0054,2021,Fase única,,9,2021-08-28,,Togafuafua,Vaiusu,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:146,,jogo não disputado: placar dado pela federação
+2021-0054,2021,Fase única,,9,2021-08-28,,Togafuafua,Vaiusu,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:146,,"jogo não disputado: placar dado pela federação; awarded 0-3, Togafuafua forfeited"
 2021-0055,2021,Fase única,,10,2021-08-31,,Vaitele-Uta,Vaiusu,1,0,,,,,,,RSSSF,rsssf:samoa2021:150|ogol:8548129,,
 2021-0056,2021,Fase única,,10,2021-08-31,,Moata'a,Togafuafua,3,4,,,,,,,RSSSF,rsssf:samoa2021:151|ogol:8548130,,
 2021-0057,2021,Fase única,,10,2021-09-02,,Fa'atoia United,Sogi,1,2,,,,,,,RSSSF,rsssf:samoa2021:153|ogol:8548131,,
@@ -948,11 +948,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0102,2021,Fase única,,17,2021-10-23,,Lupe ole Soaga,Vaipuna,0,0,,,,,,,RSSSF,rsssf:samoa2021:253|ogol:8548176,,
 2021-0103,2021,Fase única,,18,2021-10-26,,Vaitele-Uta,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2021:257|ogol:8548177,,
 2021-0104,2021,Fase única,,18,2021-10-26,,Vaipuna,USP,1,0,,,,,,,RSSSF,rsssf:samoa2021:258|ogol:8548178,,
-2021-0105,2021,Fase única,,18,2021-10-28,,Moata'a,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:260,,jogo não disputado: placar dado pela federação
+2021-0105,2021,Fase única,,18,2021-10-28,,Moata'a,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:260,,jogo não disputado: placar dado pela federação; awarded 0-3; Moataa forfeited
 2021-0106,2021,Fase única,,18,2021-10-28,,Fa'atoia United,Vaivase-Tai,2,6,,,,,,,RSSSF,rsssf:samoa2021:261|ogol:8548180,,
 2021-0107,2021,Fase única,,18,2021-10-30,,Togafuafua,Sogi,0,3,,,,,,,RSSSF,rsssf:samoa2021:263|ogol:8548181,,
 2021-0108,2021,Fase única,,18,2021-11-20,,Vaiusu,Lion of Judah,4,1,,,,,,,RSSSF,rsssf:samoa2021:265|ogol:8548182,,
-2021-0109,2021,Fase única,,19,2021-11-02,,Lion of Judah,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2021:269,,jogo não disputado: placar dado pela federação
+2021-0109,2021,Fase única,,19,2021-11-02,,Lion of Judah,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2021:269,,jogo não disputado: placar dado pela federação; awarded 3-0; Moataa forfeited
 2021-0110,2021,Fase única,,19,2021-11-02,,Togafuafua,Vaitele-Uta,2,5,,,,,,,RSSSF,rsssf:samoa2021:270|ogol:8548184,,
 2021-0111,2021,Fase única,,19,2021-11-04,,Sogi,Vaiusu,3,1,,,,,,,RSSSF,rsssf:samoa2021:272|ogol:8548185,,
 2021-0112,2021,Fase única,,19,2021-11-04,,Kiwi,Fa'atoia United,2,1,,,,,,,RSSSF,rsssf:samoa2021:273|ogol:8548186,,
@@ -962,20 +962,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0116,2021,Fase única,,20,2021-11-09,,Lupe ole Soaga,Vaivase-Tai,1,1,,,,,,,RSSSF,rsssf:samoa2021:284|ogol:8548190,,
 2021-0117,2021,Fase única,,20,2021-11-11,,Fa'atoia United,Lion of Judah,2,5,,,,,,,RSSSF,rsssf:samoa2021:286|ogol:8548191,,
 2021-0118,2021,Fase única,,20,2021-11-11,,Vaipuna,Kiwi,1,0,,,,,,,RSSSF,rsssf:samoa2021:287|ogol:8548192,,
-2021-0119,2021,Fase única,,20,2021-11-13,,Moata'a,Sogi,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:289,,jogo não disputado: placar dado pela federação
+2021-0119,2021,Fase única,,20,2021-11-13,,Moata'a,Sogi,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:289,,jogo não disputado: placar dado pela federação; awarded 0-3; Moataa excluded
 2021-0120,2021,Fase única,,20,2021-11-13,,Vaitele-Uta,USP,0,2,,,,,,,RSSSF,rsssf:samoa2021:290|ogol:8548194,,
 2021-0121,2021,Fase única,,21,2021-11-16,,Vaiusu,Vaitele-Uta,0,2,,,,,,,RSSSF,rsssf:samoa2021:294|ogol:8548195,,
 2021-0122,2021,Fase única,,21,2021-11-16,,Lion of Judah,Vaipuna,1,3,,,,,,,RSSSF,rsssf:samoa2021:295|ogol:8548196,,
 2021-0123,2021,Fase única,,21,2021-11-18,,Vaivase-Tai,USP,2,2,,,,,,,RSSSF,rsssf:samoa2021:297|ogol:8548197,,
 2021-0124,2021,Fase única,,21,2021-11-18,,Kiwi,Lupe ole Soaga,0,2,,,,,,,RSSSF,rsssf:samoa2021:298|ogol:8548198,,
-2021-0125,2021,Fase única,,21,2021-11-20,,Togafuafua,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2021:300,,jogo não disputado: placar dado pela federação
+2021-0125,2021,Fase única,,21,2021-11-20,,Togafuafua,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2021:300,,jogo não disputado: placar dado pela federação; awarded 3-0; Moataa excluded
 2021-0126,2021,Fase única,,21,2021-11-20,,Sogi,Fa'atoia United,6,1,,,,,,,RSSSF,rsssf:samoa2021:301|ogol:8548200,,
 2021-0127,2021,Fase única,,22,2021-11-23,,Lupe ole Soaga,Lion of Judah,1,2,,,,,,,RSSSF,rsssf:samoa2021:305|ogol:8548201,,
 2021-0128,2021,Fase única,,22,2021-11-23,,USP,Kiwi,2,1,,,,,,,RSSSF,rsssf:samoa2021:306|ogol:8548202,,
 2021-0129,2021,Fase única,,22,2021-11-25,,Vaitele-Uta,Vaivase-Tai,1,3,,,,,,,RSSSF,rsssf:samoa2021:308|ogol:8548203,,
 2021-0130,2021,Fase única,,22,2021-11-25,,Fa'atoia United,Togafuafua,5,0,,,,,,,RSSSF,rsssf:samoa2021:309|ogol:8548204,,
 2021-0131,2021,Fase única,,22,2021-11-27,,Vaipuna,Sogi,8,1,,,,,,,RSSSF,rsssf:samoa2021:311|ogol:8548205,,
-2021-0132,2021,Fase única,,22,2021-11-27,,Moata'a,Vaiusu,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:312,,jogo não disputado: placar dado pela federação
+2021-0132,2021,Fase única,,22,2021-11-27,,Moata'a,Vaiusu,0,3,,,awd,,,,RSSSF,rsssf:samoa2021:312,,jogo não disputado: placar dado pela federação; awarded 0-3; Moataa excluded
 2022-0001,2022,Fase única,,1,2022-07-02,,Lupe ole Soaga,Vaivase-Tai,1,2,,,,,,,RSSSF,rsssf:samoa2023:44|ogol:9395852,,
 2022-0002,2022,Fase única,,1,2022-07-02,,Vaiusu,Lion of Judah,1,0,,,,,,,RSSSF,rsssf:samoa2023:45|ogol:9395853,,
 2022-0003,2022,Fase única,,1,2022-07-02,,Vaipuna,Moaula United,9,1,,,,,,,RSSSF,rsssf:samoa2023:46|ogol:9395854,,
@@ -1074,8 +1074,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0030,2023,Fase única,,5,2023-06-03,,Kiwi,Sogi,1,2,,,,,,,RSSSF,rsssf:samoa2024:100|ogol:9964549,,
 2023-0031,2023,Fase única,,6,2023-06-06,,Vaitele-Uta,Moata'a,15,0,,,,,,,RSSSF,rsssf:samoa2024:104|ogol:9964550,,
 2023-0032,2023,Fase única,,6,2023-06-06,,Sogi,USP,2,2,,,,,,,RSSSF,rsssf:samoa2024:105|ogol:9964551,,
-2023-0033,2023,Fase única,,6,,,Vaipuna,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:107,,jogo não disputado: placar dado pela federação
-2023-0034,2023,Fase única,,6,,,Lupe ole Soaga,Kiwi,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:108,,jogo não disputado: placar dado pela federação
+2023-0033,2023,Fase única,,6,,,Vaipuna,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:107,,"jogo não disputado: placar dado pela federação; awarded 3-0; data desconhecida (RSSSF: ""postponed from Jun 7"")"
+2023-0034,2023,Fase única,,6,,,Lupe ole Soaga,Kiwi,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:108,,"jogo não disputado: placar dado pela federação; awarded 3-0; data desconhecida (RSSSF: ""postponed from Jun 7"")"
 2023-0035,2023,Fase única,,6,2023-06-08,,Lotopa,Vaivase-Tai,0,6,,,,,,,RSSSF,rsssf:samoa2024:110|ogol:9964554,,
 2023-0036,2023,Fase única,,6,2023-06-08,,Lepea,Alamagoto,12,0,,,,,,,RSSSF,rsssf:samoa2024:111|ogol:9964555,,
 2023-0037,2023,Fase única,,7,2023-06-20,,Alamagoto,Vaitele-Uta,1,12,,,,,,,RSSSF,rsssf:samoa2024:115|ogol:9964556,,
@@ -1113,45 +1113,45 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0069,2023,Fase única,,12,2023-08-23,,Lupe ole Soaga,Lotopa,7,1,,,,,,,RSSSF,rsssf:samoa2024:196|ogol:9964588,,
 2023-0070,2023,Fase única,,12,2023-08-23,,Sogi,Lepea,1,3,,,,,,,RSSSF,rsssf:samoa2024:197|ogol:9964589,,
 2023-0071,2023,Fase única,,12,2023-08-24,,USP,Vaivase-Tai,0,6,,,,,,,RSSSF,rsssf:samoa2024:199|ogol:9964590,,
-2023-0072,2023,Fase única,,12,2023-08-24,,Kiwi,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:200,,jogo não disputado: placar dado pela federação
+2023-0072,2023,Fase única,,12,2023-08-24,,Kiwi,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:200,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0073,2023,Fase única,,13,2023-08-29,,Alamagoto,Sogi,1,15,,,,,,,RSSSF,rsssf:samoa2024:204|ogol:9964592,,
 2023-0074,2023,Fase única,,13,2023-08-29,,Vaivase-Tai,Moata'a,5,2,,,,,,,RSSSF,rsssf:samoa2024:205|ogol:9964593,,
-2023-0075,2023,Fase única,,13,2023-08-30,,Togafuafua,USP,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:207,,jogo não disputado: placar dado pela federação
+2023-0075,2023,Fase única,,13,2023-08-30,,Togafuafua,USP,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:207,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0076,2023,Fase única,,13,2023-08-30,,Kiwi,Vaitele-Uta,0,3,,,,,,,RSSSF,rsssf:samoa2024:208|ogol:9964595,,
 2023-0077,2023,Fase única,,13,2023-08-31,,Lepea,Lupe ole Soaga,1,2,,,,,,,RSSSF,rsssf:samoa2024:210|ogol:9964596,,
 2023-0078,2023,Fase única,,13,2023-08-31,,Lotopa,Vaipuna,0,9,,,,,,,RSSSF,rsssf:samoa2024:211|ogol:9964597,,
-2023-0079,2023,Fase única,,14,2023-09-05,,Lupe ole Soaga,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:218,,jogo não disputado: placar dado pela federação
+2023-0079,2023,Fase única,,14,2023-09-05,,Lupe ole Soaga,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:218,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0080,2023,Fase única,,14,2023-09-05,,Vaipuna,Lepea,2,0,,,,,,,RSSSF,rsssf:samoa2024:219|ogol:9964599,,
 2023-0081,2023,Fase única,,14,2023-09-06,,Vaitele-Uta,Lotopa,4,0,,,,,,,RSSSF,rsssf:samoa2024:221|ogol:9964600,,
-2023-0082,2023,Fase única,,14,2023-09-06,,Moata'a,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:222,,jogo não disputado: placar dado pela federação
+2023-0082,2023,Fase única,,14,2023-09-06,,Moata'a,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:222,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0083,2023,Fase única,,14,2023-09-07,,USP,Kiwi,3,1,,,,,,,RSSSF,rsssf:samoa2024:224|ogol:9964602,,
 2023-0084,2023,Fase única,,14,2023-09-07,,Sogi,Vaivase-Tai,1,3,,,,,,,RSSSF,rsssf:samoa2024:225|ogol:9964603,,
 2023-0085,2023,Fase única,,15,2023-09-12,,Kiwi,Moata'a,3,1,,,,,,,RSSSF,rsssf:samoa2024:229|ogol:9964604,,
 2023-0086,2023,Fase única,,15,2023-09-12,,USP,Vaitele-Uta,3,6,,,,,,,RSSSF,rsssf:samoa2024:230|ogol:9964605,,
-2023-0087,2023,Fase única,,15,2023-09-13,,Togafuafua,Sogi,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:232,,jogo não disputado: placar dado pela federação
+2023-0087,2023,Fase única,,15,2023-09-13,,Togafuafua,Sogi,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:232,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0088,2023,Fase única,,15,2023-09-13,,Vaivase-Tai,Lupe ole Soaga,1,0,,,,,,,RSSSF,rsssf:samoa2024:233|ogol:9964606,,
-2023-0089,2023,Fase única,,15,2023-09-14,,Alamagoto,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:235,,jogo não disputado: placar dado pela federação
+2023-0089,2023,Fase única,,15,2023-09-14,,Alamagoto,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:235,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0090,2023,Fase única,,15,2023-10-14,,Lepea,Lotopa,5,0,,,,,,,RSSSF,rsssf:samoa2024:237|ogol:9964608,,
 2023-0091,2023,Fase única,,16,2023-10-10,,Moata'a,USP,0,3,,,,,,,RSSSF,rsssf:samoa2024:241|ogol:9964609,,
 2023-0092,2023,Fase única,,16,2023-10-10,,Vaitele-Uta,Lepea,0,0,,,,,,,RSSSF,rsssf:samoa2024:242|ogol:9964610,,
-2023-0093,2023,Fase única,,16,2023-10-11,,Lotopa,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:244,,jogo não disputado: placar dado pela federação
+2023-0093,2023,Fase única,,16,2023-10-11,,Lotopa,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:244,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0094,2023,Fase única,,16,2023-10-11,,Sogi,Kiwi,1,3,,,,,,,RSSSF,rsssf:samoa2024:245|ogol:9964612,,
 2023-0095,2023,Fase única,,16,2023-10-12,,Vaipuna,Vaivase-Tai,0,1,,,,,,,RSSSF,rsssf:samoa2024:247|ogol:9964613,,
-2023-0096,2023,Fase única,,16,2023-10-12,,Lupe ole Soaga,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:248,,jogo não disputado: placar dado pela federação
+2023-0096,2023,Fase única,,16,2023-10-12,,Lupe ole Soaga,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:248,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0097,2023,Fase única,,17,2023-10-16,,USP,Sogi,5,4,,,,,,,RSSSF,rsssf:samoa2024:252|ogol:9964615,,
 2023-0098,2023,Fase única,,17,2023-10-16,,Moata'a,Vaitele-Uta,1,3,,,,,,,RSSSF,rsssf:samoa2024:253|ogol:9964616,,
-2023-0099,2023,Fase única,,17,2023-10-17,,Togafuafua,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:255,,jogo não disputado: placar dado pela federação
-2023-0100,2023,Fase única,,17,2023-10-17,,Alamagoto,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:256,,jogo não disputado: placar dado pela federação
+2023-0099,2023,Fase única,,17,2023-10-17,,Togafuafua,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:255,,jogo não disputado: placar dado pela federação; awarded 0-3
+2023-0100,2023,Fase única,,17,2023-10-17,,Alamagoto,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:256,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0101,2023,Fase única,,17,2023-10-18,,Vaivase-Tai,Lotopa,7,0,,,,,,,RSSSF,rsssf:samoa2024:258|ogol:9964619,,
 2023-0102,2023,Fase única,,17,2023-10-18,,Kiwi,Lupe ole Soaga,0,3,,,,,,,RSSSF,rsssf:samoa2024:259|ogol:9964620,,
 2023-0103,2023,Fase única,,18,2023-10-21,,Sogi,Moata'a,8,1,,,,,,,RSSSF,rsssf:samoa2024:262|ogol:9964621,,
-2023-0104,2023,Fase única,,18,2023-10-21,,Vaitele-Uta,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:263,,jogo não disputado: placar dado pela federação
+2023-0104,2023,Fase única,,18,2023-10-21,,Vaitele-Uta,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:263,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0105,2023,Fase única,,18,2023-10-21,,Lepea,Vaivase-Tai,2,0,,,,,,,RSSSF,rsssf:samoa2024:264|ogol:9964623,,
-2023-0106,2023,Fase única,,18,2023-10-21,,Lotopa,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:265,,jogo não disputado: placar dado pela federação
+2023-0106,2023,Fase única,,18,2023-10-21,,Lotopa,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:265,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0107,2023,Fase única,,18,2023-10-21,,Vaipuna,Kiwi,4,0,,,,,,,RSSSF,rsssf:samoa2024:266|ogol:9964625,,
 2023-0108,2023,Fase única,,18,2023-10-21,,Lupe ole Soaga,USP,1,1,,,,,,,RSSSF,rsssf:samoa2024:267|ogol:9964626,,
-2023-0109,2023,Fase única,,19,2023-10-23,,Vaivase-Tai,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:271,,jogo não disputado: placar dado pela federação
-2023-0110,2023,Fase única,,19,2023-10-23,,Lepea,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:272,,jogo não disputado: placar dado pela federação
+2023-0109,2023,Fase única,,19,2023-10-23,,Vaivase-Tai,Alamagoto,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:271,,jogo não disputado: placar dado pela federação; awarded 3-0
+2023-0110,2023,Fase única,,19,2023-10-23,,Lepea,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:272,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0111,2023,Fase única,,19,2023-10-24,,Kiwi,Lotopa,3,0,,,,,,,RSSSF,rsssf:samoa2024:274|ogol:9964629,,
 2023-0112,2023,Fase única,,19,2023-10-24,,USP,Vaipuna,2,3,,,,,,,RSSSF,rsssf:samoa2024:275|ogol:9964630,,
 2023-0113,2023,Fase única,,19,2023-10-25,,Moata'a,Lupe ole Soaga,0,12,,,,,,,RSSSF,rsssf:samoa2024:277|ogol:9964631,,
@@ -1161,8 +1161,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0117,2023,Fase única,,20,2023-10-28,,Vaitele-Uta,Vaivase-Tai,3,3,,,,,,,RSSSF,rsssf:samoa2024:283|ogol:9964635,,
 2023-0118,2023,Fase única,,20,2023-10-28,,Vaipuna,Moata'a,1,1,,,,,,,RSSSF,rsssf:samoa2024:284|ogol:9964636,,
 2023-0119,2023,Fase única,,20,2023-10-28,,Lotopa,USP,0,2,,,,,,,RSSSF,rsssf:samoa2024:285|ogol:9964637,,
-2023-0120,2023,Fase única,,21,2023-10-30,,Togafuafua,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:290,,jogo não disputado: placar dado pela federação
-2023-0121,2023,Fase única,,21,2023-10-30,,Alamagoto,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:291,,jogo não disputado: placar dado pela federação
+2023-0120,2023,Fase única,,21,2023-10-30,,Togafuafua,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:290,,jogo não disputado: placar dado pela federação; awarded 0-3
+2023-0121,2023,Fase única,,21,2023-10-30,,Alamagoto,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:291,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0122,2023,Fase única,,21,2023-10-31,,Lupe ole Soaga,Vaitele-Uta,0,1,,,,,,,RSSSF,rsssf:samoa2024:293|ogol:9964640,,
 2023-0123,2023,Fase única,,21,2023-10-31,,Sogi,Vaipuna,0,10,,,,,,,RSSSF,rsssf:samoa2024:294|ogol:9964641,,
 2023-0124,2023,Fase única,,21,2023-11-01,,Moata'a,Lotopa,4,1,,,,,,,RSSSF,rsssf:samoa2024:296|ogol:9964642,,
@@ -1171,8 +1171,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0127,2023,Fase única,,22,2023-11-04,,Vaivase-Tai,Kiwi,1,0,,,,,,,RSSSF,rsssf:samoa2024:301|ogol:9964645,,
 2023-0128,2023,Fase única,,22,2023-11-04,,Vaipuna,Lupe ole Soaga,4,1,,,,,,,RSSSF,rsssf:samoa2024:302|ogol:9964646,,
 2023-0129,2023,Fase única,,22,2023-11-04,,Lepea,Moata'a,4,0,,,,,,,RSSSF,rsssf:samoa2024:303|ogol:9964647,,
-2023-0130,2023,Fase única,,22,2023-11-04,,Alamagoto,USP,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:304,,jogo não disputado: placar dado pela federação
-2023-0131,2023,Fase única,,22,2023-11-04,,Vaitele-Uta,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:305,,jogo não disputado: placar dado pela federação
+2023-0130,2023,Fase única,,22,2023-11-04,,Alamagoto,USP,0,3,,,awd,,,,RSSSF,rsssf:samoa2024:304,,jogo não disputado: placar dado pela federação; awarded 0-3
+2023-0131,2023,Fase única,,22,2023-11-04,,Vaitele-Uta,Togafuafua,3,0,,,awd,,,,RSSSF,rsssf:samoa2024:305,,jogo não disputado: placar dado pela federação; awarded 3-0
 2024-0001,2024,Fase regular,,1,2024-06-18,,Vaivase-Tai,Brothers United,28,1,,,,,,,RSSSF,rsssf:samoa2025:44,,also reported 21-0
 2024-0002,2024,Fase regular,,1,2024-06-18,,Vaipuna,Sogi,4,1,,,,,,,RSSSF,rsssf:samoa2025:45,,
 2024-0003,2024,Fase regular,,1,2024-06-20,,Lepea,Moata'a,13,1,,,,,,,RSSSF,rsssf:samoa2025:47,,
@@ -1200,45 +1200,45 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0025,2024,Fase regular,,5,2024-08-31,,Lepea,Brothers United,8,2,,,,,,,RSSSF,rsssf:samoa2025:89,,
 2024-0026,2024,Fase regular,,5,2024-08-31,,Vaitele-Uta,Sogi,1,0,,,,,,,RSSSF,rsssf:samoa2025:90,,
 2024-0027,2024,Fase regular,,5,2024-08-31,,Lupe ole Soaga,Moata'a,5,3,,,,,,,RSSSF,rsssf:samoa2025:91,,
-2024-0028,2024,Fase regular,,5,2024-09-10,,Lotopa,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:93,,jogo não disputado: placar dado pela federação
-2024-0029,2024,Fase regular,,5,2024-09-11,,Faleasi'u,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:95,,jogo não disputado: placar dado pela federação
+2024-0028,2024,Fase regular,,5,2024-09-10,,Lotopa,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:93,,"jogo não disputado: placar dado pela federação; awarded 0-3, Lotopa dns"
+2024-0029,2024,Fase regular,,5,2024-09-11,,Faleasi'u,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:95,,"jogo não disputado: placar dado pela federação; awarded 0-3, Faleasiu dns"
 2024-0030,2024,Fase regular,,5,2024-09-12,,Kiwi,Fa'atoia United,3,1,,,,,,,RSSSF,rsssf:samoa2025:97,,
 2024-0031,2024,Fase regular,,6,2024-09-17,,Moata'a,Kiwi,2,3,,,,,,,RSSSF,rsssf:samoa2025:101,,
 2024-0032,2024,Fase regular,,6,2024-09-17,,Brothers United,Fa'atoia United,0,4,,,,,,,RSSSF,rsssf:samoa2025:102,,
 2024-0033,2024,Fase regular,,6,2024-09-19,,Sogi,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2025:104,,
-2024-0034,2024,Fase regular,,6,2024-09-21,,Vaipuna,Faleasi'u,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:106,,jogo não disputado: placar dado pela federação
+2024-0034,2024,Fase regular,,6,2024-09-21,,Vaipuna,Faleasi'u,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:106,,"jogo não disputado: placar dado pela federação; awarded 3-0, Faleasiu dns"
 2024-0035,2024,Fase regular,,6,2024-09-21,,Vaivase-Tai,Vaitele-Uta,5,1,,,,,,,RSSSF,rsssf:samoa2025:107,,
 2024-0036,2024,Fase regular,,6,2024-09-21,,Lepea,Lotopa,10,0,,,,,,,RSSSF,rsssf:samoa2025:108,,
-2024-0037,2024,Fase regular,,7,2024-09-24,,Faleasi'u,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:112,,jogo não disputado: placar dado pela federação
+2024-0037,2024,Fase regular,,7,2024-09-24,,Faleasi'u,Lepea,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:112,,"jogo não disputado: placar dado pela federação; awarded 0-3, Faleasiu dns"
 2024-0038,2024,Fase regular,,7,2024-09-26,,Vaitele-Uta,Vaipuna,0,11,,,,,,,RSSSF,rsssf:samoa2025:114,,
 2024-0039,2024,Fase regular,,7,2024-09-26,,Lupe ole Soaga,Vaivase-Tai,0,2,,,,,,,RSSSF,rsssf:samoa2025:115,,
 2024-0040,2024,Fase regular,,7,2024-09-27,,Sogi,Kiwi,1,0,,,,,,,RSSSF,rsssf:samoa2025:117,,
 2024-0041,2024,Fase regular,,7,2024-09-27,,Fa'atoia United,Moata'a,2,4,,,,,,,RSSSF,rsssf:samoa2025:118,,
 2024-0042,2024,Fase regular,,7,2024-09-28,,Lotopa,Brothers United,1,3,,,,,,,RSSSF,rsssf:samoa2025:120,,
-2024-0043,2024,Fase regular,,8,2024-10-02,,Lotopa,Faleasi'u,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:124,,jogo não disputado: placar dado pela federação
-2024-0044,2024,Fase regular,,8,2024-10-03,,Sogi,Fa'atoia United,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:126,,jogo não disputado: placar dado pela federação
+2024-0043,2024,Fase regular,,8,2024-10-02,,Lotopa,Faleasi'u,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:124,,"jogo não disputado: placar dado pela federação; awarded 3-0, Faleasiu dns"
+2024-0044,2024,Fase regular,,8,2024-10-03,,Sogi,Fa'atoia United,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:126,,"jogo não disputado: placar dado pela federação; awarded 0-3, Sogi dns"
 2024-0045,2024,Fase regular,,8,2024-10-04,,Lepea,Vaitele-Uta,1,3,,,,,,,RSSSF,rsssf:samoa2025:128,,
-2024-0046,2024,Fase regular,,8,2024-10-04,,Kiwi,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:129,,jogo não disputado: placar dado pela federação
+2024-0046,2024,Fase regular,,8,2024-10-04,,Kiwi,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:129,,"jogo não disputado: placar dado pela federação; awarded 0-3, Kiwi dns"
 2024-0047,2024,Fase regular,,8,2024-10-05,,Brothers United,Moata'a,1,1,,,,,,,RSSSF,rsssf:samoa2025:131,,
 2024-0048,2024,Fase regular,,8,2024-11-01,,Vaipuna,Lupe ole Soaga,0,0,,,,,,,RSSSF,rsssf:samoa2025:133,,
-2024-0049,2024,Fase regular,,9,2024-10-05,,Faleasi'u,Brothers United,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:137,,jogo não disputado: placar dado pela federação
-2024-0050,2024,Fase regular,,9,2024-10-07,,Kiwi,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:139,,jogo não disputado: placar dado pela federação
-2024-0051,2024,Fase regular,,9,2024-10-07,,Moata'a,Sogi,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:140,,jogo não disputado: placar dado pela federação
+2024-0049,2024,Fase regular,,9,2024-10-05,,Faleasi'u,Brothers United,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:137,,"jogo não disputado: placar dado pela federação; awarded 0-3, Faleasiu dns"
+2024-0050,2024,Fase regular,,9,2024-10-07,,Kiwi,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:139,,"jogo não disputado: placar dado pela federação; awarded 0-3, Kiwi dns"
+2024-0051,2024,Fase regular,,9,2024-10-07,,Moata'a,Sogi,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:140,,"jogo não disputado: placar dado pela federação; awarded 3-0, Sogi dns"
 2024-0052,2024,Fase regular,,9,2024-10-08,,Lupe ole Soaga,Lepea,3,1,,,,,,,RSSSF,rsssf:samoa2025:142,,
 2024-0053,2024,Fase regular,,9,2024-10-08,,Fa'atoia United,Vaivase-Tai,0,4,,,,,,,RSSSF,rsssf:samoa2025:143,,
 2024-0054,2024,Fase regular,,9,2024-10-09,,Vaitele-Uta,Lotopa,7,0,,,,,,,RSSSF,rsssf:samoa2025:145,,
-2024-0055,2024,Fase regular,,10,2024-10-10,,Faleasi'u,Vaitele-Uta,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:149,,jogo não disputado: placar dado pela federação
-2024-0056,2024,Fase regular,,10,2024-10-11,,Brothers United,Sogi,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:151,,jogo não disputado: placar dado pela federação
-2024-0057,2024,Fase regular,,10,2024-10-11,,Lepea,Kiwi,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:152,,jogo não disputado: placar dado pela federação
+2024-0055,2024,Fase regular,,10,2024-10-10,,Faleasi'u,Vaitele-Uta,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:149,,"jogo não disputado: placar dado pela federação; awarded 0-3, Faleasiu dns"
+2024-0056,2024,Fase regular,,10,2024-10-11,,Brothers United,Sogi,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:151,,"jogo não disputado: placar dado pela federação; awarded 3-0, Sogi dns"
+2024-0057,2024,Fase regular,,10,2024-10-11,,Lepea,Kiwi,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:152,,"jogo não disputado: placar dado pela federação; awarded 3-0, Kiwi dns"
 2024-0058,2024,Fase regular,,10,2024-11-02,,Vaivase-Tai,Moata'a,5,1,,,,,,,RSSSF,rsssf:samoa2025:154,,
 2024-0059,2024,Fase regular,,10,2024-11-04,,Lotopa,Lupe ole Soaga,0,12,,,,,,,RSSSF,rsssf:samoa2025:156,,
 2024-0060,2024,Fase regular,,10,2024-11-04,,Vaipuna,Fa'atoia United,6,0,,,,,,,RSSSF,rsssf:samoa2025:157,,
-2024-0061,2024,Fase regular,,11,2024-10-30,,Kiwi,Lotopa,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:161,,jogo não disputado: placar dado pela federação
-2024-0062,2024,Fase regular,,11,2024-10-30,,Sogi,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:162,,jogo não disputado: placar dado pela federação
+2024-0061,2024,Fase regular,,11,2024-10-30,,Kiwi,Lotopa,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:161,,"jogo não disputado: placar dado pela federação; awarded 0-3, Kiwi dns"
+2024-0062,2024,Fase regular,,11,2024-10-30,,Sogi,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:162,,"jogo não disputado: placar dado pela federação; awarded 0-3, Sogi dns"
 2024-0063,2024,Fase regular,,11,2024-10-31,,Fa'atoia United,Lepea,2,2,,,,,,,RSSSF,rsssf:samoa2025:164,,
 2024-0064,2024,Fase regular,,11,2024-11-02,,Brothers United,Vaitele-Uta,1,4,,,,,,,RSSSF,rsssf:samoa2025:166,,
-2024-0065,2024,Fase regular,,11,2024-11-02,,Lupe ole Soaga,Faleasi'u,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:167,,jogo não disputado: placar dado pela federação
-2024-0066,2024,Fase regular,,11,2024-11-06,,Moata'a,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:169,,jogo não disputado: placar dado pela federação
+2024-0065,2024,Fase regular,,11,2024-11-02,,Lupe ole Soaga,Faleasi'u,3,0,,,awd,,,,RSSSF,rsssf:samoa2025:167,,"jogo não disputado: placar dado pela federação; awarded 3-0, Faleasiu dns"
+2024-0066,2024,Fase regular,,11,2024-11-06,,Moata'a,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:169,,"jogo não disputado: placar dado pela federação; awarded 0-3, Moataa dns"
 2024-0067,2024,Fase de grupos,A,1,2024-11-12,,Vaivase-Tai,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2025:212,,
 2024-0068,2024,Fase de grupos,A,1,2024-11-12,,Lepea,Moata'a,2,3,,,,,,,RSSSF,rsssf:samoa2025:213,,
 2024-0069,2024,Fase de grupos,B,1,2024-11-13,,Vaipuna,Vaitele-Uta,2,0,,,,,,,RSSSF,rsssf:samoa2025:215,,
@@ -1262,7 +1262,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0087,2024,Fase de grupos,A,6,2024-11-29,,Lepea,Lupe ole Soaga,0,0,,,,,,,RSSSF,rsssf:samoa2025:252,,probably not played
 2024-0088,2024,Fase de grupos,A,6,2024-11-30,,Moata'a,Vaivase-Tai,0,7,,,,,,,RSSSF,rsssf:samoa2025:254,,
 2024-0089,2024,Fase de grupos,B,6,2024-11-30,,Brothers United,Vaitele-Uta,0,3,,,,,,,RSSSF,rsssf:samoa2025:255,,possibly awarded
-2024-0090,2024,Fase de grupos,B,6,2024-11-30,,Fa'atoia United,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:256,,jogo não disputado: placar dado pela federação
+2024-0090,2024,Fase de grupos,B,6,2024-11-30,,Fa'atoia United,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025:256,,"jogo não disputado: placar dado pela federação; awarded 0-3, Faatoia dns"
 2024-0091,2024,Semifinal,,,2024-12-06,,Vaipuna,Vaivase-Tai,0,0,3,2,,,,,RSSSF,rsssf:samoa2025:277,,"aet, 3-2 pen"
 2024-0092,2024,Semifinal,,,2024-12-06,,Lupe ole Soaga,Fa'atoia United,4,1,,,,,,,RSSSF,rsssf:samoa2025:278,,
 2024-0093,2024,Final,,,2024-12-14,,Vaipuna,Lupe ole Soaga,1,1,3,4,,,,,RSSSF,rsssf:samoa2025:281,,"aet, 3-4 pen"
@@ -1298,7 +1298,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0030,2025,Fase regular,,5,2025-06-05,,Vaitele-Uta,Vaivase-Tai,3,2,,,,,,,RSSSF,rsssf:samoa2025a:102,,
 2025-0031,2025,Fase regular,,6,2025-05-23,,Vaivase-Tai,Fa'atoia United,4,1,,,,,,,RSSSF,rsssf:samoa2025a:106,,
 2025-0032,2025,Fase regular,,6,2025-05-27,,Moaula United,Sogi,0,9,,,,,,,RSSSF,rsssf:samoa2025a:108,,
-2025-0033,2025,Fase regular,,6,2025-05-27,,USP,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:109,,jogo não disputado: placar dado pela federação
+2025-0033,2025,Fase regular,,6,2025-05-27,,USP,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:109,,"jogo não disputado: placar dado pela federação; awarded 3-0, Moataa forfeited"
 2025-0034,2025,Fase regular,,6,2025-05-28,,Lupe ole Soaga,Vaitele-Uta,7,1,,,,,,,RSSSF,rsssf:samoa2025a:111,,
 2025-0035,2025,Fase regular,,6,2025-05-29,,Vaipuna,Lepea,5,2,,,,,,,RSSSF,rsssf:samoa2025a:113,,
 2025-0036,2025,Fase regular,,6,2025-08-19,,Brothers United,Kiwi,0,3,,,,,,,RSSSF,rsssf:samoa2025a:115,,presumably awarded
@@ -1306,12 +1306,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0038,2025,Fase regular,,7,2025-06-10,,Vaitele-Uta,Moaula United,4,3,,,,,,,RSSSF,rsssf:samoa2025a:121,,
 2025-0039,2025,Fase regular,,7,2025-06-10,,Fa'atoia United,Lupe ole Soaga,0,5,,,,,,,RSSSF,rsssf:samoa2025a:122,,
 2025-0040,2025,Fase regular,,7,2025-06-11,,Lepea,Vaivase-Tai,0,1,,,,,,,RSSSF,rsssf:samoa2025a:124,,
-2025-0041,2025,Fase regular,,7,2025-06-11,,Moata'a,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:125,,jogo não disputado: placar dado pela federação
+2025-0041,2025,Fase regular,,7,2025-06-11,,Moata'a,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:125,,"jogo não disputado: placar dado pela federação; awarded 0-3, Moataa forfeited"
 2025-0042,2025,Fase regular,,7,2025-06-12,,Sogi,Brothers United,14,1,,,,,,,RSSSF,rsssf:samoa2025a:127,,
 2025-0043,2025,Fase regular,,8,2025-06-17,,Moaula United,Brothers United,5,2,,,,,,,RSSSF,rsssf:samoa2025a:133,,
 2025-0044,2025,Fase regular,,8,2025-06-17,,USP,Sogi,3,1,,,,,,,RSSSF,rsssf:samoa2025a:134,,
 2025-0045,2025,Fase regular,,8,2025-06-18,,Vaitele-Uta,Fa'atoia United,4,2,,,,,,,RSSSF,rsssf:samoa2025a:136,,
-2025-0046,2025,Fase regular,,8,2025-06-18,,Vaivase-Tai,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:137,,jogo não disputado: placar dado pela federação
+2025-0046,2025,Fase regular,,8,2025-06-18,,Vaivase-Tai,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:137,,jogo não disputado: placar dado pela federação; awarded 3-0
 2025-0047,2025,Fase regular,,8,2025-06-19,,Lupe ole Soaga,Lepea,2,1,,,,,,,RSSSF,rsssf:samoa2025a:139,,
 2025-0048,2025,Fase regular,,8,2025-06-19,,Vaipuna,Kiwi,2,0,,,,,,,RSSSF,rsssf:samoa2025a:140,,
 2025-0049,2025,Fase regular,,9,2025-06-13,,Fa'atoia United,Moaula United,5,0,,,,,,,RSSSF,rsssf:samoa2025a:144,,
@@ -1319,19 +1319,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0051,2025,Fase regular,,9,2025-06-24,,Kiwi,Vaivase-Tai,3,3,,,,,,,RSSSF,rsssf:samoa2025a:148,,
 2025-0052,2025,Fase regular,,9,2025-06-26,,Sogi,Vaipuna,0,5,,,,,,,RSSSF,rsssf:samoa2025a:150,,
 2025-0053,2025,Fase regular,,9,2025-06-27,,Lepea,Vaitele-Uta,4,3,,,,,,,RSSSF,rsssf:samoa2025a:152,,
-2025-0054,2025,Fase regular,,9,2025-06-27,,Moata'a,Lupe ole Soaga,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:153,,jogo não disputado: placar dado pela federação
+2025-0054,2025,Fase regular,,9,2025-06-27,,Moata'a,Lupe ole Soaga,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:153,,jogo não disputado: placar dado pela federação; awarded 0-3
 2025-0055,2025,Fase regular,,10,2025-07-02,,Sogi,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2025a:157,,
 2025-0056,2025,Fase regular,,10,2025-07-02,,Kiwi,Vaitele-Uta,3,0,,,,,,,RSSSF,rsssf:samoa2025a:158,,
 2025-0057,2025,Fase regular,,10,2025-07-03,,Brothers United,Vaivase-Tai,1,21,,,,,,,RSSSF,rsssf:samoa2025a:160,,
 2025-0058,2025,Fase regular,,10,2025-07-03,,Lepea,Moaula United,4,0,,,,,,,RSSSF,rsssf:samoa2025a:161,,
 2025-0059,2025,Fase regular,,10,2025-07-04,,USP,Vaipuna,0,7,,,,,,,RSSSF,rsssf:samoa2025a:163,,
-2025-0060,2025,Fase regular,,10,2025-07-04,,Fa'atoia United,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:164,,jogo não disputado: placar dado pela federação
+2025-0060,2025,Fase regular,,10,2025-07-04,,Fa'atoia United,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:164,,jogo não disputado: placar dado pela federação; awarded 3-0
 2025-0061,2025,Fase regular,,11,2025-07-01,,Moaula United,USP,2,3,,,,,,,RSSSF,rsssf:samoa2025a:168,,
 2025-0062,2025,Fase regular,,11,2025-07-12,,Fa'atoia United,Lepea,0,10,,,,,,,RSSSF,rsssf:samoa2025a:170,,
-2025-0063,2025,Fase regular,,11,2025-07-12,,Vaipuna,Brothers United,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:171,,jogo não disputado: placar dado pela federação
+2025-0063,2025,Fase regular,,11,2025-07-12,,Vaipuna,Brothers United,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:171,,"jogo não disputado: placar dado pela federação; awarded 3-0, Brothers United dns"
 2025-0064,2025,Fase regular,,11,2025-07-12,,Lupe ole Soaga,Kiwi,2,1,,,,,,,RSSSF,rsssf:samoa2025a:172,,
 2025-0065,2025,Fase regular,,11,2025-07-12,,Vaivase-Tai,Sogi,3,2,,,,,,,RSSSF,rsssf:samoa2025a:173,,
-2025-0066,2025,Fase regular,,11,2025-07-12,,Vaitele-Uta,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:174,,jogo não disputado: placar dado pela federação
+2025-0066,2025,Fase regular,,11,2025-07-12,,Vaitele-Uta,Moata'a,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:174,,jogo não disputado: placar dado pela federação; awarded 3-0
 2025-0067,2025,Grupo do título,,1,2025-09-01,,Lepea,USP,2,0,,,,,,,RSSSF,rsssf:samoa2025a:207,,
 2025-0068,2025,Grupo do título,,1,2025-09-02,,Lupe ole Soaga,Kiwi,6,2,,,,,,,RSSSF,rsssf:samoa2025a:209,,
 2025-0069,2025,Grupo do título,,1,2025-09-02,,Vaivase-Tai,Sogi,2,1,,,,,,,RSSSF,rsssf:samoa2025a:210,,
@@ -1350,14 +1350,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0082,2025,Grupo do título,,4,2025-09-13,,Lupe ole Soaga,Vaivase-Tai,2,0,,,,,,,RSSSF,rsssf:samoa2025a:232,,
 2025-0083,2025,Grupo do título,,5,2025-09-16,,Lepea,Lupe ole Soaga,1,6,,,,,,,RSSSF,rsssf:samoa2025a:236,,
 2025-0084,2025,Grupo do título,,5,2025-09-17,,Vaivase-Tai,Vaitele-Uta,4,1,,,,,,,RSSSF,rsssf:samoa2025a:238,,
-2025-0085,2025,Grupo do título,,5,2025-09-18,,USP,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:240,,jogo não disputado: placar dado pela federação
+2025-0085,2025,Grupo do título,,5,2025-09-18,,USP,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:240,,"jogo não disputado: placar dado pela federação; awarded 0-3, USP dns"
 2025-0086,2025,Grupo do título,,5,2025-09-19,,Sogi,Kiwi,4,0,,,,,,,RSSSF,rsssf:samoa2025a:242,,
 2025-0087,2025,Grupo do título,,6,2025-09-23,,Vaipuna,Sogi,2,1,,,,,,,RSSSF,rsssf:samoa2025a:246,,
-2025-0088,2025,Grupo do título,,6,2025-09-24,,Lupe ole Soaga,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:248,,jogo não disputado: placar dado pela federação
+2025-0088,2025,Grupo do título,,6,2025-09-24,,Lupe ole Soaga,USP,3,0,,,awd,,,,RSSSF,rsssf:samoa2025a:248,,"jogo não disputado: placar dado pela federação; awarded 3-0, USP dns"
 2025-0089,2025,Grupo do título,,6,2025-09-25,,Vaivase-Tai,Lepea,2,1,,,,,,,RSSSF,rsssf:samoa2025a:250,,
 2025-0090,2025,Grupo do título,,6,2025-09-26,,Vaitele-Uta,Kiwi,2,0,,,,,,,RSSSF,rsssf:samoa2025a:252,,
 2025-0091,2025,Grupo do título,,7,2025-09-30,,Lepea,Vaitele-Uta,4,4,,,,,,,RSSSF,rsssf:samoa2025a:256,,
-2025-0092,2025,Grupo do título,,7,2025-09-30,,USP,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:257,,jogo não disputado: placar dado pela federação
+2025-0092,2025,Grupo do título,,7,2025-09-30,,USP,Vaivase-Tai,0,3,,,awd,,,,RSSSF,rsssf:samoa2025a:257,,"jogo não disputado: placar dado pela federação; awarded 0-3, USP dns"
 2025-0093,2025,Grupo do título,,7,2025-10-01,,Kiwi,Vaipuna,1,2,,,,,,,RSSSF,rsssf:samoa2025a:259,,
 2025-0094,2025,Grupo do título,,7,2025-10-03,,Sogi,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2025a:261,,
 2026-0001,2026,Fase única,,1,2026-03-04,,Moaula United,Vaitele-Uta,0,2,,,,,,,RSSSF,rsssf:samoa2026:35,,
@@ -1378,7 +1378,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0016,2026,Fase única,,4,2026-03-26,,Fa'atoia United,Lotopa,1,2,,,,,,,RSSSF,rsssf:samoa2026:70,,
 2026-0017,2026,Fase única,,4,2026-03-27,,Vaivase-Tai,Vaipuna,1,4,,,,,,,RSSSF,rsssf:samoa2026:72,,
 2026-0018,2026,Fase única,,4,2026-03-30,,Moaula United,Sogi,2,12,,,,,,,RSSSF,rsssf:samoa2026:74,,
-2026-0019,2026,Fase única,,4,2026-03-31,,Lepea,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:76,,jogo não disputado: placar dado pela federação
+2026-0019,2026,Fase única,,4,2026-03-31,,Lepea,Kiwi,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:76,,jogo não disputado: placar dado pela federação; awarded 0-3
 2026-0020,2026,Fase única,,4,2026-04-01,,Vaitele-Uta,Lupe ole Soaga,2,16,,,,,,,RSSSF,rsssf:samoa2026:78,,
 2026-0021,2026,Fase única,,5,2026-04-07,,Fa'atoia United,Lepea,2,11,,,,,,,RSSSF,rsssf:samoa2026:82,,
 2026-0022,2026,Fase única,,5,2026-04-08,,Moaula United,Lupe ole Soaga,0,6,,,,,,,RSSSF,rsssf:samoa2026:84,,
@@ -1391,16 +1391,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0029,2026,Fase única,,6,2026-04-21,,Fa'atoia United,Vaitele-Uta,2,1,,,,,,,RSSSF,rsssf:samoa2026:100,,
 2026-0030,2026,Fase única,,6,2026-04-21,,Sogi,Vaivase-Tai,1,3,,,,,,,RSSSF,rsssf:samoa2026:101,,
 2026-0031,2026,Fase única,,7,2026-04-22,,Moaula United,Kiwi,1,6,,,,,,,RSSSF,rsssf:samoa2026:105,,
-2026-0032,2026,Fase única,,7,2026-04-23,,Vaipuna,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2026:107,,jogo não disputado: placar dado pela federação
+2026-0032,2026,Fase única,,7,2026-04-23,,Vaipuna,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2026:107,,jogo não disputado: placar dado pela federação; awarded 3-0
 2026-0033,2026,Fase única,,7,2026-04-24,,Lotopa,Vaitele-Uta,2,5,,,,,,,RSSSF,rsssf:samoa2026:109,,
 2026-0034,2026,Fase única,,7,2026-04-28,,Sogi,Fa'atoia United,0,1,,,,,,,RSSSF,rsssf:samoa2026:111,,
 2026-0035,2026,Fase única,,7,2026-04-29,,Lupe ole Soaga,Vaivase-Tai,0,0,,,,,,,RSSSF,rsssf:samoa2026:113,,
 2026-0036,2026,Fase única,,8,2026-04-30,,Vaipuna,Vaitele-Uta,8,0,,,,,,,RSSSF,rsssf:samoa2026:117,,
-2026-0037,2026,Fase única,,8,2026-04-30,,Moaula United,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2026:118,,jogo não disputado: placar dado pela federação
+2026-0037,2026,Fase única,,8,2026-04-30,,Moaula United,Lepea,3,0,,,awd,,,,RSSSF,rsssf:samoa2026:118,,jogo não disputado: placar dado pela federação; awarded 3-0
 2026-0038,2026,Fase única,,8,2026-05-06,,Lupe ole Soaga,Fa'atoia United,10,1,,,,,,,RSSSF,rsssf:samoa2026:120,,
 2026-0039,2026,Fase única,,8,2026-05-07,,Kiwi,Vaivase-Tai,0,1,,,,,,,RSSSF,rsssf:samoa2026:122,,
 2026-0040,2026,Fase única,,8,2026-05-08,,Lotopa,Sogi,0,0,,,,,,,RSSSF,rsssf:samoa2026:124,,
-2026-0041,2026,Fase única,,9,2026-05-05,,Lepea,Vaitele-Uta,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:128,,jogo não disputado: placar dado pela federação
+2026-0041,2026,Fase única,,9,2026-05-05,,Lepea,Vaitele-Uta,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:128,,jogo não disputado: placar dado pela federação; awarded 0-3
 2026-0042,2026,Fase única,,9,2026-05-13,,Lupe ole Soaga,Lotopa,3,0,,,,,,,RSSSF,rsssf:samoa2026:130,,
 2026-0043,2026,Fase única,,9,2026-05-14,,Moaula United,Vaivase-Tai,0,10,,,,,,,RSSSF,rsssf:samoa2026:132,,
 2026-0044,2026,Fase única,,9,2026-05-15,,Vaipuna,Sogi,4,0,,,,,,,RSSSF,rsssf:samoa2026:134,,
@@ -1430,7 +1430,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0068,2026,Fase única,,14,2026-09-22,,Lepea,Fa'atoia United,8,3,,,,,,,RSSSF,rsssf:samoa2026:198,,
 2026-0069,2026,Fase única,,14,2026-09-22,,Kiwi,Sogi,1,1,,,,,,,RSSSF,rsssf:samoa2026:199,,
 2026-0070,2026,Fase única,,14,2026-09-23,,Vaivase-Tai,Vaitele-Uta,2,1,,,,,,,RSSSF,rsssf:samoa2026:201,,
-2026-0071,2026,Fase única,,15,2026-09-25,,Lotopa,Lupe ole Soaga,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:205,,jogo não disputado: placar dado pela federação
+2026-0071,2026,Fase única,,15,2026-09-25,,Lotopa,Lupe ole Soaga,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:205,,jogo não disputado: placar dado pela federação; awarded 0-3
 2026-0072,2026,Fase única,,15,2026-09-25,,Sogi,Vaipuna,0,5,,,,,,,RSSSF,rsssf:samoa2026:206,,
 2026-0073,2026,Fase única,,15,2026-09-26,,Vaitele-Uta,Lepea,3,3,,,,,,,RSSSF,rsssf:samoa2026:208,,
 2026-0074,2026,Fase única,,15,2026-09-26,,Fa'atoia United,Kiwi,0,3,,,,,,,RSSSF,rsssf:samoa2026:209,,
@@ -1438,7 +1438,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0076,2026,Fase única,,16,2026-09-28,,Fa'atoia United,Sogi,2,5,,,,,,,RSSSF,rsssf:samoa2026:214,,
 2026-0077,2026,Fase única,,16,2026-09-29,,Vaivase-Tai,Lupe ole Soaga,0,1,,,,,,,RSSSF,rsssf:samoa2026:216,,
 2026-0078,2026,Fase única,,16,2026-09-29,,Vaitele-Uta,Lotopa,6,4,,,,,,,RSSSF,rsssf:samoa2026:217,,
-2026-0079,2026,Fase única,,16,2026-09-30,,Lepea,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:219,,jogo não disputado: placar dado pela federação
+2026-0079,2026,Fase única,,16,2026-09-30,,Lepea,Vaipuna,0,3,,,awd,,,,RSSSF,rsssf:samoa2026:219,,jogo não disputado: placar dado pela federação; awarded 0-3
 2026-0080,2026,Fase única,,16,2026-09-30,,Kiwi,Moaula United,3,1,,,,,,,RSSSF,rsssf:samoa2026:220,,
 2026-0081,2026,Fase única,,17,2026-10-02,,Fa'atoia United,Lupe ole Soaga,1,6,,,,,,,RSSSF,rsssf:samoa2026:224,,
 2026-0082,2026,Fase única,,17,2026-10-02,,Sogi,Lotopa,2,0,,,,,,,RSSSF,rsssf:samoa2026:225,,

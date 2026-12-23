@@ -5,7 +5,7 @@
   temporada (TRECHOS: linhas do texto de texto(), contadas a partir de 1). As eliminatórias das províncias ficam de fora
   (escopo aprovado em 16/12/2026).
 
-Jogos sem placar: "bt"/"lt" e "w/o"/"o/w" (só o vencedor) viram W.O. sem gols; "awd" com "[awarded 3-0 ...]" vira o placar
+Jogos sem placar: "bt"/"lt" (só o vencedor) viram vitória sem placar ("vit_m"/"vit_v") e "w/o"/"o/w" W.O. sem gols; "awd" com "[awarded 3-0 ...]" vira o placar
 dado; "abd" seguido do jogo repetido sai (a nota passa ao repetido); "-" (não jogado) e "bye" saem.
 """
 from __future__ import annotations

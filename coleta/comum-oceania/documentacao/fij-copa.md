@@ -81,19 +81,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1991: só as semifinais e a final (jogos incompletos)
-- 1992: dois grupos de 5, semifinais e final (jogos incompletos: só as tabelas dos grupos)
+- 1991: jogos incompletos: só as semifinais e a final
+- 1992: jogos incompletos (só as tabelas dos grupos): dois grupos de 5, semifinais e final
 - 1993 a 1994: só a final (da lista de campeões da RSSSF)
-- 1995 a 1996: só a final (jogos incompletos)
-- 1997: só as semifinais e a final (jogos incompletos)
-- 1998: só a final (jogos incompletos)
-- 1999: só as semifinais e a final (jogos incompletos)
+- 1995 a 1996: jogos incompletos: só a final
+- 1997: jogos incompletos: só as semifinais e a final
+- 1998: jogos incompletos: só a final
+- 1999: jogos incompletos: só as semifinais e a final
 - 2000 a 2001: dois grupos de 5, semifinais e final
-- 2002: dois grupos de 5, semifinais e final (jogos incompletos: 1 sem resultado na RSSSF)
+- 2002: jogos incompletos (1 sem resultado na RSSSF): dois grupos de 5, semifinais e final
 - 2003 a 2010: dois grupos de 5, semifinais e final
-- 2011: dois grupos de 5, semifinais e final (jogos incompletos: 3 sem resultado na RSSSF)
+- 2011: jogos incompletos (3 sem resultado na RSSSF): dois grupos de 5, semifinais e final
 - 2012: dois grupos de 5, semifinais e final
-- 2013: dois grupos de 4, semifinais, 3º lugar e final (jogos incompletos: 1 sem resultado na RSSSF)
+- 2013: jogos incompletos (1 sem resultado na RSSSF): dois grupos de 4, semifinais, 3º lugar e final
 - 2014 a 2015: dois grupos de 4, semifinais, 3º lugar e final
 - 2016 a 2018: dois grupos de 4, semifinais e final
 - 2019: dois grupos de 4, semifinais, 3º lugar e final
@@ -238,6 +238,11 @@ Regras em `coleta/fij-copa/clubes_fij.py` (docstring abaixo; os nomes de cada fo
 - 1991, 1995-1999: só o mata-mata ou só a final na RSSSF; 1992: grupos só pela tabela; 1993 e 1994: só a final, da lista de campeões (a página de 1993 põe outra final, Ba 1-0 Labasa, que fica de fora).
 - 5 jogos sem resultado na RSSSF (2002, 2011, 2013) ficam de fora; tabelas publicadas que não batem com os jogos em 2000, 2009 e 2012 (erros da página). 1997: título dividido (co-campeões Ba e Labasa).
 - Autores dos gols só em algumas finais; cartões e público não coletados. Clubes = os da fij-1 (clubes_fij.py).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-copa.md`):
+
+- FIJC-001 (baixa) C W.O. (vitória sem placar) — 1991; 2011: RSSSF fiji91 ("Ba bt Nasinu"), fiji2011 (linhas 197 e 235): bt/lt = venceu, placar desconhecido, não W.O. É o CIV1-014 / LCA1-007 | SUGESTÃO: código próprio de "vitória sem placar" (o mesmo conserto pedido no LCA1-007), 
+- FIJC-002 (baixa) C datas (semifinal e final no mesmo dia) — 2000; 2002-2012: É o que a RSSSF escreve ("Semifinals [Jun 14]" / "Final [Jun 14]" em fiji04; o mesmo em fiji00, 02 a 12); nenhuma fonte independente confirmou (FBC, Fiji Times e Fiji Sun dão os placares, mas não achei as datas; fiji03 d
 
 ## 10. Arquivos e comandos
 

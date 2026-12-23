@@ -25,6 +25,8 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.formato_incompleto
+import rsssf_oce  # noqa: E402
 RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI))
 import ler as L  # noqa: E402
@@ -117,7 +119,8 @@ def resolver(j: L.Jogo) -> bool:
     if (mr := re.match(r"^(\d+)-(\d+)$", j.res)):
         j.gm, j.gv = int(mr[1]), int(mr[2])
     elif j.res in ("bt", "lt"):
-        j.especial = "wo"
+        # vitória sem placar conhecido: jogo disputado, não W.O. (revisão de 23/12: código próprio, com o vencedor)
+        j.especial = "vit_m" if j.res == "bt" else "vit_v"
         j.vencedor = j.mandante if j.res == "bt" else j.visitante
         j.obs.append(f"vitória do {j.vencedor} sem placar conhecido (a RSSSF diz só quem venceu)")
     elif j.res == "drw":
@@ -174,7 +177,8 @@ def tabelas_do_ano(tabs: list[L.Tabela], ano: int) -> dict[str, list[dict]]:
 
 def placar_de(j: L.Jogo) -> str:
     if j.gm is None:
-        return {"wo": f"vitória do {j.vencedor} (sem placar)", "emp": "empate (sem placar)", "awd": f"vitória dada ao {j.vencedor}"}[j.especial]
+        return {"vit_m": f"vitória do {j.vencedor} (sem placar)", "vit_v": f"vitória do {j.vencedor} (sem placar)",
+                "wo": f"vitória do {j.vencedor} (W.O.)", "emp": "empate (sem placar)", "awd": f"vitória dada ao {j.vencedor}"}[j.especial]
     s = f"{j.gm}-{j.gv}" + (" (prorrogação)" if j.aet else "")
     return s + (f", {j.pen_m}-{j.pen_v} nos pênaltis" if j.pen_m is not None else "")
 
@@ -312,7 +316,7 @@ def main() -> None:
                          "pontos_corridos" if fz == GR else "jogo_unico",
                          "turno único; 3 pontos por vitória" if fz == GR else "jogo único; empate: prorrogação e pênaltis"])
         fontes = "RSSSF (lista de campeões) + Wikipédia" if ano in SO_LISTA else "RSSSF + Wikipédia (final)"
-        ed_l.append([ano, ano, ano, f"Fiji FA Cup Tournament {ano}", n_clubes, 3 if tabs else "", formato, camp, vice, co, fontes,
+        ed_l.append([ano, ano, ano, f"Fiji FA Cup Tournament {ano}", n_clubes, 3 if tabs else "", rsssf_oce.formato_incompleto(formato), camp, vice, co, fontes,
                      OBS.get(ano, ""), ""])
         esperados = sum(len(ls) * (len(ls) - 1) // 2 for ls in tabs.values()) + (2 if SF in fases else 0) + (1 if T3 in fases else 0) + 1
         co_l.append([ano, len(jogos), esperados if tabs else "", conf, div, gols, 0,
@@ -339,6 +343,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, regiao, cidade, "FIJ", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     comp = {"slug": SLUG, "nome": "Fiji FA Cup Tournament", "nome_curto": "FACT", "tipo": "copa", "nivel": None, "pais": "FIJ",
             "pais_nome": "Fiji", "regiao": None, "confederacao": "OFC", "rotulo_painel": "FACT (Copa de Fiji)",
             "menu_painel": "Fiji · FACT (copa)", "do_painel": "da FACT", "o_painel": "a FACT",
@@ -372,7 +378,7 @@ def relatorio(resumo: list, sem_res: list[str], difs: list[str]) -> None:
            "| Ano | Jogos | Esperados | Gols | Campeão | Vice | 3º | Tabelas ok/div | Formato |", "|---|---|---|---|---|---|---|---|---|"]
     out += [f"| {a} | {n} | {e} | {g} | {c} | {v or '-'} | {t or '-'} | {ok}/{dv} | {fm} |" for a, n, e, g, c, v, t, fm, ok, dv in resumo]
     out += ["", "## Decisões", "", *[f"- {a}: {t}." for a, t in OBS.items()],
-            "- Jogos em que a RSSSF diz só quem venceu (\"bt\", \"lt\") entram como W.O. sem gols, com a observação; o "
+            "- Jogos em que a RSSSF diz só quem venceu (\"bt\", \"lt\") entram como vitória sem placar (`vit_m`/`vit_v`), com a observação; o "
             "empate sem placar (\"drw\") entra como \"emp\".",
             "- Grafias erradas da RSSSF: " + ", ".join(f"\"{a}\" = {b}" for a, b in L.ERROS.items()) + ".",
             "- 2003: as duas tabelas da página se chamam \"Pool A\"; a segunda vira grupo B.", "",

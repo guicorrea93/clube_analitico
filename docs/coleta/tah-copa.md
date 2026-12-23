@@ -115,7 +115,7 @@ Gerado por `python coleta/tah-copa/importar.py`. Pacote em `data/coleta/tah-copa
 - 2014: a fase preliminar foi só dos clubes menores (com o time B do Tefana); os dois finalistas foram às quartas com os seis da fase final do campeonato.
 - 2015: a RSSSF só tem as quartas em diante.
 - 2020: a copa parou depois das quartas, pela covid (a FTF encerrou todas as competições em 27/05/2020); edição sem campeão (D-31); o AS Tiare Tahiti foi à Copa da França pela posição na liga.
-- Jogos em que a RSSSF diz só quem venceu ("bt", "lt") entram como W.O. sem gols, com a observação; empate seguido do mesmo confronto na mesma fase (antes de 2005): jogo repetido.
+- Jogos em que a RSSSF diz só quem venceu ("bt", "lt") entram como vitória sem placar (`vit_m`/`vit_v`), com a observação; empate seguido do mesmo confronto na mesma fase (antes de 2005): jogo repetido.
 - Clubes: os da tah-1 com os mesmos nomes; os outros em `coleta/tah-copa/clubes_copa.py` (EXTRA), com as decisões na docstring.
 
 ## Jogos sem resultado na RSSSF (ficam de fora)

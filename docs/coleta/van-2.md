@@ -38,7 +38,7 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 - 2024: Tafea rebaixado: foi para a Premier League, o novo 2º nível de Port Vila, na reforma de 2024/25 (só os 6 primeiros formaram a Super League; nota da RSSSF).
 - 2024: Seveners United rebaixado: foi para a Premier League, o novo 2º nível de Port Vila, na reforma de 2024/25 (só os 6 primeiros formaram a Super League; nota da RSSSF).
 - 2024: Yatel rebaixado: foi para a Premier League, o novo 2º nível de Port Vila, na reforma de 2024/25 (só os 6 primeiros formaram a Super League; nota da RSSSF).
-- Jogos "A bt B" / "A lt B" (só o vencedor): W.O. sem gols (`wo`), com a nota; a tabela conta o jogo sem os gols ("[*] missing goals").
+- Jogos "A bt B" / "A lt B" (só o vencedor): vitória sem placar (`vit_m`/`vit_v`), com a nota; a tabela conta o jogo sem os gols ("[*] missing goals").
 - Jogo abandonado e jogado de novo: o primeiro como `abd`; jogo anulado ("annulled") e jogado de novo: `n/p`; os dois com o placar de campo na observação e o replay como jogo normal.
 - Repescagens com a 2ª divisão ("Promotion/Relegation Playoff", "Challengers Battle") fora; fica `rebaixado` quem a tabela marca "Relegated" e quem a nota da página dá como rebaixado (inclusive na repescagem), acima.
 

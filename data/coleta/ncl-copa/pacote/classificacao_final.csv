@@ -1,4 +1,92 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1954,1,SS Indépendante,1,1,0,0,5,3,3,,campeao,calculada (só a final),alcançou: final
+1954,2,Uniforme Fayaoué,1,0,0,1,3,5,0,,vice,calculada (só a final),alcançou: final
+1956,1,PLGC,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1956,2,Seleção de Ouvéa,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1957,1,Impassible,1,1,0,0,5,2,3,,campeao,calculada (só a final),alcançou: final
+1957,2,PLGC,1,0,0,1,2,5,0,,vice,calculada (só a final),alcançou: final
+1958,1,PLGC,1,1,0,0,6,0,3,,campeao,calculada (só a final),alcançou: final
+1958,2,Impassible,1,0,0,1,0,6,0,,vice,calculada (só a final),alcançou: final
+1959,1,Wé-Luécilla,1,1,0,0,4,2,3,,campeao,calculada (só a final),alcançou: final
+1959,2,Impassible,1,0,0,1,2,4,0,,vice,calculada (só a final),alcançou: final
+1960,1,Uniforme Fayaoué,1,1,0,0,4,2,3,,campeao,calculada (só a final),alcançou: final
+1960,2,SS Indépendante,1,0,0,1,2,4,0,,vice,calculada (só a final),alcançou: final
+1961,1,AS Kunié,2,1,1,0,4,3,4,,campeao,calculada (só a final),alcançou: final
+1961,2,Impassible,2,0,1,1,3,4,1,,vice,calculada (só a final),alcançou: final
+1962,1,Olympique Nouméa,1,1,0,0,5,0,3,,campeao,calculada (só a final),alcançou: final
+1962,2,PLGC,1,0,0,1,0,5,0,,vice,calculada (só a final),alcançou: final
+1963,1,Olympique Nouméa,1,1,0,0,5,1,3,,campeao,calculada (só a final),alcançou: final
+1963,2,AS Kunié,1,0,0,1,1,5,0,,vice,calculada (só a final),alcançou: final
+1964,1,JS Vallée du Tir,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+1964,2,USC Nouméa,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+1965,1,JS Vallée du Tir,1,1,0,0,5,2,3,,campeao,calculada (só a final),alcançou: final
+1965,2,AS Kunié,1,0,0,1,2,5,0,,vice,calculada (só a final),alcançou: final
+1966,1,JS Vallée du Tir,1,1,0,0,3,0,3,,campeao,calculada (só a final),alcançou: final
+1966,2,Thio Sport,1,0,0,1,0,3,0,,vice,calculada (só a final),alcançou: final
+1967,1,JS Vallée du Tir,2,1,1,0,4,3,4,,campeao,calculada (só a final),alcançou: final
+1967,2,Club Sportif Militaire,2,0,1,1,3,4,1,,vice,calculada (só a final),alcançou: final
+1968,1,JS Vallée du Tir,2,1,1,0,4,3,4,,campeao,calculada (só a final),alcançou: final
+1968,2,AS Magenta,2,0,1,1,3,4,1,,vice,calculada (só a final),alcançou: final
+1969,1,AS Magenta,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1969,2,JS Vallée du Tir,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1970,1,AS Magenta,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+1970,2,Saint Jean-Baptiste Nathalo,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+1971,1,AS Magenta,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1971,2,Gaïtcha FC,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1972,1,AS Magenta,1,1,0,0,4,0,3,,campeao,calculada (só a final),alcançou: final
+1972,2,Croix Bleue,1,0,0,1,0,4,0,,vice,calculada (só a final),alcançou: final
+1973,1,UAC Yaté,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+1973,2,JS Vallée du Tir,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+1974,1,UAC Yaté,1,1,0,0,5,2,3,,campeao,calculada (só a final),alcançou: final
+1974,2,AS Magenta,1,0,0,1,2,5,0,,vice,calculada (só a final),alcançou: final
+1975,1,AS Magenta,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+1975,2,JS Vallée du Tir,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+1976,1,Kehdek de Koumac,2,1,1,0,3,2,4,,campeao,calculada (só a final),alcançou: final
+1976,2,AS Magenta,2,0,1,1,2,3,1,,vice,calculada (só a final),alcançou: final
+1977,1,USL Gélima,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1977,2,AS Magenta,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1978,1,USL Gélima,1,1,0,0,4,1,3,,campeao,calculada (só a final),alcançou: final
+1978,2,JS Maré,1,0,0,1,1,4,0,,vice,calculada (só a final),alcançou: final
+1979,1,USL Gélima,1,1,0,0,3,0,3,,campeao,calculada (só a final),alcançou: final
+1979,2,JS Maré,1,0,0,1,0,3,0,,vice,calculada (só a final),alcançou: final
+1980,1,JS Baco,1,1,0,0,3,2,3,,campeao,calculada (só a final),alcançou: final
+1980,2,CA Saint-Louis,1,0,0,1,2,3,0,,vice,calculada (só a final),alcançou: final
+1981,1,CA Saint-Louis,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1981,2,AS Ponoz,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1982,1,USL Gélima,1,0,1,0,1,1,1,,campeao,calculada (só a final),alcançou: final
+1982,2,JS Baco,1,0,1,0,1,1,1,,vice,calculada (só a final),alcançou: final
+1983,1,AS Païta,1,1,0,0,2,0,3,,campeao,calculada (só a final),alcançou: final
+1983,2,Croix Bleue,1,0,0,1,0,2,0,,vice,calculada (só a final),alcançou: final
+1984,1,JS Baco,1,1,0,0,2,0,3,,campeao,calculada (só a final),alcançou: final
+1984,2,AS Kunié,1,0,0,1,0,2,0,,vice,calculada (só a final),alcançou: final
+1985,1,CA Saint-Louis,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+1985,2,AS Kunié,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+1986,1,CA Saint-Louis,1,1,0,0,3,0,3,,campeao,calculada (só a final),alcançou: final
+1986,2,AS 6e km,1,0,0,1,0,3,0,,vice,calculada (só a final),alcançou: final
+1987,1,JS Baco,1,1,0,0,2,0,3,,campeao,calculada (só a final),alcançou: final
+1987,2,AS Kunié,1,0,0,1,0,2,0,,vice,calculada (só a final),alcançou: final
+1988,1,Wé-Luécilla,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+1988,2,CA Saint-Louis,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+1989,1,AS Frégate,1,1,0,0,3,2,3,,campeao,calculada (só a final),alcançou: final
+1989,2,JS Baco,1,0,0,1,2,3,0,,vice,calculada (só a final),alcançou: final
+1990,1,CA Saint-Louis,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+1990,2,Entente Gélima,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+1991,1,JS Baco,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+1991,2,AS Magenta,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+1992,1,Wé-Luécilla,1,1,0,0,3,0,3,,campeao,calculada (só a final),alcançou: final
+1992,2,AS Kunié,1,0,0,1,0,3,0,,vice,calculada (só a final),alcançou: final
+1993,1,Thio Sport,1,1,0,0,4,1,3,,campeao,calculada (só a final),alcançou: final
+1993,2,CA Saint-Louis,1,0,0,1,1,4,0,,vice,calculada (só a final),alcançou: final
+1994,1,CA Saint-Louis,1,1,0,0,5,1,3,,campeao,calculada (só a final),alcançou: final
+1994,2,AS Qanono,1,0,0,1,1,5,0,,vice,calculada (só a final),alcançou: final
+1995,1,JS Baco,1,1,0,0,3,2,3,,campeao,calculada (só a final),alcançou: final
+1995,2,Wé-Luécilla,1,0,0,1,2,3,0,,vice,calculada (só a final),alcançou: final
+1996,1,AS Magenta,1,1,0,0,3,0,3,,campeao,calculada (só a final),alcançou: final
+1996,2,Uniforme Fayaoué,1,0,0,1,0,3,0,,vice,calculada (só a final),alcançou: final
+1997,1,CA Saint-Louis,1,0,1,0,1,1,1,,campeao,calculada (só a final),alcançou: final
+1997,2,Gaïtcha FC,1,0,1,0,1,1,1,,vice,calculada (só a final),alcançou: final
+1998,1,JS Traput,1,0,1,0,1,1,1,,campeao,calculada (só a final),alcançou: final
+1998,2,CS Nékoué,1,0,1,0,1,1,1,,vice,calculada (só a final),alcançou: final
 1999,1,JS Traput,4,4,0,0,8,4,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1999,2,AS Auteuil,4,3,0,1,8,4,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1999,3,AS Magenta,3,2,0,1,4,6,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal

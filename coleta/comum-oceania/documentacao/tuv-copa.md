@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 28, de 1988 a 2024; 4 sem jogos.
 - **Jogos:** 86 (84 com placar); **gols:** 333; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 8; **artilheiros:** 1 edições com artilheiro (2 linhas, com empates).
-- **Classificação final:** 11 edições; **tabelas publicadas guardadas para conferência:** 28 linhas.
+- **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 28 linhas.
 - **No banco:** ainda não; **último commit do pacote:** b11b18e3.
 - **Observação da competição:** A copa do dia da independência de Tuvalu (1º de outubro), jogada em Funafuti desde 1988 pelos clubes que representam as ilhas; só a Divisão A (primeiros times). Desde 2020 os times jogam com o nome da ilha (Funafuti = Nauti, Vaitupu = Tofaga, Nanumea = Lakena United, Nukulaelae = Manu Laeva...): aqui contam para o clube. Títulos pela lista da RSSSF, que separa as ilhas: Nauti 7, Lakena United 6, Tofaga 5, Manu Laeva 4, Vaitupu 2, Haapai 1, Nanumea 1, Nukulaelae 1, Tamanuku 1; somados por clube: Lakena United 7, Nauti 7, Tofaga 7, Manu Laeva 5, Ha'apai United 1, Tamanuku 1. Quase só finais; grupos e mata-mata em 2012, 2013 e 2020-2023.
 
@@ -110,14 +110,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1988 a 2011: só a final
-- 2012: grupos e mata-mata, a partir de: fase de grupos (jogos incompletos: a disputa do 3º lugar sem placar)
+- 2012: jogos incompletos (a disputa do 3º lugar sem placar): grupos e mata-mata, a partir de: fase de grupos
 - 2013: grupos e mata-mata, a partir de: fase de grupos
 - 2015: só a final
 - 2016 a 2017: só o campeão (lista de copas da RSSSF)
-- 2018: grupos e mata-mata, a partir de: fase de grupos (jogos incompletos: só a 1ª rodada dos grupos)
+- 2018: jogos incompletos (só a 1ª rodada dos grupos): grupos e mata-mata, a partir de: fase de grupos
 - 2019: só o campeão (lista de copas da RSSSF)
 - 2020 a 2021: grupos e mata-mata, a partir de: fase de grupos
-- 2022: mata-mata, a partir de: semifinal (jogos incompletos: os grupos, sem placar, ficam de fora)
+- 2022: jogos incompletos (os grupos, sem placar, ficam de fora): mata-mata, a partir de: semifinal
 - 2023: grupos e mata-mata, a partir de: fase de grupos
 - 2024: só o campeão (lista de copas da RSSSF)
 
@@ -132,7 +132,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 6 edições
+- calculada: 23 edições
 - lista de copas da RSSSF: 5 edições
 
 **Observações das edições:**
@@ -241,6 +241,11 @@ Regras em `coleta/tuv-copa/clubes_tuv.py` (docstring abaixo; os nomes de cada fo
 - 2018 só com a 1ª rodada do lado 'A' de Funafuti (campeão Manu Laeva pela lista); grupos de 2022 e 3º lugar de 2012 sem placar; finais de 2020 e 2023 só com o vencedor ('bt').
 - Ilha = clube em todos os anos (a lista separa 'Vaitupu', 'Nanumea' e 'Nukulaelae'); o 'Vaitupu' de 2015 contado como Tofaga, com dúvida (NBT Cup de 2015 do 'All White (Vaitupu)').
 - Artilheiros de 2020 pela linha 'Topscorers' (5 gols), que não bate com os autores dos jogos (Kelesoma 6).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tuv-copa.md`):
+
+- TUVC-001 (media) D artilheiros (D-75) — 2020: fonte única (D-75: artilheiro só com duas fontes que se conferem) e a própria página se contradiz: os autores dos jogos da tuvalu2020 dão Kelesoma 6 (19, 33 contra Nanumea; 48, 54 contra Nukufetau; 47, 62 contra Vaitupu 
+- TUVC-002 (baixa) C W.O. (texto) — 2020; 2023: RSSSF tuvalu2020 "Final [Oct 10] Vaitupu bt Nukulaelae" e tuvalu2023 "Haapai bt Tofaga": vitória sem placar conhecido, finais disputadas | SUGESTÃO: o mesmo código de "vitória sem placar" do COKC-002, não "wo"; fonte: ht
 
 ## 10. Arquivos e comandos
 

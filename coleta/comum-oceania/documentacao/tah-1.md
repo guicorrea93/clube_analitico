@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 112 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 11 | 24 | 33% | 0% | 75% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 798 | 88% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
+| 2000s | 10 | 798 | 87% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
 | 2010s | 10 | 896 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 770 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -476,7 +476,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-1.md`):
 
-- RC5-047 (media) C datas (regressão do FIJ1-002) — 2003/04: RSSSF tahiti04 (linhas 85-90 do texto): '[Oct 26?]' vale para Tamarii Faa'a x Arue, Tefana x Manu Ura e PTT x Dragon; logo acima de Vénus x Pirae vem '[Nov 15 or 16]', que o leitor não aceita, e o jogo herda o 26/10 do '
+- RC5-140 (baixa) C autores (lixo no nome) — 2007/08: RSSSF tahiti08 (linha 194 do texto): '[Christian Shan Sei Faiv ~90]' (minuto aproximado) | SUGESTÃO: autor 'Christian Shan Sei Faiv', minuto 90 (aproximado); fonte: https://www.rsssf.org/tablest/tahiti08.html ; mexer em:
 
 ## 10. Arquivos e comandos
 

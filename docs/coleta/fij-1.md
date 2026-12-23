@@ -62,7 +62,7 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 | 1998 | jogos incompletos: pontos corridos (9 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 30 | 30 | 75 | 0 | Nadi | Ba FC | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 1999 | jogos incompletos: pontos corridos (9 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 44 | 44 | 117 | 0 | Ba FC | Nadi | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2000 | jogos incompletos: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 299 | 0 | Nadi | Ba FC | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
-| 2001 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 108 | 108 | 334 | 1 | Ba FC | Fiji Olympians | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
+| 2001 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 108 | 108 | 334 | 0 | Ba FC | Fiji Olympians | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2002 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 104 | 104 | 280 | 0 | Ba FC | Lautoka | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2003 | jogos incompletos: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 61 | 61 | 184 | 16 | Ba FC | Fiji Olympians | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 2004 | jogos incompletos: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 81 | 81 | 229 | 5 | Ba FC | Lautoka | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
@@ -71,7 +71,7 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 | 2007 | fase regular (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 282 | 40 | Labasa | Lautoka |  |
 | 2008 | fase regular (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 311 | 32 | Ba FC | Labasa |  |
 | 2009 | pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 90 | 90 | 280 | 54 | Lautoka | Navua |  |
-| 2010 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 381 | 42 | Ba FC | Lautoka |  |
+| 2010 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 381 | 43 | Ba FC | Lautoka |  |
 | 2011 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 306 | 0 | Ba FC | Labasa |  |
 | 2012 | só a tabela final (sem jogos); 3 pontos por vitória | 0 | 0 | 0 | 0 | Ba FC | Suva | a RSSSF só tem a tabela; o calendário do ogol diverge dela em 7 clubes e falta um jogo, por isso não entra |
 | 2013 | pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 90 | 90 | 324 | 0 | Ba FC | Nadi |  |

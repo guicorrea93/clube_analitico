@@ -178,7 +178,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0048,2009/10,Fase regular,,13,2010-02-27,,Gelle Hills United,Besta PNG United,2,2,,,,,,,RSSSF,rsssf:png09:154,,
 2009-10-0049,2009/10,Fase regular,,13,2010-02-27,,Eastern Stars,Rapatona,1,2,,,,,,,RSSSF,rsssf:png09:156,,
 2009-10-0050,2009/10,Fase regular,,13,2010-02-27,,Hekari United,University Inter,2,0,,,,,,,RSSSF,rsssf:png09:158,,
-2009-10-0051,2009/10,Fase regular,,13,2010-03-02,,Tukoko University,Morobe United,1,1,,,,,,,RSSSF,rsssf:png09:161,,postponed on Feb 27 due
+2009-10-0051,2009/10,Fase regular,,13,2010-03-02,,Tukoko University,Morobe United,1,1,,,,,,,RSSSF,rsssf:png09:161,,postponed on Feb 27 due to Women's Expo in Lae
 2009-10-0052,2009/10,Fase regular,,14,2010-03-06,,University Inter,Gelle Hills United,4,1,,,,,,,RSSSF,rsssf:png09:165,,
 2009-10-0053,2009/10,Fase regular,,14,2010-03-06,,Tukoko University,Eastern Stars,1,3,,,,,,,RSSSF,rsssf:png09:166,,
 2009-10-0054,2009/10,Fase regular,,14,2010-03-06,,Rapatona,Besta PNG United,1,2,,,,,,,RSSSF,rsssf:png09:167,,
@@ -224,19 +224,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0019,2010/11,Fase regular,,7,2011-01-15,,Morobe United,Eastern Stars,4,4,,,,,,,RSSSF,rsssf:png2011:85,,
 2010-11-0020,2010/11,Fase regular,,7,2011-02-02,,Petro Souths,Madang FC,3,1,,,,,,,RSSSF,rsssf:png2011:87,,
 2010-11-0021,2010/11,Fase regular,,8,2011-01-22,,Besta PNG United,Madang FC,5,2,,,,,,,RSSSF,rsssf:png2011:92,,
-2010-11-0022,2010/11,Fase regular,,8,2011-01-22,,Morobe United,Hekari United,0,3,,,awd,,,,RSSSF,rsssf:png2011:93,,jogo não disputado: placar dado pela federação
-2010-11-0023,2010/11,Fase regular,,8,2011-01-22,,Petro Souths,Tukoko University,0,0,,,,,,,RSSSF,rsssf:png2011:94,,Gigira used ineligible player]
+2010-11-0022,2010/11,Fase regular,,8,2011-01-22,,Morobe United,Hekari United,0,3,,,awd,,,,RSSSF,rsssf:png2011:93,,placar em campo 1-0; awarded 0-3; originally 1-0; Gigira used ineligible player
+2010-11-0023,2010/11,Fase regular,,8,2011-01-22,,Petro Souths,Tukoko University,0,0,,,,,,,RSSSF,rsssf:png2011:94,,
 2010-11-0024,2010/11,Fase regular,,9,2011-01-29,,Tukoko University,Besta PNG United,0,2,,,,,,,RSSSF,rsssf:png2011:98,,
 2010-11-0025,2010/11,Fase regular,,9,2011-01-29,,Madang FC,Eastern Stars,0,2,,,,,,,RSSSF,rsssf:png2011:99,,
 2010-11-0026,2010/11,Fase regular,,9,2011-01-29,,Hekari United,Petro Souths,4,1,,,,,,,RSSSF,rsssf:png2011:100,,
-2010-11-0027,2010/11,Fase regular,,10,2011-02-05,,Petro Souths,Morobe United,3,0,,,awd,,,,RSSSF,rsssf:png2011:105,,placar em campo 2-0
-2010-11-0028,2010/11,Fase regular,,10,2011-02-05,,Eastern Stars,Tukoko University,4,0,,,,,,,RSSSF,rsssf:png2011:106,,Gigira used ineligible player]
+2010-11-0027,2010/11,Fase regular,,10,2011-02-05,,Petro Souths,Morobe United,3,0,,,awd,,,,RSSSF,rsssf:png2011:105,,placar em campo 2-0; awarded 3-0; originally 2-0; Gigira used ineligible player
+2010-11-0028,2010/11,Fase regular,,10,2011-02-05,,Eastern Stars,Tukoko University,4,0,,,,,,,RSSSF,rsssf:png2011:106,,
 2010-11-0029,2010/11,Fase regular,,10,2011-02-16,,Besta PNG United,Hekari United,1,1,,,,,,,RSSSF,rsssf:png2011:108,,
 2010-11-0030,2010/11,Fase regular,,11,2011-02-12,,Hekari United,Eastern Stars,2,1,,,,,,,RSSSF,rsssf:png2011:112,,
 2010-11-0031,2010/11,Fase regular,,11,2011-02-12,,Petro Souths,Besta PNG United,2,2,,,,,,,RSSSF,rsssf:png2011:113,,
-2010-11-0032,2010/11,Fase regular,,11,2011-02-12,,Morobe United,Madang FC,0,3,,,awd,,,,RSSSF,rsssf:png2011:114,,jogo não disputado: placar dado pela federação
-2010-11-0033,2010/11,Fase regular,,12,2011-02-19,,Besta PNG United,Morobe United,3,0,,,awd,,,,RSSSF,rsssf:png2011:118,,jogo não disputado: placar dado pela federação
-2010-11-0034,2010/11,Fase regular,,12,2011-02-19,,Madang FC,Tukoko University,2,3,,,,,,,RSSSF,rsssf:png2011:119,,Gigira used ineligible player]
+2010-11-0032,2010/11,Fase regular,,11,2011-02-12,,Morobe United,Madang FC,0,3,,,awd,,,,RSSSF,rsssf:png2011:114,,placar em campo 3-0; awarded 0-3; originally 3-0; Gigira used ineligible player
+2010-11-0033,2010/11,Fase regular,,12,2011-02-19,,Besta PNG United,Morobe United,3,0,,,awd,,,,RSSSF,rsssf:png2011:118,,placar em campo 0-2; awarded 3-0; originally 0-2; Gigira used ineligible player
+2010-11-0034,2010/11,Fase regular,,12,2011-02-19,,Madang FC,Tukoko University,2,3,,,,,,,RSSSF,rsssf:png2011:119,,
 2010-11-0035,2010/11,Fase regular,,12,2011-02-19,,Eastern Stars,Petro Souths,2,1,,,,,,,RSSSF,rsssf:png2011:120,,
 2010-11-0036,2010/11,Fase regular,,13,2011-02-26,,Besta PNG United,Eastern Stars,2,3,,,,,,,RSSSF,rsssf:png2011:125,,
 2010-11-0037,2010/11,Fase regular,,13,2011-02-26,,Tukoko University,Morobe United,1,1,,,,,,,RSSSF,rsssf:png2011:126,,
@@ -277,21 +277,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0024,2013,Fase regular,,6,2013-03-09,,Morobe United,Welgris Highlanders,2,2,,,,,,,RSSSF,rsssf:png2012a:80|ogol:4316276,,
 2013-0025,2013,Fase regular,,7,2013-03-16,,Eastern Stars,Welgris Highlanders,1,1,,,,,,,RSSSF,rsssf:png2012a:84|ogol:4316277,,
 2013-0026,2013,Fase regular,,7,2013-03-16,,Oro FC,Morobe United,0,1,,,,,,,RSSSF,rsssf:png2012a:85|ogol:4316278,,
-2013-0027,2013,Fase regular,,7,2013-03-16,,Tavur,FC Port Moresby,3,0,,,awd,,,,RSSSF,rsssf:png2012a:86,,jogo não disputado: placar dado pela federação
+2013-0027,2013,Fase regular,,7,2013-03-16,,Tavur,FC Port Moresby,3,0,,,awd,,,,RSSSF,rsssf:png2012a:86,,"jogo não disputado: placar dado pela federação; awarded 3-0, Port Moresby dns"
 2013-0028,2013,Fase regular,,7,2013-05-08,,Besta PNG United,Hekari United,0,5,,,,,,,RSSSF,rsssf:png2012a:88|ogol:4316279,,
 2013-0029,2013,Fase regular,,8,2013-03-23,,FC Port Moresby,Hekari United,1,1,,,,,,,RSSSF,rsssf:png2012a:92|ogol:4316282,,
 2013-0030,2013,Fase regular,,8,2013-03-23,,Oro FC,Eastern Stars,1,1,,,,,,,RSSSF,rsssf:png2012a:93|ogol:4316283,,
 2013-0031,2013,Fase regular,,8,2013-03-23,,Tavur,Morobe United,0,2,,,,,,,RSSSF,rsssf:png2012a:94|ogol:4316281,,
-2013-0032,2013,Fase regular,,8,2013-03-23,,Welgris Highlanders,Besta PNG United,1,2,,,,,,,RSSSF,rsssf:png2012a:96|ogol:4316284,,inferred
+2013-0032,2013,Fase regular,,8,2013-03-23,,Welgris Highlanders,Besta PNG United,1,2,,,,,,,RSSSF,rsssf:png2012a:96|ogol:4316284,,"inferred; data desconhecida (RSSSF: ""date?"")"
 2013-0033,2013,Fase regular,,9,2013-03-20,,Hekari United,Welgris Highlanders,3,1,,,,,,,RSSSF,rsssf:png2012a:100|ogol:4316285,,
 2013-0034,2013,Fase regular,,9,2013-03-30,,Morobe United,FC Port Moresby,0,1,,,,,,,RSSSF,rsssf:png2012a:102|ogol:4316286,,
 2013-0035,2013,Fase regular,,9,2013-04-01,,Eastern Stars,Tavur,2,1,,,,,,,RSSSF,rsssf:png2012a:104|ogol:4316287,,
-2013-0036,2013,Fase regular,,9,2013-04-01,,Oro FC,Besta PNG United,0,1,,,,,,,RSSSF,rsssf:png2012a:106|ogol:4316288,,inferred
+2013-0036,2013,Fase regular,,9,2013-03-30,,Oro FC,Besta PNG United,0,1,,,,,,,RSSSF,rsssf:png2012a:106|ogol:4316288,,"inferred; data desconhecida (RSSSF: ""date?"")"
 2013-0037,2013,Fase regular,,10,2013-04-07,,Eastern Stars,FC Port Moresby,1,1,,,,,,,RSSSF,rsssf:png2012a:110,,
 2013-0038,2013,Fase regular,,10,2013-04-07,,Welgris Highlanders,Oro FC,1,2,,,,,,,RSSSF,rsssf:png2012a:111|ogol:4316289,,
 2013-0039,2013,Fase regular,,10,2013-04-07,,Tavur,Besta PNG United,2,1,,,,,,,RSSSF,rsssf:png2012a:112|ogol:4316290,,
 2013-0040,2013,Fase regular,,10,2013-05-11,,Morobe United,Hekari United,0,4,,,,,,,RSSSF,rsssf:png2012a:114|ogol:4316292,,
-2013-0041,2013,Fase regular,,11,2013-04-13,,Tavur,Welgris Highlanders,3,0,,,awd,,,,RSSSF,rsssf:png2012a:118,,jogo não disputado: placar dado pela federação
+2013-0041,2013,Fase regular,,11,2013-04-13,,Tavur,Welgris Highlanders,3,0,,,awd,,,,RSSSF,rsssf:png2012a:118,,jogo não disputado: placar dado pela federação; apparently awarded 3-0
 2013-0042,2013,Fase regular,,11,2013-04-13,,Besta PNG United,FC Port Moresby,0,3,,,,,,,RSSSF,rsssf:png2012a:119|ogol:4316293,,
 2013-0043,2013,Fase regular,,11,2013-04-21,,Eastern Stars,Morobe United,0,3,,,,,,,RSSSF,rsssf:png2012a:121|ogol:4316295,,
 2013-0044,2013,Fase regular,,11,2013-04-24,,Oro FC,Hekari United,0,1,,,,,,,RSSSF,rsssf:png2012a:123|ogol:4316296,,
@@ -355,7 +355,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0042,2014,Fase regular,,14,2014-05-10,,Admiralty Island,Besta PNG United,3,1,,,,,,,RSSSF,rsssf:png2014:121|ogol:4302165,,
 2014-0043,2014,Semifinal,,,2014-05-17,,Morobe United,Hekari United,0,2,,,,,,,RSSSF,rsssf:png2014:142,,
 2014-0044,2014,Semifinal,,,2014-05-17,,Lae City,Oro FC,3,2,,,,,,,RSSSF,rsssf:png2014:144,,
-2014-0045,2014,Final,,,2014-05-24,,Lae City,Hekari United,0,3,,,,,,,RSSSF,rsssf:png2014:152,,abandoned at 0-3 in 70' due to; corrigido: a final foi abandonada aos 70' com 0-3 (violência da torcida); o resultado ficou e o Hekari United foi o campeão (lista de campeões da RSSSF)
+2014-0045,2014,Final,,,2014-05-24,,Lae City,Hekari United,0,3,,,,,,,RSSSF,rsssf:png2014:152,,abandoned at 0-3 in 70' due to crowd violence; corrigido: a final foi abandonada aos 70' com 0-3 (violência da torcida); o resultado ficou e o Hekari United foi o campeão (lista de campeões da RSSSF)
 2014-0046,2014,Fase regular,,,,,Admiralty Island,Lae City,1,2,,,,,,,Wikipédia (en) + ogol,wikipedia:en:2014 Papua New Guinea National Soccer League|ogol:4302150,,"corrigido: replay do jogo abandonado de 05/04 (data desconhecida: depois do título da fase regular do Hekari, no fim de abril); o placar sai da diferença entre a tabela da Wikipédia en e a da RSSSF (Lae FC +1 vitória, 2-1 nos gols) e bate com o ogol (""Admiralty 1-2 Lae City Dwellers"", com a data do jogo abandonado)"
 2015-0001,2015,Fase regular,,1,2015-01-24,,Lae City,FC Port Moresby,2,2,,,,,,,RSSSF,rsssf:png2015:37|ogol:4466291,,
 2015-0002,2015,Fase regular,,1,2015-02-18,,Hekari United,Oro FC,1,0,,,,,,,RSSSF,rsssf:png2015:39|ogol:4466292,,
@@ -520,34 +520,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0012,2018,Fase regular,,4,2018-02-03,,Lae City,FC Momase,2,1,,,,,,,RSSSF,rsssf:png2018:71|ogol:6071836,,
 2018-0013,2018,Fase regular,,5,2018-02-10,,Besta PNG United,Morobe Wawens,1,2,,,,,,,RSSSF,rsssf:png2018:76|ogol:6071837,,
 2018-0014,2018,Fase regular,,5,2018-02-11,,FC Momase,Madang FC,2,2,,,,,,,RSSSF,rsssf:png2018:78|ogol:6071838,,
-2018-0015,2018,Fase regular,,5,2018-02-11,,Buang,Port Moresby Strikers,0,3,,,awd,,,,RSSSF,rsssf:png2018:79,,jogo não disputado: placar dado pela federação
+2018-0015,2018,Fase regular,,5,2018-02-11,,Buang,Port Moresby Strikers,0,3,,,awd,,,,RSSSF,rsssf:png2018:79,,jogo não disputado: placar dado pela federação; awarded 0-3
 2018-0016,2018,Fase regular,,6,2018-03-03,,Buang,Besta PNG United,1,3,,,,,,,RSSSF,rsssf:png2018:84|ogol:6071840,,
 2018-0017,2018,Fase regular,,6,2018-03-17,,FC Momase,Morobe Wawens,0,1,,,,,,,RSSSF,rsssf:png2018:86|ogol:6071841,,
 2018-0018,2018,Fase regular,,6,2018-03-17,,Port Moresby Strikers,Lae City,0,3,,,,,,,RSSSF,rsssf:png2018:87|ogol:6071842,,
 2018-0019,2018,Fase regular,,7,2018-03-03,,Morobe Wawens,Lae City,2,3,,,,,,,RSSSF,rsssf:png2018:92|ogol:6071843,,
 2018-0020,2018,Fase regular,,7,2018-03-17,,Besta PNG United,Madang FC,2,0,,,,,,,RSSSF,rsssf:png2018:94|ogol:6071844,,
-2018-0021,2018,Fase regular,,7,2018-03-17,,FC Momase,Buang,,,,,awd,,,,RSSSF,rsssf:png2018:95,,"derrota para os dois clubes (decisão fora de campo); corrigido: jogo não disputado: a federação deu derrota por 0-3 aos dois clubes (""awarded 0-3 against both clubs""; a tabela da página conta os 3 gols contra para cada um)"
+2018-0021,2018,Fase regular,,7,2018-03-17,,FC Momase,Buang,,,,,awd,,,,RSSSF,rsssf:png2018:95,,"derrota para os dois clubes (decisão fora de campo); awarded 0-3 against both clubs; corrigido: jogo não disputado: a federação deu derrota por 0-3 aos dois clubes (""awarded 0-3 against both clubs""; a tabela da página conta os 3 gols contra para cada um)"
 2018-0022,2018,Fase regular,,8,2018-03-03,,Port Moresby Strikers,FC Momase,2,2,,,,,,,RSSSF,rsssf:png2018:100|ogol:6071846,,
 2018-0023,2018,Fase regular,,8,2018-04-21,,Besta PNG United,Lae City,0,3,,,,,,,RSSSF,rsssf:png2018:102|ogol:6071847,,
 2018-0024,2018,Fase regular,,8,2018-04-21,,Morobe Wawens,Madang FC,2,0,,,,,,,RSSSF,rsssf:png2018:103|ogol:6071848,,
 2018-0025,2018,Fase regular,,9,2018-03-10,,Port Moresby Strikers,Madang FC,2,3,,,,,,,RSSSF,rsssf:png2018:107|ogol:6071849,,
-2018-0026,2018,Fase regular,,9,2018-03-10,,Besta PNG United,FC Momase,3,0,,,awd,,,,RSSSF,rsssf:png2018:108,,jogo não disputado: placar dado pela federação
-2018-0027,2018,Fase regular,,9,2018-03-10,,Buang,Lae City,0,3,,,awd,,,,RSSSF,rsssf:png2018:109,,jogo não disputado: placar dado pela federação
+2018-0026,2018,Fase regular,,9,2018-03-10,,Besta PNG United,FC Momase,3,0,,,awd,,,,RSSSF,rsssf:png2018:108,,jogo não disputado: placar dado pela federação; awarded 3-0
+2018-0027,2018,Fase regular,,9,2018-03-10,,Buang,Lae City,0,3,,,awd,,,,RSSSF,rsssf:png2018:109,,jogo não disputado: placar dado pela federação; awarded 0-3
 2018-0028,2018,Fase regular,,10,2018-03-10,,Buang,Morobe Wawens,1,10,,,,,,,RSSSF,rsssf:png2018:114|ogol:6071852,,
 2018-0029,2018,Fase regular,,10,2018-03-24,,Madang FC,Lae City,2,2,,,,,,,RSSSF,rsssf:png2018:116|ogol:6071853,,
 2018-0030,2018,Fase regular,,10,2018-05-16,,Besta PNG United,Port Moresby Strikers,1,1,,,,,,,RSSSF,rsssf:png2018:118|ogol:6071854,,
 2018-0031,2018,Fase regular,,11,2018-03-10,,FC Momase,Lae City,2,7,,,,,,,RSSSF,rsssf:png2018:123|ogol:6071855,,
 2018-0032,2018,Fase regular,,11,2018-05-14,,Morobe Wawens,Port Moresby Strikers,5,0,,,,,,,RSSSF,rsssf:png2018:125|ogol:6071856,,
-2018-0033,2018,Fase regular,,11,2018-05-14,,Buang,Madang FC,0,3,,,awd,,,,RSSSF,rsssf:png2018:126,,jogo não disputado: placar dado pela federação
+2018-0033,2018,Fase regular,,11,2018-05-14,,Buang,Madang FC,0,3,,,awd,,,,RSSSF,rsssf:png2018:126,,jogo não disputado: placar dado pela federação; awarded 0-3
 2018-0034,2018,Fase regular,,12,2018-03-24,,Morobe Wawens,Besta PNG United,3,1,,,,,,,RSSSF,rsssf:png2018:130|ogol:6071858,,
-2018-0035,2018,Fase regular,,12,2018-03-24,,Port Moresby Strikers,Buang,3,0,,,awd,,,,RSSSF,rsssf:png2018:131,,jogo não disputado: placar dado pela federação
-2018-0036,2018,Fase regular,,12,2018-03-24,,Madang FC,FC Momase,3,0,,,awd,,,,RSSSF,rsssf:png2018:132,,jogo não disputado: placar dado pela federação
+2018-0035,2018,Fase regular,,12,2018-03-24,,Port Moresby Strikers,Buang,3,0,,,awd,,,,RSSSF,rsssf:png2018:131,,jogo não disputado: placar dado pela federação; awarded 3-0
+2018-0036,2018,Fase regular,,12,2018-03-24,,Madang FC,FC Momase,3,0,,,awd,,,,RSSSF,rsssf:png2018:132,,jogo não disputado: placar dado pela federação; awarded 3-0
 2018-0037,2018,Fase regular,,13,2018-04-14,,Lae City,Port Moresby Strikers,1,1,,,,,,,RSSSF,rsssf:png2018:136|ogol:6071861,,
 2018-0038,2018,Fase regular,,13,2018-04-14,,Besta PNG United,Buang,4,0,,,,,,,RSSSF,rsssf:png2018:137|ogol:6071862,,
-2018-0039,2018,Fase regular,,13,2018-04-14,,Morobe Wawens,FC Momase,3,0,,,awd,,,,RSSSF,rsssf:png2018:138,,jogo não disputado: placar dado pela federação
+2018-0039,2018,Fase regular,,13,2018-04-14,,Morobe Wawens,FC Momase,3,0,,,awd,,,,RSSSF,rsssf:png2018:138,,jogo não disputado: placar dado pela federação; awarded 3-0
 2018-0040,2018,Fase regular,,14,2018-04-01,,Lae City,Morobe Wawens,4,2,,,,,,,RSSSF,rsssf:png2018:143|ogol:6071864,,
 2018-0041,2018,Fase regular,,14,2018-04-28,,Madang FC,Besta PNG United,0,2,,,,,,,RSSSF,rsssf:png2018:145|ogol:6071865,,
-2018-0042,2018,Fase regular,,14,2018-04-28,,Buang,FC Momase,,,,,awd,,,,RSSSF,rsssf:png2018:146,,"derrota para os dois clubes (decisão fora de campo); corrigido: jogo não disputado: a federação deu derrota por 0-3 aos dois clubes (""awarded 0-3 against both clubs""; a tabela da página conta os 3 gols contra para cada um)"
+2018-0042,2018,Fase regular,,14,2018-04-28,,Buang,FC Momase,,,,,awd,,,,RSSSF,rsssf:png2018:146,,"derrota para os dois clubes (decisão fora de campo); awarded 0-3 against both clubs; corrigido: jogo não disputado: a federação deu derrota por 0-3 aos dois clubes (""awarded 0-3 against both clubs""; a tabela da página conta os 3 gols contra para cada um)"
 2018-0043,2018,Semifinal,,,2018-05-20,,Lae City,Madang FC,2,2,5,4,,,,,RSSSF,rsssf:png2018:175|ogol:6071823,,"aet, 5-4 pen"
 2018-0044,2018,Semifinal,,,2018-05-20,,Morobe Wawens,Besta PNG United,0,1,,,,,,,RSSSF,rsssf:png2018:176|ogol:6071824,,
 2018-0045,2018,Disputa do 3º lugar,,,2018-05-26,,Morobe Wawens,Madang FC,2,0,,,,,,,RSSSF,rsssf:png2018:179|ogol:6071848,,
@@ -569,8 +569,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0015,2019,Fase regional,Southern Conference,4,2019-02-16,,Star Mountain,FC Bougainville,1,2,,,,,,,RSSSF,rsssf:png2019:70,,
 2019-0016,2019,Fase regional,Southern Conference,4,2019-02-16,,Hekari United,Port Moresby United,1,0,,,,,,,RSSSF,rsssf:png2019:71,,
 2019-0017,2019,Fase regional,Southern Conference,5,2019-02-23,,Port Moresby United,Gulf Komara,2,2,,,,,,,RSSSF,rsssf:png2019:74,,
-2019-0018,2019,Fase regional,Southern Conference,5,2019-02-23,,FC Bougainville,Port Moresby Strikers,3,0,,,awd,,,,RSSSF,rsssf:png2019:75,,jogo não disputado: placar dado pela federação
-2019-0019,2019,Fase regional,Southern Conference,5,2019-02-23,,Hekari United,Eastern Stars,4,1,,,,,,,RSSSF,rsssf:png2019:76,,Strikers fielded ineligible player]
+2019-0018,2019,Fase regional,Southern Conference,5,2019-02-23,,FC Bougainville,Port Moresby Strikers,3,0,,,awd,,,,RSSSF,rsssf:png2019:75,,"placar em campo 1-1; awarded 3-0; originally 1-1, Southern Strikers fielded ineligible player"
+2019-0019,2019,Fase regional,Southern Conference,5,2019-02-23,,Hekari United,Eastern Stars,4,1,,,,,,,RSSSF,rsssf:png2019:76,,
 2019-0020,2019,Fase regional,Southern Conference,5,2019-02-23,,Central United Port Moresby,Star Mountain,2,2,,,,,,,RSSSF,rsssf:png2019:77,,
 2019-0021,2019,Fase regional,Southern Conference,6,2019-03-02,,Star Mountain,Hekari United,1,2,,,,,,,RSSSF,rsssf:png2019:80,,
 2019-0022,2019,Fase regional,Southern Conference,6,2019-03-02,,Central United Port Moresby,FC Bougainville,0,2,,,,,,,RSSSF,rsssf:png2019:81,,
@@ -678,7 +678,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0124,2019,Fase regional,Highlands Conference,5,2019-03-09,,Blue Kumuls,Kagua-Erave,0,2,,,,,,,RSSSF,rsssf:png2019:322,,
 2019-0125,2019,Fase regional,Highlands Conference,6,2019-03-23,,Simbu Angra,Kagua-Erave,3,4,,,,,,,RSSSF,rsssf:png2019:335,,
 2019-0126,2019,Fase regional,Highlands Conference,6,2019-03-23,,Blue Kumuls,Mount Hagen FC,2,0,,,,,,,RSSSF,rsssf:png2019:336,,
-2019-0127,2019,Fase regional,Highlands Conference,6,2019-03-23,,Enga Laima,Aporro Mai,0,3,,,awd,,,,RSSSF,rsssf:png2019:337,,jogo não disputado: placar dado pela federação
+2019-0127,2019,Fase regional,Highlands Conference,6,2019-03-23,,Enga Laima,Aporro Mai,0,3,,,awd,,,,RSSSF,rsssf:png2019:337,,"jogo não disputado: placar dado pela federação; awarded 0-3, Enga Laima forfeited"
 2019-0128,2019,Fase regional,Highlands Conference,7,2019-03-30,,Kagua-Erave,Aporro Mai,0,1,,,,,,,RSSSF,rsssf:png2019:340,,
 2019-0129,2019,Fase regional,Highlands Conference,7,2019-03-30,,Blue Kumuls,Enga Laima,4,3,,,,,,,RSSSF,rsssf:png2019:341,,
 2019-0130,2019,Fase regional,Highlands Conference,7,2019-03-30,,Mount Hagen FC,Simbu Angra,3,2,,,,,,,RSSSF,rsssf:png2019:342,,
@@ -697,7 +697,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0143,2019,Fase regional,New Guinea Islands Conference,2,2019-03-21,,Greengold,Vudal Gazelle,2,2,,,,,,,RSSSF,rsssf:png2019:393,,
 2019-0144,2019,Fase regional,New Guinea Islands Conference,3,2019-03-09,,West Tribes,Chebu AROB,1,0,,,,,,,RSSSF,rsssf:png2019:397,,
 2019-0145,2019,Fase regional,New Guinea Islands Conference,3,2019-03-09,,Vudal Gazelle,Rabaul Radazz,0,3,,,,,,,RSSSF,rsssf:png2019:398,,
-2019-0146,2019,Fase regional,New Guinea Islands Conference,4,2019-03-16,,Chebu AROB,Vudal Gazelle,3,0,,,awd,,,,RSSSF,rsssf:png2019:402,,jogo não disputado: placar dado pela federação
+2019-0146,2019,Fase regional,New Guinea Islands Conference,4,2019-03-16,,Chebu AROB,Vudal Gazelle,3,0,,,awd,,,,RSSSF,rsssf:png2019:402,,"jogo não disputado: placar dado pela federação; awarded 3-0, Gazelle dns"
 2019-0147,2019,Fase regional,New Guinea Islands Conference,4,2019-03-16,,Greengold,Rabaul Radazz,3,3,,,,,,,RSSSF,rsssf:png2019:403,,
 2019-0148,2019,Fase regional,New Guinea Islands Conference,5,2019-03-24,,West Tribes,Vudal Gazelle,6,2,,,,,,,RSSSF,rsssf:png2019:407,,
 2019-0149,2019,Fase regional,New Guinea Islands Conference,5,2019-03-24,,Greengold,Chebu AROB,3,4,,,,,,,RSSSF,rsssf:png2019:408,,
@@ -747,8 +747,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0023,2019/20,Fase regular,,5,2020-01-25,,Lae City,Vitiaz United,1,2,,,,,,,RSSSF,rsssf:png2020:105|ogol:8681337,,
 2019-20-0024,2019/20,Fase regular,,5,2020-01-25,,Hekari United,Tusbab Stallions,2,1,,,,,,,RSSSF,rsssf:png2020:107|ogol:8681338,,
 2019-20-0025,2019/20,Fase regular,,5,2020-01-25,,Morobe United,FC Kutubu,1,0,,,,,,,RSSSF,rsssf:png2020:109|ogol:8681339,,
-2019-20-0026,2019/20,Fase regular,,6,2020-02-01,,Star Mountain,Morobe Wawens,3,0,,,awd,,,,RSSSF,rsssf:png2020:113,,jogo não disputado: placar dado pela federação
-2019-20-0027,2019/20,Fase regular,,6,2020-02-01,,FC Bougainville,Lae City,2,3,,,,,,,RSSSF,rsssf:png2020:114,,financial reasons]
+2019-20-0026,2019/20,Fase regular,,6,2020-02-01,,Star Mountain,Morobe Wawens,3,0,,,awd,,,,RSSSF,rsssf:png2020:113,,jogo não disputado: placar dado pela federação; awarded 3-0; Morobe Wawens dns for financial reasons
+2019-20-0027,2019/20,Fase regular,,6,2020-02-01,,FC Bougainville,Lae City,2,3,,,,,,,RSSSF,rsssf:png2020:114,,
 2019-20-0028,2019/20,Fase regular,,6,2020-02-01,,FC Kutubu,Hekari United,1,4,,,,,,,RSSSF,rsssf:png2020:116|ogol:8681342,,
 2019-20-0029,2019/20,Fase regular,,6,2020-02-01,,Morobe United,Gulf Komara,1,1,,,,,,,RSSSF,rsssf:png2020:118|ogol:8681343,,
 2019-20-0030,2019/20,Fase regular,,6,2020-02-01,,Tusbab Stallions,Vitiaz United,0,2,,,,,,,RSSSF,rsssf:png2020:120|ogol:8681344,,
@@ -792,8 +792,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0068,2019/20,Fase regular,,14,2020-08-29,,Tusbab Stallions,Star Mountain,0,1,,,,,,,RSSSF,rsssf:png2020:237|ogol:8681382,,
 2019-20-0069,2019/20,Fase regular,,14,2020-08-29,,Gulf Komara,Morobe Wawens,2,1,,,,,,,RSSSF,rsssf:png2020:239|ogol:8681383,,
 2019-20-0070,2019/20,Fase regular,,14,2020-08-31,,FC Kutubu,Lae City,1,3,,,,,,,RSSSF,rsssf:png2020:242|ogol:8681384,,
-2019-20-0071,2019/20,Fase regular,,15,2020-09-05,,Morobe United,Star Mountain,3,0,,,awd,,,,RSSSF,rsssf:png2020:246,,jogo não disputado: placar dado pela federação
-2019-20-0072,2019/20,Fase regular,,15,2020-09-05,,Hekari United,Gulf Komara,2,0,,,,,,,RSSSF,rsssf:png2020:247|ogol:8681386,,Mountain walked off after having a goal
+2019-20-0071,2019/20,Fase regular,,15,2020-09-05,,Morobe United,Star Mountain,3,0,,,awd,,,,RSSSF,rsssf:png2020:246,,"placar em campo 2-1; awarded 3-0; abandoned at 2-1 in 60', Star Mountain walked off after having a goal disallowed"
+2019-20-0072,2019/20,Fase regular,,15,2020-09-05,,Hekari United,Gulf Komara,2,0,,,,,,,RSSSF,rsssf:png2020:247|ogol:8681386,,
 2019-20-0073,2019/20,Fase regular,,15,2020-09-05,,Lae City,Morobe Wawens,2,0,,,,,,,RSSSF,rsssf:png2020:249|ogol:8681387,,
 2019-20-0074,2019/20,Fase regular,,15,2020-09-05,,Tusbab Stallions,FC Bougainville,0,5,,,,,,,RSSSF,rsssf:png2020:251,,
 2019-20-0075,2019/20,Fase regular,,15,2020-09-05,,Vitiaz United,FC Kutubu,4,1,,,,,,,RSSSF,rsssf:png2020:253|ogol:8681389,,
@@ -818,7 +818,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0094,2019/20,Final,,,2020-10-10,,Lae City,Vitiaz United,1,0,,,,,,,RSSSF,rsssf:png2020:324|ogol:8394884,,
 2022-0001,2022,Fase regional,Southern Conference,1,2022-10-01,,Hekari United,NCD,4,0,,,,,,,RSSSF,rsssf:png2022:54,,
 2022-0002,2022,Fase regional,Southern Conference,1,2022-10-01,,NCD Souths,Central Amoana,1,4,,,,,,,RSSSF,rsssf:png2022:55,,
-2022-0003,2022,Fase regional,Southern Conference,2,2022-10-08,,NCD,NCD Souths,1,4,,,,,,,RSSSF,rsssf:png2022:60,,round 6 match between the same clubs]
+2022-0003,2022,Fase regional,Southern Conference,2,2022-10-08,,NCD,NCD Souths,1,4,,,,,,,RSSSF,rsssf:png2022:60,,
 2022-0004,2022,Fase regional,Southern Conference,2,2022-10-08,,FC Genesis,Central Amoana,1,4,,,,,,,RSSSF,rsssf:png2022:61,,
 2022-0005,2022,Fase regional,Southern Conference,2,2022-10-08,,Gulf Komara,Hekari United,2,2,,,,,,,RSSSF,rsssf:png2022:62,,
 2022-0006,2022,Fase regional,Southern Conference,3,2022-10-15,,Hekari United,FC Genesis,1,0,,,,,,,RSSSF,rsssf:png2022:65,,
@@ -896,16 +896,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0078,2022,Fase regional,Highlands Conference,6,2022-11-05,,Ape Aporo,Goroka FC,4,0,,,,,,,RSSSF,rsssf:png2022:240,,
 2022-0079,2022,Fase regional,Highlands Conference,7,2022-11-09,,Ape Aporo,Wapak,6,0,,,,,,,RSSSF,rsssf:png2022:245,,also reported 5-0
 2022-0080,2022,Fase regional,Highlands Conference,7,2022-11-09,,Kuri,Hagen FC,1,0,,,,,,,RSSSF,rsssf:png2022:246,,
-2022-0081,2022,Fase regional,Highlands Conference,7,2022-11-09,,Goroka FC,Radza,0,3,,,awd,,,,RSSSF,rsssf:png2022:247,,jogo não disputado: placar dado pela federação
+2022-0081,2022,Fase regional,Highlands Conference,7,2022-11-09,,Goroka FC,Radza,0,3,,,awd,,,,RSSSF,rsssf:png2022:247,,jogo não disputado: placar dado pela federação; not played; presumably awarded 0-3
 2022-0082,2022,Fase regional,Highlands Conference,8,2022-11-12,,Radza,Ape Aporo,0,3,,,,,,,RSSSF,rsssf:png2022:250,,
 2022-0083,2022,Fase regional,Highlands Conference,8,2022-11-12,,Wapak,Kuri,0,2,,,,,,,RSSSF,rsssf:png2022:251,,
-2022-0084,2022,Fase regional,Highlands Conference,8,2022-11-12,,Goroka FC,Hagen FC,0,3,,,awd,,,,RSSSF,rsssf:png2022:252,,jogo não disputado: placar dado pela federação
+2022-0084,2022,Fase regional,Highlands Conference,8,2022-11-12,,Goroka FC,Hagen FC,0,3,,,awd,,,,RSSSF,rsssf:png2022:252,,jogo não disputado: placar dado pela federação; not played; presumably awarded 0-3
 2022-0085,2022,Fase regional,Highlands Conference,9,2022-11-16,,Radza,Wapak,2,0,,,,,,,RSSSF,rsssf:png2022:255,,
 2022-0086,2022,Fase regional,Highlands Conference,9,2022-11-16,,Ape Aporo,Hagen FC,2,0,,,,,,,RSSSF,rsssf:png2022:256,,
-2022-0087,2022,Fase regional,Highlands Conference,9,2022-11-16,,Goroka FC,Kuri,0,3,,,awd,,,,RSSSF,rsssf:png2022:257,,jogo não disputado: placar dado pela federação
+2022-0087,2022,Fase regional,Highlands Conference,9,2022-11-16,,Goroka FC,Kuri,0,3,,,awd,,,,RSSSF,rsssf:png2022:257,,jogo não disputado: placar dado pela federação; not played; presumably awarded 0-3
 2022-0088,2022,Fase regional,Highlands Conference,10,2022-11-19,,Ape Aporo,Kuri,4,1,,,,,,,RSSSF,rsssf:png2022:260,,
 2022-0089,2022,Fase regional,Highlands Conference,10,2022-11-19,,Hagen FC,Radza,0,1,,,,,,,RSSSF,rsssf:png2022:261,,
-2022-0090,2022,Fase regional,Highlands Conference,10,2022-11-19,,Wapak,Goroka FC,3,0,,,awd,,,,RSSSF,rsssf:png2022:262,,jogo não disputado: placar dado pela federação
+2022-0090,2022,Fase regional,Highlands Conference,10,2022-11-19,,Wapak,Goroka FC,3,0,,,awd,,,,RSSSF,rsssf:png2022:262,,jogo não disputado: placar dado pela federação; not played; presumably awarded 3-0
 2022-0091,2022,Fase regional,New Guinea Islands Central Conference,1,2022-10-15,,Seeds United,Tavur,2,3,,,,,,,RSSSF,rsssf:png2022:289,,
 2022-0092,2022,Fase regional,New Guinea Islands Central Conference,1,2022-10-15,,Greengold,Laheri,2,2,,,,,,,RSSSF,rsssf:png2022:290,,
 2022-0093,2022,Fase regional,New Guinea Islands Central Conference,1,2022-10-15,,West Tribes,Kimbe Eagle,0,3,,,,,,,RSSSF,rsssf:png2022:291,,
@@ -925,7 +925,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0107,2022,Fase regional,New Guinea Islands Central Conference,6,2022-11-05,,Kimbe Eagle,West Tribes,2,3,,,,,,,RSSSF,rsssf:png2022:315,,
 2022-0108,2022,Fase regional,New Guinea Islands Central Conference,6,2022-11-05,,Tavur,Seeds United,3,1,,,,,,,RSSSF,rsssf:png2022:316,,
 2022-0109,2022,Fase regional,New Guinea Islands Central Conference,7,2022-11-09,,Kimbe Eagle,Tavur,2,1,,,,,,,RSSSF,rsssf:png2022:319,,
-2022-0110,2022,Fase regional,New Guinea Islands Central Conference,7,2022-11-09,,Greengold,Seeds United,3,0,,,awd,,,,RSSSF,rsssf:png2022:320,,jogo não disputado: placar dado pela federação
+2022-0110,2022,Fase regional,New Guinea Islands Central Conference,7,2022-11-09,,Greengold,Seeds United,3,0,,,awd,,,,RSSSF,rsssf:png2022:320,,"jogo não disputado: placar dado pela federação; awarded 3-0, Seeds United forfeited"
 2022-0111,2022,Fase regional,New Guinea Islands Central Conference,7,2022-11-09,,West Tribes,Laheri,5,1,,,,,,,RSSSF,rsssf:png2022:321,,
 2022-0112,2022,Fase regional,New Guinea Islands Central Conference,8,2022-11-12,,Seeds United,West Tribes,0,2,,,,,,,RSSSF,rsssf:png2022:324,,
 2022-0113,2022,Fase regional,New Guinea Islands Central Conference,8,2022-11-12,,Laheri,Kimbe Eagle,1,1,,,,,,,RSSSF,rsssf:png2022:325,,
@@ -966,7 +966,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0148,2022,Fase regional,New Guinea Islands Eastern Conference,9,2022-11-19,,Bougainville United,Kiara,2,0,,,,,,,RSSSF,rsssf:png2022:418,,
 2022-0149,2022,Fase regional,New Guinea Islands Eastern Conference,10,2022-11-21,,North Bougainville,Bougainville United,1,5,,,,,,,RSSSF,rsssf:png2022:421,,
 2022-0150,2022,Fase regional,New Guinea Islands Eastern Conference,10,2022-11-21,,Laden San Kamap,Kiara,6,2,,,,,,,RSSSF,rsssf:png2022:422,,
-2022-0151,2022,Fase regional,New Guinea Islands Eastern Conference,10,2022-11-21,,Wantoks,Panguna Metals,10,0,,,,,,,RSSSF,rsssf:png2022:423,,"this was the minimally required result,"
+2022-0151,2022,Fase regional,New Guinea Islands Eastern Conference,10,2022-11-21,,Wantoks,Panguna Metals,10,0,,,,,,,RSSSF,rsssf:png2022:423,,"this was the minimally required result, against hitherto unbeaten Panguna, for Wantoks to finish second"
 2022-0152,2022,Playoff da conferência,New Guinea Islands Eastern Conference,,2022-11-23,,Panguna Metals,Wantoks,2,1,,,,,,,RSSSF,rsssf:png2022:442,,
 2022-0153,2022,Quartas de final,,,2023-01-14,,Gulf Komara,Kimbe Eagle,3,0,,,,,,,RSSSF,rsssf:png2022:451|ogol:10287643,,
 2022-0154,2022,Quartas de final,,,2023-01-14,,Hekari United,Panguna Metals,6,0,,,,,,,RSSSF,rsssf:png2022:452|ogol:10287642,,
@@ -999,34 +999,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0021,2023,Fase regular,,6,2023-08-05,,Lae City Dwellers,United Highlands,4,2,,,,,,,RSSSF,rsssf:png2023:86|ogol:10287689,,
 2023-0022,2023,Fase regular,,6,2023-08-05,,Lae City,Port Moresby Strikers,1,2,,,,,,,RSSSF,rsssf:png2023:87|ogol:10287685,,
 2023-0023,2023,Fase regular,,6,2023-08-05,,Hekari United,Morobe Wawens,4,0,,,,,,,RSSSF,rsssf:png2023:88|ogol:10287680,,
-2023-0024,2023,Fase regular,,6,2023-08-07,,Gulf Komara,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:90,,jogo não disputado: placar dado pela federação
+2023-0024,2023,Fase regular,,6,2023-08-07,,Gulf Komara,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:90,,jogo não disputado: placar dado pela federação; not played; awarded 3-0
 2023-0025,2023,Fase regular,,7,2023-08-12,,Madang FC,Lae City,1,1,,,,,,,RSSSF,rsssf:png2023:94|ogol:10287694,,
 2023-0026,2023,Fase regular,,7,2023-08-13,,Morobe Wawens,Gulf Komara,1,1,,,,,,,RSSSF,rsssf:png2023:96|ogol:10287660,,
 2023-0027,2023,Fase regular,,7,2023-08-14,,Port Moresby Strikers,United Highlands,1,0,,,,,,,RSSSF,rsssf:png2023:98|ogol:10287693,,
 2023-0028,2023,Fase regular,,7,2023-08-26,,Lae City Dwellers,Hekari United,0,2,,,,,,,RSSSF,rsssf:png2023:100|ogol:10287695,,
 2023-0029,2023,Fase regular,,8,2023-09-02,,United Highlands,Hekari United,1,4,,,,,,,RSSSF,rsssf:png2023:106|ogol:10287683,,
 2023-0030,2023,Fase regular,,8,2023-09-02,,Lae City Dwellers,Gulf Komara,4,2,,,,,,,RSSSF,rsssf:png2023:107|ogol:10287684,,
-2023-0031,2023,Fase regular,,8,2023-09-02,,Madang FC,Port Moresby Strikers,0,3,,,awd,,,,RSSSF,rsssf:png2023:108,,jogo não disputado: placar dado pela federação
-2023-0032,2023,Fase regular,,8,2023-09-02,,Morobe Wawens,Lae City,0,3,,,awd,,,,RSSSF,rsssf:png2023:109,,jogo não disputado: placar dado pela federação
+2023-0031,2023,Fase regular,,8,2023-09-02,,Madang FC,Port Moresby Strikers,0,3,,,awd,,,,RSSSF,rsssf:png2023:108,,jogo não disputado: placar dado pela federação; not played; awarded 0-3
+2023-0032,2023,Fase regular,,8,2023-09-02,,Morobe Wawens,Lae City,0,3,,,awd,,,,RSSSF,rsssf:png2023:109,,placar em campo 0-2; awarded 0-3; abandoned at 0-2 in 70' due to attack against linesman by Wawens players
 2023-0033,2023,Fase regular,,9,2023-09-09,,Port Moresby Strikers,Morobe Wawens,1,1,,,,,,,RSSSF,rsssf:png2023:113|ogol:10287679,,
 2023-0034,2023,Fase regular,,9,2023-09-09,,Lae City Dwellers,Lae City,2,1,,,,,,,RSSSF,rsssf:png2023:114|ogol:10287678,,
-2023-0035,2023,Fase regular,,9,2023-09-09,,Madang FC,United Highlands,0,3,,,awd,,,,RSSSF,rsssf:png2023:115,,jogo não disputado: placar dado pela federação
+2023-0035,2023,Fase regular,,9,2023-09-09,,Madang FC,United Highlands,0,3,,,awd,,,,RSSSF,rsssf:png2023:115,,jogo não disputado: placar dado pela federação; not played; awarded 0-3
 2023-0036,2023,Fase regular,,9,2023-09-10,,Gulf Komara,Hekari United,0,3,,,,,,,RSSSF,rsssf:png2023:117|ogol:10287688,,
 2023-0037,2023,Fase regular,,10,2023-09-16,,Hekari United,Lae City,0,0,,,,,,,RSSSF,rsssf:png2023:120|ogol:10287657,,
 2023-0038,2023,Fase regular,,10,2023-09-16,,Lae City Dwellers,Port Moresby Strikers,0,0,,,,,,,RSSSF,rsssf:png2023:121|ogol:10287691,,
 2023-0039,2023,Fase regular,,10,2023-09-16,,United Highlands,Gulf Komara,2,3,,,,,,,RSSSF,rsssf:png2023:122|ogol:10287653,,
-2023-0040,2023,Fase regular,,10,2023-09-16,,Morobe Wawens,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:123,,jogo não disputado: placar dado pela federação
-2023-0041,2023,Fase regular,,11,2023-09-23,,Madang FC,Lae City Dwellers,0,3,,,awd,,,,RSSSF,rsssf:png2023:126,,jogo não disputado: placar dado pela federação
+2023-0040,2023,Fase regular,,10,2023-09-16,,Morobe Wawens,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:123,,jogo não disputado: placar dado pela federação; not played; awarded 3-0
+2023-0041,2023,Fase regular,,11,2023-09-23,,Madang FC,Lae City Dwellers,0,3,,,awd,,,,RSSSF,rsssf:png2023:126,,jogo não disputado: placar dado pela federação; not played; awarded 0-3
 2023-0042,2023,Fase regular,,11,2023-09-23,,Morobe Wawens,United Highlands,1,1,,,,,,,RSSSF,rsssf:png2023:127|ogol:10287664,,
 2023-0043,2023,Fase regular,,11,2023-09-23,,Port Moresby Strikers,Hekari United,0,1,,,,,,,RSSSF,rsssf:png2023:128,,
 2023-0044,2023,Fase regular,,11,2023-09-23,,Lae City,Gulf Komara,0,0,,,,,,,RSSSF,rsssf:png2023:129,,in Port Moresby
 2023-0045,2023,Fase regular,,12,2023-10-01,,Gulf Komara,Port Moresby Strikers,1,2,,,,,,,RSSSF,rsssf:png2023:148|ogol:10287673,,
-2023-0046,2023,Fase regular,,12,2023-10-01,,Hekari United,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:149,,jogo não disputado: placar dado pela federação
+2023-0046,2023,Fase regular,,12,2023-10-01,,Hekari United,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:149,,jogo não disputado: placar dado pela federação; not played; awarded 3-0
 2023-0047,2023,Fase regular,,13,2023-10-21,,United Highlands,Lae City Dwellers,2,2,,,,,,,RSSSF,rsssf:png2023:152,,
 2023-0048,2023,Fase regular,,13,2023-10-21,,Port Moresby Strikers,Lae City,0,1,,,,,,,RSSSF,rsssf:png2023:153|ogol:10287692,,
 2023-0049,2023,Fase regular,,13,2023-10-21,,Morobe Wawens,Hekari United,0,3,,,,,,,RSSSF,rsssf:png2023:154|ogol:10287671,,
-2023-0050,2023,Fase regular,,13,2023-10-21,,Madang FC,Gulf Komara,0,3,,,awd,,,,RSSSF,rsssf:png2023:155,,jogo não disputado: placar dado pela federação
-2023-0051,2023,Fase regular,,14,2023-10-28,,Lae City,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:158,,jogo não disputado: placar dado pela federação
+2023-0050,2023,Fase regular,,13,2023-10-21,,Madang FC,Gulf Komara,0,3,,,awd,,,,RSSSF,rsssf:png2023:155,,jogo não disputado: placar dado pela federação; not played; awarded 0-3
+2023-0051,2023,Fase regular,,14,2023-10-28,,Lae City,Madang FC,3,0,,,awd,,,,RSSSF,rsssf:png2023:158,,jogo não disputado: placar dado pela federação; not played; awarded 3-0
 2023-0052,2023,Fase regular,,14,2023-10-28,,Gulf Komara,Morobe Wawens,4,0,,,,,,,RSSSF,rsssf:png2023:159|ogol:10287655,,
 2023-0053,2023,Fase regular,,14,2023-10-28,,United Highlands,Port Moresby Strikers,2,3,,,,,,,RSSSF,rsssf:png2023:160|ogol:10287656,,
 2023-0054,2023,Fase regular,,14,2023-10-28,,Hekari United,Lae City Dwellers,2,1,,,,,,,RSSSF,rsssf:png2023:161|ogol:10287654,,

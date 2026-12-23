@@ -261,11 +261,14 @@ def montar(e: dict) -> dict:
                  "gm": j.gm, "gv": j.gv, "pm": j.pen_m, "pv": j.pen_v, "esp": "", "venc": None, "obs": [], "gols": [],
                  "gols_texto": j.gols_texto.replace(APO, "'"), "estadio": "", "fonte": "RSSSF", "fonte_id": f"rsssf:{pagina}:{j.linha}"}
             nota = j.nota.replace(APO, "'")
-            if j.especial in ("wo_m", "wo_v"):
-                d["esp"], d["venc"] = "wo", d["m"] if j.especial == "wo_m" else d["v"]
-                d["obs"].append(f"vitória do {d['venc']} sem placar conhecido (a RSSSF diz só quem venceu)")
+            if j.especial in rsssf_oce.COM_VENCEDOR:
+                d["venc"] = d["m"] if j.especial[-1] == "m" else d["v"]
+                d["esp"] = j.especial if j.especial in rsssf_oce.VITORIA else "wo"
+                d["obs"].append(f"vitória do {d['venc']} sem placar conhecido (a RSSSF diz só quem venceu)" if d["esp"] != "wo"
+                                else f"W.O. a favor do {d['venc']}")
             if (ma := re.search(r"awarded (\d)-(\d)", nota)):
                 d["gm"], d["gv"], d["esp"] = int(ma[1]), int(ma[2]), "awd"
+                d["obs"] = [o for o in d["obs"] if not o.startswith("W.O. a favor")]   # "w/o ... [awarded 3-0]": vale o placar dado
                 quem = re.search(r"([A-Z][^,\]]*?) forfeited", nota)
                 d["obs"].append(f"W.O.: o {clube(quem[1], temp, e['ini']) if quem else '?'} não compareceu; placar dado "
                                 f"{ma[1]}-{ma[2]}")

@@ -7,7 +7,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0006,2005,Fase única,,7,2005-04-15,,Nauti,Niutao,3,0,,,,,Funafuti,,RSSSF,rsssf:tuvalu05:27,,
 2005-0007,2005,Fase única,,7,2005-04-15,,Amatuku,Tofaga,3,9,,,,,Funafuti,,RSSSF,rsssf:tuvalu05:28,,
 2005-0008,2005,Fase única,,7,2005-04-15,,Ha'apai United,Lakena United,2,5,,,,,Funafuti,,RSSSF,rsssf:tuvalu05:29,,
-2006-0001,2006,Final,,,,,Lakena United,Tamanuku,,,,,wo,,Funafuti,,RSSSF,rsssf:tuvalu06:22,,vitória do Lakena United sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0001,2006,Final,,,,,Lakena United,Tamanuku,,,,,vit_m,,Funafuti,,RSSSF,rsssf:tuvalu06:22,,vitória do Lakena United sem placar conhecido (a RSSSF diz só quem venceu)
 2011-0001,2011,Fase única,,1,,,Nauti,Tamanuku,3,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2011:27,,
 2011-0002,2011,Fase única,,1,,,Manu Laeva,Lakena United A2,1,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2011:28,,
 2011-0003,2011,Fase única,,1,,,Tofaga,Lakena United,0,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2011:29,,
@@ -144,8 +144,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0006,2021,Fase única,,6,2021-04-10,,Tofaga,Ha'apai United,4,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:49,,
 2021-0007,2021,Fase única,,7,2021-04-17,,Tofaga,Vaoloa,6,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:67,,
 2022-0001,2022,Fase única,,,,,Tofaga,Nauti,1,6,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:17,,
-2022-0002,2022,Fase única,,,,,Tofaga,Vaoloa,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:18,,vitória do Tofaga sem placar conhecido (a RSSSF diz só quem venceu)
-2022-0003,2022,Fase única,,,,,Tamanuku,Tofaga,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:19,,vitória do Tamanuku sem placar conhecido (a RSSSF diz só quem venceu)
+2022-0002,2022,Fase única,,,,,Tofaga,Vaoloa,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:18,,vitória do Tofaga sem placar conhecido (a RSSSF diz só quem venceu)
+2022-0003,2022,Fase única,,,,,Tamanuku,Tofaga,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2022:19,,vitória do Tamanuku sem placar conhecido (a RSSSF diz só quem venceu)
 2023-0001,2023,Fase única,,1,2023-03-17,,Nauti,Manu Laeva,6,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:26,,
 2023-0002,2023,Fase única,,1,2023-03-17,,Tofaga,Ha'apai United,2,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:27,,
 2023-0003,2023,Fase única,,1,2023-03-17,,Tamanuku,Vaoloa,4,6,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:28,,
@@ -173,12 +173,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0010,2026,Fase única,,4,,,Tamanuku,Niutao,6,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:35,,
 2026-0011,2026,Fase única,,4,,,Manu Laeva,Lakena United,3,6,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:36,,
 2026-0012,2026,Fase única,,4,,,Nauti,Tofaga,4,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:37,,
-2026-0013,2026,Fase única,,,,,Nauti,Lakena United,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:41,,vitória do Nauti sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
-2026-0014,2026,Fase única,,,,,Nauti,Ha'apai United,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:42,,vitória do Nauti sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
-2026-0015,2026,Fase única,,,,,Tamanuku,Lakena United,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:43,,vitória do Tamanuku sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
-2026-0016,2026,Fase única,,,,,Tamanuku,Manu Laeva,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:44,,vitória do Tamanuku sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0013,2026,Fase única,,,,,Nauti,Lakena United,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:41,,vitória do Nauti sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0014,2026,Fase única,,,,,Nauti,Ha'apai United,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:42,,vitória do Nauti sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0015,2026,Fase única,,,,,Tamanuku,Lakena United,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:43,,vitória do Tamanuku sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0016,2026,Fase única,,,,,Tamanuku,Manu Laeva,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:44,,vitória do Tamanuku sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
 2026-0017,2026,Fase única,,,,,Tamanuku,Ha'apai United,,,,,emp,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:45,,empate sem placar conhecido (a RSSSF diz só que foi empate); das rodadas 5 a 7 (a RSSSF junta as três)
-2026-0018,2026,Fase única,,,,,Manu Laeva,Niutao,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:46,,vitória do Manu Laeva sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
-2026-0019,2026,Fase única,,,,,Manu Laeva,Tofaga,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:47,,vitória do Manu Laeva sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0018,2026,Fase única,,,,,Manu Laeva,Niutao,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:46,,vitória do Manu Laeva sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0019,2026,Fase única,,,,,Manu Laeva,Tofaga,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:47,,vitória do Manu Laeva sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
 2026-0020,2026,Fase única,,,,,Tofaga,Niutao,,,,,emp,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:48,,empate sem placar conhecido (a RSSSF diz só que foi empate); das rodadas 5 a 7 (a RSSSF junta as três)
-2026-0021,2026,Fase única,,,,,Ha'apai United,Niutao,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:49,,vitória do Ha'apai United sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)
+2026-0021,2026,Fase única,,,,,Ha'apai United,Niutao,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2026:49,,vitória do Ha'apai United sem placar conhecido (a RSSSF diz só quem venceu); das rodadas 5 a 7 (a RSSSF junta as três)

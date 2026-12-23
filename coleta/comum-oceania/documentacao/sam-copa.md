@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 9, de 1997 a 2014; 3 sem jogos.
 - **Jogos:** 58 (48 com placar); **gols:** 211; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 2 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** ainda não; **último commit do pacote:** ff23b43e.
 - **Observação da competição:** As copas de clubes em mata-mata da federação de Samoa, que nunca teve uma copa contínua: a Cup de 1997 a 1999, a FA Cup de 2002, a National Cup de 2005 (campeão desconhecido) e a Samoa Cup de 2009/10 a 2014. Quase só finais, salvo 2005 e 2009/10.
 
@@ -82,9 +82,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1997: só a final
 - 1998: só o campeão (lista da RSSSF)
-- 1999: mata-mata, a partir de: 1ª fase (jogos incompletos)
+- 1999: jogos incompletos: mata-mata, a partir de: 1ª fase
 - 2002: só o campeão (lista da RSSSF)
-- 2005: mata-mata, a partir de: 1ª fase (jogos incompletos)
+- 2005: jogos incompletos: mata-mata, a partir de: 1ª fase
 - 2009/10: grupos e mata-mata, a partir de: fase de grupos
 - 2010/11 a 2012/13: só a final
 - 2014: só o campeão (lista da RSSSF)
@@ -97,7 +97,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 2 edições
+- calculada: 5 edições
+- só o campeão: 3 edições
 
 **Observações das edições:**
 
@@ -165,6 +166,11 @@ Regras em `coleta/sam-copa/clubes_sam.py` (docstring abaixo; os nomes de cada fo
 
 - As copas de clubes em mata-mata da federação (Samoa nunca teve uma contínua): Cup 1997-1999, FA Cup 2002, National Cup 2005 (sem campeão conhecido) e Samoa Cup 2009/10, 2010/11, 2012/13 e 2014; o Champ of Champs (2000-2008) fica para a fase 4.
 - Quase só finais (1998, 2002 e 2014 só o campeão); 2005 e 2009/10 com mais jogos (2009/10: grupos, semifinais e final; a Plate e a Bowl de consolação fora). Clubes da sam-1 e 2 novos (Mynas Aele, EFKS Sinamoga).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sam-copa.md`):
+
+- SAMC-001 (baixa) C W.O. (texto) — 1999: RSSSF samoa99: "Moataa bt Faatoia", "Vaitoloa lt Maagao", "Vaivase-tai bt Sogi", "Toafuafua lt Moaula", "Final [Dec 8] Moataa lt Moaula": vitória sem placar conhecido, jogo disputado (os W.O. de verdade, "w/o" de 2005, e
+- SAMC-002 (baixa) B classificação (edições só com o campeão) — 1998; 2002; 2014: regra que o roteiro dá para a Oceania (D-31): edição só com o campeão = uma linha; a tuv-copa faz assim | SUGESTÃO: uma linha (o campeão) em 1998, 2002 e 2014; fonte: data/coleta/tuv-copa/pacote/classificacao_final.csv; 
 
 ## 10. Arquivos e comandos
 

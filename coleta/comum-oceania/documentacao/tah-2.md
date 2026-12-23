@@ -400,6 +400,11 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 2003/04, 2004/05 e 2011/12 sem campeão (D-31); em 2021/22 e 2022/23 a RSSSF anula um jogo que a FTF conta (vale a FTF).
 - A fase 2 de 2013/14 só tem a tabela parcial, e a Super Ligue Vini de 2012/13 parou antes do fim; faltam os autores dos gols da FTF.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-2.md`):
+
+- TAH2-001 (alta) B acesso — 1970-2024/25 (17 casos): Todos estão na tah-1 da temporada seguinte (revisao/TAH2/acesso_sem_marca.txt), e a observação de cada edição diz que subiram. Wikipédia fr (temporadas da Ligue 1, 'Promu de Division 2'): Aorai 2015/16, Arue e Olympic Ma
+- TAH2-002 (media) E identidade (tah-1, tah-copa) — 2020/21-2025/26: RSSSF tahiti2021: '[*] AS Taravao AC were renamed AS Pueu'. Wikipédia en 2020-21 Tahiti Ligue 1: 'Taravao AC changed name to AS Pueu'. Wikipédia fr 2020-2021: 'AS Taravao AC est renommé AS Pueu'. A regra da tah-2 está ce
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/tah-2/`:

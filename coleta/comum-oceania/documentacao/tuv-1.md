@@ -100,16 +100,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1980 a 2004: só o campeão (sem jogos nem tabela)
-- 2005: pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)
-- 2006: dois grupos e final (jogos incompletos: só a final)
+- 2005: jogos incompletos: pontos corridos (turno único); 3 pontos por vitória
+- 2006: jogos incompletos (só a final): dois grupos e final
 - 2007 a 2010: só o campeão (sem jogos nem tabela)
 - 2011 a 2014: pontos corridos (turno único); 3 pontos por vitória
 - 2015 a 2018: só o campeão (sem jogos nem tabela)
-- 2019: pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)
+- 2019: jogos incompletos: pontos corridos (turno único); 3 pontos por vitória
 - 2020: pontos corridos (turno único); 3 pontos por vitória
-- 2021 a 2022: pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)
+- 2021 a 2022: jogos incompletos: pontos corridos (turno único); 3 pontos por vitória
 - 2023: pontos corridos (turno único); 3 pontos por vitória
-- 2026: pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)
+- 2026: jogos incompletos: pontos corridos (turno único); 3 pontos por vitória
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -213,6 +213,13 @@ Regras em `coleta/tuv-1/clubes_tuv.py` (docstring abaixo; os nomes de cada fonte
 - Uma edição por título da lista da RSSSF: 1980-1990 e 2001-2023 e 2026 (35); fora 1991-97 (não houve), 1998-2000 e 2024-25 (campeão desconhecido; a liga de 2024 da Wikipédia foi jogada na Nova Zelândia).
 - Jogos completos em 2011-2014, 2020 e 2023; parciais em 2005, 2006, 2019, 2021, 2022 e 2026 (2026: tabela só com o saldo); só o campeão nos outros anos. 2017 (Manu Laeva) e 2018 (a seleção de Tuvalu) pela RSSSF, com a dúvida.
 - Clubes pela ilha; os segundos times da 1ª divisão (Nauti A2, Tofaga A2, Lakena United A2) à parte; Destroyer = Niutao; Nui = Vaoloa; 2005-2006 com os nomes dos atóis.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tuv-1.md`):
+
+- TUV1-001 (media) F aviso de edição incompleta — 2005, 2006, 2019, 2021, 2022, 2026: o plano de coleta manda o formato COMEÇAR por "jogos incompletos"; o painel só marca a edição como incompleta com formato LIKE 'jogos incompletos%' (gerar_dashboard_v2.py, coluna incompleta): as 6 edições entrariam sem o
+- TUV1-002 (media) D artilheiros (D-75) — 2019: RSSSF tuvalu2019 ("Topscorers: 15 James Lepaio (Tofaga A1) ...") e Wikipédia en ("Top goalscorers by season": 2019 James Lepaio, Tofaga, 15): duas fontes que se conferem (como o LCA1-002). A de 2020 da Wikipédia (Hosea S
+- TUV1-003 (baixa) C W.O. que não houve — 2006, 2022, 2026: a RSSSF diz só "bt" (venceu, placar desconhecido); não houve W.O. (é o CIV1-014 / LCA1-007). A tga-1 deixa esses jogos de fora e a kir-1 também os grava como W.O.: a Oceania trata o "bt" de dois jeitos | SUGESTÃO: um cód
+- TUV1-004 (baixa) C observação — 2012: o clube que faltou é o Nui/Vaoloa nos 5 (o placar dado é sempre contra ele) | SUGESTÃO: "W.O.: o Vaoloa não compareceu"; mexer em: coleta/tuv-1/importar.py, linha 145 (o nome da nota não é casado)
 
 ## 10. Arquivos e comandos
 

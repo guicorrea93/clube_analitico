@@ -114,7 +114,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0040,2006,Fase de grupos,C,,2006-08-30,,Nikunau,Kiritimati,4,6,,,,,Tarawa,,RSSSF,rsssf:kiri06:393,,
 2006-0041,2006,Fase de grupos,C,,2006-08-31,,Abemama,Kiritimati,7,3,,,,,Tarawa,,RSSSF,rsssf:kiri06:395,,
 2006-0042,2006,Fase de grupos,C,,2006-08-31,,Maiana,Tarawa Urban Council 2,0,8,,,,,Tarawa,,RSSSF,rsssf:kiri06:396,,
-2006-0043,2006,Fase de grupos,C,,2006-08-31,,Makin,Nikunau,,,,,awd,,Tarawa,,RSSSF,rsssf:kiri06:397,,
+2006-0043,2006,Fase de grupos,C,,2006-08-31,,Makin,Nikunau,,,,,wo,,Tarawa,,RSSSF,rsssf:kiri06:397,,W.O. a favor do Makin
 2006-0044,2006,Fase de grupos,D,,2006-08-26,,Butaritari,Arorae,3,1,,,,,Tarawa,,RSSSF,rsssf:kiri06:410,,
 2006-0045,2006,Fase de grupos,D,,2006-08-26,,North Tarawa,Tabuaeran,0,0,,,,,Tarawa,,RSSSF,rsssf:kiri06:411,,
 2006-0046,2006,Fase de grupos,D,,2006-08-28,,Butaritari,North Tarawa,1,1,,,,,Tarawa,,RSSSF,rsssf:kiri06:414,,
@@ -140,7 +140,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0066,2006,Quartas de final,,,2006-09-06,,Abemama,Tarawa Urban Council 2,0,6,,,,,Tarawa,,RSSSF,rsssf:kiri06:459,,
 2006-0067,2006,Semifinal,,,2006-09-07,,Betio Town Council,Tarawa Urban Council 2,6,1,,,,,Tarawa,,RSSSF,rsssf:kiri06:462,,
 2006-0068,2006,Semifinal,,,2006-09-07,,Tarawa Urban Council,Butaritari,3,2,,,,,Tarawa,,RSSSF,rsssf:kiri06:463,,
-2006-0069,2006,Disputa do 3º lugar,,,2006-09-08,,Tarawa Urban Council 2,Butaritari,,,,,wo,,Tarawa,,RSSSF,rsssf:kiri06:466,,vitória do Tarawa Urban Council 2 sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0069,2006,Disputa do 3º lugar,,,2006-09-08,,Tarawa Urban Council 2,Butaritari,,,,,vit_m,,Tarawa,,RSSSF,rsssf:kiri06:466,,vitória do Tarawa Urban Council 2 sem placar conhecido (a RSSSF diz só quem venceu)
 2006-0070,2006,Final,,,2006-09-09,,Betio Town Council,Tarawa Urban Council,3,1,,,,,Tarawa,,RSSSF,rsssf:kiri06:469,,
 2010-0001,2010,Oitavas de final,,,,,Tabiteuea North,Maiana,5,1,,,,,Tarawa,,RSSSF,rsssf:kiri2010:60,,
 2010-0002,2010,Oitavas de final,,,,,Makin,Nonouti,4,1,,,,,Tarawa,,RSSSF,rsssf:kiri2010:61,,
@@ -207,7 +207,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0048,2013,Quartas de final,,3,2013-10-02,,Makin,Abaiang,5,2,,,,,Tarawa,,RSSSF,rsssf:kiri2013:167,,
 2013-0049,2013,Semifinal,,3,2013-10-03,,Butaritari,Arorae,2,0,,,,,Tarawa,,RSSSF,rsssf:kiri2013:170,,
 2013-0050,2013,Semifinal,,3,2013-10-03,,Betio Town Council,Makin,0,1,,,,,Tarawa,,RSSSF,rsssf:kiri2013:171,,
-2013-0051,2013,Disputa do 3º lugar,,3,2013-10-03,,Betio Town Council,Arorae,,,,,wo,,Tarawa,,RSSSF,rsssf:kiri2013:174,,vitória do Betio Town Council sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0051,2013,Disputa do 3º lugar,,3,2013-10-03,,Betio Town Council,Arorae,,,,,vit_m,,Tarawa,,RSSSF,rsssf:kiri2013:174,,vitória do Betio Town Council sem placar conhecido (a RSSSF diz só quem venceu)
 2013-0052,2013,Final,,3,2013-10-05,,Makin,Butaritari,4,0,,,,,Tarawa,,RSSSF,rsssf:kiri2013:177,result inferred from footage at https://www.youtube.com/watch?v=Ie7Ef7uAjMU,
 2017-0001,2017,Fase de grupos,A,1,2017-08-28,,Makin,Aranuka,1,1,,,,,Tarawa,,RSSSF,rsssf:kiri2017:27,,
 2017-0002,2017,Fase de grupos,A,1,2017-08-28,,Abemama,Onotoa,5,2,,,,,Tarawa,,RSSSF,rsssf:kiri2017:28,,
@@ -263,7 +263,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0052,2017,Quartas de final,,5,2017-09-07,,Butaritari,North Tarawa,5,3,,,,,Tarawa,,RSSSF,rsssf:kiri2017:169,,
 2017-0053,2017,Semifinal,,5,2017-09-08,,Aranuka,Butaritari,2,0,,,,,Tarawa,,RSSSF,rsssf:kiri2017:172,,
 2017-0054,2017,Semifinal,,5,2017-09-08,,Nonouti,Abemama,3,1,,,,,Tarawa,,RSSSF,rsssf:kiri2017:173,,
-2017-0055,2017,Disputa do 3º lugar,,5,2017-09-09,,Abemama,Butaritari,,,,,awd,,Tarawa,,RSSSF,rsssf:kiri2017:176,,
+2017-0055,2017,Disputa do 3º lugar,,5,2017-09-09,,Abemama,Butaritari,,,,,wo,,Tarawa,,RSSSF,rsssf:kiri2017:176,,"W.O. a favor do Abemama (RSSSF: ""Butaritari dns"")"
 2017-0056,2017,Final,,5,2017-09-09,,Aranuka,Nonouti,0,2,,,,,Tarawa,,RSSSF,rsssf:kiri2017:179,,
 2019-0001,2019,Quartas de final,,,2019-11-11,,Nonouti,Makin,2,2,,,,,Tarawa,,RSSSF,rsssf:kiri2019:148,,
 2019-0002,2019,Quartas de final,,,2019-11-11,,Tarawa Urban Council,Abaiang,3,1,,,,,Tarawa,,RSSSF,rsssf:kiri2019:149,,
@@ -316,7 +316,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0042,2023,Fase de grupos,C,,2023-11-10,,Tabiteuea North,Abaiang,2,2,,,,,Tarawa,,RSSSF,rsssf:kiri2023:103,,
 2023-0043,2023,Fase de grupos,C,,2023-11-10,,Tabuaeran,Kiritimati,5,4,,,,,Tarawa,,RSSSF,rsssf:kiri2023:104,,
 2023-0044,2023,Fase de grupos,C,,2023-11-11,,Butaritari,Tabiteuea North,8,2,,,,,Tarawa,,RSSSF,rsssf:kiri2023:106,,
-2023-0045,2023,Fase de grupos,C,,2023-11-11,,Maiana,Kiritimati,,,,,awd,,Tarawa,,RSSSF,rsssf:kiri2023:107,,
+2023-0045,2023,Fase de grupos,C,,2023-11-11,,Maiana,Kiritimati,3,0,,,awd,,Tarawa,,RSSSF,rsssf:kiri2023:107,,"decidido fora de campo: placar dado 3-0 (RSSSF: ""awarded 3-0, Kiritimati forfeited"")"
 2023-0046,2023,Fase de grupos,D,,2023-11-04,,Aranuka,Makin,2,2,,,,,Tarawa,,RSSSF,rsssf:kiri2023:122,,
 2023-0047,2023,Fase de grupos,D,,2023-11-04,,Teraina,Nikunau,2,3,,,,,Tarawa,,RSSSF,rsssf:kiri2023:123,,
 2023-0048,2023,Fase de grupos,D,,2023-11-06,,Makin,Teraina,8,1,,,,,Tarawa,,RSSSF,rsssf:kiri2023:125,,
@@ -374,7 +374,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0029,2025,Fase de grupos,B,,2025-10-20,,Tekinati II,Tarawaitea,6,0,,,,,Tarawa,,RSSSF,rsssf:kiri2025:86,,
 2025-0030,2025,Fase de grupos,B,,2025-10-20,,SB Rainbow,Kawai ae Boou,6,0,,,,,Tarawa,,RSSSF,rsssf:kiri2025:87,,
 2025-0031,2025,Fase de grupos,B,,2025-10-21,,Marakei,SB Rainbow,0,3,,,,,Tarawa,,RSSSF,rsssf:kiri2025:89,,
-2025-0032,2025,Fase de grupos,B,,2025-10-22,,Kawai ae Boou,Tarawaitea,,,,,awd,,Tarawa,,RSSSF,rsssf:kiri2025:91,,
+2025-0032,2025,Fase de grupos,B,,2025-10-22,,Kawai ae Boou,Tarawaitea,2,0,,,awd,,Tarawa,,RSSSF,rsssf:kiri2025:91,,"decidido fora de campo: placar dado 2-0 (RSSSF: ""awarded 2-0, Tarawaieta dns"")"
 2025-0033,2025,Fase de grupos,B,,2025-10-22,,St. Rabaere,Tekinati II,2,2,,,,,Tarawa,,RSSSF,rsssf:kiri2025:92,,
 2025-0034,2025,Fase de grupos,B,,2025-10-23,,Marakei,Tekinati II,1,1,,,,,Tarawa,,RSSSF,rsssf:kiri2025:94,,
 2025-0035,2025,Fase de grupos,B,,2025-10-23,,SB Rainbow,St. Rabaere,2,0,,,,,Tarawa,,RSSSF,rsssf:kiri2025:95,,
@@ -391,7 +391,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0046,2025,Fase de grupos,C,,2025-10-20,,SB II,Keangini Makin,0,2,,,,,Tarawa,,RSSSF,rsssf:kiri2025:127,,
 2025-0047,2025,Fase de grupos,C,,2025-10-21,,Liema,Nooto,3,0,,,,,Tarawa,,RSSSF,rsssf:kiri2025:129,,
 2025-0048,2025,Fase de grupos,C,,2025-10-23,,Waterfront,Keangini Makin,0,2,,,,,Tarawa,,RSSSF,rsssf:kiri2025:131,,
-2025-0049,2025,Fase de grupos,C,,2025-10-24,,Nooto,SB II,,,,,awd,,Tarawa,,RSSSF,rsssf:kiri2025:133,,
+2025-0049,2025,Fase de grupos,C,,2025-10-24,,Nooto,SB II,0,2,,,awd,,Tarawa,,RSSSF,rsssf:kiri2025:133,,"decidido fora de campo: placar dado 0-2 (RSSSF: ""awarded 0-2, Nooto dns"")"
 2025-0050,2025,Fase de grupos,C,,2025-10-24,,Waterfront,Nonouti,1,2,,,,,Tarawa,,RSSSF,rsssf:kiri2025:134,,
 2025-0051,2025,Fase de grupos,C,,2025-10-25,,Keangini Makin,Liema,1,0,,,,,Tarawa,,RSSSF,rsssf:kiri2025:136,,
 2025-0052,2025,Fase de grupos,D,,2025-10-13,,DJ Joren Trading,Tekinati I,4,4,,,,,Tarawa,,RSSSF,rsssf:kiri2025:150,,

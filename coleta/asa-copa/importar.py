@@ -25,6 +25,8 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.classificacao_minima
+import rsssf_oce  # noqa: E402
 RAIZ = AQUI.parent.parent
 _spec = importlib.util.spec_from_file_location("clubes_asa", AQUI.parent / "asa-1" / "clubes_asa.py")
 clubes_asa = importlib.util.module_from_spec(_spec)
@@ -201,6 +203,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, regiao, cidade, "ASA", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     comp = {"slug": SLUG, "nome": "FFAS President's Cup", "nome_curto": "President's Cup", "tipo": "copa", "nivel": None,
             "pais": "ASA", "pais_nome": "Samoa Americana", "regiao": None, "confederacao": "OFC",
             "rotulo_painel": "President's Cup (Samoa Americana)", "menu_painel": "Samoa Americana · President's Cup",

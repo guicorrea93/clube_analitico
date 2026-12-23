@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 45, de 1950 a 2026; 17 sem jogos.
 - **Jogos:** 104 (95 com placar); **gols:** 384; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 8; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 960778f4.
 - **Observação da competição:** A copa das Ilhas Cook (o Knock-Out Tournament da federação), entre os clubes da 1ª divisão de Rarotonga. 45 edições com campeão conhecido (1950, 1978-1985, 1991-2026); até 1997 só o campeão.
 
@@ -22,7 +22,7 @@ docs/coleta/cok-copa.md.
 
 Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: as 45 edições com campeão conhecido na lista da
 RSSSF (1950, 1978-1985, 1991-2026; 1951-1977 e 1986-1990 sem campeão conhecido ficam de fora); anos só com o campeão
-entram assim; finais "bt" como W.O. sem gols; todo o mata-mata das páginas de temporada (a final de 2016 com os dois
+entram assim; finais "bt" como vitória sem placar ("vit_m"/"vit_v"); todo o mata-mata das páginas de temporada (a final de 2016 com os dois
 jogos, o primeiro abandonado); temporada pelo ano da lista ("1998/99" como a RSSSF e a cok-1; a de 1999 teve a final em
 29/01/2000, "officially 1999 edition"). Fora: a Air New Zealand Cup (pré-temporada), o Charity Shield, a copa da 2ª
 divisão, as copas das outras ilhas, o National Football Championship e os Cook Islands Games. Clubes: os da cok-1
@@ -128,7 +128,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 25 edições
+- calculada: 28 edições
+- só o campeão: 17 edições
 
 **Observações das edições:**
 
@@ -233,6 +234,18 @@ Regras em `coleta/cok-copa/clubes_cok.py` (docstring abaixo; os nomes de cada fo
 
 - A Cook Islands Cup (Knock-Out Tournament de Rarotonga): as 45 edições com campeão conhecido (1950, 1978-1985, 1991-2026); até 1997 só o campeão; 1998-2009 quase só a final; 2010-2026 o mata-mata (5 a 7 jogos por ano).
 - 2025: a Wikipédia dá outra 1ª fase e uma semifinal diferente; vale a RSSSF. Clubes = os da cok-1 (o Arorangi B de 1998/99 é o Puaikura B).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cok-copa.md`):
+
+- COKC-001 (media) C placares (semifinais) — 2011: Cook Islands News, "Sokattak and Tupapa head to cup final" (segunda-feira 12/12/2011): "Premier Men-Tupapa 5 vs Takuvaine 1" (Matavera School grounds) e "Premier Men-Nikao Sokattak 4 vs Titikaveka 0" (Victoria Park), jog
+- COKC-002 (baixa) C W.O. (texto) — 1998/99; 2007; 2011: RSSSF cook99 ("Avatiu FC bt Tupapa FC"), cook07 ("Nikao Sokattak bt Tupapa"), cook2011 ("Titikaveka bt Arorangi"): bt = venceu, placar não conhecido; jogo disputado. É o defeito CIV1-014/LCA1-007, aqui em duas finais | S
+- COKC-003 (media) C jogo repetido em duas competições — 1984: RSSSF cook84: "Round Cup (championship) ... Final: Titikaveka 6-1 Arorangi" e logo abaixo "Cup Final 1984: Titikaveka 6-1 Arorangi" (mesmo par, mesmo placar, sem data); o recado de fim de coleta (item 7) já desconfia que
+- COKC-004 (baixa) C data (final abandonada) — 2016: Cook Islands News, 19/12/2016 ("Extreme wet weather on Saturday forced a decision on the referee to stop play in the 30th minute of the premier men's final between Puaikura and Avatiu") e 20/12/2016 ("abandoned after hea
+- COKC-005 (baixa) C datas que faltam — 2013; 2017: Cook Islands News 09/12/2013 ("Puaikura, Tupapa in knockout cup final"): Puaikura 2-1 Nikao "on Saturday" (07/12/2013), Tupapa 5-0 Matavera "on Friday" (06/12/2013), final "on Saturday December 14"; 18/12/2017 ("Puaikura
+- COKC-006 (baixa) D autor do gol — 2011: Cook Islands News 19/12/2011 ("Sokattak win KO Cup"): "a throw in by Kunda Tom found an unmarked Jonathon Rowe to nod the ball past Tupapa's goalkeeper"; Romeo Keu é o capitão citado depois. A RSSSF cook2011 dá [Romeo Ke
+- COKC-007 (baixa) C data (final) — 2024: Cook Islands News, sexta-feira 20/12/2024 ("Tupapa-Maraerenga FC creates history"): "The final match of the 2024 CIFA Knockout Competition, played on Wednesday" (= 18/12/2024), placar e pênaltis iguais; a RSSSF cook2024 
+- COKC-008 (baixa) B classificação (edições sem fase) — 1950-1997; 2000; 2001; 2004; 2005; 2008: regra que o roteiro dá para a Oceania (D-31): edição só com o campeão = uma linha na classificação; a tuv-copa faz assim (2016, 2017, 2019, 2024); dentro da própria cok-copa as finais têm tratamento diferente conforme a 
+- COKC-009 (baixa) A ficha gerada (documentação) — todas: coleta/comum-oceania/documentar.py, linhas 471 e 534 (PAIS[slug] -> coleta/<slug>/clubes_<sufixo>.py) | SUGESTÃO: pular a linha quando num_clubes/pontos_vitoria estão vazios; nas copas, ler a docstring do clubes_<pais>.p
 
 ## 10. Arquivos e comandos
 

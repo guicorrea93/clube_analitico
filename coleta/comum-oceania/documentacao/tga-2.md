@@ -178,6 +178,11 @@ Regras em `coleta/tga-2/clubes_tga.py` (docstring abaixo; os nomes de cada fonte
 - Identidades a confirmar: "Warlords" (2013/14) = Ngele'ia; "Houmakelikao Steelers" e "Houmakelikao Zion" (2019) separados do Houmakelikao; os "B" de 2010/11 (Kolofo'ou, Manuka, Longoteme, Ha'amoko), postos porque o 1º time jogava a Premier.
 - A tabela de 2019 só traz o saldo e não fecha.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tga-2.md`):
+
+- TGA2-001 (media) C W.O. (bt/lt) na final — 2021: RSSSF tonga2021 (linhas 354-362): "Longolongo lt Ha'amoko", "Marist lt Nukuhetulu", "Final [Dec 18] Nukuhetulu bt Ha'amoko": jogos disputados com placar desconhecido, não W.O. (os W.O. da mesma página vêm escritos "awd" 
+- TGA2-002 (baixa) E cidades que faltam — 2019; 2021: RSSSF tonga2019 (linhas 125-136, tabela de participantes): "Fua'amotu - Fua'amotu - Tatakamotonga - Tongatapu"; "Longolongo - Nuku'alofa (City) - Kolomotu'a". O Ahonohou e os dois Houmakelikao ficam sem vila na própria p
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/tga-2/`:

@@ -3,7 +3,7 @@ AC Otago,,,NZL,rsssf:AC Otago:1974|unzs:AC Otago:1974|wikipedia:AC Otago:1974
 AFC Fury,,,NZL,rsssf:AFC Fury:2013|unzs:AFC Fury:2013|wikipedia:AFC Fury:2013|wikipedia:Fury:2013
 AFC Waikato,,,NZL,rsssf:AFC Waikato:1986|rsssf:Waikato:1987|unzs:AFC Waikato:1986-1987|wikipedia:AFC Waikato (Hamilton):1986
 ANZ Bank,,,NZL,unzs:ANZ Bank:1989-1992
-ATG,,,NZL,rsssf:ATG:1976|unzs:ATG:1976-1978
+ATG,,,NZL,rsssf:ATG:1976-1978|unzs:ATG:1976-1978
 AUT FC,,,NZL,rsssf:AUT FC:2015|unzs:AUT FC:2015
 Abel's,Auckland,Auckland,NZL,wikipedia:Abel's:1940
 Adriatic,,,NZL,rsssf:Adriatic:1971-1978|unzs:Adriatic:1971-1978|wikipedia:Adriatic (Wellington):1971-1974
@@ -133,7 +133,7 @@ FC Old Boys,,,NZL,rsssf:FC Old Boys:2015|unzs:FC Old Boys:2015|wikipedia:FC Old 
 FC Twenty 11,Canterbury,Christchurch,NZL,rsssf:FC Twenty:2012-2022|rsssf:FC Twenty 11:2018-2019|rsssf:FC Twenty11:2011-2017|rsssf:Twenty 11:2023|unzs:FC Twenty11:2011-2026|wikipedia:FC Twenty 11:2011-2026
 FC Western,Taranaki,New Plymouth,NZL,rsssf:FC Western:2013-2023|rsssf:FDC Western:2023|rsssf:Western FC:2023|unzs:FC Western:2013-2025|wikipedia:FC Western:2021-2025|wikipedia:Western:2013
 FC Whangarei,,,NZL,rsssf:FC Whangarei:2014-2022|unzs:FC Whangarei:2014-2023|wikipedia:FC Whangarei:2021-2023|wikipedia:Whangarei:2014-2021
-Feilding Boys High School,,,NZL,unzs:Feilding BHS:2002
+Feilding Boys High School,,,NZL,rsssf:Feilding BHS:2002|unzs:Feilding BHS:2002
 Feilding United,,,NZL,rsssf:Feilding:1978-1984|rsssf:Feilding United:1976-2009|rsssf:Fielding United:1999|unzs:Feilding United:1976-2009|wikipedia:Feilding United:1997-2009
 Feilding United A,,,NZL,rsssf:Feilding United A:1979|unzs:Feilding United A:1979
 Feilding United B,,,NZL,rsssf:Feilding United B:1979|unzs:Feilding United B:1979
@@ -153,7 +153,7 @@ Freyberg Old Boys,,,NZL,rsssf:Freyberg:1985|rsssf:Freyberg OB:1981-1984|unzs:Fre
 Fury,,,NZL,unzs:Fury:2008
 G. Ball Plasterers,,,NZL,unzs:G. Ball Plasterers:1990
 Geraldine,,,NZL,rsssf:Geraldine:2018-2019|rsssf:Geraldine FC:2021|unzs:Geraldine:2018-2024|wikipedia:Geraldine:2018-2024|wikipedia:Geraldine FC:2021
-Gisborne Boys High School,,,NZL,unzs:Gisborne BHS:2002
+Gisborne Boys High School,,,NZL,rsssf:Gisborne BHS:2002|unzs:Gisborne BHS:2002
 Gisborne City,Gisborne,Gisborne,NZL,rsssf:Gisborne City:1969-2007|rsssf:Gisborne City Marist:2005|unzs:Gisborne City:1968-2008|wikipedia:Gisborne City:1968-2007
 Gisborne High School,,,NZL,rsssf:High School:1965|unzs:Gisborne HS:1965
 Gisborne High School Old Boys,,,NZL,rsssf:Gisborne HSOB:1975-1977|unzs:Gisborne HSOB:1975-1977|wikipedia:Gisborne HSOB:1976
@@ -196,7 +196,7 @@ Hamilton Technical Old Boys,Waikato,Hamilton,NZL,wikipedia:Hamilton Technical Ol
 Hamilton United,Waikato,Hamilton,NZL,rsssf:Hamilton United:1965-1966|unzs:Hamilton United:1965-1966|wikipedia:Hamilton United:1964
 Hamilton Wanderers,Waikato,Hamilton,NZL,rsssf:Hamilton Wanderers:1966-2023|rsssf:Wanderers:1978|unzs:Hamilton Wanderers:1966-2026|wikipedia:Hamilton Wanderers:1932-2026
 Hargest High School,,,NZL,rsssf:J Hargest HS:1976|unzs:Hargest HS:1976
-Hastings City,Hawke's Bay,Hastings,NZL,unzs:Hastings City:1979|wikipedia:Hastings City:1962
+Hastings City,Hawke's Bay,Hastings,NZL,rsssf:Hastings City:1979|unzs:Hastings City:1979|wikipedia:Hastings City:1962
 Hastings United,Hawke's Bay,Hastings,NZL,rsssf:Hastings Leopard:1969|rsssf:Hastings United:1965|unzs:Hastings United:1965-1974|wikipedia:Hastings Leopard:1969|wikipedia:Hastings United:1925-1965
 Havelock North Wanderers,Hawke's Bay,Havelock North,NZL,rsssf:Havelock NW:2003|rsssf:Havelock North:1981-2002|rsssf:Havelock North Wan:1979-1981|rsssf:Havelock North Wand:1982-2003|rsssf:Havelock North Wanderers:1970-2022|rsssf:Havelock Nth:1987|rsssf:Havelock Nth Wand:1985|rsssf:Havelock Nth Wanderers:1999|unzs:Havelock North W:1980|unzs:Havelock North Wanderers:1970-2026|wikipedia:Havelock North Rangers:2003|wikipedia:Havelock North Wanderers:1970-2026|wikipedia:Havelock North Wanderers AFC:2015
 Hawera,,,NZL,rsssf:Hawera:1999-2009|unzs:Hawera:1989-2009|wikipedia:Hawera:1990
@@ -207,7 +207,7 @@ High School Old Boys,,,NZL,rsssf:HSOB:2013-2014|unzs:High School Old Boys:2013-2
 Hikurangi,Northland,Hikurangi,NZL,wikipedia:Hikurangi:1926
 Hillcrest United,,,NZL,unzs:Hillcrest United:2026|wikipedia:Hillcrest United:2026
 Home Brewers,,,NZL,unzs:Home Brewers:1994
-Hornby United,,,NZL,rsssf:Hornby United:1976-1984|rsssf:Hornby Utd:1983|unzs:Hornby United:1976-1993
+Hornby United,,,NZL,rsssf:Hornby:1985|rsssf:Hornby United:1976-1984|rsssf:Hornby Utd:1983|unzs:Hornby United:1976-1993
 Horowhenua CPFP,,,NZL,rsssf:Horowhenua CFP:1983-1984|rsssf:Horowhenua College:1981|rsssf:Horowhenua College & FP:1983|unzs:Horowhenua CPFP:1981-1989|wikipedia:Horowhenua CPFP:1981-1983
 Hospital,Wellington,Wellington,NZL,wikipedia:Hospital:1923-1940
 Hospital United,,,NZL,rsssf:Hospital United:1977|unzs:Hospital United:1977
@@ -246,7 +246,7 @@ Kapiti Hearts,,,NZL,rsssf:Kapiti Hearts:2000-2001|unzs:Kapiti Hearts:2000-2001|w
 Kaponga,,,NZL,rsssf:Kaponga SC:1999|unzs:Kaponga:1999
 Karori Swifts,Wellington,Wellington,NZL,rsssf:Karori Swifts:1969-1987|rsssf:Swifts:1965-1966|unzs:Karori Swifts:1965-1987|wikipedia:Karori Swifts:1966-1985|wikipedia:Swifts:1924-1940
 Kawerau,Bay of Plenty,Kawerau,NZL,rsssf:Kawerau SC:2015|rsssf:Kawerau Sports Club:2015|unzs:Kawerau SC:2015|wikipedia:Kawerau:1964
-Kawerau Town,,,NZL,rsssf:Kawaerau:1985|rsssf:Kawerau:1976-2018|rsssf:Kawerau Town:1974-1986|unzs:Kawerau Town:1965-2018|wikipedia:Kawerau:2018|wikipedia:Kawerau Town:1986-1993
+Kawerau Town,,,NZL,rsssf:Kawaerau:1985|rsssf:Kawerau:1976-2018|rsssf:Kawerau Town:1965-1986|unzs:Kawerau Town:1965-2018|wikipedia:Kawerau:2018|wikipedia:Kawerau Town:1986-1993
 Kelston Boys High School,,,NZL,rsssf:Kelston BHS:1998|unzs:Kelston BHS:1998|wikipedia:Kelston Boys HS (Auckland):1998
 Kelston West,,,NZL,rsssf:Kelston:1985-1986|rsssf:Kelston West:1974-1984|unzs:Kelston West:1974-1986|wikipedia:Kelston West:1981-1985
 Kempthorne Prosser,Wellington,Wellington,NZL,wikipedia:Kempthorne Prosser:1930
@@ -260,7 +260,7 @@ Lakes FC,,,NZL,rsssf:Lakes FC:2022|unzs:Lakes FC:2022|wikipedia:Lakes Football C
 Lansdowne United,,,NZL,rsssf:Lansdowne United:1967|unzs:Lansdowne United:1967
 Levin,,,NZL,rsssf:Levin:2003-2011|unzs:Levin:2003-2011
 Levin United,,,NZL,rsssf:Levin:1985-2004|rsssf:Levin United:1970-1989|unzs:Levin United:1970-2004|wikipedia:Levin United:1970-1996
-Linton Army,,,NZL,rsssf:Linton Army:1977-1978|unzs:Linton Amry:1977|unzs:Linton Army:1976-1978
+Linton Army,,,NZL,rsssf:Linton Army:1976-1978|unzs:Linton Amry:1977|unzs:Linton Army:1976-1978
 Linwood,Canterbury,Christchurch,NZL,wikipedia:Linwood:1933
 Logan Park,,,NZL,rsssf:Logan Park:1987|unzs:Logan Park:1987
 Lower Hutt,Wellington,Lower Hutt,NZL,wikipedia:Hutt:1928|wikipedia:Lower Hutt:1933
@@ -339,7 +339,7 @@ Napier High School Old Boys,,,NZL,rsssf:Napier HS:1966|rsssf:Napier HSOB:1967|un
 Napier Rovers,Hawke's Bay,Napier,NZL,rsssf:Napier Rovers:1965-1971|unzs:Napier Rovers:1965-1972|wikipedia:Napier Rovers:1961-1971
 Napier Technical,,,NZL,rsssf:Napier Tech:1985-1986|unzs:Napier Technical:1982-1986|wikipedia:Napier Technical:1985
 Nelson Athletic,Nelson,Nelson,NZL,wikipedia:Nelson Athletic:1923-1961
-Nelson City,,,NZL,rsssf:City:1969|rsssf:Nelson City:1975-2009|unzs:Nelson City:1968-2009|wikipedia:Nelson City:1968-2009
+Nelson City,,,NZL,rsssf:City:1969|rsssf:Nelson City:1970-2009|unzs:Nelson City:1968-2009|wikipedia:Nelson City:1968-2009
 Nelson College,,,NZL,rsssf:Nelson College:2013-2014|unzs:Nelson College:2013-2014|wikipedia:Nelson College:2013-2014
 Nelson Metro,,,NZL,rsssf:Nelson Metro:1975-1976|rsssf:Nelson Metropolitan:1976|unzs:Nelson Metro:1975-1976|wikipedia:Nelson Metro:1976
 Nelson Rangers,Nelson,Nelson,NZL,rsssf:Nelson Rangers:1965-1966|rsssf:Rangers:1965|unzs:Nelson Rangers:1965-1967|wikipedia:Nelson Rangers:1959-1967
@@ -354,7 +354,7 @@ New Plymouth Old Boys,Taranaki,New Plymouth,NZL,rsssf:New Plymouth:1986|rsssf:Ne
 New Plymouth Rangers,Taranaki,New Plymouth,NZL,rsssf:N Plymouth Rangers:1995|rsssf:New Plymouth Rangers:1998-2023|unzs:New Plymouth Rangers:1989-2024|wikipedia:New Plymouth Rangers:1994-2024
 New Plymouth United,,,NZL,rsssf:New Plymouth United:1967-1980|rsssf:New Plymouth Utd:1967-1987|rsssf:United:1966|unzs:New Plymouth United:1966-1992|wikipedia:New Plymouth United:1966-1992
 Newlands College,,,NZL,unzs:Newlands College:1991
-Newlands Paparangi,,,NZL,rsssf:Newlands Paparangi:1973-1983|rsssf:Newlands United:1978-1979|rsssf:Newlands-Paparangi:1975-1986|rsssf:Newlands-Paparangi United:1974|unzs:Newlands Paparangi:1972-1990|wikipedia:Newlands Paparangi:1975-1981
+Newlands Paparangi,,,NZL,rsssf:Newlands Paparangi:1973-1983|rsssf:Newlands United:1978-1987|rsssf:Newlands-Paparangi:1975-1986|rsssf:Newlands-Paparangi United:1974|unzs:Newlands Paparangi:1972-1990|wikipedia:Newlands Paparangi:1975-1981
 Ngakawau,Buller,Ngakawau,NZL,wikipedia:Ngakawau:1940
 Ngaruawahia Affco United,,,NZL,rsssf:Ngaruawahia:1977-1985|rsssf:Ngaruawahia AFFCO:1980-1984|rsssf:Ngaruawahia United:1978-1979|unzs:Ngaruawahia Affco United:1977-1985|wikipedia:Ngaruawahia Affco United:1980-1984
 Ngaruawahia United,,,NZL,rsssf:Ngaruawaha United:2019|rsssf:Ngaruawahia:1977-1999|rsssf:Ngaruawahia United:1990-2023|rsssf:Ngaruawahia Utd:2000|rsssf:Ngaruwawahia United:2023|unzs:Ngaruawahia United:1977-2026|unzs:Ngaruwahia United:1990|wikipedia:Ngaruawahia United:1977-2026
@@ -420,7 +420,7 @@ Palmerston North Rangers,Manawatu,Palmerston North,NZL,rsssf:Palmerston Nth Rang
 Palmerston North Thistle,Manawatu,Palmerston North,NZL,rsssf:Palmerston N Thistle:1965-1967|rsssf:Palmerston N. Thistle:1968|rsssf:Palmerston North Thistle:1966-1968|rsssf:Thistle:1965-1967|unzs:Palmerston North Thistle:1965-1968|wikipedia:Palmerston North Thistle:1962-1968
 Palmerston North United,,,NZL,rsssf:Palmerston North United:2025|unzs:Palmerston North United:2024-2026|wikipedia:Palmerston North United:2024-2026
 Papakura,,,NZL,rsssf:Papakura:2002-2006|rsssf:Papakura City:2001|unzs:Papakura:2001-2006|wikipedia:Papakura:2002-2006
-Papakura City,,,NZL,rsssf:Papakura:1971-1976|rsssf:Papakura City:1975-2022|rsssf:Papakura Cty:2021|unzs:Papakura City:1968-2026|wikipedia:Papakura City:1971-2026|wikipedia:Papakura City FC:2015
+Papakura City,,,NZL,rsssf:Papakura:1971-1976|rsssf:Papakura City:1975-2023|rsssf:Papakura Cty:2021|unzs:Papakura City:1968-2026|wikipedia:Papakura City:1971-2026|wikipedia:Papakura City FC:2015
 Papamoa,,,NZL,rsssf:Papamoa:2014-2019|rsssf:Papamoa FC:2022|rsssf:Papamoa Premiers:2021|unzs:Papamoa:1999-2026|wikipedia:Papamoa:2014-2026|wikipedia:Papamoa FC:2026
 Papanui Redwood,,,NZL,rsssf:Papanui Redwood:2002|unzs:Papanui Redwood:2002
 Papanui Suburbs,,,NZL,rsssf:Papanui:1977-1985|rsssf:Papanui Suburbs:1976|rsssf:Papanui-Redwood:1986|unzs:Papanui Suburbs:1976-1986|wikipedia:Papanui Suburbs:1976-1979
@@ -484,12 +484,12 @@ Rotorua Suburbs,,,NZL,rsssf:Rororua Suburbs:1978|rsssf:Rotorua Saburbs:1976|rsss
 Rotorua United,,,NZL,rsssf:Rotorua United:2007-2017|rsssf:Rotorua United AFC:2008|unzs:Rotorua United:2007-2017|wikipedia:Rotorua United:2008-2017
 Rotowaro,Waikato,Rotowaro,NZL,wikipedia:Rotowaro:1925-1948|wikipedia:Rotowaro Tigers:1945-1949
 Rovers (Invercargill),Southland,Invercargill,NZL,wikipedia:Rovers:1961|wikipedia:Rovers (Invercargill):1961
-Roxburgh School,,,NZL,unzs:Roxburgh School:2002
+Roxburgh School,,,NZL,rsssf:Roxburgh School:2002|unzs:Roxburgh School:2002
 Royal George,,,NZL,rsssf:Royal George:1978|unzs:Royal George:1978
 Royal Navy (Auckland),Auckland,Auckland,NZL,rsssf:Navy:1982-2023|unzs:Navy:1982-2023|wikipedia:Navy:1927-2021|wikipedia:Royal Navy:1925|wikipedia:Royal New Zealand Navy:2023
 Royal Oak,,,NZL,rsssf:Royal Oak:1998|unzs:Royal Oak:1998-1999
 Runanga,Westland,Runanga,NZL,wikipedia:Runanga:1933-1950
-Sacred Heart College,,,NZL,unzs:Sacred Heart College:2002
+Sacred Heart College,,,NZL,rsssf:Sacred Heart College:2002|unzs:Sacred Heart College:2002
 Scottish Wanderers (Wellington),Wellington,Wellington,NZL,wikipedia:Scottish Wanderers:1924-1925
 Seacliff,Otago,Seacliff,NZL,unzs:Seacliff:1990-1997|wikipedia:Seacliff:1923-1931
 Seatoun,Wellington,Wellington,NZL,rsssf:Seatoun:1965-2022|rsssf:Seatoun AFC:2023|rsssf:Seatoun FC:2023|unzs:Seatoun:1965-2026|wikipedia:Seatoun:1926-2026|wikipedia:Seatoun AFC:1949-2017
@@ -521,7 +521,7 @@ St Kilda-Mornington,,,NZL,rsssf:St Kilda-Mornington:1970-1971|rsssf:St. Kilda-Mo
 St Patrick's Athletic,,,NZL,unzs:St. Patrick's Athletic:1991|wikipedia:St. Patrick's College (Wellington):1991
 St Patrick's College,,,NZL,unzs:St Patrick's College:1991|unzs:St. Patrick's College:1991
 St Paul's Collegiate,,,NZL,unzs:St Paul's Collegiate:2001
-St Peter's College,,,NZL,rsssf:St Peter's College:2003-2013|rsssf:St Peters College:1998-2004|unzs:St Peter's College:1998-2001|unzs:St. Peter's College:2003-2013|wikipedia:St Peter's College:2013
+St Peter's College,,,NZL,rsssf:St Peter's College:2003-2013|rsssf:St Peters College:1998-2004|rsssf:St. Peter's Coll:2001|unzs:St Peter's College:1998-2001|unzs:St. Peter's College:2003-2013|wikipedia:St Peter's College:2013
 Starr-Town,Waikato,Huntly,NZL,wikipedia:Starr-Town:1936
 Stockton,Buller,Stockton,NZL,wikipedia:Stockton:1949
 Stokes Valley,,,NZL,rsssf:Stokes Valley:1970-2023|rsssf:Stokes Vally:2021|unzs:Stokes Valley:1970-2025|wikipedia:Stokes Valley:1975-2025
@@ -625,8 +625,8 @@ Wellington Olympic,Wellington,Wellington,NZL,rsssf:Olympic:1999|rsssf:Wellington
 Wellington Phoenix Reserves,Wellington,Wellington,NZL,unzs:Wellington Phoenix:2024-2026|wikipedia:Wellington Phoenix Reserves:2024-2026
 Wellington Technical Old Boys,Wellington,Wellington,NZL,wikipedia:Wellington Technical Old Boys:1940
 Wellington Thistle,Wellington,Wellington,NZL,wikipedia:Wellington Thistle:1924-1928
-Wellington United,Wellington,Wellington,NZL,rsssf:Wellington D United:1973-1984|rsssf:Wellington Diamond:1965-1977|rsssf:Wellington Diamond United:1970-1974|rsssf:Wellington Diamond Utd:1969|rsssf:Wellington United:1965-2023|rsssf:Wellington Utd:1985|unzs:Diamond:1965-1967|unzs:Wellington Diamond United:1968-1985|unzs:Wellington United:1965-2026|wikipedia:Diamond (Wellington):1965|wikipedia:Wellington Diamond:1965|wikipedia:Wellington Diamond United:1973-1985|wikipedia:Wellington United:1966-2026
-Wellington WMC,,,NZL,rsssf:Wellington WMC:1969-1986|unzs:Wellington WMC:1969-1988|wikipedia:Wellington WMC:1973-1980
+Wellington United,Wellington,Wellington,NZL,rsssf:Wellington D United:1973-1984|rsssf:Wellington Diamond:1965-1977|rsssf:Wellington Diamond United:1970-1974|rsssf:Wellington Diamond Utd:1969|rsssf:Wellington United:1965-2023|rsssf:Wellington Utd:1985-1987|unzs:Diamond:1965-1967|unzs:Wellington Diamond United:1968-1985|unzs:Wellington United:1965-2026|wikipedia:Diamond (Wellington):1965|wikipedia:Wellington Diamond:1965|wikipedia:Wellington Diamond United:1973-1985|wikipedia:Wellington United:1966-2026
+Wellington WMC,,,NZL,rsssf:Wellington WMC:1969-1987|unzs:Wellington WMC:1969-1988|wikipedia:Wellington WMC:1973-1980
 Wellington YMCA,Wellington,Wellington,NZL,wikipedia:Wellington YMCA:1923-1929|wikipedia:Wellington YMCA A:1924
 Wellington YMCA B,Wellington,Wellington,NZL,wikipedia:Wellington YMCA B:1924
 West Auckland,,,NZL,rsssf:West Auckland:1987-2023|rsssf:West Auckland AFC:2021|rsssf:West Oakland Kiwi True Blues:2021|unzs:West Auckland:1987-2026|wikipedia:West Auckland:1987-2026|wikipedia:West Auckland AFC:2021|wikipedia:West Auckland Kiwi True Blues:2021
@@ -646,23 +646,23 @@ Western Subrubs,,,NZL,rsssf:Western Suburbs:1998|unzs:Western Subrubs:1998|wikip
 Western Suburbs,Wellington,Porirua,NZL,rsssf:Western Suburbs:1965-2025|rsssf:Western Suburbs (asdet):2003|rsssf:Western Suburbs FC:2023|rsssf:Western Suburbs of Wanganui:1967|unzs:Western Suburbs:1965-2026|unzs:Western Suburbs (Well.):1965-1970|wikipedia:Western Suburbs:1961-2026|wikipedia:Western Suburbs (Porirua):2004-2008|wikipedia:Western Suburbs FC:1970-2010|wikipedia:Western Suburbs FC (Porirua):1968-2007|wikipedia:Western Suburbs FC (Wellington):1965-1967
 Western United (Auckland),Auckland,Auckland,NZL,rsssf:Western United:1965-1966|unzs:Western United:1965-1966
 Westlake Boys High School,,,NZL,rsssf:Westkake BHS:1999|rsssf:Westlake BHS:1998-2013|unzs:Westlake BHS:1998-2013|unzs:Westlake Boys HS:2001|wikipedia:Westlake BHS:2006-2013|wikipedia:Westlake Boys High School:2012-2013
-Whakatane High School,,,NZL,unzs:Whakatane HS:2002
-Whakatane Town,Bay of Plenty,Whakatane,NZL,rsssf:Whakatane:1976-1998|rsssf:Whakatane AFC:2002|rsssf:Whakatane Town:1970-2021|unzs:Whakatane Town:1970-2026|wikipedia:Whakatane Town:1964-2026|wikipedia:Whakatane Town AFC:2022
+Whakatane High School,,,NZL,rsssf:Whakatane HS:2002|unzs:Whakatane HS:2002
+Whakatane Town,Bay of Plenty,Whakatane,NZL,rsssf:Whakatane:1976-1998|rsssf:Whakatane AFC:2002|rsssf:Whakatane Town:1970-2022|unzs:Whakatane Town:1970-2026|wikipedia:Whakatane Town:1964-2026|wikipedia:Whakatane Town AFC:2022
 Whakatu,Hawke's Bay,Hastings,NZL,wikipedia:Whakatu:1924
 Whanganui Athletic,Manawatu-Whanganui,Whanganui,NZL,rsssf:Wanganui Athletic:2005-2022|rsssf:Whanganui Athletic:2021-2023|unzs:Wanganui Athletic:2005-2022|unzs:Whanganui Athletic:2023-2026|wikipedia:Wanganui Athletic:1962-2022|wikipedia:Wanganui East Athletic:2005-2006|wikipedia:Whanganui Athletic:2021-2026
 Whangarei,,,NZL,rsssf:FC Whangarei:2000-2005|rsssf:Whangarei:1967-2019|rsssf:Whangarei Marist:2004|unzs:Whangarei:1967-2019|wikipedia:Whangarei:1967-2019
-Whangarei Boys High School,,,NZL,unzs:Whangarei BHS:2002
+Whangarei Boys High School,,,NZL,rsssf:Whangarei BHS:2002|unzs:Whangarei BHS:2002
 Whangarei City,,,NZL,rsssf:Hertz Whangarei:1978-1981|rsssf:Whangarei City:1973-1998|unzs:Whangarei City:1973-1998|wikipedia:Hertz Whangarei City:1978|wikipedia:Whangarei City:1974-1995
 Whangarei High School Old Boys,Northland,Whangarei,NZL,wikipedia:Whangarei HSOB:1964
 Whangarei Old Boys,,,NZL,rsssf:Old Boys:1965|unzs:Whangarei Old Boys:1965
 Whangarei Rovers,,,NZL,rsssf:Rovers:1976|rsssf:Whangarei Rovers:1986|unzs:Whangarei Rovers:1976-1997|wikipedia:Whangarei Rovers:1997
 Whangarei Wanderers,,,NZL,rsssf:Whangarei Wanderers:1980|unzs:Whangarei Wanderers:1980
 Wigram,Canterbury,Christchurch,NZL,wikipedia:Wigram:1949
-Winchester,,,NZL,unzs:Winchester:1970
+Winchester,,,NZL,rsssf:Winchester:1970|unzs:Winchester:1970
 Woodleigh,,,NZL,rsssf:Woodleigh:2006-2007|rsssf:Woodleigh FC:2022|unzs:Woodleigh:2006-2022|wikipedia:Woodleigh (New Plymouth):2006|wikipedia:Woodleigh FC:2022
 Woodleigh Cosmos,,,NZL,rsssf:Woodleigh:1986-2001|rsssf:Woodleigh Cosmos:1983|unzs:Woodleigh Cosmos:1983-2001|wikipedia:Woodleigh Cosmos:2001|wikipedia:Woodleigh Cosmos (New Plymouth):1992-1994
 Woodville,,,NZL,unzs:Woodville:1991
-Woolston,Canterbury,Christchurch,NZL,rsssf:Waterside:1965-1967|rsssf:Wellington WMC:1983|rsssf:Woolston:1979-2005|rsssf:Woolston WMC:1970-2006|unzs:Waterside Canterbury:1965-1968|unzs:Woolston WMC:1969-2006|wikipedia:Waterside Canterbury:1965-1966|wikipedia:Waterside Canterbury (Christchurch):1964|wikipedia:Woolston W.M.C.:1971-1996|wikipedia:Woolston WMC:1975-2005
+Woolston,Canterbury,Christchurch,NZL,rsssf:Waterside:1965-1967|rsssf:Wellington WMC:1983|rsssf:Woolston:1979-2005|rsssf:Woolston WMC:1969-2006|unzs:Waterside Canterbury:1965-1968|unzs:Woolston WMC:1969-2006|wikipedia:Waterside Canterbury:1965-1966|wikipedia:Waterside Canterbury (Christchurch):1964|wikipedia:Woolston W.M.C.:1971-1996|wikipedia:Woolston WMC:1975-2005
 Woolston Technical,,,NZL,rsssf:Woolston Technical:2007-2011|unzs:Woolston Technical:2007-2011|wikipedia:Woolston Technical:2007-2011
 YMCA (Masterton),Wairarapa,Masterton,NZL,wikipedia:YMCA (Masterton):1923
 YMCA Grafton,,,NZL,rsssf:YMCA Grafton:1987|unzs:YMCA Grafton:1987-1993

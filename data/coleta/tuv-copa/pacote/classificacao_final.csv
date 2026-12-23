@@ -1,4 +1,36 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1988,1,Nauti,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1988,2,Manu Laeva,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1990,1,Nauti,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+1990,2,Manu Laeva,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+1998,1,Tofaga,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1998,2,Nauti,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+1999,1,Nauti,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+1999,2,Niutao,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
+2000,1,Lakena United,1,1,0,0,4,0,3,,campeao,calculada (só a final),alcançou: final
+2000,2,Niutao,1,0,0,1,0,4,0,,vice,calculada (só a final),alcançou: final
+2001,1,Lakena United,1,1,0,0,7,0,3,,campeao,calculada (só a final),alcançou: final
+2001,2,Ha'apai United,1,0,0,1,0,7,0,,vice,calculada (só a final),alcançou: final
+2002,1,Lakena United,1,1,0,0,2,0,3,,campeao,calculada (só a final),alcançou: final
+2002,2,Ha'apai United,1,0,0,1,0,2,0,,vice,calculada (só a final),alcançou: final
+2003,1,Nauti,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+2003,2,Manu Laeva,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+2004,1,Lakena United,1,1,0,0,3,0,3,,campeao,calculada (só a final),alcançou: final
+2004,2,Nauti,1,0,0,1,0,3,0,,vice,calculada (só a final),alcançou: final
+2005,1,Tamanuku,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+2005,2,Lakena United,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+2006,1,Tofaga,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+2006,2,Manu Laeva,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+2007,1,Lakena United,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+2007,2,Nauti,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+2008,1,Nauti,1,1,0,0,3,2,3,,campeao,calculada (só a final),alcançou: final
+2008,2,Tofaga,1,0,0,1,2,3,0,,vice,calculada (só a final),alcançou: final
+2009,1,Nauti,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+2009,2,Tofaga,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+2010,1,Tofaga,1,1,0,0,2,0,3,,campeao,calculada (só a final),alcançou: final
+2010,2,Lakena United,1,0,0,1,0,2,0,,vice,calculada (só a final),alcançou: final
+2011,1,Manu Laeva,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+2011,2,Tamanuku,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
 2012,1,Tofaga,5,4,0,1,21,6,12,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2012,2,Nauti,5,3,0,2,9,8,9,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2012,3,Manu Laeva,4,3,0,1,16,9,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -13,6 +45,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,4,Lakena United,3,1,0,2,6,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2013,5,Vaoloa,2,0,1,1,2,4,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2013,6,Tamanuku,2,0,0,2,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2015,1,Tofaga,1,1,0,0,2,1,3,,campeao,calculada (só a final),alcançou: final
+2015,2,Manu Laeva,1,0,0,1,1,2,0,,vice,calculada (só a final),alcançou: final
 2016,1,Manu Laeva,,,,,,,,,campeao,lista de copas da RSSSF,
 2017,1,Nauti,,,,,,,,,campeao,lista de copas da RSSSF,
 2018,1,Manu Laeva,,,,,,,,,campeao,lista de copas da RSSSF,

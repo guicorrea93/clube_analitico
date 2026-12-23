@@ -4,7 +4,7 @@ Gerado por `python coleta/kir-1/importar.py`. Pacote em `data/coleta/kir-1/pacot
 
 ## Resumo
 
-- 17 edições, 431 jogos, 2021 gols, 50 times.
+- 17 edições, 431 jogos, 2028 gols, 50 times.
 - Escopo aprovado pelo Guilherme em 22/12/2026 (docstring de `coleta/kir-1/importar.py`).
 
 ## Fontes
@@ -31,8 +31,8 @@ Gerado por `python coleta/kir-1/importar.py`. Pacote em `data/coleta/kir-1/pacot
 | 2013 | 52 | 198 | Makin | Butaritari | grupos e mata-mata |
 | 2017 | 56 | 266 | Nonouti | Aranuka | grupos e mata-mata |
 | 2019 | 7 | 26 | Betio Town Council | Tarawa Urban Council | grupos e mata-mata (jogos incompletos) |
-| 2023 | 71 | 403 | Betio Town Council | Nonouti | grupos e mata-mata |
-| 2025 | 87 | 336 | DJ Joren Trading | SB Rainbow | grupos e mata-mata |
+| 2023 | 71 | 406 | Betio Town Council | Nonouti | grupos e mata-mata |
+| 2025 | 87 | 340 | DJ Joren Trading | SB Rainbow | grupos e mata-mata |
 
 ## Decisões
 

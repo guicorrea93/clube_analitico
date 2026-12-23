@@ -1,13 +1,13 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 1997-0001,1997,Final,,,,,Kiwi,Vaivase-Tai,,,,,awd,,,,RSSSF,rsssf:samoa97:20,,"abandonado com 3-2, quando um jogador do Vaivase-Tai expulso se recusou a sair de campo; taça dada ao Kiwi"
 1999-0001,1999,1ª fase,,,,,Moata'a,Kiwi,2,0,,,,,,,RSSSF,rsssf:samoa99:87,,
-1999-0002,1999,Quartas de final,,,,,Moata'a,Fa'atoia United,,,,,wo,,,,RSSSF,rsssf:samoa99:91,,vitória do Moata'a sem placar conhecido (a RSSSF diz só quem venceu)
-1999-0003,1999,Quartas de final,,,,,Vaitoloa,Maagao,,,,,wo,,,,RSSSF,rsssf:samoa99:92,,vitória do Maagao sem placar conhecido (a RSSSF diz só quem venceu)
-1999-0004,1999,Quartas de final,,,,,Vaivase-Tai,Sogi,,,,,wo,,,,RSSSF,rsssf:samoa99:93,,vitória do Vaivase-Tai sem placar conhecido (a RSSSF diz só quem venceu)
-1999-0005,1999,Quartas de final,,,,,Togafuafua,Moaula United,,,,,wo,,,,RSSSF,rsssf:samoa99:94,,vitória do Moaula United sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0002,1999,Quartas de final,,,,,Moata'a,Fa'atoia United,,,,,vit_m,,,,RSSSF,rsssf:samoa99:91,,vitória do Moata'a sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0003,1999,Quartas de final,,,,,Vaitoloa,Maagao,,,,,vit_v,,,,RSSSF,rsssf:samoa99:92,,vitória do Maagao sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0004,1999,Quartas de final,,,,,Vaivase-Tai,Sogi,,,,,vit_m,,,,RSSSF,rsssf:samoa99:93,,vitória do Vaivase-Tai sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0005,1999,Quartas de final,,,,,Togafuafua,Moaula United,,,,,vit_v,,,,RSSSF,rsssf:samoa99:94,,vitória do Moaula United sem placar conhecido (a RSSSF diz só quem venceu)
 1999-0006,1999,Semifinal,,,,,Moata'a,Maagao,4,2,,,,,,,RSSSF,rsssf:samoa99:97,,
 1999-0007,1999,Semifinal,,,,,Moaula United,Vaivase-Tai,,,,,awd,,,,RSSSF,rsssf:samoa99:98,,"abandonado com 2-0 para o Moaula, que foi à final (""abad at 2-0, Mouala qualified"")"
-1999-0008,1999,Final,,,1999-12-08,,Moata'a,Moaula United,,,,,wo,,,,RSSSF,rsssf:samoa99:101,,vitória do Moaula United sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0008,1999,Final,,,1999-12-08,,Moata'a,Moaula United,,,,,vit_v,,,,RSSSF,rsssf:samoa99:101,,vitória do Moaula United sem placar conhecido (a RSSSF diz só quem venceu)
 2005-0001,2005,1ª fase,,,2005-04-18,,Adidas,Kiwi,1,3,,,,,,,RSSSF,rsssf:samoa05:105,,
 2005-0002,2005,1ª fase,,,2005-04-18,,Mynas Aele,Central United (Samoa),0,14,,,,,,,RSSSF,rsssf:samoa05:106,,
 2005-0003,2005,1ª fase,,,2005-04-18,,Vaitoloa,Sinamoga,1,2,,,,,,,RSSSF,rsssf:samoa05:107,,

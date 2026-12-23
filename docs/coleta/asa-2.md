@@ -37,7 +37,7 @@ Gerado por `python coleta/asa-2/importar.py`. Pacote em `data/coleta/asa-2/pacot
 - 2015: Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados); em 2016 as duas divisões viraram uma liga só (FFAS National League), com os clubes da Divisão 2 marcados [P] pela RSSSF.
 - 2014: faltam as rodadas 7 a 9 ("Rounds 7-9 not available"); a tabela final só com os números dos 3 primeiros.
 - 2015: a RSSSF só tem as rodadas 1 a 4 e um jogo de 07/11; a classificação final só com os pontos dos 2 primeiros.
-- "bt"/"lt" (só o vencedor) = W.O. sem gols (`wo`); o "Shield"/"Cup Match" (troféu de desafio dentro da liga) sai da nota, como na asa-1.
+- "bt"/"lt" (só o vencedor) = vitória sem placar (`vit_m`/`vit_v`); o "Shield"/"Cup Match" (troféu de desafio dentro da liga) sai da nota, como na asa-1.
 
 ## Correções
 

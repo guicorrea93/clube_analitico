@@ -133,14 +133,15 @@ def main() -> None:
             n += 1
             nomes[j.mandante_ex][f"rsssf:{j.mandante}"].append(ano)
             nomes[j.visitante_ex][f"rsssf:{j.visitante}"].append(ano)
-            esp = {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "n/p": "n/p"}.get(j.especial, "")
+            esp = {"wo_m": "wo", "wo_v": "wo", "vit_m": "vit_m", "vit_v": "vit_v", "awd": "awd", "abd": "abd", "n/p": "n/p"}.get(j.especial, "")
             obs = []
-            if j.especial in ("wo_m", "wo_v"):
-                venc = j.mandante_ex if j.especial == "wo_m" else j.visitante_ex
-                obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)")
+            if j.especial in rsssf_oce.COM_VENCEDOR:
+                venc = j.mandante_ex if j.especial[-1] == "m" else j.visitante_ex
+                obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)" if esp != "wo" else f"W.O. a favor do {venc}")
             if (ma := re.search(r"awarded (\d)-(\d)", j.nota)):
                 j.gm, j.gv = int(ma[1]), int(ma[2])
                 esp = "awd"
+                obs = [o for o in obs if not o.startswith("W.O. a favor")]
                 quem = re.search(r"([A-Z][^,]*?) forfeited", j.nota)
                 obs.append(f"W.O.: o {clube(quem[1], ano) if quem else '?'} não compareceu; placar dado {ma[1]}-{ma[2]}")
             if "drw" in j.nota:
@@ -188,7 +189,7 @@ def main() -> None:
             formato = "dois grupos e final (jogos incompletos: só a final)"
             if n:
                 fa_l[-1] = [ano, 1, "Final", "mata_mata", "", "jogo_unico", "a final entre os vencedores dos dois grupos"]
-        ed_l.append([ano, ano, ano, NOMES_EDICAO.get(ano, f"A-Division {ano}"), n_cl, 3 if n_cl else "", "", "", formato,
+        ed_l.append([ano, ano, ano, NOMES_EDICAO.get(ano, f"A-Division {ano}"), n_cl, 3 if n_cl else "", "", "", rsssf_oce.formato_incompleto(formato),
                      camp, vice, "", "RSSSF", OBS.get(ano, ""), ""])
         co_l.append([ano, n, "", 1 if tab else 0, 0, gols, 0, f"campeão {camp} (RSSSF: {lista[ano]})"])
         resumo.append((ano, n, gols, camp, vice or "-", formato))

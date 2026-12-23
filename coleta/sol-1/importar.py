@@ -213,7 +213,9 @@ def placar_oficial(j) -> tuple:
         gm = gv = None
         esp = "n/p"
     elif j.gm_of is not None and (j.gm_of, j.gv_of) != (j.gm, j.gv):
-        obs.append(f"placar em campo {j.gm}-{j.gv}" if j.gm is not None else "jogo não disputado: placar dado pela federação")
+        # o placar de campo pode estar na nota: "[awarded 0-3; originally 3-1, ...]" (revisão de 23/12, RC5-139)
+        campo = (j.gm, j.gv) if j.gm is not None else             next(((int(x[1]), int(x[2])) for x in [re.search(r"(?:originally|abandoned at)\s+(\d{1,2})-(\d{1,2})", j.nota or "")] if x), None)
+        obs.append(f"placar em campo {campo[0]}-{campo[1]}" if campo else "jogo não disputado: placar dado pela federação")
         gm, gv, esp = j.gm_of, j.gv_of, "awd"
     elif j.especial == "abd":
         obs.append(f"abandonado{f' com {j.gm}-{j.gv}' if j.gm is not None else ''}; não vale na tabela")
@@ -290,8 +292,8 @@ def gravar(eds: list[dict]) -> None:
         for n, j in enumerate(jogos, 1):
             pid = f"{tid(e.temporada)}-{n:04d}"
             gm, gv, esp, obs = placar_oficial(j)
-            if j.nota and not re.fullmatch(r"\s*(at |aet|\d)", j.nota) and not esp:
-                obs.append(j.nota)
+            if j.nota and not re.fullmatch(r"\s*(at |aet|\d)", j.nota) and (not esp or esp == "awd"):
+                obs.append(j.nota)   # no "awd", a nota da página diz o motivo (revisão de 23/12, RC5-139)
             if j.correcao:
                 obs.append(f"corrigido: {j.correcao}")
             sep = autores.gols(j.gols_texto, j.gm, j.gv, j.pagina) if j.gols_texto and not esp else None

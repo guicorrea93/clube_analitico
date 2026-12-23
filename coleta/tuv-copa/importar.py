@@ -165,10 +165,11 @@ def ler_pagina(ano: int) -> tuple[list[dict], list, list[str]]:
             assert GRUPOS_2018[v] == d["grupo"], (m, v)
         if j.prorrogacao:
             d["obs"].append("depois da prorrogação")
-        if j.especial in ("wo_m", "wo_v"):
-            d["esp"] = "wo"
-            d["venc"] = m if j.especial == "wo_m" else v
-            d["obs"].append(f"vitória do {d['venc']} sem placar conhecido (a RSSSF diz só quem venceu)")
+        if j.especial in rsssf_oce.COM_VENCEDOR:
+            d["esp"] = j.especial if j.especial in rsssf_oce.VITORIA else "wo"
+            d["venc"] = m if j.especial[-1] == "m" else v
+            d["obs"].append(f"vitória do {d['venc']} sem placar conhecido (a RSSSF diz só quem venceu)" if d["esp"] != "wo"
+                            else f"W.O. a favor do {d['venc']}")
         elif j.especial == "awd":
             ma = re.search(r"awarded (\d+)-(\d+), (\S.*?) defaulted", j.nota)
             d["gm"], d["gv"], d["esp"] = int(ma[1]), int(ma[2]), "awd"
@@ -319,7 +320,7 @@ def main() -> None:
             formato = FORMATO.get(ano, "grupos e mata-mata, a partir de: fase de grupos")
         obs = OBS.get(ano, SO_LISTA if ordem == [FI] else "")
         ed_l.append([ano, ano, ano, NOMES_EDICAO.get(ano, f"Independence Cup {ano}"), NUM_CLUBES.get(ano, len(s_all) if GR in ordem else ""),
-                     3 if GR in ordem else "", formato, camp, vice, "", "RSSSF", obs, ""])
+                     3 if GR in ordem else "", rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF", obs, ""])
         co_l.append([ano, len(jogos), "", conf, div, gols, 0, f"sem resultado na RSSSF: {len(sem)} jogos" if sem else ""])
         resumo.append((ano, len(jogos), gols, camp, vice or "-", formato))
     # 2020: artilheiros da Divisão A ("Topscorers: 5 Kelesoma (Nanumaga) and Nathan (Funafuti)")
@@ -345,6 +346,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, REGIAO[c], "Funafuti", "TUV", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     nossos = ", ".join(f"{c} {n}" for c, n in sorted(titulos.items(), key=lambda t: (-t[1], t[0])))
     comp = {"slug": SLUG, "nome": "Independence Cup de Tuvalu", "nome_curto": "Independence Cup", "tipo": "copa", "nivel": None,
             "pais": "TUV", "pais_nome": "Tuvalu", "regiao": None, "confederacao": "OFC", "rotulo_painel": "Independence Cup",

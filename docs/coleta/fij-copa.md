@@ -68,7 +68,7 @@ Gerado por `python coleta/fij-copa/importar.py`. Pacote em `data/coleta/fij-copa
 - 2011: a RSSSF não tem o resultado de 3 jogos do grupo 2; as tabelas são "based on known results".
 - 2013: a RSSSF não tem o resultado de Nadroga x Labasa; a final foi em 11 de julho, semanas depois das semifinais.
 - 2020: em Suva e Labasa, em novembro e dezembro (a temporada atrasou pela covid); sem disputa de 3º lugar.
-- Jogos em que a RSSSF diz só quem venceu ("bt", "lt") entram como W.O. sem gols, com a observação; o empate sem placar ("drw") entra como "emp".
+- Jogos em que a RSSSF diz só quem venceu ("bt", "lt") entram como vitória sem placar (`vit_m`/`vit_v`), com a observação; o empate sem placar ("drw") entra como "emp".
 - Grafias erradas da RSSSF: "Nvua" = Navua, "Suwa" = Suva, "Drekati" = Dreketi, "Rew" = Rewa, "Nadi?" = Nadi.
 - 2003: as duas tabelas da página se chamam "Pool A"; a segunda vira grupo B.
 

@@ -24,6 +24,8 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.formato_incompleto
+import rsssf_oce  # noqa: E402
 RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI))
 import clubes_copa as C  # noqa: E402
@@ -96,7 +98,8 @@ def resolver(j: L.Jogo) -> None:
     if (mr := re.match(r"^(\d+)-(\d+)$", j.res)):
         j.gm, j.gv = int(mr[1]), int(mr[2])
     elif j.res in ("bt", "lt", "w/o", "o/w"):
-        j.especial = "wo"
+        # "bt"/"lt" = vitória sem placar conhecido (código próprio desde a revisão de 23/12, NCLC-004); "w/o" = W.O.
+        j.especial = "wo" if j.res in ("w/o", "o/w") else "vit_m" if j.res == "bt" else "vit_v"
         j.vencedor = j.mandante if j.res in ("bt", "w/o") else j.visitante
         if j.res in ("bt", "lt"):
             j.obs.append(f"vitória do {j.vencedor} sem placar conhecido (a RSSSF diz só quem venceu)")
@@ -284,7 +287,7 @@ def main() -> None:
         if ano in L.TRECHOS and ano != 2010:
             obs.append("só a fase nacional; as eliminatórias das províncias ficam de fora")
         n_clubes = len(s) if ano in L.TRECHOS and ano != 2010 else ""
-        ed_l.append([temp, ano - 1 if ano in CRUZADAS else ano, ano, f"Coupe de Calédonie {temp}", n_clubes, "", formato,
+        ed_l.append([temp, ano - 1 if ano in CRUZADAS else ano, ano, f"Coupe de Calédonie {temp}", n_clubes, "", rsssf_oce.formato_incompleto(formato),
                      camp, vice, "", "RSSSF + Wikipédia (en, fr)", "; ".join(obs), ""])
         fin_txt = "; ".join(f"{j.mandante} {j.gm if j.gm is not None else '?'}-{j.gv if j.gv is not None else '?'} {j.visitante}"
                             for j in fin) if fin else "sem final"
@@ -311,6 +314,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, regiao, cidade, "NCL", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     comp = {"slug": SLUG, "nome": "Coupe de Calédonie", "nome_curto": "Coupe de Calédonie", "tipo": "copa", "nivel": None,
             "pais": "NCL", "pais_nome": "Nova Caledônia", "regiao": None, "confederacao": "OFC",
             "rotulo_painel": "Coupe de Calédonie", "menu_painel": "Nova Caledônia · Coupe de Calédonie",
@@ -344,7 +349,7 @@ def relatorio(resumo: list, sem_res: list[str], difs: list[str], n_clubes: int, 
            "## Edição a edição", "", "| Temporada | Jogos | Gols | Campeão | Vice | Formato |", "|---|---|---|---|---|---|"]
     out += [f"| {t} | {n} | {g} | {c} | {v} | {fm} |" for t, n, g, c, v, fm, _ in resumo]
     out += ["", "## Decisões", "", *[f"- {a}: {t}." for a, t in OBS.items() if t],
-            "- Jogos em que a RSSSF diz só quem venceu (\"bt\", \"lt\", \"w/o\") entram como W.O. sem gols, com a observação; "
+            "- Jogos em que a RSSSF diz só quem venceu (\"bt\", \"lt\") entram como vitória sem placar (`vit_m`/`vit_v`); \"w/o\" como W.O. sem gols, com a observação; "
             "\"awarded 3-0\" entra como \"awd\" com o placar dado; jogo abandonado e repetido: os dois, o primeiro como \"abd\".",
             "- Clubes: os da ncl-1 com os mesmos nomes; os outros em `coleta/ncl-copa/clubes_copa.py` (EXTRA), com as "
             "separações explicadas na docstring (AC Thio x Thio Sport, CS Traput x JS Traput, AS Wet x AS Wetr, US Yaté x UAC "

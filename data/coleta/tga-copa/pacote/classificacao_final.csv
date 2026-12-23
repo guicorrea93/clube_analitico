@@ -1,4 +1,24 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1981,1,Ngele'ia,,,,,,,,,campeao,só o campeão (lista de campeões),
+1982,1,Ngele'ia,,,,,,,,,campeao,só o campeão (lista de campeões),
+1983,1,Ngele'ia,,,,,,,,,campeao,só o campeão (lista de campeões),
+1984,1,Veitongo,,,,,,,,,campeao,só o campeão (lista de campeões),
+1985,1,Ngele'ia,1,1,0,0,,,3,,campeao,calculada (só a final),alcançou: final
+1985,2,Houmakelikao,1,0,0,1,,,0,,vice,calculada (só a final),alcançou: final
+1986,1,Ngele'ia,,,,,,,,,campeao,só o campeão (lista de campeões),
+1987,1,Ngele'ia,,,,,,,,,campeao,só o campeão (lista de campeões),
+1988,1,Ngele'ia,1,1,0,0,,,3,,campeao,calculada (só a final),alcançou: final
+1988,2,Navutoka,1,0,0,1,,,0,,vice,calculada (só a final),alcançou: final
+1989,1,Navutoka,,,,,,,,,campeao,só o campeão (lista de campeões),
+1994,1,Navutoka,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+1994,2,Ngele'ia,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
+1998,1,Veitongo,1,1,0,0,5,2,3,,campeao,calculada (só a final),alcançou: final
+1998,2,Halapili,1,0,0,1,2,5,0,,vice,calculada (só a final),alcançou: final
+1999,1,Lotoha'apai United,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+1999,2,Navutoka,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
+2002,1,Ngele'ia,1,1,0,0,,,3,,campeao,calculada (só a final),alcançou: final
+2002,2,Ma'ufanga,1,0,0,1,,,0,,vice,calculada (só a final),alcançou: final
+2003,1,Ngele'ia,,,,,,,,,campeao,só o campeão (lista de campeões),
 2011,1,Marist (Tonga),3,3,0,0,19,5,9,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2011,2,Lotoha'apai United,3,2,0,1,22,6,6,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2011,3,Ngele'ia,2,1,0,1,15,2,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -35,3 +55,5 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020,20,Halatahi,1,0,0,1,0,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2020,21,'Ahau,2,0,0,2,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2020,22,Fua'amotu,2,0,0,2,0,18,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2024/25,1,Nukuhetulu,1,0,1,0,1,1,1,,campeao,calculada (só a final),alcançou: final
+2024/25,2,Lavengatonga,1,0,1,0,1,1,1,,vice,calculada (só a final),alcançou: final

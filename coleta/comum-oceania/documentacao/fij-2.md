@@ -276,6 +276,14 @@ Regras em `coleta/fij-2/clubes_fij.py` (docstring abaixo; os nomes de cada fonte
 - 2026: 5 linhas da tabela não fecham com os jogos da plataforma da federação (ficam os placares dos jogos); 2018 só com o campeão (Nasinu, "Promoted"); 2021 com campeão sem final.
 - Os artilheiros das zonas da plataforma (2019-2026) não entraram.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-2.md`):
+
+- FIJ2-003 (baixa) A 2018 (playoff) — 2018: Fiji Village de 13/08/2018: o playoff foi um triangular em ida e volta entre Nasinu, Lami e Savusavu; Nasinu 1-0 Savusavu (Ganilau Park) e Nasinu 1-0 Lami. Fiji Village de 21/08/2018: 'a draw or a win sends Nasinu into t
+- FIJ2-004 (baixa) B acesso — 2021: RSSSF fiji2021: 'Nasinu were promoted as the top level was extended to 10 clubs for 2022'; o Nasinu está na fij-1 de 2022. | SUGESTÃO: deixar como está (D-31: edição sem final tem só o campeão) e só citar o Nasinu na obs
+- FIJ2-006 (baixa) C texto do W.O. — 2019, 2025: Só a tabela conta 3-0; a plataforma (2025) e a matriz da Wikipédia (2019) dão o placar de campo sem nota. Em 2019 pode ser também erro de digitação da matriz. | SUGESTÃO: 'placar da tabela oficial (3-0), motivo não publi
+- FIJ2-010 (baixa) C data com '?' — 2023: RSSSF fiji2023: 'Round 5 [Jun 24?]', com o '?'. A rodada 4 também é de 24/06, sem '?'. | SUGESTÃO: deixar a data vazia, com 'RSSSF: [Jun 24?]' na observação, como nos jogos de 1999 ('Sep ?'); fonte: fiji2023; mexer em: o
+- FIJ2-011 (baixa) D artilheiros — 2020, 2024, 2026: A lista de artilheiros das zonas da plataforma e a Wikipédia en fecham em 2026: Henry Rabuka (Dreketi), Lisala Bonatoba (Seaqaqa), Ratu Dau (Tavua) e Sahil Naresh (Lami), 6 gols cada ('Play-off goals don't count'). A Wik
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/fij-2/`:

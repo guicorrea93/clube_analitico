@@ -126,6 +126,10 @@ Regras em `coleta/sol-copa/clubes_sol.py` (docstring abaixo; os nomes de cada fo
 - Só 2011 e 2012: a única copa nacional de clubes das Ilhas Salomão (fora a Solomon Cup, de seleções provinciais).
 - Sem autores dos gols, cartões e público; os clubes e a identidade deles são os da sol-1 (coleta/sol-1/clubes_sol.py).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sol-copa.md`):
+
+- SOLC-001 (baixa) A quartas (ida e volta) — 2012: RSSSF solom2012 (linhas 41 e 49): 1-4 e 0-3; o KOSSA passou pelos gols fora (4 x 3 fora de casa), o mesmo critério deduzido em 2011 | SUGESTÃO: observação no jogo de volta "1-4 e 0-3 (4-4): o KOSSA passou pelos gols fora
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/sol-copa/`:

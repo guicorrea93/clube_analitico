@@ -35,7 +35,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,2,Tarawa Urban Council,8,7,0,1,37,11,21,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2006,3,Tarawa Urban Council 2,9,8,0,1,50,13,24,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2006,4,Butaritari,8,5,1,2,20,12,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
-2006,5,Makin,8,5,0,3,37,15,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006,5,Makin,8,6,0,2,37,15,18,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,6,Abemama,7,4,0,3,23,25,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,7,Aranuka,7,3,1,3,24,25,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,8,North Tarawa,6,2,2,2,10,10,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
@@ -93,7 +93,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017,1,Nonouti,8,7,1,0,29,7,22,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2017,2,Aranuka,8,6,1,1,19,6,19,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2017,3,Butaritari,8,5,1,2,31,14,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
-2017,4,Abemama,8,4,1,3,19,8,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2017,4,Abemama,8,5,1,2,19,8,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2017,5,Banaba,6,4,1,1,21,12,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2017,6,Marakei,6,3,1,2,17,13,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2017,7,North Tarawa,6,2,2,2,18,11,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
@@ -123,8 +123,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023,3,Tarawa Urban Council,9,8,0,1,38,11,24,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2023,4,Marakei,9,5,0,4,28,25,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2023,5,Butaritari,7,5,1,1,34,12,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-2023,6,Abemama,7,4,0,3,20,20,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-2023,7,Maiana,7,3,1,3,18,13,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,6,Maiana,7,4,1,2,21,13,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2023,7,Abemama,7,4,0,3,20,20,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2023,8,Tamana,7,3,0,4,24,20,9,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2023,9,Makin,5,3,1,1,18,7,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2023,10,Aranuka,5,3,1,1,17,8,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
@@ -139,7 +139,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023,19,Tabiteuea South,5,1,0,4,6,23,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2023,20,Tabuaeran,5,1,0,4,9,28,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2023,21,Teraina,4,0,1,3,4,16,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2023,22,Kiritimati,5,0,0,5,8,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2023,22,Kiritimati,5,0,0,5,8,18,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2023,23,Kuria,5,0,0,5,6,27,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2025,1,DJ Joren Trading,10,8,2,0,33,11,26,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2025,2,SB Rainbow,9,8,0,1,37,6,24,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
@@ -157,13 +157,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025,14,St. Rabaere,6,2,2,2,11,10,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,15,Kabangaki,7,2,1,4,10,17,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,16,Liema,6,2,0,4,5,8,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
-2025,17,Tarawa Urban Council,6,1,2,3,13,11,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,18,Development of Kiribati,6,1,2,3,14,13,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,19,St. John,6,1,2,3,8,12,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,20,Eita Boys,6,1,1,4,8,16,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,21,SB II,5,1,0,4,1,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,22,Bairiki,6,1,0,5,8,30,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,23,M&A Enterprise,6,0,1,5,1,31,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,24,Nooto,5,0,0,5,3,11,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,25,Kawai ae Boou,5,0,0,5,5,15,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,26,Tarawaitea,5,0,0,5,1,23,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,17,SB II,5,2,0,3,3,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,18,Tarawa Urban Council,6,1,2,3,13,11,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,19,Development of Kiribati,6,1,2,3,14,13,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,20,St. John,6,1,2,3,8,12,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,21,Eita Boys,6,1,1,4,8,16,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,22,Kawai ae Boou,5,1,0,4,7,15,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,23,Bairiki,6,1,0,5,8,30,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,24,M&A Enterprise,6,0,1,5,1,31,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,25,Nooto,5,0,0,5,3,13,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,26,Tarawaitea,5,0,0,5,1,25,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos

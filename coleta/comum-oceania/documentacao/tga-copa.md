@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 18, de 1981 a 2024/25; 8 sem jogos.
 - **Jogos:** 55 (47 com placar); **gols:** 292; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 32; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 2 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 5dd5645e.
 - **Observação da competição:** As copas de clubes da federação de Tonga (clubes de Tongatapu), pela lista de copas da RSSSF: Tonga Chronicle Cup (anos 1980), Coca-Cola Trophy (1994), Knock-Out Competition (2002), TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25). Quase só campeões e finais.
 
@@ -90,8 +90,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1989: só o campeão
 - 1994 a 2002: só a final
 - 2003: só o campeão
-- 2009: mata-mata, a partir de: 1ª fase (jogos incompletos)
-- 2011 a 2020: grupos e mata-mata, a partir de: fase de grupos (jogos incompletos)
+- 2009: jogos incompletos: mata-mata, a partir de: 1ª fase
+- 2011 a 2020: jogos incompletos: grupos e mata-mata, a partir de: fase de grupos
 - 2024/25: só a final
 
 **Fases e grupos de cada edição com mais de uma fase:**
@@ -101,7 +101,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 2 edições
+- calculada: 9 edições
+- só o campeão: 8 edições
 
 **Observações das edições:**
 
@@ -188,6 +189,14 @@ Regras em `coleta/tga-copa/clubes_tga.py` (docstring abaixo; os nomes de cada fo
 
 - A série de copas de clubes de Tonga (Tongatapu) pela lista de copas da RSSSF: Tonga Chronicle Cup (anos 1980), Coca-Cola Trophy (1994), Knock-Out Competition (2002), TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25); 1989 e 1999 pelas páginas do ano (a lista diz "not known"); 2009 sem campeão (D-31).
 - Quase só campeões e finais; 2020 com a 1ª e a 11ª rodadas dos grupos e o mata-mata. Clubes da tga-1 e 11 que só jogam a copa. A Friendly Islands Biscuit Cup (1971-72) fica para a fase 4.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tga-copa.md`):
+
+- TGAC-001 (media) C oitavas (vencedor nos pênaltis) — 2020: RSSSF tonga2020: "Lotoha'apai drw Nukuhetulu [5-4 pen]", mas depois "Navutoka 1-0 Nukuhetulu" (quartas), "Ha'amoko 1-2 Nukuhetulu" (semifinal de 5º-8º) e "Fifth Place Match: Folaha - Nukuhetulu": três linhas dizem que qu
+- TGAC-002 (media) C placar da final (pênaltis?) — 2011: TFA (tongafootball.to/archives-285, "Marist Men and Toa Girls Claims Cup"), pelo trecho que a busca mostra: "Maufanga Club, Marist, proved too good at the penalty shoot out, ending Lotohaapai's winning streak", com o 4-3
+- TGAC-003 (baixa) C data (final) — 1988: RSSSF tonga88: "1988 Tonga Chronicle Cup / Final /  6- 8-1988 Ngele'ia 3-3 Navutoka": a data está na linha (dd-mm-aaaa); o leitor só lê "[Mon d]" e o TROCA da linha 20 a tira | SUGESTÃO: data 1988-08-06; fonte: https://w
+- TGAC-004 (baixa) C W.O. (texto) — 1985; 2002: RSSSF tonga85 "Ngele'ia bt Houmakelikao" e tonga02 "Final [Oct 26] Ngele'ia bt Ma'ufanga": vitória sem placar conhecido, jogo disputado (o "w/o" de 2009, Ha'amoko United 2 x Longoteme, é W.O. de verdade e está certo) | S
+- TGAC-005 (baixa) B classificação (edições só com o campeão) — 1981-1984; 1986; 1987; 1989; 2003: regra que o roteiro dá para a Oceania (D-31): edição só com o campeão = uma linha; a tuv-copa faz assim | SUGESTÃO: uma linha (o campeão) nessas 8 edições; fonte: data/coleta/tuv-copa/pacote/classificacao_final.csv; mexe
 
 ## 10. Arquivos e comandos
 

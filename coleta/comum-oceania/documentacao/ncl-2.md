@@ -260,6 +260,14 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone (o OC Hmeleck de Lifou e o de Nouméa estão separados; conferido em 23/12: a ncl-copa está certa).
 - Tabelas só com o topo em 2003/04-2007/08; a tabela da PH Sud de 2026 é de 01/12/2026.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-2.md`):
+
+- NCL2-001 (media) E identidade — 2002/03-2010, 2013-2026: O AS Wetr da Super Ligue é da Grande Terre, não de Lifou: (1) newcal2013, a tabela marca '[Lifou]' só no SC Ne Drehu e no AS Qanono, e o Qanono (8º) cai como 'the worst club from Lifou', enquanto o AS Wetr (9º) fica; (2)
+- NCL2-002 (media) C clube nas duas divisões — 2007/08: O Thio Sport jogou a Division d'Honneur de 2007/08 (ncl-1: 6º, grupo do rebaixamento; newcal08 linhas 82 e 282). Não está na tabela nem em outro jogo da PH Sud. A própria RSSSF marca o jogo com '[?]'. Não é jogo da PH (p
+- NCL2-003 (baixa) C vitória sem placar — 2002-2010: Mesmo defeito do CIV1-014 e do LCA1-007: 'bt' na RSSSF é 'beat', vitória de placar desconhecido, não ausência. Os W.O. de verdade ('forfait', 'dns', 'awarded') já estão separados ('awd' ou 'W.O.: vitória sem placar; RSSS
+- NCL2-004 (baixa) E identidade — 2026: A mesma página (newcal2026) escreve 'CS Nengone' na copa (Trio Sport 3-2 CS Nengone, 17/05) e 'ES Nengone' na PH Maré; nenhuma fonte diz que são o mesmo clube. Há também a 'Entente Sportive de Maré' (newcal2009, 3º nível
+- NCL2-005 (baixa) E identidade — 2008/09-2010: Há um só Thuahaïck por ano nas páginas: 'SC Thuahaick' (newcal04), 'Thuahaick SC (D2)' (newcal05), 'Thuahaïck (D1)' e 'Thuahaick FC (D1)' (newcal06), 'Thuahaïck' (newcal07), 'FC Thuahaick' (newcal08), 'FC Thuahaïck' (new
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/ncl-2/`:

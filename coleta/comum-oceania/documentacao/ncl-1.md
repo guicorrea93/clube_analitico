@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 76, de 1950 a 2026; 40 sem jogos.
-- **Jogos:** 2473 (2467 com placar); **gols:** 9960; **gols com autor:** 188 (2%); **cartões:** 0.
+- **Jogos:** 2473 (2468 com placar); **gols:** 9963; **gols com autor:** 188 (2%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 296 linhas.
 - **No banco:** sim; **último commit do pacote:** 1f28933d.
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 17 | 59% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 740 | 100% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
+| 2000s | 11 | 740 | 99% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
 | 2010s | 10 | 1142 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 564 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 

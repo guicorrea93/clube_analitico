@@ -4,10 +4,10 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 
 ## Resumo
 
-- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8360 jogos, 36782 gols, 4501 com autor.
+- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8361 jogos, 36721 gols, 4501 com autor.
   - parte 1 (1923-1964): 37 edições, 577 jogos, 2808 gols, 1763 com autor;
-  - parte 2 (1965-1997): 33 edições, 4190 jogos, 17593 gols, 152 com autor;
-  - parte 3 (1998-2026): 28 edições, 3593 jogos, 16381 gols, 2586 com autor;
+  - parte 2 (1965-1997): 33 edições, 4190 jogos, 17553 gols, 152 com autor;
+  - parte 3 (1998-2026): 28 edições, 3594 jogos, 16360 gols, 2586 com autor;
 - Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 sem campeão (D-31); escanteios e cara ou coroa = empate com quem passou na observação; jogos repetidos separados.
 - Clubes: o critério da nzl-1 (troca de nome = um clube; fusão = outro); os que estão na nzl-1 com o nome de lá; o link da Wikipédia não decide (docstring de `coleta/nzl-copa/clubes_copa.py`).
 
@@ -138,7 +138,7 @@ Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RS
 - 2026, 2ª fase: Ferrymead Bays 2-1 Western AFC (placar 2-1 da Wikipédia; o Ultimate NZ Soccer dá 3-0)
 - 2026, 3ª fase: Tawa 1-4 Stop Out (placar 1-4 da Wikipédia; o Ultimate NZ Soccer dá 1-3)
 
-Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ Soccer (150; em geral seleções provinciais e outros torneios da página, patrocinadores e abreviações): esses jogos só ficam sem a segunda fonte.
+Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ Soccer (151; em geral seleções provinciais e outros torneios da página, patrocinadores e abreviações): esses jogos só ficam sem a segunda fonte.
 
 
 ## Edição a edição
@@ -182,29 +182,29 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1962 | 24 | 110 | 66 | 2ª fase, 3ª fase, Oitavas de final, Quartas de final, Semifinal, Final | Hamilton Technical Old Boys | Northern AFC | final e semifinais iguais nas fontes |
 | 1963 | 22 | 127 | 40 | 1ª fase, 2ª fase, Fase de 32, Oitavas de final, Quartas de final, Semifinal, Final | North Shore United | Nomads United | final e semifinais iguais nas fontes |
 | 1964 | 53 | 299 | 217 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Roskill | Dunedin Technical | divergência explicada |
-| 1965 | 105 | 590 | 5 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Eastern Suburbs | St Kilda | final e semifinais iguais nas fontes |
+| 1965 | 105 | 588 | 5 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Eastern Suburbs | St Kilda | final e semifinais iguais nas fontes |
 | 1966 | 92 | 432 | 1 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Miramar Rangers | Western AFC | final e semifinais iguais nas fontes |
-| 1967 | 94 | 456 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Christchurch City AFC | final e semifinais iguais nas fontes |
+| 1967 | 94 | 454 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Christchurch City AFC | final e semifinais iguais nas fontes |
 | 1968 | 91 | 415 | 2 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Eastern Suburbs | Christchurch Technical | final e semifinais iguais nas fontes |
-| 1969 | 88 | 384 | 2 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Eastern Suburbs | New Brighton | final e semifinais iguais nas fontes |
-| 1970 | 105 | 471 | 9 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, 6ª fase, Quartas de final, Semifinal, Final | Blockhouse Bay | Western Suburbs | final e semifinais iguais nas fontes |
-| 1971 | 96 | 392 | 5 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Oitavas de final, Quartas de final, Semifinal, Final | Western Suburbs | Wellington City | final e semifinais iguais nas fontes |
+| 1969 | 88 | 382 | 2 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Eastern Suburbs | New Brighton | final e semifinais iguais nas fontes |
+| 1970 | 105 | 463 | 9 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, 6ª fase, Quartas de final, Semifinal, Final | Blockhouse Bay | Western Suburbs | final e semifinais iguais nas fontes |
+| 1971 | 96 | 388 | 5 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Oitavas de final, Quartas de final, Semifinal, Final | Western Suburbs | Wellington City | final e semifinais iguais nas fontes |
 | 1972 | 98 | 389 | 13 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Mount Wellington | final e semifinais iguais nas fontes |
 | 1973 | 102 | 427 | 3 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | North Shore United | final e semifinais iguais nas fontes |
 | 1974 | 115 | 457 | 2 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Wellington United | final e semifinais iguais nas fontes |
 | 1975 | 122 | 534 | 6 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Blockhouse Bay | final e semifinais iguais nas fontes |
-| 1976 | 146 | 638 | 4 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Eastern Suburbs | final e semifinais iguais nas fontes |
-| 1977 | 141 | 598 | 1 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Nelson United | Mount Wellington | final e semifinais iguais nas fontes |
-| 1978 | 144 | 603 | 1 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Manurewa | Nelson United | final e semifinais iguais nas fontes |
-| 1979 | 130 | 514 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Mount Wellington | final e semifinais iguais nas fontes |
-| 1980 | 136 | 551 | 2 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Dunedin City | final e semifinais iguais nas fontes |
+| 1976 | 146 | 636 | 4 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Eastern Suburbs | final e semifinais iguais nas fontes |
+| 1977 | 141 | 596 | 1 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Nelson United | Mount Wellington | final e semifinais iguais nas fontes |
+| 1978 | 144 | 601 | 1 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Manurewa | Nelson United | final e semifinais iguais nas fontes |
+| 1979 | 130 | 512 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Mount Wellington | final e semifinais iguais nas fontes |
+| 1980 | 136 | 547 | 2 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Dunedin City | final e semifinais iguais nas fontes |
 | 1981 | 123 | 487 | 4 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Dunedin City | Mount Wellington | final e semifinais iguais nas fontes |
 | 1982 | 124 | 497 | 1 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Miramar Rangers | final e semifinais iguais nas fontes |
 | 1983 | 139 | 513 | 6 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Gisborne City | final e semifinais iguais nas fontes |
 | 1984 | 127 | 469 | 3 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Manurewa | Gisborne City | final e semifinais iguais nas fontes |
-| 1985 | 140 | 559 | 4 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | North Shore United | final e semifinais iguais nas fontes |
+| 1985 | 140 | 557 | 4 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | North Shore United | final e semifinais iguais nas fontes |
 | 1986 | 143 | 586 | 5 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | North Shore United | Mount Maunganui | final e semifinais iguais nas fontes |
-| 1987 | 141 | 531 | 10 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Gisborne City | Christchurch United | final e semifinais iguais nas fontes |
+| 1987 | 141 | 523 | 10 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Gisborne City | Christchurch United | final e semifinais iguais nas fontes |
 | 1988 | 147 | 577 | 6 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Waikato United | Christchurch United | final e semifinais iguais nas fontes |
 | 1989 | 152 | 646 | 8 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Rotorua City | final e semifinais iguais nas fontes |
 | 1990 | 146 | 572 | 6 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Christchurch United | final e semifinais iguais nas fontes |
@@ -218,11 +218,11 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1998 | 129 | 583 | 5 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Dunedin Technical | final e semifinais iguais nas fontes |
 | 1999 | 131 | 687 | 11 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Dunedin Technical | Waitakere City | final e semifinais iguais nas fontes |
 | 2000 | 127 | 573 | 59 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Central United | final e semifinais iguais nas fontes |
-| 2001 | 135 | 576 | 54 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Central United | final e semifinais iguais nas fontes |
-| 2002 | 135 | 544 | 20 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Tauranga City | final e semifinais iguais nas fontes |
+| 2001 | 135 | 574 | 54 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Central United | final e semifinais iguais nas fontes |
+| 2002 | 135 | 528 | 20 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Tauranga City | final e semifinais iguais nas fontes |
 | 2003 | 130 | 513 | 50 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Melville United | final e semifinais iguais nas fontes |
 | 2004 | 133 | 600 | 54 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Miramar Rangers | Waitakere City | final e semifinais iguais nas fontes |
-| 2005 | 127 | 569 | 56 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Marist Palmerston North | final e semifinais iguais nas fontes |
+| 2005 | 128 | 569 | 56 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Marist Palmerston North | final e semifinais iguais nas fontes |
 | 2006 | 136 | 590 | 0 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Western Suburbs | Eastern Suburbs | final e semifinais iguais nas fontes |
 | 2007 | 122 | 526 | 0 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Western Suburbs | final e semifinais iguais nas fontes |
 | 2008 | 131 | 585 | 60 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | East Coast Bays | Dunedin Technical | final e semifinais iguais nas fontes |
@@ -239,7 +239,7 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 2019 | 132 | 687 | 133 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Melville United | final e semifinais iguais nas fontes |
 | 2021 | 125 | 567 | 546 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Cashmere Technical | Miramar Rangers | final e semifinais iguais nas fontes |
 | 2022 | 128 | 602 | 539 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Auckland City | Eastern Suburbs | final e semifinais iguais nas fontes |
-| 2023 | 129 | 622 | 103 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Melville United | final e semifinais iguais nas fontes |
+| 2023 | 129 | 619 | 103 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Christchurch United | Melville United | final e semifinais iguais nas fontes |
 | 2024 | 127 | 614 | 16 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wellington Olympic | Auckland City | final e semifinais iguais nas fontes |
 | 2025 | 121 | 533 | 8 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Wellington Olympic | Auckland United | final e semifinais iguais nas fontes |
 | 2026 | 120 | 530 | 6 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Fencibles United | Cashmere Technical | final e semifinais iguais nas fontes |

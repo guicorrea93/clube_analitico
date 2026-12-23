@@ -1,5 +1,5 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1991-0001,1991,Semifinal,,,,,Ba FC,Nasinu,,,,,wo,,,,RSSSF,rsssf:fiji91:57,,vitória do Ba FC sem placar conhecido (a RSSSF diz só quem venceu)
+1991-0001,1991,Semifinal,,,,,Ba FC,Nasinu,,,,,vit_m,,,,RSSSF,rsssf:fiji91:57,,vitória do Ba FC sem placar conhecido (a RSSSF diz só quem venceu)
 1991-0002,1991,Semifinal,,,,,Labasa,Lautoka,3,0,,,,,,,RSSSF,rsssf:fiji91:58,,
 1991-0003,1991,Final,,,,,Ba FC,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji91:61,,
 1992-0001,1992,Semifinal,,,,,Nadroga,Nadi,3,1,,,,,Labasa,,RSSSF,rsssf:fiji92:36,,
@@ -272,7 +272,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0002,2011,Fase de grupos,2,1,2011-06-09,,Suva,Nadi,2,0,,,,,,,RSSSF,rsssf:fiji2011:191,,
 2011-0003,2011,Fase de grupos,1,1,2011-06-09,,Labasa,Rewa,0,1,,,,,,,RSSSF,rsssf:fiji2011:192,,
 2011-0004,2011,Fase de grupos,1,2,2011-06-10,,Ba FC,Rewa,1,3,,,,,,,RSSSF,rsssf:fiji2011:196,,
-2011-0005,2011,Fase de grupos,1,2,2011-06-10,,Navua,Labasa,,,,,wo,,,,RSSSF,rsssf:fiji2011:197,,vitória do Labasa sem placar conhecido (a tabela da RSSSF conta a vitória sem gols)
+2011-0005,2011,Fase de grupos,1,2,2011-06-10,,Navua,Labasa,,,,,vit_v,,,,RSSSF,rsssf:fiji2011:197,,vitória do Labasa sem placar conhecido (a tabela da RSSSF conta a vitória sem gols)
 2011-0006,2011,Fase de grupos,2,3,2011-06-11,,Savusavu,Nadroga,0,2,,,,,,,RSSSF,rsssf:fiji2011:202,,
 2011-0007,2011,Fase de grupos,1,3,2011-06-11,,Tavua,Rewa,0,0,,,,,,,RSSSF,rsssf:fiji2011:203,,
 2011-0008,2011,Fase de grupos,2,3,2011-06-11,,Nadi,Nadroga,1,1,,,,,,,RSSSF,rsssf:fiji2011:204,,
@@ -286,7 +286,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0016,2011,Fase de grupos,1,4,2011-06-12,,Labasa,Ba FC,0,0,,,,,,,RSSSF,rsssf:fiji2011:214,,
 2011-0017,2011,Fase de grupos,1,4,2011-06-12,,Rewa,Navua,0,0,,,,,,,RSSSF,rsssf:fiji2011:215,,
 2011-0018,2011,Semifinal,,,2011-06-13,,Rewa,Nadi,1,0,,,,,,,RSSSF,rsssf:fiji2011:234,,
-2011-0019,2011,Semifinal,,,2011-06-13,,Labasa,Lautoka,,,,,wo,,,,RSSSF,rsssf:fiji2011:235,,vitória do Labasa sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0019,2011,Semifinal,,,2011-06-13,,Labasa,Lautoka,,,,,vit_m,,,,RSSSF,rsssf:fiji2011:235,,vitória do Labasa sem placar conhecido (a RSSSF diz só quem venceu)
 2011-0020,2011,Final,,,2011-06-13,,Rewa,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji2011:238,,
 2012-0001,2012,Fase de grupos,1,1,2012-05-06,,Nadroga,Tavua,1,0,,,,,,,RSSSF,rsssf:fiji2012:164,,
 2012-0002,2012,Fase de grupos,2,1,2012-05-06,,Lautoka,Rewa,1,0,,,,,,,RSSSF,rsssf:fiji2012:165,,

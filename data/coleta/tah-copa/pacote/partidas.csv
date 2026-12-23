@@ -26,7 +26,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0002,1969/70,Primeira fase preliminar,,,1969-12-14,,Entente Tefana/CSA,ASTG,2,0,,,,,,,RSSSF,rsssf:tahiti69:186,,
 1969-0003,1969/70,Primeira fase preliminar,,,1969-12-14,,AS Mataiea,AS Vairao,13,0,,,,,,,RSSSF,rsssf:tahiti69:187,,
 1969-0004,1969/70,Primeira fase preliminar,,,1969-12-14,,AS Pueu,AS Papenoo,2,0,,,,,,,RSSSF,rsssf:tahiti69:188,,
-1969-0005,1969/70,Primeira fase preliminar,,,1969-12-18,,AS Tautira,AS Pirae,,,,,wo,,,,RSSSF,rsssf:tahiti69:190,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
+1969-0005,1969/70,Primeira fase preliminar,,,1969-12-18,,AS Tautira,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti69:190,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
 1969-0006,1969/70,Segunda fase preliminar,,,1969-12-21,,Z'Alamort,ASPT,3,1,,,,,,,RSSSF,rsssf:tahiti69:194,,
 1969-0007,1969/70,Segunda fase preliminar,,,1969-12-21,,AS Vaiete,AS Mataiea,7,1,,,,,,,RSSSF,rsssf:tahiti69:195,,
 1969-0008,1969/70,Segunda fase preliminar,,,1969-12-21,,AS Pirae,Papeari,,,,,abd,,,,RSSSF,rsssf:tahiti69:196,,abandonado com 2-1; jogado de novo em 28/12
@@ -75,16 +75,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0025,1970,Semifinal,,,1970-06-14,,AS Tamarii Punaruu,AS Excelsior,2,1,,,,,,,RSSSF,rsssf:tahiti70:234,,
 1970-0026,1970,Semifinal,,,1970-06-14,,ASTG,AS Arue,1,3,,,,,,,RSSSF,rsssf:tahiti70:235,,
 1970-0027,1970,Final,,,1970-07-05,,AS Tamarii Punaruu,AS Arue,1,3,,,,,,,RSSSF,rsssf:tahiti70:238,"Anthony Tumahai 65; Joseph Boosie 35, Mana Temaiana 58, 86",
-1977-0001,1977,Final,,,,,Central Sport,AS Pirae,,,,,wo,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
-1979-0001,1979,Final,,,,,Central Sport,AS Pirae,,,,,wo,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
+1977-0001,1977,Final,,,,,Central Sport,AS Pirae,,,,,vit_m,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
+1979-0001,1979,Final,,,,,Central Sport,AS Pirae,,,,,vit_m,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
 1984-0001,1984,Final,,,,,AS Pirae,Central Sport,2,0,,,,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,
 1985-0001,1985,Final,,,,,AS PTT,AS Excelsior,2,0,,,,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,
-1986-0001,1986,Final,,,,,AS PTT,AS Pirae,,,,,wo,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS PTT sem placar conhecido (a RSSSF diz só quem venceu)
+1986-0001,1986,Final,,,,,AS PTT,AS Pirae,,,,,vit_m,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS PTT sem placar conhecido (a RSSSF diz só quem venceu)
 1988-0001,1988,Final,,,,,Central Sport,AS Dragon,2,1,,,,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,
-1990-0001,1990,Final,,,,,AS Vénus,AS Pirae,,,,,wo,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS Vénus sem placar conhecido (a RSSSF diz só quem venceu)
-1992-0001,1992,Final,,,,,AS Vénus,AS Pirae,,,,,wo,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS Vénus sem placar conhecido (a RSSSF diz só quem venceu)
+1990-0001,1990,Final,,,,,AS Vénus,AS Pirae,,,,,vit_m,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS Vénus sem placar conhecido (a RSSSF diz só quem venceu)
+1992-0001,1992,Final,,,,,AS Vénus,AS Pirae,,,,,vit_m,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS Vénus sem placar conhecido (a RSSSF diz só quem venceu)
 1995-0001,1995,Final,,,,,Central Sport,AS Manu-Ura,2,1,,,,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,
-1996-0001,1996,Final,,,,,AS Pirae,AS Dragon,,,,,wo,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
+1996-0001,1996,Final,,,,,AS Pirae,AS Dragon,,,,,vit_m,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
 1997-0001,1997,Final,,,,,AS Dragon,AS Tefana,1,0,,,,,,,RSSSF (lista de campeões),rsssf:tahiticuphist:0,,
 1999-0001,1999,Final,,,1999-12-18,,AS Vénus,AS Tefana,6,2,,,,,,,RSSSF,rsssf:tahiti99:30,,
 2000-0001,2000,Dezesseis-avos de final,,,,,AS Tamarii Temanava,AS Jeunes Tahitiens,1,0,,,,,,,RSSSF,rsssf:tahiti00:100,,
@@ -95,16 +95,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0006,2000,Semifinal,,,,,AS Pirae,AS Manu-Ura,3,1,,,,,,,RSSSF,rsssf:tahiti00:112,,
 2000-0007,2000,Final,,,2000-05-05,,AS Pirae,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti00:115,,depois da prorrogação
 2001-0001,2001,Dezesseis-avos de final,,,,,AS Jeunesse Marquisienne,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti01:122,,
-2001-0002,2001,Dezesseis-avos de final,,,,,AS Fei Pi,AS Papara,,,,,wo,,,,RSSSF,rsssf:tahiti01:123,,vitória do AS Fei Pi sem placar conhecido (a RSSSF diz só quem venceu)
+2001-0002,2001,Dezesseis-avos de final,,,,,AS Fei Pi,AS Papara,,,,,vit_m,,,,RSSSF,rsssf:tahiti01:123,,vitória do AS Fei Pi sem placar conhecido (a RSSSF diz só quem venceu)
 2001-0003,2001,Oitavas de final,,,,,AS Juventus,AS Pirae,2,1,,,,,,,RSSSF,rsssf:tahiti01:126,,
 2001-0004,2001,Oitavas de final,,,,,AS Vénus,AS Manu-Ura,2,1,,,,,,,RSSSF,rsssf:tahiti01:127,,"a RSSSF escreve ""asdet"" (talvez depois da prorrogação)"
 2001-0005,2001,Oitavas de final,,,,,AS Tefana,Central Sport,4,1,,,,,,,RSSSF,rsssf:tahiti01:128,,
 2001-0006,2001,Semifinal,,,,,AS Dragon,AS Pirae,2,1,,,,,,,RSSSF,rsssf:tahiti01:133,,
 2001-0007,2001,Final,,,,,AS Dragon,AS Vénus,2,2,6,5,,,,,RSSSF,rsssf:tahiti01:137,,depois da prorrogação
-2002-0001,2002,2ª fase,,,,,AS Tamarii Punaruu,AS Jeunes Tahitiens,,,,,wo,,,,RSSSF,rsssf:tahiti02:202,,vitória do AS Tamarii Punaruu sem placar conhecido (a RSSSF diz só quem venceu)
-2002-0002,2002,2ª fase,,,,,AS Taravao AC,AS Papara,,,,,wo,,,,RSSSF,rsssf:tahiti02:203,,vitória do AS Taravao AC sem placar conhecido (a RSSSF diz só quem venceu)
-2002-0003,2002,2ª fase,,,,,AS Vairao,AS Vaiotaha,,,,,wo,,,,RSSSF,rsssf:tahiti02:204,,vitória do AS Vairao sem placar conhecido (a RSSSF diz só quem venceu)
-2002-0004,2002,2ª fase,,,,,AS Otesse,AS Mataiea,,,,,wo,,,,RSSSF,rsssf:tahiti02:205,,vitória do AS Otesse sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0001,2002,2ª fase,,,,,AS Tamarii Punaruu,AS Jeunes Tahitiens,,,,,vit_m,,,,RSSSF,rsssf:tahiti02:202,,vitória do AS Tamarii Punaruu sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0002,2002,2ª fase,,,,,AS Taravao AC,AS Papara,,,,,vit_m,,,,RSSSF,rsssf:tahiti02:203,,vitória do AS Taravao AC sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0003,2002,2ª fase,,,,,AS Vairao,AS Vaiotaha,,,,,vit_m,,,,RSSSF,rsssf:tahiti02:204,,vitória do AS Vairao sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0004,2002,2ª fase,,,,,AS Otesse,AS Mataiea,,,,,vit_m,,,,RSSSF,rsssf:tahiti02:205,,vitória do AS Otesse sem placar conhecido (a RSSSF diz só quem venceu)
 2002-0005,2002,Quartas de final,,,,,AS Mira,AS Tohiea,2,1,,,,,,,RSSSF,rsssf:tahiti02:211,,
 2002-0006,2002,Quartas de final,,,,,AS Tiare Hinano,AS Manu-Ura,1,0,,,,,,,RSSSF,rsssf:tahiti02:212,,
 2002-0007,2002,Semifinal,,,,,AS Tiare Hinano,AS Vénus,1,4,,,,,,,RSSSF,rsssf:tahiti02:215,,
@@ -131,11 +131,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0019,2003,Oitavas de final,,,2003-03-21,,AS Tamarii Faa'a,AS Mira,2,1,,,,,,,RSSSF,rsssf:tahiti03:416,,
 2003-0020,2003,Oitavas de final,,,2003-03-21,,AS Pirae,AS Vaiari Nui,11,0,,,,,,,RSSSF,rsssf:tahiti03:417,,
 2003-0021,2003,Oitavas de final,,,,,AS Manu-Ura,AS Fei Pi,2,1,,,,,,,RSSSF,rsssf:tahiti03:419,,
-2003-0022,2003,Quartas de final,,,,,AS Tiare Hinano,AS Arue,,,,,wo,,,,RSSSF,rsssf:tahiti03:422,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu)
-2003-0023,2003,Quartas de final,,,,,AS PTT,AS Pirae,,,,,wo,,,,RSSSF,rsssf:tahiti03:423,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
-2003-0024,2003,Quartas de final,,,,,AS Tefana,AS Manu-Ura,,,,,wo,,,,RSSSF,rsssf:tahiti03:424,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
+2003-0022,2003,Quartas de final,,,,,AS Tiare Hinano,AS Arue,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:422,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu)
+2003-0023,2003,Quartas de final,,,,,AS PTT,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:423,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
+2003-0024,2003,Quartas de final,,,,,AS Tefana,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:424,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2003-0025,2003,Quartas de final,,,,,AS Tamarii Faa'a,Central Sport,4,2,,,,,,,RSSSF,rsssf:tahiti03:425,,
-2003-0026,2003,Semifinal,,,2003-05-13,,AS Manu-Ura,AS Tiare Hinano,,,,,wo,,,,RSSSF,rsssf:tahiti03:428,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
+2003-0026,2003,Semifinal,,,2003-05-13,,AS Manu-Ura,AS Tiare Hinano,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:428,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2003-0027,2003,Semifinal,,,2003-05-13,,AS Pirae,AS Tamarii Faa'a,2,1,,,,,,,RSSSF,rsssf:tahiti03:429,,
 2003-0028,2003,Final,,,,,AS Manu-Ura,AS Pirae,0,0,4,3,,,,,RSSSF,rsssf:tahiti03:432,,depois da prorrogação
 2004-0001,2004,Oitavas de final,,,,,AS Vairao,Brasserie de Tahiti,2,2,4,3,,,,,RSSSF,rsssf:tahiti04:282,,
@@ -150,8 +150,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0010,2004,Quartas de final,,,,,AS Excelsior,AS Tamarii Faa'a,3,1,,,,,,,RSSSF,rsssf:tahiti04:293,,
 2004-0011,2004,Quartas de final,,,,,AS Vairao,AS Manu-Ura,0,6,,,,,,,RSSSF,rsssf:tahiti04:294,,
 2004-0012,2004,Quartas de final,,,,,AS Dragon,AS Tiare Tahiti,3,2,,,,,,,RSSSF,rsssf:tahiti04:295,,
-2004-0013,2004,Semifinal,,,2004-04-20,,AS Manu-Ura,AS Pirae,,,,,wo,,,,RSSSF,rsssf:tahiti04:298,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
-2004-0014,2004,Semifinal,,,2004-04-20,,AS Dragon,AS Excelsior,,,,,wo,,,,RSSSF,rsssf:tahiti04:299,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
+2004-0013,2004,Semifinal,,,2004-04-20,,AS Manu-Ura,AS Pirae,,,,,vit_m,,,,RSSSF,rsssf:tahiti04:298,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
+2004-0014,2004,Semifinal,,,2004-04-20,,AS Dragon,AS Excelsior,,,,,vit_m,,,,RSSSF,rsssf:tahiti04:299,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
 2004-0015,2004,Final,,,2004-04-25,,AS Dragon,AS Manu-Ura,1,0,,,,,,,RSSSF,rsssf:tahiti04:302,,
 2005-0001,2005,Quartas de final,,,2005-02-25,,AS Tefana,AS Tamarii Temanava,2,1,,,,,,,RSSSF,rsssf:tahiti05:169,,
 2005-0002,2005,Quartas de final,,,2005-02-25,,AS Manu-Ura,AS Tearaa,3,2,,,,,,,RSSSF,rsssf:tahiti05:170,,
@@ -166,12 +166,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0011,2005,Final,,,2005-05-13,,AS Manu-Ura,AS Pirae,1,2,,,,Stade de Punaruu,,,RSSSF,rsssf:tahiti05:195,,
 2006-0001,2006,Dezesseis-avos de final,,,2006-02-09,,AS Taravao AC,AS Papara,4,0,,,,,,,RSSSF,rsssf:tahiti06:392,,
 2006-0002,2006,Dezesseis-avos de final,,,2006-02-09,,AS Tamarii Faa'a,AS Tamarii Punaruu,2,1,,,,,,,RSSSF,rsssf:tahiti06:393,,
-2006-0003,2006,Dezesseis-avos de final,,,2006-02-10,,AS Aorai,AS Roniu,,,,,wo,,,,RSSSF,rsssf:tahiti06:395,,vitória do AS Roniu sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0004,2006,Dezesseis-avos de final,,,2006-02-10,,AS Dragon,AS Vénus,,,,,wo,,,,RSSSF,rsssf:tahiti06:396,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0005,2006,Dezesseis-avos de final,,,2006-02-11,,AS Arearii,Central Sport,,,,,wo,,,,RSSSF,rsssf:tahiti06:398,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0006,2006,Dezesseis-avos de final,,,2006-02-11,,AS Poumaka,AS Tefana,,,,,wo,,,,RSSSF,rsssf:tahiti06:399,,vitória do AS Tefana sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0007,2006,Dezesseis-avos de final,,,2006-02-11,,AS Samine,AS Manu-Ura,,,,,wo,,,,RSSSF,rsssf:tahiti06:400,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0008,2006,Dezesseis-avos de final,,,2006-02-12,,AS Tamarii Temanava,AS Vaiotaha,,,,,wo,,,,RSSSF,rsssf:tahiti06:402,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0003,2006,Dezesseis-avos de final,,,2006-02-10,,AS Aorai,AS Roniu,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:395,,vitória do AS Roniu sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0004,2006,Dezesseis-avos de final,,,2006-02-10,,AS Dragon,AS Vénus,,,,,vit_m,,,,RSSSF,rsssf:tahiti06:396,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0005,2006,Dezesseis-avos de final,,,2006-02-11,,AS Arearii,Central Sport,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:398,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0006,2006,Dezesseis-avos de final,,,2006-02-11,,AS Poumaka,AS Tefana,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:399,,vitória do AS Tefana sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0007,2006,Dezesseis-avos de final,,,2006-02-11,,AS Samine,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:400,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
+2006-0008,2006,Dezesseis-avos de final,,,2006-02-12,,AS Tamarii Temanava,AS Vaiotaha,,,,,vit_m,,,,RSSSF,rsssf:tahiti06:402,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
 2006-0009,2006,Oitavas de final,,,,,AS Tohiea,AS Roniu,0,3,,,,,,,RSSSF,rsssf:tahiti06:405,,
 2006-0010,2006,Oitavas de final,,,,,AS Mira,AS Dragon,1,3,,,,,,,RSSSF,rsssf:tahiti06:406,,
 2006-0011,2006,Oitavas de final,,,,,AS Tiare Hinano,AS Pirae,0,2,,,,,,,RSSSF,rsssf:tahiti06:407,,
@@ -193,26 +193,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0027,2006,Semifinal,,,2006-05-06,,AS Tamarii Temanava,AS Roniu,3,0,,,,,,,RSSSF,rsssf:tahiti06:440,,
 2006-0028,2006,Semifinal,,,2006-05-23,,AS Pirae,AS Dragon,2,2,,,,,,,RSSSF,rsssf:tahiti06:442,,
 2006-0029,2006,Final,,,2006-05-28,,AS Tamarii Temanava,AS Dragon,2,1,,,,,,,RSSSF,rsssf:tahiti06:445,,
-2007-0001,2007,1ª fase,,,2007-02-09,,AS Excelsior,AS Mataiea,,,,,wo,,,,RSSSF,rsssf:tahiti07:347,,vitória do AS Excelsior sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0002,2007,1ª fase,,,2007-02-09,,Central Sport,AS Tamarii Punaruu,,,,,wo,,,,RSSSF,rsssf:tahiti07:348,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0003,2007,1ª fase,,,2007-02-10,,AS Maire Nui,AS Samine,,,,,wo,,,,RSSSF,rsssf:tahiti07:350,,vitória do AS Samine sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0004,2007,1ª fase,,,2007-02-10,,AS Arue,AS Naiki,,,,,wo,,,,RSSSF,rsssf:tahiti07:351,,vitória do AS Arue sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0005,2007,1ª fase,,,2007-02-10,,AS Arearii,AS Tiare Anani,,,,,wo,,,,RSSSF,rsssf:tahiti07:352,,vitória do AS Tiare Anani sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0006,2007,1ª fase,,,2007-02-10,,AS Roniu,AS Tapuhute,,,,,wo,,,,RSSSF,rsssf:tahiti07:353,,vitória do AS Roniu sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0007,2007,1ª fase,,,2007-02-11,,AS Vaiotaha,AS Aorai,,,,,wo,,,,RSSSF,rsssf:tahiti07:355,,vitória do AS Aorai sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0008,2007,1ª fase,,,2007-02-11,,AS Olympic Mahina,AS Papenoo,,,,,wo,,,,RSSSF,rsssf:tahiti07:356,,vitória do AS Papenoo sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0009,2007,1ª fase,,,2007-02-11,,AS Tiarei,AS Mapua Ura,,,,,wo,,,,RSSSF,rsssf:tahiti07:357,,vitória do AS Mapua Ura sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0010,2007,1ª fase,,,2007-02-11,,AS Mira,AS Vaihi,,,,,wo,,,,RSSSF,rsssf:tahiti07:358,,vitória do AS Mira sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0011,2007,1ª fase,,,2007-02-11,,AS Tohiea,AS Tearaa,,,,,wo,,,,RSSSF,rsssf:tahiti07:359,,vitória do AS Tohiea sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0012,2007,1ª fase,,,2007-02-11,,AS Tiare Hinano,AS Vaiari Nui,,,,,wo,,,,RSSSF,rsssf:tahiti07:360,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0013,2007,1ª fase,,,2007-02-11,,AS Tiare Tahiti,AS Jeunes Tahitiens,,,,,wo,,,,RSSSF,rsssf:tahiti07:361,,vitória do AS Jeunes Tahitiens sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0001,2007,1ª fase,,,2007-02-09,,AS Excelsior,AS Mataiea,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:347,,vitória do AS Excelsior sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0002,2007,1ª fase,,,2007-02-09,,Central Sport,AS Tamarii Punaruu,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:348,,vitória do Central Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0003,2007,1ª fase,,,2007-02-10,,AS Maire Nui,AS Samine,,,,,vit_v,,,,RSSSF,rsssf:tahiti07:350,,vitória do AS Samine sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0004,2007,1ª fase,,,2007-02-10,,AS Arue,AS Naiki,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:351,,vitória do AS Arue sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0005,2007,1ª fase,,,2007-02-10,,AS Arearii,AS Tiare Anani,,,,,vit_v,,,,RSSSF,rsssf:tahiti07:352,,vitória do AS Tiare Anani sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0006,2007,1ª fase,,,2007-02-10,,AS Roniu,AS Tapuhute,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:353,,vitória do AS Roniu sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0007,2007,1ª fase,,,2007-02-11,,AS Vaiotaha,AS Aorai,,,,,vit_v,,,,RSSSF,rsssf:tahiti07:355,,vitória do AS Aorai sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0008,2007,1ª fase,,,2007-02-11,,AS Olympic Mahina,AS Papenoo,,,,,vit_v,,,,RSSSF,rsssf:tahiti07:356,,vitória do AS Papenoo sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0009,2007,1ª fase,,,2007-02-11,,AS Tiarei,AS Mapua Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti07:357,,vitória do AS Mapua Ura sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0010,2007,1ª fase,,,2007-02-11,,AS Mira,AS Vaihi,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:358,,vitória do AS Mira sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0011,2007,1ª fase,,,2007-02-11,,AS Tohiea,AS Tearaa,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:359,,vitória do AS Tohiea sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0012,2007,1ª fase,,,2007-02-11,,AS Tiare Hinano,AS Vaiari Nui,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:360,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0013,2007,1ª fase,,,2007-02-11,,AS Tiare Tahiti,AS Jeunes Tahitiens,,,,,vit_v,,,,RSSSF,rsssf:tahiti07:361,,vitória do AS Jeunes Tahitiens sem placar conhecido (a RSSSF diz só quem venceu)
 2007-0014,2007,2ª fase,,,2007-02-13,,AS Pirae,AS Tiare Anani,3,0,,,,,,,RSSSF,rsssf:tahiti07:365,,
 2007-0015,2007,2ª fase,,,2007-02-13,,AS Manu-Ura,AS Samine,2,0,,,,,,,RSSSF,rsssf:tahiti07:366,,
 2007-0016,2007,2ª fase,,,2007-02-13,,AS Tefana,AS Arue,4,0,,,,,,,RSSSF,rsssf:tahiti07:367,,
 2007-0017,2007,2ª fase,,,2007-02-22,,AS Taravao AC,AS Excelsior,1,2,,,,,,,RSSSF,rsssf:tahiti07:369,,
 2007-0018,2007,2ª fase,,,2007-02-22,,AS Mapua Ura,AS Vaiete,0,1,,,,,,,RSSSF,rsssf:tahiti07:370,,
-2007-0019,2007,2ª fase,,,,,AS Vénus,AS Tiare Hinano,,,,,wo,,,,RSSSF,rsssf:tahiti07:372,,vitória do AS Vénus sem placar conhecido (a RSSSF diz só quem venceu)
-2007-0020,2007,2ª fase,,,,,AS Jeunes Tahitiens,Central Sport,,,,,wo,,,,RSSSF,rsssf:tahiti07:373,,vitória do AS Jeunes Tahitiens sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0019,2007,2ª fase,,,,,AS Vénus,AS Tiare Hinano,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:372,,vitória do AS Vénus sem placar conhecido (a RSSSF diz só quem venceu)
+2007-0020,2007,2ª fase,,,,,AS Jeunes Tahitiens,Central Sport,,,,,vit_m,,,,RSSSF,rsssf:tahiti07:373,,vitória do AS Jeunes Tahitiens sem placar conhecido (a RSSSF diz só quem venceu)
 2007-0021,2007,Oitavas de final,,,2007-04-05,,AS Manu-Ura,AS Vénus,2,1,,,,,,,RSSSF,rsssf:tahiti07:387,,
 2007-0022,2007,Oitavas de final,,,2007-04-05,,AS Excelsior,AS Dragon,2,1,,,,,,,RSSSF,rsssf:tahiti07:388,,
 2007-0023,2007,Oitavas de final,,,2007-04-05,,AS Pirae,AS Tamarii Faa'a,3,2,,,,,,,RSSSF,rsssf:tahiti07:389,,
@@ -325,10 +325,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0027,2009/10,Semifinal,,,2010-05-01,,AS Tefana,AS Pirae,1,1,9,8,,,,,RSSSF,rsssf:tahiti2010:1064,,depois da prorrogação
 2010-0028,2009/10,Final,,,2010-06-12,,AS Dragon,AS Tefana,0,2,,,,,,,RSSSF,rsssf:tahiti2010:1067,,
 2011-0001,2011,Final,,,2011-06-18,,AS Tefana,AS Dragon,1,1,4,1,,,,,RSSSF,rsssf:tahiti2011:261,,
-2012-0001,2011/12,1ª fase,,,2011-11-05,,AS Tiare Anani,AS Excelsior,,,,,wo,,,,RSSSF,rsssf:tahiti2012:74,,vitória do AS Excelsior sem placar conhecido (a RSSSF diz só quem venceu)
-2012-0002,2011/12,1ª fase,,,2011-11-06,,AS Tamarii Temanava,AS Jeunes Tahitiens,,,,,wo,,,,RSSSF,rsssf:tahiti2012:79,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
-2012-0003,2011/12,1ª fase,,,2011-11-06,,AS Tapuhute,AS Aorai,,,,,wo,,,,RSSSF,rsssf:tahiti2012:80,,vitória do AS Tapuhute sem placar conhecido (a RSSSF diz só quem venceu)
-2012-0004,2011/12,Quartas de final,,,2012-04-21,,Central Sport,AS Tefana,,,,,wo,,,,RSSSF,rsssf:tahiti2012:89,,vitória do AS Tefana sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0001,2011/12,1ª fase,,,2011-11-05,,AS Tiare Anani,AS Excelsior,,,,,vit_v,,,,RSSSF,rsssf:tahiti2012:74,,vitória do AS Excelsior sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0002,2011/12,1ª fase,,,2011-11-06,,AS Tamarii Temanava,AS Jeunes Tahitiens,,,,,vit_m,,,,RSSSF,rsssf:tahiti2012:79,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0003,2011/12,1ª fase,,,2011-11-06,,AS Tapuhute,AS Aorai,,,,,vit_m,,,,RSSSF,rsssf:tahiti2012:80,,vitória do AS Tapuhute sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0004,2011/12,Quartas de final,,,2012-04-21,,Central Sport,AS Tefana,,,,,vit_v,,,,RSSSF,rsssf:tahiti2012:89,,vitória do AS Tefana sem placar conhecido (a RSSSF diz só quem venceu)
 2012-0005,2011/12,Final,,,2012-05-17,,AS Tefana,AS Tamarii Faa'a,2,1,,,,,,,RSSSF,rsssf:tahiti2012:96,,
 2013-0001,2013,Fase preliminar,,,2013-02-03,,AS Jeunes Tahitiens,AS Tamarii Temanava,0,8,,,,,,,RSSSF,rsssf:tahiti2013:527,,
 2013-0002,2013,Fase preliminar,,,2013-02-03,,AS Papenoo,AS Tiare Tahiti,0,1,,,,,,,RSSSF,rsssf:tahiti2013:528,,
@@ -337,20 +337,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0005,2013,Oitavas de final,,,2013-02-03,,Central Sport,AS Olympic Mahina,6,0,,,,,,,RSSSF,rsssf:tahiti2013:534,,
 2013-0006,2013,Oitavas de final,,,2013-02-05,,AS Vénus,AS Pirae,,,,,awd,,,,RSSSF,rsssf:tahiti2013:536,,"vitória dada ao Vénus: em campo 1-2, mas o Pirae escalou um jogador suspenso"
 2013-0007,2013,Oitavas de final,,,2013-02-10,,AS Tamarii Temanava,AS Roniu,3,1,,,,,,,RSSSF,rsssf:tahiti2013:539,,
-2013-0008,2013,Oitavas de final,,,2013-02-10,,AS Tamarii Punaruu,AS Tapuhute,,,,,wo,,,,RSSSF,rsssf:tahiti2013:540,,vitória do AS Tamarii Punaruu sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0008,2013,Oitavas de final,,,2013-02-10,,AS Tamarii Punaruu,AS Tapuhute,,,,,vit_m,,,,RSSSF,rsssf:tahiti2013:540,,vitória do AS Tamarii Punaruu sem placar conhecido (a RSSSF diz só quem venceu)
 2013-0009,2013,Oitavas de final,,,2013-02-12,,AS Dragon,AS Excelsior,2,0,,,,,,,RSSSF,rsssf:tahiti2013:542,,
 2013-0010,2013,Oitavas de final,,,2013-02-12,,AS Tiare Tahiti,AS Tamarii Faa'a,0,0,6,5,,,,,RSSSF,rsssf:tahiti2013:543,,
 2013-0011,2013,Quartas de final,,,2013-02-19,,AS Manu-Ura,AS Tamarii Temanava,,,,,n/p,,,,RSSSF,rsssf:tahiti2013:548,,"resultado anulado (1-1, 5-3 nos pênaltis) por regulamento confuso; jogado de novo em 27/02"
 2013-0012,2013,Quartas de final,,,2013-02-19,,AS Vénus,AS Tefana,0,5,,,,,,,RSSSF,rsssf:tahiti2013:549,,
-2013-0013,2013,Quartas de final,,,2013-02-21,,AS Dragon,AS Tamarii Punaruu,,,,,wo,,,,RSSSF,rsssf:tahiti2013:551,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0013,2013,Quartas de final,,,2013-02-21,,AS Dragon,AS Tamarii Punaruu,,,,,vit_m,,,,RSSSF,rsssf:tahiti2013:551,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
 2013-0014,2013,Quartas de final,,,2013-02-21,,AS Tiare Tahiti,Central Sport,1,0,,,,,,,RSSSF,rsssf:tahiti2013:552,,
 2013-0015,2013,Quartas de final,,,2013-02-27,,AS Manu-Ura,AS Tamarii Temanava,4,3,,,,,,,RSSSF,rsssf:tahiti2013:554,,jogo repetido (o de 19/02 foi anulado)
 2013-0016,2013,Semifinal,,,2013-03-09,,AS Dragon,AS Tiare Tahiti,3,0,,,,Stade Pater,Papeete,,RSSSF,rsssf:tahiti2013:557,"André Teikihakaupoko 25, Jonathan Cabale 41pen, Raimana Li Fung Kuee 56",
 2013-0017,2013,Semifinal,,,2013-03-09,,AS Manu-Ura,AS Tefana,0,1,,,,Stade Pater,Papeete,,RSSSF,rsssf:tahiti2013:559,Stanley Atani 13,
 2013-0018,2013,Final,,,2013-03-19,,AS Dragon,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti2013:563,André Teikihakaupoko 90+4,
 2014-0001,2014,Fase preliminar - 1ª fase,,,2014-02-14,,AS Taravao AC,AS Jeunes Tahitiens,2,3,,,,,,,RSSSF,rsssf:tahiti2014:400,,
-2014-0002,2014,Fase preliminar - 1ª fase,,,2014-02-14,,AS Vaiete,AS Tamarii Temanava,,,,,wo,,,,RSSSF,rsssf:tahiti2014:401,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
-2014-0003,2014,Fase preliminar - 1ª fase,,,2014-02-16,,AS Tiare Tahiti,Central Sport,,,,,wo,,,,RSSSF,rsssf:tahiti2014:403,,vitória do AS Tiare Tahiti sem placar conhecido (a RSSSF diz só quem venceu)
+2014-0002,2014,Fase preliminar - 1ª fase,,,2014-02-14,,AS Vaiete,AS Tamarii Temanava,,,,,vit_v,,,,RSSSF,rsssf:tahiti2014:401,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
+2014-0003,2014,Fase preliminar - 1ª fase,,,2014-02-16,,AS Tiare Tahiti,Central Sport,,,,,vit_m,,,,RSSSF,rsssf:tahiti2014:403,,vitória do AS Tiare Tahiti sem placar conhecido (a RSSSF diz só quem venceu)
 2014-0004,2014,Fase preliminar - 2ª fase,,,,,AS Tefana B,AS Olympic Mahina,10,1,,,,,,,RSSSF,rsssf:tahiti2014:406,,
 2014-0005,2014,Fase preliminar - 2ª fase,,,,,AS Tamarii Temanava,AS Vairao,2,1,,,,,,,RSSSF,rsssf:tahiti2014:407,,
 2014-0006,2014,Fase preliminar - 2ª fase,,,,,AS Tapuhute,AS Jeunes Tahitiens,3,3,4,2,,,,,RSSSF,rsssf:tahiti2014:408,,

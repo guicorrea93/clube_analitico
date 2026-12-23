@@ -64,8 +64,8 @@ TOP4_LISTA = {"2016": "2015/16", "2017": "2016/17", "2017/18": "2017/18", "2018/
 
 
 def vencedor(j) -> str:
-    if j.especial in ("wo_m", "wo_v"):
-        return j.mandante if j.especial == "wo_m" else j.visitante
+    if j.especial in rsssf_oce.COM_VENCEDOR:
+        return j.mandante if j.especial[-1] == "m" else j.visitante
     gm, gv = (j.gm_of, j.gv_of) if j.gm_of is not None else (j.gm, j.gv)
     return j.mandante if (gm or 0, j.pen_m or 0) > (gv or 0, j.pen_v or 0) else j.visitante
 
@@ -73,11 +73,11 @@ def vencedor(j) -> str:
 def placar_oficial(j) -> tuple:
     obs = []
     gm, gv, esp = j.gm, j.gv, ""
-    if j.especial in ("wo_m", "wo_v") and j.sem_placar:
-        venc = j.mandante if j.especial == "wo_m" else j.visitante
+    if j.especial in rsssf_oce.COM_VENCEDOR and j.sem_placar:
+        venc = j.mandante if j.especial[-1] == "m" else j.visitante
         obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu; a tabela conta o jogo sem os gols)")
         gm = gv = None
-        esp = "wo"
+        esp = "vit_" + j.especial[-1]   # jogo disputado, não W.O. (revisão de 23/12, VAN2-004)
     elif j.sem_placar == "drw":
         obs.append("empate sem placar conhecido (a RSSSF diz só que foi empate)")
         gm = gv = None
@@ -326,7 +326,7 @@ def relatorio(eds: list[dict], clubes_l: list[list]) -> None:
     for t, cs in ex.REBAIXADOS.items():
         for c, m in cs.items():
             out.append(f"- {t}: {c} rebaixado: {m}.")
-    out += ["- Jogos \"A bt B\" / \"A lt B\" (só o vencedor): W.O. sem gols (`wo`), com a nota; a tabela conta o jogo sem os gols "
+    out += ["- Jogos \"A bt B\" / \"A lt B\" (só o vencedor): vitória sem placar (`vit_m`/`vit_v`), com a nota; a tabela conta o jogo sem os gols "
             "(\"[*] missing goals\").",
             "- Jogo abandonado e jogado de novo: o primeiro como `abd`; jogo anulado (\"annulled\") e jogado de novo: `n/p`; os "
             "dois com o placar de campo na observação e o replay como jogo normal.",

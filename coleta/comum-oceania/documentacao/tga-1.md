@@ -378,6 +378,12 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - Lotoha'apai United ("Loto Ha'apai FC (Veitongo)" na lista de campeões) separado do Veitongo FC; a RSSSF de 2010/11 diz que o Veitongo da 1ª divisão talvez seja o próprio Lotoha'apai.
 - Cidade (vila) desconhecida de vários clubes; autores dos gols só na final de 2010/11; artilheiros, cartões, estádio e público não coletados.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tga-1.md`):
+
+- TGA1-001 (media) B campeão / D-07 — 1971/72: título dividido entre Kolofo'ou, Veitongo A e Ngele'ia (RSSSF tongachamp: "(shared)", e conta o título para os três: "9 Ngele'ia [one title shared]"; Wikipédia de: "(geteilt)"). A D-07 manda registrar o título dividido c
+- TGA1-002 (baixa) C jogos (cobertura) — 2023: a plataforma de resultados da TFA (Comet, no site da Fiji FA) tem a fase regular de 2023 ("TFA Major League 2023 - Round Robin"): 42 jogos marcados, 35 com placar (o Fasi mo e Afi aparece com W.O. nas primeiras rodadas);
+- TGA1-003 (baixa) B classificação — 2022: RSSSF tonga2022: "-.Popua 7 0 0 7 0-37 0" e "Popua were excluded after three successive forfeits"; a "Final Ranking" tem só 7 clubes | SUGESTÃO: escolher uma das duas e alinhar o texto (o costume das outras ligas é o exc
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/tga-1/`:

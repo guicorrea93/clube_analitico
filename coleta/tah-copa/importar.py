@@ -4,7 +4,7 @@ fase da Copa da França. Grava o pacote em data/coleta/tah-copa/pacote/ e o rela
 
 Escopo aprovado pelo Guilherme em 16/12/2026, depois de pesquisa a fundo: 1938 a 2026 pela lista principal da RSSSF (81
 edições com campeão; não houve em 1993; 2020 parou depois das quartas, pela covid: entra sem campeão, com os jogos, D-31).
-Anos só com o campeão entram assim; finais só com o vencedor ("bt") como W.O. sem gols. Todo o mata-mata que as páginas
+Anos só com o campeão entram assim; finais só com o vencedor ("bt") como vitória sem placar ("vit_m"/"vit_v"). Todo o mata-mata que as páginas
 de temporada têm (1969/70, 1970, 1999-2026), com ida e volta como dois jogos; as copas das ilhas que davam vaga ficam de
 fora. A "Coupe de Tahiti" paralela de 2001 a 2006 (outubro a dezembro) fica para a fase 4. Conflitos: vale a lista da
 RSSSF (2001 e 2004 diferem na Wikipédia em francês, que em 2004 põe a final da outra copa). Temporada cruzada quando a
@@ -27,6 +27,8 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.formato_incompleto
+import rsssf_oce  # noqa: E402
 RAIZ = AQUI.parent.parent
 sys.path.insert(0, str(AQUI))
 import clubes_copa as C  # noqa: E402
@@ -93,9 +95,15 @@ def resolver(j: L.Jogo) -> None:
     if (mr := re.match(r"^(\d+)-(\d+)$", j.res)):
         j.gm, j.gv = int(mr[1]), int(mr[2])
     elif j.res in ("bt", "lt", "w/o", "o/w"):
-        j.especial = "wo"
+        # "bt"/"lt" = vitória sem placar conhecido (jogo disputado; código próprio desde a revisão de 23/12, TAHC-004);
+        # "w/o"/"o/w" = W.O.
         j.vencedor = j.mandante if j.res in ("bt", "w/o") else j.visitante
-        j.obs.append(f"vitória do {j.vencedor} sem placar conhecido (a RSSSF diz só quem venceu)")
+        if j.res in ("bt", "lt"):
+            j.especial = "vit_m" if j.res == "bt" else "vit_v"
+            j.obs.append(f"vitória do {j.vencedor} sem placar conhecido (a RSSSF diz só quem venceu)")
+        else:
+            j.especial = "wo"
+            j.obs.append(f"W.O. a favor do {j.vencedor}")
     elif j.res == "awd":
         j.especial = "awd"
     if c:
@@ -317,7 +325,7 @@ def main() -> None:
         if ano in (2002, 2003, 2004, 2005, 2006):
             obs.append("de 2001 a 2006 houve também uma \"Coupe de Tahiti\" de outubro a dezembro (fica de fora)")
         ed_l.append([temp, a_fim - 1 if cruza else ano, a_fim, f"Coupe de Polynésie {temp}", len(s) if ano in L.TRECHOS else "",
-                     "", formato, camp, vice, "", "RSSSF + Wikipédia" + (" + FTF" if ano in ftf_n else ""), "; ".join(obs), ""])
+                     "", rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF + Wikipédia" + (" + FTF" if ano in ftf_n else ""), "; ".join(obs), ""])
         co_l.append([temp, len(jogos), "", 0, 0, gols, 0, (f"FTF: {ftf_n[ano]} jogos casados; " if ano in ftf_n else "") +
                      (f"sem resultado: {len(sem_res)}" if sem_res else "")])
         resumo.append((temp, len(jogos), gols, camp or "-", vice or "-", formato))
@@ -347,6 +355,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") if a else k for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, regiao, cidade, "TAH", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     comp = {"slug": SLUG, "nome": "Coupe de Polynésie", "nome_curto": "Coupe de Polynésie", "tipo": "copa", "nivel": None,
             "pais": "TAH", "pais_nome": "Taiti", "regiao": None, "confederacao": "OFC",
             "rotulo_painel": "Coupe de Polynésie (Copa do Taiti)", "menu_painel": "Taiti · Coupe de Polynésie",
@@ -384,7 +394,7 @@ def relatorio(resumo: list, sem_res: list[str], difs: list[str], n_clubes: int, 
            "## Edição a edição", "", "| Temporada | Jogos | Gols | Campeão | Vice | Formato |", "|---|---|---|---|---|---|"]
     out += [f"| {t} | {n} | {g} | {c} | {v} | {fm} |" for t, n, g, c, v, fm in resumo]
     out += ["", "## Decisões", "", *[f"- {a}: {t}." for a, t in OBS.items()],
-            "- Jogos em que a RSSSF diz só quem venceu (\"bt\", \"lt\") entram como W.O. sem gols, com a observação; empate "
+            "- Jogos em que a RSSSF diz só quem venceu (\"bt\", \"lt\") entram como vitória sem placar (`vit_m`/`vit_v`), com a observação; empate "
             "seguido do mesmo confronto na mesma fase (antes de 2005): jogo repetido.",
             "- Clubes: os da tah-1 com os mesmos nomes; os outros em `coleta/tah-copa/clubes_copa.py` (EXTRA), com as decisões "
             "na docstring.", "",

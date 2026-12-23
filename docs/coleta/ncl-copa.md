@@ -98,7 +98,7 @@ Gerado por `python coleta/ncl-copa/importar.py`. Pacote em `data/coleta/ncl-copa
 - 2010: a RSSSF só tem a final ("1/8 Finals not known", e também as quartas e as semifinais).
 - 2011: 6 jogos das quartas e semifinais só com o vencedor ("bt"/"lt" na RSSSF).
 - 2021: a copa parou depois das oitavas: as quartas não foram jogadas pelo confinamento da covid (a RSSSF diz "abandoned on Oct 7 due to Covid-19"); edição sem campeão (D-31).
-- Jogos em que a RSSSF diz só quem venceu ("bt", "lt", "w/o") entram como W.O. sem gols, com a observação; "awarded 3-0" entra como "awd" com o placar dado; jogo abandonado e repetido: os dois, o primeiro como "abd".
+- Jogos em que a RSSSF diz só quem venceu ("bt", "lt") entram como vitória sem placar (`vit_m`/`vit_v`); "w/o" como W.O. sem gols, com a observação; "awarded 3-0" entra como "awd" com o placar dado; jogo abandonado e repetido: os dois, o primeiro como "abd".
 - Clubes: os da ncl-1 com os mesmos nomes; os outros em `coleta/ncl-copa/clubes_copa.py` (EXTRA), com as separações explicadas na docstring (AC Thio x Thio Sport, CS Traput x JS Traput, AS Wet x AS Wetr, US Yaté x UAC Yaté, US Gélima x USL Gélima, FC Auteuil-Dumbéa).
 - Croix Bleue: a lista de finais da RSSSF diz "Croix Bleue (Ponérihouen)" (1972, 1983); a ncl-1 tem o clube em Nouméa. É o mesmo clube; a cidade fica como na ncl-1 (para a revisão conferir).
 

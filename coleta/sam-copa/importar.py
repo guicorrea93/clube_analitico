@@ -26,6 +26,8 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.append(str(AQUI.parent / "comum-oceania"))   # rsssf_oce.formato_incompleto
+import rsssf_oce  # noqa: E402
 RAIZ = AQUI.parent.parent
 _spec = importlib.util.spec_from_file_location("clubes_sam", AQUI.parent / "sam-1" / "clubes_sam.py")
 clubes_sam = importlib.util.module_from_spec(_spec)
@@ -166,7 +168,8 @@ def resolver(j: dict) -> None:
     if (mr := re.match(r"^(\d+)-(\d+)$", j["res"])):
         j["gm"], j["gv"] = int(mr[1]), int(mr[2])
     elif j["res"] in ("bt", "lt", "w/o"):
-        j["esp"] = "wo"
+        # "bt"/"lt" = vitória sem placar conhecido (código próprio desde a revisão de 23/12); "w/o" = W.O.
+        j["esp"] = "wo" if j["res"] == "w/o" else "vit_m" if j["res"] == "bt" else "vit_v"
         j["venc"] = j["m"] if j["res"] in ("bt", "w/o") else j["v"]
         j["obs"].append(f"vitória do {j['venc']} sem placar conhecido (a RSSSF diz só quem venceu)" if j["res"] != "w/o"
                         else f"W.O. a favor do {j['venc']}")
@@ -263,7 +266,7 @@ def main() -> None:
             f"{'grupos e mata-mata' if GR in ordem else 'mata-mata'}, a partir de: {ordem[0].lower()} (jogos incompletos)" \
             if ano in (1999, 2005) else f"{'grupos e mata-mata' if GR in ordem else 'mata-mata'}, a partir de: {ordem[0].lower()}"
         a0 = 2009 if ano == 2010 else 2010 if ano == 2011 else 2012 if ano == 2013 else ano
-        ed_l.append([temp, a0, ano, nome, len(s) if len(ordem) > 1 else "", 3 if GR in ordem else "", formato, camp, vice, "",
+        ed_l.append([temp, a0, ano, nome, len(s) if len(ordem) > 1 else "", 3 if GR in ordem else "", rsssf_oce.formato_incompleto(formato), camp, vice, "",
                      "RSSSF", OBS.get(ano, ""), ""])
         co_l.append([temp, len(jogos), "", 0, 0, gols, 0, f"sem resultado: {len(sem)}" if sem else ""])
         resumo.append((temp, nome, len(jogos), gols, camp or "-", vice or "-", formato))
@@ -290,6 +293,8 @@ def main() -> None:
         nf = "|".join(f"{k}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "") for k, a in sorted(nomes[c].items()))
         clubes_l.append([c, regiao, cidade, "SAM", nf])
     _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], clubes_l)
+    # edições só com o campeão ou só com a final: a regra única das copas (revisão de 23/12)
+    print("classificação mínima:", rsssf_oce.classificacao_minima(PACOTE), "linhas acrescentadas")
     comp = {"slug": SLUG, "nome": "Copa de Samoa", "nome_curto": "Copa de Samoa", "tipo": "copa", "nivel": None, "pais": "SAM",
             "pais_nome": "Samoa", "regiao": None, "confederacao": "OFC", "rotulo_painel": "Copa de Samoa",
             "menu_painel": "Samoa · Copa (Samoa Cup)", "do_painel": "da Copa de Samoa", "o_painel": "a Copa de Samoa",

@@ -87,40 +87,40 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0022,2008,Fase única,,6,2008-10-11,,Fagasa Youth,Green Bay,2,0,,,,,,,RSSSF,rsssf:amsamoa08:79,,inferred; reported 0-2
 2008-0023,2008,Fase única,,6,2008-10-11,,Renegades,Tafuna Jets,3,1,,,,,,,RSSSF,rsssf:amsamoa08:80,,
 2008-0024,2008,Fase única,,6,2008-10-11,,PanSa,Fagatogo Blue,6,2,,,,,,,RSSSF,rsssf:amsamoa08:81,,
-2008-0025,2008,Fase única,,6,2008-10-11,,FC SKBC,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:82,,"jogo não disputado: placar dado pela federação; corrigido: a nota continua na linha de baixo, ao lado do jogo seguinte"
+2008-0025,2008,Fase única,,6,2008-10-11,,FC SKBC,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:82,,"jogo não disputado: placar dado pela federação; awarded 3-0; originally awarded 0-0 loss against both; corrigido: a nota continua na linha de baixo, ao lado do jogo seguinte"
 2008-0026,2008,Fase única,,6,2008-10-11,,Lion Heart,Peace Brothers,5,0,,,,,,,RSSSF,rsssf:amsamoa08:83,,"corrigido: o fim da nota do jogo de cima (""loss against both]"") está nesta linha"
 2008-0027,2008,Fase única,,7,2008-10-18,,Black Roses,Pago Youth,2,4,,,,,,,RSSSF,rsssf:amsamoa08:87,,
 2008-0028,2008,Fase única,,7,2008-10-18,,Fagasa Youth,Tafuna Jets,0,3,,,,,,,RSSSF,rsssf:amsamoa08:88,,
 2008-0029,2008,Fase única,,7,2008-10-18,,Green Bay,Peace Brothers,1,1,,,,,,,RSSSF,rsssf:amsamoa08:89,,
 2008-0030,2008,Fase única,,7,2008-10-18,,Lion Heart,Ilaoa & To'omata,5,1,,,,,,,RSSSF,rsssf:amsamoa08:90,,
-2008-0031,2008,Fase única,,7,2008-10-18,,PanSa,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:91,,jogo não disputado: placar dado pela federação
+2008-0031,2008,Fase única,,7,2008-10-18,,PanSa,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:91,,jogo não disputado: placar dado pela federação; awarded 3-0
 2008-0032,2008,Fase única,,7,2008-10-18,,Renegades,Fagatogo Blue,5,1,,,,,,,RSSSF,rsssf:amsamoa08:92,,
-2008-0033,2008,Fase única,,8,2008-10-25,,Green Bay,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:96,,jogo não disputado: placar dado pela federação
+2008-0033,2008,Fase única,,8,2008-10-25,,Green Bay,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:96,,jogo não disputado: placar dado pela federação; awarded 3-0
 2008-0034,2008,Fase única,,8,2008-10-25,,Lion Heart,Pago Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa08:97,,
-2008-0035,2008,Fase única,,8,2008-10-25,,Fagasa Youth,Fagatogo Blue,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:98,,jogo não disputado: placar dado pela federação
+2008-0035,2008,Fase única,,8,2008-10-25,,Fagasa Youth,Fagatogo Blue,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:98,,jogo não disputado: placar dado pela federação; awarded 3-0
 2008-0036,2008,Fase única,,8,2008-10-25,,Tafuna Jets,Peace Brothers,3,2,,,,,,,RSSSF,rsssf:amsamoa08:99,,
 2008-0037,2008,Fase única,,8,2008-10-25,,PanSa,FC SKBC,12,2,,,,,,,RSSSF,rsssf:amsamoa08:100,,
-2008-0038,2008,Fase única,,8,2008-10-25,,Renegades,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:101,,jogo não disputado: placar dado pela federação
-2008-0039,2008,Fase única,,9,2008-11-01,,Fagasa Youth,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:113,,jogo não disputado: placar dado pela federação
-2008-0040,2008,Fase única,,10,2008-11-08,,Peace Brothers,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:117,,jogo não disputado: placar dado pela federação
+2008-0038,2008,Fase única,,8,2008-10-25,,Renegades,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:101,,jogo não disputado: placar dado pela federação; awarded 3-0
+2008-0039,2008,Fase única,,9,2008-11-01,,Fagasa Youth,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:113,,jogo não disputado: placar dado pela federação; awarded 3-0
+2008-0040,2008,Fase única,,10,2008-11-08,,Peace Brothers,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:117,,jogo não disputado: placar dado pela federação; awarded 3-0
 2008-0041,2008,Fase única,,11,2008-11-11,,Pago Youth,Fagatogo Blue,5,3,,,,,,,RSSSF,rsssf:amsamoa08:126,,
 2008-0042,2008,Fase única,,11,2008-11-11,,Black Roses,Tafuna Jets,8,5,,,,,,,RSSSF,rsssf:amsamoa08:127,,
 2008-0043,2008,Fase única,,11,2008-11-11,,PanSa,Fagasa Youth,3,2,,,,,,,RSSSF,rsssf:amsamoa08:128,,
-2008-0044,2008,Fase única,,11,2008-11-11,,FC SKBC,Peace Brothers,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:129,,placar em campo 2-3; corrigido: abandonado aos 85' com 2-3 (o Peace Brothers ficou com 6 jogadores) e dado 3-0 ao FC SKBC; a nota continua na linha de baixo
+2008-0044,2008,Fase única,,11,2008-11-11,,FC SKBC,Peace Brothers,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:129,,"placar em campo 2-3; awarded 3-0; abandoned at 2-3 in 85', Peace Brothers had 6 players left; corrigido: abandonado aos 85' com 2-3 (o Peace Brothers ficou com 6 jogadores) e dado 3-0 ao FC SKBC; a nota continua na linha de baixo"
 2008-0045,2008,Fase única,,11,2008-11-11,,Lion Heart,Green Bay,9,2,,,,,,,RSSSF,rsssf:amsamoa08:130,,"corrigido: o fim da nota do jogo de cima (""Peace Brothers had 6 players left]"") está nesta linha"
-2008-0046,2008,Fase única,,11,2008-11-11,,Ilaoa & To'omata,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:131,,jogo não disputado: placar dado pela federação
+2008-0046,2008,Fase única,,11,2008-11-11,,Ilaoa & To'omata,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:131,,jogo não disputado: placar dado pela federação; awarded 3-0
 2008-0047,2008,Fase única,,12,2008-11-15,,Fagatogo Blue,Black Roses,0,16,,,,,,,RSSSF,rsssf:amsamoa08:135,,
 2008-0048,2008,Fase única,,12,2008-11-15,,Fagasa Youth,Renegades,1,3,,,,,,,RSSSF,rsssf:amsamoa08:136,,
-2008-0049,2008,Fase única,,12,2008-11-15,,FC SKBC,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:137,,jogo não disputado: placar dado pela federação
+2008-0049,2008,Fase única,,12,2008-11-15,,FC SKBC,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:137,,jogo não disputado: placar dado pela federação; awarded 3-0
 2008-0050,2008,Fase única,,12,2008-11-15,,Tafuna Jets,Lion Heart,0,1,,,,,,,RSSSF,rsssf:amsamoa08:138,,
 2008-0051,2008,Fase única,,12,2008-11-15,,PanSa,Peace Brothers,9,0,,,,,,,RSSSF,rsssf:amsamoa08:139,,
-2008-0052,2008,Fase única,,12,2008-11-15,,Pago Youth,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:140,,jogo não disputado: placar dado pela federação
-2008-0053,2008,Fase única,,13,2008-11-22,,Fagatogo Blue,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:144,,jogo não disputado: placar dado pela federação
-2008-0054,2008,Fase única,,13,2008-11-22,,Tafuna Jets,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:145,,jogo não disputado: placar dado pela federação
-2008-0055,2008,Fase única,,13,2008-11-22,,Peace Brothers,Renegades,0,3,,,awd,,,,RSSSF,rsssf:amsamoa08:146,,jogo não disputado: placar dado pela federação
-2008-0056,2008,Fase única,,13,2008-11-22,,Ilaoa & To'omata,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa08:147,,jogo não disputado: placar dado pela federação
+2008-0052,2008,Fase única,,12,2008-11-15,,Pago Youth,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:140,,jogo não disputado: placar dado pela federação; awarded 3-0
+2008-0053,2008,Fase única,,13,2008-11-22,,Fagatogo Blue,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:144,,jogo não disputado: placar dado pela federação; awarded 3-0
+2008-0054,2008,Fase única,,13,2008-11-22,,Tafuna Jets,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:145,,jogo não disputado: placar dado pela federação; awarded 3-0
+2008-0055,2008,Fase única,,13,2008-11-22,,Peace Brothers,Renegades,0,3,,,awd,,,,RSSSF,rsssf:amsamoa08:146,,jogo não disputado: placar dado pela federação; awarded 0-3
+2008-0056,2008,Fase única,,13,2008-11-22,,Ilaoa & To'omata,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa08:147,,jogo não disputado: placar dado pela federação; awarded 0-3
 2008-0057,2008,Fase única,,13,2008-11-22,,Pago Youth,FC SKBC,5,1,,,,,,,RSSSF,rsssf:amsamoa08:148,,
-2008-0058,2008,Fase única,,13,2008-11-22,,Black Roses,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:149,,jogo não disputado: placar dado pela federação
+2008-0058,2008,Fase única,,13,2008-11-22,,Black Roses,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa08:149,,jogo não disputado: placar dado pela federação; awarded 3-0
 2009-0001,2009,Fase única,,1,2009-08-08,,Green Bay,Pago Youth,0,7,,,,,,,RSSSF,rsssf:amsamoa09:44|ogol:1024940,,
 2009-0002,2009,Fase única,,1,2009-08-08,,Black Roses,Pago Youth B,5,1,,,,,,,RSSSF,rsssf:amsamoa09:45|ogol:1024941,,
 2009-0003,2009,Fase única,,1,2009-08-08,,PanSa,Tafuna Jets,4,4,,,,,,,RSSSF,rsssf:amsamoa09:46|ogol:1024942,,also reported 5-4
@@ -196,7 +196,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0038,2010,Fase de grupos,B,5,2010-10-23,,Pago Youth,Green Bay,4,1,,,,,,,RSSSF,rsssf:amsamoa2010:139,,
 2010-0039,2010,Fase de grupos,B,5,2010-10-23,,Vailoatai Youth,Tafuna Jets B,15,1,,,,,,,RSSSF,rsssf:amsamoa2010:140,,
 2010-0040,2010,Fase de grupos,B,5,2010-10-23,,FC SKBC,Lauli'i,2,1,,,,,,,RSSSF,rsssf:amsamoa2010:141,,
-2010-0041,2010,Fase de grupos,B,6,2010-11-06,,Pago Youth,Tafuna Jets B,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2010:144,,"jogo não disputado: placar dado pela federação; corrigido: ""3-0 [awarded 3-0, forfeit Tafuna]"": W.O. do Tafuna Jets B, não placar de campo"
+2010-0041,2010,Fase de grupos,B,6,2010-11-06,,Pago Youth,Tafuna Jets B,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2010:144,,"jogo não disputado: placar dado pela federação; awarded 3-0, forfeit Tafuna; corrigido: ""3-0 [awarded 3-0, forfeit Tafuna]"": W.O. do Tafuna Jets B, não placar de campo"
 2010-0042,2010,Fase de grupos,B,6,2010-11-06,,FC SKBC,Vailoatai Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa2010:145,,
 2010-0043,2010,Fase de grupos,B,6,2010-11-06,,Lion Heart,Green Bay,5,1,,,,,,,RSSSF,rsssf:amsamoa2010:146,,
 2010-0044,2010,Fase de grupos,B,6,2010-11-06,,PanSa,Lauli'i,4,0,,,,,,,RSSSF,rsssf:amsamoa2010:147,,
@@ -273,7 +273,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0053,2012,Fase única,,14,2012-12-01,,Pago Youth B,Tafuna Jets,3,0,,,,,,,RSSSF,rsssf:amsamoa2012:117,,
 2012-0054,2012,Fase única,,14,2012-12-01,,Pago Youth,Lion Heart,2,0,,,,,,,RSSSF,rsssf:amsamoa2012:118,,
 2012-0055,2012,Fase única,,14,2012-12-01,,Utulei Youth,Black Roses,0,3,,,,,,,RSSSF,rsssf:amsamoa2012:119,,
-2012-0056,2012,Fase única,,14,2012-12-01,,Vaitogi United,Kiwi Soccers,,,,,awd,,,,RSSSF,rsssf:amsamoa2012:120,,"derrota para os dois clubes (decisão fora de campo); corrigido: W.O. dos dois (""double forfeit""): derrota para os dois, como a tabela conta (""2 more losses than wins due to double forfeit round 14"")"
+2012-0056,2012,Fase única,,14,2012-12-01,,Vaitogi United,Kiwi Soccers,,,,,awd,,,,RSSSF,rsssf:amsamoa2012:120,,"derrota para os dois clubes (decisão fora de campo); double forfeit; corrigido: W.O. dos dois (""double forfeit""): derrota para os dois, como a tabela conta (""2 more losses than wins due to double forfeit round 14"")"
 2013-0001,2013,Fase única,,1,2013-08-24,,Pago Youth,Taputimu Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa2013:38|ogol:3255758,,
 2013-0002,2013,Fase única,,1,2013-08-24,,FC SKBC,Utulei Youth,3,0,,,,,,,RSSSF,rsssf:amsamoa2013:39|ogol:3255759,,
 2013-0003,2013,Fase única,,1,2013-08-24,,Black Roses,Tafuna Jets,1,1,,,,,,,RSSSF,rsssf:amsamoa2013:40|ogol:3255760,,
@@ -311,7 +311,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0007,2014,Fase única,,4,2014-08-30,,Lion Heart,FC SKBC,3,2,,,,,,,RSSSF,rsssf:amsamoa2014:44|ogol:4305640,,
 2014-0008,2014,Fase única,,4,2014-08-30,,Utulei Youth,PanSa,3,1,,,,,,,RSSSF,rsssf:amsamoa2014:45|ogol:4305641,,
 2014-0009,2014,Fase única,,5,2014-09-06,,Utulei Youth,Lion Heart,2,1,,,,,,,RSSSF,rsssf:amsamoa2014:49,,
-2014-0010,2014,Fase única,,5,2014-09-06,,FC SKBC,Vaiala Tongan,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2014:50,,jogo não disputado: placar dado pela federação
+2014-0010,2014,Fase única,,5,2014-09-06,,FC SKBC,Vaiala Tongan,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2014:50,,"jogo não disputado: placar dado pela federação; awarded 3-0, Vaiala Tongan dns"
 2014-0011,2014,Fase única,,6,2014-09-13,,FC SKBC,Utulei Youth,1,3,,,,,,,RSSSF,rsssf:amsamoa2014:54|ogol:4305644,,
 2014-0012,2014,Fase única,,6,2014-09-13,,PanSa,Vaiala Tongan,2,5,,,,,,,RSSSF,rsssf:amsamoa2014:55|ogol:4305645,,
 2014-0013,2014,Fase única,,7,2014-09-20,,PanSa,FC SKBC,1,8,,,,,,,RSSSF,rsssf:amsamoa2014:59,,
@@ -340,10 +340,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0016,2015,Fase única,,6,2015-11-07,,Ilaoa & To'omata,PanSa,5,0,,,,,,,RSSSF,rsssf:amsamoa2015:46,,
 2015-0017,2015,Fase única,,6,2015-11-07,,FC SKBC,Utulei Youth,2,5,,,,,,,RSSSF,rsssf:amsamoa2015:48,,
 2015-0018,2015,Fase única,,7,2015-11-14,,Ilaoa & To'omata,Lion Heart,3,7,,,,,,,RSSSF,rsssf:amsamoa2015:52,,
-2015-0019,2015,Fase única,,7,2015-11-14,,PanSa,Utulei Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2015:53,,jogo não disputado: placar dado pela federação
+2015-0019,2015,Fase única,,7,2015-11-14,,PanSa,Utulei Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2015:53,,"jogo não disputado: placar dado pela federação; awarded 0-3, PanSa forfeited"
 2015-0020,2015,Fase única,,8,2015-11-28,,Lion Heart,Utulei Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa2015:56,,
 2015-0021,2015,Fase única,,8,2015-11-28,,FC SKBC,PanSa,0,0,,,,,,,RSSSF,rsssf:amsamoa2015:58,,
-2015-0022,2015,Fase única,,9,,,Lion Heart,PanSa,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2015:73,,jogo não disputado: placar dado pela federação
+2015-0022,2015,Fase única,,9,,,Lion Heart,PanSa,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2015:73,,"jogo não disputado: placar dado pela federação; awarded 3-0, PanSa forfeited"
 2016-0001,2016,Fase regular,,1,2016-08-20,,Lion Heart,Royal Puma,1,0,,,,,,,RSSSF,rsssf:amsamoa2016:39,,
 2016-0002,2016,Fase regular,,1,2016-08-20,,Ilaoa & To'omata,Tafuna Jets,2,2,,,,,,,RSSSF,rsssf:amsamoa2016:40,,
 2016-0003,2016,Fase regular,,1,2016-08-20,,Utulei Youth,Green Bay,6,1,,,,,,,RSSSF,rsssf:amsamoa2016:41,,
@@ -403,10 +403,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0057,2016,Grupo inferior,,1,2016-10-29,,Black Roses,Royal Puma,1,1,,,,,,,RSSSF,rsssf:amsamoa2016:171,,
 2016-0058,2016,Grupo inferior,,2,2016-11-05,,Ilaoa & To'omata,PanSa,4,0,,,,,,,RSSSF,rsssf:amsamoa2016:175,,
 2016-0059,2016,Grupo inferior,,2,2016-11-05,,Green Bay,Black Roses,1,1,,,,,,,RSSSF,rsssf:amsamoa2016:176,,
-2016-0060,2016,Grupo inferior,,3,2016-11-12,,Ilaoa & To'omata,Royal Puma,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2016:180,,jogo não disputado: placar dado pela federação
-2016-0061,2016,Grupo inferior,,3,2016-11-12,,Black Roses,PanSa,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2016:181,,jogo não disputado: placar dado pela federação
+2016-0060,2016,Grupo inferior,,3,2016-11-12,,Ilaoa & To'omata,Royal Puma,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2016:180,,"jogo não disputado: placar dado pela federação; awarded 3-0, Royal Puma forfeited"
+2016-0061,2016,Grupo inferior,,3,2016-11-12,,Black Roses,PanSa,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2016:181,,"jogo não disputado: placar dado pela federação; awarded 3-0, PanSa forfeited"
 2016-0062,2016,Grupo inferior,,5,2016-11-26,,Green Bay,Ilaoa & To'omata,3,2,,,,,,,RSSSF,rsssf:amsamoa2016:198,,
-2017-0001,2017,Fase única,,1,2017-09-02,,Black Roses,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:19,,jogo não disputado: placar dado pela federação
+2017-0001,2017,Fase única,,1,2017-09-02,,Black Roses,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:19,,"jogo não disputado: placar dado pela federação; awarded 3-0, Ilaoa & Toomata forfeited"
 2017-0002,2017,Fase única,,1,2017-09-02,,Green Bay,Tafuna Jets,3,1,,,,,,,RSSSF,rsssf:amsamoa2017:20,,
 2017-0003,2017,Fase única,,1,2017-09-02,,Lion Heart,Royal Puma,1,1,,,,,,,RSSSF,rsssf:amsamoa2017:21,,
 2017-0004,2017,Fase única,,1,2017-09-02,,Pago Youth,Utulei Youth,5,0,,,,,,,RSSSF,rsssf:amsamoa2017:22,,
@@ -429,14 +429,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0021,2017,Fase única,,9,2017-10-28,,Lion Heart,Green Bay,2,2,,,,,,,RSSSF,rsssf:amsamoa2017:64,,
 2017-0022,2017,Fase única,,9,2017-10-28,,PanSa,Vaiala Tongan,2,2,,,,,,,RSSSF,rsssf:amsamoa2017:65,,
 2017-0023,2017,Fase única,,9,2017-10-28,,Utulei Youth,Vaiala Tongan B,5,2,,,,,,,RSSSF,rsssf:amsamoa2017:66,,
-2017-0024,2017,Fase única,,9,2017-10-28,,Taputimu Youth,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:67,,jogo não disputado: placar dado pela federação
-2017-0025,2017,Fase única,,9,2017-10-28,,Black Roses,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:68,,jogo não disputado: placar dado pela federação
+2017-0024,2017,Fase única,,9,2017-10-28,,Taputimu Youth,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:67,,"jogo não disputado: placar dado pela federação; awarded 3-0, Ilaoa & Toomata forfeited"
+2017-0025,2017,Fase única,,9,2017-10-28,,Black Roses,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:68,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets disqualified"
 2017-0026,2017,Fase única,,11,2017-11-11,,Pago Youth,PanSa,5,1,,,,,,,RSSSF,rsssf:amsamoa2017:90,,
 2017-0027,2017,Fase única,,11,2017-11-11,,Vaiala Tongan,Green Bay,2,1,,,,,,,RSSSF,rsssf:amsamoa2017:91,,
 2017-0028,2017,Fase única,,11,2017-11-11,,Black Roses,Taputimu Youth,2,1,,,,,,,RSSSF,rsssf:amsamoa2017:92,,
 2017-0029,2017,Fase única,,11,2017-11-11,,Lion Heart,Vaiala Tongan B,3,1,,,,,,,RSSSF,rsssf:amsamoa2017:93,,
-2017-0030,2017,Fase única,,11,2017-11-11,,Royal Puma,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:94,,jogo não disputado: placar dado pela federação
-2017-0031,2017,Fase única,,11,2017-11-11,,Utulei Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:95,,jogo não disputado: placar dado pela federação
+2017-0030,2017,Fase única,,11,2017-11-11,,Royal Puma,Ilaoa & To'omata,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:94,,"jogo não disputado: placar dado pela federação; awarded 3-0, Ilaoa & Toomata forfeited"
+2017-0031,2017,Fase única,,11,2017-11-11,,Utulei Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2017:95,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets disqualified"
 2018-0001,2018,Fase regular,,1,2018-09-15,,Royal Puma,Pago Youth,4,2,,,,,,,RSSSF,rsssf:amsamoa2018:41|ogol:6399917,,
 2018-0002,2018,Fase regular,,1,2018-09-15,,Lion Heart,Utulei Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa2018:42|ogol:6399918,,
 2018-0003,2018,Fase regular,,1,2018-09-15,,Ilaoa & To'omata,Green Bay,3,2,,,,,,,RSSSF,rsssf:amsamoa2018:43|ogol:6399919,,
@@ -471,17 +471,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0032,2018,Fase regular,,6,2018-10-20,,Pago Youth,Green Bay,11,1,,,,,,,RSSSF,rsssf:amsamoa2018:82|ogol:6399948,,
 2018-0033,2018,Fase regular,,6,2018-10-20,,Vaiala Tongan,Royal Puma,3,0,,,,,,,RSSSF,rsssf:amsamoa2018:83|ogol:6399949,,
 2018-0034,2018,Fase regular,,6,2018-10-20,,Taputimu Youth,Lion Heart,2,1,,,,,,,RSSSF,rsssf:amsamoa2018:84|ogol:6399950,,
-2018-0035,2018,Fase regular,,6,2018-10-20,,Pago Youth B,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:85,,jogo não disputado: placar dado pela federação
+2018-0035,2018,Fase regular,,6,2018-10-20,,Pago Youth B,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:85,,jogo não disputado: placar dado pela federação; awarded 3-0; Black Roses forfeited
 2018-0036,2018,Fase regular,,6,2018-10-20,,Utulei Youth,PanSa,6,2,,,,,,,RSSSF,rsssf:amsamoa2018:86,,
 2018-0037,2018,Fase regular,,7,2018-10-27,,Ilaoa & To'omata,Lion Heart,4,0,,,,,,,RSSSF,rsssf:amsamoa2018:89|ogol:6399953,,
-2018-0038,2018,Fase regular,,7,2018-10-27,,Pago Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:90,,jogo não disputado: placar dado pela federação
+2018-0038,2018,Fase regular,,7,2018-10-27,,Pago Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:90,,jogo não disputado: placar dado pela federação; awarded 3-0; Tafuna Jets forfeited
 2018-0039,2018,Fase regular,,7,2018-10-27,,Taputimu Youth,Royal Puma,2,1,,,,,,,RSSSF,rsssf:amsamoa2018:91|ogol:6399955,,
 2018-0040,2018,Fase regular,,7,2018-10-27,,Utulei Youth,Green Bay,6,0,,,,,,,RSSSF,rsssf:amsamoa2018:92,,
 2018-0041,2018,Fase regular,,7,2018-10-27,,Vaiala Tongan,Pago Youth B,5,1,,,,,,,RSSSF,rsssf:amsamoa2018:93,,
 2018-0042,2018,Fase regular,,7,2018-10-27,,Black Roses,PanSa,1,1,,,,,,,RSSSF,rsssf:amsamoa2018:94,,
 2018-0043,2018,Fase regular,,8,2018-11-03,,Pago Youth,Ilaoa & To'omata,3,1,,,,,,,RSSSF,rsssf:amsamoa2018:97|ogol:6399959,,
-2018-0044,2018,Fase regular,,8,2018-11-03,,Royal Puma,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:98,,jogo não disputado: placar dado pela federação
-2018-0045,2018,Fase regular,,8,2018-11-03,,Taputimu Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:99,,jogo não disputado: placar dado pela federação
+2018-0044,2018,Fase regular,,8,2018-11-03,,Royal Puma,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:98,,jogo não disputado: placar dado pela federação; awarded 3-0; Lion Heart forfeited
+2018-0045,2018,Fase regular,,8,2018-11-03,,Taputimu Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:99,,"jogo não disputado: placar dado pela federação; awarded 3-0; Tafuna Jets forfeited, therefore excluded"
 2018-0046,2018,Fase regular,,8,2018-11-03,,Utulei Youth,Pago Youth B,6,0,,,,,,,RSSSF,rsssf:amsamoa2018:100,,
 2018-0047,2018,Fase regular,,8,2018-11-03,,Vaiala Tongan,PanSa,7,0,,,,,,,RSSSF,rsssf:amsamoa2018:101,,
 2018-0048,2018,Fase regular,,8,2018-11-03,,Green Bay,Black Roses,5,1,,,,,,,RSSSF,rsssf:amsamoa2018:102,,
@@ -489,20 +489,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0050,2018,Fase regular,,9,2018-11-10,,Utulei Youth,Royal Puma,3,1,,,,,,,RSSSF,rsssf:amsamoa2018:106|ogol:6399966,,
 2018-0051,2018,Fase regular,,9,2018-11-10,,Lion Heart,Pago Youth B,4,0,,,,,,,RSSSF,rsssf:amsamoa2018:107|ogol:6399967,,
 2018-0052,2018,Fase regular,,9,2018-11-10,,Ilaoa & To'omata,Black Roses,10,0,,,,,,,RSSSF,rsssf:amsamoa2018:108|ogol:6399968,,
-2018-0053,2018,Fase regular,,9,2018-11-10,,Vaiala Tongan,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:109,,jogo não disputado: placar dado pela federação
-2018-0054,2018,Fase regular,,9,2018-11-10,,PanSa,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:110,,jogo não disputado: placar dado pela federação
+2018-0053,2018,Fase regular,,9,2018-11-10,,Vaiala Tongan,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:109,,jogo não disputado: placar dado pela federação; awarded 3-0; Green Bay forfeited
+2018-0054,2018,Fase regular,,9,2018-11-10,,PanSa,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:110,,jogo não disputado: placar dado pela federação; awarded 3-0; Tafuna Jets excluded
 2018-0055,2018,Fase regular,,10,2018-11-17,,Pago Youth,Vaiala Tongan,2,1,,,,,,,RSSSF,rsssf:amsamoa2018:113|ogol:6399971,,
 2018-0056,2018,Fase regular,,10,2018-11-17,,Utulei Youth,Ilaoa & To'omata,2,2,,,,,,,RSSSF,rsssf:amsamoa2018:114|ogol:6399972,,
 2018-0057,2018,Fase regular,,10,2018-11-17,,Royal Puma,PanSa,3,2,,,,,,,RSSSF,rsssf:amsamoa2018:115|ogol:6399973,,
 2018-0058,2018,Fase regular,,10,2018-11-17,,Taputimu Youth,Black Roses,10,1,,,,,,,RSSSF,rsssf:amsamoa2018:116|ogol:6399974,,
-2018-0059,2018,Fase regular,,10,2018-11-17,,Green Bay,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:117,,jogo não disputado: placar dado pela federação
-2018-0060,2018,Fase regular,,10,2018-11-17,,Pago Youth B,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:118,,jogo não disputado: placar dado pela federação
+2018-0059,2018,Fase regular,,10,2018-11-17,,Green Bay,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:117,,"jogo não disputado: placar dado pela federação; awarded 3-0; Lion Heart forfeited, therefore excluded"
+2018-0060,2018,Fase regular,,10,2018-11-17,,Pago Youth B,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:118,,jogo não disputado: placar dado pela federação; awarded 3-0; Tafuna Jets excluded
 2018-0061,2018,Fase regular,,11,2018-11-24,,Pago Youth,Utulei Youth,2,2,,,,,,,RSSSF,rsssf:amsamoa2018:121|ogol:6399977,,
 2018-0062,2018,Fase regular,,11,2018-11-24,,Ilaoa & To'omata,Royal Puma,2,0,,,,,,,RSSSF,rsssf:amsamoa2018:122|ogol:6399978,,
 2018-0063,2018,Fase regular,,11,2018-11-24,,Vaiala Tongan,Black Roses,6,1,,,,,,,RSSSF,rsssf:amsamoa2018:123|ogol:6399979,,
-2018-0064,2018,Fase regular,,11,2018-11-24,,Taputimu Youth,Pago Youth B,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:124,,jogo não disputado: placar dado pela federação
-2018-0065,2018,Fase regular,,11,2018-11-24,,PanSa,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:125,,jogo não disputado: placar dado pela federação
-2018-0066,2018,Fase regular,,11,2018-11-24,,Green Bay,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:126,,jogo não disputado: placar dado pela federação
+2018-0064,2018,Fase regular,,11,2018-11-24,,Taputimu Youth,Pago Youth B,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:124,,jogo não disputado: placar dado pela federação; awarded 3-0; Pago Youth B forfeited
+2018-0065,2018,Fase regular,,11,2018-11-24,,PanSa,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:125,,jogo não disputado: placar dado pela federação; awarded 3-0; Lion Heart excluded
+2018-0066,2018,Fase regular,,11,2018-11-24,,Green Bay,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2018:126,,jogo não disputado: placar dado pela federação; awarded 3-0; Tafuna Jets excluded
 2018-0067,2018,Semifinal,,,2018-12-01,,Pago Youth,Taputimu Youth,4,0,,,,,,,RSSSF,rsssf:amsamoa2018:149|ogol:6443158,,
 2018-0068,2018,Semifinal,,,2018-12-01,,Ilaoa & To'omata,Utulei Youth,0,5,,,,,,,RSSSF,rsssf:amsamoa2018:151|ogol:6443159,,
 2018-0069,2018,Disputa do 3º lugar,,,2018-12-06,,Ilaoa & To'omata,Taputimu Youth,4,2,,,,,,,RSSSF,rsssf:amsamoa2018:155|ogol:6443157,,
@@ -513,11 +513,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0004,2019,Fase regular,,1,2019-08-24,,Lion Heart,Ilaoa & To'omata,1,1,,,,,,,RSSSF,rsssf:amsamoa2019:45,,
 2019-0005,2019,Fase regular,,1,2019-08-24,,Pago Youth,Black Roses,27,0,,,,,,,RSSSF,rsssf:amsamoa2019:46,,Black Roses showed with 9 players; corrigido: a nota continua na linha de baixo (o resto é do troféu de desafio)
 2019-0006,2019,Fase regular,,2,2019-08-31,,Vaiala Tongan,Green Bay,5,0,,,,,,,RSSSF,rsssf:amsamoa2019:50,,
-2019-0007,2019,Fase regular,,2,2019-08-31,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:51,,jogo não disputado: placar dado pela federação
+2019-0007,2019,Fase regular,,2,2019-08-31,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:51,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets dns"
 2019-0008,2019,Fase regular,,2,2019-08-31,,Black Roses,Taputimu Youth,1,14,,,,,,,RSSSF,rsssf:amsamoa2019:52,,
 2019-0009,2019,Fase regular,,2,2019-08-31,,Utulei Youth,Ilaoa & To'omata,10,3,,,,,,,RSSSF,rsssf:amsamoa2019:53,,
 2019-0010,2019,Fase regular,,2,2019-08-31,,PanSa,Royal Puma,0,4,,,,,,,RSSSF,rsssf:amsamoa2019:54,,
-2019-0011,2019,Fase regular,,3,2019-09-07,,Utulei Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:58,,jogo não disputado: placar dado pela federação
+2019-0011,2019,Fase regular,,3,2019-09-07,,Utulei Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:58,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets dns"
 2019-0012,2019,Fase regular,,3,2019-09-07,,Black Roses,Royal Puma,0,13,,,,,,,RSSSF,rsssf:amsamoa2019:59,,reported 13-0 but that seems absurd
 2019-0013,2019,Fase regular,,3,2019-09-07,,Vaiala Tongan,Ilaoa & To'omata,1,1,,,,,,,RSSSF,rsssf:amsamoa2019:60,,
 2019-0014,2019,Fase regular,,3,2019-09-07,,Pago Youth,Green Bay,14,0,,,,,,,RSSSF,rsssf:amsamoa2019:61,,
@@ -526,23 +526,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0017,2019,Fase regular,,4,2019-09-14,,Utulei Youth,PanSa,6,0,,,,,,,RSSSF,rsssf:amsamoa2019:67,,
 2019-0018,2019,Fase regular,,4,2019-09-14,,Black Roses,Lion Heart,1,2,,,,,,,RSSSF,rsssf:amsamoa2019:68,,
 2019-0019,2019,Fase regular,,4,2019-09-14,,Pago Youth,Taputimu Youth,6,2,,,,,,,RSSSF,rsssf:amsamoa2019:69,,
-2019-0020,2019,Fase regular,,4,2019-09-14,,Vaiala Tongan,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:70,,jogo não disputado: placar dado pela federação
+2019-0020,2019,Fase regular,,4,2019-09-14,,Vaiala Tongan,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:70,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets disqualified"
 2019-0021,2019,Fase regular,,5,2019-09-28,,Royal Puma,Pago Youth,3,9,,,,,,,RSSSF,rsssf:amsamoa2019:74,,
 2019-0022,2019,Fase regular,,5,2019-09-28,,Green Bay,Taputimu Youth,0,3,,,,,,,RSSSF,rsssf:amsamoa2019:75,,
 2019-0023,2019,Fase regular,,5,2019-09-28,,Black Roses,Utulei Youth,0,5,,,,,,,RSSSF,rsssf:amsamoa2019:76,,
 2019-0024,2019,Fase regular,,5,2019-09-28,,Vaiala Tongan,PanSa,0,3,,,,,,,RSSSF,rsssf:amsamoa2019:77,,
-2019-0025,2019,Fase regular,,5,2019-09-28,,Tafuna Jets,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:78,,jogo não disputado: placar dado pela federação
+2019-0025,2019,Fase regular,,5,2019-09-28,,Tafuna Jets,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:78,,"jogo não disputado: placar dado pela federação; awarded 0-3, Tafuna Jets disqualified"
 2019-0026,2019,Fase regular,,6,2019-10-05,,Vaiala Tongan,Black Roses,7,1,,,,,,,RSSSF,rsssf:amsamoa2019:82,,
 2019-0027,2019,Fase regular,,6,2019-10-05,,Pago Youth,Lion Heart,5,1,,,,,,,RSSSF,rsssf:amsamoa2019:83,,
-2019-0028,2019,Fase regular,,6,2019-10-05,,Green Bay,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:84,,jogo não disputado: placar dado pela federação
+2019-0028,2019,Fase regular,,6,2019-10-05,,Green Bay,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:84,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets disqualified"
 2019-0029,2019,Fase regular,,6,2019-10-05,,Taputimu Youth,Royal Puma,5,8,,,,,,,RSSSF,rsssf:amsamoa2019:85,,
 2019-0030,2019,Fase regular,,6,2019-10-05,,Ilaoa & To'omata,PanSa,0,3,,,,,,,RSSSF,rsssf:amsamoa2019:86,,
 2019-0031,2019,Fase regular,,7,2019-10-12,,Royal Puma,Green Bay,3,0,,,,,,,RSSSF,rsssf:amsamoa2019:90,,
 2019-0032,2019,Fase regular,,7,2019-10-12,,Pago Youth,Utulei Youth,2,1,,,,,,,RSSSF,rsssf:amsamoa2019:91,,
-2019-0033,2019,Fase regular,,7,2019-10-12,,Tafuna Jets,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:92,,jogo não disputado: placar dado pela federação
+2019-0033,2019,Fase regular,,7,2019-10-12,,Tafuna Jets,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:92,,"jogo não disputado: placar dado pela federação; awarded 0-3, Tafuna Jets disqualified"
 2019-0034,2019,Fase regular,,7,2019-10-12,,Black Roses,Ilaoa & To'omata,1,9,,,,,,,RSSSF,rsssf:amsamoa2019:93,,
 2019-0035,2019,Fase regular,,7,2019-10-12,,Lion Heart,Taputimu Youth,4,3,,,,,,,RSSSF,rsssf:amsamoa2019:94,,
-2019-0036,2019,Fase regular,,8,2019-10-19,,Black Roses,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:100,,jogo não disputado: placar dado pela federação
+2019-0036,2019,Fase regular,,8,2019-10-19,,Black Roses,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:100,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets disqualified"
 2019-0037,2019,Fase regular,,8,2019-10-19,,Royal Puma,Lion Heart,7,2,,,,,,,RSSSF,rsssf:amsamoa2019:101,,
 2019-0038,2019,Fase regular,,8,2019-10-19,,Vaiala Tongan,Pago Youth,2,5,,,,,,,RSSSF,rsssf:amsamoa2019:102,,
 2019-0039,2019,Fase regular,,8,2019-10-19,,Utulei Youth,Taputimu Youth,4,2,,,,,,,RSSSF,rsssf:amsamoa2019:103,,
@@ -551,14 +551,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0042,2019,Fase regular,,9,2019-10-26,,Taputimu Youth,Vaiala Tongan,2,7,,,,,,,RSSSF,rsssf:amsamoa2019:109,,
 2019-0043,2019,Fase regular,,9,2019-10-26,,Ilaoa & To'omata,Pago Youth,1,8,,,,,,,RSSSF,rsssf:amsamoa2019:110,,
 2019-0044,2019,Fase regular,,9,2019-10-26,,PanSa,Black Roses,3,0,,,,,,,RSSSF,rsssf:amsamoa2019:111,,
-2019-0045,2019,Fase regular,,9,2019-10-26,,Green Bay,Lion Heart,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:112,,jogo não disputado: placar dado pela federação
-2019-0046,2019,Fase regular,,10,2019-11-02,,Pago Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:116,,jogo não disputado: placar dado pela federação
+2019-0045,2019,Fase regular,,9,2019-10-26,,Green Bay,Lion Heart,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:112,,"jogo não disputado: placar dado pela federação; awarded 0-3, Green Bay disqualified"
+2019-0046,2019,Fase regular,,10,2019-11-02,,Pago Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2019:116,,"jogo não disputado: placar dado pela federação; awarded 3-0, Tafuna Jets disqualified"
 2019-0047,2019,Fase regular,,10,2019-11-02,,Vaiala Tongan,Royal Puma,1,4,,,,,,,RSSSF,rsssf:amsamoa2019:117,,
 2019-0048,2019,Fase regular,,10,2019-11-02,,Lion Heart,Utulei Youth,0,2,,,,,,,RSSSF,rsssf:amsamoa2019:118,,
 2019-0049,2019,Fase regular,,10,2019-11-02,,Taputimu Youth,Ilaoa & To'omata,1,12,,,,,,,RSSSF,rsssf:amsamoa2019:119,,
-2019-0050,2019,Fase regular,,10,2019-11-02,,Green Bay,Black Roses,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:120,,jogo não disputado: placar dado pela federação
-2019-0051,2019,Fase regular,,11,2019-11-11,,Tafuna Jets,Taputimu Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:124,,jogo não disputado: placar dado pela federação
-2019-0052,2019,Fase regular,,11,2019-11-11,,Green Bay,Utulei Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:125,,jogo não disputado: placar dado pela federação
+2019-0050,2019,Fase regular,,10,2019-11-02,,Green Bay,Black Roses,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:120,,"jogo não disputado: placar dado pela federação; awarded 0-3, Green Bay disqualified"
+2019-0051,2019,Fase regular,,11,2019-11-11,,Tafuna Jets,Taputimu Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:124,,"jogo não disputado: placar dado pela federação; awarded 0-3, Tafuna Jets disqualified"
+2019-0052,2019,Fase regular,,11,2019-11-11,,Green Bay,Utulei Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2019:125,,"jogo não disputado: placar dado pela federação; awarded 0-3, Green Bay disqualified"
 2019-0053,2019,Fase regular,,11,2019-11-11,,PanSa,Pago Youth,0,12,,,,,,,RSSSF,rsssf:amsamoa2019:126,,
 2019-0054,2019,Fase regular,,11,2019-11-11,,Lion Heart,Vaiala Tongan,0,3,,,,,,,RSSSF,rsssf:amsamoa2019:127,,
 2019-0055,2019,Fase regular,,11,2019-11-11,,Ilaoa & To'omata,Royal Puma,5,0,,,,,,,RSSSF,rsssf:amsamoa2019:128,,
@@ -613,7 +613,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0039,2021,Fase única,,8,2021-10-09,,Pago Youth,Lion Heart,4,0,,,,,,,RSSSF,rsssf:amsamoa2021:84|ogol:8753254,,
 2021-0040,2021,Fase única,,8,2021-10-09,,Royal Puma,Utulei Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa2021:85|ogol:8753255,,
 2021-0041,2021,Fase única,,9,2021-10-16,,Vaiala Tongan,Utulei Youth,3,1,,,,,,,RSSSF,rsssf:amsamoa2021:88|ogol:8753256,,
-2021-0042,2021,Fase única,,9,2021-10-16,,Black Roses,Tafuna Jets,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2021:89,,jogo não disputado: placar dado pela federação
+2021-0042,2021,Fase única,,9,2021-10-16,,Black Roses,Tafuna Jets,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2021:89,,"jogo não disputado: placar dado pela federação; awarded 0-3, Black Roses forfeited"
 2021-0043,2021,Fase única,,9,2021-10-16,,Royal Puma,Lion Heart,2,2,,,,,,,RSSSF,rsssf:amsamoa2021:90|ogol:8753258,,
 2021-0044,2021,Fase única,,9,2021-10-16,,Ilaoa & To'omata,Pago Youth,2,1,,,,,,,RSSSF,rsssf:amsamoa2021:91|ogol:8753259,,
 2021-0045,2021,Fase única,,9,2021-10-16,,PanSa,Green Bay,7,3,,,,,,,RSSSF,rsssf:amsamoa2021:92|ogol:8753260,,
@@ -629,7 +629,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0055,2021,Fase única,,11,2021-10-30,,Tafuna Jets,Pago Youth,0,5,,,,,,,RSSSF,rsssf:amsamoa2021:119|ogol:8753270,,
 2021-0056,2021,Fase única,,12,2021-11-06,,Vaiala Tongan,PanSa,2,0,,,,,,,RSSSF,rsssf:amsamoa2021:122|ogol:8753271,,
 2021-0057,2021,Fase única,,12,2021-11-06,,Green Bay,Pago Youth,1,15,,,,,,,RSSSF,rsssf:amsamoa2021:123|ogol:8753272,,
-2021-0058,2021,Fase única,,12,2021-11-06,,Black Roses,Lion Heart,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2021:124,,jogo não disputado: placar dado pela federação
+2021-0058,2021,Fase única,,12,2021-11-06,,Black Roses,Lion Heart,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2021:124,,jogo não disputado: placar dado pela federação; awarded 0-3
 2021-0059,2021,Fase única,,12,2021-11-06,,Ilaoa & To'omata,Utulei Youth,1,6,,,,,,,RSSSF,rsssf:amsamoa2021:125|ogol:8753274,,
 2021-0060,2021,Fase única,,12,2021-11-06,,Tafuna Jets,Royal Puma,1,9,,,,,,,RSSSF,rsssf:amsamoa2021:126|ogol:8753275,,
 2021-0061,2021,Fase única,,13,2021-11-13,,Green Bay,Royal Puma,1,7,,,,,,,RSSSF,rsssf:amsamoa2021:129|ogol:8753276,,
@@ -637,29 +637,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0063,2021,Fase única,,13,2021-11-13,,Lion Heart,Ilaoa & To'omata,3,1,,,,,,,RSSSF,rsssf:amsamoa2021:131|ogol:8753278,,
 2021-0064,2021,Fase única,,13,2021-11-13,,Pago Youth,Black Roses,22,0,,,,,,,RSSSF,rsssf:amsamoa2021:132|ogol:8753279,,
 2021-0065,2021,Fase única,,13,2021-11-13,,Utulei Youth,PanSa,2,1,,,,,,,RSSSF,rsssf:amsamoa2021:133|ogol:8753280,,
-2021-0066,2021,Fase única,,14,2021-11-20,,PanSa,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:136,,jogo não disputado: placar dado pela federação
+2021-0066,2021,Fase única,,14,2021-11-20,,PanSa,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:136,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0067,2021,Fase única,,14,2021-11-20,,Royal Puma,Pago Youth,2,2,,,,,,,RSSSF,rsssf:amsamoa2021:137|ogol:8753282,,
-2021-0068,2021,Fase única,,14,2021-11-20,,Vaiala Tongan,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:138,,jogo não disputado: placar dado pela federação
+2021-0068,2021,Fase única,,14,2021-11-20,,Vaiala Tongan,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:138,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0069,2021,Fase única,,14,2021-11-20,,Utulei Youth,Tafuna Jets,6,0,,,,,,,RSSSF,rsssf:amsamoa2021:139|ogol:8753284,,
-2021-0070,2021,Fase única,,14,2021-11-20,,Ilaoa & To'omata,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:140,,jogo não disputado: placar dado pela federação
-2021-0071,2021,Fase única,,15,2021-11-27,,Royal Puma,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:143,,jogo não disputado: placar dado pela federação
+2021-0070,2021,Fase única,,14,2021-11-20,,Ilaoa & To'omata,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:140,,jogo não disputado: placar dado pela federação; awarded 3-0
+2021-0071,2021,Fase única,,15,2021-11-27,,Royal Puma,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:143,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0072,2021,Fase única,,15,2021-11-27,,Green Bay,Utulei Youth,2,8,,,,,,,RSSSF,rsssf:amsamoa2021:144|ogol:8753287,,
-2021-0073,2021,Fase única,,15,2021-11-27,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:145,,jogo não disputado: placar dado pela federação
+2021-0073,2021,Fase única,,15,2021-11-27,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:145,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0074,2021,Fase única,,15,2021-11-27,,Vaiala Tongan,Pago Youth,6,1,,,,,,,RSSSF,rsssf:amsamoa2021:146|ogol:8753289,,
 2021-0075,2021,Fase única,,15,2021-11-27,,PanSa,Ilaoa & To'omata,2,6,,,,,,,RSSSF,rsssf:amsamoa2021:147|ogol:8753290,,
-2021-0076,2021,Fase única,,16,2021-12-07,,PanSa,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:151,,jogo não disputado: placar dado pela federação
+2021-0076,2021,Fase única,,16,2021-12-07,,PanSa,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:151,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0077,2021,Fase única,,16,2021-12-07,,Tafuna Jets,Ilaoa & To'omata,0,17,,,,,,,RSSSF,rsssf:amsamoa2021:152|ogol:8753292,,
 2021-0078,2021,Fase única,,16,2021-12-07,,Vaiala Tongan,Royal Puma,0,0,,,,,,,RSSSF,rsssf:amsamoa2021:153|ogol:8753293,,
 2021-0079,2021,Fase única,,16,2021-12-08,,Green Bay,Lion Heart,2,3,,,,,,,RSSSF,rsssf:amsamoa2021:155|ogol:8753294,,
 2021-0080,2021,Fase única,,16,2021-12-08,,Pago Youth,Utulei Youth,3,2,,,,,,,RSSSF,rsssf:amsamoa2021:156|ogol:8753295,,
-2021-0081,2021,Fase única,,17,2021-12-11,,Black Roses,Vaiala Tongan,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2021:159,,jogo não disputado: placar dado pela federação
-2021-0082,2021,Fase única,,17,2021-12-11,,PanSa,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:160,,jogo não disputado: placar dado pela federação
+2021-0081,2021,Fase única,,17,2021-12-11,,Black Roses,Vaiala Tongan,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2021:159,,jogo não disputado: placar dado pela federação; awarded 0-3
+2021-0082,2021,Fase única,,17,2021-12-11,,PanSa,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:160,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0083,2021,Fase única,,17,2021-12-11,,Green Bay,Ilaoa & To'omata,3,9,,,,,,,RSSSF,rsssf:amsamoa2021:161|ogol:8753298,,
 2021-0084,2021,Fase única,,17,2021-12-11,,Lion Heart,Pago Youth,0,5,,,,,,,RSSSF,rsssf:amsamoa2021:162|ogol:8753299,,
 2021-0085,2021,Fase única,,17,2021-12-11,,Utulei Youth,Royal Puma,3,5,,,,,,,RSSSF,rsssf:amsamoa2021:163|ogol:8753300,,
 2021-0086,2021,Fase única,,18,2021-12-15,,Utulei Youth,Vaiala Tongan,1,4,,,,,,,RSSSF,rsssf:amsamoa2021:167|ogol:8753301,,
 2021-0087,2021,Fase única,,18,2021-12-15,,Green Bay,PanSa,1,2,,,,,,,RSSSF,rsssf:amsamoa2021:168|ogol:8753302,,
-2021-0088,2021,Fase única,,18,2021-12-16,,Tafuna Jets,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:170,,jogo não disputado: placar dado pela federação
+2021-0088,2021,Fase única,,18,2021-12-16,,Tafuna Jets,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2021:170,,jogo não disputado: placar dado pela federação; awarded 3-0
 2021-0089,2021,Fase única,,18,2021-12-16,,Lion Heart,Royal Puma,1,3,,,,,,,RSSSF,rsssf:amsamoa2021:171|ogol:8753304,,
 2021-0090,2021,Fase única,,18,2021-12-16,,Pago Youth,Ilaoa & To'omata,5,2,,,,,,,RSSSF,rsssf:amsamoa2021:172|ogol:8753305,,
 2022-0001,2022,Fase única,,1,2022-07-30,,Royal Puma,Tafuna Jets,3,2,,,,,,,RSSSF,rsssf:amsamoa2022:34|ogol:9395567,,
@@ -677,7 +677,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0013,2022,Fase única,,3,2022-08-13,,Royal Puma,Black Roses,6,0,,,,,,,RSSSF,rsssf:amsamoa2022:53|ogol:9395579,,
 2022-0014,2022,Fase única,,3,2022-08-13,,Ilaoa & To'omata,Pago Youth,3,3,,,,,,,RSSSF,rsssf:amsamoa2022:54|ogol:9395580,,
 2022-0015,2022,Fase única,,3,2022-08-13,,Taputimu Youth,Lion Heart,1,4,,,,,,,RSSSF,rsssf:amsamoa2022:55|ogol:9395581,,
-2022-0016,2022,Fase única,,4,2022-08-20,,Lion Heart,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2022:59,,jogo não disputado: placar dado pela federação
+2022-0016,2022,Fase única,,4,2022-08-20,,Lion Heart,Utulei Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2022:59,,jogo não disputado: placar dado pela federação; awarded 3-0
 2022-0017,2022,Fase única,,4,2022-08-20,,Ilaoa & To'omata,Royal Puma,3,3,,,,,,,RSSSF,rsssf:amsamoa2022:60|ogol:9395583,,
 2022-0018,2022,Fase única,,4,2022-08-20,,PanSa,Green Bay,3,4,,,,,,,RSSSF,rsssf:amsamoa2022:61|ogol:9395584,,
 2022-0019,2022,Fase única,,4,2022-08-20,,Vaiala Tongan,Black Roses,6,2,,,,,,,RSSSF,rsssf:amsamoa2022:62|ogol:9395585,,
@@ -691,9 +691,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0027,2022,Fase única,,6,2022-09-03,,PanSa,Ilaoa & To'omata,0,1,,,,,,,RSSSF,rsssf:amsamoa2022:76|ogol:9395593,,
 2022-0028,2022,Fase única,,6,2022-09-03,,Utulei Youth,Pago Youth,2,4,,,,,,,RSSSF,rsssf:amsamoa2022:77|ogol:9395594,,
 2022-0029,2022,Fase única,,6,2022-09-03,,Lion Heart,Royal Puma,0,0,,,,,,,RSSSF,rsssf:amsamoa2022:78|ogol:9395595,,
-2022-0030,2022,Fase única,,6,2022-09-03,,Tafuna Jets,Black Roses,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:79,,jogo não disputado: placar dado pela federação
+2022-0030,2022,Fase única,,6,2022-09-03,,Tafuna Jets,Black Roses,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:79,,jogo não disputado: placar dado pela federação; awarded 0-3
 2022-0031,2022,Fase única,,7,2022-09-05,,Taputimu Youth,Pago Youth,0,9,,,,,,,RSSSF,rsssf:amsamoa2022:83|ogol:9395597,,
-2022-0032,2022,Fase única,,7,2022-09-05,,Tafuna Jets,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:84,,jogo não disputado: placar dado pela federação
+2022-0032,2022,Fase única,,7,2022-09-05,,Tafuna Jets,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:84,,jogo não disputado: placar dado pela federação; awarded 0-3
 2022-0033,2022,Fase única,,7,2022-09-05,,Green Bay,Black Roses,2,2,,,,,,,RSSSF,rsssf:amsamoa2022:85|ogol:9395599,,
 2022-0034,2022,Fase única,,7,2022-09-05,,Utulei Youth,Royal Puma,1,3,,,,,,,RSSSF,rsssf:amsamoa2022:86|ogol:9395600,,
 2022-0035,2022,Fase única,,7,2022-09-05,,Lion Heart,Vaiala Tongan,2,1,,,,,,,RSSSF,rsssf:amsamoa2022:87|ogol:9395601,,
@@ -710,7 +710,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0046,2022,Fase única,,10,2022-09-24,,Ilaoa & To'omata,Taputimu Youth,3,0,,,,,,,RSSSF,rsssf:amsamoa2022:107|ogol:9395612,,
 2022-0047,2022,Fase única,,10,2022-09-24,,Royal Puma,Vaiala Tongan,6,1,,,,,,,RSSSF,rsssf:amsamoa2022:108|ogol:9395613,,
 2022-0048,2022,Fase única,,10,2022-09-24,,Utulei Youth,Tafuna Jets,2,1,,,,,,,RSSSF,rsssf:amsamoa2022:109|ogol:9395614,,
-2022-0049,2022,Fase única,,10,2022-09-24,,Green Bay,Lion Heart,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:110,,jogo não disputado: placar dado pela federação
+2022-0049,2022,Fase única,,10,2022-09-24,,Green Bay,Lion Heart,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:110,,jogo não disputado: placar dado pela federação; awarded 0-3
 2022-0050,2022,Fase única,,10,2022-09-24,,Pago Youth,PanSa,2,2,,,,,,,RSSSF,rsssf:amsamoa2022:111|ogol:9395616,,
 2022-0051,2022,Fase única,,11,2022-10-01,,Pago Youth,Tafuna Jets,15,0,,,,,,,RSSSF,rsssf:amsamoa2022:115|ogol:9395617,,
 2022-0052,2022,Fase única,,11,2022-10-01,,Black Roses,Lion Heart,0,2,,,,,,,RSSSF,rsssf:amsamoa2022:116|ogol:9395618,,
@@ -727,7 +727,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0063,2022,Fase única,,13,2022-10-10,,Tafuna Jets,Vaiala Tongan,2,2,,,,,,,RSSSF,rsssf:amsamoa2022:147|ogol:9395629,,
 2022-0064,2022,Fase única,,13,2022-10-10,,Green Bay,Royal Puma,0,1,,,,,,,RSSSF,rsssf:amsamoa2022:148|ogol:9395630,,
 2022-0065,2022,Fase única,,13,2022-10-10,,Taputimu Youth,PanSa,1,5,,,,,,,RSSSF,rsssf:amsamoa2022:149|ogol:9395631,,
-2022-0066,2022,Fase única,,14,2022-10-15,,Green Bay,Vaiala Tongan,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:153,,jogo não disputado: placar dado pela federação
+2022-0066,2022,Fase única,,14,2022-10-15,,Green Bay,Vaiala Tongan,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:153,,jogo não disputado: placar dado pela federação; awarded 0-3
 2022-0067,2022,Fase única,,14,2022-10-15,,Pago Youth,Ilaoa & To'omata,0,0,,,,,,,RSSSF,rsssf:amsamoa2022:154|ogol:9395633,,
 2022-0068,2022,Fase única,,14,2022-10-15,,Tafuna Jets,PanSa,0,3,,,,,,,RSSSF,rsssf:amsamoa2022:155|ogol:9395634,,
 2022-0069,2022,Fase única,,14,2022-10-15,,Black Roses,Royal Puma,0,3,,,,,,,RSSSF,rsssf:amsamoa2022:156|ogol:9395635,,
@@ -750,19 +750,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0086,2022,Fase única,,18,2022-11-12,,Royal Puma,Utulei Youth,2,1,,,,,,,RSSSF,rsssf:amsamoa2022:185|ogol:9395652,,
 2022-0087,2022,Fase única,,18,2022-11-12,,Pago Youth,Taputimu Youth,10,2,,,,,,,RSSSF,rsssf:amsamoa2022:186|ogol:9395653,,
 2022-0088,2022,Fase única,,18,2022-11-12,,Ilaoa & To'omata,Tafuna Jets,6,0,,,,,,,RSSSF,rsssf:amsamoa2022:187|ogol:9395654,,
-2022-0089,2022,Fase única,,18,2022-11-12,,Black Roses,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2022:188,,jogo não disputado: placar dado pela federação
+2022-0089,2022,Fase única,,18,2022-11-12,,Black Roses,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2022:188,,jogo não disputado: placar dado pela federação; awarded 3-0
 2022-0090,2022,Fase única,,18,2022-11-12,,Vaiala Tongan,Lion Heart,8,1,,,,,,,RSSSF,rsssf:amsamoa2022:189|ogol:9395656,,
 2022-0091,2022,Fase única,,19,2022-11-19,,Taputimu Youth,Black Roses,2,4,,,,,,,RSSSF,rsssf:amsamoa2022:193|ogol:9395657,,
 2022-0092,2022,Fase única,,19,2022-11-19,,Royal Puma,Pago Youth,0,2,,,,,,,RSSSF,rsssf:amsamoa2022:194|ogol:9395658,,
 2022-0093,2022,Fase única,,19,2022-11-19,,Ilaoa & To'omata,Green Bay,12,0,,,,,,,RSSSF,rsssf:amsamoa2022:195|ogol:9395659,,
 2022-0094,2022,Fase única,,19,2022-11-19,,Vaiala Tongan,Utulei Youth,4,2,,,,,,,RSSSF,rsssf:amsamoa2022:196|ogol:9395660,,
-2022-0095,2022,Fase única,,19,2022-11-19,,PanSa,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2022:197,,jogo não disputado: placar dado pela federação
+2022-0095,2022,Fase única,,19,2022-11-19,,PanSa,Lion Heart,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2022:197,,jogo não disputado: placar dado pela federação; awarded 3-0
 2022-0096,2022,Fase única,,20,2022-11-26,,Royal Puma,Taputimu Youth,12,0,,,,,,,RSSSF,rsssf:amsamoa2022:201|ogol:9395662,,
-2022-0097,2022,Fase única,,20,2022-11-26,,Lion Heart,Tafuna Jets,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:202,,jogo não disputado: placar dado pela federação
+2022-0097,2022,Fase única,,20,2022-11-26,,Lion Heart,Tafuna Jets,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:202,,jogo não disputado: placar dado pela federação; awarded 0-3
 2022-0098,2022,Fase única,,20,2022-11-26,,Ilaoa & To'omata,Black Roses,7,0,,,,,,,RSSSF,rsssf:amsamoa2022:203|ogol:9395664,,
 2022-0099,2022,Fase única,,20,2022-11-26,,PanSa,Utulei Youth,4,1,,,,,,,RSSSF,rsssf:amsamoa2022:204|ogol:9395665,,
 2022-0100,2022,Fase única,,20,2022-11-26,,Vaiala Tongan,Pago Youth,1,6,,,,,,,RSSSF,rsssf:amsamoa2022:205|ogol:9395666,,
-2022-0101,2022,Fase única,,21,2022-12-03,,Taputimu Youth,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:209,,jogo não disputado: placar dado pela federação
+2022-0101,2022,Fase única,,21,2022-12-03,,Taputimu Youth,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2022:209,,jogo não disputado: placar dado pela federação; awarded 0-3
 2022-0102,2022,Fase única,,21,2022-12-03,,Vaiala Tongan,Royal Puma,1,1,,,,,,,RSSSF,rsssf:amsamoa2022:210|ogol:9395668,,
 2022-0103,2022,Fase única,,21,2022-12-03,,Tafuna Jets,Utulei Youth,1,6,,,,,,,RSSSF,rsssf:amsamoa2022:211|ogol:9395669,,
 2022-0104,2022,Fase única,,21,2022-12-03,,Lion Heart,Green Bay,1,4,,,,,,,RSSSF,rsssf:amsamoa2022:212|ogol:9395670,,
@@ -782,7 +782,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0008,2023,Fase regular,,2,2023-08-12,,Ilaoa & To'omata,Utulei Youth,10,2,,,,,,,RSSSF,rsssf:amsamoa2023:48|ogol:9959860,,
 2023-0009,2023,Fase regular,,2,2023-08-12,,Black Roses,Tafuna Jets,2,6,,,,,,,RSSSF,rsssf:amsamoa2023:49|ogol:9959861,,
 2023-0010,2023,Fase regular,,2,2023-08-12,,Green Bay,Royal Puma,0,15,,,,,,,RSSSF,rsssf:amsamoa2023:50|ogol:9959862,,
-2023-0011,2023,Fase regular,,3,2023-08-26,,Tafuna Jets,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:54,,jogo não disputado: placar dado pela federação
+2023-0011,2023,Fase regular,,3,2023-08-26,,Tafuna Jets,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:54,,"jogo não disputado: placar dado pela federação; awarded 0-3, Tafuna forfeited"
 2023-0012,2023,Fase regular,,3,2023-08-26,,PanSa,Black Roses,8,1,,,,,,,RSSSF,rsssf:amsamoa2023:55|ogol:9959864,,
 2023-0013,2023,Fase regular,,3,2023-08-26,,Utulei Youth,Green Bay,2,3,,,,,,,RSSSF,rsssf:amsamoa2023:56|ogol:9959865,,
 2023-0014,2023,Fase regular,,3,2023-08-26,,Vaiala Tongan,Lion Heart,3,9,,,,,,,RSSSF,rsssf:amsamoa2023:57|ogol:9959866,,
@@ -795,35 +795,35 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0021,2023,Fase regular,,5,2023-09-04,,Lion Heart,Ilaoa & To'omata,1,14,,,,,,,RSSSF,rsssf:amsamoa2023:70|ogol:9959873,,
 2023-0022,2023,Fase regular,,5,2023-09-04,,Utulei Youth,Pago Youth,0,2,,,,,,,RSSSF,rsssf:amsamoa2023:71|ogol:9959874,,
 2023-0023,2023,Fase regular,,5,2023-09-04,,Vaiala Tongan,Black Roses,8,3,,,,,,,RSSSF,rsssf:amsamoa2023:72|ogol:9959875,,
-2023-0024,2023,Fase regular,,5,2023-09-04,,Tafuna Jets,Taputimu Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:73,,jogo não disputado: placar dado pela federação
+2023-0024,2023,Fase regular,,5,2023-09-04,,Tafuna Jets,Taputimu Youth,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:73,,"jogo não disputado: placar dado pela federação; awarded 0-3, Tafuna forfeited"
 2023-0025,2023,Fase regular,,5,2023-09-04,,PanSa,Green Bay,6,2,,,,,,,RSSSF,rsssf:amsamoa2023:74|ogol:9959877,,
 2023-0026,2023,Fase regular,,6,2023-09-09,,Pago Youth,Tafuna Jets,23,0,,,,,,,RSSSF,rsssf:amsamoa2023:78|ogol:9959878,,
 2023-0027,2023,Fase regular,,6,2023-09-09,,Ilaoa & To'omata,Vaiala Tongan,5,3,,,,,,,RSSSF,rsssf:amsamoa2023:79|ogol:9959879,,
 2023-0028,2023,Fase regular,,6,2023-09-09,,Green Bay,Lion Heart,3,3,,,,,,,RSSSF,rsssf:amsamoa2023:80|ogol:9959880,,
 2023-0029,2023,Fase regular,,6,2023-09-09,,Taputimu Youth,PanSa,0,7,,,,,,,RSSSF,rsssf:amsamoa2023:81|ogol:9959881,,
 2023-0030,2023,Fase regular,,6,2023-09-09,,Royal Puma,Utulei Youth,0,1,,,,,,,RSSSF,rsssf:amsamoa2023:82|ogol:9959882,,
-2023-0031,2023,Fase regular,,7,2023-09-16,,Lion Heart,Taputimu Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:86,,jogo não disputado: placar dado pela federação
-2023-0032,2023,Fase regular,,7,2023-09-16,,Tafuna Jets,Royal Puma,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:87,,jogo não disputado: placar dado pela federação
+2023-0031,2023,Fase regular,,7,2023-09-16,,Lion Heart,Taputimu Youth,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:86,,jogo não disputado: placar dado pela federação; awarded 3-0
+2023-0032,2023,Fase regular,,7,2023-09-16,,Tafuna Jets,Royal Puma,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:87,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0033,2023,Fase regular,,7,2023-09-16,,Vaiala Tongan,Green Bay,10,1,,,,,,,RSSSF,rsssf:amsamoa2023:88|ogol:9959885,,
-2023-0034,2023,Fase regular,,7,2023-09-16,,Black Roses,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:89,,jogo não disputado: placar dado pela federação
+2023-0034,2023,Fase regular,,7,2023-09-16,,Black Roses,Ilaoa & To'omata,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:89,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0035,2023,Fase regular,,7,2023-09-16,,PanSa,Pago Youth,4,4,,,,,,,RSSSF,rsssf:amsamoa2023:90|ogol:9959887,,
 2023-0036,2023,Fase regular,,8,2023-09-23,,Royal Puma,PanSa,1,0,,,,,,,RSSSF,rsssf:amsamoa2023:94|ogol:9959888,,
-2023-0037,2023,Fase regular,,8,2023-09-23,,Utulei Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:95,,jogo não disputado: placar dado pela federação
+2023-0037,2023,Fase regular,,8,2023-09-23,,Utulei Youth,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:95,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0038,2023,Fase regular,,8,2023-09-23,,Pago Youth,Lion Heart,7,2,,,,,,,RSSSF,rsssf:amsamoa2023:96|ogol:9959890,,
 2023-0039,2023,Fase regular,,8,2023-09-23,,Green Bay,Black Roses,2,4,,,,,,,RSSSF,rsssf:amsamoa2023:97|ogol:9959891,,
 2023-0040,2023,Fase regular,,8,2023-09-23,,Taputimu Youth,Vaiala Tongan,3,7,,,,,,,RSSSF,rsssf:amsamoa2023:98|ogol:9959892,,
-2023-0041,2023,Fase regular,,9,2023-09-30,,Ilaoa & To'omata,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:102,,jogo não disputado: placar dado pela federação
+2023-0041,2023,Fase regular,,9,2023-09-30,,Ilaoa & To'omata,Green Bay,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:102,,jogo não disputado: placar dado pela federação; awarded 3-0
 2023-0042,2023,Fase regular,,9,2023-09-30,,Vaiala Tongan,Pago Youth,2,7,,,,,,,RSSSF,rsssf:amsamoa2023:103|ogol:9959894,,
 2023-0043,2023,Fase regular,,9,2023-09-30,,PanSa,Utulei Youth,0,0,,,,,,,RSSSF,rsssf:amsamoa2023:104|ogol:9959895,,
 2023-0044,2023,Fase regular,,9,2023-09-30,,Lion Heart,Royal Puma,1,4,,,,,,,RSSSF,rsssf:amsamoa2023:105|ogol:9959896,,
 2023-0045,2023,Fase regular,,9,2023-09-30,,Black Roses,Taputimu Youth,4,3,,,,,,,RSSSF,rsssf:amsamoa2023:106|ogol:9959897,,
-2023-0046,2023,Fase regular,,10,2023-10-07,,Tafuna Jets,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:110,,jogo não disputado: placar dado pela federação
+2023-0046,2023,Fase regular,,10,2023-10-07,,Tafuna Jets,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2023:110,,jogo não disputado: placar dado pela federação; awarded 0-3
 2023-0047,2023,Fase regular,,10,2023-10-07,,Taputimu Youth,Ilaoa & To'omata,1,12,,,,,,,RSSSF,rsssf:amsamoa2023:111|ogol:9959899,,
 2023-0048,2023,Fase regular,,10,2023-10-07,,Royal Puma,Vaiala Tongan,7,0,,,,,,,RSSSF,rsssf:amsamoa2023:112|ogol:9959900,,
 2023-0049,2023,Fase regular,,10,2023-10-07,,Pago Youth,Black Roses,10,1,,,,,,,RSSSF,rsssf:amsamoa2023:113|ogol:9959901,,
 2023-0050,2023,Fase regular,,10,2023-10-07,,Utulei Youth,Lion Heart,2,0,,,,,,,RSSSF,rsssf:amsamoa2023:114|ogol:9959902,,
 2023-0051,2023,Fase regular,,11,2023-10-09,,Black Roses,Royal Puma,0,20,,,,,,,RSSSF,rsssf:amsamoa2023:118|ogol:9959903,,data aproximada (RSSSF)
-2023-0052,2023,Fase regular,,11,2023-10-09,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:119,,jogo não disputado: placar dado pela federação; data aproximada (RSSSF)
+2023-0052,2023,Fase regular,,11,2023-10-09,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:119,,jogo não disputado: placar dado pela federação; awarded 3-0; data aproximada (RSSSF)
 2023-0053,2023,Fase regular,,11,2023-10-09,,Vaiala Tongan,Utulei Youth,3,1,,,,,,,RSSSF,rsssf:amsamoa2023:120|ogol:9959905,,data aproximada (RSSSF)
 2023-0054,2023,Fase regular,,11,2023-10-09,,Green Bay,Taputimu Youth,1,7,,,,,,,RSSSF,rsssf:amsamoa2023:121|ogol:9959906,,data aproximada (RSSSF)
 2023-0055,2023,Fase regular,,11,2023-10-09,,Ilaoa & To'omata,Pago Youth,3,1,,,,,,,RSSSF,rsssf:amsamoa2023:122|ogol:9959907,,data aproximada (RSSSF)
@@ -842,7 +842,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0068,2023,Grupo inferior,,13,2023-10-21,,Black Roses,Green Bay,1,4,,,,,,,RSSSF,rsssf:amsamoa2023:206|ogol:9959970,,
 2023-0069,2023,Grupo inferior,,13,2023-10-21,,Lion Heart,Utulei Youth,1,1,,,,,,,RSSSF,rsssf:amsamoa2023:207|ogol:9959971,,
 2023-0070,2023,Grupo inferior,,14,2023-10-28,,Taputimu Youth,Green Bay,5,5,,,,,,,RSSSF,rsssf:amsamoa2023:211|ogol:9959972,,
-2023-0071,2023,Grupo inferior,,14,2023-10-28,,Utulei Youth,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:212,,jogo não disputado: placar dado pela federação
+2023-0071,2023,Grupo inferior,,14,2023-10-28,,Utulei Youth,Black Roses,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:212,,"jogo não disputado: placar dado pela federação; awarded 3-0, Black Roses forfeited"
 2023-0072,2023,Grupo inferior,,15,2023-11-04,,Lion Heart,Green Bay,4,4,,,,,,,RSSSF,rsssf:amsamoa2023:216|ogol:9959974,,
 2023-0073,2023,Grupo inferior,,15,2023-11-04,,Taputimu Youth,Black Roses,2,5,,,,,,,RSSSF,rsssf:amsamoa2023:217|ogol:9959975,,
 2023-0074,2023,Grupo inferior,,16,2023-11-11,,Utulei Youth,Taputimu Youth,3,2,,,,,,,RSSSF,rsssf:amsamoa2023:221|ogol:9959976,,
@@ -907,12 +907,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0058,2024,Fase única,,12,2024-10-12,,Royal Puma,Lion Heart,21,0,,,,,,,RSSSF,rsssf:amsamoa2024:143,,
 2024-0059,2024,Fase única,,12,2024-10-12,,Green Bay,Tafuna Jets,2,3,,,,,,,RSSSF,rsssf:amsamoa2024:144,,
 2024-0060,2024,Fase única,,12,2024-10-12,,Tupulaga Fagasa,PanSa,0,16,,,,,,,RSSSF,rsssf:amsamoa2024:145,,
-2024-0061,2024,Fase única,,13,2024-10-14,,Tupulaga Fagasa,Black Roses,,,,,awd,,,,RSSSF,rsssf:amsamoa2024:149,,"derrota para os dois clubes (decisão fora de campo); corrigido: ""awarded 0-0 loss to both; both dns"": derrota para os dois, como a tabela conta (""four more losses than wins as two matches were awarded a 0-0 loss against both"")"
+2024-0061,2024,Fase única,,13,2024-10-14,,Tupulaga Fagasa,Black Roses,,,,,awd,,,,RSSSF,rsssf:amsamoa2024:149,,"derrota para os dois clubes (decisão fora de campo); awarded 0-0 loss to both; both dns; corrigido: ""awarded 0-0 loss to both; both dns"": derrota para os dois, como a tabela conta (""four more losses than wins as two matches were awarded a 0-0 loss against both"")"
 2024-0062,2024,Fase única,,13,2024-10-14,,Royal Puma,Tafuna Jets,8,2,,,,,,,RSSSF,rsssf:amsamoa2024:150,,
 2024-0063,2024,Fase única,,13,2024-10-14,,Green Bay,Vaiala Tongan,1,4,,,,,,,RSSSF,rsssf:amsamoa2024:151,,
 2024-0064,2024,Fase única,,13,2024-10-14,,Pago Youth,Lion Heart,24,1,,,,,,,RSSSF,rsssf:amsamoa2024:152,,
 2024-0065,2024,Fase única,,13,2024-10-14,,PanSa,Utulei Youth,4,0,,,,,,,RSSSF,rsssf:amsamoa2024:153,,
-2024-0066,2024,Fase única,,14,2024-10-19,,Black Roses,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2024:157,,jogo não disputado: placar dado pela federação
+2024-0066,2024,Fase única,,14,2024-10-19,,Black Roses,PanSa,0,3,,,awd,,,,RSSSF,rsssf:amsamoa2024:157,,jogo não disputado: placar dado pela federação; awarded 0-3
 2024-0067,2024,Fase única,,14,2024-10-19,,Tupulaga Fagasa,Pago Youth,1,20,,,,,,,RSSSF,rsssf:amsamoa2024:158,,
 2024-0068,2024,Fase única,,14,2024-10-19,,Royal Puma,Utulei Youth,10,0,,,,,,,RSSSF,rsssf:amsamoa2024:159,,
 2024-0069,2024,Fase única,,14,2024-10-19,,Ilaoa & To'omata,Tafuna Jets,10,2,,,,,,,RSSSF,rsssf:amsamoa2024:160,,
@@ -921,7 +921,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0072,2024,Fase única,,15,2024-10-26,,Vaiala Tongan,Pago Youth,2,5,,,,,,,RSSSF,rsssf:amsamoa2024:166,,
 2024-0073,2024,Fase única,,15,2024-10-26,,Royal Puma,Ilaoa & To'omata,5,2,,,,,,,RSSSF,rsssf:amsamoa2024:167,,
 2024-0074,2024,Fase única,,15,2024-10-26,,Tafuna Jets,PanSa,1,10,,,,,,,RSSSF,rsssf:amsamoa2024:168,,
-2024-0075,2024,Fase única,,15,2024-10-26,,Utulei Youth,Tupulaga Fagasa,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2024:169,,jogo não disputado: placar dado pela federação
+2024-0075,2024,Fase única,,15,2024-10-26,,Utulei Youth,Tupulaga Fagasa,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2024:169,,jogo não disputado: placar dado pela federação; awarded 3-0
 2024-0076,2024,Fase única,,16,2024-11-02,,Tafuna Jets,Black Roses,3,0,,,,,,,RSSSF,rsssf:amsamoa2024:173,,presumably awarded
 2024-0077,2024,Fase única,,16,2024-11-02,,Royal Puma,Green Bay,18,0,,,,,,,RSSSF,rsssf:amsamoa2024:174,,
 2024-0078,2024,Fase única,,16,2024-11-02,,Lion Heart,Tupulaga Fagasa,3,0,,,,,,,RSSSF,rsssf:amsamoa2024:175,,presumably awarded
@@ -956,4 +956,4 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0107,2024,Fase única,,22,2024-12-07,,Ilaoa & To'omata,Utulei Youth,3,2,,,,,,,RSSSF,rsssf:amsamoa2024:222,,
 2024-0108,2024,Fase única,,22,2024-12-07,,Lion Heart,Vaiala Tongan,0,26,,,,,,,RSSSF,rsssf:amsamoa2024:223,,
 2024-0109,2024,Fase única,,22,2024-12-07,,Pago Youth,PanSa,5,0,,,,,,,RSSSF,rsssf:amsamoa2024:224,,
-2024-0110,2024,Fase única,,22,2024-12-07,,Tupulaga Fagasa,Green Bay,,,,,awd,,,,RSSSF,rsssf:amsamoa2024:225,,"derrota para os dois clubes (decisão fora de campo); corrigido: ""apparently awarded 0-0 loss to both"": derrota para os dois, como a tabela conta (""four more losses than wins as two matches were awarded a 0-0 loss against both"")"
+2024-0110,2024,Fase única,,22,2024-12-07,,Tupulaga Fagasa,Green Bay,,,,,awd,,,,RSSSF,rsssf:amsamoa2024:225,,"derrota para os dois clubes (decisão fora de campo); apparently awarded 0-0 loss to both; corrigido: ""apparently awarded 0-0 loss to both"": derrota para os dois, como a tabela conta (""four more losses than wins as two matches were awarded a 0-0 loss against both"")"

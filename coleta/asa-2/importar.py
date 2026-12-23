@@ -16,7 +16,7 @@ Decisões da coleta (sem recomendação na pesquisa; a opção mais conservadora
 - 2015: os dois jogos jogados pelo Tafuna Jets (3-0 no Black Roses, 2-3 para o Green Bay) foram anulados com a exclusão
   dele (a tabela da página não os conta): "n/p", com o placar de campo na observação; os dois W.O. do Tafuna Jets ("n/p"
   na página) entram como "n/p" com a nota;
-- "bt"/"lt" (só o vencedor, sem placar) = W.O. sem gols ("wo"), como na tuv-1 e na fij-copa;
+- "bt"/"lt" (só o vencedor, sem placar) = vitória sem placar ("vit_m"/"vit_v", revisão de 23/12), como na tuv-1 e na fij-copa;
 - 2014 e 2015: a classificação final é a da página (2014: os números só dos 3 primeiros; 2015: os pontos só dos 2
   primeiros); as tabelas do meio da temporada (2014 depois da 6ª rodada, 2015 depois da 4ª) ficam fora das tabelas
   publicadas, mas são conferidas com os jogos;
@@ -157,11 +157,11 @@ def placar(j) -> tuple:
     """(gols do mandante, do visitante, resultado especial, observações), como o pacote grava."""
     obs = []
     gm, gv, esp = j.gm, j.gv, ""
-    if j.especial in ("wo_m", "wo_v"):
-        venc = j.mandante_ex if j.especial == "wo_m" else j.visitante_ex
+    if j.especial in rsssf_oce.COM_VENCEDOR:
+        venc = j.mandante_ex if j.especial[-1] == "m" else j.visitante_ex
         obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)")
         gm = gv = None
-        esp = "wo"
+        esp = j.especial if j.especial in rsssf_oce.VITORIA else "wo"
     elif j.especial == "anulado":
         obs.append(f"jogo anulado (placar em campo {j.gm}-{j.gv}) com a exclusão do Tafuna Jets; não vale na tabela")
         gm = gv = None
@@ -189,8 +189,8 @@ def soma(jogos: list, ate_linha: int | None = None) -> dict:
         gm, gv, esp, _ = placar(j)
         if esp == "n/p":
             continue
-        if esp == "wo":
-            res = (1, 0) if j.especial == "wo_m" else (0, 1)
+        if j.especial in rsssf_oce.COM_VENCEDOR:
+            res = (1, 0) if j.especial[-1] == "m" else (0, 1)
             gm = gv = 0
         else:
             res = (1 if gm > gv else 0, 1 if gv > gm else 0)
@@ -365,7 +365,7 @@ def main() -> None:
     out += ["", "## Conferência das tabelas com os jogos", "", *[f"- {a}: {'; '.join(nt)}." for a, *_, nt in resumo], "",
             "## Decisões", "", *[f"- {a}: {t}." for a, t in OBS.items()],
             *[f"- {a}: {t}." for a, t in INCOMPLETA.items()],
-            "- \"bt\"/\"lt\" (só o vencedor) = W.O. sem gols (`wo`); o \"Shield\"/\"Cup Match\" (troféu de desafio dentro da "
+            "- \"bt\"/\"lt\" (só o vencedor) = vitória sem placar (`vit_m`/`vit_v`); o \"Shield\"/\"Cup Match\" (troféu de desafio dentro da "
             "liga) sai da nota, como na asa-1.", "",
             "## Correções", "", *([f"- {x}" for x in correcoes] or ["- nenhuma"]), "",
             "## O que não deu para coletar", "", "- Os jogos do playoff de acesso de 2012 (FC SKBC e Taputimu Youth contra Pago "

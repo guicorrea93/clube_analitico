@@ -4,7 +4,7 @@ Cada página traz a seção da FACT ("Fiji Bitter FACT 2005", "FACT 2019"): jogo
 "Round 1 [Jun 9]"), as tabelas dos grupos ("Pool 1", "Group A") e o mata-mata ("Semifinals", "Third Place Match",
 "Final"). O leitor devolve, por ano, os jogos e as tabelas publicadas; os nomes passam por clube() da fij-1.
 
-Jogos sem placar: "A bt B" / "A lt B" (só o vencedor) viram W.O. sem gols, com a observação; "A drw B" vira empate sem
+Jogos sem placar: "A bt B" / "A lt B" (só o vencedor) viram vitória sem placar ("vit_m"/"vit_v"), com a observação; "A drw B" vira empate sem
 placar ("emp"); "A - B" e "A unk B" (resultado desconhecido) e "A bye B" (folga) ficam de fora (os dois primeiros vão para
 a lista de sem_resultado, no relatório). 1993 e 1994 não têm seção da FACT que valha (ver edicoes.py): a final vem da lista
 de campeões (fijicuphist).

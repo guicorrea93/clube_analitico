@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 4, de 2010 a 2014; 0 sem jogos.
 - **Jogos:** 17 (17 com placar); **gols:** 90; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 16; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 1 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **Classificação final:** 4 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** ainda não; **último commit do pacote:** d230cb0b.
 - **Observação da competição:** A copa em mata-mata da federação da Samoa Americana (FFAS): 2010, 2012, 2013 e 2014. A de 2010 completa; das outras, só a final.
 
@@ -77,7 +77,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 1 edições
+- calculada: 4 edições
 
 **Observações das edições:**
 
@@ -132,6 +132,11 @@ Regras em `coleta/asa-copa/clubes_asa.py` (docstring abaixo; os nomes de cada fo
 ## 9. Pendências e próximos passos
 
 - A FFAS President's Cup: 2010 (completa), 2012 e 2013 (só a final, RSSSF) e 2014 (só a final, pelo site da FFAS; sem data). Não houve em 2011 nem depois de 2014. Clubes = os da asa-1.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/asa-copa.md`):
+
+- ASAC-001 (baixa) C data (final) — 2014: Samoa News, 05/12/2014, "Utulei Youth wins President's Cup in 2-1 thriller" (FFAS Media): o texto repete "Saturday, Nov. 28", mas as duas legendas das fotos dizem "on Saturday, November 29, 2014 at Pago Park Soccer Stadi
+- ASAC-002 (baixa) C estádio e autores (final) — 2013: Samoa News 17/12/2013, "FC SKBC wins thrilling President's Cup final" (FFAS Media): 3-2 em 14/12 no Pago Park Soccer Stadium; Gun Kang fez os 3 gols do SKBC, todos de pênalti (o Taputimu empatou 2-2 antes do intervalo); 
 
 ## 10. Arquivos e comandos
 

@@ -1355,3 +1355,62 @@ dos jogos de 1965-1968; a RSSSF não traz os dois nomes no mesmo ano e não há 
 1968-0006); o de 1964 está na parte 1, já no banco. Divergência anotada: em 1969 a RSSSF dá "Technical wbd Woolston WMC"
 na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a copa segue o Ultimate NZ Soccer). Teste de carga:
 `nzl-copa: 98 edições, 8360 jogos -> OK`. **Pedido ao agente 1:** recarregar a nzl-copa (inclusive a parte 1).
+
+## Revisão de 23/12, parte 1 de 6: código comum — 23/12/2026
+
+1. **O que foi feito:** o "antes de qualquer outra coisa" do parecer da revisão de 23/12, no código comum
+   (`coleta/comum-oceania/rsssf_oce.py`, `testar_carga.py`) e nos importadores. As 31 competições foram reimportadas e
+   comparadas, linha a linha, com os pacotes de antes.
+   - Vitória sem placar ("bt"/"lt", "w-l"/"l-w"): código próprio **"vit_m"/"vit_v"**, com o vencedor no código. 167 jogos
+     deixam de ser "wo": tah-copa 47, ncl-2 64, ncl-copa 17, tuv-1 10, cok-copa 5, sam-copa 5, van-2 4, fij-copa 3, tga-2 3,
+     tga-copa 2, tuv-copa 2, kir-1 2 e asa-2 2.
+   - W.O. de verdade:
+     - "A w/o B" passa a ser W.O. a favor do A, e não mais "awd" sem vencedor;
+     - "wbd"/"lbd" passam a ser lidos: a nzl-copa ganha os 30 W.O. do NZLC-003, sem o 2-0 convencional, e 1 jogo novo
+       (2005, Royal Navy lbd Three Kings United);
+     - na kir-1, o placar dado da nota ("[awarded 3-0]").
+   - Datas: "[date?]", "[dates?]", "[date ?]", "[dates unknown]", só o mês ("[Jan]") e o intervalo ("[Apr 9-11]") deixam o
+     jogo sem data, com "data desconhecida (RSSSF: ...)". Antes, o jogo herdava a data de cima e o texto ia para os autores.
+     A rodada com "?" ("Round 5 [Jun 24?]") passa a ser data aproximada.
+   - Notas de duas linhas: o resto da nota, à direita da linha de baixo, volta ao jogo certo.
+   - "awd" das 1ªs divisões: a nota entra na observação, e o placar de campo vem do "originally X-Y" / "abandoned at X-Y".
+   - Formato: começa por "jogos incompletos" em 8 competições, com `rsssf_oce.formato_incompleto()`.
+   - Classificação das copas, numa regra única (`rsssf_oce.classificacao_minima()`):
+     - edição só com o campeão: uma linha;
+     - edição só com a final: o campeão e o vice, com os números da final;
+     - edição sem campeão: nenhuma linha.
+
+     Ganham linhas: ncl-copa 88, tah-copa 85, tuv-copa 34, cok-copa 23, tga-copa 22, sam-copa 9 e asa-copa 6.
+   - Teste de carga: nas copas, avisa clube em dois confrontos da mesma fase, eliminado que volta e vencedor que some.
+2. **Commit:** "Coleta Oceania: revisão de 23/12, parte 1 (código comum)".
+3. **Teste de carga:** as 31 competições dão "-> OK".
+   - O aviso novo de mata-mata aponta casos para as partes 2 e 5: nzl-copa 92, tah-copa 12 e cok-copa 3. Entre eles estão
+     o Wellington United de 1965-1967 (NZLC-001) e o Western Suburbs de 1966-1968.
+4. **Pedidos ao banco e ao painel (agente 1):**
+   - **painel:** tratar "vit_m"/"vit_v" no `SEM_PLACAR` (rótulo "vitória (placar desconhecido)", não "W.O.") e no `jogoSP`
+     (destacar o vencedor, como "wo_m"/"wo_v"). Até lá, o código novo aparece como "sem placar", em cinza;
+   - **recarga:**
+     - as 1ªs divisões que já estão no banco, porque mudam datas, notas e W.O.: nzl-1, fij-1, tah-1, ncl-1, cok-1, sam-1,
+       sol-1, png-1, asa-1, tga-1 e van-1. Na fij-1, 2004 Ba FC x Labasa passa de "awd" sem vencedor para W.O. do Ba;
+     - a nzl-copa;
+     - quando entrarem, as demais competições da Oceania.
+5. **Decisões:**
+   - Do Guilherme (23/12): o nome do código, "vit_m"/"vit_v".
+   - Do agente, nas copas:
+     - na edição só com a final, o vice entra com os números da final (como a cok-copa de 1984 já fazia);
+     - a final sem placar conhecido fica com os gols em branco.
+   - Do agente, na FIJ2-010: a rodada "[Jun 24?]" é data aproximada, como a FIJ1-002 de 03/12. O caso do clube com dois
+     jogos no mesmo dia fica para a parte da fij-2.
+6. **Ainda não feito (vai nas partes seguintes):**
+   - os nomes de clube da Nova Zelândia e o cruzamento de nomes entre as competições (item 4 do parecer);
+   - o "acesso" em todo promovido (item 5);
+   - a asa-1 com "1996/97" (item 6). É a única competição com o ano do nome diferente do `ano_inicio`: nzl-copa 2021,
+     cok-copa 1999, ncl-2 2016/2018/2020 e png-1 2022 já têm `ano_inicio` igual ao nome;
+   - as partes por competição: NZLC-003 (a nota do 2-0 do Ultimate NZ Soccer e o 2-2 de campo de 2023), ASA2-003 (o jogo
+     de 21/10, provável W.O.), VAN2-004 (o 0-1 do ogol), NCLC-004 (o "awd" de 2003/04) e TAHC-001 (o leitor da tah-copa).
+7. **Ids corrigidos (para a revisão reconferir):**
+   - **completos:** TAHC-004, NCLC-004 (os 17 "bt"/"lt"), FIJC-001, COKC-002, SAMC-001, TUVC-002, NCL2-003, VAN2-004 (o
+     código), TGA2-001, TGAC-004, TUV1-003, KIR1-009, KIR1-001, RC5-138, RC5-139, TUV1-001, KIR1-005, COKC-008, SAMC-002,
+     TGAC-005, NCLC-005 e TAHC-008;
+   - **em parte:** NZLC-003 (os 30 W.O.) e ASA2-003 (o jogo de 07/11).
+8. **Próxima:** a parte 2, nzl-copa (NZLC-007, NZLC-008, RC5-141, as D-161 a D-165 e os nomes de clube).

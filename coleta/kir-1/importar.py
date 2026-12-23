@@ -115,13 +115,19 @@ def main() -> None:
                 sem.append(f"{ano}: {j.mandante} x {j.visitante}")
                 continue
             m, v = time(j.mandante, ano), time(j.visitante, ano)
-            esp = {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "n/p": "n/p", "anulado": "n/p"}.get(j.especial, "")
+            esp = {"wo_m": "wo", "wo_v": "wo", "vit_m": "vit_m", "vit_v": "vit_v", "awd": "awd", "abd": "abd", "n/p": "n/p",
+                   "anulado": "n/p"}.get(j.especial, "")
             obs = []
             venc = None
-            if j.especial in ("wo_m", "wo_v"):
-                venc = m if j.especial == "wo_m" else v
-                obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)" if re.search(r"\b(bt|lt)\b", j.texto + j.nota) or "w-l" in j.texto or "l-w" in j.texto
-                           else f"W.O. a favor do {venc}")
+            if j.especial in rsssf_oce.COM_VENCEDOR:
+                venc = m if j.especial[-1] == "m" else v
+                obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)" if j.especial in rsssf_oce.VITORIA
+                           else f"W.O. a favor do {venc}" + (f" (RSSSF: \"{j.nota}\")" if j.nota else ""))
+            elif j.especial == "awd" and j.gm is None and j.gm_of is not None:
+                # "Maiana awd Kiritimati [awarded 3-0, Kiritimati forfeited]": o placar dado (revisão de 23/12, KIR1-001)
+                j.gm, j.gv = j.gm_of, j.gv_of
+                venc = m if j.gm > j.gv else v if j.gv > j.gm else None
+                obs.append(f"decidido fora de campo: placar dado {j.gm}-{j.gv} (RSSSF: \"{j.nota}\")")
             if "drw" in j.nota:
                 j.gm = j.gv = None
                 esp = "emp"
@@ -204,7 +210,7 @@ def main() -> None:
         if ano in OBS_WIKI:
             obs_ed.append(f"a Wikipédia dá a final contra {OBS_WIKI[ano]} (sem fonte)")
         ed_l.append([ano, ano, ano, f"Te Runga {ano}" if ano != 1984 else "Inter-Island Tournament 1984", len(s) or "",
-                     3 if GR in fases else "", "", "", formato, camp, vice, "", "RSSSF", "; ".join(obs_ed), ""])
+                     3 if GR in fases else "", "", "", rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF", "; ".join(obs_ed), ""])
         co_l.append([ano, n, "", len(tabelas), 0, gols, 0, f"campeão {camp} (RSSSF: {camp_l})"])
         resumo.append((ano, n, gols, camp, vice or "-", formato))
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "pontos_empate",

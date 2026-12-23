@@ -34,7 +34,7 @@ Decisões da coleta (sem recomendação na pesquisa; a opção mais conservadora
 - 2015: os dois jogos jogados pelo Tafuna Jets (3-0 no Black Roses, 2-3 para o Green Bay) foram anulados com a exclusão
   dele (a tabela da página não os conta): "n/p", com o placar de campo na observação; os dois W.O. do Tafuna Jets ("n/p"
   na página) entram como "n/p" com a nota;
-- "bt"/"lt" (só o vencedor, sem placar) = W.O. sem gols ("wo"), como na tuv-1 e na fij-copa;
+- "bt"/"lt" (só o vencedor, sem placar) = vitória sem placar ("vit_m"/"vit_v", revisão de 23/12), como na tuv-1 e na fij-copa;
 - 2014 e 2015: a classificação final é a da página (2014: os números só dos 3 primeiros; 2015: os pontos só dos 2
   primeiros); as tabelas do meio da temporada (2014 depois da 6ª rodada, 2015 depois da 4ª) ficam fora das tabelas
   publicadas, mas são conferidas com os jogos;
@@ -150,6 +150,11 @@ Regras em `coleta/asa-2/clubes_asa.py` (docstring abaixo; os nomes de cada fonte
 
 - Division 2 da FFAS Senior League, 2012-2015 (4 edições); o playoff de 2013 como fase; o de 2012 sem placar, só na observação (FC SKBC e Taputimu Youth estão na Divisão 1 de 2013).
 - 2014 sem as rodadas 7 a 9 e a tabela final só com os 3 primeiros; 2015 só com as rodadas 1 a 4 e um jogo de 07/11, e a classificação só com os pontos dos 2 primeiros (o Pago Youth com 12 não fecha com os jogos conhecidos).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/asa-2.md`):
+
+- ASA2-003 (baixa) C W.O. (bt/lt) — 2015: RSSSF amsamoa2015 (linha 137): "Black Roses bt Pago Youth [Cup Match; Black Roses win Cup]"; FFAS (archives-765): o Black Roses "wrested the Division 2 FFAS National Cup away from Pago Youth" em 07/11: jogo disputado, pl
+- ASA2-004 (baixa) B excluídos na classificação (regra) — 2015: RSSSF amsamoa2015 (linhas 143-145): "-.Vaitogi United excluded after two forfeits", "-.Tafuna Jets excluded after two forfeits", sem posição. Na sam-2 de 2021 a mesma coleta deixou os excluídos com resultados anulados fo
 
 ## 10. Arquivos e comandos
 

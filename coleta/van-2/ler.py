@@ -170,7 +170,7 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
             mo = re.search(r"originally (\d{1,2})-(\d{1,2})", j.nota)
             if j.gm is None and mo and j.gm_of is not None:   # "awarded 0-3; originally 2-1": o placar de campo vem da nota
                 j.gm, j.gv = int(mo.group(1)), int(mo.group(2))
-            if j.gm is None and j.especial not in ("wo_m", "wo_v", "awd", "abd", "anulado") and not sem and chave not in CORRIGE:
+            if j.gm is None and j.especial not in (*rsssf_oce.COM_VENCEDOR, "awd", "abd", "anulado") and not sem and chave not in CORRIGE:
                 continue   # sem placar ("-", "n/p"), salvo os de explicacoes.CORRIGE
             gt, nota = j.gols_texto, j.nota
             if re.fullmatch(r"\s*\[?\s*(date|[A-Z][a-z]{2} \d{1,2})\?\s*\]?\s*|\s*\[?penalties:?\s*|\s*\[?tba\]?\s*", gt or ""):
@@ -208,8 +208,8 @@ def soma(jogos: list[J]) -> dict[str, dict[str, int]]:
     for j in jogos:
         if j.especial in ("anulado", "abd", "n/p"):
             continue   # anulado (e jogado de novo) ou abandonado: não conta
-        if j.especial in ("wo_m", "wo_v"):   # vitória sem gols conhecidos ("bt"/"lt"): conta só o resultado
-            for c, venceu in ((j.mandante, j.especial == "wo_m"), (j.visitante, j.especial == "wo_v")):
+        if j.especial in rsssf_oce.COM_VENCEDOR:   # vitória sem gols conhecidos ("bt"/"lt"): conta só o resultado
+            for c, venceu in ((j.mandante, j.especial[-1] == "m"), (j.visitante, j.especial[-1] == "v")):
                 s[c]["j"] += 1
                 s[c]["v" if venceu else "d"] += 1
             continue

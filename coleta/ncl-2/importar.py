@@ -330,6 +330,8 @@ def resultado(j, cm: str, cv: str) -> tuple:
         nota = nota.replace(x, "")
     nota = re.sub(r"^[;\s]+|[;\s]+$", "", re.sub(r";\s*;", ";", nota))
     gm, gv = j.gm, j.gv
+    if j.especial == "wo_m" and re.search(r"\sw/o\s", j.texto):
+        j.especial = "awd"   # "A w/o B": o leitor comum dá W.O. do A desde 23/12; aqui o ramo "awd" lê o placar dado e o "forfait"
     duv = "?" in (re.search(r"\[(bt|lt|drw)\?\]|(bt|lt|drw)\?", nota) or [""])[0]
     marca = re.search(r"\b(bt|lt|drw)\??(?=;|\]|$)", nota)
     resto = re.sub(r"\b(bt|lt|drw)\??(;\s*)?", "", nota).strip(" ;")
@@ -355,12 +357,12 @@ def resultado(j, cm: str, cv: str) -> tuple:
             return None, None, "wo", obs, "v_" + lado
         obs.insert(0, "empate sem placar conhecido (a RSSSF diz só que foi empate" + (", com \"?\")" if duv else ")"))
         return None, None, "emp", obs, "emp"
-    if j.especial in ("wo_m", "wo_v"):
-        venc = cm if j.especial == "wo_m" else cv
-        if marca:
+    if j.especial in rsssf_oce.COM_VENCEDOR:
+        venc = cm if j.especial[-1] == "m" else cv
+        if marca:   # "bt"/"lt": vitória sem placar conhecido, jogo disputado (código próprio desde a revisão de 23/12, NCL2-003)
             obs.insert(0, f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu" + (", com \"?\")" if duv else ")"))
-        else:
-            obs.insert(0, f"W.O.: vitória do {venc} sem placar")
+            return None, None, "vit_" + j.especial[-1], obs, "v_" + j.especial[-1]
+        obs.insert(0, f"W.O.: vitória do {venc} sem placar")
         return None, None, "wo", obs, "v_" + j.especial[-1]
     if j.especial == "awd":
         if j.gm_of is not None:

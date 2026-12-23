@@ -213,6 +213,13 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2009/10 com 27 dos 55 jogos e 2011/12 só com a tabela (limite da RSSSF).
 - Siaraga Port Vila separado do Siaraga de Luganville (van-1): confirmar; sem segunda fonte do campeão (o ogol 1748 não foi baixado; a Wikipédia tem títulos trocados).
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/van-2.md`):
+
+- VAN2-001 (media) B rebaixados — 2012/13: RSSSF vanuatu2013 (linhas 22-32): a tabela final de 2012/13 não escreve "Relegated" nem traz nota; RSSSF vanuatu2014 (linhas 333-441): o Seveners United joga a "PVFA Lik - Fes Divisen 2013/14" (a 2ª de Port Vila) e lider
+- VAN2-002 (media) C jogos (edição sem jogos) — 2011/12: ogol, "Liga Vanuatu" (1748), edição 33111 ("TVL Premia Divisen 2011-2012"): os 56 jogos, de 29/09/2011 a 17/03/2012 (revisao/VAN2/ogol_33111.csv). A soma deles dá a tabela da RSSSF em 6 dos 8 clubes; Spirit 08 (19-20 x 1
+- VAN2-003 (baixa) B classificação (ordem) — 2022/23: RSSSF vanuatu2023 (linhas 203-204): a página põe o Erakor (26) à frente do Mauriki (27), sem nota de punição; os jogos do pacote fecham com a tabela (Erakor 26, Mauriki 27). É erro de ordem da página, não de pontos | SUG
+- VAN2-004 (baixa) C W.O. (bt/lt) — 2009/10; 2018/19: RSSSF vanuatu09 e vanuatu2019 (linha 171, "Tupuji Imere lt Galaxy", e a nota "[*] missing goals of match round 14"): jogos disputados, placar desconhecido; o ogol dá o de 2018/19 como Tupuji Imere 0-1 ABM Galaxy em 30/03
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/van-2/`:

@@ -415,7 +415,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0002,2008/09,Fase regular,,1,2008-09-12,,AS Vairao,AS Papenoo,7,2,,,,,,,RSSSF,rsssf:tahiti09:792,,"corrigido: a nota ""fielded ineligible player"" ao lado é o fim da nota do Vénus x Vaiari Nui, de cima"
 2008-09-0003,2008/09,Fase regular,,1,2008-09-14,,Central Sport,AS Tamarii Punaruu,0,1,,,,,,,RSSSF,rsssf:tahiti09:794,,
 2008-09-0004,2008/09,Fase regular,,1,2008-09-14,,AS Roniu,AS Arue,,,,,awd,,,,RSSSF,rsssf:tahiti09:795,,"derrota para os dois clubes (o Arue escalou um jogador com menos de 16 anos); placar em campo 1-2; corrigido: a RSSSF: ""awarded 1-0 loss to Roniu and 0-1 loss to Arue (fielded player under 16); originally 1-2"" e ""2 more losses than wins due to award Roniu vs Arue in round 1""; a nota corre ao lado das duas linhas de baixo; a tabela conta o 1-0 nos gols"
-2008-09-0005,2008/09,Fase regular,,1,2008-09-14,,AS Aorai,AS Olympic Mahina,1,2,,,,,,,RSSSF,rsssf:tahiti09:797,,"corrigido: a nota ""originally 1-2]"" ao lado é o fim da nota do Roniu x Arue, de cima"
+2008-09-0005,2008/09,Fase regular,,1,2008-10-29,,AS Aorai,AS Olympic Mahina,1,2,,,,,,,RSSSF,rsssf:tahiti09:797,,"corrigido: a nota ""originally 1-2]"" ao lado é o fim da nota do Roniu x Arue, de cima"
 2008-09-0006,2008/09,Fase regular,,2,2008-09-19,,AS Tamarii Punaruu,AS Papenoo,4,1,,,,,,,RSSSF,rsssf:tahiti09:801,,
 2008-09-0007,2008/09,Fase regular,,2,2008-09-19,,AS Arue,Central Sport,2,1,,,,,,,RSSSF,rsssf:tahiti09:802,,
 2008-09-0008,2008/09,Fase regular,,2,2008-09-21,,AS Vaiari Nui,AS Olympic Mahina,0,1,,,,,,,RSSSF,rsssf:tahiti09:804,,
@@ -680,7 +680,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0090,2009/10,Fase regular,,18,2010-02-17,,Central Sport,AS Aorai,1,0,,,,,,,RSSSF,rsssf:tahiti2010:449,,
 2009-10-0091,2009/10,Fase regular,,18,2010-02-17,,AS Papenoo,AS Arue,0,3,,,,,,,RSSSF,rsssf:tahiti2010:450,,
 2009-10-0092,2009/10,Playoff de acesso,,1,2010-02-27,,AS Taravao AC,Central Sport,1,5,,,,,,,RSSSF,rsssf:tahiti2010:801,,
-2009-10-0093,2009/10,Playoff de acesso,,1,2010-02-28,,AS Aorai,AS Jeunes Tahitiens,,,,,abd,,,,RSSSF,rsssf:tahiti2010:803,,abandonado; não vale na tabela; RSSSF: abandoned at 1-0 at half-time
+2009-10-0093,2009/10,Playoff de acesso,,1,2010-02-28,,AS Aorai,AS Jeunes Tahitiens,,,,,abd,,,,RSSSF,rsssf:tahiti2010:803,,abandonado; não vale na tabela; RSSSF: abandoned at 1-0 at half-time due to unplayable pitch
 2009-10-0094,2009/10,Playoff de acesso,,1,2010-02-28,,AS Roniu,AS Vénus,0,2,,,,,,,RSSSF,rsssf:tahiti2010:804,,"corrigido: a nota ""due to unplayable pitch]"" ao lado é o fim da nota do Aorai x Jeunes Tahitiens (abandonado), de cima"
 2009-10-0095,2009/10,Playoff de acesso,,1,2010-03-24,,AS Aorai,AS Jeunes Tahitiens,3,4,,,,,,,RSSSF,rsssf:tahiti2010:806,,RSSSF: replay; jogo repetido (o primeiro foi suspenso)
 2009-10-0096,2009/10,Playoff de acesso,,1,2010-03-24,,AS Excelsior,AS Vairao,2,1,,,,,,,RSSSF,rsssf:tahiti2010:807,,

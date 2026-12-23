@@ -4,7 +4,7 @@ Gerado por `python coleta/ncl-1/importar.py`. Pacote em `data/coleta/ncl-1/pacot
 
 ## Resumo
 
-- 76 edições (1950 a 2026; sem 1955 e 2024), 36 com jogos; 2473 jogos, 9960 gols, 188 com autor.
+- 76 edições (1950 a 2026; sem 1955 e 2024), 36 com jogos; 2473 jogos, 9963 gols, 188 com autor.
 - Escopo aprovado pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (docstring de `coleta/ncl-1/edicoes.py` e de `coleta/ncl-1/clubes_ncl.py`):
   - 2024 fica de fora: a Super Ligue parou nos distúrbios de maio de 2024 e a federação encerrou as competições em 12/08 sem declarar campeão (o AS Tiga Sport, líder, só foi indicado à Liga dos Campeões da OFC);
   - 1963 e 1964: Club Sportif Militaire, como a RSSSF atual (corrigida no fim de 2025 por recorte de jornal da época); a versão antiga da RSSSF, copiada pela Wikipédia e pelo ogol, dava USC (1963) e JS Vallée du Tir (1964, que ganhou a copa naquele ano);
@@ -93,7 +93,7 @@ Gerado por `python coleta/ncl-1/importar.py`. Pacote em `data/coleta/ncl-1/pacot
 | 2002 | liga da Grande Terre (8 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 61 | 61 | 224 | 0 | AS Mont-Dore | JS Baco |  |
 | 2002/03 | liga da Grande Terre (10 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 92 | 92 | 368 | 0 | AS Magenta | JS Baco |  |
 | 2003/04 | liga da Grande Terre (10 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 95 | 95 | 389 | 0 | AS Magenta | AS Mont-Dore |  |
-| 2004/05 | liga da Grande Terre (11 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 113 | 115 | 438 | 0 | AS Magenta | AS Mont-Dore |  |
+| 2004/05 | liga da Grande Terre (11 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 113 | 115 | 441 | 0 | AS Magenta | AS Mont-Dore |  |
 | 2005/06 | pontos corridos (8 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 55 | 55 | 290 | 0 | AS Mont-Dore | JS Baco | não houve playoff nacional: o campeão da Grande Terre é o campeão |
 | 2006/07 | liga da Grande Terre (8 clubes) + grupo do rebaixamento (Grande Terre) (5 clubes) + playoff do título (4 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 87 | 87 | 342 | 0 | JS Baco | AS Lössi |  |
 | 2007/08 | liga da Grande Terre (8 clubes) + grupo do rebaixamento (Grande Terre) (5 clubes) + playoff do título (4 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 78 | 78 | 335 | 47 | AS Magenta | AS Mont-Dore | no grupo do rebaixamento da Grande Terre os clubes levam um bônus da fase regular |

@@ -213,7 +213,7 @@ def ler_jogos(temp: str, ed: dict) -> tuple[list[dict], list[str]]:
         if j.data:   # temporada que cruza o ano: julho a dezembro no 1º ano
             mes = int(j.data[5:7])
             x["data"] = f"{a0 if mes >= 7 or a0 == a1 else a1}{j.data[4:]}"
-        if j.especial in ("wo_m", "wo_v"):
+        if j.especial in ("wo_m", "wo_v") and j.gm_of is None:
             x["esp"] = "wo"
             x["venc"] = x["m"] if j.especial == "wo_m" else x["v"]
             perdeu = x["v"] if j.especial == "wo_m" else x["m"]
@@ -221,7 +221,7 @@ def ler_jogos(temp: str, ed: dict) -> tuple[list[dict], list[str]]:
         elif j.especial == "n/p" and "neither showed" in j.nota:
             x["esp"] = "awd"
             x["obs"].append("derrota para os dois clubes (nenhum compareceu: \"neither showed\"), como a tabela conta")
-        elif j.especial == "awd" and j.gm_of is not None:
+        elif j.especial in ("awd", "wo_m", "wo_v") and j.gm_of is not None:
             x["gm"], x["gv"], x["esp"] = j.gm_of, j.gv_of, "awd"
             perdeu = x["m"] if j.gm_of < j.gv_of else x["v"]
             x["obs"].append(f"jogo não disputado: placar dado {j.gm_of}-{j.gv_of} pela federação (o {perdeu} já estava excluído "

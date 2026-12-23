@@ -50,7 +50,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0001,1999,Oitavas de final,,,,,Wé-Luécilla,Étoile de Banoutr,6,1,,,,,,,RSSSF,rsssf:newcal99:189,,
 1999-0002,1999,Oitavas de final,,,,,AS Poum,CS Nékoué,2,2,5,4,,,,,RSSSF,rsssf:newcal99:190,,
 1999-0003,1999,Oitavas de final,,,,,AS Mont-Dore,AS Auteuil,2,3,,,,,,,RSSSF,rsssf:newcal99:191,,
-1999-0004,1999,Oitavas de final,,,,,Gaïtcha FC,JS Tiéta,,,,,wo,,,,RSSSF,rsssf:newcal99:192,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0004,1999,Oitavas de final,,,,,Gaïtcha FC,JS Tiéta,,,,,vit_m,,,,RSSSF,rsssf:newcal99:192,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
 1999-0005,1999,Oitavas de final,,,,,FC Koh,JS Traput,2,3,,,,,,,RSSSF,rsssf:newcal99:193,,
 1999-0006,1999,Oitavas de final,,,,,Thio Sport,USC Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal99:194,,
 1999-0007,1999,Oitavas de final,,,,,US Pénélo-Cuaden,AS Magenta,,,,,awd,,,,RSSSF,rsssf:newcal99:195,,"W.O.: o US Pénélo-Cuaden não compareceu (""forfeited""); vitória dada ao Magenta"
@@ -79,8 +79,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0015,2000,Final,,,2000-11-05,,AS Magenta,JS Traput,1,1,4,1,,,,,RSSSF,rsssf:newcal00:1011,,depois da prorrogação
 2001-0001,2001,Oitavas de final,,,2001-08-24,,AS Auteuil,USC Nouméa,2,2,2,4,,,,,RSSSF,rsssf:newcal01:695,,
 2001-0002,2001,Oitavas de final,,,2001-08-24,,Olympique Nouméa,JS Baco,1,3,,,,,,,RSSSF,rsssf:newcal01:696,,
-2001-0003,2001,Oitavas de final,,,2001-08-25,,US Pénélo-Cuaden,AS Magenta,,,,,wo,,,,RSSSF,rsssf:newcal01:698,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
-2001-0004,2001,Oitavas de final,,,2001-08-25,,JS Traput,CS Nékoué,,,,,wo,,,,RSSSF,rsssf:newcal01:699,,vitória do JS Traput sem placar conhecido (a RSSSF diz só quem venceu)
+2001-0003,2001,Oitavas de final,,,2001-08-25,,US Pénélo-Cuaden,AS Magenta,,,,,vit_v,,,,RSSSF,rsssf:newcal01:698,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
+2001-0004,2001,Oitavas de final,,,2001-08-25,,JS Traput,CS Nékoué,,,,,vit_m,,,,RSSSF,rsssf:newcal01:699,,vitória do JS Traput sem placar conhecido (a RSSSF diz só quem venceu)
 2001-0005,2001,Oitavas de final,,,2001-08-25,,RS Koumac,Thio Sport,2,3,,,,,,,RSSSF,rsssf:newcal01:700,,
 2001-0006,2001,Oitavas de final,,,2001-08-25,,ASLN Kouaoua,AS Kunié,0,2,,,,,,,RSSSF,rsssf:newcal01:701,,
 2001-0007,2001,Oitavas de final,,,2001-08-26,,Inter Bounatcha,RC Poindimié,3,3,6,5,,,,,RSSSF,rsssf:newcal01:703,,
@@ -92,8 +92,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0013,2001,Semifinal,,,2001-09-29,,Inter Bounatcha,AS Magenta,1,7,,,,,,,RSSSF,rsssf:newcal01:713,,
 2001-0014,2001,Semifinal,,,2001-09-29,,USC Nouméa,AS Mont-Dore,1,2,,,,,,,RSSSF,rsssf:newcal01:714,,
 2001-0015,2001,Final,,,2001-10-13,,AS Magenta,AS Mont-Dore,4,3,,,,,,,RSSSF,rsssf:newcal01:717,,
-2002-0001,2002,Dezesseis-avos de final,,,,,AS Lössi,ASLN Kouaoua,,,,,wo,,,,RSSSF,rsssf:newcal02:349,,adiado; data desconhecida (RSSSF); vitória do ASLN Kouaoua sem placar conhecido (a RSSSF diz só quem venceu)
-2002-0002,2002,Dezesseis-avos de final,,,,,CS Traput,USC Nouméa,,,,,wo,,,,RSSSF,rsssf:newcal02:350,,adiado; data desconhecida (RSSSF); vitória do USC Nouméa sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0001,2002,Dezesseis-avos de final,,,,,AS Lössi,ASLN Kouaoua,,,,,vit_v,,,,RSSSF,rsssf:newcal02:349,,adiado; data desconhecida (RSSSF); vitória do ASLN Kouaoua sem placar conhecido (a RSSSF diz só quem venceu)
+2002-0002,2002,Dezesseis-avos de final,,,,,CS Traput,USC Nouméa,,,,,vit_v,,,,RSSSF,rsssf:newcal02:350,,adiado; data desconhecida (RSSSF); vitória do USC Nouméa sem placar conhecido (a RSSSF diz só quem venceu)
 2002-0003,2002,Dezesseis-avos de final,,,2002-06-21,,AS Mont-Dore,AS Wet,2,0,,,,,,,RSSSF,rsssf:newcal02:335,,
 2002-0004,2002,Dezesseis-avos de final,,,2002-06-21,,AS Magenta,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal02:336,,
 2002-0005,2002,Dezesseis-avos de final,,,2002-06-22,,AO Népoui,JS Ouvéa,1,2,,,,,,,RSSSF,rsssf:newcal02:338,,
@@ -274,19 +274,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0006,2011,Oitavas de final,,,2011-06-18,,AS Tiga Sport,USC Nouméa,7,4,,,,,,,RSSSF,rsssf:newcal2011:274,,
 2011-0007,2011,Oitavas de final,,,2011-06-18,,AS Mouli,Thio Sport,1,2,,,,,,,RSSSF,rsssf:newcal2011:275,,
 2011-0008,2011,Oitavas de final,,,2011-06-18,,AS Mont-Dore,RC Poindimié,5,0,,,,,,,RSSSF,rsssf:newcal2011:276,,
-2011-0009,2011,Quartas de final,,,,,AS Qanono,Thio Sport,,,,,wo,,,,RSSSF,rsssf:newcal2011:279,,vitória do Thio Sport sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0010,2011,Quartas de final,,,,,AS Mont-Dore,AS Magenta,,,,,wo,,,,RSSSF,rsssf:newcal2011:280,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0011,2011,Quartas de final,,,,,AS Tiga Sport,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2011:281,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0012,2011,Quartas de final,,,,,AS Lössi,Hienghène Sport,,,,,wo,,,,RSSSF,rsssf:newcal2011:282,,vitória do AS Lössi sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0013,2011,Semifinal,,,2011-07-16,,Thio Sport,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2011:285,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0014,2011,Semifinal,,,2011-07-16,,AS Lössi,AS Magenta,,,,,wo,,,,RSSSF,rsssf:newcal2011:286,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0009,2011,Quartas de final,,,,,AS Qanono,Thio Sport,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:279,,vitória do Thio Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0010,2011,Quartas de final,,,,,AS Mont-Dore,AS Magenta,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:280,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0011,2011,Quartas de final,,,,,AS Tiga Sport,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:281,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0012,2011,Quartas de final,,,,,AS Lössi,Hienghène Sport,,,,,vit_m,,,,RSSSF,rsssf:newcal2011:282,,vitória do AS Lössi sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0013,2011,Semifinal,,,2011-07-16,,Thio Sport,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:285,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0014,2011,Semifinal,,,2011-07-16,,AS Lössi,AS Magenta,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:286,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
 2011-0015,2011,Final,,,2011-07-30,,Gaïtcha FC,AS Magenta,2,0,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2011:289,"Wajoka 1, Hmuzo 36",
 2012-0001,2012,Oitavas de final,,,2012-07-14,,AS Wet,AS Qanono,0,1,,,,,,,RSSSF,rsssf:newcal2012:287,,
 2012-0002,2012,Oitavas de final,,,2012-07-14,,FC Bélep,AS Kunié,2,0,,,,,,,RSSSF,rsssf:newcal2012:288,,
-2012-0003,2012,Oitavas de final,,,2012-07-14,,JS Baco,AS Tiga Sport,,,,,wo,,,,RSSSF,rsssf:newcal2012:289,,vitória do JS Baco sem placar conhecido (a RSSSF diz só quem venceu)
-2012-0004,2012,Oitavas de final,,,2012-07-14,,AS Grand Nord,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2012:290,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0003,2012,Oitavas de final,,,2012-07-14,,JS Baco,AS Tiga Sport,,,,,vit_m,,,,RSSSF,rsssf:newcal2012:289,,vitória do JS Baco sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0004,2012,Oitavas de final,,,2012-07-14,,AS Grand Nord,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal2012:290,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
 2012-0005,2012,Oitavas de final,,,2012-07-14,,JS Maré,AS Lössi,3,7,,,,,,,RSSSF,rsssf:newcal2012:291,,
-2012-0006,2012,Oitavas de final,,,2012-07-14,,Hienghène Sport,ES Maréenne,,,,,wo,,,,RSSSF,rsssf:newcal2012:292,,vitória do Hienghène Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2012-0006,2012,Oitavas de final,,,2012-07-14,,Hienghène Sport,ES Maréenne,,,,,vit_m,,,,RSSSF,rsssf:newcal2012:292,,vitória do Hienghène Sport sem placar conhecido (a RSSSF diz só quem venceu)
 2012-0007,2012,Oitavas de final,,,2012-07-14,,AS Mont-Dore,Thio Sport,2,1,,,,,,,RSSSF,rsssf:newcal2012:293,,
 2012-0008,2012,Oitavas de final,,,2012-07-15,,AS Mouli,AS Magenta,2,8,,,,,,,RSSSF,rsssf:newcal2012:295,,
 2012-0009,2012,Quartas de final,,,2012-08-11,,Gaïtcha FC,JS Baco,2,2,3,4,,,,,RSSSF,rsssf:newcal2012:298,,depois da prorrogação
@@ -307,10 +307,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0009,2013,Dezesseis-avos de final,,,2013-07-10,,AS Magenta,AGJP,5,2,,,,,,,RSSSF,rsssf:newcal2013:362,,
 2013-0010,2013,Dezesseis-avos de final,,,2013-07-13,,AS Lössi,AS Grand Nord,1,1,,,,,,,RSSSF,rsssf:newcal2013:364,,depois da prorrogação; o AS Lössi venceu nos pênaltis (placar dos pênaltis desconhecido)
 2013-0011,2013,Dezesseis-avos de final,,,2013-07-13,,USC Nouméa,ES Wacaélé,2,1,,,,,,,RSSSF,rsssf:newcal2013:365,,
-2013-0012,2013,Dezesseis-avos de final,,,2013-07-13,,AS Goa,Gaïtcha FC,,,,,wo,,,,RSSSF,rsssf:newcal2013:366,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
-2013-0013,2013,Dezesseis-avos de final,,,2013-07-13,,Saint Jean-Baptiste Nathalo,ASC Boulouparis,,,,,wo,,,,RSSSF,rsssf:newcal2013:367,,vitória do Saint Jean-Baptiste Nathalo sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0012,2013,Dezesseis-avos de final,,,2013-07-13,,AS Goa,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal2013:366,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0013,2013,Dezesseis-avos de final,,,2013-07-13,,Saint Jean-Baptiste Nathalo,ASC Boulouparis,,,,,vit_m,,,,RSSSF,rsssf:newcal2013:367,,vitória do Saint Jean-Baptiste Nathalo sem placar conhecido (a RSSSF diz só quem venceu)
 2013-0014,2013,Dezesseis-avos de final,,,2013-07-13,,Thio Sport,AS Qanono,1,2,,,,,,,RSSSF,rsssf:newcal2013:368,,depois da prorrogação
-2013-0015,2013,Dezesseis-avos de final,,,2013-07-13,,SC Ponérihouen,AS Tiga Sport,,,,,wo,,,,RSSSF,rsssf:newcal2013:369,,vitória do AS Tiga Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2013-0015,2013,Dezesseis-avos de final,,,2013-07-13,,SC Ponérihouen,AS Tiga Sport,,,,,vit_v,,,,RSSSF,rsssf:newcal2013:369,,vitória do AS Tiga Sport sem placar conhecido (a RSSSF diz só quem venceu)
 2013-0016,2013,Dezesseis-avos de final,,,2013-07-18,,SC Ne Drehu,CMO La Foa,10,1,,,,,,,RSSSF,rsssf:newcal2013:371,,
 2013-0017,2013,Oitavas de final,,,2013-08-03,,AS Qanono,AS Kunié,2,1,,,,,,,RSSSF,rsssf:newcal2013:375,,
 2013-0018,2013,Oitavas de final,,,2013-08-03,,AS Wetr,FC Bélep,3,2,,,,,,,RSSSF,rsssf:newcal2013:376,,

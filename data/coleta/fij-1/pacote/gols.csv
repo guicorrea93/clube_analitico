@@ -1,5 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2001-0057,Lautoka,Jun,,,normal,RSSSF
 2003-0007,Nadroga,Penaia Pio,17,,normal,RSSSF
 2003-0007,Nadroga,Harish Bali,58,,normal,RSSSF
 2003-0008,Ba FC,Shalesh Kumar,18,,normal,RSSSF
@@ -182,6 +181,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0040,Nadi,Uraia Loki,61,,normal,RSSSF
 2010-0043,Navua,Siga Ali,51,,normal,RSSSF
 2010-0043,Navua,Simione Maikali,65,,normal,RSSSF
+2010-0047,Lautoka,Alvin Avinesh,50,,normal,RSSSF
 2010-0053,Ba FC,Avinesh Swamy,,,normal,RSSSF
 2010-0053,Ba FC,Malakai Tiwa,,,normal,RSSSF
 2010-0054,Navua,Maciu Dunadamu,,,normal,RSSSF

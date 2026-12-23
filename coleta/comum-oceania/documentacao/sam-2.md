@@ -203,6 +203,10 @@ Regras em `coleta/sam-2/clubes_sam.py` (docstring abaixo; os nomes de cada fonte
 - Campeão de 2020 só pelo Samoa Observer (a RSSSF não tem o 2º nível de 2020); 2021 pela tabela revisada.
 - Tabela de 2016 com saldo absurdo do Vaitele-Uta B (17-5) e uma derrota a mais (provável W.O. duplo); a de 2014/15 tem 12 clubes com 10 jogos cada.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sam-2.md`):
+
+- SAM2-005 (baixa) C datas (2 jogos no mesmo dia) — 2010/11: RSSSF samoa2011 (linhas 269-529): as datas são as da página, rodada a rodada (ex.: "Round 1 [Sep 1] Vaiala 0-0 Faatoia United" e "Round 2 [Sep 1] Faatoia United 0-0 Lupe o le Soaga"). Não há 2ª fonte dos jogos | SUGESTÃO
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/sam-2/`:

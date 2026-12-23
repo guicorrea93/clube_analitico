@@ -56,7 +56,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0030,2021,Quartas de final,,,2021-12-04,,Longolongo,Hihifo Young Stars,3,0,,,awd,,,,RSSSF,rsssf:tonga2021:351,,W.O.: o Hihifo Young Stars não compareceu; placar dado 3-0
 2021-0031,2021,Quartas de final,,,2021-12-04,,Marist (Tonga),Halafuoleva,3,0,,,,,,,RSSSF,rsssf:tonga2021:352,,
 2021-0032,2021,Quartas de final,,,2021-12-04,,Havelu,Ha'amoko United,1,4,,,,,,,RSSSF,rsssf:tonga2021:353,,
-2021-0033,2021,Semifinal,,,2021-12-11,,Longolongo,Ha'amoko United,,,,,wo,,,,RSSSF,rsssf:tonga2021:356,,vitória do Ha'amoko United sem placar conhecido (a RSSSF diz só quem venceu)
-2021-0034,2021,Semifinal,,,2021-12-11,,Marist (Tonga),Nukuhetulu,,,,,wo,,,,RSSSF,rsssf:tonga2021:357,,vitória do Nukuhetulu sem placar conhecido (a RSSSF diz só quem venceu)
-2021-0035,2021,Final,,,2021-12-18,,Nukuhetulu,Ha'amoko United,,,,,wo,,,,RSSSF,rsssf:tonga2021:363,,vitória do Nukuhetulu sem placar conhecido (a RSSSF diz só quem venceu)
+2021-0033,2021,Semifinal,,,2021-12-11,,Longolongo,Ha'amoko United,,,,,vit_v,,,,RSSSF,rsssf:tonga2021:356,,vitória do Ha'amoko United sem placar conhecido (a RSSSF diz só quem venceu)
+2021-0034,2021,Semifinal,,,2021-12-11,,Marist (Tonga),Nukuhetulu,,,,,vit_v,,,,RSSSF,rsssf:tonga2021:357,,vitória do Nukuhetulu sem placar conhecido (a RSSSF diz só quem venceu)
+2021-0035,2021,Final,,,2021-12-18,,Nukuhetulu,Ha'amoko United,,,,,vit_m,,,,RSSSF,rsssf:tonga2021:363,,vitória do Nukuhetulu sem placar conhecido (a RSSSF diz só quem venceu)
 2023-0001,2023,Final,,,2023-10-21,,Ha'amoko United,Longoteme,4,2,,,,Loto-Tonga Football Centre,,,federação (tongafootball.to),tongafootball.to:rising-star-scores-hat-trick-to-win-haamoko-the-mens-division-ii-competition-2023,"Nikolasi Vakatapu 15, Toni Kendler 20, Toni Kendler, Toni Kendler; Viliami Taula 12, 'Atu Fili pen","pelo site da federação (tongafootball.to); 2-2 no intervalo; o gol do Vakatapu ""3 minutos"" depois do 1º do Longoteme (12'); o pênalti do Fili no fim do 1º tempo e os dois gols do Kendler no 2º tempo, sem o minuto"

@@ -25,13 +25,22 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 - **Clubes com sigla** ("AS Pirae", "AS Tefana"): nome curto de uso corrente, conferido contra homônimos no banco e nos
   `data/coleta/*/pacote/clubes.csv`.
 - **Fonte fraca é o normal aqui:** edição só com o campeão, ou só com a tabela, é aceita; edição com parte dos jogos leva
-  `formato` começando por "jogos incompletos".
+  `formato` começando por "jogos incompletos" (use `rsssf_oce.formato_incompleto()`, que passa o "(jogos incompletos: ...)"
+  do fim para o começo).
+- **Jogo sem placar (regra de 23/12, parecer da revisão):**
+  - "A bt B" / "A lt B" (e "w-l" / "l-w"): vitória sem placar conhecido, jogo disputado: `resultado_especial` "vit_m" ou
+    "vit_v" (o vencedor no código), gols vazios, observação "vitória do X sem placar conhecido". Nunca "wo";
+  - W.O. de verdade ("w/o", "wbd", "lbd", "dns", "forfeited"): "wo" (com "[awarded 3-0]", "awd" com o placar dado);
+    "A w/o B" e "A wbd B" = W.O. a favor do A; "A lbd B" = do B.
+- **Classificação das copas (regra de 23/12):** edição só com o campeão = uma linha (o campeão); só com a final = o campeão e
+  o vice, com os números da final; sem campeão = nenhuma (D-31). Todas as copas chamam `rsssf_oce.classificacao_minima()`
+  no fim do importar.py.
 
 ## 2. O que está pronto
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
-| `nzl-1` Neozelandês | 56 (1970–2026) | 7.849 | 101 | d7a6379; 2026: "Coleta Oceania: nzl-1 de 2026" | não |
+| `nzl-1` Neozelandês | 56 (1970–2026) | 7.849 | 101 | d7a6379; 2026: cb2070ad | não |
 | `tah-1` Taitiano | 79 (1948–2025/26; 31 com jogos) | 2.647 | 35 | 82549d6 | não |
 | `ncl-1` Neocaledônio | 76 (1950–2026, sem 1955 e 2024; 36 com jogos) | 2.473 | 63 | 8f154e1 | não |
 | `fij-1` Fijiano | 50 (1977–2026; 28 com jogos) | 2.175 | 17 | 8fa059a | não |
@@ -289,7 +298,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    `data/coleta/ncl-copa/rsssf/`); asa-1 de 2012 com a observação da saída do Vaitogi e do Kiwi (OFC); a nota sobre o OC
    Hmeleck corrigida (não era erro na ncl-copa). Carga OK nas três. Restam: nzl-1 de 2026 (esperar a nz2026 da RSSSF;
    decisão do playoff de acesso a 2027), Waterside Canterbury = Woolston (baixa) e a KIFF Pro League (janeiro).
-40. **nzl-1 de 2026 (23/12, ordem do Guilherme: "pode seguir a Wikipédia"):** a National League 2026 no formato de
+40. **nzl-1 de 2026 (23/12, ordem do Guilherme: "pode seguir a Wikipédia"):** No GitHub (cb2070ad). a National League 2026 no formato de
    2022-2025 (Northern 132, Central 90, Southern 90, fase nacional 55, final; 368 jogos; campeão Wellington Olympic, nos
    pênaltis contra o Auckland City). Fonte principal: Wikipédia ("2026 New Zealand National League" e o artigo da final);
    conferida com o Ultimate NZ Soccer (367 placares iguais; tabelas regionais iguais), o soccerassociation.com e o ogol
@@ -303,6 +312,23 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    1968) é o Woolston, que mudou de nome em 1969 (Ultimate NZ Soccer, DBSouthern/id77: "FORMED 1944 as Waterside ...
    Name changed to Woolston Working Men's Club in 1969", com a ficha dos jogos de 1965-1968; RSSSF sem conflito). Na
    nzl-copa, 8 jogos passam ao Woolston (o de 1964 está na parte 1, já no banco). Carga OK.
+42. **Correções da revisão de 23/12, parte 1 de 6: código comum (ordem do Guilherme, 23/12).** O parecer da revisão
+   (1ª revisão das 22 competições novas; D-158 a D-175) pediu primeiro o código comum. Feito:
+   - **vitória sem placar:** código novo "vit_m"/"vit_v" (nome escolhido pelo Guilherme), no leitor comum ("w-l"/"l-w") e nos
+     importadores com leitor próprio (as copas, ncl-2, van-2, asa-2, tga-2, tuv-1, kir-1): 167 jogos deixam de ser "wo";
+   - **W.O. de verdade:** "w/o" = W.O. a favor do da esquerda (antes "awd" sem vencedor), "wbd"/"lbd" lidos (a nzl-copa
+     ganha os 30 W.O. do NZLC-003 e 1 jogo de 2005 que só a RSSSF tinha), e o placar dado da nota ("[awarded 3-0]") na kir-1;
+   - **datas:** "[date?]", "[dates?]", "[dates unknown]", só o mês ("[Jan]") e intervalo ("[Apr 9-11]") deixam o jogo sem data,
+     com a nota (antes herdava a data de cima e o texto ia para os autores); "Round 5 [Jun 24?]" = data aproximada;
+   - **nota de duas linhas:** o resto da nota ("[awarded 0-3; originally 3-1, Auckland fielded" + "ineligible player]" à
+     direita da linha de baixo) volta ao jogo certo; nos "awd" das 1ªs divisões, a nota entra na observação e o placar de campo
+     sai do "originally X-Y" / "abandoned at X-Y";
+   - **formato** "jogos incompletos..." no começo (8 competições) e a **classificação mínima** das copas (regra acima);
+   - **teste de carga:** nas copas, avisa clube em dois confrontos da mesma fase, eliminado que volta e vencedor que some.
+   Reimportadas as 31 competições, comparadas com a cópia anterior; os 31 testes de carga OK. Muda também as 1ªs divisões
+   que já estão no site (datas, notas, W.O.): o agente 1 precisa recarregar todas. Recado no fim de
+   `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 1"). Partes 2 a 6: nzl-copa; nzl-2 (com a nzl-1); kir-1, asa-1,
+   tga-1 e tuv-1; as copas; as 2ªs divisões.
 
 ### Decisões do Guilherme (23/11)
 
@@ -613,7 +639,7 @@ Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e núme
 
 - `cok-copa` = a Cook Islands Cup (o Knock-Out Tournament da CIFA), só com os clubes da 1ª divisão de Rarotonga (as outras
   ilhas têm copas próprias): as 45 edições com campeão conhecido na lista da RSSSF (1950, 1978-1985, 1991-2026); os anos
-  só com o campeão entram assim; "bt" como W.O. sem gols; todo o mata-mata das páginas (de 2010 em diante 5 a 7 jogos); a
+  só com o campeão entram assim; "bt" como vitória sem placar (`vit_m`/`vit_v`); todo o mata-mata das páginas (de 2010 em diante 5 a 7 jogos); a
   final de 2016 com os dois jogos (o primeiro abandonado pelo mau tempo). Temporada pelo ano da lista ("1998/99" como a
   RSSSF; a de 1999 teve a final em 29/01/2000).
 - Fora: Air New Zealand Cup (pré-temporada), Charity Shield (supercopa), copa da 2ª divisão, copas das outras ilhas,
@@ -648,7 +674,7 @@ Pesquisa: `coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`. Decisões e núme
 - `tah-copa` = a copa da FTF, uma só com vários nomes ("Coupe de Tahiti" nos anos 1960-70, "Coupe de Polynésie",
   "Coupe Tahiti Nui" de 2010 a 2019, "Coupe de Polynésie" desde 2019/20), pela lista principal da RSSSF (tahiticuphist):
   1938-2026, sem 1993; 2020 parou nas quartas (covid): sem campeão, com os jogos (D-31). O campeão vai à Copa da França.
-- Anos só com o campeão entram assim; finais "bt" como W.O. sem gols; todo o mata-mata das páginas de temporada
+- Anos só com o campeão entram assim; finais "bt" como vitória sem placar (`vit_m`/`vit_v`); todo o mata-mata das páginas de temporada
   (1969/70, 1970, 1999-2026), ida e volta como dois jogos (2005-2011); as copas das ilhas que davam vaga ficam de fora.
 - A "Coupe de Tahiti" paralela de 2001 a 2006 (outubro a dezembro) fica para a fase 4. Conflitos: vale a lista da RSSSF
   (a Wikipédia em francês põe em 2004 a final da outra copa e dá outro placar em 2001).
@@ -733,12 +759,12 @@ Copiado de `coleta/comum-sulamerica/` em 23/11/2026 (não importe código da pas
 
 | Arquivo | O que faz |
 |---|---|
-| `rsssf_oce.py` | leitor genérico das páginas da RSSSF (`texto`, `ler`, `linha_tabela`, `_jogo`, `chave`): cópia do `coleta/comum-sulamerica/rsssf_sul.py` (de novo em 26/11, com a data no título da fase e os autores em duas linhas), mais a regra do "Team Wellington". Mudou? Reimporte as competições já feitas e compare os pacotes |
+| `rsssf_oce.py` | leitor genérico das páginas da RSSSF (`texto`, `ler`, `linha_tabela`, `_jogo`, `chave`): cópia do `coleta/comum-sulamerica/rsssf_sul.py` (de novo em 26/11, com a data no título da fase e os autores em duas linhas), mais a regra do "Team Wellington"; desde 23/12, os códigos "vit_m"/"vit_v" (`COM_VENCEDOR`, `VITORIA`), o "w/o"/"wbd"/"lbd", a nota aberta em duas linhas (`Jogo.nota_aberta`), `formato_incompleto()` e `classificacao_minima()`. Mudou? Reimporte as competições já feitas e compare os pacotes |
 | `baixar.py` | `pegar(url, destino, espera)`: download educado, com cache e 429 |
 | `espn.py` | URL do placar diário e `resumir(evento)` |
 | `ogol.py`, `wikipedia.py` | calendário do ogol; wikitexto pela API |
 | `documentar.py` | gera `documentacao/` (pôr a competição em `LIGAS`, `PAIS` e `PENDENCIAS`) |
-| `testar_carga.py` | teste de carga numa cópia do banco: `python coleta/comum-oceania/testar_carga.py <slug> <scratchpad>` |
+| `testar_carga.py` | teste de carga numa cópia do banco: `python coleta/comum-oceania/testar_carga.py <slug> <scratchpad>` (a pasta é o scratchpad, nunca o pacote: a cópia do banco fica nela). Avisa jogo com mandante = visitante e, nas copas, o mata-mata incoerente (`mata_mata()`) |
 
 Para uma competição nova, o modelo mais próximo é `coleta/ven-1/` (fonte fraca, era amadora, tabela cruzada); a lista de
 módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`, seção 4.
@@ -831,7 +857,7 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
     trechos que começam num título da FACT e acabam no título da competição seguinte (inclusive "Senior Division", 2020);
   - de 2022 em diante a tabela dos grupos sai duas vezes (antes e depois dos jogos): fica uma; 2003 chama os dois grupos de
     "Pool A" (o segundo vira B); o grupo de cada jogo vem da tabela que tem os dois times;
-  - "bt"/"lt" = só o vencedor (W.O. sem gols); "drw" = empate sem placar ("emp"); "-" e "unk" = sem resultado (sai);
+  - "bt"/"lt" = só o vencedor (vitória sem placar (`vit_m`/`vit_v`)); "drw" = empate sem placar ("emp"); "-" e "unk" = sem resultado (sai);
     "bye" = folga; nota que continua na linha do jogo de baixo (2005, "after brawl ...]") volta para o de cima;
   - a página de 1993 dá como final da FACT "Ba 1-0 Labasa", que não é (a lista e a Wikipédia dão Nadroga 2-0 Tavua);
     2007: semifinais e final com data "Apr 6" (era 6 de maio); 2020: semifinal interrompida e terminada uma semana depois

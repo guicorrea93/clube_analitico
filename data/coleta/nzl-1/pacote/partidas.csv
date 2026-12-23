@@ -4961,7 +4961,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0013,2006/07,Fase de liga,,4,2006-10-28,,Hawke's Bay United,YoungHeart Manawatu,1,1,,,,,,,RSSSF,rsssf:nz07:65,,
 2006-07-0014,2006/07,Fase de liga,,4,2006-10-28,,Southern United,Canterbury United,2,1,,,,,,,RSSSF,rsssf:nz07:67,,
 2006-07-0015,2006/07,Fase de liga,,4,2006-10-29,,Waikato FC,Team Wellington,0,5,,,,,,,RSSSF,rsssf:nz07:70,,
-2006-07-0016,2006/07,Fase de liga,,4,2006-10-29,,Waitakere United,Auckland City,,,,,awd,,,,RSSSF,rsssf:nz07:72,Grant Young 87']                    originally 0-1; Auckland fielded,"pontos para o Waitakere United (decisão fora de campo); placar em campo 0-1; awarded 0-0 win to Waitakere,; corrigido: vitória dada ao Waitakere United sem gols (""awarded 0-0 win""); em campo, 0-1 (o Auckland City escalou jogador irregular)"
+2006-07-0016,2006/07,Fase de liga,,4,2006-10-29,,Waitakere United,Auckland City,,,,,awd,,,,RSSSF,rsssf:nz07:72,Grant Young 87',"pontos para o Waitakere United (decisão fora de campo); placar em campo 0-1; awarded 0-0 win to Waitakere, originally 0-1; Auckland fielded ineligible player; corrigido: vitória dada ao Waitakere United sem gols (""awarded 0-0 win""); em campo, 0-1 (o Auckland City escalou jogador irregular)"
 2006-07-0017,2006/07,Fase de liga,,5,2006-11-04,,Auckland City,Waikato FC,3,2,,,,,,,RSSSF,rsssf:nz07:77,,
 2006-07-0018,2006/07,Fase de liga,,5,2006-11-04,,Hawke's Bay United,Southern United,0,2,,,,,,,RSSSF,rsssf:nz07:80,,
 2006-07-0019,2006/07,Fase de liga,,5,2006-11-04,,Team Wellington,Canterbury United,0,0,,,,,,,RSSSF,rsssf:nz07:82,,
@@ -5454,7 +5454,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0029,2013/14,Fase de liga,,8,2014-01-12,,Auckland City,Team Wellington,3,2,,,,,,,RSSSF,rsssf:nz2014:92,,
 2013-14-0030,2013/14,Fase de liga,,8,2014-01-12,,Canterbury United,Waikato FC,1,0,,,,,,,RSSSF,rsssf:nz2014:93,,
 2013-14-0031,2013/14,Fase de liga,,8,2014-01-12,,Waitakere United,Southern United,1,3,,,,,,,RSSSF,rsssf:nz2014:94,,
-2013-14-0032,2013/14,Fase de liga,,8,2014-01-12,,Wanderers SC,Hawke's Bay United,3,0,,,awd,,,,RSSSF,rsssf:nz2014:95,,"decidido fora de campo; awarded 3-0, originally 1-3"
+2013-14-0032,2013/14,Fase de liga,,8,2014-01-12,,Wanderers SC,Hawke's Bay United,3,0,,,awd,,,,RSSSF,rsssf:nz2014:95,,"placar em campo 1-3; awarded 3-0, originally 1-3"
 2013-14-0033,2013/14,Fase de liga,,9,2014-01-18,,Southern United,Hawke's Bay United,1,6,,,,,,,RSSSF,rsssf:nz2014:99,,
 2013-14-0034,2013/14,Fase de liga,,9,2014-01-18,,Waikato FC,Auckland City,0,2,,,,,,,RSSSF,rsssf:nz2014:100,,
 2013-14-0035,2013/14,Fase de liga,,9,2014-01-19,,Canterbury United,Wanderers SC,2,0,,,,,,,RSSSF,rsssf:nz2014:102,,
@@ -5497,7 +5497,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0011,2014/15,Fase de liga,,3,2014-11-16,,Wanderers SC,Hawke's Bay United,1,2,,,,,,,RSSSF,rsssf:nz2015:64,,
 2014-15-0012,2014/15,Fase de liga,,3,2015-02-22,,Auckland City,Canterbury United,3,1,,,,,,,RSSSF,rsssf:nz2015:66,,
 2014-15-0013,2014/15,Fase de liga,,4,2014-10-25,,Southern United,Auckland City,0,3,,,,,,,RSSSF,rsssf:nz2015:71,,
-2014-15-0014,2014/15,Fase de liga,,4,2014-11-22,,WaiBOP United,Wanderers SC,0,3,,,awd,,,,RSSSF,rsssf:nz2015:73,,"decidido fora de campo; awarded 0-3, originally 3-1"
+2014-15-0014,2014/15,Fase de liga,,4,2014-11-22,,WaiBOP United,Wanderers SC,0,3,,,awd,,,,RSSSF,rsssf:nz2015:73,,"placar em campo 3-1; awarded 0-3, originally 3-1"
 2014-15-0015,2014/15,Fase de liga,,4,2014-11-23,,Wellington Phoenix Reserves,Waitakere United,1,2,,,,,,,RSSSF,rsssf:nz2015:75,,
 2014-15-0016,2014/15,Fase de liga,,4,2014-11-23,,Canterbury United,Team Wellington,2,2,,,,,,,RSSSF,rsssf:nz2015:76,,
 2014-15-0017,2014/15,Fase de liga,,5,2014-11-29,,Waitakere United,Hawke's Bay United,1,1,,,,,,,RSSSF,rsssf:nz2015:81,,
@@ -5754,8 +5754,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0039,2017/18,Fase de liga,,8,2017-12-10,,Southern United,Canterbury United,0,2,,,,,,,RSSSF,rsssf:nz2018:109,,
 2017-18-0040,2017/18,Fase de liga,,8,2017-12-10,,Hamilton Wanderers,Waitakere United,2,4,,,,,,,RSSSF,rsssf:nz2018:110,,
 2017-18-0041,2017/18,Fase de liga,,9,2017-12-16,,Wellington Phoenix Reserves,Hamilton Wanderers,3,1,,,,,,,RSSSF,rsssf:nz2018:114,,
-2017-18-0042,2017/18,Fase de liga,,9,2017-12-17,,Auckland City,Tasman United,0,3,,,awd,,,,RSSSF,rsssf:nz2018:116,,"decidido fora de campo; awarded 0-3; originally 3-1, Auckland fielded"
-2017-18-0043,2017/18,Fase de liga,,9,2017-12-17,,Canterbury United,Hawke's Bay United,3,0,,,,,,,RSSSF,rsssf:nz2018:117,,ineligible player (Micah Lea'alafa)]
+2017-18-0042,2017/18,Fase de liga,,9,2017-12-17,,Auckland City,Tasman United,0,3,,,awd,,,,RSSSF,rsssf:nz2018:116,,"placar em campo 3-1; awarded 0-3; originally 3-1, Auckland fielded ineligible player (Micah Lea'alafa)"
+2017-18-0043,2017/18,Fase de liga,,9,2017-12-17,,Canterbury United,Hawke's Bay United,3,0,,,,,,,RSSSF,rsssf:nz2018:117,,
 2017-18-0044,2017/18,Fase de liga,,9,2017-12-17,,Team Wellington,Southern United,0,0,,,,,,,RSSSF,rsssf:nz2018:118,,
 2017-18-0045,2017/18,Fase de liga,,9,2017-12-17,,Waitakere United,Eastern Suburbs,0,2,,,,,,,RSSSF,rsssf:nz2018:119,,
 2017-18-0046,2017/18,Fase de liga,,10,2018-01-06,,Eastern Suburbs,Southern United,2,0,,,,,,,RSSSF,rsssf:nz2018:123,,
@@ -5894,15 +5894,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0086,2018/19,Fase de liga,,17,2019-03-10,,Waitakere United,Canterbury United,1,4,,,,,,,RSSSF,rsssf:nz2019:184,,
 2018-19-0087,2018/19,Fase de liga,,18,2019-03-16,,Eastern Suburbs,Southern United,3,0,,,,,,,RSSSF,rsssf:nz2019:188,,
 2018-19-0088,2018/19,Fase de liga,,18,2019-03-17,,Hamilton Wanderers,Team Wellington,2,4,,,,,,,RSSSF,rsssf:nz2019:190,,
-2018-19-0089,2018/19,Fase de liga,,18,2019-03-17,,Tasman United,Canterbury United,0,0,,,awd,,,,RSSSF,rsssf:nz2019:191,,decidido fora de campo; awarded 0-0; match cancelled because
-2018-19-0090,2018/19,Fase de liga,,18,2019-03-17,,Wellington Phoenix Reserves,Hawke's Bay United,3,1,,,,,,,RSSSF,rsssf:nz2019:192,,of terrorist attack in Christchurch]
+2018-19-0089,2018/19,Fase de liga,,18,2019-03-17,,Tasman United,Canterbury United,0,0,,,awd,,,,RSSSF,rsssf:nz2019:191,,decidido fora de campo; awarded 0-0; match cancelled because of terrorist attack in Christchurch
+2018-19-0090,2018/19,Fase de liga,,18,2019-03-17,,Wellington Phoenix Reserves,Hawke's Bay United,3,1,,,,,,,RSSSF,rsssf:nz2019:192,,
 2018-19-0091,2018/19,Fase de liga,,18,2019-03-17,,Auckland City,Waitakere United,5,2,,,,,,,RSSSF,rsssf:nz2019:193,,
 2018-19-0092,2018/19,Semifinal,,,2019-03-23,,Eastern Suburbs,Canterbury United,1,0,,,,,,,RSSSF,rsssf:nz2019:213,,
 2018-19-0093,2018/19,Semifinal,,,2019-03-24,,Auckland City,Team Wellington,1,3,,,,,,,RSSSF,rsssf:nz2019:215,,
 2018-19-0094,2018/19,Final,,,2019-03-31,,Eastern Suburbs,Team Wellington,3,0,,,,,,,RSSSF,rsssf:nz2019:218,,
 2019-20-0001,2019/20,Fase de liga,,1,2019-11-02,,Waitakere United,Wellington Phoenix Reserves,3,1,,,,,,,RSSSF,rsssf:nz2020:43,,
-2019-20-0002,2019/20,Fase de liga,,1,2019-11-02,,Southern United,Tasman United,0,3,,,awd,,,,RSSSF,rsssf:nz2020:44,,"decidido fora de campo; awarded 0-3; originally 4-0,"
-2019-20-0003,2019/20,Fase de liga,,1,2019-11-02,,Hawke's Bay United,Auckland City,2,3,,,,,,,RSSSF,rsssf:nz2020:45,,Southern fielded ineligible player]
+2019-20-0002,2019/20,Fase de liga,,1,2019-11-02,,Southern United,Tasman United,0,3,,,awd,,,,RSSSF,rsssf:nz2020:44,,"placar em campo 4-0; awarded 0-3; originally 4-0, Southern fielded ineligible player"
+2019-20-0003,2019/20,Fase de liga,,1,2019-11-02,,Hawke's Bay United,Auckland City,2,3,,,,,,,RSSSF,rsssf:nz2020:45,,
 2019-20-0004,2019/20,Fase de liga,,1,2019-11-03,,Team Wellington,Hamilton Wanderers,5,1,,,,,,,RSSSF,rsssf:nz2020:47,,
 2019-20-0005,2019/20,Fase de liga,,1,2019-11-03,,Eastern Suburbs,Canterbury United,1,0,,,,,,,RSSSF,rsssf:nz2020:48,,
 2019-20-0006,2019/20,Fase de liga,,2,2019-11-10,,Wellington Phoenix Reserves,Hawke's Bay United,3,4,,,,,,,RSSSF,rsssf:nz2020:51,,

@@ -58,7 +58,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0012,2020,Fase de grupos,B,3,,,Vaoloa,Tofaga,0,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:253,"Martin 2, Eric 22",
 2020-0013,2020,Semifinal,,,2020-10-03,,Nauti,Manu Laeva,2,4,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:264,"Nathan 13, Nokisi 78pen; Starcel 16, Suega 37, Hawaii 73, 76",
 2020-0014,2020,Semifinal,,,2020-10-03,,Tofaga,Ha'apai United,4,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:266,"Alopua 37, 86, 109, James 77; Kelesoma 47, 62, Nelesone 88",depois da prorrogação
-2020-0015,2020,Final,,,2020-10-10,,Tofaga,Manu Laeva,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:270,,vitória do Tofaga sem placar conhecido (a RSSSF diz só quem venceu)
+2020-0015,2020,Final,,,2020-10-10,,Tofaga,Manu Laeva,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2020:270,,vitória do Tofaga sem placar conhecido (a RSSSF diz só quem venceu)
 2021-0001,2021,Fase de grupos,A,1,2021-09-04,,Tofaga,Manu Laeva,1,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:175,,
 2021-0002,2021,Fase de grupos,A,1,2021-09-04,,Ha'apai United,Tamanuku,3,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:176,,
 2021-0003,2021,Fase de grupos,A,2,2021-09-11,,Tamanuku,Manu Laeva,0,3,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2021:179,,
@@ -84,4 +84,4 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0009,2023,Fase de grupos,B,3,2023-09-16,,Tofaga,Tamanuku,2,1,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:185,,
 2023-0010,2023,Semifinal,,,2023-09-23,,Vaoloa,Ha'apai United,1,2,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:195,,
 2023-0011,2023,Semifinal,,,2023-09-23,,Tofaga,Nauti,1,0,,,,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:196,,
-2023-0012,2023,Final,,,2023-09-30,,Ha'apai United,Tofaga,,,,,wo,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:199,,vitória do Ha'apai United sem placar conhecido (a RSSSF diz só quem venceu)
+2023-0012,2023,Final,,,2023-09-30,,Ha'apai United,Tofaga,,,,,vit_m,Funafuti Sports Ground,Funafuti,,RSSSF,rsssf:tuvalu2023:199,,vitória do Ha'apai United sem placar conhecido (a RSSSF diz só quem venceu)

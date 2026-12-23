@@ -281,10 +281,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2014: o replay de Admiralty Island (então Admiralty Palaiau) x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.
 - Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) são um clube só, "Admiralty Island" (Guilherme, 10/12/2026; fontes em coleta/png-1/clubes_png.py).
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/png-1.md`):
-
-- RC5-049 (baixa) B tabela publicada (fonte) — 2014: RSSSF png2014 (linhas 27-31): 'Lae FC (Lae) 11 6 1 4 18-17 19' e 'Admiralty Palaiau FC 11 2 4 5 15-24 10'; os 12 jogos são da Wikipédia en; a tabela publicada deixou de ser a da fonte citada e a conferência de 2014 fecha
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/png-1/`:
