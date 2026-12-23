@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -794,6 +794,38 @@ PENDENCIAS: dict[str, list[str]] = {
         "purchased the premier league status of Civics\", 2024/25); Ramblers x UNAM (franquia vendida em 2014); Nampol"
         " x Khomas NAMPOL. O ogol chama o Okahandja United de 2018/19 de \"Liverpool Okahandja\", troca o mando em 20 "
         "jogos de 2012/13 a 2015/16 e repete 4 jogos de 2014/15.",
+    ],
+    "mwi-1": [
+        "1983 a 1997/98 pela página de cada temporada da RSSSF. Só o campeão em 1983, 1984, 1987, 1995/96 e 1996/97 "
+        "(as páginas trazem os participantes) e de 1988 a 1991 e de 1993 a 1995 (sem página). Só os dois primeiros em"
+        " 1985; a tabela do 1º turno, só com os pontos, em 1992; a tabela incompleta (25 a 30 jogos por clube) em "
+        "1997/98; a tabela final e um jogo só em 1986. De 1998/99 a 2006, a tabela final e parte dos jogos (2004 só "
+        "com o \"Top of Final Table\"). Fonte que resolveria: o arquivo da FAM ou da SULOM, ou o The Nation e o Daily "
+        "Times.",
+        "Decisões do Guilherme (23/12, opção A em todas): a série começa em 1983, com o National Playoff. Ficam fora "
+        "a era colonial (NFA/Royle League de 1948 a 1963/64, Shire Highlands), os regionais de Blantyre (1964/65 a "
+        "1966/67 e 1970 a 1982), a National Football League de 1967/68 e 1968/69, a liga de 1961 e a 2026. 1987 entra"
+        " com o CIVO United, sem a tabela do Notícias que põe o Wanderers em 1º. As tabelas incompletas entram como "
+        "parciais. Os rótulos são os das páginas da RSSSF, e o Berec Power Pack e o MDC United são um clube só. Fora "
+        "também os play-offs do rebaixamento contra os clubes das ligas regionais (1999/00, 2000/01 e 2001/02).",
+        "Tabelas conferidas com a soma dos jogos em 19 anos (2007 a 2025), todas fechando. Em 2015 entra o play-off "
+        "do rebaixamento de março de 2016 (os três últimos pela vaga a mais); em 2014, a tabela já tira 9 pontos do "
+        "Silver Strikers e 6 do Mighty Wanderers. O ogol (2017 a 2025, sem 2022) casa 1.677 jogos. Em 2024 o ogol dá "
+        "0-0 em 12 jogos em que a RSSSF tem outro placar, dá outra data a 8 jogos adiados, troca o mando de 1 jogo e "
+        "o mando e o vencedor de outro. Em 2023 o ogol troca o Mighty Tigers pelo Mighty Wanderers num jogo.",
+        "Artilheiros com duas fontes em 5 anos (2001/02, 2002/03, 2004, 2007 e 2008; COD1-009). 2005/06 e 2006 "
+        "divergem, e de 2009/10 em diante a RSSSF não dá artilheiro. Autores dos gols em 451 de 11.611 gols "
+        "(sobretudo 2005/06 e 2007); cartões, nenhum.",
+        "Identidade a conferir. Nyasa Big Bullets = Bata, Total Big, Bakili e Big Bullets. Mighty Wanderers = Limbe "
+        "Leaf, Telecom, MTL, Be Forward e Mighty Mukuru Wanderers. MDC United = Berec Power Pack. Sem nota da RSSSF, "
+        "pela Wikipédia: Mighty Tigers = ADMARC Tigers = Tigers FC = Azam Tigers; ESCOM United = Super ESCOM; Michiru"
+        " Castles = ACT Stars = Hardware Stars. Civil Service United de Lilongwe = EPAC United = Pakeeza, separado do"
+        " CIVO United (1986 a 2016). Também: Dwangwa United = DWASCO; Nchalo United = Illovo; Mzuzu University = "
+        "Mzuni = Mzuzu Warriors; Mzuzu City Hammers = Ekwendeni Hammers; Mzuzu United = Super Eagles; FISD Wizards = "
+        "Surestream Academy; Mlatho Mponela = Mponela United; Creck Sporting = Kawinga FC. O Eagle Strikers de "
+        "1997/98 está junto com o de 2007 (ex-Nkhata Bay Police). Nomes com a cidade: Red Lions de Zomba (lbr-1: \"Red"
+        " Lions FC\"), Blue Eagles de Lilongwe, Blackpool de Lunzu, University FC de Blantyre, Civil Service United de"
+        " Lilongwe.",
     ],
 }
 

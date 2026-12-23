@@ -114,7 +114,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 37 | — | 125 | Ruanda (RWA) | `rwa-1` | pronto |
 | 38 | — | 126 | Zimbábue (ZIM) | `zim-1` | pronto |
 | 39 | — | 129 | Namíbia (NAM) | `nam-1` | pronto |
-| 40 | — | 130 | Malawi (MWI) | `mwi-1` |  |
+| 40 | — | 130 | Malawi (MWI) | `mwi-1` | pronto |
 | 41 | — | 131 | Serra Leoa (SLE) | `sle-1` |  |
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` |  |
 | 43 | — | 143 | Libéria (LBR) | `lbr-1` |  |
@@ -170,7 +170,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `gnb-1` Bissau-Guineense | 50 (1974/75–2025/26) | 6.471 | 41 | "Coleta Guiné-Bissau (gnb-1)..." (23/12; teste OK) | sim (23/12) |
 | `rwa-1` Ruandês | 47 (1969–2025/26) | 4.239 | 46 | "Coleta Ruanda (rwa-1)..." (23/12; teste OK) | sim (23/12) |
 | `zim-1` Zimbabuense | 62 (1962–2026) | 6.611 | 114 | "Coleta Zimbábue (zim-1)..." (23/12; teste OK) | sim (23/12) |
-| `nam-1` Namibiano | 36 (1985–2025/26) | 4.174 | 54 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `nam-1` Namibiano | 36 (1985–2025/26) | 4.174 | 54 | "Coleta Namíbia (nam-1)..." (23/12; teste OK) | sim (23/12) |
+| `mwi-1` Malauiano | 42 (1983–2025) | 4.898 | 65 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -299,8 +300,14 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     a 1980), a liga paralela de 1985 a 1989, 1997, 2016/17, 2019/20, 2021/22, a liga de transição de 2021 e os play-offs
     de acesso. De 1985 a 1996 há só tabelas, a ordem ou o campeão e os participantes; parte dos jogos de 1997/98 a
     2004/05; 2018/19 sem os jogos do Young African (expulso). O Bucks Buccaneers (a franquia do Civics) fica separado.
-    Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok
-    do Guilherme.
+    Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (972d86dd).
+13aa. `mwi-1` (Malawi): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 42 edições de 1983 a
+    2025, todas com campeão: o National Playoff de 1983 a 1985 e a Super League desde 1986, como a contagem "since 1983"
+    da RSSSF. Ficam fora a era colonial, os regionais de Blantyre, a National Football League de 1967/68 e 1968/69, a
+    liga da Rodésia e Niassalândia de 1961 e a 2026. 1987 entra com o CIVO United campeão, sem a tabela do Notícias; o
+    Berec Power Pack e o MDC United são o mesmo clube; os rótulos são mistos, como as páginas da RSSSF (a 2005/06 é a
+    temporada de 2005). Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`);
+    commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -558,6 +565,41 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Malawi (`mwi-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o National Playoff (1983 a 1985, entre os 2 primeiros das ligas de Blantyre e de Lilongwe; em 1985 também o Norte) e a Super League (desde 1986). É a contagem da lista da RSSSF (`tablesm/malawchamp.html`, "Number of Titles (since 1983) (42)"): 42 edições de 1983 a 2025, todas com campeão.
+  - Temporadas com os rótulos das páginas, mistos: ano civil de 1983 a 1995; duas metades de 1995/96 a 2002/03; 2004, 2005/06 (a temporada de 2005, `ANO_UNICO`), 2006, 2007, 2008; duas metades de 2009/10 a 2013/14; ano civil de 2014 a 2019; 2020/21; ano civil de 2022 a 2025.
+  - A 2014 é a página `malaw2015` e a 2015 é a `malaw2015a`.
+  - Fora: a 2026, as copas, as ligas regionais e os play-offs contra os clubes regionais.
+- **Decisões do Guilherme (23/12, opção A em todas):**
+  - ficam fora a era colonial (NFA/Royle League de 1948 a 1963/64, Shire Highlands), os regionais de Blantyre (1964/65 a 1966/67 e 1970 a 1982), a National Football League de 1967/68 e 1968/69 e a liga da Rodésia e Niassalândia de 1961;
+  - 1987 entra com o CIVO United campeão, sem a tabela do jornal Notícias (`malaw87`) que põe o Wanderers em 1º;
+  - as edições só com o campeão entram; as tabelas incompletas entram como parciais (`parcial`: 1985, 1992, 1997/98 e 2004);
+  - o Berec Power Pack e o MDC United são o mesmo clube.
+- **Trechos e classificação:**
+  - os trechos vêm por linha de 1986 a 2006 (`edicoes.py`); de 2007 em diante, do título da Super League até a primeira copa (`FIM_SEMPRE`);
+  - 1998/99: a tabela final e a matriz do 2º turno ("Results from second half of the season", `ler_rsssf.matriz`, com células em branco);
+  - "jogos incompletos" em 1986 e de 1998/99 a 2006;
+  - 1997/98: a página diz "Champions: Wanderers", mas a tabela incompleta põe o Bullets em 1º: o campeão sobe pelo `podio`;
+  - `SITUACAO_FIXA` em 1997/98 (os rebaixados da nota) e em 2015.
+- **Casos especiais:**
+  - 2004: "18 points behind" é nota, não pontos (`CONSERTA_TEXTO`);
+  - 2005/06: CIVO x Bullets não jogado, derrota para os dois (`CORRIGE`);
+  - 2008 e 2013/14: as datas adiadas ("n/p") ficam como não jogadas, e o jogo vale na data em que foi jogado;
+  - 2014: a tabela tira 9 pontos do Silver Strikers e 6 do Mighty Wanderers;
+  - 2015: o play-off do rebaixamento de março de 2016 entra como "Grupo do rebaixamento".
+- **Identidade** pelas notas das páginas ("renamed", "become", "formerly", "aka"), pela lista ("Bullets [includes Bata/Total Big/Bakili/Nyasa Big Bullets]") e, sem nota, pela Wikipédia en (ver `clubes_mwi.py`):
+  - pela Wikipédia: Mighty Tigers = ADMARC Tigers; ESCOM United = Super ESCOM; Michiru Castles = Hardware Stars;
+  - separados: o CIVO United e o Civil Service United (o EPAC renomeado em 2017);
+  - nomes com a cidade: Red Lions de Zomba, Blue Eagles de Lilongwe, Blackpool de Lunzu, University FC de Blantyre e Civil Service United de Lilongwe.
+- **ogol** ("Liga do Maláui", `ogol.com.br/competicao/liga-do-malaui`):
+  - só tem jogos de 2017 a 2025, sem 2022, com os rótulos deslocados (`_OGOL_ROTULO`: o "2016/17" é a 2017);
+  - o FOMO e o Creck Sporting vêm com o código "999999" e casam pelo nome (`outras_fontes`);
+  - um 3º passo casa o mesmo par com o mesmo placar em outra data (os adiados de 2024);
+  - 2024: 12 placares 0-0 do ogol e 2 mandos trocados; 2023: o ogol põe o Mighty Wanderers no lugar do Mighty Tigers num jogo (`EXPLICACOES`).
+- **Wikipédia en** ("Super League of Malawi"):
+  - a lista "Previous winners" é a 2ª fonte do campeão: bate nos 39 anos que tem, depois de mapear os rótulos (`baixar_wikipedia.ROTULO_WIKI`: "1986–87" é a 1987, "2005" é a 2005/06, "2013" é a 2013/14);
+  - a lista "Top goalscorers" dá os artilheiros com duas fontes em 5 anos.
 
 **Namíbia (`nam-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):**
@@ -1503,6 +1545,22 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Malawi):**
+- A lista é `malawchamp.html` (não "malawichamp"). As páginas de temporada são `malawYY` até 2009/10 (a `malaw09` é a 2009/10) e `malawYYYY` depois (a `malaw2011` é a 2010/11). A `malaw2015` é a 2014, e a 2015 é a `malaw2015a`. Não existem as páginas de 1988 a 1991, de 1993 a 1995, a `malaw2010` nem a `malaw2021`.
+- **Onde a Super League começa e acaba:**
+  - começa no título: "TNM Super League 1986", "Limbe Leaf Super League", "Bakili Muluzi Super League", "Telekom Super League 2006", "tnm Super League 2008", "Super League 2016";
+  - de 2009/10 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros;
+  - sem título (1998/99 a 2002/03), começa logo depois do cabeçalho;
+  - acaba nas copas (Carlsberg, Chibuku, Press, Kamuzu, FAM, Standard Bank, Bingu, Airtel Top 8, FDH Bank, Castle e FISD Challenge Cup, BP Top 8), na Charity Shield e nas divisões de baixo ("Second Level", "National Division League").
+- **Formatos que o leitor comum não pega sozinho:**
+  - "Week N" (2002/03 a 2007) vira "Round N";
+  - a cidade entre colchetes na tabela ("Bata Bullets [Blantyre]", 1992 e 1997/98) vira parênteses;
+  - a nota entre o nome e os números ("Kamuzu Barracks (Lilongwe) [*2] 28 ...") vai para o fim da linha;
+  - o apóstrofo do "Sammy's United" sai;
+  - de 1999/00 a 2006 os nomes vêm abreviados: "Bata B.", "Telecom W.", "Tel. Wanderers", "ADMARC T.", "ASMARC T." (um erro de digitação), "Silver Str", "Strikers".
+- **Tabelas do meio da temporada**, que ficam fora da conferência: "Halfway Table", "Table (Aug 22)" (2005/06), "Top of Table (at Mar 12)" e "Table (based on known results ...)" (2004). Este último título era lido como jogo, pelo "14-22", e vai para o `IGNORAR`.
+- **Datas:** as temporadas de duas metades começam de abril a junho e acabam em fevereiro. Com a regra do comum, as primeiras rodadas saíam no ano de fim: a janela é própria (`ler_rsssf._janela`, `INICIO_TEMPORADA`). A 2008 acaba em janeiro de 2009, e o play-off da 2015 é de março de 2016 (`ANO_FIM`).
 
 **RSSSF (Namíbia):**
 - **Páginas:**

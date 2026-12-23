@@ -2541,3 +2541,73 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Namíbia (NAM).
+
+## Recado de fim de coleta — mwi-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:**
+   - `mwi-1` (Campeonato Malauiano): 42 edições de 1983 a 2025, todas com campeão (o National Playoff de 1983 a 1985 e a Super League de 1986 a 2025).
+   - 4.898 jogos, todos da RSSSF: 36 decididos fora de campo, 22 só com o vencedor, 10 não jogados, 10 empates sem placar e 5 abandonados.
+   - 11.611 gols, 451 com autor; 0 cartões.
+   - 65 clubes, todos novos.
+   - Artilheiros em 5 anos (os de duas fontes, como no COD1-009).
+   - Fontes:
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada de 1983 a 2025. Até 1997/98 há só o campeão, os participantes ou uma tabela incompleta; de 1998/99 a 2006, a tabela final e parte dos jogos; a temporada inteira de 2007 em diante.
+     - ogol (Liga do Maláui): os jogos de 2017 a 2025, sem 2022, para conferir; 1.677 casados.
+     - Wikipédia en: a lista de campeões e vices e a de artilheiros do artigo "Super League of Malawi", e os artigos de temporada como 3ª fonte.
+2. **Commit:** o deste recado (`Coleta Malawi (mwi-1): 42 edições, 4.898 jogos`).
+3. **Teste de carga:** `mwi-1: 42 edições, 4898 jogos, 65 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `mwi-1`; **país novo: MWI (Malawi, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas** com os rótulos das páginas da RSSSF, mistos:
+     - ano civil de 1983 a 1995, de 2014 a 2019 e de 2022 a 2025, e também 2004, 2006, 2007 e 2008 (a 2008 acabou em 04/01/2009);
+     - duas metades de 1995/96 a 2002/03 e de 2009/10 a 2013/14, e a 2020/21 (novembro de 2020 a outubro de 2021);
+     - a **2005/06 é a temporada de fevereiro a dezembro de 2005**;
+     - não há edição de 2003, 2010, 2021 nem 2026;
+   - **3 pontos por vitória** em todas as edições;
+   - **1983 a 1985**: o "National Playoff" entre os 2 primeiros das ligas de Blantyre e de Lilongwe (em 1985 também do Norte), só com o campeão (1985 com os 2 primeiros);
+   - **15 edições sem jogos**: 12 só com o campeão e 3 com a classificação incompleta da página (1985, 1992 e 1997/98). Outras **8 têm "jogos incompletos"**: 1986, 1998/99 (parte do 2º turno, pela matriz) e de 1999/00 a 2006 (2004 com a classificação incompleta, a ordem de 8 dos 14 clubes);
+   - **1997/98**: o Mighty Wanderers (Telecom Wanderers) em 1º, como a lista, embora a tabela incompleta ponha o Bata Bullets na frente;
+   - **2014**: a tabela já tira 9 pontos do Silver Strikers e 6 do Mighty Wanderers;
+   - **2015**: o play-off do rebaixamento (março de 2016) entra como grupo do rebaixamento; o Airborne Rangers e o Dedza Young Soccer caem.
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (23/12, opção A em todas). Pela mesma regra, ficam fora os play-offs do rebaixamento contra os clubes das ligas regionais (1999/00, 2000/01 e 2001/02).
+   - Identidade pelas notas das páginas ("renamed", "become", "formerly", "aka"):
+     - Nyasa Big Bullets = Bata, Total Big, Bakili e Big Bullets;
+     - Mighty Wanderers = Limbe Leaf, Telecom, MTL, Be Forward e Mighty Mukuru Wanderers;
+     - MDC United = Berec Power Pack;
+     - Michiru Castles = ACT Stars;
+     - Dwangwa United = DWASCO; Nchalo United = Illovo; Eagle Strikers = Nkhata Bay Police;
+     - Civil Service United = EPAC United = Pakeeza;
+     - Mzuzu University = Mzuni = Mzuzu Warriors; Mzuzu City Hammers = Ekwendeni Hammers; Mzuzu United = Super Eagles;
+     - FISD Wizards = Surestream Academy; Mlatho Mponela = Mponela United; Creck Sporting = Kawinga FC.
+   - Sem nota da RSSSF, pela Wikipédia en: Mighty Tigers = ADMARC Tigers = Tigers FC = Azam Tigers; ESCOM United = Super ESCOM; Michiru Castles = Hardware Stars.
+   - Separados: o CIVO United (1986 a 2016) e o Civil Service United (o EPAC renomeado em 2017, "in an apparent attempt to reestablish relegated CIVO United"); o Blantyre United (o ESCOM Reserves) e o ESCOM United; o Max Bullets e o Nyasa Big Bullets.
+   - Nomes com a cidade, por colisão ou nome genérico: Red Lions de Zomba (o lbr-1 já tem "Red Lions FC"), Blue Eagles de Lilongwe, Blackpool de Lunzu, University FC de Blantyre e Civil Service United de Lilongwe.
+   - Casos de jogos e de datas:
+     - 2005/06: o CIVO x Bullets de 18/12 entra como derrota para os dois, como a tabela conta;
+     - o ogol de 2024 casa o FOMO e o Creck Sporting pelo nome (no ogol eles vêm com o código "999999");
+     - datas: nas temporadas que começam de abril a junho e acabam em fevereiro, a janela é própria (ver `precisa_comum`).
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1983 a 1997/98: só um de 1986; nada mais;
+   - a maior parte dos de 1998/99 a 2006 (de 41 a 162 por temporada);
+   - as tabelas de 1983, 1984, 1987 a 1991 e 1993 a 1996/97, e a tabela final completa de 2004;
+   - a cidade de alguns clubes (Creck Sporting, Baka City, Kabwafu United, Sable Farming, Ekhaya, Max Bullets, WTC United, Spearhead);
+   - fonte que resolveria: o arquivo da FAM ou da SULOM, ou o The Nation e o Daily Times;
+   - quase todos os autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1983 e 1988 (o Berec Power Pack e o MDC United juntos, contra a contagem da lista da RSSSF);
+   - 1987 (o CIVO United campeão sem tabela) e 1997/98 (o campeão abaixo na tabela incompleta);
+   - 2004 (a classificação incompleta) e 2005/06 (a "final" dada como derrota para os dois);
+   - 2015 (o play-off do rebaixamento);
+   - a identidade:
+     - do Mighty Tigers com o ADMARC Tigers, e do ESCOM United com o Super ESCOM;
+     - do Michiru Castles com o Hardware Stars;
+     - do Civil Service United com o EPAC United, separado do CIVO United;
+     - do Eagle Strikers de 1997/98 com o de 2007;
+   - o ogol de 2024 (12 placares 0-0 e 8 datas diferentes) e o de 2023 (o Mighty Wanderers no lugar do Mighty Tigers num jogo).
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Malawi (MWI).

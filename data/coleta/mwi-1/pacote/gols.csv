@@ -1,0 +1,452 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1986-0001,MITCO,Lameck Botha,21,,normal,RSSSF
+2004-0084,Silver Strikers,Mike Banda,34,,normal,RSSSF
+2005-06-0002,CIVO United,Gerald Mhango,72,,normal,RSSSF
+2005-06-0006,CIVO United,Noel Mkandawire,,,normal,RSSSF
+2005-06-0006,CIVO United,Dyton Chizuze,,,normal,RSSSF
+2005-06-0007,Nyasa Big Bullets,Ganizani Malunga,47,,normal,RSSSF
+2005-06-0007,Nyasa Big Bullets,Jimmy Zakazaka,67,,penalti,RSSSF
+2005-06-0008,Nyasa Big Bullets,John Kathumba,,,contra,RSSSF
+2005-06-0008,Nyasa Big Bullets,Ganizani Malunga,61,,normal,RSSSF
+2005-06-0008,Nyasa Big Bullets,Jimmy Zakazaka,,,normal,RSSSF
+2005-06-0009,Mighty Wanderers,Joel Chipofya,20,,normal,RSSSF
+2005-06-0009,Mighty Wanderers,Aggrey Kanyenda,27,,normal,RSSSF
+2005-06-0009,Mighty Wanderers,Nafe Msasa,39,,normal,RSSSF
+2005-06-0010,CIVO United,Dyton Chizuze,,,normal,RSSSF
+2005-06-0010,CIVO United,Davie Chirwa,,,normal,RSSSF
+2005-06-0010,CIVO United,Chinji Majawa,,,normal,RSSSF
+2005-06-0010,CIVO United,Ganizani Banda,,,normal,RSSSF
+2005-06-0010,CIVO United,Lawrence Mwehiwa,,,normal,RSSSF
+2005-06-0010,Cobbe Barracks,Dick Chirwa,,,normal,RSSSF
+2005-06-0012,MAFCO,Noel Kasambala,27,,normal,RSSSF
+2005-06-0012,CIVO United,Dyton Chizuze,9,,normal,RSSSF
+2005-06-0012,CIVO United,Noel Mkandawire,10,,normal,RSSSF
+2005-06-0014,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2005-06-0014,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2005-06-0014,Mighty Wanderers,Albert Mpinganjira,,,normal,RSSSF
+2005-06-0015,CIVO United,Noel Mkandawire,,,normal,RSSSF
+2005-06-0015,CIVO United,Davie Chirwa,,,penalti,RSSSF
+2005-06-0016,Mighty Wanderers,James Sangala,,,normal,RSSSF
+2005-06-0016,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2005-06-0016,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2005-06-0016,Mighty Wanderers,Halton Tiyambenawo,,,contra,RSSSF
+2005-06-0017,CIVO United,Dave Chirwa,,,normal,RSSSF
+2005-06-0017,KRADD Eagles,Chiukepo Msowoya,,,normal,RSSSF
+2005-06-0017,KRADD Eagles,Oscar Kaunda,,,contra,RSSSF
+2005-06-0021,Mighty Wanderers,Albert Mpinganjira,39,,normal,RSSSF
+2005-06-0021,Sammy's United,Thango Mphamba,9,,normal,RSSSF
+2005-06-0022,Silver Strikers,Emmanuel Chipatala,5,,normal,RSSSF
+2005-06-0022,Silver Strikers,James Kaniche,46,,normal,RSSSF
+2005-06-0022,Silver Strikers,Rodrick Douglas,65,,normal,RSSSF
+2005-06-0022,Red Lions de Zomba,Sammy Ngwira,87,,normal,RSSSF
+2005-06-0024,Red Lions de Zomba,Kelvin Katema,34,,normal,RSSSF
+2005-06-0025,Dwangwa United,Beyard Wazili,45,,normal,RSSSF
+2005-06-0025,Dwangwa United,Evance Makupe,,,normal,RSSSF
+2005-06-0025,Mighty Wanderers,Albert Mpinganjira,48,,normal,RSSSF
+2005-06-0025,Mighty Wanderers,Moses Chavula,,,normal,RSSSF
+2005-06-0028,Nyasa Big Bullets,Jimmy Zakazaka,25,,normal,RSSSF
+2005-06-0028,Nyasa Big Bullets,Jimmy Zakazaka,77,,normal,RSSSF
+2005-06-0036,Blue Eagles de Lilongwe,Augustine Phiri,52,,normal,RSSSF
+2005-06-0036,CIVO United,Sam Phiri,80,,normal,RSSSF
+2005-06-0039,Nyasa Big Bullets,Jimmy Zakazaka,,,normal,RSSSF
+2005-06-0039,Nyasa Big Bullets,Jimmy Zakazaka,,,normal,RSSSF
+2005-06-0039,Nyasa Big Bullets,Chikondi Kadzombe,,,normal,RSSSF
+2005-06-0040,ESCOM United,Kondwani Gawani,,,normal,RSSSF
+2005-06-0040,ESCOM United,Sherry Msuku,,,normal,RSSSF
+2005-06-0040,KRADD Eagles,Matembo Msowoya,,,normal,RSSSF
+2005-06-0040,KRADD Eagles,Chiukepo Msowoya,,,normal,RSSSF
+2005-06-0040,KRADD Eagles,Mabvuto Munthali,,,normal,RSSSF
+2005-06-0040,KRADD Eagles,Luka Mwalungira,,,normal,RSSSF
+2005-06-0041,CIVO United,Noel Mkandawire,,,normal,RSSSF
+2005-06-0042,Red Lions de Zomba,Edwin Ng oma,,,normal,RSSSF
+2005-06-0042,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2005-06-0042,Moyale Barracks,Gift Sandra,,,normal,RSSSF
+2005-06-0043,Nyasa Big Bullets,Jimmy Zakazaka,,,normal,RSSSF
+2005-06-0043,Nyasa Big Bullets,Chikondi Kazombo,,,normal,RSSSF
+2005-06-0043,Nyasa Big Bullets,Chikondi Kazombo,,,normal,RSSSF
+2005-06-0043,Mighty Tigers,Richard Fiwa,42,,penalti,RSSSF
+2005-06-0048,Mighty Wanderers,Aggrey Kanyenda,4,,normal,RSSSF
+2005-06-0048,Mighty Wanderers,Joel Chipofya,35,,normal,RSSSF
+2005-06-0048,Mighty Wanderers,Tendai Mbisa,41,,normal,RSSSF
+2005-06-0048,Mighty Wanderers,Moses Chavula,85,,normal,RSSSF
+2005-06-0048,MAFCO,Sammy Kaliwo,45,,normal,RSSSF
+2005-06-0050,Blue Eagles de Lilongwe,Innocent Lungu,13,,normal,RSSSF
+2005-06-0051,CIVO United,Noel Mkandawire,45,,normal,RSSSF
+2005-06-0051,CIVO United,Noel Mkandawire,45,,normal,RSSSF
+2005-06-0051,CIVO United,Semu Phiri (after,75,,normal,RSSSF
+2005-06-0052,Nyasa Big Bullets,Jimmy Zakazaka,33,,normal,RSSSF
+2005-06-0052,Nyasa Big Bullets,Jimmy Zakazaka,77,,normal,RSSSF
+2005-06-0056,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2005-06-0056,Mighty Wanderers,Joel Chipofya,,,normal,RSSSF
+2005-06-0056,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2005-06-0057,CIVO United,Noel Mkandawire,23,,normal,RSSSF
+2005-06-0057,CIVO United,Noel Mkandawire,46,,normal,RSSSF
+2005-06-0057,CIVO United,Daytone Chizuze,,,normal,RSSSF
+2005-06-0060,Nyasa Big Bullets,Grant Lungu,34,,normal,RSSSF
+2005-06-0062,CIVO United,Ganizani Banda,38,,normal,RSSSF
+2005-06-0063,Nyasa Big Bullets,James Chimera Jnr,9,,normal,RSSSF
+2005-06-0063,Nyasa Big Bullets,Nzeru Saulo,85,,normal,RSSSF
+2005-06-0063,KRADD Eagles,Mike Mkandawire,22,,normal,RSSSF
+2005-06-0063,KRADD Eagles,Victor Nyirenda,,,normal,RSSSF
+2005-06-0065,ESCOM United,Prince Chihana,9,,normal,RSSSF
+2005-06-0065,Silver Strikers,Peter Mgangira,40,,normal,RSSSF
+2005-06-0069,Cobbe Barracks,Emmanuel Banda,,,normal,RSSSF
+2005-06-0069,Cobbe Barracks,Emmanuel Banda,,,normal,RSSSF
+2005-06-0069,ESCOM United,Prince Chihana,,,normal,RSSSF
+2005-06-0070,Mighty Wanderers,Joel Chipofya,36,,normal,RSSSF
+2005-06-0070,Mighty Tigers,Charles Ngosi,35,,normal,RSSSF
+2005-06-0071,Nyasa Big Bullets,James Chilapondwa,,,normal,RSSSF
+2005-06-0074,Silver Strikers,Willy Phiri,26,,contra,RSSSF
+2005-06-0074,Silver Strikers,Peter Wadabwa,88,,normal,RSSSF
+2005-06-0075,CIVO United,Noel Mkandawire,19,,normal,RSSSF
+2005-06-0075,CIVO United,Dytone Chizuze,62,,normal,RSSSF
+2005-06-0080,Sammy's United,Harold Zulu,8,,normal,RSSSF
+2005-06-0080,Sammy's United,Harold Zulu,57,,normal,RSSSF
+2005-06-0080,Sammy's United,James Chimwaza,85,,normal,RSSSF
+2005-06-0081,Mighty Tigers,Rodrick Gonani,,,normal,RSSSF
+2005-06-0081,Mighty Tigers,Saidi Msosa,,,normal,RSSSF
+2005-06-0081,Mighty Tigers,Stanley Meya,,,normal,RSSSF
+2005-06-0083,MAFCO,Gift Kadammanja,,,normal,RSSSF
+2005-06-0083,MAFCO,Noel Kasambara,,,normal,RSSSF
+2005-06-0084,Cobbe Barracks,Khumbo Munthali,,,penalti,RSSSF
+2005-06-0084,Cobbe Barracks,Ernest Zimba,,,normal,RSSSF
+2005-06-0084,Cobbe Barracks,Emmanuel Banda,,,normal,RSSSF
+2005-06-0084,Blue Eagles de Lilongwe,Alex Kamanga,,,normal,RSSSF
+2005-06-0094,CIVO United,Noel Mkandawire,13,,normal,RSSSF
+2005-06-0094,Red Lions de Zomba,Malumbo Mkandawire,90,,normal,RSSSF
+2005-06-0096,Nyasa Big Bullets,Robson Banda,3,,normal,RSSSF
+2005-06-0099,ESCOM United,Victor Nyirenda,64,,normal,RSSSF
+2005-06-0099,ESCOM United,Jacob Ngwira,86,,normal,RSSSF
+2005-06-0099,Red Lions de Zomba,Victor Phiri,41,,normal,RSSSF
+2005-06-0101,ESCOM United,Chihana,47,,normal,RSSSF
+2005-06-0101,Nyasa Big Bullets,Gatros,,,contra,RSSSF
+2005-06-0101,Nyasa Big Bullets,Ishmael,60,,normal,RSSSF
+2005-06-0102,Blue Eagles de Lilongwe,Phiri,5,,normal,RSSSF
+2005-06-0102,Blue Eagles de Lilongwe,Phiri,70,,normal,RSSSF
+2005-06-0105,CIVO United,Dave Chirwa,6,,penalti,RSSSF
+2005-06-0105,CIVO United,Dyton Chizuze,15,,normal,RSSSF
+2005-06-0105,CIVO United,Dyton Chizuze,42,,normal,RSSSF
+2005-06-0105,CIVO United,Dyton Chizuze,47,,normal,RSSSF
+2005-06-0105,CIVO United,Noel Mkandawire,74,,normal,RSSSF
+2005-06-0105,Sammy's United,Harold Zulu,67,,normal,RSSSF
+2005-06-0105,Sammy's United,James Chimwaza,87,,normal,RSSSF
+2005-06-0107,Moyale Barracks,Alfred Chilemba,25,,normal,RSSSF
+2005-06-0107,Moyale Barracks,James Mwase,70,,normal,RSSSF
+2005-06-0107,ESCOM United,Victor Nyirenda,20,,normal,RSSSF
+2005-06-0107,ESCOM United,Greyson Phiri,78,,normal,RSSSF
+2005-06-0111,Mighty Wanderers,Aggrey Kanyenda,20,,normal,RSSSF
+2005-06-0111,Mighty Wanderers,Aggrey Kanyenda,43,,penalti,RSSSF
+2005-06-0111,Mighty Wanderers,Aggrey Kanyenda,52,,normal,RSSSF
+2005-06-0111,Mighty Wanderers,Harold Chimombo,47,,normal,RSSSF
+2005-06-0111,Mighty Wanderers,Joel Chipofya,78,,normal,RSSSF
+2005-06-0111,Mighty Wanderers,Gerald Chimbaka,,,normal,RSSSF
+2005-06-0111,MAFCO,Noel Kasambara,28,,penalti,RSSSF
+2005-06-0111,MAFCO,Gift Kadam manja,79,,penalti,RSSSF
+2005-06-0112,Nyasa Big Bullets,James Chilapondwa,,,normal,RSSSF
+2005-06-0112,Nyasa Big Bullets,James Chilapondwa,,,normal,RSSSF
+2005-06-0112,Nyasa Big Bullets,Grant Lungu,,,normal,RSSSF
+2005-06-0114,Mighty Tigers,Kondwani Kadzuwa,11,,normal,RSSSF
+2005-06-0114,CIVO United,Dytone Chizuze,4,,normal,RSSSF
+2005-06-0115,Sammy's United,Harold Zulu,,,normal,RSSSF
+2005-06-0115,Sammy's United,Harold Zulu,,,normal,RSSSF
+2005-06-0115,Sammy's United,Harold Zulu,,,normal,RSSSF
+2005-06-0115,MAFCO,Duncan Nkomola,,,normal,RSSSF
+2005-06-0115,MAFCO,Arnold Msiska,,,normal,RSSSF
+2005-06-0116,Mighty Wanderers,Aggrey Kanyenda,35,,normal,RSSSF
+2005-06-0116,Mighty Wanderers,Aggrey Kanyenda,40,,normal,RSSSF
+2007-0066,Silver Strikers,McNeil Chitsundi,,,normal,RSSSF
+2007-0066,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0066,Silver Strikers,Emmanuel Chipatala,,,normal,RSSSF
+2007-0067,Apollo United,Yona Maleta,,,normal,RSSSF
+2007-0068,ESCOM United,Noel Mkandawire,,,normal,RSSSF
+2007-0069,Mighty Tigers,Chisomo Ngowe,,,normal,RSSSF
+2007-0069,Blue Eagles de Lilongwe,Frank Banda,,,normal,RSSSF
+2007-0070,Silver Strikers,McNeil Chitsundi,,,normal,RSSSF
+2007-0070,Silver Strikers,Peter Mgangira,,,normal,RSSSF
+2007-0071,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0071,Nyasa Big Bullets,Tadala Masamba,,,normal,RSSSF
+2007-0071,Nyasa Big Bullets,Haji Tambala,,,normal,RSSSF
+2007-0071,Michiru Castles,Charles Kabambe,,,normal,RSSSF
+2007-0072,Mighty Tigers,Prince Chihana,,,normal,RSSSF
+2007-0073,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0073,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0073,Nchalo United,Isaac Maluwa,,,normal,RSSSF
+2007-0073,Nchalo United,James Fakinala,,,normal,RSSSF
+2007-0074,Eagle Beaks,Wister Phiri,,,normal,RSSSF
+2007-0076,Nchalo United,Isaac Maluwa,,,normal,RSSSF
+2007-0076,Nchalo United,Isaac Maluwa,,,normal,RSSSF
+2007-0076,Nchalo United,Godfrey Malunga,,,normal,RSSSF
+2007-0076,Nchalo United,Gift Kukhala,,,normal,RSSSF
+2007-0077,Blue Eagles de Lilongwe,Rodrick Kamanga,,,normal,RSSSF
+2007-0078,Nyasa Big Bullets,Dick Malidadi,,,normal,RSSSF
+2007-0078,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0078,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0078,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0079,ESCOM United,Lawrence Phiri,,,normal,RSSSF
+2007-0080,Nchalo United,Evance Napolo,,,normal,RSSSF
+2007-0080,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0080,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0081,Mighty Tigers,Rodrick Wazili,,,normal,RSSSF
+2007-0082,Apollo United,Levi Malinda,,,normal,RSSSF
+2007-0082,Apollo United,Sasha M nong oneza,,,normal,RSSSF
+2007-0082,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0082,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0083,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2007-0083,Moyale Barracks,Hamisi Msowoya,,,normal,RSSSF
+2007-0083,Moyale Barracks,Andrew Simkonda,,,normal,RSSSF
+2007-0084,Blue Eagles de Lilongwe,Peter Demba,,,normal,RSSSF
+2007-0084,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0085,Silver Strikers,Bothwell Saka,,,normal,RSSSF
+2007-0085,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0086,ESCOM United,Thoko Chimwala,,,normal,RSSSF
+2007-0086,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0086,CIVO United,Dyton Chizuze,,,normal,RSSSF
+2007-0087,Michiru Castles,Charles Kabambe,,,normal,RSSSF
+2007-0087,Michiru Castles,Lukania Mwambetani,,,normal,RSSSF
+2007-0090,Michiru Castles,Joseph Gatros,,,normal,RSSSF
+2007-0091,Nchalo United,Alex Masiyano,,,normal,RSSSF
+2007-0091,Moyale Barracks,Andrew Simkonda,,,normal,RSSSF
+2007-0091,Moyale Barracks,Crispin Fukizi,,,normal,RSSSF
+2007-0092,Blue Eagles de Lilongwe,Peter Demba,,,normal,RSSSF
+2007-0092,ESCOM United,Noel Mkandawire,,,normal,RSSSF
+2007-0092,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0093,Silver Strikers,Peter Mgangira,,,normal,RSSSF
+2007-0093,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0093,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0094,Mighty Wanderers,Joel Chipofya,,,normal,RSSSF
+2007-0095,Mighty Tigers,Kuruwa Ngwira,,,normal,RSSSF
+2007-0095,Mighty Tigers,Benard Namangwiyo,,,normal,RSSSF
+2007-0095,Mighty Tigers,Prince Chihana,,,normal,RSSSF
+2007-0096,Mighty Wanderers,Joel Chipofya,,,normal,RSSSF
+2007-0097,Red Lions de Zomba,Geoffrey Nkuliwa,,,normal,RSSSF
+2007-0098,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0101,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0101,Eagle Beaks,Patrick Douglas,,,normal,RSSSF
+2007-0101,Apollo United,Samuel Elias,,,normal,RSSSF
+2007-0104,CIVO United,Gerald Mhango,,,normal,RSSSF
+2007-0105,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0105,Eagle Beaks,Patrick Douglas,,,normal,RSSSF
+2007-0105,Moyale Barracks,Lameck Thindwa,,,normal,RSSSF
+2007-0105,Moyale Barracks,Gift Kadam manja,,,normal,RSSSF
+2007-0105,Moyale Barracks,Sungani Mwatiwa,,,normal,RSSSF
+2007-0106,Mighty Tigers,Lumbani Munthali,,,normal,RSSSF
+2007-0106,Mighty Tigers,Prince Chihana,,,normal,RSSSF
+2007-0106,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0106,Silver Strikers,Peter Mgangira,,,normal,RSSSF
+2007-0107,ESCOM United,Mapopa Msukwa,,,normal,RSSSF
+2007-0107,ESCOM United,Thoko Chimwala,,,normal,RSSSF
+2007-0108,Eagle Strikers,Mwiza Sambo,,,normal,RSSSF
+2007-0108,Eagle Strikers,Luka Milanzi,,,normal,RSSSF
+2007-0108,Nchalo United,Maxwell Masiano,,,normal,RSSSF
+2007-0109,Michiru Castles,Cuthbert Sintala,,,normal,RSSSF
+2007-0110,Blue Eagles de Lilongwe,Anthony Banda,,,normal,RSSSF
+2007-0110,Blue Eagles de Lilongwe,Peter Demba,,,normal,RSSSF
+2007-0111,Moyale Barracks,Gift Kadam manja,,,normal,RSSSF
+2007-0111,Moyale Barracks,Joseph Kumwenda,,,normal,RSSSF
+2007-0111,Moyale Barracks,Sungani Matiko,,,normal,RSSSF
+2007-0112,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2007-0112,Mighty Wanderers,Sadani Magwere,,,normal,RSSSF
+2007-0112,Mighty Wanderers,Gerald Chimbaka,,,normal,RSSSF
+2007-0112,Mighty Wanderers,Darlington Chinthala,,,normal,RSSSF
+2007-0113,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0113,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0113,Eagle Beaks,Dalitso Gwaza,,,normal,RSSSF
+2007-0113,Eagle Beaks,Patrick Douglas,,,normal,RSSSF
+2007-0113,Mighty Tigers,Kuruwa Ngwira,,,normal,RSSSF
+2007-0114,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0114,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0114,Nyasa Big Bullets,Harold Zulu,,,normal,RSSSF
+2007-0115,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2007-0115,Mighty Wanderers,Gerald Chimbaka,,,normal,RSSSF
+2007-0116,Blue Eagles de Lilongwe,Harry Waya Jnr,,,normal,RSSSF
+2007-0116,Apollo United,Willex Dini,,,normal,RSSSF
+2007-0117,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0118,Nyasa Big Bullets,Majeed Sanudi,,,normal,RSSSF
+2007-0118,Nyasa Big Bullets,Jeresi Lufeyo,,,normal,RSSSF
+2007-0118,Michiru Castles,Dumisani Chikhosi,,,normal,RSSSF
+2007-0118,Michiru Castles,Dumisani Chikhosi,,,normal,RSSSF
+2007-0119,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0119,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0119,Red Lions de Zomba,Dan Ziba,,,normal,RSSSF
+2007-0119,Silver Strikers,Sebastian Mhone,,,normal,RSSSF
+2007-0119,Silver Strikers,Douglas Masiye,,,normal,RSSSF
+2007-0120,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0122,Nchalo United,Benson Malunga,,,normal,RSSSF
+2007-0122,Nchalo United,Isaac Maluwa,,,normal,RSSSF
+2007-0122,Eagle Beaks,Mike Masundu,,,normal,RSSSF
+2007-0123,Eagle Strikers,Gift Mushanga,,,normal,RSSSF
+2007-0123,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0123,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0125,ESCOM United,Idriss Walesi,,,normal,RSSSF
+2007-0125,ESCOM United,Jacob Ngwira,,,normal,RSSSF
+2007-0125,Michiru Castles,Joseph Gatros,,,normal,RSSSF
+2007-0126,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0126,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0126,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0126,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0127,Blue Eagles de Lilongwe,Mayeso Malekano,,,normal,RSSSF
+2007-0127,Blue Eagles de Lilongwe,Harrison Waya,,,normal,RSSSF
+2007-0127,Blue Eagles de Lilongwe,Gabriel Chirwa,,,normal,RSSSF
+2007-0127,Eagle Beaks,Patrick Douglas,,,normal,RSSSF
+2007-0129,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0129,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0129,ESCOM United,Sydney Mbale,,,normal,RSSSF
+2007-0129,ESCOM United,Chikondi Likwemba,,,normal,RSSSF
+2007-0130,Mighty Tigers,Prince Chihana,,,normal,RSSSF
+2007-0131,ESCOM United,Chikondi Likwemba,,,normal,RSSSF
+2007-0131,ESCOM United,Noel Mkandawire,,,normal,RSSSF
+2007-0132,Apollo United,Dennis Chataika,,,normal,RSSSF
+2007-0132,Apollo United,Yona Maleta,,,normal,RSSSF
+2007-0132,Nchalo United,Sam Milanzi,,,normal,RSSSF
+2007-0133,CIVO United,Gerald Mkungula,,,normal,RSSSF
+2007-0133,CIVO United,Gerald Mkungula,,,normal,RSSSF
+2007-0133,Dwangwa United,Chalunda Phiri,,,normal,RSSSF
+2007-0134,Moyale Barracks,Andrew Mitengo,,,normal,RSSSF
+2007-0134,Moyale Barracks,Andrew Mitengo,,,normal,RSSSF
+2007-0135,Nyasa Big Bullets,Grant Lungu,,,normal,RSSSF
+2007-0135,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0136,Blue Eagles de Lilongwe,Moffat Sinsamala,,,normal,RSSSF
+2007-0136,Mighty Tigers,Kuruwa Ngwira,,,normal,RSSSF
+2007-0136,Mighty Tigers,Pince Chihana,,,normal,RSSSF
+2007-0137,Eagle Strikers,Luka Milanzi,,,normal,RSSSF
+2007-0138,Michiru Castles,Dumisani Chikhosi,,,normal,RSSSF
+2007-0138,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2007-0138,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2007-0138,Mighty Wanderers,James Mwase,,,normal,RSSSF
+2007-0138,Mighty Wanderers,Benard Kalilani,,,normal,RSSSF
+2007-0138,Mighty Wanderers,Victor Nyirenda,,,normal,RSSSF
+2007-0139,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0139,Silver Strikers,Thom Kukhala,,,normal,RSSSF
+2007-0140,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0141,Eagle Strikers,Jaffalie Issa,,,normal,RSSSF
+2007-0142,CIVO United,Young Chimodzi Junior,,,normal,RSSSF
+2007-0142,CIVO United,Sankhani Nyirenda,,,normal,RSSSF
+2007-0142,Apollo United,Zasha Mnong oneza,,,normal,RSSSF
+2007-0143,Nchalo United,Isaac Maluwa,,,normal,RSSSF
+2007-0144,Nyasa Big Bullets,Majeed Sanudi,,,normal,RSSSF
+2007-0144,Nyasa Big Bullets,Chisomo Kamlanje,,,normal,RSSSF
+2007-0147,Mighty Tigers,Joe Khomani,,,normal,RSSSF
+2007-0147,Mighty Tigers,Prince Chihana,,,normal,RSSSF
+2007-0148,Moyale Barracks,Hasley Ziusa,,,normal,RSSSF
+2007-0149,Dwangwa United,Ganizani Ngozo,,,normal,RSSSF
+2007-0149,Apollo United,Yona Maleta,,,normal,RSSSF
+2007-0150,Red Lions de Zomba,Malumbo Mkandawire,,,normal,RSSSF
+2007-0150,Red Lions de Zomba,Prichard MWansa,,,normal,RSSSF
+2007-0150,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0152,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0152,Eagle Beaks,Amos Jere,,,normal,RSSSF
+2007-0152,ESCOM United,Noel Mkandawire,,,normal,RSSSF
+2007-0154,Eagle Strikers,Victor Mhone,,,normal,RSSSF
+2007-0154,Eagle Strikers,Benjamin Kalua,,,normal,RSSSF
+2007-0155,Silver Strikers,McNeil Chitsundi,,,normal,RSSSF
+2007-0155,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0155,Moyale Barracks,Gift Kadam manja,,,normal,RSSSF
+2007-0155,Moyale Barracks,Lovemore Mitengo,,,normal,RSSSF
+2007-0156,Mighty Wanderers,Joel Chipofya,,,normal,RSSSF
+2007-0158,Blue Eagles de Lilongwe,Mayeso Makalani,,,normal,RSSSF
+2007-0158,Nchalo United,Maxwell Masiyano,,,normal,RSSSF
+2007-0159,Red Lions de Zomba,Prichard Mwansa,,,normal,RSSSF
+2007-0159,Mighty Wanderers,Victor Nyirenda,,,normal,RSSSF
+2007-0159,Mighty Wanderers,Benard Kalilani,,,normal,RSSSF
+2007-0160,Apollo United,Denis Chataika,,,normal,RSSSF
+2007-0160,Moyale Barracks,Ernest Zimba,,,normal,RSSSF
+2007-0161,Eagle Beaks,Lawrence Likwinji,,,normal,RSSSF
+2007-0161,Eagle Beaks,Patrick Douglas,,,normal,RSSSF
+2007-0161,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0162,Dwangwa United,Joseph Kaunda,,,normal,RSSSF
+2007-0162,Nchalo United,Lesley Elia,,,normal,RSSSF
+2007-0163,Mighty Wanderers,Victor Nyirenda,,,normal,RSSSF
+2007-0163,Mighty Wanderers,Aggrey Kanyenda,,,normal,RSSSF
+2007-0164,Nyasa Big Bullets,Majeed Sanudi,,,normal,RSSSF
+2007-0164,Nyasa Big Bullets,Majeed Sanudi,,,normal,RSSSF
+2007-0164,Nyasa Big Bullets,Misheck Gawani,,,normal,RSSSF
+2007-0165,Eagle Beaks,Lawrence Likwinji,,,normal,RSSSF
+2007-0165,Eagle Beaks,Patrick Msiska,,,normal,RSSSF
+2007-0165,Eagle Beaks,Dalitso Gwaza,,,normal,RSSSF
+2007-0167,Red Lions de Zomba,David Selemani,,,normal,RSSSF
+2007-0167,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0172,Eagle Beaks,Lawrence Likwinji,,,normal,RSSSF
+2007-0172,Eagle Beaks,Lawrence Likwinji,,,normal,RSSSF
+2007-0172,Dwangwa United,William Kalenga,,,normal,RSSSF
+2007-0173,Eagle Strikers,Luka Milanzi,,,normal,RSSSF
+2007-0173,Eagle Strikers,Sem Phiri,,,normal,RSSSF
+2007-0174,Nyasa Big Bullets,Chisomo Kamlanje,,,normal,RSSSF
+2007-0174,Moyale Barracks,Crispin Fukizi,,,normal,RSSSF
+2007-0175,Mighty Wanderers,Lawrence Majawa,,,normal,RSSSF
+2007-0175,Mighty Wanderers,Gift Zakazaka,,,normal,RSSSF
+2007-0175,Mighty Wanderers,Joel Chipofya,,,normal,RSSSF
+2007-0176,Mighty Tigers,Chikaiko Bridge,,,normal,RSSSF
+2007-0176,Nyasa Big Bullets,Harold Zulu,,,normal,RSSSF
+2007-0176,Nyasa Big Bullets,Hadji Tambala,,,normal,RSSSF
+2007-0177,Silver Strikers,Joseph Kachule,,,normal,RSSSF
+2007-0177,Silver Strikers,Phillip Masiye,,,normal,RSSSF
+2007-0178,Nchalo United,Evance Napolo,,,normal,RSSSF
+2007-0178,Nchalo United,Matthews Kankhokwe,,,normal,RSSSF
+2007-0178,CIVO United,Alick Lihuhu,,,normal,RSSSF
+2007-0178,CIVO United,Lawrence Mwehiwa,,,normal,RSSSF
+2007-0179,Mighty Wanderers,Gerald Chimbaka,,,normal,RSSSF
+2007-0179,Mighty Wanderers,Joel Chipofya,,,normal,RSSSF
+2007-0180,Apollo United,Dennis Chataika,,,normal,RSSSF
+2007-0180,Eagle Strikers,Rodrick Chirwa,,,normal,RSSSF
+2007-0180,Eagle Strikers,Rodrick Chirwa,,,normal,RSSSF
+2007-0181,Michiru Castles,Charles Sentala,,,normal,RSSSF
+2007-0181,Michiru Castles,Victor Kapasule,,,normal,RSSSF
+2007-0181,Michiru Castles,Victor Kapasule,,,normal,RSSSF
+2007-0181,CIVO United,Sankhani Nyirenda,,,normal,RSSSF
+2007-0181,CIVO United,Kelvin Zimba,,,normal,RSSSF
+2007-0182,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0182,Red Lions de Zomba,Dave Banda,,,normal,RSSSF
+2007-0182,ESCOM United,Elvis Kafoteka,,,normal,RSSSF
+2007-0183,Moyale Barracks,Sam Mwandira,,,normal,RSSSF
+2007-0183,Moyale Barracks,Lovemore Mitengo,,,normal,RSSSF
+2007-0183,Blue Eagles de Lilongwe,Peter Pemba,,,normal,RSSSF
+2007-0187,Michiru Castles,Naftali Banda,,,normal,RSSSF
+2007-0187,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0188,CIVO United,Gerald Mkungula,,,normal,RSSSF
+2007-0189,Apollo United,Denis Chataika,,,normal,RSSSF
+2007-0189,Eagle Beaks,Lawrence Likwinji,,,normal,RSSSF
+2007-0189,Eagle Beaks,Amos Jere,,,normal,RSSSF
+2007-0191,Red Lions de Zomba,Victor Phiri,,,normal,RSSSF
+2007-0191,Red Lions de Zomba,Daud Selemani,,,normal,RSSSF
+2007-0192,Eagle Strikers,Rodrick Chirwa,,,normal,RSSSF
+2007-0192,Eagle Strikers,Semu Phiri,,,normal,RSSSF
+2007-0192,Dwangwa United,Dennis Nyirenda,,,normal,RSSSF
+2007-0193,ESCOM United,Mapopa Msukwa,,,normal,RSSSF
+2007-0193,ESCOM United,Mapopa Msukwa,,,normal,RSSSF
+2007-0194,Mighty Wanderers,Gerald Chimbaka,,,normal,RSSSF
+2007-0196,Moyale Barracks,Sam Mwandira,,,normal,RSSSF
+2007-0196,Moyale Barracks,Crispin Mwandira,,,normal,RSSSF
+2007-0196,Dwangwa United,John Banda,,,normal,RSSSF
+2007-0197,Nyasa Big Bullets,Fundi Akidu,,,normal,RSSSF
+2007-0197,Nyasa Big Bullets,Fundi Akidu,,,normal,RSSSF
+2007-0197,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0197,Nyasa Big Bullets,Charles Ngosi,,,normal,RSSSF
+2007-0197,Nchalo United,Benson Malunga,,,normal,RSSSF
+2007-0198,Eagle Beaks,Maxwell Lilambwe,,,normal,RSSSF
+2007-0198,Silver Strikers,Rodrick Gonani,,,normal,RSSSF
+2007-0199,Michiru Castles,Chikondi Banda,,,normal,RSSSF
+2007-0200,Silver Strikers,Rodrick Gonani,,,normal,RSSSF
+2007-0200,Silver Strikers,Rodrick Gonani,,,normal,RSSSF
+2007-0200,Silver Strikers,Rodrick Gonani,,,normal,RSSSF
+2007-0200,Silver Strikers,Rodrick Gonani,,,normal,RSSSF
+2007-0200,Silver Strikers,Peter Mgangira,,,normal,RSSSF
+2007-0200,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0200,Silver Strikers,Dave Moya,,,normal,RSSSF
+2007-0200,Silver Strikers,Joseph Kachule,,,normal,RSSSF
+2007-0201,Moyale Barracks,Crispin Fukizi,,,normal,RSSSF
+2007-0202,Mighty Wanderers,Victor Nyirenda,,,normal,RSSSF
+2007-0203,ESCOM United,Chikondi Likwemba,,,normal,RSSSF
+2007-0203,Mighty Tigers,Joe Khomani,,,normal,RSSSF
+2007-0204,Michiru Castles,Victor Kapasule,,,normal,RSSSF
+2007-0204,Michiru Castles,Chikondi Banda,,,normal,RSSSF
+2007-0204,Nchalo United,Chimwemwe Nyakamera,,,normal,RSSSF
+2007-0204,Nchalo United,Evason Napolo,,,normal,RSSSF
+2007-0205,Silver Strikers,Atusaye Nyondo,,,normal,RSSSF
+2007-0205,Silver Strikers,Sebastian Mhone,,,normal,RSSSF
+2007-0206,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0206,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
+2007-0206,Mighty Wanderers,Foster Namwela,,,normal,RSSSF
+2007-0207,Blue Eagles de Lilongwe,Steve Muwamba,,,normal,RSSSF
+2007-0207,Blue Eagles de Lilongwe,Mayesero Makalani,,,normal,RSSSF
+2007-0209,Silver Strikers,Peter Mgangira,,,normal,RSSSF
+2007-0210,ESCOM United,Chiukepo Msowoya,,,normal,RSSSF
