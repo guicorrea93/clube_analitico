@@ -7,6 +7,8 @@
 - Rodadas (demais trechos): leitor comum (rsssf_oce.ler), com data, rodada e autores dos gols.
 - 1996 e 1996/97: o placar vem com o do intervalo entre parênteses ("Waitakere City  5(2)  Miramar Rangers  2(1)") e os
   autores em duas colunas abaixo; linhas() reescreve no formato de sempre.
+- 2026 (sem a página da RSSSF, Edicao.wiki): tabelas, fase nacional e final pela Wikipédia (_wikipedia), as ligas regionais
+  pelas matrizes da Wikipédia, como em 2022-2025 (_wiki_regional).
 
 Uso como biblioteca: ler(edicao) -> (jogos, tabelas); campeoes() -> {temporada: (campeão, vice)} da lista da RSSSF.
 Uso direto: python coleta/nzl-1/ler.py [temporada ...]   (resumo por edição)
@@ -198,7 +200,9 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
     from explicacoes import CORRIGE, TABELAS_FORA
     jogos: list[J] = []
     tabelas: list[T] = []
-    for pg, ini, fim, fase, grupo in e.trechos:
+    if e.wiki:   # 2026: sem a página da RSSSF; tabelas, fase nacional e final pela Wikipédia (as ligas regionais vêm abaixo)
+        jogos, tabelas = _wikipedia(e)
+    for pg, ini, fim, fase, grupo in (() if e.wiki else e.trechos):
         ls = linhas(pg)
         trecho = list(ls[ini:fim])
         lidos, tabs = rsssf_oce.ler(trecho, e.ano_inicio, e.ano_fim)
@@ -404,8 +408,89 @@ def _wiki_regional(e: Edicao) -> list[J]:
     return out
 
 
-# temporadas em que a data do soccerassociation.com completa a do ogol (Guilherme, 10/12/2026)
-SA_TEMPORADAS = {"2022", "2023", "2024", "2025"}
+# temporadas em que a data do soccerassociation.com completa a do ogol (Guilherme, 10/12/2026; 2026 em 23/12/2026)
+SA_TEMPORADAS = {"2022", "2023", "2024", "2025", "2026"}
+
+# ------------------------------------------------------------------------------------------------ edição pela Wikipédia (2026)
+
+# título da seção da tabela na página da temporada -> (fase, grupo); a tabela do playoff de acesso a 2027 fica de fora
+_SECAO_TAB = {"Northern League table": ("Fase regional", "Norte"), "Central League table": ("Fase regional", "Centro"),
+              "Southern League table": ("Fase regional", "Sul"), "League table": ("Fase nacional", "")}
+
+
+def titulo_wiki(e: Edicao) -> str:
+    return f"{e.ano_inicio} New Zealand National League"
+
+
+def clube_ogol(nome: str, e: Edicao) -> str | None:
+    """Clube de um nome do ogol, com os nomes que o ogol troca corrigidos antes (explicacoes.OGOL_NOMES)."""
+    from clubes_nzl import clube
+    from explicacoes import OGOL_NOMES
+    return clube(OGOL_NOMES.get((e.temporada, nome), (nome, ""))[0], e.ano_inicio)
+
+
+def _wikipedia(e: Edicao) -> tuple[list[J], list[T]]:
+    """Edição sem a página da RSSSF (2026, nz2026 em 404 em 23/12/2026; Guilherme, 23/12/2026): as tabelas publicadas
+    (ligas regionais e fase nacional), a fase nacional pela matriz de resultados ("Results table") e a final pelo artigo
+    próprio ("<ano> New Zealand National League Grand Final"). Data e rodada da fase nacional: o soccerassociation.com
+    (até a 9ª rodada) e, sem ele, o ogol, pelo mesmo mando e placar (jogo único na fase)."""
+    import json
+    import wikipedia_nz
+    from clubes_nzl import clube
+    tabelas = []
+    for k, t in enumerate(wikipedia_nz.tabelas(e.temporada)):
+        if t["secao"] not in _SECAO_TAB:
+            continue
+        fase, grupo = _SECAO_TAB[t["secao"]]
+        linhas_t = [{"pos": r["pos"], "nome": r["nome"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"],
+                     "gc": r["gc"], "pts": e.pontos_vitoria * r["v"] + r["e"] + r["ajuste"], "obs": ""} for r in t["linhas"]]
+        tabelas.append(T(f"wikipedia:{titulo_wiki(e)}", k, fase, grupo, linhas_t, t["secao"]))
+    # data e rodada: os jogos do soccerassociation e do ogol entre os clubes da fase nacional, a partir do 1º jogo dela
+    nac = {clube(r["nome"], e.ano_inicio) for t in tabelas if t.fase == "Fase nacional" for r in t.linhas}
+    sa_arq = PASTA_DADOS / "soccerassociation" / f"{e.temporada}.json"
+    og_arq = PASTA_DADOS / "ogol" / f"{e.temporada}.json"
+    sa = [x for x in (json.loads(sa_arq.read_text(encoding="utf-8")) if sa_arq.exists() else [])
+          if re.fullmatch(r"\d+", x["rodada"])]
+    og = [x for x in (json.loads(og_arq.read_text(encoding="utf-8")) if og_arq.exists() else []) if x["gols_mandante"] is not None]
+
+    def fase_nacional(js: list[dict], cl) -> dict[tuple, list[dict]]:
+        # o 1º jogo entre clubes da fase nacional de regiões diferentes abre a fase; dali em diante, só os da fase
+        reg = {clube(r["nome"], e.ano_inicio): t.grupo for t in tabelas if t.fase == "Fase regional" for r in t.linhas}
+        inter = [x["data"] for x in js if {cl(x["mandante"]), cl(x["visitante"])} <= nac
+                 and len({reg.get(cl(x["mandante"])), reg.get(cl(x["visitante"]))}) == 2]
+        ini = min(inter) if inter else "9999"
+        out: dict[tuple, list[dict]] = {}
+        for x in js:
+            m, v = cl(x["mandante"]), cl(x["visitante"])
+            if x["data"] >= ini and m in nac and v in nac:
+                out.setdefault((m, v, x["gols_mandante"], x["gols_visitante"]), []).append(x)
+        return out
+    por_sa = fase_nacional(sa, lambda n: clube(n, e.ano_inicio))
+    por_og = fase_nacional(og, lambda n: clube_ogol(n, e))
+    jogos = []
+    for b in wikipedia_nz.resultados(e.temporada):
+        if b["secao"] != "Results table":   # a matriz da fase nacional (as das ligas regionais vêm em _wiki_regional)
+            continue
+        for k, (a, c, gm, gv, cel) in enumerate(b["jogos"]):
+            chave = (clube(a, e.ano_inicio), clube(c, e.ano_inicio), gm, gv)
+            j = J(f"wikipedia:{titulo_wiki(e)}", k, "Fase nacional", "", a, c, gm, gv, origem="wikipedia",
+                  nota=cel if re.search(r"[a-zA-Z]", cel) else "")
+            j.data_sa = False
+            if len(s := por_sa.get(chave, [])) == 1:
+                j.data, j.rodada, j.data_sa = s[0]["data"], int(s[0]["rodada"]), True
+            if len(o := por_og.get(chave, [])) == 1:
+                j.ogol_id = o[0]["id"]
+                if j.data is None:
+                    j.data, j.rodada = o[0]["data"], o[0]["rodada"]
+            jogos.append(j)
+    f = wikipedia_nz.final(e.temporada)
+    if f:
+        j = J(f"wikipedia:{titulo_wiki(e)} Grand Final", 0, "Final", "", f["mandante"], f["visitante"], f["gm"], f["gv"],
+              data=f["data"], pen_m=f["pen_m"], pen_v=f["pen_v"], prorrogacao=f["aet"], origem="wikipedia",
+              nota=f"{f['pen_m']}-{f['pen_v']} pen" if f["pen_m"] is not None else "", local=f["estadio"])
+        j.data_sa, j.cidade = False, f["cidade"]
+        jogos.append(j)
+    return jogos, tabelas
 
 
 # ------------------------------------------------------------------------------------------------ campeões

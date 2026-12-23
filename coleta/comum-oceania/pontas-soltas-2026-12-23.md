@@ -5,7 +5,11 @@ por enquanto. Nada aqui foi corrigido: cada item espera a ordem do Guilherme. **
 5, 6 e 7** (correção de identidades da Nova Zelândia; ver o item 36 do COMECE-AQUI). **Item 13 (tah-2) feito em 23/12** (item 37 do
 COMECE-AQUI). **Item 14 (tuv-copa) feito em 23/12** (item 38); item 16: Kiribati registrado como
 sem copa, com a nota da National Day Tournament de 2025. **Itens 9, 10 e 12 (fiji91, fiji96, newcal88) feitos em 23/12** (item 39);
-item 11 sem nada a fazer. Restam os itens 4, 8 e 15.
+item 11 sem nada a fazer. **Item 8 (nzl-1 de 2026) feito em 23/12** (item 40). Item 15: sem data para a 2ª fase da
+KIFF Pro League (campeão entre fevereiro e maio de 2027; conferir no fim de janeiro). Item 4 (Waterside Canterbury):
+pesquisa de 23/12 (Ultimate NZ Soccer, DBSouthern/id77: "FORMED 1944 as Waterside ... Name changed to Woolston Working
+Men's Club in 1969", com a ficha dos jogos de 1965-1968; RSSSF sem conflito): o mesmo clube, evidência média-forte;
+8 jogos da nzl-copa (1964-1968); **juntado ao Woolston em 23/12, com o ok do Guilherme** (item 41).
 
 ## Nova Zelândia
 

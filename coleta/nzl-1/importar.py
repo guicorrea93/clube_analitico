@@ -6,7 +6,10 @@ Fontes, na ordem em que entram:
 - Wikipédia em inglês (wikipedia_nz.py): matriz de resultados das ligas regionais de 2022-2025 (a RSSSF só tem as tabelas),
   tabela de 1992 (a da RSSSF não fecha) e segunda fonte do campeão;
 - ogol (baixar_ogol.py): fase de liga de 2010/11 e 2011/12 (a RSSSF só tem as tabelas), ligas regionais Central e Southern de
-  2025, e a data dos jogos da RSSSF que vêm sem ela (2008/09 em diante).
+  2025, e a data dos jogos da RSSSF que vêm sem ela (2008/09 em diante);
+- 2026 (sem a página da RSSSF; Edicao.wiki): tudo pela Wikipédia (ler._wikipedia e ler._wiki_regional), com data e rodada do
+  soccerassociation.com e do ogol; a RSSSF dá só campeão e vice (lista de campeões). Conferência entre fontes:
+  python coleta/nzl-1/conferir.py --fontes 2026.
 
 Uso: python coleta/nzl-1/importar.py
 """
@@ -28,7 +31,7 @@ import wikipedia_nz  # noqa: E402
 from clubes_nzl import CLUBES, clube  # noqa: E402
 from edicoes import (EDICOES, ELIM, FINAL, LIGA, NACIONAL, PACOTE, PASTA_DADOS, PRELIM, REGIONAL, RELATORIO, SEMI, SLUG,  # noqa: E402
                      UNICA, Edicao)
-from explicacoes import EXPLICACOES, WIKI_FORA  # noqa: E402
+from explicacoes import EXPLICACOES, OGOL_NOMES, WIKI_FORA  # noqa: E402
 from ler import campeoes  # noqa: E402
 
 FASES_LIGA = (UNICA, LIGA, NACIONAL)
@@ -48,7 +51,11 @@ def tid(t: str) -> str:
 
 
 def wiki_campeao(e: Edicao) -> str | None:
-    """Campeão pela Wikipédia: "champions"/"winners" do infobox ou o clube com status C na tabela."""
+    """Campeão pela Wikipédia: "champions"/"winners" do infobox ou o clube com status C na tabela; em 2026 (infobox sem o
+    campeão), o vencedor da final no artigo próprio."""
+    if e.wiki and (f := wikipedia_nz.final(e.temporada)):
+        lado = (f["gm"], f["pen_m"] or 0) > (f["gv"], f["pen_v"] or 0)
+        return clube(f["mandante"] if lado else f["visitante"], e.ano_inicio)
     arq = wikipedia_nz.PASTA / f"{tid(e.temporada)}.wiki"
     if not arq.exists():
         return None
@@ -69,6 +76,8 @@ def ogol_datas(e: Edicao) -> dict[tuple[str, str], list[dict]]:
     out: dict[tuple[str, str], list[dict]] = defaultdict(list)
     if arq.exists():
         for x in json.loads(arq.read_text(encoding="utf-8")):
+            if (e.temporada, x["mandante"]) in OGOL_NOMES or (e.temporada, x["visitante"]) in OGOL_NOMES:
+                continue   # nome trocado pelo ogol (2026): o clube errado ganharia a grafia
             a, b = clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio)
             if a and b:
                 out[(a, b)].append(x)
@@ -80,10 +89,11 @@ def montar(e: Edicao, cps: dict) -> dict:
     assert not falta, f"{e.temporada}: nomes sem clube {falta}"
     tabelas = conf.TODAS[e.temporada]
     ordem_f = list(dict.fromkeys(f for _, _, _, f, _ in e.trechos))
-    # ordem dos jogos: fase, depois a ordem na fonte (página e linha; ogol e Wikipédia no fim de cada fase)
+    # ordem dos jogos: fase, depois a ordem na fonte (página e linha; ogol e Wikipédia no fim de cada fase); na edição pela
+    # Wikipédia (2026), pela data
     peso = {"rodadas": 0, "matriz": 0, "ogol": 1, "wikipedia": 1, "soccerassociation": 1}
     jogos.sort(key=lambda j: (ordem_f.index(j.fase), list(GRUPOS).index(j.grupo) if j.grupo else -1, peso[j.origem],
-                              j.data or "" if j.origem in ("ogol", "soccerassociation") else "", j.linha))
+                              j.data or "" if j.origem in ("ogol", "soccerassociation") or e.wiki else "", j.linha))
     # data do ogol para os jogos da RSSSF sem data (mesmo mando; o mais perto na ordem)
     og = ogol_datas(e)
     for j in jogos:
@@ -100,6 +110,13 @@ def montar(e: Edicao, cps: dict) -> dict:
     vice = clube(rs[1], e.ano_inicio) if rs else None
     return {"e": e, "jogos": jogos, "usadas": usadas, "tabelas": tabelas, "difs": difs, "fases": ordem_f, "campeao": campeao,
             "vice": vice, "rsssf_campeao": rs[0] if rs else "", "wiki_campeao": wiki_campeao(e)}
+
+
+def fonte_tab(t) -> str:
+    """De onde vem a tabela: "RSSSF (página, linha)" ou, em 2026, "Wikipédia (artigo, seção)"."""
+    if t.pagina.startswith("wikipedia:"):
+        return f"Wikipédia ({t.pagina[10:]}, {t.titulo})"
+    return f"RSSSF ({t.pagina}, linha {t.linha})"
 
 
 def classificacao(d: dict) -> list[dict]:
@@ -119,7 +136,7 @@ def classificacao(d: dict) -> list[dict]:
         t = liga[-1]
         for r in t.linhas:
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
-                           "pts": r["pts"], "obs": r["obs"], "fonte": f"RSSSF ({t.pagina}, linha {t.linha})"})
+                           "pts": r["pts"], "obs": r["obs"], "fonte": fonte_tab(t)})
     ja = {r["clube"] for r in linhas}
     regionais = []
     for t in tabs:
@@ -130,7 +147,7 @@ def classificacao(d: dict) -> list[dict]:
                 regionais.append((r["pos"] or k, -(r["pts"] / r["j"]) if r["j"] else 0, {
                     "clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"], "pts": r["pts"],
                     "obs": f"campanha na fase regional ({GRUPOS[t.grupo]}, {r['pos'] or k}º)" + (f"; {r['obs']}" if r["obs"] else ""),
-                    "fonte": f"RSSSF ({t.pagina}, linha {t.linha})"}))
+                    "fonte": fonte_tab(t)}))
     linhas += [x[2] for x in sorted(regionais, key=lambda x: x[:2])]
     for alvo, k in ((d["campeao"], 0), (d["vice"], 1)):
         if alvo and any(r["clube"] == alvo for r in linhas) and linhas[k]["clube"] != alvo:
@@ -231,7 +248,7 @@ def gravar(eds: list[dict]) -> None:
         for t in d["tabelas"]:
             if t.usada or t.sem_jogos:
                 for r in t.linhas:
-                    nomes_fonte[r["clube"]][f"rsssf:{r['nome']}"].append(e.ano_inicio)
+                    nomes_fonte[r["clube"]][f"{'wikipedia' if e.wiki else 'rsssf'}:{r['nome']}"].append(e.ano_inicio)
         for (a, b), xs in ogol_datas(e).items():   # grafia do ogol de todos os calendários guardados (escudos)
             for x in xs:
                 nomes_fonte[a][f"ogol:{x['mandante']}"].append(e.ano_inicio)
@@ -262,14 +279,14 @@ def gravar(eds: list[dict]) -> None:
             fid = (f"rsssf:{j.pagina}:{j.linha}" if j.origem in ("rodadas", "matriz") else
                    f"ogol:{j.linha}" if j.origem == "ogol" else
                    f"soccerassociation:{tid(e.temporada)}:{j.data}" if j.origem == "soccerassociation" else
-                   f"wikipedia:{tid(e.temporada)}:{GRUPOS.get(j.grupo, '')}")
+                   f"wikipedia:{tid(e.temporada)}:{GRUPOS.get(j.grupo) or ('' if j.grupo else j.fase)}")
             if getattr(j, "data_sa", False):   # a data veio do soccerassociation.com
                 fonte += " + soccerassociation.com (data)"
             if getattr(j, "ogol_id", None):
                 fid += f"|ogol:{j.ogol_id}"
             pa_l.append([pid, e.temporada, j.fase, GRUPOS.get(j.grupo, j.grupo), j.rodada or "", j.data or "", "", j.mandante, j.visitante,
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
-                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", fonte, fid,
+                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", getattr(j, "cidade", None) or "", "", fonte, fid,
                          j.gols_texto if j.gols_texto and not sep else "", "; ".join(obs)])
         d["n_gols"], d["n_autor"] = n_gols, n_autor
         # fases
@@ -292,15 +309,19 @@ def gravar(eds: list[dict]) -> None:
                 continue
             for k, r in enumerate(t.linhas, 1):
                 tp_l.append([e.temporada, t.fase, GRUPOS.get(t.grupo, t.grupo), r["pos"] or k, r["nome"], r["clube"], r["j"], r["v"], r["e"],
-                             r["d"], r["gp"], r["gc"], r["pts"], f"RSSSF ({t.pagina}, linha {t.linha})"])
+                             r["d"], r["gp"], r["gc"], r["pts"], fonte_tab(t)])
         # edição
         clubes_ed = {j.mandante for j in jogos} | {j.visitante for j in jogos} | {r["clube"] for r in cls}
         lider = next((t.linhas[0]["clube"] for t in d["tabelas"] if t.fase in (LIGA, NACIONAL) and (t.usada or t.sem_jogos)), None)
         obs = [x for x in (e.obs, e.incompleta) if x]
         if lider and lider != d["campeao"] and FINAL in d["fases"]:
             obs.append(f"1º da {'fase nacional' if NACIONAL in d['fases'] else 'fase de liga'}: {lider}")
-        fontes = ["RSSSF"] + (["Wikipédia"] if any(j.origem == "wikipedia" for j in jogos) or e.temporada == "1992" else []) + \
+        # 2026 (sem a página da RSSSF): a RSSSF só dá o campeão e o vice (lista de campeões); vai no fim
+        fontes = ([] if e.wiki else ["RSSSF"]) + \
+            (["Wikipédia"] if any(j.origem == "wikipedia" for j in jogos) or e.temporada == "1992" else []) + \
             (["ogol"] if any(j.origem == "ogol" or getattr(j, "ogol_id", None) for j in jogos) else []) +             (["soccerassociation.com"] if any(j.origem == "soccerassociation" or getattr(j, "data_sa", False) for j in jogos) else [])
+        if e.wiki:
+            fontes.append("RSSSF (lista de campeões)")
         ed_l.append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(clubes_ed), e.pontos_vitoria, formato(d),
                      d["campeao"] or "", d["vice"] or "", " + ".join(fontes), "; ".join(obs)])
         # conferência
@@ -343,11 +364,11 @@ def gravar(eds: list[dict]) -> None:
     comp = {"slug": SLUG, "nome": "Campeonato Neozelandês", "nome_curto": "Neozelandês", "tipo": "liga", "nivel": 1, "pais": "NZL",
             "pais_nome": "Nova Zelândia", "regiao": None, "confederacao": "OFC", "rotulo_painel": "Neozelandês",
             "menu_painel": "Nova Zelândia · 1ª divisão", "do_painel": "do Campeonato Neozelandês", "o_painel": "o Campeonato Neozelandês",
-            "observacao": "1ª divisão da Nova Zelândia de 1970 a 2025, uma edição por título, como na lista de campeões nacionais da "
+            "observacao": "1ª divisão da Nova Zelândia de 1970 a 2026, uma edição por título, como na lista de campeões nacionais da "
                           "RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase "
                           "nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), "
                           "National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League "
-                          "(2022-2025: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não "
+                          "(2022-2026: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não "
                           "tiveram campeão. Sem jogos só a fase nacional de 1994."}
     (PACOTE / "competicao.json").write_text(json.dumps(comp, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -359,11 +380,15 @@ def relatorio(eds: list[dict]) -> None:
     out = [f"# Coleta: Campeonato Neozelandês (`{SLUG}`)", "",
            "Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacote/`.", "",
            "## Resumo", "",
-           f"- {len(eds)} edições (1970-2025), {tot_j} jogos, {tot_g} gols, {tot_a} com autor.",
+           f"- {len(eds)} edições (1970-2026), {tot_j} jogos, {tot_g} gols, {tot_a} com autor.",
            "- Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, "
            "com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as "
-           "ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2025) entram como 1ª fase; o time reserva "
-           "do Wellington Phoenix (e o do Auckland FC em 2025) leva \"Reserves\" no nome.",
+           "ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2026) entram como 1ª fase; o time reserva "
+           "do Wellington Phoenix (e o do Auckland FC desde 2025) leva \"Reserves\" no nome; os playoffs de acesso (2024, 2026) "
+           "ficam de fora.",
+           "- 2026 (acrescentado em 23/12/2026, por ordem do Guilherme): a RSSSF ainda não tem a página da temporada (nz2026 em "
+           "404); entra pela Wikipédia, conferida jogo a jogo com o soccerassociation.com, o ogol e o Ultimate NZ Soccer "
+           "(`python coleta/nzl-1/conferir.py --fontes 2026`). Quando a nz2026 sair, conferir com ela.",
            "- Classificação final: a tabela da fase de liga (ou nacional) na ordem oficial, com campeão e vice no topo; os clubes "
            "que caíram na fase regional vêm depois, pela posição no grupo, com a campanha da fase regional.",
            "",
@@ -373,10 +398,16 @@ def relatorio(eds: list[dict]) -> None:
            "(rodadas, com autores; 1994 só a tabela); 1996-2007/08: rodadas com data e autores; 2008/09 em diante: rodadas com data, "
            "sem autores; 2010/11 e 2011/12: só as tabelas e o mata-mata.",
            "- **Wikipédia em inglês** (`data/coleta/nzl-1/wikipedia/`, `baixar_wikipedia.py`): matriz de resultados das ligas "
-           "regionais de 2022-2025, tabela de 1992 e segunda fonte do campeão (infobox ou status \"C\" na tabela).",
+           "regionais de 2022-2025, tabela de 1992 e segunda fonte do campeão (infobox ou status \"C\" na tabela). Em 2026, a "
+           "base: as quatro tabelas, as matrizes das ligas regionais e da fase nacional e a final (artigo \"2026 New Zealand "
+           "National League Grand Final\", `2026-final.wiki`).",
            "- **ogol** (`data/coleta/nzl-1/ogol/` e cache em `data/cache/ogol-nzl-1/`, `baixar_ogol.py`): calendários de 2008/09 a "
-           "2025 (as edições anteriores do ogol só têm o campeão). Entram a fase de liga de 2010/11 e 2011/12, as ligas Central e "
-           "Southern de 2025 e a data de jogos da RSSSF sem data.",
+           "2026 (as edições anteriores do ogol só têm o campeão). Entram a fase de liga de 2010/11 e 2011/12, as ligas Central e "
+           "Southern de 2025, a data de jogos da RSSSF sem data e, em 2026, a data e a rodada da fase nacional que o "
+           "soccerassociation.com não tem (nomes trocados pelo ogol em 2026: `explicacoes.OGOL_NOMES`).",
+           "- **soccerassociation.com** (`baixar_soccerassociation.py`, 2022-2026): data dos jogos das matrizes da Wikipédia.",
+           "- **Ultimate NZ Soccer**: só para conferir 2026 (ligas regionais nas páginas baixadas pela nzl-2, fase nacional em "
+           "`data/coleta/nzl-1/unzs/`, `baixar_unzs.py`).",
            "- A ESPN não cobre a Nova Zelândia.", "",
            "## Correções e decisões", ""]
     import explicacoes as ex
@@ -405,6 +436,8 @@ def relatorio(eds: list[dict]) -> None:
         fontes = "RSSSF" + (" + Wikipédia" if any(j.origem == "wikipedia" for j in d["jogos"]) else "") + \
                  (" + ogol" if any(j.origem == "ogol" for j in d["jogos"]) else "") +                  (" + soccerassociation.com" if any(j.origem == "soccerassociation" or getattr(j, "data_sa", False)
                                                     for j in d["jogos"]) else "")
+        if e.wiki:
+            fontes = "Wikipédia + soccerassociation.com + ogol (data e rodada) + RSSSF (lista de campeões)"
         out.append(f"| {e.temporada} | {formato(d)} | {len(d['jogos'])} | {esperados(d)} | {d['n_gols']} | {d['n_autor']} | "
                    f"{d['campeao']} | {d['vice']} | {fontes} | {'; '.join(obs)} |")
     out += ["", "## O que não deu para coletar", "",
@@ -412,7 +445,10 @@ def relatorio(eds: list[dict]) -> None:
             "- Autores dos gols de 1970-1992, de 1994, de 1997/98 e de 2008/09 em diante (a RSSSF não traz; o ogol tem só na página "
             "de cada jogo).",
             "- Data dos jogos de 1970-1995 (matrizes) e das ligas regionais de 2022-2024 (matriz da Wikipédia).",
-            "- Hora, estádio, público e cartões: nenhuma fonte aberta para a liga inteira.",
+            "- Hora, estádio, público e cartões: nenhuma fonte aberta para a liga inteira (em 2026, só o estádio da final).",
+            "- Playoff de acesso à liga de 2027 (3 jogos em setembro de 2026: Christchurch United 3-0 Western Suburbs, Western "
+            "Suburbs 1-1 Western Springs, Western Springs 2-0 Christchurch United; Western Springs promovido): fora, como os "
+            "playoffs de acesso dos outros anos.",
             "- Artilheiros: a RSSSF lista só em algumas temporadas; fica para depois.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 

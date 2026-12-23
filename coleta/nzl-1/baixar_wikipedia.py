@@ -1,5 +1,6 @@
 """Baixa o wikitexto das páginas da Wikipédia em inglês das temporadas da liga neozelandesa para data/coleta/nzl-1/wikipedia/.
 Servem de segunda fonte do campeão e do 1º da fase de liga, e para desempatar divergências entre a matriz e a tabela da RSSSF.
+Em 2026 (sem a página da RSSSF) são a fonte principal: tabelas, matrizes e a final (artigo próprio, 2026-final.wiki).
 
 Uso: python coleta/nzl-1/baixar_wikipedia.py
 """
@@ -40,8 +41,11 @@ def titulos() -> dict[str, str]:
     for a in range(2004, 2021):
         nome = "New Zealand Football Championship" if a < 2016 else "ISPS Handa Premiership"
         t[f"{a}-{(a + 1) % 100:02d}"] = f"{a}–{(a + 1) % 100:02d} {nome}"
-    for a in range(2021, 2026):
+    for a in range(2021, 2027):
         t[str(a)] = f"{a} New Zealand National League"
+    # 2026: sem a página da RSSSF (nz2026 em 404 em 23/12/2026), a final vem do artigo próprio, que a página da temporada
+    # só transclui ("{{#section:2026 New Zealand National League Grand Final|Details}}")
+    t["2026-final"] = "2026 New Zealand National League Grand Final"
     return t
 
 

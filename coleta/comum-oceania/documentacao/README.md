@@ -6,21 +6,21 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 100 | 46 / 9 | sim | 88c708c3 | 1 | [nzl-1](nzl-1.md) |
+| Campeonato Neozelandês | 56 (1970–2026) | 0 | 7849 | 2894 | 0 | 102 | 47 / 9 | sim | 88c708c3 | 1 | [nzl-1](nzl-1.md) |
 | Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | sim | 1f28933d | 1 | [tah-1](tah-1.md) |
 | Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | sim | 1f28933d | 0 | [ncl-1](ncl-1.md) |
-| Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | 1f28933d | 0 | [fij-1](fij-1.md) |
+| Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | d31a6580 | 0 | [fij-1](fij-1.md) |
 | Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | sim | 1f28933d | 1 | [png-1](png-1.md) |
 | Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | 1f28933d | 0 | [sol-1](sol-1.md) |
 | Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | sim | cb624823 | 0 | [van-1](van-1.md) |
 | Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | 1f28933d | 0 | [cok-1](cok-1.md) |
 | Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 1f28933d | 0 | [sam-1](sam-1.md) |
-| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | 5bcde1eb | 0 | [asa-1](asa-1.md) |
+| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | d31a6580 | 0 | [asa-1](asa-1.md) |
 | Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | e955be10 | 0 | [tga-1](tga-1.md) |
-| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 673 | 0 / 8 | sim | 7371f691 | 0 | [nzl-copa](nzl-copa.md) |
+| Chatham Cup | 98 (1923–2026) | 0 | 8360 | 4501 | 0 | 672 | 0 / 8 | sim | 7371f691 | 0 | [nzl-copa](nzl-copa.md) |
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | fd6bf7f1 | 0 | [sol-copa](sol-copa.md) |
 | Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 8212d77b | 0 | [fij-copa](fij-copa.md) |
-| Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | 426942c3 | 0 | [ncl-copa](ncl-copa.md) |
+| Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | d31a6580 | 0 | [ncl-copa](ncl-copa.md) |
 | Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 0 | 0 | 71 | 0 / 0 | sim | e4c545a8 | 0 | [tah-copa](tah-copa.md) |
 | Cook Islands Cup | 45 (1950–2026) | 17 | 104 | 0 | 0 | 8 | 0 / 0 | não | 960778f4 | 0 | [cok-copa](cok-copa.md) |
 | Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | não | ff23b43e | 0 | [sam-copa](sam-copa.md) |

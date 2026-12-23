@@ -3,7 +3,8 @@
 
 Cada bloco vem com o título de seção em que está ("Northern League results table"), para saber de que fase é.
 
-Uso como biblioteca: tabelas(temporada) e resultados(temporada) -> [{secao, nomes: {sigla: nome}, ...}]
+Uso como biblioteca: tabelas(temporada) e resultados(temporada) -> [{secao, nomes: {sigla: nome}, ...}]; final(temporada) ->
+o football box da final no artigo próprio (só 2026, <temporada>-final.wiki).
 """
 from __future__ import annotations
 
@@ -45,7 +46,8 @@ def _nome(v: str) -> str:
 def _campos(bloco: str) -> dict[str, str]:
     bloco = re.sub(r"\{\{nowrap\|(.*?)\}\}", lambda m: m.group(1), bloco, flags=re.I)   # "{{nowrap|[[X|Y]]}}"
     bloco = re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]", r"[[\1]]", bloco)   # "[[Manurewa AFC|Manurewa]]": a barra separa campos
-    return {m.group(1).strip(): m.group(2).strip() for m in re.finditer(r"\|\s*([A-Za-z0-9_ ]+?)\s*=\s*([^|\n]*(?:\[\[[^\]]*\]\][^|\n]*)*)", bloco)}
+    # \w (não só A-Z) na chave: a sigla do Wānaka em 2026 é "WĀN" ("win_WĀN", "match_CAS_WĀN")
+    return {m.group(1).strip(): m.group(2).strip() for m in re.finditer(r"\|\s*([\w ]+?)\s*=\s*([^|\n]*(?:\[\[[^\]]*\]\][^|\n]*)*)", bloco)}
 
 
 def tabelas(temporada: str) -> list[dict]:
@@ -64,6 +66,30 @@ def tabelas(temporada: str) -> list[dict]:
                            "gp": n("gf"), "gc": n("ga"), "ajuste": int(c[f"adjust_points_{s}"]) if re.fullmatch(r"-?\d+", c.get(f"adjust_points_{s}", "")) else 0})
         out.append({"secao": secao, "linhas": linhas})
     return out
+
+
+def final(temporada: str) -> dict | None:
+    """A final do artigo próprio (<temporada>-final.wiki, só 2026), pelo "football box" da seção "Details": {data, mandante,
+    visitante, gm, gv, pen_m, pen_v, aet, estadio, cidade, publico}."""
+    arq = PASTA / f"{temporada.replace('/', '-')}-final.wiki"
+    if not arq.exists():
+        return None
+    txt = arq.read_text(encoding="utf-8")
+    m = re.search(r'<section begin="Details"\s*/>(.*?)<section end="Details"', txt, re.S)
+    caixa = m.group(1) if m else txt
+    c = {k.strip(): v.strip() for k, v in re.findall(r"^\|\s*(\w+)\s*=(.*)$", caixa, re.M)}
+    meses = {n: k for k, n in enumerate(("January", "February", "March", "April", "May", "June", "July", "August",
+                                         "September", "October", "November", "December"), 1)}
+    d = re.match(r"(\d{1,2}) (\w+) (\d{4})", c.get("date", ""))
+    placar = re.match(r"(\d+)\s*[–\-−]\s*(\d+)", c.get("score", ""))
+    pen = re.match(r"(\d+)\s*[–\-−]\s*(\d+)", c.get("penaltyscore", ""))
+    publico = re.sub(r"\D", "", re.sub(r"<ref.*?(</ref>|/>)", "", c.get("attendance", ""), flags=re.S))
+    return {"data": f"{d.group(3)}-{meses[d.group(2)]:02d}-{int(d.group(1)):02d}" if d else None,
+            "mandante": _nome(c["team1"]), "visitante": _nome(c["team2"]),
+            "gm": int(placar.group(1)), "gv": int(placar.group(2)),
+            "pen_m": int(pen.group(1)) if pen else None, "pen_v": int(pen.group(2)) if pen else None,
+            "aet": c.get("aet", "").lower() in ("yes", "y"), "estadio": _nome(c.get("stadium", "")) or None,
+            "cidade": _nome(c.get("location", "")) or None, "publico": int(publico) if publico else None}
 
 
 def resultados(temporada: str) -> list[dict]:

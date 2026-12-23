@@ -580,7 +580,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1964,47,Mount Albert,2,0,0,2,4,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1964,48,Eastern Suburbs,1,0,0,1,2,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1964,49,Metro FC,1,0,0,1,1,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
-1964,50,Waterside Canterbury,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
+1964,50,Woolston,1,0,0,1,0,7,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1964,51,Riccarton,1,0,0,1,1,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1964,52,Tokoroa,1,1,0,0,7,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1964,53,Huntly Thistle,1,1,0,0,11,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
@@ -636,7 +636,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1965,46,Mosgiel,2,1,0,1,4,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1965,47,Upper Hutt United,2,1,0,1,3,7,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1965,48,Greerton Rovers,2,1,0,1,3,8,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
-1965,49,Waterside Canterbury,2,0,1,1,4,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
+1965,49,Woolston,2,0,1,1,4,7,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1965,50,Invercargill Old Boys,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1965,51,Richmond Athletic,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
 1965,52,Waihopai,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 3ª fase
@@ -710,7 +710,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1966,19,Mount Wellington,3,2,0,1,5,3,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1966,20,Richmond Athletic,3,2,0,1,9,8,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1966,21,Northern (Wellington),3,2,0,1,8,8,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
-1966,22,Waterside Canterbury,3,2,0,1,9,11,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
+1966,22,Woolston,3,2,0,1,9,11,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1966,23,Wanganui East Athletic,3,1,1,1,4,5,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1966,24,Otangarei United,2,1,0,1,4,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
 1966,25,Dunedin Technical,2,1,0,1,3,3,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 4ª fase
@@ -856,7 +856,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1967,75,St Andrews (Palmerston North),1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1967,76,Napier High School Old Boys,1,0,0,1,2,9,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 2ª fase
 1967,77,Point Chevalier,2,1,0,1,4,5,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1967,78,Waterside Canterbury,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1967,78,Woolston,1,0,1,0,3,3,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1967,79,Central United,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1967,80,Eden,1,0,0,1,4,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1967,81,Northern Hearts,1,0,0,1,2,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
@@ -954,7 +954,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1968,80,Glenfield Rovers,1,0,0,1,3,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1968,81,East Coast Bays,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1968,82,Shirley-Nomads,1,0,0,1,0,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
-1968,83,Waterside Canterbury,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
+1968,83,Woolston,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1968,84,University of Canterbury,1,0,0,1,0,4,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1968,85,Riccarton,1,0,0,1,1,10,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: 1ª fase
 1968,86,North Shore United,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase preliminar

@@ -1,5 +1,5 @@
 """Baixa as páginas da RSSSF da Nova Zelândia para data/coleta/nzl-1/rsssf/ (lista de campeões, histórico e uma página
-por ano da liga nacional, 1970-2025). Não baixa de novo o que já tem.
+por ano da liga nacional, 1970-2026; a nz2026 ainda não existe em 23/12/2026, e o 404 é só avisado). Não baixa de novo o que já tem.
 
 Uso: python coleta/nzl-1/baixar_rsssf.py
 """
@@ -16,7 +16,7 @@ RAIZ = AQUI.parent.parent
 DEST = RAIZ / "data" / "coleta" / "nzl-1" / "rsssf"
 PAGINAS = (["nzchamp.html", "nzhist.html", "nzcuphist.html"]
            + [f"nz{a % 100:02d}.html" for a in range(1970, 2010)]
-           + [f"nz{a}.html" for a in range(2010, 2026)] + ["nz2021a.html"])
+           + [f"nz{a}.html" for a in range(2010, 2027)] + ["nz2021a.html"])
 
 
 def main() -> None:

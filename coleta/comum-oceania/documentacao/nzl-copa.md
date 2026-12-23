@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
 - **Jogos:** 8360 (8327 com placar); **gols:** 36782; **gols com autor:** 4501 (12%); **cartões:** 0.
-- **Clubes:** 673; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 672; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 97 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** sim; **último commit do pacote:** 7371f691.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
@@ -626,7 +626,9 @@ Decisões (1923-1964):
   Waterside Karori (a fusão de 1988); Diamond e Wellington United; Courier Rangers (Auckland, Northern League) e
   Christchurch Rangers (Southern League: jogam a mesma copa nos mesmos anos; pela regra da nzl-1, corrigida em 22/12/2026); Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
-  Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e Waterside Canterbury; Huntly e Huntly Thistle
+  Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e o Waterside de Christchurch (que é o Woolston: "FORMED 1944 as Waterside ... Name changed to
+  Woolston Working Men's Club in 1969", Ultimate NZ Soccer, DBSouthern/id77, com os jogos de 1965-1968; juntado em
+  23/12/2026, por ordem do Guilherme); Huntly e Huntly Thistle
   (jogam um contra o outro em 1928; o finalista da ilha Norte de 1923 é o Huntly pela Wikipédia, que cita os jornais, e
   o Huntly Thistle pelo Ultimate NZ Soccer);
 - o Christchurch City dos anos 1950-1960 é "Christchurch City AFC" (o "Christchurch City" da nzl-1 é a fusão de 2000);

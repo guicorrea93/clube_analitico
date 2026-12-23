@@ -1,11 +1,11 @@
 """Edições da 1ª divisão neozelandesa (nzl-1): uma por título, como na lista de campeões nacionais da RSSSF (nzchamp.html),
-de 1970 a 2025. Escopo aprovado pelo Guilherme em 23/11/2026:
+de 1970 a 2026. Escopo aprovado pelo Guilherme em 23/11/2026 (2026 acrescentado em 23/12/2026):
 - começa em 1970, com a primeira liga nacional (os campeonatos das províncias, 1892-1969, ficam de fora);
 - campeão = o da lista oficial: 1970-1992 o 1º da liga; desde 1993 o vencedor da final (Grand Final), com o 1º da fase de
   liga na observação; 2019/20 parou pela covid e o Auckland City foi declarado campeão sem final;
 - 2004 (finais canceladas, só ligas regionais) e 2021 (só a "South Central Series", sem título) ficam de fora;
-- as ligas regionais que classificam para a fase nacional (1993-1995, 1999 e 2022-2025) entram como 1ª fase da edição,
-  um grupo por região;
+- as ligas regionais que classificam para a fase nacional (1993-1995, 1999 e 2022-2026) entram como 1ª fase da edição,
+  um grupo por região; os playoffs de acesso à liga seguinte (2024 na Northern League, 2026) ficam de fora;
 - o time reserva do Wellington Phoenix (e o do Auckland FC, 2025) leva "Reserves" no nome.
 
 Eras (o que a RSSSF traz):
@@ -17,7 +17,8 @@ Eras (o que a RSSSF traz):
 - 2000-2003 National Club Championship / National League: rodadas (com data e autores) e mata-mata dos 4 primeiros;
 - 2004/05-2020/21 NZFC / Premiership: rodadas e mata-mata (2010/11 e 2011/12: a RSSSF só tem as tabelas e o mata-mata;
   os jogos da fase de liga vêm do ogol);
-- 2022-2025 National League: ligas regionais (só as tabelas na RSSSF), fase nacional (rodadas) e final.
+- 2022-2025 National League: ligas regionais (só as tabelas na RSSSF), fase nacional (rodadas) e final;
+- 2026 National League: sem página na RSSSF (nz2026 em 404 em 23/12/2026); tudo pela Wikipédia (Edicao.wiki).
 
 Cada trecho é (página da RSSSF, linha inicial, linha final, fase, grupo), em linhas do texto puro (rsssf_oce.texto). O trecho
 termina antes da Chatham Cup (copa) e dos playoffs de acesso.
@@ -54,6 +55,7 @@ class Edicao:
     ogol: bool = False            # jogos da fase de liga vêm do ogol (a RSSSF só tem as tabelas)
     obs: str = ""
     incompleta: str = ""          # o que falta nos jogos (entra no formato e na observação)
+    wiki: bool = False            # sem página da RSSSF: base na Wikipédia (2026); os trechos só dão as fases e os grupos
 
 
 def _p(ano: int) -> str:
@@ -137,3 +139,14 @@ for _a, (_pg, _n, _c, _s, _nac, _fin, _fim) in _NL.items():
         incompleta="Central League e Southern League pelo ogol: falta 1 jogo da Central (Petone x Wellington Phoenix Reserves) "
                    "e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka um a menos "
                    "do que na tabela da RSSSF" if _a == 2025 else ""))
+
+# 2026: a RSSSF ainda não tem a página (nz2026 em 404 em 23/12/2026; a lista de campeões já tem o título): pela Wikipédia,
+# conferida com o soccerassociation.com, o ogol e o Ultimate NZ Soccer (Guilherme, 23/12/2026). Os trechos não têm página
+# nem linhas: só dizem as fases e os grupos (ler._wikipedia e ler._wiki_regional leem os jogos).
+_W = "wikipedia"
+EDICOES.append(Edicao("2026", 2026, 2026, "National League 2026", [
+    (_W, 0, 0, REGIONAL, "Norte"), (_W, 0, 0, REGIONAL, "Centro"), (_W, 0, 0, REGIONAL, "Sul"), (_W, 0, 0, NACIONAL, ""),
+    (_W, 0, 0, FINAL, "")], 3, wiki=True,
+    obs="a RSSSF ainda não tem a página da temporada (nz2026, 23/12/2026): jogos e tabelas pela Wikipédia en, conferidos com "
+        "o soccerassociation.com, o ogol e o Ultimate NZ Soccer; o playoff de acesso à liga de 2027 (Christchurch United, "
+        "Western Suburbs e Western Springs, 3 jogos em setembro; Western Springs promovido) fica de fora"))

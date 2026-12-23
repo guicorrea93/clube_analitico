@@ -1324,3 +1324,34 @@ Por ordem do Guilherme (itens 9, 10 e 12 de `coleta/comum-oceania/pontas-soltas-
 - A nota de 23/12 sobre o OC Hmeleck na ncl-copa não era erro (corrigida na `ncl-2` e acima).
 - Testes de carga: `fij-1: 50 edições, 2175 jogos -> OK`; `ncl-copa: 71 edições, 549 jogos -> OK`; `asa-1: 30 edições,
   958 jogos -> OK`. **Pedido ao agente 1:** recarregar a fij-1, a ncl-copa e a asa-1.
+
+## Recado de fim de coleta — nzl-1 de 2026 — 23/12/2026
+
+1. **O que foi feito:** a temporada 2026 da New Zealand National League na `nzl-1`, no formato de 2022-2025: as ligas
+   regionais como 1ª fase (Northern 132 jogos, Central 90, Southern 90), a fase nacional (11 clubes, 55 jogos) e a Grand
+   Final (13/12/2026, Kiwitea Street: Auckland City 3-3 Wellington Olympic, 5-6 nos pênaltis). 368 jogos, 1.316 gols, 32
+   clubes. **Campeão: Wellington Olympic; vice: Auckland City** (1º da fase nacional, na observação).
+2. **Commit:** "Coleta Oceania: nzl-1 de 2026".
+3. **Teste de carga:** `nzl-1: 56 edições, 7849 jogos, 1 clubes novos -> OK` (1970-2025 sai igual).
+4. **Pedidos ao banco e ao painel:** recarregar a `nzl-1` (edição 2026 nova; clubes novos FC Western e Northern AFC).
+5. **Decisões:** pela ordem do Guilherme ("pode seguir a Wikipédia"), a fonte principal é a Wikipédia, conferida com o
+   Ultimate NZ Soccer, o soccerassociation.com e o ogol (a RSSSF nz2026 ainda não existe; campeão e vice pela lista nzchamp
+   de 20/12); os 3 jogos do playoff de acesso a 2027 ficam fora (como em todos os anos), só na observação. Do agente: o mando
+   de Auckland FC Reserves x Birkenhead United pela Wikipédia e pelo Ultimate NZ Soccer (o soccerassociation e o ogol dão os
+   dois jogos com o Birkenhead em casa); datas do soccerassociation (8 jogos com 1 dia a menos no ogol); a tabela nacional
+   da Wikipédia (a do Ultimate NZ Soccer erra os gols do Napier City Rovers, mas a matriz dele bate).
+6. **O que não deu para coletar:** autores dos gols (a Wikipédia tem só os da final), cartões e público.
+7. **Onde a revisão deve olhar primeiro:** conferir com a nz2026 da RSSSF quando sair; o mando de Auckland FC Reserves x
+   Birkenhead United; a Southern League de 2025, que o leitor agora consegue ler completa (está no `WIKI_FORA`).
+8. **Próxima:** nenhuma pendente na Oceania além da fase 4 (parada), do Waterside Canterbury (espera o ok) e da KIFF Pro
+   League (campeão entre fevereiro e maio de 2027).
+
+## Correção — Waterside Canterbury = Woolston (nzl-copa) — 23/12/2026
+
+Por ordem do Guilherme: o Waterside de Christchurch (Chatham Cup de 1964 a 1968) é o Woolston, com outro nome (Ultimate NZ
+Soccer, DBSouthern/id77: "FORMED 1944 as Waterside ... Name changed to Woolston Working Men's Club in 1969", com a ficha
+dos jogos de 1965-1968; a RSSSF não traz os dois nomes no mesmo ano e não há outro Waterside em Canterbury depois de 1969).
+8 jogos da nzl-copa passam ao Woolston (1964-0012, 1965-0044, 1965-0073, 1966-0024, 1966-0058, 1966-0076, 1967-0005,
+1968-0006); o de 1964 está na parte 1, já no banco. Divergência anotada: em 1969 a RSSSF dá "Technical wbd Woolston WMC"
+na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a copa segue o Ultimate NZ Soccer). Teste de carga:
+`nzl-copa: 98 edições, 8360 jogos -> OK`. **Pedido ao agente 1:** recarregar a nzl-copa (inclusive a parte 1).

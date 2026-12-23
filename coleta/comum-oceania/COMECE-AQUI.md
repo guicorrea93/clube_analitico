@@ -31,7 +31,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
-| `nzl-1` Neozelandês | 55 (1970–2025) | 7.480 | 99 | d7a6379 | não |
+| `nzl-1` Neozelandês | 56 (1970–2026) | 7.849 | 101 | d7a6379; 2026: "Coleta Oceania: nzl-1 de 2026" | não |
 | `tah-1` Taitiano | 79 (1948–2025/26; 31 com jogos) | 2.647 | 35 | 82549d6 | não |
 | `ncl-1` Neocaledônio | 76 (1950–2026, sem 1955 e 2024; 36 com jogos) | 2.473 | 63 | 8f154e1 | não |
 | `fij-1` Fijiano | 50 (1977–2026; 28 com jogos) | 2.175 | 17 | 8fa059a | não |
@@ -283,12 +283,26 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
 38. **Tuvalu, copa (`tuv-copa`), a fase 2 que ficou para trás: pronta em 23/12** (b11b18e3) (feita por subagente, conferida; escopo
    aprovado; ver "Tuvalu: escopo da copa"); 28 edições, 86 jogos, os 8 clubes da tuv-1 (0 novos carregada depois dela);
    carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. Kiribati: sem copa (fase 2 pulada).
-39. **Pontas pequenas (23/12, ordem do Guilherme):** fij-1 de 1991 com o vice (Nasinu) e as notas de 1991 e 1996, pelas
+39. **Pontas pequenas (23/12, ordem do Guilherme):** No GitHub (d31a6580). fij-1 de 1991 com o vice (Nasinu) e as notas de 1991 e 1996, pelas
    páginas fiji91 e fiji96 (que a lista de campeões não liga; copiadas para `data/coleta/fij-1/rsssf/`; `VICE_PAGINA` em
    `coleta/fij-1/edicoes.py`); ncl-copa com a data da final de 1988 (16/10, pela newcal88, copiada para
    `data/coleta/ncl-copa/rsssf/`); asa-1 de 2012 com a observação da saída do Vaitogi e do Kiwi (OFC); a nota sobre o OC
    Hmeleck corrigida (não era erro na ncl-copa). Carga OK nas três. Restam: nzl-1 de 2026 (esperar a nz2026 da RSSSF;
    decisão do playoff de acesso a 2027), Waterside Canterbury = Woolston (baixa) e a KIFF Pro League (janeiro).
+40. **nzl-1 de 2026 (23/12, ordem do Guilherme: "pode seguir a Wikipédia"):** a National League 2026 no formato de
+   2022-2025 (Northern 132, Central 90, Southern 90, fase nacional 55, final; 368 jogos; campeão Wellington Olympic, nos
+   pênaltis contra o Auckland City). Fonte principal: Wikipédia ("2026 New Zealand National League" e o artigo da final);
+   conferida com o Ultimate NZ Soccer (367 placares iguais; tabelas regionais iguais), o soccerassociation.com e o ogol
+   (nenhum placar diferente; datas do soccerassociation); a RSSSF nz2026 ainda não existe (campeão e vice pela lista
+   nzchamp de 20/12). Os 3 jogos do playoff de acesso a 2027 ficam fora, como nos outros anos. 1970-2025 sai igual; 2
+   clubes novos (FC Western, Northern AFC, com os nomes da nzl-copa e da nzl-2); carga OK. Feito por subagente,
+   conferido pelo agente. Achado: o leitor da Wikipédia agora lê a sigla "WĀN" (Wānaka) e a Southern League de 2025
+   poderia sair completa (hoje no `WIKI_FORA`): reavaliar quando o Guilherme mandar. KIFF Pro League: a 2ª fase ainda
+   não começou; o campeão deve sair entre fevereiro e maio de 2027 (conferir no fim de janeiro).
+41. **Waterside Canterbury = Woolston (23/12, ordem do Guilherme):** o Waterside de Christchurch (Chatham Cup de 1964 a
+   1968) é o Woolston, que mudou de nome em 1969 (Ultimate NZ Soccer, DBSouthern/id77: "FORMED 1944 as Waterside ...
+   Name changed to Woolston Working Men's Club in 1969", com a ficha dos jogos de 1965-1968; RSSSF sem conflito). Na
+   nzl-copa, 8 jogos passam ao Woolston (o de 1964 está na parte 1, já no banco). Carga OK.
 
 ### Decisões do Guilherme (23/11)
 

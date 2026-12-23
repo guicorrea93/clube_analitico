@@ -75,6 +75,18 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     # o ogol lista duas vezes Dunedin City Royals 0-4 Coastal Spirit (rodada 10): na data marcada (21/06) e na remarcada (26/07,
     # a do soccerassociation.com); a tabela da RSSSF conta um jogo só
     ("ogol", 11141189): None,
+    # 2026 (pela Wikipédia; conferir.py --fontes): os dois jogos que ficavam sem data
+    ("wikipedia", "2026", "Auckland FC Reserves", "Birkenhead United"): (
+        {"data": "2026-06-06", "nota": "jogado no campo do Birkenhead United (Shepherds Park)"},
+        "a Wikipédia (nota da matriz) e o Ultimate NZ Soccer dão o Auckland FC Reserves como mandante, num jogo \"played at "
+        "Birkenhead United's home ground of Shepherds Park on 6 June 2026\"; o soccerassociation.com e o ogol trazem os dois "
+        "jogos como Birkenhead United 2-0 Auckland FC Reserves (06/04 e 06/06). Fica o mando da Wikipédia, com a data da nota"),
+    ("wikipedia", "2026", "Birkenhead United", "Auckland FC Reserves"): (
+        {"data": "2026-04-06"}, "o outro Birkenhead United 2-0 Auckland FC Reserves do soccerassociation.com e do ogol (rodada 4, "
+                                "06/04; o de 06/06 é o jogo do Auckland FC Reserves como mandante)"),
+    ("wikipedia", "2026", "Cashmere Technical", "Wānaka"): (
+        {"data": "2026-09-12"}, "jogo adiado da 13ª rodada, depois do fim da Southern League; o soccerassociation.com não tem; "
+                                "a data é a do ogol (12/09) e a do infobox da Southern League na Wikipédia (\"12 September\")"),
 }
 
 # jogos das ligas regionais que o ogol não tem, do soccerassociation.com: temporada -> [(grupo, mandante, visitante, gm, gv,
@@ -95,6 +107,17 @@ WIKI_FORA: dict[tuple[str, str], str] = {
                      "Canterbury); entram os jogos do ogol",
     ("2025", "Centro"): "a matriz da Central League 2025 na Wikipédia foi preenchida no começo da temporada (\"update=12 April "
                         "2025\") e não fecha nem com a tabela da própria página: 8 dos 10 clubes divergem",
+}
+
+# nomes que o calendário do ogol troca: (temporada, nome no ogol) -> (nome certo, motivo). Só para casar os jogos do ogol
+# (data, rodada, conferência); a grafia errada não entra nos nomes_fonte do clube
+OGOL_NOMES: dict[tuple[str, str], tuple[str, str]] = {
+    ("2026", "Auckland City B"): ("Auckland FC Reserves", "o ogol de 2026 chama o time reserva do Auckland FC de \"Auckland "
+                                 "City B\" (22 jogos na Northern League e 10 na fase nacional, os do Auckland FC Reserves "
+                                 "na Wikipédia, no soccerassociation.com e no Ultimate NZ Soccer)"),
+    ("2026", "North Shore Utd"): ("Northern AFC", "o ogol de 2026 põe o \"North Shore Utd\" (Auckland) na Southern League, "
+                                  "nos 18 jogos do Northern AFC (Dunedin)"),
+    ("2026", "Manukau City"): ("Manukau United", "o ogol de 2026 usa o nome antigo do Manukau United"),
 }
 
 TABELAS_FORA: dict[tuple[str, int], str] = {
@@ -119,4 +142,14 @@ EXPLICACOES: dict[str, str] = {
             "das fontes e a classificação é a tabela da RSSSF",
     "2025": "Southern League pelo ogol e pelo soccerassociation.com (a matriz da Wikipédia não serve): Wanaka 0-5 Nelson "
             "Suburbs no soccerassociation, e a tabela da RSSSF dá um gol a mais ao Wanaka; a classificação é a tabela da RSSSF",
+    "2026": "sem a página da RSSSF, pela Wikipédia (conferir.py --fontes): os 367 placares das ligas regionais e da fase "
+            "nacional são os mesmos no Ultimate NZ Soccer, e nenhum diverge no soccerassociation.com (356 jogos; faltam as "
+            "rodadas 10 e 11 da fase nacional e o Cashmere Technical x Wānaka adiado) nem no ogol (367); os dois trazem o "
+            "Auckland FC Reserves x Birkenhead United com o mando trocado (ver as correções); as quatro tabelas da Wikipédia fecham com os "
+            "jogos, e as três regionais são iguais às do Ultimate NZ Soccer. A tabela da fase nacional do Ultimate NZ Soccer dá "
+            "ao Napier City Rovers 20 gols pró e 26 contra (Wikipédia: 18 e 25), mas a matriz da mesma página tem os 55 placares "
+            "da Wikipédia: vale a tabela da Wikipédia. Datas: o soccerassociation.com e o ogol divergem em 8 jogos (o ogol um "
+            "dia antes): vale a do soccerassociation.com, como em 2022-2025; as rodadas 10 e 11 da fase nacional têm só a data "
+            "do ogol. Final: Wikipédia (artigo próprio), Ultimate NZ Soccer e lista de campeões da RSSSF dão o mesmo placar e "
+            "os mesmos pênaltis (o infobox do artigo da final escreve 2025 na data: vale o 13/12/2026 do football box)",
 }

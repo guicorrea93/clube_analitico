@@ -128,3 +128,6 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2025,1,Fase regional,grupos,3,pontos_corridos,
 2025,2,Fase nacional,liga,,pontos_corridos,
 2025,3,Final,mata_mata,,jogo_unico,Grand Final: decide o título
+2026,1,Fase regional,grupos,3,pontos_corridos,
+2026,2,Fase nacional,liga,,pontos_corridos,
+2026,3,Final,mata_mata,,jogo_unico,Grand Final: decide o título

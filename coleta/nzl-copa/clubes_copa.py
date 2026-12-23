@@ -18,7 +18,9 @@ Decisões (1923-1964):
   Waterside Karori (a fusão de 1988); Diamond e Wellington United; Courier Rangers (Auckland, Northern League) e
   Christchurch Rangers (Southern League: jogam a mesma copa nos mesmos anos; pela regra da nzl-1, corrigida em 22/12/2026); Brooklyn e Institute Old Boys;
   Pukemiro e Pukemiro Junction; Millerton All Blacks e Millerton Thistle; Oamaru e Oamaru Rangers; Cobden e
-  Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e Waterside Canterbury; Huntly e Huntly Thistle
+  Cobden-Greymouth; Belmont e North Shore United; Waterside (Wellington) e o Waterside de Christchurch (que é o Woolston: "FORMED 1944 as Waterside ... Name changed to
+  Woolston Working Men's Club in 1969", Ultimate NZ Soccer, DBSouthern/id77, com os jogos de 1965-1968; juntado em
+  23/12/2026, por ordem do Guilherme); Huntly e Huntly Thistle
   (jogam um contra o outro em 1928; o finalista da ilha Norte de 1923 é o Huntly pela Wikipédia, que cita os jornais, e
   o Huntly Thistle pelo Ultimate NZ Soccer);
 - o Christchurch City dos anos 1950-1960 é "Christchurch City AFC" (o "Christchurch City" da nzl-1 é a fusão de 2000);
@@ -110,7 +112,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Whanganui Athletic": ("Wanganui", "Wanganui"), "Wanganui Settlers": ("Wanganui", "Wanganui"),
     "Wanganui Technical Old Boys": ("Wanganui", "Wanganui"), "Wanganui United": ("Wanganui", "Wanganui"),
     "Wanganui Woollen Mills": ("Wanganui", "Wanganui"), "Waro Corinthians": ("Hikurangi", NO), "Waro Wanderers": ("Hikurangi", NO),
-    "Waterside": ("Wellington", WN), "Waterside Canterbury": ("Christchurch", CH), "Welgasco": ("Wellington", WN),
+    "Waterside": ("Wellington", WN), "Welgasco": ("Wellington", WN),
     "Wellington Technical Old Boys": ("Wellington", WN), "Wellington Thistle": ("Wellington", WN), "Wellington YMCA": ("Wellington", WN),
     "Wellington YMCA B": ("Wellington", WN), "Western AFC": ("Christchurch", CH), "Western Suburbs": ("Porirua", WN),
     "Whakatane Town": ("Whakatane", BP), "Whakatu": ("Hastings", HB), "Whangarei High School Old Boys": ("Whangarei", NO),
@@ -189,7 +191,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^wanganui (new )?settlers$", "Wanganui Settlers"),
     (r"^wanganui athletic$|^whanganui athletic$", "Whanganui Athletic"),
     (r"^waterside( wellington)?$", "Waterside"),
-    (r"^waterside canterbury( christchurch)?$", "Waterside Canterbury"),
+    (r"^waterside canterbury( christchurch)?$", "Woolston"),   # o Waterside de Christchurch virou Woolston WMC em 1969
     (r"^wellington ymca b$", "Wellington YMCA B"),
     (r"^(wellington )?ymca( a)?( wellington)?$|^ymca wellington$", "Wellington YMCA"),
     (r"^ymca masterton$", "YMCA (Masterton)"),

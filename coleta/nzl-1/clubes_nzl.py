@@ -71,6 +71,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Ellerslie": ("Auckland", "Auckland"),
     "Fencibles United": ("Auckland", "Auckland"),
     "FC Twenty 11": ("Christchurch", "Canterbury"),
+    "FC Western": ("New Plymouth", "Taranaki"),   # 2026 (Lynmouth Park, New Plymouth; Wikipédia en); nome da nzl-copa
     "Ferrymead Bays": ("Christchurch", "Canterbury"),
     "Gisborne City": ("Gisborne", "Gisborne"),
     "Green Island": ("Dunedin", "Otago"),
@@ -104,6 +105,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Nomads United": ("Christchurch", "Canterbury"),
     "North Shore United": ("Auckland", "Auckland"),
     "North Wellington": ("Wellington", "Wellington"),
+    "Northern AFC": ("Dunedin", "Otago"),   # 2026; o nome da nzl-copa e da nzl-2 (não é o Northern Hearts, de Timaru)
     "Northern Hearts": ("Timaru", "Canterbury"),
     "Oratia United": ("Auckland", "Auckland"),
     "Papatoetoe": ("Auckland", "Auckland"),
@@ -184,6 +186,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^new plymouth( rangers)?$", "New Plymouth Rangers", 1970, 2100),
     (r"^north shore( u| utd| united)?$", "North Shore United", 1970, 2100),
     (r"^northern( hearts)?$", "Northern Hearts", 1999, 1999),
+    (r"^northern( afc)?$", "Northern AFC", 2026, 2100),   # Southern League 2026: o de Dunedin ("Northern", "Northern AFC")
     (r"^(otago|otago united|southern united)$", "Southern United", 2004, 2100),
     (r"^porirua (utd|united)$", "Porirua United", 1970, 2100),
     (r"^takapuna( city)?$", "Takapuna", 1970, 2100),   # Takapuna City AFC (1981) = Takapuna AFC (D-66 e)

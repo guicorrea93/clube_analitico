@@ -1,4 +1,4 @@
-"""Baixa do soccerassociation.com os resultados da liga neozelandesa de 2022 a 2025 (ligas regionais e fase nacional), com a
+"""Baixa do soccerassociation.com os resultados da liga neozelandesa de 2022 a 2026 (ligas regionais e fase nacional), com a
 data de cada jogo, para dar data aos jogos das matrizes da Wikipédia (revisão de 03/12, NZL1-003).
 
 Cada temporada tem um índice (https://soccerassociation.com/65/<pasta>/index0.htm) com as páginas por janela de datas
@@ -25,7 +25,7 @@ RAIZ = Path(__file__).resolve().parent.parent.parent
 CACHE = RAIZ / "data" / "cache" / "soccerassociation-nzl-1"
 DEST = RAIZ / "data" / "coleta" / "nzl-1" / "soccerassociation"
 BASE = "https://soccerassociation.com/65"
-PASTAS = {"2022": "2122", "2023": "2223", "2024": "2324", "2025": "2425"}   # temporada -> pasta do site
+PASTAS = {"2022": "2122", "2023": "2223", "2024": "2324", "2025": "2425", "2026": "2526"}   # temporada -> pasta do site
 
 _JOGO = re.compile(r'class="taC bcF now">([A-Za-z]+day, \d+ \w+ \d{4})|<td class="bgF00 bcF p6h">([^<]*)</td>'
                    r'<td class="taC now" colspan=2><a [^>]*>([^<]+)</a></td><td class="taC now">(\d+)-(\d+)</td>'

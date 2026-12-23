@@ -4,15 +4,18 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 
 ## Resumo
 
-- 55 edições (1970-2025), 7481 jogos, 26367 gols, 2894 com autor.
-- Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2025) entram como 1ª fase; o time reserva do Wellington Phoenix (e o do Auckland FC em 2025) leva "Reserves" no nome.
+- 56 edições (1970-2026), 7849 jogos, 27683 gols, 2894 com autor.
+- Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2026) entram como 1ª fase; o time reserva do Wellington Phoenix (e o do Auckland FC desde 2025) leva "Reserves" no nome; os playoffs de acesso (2024, 2026) ficam de fora.
+- 2026 (acrescentado em 23/12/2026, por ordem do Guilherme): a RSSSF ainda não tem a página da temporada (nz2026 em 404); entra pela Wikipédia, conferida jogo a jogo com o soccerassociation.com, o ogol e o Ultimate NZ Soccer (`python coleta/nzl-1/conferir.py --fontes 2026`). Quando a nz2026 sair, conferir com ela.
 - Classificação final: a tabela da fase de liga (ou nacional) na ordem oficial, com campeão e vice no topo; os clubes que caíram na fase regional vêm depois, pela posição no grupo, com a campanha da fase regional.
 
 ## Fontes
 
 - **RSSSF** (`data/coleta/nzl-1/rsssf/`, baixadas por `baixar_rsssf.py`): lista de campeões (`nzchamp.html`) e uma página por temporada. 1970-1992: tabela e matriz de resultados (sem data); 1993-1995: ligas regionais (matriz) e fase nacional (rodadas, com autores; 1994 só a tabela); 1996-2007/08: rodadas com data e autores; 2008/09 em diante: rodadas com data, sem autores; 2010/11 e 2011/12: só as tabelas e o mata-mata.
-- **Wikipédia em inglês** (`data/coleta/nzl-1/wikipedia/`, `baixar_wikipedia.py`): matriz de resultados das ligas regionais de 2022-2025, tabela de 1992 e segunda fonte do campeão (infobox ou status "C" na tabela).
-- **ogol** (`data/coleta/nzl-1/ogol/` e cache em `data/cache/ogol-nzl-1/`, `baixar_ogol.py`): calendários de 2008/09 a 2025 (as edições anteriores do ogol só têm o campeão). Entram a fase de liga de 2010/11 e 2011/12, as ligas Central e Southern de 2025 e a data de jogos da RSSSF sem data.
+- **Wikipédia em inglês** (`data/coleta/nzl-1/wikipedia/`, `baixar_wikipedia.py`): matriz de resultados das ligas regionais de 2022-2025, tabela de 1992 e segunda fonte do campeão (infobox ou status "C" na tabela). Em 2026, a base: as quatro tabelas, as matrizes das ligas regionais e da fase nacional e a final (artigo "2026 New Zealand National League Grand Final", `2026-final.wiki`).
+- **ogol** (`data/coleta/nzl-1/ogol/` e cache em `data/cache/ogol-nzl-1/`, `baixar_ogol.py`): calendários de 2008/09 a 2026 (as edições anteriores do ogol só têm o campeão). Entram a fase de liga de 2010/11 e 2011/12, as ligas Central e Southern de 2025, a data de jogos da RSSSF sem data e, em 2026, a data e a rodada da fase nacional que o soccerassociation.com não tem (nomes trocados pelo ogol em 2026: `explicacoes.OGOL_NOMES`).
+- **soccerassociation.com** (`baixar_soccerassociation.py`, 2022-2026): data dos jogos das matrizes da Wikipédia.
+- **Ultimate NZ Soccer**: só para conferir 2026 (ligas regionais nas páginas baixadas pela nzl-2, fase nacional em `data/coleta/nzl-1/unzs/`, `baixar_unzs.py`).
 - A ESPN não cobre a Nova Zelândia.
 
 ## Correções e decisões
@@ -42,6 +45,9 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - `wikipedia / 2023 / Stop Out / Wellington Olympic`: a matriz da Wikipédia traz 3-3; o soccerassociation.com dá 3-2, e assim Stop Out e Wellington Olympic fecham com a tabela da RSSSF.
 - `wikipedia / 2023 / Wellington Olympic / Western Suburbs`: a matriz da Wikipédia traz 0-2; o soccerassociation.com dá 8-3, e assim Wellington Olympic e Western Suburbs fecham com a tabela da RSSSF.
 - `wikipedia / 2024 / FC Twenty 11 / Ferrymead Bays`: a matriz da Wikipédia traz 1-5; o soccerassociation.com dá 1-4, e assim FC Twenty 11 e Ferrymead Bays fecham com a tabela da RSSSF.
+- `wikipedia / 2026 / Auckland FC Reserves / Birkenhead United`: a Wikipédia (nota da matriz) e o Ultimate NZ Soccer dão o Auckland FC Reserves como mandante, num jogo "played at Birkenhead United's home ground of Shepherds Park on 6 June 2026"; o soccerassociation.com e o ogol trazem os dois jogos como Birkenhead United 2-0 Auckland FC Reserves (06/04 e 06/06). Fica o mando da Wikipédia, com a data da nota.
+- `wikipedia / 2026 / Birkenhead United / Auckland FC Reserves`: o outro Birkenhead United 2-0 Auckland FC Reserves do soccerassociation.com e do ogol (rodada 4, 06/04; o de 06/06 é o jogo do Auckland FC Reserves como mandante).
+- `wikipedia / 2026 / Cashmere Technical / Wānaka`: jogo adiado da 13ª rodada, depois do fim da Southern League; o soccerassociation.com não tem; a data é a do ogol (12/09) e a do infobox da Southern League na Wikipédia ("12 September").
 - 2025 (Southern League): a matriz da Southern League 2025 na Wikipédia tem só 9 dos 10 clubes da tabela (falta o University of Canterbury); entram os jogos do ogol.
 - 2025 (Central League): a matriz da Central League 2025 na Wikipédia foi preenchida no começo da temporada ("update=12 April 2025") e não fecha nem com a tabela da própria página: 8 dos 10 clubes divergem.
 
@@ -56,6 +62,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - **1993:** fase nacional: a página traz Wellington Olympic 3-0 Christchurch Rangers e a tabela conta um gol do Rangers (3-1?); fica o placar da página
 - **2024:** Central League: Wellington Phoenix Reserves x Waterside Karori (2-2 e 2-1 na matriz da Wikipédia e no soccerassociation.com) com 2 gols a menos para cada lado do que nas tabelas da RSSSF e da Wikipédia. Ficam os jogos das fontes e a classificação é a tabela da RSSSF
 - **2025:** Southern League pelo ogol e pelo soccerassociation.com (a matriz da Wikipédia não serve): Wanaka 0-5 Nelson Suburbs no soccerassociation, e a tabela da RSSSF dá um gol a mais ao Wanaka; a classificação é a tabela da RSSSF
+- **2026:** sem a página da RSSSF, pela Wikipédia (conferir.py --fontes): os 367 placares das ligas regionais e da fase nacional são os mesmos no Ultimate NZ Soccer, e nenhum diverge no soccerassociation.com (356 jogos; faltam as rodadas 10 e 11 da fase nacional e o Cashmere Technical x Wānaka adiado) nem no ogol (367); os dois trazem o Auckland FC Reserves x Birkenhead United com o mando trocado (ver as correções); as quatro tabelas da Wikipédia fecham com os jogos, e as três regionais são iguais às do Ultimate NZ Soccer. A tabela da fase nacional do Ultimate NZ Soccer dá ao Napier City Rovers 20 gols pró e 26 contra (Wikipédia: 18 e 25), mas a matriz da mesma página tem os 55 placares da Wikipédia: vale a tabela da Wikipédia. Datas: o soccerassociation.com e o ogol divergem em 8 jogos (o ogol um dia antes): vale a do soccerassociation.com, como em 2022-2025; as rodadas 10 e 11 da fase nacional têm só a data do ogol. Final: Wikipédia (artigo próprio), Ultimate NZ Soccer e lista de campeões da RSSSF dão o mesmo placar e os mesmos pênaltis (o infobox do artigo da final escreve 2025 na data: vale o 13/12/2026 do football box)
 
 ## Edição a edição
 
@@ -116,11 +123,13 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 | 2023 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1480 | 0 | Wellington Olympic | Auckland City | RSSSF + Wikipédia + soccerassociation.com |  |
 | 2024 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 357 | 357 | 1470 | 0 | Auckland City | Birkenhead United | RSSSF + Wikipédia + soccerassociation.com | 4 divergência(s) com a tabela |
 | 2025 | jogos incompletos: ligas regionais (3 grupos, 32 clubes) + fase nacional (11 clubes) + final | 368 | 368 | 1428 | 0 | Auckland City | Wellington Olympic | RSSSF + Wikipédia + ogol + soccerassociation.com | 2 divergência(s) com a tabela; Central League e Southern League pelo ogol: falta 1 jogo da Central (Petone x Wellington Phoenix Reserves) e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka um a menos do que na tabela da RSSSF |
+| 2026 | ligas regionais (3 grupos, 32 clubes) + fase nacional (11 clubes) + final | 368 | 368 | 1316 | 0 | Wellington Olympic | Auckland City | Wikipédia + soccerassociation.com + ogol (data e rodada) + RSSSF (lista de campeões) |  |
 
 ## O que não deu para coletar
 
 - Fase nacional de 1994 (28 jogos): a RSSSF e a Wikipédia só têm a tabela.
 - Autores dos gols de 1970-1992, de 1994, de 1997/98 e de 2008/09 em diante (a RSSSF não traz; o ogol tem só na página de cada jogo).
 - Data dos jogos de 1970-1995 (matrizes) e das ligas regionais de 2022-2024 (matriz da Wikipédia).
-- Hora, estádio, público e cartões: nenhuma fonte aberta para a liga inteira.
+- Hora, estádio, público e cartões: nenhuma fonte aberta para a liga inteira (em 2026, só o estádio da final).
+- Playoff de acesso à liga de 2027 (3 jogos em setembro de 2026: Christchurch United 3-0 Western Suburbs, Western Suburbs 1-1 Western Springs, Western Springs 2-0 Christchurch United; Western Springs promovido): fora, como os playoffs de acesso dos outros anos.
 - Artilheiros: a RSSSF lista só em algumas temporadas; fica para depois.
