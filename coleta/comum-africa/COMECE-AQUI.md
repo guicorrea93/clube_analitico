@@ -111,7 +111,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 34 | — | 108 | Guiné Equatorial (EQG) | `eqg-1` | pronto |
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` | pronto |
 | 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` | pronto |
-| 37 | — | 125 | Ruanda (RWA) | `rwa-1` |  |
+| 37 | — | 125 | Ruanda (RWA) | `rwa-1` | pronto |
 | 38 | — | 126 | Zimbábue (ZIM) | `zim-1` |  |
 | 39 | — | 129 | Namíbia (NAM) | `nam-1` |  |
 | 40 | — | 130 | Malawi (MWI) | `mwi-1` |  |
@@ -167,7 +167,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `gam-1` Gambiano | 60 (1965/66–2025/26) | 3.604 | 43 | "Coleta Gâmbia (gam-1)..." (23/12; teste OK) | sim (23/12) |
 | `eqg-1` Equato-Guineense | 44 (1979–2026) | 1.529 | 74 | "Coleta Guiné Equatorial (eqg-1)..." (23/12; teste OK) | sim (23/12) |
 | `mad-1` Malgaxe | 62 (1960–2025/26) | 2.119 | 228 | "Coleta Madagascar (mad-1)..." (23/12; teste OK) | sim (23/12) |
-| `gnb-1` Bissau-Guineense | 50 (1974/75–2025/26) | 6.471 | 41 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `gnb-1` Bissau-Guineense | 50 (1974/75–2025/26) | 6.471 | 41 | "Coleta Guiné-Bissau (gnb-1)..." (23/12; teste OK) | sim (23/12) |
+| `rwa-1` Ruandês | 47 (1969–2025/26) | 4.239 | 46 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -279,7 +280,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13w. `gnb-1` (Guiné-Bissau): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1974/75 a 2025/26,
     50 edições: 45 campeões e 1977/78, 1995, 2011/12, 2016 e 2019/20 sem campeão; a era colonial, 1999, 2001 e 2026/27
     fora; 1998 só com o campeão dado pela federação; rótulos mistos como as páginas da RSSSF). Pacote pronto em 23/12
-    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (9530c322).
+13x. `rwa-1` (Ruanda): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1969 a 2025/26, 47
+    edições, todas com campeão: os anos com campeão conhecido da lista da RSSSF; a era colonial, os anos de campeão
+    desconhecido, 1968, 1982, 1990-91, 1994 e a 2026/27 fora; 1989/90 separado de 1989; 2025/26 com os convidados do
+    Sudão e o APR campeão; 2020/21 só com a temporada refeita). Pacote pronto em 23/12 (teste de carga OK; recado no fim
+    de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -537,6 +543,14 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Ruanda (`rwa-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional (Championnat National de 1ère Division, Primus National Football League, Turbo King, Azam Rwanda Premier League, Rwanda Premier League), os anos com campeão conhecido da lista da RSSSF (`tablesr/rwanchamp.html`, "Number of (Known) Titles": 47): 47 edições de 1969 a 2025/26, todas com campeão. Temporadas como os rótulos da lista: ano civil em 1969, 1971, 1975, 1980, 1981, 1983 a 1989, 1992, 1993 e 1996 a 2006; duas metades em 1989/90, 1994/95 e de 2006/07 a 2025/26 (1989 e 1989/90 são edições diferentes). Fora: a era colonial (1945 a 1959), os anos de campeão desconhecido (1960 a 1968, 1970, 1972-74, 1976-79), 1982 e 1990-91 ("not held"), 1994, a 2026/27, as copas e a 2ª e a 3ª divisões.
+- **Decisões do Guilherme (23/12, opção A em todas):** 2025/26 com os jogos do Al-Hilal e do Al-Merreikh (convidados do Sudão, com o nome e o país da `sdn-1`) e a tabela da página: o Al-Hilal em 1º sem situação (`FORA_DO_TITULO`, como na `mtn-1` 2024/25), campeão o APR, vice o Rayon Sports (4º); 1989/90 (Kiyovu, 2-1 na final contra o Panthères Noires) separado de 1989, sem jogos; 1968 (o "Tournoi National (status unclear)") fora; 2020/21 só com a temporada refeita (os 16 jogos de dezembro de 2020 fora: o trecho começa na linha 111); 2019/20 com a tabela da 23ª rodada (os 4 jogos anulados da 24ª saem na leitura); 1969 a 1999 sem jogos, 1980, 2000 e 2001 com o topo da tabela (`Edicao.parcial`); 2005 com a "Reported Final Table" (a "based on known results" em `TABELAS_FORA`).
+- 2001 a 2004 com parte dos jogos (`incompleta`) e a classificação incompleta da página (`parcial`; em 2003 as duas poules, a do rebaixamento só com o saldo e os pontos); 2011/12 só com a tabela (`Edicao.tabelas`); o vice da NB da lista em 1992, 1998 e 1999 (`VICE_PAGINA`) e o da linha da lista em 1989/90 e 1993 (o adversário da final). 2 pontos por vitória até 1993 (a tabela de 1980 confirma), 3 de 1994/95 em diante (a de 2000 confirma).
+- Casos especiais: 2020/21 (4 grupos, que as rodadas não marcam: `GRUPO_PELA_TABELA`; o play-off do título e o do rebaixamento em `TABELAS_CLASS`; "possibly awarded 3-0" que a tabela não conta: `CORRIGE`); 2004 (o "Kigali City drw Kiyovu" repetido: `CORRIGE` descartar); 2024/25 (dois jogos suspensos e completados depois: o suspenso fica abandonado e o completado com o placar final); 2009/10 (o ATRACO e o Electrogaz desistiram no fim, com os jogos dados).
+- Identidade pelas notas das páginas ("now called", "renamed", "rebranded", "new name for"; ver `clubes_rwa.py`): Gicumbi FC = Zèbres de Byumba; Muhazi United = Rwamagana City; Umurabyo = Nyamata (o Bugesera de 2006); Gorilla FC = SEC Academy; Mukungwa FC = o "Muhungwa" da lista. Separados: Umurabyo x Bugesera FC, Panthères Noires x APR, Les Citadins x Kigali City FC x AS Kigali, Mukungwa x Musanze, Flash FC x AS Muhanga. Nomes genéricos com o país ou a cidade (Police FC (Ruanda), Simba (Ruanda), Vision FC (Ruanda), Sunrise FC (Ruanda), Military Police (Ruanda), Heroes FC (Ruanda), Espoir FC de Rusizi, La Jeunesse de Kigali etc.).
+- ogol ("Liga Ruanda", id 2899, `ogol.com.br/competicao/liga-ruanda`; o seletor vem da página da competição): os jogos de 2014/15 e de 2017/18 a 2025/26 (2.131 de 2.135 casados; a 2020/21 é só o "Championship Playoff 2021"). Tira 5 jogos sem data e com placar falso ("19-0") de 2014/15; chama o Muhazi United de "Rwamagana City FC" em 2023/24 e 2024/25; datas erradas em 2017/18 (8 um ano antes) e 2018/19, casadas pelo 3º passo do `outras_fontes` (o da `tog-1`); 0-0 de jogo sem resultado em 7 jogos de 2023/24 e 2024/25; 1 mando invertido (2014/15) (`EXPLICACOES`). Wikipédia: a lista Palmarès do artigo fr "Championnat du Rwanda de football" (2ª fonte do campeão; o 1989/90 pela lista do en "Rwanda Premier League": batem 47 de 47) e a lista "Top goalscorers" do en (artilheiros com duas fontes em 6 anos).
 
 **Guiné-Bissau (`gnb-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a independência (Campeonato Nacional da 1ª Divisão, I Divisão), como a lista da RSSSF (`tablesg/gbischamp.html`, "Championships (45; since independence)"). São 50 edições de 1974/75 a 2025/26: 45 com campeão e 1977/78, 1995, 2011/12, 2016 e 2019/20 sem campeão. Fora: a era colonial (1960 a 1972), 1999 e 2001 (sem competição), 2026/27, as copas, a 2ª e a 3ª divisões e os torneios.
@@ -1426,6 +1440,13 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Ruanda):**
+- A lista de campeões é a `tablesr/rwanchamp.html` (a "rwachamp" dá 404). As páginas `rwan68` e `rwan70` não estão na lista. O nome do arquivo usa o ano do fim (`rwan2010` é a 2009/10; `rwan06` é a 2006 de ano civil e `rwan07` a 2006/07).
+- A 1ª divisão começa no título: "Championnat National de D1" (2002), "Championnat National de 1ère Division [aka Primus National Soccer League]" (2003 a 2015/16), "Azam Rwanda Premier League" (2016/17 a 2019/20) e "Rwanda Premier League" (de 2020/21 em diante). De 2009/10 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros. A 2001 não tem título. Acaba na Amahoro Cup / Coupe de la Paix, na Supercopa, nos torneios (Lotto, Bralirwa, Genocide Memorial, MVK), na 2ª e na 3ª divisões ("Championnat National de 2ème Division", "Second Level") e na navegação do fim.
+- 2005 traz duas tabelas: "Final Table (w/o some goals; based on known results)" (o "w/o" era lido como jogo: `IGNORAR`) e "Reported Final Table". A tabela final de cada temporada aparece no topo e de novo no fim da página.
+- Erros de digitação (`CONSERTA_TEXTO`): "Rund 9" (2019/20); "Round 9" no lugar de "Round 19" (2018/19); o 2º play-off de 2020/21 com o título "Championship Playoff" (é o do rebaixamento); "[date?; before Jul 8]" lido como autores (2006/07); autores do Military 0-13 APR em três linhas (2007/08).
+- "[Mar 14, behind closed doors; matches later annulled]" (2019/20): o leitor já tira o bloco dos jogos anulados. Em 2020/21 as rodadas da fase de grupos não dizem o grupo, e o título "Group D" da última tabela contaminava os jogos: o grupo sai das tabelas (`GRUPO_PELA_TABELA`, que estava com defeito no `ler_rsssf` da moz-1). Em 2025/26 os jogos dos sudaneses vêm em "Additional Matches (outside of round schedule)", sem rodada. Jogo suspenso e completado depois ("[remaining 30']", 2024/25) vem em duas linhas: a suspensa ("abd") e a final.
 
 **RSSSF (Guiné-Bissau):**
 - **Onde começa e onde acaba a 1ª divisão:**

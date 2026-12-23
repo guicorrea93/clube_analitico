@@ -1,0 +1,616 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2006-07-0036,ATRACO FC,Martin Muanga,4,,normal,RSSSF
+2006-07-0036,ATRACO FC,Martin Muanga,40,,normal,RSSSF
+2007-08-0001,APR FC,Elias Namukunda,,,normal,RSSSF
+2007-08-0001,APR FC,Elias Namukunda,,,normal,RSSSF
+2007-08-0001,APR FC,Djabil Mutarambirwa,,,normal,RSSSF
+2007-08-0001,APR FC,Jean Marie Vianey Rukundo,,,normal,RSSSF
+2007-08-0001,Military Police (Ruanda),Yusuf Dukize,,,normal,RSSSF
+2007-08-0005,Rayon Sports,Jimmy Gatete,,,normal,RSSSF
+2007-08-0011,ATRACO FC,Abed Mulenda,11,,normal,RSSSF
+2007-08-0016,ATRACO FC,Andre Lomami,,,normal,RSSSF
+2007-08-0016,ATRACO FC,Andre Lomami,,,normal,RSSSF
+2007-08-0016,ATRACO FC,Rashid Dura,,,normal,RSSSF
+2007-08-0016,ATRACO FC,Yousuf Kayihura,,,normal,RSSSF
+2007-08-0016,ATRACO FC,Peter Kagabo,,,normal,RSSSF
+2007-08-0018,APR FC,Djabil Mutarambirwa,9,,penalti,RSSSF
+2007-08-0021,Mukura Victory Sports,Freddy,25,,normal,RSSSF
+2007-08-0021,Mukura Victory Sports,Nshimiyimana Canisius,28,,normal,RSSSF
+2007-08-0024,ATRACO FC,Rashid Dura,,,normal,RSSSF
+2007-08-0024,ATRACO FC,Peter Kagabo,,,normal,RSSSF
+2007-08-0025,Rayon Sports,Djuma Masudi,,,normal,RSSSF
+2007-08-0026,ATRACO FC,Abedi Mulenda,,,normal,RSSSF
+2007-08-0026,ATRACO FC,Andre Lomami,,,normal,RSSSF
+2007-08-0026,ATRACO FC,Mutesa Mafisango,,,normal,RSSSF
+2007-08-0029,Mukura Victory Sports,Birori,,,normal,RSSSF
+2007-08-0029,Mukura Victory Sports,Birori,,,normal,RSSSF
+2007-08-0029,Mukura Victory Sports,Ndikumana,,,normal,RSSSF
+2007-08-0030,Kiyovu Sports,Jean Claude Bigirimana,8,,normal,RSSSF
+2007-08-0030,Kiyovu Sports,Jean Claude Bigirimana,18,,normal,RSSSF
+2007-08-0031,APR FC,Kabange Twite,7,,normal,RSSSF
+2007-08-0032,Mukura Victory Sports,Likit Mikano,,,normal,RSSSF
+2007-08-0032,Rayon Sports,Bonaventure Hategikimana,,,normal,RSSSF
+2007-08-0032,Rayon Sports,Albert Nyumbayire,,,normal,RSSSF
+2007-08-0032,Rayon Sports,Jimmy Gatete,,,normal,RSSSF
+2007-08-0033,AS Kigali,Pappy Mukunzi,,,normal,RSSSF
+2007-08-0033,AS Kigali,Elvis Irankunda,,,normal,RSSSF
+2007-08-0033,AS Kigali,Elvis Irankunda,,,normal,RSSSF
+2007-08-0035,Electrogaz,Saidi Mugisha,,,normal,RSSSF
+2007-08-0036,Kiyovu Sports,Bizimana Didier,,,normal,RSSSF
+2007-08-0036,Kiyovu Sports,Meddie Kagera,,,normal,RSSSF
+2007-08-0037,Kiyovu Sports,Jean Claude Bigirimana,4,,normal,RSSSF
+2007-08-0037,Kiyovu Sports,Uwimana James,,,normal,RSSSF
+2007-08-0037,Rayon Sports,Roger Tuyisenge,53,,normal,RSSSF
+2007-08-0037,Rayon Sports,Hategekimana Bonaventure Gangi,,,penalti,RSSSF
+2007-08-0037,Rayon Sports,Bokota Labama,90,2,normal,RSSSF
+2007-08-0039,APR FC,Aloua Gaseruka,60,,normal,RSSSF
+2007-08-0044,ATRACO FC,Kasebu Amoloso,,,normal,RSSSF
+2007-08-0044,ATRACO FC,Alimas Kadogo,,,normal,RSSSF
+2007-08-0045,Military Police (Ruanda),Kanimba Mustafa,,,normal,RSSSF
+2007-08-0045,Etincelles FC,Habumugisha Ismaël,,,normal,RSSSF
+2007-08-0047,Police FC (Ruanda),Habyalimana JD,,,normal,RSSSF
+2007-08-0047,Electrogaz,Hamadi Ruzinga,,,normal,RSSSF
+2007-08-0047,Electrogaz,Mudahemuka omar,,,normal,RSSSF
+2007-08-0047,Electrogaz,Bageya Jimmy,,,normal,RSSSF
+2007-08-0053,APR FC,Migi,52,,normal,RSSSF
+2007-08-0053,APR FC,Masudi,70,,normal,RSSSF
+2007-08-0059,APR FC,Kabange Twite,47,,normal,RSSSF
+2007-08-0059,APR FC,Massud Kaka,65,,penalti,RSSSF
+2007-08-0059,Rayon Sports,Kanombe (aka Hategekimana Aphrodis,46,,normal,RSSSF
+2007-08-0059,Rayon Sports,Lomami Jean,85,,normal,RSSSF
+2007-08-0066,APR FC,Kabange Twite,25,,normal,RSSSF
+2007-08-0066,APR FC,Kabange Twite,56,,normal,RSSSF
+2007-08-0066,APR FC,Mutarambirwa Jabiri,90,3,normal,RSSSF
+2007-08-0067,APR FC,Jabril Mutarambirwa,5,,normal,RSSSF
+2007-08-0067,APR FC,Jabril Mutarambirwa,28,,normal,RSSSF
+2007-08-0067,APR FC,Jabril Mutarambirwa,45,,penalti,RSSSF
+2007-08-0067,APR FC,Jabril Mutarambirwa,50,,normal,RSSSF
+2007-08-0067,APR FC,Jabril Mutarambirwa,64,,penalti,RSSSF
+2007-08-0067,APR FC,Mbuyu Twite,15,,normal,RSSSF
+2007-08-0067,APR FC,Mbuyu Twite,58,,normal,RSSSF
+2007-08-0067,APR FC,Mbuyu Twite,67,,normal,RSSSF
+2007-08-0067,APR FC,Elias Uzamukunda,34,,normal,RSSSF
+2007-08-0067,APR FC,Elias Uzamukunda,43,,normal,RSSSF
+2007-08-0067,APR FC,Kabange Twite,38,,normal,RSSSF
+2007-08-0067,APR FC,Hegman Ngoma,71,,normal,RSSSF
+2007-08-0067,APR FC,Sadou Boubakary,80,,normal,RSSSF
+2007-08-0070,Electrogaz,Said Mugisha,,,normal,RSSSF
+2007-08-0070,Electrogaz,Hamisi Bagumaho,,,normal,RSSSF
+2007-08-0070,Rayon Sports,Mike Yossam,,,normal,RSSSF
+2007-08-0070,Rayon Sports,Jean Lomami,,,normal,RSSSF
+2007-08-0070,Rayon Sports,Pizzolera Cyril,,,normal,RSSSF
+2008-09-0067,La Jeunesse de Kigali,Mudeyi,,,normal,RSSSF
+2008-09-0067,ATRACO FC,Kalisa Kase,,,normal,RSSSF
+2008-09-0067,ATRACO FC,Kalisa Kase,,,normal,RSSSF
+2008-09-0067,ATRACO FC,Lomami Jean,,,normal,RSSSF
+2008-09-0068,APR FC,Bubunga Ndjori,,,normal,RSSSF
+2008-09-0069,Mukura Victory Sports,Kagere Med,,,normal,RSSSF
+2008-09-0069,Mukura Victory Sports,Birori Petit,,,normal,RSSSF
+2008-09-0070,Kiyovu Sports,Ntamuhanga Tumaine,,,normal,RSSSF
+2008-09-0071,Rayon Sports,Jamal,,,normal,RSSSF
+2008-09-0071,Rayon Sports,Toure Dessailly,,,contra,RSSSF
+2008-09-0072,Kibuye FC,Akimana Saddam,,,normal,RSSSF
+2008-09-0073,La Jeunesse de Kigali,Robert Ngunga,,,normal,RSSSF
+2008-09-0073,La Jeunesse de Kigali,Robert Ngunga,,,normal,RSSSF
+2008-09-0074,Rayon Sports,Rucogoza Aimable Mambo,,,normal,RSSSF
+2008-09-0075,Amagaju FC,Adolphe Hakundukize,,,normal,RSSSF
+2008-09-0075,Electrogaz,Yves Karekezi,,,normal,RSSSF
+2008-09-0075,Electrogaz,Juma Bizimana,,,normal,RSSSF
+2008-09-0076,Police FC (Ruanda),Jonathan Mbanze,,,normal,RSSSF
+2008-09-0076,Marines FC,Hérvé,,,normal,RSSSF
+2008-09-0076,Marines FC,Claude Habumugisha,,,normal,RSSSF
+2008-09-0077,Kiyovu Sports,James,,,normal,RSSSF
+2008-09-0077,ATRACO FC,Kase Kalisa,,,normal,RSSSF
+2008-09-0078,APR FC,Elias Uzamukunda,,,normal,RSSSF
+2008-09-0078,APR FC,Elias Uzamukunda,,,normal,RSSSF
+2008-09-0078,APR FC,Fuadi Ndayisenga,,,normal,RSSSF
+2008-09-0078,APR FC,Kabange Twite,,,normal,RSSSF
+2008-09-0079,Marines FC,Japhet Imurora,,,normal,RSSSF
+2008-09-0079,Amagaju FC,Phocas Musabyimana,,,normal,RSSSF
+2008-09-0080,APR FC,Mbuyu Twite,,,normal,RSSSF
+2008-09-0080,APR FC,Haruna Niyonzima,,,normal,RSSSF
+2008-09-0081,Rayon Sports,Joseph Kaniki,,,normal,RSSSF
+2008-09-0083,ATRACO FC,Khamiss Kitagenda,,,normal,RSSSF
+2008-09-0083,ATRACO FC,Johnson Bagoole,,,normal,RSSSF
+2008-09-0083,ATRACO FC,Robert Mugabe,,,normal,RSSSF
+2008-09-0083,Police FC (Ruanda),Roger Tuyisenge,,,normal,RSSSF
+2008-09-0083,Police FC (Ruanda),Jonathan Mbanze,,,normal,RSSSF
+2008-09-0084,Mukura Victory Sports,Hussein Sibomana,,,normal,RSSSF
+2008-09-0084,Mukura Victory Sports,Bodo Ndikumana,,,normal,RSSSF
+2008-09-0084,Kiyovu Sports,James Uwimana,,,normal,RSSSF
+2008-09-0091,AS Kigali,Pappy Gasana,,,normal,RSSSF
+2008-09-0091,AS Kigali,Pablo Nduwimana,,,normal,RSSSF
+2008-09-0091,AS Kigali,Pablo Nduwimana,,,normal,RSSSF
+2008-09-0091,Electrogaz,Hamad Ruzinga,,,normal,RSSSF
+2008-09-0092,APR FC,Bokungu,,,normal,RSSSF
+2008-09-0092,APR FC,Bokungu,,,normal,RSSSF
+2008-09-0092,APR FC,Kabange Twite,,,normal,RSSSF
+2008-09-0092,APR FC,Kabange Twite,,,normal,RSSSF
+2008-09-0092,APR FC,Mbuyu Twite,,,normal,RSSSF
+2008-09-0092,APR FC,Mbuyu Twite,,,normal,RSSSF
+2008-09-0092,APR FC,Elias Uzamukunda,,,normal,RSSSF
+2008-09-0092,APR FC,Hegman Ngomirakiza,,,normal,RSSSF
+2008-09-0093,Rayon Sports,Jimmy Gatete,,,normal,RSSSF
+2008-09-0093,Rayon Sports,Yussuf Ndayishimiye,,,normal,RSSSF
+2008-09-0093,Rayon Sports,Theoneste Muhayimana,,,normal,RSSSF
+2008-09-0094,ATRACO FC,Johnson Bagoole,,,normal,RSSSF
+2008-09-0094,ATRACO FC,Johnson Bagoole,,,normal,RSSSF
+2008-09-0094,ATRACO FC,Lomami Jean,,,normal,RSSSF
+2008-09-0094,ATRACO FC,Khamiss Kitagenda,,,normal,RSSSF
+2008-09-0094,ATRACO FC,Khamiss Kitagenda,,,normal,RSSSF
+2008-09-0096,Kiyovu Sports,Nshuti,,,normal,RSSSF
+2008-09-0096,Kiyovu Sports,Titi Ntamuhanga,,,normal,RSSSF
+2008-09-0097,AS Kigali,Eric Habimana,,,normal,RSSSF
+2008-09-0098,ATRACO FC,Jean Lomami,,,normal,RSSSF
+2008-09-0098,ATRACO FC,Peter Kagabo,,,normal,RSSSF
+2008-09-0099,Electrogaz,Hamad Ruzinda,,,normal,RSSSF
+2008-09-0099,Rayon Sports,Jimmy Gatete,,,normal,RSSSF
+2008-09-0100,APR FC,Kabange Twite,,,normal,RSSSF
+2008-09-0100,APR FC,Jean Mugiraneza,,,normal,RSSSF
+2008-09-0100,APR FC,Odiambo Moses,,,normal,RSSSF
+2008-09-0101,Police FC (Ruanda),Horgene Munyampundu,,,normal,RSSSF
+2008-09-0101,Police FC (Ruanda),Roger Tuyisenge,,,normal,RSSSF
+2008-09-0101,La Jeunesse de Kigali,Muhammad Ndikumana,,,normal,RSSSF
+2008-09-0102,Kibuye FC,Musa Kuribari,,,normal,RSSSF
+2008-09-0102,Kiyovu Sports,Idesbald Nshuti,,,normal,RSSSF
+2008-09-0103,ATRACO FC,Andre Lomami,,,normal,RSSSF
+2008-09-0104,Rayon Sports,Yussuf Ndayishimiye,,,normal,RSSSF
+2008-09-0104,Rayon Sports,Honore Kabongo,,,normal,RSSSF
+2008-09-0105,Marines FC,Assuman Bizimana,,,normal,RSSSF
+2008-09-0105,AS Kigali,Amin Muzerwa,,,normal,RSSSF
+2008-09-0105,AS Kigali,Pablo Nduwimana,,,normal,RSSSF
+2008-09-0106,Electrogaz,Khamiss Bagumaho,,,normal,RSSSF
+2008-09-0106,Electrogaz,Khamiss Bagumaho,,,normal,RSSSF
+2008-09-0106,Electrogaz,Simon Nyamugenda,,,normal,RSSSF
+2008-09-0106,Electrogaz,Hamad Ruzinga,,,normal,RSSSF
+2008-09-0106,Electrogaz,Alphonse Salum,,,normal,RSSSF
+2008-09-0106,Kibuye FC,Pappy Nkunda,,,normal,RSSSF
+2008-09-0107,Police FC (Ruanda),Robert Ujeneza,,,normal,RSSSF
+2008-09-0107,Mukura Victory Sports,Ndayisenga Mbanyi,,,normal,RSSSF
+2008-09-0108,Kiyovu Sports,James Uwimana,,,normal,RSSSF
+2008-09-0115,APR FC,Jean Mugiraneza,,,normal,RSSSF
+2008-09-0115,APR FC,Bokungu Ndjoli,,,normal,RSSSF
+2008-09-0115,APR FC,Elias Uzamukunda,,,normal,RSSSF
+2008-09-0115,Kiyovu Sports,Yussuf Kayihura,,,normal,RSSSF
+2008-09-0116,Mukura Victory Sports,Daddy Birori,,,normal,RSSSF
+2008-09-0116,Mukura Victory Sports,Daddy Birori,,,normal,RSSSF
+2008-09-0117,Marines FC,Bosco Sekamondo,,,normal,RSSSF
+2008-09-0117,Marines FC,Issa Habimana,,,normal,RSSSF
+2008-09-0118,AS Kigali,Atuheire Kispon,,,normal,RSSSF
+2008-09-0118,Amagaju FC,Mubarak Kamanzi,,,normal,RSSSF
+2008-09-0118,Amagaju FC,Crispin Ibyimana,,,normal,RSSSF
+2008-09-0119,Police FC (Ruanda),Origene Munyampundu,,,normal,RSSSF
+2008-09-0119,Police FC (Ruanda),Origene Munyampundu,,,normal,RSSSF
+2008-09-0119,Kibuye FC,Emmanuel Minani,,,normal,RSSSF
+2008-09-0132,APR FC,Kabange Twite,45,,normal,RSSSF
+2008-09-0132,APR FC,Bokota Labama Kamana,77,,normal,RSSSF
+2009-10-0001,AS Kigali,Amin Muzerwa,,,normal,RSSSF
+2009-10-0001,AS Kigali,Amin Muzerwa,,,normal,RSSSF
+2009-10-0002,Amagaju FC,Janvier Bigirimana,,,normal,RSSSF
+2009-10-0002,Amagaju FC,Andre Muganga,,,normal,RSSSF
+2009-10-0002,Etincelles FC,Jeremy Tuyiringire,,,normal,RSSSF
+2009-10-0002,Etincelles FC,Claver Muhire,,,normal,RSSSF
+2009-10-0002,Etincelles FC,Mahmud Ngabonzima,,,normal,RSSSF
+2009-10-0003,Marines FC,Gabriel Mugabo,,,normal,RSSSF
+2009-10-0003,ATRACO FC,Jabir Mutarambirwa,,,normal,RSSSF
+2009-10-0003,ATRACO FC,Johnson Bagoole,,,normal,RSSSF
+2009-10-0004,Police FC (Ruanda),Eric Yirirwahandi,,,normal,RSSSF
+2009-10-0004,Police FC (Ruanda),Abdul Karim Gashugi,,,normal,RSSSF
+2009-10-0004,APR FC,Bokota Kamana,,,normal,RSSSF
+2009-10-0004,APR FC,Bokota Kamana,,,normal,RSSSF
+2009-10-0004,APR FC,Didier Rogboser,,,normal,RSSSF
+2009-10-0005,Kiyovu Sports,Idesbald Nshuti,,,normal,RSSSF
+2009-10-0005,Kiyovu Sports,Fuad Ndayisenga,,,normal,RSSSF
+2009-10-0006,Rayon Sports,Peter Kagabo,,,normal,RSSSF
+2009-10-0007,Mukura Victory Sports,Meddy Kagere,,,normal,RSSSF
+2009-10-0007,Amagaju FC,Bosco Gasana,,,normal,RSSSF
+2009-10-0007,Amagaju FC,Bosco Gasana,,,normal,RSSSF
+2009-10-0007,Amagaju FC,Aman Hussein,,,normal,RSSSF
+2009-10-0009,Etincelles FC,Ibrahim Mburenumwe,,,normal,RSSSF
+2009-10-0010,APR FC,Abbas Rassou,,,normal,RSSSF
+2009-10-0010,APR FC,Bokota Labama,,,normal,RSSSF
+2009-10-0011,ATRACO FC,Johnson Bagoole,,,normal,RSSSF
+2009-10-0011,ATRACO FC,Andre Lomami,,,normal,RSSSF
+2009-10-0011,ATRACO FC,Bercky Bamuma,,,normal,RSSSF
+2009-10-0011,Electrogaz,Isaac Nduwimana,,,normal,RSSSF
+2009-10-0012,Rayon Sports,Pappy Gasana,,,normal,RSSSF
+2009-10-0012,Rayon Sports,Jerome Sina,,,normal,RSSSF
+2009-10-0012,AS Kigali,Geoffrey Kakembo,,,normal,RSSSF
+2009-10-0012,AS Kigali,Emmanuel Ingabire,,,normal,RSSSF
+2009-10-0013,APR FC,Haruna Niyonzima,,,normal,RSSSF
+2009-10-0013,APR FC,Abbas Rassou,,,normal,RSSSF
+2009-10-0013,APR FC,Omar Hitimana,,,normal,RSSSF
+2009-10-0014,Marines FC,Selemani Harelimana,,,normal,RSSSF
+2009-10-0014,Rayon Sports,Peter Kagabo,,,normal,RSSSF
+2009-10-0014,Rayon Sports,Pappy Nkunda,,,normal,RSSSF
+2009-10-0015,Electrogaz,Jimmy Mbaraga,,,normal,RSSSF
+2009-10-0017,Etincelles FC,Ben Kevin,,,normal,RSSSF
+2009-10-0018,Police FC (Ruanda),Roger Kawasi,,,normal,RSSSF
+2009-10-0018,Police FC (Ruanda),Roger Kawasi,,,normal,RSSSF
+2009-10-0018,ATRACO FC,Khamiss Kitagenda,,,normal,RSSSF
+2009-10-0018,ATRACO FC,Khamiss Kitagenda,,,normal,RSSSF
+2009-10-0018,ATRACO FC,Donatien Tuyizere,,,normal,RSSSF
+2009-10-0020,ATRACO FC,Jean Lomami,,,normal,RSSSF
+2009-10-0021,Etincelles FC,Pierre Muhire,,,normal,RSSSF
+2009-10-0021,Police FC (Ruanda),Leandre Sekamana,,,normal,RSSSF
+2009-10-0022,Kiyovu Sports,Eric Serugaba,,,normal,RSSSF
+2009-10-0022,Kiyovu Sports,Joseph Kabagambe,,,normal,RSSSF
+2009-10-0024,Musanze FC,Faustin Habyarimana,,,normal,RSSSF
+2009-10-0024,Musanze FC,Jonathan Mbanze,,,normal,RSSSF
+2009-10-0024,Marines FC,Pappy Kamanzi,,,normal,RSSSF
+2009-10-0025,Mukura Victory Sports,Mudeyi Akite,,,normal,RSSSF
+2009-10-0027,Rayon Sports,Pappy Gasana,,,normal,RSSSF
+2009-10-0027,Etincelles FC,Claver Muhire,,,normal,RSSSF
+2009-10-0027,Etincelles FC,Jean de Dieu Harorimana,,,normal,RSSSF
+2009-10-0028,Amagaju FC,Pablo Nduwimana,,,normal,RSSSF
+2009-10-0028,Amagaju FC,Pablo Nduwimana,,,normal,RSSSF
+2009-10-0028,Amagaju FC,Mubarak Kamanzi,,,normal,RSSSF
+2009-10-0029,Marines FC,Pappy Kamanzi,,,normal,RSSSF
+2009-10-0029,Police FC (Ruanda),Leandre Sekamana,,,normal,RSSSF
+2009-10-0029,Police FC (Ruanda),Jimmy Gatete,,,normal,RSSSF
+2009-10-0029,Police FC (Ruanda),Fabrice Twagizimana,,,normal,RSSSF
+2009-10-0029,Police FC (Ruanda),Roger Kiwasi,,,normal,RSSSF
+2009-10-0030,Electrogaz,Fabrice Manirambona,,,normal,RSSSF
+2009-10-0031,Kiyovu Sports,James Uwimana,,,normal,RSSSF
+2009-10-0032,Police FC (Ruanda),Roger Kiwasi,,,normal,RSSSF
+2009-10-0033,Marines FC,Assuman Ntezimana,,,normal,RSSSF
+2009-10-0033,Etincelles FC,Vicent Manirakiza,,,normal,RSSSF
+2009-10-0033,Etincelles FC,Said Kuradusenge,,,normal,RSSSF
+2009-10-0034,Electrogaz,Patrick Betuel,,,normal,RSSSF
+2009-10-0034,Electrogaz,Jean Claude Habineza,,,normal,RSSSF
+2009-10-0034,Musanze FC,Emmanuel Mpayimana,,,normal,RSSSF
+2009-10-0035,APR FC,Bokota Labama,,,normal,RSSSF
+2009-10-0035,APR FC,Bokota Labama,,,normal,RSSSF
+2009-10-0035,APR FC,Mbuyu Twite,,,normal,RSSSF
+2009-10-0035,APR FC,Mbuyu Twite,,,normal,RSSSF
+2009-10-0035,AS Kigali,Emmanuel Ingabire,,,normal,RSSSF
+2009-10-0036,Rayon Sports,Pappy Gasana,,,normal,RSSSF
+2009-10-0036,Rayon Sports,Peter Kagabo,,,normal,RSSSF
+2009-10-0036,Rayon Sports,Yussuf Ndayishimiye,,,normal,RSSSF
+2009-10-0037,Police FC (Ruanda),Roger Kiwasi,,,normal,RSSSF
+2009-10-0037,Police FC (Ruanda),Jimmy Gatete,,,normal,RSSSF
+2009-10-0037,Police FC (Ruanda),Jimmy Gatete,,,normal,RSSSF
+2009-10-0038,Electrogaz,Patrick Betuel,,,normal,RSSSF
+2009-10-0038,Mukura Victory Sports,Corneil Murwanashyaka,,,normal,RSSSF
+2009-10-0038,Mukura Victory Sports,Meddy Kagere,,,normal,RSSSF
+2009-10-0039,Amagaju FC,Muhamad Ntamuhanga,,,normal,RSSSF
+2009-10-0039,APR FC,Jean Mugiraneza,,,normal,RSSSF
+2009-10-0039,APR FC,Abbas Rassou,,,normal,RSSSF
+2009-10-0040,Etincelles FC,Victoire Manirakiza,,,normal,RSSSF
+2009-10-0040,Etincelles FC,Victoire Manirakiza,,,normal,RSSSF
+2009-10-0040,Musanze FC,Moses Lukyamuzi,,,normal,RSSSF
+2009-10-0041,AS Kigali,Khamiss Mwanaume,,,normal,RSSSF
+2009-10-0041,Marines FC,Pappy Kamanzi,,,normal,RSSSF
+2009-10-0042,ATRACO FC,Jean Lomami,,,normal,RSSSF
+2009-10-0042,ATRACO FC,Dady Birori,,,normal,RSSSF
+2009-10-0042,ATRACO FC,Jean d Amour Uwimana,,,normal,RSSSF
+2009-10-0043,Rayon Sports,Papy Gasana,,,normal,RSSSF
+2009-10-0043,Kiyovu Sports,Idesbard Nshuti,,,normal,RSSSF
+2009-10-0044,Mukura Victory Sports,Yumba Kaite,,,normal,RSSSF
+2009-10-0044,Mukura Victory Sports,Jules Rurangwa,,,normal,RSSSF
+2009-10-0044,Musanze FC,Bernard Mbangukira,,,normal,RSSSF
+2009-10-0045,Police FC (Ruanda),Roger Kiwasi,,,normal,RSSSF
+2009-10-0045,Police FC (Ruanda),Abdul Karim Gashugi,,,normal,RSSSF
+2009-10-0045,Police FC (Ruanda),Fidele Bosanja,,,normal,RSSSF
+2009-10-0045,AS Kigali,Pacifique Mwitenawe,,,normal,RSSSF
+2009-10-0046,Marines FC,Landry Gashema,,,normal,RSSSF
+2009-10-0048,Etincelles FC,Jean de Dieu Harorimana,,,normal,RSSSF
+2009-10-0048,APR FC,Abbas Rassou,,,normal,RSSSF
+2009-10-0048,APR FC,Leon Cedric,,,normal,RSSSF
+2009-10-0049,Police FC (Ruanda),Fabrice Twagirimana,,,normal,RSSSF
+2009-10-0049,Police FC (Ruanda),Pekeyake Tuyisenge,,,normal,RSSSF
+2009-10-0049,Mukura Victory Sports,Kaite Yumba,,,normal,RSSSF
+2009-10-0050,Kiyovu Sports,Idesbard Nshuti,,,normal,RSSSF
+2009-10-0050,Kiyovu Sports,Idesbard Nshuti,,,normal,RSSSF
+2009-10-0050,Kiyovu Sports,Idesbard Nshuti,,,normal,RSSSF
+2009-10-0050,Kiyovu Sports,Fouad Ndayisenga,,,normal,RSSSF
+2009-10-0050,Kiyovu Sports,Papy Nkunda,,,normal,RSSSF
+2009-10-0051,Amagaju FC,Janvier Bigirimana,,,normal,RSSSF
+2009-10-0051,Amagaju FC,Andre Muganga,,,normal,RSSSF
+2009-10-0051,Electrogaz,Nasser Irakoze,,,normal,RSSSF
+2009-10-0051,Electrogaz,Jimmy Mbaraga,,,normal,RSSSF
+2009-10-0052,Etincelles FC,Hardy Habimana,,,normal,RSSSF
+2009-10-0052,AS Kigali,Louis Nshimiyimana,,,normal,RSSSF
+2009-10-0053,Rayon Sports,Peter Kagabo,,,normal,RSSSF
+2009-10-0054,APR FC,Emmanuel Sebanani,,,normal,RSSSF
+2009-10-0054,ATRACO FC,Jean Lomami,,,normal,RSSSF
+2009-10-0055,Electrogaz,Jimmy Mbaraga,,,normal,RSSSF
+2009-10-0055,Police FC (Ruanda),Roger Tchouassi,,,normal,RSSSF
+2009-10-0056,AS Kigali,Godffrey Kakembo,,,normal,RSSSF
+2009-10-0056,Kiyovu Sports,Papy Nkunda,,,normal,RSSSF
+2009-10-0056,Kiyovu Sports,Bonaventure Hategekimana,,,normal,RSSSF
+2009-10-0056,Kiyovu Sports,Tumaine Ntamuhanga,,,normal,RSSSF
+2009-10-0057,Mukura Victory Sports,Hussein Sibomana,,,normal,RSSSF
+2009-10-0057,Marines FC,Sulaiman Harerimana,,,normal,RSSSF
+2009-10-0057,Marines FC,Papy Kamanzi,,,normal,RSSSF
+2009-10-0058,Rayon Sports,Yussuf Ndayishimiye,,,normal,RSSSF
+2009-10-0058,Rayon Sports,Papy Gasana,,,normal,RSSSF
+2009-10-0059,Etincelles FC,Victoire Manirakiza,,,normal,RSSSF
+2009-10-0060,APR FC,Bogota Labama,,,normal,RSSSF
+2009-10-0060,APR FC,Bogota Labama,,,normal,RSSSF
+2009-10-0060,APR FC,Emmanuel Sebanani,,,normal,RSSSF
+2009-10-0060,Musanze FC,Bertin Mbangukira,,,normal,RSSSF
+2009-10-0061,ATRACO FC,Jabir Mutarambwirwa,,,normal,RSSSF
+2009-10-0061,ATRACO FC,Jean Lomami,,,normal,RSSSF
+2009-10-0062,Musanze FC,Moses Lukyamuzi,,,normal,RSSSF
+2009-10-0063,Electrogaz,Alphonse Salumu,,,normal,RSSSF
+2009-10-0063,Etincelles FC,Jean de Dieu Harorimana,,,normal,RSSSF
+2009-10-0064,Marines FC,Philip Kalala,,,normal,RSSSF
+2009-10-0064,Marines FC,Philip Kalala,,,normal,RSSSF
+2009-10-0064,Amagaju FC,Jean de Dieu Hakizimana,,,normal,RSSSF
+2009-10-0065,Kiyovu Sports,Jacques Tuyisenge,,,normal,RSSSF
+2009-10-0066,APR FC,Bogota Labama,,,normal,RSSSF
+2009-10-0066,APR FC,Bogota Labama,,,normal,RSSSF
+2009-10-0066,Rayon Sports,Jerome Sina,,,normal,RSSSF
+2009-10-0066,Rayon Sports,Jerome Sina,,,normal,RSSSF
+2009-10-0067,AS Kigali,Oscar Munyaneza,,,normal,RSSSF
+2009-10-0068,Etincelles FC,Jean de Dieu Harorimana,,,normal,RSSSF
+2009-10-0069,ATRACO FC,Ismail Habumugisha,,,normal,RSSSF
+2009-10-0070,Kiyovu Sports,Eric Serugaba,,,normal,RSSSF
+2009-10-0071,Rayon Sports,Aimable Rucogoza,,,normal,RSSSF
+2009-10-0071,Rayon Sports,Abuba Sibomana,,,normal,RSSSF
+2009-10-0071,Electrogaz,Alphonse Salumu,,,normal,RSSSF
+2009-10-0073,Amagaju FC,Pablo Nduwimana,,,normal,RSSSF
+2009-10-0073,Mukura Victory Sports,Yumba Kaite,,,normal,RSSSF
+2009-10-0074,Police FC (Ruanda),Roger Tchouassi,,,normal,RSSSF
+2009-10-0074,Police FC (Ruanda),Roger Tchouassi,,,normal,RSSSF
+2009-10-0074,Police FC (Ruanda),Leandre Sekamana,,,normal,RSSSF
+2009-10-0074,Police FC (Ruanda),Fidele Bosanja,,,normal,RSSSF
+2009-10-0074,Musanze FC,Theogene Bimenyimana,,,normal,RSSSF
+2009-10-0074,Musanze FC,Faustin Habyarimana,,,normal,RSSSF
+2009-10-0075,Marines FC,Papy Kamanzi,,,normal,RSSSF
+2009-10-0075,APR FC,Jean Mugiraneza,,,normal,RSSSF
+2009-10-0075,APR FC,Bokota Labama,,,normal,RSSSF
+2009-10-0075,APR FC,Victor Nyirenda,,,normal,RSSSF
+2009-10-0078,Electrogaz,Khamiss Bagumaho,,,normal,RSSSF
+2009-10-0078,ATRACO FC,Dady Birori,,,normal,RSSSF
+2009-10-0078,ATRACO FC,Andre Lomami,,,normal,RSSSF
+2009-10-0078,ATRACO FC,Sebarinda,,,normal,RSSSF
+2009-10-0078,ATRACO FC,Jean Lomami,,,normal,RSSSF
+2009-10-0079,APR FC,Albert Ngabo,,,normal,RSSSF
+2009-10-0079,APR FC,Didier Logbo,,,normal,RSSSF
+2009-10-0080,Musanze FC,Adolphe Hakundukize,,,normal,RSSSF
+2009-10-0080,Amagaju FC,Wayi Watume,,,normal,RSSSF
+2009-10-0081,Electrogaz,Isaac Ndikumana,,,normal,RSSSF
+2009-10-0081,AS Kigali,Geoffrey Kakembo,,,normal,RSSSF
+2009-10-0082,Rayon Sports,Peter Kagabo,,,normal,RSSSF
+2009-10-0082,Rayon Sports,Peter Kagabo,,,normal,RSSSF
+2009-10-0082,Rayon Sports,Eric Habimana,,,normal,RSSSF
+2009-10-0083,Mukura Victory Sports,Hussein Sibomana,,,normal,RSSSF
+2009-10-0086,Rayon Sports,Aimable Rucogoza,,,normal,RSSSF
+2009-10-0087,Police FC (Ruanda),Abdul Karim Gashugi,,,normal,RSSSF
+2009-10-0087,Etincelles FC,Jean de Dieu Harorimana,,,normal,RSSSF
+2009-10-0109,APR FC,Victor Nyirenda,,,normal,RSSSF
+2010-11-0014,Police FC (Ruanda),Meddie Kagere,85,,normal,RSSSF
+2010-11-0014,Rayon Sports,Jerome Sina,70,,normal,RSSSF
+2010-11-0019,APR FC,Abbas Rassou,37,,normal,RSSSF
+2010-11-0019,APR FC,Kabange Twite,76,,normal,RSSSF
+2010-11-0019,Kiyovu Sports,Dady Birori,40,,normal,RSSSF
+2018-19-0001,APR FC,Muhadjiri Hakizimana,6,,normal,RSSSF
+2018-19-0001,APR FC,Dominique Savio Nshuti,12,,normal,RSSSF
+2018-19-0002,Rayon Sports,Caleb Bimenyimana,9,,normal,RSSSF
+2018-19-0005,Kiyovu Sports,Alex Ngirimana,,,normal,RSSSF
+2018-19-0005,Kiyovu Sports,Innocent Habyarimana,,,normal,RSSSF
+2018-19-0006,AS Muhanga,Yannick Bizimana,75,,normal,RSSSF
+2018-19-0006,AS Muhanga,Aimé Ntirushwa,81,,normal,RSSSF
+2018-19-0006,Police FC (Ruanda),Eric Ngendahimana,45,,normal,RSSSF
+2018-19-0007,AS Kigali,Jean Claude Ndarusanze,,,normal,RSSSF
+2018-19-0007,Musanze FC,Japhet Imurora,,,normal,RSSSF
+2022-23-0001,AS Kigali,Hussein Shaban,,,normal,RSSSF
+2022-23-0001,AS Kigali,Hussein Shaban,,,normal,RSSSF
+2022-23-0002,Espoir FC de Rusizi,Samson Irokan,,,normal,RSSSF
+2022-23-0005,Bugesera FC,Théophile Nyandwi,55,,normal,RSSSF
+2022-23-0005,Kiyovu Sports,Bienvenue Mugenzi,9,,normal,RSSSF
+2022-23-0005,Kiyovu Sports,Felicien Hakizimana,34,,normal,RSSSF
+2022-23-0005,Kiyovu Sports,Muzamiru Mutyaba,72,,normal,RSSSF
+2022-23-0006,Gasogi United,Guy Herve Ngono,88,,penalti,RSSSF
+2022-23-0007,Gorilla FC,Victor Murdah,33,,normal,RSSSF
+2022-23-0008,Rayon Sports,Mbirizi Eric,26,,normal,RSSSF
+2022-23-0008,Rayon Sports,Mucyo Didier Junior,89,,normal,RSSSF
+2022-23-0008,Rutsiro FC,Mumbere Malekidogo,55,,normal,RSSSF
+2022-23-0019,Rayon Sports,Esenu Musa,44,,normal,RSSSF
+2022-23-0019,Rayon Sports,Paul Were,53,,normal,RSSSF
+2022-23-0056,Rayon Sports,Léandre Essomba Onana,28,,penalti,RSSSF
+2022-23-0078,AS Kigali,Hussein Tchabalala Shaban,12,,normal,RSSSF
+2022-23-0078,AS Kigali,Hussein Tchabalala Shaban,23,,normal,RSSSF
+2022-23-0078,AS Kigali,Fabrice Mugheni Kakule,56,,normal,RSSSF
+2022-23-0078,AS Kigali,Haruna Niyonzima,86,,normal,RSSSF
+2022-23-0080,APR FC,"Bonheur ""Casemiro"" Mugisha",12,,normal,RSSSF
+2022-23-0080,APR FC,Lague Byiringiro,23,,normal,RSSSF
+2022-23-0080,Kiyovu Sports,Bienvenue Mugenzi,52,,normal,RSSSF
+2022-23-0080,Kiyovu Sports,Bienvenue Mugenzi,85,,normal,RSSSF
+2022-23-0086,Musanze FC,Peter Agblevor,84,,normal,RSSSF
+2022-23-0086,Musanze FC,Namanda Wafura,87,,normal,RSSSF
+2022-23-0088,AS Kigali,Jacques Tuyisenge,16,,normal,RSSSF
+2022-23-0089,Mukura Victory Sports,Patrick Murenzi,,,normal,RSSSF
+2022-23-0089,Mukura Victory Sports,Abubakar Gibrin Akuki,,,normal,RSSSF
+2022-23-0089,Mukura Victory Sports,Cedric Kubwimana,,,normal,RSSSF
+2022-23-0089,Mukura Victory Sports,Ashraf Kamanzi,,,normal,RSSSF
+2022-23-0089,Mukura Victory Sports,Innocent Ndizeye,,,normal,RSSSF
+2022-23-0089,Mukura Victory Sports,Elie Iradukunda,,,normal,RSSSF
+2022-23-0091,AS Kigali,Fabrice Kakule Mugheni,27,,normal,RSSSF
+2022-23-0091,AS Kigali,Koné,59,,normal,RSSSF
+2022-23-0091,AS Kigali,Hussein Tchabalala Shaban,70,,normal,RSSSF
+2022-23-0091,AS Kigali,Hussein Tchabalala Shaban,84,,normal,RSSSF
+2022-23-0091,Kiyovu Sports,Erissa Ssekisambu,6,,normal,RSSSF
+2022-23-0091,Kiyovu Sports,Thierry Ndayishimiye,10,,normal,RSSSF
+2022-23-0092,Sunrise FC (Ruanda),Kawunga,5,,normal,RSSSF
+2022-23-0092,Sunrise FC (Ruanda),Mubiru,57,,normal,RSSSF
+2022-23-0093,Police FC (Ruanda),Eric Nsabimana,27,,normal,RSSSF
+2022-23-0093,Police FC (Ruanda),Patrick Sibomana,75,,normal,RSSSF
+2022-23-0094,Etincelles FC,Moro Sumaila,45,,normal,RSSSF
+2022-23-0095,Musanze FC,Wafula Luke Namanda,13,,normal,RSSSF
+2022-23-0095,Musanze FC,Ben Ocen,21,,normal,RSSSF
+2022-23-0095,Musanze FC,Eric Kanza Angua,41,,normal,RSSSF
+2022-23-0095,Muhazi United,Benson Muhindo,31,,normal,RSSSF
+2022-23-0096,Rayon Sports,Essomba Onana Leandre,45,,normal,RSSSF
+2022-23-0104,APR FC,Niyibizi Ramathan,42,,normal,RSSSF
+2022-23-0104,APR FC,Niyibizi Ramathan,66,,normal,RSSSF
+2022-23-0110,APR FC,Bizimana Yannick,72,,normal,RSSSF
+2022-23-0113,Sunrise FC (Ruanda),Babuwa Samson,59,,normal,RSSSF
+2022-23-0113,Sunrise FC (Ruanda),Mubilu Yafesi,70,,normal,RSSSF
+2022-23-0113,AS Kigali,Jacques Tuyisenge,88,,normal,RSSSF
+2022-23-0118,Etincelles FC,Suleiman Moro,71,,normal,RSSSF
+2022-23-0118,APR FC,Bizimana Yannick,27,,normal,RSSSF
+2022-23-0120,Gasogi United,Christian Malipangou,,,normal,RSSSF
+2022-23-0123,AS Kigali,Felix Kone Lottin,27,,normal,RSSSF
+2022-23-0123,AS Kigali,Moise Nyarugabo,84,,normal,RSSSF
+2022-23-0123,AS Kigali,Moise Nyarugabo,94,,normal,RSSSF
+2022-23-0152,Rayon Sports,Bizimana Yannick,72,,normal,RSSSF
+2022-23-0155,Gorilla FC,Onesme Twizerimana,,,normal,RSSSF
+2022-23-0155,Gorilla FC,Onesme Twizerimana,,,normal,RSSSF
+2022-23-0159,Police FC (Ruanda),Danny Usengimana,13,,normal,RSSSF
+2022-23-0159,Police FC (Ruanda),Didier Mugisha,45,,normal,RSSSF
+2022-23-0159,Police FC (Ruanda),Didier Mugisha,63,,normal,RSSSF
+2022-23-0159,Police FC (Ruanda),Muhadjiri Hakizimana,80,,normal,RSSSF
+2022-23-0160,APR FC,Innocent Nshuti,3,,normal,RSSSF
+2022-23-0160,APR FC,Yannick Bizimana,34,,normal,RSSSF
+2022-23-0160,APR FC,Gilbert Mugisha,64,,normal,RSSSF
+2022-23-0160,APR FC,Christian Ishimwe,80,,normal,RSSSF
+2022-23-0160,Etincelles FC,Hussein Nsabimana,45,,normal,RSSSF
+2022-23-0160,Etincelles FC,Abdul Muniru,61,,normal,RSSSF
+2022-23-0162,Rayon Sports,Joachim Ojera,,,normal,RSSSF
+2022-23-0162,Rayon Sports,Musa Essenu,,,normal,RSSSF
+2022-23-0163,Gorilla FC,Onesme Twizerimana,,,normal,RSSSF
+2022-23-0165,Mukura Victory Sports,Zubel Hakizimana,49,,normal,RSSSF
+2022-23-0165,Mukura Victory Sports,Robert Mukogotya,67,,normal,RSSSF
+2022-23-0165,Gasogi United,Abdul Aziz Harerimana,77,,normal,RSSSF
+2022-23-0166,Marines FC,Olivier Usabimana,,,normal,RSSSF
+2022-23-0166,Marines FC,Thaiba Mbonyumwami,,,normal,RSSSF
+2022-23-0166,Marines FC,Olivier Dushimiyimana,47,,normal,RSSSF
+2022-23-0166,Marines FC,Arthur Gitego,70,,normal,RSSSF
+2022-23-0167,Police FC (Ruanda),Dany Usengimana,2,,normal,RSSSF
+2022-23-0167,Police FC (Ruanda),Didier Mugisha,15,,normal,RSSSF
+2022-23-0167,Sunrise FC (Ruanda),Samson Babuwa,53,,normal,RSSSF
+2022-23-0168,APR FC,Gilbert Mugisha,,,normal,RSSSF
+2022-23-0168,APR FC,Gilbert Mugisha,,,normal,RSSSF
+2022-23-0168,APR FC,Yannick Bizimana,,,normal,RSSSF
+2022-23-0170,Muhazi United,Cédric Lisele Lisombo,44,,normal,RSSSF
+2022-23-0170,Muhazi United,Cédric Lisele Lisombo,77,,normal,RSSSF
+2022-23-0171,Police FC (Ruanda),Danny Usengimana,45,,normal,RSSSF
+2022-23-0171,Kiyovu Sports,Riyaad Norodien,2,,normal,RSSSF
+2022-23-0171,Kiyovu Sports,Bienvenu Mugenzi,87,,normal,RSSSF
+2022-23-0172,APR FC,Bosco Ruboneka,9,,normal,RSSSF
+2022-23-0172,APR FC,Omborenga Fitina,32,,normal,RSSSF
+2022-23-0172,APR FC,Yannick Bizimana,40,,normal,RSSSF
+2022-23-0172,APR FC,Yannick Bizimana,47,,normal,RSSSF
+2022-23-0172,APR FC,Ramadhan Niyibizi,48,,normal,RSSSF
+2022-23-0172,APR FC,Innocent Nshuti,55,,penalti,RSSSF
+2022-23-0172,Rutsiro FC,Jean Claude Nizeyimana,51,,normal,RSSSF
+2022-23-0173,Mukura Victory Sports,Hakizimana Zubel,14,,normal,RSSSF
+2022-23-0174,Espoir FC de Rusizi,Karim Nkoto,45,,normal,RSSSF
+2022-23-0175,Rayon Sports,Joackim Ojera,44,,normal,RSSSF
+2022-23-0175,Rayon Sports,Leandre Onana,80,,normal,RSSSF
+2022-23-0176,Gasogi United,Theodore Malipangu,,,normal,RSSSF
+2022-23-0176,Musanze FC,Arafat Tuyisenge,,,normal,RSSSF
+2022-23-0176,Musanze FC,Patrick Ntijyinama,,,normal,RSSSF
+2022-23-0177,Rutsiro FC,Jean Claude Nizeyimana,20,,normal,RSSSF
+2022-23-0177,Rutsiro FC,Jean Claude Nizeyimana,46,,normal,RSSSF
+2022-23-0177,Rutsiro FC,Jean Claude Nizeyimana,62,,normal,RSSSF
+2022-23-0177,Rutsiro FC,Jules Watanga Shukulu,53,,normal,RSSSF
+2022-23-0182,Musanze FC,Patrick Ntijyinama,94,,penalti,RSSSF
+2022-23-0183,Etincelles FC,Hussein Ciza,49,,normal,RSSSF
+2022-23-0183,Kiyovu Sports,Fred Muhozi,26,,normal,RSSSF
+2022-23-0183,Kiyovu Sports,Bertrand Iradukunda,85,,normal,RSSSF
+2022-23-0184,AS Kigali,Lawrence Juma,68,,normal,RSSSF
+2022-23-0184,Rayon Sports,Ojera Joachim,22,,normal,RSSSF
+2022-23-0190,Espoir FC de Rusizi,Tressor Kwizera,17,,normal,RSSSF
+2022-23-0190,Kiyovu Sports,Erisa Ssekisambu,26,,normal,RSSSF
+2022-23-0190,Kiyovu Sports,Bertrand Iradukunda,38,,normal,RSSSF
+2022-23-0191,Etincelles FC,Gedeon Bendeka,,,normal,RSSSF
+2022-23-0191,Etincelles FC,Sadjat Niyonkuru,,,normal,RSSSF
+2022-23-0191,Etincelles FC,Izabayo Daniel,,,normal,RSSSF
+2022-23-0191,Etincelles FC,Justin Kipasa,,,normal,RSSSF
+2022-23-0191,Etincelles FC,Djabil Ishimwe,,,normal,RSSSF
+2022-23-0191,Gasogi United,Prosper Rugangazi,,,normal,RSSSF
+2022-23-0192,APR FC,Anicet Ishimwe,69,,normal,RSSSF
+2022-23-0192,APR FC,Aime Placide,95,,normal,RSSSF
+2022-23-0192,Bugesera FC,Mucyo Derrick,37,,normal,RSSSF
+2022-23-0195,Kiyovu Sports,Erisa Ssekisambu,67,,normal,RSSSF
+2022-23-0197,Marines FC,Arthur Gitego,84,,normal,RSSSF
+2022-23-0198,Police FC (Ruanda),Didier Mugisha,3,,normal,RSSSF
+2022-23-0199,Espoir FC de Rusizi,Sharif Yusuf Saaka,45,,normal,RSSSF
+2022-23-0200,Rayon Sports,Willy Leandre Onana,32,,normal,RSSSF
+2022-23-0200,Rayon Sports,Musa Essenu,63,,normal,RSSSF
+2022-23-0201,Police FC (Ruanda),Didier Mugisha,32,,normal,RSSSF
+2022-23-0201,Police FC (Ruanda),Dominique Savio Nshuti,38,,normal,RSSSF
+2022-23-0201,APR FC,Fiston Ishimwe,42,,normal,RSSSF
+2022-23-0208,Bugesera FC,Eric Nshimiyimana,87,,normal,RSSSF
+2022-23-0208,Gasogi United,Theodor Malipangou,20,,normal,RSSSF
+2022-23-0214,Sunrise FC (Ruanda),Pius Wangi,11,,normal,RSSSF
+2022-23-0214,Sunrise FC (Ruanda),Samson Babuwa,55,,normal,RSSSF
+2022-23-0214,Sunrise FC (Ruanda),Yafesi Mubiru,62,,normal,RSSSF
+2022-23-0214,Musanze FC,Yasser Arafat Tuyisenge,,,normal,RSSSF
+2022-23-0215,Marines FC,Thaiba Mbonyumwami,,,normal,RSSSF
+2022-23-0215,Marines FC,Olivier Usabimana,,,normal,RSSSF
+2022-23-0217,Espoir FC de Rusizi,Yussuf Saaka,91,,normal,RSSSF
+2022-23-0217,Rayon Sports,Arsene Tuyisenge,3,,normal,RSSSF
+2022-23-0217,Rayon Sports,Leandre Onana,53,,penalti,RSSSF
+2022-23-0223,Kiyovu Sports,"Ismail ""Pitchou"" Nshimirimana",1,,normal,RSSSF
+2022-23-0224,APR FC,Yannick Bizimana,,,normal,RSSSF
+2022-23-0224,APR FC,Alain Kwitonda,,,normal,RSSSF
+2022-23-0224,Espoir FC de Rusizi,Joseph Janjali,,,normal,RSSSF
+2022-23-0225,Rayon Sports,Musa Esenu,9,,normal,RSSSF
+2022-23-0225,Gorilla FC,Simeon Iradukunda,32,,normal,RSSSF
+2022-23-0225,Gorilla FC,Simeon Iradukunda,58,,normal,RSSSF
+2022-23-0225,Gorilla FC,Onesme Twizerimana,38,,normal,RSSSF
+2023-24-0002,Etoile de l'Est de Ngoma,Sunday Inemesit,,,normal,RSSSF
+2023-24-0002,Musanze FC,Peter Agblevor,,,normal,RSSSF
+2023-24-0002,Musanze FC,Peter Agblevor,,,normal,RSSSF
+2023-24-0002,Musanze FC,Mathaba Lethabo,,,normal,RSSSF
+2023-24-0002,Musanze FC,Pacifique Tuyishime,,,normal,RSSSF
+2023-24-0003,Amagaju FC,Abdul Rukundo,1,,normal,RSSSF
+2023-24-0003,Mukura Victory Sports,Cedric Kubwimana,67,,normal,RSSSF
+2023-24-0004,Etincelles FC,Ibrahim Niyosenga,41,,normal,RSSSF
+2023-24-0004,Gorilla FC,Johnson Adeaga,10,,penalti,RSSSF
+2023-24-0005,Police FC (Ruanda),Abedi Bigirimana,76,,normal,RSSSF
+2023-24-0005,Police FC (Ruanda),Didier Mugisha,81,,normal,RSSSF
+2023-24-0008,Marines FC,Olivier Usabimana,62,,normal,RSSSF
+2023-24-0008,Marines FC,Arthur Gitego,89,,normal,RSSSF
+2023-24-0008,APR FC,Victor Mbaoma,12,,normal,RSSSF
+2023-24-0008,APR FC,Innocent Nshuti,69,,normal,RSSSF
+2023-24-0010,Musanze FC,Peter Agblevor,76,,normal,RSSSF
+2023-24-0011,Kiyovu Sports,Richard Kirongozi,3,,normal,RSSSF
+2023-24-0011,Kiyovu Sports,Fred Muhozi,53,,normal,RSSSF
+2023-24-0012,Sunrise FC (Ruanda),Vincent Habamahoro,85,,normal,RSSSF
+2023-24-0013,Mukura Victory Sports,Cedric Kubwimana,58,,penalti,RSSSF
+2023-24-0016,APR FC,Sharaf Shaiboub,39,,normal,RSSSF
+2023-24-0017,Rayon Sports,Prince Rudasingwa,88,,normal,RSSSF
+2023-24-0017,Amagaju FC,Rahman Rukundo,28,,normal,RSSSF
+2023-24-0018,Bugesera FC,Vincent Adams,,,normal,RSSSF
+2023-24-0018,Bugesera FC,Ani Elijah,,,normal,RSSSF
+2023-24-0018,Bugesera FC,Olivier Dushimimana,,,normal,RSSSF
+2023-24-0018,Bugesera FC,Eric Ndizeye,,,contra,RSSSF
+2023-24-0020,AS Kigali,Felix Kone,75,,normal,RSSSF
+2023-24-0020,Gasogi United,Maxwell Djoumekou,68,,normal,RSSSF
+2023-24-0020,Gasogi United,Akbar Muderi,77,,normal,RSSSF
+2023-24-0022,Marines FC,Ismael Gikamba,,,normal,RSSSF
+2023-24-0023,Police FC (Ruanda),Didier Mugisha,58,,normal,RSSSF
+2023-24-0023,Mukura Victory Sports,Cedrick Kubwimana,86,,normal,RSSSF
+2023-24-0025,Gasogi United,Theodor Malipangou,64,,penalti,RSSSF
+2023-24-0025,Kiyovu Sports,Yves Mugunga,55,,normal,RSSSF
+2023-24-0045,Police FC (Ruanda),Didier Mugisha,25,,penalti,RSSSF
+2023-24-0045,Police FC (Ruanda),Muhadjiri Hakizimana,32,,normal,RSSSF
+2023-24-0045,Muhazi United,Dikoume Marcel,42,,normal,RSSSF
+2023-24-0049,APR FC,Victor Mbaoma,94,,normal,RSSSF
+2023-24-0051,Etincelles FC,Ciza Hussein,93,,normal,RSSSF
+2023-24-0053,Kiyovu Sports,Yves Mugunga,28,,normal,RSSSF
+2023-24-0053,Kiyovu Sports,Brian Kalumba,75,,normal,RSSSF
+2023-24-0053,Marines FC,Taiba Mbonyumwami,85,,normal,RSSSF
+2023-24-0054,Police FC (Ruanda),Abedi Bigirimana,94,,normal,RSSSF
+2023-24-0055,Musanze FC,Peter Agblevor,51,,normal,RSSSF
+2023-24-0056,Muhazi United,Siaca Conte,38,,normal,RSSSF
+2023-24-0113,AS Kigali,Erisa Ssekisambu,17,,normal,RSSSF
+2023-24-0113,AS Kigali,Erisa Ssekisambu,23,,normal,RSSSF
+2023-24-0113,Rayon Sports,Kevin Muhire,,,normal,RSSSF
+2023-24-0120,Rayon Sports,Eric Ngendahimana,87,,normal,RSSSF
+2023-24-0120,Kiyovu Sports,Chérif Bayo,11,,normal,RSSSF
+2023-24-0146,AS Kigali,Hussein Shabani,21,,normal,RSSSF
+2023-24-0151,Police FC (Ruanda),Aman Rutayisire,45,,normal,RSSSF
+2023-24-0151,Etincelles FC,Peter Agblevor,,,normal,RSSSF
+2023-24-0161,Rayon Sports,Vincent Masham,52,,normal,RSSSF
+2023-24-0161,Rayon Sports,Janvier Kwizera,87,,normal,RSSSF
+2023-24-0161,Police FC (Ruanda),Bosco Kayitaba,55,,normal,RSSSF
+2023-24-0190,APR FC,Clement Niyigena,4,,normal,RSSSF
+2023-24-0190,APR FC,Niyibizi Ramadhan,79,,normal,RSSSF
+2023-24-0198,Rayon Sports,Eric Ngendahimana,64,,normal,RSSSF

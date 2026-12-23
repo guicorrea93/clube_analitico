@@ -41,7 +41,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | 843f3d65 | 0 | [gam-1](gam-1.md) |
 | Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | f670e0d5 | 0 | [eqg-1](eqg-1.md) |
 | Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | f47535e8 | 0 | [mad-1](mad-1.md) |
-| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | — | 0 | [gnb-1](gnb-1.md) |
+| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | 9530c322 | 0 | [gnb-1](gnb-1.md) |
+| Campeonato Ruandês | 47 (1969–2025/26) | 22 | 4239 | 615 | 0 | 46 | 20 / 0 | não | — | 0 | [rwa-1](rwa-1.md) |
 
 ## Pendências de todas as competições
 
@@ -233,6 +234,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **gnb-1:** Decisões do Guilherme (23/12, opção A em todas): a era colonial (1960 a 1972) fica fora. 1977/78 fica sem campeão (anulada) e 1978/79 com o Benfica (a Wikipédia en e a pt trocam os dois anos). 2011/12 entra sem campeão, com os 5 jogos; 1998 só com o campeão; 1995 com o topo da tabela da interrupção; 1996 numa edição só. Os jogos dos clubes excluídos (1993/94, 2003/04, 2010/11) saem da tabela. Fora também o play-off de acesso de 2014.
 - **gnb-1:** Jogos sem os gols: 121 só com o vencedor ("bt", "lt") e 33 empates sem placar ("drw"). Por causa deles, as tabelas de 1977/78 e 1987/88 só fecham em vitórias, empates e derrotas. Em 1979/80 faltam dois jogos que a página não traz. 1981/82, 1985/86 e 2000 têm diferenças pequenas de gols, sem terceira fonte. As 5 derrotas dadas aos dois clubes entram sem placar, e as tabelas contam 0-3 para cada um.
 - **gnb-1:** O ogol só tem os jogos de 2014/15, de 2016/17 a 2018/19, de 2020/21 a 2022/23 e de 2025/26 (2019/20, 2023/24 e 2024/25 sem jogos). Quase não há autores de gol (51) e não há nenhum cartão. Artilheiros só em 5 anos (os de duas fontes, RSSSF e Wikipédia en).
+- **rwa-1:** 1969 a 1999 só com o campeão (a RSSSF não tem página desses anos, menos o texto de 1975 e os três primeiros de 1980); o vice só em 1989/90 e 1993 (a final da lista) e em 1992, 1998 e 1999 (a NB da lista). 2000 e 2001 só com o topo da tabela; 2001 a 2005 com parte dos jogos (2005: 151 de 182 com placar); 2011/12 só com a tabela final. Fonte que resolveria: o arquivo da FERWAFA ou a imprensa de Kigali (The New Times, Imvaho Nshya).
+- **rwa-1:** Decisões do Guilherme (23/12, opção A em todas): 2025/26 com o Al-Hilal e o Al-Merreikh (convidados do Sudão) na tabela, o Al-Hilal em 1º sem situação e o APR campeão; 1989/90 (Kiyovu) separado de 1989, sem jogos; 1968 fora; 2020/21 só com a temporada refeita (sem os 16 jogos de dezembro de 2020); 2019/20 com a tabela da 23ª rodada; 1969 a 1999 só com o campeão; 2005 com a "Reported Final Table".
+- **rwa-1:** 2 pontos por vitória até 1993 (só a tabela de 1980 confirma) e 3 de 1994/95 em diante. 2005: a soma dos jogos fecha com a tabela "based on known results" menos um gol contra do Kigali City, do Renaissance e do Mukungwa. A Wikipédia en dá o Al-Hilal campeão em 2025/26 e põe o Kiyovu em 1968, 1970 e 1973; o fr, o pt e o ogol dão 1989/90 não disputado.
+- **rwa-1:** Artilheiros com duas fontes em 6 anos (COD1-009; 2001 e 2008/09 ficam de fora: a RSSSF é a contagem do meio da temporada); autores dos gols só de 2006/07 a 2010/11 e em algumas rodadas de 2018/19, 2022/23 e 2023/24; cartões, nenhum.
+- **rwa-1:** Identidade a conferir: Gicumbi FC = Zèbres de Byumba; Muhazi United = Rwamagana City; Umurabyo = Nyamata (o Bugesera de 2006; o Bugesera FC de 2015/16 separado); Gorilla FC = SEC Academy; Mukungwa FC = o "Muhungwa" da lista. Separados: Panthères Noires x APR, Les Citadins x Kigali City FC x AS Kigali, Mukungwa x Musanze, Flash FC x AS Muhanga. O ogol chama o Muhazi United de "Rwamagana City FC" em 2023/24 e 2024/25, tem datas erradas em 2017/18 e 2018/19 e troca o mando em 1 jogo de 2014/15.
 
 ## Próximas competições
 

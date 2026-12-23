@@ -2454,3 +2454,25 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Guiné-Bissau (GNB).
+
+## Recado de fim de coleta — rwa-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `rwa-1` (Campeonato Ruandês), 47 edições de 1969 a 2025/26, todas com campeão (os anos com campeão conhecido da lista da RSSSF); 4.239 jogos (todos da RSSSF; 28 só com o vencedor, 17 decididos fora de campo, 16 abandonados ou suspensos, 10 empates sem placar); 9.270 gols, 615 com autor; 0 cartões; 46 clubes, 44 novos (o Al-Hilal de Omdurman e o Al-Merreikh, convidados do Sudão em 2025/26, já estão no banco pela `sdn-1`); artilheiros em 6 anos (os de duas fontes, como no COD1-009). Fontes: RSSSF (lista de campeões, com o vice só em 1989/90, 1993 e na NB de 1992, 1998 e 1999; as páginas de temporada: o topo da tabela em 1980, 2000 e 2001, parte dos jogos de 2001 a 2005, a temporada inteira de 2006 em diante, menos a 2011/12, só com a tabela), ogol (Liga Ruanda: 2.131 dos 2.135 jogos de 2014/15 e de 2017/18 a 2025/26 casados, para conferir), Wikipédia (a lista de campeões do artigo fr e, para 1989/90, a do en; a lista de artilheiros do en; artigos de temporada do en como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Ruanda (rwa-1): 47 edições, 4.239 jogos`).
+3. **Teste de carga:** `rwa-1: 47 edições, 4239 jogos, 44 clubes novos -> OK` (numa cópia do banco de 16/12, com `coleta/comum-africa/testar_carga.py`).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `rwa-1`; **país novo: RWA (Ruanda, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas** como os rótulos da lista: ano civil em 1969, 1971, 1975, 1980, 1981, de 1983 a 1989, 1992, 1993 e de 1996 a 2006; duas metades em 1989/90, 1994/95 e de 2006/07 a 2025/26; **1989 e 1989/90 são edições diferentes**; não há edição de 1970, 1972 a 1974, 1976 a 1979, 1982, 1990-91 nem 1994;
+   - **2 pontos por vitória até 1993**, 3 de 1994/95 em diante;
+   - **22 edições sem jogos**: 14 só com o campeão, 5 com o campeão e o vice, 1980 e 2000 com o topo da tabela (classificação incompleta) e 2011/12 só com a tabela final; **2001 a 2005 com jogos incompletos** (classificação incompleta da página de 2001 a 2004; 2005 pela "Reported Final Table");
+   - **2025/26**: o Al-Hilal de Omdurman e o Al-Merreikh (país SDN, os mesmos clubes da `sdn-1` e da `mtn-1`) ficam na tabela, o Al-Hilal em 1º, **sem situação**; campeão o APR FC (2º), vice o Rayon Sports (4º); 33 jogos dos dois sem rodada ("Additional Matches (outside of round schedule)");
+   - **2020/21**: só a temporada refeita: 4 grupos de 4 + o play-off do título (1º ao 8º) e o do rebaixamento (9º ao 16º, fase "Grupo do rebaixamento");
+   - **2019/20**: parada na 23ª rodada (Covid-19), APR campeão pela tabela.
+5. **Decisões tomadas:** escopo e as sete decisões do Guilherme (23/12, opção A em todas): 2025/26 com os convidados e o APR campeão; 1989/90 separado, sem jogos; 1968 fora; 2020/21 sem os 16 jogos de dezembro de 2020; 2019/20 sem os 4 jogos anulados da 24ª rodada; 1969 a 1999 só com o campeão; 2005 com a "Reported Final Table". Identidade pelas notas das páginas ("now called", "renamed", "rebranded", "new name for"): Gicumbi FC = Zèbres de Byumba, Muhazi United = Rwamagana City, Umurabyo = Nyamata/Bugesera (2006/07), Gorilla FC = SEC Academy, Mukungwa FC = o "Muhungwa" da lista; separados o Umurabyo e o Bugesera FC de 2015/16, o Panthères Noires e o APR, o Les Citadins, o Kigali City FC e o AS Kigali, o Mukungwa e o Musanze, o Flash FC e o AS Muhanga. Nomes genéricos com o país ou a cidade (Police FC (Ruanda), Simba (Ruanda), Vision FC (Ruanda), Espoir FC de Rusizi etc.). 2020/21: o "possibly awarded 3-0" de AS Kigali x Etincelles fica 2-1 (a tabela do grupo conta o 2-1). Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** todos os jogos e tabelas de 1969 a 1999 (a RSSSF só tem o campeão; 1975 só em texto e 1980 só os três primeiros); a tabela completa de 2000 a 2004 (só o topo ou colunas incompletas); a maior parte dos jogos de 2001 a 2004 e 31 placares de 2005; todos os jogos de 2011/12; fonte que resolveria: o arquivo da FERWAFA ou a imprensa de Kigali (The New Times, Imvaho Nshya); quase todos os autores dos gols (só 2006/07 a 2010/11 e algumas rodadas de 2018/19, 2022/23 e 2023/24) e os cartões.
+7. **Onde a revisão deve olhar primeiro:** o sistema de pontos antes de 1994/95 (só a tabela de 1980 confirma os 2 pontos); 2003 (as duas poules, a do rebaixamento só com o saldo e os pontos; Citadins bt APR com o mando incerto); 2004 (a linha "drw" repetida, tirada); 2005 (a soma dos jogos fecha com a tabela "based on known results" menos um gol contra de três clubes); 2020/21 (os grupos tirados das tabelas); 2024/25 (dois jogos suspensos e completados depois); a identidade do Umurabyo x Bugesera FC, do Les Citadins x Kigali City x AS Kigali e do Mukungwa x Musanze; o ogol: datas erradas em 2017/18 e 2018/19 e 0-0 de jogo sem resultado em 2023/24.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Ruanda (RWA).

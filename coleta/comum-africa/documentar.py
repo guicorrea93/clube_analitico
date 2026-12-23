@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -715,6 +715,29 @@ PENDENCIAS: dict[str, list[str]] = {
         "O ogol só tem os jogos de 2014/15, de 2016/17 a 2018/19, de 2020/21 a 2022/23 e de 2025/26 (2019/20, 2023/24"
         " e 2024/25 sem jogos). Quase não há autores de gol (51) e não há nenhum cartão. Artilheiros só em 5 anos (os"
         " de duas fontes, RSSSF e Wikipédia en).",
+    ],
+    "rwa-1": [
+        "1969 a 1999 só com o campeão (a RSSSF não tem página desses anos, menos o texto de 1975 e os três primeiros "
+        "de 1980); o vice só em 1989/90 e 1993 (a final da lista) e em 1992, 1998 e 1999 (a NB da lista). 2000 e 2001"
+        " só com o topo da tabela; 2001 a 2005 com parte dos jogos (2005: 151 de 182 com placar); 2011/12 só com a "
+        "tabela final. Fonte que resolveria: o arquivo da FERWAFA ou a imprensa de Kigali (The New Times, Imvaho "
+        "Nshya).",
+        "Decisões do Guilherme (23/12, opção A em todas): 2025/26 com o Al-Hilal e o Al-Merreikh (convidados do "
+        "Sudão) na tabela, o Al-Hilal em 1º sem situação e o APR campeão; 1989/90 (Kiyovu) separado de 1989, sem "
+        "jogos; 1968 fora; 2020/21 só com a temporada refeita (sem os 16 jogos de dezembro de 2020); 2019/20 com a "
+        "tabela da 23ª rodada; 1969 a 1999 só com o campeão; 2005 com a \"Reported Final Table\".",
+        "2 pontos por vitória até 1993 (só a tabela de 1980 confirma) e 3 de 1994/95 em diante. 2005: a soma dos "
+        "jogos fecha com a tabela \"based on known results\" menos um gol contra do Kigali City, do Renaissance e do "
+        "Mukungwa. A Wikipédia en dá o Al-Hilal campeão em 2025/26 e põe o Kiyovu em 1968, 1970 e 1973; o fr, o pt e "
+        "o ogol dão 1989/90 não disputado.",
+        "Artilheiros com duas fontes em 6 anos (COD1-009; 2001 e 2008/09 ficam de fora: a RSSSF é a contagem do meio "
+        "da temporada); autores dos gols só de 2006/07 a 2010/11 e em algumas rodadas de 2018/19, 2022/23 e 2023/24; "
+        "cartões, nenhum.",
+        "Identidade a conferir: Gicumbi FC = Zèbres de Byumba; Muhazi United = Rwamagana City; Umurabyo = Nyamata (o "
+        "Bugesera de 2006; o Bugesera FC de 2015/16 separado); Gorilla FC = SEC Academy; Mukungwa FC = o \"Muhungwa\" "
+        "da lista. Separados: Panthères Noires x APR, Les Citadins x Kigali City FC x AS Kigali, Mukungwa x Musanze, "
+        "Flash FC x AS Muhanga. O ogol chama o Muhazi United de \"Rwamagana City FC\" em 2023/24 e 2024/25, tem datas "
+        "erradas em 2017/18 e 2018/19 e troca o mando em 1 jogo de 2014/15.",
     ],
 }
 

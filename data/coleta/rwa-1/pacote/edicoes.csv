@@ -1,0 +1,48 @@
+temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empate,pontos_derrota,formato,campeao,vice,fontes,observacao
+1969,1969,1969,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Kiyovu Sports,,,
+1971,1971,1971,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Kiyovu Sports,,,
+1975,1975,1975,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Rayon Sports,,,
+1980,1980,1980,Championnat National de 1ère Division,3,2,,,sem jogos (só a classificação incompleta),Panthères Noires,Rayon Sports,,"a página só traz os três primeiros da tabela final (jogos e pontos): ""three more teams played"""
+1981,1981,1981,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Rayon Sports,,,
+1983,1983,1983,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Kiyovu Sports,,,
+1984,1984,1984,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Panthères Noires,,,
+1985,1985,1985,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Panthères Noires,,,
+1986,1986,1986,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Panthères Noires,,,
+1987,1987,1987,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Panthères Noires,,,
+1988,1988,1988,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Mukungwa FC,,,
+1989,1989,1989,Championnat National de 1ère Division,1,2,,,sem jogos (só o campeão),Mukungwa FC,,,
+1989/90,1989,1990,Championnat National de 1ère Division,2,2,,,sem jogos (só o campeão e o vice),Kiyovu Sports,Panthères Noires,,
+1992,1992,1992,Championnat National de 1ère Division,2,2,,,sem jogos (só o campeão e o vice),Kiyovu Sports,Mukura Victory Sports,,
+1993,1993,1993,Championnat National de 1ère Division,2,2,,,sem jogos (só o campeão e o vice),Kiyovu Sports,Mukura Victory Sports,,
+1994/95,1994,1995,Championnat National de 1ère Division,1,3,,,sem jogos (só o campeão),APR FC,,,
+1996,1996,1996,Championnat National de 1ère Division,1,3,,,sem jogos (só o campeão),APR FC,,,
+1997,1997,1997,Championnat National de 1ère Division,1,3,,,sem jogos (só o campeão),Rayon Sports,,,
+1998,1998,1998,Championnat National de 1ère Division,2,3,,,sem jogos (só o campeão e o vice),Rayon Sports,Mukura Victory Sports,,
+1999,1999,1999,Championnat National de 1ère Division,2,3,,,sem jogos (só o campeão e o vice),APR FC,Mukura Victory Sports,,
+2000,2000,2000,Championnat National de 1ère Division,4,3,,,sem jogos (só a classificação incompleta),APR FC,Rayon Sports,,"a página só traz os quatro primeiros da tabela final (jogos e pontos): ""Apparently there were 12 teams in the league"""
+2001,2001,2001,Championnat National de 1ère Division,5,3,,,jogos incompletos (só o resultado que a página traz),APR FC,Rayon Sports,RSSSF,"a página só traz um jogo (Flash x APR, em agosto) e o topo da tabela final (o 1º ao 4º e o 8º, só os pontos dos três primeiros); ""9 clubs participated"""
+2002,2002,2002,Championnat National de 1ère Division,4,3,,,jogos incompletos (só os resultados que a página traz),Rayon Sports,APR FC,RSSSF,"a página só traz os jogos das rodadas 22, 25 e 26 (incompletas) e o topo da tabela final (o Rayon Sports campeão com 61 pontos, o APR com 60, o Kiyovu 3º e o Les Citadins 6º); rebaixados: Ntaruka e Umutara"
+2003,2003,2003,Championnat National de 1ère Division,14,3,,,jogos incompletos (só os resultados que a página traz),APR FC,Kiyovu Sports,RSSSF,1ª fase em turno único (14 clubes) e dois play-offs: o do título (os 6 primeiros) e o do rebaixamento (os 8 últimos); a classificação é a das duas poules (a do rebaixamento só com o saldo e os pontos); a página só traz três jogos da 1ª fase
+2004,2004,2004,Championnat National de 1ère Division,14,3,,,jogos incompletos (só os resultados que a página traz),Rayon Sports,APR FC,RSSSF,"a página só traz parte dos jogos e a tabela final com as colunas incompletas (vitórias, empates e derrotas só dos três primeiros; o saldo de alguns)"
+2005,2005,2005,Primus National Football League,14,3,,,jogos incompletos (só os resultados que a página traz),APR FC,Rayon Sports,RSSSF,"a página traz 151 dos 182 jogos e duas tabelas: a da soma dos jogos conhecidos (""based on known results"", sem alguns gols) e a ""Reported Final Table"", que é a classificação (decisão do Guilherme, 23/12)"
+2006,2006,2006,Primus National Football League,14,3,,,pontos corridos,APR FC,ATRACO FC,RSSSF,
+2006/07,2006,2007,Primus National Football League,14,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF,
+2007/08,2007,2008,Primus National Football League,12,3,,,pontos corridos,ATRACO FC,APR FC,RSSSF,
+2008/09,2008,2009,Primus National Football League,12,3,,,pontos corridos,APR FC,ATRACO FC,RSSSF,
+2009/10,2009,2010,Primus National Football League,12,3,,,pontos corridos,APR FC,ATRACO FC,RSSSF,
+2010/11,2010,2011,Primus National Football League,12,3,,,pontos corridos,APR FC,Kiyovu Sports,RSSSF,
+2011/12,2011,2012,Primus National Football League,13,3,,,sem jogos (só a tabela final),APR FC,Police FC (Ruanda),RSSSF; Wikipédia,"a página só traz a tabela final (13 clubes), sem jogos; o Isonga FC (a seleção sub-20) entrou durante a temporada; o Nyanza FC caiu (""apparently because of move Rayon Sports to Nyanza"")"
+2012/13,2012,2013,Primus National Football League,14,3,,,pontos corridos,Rayon Sports,Police FC (Ruanda),RSSSF; Wikipédia,
+2013/14,2013,2014,Turbo King National Football League,14,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF; Wikipédia,
+2014/15,2014,2015,Turbo King National Football League,14,3,,,pontos corridos,APR FC,AS Kigali,RSSSF; ogol; Wikipédia,
+2015/16,2015,2016,Azam Rwanda Premier League,16,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF; Wikipédia,
+2016/17,2016,2017,Azam Rwanda Premier League,16,3,,,pontos corridos,Rayon Sports,Police FC (Ruanda),RSSSF,
+2017/18,2017,2018,Azam Rwanda Premier League,16,3,,,pontos corridos,APR FC,AS Kigali,RSSSF; ogol; Wikipédia,
+2018/19,2018,2019,Azam Rwanda Premier League,16,3,,,pontos corridos,Rayon Sports,APR FC,RSSSF; ogol; Wikipédia,
+2019/20,2019,2020,Azam Rwanda Premier League,16,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF; ogol; Wikipédia,"temporada abandonada em 22/05/2020 por causa da Covid-19, com a tabela depois da 23ª rodada dada como final (""standings after round 23 considered final""), APR campeão; os 4 jogos da 24ª rodada (14/03/2020, depois anulados) ficam de fora (decisão do Guilherme, 23/12)"
+2020/21,2020,2021,Rwanda Premier League,16,3,,,4 grupos + grupos do título e do rebaixamento,APR FC,AS Kigali,RSSSF; ogol; Wikipédia,"a temporada começada em novembro de 2020 foi parada em 12/12 pela Covid-19 e abandonada (os 16 jogos ficam de fora: decisão do Guilherme, 23/12); a temporada refeita em maio e junho de 2021 teve 4 grupos de 4 clubes e dois play-offs de turno único (o do título e o do rebaixamento)"
+2021/22,2021,2022,Rwanda Premier League,16,3,,,pontos corridos,APR FC,Kiyovu Sports,RSSSF; ogol; Wikipédia,
+2022/23,2022,2023,Rwanda Premier League,16,3,,,pontos corridos,APR FC,Kiyovu Sports,RSSSF; ogol; Wikipédia,
+2023/24,2023,2024,Rwanda Premier League,16,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF; ogol,
+2024/25,2024,2025,Rwanda Premier League,16,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF; ogol; Wikipédia,
+2025/26,2025,2026,Rwanda Premier League,18,3,,,pontos corridos,APR FC,Rayon Sports,RSSSF; ogol,"o Al-Hilal e o Al-Merreikh (Omdurman, Sudão) entraram como convidados depois da 7ª rodada e jogaram fora da tabela de rodadas; o Al-Hilal terminou em 1º (""league champions""), mas o título nacional é do APR, 2º (decisão da federação; decisão do Guilherme, 23/12)"
