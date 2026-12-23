@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -848,6 +848,39 @@ PENDENCIAS: dict[str, list[str]] = {
         "Eagles; Mount Aureol (até 2008/09) separado do Freetonians SLIFA (Mount Aureol SLIFA); \"Maes\" e \"Kono\" "
         "(1981) só com o nome da página. O ogol põe a 2019 um ano depois e o turno da 2021/22 em 2022, e tem 0-0 em "
         "jogos sem resultado (2023/24 e 2024/25).",
+    ],
+    "bdi-1": [
+        "1963 a 1996 sem página de temporada na RSSSF: só o campeão da lista, e o vice (Vital'ô) só nos 7 anos da "
+        "nota [*2]. 1997 a 2009 pela página de cada temporada, com parte dos jogos: 1997 (6 jogos), 1998 (2 jogos e o"
+        " topo de 3), 1999 (a fase final), 2000 e 2001 (só o topo), 2002 (só o campeão), 2003 (7 jogos, sem campeão),"
+        " 2004 (5 jogos e o topo de 4), 2005 a 2007 (a fase nacional), 2008 (76 jogos e o topo de 4) e 2009 (47 jogos"
+        " e a tabela da 22ª rodada de 26, sem vice). Fonte que resolveria: o arquivo da Fédération de Football du "
+        "Burundi (FFB) ou a imprensa de Bujumbura (Le Renouveau, Iwacu).",
+        "Decisões do Guilherme (23/12, opção A em todas): 1973 e 1993 ('no championship') fora; 2003 sem campeão, com"
+        " os 7 jogos conhecidos; de 2005 a 2007 só a fase nacional (as ligas de Bujumbura e do Interior na "
+        "observação); em 2001 e 2004 a liga de Bujumbura (o Interior de 2001 fora); rótulos das páginas da RSSSF (o "
+        "2010 e o 2010/11 são edições distintas); Maniema = Maniema Fantastique, TP Bata = Vital'ô, LLB Académic = "
+        "LLB S4A; vice da RSSSF onde houver, com uma fonte só antes de 2017/18. 2 pontos por vitória até 1994, sem "
+        "tabela que confirme (as de 2001 em diante fecham com 3).",
+        "Divergências explicadas no relatório: 2014/15 (derrota por 0-1 dada aos dois: um gol contra a mais na tabela"
+        " para o Inter Star e a Académie Tchité); o mesmo mandante nos dois turnos em 2008 (9 confrontos), 2010 (22),"
+        " 2010/11 (6), 2011/12 (1), 2013/14 (6), 2014/15 (1), 2015/16 (2) e 2018/19 (3, como no ogol), sem 2ª fonte "
+        "antes de 2017/18. O ogol troca o mando em 8 jogos de 2020/21 a 2023/24, indica o mando trocado na página em "
+        "Athlético x Aigle Noir (6/12/2020), dá outra data em 47 jogos de 2018/19 e 2019/20 (a de antes do "
+        "adiamento), dá 0-0 em 5 jogos de janeiro de 2025 e repete Muzinga x Aigle Noir em 2025/26. Em 1999 o ogol dá"
+        " o placar dos dois 'bt' (Chanic 3-0 Maniema, Vital'ô 1-0 Chanic): ficou a RSSSF, sem placar.",
+        "Artilheiros com duas fontes só em 2008 (Eric Gatoto, 18; COD1-009). Em 2007 os 12 gols de Wembo Sutch são do"
+        " grupo de Bujumbura, fora da edição; os outros anos da lista do en não têm artilheiro na RSSSF. Autores dos "
+        "gols só em 2 jogos; cartões, nenhum.",
+        "Identidade a conferir: Athlético Olympique = Athlético Academy = Athlético New Oil (fusão com o New Oil FC "
+        "em 2021/22; o ogol usa o mesmo código); LLB S4A = LLB Académic = LLB Amasipiri; Bujumbura City = Les "
+        "Guêpiers du Lac ('apparently renamed'); Magara Star = Nyanza United; Ngozi City (Muremera) = Olympic "
+        "Muremera, separado do Ngozi City de 2024/25 (ex-Lumière; o ogol usa o mesmo código para os dois); BS Dynamik"
+        " = Burundi Sports Dynamic (o campeão de 1972, pela Wikipédia en, sem nota da RSSSF); o Espoir de 1969 "
+        "separado do Vital'ô (a nota [*V] diz que o Vital'ô se chamou Espoir em 1971-72, mas a lista conta o título "
+        "de 1969 à parte); Les Jeunes Athlétiques separados da Académie Tchité ('possibly a new name'). Nomes com a "
+        "cidade nos genéricos (Aigle Noir de Makamba, Royal FC de Muramvya, Santos de Cibitoke, Elite de Bujumbura, "
+        "Espoir de Gatumba, FC Touba de Bujumbura).",
     ],
 }
 

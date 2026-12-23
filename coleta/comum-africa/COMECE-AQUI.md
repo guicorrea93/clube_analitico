@@ -116,7 +116,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 39 | — | 129 | Namíbia (NAM) | `nam-1` | pronto |
 | 40 | — | 130 | Malawi (MWI) | `mwi-1` | pronto |
 | 41 | — | 131 | Serra Leoa (SLE) | `sle-1` | pronto |
-| 42 | — | 138 | Burundi (BDI) | `bdi-1` |  |
+| 42 | — | 138 | Burundi (BDI) | `bdi-1` | pronto |
 | 43 | — | 143 | Libéria (LBR) | `lbr-1` |  |
 | 44 | — | 144 | Etiópia (ETH) | `eth-1` |  |
 | 45 | — | 147 | Lesoto (LES) | `les-1` |  |
@@ -172,7 +172,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `zim-1` Zimbabuense | 62 (1962–2026) | 6.611 | 114 | "Coleta Zimbábue (zim-1)..." (23/12; teste OK) | sim (23/12) |
 | `nam-1` Namibiano | 36 (1985–2025/26) | 4.174 | 54 | "Coleta Namíbia (nam-1)..." (23/12; teste OK) | sim (23/12) |
 | `mwi-1` Malauiano | 42 (1983–2025) | 4.898 | 65 | "Coleta Malawi (mwi-1)..." (23/12; teste OK) | sim (23/12) |
-| `sle-1` Serra-Leonês | 38 (1980–2025/26) | 2.384 | 43 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `sle-1` Serra-Leonês | 38 (1980–2025/26) | 2.384 | 43 | "Coleta Serra Leoa (sle-1)..." (23/12; teste OK) | sim (23/12) |
+| `bdi-1` Burundiano | 62 (1963–2025/26) | 3.762 | 65 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -314,7 +315,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     fora os nacionais não oficiais e o Western Area antes de 1980, as temporadas não disputadas (2002 a 2004, 2007, 2015
     a 2018, com a liga rebelde de 2016) e a 2026/27. 1986 entra com o Old Edwardians e 1995 com o Ports Authority. Os
     rótulos são os da lista; de 1983 a 1999, quase só o campeão. Pacote pronto em 23/12 (teste de carga OK; recado no
-    fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    fim de `docs/coleta/pedidos-africa.md`); no GitHub (4165ba34).
+13ac. `bdi-1` (Burundi): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 62 edições de 1963 a
+    2025/26: 61 campeões e 2003 sem campeão (interrompido em agosto). Ficam fora 1973, 1993 e a 2026/27. De 1963 a 1996
+    só o campeão; de 2005 a 2007 só a fase nacional; em 2001 e 2004 a liga de Bujumbura. Pacote pronto em 23/12 (teste
+    de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -572,6 +577,48 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Burundi (`bdi-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas):** o campeonato nacional desde a independência (Championnat National, Ligue A, Primus Ligue), como a lista da RSSSF (`tablesb/buruchamp.html`, "Number of Titles (61)"). São 62 edições, de 1963 a 2025/26: 61 com campeão e 2003 sem.
+  - **Temporadas:** como os títulos das páginas. Ano civil de 1963 a 2010 e duas metades de 2010/11 a 2025/26. O "2011" da lista é a 2010/11 (`ROTULO_LISTA`); o 2010 e o 2010/11 são edições diferentes.
+  - **Fora:** a 2026/27 (em andamento), as copas, a supercopa, a Ligue B e as divisões de baixo.
+- **Decisões do Guilherme (23/12, opção A):**
+  - 1973 e 1993 ("no championship") ficam de fora;
+  - 2003 (interrompido em agosto) entra sem campeão, com os 7 jogos conhecidos (`Edicao.cancelada`);
+  - de 2005 a 2007 só a fase nacional, como em Cabo Verde; as ligas de Bujumbura e do Interior ficam na observação;
+  - em 2001 e 2004, a liga de Bujumbura; o "Championnat National pour équipes de l'Intérieur" de 2001 fica de fora;
+  - Maniema = Maniema Fantastique, TP Bata = Vital'ô, LLB Académic = LLB S4A;
+  - o vice vem da RSSSF onde houver (a nota [*2] da lista, "Vital'ô finished second", vale como vice).
+- **Trechos:** de 1997 a 2009 vêm por linha (`_TRECHOS` em `edicoes.py`); de 2010 em diante, depois do título "Ligue A".
+  - De 1963 a 1996 não há página: só o campeão.
+  - Classificação incompleta da página (`parcial`) em 1998, 2000, 2001, 2004, 2008 (o "Top Final Table") e 2009 (a "Reported Table (rd 22)", sem vice: `SEM_VICE`, no `importar.py`).
+  - Sem vice também em 1997 (classificação calculada com 6 jogos).
+  - O número de clubes vem da página quando a classificação só tem o topo (`NUM_CLUBES`).
+  - 2 pontos por vitória até 1994, 3 de 1995 em diante. As tabelas de 2001 em diante fecham com 3; antes não há tabela com números.
+- **Casos especiais:**
+  - 2005: a final sem título de fase vira "Final" (`CORRIGE`);
+  - 2007: os grupos "Poule A/B" da fase nacional;
+  - o mata-mata sai sem rodada;
+  - 2010 começa em 24/12/2009 (`INICIO_TEMPORADA`);
+  - 2013/14: um jogo "not played";
+  - 2014/15: "awarded a 0-1 loss against both", e a tabela conta o gol contra para cada um (`EXPLICACOES`).
+- **Identidade** pelas notas das páginas ("renamed", "merged into", "full name", "apparently relocated"; ver `clubes_bdi.py`):
+  - Athlético Olympique = Athlético Academy = Athlético New Oil;
+  - LLB S4A = LLB Académic = LLB Amasipiri;
+  - Bujumbura City = Les Guêpiers du Lac;
+  - Magara Star = Nyanza United;
+  - Ngozi City (Muremera) = Olympic Muremera, separado do Ngozi City de 2024/25 (ex-Lumière);
+  - BS Dynamik = Burundi Sports Dynamic (1972), pela Wikipédia en.
+  - Nomes genéricos com a cidade.
+- **ogol** ("Liga do Burundi", `ogol.com.br/competicao/liga-do-burundi`; o menu vem da página da edição 2026/27, conferida pelo canonical):
+  - os rótulos ficam um ano atrás até 2009/10 (o "1998/99" é o 1999 da RSSSF; `baixar_ogol.temporada`);
+  - só tem jogos de 2017/18 em diante e 5 de 1999;
+  - um 3º passo do `outras_fontes.casar` casa pelo par e pelo placar quando o ogol dá a data de antes do adiamento (47 jogos de 2018/19 e 2019/20);
+  - troca o mando em 8 jogos de 2020/21 a 2023/24 e repete um jogo em 2025/26 (`EXPLICACOES`).
+- **Wikipédia:**
+  - a lista "Previous champions" do artigo en "Burundi Ligue A", e a "Palmarès" do fr em 2024/25 e 2025/26. É a 2ª fonte do campeão e bate em 61 de 61;
+  - a lista "Top goalscorers" do en: artilheiro com duas fontes só em 2008;
+  - tabelas dos artigos de temporada en ("Sports table") e fr ("Foot classement") de 2010 em diante.
 
 **Serra Leoa (`sle-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a liga nacional desde 1980 (National League, Premier League), como a lista da RSSSF (`tabless/sierchamp.html`, "Championships (37; since 1980)"). São 38 edições de 1980 a 2025/26: 37 com campeão e a 2020 (2019/20, abandonada pela Covid-19) sem campeão.
@@ -1596,6 +1643,24 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Burundi):**
+- **A lista** (`buruchamp.html`) usa o ano do fim de 2011 em diante (2011 = 2010/11). A nota [*2] ("Vital'ô finished second") é o único vice; a nota [*V] conta a história do Vital'ô (Rwanda Sport, ALTECO, TP Bata, Espoir, Vital'ô).
+- **Páginas de temporada:**
+  - vão de buru97 a buru09 e de buru2010 a buru2027; de 1963 a 1996 não há página;
+  - de 2010 em diante o topo repete os títulos num índice e põe "Ligue A" de novo antes da liga: vale o último dos 40 primeiros;
+  - a liga acaba na Ligue B, na Coupe du Président, na Super Coupe, em "3e/4e Division", "Lower Levels", "Division 4" e "Tournoi de Qualification";
+  - a tabela final vem duas vezes (no topo e no fim), às vezes com a da metade no meio.
+- **O que muda a leitura:**
+  - "Vital'ô" (apóstrofo antes de letra acentuada): o leitor comum recusava a linha com ele de mandante; a troca do apóstrofo passou a aceitar À-ÿ.
+  - "Royal Vision 2026" (2024/25 e 2025/26): o ano no nome partia a tabela.
+  - Em 2008, "15 Wazee FC" vem com a posição sem o ponto, e as tabelas trazem um traço no lugar dos gols.
+  - "Poule A/B" (2007) vira "Group A/B".
+  - As mini-tabelas de desempate na linha da tabela ("[2 1 1 0 3-2 4]") não atrapalham.
+  - O mata-mata não tem "Round": o leitor levava a rodada dos grupos para as semifinais.
+  - "[apparently awarded a 0-1 loss against both]" (2014/15): a tabela conta um gol contra para cada clube.
+  - 2010 começa em 24/12/2009.
+  - De 1997 a 2009 a página mistura a liga de Bujumbura, a do Interior, a fase nacional, copas e torneios de reconciliação: os trechos vêm por linha.
 
 **RSSSF (Serra Leoa):**
 - **Nomes das páginas e onde começa a liga:**

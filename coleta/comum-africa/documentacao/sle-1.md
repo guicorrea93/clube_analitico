@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2384 (2329 com placar); **gols:** 4330; **gols com autor:** 172 (4%); **cartões:** 0.
 - **Clubes:** 43; **artilheiros:** 1 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 227 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 4165ba34.
 - **Observação da competição:** Liga nacional de Serra Leoa (National League, Premier League) de 1980 a 2025/26, como a lista de campeões da RSSSF: 38 edições, 37 campeões e a 2019/20 (abandonada pela Covid-19) sem campeão. Ficam de fora os nacionais não oficiais de 1967/68, 1975 e 1977, os títulos regionais do Western Area (1923 a 1980), a liga rebelde de 2016 e as temporadas não disputadas (2002 a 2004, 2007, 2015, 2017 e 2018). Até 2014 a RSSSF só tem parte dos jogos; de 1983 a 1999 quase só o campeão.
 
 ## 2. Edições, fontes e regras

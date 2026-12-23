@@ -1,0 +1,386 @@
+[
+{
+"id": 203047,
+"nome": "2025/26",
+"temporada": "2025/26",
+"ano_inicio": 2025
+},
+{
+"id": 189219,
+"nome": "2024/25",
+"temporada": "2024/25",
+"ano_inicio": 2024
+},
+{
+"id": 176245,
+"nome": "2023/24",
+"temporada": "2023/24",
+"ano_inicio": 2023
+},
+{
+"id": 166807,
+"nome": "2022/23",
+"temporada": "2022/23",
+"ano_inicio": 2022
+},
+{
+"id": 159971,
+"nome": "2021/22",
+"temporada": "2021/22",
+"ano_inicio": 2021
+},
+{
+"id": 150120,
+"nome": "2020/21",
+"temporada": "2020/21",
+"ano_inicio": 2020
+},
+{
+"id": 153852,
+"nome": "2019/20",
+"temporada": "2019/20",
+"ano_inicio": 2019
+},
+{
+"id": 133460,
+"nome": "2018/19",
+"temporada": "2018/19",
+"ano_inicio": 2018
+},
+{
+"id": 125365,
+"nome": "2017/18",
+"temporada": "2017/18",
+"ano_inicio": 2017
+},
+{
+"id": 106500,
+"nome": "2016/17",
+"temporada": "2016/17",
+"ano_inicio": 2016
+},
+{
+"id": 97212,
+"nome": "2015/16",
+"temporada": "2015/16",
+"ano_inicio": 2015
+},
+{
+"id": 90237,
+"nome": "2014/15",
+"temporada": "2014/15",
+"ano_inicio": 2014
+},
+{
+"id": 90238,
+"nome": "2013/14",
+"temporada": "2013/14",
+"ano_inicio": 2013
+},
+{
+"id": 90239,
+"nome": "2012/13",
+"temporada": "2012/13",
+"ano_inicio": 2012
+},
+{
+"id": 90240,
+"nome": "2011/12",
+"temporada": "2011/12",
+"ano_inicio": 2011
+},
+{
+"id": 90241,
+"nome": "2010/11",
+"temporada": "2010/11",
+"ano_inicio": 2010
+},
+{
+"id": 90242,
+"nome": "2009/10",
+"temporada": "2010",
+"ano_inicio": 2010
+},
+{
+"id": 90243,
+"nome": "2008/09",
+"temporada": "2009",
+"ano_inicio": 2009
+},
+{
+"id": 90244,
+"nome": "2007/08",
+"temporada": "2008",
+"ano_inicio": 2008
+},
+{
+"id": 90245,
+"nome": "2006/07",
+"temporada": "2007",
+"ano_inicio": 2007
+},
+{
+"id": 90246,
+"nome": "2005/06",
+"temporada": "2006",
+"ano_inicio": 2006
+},
+{
+"id": 90247,
+"nome": "2004/05",
+"temporada": "2005",
+"ano_inicio": 2005
+},
+{
+"id": 90248,
+"nome": "2003/04",
+"temporada": "2004",
+"ano_inicio": 2004
+},
+{
+"id": 90249,
+"nome": "2002/03",
+"temporada": "2003",
+"ano_inicio": 2003
+},
+{
+"id": 90250,
+"nome": "2001/02",
+"temporada": "2002",
+"ano_inicio": 2002
+},
+{
+"id": 90251,
+"nome": "2000/01",
+"temporada": "2001",
+"ano_inicio": 2001
+},
+{
+"id": 90252,
+"nome": "1999/00",
+"temporada": "2000",
+"ano_inicio": 2000
+},
+{
+"id": 90222,
+"nome": "1998/99",
+"temporada": "1999",
+"ano_inicio": 1999
+},
+{
+"id": 90253,
+"nome": "1997/98",
+"temporada": "1998",
+"ano_inicio": 1998
+},
+{
+"id": 90254,
+"nome": "1996/97",
+"temporada": "1997",
+"ano_inicio": 1997
+},
+{
+"id": 90255,
+"nome": "1995/96",
+"temporada": "1996",
+"ano_inicio": 1996
+},
+{
+"id": 90256,
+"nome": "1994/95",
+"temporada": "1995",
+"ano_inicio": 1995
+},
+{
+"id": 90257,
+"nome": "1993/94",
+"temporada": "1994",
+"ano_inicio": 1994
+},
+{
+"id": 90258,
+"nome": "1992/93",
+"temporada": "1993",
+"ano_inicio": 1993
+},
+{
+"id": 90259,
+"nome": "1991/92",
+"temporada": "1992",
+"ano_inicio": 1992
+},
+{
+"id": 90260,
+"nome": "1990/91",
+"temporada": "1991",
+"ano_inicio": 1991
+},
+{
+"id": 90261,
+"nome": "1989/90",
+"temporada": "1990",
+"ano_inicio": 1990
+},
+{
+"id": 96424,
+"nome": "1988/89",
+"temporada": "1989",
+"ano_inicio": 1989
+},
+{
+"id": 96425,
+"nome": "1987/88",
+"temporada": "1988",
+"ano_inicio": 1988
+},
+{
+"id": 96426,
+"nome": "1986/87",
+"temporada": "1987",
+"ano_inicio": 1987
+},
+{
+"id": 90262,
+"nome": "1985/86",
+"temporada": "1986",
+"ano_inicio": 1986
+},
+{
+"id": 96427,
+"nome": "1984/85",
+"temporada": "1985",
+"ano_inicio": 1985
+},
+{
+"id": 90263,
+"nome": "1983/84",
+"temporada": "1984",
+"ano_inicio": 1984
+},
+{
+"id": 90264,
+"nome": "1982/83",
+"temporada": "1983",
+"ano_inicio": 1983
+},
+{
+"id": 90265,
+"nome": "1981/82",
+"temporada": "1982",
+"ano_inicio": 1982
+},
+{
+"id": 90266,
+"nome": "1980/81",
+"temporada": "1981",
+"ano_inicio": 1981
+},
+{
+"id": 90267,
+"nome": "1979/80",
+"temporada": "1980",
+"ano_inicio": 1980
+},
+{
+"id": 90268,
+"nome": "1978/79",
+"temporada": "1979",
+"ano_inicio": 1979
+},
+{
+"id": 96428,
+"nome": "1977/78",
+"temporada": "1978",
+"ano_inicio": 1978
+},
+{
+"id": 96429,
+"nome": "1976/77",
+"temporada": "1977",
+"ano_inicio": 1977
+},
+{
+"id": 90269,
+"nome": "1975/76",
+"temporada": "1976",
+"ano_inicio": 1976
+},
+{
+"id": 96430,
+"nome": "1974/75",
+"temporada": "1975",
+"ano_inicio": 1975
+},
+{
+"id": 96431,
+"nome": "1973/74",
+"temporada": "1974",
+"ano_inicio": 1974
+},
+{
+"id": 90270,
+"nome": "1972/73",
+"temporada": "1973",
+"ano_inicio": 1973
+},
+{
+"id": 105242,
+"nome": "1971/72",
+"temporada": "1972",
+"ano_inicio": 1972
+},
+{
+"id": 90271,
+"nome": "1970/71",
+"temporada": "1971",
+"ano_inicio": 1971
+},
+{
+"id": 96432,
+"nome": "1969/70",
+"temporada": "1970",
+"ano_inicio": 1970
+},
+{
+"id": 90272,
+"nome": "1968/69",
+"temporada": "1969",
+"ano_inicio": 1969
+},
+{
+"id": 90273,
+"nome": "1967/68",
+"temporada": "1968",
+"ano_inicio": 1968
+},
+{
+"id": 90274,
+"nome": "1966/67",
+"temporada": "1967",
+"ano_inicio": 1967
+},
+{
+"id": 90275,
+"nome": "1965/66",
+"temporada": "1966",
+"ano_inicio": 1966
+},
+{
+"id": 90276,
+"nome": "1964/65",
+"temporada": "1965",
+"ano_inicio": 1965
+},
+{
+"id": 105243,
+"nome": "1963/64",
+"temporada": "1964",
+"ano_inicio": 1964
+},
+{
+"id": 105244,
+"nome": "1962/63",
+"temporada": "1963",
+"ano_inicio": 1963
+}
+]

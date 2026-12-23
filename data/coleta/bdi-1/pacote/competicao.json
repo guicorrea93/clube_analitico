@@ -1,0 +1,16 @@
+{
+ "slug": "bdi-1",
+ "nome": "Campeonato Burundiano",
+ "nome_curto": "Burundiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "BDI",
+ "pais_nome": "Burundi",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Burundiano",
+ "menu_painel": "Burundi · 1ª divisão",
+ "do_painel": "do Campeonato Burundiano",
+ "o_painel": "o Campeonato Burundiano",
+ "observacao": "Campeonato nacional do Burundi (Championnat National, Ligue A, Primus Ligue) de 1963 a 2025/26, como a lista de campeões da RSSSF: 62 edições, 61 campeões. 1973 e 1993 (sem campeonato) ficam de fora; 2003 (interrompido em agosto) entra sem campeão. De 1963 a 1996 só o campeão; de 2005 a 2007 só a fase nacional; em 2001 e 2004 a liga de Bujumbura."
+}

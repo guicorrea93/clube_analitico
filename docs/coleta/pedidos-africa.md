@@ -2686,3 +2686,81 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Serra Leoa (SLE).
+
+## Recado de fim de coleta — bdi-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `bdi-1` (Campeonato Burundiano), 62 edições de 1963 a 2025/26: 61 com campeão e 2003 sem (interrompido em agosto, "abandoned"). São 3.762 jogos, todos da RSSSF: 25 decididos fora de campo, 14 só com o vencedor, 7 abandonados, 4 empates sem placar e 2 não jogados. Há 9.023 gols, 2 com autor, e 0 cartões. São 65 clubes, todos novos. Artilheiro em 1 ano (2008, o único com duas fontes, como no COD1-009). Fontes:
+   - RSSSF: a lista de campeões, com o vice só na nota [*2] do Vital'ô, e as páginas de temporada. De 1963 a 1996 não há página, só o campeão; de 1997 a 2009 há parte dos jogos e topos de tabela; de 2010 em diante, a temporada inteira.
+   - ogol (Liga do Burundi): os jogos de 2017/18 a 2025/26 e 5 de 1999, para conferir. São 2.154 jogos casados.
+   - Wikipédia: a lista de campeões do artigo en (e a do fr em 2024/25 e 2025/26), a de artilheiros do en, e os artigos de temporada en e fr como 3ª fonte da tabela.
+2. **Commit:** o deste recado (`Coleta Burundi (bdi-1): 62 edições, 3.762 jogos`).
+3. **Teste de carga:** `bdi-1: 62 edições, 3762 jogos, 65 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `bdi-1`. **País novo: BDI (Burundi, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas:**
+     - ano civil de 1963 a 2010, sem 1973 e 1993;
+     - duas metades de 2010/11 a 2025/26;
+     - o 2010 (de 24/12/2009 a junho de 2010) e o 2010/11 são edições diferentes;
+     - a 2026/27 fica de fora;
+   - **2 pontos por vitória até 1994**, 3 de 1995 em diante. Não há tabela com números antes de 2001; vale a regra das ligas vizinhas;
+   - **de 1963 a 1996 só o campeão** (e o vice Vital'ô nos 7 anos da nota [*2]);
+   - **2003 sem campeão**, com os 7 jogos conhecidos (rodadas 1 e 11);
+   - **de 2005 a 2007 só a fase nacional:**
+     - 2005: a final;
+     - 2006: as semifinais de ida e a final;
+     - 2007: 2 grupos, semifinais e final;
+   - **1997 a 2009 com "jogos incompletos"**, e classificação incompleta da página em 1998, 2000, 2001, 2004 e 2008 (só o topo);
+   - **2009:** a classificação é a tabela da 22ª rodada (de 26), sem vice;
+   - **1997:** sem vice;
+   - **número de clubes pela página** quando a classificação só tem o topo: 2000, 2001, 2003, 2005, 2008 e 2009;
+   - **2013/14:** um jogo não disputado (Les Guêpiers du Lac x Inter Star).
+5. **Decisões tomadas:**
+   - **Escopo** e as decisões do Guilherme (23/12, opção A em todas):
+     - 1973 e 1993 ficam de fora; 2003 entra sem campeão;
+     - de 2005 a 2007, só a fase nacional;
+     - em 2001 e 2004, a liga de Bujumbura (o Interior de 2001 fica de fora);
+     - os rótulos seguem as páginas da RSSSF;
+     - Maniema = Maniema Fantastique, TP Bata = Vital'ô, LLB Académic = LLB S4A;
+     - o vice vem da RSSSF onde houver.
+   - **Identidade** pelas notas das páginas ("renamed", "merged into", "full name"):
+     - Athlético Olympique = Athlético Academy = Athlético New Oil (fusão de 2021/22; o ogol usa o mesmo código);
+     - LLB S4A = LLB Amasipiri;
+     - Bujumbura City = Les Guêpiers du Lac;
+     - Magara Star = Nyanza United;
+     - Ngozi City (Muremera) = Olympic Muremera;
+     - BG Green Maze = BG Green Farmers;
+     - BS Dynamik = Burundi Sports Dynamic (o campeão de 1972), pela Wikipédia en.
+   - **Separados:**
+     - Inter FC e Inter Star;
+     - o Espoir de 1969 e o Espoir de Gatumba;
+     - o Le Messager de Ngozi e o de Bujumbura;
+     - os dois Ngozi City (o ex-Olympic Muremera e o ex-Lumière, de 2024/25);
+     - o Flambeau de l'Est e o Flambeau du Centre;
+     - a Académie Tchité e Les Jeunes Athlétiques.
+   - **Nomes genéricos levam a cidade** (Aigle Noir de Makamba, Royal FC de Muramvya, Santos de Cibitoke, Elite de Bujumbura, FC Touba de Bujumbura...). Não há colisão com os outros pacotes.
+   - **Divergências que ficam explicadas no relatório:**
+     - 2014/15: a derrota por 0-1 dada aos dois faz a tabela contar um gol contra a mais para o Inter Star e a Académie Tchité;
+     - o mesmo mandante nos dois turnos em vários confrontos de 2008 a 2018/19;
+     - o ogol troca o mando em 8 jogos e dá outra data em 47.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1963 a 1996 (a RSSSF não tem página);
+   - a maior parte dos jogos de 1997 a 2009 e as classificações completas de 1998, 2000, 2001, 2004, 2008 e 2009;
+   - o placar dos jogos "bt"/"lt" (em 1999 o ogol dá dois: ficaram fora, pela regra do placar da RSSSF);
+   - quase todos os autores dos gols e os cartões.
+
+   Fonte que resolveria: o arquivo da Fédération de Football du Burundi (FFB) ou a imprensa de Bujumbura (Le Renouveau, Iwacu).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2009 (a tabela da 22ª rodada como classificação) e 2008 (só o topo de 4);
+   - 2005 a 2007 (a fase nacional);
+   - 1999 (os dois "bt" que o ogol dá com placar);
+   - 2010 (22 confrontos com o mesmo mandante nos dois turnos, sem 2ª fonte);
+   - 2014/15 (a derrota dada aos dois);
+   - 2020/21 (Athlético x Aigle Noir: o ogol indica o mando trocado na página);
+   - a regra de 2 pontos até 1994 (sem tabela que confirme);
+   - as identidades: Athlético New Oil (fusão), BS Dynamik = campeão de 1972, Bujumbura City = Les Guêpiers ("apparently"), os dois Ngozi City (o ogol usa o mesmo código) e o Espoir de 1969 (a nota [*V] diz que o Vital'ô se chamou Espoir em 1971-72, mas a lista conta o título de 1969 à parte).
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Burundi (BDI).
