@@ -444,6 +444,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - ESPN sem lances de 2014 a 2020: gols com minuto e cartões desses anos só jogo a jogo (outra fonte).
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): classificação com a soma de todos os jogos e a ordem da última fase de liga (D-02 A), disputa de 3º/4º lugar, rebaixados pela es (EC-004, EC-005), fases de 1963, 1966, 1997 e 1999, jogos repetidos de 1984, 1986 e 1994, W.O. de 1965 e de 2025 (D-20 c), datas.
 - Abertos fechados em 23/11: EC-013 (gol da ESPN sem lado não entra) e EC-014 (artilheiro de 1988 com 19 gols, pela página do ano; 1996 e 1999 confirmados pelo El Universo).
+- EC-017 (23/12/2026): a data de 2006 já estava certa; a de 1988 segue sem 3ª fonte.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-1.md`):
 

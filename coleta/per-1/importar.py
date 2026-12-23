@@ -384,8 +384,9 @@ def gravar(eds: list[dict]) -> None:
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
-            rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
+            rodada, data, hora = (x.rodada if x else ex.get("rodada")), (x.data if x else ex.get("data")), None
+            base = (("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else
+                    ("wikipedia" if ex["fonte_id"].startswith("wikipedia:") else "rsssf"))
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
             k = idx[id(j)]
             go = og["ligado"].get(k)

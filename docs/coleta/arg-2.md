@@ -4,13 +4,13 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 **Escopo (ok do Guilherme, 25/11/2026):** a 2ª divisão de cada época, de 1899 a 2025, com o nome que a AFA deu em cada era: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
-**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
+**Edições:** 143, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 2026 (ARG2-013, D-30): jogos e tabelas da Wikipédia em espanhol, conferidos com a ESPN (a RSSSF ainda não tem a temporada). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
 
 **Reservas:** times reservas que jogaram (e às vezes ganharam) a 2ª divisão entram como clube à parte, "<clube> (reservas)" (1902-1906, 1922-1923, 1934 Liga, 1935, 1936, 1939); em 1905, o segundo time de um clube vira "<clube> (time B)".
 
 **Fora do pacote:** Torneo Preparación de 1937 e 1944, Copa de Honor de 1964, o torneio de 1933 por duas vagas na 1ª divisão (página de 1932), o Torneo Apertura de 1986 e o playoff por uma vaga na Primera A de 1986/87 (transição), os torneios de reclassificação da Primera A (1967-1970) e os playoffs contra a 3ª divisão ("Playoff to confirm participation in Nacional B" de 1987/88 a 1991/92, o torneio de reclassificação de 1995/96 e os "Promotion/Relegation Playoff" de 2ª x 3ª de 1997/98 a 2007/08 e de 2011/12).
 
-**Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.
+**Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice. Wikipédia em espanhol: os jogos e as tabelas de 2026 (a RSSSF ainda não tem; `data/coleta/arg-2/wikipedia/es_2026.txt`).
 
 **Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) é fase própria ("Reducido: ..."). A promoção contra a 1ª divisão ("Desempate da promoção (contra a 1ª divisão)") e os desempates de acesso, de vaga e de rebaixamento começam por "Desempate" e não contam na tabela; os clubes da 1ª divisão que só jogam a promoção ficam fora da classificação. Jogo suspenso que não foi repetido fica com o placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96. Divergências entre jogos e tabelas que ficam (quase todas de 1 gol ou de um jogo que falta na página) estão explicadas edição a edição.
 
@@ -67,7 +67,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1935 | 34 | 561 (561) | 2238 | 0 | 0 / 1 | Estudiantes (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1936 | 34 | 567 (561) | 2425 | 0 | 0 / 1 | Boca Juniors (reservas) | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1937 | 17 | 136 (136) | 512 | 0 | 1 / 0 | Almagro | RSSSF (arg2-37) |
-| 1938 | 16 | 242 (242) | 1051 | 0 | 0 / 1 | Argentino de Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1938 | 16 | 242 (242) | 1055 | 0 | 1 / 0 | Argentino de Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1939 | 33 | 546 (544) | 2570 | 0 | 0 / 3 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1940 | 18 | 306 (306) | 1302 | 0 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1941 | 18 | 306 (306) | 1194 | 0 | 0 / 1 | Chacarita Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -84,7 +84,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1952 | 18 | 306 (306) | 1213 | 5 | 0 / 1 | Gimnasia La Plata | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1953 | 18 | 306 (306) | 1188 | 0 | 0 / 1 | Tigre | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1954 | 18 | 306 (306) | 1177 | 5 | 1 / 0 | Estudiantes | RSSSF (arg2-54) |
-| 1955 | 18 | 306 (306) | 1112 | 0 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1955 | 18 | 306 (306) | 1113 | 0 | 0 / 1 | Argentinos Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1956 | 18 | 307 (306) | 1132 | 0 | 0 / 1 | Atlanta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1957 | 18 | 308 (308) | 1120 | 0 | 0 / 2 | Central Córdoba de Rosario | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1958 | 18 | 306 (306) | 1175 | 0 | 1 / 0 | Ferro Carril Oeste | RSSSF (arg2-58) |
@@ -158,6 +158,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 2023 | 37 | 669 (669) | 1413 | 1407 | 2 / 0 | Independiente Rivadavia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 38 | 745 (745) | 1330 | 1324 | 2 / 0 | Aldosivi | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 36 | 634 (634) | 1136 | 1133 | 4 / 1 | Gimnasia de Mendoza | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026 | 36 | 670 (670) | 1309 | 1300 | 2 / 0 | Godoy Cruz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -782,10 +783,9 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1938
 
-- tabela publicada x jogos — arg2-38:21: Argentino de Quilmes tabela [30, 17, 6, 7, 89, 50] jogos [30, 17, 6, 7, 88, 48] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-38:21: All Boys tabela [30, 17, 5, 8, 75, 50] jogos [30, 17, 5, 8, 75, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-38:21: Sportivo Acassuso tabela [30, 9, 8, 13, 67, 69] jogos [30, 9, 8, 13, 65, 68] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-38:21: Temperley tabela [30, 8, 9, 13, 65, 77] jogos [30, 8, 9, 13, 64, 77] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- placar da RSSSF fica (ARG2-012): Quilmes 1-1 Argentino de Quilmes (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela publicada; com o da es, não
+- corrigido — Sportivo Acassuso x Argentino de Quilmes (1938-04-16): Sportivo Acassuso 2-7 Argentino de Quilmes, como diz a Wikipédia em espanhol (a página da RSSSF dá 0-6): só assim a tabela publicada da página fecha com os jogos (Acassuso 67-69 e Argentino de Quilmes 89-50) (ARG2-012)
+- corrigido — All Boys x Temperley (1938-08-27): All Boys 6-1 Temperley, como diz a Wikipédia em espanhol (a página da RSSSF dá 6-0): só assim a tabela publicada da página fecha com os jogos (All Boys 75-50 e Temperley 65-77) (ARG2-012)
 
 ### 1939
 
@@ -856,6 +856,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1945
 
+- placar da RSSSF fica (ARG2-012): All Boys 1-5 Argentinos Juniors (es: 0-4) e Central Córdoba (Rosario) 5-1 Los Andes (es: 3-1): com os placares da RSSSF as linhas dos quatro clubes fecham com a tabela publicada; com os da es, não
 - tabela publicada x jogos — arg2-45:21: Talleres de Remedios de Escalada tabela [40, 17, 9, 14, 84, 77] jogos [40, 18, 9, 13, 87, 77] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-45:33: Estudiantes de Buenos Aires tabela [40, 8, 9, 23, 52, 102] jogos [40, 7, 9, 24, 52, 105] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
@@ -913,15 +914,15 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1955
 
+- placar da RSSSF fica (ARG2-012): Central Córdoba (Rosario) 2-1 Argentino de Quilmes (es: 2-2), Sarmiento 1-4 Nueva Chicago (es: 0-3), Sarmiento 2-1 Banfield (es: 2-3), Unión 1-0 Nueva Chicago (es: 2-1), Sarmiento 1-1 Argentino de Quilmes (es: 2-0), Unión 7-0 Dock Sud (es: 6-0) e Talleres (RE) 3-2 Dock Sud (es: 4-2): nenhuma destas trocas, sozinha ou junto com as outras, faz a tabela publicada fechar melhor (sobra 1 gol de diferença em Unión, Talleres, Central Córdoba, Argentino de Quilmes e Banfield); Temperley x Banfield (2-2 em campo) e Nueva Chicago x Argentinos Juniors (1-1 em campo) ficam com a decisão do tribunal, que a es não mostra
 - tabela publicada x jogos — arg2-55:21: Unión tabela [34, 19, 8, 7, 81, 40] jogos [34, 19, 8, 7, 81, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-55:21: Talleres de Remedios de Escalada tabela [34, 18, 7, 9, 74, 56] jogos [34, 18, 7, 9, 73, 56] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-55:21: El Porvenir tabela [34, 18, 6, 10, 71, 47] jogos [34, 18, 6, 10, 72, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-55:21: Banfield tabela [34, 15, 8, 11, 83, 62] jogos [34, 15, 8, 11, 82, 62] — a diferença vem de Temperley x Banfield (1955-11-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg2-55:21: Temperley tabela [34, 13, 7, 14, 71, 77] jogos [34, 13, 7, 14, 70, 77] — a diferença vem de Temperley x Banfield (1955-11-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg2-55:21: Sarmiento tabela [34, 11, 11, 12, 56, 49] jogos [34, 11, 11, 12, 55, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arg2-55:21: Banfield tabela [34, 15, 8, 11, 83, 62] jogos [34, 15, 8, 11, 82, 62] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-55:21: Central Córdoba de Rosario tabela [34, 12, 8, 14, 53, 68] jogos [34, 12, 8, 14, 53, 67] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-55:21: Argentino de Quilmes tabela [34, 8, 11, 15, 52, 71] jogos [34, 8, 11, 15, 52, 70] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-55:21: Almagro tabela [34, 9, 9, 16, 61, 86] jogos [34, 9, 9, 16, 61, 85] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Almagro x Temperley (1955-09-10): Almagro 3-1 Temperley, como diz a Wikipédia em espanhol (a página da RSSSF dá 3-0): só assim a tabela publicada da página fecha com os jogos (Almagro 61-86 e Temperley 71-77) (ARG2-012)
+- corrigido — Colón x Sarmiento (1955-09-11): Colón 0-3 Sarmiento, como diz a Wikipédia em espanhol (a página da RSSSF dá 0-2): só assim a tabela publicada da página fecha com os jogos (Sarmiento 56-49; o Colón (59-63) só fecha com esta troca e a de El Porvenir 2-0 Colón juntas) (ARG2-012)
+- corrigido — El Porvenir x Colón (1955-12-22): El Porvenir 2-0 Colón, como diz a Wikipédia em espanhol (a página da RSSSF dá 3-0): só assim a tabela publicada da página fecha com os jogos (El Porvenir 71-47; o Colón (59-63) só fecha com esta troca e a de Colón 0-3 Sarmiento juntas) (ARG2-012)
 - W.O./pontos para o visitante — Temperley 2-2 Banfield (1955-11-19): Suspended in 67'; Banfield won points
 - W.O./pontos para o visitante — Nueva Chicago 1-1 Argentinos Juniors (1955-11-26): Suspended in 80'; Argentinos won points
 
@@ -999,6 +1000,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1965
 
+- placar da RSSSF fica (ARG2-012): Sarmiento 1-4 Deportivo Morón (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela publicada; com o da es, não. As 68 datas diferentes de 1965 (rodadas inteiras com 1 semana a mais na es) ficam com a RSSSF: não há 3ª fonte
 - tabela publicada x jogos — arg2-65:18: Deportivo Italiano tabela [44, 12, 9, 23, 50, 70] jogos [44, 11, 10, 23, 50, 70] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-65:18: Central Córdoba de Rosario tabela [44, 13, 8, 23, 68, 89] jogos [44, 13, 9, 22, 62, 89] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
@@ -1021,6 +1023,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1970
 
+- placar da RSSSF fica (ARG2-012): San Telmo 4-2 Defensores de Belgrano (es: 4-3), Deportivo Morón 1-0 Excursionistas (es: 2-0), Defensores de Belgrano 3-1 Liniers (es: 5-2) e Deportivo Español 0-0 Comunicaciones (es: 2-2): com os placares da RSSSF a tabela da 1ª fase fecha (menos 1 gol do Defensores, que a outra tabela da página confirma); com os da es, não
 - tabela publicada x jogos — arg2-70:22: Defensores de Belgrano tabela [30, 11, 6, 13, 49, 52] jogos [30, 11, 6, 13, 48, 52] — a outra tabela publicada (arg2-70) fecha com os jogos: o erro é desta tabela
 
 ### 1971
@@ -1042,6 +1045,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1975
 
+- placar da RSSSF fica (ARG2-012): Tigre 3-1 Lanús (es: 2-1) e Sarmiento 4-3 Dock Sud (es: 3-0): com os placares da RSSSF as linhas fecham com a tabela publicada; com os da es, não. Nueva Chicago x Flandria (2-0 em campo), Central Córdoba (Rosario) x Dock Sud e San Telmo x Sarmiento (W.O.; a es dá 2-1 e 3-1) ficam com a decisão da página
 - tabela publicada x jogos — arg2-75:23: Quilmes tabela [38, 24, 10, 4, 70, 30] jogos [38, 24, 11, 3, 70, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-75:23: San Telmo tabela [38, 19, 15, 4, 69, 41] jogos [38, 19, 15, 4, 66, 40] — a outra tabela publicada (arg2-75) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-75:23: Central Córdoba de Rosario tabela [38, 18, 8, 12, 58, 45] jogos [38, 18, 8, 12, 56, 44] — a outra tabela publicada (arg2-75) fecha com os jogos: o erro é desta tabela
@@ -1122,6 +1126,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1985
 
+- placar da RSSSF fica (ARG2-012): Talleres (RE) x Deportivo Italiano (1-0 na es): fica a decisão do tribunal da página
 - tabela publicada x jogos — arg2-85:28: Talleres de Remedios de Escalada tabela [42, 7, 17, 18, 33, 63] jogos [42, 7, 17, 18, 32, 67] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-85:53: Deportivo Italiano tabela [42, 13, 16, 13, 48, 40] jogos [42, 13, 16, 13, 52, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-85:785: Deportivo Italiano tabela [42, 13, 16, 13, 48, 40] jogos [42, 13, 16, 13, 52, 39] — a diferença vem de Talleres de Remedios de Escalada x Deportivo Italiano (1985-07-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
@@ -1146,6 +1151,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1990/91
 
+- placar da RSSSF fica (ARG2-012): Almirante Brown 3-1 Deportivo Morón (es: 3-0): com o placar da RSSSF a tabela publicada fecha; com o da es, não
 - vice pela lista oficial: Atlético Tucumán (a tabela o punha em 3º)
 - decidido fora de campo — Racing de Córdoba 0-0 Quilmes (1990-10-31): Suspended in 30'; in Nov 8 awarded 0-1
 - decidido fora de campo — Belgrano 1-1 San Martín de Tucumán (1991-04-27): Suspended in 68'; awarded 0-1
@@ -1384,6 +1390,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 2015
 
+- placar da RSSSF fica (ARG2-012): Sportivo Belgrano 2-1 Gimnasia de Jujuy (es: 3-0; a ESPN também dá 2-1): com o placar da RSSSF a tabela publicada fecha; com o da es, não
 - ESPN: 469 jogos casados
 - tabela publicada x jogos — arg2015a:1054: Patronato tabela [4, 2, 1, 1, 7, 5] jogos [2, 1, 1, 0, 4, 2] — a outra tabela publicada (arg2015a) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2015a:1054: Ramón Santamarina tabela [4, 2, 1, 1, 7, 5] jogos [2, 1, 1, 0, 4, 2] — a outra tabela publicada (arg2015a) fecha com os jogos: o erro é desta tabela
@@ -1439,4 +1446,13 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - campeão pela final do 1º acesso (Gimnasia de Mendoza 1-1 Deportivo Madryn, 3-0 nos pênaltis); o 2º acesso, pelo reducido, foi do Estudiantes de Río Cuarto (a lista de campeões da RSSSF vai até 2024; campeão pela página da temporada)
 - ESPN: 633 jogos casados
 - tabela publicada x jogos — arg2025:1276: Talleres tabela [34, 6, 5, 23, 17, 40] jogos [0, 0, 0, 0, 0, 0] — faltam 34 jogo(s) do clube na página
+
+### 2026
+
+- jogos e tabelas das zonas pela Wikipédia em espanhol ("Campeonato de Primera Nacional 2026", baixada em 23/12/2026 para data/coleta/arg-2/wikipedia/es_2026.txt): 670 jogos (648 das zonas, com 36 interzonais, a final do título e 21 do reducido); as tabelas das duas zonas fecham com os jogos (ARG2-013)
+- segunda fonte: a ESPN (liga arg.2, 670 jogos): 668 casados com o mesmo placar e a mesma data; os outros 2 (Güemes 1-3 Tristán Suárez, 03/08, e Deportivo Madryn 3-1 Deportivo Maipú, 14/11, reducido) estão na ESPN com o mesmo placar e a situação "abandonado"/"suspenso"; o placar valeu (a tabela da Zona B fecha com ele e o Madryn seguiu no reducido)
+- rebaixados (4) pela legenda das tabelas da Wikipédia: Acassuso e San Miguel (Zona A), Nueva Chicago e Güemes (Zona B)
+- conferir com a RSSSF quando ela publicar a temporada (D-30)
+- pela Wikipédia em espanhol (a RSSSF ainda não tem; D-30), conferida com a ESPN: campeão Godoy Cruz pela final do 1º acesso (Godoy Cruz 3-1 Tristán Suárez, em Córdoba, 15/11/2026); o 2º acesso, pelo reducido, foi do Deportivo Madryn (final contra o Colón, 1-1 e 3-2)
+- ESPN: 668 jogos casados
 

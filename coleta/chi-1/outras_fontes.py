@@ -115,7 +115,30 @@ def ogol(e: Edicao, jogos: list[dict]) -> dict:
     # edição do ogol que corresponde a esta (a que tem mais jogos ligados)
     eds = Counter(g["edicao"] for g in ligado.values())
     ed = eds.most_common(1)[0][0] if eds else None
-    return {"ligado": ligado, "codigo": codigo, "n": sum(1 for g in fonte if g["edicao"] == ed), "edicao": ed}
+    return {"ligado": ligado, "codigo": codigo, "n": sum(1 for g in fonte if g["edicao"] == ed), "edicao": ed,
+            "invertido": invertidos(e, jogos, fonte, ligado, codigo)}
+
+
+def invertidos(e: Edicao, jogos: list[dict], fonte: list[dict], ligado: dict[int, dict], codigo: dict[str, str]) -> dict[int, dict]:
+    """CH-028 (23/12/2026): jogo da RSSSF sem data que o ogol traz com o mando trocado (clássicos de Santiago no Estadio
+    Nacional, 1971 e 1979; desempate em campo neutro, 1976). Só a data vem daqui: placar espelhado igual, mesma rodada
+    quando as duas fontes a têm, e um só candidato dos dois lados; o mando e o placar ficam os da RSSSF."""
+    usados = {id(g) for g in ligado.values()}
+    livres = [g for g in fonte if id(g) not in usados and g["gols_mandante"] is not None and g["data"][:4] != "0000"]
+    resolve = lambda g, i, n: codigo.get(str(g[i])) or (clube(g[n], e.ano_inicio) if g[n] else None)
+
+    def bate(k: int, g: dict) -> bool:
+        j, x = jogos[k], jogos[k]["j"]
+        return (resolve(g, "mandante_id", "mandante") == j["v"] and resolve(g, "visitante_id", "visitante") == j["m"]
+                and (g["gols_mandante"], g["gols_visitante"]) == (x.gv, x.gm)
+                and (x.rodada is None or g.get("rodada") is None or x.rodada == g["rodada"]))
+    sem_data = [k for k, j in enumerate(jogos) if k not in ligado and j["j"] and not j["j"].data and j["j"].gm is not None]
+    saida: dict[int, dict] = {}
+    for k in sem_data:
+        cands = [g for g in livres if bate(k, g)]
+        if len(cands) == 1 and sum(1 for k2 in sem_data if bate(k2, cands[0])) == 1:
+            saida[k] = cands[0]
+    return saida
 
 
 # ------------------------------------------------------------------------------------------------ ESPN

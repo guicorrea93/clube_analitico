@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23528 (23516 com placar); **gols:** 62787; **gols com autor:** 22905 (36%); **cartões:** 40533.
+- **Jogos:** 23544 (23532 com placar); **gols:** 62826; **gols com autor:** 22905 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
-- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2349 linhas.
+- **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2345 linhas.
 - **No banco:** sim; **último commit do pacote:** 8c2778dd.
 - **Observação da competição:** 1ª divisão colombiana de 1948 a 2025: um campeão por ano até 2001 (1989 sem campeão; 1995/96 e 1996/97 no calendário europeu) e uma edição por torneio (Apertura e Finalización) de 2002 em diante. Jogos de 1948-1986, 1988-1990 e 1995/96 em diante; 1987 e 1991-1995 só com a tabela final e o campeão.
 
@@ -44,11 +44,11 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 51.
-- **Edições com alguma tabela divergente** (41; motivo no relatório, na edição): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1956, 1957, 1958, 1959, 1960, 1962, 1963, 1964, 1965, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1995/96, 1999, 2003 Apertura, 2005 Finalización, 2006 Finalización, 2012 Finalización.
-- **Edições sem tabela para conferir** (9): 1966, 1987, 1989, 1991, 1992, 1993, 1994, 1995, 1998.
-- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1953 (131 de 132), 1964 (311 de 312), 2005 Finalización (187 de 188).
-- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2006 Finalización (188 de 179), 2007 Finalización (189 de 188), 2009 Apertura (189 de 188), 2009 Finalización (189 de 188), 2010 Finalización (189 de 188).
+- **Edições em que todas as tabelas fecham com os jogos:** 54.
+- **Edições com alguma tabela divergente** (39; motivo no relatório, na edição): 1948, 1949, 1950, 1951, 1952, 1954, 1956, 1957, 1958, 1959, 1960, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1995/96, 1999, 2003 Apertura, 2012 Finalización.
+- **Edições sem tabela para conferir** (8): 1987, 1989, 1991, 1992, 1993, 1994, 1995, 1998.
+- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312).
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2007 Finalización (189 de 188), 2009 Apertura (189 de 188), 2009 Finalización (189 de 188), 2010 Finalización (189 de 188).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -56,13 +56,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1940s | 2 | 274 | 64% | 0% | 64% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 10 | 1915 | 40% | 0% | 45% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 3182 | 66% | 0% | 77% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 2 | 274 | 82% | 0% | 81% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 10 | 1916 | 84% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 3196 | 87% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3646 | 22% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 2584 | 20% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 2584 | 20% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1721 | 92% | 0% | 96% | 0% | 0% | 0% | 2% | 0.0 |
-| 2000s | 18 | 3824 | 100% | 44% | 99% | 44% | 44% | 0% | 99% | 1.2 |
+| 2000s | 18 | 3825 | 100% | 44% | 99% | 44% | 44% | 0% | 99% | 1.2 |
 | 2010s | 20 | 3969 | 100% | 97% | 94% | 97% | 97% | 50% | 87% | 5.6 |
 | 2020s | 11 | 2413 | 100% | 100% | 96% | 100% | 100% | 70% | 99% | 5.7 |
 
@@ -200,7 +200,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1969: Apertura (liga); Finalización (liga); Triangulares (liga); Desempate do título (mata_mata, ida_volta)
 - 1970: Apertura (liga); Finalización (liga); Quadrangular final (liga)
 - 1971: Apertura (liga); Finalización (liga); Quadrangular final (liga); Desempate do título (mata_mata, ida_volta)
-- 1972: Apertura (liga); Finalización (liga); Triangulares (liga)
+- 1972: Apertura (liga); Finalización (liga); Triangular de desempate do Finalización (liga); Triangulares (liga)
 - 1973: Apertura (liga); Finalización (liga); Triangulares (liga)
 - 1974: Apertura (liga); Final do Apertura (mata_mata, ida_volta); Finalización (liga); Hexagonal final (liga)
 - 1975: Apertura (liga); Finalización (liga); Hexagonal final (liga)
@@ -273,8 +273,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 90 edições
-- RSSSF: 11 edições
+- calculada: 89 edições
+- RSSSF: 12 edições
 
 **Observações das edições:**
 
@@ -425,7 +425,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 89)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 94)
 
 - **1957 · wiki-es_1957:1090:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
 - **1957 · wiki-es_1957:1094:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
@@ -512,17 +512,68 @@ Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relat�
 - **1980 · wiki-es_1980:406:** [fase = Final do Apertura] final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
 - **1982 · wiki-es_1982:1375:** [fase = Final do Apertura] final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
 - **1982 · wiki-es_1982:1381:** [fase = Final do Apertura] final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)
+- **1972 · wiki-es_1972:734:** [fase = Triangular de desempate do Finalización] desempate do 1º lugar do Finalización (Cali, Millonarios, Nacional; RSSSF "Tie-breaker serie", col72:50): fase própria, nível 0 (CO-022)
+- **1972 · wiki-es_1972:739:** [fase = Triangular de desempate do Finalización] desempate do 1º lugar do Finalización (Cali, Millonarios, Nacional; RSSSF "Tie-breaker serie", col72:50): fase própria, nível 0 (CO-022)
+- **1972 · wiki-es_1972:744:** [fase = Triangular de desempate do Finalización] desempate do 1º lugar do Finalización (Cali, Millonarios, Nacional; RSSSF "Tie-breaker serie", col72:50): fase própria, nível 0 (CO-022)
+- **1977 · wiki-es_1977:814:** [gm = 2, gv = 0] hexagonal final, 2ª rodada (16/11): a Wikipédia em espanhol dá Nacional 2-1 Cali; a RSSSF (col77:66) dá 2-0, e a tabela do hexagonal da RSSSF (col77:110) só fecha com o 2-0 (Cali 20-13 gols, Nacional 10 gols contra) (CO-015)
+- **1979 · wiki-es_1979:2777:** [gm = 0, gv = 0] quadrangular semifinal B, 2ª rodada (07/11): a Wikipédia em espanhol dá Cali 1-1 Magdalena; a RSSSF (col79:67) dá 0-0, e a tabela do grupo na RSSSF (col79:103) só fecha com o 0-0 (Magdalena 5-2, Cali 5-4) (CO-015)
 - **1999 · col99:675:** [fase = Final do Finalización] final do Clausura (Medellín x Nacional), não a do ano (CO-014)
 - **1999 · col99:678:** [fase = Final do Finalización] final do Clausura (Medellín x Nacional), não a do ano (CO-014)
 - **2008 Apertura · col08:328:** [descartado] jogo suspenso e completado depois: fica a linha do jogo completo (CO-021)
 - **2013 Finalización · col2013:795:** [descartado] jogo suspenso pela chuva e completado depois (CO-021)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 
-- **1966:** 350 dos 364 jogos: nem a RSSSF nem a Wikipédia em espanhol (baixada de novo em 24/11/2026, igual) trazem os jogos que faltam, e a pesquisa por uma 3ª fonte não achou outra (CO-004)
+- **2005 Finalización:** Once Caldas 0-0 Atlético Bucaramanga (, rsssf:col05:811 espn:189764) jogo grudado na linha dos gols de Nacional 5-0 Cali na página da RSSSF (col05:811); confirmado pela ESPN (CO-022)
+
+### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
+
+- **2006 Finalización · col06:484:** tabela depois da 17ª rodada, no topo da seção (o Finalización teve 18 rodadas; a tabela completa, que fecha com os jogos, é a col06:738) (CO-022)
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 42)
+
+- **1966:** CO-004 (23/12/2026): a lista por rodada da Wikipédia em espanhol tem 350 dos 364 jogos (as fechas 11, 15, 22 e 46 vêm incompletas); os 14 que faltam saem da tabela de confrontos do fim da mesma página (dois placares por célula, 364 no total), sem rodada nem data. Com eles, 10 dos 14 clubes fecham com a tabela da RSSSF (col66:14) e os 14 fecham com a tabela da Wikipédia em espanhol
+- **1966:** a tabela da RSSSF (col66:14) não fecha consigo mesma: gols pró somam 1187 e gols contra 1178 (Quindío 74:101, nos jogos e na Wikipédia 74:110), vitórias 274 e derrotas 273, empates 181 (ímpar: América de Cali 17-15-20, nos jogos e na Wikipédia 16-16-20, 48 pontos e não 49); Pereira 90:83 e Magdalena 76:79 (nos jogos e na Wikipédia 91:83 e 76:80) é um gol num jogo entre os dois que a página não diz qual; Once Caldas 24-11-17 com 61 pontos (2 por vitória dão 59, como na Wikipédia; sem punição nem bônus na página). Ficam os números dos jogos, na ordem da RSSSF e da Wikipédia (Santa Fe, Medellín, Pereira, Once Caldas...: o critério de desempate não é dito)
+- **1966:** Medellín x Nacional: a lista por rodada dá Nacional 1-3 Medellín (fecha 12) e Medellín 1-2 Nacional (fecha 25); a tabela de confrontos dá os mesmos placares com o mando trocado (Medellín 3-1 e Nacional 2-1). Sem 3ª fonte, fica o mando da lista (CO-004)
 - **1986:** só 21 jogos do octogonal e 8 dos 14 clubes na classificação: nem a RSSSF nem a Wikipédia em espanhol (baixada de novo em 24/11/2026, igual) trazem os jogos que faltam, e a pesquisa por uma 3ª fonte não achou outra (CO-006)
+- **1986:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
 - **1988:** Finalización com 12 jogos por clube (de 28): nem a RSSSF nem a Wikipédia em espanhol (baixada de novo em 24/11/2026, igual) trazem os jogos que faltam, e a pesquisa por uma 3ª fonte não achou outra (CO-006)
+- **1988:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1988:** CO-022: a tabela col88:78 é a do Finalización (28 jogos por clube); a Wikipédia em espanhol tem só parte dos jogos dele (CO-006) e a soma mais próxima mistura jogos de outras fases: por isso "faltam" e "sobram" jogos em todas as linhas. A classificação de 1988 é a soma das tabelas da RSSSF (CO-006)
 - **2001:** América de Cali 2-2 Once Caldas (1ª rodada dos quadrangulares, 18/11): a Wikipédia em espanhol dá 0-0; fica o 2-2 da RSSSF, confirmado por uma 3ª fonte (arquivo da FutbolRed: 2-2 no Pascual Guerrero, gols de David Ferreira e Julián Vásquez) (CO-015)
+- **1974:** CO-015: os 30 jogos do hexagonal final da RSSSF (col74:73-121) batem com os da Wikipédia em espanhol; só a 4ª rodada (04/12) troca o mando: RSSSF "Cali 0-0 América", Wikipédia América 0-0 Cali. Fica o da Wikipédia: a RSSSF põe o Cali em casa contra o América na 4ª e na 9ª rodadas (1-0), e no hexagonal de ida e volta cada clube recebe o outro uma vez. O "Apertura: Cali 2-2 América x 0-0" da amostra da revisão comparava o jogo do Apertura com esse do hexagonal; o 2-2 do Apertura fecha com a tabela do Apertura da RSSSF (col74:15) no Cali
+- **1974:** CO-020: a Wikipédia em espanhol não traz a data das rodadas em parte do ano (só 10 dos 36 títulos de rodada têm data) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1977:** CO-015: os 30 jogos do hexagonal final da RSSSF (col77:59-107) batem com os da Wikipédia em espanhol menos a 2ª rodada (Nacional 2-1 Cali na Wikipédia, 2-0 na RSSSF): corrigido para 2-0, que fecha a tabela do hexagonal (col77:110) no Cali e nos gols contra do Nacional. O "Apertura: Nacional 1-0 Cali x 2-0" da amostra da revisão é esse jogo do hexagonal; o 1-0 do Apertura fica
+- **1977:** tabela do hexagonal (col77:110): Nacional 12 gols pró e Bucaramanga 24 contra, mas os jogos da própria RSSSF somam 13 e 25 (Nacional 4-1 Bucaramanga na 9ª rodada, nas duas fontes): o erro é da tabela
+- **1979:** CO-015: os 36 jogos das fases finais da RSSSF (col79, da linha 56 em diante) batem com os da Wikipédia em espanhol menos a 2ª rodada do quadrangular B (Cali 1-1 Magdalena na Wikipédia, 0-0 na RSSSF): corrigido para 0-0, que fecha a tabela do grupo (col79:103). A 1ª rodada do grupo B troca o mando (RSSSF Santa Fe 1-1 Cali, Wikipédia Cali 1-1 Santa Fe): sem 3ª fonte, fica o da Wikipédia. O "Apertura: Cali 2-0 Magdalena x 0-0" da amostra da revisão é esse jogo do quadrangular; o 2-0 do Apertura fica
+- **1979:** CO-022: a tabela do Apertura da RSSSF (col79:14) traz "Independiente Santa Fe 26 5 17 3" (5+17+3 = 25 jogos): o leitor não aceita a linha e a tabela fica em duas (col79:15, 6 clubes, e col79:22, 7 clubes), cada uma comparada com a campanha dos clubes dela; nenhum dos 13 clubes fecha, com diferenças que não cabem num jogo só: os jogos do Apertura da Wikipédia em espanhol têm vários placares que a tabela da RSSSF não confirma, e a RSSSF não lista esses jogos (sem 2ª fonte dos jogos, ficam os da Wikipédia)
+- **2005 Finalización:** América de Cali 3-2 Once Caldas (4ª rodada do quadrangular A, 27/11): a ESPN dá 2-1; fica o 3-2 da RSSSF, com o qual a tabela do grupo na RSSSF (col05:1037) fecha (CO-015)
+- **2006 Apertura:** Envigado 2-0 Pereira (16/04) e Millonarios 1-1 Cúcuta (quadrangular, 31/05): a ESPN dá 1-0 nos dois; ficam os da RSSSF, com os quais as tabelas da 1ª fase e do quadrangular na RSSSF fecham (CO-015)
+- **2007 Finalización:** Nacional 2-0 América (4ª rodada do quadrangular A, 05/12): a ESPN dá 1-0; fica o 2-0 da RSSSF, com o qual a tabela do grupo na RSSSF (col07:881) fecha (CO-015)
+- **2010 Apertura:** Pereira 1-2 Cali (08/05): a ESPN dá 1-3 no placar, mas os gols que ela mesma lista são 1 a 2 (León Darío Muñoz; Diego Álvarez, Armando Carrillo); fica o 1-2 da RSSSF, com o qual a tabela da RSSSF fecha (CO-015)
+- **2018 Finalización:** Medellín 2-1 Tolima (semifinal, ida, 21/11): a ESPN dá 2-2; mata-mata, sem tabela para conferir, e nenhuma 3ª fonte local (o Medellín passa com os dois placares: 2-0 na volta). Fica o 2-1 da RSSSF (CO-015)
+- **1950:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1951:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1952:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1952:** CO-022: falta um jogo Samarios x Bucaramanga (a tabela de confrontos da Wikipédia tem 1 dos 2; a lista por rodada da mesma página dá outros placares e não reconhece o Deportivo Manizales): as diferenças dos dois clubes na tabela da RSSSF (Samarios +1 vitória, 1 gol pró; Bucaramanga +1 vitória, 3 gols pró e 2 contra) não cabem num jogo só entre eles, então há também placar diferente ou erro da tabela; sem fonte do jogo, fica de fora
+- **1969:** CO-020: a Wikipédia em espanhol não traz a data das rodadas (só a das finais) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1970:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1971:** CO-020: a Wikipédia em espanhol não traz a data das rodadas (só a das finais) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1972:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1972:** CO-022: a tabela do Apertura da RSSSF (col72:15) não fecha consigo mesma (gols pró 431 x contra 399, vitórias 125 x derrotas 109): a linha do Unión Magdalena (12-10-4, 28:22) é a dos jogos ao contrário (4-10-12, 18:32), erro de digitação provável da tabela; os jogos do Magdalena ficam como a Wikipédia dá
+- **1973:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1976:** CO-020: a Wikipédia em espanhol não traz a data das rodadas (só a das finais) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1980:** CO-020: a Wikipédia em espanhol não traz a data das rodadas (só a das finais) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1981:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1984:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1985:** CO-020: a Wikipédia em espanhol não traz a data das rodadas e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1982:** CO-020: a Wikipédia em espanhol não traz a data das rodadas em parte do ano (26 dos 61 títulos de rodada) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1983:** CO-020: a Wikipédia em espanhol não traz a data das rodadas em parte do ano (14 dos 54 títulos de rodada) e a RSSSF só tem as tabelas: os jogos ficam sem data
+- **1949:** CO-020: os jogos vêm da tabela de confrontos da RSSSF, sem data; os do ogol trazem a data (134 de 184). A lista por rodada da Wikipédia em espanhol dá datas que diferem de 1 a 4 dias das do ogol em 34 jogos e põe o América e o Boca Juniors duas vezes no dia 1/5: sem 3ª fonte, as datas do ogol ficam e os outros 50 jogos seguem sem data
+- **1959:** CO-022: falta um Quindío x Tolima (o par tem 3 dos 4 jogos; o Tolima recebeu duas vezes): pela tabela da RSSSF (col59:20) o Quindío ganhou 1-0 em casa; nenhuma fonte traz o jogo, que fica de fora
+- **1964:** CO-022: falta um Quindío x Cali (o par tem 3 dos 4 jogos; o Cali recebeu duas vezes): pela tabela da RSSSF (col64:14) foi 3-3; nenhuma fonte traz o jogo, que fica de fora
+- **1990:** CO-022: falta um Pereira x Cúcuta no Apertura (só o Cúcuta 0-1 Pereira da 13ª rodada; o Pereira não recebe o Cúcuta): pela tabela da RSSSF (col90:17 e a geral col90:55) o Pereira ganhou 1-0; nenhuma fonte traz o jogo, que fica de fora
+- **1995/96:** CO-022: as tabelas dos grupos A e B da Copa Mustang I (col96:324 e :337) contam 18 jogos por clube; os jogos da página dão 19 (as 18 fechas e a fecha 18 de bônus, "bonus round, returns Fecha 17", col96:309), e tirar a fecha de bônus não fecha as tabelas: a página não diz que jogo cada tabela deixa de fora
 
 ### Identidade dos clubes
 
@@ -560,7 +611,8 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 - 1987 e 1991-1995 sem jogos: nenhuma fonte pública tem (só tabela final e campeão).
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): vice pela colchamp, ordem por fase alcançada (D-02 A), tabelas finais de 1987 e 1991-1995 só com a Primera A, rebaixados pela es, 1964 sem jogos repetidos, Finalización e quadrangulares como fase de pontos, finais do Apertura em nível 0, datas de 1957 e 1971, artilheiros de 1971, 1977 e 1978.
 - Abertos fechados em 24/11: CO-004 (3ª e 4ª voltas de 1955-1963 pela Wikipédia: 1955, 1958, 1960, 1961 e 1963 completos; 1959 com 261 de 264), CO-006 (1989 com as listas 'Fecha N', 242 jogos; hexagonal de 1976 completo), CO-009 (final de 2025 com {{fecha}} e a ESPN certa), CO-012 (grupos dos quadrangulares pelas tabelas; 1ª fase sem grupo), CO-013 (1957: octogonal cancelado, hexagonais A e B, desempate do grupo A, final dos hexagonais), CO-015 (1948 e 1949 pela tabela de confrontos da RSSSF), CO-016 (bônus da fase final na observação), CO-017 (artilheiros de 2008 em diante pela Wikipédia em espanhol), CO-018, CO-020 (data no título da rodada: 976 jogos) e as chaves 'wiki:' do CORRIGE, que nunca valeram (finais do Apertura de 1974-1982).
-- Ainda abertos: CO-006 (1986 e 1988: a Wikipédia não tem os jogos que faltam), CO-004 (1966: 350 de 364), CO-015 (placares de 2001-2018 que só uma 3ª fonte decide) e CO-022 (esperados() e diagnóstico do relatório).
+- Em 23/12/2026: CO-004 (1966 com os 364 jogos, pela tabela de confrontos da Wikipédia), CO-015 (1977 e 1979: 2 placares corrigidos pela tabela da fase; os 6 da ESPN ficam com a RSSSF, explicados), CO-020 em parte (1562 datas novas; 1950-1952, 1969-1973, 1976, 1980, 1981 e 1984-1988 sem datas na fonte), CO-022 em parte (jogos que faltavam em 1953 e 2005 Finalización, desempate de 1972 como fase própria, diagnóstico explicado linha a linha; 139 divergências sem 2ª fonte) e CO-016 em parte (bônus de 1990 e 1991 na observação; fração de ponto não cabe no banco, que guarda pontos inteiros).
+- Ainda abertos: CO-006 (1986 e 1988: a Wikipédia não tem os jogos que faltam); 1995/96 (tabelas de grupo com 18 jogos e a página com 19); 1956, 1964 e 1975 com clubes duas vezes no mesmo dia.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-1.md`):
 

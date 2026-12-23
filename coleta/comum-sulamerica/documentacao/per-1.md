@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17314 (17268 com placar); **gols:** 47447; **gols com autor:** 23573 (50%); **cartões:** 21067.
+- **Jogos:** 17315 (17269 com placar); **gols:** 47449; **gols com autor:** 23573 (50%); **cartões:** 21067.
 - **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c2778dd.
+- **No banco:** sim; **último commit do pacote:** 2c8553c8.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -69,7 +69,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 1266 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 687 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 3006 | 76% | 0% | 75% | 1% | 0% | 0% | 20% | 0.0 |
-| 1990s | 10 | 2127 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
+| 1990s | 10 | 2128 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
 | 2000s | 10 | 2964 | 100% | 47% | 99% | 44% | 43% | 0% | 98% | 1.4 |
 | 2010s | 10 | 3217 | 100% | 100% | 99% | 99% | 91% | 1% | 98% | 2.2 |
 | 2020s | 6 | 1849 | 100% | 100% | 99% | 100% | 100% | 0% | 99% | 5.3 |
@@ -600,7 +600,7 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **2021 · peru2021:79:** [anulado] jogo anulado pela FPF: o FC Carlos Stein foi rebaixado por decisão do CAS (nota da página)
 - **2025 · peru2025:978:** [decidido fora de campo, placar oficial 0-3] Ayacucho 1-0 Comerciantes Unidos em campo; as tabelas publicadas (Clausura e acumulada) contam 0-3, vitória dada ao Comerciantes Unidos (a página não traz a nota)
 
-### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 12)
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 13)
 
 - **1991:** Unión Huayllaspanca 0-0 Universitario (Quartas de final do Regional, rsssf:peru91:83) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** Universitario 4-0 Unión Huayllaspanca (Quartas de final do Regional, rsssf:peru91:83) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
@@ -614,16 +614,17 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1991:** León de Huánuco 2-3 Sport Boys (Quartas de final do Regional II, rsssf:peru91:196) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** CNI 1-1 Defensor Lima (Quartas de final do Regional II, rsssf:peru91:197) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** Defensor Lima 2-1 CNI (Quartas de final do Regional II, rsssf:peru91:197) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
+- **1999:** Juan Aurich 2-0 Alianza Atlético (Apertura, wikipedia:Campeonato_Descentralizado_1999) jogo que falta na rodada 22 da RSSSF; placar da Wikipédia em espanhol, o único com que a tabela do Apertura da RSSSF fecha; data não publicada (a rodada foi de 16 a 20/06/1999)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
 
 - **1932:** placar da RSSSF x Wikipédia em espanhol (PE-017): Ciclista Lima 2-2 Sporting Tabaco (es 0-0): fica a RSSSF, com a qual a tabela publicada fecha
 - **1933:** placar da RSSSF x Wikipédia em espanhol (PE-017): Sportivo Unión 1-6 Tarapacá (es 1-3): fica a RSSSF, com a qual a tabela publicada fecha para os dois clubes
 - **1941:** placar da RSSSF x Wikipédia em espanhol (PE-017): Telmo Carbajo 0-0 Chalaco (es 1-1): fica a RSSSF, com a qual a tabela publicada fecha
-- **1975:** placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (es 0-1): fica a RSSSF; a tabela publicada também diverge noutros jogos e não decide; falta uma 3ª fonte (jornal da época)
+- **1975:** placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (07/12/1975): não há divergência de placar. A matriz da primeira fase da Wikipédia em espanhol também dá 1-1 (match_MEL_ALI=1—1); o 0-1 que a revisão comparou é o jogo da Liguilla Final, que a es escreve como Melgar 0-1 Alianza Lima e a RSSSF como Alianza Lima 1-0 Melgar (15/02/1976): mesmo resultado, só o mando muda. A linha do Alianza Lima na tabela publicada (34 19-12-3 62-25) fecha com o 1-1 (conferido 23/12/2026)
 - **1981:** placar da RSSSF x Wikipédia em espanhol (PE-017): Torino 0-2 Melgar (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham
 - **1995:** placar da RSSSF x Wikipédia em espanhol (PE-017): San Agustín 1-1 Alianza Lima, fase final (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham
-- **1999:** placar da RSSSF x Wikipédia em espanhol (PE-017): Juan Aurich 3-1 Alianza Atlético (es 2-0): fica a RSSSF; a tabela publicada diverge por outro motivo (jogo a menos) e não decide; falta uma 3ª fonte
+- **1999:** placar da RSSSF x Wikipédia em espanhol (PE-017): Juan Aurich 3-1 Alianza Atlético, Clausura (08/12/1999): a matriz do Clausura da Wikipédia em espanhol também dá 3-1 (match_JA_AAS=3–1), e a linha do Alianza Atlético na tabela do Clausura (22 7-6-9 36-28) fecha com ele. O 2-0 que a revisão comparou é o Juan Aurich x Alianza Atlético do Apertura, que faltava na rodada 22 da RSSSF: entra com 2-0, o placar da es, o único com que a tabela do Apertura da RSSSF fecha para os dois clubes (Juan Aurich 22 4-6-12 21-38; Alianza Atlético 22 6-7-9 35-38); data não publicada (conferido 23/12/2026)
 - **2000:** placar da RSSSF x Wikipédia em espanhol (PE-017): Deportivo Wanka 3-2 Alianza Lima e Wanka 1-0 Universitario (es 0-1 e 0-0): fica a RSSSF, com a qual as tabelas publicadas fecham para o Wanka
 - **2004:** placar da RSSSF x Wikipédia em espanhol (PE-017): Cienciano 2-0 Universitario, Clausura (es 1-1): fica a RSSSF, com a qual a tabela do Clausura fecha; o 1-1 da es é o jogo do Apertura (abandonado e mantido, agora contado)
 - **1914:** vice Jorge Chávez N°1 pela página peru1914; a Wikipédia dá o Sport Alianza (2 fontes x 1: fica a RSSSF) (PE-026)
@@ -677,7 +678,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 - 1912-1921 (Liga Peruana): pela D-06 (A), as edições ficam com a ordem e os participantes das páginas peru1912-1921 (sem jogos, salvo os poucos de 1912 que não entram).
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): tabela do ano inteiro como classificação (1970-1979, 1998, 2000, 2009, 2012, 2020 pós-TAS, 2021 com o TAS; soma em 2001, 2004, 2005), final de 2021, Jorge Chávez N°1 x do Callao, rebaixado só com 'Relegated', finais do Torneo de Verano, datas de 1990.
-- Abertos fechados em 23/11: PE-010 (final nacional de 1990 como 'Final', em 3/2/1991; a do Regional II à parte), PE-012 (1988: liguilla final como 'Fase final' e o jogo do título como 'Final'), PE-014 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 100 clubes em 48 edições), PE-015 (1996: Sáenz e Czornomaz com 20), PE-017 (placares: fica a RSSSF, explicado ano a ano; Cienciano 1-1 Universitario de 2004 contado), PE-022 (Deportivo Bancos em Pucallpa).
+- Abertos fechados em 23/11: PE-010 (final nacional de 1990 como 'Final', em 3/2/1991; a do Regional II à parte), PE-012 (1988: liguilla final como 'Fase final' e o jogo do título como 'Final'), PE-014 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 100 clubes em 48 edições), PE-015 (1996: Sáenz e Czornomaz com 20), PE-017 (placares: fica a RSSSF, explicado ano a ano; Cienciano 1-1 Universitario de 2004 contado; em 23/12/2026 entrou o Juan Aurich 2-0 Alianza Atlético do Apertura de 1999, que faltava), PE-022 (Deportivo Bancos em Pucallpa).
 - Rebaixados de 1984 a 1991 (Regionais): só os que estão na classificação e saem do campeonato; a maior parte dos clubes regionais desses anos não está na classificação (jogos incompletos).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):

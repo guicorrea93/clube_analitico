@@ -418,6 +418,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2006 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Blooming 4-0 Destroyers (12/03/2006; ESPN 3-0); La Paz FC 2-1 Blooming (17/05/2006; ESPN 1-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol não tem página da temporada com os jogos
 - ESPN: 132 jogos casados
 
 ### 2006 Clausura
@@ -430,10 +431,12 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2007 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Mamoré 3-2 San José (28/10/2007; ESPN 3-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2007) também dá o placar da RSSSF
 - ESPN: 100 jogos casados
 
 ### 2008 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Potosí 1-2 La Paz FC (09/03/2008; ESPN 1-3); San José 2-1 Universitario de Sucre (29/03/2008; ESPN 1-1); Real Potosí 2-2 Aurora (01/05/2008; ESPN 0-0); San José 2-1 Oriente Petrolero (10/05/2008; ESPN 0-1); Jorge Wilstermann 2-2 La Paz FC (10/05/2008; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2008) também dá o placar da RSSSF
 - ESPN: 121 jogos casados
 
 ### 2008 Clausura
@@ -442,6 +445,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2009 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Blooming 3-5 La Paz FC (15/02/2009; ESPN 2-5); Aurora 4-1 San José (08/03/2009; ESPN 3-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2009) também dá o placar da RSSSF; a página "Torneo Apertura 2009 (Bolivia)" da mesma Wikipédia dá os placares da ESPN; a tabela dessa página é parcial (Aurora com 20 jogos, La Paz FC 10-4-8) e não decide: o Blooming (23-32) fecha com o 2-5, o San José (53-35) com o 4-1
 - ESPN: 132 jogos casados
 
 ### 2009 Clausura
@@ -450,22 +454,27 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2010 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): The Strongest 2-1 Aurora (07/03/2010; ESPN 3-1); Real Mamoré 1-2 Oriente Petrolero (07/03/2010; ESPN 1-3); Oriente Petrolero 3-1 Jorge Wilstermann (31/03/2010; ESPN 3-0); Guabirá 1-2 Real Mamoré (25/04/2010; ESPN 1-3); Universitario de Sucre 4-1 Guabirá (02/05/2010; ESPN 3-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2010) também dá o placar da RSSSF
 - ESPN: 72 jogos casados
 
 ### 2010 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Aurora 2-1 Universitario de Sucre (12/09/2010; ESPN 2-0); San José 2-1 Universitario de Sucre (03/10/2010; ESPN 0-0); Aurora 2-1 The Strongest (03/10/2010; ESPN 1-1); Real Potosí 1-3 San José (03/11/2010; ESPN 2-3); The Strongest 1-0 Guabirá (14/11/2010; ESPN 2-0); Real Potosí 2-3 The Strongest (21/11/2010; ESPN 1-3). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2010) também dá o placar da RSSSF
 - ESPN: 130 jogos casados
 
 ### 2011/12 Adecuación
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): San José 2-1 Universitario de Sucre (23/01/2011; ESPN 2-0); Real Mamoré 1-2 Real Potosí (30/01/2011; ESPN 0-2); Aurora 3-1 Nacional Potosí (06/02/2011; ESPN 2-1); Real Mamoré 1-1 Aurora (24/02/2011; ESPN 0-0); The Strongest 1-0 Nacional Potosí (09/04/2011; ESPN 0-0); Blooming 4-1 Universitario de Sucre (10/04/2011; ESPN 0-0); Oriente Petrolero 2-0 Aurora (08/05/2011; ESPN 1-0); Aurora 3-0 Real Mamoré (12/05/2011; ESPN 2-0); Oriente Petrolero 3-1 Real Mamoré (29/05/2011; ESPN 4-1); San José 5-0 Guabirá (29/05/2011; ESPN 4-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2011-12) também dá o placar da RSSSF
 - ESPN: 128 jogos casados
 
 ### 2011/12 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Mamoré 1-4 Oriente Petrolero (28/08/2011; ESPN 0-4); Bolívar 3-1 The Strongest (29/10/2011; ESPN 5-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2011-12) também dá o placar da RSSSF
 - ESPN: 85 jogos casados
 
 ### 2011/12 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Nacional Potosí 1-0 The Strongest (29/01/2012; ESPN 2-0); San José 1-0 Real Potosí (05/02/2012; ESPN 2-0); San José 3-0 Real Mamoré (08/03/2012; ESPN 3-1); San José 2-2 Oriente Petrolero (18/03/2012; ESPN 0-0); Oriente Petrolero 4-0 La Paz FC (11/04/2012; ESPN 3-0); La Paz FC 1-3 The Strongest (15/04/2012; ESPN 1-4); Universitario de Sucre 3-0 Bolívar (10/05/2012; ESPN 1-0); Guabirá 0-2 Universitario de Sucre (13/05/2012; ESPN 0-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2011-12) também dá o placar da RSSSF
 - ESPN: 131 jogos casados
 - decidido fora de campo — Universitario de Sucre Bolívar (2012-05-10): awarded 3-0; abandoned at 1-0 in 7' as Bolívar had shown
 
@@ -479,18 +488,22 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2013/14 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Potosí 4-1 Aurora (24/11/2013; ESPN 3-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 132 jogos casados
 
 ### 2013/14 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Oriente Petrolero 0-1 Universitario de Sucre (31/01/2014; ESPN 0-0); The Strongest 1-0 Nacional Potosí (22/01/2014; ESPN 0-0); The Strongest 1-1 Sport Boys Warnes (04/04/2014; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 130 jogos casados
 
 ### 2014/15 Apertura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): San José 1-0 Nacional Potosí (17/09/2014; ESPN 0-0); Universitario de Pando 1-2 San José (21/09/2014; ESPN 0-0); Sport Boys Warnes 5-0 Bolívar (21/09/2014; ESPN 0-0); Real Potosí 1-0 Jorge Wilstermann (21/09/2014; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 131 jogos casados
 
 ### 2014/15 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): The Strongest 1-0 San José (13/02/2015; ESPN 0-1); Jorge Wilstermann 2-0 Real Potosí (04/04/2015; ESPN 0-0); Bolívar 3-0 Universitario de Sucre (11/04/2015; ESPN 2-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 132 jogos casados
 - decidido fora de campo — Bolívar Universitario de Sucre (2015-04-11): awarded 3-0; abandoned at 2-0 when Universitario
 
@@ -500,6 +513,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2015/16 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Universitario de Sucre 2-1 Oriente Petrolero (10/04/2016; ESPN 2-0); The Strongest 2-1 Nacional Potosí (28/04/2016; ESPN 2-2). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 132 jogos casados
 
 ### 2016/17 Apertura
@@ -512,6 +526,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2016/17 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Jorge Wilstermann 1-0 San José (27/08/2017; ESPN 0-0); Universitario de Sucre 2-0 Sport Boys Warnes (11/11/2017; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 132 jogos casados
 
 ### 2018 Apertura
@@ -520,6 +535,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2018 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): The Strongest 4-2 San José (22/07/2018; ESPN 3-3). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 182 jogos casados
 
 ### 2019 Apertura
@@ -548,15 +564,18 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2022 Clausura
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Tomayapo 0-3 Always Ready (05/10/2022; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - abandonado (protestos no departamento de Santa Cruz): sem campeão
 - ESPN: 192 jogos casados
 
 ### 2023
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Bolívar 3-1 Royal Pari (11/02/2023; ESPN 3-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 272 jogos casados
 
 ### 2024
 
+- placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Universitario de Vinto 2-1 Always Ready (06/04/2024; ESPN 1-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 319 jogos casados
 
 ### 2025

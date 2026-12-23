@@ -1153,7 +1153,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1946-0180,1946,Fase final,,1,1946-12-08,,Green Cross de Santiago,Magallanes,3,4,,,,,,,RSSSF,rsssf:chile46:301 ogol:7320206,,
 1946-0181,1946,Fase final,,2,,,Audax Italiano,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile46:304,,
 1946-0182,1946,Fase final,,2,1946-12-04,,Universidad de Chile,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile46:305 ogol:7320202,,
-1946-0183,1946,Fase final,,2,,,Colo Colo,Green Cross de Santiago,0,2,,,,,,,RSSSF,rsssf:chile46:306,,
+1946-0183,1946,Fase final,,2,1946-12-04,,Colo Colo,Green Cross de Santiago,0,2,,,,,,,RSSSF,rsssf:chile46:306 ogol:7320201,,"data do ogol, que traz o jogo com o mando trocado (Green Cross 2-0 Colo-Colo)"
 1946-0184,1946,Fase final,,3,1946-12-18,,Audax Italiano,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile46:309 ogol:7320209,,
 1946-0185,1946,Fase final,,3,1946-11-24,,Santiago Wanderers,Green Cross de Santiago,1,3,,,,,,,RSSSF,rsssf:chile46:310 ogol:7320208,,
 1946-0186,1946,Fase final,,3,1946-05-11,,Universidad de Chile,Colo Colo,2,2,,,,,,,RSSSF,rsssf:chile46:311 ogol:7319957,,
@@ -4022,7 +4022,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1962-0189,1962,Fase única,,21,1962-12-02,,Rangers de Talca,Palestino,1,1,,,,,,,RSSSF,rsssf:chile62:264 ogol:6459069,,
 1962-0190,1962,Fase única,,22,1962-12-08,,Everton de Viña del Mar,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile62:267 ogol:6459071,,
 1962-0191,1962,Fase única,,22,1962-12-08,,Audax Italiano,Universidad de Chile,2,4,,,,,,,RSSSF,rsssf:chile62:268 ogol:6459072,,
-1962-0192,1962,Fase única,,22,,,Ferrobádminton,Colo Colo,4,4,,,,,,,RSSSF,rsssf:chile62:269,,
+1962-0192,1962,Fase única,,22,1962-12-08,,Ferrobádminton,Colo Colo,4,4,,,,,,,RSSSF,rsssf:chile62:269 ogol:6459070,,"data do ogol, que traz o jogo com o mando trocado (Colo-Colo 4-4 Ferrobadminton)"
 1962-0193,1962,Fase única,,22,1962-12-08,,Green Cross de Santiago,Unión San Felipe,1,5,,,,,,,RSSSF,rsssf:chile62:270 ogol:6459073,,
 1962-0194,1962,Fase única,,22,1962-12-09,,Unión La Calera,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile62:271 ogol:6459074,,
 1962-0195,1962,Fase única,,22,1962-12-08,,O'Higgins,Rangers de Talca,3,0,,,,,,,RSSSF,rsssf:chile62:272 ogol:6459075,,
@@ -5218,7 +5218,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1966-0161,1966,Fase única,,18,1966-09-24,,O'Higgins,Rangers de Talca,2,2,,,,,,,RSSSF,rsssf:chile66:230 ogol:7793172,,
 1966-0162,1966,Fase única,,18,1966-09-25,,Unión San Felipe,Santiago Morning,7,0,,,,,,,RSSSF,rsssf:chile66:231 ogol:7793173,,
 1966-0163,1966,Fase única,,19,1966-10-01,,Deportes La Serena,Ferrobádminton,5,2,,,,,,,RSSSF,rsssf:chile66:234 ogol:7793177,,
-1966-0164,1966,Fase única,,19,,,Audax Italiano,Universidad Católica,2,2,,,,,,,RSSSF,rsssf:chile66:235,,
+1966-0164,1966,Fase única,,19,1966-10-02,,Audax Italiano,Universidad Católica,2,2,,,,,,,RSSSF,rsssf:chile66:235 ogol:7793178,,"data do ogol, que traz o jogo com o mando trocado (Univ. Católica 2-2 Audax Italiano)"
 1966-0165,1966,Fase única,,19,1966-10-01,,Santiago Morning,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile66:236 ogol:7793175,,
 1966-0166,1966,Fase única,,19,1966-10-02,,Everton de Viña del Mar,Colo Colo,1,0,,,,,,,RSSSF,rsssf:chile66:237 ogol:7793179,,
 1966-0167,1966,Fase única,,19,1966-10-02,,Palestino,Santiago Wanderers,0,1,,,,,,,RSSSF,rsssf:chile66:238 ogol:7793180,,
@@ -6304,7 +6304,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0311,1969,Fase final,,1,1970-01-03,,Colo Colo,Deportes Temuco,0,0,,,,,,,RSSSF,rsssf:chile69:621 ogol:8308596,,
 1969-0312,1969,Fase final,,1,,,Unión Española,Universidad de Chile,0,2,,,,,,,RSSSF,rsssf:chile69:622,,
 1969-0313,1969,Fase final,,1,,,Santiago Wanderers,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile69:623,,
-1969-0314,1969,Fase final,,2,,,Santiago Wanderers,Deportes Temuco,0,3,,,,,,,RSSSF,rsssf:chile69:626,,
+1969-0314,1969,Fase final,,2,1969-12-23,,Santiago Wanderers,Deportes Temuco,0,3,,,,,,,RSSSF,rsssf:chile69:626 ogol:8308589,,"data do ogol, que traz o jogo com o mando trocado (Green Cross 3-0 Santiago Wanderers)"
 1969-0315,1969,Fase final,,2,1969-12-27,,Colo Colo,Universidad de Chile,2,2,,,,,,,RSSSF,rsssf:chile69:627 ogol:8308592,,
 1969-0316,1969,Fase final,,2,1970-01-10,,Unión Española,Rangers de Talca,2,2,,,,,,,RSSSF,rsssf:chile69:628 ogol:8308599,,
 1969-0317,1969,Fase final,,3,1969-12-30,,Unión Española,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile69:631 ogol:8308593,,
@@ -6809,7 +6809,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0152,1971,Primeira fase,,17,1971-08-28,,Everton de Viña del Mar,Deportes Concepción,1,2,,,,,,,RSSSF,rsssf:chile71:220 ogol:6317503,,
 1971-0153,1971,Primeira fase,,17,1971-08-29,,Deportes La Serena,Deportes Antofagasta,1,4,,,,,,,RSSSF,rsssf:chile71:221 ogol:6317504,,
 1971-0154,1971,Primeira fase,,18,1971-09-05,,Deportes Temuco,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile71:224 ogol:6317513,,
-1971-0155,1971,Primeira fase,,18,,,Colo Colo,Unión Española,3,1,,,,,,,RSSSF,rsssf:chile71:225,,
+1971-0155,1971,Primeira fase,,18,1971-09-05,,Colo Colo,Unión Española,3,1,,,,,,,RSSSF,rsssf:chile71:225 ogol:6317517,,"data do ogol, que traz o jogo com o mando trocado (Unión Española 1-3 Colo-Colo)"
 1971-0156,1971,Primeira fase,,18,1971-09-05,,Unión La Calera,Universidad de Chile,2,2,,,,,,,RSSSF,rsssf:chile71:226 ogol:6317510,,
 1971-0157,1971,Primeira fase,,18,1971-09-05,,Universidad Católica,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile71:227 ogol:6317516,,
 1971-0158,1971,Primeira fase,,18,1971-09-05,,Deportes La Serena,Deportes Concepción,2,0,,,,,,,RSSSF,rsssf:chile71:228 ogol:6317512,,
@@ -6832,10 +6832,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0175,1971,Primeira fase,,20,1971-09-19,,Deportes Temuco,Deportes Antofagasta,1,2,,,,,,,RSSSF,rsssf:chile71:249 ogol:6317533,,
 1971-0176,1971,Primeira fase,,20,1971-09-19,,Magallanes,Deportes Concepción,3,0,,,,,,,RSSSF,rsssf:chile71:250 ogol:6317535,,
 1971-0177,1971,Primeira fase,,20,1971-09-18,,Universidad Católica,Lota Schwager,1,2,,,,,,,RSSSF,rsssf:chile71:251 ogol:6317529,,
-1971-0178,1971,Primeira fase,,20,,,Everton de Viña del Mar,Santiago Wanderers,3,2,,,,,,,RSSSF,rsssf:chile71:252,,
+1971-0178,1971,Primeira fase,,20,1971-09-19,,Everton de Viña del Mar,Santiago Wanderers,3,2,,,,,,,RSSSF,rsssf:chile71:252 ogol:6317534,,"data do ogol, que traz o jogo com o mando trocado (Santiago Wanderers 2-3 Everton)"
 1971-0179,1971,Primeira fase,,20,1971-09-18,,Colo Colo,O'Higgins,1,3,,,,,,,RSSSF,rsssf:chile71:253 ogol:6317531,,
 1971-0180,1971,Primeira fase,,20,1971-09-18,,Huachipato,Rangers de Talca,2,2,,,,,,,RSSSF,rsssf:chile71:254 ogol:6317530,,
-1971-0181,1971,Primeira fase,,21,,,Universidad de Chile,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile71:257,,
+1971-0181,1971,Primeira fase,,21,1971-09-26,,Universidad de Chile,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile71:257 ogol:6317539,,"data do ogol, que traz o jogo com o mando trocado (Colo-Colo 0-0 Universidad de Chile)"
 1971-0182,1971,Primeira fase,,21,1971-05-02,,Unión Española,Universidad Católica,2,1,,,,,,,RSSSF,rsssf:chile71:258 ogol:6317389,,
 1971-0183,1971,Primeira fase,,21,1971-09-26,,Lota Schwager,Magallanes,2,3,,,,,,,RSSSF,rsssf:chile71:259 ogol:6317541,,
 1971-0184,1971,Primeira fase,,21,1971-09-26,,Unión La Calera,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile71:260 ogol:6317542,,
@@ -6853,7 +6853,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0196,1971,Primeira fase,,22,1971-10-03,,Deportes La Serena,O'Higgins,3,0,,,,,,,RSSSF,rsssf:chile71:274 ogol:6317551,,
 1971-0197,1971,Primeira fase,,22,1971-10-03,,Colo Colo,Rangers de Talca,0,1,,,,,,,RSSSF,rsssf:chile71:275 ogol:6317546,,
 1971-0198,1971,Primeira fase,,22,1971-10-03,,Huachipato,Unión La Calera,3,0,,,,,,,RSSSF,rsssf:chile71:276 ogol:6317548,,
-1971-0199,1971,Primeira fase,,23,,,Audax Italiano,Colo Colo,0,3,,,,,,,RSSSF,rsssf:chile71:279,,
+1971-0199,1971,Primeira fase,,23,1971-10-10,,Audax Italiano,Colo Colo,0,3,,,,,,,RSSSF,rsssf:chile71:279 ogol:6317556,,"data do ogol, que traz o jogo com o mando trocado (Colo-Colo 3-0 Audax Italiano)"
 1971-0200,1971,Primeira fase,,23,1971-10-10,,O'Higgins,Universidad Católica,1,0,,,,,,,RSSSF,rsssf:chile71:280 ogol:6317562,,
 1971-0201,1971,Primeira fase,,23,1971-10-10,,Santiago Wanderers,Magallanes,4,0,,,,,,,RSSSF,rsssf:chile71:281 ogol:6317560,,
 1971-0202,1971,Primeira fase,,23,1971-10-09,,Huachipato,Deportes Temuco,1,0,,,,,,,RSSSF,rsssf:chile71:282 ogol:6317555,,
@@ -6908,7 +6908,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0251,1971,Primeira fase,,28,1971-11-07,,Universidad Católica,Huachipato,1,1,,,,,,,RSSSF,rsssf:chile71:341 ogol:6317607,,
 1971-0252,1971,Primeira fase,,28,1971-11-06,,Deportes La Serena,Unión San Felipe,1,2,,,,,,,RSSSF,rsssf:chile71:342 ogol:6317599,,
 1971-0253,1971,Primeira fase,,29,1971-11-14,,Huachipato,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile71:345 ogol:6317615,,
-1971-0254,1971,Primeira fase,,29,,,Universidad de Chile,Unión Española,0,1,,,,,,,RSSSF,rsssf:chile71:346,,
+1971-0254,1971,Primeira fase,,29,1971-11-13,,Universidad de Chile,Unión Española,0,1,,,,,,,RSSSF,rsssf:chile71:346 ogol:6317608,,"data do ogol, que traz o jogo com o mando trocado (Unión Española 1-0 Universidad de Chile)"
 1971-0255,1971,Primeira fase,,29,1971-11-14,,Unión San Felipe,Universidad Católica,3,1,,,,,,,RSSSF,rsssf:chile71:347 ogol:6317613,,
 1971-0256,1971,Primeira fase,,29,1971-11-14,,Everton de Viña del Mar,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile71:348 ogol:6317614,,
 1971-0257,1971,Primeira fase,,29,1971-11-14,,Colo Colo,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile71:349 ogol:6317611,,
@@ -6918,7 +6918,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0261,1971,Primeira fase,,29,1971-11-13,,O'Higgins,Santiago Wanderers,0,2,,,,,,,RSSSF,rsssf:chile71:353 ogol:6317609,,
 1971-0262,1971,Primeira fase,,30,1971-11-20,,Santiago Wanderers,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile71:356 ogol:6317619,,
 1971-0263,1971,Primeira fase,,30,1971-11-21,,Lota Schwager,Audax Italiano,1,2,,,,,,,RSSSF,rsssf:chile71:357 ogol:6317623,,
-1971-0264,1971,Primeira fase,,30,,,Universidad Católica,Colo Colo,2,4,,,,,,,RSSSF,rsssf:chile71:358,,
+1971-0264,1971,Primeira fase,,30,1971-11-21,,Universidad Católica,Colo Colo,2,4,,,,,,,RSSSF,rsssf:chile71:358 ogol:6317625,,"data do ogol, que traz o jogo com o mando trocado (Colo-Colo 4-2 Univ. Católica)"
 1971-0265,1971,Primeira fase,,30,1971-11-21,,Deportes Temuco,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile71:359 ogol:6317621,,
 1971-0266,1971,Primeira fase,,30,1971-11-21,,Unión Española,Rangers de Talca,3,1,,,,,,,RSSSF,rsssf:chile71:360 ogol:6317624,,
 1971-0267,1971,Primeira fase,,30,1971-11-20,,Deportes Concepción,Unión La Calera,2,0,,,,,,,RSSSF,rsssf:chile71:361 ogol:6317618,,
@@ -7263,7 +7263,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0299,1972,Fase única,,34,1972-12-21,,O'Higgins,Universidad de Chile,3,1,,,,,,,RSSSF,rsssf:chile72:400 ogol:6175333,,
 1972-0300,1972,Fase única,,34,1972-12-21,,Unión San Felipe,Unión Española,0,2,,,,,,,RSSSF,rsssf:chile72:401 ogol:6175332,,
 1972-0301,1972,Fase única,,34,1972-12-21,,Everton de Viña del Mar,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile72:402 ogol:6175336,,
-1972-0302,1972,Fase única,,34,,,Naval de Talcahuano,Lota Schwager,1,0,,,,,,,RSSSF,rsssf:chile72:403,,
+1972-0302,1972,Fase única,,34,1972-12-21,,Naval de Talcahuano,Lota Schwager,1,0,,,,,,,RSSSF,rsssf:chile72:403 ogol:6175337,,"data do ogol, que traz o jogo com o mando trocado (Lota Schwager 0-1 Los Náuticos)"
 1972-0303,1972,Fase única,,34,1972-12-20,,Universidad Católica,Deportes Temuco,0,5,,,,,,,RSSSF,rsssf:chile72:404 ogol:6175330,,
 1972-0304,1972,Fase única,,34,1972-12-21,,Deportes Concepción,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile72:405 ogol:6175338,,
 1972-0305,1972,Fase única,,34,1972-12-21,,Colo Colo,Unión La Calera,3,1,,,,,,,RSSSF,rsssf:chile72:406 ogol:6175334,,
@@ -7846,7 +7846,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-0270,1974,Fase única,,30,1975-01-12,,Naval de Talcahuano,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile74:363 ogol:5870940,,
 1974-0271,1974,Fase única,,31,1975-01-19,,Naval de Talcahuano,Colo Colo,3,1,,,,,,,RSSSF,rsssf:chile74:366 ogol:5870949,,
 1974-0272,1974,Fase única,,31,1974-10-30,,Deportes Temuco,Deportes La Serena,4,1,,,,,,,RSSSF,rsssf:chile74:367 ogol:5870798,,
-1974-0273,1974,Fase única,,31,,,Unión San Felipe,Deportes Antofagasta,1,2,,,,,,,RSSSF,rsssf:chile74:368,,
+1974-0273,1974,Fase única,,31,1975-01-19,,Unión San Felipe,Deportes Antofagasta,1,2,,,,,,,RSSSF,rsssf:chile74:368 ogol:5870951,,"data do ogol, que traz o jogo com o mando trocado (Regional Antofagasta 2-1 Unión San Felipe)"
 1974-0274,1974,Fase única,,31,1975-01-18,,Palestino,Unión Española,1,2,,,,,,,RSSSF,rsssf:chile74:369 ogol:5870946,,
 1974-0275,1974,Fase única,,31,1975-01-18,,Deportes Concepción,Lota Schwager,1,1,,,,,,,RSSSF,rsssf:chile74:370 ogol:5870944,,
 1974-0276,1974,Fase única,,31,1975-01-18,,Deportes Aviación,Magallanes,2,4,,,,,,,RSSSF,rsssf:chile74:371 ogol:5870943,,
@@ -8493,7 +8493,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0304,1976,Primeira fase,,34,1976-11-21,,Deportes Concepción,Rangers de Talca,0,1,,,,,,,RSSSF,rsssf:chile76:405 ogol:5870668,,
 1976-0305,1976,Primeira fase,,34,1976-11-21,,Palestino,Naval de Talcahuano,3,1,,,,,,,RSSSF,rsssf:chile76:406 ogol:5870664,,
 1976-0306,1976,Primeira fase,,34,1976-11-21,,Deportes Antofagasta,Lota Schwager,2,3,,,,,,,RSSSF,rsssf:chile76:407 ogol:5870666,,
-1976-0307,1976,Desempate do título,,,,,Unión Española,Everton de Viña del Mar,0,0,,,,,,,RSSSF,rsssf:chile76:431,,
+1976-0307,1976,Desempate do título,,,1976-11-25,,Unión Española,Everton de Viña del Mar,0,0,,,,,,,RSSSF,rsssf:chile76:431 ogol:5870670,,"data do ogol, que traz o jogo com o mando trocado (Everton 0-0 Unión Española)"
 1976-0308,1976,Desempate do título,,,1976-11-27,,Unión Española,Everton de Viña del Mar,1,3,,,,,,,RSSSF,rsssf:chile76:432 ogol:5870671,,(Replay)
 1977-0001,1977,Primeira fase,,1,1977-04-17,,Lota Schwager,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile77:36 ogol:5844715,,
 1977-0002,1977,Primeira fase,,1,1977-04-16,,Colo Colo,Deportes Ovalle,4,2,,,,,,,RSSSF,rsssf:chile77:37 ogol:5844716,,
@@ -9290,7 +9290,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0180,1979,Fase única,,20,1979-09-02,,Unión Española,Naval de Talcahuano,0,0,,,,,,,RSSSF,rsssf:chile79:457 ogol:5369962,,
 1979-0181,1979,Fase única,,21,1979-09-09,,Colo Colo,Audax Italiano,2,1,,,,,,,RSSSF,rsssf:chile79:460 ogol:5369972,,
 1979-0182,1979,Fase única,,21,1979-09-09,,Deportes Concepción,Ñublense,1,0,,,,,,,RSSSF,rsssf:chile79:461 ogol:5369975,,
-1979-0183,1979,Fase única,,21,,,Santiago Morning,Universidad Católica,1,2,,,,,,,RSSSF,rsssf:chile79:462,,
+1979-0183,1979,Fase única,,21,1979-09-08,,Santiago Morning,Universidad Católica,1,2,,,,,,,RSSSF,rsssf:chile79:462 ogol:5369968,,"data do ogol, que traz o jogo com o mando trocado (Univ. Católica 2-1 Santiago Morning)"
 1979-0184,1979,Fase única,,21,1979-09-09,,Santiago Wanderers,Deportes Temuco,1,4,,,,,,,RSSSF,rsssf:chile79:463 ogol:5369973,,
 1979-0185,1979,Fase única,,21,1979-09-09,,Cobreloa,Lota Schwager,3,0,,,,,,,RSSSF,rsssf:chile79:464 ogol:5369969,,
 1979-0186,1979,Fase única,,21,1979-09-08,,Palestino,Deportes Aviación,1,2,,,,,,,RSSSF,rsssf:chile79:465 ogol:5369967,,
@@ -9330,7 +9330,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0220,1979,Fase única,,25,1979-10-07,,Ñublense,Unión Española,0,0,,,,,,,RSSSF,rsssf:chile79:507 ogol:5370009,,
 1979-0221,1979,Fase única,,25,1979-10-06,,Audax Italiano,Naval de Talcahuano,3,1,,,,,,,RSSSF,rsssf:chile79:508 ogol:5370003,,
 1979-0222,1979,Fase única,,25,1979-10-07,,Deportes Concepción,Coquimbo Unido,2,0,,,,,,,RSSSF,rsssf:chile79:509 ogol:5370010,,
-1979-0223,1979,Fase única,,25,,,Santiago Morning,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile79:510,,
+1979-0223,1979,Fase única,,25,1979-10-06,,Santiago Morning,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile79:510 ogol:5370004,,"data do ogol, que traz o jogo com o mando trocado (Universidad de Chile 1-0 Santiago Morning)"
 1979-0224,1979,Fase única,,25,1979-10-07,,Santiago Wanderers,O'Higgins,2,3,,,,,,,RSSSF,rsssf:chile79:511 ogol:5370006,,
 1979-0225,1979,Fase única,,25,1979-10-07,,Cobreloa,Palestino,1,1,,,,,,,RSSSF,rsssf:chile79:512 ogol:5370005,,
 1979-0226,1979,Fase única,,26,1979-10-12,,Deportes Aviación,Colo Colo,1,3,,,,,,,RSSSF,rsssf:chile79:515 ogol:5370014,,
@@ -9346,7 +9346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0236,1979,Fase única,,27,1979-11-01,,Deportes Aviación,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile79:527 ogol:5370027,,
 1979-0237,1979,Fase única,,27,1979-10-21,,Lota Schwager,Naval de Talcahuano,1,1,,,,,,,RSSSF,rsssf:chile79:528 ogol:5370024,,
 1979-0238,1979,Fase única,,27,1979-10-21,,Deportes Temuco,Coquimbo Unido,4,0,,,,,,,RSSSF,rsssf:chile79:529 ogol:5370025,,
-1979-0239,1979,Fase única,,27,,,Universidad Católica,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile79:530,,
+1979-0239,1979,Fase única,,27,1979-10-31,,Universidad Católica,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile79:530 ogol:5370026,,"data do ogol, que traz o jogo com o mando trocado (Universidad de Chile 0-0 Univ. Católica)"
 1979-0240,1979,Fase única,,27,1979-10-20,,Ñublense,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile79:531 ogol:5370021,,
 1979-0241,1979,Fase única,,27,1979-11-08,,Audax Italiano,Palestino,0,0,,,,,,,RSSSF,rsssf:chile79:532 ogol:5370029,,
 1979-0242,1979,Fase única,,27,1979-10-20,,Deportes Concepción,Cobreloa,2,2,,,,,,,RSSSF,rsssf:chile79:533 ogol:5370022,,
@@ -10101,7 +10101,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0139,1982,Fase única,,18,1982-11-14,,Santiago Morning,Magallanes,1,2,,,,,,,RSSSF,rsssf:chile82:445 ogol:5333782,,
 1982-0140,1982,Fase única,,18,1982-11-13,,Audax Italiano,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile82:446 ogol:5333778,,
 1982-0141,1982,Fase única,,18,1982-11-14,,Deportes La Serena,Regional Atacama,2,1,,,,,,,RSSSF,rsssf:chile82:447 ogol:5333783,,
-1982-0142,1982,Fase única,,18,,,Palestino,Universidad de Chile,0,3,,,,,,,RSSSF,rsssf:chile82:448,,
+1982-0142,1982,Fase única,,18,1982-11-14,,Palestino,Universidad de Chile,0,3,,,,,,,RSSSF,rsssf:chile82:448 ogol:5333784,,"data do ogol, que traz o jogo com o mando trocado (Universidad de Chile 3-0 Palestino)"
 1982-0143,1982,Fase única,,18,1982-11-14,,Rangers de Talca,San Marcos de Arica,0,1,,,,,,,RSSSF,rsssf:chile82:449 ogol:5333781,,
 1982-0144,1982,Fase única,,18,1982-11-13,,Unión Española,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile82:450 ogol:5333777,,
 1982-0145,1982,Fase única,,19,1982-11-21,,Unión Española,Deportes Iquique,1,1,,,,,,,RSSSF,rsssf:chile82:453 ogol:5333792,,
@@ -11044,7 +11044,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0061,1985,Fase única,,7,1985-06-23,,San Marcos de Arica,Magallanes,2,0,,,,,,,ogol,ogol:5326631 ogol:5326631,,
 1985-0062,1985,Fase única,,7,1985-06-23,,Naval de Talcahuano,Unión San Felipe,1,1,,,,,,,ogol,ogol:5326632 ogol:5326632,,
 1985-0063,1985,Fase única,,7,1985-06-23,,Cobresal,Colo Colo,3,1,,,,,,,ogol,ogol:5326633 ogol:5326633,,
-1985-0064,1985,Fase única,,7,1985-06-23,,O'Higgins,San Luis de Quillota,4,0,,,,,,,ogol,ogol:5326634 ogol:5326634,,
+1985-0064,1985,Fase única,,7,1985-06-23,,O'Higgins,San Luis de Quillota,3,0,,,,,,,ogol,ogol:5326634 ogol:5326634,,o ogol traz 4-0; La Nación de 24/06/1985 e Wikipédia em inglês: 3-0 (CH-007)
 1985-0065,1985,Fase única,,7,1985-06-23,,Unión La Calera,Cobreloa,1,0,,,,,,,ogol,ogol:5326635 ogol:5326635,,
 1985-0066,1985,Fase única,,7,1985-06-23,,Universidad de Chile,Deportes Iquique,0,0,,,,,,,ogol,ogol:5326636 ogol:5326636,,
 1985-0067,1985,Fase única,,7,1985-06-23,,Universidad Católica,Unión Española,0,0,,,,,,,ogol,ogol:5326637 ogol:5326637,,
@@ -11118,7 +11118,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0135,1985,Fase única,,14,1985-08-04,,O'Higgins,Universidad Católica,1,2,,,,,,,ogol,ogol:5326705 ogol:5326705,,
 1985-0136,1985,Fase única,,14,1985-08-04,,San Luis de Quillota,Palestino,1,2,,,,,,,ogol,ogol:5326706 ogol:5326706,,
 1985-0137,1985,Fase única,,14,1985-08-04,,Unión Española,Huachipato,2,3,,,,,,,ogol,ogol:5326707 ogol:5326707,,
-1985-0138,1985,Fase única,,14,1985-08-04,,San Marcos de Arica,Everton de Viña del Mar,0,0,,,,,,,ogol,ogol:5326708 ogol:5326708,,
+1985-0138,1985,Fase única,,14,1985-08-04,,San Marcos de Arica,Everton de Viña del Mar,0,2,,,,,,,ogol,ogol:5326708 ogol:5326708,,o ogol traz 0-0; La Nación de 05/08/1985 e Wikipédia em inglês: 0-2 (CH-007)
 1985-0139,1985,Fase única,,14,1985-08-04,,Naval de Talcahuano,Deportes Concepción,0,0,,,,,,,ogol,ogol:5326709 ogol:5326709,,
 1985-0140,1985,Fase única,,14,1985-08-04,,Unión San Felipe,Deportes Iquique,1,0,,,,,,,ogol,ogol:5326710 ogol:5326710,,
 1985-0141,1985,Fase única,,15,1985-08-11,,Deportes Concepción,Cobresal,2,1,,,,,,,ogol,ogol:5326711 ogol:5326711,,
@@ -11232,7 +11232,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0249,1985,Fase única,,25,1985-10-13,,Universidad de Chile,Magallanes,0,1,,,,,,,ogol,ogol:5326819 ogol:5326819,,
 1985-0250,1985,Fase única,,25,1985-10-13,,San Marcos de Arica,San Luis de Quillota,2,0,,,,,,,ogol,ogol:5326820 ogol:5326820,,
 1985-0251,1985,Fase única,,26,1985-10-20,,Magallanes,San Marcos de Arica,2,1,,,,,,,ogol,ogol:5326821 ogol:5326821,,
-1985-0252,1985,Fase única,,26,1985-10-20,,San Luis de Quillota,O'Higgins,2,1,,,,,,,ogol,ogol:5326822 ogol:5326822,,
+1985-0252,1985,Fase única,,26,1985-10-20,,San Luis de Quillota,O'Higgins,2,2,,,,,,,ogol,ogol:5326822 ogol:5326822,,o ogol traz 2-1; La Nación de 21/10/1985 e Wikipédia em inglês: 2-2 (CH-007)
 1985-0253,1985,Fase única,,26,1985-10-20,,Unión San Felipe,Naval de Talcahuano,1,0,,,,,,,ogol,ogol:5326823 ogol:5326823,,
 1985-0254,1985,Fase única,,26,1985-10-20,,Audax Italiano,Deportes Concepción,0,0,,,,,,,ogol,ogol:5326824 ogol:5326824,,
 1985-0255,1985,Fase única,,26,1985-10-20,,Unión Española,Universidad Católica,2,2,,,,,,,ogol,ogol:5326825 ogol:5326825,,
@@ -11271,7 +11271,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0288,1985,Fase única,,29,1985-11-10,,Rangers de Talca,Cobreloa,0,1,,,,,,,ogol,ogol:5326858 ogol:5326858,,
 1985-0289,1985,Fase única,,29,1985-11-10,,Deportes Concepción,San Luis de Quillota,1,1,,,,,,,ogol,ogol:5326859 ogol:5326859,,
 1985-0290,1985,Fase única,,29,1985-11-10,,Cobresal,Magallanes,1,0,,,,,,,ogol,ogol:5326860 ogol:5326860,,
-1985-0291,1985,Fase única,,30,1985-11-16,,Palestino,Audax Italiano,5,1,,,,,,,ogol,ogol:5326870 ogol:5326870,,
+1985-0291,1985,Fase única,,30,1985-11-16,,Audax Italiano,Palestino,1,5,,,,,,,ogol,ogol:5326870,,o ogol traz Palestino 5-1 Audax Italiano; La Nación de 17/11/1985 e Wikipédia em inglês dão o Audax como mandante (CH-007)
 1985-0292,1985,Fase única,,30,1985-11-17,,Unión San Felipe,Everton de Viña del Mar,0,1,,,,,,,ogol,ogol:5326861 ogol:5326861,,
 1985-0293,1985,Fase única,,30,1985-11-17,,San Luis de Quillota,Universidad Católica,1,3,,,,,,,ogol,ogol:5326862 ogol:5326862,,
 1985-0294,1985,Fase única,,30,1985-11-17,,Magallanes,Deportes Concepción,1,0,,,,,,,ogol,ogol:5326863 ogol:5326863,,
@@ -11308,7 +11308,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0325,1985,Fase única,,33,1985-12-04,,Unión La Calera,Magallanes,1,3,,,,,,,ogol,ogol:5326895 ogol:5326895,,
 1985-0326,1985,Fase única,,33,1985-12-04,,Palestino,San Luis de Quillota,3,1,,,,,,,ogol,ogol:5326896 ogol:5326896,,
 1985-0327,1985,Fase única,,33,1985-12-04,,Universidad de Chile,Cobresal,4,3,,,,,,,ogol,ogol:5326897 ogol:5326897,,
-1985-0328,1985,Fase única,,33,1985-12-04,,Everton de Viña del Mar,San Marcos de Arica,5,1,,,,,,,ogol,ogol:5326898 ogol:5326898,,
+1985-0328,1985,Fase única,,33,1985-12-04,,Everton de Viña del Mar,San Marcos de Arica,3,1,,,,,,,ogol,ogol:5326898 ogol:5326898,,o ogol traz 5-1; La Nación de 05/12/1985 e Wikipédia em inglês: 3-1 (CH-007)
 1985-0329,1985,Fase única,,33,1985-12-04,,Universidad Católica,O'Higgins,1,0,,,,,,,ogol,ogol:5326899 ogol:5326899,,
 1985-0330,1985,Fase única,,33,1985-12-04,,Deportes Concepción,Naval de Talcahuano,2,4,,,,,,,ogol,ogol:5326900 ogol:5326900,,
 1985-0331,1985,Fase única,,34,1985-12-08,,Unión Española,Universidad de Chile,2,0,,,,,,,ogol,ogol:5326901 ogol:5326901,,
@@ -11541,7 +11541,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0178,1986,Primeira fase,,20,1986-11-02,,Universidad Católica,Audax Italiano,3,0,,,,,,,ogol,ogol:5324234 ogol:5324234,,
 1986-0179,1986,Primeira fase,,20,1986-11-02,,Palestino,Cobreloa,1,1,,,,,,,ogol,ogol:5324235 ogol:5324235,,
 1986-0180,1986,Primeira fase,,20,1986-11-02,,San Luis de Quillota,Unión Española,2,1,,,,,,,ogol,ogol:5324236 ogol:5324236,,
-1986-0181,1986,Primeira fase,,21,1986-11-09,,Everton de Viña del Mar,Rangers de Talca,1,0,,,,,,,ogol,ogol:5324237 ogol:5324237,,
+1986-0181,1986,Primeira fase,,21,1986-11-09,,Everton de Viña del Mar,Rangers de Talca,3,0,,,,,,,ogol,ogol:5324237 ogol:5324237,,"o ogol traz 1-0; Wikipédia em inglês: 3-0, que fecha a tabela da RSSSF (CH-013)"
 1986-0182,1986,Primeira fase,,21,1986-11-09,,Unión San Felipe,Naval de Talcahuano,3,0,,,,,,,ogol,ogol:5324238 ogol:5324238,,
 1986-0183,1986,Primeira fase,,21,1986-11-09,,Cobresal,Fernández Vial,1,0,,,,,,,ogol,ogol:5324239 ogol:5324239,,
 1986-0184,1986,Primeira fase,,21,1986-11-09,,Cobreloa,Universidad de Chile,2,0,,,,,,,ogol,ogol:5324240 ogol:5324240,,
@@ -12118,7 +12118,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0208,1988,Fase única,,27,1988-12-28,,Everton de Viña del Mar,Deportes Valdivia,1,2,,,,,,,ogol,ogol:5276046 ogol:5276046,,
 1988-0209,1988,Fase única,,27,1988-12-28,,Deportes La Serena,Cobreloa,1,1,,,,,,,ogol,ogol:5276047 ogol:5276047,,
 1988-0210,1988,Fase única,,27,1988-12-30,,O'Higgins,Palestino,1,2,,,,,,,ogol,ogol:5276041 ogol:5276041,,
-1988-0211,1988,Fase única,,27,1988-12-30,,Unión Española,Deportes Concepción,3,0,,,,,,,ogol,ogol:5276042 ogol:5276042,,
+1988-0211,1988,Fase única,,27,1988-12-30,,Unión Española,Deportes Concepción,3,1,,,,,,,ogol,ogol:5276042 ogol:5276042,,o ogol traz 3-0; La Nación de 31/12/1988 e Wikipédia em inglês: 3-1 (CH-013)
 1988-0212,1988,Fase única,,27,1988-12-30,,Naval de Talcahuano,Universidad de Chile,0,0,,,,,,,ogol,ogol:5276043 ogol:5276043,,
 1988-0213,1988,Fase única,,27,1988-12-30,,Colo Colo,Huachipato,2,1,,,,,,,ogol,ogol:5276044 ogol:5276044,,
 1988-0214,1988,Fase única,,27,1988-12-30,,Fernández Vial,Universidad Católica,1,3,,,,,,,ogol,ogol:5276045 ogol:5276045,,
@@ -12140,7 +12140,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0230,1988,Fase única,,29,1989-01-08,,Everton de Viña del Mar,Deportes La Serena,1,3,,,,,,,ogol,ogol:5276063 ogol:5276063,,
 1988-0231,1988,Fase única,,26,1989-01-11,,Universidad Católica,Everton de Viña del Mar,4,1,,,,,,,ogol,ogol:5276034 ogol:5276034,,
 1988-0232,1988,Fase única,,26,1989-01-11,,Palestino,Unión Española,2,0,,,,,,,ogol,ogol:5276038 ogol:5276038,,
-1988-0233,1988,Fase única,,30,1989-01-15,,Deportes Iquique,Everton de Viña del Mar,4,1,,,,,,,ogol,ogol:5276064 ogol:5276064,,
+1988-0233,1988,Fase única,,30,1989-01-15,,Deportes Iquique,Everton de Viña del Mar,4,2,,,,,,,ogol,ogol:5276064 ogol:5276064,,"o ogol traz 4-1; Wikipédia em inglês: 4-2, que fecha a tabela da RSSSF (CH-013)"
 1988-0234,1988,Fase única,,30,1989-01-15,,Deportes La Serena,Fernández Vial,2,0,,,,,,,ogol,ogol:5276065 ogol:5276065,,
 1988-0235,1988,Fase única,,30,1989-01-15,,Cobreloa,Colo Colo,1,0,,,,,,,ogol,ogol:5276066 ogol:5276066,,
 1988-0236,1988,Fase única,,30,1989-01-15,,Deportes Valdivia,Naval de Talcahuano,3,1,,,,,,,ogol,ogol:5276067 ogol:5276067,,
@@ -12246,7 +12246,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-0096,1989,Fase única,,10,1989-11-08,,Cobreloa,Fernández Vial,1,0,,,,,,,ogol,ogol:5272378 ogol:5272378,,
 1989-0097,1989,Fase única,,13,1989-11-11,,Rangers de Talca,Cobresal,1,2,,,,,,,ogol,ogol:5272395 ogol:5272395,,
 1989-0098,1989,Fase única,,13,1989-11-11,,O'Higgins,Cobreloa,3,1,,,,,,,ogol,ogol:5272400 ogol:5272400,,
-1989-0099,1989,Fase única,,13,1989-11-11,,Unión Española,Fernández Vial,1,1,,,,,,,ogol,ogol:5272402 ogol:5272402,,
+1989-0099,1989,Fase única,,13,1989-11-11,,Unión Española,Fernández Vial,2,2,,,,,,,ogol,ogol:5272402 ogol:5272402,,"o ogol traz 1-1; Wikipédia em inglês: 2-2, que fecha a tabela da RSSSF (CH-013)"
 1989-0100,1989,Fase única,,13,1989-11-12,,Deportes Concepción,Deportes La Serena,1,0,,,,,,,ogol,ogol:5272396 ogol:5272396,,
 1989-0101,1989,Fase única,,13,1989-11-12,,Deportes Iquique,Colo Colo,0,1,,,,,,,ogol,ogol:5272397 ogol:5272397,,
 1989-0102,1989,Fase única,,13,1989-11-12,,Unión San Felipe,Everton de Viña del Mar,3,0,,,,,,,ogol,ogol:5272398 ogol:5272398,,
@@ -12396,7 +12396,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0006,1990,Fase única,,1,1990-07-15,,O'Higgins,Universidad Católica,3,4,,,,,,,ogol,ogol:5257812 ogol:5257812,,
 1990-0007,1990,Fase única,,1,1990-07-15,,Deportes Concepción,Huachipato,1,1,,,,,,,ogol,ogol:5257813 ogol:5257813,,
 1990-0008,1990,Fase única,,1,1990-07-15,,Everton de Viña del Mar,Deportes La Serena,0,0,,,,,,,ogol,ogol:5257814 ogol:5257814,,
-1990-0009,1990,Fase única,,2,1990-07-22,,Universidad Católica,Everton de Viña del Mar,2,1,,,,,,,ogol,ogol:5257815 ogol:5257815,,
+1990-0009,1990,Fase única,,2,1990-07-22,,Universidad Católica,Everton de Viña del Mar,2,1,,,,,,,ogol,ogol:5257815 ogol:5257815,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 2-0
 1990-0010,1990,Fase única,,2,1990-07-22,,Colo Colo,Naval de Talcahuano,3,2,,,,,,,ogol,ogol:5257816 ogol:5257816,,
 1990-0011,1990,Fase única,,2,1990-07-22,,O'Higgins,Unión Española,2,1,,,,,,,ogol,ogol:5257817 ogol:5257817,,
 1990-0012,1990,Fase única,,2,1990-07-22,,Deportes La Serena,Deportes Concepción,2,2,,,,,,,ogol,ogol:5257818 ogol:5257818,,
@@ -12484,7 +12484,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0094,1990,Fase única,,12,1990-09-23,,Palestino,Universidad de Chile,3,2,,,,,,,ogol,ogol:5257899 ogol:5257899,,
 1990-0095,1990,Fase única,,12,1990-09-23,,O'Higgins,Colo Colo,1,0,,,,,,,ogol,ogol:5257900 ogol:5257900,,
 1990-0096,1990,Fase única,,12,1990-09-23,,Deportes Concepción,Santiago Wanderers,2,1,,,,,,,ogol,ogol:5257901 ogol:5257901,,
-1990-0097,1990,Fase única,,13,1990-09-29,,Unión Española,Deportes La Serena,1,1,,,,,,,ogol,ogol:5257902 ogol:5257902,,
+1990-0097,1990,Fase única,,13,1990-09-29,,Unión Española,Deportes La Serena,1,1,,,,,,,ogol,ogol:5257902 ogol:5257902,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 0-0
 1990-0098,1990,Fase única,,13,1990-09-29,,Deportes Iquique,Palestino,1,2,,,,,,,ogol,ogol:5257903 ogol:5257903,,
 1990-0099,1990,Fase única,,13,1990-09-29,,Cobresal,O'Higgins,3,2,,,,,,,ogol,ogol:5257904 ogol:5257904,,
 1990-0100,1990,Fase única,,13,1990-09-29,,Santiago Wanderers,Cobreloa,1,1,,,,,,,ogol,ogol:5257905 ogol:5257905,,
@@ -12531,7 +12531,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0141,1990,Fase única,,18,1990-11-01,,Deportes La Serena,Cobreloa,0,2,,,,,,,ogol,ogol:5257946 ogol:5257946,,
 1990-0142,1990,Fase única,,18,1990-11-01,,Universidad Católica,Deportes Concepción,3,3,,,,,,,ogol,ogol:5257947 ogol:5257947,,
 1990-0143,1990,Fase única,,18,1990-11-01,,O'Higgins,Everton de Viña del Mar,4,0,,,,,,,ogol,ogol:5257948 ogol:5257948,,
-1990-0144,1990,Fase única,,18,1990-11-01,,Huachipato,Palestino,0,0,,,,,,,ogol,ogol:5257949 ogol:5257949,,
+1990-0144,1990,Fase única,,18,1990-11-01,,Huachipato,Palestino,0,0,,,,,,,ogol,ogol:5257949 ogol:5257949,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 1-1
 1990-0145,1990,Fase única,,19,1990-11-04,,Deportes Iquique,Colo Colo,0,2,,,,,,,ogol,ogol:5257950 ogol:5257950,,
 1990-0146,1990,Fase única,,19,1990-11-04,,Cobreloa,Universidad Católica,1,1,,,,,,,ogol,ogol:5257951 ogol:5257951,,
 1990-0147,1990,Fase única,,19,1990-11-04,,Santiago Wanderers,Fernández Vial,1,2,,,,,,,ogol,ogol:5257952 ogol:5257952,,
@@ -12610,7 +12610,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0220,1990,Fase única,,28,1990-12-29,,Universidad Católica,Huachipato,1,0,,,,,,,ogol,ogol:5258025 ogol:5258025,,
 1990-0221,1990,Fase única,,28,1990-12-29,,Deportes Concepción,Fernández Vial,1,1,,,,,,,ogol,ogol:5258026 ogol:5258026,,
 1990-0222,1990,Fase única,,28,1990-12-29,,Naval de Talcahuano,Universidad de Chile,2,1,,,,,,,ogol,ogol:5258027 ogol:5258027,,
-1990-0223,1990,Fase única,,28,1990-12-29,,O'Higgins,Cobresal,1,0,,,,,,,ogol,ogol:5258048 ogol:5258048,,
+1990-0223,1990,Fase única,,28,1990-12-29,,O'Higgins,Cobresal,0,0,,,,,,,ogol,ogol:5258048 ogol:5258048,,"o ogol traz 1-0; Wikipédia em inglês: 0-0, que fecha a tabela da RSSSF (CH-013)"
 1990-0224,1990,Fase única,,28,1990-12-30,,Cobreloa,Santiago Wanderers,5,0,,,,,,,ogol,ogol:5258028 ogol:5258028,,
 1990-0225,1990,Fase única,,29,1991-01-05,,Fernández Vial,Cobreloa,0,0,,,,,,,ogol,ogol:5258031 ogol:5258031,,
 1990-0226,1990,Fase única,,29,1991-01-06,,Deportes Iquique,Naval de Talcahuano,1,3,,,,,,,ogol,ogol:5258029 ogol:5258029,,
@@ -12841,7 +12841,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0211,1991,Fase única,,27,1991-11-28,,Deportes La Serena,Universidad de Chile,1,1,,,,,,,ogol,ogol:5249718 ogol:5249718,,
 1991-0212,1991,Fase única,,27,1991-11-28,,Santiago Wanderers,Unión Española,0,0,,,,,,,ogol,ogol:5249719 ogol:5249719,,
 1991-0213,1991,Fase única,,27,1991-11-28,,Palestino,Coquimbo Unido,2,1,,,,,,,ogol,ogol:5249720 ogol:5249720,,
-1991-0214,1991,Fase única,,27,1991-11-28,,O'Higgins,Deportes Concepción,4,2,,,,,,,ogol,ogol:5249721 ogol:5249721,,
+1991-0214,1991,Fase única,,27,1991-11-28,,O'Higgins,Deportes Concepción,4,2,,,,,,,ogol,ogol:5249721 ogol:5249721,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 4-1
 1991-0215,1991,Fase única,,27,1991-11-28,,Fernández Vial,Cobresal,1,0,,,,,,,ogol,ogol:5249722 ogol:5249722,,
 1991-0216,1991,Fase única,,27,1991-11-28,,Provincial Osorno,Colo Colo,2,2,,,,,,,ogol,ogol:5249723 ogol:5249723,,
 1991-0217,1991,Fase única,,28,1991-11-30,,Colo Colo,Palestino,1,1,,,,,,,ogol,ogol:5249724 ogol:5249724,,
@@ -13268,7 +13268,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0158,1993,Fase única,,20,1993-11-11,,Deportes Iquique,Palestino,2,0,,,,,,,ogol,ogol:5247513 ogol:5247513,,
 1993-0159,1993,Fase única,,20,1993-11-11,,Coquimbo Unido,O'Higgins,1,2,,,,,,,ogol,ogol:5247514 ogol:5247514,,
 1993-0160,1993,Fase única,,20,1993-11-11,,Deportes Antofagasta,Cobreloa,1,3,,,,,,,ogol,ogol:5247515 ogol:5247515,,
-1993-0161,1993,Fase única,,21,1993-11-13,,Everton de Viña del Mar,Unión Española,2,1,,,,,,,ogol,ogol:5247516 ogol:5247516,,
+1993-0161,1993,Fase única,,21,1993-11-13,,Everton de Viña del Mar,Unión Española,2,1,,,,,,,ogol,ogol:5247516 ogol:5247516,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 3-1
 1993-0162,1993,Fase única,,21,1993-11-13,,Deportes Antofagasta,Deportes Temuco,1,2,,,,,,,ogol,ogol:5247517 ogol:5247517,,
 1993-0163,1993,Fase única,,21,1993-11-13,,Provincial Osorno,Universidad Católica,0,2,,,,,,,ogol,ogol:5247518 ogol:5247518,,
 1993-0164,1993,Fase única,,21,1993-11-13,,O'Higgins,Deportes Iquique,5,2,,,,,,,ogol,ogol:5247519 ogol:5247519,,
@@ -13438,7 +13438,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0088,1994,Fase única,,12,1994-08-20,,Colo Colo,Deportes Antofagasta,2,0,,,,,,,ogol,ogol:5241917 ogol:5241917,,
 1994-0089,1994,Fase única,,12,1994-08-20,,O'Higgins,Palestino,1,0,,,,,,,ogol,ogol:5241918 ogol:5241918,,
 1994-0090,1994,Fase única,,12,1994-08-21,,Cobresal,Unión Española,1,2,,,,,,,ogol,ogol:5241919 ogol:5241919,,
-1994-0091,1994,Fase única,,12,1994-08-21,,Universidad Católica,Universidad de Chile,1,0,,,,,,,ogol,ogol:5241920 ogol:5241920,,
+1994-0091,1994,Fase única,,12,1994-08-21,,Universidad Católica,Universidad de Chile,1,0,,,,,,,ogol,ogol:5241920 ogol:5241920,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 0-1
 1994-0092,1994,Fase única,,12,1994-08-21,,Rangers de Talca,Deportes La Serena,1,2,,,,,,,ogol,ogol:5241921 ogol:5241921,,
 1994-0093,1994,Fase única,,12,1994-08-21,,Cobreloa,Deportes Temuco,2,2,,,,,,,ogol,ogol:5241922 ogol:5241922,,
 1994-0094,1994,Fase única,,12,1994-08-21,,Provincial Osorno,Everton de Viña del Mar,3,3,,,,,,,ogol,ogol:5241923 ogol:5241923,,
@@ -13655,7 +13655,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0065,1995,Fase única,,9,1995-06-10,,Unión Española,Deportes Antofagasta,5,3,,,,,,,ogol,ogol:5237546 ogol:5237546,,
 1995-0066,1995,Fase única,,9,1995-06-10,,Huachipato,Colo Colo,2,3,,,,,,,ogol,ogol:5237547 ogol:5237547,,
 1995-0067,1995,Fase única,,9,1995-06-10,,Coquimbo Unido,Universidad Católica,0,0,,,,,,,ogol,ogol:5237548 ogol:5237548,,
-1995-0068,1995,Fase única,,9,1995-06-11,,Palestino,Deportes La Serena,2,0,,,,,,,ogol,ogol:5237549 ogol:5237549,,
+1995-0068,1995,Fase única,,9,1995-06-11,,Palestino,Deportes La Serena,2,0,,,,,,,ogol,ogol:5237549 ogol:5237549,,placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 2-1; data 11/06 do ogol e da Wikipédia em espanhol (o Transfermarkt dá 10/06)
 1995-0069,1995,Fase única,,9,1995-06-11,,Cobreloa,Deportes Concepción,1,1,,,,,,,ogol,ogol:5237550 ogol:5237550,,
 1995-0070,1995,Fase única,,9,1995-06-11,,Deportes Temuco,Everton de Viña del Mar,3,1,,,,,,,ogol,ogol:5237551 ogol:5237551,,
 1995-0071,1995,Fase única,,9,1995-06-11,,Provincial Osorno,O'Higgins,0,0,,,,,,,ogol,ogol:5237552 ogol:5237552,,
@@ -13997,7 +13997,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0167,1996,Fase única,,21,1996-09-07,,Deportes Concepción,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile96:241 ogol:5221179,,
 1996-0168,1996,Fase única,,21,1996-09-07,,Audax Italiano,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile96:242 ogol:5221176,,
 1996-0169,1996,Fase única,,22,1996-09-11,,Unión Española,Regional Atacama,7,0,,,,,,,RSSSF,rsssf:chile96:245 ogol:5221187,,
-1996-0170,1996,Fase única,,22,,,Audax Italiano,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile96:246,,
+1996-0170,1996,Fase única,,22,1996-09-10,,Audax Italiano,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile96:246 ogol:5221183,,"data do ogol, que traz o jogo com o mando trocado (Universidad de Chile 0-0 Audax Italiano)"
 1996-0171,1996,Fase única,,22,1996-09-11,,Universidad Católica,Provincial Osorno,4,3,,,,,,,RSSSF,rsssf:chile96:247 ogol:5221186,,
 1996-0172,1996,Fase única,,22,1996-09-11,,Santiago Wanderers,Palestino,2,2,,,,,,,RSSSF,rsssf:chile96:248 ogol:5221185,,
 1996-0173,1996,Fase única,,22,1996-09-11,,O'Higgins,Coquimbo Unido,2,1,,,,,,,RSSSF,rsssf:chile96:249 ogol:5221188,,

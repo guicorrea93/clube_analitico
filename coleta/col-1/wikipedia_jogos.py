@@ -88,14 +88,118 @@ def _celulas(linha: str) -> list[str]:
 
 # CO-004: anos com a 3ª e a 4ª volta em listas sem cabeçalho (4 células: "América | 1 | 0 | Medellín"; 3 células: "Quindío ||
 # 2–1 || América") ou com o cabeçalho "Res." (1963)
-ANOS_LISTAS = {1954, 1955, 1958, 1959, 1960, 1961, 1963, 1974}   # 1954 e 1974: datas dos títulos das rodadas (CO-020)
+# 1953 (CO-022, 23/12/2026): a leitura das listas pega o Quindío 1-0 Santa Fe da fecha 19, que a da matriz perdia e com o
+# qual a tabela da RSSSF (col53:14) fecha
+ANOS_LISTAS = {1953, 1954, 1955, 1958, 1959, 1960, 1961, 1963, 1974}   # 1954 e 1974: datas dos títulos das rodadas (CO-020)
 ANOS_TEXTO = {1989}   # CO-006: jogos em texto solto sob os títulos das rodadas
+# CO-004 (23/12/2026): a lista por rodada de 1966 tem 350 dos 364 jogos (fechas 11, 15, 22 e 46 incompletas); a tabela de
+# confrontos no fim da página (dois placares por célula, um por linha) tem os 364: os jogos que faltam na lista saem dela
+ANOS_COMPLEMENTO = {1966}
+
+
+def _matriz_multilinha(ls: list[str], ano: int) -> list[tuple[str, str, int, int, int]]:
+    """Tabela de confrontos com os placares de cada célula em linhas seguidas ("|1:1" e "2:1" na linha de baixo): devolve
+    [(mandante, visitante, gm, gv, nº da linha do placar)]. Mandante é o clube da linha; visitante, a sigla da coluna."""
+    saida, siglas, mand, col, dentro = [], [], None, -1, False
+    for i, l in enumerate(ls):
+        s = l.strip()
+        if s.startswith("!") and (a := _alvo(s)):
+            if not dentro:
+                siglas = []
+            dentro = True
+            siglas.append(a)
+            continue
+        if not dentro:
+            continue
+        if s.startswith("|}"):
+            dentro = False
+            continue
+        if s.startswith("|-"):
+            mand, col = None, -1
+            continue
+        if s.startswith("|") and mand is None and (ma := re.search(r"\[\[([^\]|]+)", s)):
+            mand = ma.group(1).strip()
+            continue
+        if s.startswith("|") and mand:
+            col += 1
+            cel = s[1:]
+        elif mand and s:
+            cel = s   # 2º placar da célula, na linha de baixo
+        else:
+            continue
+        for ms in _SCORE.finditer(_limpa(cel)):
+            if 0 <= col < len(siglas):
+                saida.append((mand, siglas[col], int(ms.group(1)), int(ms.group(2)), i))
+    return saida
+
+
+def _complemento(js: list[Jogo], ls: list[str], chave: str, ano: int) -> list[Jogo]:
+    """CO-004 (1966): jogos da tabela de confrontos que a lista por rodada não tem (por par mandante x visitante e placar;
+    o que a lista já tem fica como está; jogo com o mando trocado entre a lista e a tabela de confrontos, o mesmo placar
+    visto do outro lado, conta como o mesmo jogo e fica o da lista). Sem rodada nem data: a tabela de confrontos não diz."""
+    from clubes_col import clube
+    tem = Counter((clube(j.mandante, ano), clube(j.visitante, ano), j.gm, j.gv) for j in js)
+    resto = []
+    for m, v, gm, gv, i in _matriz_multilinha(ls, ano):
+        k = (clube(m, ano), clube(v, ano), gm, gv)
+        if tem[k] > 0:
+            tem[k] -= 1
+        else:
+            resto.append((m, v, gm, gv, i))
+    novos = []
+    for m, v, gm, gv, i in resto:
+        trocado = (clube(v, ano), clube(m, ano), gv, gm)
+        if tem[trocado] > 0:   # Medellín x Nacional (fechas 12 e 25): a lista e a tabela de confrontos trocam o mando
+            tem[trocado] -= 1
+            continue
+        novos.append(Jogo(linha=i, mandante=m, visitante=v, gm=gm, gv=gv, fase="",
+                          nota="jogo da tabela de confrontos da Wikipédia em espanhol (falta na lista por rodada; sem data) (CO-004)",
+                          texto=f"wiki-es_{chave.replace(' ', '_')}:{i}"))
+    return novos
+
 
 def jogos(chave: str) -> list[Jogo]:
+    js = _jogos(chave)
+    ano = int(chave[:4])
+    if ano in ANOS_COMPLEMENTO:
+        ls = (PASTA / f"es_{chave.replace(' ', '_')}.txt").read_text(encoding="utf-8").splitlines()
+        js += _complemento(js, ls, chave, ano)
+    if ano <= 1990 and any(j.data is None or j.rodada is None for j in js):
+        _datas_das_listas(js, chave, ano)
+    return js
+
+
+def _datas_das_listas(js: list[Jogo], chave: str, ano: int) -> None:
+    """CO-020 (23/12/2026): jogos sem data ou sem rodada (lidos da tabela de confrontos, ou de anos em que a lista só é lida
+    para isto) recebem a data e a rodada do mesmo jogo (mandante, visitante e placar) na leitura das listas por rodada da
+    mesma página. Só preenche o que está vazio; nenhum jogo entra nem sai."""
+    from clubes_col import clube
+    k = lambda j: (clube(j.mandante, ano), clube(j.visitante, ano), j.gm, j.gv)
+    torneio = {"", "Apertura", "Finalización"}   # 1968: a lista por rodada cobre o ano todo (fase "") e a matriz, os dois torneios
+    pool: dict[tuple, list[Jogo]] = {}
+    for a in _jogos(chave, forca_listas=True):
+        if a.data or a.rodada is not None:
+            pool.setdefault(k(a), []).append(a)
+    for j in js:
+        if (j.data is None or j.rodada is None) and pool.get(k(j)):
+            # com rodada conhecida, só o jogo da mesma rodada (o mesmo par pode repetir o placar em outra volta)
+            cands = [a for a in pool[k(j)] if (j.rodada is None or a.rodada == j.rodada)
+                     and (a.fase == j.fase or ("" in {a.fase, j.fase} and {a.fase, j.fase} <= torneio))]
+            if not cands:
+                continue
+            a = cands[0]
+            pool[k(j)].remove(a)
+            j.data = j.data or a.data
+            j.rodada = j.rodada if j.rodada is not None else a.rodada
+
+
+def _jogos(chave: str, forca_listas: bool = False) -> list[Jogo]:
     arq = PASTA / f"es_{chave.replace(' ', '_')}.txt"
     ls = arq.read_text(encoding="utf-8").splitlines()
     ano = int(chave[:4])
-    listas = ano in ANOS_LISTAS   # CO-004: formatos de lista só destes anos (nos outros, a leitura de antes já fecha)
+    # CO-004: formatos de lista só destes anos (nos outros, a leitura de antes já fecha); forca_listas: leitura só para as
+    # datas e rodadas (CO-020)
+    listas = ano in ANOS_LISTAS or forca_listas
     saida: list[tuple[str, str, Jogo]] = []   # (seção, tipo, jogo)
     tit: dict[int, str] = {}
     rodada = data = None
@@ -265,6 +369,16 @@ def jogos(chave: str) -> list[Jogo]:
         if listas and not nivel_tab and (mf := re.match(r"^'''\s*Fecha\s+(\d+)(.*)$", s, re.I)):   # CO-004: rodada fora da tabela
             rodada, data = int(mf.group(1)), _data(_limpa(mf.group(2)), ano)
             continue
+        # CO-020 (23/12/2026): rodada e data em texto solto antes da tabela ("Fecha 01 (abril 19)", 1953 e 1955;
+        # "</center>Fecha 01 mayo 11", 1958 e 1959) ou a data sozinha embaixo do título da rodada ("3 de febrero de 1963")
+        if listas and not nivel_tab and s and not s.startswith(("|", "!", "{", "=", "*", "#")):
+            limpo = _limpa(s)
+            if (mf := re.match(r"^(?:Liga Colombiana \d{4}\s*)?Fecha\s+(\d+)\b\s*(.{0,30})$", limpo, re.I)):
+                rodada, data = int(mf.group(1)), _data(mf.group(2), ano)
+                continue
+            if rodada is not None and re.fullmatch(r"\d{1,2} de [a-záéíóú]+(?: de \d{4})?", limpo, re.I):
+                data = _data(limpo, ano)
+                continue
         if s.startswith("{|"):
             nivel_tab += 1
             if nivel_tab == 1:

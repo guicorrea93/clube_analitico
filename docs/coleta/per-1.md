@@ -102,7 +102,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1996 | 16 | 240 (240) | 636 | 0 | 0 / 1 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1997 | 14 | 182 (182) | 502 | 0 | 3 / 0 | Alianza Lima | RSSSF (peru97) |
 | 1998 | 12 | 267 (267) | 684 | 664 | 4 / 0 | Universitario | RSSSF (peru98:718+peru98:722) |
-| 1999 | 13 | 267 (267) | 779 | 771 | 0 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1999 | 13 | 268 (268) | 781 | 771 | 1 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2000 | 12 | 266 (265) | 769 | 718 | 2 / 2 | Universitario | RSSSF (peru00:784+peru00:795) |
 | 2001 | 12 | 268 (268) | 791 | 782 | 2 / 0 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2002 | 12 | 266 (266) | 762 | 753 | 3 / 0 | Sporting Cristal | RSSSF (peru02) |
@@ -472,7 +472,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 1975
 
-- placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (es 0-1): fica a RSSSF; a tabela publicada também diverge noutros jogos e não decide; falta uma 3ª fonte (jornal da época)
+- placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (07/12/1975): não há divergência de placar. A matriz da primeira fase da Wikipédia em espanhol também dá 1-1 (match_MEL_ALI=1—1); o 0-1 que a revisão comparou é o jogo da Liguilla Final, que a es escreve como Melgar 0-1 Alianza Lima e a RSSSF como Alianza Lima 1-0 Melgar (15/02/1976): mesmo resultado, só o mando muda. A linha do Alianza Lima na tabela publicada (34 19-12-3 62-25) fecha com o 1-1 (conferido 23/12/2026)
 - tabela publicada x jogos — peru75:14: Universitario tabela [34, 16, 10, 8, 43, 38] jogos [35, 15, 10, 10, 44, 41] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru75:14: Melgar tabela [34, 12, 14, 8, 48, 39] jogos [34, 12, 15, 7, 48, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Juan Aurich tabela [34, 12, 13, 9, 36, 26] jogos [34, 11, 13, 10, 36, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -766,16 +766,13 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 1999
 
-- placar da RSSSF x Wikipédia em espanhol (PE-017): Juan Aurich 3-1 Alianza Atlético (es 2-0): fica a RSSSF; a tabela publicada diverge por outro motivo (jogo a menos) e não decide; falta uma 3ª fonte
-- tabela publicada x jogos — peru99:34: Alianza Atlético tabela [22, 6, 7, 9, 35, 38] jogos [21, 6, 7, 8, 35, 36] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — peru99:34: Juan Aurich tabela [22, 4, 6, 12, 21, 38] jogos [21, 3, 6, 12, 19, 38] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — peru99:424: Melgar tabela [22, 11, 3, 8, 44, 30] jogos [22, 11, 3, 8, 42, 30] — a diferença vem de Melgar x Juan Aurich (1999-02-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru99:424: Cienciano tabela [22, 7, 9, 6, 27, 27] jogos [22, 7, 9, 6, 29, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru99:424: Juan Aurich tabela [22, 8, 3, 11, 26, 32] jogos [22, 8, 3, 11, 26, 30] — a diferença vem de Melgar x Juan Aurich (1999-02-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru99:810: Melgar tabela [44, 20, 9, 15, 79, 57] jogos [44, 20, 9, 15, 77, 57] — a diferença vem de Melgar x Juan Aurich (1999-02-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru99:810: Cienciano tabela [44, 17, 14, 13, 59, 52] jogos [44, 17, 14, 13, 61, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru99:810: Alianza Atlético tabela [44, 13, 13, 18, 71, 66] jogos [43, 13, 13, 17, 71, 64] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — peru99:810: Juan Aurich tabela [44, 12, 9, 23, 47, 70] jogos [43, 11, 9, 23, 45, 68] — a diferença vem de Melgar x Juan Aurich (1999-02-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- placar da RSSSF x Wikipédia em espanhol (PE-017): Juan Aurich 3-1 Alianza Atlético, Clausura (08/12/1999): a matriz do Clausura da Wikipédia em espanhol também dá 3-1 (match_JA_AAS=3–1), e a linha do Alianza Atlético na tabela do Clausura (22 7-6-9 36-28) fecha com ele. O 2-0 que a revisão comparou é o Juan Aurich x Alianza Atlético do Apertura, que faltava na rodada 22 da RSSSF: entra com 2-0, o placar da es, o único com que a tabela do Apertura da RSSSF fecha para os dois clubes (Juan Aurich 22 4-6-12 21-38; Alianza Atlético 22 6-7-9 35-38); data não publicada (conferido 23/12/2026)
+- tabela publicada x jogos — peru99:424: Melgar tabela [22, 11, 3, 8, 44, 30] jogos [22, 11, 3, 8, 42, 30] — a outra tabela publicada (peru99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru99:424: Cienciano tabela [22, 7, 9, 6, 27, 27] jogos [22, 7, 9, 6, 29, 25] — a outra tabela publicada (peru99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru99:424: Juan Aurich tabela [22, 8, 3, 11, 26, 32] jogos [22, 8, 3, 11, 26, 30] — a outra tabela publicada (peru99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru99:810: Melgar tabela [44, 20, 9, 15, 79, 57] jogos [44, 20, 9, 15, 77, 57] — a outra tabela publicada (peru99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru99:810: Cienciano tabela [44, 17, 14, 13, 59, 52] jogos [44, 17, 14, 13, 61, 50] — a outra tabela publicada (peru99) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — peru99:810: Juan Aurich tabela [44, 12, 9, 23, 47, 70] jogos [44, 12, 9, 23, 47, 68] — a outra tabela publicada (peru99) fecha com os jogos: o erro é desta tabela
 - corrigido — None x None (1999-10-10): nota sobre o jogo anterior (Cienciano 2-0 Sporting Cristal), não é jogo
 - decidido fora de campo — Melgar Juan Aurich (1999-02-13): awarded 2-0
 - abandonado/suspenso, sem valer — Alianza Lima Sport Boys (1999-10-23): abd at 1-1 in 28'

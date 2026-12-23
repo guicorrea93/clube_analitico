@@ -2698,3 +2698,51 @@ ven-1.
    comum (rsssf_sul.py), que lê "not continued" como "continued" e não lê título de grupo com data nem tabela com a
    posição sem ponto (contornado na arg-3; pode afetar outras ligas).
 8. **Próximo:** os achados que pedem 3ª fonte e os trabalhos grandes (CO-016, CO-020, CO-022, CH-028, ARG2-013).
+
+## Recado — pendências, parte final: achados da 3ª fonte e trabalhos grandes — 23/12/2026
+
+1. **O que foi feito** (pedido do Guilherme, 23/12):
+   - **arg-1:** QU-005: datas de 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista de jogos
+     do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados depois, pelo
+     Crónicas y Estadísticas).
+   - **arg-2:** ARG2-013: a Primera Nacional 2026 inteira pela Wikipédia em espanhol (D-30; a RSSSF ainda não tem), 670
+     jogos, com a ESPN de prova (668 iguais em placar e data); campeão Godoy Cruz, vice Tristán Suárez. ARG2-012 em parte:
+     5 placares trocados (1938: 2; 1955: 3), onde só a Wikipédia fecha a tabela; os outros 25 ficam com a RSSSF.
+   - **chi-1:** CH-007 (4 placares e 1 mando, pelo La Nación) e CH-013 (7 trocas e mais 5 correções de 1986-1990) feitos;
+     CH-028 em parte (17 datas novas).
+   - **col-1:** CO-004 (1966 com os 364 jogos) e CO-015 (1977 e 1979: 2 placares pela tabela da fase; os 6 da ESPN ficam,
+     explicados) feitos; CO-020 em parte (1562 datas e 1164 rodadas novas); CO-022 em parte (jogos que faltavam em 1953 e
+     2005 Finalización, desempate de 1972 como fase própria, conferência só com a tabela da mesma fase, diagnóstico
+     explicado linha a linha); CO-016 em parte (bônus de 1990 e 1991 na observação).
+   - **per-1:** PE-017: entrou o Juan Aurich 2-0 Alianza Atlético do Apertura de 1999, que faltava.
+   - **ven-1:** VEN1-007: Luifer Hernández, artilheiro de 2023, com 17 gols (lista oficial da Liga FUTVE; era 18).
+   - **bol-1 (BOL1-013), ecu-2 (ECU2-005) e ecu-1 (EC-017):** sem troca; as tabelas confirmam o pacote, e a data de 2006
+     da ecu-1 já estava certa. Só explicação nos relatórios.
+2. **Commit:** o deste recado (`Pendências da América do Sul: achados da 3ª fonte e trabalhos grandes`).
+3. **Teste de carga:** OK nos dois testes na chi-1, per-1, ven-1, col-1 e arg-2, rodados pelos agentes e de novo por mim.
+   A arg-1 dá OK no teste da América do Sul e TRAVADO no comum por 2 datas que já estavam assim antes: 1937 River x Boca
+   em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; o ano a conferir).
+4. **Pedidos ao banco/painel (agente 1):** recarregar `arg-1`, `arg-2`, `chi-1`, `col-1`, `per-1` e `ven-1` (todas já estão
+   no banco; mudam jogos, placares, datas, classificações e, na ven-1, um artilheiro) e regerar o painel delas. A `arg-1`
+   esbarra nas 2 datas do item 3 no teste comum: as linhas são as mesmas da versão que está no banco. A `bol-1`, a `ecu-1` e
+   a `ecu-2` não mudaram de pacote.
+5. **Decisões:** nenhuma nova. Regra usada nos placares sem 3ª fonte: troca só onde a outra fonte fecha a tabela
+   publicada e a RSSSF não; nos outros, fica a RSSSF com a explicação.
+6. **O que não deu:**
+   - CO-016: o banco guarda pontos inteiros (`ajuste_pontos`, `pontos`), e os bônus em fração de ponto ficam só na
+     observação. Para pôr fração, o esquema e o carregador teriam de mudar (agente 1).
+   - CO-020: 1950-1952, 1969-1973, 1976, 1980, 1981 e 1984-1988 sem datas na fonte; 1974, 1982 e 1983 parciais; 1949 fica,
+     porque as datas da Wikipédia diferem de 1 a 4 dias das do ogol.
+   - CO-022: 139 divergências sem 2ª fonte dos jogos.
+   - Ainda na col-1: 1995/96, com 18 jogos nas tabelas de grupo e 19 na página; 1956, 1964 e 1975, com clubes duas vezes
+     no mesmo dia.
+   - CH-028: o resto das datas sem fonte.
+   - EC-017: 1988 sem 3ª fonte.
+   - ARG2-012: as 104 datas diferentes da amostra não foram tratadas (as 68 de 1965 ficam).
+7. **Onde a revisão deve olhar primeiro:**
+   - a arg-2 de 2026: 670 jogos novos, de fonte única com a ESPN de prova, e 2 clubes novos no pacote (Ciudad de Bolívar e
+     Ferrocarril Midland);
+   - a col-1 de 1966 (14 jogos tirados da tabela de confrontos, sem rodada nem data) e o desempate de 1972;
+   - os 2 placares de 1977 e 1979 da col-1.
+8. **Próximo:** as pendências pedidas pelo Guilherme estão fechadas (menos as deixadas por escopo). A próxima etapa é a
+   ver com ele: 4º nível, letra c ou as copas antigas.

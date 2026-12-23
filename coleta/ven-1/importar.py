@@ -49,6 +49,12 @@ VICE_LISTA = {"1969": "vice pelas listas de campeões (RSSSF, Wikipédia em ingl
                       "da página (venez69) o Deportivo Italia fica em 2º, empatado em pontos e saldo, pelo goal average"}
 TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}
+# VEN1-007 (23/12/2026): gols do artilheiro em que a lista usada perde para duas fontes que concordam:
+# temporada -> ({jogador: gols}, fonte que passa a valer)
+ARTILHEIROS_GOLS: dict[str, tuple[dict[str, int], str]] = {
+    "2023": ({"Luifer Hernández": 17}, "Liga FUTVE (goleadores por temporada), Anexo da Wikipédia em espanhol e StatsCrew; "
+                                       "a Wikipédia em inglês dá 18"),
+}
 
 
 ORDEM_POR_DATA = {"2025"}   # RC5-032
@@ -608,6 +614,10 @@ if __name__ == "__main__":
         TOPS[t_], TOPS_FONTE[t_] = v_, "Wikipédia em inglês (lista de campeões)"
     for t_, v_ in artilheiros_rsssf().items():
         TOPS[t_], TOPS_FONTE[t_] = v_, "RSSSF (veneztops.html)"
+    for t_, (gols_, fonte_) in ARTILHEIROS_GOLS.items():
+        assert {j for j, _, _ in TOPS[t_]} == set(gols_), (t_, TOPS[t_])
+        TOPS[t_] = [(j, c, gols_[j]) for j, c, _ in TOPS[t_]]
+        TOPS_FONTE[t_] = fonte_
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

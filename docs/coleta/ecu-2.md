@@ -359,6 +359,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 ### 2009
 
 - a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); o Atlético Audaz tem "237" gols sofridos na tabela da 2ª etapa (erro de digitação de 27). A tabela da RSSSF fecha com os jogos.
+- Deportivo Azogues 0-0 Imbabura (28/06/2009, rodada 18, ECU2-005): fica o 0-0 da RSSSF. A lista da Fecha 18 da Wikipédia em espanhol dá 2-0, mas a matriz de resultados da mesma página dá 0-0, e as duas tabelas publicadas da primeira etapa (RSSSF e Wikipédia em espanhol: Deportivo Azogues 18 8-3-7 26-21; Imbabura 18 7-6-5 23-22) só fecham com o 0-0 (com 2-0 seriam 9-2-7 28-21 e 7-5-6 23-24). Conferido 23/12/2026; jornal da época não achado.
 - tabela publicada x jogos — wiki-es_2009:63: Independiente del Valle tabela [18, 9, 7, 2, 38, 18] jogos [18, 9, 7, 2, 39, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2009:63: Grecia de Chone tabela [18, 8, 5, 5, 24, 26] jogos [18, 8, 5, 5, 25, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2009:743: Grecia de Chone tabela [18, 8, 5, 5, 28, 26] jogos [18, 7, 5, 6, 27, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)

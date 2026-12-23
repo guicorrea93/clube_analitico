@@ -1209,7 +1209,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1945
 
-- o historiadeboca dá 03/10/1945 para Gimnasia La Plata 1-1 Boca Juniors (RSSSF: 09/09); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
+- Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 (data da RSSSF, que fica) e foi suspenso aos 50' com 0-1, por falta de garantias; completado em 03/10/1945, com dois tempos de 20 minutos; o historiadeboca dá 03/10/1945, a data em que o jogo terminou (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas") (QU-005)
 - corrigido — River Plate x Boca Juniors (1945-07-29): River Plate 1-0 Boca Juniors foi em 29/07/1945 (13ª rodada), como dizem o historiadeboca, a lista de superclássicos da RSSSF (bocariverpro.html) e a Wikipédia em espanhol; a página do ano diz 22/07 (QU-005)
 
 ### 1946
@@ -1247,7 +1247,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1954
 
-- o historiadeboca dá 18/10/1954 para Ferro Carril Oeste 0-0 Boca Juniors (RSSSF: 16/10); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
+- Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 (data da RSSSF, que fica) e foi suspenso aos 35' pela chuva; completado em 18/10/1954, com dois tempos de 28 e 27 minutos; o historiadeboca dá 18/10/1954, a data em que o jogo terminou (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas") (QU-005)
 
 ### 1955
 
@@ -1610,7 +1610,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1977 Metropolitano
 
-- o historiadeboca dá 19/08/1977 para Boca Juniors 2-1 Vélez Sarsfield (RSSSF: 21/08); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
+- corrigido — Boca Juniors x Vélez Sarsfield (1977-08-19): Boca Juniors 2-1 Vélez Sarsfield foi na sexta, 19/08/1977 (antecipado: o Boca jogou a Copa Joan Gamper em Barcelona em 22 e 24/08), como dizem o historiadeboca, a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais) e a Wikipédia em espanhol da temporada; a página do ano põe o jogo na rodada de 21/08 (QU-005)
 - abandonado/suspenso, sem valer — Argentinos Juniors 1-1 Quilmes (1977-02-20): Suspended in 45' because the rain
 - abandonado/suspenso, sem valer — Vélez Sarsfield 2-2 Boca Juniors (1977-02-20): Suspended in 45' because the rain
 - abandonado/suspenso, sem valer — Banfield 0-1 Huracán (1977-02-20): Suspended in 45' because the rain
@@ -1722,7 +1722,6 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1989/90
 
-- o historiadeboca dá 25/03/1990 para Deportivo Mandiyú 2-2 Boca Juniors (RSSSF, ogol e footballdatabase: 18/03); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
 - ogol: 380 jogos casados (edição 22764 do ogol, 380 jogos)
 - tabela publicada x jogos — arg90:24: Rosario Central tabela [38, 16, 13, 9, 45, 36] jogos [38, 17, 13, 8, 46, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg90:345: Independiente tabela [19, 9, 8, 2, 33, 20] jogos [38, 16, 14, 8, 54, 36] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1745,7 +1744,9 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg90:345: San Lorenzo tabela [19, 3, 9, 7, 22, 31] jogos [38, 10, 15, 13, 44, 50] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — arg90:345: Racing de Córdoba tabela [19, 4, 6, 9, 20, 28] jogos [38, 11, 10, 17, 32, 48] — sobram 19 jogo(s) do clube na página
 - tabela publicada x jogos — arg90:345: Chaco For Ever tabela [19, 4, 6, 9, 26, 38] jogos [38, 10, 12, 16, 40, 56] — sobram 19 jogo(s) do clube na página
+- corrigido — Deportivo Mandiyú x Boca Juniors (1990-03-25): Deportivo Mandiyú 2-2 Boca Juniors foi em 25/03/1990, adiado da 27ª rodada (18/03), como dizem o historiadeboca e a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais: 21/03 Unión, 25/03 Mandiyú, nenhum jogo em 18/03); a página do ano (e o ogol, o footballdatabase e o worldfootball, que a seguem) põe 18/03 (QU-005)
 - corrigido — Newell's Old Boys x Boca Juniors (1990-04-08): Newell's 1-2 Boca suspenso aos 89' e não continuado: o resultado que valeu é 0-2 (historiadeboca; a tabela da RSSSF só fecha assim: Newell's 40-43, Boca 49-35) (QU-004)
+- data diferente no ogol — Deportivo Mandiyú x Boca Juniors: RSSSF 1990-03-25, ogol 1990-03-18; fica a da RSSSF
 - placar diferente no ogol — Deportivo Mandiyú x Platense (1990-04-08): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - decidido fora de campo — Newell's Old Boys 1-2 Boca Juniors (1990-04-08): Suspended in 89'; not continued
 

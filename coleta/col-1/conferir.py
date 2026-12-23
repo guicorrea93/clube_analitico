@@ -197,9 +197,12 @@ def _melhor(tb: dict, jogos: list) -> tuple[list, str]:
             c = calc.get(r["clube"], [0] * 6)
             if pub != c:
                 dif.append((r["clube"] or r["nome"], pub, c))
-        if melhor is None or len(dif) < len(melhor[0]):
-            melhor = (dif, nome)
-    return melhor
+        # CO-022 (23/12/2026): no empate de linhas divergentes, a variante mais perto da tabela (menor soma das diferenças):
+        # a tabela cortada em duas (1979, col79:15 e :22) ficava com os jogos só entre os clubes dela ("faltam 16 jogos")
+        dist = sum(abs(a - b) for _, pub, c in dif for a, b in zip(pub, c))
+        if melhor is None or (len(dif), dist) < (len(melhor[0]), melhor[2]):
+            melhor = (dif, nome, dist)
+    return melhor[:2]
 
 
 def conferir_tabelas(p: dict) -> list[tuple]:

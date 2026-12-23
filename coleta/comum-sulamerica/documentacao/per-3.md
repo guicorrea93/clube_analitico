@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 1459 (1458 com placar); **gols:** 4362; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 260; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 130 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 811e84e8.
+- **No banco:** ainda não; **último commit do pacote:** 2c8553c8.
 - **Observação da competição:** 3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)").
 
 ## 2. Edições, fontes e regras

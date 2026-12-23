@@ -783,7 +783,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **arg49 · 246:** «Estudiantes de La Plata Gimnasia» → «Estudiantes de La Plata  Gimnasia»: um espaço só entre o visitante e o local do jogo: era lido como 'Gimnasia 1-0 Gimnasia' (AR-016)
 - **arg98 · 61:** «River Plate   1-3 Rosario» → «River Plate   1-3 Rosario Central»: 'Rosario' sozinho não era reconhecido e o jogo caía (AR-014)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
 
 - **1923 Asociación · arg23:820:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - **1923 Asociación · arg23:824:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
@@ -797,6 +797,8 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1976 Nacional · arg76:2071:** [fase = Desempate do grupo] Talleres x Newell's de 14/12 desempata o grupo, antes das semifinais (AR-025)
 - **1965 · arg65:198:** [abandonado] Independiente 2-2 Racing Club suspenso aos 68' e não continuado; a tabela publicada não conta o jogo (33 jogos para os dois)
 - **1945 · arg45:154:** [data = 1945-07-29] River Plate 1-0 Boca Juniors foi em 29/07/1945 (13ª rodada), como dizem o historiadeboca, a lista de superclássicos da RSSSF (bocariverpro.html) e a Wikipédia em espanhol; a página do ano diz 22/07 (QU-005)
+- **1977 Metropolitano · arg77:731:** [data = 1977-08-19] Boca Juniors 2-1 Vélez Sarsfield foi na sexta, 19/08/1977 (antecipado: o Boca jogou a Copa Joan Gamper em Barcelona em 22 e 24/08), como dizem o historiadeboca, a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais) e a Wikipédia em espanhol da temporada; a página do ano põe o jogo na rodada de 21/08 (QU-005)
+- **1989/90 · arg90:482:** [data = 1990-03-25] Deportivo Mandiyú 2-2 Boca Juniors foi em 25/03/1990, adiado da 27ª rodada (18/03), como dizem o historiadeboca e a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais: 21/03 Unión, 25/03 Mandiyú, nenhum jogo em 18/03); a página do ano (e o ogol, o footballdatabase e o worldfootball, que a seguem) põe 18/03 (QU-005)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 5)
 
@@ -806,12 +808,10 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **2016/17:** Tigre 0-1 Gimnasia La Plata (, espn:462684) jogo que só a ESPN tem
 - **1936 Copa de Oro:** River Plate 4-2 San Lorenzo (Final, rsssf:arg-oro36:9) jogo único; o 2-1 de Bernabé Ferreyra desviou em Chividini; o 3-2 é de Cavadini (outras fontes: Canteli)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 18)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
 
-- **1945:** o historiadeboca dá 03/10/1945 para Gimnasia La Plata 1-1 Boca Juniors (RSSSF: 09/09); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
-- **1954:** o historiadeboca dá 18/10/1954 para Ferro Carril Oeste 0-0 Boca Juniors (RSSSF: 16/10); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
-- **1977 Metropolitano:** o historiadeboca dá 19/08/1977 para Boca Juniors 2-1 Vélez Sarsfield (RSSSF: 21/08); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
-- **1989/90:** o historiadeboca dá 25/03/1990 para Deportivo Mandiyú 2-2 Boca Juniors (RSSSF, ogol e footballdatabase: 18/03); sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF (QU-005)
+- **1945:** Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 (data da RSSSF, que fica) e foi suspenso aos 50' com 0-1, por falta de garantias; completado em 03/10/1945, com dois tempos de 20 minutos; o historiadeboca dá 03/10/1945, a data em que o jogo terminou (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas") (QU-005)
+- **1954:** Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 (data da RSSSF, que fica) e foi suspenso aos 35' pela chuva; completado em 18/10/1954, com dois tempos de 28 e 27 minutos; o historiadeboca dá 18/10/1954, a data em que o jogo terminou (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas") (QU-005)
 - **1908:** Nacional de Buenos Aires: eliminado depois de 2 jogos, anulados (nota da página); fica no fim da classificação, fora da tabela publicada (AR-020)
 - **1929:** classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x Barracas Central, Quilmes x Sportivo Barracas) mais os desempates, o 3º lugar e a final (AR-020)
 - **1929:** Muitos clubes com 2 jogos em 22/12/1929 e 29/12/1929: são os W.O. das desistências ("[Dec 22]" antes de cada um, na página); fica a data da fonte (AR-023).
@@ -859,7 +859,7 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): campeão e pódio (AR-001 a AR-016, QU-001), datas (AR-022, QU-002, AR-024), fases (AR-025, AR-026), jogos (AR-018, AR-034: o 1926 Amateurs passou de 43 para 325 jogos), artilheiros (AR-027 a AR-030), clubes (AR-031, AR-032, AR-033) e o Apertura 2026 (AR-043).
 - Abertos fechados em 24/11: AR-020 (1929 pelas tabelas dos grupos, com os W.O.; Nacional de 1908 no fim; 1965 explicado), AR-021 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 128 marcas novas) e QU-003 (25 jogos adiados casados com a ESPN pela data dela).
-- Ainda aberto: QU-005 (datas de jogos do Boca de 1945, 1954, 1977 e 1989/90 diferentes do historiadeboca: falta 3ª fonte; a Wikipédia em espanhol não traz as datas desses anos). Para a revisão: em 1912 Asociación os jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.
+- QU-005 (23/12/2026, 3ª fonte): 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista de jogos do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados depois, pelo Crónicas y Estadísticas; o historiadeboca dá a data em que terminaram). Travas do teste comum, de antes: 1937 River x Boca em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; ano a conferir). Para a revisão: em 1912 Asociación os jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.
 - Decisão do Guilherme pedida pela revisão e já respondida: 1891 só Saint Andrew's (D-07 b; o pacote já era assim).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):

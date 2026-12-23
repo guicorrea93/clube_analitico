@@ -67,6 +67,11 @@ def id_edicao(e: Edicao) -> str:
     return re.sub(r"[^0-9a-z]+", "-", chave(e.temporada))
 
 
+def _rotulo(fonte: str) -> str:
+    """Nome da fonte de uma tabela ("arg2-55", "arg2025" ou, ARG2-013, "wiki-es_2026")."""
+    return "Wikipédia es" if fonte.startswith("wiki-") else "RSSSF"
+
+
 def especial(esp: str) -> str:
     return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p"}.get(esp, "")
 
@@ -278,7 +283,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             pts_calc = r["v"] * pv + r["e"]
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            "pts": r["pts"], "ajuste": r["pts"] - pts_calc if e.temporada != "1988/89" else 0,
-                           "obs": r.get("obs", ""), "fonte": f"RSSSF ({pub['fonte']})"})
+                           "obs": r.get("obs", ""), "fonte": f"{_rotulo(pub['fonte'])} ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
         for c in sorted(set(clubes) - {r["clube"] for r in linhas} if e.temporada in FORA_DA_TABELA else ()):
             x = calc.get(c, [0] * 6)
@@ -354,7 +359,7 @@ def gravar(eds: list[dict]) -> None:
         "slug": SLUG, "nome": "Segunda Divisão Argentina", "nome_curto": "Argentino 2ª div.", "tipo": "liga", "nivel": 2,
         "pais": "ARG", "pais_nome": "Argentina", "regiao": None, "confederacao": "CONMEBOL", "rotulo_painel": "Argentino 2ª divisão",
         "menu_painel": "Argentina · 2ª divisão", "do_painel": "da 2ª divisão argentina", "o_painel": "a 2ª divisão argentina",
-        "observacao": "2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia "
+        "observacao": "2ª divisão argentina de 1899 a 2026 (2026 pela Wikipédia em espanhol, D-30), com o nome de cada época: Segunda División (1899-1910), Intermedia "
                       "(1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B "
                       "(1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por "
                       "título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; "
@@ -409,8 +414,9 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                nomes_fonte[j["m"]][f"rsssf:{x.mandante}"].append(e.ano_inicio)
-                nomes_fonte[j["v"]][f"rsssf:{x.visitante}"].append(e.ano_inicio)
+                pf = "wiki-es" if x.texto.startswith("wiki-") else "rsssf"   # ARG2-013: 2026 pela Wikipédia es
+                nomes_fonte[j["m"]][f"{pf}:{x.mandante}"].append(e.ano_inicio)
+                nomes_fonte[j["v"]][f"{pf}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
             esp = especial(j["esp"])
             obs = []
@@ -457,7 +463,7 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            fonte_id = f"rsssf:{x.texto}" if x else ex["fonte_id"]
+            fonte_id = (x.texto if x.texto.startswith("wiki-") else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             k = idx[id(j)]
             go = og["ligado"].get(k)
             if go:
@@ -494,7 +500,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
-                                  "RSSSF", fonte_id,
+                                  "Wikipédia (es)" if x and x.texto.startswith("wiki-") else "RSSSF", fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -513,11 +519,11 @@ def gravar(eds: list[dict]) -> None:
             for r in tb["linhas"]:
                 # clube só da tabela (ex.: Hurlingham 1891, que abandonou sem jogar) também entra no clubes.csv
                 if r["clube"] in CLUBES:
-                    so_tabela[r["clube"]][f"rsssf:{r['nome']}"].append(e.ano_inicio)
+                    so_tabela[r["clube"]][f"{'wiki-es' if tb['fonte'].startswith('wiki-') else 'rsssf'}:{r['nome']}"].append(e.ano_inicio)
                 L["tabelas_publicadas"].append([e.temporada, nome_fase(tb["t"].fase, fases) if "hist" not in tb["fonte"] else
                                                 "classificação final",
                                                 tb["t"].grupo, r["pos"], r["nome"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"],
-                                                r["gc"], r["pts"], f"RSSSF ({tb['fonte']}, linha {tb['t'].linha})"])
+                                                r["gc"], r["pts"], f"{_rotulo(tb['fonte'])} ({tb['fonte']}, linha {tb['t'].linha})"])
         # artilheiros: lista da RSSSF; sem ela, a contagem dos gols com autor (quando quase todos os gols têm autor)
         tops = TOPS.get(e.temporada)
         if tops:
@@ -535,12 +541,15 @@ def gravar(eds: list[dict]) -> None:
         vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else ""   # sem campeão, sem vice (ARG2-010, D-31)
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("tabela anual (soma das fases de grupos do Apertura e do Clausura)" if e.soma_de else
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice, "RSSSF",
+                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
+                             "Wikipédia (es); ESPN" if e.wiki else "RSSSF",
                              "; ".join(x for x in (e.obs, OBS_EDICAO.get(e.temporada, "")) if x)])
         n_tab = len(vistas)
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
-                                 f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, '-')})" +
+                                 (f"campeão {d['campeao']} (Wikipédia es: {d['camp_txt']}; a RSSSF ainda não tem a temporada)"
+                                  if e.wiki else
+                                  f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, '-')})") +
                                  ("; divergências explicadas no relatório" if n_div else "")])
     # clubes: os campeões das edições sem jogos (só a lista de campeões) também entram
     for d in eds:
@@ -640,11 +649,12 @@ def relatorio(eds: list[dict]) -> None:
               "(1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera "
               "Nacional (2019/20 em diante). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu "
               "como Primera B Metropolitana (hoje a 3ª divisão).", "",
-              "**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais "
+              "**Edições:** 143, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais "
               "em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois "
               "campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 "
               "foram abandonados, sem campeão. 2025: campeão pela página "
-              "da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, "
+              "da temporada (a lista vai até 2024). 2026 (ARG2-013, D-30): jogos e tabelas da Wikipédia em espanhol, conferidos "
+              "com a ESPN (a RSSSF ainda não tem a temporada). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, "
               "1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).", "",
               "**Reservas:** times reservas que jogaram (e às vezes ganharam) a 2ª divisão entram como clube à parte, "
               "\"<clube> (reservas)\" (1902-1906, 1922-1923, 1934 Liga, 1935, 1936, 1939); em 1905, o segundo time de um clube "
@@ -659,7 +669,8 @@ def relatorio(eds: list[dict]) -> None:
               "rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga "
               "`arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com "
               "minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, "
-              "Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.", "",
+              "Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice. Wikipédia em espanhol: os jogos e as tabelas "
+              "de 2026 (a RSSSF ainda não tem; `data/coleta/arg-2/wikipedia/es_2026.txt`).", "",
               "**Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) é fase própria (\"Reducido: ...\"). "
               "A promoção contra a 1ª divisão (\"Desempate da promoção (contra a 1ª divisão)\") e os desempates de acesso, de vaga "
               "e de rebaixamento começam por \"Desempate\" e não contam na tabela; os clubes da 1ª divisão que só jogam a promoção "

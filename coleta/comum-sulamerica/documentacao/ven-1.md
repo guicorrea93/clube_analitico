@@ -465,7 +465,7 @@ Registradas em `coleta/ven-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010/11 · espn:311428:** [gm = 3, gv = 0] a ESPN dá 15-0; a tabela final da RSSSF só fecha com 3-0 (gols pró do El Vigía e contra do Caroní)
 - **2010/11 · espn:311418:** [placar oficial 0-3] a ESPN dá 0-0 e a RSSSF lista o jogo sem placar; a tabela final da RSSSF conta vitória do Mineros por 3-0 (provável W.O.)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 20)
 
 - **1986:** fase final: a Wikipédia em espanhol dá Marítimo 3-1 Estudiantes de Mérida na rodada de 13/04; a RSSSF dá Marítimo 0-0 Estudiantes (30/04) e Estudiantes 2-1 Marítimo (31/05), sem jogo em 13/04. Fica a RSSSF: uma das duas tabelas da página (venez86) fecha com os jogos dela (VEN1-009)
 - **1973:** os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em cada um ("02.11 ... (Forfeit)"), provavelmente a da decisão; fica a da fonte (VEN1-010)
@@ -483,6 +483,10 @@ Registradas em `coleta/ven-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010/11:** o Clausura 2011 tem 82 jogos sem placar na RSSSF: 81 vêm da ESPN; o Caroní x Zulia não está em nenhuma das duas (pela tabela final, o Zulia venceu por 3-0)
 - **2011/12:** a página da RSSSF só tem as tabelas: os jogos vêm da ESPN, que não tem dois do Apertura (Mineros x Zamora, 2-1 para o Mineros pela tabela, e Carabobo x Aragua, 1-1 pela tabela)
 - **2015:** o Torneo de Adecuación 2015 conta como título na RSSSF (Zamora); a Wikipédia em inglês não o conta como temporada
+- **1991/92:** artilheiro Andreas Vogler (Caracas FC) com 22 gols, como a lista da RSSSF (veneztops) e a lista oficial da Liga FUTVE (https://ligafutve.org/goleadores-por-temporada/); a página do ano na RSSSF (venez92, "Topscorer: Andreas Vogler (Caracas; GER) 25 goals") e o Anexo da Wikipédia em espanhol dão 25. Duas fontes contra duas: fica a base (VEN1-007, conferido 23/12/2026)
+- **1995/96:** artilheiro José Luis Dolgetta (Caracas FC) com 22 gols, como a lista da RSSSF (veneztops) e a lista oficial da Liga FUTVE (https://ligafutve.org/goleadores-por-temporada/); a página do ano na RSSSF (venez96, "Topscorers (whole season)") e o Anexo da Wikipédia em espanhol dão 24, provavelmente com mais uma fase. Duas fontes contra duas: fica a base (VEN1-007, conferido 23/12/2026)
+- **2022:** artilheiro Kevin Viveros (Carabobo FC) com 21 gols, como a Wikipédia em inglês e a Liga FUTVE (estatísticas da temporada 2022 e lista de goleadores por temporada, https://ligafutve.org/goleadores-por-temporada/); o Anexo da Wikipédia em espanhol (Viveros e Juan Camilo Zapata, 18) e a StatsCrew (18 em 28 jogos) contam só a primeira fase (VEN1-007, conferido 23/12/2026)
+- **2023:** artilheiro Luifer Hernández (Academia Puerto Cabello) com 17 gols, como a lista oficial da Liga FUTVE (https://ligafutve.org/goleadores-por-temporada/), o Anexo da Wikipédia em espanhol e a StatsCrew (25 jogos, 17 gols: https://www.statscrew.com/worldfootball/stats/p-hernalui001); a Wikipédia em inglês dá 18 (fonte citada: Soccerway), que era o número do pacote até 23/12/2026 (VEN1-007)
 
 ### Identidade dos clubes
 
@@ -534,6 +538,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Jogos que nenhuma fonte tem: Lara x Zamora (1992/93), Caroní x Zulia (Clausura 2011), Mineros x Zamora e Carabobo x Aragua (Apertura 2011); a tabela final dá o resultado de cada um (explicado no relatório).
 - Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.
 - Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).
+- VEN1-007 (23/12/2026): Luifer Hernández, artilheiro de 2023, com 17 gols (lista oficial da Liga FUTVE; era 18); os outros anos ficam.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-1.md`):
 

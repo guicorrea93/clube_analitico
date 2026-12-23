@@ -41,8 +41,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "Abertos fechados em 24/11: AR-020 (1929 pelas tabelas dos grupos, com os W.O.; Nacional de 1908 no fim; 1965 "
         "explicado), AR-021 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 128 marcas novas) e QU-003 (25 "
         "jogos adiados casados com a ESPN pela data dela).",
-        "Ainda aberto: QU-005 (datas de jogos do Boca de 1945, 1954, 1977 e 1989/90 diferentes do historiadeboca: falta "
-        "3ª fonte; a Wikipédia em espanhol não traz as datas desses anos). Para a revisão: em 1912 Asociación os jogos de "
+        "QU-005 (23/12/2026, 3ª fonte): 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista "
+        "de jogos do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados "
+        "depois, pelo Crónicas y Estadísticas; o historiadeboca dá a data em que terminaram). Travas do teste comum, de "
+        "antes: 1937 River x Boca em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; ano a conferir). Para a revisão: em 1912 Asociación os jogos de "
         "Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.",
         "Decisão do Guilherme pedida pela revisão e já respondida: 1891 só Saint Andrew's (D-07 b; o pacote já era assim).",
     ],
@@ -60,6 +62,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "CH-017 (gol da ESPN sem lado; 'Gabriel 2Vargas'), CH-022 (grupos herdados; 5º lugar do Provincial de 1968), CH-023 "
         "(1969: datas do ogol da fase final fora dos outros jogos; par repetido sem data só casa com placar igual) e CH-028 "
         "(calendário do ogol de 1964, 1971, 1977 e 1982 completo: 918 jogos ganharam data).",
+        "Em 23/12/2026: CH-007 (4 placares e 1 mando corrigidos com o La Nación), CH-013 (7 trocas e mais 5 correções de "
+        "1986-1990) e CH-028 em parte (17 datas novas; o resto sem fonte).",
         "Sem fonte: o ogol não tem jogos de 1952 a 1957 (calendários vazios na origem); 1986, Everton x Rangers com 2 gols a "
         "menos que a tabela da chilehist (explicado no relatório).",
     ],
@@ -76,8 +80,14 @@ PENDENCIAS: dict[str, list[str]] = {
         "(1948 e 1949 pela tabela de confrontos da RSSSF), CO-016 (bônus da fase final na observação), CO-017 (artilheiros "
         "de 2008 em diante pela Wikipédia em espanhol), CO-018, CO-020 (data no título da rodada: 976 jogos) e as chaves "
         "'wiki:' do CORRIGE, que nunca valeram (finais do Apertura de 1974-1982).",
-        "Ainda abertos: CO-006 (1986 e 1988: a Wikipédia não tem os jogos que faltam), CO-004 (1966: 350 de 364), CO-015 "
-        "(placares de 2001-2018 que só uma 3ª fonte decide) e CO-022 (esperados() e diagnóstico do relatório).",
+        "Em 23/12/2026: CO-004 (1966 com os 364 jogos, pela tabela de confrontos da Wikipédia), CO-015 (1977 e 1979: 2 "
+        "placares corrigidos pela tabela da fase; os 6 da ESPN ficam com a RSSSF, explicados), CO-020 em parte (1562 datas "
+        "novas; 1950-1952, 1969-1973, 1976, 1980, 1981 e 1984-1988 sem datas na fonte), CO-022 em parte (jogos que faltavam "
+        "em 1953 e 2005 Finalización, desempate de 1972 como fase própria, diagnóstico explicado linha a linha; 139 "
+        "divergências sem 2ª fonte) e CO-016 em parte (bônus de 1990 e 1991 na observação; fração de ponto não cabe no "
+        "banco, que guarda pontos inteiros).",
+        "Ainda abertos: CO-006 (1986 e 1988: a Wikipédia não tem os jogos que faltam); 1995/96 (tabelas de grupo com 18 "
+        "jogos e a página com 19); 1956, 1964 e 1975 com clubes duas vezes no mesmo dia.",
     ],
     "par-1": [
         "76 edições sem jogos (1906-1959, 1968-1980, 1982-1995 sem fonte pública): campeão, vice e tabela parcial quando há.",
@@ -100,7 +110,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Abertos fechados em 23/11: PE-010 (final nacional de 1990 como 'Final', em 3/2/1991; a do Regional II à parte), "
         "PE-012 (1988: liguilla final como 'Fase final' e o jogo do título como 'Final'), PE-014 (rebaixados pela Wikipédia "
         "em espanhol, rebaixados_es.py: 100 clubes em 48 edições), PE-015 (1996: Sáenz e Czornomaz com 20), PE-017 "
-        "(placares: fica a RSSSF, explicado ano a ano; Cienciano 1-1 Universitario de 2004 contado), PE-022 (Deportivo "
+        "(placares: fica a RSSSF, explicado ano a ano; Cienciano 1-1 Universitario de 2004 contado; em 23/12/2026 entrou o "
+        "Juan Aurich 2-0 Alianza Atlético do Apertura de 1999, que faltava), PE-022 (Deportivo "
         "Bancos em Pucallpa).",
         "Rebaixados de 1984 a 1991 (Regionais): só os que estão na classificação e saem do campeonato; a maior parte dos "
         "clubes regionais desses anos não está na classificação (jogos incompletos).",
@@ -112,6 +123,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "fases de 1963, 1966, 1997 e 1999, jogos repetidos de 1984, 1986 e 1994, W.O. de 1965 e de 2025 (D-20 c), datas.",
         "Abertos fechados em 23/11: EC-013 (gol da ESPN sem lado não entra) e EC-014 (artilheiro de 1988 com 19 gols, pela "
         "página do ano; 1996 e 1999 confirmados pelo El Universo).",
+        "EC-017 (23/12/2026): a data de 2006 já estava certa; a de 1988 segue sem 3ª fonte.",
     ],
     "bol-1": [
         "Pedido do agente 1 (22/11, para quando o Guilherme mandar revisar): a classificação final de 1960, 1976, 1990, 1993 "
@@ -124,6 +136,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "vazias) não foi lida: precisaria de leitura por coluna.",
         "Vice de 1961, 1963, 1964 e 1968: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF (decisão do agente, explicada "
         "no relatório). Conferir numa terceira fonte.",
+        "BOL1-013 (23/12/2026): as tabelas publicadas confirmam os placares do pacote; nada trocado, explicado no relatório.",
         "Nomes que dependem do ano, a conferir: 'Universitario' sozinho de 1971 a 1994 = Universitario de Potosí; 'Litoral' "
         "de 1992 (a tabela da RSSSF diz [Oruro]) = Litoral de La Paz.",
     ],
@@ -141,12 +154,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "Carabobo x Aragua (Apertura 2011); a tabela final dá o resultado de cada um (explicado no relatório).",
         "Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.",
         "Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).",
+        "VEN1-007 (23/12/2026): Luifer Hernández, artilheiro de 2023, com 17 gols (lista oficial da Liga FUTVE; era 18); os "
+        "outros anos ficam.",
     ],
     "arg-2": [
         "Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). No banco desde 02/12 "
         "(agente 1); a promoção contra a 1ª divisão virou fase de desempate no mesmo dia (b2412889).",
-        "Decisão a confirmar com o Guilherme: 1970 (a RSSSF dá o título ao Deportivo Morón, 1º da fase regular; a Wikipédia "
-        "em inglês, ao Ferro Carril Oeste, que ganhou o grupo final e subiu). Ficou o da RSSSF.",
+        "1970: Ferro Carril Oeste campeão e Almirante Brown vice (D-26, 04/12); o Deportivo Morón, que a lista da RSSSF dá "
+        "como campeão, com a nota de 1º da fase regular.",
+        "2026 (ARG2-013, 23/12/2026): a temporada inteira pela Wikipédia em espanhol (a RSSSF ainda não tem a 2ª divisão de "
+        "2026; D-30), 670 jogos, com a ESPN de prova (668 iguais em placar e data); campeão Godoy Cruz, vice Tristán Suárez.",
+        "ARG2-012 (23/12/2026): 5 placares trocados pela Wikipédia em espanhol (1938: 2; 1955: 3), onde só ela fecha a "
+        "tabela publicada; nos outros 25, fica a RSSSF (explicado). As 104 datas diferentes da amostra não foram tratadas.",
         "1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.",
         "28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, Asociación de 1921-1926 e "
         "Amateurs de 1919) e 3 só com a tabela (Amateurs de 1920 a 1922). Pré-1927 com jogos só parciais (tabelas e finais). "

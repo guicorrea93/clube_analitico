@@ -185,7 +185,14 @@ def cruzada(pagina: str) -> list[rsssf_sul.Jogo]:
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     jogos, tabelas = [], []
     if e.temporada in CRUZADA:   # da Wikipédia, só os jogos de outras fases (a final de 1949)
-        jogos += cruzada(CRUZADA[e.temporada]) + [j for j in wikipedia_jogos.jogos(e.wiki) if j.fase]
+        cr = cruzada(CRUZADA[e.temporada])
+        # CO-020 (23/12/2026): a tabela de confrontos não tem data; o mesmo jogo (mandante, visitante e placar) na lista por
+        # rodada da Wikipédia em espanhol dá a data e a rodada (jogo com mando ou placar diferente fica sem). Só em 1948: em
+        # 1949 as datas da Wikipédia diferem de 1 a 4 dias das do ogol que o pacote já tinha, e uma delas põe o América e o
+        # Boca Juniors duas vezes no mesmo dia; sem uma 3ª fonte, 1949 fica como estava
+        if e.temporada == "1948":
+            wikipedia_jogos._datas_das_listas(cr, e.wiki, e.ano_inicio)
+        jogos += cr + [j for j in wikipedia_jogos.jogos(e.wiki) if j.fase]
     elif e.wiki is not None:
         jogos += wikipedia_jogos.jogos(e.wiki)
     externos = espn_jogos(*e.espn) if e.espn is not None else []

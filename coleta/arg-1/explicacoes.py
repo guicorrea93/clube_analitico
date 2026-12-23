@@ -78,15 +78,32 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                                          "dizem o historiadeboca, a lista de superclássicos da RSSSF "
                                                          "(bocariverpro.html) e a Wikipédia em espanhol; a página do ano diz "
                                                          "22/07 (QU-005)"},
+    # QU-005 (23/12/2026): 3ª fonte = "Club Atlético Boca Juniors - All Results 1977-2001" da RSSSF (tablesb/bocajuniors-res.html,
+    # Walter Duer, com Olé, Clarín, La Nación e a Memoria y Balance do clube), outro arquivo, de outro autor
+    ("1977 Metropolitano", "arg77:731"): {"data": "1977-08-19", "motivo": "Boca Juniors 2-1 Vélez Sarsfield foi na sexta, "
+                                                                          "19/08/1977 (antecipado: o Boca jogou a Copa Joan Gamper em Barcelona em 22 e 24/08), como "
+                                                                          "dizem o historiadeboca, a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de "
+                                                                          "jornais) e a Wikipédia em espanhol da temporada; a página do ano põe o jogo na rodada de "
+                                                                          "21/08 (QU-005)"},
+    ("1989/90", "arg90:482"): {"data": "1990-03-25", "motivo": "Deportivo Mandiyú 2-2 Boca Juniors foi em 25/03/1990, adiado da "
+                                                               "27ª rodada (18/03), como dizem o historiadeboca e a lista de jogos do "
+                                                               "Boca da RSSSF (bocajuniors-res.html, de jornais: 21/03 Unión, 25/03 "
+                                                               "Mandiyú, nenhum jogo em 18/03); a página do ano (e o ogol, o "
+                                                               "footballdatabase e o worldfootball, que a seguem) põe 18/03 (QU-005)"},
 }
 
-_QU005 = ("o historiadeboca dá {h} para {j}; sem uma 3ª fonte independente (pesquisa de 24/11/2026), fica a data da RSSSF "
-          "(QU-005)")
+# QU-005 (23/12/2026): os dois jogos que ficam com a data da RSSSF foram começados num dia e completados em outro; o
+# historiadeboca dá a data em que terminaram. Fonte: Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas",
+# AFA 1ª División 1945 e 1954 (historical-lineups.com/wp-content/uploads/2019/11/1945.pdf e 1954.pdf)
+_QU005 = ("{j}: começou em {r} (data da RSSSF, que fica) e {s}; o historiadeboca dá {h}, a data em que o jogo terminou "
+          "(Colussi, Guris e Kurhy, \"Fútbol Argentino: Crónicas y Estadísticas\") (QU-005)")
 EXPLICACOES: dict[str, list[str]] = {
-    "1945": [_QU005.format(h="03/10/1945", j="Gimnasia La Plata 1-1 Boca Juniors (RSSSF: 09/09)")],
-    "1954": [_QU005.format(h="18/10/1954", j="Ferro Carril Oeste 0-0 Boca Juniors (RSSSF: 16/10)")],
-    "1977 Metropolitano": [_QU005.format(h="19/08/1977", j="Boca Juniors 2-1 Vélez Sarsfield (RSSSF: 21/08)")],
-    "1989/90": [_QU005.format(h="25/03/1990", j="Deportivo Mandiyú 2-2 Boca Juniors (RSSSF, ogol e footballdatabase: 18/03)")],
+    "1945": [_QU005.format(j="Gimnasia La Plata 1-1 Boca Juniors", r="09/09/1945",
+                           s="foi suspenso aos 50' com 0-1, por falta de garantias; completado em 03/10/1945, com dois tempos "
+                             "de 20 minutos", h="03/10/1945")],
+    "1954": [_QU005.format(j="Ferro Carril Oeste 0-0 Boca Juniors", r="16/10/1954",
+                           s="foi suspenso aos 35' pela chuva; completado em 18/10/1954, com dois tempos de 28 e 27 minutos",
+                           h="18/10/1954")],
     "1908": ["Nacional de Buenos Aires: eliminado depois de 2 jogos, anulados (nota da página); fica no fim da classificação, "
              "fora da tabela publicada (AR-020)"],
     "1929": ["classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x "

@@ -28,7 +28,7 @@ import outras_fontes  # noqa: E402
 from clubes_chi import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import _BASE_OGOL_SEM, BASE_OGOL, CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 from rsssf_sul import chave  # noqa: E402
 
@@ -451,6 +451,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.nota:
                 obs.append(x.nota)
+            if x and CORRIGE.get((e.temporada, x.texto), {}).get("obs"):   # CH-007, CH-013: placar corrigido, com a prova
+                obs.append(CORRIGE[(e.temporada, x.texto)]["obs"])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
@@ -489,6 +491,13 @@ def gravar(eds: list[dict]) -> None:
                     d["log"].append(f"data do ogol fora da temporada — {j['m']} x {j['v']}: {go['data']}; fica sem data")
                 else:
                     data = data or (go["data"] if go["data"][:4] != "0000" else None)
+            gi = og.get("invertido", {}).get(k)   # CH-028: o ogol traz o jogo com o mando trocado; só a data vem dele
+            if gi and not data and e.ano_inicio - 1 <= int(gi["data"][:4]) <= e.ano_fim + 1:
+                fonte_id += f" ogol:{gi['id']}"
+                data = gi["data"]
+                rodada = rodada or gi.get("rodada")
+                obs.append(f"data do ogol, que traz o jogo com o mando trocado ({gi['mandante']} {gi['gols_mandante']}-"
+                           f"{gi['gols_visitante']} {gi['visitante']})")
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"
@@ -636,6 +645,9 @@ def diagnostico(d: dict) -> list[str]:
         txt = f"tabela publicada x jogos — {fonte_l}: {clube_} tabela {pub} jogos {calc}"
         if ok_por_clube.get(clube_):
             txt += f" — a outra tabela publicada ({ok_por_clube[clube_][0]}) fecha com os jogos: o erro é desta tabela"
+        elif jogos_c and all(j["j"].texto.startswith("ogol:") for j in jogos_c):
+            # CH-013: com a base no próprio ogol, "o ogol traz os mesmos placares" não prova nada (era a explicação circular)
+            txt += " — " + BASE_OGOL.get(d["e"].temporada, _BASE_OGOL_SEM)
         elif jogos_c and all(id(j) in ligados and (og_g := next(g for k, g in og.items() if p["jogos"][k] is j)) and
                              (og_g["gols_mandante"], og_g["gols_visitante"]) == (j["j"].gm, j["j"].gv) for j in jogos_c):
             txt += " — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada"

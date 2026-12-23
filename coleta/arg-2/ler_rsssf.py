@@ -232,6 +232,11 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
                 r["nome"] = _r(r["nome"])
         jogos += j
         tabelas += t
+    if e.wiki is not None:   # ARG2-013 (2026): a RSSSF ainda não traz; jogos e tabelas da Wikipédia em espanhol
+        import wiki_tabelas
+        import wikipedia_jogos
+        jogos += wikipedia_jogos.jogos(e.wiki)
+        tabelas += wiki_tabelas.tabelas(e.wiki)
     return jogos, tabelas
 
 

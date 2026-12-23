@@ -49,7 +49,8 @@ BONUS: dict[str, dict[str, str]] = {}   # CO-016: temporada -> clube -> observa�
 def bonus_fase_final() -> dict[str, dict[str, str]]:
     """CO-016: bônus da fase final (frações de ponto) pelas páginas da RSSSF: "Bonus Table" (1983-1988, 1993, 1994), o texto
     de 1992 e o "[BP: x]" de 1998. Ficam na observação da classificação: os pontos são inteiros no banco (1990 e 1991 já vêm
-    com o bônus somado nas tabelas da fase final)."""
+    com o bônus somado nas tabelas da fase final: sai da diferença, CO-016 de 23/12/2026). O banco guarda pontos e
+    ajuste_pontos inteiros (futebol/esquema.sql; o carregador lê com int()): frações de ponto não cabem no ajuste."""
     from ler_rsssf import linhas
     saida: dict[str, dict[str, str]] = defaultdict(dict)
     texto = lambda b, fonte: f"bônus de {b.replace('.', ',')} ponto(s) para a fase final (RSSSF, {fonte}), fora dos pontos"
@@ -65,6 +66,20 @@ def bonus_fase_final() -> dict[str, dict[str, str]]:
             for nome, b in re.findall(r"([A-Z][\w. ]+?)\s+([\d.]+)(?:,|\.$)", l):
                 if c := clube(nome.strip(), 1992):
                     saida["1992"][c] = texto(b, "texto da página")
+    # CO-016 (23/12/2026): 1990 e 1991 ("Top-4 of Apertura and Finalizacion obtain bonus points", "[all bonus points included
+    # in points column]"): o bônus é o que sobra dos pontos das tabelas da fase final sobre 2 por vitória e 1 por empate;
+    # vale quando todas as tabelas do clube dão o mesmo bônus (1991: o Junior tem 0 nos quadrangulares e 1 no grupo final)
+    for ano in (1990, 1991):
+        ls = linhas(f"col{ano % 100:02d}")
+        i = next((k for k, l in enumerate(ls) if "all bonus points included" in l), None)
+        achados: dict[str, set[float]] = defaultdict(set)
+        for l in ls[i:i + 40] if i is not None else []:
+            if m := re.match(r"^\s*\d+\.(.+?)\s{2,}\d+\s+(\d+)\s+(\d+)\s+\d+\s+\d+-\s*\d+\s+([\d.]+)\s", l + " "):
+                if c := clube(m.group(1).strip(), ano):
+                    achados[c].add(round(float(m.group(4)) - 2 * int(m.group(2)) - int(m.group(3)), 2))
+        for c, bs in achados.items():
+            if len(bs) == 1 and (b := bs.pop()) > 0:
+                saida[str(ano)][c] = texto(f"{b:.2f}", "pontos das tabelas da fase final menos 2 por vitória e 1 por empate")
     for l in linhas("col98")[:900]:   # só a 1ª divisão (a 2ª vem depois)
         if m := re.match(r"^\s*\d+\.(.+?)\s{2,}.*\[BP:\s*([\d.]+)\s*\]", l):
             if c := clube(m.group(1).strip(), 1998):
@@ -277,6 +292,20 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        if (tid := ORDEM_PUBLICADA.get(e.temporada)):   # CO-004 (1966): números dos jogos, ordem da tabela publicada
+            tb = next((tb for tb in p["tabelas"] if f"{tb['fonte']}:{tb['t'].linha}" == tid), None)
+            ordem = [r["clube"] for r in tb["linhas"]] if tb else []
+            if set(ordem) == {r["clube"] for r in linhas}:
+                pub_r = {r["clube"]: r for r in tb["linhas"]}
+                linhas.sort(key=lambda r: ordem.index(r["clube"]))
+                for r in linhas:
+                    r["fonte"] = f"calculada (todos os jogos), na ordem da tabela publicada (RSSSF {tid})"
+                    x = pub_r[r["clube"]]
+                    if [x[k] for k in ("j", "v", "e", "d", "gp", "gc", "pts")] != [r[k] for k in ("j", "v", "e", "d", "gp", "gc", "pts")]:
+                        r["nota"] = ((
+                            f"a tabela da RSSSF ({tid}) dá {x['v']}-{x['e']}-{x['d']}, {x['gp']}:{x['gc']}, {x['pts']} pontos; os "
+                            f"jogos e a tabela da Wikipédia em espanhol dão estes números (a tabela da RSSSF não fecha: gols pró "
+                            f"1187 x gols contra 1178, vitórias 274 x derrotas 273) (CO-004)"))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -292,6 +321,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     return linhas
 
 
+# CO-004 (23/12/2026): edição com todos os jogos cuja tabela publicada não fecha por erro de digitação dela (as somas não
+# batem): os números são os dos jogos e a ordem é a da tabela publicada (a de desempate não é dita na página)
+ORDEM_PUBLICADA = {"1966": "col66:14"}
 VICES: dict[str, str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
 # observação de um clube na classificação final (CO-007, D-18 b)
@@ -360,13 +392,14 @@ def gravar(eds: list[dict]) -> None:
             for lado, nm in (("m", "mandante"), ("v", "visitante")):
                 nomes_fonte[j[lado]][f"ogol:{g[nm]}"].append(e.ano_inicio)
             x = j["j"]
+            nb = "Wikipédia (es)" if x.texto.startswith("wiki") else "RSSSF"   # CO-022: o nome da fonte de base do ano
             if (g["gols_mandante"], g["gols_visitante"]) != (x.gm, x.gv) and x.gm is not None and g["gols_mandante"] is not None:
-                d["log"].append(f"placar diferente no ogol — {j['m']} x {j['v']} ({x.data}): RSSSF {x.gm}-{x.gv}, ogol "
-                                f"{g['gols_mandante']}-{g['gols_visitante']}; fica o da RSSSF")
+                d["log"].append(f"placar diferente no ogol — {j['m']} x {j['v']} ({x.data or 's/d'}): {nb} {x.gm}-{x.gv}, ogol "
+                                f"{g['gols_mandante']}-{g['gols_visitante']}; fica o da {nb}")
             dd = outras_fontes._dia(g["data"])
             dr = outras_fontes._dia(x.data)
             if dr and dd and abs(dr - dd) > 3:
-                d["log"].append(f"data diferente no ogol — {j['m']} x {j['v']}: RSSSF {x.data}, ogol {g['data']}; fica a da RSSSF")
+                d["log"].append(f"data diferente no ogol — {j['m']} x {j['v']}: {nb} {x.data}, ogol {g['data']}; fica a da {nb}")
         for k, g in es["ligado"].items():
             j = p["jogos"][k]
             for lado, nm in (("m", "mandante"), ("v", "visitante")):
@@ -470,7 +503,8 @@ def gravar(eds: list[dict]) -> None:
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
                                                                    BONUS.get(e.temporada, {}).get(r["clube"], ""),
-                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
+                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), ""),
+                                                                   r.get("nota", "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -554,14 +588,22 @@ def esperados(d: dict) -> int:
     p = d["p"]
     if d["e"].sem_jogos:
         return 0
+    # CO-022 (23/12/2026): só a tabela da mesma fase dos jogos (a fase dela existe nos jogos): a tabela do ano inteiro, que
+    # acumula as fases (1969-1985: tabela anual com fase "" e jogos no Apertura e no Finalización), não entra
+    fases = {j["fase"] for j in p["jogos"]}
     for tb in p["tabelas"]:
-        if tb.get("ok") is not None and not (tb.get("acumulada") or tb.get("parcial") or tb.get("desempate")) and                 {r["clube"] for r in tb["linhas"]} == set(d["clubes"]):
-            fase = tb["t"].fase if tb["fonte"].startswith("col") else ""
-            n_tab = sum(r["j"] for r in tb["linhas"]) // 2
-            n_fase = sum(1 for j in p["jogos"] if j["fase"] == fase)
-            if n_tab > n_fase + 10:   # CO-022: tabela do ano inteiro (acumula as fases): não soma as outras fases de novo
-                return max(n_tab, len(p["jogos"]))
-            return n_tab + sum(1 for j in p["jogos"] if j["fase"] != fase)
+        fase = tb["t"].fase if tb["fonte"].startswith("col") else ""
+        if tb.get("ok") is None or tb.get("acumulada") or tb.get("parcial") or tb.get("desempate"):
+            continue
+        if {r["clube"] for r in tb["linhas"]} != set(d["clubes"]) or fase not in fases:
+            continue
+        # a soma que mais se aproxima dela tem de ser a desta fase (1996/97: a tabela col97:569, rotulada Copa Mustang II,
+        # acumula a Copa Mustang I e fecha com a campanha toda)
+        var = tb.get("variante", "")
+        if var not in (f"fase {fase or 'principal'}", f"campanha na fase {fase or 'principal'}", "grupo", "grupo + interzonais"):
+            continue
+        n_tab = sum(r["j"] for r in tb["linhas"]) // 2
+        return n_tab + sum(1 for j in p["jogos"] if j["fase"] != fase)
     return len(p["jogos"])
 
 
@@ -604,12 +646,60 @@ def diagnostico(d: dict) -> list[str]:
             j = dec[0]
             txt += (f" — a diferença vem de {j['m']} x {j['v']} ({j['j'].data or 's/d'}), decidido fora de campo ou abandonado: a "
                     f"tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)")
+        elif (par := _par_espelhado(d, fonte_l, clube_, pub, calc)):
+            txt += par
+        elif (deseq := _desequilibrio(d, fonte_l)):
+            txt += (f" — a tabela não fecha consigo mesma ({deseq}): há erro de digitação nela, e esta é uma das linhas que "
+                    f"não batem com os jogos")
         elif pub[0] != calc[0]:
             txt += f" — {'faltam' if calc[0] < pub[0] else 'sobram'} {abs(pub[0] - calc[0])} jogo(s) do clube na página"
         else:
-            txt += " — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)"
+            txt += (" — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar "
+                    "diferente nos jogos do clube ou erro da tabela (a página não diz qual)")
         saida.append(txt)
     return saida
+
+
+def _delta(pub: list, calc: list) -> tuple:
+    return tuple(a - b for a, b in zip(pub, calc))
+
+
+def _par_espelhado(d: dict, fonte_l: str, clube_: str, pub: list, calc: list) -> str:
+    """CO-022 (23/12/2026): a diferença do clube é a de outro clube da mesma tabela ao contrário (vitória de um, derrota do
+    outro; gols pró de um, gols contra do outro): cabe num jogo só entre os dois. Com o mesmo número de jogos, um placar
+    diferente; com um jogo a menos nos dois, o jogo que falta (o placar sai da tabela; sem fonte do jogo, ele não entra)."""
+    da = _delta(pub, calc)
+    esp = lambda x: (x[0], x[3], x[2], x[1], x[5], x[4])
+    outros = [(c, _delta(pb, cl)) for f, c, pb, cl in d["difs"] if f == fonte_l and c != clube_]
+    b = next((c for c, db in outros if db == esp(da)), None)
+    if not b or da[0] not in (0, 1):
+        return ""
+    js = [j for j in d["p"]["jogos"] if {j["m"], j["v"]} == {clube_, b} and j["gm"] is not None]
+    lista = ", ".join(f"{j['m']} {j['gm']}-{j['gv']} {j['v']}" + (f" ({j['j'].data})" if j["j"] and j["j"].data else "")
+                      for j in js[:6])
+    if da[0] == 0:
+        return (f" — a diferença é a do {b} ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos "
+                f"jogos: {lista or 'nenhum'}); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar")
+    return (f" — falta um jogo contra o {b} (a diferença dos dois é a mesma ao contrário): pela tabela, o {clube_} fez "
+            f"{da[4]} e levou {da[5]}; nenhuma fonte traz o jogo, que fica de fora")
+
+
+def _desequilibrio(d: dict, fonte_l: str) -> str:
+    """CO-022 (23/12/2026): tabela fechada (todos os clubes que jogaram a fase estão nela) cujas somas não batem: gols pró x
+    gols contra, vitórias x derrotas, empates ímpares."""
+    tb = next((tb for tb in d["p"]["tabelas"] if f"{tb['fonte']}:{tb['t'].linha}" == fonte_l), None)
+    if not tb:
+        return ""
+    cs = {r["clube"] for r in tb["linhas"]}
+    fase_js = [j for j in d["p"]["jogos"] if j["fase"] == tb["t"].fase]
+    fechada = bool(fase_js) and {x for j in fase_js for x in (j["m"], j["v"])} <= cs
+    if not fechada and cs != set(d["clubes"]):   # (tabela com todos os clubes da edição também é fechada)
+        return ""
+    ls = tb["linhas"]
+    gp, gc, v, dr, e = (sum(r[k] or 0 for r in ls) for k in ("gp", "gc", "v", "d", "e"))
+    partes = ([f"gols pró somam {gp} e gols contra {gc}"] if gp != gc else []) + \
+             ([f"vitórias somam {v} e derrotas {dr}"] if v != dr else []) + ([f"empates somam {e}, ímpar"] if e % 2 else [])
+    return "; ".join(partes)
 
 
 def relatorio(eds: list[dict]) -> None:

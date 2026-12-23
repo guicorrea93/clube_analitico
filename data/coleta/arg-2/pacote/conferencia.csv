@@ -50,7 +50,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1935,561,561,0,1,2238,0,campeão Estudiantes (reservas) (RSSSF: Estudiantes de La Plata II; Wikipédia: Estudiantes (LP) II); divergências explicadas no relatório
 1936,567,561,0,1,2425,0,campeão Boca Juniors (reservas) (RSSSF: Boca Juniors II; Wikipédia: Boca Juniors II); divergências explicadas no relatório
 1937,136,136,1,0,512,0,campeão Almagro (RSSSF: Almagro; Wikipédia: Almagro)
-1938,242,242,0,1,1051,0,campeão Argentino de Quilmes (RSSSF: Argentino de Quilmes; Wikipédia: Argentino (Q)); divergências explicadas no relatório
+1938,242,242,1,0,1055,0,campeão Argentino de Quilmes (RSSSF: Argentino de Quilmes; Wikipédia: Argentino (Q))
 1939,546,544,0,3,2570,0,campeão Banfield (RSSSF: Banfield; Wikipédia: Banfield); divergências explicadas no relatório
 1940,306,306,0,1,1302,0,campeão Argentinos Juniors (RSSSF: Argentinos Juniors; Wikipédia: Argentinos Juniors); divergências explicadas no relatório
 1941,306,306,0,1,1194,0,campeão Chacarita Juniors (RSSSF: Chacarita Juniors; Wikipédia: Chacarita Juniors); divergências explicadas no relatório
@@ -67,7 +67,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1952,306,306,0,1,1213,5,campeão Gimnasia La Plata (RSSSF: Gimnasia y Esgrima La Plata; Wikipédia: Gimnasia y Esgrima (LP)); divergências explicadas no relatório
 1953,306,306,0,1,1188,0,campeão Tigre (RSSSF: Tigre; Wikipédia: Tigre); divergências explicadas no relatório
 1954,306,306,1,0,1177,5,campeão Estudiantes (RSSSF: Estudiantes de La Plata; Wikipédia: Estudiantes (LP))
-1955,306,306,0,1,1112,0,campeão Argentinos Juniors (RSSSF: Argentinos Juniors; Wikipédia: Argentinos Juniors); divergências explicadas no relatório
+1955,306,306,0,1,1113,0,campeão Argentinos Juniors (RSSSF: Argentinos Juniors; Wikipédia: Argentinos Juniors); divergências explicadas no relatório
 1956,307,306,0,1,1132,0,campeão Atlanta (RSSSF: Atlanta; Wikipédia: Atlanta); divergências explicadas no relatório
 1957,308,308,0,2,1120,0,campeão Central Córdoba de Rosario (RSSSF: Central Córdoba (Rosario); Wikipédia: Central Córdoba (R)); divergências explicadas no relatório
 1958,306,306,1,0,1175,0,campeão Ferro Carril Oeste (RSSSF: Ferro Carril Oeste (Buenos Aires); Wikipédia: Ferro Carril Oeste)
@@ -141,3 +141,4 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2023,669,669,2,0,1413,1407,campeão Independiente Rivadavia (RSSSF: CS Independiente Rivadavia; Wikipédia: Independiente Rivadavia)
 2024,745,745,2,0,1330,1324,campeão Aldosivi (RSSSF: CA Aldosivi; Wikipédia: Aldosivi)
 2025,634,634,4,1,1136,1133,campeão Gimnasia de Mendoza (RSSSF: CA Gimnasia y Esgrima (Mendoza); Wikipédia: Gimnasia y Esgrima (M)); divergências explicadas no relatório
+2026,670,670,2,0,1309,1300,campeão Godoy Cruz (Wikipédia es: Godoy Cruz; a RSSSF ainda não tem a temporada)

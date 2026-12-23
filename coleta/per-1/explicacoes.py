@@ -25,6 +25,15 @@ EXTRAS: dict[str, list[dict]] = {
         *_ida_volta("Sport Boys", "León de Huánuco", (1, 0), (3, 2), "Quartas de final do Regional II", "peru91:196"),
         *_ida_volta("CNI", "Defensor Lima", (1, 1), (1, 2), "Quartas de final do Regional II", "peru91:197"),
     ],
+    # PE-017 (23/12/2026): a rodada 22 do Apertura na página (peru99) não traz Juan Aurich x Alianza Atlético; a tabela do
+    # Apertura da própria página (Juan Aurich 22 4-6-12 21-38; Alianza Atlético 22 6-7-9 35-38) só fecha com 2-0 para o
+    # Juan Aurich, o placar da matriz do Apertura na Wikipédia em espanhol (match_JA_AAS=2–0); data não publicada
+    "1999": [
+        {"mandante": "Juan Aurich", "visitante": "Alianza Atlético", "gm": 2, "gv": 0, "fase": "Apertura", "rodada": 22,
+         "fonte_id": "wikipedia:Campeonato_Descentralizado_1999",
+         "obs": "jogo que falta na rodada 22 da RSSSF; placar da Wikipédia em espanhol, o único com que a tabela do Apertura "
+                "da RSSSF fecha; data não publicada (a rodada foi de 16 a 20/06/1999)"},
+    ],
 }
 
 # "December 16   Lima     Sporting Cristal - Alianza Lima   1-0": data e cidade antes dos clubes
@@ -101,13 +110,20 @@ EXPLICACOES: dict[str, list[str]] = {
     "1941": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
              'Telmo Carbajo 0-0 Chalaco (es 1-1): fica a RSSSF, com a qual a tabela publicada fecha'],
     "1975": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
-             'Melgar 1-1 Alianza Lima (es 0-1): fica a RSSSF; a tabela publicada também diverge noutros jogos e não decide; falta uma 3ª fonte (jornal da época)'],
+             'Melgar 1-1 Alianza Lima (07/12/1975): não há divergência de placar. A matriz da primeira fase da Wikipédia em '
+             'espanhol também dá 1-1 (match_MEL_ALI=1—1); o 0-1 que a revisão comparou é o jogo da Liguilla Final, que a es '
+             'escreve como Melgar 0-1 Alianza Lima e a RSSSF como Alianza Lima 1-0 Melgar (15/02/1976): mesmo resultado, só o '
+             'mando muda. A linha do Alianza Lima na tabela publicada (34 19-12-3 62-25) fecha com o 1-1 (conferido 23/12/2026)'],
     "1981": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
              'Torino 0-2 Melgar (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham'],
     "1995": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
              'San Agustín 1-1 Alianza Lima, fase final (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham'],
     "1999": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
-             'Juan Aurich 3-1 Alianza Atlético (es 2-0): fica a RSSSF; a tabela publicada diverge por outro motivo (jogo a menos) e não decide; falta uma 3ª fonte'],
+             'Juan Aurich 3-1 Alianza Atlético, Clausura (08/12/1999): a matriz do Clausura da Wikipédia em espanhol também dá '
+             '3-1 (match_JA_AAS=3–1), e a linha do Alianza Atlético na tabela do Clausura (22 7-6-9 36-28) fecha com ele. O 2-0 '
+             'que a revisão comparou é o Juan Aurich x Alianza Atlético do Apertura, que faltava na rodada 22 da RSSSF: entra com '
+             '2-0, o placar da es, o único com que a tabela do Apertura da RSSSF fecha para os dois clubes (Juan Aurich 22 4-6-12 '
+             '21-38; Alianza Atlético 22 6-7-9 35-38); data não publicada (conferido 23/12/2026)'],
     "2000": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '
              'Deportivo Wanka 3-2 Alianza Lima e Wanka 1-0 Universitario (es 0-1 e 0-0): fica a RSSSF, com a qual as tabelas publicadas fecham para o Wanka'],
     "2004": ['placar da RSSSF x Wikipédia em espanhol (PE-017): '

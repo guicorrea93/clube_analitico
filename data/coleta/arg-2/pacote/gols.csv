@@ -24353,3 +24353,1303 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0633,Estudiantes de Río Cuarto,Agustin Morales,85,,normal,ESPN
 2025-0634,Deportivo Madryn,Luis Silba,77,,normal,ESPN
 2025-0634,Gimnasia de Mendoza,Facundo Lencioni,90,4,penalti,ESPN
+2026-0001,San Miguel (Argentina),Lucas Delgado,4,,normal,ESPN
+2026-0002,Ciudad de Bolívar,Guillermo Sánchez,59,,normal,ESPN
+2026-0002,Godoy Cruz,Martín Pino,86,,normal,ESPN
+2026-0003,Mitre de Santiago del Estero,Marcos Machado,19,,normal,ESPN
+2026-0003,All Boys,Emiliano Purita,33,,normal,ESPN
+2026-0003,All Boys,Ivan Zafarana,80,,normal,ESPN
+2026-0004,Defensores de Belgrano,Patricio Moyano,32,,normal,ESPN
+2026-0004,Deportivo Morón,Franco Fagundez,57,,penalti,ESPN
+2026-0005,Ferro Carril Oeste,Nazareno Kihm,18,,normal,ESPN
+2026-0005,Ferro Carril Oeste,Felipe Obradovich,88,,normal,ESPN
+2026-0006,Sportivo Acassuso,Lázaro Romero,37,,normal,ESPN
+2026-0006,Sportivo Acassuso,Lázaro Romero,48,,normal,ESPN
+2026-0007,Colón,Alan Bonansea,12,,normal,ESPN
+2026-0007,Colón,Julián Marcioni,59,,normal,ESPN
+2026-0007,Deportivo Madryn,Luis Silba,90,2,normal,ESPN
+2026-0009,Racing de Córdoba,Alan Olinick,17,,normal,ESPN
+2026-0011,Gimnasia y Tiro,Lautaro Gordillo,25,,normal,ESPN
+2026-0011,Gimnasia y Tiro,Lautaro Gordillo,33,,normal,ESPN
+2026-0011,Colegiales,Elías Ocampo,65,,normal,ESPN
+2026-0012,Deportivo Maipú,Juan Pablo Gobetto,40,,normal,ESPN
+2026-0012,Agropecuario,Alejandro Gagliardi,60,,normal,ESPN
+2026-0012,Agropecuario,Diego Vasquez,89,,normal,ESPN
+2026-0014,Nueva Chicago,Sebastián Cocimano,67,,normal,ESPN
+2026-0015,San Martín de San Juan,Nazareno Funez,11,,normal,ESPN
+2026-0015,Chacarita Juniors,Milton Leyendeker,37,,normal,ESPN
+2026-0017,Atlanta,Alejandro Quintana,90,1,normal,ESPN
+2026-0018,Gimnasia de Jujuy,Cristian Menéndez,29,,normal,ESPN
+2026-0018,Gimnasia de Jujuy,Cristian Menéndez,34,,normal,ESPN
+2026-0018,Ferrocarril Midland,Juan Cruz Vega,90,3,normal,ESPN
+2026-0019,Sportivo Acassuso,Ramiro Reynoso,37,,normal,ESPN
+2026-0019,Sportivo Acassuso,Agustín Hermoso,80,,normal,ESPN
+2026-0019,Sportivo Acassuso,Jonathan Raccio,90,,normal,ESPN
+2026-0020,Deportivo Madryn,Franco Vázquez,11,,contra,ESPN
+2026-0020,Deportivo Morón,Franco Toloza,67,,penalti,ESPN
+2026-0021,San Miguel (Argentina),Bruno Nasta,45,,normal,ESPN
+2026-0021,Ferro Carril Oeste,Franco Garcia,90,6,normal,ESPN
+2026-0022,Chaco For Ever,Gabriel Ramírez,20,,penalti,ESPN
+2026-0022,San Telmo,Emanuel Díaz,29,,normal,ESPN
+2026-0022,San Telmo,Gabriel Paredes,44,,normal,ESPN
+2026-0022,Chaco For Ever,Leonardo Marinucci,90,6,penalti,ESPN
+2026-0023,Defensores de Belgrano,Enzo González,1,,normal,ESPN
+2026-0023,Godoy Cruz,Tomás Pozzo,31,,normal,ESPN
+2026-0024,Almirante Brown,Tomás Almada,14,,normal,ESPN
+2026-0024,All Boys,Hernán Grana,22,,normal,ESPN
+2026-0024,Almirante Brown,Tomás Almada,48,,normal,ESPN
+2026-0025,Los Andes,Mauricio Asenjo,7,,normal,ESPN
+2026-0025,Ciudad de Bolívar,Braian Duarte,86,,normal,ESPN
+2026-0027,Mitre de Santiago del Estero,Claudio Salto,73,,normal,ESPN
+2026-0029,San Martín de Tucumán,Nicolás Ferreyra,2,,normal,ESPN
+2026-0030,San Martín de San Juan,Manuel Cocca,9,,normal,ESPN
+2026-0030,Güemes,Gianfranco Baier,48,,normal,ESPN
+2026-0030,San Martín de San Juan,Nazareno Funez,72,,normal,ESPN
+2026-0031,Atlético Rafaela,Martiniano Moreno,3,,normal,ESPN
+2026-0031,Deportivo Maipú,Juan Pablo Gobetto,45,,normal,ESPN
+2026-0031,Deportivo Maipú,Marcelo Eggel,68,,normal,ESPN
+2026-0032,Gimnasia y Tiro,Lautaro Gordillo,31,,normal,ESPN
+2026-0032,Patronato,Franco Soldano,76,,normal,ESPN
+2026-0032,Gimnasia y Tiro,Jonás Aguirre,78,,normal,ESPN
+2026-0034,Chacarita Juniors,Maximiliano Meléndez,12,,normal,ESPN
+2026-0034,Chacarita Juniors,Juan Ignacio Barbieri,53,,normal,ESPN
+2026-0034,Chacarita Juniors,Francisco Cristaldo,83,,normal,ESPN
+2026-0034,Gimnasia de Jujuy,Pablo Argañaraz,85,,normal,ESPN
+2026-0035,Temperley,Adrián Arregui,47,,normal,ESPN
+2026-0036,Colegiales,Franco Hanashiro,60,,normal,ESPN
+2026-0037,Defensores de Belgrano,Enzo González,90,6,normal,ESPN
+2026-0038,San Miguel (Argentina),Lucas Delgado,67,,normal,ESPN
+2026-0038,San Miguel (Argentina),Jorge Ferrer,84,,normal,ESPN
+2026-0039,Ferro Carril Oeste,Matías Kabalin,55,,normal,ESPN
+2026-0039,Colón,Conrado Ibarra,73,,normal,ESPN
+2026-0042,Deportivo Morón,Santiago Kubiszyn,58,,normal,ESPN
+2026-0042,Deportivo Morón,Juan Manuel Olivares,71,,penalti,ESPN
+2026-0043,San Telmo,Juan Motroni,4,,normal,ESPN
+2026-0043,San Telmo,Martín Batallini,13,,normal,ESPN
+2026-0043,Sportivo Acassuso,Ramiro Reynoso,43,,normal,ESPN
+2026-0043,Sportivo Acassuso,Ramiro Reynoso,45,2,normal,ESPN
+2026-0043,Sportivo Acassuso,David Escalante,80,,normal,ESPN
+2026-0045,Almirante Brown,Santiago Vera,71,,normal,ESPN
+2026-0046,Gimnasia y Tiro,Lautaro Gordillo,45,3,normal,ESPN
+2026-0046,Gimnasia y Tiro,Lautaro Gordillo,65,,penalti,ESPN
+2026-0047,Nueva Chicago,Sebastián Cocimano,75,,normal,ESPN
+2026-0047,Nueva Chicago,Tobias Salas,86,,normal,ESPN
+2026-0048,Gimnasia de Jujuy,Hugo Soria,7,,normal,ESPN
+2026-0049,Ferrocarril Midland,Lautaro Díaz Laharque,21,,normal,ESPN
+2026-0049,Ferrocarril Midland,Emilio Porro,84,,normal,ESPN
+2026-0050,Chacarita Juniors,Álvaro Cuello,16,,normal,ESPN
+2026-0050,Güemes,Santiago Gabriel Sala,30,,normal,ESPN
+2026-0050,Güemes,Emilio Lazza,70,,normal,ESPN
+2026-0051,Deportivo Maipú,Lucas Faggioli,19,,normal,ESPN
+2026-0051,Deportivo Maipú,Mirko Bonfigli,45,1,normal,ESPN
+2026-0051,San Martín de Tucumán,Lautaro Ovando,54,,normal,ESPN
+2026-0051,San Martín de Tucumán,Lautaro Ovando,56,,normal,ESPN
+2026-0052,Atlético Rafaela,Martiniano Moreno,36,,normal,ESPN
+2026-0053,San Martín de San Juan,Nazareno Funez,1,,normal,ESPN
+2026-0053,Tristán Suárez,Maximiliano Álvarez,38,,normal,ESPN
+2026-0053,Tristán Suárez,Maximiliano Álvarez,52,,normal,ESPN
+2026-0055,San Telmo,Lázaro Britez,14,,normal,ESPN
+2026-0055,San Telmo,Martín Batallini,20,,penalti,ESPN
+2026-0056,Ciudad de Bolívar,Facundo Mucignat,3,,normal,ESPN
+2026-0056,Estudiantes de Buenos Aires,Ian Vera,66,,penalti,ESPN
+2026-0056,Estudiantes de Buenos Aires,Ian Vera,84,,normal,ESPN
+2026-0057,San Miguel (Argentina),Iván Ramírez,16,,normal,ESPN
+2026-0057,San Miguel (Argentina),Román Etcheverri,90,8,contra,ESPN
+2026-0058,Chaco For Ever,Leandro Ojeda,73,,normal,ESPN
+2026-0059,Los Andes,Sergio Ortíz,6,,normal,ESPN
+2026-0059,Deportivo Madryn,Diego Martínez,22,,normal,ESPN
+2026-0059,Deportivo Madryn,Marcelo Meli,34,,penalti,ESPN
+2026-0060,Ferro Carril Oeste,Lautaro Parisi,83,,normal,ESPN
+2026-0061,All Boys,Thiago Calone,70,,normal,ESPN
+2026-0062,Almirante Brown,Máximo Levi,24,,normal,ESPN
+2026-0062,Mitre de Santiago del Estero,Marcos Machado,45,1,normal,ESPN
+2026-0062,Almirante Brown,Santiago Vera,79,,penalti,ESPN
+2026-0062,Almirante Brown,Javier Martínez,90,4,normal,ESPN
+2026-0063,Central Norte,Franco Vedoya,32,,normal,ESPN
+2026-0064,Almagro,Mateo Benegas,49,,normal,ESPN
+2026-0064,Almagro,Enzo Martínez,90,8,normal,ESPN
+2026-0065,Colegiales,Nicolás Toloza,4,,normal,ESPN
+2026-0065,Colegiales,Mauro Albertengo,54,,normal,ESPN
+2026-0065,Quilmes,Agustin Bolivar,85,,normal,ESPN
+2026-0065,Colegiales,Rodrigo Monserrat,90,3,normal,ESPN
+2026-0066,San Martín de San Juan,Manuel Cocca,21,,normal,ESPN
+2026-0066,San Martín de San Juan,Hernán Zuliani,85,,normal,ESPN
+2026-0067,Temperley,Pedro Souto,34,,normal,ESPN
+2026-0067,San Martín de Tucumán,Santiago Briñone,80,,normal,ESPN
+2026-0069,Patronato,Hernán Rivero,27,,normal,ESPN
+2026-0069,Ferrocarril Midland,Agustín Campana,65,,normal,ESPN
+2026-0071,Gimnasia de Jujuy,Francisco Molina,30,,normal,ESPN
+2026-0071,Gimnasia de Jujuy,Octavio Bianchi,34,,normal,ESPN
+2026-0071,Güemes,Juan Sánchez Sotelo,40,,normal,ESPN
+2026-0071,Gimnasia de Jujuy,Maximiliano Casa,59,,normal,ESPN
+2026-0073,Almirante Brown,Ulises Abreliano,43,,normal,ESPN
+2026-0073,Racing de Córdoba,Pablo Chavarría,50,,normal,ESPN
+2026-0073,Racing de Córdoba,Leandro Córdoba,58,,normal,ESPN
+2026-0075,All Boys,Alejo Tabares,60,,normal,ESPN
+2026-0076,Chaco For Ever,Ezequiel Pacheco,17,,normal,ESPN
+2026-0076,Deportivo Morón,Franco Toloza,20,,normal,ESPN
+2026-0076,Deportivo Morón,Franco Toloza,45,1,normal,ESPN
+2026-0076,Deportivo Morón,Joaquín Livera,56,,normal,ESPN
+2026-0076,Chaco For Ever,Leonardo Marinucci,66,,normal,ESPN
+2026-0077,Defensores de Belgrano,Enzo González,22,,normal,ESPN
+2026-0077,Defensores de Belgrano,Enzo González,34,,normal,ESPN
+2026-0078,San Miguel (Argentina),Bruno Nasta,45,4,penalti,ESPN
+2026-0078,San Telmo,Franco Tissera,87,,normal,ESPN
+2026-0079,Godoy Cruz,Vicente Poggi,8,,normal,ESPN
+2026-0079,Godoy Cruz,Silvio Ulariaga,32,,normal,ESPN
+2026-0079,Ferro Carril Oeste,Franco Garcia,83,,normal,ESPN
+2026-0080,Colón,Ignacio Lagos,58,,normal,ESPN
+2026-0081,Ciudad de Bolívar,Guillermo Sánchez,38,,normal,ESPN
+2026-0081,Mitre de Santiago del Estero,Gustavo Fernández,89,,normal,ESPN
+2026-0082,Atlético Rafaela,Ijiel Protti,82,,normal,ESPN
+2026-0083,Güemes,Marcelo Benítez,42,,normal,ESPN
+2026-0083,Tristán Suárez,Kevin Colli,48,,normal,ESPN
+2026-0084,Quilmes,Agustín Lavezzi,12,,normal,ESPN
+2026-0084,Quilmes,Alexis Dominguez,35,,normal,ESPN
+2026-0084,Quilmes,Ramiro Martínez,74,,normal,ESPN
+2026-0085,Ferrocarril Midland,Maximiliano Rogoski,39,,normal,ESPN
+2026-0085,Almagro,Thiago López,78,,normal,ESPN
+2026-0087,Agropecuario,Brian Blando,29,,normal,ESPN
+2026-0087,Agropecuario,Jorge Valdez,61,,normal,ESPN
+2026-0088,Colegiales,Nicolás Toloza,30,,normal,ESPN
+2026-0088,Gimnasia de Jujuy,Cristian Menéndez,46,,normal,ESPN
+2026-0088,Gimnasia de Jujuy,Francisco Molina,57,,normal,ESPN
+2026-0089,San Martín de Tucumán,Lautaro Ovando,24,,normal,ESPN
+2026-0089,San Martín de Tucumán,Kevin López,31,,normal,ESPN
+2026-0090,Atlanta,Federico Bisanz,45,1,normal,ESPN
+2026-0090,Deportivo Maipú,Juan Pablo Gobetto,61,,normal,ESPN
+2026-0090,Atlanta,Federico Bisanz,72,,normal,ESPN
+2026-0090,Atlanta,Leonel Galeano,80,,normal,ESPN
+2026-0091,Racing de Córdoba,Leandro Córdoba,4,,normal,ESPN
+2026-0091,Racing de Córdoba,Leandro Córdoba,14,,normal,ESPN
+2026-0091,San Miguel (Argentina),Fabricio Almeida,73,,normal,ESPN
+2026-0092,Deportivo Morón,Gonzalo Berterame,44,,normal,ESPN
+2026-0092,Deportivo Morón,Juan Manuel Olivares,46,,normal,ESPN
+2026-0092,Deportivo Morón,Franco Fagundez,71,,normal,ESPN
+2026-0095,Deportivo Madryn,Yvo Calleros,26,,normal,ESPN
+2026-0095,Deportivo Madryn,Nicolás Servetto,40,,normal,ESPN
+2026-0095,Deportivo Madryn,Alex Cossi,50,,normal,ESPN
+2026-0096,Los Andes,Franco Rodriguez,45,1,normal,ESPN
+2026-0096,Los Andes,Sergio Ortíz,48,,normal,ESPN
+2026-0097,Godoy Cruz,Martín Pino,20,,normal,ESPN
+2026-0097,Chaco For Ever,Leonardo Marinucci,56,,normal,ESPN
+2026-0098,San Telmo,Joel Gonzalez,41,,normal,ESPN
+2026-0098,San Telmo,Joel Gonzalez,50,,normal,ESPN
+2026-0098,Colón,Alan Bonansea,64,,normal,ESPN
+2026-0098,San Telmo,Franco Tissera,73,,normal,ESPN
+2026-0099,Central Norte,Julián López,64,,normal,ESPN
+2026-0100,San Martín de San Juan,Federico Murillo,6,,normal,ESPN
+2026-0100,San Martín de Tucumán,Jorge Emanuel Juárez,90,5,normal,ESPN
+2026-0101,Almagro,Mateo Benegas,54,,normal,ESPN
+2026-0102,Tristán Suárez,Jonathan Berón,21,,normal,ESPN
+2026-0102,Tristán Suárez,Maximiliano Álvarez,82,,penalti,ESPN
+2026-0102,Tristán Suárez,Maximiliano Luayza,89,,penalti,ESPN
+2026-0103,Atlético Rafaela,Leonardo Flores,90,,normal,ESPN
+2026-0104,Atlanta,Alejandro Quintana,24,,normal,ESPN
+2026-0104,Temperley,Tomás Rojas,34,,contra,ESPN
+2026-0104,Temperley,Gabriel Hauche,80,,normal,ESPN
+2026-0105,Patronato,Renzo Reynaga,38,,penalti,ESPN
+2026-0105,Patronato,Federico Bravo,52,,normal,ESPN
+2026-0106,Güemes,Milton Gerez,24,,normal,ESPN
+2026-0106,Agropecuario,Diego Vasquez,76,,penalti,ESPN
+2026-0107,Ferrocarril Midland,Juan Cruz Vega,12,,normal,ESPN
+2026-0108,Nueva Chicago,Lucas Ambrogio,35,,penalti,ESPN
+2026-0108,Nueva Chicago,Sebastián Cocimano,42,,normal,ESPN
+2026-0108,Gimnasia y Tiro,Fabricio Rojas,45,1,normal,ESPN
+2026-0108,Nueva Chicago,Alan Ruíz,74,,normal,ESPN
+2026-0110,Gimnasia de Jujuy,David Gallardo,43,,normal,ESPN
+2026-0110,Chaco For Ever,Ezequiel Pacheco,79,,normal,ESPN
+2026-0110,Gimnasia de Jujuy,Delfor Minervino,80,,normal,ESPN
+2026-0112,Ferro Carril Oeste,Lautaro Parisi,62,,normal,ESPN
+2026-0113,Almagro,Enzo Martínez,11,,normal,ESPN
+2026-0113,Almagro,Mateo Benegas,46,,normal,ESPN
+2026-0114,Tristán Suárez,Ángel Almada,5,,normal,ESPN
+2026-0116,Temperley,Brandán Fernando,90,2,normal,ESPN
+2026-0118,Estudiantes de Buenos Aires,Facundo Ardiles,35,,normal,ESPN
+2026-0118,Estudiantes de Buenos Aires,Enzo Acosta,41,,normal,ESPN
+2026-0118,Estudiantes de Buenos Aires,Darío Rostagno,80,,normal,ESPN
+2026-0119,San Martín de Tucumán,Diego Diellos,6,,normal,ESPN
+2026-0119,Deportivo Madryn,Mauricio Cuero,45,4,normal,ESPN
+2026-0120,Colón,Ignacio Lagos,56,,normal,ESPN
+2026-0120,Colón,Alan Bonansea,60,,normal,ESPN
+2026-0121,Quilmes,Agustín Lavezzi,28,,penalti,ESPN
+2026-0121,Quilmes,Ulises Vera,43,,normal,ESPN
+2026-0121,Quilmes,Alexis Dominguez,60,,normal,ESPN
+2026-0122,Godoy Cruz,Vicente Poggi,48,,normal,ESPN
+2026-0123,Güemes,Juan Sánchez Sotelo,36,,normal,ESPN
+2026-0123,Mitre de Santiago del Estero,Alan López,55,,normal,ESPN
+2026-0123,Güemes,Juan Sánchez Sotelo,62,,normal,ESPN
+2026-0123,Mitre de Santiago del Estero,Iván Antunes,68,,normal,ESPN
+2026-0124,Central Norte,Julián López,6,,normal,ESPN
+2026-0125,Defensores de Belgrano,Agustín Benítez,26,,normal,ESPN
+2026-0125,Atlético Rafaela,Mauro Quiroga,53,,normal,ESPN
+2026-0126,Ferrocarril Midland,Amos Perales,53,,normal,ESPN
+2026-0128,Estudiantes de Buenos Aires,Facundo Ardiles,12,,normal,ESPN
+2026-0129,Godoy Cruz,Silvio Ulariaga,66,,penalti,ESPN
+2026-0129,Godoy Cruz,Vicente Poggi,84,,normal,ESPN
+2026-0130,Colón,Ignacio Antonio,6,,normal,ESPN
+2026-0130,Colón,Ignacio Antonio,13,,normal,ESPN
+2026-0130,Colón,Ignacio Lagos,63,,penalti,ESPN
+2026-0131,Defensores de Belgrano,Enzo González,58,,normal,ESPN
+2026-0131,Defensores de Belgrano,Francisco Tcherkaski,86,,normal,ESPN
+2026-0132,Deportivo Morón,Juan Manuel Olivares,77,,penalti,ESPN
+2026-0133,Los Andes,Mauricio Asenjo,4,,normal,ESPN
+2026-0133,Los Andes,Camilo Viganoni,78,,normal,ESPN
+2026-0134,Ciudad de Bolívar,Braian Duarte,1,,normal,ESPN
+2026-0134,Ciudad de Bolívar,Facundo Mucignat,67,,normal,ESPN
+2026-0135,Deportivo Madryn,Agustín Sosa,30,,normal,ESPN
+2026-0135,Deportivo Madryn,Nicolás Ortíz,33,,normal,ESPN
+2026-0135,Mitre de Santiago del Estero,Gustavo Fernández,46,,normal,ESPN
+2026-0135,Deportivo Madryn,Yvo Calleros,90,5,normal,ESPN
+2026-0136,Gimnasia y Tiro,Lautaro Gordillo,2,,normal,ESPN
+2026-0136,San Martín de San Juan,Hernán Zuliani,45,1,normal,ESPN
+2026-0137,Tristán Suárez,Ángel Almada,2,,normal,ESPN
+2026-0137,Tristán Suárez,Walter Berrondo,14,,normal,ESPN
+2026-0138,Colegiales,Rodrigo Monserrat,90,,normal,ESPN
+2026-0140,San Martín de Tucumán,Diego Diellos,23,,normal,ESPN
+2026-0140,Chacarita Juniors,Tomás Pérez Serra,50,,normal,ESPN
+2026-0141,Gimnasia de Jujuy,Guillermo Cosaro,18,,normal,ESPN
+2026-0141,Gimnasia de Jujuy,Hugo Soria,90,4,normal,ESPN
+2026-0142,Quilmes,Ulises Vera,26,,normal,ESPN
+2026-0142,Quilmes,Agustín Lavezzi,60,,normal,ESPN
+2026-0142,Deportivo Maipú,Lucas Faggioli,89,,normal,ESPN
+2026-0143,Güemes,Juan Sánchez Sotelo,45,2,normal,ESPN
+2026-0143,Atlético Rafaela,Martiniano Moreno,46,,normal,ESPN
+2026-0143,Güemes,Franco Bergés,83,,normal,ESPN
+2026-0144,Nueva Chicago,Emiliano Méndez,27,,normal,ESPN
+2026-0144,Nueva Chicago,Sebastián Cocimano,49,,normal,ESPN
+2026-0144,Atlanta,Leonel Galeano,90,5,normal,ESPN
+2026-0145,San Miguel (Argentina),Kevin Ceceri,5,,normal,ESPN
+2026-0145,Deportivo Morón,David Bulacio,48,,normal,ESPN
+2026-0145,San Miguel (Argentina),Bruno Nasta,53,,normal,ESPN
+2026-0146,San Telmo,Martín Batallini,18,,normal,ESPN
+2026-0146,San Telmo,Mateo Mendoza,66,,contra,ESPN
+2026-0147,Los Andes,Mauricio Asenjo,57,,normal,ESPN
+2026-0149,Estudiantes de Buenos Aires,Darío Rostagno,11,,normal,ESPN
+2026-0150,Almirante Brown,Santiago Gauna,25,,normal,ESPN
+2026-0150,Deportivo Madryn,Nicolás Servetto,56,,normal,ESPN
+2026-0150,Deportivo Madryn,Luis Silba,90,4,normal,ESPN
+2026-0151,Central Norte,Gianluca Mancuso,53,,normal,ESPN
+2026-0151,Mitre de Santiago del Estero,Elías Calderón,84,,contra,ESPN
+2026-0152,Chaco For Ever,Ezequiel Pacheco,90,1,normal,ESPN
+2026-0152,Chaco For Ever,Juan Cruz Cerrudo,90,5,penalti,ESPN
+2026-0153,Colón,Ignacio Lagos,62,,penalti,ESPN
+2026-0154,Patronato,Tomás Attis,47,,normal,ESPN
+2026-0155,Chacarita Juniors,Nicolás Pantaleone,22,,normal,ESPN
+2026-0155,Chacarita Juniors,Francisco Facello,37,,normal,ESPN
+2026-0156,Temperley,Marcos Echeverría,14,,penalti,ESPN
+2026-0156,Temperley,Lucas Angelini,21,,normal,ESPN
+2026-0156,Quilmes,Axel Batista,44,,normal,ESPN
+2026-0156,Quilmes,Agustín Lavezzi,70,,normal,ESPN
+2026-0156,Quilmes,Aaron Spetale,81,,normal,ESPN
+2026-0156,Temperley,Nicolás Molina,90,6,normal,ESPN
+2026-0157,Agropecuario,Tomas Lecanda,2,,normal,ESPN
+2026-0157,Gimnasia de Jujuy,Mauro Daniel Cachi,3,,normal,ESPN
+2026-0157,Gimnasia de Jujuy,Cristian Menéndez,46,,normal,ESPN
+2026-0158,San Martín de Tucumán,Diego Diellos,28,,normal,ESPN
+2026-0158,San Martín de Tucumán,Luciano Ferreyra,86,,normal,ESPN
+2026-0159,Deportivo Maipú,Juan Pablo Gobetto,20,,normal,ESPN
+2026-0159,Colegiales,Leonardo Gonzalez,46,,normal,ESPN
+2026-0159,Deportivo Maipú,Marcelo Eggel,54,,normal,ESPN
+2026-0159,Deportivo Maipú,Marcelo Eggel,75,,normal,ESPN
+2026-0160,Ferrocarril Midland,Agustín Campana,36,,normal,ESPN
+2026-0160,Nueva Chicago,Gabriel Vega,47,,normal,ESPN
+2026-0160,Ferrocarril Midland,Maximiliano Rogoski,90,6,normal,ESPN
+2026-0160,Nueva Chicago,Alan Ruíz,90,7,normal,ESPN
+2026-0162,San Martín de San Juan,Mauro Osores,25,,normal,ESPN
+2026-0162,Atlanta,Rodrigo Moreira,74,,normal,ESPN
+2026-0162,Atlanta,Federico Álvarez,90,3,normal,ESPN
+2026-0165,Deportivo Morón,Franco Fagundez,19,,normal,ESPN
+2026-0165,Deportivo Morón,David Bulacio,46,,normal,ESPN
+2026-0167,Ciudad de Bolívar,Guillermo Sánchez,87,,normal,ESPN
+2026-0168,Almirante Brown,Javier Martínez,85,,normal,ESPN
+2026-0170,Ferro Carril Oeste,Mateo Acosta,76,,penalti,ESPN
+2026-0171,Racing de Córdoba,Leandro Córdoba,56,,normal,ESPN
+2026-0171,Racing de Córdoba,Ricardo Centurion,61,,normal,ESPN
+2026-0171,Racing de Córdoba,Alejandro Medina,73,,contra,ESPN
+2026-0172,San Martín de San Juan,Sebastián Jaurena,57,,normal,ESPN
+2026-0175,Colegiales,Lucio Castillo,9,,normal,ESPN
+2026-0175,Temperley,Brandán Fernando,45,2,normal,ESPN
+2026-0176,Gimnasia de Jujuy,Francisco Maidana,28,,normal,ESPN
+2026-0176,Gimnasia de Jujuy,Delfor Minervino,33,,normal,ESPN
+2026-0176,Almagro,Mateo Benegas,48,,normal,ESPN
+2026-0176,Gimnasia de Jujuy,Francisco Molina,49,,normal,ESPN
+2026-0176,Gimnasia de Jujuy,Martin Lazarte,52,,normal,ESPN
+2026-0176,Gimnasia de Jujuy,Octavio Bianchi,80,,normal,ESPN
+2026-0176,Gimnasia de Jujuy,Pablo Argañaraz,88,,normal,ESPN
+2026-0178,Gimnasia y Tiro,Nicolás Rinaldi,42,,normal,ESPN
+2026-0178,Güemes,Santiago Gabriel Sala,50,,normal,ESPN
+2026-0179,Atlético Rafaela,Agustín Obando,23,,normal,ESPN
+2026-0179,Atlético Rafaela,Martiniano Moreno,58,,normal,ESPN
+2026-0179,Atlético Rafaela,Francisco Nouet,61,,normal,ESPN
+2026-0179,Atlético Rafaela,Ijiel Protti,72,,normal,ESPN
+2026-0179,Agropecuario,Alan Aguirre,75,,normal,ESPN
+2026-0180,Atlanta,Ignacio Rodríguez,52,,normal,ESPN
+2026-0181,Los Andes,Mauricio Asenjo,15,,normal,ESPN
+2026-0181,Los Andes,Julián Navas,60,,normal,ESPN
+2026-0182,San Telmo,Jeronimo Porto,50,,normal,ESPN
+2026-0183,Racing de Córdoba,Ricardo Centurion,47,,normal,ESPN
+2026-0183,Deportivo Morón,Santiago Kubiszyn,58,,normal,ESPN
+2026-0183,Deportivo Morón,Juan Manuel Olivares,73,,normal,ESPN
+2026-0184,Estudiantes de Buenos Aires,Enzo Acosta,74,,normal,ESPN
+2026-0185,Deportivo Madryn,Luis Silba,11,,normal,ESPN
+2026-0185,Deportivo Madryn,Ezequiel Montagna,60,,normal,ESPN
+2026-0185,Defensores de Belgrano,Leandro Ciccollni,90,2,normal,ESPN
+2026-0186,Ciudad de Bolívar,Maximiliano Gutiérrez,24,,normal,ESPN
+2026-0187,Chaco For Ever,Imanol Enriquez,5,,normal,ESPN
+2026-0187,Mitre de Santiago del Estero,Martín Vázquez,55,,normal,ESPN
+2026-0189,Almirante Brown,Gustavo Cabral,11,,penalti,ESPN
+2026-0191,San Martín de San Juan,Hernán Zuliani,25,,normal,ESPN
+2026-0194,Tristán Suárez,Maximiliano Álvarez,17,,normal,ESPN
+2026-0194,Gimnasia y Tiro,Nicolás Rinaldi,36,,normal,ESPN
+2026-0194,Tristán Suárez,Jonathan Berón,74,,normal,ESPN
+2026-0195,Chacarita Juniors,Juan Ignacio Barbieri,78,,normal,ESPN
+2026-0196,Agropecuario,Lorenzo Barrera,43,,penalti,ESPN
+2026-0196,Agropecuario,Brian Blando,90,5,normal,ESPN
+2026-0197,Atlanta,Alejandro Quintana,70,,normal,ESPN
+2026-0197,Atlanta,Federico Castro,86,,normal,ESPN
+2026-0198,Deportivo Maipú,Juan Pablo Gobetto,39,,normal,ESPN
+2026-0199,San Miguel (Argentina),Fabricio Almeida,52,,normal,ESPN
+2026-0199,All Boys,Bruno Medina,78,,normal,ESPN
+2026-0200,Colón,Dario Sarmiento,35,,normal,ESPN
+2026-0200,Los Andes,Facundo Villarreal,55,,normal,ESPN
+2026-0201,Central Norte,Maximiliano Ribero,19,,normal,ESPN
+2026-0201,Defensores de Belgrano,Ezequiel Aguirre,66,,normal,ESPN
+2026-0202,San Telmo,Facundo Roncaglia,12,,normal,ESPN
+2026-0202,Estudiantes de Buenos Aires,Enzo Acosta,23,,normal,ESPN
+2026-0203,Mitre de Santiago del Estero,Marcos Machado,4,,normal,ESPN
+2026-0203,Mitre de Santiago del Estero,Brian Robles,80,,normal,ESPN
+2026-0204,Almirante Brown,Santiago Vera,84,,normal,ESPN
+2026-0205,Ferro Carril Oeste,Emanuel Dening,18,,normal,ESPN
+2026-0205,Ciudad de Bolívar,Maximiliano Gutiérrez,38,,normal,ESPN
+2026-0205,Ferro Carril Oeste,Felipe Obradovich,49,,normal,ESPN
+2026-0205,Ciudad de Bolívar,Arnaldo González,61,,normal,ESPN
+2026-0205,Ferro Carril Oeste,Emanuel Dening,81,,normal,ESPN
+2026-0205,Ferro Carril Oeste,Gustavo Canto,88,,normal,ESPN
+2026-0206,Godoy Cruz,Axel Rodriguez,10,,normal,ESPN
+2026-0206,Deportivo Morón,Franco Fagundez,37,,penalti,ESPN
+2026-0206,Godoy Cruz,Martín Pino,39,,normal,ESPN
+2026-0206,Deportivo Morón,Franco Fagundez,47,,normal,ESPN
+2026-0207,Deportivo Madryn,Brian Olivera,22,,contra,ESPN
+2026-0207,Racing de Córdoba,Leandro Córdoba,27,,normal,ESPN
+2026-0207,Deportivo Madryn,Facundo Giacopuzzi,78,,normal,ESPN
+2026-0207,Racing de Córdoba,Sergio González,88,,normal,ESPN
+2026-0208,San Martín de Tucumán,Facundo Pons,10,,normal,ESPN
+2026-0208,Atlético Rafaela,Martiniano Moreno,17,,normal,ESPN
+2026-0208,San Martín de Tucumán,Nicolás Ferreyra,85,,normal,ESPN
+2026-0209,Temperley,Franco Benítez,24,,normal,ESPN
+2026-0209,Almagro,Mateo Benegas,71,,normal,ESPN
+2026-0210,Colegiales,Franco Zicarelli,1,,normal,ESPN
+2026-0210,Colegiales,Nicolás Toloza,84,,normal,ESPN
+2026-0211,Atlanta,Lautaro Fedele,25,,normal,ESPN
+2026-0211,Atlanta,Jere Rodríguez,38,,normal,ESPN
+2026-0211,Tristán Suárez,Álvaro Veliez,46,,normal,ESPN
+2026-0211,Atlanta,Braian Rivero,69,,normal,ESPN
+2026-0212,Deportivo Maipú,Marcelo Eggel,6,,normal,ESPN
+2026-0212,Gimnasia de Jujuy,Luciano Arnijas,67,,contra,ESPN
+2026-0213,Patronato,Walter Rueda,35,,normal,ESPN
+2026-0213,Patronato,Hernán Rivero,41,,normal,ESPN
+2026-0213,Nueva Chicago,Lucas Ambrogio,77,,normal,ESPN
+2026-0214,Ferrocarril Midland,Rodrigo Cao,33,,normal,ESPN
+2026-0214,Güemes,Juan Sánchez Sotelo,52,,normal,ESPN
+2026-0214,Ferrocarril Midland,Valentín Gargiulo,80,,normal,ESPN
+2026-0216,Gimnasia y Tiro,Roberto Birge,32,,normal,ESPN
+2026-0216,Gimnasia y Tiro,Manuel Guanini,38,,normal,ESPN
+2026-0216,Agropecuario,Rodrigo Mosqueira,45,1,normal,ESPN
+2026-0216,Agropecuario,Jorge Valdez,83,,normal,ESPN
+2026-0216,Agropecuario,Brian Blando,84,,normal,ESPN
+2026-0219,San Miguel (Argentina),Bruno Nasta,50,,penalti,ESPN
+2026-0219,Estudiantes de Buenos Aires,Tobias Salas,84,,normal,ESPN
+2026-0221,Ciudad de Bolívar,Federico Peralta,54,,normal,ESPN
+2026-0222,Godoy Cruz,Martín Pino,21,,normal,ESPN
+2026-0222,Godoy Cruz,Martín Pino,25,,normal,ESPN
+2026-0222,Racing de Córdoba,Pablo Chavarría,80,,normal,ESPN
+2026-0223,Central Norte,Matías Moravec,4,,normal,ESPN
+2026-0223,Deportivo Madryn,Ezequiel Montagna,6,,normal,ESPN
+2026-0223,Deportivo Madryn,Luis Silba,45,,normal,ESPN
+2026-0223,Central Norte,Maximiliano Ribero,47,,normal,ESPN
+2026-0223,Deportivo Madryn,Nicolas Barrientos,78,,normal,ESPN
+2026-0224,Colón,Federico Lértora,5,,normal,ESPN
+2026-0224,Colón,Julián Marcioni,32,,normal,ESPN
+2026-0224,All Boys,Alejo Tabares,58,,normal,ESPN
+2026-0224,Colón,Ignacio Lagos,63,,penalti,ESPN
+2026-0224,All Boys,Ivan Zafarana,90,4,normal,ESPN
+2026-0225,Ferro Carril Oeste,Ángel González,34,,normal,ESPN
+2026-0225,Defensores de Belgrano,Jonathan Dellarossa,45,1,normal,ESPN
+2026-0225,Ferro Carril Oeste,Lautaro Parisi,65,,normal,ESPN
+2026-0226,Tristán Suárez,Maximiliano Álvarez,15,,normal,ESPN
+2026-0226,Ferrocarril Midland,Jesus Camaño,45,3,normal,ESPN
+2026-0226,Ferrocarril Midland,Maximiliano Rogoski,54,,normal,ESPN
+2026-0226,Ferrocarril Midland,Marcos Roseti,90,3,normal,ESPN
+2026-0227,Deportivo Maipú,Mirko Bonfigli,3,,normal,ESPN
+2026-0227,Deportivo Maipú,Juan Cruz Giacone,13,,normal,ESPN
+2026-0227,Deportivo Maipú,Gastón Mansilla,27,,normal,ESPN
+2026-0227,Deportivo Maipú,Juan Cruz Giacone,38,,normal,ESPN
+2026-0227,Deportivo Maipú,Franco Saccone,78,,normal,ESPN
+2026-0228,Patronato,Brandon Cortés,60,,normal,ESPN
+2026-0228,San Martín de San Juan,Emanuel Aguilera,75,,normal,ESPN
+2026-0229,Atlético Rafaela,Martiniano Moreno,63,,normal,ESPN
+2026-0230,Chacarita Juniors,Mario Sanabria,53,,normal,ESPN
+2026-0230,Chacarita Juniors,Maximiliano Meléndez,90,4,normal,ESPN
+2026-0232,Güemes,Juan Sánchez Sotelo,53,,normal,ESPN
+2026-0232,Quilmes,Ian Rasso,69,,normal,ESPN
+2026-0232,Güemes,Thomas Amilivia,82,,penalti,ESPN
+2026-0233,Nueva Chicago,Matías Romero,21,,normal,ESPN
+2026-0233,Almagro,Nicolás Tolosa,27,,normal,ESPN
+2026-0233,Almagro,Franco Bustamante,42,,normal,ESPN
+2026-0234,San Martín de Tucumán,Diego Diellos,68,,normal,ESPN
+2026-0234,San Martín de Tucumán,Matias Ariel Garcia,90,3,normal,ESPN
+2026-0235,Central Norte,Agustín Lamosa,29,,normal,ESPN
+2026-0235,Racing de Córdoba,Ricardo Centurion,78,,normal,ESPN
+2026-0235,Central Norte,Francisco Borda,90,1,penalti,ESPN
+2026-0236,Los Andes,Mauricio Asenjo,33,,normal,ESPN
+2026-0238,Colón,Ignacio Lagos,17,,normal,ESPN
+2026-0238,Estudiantes de Buenos Aires,Facundo Ardiles,45,,normal,ESPN
+2026-0239,Ciudad de Bolívar,Álex Díaz,61,,normal,ESPN
+2026-0240,Ferro Carril Oeste,Emanuel Dening,64,,normal,ESPN
+2026-0241,Mitre de Santiago del Estero,Marcos Machado,28,,penalti,ESPN
+2026-0241,Mitre de Santiago del Estero,Iván Antunes,57,,normal,ESPN
+2026-0241,Mitre de Santiago del Estero,Santiago Rosales,83,,normal,ESPN
+2026-0241,Mitre de Santiago del Estero,Agustín Ramírez,89,,normal,ESPN
+2026-0243,All Boys,Santiago Apa,90,,normal,ESPN
+2026-0244,Atlanta,Federico Álvarez,39,,normal,ESPN
+2026-0244,Atlanta,Lautaro Fedele,81,,normal,ESPN
+2026-0245,Colegiales,Leonardo Gonzalez,29,,normal,ESPN
+2026-0245,Güemes,Santiago Gabriel Sala,59,,normal,ESPN
+2026-0245,Colegiales,Nicolás Toloza,70,,normal,ESPN
+2026-0245,Colegiales,Facundo Montiel,75,,normal,ESPN
+2026-0245,Colegiales,Facundo Rivero,86,,penalti,ESPN
+2026-0246,San Martín de San Juan,Nazareno Funez,50,,normal,ESPN
+2026-0246,San Martín de San Juan,Leonardo Monje,88,,normal,ESPN
+2026-0246,Almagro,Julián Vitale,90,2,normal,ESPN
+2026-0247,Gimnasia de Jujuy,Mauro Daniel Cachi,69,,normal,ESPN
+2026-0248,Patronato,Álvaro Cuello,45,3,contra,ESPN
+2026-0248,Patronato,Juan Salas,69,,normal,ESPN
+2026-0249,Ferrocarril Midland,Maximiliano Rogoski,10,,normal,ESPN
+2026-0249,Ferrocarril Midland,Fernando González,65,,normal,ESPN
+2026-0250,Deportivo Maipú,Lisandro Cabrera,68,,normal,ESPN
+2026-0251,Gimnasia y Tiro,Leandro Contin,86,,normal,ESPN
+2026-0252,Tristán Suárez,Kevin Colli,7,,normal,ESPN
+2026-0253,Los Andes,Julian Rodriguez,56,,normal,ESPN
+2026-0253,Los Andes,Julián Navas,67,,normal,ESPN
+2026-0254,Ciudad de Bolívar,Khalil Caraballo,61,,normal,ESPN
+2026-0255,San Miguel (Argentina),Daniel Juárez,90,6,normal,ESPN
+2026-0256,Sportivo Acassuso,Diego Roberts,5,,normal,ESPN
+2026-0257,Deportivo Morón,Franco Fagundez,32,,normal,ESPN
+2026-0257,Deportivo Morón,Gaston González,90,2,normal,ESPN
+2026-0258,Deportivo Madryn,Brian Nievas,20,,contra,ESPN
+2026-0258,Deportivo Madryn,Luis Silba,26,,normal,ESPN
+2026-0258,Chaco For Ever,Leonardo Marinucci,54,,normal,ESPN
+2026-0259,Ferro Carril Oeste,Ángel González,52,,normal,ESPN
+2026-0260,Godoy Cruz,Esteban Burgos,15,,normal,ESPN
+2026-0260,Godoy Cruz,Martín Pino,40,,normal,ESPN
+2026-0260,Godoy Cruz,Martín Pino,59,,normal,ESPN
+2026-0260,Godoy Cruz,Silvio Ulariaga,66,,normal,ESPN
+2026-0261,Colón,Ignacio Lagos,23,,normal,ESPN
+2026-0261,Mitre de Santiago del Estero,Marcos Machado,61,,normal,ESPN
+2026-0263,Temperley,Pedro Souto,30,,normal,ESPN
+2026-0263,Nueva Chicago,Sebastián Cocimano,90,5,normal,ESPN
+2026-0264,San Martín de San Juan,Gabriel Hachen,43,,normal,ESPN
+2026-0264,Deportivo Maipú,Tomás Silva,64,,normal,ESPN
+2026-0264,San Martín de San Juan,Nicolás Iachetti,80,,normal,ESPN
+2026-0265,Atlético Rafaela,Lucas Albertengo,56,,normal,ESPN
+2026-0266,Chacarita Juniors,Maximiliano Meléndez,66,,normal,ESPN
+2026-0268,Güemes,Gaston Espósito,88,,normal,ESPN
+2026-0269,Gimnasia de Jujuy,David Gallardo,66,,normal,ESPN
+2026-0269,Gimnasia y Tiro,Roberto Birge,90,,normal,ESPN
+2026-0270,Atlanta,Jere Rodríguez,59,,normal,ESPN
+2026-0272,Estudiantes de Buenos Aires,Ezequiel Almirón,47,,normal,ESPN
+2026-0273,Defensores de Belgrano,Leandro Ciccollni,45,3,penalti,ESPN
+2026-0274,Almirante Brown,Nazareno Bazán,2,,normal,ESPN
+2026-0274,Colón,Mauro Peinipil,75,,normal,ESPN
+2026-0277,San Miguel (Argentina),Daniel Juárez,24,,normal,ESPN
+2026-0277,Ciudad de Bolívar,Arnaldo González,30,,normal,ESPN
+2026-0278,Deportivo Morón,Franco Toloza,28,,normal,ESPN
+2026-0278,Deportivo Morón,Elías Contreras,40,,normal,ESPN
+2026-0278,Mitre de Santiago del Estero,Santiago Rosales,51,,penalti,ESPN
+2026-0278,Deportivo Morón,Franco Fagundez,80,,normal,ESPN
+2026-0279,Central Norte,Maximiliano Alvez,12,,normal,ESPN
+2026-0279,Chaco For Ever,Enzo Gaggi,70,,normal,ESPN
+2026-0281,Gimnasia y Tiro,Tiago Banega,77,,normal,ESPN
+2026-0281,Atlanta,Nicolás Previtali,87,,penalti,ESPN
+2026-0282,Almagro,Franco Bustamante,56,,normal,ESPN
+2026-0282,Almagro,Joel Orlando,69,,normal,ESPN
+2026-0283,Temperley,Gabriel Hauche,14,,normal,ESPN
+2026-0283,Temperley,Pedro Souto,28,,normal,ESPN
+2026-0283,San Martín de San Juan,Hernán Zuliani,56,,normal,ESPN
+2026-0284,Tristán Suárez,Maximiliano Álvarez,21,,normal,ESPN
+2026-0284,Patronato,Renzo Reynaga,42,,penalti,ESPN
+2026-0285,Ferrocarril Midland,Marcos Roseti,36,,normal,ESPN
+2026-0285,Ferrocarril Midland,Fernando González,84,,normal,ESPN
+2026-0286,Deportivo Maipú,Marcelo Eggel,49,,penalti,ESPN
+2026-0286,Chacarita Juniors,Maximiliano Meléndez,63,,normal,ESPN
+2026-0286,Chacarita Juniors,Lorenzo Brun,66,,normal,ESPN
+2026-0286,Deportivo Maipú,Franco Saccone,80,,normal,ESPN
+2026-0286,Deportivo Maipú,Franco Saccone,83,,normal,ESPN
+2026-0287,Quilmes,Ulises Vera,41,,normal,ESPN
+2026-0287,Quilmes,Aaron Spetale,69,,normal,ESPN
+2026-0288,Gimnasia de Jujuy,Delfor Minervino,29,,normal,ESPN
+2026-0288,Gimnasia de Jujuy,Mauro Daniel Cachi,44,,normal,ESPN
+2026-0288,Gimnasia de Jujuy,Maximiliano Casa,74,,normal,ESPN
+2026-0288,Gimnasia de Jujuy,Héctor Varela,83,,normal,ESPN
+2026-0291,Central Norte,Joaquin Mateo,2,,normal,ESPN
+2026-0291,Sportivo Acassuso,Agustín Hermoso,26,,normal,ESPN
+2026-0291,Sportivo Acassuso,Tomás Rodríguez,38,,normal,ESPN
+2026-0292,Deportivo Morón,Juan Manuel Olivares,2,,normal,ESPN
+2026-0294,All Boys,Bruno Medina,19,,normal,ESPN
+2026-0294,Racing de Córdoba,Alan Olinick,37,,normal,ESPN
+2026-0295,Ferro Carril Oeste,Enzo Hoyos,59,,normal,ESPN
+2026-0295,Chaco For Ever,Imanol Enriquez,62,,normal,ESPN
+2026-0295,Ferro Carril Oeste,Gustavo Canto,79,,normal,ESPN
+2026-0296,Mitre de Santiago del Estero,Marcos Machado,28,,normal,ESPN
+2026-0296,Godoy Cruz,Martín Pino,49,,normal,ESPN
+2026-0296,Godoy Cruz,Esteban Burgos,90,3,penalti,ESPN
+2026-0298,Gimnasia y Tiro,Lautaro Gordillo,81,,penalti,ESPN
+2026-0299,Atlanta,Alejandro Quintana,46,,normal,ESPN
+2026-0299,Atlanta,Jere Rodríguez,57,,normal,ESPN
+2026-0299,Atlanta,Cristian Bernardi,90,2,normal,ESPN
+2026-0300,Atlético Rafaela,Leo Ortiz,13,,contra,ESPN
+2026-0302,Temperley,Pedro Souto,20,,normal,ESPN
+2026-0303,Patronato,Walter Rueda,24,,normal,ESPN
+2026-0303,Agropecuario,Brian Blando,56,,normal,ESPN
+2026-0304,Güemes,Aron Agüero,90,,contra,ESPN
+2026-0306,San Martín de San Juan,Sebastián Jaurena,35,,normal,ESPN
+2026-0307,Colón,Federico Rasmussen,10,,normal,ESPN
+2026-0307,Colón,Pier Barrios,22,,normal,ESPN
+2026-0307,Colón,Julián Marcioni,49,,normal,ESPN
+2026-0308,Deportivo Morón,Franco Toloza,33,,normal,ESPN
+2026-0308,Ciudad de Bolívar,Maximiliano Gutiérrez,43,,normal,ESPN
+2026-0308,Deportivo Morón,Gaston González,88,,normal,ESPN
+2026-0309,Almirante Brown,Luciano Pascual,59,,normal,ESPN
+2026-0310,Deportivo Madryn,Luis Silba,32,,normal,ESPN
+2026-0310,San Miguel (Argentina),Bruno Nasta,56,,normal,ESPN
+2026-0310,San Miguel (Argentina),Lucas Delgado,68,,normal,ESPN
+2026-0310,Deportivo Madryn,Nazareno Solis,78,,normal,ESPN
+2026-0311,Estudiantes de Buenos Aires,Federico Sena,7,,normal,ESPN
+2026-0311,Estudiantes de Buenos Aires,Bautista Degregorio,78,,normal,ESPN
+2026-0311,All Boys,Thiago Calone,85,,normal,ESPN
+2026-0312,Ferro Carril Oeste,Matías Kabalin,47,,normal,ESPN
+2026-0312,Sportivo Acassuso,Ramiro Reynoso,75,,normal,ESPN
+2026-0312,Ferro Carril Oeste,Lautaro Parisi,76,,normal,ESPN
+2026-0313,Racing de Córdoba,Pablo Chavarría,29,,penalti,ESPN
+2026-0313,Racing de Córdoba,Pablo Chavarría,53,,normal,ESPN
+2026-0314,Los Andes,Alex Chamorro,12,,normal,ESPN
+2026-0314,Los Andes,Facundo Villarreal,23,,normal,ESPN
+2026-0314,Los Andes,Mauricio Asenjo,62,,normal,ESPN
+2026-0316,Atlanta,Federico Castro,3,,normal,ESPN
+2026-0316,Ferrocarril Midland,Maximiliano Rogoski,29,,normal,ESPN
+2026-0316,Atlanta,Ignacio Rodríguez,90,10,normal,ESPN
+2026-0317,Colegiales,Facundo Rivero,66,,normal,ESPN
+2026-0317,Colegiales,Rodrigo Monserrat,81,,normal,ESPN
+2026-0318,Nueva Chicago,Mauro Pérez,60,,normal,ESPN
+2026-0318,Nueva Chicago,Tobias Salas,90,2,normal,ESPN
+2026-0319,Almagro,Joel Orlando,67,,normal,ESPN
+2026-0319,Agropecuario,Brian Blando,90,2,normal,ESPN
+2026-0319,Almagro,Andrés Chávez,90,5,penalti,ESPN
+2026-0320,Quilmes,Agustín Lavezzi,45,2,penalti,ESPN
+2026-0321,San Martín de San Juan,Nazareno Funez,67,,normal,ESPN
+2026-0321,Gimnasia de Jujuy,Octavio Bianchi,73,,normal,ESPN
+2026-0321,Gimnasia de Jujuy,Octavio Bianchi,83,,normal,ESPN
+2026-0323,Güemes,Thomas Amilivia,6,,normal,ESPN
+2026-0323,Temperley,Emilio Lazza,24,,contra,ESPN
+2026-0323,Temperley,Facundo Krüger,28,,normal,ESPN
+2026-0323,Temperley,Facundo Krüger,56,,normal,ESPN
+2026-0323,Temperley,Brandán Fernando,75,,normal,ESPN
+2026-0324,Tristán Suárez,Jonathan Berón,82,,penalti,ESPN
+2026-0325,Almirante Brown,Ulises Abreliano,75,,normal,ESPN
+2026-0326,Deportivo Morón,Franco Vázquez,17,,normal,ESPN
+2026-0326,Defensores de Belgrano,Ezequiel Aguirre,60,,normal,ESPN
+2026-0326,Defensores de Belgrano,Patricio Moyano,68,,normal,ESPN
+2026-0327,Ciudad de Bolívar,Guillermo Sánchez,2,,normal,ESPN
+2026-0327,Ciudad de Bolívar,Francisco Ilarregui,45,,normal,ESPN
+2026-0327,Godoy Cruz,Axel Rodriguez,45,2,normal,ESPN
+2026-0327,Ciudad de Bolívar,Guillermo Sánchez,90,4,normal,ESPN
+2026-0328,Estudiantes de Buenos Aires,Mateo Acosta,68,,penalti,ESPN
+2026-0328,Racing de Córdoba,Ignacio Valsangiacomo,90,3,normal,ESPN
+2026-0329,Deportivo Madryn,Nicolás Servetto,52,,normal,ESPN
+2026-0329,Colón,Julián Marcioni,70,,normal,ESPN
+2026-0329,Colón,Alan Bonansea,87,,normal,ESPN
+2026-0330,Ferro Carril Oeste,Lautaro Parisi,12,,normal,ESPN
+2026-0330,Ferro Carril Oeste,Enzo Hoyos,36,,normal,ESPN
+2026-0330,San Telmo,Martín Batallini,55,,normal,ESPN
+2026-0331,All Boys,Alexis Melo,20,,normal,ESPN
+2026-0331,Mitre de Santiago del Estero,Marcos Machado,90,5,normal,ESPN
+2026-0332,Chaco For Ever,Matías Romero,26,,normal,ESPN
+2026-0332,Sportivo Acassuso,Agustín Hermoso,56,,normal,ESPN
+2026-0333,Central Norte,Tomas Alejandro Castro,10,,normal,ESPN
+2026-0333,San Miguel (Argentina),Jorge Ferrer,39,,normal,ESPN
+2026-0334,Gimnasia y Tiro,Juan Galetto,13,,normal,ESPN
+2026-0334,Colegiales,Leonardo Gonzalez,42,,normal,ESPN
+2026-0334,Gimnasia y Tiro,Franco Sivetti,71,,normal,ESPN
+2026-0335,Almagro,Tiziano Dornell,83,,normal,ESPN
+2026-0336,Temperley,Pedro Souto,29,,normal,ESPN
+2026-0337,Nueva Chicago,Matias Vera,15,,normal,ESPN
+2026-0337,Nueva Chicago,Lucas Ambrogio,73,,normal,ESPN
+2026-0338,Atlanta,Alejandro Quintana,71,,normal,ESPN
+2026-0338,Quilmes,Aaron Spetale,79,,normal,ESPN
+2026-0338,Quilmes,Thomas Ortega,90,6,normal,ESPN
+2026-0339,San Martín de Tucumán,Álvaro Veliez,21,,normal,ESPN
+2026-0340,Gimnasia de Jujuy,Delfor Minervino,43,,normal,ESPN
+2026-0340,Ferrocarril Midland,Amos Perales,90,6,normal,ESPN
+2026-0341,Chacarita Juniors,Maximiliano Meléndez,38,,normal,ESPN
+2026-0342,Deportivo Maipú,Mirko Bonfigli,33,,normal,ESPN
+2026-0342,Deportivo Maipú,Tomás Silva,45,1,normal,ESPN
+2026-0343,Chaco For Ever,Matías Romero,9,,normal,ESPN
+2026-0343,Chaco For Ever,Enzo Gaggi,38,,normal,ESPN
+2026-0343,San Telmo,Juan Motroni,46,,normal,ESPN
+2026-0343,Chaco For Ever,Matías Romero,89,,penalti,ESPN
+2026-0344,Ferro Carril Oeste,Emanuel Dening,24,,normal,ESPN
+2026-0345,Deportivo Morón,Mauro Burruchaga,53,,normal,ESPN
+2026-0345,Deportivo Morón,Franco Fagundez,64,,normal,ESPN
+2026-0345,Deportivo Madryn,Camilo Machado,70,,normal,ESPN
+2026-0345,Deportivo Madryn,Nicolás Servetto,85,,normal,ESPN
+2026-0346,Los Andes,Mauricio Asenjo,32,,normal,ESPN
+2026-0346,Los Andes,Alex Chamorro,50,,normal,ESPN
+2026-0346,Los Andes,Matías Gonzalez,54,,normal,ESPN
+2026-0346,Ciudad de Bolívar,Álex Díaz,66,,normal,ESPN
+2026-0347,Almirante Brown,Javier Martínez,32,,normal,ESPN
+2026-0347,All Boys,Santiago Apa,89,,normal,ESPN
+2026-0348,Estudiantes de Buenos Aires,Facundo Ardiles,16,,normal,ESPN
+2026-0348,Estudiantes de Buenos Aires,Facundo Ardiles,29,,normal,ESPN
+2026-0348,Estudiantes de Buenos Aires,Mateo Acosta,30,,normal,ESPN
+2026-0349,Colón,Ignacio Lagos,1,,normal,ESPN
+2026-0349,Colón,Ignacio Lagos,16,,normal,ESPN
+2026-0349,Colón,Alan Bonansea,50,,normal,ESPN
+2026-0349,Colón,Alan Bonansea,61,,normal,ESPN
+2026-0350,Racing de Córdoba,Pablo Chavarría,38,,penalti,ESPN
+2026-0350,Sportivo Acassuso,Agustín Hermoso,54,,penalti,ESPN
+2026-0350,Sportivo Acassuso,Ramiro Reynoso,65,,normal,ESPN
+2026-0350,Racing de Córdoba,Raúl Chamorro,75,,normal,ESPN
+2026-0350,Racing de Córdoba,Pablo Chavarría,89,,normal,ESPN
+2026-0351,Godoy Cruz,Benjamín Schamine,52,,normal,ESPN
+2026-0352,Tristán Suárez,Diego Becker,54,,normal,ESPN
+2026-0353,Deportivo Maipú,Tomás Silva,14,,normal,ESPN
+2026-0353,Atlético Rafaela,Agustín Obando,46,,normal,ESPN
+2026-0353,Deportivo Maipú,Tomás Silva,58,,normal,ESPN
+2026-0353,Deportivo Maipú,Matías Viguet,90,,normal,ESPN
+2026-0354,Chacarita Juniors,Alexis Dominguez,18,,normal,ESPN
+2026-0354,Gimnasia de Jujuy,Octavio Bianchi,72,,normal,ESPN
+2026-0355,San Martín de San Juan,Nazareno Funez,14,,normal,ESPN
+2026-0355,San Martín de San Juan,Nazareno Funez,66,,normal,ESPN
+2026-0357,Ferrocarril Midland,Matías Flores,53,,normal,ESPN
+2026-0358,Patronato,Alejo Miró,44,,normal,ESPN
+2026-0358,Gimnasia y Tiro,Leandro Contin,75,,normal,ESPN
+2026-0359,San Martín de Tucumán,Gabriel Carabajal,19,,normal,ESPN
+2026-0359,San Martín de Tucumán,Álvaro Veliez,37,,normal,ESPN
+2026-0359,San Martín de Tucumán,Luca Arfaras,45,,normal,ESPN
+2026-0360,Atlanta,Ignacio Rodríguez,54,,normal,ESPN
+2026-0362,Mitre de Santiago del Estero,Marcos Machado,47,,normal,ESPN
+2026-0363,Ferro Carril Oeste,Laureano Marra,2,,normal,ESPN
+2026-0363,Ferro Carril Oeste,Lautaro Parisi,52,,penalti,ESPN
+2026-0365,Deportivo Madryn,Luis Silba,36,,normal,ESPN
+2026-0365,Deportivo Madryn,Facundo Giacopuzzi,77,,normal,ESPN
+2026-0366,Chaco For Ever,Matías Romero,59,,penalti,ESPN
+2026-0366,Chaco For Ever,Mateo Díaz Chaves,65,,normal,ESPN
+2026-0366,Chaco For Ever,Brian Nievas,89,,normal,ESPN
+2026-0367,Sportivo Acassuso,Lázaro Romero,65,,penalti,ESPN
+2026-0367,San Telmo,Iñaki Lartirigoyen,82,,normal,ESPN
+2026-0367,San Telmo,Ian Pardo,84,,normal,ESPN
+2026-0369,Los Andes,Franco Tissera,30,,normal,ESPN
+2026-0369,Defensores de Belgrano,Leandro Ciccollni,90,5,normal,ESPN
+2026-0371,Agropecuario,Alan Pérez,58,,normal,ESPN
+2026-0371,Nueva Chicago,Mauro Pérez,75,,normal,ESPN
+2026-0372,Temperley,Gabriel Hauche,53,,normal,ESPN
+2026-0372,Temperley,Brandán Fernando,90,4,normal,ESPN
+2026-0373,Gimnasia y Tiro,Lautaro Gordillo,34,,normal,ESPN
+2026-0373,Gimnasia y Tiro,Lautaro Gordillo,72,,normal,ESPN
+2026-0374,Quilmes,Agustín Lavezzi,73,,normal,ESPN
+2026-0374,Quilmes,Agustín Lavezzi,90,3,normal,ESPN
+2026-0376,Patronato,Gabriel Díaz,10,,normal,ESPN
+2026-0376,Patronato,Brandon Cortés,82,,normal,ESPN
+2026-0377,Colegiales,Lucio Castillo,27,,normal,ESPN
+2026-0377,Colegiales,Mauro Albertengo,43,,normal,ESPN
+2026-0377,Colegiales,Rodrigo Monserrat,90,,normal,ESPN
+2026-0379,Ciudad de Bolívar,Arnaldo González,33,,normal,ESPN
+2026-0379,Estudiantes de Buenos Aires,Franco Quinteros,35,,normal,ESPN
+2026-0379,Ciudad de Bolívar,Facundo Mucignat,45,1,normal,ESPN
+2026-0380,Deportivo Morón,Leandro Pena Biafore,20,,contra,ESPN
+2026-0380,Deportivo Morón,Mateo Levato,32,,normal,ESPN
+2026-0380,Deportivo Morón,Juan Cruz Esquivel,48,,normal,ESPN
+2026-0380,Deportivo Morón,Franco Toloza,67,,normal,ESPN
+2026-0384,Chaco For Ever,Enzo Gaggi,24,,normal,ESPN
+2026-0385,Racing de Córdoba,Pablo Chavarría,41,,normal,ESPN
+2026-0385,San Telmo,Juan Motroni,75,,normal,ESPN
+2026-0385,Racing de Córdoba,Pablo Chavarría,86,,normal,ESPN
+2026-0387,Godoy Cruz,Martín Pino,4,,normal,ESPN
+2026-0387,Godoy Cruz,Axel Rodriguez,28,,normal,ESPN
+2026-0387,Central Norte,Elías Calderón,39,,normal,ESPN
+2026-0388,Tristán Suárez,Diego Becker,59,,penalti,ESPN
+2026-0389,Atlético Rafaela,Agustín Solveyra,68,,normal,ESPN
+2026-0390,Temperley,Facundo Krüger,9,,normal,ESPN
+2026-0390,San Martín de Tucumán,Mauro Véron,90,1,normal,ESPN
+2026-0390,Temperley,Marcos Echeverría,90,9,normal,ESPN
+2026-0391,San Martín de San Juan,Nazareno Funez,31,,normal,ESPN
+2026-0391,Agropecuario,Alejandro Gagliardi,49,,penalti,ESPN
+2026-0391,Agropecuario,Alejandro Gagliardi,85,,penalti,ESPN
+2026-0392,Güemes,Juan Sánchez Sotelo,9,,normal,ESPN
+2026-0392,Gimnasia de Jujuy,Cristian Menéndez,62,,normal,ESPN
+2026-0392,Gimnasia de Jujuy,Octavio Bianchi,70,,normal,ESPN
+2026-0393,Ferrocarril Midland,Lautaro Díaz Laharque,72,,normal,ESPN
+2026-0394,Gimnasia y Tiro,Lautaro Gordillo,79,,penalti,ESPN
+2026-0395,Colegiales,Leo Ortiz,86,,normal,ESPN
+2026-0396,Almagro,Julián Marchioni,9,,normal,ESPN
+2026-0396,Almagro,Julián Vitale,15,,normal,ESPN
+2026-0396,Almagro,Joel Orlando,39,,normal,ESPN
+2026-0396,Atlanta,Rodrigo Moreira,69,,normal,ESPN
+2026-0397,Defensores de Belgrano,Joaquín Ardáiz,57,,normal,ESPN
+2026-0397,Estudiantes de Buenos Aires,Alejandro Medina,83,,contra,ESPN
+2026-0398,Godoy Cruz,Vicente Poggi,7,,normal,ESPN
+2026-0398,Ferro Carril Oeste,Matías Kabalin,10,,normal,ESPN
+2026-0398,Godoy Cruz,Tomas Rossi,41,,normal,ESPN
+2026-0398,Godoy Cruz,Silvio Ulariaga,90,2,normal,ESPN
+2026-0399,Sportivo Acassuso,Lucas Rey,3,,normal,ESPN
+2026-0399,Colón,Leandro Garate,84,,normal,ESPN
+2026-0400,Almirante Brown,Mariano Santiago,19,,normal,ESPN
+2026-0400,Almirante Brown,Joaquin Ibañez,83,,normal,ESPN
+2026-0401,Mitre de Santiago del Estero,Favio Cabral,15,,normal,ESPN
+2026-0401,Mitre de Santiago del Estero,Mateo Maldonado,68,,normal,ESPN
+2026-0402,San Telmo,Nicolás Molina,90,3,normal,ESPN
+2026-0403,Deportivo Madryn,Luis Silba,59,,normal,ESPN
+2026-0403,Deportivo Madryn,Juan Peinipil,81,,normal,ESPN
+2026-0404,Chaco For Ever,Matías Romero,57,,normal,ESPN
+2026-0404,Chaco For Ever,Mateo Díaz Chaves,82,,normal,ESPN
+2026-0405,Central Norte,Francisco Borda,15,,normal,ESPN
+2026-0406,Nueva Chicago,Tobias Salas,17,,normal,ESPN
+2026-0406,San Martín de Tucumán,Mauro Véron,28,,normal,ESPN
+2026-0406,Nueva Chicago,Mauro Pérez,84,,normal,ESPN
+2026-0407,Colegiales,Leo Ortiz,49,,normal,ESPN
+2026-0407,Colegiales,Nicolás Toloza,77,,normal,ESPN
+2026-0407,Gimnasia de Jujuy,Emilio Di Fulvio,90,,contra,ESPN
+2026-0408,Ferrocarril Midland,David Bulacio,46,,normal,ESPN
+2026-0408,Almagro,Jeremías Bustos,81,,normal,ESPN
+2026-0409,Patronato,Lucas Romeo,11,,contra,ESPN
+2026-0409,Patronato,Valentín Pereyra,11,,normal,ESPN
+2026-0409,Quilmes,Aaron Spetale,14,,normal,ESPN
+2026-0409,Patronato,Walter Rueda,24,,normal,ESPN
+2026-0409,Quilmes,Ariel Kippes,48,,normal,ESPN
+2026-0409,Quilmes,Agustín Lavezzi,75,,normal,ESPN
+2026-0410,San Martín de San Juan,Luciano Ferreyra,83,,normal,ESPN
+2026-0410,Atlético Rafaela,Federico Jourdan,88,,normal,ESPN
+2026-0411,Agropecuario,Alejandro Gagliardi,51,,normal,ESPN
+2026-0411,Chacarita Juniors,Cristian Guanca,66,,penalti,ESPN
+2026-0411,Chacarita Juniors,Cristian Guanca,69,,normal,ESPN
+2026-0412,Atlanta,Nicolás Previtali,18,,penalti,ESPN
+2026-0412,Deportivo Maipú,Mirko Bonfigli,24,,normal,ESPN
+2026-0412,Deportivo Maipú,Juan Cruz Giacone,27,,normal,ESPN
+2026-0412,Atlanta,Jere Rodríguez,44,,normal,ESPN
+2026-0412,Deportivo Maipú,Mirko Bonfigli,73,,penalti,ESPN
+2026-0412,Deportivo Maipú,Santiago Paulini,86,,normal,ESPN
+2026-0413,Gimnasia y Tiro,Lautaro Gordillo,9,,normal,ESPN
+2026-0413,Gimnasia y Tiro,Manuel Guanini,34,,normal,ESPN
+2026-0413,Temperley,Gabriel Hauche,57,,normal,ESPN
+2026-0415,Deportivo Madryn,Luis Silba,76,,normal,ESPN
+2026-0416,Almirante Brown,Enzo Cardozo,54,,normal,ESPN
+2026-0416,Almirante Brown,Joaquin Ibañez,84,,normal,ESPN
+2026-0417,Ferro Carril Oeste,Nicolás Gómez,15,,normal,ESPN
+2026-0417,Los Andes,Tomás Blanco,57,,normal,ESPN
+2026-0417,Ferro Carril Oeste,Lautaro Parisi,74,,normal,ESPN
+2026-0418,Deportivo Morón,Franco Fagundez,17,,normal,ESPN
+2026-0418,Deportivo Morón,Emanuel Iñiguez,24,,normal,ESPN
+2026-0418,Sportivo Acassuso,Tomás Rodríguez,36,,normal,ESPN
+2026-0418,Deportivo Morón,Franco Fagundez,37,,normal,ESPN
+2026-0418,Deportivo Morón,Franco Toloza,90,,penalti,ESPN
+2026-0419,Colón,Ignacio Lagos,79,,penalti,ESPN
+2026-0420,Racing de Córdoba,Luciano Viano,67,,normal,ESPN
+2026-0421,Mitre de Santiago del Estero,Marcos Machado,19,,normal,ESPN
+2026-0421,Defensores de Belgrano,Joaquín Ardáiz,25,,penalti,ESPN
+2026-0421,Mitre de Santiago del Estero,Marcos Machado,66,,normal,ESPN
+2026-0422,Godoy Cruz,Axel Rodriguez,9,,normal,ESPN
+2026-0422,Godoy Cruz,Martín Pino,15,,normal,ESPN
+2026-0422,Chaco For Ever,Matías Romero,57,,normal,ESPN
+2026-0423,Central Norte,Pablo Rosales,62,,normal,ESPN
+2026-0423,All Boys,Francisco Borda,64,,contra,ESPN
+2026-0424,Ferrocarril Midland,David Bulacio,7,,normal,ESPN
+2026-0424,Ferrocarril Midland,David Bulacio,75,,normal,ESPN
+2026-0425,Agropecuario,Juan Cruz Vega,43,,normal,ESPN
+2026-0425,Agropecuario,Alejandro Gagliardi,49,,normal,ESPN
+2026-0425,Agropecuario,Juan Cruz Vega,76,,normal,ESPN
+2026-0426,Atlético Rafaela,Lucas Albertengo,17,,normal,ESPN
+2026-0427,Atlanta,Nicolás Previtali,88,,penalti,ESPN
+2026-0428,Patronato,Walter Rueda,42,,normal,ESPN
+2026-0428,Colegiales,Facundo Rivero,49,,penalti,ESPN
+2026-0428,Colegiales,Mauro Albertengo,64,,normal,ESPN
+2026-0428,Patronato,Walter Rueda,70,,normal,ESPN
+2026-0429,Quilmes,Aaron Spetale,74,,normal,ESPN
+2026-0429,Almagro,Joel Orlando,87,,normal,ESPN
+2026-0430,Gimnasia y Tiro,Nicolás Rinaldi,43,,normal,ESPN
+2026-0430,Gimnasia y Tiro,Lautaro Montoya,79,,normal,ESPN
+2026-0431,San Martín de Tucumán,Gabriel Carabajal,52,,penalti,ESPN
+2026-0431,San Martín de San Juan,Franco Coronel,55,,normal,ESPN
+2026-0432,Tristán Suárez,Nicolás Fernández,21,,normal,ESPN
+2026-0432,Tristán Suárez,Diego Becker,29,,normal,ESPN
+2026-0433,Ferrocarril Midland,David Bulacio,40,,normal,ESPN
+2026-0433,Sportivo Acassuso,Santiago Bellatti,80,,normal,ESPN
+2026-0435,Ferro Carril Oeste,Enzo Hoyos,17,,normal,ESPN
+2026-0435,Ferro Carril Oeste,Lautaro Parisi,53,,normal,ESPN
+2026-0435,Atlanta,Alejandro Quintana,60,,normal,ESPN
+2026-0435,Ferro Carril Oeste,Franco Garcia,69,,normal,ESPN
+2026-0436,Deportivo Morón,Emanuel Iñiguez,8,,normal,ESPN
+2026-0436,Deportivo Morón,Mateo Levato,17,,normal,ESPN
+2026-0437,Agropecuario,Brian Blando,72,,normal,ESPN
+2026-0438,San Miguel (Argentina),Gustavo Fernández,23,,normal,ESPN
+2026-0438,San Miguel (Argentina),Kevin Ceceri,87,,normal,ESPN
+2026-0439,Güemes,Juan Sánchez Sotelo,21,,normal,ESPN
+2026-0439,Mitre de Santiago del Estero,Matías Martínez,29,,contra,ESPN
+2026-0440,Colón,Agustín Toledo,45,1,normal,ESPN
+2026-0440,Colón,Ignacio Lagos,49,,normal,ESPN
+2026-0440,Colón,Matías Muñoz,58,,normal,ESPN
+2026-0441,Godoy Cruz,Martín Pino,17,,normal,ESPN
+2026-0441,Deportivo Maipú,Tomás Silva,63,,normal,ESPN
+2026-0441,Deportivo Maipú,Juan Pablo Gobetto,90,3,normal,ESPN
+2026-0442,Estudiantes de Buenos Aires,Ian Vera,63,,penalti,ESPN
+2026-0442,Estudiantes de Buenos Aires,Facundo Ardiles,76,,normal,ESPN
+2026-0443,Quilmes,Aaron Spetale,3,,normal,ESPN
+2026-0443,Quilmes,Aaron Spetale,11,,normal,ESPN
+2026-0443,Quilmes,Ulises Vera,66,,normal,ESPN
+2026-0444,Tristán Suárez,Francisco Ramírez,10,,normal,ESPN
+2026-0444,Tristán Suárez,Diego Becker,29,,normal,ESPN
+2026-0444,Tristán Suárez,Jonathan Berón,81,,normal,ESPN
+2026-0444,Almirante Brown,Milton Zanotti,86,,normal,ESPN
+2026-0445,Gimnasia de Jujuy,Juan Carrizo,63,,contra,ESPN
+2026-0448,San Martín de Tucumán,Bruno Cabrera,16,,normal,ESPN
+2026-0448,San Martín de Tucumán,Bruno Cabrera,54,,normal,ESPN
+2026-0448,Deportivo Madryn,Claudio Corvalán,81,,normal,ESPN
+2026-0448,Deportivo Madryn,Luis Silba,87,,normal,ESPN
+2026-0449,Temperley,Gabriel Hauche,13,,normal,ESPN
+2026-0449,Temperley,Pedro Souto,47,,normal,ESPN
+2026-0449,Temperley,Brandán Fernando,83,,normal,ESPN
+2026-0450,All Boys,Alejo Tabares,12,,normal,ESPN
+2026-0451,Godoy Cruz,Benjamín Schamine,82,,normal,ESPN
+2026-0452,Deportivo Morón,Franco Fagundez,17,,normal,ESPN
+2026-0452,Deportivo Morón,Franco Fagundez,42,,normal,ESPN
+2026-0452,San Telmo,Facundo Báez,46,,normal,ESPN
+2026-0452,San Telmo,Jeronimo Porto,90,3,normal,ESPN
+2026-0453,Deportivo Madryn,Juan Peinipil,14,,normal,ESPN
+2026-0453,Deportivo Madryn,Nazareno Solis,46,,normal,ESPN
+2026-0453,Deportivo Madryn,Luis Silba,61,,normal,ESPN
+2026-0453,Deportivo Madryn,Facundo Giacopuzzi,64,,normal,ESPN
+2026-0454,Almirante Brown,Milton Zanotti,42,,normal,ESPN
+2026-0454,Almirante Brown,Mariano Santiago,90,6,normal,ESPN
+2026-0455,Colón,Agustín Toledo,45,1,normal,ESPN
+2026-0455,Colón,Federico Lértora,66,,normal,ESPN
+2026-0455,San Miguel (Argentina),Bruno Nasta,72,,normal,ESPN
+2026-0456,Chaco For Ever,Brian Nievas,4,,normal,ESPN
+2026-0457,Central Norte,Jorge Benítez,62,,contra,ESPN
+2026-0457,Estudiantes de Buenos Aires,Franco Quinteros,70,,normal,ESPN
+2026-0457,Central Norte,Francisco Borda,90,5,normal,ESPN
+2026-0458,Racing de Córdoba,Alan Olinick,10,,normal,ESPN
+2026-0458,Ciudad de Bolívar,Elías Martínez,43,,normal,ESPN
+2026-0459,Ferro Carril Oeste,Emanuel Dening,56,,penalti,ESPN
+2026-0460,Tristán Suárez,Diego Becker,71,,normal,ESPN
+2026-0460,Tristán Suárez,Jonathan Berón,83,,normal,ESPN
+2026-0462,Atlanta,Ignacio Rodríguez,13,,normal,ESPN
+2026-0463,Patronato,Diego Diaz,17,,normal,ESPN
+2026-0463,Gimnasia de Jujuy,David Gallardo,33,,normal,ESPN
+2026-0463,Patronato,Alejo Miró,57,,normal,ESPN
+2026-0463,Patronato,Diego Diaz,63,,normal,ESPN
+2026-0463,Gimnasia de Jujuy,Guillermo Cosaro,80,,normal,ESPN
+2026-0463,Gimnasia de Jujuy,David Gallardo,83,,normal,ESPN
+2026-0464,San Martín de San Juan,Franco Coronel,10,,normal,ESPN
+2026-0464,San Martín de San Juan,Genaro Rossi,26,,normal,ESPN
+2026-0464,Gimnasia y Tiro,Juan Galetto,72,,normal,ESPN
+2026-0464,San Martín de San Juan,Nazareno Funez,78,,normal,ESPN
+2026-0465,Deportivo Maipú,Lisandro Cabrera,50,,normal,ESPN
+2026-0466,Chacarita Juniors,Maximiliano Meléndez,8,,normal,ESPN
+2026-0466,San Martín de Tucumán,Luca Arfaras,71,,normal,ESPN
+2026-0466,San Martín de Tucumán,Luca Arfaras,79,,normal,ESPN
+2026-0467,Ferrocarril Midland,David Bulacio,11,,normal,ESPN
+2026-0467,Temperley,Marcos Echeverría,49,,normal,ESPN
+2026-0467,Temperley,Pedro Souto,52,,normal,ESPN
+2026-0469,Ciudad de Bolívar,Nahuel Yeri,90,,normal,ESPN
+2026-0470,Mitre de Santiago del Estero,Marcos Machado,41,,normal,ESPN
+2026-0470,Mitre de Santiago del Estero,Brian Robles,44,,normal,ESPN
+2026-0470,Central Norte,Maximiliano Romero,85,,contra,ESPN
+2026-0470,Central Norte,Francisco Borda,90,5,normal,ESPN
+2026-0471,Almirante Brown,Tomás Villoldo,17,,normal,ESPN
+2026-0472,Deportivo Morón,Dixon Rentería,58,,contra,ESPN
+2026-0472,San Miguel (Argentina),Leandro Desábato,66,,normal,ESPN
+2026-0472,Deportivo Morón,Joaquín Zappacosta,77,,normal,ESPN
+2026-0474,Estudiantes de Buenos Aires,Fernando Duré,24,,normal,ESPN
+2026-0474,Ferro Carril Oeste,Franco Garcia,61,,normal,ESPN
+2026-0474,Ferro Carril Oeste,Franco Garcia,75,,normal,ESPN
+2026-0474,Estudiantes de Buenos Aires,Ezequiel Almirón,79,,normal,ESPN
+2026-0475,Racing de Córdoba,Pablo Chavarría,29,,normal,ESPN
+2026-0476,Godoy Cruz,Santiago Martínez,45,,normal,ESPN
+2026-0476,Godoy Cruz,Axel Rodriguez,82,,normal,ESPN
+2026-0476,Godoy Cruz,Nahuel Brunet,87,,normal,ESPN
+2026-0478,Gimnasia y Tiro,Lautaro Gordillo,90,1,normal,ESPN
+2026-0479,Colegiales,Nahuel Galardi,75,,contra,ESPN
+2026-0480,Tristán Suárez,Mauricio Guzmán,43,,normal,ESPN
+2026-0480,Atlético Rafaela,Ulises Yegros,69,,normal,ESPN
+2026-0480,Atlético Rafaela,Joel Bonifacio,80,,normal,ESPN
+2026-0481,Ferrocarril Midland,Ramiro Luna,45,1,normal,ESPN
+2026-0481,Ferrocarril Midland,Marcos Roseti,58,,normal,ESPN
+2026-0482,San Martín de San Juan,Mauro Osores,55,,normal,ESPN
+2026-0483,Almagro,Joel Orlando,55,,normal,ESPN
+2026-0484,Güemes,Santiago Gabriel Sala,16,,normal,ESPN
+2026-0484,San Martín de Tucumán,Bruno Cabrera,90,,normal,ESPN
+2026-0485,Temperley,Brandán Fernando,82,,normal,ESPN
+2026-0486,Gimnasia de Jujuy,Cristian Menéndez,69,,normal,ESPN
+2026-0486,Agropecuario,Juan Cruz Vega,90,3,normal,ESPN
+2026-0487,Defensores de Belgrano,Gonzalo Gamarra,7,,normal,ESPN
+2026-0487,Defensores de Belgrano,Enzo González,16,,penalti,ESPN
+2026-0487,Defensores de Belgrano,Gonzalo Gamarra,59,,normal,ESPN
+2026-0490,All Boys,Lucas Pioli,52,,contra,ESPN
+2026-0491,Deportivo Morón,Mateo Levato,41,,normal,ESPN
+2026-0491,Deportivo Morón,Gonzalo Berterame,45,2,normal,ESPN
+2026-0491,Colón,Alan Bonansea,52,,normal,ESPN
+2026-0492,Godoy Cruz,Martín Pino,29,,penalti,ESPN
+2026-0492,Godoy Cruz,Felipe Cairus,39,,normal,ESPN
+2026-0492,San Miguel (Argentina),Bruno Nasta,76,,normal,ESPN
+2026-0493,Chaco For Ever,Ezequiel Pacheco,44,,normal,ESPN
+2026-0494,Ciudad de Bolívar,Arnaldo González,27,,normal,ESPN
+2026-0494,Deportivo Madryn,Nazareno Solis,42,,normal,ESPN
+2026-0494,Deportivo Madryn,Luis Silba,71,,normal,ESPN
+2026-0494,Deportivo Madryn,Luis Silba,90,3,normal,ESPN
+2026-0496,Tristán Suárez,Mauricio Guzmán,19,,normal,ESPN
+2026-0496,Tristán Suárez,Marcos Enrique,90,5,normal,ESPN
+2026-0497,Atlanta,Rodrigo Moreira,45,5,normal,ESPN
+2026-0498,Agropecuario,Juan Cruz Vega,12,,normal,ESPN
+2026-0498,Agropecuario,Tomas Lecanda,49,,normal,ESPN
+2026-0499,Gimnasia de Jujuy,Héctor Varela,7,,normal,ESPN
+2026-0499,Almagro,Facundo De La Vega,44,,normal,ESPN
+2026-0499,Gimnasia de Jujuy,Francisco Molina,74,,normal,ESPN
+2026-0500,San Martín de San Juan,Sebastián González,12,,normal,ESPN
+2026-0500,Ferrocarril Midland,Matías Flores,52,,normal,ESPN
+2026-0500,Ferrocarril Midland,Marcos Roseti,77,,normal,ESPN
+2026-0500,San Martín de San Juan,Luciano Ferreyra,87,,penalti,ESPN
+2026-0500,San Martín de San Juan,Leonel Álvarez,90,1,normal,ESPN
+2026-0501,Colegiales,Lucio Castillo,42,,normal,ESPN
+2026-0501,Temperley,Marcos Echeverría,43,,normal,ESPN
+2026-0501,Temperley,Marcos Echeverría,50,,normal,ESPN
+2026-0501,Temperley,Lucas Angelini,73,,penalti,ESPN
+2026-0503,Gimnasia y Tiro,Lautaro Gordillo,23,,normal,ESPN
+2026-0503,Gimnasia y Tiro,Franco Sivetti,44,,normal,ESPN
+2026-0503,Güemes,Juan Sánchez Sotelo,62,,penalti,ESPN
+2026-0503,Gimnasia y Tiro,Walter Montoya,90,1,normal,ESPN
+2026-0504,Nueva Chicago,Tobias Salas,9,,normal,ESPN
+2026-0505,San Telmo,Juan Motroni,62,,normal,ESPN
+2026-0507,Los Andes,Alex Chamorro,55,,normal,ESPN
+2026-0507,San Miguel (Argentina),Lucas Brochero,68,,normal,ESPN
+2026-0509,Estudiantes de Buenos Aires,Ezequiel Almirón,82,,normal,ESPN
+2026-0511,Deportivo Morón,Mateo Levato,41,,normal,ESPN
+2026-0511,Deportivo Morón,Franco Fagundez,72,,penalti,ESPN
+2026-0511,Racing de Córdoba,Franco Toloza,90,,contra,ESPN
+2026-0512,Godoy Cruz,Vicente Poggi,45,,normal,ESPN
+2026-0512,Godoy Cruz,Nahuel Brunet,82,,normal,ESPN
+2026-0513,Defensores de Belgrano,Enzo González,34,,normal,ESPN
+2026-0513,Defensores de Belgrano,Enzo González,39,,penalti,ESPN
+2026-0513,Deportivo Madryn,Nazareno Solis,60,,penalti,ESPN
+2026-0515,Atlanta,Alejandro Quintana,36,,normal,ESPN
+2026-0515,Atlanta,Alejo Dramisino,53,,normal,ESPN
+2026-0516,Colegiales,Rodrigo Monserrat,1,,normal,ESPN
+2026-0517,Deportivo Maipú,Mirko Bonfigli,16,,normal,ESPN
+2026-0517,Almagro,Facundo De La Vega,18,,normal,ESPN
+2026-0517,Almagro,Facundo De La Vega,31,,normal,ESPN
+2026-0517,Deportivo Maipú,Mirko Bonfigli,39,,normal,ESPN
+2026-0518,Quilmes,Agustín Bindella,50,,normal,ESPN
+2026-0520,Gimnasia de Jujuy,Franco Camargo,39,,normal,ESPN
+2026-0520,Gimnasia de Jujuy,Francisco Molina,50,,normal,ESPN
+2026-0520,Atlético Rafaela,Nicolás Ramos,56,,normal,ESPN
+2026-0521,Ferrocarril Midland,Matías Flores,39,,normal,ESPN
+2026-0522,San Martín de Tucumán,Gabriel Carabajal,64,,normal,ESPN
+2026-0522,San Martín de Tucumán,Bruno Cabrera,70,,normal,ESPN
+2026-0522,San Martín de Tucumán,Alan Cisnero,72,,normal,ESPN
+2026-0523,Sportivo Acassuso,Agustín Hermoso,63,,normal,ESPN
+2026-0523,Sportivo Acassuso,Tomás Rodríguez,77,,normal,ESPN
+2026-0524,Ferro Carril Oeste,Emanuel Dening,18,,normal,ESPN
+2026-0525,San Miguel (Argentina),Gustavo Fernández,49,,penalti,ESPN
+2026-0525,All Boys,Lucas Cano,52,,normal,ESPN
+2026-0526,Estudiantes de Buenos Aires,Darío Rostagno,63,,normal,ESPN
+2026-0527,Godoy Cruz,Martín Pino,30,,penalti,ESPN
+2026-0527,Deportivo Morón,Emilio Lazza,36,,normal,ESPN
+2026-0527,Godoy Cruz,Gastón Gil Romero,71,,normal,ESPN
+2026-0528,Deportivo Madryn,Juan Peinipil,46,,normal,ESPN
+2026-0528,Deportivo Madryn,Nazareno Solis,85,,normal,ESPN
+2026-0529,Colón,Alan Bonansea,17,,penalti,ESPN
+2026-0529,Colón,Ignacio Lagos,41,,normal,ESPN
+2026-0529,Colón,Ignacio Lagos,43,,normal,ESPN
+2026-0530,Defensores de Belgrano,Patricio Moyano,18,,normal,ESPN
+2026-0531,Chaco For Ever,Leandro Ojeda,11,,normal,ESPN
+2026-0532,Temperley,Brian Negro,3,,contra,ESPN
+2026-0532,Almagro,Facundo De La Vega,6,,normal,ESPN
+2026-0532,Temperley,Facundo Krüger,56,,normal,ESPN
+2026-0532,Temperley,Facundo Krüger,65,,normal,ESPN
+2026-0533,San Martín de Tucumán,Alan Cisnero,25,,normal,ESPN
+2026-0533,Atlético Rafaela,Lucas Albertengo,27,,normal,ESPN
+2026-0533,San Martín de Tucumán,Bruno Cabrera,34,,normal,ESPN
+2026-0533,Atlético Rafaela,Joel Bonifacio,40,,normal,ESPN
+2026-0533,Atlético Rafaela,Lucas Albertengo,65,,normal,ESPN
+2026-0533,Atlético Rafaela,Alexis Rodríguez,90,5,normal,ESPN
+2026-0534,Agropecuario,Carlos Auzqui,90,1,penalti,ESPN
+2026-0535,Chacarita Juniors,Cristian Guanca,16,,normal,ESPN
+2026-0535,Chacarita Juniors,Alexis Dominguez,70,,normal,ESPN
+2026-0535,Chacarita Juniors,Francisco Cristaldo,90,4,normal,ESPN
+2026-0536,Deportivo Maipú,Tomás Silva,46,,normal,ESPN
+2026-0536,Gimnasia de Jujuy,Federico Paradela,57,,normal,ESPN
+2026-0537,Ferrocarril Midland,Isaías Andrada,32,,normal,ESPN
+2026-0537,Ferrocarril Midland,Mariano Penepil,88,,normal,ESPN
+2026-0538,San Martín de San Juan,Leonel Álvarez,38,,normal,ESPN
+2026-0538,San Martín de San Juan,Nazareno Funez,53,,penalti,ESPN
+2026-0540,Patronato,Renzo Reynaga,29,,penalti,ESPN
+2026-0540,Nueva Chicago,Tomás Rodríguez,55,,normal,ESPN
+2026-0541,Sportivo Acassuso,David Escalante,57,,penalti,ESPN
+2026-0542,San Miguel (Argentina),Lucas Delgado,49,,normal,ESPN
+2026-0542,Estudiantes de Buenos Aires,Darío Rostagno,69,,normal,ESPN
+2026-0542,Estudiantes de Buenos Aires,Ian Vera,81,,penalti,ESPN
+2026-0543,Ciudad de Bolívar,Guillermo Sánchez,49,,normal,ESPN
+2026-0543,Chaco For Ever,Leandro Fernandez,57,,normal,ESPN
+2026-0543,Ciudad de Bolívar,Federico Peralta,64,,normal,ESPN
+2026-0546,Deportivo Morón,Franco Fagundez,33,,penalti,ESPN
+2026-0546,Los Andes,Mauricio Asenjo,76,,penalti,ESPN
+2026-0546,Los Andes,Franco Tissera,90,2,normal,ESPN
+2026-0547,Ferro Carril Oeste,Emanuel Dening,11,,normal,ESPN
+2026-0548,San Telmo,Martín Batallini,28,,normal,ESPN
+2026-0548,San Telmo,Jeronimo Porto,90,,normal,ESPN
+2026-0549,Godoy Cruz,Santiago Martínez,6,,normal,ESPN
+2026-0549,Godoy Cruz,Rodrigo Fernández,46,,normal,ESPN
+2026-0549,Racing de Córdoba,Catriel Peña,69,,normal,ESPN
+2026-0549,Racing de Córdoba,Lautaro Avila,85,,normal,ESPN
+2026-0550,Quilmes,Agustín Lavezzi,9,,penalti,ESPN
+2026-0550,Quilmes,Gonzalo Vega,90,1,normal,ESPN
+2026-0551,Colegiales,Mauro Albertengo,16,,normal,ESPN
+2026-0551,Chacarita Juniors,Cristian Guanca,38,,normal,ESPN
+2026-0551,Colegiales,Leo Ortiz,39,,normal,ESPN
+2026-0552,Nueva Chicago,Iván Antunes,8,,normal,ESPN
+2026-0553,Atlanta,Federico Álvarez,16,,normal,ESPN
+2026-0554,Patronato,Renzo Reynaga,3,,normal,ESPN
+2026-0554,Patronato,Renzo Reynaga,40,,normal,ESPN
+2026-0554,Patronato,Tomás Attis,90,,normal,ESPN
+2026-0555,Deportivo Maipú,Brian Orosco,73,,normal,ESPN
+2026-0556,Tristán Suárez,Isaías Andrada,30,,contra,ESPN
+2026-0557,Gimnasia y Tiro,Juan Capano,45,3,normal,ESPN
+2026-0558,San Martín de Tucumán,Mauro Véron,15,,normal,ESPN
+2026-0558,San Martín de Tucumán,Mauro Véron,41,,normal,ESPN
+2026-0558,Gimnasia de Jujuy,Pablo Argañaraz,54,,normal,ESPN
+2026-0558,Gimnasia de Jujuy,Octavio Bianchi,56,,normal,ESPN
+2026-0559,Deportivo Madryn,Ezequiel Montagna,76,,normal,ESPN
+2026-0559,Deportivo Madryn,Juan Peinipil,90,1,normal,ESPN
+2026-0560,Deportivo Morón,Mateo Levato,28,,normal,ESPN
+2026-0560,All Boys,Matías Nouet,79,,normal,ESPN
+2026-0560,Deportivo Morón,Franco Toloza,89,,normal,ESPN
+2026-0561,Colón,Jorge Benítez,88,,contra,ESPN
+2026-0562,Mitre de Santiago del Estero,Marcos Machado,56,,normal,ESPN
+2026-0562,Mitre de Santiago del Estero,Alan López,90,4,normal,ESPN
+2026-0564,San Telmo,Elías Britez,9,,normal,ESPN
+2026-0564,San Telmo,Martín Batallini,11,,normal,ESPN
+2026-0564,Almirante Brown,Milton Zanotti,39,,normal,ESPN
+2026-0564,San Telmo,Jeronimo Porto,52,,normal,ESPN
+2026-0564,Almirante Brown,Leonardo Jara,62,,normal,ESPN
+2026-0565,Chaco For Ever,Brian Nievas,5,,normal,ESPN
+2026-0565,Chaco For Ever,Brian Nievas,45,3,normal,ESPN
+2026-0565,Defensores de Belgrano,Agustín Benítez,63,,normal,ESPN
+2026-0565,Defensores de Belgrano,Ezequiel Aguirre,85,,normal,ESPN
+2026-0566,Central Norte,Elías Calderón,33,,normal,ESPN
+2026-0566,Racing de Córdoba,Raúl Chamorro,90,1,normal,ESPN
+2026-0567,Los Andes,Mario Galeano,51,,normal,ESPN
+2026-0567,Godoy Cruz,Axel Rodriguez,84,,normal,ESPN
+2026-0567,Godoy Cruz,Martín Pino,90,1,normal,ESPN
+2026-0569,Gimnasia de Jujuy,Mauro Daniel Cachi,21,,normal,ESPN
+2026-0569,Temperley,Marcos Echeverría,27,,normal,ESPN
+2026-0569,Temperley,Gabriel Hauche,45,,normal,ESPN
+2026-0571,Chacarita Juniors,Mauricio Cuero,90,4,normal,ESPN
+2026-0572,Colegiales,Rodrigo Monserrat,73,,normal,ESPN
+2026-0573,San Martín de San Juan,Franco Coronel,47,,normal,ESPN
+2026-0573,Almagro,Facundo De La Vega,50,,normal,ESPN
+2026-0573,Almagro,Santiago Chamorro,67,,normal,ESPN
+2026-0574,Atlético Rafaela,Martín García,25,,contra,ESPN
+2026-0574,Atlanta,Federico Álvarez,41,,normal,ESPN
+2026-0574,Atlanta,Braian Rivero,71,,normal,ESPN
+2026-0574,Atlanta,Leonel Galeano,81,,normal,ESPN
+2026-0574,Atlético Rafaela,Mauro Quiroga,90,,normal,ESPN
+2026-0575,San Martín de Tucumán,Santiago Briñone,68,,normal,ESPN
+2026-0576,Deportivo Maipú,Juan Pablo Gobetto,79,,normal,ESPN
+2026-0577,Deportivo Madryn,Luis Silba,6,,normal,ESPN
+2026-0577,Chaco For Ever,Brian Nievas,14,,normal,ESPN
+2026-0577,Chaco For Ever,Leandro Fernandez,90,3,normal,ESPN
+2026-0578,Sportivo Acassuso,Agustín Hermoso,38,,normal,ESPN
+2026-0578,Sportivo Acassuso,Tomás Rodríguez,42,,normal,ESPN
+2026-0578,Sportivo Acassuso,Natán Acosta,71,,normal,ESPN
+2026-0579,Almirante Brown,Luciano Pascual,31,,normal,ESPN
+2026-0579,San Miguel (Argentina),Tomas Diaz Grassano,83,,normal,ESPN
+2026-0580,Estudiantes de Buenos Aires,Facundo Ardiles,53,,normal,ESPN
+2026-0580,Estudiantes de Buenos Aires,Matías Núñez,87,,normal,ESPN
+2026-0582,Ferro Carril Oeste,Nicolás Reniero,9,,normal,ESPN
+2026-0582,Central Norte,Franco Vedoya,23,,normal,ESPN
+2026-0583,Ciudad de Bolívar,Khalil Caraballo,83,,normal,ESPN
+2026-0584,Racing de Córdoba,Alan Olinick,79,,normal,ESPN
+2026-0587,Almagro,Julián Marchioni,14,,normal,ESPN
+2026-0587,Chacarita Juniors,Alexis Dominguez,21,,normal,ESPN
+2026-0587,Almagro,Jeremías Bustos,74,,normal,ESPN
+2026-0588,Agropecuario,Juan Cruz Vega,7,,normal,ESPN
+2026-0589,Ferrocarril Midland,David Bulacio,13,,normal,ESPN
+2026-0589,Ferrocarril Midland,Facundo Marín,25,,normal,ESPN
+2026-0589,Ferrocarril Midland,Luciano Recalde,78,,penalti,ESPN
+2026-0589,Ferrocarril Midland,Matías Abbruzzese,90,2,normal,ESPN
+2026-0590,Atlanta,Javier Osatchuk,74,,normal,ESPN
+2026-0591,Gimnasia de Jujuy,Guillermo Cosaro,62,,normal,ESPN
+2026-0591,Gimnasia de Jujuy,Francisco Molina,70,,penalti,ESPN
+2026-0591,Gimnasia y Tiro,Fabricio Rojas,75,,normal,ESPN
+2026-0591,Gimnasia y Tiro,Manuel Guanini,85,,normal,ESPN
+2026-0592,Temperley,Luciano Nieto,56,,normal,ESPN
+2026-0592,Nueva Chicago,Diego Barros,87,,normal,ESPN
+2026-0592,Temperley,Lucas Richarte,90,4,normal,ESPN
+2026-0593,Patronato,Hernán Rivero,66,,normal,ESPN
+2026-0593,Patronato,Gonzalo Salega,80,,normal,ESPN
+2026-0594,Deportivo Maipú,Juan Cruz Giacone,34,,normal,ESPN
+2026-0594,San Martín de San Juan,Franco Coronel,47,,normal,ESPN
+2026-0596,Ciudad de Bolívar,Maximiliano Gutiérrez,2,,normal,ESPN
+2026-0596,Ciudad de Bolívar,Guillermo Sánchez,45,4,normal,ESPN
+2026-0596,San Miguel (Argentina),Franco Aguirre,88,,normal,ESPN
+2026-0597,Colón,Federico Rasmussen,66,,normal,ESPN
+2026-0597,Almirante Brown,Pedro Velurtas,79,,normal,ESPN
+2026-0597,Colón,Ignacio Lagos,87,,normal,ESPN
+2026-0597,Almirante Brown,Javier Martínez,90,1,normal,ESPN
+2026-0598,Mitre de Santiago del Estero,Favio Cabral,34,,normal,ESPN
+2026-0598,Mitre de Santiago del Estero,Felipe Gorla,90,3,normal,ESPN
+2026-0599,Los Andes,Facundo Villarreal,58,,normal,ESPN
+2026-0599,All Boys,Alejo Tabares,74,,normal,ESPN
+2026-0600,Ferro Carril Oeste,Lautaro Parisi,58,,penalti,ESPN
+2026-0601,Central Norte,Leonardo Felissia,36,,normal,ESPN
+2026-0601,Chaco For Ever,Leandro Fernandez,45,2,normal,ESPN
+2026-0601,Central Norte,Joaquin Mateo,88,,normal,ESPN
+2026-0602,Estudiantes de Buenos Aires,Ian Vera,13,,normal,ESPN
+2026-0602,Godoy Cruz,Vicente Poggi,33,,normal,ESPN
+2026-0602,Estudiantes de Buenos Aires,Ian Vera,40,,penalti,ESPN
+2026-0602,Godoy Cruz,Martín Pino,43,,normal,ESPN
+2026-0602,Godoy Cruz,Diego Viera,45,,normal,ESPN
+2026-0602,Godoy Cruz,Axel Rodriguez,52,,normal,ESPN
+2026-0602,Godoy Cruz,Martín Pino,58,,normal,ESPN
+2026-0602,Estudiantes de Buenos Aires,Santiago Camacho,70,,normal,ESPN
+2026-0602,Godoy Cruz,Martín Pino,87,,normal,ESPN
+2026-0604,Atlético Rafaela,Martiniano Moreno,2,,penalti,ESPN
+2026-0605,Gimnasia y Tiro,Fabricio Rojas,15,,normal,ESPN
+2026-0605,Atlanta,Braian Rivero,29,,normal,ESPN
+2026-0605,Gimnasia y Tiro,Juan Capano,77,,normal,ESPN
+2026-0605,Gimnasia y Tiro,Juan Capano,90,2,normal,ESPN
+2026-0606,Chacarita Juniors,Alexis Dominguez,24,,normal,ESPN
+2026-0607,Colegiales,Rodrigo Monserrat,18,,normal,ESPN
+2026-0607,Colegiales,Mauro Albertengo,49,,normal,ESPN
+2026-0607,Colegiales,Lucas Juárez,90,4,normal,ESPN
+2026-0608,Tristán Suárez,Diego Becker,25,,penalti,ESPN
+2026-0609,Gimnasia de Jujuy,Francisco Molina,68,,normal,ESPN
+2026-0610,Güemes,Santiago Farrera,15,,normal,ESPN
+2026-0610,Almagro,Enzo Martínez,21,,normal,ESPN
+2026-0610,Güemes,Ciro Leineker,70,,normal,ESPN
+2026-0611,Temperley,Gabriel Hauche,41,,normal,ESPN
+2026-0611,San Martín de San Juan,Nazareno Funez,66,,normal,ESPN
+2026-0612,Ferrocarril Midland,Isaías Andrada,31,,normal,ESPN
+2026-0612,Ferrocarril Midland,Genaro Cepeda,57,,normal,ESPN
+2026-0612,San Martín de Tucumán,Matias Ariel Garcia,78,,normal,ESPN
+2026-0612,San Martín de Tucumán,Bruno Cabrera,85,,normal,ESPN
+2026-0612,San Martín de Tucumán,Bruno Cabrera,90,2,normal,ESPN
+2026-0613,Chaco For Ever,Matías Romero,1,,normal,ESPN
+2026-0613,Chaco For Ever,Mateo Díaz Chaves,45,1,normal,ESPN
+2026-0613,Chaco For Ever,Matías Romero,74,,normal,ESPN
+2026-0614,Deportivo Madryn,Marcelo Meli,34,,normal,ESPN
+2026-0614,Deportivo Madryn,Luis Silba,43,,normal,ESPN
+2026-0614,Deportivo Madryn,Fernando Bersano,46,,normal,ESPN
+2026-0614,San Telmo,Gabriel Paredes,65,,normal,ESPN
+2026-0614,Deportivo Madryn,Luis Silba,82,,normal,ESPN
+2026-0615,Colón,Ignacio Lagos,61,,normal,ESPN
+2026-0615,Colón,Agustín Toledo,90,,normal,ESPN
+2026-0616,Almirante Brown,Mariano Santiago,9,,normal,ESPN
+2026-0617,Estudiantes de Buenos Aires,Facundo Ardiles,45,,normal,ESPN
+2026-0617,Los Andes,Mauricio Asenjo,76,,normal,ESPN
+2026-0618,Racing de Córdoba,Pablo Chavarría,52,,normal,ESPN
+2026-0618,All Boys,Alejo Tabares,68,,normal,ESPN
+2026-0618,All Boys,Luciano Leguizamón,72,,normal,ESPN
+2026-0620,Godoy Cruz,Martín Pino,13,,normal,ESPN
+2026-0620,Godoy Cruz,Martín Pino,75,,normal,ESPN
+2026-0620,Godoy Cruz,Santiago Martínez,88,,normal,ESPN
+2026-0622,Almagro,Enzo Martínez,52,,normal,ESPN
+2026-0622,Tristán Suárez,Brian Caraballo,71,,normal,ESPN
+2026-0623,San Martín de Tucumán,Nicolás Castro,7,,normal,ESPN
+2026-0623,Quilmes,Aaron Spetale,28,,penalti,ESPN
+2026-0623,Quilmes,Aaron Spetale,84,,penalti,ESPN
+2026-0624,Atlético Rafaela,Fernando Ponce,38,,normal,ESPN
+2026-0624,Colegiales,Nicolás Toloza,83,,normal,ESPN
+2026-0625,Chacarita Juniors,Senna Oosterhof,90,2,normal,ESPN
+2026-0626,Agropecuario,Juan Cruz Vega,26,,normal,ESPN
+2026-0626,Agropecuario,Braian Aranda,69,,normal,ESPN
+2026-0627,Atlanta,Ignacio Rodríguez,50,,normal,ESPN
+2026-0627,Atlanta,Jere Rodríguez,61,,normal,ESPN
+2026-0627,Gimnasia de Jujuy,Cristian Menéndez,66,,normal,ESPN
+2026-0628,Deportivo Maipú,Brian Orosco,45,,normal,ESPN
+2026-0628,Deportivo Maipú,Juan Cruz Giacone,47,,normal,ESPN
+2026-0628,Deportivo Maipú,Lisandro Cabrera,79,,penalti,ESPN
+2026-0628,Güemes,Santiago Gabriel Sala,90,,normal,ESPN
+2026-0629,Ferrocarril Midland,Marcos Roseti,35,,normal,ESPN
+2026-0629,Ferrocarril Midland,Matías Flores,48,,normal,ESPN
+2026-0629,Ferrocarril Midland,Fabricio Rojas,87,,contra,ESPN
+2026-0630,San Martín de San Juan,Nazareno Funez,47,,normal,ESPN
+2026-0630,Nueva Chicago,Mauro Pérez,64,,normal,ESPN
+2026-0631,Godoy Cruz,Martín Pino,19,,normal,ESPN
+2026-0631,Almirante Brown,Pedro Velurtas,90,2,normal,ESPN
+2026-0631,Godoy Cruz,Diego Viera,90,3,normal,ESPN
+2026-0632,Deportivo Madryn,Fernando Bersano,54,,normal,ESPN
+2026-0633,San Telmo,Elías Britez,60,,normal,ESPN
+2026-0636,Deportivo Morón,Mariano Bíttolo,22,,normal,ESPN
+2026-0636,Deportivo Morón,Gonzalo Berterame,45,1,normal,ESPN
+2026-0637,Chaco For Ever,Enzo Gaggi,16,,penalti,ESPN
+2026-0637,Racing de Córdoba,Pablo Chavarría,73,,normal,ESPN
+2026-0637,Chaco For Ever,Ezequiel Pacheco,82,,normal,ESPN
+2026-0637,Chaco For Ever,Andrés Lioi,86,,normal,ESPN
+2026-0638,Colón,Ignacio Lagos,71,,penalti,ESPN
+2026-0638,Colón,Jerónimo Buosi,80,,normal,ESPN
+2026-0639,All Boys,Santiago Apa,78,,normal,ESPN
+2026-0641,Agropecuario,Alejandro Gagliardi,6,,normal,ESPN
+2026-0641,Almagro,Joel Orlando,43,,normal,ESPN
+2026-0641,Agropecuario,Juan Cruz Vega,62,,normal,ESPN
+2026-0643,Temperley,Franco Diaz,34,,penalti,ESPN
+2026-0643,Temperley,Gabriel Hauche,44,,normal,ESPN
+2026-0643,Güemes,Santiago Gabriel Sala,48,,penalti,ESPN
+2026-0643,Güemes,Santiago Farrera,86,,normal,ESPN
+2026-0644,San Martín de San Juan,Mauro Osores,10,,normal,ESPN
+2026-0644,San Martín de San Juan,Facundo Nadalín,13,,normal,ESPN
+2026-0644,Gimnasia de Jujuy,Pablo Argañaraz,22,,normal,ESPN
+2026-0644,San Martín de San Juan,Guillermo Acosta,42,,normal,ESPN
+2026-0644,San Martín de San Juan,Ramiro Rumbolo,46,,normal,ESPN
+2026-0644,San Martín de San Juan,Nazareno Funez,51,,normal,ESPN
+2026-0646,Quilmes,Juan Aimale,9,,normal,ESPN
+2026-0648,Chacarita Juniors,Maximiliano Meléndez,51,,normal,ESPN
+2026-0648,Chacarita Juniors,Nicolás Pantaleone,56,,normal,ESPN
+2026-0649,Estudiantes de Buenos Aires,Jorge Correa,48,,normal,ESPN
+2026-0649,Atlanta,Federico Álvarez,54,,normal,ESPN
+2026-0650,Temperley,Gabriel Hauche,37,,normal,ESPN
+2026-0650,Ciudad de Bolívar,Elías Martínez,42,,normal,ESPN
+2026-0650,Ciudad de Bolívar,Federico Peralta,76,,normal,ESPN
+2026-0651,Colón,Federico Rasmussen,40,,normal,ESPN
+2026-0653,Gimnasia de Jujuy,Mauro Daniel Cachi,55,,penalti,ESPN
+2026-0653,Gimnasia de Jujuy,Pablo Argañaraz,73,,normal,ESPN
+2026-0654,Colegiales,Rodrigo Monserrat,17,,normal,ESPN
+2026-0654,Deportivo Morón,Emanuel Iñiguez,34,,normal,ESPN
+2026-0655,Gimnasia y Tiro,Fabricio Rojas,15,,normal,ESPN
+2026-0656,Atlanta,Francisco Romero,25,,normal,ESPN
+2026-0658,Gimnasia de Jujuy,Héctor Varela,71,,normal,ESPN
+2026-0660,Ciudad de Bolívar,Álex Díaz,35,,normal,ESPN
+2026-0661,Colón,Agustín Toledo,48,,normal,ESPN
+2026-0662,Gimnasia y Tiro,Nicolás Rinaldi,49,,normal,ESPN
+2026-0662,Tristán Suárez,Agustin Gallo,66,,normal,ESPN
+2026-0663,Deportivo Madryn,Luis Silba,20,,normal,ESPN
+2026-0663,Deportivo Madryn,Alex Cossi,69,,normal,ESPN
+2026-0663,Gimnasia de Jujuy,Octavio Bianchi,90,1,normal,ESPN
+2026-0664,Colón,Ignacio Lagos,71,,penalti,ESPN
+2026-0665,Atlanta,Ignacio Rodríguez,43,,normal,ESPN
+2026-0665,Deportivo Madryn,Juan Peinipil,47,,normal,ESPN
+2026-0665,Deportivo Madryn,Nazareno Solis,59,,penalti,ESPN
+2026-0666,Deportivo Madryn,Nazareno Solis,28,,normal,ESPN
+2026-0666,Atlanta,Cristian Bernardi,61,,normal,ESPN
+2026-0667,Tristán Suárez,Diego Mastrángelo,28,,normal,ESPN
+2026-0667,Colón,Agustín Baldi,71,,contra,ESPN
+2026-0668,Colón,Alan Bonansea,42,,normal,ESPN
+2026-0668,Deportivo Madryn,Alex Cossi,72,,normal,ESPN
+2026-0669,Deportivo Madryn,Nazareno Solis,1,,normal,ESPN
+2026-0669,Colón,Alan Bonansea,35,,normal,ESPN
+2026-0669,Deportivo Madryn,Nicolás Thaller,52,,contra,ESPN
+2026-0669,Deportivo Madryn,Luis Silba,61,,normal,ESPN
+2026-0669,Colón,Julián Marcioni,73,,normal,ESPN
+2026-0670,Godoy Cruz,Esteban Burgos,12,,penalti,ESPN
+2026-0670,Godoy Cruz,Axel Rodriguez,32,,normal,ESPN
+2026-0670,Tristán Suárez,Marcos Enrique,40,,normal,ESPN
+2026-0670,Godoy Cruz,Martín Pino,68,,normal,ESPN

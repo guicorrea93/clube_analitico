@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 142, de 1899 a 2025; 28 sem jogos.
-- **Jogos:** 38497 (38141 com placar); **gols:** 107681; **gols com autor:** 24354 (23%); **cartões:** 42381.
-- **Clubes:** 205; **artilheiros:** 23 edições com artilheiro (25 linhas, com empates).
-- **Classificação final:** 114 edições; **tabelas publicadas guardadas para conferência:** 2910 linhas.
+- **Edições:** 143, de 1899 a 2026; 28 sem jogos.
+- **Jogos:** 39167 (38811 com placar); **gols:** 108995; **gols com autor:** 25654 (24%); **cartões:** 45734.
+- **Clubes:** 207; **artilheiros:** 24 edições com artilheiro (26 linhas, com empates).
+- **Classificação final:** 115 edições; **tabelas publicadas guardadas para conferência:** 2946 linhas.
 - **No banco:** sim; **último commit do pacote:** ae42712e.
-- **Observação da competição:** 2ª divisão argentina de 1899 a 2025, com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
+- **Observação da competição:** 2ª divisão argentina de 1899 a 2026 (2026 pela Wikipédia em espanhol, D-30), com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras
 
@@ -40,12 +40,12 @@ Cada edição diz onde estão os jogos: [(página da RSSSF, linha inicial, linha
 (rsssf_sul.texto). Linha final None: até o primeiro título de outra competição (FIM_PADRAO). Páginas: arg2-<ano> (1903-1905),
 arg2-<aa> (1917-1985, 1986/87 = arg2-87 ... 2008/09 = arg2-09), arg2-2010 (2009/10); de 2010/11 em diante, a seção da
 2ª divisão nas páginas anuais (arg2011 ... arg2025, em data/coleta/arg-1/rsssf/). Sem página: só campeão (e vice, quando
-houver fonte).
+houver fonte). 2026 (ARG2-013, D-01 e D-30): a RSSSF ainda não tem; jogos e tabelas da Wikipédia em espanhol (Edicao.wiki).
 ```
 
-**Edições:** 142, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
+**Edições:** 143, uma por título da lista de campeões do segundo nível da RSSSF (`arg2champ.html`): ligas rivais em 1912-1914 (Asociación x Federación), 1919-1926 (Asociación x Amateurs) e 1934 (Asociación x Liga); dois campeonatos em 1976; duas zonas em 2014, sem campeão (D-49: subiram os 5 primeiros de cada zona). 1948 e 2019/20 foram abandonados, sem campeão. 2025: campeão pela página da temporada (a lista vai até 2024). 2026 (ARG2-013, D-30): jogos e tabelas da Wikipédia em espanhol, conferidos com a ESPN (a RSSSF ainda não tem a temporada). 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, a Asociación de 1921-1926 e a Amateurs de 1919) e 3 com a tabela final (Amateurs de 1920 a 1922).
 
-**Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice.
+**Fontes:** RSSSF (uma página por temporada, `data/coleta/arg-2/rsssf/arg2-*.html`, 1903-2009/10; de 2010/11 em diante, a seção da 2ª divisão das páginas anuais em `data/coleta/arg-1/rsssf/`): base de jogos, fases, grupos, rodadas, datas e autores dos gols; as tabelas da página e o índice `arg2hist.html` são a conferência. ESPN (liga `arg.2`, de 2008 em diante; em 2007 ela só tem os jogos agendados, sem resultado): hora, estádio, público, gols com minuto e cartões. Wikipédia em inglês (Intermedia 1911-1926, Primera B Metropolitana 1899-1910 e 1927-1985, Primera Nacional 1986/87 em diante): segunda fonte do campeão e do vice. Wikipédia em espanhol: os jogos e as tabelas de 2026 (a RSSSF ainda não tem; `data/coleta/arg-2/wikipedia/es_2026.txt`).
 
 **Regras:** o placar é o da RSSSF. O reducido (playoff pelo 2º acesso) é fase própria ("Reducido: ..."). A promoção contra a 1ª divisão ("Desempate da promoção (contra a 1ª divisão)") e os desempates de acesso, de vaga e de rebaixamento começam por "Desempate" e não contam na tabela; os clubes da 1ª divisão que só jogam a promoção ficam fora da classificação. Jogo suspenso que não foi repetido fica com o placar (as tabelas o contam); clube que abandonou o campeonato tem os jogos anulados (1931). A classificação é a tabela publicada quando ela fecha com todos os clubes; sem isso, calculada pela fase alcançada e pelos pontos da temporada regular; o campeão da lista fica em 1º e o vice da Wikipédia em 2º. Pontos por vitória: 2 até 1994/95 e 3 a partir de 1995/96. Divergências entre jogos e tabelas que ficam (quase todas de 1 gol ou de um jogo que falta na página) estão explicadas edição a edição.
 
@@ -53,8 +53,8 @@ houver fonte).
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 41.
-- **Edições com alguma tabela divergente** (65; motivo no relatório, na edição): 1903, 1904, 1905, 1927, 1928, 1929, 1930, 1931, 1932, 1934 Asociación, 1934 Liga, 1935, 1936, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1970, 1971, 1973, 1975, 1976 1º, 1976 2º, 1977, 1978, 1981, 1982, 1983, 1985, 1991/92, 1993/94, 1996/97, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2006/07, 2009/10, 2011/12, 2012/13, 2015, 2016/17, 2025.
+- **Edições em que todas as tabelas fecham com os jogos:** 43.
+- **Edições com alguma tabela divergente** (64; motivo no relatório, na edição): 1903, 1904, 1905, 1927, 1928, 1929, 1930, 1931, 1932, 1934 Asociación, 1934 Liga, 1935, 1936, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1955, 1956, 1957, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1970, 1971, 1973, 1975, 1976 1º, 1976 2º, 1977, 1978, 1981, 1982, 1983, 1985, 1991/92, 1993/94, 1996/97, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2006/07, 2009/10, 2011/12, 2012/13, 2015, 2016/17, 2025.
 - **Edições sem tabela para conferir** (36): 1899, 1900, 1901, 1902, 1906, 1907, 1908, 1909, 1910, 1911, 1912 Asociación, 1912 Federación, 1913 Asociación, 1913 Federación, 1914 Asociación, 1914 Federación, 1915, 1916, 1917, 1918, 1919 Asociación, 1919 Amateurs, 1920 Asociación, 1920 Amateurs, 1921 Asociación, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Asociación, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1925 Amateurs, 1926 Asociación, 1926 Amateurs.
 - **Edições com menos jogos que o esperado:** 2003/04 (389 de 390), 2021 (590 de 1167).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1928 (342 de 341), 1936 (567 de 561), 1939 (546 de 544), 1943 (308 de 306), 1956 (307 de 306), 2006/07 (395 de 394), 2007/08 (385 de 384), 2009/10 (385 de 384).
@@ -78,7 +78,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 5339 | 100% | 0% | 96% | 0% | 0% | 0% | 11% | 0.0 |
 | 2000s | 10 | 4053 | 97% | 19% | 97% | 23% | 22% | 0% | 83% | 1.1 |
 | 2010s | 12 | 3997 | 100% | 93% | 99% | 94% | 92% | 0% | 95% | 5.1 |
-| 2020s | 6 | 3449 | 100% | 98% | 97% | 97% | 97% | 0% | 99% | 5.1 |
+| 2020s | 7 | 4119 | 100% | 97% | 97% | 97% | 97% | 0% | 99% | 5.1 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -158,12 +158,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: 35 clubes
 - 2022 a 2023: 37 clubes
 - 2024: 38 clubes
-- 2025: 36 clubes
+- 2025 a 2026: 36 clubes
 
 **Pontos por vitória:**
 
 - 1899 a 1994/95: 2
-- 1995/96 a 2025: 3
+- 1995/96 a 2026: 3
 
 **Nome oficial:**
 
@@ -208,7 +208,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015 a 2018/19: Primera B Nacional <ano>
 - 2019/20: Primera Nacional <ano>
 - 2020: Primera Nacional <ano> – Campeonato Transición
-- 2021 a 2025: Primera Nacional <ano>
+- 2021 a 2026: Primera Nacional <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -274,7 +274,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: pontos corridos + mata-mata
 - 2023: 2 grupos + mata-mata
 - 2024: 2 grupos + mata-mata + desempate + mata-mata
-- 2025: 2 grupos + mata-mata
+- 2025 a 2026: 2 grupos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -347,10 +347,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: quartas de final (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2024: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2025: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2026: Primeira fase (grupos, 2 grupos); Reducido: 1ª fase (mata_mata, jogo_unico); Reducido: 2ª fase (mata_mata, ida_volta); Reducido: semifinal (mata_mata, ida_volta); Reducido: final (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 100 edições
+- calculada: 101 edições
 - RSSSF: 14 edições
 
 **Observações das edições:**
@@ -393,6 +394,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014 Zona B: torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Unión, 1º da Zona B, como campeão)
 - 2019/20: abandonado pela pandemia, sem campeão (Atlanta e San Martín de Tucumán lideravam as zonas)
 - 2025: campeão pela final do 1º acesso (Gimnasia de Mendoza 1-1 Deportivo Madryn, 3-0 nos pênaltis); o 2º acesso, pelo reducido, foi do Estudiantes de Río Cuarto (a lista de campeões da RSSSF vai até 2024; campeão pela página da temporada)
+- 2026: pela Wikipédia em espanhol (a RSSSF ainda não tem; D-30), conferida com a ESPN: campeão Godoy Cruz pela final do 1º acesso (Godoy Cruz 3-1 Tristán Suárez, em Córdoba, 15/11/2026); o 2º acesso, pelo reducido, foi do Deportivo Madryn (final contra o Colón, 1-1 e 3-2)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -425,6 +427,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Talleres: 2
 - Instituto: 2
 - Atlético Rafaela: 2
+- Godoy Cruz: 2
 - Atlético Tucumán: 2
 - Aldosivi: 2
 - Barracas Athletic: 1
@@ -469,7 +472,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Gimnasia de Jujuy: 1
 - Huracán de Corrientes: 1
 - Tiro Federal: 1
-- Godoy Cruz: 1
 - San Martín de Tucumán: 1
 - Arsenal de Sarandí: 1
 - Belgrano: 1
@@ -623,8 +625,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023 | Independiente Rivadavia | Almirante Brown |
 | 2024 | Aldosivi | San Martín de Tucumán |
 | 2025 | Gimnasia de Mendoza | Deportivo Madryn |
+| 2026 | Godoy Cruz | Tristán Suárez |
 
-**Rebaixados marcados na classificação:** 110 em 51 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Argentino de Quilmes (3), Barracas Central (3).
+**Rebaixados marcados na classificação:** 114 em 52 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Nueva Chicago (3), Argentino de Quilmes (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -657,14 +660,32 @@ Registradas em `coleta/arg-2/explicacoes.py`; cada uma também aparece no relat�
 - **arg2024 · 2318:** linha de «CSyD Madryn» apagada: linha repetida: Madryn 0-0 San Miguel é um jogo só (ARG2-008)
 - **arg2024 · 2321:** linha de «CA All Boys» apagada: linha repetida: All Boys 1-1 Colón é um jogo só (ARG2-008)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 7)
 
 - **2016/17 · arg2017:1985:** [decidido fora de campo] abandonado aos 78' com 0-0; o tribunal deu 0-1 contra o Paraná e 0-0 para o All Boys (nota da página): a tabela conta derrota para um e empate para o outro
 - **2018/19 · arg2019:1447:** [vale o placar de campo] Sarmiento 2-0 Arsenal suspenso aos 81' com 1-0 e completado em 14/11 (os 9 minutos restantes): vale o 2-0, que a tabela conta
+- **1938 · arg2-38:62:** [gm = 2, gv = 7] Sportivo Acassuso 2-7 Argentino de Quilmes, como diz a Wikipédia em espanhol (a página da RSSSF dá 0-6): só assim a tabela publicada da página fecha com os jogos (Acassuso 67-69 e Argentino de Quilmes 89-50) (ARG2-012)
+- **1938 · arg2-38:259:** [gm = 6, gv = 1] All Boys 6-1 Temperley, como diz a Wikipédia em espanhol (a página da RSSSF dá 6-0): só assim a tabela publicada da página fecha com os jogos (All Boys 75-50 e Temperley 65-77) (ARG2-012)
+- **1955 · arg2-55:336:** [gm = 3, gv = 1] Almagro 3-1 Temperley, como diz a Wikipédia em espanhol (a página da RSSSF dá 3-0): só assim a tabela publicada da página fecha com os jogos (Almagro 61-86 e Temperley 71-77) (ARG2-012)
+- **1955 · arg2-55:344:** [gm = 0, gv = 3] Colón 0-3 Sarmiento, como diz a Wikipédia em espanhol (a página da RSSSF dá 0-2): só assim a tabela publicada da página fecha com os jogos (Sarmiento 56-49; o Colón (59-63) só fecha com esta troca e a de El Porvenir 2-0 Colón juntas) (ARG2-012)
+- **1955 · arg2-55:529:** [gm = 2, gv = 0] El Porvenir 2-0 Colón, como diz a Wikipédia em espanhol (a página da RSSSF dá 3-0): só assim a tabela publicada da página fecha com os jogos (El Porvenir 71-47; o Colón (59-63) só fecha com esta troca e a de Colón 0-3 Sarmiento juntas) (ARG2-012)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 14)
 
 - **2016/17:** Paraná x All Boys (27/06/2017): abandonado aos 78' com 0-0; o tribunal deu derrota de 0-1 ao Paraná e empate de 0-0 ao All Boys. O pacote guarda o jogo como 0-1 (awd); a tabela publicada dá ao All Boys um empate, e não uma vitória, desse jogo (1 linha de diferença que fica).
+- **1938:** placar da RSSSF fica (ARG2-012): Quilmes 1-1 Argentino de Quilmes (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela publicada; com o da es, não
+- **1945:** placar da RSSSF fica (ARG2-012): All Boys 1-5 Argentinos Juniors (es: 0-4) e Central Córdoba (Rosario) 5-1 Los Andes (es: 3-1): com os placares da RSSSF as linhas dos quatro clubes fecham com a tabela publicada; com os da es, não
+- **1955:** placar da RSSSF fica (ARG2-012): Central Córdoba (Rosario) 2-1 Argentino de Quilmes (es: 2-2), Sarmiento 1-4 Nueva Chicago (es: 0-3), Sarmiento 2-1 Banfield (es: 2-3), Unión 1-0 Nueva Chicago (es: 2-1), Sarmiento 1-1 Argentino de Quilmes (es: 2-0), Unión 7-0 Dock Sud (es: 6-0) e Talleres (RE) 3-2 Dock Sud (es: 4-2): nenhuma destas trocas, sozinha ou junto com as outras, faz a tabela publicada fechar melhor (sobra 1 gol de diferença em Unión, Talleres, Central Córdoba, Argentino de Quilmes e Banfield); Temperley x Banfield (2-2 em campo) e Nueva Chicago x Argentinos Juniors (1-1 em campo) ficam com a decisão do tribunal, que a es não mostra
+- **1965:** placar da RSSSF fica (ARG2-012): Sarmiento 1-4 Deportivo Morón (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela publicada; com o da es, não. As 68 datas diferentes de 1965 (rodadas inteiras com 1 semana a mais na es) ficam com a RSSSF: não há 3ª fonte
+- **1970:** placar da RSSSF fica (ARG2-012): San Telmo 4-2 Defensores de Belgrano (es: 4-3), Deportivo Morón 1-0 Excursionistas (es: 2-0), Defensores de Belgrano 3-1 Liniers (es: 5-2) e Deportivo Español 0-0 Comunicaciones (es: 2-2): com os placares da RSSSF a tabela da 1ª fase fecha (menos 1 gol do Defensores, que a outra tabela da página confirma); com os da es, não
+- **1975:** placar da RSSSF fica (ARG2-012): Tigre 3-1 Lanús (es: 2-1) e Sarmiento 4-3 Dock Sud (es: 3-0): com os placares da RSSSF as linhas fecham com a tabela publicada; com os da es, não. Nueva Chicago x Flandria (2-0 em campo), Central Córdoba (Rosario) x Dock Sud e San Telmo x Sarmiento (W.O.; a es dá 2-1 e 3-1) ficam com a decisão da página
+- **1985:** placar da RSSSF fica (ARG2-012): Talleres (RE) x Deportivo Italiano (1-0 na es): fica a decisão do tribunal da página
+- **1990/91:** placar da RSSSF fica (ARG2-012): Almirante Brown 3-1 Deportivo Morón (es: 3-0): com o placar da RSSSF a tabela publicada fecha; com o da es, não
+- **2015:** placar da RSSSF fica (ARG2-012): Sportivo Belgrano 2-1 Gimnasia de Jujuy (es: 3-0; a ESPN também dá 2-1): com o placar da RSSSF a tabela publicada fecha; com o da es, não
+- **2026:** jogos e tabelas das zonas pela Wikipédia em espanhol ("Campeonato de Primera Nacional 2026", baixada em 23/12/2026 para data/coleta/arg-2/wikipedia/es_2026.txt): 670 jogos (648 das zonas, com 36 interzonais, a final do título e 21 do reducido); as tabelas das duas zonas fecham com os jogos (ARG2-013)
+- **2026:** segunda fonte: a ESPN (liga arg.2, 670 jogos): 668 casados com o mesmo placar e a mesma data; os outros 2 (Güemes 1-3 Tristán Suárez, 03/08, e Deportivo Madryn 3-1 Deportivo Maipú, 14/11, reducido) estão na ESPN com o mesmo placar e a situação "abandonado"/"suspenso"; o placar valeu (a tabela da Zona B fecha com ele e o Madryn seguiu no reducido)
+- **2026:** rebaixados (4) pela legenda das tabelas da Wikipédia: Acassuso e San Miguel (Zona A), Nueva Chicago e Güemes (Zona B)
+- **2026:** conferir com a RSSSF quando ela publicar a temporada (D-30)
 
 ### Identidade dos clubes
 
@@ -708,7 +729,9 @@ Identidades decididas (com o motivo):
 ## 9. Pendências e próximos passos
 
 - Coletada em 25/11 e 02/12/2026 (fase 3 do plano único, 1ª 2ª divisão pelo ranking FIFA). No banco desde 02/12 (agente 1); a promoção contra a 1ª divisão virou fase de desempate no mesmo dia (b2412889).
-- Decisão a confirmar com o Guilherme: 1970 (a RSSSF dá o título ao Deportivo Morón, 1º da fase regular; a Wikipédia em inglês, ao Ferro Carril Oeste, que ganhou o grupo final e subiu). Ficou o da RSSSF.
+- 1970: Ferro Carril Oeste campeão e Almirante Brown vice (D-26, 04/12); o Deportivo Morón, que a lista da RSSSF dá como campeão, com a nota de 1º da fase regular.
+- 2026 (ARG2-013, 23/12/2026): a temporada inteira pela Wikipédia em espanhol (a RSSSF ainda não tem a 2ª divisão de 2026; D-30), 670 jogos, com a ESPN de prova (668 iguais em placar e data); campeão Godoy Cruz, vice Tristán Suárez.
+- ARG2-012 (23/12/2026): 5 placares trocados pela Wikipédia em espanhol (1938: 2; 1955: 3), onde só ela fecha a tabela publicada; nos outros 25, fica a RSSSF (explicado). As 104 datas diferentes da amostra não foram tratadas.
 - 1906: a RSSSF dá o título aos reservas do Estudiantes (Buenos Aires); a Wikipédia, ao Estudiantes. Ficou o da RSSSF.
 - 28 edições sem jogos: 25 só com o campeão (sem página da RSSSF: 1899-1902, 1906-1916, Asociación de 1921-1926 e Amateurs de 1919) e 3 só com a tabela (Amateurs de 1920 a 1922). Pré-1927 com jogos só parciais (tabelas e finais). Fonte que resolveria: jornais da época.
 - Divergências que ficam: quase todas de 1 gol ou de um jogo que falta na página (explicadas edição a edição no relatório); sem 3ª fonte antes de 2008 (a ESPN de 2007 só tem os jogos agendados).
@@ -724,6 +747,7 @@ Código em `coleta/arg-2/`:
 
 | Arquivo | O que faz |
 |---|---|
+| `baixar_espn.py` | Baixa o placar diário da ESPN (liga arg.2) para data/coleta/arg-2/espn/arg.2_<ano>.json (cópia do baixar_espn.py da |
 | `campeoes_wiki.py` | Campeão e vice da 2ª divisão argentina pela Wikipédia em inglês (segunda fonte do campeão e do vice). |
 | `clubes_arg2.py` | Clubes da 2ª divisão argentina: os do arg-1 e da arg-copa (coleta/arg-copa/clubes_copa.py, que já inclui as regras do |
 | `conferir.py` | Conferência de cada edição: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
@@ -733,12 +757,15 @@ Código em `coleta/arg-2/`:
 | `ler_rsssf.py` | Lê o trecho de cada edição nas páginas da RSSSF com o leitor comum (rsssf_sul): as da 2ª divisão em |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol e com a ESPN. |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
+| `wiki_tabelas.py` | Tabelas de classificação da página da Wikipédia em espanhol de uma temporada da arg-2 que a RSSSF ainda não traz |
+| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/arg-2/wikipedia/es_<chave>.txt) das temporadas da Primera Nacional que a |
 
 - Fontes baixadas: `data/coleta/arg-2/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-sulamerica/`.
 - Pacote: `data/coleta/arg-2/pacote/`; relatório: `docs/coleta/arg-2.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 
 ```
+python coleta/arg-2/baixar_espn.py
 python coleta/arg-2/importar.py
 python coleta/arg-2/conferir.py [-v temporada]   # divergências
 python coleta/comum-sulamerica/testar_carga.py arg-2 <scratchpad>

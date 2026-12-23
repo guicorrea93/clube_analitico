@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4024 (4018 com placar); **gols:** 11607; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 61; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 352 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 492d2db3.
+- **No banco:** ainda não; **último commit do pacote:** 2c8553c8.
 - **Observação da competição:** 3º nível paraguaio da região de Assunção (a Primera B Metropolitana), 1939 a 2026, com o nome de cada época: Tercera División (1939-1951), Segunda de Ascenso (1952-1996), Primera de Ascenso (1997-2007) e Primera División B (2008 em diante). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). O torneio do interior (Copa de Campeones da UFI, Primera B Nacional) não entra. Jogos de 2000 a 2026 (2000, 2002-2004 e 2012-2013 parciais; 2001, 2011 e 2014 sem jogos; 2020 cancelado) e o fim de 1964; os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras

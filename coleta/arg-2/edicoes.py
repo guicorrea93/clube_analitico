@@ -22,7 +22,7 @@ Cada edição diz onde estão os jogos: [(página da RSSSF, linha inicial, linha
 (rsssf_sul.texto). Linha final None: até o primeiro título de outra competição (FIM_PADRAO). Páginas: arg2-<ano> (1903-1905),
 arg2-<aa> (1917-1985, 1986/87 = arg2-87 ... 2008/09 = arg2-09), arg2-2010 (2009/10); de 2010/11 em diante, a seção da
 2ª divisão nas páginas anuais (arg2011 ... arg2025, em data/coleta/arg-1/rsssf/). Sem página: só campeão (e vice, quando
-houver fonte).
+houver fonte). 2026 (ARG2-013, D-01 e D-30): a RSSSF ainda não tem; jogos e tabelas da Wikipédia em espanhol (Edicao.wiki).
 """
 from __future__ import annotations
 
@@ -62,6 +62,9 @@ class Edicao:
     # faixas de linhas da página com fase e/ou grupo próprios, aplicadas depois da leitura (zonas sem título que o leitor comum
     # reconheça, grupos de uma fase final): [(página, linha inicial, linha final, fase ou None, grupo ou None)]
     zonas: list[tuple[str, int, int, str | None, str | None]] = field(default_factory=list)
+    # ARG2-013: chave da página da Wikipédia em espanhol (data/coleta/arg-2/wikipedia/es_<chave>.txt) com os jogos e as tabelas,
+    # quando a RSSSF ainda não traz a temporada (D-30: 2026)
+    wiki: str | None = None
 
     @property
     def pontos_vitoria(self) -> int:
@@ -70,7 +73,7 @@ class Edicao:
 
     @property
     def sem_jogos(self) -> bool:
-        return not self.trechos
+        return not self.trechos and self.wiki is None
 
 
 def _e(temporada, ini, fim, trechos, nome, campeao, obs="", fases=None, nomes=None, liga=""):
@@ -282,4 +285,15 @@ EDICOES += [
        "Primera Nacional 2025", "CA Gimnasia y Esgrima (Mendoza)",
        "campeão pela final do 1º acesso (Gimnasia de Mendoza 1-1 Deportivo Madryn, 3-0 nos pênaltis); o 2º acesso, pelo reducido, "
        "foi do Estudiantes de Río Cuarto (a lista de campeões da RSSSF vai até 2024; campeão pela página da temporada)"),
+    # ARG2-013 (23/12/2026, D-01 e D-30): a temporada terminou em 19/12/2026 (volta da final do reducido); a página arg2026
+    # da RSSSF (atualizada em 16/12/2026) ainda não tem a 2ª divisão: jogos e tabelas da Wikipédia em espanhol, conferidos
+    # com a ESPN (arg.2); conferir com a RSSSF quando ela publicar
+    _e("2026", 2026, 2026, [], "Primera Nacional 2026", "Godoy Cruz",
+       "pela Wikipédia em espanhol (a RSSSF ainda não tem; D-30), conferida com a ESPN: campeão Godoy Cruz pela final do 1º "
+       "acesso (Godoy Cruz 3-1 Tristán Suárez, em Córdoba, 15/11/2026); o 2º acesso, pelo reducido, foi do Deportivo Madryn "
+       "(final contra o Colón, 1-1 e 3-2)",
+       nomes={"Ciudad de Bolívar": "Ciudad de Bolívar", "Ciudad de Bolivar": "Ciudad de Bolívar",
+              "Mitre (SdE)": "Mitre de Santiago del Estero", "Agropecuario": "Agropecuario", "Güemes (SdE)": "Güemes",
+              "Guemes (SdE)": "Güemes"}),
 ]
+EDICOES[-1].wiki = "2026"

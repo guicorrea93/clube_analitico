@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1933 a 2025; 0 sem jogos.
-- **Jogos:** 22586 (22565 com placar); **gols:** 69170; **gols com autor:** 21336 (31%); **cartões:** 26756.
+- **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21336 (31%); **cartões:** 26756.
 - **Clubes:** 53; **artilheiros:** 109 edições com artilheiro (133 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2038 linhas.
 - **No banco:** sim; **último commit do pacote:** 8c2778dd.
@@ -44,8 +44,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 76.
-- **Edições com alguma tabela divergente** (32; motivo no relatório, na edição): 1937, 1941, 1946, 1947, 1948, 1951, 1953, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1970, 1973, 1976, 1977, 1979, 1982, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1993, 1999, 2001, 2004 Clausura, 2012 Clausura.
+- **Edições em que todas as tabelas fecham com os jogos:** 81.
+- **Edições com alguma tabela divergente** (27; motivo no relatório, na edição): 1937, 1941, 1946, 1947, 1948, 1951, 1953, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1970, 1973, 1976, 1977, 1979, 1982, 1987, 1991, 1993, 1999, 2001, 2004 Clausura, 2012 Clausura.
 - **Edições sem tabela para conferir** (1): 1984.
 - **Edições com menos jogos que o esperado:** 1939 (109 de 173).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1941 (90 de 88), 2009 Clausura (168 de 167), 2010 (307 de 306), 2019 (195 de 194), 2020 (308 de 307), 2023 (241 de 240), 2024 (240 de 239).
@@ -59,8 +59,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 7 | 348 | 56% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 10 | 1260 | 91% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 1858 | 16% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 2851 | 77% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 3098 | 88% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 2851 | 78% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 3098 | 89% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2974 | 100% | 0% | 89% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 2514 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 18 | 3366 | 100% | 48% | 92% | 51% | 49% | 0% | 98% | 1.2 |
@@ -224,8 +224,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 60 edições
-- calculada: 49 edições
+- RSSSF: 62 edições
+- calculada: 47 edições
 
 **Observações das edições:**
 
@@ -501,7 +501,7 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **chile2020 · 156:** «[Mar 14]» → «[Mar 14, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 - **chile2020 · 159:** «[Mar 15]» → «[Mar 15, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 17)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 27)
 
 - **1986 · ogol:5324357:** [m = Cobreloa, v = San Luis de Quillota] Cobreloa 1-1 San Luis: adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)
 - **1986 · ogol:5324358:** [v = Cobresal] Rangers 0-0 Cobresal: adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)
@@ -511,22 +511,44 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **1968 · chile68:299:** [fase = Desempate do 5º lugar do Provincial, grupo = ] quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
 - **1968 · chile68:302:** [fase = Desempate do 5º lugar do Provincial, grupo = ] quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
 - **1968 · chile68:303:** [fase = Desempate do 5º lugar do Provincial, grupo = ] quadrangular do 5º lugar do Provincial ("Fifth Place Playoff:"), não a 1ª fase (CH-022)
-- **1990 · ogol:5257815:** [gm = 2, gv = 1] Universidad Católica 2-1 Everton: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1990 · ogol:5257902:** [gm = 1, gv = 1] Unión Española 1-1 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1990 · ogol:5257949:** [gm = 0, gv = 0] Huachipato 0-0 Palestino: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1991 · ogol:5249721:** [gm = 4, gv = 2] O'Higgins 4-2 Deportes Concepción: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1993 · ogol:5247516:** [gm = 2, gv = 1] Everton 2-1 Unión Española: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1994 · ogol:5241920:** [gm = 1, gv = 0] Universidad Católica 1-0 Universidad de Chile: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
-- **1995 · ogol:5237549:** [gm = 2, gv = 0] Palestino 2-0 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1990 · ogol:5257815:** [gm = 2, gv = 1, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 2-0] Universidad Católica 2-1 Everton: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1990 · ogol:5257902:** [gm = 1, gv = 1, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 0-0] Unión Española 1-1 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1990 · ogol:5257949:** [gm = 0, gv = 0, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 1-1] Huachipato 0-0 Palestino: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1991 · ogol:5249721:** [gm = 4, gv = 2, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 4-1] O'Higgins 4-2 Deportes Concepción: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1993 · ogol:5247516:** [gm = 2, gv = 1, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 3-1] Everton 2-1 Unión Española: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1994 · ogol:5241920:** [gm = 1, gv = 0, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 0-1] Universidad Católica 1-0 Universidad de Chile: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- **1995 · ogol:5237549:** [gm = 2, gv = 0, obs = placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz 2-1; data 11/06 do ogol e da Wikipédia em espanhol (o Transfermarkt dá 10/06)] Palestino 2-0 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013); a data fica 11/06/1995 (ogol e Wikipédia em espanhol; o Transfermarkt dá 10/06)
+- **1985 · ogol:5326708:** [gm = 0, gv = 2, obs = o ogol traz 0-0; La Nación de 05/08/1985 e Wikipédia em inglês: 0-2 (CH-007)] Deportes Arica 0-2 Everton (04/08/1985): ficha do jogo no La Nación de 05/08/1985 (Arica 0, Everton 2; gols 57' Baeza e 89' P.P. Díaz); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- **1985 · ogol:5326898:** [gm = 3, gv = 1, obs = o ogol traz 5-1; La Nación de 05/12/1985 e Wikipédia em inglês: 3-1 (CH-007)] Everton 3-1 Deportes Arica (04/12/1985): ficha do jogo no La Nación de 05/12/1985 (gols 24' P.P. Díaz, 65' e 72' Figueroa; 74' Cabrera); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- **1985 · ogol:5326634:** [gm = 3, gv = 0, obs = o ogol traz 4-0; La Nación de 24/06/1985 e Wikipédia em inglês: 3-0 (CH-007)] O'Higgins 3-0 San Luis (23/06/1985): ficha do jogo no La Nación de 24/06/1985 (gols 35' e 65' Aníbal González, 77' Butti); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- **1985 · ogol:5326822:** [gm = 2, gv = 2, obs = o ogol traz 2-1; La Nación de 21/10/1985 e Wikipédia em inglês: 2-2 (CH-007)] San Luis 2-2 O'Higgins (20/10/1985): ficha do jogo no La Nación de 21/10/1985 (gols 43' Arancibia, 52' Quiroz, 71' Garrido, 89' Orellana de pênalti); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- **1985 · ogol:5326870:** [m = Audax Italiano, v = Palestino, gm = 1, gv = 5, obs = o ogol traz Palestino 5-1 Audax Italiano; La Nación de 17/11/1985 e Wikipédia em inglês dão o Audax como mandante (CH-007)] Audax Italiano 1-5 Palestino (16/11/1985): o ogol põe o Palestino em casa nos dois jogos com o Audax; La Nación de 17/11/1985 (Audax Italiano 1, Palestino 5, Santa Laura) e a matriz da Wikipédia em inglês dão o Audax como mandante (CH-007)
+- **1986 · ogol:5324237:** [gm = 3, gv = 0, obs = o ogol traz 1-0; Wikipédia em inglês: 3-0, que fecha a tabela da RSSSF (CH-013)] Everton 3-0 Rangers (09/11/1986): matriz de resultados da Wikipédia em inglês (1986 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
+- **1988 · ogol:5276042:** [gm = 3, gv = 1, obs = o ogol traz 3-0; La Nación de 31/12/1988 e Wikipédia em inglês: 3-1 (CH-013)] Unión Española 3-1 Deportes Concepción (30/12/1988): La Nación de 31/12/1988 ("Hispanos ganaron 3 a 1 a Concepción", ficha com o gol de pênalti de Carlos Díaz aos 83') e matriz de resultados da Wikipédia em inglês (1988 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
+- **1988 · ogol:5276064:** [gm = 4, gv = 2, obs = o ogol traz 4-1; Wikipédia em inglês: 4-2, que fecha a tabela da RSSSF (CH-013)] Deportes Iquique 4-2 Everton (15/01/1989): matriz de resultados da Wikipédia em inglês (1988 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
+- **1989 · ogol:5272402:** [gm = 2, gv = 2, obs = o ogol traz 1-1; Wikipédia em inglês: 2-2, que fecha a tabela da RSSSF (CH-013)] Unión Española 2-2 Fernández Vial (11/11/1989): matriz de resultados da Wikipédia em inglês (1989 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
+- **1990 · ogol:5258048:** [gm = 0, gv = 0, obs = o ogol traz 1-0; Wikipédia em inglês: 0-0, que fecha a tabela da RSSSF (CH-013)] O'Higgins 0-0 Cobresal (29/12/1990): matriz de resultados da Wikipédia em inglês (1990 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013); o Transfermarkt não serve aqui (na 28ª rodada põe O'Higgins 1-0 Huachipato, o 3º jogo do par, e Universidad Católica 1-0 Cobresal)
 - **1988 · ogol:5293713:** [m = Naval de Talcahuano, v = O'Higgins, gm = 1, gv = 1, data = None, rodada = None] o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)
 - **2011 Apertura · chile2011:67:** [vale o placar de campo, gm = 2, gv = 0] Ñublense 2-0 Wanderers: a decisão do tribunal foi revogada ("award revoked") (CH-015)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 17)
 
 - **1998:** Artilheiro Pedro González 23 (RSSSF chiletops; o próprio jogador, em entrevista à Cooperativa de 2005, diz 23); a Wikipédia em espanhol e o national-football-teams dão 25 (CH-018, D-17 d).
 - **1968:** Artilheiro Eladio Zárate 32 (Wikipédia em espanhol, campeonatochileno.cl e national-football-teams); a RSSSF chiletops dá Carlos Reinoso 21 (CH-018, D-17 d).
-- **1986:** Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe no Everton 1-0 Rangers de 09/11/1986 (3-0 não muda vitórias, empates e derrotas), mas sem 3ª fonte fica o placar do ogol
+- **1986:** Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe no Everton 1-0 Rangers de 09/11/1986, e a matriz de resultados da Wikipédia em inglês dá 3-0: o placar foi corrigido (CH-013, 23/12/2026; o La Nación de 10 e 11/11/1986 não traz a ficha legível)
+- **1985:** CH-007 (23/12/2026): vice Everton (19-12-7, 50 pontos), como a chilehist e a Wikipédia em espanhol. Os jogos do ogol davam Everton 18-13-7 e San Luis 9-11-18: o ogol erra 4 placares (Arica 0-0 Everton e Everton 5-1 Arica, que são 0-2 e 3-1; O'Higgins 4-0 San Luis e San Luis 2-1 O'Higgins, que são 3-0 e 2-2), conferidos na ficha de cada jogo no La Nación do dia seguinte (arpa.udp.cl) e na matriz de resultados da Wikipédia em inglês; com eles, a tabela da chilehist fecha com os jogos. O mando de Audax Italiano 1-5 Palestino (16/11/1985) também vem dessas duas fontes (o ogol punha o Palestino em casa nos dois jogos).
 - **1984:** duas zonas (Norte e Sul) de 13 clubes e um quadrangular final. As tabelas das zonas (chilehist.html) dão 26 jogos por clube: os 24 da zona e 2 interzonais. O calendário do ogol, a base deste ano, não tem os 26 jogos interzonais; nenhuma outra fonte que baixamos os traz. A classificação é calculada com os jogos que há
+- **1951:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1952:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1953:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1954:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1955:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1956:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1957:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1959:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1967:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1969:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- **1970:** CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 - **1999:** o octogonal final ("Championship Playoff") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos
 
 ### Identidade dos clubes
@@ -563,6 +585,7 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): coluna de bônus das tabelas de 1979-1983, 1988 e 1989, vice pela lista oficial, tabela publicada como classificação em 14 edições, desempates, liguillas pré-Libertadores fora, 2020 no ano certo, placares de 1990-1995, clubes (D-25 a e b) e artilheiros.
 - Abertos fechados em 24/11: CH-006 (1984, 1969 e 1970: a ordem da fase final de pontos vem antes da soma do ano, D-02 A; 1946 e 1951 ficam com a tabela acumulada, como a chilehist), CH-014 (1986: adversários da última rodada), CH-017 (gol da ESPN sem lado; 'Gabriel 2Vargas'), CH-022 (grupos herdados; 5º lugar do Provincial de 1968), CH-023 (1969: datas do ogol da fase final fora dos outros jogos; par repetido sem data só casa com placar igual) e CH-028 (calendário do ogol de 1964, 1971, 1977 e 1982 completo: 918 jogos ganharam data).
+- Em 23/12/2026: CH-007 (4 placares e 1 mando corrigidos com o La Nación), CH-013 (7 trocas e mais 5 correções de 1986-1990) e CH-028 em parte (17 datas novas; o resto sem fonte).
 - Sem fonte: o ogol não tem jogos de 1952 a 1957 (calendários vazios na origem); 1986, Everton x Rangers com 2 gols a menos que a tabela da chilehist (explicado no relatório).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-1.md`):

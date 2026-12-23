@@ -61,4 +61,21 @@ EXPLICACOES: dict[str, list[str]] = {
                 "2-1 para o Mineros pela tabela, e Carabobo x Aragua, 1-1 pela tabela)"],
     "2015": ["o Torneo de Adecuación 2015 conta como título na RSSSF (Zamora); a Wikipédia em inglês não o conta como "
              "temporada"],
+    # VEN1-007 (23/12/2026): artilheiros com 3ª fonte
+    "1991/92": ["artilheiro Andreas Vogler (Caracas FC) com 22 gols, como a lista da RSSSF (veneztops) e a lista oficial da "
+                "Liga FUTVE (https://ligafutve.org/goleadores-por-temporada/); a página do ano na RSSSF (venez92, \"Topscorer: "
+                "Andreas Vogler (Caracas; GER) 25 goals\") e o Anexo da Wikipédia em espanhol dão 25. Duas fontes contra duas: "
+                "fica a base (VEN1-007, conferido 23/12/2026)"],
+    "1995/96": ["artilheiro José Luis Dolgetta (Caracas FC) com 22 gols, como a lista da RSSSF (veneztops) e a lista oficial da "
+                "Liga FUTVE (https://ligafutve.org/goleadores-por-temporada/); a página do ano na RSSSF (venez96, \"Topscorers "
+                "(whole season)\") e o Anexo da Wikipédia em espanhol dão 24, provavelmente com mais uma fase. Duas fontes contra "
+                "duas: fica a base (VEN1-007, conferido 23/12/2026)"],
+    "2022": ["artilheiro Kevin Viveros (Carabobo FC) com 21 gols, como a Wikipédia em inglês e a Liga FUTVE (estatísticas da "
+             "temporada 2022 e lista de goleadores por temporada, https://ligafutve.org/goleadores-por-temporada/); o Anexo da "
+             "Wikipédia em espanhol (Viveros e Juan Camilo Zapata, 18) e a StatsCrew (18 em 28 jogos) contam só a primeira "
+             "fase (VEN1-007, conferido 23/12/2026)"],
+    "2023": ["artilheiro Luifer Hernández (Academia Puerto Cabello) com 17 gols, como a lista oficial da Liga FUTVE "
+             "(https://ligafutve.org/goleadores-por-temporada/), o Anexo da Wikipédia em espanhol e a StatsCrew (25 jogos, 17 "
+             "gols: https://www.statscrew.com/worldfootball/stats/p-hernalui001); a Wikipédia em inglês dá 18 (fonte citada: "
+             "Soccerway), que era o número do pacote até 23/12/2026 (VEN1-007)"],
 }

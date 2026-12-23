@@ -19,6 +19,15 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("chiletops", 17): ("Costa Rica Audax", "Costa Rica  Audax", "um espaço só entre o país e o clube (CH-018)"),
 }
 _TM = "o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)"
+_OBS_TM = "placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz "
+_LN85 = "ficha do jogo no La Nación de "
+_CH007 = ("; a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e "
+          "com os 4 jogos a tabela da chilehist fecha (CH-007)")
+_OBS_LN = "o ogol traz "
+_WIKI_EN = "matriz de resultados da Wikipédia em inglês ("
+_FECHA = (" Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano "
+          "é o próprio ogol, então o \"mesmo placar no ogol\" não provava erro da tabela (CH-013)")
+_OBS_WIKI = "o ogol traz "
 _CH014 = ("adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que "
           "faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o "
           "placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)")
@@ -28,13 +37,61 @@ CORRIGE: dict[tuple[str, str], dict] = {
     **{("1968", f"chile68:{n}"): {"fase": "Desempate do 5º lugar do Provincial", "grupo": "",
                                   "motivo": "quadrangular do 5º lugar do Provincial (\"Fifth Place Playoff:\"), não a 1ª fase "
                                             "(CH-022)"} for n in (294, 295, 298, 299, 302, 303)},
-    ("1990", "ogol:5257815"): {"gm": 2, "gv": 1, "motivo": "Universidad Católica 2-1 Everton: " + _TM},
-    ("1990", "ogol:5257902"): {"gm": 1, "gv": 1, "motivo": "Unión Española 1-1 La Serena: " + _TM},
-    ("1990", "ogol:5257949"): {"gm": 0, "gv": 0, "motivo": "Huachipato 0-0 Palestino: " + _TM},
-    ("1991", "ogol:5249721"): {"gm": 4, "gv": 2, "motivo": "O'Higgins 4-2 Deportes Concepción: " + _TM},
-    ("1993", "ogol:5247516"): {"gm": 2, "gv": 1, "motivo": "Everton 2-1 Unión Española: " + _TM},
-    ("1994", "ogol:5241920"): {"gm": 1, "gv": 0, "motivo": "Universidad Católica 1-0 Universidad de Chile: " + _TM},
-    ("1995", "ogol:5237549"): {"gm": 2, "gv": 0, "motivo": "Palestino 2-0 La Serena: " + _TM},
+    ("1990", "ogol:5257815"): {"gm": 2, "gv": 1, "motivo": "Universidad Católica 2-1 Everton: " + _TM, "obs": _OBS_TM + "2-0"},
+    ("1990", "ogol:5257902"): {"gm": 1, "gv": 1, "motivo": "Unión Española 1-1 La Serena: " + _TM, "obs": _OBS_TM + "0-0"},
+    ("1990", "ogol:5257949"): {"gm": 0, "gv": 0, "motivo": "Huachipato 0-0 Palestino: " + _TM, "obs": _OBS_TM + "1-1"},
+    ("1991", "ogol:5249721"): {"gm": 4, "gv": 2, "motivo": "O'Higgins 4-2 Deportes Concepción: " + _TM, "obs": _OBS_TM + "4-1"},
+    ("1993", "ogol:5247516"): {"gm": 2, "gv": 1, "motivo": "Everton 2-1 Unión Española: " + _TM, "obs": _OBS_TM + "3-1"},
+    ("1994", "ogol:5241920"): {"gm": 1, "gv": 0, "motivo": "Universidad Católica 1-0 Universidad de Chile: " + _TM,
+                               "obs": _OBS_TM + "0-1"},
+    # (a data fica 11/06/1995, do ogol e da Wikipédia em espanhol, Fecha 9; só o Transfermarkt dá 10/06)
+    ("1995", "ogol:5237549"): {"gm": 2, "gv": 0, "motivo": "Palestino 2-0 La Serena: " + _TM + "; a data fica 11/06/1995 (ogol e "
+                                                         "Wikipédia em espanhol; o Transfermarkt dá 10/06)",
+                               "obs": _OBS_TM + "2-1; data 11/06 do ogol e da Wikipédia em espanhol (o Transfermarkt dá 10/06)"},
+    # CH-007 (23/12/2026): os 4 jogos de 1985 que o ogol erra; o La Nación do dia seguinte (arpa.udp.cl, ficha de cada jogo
+    # com público e gols) e a matriz de resultados da Wikipédia em inglês dão os placares, e com eles a tabela da chilehist
+    # fecha (Everton 19-12-7 43-33, San Luis 8-12-18, Arica 7-13-18, O'Higgins 5-11-22). O ogol pôs 2 gols do Everton
+    # contra o Arica no jogo errado (0-0 e 5-1 em vez de 0-2 e 3-1) e 1 do O'Higgins contra o San Luis (4-0 e 2-1 em vez
+    # de 3-0 e 2-2): os totais de gols dos clubes não mudam
+    ("1985", "ogol:5326708"): {"gm": 0, "gv": 2, "motivo": "Deportes Arica 0-2 Everton (04/08/1985): " + _LN85 + "05/08/1985 "
+                                                         "(Arica 0, Everton 2; gols 57' Baeza e 89' P.P. Díaz)" + _CH007,
+                               "obs": _OBS_LN + "0-0; La Nación de 05/08/1985 e Wikipédia em inglês: 0-2 (CH-007)"},
+    ("1985", "ogol:5326898"): {"gm": 3, "gv": 1, "motivo": "Everton 3-1 Deportes Arica (04/12/1985): " + _LN85 + "05/12/1985 "
+                                                         "(gols 24' P.P. Díaz, 65' e 72' Figueroa; 74' Cabrera)" + _CH007,
+                               "obs": _OBS_LN + "5-1; La Nación de 05/12/1985 e Wikipédia em inglês: 3-1 (CH-007)"},
+    ("1985", "ogol:5326634"): {"gm": 3, "gv": 0, "motivo": "O'Higgins 3-0 San Luis (23/06/1985): " + _LN85 + "24/06/1985 "
+                                                         "(gols 35' e 65' Aníbal González, 77' Butti)" + _CH007,
+                               "obs": _OBS_LN + "4-0; La Nación de 24/06/1985 e Wikipédia em inglês: 3-0 (CH-007)"},
+    ("1985", "ogol:5326822"): {"gm": 2, "gv": 2, "motivo": "San Luis 2-2 O'Higgins (20/10/1985): " + _LN85 + "21/10/1985 "
+                                                         "(gols 43' Arancibia, 52' Quiroz, 71' Garrido, 89' Orellana de "
+                                                         "pênalti)" + _CH007,
+                               "obs": _OBS_LN + "2-1; La Nación de 21/10/1985 e Wikipédia em inglês: 2-2 (CH-007)"},
+    # (mando: o ogol põe o Palestino em casa nos dois jogos com o Audax; o La Nación de 17/11/1985 traz "Italiano (1)" antes
+    # de "Palestino (5)", no Santa Laura, e a matriz da Wikipédia em inglês dá Audax 1-5 Palestino e Palestino 0-0 Audax)
+    ("1985", "ogol:5326870"): {"m": "Audax Italiano", "v": "Palestino", "gm": 1, "gv": 5,
+                               "motivo": "Audax Italiano 1-5 Palestino (16/11/1985): o ogol põe o Palestino em casa nos dois "
+                                         "jogos com o Audax; La Nación de 17/11/1985 (Audax Italiano 1, Palestino 5, Santa "
+                                         "Laura) e a matriz da Wikipédia em inglês dão o Audax como mandante (CH-007)",
+                               "obs": "o ogol traz Palestino 5-1 Audax Italiano; La Nación de 17/11/1985 e Wikipédia em "
+                                      "inglês dão o Audax como mandante (CH-007)"},
+    # CH-013 (23/12/2026): divergências de 1986-1990 que o relatório punha na "tabela publicada" (a base desses anos é o
+    # próprio ogol); a matriz de resultados da Wikipédia em inglês dá o placar que fecha a tabela da chilehist, e o La
+    # Nación de 31/12/1988 confirma o de Unión Española x Concepción
+    ("1986", "ogol:5324237"): {"gm": 3, "gv": 0, "motivo": "Everton 3-0 Rangers (09/11/1986): " + _WIKI_EN + "1986" + _FECHA,
+                               "obs": _OBS_WIKI + "1-0; Wikipédia em inglês: 3-0, que fecha a tabela da RSSSF (CH-013)"},
+    ("1988", "ogol:5276042"): {"gm": 3, "gv": 1, "motivo": "Unión Española 3-1 Deportes Concepción (30/12/1988): La Nación de "
+                                                         "31/12/1988 (\"Hispanos ganaron 3 a 1 a Concepción\", ficha com o gol "
+                                                         "de pênalti de Carlos Díaz aos 83') e " + _WIKI_EN + "1988" + _FECHA,
+                               "obs": _OBS_WIKI + "3-0; La Nación de 31/12/1988 e Wikipédia em inglês: 3-1 (CH-013)"},
+    ("1988", "ogol:5276064"): {"gm": 4, "gv": 2, "motivo": "Deportes Iquique 4-2 Everton (15/01/1989): " + _WIKI_EN + "1988" + _FECHA,
+                               "obs": _OBS_WIKI + "4-1; Wikipédia em inglês: 4-2, que fecha a tabela da RSSSF (CH-013)"},
+    ("1989", "ogol:5272402"): {"gm": 2, "gv": 2, "motivo": "Unión Española 2-2 Fernández Vial (11/11/1989): " + _WIKI_EN + "1989"
+                                                         + _FECHA,
+                               "obs": _OBS_WIKI + "1-1; Wikipédia em inglês: 2-2, que fecha a tabela da RSSSF (CH-013)"},
+    ("1990", "ogol:5258048"): {"gm": 0, "gv": 0, "motivo": "O'Higgins 0-0 Cobresal (29/12/1990): " + _WIKI_EN + "1990" + _FECHA
+                                                         + "; o Transfermarkt não serve aqui (na 28ª rodada põe O'Higgins 1-0 "
+                                                           "Huachipato, o 3º jogo do par, e Universidad Católica 1-0 Cobresal)",
+                               "obs": _OBS_WIKI + "1-0; Wikipédia em inglês: 0-0, que fecha a tabela da RSSSF (CH-013)"},
     ("1988", "ogol:5293713"): {"m": "Naval de Talcahuano", "v": "O'Higgins", "gm": 1, "gv": 1, "data": None, "rodada": None,
                                "motivo": "o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo "
                                          "que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)"},
@@ -52,17 +109,41 @@ for _n, _d in _D2020.items():
     CONSERTA_TEXTO[("chile2020", _n)] = (f"[{_d}]", f"[{_d}, 2020]", "rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da "
                                                                      "pausa da pandemia")
 TABELAS_FORA: dict[tuple[str, str], str] = {}
+# CH-013 (23/12/2026): de 1984 a 1995 a base dos jogos é o próprio ogol, e "o ogol traz os mesmos placares" não prova que o
+# erro é da tabela publicada. O que as outras fontes de jogos dizem nos anos em que a tabela ainda não fecha:
+BASE_OGOL: dict[str, str] = {
+    "1987": ("a matriz de resultados da Wikipédia em inglês traz os mesmos placares do ogol em todos os jogos do Everton: duas "
+             "fontes de jogos contra a tabela; fica o placar do ogol"),
+    "1991": ("o ogol e o Transfermarkt dão Fernández Vial 1-0 Colo Colo (15/08/1991); a matriz da Wikipédia em inglês dá 0-1, "
+             "que fecha a tabela: duas fontes contra duas e sem jornal da época (o arquivo do La Nación na arpa.udp.cl não "
+             "tem 1991), fica o placar do ogol"),
+    "1993": ("o Transfermarkt e a matriz de resultados da Wikipédia em inglês trazem os mesmos placares do ogol em todos os "
+             "jogos do clube: três fontes de jogos contra a tabela; o erro é da tabela publicada"),
+}
+_BASE_OGOL_SEM = ("a base deste ano é o próprio calendário do ogol e nenhuma outra fonte de jogos foi conferida: fica o placar "
+                  "do ogol (a tabela pode estar certa)")
 EXPLICACOES: dict[str, list[str]] = {
     "1998": ["Artilheiro Pedro González 23 (RSSSF chiletops; o próprio jogador, em entrevista à Cooperativa de 2005, diz 23); "
              "a Wikipédia em espanhol e o national-football-teams dão 25 (CH-018, D-17 d)."],
     "1968": ["Artilheiro Eladio Zárate 32 (Wikipédia em espanhol, campeonatochileno.cl e national-football-teams); a RSSSF "
              "chiletops dá Carlos Reinoso 21 (CH-018, D-17 d)."],
     "1986": ["Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe "
-             "no Everton 1-0 Rangers de 09/11/1986 (3-0 não muda vitórias, empates e derrotas), mas sem 3ª fonte fica o "
-             "placar do ogol"],
+             "no Everton 1-0 Rangers de 09/11/1986, e a matriz de resultados da Wikipédia em inglês dá 3-0: o placar foi "
+             "corrigido (CH-013, 23/12/2026; o La Nación de 10 e 11/11/1986 não traz a ficha legível)"],
+    "1985": ["CH-007 (23/12/2026): vice Everton (19-12-7, 50 pontos), como a chilehist e a Wikipédia em espanhol. Os jogos "
+             "do ogol davam Everton 18-13-7 e San Luis 9-11-18: o ogol erra 4 placares (Arica 0-0 Everton e Everton 5-1 "
+             "Arica, que são 0-2 e 3-1; O'Higgins 4-0 San Luis e San Luis 2-1 O'Higgins, que são 3-0 e 2-2), conferidos na "
+             "ficha de cada jogo no La Nación do dia seguinte (arpa.udp.cl) e na matriz de resultados da Wikipédia em "
+             "inglês; com eles, a tabela da chilehist fecha com os jogos. O mando de Audax Italiano 1-5 Palestino "
+             "(16/11/1985) também vem dessas duas fontes (o ogol punha o Palestino em casa nos dois jogos)."],
     "1984": ["duas zonas (Norte e Sul) de 13 clubes e um quadrangular final. As tabelas das zonas (chilehist.html) dão 26 jogos "
              "por clube: os 24 da zona e 2 interzonais. O calendário do ogol, a base deste ano, não tem os 26 jogos "
              "interzonais; nenhuma outra fonte que baixamos os traz. A classificação é calculada com os jogos que há"],
+    **{a: ["CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da "
+           "temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de "
+           "novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a "
+           "RSSSF desses anos não traz as datas"]
+       for a in ("1951", "1952", "1953", "1954", "1955", "1956", "1957", "1959", "1967", "1969", "1970")},
     "1999": ["o octogonal final (\"Championship Playoff\") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: "
              "a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos"],
 }

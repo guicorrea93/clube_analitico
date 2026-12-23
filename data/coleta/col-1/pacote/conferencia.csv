@@ -4,7 +4,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1950,240,240,0,1,991,0,campeão Once Caldas (RSSSF: Once Caldas; Wikipédia: Deportes Caldas); divergências explicadas no relatório
 1951,306,306,0,2,1250,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios); divergências explicadas no relatório
 1952,209,210,0,1,767,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios); divergências explicadas no relatório
-1953,131,132,0,1,534,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios); divergências explicadas no relatório
+1953,132,132,1,0,535,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios)
 1954,86,86,0,1,350,0,campeão Atlético Nacional (RSSSF: Atlético Nacional; Wikipédia: Atlético Nacional); divergências explicadas no relatório
 1955,135,135,1,0,507,0,campeão Independiente Medellín (RSSSF: D. Independiente Medellín; Wikipédia: Independiente Medellín)
 1956,156,156,0,1,625,0,campeão Deportes Quindío (RSSSF: Atlético Quindio; Wikipédia: Atlético Quindío); divergências explicadas no relatório
@@ -17,7 +17,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1963,312,312,0,1,1062,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios); divergências explicadas no relatório
 1964,311,312,0,1,996,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios); divergências explicadas no relatório
 1965,312,312,0,1,992,0,campeão Deportivo Cali (RSSSF: Deportivo Cali; Wikipédia: Deportivo Cali); divergências explicadas no relatório
-1966,350,350,0,0,1147,0,campeão Independiente Santa Fe (RSSSF: Independiente Santa Fe; Wikipédia: Santa Fe)
+1966,364,364,0,1,1188,0,campeão Independiente Santa Fe (RSSSF: Independiente Santa Fe; Wikipédia: Santa Fe); divergências explicadas no relatório
 1967,364,364,1,0,1105,0,campeão Deportivo Cali (RSSSF: Deportivo Cali; Wikipédia: Deportivo Cali)
 1968,368,368,0,2,1121,0,campeão Unión Magdalena (RSSSF: Unión Magdalena; Wikipédia: Unión Magdalena); divergências explicadas no relatório
 1969,373,373,1,2,1060,0,campeão Deportivo Cali (RSSSF: Deportivo Cali; Wikipédia: Deportivo Cali); divergências explicadas no relatório
@@ -28,9 +28,9 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1974,361,361,1,3,832,0,campeão Deportivo Cali (RSSSF: Deportivo Cali; Wikipédia: Deportivo Cali); divergências explicadas no relatório
 1975,358,358,1,0,873,0,campeão Independiente Santa Fe (RSSSF: Independiente Santa Fe; Wikipédia: Santa Fe)
 1976,361,361,4,0,933,0,campeão Atlético Nacional (RSSSF: Atlético Nacional; Wikipédia: Atlético Nacional)
-1977,359,359,0,4,897,0,campeão Junior de Barranquilla (RSSSF: Atlético Junior; Wikipédia: Junior); divergências explicadas no relatório
+1977,359,359,0,4,896,0,campeão Junior de Barranquilla (RSSSF: Atlético Junior; Wikipédia: Junior); divergências explicadas no relatório
 1978,365,365,4,3,974,0,campeão Millonarios (RSSSF: Millonarios; Wikipédia: Millonarios); divergências explicadas no relatório
-1979,367,367,2,4,914,0,campeão América de Cali (RSSSF: América de Cali; Wikipédia: América de Cali); divergências explicadas no relatório
+1979,367,367,3,3,912,0,campeão América de Cali (RSSSF: América de Cali; Wikipédia: América de Cali); divergências explicadas no relatório
 1980,333,333,0,7,833,0,campeão Junior de Barranquilla (RSSSF: Atlético Junior; Wikipédia: Junior); divergências explicadas no relatório
 1981,329,329,2,4,836,0,campeão Atlético Nacional (RSSSF: Atlético Nacional; Wikipédia: Atlético Nacional); divergências explicadas no relatório
 1982,387,387,0,4,1078,0,campeão América de Cali (RSSSF: América de Cali; Wikipédia: América de Cali); divergências explicadas no relatório
@@ -60,9 +60,9 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2004 Apertura,188,188,3,0,465,465,campeão Independiente Medellín (RSSSF: D. Independiente Medellín; Wikipédia: Independiente Medellín)
 2004 Finalización,188,188,3,0,447,442,campeão Junior de Barranquilla (RSSSF: Atlético Junior; Wikipédia: Junior)
 2005 Apertura,188,188,3,0,456,454,campeão Atlético Nacional (RSSSF: Atlético Nacional; Wikipédia: Atlético Nacional)
-2005 Finalización,187,188,2,1,464,464,campeão Deportivo Cali (RSSSF: Deportivo Cali; Wikipédia: Deportivo Cali); divergências explicadas no relatório
+2005 Finalización,188,188,3,0,464,464,campeão Deportivo Cali (RSSSF: Deportivo Cali; Wikipédia: Deportivo Cali)
 2006 Apertura,188,188,3,0,475,471,campeão Deportivo Pasto (RSSSF: Deportivo Pasto; Wikipédia: Deportivo Pasto)
-2006 Finalización,188,179,3,1,479,479,campeão Cúcuta Deportivo (RSSSF: Cúcuta Deportivo; Wikipédia: Cúcuta Deportivo); divergências explicadas no relatório
+2006 Finalización,188,188,3,0,479,479,campeão Cúcuta Deportivo (RSSSF: Cúcuta Deportivo; Wikipédia: Cúcuta Deportivo)
 2007 Apertura,188,188,3,0,482,482,campeão Atlético Nacional (RSSSF: Atlético Nacional; Wikipédia: Atlético Nacional)
 2007 Finalización,189,188,3,0,446,404,campeão Atlético Nacional (RSSSF: Atlético Nacional; Wikipédia: Atlético Nacional)
 2008 Apertura,188,188,3,0,469,452,campeão Boyacá Chicó (RSSSF: Boyacá Chicó FC; Wikipédia: Boyacá Chicó)

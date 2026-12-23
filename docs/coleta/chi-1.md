@@ -66,12 +66,12 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 | 1982 | 16 | 240 (240) | 688 | 0 | 0 / 1 | Cobreloa | RSSSF (chile82:255) |
 | 1983 | 22 | 462 (462) | 1294 | 0 | 1 / 0 | Colo Colo | RSSSF (chile83:515) |
 | 1984 | 26 | 319 (319) | 785 | 0 | 0 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1985 | 20 | 380 (380) | 955 | 0 | 0 / 1 | Cobreloa | RSSSF (chilehist:1348) |
-| 1986 | 18 | 307 (307) | 768 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 20 | 380 (380) | 955 | 0 | 1 / 0 | Cobreloa | RSSSF (chilehist:1348) |
+| 1986 | 18 | 307 (307) | 770 | 0 | 1 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1987 | 16 | 240 (240) | 579 | 0 | 0 / 1 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1988 | 16 | 240 (240) | 599 | 0 | 0 / 1 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1989 | 16 | 240 (240) | 604 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1990 | 16 | 240 (240) | 686 | 0 | 0 / 1 | Colo Colo | RSSSF (chilehist:1476) |
+| 1988 | 16 | 240 (240) | 601 | 0 | 1 / 0 | Cobreloa | RSSSF (chilehist) |
+| 1989 | 16 | 240 (240) | 606 | 0 | 1 / 0 | Colo Colo | RSSSF (chilehist) |
+| 1990 | 16 | 240 (240) | 685 | 0 | 1 / 0 | Colo Colo | RSSSF (chilehist:1476) |
 | 1991 | 16 | 240 (240) | 658 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1992 | 16 | 240 (240) | 684 | 0 | 1 / 0 | Cobreloa | RSSSF (chilehist) |
 | 1993 | 16 | 240 (240) | 588 | 0 | 0 / 1 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -311,6 +311,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1951
 
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 - ogol: 1 jogos casados (edição 37094 do ogol, 1 jogos)
 - tabela publicada x jogos — chile51:18: Colo Colo tabela [22, 11, 6, 5, 45, 35] jogos [22, 11, 6, 5, 45, 34] — a outra tabela publicada (chile51) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile51:18: Santiago Wanderers tabela [22, 6, 6, 10, 35, 39] jogos [22, 6, 6, 10, 34, 39] — a outra tabela publicada (chile51) fecha com os jogos: o erro é desta tabela
@@ -326,27 +327,28 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1952
 
-- sem ocorrências
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 
 ### 1953
 
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 - tabela publicada x jogos — chile53:16: Green Cross de Santiago tabela [26, 11, 5, 10, 49, 49] jogos [26, 10, 7, 9, 49, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1954
 
-- sem ocorrências
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 
 ### 1955
 
-- sem ocorrências
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 
 ### 1956
 
-- sem ocorrências
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 
 ### 1957
 
-- sem ocorrências
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 
 ### 1958
 
@@ -359,6 +361,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1959
 
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 - ogol: 1 jogos casados (edição 36398 do ogol, 1 jogos)
 
 ### 1960
@@ -488,7 +491,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1967
 
-- sem ocorrências
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 
 ### 1968
 
@@ -505,12 +508,14 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1969
 
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 - ogol: 8 jogos casados (edição 36403 do ogol, 11 jogos)
 - tabela publicada x jogos — chile69:297: Deportes La Serena tabela [18, 6, 5, 7, 24, 25] jogos [18, 6, 5, 7, 25, 29] — a outra tabela publicada (chile69) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile69:297: Magallanes tabela [18, 5, 5, 8, 27, 34] jogos [18, 5, 5, 8, 26, 30] — a outra tabela publicada (chile69) fecha com os jogos: o erro é desta tabela
 
 ### 1970
 
+- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
 - tabela publicada x jogos — chile70:293: Universidad Católica tabela [18, 10, 2, 6, 32, 27] jogos [18, 10, 2, 6, 35, 27] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile70:293: Audax Italiano tabela [18, 7, 2, 9, 18, 21] jogos [18, 6, 4, 8, 18, 21] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile70:304: Everton de Viña del Mar tabela [18, 11, 3, 4, 34, 22] jogos [18, 11, 3, 4, 33, 19] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
@@ -652,20 +657,21 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1985
 
+- CH-007 (23/12/2026): vice Everton (19-12-7, 50 pontos), como a chilehist e a Wikipédia em espanhol. Os jogos do ogol davam Everton 18-13-7 e San Luis 9-11-18: o ogol erra 4 placares (Arica 0-0 Everton e Everton 5-1 Arica, que são 0-2 e 3-1; O'Higgins 4-0 San Luis e San Luis 2-1 O'Higgins, que são 3-0 e 2-2), conferidos na ficha de cada jogo no La Nación do dia seguinte (arpa.udp.cl) e na matriz de resultados da Wikipédia em inglês; com eles, a tabela da chilehist fecha com os jogos. O mando de Audax Italiano 1-5 Palestino (16/11/1985) também vem dessas duas fontes (o ogol punha o Palestino em casa nos dois jogos).
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
-- ogol: 380 jogos casados (edição 36434 do ogol, 380 jogos)
-- tabela publicada x jogos — chilehist:1348: Everton de Viña del Mar tabela [38, 19, 12, 7, 43, 33] jogos [38, 18, 13, 7, 43, 33] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1348: San Luis de Quillota tabela [38, 8, 12, 18, 30, 48] jogos [38, 9, 11, 18, 30, 48] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1348: San Marcos de Arica tabela [38, 7, 13, 18, 40, 58] jogos [38, 7, 14, 17, 40, 58] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1348: O'Higgins tabela [38, 5, 11, 22, 40, 67] jogos [38, 5, 10, 23, 40, 67] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- ogol: 379 jogos casados (edição 36434 do ogol, 380 jogos)
+- corrigido — O'Higgins x San Luis de Quillota (1985-06-23): O'Higgins 3-0 San Luis (23/06/1985): ficha do jogo no La Nación de 24/06/1985 (gols 35' e 65' Aníbal González, 77' Butti); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- corrigido — San Marcos de Arica x Everton de Viña del Mar (1985-08-04): Deportes Arica 0-2 Everton (04/08/1985): ficha do jogo no La Nación de 05/08/1985 (Arica 0, Everton 2; gols 57' Baeza e 89' P.P. Díaz); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- corrigido — San Luis de Quillota x O'Higgins (1985-10-20): San Luis 2-2 O'Higgins (20/10/1985): ficha do jogo no La Nación de 21/10/1985 (gols 43' Arancibia, 52' Quiroz, 71' Garrido, 89' Orellana de pênalti); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
+- corrigido — Audax Italiano x Palestino (1985-11-16): Audax Italiano 1-5 Palestino (16/11/1985): o ogol põe o Palestino em casa nos dois jogos com o Audax; La Nación de 17/11/1985 (Audax Italiano 1, Palestino 5, Santa Laura) e a matriz da Wikipédia em inglês dão o Audax como mandante (CH-007)
+- corrigido — Everton de Viña del Mar x San Marcos de Arica (1985-12-04): Everton 3-1 Deportes Arica (04/12/1985): ficha do jogo no La Nación de 05/12/1985 (gols 24' P.P. Díaz, 65' e 72' Figueroa; 74' Cabrera); a matriz de resultados da Wikipédia em inglês (1985 Campeonato Nacional Primera División) dá o mesmo placar, e com os 4 jogos a tabela da chilehist fecha (CH-007)
 
 ### 1986
 
-- Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe no Everton 1-0 Rangers de 09/11/1986 (3-0 não muda vitórias, empates e derrotas), mas sem 3ª fonte fica o placar do ogol
+- Everton e Rangers: a tabela da chilehist dá ao Everton 2 gols a mais contra o Rangers (33-38 e 33-42); só cabe no Everton 1-0 Rangers de 09/11/1986, e a matriz de resultados da Wikipédia em inglês dá 3-0: o placar foi corrigido (CH-013, 23/12/2026; o La Nación de 10 e 11/11/1986 não traz a ficha legível)
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 305 jogos casados (edição 37068 do ogol, 307 jogos)
-- tabela publicada x jogos — chilehist:1376: Everton de Viña del Mar tabela [34, 6, 17, 11, 33, 38] jogos [34, 6, 17, 11, 31, 38] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1376: Rangers de Talca tabela [34, 6, 17, 11, 33, 42] jogos [34, 6, 17, 11, 33, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Everton de Viña del Mar x Rangers de Talca (1986-11-09): Everton 3-0 Rangers (09/11/1986): matriz de resultados da Wikipédia em inglês (1986 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
 - corrigido — Cobreloa x San Luis de Quillota (1987-01-25): Cobreloa 1-1 San Luis: adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)
 - corrigido — Rangers de Talca x Cobresal (1987-01-25): Rangers 0-0 Cobresal: adversários trocados no ogol na última rodada de 1986 (25/01/1987); com os jogos dos rounds 5/22 e 7/24, os que faltam são o returno do round 17 (Cobreloa x San Luis e Rangers x Cobresal), e a tabela da chilehist decide o placar (Cobreloa 53-28 e Cobresal 53-35 só fecham assim) (CH-014)
 
@@ -673,41 +679,37 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 240 jogos casados (edição 37067 do ogol, 240 jogos)
-- tabela publicada x jogos — chilehist:1404: Everton de Viña del Mar tabela [30, 9, 11, 10, 33, 32] jogos [30, 9, 11, 10, 32, 32] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — chilehist:1404: Everton de Viña del Mar tabela [30, 9, 11, 10, 33, 32] jogos [30, 9, 11, 10, 32, 32] — a matriz de resultados da Wikipédia em inglês traz os mesmos placares do ogol em todos os jogos do Everton: duas fontes de jogos contra a tabela; fica o placar do ogol
 
 ### 1988
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 239 jogos casados (edição 36433 do ogol, 240 jogos)
-- tabela publicada x jogos — chilehist:1428: Deportes Iquique tabela [30, 13, 8, 9, 46, 35] jogos [30, 13, 8, 9, 46, 34] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1428: Deportes Concepción tabela [30, 11, 7, 12, 30, 32] jogos [30, 11, 7, 12, 29, 32] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1428: Everton de Viña del Mar tabela [30, 10, 8, 12, 32, 39] jogos [30, 10, 8, 12, 31, 39] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1428: Unión Española tabela [30, 9, 8, 13, 34, 41] jogos [30, 9, 8, 13, 34, 40] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - corrigido — Naval de Talcahuano x O'Higgins (None): o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)
+- corrigido — Unión Española x Deportes Concepción (1988-12-30): Unión Española 3-1 Deportes Concepción (30/12/1988): La Nación de 31/12/1988 ("Hispanos ganaron 3 a 1 a Concepción", ficha com o gol de pênalti de Carlos Díaz aos 83') e matriz de resultados da Wikipédia em inglês (1988 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
+- corrigido — Deportes Iquique x Everton de Viña del Mar (1989-01-15): Deportes Iquique 4-2 Everton (15/01/1989): matriz de resultados da Wikipédia em inglês (1988 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
 
 ### 1989
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 240 jogos casados (edição 37066 do ogol, 240 jogos)
-- tabela publicada x jogos — chilehist:1452: Unión Española tabela [30, 9, 12, 9, 45, 45] jogos [30, 9, 12, 9, 44, 44] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1452: Fernández Vial tabela [30, 5, 13, 12, 31, 44] jogos [30, 5, 13, 12, 30, 43] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- corrigido — Unión Española x Fernández Vial (1989-11-11): Unión Española 2-2 Fernández Vial (11/11/1989): matriz de resultados da Wikipédia em inglês (1989 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
 
 ### 1990
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 240 jogos casados (edição 37065 do ogol, 240 jogos)
-- tabela publicada x jogos — chilehist:1476: O'Higgins tabela [30, 15, 4, 11, 52, 45] jogos [30, 16, 3, 11, 53, 45] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1476: Cobresal tabela [30, 9, 11, 10, 34, 38] jogos [30, 9, 10, 11, 34, 39] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - corrigido — Universidad Católica x Everton de Viña del Mar (1990-07-22): Universidad Católica 2-1 Everton: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
 - corrigido — Unión Española x Deportes La Serena (1990-09-29): Unión Española 1-1 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
 - corrigido — Huachipato x Palestino (1990-11-01): Huachipato 0-0 Palestino: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- corrigido — O'Higgins x Cobresal (1990-12-29): O'Higgins 0-0 Cobresal (29/12/1990): matriz de resultados da Wikipédia em inglês (1990 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013); o Transfermarkt não serve aqui (na 28ª rodada põe O'Higgins 1-0 Huachipato, o 3º jogo do par, e Universidad Católica 1-0 Cobresal)
 
 ### 1991
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 240 jogos casados (edição 37064 do ogol, 240 jogos)
-- tabela publicada x jogos — chilehist:1503: Colo Colo tabela [30, 18, 8, 4, 57, 25] jogos [30, 17, 8, 5, 56, 26] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1503: Fernández Vial tabela [30, 13, 6, 11, 28, 33] jogos [30, 14, 6, 10, 29, 32] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — chilehist:1503: Colo Colo tabela [30, 18, 8, 4, 57, 25] jogos [30, 17, 8, 5, 56, 26] — o ogol e o Transfermarkt dão Fernández Vial 1-0 Colo Colo (15/08/1991); a matriz da Wikipédia em inglês dá 0-1, que fecha a tabela: duas fontes contra duas e sem jornal da época (o arquivo do La Nación na arpa.udp.cl não tem 1991), fica o placar do ogol
+- tabela publicada x jogos — chilehist:1503: Fernández Vial tabela [30, 13, 6, 11, 28, 33] jogos [30, 14, 6, 10, 29, 32] — o ogol e o Transfermarkt dão Fernández Vial 1-0 Colo Colo (15/08/1991); a matriz da Wikipédia em inglês dá 0-1, que fecha a tabela: duas fontes contra duas e sem jornal da época (o arquivo do La Nación na arpa.udp.cl não tem 1991), fica o placar do ogol
 - corrigido — O'Higgins x Deportes Concepción (1991-11-28): O'Higgins 4-2 Deportes Concepción: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
 
 ### 1992
@@ -719,9 +721,9 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 240 jogos casados (edição 37063 do ogol, 240 jogos)
-- tabela publicada x jogos — chilehist:1563: Deportes La Serena tabela [30, 8, 11, 11, 23, 31] jogos [30, 8, 11, 11, 24, 32] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1563: Provincial Osorno tabela [30, 9, 8, 13, 23, 33] jogos [30, 9, 8, 13, 24, 34] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — chilehist:1563: Palestino tabela [30, 10, 6, 14, 28, 42] jogos [30, 10, 6, 14, 27, 41] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — chilehist:1563: Deportes La Serena tabela [30, 8, 11, 11, 23, 31] jogos [30, 8, 11, 11, 24, 32] — o Transfermarkt e a matriz de resultados da Wikipédia em inglês trazem os mesmos placares do ogol em todos os jogos do clube: três fontes de jogos contra a tabela; o erro é da tabela publicada
+- tabela publicada x jogos — chilehist:1563: Provincial Osorno tabela [30, 9, 8, 13, 23, 33] jogos [30, 9, 8, 13, 24, 34] — o Transfermarkt e a matriz de resultados da Wikipédia em inglês trazem os mesmos placares do ogol em todos os jogos do clube: três fontes de jogos contra a tabela; o erro é da tabela publicada
+- tabela publicada x jogos — chilehist:1563: Palestino tabela [30, 10, 6, 14, 28, 42] jogos [30, 10, 6, 14, 27, 41] — o Transfermarkt e a matriz de resultados da Wikipédia em inglês trazem os mesmos placares do ogol em todos os jogos do clube: três fontes de jogos contra a tabela; o erro é da tabela publicada
 - corrigido — Everton de Viña del Mar x Unión Española (1993-11-13): Everton 2-1 Unión Española: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
 
 ### 1994
@@ -734,7 +736,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 - a RSSSF só traz a tabela final: os jogos vêm do calendário do ogol
 - ogol: 240 jogos casados (edição 36405 do ogol, 240 jogos)
-- corrigido — Palestino x Deportes La Serena (1995-06-11): Palestino 2-0 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)
+- corrigido — Palestino x Deportes La Serena (1995-06-11): Palestino 2-0 La Serena: o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013); a data fica 11/06/1995 (ogol e Wikipédia em espanhol; o Transfermarkt dá 10/06)
 
 ### 1996
 

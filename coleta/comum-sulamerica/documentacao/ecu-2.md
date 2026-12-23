@@ -366,7 +366,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ecu-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 14)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
 
 - **1971:** 4 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); única fonte com os jogos.
 - **1982 1ª etapa:** 3 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); única fonte com os jogos.
@@ -375,6 +375,7 @@ Registradas em `coleta/ecu-2/explicacoes.py`; cada uma também aparece no relat�
 - **2002:** Universidad Católica e Deportivo Saquisilí: a página tem 37 e 35 jogos (a tabela, 36 e 36): um jogo atribuído ao clube errado na página; Técnico Universitario e UD Juvenil: um resultado diferente da tabela.
 - **2005 Clausura:** Delfín e Santa Rita: um resultado (vitória x empate) diferente entre os jogos e a tabela da página.
 - **2009:** a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); o Atlético Audaz tem "237" gols sofridos na tabela da 2ª etapa (erro de digitação de 27). A tabela da RSSSF fecha com os jogos.
+- **2009:** Deportivo Azogues 0-0 Imbabura (28/06/2009, rodada 18, ECU2-005): fica o 0-0 da RSSSF. A lista da Fecha 18 da Wikipédia em espanhol dá 2-0, mas a matriz de resultados da mesma página dá 0-0, e as duas tabelas publicadas da primeira etapa (RSSSF e Wikipédia em espanhol: Deportivo Azogues 18 8-3-7 26-21; Imbabura 18 7-6-5 23-22) só fecham com o 0-0 (com 2-0 seriam 9-2-7 28-21 e 7-5-6 23-24). Conferido 23/12/2026; jornal da época não achado.
 - **2012:** Espoli, na tabela da 2ª etapa: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); a outra tabela da página fecha.
 - **2013:** UT Cotopaxi x Espoli (um resultado invertido) e Grecia (1 gol): a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado).
 - **2014:** Aucas e UT Cotopaxi, na tabela da 2ª etapa: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol ou um resultado); a outra tabela da página fecha.

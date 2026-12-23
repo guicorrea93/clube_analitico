@@ -113,7 +113,7 @@ def preparar(e: Edicao) -> dict:
                        f"placar ({jg['j'].nota or 'nota da página'})")
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
     pares = Counter((jg["m"], jg["v"]) for jg in jogos)
-    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1]:
+    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and not jg["j"].texto.startswith("wiki-")]:
         texto = linhas_pag(jg["j"].texto.split(":")[0])[int(jg["j"].texto.split(":")[1])].rstrip()
         if texto.endswith(".") and not re.search(r"\]\s*\.$", texto):
             jogos.remove(jg)
@@ -128,10 +128,12 @@ def preparar(e: Edicao) -> dict:
                 sem_nome.add(r["nome"])
             linhas.append({**r, "clube": c})
         # tabela de critério de desempate (só os jogos entre os empatados e os primeiros): não é classificação
-        acima = " ".join(linhas_pag(e.trechos[0][0])[max(0, t.linha - 7):t.linha])
+        # (ARG2-013: 2026 só com a Wikipédia, sem página da RSSSF)
+        fonte = e.trechos[0][0] if e.trechos else f"wiki-es_{e.wiki}"
+        acima = " ".join(linhas_pag(fonte)[max(0, t.linha - 7):t.linha]) if e.trechos else ""
         desempate = bool(re.search(r"won more points|points won|Article \d|against the team|top (three|five|two)|first (three|five) teams|"
                                    r"teams with (they )?tied|goal average in the accum", acima, re.I))
-        tabelas.append({"t": t, "linhas": linhas, "fonte": e.trechos[0][0], "desempate": desempate})
+        tabelas.append({"t": t, "linhas": linhas, "fonte": fonte, "desempate": desempate})
     # zonas sem marca nos jogos (a página lista as rodadas juntas): o grupo sai da tabela de cada zona
     zonas: dict[str, set] = {}
     for tb in tabelas:

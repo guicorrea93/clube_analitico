@@ -37,12 +37,28 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str | None, str]] = {   # troca
     ("arg2024", 2318): ("CSyD Madryn", None, "linha repetida: Madryn 0-0 San Miguel é um jogo só (ARG2-008)"),
     ("arg2024", 2321): ("CA All Boys", None, "linha repetida: All Boys 1-1 Colón é um jogo só (ARG2-008)"),
 }
+_ARG2_012 = ("{j}, como diz a Wikipédia em espanhol (a página da RSSSF dá {r}): só assim a tabela publicada da página fecha "
+             "com os jogos ({c}) (ARG2-012)")
 CORRIGE: dict[tuple[str, str], dict] = {
     ("2016/17", "arg2017:1985"): {"esp": "awd", "motivo": "abandonado aos 78' com 0-0; o tribunal deu 0-1 contra o Paraná e "
                                                           "0-0 para o All Boys (nota da página): a tabela conta derrota para "
                                                           "um e empate para o outro"},
     ("2018/19", "arg2019:1447"): {"esp": "", "motivo": "Sarmiento 2-0 Arsenal suspenso aos 81' com 1-0 e completado em 14/11 "
                                                        "(os 9 minutos restantes): vale o 2-0, que a tabela conta"},
+    # ARG2-012 (23/12/2026): placares da Wikipédia em espanhol que a tabela publicada da página confirma: com o placar da
+    # RSSSF a linha dos dois clubes não fecha; com o da es, fecha (e nenhuma outra troca da amostra faz o mesmo)
+    ("1938", "arg2-38:62"): {"gm": 2, "gv": 7, "motivo": _ARG2_012.format(j="Sportivo Acassuso 2-7 Argentino de Quilmes",
+                                                                           r="0-6", c="Acassuso 67-69 e Argentino de Quilmes 89-50")},
+    ("1938", "arg2-38:259"): {"gm": 6, "gv": 1, "motivo": _ARG2_012.format(j="All Boys 6-1 Temperley", r="6-0",
+                                                                            c="All Boys 75-50 e Temperley 65-77")},
+    ("1955", "arg2-55:336"): {"gm": 3, "gv": 1, "motivo": _ARG2_012.format(j="Almagro 3-1 Temperley", r="3-0",
+                                                                            c="Almagro 61-86 e Temperley 71-77")},
+    ("1955", "arg2-55:344"): {"gm": 0, "gv": 3, "motivo": _ARG2_012.format(j="Colón 0-3 Sarmiento", r="0-2",
+                                                                            c="Sarmiento 56-49; o Colón (59-63) só fecha com esta "
+                                                                              "troca e a de El Porvenir 2-0 Colón juntas")},
+    ("1955", "arg2-55:529"): {"gm": 2, "gv": 0, "motivo": _ARG2_012.format(j="El Porvenir 2-0 Colón", r="3-0",
+                                                                            c="El Porvenir 71-47; o Colón (59-63) só fecha com esta "
+                                                                              "troca e a de Colón 0-3 Sarmiento juntas")},
 }
 EXTRAS: dict[str, list[dict]] = {}
 EXPLICACOES: dict[str, list[str]] = {
@@ -50,3 +66,47 @@ EXPLICACOES: dict[str, list[str]] = {
                 "de 0-0 ao All Boys. O pacote guarda o jogo como 0-1 (awd); a tabela publicada dá ao All Boys um empate, e não "
                 "uma vitória, desse jogo (1 linha de diferença que fica)."],
 }
+
+# ARG2-012 (23/12/2026): os outros placares da amostra em que a Wikipédia em espanhol diverge da RSSSF. A 3ª fonte usada foi
+# a tabela publicada da página (a es cita a RSSSF em parte, então não decide sozinha; jornais e BDFA não foram procurados jogo a
+# jogo): troca só o que faz a tabela fechar; o resto fica com a RSSSF.
+_FICA = "placar da RSSSF fica (ARG2-012): "
+for _t, _txt in (
+    ("1938", "Quilmes 1-1 Argentino de Quilmes (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela "
+             "publicada; com o da es, não"),
+    ("1945", "All Boys 1-5 Argentinos Juniors (es: 0-4) e Central Córdoba (Rosario) 5-1 Los Andes (es: 3-1): com os placares da "
+             "RSSSF as linhas dos quatro clubes fecham com a tabela publicada; com os da es, não"),
+    ("1955", "Central Córdoba (Rosario) 2-1 Argentino de Quilmes (es: 2-2), Sarmiento 1-4 Nueva Chicago (es: 0-3), Sarmiento "
+             "2-1 Banfield (es: 2-3), Unión 1-0 Nueva Chicago (es: 2-1), Sarmiento 1-1 Argentino de Quilmes (es: 2-0), Unión 7-0 "
+             "Dock Sud (es: 6-0) e Talleres (RE) 3-2 Dock Sud (es: 4-2): nenhuma destas trocas, sozinha ou junto com as outras, "
+             "faz a tabela publicada fechar melhor (sobra 1 gol de diferença em Unión, Talleres, Central Córdoba, Argentino de "
+             "Quilmes e Banfield); Temperley x Banfield (2-2 em campo) e Nueva Chicago x Argentinos Juniors (1-1 em campo) "
+             "ficam com a decisão do tribunal, que a es não mostra"),
+    ("1965", "Sarmiento 1-4 Deportivo Morón (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela "
+             "publicada; com o da es, não. As 68 datas diferentes de 1965 (rodadas inteiras com 1 semana a mais na es) ficam "
+             "com a RSSSF: não há 3ª fonte"),
+    ("1970", "San Telmo 4-2 Defensores de Belgrano (es: 4-3), Deportivo Morón 1-0 Excursionistas (es: 2-0), Defensores de "
+             "Belgrano 3-1 Liniers (es: 5-2) e Deportivo Español 0-0 Comunicaciones (es: 2-2): com os placares da RSSSF a "
+             "tabela da 1ª fase fecha (menos 1 gol do Defensores, que a outra tabela da página confirma); com os da es, não"),
+    ("1975", "Tigre 3-1 Lanús (es: 2-1) e Sarmiento 4-3 Dock Sud (es: 3-0): com os placares da RSSSF as linhas fecham com a "
+             "tabela publicada; com os da es, não. Nueva Chicago x Flandria (2-0 em campo), Central Córdoba (Rosario) x Dock Sud "
+             "e San Telmo x Sarmiento (W.O.; a es dá 2-1 e 3-1) ficam com a decisão da página"),
+    ("1985", "Talleres (RE) x Deportivo Italiano (1-0 na es): fica a decisão do tribunal da página"),
+    ("1990/91", "Almirante Brown 3-1 Deportivo Morón (es: 3-0): com o placar da RSSSF a tabela publicada fecha; com o da es, não"),
+    ("2015", "Sportivo Belgrano 2-1 Gimnasia de Jujuy (es: 3-0; a ESPN também dá 2-1): com o placar da RSSSF a tabela publicada "
+             "fecha; com o da es, não"),
+):
+    EXPLICACOES.setdefault(_t, []).append(_FICA + _txt)
+
+# ARG2-013 (23/12/2026): Primera Nacional 2026 pela Wikipédia em espanhol (D-30; a página arg2026 da RSSSF, atualizada em
+# 16/12/2026, ainda não tem a 2ª divisão)
+EXPLICACOES["2026"] = [
+    "jogos e tabelas das zonas pela Wikipédia em espanhol (\"Campeonato de Primera Nacional 2026\", baixada em 23/12/2026 para "
+    "data/coleta/arg-2/wikipedia/es_2026.txt): 670 jogos (648 das zonas, com 36 interzonais, a final do título e 21 do "
+    "reducido); as tabelas das duas zonas fecham com os jogos (ARG2-013)",
+    "segunda fonte: a ESPN (liga arg.2, 670 jogos): 668 casados com o mesmo placar e a mesma data; os outros 2 (Güemes 1-3 "
+    "Tristán Suárez, 03/08, e Deportivo Madryn 3-1 Deportivo Maipú, 14/11, reducido) estão na ESPN com o mesmo placar e a "
+    "situação \"abandonado\"/\"suspenso\"; o placar valeu (a tabela da Zona B fecha com ele e o Madryn seguiu no reducido)",
+    "rebaixados (4) pela legenda das tabelas da Wikipédia: Acassuso e San Miguel (Zona A), Nueva Chicago e Güemes (Zona B)",
+    "conferir com a RSSSF quando ela publicar a temporada (D-30)",
+]

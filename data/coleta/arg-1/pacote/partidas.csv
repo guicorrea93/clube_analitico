@@ -23736,7 +23736,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-metropolitano-0262,1977 Metropolitano,Fase única,,24,1977-08-21,,Gimnasia La Plata,Unión,2,1,,,,,,,RSSSF,rsssf:arg77:725,,
 1977-metropolitano-0263,1977 Metropolitano,Fase única,,24,1977-08-21,,Temperley,River Plate,1,0,,,,,,,RSSSF,rsssf:arg77:727,,
 1977-metropolitano-0264,1977 Metropolitano,Fase única,,24,1977-08-21,,Ferro Carril Oeste,San Lorenzo,1,2,,,,,,,RSSSF,rsssf:arg77:729,,
-1977-metropolitano-0265,1977 Metropolitano,Fase única,,24,1977-08-21,,Boca Juniors,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg77:731,,
+1977-metropolitano-0265,1977 Metropolitano,Fase única,,24,1977-08-19,,Boca Juniors,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg77:731,,
 1977-metropolitano-0266,1977 Metropolitano,Fase única,,24,1977-08-21,,Huracán,Banfield,0,1,,,,,,,RSSSF,rsssf:arg77:733,,
 1977-metropolitano-0267,1977 Metropolitano,Fase única,,24,1977-08-21,,Colón,Estudiantes,4,0,,,,,,,RSSSF,rsssf:arg77:735,,
 1977-metropolitano-0268,1977 Metropolitano,Fase única,,24,1977-08-21,,All Boys,Lanús,2,1,,,,,,,RSSSF,rsssf:arg77:737,,
@@ -29883,7 +29883,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0266,1989/90,Fase única,,27,1990-03-18,,Ferro Carril Oeste,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg90:479 ogol:1715108,,
 1989-90-0267,1989/90,Fase única,,27,1990-03-18,,Independiente,Platense,1,2,,,,,,,RSSSF,rsssf:arg90:480 ogol:1715109,,
 1989-90-0268,1989/90,Fase única,,27,1990-03-18,,Estudiantes,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg90:481 ogol:1715107,,
-1989-90-0269,1989/90,Fase única,,27,1990-03-18,,Deportivo Mandiyú,Boca Juniors,2,2,,,,Estádio do Huracán de Corrientes,,,RSSSF,rsssf:arg90:482 ogol:1715111,,at Huracán Corrientes
+1989-90-0269,1989/90,Fase única,,27,1990-03-25,,Deportivo Mandiyú,Boca Juniors,2,2,,,,Estádio do Huracán de Corrientes,,,RSSSF,rsssf:arg90:482 ogol:1715111,,at Huracán Corrientes
 1989-90-0270,1989/90,Fase única,,27,1990-03-18,,Unión,Newell's Old Boys,3,0,,,,,,,RSSSF,rsssf:arg90:483 ogol:1715114,,
 1989-90-0271,1989/90,Fase única,,28,1990-03-21,,Boca Juniors,Unión,0,1,,,,,,,RSSSF,rsssf:arg90:488 ogol:1715117,,
 1989-90-0272,1989/90,Fase única,,28,1990-03-21,,Argentinos Juniors,Deportivo Mandiyú,1,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg90:489 ogol:1715116,,at Atlanta

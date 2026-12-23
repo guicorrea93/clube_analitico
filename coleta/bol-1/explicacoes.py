@@ -56,3 +56,68 @@ EXPLICACOES: dict[str, list[str]] = {
     "1953": ["os jogos vêm da Wikipédia em espanhol e a tabela é da RSSSF: os gols do Ferroviario diferem (a Wikipédia tem "
              "um placar diferente num jogo dele)"],
 }
+
+
+# BOL1-013 (23/12/2026): os 60 jogos ligados à ESPN com placar diferente do da RSSSF. Em todos, a tabela publicada da fase
+# fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; de 2007 a 2011/12, a Wikipédia em espanhol
+# (páginas "Primera División de Bolivia <ano>") também dá o placar da RSSSF em todos.
+def _espn(jogos: str, es: str) -> str:
+    return (f"placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): {jogos}. Fica a RSSSF: a tabela publicada da fase "
+            f"fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; {es}")
+
+
+_ES = "a Wikipédia em espanhol ({}) também dá o placar da RSSSF"
+_SEM_ES = "a Wikipédia em espanhol não tem página da temporada com os jogos"
+_NAO_ES = "Wikipédia em espanhol não consultada (a tabela basta)"
+EXPLICACOES.update({
+    "2006 Apertura": [_espn("Blooming 4-0 Destroyers (12/03/2006; ESPN 3-0); La Paz FC 2-1 Blooming (17/05/2006; ESPN 1-1)",
+                            _SEM_ES)],
+    "2007 Clausura": [_espn("Real Mamoré 3-2 San José (28/10/2007; ESPN 3-1)", _ES.format("Primera División de Bolivia 2007"))],
+    "2008 Apertura": [_espn("Real Potosí 1-2 La Paz FC (09/03/2008; ESPN 1-3); San José 2-1 Universitario de Sucre (29/03/2008; "
+                            "ESPN 1-1); Real Potosí 2-2 Aurora (01/05/2008; ESPN 0-0); San José 2-1 Oriente Petrolero (10/05/2008; "
+                            "ESPN 0-1); Jorge Wilstermann 2-2 La Paz FC (10/05/2008; ESPN 0-0)",
+                            _ES.format("Primera División de Bolivia 2008"))],
+    "2009 Apertura": [_espn("Blooming 3-5 La Paz FC (15/02/2009; ESPN 2-5); Aurora 4-1 San José (08/03/2009; ESPN 3-1)",
+                            _ES.format("Primera División de Bolivia 2009") + "; a página \"Torneo Apertura 2009 (Bolivia)\" da "
+                            "mesma Wikipédia dá os placares da ESPN; a tabela dessa página é parcial (Aurora com 20 jogos, "
+                            "La Paz FC 10-4-8) e não decide: o Blooming (23-32) fecha com o 2-5, o San José (53-35) com o 4-1")],
+    "2010 Apertura": [_espn("The Strongest 2-1 Aurora (07/03/2010; ESPN 3-1); Real Mamoré 1-2 Oriente Petrolero (07/03/2010; "
+                            "ESPN 1-3); Oriente Petrolero 3-1 Jorge Wilstermann (31/03/2010; ESPN 3-0); Guabirá 1-2 Real Mamoré "
+                            "(25/04/2010; ESPN 1-3); Universitario de Sucre 4-1 Guabirá (02/05/2010; ESPN 3-1)",
+                            _ES.format("Primera División de Bolivia 2010"))],
+    "2010 Clausura": [_espn("Aurora 2-1 Universitario de Sucre (12/09/2010; ESPN 2-0); San José 2-1 Universitario de Sucre "
+                            "(03/10/2010; ESPN 0-0); Aurora 2-1 The Strongest (03/10/2010; ESPN 1-1); Real Potosí 1-3 San José "
+                            "(03/11/2010; ESPN 2-3); The Strongest 1-0 Guabirá (14/11/2010; ESPN 2-0); Real Potosí 2-3 The "
+                            "Strongest (21/11/2010; ESPN 1-3)", _ES.format("Primera División de Bolivia 2010"))],
+    "2011/12 Adecuación": [_espn("San José 2-1 Universitario de Sucre (23/01/2011; ESPN 2-0); Real Mamoré 1-2 Real Potosí "
+                                 "(30/01/2011; ESPN 0-2); Aurora 3-1 Nacional Potosí (06/02/2011; ESPN 2-1); Real Mamoré 1-1 "
+                                 "Aurora (24/02/2011; ESPN 0-0); The Strongest 1-0 Nacional Potosí (09/04/2011; ESPN 0-0); "
+                                 "Blooming 4-1 Universitario de Sucre (10/04/2011; ESPN 0-0); Oriente Petrolero 2-0 Aurora "
+                                 "(08/05/2011; ESPN 1-0); Aurora 3-0 Real Mamoré (12/05/2011; ESPN 2-0); Oriente Petrolero 3-1 "
+                                 "Real Mamoré (29/05/2011; ESPN 4-1); San José 5-0 Guabirá (29/05/2011; ESPN 4-0)",
+                                 _ES.format("Primera División de Bolivia 2011-12"))],
+    "2011/12 Apertura": [_espn("Real Mamoré 1-4 Oriente Petrolero (28/08/2011; ESPN 0-4); Bolívar 3-1 The Strongest "
+                               "(29/10/2011; ESPN 5-1)", _ES.format("Primera División de Bolivia 2011-12"))],
+    "2011/12 Clausura": [_espn("Nacional Potosí 1-0 The Strongest (29/01/2012; ESPN 2-0); San José 1-0 Real Potosí (05/02/2012; "
+                               "ESPN 2-0); San José 3-0 Real Mamoré (08/03/2012; ESPN 3-1); San José 2-2 Oriente Petrolero "
+                               "(18/03/2012; ESPN 0-0); Oriente Petrolero 4-0 La Paz FC (11/04/2012; ESPN 3-0); La Paz FC 1-3 The "
+                               "Strongest (15/04/2012; ESPN 1-4); Universitario de Sucre 3-0 Bolívar (10/05/2012; ESPN 1-0); "
+                               "Guabirá 0-2 Universitario de Sucre (13/05/2012; ESPN 0-1)",
+                               _ES.format("Primera División de Bolivia 2011-12"))],
+    "2013/14 Apertura": [_espn("Real Potosí 4-1 Aurora (24/11/2013; ESPN 3-1)", _NAO_ES)],
+    "2013/14 Clausura": [_espn("Oriente Petrolero 0-1 Universitario de Sucre (31/01/2014; ESPN 0-0); The Strongest 1-0 Nacional "
+                               "Potosí (22/01/2014; ESPN 0-0); The Strongest 1-1 Sport Boys Warnes (04/04/2014; ESPN 0-0)", _NAO_ES)],
+    "2014/15 Apertura": [_espn("San José 1-0 Nacional Potosí (17/09/2014; ESPN 0-0); Universitario de Pando 1-2 San José "
+                               "(21/09/2014; ESPN 0-0); Sport Boys Warnes 5-0 Bolívar (21/09/2014; ESPN 0-0); Real Potosí 1-0 Jorge "
+                               "Wilstermann (21/09/2014; ESPN 0-0)", _NAO_ES)],
+    "2014/15 Clausura": [_espn("The Strongest 1-0 San José (13/02/2015; ESPN 0-1); Jorge Wilstermann 2-0 Real Potosí (04/04/2015; "
+                               "ESPN 0-0); Bolívar 3-0 Universitario de Sucre (11/04/2015; ESPN 2-0)", _NAO_ES)],
+    "2015/16 Clausura": [_espn("Universitario de Sucre 2-1 Oriente Petrolero (10/04/2016; ESPN 2-0); The Strongest 2-1 Nacional "
+                               "Potosí (28/04/2016; ESPN 2-2)", _NAO_ES)],
+    "2016/17 Clausura": [_espn("Jorge Wilstermann 1-0 San José (27/08/2017; ESPN 0-0); Universitario de Sucre 2-0 Sport Boys "
+                               "Warnes (11/11/2017; ESPN 0-0)", _NAO_ES)],
+    "2018 Clausura": [_espn("The Strongest 4-2 San José (22/07/2018; ESPN 3-3)", _NAO_ES)],
+    "2022 Clausura": [_espn("Real Tomayapo 0-3 Always Ready (05/10/2022; ESPN 0-0)", _NAO_ES)],
+    "2023": [_espn("Bolívar 3-1 Royal Pari (11/02/2023; ESPN 3-0)", _NAO_ES)],
+    "2024": [_espn("Universitario de Vinto 2-1 Always Ready (06/04/2024; ESPN 1-1)", _NAO_ES)],
+})
