@@ -2476,3 +2476,25 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Ruanda (RWA).
+
+## Recado de fim de coleta — zim-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `zim-1` (Campeonato Zimbabuense), 62 edições de 1962 a 2026, todas com campeão (18 da era da Rodésia, de 1962 a 1979, e 44 desde 1980); 6.611 jogos (todos da RSSSF; 41 decididos fora de campo, 8 não jogados, 6 abandonados, 1 só com o vencedor, 1 empate sem placar); 14.560 gols, 2.890 com autor; 0 cartões; 114 clubes, todos novos; artilheiros em 6 anos (os de duas fontes, como no COD1-009). Fontes: RSSSF (lista de campeões, sem vice; as páginas de temporada de 1962 a 2026: até 1998/99 só o campeão, o topo da tabela, a tabela final ou poucos jogos; 2000 e 2001 com parte dos jogos; a temporada inteira de 2002 em diante), ogol (Liga do Zimbabué: os jogos de 2008 a 2019 e de 2023 a 2026, para conferir; 4.296 casados), Wikipédia (a lista de campeões e vices do artigo en "List of Zimbabwean football champions", a de artilheiros do artigo da liga, artigos de temporada de 2012 em diante como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Zimbábue (zim-1): 62 edições, 6.611 jogos`).
+3. **Teste de carga:** `zim-1: 62 edições, 6611 jogos, 114 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `zim-1`; **país novo: ZIM (Zimbábue, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil, menos 1998/99 (agosto de 1998 a maio de 1999) e 2021/22 (novembro de 2021 a novembro de 2022); não há edição de 2020 (não disputado, pela Covid-19); a de 2000 tem o título "1999/2000" na página da RSSSF;
+   - **era da Rodésia** (1962 a 1979) no mesmo campeonato, como a RSSSF e a Wikipédia contam os títulos;
+   - **2 pontos por vitória até 1993**, 3 de 1994 em diante;
+   - **1962, 1966, 1973 e 1979**: só a final (ou o playoff, 1966) entre os campeões das zonas ou das ligas; em 1973 também a tabela da Castle League, e o vice é o Highlanders, finalista;
+   - **24 edições sem jogos** (14 só com o campeão, 1963 com o campeão e o vice, 3 só com a tabela final e 7 com a classificação incompleta da página, de 1984 a 1990) e **12 com "jogos incompletos"** (1973, 1976, 1980, 1983, 1991, 1994 a 1998/99, 2000 e 2001);
+   - **1990**: CAPS United e Dynamos empatados em 2º na página (os dois na posição 2).
+5. **Decisões tomadas:** escopo e as decisões do Guilherme (23/12, opção A em todas); pela mesma regra, fora os play-offs de acesso e o Madison Trophy 1999; identidade pelas notas das páginas ("renamed", "aka", "formerly known as", "later renamed"): Black Aces = Chibuku = Blue Line Aces, Arcadia United = Karls United, Mhangura = Mangula, Ziscosteel = Risco, Hwange = Wankie, Buymore = CAPS FC, Eiffel Flats = Eiffel Wildcats, Chiredzi FC = Hippo Valley, FC Platinum = Mimosa, Blue Rangers = Blue Ribbon, Gweru United = Gwelo United; separados o State House Tornados e o Tornadoes de 1988, o Wankie United de 1976 e o Hwange, e as franquias vendidas (Blackpool x Motor Action, Tanganda x Mutare United, Grain Tigers x Arcadia United, Eastern Lions x Bantu Rovers); nomes com a cidade por colisão ou nome genérico (Highlanders de Bulawayo, AmaZulu de Bulawayo, Dynamos de Harare, Black Aces de Harare, Blackpool de Harare, Black Mambas de Harare, Gunners de Harare, Shooting Stars de Harare, Eagles de Chitungwiza, Buffaloes de Mutare, Highway de Mutare, St Pauls de Musami) ou o país, sem cidade nas fontes (Bata, Happy Valley, Rio Tinto e Tornadoes "(Zimbábue)"); 2002 com o 2-0 dado ao Sporting Lions, como a tabela conta. Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1962 a 1997 (só a final em 1962, 1966, 1973 e 1979; quase nada no resto), a maior parte dos de 1998/99 (77 de 240), parte dos de 2000 (296 de 380) e de 2001 (180 de 240); as tabelas de 1962 a 1970, 1972, 1974, 1975, 1977, 1978, 1981 e 1982; a cidade de alguns clubes antigos (Metal Box, Rio Tinto, Mashonaland United, Tornadoes, Rufaro Rovers, Mutanga, Sakubva) e de alguns recentes (Yadah Stars, Manica Diamonds, Cranborne Bullets, Arenel Movers, Agama FC, FC Hunters); fonte que resolveria: o arquivo da ZIFA ou da PSL, ou o The Herald e o Chronicle; a maior parte dos autores dos gols e os cartões.
+7. **Onde a revisão deve olhar primeiro:** 1966 (St Pauls x Dynamos nas Wikipédias fr e pt); 1973 (o vice finalista e a tabela da Castle League); 1981 (a Wikipédia dá o Rio Tinto vice, sem 2ª fonte); 1983 a 1990 (as classificações incompletas); 2002 (o jogo dado ao Sporting Lions); a identidade do Black Aces com o Chibuku, do Eiffel Wildcats com o Eiffel Flats, do Buymore com o CAPS FC e do Black Rhinos de Mutare e de Harare; o ogol de 2008 (o Eastern Lions como "Bantu Rovers") e os 4 mandos invertidos (2009 e 2015).
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Zimbábue (ZIM).

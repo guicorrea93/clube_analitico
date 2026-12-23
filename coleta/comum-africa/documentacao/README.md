@@ -42,7 +42,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | f670e0d5 | 0 | [eqg-1](eqg-1.md) |
 | Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | f47535e8 | 0 | [mad-1](mad-1.md) |
 | Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | 9530c322 | 0 | [gnb-1](gnb-1.md) |
-| Campeonato Ruandês | 47 (1969–2025/26) | 22 | 4239 | 615 | 0 | 46 | 20 / 0 | não | — | 0 | [rwa-1](rwa-1.md) |
+| Campeonato Ruandês | 47 (1969–2025/26) | 22 | 4239 | 615 | 0 | 46 | 20 / 0 | não | eba6122d | 0 | [rwa-1](rwa-1.md) |
+| Campeonato Zimbabuense | 62 (1962–2026) | 24 | 6611 | 2890 | 0 | 114 | 23 / 0 | não | — | 0 | [zim-1](zim-1.md) |
 
 ## Pendências de todas as competições
 
@@ -239,6 +240,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **rwa-1:** 2 pontos por vitória até 1993 (só a tabela de 1980 confirma) e 3 de 1994/95 em diante. 2005: a soma dos jogos fecha com a tabela "based on known results" menos um gol contra do Kigali City, do Renaissance e do Mukungwa. A Wikipédia en dá o Al-Hilal campeão em 2025/26 e põe o Kiyovu em 1968, 1970 e 1973; o fr, o pt e o ogol dão 1989/90 não disputado.
 - **rwa-1:** Artilheiros com duas fontes em 6 anos (COD1-009; 2001 e 2008/09 ficam de fora: a RSSSF é a contagem do meio da temporada); autores dos gols só de 2006/07 a 2010/11 e em algumas rodadas de 2018/19, 2022/23 e 2023/24; cartões, nenhum.
 - **rwa-1:** Identidade a conferir: Gicumbi FC = Zèbres de Byumba; Muhazi United = Rwamagana City; Umurabyo = Nyamata (o Bugesera de 2006; o Bugesera FC de 2015/16 separado); Gorilla FC = SEC Academy; Mukungwa FC = o "Muhungwa" da lista. Separados: Panthères Noires x APR, Les Citadins x Kigali City FC x AS Kigali, Mukungwa x Musanze, Flash FC x AS Muhanga. O ogol chama o Muhazi United de "Rwamagana City FC" em 2023/24 e 2024/25, tem datas erradas em 2017/18 e 2018/19 e troca o mando em 1 jogo de 2014/15.
+- **zim-1:** 1962 a 1998/99 pela página de cada temporada da RSSSF: só o campeão em 14 anos (1964, 1965, 1967 a 1970, 1972, 1974, 1975, 1977, 1978, 1981, 1982; 1963 com o vice), só a tabela final em 1971, 1992 e 1993, só o topo da tabela de 1984 a 1990 e em 1983, a tabela final e poucos jogos em 1976, 1980 e de 1994 a 1998/99; 2000 e 2001 com parte dos jogos (296 de 380 e 180 de 240). Fonte que resolveria: o arquivo da ZIFA ou da PSL, ou o The Herald e o Chronicle.
+- **zim-1:** Decisões do Guilherme (23/12, opção A em todas): a era da Rodésia (1962 a 1979) entra; 2026 entra; em 1962, 1966, 1973 e 1979 só a final ou o playoff entre os campeões das zonas ou das ligas (1973 também com a tabela da Castle League; o vice é o Highlanders, finalista); os topos das zonas de 1966 só na observação; o Chibuku e o Black Aces são o mesmo clube e o State House Tornados é outro; 1966 com o St Pauls (as Wikipédias fr e pt dão o Dynamos); fora 2020, a liga de 1961, o Madison Trophy 1999 e a Transitional Competition 1999/2000.
+- **zim-1:** Tabelas conferidas com a soma dos jogos em 23 anos (2002 a 2026), todas fechando; em 2002, o 2-0 dado ao Sporting Lions entrou pela tabela (o "abd" virava derrota para os dois). 2002, 2003 e 2006 a 2008 estão completos (a pesquisa os dava como parciais).
+- **zim-1:** Artilheiros com duas fontes em 6 anos (1996, 2000, 2003, 2004, 2005 e 2007; COD1-009): a RSSSF não dá o artilheiro nos outros; a Wikipédia en chama a de 2000 de "1999–2000" e dá em "2000" o Thomas Makwasha, que fica de fora. Autores dos gols em 2.890 de 14.560 gols (sobretudo de 2002 a 2010); cartões, nenhum.
+- **zim-1:** Identidade a conferir: Black Aces = Chibuku = Blue Line Aces; Arcadia United = Karls United; Mhangura = Mangula; Ziscosteel = Risco; Hwange = Wankie (o Wankie United de 1976 separado); Buymore = CAPS FC; Eiffel Flats = Eiffel Wildcats; Chiredzi FC = Hippo Valley; Gweru United = Gwelo United; Black Rhinos de Mutare e de Harare juntos; franquias vendidas separadas (Blackpool x Motor Action, Tanganda x Mutare United, Grain Tigers x Arcadia United, Eastern Lions x Bantu Rovers); State House Tornados x Tornadoes de 1988. O ogol chama o Eastern Lions de 2008 de "Bantu Rovers" e troca o mando em 4 jogos (2009 e 2015).
 
 ## Próximas competições
 

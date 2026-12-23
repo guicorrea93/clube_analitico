@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -738,6 +738,31 @@ PENDENCIAS: dict[str, list[str]] = {
         "da lista. Separados: Panthères Noires x APR, Les Citadins x Kigali City FC x AS Kigali, Mukungwa x Musanze, "
         "Flash FC x AS Muhanga. O ogol chama o Muhazi United de \"Rwamagana City FC\" em 2023/24 e 2024/25, tem datas "
         "erradas em 2017/18 e 2018/19 e troca o mando em 1 jogo de 2014/15.",
+    ],
+    "zim-1": [
+        "1962 a 1998/99 pela página de cada temporada da RSSSF: só o campeão em 14 anos (1964, 1965, 1967 a 1970, "
+        "1972, 1974, 1975, 1977, 1978, 1981, 1982; 1963 com o vice), só a tabela final em 1971, 1992 e 1993, só o "
+        "topo da tabela de 1984 a 1990 e em 1983, a tabela final e poucos jogos em 1976, 1980 e de 1994 a 1998/99; "
+        "2000 e 2001 com parte dos jogos (296 de 380 e 180 de 240). Fonte que resolveria: o arquivo da ZIFA ou da "
+        "PSL, ou o The Herald e o Chronicle.",
+        "Decisões do Guilherme (23/12, opção A em todas): a era da Rodésia (1962 a 1979) entra; 2026 entra; em 1962, "
+        "1966, 1973 e 1979 só a final ou o playoff entre os campeões das zonas ou das ligas (1973 também com a tabela"
+        " da Castle League; o vice é o Highlanders, finalista); os topos das zonas de 1966 só na observação; o "
+        "Chibuku e o Black Aces são o mesmo clube e o State House Tornados é outro; 1966 com o St Pauls (as "
+        "Wikipédias fr e pt dão o Dynamos); fora 2020, a liga de 1961, o Madison Trophy 1999 e a Transitional "
+        "Competition 1999/2000.",
+        "Tabelas conferidas com a soma dos jogos em 23 anos (2002 a 2026), todas fechando; em 2002, o 2-0 dado ao "
+        "Sporting Lions entrou pela tabela (o \"abd\" virava derrota para os dois). 2002, 2003 e 2006 a 2008 estão "
+        "completos (a pesquisa os dava como parciais).",
+        "Artilheiros com duas fontes em 6 anos (1996, 2000, 2003, 2004, 2005 e 2007; COD1-009): a RSSSF não dá o "
+        "artilheiro nos outros; a Wikipédia en chama a de 2000 de \"1999–2000\" e dá em \"2000\" o Thomas Makwasha, que "
+        "fica de fora. Autores dos gols em 2.890 de 14.560 gols (sobretudo de 2002 a 2010); cartões, nenhum.",
+        "Identidade a conferir: Black Aces = Chibuku = Blue Line Aces; Arcadia United = Karls United; Mhangura = "
+        "Mangula; Ziscosteel = Risco; Hwange = Wankie (o Wankie United de 1976 separado); Buymore = CAPS FC; Eiffel "
+        "Flats = Eiffel Wildcats; Chiredzi FC = Hippo Valley; Gweru United = Gwelo United; Black Rhinos de Mutare e "
+        "de Harare juntos; franquias vendidas separadas (Blackpool x Motor Action, Tanganda x Mutare United, Grain "
+        "Tigers x Arcadia United, Eastern Lions x Bantu Rovers); State House Tornados x Tornadoes de 1988. O ogol "
+        "chama o Eastern Lions de 2008 de \"Bantu Rovers\" e troca o mando em 4 jogos (2009 e 2015).",
     ],
 }
 

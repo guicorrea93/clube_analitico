@@ -112,8 +112,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 35 | — | 109 | Madagascar (MAD) | `mad-1` | pronto |
 | 36 | — | 120 | Guiné-Bissau (GNB) | `gnb-1` | pronto |
 | 37 | — | 125 | Ruanda (RWA) | `rwa-1` | pronto |
-| 38 | — | 126 | Zimbábue (ZIM) | `zim-1` |  |
-| 39 | — | 129 | Namíbia (NAM) | `nam-1` |  |
+| 38 | — | 126 | Zimbábue (ZIM) | `zim-1` | pronto |
+| 39 | — | 129 | Namíbia (NAM) | `nam-1` | **próximo** |
 | 40 | — | 130 | Malawi (MWI) | `mwi-1` |  |
 | 41 | — | 131 | Serra Leoa (SLE) | `sle-1` |  |
 | 42 | — | 138 | Burundi (BDI) | `bdi-1` |  |
@@ -168,7 +168,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `eqg-1` Equato-Guineense | 44 (1979–2026) | 1.529 | 74 | "Coleta Guiné Equatorial (eqg-1)..." (23/12; teste OK) | sim (23/12) |
 | `mad-1` Malgaxe | 62 (1960–2025/26) | 2.119 | 228 | "Coleta Madagascar (mad-1)..." (23/12; teste OK) | sim (23/12) |
 | `gnb-1` Bissau-Guineense | 50 (1974/75–2025/26) | 6.471 | 41 | "Coleta Guiné-Bissau (gnb-1)..." (23/12; teste OK) | sim (23/12) |
-| `rwa-1` Ruandês | 47 (1969–2025/26) | 4.239 | 46 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `rwa-1` Ruandês | 47 (1969–2025/26) | 4.239 | 46 | "Coleta Ruanda (rwa-1)..." (23/12; teste OK) | sim (23/12) |
+| `zim-1` Zimbabuense | 62 (1962–2026) | 6.611 | 114 | pronto em 23/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -285,7 +286,13 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     edições, todas com campeão: os anos com campeão conhecido da lista da RSSSF; a era colonial, os anos de campeão
     desconhecido, 1968, 1982, 1990-91, 1994 e a 2026/27 fora; 1989/90 separado de 1989; 2025/26 com os convidados do
     Sudão e o APR campeão; 2020/21 só com a temporada refeita). Pacote pronto em 23/12 (teste de carga OK; recado no fim
-    de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    de `docs/coleta/pedidos-africa.md`); no GitHub (eba6122d).
+13y. `zim-1` (Zimbábue): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões. São 62 edições de 1962 a
+    2026, todas com campeão: 18 da era da Rodésia e 44 desde 1980. 2020 fica de fora (não disputado), assim como a liga
+    da Rodésia e Niassalândia de 1961 e as competições de transição de 1999. Em 1962, 1966, 1973 e 1979 entra só a final
+    entre os campeões das zonas ou das ligas (em 1973, também a tabela da Castle League); o Chibuku e o Black Aces são o
+    mesmo clube. Pacote pronto em 23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e
+    push com o ok do Guilherme. Depois, `nam-1` (Namíbia): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -543,6 +550,14 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Zimbábue (`zim-1`):**
+- **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional desde a Rhodesia National Football League de 1962 (Castle League, RNFL, NPSL, Premier Soccer League), como a lista da RSSSF (`tablesz/zimbchamp.html`, "Number of Titles (62; 44 since independence, 18 before)") e a Wikipédia en ("List of Zimbabwean football champions"): 62 edições, todas com campeão. Temporadas: ano civil, menos 1998/99 e 2021/22; a página "1999/2000" é a edição 2000. Fora: 2020 (não disputado), a liga da Rodésia e Niassalândia de 1961, as ligas locais de antes de 1962, a South Zone Soccer League de 1977, as copas e as divisões de baixo.
+- **Decisões do Guilherme (23/12, opção A em todas):** a era da Rodésia (1962 a 1979) entra; 2026 entra (de ano civil, acabou em 25/11/2026); em 1962, 1966, 1973 e 1979 entra só a fase nacional (a final ou o playoff, com os jogos) e, em 1973, também a tabela da Castle League como 1ª fase; os topos das zonas de 1966 vão só na observação; o vice de 1973 é o Highlanders, finalista; o Chibuku (1975) e o Black Aces (1992) são o mesmo clube e o State House Tornados (1967) é outro; 1966 com o St Pauls; o Madison Trophy 1999 e a "Transitional Competition 1999/2000" ficam de fora.
+- De 1962 a 1998/99 os trechos vêm por linha (`edicoes.py`); só o campeão nos anos sem página (404 na RSSSF); classificação incompleta da página (`parcial`) de 1983 a 1990; só a tabela em 1971, 1992 e 1993; `SO_CAMPEAO` em 1991 (dois jogos e uma tabela de setembro) e o vice da página em 1963 e 1991 (`VICE_PAGINA`). Anos com só parte dos jogos (`incompleta`): 1973, 1976, 1980, 1983, 1991, 1994 a 1998/99, 2000 e 2001. 2002, 2003 e 2006 a 2008 estão completos (a soma fecha com a tabela). 2 pontos por vitória até 1993; 3 de 1994 em diante.
+- Casos especiais: 2000 (a tabela "based on known results" e a de 1991, de setembro, em `TABELAS_FORA`); 2002 (o "abd" do Lancashire Steel x Sporting Lions com "awarded 0-2": `CORRIGE`); 1994 (o Darryn T expulso: `SITUACAO_FIXA`); 1966 (a linha "St Pauls win 5-4 on agg" em `IGNORAR`). O `importar.py` também confere o vice com a lista da Wikipédia en.
+- Identidade pelas notas das páginas ("renamed", "aka", "formerly known as", "later renamed"; ver `clubes_zim.py`); as franquias vendidas são clubes diferentes (Blackpool x Motor Action, Tanganda x Mutare United, Grain Tigers x Arcadia United, Eastern Lions x Bantu Rovers). Nomes com a cidade: Highlanders de Bulawayo (nga-1), AmaZulu de Bulawayo (rsa-1), Blackpool de Harare (eng-1), Dynamos de Harare, Black Aces de Harare, Black Mambas de Harare, Gunners de Harare, Shooting Stars de Harare (nga-1), Eagles de Chitungwiza, Buffaloes de Mutare, Highway de Mutare, St Pauls de Musami; com o país: Bata, Happy Valley, Rio Tinto e Tornadoes "(Zimbábue)".
+- ogol ("Liga do Zimbabué", `ogol.com.br/competicao/liga-do-zimbabue/714`; o menu vem da 1ª página do calendário da edição 2026, id 212795, porque a página da edição devolveu outra competição): os jogos de 2008 a 2019 e de 2023 a 2026; o "2020" do ogol (141469) é a temporada de 2019; o "2021" e o "2022" não têm jogos. Devolve páginas de outra competição com frequência: 9 edições precisaram de nova tentativa. Troca o mando em 4 jogos (2009 e 2015, `EXPLICACOES`), chama o Eastern Lions de 2008 de "Bantu Rovers" e tem datas de jogos adiados (casadas pelo 3º passo do `outras_fontes`, par de clubes e placar). Wikipédia: a lista de campeões e vices do artigo en "List of Zimbabwean football champions" (2ª fonte: bate em 62 de 62), a lista "Top goalscorers" do artigo da liga (artilheiros com duas fontes em 6 anos) e artigos de temporada de 2012 a 2026 (sem 2014).
 
 **Ruanda (`rwa-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** o campeonato nacional (Championnat National de 1ère Division, Primus National Football League, Turbo King, Azam Rwanda Premier League, Rwanda Premier League), os anos com campeão conhecido da lista da RSSSF (`tablesr/rwanchamp.html`, "Number of (Known) Titles": 47): 47 edições de 1969 a 2025/26, todas com campeão. Temporadas como os rótulos da lista: ano civil em 1969, 1971, 1975, 1980, 1981, 1983 a 1989, 1992, 1993 e 1996 a 2006; duas metades em 1989/90, 1994/95 e de 2006/07 a 2025/26 (1989 e 1989/90 são edições diferentes). Fora: a era colonial (1945 a 1959), os anos de campeão desconhecido (1960 a 1968, 1970, 1972-74, 1976-79), 1982 e 1990-91 ("not held"), 1994, a 2026/27, as copas e a 2ª e a 3ª divisões.
@@ -1440,6 +1455,11 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Zimbábue):**
+- As páginas são `zimbYY.html` até 2009 e `zimbYYYY.html` de 2010 em diante; não existem as de 1964, 1965, 1967 a 1970, 1972, 1974, 1975, 1977, 1978, 1982, 1998 e 2022 (a 2021/22 é a `zimb2021`). A `zimb2020` só tem a copa.
+- De 2000 a 2009 a 1ª divisão começa em "National Premier Soccer League AAAA"; de 2010 em diante em "Premier Soccer League" (com o ano de 2021/22 em diante), repetido no índice do topo: vale o último dos 40 primeiros. A tabela final vem no começo e de novo no fim. Acaba nas copas e troféus (Castle Cup, Chibuku Cup, BP League Cup, Madison Trophy, Independence Trophy, Charity Shield), na repescagem ("Promotion/Relegation Playoff") e na 2ª divisão ("Division One", "Second Level").
+- "Final Round" (1995 e 2000) é a última rodada da liga, não uma fase (o `FASES` da zim-1 não a pega); "Table (based on known results)" (2000) é calculada pela RSSSF; "Reported Table after 23 rounds" (1996) e "Halfway Table" são parciais. "ppd" (adiado) não é jogo. A cidade vem entre colchetes depois dos números ("[Bulawayo]", "[Kuwadzana, Harare]") e vai para junto do nome; apóstrofos nos nomes ("St Paul's", "E'Lands", "G'ma") saem antes do leitor.
 
 **RSSSF (Ruanda):**
 - A lista de campeões é a `tablesr/rwanchamp.html` (a "rwachamp" dá 404). As páginas `rwan68` e `rwan70` não estão na lista. O nome do arquivo usa o ano do fim (`rwan2010` é a 2009/10; `rwan06` é a 2006 de ano civil e `rwan07` a 2006/07).
