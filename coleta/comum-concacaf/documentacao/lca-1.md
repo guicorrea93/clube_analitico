@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 26, de 1997 a 2023; 5 sem jogos.
-- **Jogos:** 538 (521 com placar); **gols:** 1706; **gols com autor:** 155 (9%); **cartões:** 0.
+- **Jogos:** 536 (519 com placar); **gols:** 1699; **gols com autor:** 155 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 109 linhas.
 - **No banco:** sim; **último commit do pacote:** d131a004.
@@ -41,6 +41,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (21): 1997, 1998, 1999, 2000, 2001, 2002, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2020.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 
@@ -49,8 +50,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 3 | 5 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 222 | 39% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
-| 2010s | 9 | 177 | 97% | 0% | 85% | 0% | 0% | 0% | 16% | 0.0 |
+| 2000s | 10 | 220 | 38% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
+| 2010s | 9 | 177 | 97% | 0% | 78% | 0% | 0% | 0% | 16% | 0.0 |
 | 2020s | 4 | 134 | 100% | 0% | 66% | 0% | 0% | 0% | 13% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -93,7 +94,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: sem jogos (só a tabela final)
 - 1999: jogos incompletos; pontos corridos
 - 2000 a 2001: jogos incompletos; mata-mata
-- 2002 a 2003/04: jogos incompletos; pontos corridos
+- 2002: jogos incompletos; 2 grupos
+- 2003/04: jogos incompletos; pontos corridos
 - 2004/05: sem jogos (só a tabela final)
 - 2005/06: jogos incompletos; 2 grupos + mata-mata
 - 2006/07: jogos incompletos; mata-mata
@@ -125,11 +127,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1997: jogos incompletos: a página da RSSSF tem só parte dos jogos
 - 1998: só o campeão (lista da RSSSF, stluciachamp.html; outra fonte da lista dá o VSADC): a RSSSF não tem página desta temporada
-- 1999: jogos incompletos: a página da RSSSF tem só parte dos jogos
+- 1999: jogos incompletos: a página da RSSSF tem só parte dos jogos; pontuação: 3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto, presumido pela RSSSF ("it is assumed score draws gave 2 points to both teams") (a classificação é a tabela publicada)
 - 2000: jogos incompletos: a página da RSSSF tem só parte dos jogos; pontuação: 3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto (RSSSF: "score draws yield 2 points") (a classificação é a tabela publicada)
 - 2001: jogos incompletos: a página da RSSSF tem só parte dos jogos
 - 2002: jogos incompletos: a página da RSSSF tem só parte dos jogos
-- 2003/04: jogos incompletos: a página da RSSSF tem só parte dos jogos; pontuação: 3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto (RSSSF: "score draws yield 2 points") (a classificação é a tabela publicada)
+- 2003/04: jogos incompletos: a página da RSSSF tem só parte dos jogos; pontuação: 3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto (RSSSF: "score draws yield 2 points")
 - 2004/05: só o campeão (lista da RSSSF, stluciachamp.html: o título do Northern United é deduzido da participação dele na Copa dos Campeões da CONCACAF): a RSSSF não tem página desta temporada
 - 2005/06: jogos incompletos: a página da RSSSF tem só parte dos jogos; pontuação: 3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto (RSSSF: "score draws yield 2 points") (a classificação é a tabela publicada)
 - 2006/07: jogos incompletos: a página da RSSSF tem só parte dos jogos
@@ -141,8 +143,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012: jogos incompletos: a página da RSSSF tem só parte dos jogos
 - 2013: jogos incompletos: a página da RSSSF tem só parte dos jogos
 - 2015: jogos incompletos: a página da RSSSF tem só parte dos jogos
-- 2016: jogos incompletos: a página da RSSSF tem só parte dos jogos
+- 2016: rebaixados: Ciceron Seagulls e Rovers United (RSSSF: "Relegated: Ciceron Seagulls, Rovers United"); a página só tem os 3 primeiros da tabela final e a Wikipédia en diz que não se sabe quem ficou do 4º ao 8º, então os dois ficam sem posição; jogos incompletos: a página da RSSSF tem só parte dos jogos
 - 2017: jogos incompletos: a página da RSSSF tem só parte dos jogos
+- 2018: artilheiro fora (D-75): a RSSSF dá 6 gols a Randolph Peltier (Northern United) e Lincoln Phillip (Big Players); a Wikipédia en dá 7 a Peltier e 6 a Phillip
 - 2020: jogos incompletos: a página da RSSSF tem só parte dos jogos; campeonato abandonado (pandemia de covid-19), sem título (lista da RSSSF: "abandoned"); a classificação é a tabela da página no momento da parada
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -196,7 +199,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2022 | B1 FC | Platinum FC |
 | 2023 | BAYS FC | Monchy United |
 
-**Rebaixados marcados na classificação:** 21 em 6 edições (só onde a tabela publicada marca a queda); quem mais caiu: Knights SC (2), Vieux Fort South (1), Gros Islet (1), Lancers (1), Square United (1).
+**Rebaixados marcados na classificação:** 23 em 7 edições (só onde a tabela publicada marca a queda); quem mais caiu: Knights SC (2), Vieux Fort South (1), Gros Islet (1), Lancers (1), Square United (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -205,7 +208,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2000: VSADC +2
 - 2000: DCYO +3
 - 2000: Lancers +1
-- 2000: Orion +1
+- 2000: Orion (Santa Lúcia) +1
 - 2000: GSYO +1
 - 2005/06: Canaries +1
 - 2005/06: Anse La Raye +1
@@ -242,6 +245,20 @@ Registradas em `coleta/lca-1/explicacoes.py`; cada uma também aparece no relat�
 - **stlucia2017 · 37:** «.VSADC» → «3.VSADC»: 3º lugar dividido sem número
 - **stlucia2017 · 42:** «-.Survivals» → «[Survivals did not enter]»: clube que não jogou, na tabela
 
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
+
+- **2003/04 · stlucia03:74:** [descartado] repete o Orion 3-0 Pakis do "[Nov 29,30]" (linha 58), mesmo placar e mando (LCA1-005)
+- **2003/04 · stlucia03:75:** [descartado] repete o Northern United 4-0 Nyabinghi do "[Nov 29,30]" (linha 57), mesmo placar e mando (LCA1-005)
+- **2003/04 · stlucia03:76:** [obs = pode ser repetição do Pioneers 1-1 VSADC de 19/11/2003 ou de 03/12/2003 (a página dá o mesmo placar três vezes)] 1-1 sem data que pode repetir o de 19/11 ou o de 03/12 (LCA1-005): fica, com a nota
+- **2011 · stlucia2012:45:** [data = 2011-07-09, obs = data: Wikipédia en (2011 Saint Lucia Gold Division, Round 4); a RSSSF dá a rodada em "Jul 9-10"] data da Wikipédia en (LCA1-011)
+- **2011 · stlucia2012:46:** [data = 2011-07-09, obs = data: Wikipédia en (2011 Saint Lucia Gold Division, Round 4); a RSSSF dá a rodada em "Jul 9-10"] data da Wikipédia en (LCA1-011)
+- **2011 · stlucia2012:47:** [data = 2011-07-10, obs = data: Wikipédia en (2011 Saint Lucia Gold Division, Round 4); a RSSSF dá a rodada em "Jul 9-10"] data da Wikipédia en (LCA1-011)
+- **2011 · stlucia2012:48:** [data = 2011-07-10, obs = data: Wikipédia en (2011 Saint Lucia Gold Division, Round 4); a RSSSF dá a rodada em "Jul 9-10"] data da Wikipédia en (LCA1-011)
+- **2016 · stlucia2016:43:** [wo_m, gm = None, gv = None] "n/p" com "[Ciceron dns]": o Ciceron Seagulls não apareceu, W.O. para o Platinum FC (LCA1-008)
+- **2016 · stlucia2016:53:** [obs = a Wikipédia en (2016 SLFA First Division) diz que a temporada terminou em 08/12/2016; fica a data da RSSSF ("[Dec 14]") até uma 3ª fonte] data divergente na Wikipédia en (LCA1-012)
+- **2016 · stlucia2016:54:** [obs = a Wikipédia en (2016 SLFA First Division) diz que a temporada terminou em 08/12/2016 e dá este jogo nesse dia ("Platinum 3-0 RV Juniors (8 Dec 2016)"); fica a data da RSSSF ("[Dec 14]") até uma 3ª fonte] data divergente na Wikipédia en (LCA1-012)
+- **2002 · stlucia02:40:** [fase = Primeira fase] jogo do Group B da fase de grupos (LCA1-014)
+
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 6)
 
 - **2003/04 · stlucia03:64:** tabela de 27/11/2003, do meio do campeonato (só os 4 primeiros): não é a classificação
@@ -263,10 +280,10 @@ Registradas em `coleta/lca-1/explicacoes.py`; cada uma também aparece no relat�
 - **2005/06:** as duas zonas (Norte e Sul) com quase todos os jogos e as tabelas; das quartas de final a página não sabe os jogos; o vice é o perdedor da final (Anse La Raye); o torneio de classificação de abril fica de fora
 - **2005/06:** empate com gols: 2 pontos; 0-0: 1 ponto
 - **2006/07:** a página só tem a final e a disputa do 3º lugar
-- **2010:** a página tem 2 jogos da fase de liga, a tabela de 23/08 (6 das 14 rodadas: fora da classificação), as semifinais, o 3º lugar e a final
+- **2010:** a página tem 2 jogos da fase de liga, a tabela de 23/08 (6 das 14 rodadas: fora da conferência), as semifinais, o 3º lugar e a final; a classificação vai pela fase alcançada (D-02): do 1º ao 4º pelo mata-mata e do 5º ao 8º os eliminados na 1ª fase, na ordem da tabela de 23/08 (D-134; Roots Alley Ballers e GSYO rebaixados pela página: "Relegated: Roots Alley Ballers FC, GSYO FC")
 - **2011:** a página tem parte dos jogos (a maioria das 14 rodadas) e tabelas do meio do campeonato; a classificação é o campeão e o vice da última tabela ("Top of Table", com 13 jogos)
 - **2015:** a President's Cup, o título da lista: das fases de zona a página só tem os participantes; do quadrangular final, as quartas de final e as semifinais (do 1º ao 4º e do 5º ao 8º lugar), sem a final; a classificação é a ordem final da página
-- **2016:** a página tem parte dos jogos e só os 3 primeiros da tabela final
+- **2016:** a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: "It is unknown who finished 4th through 8th"); rebaixados pela página: Ciceron Seagulls e Rovers United ("Relegated: Ciceron Seagulls, Rovers United"), sem posição: ficam na observação da edição (D-134; o Rovers United não tem jogo com placar, e a marca de rebaixado na lista da D-38 depende do painel)
 - **2017:** a página tem 2 jogos e a tabela final só com a ordem (3º lugar dividido entre Ti Rocher e VSADC); o Survivals, campeão de 2016, não jogou
 
 ### Identidade dos clubes
@@ -294,7 +311,12 @@ nas tabelas e na lista; sem cidade na página, fica vazia):
   Aux Lyons United, Survivals FC);
 - 2005/06: os times com nome de distrito ou bairro (Gros Islet, Anse La Raye, Roseau Valley, South Castries, Mabouya Valley,
   Laborie, Micoud, Mon Repos, Vieux Fort South, Vieux Fort North, Desruisseaux, Canaries) entram com o nome da página;
-- homônimo de clube do banco leva o país: Northern United, Police e Juventus (Santa Lúcia).
+- homônimo de clube do banco leva o país: Northern United, Police, Juventus e Orion (Santa Lúcia; "Orion" = "Orión" da crc-1
+  pela chave sem acento, D-35, LCA1-004);
+- cidades sem a página da temporada (LCA1-015): 1987 All Starz e Allez (Anse La Raye), B1 FC (Marchand), T-Valley FC (Bois
+  Dinde Jacmel) e Fire Strikers (Desruisseaux) pela lista de fundações da RSSSF (stluciafound.html); GMC United (Gros Islet) e
+  Knights SC (Vieux Fort) pela stlucia2019 (Second Division); Victory Eagles SC (Vieux Fort) pela Wikipédia en (List of
+  football clubs in Saint Lucia). El Niños FC, Juventus e Ti Rocher ficam sem cidade (nenhuma fonte).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 ```

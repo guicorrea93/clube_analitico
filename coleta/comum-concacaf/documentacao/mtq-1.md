@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4454 (4433 com placar); **gols:** 12299; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 65; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 105 edições; **tabelas publicadas guardadas para conferência:** 458 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** fb33efef.
 - **Observação da competição:** 1ª divisão de Martinica (departamento francês de ultramar; Ligue de Football de la Martinique), de 1919 à Régional 1 de 2025/26, uma edição por linha da lista de campeões da RSSSF (105 títulos; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido). De 1923 a 1945 o título saía em geral da final entre o campeão de Fort-de-France e o do resto da ilha; de 1946 a 1950/51, três grupos e um playoff; desde 1951/52 a Division d'Honneur em liga única (Régional 1 desde 2017/18). 1996/97 é a liga das Antilhas, com 6 clubes de Guadalupe. Pontos 3-2-1 (vitória, empate, derrota) até 2008/09, menos 1996/97 a 2001/02, e 4-2-1 desde 2009/10. Até 1998/99 quase tudo só com o campeão, só com a tabela (muitas só com os pontos) ou com os resultados conhecidos; de 1999/00 em diante as rodadas das páginas da RSSSF. A Ligue des Antilles e as copas ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -49,7 +49,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2005/06, 2006/07.
 - **Edições sem tabela para conferir** (88): 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982, 1983, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2019/20, 2020/21, 2021/22, 2024/25, 2025/26.
-- **Edições com menos jogos que o esperado:** 2001/02 (183 de 182), 2002/03 (183 de 182), 2003/04 (184 de 182), 2005/06 (183 de 182), 2006/07 (184 de 182).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2001/02 (183 de 182), 2002/03 (183 de 182), 2003/04 (184 de 182), 2005/06 (183 de 182), 2006/07 (184 de 182).
 
 ## 4. Cobertura de cada campo, por década
 

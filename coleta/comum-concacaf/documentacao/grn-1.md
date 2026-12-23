@@ -38,7 +38,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 14.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2005, 2018/19.
 - **Edições sem tabela para conferir** (19): 1962, 1975/76, 1982, 1984, 1986, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2006, 2009, 2019/20.
-- **Edições com menos jogos que o esperado:** 2005 (88 de 89), 2010 (88 de 84), 2017/18 (111 de 108), 2021/22 (90 de 89), 2023/24 (90 de 73).
+- **Edições com menos jogos que o esperado:** 2005 (88 de 89).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2010 (88 de 84), 2017/18 (111 de 108), 2021/22 (90 de 89), 2023/24 (90 de 73).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -50,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 3 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 6 | 36 | 8% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 407 | 82% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 407 | 81% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 834 | 99% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 358 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

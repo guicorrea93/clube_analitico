@@ -181,7 +181,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "Stabroek News / Kaieteur News da época ou a GFF.",
         "1991/92, 1994/95 e 1995/96 com parte dos jogos; 2000/01 e 2012 com a tabela publicada e parte dos jogos.",
         "2013/14: empates decididos nos pênaltis (ponto extra ao vencedor), no ajuste de pontos.",
-        "Dois Beacons: YSM Beacons (Bartica) e Beacon FC (Georgetown), separados pelo que as páginas dizem de cada ano.",
+        "Dois Beacons: Beacons (Bartica) e Beacon FC (Georgetown; o \"YSM Beacons\" até 1992), pela D-100 (23/12; o YSM Beacons do NBIC de 1998 fica com o de Bartica, com a dúvida na observação). Pouderoyen = Seawall United (D-99).",
         "A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-guy-1/).",
         "A 2026/27 (guyana2027.html) entra depois da final.",
     ],
@@ -233,7 +233,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "1999/00, 2002/03, 2004/05 e 2005/06: tabelas que divergem dos jogos (empates sem placar, \"drw\", fora; gols que a "
         "página não fecha), explicadas. 2019/20: abandonado, sem campeão.",
         "Identidades (como a RSSSF): Parham FC = J and J Construction; Pan Am Jets = Arsenal; Liberta FC dos anos 1980 separado "
-        "do Liberta Black Hawks (1991); Goldsmitty = Smitty (o ogol junta também o Celtics de 2012/13: \"Goldsmitty Celtic\").",
+        "do Liberta Black Hawks (1991); Goldsmitty = Smitty = Celtics, um clube só, \"Smitty\" (D-137, 23/12); Villa Lions = Aston Villa, \"Aston Villa (Antígua)\" (D-138). Os \"drw\" entram como empate sem placar (\"emp\", ATG1-006).",
         "Fora 1968 (\"not awarded\", sem dados) e 2026/27 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos "
         "(data/cache/ogol-atg-1/).",
     ],
@@ -355,13 +355,13 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sem página da RSSSF, 26 títulos ficam só com o campeão: 1962/63, 1963/64, 1965/66 a 1980/81, 1982/83, 1983/84, 1986/87, 1987/88, 1989/90, 1991/92, 1993/94 e 1995/96. Mais 2 têm página só com o campeão (1964/65 e 2001/02) e 2 só com os dois primeiros da tabela (1984/85 e 1994/95). Fonte que resolveria: a Ligue de Football de la Guyane, o France-Guyane da época ou a France Football, que a página de 1999/00 cita.",
         "8 edições têm só a tabela: 1985/86 (só pontos, e a página não sabe se é a final), 1988/89 (os seis primeiros), 1990/91 e 2000/01 (só pontos), 1992/93, 2019/20 e 2020/21 (na parada) e 2024/25. Outras 4 têm só parte dos jogos: 1981/82 (as rodadas 21 e 22), 1996/97, 1997/98 e 1998/99. Nos anos antigos a pontuação fica vazia (só 1992/93, com 3-2-1, deixa conferir); 0 gols com autor; artilheiros só de 2004/05 a 2006/07.",
         "Identidades decididas sem fonte que as ligue: \"Mana\" de 1990/91 e 1992/93 = AS Jahouvey (ASJ Mana); US Saint-Élie = AS Saint-Elie. Ficam separados: AS Sinnamary (1985/86) do US Sinnamary, AS Oyapock do FC Oyapock, KC Kourou do SC Kouroucien e do Kourou FC, Mana SMA, AS Matoury, AC Macouria e FC Montsinery.",
-        "Ficam fora os 5 títulos de antes de 1962, as copas, a Promotion d'Honneur/Régional 2 e 3, a repescagem e a 2025/26, que não está na RSSSF. Escudos: o ogol tem a liga (competição 1738, edição /edicao/liga-da-guiana-francesa-2026-27/222067), mas às vezes devolve a página de outra competição no mesmo endereço; conferir o <title> antes de usar.",
+        "Ficam fora os 5 títulos de antes de 1962, as copas, a Promotion d'Honneur/Régional 2 e 3, a repescagem e a 2025/26, que não está na RSSSF. Escudos: o ogol tem a liga (competição 1738, edição /edicao/liga-da-guiana-francesa-2026-27/222067), mas às vezes devolve a página de outra competição no mesmo endereço; conferir o <title> antes de usar. 67 temporadas baixadas (data/cache/ogol-guf-1/), 28 clubes com nome no ogol.",
     ],
     "glp-1": [
         "56 edições ficam só com o campeão (e o vice, quando a lista ou a página dá). 21 delas têm algumas posições que as páginas dão sem tabela: a página do Etoile de 1966/67 a 1980/81, os anos 1940 e 1950 e as notas da lista. 1945/46 e 1958/59 ficam com o campeão desconhecido. 6 edições têm só a tabela final: 1987/88 e 1988/89, só com jogos e pontos; 2019/20 e 2020/21, a tabela da parada; 2024/25 e 2025/26. Fonte que resolveria: a Ligue Guadeloupéenne de Football (liguefoot-guadeloupe.fff.fr) ou os jornais da época (France-Antilles).",
         "Têm só parte dos jogos: 1944/45 (só a final), 1953/54 (só os jogos do Arsenal), 1996/97 (faltam as rodadas 1, 7 e 13 da liga conjunta), 2000/01, 2002/03 (greve; a tabela só tem o saldo de gols) e 2021/22 (só as tabelas dos grupos e o playoff). Não há autores dos gols, hora, estádio nem cartões. Os artilheiros vêm só das listas das páginas de 2002/03, 2003/04 e 2005/06.",
         "Identidades presumidas ou separadas por falta de fonte (clubes_glp.py): US Rosienne = USR; US Gosier = AS Gosier; Siroco (Gosier, 2000/01) = Siroco (Abymes); Arsenal (Grand-Bois, 1999/00) = Arsenal (Petit-Bourg). O AJCS (Terre-de-Haut) fica separado do AJSS (Les Saintes), e o Sporting de 1987/88 do SC Baie-Mahault. Em 1996/97, os 6 clubes da Martinica entram com país MTQ e o nome da página. Os nomes entre glp-1 e mtq-1 ainda precisam ser acertados.",
-        "Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem só a Division d'Honneur 2026/27 (/edicao/division-d-honneur-2026-27/223631, que redireciona para a lista geral, sem clubes). Os escudos teriam de vir dos links /equipe/ da página do país (pais/guadalupe); o CS Moulien tem 2 ids, 265390 e 265391.",
+        "Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem a liga: 81 temporadas baixadas para os escudos (data/cache/ogol-glp-1/; o endereço /edicao/division-d-honneur-2026-27/223631 às vezes devolve a lista geral: conferir o título), 25 clubes com nome no ogol; sem clube o \"AS Moulienne\" e o \"USR Sainte-Rose\"; o CS Moulien tem 2 ids no ogol, 265390 e 265391.",
     ],
     "mtq-1": [
         "Sem jogos: 22 edições só com o campeão (1919 a 1922, 1936 a 1938, 1980/81 a 1986/87, 1989/90, 1990/91, 1993/94 a 1995/96, 1997/98 e 1998/99; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido) e 20 só com a tabela final, quase todas só com os jogos e os pontos (1961/62 a 1975/76 menos 1970/71, 1987/88, 1988/89, 1992/93, 2019/20, 2024/25 e 2025/26). Fonte que resolveria: a Ligue de Football de la Martinique, o France-Antilles da época (Archives de Martinique) ou a France Football, que a página de 1999/00 já cita.",
@@ -373,7 +373,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "2001 sem campeão (\"not known\"; a página tem só os 7 participantes); 2002, 2005, 2005/06, 2006/07 e 2015 só com o campeão (2005/06 também com o vice NAGICO, da final sem placar); 2025/26 só com as tabelas; 1975/76 (3 jogos e tabelas só com os pontos), 2018/19 (parte da fase regular, muitos jogos só com o vencedor) e 2022/23 (rodadas 1 a 9) com parte dos jogos. Fonte que resolveria: a SXMFF (Sint Maarten Football Federation, página no Facebook), The Daily Herald e, para 1975/76, o Amigoe di Curaçao no Delpher.",
         "Título a confirmar: 2005 (C&D, com \"(?)\") e 2005/06 (C&D) podem ser o mesmo título contado duas vezes; 2002 (Victory Boys) também tem \"(?)\". Decidir com o Guilherme ou com uma 3ª fonte; as duas edições ficam como na lista.",
         "Identidades: o Flamingo de 1975/76 é de Saint-Martin (país SMN) e ficou como \"Flamingo (Saint-Martin)\", separado de um Flamingo da smn-1; Hot Spurs = \"Veendam/Hot Spurs A\" e Veendam = \"Veendam/Hot Spurs B\" em 2018/19, como a página diz (\"aka\"); o Jah Rebels de 2006/07 (participante) pode ser o campeão de Saint-Martin de 1997/98.",
-        "Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos.",
+        "Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos; em 23/12 o ogol devolveu páginas de outras competições no endereço das edições: baixar_ogol.py a rodar de novo.",
     ],
     "smn-1": [
         "1970/71 a 1998/99, 2001/02, 2003/04 a 2007/08, 2021/22 e 2023/24 só com o campeão; 1970 só com as tabelas dos grupos (campeão desconhecido); 2000/01 e 2024/25 só com a tabela; 1999/00, 2002/03, 2008/09 a 2012/13, 2014/15 e 2023 com parte dos jogos; 2020/21 sem uma semifinal (Phoenicks x Attackers) e com a final sem placar. Fonte que resolveria: a Ligue de Football de Saint-Martin (saintmartinfootball.com, a fonte da página de 2020/21) ou os jornais locais da época.",
@@ -385,7 +385,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sem jogos na RSSSF, 24 anos ficam só com o campeão (17 deles com o vice): 1960/61 a 1965/66, 1969/70 a 1971/72, 1978 a 1980/81, 1984 a 1987, 1989 a 1996, 1998/99 e 2012. Para 1996 e 2012 a lista dá o placar da final, mas sem data nem mando. Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher) ou a F.F.B.",
         "Quatro edições têm só as tabelas: 1967/68 (só a ordem dos quatro primeiros), 1973, 1974/75 e 1999/00. Outras sete têm só parte dos jogos: 1976, 1977, 1983, 1988 (a final sem placar, 'lt'), 1997, 2001/02 e 2004/05. Nelas a classificação é a tabela da fase final, completada pela da fase regular (COMPLETA_COM no importar.py). As tabelas trazem ajustes de pontos sem nota: -2 para o S.U.N.T. em 1973 e +3 para o Juventus em 2007/08.",
         "Identidade decidida sem fonte que a ligue: o Flamingo (Nikiboko) dos anos 60 a 80 fica separado do Atlétiko Flamingo, que a nedant08 trata como clube novo em 2008. ATC = Atlétiko Tera Corá = SV Atlético (Tera Kòrá). Também ficam de fora os torneios de transição de 2000/01, 2002/03 e 2005/06, a liga dissidente da FDF de 2008 e a 2025/26, suspensa em junho de 2026 sem campeão.",
-        "ogol: a liga é /competicao/liga-bonaire/2861 (edições de 1962 a 2013, 2014, 2016, 2017-18, 2018-19, 2021 e 2022; a /edicao/kampionato-2021/165052 é de Bonaire); só para os escudos, com poucos (na de 2021, só o Real Rincon tem escudo). O baixar_ogol.py ainda não foi rodado para a bon-1.",
+        "ogol: a liga é /competicao/liga-bonaire/2861 (edições de 1962 a 2013, 2014, 2016, 2017-18, 2018-19, 2021 e 2022; a /edicao/kampionato-2021/165052 é de Bonaire); só para os escudos, com poucos (na de 2021, só o Real Rincon tem escudo). 57 temporadas baixadas para os escudos (data/cache/ogol-bon-1/), 10 clubes com nome no ogol.",
     ],
 }
 
@@ -534,15 +534,21 @@ def ficha(slug: str, no_banco: set[str], commits: dict[str, str]) -> tuple[str, 
     ok = [c["temporada"] for c in conf if num(c["tabelas_conferidas"]) > 0 and num(c["tabelas_divergentes"]) == 0]
     div = [c["temporada"] for c in conf if num(c["tabelas_divergentes"]) > 0]
     sem_conf = [c["temporada"] for c in conf if c["temporada"] not in ok and c["temporada"] not in div]
+    # jogos a menos e jogos a mais (desempates, repescagens, jogos refeitos) em listas separadas (DOM1-015, PUR1-013, CUB1-020,
+    # ATG1-017, GUY1-013, VIN1-014)
     incompletas = [f"{c['temporada']} ({c['jogos']} de {c['jogos_esperados']})" for c in conf
-                   if num(c["jogos"]) and c["jogos_esperados"] and c["jogos"] != c["jogos_esperados"]]
+                   if num(c["jogos"]) and c["jogos_esperados"] and num(c["jogos"]) < num(c["jogos_esperados"])]
+    a_mais = [f"{c['temporada']} ({c['jogos']} de {c['jogos_esperados']})" for c in conf
+              if num(c["jogos"]) and c["jogos_esperados"] and num(c["jogos"]) > num(c["jogos_esperados"])]
     out += ["## 3. Conferência", "",
             "Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a "
             "lista de campeões da Wikipédia.", "",
             f"- **Edições em que todas as tabelas fecham com os jogos:** {len(ok)}.",
             f"- **Edições com alguma tabela divergente** ({len(div)}; motivo no relatório, na edição): {', '.join(div) or 'nenhuma'}.",
             f"- **Edições sem tabela para conferir** ({len(sem_conf)}): {', '.join(sem_conf) or 'nenhuma'}.",
-            f"- **Edições com menos jogos que o esperado:** {', '.join(incompletas) or 'nenhuma'}.", ""]
+            f"- **Edições com menos jogos que o esperado:** {', '.join(incompletas) or 'nenhuma'}.",
+            f"- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): "
+            f"{', '.join(a_mais) or 'nenhuma'}.", ""]
 
     # ---- 4. cobertura por década
     por_dec = defaultdict(list)

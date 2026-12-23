@@ -137,7 +137,10 @@ EDICOES.append(_e("2000/01", 2000, 2001, [], _nome("2000/01", "cn"), obs=_SO_CAM
 
 for _t in ("2001/02", "2002/03", "2004/05"):
     _a = int(_t[:4])
-    EDICOES.append(_e(_t, _a, _a + 1, [], _nome(_t, "lm"), obs=_SO_CAMPEAO))
+    # 2001/02 e 2004/05: o vice (Moca FC) só pela Wikipédia es (DOM1-010; importar.VICES_WIKI)
+    _obs = _SO_CAMPEAO if _t == "2002/03" else (_SO_CAMPEAO + "; o vice (Moca FC) só pela Wikipédia es (Primera División "
+                                                 "de República Dominicana, tabela de campeões da Liga Mayor)")
+    EDICOES.append(_e(_t, _a, _a + 1, [], _nome(_t, "lm"), obs=_obs))
 # Campeonato Nacional de 2005 e 2006 (sem Liga Mayor: o mais alto do ano)
 for _a, _pg in ((2005, "domrep06"), (2006, "domrep07")):
     _i = _linha(_pg, r"XXXV?I+ Torneo Nacional.*")

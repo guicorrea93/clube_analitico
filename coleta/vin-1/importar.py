@@ -1,7 +1,8 @@
 """Junta as fontes da 1ª divisão de São Vicente e Granadinas e grava o pacote em data/coleta/vin-1/pacote/ e o relatório em docs/coleta/vin-1.md.
 
 Fonte: RSSSF (lista de campeões stvinchamp.html; uma página por temporada, stvinAA.html e stvinAAAA.html: jogos, autores
-dos gols e tabelas). Copiado de coleta/atg-1/importar.py em 16/12/2026 (a ESPN não cobre a liga).
+dos gols e tabelas); 2003/04 e 2014/15 pelo Searchlight e pelo ogol (D-143, D-144). Copiado de coleta/atg-1/importar.py em
+16/12/2026 (a ESPN não cobre a liga).
 
 Uso: python coleta/vin-1/importar.py
 """
@@ -22,7 +23,8 @@ import outras_fontes  # noqa: E402
 from clubes_vin import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, NAO_REBAIXADOS, REBAIXADOS_OUTRAS_FONTES  # noqa: E402
+from explicacoes import (CORRIGE, EXPLICACOES, EXTRAS, FONTE_CLASSIFICACAO, NAO_REBAIXADOS, NUM_CLUBES,  # noqa: E402
+                         ORDEM_MANUAL, POSICOES_OUTRAS_FONTES, REBAIXADOS_OUTRAS_FONTES)
 from ler_rsssf import VICES_PAGINA, campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -41,8 +43,18 @@ ORDEM_POR_FASE: set[str] = {"2013/14"}   # a fase de zonas e o Super 8 (a págin
 # tabela da classificação escolhida à mão (página:linha): a "Final Table" de 2016 só tem os 4 primeiros; os outros entram pela
 # tabela de abril (classificacao_comum.completar, na ordem dela)
 TABELA_CLASSIFICACAO = {"2016": "stvin2016:154"}
+# edição com parte dos jogos e sem tabela, mas com todas as fases (2014/15, do ogol: faltam só os jogos de um clube): a
+# classificação é a calculada, pela D-02, e não a lista de campeões
+CALCULADA: set[str] = {"2014/15"}
+# fase final em liga sem tabela publicada: a ordem dentro dela é a dos pontos dos jogos dela (D-02), não a da campanha toda
+ORDEM_PELA_FASE: dict[str, tuple[str, str]] = {"2014/15": ("Fase final", "Super 8")}
 TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}
+
+
+def so_pagina(e: Edicao) -> bool:
+    """Sem jogos ou com parte deles: a classificação é a tabela da página (ou a lista de campeões)."""
+    return bool(e.sem_jogos or e.incompleta) and e.temporada not in CALCULADA
 
 
 def nome_fase(f: str, fases: set[str]) -> str:
@@ -56,7 +68,7 @@ def id_edicao(e: Edicao) -> str:
 
 
 def especial(esp: str) -> str:
-    return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p"}.get(esp, "")
+    return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p", "emp": "emp"}.get(esp, "")
 
 
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
@@ -64,7 +76,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     log: list[str] = list(p["log"])
     for x in EXTRAS.get(e.temporada, []):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
-                           "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
+                           "grupo": x.get("grupo", ""), "esp": x.get("esp", ""), "extra": x, "j": None})
     for j in [j for j in p["jogos"] if not j["m"] or not j["v"]]:
         log.append(f"linha lida como jogo e descartada (clube não reconhecido): {j['j'].texto} «{j['j'].mandante} x {j['j'].visitante}»")
         p["jogos"].remove(j)
@@ -73,7 +85,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     fases = {j["fase"] for j in jogos}
     # campanha de cada clube (resultado oficial; W.O. vale vitória) e fase mais longe
     clubes = sorted({x for j in jogos for x in (j["m"], j["v"]) if x})
-    if e.sem_jogos or e.incompleta:   # sem jogos (ou com parte deles): os clubes são também os da tabela final
+    if so_pagina(e):   # sem jogos (ou com parte deles): os clubes são também os da tabela final
         clubes = sorted(set(clubes) | {r["clube"] for tb in p["tabelas"] for r in tb["linhas"] if r["clube"]})
     calc = soma(jogos, set(clubes))
     nivel: dict[str, int] = defaultdict(int)
@@ -87,6 +99,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
+            "camp_lista": cps.get(e.temporada, ""),
             "final": final, "fases": fases}
 
 
@@ -103,7 +116,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
            b["linhas"][0]["pos"] == len(a["linhas"]) + 1]
     cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes)]
     pub = max(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]), default=None)
-    if e.sem_jogos or e.incompleta:   # sem jogos: as tabelas publicadas são a classificação
+    if so_pagina(e):   # sem jogos: as tabelas publicadas são a classificação
         ts = [tb for tb in p["tabelas"] if tb.get("sem_conferencia")]
         pub = None
     if pub is None and not {r["clube"] for tb in ts for r in tb["linhas"]} >= set(clubes):
@@ -125,7 +138,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             pub = {**juntas[0], "linhas": ls_, "fonte": " + ".join(dict.fromkeys(tb["fonte"] for tb in juntas))}
     if e.temporada in TABELA_CLASSIFICACAO:
         pub = next(tb for tb in p["tabelas"] if f'{tb["fonte"]}:{tb["t"].linha}' == TABELA_CLASSIFICACAO[e.temporada])
-    if e.sem_jogos or e.incompleta:   # tabela final só com pontos (1999: "1.Roots Alley Ballers  32"; como na cuw-1, CUW1-005)
+    if so_pagina(e):   # tabela final só com pontos (1999: "1.Roots Alley Ballers  32"; como na cuw-1, CUW1-005)
         from ler_rsssf import linhas as _ls_pagina
         for pg, ini, fim in list(e.trechos) + list(e.tabelas):
             sp = classificacao_comum.tabela_so_pontos(_ls_pagina(pg), ini or 0, fim or 10 ** 6, clube, e.ano_inicio, pg,
@@ -146,7 +159,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                                                                f"{pv} por vitória e 1 por empate; HON1-005)"),
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
-    elif e.sem_jogos or e.incompleta:   # sem tabela: só o campeão e o vice (anos sem página e era amadora)
+    elif so_pagina(e):   # sem tabela: só o campeão e o vice (anos sem página e era amadora)
         vice = VICES.get(e.temporada, "")
         for nome in [campeao or ""] + re.split(r"\s+and\s+|,\s*", vice):
             c = nome if nome == campeao else clube(nome.strip(), e.ano_inicio)
@@ -166,7 +179,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     # sem a campanha, com a fonte da lista)
     sem_campanha = lambda c: {"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                               "ajuste": None, "obs": "", "fonte": "lista de campeões da RSSSF (stvinchamp.html)"}
-    if campeao and linhas and not any(r["clube"] == campeao for r in linhas) and (e.sem_jogos or e.incompleta):
+    if campeao and linhas and not any(r["clube"] == campeao for r in linhas) and so_pagina(e):
         linhas.insert(0, sem_campanha(campeao))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
@@ -174,16 +187,28 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.insert(0, c)
     # vice da lista (da RSSSF; da Wikipédia onde ela não tem) logo abaixo do campeão
     vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao else None
-    if vice and vice != campeao and linhas and not any(r["clube"] == vice for r in linhas) and (e.sem_jogos or e.incompleta):
+    if vice and vice != campeao and linhas and not any(r["clube"] == vice for r in linhas) and so_pagina(e):
         linhas.insert(1, sem_campanha(vice))
     if vice and vice != campeao and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas):
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
     # clube da fase de liga fora da tabela escolhida (revisão de 03/12, SUR1-003)
-    classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
-    if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
+    classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, so_pagina(e))
+    if not so_pagina(e):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
+        if e.temporada in ORDEM_PELA_FASE and linhas:   # a fase final sem tabela: pelos pontos dos jogos dela (VIN1-005)
+            f, rot = ORDEM_PELA_FASE[e.temporada]
+            cs = {x for j in p["jogos"] if j["fase"] == f for x in (j["m"], j["v"])}
+            sf = soma([j for j in p["jogos"] if j["fase"] == f], cs)
+            ch = lambda r: (r["clube"] != campeao, -pontos(sf[r["clube"]][1], sf[r["clube"]][2], sf[r["clube"]][3]),  # noqa: E731
+                            -(sf[r["clube"]][4] - sf[r["clube"]][5]), -sf[r["clube"]][4], r["clube"])
+            de_cima = sorted([r for r in linhas if r["clube"] in cs], key=ch)
+            linhas = de_cima + [r for r in linhas if r["clube"] not in cs]
+            for r in de_cima:
+                x = sf[r["clube"]]
+                r["nota"] = (f"{rot}: {x[0]} J, {pontos(x[1], x[2], x[3])} pts, {x[4]}-{x[5]} (a ordem no {rot} é pelos pontos "
+                             "dos jogos dele, D-02; os números são os de todos os jogos)")
     elif e.temporada in ORDEM_POR_FASE and linhas:
         # tabelas dos grupos completas e o mata-mata na página (faltam só os jogos dos grupos): a fase alcançada manda, a ordem
         # da tabela vale dentro de cada fase, e o vencedor da disputa do 3º lugar fica em 3º (como na D-02)
@@ -194,6 +219,30 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.sort(key=lambda r: (-min(nivel.get(r["clube"], 0), teto), r["clube"] not in terceiro))
         if campeao and linhas[0]["clube"] != campeao:
             linhas.insert(0, linhas.pop(next(k for k, r in enumerate(linhas) if r["clube"] == campeao)))
+    if e.temporada in POSICOES_OUTRAS_FONTES:   # edição sem tabela: posições e pontos de outra fonte (VIN1-006)
+        for pos, nome, j_, pts, fonte in POSICOES_OUTRAS_FONTES[e.temporada]:
+            c = clube(nome, e.ano_inicio)
+            r = next((r for r in linhas if r["clube"] == c), None)
+            if r is None:
+                r = sem_campanha(c)
+                linhas.append(r)
+            r.update(pos_pagina=pos, fonte=fonte)
+            r["j"] = j_ if j_ is not None else r["j"]
+            r["pts"] = pts if pts is not None else r["pts"]
+        linhas.sort(key=lambda r: r.get("pos_pagina") or 10 ** 6)
+    if e.temporada in ORDEM_MANUAL:   # ordem final de outra fonte (VIN1-003, VIN1-004)
+        ordem, nota = ORDEM_MANUAL[e.temporada]
+        assert set(ordem) == {r["clube"] for r in linhas}, (e.temporada, set(ordem) ^ {r["clube"] for r in linhas})
+        antes = [r["clube"] for r in linhas]
+        linhas.sort(key=lambda r: ordem.index(r["clube"]))
+        mudou = [k for k, r in enumerate(linhas) if antes.index(r["clube"]) != k]
+        for k, r in enumerate(linhas):
+            r["pos_pagina"] = None
+            if mudou and mudou[0] <= k <= mudou[-1]:
+                r["nota"] = nota
+    for r in linhas:
+        if (e.temporada, r["clube"]) in FONTE_CLASSIFICACAO:
+            r["fonte"] = FONTE_CLASSIFICACAO[(e.temporada, r["clube"])]
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
     if e.temporada in REBAIXADOS_OUTRAS_FONTES:   # rebaixado que a página não marca (HON1-003)
         nome, fonte = REBAIXADOS_OUTRAS_FONTES[e.temporada]
@@ -208,7 +257,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         r["nota"] = f"não rebaixado: {motivo}"
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
-    if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
+    if so_pagina(e):   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
         classificacao_comum.posicao_da_pagina(linhas)
     return linhas
 
@@ -240,8 +289,9 @@ def gravar(eds: list[dict]) -> None:
         "rotulo_painel": "Vicentino", "menu_painel": "São Vicente e Granadinas · 1ª divisão", "do_painel": "do Campeonato Vicentino",
         "o_painel": "o Campeonato Vicentino",
         "observacao": "Campeonato nacional de clubes de São Vicente e Granadinas (Premier Division) de 1961 a 2026, uma edição "
-                      "por título da lista de campeões da RSSSF (17 títulos), e os campeonatos de 2007/08 e 2020/21, abandonados "
-                      "sem campeão. Os campeonatos regionais da mesma lista ficam de fora."},
+                      "por título (16 títulos: a lista de campeões da RSSSF, com 2003/04 e 2004/05 pela imprensa da época e sem "
+                      "a 2005/06, que é a liga de 2004/05), e os campeonatos de 2007/08 e 2020/21, abandonados sem campeão. Os "
+                      "campeonatos regionais da mesma lista ficam de fora."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     _csv("paises.csv", ["codigo", "nome", "confederacao"], [["VIN", "São Vicente e Granadinas", "CONCACAF"]])
     L = defaultdict(list)
@@ -309,6 +359,11 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            if j["esp"] == "emp":   # "A drw B": empate sem placar conhecido (VIN1-008)
+                obs.append("empate sem placar conhecido (a página diz só que foi empate)")
+                gm = gv = None
+            if j.get("obs_extra"):   # explicacoes.CORRIGE
+                obs.append(j["obs_extra"])
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None
@@ -334,9 +389,12 @@ def gravar(eds: list[dict]) -> None:
                     for g in gs:
                         L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], "RSSSF"])
                         autor_ed += 1
+            if ex and ex.get("nomes"):   # nomes da outra fonte (ogol, 2014/15)
+                for lado, nm in zip(("m", "v"), ex["nomes"]):
+                    nomes_fonte[j[lado]][f"{ex.get('fonte', 'rsssf').lower()}:{nm}"].append(e.ano_inicio)
             if ex:
                 for lado, jog, mi, tp in ex.get("gols", []):
-                    L["gols"].append([pid, lado, jog, mi, None, tp, "RSSSF"])
+                    L["gols"].append([pid, lado, jog, mi, None, tp, ex.get("fonte", "RSSSF")])
                     autor_ed += 1
                 if ex.get("obs"):
                     obs.append(ex["obs"])
@@ -344,7 +402,7 @@ def gravar(eds: list[dict]) -> None:
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
-            rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
+            rodada, data, hora = (x.rodada if x else ex.get("rodada")), (x.data if x else ex.get("data")), None
             base = ("espn" if x.texto.startswith("espn:") else "wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
             fonte_id = ((x.texto if base == "espn" else f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}")
                         if x else ex["fonte_id"])
@@ -380,7 +438,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
-                                  {"espn": "ESPN", "wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
+                                  (ex or {}).get("fonte") or {"espn": "ESPN", "wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -388,8 +446,10 @@ def gravar(eds: list[dict]) -> None:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
                                              classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
-            if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
-                so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
+            if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1961)
+                # o nome como na lista da RSSSF (VIN1-013: era "wikipedia:")
+                nm = d["camp_txt"] if r["clube"] == d["campeao"] and d["camp_txt"] else r["clube"]
+                so_tabela[r["clube"]][f"rsssf:{nm}"].append(e.ano_inicio)
             elif r["clube"] in CLUBES:   # clube só da tabela só com pontos (Juventus, 1999) também entra no clubes.csv
                 so_tabela[r["clube"]][f"rsssf:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)
@@ -418,7 +478,8 @@ def gravar(eds: list[dict]) -> None:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, fonte])
                 if (ca := clube(ctxt, e.ano_inicio)) in CLUBES:   # clube só da lista de artilheiros também entra no clubes.csv
                     so_tabela[ca][f"rsssf:{ctxt}"].append(e.ano_inicio)
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        elif gols_ed and autor_ed >= 0.95 * gols_ed and not e.incompleta:
+            # (com parte dos jogos, a contagem não é a artilharia da liga: VIN1-007, D-75)
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())
@@ -428,19 +489,22 @@ def gravar(eds: list[dict]) -> None:
         # edição
         final = d["final"]
         vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
+        n_clubes, motivo_n = NUM_CLUBES.get(e.temporada, (len(d["clubes"]), ""))
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else [])),
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else []) +
+                                       ([e.fontes_extra] if e.fontes_extra else [])),
                              "; ".join(x for x in (e.obs, e.incompleta and f"jogos incompletos: {e.incompleta}", e.sem_campeao,
+                                                   motivo_n and f"{n_clubes} clubes: {motivo_n}",
                                                    e.pontos_fora and f"pontuação: {e.pontos_fora} (a classificação é a tabela publicada)")
                                        if x)])
         n_tab = 0 if e.sem_jogos or e.incompleta else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
-                                 f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, '-')})" +
+                                 f"campeão {d['campeao']} (RSSSF: {d['camp_lista'] or '-'}; Wikipédia: {WIKI.get(e.temporada, '-')})" +
                                  ("; divergências explicadas no relatório" if n_div else "")])
     # clubes
     for c in set(so_tabela) - usados:
@@ -547,14 +611,16 @@ def relatorio(eds: list[dict]) -> None:
     n_inc = sum(1 for d in eds if d["e"].incompleta)
     linhas = ["# Campeonato Vicentino (campeonato nacional de clubes de São Vicente e Granadinas) — coleta de dados", "",
               "Gerado por `python coleta/vin-1/importar.py`. Pacote em `data/coleta/vin-1/pacote/`.", "",
-              f"**Edições:** {n_ed}, uma por título do campeonato nacional, como a lista de campeões da RSSSF (`stvinchamp.html`, "
-              "17 títulos de 1961 a 2026; os anos \"not known\" e \"not held\" sem edição), e os campeonatos de 2007/08 e "
-              "2020/21, abandonados sem campeão. Escopo aprovado pelo Guilherme em 16/12/2026 (opção A): de cada página só o "
-              "campeonato nacional (Premier Division); os campeonatos regionais da lista, a 1ª e a 2ª divisões e as copas ficam "
-              "de fora.", "",
-              f"**Edições sem jogos ({n_sem}) e com parte dos jogos ({n_inc}):** 1961, 2012 e 2014/15 só com o campeão; até "
-              "2018/19 as páginas têm só parte dos jogos.", "",
-              "**Fonte:** RSSSF (`data/coleta/vin-1/rsssf/`). A ESPN não cobre a liga.", "",
+              f"**Edições:** {n_ed}, uma por título do campeonato nacional (16 títulos de 1961 a 2026: a lista de campeões da "
+              "RSSSF, `stvinchamp.html`, com 2003/04 e 2004/05 pela imprensa da época e sem a 2005/06, D-143; os anos \"not "
+              "known\" e \"not held\" sem edição), e os campeonatos de 2007/08 e 2020/21, abandonados sem campeão. Escopo aprovado "
+              "pelo Guilherme em 16/12/2026 (opção A): de cada página só o campeonato nacional (Premier Division); os "
+              "campeonatos regionais da lista, a 1ª e a 2ª divisões e as copas ficam de fora.", "",
+              f"**Edições sem jogos ({n_sem}) e com parte dos jogos ({n_inc}):** 1961 e 2012 só com o campeão (2012 também com "
+              "o vice e o 3º do Searchlight); 2003/04 só com a final (Searchlight); 2014/15 com os jogos do ogol, sem os do K&R "
+              "Strikers (D-144); até 2018/19 as páginas têm só parte dos jogos.", "",
+              "**Fonte:** RSSSF (`data/coleta/vin-1/rsssf/`); 2003/04 e parte de 2010/11, 2012, 2013/14 e 2016 pelo Searchlight "
+              "(jornal de Kingstown); 2014/15 pelo ogol (`data/cache/ogol-vin-1/78880.json`). A ESPN não cobre a liga.", "",
               "**Clubes:** nomes e identidades no começo de `coleta/vin-1/clubes_vin.py` (sem os nomes de patrocinador: Nemwil "
               "Hope International = Hope International, Universal Mufflers Samba = Samba...).", "",
               "**Pontos:** 3 por vitória.", "",
@@ -572,9 +638,10 @@ def relatorio(eds: list[dict]) -> None:
         especiais = []
         for j in d["p"]["jogos"]:
             x = j["j"]
-            if x and j["esp"] in ("wo_m", "wo_v", "awd", "abd", "anulado", "n/p"):
+            if x and j["esp"] in ("wo_m", "wo_v", "awd", "abd", "anulado", "n/p", "emp"):
                 rot = {"wo_m": "W.O./pontos para o mandante", "wo_v": "W.O./pontos para o visitante", "awd": "decidido fora de campo",
-                       "abd": "abandonado/suspenso, sem valer", "anulado": "anulado", "n/p": "não jogado"}[j["esp"]]
+                       "abd": "abandonado/suspenso, sem valer", "anulado": "anulado", "n/p": "não jogado",
+                       "emp": "empate sem placar conhecido"}[j["esp"]]
                 if x.nota in ("bt", "lt"):   # "A bt B": a página diz só quem venceu
                     rot = f"vitória do {'mandante' if j['esp'] == 'wo_m' else 'visitante'} sem placar conhecido"
                 placar = f" {x.gm}-{x.gv}" if x.gm is not None else ""

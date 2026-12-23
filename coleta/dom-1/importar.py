@@ -29,15 +29,51 @@ import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
-# ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
-# de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
+# ordem das fases (quanto maior, mais longe o clube chegou). 2019 (Apertura e Clausura como fases da edição, com a Gran
+# Final entre os campeões dos dois): pela D-02 conta a fase alcançada também nos playoffs de cada torneio (DOM1-002): a
+# semifinal do Apertura ou do Clausura vale como semifinal (4), a final de um torneio fica entre a semifinal e a Gran Final (5)
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Segunda fase": 1, "Fase final": 3,
               "Quartas de final": 3, "Semifinal": 4, "Final": 6, "Desempate do título": 6, "Final dos grupos": 4, "Repescagem": 1,
-              "Finalíssima": 7, "Triangulares": 4, "Disputa do 3º lugar": 4}
+              "Finalíssima": 7, "Triangulares": 4, "Disputa do 3º lugar": 4,
+              "Semifinal do Apertura": 4, "Semifinal do Clausura": 4, "Final do Apertura": 5, "Final do Clausura": 5}
+# ordem das fases no fases.csv e nos ids dos jogos: a de NIVEL_FASE, mas os playoffs de cada torneio ficam junto do torneio
+# (ordem da página), como antes do DOM1-002
+ORDEM_FASE = {**NIVEL_FASE, "Semifinal do Apertura": 0, "Semifinal do Clausura": 0, "Final do Apertura": 0,
+              "Final do Clausura": 0}
+# punição publicada na tabela de um torneio do ano (2019): o motivo, como a página diz (DOM1-003)
+MOTIVO_AJUSTE = {("2019", "Moca FC"): "1 ponto a menos por incidentes na semifinal do Apertura (RSSSF, tabela do Clausura: "
+                                      "\"Moca 1 point deducted for incidents at semifinal Apertura\")"}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
-TOPS: dict[str, list] = {}
-TOPS_FONTE: dict[str, str] = {}
+# vice que a RSSSF não dá e a Wikipédia es dá (Primera División de República Dominicana, tabela de campeões da Liga Mayor;
+# DOM1-010)
+VICES_WIKI = {"2001/02": "Moca FC", "2004/05": "Moca FC"}
+# artilheiros (DOM1-011; D-75: só onde duas fontes se conferem): a Wikipédia es (Liga Dominicana de Fútbol, "Campeones de
+# la LDF" e "Goleadores por temporada": só a temporada regular) e a en (Liga Dominicana de Fútbol, "Top Scorer(s)"); 2007:
+# a RSSSF (domrep07a, "Topscorer (Oct 1)") e a Wikipédia en (Primera División de Republica Dominicana, "Best scorers").
+# Ficam de fora: 2017 (es: Armando Maita 11; en: Maita, Mauro Gómez e Woodensky Cherenfant com 10), 2025/26 (es: Daniel
+# Jamesley 26; en: 20) e a Liga Mayor só com a en (2001/02, 2004/05, 2009, 2011/12, 2012/13, 2014)
+_ES_EN = "Wikipédia es (Liga Dominicana de Fútbol: campeões e goleadores por temporada, só a temporada regular) e Wikipédia en (Liga Dominicana de Fútbol)"
+TOPS: dict[str, list] = {
+    "2007": [("Wilson Sarilux", "San Cristóbal", 18)],
+    "2015": [("Jonathan Faña", "Bauger FC", 17)],
+    "2016": [("Anderson Arias", "Barcelona Atlético", 11)],
+    "2018": [("Fredys Arrieta", "Atlético San Francisco", 18)],
+    "2019": [("Pablo Marisi", "Atlético Pantoja", 13)],
+    "2020": [("Daniel Jamesley", "Universidad OyM", 7)],
+    "2021": [("Juan David Díaz", "Atlético Pantoja", 18)],
+    "2022": [("Gustavo Azcona", "Moca FC", 14)],
+    "2023": [("Leonardo Becerra", "Atlántico FC", 18)],
+    "2024": [("Rivaldo Correa", "Cibao FC", 21), ("Luis Espinal", "Atlético Pantoja", 21)],
+}
+TOPS_FONTE: dict[str, str] = {t: _ES_EN for t in TOPS} | {
+    "2007": "RSSSF (domrep07a, \"Topscorer (Oct 1)\": \"Wilson Sarilú (or Sarilux)\") e Wikipédia en (Primera División de "
+            "Republica Dominicana, \"Best scorers\": \"Wilson Sarilux\")"}
+# nome de época de um clube que tem jogos, só na lista de campeões (D-82, DOM1-005): clube -> nome na lista da RSSSF
+NOME_DE_EPOCA = {"Barcelona Atlético": "Bancredicard"}
+# nomes do ogol que não são do clube (DOM1-018): o ogol põe o escudo do "Don Bosco" (outra página, 237269) nos jogos do
+# Jarabacoa FC de 2023 em diante; o escudo do Jarabacoa FC é o da página dele ("Jarabacoa  FC", 57127)
+OGOL_FORA = {"Jarabacoa FC": {"ogol:Don Bosco"}}
 
 
 def nome_fase(f: str, fases: set[str]) -> str:
@@ -131,16 +167,39 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                                                                f"{pv} por vitória e 1 por empate; HON1-005)"),
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
+        # edição com Apertura e Clausura (2019): a base é a tabela de um torneio; a punição publicada na tabela do outro
+        # torneio também vale (DOM1-003: Moca FC -1 no Clausura)
+        if e.torneios and pub.get("t") is not None and pub["t"].fase in ("Apertura", "Clausura"):
+            vistos_f = {pub["t"].fase}
+            for tb in p["tabelas"]:
+                f = tb["t"].fase
+                if f in vistos_f or f not in ("Apertura", "Clausura") or not tb.get("ok"):
+                    continue
+                vistos_f.add(f)
+                for x in tb["linhas"]:
+                    if None in (x["v"], x["e"], x["d"], x["pts"]):
+                        continue
+                    aj = x["pts"] - pontos(x["v"], x["e"], x["d"])
+                    r = next((r for r in linhas if r["clube"] == x["clube"]), None)
+                    if aj and r is not None and r["pts"] is not None:
+                        r["ajuste"] = (r["ajuste"] or 0) + aj
+                        r["pts"] += aj
+                        r["motivo_ajuste"] = MOTIVO_AJUSTE.get((e.temporada, r["clube"]),
+                                                               f"punição/bônus de pontos (tabela publicada do {f})")
     elif e.sem_jogos or e.incompleta:   # sem tabela: só o campeão e o vice (anos sem página e era amadora)
         vice = VICES.get(e.temporada, "")
         for nome in [campeao or ""] + re.split(r"\s+and\s+|,\s*", vice):
             c = nome if nome == campeao else clube(nome.strip(), e.ano_inicio)
             if c and all(r["clube"] != c for r in linhas):
+                wiki = c != campeao and e.temporada in VICES_WIKI
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                                "ajuste": None, "obs": "",
                                "fonte": ("RSSSF (o vice da final, na página da temporada)"
                                          if c != campeao and e.temporada in VICES_PAGINA
-                                         else "lista de campeões da RSSSF (domrepchamp.html; campeão e vice)")})
+                                         else "Wikipédia es (Primera División de República Dominicana, tabela de campeões da "
+                                              "Liga Mayor; a RSSSF não dá o vice)" if wiki
+                                         else "lista de campeões da RSSSF (domrepchamp.html; campeão e vice)"),
+                               **({"nota": "vice só na Wikipédia es"} if wiki else {})})
     else:
         for c in clubes:
             x = calc.get(c, [0] * 6)
@@ -228,7 +287,7 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
-        ordem_f = sorted(fases, key=lambda f: (NIVEL_FASE.get(f, 0),
+        ordem_f = sorted(fases, key=lambda f: (ORDEM_FASE.get(f, 0),
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
@@ -366,6 +425,8 @@ def gravar(eds: list[dict]) -> None:
                                              classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
+                if r["clube"] in NOME_DE_EPOCA:   # D-82: "Bancredicard" entre os nomes do Barcelona Atlético
+                    nomes_fonte[r["clube"]][f"rsssf:{NOME_DE_EPOCA[r['clube']]}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -407,7 +468,8 @@ def gravar(eds: list[dict]) -> None:
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else [])),
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else []) +
+                                       (["Wikipédia es (vice)"] if e.temporada in VICES_WIKI else [])),
                              "; ".join(x for x in (e.obs, e.incompleta and f"jogos incompletos: {e.incompleta}", e.sem_campeao,
                                                    e.pontos_fora and f"pontuação: {e.pontos_fora} (a classificação é a tabela publicada)")
                                        if x)])
@@ -422,6 +484,9 @@ def gravar(eds: list[dict]) -> None:
         nomes_fonte[c] = so_tabela[c]
     # nomes do ogol (escudos; revisão de 03/12, CL4-035 e HON1-007): só quando há calendários em data/cache/ogol-dom-1/
     nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
+    for c, fora in OGOL_FORA.items():   # DOM1-018
+        for nf in fora:
+            nomes_fonte[c].pop(nf, None)
     for c in sorted(usados):
         cid, prov, pais_c = CLUBES[c]
         partes = []
@@ -531,10 +596,14 @@ def relatorio(eds: list[dict]) -> None:
               "o campeão (a RSSSF não tem páginas; 1994 com o vice); 2006, parte da 1ª fase e o mata-mata.", "",
               "**Fonte:** RSSSF (`data/coleta/dom-1/rsssf/`). A ESPN não cobre a liga; o ogol só para os escudos.", "",
               "**Clubes:** nomes e identidades no começo de `coleta/dom-1/clubes_dom.py` (CD/Deportivo/Atlético Pantoja; Barcelona "
-              "FC = Barcelona Atlético; Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) = Moca FC; Don Bosco (Jarabacoa) = SDB "
-              "Jarabacoa = Jarabacoa FC; San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real "
-              "separados). Homônimos de clubes do banco levam o país: Sporting (República Dominicana), Santos (República "
-              "Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal (República Dominicana).", "",
+              "FC = Barcelona Atlético = Bancredicard (nome de época, D-82); Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) "
+              "= Moca FC; Don Bosco (Jarabacoa) = SDB Jarabacoa = Don Bosco Jarabacoa (2005-2014), separado do Jarabacoa FC "
+              "(2018 em diante, D-81); \"La Romana\" de 2005 e 2007 separado do Delfines del Este (D-83); San Cristóbal FC e "
+              "Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Baninter e Don Bosco Jarabacoa (D-85), Salcedo e "
+              "Salcedo FC (D-86) separados; em 2006, as seleções provinciais com nome de clube de outro ano ficam em "
+              "cadastros \"(seleção provincial)\", D-84). Homônimos de clubes do banco levam o país: Sporting (República "
+              "Dominicana), Santos (República Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal "
+              "(República Dominicana).", "",
               "**Pontos:** 3 por vitória.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",
               "|---|---|---|---|---|---|---|---|"]
@@ -580,6 +649,7 @@ if __name__ == "__main__":
     cps = campeoes()
     from ler_rsssf import vices, vices_texto
     VICES.update(vices())   # vice da lista de campeões da RSSSF
+    VICES.update({t: v for t, v in VICES_WIKI.items() if t not in VICES})   # e, onde ela não dá, o da Wikipédia es
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

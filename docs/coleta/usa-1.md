@@ -287,7 +287,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 ### 2008
 
 - ESPN: 220 jogos casados
-- abandonado/suspenso, sem valer — DC United Houston Dynamo (2008-06-04): abandoned at 0-0 in 16'
+- abandonado/suspenso, sem valer — DC United Houston Dynamo (2008-06-04): abandoned at 0-0 in 16' due to bad weather conditions
 
 ### 2009
 

@@ -141,15 +141,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-ouverture-0086,2002 Ouverture,Fase única,,11,2002-05-05,,Zénith,Triomphe,3,1,,,,,,,RSSSF,rsssf:haiti02:159,,
 2002-ouverture-0087,2002 Ouverture,Fase única,,11,2002-05-05,,Tempête,FICA,1,0,,,,,,,RSSSF,rsssf:haiti02:160,,
 2002-ouverture-0088,2002 Ouverture,Fase única,,11,2002-05-05,,Aigle Noir,Valencia de Léogâne,1,0,,,,,,,RSSSF,rsssf:haiti02:161,,
-2002-ouverture-0089,2002 Ouverture,Fase única,,12,2002-05-10,,Baltimore,Roulado,1,0,,,,,,,RSSSF,rsssf:haiti02:165,,
-2002-ouverture-0090,2002 Ouverture,Fase única,,12,2002-05-10,,Racing des Gonaïves,Racing Club Haïtien,0,0,,,,,,,RSSSF,rsssf:haiti02:166,,
-2002-ouverture-0091,2002 Ouverture,Fase única,,12,2002-05-10,,Triomphe,Tempête,1,1,,,,,,,RSSSF,rsssf:haiti02:167,,
-2002-ouverture-0092,2002 Ouverture,Fase única,,12,2002-05-10,,FICA,Zénith,0,2,,,,,,,RSSSF,rsssf:haiti02:168,,
-2002-ouverture-0093,2002 Ouverture,Fase única,,12,2002-05-10,,Carioca,Aigle Noir,,,,,abd,,,,RSSSF,rsssf:haiti02:169,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 85'
-2002-ouverture-0094,2002 Ouverture,Fase única,,12,2002-05-10,,Don Bosco,Cavaly,1,0,,,,,,,RSSSF,rsssf:haiti02:170,,
-2002-ouverture-0095,2002 Ouverture,Fase única,,12,2002-05-10,,Violette,AS Capoise,2,2,,,,,,,RSSSF,rsssf:haiti02:171,,
-2002-ouverture-0096,2002 Ouverture,Fase única,,12,2002-05-10,,Valencia de Léogâne,Excelsior Club,1,0,,,,,,,RSSSF,rsssf:haiti02:172,,
-2002-ouverture-0097,2002 Ouverture,Fase única,,12,2002-05-10,,Carioca,Aigle Noir,1,1,,,,,,,RSSSF,rsssf:haiti02:174,,jogo repetido (o primeiro foi suspenso)
+2002-ouverture-0089,2002 Ouverture,Fase única,,12,,,Baltimore,Roulado,1,0,,,,,,,RSSSF,rsssf:haiti02:165,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0090,2002 Ouverture,Fase única,,12,,,Racing des Gonaïves,Racing Club Haïtien,0,0,,,,,,,RSSSF,rsssf:haiti02:166,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0091,2002 Ouverture,Fase única,,12,,,Triomphe,Tempête,1,1,,,,,,,RSSSF,rsssf:haiti02:167,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0092,2002 Ouverture,Fase única,,12,,,FICA,Zénith,0,2,,,,,,,RSSSF,rsssf:haiti02:168,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0093,2002 Ouverture,Fase única,,12,,,Carioca,Aigle Noir,,,,,abd,,,,RSSSF,rsssf:haiti02:169,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 85'; data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0094,2002 Ouverture,Fase única,,12,,,Don Bosco,Cavaly,1,0,,,,,,,RSSSF,rsssf:haiti02:170,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0095,2002 Ouverture,Fase única,,12,,,Violette,AS Capoise,2,2,,,,,,,RSSSF,rsssf:haiti02:171,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0096,2002 Ouverture,Fase única,,12,,,Valencia de Léogâne,Excelsior Club,1,0,,,,,,,RSSSF,rsssf:haiti02:172,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
+2002-ouverture-0097,2002 Ouverture,Fase única,,12,,,Carioca,Aigle Noir,1,1,,,,,,,RSSSF,rsssf:haiti02:174,,data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo); jogo repetido (o primeiro foi suspenso)
 2002-ouverture-0098,2002 Ouverture,Fase única,,13,2002-05-16,,Aigle Noir,Violette,0,0,,,,,,,RSSSF,rsssf:haiti02:178,,
 2002-ouverture-0099,2002 Ouverture,Fase única,,13,2002-05-17,,FICA,Cavaly,0,2,,,,,,,RSSSF,rsssf:haiti02:180,,
 2002-ouverture-0100,2002 Ouverture,Fase única,,13,2002-05-19,,Valencia de Léogâne,Don Bosco,0,0,,,,,,,RSSSF,rsssf:haiti02:182,,
@@ -166,15 +166,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-ouverture-0111,2002 Ouverture,Fase única,,14,2002-05-26,,Baltimore,Zénith,2,0,,,,,,,RSSSF,rsssf:haiti02:199,,
 2002-ouverture-0112,2002 Ouverture,Fase única,,14,2002-05-27,,Racing Club Haïtien,Excelsior Club,1,0,,,,,,,RSSSF,rsssf:haiti02:201,,
 2002-ouverture-0113,2002 Ouverture,Fase única,,14,2002-10-27,,Cavaly,Valencia de Léogâne,0,0,,,,,,,RSSSF,rsssf:haiti02:203,,
-2002-cloture-0001,2002 Clôture,Fase única,,1,2002-08-02,,Aigle Noir,Racing Club Haïtien,2,0,,,,,,,RSSSF,rsssf:haiti02:241,,
-2002-cloture-0002,2002 Clôture,Fase única,,1,2002-08-02,,Excelsior Club,AS Capoise,1,0,,,,,,,RSSSF,rsssf:haiti02:242,,
-2002-cloture-0003,2002 Clôture,Fase única,,1,2002-08-02,,Zénith,Violette,1,1,,,,,,,RSSSF,rsssf:haiti02:243,,
-2002-cloture-0004,2002 Clôture,Fase única,,1,2002-08-02,,Triomphe,Baltimore,1,1,,,,,,,RSSSF,rsssf:haiti02:244,,
-2002-cloture-0005,2002 Clôture,Fase única,,1,2002-08-02,,FICA,Roulado,1,0,,,,,,,RSSSF,rsssf:haiti02:245,,
-2002-cloture-0006,2002 Clôture,Fase única,,1,2002-08-02,,Tempête,Don Bosco,2,0,,,,,,,RSSSF,rsssf:haiti02:246,,
-2002-cloture-0007,2002 Clôture,Fase única,,1,2002-08-02,,Valencia de Léogâne,Racing des Gonaïves,0,0,,,,,,,RSSSF,rsssf:haiti02:247,,
-2002-cloture-0008,2002 Clôture,Fase única,,1,2002-08-02,,Cavaly,Carioca,,,,,abd,,,,RSSSF,rsssf:haiti02:248,played later,abandonado ou suspenso; não vale na tabela
-2002-cloture-0009,2002 Clôture,Fase única,,1,2002-08-02,,Cavaly,Carioca,1,1,,,,,,,RSSSF,rsssf:haiti02:250,,
+2002-cloture-0001,2002 Clôture,Fase única,,1,,,Aigle Noir,Racing Club Haïtien,2,0,,,,,,,RSSSF,rsssf:haiti02:241,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0002,2002 Clôture,Fase única,,1,,,Excelsior Club,AS Capoise,1,0,,,,,,,RSSSF,rsssf:haiti02:242,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0003,2002 Clôture,Fase única,,1,,,Zénith,Violette,1,1,,,,,,,RSSSF,rsssf:haiti02:243,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0004,2002 Clôture,Fase única,,1,,,Triomphe,Baltimore,1,1,,,,,,,RSSSF,rsssf:haiti02:244,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0005,2002 Clôture,Fase única,,1,,,FICA,Roulado,1,0,,,,,,,RSSSF,rsssf:haiti02:245,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0006,2002 Clôture,Fase única,,1,,,Tempête,Don Bosco,2,0,,,,,,,RSSSF,rsssf:haiti02:246,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0007,2002 Clôture,Fase única,,1,,,Valencia de Léogâne,Racing des Gonaïves,0,0,,,,,,,RSSSF,rsssf:haiti02:247,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0008,2002 Clôture,Fase única,,1,,,Cavaly,Carioca,,,,,abd,,,,RSSSF,rsssf:haiti02:248,played later,abandonado ou suspenso; não vale na tabela; data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
+2002-cloture-0009,2002 Clôture,Fase única,,1,,,Cavaly,Carioca,1,1,,,,,,,RSSSF,rsssf:haiti02:250,,data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
 2002-cloture-0010,2002 Clôture,Fase única,,2,2002-08-09,,Violette,Tempête,2,1,,,,,,,RSSSF,rsssf:haiti02:254,,
 2002-cloture-0011,2002 Clôture,Fase única,,2,2002-08-10,,Don Bosco,Zénith,2,0,,,,,,,RSSSF,rsssf:haiti02:256,,
 2002-cloture-0012,2002 Clôture,Fase única,,2,2002-08-11,,Baltimore,FICA,3,0,,,,,,,RSSSF,rsssf:haiti02:258,,
@@ -328,7 +328,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-ouverture-0038,2003 Ouverture,Primeira fase,,5,2003-03-01,,Don Bosco,Carioca,1,0,,,,,,,RSSSF,rsssf:haiti03:100,,fielded ineligible players]
 2003-ouverture-0039,2003 Ouverture,Primeira fase,,5,2003-03-01,,Racing des Gonaïves,Zénith,2,0,,,,,,,RSSSF,rsssf:haiti03:101,,
 2003-ouverture-0040,2003 Ouverture,Primeira fase,,5,,,FICA,AS Capoise,0,2,,,,,,,RSSSF,rsssf:haiti03:103,,
-2003-ouverture-0041,2003 Ouverture,Primeira fase,,5,2003-05-17,,Valencia de Léogâne,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:105,,"eventually win for Cavaly, presumably"
+2003-ouverture-0041,2003 Ouverture,Primeira fase,,5,2003-05-17,,Valencia de Léogâne,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:105,,"eventually win for Cavaly, presumably by 0-1"
 2003-ouverture-0042,2003 Ouverture,Primeira fase,,6,2003-03-07,,Violette,Don Bosco,1,0,,,,,,,RSSSF,rsssf:haiti03:110,,
 2003-ouverture-0043,2003 Ouverture,Primeira fase,,6,2003-03-09,,Zénith,Cavaly,0,1,,,,,,,RSSSF,rsssf:haiti03:112,,
 2003-ouverture-0044,2003 Ouverture,Primeira fase,,6,2003-03-09,,Roulado,FICA,0,1,,,,,,,RSSSF,rsssf:haiti03:113,,
@@ -353,7 +353,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-ouverture-0063,2003 Ouverture,Primeira fase,,8,2003-03-23,,Baltimore,Carioca,2,0,,,,,,,RSSSF,rsssf:haiti03:142,,
 2003-ouverture-0064,2003 Ouverture,Primeira fase,,8,2003-03-23,,Violette,Roulado,,,,,abd,,,,RSSSF,rsssf:haiti03:143,,abandonado ou suspenso; não vale na tabela; annulled; originally 1-2 but Roulado Mar 30]                             fielded suspended players with the
 2003-ouverture-0065,2003 Ouverture,Primeira fase,,8,2003-03-23,,Valencia de Léogâne,FICA,0,1,,,,,,,RSSSF,rsssf:haiti03:145,,placet of the federation]
-2003-ouverture-0066,2003 Ouverture,Primeira fase,,8,2003-05-20,,Violette,Roulado,,,,,n/p,,,,RSSSF,rsssf:haiti03:147,,"eventually win for Roulado, presumably; jogo repetido (o primeiro foi suspenso)"
+2003-ouverture-0066,2003 Ouverture,Primeira fase,,8,2003-05-20,,Violette,Roulado,,,,,n/p,,,,RSSSF,rsssf:haiti03:147,,"eventually win for Roulado, presumably by 1-2; jogo repetido (o primeiro foi suspenso)"
 2003-ouverture-0067,2003 Ouverture,Primeira fase,,9,2003-04-01,,Violette,Valencia de Léogâne,3,1,,,,,,,RSSSF,rsssf:haiti03:151,,inferred
 2003-ouverture-0068,2003 Ouverture,Primeira fase,,9,2003-04-02,,Tempête,FICA,2,2,,,,,,,RSSSF,rsssf:haiti03:153,,
 2003-ouverture-0069,2003 Ouverture,Primeira fase,,9,2003-04-02,,Carioca,AS Carrefour,1,1,,,,,,,RSSSF,rsssf:haiti03:154,,
@@ -370,7 +370,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-ouverture-0080,2003 Ouverture,Primeira fase,,10,2003-04-06,,AS Carrefour,Victory,4,0,,,,,,,RSSSF,rsssf:haiti03:171,,
 2003-ouverture-0081,2003 Ouverture,Primeira fase,,10,2003-04-30,,Aigle Noir,Racing des Gonaïves,2,0,,,,,,,RSSSF,rsssf:haiti03:173,,"inferred, also reported 1-0"
 2003-ouverture-0082,2003 Ouverture,Primeira fase,,10,2003-04-30,,Baltimore,Racing Club Haïtien,2,0,,,,,,,RSSSF,rsssf:haiti03:174,,
-2003-ouverture-0083,2003 Ouverture,Primeira fase,,10,2003-05-20,,AS Capoise,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:176,,"eventually win for Capoise, presumably"
+2003-ouverture-0083,2003 Ouverture,Primeira fase,,10,2003-05-20,,AS Capoise,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:176,,"eventually win for Capoise, presumably by 3-0 award"
 2003-ouverture-0084,2003 Ouverture,Primeira fase,,11,,,Violette,Tempête,1,1,,,,,,,RSSSF,rsssf:haiti03:180,,
 2003-ouverture-0085,2003 Ouverture,Primeira fase,,11,,,Victory,Carioca,0,1,,,,,,,RSSSF,rsssf:haiti03:181,,
 2003-ouverture-0086,2003 Ouverture,Primeira fase,,11,,,FICA,Don Bosco,0,0,,,,,,,RSSSF,rsssf:haiti03:182,,
@@ -444,7 +444,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-cloture-0029,2003 Clôture,Fase única,,4,2003-09-14,,Violette,Baltimore,1,1,,,,,,,RSSSF,rsssf:haiti03:342,,
 2003-cloture-0030,2003 Clôture,Fase única,,4,2003-09-14,,Roulado,Victory,2,0,,,,,,,RSSSF,rsssf:haiti03:343,,
 2003-cloture-0031,2003 Clôture,Fase única,,4,2003-09-14,,Valencia de Léogâne,AS Carrefour,0,2,,,,,,,RSSSF,rsssf:haiti03:344,,
-2003-cloture-0032,2003 Clôture,Fase única,,4,2003-09-14,,FICA,Zénith,,,,,awd,,,,RSSSF,rsssf:haiti03:345,,FICA dns; Zénith refuse to replay;
+2003-cloture-0032,2003 Clôture,Fase única,,4,2003-09-14,,FICA,Zénith,3,0,,,awd,,,,RSSSF,rsssf:haiti03:345,,decidido fora de campo; FICA dns; Zénith refuse to replay; awarded 3-0
 2003-cloture-0033,2003 Clôture,Fase única,,5,2003-09-20,,Zénith,Racing des Gonaïves,1,0,,,,,,,RSSSF,rsssf:haiti03:349,,
 2003-cloture-0034,2003 Clôture,Fase única,,5,2003-09-20,,Racing Club Haïtien,Tempête,2,1,,,,,,,RSSSF,rsssf:haiti03:350,,
 2003-cloture-0035,2003 Clôture,Fase única,,5,2003-09-21,,Baltimore,Roulado,2,0,,,,,,,RSSSF,rsssf:haiti03:352,,
@@ -517,14 +517,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-cloture-0102,2003 Clôture,Fase única,,13,2003-11-30,,FICA,AS Carrefour,1,0,,,,,,,RSSSF,rsssf:haiti03:456,,
 2003-cloture-0103,2003 Clôture,Fase única,,13,2003-11-30,,Roulado,Carioca,0,0,,,,,,,RSSSF,rsssf:haiti03:457,,
 2003-cloture-0104,2003 Clôture,Fase única,,13,2003-11-30,,Racing des Gonaïves,Baltimore,1,1,,,,,,,RSSSF,rsssf:haiti03:458,,
-2003-cloture-0105,2003 Clôture,Fase única,,14,2003-12-13,,Racing Club Haïtien,FICA,1,0,,,,,,,RSSSF,rsssf:haiti03:461,,
-2003-cloture-0106,2003 Clôture,Fase única,,14,2003-12-13,,Violette,Victory,1,0,,,,,,,RSSSF,rsssf:haiti03:462,,
-2003-cloture-0107,2003 Clôture,Fase única,,14,2003-12-13,,AS Capoise,Tempête,1,0,,,,,,,RSSSF,rsssf:haiti03:463,,
-2003-cloture-0108,2003 Clôture,Fase única,,14,2003-12-13,,Carioca,Racing des Gonaïves,2,1,,,,,,,RSSSF,rsssf:haiti03:464,,
-2003-cloture-0109,2003 Clôture,Fase única,,14,2003-12-13,,AS Carrefour,Aigle Noir,3,0,,,,,,,RSSSF,rsssf:haiti03:465,,
-2003-cloture-0110,2003 Clôture,Fase única,,14,2003-12-13,,Baltimore,Valencia de Léogâne,2,1,,,,,,,RSSSF,rsssf:haiti03:466,,
-2003-cloture-0111,2003 Clôture,Fase única,,14,2003-12-13,,Cavaly,Roulado,0,3,,,awd,,,,RSSSF,rsssf:haiti03:467,,decidido fora de campo; awarded 0-3; match was abandoned
-2003-cloture-0112,2003 Clôture,Fase única,,14,2003-12-13,,Zénith,Don Bosco,3,0,,,,,,,RSSSF,rsssf:haiti03:468,,
+2003-cloture-0105,2003 Clôture,Fase única,,14,,,Racing Club Haïtien,FICA,1,0,,,,,,,RSSSF,rsssf:haiti03:461,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0106,2003 Clôture,Fase única,,14,,,Violette,Victory,1,0,,,,,,,RSSSF,rsssf:haiti03:462,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0107,2003 Clôture,Fase única,,14,,,AS Capoise,Tempête,1,0,,,,,,,RSSSF,rsssf:haiti03:463,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0108,2003 Clôture,Fase única,,14,,,Carioca,Racing des Gonaïves,2,1,,,,,,,RSSSF,rsssf:haiti03:464,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0109,2003 Clôture,Fase única,,14,,,AS Carrefour,Aigle Noir,3,0,,,,,,,RSSSF,rsssf:haiti03:465,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0110,2003 Clôture,Fase única,,14,,,Baltimore,Valencia de Léogâne,2,1,,,,,,,RSSSF,rsssf:haiti03:466,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0111,2003 Clôture,Fase única,,14,,,Cavaly,Roulado,0,3,,,awd,,,,RSSSF,rsssf:haiti03:467,,decidido fora de campo; awarded 0-3; match was abandoned; data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
+2003-cloture-0112,2003 Clôture,Fase única,,14,,,Zénith,Don Bosco,3,0,,,,,,,RSSSF,rsssf:haiti03:468,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
 2003-cloture-0113,2003 Clôture,Fase única,,15,2003-12-21,,Don Bosco,Victory,0,1,,,,,,,RSSSF,rsssf:haiti03:471,,
 2003-cloture-0114,2003 Clôture,Fase única,,15,2003-12-21,,Violette,Zénith,1,0,,,,,,,RSSSF,rsssf:haiti03:472,,
 2003-cloture-0115,2003 Clôture,Fase única,,15,2003-12-21,,Tempête,Cavaly,0,1,,,,,,,RSSSF,rsssf:haiti03:473,,
@@ -3332,7 +3332,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-cloture-0126,2017 Clôture,Semifinal,,,2017-12-07,,AS Capoise,Don Bosco,1,0,,,,,,,RSSSF,rsssf:haiti2017:525,,
 2017-cloture-0127,2017 Clôture,Semifinal,,,2017-12-10,,AS Mirebalais,Racing des Gonaïves,1,0,,,,,,,RSSSF,rsssf:haiti2017:528,,abandoned at 1-0 in injury time due to attack on referee;
 2017-cloture-0128,2017 Clôture,Semifinal,,,2017-12-10,,Don Bosco,AS Capoise,1,2,,,,,,,RSSSF,rsssf:haiti2017:529,,result allowed to stand]
-2017-cloture-0129,2017 Clôture,Desempate do título,,,2017-12-17,,Racing des Gonaïves,AS Mirebalais,2,0,,,,,,,RSSSF,rsssf:haiti2017:532,,
+2017-cloture-0129,2017 Clôture,Semifinal,,,2017-12-17,,Racing des Gonaïves,AS Mirebalais,2,0,,,,,,,RSSSF,rsssf:haiti2017:532,,
 2017-cloture-0130,2017 Clôture,Final,,,2017-12-21,,AS Capoise,Racing des Gonaïves,1,0,,,,,,,RSSSF,rsssf:haiti2017:537,,
 2017-cloture-0131,2017 Clôture,Final,,,2017-12-24,,Racing des Gonaïves,AS Capoise,1,3,,,,,,,RSSSF,rsssf:haiti2017:540,,
 2018-ouverture-0001,2018 Ouverture,Primeira fase,,1,2018-02-17,,Real Hope,Petit-Goâve,1,1,,,,,,,RSSSF,rsssf:haiti2018:53,,
@@ -3600,7 +3600,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-cloture-0132,2018 Clôture,Semifinal,,,2018-12-16,,Tempête,Don Bosco,1,1,,,,,,,RSSSF,rsssf:haiti2018:541,,
 2018-cloture-0133,2018 Clôture,Final,,,2018-12-20,,Don Bosco,Arcahaie,0,0,,,,,,,RSSSF,rsssf:haiti2018:546,,
 2018-cloture-0134,2018 Clôture,Final,,,2018-12-23,,Arcahaie,Don Bosco,,,5,5,abd,,,,RSSSF,rsssf:haiti2018:549,,"abandonado ou suspenso com 0-0; não vale na tabela; aet, 5-5 pen; abandoned due to darkness"
-2018-cloture-0135,2018 Clôture,Desempate do título,,,2018-12-27,,Arcahaie,Don Bosco,1,2,,,,,,,RSSSF,rsssf:haiti2018:552,,jogo repetido (o primeiro foi suspenso)
+2018-cloture-0135,2018 Clôture,Final,,,2018-12-27,,Arcahaie,Don Bosco,1,2,,,,,,,RSSSF,rsssf:haiti2018:552,,jogo repetido (o primeiro foi suspenso)
 2019-ouverture-0001,2019 Ouverture,Primeira fase,,2,2019-03-02,,Violette,Cosmopolites,0,0,,,,,,,RSSSF,rsssf:haiti2019:55,,
 2019-ouverture-0002,2019 Ouverture,Primeira fase,,2,2019-03-02,,AS Mirebalais,Triomphe,1,0,,,,,,,RSSSF,rsssf:haiti2019:56,,
 2019-ouverture-0003,2019 Ouverture,Primeira fase,,2,2019-03-02,,Don Bosco,FICA,5,1,,,,,,,RSSSF,rsssf:haiti2019:57,,
@@ -3968,8 +3968,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-ouverture-0160,2020/21 Ouverture,Semifinal,,,2021-01-03,,Arcahaie,AS Capoise,0,0,2,0,,,,,RSSSF,rsssf:haiti2021:327,,2-0 pen
 2020-21-ouverture-0161,2020/21 Ouverture,Semifinal,,,2021-01-03,,Baltimore,Violette,0,1,,,,,,,RSSSF,rsssf:haiti2021:328,,
 2020-21-ouverture-0162,2020/21 Ouverture,Final,,,2021-01-06,,Violette,Arcahaie,2,1,,,,,,,RSSSF,rsssf:haiti2021:333,,
-2020-21-ouverture-0163,2020/21 Ouverture,Final,,,2021-01-10,,Arcahaie,Violette,,,,,abd,,,,RSSSF,rsssf:haiti2021:336,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 28' due to crowd trouble;
-2020-21-ouverture-0164,2020/21 Ouverture,Final,,,2021-02-24,,Arcahaie,Violette,0,1,,,,,,,RSSSF,rsssf:haiti2021:340,,jogo repetido (o primeiro foi suspenso)
+2020-21-ouverture-0163,2020/21 Ouverture,Final,,,2021-01-10,,Arcahaie,Violette,,,,,abd,,,,RSSSF,rsssf:haiti2021:336,,decidido fora de campo; abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 28' due to crowd trouble; awarded 0-3 on Jan 15 but that decision was revoked on Feb 6 and a replay ordered
+2020-21-ouverture-0164,2020/21 Ouverture,Final,,,2021-02-24,,Arcahaie,Violette,0,1,,,,,,,RSSSF,rsssf:haiti2021:340,,
 2020-21-cloture-0001,2020/21 Clôture,Fase única,,1,2021-04-04,,Triomphe,Racing des Gonaïves,0,0,,,,,,,RSSSF,rsssf:haiti2021:374,,
 2020-21-cloture-0002,2020/21 Clôture,Fase única,,1,2021-04-04,,Ouanaminthe,Cavaly,0,0,,,,,,,RSSSF,rsssf:haiti2021:375,,
 2020-21-cloture-0003,2020/21 Clôture,Fase única,,1,2021-04-04,,FICA,Tempête,0,0,,,,,,,RSSSF,rsssf:haiti2021:376,,

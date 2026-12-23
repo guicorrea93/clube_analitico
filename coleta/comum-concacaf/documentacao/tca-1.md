@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 22.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2001, 2002/03.
 - **Edições sem tabela para conferir** (3): 2000, 2005/06, 2007/08.
-- **Edições com menos jogos que o esperado:** 2001 (52 de 53), 2002/03 (31 de 30), 2003/04 (30 de 29), 2014 (43 de 42), 2014/15 (44 de 30), 2021/22 (61 de 60), 2022/23 (45 de 34).
+- **Edições com menos jogos que o esperado:** 2001 (52 de 53).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2002/03 (31 de 30), 2003/04 (30 de 29), 2014 (43 de 42), 2014/15 (44 de 30), 2021/22 (61 de 60), 2022/23 (45 de 34).
 
 ## 4. Cobertura de cada campo, por década
 

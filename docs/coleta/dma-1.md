@@ -296,9 +296,9 @@ Gerado por `python coleta/dma-1/importar.py`. Pacote em `data/coleta/dma-1/pacot
 ### 2006/07
 
 - dois jogos abandonados, sem valer (ACS Zebbians x Fone Shack Bombers, com 1-0, e Harlem United x Fone Shack Bombers, por falta de segurança); o topo da tabela final tem só o campeão (Sagicor South East United, 31 pontos), o vice (Fone Shack Bombers United, 29) e o ACS Zebbians rebaixado (8º, sem os números)
-- abandonado/suspenso, sem valer — ACS Zebians Portsmouth Bombers (2006-10-14): abandoned at 1-0 in 64'
+- abandonado/suspenso, sem valer — ACS Zebians Portsmouth Bombers (s/d): abandoned at 1-0 in 64'; data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Harlem United Portsmouth Bombers (2006-11-19): abandoned due to lack of security
-- vitória do visitante sem placar conhecido — Bath Estate FC Portsmouth Bombers (2007-02-17)
+- vitória do visitante sem placar conhecido — Bath Estate FC Portsmouth Bombers (s/d)
 
 ### 2007/08
 

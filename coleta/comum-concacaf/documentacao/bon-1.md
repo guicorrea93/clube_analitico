@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1258 (1242 com placar); **gols:** 4696; **gols com autor:** 379 (8%); **cartões:** 0.
 - **Clubes:** 15; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 318 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** fb33efef.
 - **Observação da competição:** Liga da B.V.B. (Bonairiaanse Voetbal Bond; F.F.B., Federashon di Futbòl Bonairiano, desde 1988) de 1960/61 a 2024/25, uma edição por título oficial da lista de campeões da RSSSF (51 títulos, com o vice desde 1967/68), e 2019/20, abandonado sem campeão (covid-19). Até 2012 muitos anos só com o campeão (e o vice), só com a tabela ou com parte dos jogos; de 1967 a 2010 a liga está nas páginas das Antilhas Holandesas; de 2003/04 em diante (menos 2004/05 e 2012) os jogos da RSSSF, rodada a rodada. Ficam de fora os três torneios de transição (2000/01, 2002/03 e 2005/06), a liga dissidente da FDF de 2008 e a 2025/26, suspensa sem campeão.
 
 ## 2. Edições, fontes e regras
@@ -43,7 +43,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 16.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (36): 1960/61, 1961/62, 1962/63, 1963/64, 1965/66, 1967/68, 1969/70, 1970/71, 1971/72, 1973, 1974/75, 1976, 1977, 1978, 1979, 1980/81, 1983, 1984, 1984/85, 1986, 1987, 1988, 1989, 1990/91, 1992, 1993, 1994, 1995, 1996, 1997, 1998/99, 1999/00, 2001/02, 2004/05, 2012, 2019/20.
-- **Edições com menos jogos que o esperado:** 1968/69 (19 de 18), 2018/19 (56 de 55), 2021 (53 de 52).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1968/69 (19 de 18), 2018/19 (56 de 55), 2021 (53 de 52).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -52,7 +53,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1960s | 8 | 19 | 74% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 8 | 13 | 92% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 8 | 13 | 77% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 8 | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 6 | 321 | 92% | 0% | 90% | 0% | 0% | 0% | 35% | 0.0 |
@@ -387,7 +388,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Sem jogos na RSSSF, 24 anos ficam só com o campeão (17 deles com o vice): 1960/61 a 1965/66, 1969/70 a 1971/72, 1978 a 1980/81, 1984 a 1987, 1989 a 1996, 1998/99 e 2012. Para 1996 e 2012 a lista dá o placar da final, mas sem data nem mando. Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher) ou a F.F.B.
 - Quatro edições têm só as tabelas: 1967/68 (só a ordem dos quatro primeiros), 1973, 1974/75 e 1999/00. Outras sete têm só parte dos jogos: 1976, 1977, 1983, 1988 (a final sem placar, 'lt'), 1997, 2001/02 e 2004/05. Nelas a classificação é a tabela da fase final, completada pela da fase regular (COMPLETA_COM no importar.py). As tabelas trazem ajustes de pontos sem nota: -2 para o S.U.N.T. em 1973 e +3 para o Juventus em 2007/08.
 - Identidade decidida sem fonte que a ligue: o Flamingo (Nikiboko) dos anos 60 a 80 fica separado do Atlétiko Flamingo, que a nedant08 trata como clube novo em 2008. ATC = Atlétiko Tera Corá = SV Atlético (Tera Kòrá). Também ficam de fora os torneios de transição de 2000/01, 2002/03 e 2005/06, a liga dissidente da FDF de 2008 e a 2025/26, suspensa em junho de 2026 sem campeão.
-- ogol: a liga é /competicao/liga-bonaire/2861 (edições de 1962 a 2013, 2014, 2016, 2017-18, 2018-19, 2021 e 2022; a /edicao/kampionato-2021/165052 é de Bonaire); só para os escudos, com poucos (na de 2021, só o Real Rincon tem escudo). O baixar_ogol.py ainda não foi rodado para a bon-1.
+- ogol: a liga é /competicao/liga-bonaire/2861 (edições de 1962 a 2013, 2014, 2016, 2017-18, 2018-19, 2021 e 2022; a /edicao/kampionato-2021/165052 é de Bonaire); só para os escudos, com poucos (na de 2021, só o Real Rincon tem escudo). 57 temporadas baixadas para os escudos (data/cache/ogol-bon-1/), 10 clubes com nome no ogol.
 
 ## 10. Arquivos e comandos
 

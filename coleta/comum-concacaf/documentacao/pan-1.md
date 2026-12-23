@@ -47,7 +47,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 44.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1997/98, 2004 Apertura, 2008 Apertura.
 - **Edições sem tabela para conferir** (19): 1988, 1989, 1990, 1991, 1992, 1993, 1994/95, 1994/95 LINFUNA, 1995/96, 1995/96 LINFUNA, 1996/97, 1999/00, 2001 Apertura, 2001 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Apertura.
-- **Edições com menos jogos que o esperado:** 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (97 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000/01 (112 de 111), 2004 Clausura (96 de 95), 2007 Apertura (97 de 95), 2007 Clausura (96 de 95), 2008 Clausura (96 de 95), 2015 Apertura (96 de 95).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -56,8 +57,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 12 | 307 | 60% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
-| 2000s | 19 | 1460 | 83% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
+| 1990s | 12 | 307 | 8% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
+| 2000s | 19 | 1460 | 82% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
 | 2010s | 20 | 1527 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 13 | 1225 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 

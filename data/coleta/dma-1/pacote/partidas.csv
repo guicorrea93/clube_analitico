@@ -274,9 +274,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0018,1979,Fase única,,,,,Saints SC,Potters United,4,1,,,,,,,RSSSF,rsssf:domi79:43,,
 1986-0001,1986,Fase única,,,,,Guinness Stars,Celtic United,15,1,,,,,,,RSSSF,rsssf:domi86:17,Earl White (6),
 1988-0001,1988,Fase única,,,,,Guinness Stars,Saints SC,5,1,,,,,,,RSSSF,rsssf:domi88:28,,
-1988-0002,1988,Fase única,,,1988-08-05,,Guinness Stars,CJ Harve Stars,2,1,,,,,,,RSSSF,rsssf:domi88:30,,
-1988-0003,1988,Fase única,,,1988-08-05,,JD Rocks,Kensborough United,1,3,,,,,,,RSSSF,rsssf:domi88:31,,
-1988-0004,1988,Fase única,,,1988-08-05,,Harlem United,Pointe Michel FC,0,1,,,,,,,RSSSF,rsssf:domi88:32,,
+1988-0002,1988,Fase única,,,,,Guinness Stars,CJ Harve Stars,2,1,,,,,,,RSSSF,rsssf:domi88:30,,data entre 05/08/1988 e 07/08/1988 (a página dá só o intervalo)
+1988-0003,1988,Fase única,,,,,JD Rocks,Kensborough United,1,3,,,,,,,RSSSF,rsssf:domi88:31,,data entre 05/08/1988 e 07/08/1988 (a página dá só o intervalo)
+1988-0004,1988,Fase única,,,,,Harlem United,Pointe Michel FC,0,1,,,,,,,RSSSF,rsssf:domi88:32,,data entre 05/08/1988 e 07/08/1988 (a página dá só o intervalo)
 1988-0005,1988,Fase única,,,1988-08-12,,Kubuli All Stars,CJ Harve Stars,6,1,,,,,,,RSSSF,rsssf:domi88:34,,
 1988-0006,1988,Fase única,,,1988-08-13,,Kensborough United,Pointe Michel FC,0,0,,,,,,,RSSSF,rsssf:domi88:36,,
 1988-0007,1988,Fase única,,,1988-08-14,,Harlem United,JD Rocks,1,3,,,,,,,RSSSF,rsssf:domi88:38,,
@@ -338,10 +338,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0022,2005/06,Fase única,,9,,,Itassi,Kensborough United,0,2,,,,,,,RSSSF,rsssf:domi06:66,,
 2005-06-0023,2005/06,Fase única,,9,2006-03-04,,South East FC,Harlem United,0,0,,,,,,,RSSSF,rsssf:domi06:80,,
 2005-06-0024,2005/06,Fase única,,9,2006-03-11,,Portsmouth Bombers,Harlem United,2,3,,,,,,,RSSSF,rsssf:domi06:83,,
-2006-07-0001,2006/07,Fase única,,3,2006-10-14,,Kensborough United,South East FC,1,3,,,,,,,RSSSF,rsssf:domi07:15,,
-2006-07-0002,2006/07,Fase única,,3,2006-10-14,,Dublanc FC,Bath Estate FC,2,1,,,,,,,RSSSF,rsssf:domi07:16,,
-2006-07-0003,2006/07,Fase única,,3,2006-10-14,,Harlem United,Pointe Michel FC,2,2,,,,,,,RSSSF,rsssf:domi07:17,,
-2006-07-0004,2006/07,Fase única,,3,2006-10-14,,ACS Zebians,Portsmouth Bombers,,,,,abd,,,,RSSSF,rsssf:domi07:18,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 64'
+2006-07-0001,2006/07,Fase única,,3,,,Kensborough United,South East FC,1,3,,,,,,,RSSSF,rsssf:domi07:15,,data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
+2006-07-0002,2006/07,Fase única,,3,,,Dublanc FC,Bath Estate FC,2,1,,,,,,,RSSSF,rsssf:domi07:16,,data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
+2006-07-0003,2006/07,Fase única,,3,,,Harlem United,Pointe Michel FC,2,2,,,,,,,RSSSF,rsssf:domi07:17,,data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
+2006-07-0004,2006/07,Fase única,,3,,,ACS Zebians,Portsmouth Bombers,,,,,abd,,,,RSSSF,rsssf:domi07:18,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 64'; data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
 2006-07-0005,2006/07,Fase única,,6,2006-11-19,,South East FC,Pointe Michel FC,3,0,,,,,,,RSSSF,rsssf:domi07:21,,
 2006-07-0006,2006/07,Fase única,,6,2006-11-19,,Bath Estate FC,ACS Zebians,4,2,,,,,,,RSSSF,rsssf:domi07:22,,
 2006-07-0007,2006/07,Fase única,,6,2006-11-19,,Harlem United,Portsmouth Bombers,,,,,abd,,,,RSSSF,rsssf:domi07:23,,abandonado ou suspenso; não vale na tabela; abandoned due to lack of security
@@ -349,9 +349,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0009,2006/07,Fase única,,7,2006-11-25,,Dublanc FC,ACS Zebians,2,2,,,,,,,RSSSF,rsssf:domi07:28,,
 2006-07-0010,2006/07,Fase única,,7,2006-11-26,,South East FC,Harlem United,4,1,,,,,,,RSSSF,rsssf:domi07:30,,
 2006-07-0011,2006/07,Fase única,,7,2006-11-26,,Portsmouth Bombers,Bath Estate FC,3,1,,,,,,,RSSSF,rsssf:domi07:31,,
-2006-07-0012,2006/07,Fase única,,7,2007-02-10,,Pointe Michel FC,South East FC,0,9,,,,,,,RSSSF,rsssf:domi07:34,,
-2006-07-0013,2006/07,Fase única,,7,2007-02-10,,Portsmouth Bombers,Harlem United,2,1,,,,,,,RSSSF,rsssf:domi07:35,,
-2006-07-0014,2006/07,Fase única,,7,2007-02-17,,Bath Estate FC,Portsmouth Bombers,,,,,wo,,,,RSSSF,rsssf:domi07:38,,vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu)
+2006-07-0012,2006/07,Fase única,,7,,,Pointe Michel FC,South East FC,0,9,,,,,,,RSSSF,rsssf:domi07:34,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
+2006-07-0013,2006/07,Fase única,,7,,,Portsmouth Bombers,Harlem United,2,1,,,,,,,RSSSF,rsssf:domi07:35,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
+2006-07-0014,2006/07,Fase única,,7,,,Bath Estate FC,Portsmouth Bombers,,,,,wo,,,,RSSSF,rsssf:domi07:38,,vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu)
 2006-07-0015,2006/07,Fase única,,7,2007-03-10,,ACS Zebians,Kensborough United,0,0,,,,,,,RSSSF,rsssf:domi07:43,,
 2006-07-0016,2006/07,Fase única,,7,2007-03-11,,Bath Estate FC,South East FC,2,3,,,,,,,RSSSF,rsssf:domi07:45,,
 2006-07-0017,2006/07,Fase única,,7,2007-03-11,,Portsmouth Bombers,Dublanc FC,0,1,,,,,,,RSSSF,rsssf:domi07:46,,

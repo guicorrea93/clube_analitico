@@ -5,18 +5,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,3,Mespo United,,,,,,,,,,"RSSSF (stvin98, tabela parcial)",
 1998/99,4,Sion Hill,,,,,,,,,,"RSSSF (stvin98, tabela parcial)",
 1998/99,5,Jappers,,,,,,,,,,"RSSSF (stvin98, tabela parcial)",
-2003/04,1,Hope International,,,,,,,,,campeao,lista de campeões da RSSSF (stvinchamp.html),
-2003/04,2,System 3,16,10,2,4,27,17,32,0,vice,RSSSF (stvin03),
-2004/05,1,Samba,,,,,,,,,campeao,lista de campeões da RSSSF (stvinchamp.html),
-2005/06,1,Hope International,16,12,4,0,36,7,40,0,campeao,RSSSF (stvin06),
-2005/06,2,System 3,16,10,2,4,27,17,32,0,vice,RSSSF (stvin06),
-2005/06,3,Prospect United,16,8,5,3,28,17,29,0,,RSSSF (stvin06),
-2005/06,4,Samba,16,7,4,5,22,13,25,0,,RSSSF (stvin06),
-2005/06,5,Stingers,16,6,6,4,19,18,24,0,,RSSSF (stvin06),
-2005/06,6,SVG Under-20,16,6,5,5,29,15,23,0,,RSSSF (stvin06),
-2005/06,7,Buccament Bay Warriors,16,1,6,9,15,29,9,0,,RSSSF (stvin06),
-2005/06,8,Hotspurs (São Vicente),16,1,5,10,17,38,8,0,,RSSSF (stvin06),
-2005/06,9,Rose Place,16,0,5,11,11,49,5,0,,RSSSF (stvin06),
+2003/04,1,Samba,,,,,,,,,campeao,"Searchlight de 07/05/2004 (campeão: a final de 30/04/2004; a lista da RSSSF dá o título ao Hope International, D-143)",
+2003/04,2,Hope International,,,,,,,,,vice,Searchlight de 07/05/2004 (o vice: o perdedor da final de 30/04/2004),
+2004/05,1,Hope International,16,12,4,0,36,7,40,0,campeao,RSSSF (stvin06),
+2004/05,2,System 3,16,10,2,4,27,17,32,0,vice,RSSSF (stvin06),
+2004/05,3,Prospect United,16,8,5,3,28,17,29,0,,RSSSF (stvin06),
+2004/05,4,Samba,16,7,4,5,22,13,25,0,,RSSSF (stvin06),
+2004/05,5,Stingers,16,6,6,4,19,18,24,0,,RSSSF (stvin06),
+2004/05,6,SVG Under-20,16,6,5,5,29,15,23,0,,RSSSF (stvin06),
+2004/05,7,Buccament Bay Warriors,16,1,6,9,15,29,9,0,,RSSSF (stvin06),
+2004/05,8,Hotspurs (São Vicente),16,1,5,10,17,38,8,0,,RSSSF (stvin06),
+2004/05,9,Rose Place,16,0,5,11,11,49,5,0,,RSSSF (stvin06),
 2007/08,1,Avenues United,5,3,1,1,10,6,10,0,,RSSSF (stvin08),
 2007/08,2,Prospect United,3,3,0,0,8,2,9,0,,RSSSF (stvin08),
 2007/08,3,Cane End,3,3,0,0,6,1,9,0,,RSSSF (stvin08),
@@ -45,16 +44,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,10,North Leeward Predators,11,1,1,9,12,36,4,0,,RSSSF (stvin2010),
 2009/10,11,Cane End,11,2,1,8,13,39,4,-3,rebaixado,RSSSF (stvin2010),punição/bônus de pontos (tabela publicada)
 2009/10,12,United Force,11,0,0,11,2,49,0,0,rebaixado,RSSSF (stvin2010),
-2010/11,1,Avenues United,,,,,,,,,campeao,lista de campeões da RSSSF (stvinchamp.html),
-2012,1,Avenues United,,,,,,,,,campeao,lista de campeões da RSSSF (stvinchamp.html),
+2010/11,1,Avenues United,11,,,,,,29,,campeao,lista de campeões da RSSSF (stvinchamp.html); jogos e pontos: Searchlight de 12/04/2011 (https://www.searchlight.vc/sports/2011/04/12/avenues-takes-premier-division-football-title-again/),
+2010/11,4,System 3,,,,,,,20,,,Searchlight de 12/04/2011 (https://www.searchlight.vc/sports/2011/04/12/avenues-takes-premier-division-football-title-again/),
+2010/11,5,Jebelle,,,,,,,,,,Searchlight de 12/04/2011 (https://www.searchlight.vc/sports/2011/04/12/avenues-takes-premier-division-football-title-again/),
+2010/11,8,BESCO Pastures,,,,,,,12,,,Searchlight de 12/04/2011 (https://www.searchlight.vc/sports/2011/04/12/avenues-takes-premier-division-football-title-again/),
+2012,1,Avenues United,,,,,,,16,,campeao,lista de campeões da RSSSF (stvinchamp.html); pontos: Searchlight de 21/12/2012 (https://www.searchlight.vc/sports/2012/12/21/avenues-3peats-ncc-premier-division-football-title),
+2012,2,BESCO Pastures,,,,,,,16,,vice,"Searchlight de 21/12/2012 (https://www.searchlight.vc/sports/2012/12/21/avenues-3peats-ncc-premier-division-football-title): empatado em pontos com o campeão, perdeu pelo saldo",
+2012,3,Layou FC,8,,,,,,15,,,Searchlight de 21/12/2012 (https://www.searchlight.vc/sports/2012/12/21/avenues-3peats-ncc-premier-division-football-title),
 2013/14,1,BESCO Pastures,6,3,2,1,19,11,11,0,campeao,RSSSF (stvin2014),
 2013/14,2,Avenues United,7,5,2,0,23,7,17,0,vice,RSSSF (stvin2014),
-2013/14,3,Camdonia Chelsea,7,4,2,1,17,2,14,0,,RSSSF (stvin2014),
-2013/14,4,System 3,6,4,2,0,22,9,14,0,,RSSSF (stvin2014),
-2013/14,5,Layou FC,6,3,3,0,9,3,12,0,,RSSSF (stvin2014),
-2013/14,6,Hope International,6,3,2,1,18,4,11,0,,RSSSF (stvin2014),
-2013/14,7,Prospect United,7,3,2,2,13,10,11,0,,RSSSF (stvin2014),
-2013/14,8,Jebelle,7,3,1,3,17,12,10,0,,RSSSF (stvin2014),
+2013/14,3,System 3,6,4,2,0,22,9,14,0,,RSSSF (stvin2014),"posição pelo Super 8 (D-02): 2º a 4º pelo Searchlight de 21/01/2014, 5º a 8º pela tabela do Super 8 da página com os jogos de 17 e 19/01 (os números são os da fase de zonas)"
+2013/14,4,Camdonia Chelsea,7,4,2,1,17,2,14,0,,RSSSF (stvin2014),"posição pelo Super 8 (D-02): 2º a 4º pelo Searchlight de 21/01/2014, 5º a 8º pela tabela do Super 8 da página com os jogos de 17 e 19/01 (os números são os da fase de zonas)"
+2013/14,5,Jebelle,7,3,1,3,17,12,10,0,,RSSSF (stvin2014),"posição pelo Super 8 (D-02): 2º a 4º pelo Searchlight de 21/01/2014, 5º a 8º pela tabela do Super 8 da página com os jogos de 17 e 19/01 (os números são os da fase de zonas)"
+2013/14,6,Layou FC,6,3,3,0,9,3,12,0,,RSSSF (stvin2014),"posição pelo Super 8 (D-02): 2º a 4º pelo Searchlight de 21/01/2014, 5º a 8º pela tabela do Super 8 da página com os jogos de 17 e 19/01 (os números são os da fase de zonas)"
+2013/14,7,Hope International,6,3,2,1,18,4,11,0,,RSSSF (stvin2014),"posição pelo Super 8 (D-02): 2º a 4º pelo Searchlight de 21/01/2014, 5º a 8º pela tabela do Super 8 da página com os jogos de 17 e 19/01 (os números são os da fase de zonas)"
+2013/14,8,Prospect United,7,3,2,2,13,10,11,0,,RSSSF (stvin2014),"posição pelo Super 8 (D-02): 2º a 4º pelo Searchlight de 21/01/2014, 5º a 8º pela tabela do Super 8 da página com os jogos de 17 e 19/01 (os números são os da fase de zonas)"
 2013/14,9,K&R Strikers,7,3,1,3,14,17,10,0,,RSSSF (stvin2014),
 2013/14,10,Sion Hill,7,3,0,4,8,16,9,0,,RSSSF (stvin2014),
 2013/14,11,Bequia United,7,2,0,5,9,15,6,0,,RSSSF (stvin2014),
@@ -62,19 +66,33 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,13,Parkside Rollers,7,1,0,6,6,21,3,0,,RSSSF (stvin2014),
 2013/14,14,Pride and Joy,5,0,2,3,2,12,2,0,,RSSSF (stvin2014),
 2013/14,15,North Leeward Predators,5,0,0,5,2,19,0,0,,RSSSF (stvin2014),
-2014/15,1,Hope International,,,,,,,,,campeao,lista de campeões da RSSSF (stvinchamp.html),
+2014/15,1,Hope International,14,10,1,3,35,19,31,0,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 21 pts, 17-3 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,2,Camdonia Chelsea,13,9,3,1,45,15,30,0,vice,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 18 pts, 29-10 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,3,System 3,14,11,0,3,48,21,33,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 15 pts, 23-12 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,4,Avenues United,14,7,2,5,43,24,23,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 10 pts, 25-15 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,5,Sion Hill,13,7,2,4,32,28,23,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 10 pts, 14-16 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,6,Jugglers,14,5,0,9,24,38,15,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 3 pts, 7-22 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,7,Prospect United,13,4,1,8,14,29,13,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 3 pts, 8-24 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,8,Parkside Rollers,13,3,3,7,18,37,12,0,,"calculada (fase alcançada, pontos, saldo, gols pró)","Super 8: 7 J, 3 pts, 10-31 (a ordem no Super 8 é pelos pontos dos jogos dele, D-02; os números são os de todos os jogos)"
+2014/15,9,Jebelle,7,3,1,3,11,9,10,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2014/15,10,BESCO Pastures,6,2,2,2,9,13,8,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2014/15,11,North Leeward Predators,7,2,1,4,12,20,7,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2014/15,12,Bequia United,7,2,1,4,13,23,7,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2014/15,13,Layou FC,6,1,1,4,6,12,4,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2014/15,14,SV United,7,1,1,5,10,22,4,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
+2014/15,15,Richmond Hill,6,0,1,5,5,15,1,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
 2016,1,System 3,13,10,2,1,,,32,0,campeao,RSSSF (stvin2016),
 2016,2,Bequia United,13,9,1,3,,,28,0,vice,RSSSF (stvin2016),
 2016,3,Hope International,13,8,2,3,,,26,0,,RSSSF (stvin2016),
 2016,4,Camdonia Chelsea,13,8,1,4,,,25,0,,RSSSF (stvin2016),
-2016,5,Sion Hill,10,5,3,2,29,17,18,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,6,Avenues United,10,4,5,1,21,16,17,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,7,Jebelle,10,5,2,3,20,15,17,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,8,BESCO Pastures,10,5,1,4,28,19,16,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,9,SV United,9,4,2,3,17,12,14,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,10,Greggs,11,4,2,5,21,26,14,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,11,Jugglers,10,2,1,7,14,31,7,,,"RSSSF (stvin2016, tabela de outro momento)",
-2016,12,Prospect United,10,2,0,8,11,23,6,,,"RSSSF (stvin2016, tabela de outro momento)",
+2016,5,Jebelle,10,5,2,3,20,15,17,,,"RSSSF (stvin2016, tabela de outro momento)",posição pela ordem final do Searchlight de 29/04/2016 (os números são os da tabela de abril da página)
+2016,6,Sion Hill,10,5,3,2,29,17,18,,,"RSSSF (stvin2016, tabela de outro momento)",posição pela ordem final do Searchlight de 29/04/2016 (os números são os da tabela de abril da página)
+2016,7,Avenues United,10,4,5,1,21,16,17,,,"RSSSF (stvin2016, tabela de outro momento)",posição pela ordem final do Searchlight de 29/04/2016 (os números são os da tabela de abril da página)
+2016,8,BESCO Pastures,10,5,1,4,28,19,16,,,"RSSSF (stvin2016, tabela de outro momento)",posição pela ordem final do Searchlight de 29/04/2016 (os números são os da tabela de abril da página)
+2016,9,Greggs,11,4,2,5,21,26,14,,,"RSSSF (stvin2016, tabela de outro momento)",posição pela ordem final do Searchlight de 29/04/2016 (os números são os da tabela de abril da página)
+2016,10,SV United,9,4,2,3,17,12,14,,,"RSSSF (stvin2016, tabela de outro momento)",posição pela ordem final do Searchlight de 29/04/2016 (os números são os da tabela de abril da página)
+2016,11,Jugglers,10,2,1,7,14,31,7,,rebaixado,"RSSSF (stvin2016, tabela de outro momento)",
+2016,12,Prospect United,10,2,0,8,11,23,6,,rebaixado,"RSSSF (stvin2016, tabela de outro momento)",
 2016,13,Parkside Rollers,10,0,3,7,14,23,3,,rebaixado,"RSSSF (stvin2016, tabela de outro momento)",
 2016,14,Doves,9,0,0,9,6,32,0,,rebaixado,"RSSSF (stvin2016, tabela de outro momento)",
 2017,1,Avenues United,11,8,3,0,48,13,27,0,campeao,RSSSF (stvin2017),

@@ -46,6 +46,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (8): 1983, 1987, 1988, 1989, 1990, 1991, 1992, 2026.
 - **Edições com menos jogos que o esperado:** 2019 (100 de 198).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 

@@ -88,7 +88,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1985 Prode 85,1985,1985,Torneo Prode 85,20,2,4 grupos + mata-mata,América do México,Tampico Madero,RSSSF,torneio curto no lugar da temporada 1985/86 (Copa do Mundo de 1986); a federação o conta como título desde outubro de 1986
 1986 México 86,1985,1986,Torneo México 86,20,2,2 grupos + mata-mata,Monterrey,Tampico Madero,RSSSF,torneio curto no lugar da temporada 1985/86 (Copa do Mundo de 1986); a federação o conta como título desde outubro de 1986
 1986/87,1986,1987,Primera División de México 1986/87,21,2,pontos corridos + mata-mata,Guadalajara,Cruz Azul,RSSSF,
-1987/88,1987,1988,Primera División de México 1987/88,20,2,pontos corridos + mata-mata,América do México,Pumas,RSSSF,
+1987/88,1987,1988,Primera División de México 1987/88,20,2,pontos corridos + mata-mata,América do México,Pumas,RSSSF,o Correcaminos UAT caiu em campo e ficou na 1ª divisão com a franquia do Deportivo Neza (RSSSF mex88)
 1988/89,1988,1989,Primera División de México 1988/89,20,2,pontos corridos + 2 grupos + mata-mata,América do México,Cruz Azul,RSSSF,
 1989/90,1989,1990,Primera División de México 1989/90,20,2,pontos corridos + mata-mata,Puebla,Leones Negros,RSSSF,
 1990/91,1990,1991,Primera División de México 1990/91,20,2,pontos corridos + mata-mata,Pumas,América do México,RSSSF,
@@ -130,7 +130,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2011 Apertura,2011,2011,Primera División de México Apertura 2011,18,3,pontos corridos + mata-mata,Tigres,Santos Laguna,RSSSF; ESPN,
 2012 Clausura,2012,2012,Primera División de México Clausura 2012,18,3,pontos corridos + mata-mata,Santos Laguna,Monterrey,RSSSF; ESPN,
 2012 Apertura,2012,2012,Liga MX Apertura 2012,18,3,pontos corridos + mata-mata,Tijuana,Toluca,RSSSF; ESPN,
-2013 Clausura,2013,2013,Liga MX Clausura 2013,18,3,pontos corridos + mata-mata,América do México,Cruz Azul,RSSSF; ESPN,
+2013 Clausura,2013,2013,Liga MX Clausura 2013,18,3,pontos corridos + mata-mata,América do México,Cruz Azul,RSSSF; ESPN,"o Querétaro caiu em campo e ficou na 1ª divisão com a franquia do Jaguares de Chiapas, que se mudou para Querétaro (RSSSF mex2013 e mex2014)"
 2013 Apertura,2013,2013,Liga MX Apertura 2013,18,3,pontos corridos + mata-mata,León,América do México,RSSSF; ESPN,
 2014 Clausura,2014,2014,Liga MX Clausura 2014,18,3,pontos corridos + mata-mata,León,Pachuca,RSSSF; ESPN,
 2014 Apertura,2014,2014,Liga MX Apertura 2014,18,3,pontos corridos + mata-mata,América do México,Tigres,RSSSF; ESPN,

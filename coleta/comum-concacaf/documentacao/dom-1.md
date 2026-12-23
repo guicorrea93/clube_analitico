@@ -6,8 +6,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 48, de 1970 a 2025/26; 29 sem jogos.
 - **Jogos:** 1623 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
-- **Clubes:** 45; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
+- **Clubes:** 52; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
+- **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 204 linhas.
 - **No banco:** sim; **último commit do pacote:** e3514d61.
 - **Observação da competição:** 1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26.
 
@@ -30,7 +30,7 @@ Edições da 1ª divisão da República Dominicana (dom-1), uma por título, com
 
 **Edições:** 48, uma por título, como a lista de campeões da RSSSF (`domrepchamp.html`). Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: tudo): o Campeonato Nacional de 1970 a 2000/01 (os anos "not known", 1979-80 e 1982-83, e o "no competition" de 1996 não têm edição); a Liga Mayor de 2001/02 a 2014 (2003/04, 2005/06 e 2007/08 sem competição) e o Campeonato Nacional de 2005 e 2006, o mais alto nesses anos sem Liga Mayor (os de 2001/02 a 2003/04 eram o 2º nível e ficam de fora); a Liga Dominicana de Fútbol de 2015 a 2025/26. A 2026/27 (`domrep2027.html`) fica para depois da final.
 
-**Clubes:** nomes e identidades no começo de `coleta/dom-1/clubes_dom.py` (CD/Deportivo/Atlético Pantoja; Barcelona FC = Barcelona Atlético; Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) = Moca FC; Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC; San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real separados). Homônimos de clubes do banco levam o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal (República Dominicana).
+**Clubes:** nomes e identidades no começo de `coleta/dom-1/clubes_dom.py` (CD/Deportivo/Atlético Pantoja; Barcelona FC = Barcelona Atlético = Bancredicard (nome de época, D-82); Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) = Moca FC; Don Bosco (Jarabacoa) = SDB Jarabacoa = Don Bosco Jarabacoa (2005-2014), separado do Jarabacoa FC (2018 em diante, D-81); "La Romana" de 2005 e 2007 separado do Delfines del Este (D-83); San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Baninter e Don Bosco Jarabacoa (D-85), Salcedo e Salcedo FC (D-86) separados; em 2006, as seleções provinciais com nome de clube de outro ano ficam em cadastros "(seleção provincial)", D-84). Homônimos de clubes do banco levam o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal (República Dominicana).
 
 ## 3. Conferência
 
@@ -39,7 +39,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 16.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2007.
 - **Edições sem tabela para conferir** (31): 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1981, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1997, 1998, 1999, 2000/01, 2001/02, 2002/03, 2004/05, 2005, 2006.
-- **Edições com menos jogos que o esperado:** 2007 (81 de 80), 2010 (84 de 79), 2011/12 (30 de 29), 2015 (96 de 95), 2024 (121 de 120).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2007 (81 de 80), 2010 (84 de 79), 2011/12 (30 de 29), 2015 (96 de 95), 2024 (121 de 120).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -50,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 9 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 8 | 206 | 99% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
+| 2000s | 8 | 206 | 86% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
 | 2010s | 9 | 796 | 100% | 0% | 95% | 0% | 0% | 0% | 6% | 0.0 |
 | 2020s | 6 | 621 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 
@@ -152,9 +153,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
 - 1999: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
 - 2000/01: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada (32ª edição)
-- 2001/02: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 2001/02: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada; o vice (Moca FC) só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor)
 - 2002/03: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
-- 2004/05: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- 2004/05: só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada; o vice (Moca FC) só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor)
 - 2005: jogos incompletos: a página da RSSSF não tem todos os jogos da 1ª fase (faltam jogos da Zona Sur) e as tabelas finais só têm os pontos
 - 2006: jogos incompletos: a página da RSSSF tem só parte dos jogos da 1ª fase (por zona, sem tabelas) e o mata-mata
 
@@ -164,17 +165,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - Moca FC: 13
 - Atlético Pantoja: 6
+- Barcelona Atlético: 5
 - Cibao FC: 5
 - UASD: 4
 - PUCMM: 3
-- Bancredicard: 3
 - España FC: 2
 - Baninter: 2
-- Barcelona Atlético: 2
 - San Cristóbal FC (República Dominicana): 1
 - Santos (República Dominicana): 1
 - Domingo Savio: 1
-- Jarabacoa FC: 1
+- Don Bosco Jarabacoa: 1
 - La Vega: 1
 - Atlántico FC: 1
 - Universidad O&M: 1
@@ -201,26 +201,26 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1988 | UASD | — |
 | 1989 | UASD | — |
 | 1990 | UASD | — |
-| 1991 | Bancredicard | — |
-| 1992 | Bancredicard | — |
+| 1991 | Barcelona Atlético | — |
+| 1992 | Barcelona Atlético | — |
 | 1993 | San Cristóbal FC (República Dominicana) | — |
-| 1994 | Bancredicard | Baninter |
+| 1994 | Barcelona Atlético | Baninter |
 | 1995 | Moca FC | — |
 | 1997 | Santos (República Dominicana) | — |
 | 1998 | Domingo Savio | — |
 | 1999 | Moca FC | — |
 | 2000/01 | Atlético Pantoja | — |
-| 2001/02 | Baninter | — |
+| 2001/02 | Baninter | Moca FC |
 | 2002/03 | Baninter | — |
-| 2004/05 | Atlético Pantoja | — |
-| 2005 | Jarabacoa FC | Bayaguana |
-| 2006 | La Vega | San Cristóbal FC (República Dominicana) |
+| 2004/05 | Atlético Pantoja | Moca FC |
+| 2005 | Don Bosco Jarabacoa | Bayaguana |
+| 2006 | La Vega | San Cristóbal (seleção provincial) |
 | 2007 | Barcelona Atlético | Atlético Pantoja |
 | 2009 | Atlético Pantoja | San Cristóbal FC (República Dominicana) |
 | 2010 | Moca FC | Domingo Savio |
 | 2011/12 | Atlético Pantoja | Bauger FC |
-| 2012/13 | Moca FC | Jarabacoa FC |
-| 2014 | Moca FC | Jarabacoa FC |
+| 2012/13 | Moca FC | Don Bosco Jarabacoa |
+| 2014 | Moca FC | Don Bosco Jarabacoa |
 | 2015 | Atlético Pantoja | Atlántico FC |
 | 2016 | Barcelona Atlético | Cibao FC |
 | 2017 | Atlántico FC | Atlético Pantoja |
@@ -233,39 +233,64 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Cibao FC | Universidad O&M |
 | 2025/26 | Salcedo FC | Cibao FC |
 
-**Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
+**Rebaixados marcados na classificação:** 1 em 1 edições (só onde a tabela publicada marca a queda); quem mais caiu: Atlético San Cristóbal (República Dominicana) (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- nenhum
+- 2019: Moca FC -1
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/dom-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 4)
 
 - **domrep07a · 106:** «Carlos Minaya 80: Francisco» → «Carlos Minaya 80; Francisco»: dois-pontos no lugar do ponto e vírgula
+- **domrep2018 · 317:** «{Sep 16]» → «[Sep 16]»: chave no lugar do colchete na data
+- **domrep2018 · 321:** «{Sep 18]» → «[Sep 18]»: chave no lugar do colchete na data
+- **domrep2024 · 117:** «{May 5]» → «[May 5]»: chave no lugar do colchete na data
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
+
+- **2015 · domrep2015:51:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube (Moca x Bauger no Estadio Bragaña García, casa do Moca)
+- **2015 · domrep2015:149:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube
+- **2016 · domrep2016:136:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- **2016 · domrep2016:154:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- **2018 · domrep2018:56:** [inverter = True] o transfermarkt dá o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- **2018 · domrep2018:117:** [inverter = True] o transfermarkt dá o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- **2023 · domrep2023:69:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- **2023 · domrep2023:262:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- **2023 · domrep2023:268:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube
+- **2023 · domrep2023:301:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube
+- **2024 · domrep2024:40:** [inverter = True] o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
 
 - **2005 · domrep06:44:** tabela da Zona Norte depois da 2ª rodada
 - **2005 · domrep06:53:** tabela da Zona Sur depois da 2ª rodada
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 12)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 20)
 
+- **1975:** campeão Moca FC pela lista da RSSSF; a mesma página da RSSSF também diz que o Moca foi 3º em 1975 ("Moca, who finished 4th in 1972, 2nd in 1973 and 3rd in 1975"); a Wikipédia es (Moca FC) conta o título de 1975 nos 13 do clube, e a en dá 1975 como "Unknown"
+- **1984:** campeão Moca FC pela lista da RSSSF e pela Wikipédia es (Moca FC, 13 títulos); a Wikipédia en dá 1984 como "Unknown"
+- **2001/02:** vice Moca FC só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor: "2001-02 | Baninter Jarabacoa FC | Moca FC"); a RSSSF não dá o vice (DOM1-010)
+- **2004/05:** vice Moca FC só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor: "2004-05 | Deportivo Pantoja | Moca FC"); a RSSSF não dá o vice (DOM1-010)
 - **1994:** campeão e vice pela lista da RSSSF ("Bancredicard bt Baninter": a final, sem placar)
 - **2005:** Campeonato Nacional (XXXVI Torneo Nacional): sem Liga Mayor em 2005, a competição mais alta do ano (nota da lista da RSSSF); 1ª fase por zonas (Norte e Sur), quartas, semifinais, 3º lugar e final
 - **2005:** a página não tem todos os jogos da Zona Sur ("Sporting and Bayaguana apparently have various matches in hand") e as tabelas finais só têm os pontos: as tabelas depois da 2ª rodada ficam fora da conferência
 - **2005:** semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - **2006:** Campeonato Nacional (XXXVII Torneo Nacional): sem Liga Mayor em 2006, a competição mais alta do ano; a página tem só três rodadas e algumas datas da 1ª fase (por zona, sem tabelas) e o mata-mata; a classificação é o campeão (La Vega) e o vice da final (San Cristóbal)
 - **2006:** "Under-17" (Zona Este) é a seleção sub-17 da República Dominicana
+- **2006:** equipes das províncias (D-84, DOM1-007): nenhuma se liga a clube; San Cristóbal, La Romana, Puerto Plata, Bayaguana, Salcedo e Castillo, que têm o nome de um clube de outro ano, ficam em cadastros "(seleção provincial)"
+- **2006:** campeão: a RSSSF (lista e página) dá "La Vega", a Wikipédia es "La Vega (selección provincial)"; a Wikipédia en dá o título ao Domingo Savio (La Vega): fica o da RSSSF
 - **2007:** Moca x Jarabacoa "drw" (empate sem placar): fica de fora (os empates sem placar não entram), e a tabela publicada, que conta o jogo, diverge do Moca FC e do Jarabacoa FC em um empate
 - **2007:** Casa España bt Dep. Pantoja e Barcelona bt Jarabacoa: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - **2007:** campeão Barcelona FC, vice Deportivo Pantoja ("Runners-Up" da página e a tabela)
 - **2010:** "remaining matches not played due to irrelevance": os jogos que faltavam não foram jogados (n/p)
 - **2019:** Apertura e Clausura são fases da edição; a Gran Final entre os campeões dos dois (Atlético Pantoja x Cibao FC) decide o título; a Tabla Anual fica fora do trecho
-- **2025/26:** Atlético San Cristóbal excluído pela FIFA (manipulação de resultados) no meio da temporada: os jogos que faltavam foram dados aos adversários (3-0)
+- **2019:** classificação pela D-02 (DOM1-002): campeão, vice, o finalista do Clausura (Atlético San Cristóbal), os semifinalistas do Apertura e do Clausura (pelos pontos de todos os jogos) e os que não passaram da fase de liga
+- **2019:** Moca FC com 1 ponto a menos (DOM1-003): a tabela do Clausura dá "13 [-1]" e "NB: Moca 1 point deducted for incidents at semifinal Apertura" (a Tabla Anual também: 29 [-1]); a punição vai para a classificação final
+- **2025/26:** Atlético San Cristóbal excluído pela FIFA (manipulação de resultados) no meio da temporada: os jogos que faltavam foram dados aos adversários (3-0); rebaixado à LDF Expansión (DOM1-004)
 
 ### Identidade dos clubes
 
@@ -285,17 +310,34 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/
     a Wikipédia (en, "Moca FC") dá o Estadio Don Bosco Moca como a casa do Moca FC de 1971 a 2014. Nos jogos de 2007 a 2014
     a página escreve "Moca";
   - Don Bosco (Jarabacoa) = SDB Jarabacoa ("Don Bosco (Jarabacoa) were renamed SDB Jarabacoa", domrep2010) = Jarabacoa
-    (2005, 2007) = Jarabacoa FC (2018 em diante): a Wikipédia (en) tem um artigo só, "Don Bosco Jarabacoa FC" (1986);
-  - La Romana (Romana FC) = Delfines del Este ("Romana FC were renamed Delfines del Este", domrep2015);
+    (2005, 2007) = Don Bosco Jarabacoa (campeão do Nacional de 2005, vice da Liga Mayor em 2012/13 e 2014);
+  - Bancredicard (campeão de 1991, 1992 e 1994) = Barcelona Atlético (D-82, opção A, 16/12/2026; DOM1-005): a Wikipédia
+    (es, "CBA Santo Domingo Fútbol Club") diz que o clube fundado em 1989 "se llamaría Bancredicard FC" e que em 2004, "al
+    desaparecer Bancrédito", passou a "Club Barcelona Atlético (CBA)"; "Bancredicard" fica como nome de época (o
+    importar.py o põe nos nomes do clube);
+  - Romana FC (2014) = Delfines del Este ("Romana FC were renamed Delfines del Este", domrep2015);
   - Universidad O&M = Universidad Organización y Métodos = Universidad Dominicana O & M; ISA = Universitario del ISA
     (Instituto Superior de Agricultura); Villa Tapia = Los 30 de Villa Tapia; SPM = San Pedro de Macorís; San Juan = San
     Juan de la Maguana; Casa España = Casa de España; Moca B = Moca FC B; "La Vega" nos jogos da Liga Mayor de 2014 =
     Domingo Savio (La Vega) da tabela;
 - clubes diferentes (sem fonte de continuidade): San Cristóbal FC (até 2014) e Atlético San Cristóbal (criado em 2014/15,
-  Wikipédia en); Domingo Savio (La Vega) e Atlético Vega Real (2014); Puerto Plata e Atlántico FC (2015); Bayaguana e Inter RD (Bayaguana, 2018); Salcedo (2005-2006) e Salcedo FC (2025/26); Baninter
-  (Jarabacoa, campeão de 1994 a 2002/03) e Jarabacoa FC; FC Santos (San Cristóbal, 1997) e San Cristóbal FC;
+  Wikipédia en); Domingo Savio (La Vega) e Atlético Vega Real (2014); Puerto Plata e Atlántico FC (2015); Bayaguana e
+  Inter RD (Bayaguana, 2018); FC Santos (San Cristóbal, 1997) e San Cristóbal FC; e, pelas decisões do Guilherme de
+  16/12/2026 (docs/revisao/decisoes-guilherme.md, todas opção A):
+  - D-81 (DOM1-001): Don Bosco Jarabacoa (2005-2014) e Jarabacoa FC (LDF, 2018 em diante): a Wikipédia en ("Don Bosco
+    Jarabacoa FC": "Not to be confused with Jarabacoa FC") e a es ("Jarabacoa FC", fundado em 2017) os separam;
+  - D-83 (DOM1-006): "La Romana" de 2005 e 2007 (cadastro "La Romana") e Delfines del Este (fundado em 2014, Wikipédia es;
+    só o Romana FC de 2014 é o Delfines);
+  - D-85 (DOM1-016): Baninter (Jarabacoa, vice de 1994, campeão de 2001/02 e 2002/03) e Don Bosco Jarabacoa, até uma 2ª
+    fonte (só a Wikipédia es, sem citação, dá os títulos de 2001-02 e 2002-03 ao "SDB Jarabacoa"; a en diz que o Don Bosco
+    "won its first title in 2005");
+  - D-86 (DOM1-017): Salcedo (2005) e Salcedo FC (2025/26): só a data de fundação (1992, Wikipédia es) não liga os dois;
 - nos Campeonatos Nacionais de 2005 e 2006 jogam equipes das províncias e das universidades ("La Vega", "Santiago", "Azua",
-  "UCN"), e em 2006 a seleção sub-17 ("Under-17"): ficam com o nome da página;
+  "UCN"), e em 2006 a seleção sub-17 ("Under-17"): ficam com o nome da página. O de 2006 (Torneo Nacional Superior) é
+  todo de seleções provinciais (zonas com "Distrito Nacional", "San Cristóbal", "Azua", domrep07): pela D-84 (opção A;
+  DOM1-007) nenhuma equipe de 2006 se liga a clube; as que têm o nome de um clube de outro ano ficam num cadastro de
+  2006, "<nome da página> (seleção provincial)" (a Wikipédia es chama o campeão de "La Vega (selección provincial)"):
+  San Cristóbal, La Romana, Puerto Plata, Bayaguana, Salcedo e Castillo;
 - homônimo de clube do banco leva o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC
   (República Dominicana) e Atlético San Cristóbal (República Dominicana) (os dois nomes são de clubes da Venezuela).
 

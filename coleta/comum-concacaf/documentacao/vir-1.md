@@ -42,7 +42,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 3.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (16): 1997/98, 1999/00, 2001/02, 2004/05, 2005/06, 2006/07, 2008/09, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2022/23, 2024, 2025.
-- **Edições com menos jogos que o esperado:** 2019/20 (41 de 26).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2019/20 (41 de 26).
 
 ## 4. Cobertura de cada campo, por década
 

@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 40.
 - **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1998/99, 2000/01, 2002/03, 2003/04.
 - **Edições sem tabela para conferir** (79): 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1955, 1957, 1958, 1959, 1960, 1961 Asofútbol, 1961 Federación, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura.
-- **Edições com menos jogos que o esperado:** 1997/98 (222 de 318), 2001/02 (267 de 266), 2003/04 (265 de 266), 2020 Clausura (138 de 137).
+- **Edições com menos jogos que o esperado:** 1997/98 (222 de 318), 2003/04 (265 de 266).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2001/02 (267 de 266), 2020 Clausura (138 de 137).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -60,8 +61,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 11 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 974 | 99% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 12 | 2185 | 93% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
+| 1990s | 10 | 974 | 70% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 12 | 2185 | 85% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
 | 2010s | 20 | 2250 | 100% | 98% | 94% | 88% | 32% | 0% | 25% | 0.0 |
 | 2020s | 13 | 1654 | 100% | 100% | 95% | 100% | 100% | 0% | 0% | 0.0 |
 
@@ -465,7 +466,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Alajuelense | Saprissa |
 | 2026 Clausura | Herediano | Saprissa |
 
-**Rebaixados marcados na classificação:** 65 em 59 edições (só onde a tabela publicada marca a queda); quem mais caiu: Turrialba (5), San Carlos (5), Universidad de Costa Rica (4), Uruguay de Coronado (4), La Libertad (3).
+**Rebaixados marcados na classificação:** 63 em 57 edições (só onde a tabela publicada marca a queda); quem mais caiu: Turrialba (5), San Carlos (5), Universidad de Costa Rica (4), Uruguay de Coronado (4), Orión (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

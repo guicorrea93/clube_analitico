@@ -38,7 +38,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 17.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (33): 1951/52, 1963, 1964, 1965, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1984, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000/01, 2001/02, 2002/03, 2004/05, 2005/06, 2007/08, 2011/12.
-- **Edições com menos jogos que o esperado:** 2006/07 (81 de 80), 2008/09 (85 de 84).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2006/07 (81 de 80), 2008/09 (85 de 84).
 
 ## 4. Cobertura de cada campo, por década
 

@@ -70,7 +70,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1926-0006,1926,Fase única,,,1926-08-22,,Voorwaarts,Transvaal de Paramaribo,,,,,n/p,,,,RSSSF,rsssf:suri26:43,,jogo anulado (3-2); annulled
 1926-0007,1926,Fase única,,,1926-09-05,,Excelsior de Paramaribo,Blauw-Wit,,,,,n/p,,,,RSSSF,rsssf:suri26:50,,
 1926-0008,1926,Fase única,,,1926-09-12,,Ajax de Paramaribo,M.V.V. de Paramaribo,1,1,,,,,,,RSSSF,rsssf:suri26:52,,
-1926-0009,1926,Fase única,,,1926-09-26,,Ajax de Paramaribo,Transvaal de Paramaribo,5,0,,,awd,,,,RSSSF,rsssf:suri26:54,,"decidido fora de campo; annulled; awarded 5-0, Transvaal dns"
+1926-0009,1926,Fase única,,,1926-09-26,,Ajax de Paramaribo,Transvaal de Paramaribo,,,,,n/p,,,,RSSSF,rsssf:suri26:54,,"decidido fora de campo; jogo anulado; annulled; awarded 5-0, Transvaal dns"
 1926-0010,1926,Fase única,,,1926-11-21,,Ajax de Paramaribo,Voorwaarts,3,0,,,,,,,RSSSF,rsssf:suri26:58,,
 1926-0011,1926,Fase única,,,1926-11-28,,Blauw-Wit,Transvaal de Paramaribo,,,,,n/p,,,,RSSSF,rsssf:suri26:63,,
 1926-0012,1926,Fase única,,,1926-12-05,,Voorwaarts,M.V.V. de Paramaribo,1,1,,,,,,,RSSSF,rsssf:suri26:65,,
@@ -561,9 +561,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0031,1961,Primeira fase,,,1961-09-06,,N.A.K.S.,Voorwaarts,3,2,,,,,,,RSSSF,rsssf:suri61:129,,
 1961-0032,1961,Primeira fase,,,1961-09-10,,Coronie Boys,M.V.V. de Paramaribo,3,3,,,,,,,RSSSF,rsssf:suri61:131,,
 1961-0033,1961,Primeira fase,,,1961-09-17,,Voorwaarts,Leo Victor,2,1,,,,,,,RSSSF,rsssf:suri61:133,,
-1961-0034,1961,Primeira fase,,,1961-09-13,,Robinhood,Sonny Boys,4,1,,,,,,,RSSSF,rsssf:suri61:135,,
-1961-0035,1961,Primeira fase,,,1961-09-13,,Coronie Boys,N.A.K.S.,3,1,,,,,,,RSSSF,rsssf:suri61:136,,
-1961-0036,1961,Primeira fase,,,1961-09-13,,Sonny Boys,De Ster,4,1,,,,,,,RSSSF,rsssf:suri61:137,,
+1961-0034,1961,Primeira fase,,,,,Robinhood,Sonny Boys,4,1,,,,,,,RSSSF,rsssf:suri61:135,,data entre 13/09/1961 e 30/09/1961 (a página dá só o intervalo)
+1961-0035,1961,Primeira fase,,,,,Coronie Boys,N.A.K.S.,3,1,,,,,,,RSSSF,rsssf:suri61:136,,data entre 13/09/1961 e 30/09/1961 (a página dá só o intervalo)
+1961-0036,1961,Primeira fase,,,,,Sonny Boys,De Ster,4,1,,,,,,,RSSSF,rsssf:suri61:137,,data entre 13/09/1961 e 30/09/1961 (a página dá só o intervalo)
 1961-0037,1961,Primeira fase,,,1961-09-27,,Leo Victor,M.V.V. de Paramaribo,3,1,,,,,,,RSSSF,rsssf:suri61:139,,"after protest, originally 2-1"
 1961-0038,1961,Primeira fase,,,1961-10-01,,Robinhood,Transvaal de Paramaribo,3,1,,,,,,,RSSSF,rsssf:suri61:141,,elected match of the year 1961 by sports journalists
 1961-0039,1961,Primeira fase,,,1961-10-18,,De Ster,Voorwaarts,1,9,,,,,,,RSSSF,rsssf:suri61:143,,
@@ -587,8 +587,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0057,1961,Primeira fase,,,1961-12-20,,Sonny Boys,N.A.K.S.,1,1,,,,,,,RSSSF,rsssf:suri61:179,,
 1961-0058,1961,Fase final,,,1961-12-29,,Leo Victor,Transvaal de Paramaribo,2,1,,,,,,,RSSSF,rsssf:suri61:195,,
 1962-0001,1962,Fase única,,1,1962-03-04,,Uruguay,Leo Victor,0,2,,,,,,,RSSSF,rsssf:suri62:27,,
-1962-0002,1962,Fase única,,1,1962-03-05,,Coronie Boys,Voorwaarts,2,0,,,,,,,RSSSF,rsssf:suri62:29,,
-1962-0003,1962,Fase única,,1,1962-03-05,,Transvaal de Paramaribo,Sonny Boys,2,1,,,,,,,RSSSF,rsssf:suri62:30,,
+1962-0002,1962,Fase única,,1,,,Coronie Boys,Voorwaarts,2,0,,,,,,,RSSSF,rsssf:suri62:29,,data entre 05/03/1962 e 13/03/1962 (a página dá só o intervalo)
+1962-0003,1962,Fase única,,1,,,Transvaal de Paramaribo,Sonny Boys,2,1,,,,,,,RSSSF,rsssf:suri62:30,,data entre 05/03/1962 e 13/03/1962 (a página dá só o intervalo)
 1962-0004,1962,Fase única,,1,1962-03-14,,Robinhood,N.A.K.S.,1,2,,,,,,,RSSSF,rsssf:suri62:32,,
 1962-0005,1962,Fase única,,2,1962-04-08,,Robinhood,Transvaal de Paramaribo,0,0,,,,,,,RSSSF,rsssf:suri62:36,,
 1962-0006,1962,Fase única,,2,1962-03-15,,Voorwaarts,Leo Victor,0,4,,,,,,,RSSSF,rsssf:suri62:38,,
@@ -598,21 +598,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1962-0010,1962,Fase única,,3,1962-04-25,,Robinhood,Sonny Boys,1,0,,,,,,,RSSSF,rsssf:suri62:46,,
 1962-0011,1962,Fase única,,3,1962-04-26,,Voorwaarts,N.A.K.S.,2,1,,,,,,,RSSSF,rsssf:suri62:48,,
 1962-0012,1962,Fase única,,3,1962-04-26,,Transvaal de Paramaribo,Uruguay,6,1,,,,,,,RSSSF,rsssf:suri62:49,,
-1962-0013,1962,Fase única,,4,1962-05-03,,N.A.K.S.,Uruguay,2,1,,,,,,,RSSSF,rsssf:suri62:53,,
-1962-0014,1962,Fase única,,4,1962-05-03,,Sonny Boys,Leo Victor,2,1,,,,,,,RSSSF,rsssf:suri62:54,,
+1962-0013,1962,Fase única,,4,,,N.A.K.S.,Uruguay,2,1,,,,,,,RSSSF,rsssf:suri62:53,,data entre 03/05/1962 e 16/05/1962 (a página dá só o intervalo)
+1962-0014,1962,Fase única,,4,,,Sonny Boys,Leo Victor,2,1,,,,,,,RSSSF,rsssf:suri62:54,,data entre 03/05/1962 e 16/05/1962 (a página dá só o intervalo)
 1962-0015,1962,Fase única,,4,1962-05-09,,Coronie Boys,Transvaal de Paramaribo,1,1,,,,,,,RSSSF,rsssf:suri62:56,,abandoned at 1-1 with 15 left; result stood
 1962-0016,1962,Fase única,,4,1962-05-13,,Robinhood,Voorwaarts,1,1,,,,,,,RSSSF,rsssf:suri62:58,,
-1962-0017,1962,Fase única,,5,1962-05-17,,N.A.K.S.,Leo Victor,0,4,,,,,,,RSSSF,rsssf:suri62:62,,
-1962-0018,1962,Fase única,,5,1962-05-17,,Sonny Boys,Uruguay,2,0,,,,,,,RSSSF,rsssf:suri62:63,,
+1962-0017,1962,Fase única,,5,,,N.A.K.S.,Leo Victor,0,4,,,,,,,RSSSF,rsssf:suri62:62,,data entre 17/05/1962 e 24/05/1962 (a página dá só o intervalo)
+1962-0018,1962,Fase única,,5,,,Sonny Boys,Uruguay,2,0,,,,,,,RSSSF,rsssf:suri62:63,,data entre 17/05/1962 e 24/05/1962 (a página dá só o intervalo)
 1962-0019,1962,Fase única,,5,1962-06-27,,Transvaal de Paramaribo,Voorwaarts,2,1,,,,,,,RSSSF,rsssf:suri62:65,,
 1962-0020,1962,Fase única,,5,1962-07-28,,Robinhood,Coronie Boys,0,2,,,,,,,RSSSF,rsssf:suri62:67,,
-1962-0021,1962,Fase única,,6,1962-05-17,,Sonny Boys,Coronie Boys,2,3,,,,,,,RSSSF,rsssf:suri62:71,,
+1962-0021,1962,Fase única,,6,,,Sonny Boys,Coronie Boys,2,3,,,,,,,RSSSF,rsssf:suri62:71,,data entre 17/05/1962 e 24/05/1962 (a página dá só o intervalo)
 1962-0022,1962,Fase única,,6,1962-05-25,,Voorwaarts,Uruguay,1,2,,,,,,,RSSSF,rsssf:suri62:73,,
 1962-0023,1962,Fase única,,6,1962-07-08,,N.A.K.S.,Transvaal de Paramaribo,2,1,,,,,,,RSSSF,rsssf:suri62:75,,
 1962-0024,1962,Fase única,,6,1962-07-11,,Robinhood,Leo Victor,0,1,,,,,,,RSSSF,rsssf:suri62:77,,
-1962-0025,1962,Fase única,,7,1962-07-12,,Transvaal de Paramaribo,Leo Victor,1,2,,,,,,,RSSSF,rsssf:suri62:81,,
-1962-0026,1962,Fase única,,7,1962-07-12,,N.A.K.S.,Coronie Boys,2,3,,,,,,,RSSSF,rsssf:suri62:82,,
-1962-0027,1962,Fase única,,7,1962-07-12,,Sonny Boys,Voorwaarts,0,4,,,,,,,RSSSF,rsssf:suri62:83,,
+1962-0025,1962,Fase única,,7,,,Transvaal de Paramaribo,Leo Victor,1,2,,,,,,,RSSSF,rsssf:suri62:81,,data entre 12/07/1962 e 25/07/1962 (a página dá só o intervalo)
+1962-0026,1962,Fase única,,7,,,N.A.K.S.,Coronie Boys,2,3,,,,,,,RSSSF,rsssf:suri62:82,,data entre 12/07/1962 e 25/07/1962 (a página dá só o intervalo)
+1962-0027,1962,Fase única,,7,,,Sonny Boys,Voorwaarts,0,4,,,,,,,RSSSF,rsssf:suri62:83,,data entre 12/07/1962 e 25/07/1962 (a página dá só o intervalo)
 1962-0028,1962,Fase única,,7,1962-07-23,,Robinhood,Uruguay,2,1,,,,,,,RSSSF,rsssf:suri62:85,,
 1962-0029,1962,Fase única,,8,1962-08-01,,Leo Victor,Uruguay,2,1,,,,,,,RSSSF,rsssf:suri62:102,,
 1962-0030,1962,Fase única,,8,1962-08-05,,Voorwaarts,Coronie Boys,4,3,,,,,,,RSSSF,rsssf:suri62:104,,
@@ -623,7 +623,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1962-0035,1962,Fase única,,9,1962-08-23,,Sonny Boys,N.A.K.S.,4,0,,,,,,,RSSSF,rsssf:suri62:116,,
 1962-0036,1962,Fase única,,9,1962-12-02,,Transvaal de Paramaribo,Robinhood,1,1,,,,,,,RSSSF,rsssf:suri62:118,,
 1962-0037,1962,Fase única,,10,1962-08-30,,Sonny Boys,Robinhood,1,1,,,,,,,RSSSF,rsssf:suri62:122,,
-1962-0038,1962,Fase única,,10,1962-09-01,,N.A.K.S.,Voorwaarts,0,2,,,,,,,RSSSF,rsssf:suri62:124,,
+1962-0038,1962,Fase única,,10,,,N.A.K.S.,Voorwaarts,0,2,,,,,,,RSSSF,rsssf:suri62:124,,data entre 01/09/1962 e 28/09/1962 (a página dá só o intervalo)
 1962-0039,1962,Fase única,,10,1962-09-30,,Uruguay,Transvaal de Paramaribo,0,0,,,,,,,RSSSF,rsssf:suri62:126,,
 1962-0040,1962,Fase única,,11,1962-09-29,,Leo Victor,Sonny Boys,2,2,,,,,,,RSSSF,rsssf:suri62:132,,
 1962-0041,1962,Fase única,,11,1962-10-07,,Transvaal de Paramaribo,Coronie Boys,3,1,,,,,,,RSSSF,rsssf:suri62:134,,
@@ -2569,13 +2569,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0145,2004/05,Fase única,,21,2005-04-30,,Ricanaumoffo,Super Red Eagles,1,0,,,,,,,RSSSF,rsssf:suri05:429,,
 2004-05-0146,2004/05,Fase única,,21,2005-04-30,,Royal'95,Walking Bout Company,3,3,,,,,,,RSSSF,rsssf:suri05:430,,
 2004-05-0147,2004/05,Fase única,,21,2005-05-02,,Voorwaarts,Inter Moengotapoe,1,0,,,,,,,RSSSF,rsssf:suri05:435,,
-2004-05-0148,2004/05,Fase única,,22,2005-05-14,,Royal'95,Young Rhythm,2,1,,,,,,,RSSSF,rsssf:suri05:439,,
-2004-05-0149,2004/05,Fase única,,22,2005-05-14,,Inter Moengotapoe,Cosmos de Paramaribo,0,1,,,,,,,RSSSF,rsssf:suri05:440,,
-2004-05-0150,2004/05,Fase única,,22,2005-05-14,,Leo Victor,FCS Nacional,1,5,,,,,,,RSSSF,rsssf:suri05:441,,
-2004-05-0151,2004/05,Fase única,,22,2005-05-14,,Randjiet Boys,Takdier Boys,1,2,,,,,,,RSSSF,rsssf:suri05:442,,
-2004-05-0152,2004/05,Fase única,,22,2005-05-14,,Super Red Eagles,Voorwaarts,1,4,,,,,,,RSSSF,rsssf:suri05:443,,
-2004-05-0153,2004/05,Fase única,,22,2005-05-14,,Transvaal de Paramaribo,Robinhood,3,4,,,,,,,RSSSF,rsssf:suri05:444,,
-2004-05-0154,2004/05,Fase única,,22,2005-05-14,,Walking Bout Company,Ricanaumoffo,1,0,,,,,,,RSSSF,rsssf:suri05:445,,
+2004-05-0148,2004/05,Fase única,,22,,,Royal'95,Young Rhythm,2,1,,,,,,,RSSSF,rsssf:suri05:439,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
+2004-05-0149,2004/05,Fase única,,22,,,Inter Moengotapoe,Cosmos de Paramaribo,0,1,,,,,,,RSSSF,rsssf:suri05:440,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
+2004-05-0150,2004/05,Fase única,,22,,,Leo Victor,FCS Nacional,1,5,,,,,,,RSSSF,rsssf:suri05:441,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
+2004-05-0151,2004/05,Fase única,,22,,,Randjiet Boys,Takdier Boys,1,2,,,,,,,RSSSF,rsssf:suri05:442,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
+2004-05-0152,2004/05,Fase única,,22,,,Super Red Eagles,Voorwaarts,1,4,,,,,,,RSSSF,rsssf:suri05:443,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
+2004-05-0153,2004/05,Fase única,,22,,,Transvaal de Paramaribo,Robinhood,3,4,,,,,,,RSSSF,rsssf:suri05:444,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
+2004-05-0154,2004/05,Fase única,,22,,,Walking Bout Company,Ricanaumoffo,1,0,,,,,,,RSSSF,rsssf:suri05:445,,data entre 14/05/2005 e 15/05/2005 (a página dá só o intervalo)
 2004-05-0155,2004/05,Fase única,,23,2005-05-20,,Transvaal de Paramaribo,Randjiet Boys,3,1,,,,,,,RSSSF,rsssf:suri05:449,,
 2004-05-0156,2004/05,Fase única,,23,2005-05-20,,Young Rhythm,Ricanaumoffo,2,1,,,,,,,RSSSF,rsssf:suri05:450,,
 2004-05-0157,2004/05,Fase única,,23,2005-05-21,,Takdier Boys,FCS Nacional,2,2,,,,,,,RSSSF,rsssf:suri05:452,,
@@ -2591,11 +2591,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0167,2004/05,Fase única,,24,2005-06-08,,Walking Bout Company,Young Rhythm,4,2,,,,,,,RSSSF,rsssf:suri05:470,,
 2004-05-0168,2004/05,Fase única,,24,2005-06-08,,Robinhood,Cosmos de Paramaribo,2,1,,,,,,,RSSSF,rsssf:suri05:471,,
 2004-05-0169,2004/05,Fase única,,25,2005-06-10,,Leo Victor,Voorwaarts,1,1,,,,,,,RSSSF,rsssf:suri05:475,,
-2004-05-0170,2004/05,Fase única,,25,2005-06-11,,Cosmos de Paramaribo,FCS Nacional,2,3,,,,,,,RSSSF,rsssf:suri05:477,,
-2004-05-0171,2004/05,Fase única,,25,2005-06-11,,Randjiet Boys,Inter Moengotapoe,2,1,,,,,,,RSSSF,rsssf:suri05:478,,
-2004-05-0172,2004/05,Fase única,,25,2005-06-11,,Robinhood,Young Rhythm,5,0,,,,,,,RSSSF,rsssf:suri05:479,,
-2004-05-0173,2004/05,Fase única,,25,2005-06-11,,Super Red Eagles,Walking Bout Company,3,4,,,,,,,RSSSF,rsssf:suri05:480,,
-2004-05-0174,2004/05,Fase única,,25,2005-06-11,,Takdier Boys,Transvaal de Paramaribo,1,1,,,,,,,RSSSF,rsssf:suri05:481,,
+2004-05-0170,2004/05,Fase única,,25,,,Cosmos de Paramaribo,FCS Nacional,2,3,,,,,,,RSSSF,rsssf:suri05:477,,data entre 11/06/2005 e 12/06/2005 (a página dá só o intervalo)
+2004-05-0171,2004/05,Fase única,,25,,,Randjiet Boys,Inter Moengotapoe,2,1,,,,,,,RSSSF,rsssf:suri05:478,,data entre 11/06/2005 e 12/06/2005 (a página dá só o intervalo)
+2004-05-0172,2004/05,Fase única,,25,,,Robinhood,Young Rhythm,5,0,,,,,,,RSSSF,rsssf:suri05:479,,data entre 11/06/2005 e 12/06/2005 (a página dá só o intervalo)
+2004-05-0173,2004/05,Fase única,,25,,,Super Red Eagles,Walking Bout Company,3,4,,,,,,,RSSSF,rsssf:suri05:480,,data entre 11/06/2005 e 12/06/2005 (a página dá só o intervalo)
+2004-05-0174,2004/05,Fase única,,25,,,Takdier Boys,Transvaal de Paramaribo,1,1,,,,,,,RSSSF,rsssf:suri05:481,,data entre 11/06/2005 e 12/06/2005 (a página dá só o intervalo)
 2004-05-0175,2004/05,Fase única,,25,2005-06-15,,Ricanaumoffo,Royal'95,0,1,,,,,,,RSSSF,rsssf:suri05:483,,
 2004-05-0176,2004/05,Fase única,,26,2005-06-18,,Cosmos de Paramaribo,Transvaal de Paramaribo,2,1,,,,,,,RSSSF,rsssf:suri05:487,,
 2004-05-0177,2004/05,Fase única,,26,2005-06-18,,Takdier Boys,Inter Moengotapoe,3,1,,,,,,,RSSSF,rsssf:suri05:488,,
@@ -3267,10 +3267,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0079,2009/10,Fase única,,16,2010-03-30,,Leo Victor,Jai Hanuman,3,1,,,,,,,RSSSF,rsssf:suri2010:224,,
 2009-10-0080,2009/10,Fase única,,16,2010-04-21,,Transvaal de Paramaribo,Robinhood,0,2,,,,,,,RSSSF,rsssf:suri2010:226,,second half; inferred; jogo repetido (o primeiro foi suspenso)
 2009-10-0081,2009/10,Fase única,,16,2010-04-29,,Walking Bout Company,Voorwaarts,3,0,,,,,,,RSSSF,rsssf:suri2010:228,,
-2009-10-0082,2009/10,Fase única,,17,2010-04-24,,Boskamp,Walking Bout Company,1,3,,,,,,,RSSSF,rsssf:suri2010:232,,
-2009-10-0083,2009/10,Fase única,,17,2010-04-24,,FCS Nacional,Leo Victor,,,,,n/p,,,,RSSSF,rsssf:suri2010:233,,jogo anulado (3-3); annulled
-2009-10-0084,2009/10,Fase única,,17,2010-04-24,,Inter Moengotapoe,Jai Hanuman,5,2,,,,,,,RSSSF,rsssf:suri2010:234,,
-2009-10-0085,2009/10,Fase única,,17,2010-04-24,,Robinhood,The Brothers,3,2,,,,,,,RSSSF,rsssf:suri2010:235,,
+2009-10-0082,2009/10,Fase única,,17,,,Boskamp,Walking Bout Company,1,3,,,,,,,RSSSF,rsssf:suri2010:232,,data entre 24/04/2010 e 25/04/2010 (a página dá só o intervalo)
+2009-10-0083,2009/10,Fase única,,17,,,FCS Nacional,Leo Victor,,,,,n/p,,,,RSSSF,rsssf:suri2010:233,,jogo anulado (3-3); annulled; data entre 24/04/2010 e 25/04/2010 (a página dá só o intervalo)
+2009-10-0084,2009/10,Fase única,,17,,,Inter Moengotapoe,Jai Hanuman,5,2,,,,,,,RSSSF,rsssf:suri2010:234,,data entre 24/04/2010 e 25/04/2010 (a página dá só o intervalo)
+2009-10-0085,2009/10,Fase única,,17,,,Robinhood,The Brothers,3,2,,,,,,,RSSSF,rsssf:suri2010:235,,data entre 24/04/2010 e 25/04/2010 (a página dá só o intervalo)
 2009-10-0086,2009/10,Fase única,,17,2010-05-02,,Voorwaarts,Transvaal de Paramaribo,3,2,,,,,,,RSSSF,rsssf:suri2010:237,,
 2009-10-0087,2009/10,Fase única,,18,2010-05-07,,Transvaal de Paramaribo,Walking Bout Company,1,0,,,,,,,RSSSF,rsssf:suri2010:245,,
 2009-10-0088,2009/10,Fase única,,18,2010-05-08,,The Brothers,Boskamp,2,3,,,,,,,RSSSF,rsssf:suri2010:247,,
@@ -3610,7 +3610,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0057,2015/16,Fase única,,12,2016-03-05,,Botopasi,Nishan 42,2,1,,,,,,,RSSSF,rsssf:suri2016:169,,
 2015-16-0058,2015/16,Fase única,,12,2016-03-05,,Transvaal de Paramaribo,Inter Moengotapoe,2,1,,,,,,,RSSSF,rsssf:suri2016:170,,
 2015-16-0059,2015/16,Fase única,,12,2016-03-06,,Walking Bout Company,Robinhood,3,2,,,,,,,RSSSF,rsssf:suri2016:172,,
-2015-16-0060,2015/16,Fase única,,12,2016-04-02,,Notch,Leo Victor,,,,,n/p,,,,RSSSF,rsssf:suri2016:174,,pitch not prepared by hosts; Notch 3 points deducted;
+2015-16-0060,2015/16,Fase única,,12,2016-04-02,,Notch,Leo Victor,,,,,n/p,,,,RSSSF,rsssf:suri2016:174,,pitch not prepared by hosts; Notch 3 points deducted; the match was not refixtured due to irrelevance
 2015-16-0061,2015/16,Fase única,,13,2016-03-11,,Walking Bout Company,Takdier Boys,2,0,,,,,,,RSSSF,rsssf:suri2016:178,,
 2015-16-0062,2015/16,Fase única,,13,2016-03-12,,Inter Moengotapoe,Leo Victor,1,0,,,,,,,RSSSF,rsssf:suri2016:180,,
 2015-16-0063,2015/16,Fase única,,13,2016-03-12,,Botopasi,Excelsior de Meerzorg,4,1,,,,,,,RSSSF,rsssf:suri2016:181,,

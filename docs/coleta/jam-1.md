@@ -165,7 +165,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 1997/98
 
-- corrigido — Constant Spring x Waterside de Kingston (1998-04-04): "Constant 3-0 Waterside": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner
+- corrigido — Constant Spring x Waterside de Kingston (None): "Constant 3-0 Waterside": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner
 - decidido fora de campo — Tivoli Gardens Brazil (1997-12-21): Brazil dns, awarded 2-0
 - abandonado/suspenso, sem valer — Arnett Gardens Waterhouse (s/d): abandoned at 0-2 in 55'
 - decidido fora de campo — Black Stars Harbour View (1998-03-04): abandoned at 1-2, awarded 0-2
@@ -184,7 +184,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 - tabela publicada x jogos — jam99:17: White Horses tabela [21, 3, 2, 16, 11, 46] jogos [20, 3, 2, 15, 11, 46] — a diferença vem de White Horses x Wadadah (1998-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — jam99:17: Legend tabela [21, 1, 3, 17, 12, 57] jogos [20, 1, 3, 16, 12, 57] — faltam 1 jogo(s) do clube na página
 - W.O./pontos para o visitante — White Horses Wadadah (1998-11-04): originally 1-0 but awarded to Wadadah due
-- W.O./pontos para o visitante — White Horses Hazard United (1998-11-25): won by White Horses but awarded to Hazard
+- W.O./pontos para o visitante — White Horses Hazard United (1998-11-25): won by White Horses but awarded to Hazard due to ineligible player White Horses
 - W.O./pontos para o visitante — White Horses Jamaica Defence Force (1998-12-06): originally 4-1 but awarded to JDF due to
 - abandonado/suspenso, sem valer — Olympic Gardens Jamaica Defence Force (1999-02-14): abandoned at 0-0; later home win
 
@@ -362,7 +362,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2024/25
 
-- decidido fora de campo — Arnett Gardens Portmore United (2025-02-20): awarded 0-3; originally 0-0,
+- decidido fora de campo — Arnett Gardens Portmore United (2025-02-20): awarded 0-3; originally 0-0, Arnett used suspended player
 
 ### 2025/26
 

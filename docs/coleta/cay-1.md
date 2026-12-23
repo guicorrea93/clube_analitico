@@ -79,32 +79,32 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - os dois empates Scotia x Police vêm sem placar ("drw"); a nota da página diz que somaram 4-4 e a tabela de confrontos dá "2?2" nos dois: entram como 2-2 (EXTRAS), e a tabela fecha
 - os 4-0 "probably awarded" (provavelmente pontos dados, a página não confirma) ficam como placar, como a tabela conta; a tabela de confrontos (que repete os jogos) sai da leitura
 - Royal Eagles é o Hadsphaltic Eagles (o mesmo clube: Royal Eagles, Eagles United, Hadsphaltic Eagles)
-- corrigido — George Town Wanderers x The Braves (1971-01-23): o George Town Wanderers desistiu e todos os jogos dele foram anulados ("awarded 0-4, Wanderers forfeited; annulled")
-- anulado — George Town Wanderers 11-0 Hadsphaltic Mets (1970-10-17): annulled
+- corrigido — George Town Wanderers x The Braves (None): o George Town Wanderers desistiu e todos os jogos dele foram anulados ("awarded 0-4, Wanderers forfeited; annulled")
+- anulado — George Town Wanderers 11-0 Hadsphaltic Mets (s/d): annulled; data entre 17/10/1970 e 18/10/1970 (a página dá só o intervalo)
 - decidido fora de campo — West Bay Lions Scotia (1970-10-24): awarded 0-4, Lions forfeited
 - anulado — Hadsphaltic Eagles 1-3 George Town Wanderers (1970-10-31): annulled
-- anulado — George Town Wanderers 3-1 Scotia (1970-11-07): annulled
-- decidido fora de campo — West Bay Lions The Braves (1970-11-07): awarded 4-0, The Braves forfeited
-- anulado — The Braves 0-2 George Town Wanderers (1970-11-14): annulled
+- anulado — George Town Wanderers 3-1 Scotia (s/d): annulled; data entre 07/11/1970 e 08/11/1970 (a página dá só o intervalo)
+- decidido fora de campo — West Bay Lions The Braves (s/d): awarded 4-0, The Braves forfeited; data entre 07/11/1970 e 08/11/1970 (a página dá só o intervalo)
+- anulado — The Braves 0-2 George Town Wanderers (s/d): annulled; data entre 14/11/1970 e 15/11/1970 (a página dá só o intervalo)
 - decidido fora de campo — Hadsphaltic Eagles Hadsphaltic Mets (s/d): awarded 0-4 after earlier 4-0 award was revoked
-- anulado — West Bay United 2-4 George Town Wanderers (1970-11-21): annulled
+- anulado — West Bay United 2-4 George Town Wanderers (s/d): annulled; data entre 21/11/1970 e 22/11/1970 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Scotia Police (Ilhas Cayman) (1970-12-05): abandoned at 1-2
 - anulado — George Town Wanderers 3-2 West Bay Lions (1970-12-05): annulled
-- anulado — Police (Ilhas Cayman) 2-0 George Town Wanderers (1970-12-12): annulled
-- anulado — George Town Wanderers 5-6 By-Rite Stars (1970-12-19): annulled
+- anulado — Police (Ilhas Cayman) 2-0 George Town Wanderers (s/d): annulled; data entre 12/12/1970 e 13/12/1970 (a página dá só o intervalo)
+- anulado — George Town Wanderers 5-6 By-Rite Stars (s/d): annulled; data entre 19/12/1970 e 20/12/1970 (a página dá só o intervalo)
 - anulado — Hadsphaltic Mets 2-2 George Town Wanderers (1971-01-03): annulled
-- anulado — George Town Wanderers 8-0 Hadsphaltic Eagles (1971-01-09): annulled
-- anulado — George Town Wanderers The Braves (1971-01-23): awarded 0-4, Wanderers forfeited; annulled
-- decidido fora de campo — Hadsphaltic Mets Hadsphaltic Eagles (1971-01-23): awarded 4-0 after earlier 0-4 award was revoked
-- não jogado — West Bay Lions George Town Wanderers (1971-02-13)
-- não jogado — George Town Wanderers Police (Ilhas Cayman) (1971-02-20)
+- anulado — George Town Wanderers 8-0 Hadsphaltic Eagles (s/d): annulled; data entre 09/01/1971 e 10/01/1971 (a página dá só o intervalo)
+- anulado — George Town Wanderers The Braves (s/d): awarded 0-4, Wanderers forfeited; annulled; data entre 23/01/1971 e 24/01/1971 (a página dá só o intervalo)
+- decidido fora de campo — Hadsphaltic Mets Hadsphaltic Eagles (s/d): awarded 4-0 after earlier 0-4 award was revoked; data entre 23/01/1971 e 24/01/1971 (a página dá só o intervalo)
+- não jogado — West Bay Lions George Town Wanderers (s/d): data entre 13/02/1971 e 14/02/1971 (a página dá só o intervalo)
+- não jogado — George Town Wanderers Police (Ilhas Cayman) (s/d): data entre 20/02/1971 e 21/02/1971 (a página dá só o intervalo)
 - não jogado — Scotia George Town Wanderers (s/d)
 - não jogado — By-Rite Stars George Town Wanderers (s/d)
 
 ### 1971/72
 
 - o The Braves e o West Bay United desistiram e os jogos deles foram anulados (ficam nos jogos, sem valer, e fora da classificação), como o "Extra Match" de 16/10; Royal Eagles virou Eagles United no fim de setembro
-- anulado — West Bay United 4-3 Cable & Wireless (Ilhas Cayman) (1971-09-04): annulled
+- anulado — West Bay United 4-3 Cable & Wireless (Ilhas Cayman) (s/d): annulled; data entre 04/09/1971 e 05/09/1971 (a página dá só o intervalo)
 - anulado — Police (Ilhas Cayman) 1-0 West Bay United (1971-09-11): annulled
 - anulado — Scotia 3-2 The Braves (1971-10-02): annulled
 - anulado — The Braves 0-4 West Bay United (1971-10-09): annulled
@@ -149,7 +149,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 
 - fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página; o topo da tabela final ("Top Final Table") vai por cima, na ordem da página
 - By-Rite Stars jogou como Benfica (o mesmo clube); o Ajax desistiu e os jogos que faltavam foram dados aos adversários
-- decidido fora de campo — Barclays (Ilhas Cayman) Police (Ilhas Cayman) (1976-03-06): Police dns; awarded 4-0
+- decidido fora de campo — Barclays (Ilhas Cayman) Police (Ilhas Cayman) (s/d): Police dns; awarded 4-0; data entre 06/03/1976 e 07/03/1976 (a página dá só o intervalo)
 - decidido fora de campo — Barclays (Ilhas Cayman) Panthers (s/d): Panthers dns; awarded 4-0
 
 ### 1976/77
@@ -173,16 +173,16 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - Woods United (de Spot Bay, em Cayman Brac) campeão pela média de gols ("goal average"), empatado em pontos com o CNB
 - decidido fora de campo — Scholars International Cable & Wireless Exiles (1979-02-17): awarded 4-0
 - não jogado — Pearls Furtherland Farmers (1979-02-18): no referee
-- decidido fora de campo — Leeds United (Ilhas Cayman) Cable & Wireless Exiles (1979-02-24): awarded 4-0
+- decidido fora de campo — Leeds United (Ilhas Cayman) Cable & Wireless Exiles (s/d): awarded 4-0; data entre 24/02/1979 e 25/02/1979 (a página dá só o intervalo)
 - decidido fora de campo — C.I. High School Cable & Wireless Exiles (1979-03-03): awarded 4-0
-- decidido fora de campo — Pearls Cable & Wireless Exiles (1979-03-10): awarded 4-0
+- decidido fora de campo — Pearls Cable & Wireless Exiles (s/d): awarded 4-0; data entre 10/03/1979 e 11/03/1979 (a página dá só o intervalo)
 - decidido fora de campo — Furtherland Farmers Cable & Wireless Exiles (s/d): awarded 4-0
 
 ### 1979/80
 
 - fonte de jornal (Caymanian Weekly e Cayman Compass): a página tem parte dos jogos (alguns sem placar, " - ") e tabelas de outros momentos; a classificação é a tabela mais completa da página; o topo da tabela final ("Top Final Table") vai por cima, na ordem da página (com os números dos três primeiros)
 - o Woods United desistiu e os jogos que faltavam foram dados aos adversários (4-0)
-- decidido fora de campo — Woods United Prudential (1980-02-02): awarded 0-4; originally 1-1
+- decidido fora de campo — Woods United Prudential (s/d): awarded 0-4; originally 1-1; data entre 02/02/1980 e 03/02/1980 (a página dá só o intervalo)
 - decidido fora de campo — Scholars International Furtherland Farmers (1980-02-03): awarded 4-0; Farmers dns
 - decidido fora de campo — Scholars International Woods United (1980-02-10): awarded 4-0; Woods dns
 - não jogado — C.I. High School Police (Ilhas Cayman) (1980-02-16): referee dns
@@ -190,7 +190,7 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - decidido fora de campo — Woods United Pearls (1980-03-01): awarded 0-4
 - não jogado — C.I. High School Pearls (1980-03-09): referee dns
 - decidido fora de campo — Scholars International Pearls (1980-03-22): awarded 4-0, Pearls dns
-- decidido fora de campo — Scholars International Police (Ilhas Cayman) (1980-03-29): awarded 4-0, Police dns
+- decidido fora de campo — Scholars International Police (Ilhas Cayman) (s/d): awarded 4-0, Police dns; data entre 29/03/1980 e 30/03/1980 (a página dá só o intervalo)
 - decidido fora de campo — Scholars International Prudential (1980-04-06): presumably awarded 4-0; abandoned at 1-0
 
 ### 1980/81
@@ -328,21 +328,21 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - nas semifinais os pontos foram dados ao Future (o Scholars usou jogador irregular) e o Scholars não foi ao desempate ("Semifinal Playoff", dado ao Future); George Town SC campeão na final
 - tabela cayman02:24 fora da conferência: campanha do East End FC até desistir ("record"): os jogos dele foram anulados
 - tabela cayman02:276 fora da conferência: campanha do East End FC até desistir ("record"): os jogos dele foram anulados
-- anulado — East End United 1-1 FC International (2001-09-08): annulled
-- anulado — Naya Sporting 10-1 East End United (2001-09-15): annulled
-- anulado — East End United 0-4 Scholars International (2001-09-22): annulled
-- anulado — East End United 1-6 Latinos FC (2001-09-29): annulled
-- anulado — East End United 1-10 Bodden Town FC (2001-10-06): annulled
-- anulado — North Side SC 4-2 East End United (2001-10-13): annulled
+- anulado — East End United 1-1 FC International (s/d): annulled; data entre 08/09/2001 e 09/09/2001 (a página dá só o intervalo)
+- anulado — Naya Sporting 10-1 East End United (s/d): annulled; data entre 15/09/2001 e 16/09/2001 (a página dá só o intervalo)
+- anulado — East End United 0-4 Scholars International (s/d): annulled; data entre 22/09/2001 e 23/09/2001 (a página dá só o intervalo)
+- anulado — East End United 1-6 Latinos FC (s/d): annulled; data entre 29/09/2001 e 30/09/2001 (a página dá só o intervalo)
+- anulado — East End United 1-10 Bodden Town FC (s/d): annulled; data entre 06/10/2001 e 07/10/2001 (a página dá só o intervalo)
+- anulado — North Side SC 4-2 East End United (s/d): annulled; data entre 13/10/2001 e 14/10/2001 (a página dá só o intervalo)
 - anulado — East End United 1-4 Academy SC (s/d): annulled
-- anulado — East End United 0-4 Western Union FC (2001-11-10): annulled
+- anulado — East End United 0-4 Western Union FC (s/d): annulled; data entre 10/11/2001 e 11/11/2001 (a página dá só o intervalo)
 - anulado — East End United 3-6 Future SC (s/d): annulled
-- anulado — Bodden Town FC 6-3 East End United (2001-12-08): annulled
+- anulado — Bodden Town FC 6-3 East End United (s/d): annulled; data entre 08/12/2001 e 09/12/2001 (a página dá só o intervalo)
 - anulado — East End United 0-4 Roma United (s/d): annulled
 - anulado — East End United 0-18 George Town SC (s/d): annulled
 - anulado — East End United 0-10 North Side SC (s/d): annulled
 - anulado — East End United 1-5 Sunset FC (2002-01-26): annulled
-- anulado — FC International 4-0 East End United (2002-02-09): annulled
+- anulado — FC International 4-0 East End United (s/d): annulled; data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
 - decidido fora de campo — Scholars International Future SC (2002-04-13): awarded 0-2, originally 2-1 but
 - decidido fora de campo — Future SC Scholars International (2002-04-17): awarded 2-0, Scholars dns
 
@@ -382,8 +382,8 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - anulado — Future SC 2-2 Western Union FC (2006-10-28): annulled
 - anulado — George Town SC 1-1 Western Union FC (s/d): annulled
 - anulado — North Side SC 1-1 Western Union FC (s/d): annulled
-- anulado — Western Union FC 4-2 Academy SC (2006-11-18): annulled
-- anulado — Latinos FC 2-0 Western Union FC (2006-11-25): annulled
+- anulado — Western Union FC 4-2 Academy SC (s/d): annulled; data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
+- anulado — Latinos FC 2-0 Western Union FC (s/d): annulled; data entre 25/11/2006 e 26/11/2006 (a página dá só o intervalo)
 - anulado — Tigers FC 3-3 Western Union FC (2006-12-02): annulled
 - anulado — FC International 1-6 Western Union FC (2006-12-09)
 - anulado — Elite SC 0-2 Western Union FC (2007-01-21): annulled
@@ -494,8 +494,8 @@ Gerado por `python coleta/cay-1/importar.py`. Pacote em `data/coleta/cay-1/pacot
 - não jogado — Latinos FC Bodden Town FC (2022-01-16): Latinos dns
 - não jogado — Alliance FC Scholars International (2022-01-16): Alliance dns
 - não jogado — George Town SC Future SC (2022-01-16): George Town dns
-- não jogado — Academy SC Alliance FC (2022-01-22): Alliance dns
-- não jogado — Sunset FC Latinos FC (2022-01-22): Latinos dns
+- não jogado — Academy SC Alliance FC (s/d): Alliance dns; data entre 22/01/2022 e 23/01/2022 (a página dá só o intervalo)
+- não jogado — Sunset FC Latinos FC (s/d): Latinos dns; data entre 22/01/2022 e 23/01/2022 (a página dá só o intervalo)
 
 ### 2022/23
 

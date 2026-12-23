@@ -1,11 +1,11 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2005-0049,Jarabacoa FC,Neuris Ortiz,48,,normal,RSSSF
-2006-0033,Bayaguana,Welinton Saint,29,,normal,RSSSF
-2006-0033,Bayaguana,Kelvin Severino,54,,normal,RSSSF
+2005-0049,Don Bosco Jarabacoa,Neuris Ortiz,48,,normal,RSSSF
+2006-0033,Bayaguana (seleção provincial),Welinton Saint,29,,normal,RSSSF
+2006-0033,Bayaguana (seleção provincial),Kelvin Severino,54,,normal,RSSSF
 2006-0033,Nagua,Joan Peña,50,,normal,RSSSF
 2006-0034,La Vega,Mario Pérez,21,,normal,RSSSF
 2006-0034,La Vega,Alberto Díaz,53,,normal,RSSSF
-2006-0034,San Cristóbal FC (República Dominicana),Luis Corporán,61,,normal,RSSSF
+2006-0034,San Cristóbal (seleção provincial),Luis Corporán,61,,normal,RSSSF
 2007-0002,Montellano,Juan Lantigua,47,,normal,RSSSF
 2007-0006,San Cristóbal FC (República Dominicana),Wilson Salilo,8,,normal,RSSSF
 2007-0006,San Cristóbal FC (República Dominicana),Wilson Salilo,65,,normal,RSSSF
@@ -13,14 +13,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0007,Moca FC,Jonathan Faña,50,,normal,RSSSF
 2007-0007,Barcelona Atlético,Jean Louis,38,,normal,RSSSF
 2007-0008,Casa de España,Mario Cury,63,,normal,RSSSF
-2007-0008,Delfines del Este,Jhovanny Francisco,10,,normal,RSSSF
-2007-0008,Delfines del Este,Jhovanny Francisco,32,,normal,RSSSF
-2007-0008,Delfines del Este,Miguel Nicolás,,,normal,RSSSF
+2007-0008,La Romana,Jhovanny Francisco,10,,normal,RSSSF
+2007-0008,La Romana,Jhovanny Francisco,32,,normal,RSSSF
+2007-0008,La Romana,Miguel Nicolás,,,normal,RSSSF
 2007-0009,Montellano,José Rodríguez,20,,normal,RSSSF
 2007-0009,Moca FC,Jonathan Faña,73,,normal,RSSSF
 2007-0011,Casa de España,Pablo Morillo,66,,normal,RSSSF
-2007-0011,Jarabacoa FC,Mario Pérez,34,,normal,RSSSF
-2007-0011,Jarabacoa FC,Noel Pichardo,55,,normal,RSSSF
+2007-0011,Don Bosco Jarabacoa,Mario Pérez,34,,normal,RSSSF
+2007-0011,Don Bosco Jarabacoa,Noel Pichardo,55,,normal,RSSSF
 2007-0012,Barcelona Atlético,Kelvin Rodríguez,17,,normal,RSSSF
 2007-0012,Barcelona Atlético,Jean Louis,85,,normal,RSSSF
 2007-0013,San Cristóbal FC (República Dominicana),Wilson Salilu,83,,normal,RSSSF
@@ -28,7 +28,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0013,Casa de España,Inguinio Inncen,63,,normal,RSSSF
 2007-0018,Casa de España,Paulo Morillo,68,,normal,RSSSF
 2007-0018,Casa de España,Innocent Jean,89,,normal,RSSSF
-2007-0019,Jarabacoa FC,Ely Miguel Pérez,42,,normal,RSSSF
+2007-0019,Don Bosco Jarabacoa,Ely Miguel Pérez,42,,normal,RSSSF
 2007-0019,San Cristóbal FC (República Dominicana),Wilson Sarilus,29,,normal,RSSSF
 2007-0021,Barcelona Atlético,Ramón Mariano,37,,normal,RSSSF
 2007-0021,Barcelona Atlético,Ramón Mariano,47,,normal,RSSSF
@@ -40,9 +40,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0021,Barcelona Atlético,Wilmer Augusto,80,,normal,RSSSF
 2007-0021,Barcelona Atlético,Johnnie Pierre,90,,normal,RSSSF
 2007-0021,Casa de España,Rey Hernández,14,,normal,RSSSF
-2007-0023,Delfines del Este,Hedí Ozuna,6,,normal,RSSSF
-2007-0023,Delfines del Este,Hedí Ozuna,80,,normal,RSSSF
-2007-0023,Delfines del Este,Teddy Molina,62,,normal,RSSSF
+2007-0023,La Romana,Hedí Ozuna,6,,normal,RSSSF
+2007-0023,La Romana,Hedí Ozuna,80,,normal,RSSSF
+2007-0023,La Romana,Teddy Molina,62,,normal,RSSSF
 2007-0023,San Cristóbal FC (República Dominicana),Wilson Sarilus,65,,normal,RSSSF
 2007-0023,San Cristóbal FC (República Dominicana),Julio Pérez,83,,normal,RSSSF
 2007-0027,Atlético Pantoja,"Manuel ""Arletti"" Pérez",29,,normal,RSSSF
@@ -51,7 +51,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0028,San Cristóbal FC (República Dominicana),Roberto Miliano,10,,normal,RSSSF
 2007-0028,Barcelona Atlético,Carlos Minaya,19,,normal,RSSSF
 2007-0028,Barcelona Atlético,Ramón Mariano,52,,normal,RSSSF
-2007-0029,Jarabacoa FC,Noel Pichardo,12,,normal,RSSSF
+2007-0029,Don Bosco Jarabacoa,Noel Pichardo,12,,normal,RSSSF
 2007-0030,Moca FC,Jhovanny Paniagua,40,,normal,RSSSF
 2007-0030,Moca FC,Miguel Rodríguez,,,normal,RSSSF
 2007-0032,Atlético Pantoja,Luis Corporán,44,,penalti,RSSSF
@@ -63,7 +63,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0034,Barcelona Atlético,Carlos Minaya,80,,normal,RSSSF
 2007-0034,Moca FC,Francisco Pérez,87,,normal,RSSSF
 2007-0037,Atlético Pantoja,Manuel Arletti Pérez,15,,normal,RSSSF
-2007-0038,Jarabacoa FC,Noel Pichardo,83,,normal,RSSSF
+2007-0038,Don Bosco Jarabacoa,Noel Pichardo,83,,normal,RSSSF
 2007-0038,Casa de España,Inocent Joan,18,,normal,RSSSF
 2007-0039,Barcelona Atlético,Wilmore Aubour,87,,normal,RSSSF
 2007-0040,Casa de España,Brian Gómez,7,,normal,RSSSF
@@ -71,26 +71,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0042,Barcelona Atlético,Babak Pishdadian,31,,normal,RSSSF
 2007-0042,Barcelona Atlético,Babak Pishdadian,40,,normal,RSSSF
 2007-0042,Barcelona Atlético,Widmaes Aubourg,34,,normal,RSSSF
-2007-0043,Jarabacoa FC,José Díaz,10,,normal,RSSSF
-2007-0043,Jarabacoa FC,José Díaz,78,,normal,RSSSF
-2007-0043,Jarabacoa FC,Mario Pérez,24,,normal,RSSSF
-2007-0043,Jarabacoa FC,Joan Sánchez,47,,normal,RSSSF
-2007-0043,Delfines del Este,Roberto Rosario,88,,normal,RSSSF
+2007-0043,Don Bosco Jarabacoa,José Díaz,10,,normal,RSSSF
+2007-0043,Don Bosco Jarabacoa,José Díaz,78,,normal,RSSSF
+2007-0043,Don Bosco Jarabacoa,Mario Pérez,24,,normal,RSSSF
+2007-0043,Don Bosco Jarabacoa,Joan Sánchez,47,,normal,RSSSF
+2007-0043,La Romana,Roberto Rosario,88,,normal,RSSSF
 2007-0044,Barcelona Atlético,Carlos Fernández,29,,normal,RSSSF
 2007-0045,Moca FC,Jonathan Rosario,1,,normal,RSSSF
 2007-0045,Moca FC,Miguelo Rosario,90,,normal,RSSSF
 2007-0045,Casa de España,Pablo Morillo,46,,normal,RSSSF
 2007-0046,San Cristóbal FC (República Dominicana),Wilson Sarilú,5,,normal,RSSSF
-2007-0046,Jarabacoa FC,Mario Pérez,17,,normal,RSSSF
-2007-0046,Jarabacoa FC,Mario Pérez,28,,normal,RSSSF
-2007-0047,Delfines del Este,Johnny de la Rosa,54,,normal,RSSSF
+2007-0046,Don Bosco Jarabacoa,Mario Pérez,17,,normal,RSSSF
+2007-0046,Don Bosco Jarabacoa,Mario Pérez,28,,normal,RSSSF
+2007-0047,La Romana,Johnny de la Rosa,54,,normal,RSSSF
 2007-0047,Montellano,Juan Lantigua,7,,normal,RSSSF
 2007-0047,Montellano,Juan Lantigua,54,,normal,RSSSF
 2007-0047,Montellano,Jowandy López,33,,normal,RSSSF
 2007-0047,Montellano,Néstor Nova,83,,normal,RSSSF
-2007-0048,Jarabacoa FC,Mario Pérez,39,,normal,RSSSF
-2007-0048,Jarabacoa FC,José Carrasco,76,,normal,RSSSF
-2007-0048,Jarabacoa FC,José Carrasco,84,,normal,RSSSF
+2007-0048,Don Bosco Jarabacoa,Mario Pérez,39,,normal,RSSSF
+2007-0048,Don Bosco Jarabacoa,José Carrasco,76,,normal,RSSSF
+2007-0048,Don Bosco Jarabacoa,José Carrasco,84,,normal,RSSSF
 2007-0048,Moca FC,Manuel Reynoso,7,,normal,RSSSF
 2007-0048,Moca FC,Oscar Mejía,56,,normal,RSSSF
 2007-0048,Moca FC,Julio Len,70,,normal,RSSSF
@@ -100,7 +100,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0049,Barcelona Atlético,Filman,4,,normal,RSSSF
 2007-0049,Barcelona Atlético,Luis Ángel Ramírez,67,,normal,RSSSF
 2007-0050,Atlético Pantoja,Manuel Pérez,43,,normal,RSSSF
-2007-0051,Delfines del Este,Paulo Caballos,37,,normal,RSSSF
+2007-0051,La Romana,Paulo Caballos,37,,normal,RSSSF
 2007-0051,San Cristóbal FC (República Dominicana),Wilson Sarilú,21,,normal,RSSSF
 2007-0051,San Cristóbal FC (República Dominicana),Juan Ferreras,82,,normal,RSSSF
 2007-0053,Moca FC,Fernando Paredes,32,,normal,RSSSF
@@ -110,7 +110,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0054,Atlético Pantoja,Pablo Reyes,83,,normal,RSSSF
 2007-0056,San Cristóbal FC (República Dominicana),Wilson Sariluz,30,,normal,RSSSF
 2007-0056,San Cristóbal FC (República Dominicana),Inoel Pichardo,32,,normal,RSSSF
-2007-0057,Jarabacoa FC,Pedro Estévez,89,,normal,RSSSF
+2007-0057,Don Bosco Jarabacoa,Pedro Estévez,89,,normal,RSSSF
 2007-0058,Atlético Pantoja,Luís Jean Marx,,,normal,RSSSF
 2007-0058,Atlético Pantoja,Manuel Pérez,,,normal,RSSSF
 2007-0059,Moca FC,Manuel Reinoso,6,,normal,RSSSF
@@ -123,8 +123,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0059,Moca FC,Jonathan Reynoso,43,,normal,RSSSF
 2007-0059,Moca FC,Víctor Orione,70,,normal,RSSSF
 2007-0059,Moca FC,Jose Diaz,73,,normal,RSSSF
-2007-0060,Jarabacoa FC,José Lora,41,,normal,RSSSF
-2007-0060,Jarabacoa FC,Pedro Estévez,75,,normal,RSSSF
+2007-0060,Don Bosco Jarabacoa,José Lora,41,,normal,RSSSF
+2007-0060,Don Bosco Jarabacoa,Pedro Estévez,75,,normal,RSSSF
 2007-0061,San Cristóbal FC (República Dominicana),Leonel Puello,26,,normal,RSSSF
 2007-0061,Montellano,Nestor Nova,72,,normal,RSSSF
 2007-0062,Moca FC,Oscar Junior Mejía,74,,normal,RSSSF
@@ -133,8 +133,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0063,Casa de España,Pablo Morillo,51,,penalti,RSSSF
 2007-0063,Casa de España,Pablo Morillo,65,,penalti,RSSSF
 2007-0063,Casa de España,Rey Hernández,71,,normal,RSSSF
-2007-0063,Delfines del Este,Rafael Medina,11,,normal,RSSSF
-2007-0063,Delfines del Este,Rafael Medina,14,,normal,RSSSF
+2007-0063,La Romana,Rafael Medina,11,,normal,RSSSF
+2007-0063,La Romana,Rafael Medina,14,,normal,RSSSF
 2007-0064,Montellano,Nelson Nova,24,,penalti,RSSSF
 2007-0064,Moca FC,Jonathan Faña,40,,normal,RSSSF
 2007-0064,Moca FC,Jonathan Faña,64,,normal,RSSSF
@@ -142,8 +142,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0064,Moca FC,Rafael Díaz,43,,normal,RSSSF
 2007-0065,Atlético Pantoja,Manuel Alberti Pérez,24,,normal,RSSSF
 2007-0066,Casa de España,Pablo Morillo,4,,normal,RSSSF
-2007-0066,Jarabacoa FC,Mario Pérez,38,,normal,RSSSF
-2007-0066,Jarabacoa FC,José Rodríguez,77,,normal,RSSSF
+2007-0066,Don Bosco Jarabacoa,Mario Pérez,38,,normal,RSSSF
+2007-0066,Don Bosco Jarabacoa,José Rodríguez,77,,normal,RSSSF
 2007-0067,Barcelona Atlético,Manuel Rodríguez,35,,normal,RSSSF
 2007-0067,Barcelona Atlético,Ramón de los Santos,38,,normal,RSSSF
 2007-0067,Barcelona Atlético,Anderson Jeremil,85,,normal,RSSSF
@@ -160,19 +160,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0073,Moca FC,Jonathan Faña,33,,normal,RSSSF
 2007-0073,Moca FC,Amaury Batista,77,,normal,RSSSF
 2007-0073,Moca FC,Junior Mejía,80,,normal,RSSSF
-2007-0074,Jarabacoa FC,José Mora,25,,normal,RSSSF
-2007-0074,Jarabacoa FC,Joan Gutiérrez,40,,normal,RSSSF
+2007-0074,Don Bosco Jarabacoa,José Mora,25,,normal,RSSSF
+2007-0074,Don Bosco Jarabacoa,Joan Gutiérrez,40,,normal,RSSSF
 2007-0074,San Cristóbal FC (República Dominicana),Winston Sarilux,75,,normal,RSSSF
 2007-0074,San Cristóbal FC (República Dominicana),Winston Sarilux,84,,normal,RSSSF
 2007-0074,San Cristóbal FC (República Dominicana),Félix Valenzuela,,,normal,RSSSF
-2007-0075,Delfines del Este,Yovanni Francisco,4,,normal,RSSSF
-2007-0075,Delfines del Este,Yovanni Francisco,48,,normal,RSSSF
+2007-0075,La Romana,Yovanni Francisco,4,,normal,RSSSF
+2007-0075,La Romana,Yovanni Francisco,48,,normal,RSSSF
 2007-0075,Montellano,Néstor Nova,19,,normal,RSSSF
 2007-0075,Montellano,Juan Lantigua,58,,normal,RSSSF
 2007-0075,Montellano,Yovanni López,75,,normal,RSSSF
 2007-0076,Moca FC,Omar Reynoso,17,,normal,RSSSF
 2007-0076,Moca FC,Rafael Rosario,68,,normal,RSSSF
-2007-0076,Jarabacoa FC,José Rodríguez,42,,normal,RSSSF
+2007-0076,Don Bosco Jarabacoa,José Rodríguez,42,,normal,RSSSF
 2007-0077,Barcelona Atlético,Delbi Rodríguez,36,,normal,RSSSF
 2007-0077,Barcelona Atlético,Jean Louis,81,,normal,RSSSF
 2007-0077,Casa de España,Inocent Jean,26,,normal,RSSSF
@@ -186,13 +186,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0079,San Cristóbal FC (República Dominicana),José García,49,,normal,RSSSF
 2007-0079,San Cristóbal FC (República Dominicana),Marco Victorino,51,,normal,RSSSF
 2007-0079,San Cristóbal FC (República Dominicana),Robert Rosario,,,contra,RSSSF
-2007-0079,Delfines del Este,Robert Rosario,26,,normal,RSSSF
-2007-0079,Delfines del Este,Robert Rosario,81,,normal,RSSSF
-2007-0079,Delfines del Este,Yoel Joseph,78,,normal,RSSSF
+2007-0079,La Romana,Robert Rosario,26,,normal,RSSSF
+2007-0079,La Romana,Robert Rosario,81,,normal,RSSSF
+2007-0079,La Romana,Yoel Joseph,78,,normal,RSSSF
 2009-0001,Barcelona Atlético,Ramòn Mariano,44,,normal,RSSSF
 2009-0001,Barcelona Atlético,Jean Wilde Lowis,67,,normal,RSSSF
 2009-0002,San Cristóbal FC (República Dominicana),Erick Junior,12,,normal,RSSSF
-2009-0002,Jarabacoa FC,Ángel Francisco Acosta,7,,normal,RSSSF
+2009-0002,Don Bosco Jarabacoa,Ángel Francisco Acosta,7,,normal,RSSSF
 2009-0003,Atlético Pantoja,Omar Cuevas Zapata,44,,normal,RSSSF
 2009-0003,Atlético Pantoja,Ruddy Encarnación,89,,normal,RSSSF
 2009-0003,Universidad O&M,Manuel Pérez,77,,normal,RSSSF
@@ -203,8 +203,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0005,Universidad O&M,E.Monserratt,79,,normal,RSSSF
 2009-0006,Atlético Pantoja,Arismendy Reyes,,,contra,RSSSF
 2009-0006,San Cristóbal FC (República Dominicana),Feliz Valenzuela,37,,penalti,RSSSF
-2009-0007,Jarabacoa FC,Pedro Estévez,3,,normal,RSSSF
-2009-0007,Jarabacoa FC,José Luís Peña,,,normal,RSSSF
+2009-0007,Don Bosco Jarabacoa,Pedro Estévez,3,,normal,RSSSF
+2009-0007,Don Bosco Jarabacoa,José Luís Peña,,,normal,RSSSF
 2009-0007,Atlético Pantoja,Wilson Sadilu,22,,normal,RSSSF
 2009-0007,Atlético Pantoja,Inoel Navarro,65,,normal,RSSSF
 2009-0008,Universidad O&M,Ronny Sosa,28,,normal,RSSSF
@@ -213,12 +213,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0009,San Cristóbal FC (República Dominicana),Ambriorix,66,,penalti,RSSSF
 2009-0009,San Cristóbal FC (República Dominicana),Ambriorix,85,,penalti,RSSSF
 2009-0009,Bauger FC,José Manuel Trigo,35,,normal,RSSSF
-2009-0010,Jarabacoa FC,Joan Sánchez,1,,normal,RSSSF
+2009-0010,Don Bosco Jarabacoa,Joan Sánchez,1,,normal,RSSSF
 2009-0011,Domingo Savio,José Oscar Valerio,,,penalti,RSSSF
 2009-0011,San Cristóbal FC (República Dominicana),Italo Acevedo,27,,normal,RSSSF
 2009-0012,Barcelona Atlético,Aubug Widmaes,88,,normal,RSSSF
 2009-0012,Barcelona Atlético,Jean Wildy Lois,90,,normal,RSSSF
-2009-0017,Jarabacoa FC,José Luis Peña,56,,normal,RSSSF
+2009-0017,Don Bosco Jarabacoa,José Luis Peña,56,,normal,RSSSF
 2009-0018,San Cristóbal FC (República Dominicana),Feliciano Reyes,72,,normal,RSSSF
 2009-0022,Bauger FC,José Cortina,83,,normal,RSSSF
 2009-0023,Universidad O&M,Omar Cuevas,25,,normal,RSSSF
@@ -227,7 +227,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0023,Atlético Pantoja,Darlin Batista,60,,normal,RSSSF
 2009-0023,Atlético Pantoja,Manuel Aletty Pérez,77,,normal,RSSSF
 2009-0023,Atlético Pantoja,Manuel Aletty Pérez,84,,normal,RSSSF
-2009-0024,Jarabacoa FC,José Luis Peña,26,,normal,RSSSF
+2009-0024,Don Bosco Jarabacoa,José Luis Peña,26,,normal,RSSSF
 2009-0024,San Cristóbal FC (República Dominicana),Eddy Júnior,58,,normal,RSSSF
 2009-0024,San Cristóbal FC (República Dominicana),Ambiòrix Valenzuela,61,,normal,RSSSF
 2009-0025,Barcelona Atlético,Ramón Mariano,50,,normal,RSSSF
@@ -242,8 +242,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0029,Atlético Pantoja,Manuel Pérez,44,,normal,RSSSF
 2009-0029,Atlético Pantoja,Manuel Pérez,71,,normal,RSSSF
 2009-0029,Atlético Pantoja,Wilson Sarilu,87,,normal,RSSSF
-2009-0031,Jarabacoa FC,José Díaz,50,,normal,RSSSF
-2009-0031,Jarabacoa FC,Rafael Díaz,79,,normal,RSSSF
+2009-0031,Don Bosco Jarabacoa,José Díaz,50,,normal,RSSSF
+2009-0031,Don Bosco Jarabacoa,Rafael Díaz,79,,normal,RSSSF
 2009-0031,Bauger FC,Janel Jacques,8,,normal,RSSSF
 2009-0031,Bauger FC,Janel Jacques,12,,normal,RSSSF
 2009-0032,San Cristóbal FC (República Dominicana),Wilmae Theodorore,44,,normal,RSSSF
@@ -261,8 +261,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0038,San Cristóbal FC (República Dominicana),Ambiorix Valenzuela,18,,normal,RSSSF
 2009-0038,San Cristóbal FC (República Dominicana),Michael Victorino,80,,normal,RSSSF
 2009-0038,Universidad O&M,Omar Cuevas,69,,normal,RSSSF
-2009-0039,Jarabacoa FC,Neurys Ortiz,14,,normal,RSSSF
-2009-0039,Jarabacoa FC,Francis Pérez,57,,normal,RSSSF
+2009-0039,Don Bosco Jarabacoa,Neurys Ortiz,14,,normal,RSSSF
+2009-0039,Don Bosco Jarabacoa,Francis Pérez,57,,normal,RSSSF
 2009-0039,Barcelona Atlético,Aubourg Widmaes,80,,normal,RSSSF
 2011-12-0001,San Cristóbal FC (República Dominicana),Michel Victoriano,3,,normal,RSSSF
 2011-12-0001,Atlético Pantoja,Michel Morillo,35,,normal,RSSSF
@@ -367,7 +367,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0065,Moca FC,Charles Pierre,45,2,normal,RSSSF
 2014-0065,Moca FC,Charles Pierre,87,,normal,RSSSF
 2014-0065,Moca FC,Jonathan Faña,69,,normal,RSSSF
-2014-0066,Jarabacoa FC,Bony Edwin,6,,normal,RSSSF
+2014-0066,Don Bosco Jarabacoa,Bony Edwin,6,,normal,RSSSF
 2014-0066,Moca FC,Richard Daba,17,,normal,RSSSF
 2014-0066,Moca FC,Domingo Peralta,40,,normal,RSSSF
 2014-0066,Moca FC,Jonathan Faña,67,,normal,RSSSF

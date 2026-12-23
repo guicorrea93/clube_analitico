@@ -55,7 +55,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 119.
 - **Edições com alguma tabela divergente** (30; motivo no relatório, na edição): 1904/05, 1905/06, 1913/14, 1918/19, 1925/26, 1927/28, 1933/34, 1936/37, 1940/41, 1945/46, 1955/56, 1956/57, 1960/61, 1965/66, 1969/70, 1973/74, 1975/76, 1978/79, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93, 1993/94, 1995/96, 1996 Invierno, 2000 Verano, 2000 Invierno, 2001 Verano, 2003 Apertura.
 - **Edições sem tabela para conferir** (9): 1911/12, 1915/16, 1916/17, 1920/21 Liga Mexicana, 1920/21 Liga Nacional, 1921/22 Liga Mexicana, 1921/22 Liga Nacional, 1924/25, 1985 Prode 85.
-- **Edições com menos jogos que o esperado:** 1904/05 (19 de 20), 1925/26 (47 de 46), 1927/28 (55 de 56), 1928/29 (37 de 36), 1929/30 (57 de 56), 1933/34 (32 de 33), 1995/96 (323 de 324).
+- **Edições com menos jogos que o esperado:** 1904/05 (19 de 20), 1927/28 (55 de 56), 1933/34 (32 de 33), 1995/96 (323 de 324).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1925/26 (47 de 46), 1928/29 (37 de 36), 1929/30 (57 de 56).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -392,6 +393,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1970 México 70: torneio curto entre 1969/70 e 1970/71, jogado antes e depois da Copa do Mundo de 1970; a federação o conta como título
 - 1985 Prode 85: torneio curto no lugar da temporada 1985/86 (Copa do Mundo de 1986); a federação o conta como título desde outubro de 1986
 - 1986 México 86: torneio curto no lugar da temporada 1985/86 (Copa do Mundo de 1986); a federação o conta como título desde outubro de 1986
+- 1987/88: o Correcaminos UAT caiu em campo e ficou na 1ª divisão com a franquia do Deportivo Neza (RSSSF mex88)
+- 2013 Clausura: o Querétaro caiu em campo e ficou na 1ª divisão com a franquia do Jaguares de Chiapas, que se mudou para Querétaro (RSSSF mex2013 e mex2014)
 - 2020 Clausura: torneio cancelado na 10ª rodada pela pandemia de covid-19, sem campeão; a classificação é a tabela do cancelamento
 
 ## 6. Campeões, rebaixados e ajustes de pontos

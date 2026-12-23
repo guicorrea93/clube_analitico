@@ -300,7 +300,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 ### 2009/10
 
 - a tabela marca o Cosma Foot e o Olympique como rebaixados, mas a página diz que no fim caiu o AS Oyapock no lugar do Olympique ("eventually Oyapock were relegated instead of Olympique")
-- decidido fora de campo — CSC de Cayenne ASC Remire (2010-01-09): awarded 0-3; originally 1-0, CSCC
+- decidido fora de campo — CSC de Cayenne ASC Remire (2010-01-09): awarded 0-3; originally 1-0, CSCC used suspended player
 
 ### 2010/11
 
@@ -382,7 +382,7 @@ Gerado por `python coleta/guf-1/importar.py`. Pacote em `data/coleta/guf-1/pacot
 - decidido fora de campo — Loyola OC AJ Saint-Georges (2022-09-28): awarded 3-0, originally 2-0
 - decidido fora de campo — ASC Agouado EF Iracoubo (2022-10-01): awarded 0-3, originally 4-0
 - anulado — ASC Agouado 3-0 AJ Saint-Georges (2022-12-10): annulled
-- decidido fora de campo — ASC Agouado 5-0 AJ Saint-Georges (2023-05-06): replay; awarded  0-0 loss to Agouado;
+- decidido fora de campo — ASC Agouado 5-0 AJ Saint-Georges (2023-05-06): replay; awarded  0-0 loss to Agouado; result stood for St.-Georges
 - decidido fora de campo — ASC Agouado USL Montjoly (2023-02-18): awarded 0-0 loss against both
 - decidido fora de campo — AS Etoile Matoury EF Iracoubo (2023-04-08): awarded 3-0, Iracoubo forfeited
 - decidido fora de campo — USL Montjoly AJ Saint-Georges (2023-04-01): awarded 0-3; abandoned at 0-2

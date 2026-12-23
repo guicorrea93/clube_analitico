@@ -425,7 +425,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
         jogos += j
         for x in tabelas_texto(pagina, ini, fim):   # a tabela fica no torneio do ano em que está (Apertura, Clausura)
-            x.fase = _fase("", tor.get(x.linha, ""))
+            # e na fase do último título acima dela (a tabela da "Liguilla" é da fase final, DOM1-014)
+            x.fase = _fase("" if velha.get(x.linha) else ult.get(x.linha, ""), tor.get(x.linha, ""))
             tabelas.append(x)
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final
         tabelas += tabelas_texto(pagina, ini, fim)

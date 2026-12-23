@@ -48,6 +48,7 @@ class Edicao:
     liga: str = ""
     pontos_fora: str = ""
     torneios: bool = False
+    jogos_ogol: str = ""   # edição do ogol de onde vêm os jogos que a RSSSF não tem (cache data/cache/ogol-atg-1/<id>.json)
 
     @property
     def pontos_vitoria(self) -> int:
@@ -173,5 +174,22 @@ for _x in EDICOES:
         _x.incompleta = "a página da RSSSF tem só parte dos jogos"
 # 2011/12: a página só tem a tabela final da Premier Division
 _i = next(i for i, x in enumerate(EDICOES) if x.temporada == "2011/12")
-EDICOES[_i] = _e("2011/12", 2011, 2012, [], _nome("2011/12"), tabelas=EDICOES[_i].trechos,
-                 obs="só a tabela final da página (antig2012), sem os jogos")
+# (D-139 A, ATG1-009): os 90 jogos vêm do ogol (cache da coleta, edição 40804), só com o placar; a tabela da RSSSF é a classificação
+EDICOES[_i] = _e("2011/12", 2011, 2012, [], _nome("2011/12"), tabelas=EDICOES[_i].trechos, jogos_ogol="40804",
+                 obs="a classificação é a tabela final da página (antig2012), que não tem os jogos; os 90 jogos vêm do ogol, só "
+                     "com o placar (D-139; as datas do ogol nas temporadas antigas erram um dia); a soma deles dá a tabela em 7 "
+                     "dos 10 clubes, e All Saints United, Willikies e Empire diferem em um gol")
+
+# 1983/84 e 1994/95 (ATG1-010): o rebaixado que a nota dá, sem a posição (o banco pede a posição: fica só na observação)
+next(x for x in EDICOES if x.temporada == "1983/84").obs += (
+    "; o Empire caiu (lista de campeões, [*5]: \"they were first relegated in 1984 but immediately returned\"), em posição que "
+    "a página não dá")
+next(x for x in EDICOES if x.temporada == "1994/95").obs += (
+    "; o Tryum caiu (antig95: \"Tryum FC were relegated in spite of winning their first three matches\"), em posição que a "
+    "página não dá")
+
+# 2000/01 (D-140 A, ATG1-019): Police e Lion Hill sem a marca de rebaixado, com a contradição das duas páginas
+next(x for x in EDICOES if x.temporada == "2000/01").obs = (
+    "Police e Lion Hill Spliff sem a marca de rebaixado: a página diz \"after the season, the relegation of Police and Lion "
+    "Hill was annulled; they remain at the 1st level\", mas a 1ª de 2001/02 (antig02) não tem os dois e diz \"Promoted: "
+    "Liberta and Lion Hill\" (D-140)")

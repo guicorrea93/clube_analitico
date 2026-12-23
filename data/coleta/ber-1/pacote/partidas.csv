@@ -190,46 +190,46 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0043,1996/97,Fase única,,9,,,Vasco da Gama (Bermudas),Boulevard Blazers,0,0,,,,,,,RSSSF,rsssf:berm97:86,,
 1996-97-0044,1996/97,Fase única,,9,,,North Village Community Club,Southampton Rangers,1,1,,,,,,,RSSSF,rsssf:berm97:87,,
 1996-97-0045,1996/97,Fase única,,9,,,Devonshire Cougars,Devonshire Colts,1,3,,,,,,,RSSSF,rsssf:berm97:88,,
-1996-97-0046,1996/97,Fase única,,10,1997-01-04,,Boulevard Blazers,Devonshire Colts,2,2,,,,,,,RSSSF,rsssf:berm97:91,,
-1996-97-0047,1996/97,Fase única,,10,1997-01-04,,Dandy Town Hornets,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm97:92,,
-1996-97-0048,1996/97,Fase única,,10,1997-01-04,,St. David's,Vasco da Gama (Bermudas),0,1,,,,,,,RSSSF,rsssf:berm97:93,,
-1996-97-0049,1996/97,Fase única,,10,1997-01-04,,PHC Zebras,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm97:94,,
-1996-97-0050,1996/97,Fase única,,10,1997-01-04,,Southampton Rangers,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm97:95,,
-1996-97-0051,1996/97,Fase única,,11,1997-01-10,,Devonshire Cougars,Southampton Rangers,4,3,,,,,,,RSSSF,rsssf:berm97:98,,
-1996-97-0052,1996/97,Fase única,,11,1997-01-10,,Vasco da Gama (Bermudas),Devonshire Colts,0,2,,,,,,,RSSSF,rsssf:berm97:99,,
-1996-97-0053,1996/97,Fase única,,11,1997-01-10,,Boulevard Blazers,Dandy Town Hornets,2,2,,,,,,,RSSSF,rsssf:berm97:100,,
-1996-97-0054,1996/97,Fase única,,11,1997-01-10,,St. George's Colts,PHC Zebras,3,3,,,,,,,RSSSF,rsssf:berm97:101,,
-1996-97-0055,1996/97,Fase única,,11,1997-01-10,,North Village Community Club,St. David's,1,0,,,,,,,RSSSF,rsssf:berm97:102,,
-1996-97-0056,1996/97,Fase única,,12,1997-01-20,,Devonshire Cougars,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm97:105,,
-1996-97-0057,1996/97,Fase única,,12,1997-01-20,,Vasco da Gama (Bermudas),North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm97:106,,
-1996-97-0058,1996/97,Fase única,,12,1997-01-20,,Boulevard Blazers,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm97:107,,
-1996-97-0059,1996/97,Fase única,,12,1997-01-20,,St. George's Colts,St. David's,1,5,,,,,,,RSSSF,rsssf:berm97:108,,
-1996-97-0060,1996/97,Fase única,,12,1997-01-20,,Dandy Town Hornets,Devonshire Colts,1,2,,,,,,,RSSSF,rsssf:berm97:109,,
-1996-97-0061,1996/97,Fase única,,13,1997-02-07,,Devonshire Cougars,St. David's,0,0,,,,,,,RSSSF,rsssf:berm97:112,,
-1996-97-0062,1996/97,Fase única,,13,1997-02-07,,Devonshire Colts,Southampton Rangers,0,0,,,,,,,RSSSF,rsssf:berm97:113,,
-1996-97-0063,1996/97,Fase única,,13,1997-02-07,,Boulevard Blazers,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm97:114,,
-1996-97-0064,1996/97,Fase única,,13,1997-02-07,,St. George's Colts,North Village Community Club,2,2,,,,,,,RSSSF,rsssf:berm97:115,,
+1996-97-0046,1996/97,Fase única,,10,,,Boulevard Blazers,Devonshire Colts,2,2,,,,,,,RSSSF,rsssf:berm97:91,,data entre 04/01/1997 e 05/01/1997 (a página dá só o intervalo)
+1996-97-0047,1996/97,Fase única,,10,,,Dandy Town Hornets,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm97:92,,data entre 04/01/1997 e 05/01/1997 (a página dá só o intervalo)
+1996-97-0048,1996/97,Fase única,,10,,,St. David's,Vasco da Gama (Bermudas),0,1,,,,,,,RSSSF,rsssf:berm97:93,,data entre 04/01/1997 e 05/01/1997 (a página dá só o intervalo)
+1996-97-0049,1996/97,Fase única,,10,,,PHC Zebras,North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm97:94,,data entre 04/01/1997 e 05/01/1997 (a página dá só o intervalo)
+1996-97-0050,1996/97,Fase única,,10,,,Southampton Rangers,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm97:95,,data entre 04/01/1997 e 05/01/1997 (a página dá só o intervalo)
+1996-97-0051,1996/97,Fase única,,11,,,Devonshire Cougars,Southampton Rangers,4,3,,,,,,,RSSSF,rsssf:berm97:98,,data entre 10/01/1997 e 12/01/1997 (a página dá só o intervalo)
+1996-97-0052,1996/97,Fase única,,11,,,Vasco da Gama (Bermudas),Devonshire Colts,0,2,,,,,,,RSSSF,rsssf:berm97:99,,data entre 10/01/1997 e 12/01/1997 (a página dá só o intervalo)
+1996-97-0053,1996/97,Fase única,,11,,,Boulevard Blazers,Dandy Town Hornets,2,2,,,,,,,RSSSF,rsssf:berm97:100,,data entre 10/01/1997 e 12/01/1997 (a página dá só o intervalo)
+1996-97-0054,1996/97,Fase única,,11,,,St. George's Colts,PHC Zebras,3,3,,,,,,,RSSSF,rsssf:berm97:101,,data entre 10/01/1997 e 12/01/1997 (a página dá só o intervalo)
+1996-97-0055,1996/97,Fase única,,11,,,North Village Community Club,St. David's,1,0,,,,,,,RSSSF,rsssf:berm97:102,,data entre 10/01/1997 e 12/01/1997 (a página dá só o intervalo)
+1996-97-0056,1996/97,Fase única,,12,,,Devonshire Cougars,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm97:105,,data entre 20/01/1997 e 21/01/1997 (a página dá só o intervalo)
+1996-97-0057,1996/97,Fase única,,12,,,Vasco da Gama (Bermudas),North Village Community Club,0,0,,,,,,,RSSSF,rsssf:berm97:106,,data entre 20/01/1997 e 21/01/1997 (a página dá só o intervalo)
+1996-97-0058,1996/97,Fase única,,12,,,Boulevard Blazers,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm97:107,,data entre 20/01/1997 e 21/01/1997 (a página dá só o intervalo)
+1996-97-0059,1996/97,Fase única,,12,,,St. George's Colts,St. David's,1,5,,,,,,,RSSSF,rsssf:berm97:108,,data entre 20/01/1997 e 21/01/1997 (a página dá só o intervalo)
+1996-97-0060,1996/97,Fase única,,12,,,Dandy Town Hornets,Devonshire Colts,1,2,,,,,,,RSSSF,rsssf:berm97:109,,data entre 20/01/1997 e 21/01/1997 (a página dá só o intervalo)
+1996-97-0061,1996/97,Fase única,,13,,,Devonshire Cougars,St. David's,0,0,,,,,,,RSSSF,rsssf:berm97:112,,data entre 07/02/1997 e 11/02/1997 (a página dá só o intervalo)
+1996-97-0062,1996/97,Fase única,,13,,,Devonshire Colts,Southampton Rangers,0,0,,,,,,,RSSSF,rsssf:berm97:113,,data entre 07/02/1997 e 11/02/1997 (a página dá só o intervalo)
+1996-97-0063,1996/97,Fase única,,13,,,Boulevard Blazers,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm97:114,,data entre 07/02/1997 e 11/02/1997 (a página dá só o intervalo)
+1996-97-0064,1996/97,Fase única,,13,,,St. George's Colts,North Village Community Club,2,2,,,,,,,RSSSF,rsssf:berm97:115,,data entre 07/02/1997 e 11/02/1997 (a página dá só o intervalo)
 1996-97-0065,1996/97,Fase única,,13,1997-03-04,,Vasco da Gama (Bermudas),Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm97:116,,
 1996-97-0066,1996/97,Fase única,,14,1997-02-28,,PHC Zebras,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm97:119,,
 1996-97-0067,1996/97,Fase única,,14,1997-02-28,,Southampton Rangers,Dandy Town Hornets,1,1,,,,,,,RSSSF,rsssf:berm97:120,,
 1996-97-0068,1996/97,Fase única,,14,1997-02-28,,North Village Community Club,Devonshire Cougars,5,0,,,,,,,RSSSF,rsssf:berm97:121,,
 1996-97-0069,1996/97,Fase única,,14,1997-02-28,,St. George's Colts,Vasco da Gama (Bermudas),0,6,,,,,,,RSSSF,rsssf:berm97:122,,
 1996-97-0070,1996/97,Fase única,,14,1997-02-28,,Boulevard Blazers,St. David's,3,2,,,,,,,RSSSF,rsssf:berm97:123,,
-1996-97-0071,1996/97,Fase única,,15,1997-03-07,,St. David's,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm97:126,,
-1996-97-0072,1996/97,Fase única,,15,1997-03-07,,Vasco da Gama (Bermudas),Southampton Rangers,2,2,,,,,,,RSSSF,rsssf:berm97:127,,
-1996-97-0073,1996/97,Fase única,,15,1997-03-07,,Boulevard Blazers,North Village Community Club,0,2,,,,,,,RSSSF,rsssf:berm97:128,,
-1996-97-0074,1996/97,Fase única,,15,1997-03-07,,Dandy Town Hornets,PHC Zebras,1,0,,,,,,,RSSSF,rsssf:berm97:129,,
-1996-97-0075,1996/97,Fase única,,15,1997-03-07,,Devonshire Cougars,St. George's Colts,4,2,,,,,,,RSSSF,rsssf:berm97:130,,
-1996-97-0076,1996/97,Fase única,,16,1997-03-14,,PHC Zebras,Southampton Rangers,0,1,,,,,,,RSSSF,rsssf:berm97:133,,
-1996-97-0077,1996/97,Fase única,,16,1997-03-14,,St. George's Colts,Boulevard Blazers,0,1,,,,,,,RSSSF,rsssf:berm97:134,,
-1996-97-0078,1996/97,Fase única,,16,1997-03-14,,St. David's,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm97:135,,
-1996-97-0079,1996/97,Fase única,,16,1997-03-14,,North Village Community Club,Devonshire Colts,1,2,,,,,,,RSSSF,rsssf:berm97:136,,
-1996-97-0080,1996/97,Fase única,,16,1997-03-14,,Devonshire Cougars,Vasco da Gama (Bermudas),2,3,,,,,,,RSSSF,rsssf:berm97:137,,
-1996-97-0081,1996/97,Fase única,,17,1997-03-22,,Devonshire Colts,St. George's Colts,4,0,,,,,,,RSSSF,rsssf:berm97:140,,
-1996-97-0082,1996/97,Fase única,,17,1997-03-22,,Vasco da Gama (Bermudas),PHC Zebras,6,5,,,,,,,RSSSF,rsssf:berm97:141,,
-1996-97-0083,1996/97,Fase única,,17,1997-03-22,,Dandy Town Hornets,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm97:142,,
-1996-97-0084,1996/97,Fase única,,17,1997-03-22,,Boulevard Blazers,Devonshire Cougars,6,0,,,,,,,RSSSF,rsssf:berm97:143,,
-1996-97-0085,1996/97,Fase única,,17,1997-03-22,,Southampton Rangers,St. David's,1,2,,,,,,,RSSSF,rsssf:berm97:144,,
+1996-97-0071,1996/97,Fase única,,15,,,St. David's,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm97:126,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
+1996-97-0072,1996/97,Fase única,,15,,,Vasco da Gama (Bermudas),Southampton Rangers,2,2,,,,,,,RSSSF,rsssf:berm97:127,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
+1996-97-0073,1996/97,Fase única,,15,,,Boulevard Blazers,North Village Community Club,0,2,,,,,,,RSSSF,rsssf:berm97:128,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
+1996-97-0074,1996/97,Fase única,,15,,,Dandy Town Hornets,PHC Zebras,1,0,,,,,,,RSSSF,rsssf:berm97:129,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
+1996-97-0075,1996/97,Fase única,,15,,,Devonshire Cougars,St. George's Colts,4,2,,,,,,,RSSSF,rsssf:berm97:130,,data entre 07/03/1997 e 09/03/1997 (a página dá só o intervalo)
+1996-97-0076,1996/97,Fase única,,16,,,PHC Zebras,Southampton Rangers,0,1,,,,,,,RSSSF,rsssf:berm97:133,,data entre 14/03/1997 e 16/03/1997 (a página dá só o intervalo)
+1996-97-0077,1996/97,Fase única,,16,,,St. George's Colts,Boulevard Blazers,0,1,,,,,,,RSSSF,rsssf:berm97:134,,data entre 14/03/1997 e 16/03/1997 (a página dá só o intervalo)
+1996-97-0078,1996/97,Fase única,,16,,,St. David's,Dandy Town Hornets,1,3,,,,,,,RSSSF,rsssf:berm97:135,,data entre 14/03/1997 e 16/03/1997 (a página dá só o intervalo)
+1996-97-0079,1996/97,Fase única,,16,,,North Village Community Club,Devonshire Colts,1,2,,,,,,,RSSSF,rsssf:berm97:136,,data entre 14/03/1997 e 16/03/1997 (a página dá só o intervalo)
+1996-97-0080,1996/97,Fase única,,16,,,Devonshire Cougars,Vasco da Gama (Bermudas),2,3,,,,,,,RSSSF,rsssf:berm97:137,,data entre 14/03/1997 e 16/03/1997 (a página dá só o intervalo)
+1996-97-0081,1996/97,Fase única,,17,,,Devonshire Colts,St. George's Colts,4,0,,,,,,,RSSSF,rsssf:berm97:140,,data entre 22/03/1997 e 23/03/1997 (a página dá só o intervalo)
+1996-97-0082,1996/97,Fase única,,17,,,Vasco da Gama (Bermudas),PHC Zebras,6,5,,,,,,,RSSSF,rsssf:berm97:141,,data entre 22/03/1997 e 23/03/1997 (a página dá só o intervalo)
+1996-97-0083,1996/97,Fase única,,17,,,Dandy Town Hornets,North Village Community Club,0,1,,,,,,,RSSSF,rsssf:berm97:142,,data entre 22/03/1997 e 23/03/1997 (a página dá só o intervalo)
+1996-97-0084,1996/97,Fase única,,17,,,Boulevard Blazers,Devonshire Cougars,6,0,,,,,,,RSSSF,rsssf:berm97:143,,data entre 22/03/1997 e 23/03/1997 (a página dá só o intervalo)
+1996-97-0085,1996/97,Fase única,,17,,,Southampton Rangers,St. David's,1,2,,,,,,,RSSSF,rsssf:berm97:144,,data entre 22/03/1997 e 23/03/1997 (a página dá só o intervalo)
 1996-97-0086,1996/97,Fase única,,18,1997-03-30,,North Village Community Club,Southampton Rangers,2,2,,,,,,,RSSSF,rsssf:berm97:147,,
 1996-97-0087,1996/97,Fase única,,18,1997-03-30,,St. George's Colts,Dandy Town Hornets,0,7,,,,,,,RSSSF,rsssf:berm97:148,,
 1996-97-0088,1996/97,Fase única,,18,1997-03-30,,Devonshire Colts,Devonshire Cougars,5,0,,,,,,,RSSSF,rsssf:berm97:149,,
@@ -240,41 +240,41 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0003,1997/98,Fase única,,1,,,Southampton Rangers,Devonshire Colts,0,3,,,,,,,RSSSF,rsssf:berm98:29,,
 1997-98-0004,1997/98,Fase única,,1,,,Boulevard Blazers,North Village Community Club,2,2,,,,,,,RSSSF,rsssf:berm98:30,,
 1997-98-0005,1997/98,Fase única,,1,,,PHC Zebras,Devonshire Cougars,4,2,,,,,,,RSSSF,rsssf:berm98:31,,
-1997-98-0006,1997/98,Fase única,,2,1997-10-04,,Vasco da Gama (Bermudas),Boulevard Blazers,2,0,,,,,,,RSSSF,rsssf:berm98:34,,
-1997-98-0007,1997/98,Fase única,,2,1997-10-04,,Devonshire Colts,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm98:35,,
-1997-98-0008,1997/98,Fase única,,2,1997-10-04,,Dandy Town Hornets,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm98:36,,
-1997-98-0009,1997/98,Fase única,,2,1997-10-04,,Hotels International,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm98:37,,
-1997-98-0010,1997/98,Fase única,,2,1997-10-04,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm98:38,,
-1997-98-0011,1997/98,Fase única,,3,1997-10-11,,North Village Community Club,Devonshire Colts,0,0,,,,,,,RSSSF,rsssf:berm98:41,,
-1997-98-0012,1997/98,Fase única,,3,1997-10-11,,Vasco da Gama (Bermudas),Hotels International,2,0,,,,,,,RSSSF,rsssf:berm98:42,,
-1997-98-0013,1997/98,Fase única,,3,1997-10-11,,Boulevard Blazers,Devonshire Cougars,2,1,,,,,,,RSSSF,rsssf:berm98:43,,
-1997-98-0014,1997/98,Fase única,,3,1997-10-11,,Southampton Rangers,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm98:44,,
-1997-98-0015,1997/98,Fase única,,3,1997-10-11,,Somerset Trojans,PHC Zebras,0,0,,,,,,,RSSSF,rsssf:berm98:45,,
-1997-98-0016,1997/98,Fase única,,4,1997-10-26,,Hotels International,Dandy Town Hornets,2,0,,,,,,,RSSSF,rsssf:berm98:48,,
-1997-98-0017,1997/98,Fase única,,4,1997-10-26,,Devonshire Colts,Somerset Trojans,3,1,,,,,,,RSSSF,rsssf:berm98:49,,
-1997-98-0018,1997/98,Fase única,,4,1997-10-26,,Boulevard Blazers,Southampton Rangers,4,3,,,,,,,RSSSF,rsssf:berm98:50,,
-1997-98-0019,1997/98,Fase única,,4,1997-10-26,,Vasco da Gama (Bermudas),PHC Zebras,4,3,,,,,,,RSSSF,rsssf:berm98:51,,
+1997-98-0006,1997/98,Fase única,,2,,,Vasco da Gama (Bermudas),Boulevard Blazers,2,0,,,,,,,RSSSF,rsssf:berm98:34,,data entre 04/10/1997 e 06/10/1997 (a página dá só o intervalo)
+1997-98-0007,1997/98,Fase única,,2,,,Devonshire Colts,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm98:35,,data entre 04/10/1997 e 06/10/1997 (a página dá só o intervalo)
+1997-98-0008,1997/98,Fase única,,2,,,Dandy Town Hornets,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm98:36,,data entre 04/10/1997 e 06/10/1997 (a página dá só o intervalo)
+1997-98-0009,1997/98,Fase única,,2,,,Hotels International,Southampton Rangers,2,1,,,,,,,RSSSF,rsssf:berm98:37,,data entre 04/10/1997 e 06/10/1997 (a página dá só o intervalo)
+1997-98-0010,1997/98,Fase única,,2,,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm98:38,,data entre 04/10/1997 e 06/10/1997 (a página dá só o intervalo)
+1997-98-0011,1997/98,Fase única,,3,,,North Village Community Club,Devonshire Colts,0,0,,,,,,,RSSSF,rsssf:berm98:41,,data entre 11/10/1997 e 13/10/1997 (a página dá só o intervalo)
+1997-98-0012,1997/98,Fase única,,3,,,Vasco da Gama (Bermudas),Hotels International,2,0,,,,,,,RSSSF,rsssf:berm98:42,,data entre 11/10/1997 e 13/10/1997 (a página dá só o intervalo)
+1997-98-0013,1997/98,Fase única,,3,,,Boulevard Blazers,Devonshire Cougars,2,1,,,,,,,RSSSF,rsssf:berm98:43,,data entre 11/10/1997 e 13/10/1997 (a página dá só o intervalo)
+1997-98-0014,1997/98,Fase única,,3,,,Southampton Rangers,Dandy Town Hornets,1,2,,,,,,,RSSSF,rsssf:berm98:44,,data entre 11/10/1997 e 13/10/1997 (a página dá só o intervalo)
+1997-98-0015,1997/98,Fase única,,3,,,Somerset Trojans,PHC Zebras,0,0,,,,,,,RSSSF,rsssf:berm98:45,,data entre 11/10/1997 e 13/10/1997 (a página dá só o intervalo)
+1997-98-0016,1997/98,Fase única,,4,,,Hotels International,Dandy Town Hornets,2,0,,,,,,,RSSSF,rsssf:berm98:48,,data entre 26/10/1997 e 28/10/1997 (a página dá só o intervalo)
+1997-98-0017,1997/98,Fase única,,4,,,Devonshire Colts,Somerset Trojans,3,1,,,,,,,RSSSF,rsssf:berm98:49,,data entre 26/10/1997 e 28/10/1997 (a página dá só o intervalo)
+1997-98-0018,1997/98,Fase única,,4,,,Boulevard Blazers,Southampton Rangers,4,3,,,,,,,RSSSF,rsssf:berm98:50,,data entre 26/10/1997 e 28/10/1997 (a página dá só o intervalo)
+1997-98-0019,1997/98,Fase única,,4,,,Vasco da Gama (Bermudas),PHC Zebras,4,3,,,,,,,RSSSF,rsssf:berm98:51,,data entre 26/10/1997 e 28/10/1997 (a página dá só o intervalo)
 1997-98-0020,1997/98,Fase única,,4,1997-11-12,,North Village Community Club,Devonshire Cougars,5,1,,,,,,,RSSSF,rsssf:berm98:52,,
-1997-98-0021,1997/98,Fase única,,5,1997-11-01,,Devonshire Colts,Boulevard Blazers,0,2,,,,,,,RSSSF,rsssf:berm98:55,,
-1997-98-0022,1997/98,Fase única,,5,1997-11-01,,Devonshire Cougars,Hotels International,1,1,,,,,,,RSSSF,rsssf:berm98:56,,
-1997-98-0023,1997/98,Fase única,,5,1997-11-01,,PHC Zebras,North Village Community Club,0,3,,,,,,,RSSSF,rsssf:berm98:57,,
-1997-98-0024,1997/98,Fase única,,5,1997-11-01,,Southampton Rangers,Vasco da Gama (Bermudas),2,0,,,,,,,RSSSF,rsssf:berm98:58,,
-1997-98-0025,1997/98,Fase única,,5,1997-11-01,,Dandy Town Hornets,Somerset Trojans,1,0,,,,,,,RSSSF,rsssf:berm98:59,,
-1997-98-0026,1997/98,Fase única,,6,1997-11-15,,Devonshire Cougars,Dandy Town Hornets,0,6,,,,,,,RSSSF,rsssf:berm98:62,,
-1997-98-0027,1997/98,Fase única,,6,1997-11-15,,Vasco da Gama (Bermudas),Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm98:63,,
-1997-98-0028,1997/98,Fase única,,6,1997-11-15,,Somerset Trojans,Southampton Rangers,1,2,,,,,,,RSSSF,rsssf:berm98:64,,
-1997-98-0029,1997/98,Fase única,,6,1997-11-15,,North Village Community Club,Hotels International,1,0,,,,,,,RSSSF,rsssf:berm98:65,,
-1997-98-0030,1997/98,Fase única,,6,1997-11-15,,Boulevard Blazers,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm98:66,,
-1997-98-0031,1997/98,Fase única,,7,1997-11-22,,PHC Zebras,Hotels International,0,0,,,,,,,RSSSF,rsssf:berm98:69,,
-1997-98-0032,1997/98,Fase única,,7,1997-11-22,,North Village Community Club,Vasco da Gama (Bermudas),2,4,,,,,,,RSSSF,rsssf:berm98:70,,
-1997-98-0033,1997/98,Fase única,,7,1997-11-22,,Southampton Rangers,Devonshire Cougars,7,1,,,,,,,RSSSF,rsssf:berm98:71,,
-1997-98-0034,1997/98,Fase única,,7,1997-11-22,,Devonshire Colts,Dandy Town Hornets,0,1,,,,,,,RSSSF,rsssf:berm98:72,,?
-1997-98-0035,1997/98,Fase única,,7,1997-11-22,,Somerset Trojans,Boulevard Blazers,1,2,,,,,,,RSSSF,rsssf:berm98:73,,
-1997-98-0036,1997/98,Fase única,,8,1997-11-29,,Hotels International,Boulevard Blazers,1,0,,,,,,,RSSSF,rsssf:berm98:76,,
-1997-98-0037,1997/98,Fase única,,8,1997-11-29,,Devonshire Colts,Devonshire Cougars,1,0,,,,,,,RSSSF,rsssf:berm98:77,,
-1997-98-0038,1997/98,Fase única,,8,1997-11-29,,Vasco da Gama (Bermudas),Somerset Trojans,2,0,,,,,,,RSSSF,rsssf:berm98:78,,
-1997-98-0039,1997/98,Fase única,,8,1997-11-29,,Dandy Town Hornets,PHC Zebras,5,2,,,,,,,RSSSF,rsssf:berm98:79,,
-1997-98-0040,1997/98,Fase única,,8,1997-11-29,,Southampton Rangers,North Village Community Club,3,0,,,,,,,RSSSF,rsssf:berm98:80,,
+1997-98-0021,1997/98,Fase única,,5,,,Devonshire Colts,Boulevard Blazers,0,2,,,,,,,RSSSF,rsssf:berm98:55,,data entre 01/11/1997 e 03/11/1997 (a página dá só o intervalo)
+1997-98-0022,1997/98,Fase única,,5,,,Devonshire Cougars,Hotels International,1,1,,,,,,,RSSSF,rsssf:berm98:56,,data entre 01/11/1997 e 03/11/1997 (a página dá só o intervalo)
+1997-98-0023,1997/98,Fase única,,5,,,PHC Zebras,North Village Community Club,0,3,,,,,,,RSSSF,rsssf:berm98:57,,data entre 01/11/1997 e 03/11/1997 (a página dá só o intervalo)
+1997-98-0024,1997/98,Fase única,,5,,,Southampton Rangers,Vasco da Gama (Bermudas),2,0,,,,,,,RSSSF,rsssf:berm98:58,,data entre 01/11/1997 e 03/11/1997 (a página dá só o intervalo)
+1997-98-0025,1997/98,Fase única,,5,,,Dandy Town Hornets,Somerset Trojans,1,0,,,,,,,RSSSF,rsssf:berm98:59,,data entre 01/11/1997 e 03/11/1997 (a página dá só o intervalo)
+1997-98-0026,1997/98,Fase única,,6,,,Devonshire Cougars,Dandy Town Hornets,0,6,,,,,,,RSSSF,rsssf:berm98:62,,data entre 15/11/1997 e 16/11/1997 (a página dá só o intervalo)
+1997-98-0027,1997/98,Fase única,,6,,,Vasco da Gama (Bermudas),Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm98:63,,data entre 15/11/1997 e 16/11/1997 (a página dá só o intervalo)
+1997-98-0028,1997/98,Fase única,,6,,,Somerset Trojans,Southampton Rangers,1,2,,,,,,,RSSSF,rsssf:berm98:64,,data entre 15/11/1997 e 16/11/1997 (a página dá só o intervalo)
+1997-98-0029,1997/98,Fase única,,6,,,North Village Community Club,Hotels International,1,0,,,,,,,RSSSF,rsssf:berm98:65,,data entre 15/11/1997 e 16/11/1997 (a página dá só o intervalo)
+1997-98-0030,1997/98,Fase única,,6,,,Boulevard Blazers,PHC Zebras,3,0,,,,,,,RSSSF,rsssf:berm98:66,,data entre 15/11/1997 e 16/11/1997 (a página dá só o intervalo)
+1997-98-0031,1997/98,Fase única,,7,,,PHC Zebras,Hotels International,0,0,,,,,,,RSSSF,rsssf:berm98:69,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0032,1997/98,Fase única,,7,,,North Village Community Club,Vasco da Gama (Bermudas),2,4,,,,,,,RSSSF,rsssf:berm98:70,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0033,1997/98,Fase única,,7,,,Southampton Rangers,Devonshire Cougars,7,1,,,,,,,RSSSF,rsssf:berm98:71,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0034,1997/98,Fase única,,7,,,Devonshire Colts,Dandy Town Hornets,0,1,,,,,,,RSSSF,rsssf:berm98:72,,?; data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0035,1997/98,Fase única,,7,,,Somerset Trojans,Boulevard Blazers,1,2,,,,,,,RSSSF,rsssf:berm98:73,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0036,1997/98,Fase única,,8,,,Hotels International,Boulevard Blazers,1,0,,,,,,,RSSSF,rsssf:berm98:76,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0037,1997/98,Fase única,,8,,,Devonshire Colts,Devonshire Cougars,1,0,,,,,,,RSSSF,rsssf:berm98:77,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0038,1997/98,Fase única,,8,,,Vasco da Gama (Bermudas),Somerset Trojans,2,0,,,,,,,RSSSF,rsssf:berm98:78,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0039,1997/98,Fase única,,8,,,Dandy Town Hornets,PHC Zebras,5,2,,,,,,,RSSSF,rsssf:berm98:79,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0040,1997/98,Fase única,,8,,,Southampton Rangers,North Village Community Club,3,0,,,,,,,RSSSF,rsssf:berm98:80,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
 1997-98-0041,1997/98,Fase única,,9,1997-12-07,,Hotels International,Devonshire Colts,0,2,,,,,,,RSSSF,rsssf:berm98:83,,
 1997-98-0042,1997/98,Fase única,,9,1997-12-07,,Somerset Trojans,North Village Community Club,1,3,,,,,,,RSSSF,rsssf:berm98:84,,
 1997-98-0043,1997/98,Fase única,,9,1997-12-07,,PHC Zebras,Southampton Rangers,1,1,,,,,,,RSSSF,rsssf:berm98:85,,
@@ -338,10 +338,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0013,2000/01,Fase única,,4,,,Dandy Town Hornets,Devonshire Cougars,3,0,,,,,,,RSSSF,rsssf:berm01:47,,
 2000-01-0014,2000/01,Fase única,,4,,,North Village Community Club,Wolves SC,2,2,,,,,,,RSSSF,rsssf:berm01:48,,
 2000-01-0015,2000/01,Fase única,,4,,,Devonshire Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm01:49,,vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)
-2000-01-0016,2000/01,Fase única,,5,2000-12-08,,PHC Zebras,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm01:52,,
-2000-01-0017,2000/01,Fase única,,5,2000-12-08,,Wolves SC,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:53,,
-2000-01-0018,2000/01,Fase única,,5,2000-12-08,,North Village Community Club,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm01:54,,
-2000-01-0019,2000/01,Fase única,,5,2000-12-08,,Dandy Town Hornets,Devonshire Colts,2,2,,,,,,,RSSSF,rsssf:berm01:55,,
+2000-01-0016,2000/01,Fase única,,5,,,PHC Zebras,Devonshire Cougars,2,3,,,,,,,RSSSF,rsssf:berm01:52,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0017,2000/01,Fase única,,5,,,Wolves SC,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm01:53,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0018,2000/01,Fase única,,5,,,North Village Community Club,Southampton Rangers,1,0,,,,,,,RSSSF,rsssf:berm01:54,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
+2000-01-0019,2000/01,Fase única,,5,,,Dandy Town Hornets,Devonshire Colts,2,2,,,,,,,RSSSF,rsssf:berm01:55,,data entre 08/12/2000 e 10/12/2000 (a página dá só o intervalo)
 2000-01-0020,2000/01,Fase única,,6,2000-12-12,,Devonshire Cougars,Wolves SC,1,3,,,,,,,RSSSF,rsssf:berm01:59,,
 2000-01-0021,2000/01,Fase única,,6,2000-12-12,,PHC Zebras,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm01:60,,
 2000-01-0022,2000/01,Fase única,,6,2000-12-12,,Somerset Trojans,Southampton Rangers,1,3,,,,,,,RSSSF,rsssf:berm01:61,,
@@ -387,22 +387,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0009,2001/02,Fase única,,3,2002-03-04,,Devonshire Colts,PHC Zebras,0,4,,,,,,,RSSSF,rsssf:berm02:45,,
 2001-02-0010,2001/02,Fase única,,3,2002-03-04,,St. George's Colts,Somerset Trojans,1,2,,,,,,,RSSSF,rsssf:berm02:46,,
 2001-02-0011,2001/02,Fase única,,3,2002-03-04,,Dandy Town Hornets,North Village Community Club,2,1,,,,,,,RSSSF,rsssf:berm02:47,,
-2001-02-0012,2001/02,Fase única,,4,2001-10-27,,Devonshire Cougars,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm02:50,,
-2001-02-0013,2001/02,Fase única,,4,2001-10-27,,North Village Community Club,St. George's Colts,0,1,,,,,,,RSSSF,rsssf:berm02:51,,
-2001-02-0014,2001/02,Fase única,,4,2001-10-27,,Somerset Trojans,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm02:52,,
-2001-02-0015,2001/02,Fase única,,4,2001-10-27,,Devonshire Colts,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm02:53,,
+2001-02-0012,2001/02,Fase única,,4,,,Devonshire Cougars,PHC Zebras,3,1,,,,,,,RSSSF,rsssf:berm02:50,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0013,2001/02,Fase única,,4,,,North Village Community Club,St. George's Colts,0,1,,,,,,,RSSSF,rsssf:berm02:51,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0014,2001/02,Fase única,,4,,,Somerset Trojans,Wolves SC,0,1,,,,,,,RSSSF,rsssf:berm02:52,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
+2001-02-0015,2001/02,Fase única,,4,,,Devonshire Colts,Dandy Town Hornets,2,1,,,,,,,RSSSF,rsssf:berm02:53,,data entre 27/10/2001 e 28/10/2001 (a página dá só o intervalo)
 2001-02-0016,2001/02,Fase única,,5,2001-11-03,,Devonshire Cougars,Somerset Trojans,1,1,,,,,,,RSSSF,rsssf:berm02:57,,
 2001-02-0017,2001/02,Fase única,,5,,,PHC Zebras,North Village Community Club,,,,,wo,,,,RSSSF,rsssf:berm02:59,,vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu)
 2001-02-0018,2001/02,Fase única,,5,,,Devonshire Colts,Wolves SC,2,5,,,,,,,RSSSF,rsssf:berm02:60,,
 2001-02-0019,2001/02,Fase única,,5,,,St. George's Colts,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:61,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
-2001-02-0020,2001/02,Fase única,,6,2001-11-16,,Wolves SC,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:64,,
-2001-02-0021,2001/02,Fase única,,6,2001-11-16,,Somerset Trojans,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm02:65,,first win for Trojans
-2001-02-0022,2001/02,Fase única,,6,2001-11-16,,Dandy Town Hornets,PHC Zebras,3,2,,,,,,,RSSSF,rsssf:berm02:66,,
-2001-02-0023,2001/02,Fase única,,6,2001-11-16,,Devonshire Colts,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm02:67,,
-2001-02-0024,2001/02,Fase única,,7,2001-11-24,,PHC Zebras,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:70,,
-2001-02-0025,2001/02,Fase única,,7,2001-11-24,,Wolves SC,North Village Community Club,2,3,,,,,,,RSSSF,rsssf:berm02:71,,
-2001-02-0026,2001/02,Fase única,,7,2001-11-24,,Devonshire Colts,Somerset Trojans,2,1,,,,,,,RSSSF,rsssf:berm02:72,,
-2001-02-0027,2001/02,Fase única,,7,2001-11-24,,Dandy Town Hornets,Devonshire Cougars,,,,,wo,,,,RSSSF,rsssf:berm02:73,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
+2001-02-0020,2001/02,Fase única,,6,,,Wolves SC,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:64,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0021,2001/02,Fase única,,6,,,Somerset Trojans,North Village Community Club,3,1,,,,,,,RSSSF,rsssf:berm02:65,,first win for Trojans; data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0022,2001/02,Fase única,,6,,,Dandy Town Hornets,PHC Zebras,3,2,,,,,,,RSSSF,rsssf:berm02:66,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0023,2001/02,Fase única,,6,,,Devonshire Colts,Devonshire Cougars,2,0,,,,,,,RSSSF,rsssf:berm02:67,,data entre 16/11/2001 e 18/11/2001 (a página dá só o intervalo)
+2001-02-0024,2001/02,Fase única,,7,,,PHC Zebras,St. George's Colts,2,1,,,,,,,RSSSF,rsssf:berm02:70,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0025,2001/02,Fase única,,7,,,Wolves SC,North Village Community Club,2,3,,,,,,,RSSSF,rsssf:berm02:71,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0026,2001/02,Fase única,,7,,,Devonshire Colts,Somerset Trojans,2,1,,,,,,,RSSSF,rsssf:berm02:72,,data entre 24/11/2001 e 25/11/2001 (a página dá só o intervalo)
+2001-02-0027,2001/02,Fase única,,7,,,Dandy Town Hornets,Devonshire Cougars,,,,,wo,,,,RSSSF,rsssf:berm02:73,,vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)
 2001-02-0028,2001/02,Fase única,,8,2001-12-09,,North Village Community Club,Dandy Town Hornets,,,,,wo,,,,RSSSF,rsssf:berm02:77,,vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)
 2001-02-0029,2001/02,Fase única,,8,2001-12-09,,St. George's Colts,Somerset Trojans,,,,,wo,,,,RSSSF,rsssf:berm02:79,,vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)
 2001-02-0030,2001/02,Fase única,,8,2002-03-04,,Wolves SC,Devonshire Cougars,0,4,,,,,,,RSSSF,rsssf:berm02:81,,
@@ -414,10 +414,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0036,2001/02,Fase única,,10,2002-01-11,,Wolves SC,PHC Zebras,1,2,,,,,,,RSSSF,rsssf:berm02:92,,
 2001-02-0037,2001/02,Fase única,,10,2002-01-11,,Devonshire Colts,North Village Community Club,0,5,,,,,,,RSSSF,rsssf:berm02:93,,
 2001-02-0038,2001/02,Fase única,,10,2002-01-15,,Devonshire Cougars,St. George's Colts,2,0,,,,,,,RSSSF,rsssf:berm02:95,,
-2001-02-0039,2001/02,Fase única,,11,2002-01-26,,PHC Zebras,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm02:98,,
-2001-02-0040,2001/02,Fase única,,11,2002-01-26,,Dandy Town Hornets,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm02:99,,
-2001-02-0041,2001/02,Fase única,,11,2002-01-26,,St. George's Colts,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm02:100,,
-2001-02-0042,2001/02,Fase única,,11,2002-01-26,,Wolves SC,Somerset Trojans,0,1,,,,,,,RSSSF,rsssf:berm02:101,,
+2001-02-0039,2001/02,Fase única,,11,,,PHC Zebras,Devonshire Cougars,2,2,,,,,,,RSSSF,rsssf:berm02:98,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0040,2001/02,Fase única,,11,,,Dandy Town Hornets,Devonshire Colts,1,1,,,,,,,RSSSF,rsssf:berm02:99,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0041,2001/02,Fase única,,11,,,St. George's Colts,North Village Community Club,1,2,,,,,,,RSSSF,rsssf:berm02:100,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
+2001-02-0042,2001/02,Fase única,,11,,,Wolves SC,Somerset Trojans,0,1,,,,,,,RSSSF,rsssf:berm02:101,,data entre 26/01/2002 e 27/01/2002 (a página dá só o intervalo)
 2001-02-0043,2001/02,Fase única,,12,2002-02-01,,Dandy Town Hornets,St. George's Colts,1,1,,,,,,,RSSSF,rsssf:berm02:105,,
 2001-02-0044,2001/02,Fase única,,12,2002-02-02,,North Village Community Club,PHC Zebras,2,0,,,,,,,RSSSF,rsssf:berm02:107,,
 2001-02-0045,2001/02,Fase única,,12,2002-02-02,,Somerset Trojans,Devonshire Cougars,3,3,,,,,,,RSSSF,rsssf:berm02:108,,4-4?

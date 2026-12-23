@@ -1,8 +1,8 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 1991-92-0001,1991/92,Fase única,,,,,Pele FC,Santos (Guiana),,,,,wo,,,,RSSSF,rsssf:guyana91:42,,vitória do Santos (Guiana) sem placar conhecido (a página diz só quem venceu)
 1992-0001,1992,Primeira fase,,1,1992-11-15,,Eagles United,Camptown,2,0,,,,,,,RSSSF,rsssf:guyana92:28,,
-1992-0002,1992,Primeira fase,,1,1992-11-15,,Pouderoyen,Golden Star,4,2,,,,,,,RSSSF,rsssf:guyana92:29,,
-1992-0003,1992,Primeira fase,,1,1992-11-20,,Topp XX,YSM Beacons,,,,,wo,,,,RSSSF,rsssf:guyana92:31,,vitória do Topp XX sem placar conhecido (a página diz só quem venceu)
+1992-0002,1992,Primeira fase,,1,1992-11-15,,Seawall United,Golden Star,4,2,,,,,,,RSSSF,rsssf:guyana92:29,,
+1992-0003,1992,Primeira fase,,1,1992-11-20,,Topp XX,Beacons (Bartica),,,,,wo,,,,RSSSF,rsssf:guyana92:31,,vitória do Topp XX sem placar conhecido (a página diz só quem venceu)
 1992-0004,1992,Primeira fase,,1,1992-11-22,,Thomas United,Monedderlust,7,0,,,,,,,RSSSF,rsssf:guyana92:33,,
 1992-0005,1992,Primeira fase,,1,1992-11-22,,Uitvlugt,Cougars,2,0,,,,,,,RSSSF,rsssf:guyana92:34,,
 1992-0006,1992,Quartas de final,,,1992-11-27,,Thomas United,Uitvlugt,,,,,wo,,,,RSSSF,rsssf:guyana92:38,,vitória do Thomas United sem placar conhecido (a página diz só quem venceu)
@@ -12,9 +12,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0002,1994/95,Primeira fase,,,1994-10-14,,Milerock,Western Tigers (Guiana),2,3,,,,,,,RSSSF,rsssf:guyana95:28,,
 1994-95-0003,1994/95,Primeira fase,,,1994-10-16,,Topp XX,Camptown,1,1,,,,,,,RSSSF,rsssf:guyana95:30,,
 1994-95-0004,1994/95,Primeira fase,,,1994-10-16,,Uitvlugt,Botafogo (Guiana),4,0,,,,,,,RSSSF,rsssf:guyana95:31,,
-1994-95-0005,1994/95,Primeira fase,,,1994-10-16,,Cougars,Pouderoyen,2,1,,,,,,,RSSSF,rsssf:guyana95:32,,
-1994-95-0006,1994/95,Primeira fase,,,,,Pouderoyen,Botafogo (Guiana),4,1,,,,,,,RSSSF,rsssf:guyana95:35,,
-1994-95-0007,1994/95,Primeira fase,,,1994-10-23,,Pouderoyen,Pele FC,3,2,,,,,,,RSSSF,rsssf:guyana95:39,,
+1994-95-0005,1994/95,Primeira fase,,,1994-10-16,,Cougars,Seawall United,2,1,,,,,,,RSSSF,rsssf:guyana95:32,,
+1994-95-0006,1994/95,Primeira fase,,,,,Seawall United,Botafogo (Guiana),4,1,,,,,,,RSSSF,rsssf:guyana95:35,,
+1994-95-0007,1994/95,Primeira fase,,,1994-10-23,,Seawall United,Pele FC,3,2,,,,,,,RSSSF,rsssf:guyana95:39,,
 1994-95-0008,1994/95,Primeira fase,,,1994-10-23,,Botafogo (Guiana),Milerock,0,1,,,,,,,RSSSF,rsssf:guyana95:40,,
 1994-95-0009,1994/95,Primeira fase,,,1994-11-13,,Thomas United,Milerock,2,2,,,,,,,RSSSF,rsssf:guyana95:43,,
 1994-95-0010,1994/95,Primeira fase,,,,,Topp XX,Cougars,2,0,,,,,,,RSSSF,rsssf:guyana95:46,,
@@ -31,12 +31,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-96-0006,1995/96,Primeira fase,,,1995-10-21,,Uitvlugt,Milerock,1,4,,,,,,,RSSSF,rsssf:guyana96:33,,
 1995-96-0007,1995/96,Primeira fase,,,1995-10-22,,Milerock,Cougars,3,0,,,,,,,RSSSF,rsssf:guyana96:35,,
 1995-96-0008,1995/96,Primeira fase,,,1996-01-21,,Botafogo (Guiana),Arsenal (Guiana),1,1,,,,,,,RSSSF,rsssf:guyana96:38,,
-1995-96-0009,1995/96,Primeira fase,,,1996-01-21,,Uitvlugt,Pele FC,,,,,abd,,,,RSSSF,rsssf:guyana96:39,,abandonado ou suspenso; não vale na tabela; abandoned at 0-2 in 84' due to Uitvlugt
+1995-96-0009,1995/96,Primeira fase,,,1996-01-21,,Uitvlugt,Pele FC,,,,,wo,,,,RSSSF,rsssf:guyana96:39,,W.O.: vitória do Pele FC (a tabela conta a vitória sem gols); abandoned at 0-2 in 84' due to Uitvlugt players refusing to play with a new ball; awarded to Pele
 1995-96-0010,1995/96,Primeira fase,,,1996-02-11,,BV/Triumph United,Beacon FC,0,3,,,,,,,RSSSF,rsssf:guyana96:43,,
-1995-96-0011,1995/96,Primeira fase,,,1996-02-11,,Uitvlugt,Pele FC,1,3,,,,,,,RSSSF,rsssf:guyana96:44,,jogo repetido (o primeiro foi suspenso)
+1995-96-0011,1995/96,Primeira fase,,,1996-02-11,,Uitvlugt,Pele FC,1,3,,,,,,,RSSSF,rsssf:guyana96:44,,
 1995-96-0012,1995/96,Primeira fase,,,1996-02-13,,Western Tigers (Guiana),Beacon FC,1,1,,,,,,,RSSSF,rsssf:guyana96:47,,
 1995-96-0013,1995/96,Primeira fase,,,1996-02-19,,Arsenal (Guiana),Western Tigers (Guiana),1,3,,,,,,,RSSSF,rsssf:guyana96:50,,
-1995-96-0014,1995/96,Primeira fase,,,1996-02-19,,Cougars,Uitvlugt,,,,,abd,,,,RSSSF,rsssf:guyana96:51,,abandonado ou suspenso; não vale na tabela; abandoned at 1-2 in 89'; Cougars players
+1995-96-0014,1995/96,Primeira fase,,,1996-02-19,,Cougars,Uitvlugt,,,,,wo,,,,RSSSF,rsssf:guyana96:51,,W.O.: vitória do Uitvlugt (a tabela conta a vitória sem gols); abandoned at 1-2 in 89'; Cougars players walked off; awarded to Uitvlugt
 1995-96-0015,1995/96,Primeira fase,,,1996-02-24,,Western Tigers (Guiana),Arsenal (Guiana),5,2,,,,,,,RSSSF,rsssf:guyana96:55,,
 1995-96-0016,1995/96,Primeira fase,,,1996-02-27,,Beacon FC,Western Tigers (Guiana),1,1,,,,,,,RSSSF,rsssf:guyana96:66,,
 1995-96-0017,1995/96,Primeira fase,,,1996-02-27,,Pele FC,Milerock,1,1,,,,,,,RSSSF,rsssf:guyana96:67,,
@@ -44,19 +44,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-96-0019,1995/96,Final,,,,,Milerock,Pele FC,,,,,wo,,,,RSSSF,rsssf:guyana96:78,,vitória do Milerock sem placar conhecido (a página diz só quem venceu)
 1998-0001,1998,Primeira fase,,1,1998-10-18,,Santos (Guiana),Rosignol United,3,0,,,,,,,RSSSF,rsssf:guyana99:57,,
 1998-0002,1998,Primeira fase,,1,1998-10-18,,Topp XX,Golden Star,3,1,,,,,,,RSSSF,rsssf:guyana99:58,,
-1998-0003,1998,Primeira fase,,1,,,YSM Beacons,Pouderoyen,3,2,,,,,,,RSSSF,rsssf:guyana99:60,,
+1998-0003,1998,Primeira fase,,1,,,Beacons (Bartica),Seawall United,3,2,,,,,,,RSSSF,rsssf:guyana99:60,,
 1998-0004,1998,Primeira fase,,1,1998-10-25,,Arsenal (Guiana),Fruta Conquerors,1,0,,,,,,,RSSSF,rsssf:guyana99:62,,
 1998-0005,1998,Primeira fase,,1,1998-10-25,,MSC Lions,BV/Triumph United,1,1,,,,,,,RSSSF,rsssf:guyana99:63,,
 1998-0006,1998,Primeira fase,,1,1998-10-25,,Uitvlugt,Wolves United,,,,,awd,,,,RSSSF,rsssf:guyana99:64,,Wolves United withdrew
-1998-0007,1998,Primeira fase,,1,1998-10-25,,Pouderoyen,YSM Beacons,2,0,,,,,,,RSSSF,rsssf:guyana99:68,,
+1998-0007,1998,Primeira fase,,1,1998-10-25,,Seawall United,Beacons (Bartica),2,0,,,,,,,RSSSF,rsssf:guyana99:68,,
 1998-0008,1998,Primeira fase,,1,1998-11-01,,Fruta Conquerors,Arsenal (Guiana),4,1,,,,,,,RSSSF,rsssf:guyana99:70,,
 1998-0009,1998,Primeira fase,,1,1998-11-01,,BV/Triumph United,MSC Lions,3,1,,,,,,,RSSSF,rsssf:guyana99:71,,
 1998-0010,1998,Primeira fase,,1,1998-11-01,,Golden Star,Topp XX,0,3,,,,,,,RSSSF,rsssf:guyana99:72,,
 1998-0011,1998,Primeira fase,,1,1998-11-01,,Rosignol United,Santos (Guiana),1,2,,,,,,,RSSSF,rsssf:guyana99:73,,
-1998-0012,1998,Quartas de final,,,1998-11-08,,Pouderoyen,Santos (Guiana),2,4,,,,,,,RSSSF,rsssf:guyana99:79,,
+1998-0012,1998,Quartas de final,,,1998-11-08,,Seawall United,Santos (Guiana),2,4,,,,,,,RSSSF,rsssf:guyana99:79,,
 1998-0013,1998,Quartas de final,,,1998-11-08,,Topp XX,Uitvlugt,4,2,,,,,,,RSSSF,rsssf:guyana99:80,,
 1998-0014,1998,Quartas de final,,,,,Uitvlugt,Topp XX,1,1,,,,,,,RSSSF,rsssf:guyana99:85,,
-1998-0015,1998,Quartas de final,,,1998-11-18,,Santos (Guiana),Pouderoyen,2,1,,,,,,,RSSSF,rsssf:guyana99:87,,
+1998-0015,1998,Quartas de final,,,1998-11-18,,Santos (Guiana),Seawall United,2,1,,,,,,,RSSSF,rsssf:guyana99:87,,
 1998-0016,1998,Semifinal,,,1998-11-21,,BV/Triumph United,Santos (Guiana),1,1,,,,,,,RSSSF,rsssf:guyana99:94,,
 1998-0017,1998,Semifinal,,,1998-11-25,,Topp XX,Fruta Conquerors,1,1,,,,,,,RSSSF,rsssf:guyana99:96,,
 1998-0018,1998,Semifinal,,,1998-11-28,,Santos (Guiana),BV/Triumph United,1,1,4,3,,,,,RSSSF,rsssf:guyana99:99,,"aet, 4-3 pen"
@@ -134,7 +134,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0070,2000/01,Fase única,,,2000-10-22,,Georgetown FC,Paradise,3,2,,,,,,,RSSSF,rsssf:guyana01:409,,
 2000-01-0071,2000/01,Fase única,,,2000-10-23,,Camptown,Victoria Kings,1,1,,,,,,,RSSSF,rsssf:guyana01:411,,
 2000-01-0072,2000/01,Fase única,,,2000-10-26,,Milerock,Paradise,0,1,,,,,,,RSSSF,rsssf:guyana01:413,,
-2000-01-0073,2000/01,Fase única,,,2000-10-26,,Topp XX,Beacon FC,,,,,awd,,,,RSSSF,rsssf:guyana01:414,,abd at 2-1 in 70'; Beacon walked off;
+2000-01-0073,2000/01,Fase única,,,2000-10-26,,Topp XX,Beacon FC,,,,,awd,,,,RSSSF,rsssf:guyana01:414,,abd at 2-1 in 70'; Beacon walked off; awarded to Beacon due to ineligible player Topp XX; on appeal awarded loss to both teams
 2000-01-0074,2000/01,Fase única,,,2000-10-27,,Uitvlugt,Western Tigers (Guiana),1,2,,,,,,,RSSSF,rsssf:guyana01:418,,
 2000-01-0075,2000/01,Fase única,,,2000-10-28,,Paradise,Netrockers,2,2,,,,,,,RSSSF,rsssf:guyana01:420,,
 2000-01-0076,2000/01,Fase única,,,2000-10-31,,Georgetown FC,Western Tigers (Guiana),1,0,,,,,,,RSSSF,rsssf:guyana01:422,,
@@ -160,7 +160,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0096,2000/01,Fase única,,,2000-12-01,,Milerock,Georgetown FC,2,0,,,,,,,RSSSF,rsssf:guyana01:455,,
 2000-01-0097,2000/01,Fase única,,,2000-12-02,,Netrockers,Camptown,0,3,,,,,,,RSSSF,rsssf:guyana01:457,,
 2000-01-0098,2000/01,Fase única,,,2000-12-05,,Topp XX,Georgetown FC,2,2,,,,,,,RSSSF,rsssf:guyana01:459,,
-2000-01-0099,2000/01,Fase única,,,2000-12-05,,Milerock,Santos (Guiana),,,,,n/p,,,,RSSSF,rsssf:guyana01:460,,Santos dns; jogo repetido (o primeiro foi suspenso)
+2000-01-0099,2000/01,Fase única,,,2000-12-05,,Milerock,Santos (Guiana),,,,,wo,,,,RSSSF,rsssf:guyana01:460,,W.O.: vitória do Milerock (a tabela conta a vitória sem gols); Santos dns; jogo repetido (o primeiro foi suspenso)
 2000-01-0100,2000/01,Fase única,,,2000-12-08,,Victoria Kings,Fruta Conquerors,0,2,,,,,,,RSSSF,rsssf:guyana01:462,,
 2000-01-0101,2000/01,Fase única,,,2000-12-08,,Camptown,Topp XX,1,1,,,,,,,RSSSF,rsssf:guyana01:463,,
 2000-01-0102,2000/01,Fase única,,,2000-12-08,,Paradise,Beacon FC,3,2,,,,,,,RSSSF,rsssf:guyana01:464,,
@@ -572,9 +572,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0046,2015/16,Genesis,,12,2015-11-06,,Guyana Defence Force,Fruta Conquerors,1,2,,,,,,,RSSSF,rsssf:guyana2015:139,,
 2015-16-0047,2015/16,Genesis,,12,2015-11-08,,Monedderlust,Buxton United,0,1,,,,,,,RSSSF,rsssf:guyana2015:141,,
 2015-16-0048,2015/16,Genesis,,12,2015-11-08,,Alpha United,Georgetown FC,1,1,,,,,,,RSSSF,rsssf:guyana2015:142,,
-2015-16-0049,2015/16,Genesis,,13,2015-11-13,,Georgetown FC,Guyana Defence Force,0,3,,,,,,,RSSSF,rsssf:guyana2015:146,,
-2015-16-0050,2015/16,Genesis,,13,2015-11-13,,Monedderlust,Pele FC,3,1,,,,,,,RSSSF,rsssf:guyana2015:147,,
-2015-16-0051,2015/16,Genesis,,13,2015-11-13,,Buxton United,Alpha United,3,4,,,,,,,RSSSF,rsssf:guyana2015:148,,
+2015-16-0049,2015/16,Genesis,,13,,,Georgetown FC,Guyana Defence Force,0,3,,,,,,,RSSSF,rsssf:guyana2015:146,,data entre 13/11/2015 e 15/11/2015 (a página dá só o intervalo)
+2015-16-0050,2015/16,Genesis,,13,,,Monedderlust,Pele FC,3,1,,,,,,,RSSSF,rsssf:guyana2015:147,,data entre 13/11/2015 e 15/11/2015 (a página dá só o intervalo)
+2015-16-0051,2015/16,Genesis,,13,,,Buxton United,Alpha United,3,4,,,,,,,RSSSF,rsssf:guyana2015:148,,data entre 13/11/2015 e 15/11/2015 (a página dá só o intervalo)
 2015-16-0052,2015/16,Genesis,,13,2015-11-15,,Fruta Conquerors,Slingerz FC,3,3,,,,,,,RSSSF,rsssf:guyana2015:150,,
 2015-16-0053,2015/16,Genesis,,14,2015-11-21,,Monedderlust,Georgetown FC,0,1,,,,,,,RSSSF,rsssf:guyana2015:154,,
 2015-16-0054,2015/16,Genesis,,14,2015-11-21,,Fruta Conquerors,Buxton United,0,0,,,,,,,RSSSF,rsssf:guyana2015:155,,
@@ -635,7 +635,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0109,2015/16,Finale,,13,2016-05-08,,Georgetown FC,Fruta Conquerors,0,2,,,,,,,RSSSF,rsssf:guyana2015:324,,
 2015-16-0110,2015/16,Finale,,13,2016-05-08,,Guyana Defence Force,Monedderlust,4,2,,,,,,,RSSSF,rsssf:guyana2015:325,,
 2015-16-0111,2015/16,Finale,,13,2016-05-18,,Buxton United,Slingerz FC,1,3,,,,,,,RSSSF,rsssf:guyana2015:327,,
-2015-16-0112,2015/16,Finale,,13,2016-05-18,,Pele FC,Alpha United,0,3,,,awd,,,,RSSSF,rsssf:guyana2015:328,,"decidido fora de campo; awarded 0-3; abandoned at 0-2 in 27',"
+2015-16-0112,2015/16,Finale,,13,2016-05-18,,Pele FC,Alpha United,0,3,,,awd,,,,RSSSF,rsssf:guyana2015:328,,"decidido fora de campo; awarded 0-3; abandoned at 0-2 in 27', Pele walked off"
 2015-16-0113,2015/16,Finale,,14,2016-05-22,,Buxton United,Alpha United,0,3,,,,,,,RSSSF,rsssf:guyana2015:332,,
 2015-16-0114,2015/16,Finale,,14,2016-05-22,,Monedderlust,Slingerz FC,0,5,,,,,,,RSSSF,rsssf:guyana2015:333,,
 2015-16-0115,2015/16,Finale,,14,2016-06-04,,Georgetown FC,Guyana Defence Force,2,1,,,,,,,RSSSF,rsssf:guyana2015:335,,
@@ -776,7 +776,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0009,2019,Fase única,,2,2019-03-31,,Western Tigers (Guiana),Victoria Kings,2,2,,,,,,,RSSSF,rsssf:guyana2019:62,,
 2019-0010,2019,Fase única,,2,2019-03-31,,Den Amstel,Buxton United,1,0,,,,,,,RSSSF,rsssf:guyana2019:64,,
 2019-0011,2019,Fase única,,3,2019-04-05,,Den Amstel,Western Tigers (Guiana),0,3,,,,,,,RSSSF,rsssf:guyana2019:69,,
-2019-0012,2019,Fase única,,3,2019-04-05,,Guyana Defence Force,Victoria Kings,2,1,,,,,,,RSSSF,rsssf:guyana2019:71,,abandoned at 2-1 at half-time;
+2019-0012,2019,Fase única,,3,2019-04-05,,Guyana Defence Force,Victoria Kings,2,1,,,,,,,RSSSF,rsssf:guyana2019:71,,abandoned at 2-1 at half-time; Victoria Kings withdrew after discovering their dressing room had been ransacked and money stolen
 2019-0013,2019,Fase única,,3,2019-04-07,,Santos (Guiana),Buxton United,1,0,,,,,,,RSSSF,rsssf:guyana2019:75,,
 2019-0014,2019,Fase única,,3,2019-04-07,,Guyana Police Force,Milerock,1,1,,,,,,,RSSSF,rsssf:guyana2019:77,,
 2019-0015,2019,Fase única,,3,2019-04-24,,Fruta Conquerors,Ann's Grove United,10,0,,,,,,,RSSSF,rsssf:guyana2019:80,,

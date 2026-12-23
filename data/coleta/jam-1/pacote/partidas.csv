@@ -14,18 +14,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0004,1996/97,Semifinal,,,,,Tivoli Gardens,Arnett Gardens,1,3,,,,,,,RSSSF,rsssf:jam97:41,,ida e volta numa linha só; mando da volta presumido
 1996-97-0005,1996/97,Final,,,,,Montego Bay United,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam97:44,,ida e volta numa linha só
 1996-97-0006,1996/97,Final,,,,,Arnett Gardens,Montego Bay United,2,2,,,,,,,RSSSF,rsssf:jam97:44,,ida e volta numa linha só; mando da volta presumido
-1997-98-0001,1997/98,Primeira fase,,,1997-10-04,,Montego Bay United,Harbour View,1,1,,,,,,,RSSSF,rsssf:jam98:49,,
-1997-98-0002,1997/98,Primeira fase,,,1997-10-04,,Legend,Constant Spring,1,1,,,,,,,RSSSF,rsssf:jam98:50,,
-1997-98-0003,1997/98,Primeira fase,,,1997-10-04,,Black Stars,Waterhouse,1,0,,,,,,,RSSSF,rsssf:jam98:51,,
-1997-98-0004,1997/98,Primeira fase,,,1997-10-04,,Mile Gully,Brazil,1,0,,,,,,,RSSSF,rsssf:jam98:52,,
-1997-98-0005,1997/98,Primeira fase,,,1997-10-04,,Galaxy United,Wadadah,0,2,,,,,,,RSSSF,rsssf:jam98:53,,
-1997-98-0006,1997/98,Primeira fase,,,1997-10-04,,Hazard United,Olympic Gardens,1,1,,,,,,,RSSSF,rsssf:jam98:54,,
+1997-98-0001,1997/98,Primeira fase,,,,,Montego Bay United,Harbour View,1,1,,,,,,,RSSSF,rsssf:jam98:49,,data entre 04/10/1997 e 05/10/1997 (a página dá só o intervalo)
+1997-98-0002,1997/98,Primeira fase,,,,,Legend,Constant Spring,1,1,,,,,,,RSSSF,rsssf:jam98:50,,data entre 04/10/1997 e 05/10/1997 (a página dá só o intervalo)
+1997-98-0003,1997/98,Primeira fase,,,,,Black Stars,Waterhouse,1,0,,,,,,,RSSSF,rsssf:jam98:51,,data entre 04/10/1997 e 05/10/1997 (a página dá só o intervalo)
+1997-98-0004,1997/98,Primeira fase,,,,,Mile Gully,Brazil,1,0,,,,,,,RSSSF,rsssf:jam98:52,,data entre 04/10/1997 e 05/10/1997 (a página dá só o intervalo)
+1997-98-0005,1997/98,Primeira fase,,,,,Galaxy United,Wadadah,0,2,,,,,,,RSSSF,rsssf:jam98:53,,data entre 04/10/1997 e 05/10/1997 (a página dá só o intervalo)
+1997-98-0006,1997/98,Primeira fase,,,,,Hazard United,Olympic Gardens,1,1,,,,,,,RSSSF,rsssf:jam98:54,,data entre 04/10/1997 e 05/10/1997 (a página dá só o intervalo)
 1997-98-0007,1997/98,Primeira fase,,,1997-10-08,,Arnett Gardens,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam98:55,,
-1997-98-0008,1997/98,Primeira fase,,2,1997-10-11,,Tivoli Gardens,Montego Bay United,2,0,,,,,,,RSSSF,rsssf:jam98:58,,
-1997-98-0009,1997/98,Primeira fase,,2,1997-10-11,,Olympic Gardens,Black Stars,2,1,,,,,,,RSSSF,rsssf:jam98:59,,
-1997-98-0010,1997/98,Primeira fase,,2,1997-10-11,,Legend,Hazard United,2,0,,,,,,,RSSSF,rsssf:jam98:60,,
-1997-98-0011,1997/98,Primeira fase,,2,1997-10-11,,Constant Spring,Wadadah,2,1,,,,,,,RSSSF,rsssf:jam98:61,,
-1997-98-0012,1997/98,Primeira fase,,2,1997-10-11,,Arnett Gardens,Mile Gully,2,0,,,,,,,RSSSF,rsssf:jam98:62,,
+1997-98-0008,1997/98,Primeira fase,,2,,,Tivoli Gardens,Montego Bay United,2,0,,,,,,,RSSSF,rsssf:jam98:58,,data entre 11/10/1997 e 12/10/1997 (a página dá só o intervalo)
+1997-98-0009,1997/98,Primeira fase,,2,,,Olympic Gardens,Black Stars,2,1,,,,,,,RSSSF,rsssf:jam98:59,,data entre 11/10/1997 e 12/10/1997 (a página dá só o intervalo)
+1997-98-0010,1997/98,Primeira fase,,2,,,Legend,Hazard United,2,0,,,,,,,RSSSF,rsssf:jam98:60,,data entre 11/10/1997 e 12/10/1997 (a página dá só o intervalo)
+1997-98-0011,1997/98,Primeira fase,,2,,,Constant Spring,Wadadah,2,1,,,,,,,RSSSF,rsssf:jam98:61,,data entre 11/10/1997 e 12/10/1997 (a página dá só o intervalo)
+1997-98-0012,1997/98,Primeira fase,,2,,,Arnett Gardens,Mile Gully,2,0,,,,,,,RSSSF,rsssf:jam98:62,,data entre 11/10/1997 e 12/10/1997 (a página dá só o intervalo)
 1997-98-0013,1997/98,Primeira fase,,3,1997-10-15,,Arnett Gardens,Montego Bay United,3,0,,,,,,,RSSSF,rsssf:jam98:65,,
 1997-98-0014,1997/98,Primeira fase,,3,1997-10-15,,Waterhouse,Harbour View,2,0,,,,,,,RSSSF,rsssf:jam98:66,,
 1997-98-0015,1997/98,Primeira fase,,3,1997-10-15,,Black Stars,Legend,1,1,,,,,,,RSSSF,rsssf:jam98:67,,
@@ -33,19 +33,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0017,1997/98,Primeira fase,,3,1997-10-15,,Olympic Gardens,Tivoli Gardens,3,2,,,,,,,RSSSF,rsssf:jam98:69,,
 1997-98-0018,1997/98,Primeira fase,,3,1997-10-15,,Wadadah,Hazard United,1,0,,,,,,,RSSSF,rsssf:jam98:70,,
 1997-98-0019,1997/98,Primeira fase,,3,1997-10-15,,Galaxy United,Brazil,3,1,,,,,,,RSSSF,rsssf:jam98:71,,
-1997-98-0020,1997/98,Primeira fase,,4,1997-10-18,,Black Stars,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam98:74,,
-1997-98-0021,1997/98,Primeira fase,,5,1997-10-25,,Arnett Gardens,Brazil,4,0,,,,,,,RSSSF,rsssf:jam98:77,,
-1997-98-0022,1997/98,Primeira fase,,5,1997-10-25,,Hazard United,Galaxy United,2,0,,,,,,,RSSSF,rsssf:jam98:78,,
-1997-98-0023,1997/98,Primeira fase,,5,1997-10-25,,Constant Spring,Black Stars,1,0,,,,,,,RSSSF,rsssf:jam98:79,,
-1997-98-0024,1997/98,Primeira fase,,5,1997-10-25,,Harbour View,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam98:80,,
-1997-98-0025,1997/98,Primeira fase,,5,1997-10-25,,Montego Bay United,Mile Gully,1,1,,,,,,,RSSSF,rsssf:jam98:81,,
-1997-98-0026,1997/98,Primeira fase,,5,1997-10-25,,Wadadah,Olympic Gardens,1,1,,,,,,,RSSSF,rsssf:jam98:82,,
-1997-98-0027,1997/98,Primeira fase,,5,1997-10-25,,Waterhouse,Legend,1,0,,,,,,,RSSSF,rsssf:jam98:83,,
-1997-98-0028,1997/98,Primeira fase,,6,1997-11-01,,Waterhouse,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam98:86,,
-1997-98-0029,1997/98,Primeira fase,,6,1997-11-01,,Wadadah,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam98:87,,
-1997-98-0030,1997/98,Primeira fase,,6,1997-11-01,,Tivoli Gardens,Mile Gully,4,1,,,,,,,RSSSF,rsssf:jam98:88,,
-1997-98-0031,1997/98,Primeira fase,,6,1997-11-01,,Legend,Olympic Gardens,2,0,,,,,,,RSSSF,rsssf:jam98:89,,
-1997-98-0032,1997/98,Primeira fase,,6,1997-11-01,,Montego Bay United,Galaxy United,1,0,,,,,,,RSSSF,rsssf:jam98:90,,
+1997-98-0020,1997/98,Primeira fase,,4,,,Black Stars,Arnett Gardens,2,1,,,,,,,RSSSF,rsssf:jam98:74,,data entre 18/10/1997 e 19/10/1997 (a página dá só o intervalo)
+1997-98-0021,1997/98,Primeira fase,,5,,,Arnett Gardens,Brazil,4,0,,,,,,,RSSSF,rsssf:jam98:77,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0022,1997/98,Primeira fase,,5,,,Hazard United,Galaxy United,2,0,,,,,,,RSSSF,rsssf:jam98:78,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0023,1997/98,Primeira fase,,5,,,Constant Spring,Black Stars,1,0,,,,,,,RSSSF,rsssf:jam98:79,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0024,1997/98,Primeira fase,,5,,,Harbour View,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam98:80,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0025,1997/98,Primeira fase,,5,,,Montego Bay United,Mile Gully,1,1,,,,,,,RSSSF,rsssf:jam98:81,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0026,1997/98,Primeira fase,,5,,,Wadadah,Olympic Gardens,1,1,,,,,,,RSSSF,rsssf:jam98:82,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0027,1997/98,Primeira fase,,5,,,Waterhouse,Legend,1,0,,,,,,,RSSSF,rsssf:jam98:83,,data entre 25/10/1997 e 26/10/1997 (a página dá só o intervalo)
+1997-98-0028,1997/98,Primeira fase,,6,,,Waterhouse,Arnett Gardens,1,0,,,,,,,RSSSF,rsssf:jam98:86,,data entre 01/11/1997 e 02/11/1997 (a página dá só o intervalo)
+1997-98-0029,1997/98,Primeira fase,,6,,,Wadadah,Harbour View,1,0,,,,,,,RSSSF,rsssf:jam98:87,,data entre 01/11/1997 e 02/11/1997 (a página dá só o intervalo)
+1997-98-0030,1997/98,Primeira fase,,6,,,Tivoli Gardens,Mile Gully,4,1,,,,,,,RSSSF,rsssf:jam98:88,,data entre 01/11/1997 e 02/11/1997 (a página dá só o intervalo)
+1997-98-0031,1997/98,Primeira fase,,6,,,Legend,Olympic Gardens,2,0,,,,,,,RSSSF,rsssf:jam98:89,,data entre 01/11/1997 e 02/11/1997 (a página dá só o intervalo)
+1997-98-0032,1997/98,Primeira fase,,6,,,Montego Bay United,Galaxy United,1,0,,,,,,,RSSSF,rsssf:jam98:90,,data entre 01/11/1997 e 02/11/1997 (a página dá só o intervalo)
 1997-98-0033,1997/98,Primeira fase,,7,1997-11-12,,Constant Spring,Harbour View,0,1,,,,,,,RSSSF,rsssf:jam98:93,,
 1997-98-0034,1997/98,Primeira fase,,7,1997-11-12,,Mile Gully,Waterhouse,1,1,,,,,,,RSSSF,rsssf:jam98:94,,
 1997-98-0035,1997/98,Primeira fase,,7,1997-11-12,,Wadadah,Legend,0,0,,,,,,,RSSSF,rsssf:jam98:96,,
@@ -56,27 +56,27 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0040,1997/98,Primeira fase,,8,1997-11-19,,Waterhouse,Wadadah,3,0,,,,,,,RSSSF,rsssf:jam98:106,,
 1997-98-0041,1997/98,Primeira fase,,8,1997-11-19,,Black Stars,Galaxy United,1,0,,,,,,,RSSSF,rsssf:jam98:107,,
 1997-98-0042,1997/98,Primeira fase,,8,1997-11-19,,Hazard United,Mile Gully,1,2,,,,,,,RSSSF,rsssf:jam98:108,,
-1997-98-0043,1997/98,Primeira fase,,9,1997-11-22,,Waterhouse,Olympic Gardens,5,1,,,,,,,RSSSF,rsssf:jam98:111,,
-1997-98-0044,1997/98,Primeira fase,,9,1997-11-22,,Montego Bay United,Constant Spring,2,1,,,,,,,RSSSF,rsssf:jam98:112,,
-1997-98-0045,1997/98,Primeira fase,,9,1997-11-22,,Galaxy United,Arnett Gardens,1,4,,,,,,,RSSSF,rsssf:jam98:113,,
-1997-98-0046,1997/98,Primeira fase,,9,1997-11-22,,Wadadah,Brazil,4,0,,,,,,,RSSSF,rsssf:jam98:114,,
-1997-98-0047,1997/98,Primeira fase,,9,1997-11-22,,Tivoli Gardens,Hazard United,1,0,,,,,,,RSSSF,rsssf:jam98:115,,
-1997-98-0048,1997/98,Primeira fase,,9,1997-11-22,,Legend,Mile Gully,1,0,,,,,,,RSSSF,rsssf:jam98:116,,
+1997-98-0043,1997/98,Primeira fase,,9,,,Waterhouse,Olympic Gardens,5,1,,,,,,,RSSSF,rsssf:jam98:111,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0044,1997/98,Primeira fase,,9,,,Montego Bay United,Constant Spring,2,1,,,,,,,RSSSF,rsssf:jam98:112,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0045,1997/98,Primeira fase,,9,,,Galaxy United,Arnett Gardens,1,4,,,,,,,RSSSF,rsssf:jam98:113,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0046,1997/98,Primeira fase,,9,,,Wadadah,Brazil,4,0,,,,,,,RSSSF,rsssf:jam98:114,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0047,1997/98,Primeira fase,,9,,,Tivoli Gardens,Hazard United,1,0,,,,,,,RSSSF,rsssf:jam98:115,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
+1997-98-0048,1997/98,Primeira fase,,9,,,Legend,Mile Gully,1,0,,,,,,,RSSSF,rsssf:jam98:116,,data entre 22/11/1997 e 23/11/1997 (a página dá só o intervalo)
 1997-98-0049,1997/98,Primeira fase,,9,1997-11-26,,Waterhouse,Legend,0,0,,,,,,,RSSSF,rsssf:jam98:120,,
-1997-98-0050,1997/98,Primeira fase,,10,1997-11-29,,Constant Spring,Brazil,3,0,,,,,,,RSSSF,rsssf:jam98:123,,
-1997-98-0051,1997/98,Primeira fase,,10,1997-11-29,,Hazard United,Montego Bay United,1,2,,,,,,,RSSSF,rsssf:jam98:124,,
-1997-98-0052,1997/98,Primeira fase,,10,1997-11-29,,Tivoli Gardens,Black Stars,1,1,,,,,,,RSSSF,rsssf:jam98:125,,
-1997-98-0053,1997/98,Primeira fase,,10,1997-11-29,,Arnett Gardens,Legend,3,0,,,,,,,RSSSF,rsssf:jam98:126,,
-1997-98-0054,1997/98,Primeira fase,,10,1997-11-29,,Wadadah,Mile Gully,4,2,,,,,,,RSSSF,rsssf:jam98:127,,
+1997-98-0050,1997/98,Primeira fase,,10,,,Constant Spring,Brazil,3,0,,,,,,,RSSSF,rsssf:jam98:123,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0051,1997/98,Primeira fase,,10,,,Hazard United,Montego Bay United,1,2,,,,,,,RSSSF,rsssf:jam98:124,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0052,1997/98,Primeira fase,,10,,,Tivoli Gardens,Black Stars,1,1,,,,,,,RSSSF,rsssf:jam98:125,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0053,1997/98,Primeira fase,,10,,,Arnett Gardens,Legend,3,0,,,,,,,RSSSF,rsssf:jam98:126,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
+1997-98-0054,1997/98,Primeira fase,,10,,,Wadadah,Mile Gully,4,2,,,,,,,RSSSF,rsssf:jam98:127,,data entre 29/11/1997 e 30/11/1997 (a página dá só o intervalo)
 1997-98-0055,1997/98,Primeira fase,,10,1997-12-03,,Olympic Gardens,Harbour View,2,0,,,,,,,RSSSF,rsssf:jam98:128,,
 1997-98-0056,1997/98,Primeira fase,,10,1997-12-03,,Galaxy United,Waterhouse,2,2,,,,,,,RSSSF,rsssf:jam98:129,,
-1997-98-0057,1997/98,Primeira fase,,11,1997-12-06,,Montego Bay United,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam98:132,,
-1997-98-0058,1997/98,Primeira fase,,11,1997-12-06,,Arnett Gardens,Olympic Gardens,2,0,,,,,,,RSSSF,rsssf:jam98:133,,
-1997-98-0059,1997/98,Primeira fase,,11,1997-12-06,,Galaxy United,Constant Spring,3,1,,,,,,,RSSSF,rsssf:jam98:134,,
-1997-98-0060,1997/98,Primeira fase,,11,1997-12-06,,Tivoli Gardens,Wadadah,2,1,,,,,,,RSSSF,rsssf:jam98:135,,
-1997-98-0061,1997/98,Primeira fase,,11,1997-12-06,,Mile Gully,Black Stars,0,3,,,,,,,RSSSF,rsssf:jam98:136,,
-1997-98-0062,1997/98,Primeira fase,,11,1997-12-06,,Harbour View,Legend,3,1,,,,,,,RSSSF,rsssf:jam98:137,,
-1997-98-0063,1997/98,Primeira fase,,11,1997-12-06,,Brazil,Hazard United,0,2,,,,,,,RSSSF,rsssf:jam98:138,,
+1997-98-0057,1997/98,Primeira fase,,11,,,Montego Bay United,Waterhouse,0,1,,,,,,,RSSSF,rsssf:jam98:132,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
+1997-98-0058,1997/98,Primeira fase,,11,,,Arnett Gardens,Olympic Gardens,2,0,,,,,,,RSSSF,rsssf:jam98:133,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
+1997-98-0059,1997/98,Primeira fase,,11,,,Galaxy United,Constant Spring,3,1,,,,,,,RSSSF,rsssf:jam98:134,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
+1997-98-0060,1997/98,Primeira fase,,11,,,Tivoli Gardens,Wadadah,2,1,,,,,,,RSSSF,rsssf:jam98:135,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
+1997-98-0061,1997/98,Primeira fase,,11,,,Mile Gully,Black Stars,0,3,,,,,,,RSSSF,rsssf:jam98:136,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
+1997-98-0062,1997/98,Primeira fase,,11,,,Harbour View,Legend,3,1,,,,,,,RSSSF,rsssf:jam98:137,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
+1997-98-0063,1997/98,Primeira fase,,11,,,Brazil,Hazard United,0,2,,,,,,,RSSSF,rsssf:jam98:138,,data entre 06/12/1997 e 07/12/1997 (a página dá só o intervalo)
 1997-98-0064,1997/98,Primeira fase,,12,1997-12-14,,Arnett Gardens,Harbour View,0,0,,,,,,,RSSSF,rsssf:jam98:141,,
 1997-98-0065,1997/98,Primeira fase,,12,1997-12-14,,Hazard United,Waterhouse,2,1,,,,,,,RSSSF,rsssf:jam98:142,,
 1997-98-0066,1997/98,Primeira fase,,12,1997-12-14,,Wadadah,Black Stars,2,2,,,,,,,RSSSF,rsssf:jam98:143,,
@@ -118,12 +118,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0102,1997/98,Primeira fase,,19,1998-02-08,,Black Stars,Brazil,2,0,,,,,,,RSSSF,rsssf:jam98:200,,
 1997-98-0103,1997/98,Primeira fase,,19,1998-02-08,,Constant Spring,Hazard United,1,0,,,,,,,RSSSF,rsssf:jam98:201,,
 1997-98-0104,1997/98,Primeira fase,,19,1998-02-08,,Mile Gully,Tivoli Gardens,3,2,,,,,,,RSSSF,rsssf:jam98:202,,
-1997-98-0105,1997/98,Primeira fase,,20,1998-02-14,,Constant Spring,Harbour View,1,1,,,,,,,RSSSF,rsssf:jam98:205,,
-1997-98-0106,1997/98,Primeira fase,,20,1998-02-14,,Waterhouse,Mile Gully,1,0,,,,,,,RSSSF,rsssf:jam98:206,,
-1997-98-0107,1997/98,Primeira fase,,20,1998-02-14,,Arnett Gardens,Hazard United,1,2,,,,,,,RSSSF,rsssf:jam98:207,,
-1997-98-0108,1997/98,Primeira fase,,20,1998-02-14,,Tivoli Gardens,Black Stars,2,2,,,,,,,RSSSF,rsssf:jam98:208,,
-1997-98-0109,1997/98,Primeira fase,,20,1998-02-14,,Wadadah,Legend,2,3,,,,,,,RSSSF,rsssf:jam98:209,,
-1997-98-0110,1997/98,Primeira fase,,20,1998-02-14,,Olympic Gardens,Brazil,5,1,,,,,,,RSSSF,rsssf:jam98:210,,
+1997-98-0105,1997/98,Primeira fase,,20,,,Constant Spring,Harbour View,1,1,,,,,,,RSSSF,rsssf:jam98:205,,data entre 14/02/1998 e 15/02/1998 (a página dá só o intervalo)
+1997-98-0106,1997/98,Primeira fase,,20,,,Waterhouse,Mile Gully,1,0,,,,,,,RSSSF,rsssf:jam98:206,,data entre 14/02/1998 e 15/02/1998 (a página dá só o intervalo)
+1997-98-0107,1997/98,Primeira fase,,20,,,Arnett Gardens,Hazard United,1,2,,,,,,,RSSSF,rsssf:jam98:207,,data entre 14/02/1998 e 15/02/1998 (a página dá só o intervalo)
+1997-98-0108,1997/98,Primeira fase,,20,,,Tivoli Gardens,Black Stars,2,2,,,,,,,RSSSF,rsssf:jam98:208,,data entre 14/02/1998 e 15/02/1998 (a página dá só o intervalo)
+1997-98-0109,1997/98,Primeira fase,,20,,,Wadadah,Legend,2,3,,,,,,,RSSSF,rsssf:jam98:209,,data entre 14/02/1998 e 15/02/1998 (a página dá só o intervalo)
+1997-98-0110,1997/98,Primeira fase,,20,,,Olympic Gardens,Brazil,5,1,,,,,,,RSSSF,rsssf:jam98:210,,data entre 14/02/1998 e 15/02/1998 (a página dá só o intervalo)
 1997-98-0111,1997/98,Primeira fase,,21,,,Arnett Gardens,Constant Spring,3,0,,,,,,,RSSSF,rsssf:jam98:214,,
 1997-98-0112,1997/98,Primeira fase,,21,,,Tivoli Gardens,Legend,1,0,,,,,,,RSSSF,rsssf:jam98:215,,
 1997-98-0113,1997/98,Primeira fase,,21,,,Olympic Gardens,Montego Bay United,1,0,,,,,,,RSSSF,rsssf:jam98:216,,
@@ -153,8 +153,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0137,1997/98,Primeira fase,,24,,,Montego Bay United,Brazil,5,1,,,,,,,RSSSF,rsssf:jam98:251,,
 1997-98-0138,1997/98,Primeira fase,,24,,,Waterhouse,Hazard United,1,1,,,,,,,RSSSF,rsssf:jam98:252,,
 1997-98-0139,1997/98,Primeira fase,,24,,,Mile Gully,Olympic Gardens,4,2,,,,,,,RSSSF,rsssf:jam98:253,,
-1997-98-0140,1997/98,Primeira fase,,24,1998-04-04,,Legend,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam98:257,,
-1997-98-0141,1997/98,Primeira fase,,24,1998-04-04,,Arnett Gardens,Wadadah,7,2,,,,,,,RSSSF,rsssf:jam98:259,,
+1997-98-0140,1997/98,Primeira fase,,24,,,Legend,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam98:257,,data entre 04/04/1998 e 05/04/1998 (a página dá só o intervalo)
+1997-98-0141,1997/98,Primeira fase,,24,,,Arnett Gardens,Wadadah,7,2,,,,,,,RSSSF,rsssf:jam98:259,,data entre 04/04/1998 e 05/04/1998 (a página dá só o intervalo)
 1997-98-0142,1997/98,Primeira fase,,26,,,Montego Bay United,Brazil,5,1,,,,,,,RSSSF,rsssf:jam98:265,,
 1997-98-0143,1997/98,Desempate - final de turno,,,,,Arnett Gardens,Waterhouse,,,,,abd,,,,RSSSF,rsssf:jam98:159,,abandonado ou suspenso; não vale na tabela; abandoned at 0-2 in 55'
 1997-98-0144,1997/98,Semifinal,,,1998-04-15,,Montego Bay United,Arnett Gardens,1,0,4,3,,,,,RSSSF,rsssf:jam98:37,,Seba 4-3 on pen; ida e volta numa linha só
@@ -204,7 +204,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0039,1998/99,Primeira fase,,7,1998-11-15,,Harbour View,Wadadah,3,0,,,,,,,RSSSF,rsssf:jam99:91,,
 1998-99-0040,1998/99,Primeira fase,,7,1998-11-15,,Tivoli Gardens,Legend,3,1,,,,,,,RSSSF,rsssf:jam99:92,,
 1998-99-0041,1998/99,Primeira fase,,7,1998-11-15,,Waterhouse,Constant Spring,3,1,,,,,,,RSSSF,rsssf:jam99:93,,
-1998-99-0042,1998/99,Primeira fase,,7,1998-11-25,,White Horses,Hazard United,,,,,wo,,,,RSSSF,rsssf:jam99:95,,W.O.: vitória do Hazard United (a tabela conta a vitória sem gols); won by White Horses but awarded to Hazard
+1998-99-0042,1998/99,Primeira fase,,7,1998-11-25,,White Horses,Hazard United,,,,,wo,,,,RSSSF,rsssf:jam99:95,,W.O.: vitória do Hazard United (a tabela conta a vitória sem gols); won by White Horses but awarded to Hazard due to ineligible player White Horses
 1998-99-0043,1998/99,Primeira fase,,8,1998-11-22,,Wadadah,Jamaica Defence Force,2,0,,,,,,,RSSSF,rsssf:jam99:99,,
 1998-99-0044,1998/99,Primeira fase,,8,1998-11-22,,Arnett Gardens,Harbour View,3,1,,,,,,,RSSSF,rsssf:jam99:100,,
 1998-99-0045,1998/99,Primeira fase,,8,1998-11-22,,White Horses,Montego Bay United,0,0,,,,,,,RSSSF,rsssf:jam99:101,,
@@ -442,11 +442,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0017,2000/01,Primeira fase,,4,2000-10-15,,Waterhouse,Wadadah,1,0,,,,,,,RSSSF,rsssf:jam01:79,,
 2000-01-0018,2000/01,Primeira fase,,4,2000-10-15,,Harbour View,Tivoli Gardens,0,0,,,,,,,RSSSF,rsssf:jam01:81,,
 2000-01-0019,2000/01,Primeira fase,,4,2000-10-15,,Arnett Gardens,Montego Bay United,2,1,,,,,,,RSSSF,rsssf:jam01:82,,
-2000-01-0020,2000/01,Primeira fase,,5,2000-10-18,,Reno,Olympic Gardens,5,3,,,,,,,RSSSF,rsssf:jam01:85,,
-2000-01-0021,2000/01,Primeira fase,,5,2000-10-18,,Tivoli Gardens,Montego Bay United,3,0,,,,,,,RSSSF,rsssf:jam01:86,,
-2000-01-0022,2000/01,Primeira fase,,5,2000-10-18,,Hazard United,Wadadah,0,0,,,,,,,RSSSF,rsssf:jam01:87,,
-2000-01-0023,2000/01,Primeira fase,,5,2000-10-18,,Constant Spring,Harbour View,3,1,,,,,,,RSSSF,rsssf:jam01:88,,
-2000-01-0024,2000/01,Primeira fase,,5,2000-10-18,,Waterhouse,Arnett Gardens,0,0,,,,,,,RSSSF,rsssf:jam01:89,,
+2000-01-0020,2000/01,Primeira fase,,5,,,Reno,Olympic Gardens,5,3,,,,,,,RSSSF,rsssf:jam01:85,,data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)
+2000-01-0021,2000/01,Primeira fase,,5,,,Tivoli Gardens,Montego Bay United,3,0,,,,,,,RSSSF,rsssf:jam01:86,,data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)
+2000-01-0022,2000/01,Primeira fase,,5,,,Hazard United,Wadadah,0,0,,,,,,,RSSSF,rsssf:jam01:87,,data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)
+2000-01-0023,2000/01,Primeira fase,,5,,,Constant Spring,Harbour View,3,1,,,,,,,RSSSF,rsssf:jam01:88,,data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)
+2000-01-0024,2000/01,Primeira fase,,5,,,Waterhouse,Arnett Gardens,0,0,,,,,,,RSSSF,rsssf:jam01:89,,data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)
 2000-01-0025,2000/01,Primeira fase,,6,2000-10-22,,Tivoli Gardens,Reno,2,2,,,,,,,RSSSF,rsssf:jam01:92,,
 2000-01-0026,2000/01,Primeira fase,,6,2000-10-22,,Waterhouse,Hazard United,0,2,,,,,,,RSSSF,rsssf:jam01:93,,
 2000-01-0027,2000/01,Primeira fase,,6,2000-10-22,,Arnett Gardens,Harbour View,1,4,,,,,,,RSSSF,rsssf:jam01:94,,
@@ -640,10 +640,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0069,2001/02,Primeira fase,,14,,,Arnett Gardens,Waterhouse,0,0,,,,,,,RSSSF,rsssf:jam02:155,,
 2001-02-0070,2001/02,Primeira fase,,14,,,Tivoli Gardens,Duhaney Park,5,0,,,,,,,RSSSF,rsssf:jam02:156,,
 2001-02-0071,2001/02,Primeira fase,,14,,,Wadadah,Reno,2,1,,,,,,,RSSSF,rsssf:jam02:157,,
-2001-02-0072,2001/02,Primeira fase,,15,2002-02-09,,Tivoli Gardens,Waterhouse,3,1,,,,,,,RSSSF,rsssf:jam02:161,,
-2001-02-0073,2001/02,Primeira fase,,15,2002-02-09,,Village United,Reno,1,0,,,,,,,RSSSF,rsssf:jam02:162,,also reported 2-1
-2001-02-0074,2001/02,Primeira fase,,15,2002-02-09,,Arnett Gardens,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam02:163,,
-2001-02-0075,2001/02,Primeira fase,,15,2002-02-09,,Constant Spring,Duhaney Park,2,1,,,,,,,RSSSF,rsssf:jam02:164,,
+2001-02-0072,2001/02,Primeira fase,,15,,,Tivoli Gardens,Waterhouse,3,1,,,,,,,RSSSF,rsssf:jam02:161,,data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
+2001-02-0073,2001/02,Primeira fase,,15,,,Village United,Reno,1,0,,,,,,,RSSSF,rsssf:jam02:162,,also reported 2-1; data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
+2001-02-0074,2001/02,Primeira fase,,15,,,Arnett Gardens,Portmore United,1,1,,,,,,,RSSSF,rsssf:jam02:163,,data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
+2001-02-0075,2001/02,Primeira fase,,15,,,Constant Spring,Duhaney Park,2,1,,,,,,,RSSSF,rsssf:jam02:164,,data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
 2001-02-0076,2001/02,Primeira fase,,15,,,Harbour View,Wadadah,1,0,,,,,,,RSSSF,rsssf:jam02:166,,
 2001-02-0077,2001/02,Primeira fase,,16,2002-02-17,,Portmore United,Constant Spring,1,2,,,,,,,RSSSF,rsssf:jam02:169,,
 2001-02-0078,2001/02,Primeira fase,,16,2002-02-17,,Reno,Tivoli Gardens,0,1,,,,,,,RSSSF,rsssf:jam02:170,,
@@ -5278,7 +5278,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0172,2024/25,Primeira fase,,23,2025-02-20,,Humble Lion,Waterhouse,2,1,,,,,,,RSSSF,rsssf:jam2025:323,,
 2024-25-0173,2024/25,Primeira fase,,23,2025-02-20,,Cavalier,Harbour View,0,1,,,,,,,RSSSF,rsssf:jam2025:324,,
 2024-25-0174,2024/25,Primeira fase,,23,2025-02-20,,Montego Bay United,Racing United,0,0,,,,,,,RSSSF,rsssf:jam2025:325,,
-2024-25-0175,2024/25,Primeira fase,,23,2025-02-20,,Arnett Gardens,Portmore United,0,3,,,awd,,,,RSSSF,rsssf:jam2025:326,,"decidido fora de campo; awarded 0-3; originally 0-0,"
+2024-25-0175,2024/25,Primeira fase,,23,2025-02-20,,Arnett Gardens,Portmore United,0,3,,,awd,,,,RSSSF,rsssf:jam2025:326,,"decidido fora de campo; awarded 0-3; originally 0-0, Arnett used suspended player"
 2024-25-0176,2024/25,Primeira fase,,24,2025-02-23,,Chapelton Maroons,Cavalier,1,2,,,,,,,RSSSF,rsssf:jam2025:330,,
 2024-25-0177,2024/25,Primeira fase,,24,2025-02-23,,Racing United,Molynes United,3,2,,,,,,,RSSSF,rsssf:jam2025:331,,
 2024-25-0178,2024/25,Primeira fase,,24,2025-02-23,,Dunbeholden,Humble Lion,3,2,,,,,,,RSSSF,rsssf:jam2025:332,,

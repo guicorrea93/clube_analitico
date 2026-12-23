@@ -1,34 +1,40 @@
 clube,regiao,cidade,pais,nomes_fonte
 Artemisa,Artemisa,Artemisa,CUB,ogol:Artemisa:2019-2025|rsssf:Artemisa:2013-2025
-Azucareros (Cuba),Villa Clara,Santa Clara,CUB,rsssf:Azucareros:1966-2004
+Azucareros (2004),Villa Clara,Santa Clara,CUB,rsssf:Azucareros:2004
+Azucareros (Cuba),Villa Clara,Santa Clara,CUB,rsssf:Azucareros:1966-1970
 CD Centro Gallego,La Habana,La Habana,CUB,rsssf:Deportivo Centro Gallego:1932
-CD Hatüey,La Habana,La Habana,CUB,wikipedia:CD Hatüey:1913
-CD Hispano-América,La Habana,La Habana,CUB,rsssf:Hispano-América:1917
+CD Hatüey,La Habana,La Habana,CUB,rsssf:SC Hatüey:1912
+CD Hispano-América,La Habana,La Habana,CUB,rsssf:CD Hispano-América:1912|rsssf:Hispano-América:1917
 Camagüey,Camagüey,Camagüey,CUB,ogol:FC Camaguey:2014-2025|rsssf:Camaguey:1997-2006|rsssf:CamagÜey:2005|rsssf:Camagüey:1966-2025
 Casino Español,La Habana,La Habana,CUB,rsssf:Casino Español (La Habana):1956
 Centrales,,,CUB,rsssf:Centrales:1967-1969
 Cerro (Cuba),La Habana,La Habana,CUB,wikipedia:Cerro (Cuba):1960
 Ciego de Ávila,Ciego de Ávila,Ciego de Ávila,CUB,ogol:FC Ciego de Ávila:2014-2025|rsssf:Ciego Avila:1980|rsssf:Ciego de A:2001|rsssf:Ciego de Avila:1999-2003|rsssf:Ciego de Àvila:2004|rsssf:Ciego de Ávila:2000-2025
 Cienfuegos,Cienfuegos,Cienfuegos,CUB,ogol:FC Cienfuegos:2014-2025|rsssf:Cienfuegos:1980-2025
+Deportivo España (Cuba),La Habana,La Habana,CUB,rsssf:España:1948
 Deportivo Español (Cuba),Santiago de Cuba,Santiago de Cuba,CUB,rsssf:Deportivo Español:1930
 Deportivo Minas,,,CUB,rsssf:Deportivo Minas:1956
 Deportivo Mordazo,La Habana,La Habana,CUB,wikipedia:Deportivo Mordazo:1958-1961
 Deportivo Puentes Grandes,La Habana,La Habana,CUB,wikipedia:Deportivo Puentes Grandes:1942-1943
 Deportivo San Francisco,La Habana,La Habana,CUB,wikipedia:Deportivo San Francisco:1951-1957
 Diablos Rojos (Santiago de Cuba),Santiago de Cuba,Santiago de Cuba,CUB,rsssf:Diablos Rojos (Santiago de Cuba):1956
+Euskeria SC,La Habana,La Habana,CUB,rsssf:Euskeria SC:1912
 FAR,La Habana,La Habana,CUB,wikipedia:FAR:1986-1989
 Fortuna SC,La Habana,La Habana,CUB,rsssf:Fortuna:1917-1927
 Granjeros,Camagüey,Camagüey,CUB,rsssf:Granjeros:1966-1970
 Granma,Granma,Bayamo,CUB,ogol:CF Granma:2018-2025|rsssf:Granma:1980-2025
 Guantánamo,Guantánamo,Guantánamo,CUB,ogol:FC Guantánamo:2014-2025|rsssf:Guantanamo:2000-2007|rsssf:Guantanámo:2006|rsssf:Guantánamo:1980-2025
+Habana (seleção provincial),La Habana,La Habana,CUB,rsssf:Habana:1966-1970
 Henequeneros,Matanzas,Matanzas,CUB,rsssf:Henequeneros:1966
 Holguín,Holguín,Holguín,CUB,ogol:FC Holguín:2014-2025|rsssf:Holguin:1997-2007|rsssf:Holguín:1980-2025
-Industriales,La Habana,La Habana,CUB,rsssf:Industriales:1966-2009
+Industriales,La Habana,La Habana,CUB,rsssf:Industriales:1966-1970
+Industriales (1999),La Habana,La Habana,CUB,rsssf:Industriales:1999-2009
 Isla de la Juventud,Isla de la Juventud,Nueva Gerona,CUB,ogol:FC Isla de La Juventud:2018-2025|rsssf:Isla:2000|rsssf:Isla Juventud:1999-2003|rsssf:Isla de Juventud:2003|rsssf:Isla de La Juventud:2001-2009|rsssf:Isla de la Juv:1999-2001|rsssf:Isla de la Juventud:1999-2025
 Juventud Asturiana,La Habana,La Habana,CUB,rsssf:Juventud Asturiana:1927-1930
 Juventud Católica de Placetas,Villa Clara,Placetas,CUB,rsssf:Juventud Católica de Placetas:1956
+Juventud Social Ceiba,La Habana,,CUB,rsssf:Juventud Social Ceiba:1949
 La Habana,La Habana,La Habana,CUB,ogol:Ciudad de La Habana:2014|ogol:FC La Habana:2018-2025|rsssf:Cd Habana:1980|rsssf:Ciudad:1997-1999|rsssf:Ciudad Habana:2006|rsssf:Ciudad LH:2002|rsssf:Ciudad La Hab:2001|rsssf:Ciudad La Habana:1999-2003|rsssf:Ciudad de La Habana:1998-2012|rsssf:Ciudad de la Habana:1998-2007|rsssf:La Habana:2013-2025
-La Habana FC,La Habana,La Habana,CUB,rsssf:Habana:1966-1970
+La Habana FC,La Habana,La Habana,CUB,wikipedia:La Habana FC:1916
 Las Tunas,Las Tunas,Las Tunas,CUB,ogol:FC Las Tunas:2014-2025|rsssf:Las Tunas:1980-2025
 Las Villas,,,CUB,rsssf:Las Villas:1966-1970
 Matanzas,Matanzas,Matanzas,CUB,ogol:FC Matanzas:2019-2025|rsssf:Matanzas:1966-2025
@@ -42,8 +48,9 @@ Pinar del Río,Pinar del Río,Pinar del Río,CUB,ogol:FC Pinar del Río:2014-202
 Provincia de La Habana,La Habana,,CUB,rsssf:Habana:2006-2007|rsssf:La Habana:1980-2010|rsssf:Prov. La Habana:2000|rsssf:Provincia:1999-2001|rsssf:Provincia LH:2001-2003|rsssf:Provincia La Habana:2003-2004|rsssf:Provincia de La Habana:2001
 Racing (Cuba),La Habana,La Habana,CUB,rsssf:Racing:1917
 Real Iberia,La Habana,La Habana,CUB,rsssf:Iberia:1917-1932
-Rovers AC,La Habana,La Habana,CUB,wikipedia:Rovers AC:1912-1914
+Rovers AC,La Habana,La Habana,CUB,rsssf:Rovers AC:1912
 Sancti Spíritus,Sancti Spíritus,Sancti Spíritus,CUB,ogol:FC Sancti Spíritus:2014-2025|rsssf:S. Spíritus:1980|rsssf:Sancti Sp:2001|rsssf:Sancti Spiritus:1999-2002|rsssf:Sancti Spirítus:2001|rsssf:Sancti Spíritus:1999-2025|rsssf:Santi Spíritus:2006
 Santiago de Cuba,Santiago de Cuba,Santiago de Cuba,CUB,ogol:Santiago de Cuba:2018-2025|rsssf:Santiago:1980-2002|rsssf:Santiago de C:2002|rsssf:Santiago de Cba:1999|rsssf:Santiago de Cuba:1998-2025
+Universidad de La Habana,La Habana,La Habana,CUB,rsssf:Universidad:1948
 Vegueros,Pinar del Río,Pinar del Río,CUB,rsssf:Vegueros:1966
 Villa Clara,Villa Clara,Santa Clara,CUB,ogol:Villa Clara:2014-2025|rsssf:Villa Clara:1980-2025|rsssf:Villa Vlara:2001

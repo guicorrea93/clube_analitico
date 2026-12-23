@@ -27,6 +27,9 @@ def publico(texto: str) -> int | None:
 
 def eh_autores(texto: str) -> bool:
     # notas da página numa linha própria ("[NB: home/away not sure]", "[date?]", "[dates unknown]"; RC5-070): não são os autores
+    # Cuba 1999/00: subtítulo da rodada entre colchetes ("[Grupo C vs Grupo D]"), logo abaixo de um jogo (CUB1-019)
+    if re.match(r"^\s*\[?\s*(Grupo|Group)\s+\w+\s+vs\.?\s+(Grupo|Group)\s+\w+\s*\]?\s*$", texto, re.I):
+        return False
     return (not re.match(r"^\s*\[?\s*(ref\.?\b|referee\b|árbitro\b|NB:|dates?\s*(\?|unknown))", texto, re.I)
             and not re.search(r"tickets|attendance|qualified|best losers|replay|withdrew|played later", texto, re.I))
 

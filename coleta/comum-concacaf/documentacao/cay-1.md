@@ -43,7 +43,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 19.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2018/19.
 - **Edições sem tabela para conferir** (35): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1983/84, 1984/85, 1985/86, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2011/12, 2022, 2022/23, 2024/25.
-- **Edições com menos jogos que o esperado:** 2009/10 (85 de 84), 2015/16 (85 de 84), 2023/24 (57 de 56).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2009/10 (85 de 84), 2015/16 (85 de 84), 2023/24 (57 de 56).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -51,12 +52,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1970s | 10 | 542 | 86% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 9 | 320 | 93% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 451 | 87% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 656 | 88% | 0% | 61% | 0% | 0% | 0% | 19% | 0.0 |
+| 1970s | 10 | 542 | 67% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 9 | 320 | 92% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 451 | 80% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 656 | 69% | 0% | 61% | 0% | 0% | 0% | 19% | 0.0 |
 | 2010s | 10 | 753 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 352 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 352 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
 
@@ -267,7 +268,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Elite SC | 345 FC |
 | 2025/26 | Elite SC | Academy SC |
 
-**Rebaixados marcados na classificação:** 35 em 26 edições (só onde a tabela publicada marca a queda); quem mais caiu: East End United (5), Roma United (5), Future SC (4), Sunset FC (3), Naya Sporting (2).
+**Rebaixados marcados na classificação:** 33 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: East End United (5), Roma United (5), Sunset FC (3), Future SC (3), Naya Sporting (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

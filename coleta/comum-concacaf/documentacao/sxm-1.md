@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 344 (323 com placar); **gols:** 1591; **gols com autor:** 1 (0%); **cartões:** 0.
 - **Clubes:** 24; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 14 edições; **tabelas publicadas guardadas para conferência:** 97 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** fb33efef.
 - **Observação da competição:** Liga do lado holandês de São Martinho (S.M.S.A., depois SXMFF) de 1975/76 a 2025/26, uma edição por título da lista de campeões da RSSSF (14 títulos; 2002 e 2005 com "(?)"), mais a SMSF League de 2001, disputada, com o campeão desconhecido. Muitos anos sem campeão conhecido (1977 a 2000, 2003-04, 2008-10) ou sem liga (2011 a 2014, 2017/18 e 2019/20) ficam de fora. Até 2015 quase só o campeão; de 2016/17 em diante os jogos das páginas da RSSSF (2018/19 e 2022/23 com parte dos jogos, 2025/26 só com as tabelas). Copas e os torneios da ilha inteira (Division Excellence, SXM Elite) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -40,6 +40,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (10): 1975/76, 2001, 2002, 2005, 2005/06, 2006/07, 2015, 2018/19, 2022/23, 2025/26.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 
@@ -244,7 +245,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2001 sem campeão ("not known"; a página tem só os 7 participantes); 2002, 2005, 2005/06, 2006/07 e 2015 só com o campeão (2005/06 também com o vice NAGICO, da final sem placar); 2025/26 só com as tabelas; 1975/76 (3 jogos e tabelas só com os pontos), 2018/19 (parte da fase regular, muitos jogos só com o vencedor) e 2022/23 (rodadas 1 a 9) com parte dos jogos. Fonte que resolveria: a SXMFF (Sint Maarten Football Federation, página no Facebook), The Daily Herald e, para 1975/76, o Amigoe di Curaçao no Delpher.
 - Título a confirmar: 2005 (C&D, com "(?)") e 2005/06 (C&D) podem ser o mesmo título contado duas vezes; 2002 (Victory Boys) também tem "(?)". Decidir com o Guilherme ou com uma 3ª fonte; as duas edições ficam como na lista.
 - Identidades: o Flamingo de 1975/76 é de Saint-Martin (país SMN) e ficou como "Flamingo (Saint-Martin)", separado de um Flamingo da smn-1; Hot Spurs = "Veendam/Hot Spurs A" e Veendam = "Veendam/Hot Spurs B" em 2018/19, como a página diz ("aka"); o Jah Rebels de 2006/07 (participante) pode ser o campeão de Saint-Martin de 1997/98.
-- Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos.
+- Fora: as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014, o torneio misto de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23). A ESPN não cobre a liga; o ogol (/competicao/campeonato-de-sao-martinho-paises-baixos/2998, 10 edições de 2001/02 a 2022/23) só para os escudos; em 23/12 o ogol devolveu páginas de outras competições no endereço das edições: baixar_ogol.py a rodar de novo.
 
 ## 10. Arquivos e comandos
 
@@ -264,7 +265,7 @@ Código em `coleta/sxm-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Em Sint Maarten não há 2ª fonte dos jogos: a ESPN não |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/sxm-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/sxm-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-sxm-1/`.
 - Pacote: `data/coleta/sxm-1/pacote/`; relatório: `docs/coleta/sxm-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

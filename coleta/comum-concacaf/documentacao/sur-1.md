@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1923/24 a 2025/26; 8 sem jogos.
-- **Jogos:** 4857 (4742 com placar); **gols:** 16453; **gols com autor:** 1472 (9%); **cartões:** 0.
+- **Jogos:** 4857 (4741 com placar); **gols:** 16448; **gols com autor:** 1472 (9%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
 - **No banco:** sim; **último commit do pacote:** 48550716.
@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 28.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1926, 1932, 2006/07.
 - **Edições sem tabela para conferir** (58): 1928, 1929, 1936/37, 1937, 1939/40, 1940/41, 1941/42, 1946, 1947-50, 1952, 1953, 1954/55, 1955, 1955/56, 1956, 1957/58, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1973/74, 1974, 1975/76, 1976/77, 1977/78, 1978, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984, 1985/86, 1986, 1987/88, 1988, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1998/99, 1999/00, 2001/02, 2002/03, 2005/06, 2010/11, 2011/12, 2019/20.
-- **Edições com menos jogos que o esperado:** 1925 (21 de 20), 1930/31 (15 de 12), 1934 (46 de 45), 1935 (37 de 36), 2008/09 (111 de 110), 2009/10 (91 de 81), 2012/13 (91 de 90), 2013/14 (92 de 91), 2014/15 (91 de 90), 2015/16 (90 de 89), 2017/18 (160 de 157), 2018/19 (242 de 239), 2025 (101 de 100).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1925 (21 de 20), 1930/31 (15 de 12), 1934 (46 de 45), 1935 (37 de 36), 2008/09 (111 de 110), 2009/10 (91 de 81), 2012/13 (91 de 90), 2013/14 (92 de 91), 2014/15 (91 de 90), 2015/16 (90 de 89), 2017/18 (160 de 157), 2018/19 (242 de 239), 2025 (101 de 100).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -57,11 +58,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 8 | 178 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 4 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 215 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 335 | 98% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 335 | 93% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 327 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 196 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 523 | 2% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 9 | 1382 | 73% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
+| 2000s | 9 | 1382 | 72% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
 | 2010s | 10 | 977 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 602 | 100% | 0% | 97% | 0% | 0% | 0% | 20% | 0.0 |
 
@@ -320,7 +321,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1954/55 | Robinhood | Voorwaarts |
 | 1955 | — | — |
 | 1955/56 | Robinhood | Voorwaarts |
-| 1956 | Robinhood | Voorwaarts |
+| 1956 | Robinhood | — |
 | 1957/58 | Voorwaarts | Robinhood |
 | 1958 | — | — |
 | 1959 | Robinhood | Sonny Boys |
@@ -387,12 +388,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Inter Moengotapoe | P.V.V. |
 | 2025/26 | Broki | Robinhood |
 
-**Rebaixados marcados na classificação:** 71 em 39 edições (só onde a tabela publicada marca a queda); quem mais caiu: P.V.V. (5), Kamal Dewaker (4), Coronie Boys (3), Randjiet Boys (3), Takdier Boys (3).
+**Rebaixados marcados na classificação:** 69 em 36 edições (só onde a tabela publicada marca a queda); quem mais caiu: P.V.V. (4), Kamal Dewaker (4), Coronie Boys (3), Randjiet Boys (3), Takdier Boys (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1952: Mariniers -2
 - 1961: De Ster -2
+- 1962: Coronie Boys -2
 - 1975/76: Leo Victor -2
 - 2001/02: Inter Moengotapoe -3
 - 2001/02: DEGO +1
@@ -441,8 +443,9 @@ Registradas em `coleta/sur-1/explicacoes.py`; cada uma também aparece no relat�
 - **suri2010 · 176:** «was annulled and WBC 3 points deducted;» → «»: continuação da nota do jogo Inter Moengotapoe x WBC (o resultado deste foi anulado e depois mantido na apelação): o leitor tomava Jai Hanuman 0-4 Robinhood por anulado
 - **suri2010 · 177:** «result reinstated after appeal]» → «»: continuação da nota do jogo Inter Moengotapoe x WBC
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 7)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
 
+- **1926 · suri26:54:** [anulado] o 5-0 dado ao Ajax foi anulado com os outros resultados do Transvaal, que desistiu («all results annulled»): fica fora da soma
 - **1958 · suri58:17:** [descartado] amistoso: a liga começou com dois amistosos entre os campeões e vices da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)
 - **1958 · suri58:18:** [descartado] amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)
 - **1946 · suri46:17:** [descartado] jogo de homenagem ("Erewedstrijd") do M.V.V. contra a seleção da S.V.B. ("S.V.B. XI"): não é da liga
@@ -457,11 +460,18 @@ Registradas em `coleta/sur-1/explicacoes.py`; cada uma também aparece no relat�
 - **2025/26 · suri2026:226:** tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
 - **2025/26 · suri2026:332:** tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
 
 - **1926:** o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página ("drw"): fica fora; a tabela o conta
+- **1926:** Excelsior e Transvaal desistiram e tiveram todos os resultados anulados (o 5-0 dado ao Ajax sobre o Transvaal também): ficam no fim, sem números e sem a marca de rebaixado, pois foram readmitidos em abril de 1927 (RC5-117)
 - **1932:** Cicerone e Transvaal com dois gols de diferença entre os jogos e a tabela: a página dá Transvaal 1-5 Cicerone e a tabela conta o jogo como 1-3
 - **1935:** a vitória do Cicerone sobre o M.V.V. não tem placar na página ("bt"): entra como vitória sem placar conhecido; a página avisa que faltam os gols de um jogo do Cicerone e de um do M.V.V.
+- **1950/51:** P.V.V. sem a marca de rebaixado: perdeu a repescagem para o Xerxes, que subiu, mas a página diz que «P.V.V. remained at the top level» (joga 1952; RC5-114)
+- **1955/56:** Robinhood com a linha da Top Final Table (8 J, 6-1-1, 39-8, 13 pts) e não a da tabela de 05/06; Billiton rebaixado pela frase «Billiton S.C., N.A.K.S. and P.V.V. relegated» (RC5-118)
+- **1956:** sem vice: a lista da RSSSF só dá o campeão e a única tabela é a do meio do campeonato («at halfway stage»), que fica como ordem dos 6, com essa observação (RC5-116)
+- **1962:** Coronie Boys com a punição de 2 pontos da página («walking off with 15 minutes left to play»): 15 pts, 4º, e o Voorwaarts 3º, como na tabela de 03/12 (RC5-119); o último jogo, Leo Victor x Coronie Boys (09/12), não tem resultado
+- **1976/77:** Robinhood com a linha da Top Final Table (18 J, 15-1-2, 60-9, 31 pts); os outros na ordem da tabela de 21/03, só com jogos e pontos (RC5-115)
+- **1977/78:** os 4 do Championship Playoff pela tabela final dele (Voorwaarts, Transvaal, Robinhood, M.V.V.); os outros 6 pelas tabelas de 10/01 dos dois grupos da 1ª fase, por pontos; Coronie Boys e Paloeloe rebaixados (RC5-115)
 - **2006/07:** Walking Bout Company e Jai Hanuman com um gol a mais para cada lado na tabela do que nos dois jogos entre eles (1-0 e 3-1 na página)
 
 ### Identidade dos clubes

@@ -22,7 +22,15 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
     ("1998/99", "guat99:380"): "a mesma tabela acumulada, repetida no fim (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do "
                                "rebaixamento só com o resultado (\"home win\", \"draw\"), sem placar",
 }
-EXPLICACOES: dict[str, list[str]] = {}
+EXPLICACOES: dict[str, list[str]] = {
+    "1998/99": ["o \"Relegation Playoff\" da página (l.315) é o grupo do rebaixamento (10 rodadas): fase da liga, entra na soma; "
+                "como 12 jogos dele só têm o resultado (\"home win\", \"draw\"), o 7º ao 12º vêm da tabela acumulada publicada "
+                "(32 jogos; Xelajú MC 12º, rebaixado) (RC5-111)",
+                "a copa da temporada ('Guatemala Cup [\"Aqua Cup\"] 1998/99', l.426) fica fora: o trecho para no título dela "
+                "(antes, 37 jogos da copa entravam como fases da liga) (RC5-111)"],
+    "2008 Clausura": ["o Heredia perdeu a repescagem em campo, mas ganhou no tribunal o 1º jogo (3-0) e ficou na 1ª divisão: "
+                      "não é rebaixado (nota da guat08, l.493-496) (RC5-110)"],
+}
 
 
 # Vice por outra fonte, onde a lista de campeões da RSSSF não tem ou erra (revisão de 03/12/2026): temporada -> (vice, fonte).
@@ -45,4 +53,15 @@ VICES_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
     "1993/94": ("Escuintla", "RSSSF guat94 (Championship Playoff: Municipal x Escuintla) e Wikipédia es"),
     "1994/95": ("Aurora", "Wikipédia es"),
     "1998/99": ("Municipal", "RSSSF guat99 (Title Playoff: 2.Municipal) e Wikipédia es"),
+}
+
+
+# Rebaixamento que a página desfaz (reconferência de 15/12, RC5-110): temporada -> (nome, motivo). A nota é de várias linhas e
+# a frase "Heredia relegated" vem antes do "however ... thereby escaping relegation"
+NAO_REBAIXADOS: dict[str, tuple[str, str]] = {
+    # guat08 l.493-496: "NB: Universidad promoted, Heredia relegated; however, Heredia had protested against Universidad's use
+    # ot two suspended players in the first leg and had it awarded 3-0 to them, thereby escaping relegation; they were renamed
+    # Heredia-Jaguares for 2008/09" (joga o Apertura 2008, 7º)
+    "2008 Clausura": ("Heredia", "ganhou no tribunal o 1º jogo da repescagem contra o Universidad (3-0, escalação irregular) e "
+                                 "ficou na 1ª divisão (RSSSF guat08)"),
 }

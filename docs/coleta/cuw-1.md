@@ -290,7 +290,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 1963/64
 
 - abandonado/suspenso, sem valer — Veendam de Willemstad Jong Colombia (1963-11-18): abandoned at 2-1 in 61'; to be replayed
-- não jogado — Veendam de Willemstad Jong Colombia (1963-07-07): replay Nov 18, 1963; match was postponed on Jul 7; jogo repetido (o primeiro foi suspenso)
+- não jogado — Veendam de Willemstad Jong Colombia (1963-07-07): replay Nov 18, 1963; match was postponed on Jul 7 and eventually never played; jogo repetido (o primeiro foi suspenso)
 
 ### 1964/65
 
@@ -534,7 +534,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 ### 2018/19
 
 - decidido fora de campo — Centro Dominguito Inter Willemstad (2019-03-23): awarded 0-0; abandoned at 0-0 in 65' for
-- decidido fora de campo — Jong Holland Scherpenheuvel (2019-07-08): awarded 0-0; not played due to a conflict
+- decidido fora de campo — Jong Holland Scherpenheuvel (2019-07-08): awarded 0-0; not played due to a conflict between referees and FFK
 
 ### 2019/20
 

@@ -1,60 +1,52 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1998-99-0001,1998/99,Primeira fase,,,,,Camdonia Chelsea,Sion Hill,4,1,,,,,,,RSSSF,rsssf:stvin98:15,,
-1998-99-0002,1998/99,Primeira fase,,,,,Hope International,Mespo United,3,0,,,,,,,RSSSF,rsssf:stvin98:16,,
+1998-99-0001,1998/99,Semifinal,,,,,Camdonia Chelsea,Sion Hill,4,1,,,,,,,RSSSF,rsssf:stvin98:15,,"a página chama a fase de ""Semifinals (?)"" (não tem certeza)"
+1998-99-0002,1998/99,Semifinal,,,,,Hope International,Mespo United,3,0,,,,,,,RSSSF,rsssf:stvin98:16,,"a página chama a fase de ""Semifinals (?)"" (não tem certeza)"
 1998-99-0003,1998/99,Final,,,,,Camdonia Chelsea,Hope International,4,1,,,,,,,RSSSF,rsssf:stvin98:19,,
-2003-04-0001,2003/04,Fase única,,,2003-11-07,,System 3,Hotspurs (São Vicente),5,0,,,,,,,RSSSF,rsssf:stvin03:145,,
-2003-04-0002,2003/04,Fase única,,,2003-11-14,,System 3,Rose Place,1,0,,,,,,,RSSSF,rsssf:stvin03:147,,
-2003-04-0003,2003/04,Fase única,,,2004-01-20,,System 3,Buccament Bay Warriors,3,1,,,,,,,RSSSF,rsssf:stvin03:149,,
-2003-04-0004,2003/04,Fase única,,,2004-01-23,,System 3,Prospect United,0,2,,,,,,,RSSSF,rsssf:stvin03:151,,
-2003-04-0005,2003/04,Fase única,,,2004-01-26,,System 3,Hope International,0,3,,,,,,,RSSSF,rsssf:stvin03:153,,
-2003-04-0006,2003/04,Fase única,,,2004-01-28,,System 3,Samba,1,0,,,,,,,RSSSF,rsssf:stvin03:155,,
-2003-04-0007,2003/04,Fase única,,,2004-02-01,,System 3,Stingers,1,2,,,,,,,RSSSF,rsssf:stvin03:157,,
-2003-04-0008,2003/04,Fase única,,,2004-02-05,,System 3,SVG Under-20,1,1,,,,,,,RSSSF,rsssf:stvin03:159,,
-2003-04-0009,2003/04,Fase única,,,2004-02-07,,System 3,Prospect United,2,1,,,,,,,RSSSF,rsssf:stvin03:161,,
-2003-04-0010,2003/04,Fase única,,,2004-02-09,,System 3,Hope International,1,4,,,,,,,RSSSF,rsssf:stvin03:163,,
-2003-04-0011,2003/04,Fase única,,,2004-02-11,,System 3,Buccament Bay Warriors,2,1,,,,,,,RSSSF,rsssf:stvin03:165,,
-2003-04-0012,2003/04,Fase única,,,2004-02-13,,System 3,SVG Under-20,2,1,,,,,,,RSSSF,rsssf:stvin03:167,,
-2003-04-0013,2003/04,Fase única,,,2004-02-15,,System 3,Stingers,2,0,,,,,,,RSSSF,rsssf:stvin03:169,,
-2003-04-0014,2003/04,Fase única,,,2004-02-19,,System 3,Hotspurs (São Vicente),3,1,,,,,,,RSSSF,rsssf:stvin03:171,,
-2003-04-0015,2003/04,Fase única,,,2004-02-26,,System 3,Samba,0,0,,,,,,,RSSSF,rsssf:stvin03:173,,
-2003-04-0016,2003/04,Fase única,,,2004-02-05,,System 3,Rose Place,3,0,,,,,,,RSSSF,rsssf:stvin03:175,,
-2004-05-0001,2004/05,Fase única,,,2004-11-06,,Samba,Buccament Bay Warriors,1,0,,,,,,,RSSSF,rsssf:stvin04:16,,
-2005-06-0001,2005/06,Fase única,,,,,Hope International,Samba,3,1,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0002,2005/06,Fase única,,,,,Hope International,Stingers,4,1,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0003,2005/06,Fase única,,,,,Hope International,Prospect United,0,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0004,2005/06,Fase única,,,,,Hope International,System 3,3,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0005,2005/06,Fase única,,,,,Hope International,SVG Under-20,1,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0006,2005/06,Fase única,,,,,Hope International,Buccament Bay Warriors,0,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0007,2005/06,Fase única,,,,,Hope International,Hotspurs (São Vicente),4,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0008,2005/06,Fase única,,,,,Hope International,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:18,,"W.O.: vitória do Hope International (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
-2005-06-0009,2005/06,Fase única,,,,,Samba,Stingers,4,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0010,2005/06,Fase única,,,,,Samba,Prospect United,0,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0011,2005/06,Fase única,,,,,Samba,System 3,0,1,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0012,2005/06,Fase única,,,,,Samba,SVG Under-20,2,1,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0013,2005/06,Fase única,,,,,Samba,Buccament Bay Warriors,1,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0014,2005/06,Fase única,,,,,Samba,Hotspurs (São Vicente),1,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0015,2005/06,Fase única,,,,,Samba,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:19,,"W.O.: vitória do Samba (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
-2005-06-0016,2005/06,Fase única,,,,,Stingers,Prospect United,2,2,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0017,2005/06,Fase única,,,,,Stingers,System 3,2,1,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0018,2005/06,Fase única,,,,,Stingers,SVG Under-20,0,0,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0019,2005/06,Fase única,,,,,Stingers,Buccament Bay Warriors,1,0,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0020,2005/06,Fase única,,,,,Stingers,Hotspurs (São Vicente),,,,,wo,,,,RSSSF,rsssf:stvin06:20,,"W.O.: vitória do Stingers (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
-2005-06-0021,2005/06,Fase única,,,,,Stingers,Rose Place,3,0,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0022,2005/06,Fase única,,,,,Prospect United,System 3,2,0,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0023,2005/06,Fase única,,,,,Prospect United,SVG Under-20,1,1,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0024,2005/06,Fase única,,,,,Prospect United,Buccament Bay Warriors,2,1,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0025,2005/06,Fase única,,,,,Prospect United,Hotspurs (São Vicente),1,1,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0026,2005/06,Fase única,,,,,Prospect United,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:21,,"W.O.: vitória do Prospect United (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
-2005-06-0027,2005/06,Fase única,,,,,System 3,SVG Under-20,,,,,n/p,,,,RSSSF,rsssf:stvin06:22,,"grade de resultados do 1º turno (Cross-Table): mando não informado; ""F"" para os dois na grade: não jogado"
-2005-06-0028,2005/06,Fase única,,,,,System 3,Buccament Bay Warriors,3,1,,,,,,,RSSSF,rsssf:stvin06:22,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0029,2005/06,Fase única,,,,,System 3,Hotspurs (São Vicente),5,0,,,,,,,RSSSF,rsssf:stvin06:22,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0030,2005/06,Fase única,,,,,System 3,Rose Place,1,0,,,,,,,RSSSF,rsssf:stvin06:22,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0031,2005/06,Fase única,,,,,SVG Under-20,Buccament Bay Warriors,3,1,,,,,,,RSSSF,rsssf:stvin06:23,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0032,2005/06,Fase única,,,,,SVG Under-20,Hotspurs (São Vicente),2,1,,,,,,,RSSSF,rsssf:stvin06:23,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0033,2005/06,Fase única,,,,,SVG Under-20,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:23,,"W.O.: vitória do SVG Under-20 (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
-2005-06-0034,2005/06,Fase única,,,,,Buccament Bay Warriors,Hotspurs (São Vicente),2,0,,,,,,,RSSSF,rsssf:stvin06:24,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0035,2005/06,Fase única,,,,,Buccament Bay Warriors,Rose Place,3,3,,,,,,,RSSSF,rsssf:stvin06:24,,grade de resultados do 1º turno (Cross-Table): mando não informado
-2005-06-0036,2005/06,Fase única,,,,,Hotspurs (São Vicente),Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:25,,"W.O.: vitória do Hotspurs (São Vicente) (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
+2003-04-0001,2003/04,Final,,,2004-04-30,,Samba,Hope International,1,0,,,,Victoria Park,Kingstown,,Searchlight,searchlight:2004-05-07 (https://www.searchlight.vc/sports/2004/05/07/samba-snuffs-out-nemwil-hope/),,"final em campo neutro (Victoria Park); a stvin03 traz o jogo sem placar (""Nemwill Hope - Samba"")"
+2004-05-0001,2004/05,Fase única,,,2005-02-05,,System 3,SVG Under-20,1,1,,,,,,,RSSSF,rsssf:stvin03:159,,"mando não informado (a página dá só a lista dos jogos do System 3); jogo do 1º turno (a grade da stvin06 dá ""F"" para os dois: não tinha sido jogado na metade do campeonato)"
+2004-05-0002,2004/05,Fase única,,,2005-02-07,,System 3,Prospect United,2,1,,,,,,,RSSSF,rsssf:stvin03:161,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0003,2004/05,Fase única,,,2005-02-09,,System 3,Hope International,1,4,,,,,,,RSSSF,rsssf:stvin03:163,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0004,2004/05,Fase única,,,2005-02-11,,System 3,Buccament Bay Warriors,2,1,,,,,,,RSSSF,rsssf:stvin03:165,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0005,2004/05,Fase única,,,2005-02-13,,System 3,SVG Under-20,2,1,,,,,,,RSSSF,rsssf:stvin03:167,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0006,2004/05,Fase única,,,2005-02-15,,System 3,Stingers,2,0,,,,,,,RSSSF,rsssf:stvin03:169,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0007,2004/05,Fase única,,,2005-02-19,,System 3,Hotspurs (São Vicente),3,1,,,,,,,RSSSF,rsssf:stvin03:171,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0008,2004/05,Fase única,,,2005-02-26,,System 3,Samba,0,0,,,,,,,RSSSF,rsssf:stvin03:173,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0009,2004/05,Fase única,,,,,System 3,Rose Place,3,0,,,,,,,RSSSF,rsssf:stvin03:175,,mando não informado (a página dá só a lista dos jogos do System 3)
+2004-05-0010,2004/05,Fase única,,,,,Hope International,Samba,3,1,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0011,2004/05,Fase única,,,,,Hope International,Stingers,4,1,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0012,2004/05,Fase única,,,,,Hope International,Prospect United,0,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0013,2004/05,Fase única,,,2005-01-26,,Hope International,System 3,3,0,,,,,,,RSSSF,rsssf:stvin06:18 rsssf:stvin03:153,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0014,2004/05,Fase única,,,,,Hope International,SVG Under-20,1,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0015,2004/05,Fase única,,,,,Hope International,Buccament Bay Warriors,0,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0016,2004/05,Fase única,,,,,Hope International,Hotspurs (São Vicente),4,0,,,,,,,RSSSF,rsssf:stvin06:18,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0017,2004/05,Fase única,,,,,Hope International,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:18,,"W.O.: vitória do Hope International (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
+2004-05-0018,2004/05,Fase única,,,,,Samba,Stingers,4,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0019,2004/05,Fase única,,,,,Samba,Prospect United,0,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0020,2004/05,Fase única,,,2005-01-28,,Samba,System 3,0,1,,,,,,,RSSSF,rsssf:stvin06:19 rsssf:stvin03:155,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0021,2004/05,Fase única,,,,,Samba,SVG Under-20,2,1,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0022,2004/05,Fase única,,,2004-11-06,,Samba,Buccament Bay Warriors,1,0,,,,,,,RSSSF,rsssf:stvin06:19 rsssf:stvin04:16,,grade de resultados do 1º turno (Cross-Table): mando não informado; data da stvin04
+2004-05-0023,2004/05,Fase única,,,,,Samba,Hotspurs (São Vicente),1,0,,,,,,,RSSSF,rsssf:stvin06:19,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0024,2004/05,Fase única,,,,,Samba,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:19,,"W.O.: vitória do Samba (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
+2004-05-0025,2004/05,Fase única,,,,,Stingers,Prospect United,2,2,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0026,2004/05,Fase única,,,2005-02-01,,Stingers,System 3,2,1,,,,,,,RSSSF,rsssf:stvin06:20 rsssf:stvin03:157,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0027,2004/05,Fase única,,,,,Stingers,SVG Under-20,0,0,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0028,2004/05,Fase única,,,,,Stingers,Buccament Bay Warriors,1,0,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0029,2004/05,Fase única,,,,,Stingers,Hotspurs (São Vicente),,,,,wo,,,,RSSSF,rsssf:stvin06:20,,"W.O.: vitória do Stingers (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
+2004-05-0030,2004/05,Fase única,,,,,Stingers,Rose Place,3,0,,,,,,,RSSSF,rsssf:stvin06:20,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0031,2004/05,Fase única,,,2005-01-23,,Prospect United,System 3,2,0,,,,,,,RSSSF,rsssf:stvin06:21 rsssf:stvin03:151,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0032,2004/05,Fase única,,,,,Prospect United,SVG Under-20,1,1,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0033,2004/05,Fase única,,,,,Prospect United,Buccament Bay Warriors,2,1,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0034,2004/05,Fase única,,,,,Prospect United,Hotspurs (São Vicente),1,1,,,,,,,RSSSF,rsssf:stvin06:21,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0035,2004/05,Fase única,,,,,Prospect United,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:21,,"W.O.: vitória do Prospect United (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
+2004-05-0036,2004/05,Fase única,,,2005-01-20,,System 3,Buccament Bay Warriors,3,1,,,,,,,RSSSF,rsssf:stvin06:22 rsssf:stvin03:149,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0037,2004/05,Fase única,,,2004-11-07,,System 3,Hotspurs (São Vicente),5,0,,,,,,,RSSSF,rsssf:stvin06:22 rsssf:stvin03:145,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0038,2004/05,Fase única,,,2004-11-14,,System 3,Rose Place,1,0,,,,,,,RSSSF,rsssf:stvin06:22 rsssf:stvin03:147,,"grade de resultados do 1º turno (Cross-Table): mando não informado; data da lista dos jogos do System 3 (stvin03), com o ano corrigido (D-143)"
+2004-05-0039,2004/05,Fase única,,,,,SVG Under-20,Buccament Bay Warriors,3,1,,,,,,,RSSSF,rsssf:stvin06:23,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0040,2004/05,Fase única,,,,,SVG Under-20,Hotspurs (São Vicente),2,1,,,,,,,RSSSF,rsssf:stvin06:23,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0041,2004/05,Fase única,,,,,SVG Under-20,Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:23,,"W.O.: vitória do SVG Under-20 (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
+2004-05-0042,2004/05,Fase única,,,,,Buccament Bay Warriors,Hotspurs (São Vicente),2,0,,,,,,,RSSSF,rsssf:stvin06:24,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0043,2004/05,Fase única,,,,,Buccament Bay Warriors,Rose Place,3,3,,,,,,,RSSSF,rsssf:stvin06:24,,grade de resultados do 1º turno (Cross-Table): mando não informado
+2004-05-0044,2004/05,Fase única,,,,,Hotspurs (São Vicente),Rose Place,,,,,wo,,,,RSSSF,rsssf:stvin06:25,,"W.O.: vitória do Hotspurs (São Vicente) (a tabela conta a vitória sem gols); grade de resultados do 1º turno (Cross-Table): mando não informado; W.O. (""3-F"" na grade)"
 2007-08-0001,2007/08,Fase única,,,2007-11-27,,Greggs,K&R Strikers,1,2,,,,,,,RSSSF,rsssf:stvin08:15,,
 2007-08-0002,2007/08,Fase única,,,2007-11-28,,Avenues United,Hotspurs (São Vicente),3,0,,,,,,,RSSSF,rsssf:stvin08:17,,
 2007-08-0003,2007/08,Fase única,,,2007-11-28,,Prospect United,Jebelle,2,1,,,,,,,RSSSF,rsssf:stvin08:18,,
@@ -90,8 +82,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0004,2009/10,Fase única,,,2009-11-01,,System 3,United Force,5,2,,,,,,,RSSSF,rsssf:stvin2010:70,,
 2009-10-0005,2009/10,Fase única,,,2009-11-11,,Camdonia Chelsea,Stingers,2,2,,,,,,,RSSSF,rsssf:stvin2010:79,,
 2009-10-0006,2009/10,Fase única,,,2009-11-13,,North Leeward Predators,Cane End,1,4,,,,,,,RSSSF,rsssf:stvin2010:82,,
-2009-10-0007,2009/10,Fase única,,,2009-11-14,,Camdonia Chelsea,United Force,1,0,,,,,,,RSSSF,rsssf:stvin2010:84,,
-2009-10-0008,2009/10,Fase única,,,2009-11-14,,Jugglers,System 3,1,1,,,,,,,RSSSF,rsssf:stvin2010:85,,
+2009-10-0007,2009/10,Fase única,,,,,Camdonia Chelsea,United Force,1,0,,,,,,,RSSSF,rsssf:stvin2010:84,,data entre 14/11/2009 e 15/11/2009 (a página dá só o intervalo)
+2009-10-0008,2009/10,Fase única,,,,,Jugglers,System 3,1,1,,,,,,,RSSSF,rsssf:stvin2010:85,,data entre 14/11/2009 e 15/11/2009 (a página dá só o intervalo)
 2009-10-0009,2009/10,Fase única,,,2009-11-15,,Hope International,Cane End,8,1,,,,,,,RSSSF,rsssf:stvin2010:87,,
 2009-10-0010,2009/10,Fase única,,,2009-11-19,,Prospect United,Stingers,6,1,,,,,,,RSSSF,rsssf:stvin2010:92,,
 2009-10-0011,2009/10,Fase única,,,2009-11-22,,Prospect United,United Force,,,,,n/p,,,,RSSSF,rsssf:stvin2010:94,,not played as United Force missed the boat; was to be rescheduled
@@ -138,10 +130,88 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0020,2013/14,Fase final,,6,2014-01-05,,System 3,Jebelle,3,4,,,,,,,RSSSF,rsssf:stvin2014:112,,
 2013-14-0021,2013/14,Fase final,,6,2014-01-05,,BESCO Pastures,Avenues United,0,2,,,,,,,RSSSF,rsssf:stvin2014:113,,
 2013-14-0022,2013/14,Fase final,,6,2014-01-05,,Prospect United,Camdonia Chelsea,,,,,abd,,,,RSSSF,rsssf:stvin2014:114,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 due to rain
-2013-14-0023,2013/14,Fase final,,6,,,Prospect United,Camdonia Chelsea,0,4,,,,,,,RSSSF,rsssf:stvin2014:116,,replay; jogo repetido (o primeiro foi suspenso)
+2013-14-0023,2013/14,Fase final,,6,,,Prospect United,Camdonia Chelsea,0,4,,,,,,,RSSSF,rsssf:stvin2014:116,,"data provável 12/01/2014 (a página dá ""[Jan 12?]""); replay; jogo repetido (o primeiro foi suspenso)"
 2013-14-0024,2013/14,Fase final,,7,2014-01-08,,System 3,Hope International,7,0,,,,,,,RSSSF,rsssf:stvin2014:120,,
-2013-14-0025,2013/14,Fase final,,5,2014-01-19,,Jebelle,Avenues United,,,,,wo,,,,RSSSF,rsssf:stvin2014:143,,vitória do Avenues United sem placar conhecido (a página diz só quem venceu)
+2013-14-0025,2013/14,Fase final,,5,2014-01-19,,Jebelle,Avenues United,0,3,,,,,,,RSSSF,rsssf:stvin2014:143,,placar do Searchlight (21/01/2014); a página diz só que o Avenues United venceu
 2013-14-0026,2013/14,Fase final,,5,2014-01-19,,BESCO Pastures,System 3,2,1,,,,,,,RSSSF,rsssf:stvin2014:144,,
+2013-14-0027,2013/14,Fase final,,5,2014-01-17,,Camdonia Chelsea,Layou FC,8,2,,,,,,,Searchlight,searchlight:2014-01-21 (https://www.searchlight.vc/sports/2014/01/21/pastures-take-premier-division-football-title-avenues-dethroned) rsssf:stvin2014:140,,placar do Searchlight (21/01/2014); a página traz o jogo sem placar
+2014-15-0001,2014/15,Primeira fase,A,1,2014-09-13,,Prospect United,Richmond Hill,3,0,,,,,,,ogol,ogol:4322183,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0002,2014/15,Primeira fase,A,1,2014-09-13,,Sion Hill,Parkside Rollers,3,2,,,,,,,ogol,ogol:4322184,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0003,2014/15,Primeira fase,A,1,2014-09-13,,BESCO Pastures,Camdonia Chelsea,0,5,,,,,,,ogol,ogol:4322185,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0004,2014/15,Primeira fase,B,1,2014-09-13,,Bequia United,Jugglers,2,4,,,,,,,ogol,ogol:4322204,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0005,2014/15,Primeira fase,B,1,2014-09-13,,SV United,Hope International,3,1,,,,,,,ogol,ogol:4322205,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0006,2014/15,Primeira fase,B,1,2014-09-13,,System 3,Avenues United,3,2,,,,,,,ogol,ogol:4322206,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0007,2014/15,Primeira fase,B,1,2014-09-13,,North Leeward Predators,Jebelle,1,3,,,,,,,ogol,ogol:4322207,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0008,2014/15,Primeira fase,A,2,2014-09-17,,Parkside Rollers,Layou FC,3,2,,,,,,,ogol,ogol:4322186,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0009,2014/15,Primeira fase,A,2,2014-09-17,,Prospect United,BESCO Pastures,1,0,,,,,,,ogol,ogol:4322187,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0010,2014/15,Primeira fase,A,2,2014-09-17,,Sion Hill,Camdonia Chelsea,4,7,,,,,,,ogol,ogol:4322188,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0011,2014/15,Primeira fase,B,2,2014-09-17,,System 3,SV United,6,1,,,,,,,ogol,ogol:4322208,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0012,2014/15,Primeira fase,B,2,2014-09-17,,Jugglers,Avenues United,3,2,,,,,,,ogol,ogol:4322209,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0013,2014/15,Primeira fase,B,2,2014-09-17,,Hope International,Jebelle,0,2,,,,,,,ogol,ogol:4322210,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0014,2014/15,Primeira fase,B,2,2014-09-17,,Bequia United,North Leeward Predators,2,2,,,,,,,ogol,ogol:4322211,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0015,2014/15,Primeira fase,A,3,2014-09-20,,Parkside Rollers,Prospect United,2,0,,,,,,,ogol,ogol:4322189,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0016,2014/15,Primeira fase,A,3,2014-09-20,,BESCO Pastures,Richmond Hill,4,3,,,,,,,ogol,ogol:4322190,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0017,2014/15,Primeira fase,A,3,2014-09-20,,Camdonia Chelsea,Layou FC,1,1,,,,,,,ogol,ogol:4322191,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0018,2014/15,Primeira fase,B,3,2014-09-20,,SV United,Jugglers,1,4,,,,,,,ogol,ogol:4322212,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0019,2014/15,Primeira fase,B,3,2014-09-20,,Hope International,North Leeward Predators,6,3,,,,,,,ogol,ogol:4322213,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0020,2014/15,Primeira fase,B,3,2014-09-20,,System 3,Jebelle,1,0,,,,,,,ogol,ogol:4322214,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0021,2014/15,Primeira fase,B,3,2014-09-20,,Bequia United,Avenues United,0,1,,,,,,,ogol,ogol:4322215,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0022,2014/15,Primeira fase,A,4,2014-09-24,,Richmond Hill,Sion Hill,1,3,,,,,,,ogol,ogol:4322192,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0023,2014/15,Primeira fase,A,4,2014-09-24,,Layou FC,Prospect United,0,2,,,,,,,ogol,ogol:4322193,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0024,2014/15,Primeira fase,A,4,2014-09-24,,Parkside Rollers,BESCO Pastures,0,0,,,,,,,ogol,ogol:4322194,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0025,2014/15,Primeira fase,B,4,2014-09-24,,Avenues United,SV United,3,0,,,,,,,ogol,ogol:4322216,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0026,2014/15,Primeira fase,B,4,2014-09-24,,Bequia United,Jebelle,2,1,,,,,,,ogol,ogol:4322217,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0027,2014/15,Primeira fase,B,4,2014-09-24,,Jugglers,North Leeward Predators,3,0,,,,,,,ogol,ogol:4322218,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0028,2014/15,Primeira fase,B,4,2014-09-24,,System 3,Hope International,3,2,,,,,,,ogol,ogol:4322219,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0029,2014/15,Primeira fase,B,5,2014-09-27,,Avenues United,Jebelle,3,0,,,,,,,ogol,ogol:4322220,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0030,2014/15,Primeira fase,B,5,2014-09-27,,System 3,Jugglers,4,1,,,,,,,ogol,ogol:4322221,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0031,2014/15,Primeira fase,B,5,2014-09-27,,Bequia United,Hope International,2,4,,,,,,,ogol,ogol:4322222,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0032,2014/15,Primeira fase,B,5,2014-09-27,,SV United,North Leeward Predators,1,2,,,,,,,ogol,ogol:4322223,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0033,2014/15,Primeira fase,A,5,2014-09-28,,Prospect United,Sion Hill,0,3,,,,,,,ogol,ogol:4322195,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0034,2014/15,Primeira fase,A,5,2014-09-28,,BESCO Pastures,Layou FC,3,2,,,,,,,ogol,ogol:4322196,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0035,2014/15,Primeira fase,A,5,2014-09-28,,Camdonia Chelsea,Richmond Hill,3,0,,,,,,,ogol,ogol:4322197,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0036,2014/15,Primeira fase,A,6,2014-10-01,,Parkside Rollers,Camdonia Chelsea,0,0,,,,,,,ogol,ogol:4322198,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0037,2014/15,Primeira fase,A,6,2014-10-01,,Layou FC,Richmond Hill,1,0,,,,,,,ogol,ogol:4322199,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0038,2014/15,Primeira fase,A,6,2014-10-01,,Sion Hill,BESCO Pastures,2,2,,,,,,,ogol,ogol:4322200,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0039,2014/15,Primeira fase,B,6,2014-10-01,,North Leeward Predators,System 3,3,0,,,,,,,ogol,ogol:4322224,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0040,2014/15,Primeira fase,B,6,2014-10-01,,Jebelle,Jugglers,4,1,,,,,,,ogol,ogol:4322225,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0041,2014/15,Primeira fase,B,6,2014-10-01,,Hope International,Avenues United,2,2,,,,,,,ogol,ogol:4322226,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0042,2014/15,Primeira fase,B,6,2014-10-01,,Bequia United,SV United,5,3,,,,,,,ogol,ogol:4322227,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0043,2014/15,Primeira fase,A,7,2014-10-12,,Layou FC,Sion Hill,0,3,,,,,,,ogol,ogol:4322201,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0044,2014/15,Primeira fase,A,7,2014-10-12,,Prospect United,Camdonia Chelsea,0,0,,,,,,,ogol,ogol:4322202,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0045,2014/15,Primeira fase,A,7,2014-10-12,,Parkside Rollers,Richmond Hill,1,1,,,,,,,ogol,ogol:4322203,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0046,2014/15,Primeira fase,B,7,2014-10-12,,SV United,Jebelle,1,1,,,,,,,ogol,ogol:4322228,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0047,2014/15,Primeira fase,B,7,2014-10-12,,Jugglers,Hope International,1,3,,,,,,,ogol,ogol:4322229,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0048,2014/15,Primeira fase,B,7,2014-10-12,,Avenues United,North Leeward Predators,5,1,,,,,,,ogol,ogol:4322230,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0049,2014/15,Primeira fase,B,7,2014-10-12,,Bequia United,System 3,0,8,,,,,,,ogol,ogol:4322231,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0050,2014/15,Fase final,,1,2014-11-02,,Prospect United,System 3,1,3,,,,,,,ogol,ogol:4363349,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0051,2014/15,Fase final,,1,2014-11-02,,Jugglers,Camdonia Chelsea,1,2,,,,,,,ogol,ogol:4363350,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0052,2014/15,Fase final,,1,2014-11-02,,Avenues United,Parkside Rollers,7,1,,,,,,,ogol,ogol:4363351,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0053,2014/15,Fase final,,1,2014-11-02,,Hope International,Sion Hill,4,0,,,,,,,ogol,ogol:4363352,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0054,2014/15,Fase final,,2,2014-11-07,,Parkside Rollers,System 3,1,6,,,,,,,ogol,ogol:4363353,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0055,2014/15,Fase final,,2,2014-11-07,,Jugglers,Prospect United,3,1,,,,,,,ogol,ogol:4363354,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0056,2014/15,Fase final,,2,2014-11-07,,Sion Hill,Camdonia Chelsea,1,3,,,,,,,ogol,ogol:4363355,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0057,2014/15,Fase final,,2,2014-11-07,,Hope International,Avenues United,3,0,,,,,,,ogol,ogol:4363356,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0058,2014/15,Fase final,,3,2014-11-11,,Prospect United,Parkside Rollers,3,2,,,,,,,ogol,ogol:4363357,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0059,2014/15,Fase final,,3,2014-11-11,,Hope International,Camdonia Chelsea,1,0,,,,,,,ogol,ogol:4363358,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0060,2014/15,Fase final,,3,2014-11-11,,System 3,Sion Hill,6,4,,,,,,,ogol,ogol:4363359,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0061,2014/15,Fase final,,3,2014-11-11,,Jugglers,Avenues United,1,6,,,,,,,ogol,ogol:4363360,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0062,2014/15,Fase final,,4,2014-11-19,,Avenues United,Prospect United,7,0,,,,,,,ogol,ogol:4363361,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0063,2014/15,Fase final,,4,2014-11-19,,Parkside Rollers,Hope International,1,2,,,,,,,ogol,ogol:4363362,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0064,2014/15,Fase final,,4,2014-11-19,,Camdonia Chelsea,System 3,4,1,,,,,,,ogol,ogol:4363363,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0065,2014/15,Fase final,,4,2014-11-19,,Jugglers,Sion Hill,0,2,,,,,,,ogol,ogol:4363364,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0066,2014/15,Fase final,,5,2014-11-26,,Jugglers,System 3,0,5,,,,,,,ogol,ogol:4363365,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0067,2014/15,Fase final,,5,2014-11-26,,Parkside Rollers,Camdonia Chelsea,1,9,,,,,,,ogol,ogol:4363366,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0068,2014/15,Fase final,,5,2014-11-26,,Prospect United,Hope International,1,2,,,,,,,ogol,ogol:4363367,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0069,2014/15,Fase final,,5,2014-11-26,,Sion Hill,Avenues United,1,1,,,,,,,ogol,ogol:4363368,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0070,2014/15,Fase final,,6,2014-11-30,,Prospect United,Camdonia Chelsea,1,4,,,,,,,ogol,ogol:4363369,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0071,2014/15,Fase final,,6,2014-11-30,,Avenues United,System 3,0,2,,,,,,,ogol,ogol:4363370,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0072,2014/15,Fase final,,6,2014-11-30,,Sion Hill,Parkside Rollers,3,1,,,,,,,ogol,ogol:4363371,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0073,2014/15,Fase final,,6,2014-11-30,,Hope International,Jugglers,3,1,,,,,,,ogol,ogol:4363372,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0074,2014/15,Fase final,,7,2014-12-05,,Parkside Rollers,Jugglers,3,1,,,,,,,ogol,ogol:4363373,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0075,2014/15,Fase final,,7,2014-12-05,,Prospect United,Sion Hill,1,3,,,,,,,ogol,ogol:4363374,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0076,2014/15,Fase final,,7,2014-12-05,,Avenues United,Camdonia Chelsea,4,7,,,,,,,ogol,ogol:4363375,,data do ogol (a da rodada; pode não ser a do jogo)
+2014-15-0077,2014/15,Fase final,,7,2014-12-05,,Hope International,System 3,2,0,,,,,,,ogol,ogol:4363376,,data do ogol (a da rodada; pode não ser a do jogo)
 2016-0001,2016,Fase única,,1,2016-01-10,,Greggs,SV United,3,2,,,,,,,RSSSF,rsssf:stvin2016:26,,
 2016-0002,2016,Fase única,,1,2016-01-10,,Hope International,Sion Hill,4,2,,,,,,,RSSSF,rsssf:stvin2016:27,,
 2016-0003,2016,Fase única,,1,2016-01-13,,Jugglers,Camdonia Chelsea,1,2,,,,,,,RSSSF,rsssf:stvin2016:29,,
@@ -225,11 +295,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0053,2017,Fase única,,9,2017-06-18,,BESCO Pastures,Sion Hill,2,0,,,,,,,RSSSF,rsssf:stvin2017:150,,
 2017-0054,2017,Fase única,,9,2017-06-18,,Greggs,Pride and Joy,3,5,,,,,,,RSSSF,rsssf:stvin2017:151,,
 2017-0055,2017,Fase única,,10,2017-07-22,,Bequia United,Hope International,0,3,,,,,,,RSSSF,rsssf:stvin2017:155,,
-2017-0056,2017,Fase única,,10,2017-07-22,,BESCO Pastures,Volcanoes,3,3,,,,,,,RSSSF,rsssf:stvin2017:157,,
-2017-0057,2017,Fase única,,10,2017-07-22,,Jebelle,System 3,2,1,,,,,,,RSSSF,rsssf:stvin2017:158,,
-2017-0058,2017,Fase única,,10,2017-07-22,,Greggs,Sion Hill,0,5,,,,,,,RSSSF,rsssf:stvin2017:159,,
-2017-0059,2017,Fase única,,10,2017-07-22,,SV United,Camdonia Chelsea,2,1,,,,,,,RSSSF,rsssf:stvin2017:160,,
-2017-0060,2017,Fase única,,10,2017-07-22,,Pride and Joy,Avenues United,0,11,,,,,,,RSSSF,rsssf:stvin2017:161,,
+2017-0056,2017,Fase única,,10,,,BESCO Pastures,Volcanoes,3,3,,,,,,,RSSSF,rsssf:stvin2017:157,,data entre 22/07/2017 e 23/07/2017 (a página dá só o intervalo)
+2017-0057,2017,Fase única,,10,,,Jebelle,System 3,2,1,,,,,,,RSSSF,rsssf:stvin2017:158,,data entre 22/07/2017 e 23/07/2017 (a página dá só o intervalo)
+2017-0058,2017,Fase única,,10,,,Greggs,Sion Hill,0,5,,,,,,,RSSSF,rsssf:stvin2017:159,,data entre 22/07/2017 e 23/07/2017 (a página dá só o intervalo)
+2017-0059,2017,Fase única,,10,,,SV United,Camdonia Chelsea,2,1,,,,,,,RSSSF,rsssf:stvin2017:160,,data entre 22/07/2017 e 23/07/2017 (a página dá só o intervalo)
+2017-0060,2017,Fase única,,10,,,Pride and Joy,Avenues United,0,11,,,,,,,RSSSF,rsssf:stvin2017:161,,data entre 22/07/2017 e 23/07/2017 (a página dá só o intervalo)
 2017-0061,2017,Fase única,,11,2017-08-10,,Pride and Joy,Camdonia Chelsea,0,8,,,,,,,RSSSF,rsssf:stvin2017:165,,
 2017-0062,2017,Fase única,,11,2017-08-10,,Jebelle,Greggs,3,1,,,,,,,RSSSF,rsssf:stvin2017:166,,
 2017-0063,2017,Fase única,,11,2017-08-11,,SV United,Volcanoes,1,3,,,,,,,RSSSF,rsssf:stvin2017:168,,
@@ -326,43 +396,44 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0088,2018/19,Fase única,,15,2019-02-24,,Largo Height,Hope International,0,3,,,,,,,RSSSF,rsssf:stvin2018:267,,
 2018-19-0089,2018/19,Fase única,,15,2019-02-24,,Jebelle,BESCO Pastures,1,1,,,,,,,RSSSF,rsssf:stvin2018:268,,
 2018-19-0090,2018/19,Fase única,,15,2019-02-24,,Bequia United,North Leeward Predators,0,0,,,,,,,RSSSF,rsssf:stvin2018:269,,
-2018-19-0091,2018/19,Fase única,,15,,,Sion Hill,System 3,,,,,wo,,,,RSSSF,rsssf:stvin2018:275,,vitória do Sion Hill sem placar conhecido (a página diz só quem venceu)
-2018-19-0092,2018/19,Fase única,,15,2019-03-13,,Avenues United,BESCO Pastures,0,2,,,,,,,RSSSF,rsssf:stvin2018:277,,
-2018-19-0093,2018/19,Fase única,,15,2019-03-13,,Jebelle,Largo Height,1,2,,,,,,,RSSSF,rsssf:stvin2018:279,,
-2018-19-0094,2018/19,Fase única,,15,2019-03-15,,Hope International,SV United,,,,,wo,,,,RSSSF,rsssf:stvin2018:282,,vitória do Hope International sem placar conhecido (a página diz só quem venceu)
-2018-19-0095,2018/19,Fase única,,16,2019-03-15,,Largo Height,System 3,2,2,,,,,,,RSSSF,rsssf:stvin2018:286,,
-2018-19-0096,2018/19,Fase única,,16,2019-03-16,,North Leeward Predators,Sion Hill,2,1,,,,,,,RSSSF,rsssf:stvin2018:288,,
-2018-19-0097,2018/19,Fase única,,16,2019-03-17,,Bequia United,BESCO Pastures,,,,,wo,,,,RSSSF,rsssf:stvin2018:290,,vitória do BESCO Pastures sem placar conhecido (a página diz só quem venceu)
-2018-19-0098,2018/19,Fase única,,16,2019-03-17,,SV United,Jebelle,,,,,wo,,,,RSSSF,rsssf:stvin2018:291,,vitória do SV United sem placar conhecido (a página diz só quem venceu)
-2018-19-0099,2018/19,Fase única,,16,2019-03-17,,Camdonia Chelsea,Pride and Joy,,,,,wo,,,,RSSSF,rsssf:stvin2018:292,,vitória do Camdonia Chelsea sem placar conhecido (a página diz só quem venceu)
-2018-19-0100,2018/19,Fase única,,16,2019-03-17,,Hope International,Avenues United,,,,,wo,,,,RSSSF,rsssf:stvin2018:293,,vitória do Avenues United sem placar conhecido (a página diz só quem venceu)
-2018-19-0101,2018/19,Fase única,,17,2019-03-27,,BESCO Pastures,Pride and Joy,6,1,,,,,,,RSSSF,rsssf:stvin2018:297,,
-2018-19-0102,2018/19,Fase única,,17,2019-03-27,,Avenues United,Jebelle,2,2,,,,,,,RSSSF,rsssf:stvin2018:298,,
-2018-19-0103,2018/19,Fase única,,17,2019-03-29,,Camdonia Chelsea,Largo Height,1,1,,,,,,,RSSSF,rsssf:stvin2018:300,,inferred
-2018-19-0104,2018/19,Fase única,,17,2019-03-29,,Sion Hill,SV United,0,0,,,,,,,RSSSF,rsssf:stvin2018:301,,inferred
-2018-19-0105,2018/19,Fase única,,17,2019-03-31,,Bequia United,Hope International,1,0,,,,,,,RSSSF,rsssf:stvin2018:303,,
-2018-19-0106,2018/19,Fase única,,17,2019-03-31,,North Leeward Predators,System 3,4,2,,,,,,,RSSSF,rsssf:stvin2018:305,,
-2018-19-0107,2018/19,Fase única,,18,2019-04-03,,Hope International,BESCO Pastures,0,7,,,,,,,RSSSF,rsssf:stvin2018:310,,inferred
-2018-19-0108,2018/19,Fase única,,18,2019-04-03,,Avenues United,North Leeward Predators,1,1,,,,,,,RSSSF,rsssf:stvin2018:311,,
-2018-19-0109,2018/19,Fase única,,18,2019-04-04,,Jebelle,Camdonia Chelsea,2,0,,,,,,,RSSSF,rsssf:stvin2018:313,,
-2018-19-0110,2018/19,Fase única,,18,2019-04-04,,Pride and Joy,Sion Hill,1,1,,,,,,,RSSSF,rsssf:stvin2018:314,,
-2018-19-0111,2018/19,Fase única,,18,2019-04-06,,Largo Height,SV United,3,3,,,,,,,RSSSF,rsssf:stvin2018:318,,
-2018-19-0112,2018/19,Fase única,,18,2019-04-07,,North Leeward Predators,Jebelle,1,1,,,,,,,RSSSF,rsssf:stvin2018:320,,
-2018-19-0113,2018/19,Fase única,,18,2019-04-07,,BESCO Pastures,System 3,4,0,,,,,,,RSSSF,rsssf:stvin2018:321,,
-2018-19-0114,2018/19,Fase única,,18,2019-04-07,,Hope International,Pride and Joy,6,3,,,,,,,RSSSF,rsssf:stvin2018:323,,
-2018-19-0115,2018/19,Fase única,,18,2019-04-10,,Pride and Joy,Largo Height,2,1,,,,,,,RSSSF,rsssf:stvin2018:365,,
-2018-19-0116,2018/19,Fase única,,18,2019-04-10,,North Leeward Predators,Camdonia Chelsea,5,1,,,,,,,RSSSF,rsssf:stvin2018:366,,
-2018-19-0117,2018/19,Fase única,,18,2019-04-12,,Avenues United,Bequia United,1,1,,,,,,,RSSSF,rsssf:stvin2018:368,,
-2018-19-0118,2018/19,Fase única,,18,2019-04-24,,System 3,Hope International,3,2,,,,,,,RSSSF,rsssf:stvin2018:371,,
-2018-19-0119,2018/19,Fase única,,18,2019-04-24,,North Leeward Predators,BESCO Pastures,1,1,,,,,,,RSSSF,rsssf:stvin2018:372,,
-2018-19-0120,2018/19,Fase única,,18,2019-04-28,,Largo Height,Bequia United,2,0,,,,,,,RSSSF,rsssf:stvin2018:374,,
-2018-19-0121,2018/19,Fase única,,18,2019-04-28,,Avenues United,Sion Hill,2,3,,,,,,,RSSSF,rsssf:stvin2018:375,,
-2018-19-0122,2018/19,Fase única,,18,2019-04-28,,Camdonia Chelsea,SV United,1,3,,,,,,,RSSSF,rsssf:stvin2018:376,,
-2018-19-0123,2018/19,Fase única,,18,2019-05-04,,SV United,System 3,1,2,,,,,,,RSSSF,rsssf:stvin2018:398,,
-2018-19-0124,2018/19,Fase única,,18,2019-05-04,,Sion Hill,Hope International,1,0,,,,,,,RSSSF,rsssf:stvin2018:399,,
-2018-19-0125,2018/19,Fase única,,18,2019-05-05,,North Leeward Predators,Largo Height,4,1,,,,,,,RSSSF,rsssf:stvin2018:402,,
-2018-19-0126,2018/19,Fase única,,18,2019-05-05,,Camdonia Chelsea,BESCO Pastures,4,5,,,,,,,RSSSF,rsssf:stvin2018:403,,
-2018-19-0127,2018/19,Fase única,,18,2019-05-12,,Bequia United,Jebelle,4,2,,,,,,,RSSSF,rsssf:stvin2018:405,,
+2018-19-0091,2018/19,Fase única,,15,2019-03-09,,Camdonia Chelsea,Bequia United,,,,,emp,,,,RSSSF,rsssf:stvin2018:273,,empate sem placar conhecido (a página diz só que foi empate)
+2018-19-0092,2018/19,Fase única,,15,,,Sion Hill,System 3,,,,,wo,,,,RSSSF,rsssf:stvin2018:275,,vitória do Sion Hill sem placar conhecido (a página diz só quem venceu)
+2018-19-0093,2018/19,Fase única,,15,2019-03-13,,Avenues United,BESCO Pastures,0,2,,,,,,,RSSSF,rsssf:stvin2018:277,,
+2018-19-0094,2018/19,Fase única,,15,2019-03-13,,Jebelle,Largo Height,1,2,,,,,,,RSSSF,rsssf:stvin2018:279,,
+2018-19-0095,2018/19,Fase única,,15,2019-03-15,,Hope International,SV United,,,,,wo,,,,RSSSF,rsssf:stvin2018:282,,vitória do Hope International sem placar conhecido (a página diz só quem venceu)
+2018-19-0096,2018/19,Fase única,,16,2019-03-15,,Largo Height,System 3,2,2,,,,,,,RSSSF,rsssf:stvin2018:286,,
+2018-19-0097,2018/19,Fase única,,16,2019-03-16,,North Leeward Predators,Sion Hill,2,1,,,,,,,RSSSF,rsssf:stvin2018:288,,
+2018-19-0098,2018/19,Fase única,,16,2019-03-17,,Bequia United,BESCO Pastures,,,,,wo,,,,RSSSF,rsssf:stvin2018:290,,vitória do BESCO Pastures sem placar conhecido (a página diz só quem venceu)
+2018-19-0099,2018/19,Fase única,,16,2019-03-17,,SV United,Jebelle,,,,,wo,,,,RSSSF,rsssf:stvin2018:291,,vitória do SV United sem placar conhecido (a página diz só quem venceu)
+2018-19-0100,2018/19,Fase única,,16,2019-03-17,,Camdonia Chelsea,Pride and Joy,,,,,wo,,,,RSSSF,rsssf:stvin2018:292,,vitória do Camdonia Chelsea sem placar conhecido (a página diz só quem venceu)
+2018-19-0101,2018/19,Fase única,,16,2019-03-17,,Hope International,Avenues United,,,,,wo,,,,RSSSF,rsssf:stvin2018:293,,vitória do Avenues United sem placar conhecido (a página diz só quem venceu)
+2018-19-0102,2018/19,Fase única,,17,2019-03-27,,BESCO Pastures,Pride and Joy,6,1,,,,,,,RSSSF,rsssf:stvin2018:297,,
+2018-19-0103,2018/19,Fase única,,17,2019-03-27,,Avenues United,Jebelle,2,2,,,,,,,RSSSF,rsssf:stvin2018:298,,
+2018-19-0104,2018/19,Fase única,,17,2019-03-29,,Camdonia Chelsea,Largo Height,1,1,,,,,,,RSSSF,rsssf:stvin2018:300,,inferred
+2018-19-0105,2018/19,Fase única,,17,2019-03-29,,Sion Hill,SV United,0,0,,,,,,,RSSSF,rsssf:stvin2018:301,,inferred
+2018-19-0106,2018/19,Fase única,,17,2019-03-31,,Bequia United,Hope International,1,0,,,,,,,RSSSF,rsssf:stvin2018:303,,
+2018-19-0107,2018/19,Fase única,,17,2019-03-31,,North Leeward Predators,System 3,4,2,,,,,,,RSSSF,rsssf:stvin2018:305,,
+2018-19-0108,2018/19,Fase única,,18,2019-04-03,,Hope International,BESCO Pastures,0,7,,,,,,,RSSSF,rsssf:stvin2018:310,,inferred
+2018-19-0109,2018/19,Fase única,,18,2019-04-03,,Avenues United,North Leeward Predators,1,1,,,,,,,RSSSF,rsssf:stvin2018:311,,
+2018-19-0110,2018/19,Fase única,,18,2019-04-04,,Jebelle,Camdonia Chelsea,2,0,,,,,,,RSSSF,rsssf:stvin2018:313,,
+2018-19-0111,2018/19,Fase única,,18,2019-04-04,,Pride and Joy,Sion Hill,1,1,,,,,,,RSSSF,rsssf:stvin2018:314,,
+2018-19-0112,2018/19,Fase única,,18,2019-04-06,,Largo Height,SV United,3,3,,,,,,,RSSSF,rsssf:stvin2018:318,,
+2018-19-0113,2018/19,Fase única,,18,2019-04-07,,North Leeward Predators,Jebelle,1,1,,,,,,,RSSSF,rsssf:stvin2018:320,,
+2018-19-0114,2018/19,Fase única,,18,2019-04-07,,BESCO Pastures,System 3,4,0,,,,,,,RSSSF,rsssf:stvin2018:321,,
+2018-19-0115,2018/19,Fase única,,18,2019-04-07,,Hope International,Pride and Joy,6,3,,,,,,,RSSSF,rsssf:stvin2018:323,,
+2018-19-0116,2018/19,Fase única,,18,2019-04-10,,Pride and Joy,Largo Height,2,1,,,,,,,RSSSF,rsssf:stvin2018:365,,
+2018-19-0117,2018/19,Fase única,,18,2019-04-10,,North Leeward Predators,Camdonia Chelsea,5,1,,,,,,,RSSSF,rsssf:stvin2018:366,,
+2018-19-0118,2018/19,Fase única,,18,2019-04-12,,Avenues United,Bequia United,1,1,,,,,,,RSSSF,rsssf:stvin2018:368,,
+2018-19-0119,2018/19,Fase única,,18,2019-04-24,,System 3,Hope International,3,2,,,,,,,RSSSF,rsssf:stvin2018:371,,
+2018-19-0120,2018/19,Fase única,,18,2019-04-24,,North Leeward Predators,BESCO Pastures,1,1,,,,,,,RSSSF,rsssf:stvin2018:372,,
+2018-19-0121,2018/19,Fase única,,18,2019-04-28,,Largo Height,Bequia United,2,0,,,,,,,RSSSF,rsssf:stvin2018:374,,
+2018-19-0122,2018/19,Fase única,,18,2019-04-28,,Avenues United,Sion Hill,2,3,,,,,,,RSSSF,rsssf:stvin2018:375,,
+2018-19-0123,2018/19,Fase única,,18,2019-04-28,,Camdonia Chelsea,SV United,1,3,,,,,,,RSSSF,rsssf:stvin2018:376,,
+2018-19-0124,2018/19,Fase única,,18,2019-05-04,,SV United,System 3,1,2,,,,,,,RSSSF,rsssf:stvin2018:398,,
+2018-19-0125,2018/19,Fase única,,18,2019-05-04,,Sion Hill,Hope International,1,0,,,,,,,RSSSF,rsssf:stvin2018:399,,
+2018-19-0126,2018/19,Fase única,,18,2019-05-05,,North Leeward Predators,Largo Height,4,1,,,,,,,RSSSF,rsssf:stvin2018:402,,
+2018-19-0127,2018/19,Fase única,,18,2019-05-05,,Camdonia Chelsea,BESCO Pastures,4,5,,,,,,,RSSSF,rsssf:stvin2018:403,,
+2018-19-0128,2018/19,Fase única,,18,2019-05-12,,Bequia United,Jebelle,4,2,,,,,,,RSSSF,rsssf:stvin2018:405,,
 2019-20-0001,2019/20,Fase única,,1,2019-11-24,,Awesome FC,North Leeward Predators,0,5,,,,,,,RSSSF,rsssf:stvin2020:41,,
 2019-20-0002,2019/20,Fase única,,1,2019-11-24,,Bequia United,Jebelle,0,0,,,,,,,RSSSF,rsssf:stvin2020:42,,
 2019-20-0003,2019/20,Fase única,,1,2019-11-24,,BESCO Pastures,Avenues United,2,3,,,,,,,RSSSF,rsssf:stvin2020:43,,
@@ -604,8 +675,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0015,2024/25,Fase única,,3,2024-12-18,,Awesome FC,BESCO Pastures,1,3,,,,,,,RSSSF,rsssf:stvin2025:64,,
 2024-25-0016,2024/25,Fase única,,4,2025-01-05,,Camdonia Chelsea,BESCO Pastures,1,0,,,,,,,RSSSF,rsssf:stvin2025:68,,
 2024-25-0017,2024/25,Fase única,,4,2025-01-05,,Sion Hill,Awesome FC,2,2,,,,,,,RSSSF,rsssf:stvin2025:69,,
-2024-25-0018,2024/25,Fase única,,4,2025-01-08,,SV United,Avenues United,0,3,,,awd,,,,RSSSF,rsssf:stvin2025:71,,"decidido fora de campo; awarded 0-3; originally 4-2,"
-2024-25-0019,2024/25,Fase única,,4,2025-01-08,,Jebelle,Hope International,3,0,,,,,,,RSSSF,rsssf:stvin2025:72,,SV United fielded ineligible
+2024-25-0018,2024/25,Fase única,,4,2025-01-08,,SV United,Avenues United,0,3,,,awd,,,,RSSSF,rsssf:stvin2025:71,,"decidido fora de campo; awarded 0-3; originally 4-2, SV United fielded ineligible player"
+2024-25-0019,2024/25,Fase única,,4,2025-01-08,,Jebelle,Hope International,3,0,,,,,,,RSSSF,rsssf:stvin2025:72,,
 2024-25-0020,2024/25,Fase única,,4,2025-01-10,,North Leeward Predators,Layou FC,2,1,,,,,,,RSSSF,rsssf:stvin2025:74,,
 2024-25-0021,2024/25,Fase única,,5,2025-01-10,,BESCO Pastures,Sion Hill,3,1,,,,,,,RSSSF,rsssf:stvin2025:78,,
 2024-25-0022,2024/25,Fase única,,5,2025-01-12,,Awesome FC,SV United,3,2,,,,,,,RSSSF,rsssf:stvin2025:80,,

@@ -633,7 +633,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 1987/88
 
-- sem ocorrências
+- o Correcaminos UAT caiu em campo e ficou na 1ª divisão com a franquia do Deportivo Neza (RSSSF mex88)
 
 ### 1988/89
 
@@ -819,6 +819,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 2013 Clausura
 
+- o Querétaro caiu em campo e ficou na 1ª divisão com a franquia do Jaguares de Chiapas, que se mudou para Querétaro (RSSSF mex2013 e mex2014)
 - ESPN: 167 jogos casados
 
 ### 2013 Apertura

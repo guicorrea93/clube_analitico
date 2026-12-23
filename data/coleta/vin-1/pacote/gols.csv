@@ -1,4 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2003-04-0001,Samba,Bevan Burgin,15,,normal,Searchlight
 2009-10-0002,System 3,Joel George,,,normal,RSSSF
 2009-10-0002,System 3,Norrel George,,,normal,RSSSF
 2009-10-0002,System 3,Leon Olliver,,,normal,RSSSF
@@ -133,32 +134,32 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-19-0084,Bequia United,M.Browne,38,,normal,RSSSF
 2018-19-0084,Bequia United,M.Browne,61,,normal,RSSSF
 2018-19-0084,Pride and Joy,D.Craiggs,47,,normal,RSSSF
-2018-19-0092,BESCO Pastures,Chavel Cunningham,,,normal,RSSSF
-2018-19-0092,BESCO Pastures,Hosni Chandler,,,normal,RSSSF
-2018-19-0093,Jebelle,Cellus Cupid,,,normal,RSSSF
-2018-19-0093,Largo Height,Giovanni Johnson,,,normal,RSSSF
-2018-19-0093,Largo Height,Nyron Bennett,,,normal,RSSSF
-2018-19-0105,Bequia United,J.Adams,5,,normal,RSSSF
-2018-19-0106,North Leeward Predators,Cleon Westfield,39,,normal,RSSSF
-2018-19-0106,North Leeward Predators,Cleon Westfield,47,,normal,RSSSF
-2018-19-0106,North Leeward Predators,Diel Spring,60,,normal,RSSSF
-2018-19-0106,North Leeward Predators,Diel Spring,70,,normal,RSSSF
-2018-19-0106,System 3,T.Miller,34,,normal,RSSSF
-2018-19-0106,System 3,T.Fraser,36,,normal,RSSSF
-2018-19-0113,BESCO Pastures,Chavel Cunningham,,,normal,RSSSF
-2018-19-0113,BESCO Pastures,Chavel Cunningham,,,normal,RSSSF
-2018-19-0113,BESCO Pastures,Hosni Chandler,,,normal,RSSSF
-2018-19-0113,BESCO Pastures,Jermine Cruickshank,,,normal,RSSSF
-2018-19-0114,Hope International,Juma Gilkes,,,normal,RSSSF
-2018-19-0114,Hope International,Juma Gilkes,,,normal,RSSSF
-2018-19-0114,Hope International,Juma Gilkes,,,normal,RSSSF
-2018-19-0114,Hope International,Nicoli Williams,,,normal,RSSSF
-2018-19-0114,Hope International,Nicoli Williams,,,normal,RSSSF
-2018-19-0114,Hope International,Valdo Anderson,,,normal,RSSSF
-2018-19-0114,Pride and Joy,Orlando Triminigham,,,normal,RSSSF
-2018-19-0114,Pride and Joy,Alistair Williams,,,normal,RSSSF
-2018-19-0114,Pride and Joy,Delroy Craigg,,,normal,RSSSF
-2018-19-0124,Sion Hill,Sheaquean Millington,,,penalti,RSSSF
+2018-19-0093,BESCO Pastures,Chavel Cunningham,,,normal,RSSSF
+2018-19-0093,BESCO Pastures,Hosni Chandler,,,normal,RSSSF
+2018-19-0094,Jebelle,Cellus Cupid,,,normal,RSSSF
+2018-19-0094,Largo Height,Giovanni Johnson,,,normal,RSSSF
+2018-19-0094,Largo Height,Nyron Bennett,,,normal,RSSSF
+2018-19-0106,Bequia United,J.Adams,5,,normal,RSSSF
+2018-19-0107,North Leeward Predators,Cleon Westfield,39,,normal,RSSSF
+2018-19-0107,North Leeward Predators,Cleon Westfield,47,,normal,RSSSF
+2018-19-0107,North Leeward Predators,Diel Spring,60,,normal,RSSSF
+2018-19-0107,North Leeward Predators,Diel Spring,70,,normal,RSSSF
+2018-19-0107,System 3,T.Miller,34,,normal,RSSSF
+2018-19-0107,System 3,T.Fraser,36,,normal,RSSSF
+2018-19-0114,BESCO Pastures,Chavel Cunningham,,,normal,RSSSF
+2018-19-0114,BESCO Pastures,Chavel Cunningham,,,normal,RSSSF
+2018-19-0114,BESCO Pastures,Hosni Chandler,,,normal,RSSSF
+2018-19-0114,BESCO Pastures,Jermine Cruickshank,,,normal,RSSSF
+2018-19-0115,Hope International,Juma Gilkes,,,normal,RSSSF
+2018-19-0115,Hope International,Juma Gilkes,,,normal,RSSSF
+2018-19-0115,Hope International,Juma Gilkes,,,normal,RSSSF
+2018-19-0115,Hope International,Nicoli Williams,,,normal,RSSSF
+2018-19-0115,Hope International,Nicoli Williams,,,normal,RSSSF
+2018-19-0115,Hope International,Valdo Anderson,,,normal,RSSSF
+2018-19-0115,Pride and Joy,Orlando Triminigham,,,normal,RSSSF
+2018-19-0115,Pride and Joy,Alistair Williams,,,normal,RSSSF
+2018-19-0115,Pride and Joy,Delroy Craigg,,,normal,RSSSF
+2018-19-0125,Sion Hill,Sheaquean Millington,,,penalti,RSSSF
 2019-20-0023,Jebelle,Terris Joseph,,,normal,RSSSF
 2019-20-0023,Jebelle,Daniel Partick,,,normal,RSSSF
 2019-20-0057,Jebelle,Terris Joseph,,,normal,RSSSF

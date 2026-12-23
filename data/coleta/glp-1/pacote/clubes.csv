@@ -2,28 +2,28 @@ clube,regiao,cidade,pais,nomes_fonte
 AC Saint-Robert,Basse-Terre,Basse-Terre,GLP,rsssf:AC Saint-Robert:1987
 AJCS,Terre-de-Haut,Terre-de-Haut,GLP,rsssf:AJCS:2001
 AJSS,Terre-de-Haut,Terre-de-Haut,GLP,rsssf:AJSS:2004-2013
-AO Gourbeyrienne,Gourbeyre,Gourbeyre,GLP,rsssf:Gourbeyrienne:2015-2022
+AO Gourbeyrienne,Gourbeyre,Gourbeyre,GLP,ogol:AO Gourbeyrienne:2017-2025|rsssf:Gourbeyrienne:2015-2022
 AS Dragon (Guadalupe),Gosier,Gosier,GLP,rsssf:AAS Dragon:2010|rsssf:AS Dragon:2007-2010|rsssf:Dragon:2001-2009
-AS Gosier,Gosier,Gosier,GLP,rsssf:AS Gosier:1999-2023|rsssf:Gosier:2001-2007|rsssf:US Gosier:2000
-AS Le Moule,Le Moule,Le Moule,GLP,rsssf:AS Le Moule:2024-2025
+AS Gosier,Gosier,Gosier,GLP,ogol:AS Gosier:2018-2025|rsssf:AS Gosier:1999-2023|rsssf:Gosier:2001-2007|rsssf:US Gosier:2000
+AS Le Moule,Le Moule,Le Moule,GLP,ogol:AS Le Moule:2025|rsssf:AS Le Moule:2024-2025
 AS Nénuphars,Le Moule,Le Moule,GLP,rsssf:AS Nenuphars:1999
 AS Redoutable,Pointe-à-Pitre,Pointe-à-Pitre,GLP,rsssf:Redoutable:1953
 AZ 83,,,GLP,rsssf:AZ 83:1987-1988
 Aiglon du Lamentin,Le Lamentin,Le Lamentin,MTQ,rsssf:Aiglon:1996
-Amical Club,Grand-Bourg,Grand-Bourg,GLP,rsssf:Amical:2006-2018|rsssf:Amical Club:2011-2023
-Arsenal (Guadalupe),Petit-Bourg,Petit-Bourg,GLP,rsssf:Arsenal:1953-2018|rsssf:Arsenal Club:2000|rsssf:Asenal:1996
-CA Marquisat,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,rsssf:CA Marquisat:2012-2021|rsssf:CAM:2013-2015
-CERFA,Les Abymes,Les Abymes,GLP,rsssf:CERFA:2022-2023
+Amical Club,Grand-Bourg,Grand-Bourg,GLP,ogol:Amical Club:2017-2025|rsssf:Amical:2006-2018|rsssf:Amical Club:2011-2023
+Arsenal (Guadalupe),Petit-Bourg,Petit-Bourg,GLP,ogol:Arsenal Club De Petit-bourg:2017-2025|rsssf:Arsenal:1953-2018|rsssf:Arsenal Club:2000|rsssf:Asenal:1996
+CA Marquisat,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,ogol:CA Marquisat:2021|rsssf:CA Marquisat:2012-2021|rsssf:CAM:2013-2015
+CERFA,Les Abymes,Les Abymes,GLP,ogol:Cerfa FC:2021-2025|rsssf:CERFA:2022-2023
 CS Bouillante,Bouillante,Bouillante,GLP,rsssf:Bouillante:1996|rsssf:CS Bouillante:1996
-CS Capesterrien,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,rsssf:CSC:1953-2022
-CS Moulien,Le Moule,Le Moule,GLP,rsssf:CS Moule:1999|rsssf:CS Moulien:1944|rsssf:CSM:1953-2023|rsssf:Moule:2002-2004
+CS Capesterrien,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,ogol:CS Capesterre:2017-2022|rsssf:CSC:1953-2022
+CS Moulien,Le Moule,Le Moule,GLP,ogol:CS Moulien:1944-2025|rsssf:CS Moule:1999|rsssf:CS Moulien:1944|rsssf:CSM:1953-2023|rsssf:Moule:2002-2004
 CS Vauclinois,Le Vauclin,Le Vauclin,MTQ,rsssf:CS Vauclinois:1996|rsssf:Vauclinois:1996
 Camaz 89,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,rsssf:Camaz 89:2007-2008
 Club Franciscain,Le François,Le François,MTQ,rsssf:Club Franciscain:1996
 Club Sport de Saint-François,Saint-François,Saint-François,GLP,rsssf:Club Sport de Saint-François:2020
 Cygne Noir,Basse-Terre,Basse-Terre,GLP,rsssf:Cygne Noir:1953-2004
-Dynamo,Le Moule,Le Moule,GLP,rsssf:Dynamo:2022-2023
-Etoile de Morne-à-l'Eau,Morne-à-l'Eau,Morne-à-l'Eau,GLP,rsssf:Etoile:1996-2023|rsssf:Etoile Mome:2000|rsssf:Etoile Morne:2000
+Dynamo,Le Moule,Le Moule,GLP,ogol:Dynamo Le Moule:2022-2025|rsssf:Dynamo:2022-2023
+Etoile de Morne-à-l'Eau,Morne-à-l'Eau,Morne-à-l'Eau,GLP,ogol:Etoile Morne:2017-2025|rsssf:Etoile:1996-2023|rsssf:Etoile Mome:2000|rsssf:Etoile Morne:2000
 Etoile du Carmel,Basse-Terre,Basse-Terre,GLP,rsssf:Etoile du Carmel:2011
 Evolucas,Lamentin,Lamentin,GLP,rsssf:Evoculas:2008|rsssf:Evolucas:2002-2012
 Frégate,Deshaies,Deshaies,GLP,rsssf:Fregate:2000|rsssf:Frégate:2001-2006
@@ -31,28 +31,28 @@ Fumerolles,Saint-Claude,Saint-Claude,GLP,rsssf:Fumerolles:2003
 Indomptable,,,GLP,rsssf:Indomptable:1987
 Intrépide (Guadalupe),Sainte-Anne,Sainte-Anne,GLP,rsssf:Intrepide Ste A:2000
 JS Capesterre,Capesterre-de-Marie-Galante,Capesterre-de-Marie-Galante,GLP,rsssf:JSC:2003
-JS Vieux-Habitants,Vieux-Habitants,Vieux-Habitants,GLP,rsssf:JSVH:2005-2022
-Jeunesse Evolution,Les Abymes,Les Abymes,GLP,rsssf:Evolution:2004-2008|rsssf:Jeunesse:2002|rsssf:Jeunesse Evolution:2022-2023
+JS Vieux-Habitants,Vieux-Habitants,Vieux-Habitants,GLP,ogol:JS Vieux-Habitants:2021-2022|rsssf:JSVH:2005-2022
+Jeunesse Evolution,Les Abymes,Les Abymes,GLP,ogol:Jeunesse Evolution:2021-2025|rsssf:Evolution:2004-2008|rsssf:Jeunesse:2002|rsssf:Jeunesse Evolution:2022-2023
 Jeunesse de Trois-Rivières,Trois-Rivières,Trois-Rivières,GLP,rsssf:Jeunesse de Trois-Rivières:1952
-Juventus (Guadalupe),Sainte-Anne,Sainte-Anne,GLP,rsssf:Juventus:1999-2023
-La Gauloise de Basse-Terre,Basse-Terre,Basse-Terre,GLP,rsssf:Gauloise:1953-2023|rsssf:La Gauloise:2021
+Juventus (Guadalupe),Sainte-Anne,Sainte-Anne,GLP,ogol:ASC Juventus Sainte-Anne:2017-2022|rsssf:Juventus:1999-2023
+La Gauloise de Basse-Terre,Basse-Terre,Basse-Terre,GLP,ogol:La Gauloise:2017-2025|rsssf:Gauloise:1953-2023|rsssf:La Gauloise:2021
 Olympic Marie-Galante,,,GLP,rsssf:Olympic Marie-Galante:1987-1988
 Olympic Morne-à-l'Eau,Morne-à-l'Eau,Morne-à-l'Eau,GLP,rsssf:Olympic:2004|rsssf:Olympique:2004
-Phare du Canal,Petit-Canal,Petit-Canal,GLP,rsssf:Phare:1999-2023|rsssf:Phare de Canal:2010|rsssf:Phare du C:2003|rsssf:Phare du Canal:2003-2012
+Phare du Canal,Petit-Canal,Petit-Canal,GLP,ogol:Phare Du Canal:2017-2024|rsssf:Phare:1999-2023|rsssf:Phare de Canal:2010|rsssf:Phare du C:2003|rsssf:Phare du Canal:2003-2012
 RC Rivière-Pilote,Rivière-Pilote,Rivière-Pilote,MTQ,rsssf:Pilote:1996|rsssf:RCR Pilote:1996
-Racing Club (Guadalupe),Basse-Terre,Basse-Terre,GLP,rsssf:Racing:1953-2008|rsssf:Racing Club:1944-2017|rsssf:Rcaing Club:1999
+Racing Club (Guadalupe),Basse-Terre,Basse-Terre,GLP,ogol:AS Racing Club:1944-2021|rsssf:Racing:1953-2008|rsssf:Racing Club:1944-2017|rsssf:Rcaing Club:1999
 Rapid Club,Petit-Canal,Petit-Canal,GLP,rsssf:Rapid:2005
 Rapid Club Lorrain,Le Lorrain,Le Lorrain,MTQ,rsssf:Lorrain:1996|rsssf:RC Lorrain:1996
-Red Star (Guadalupe),Baie-Mahault,Baie-Mahault,GLP,rsssf:Red Star:1953-2022
-SC Baie-Mahault,Baie-Mahault,Baie-Mahault,GLP,rsssf:Sporting Club B/M:2021-2023
-Siroco,Les Abymes,Les Abymes,GLP,rsssf:Sirocco:1996|rsssf:Siroco:1996-2023
-Solidarité Scolaire,Baie-Mahault,Baie-Mahault,GLP,rsssf:Scolaire:2005-2008|rsssf:Solidarite Sc:1999|rsssf:Solidarite Scolaire:1999-2000|rsssf:Solidarité Scolaire:2009-2021|rsssf:Solidarité-Scolaire:2017-2023
+Red Star (Guadalupe),Baie-Mahault,Baie-Mahault,GLP,ogol:ASC Red Star:2018-2022|rsssf:Red Star:1953-2022
+SC Baie-Mahault,Baie-Mahault,Baie-Mahault,GLP,ogol:SC Baie Mahault:2021-2025|rsssf:Sporting Club B/M:2021-2023
+Siroco,Les Abymes,Les Abymes,GLP,ogol:Siroco Les Abymes:2017-2025|rsssf:Sirocco:1996|rsssf:Siroco:1996-2023
+Solidarité Scolaire,Baie-Mahault,Baie-Mahault,GLP,ogol:Solidarité Scolaire CS:2017-2022|rsssf:Scolaire:2005-2008|rsssf:Solidarite Sc:1999|rsssf:Solidarite Scolaire:1999-2000|rsssf:Solidarité Scolaire:2009-2021|rsssf:Solidarité-Scolaire:2017-2023
 Sporting (Guadalupe),,,GLP,rsssf:Sporting (Guadalupe):1987
-Stade Lamentinois,Lamentin,Lamentin,GLP,rsssf:Stade L:2011|rsssf:Stade Lamentinois:2009-2022|rsssf:Stade Lamentinoise:2009
-UNAR,Les Abymes,Les Abymes,GLP,rsssf:UNAR:2018
+Stade Lamentinois,Lamentin,Lamentin,GLP,ogol:Stade Lamentinois:2018-2025|rsssf:Stade L:2011|rsssf:Stade Lamentinois:2009-2022|rsssf:Stade Lamentinoise:2009
+UNAR,Les Abymes,Les Abymes,GLP,ogol:UNAR:2018|rsssf:UNAR:2018
 US Ansoise,Anse-Bertrand,Anse-Bertrand,GLP,rsssf:Ansoise:2001-2002|rsssf:US Ansoise:1999-2000
-US Baie-Mahault,Baie-Mahault,Baie-Mahault,GLP,rsssf:US Baie Mahault:1999|rsssf:USBM:2008-2023
-US Cambrefort,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,rsssf:US Cambrefort:2023
+US Baie-Mahault,Baie-Mahault,Baie-Mahault,GLP,ogol:US Baie-Mahault:2017-2024|rsssf:US Baie Mahault:1999|rsssf:USBM:2008-2023
+US Cambrefort,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,ogol:US Cambrefort:2024|rsssf:US Cambrefort:2023
 US Robert,Le Robert,Le Robert,MTQ,rsssf:Robert:1996|rsssf:US Robert:1996
 USC Bananier,Capesterre-Belle-Eau,Capesterre-Belle-Eau,GLP,rsssf:USCB:2016
 USR,Sainte-Rose,Sainte-Rose,GLP,rsssf:US Rosienne:2000|rsssf:US Ste.-Rose:2021|rsssf:USR:2008-2018

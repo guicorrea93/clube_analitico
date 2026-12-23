@@ -64,7 +64,7 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 | 2005 Apertura | 10 | 96 (96) | 256 | 0 | 0 / 1 | Olimpia de Tegucigalpa | RSSSF (hond06 + jogos da fase final) |
 | 2006 Clausura | 10 | 96 (96) | 223 | 112 | 1 / 0 | Olimpia de Tegucigalpa | RSSSF (hond06 + jogos da fase final) |
 | 2006 Apertura | 10 | 96 (96) | 256 | 234 | 1 / 0 | Motagua | RSSSF (hond07 + jogos da fase final) |
-| 2007 Clausura | 10 | 97 (94) | 226 | 2 | 0 / 1 | Real España | RSSSF (hond07 + jogos da fase final) |
+| 2007 Clausura | 10 | 97 (94) | 228 | 2 | 1 / 0 | Real España | RSSSF (hond07 + jogos da fase final) |
 | 2007 Apertura | 10 | 96 (96) | 211 | 193 | 1 / 0 | Marathón | RSSSF (hond08 + jogos da fase final) |
 | 2008 Clausura | 10 | 96 (96) | 243 | 136 | 1 / 0 | Olimpia de Tegucigalpa | RSSSF (hond08 + jogos da fase final) |
 | 2008 Apertura | 10 | 96 (96) | 237 | 217 | 1 / 0 | Marathón | RSSSF (hond09 + jogos da fase final) |
@@ -315,10 +315,8 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 ### 2007 Clausura
 
 - ESPN: 79 jogos casados
-- tabela publicada x jogos — hond07:241: Olimpia de Tegucigalpa tabela [18, 11, 3, 4, 26, 12] jogos [17, 10, 3, 4, 24, 12] — a diferença vem de Atlético Olanchano x Olimpia de Tegucigalpa (2007-04-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — hond07:241: Atlético Olanchano tabela [17, 5, 3, 9, 16, 23] jogos [16, 5, 3, 8, 16, 21] — a diferença vem de Atlético Olanchano x Olimpia de Tegucigalpa (2007-04-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - não jogado — Atlético Olanchano Olimpia de Tegucigalpa (2007-02-11): annulled; originally 2-0 but
-- decidido fora de campo — Atlético Olanchano Olimpia de Tegucigalpa (2007-04-04): replay, behind closed doors; awarded
+- decidido fora de campo — Atlético Olanchano Olimpia de Tegucigalpa (2007-04-04): replay, behind closed doors; awarded 0-2, Olanchano dns
 - não jogado — Platense de Puerto Cortés Universidad (2007-04-29)
 - não jogado — Victoria Atlético Olanchano (2007-04-29)
 

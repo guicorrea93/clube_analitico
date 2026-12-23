@@ -61,9 +61,44 @@ def _hist() -> list:
 _HIST: list | None = None
 
 
+def _autores_invertidos(t: str) -> str:
+    """Os autores dos gols com os lados trocados ("[A 10; B 20]" -> "[B 20; A 10]"); texto de um lado só fica como está (o
+    lado sai do placar, que também é trocado)."""
+    s = t.strip()
+    if not s:
+        return t
+    m = re.match(r"^\[(.*)\]\s*\[(.*)\]$", s)
+    if m:
+        return f"[{m.group(2)}] [{m.group(1)}]"
+    colchetes = s.startswith("[") and s.endswith("]")
+    dentro = s[1:-1] if colchetes else s
+    if ";" not in dentro:
+        return t
+    a, b = dentro.split(";", 1)
+    novo = f"{b.strip()}; {a.strip()}"
+    return f"[{novo}]" if colchetes else novo
+
+
+def _inverter(x, motivo: str) -> None:
+    """DOM1-008: mando trocado na página: o jogo passa a ser do outro clube em casa (placar, pênaltis, placar oficial,
+    W.O. e autores acompanham); a observação guarda o que a página escreve."""
+    pagina = f"{x.mandante} {x.gm}-{x.gv} {x.visitante}" if x.gm is not None else f"{x.mandante} x {x.visitante}"
+    x.mandante, x.visitante = x.visitante, x.mandante
+    x.gm, x.gv = x.gv, x.gm
+    x.pen_m, x.pen_v = x.pen_v, x.pen_m
+    x.gm_of, x.gv_of = x.gv_of, x.gm_of
+    x.especial = {"wo_m": "wo_v", "wo_v": "wo_m"}.get(x.especial, x.especial)
+    x.gols_texto = _autores_invertidos(x.gols_texto or "")
+    x.nota = "; ".join(s for s in (x.nota, f"mando corrigido: a RSSSF escreve {pagina}; {motivo}") if s)
+
+
 def preparar(e: Edicao) -> dict:
     global _HIST
     js, ts = ler(e)
+    for j in js:   # mando trocado na página (explicacoes.CORRIGE com "inverter")
+        c = CORRIGE.get((e.temporada, j.texto))
+        if c and c.get("inverter"):
+            _inverter(j, c["motivo"])
     sem_nome: set[str] = set()
     jogos = []
     nome = lambda n, cid=None: e.nomes.get(n) or clube(n, e.ano_inicio, cid)
@@ -81,7 +116,7 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of", "inverter")})
             if "gm_of" in c:   # placar dado fora de campo: vale na tabela; o de campo vai para a observação
                 jg["j"].gm_of, jg["j"].gv_of = c["gm_of"], c["gv_of"]
                 jg["gm"], jg["gv"] = c["gm_of"], c["gv_of"]
@@ -237,7 +272,13 @@ def conferir_tabelas(p: dict) -> list[tuple]:
             continue
         # liga de turno único: tabela com no máximo 60% dos jogos é parcial (meio do campeonato, minitabela de desempate)
         so_liga = all(f == "" or eh_mata(f) for f in {j["fase"] for j in p["jogos"]})
-        if so_liga and teto >= 10 and all(r["j"] is not None and r["j"] <= 0.6 * teto for r in tb["linhas"]) and                 not any(j["fase"] for j in p["jogos"] if {j["m"], j["v"]} <= {r["clube"] for r in tb["linhas"]}):
+        # (tabela de uma zona, com outra zona de clubes diferentes na mesma fase, não é parcial: 2020, "Final Tables: Zona
+        # Norte / Zona Sur", DOM1-013)
+        cs_tb = {r["clube"] for r in tb["linhas"]}
+        zona = bool(tb["t"].grupo) and any(o is not tb and o["t"].grupo and o["t"].grupo != tb["t"].grupo and
+                                           o["t"].fase == tb["t"].fase and not cs_tb & {r["clube"] for r in o["linhas"]}
+                                           for o in p["tabelas"])
+        if so_liga and not zona and teto >= 10 and all(r["j"] is not None and r["j"] <= 0.6 * teto for r in tb["linhas"]) and                 not any(j["fase"] for j in p["jogos"] if {j["m"], j["v"]} <= {r["clube"] for r in tb["linhas"]}):
             tb["parcial"] = True
             continue
         # a mesma tabela publicada de novo mais adiante, com mais jogos (tabela do meio do torneio, 2007 Clausura): é parcial

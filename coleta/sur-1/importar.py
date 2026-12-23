@@ -127,7 +127,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                                                       misturada=True)
             mj = lambda ls_: max((r["j"] or 0) for r in ls_) if ls_ else 0
             if sp and (pub is None or (len(sp) > len(pub["linhas"]) and mj(sp) >= mj(pub["linhas"]))):
-                pub = {"linhas": sp, "fonte": pg}
+                pub = {"linhas": _juntar_parcial(pub, sp, pg, _ls_pagina(pg), ini or 0, fim or 10 ** 6, e, clubes),
+                       "fonte": pg}
                 break
     linhas = []
     if pub:
@@ -137,7 +138,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                       else r["pts"] - pontos(r["v"], r["e"], r["d"]))
             linhas.append({"clube": r["clube"], "pos_pagina": r.get("pos"), "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            "pts": r["pts"], "ajuste": ajuste, "obs": r.get("obs", ""),
-                           "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
+                           "fonte": r.get("_fonte") or f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     elif e.sem_jogos or e.incompleta:   # sem tabela: só o campeão e o vice (anos sem página e era amadora)
         vice = VICES.get(e.temporada, "")
@@ -149,8 +150,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     else:
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pontos(x[1], x[2], x[3]),
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
+            aj = _punicao(p["tabelas"], c, x, pontos)
+            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
+                           "pts": pontos(x[1], x[2], x[3]) + aj, "ajuste": aj, "obs": "",
+                           "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
         linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
     # (nos anos sem jogos a classificação é a tabela do ano; campeão e vice da lista podem não estar nela: entram no topo,
     # sem a campanha, com a fonte da lista)
@@ -170,6 +173,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    if campeao and linhas and linhas[0]["clube"] == campeao and (e.sem_jogos or e.incompleta):
+        _campeao_da_top_final(linhas[0], p["tabelas"], pontos)
     # clube da fase de liga fora da tabela escolhida (revisão de 03/12, SUR1-003)
     classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
     from explicacoes import CLASSIFICACAO_CORRIGE   # linha que o leitor não lê inteira (RC5-065)
@@ -185,6 +190,24 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.remove(t)
             linhas.insert(2, t)
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
+    from explicacoes import NAO_REBAIXADOS, ORDEM_DO_MEIO, REBAIXADOS_OUTRAS_FONTES
+    for r in linhas:
+        if (e.temporada, r["clube"]) in REBAIXADOS_OUTRAS_FONTES and not classificacao_comum.REBAIXADO.search(r.get("obs") or ""):
+            # rebaixado pela frase da página que o leitor comum não pega (RC5-118)
+            r["obs"] = f"{r.get('obs') or ''} Relegated (página da RSSSF)".strip()
+            r["nota"] = f"rebaixado: {REBAIXADOS_OUTRAS_FONTES[(e.temporada, r['clube'])]}"
+        if (e.temporada, r["clube"]) in NAO_REBAIXADOS:   # rebaixamento desfeito (RC5-114, RC5-117)
+            r["obs"] = re.sub(r"\s*\(página da RSSSF\)", "", classificacao_comum.REBAIXADO.sub("", r.get("obs") or "")).strip()
+            r["nota"] = f"não rebaixado: {NAO_REBAIXADOS[(e.temporada, r['clube'])]}"
+            if r["fonte"].startswith("RSSSF (desistiu"):
+                r["fonte"] = "RSSSF (desistiu; todos os resultados anulados)"
+        if e.temporada in ORDEM_DO_MEIO and r["fonte"].startswith("RSSSF"):   # RC5-116
+            r["nota"] = ORDEM_DO_MEIO[e.temporada]
+    # os que desistiram (entram no fim, sem números, pela frase da página): na ordem da tabela da página, que os lista por
+    # ordem alfabética (" -.Excelsior  withdrew" e " -.Transvaal  withdrew", suri26), e não na ordem de um conjunto
+    desist = [r for r in linhas if r["fonte"].startswith("RSSSF (desistiu")]
+    if len(desist) > 1:
+        linhas[:] = [r for r in linhas if r not in desist] + sorted(desist, key=lambda r: r["clube"])
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
@@ -192,10 +215,82 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     return linhas
 
 
-def situacao(r: dict, campeao: str | None, k: int) -> str:
+def _campeao_da_top_final(r: dict, tabelas: list[dict], pontos) -> None:
+    """A linha do campeão vem da "Top Final Table" (a tabela final com só a linha do campeão e a ordem dos outros) quando
+    a classificação escolhida é uma tabela de antes, com menos jogos dele (1955/56: tabela de 05/06 com Robinhood 5 J 8 pts;
+    a Top Final Table dá 8 J 6-1-1 39-8 13; RC5-118). Tabela parcial nunca substitui linha de tabela final (RC5-115)."""
+    from ler_rsssf import linhas as _ls_pagina
+    for tb in tabelas:
+        if len(tb["linhas"]) != 1 or tb.get("acumulada") or tb.get("desempate"):
+            continue
+        x = tb["linhas"][0]
+        if x["clube"] != r["clube"] or None in (x["j"], x["v"], x["e"], x["d"], x["pts"]) or (r["j"] or 0) >= x["j"]:
+            continue
+        ls = _ls_pagina(tb["fonte"])
+        if not any(ls[q].strip().startswith("Top Final Table") for q in range(max(0, tb["t"].linha - 3), tb["t"].linha)):
+            continue
+        r.update(j=x["j"], v=x["v"], e=x["e"], d=x["d"], gp=x["gp"], gc=x["gc"], pts=x["pts"],
+                 ajuste=x["pts"] - pontos(x["v"], x["e"], x["d"]), fonte=f"RSSSF ({tb['fonte']}, Top Final Table)",
+                 pos_pagina=x.get("pos"))
+        if x.get("obs") and x["obs"] not in (r.get("obs") or ""):
+            r["obs"] = f"{r.get('obs') or ''} {x['obs']}".strip()
+        return
+
+
+def _punicao(tabelas: list[dict], c: str, x: list[int], pontos) -> int:
+    """Punição de pontos que a tabela da página marca ("4.Coronie Boys  13  7  3  3  25-16  15  [-2]", suri62; RC5-119) na
+    classificação calculada: vale quando a linha tem os mesmos jogos e V-E-D da soma e os pontos fecham com a punição."""
+    for tb in tabelas:
+        for r in tb["linhas"]:
+            m = re.search(r"\[([+-]\d+)\]", r.get("obs") or "")
+            if (m and r["clube"] == c and [r["j"], r["v"], r["e"], r["d"]] == list(x[:4]) and r["pts"] is not None and
+                    r["pts"] == pontos(r["v"], r["e"], r["d"]) + int(m.group(1))):
+                return int(m.group(1))
+    return 0
+
+
+def _juntar_parcial(pub: dict | None, sp: list[dict], pg: str, ls: list[str], ini: int, fim: int, e: Edicao,
+                    clubes: list[str]) -> list[dict]:
+    """A tabela parcial (só pontos, ou de outro momento) completa a tabela final, nunca a substitui (RC5-115): as linhas da
+    tabela final escolhida (pub: "Top Final Table", tabela final do Championship Playoff) ficam no topo, na ordem dela, e a
+    parcial dá a ordem dos outros. Quem ainda falta (o outro grupo da 1ª fase, suri77) vem das outras tabelas só de pontos
+    do trecho; os de fora da tabela final ficam então juntos, por pontos (a ordem de cada tabela no empate)."""
+    def rotulo(r, fonte_pub):
+        return {**r, "_fonte": f"RSSSF ({fonte_pub})" if fonte_pub else
+                f"RSSSF ({pg}{', tabela parcial' if r.get('v') is None else ''})"}
+    if pub is None:
+        return sp
+    finais = [rotulo(r, pub["fonte"]) for r in pub["linhas"] if r.get("clube")]
+    dentro = {r["clube"] for r in finais}
+    outros = [rotulo(r, "") for r in sp if r["clube"] not in dentro]
+    dentro |= {r["clube"] for r in outros}
+    faltam = [c for c in clubes if c not in dentro]
+    extra = []
+    if faltam:   # as outras tabelas do trecho, uma por título
+        tits = [i for i in range(ini, min(fim, len(ls))) if classificacao_comum._TITULO_TABELA.match(ls[i].strip())]
+        for i, f in zip(tits, tits[1:] + [min(fim, len(ls))]):
+            t = classificacao_comum.tabela_so_pontos(ls, i, f, clube, e.ano_inicio, pg, misturada=True)
+            if t and {r["clube"] for r in t} <= set(faltam) | dentro:
+                for r in t:
+                    if r["clube"] in faltam:
+                        extra.append(rotulo(r, ""))
+                        faltam.remove(r["clube"])
+                        dentro.add(r["clube"])
+    if extra:
+        outros = sorted(outros + extra, key=lambda r: -(r.get("pts") or 0))
+    return finais + outros
+
+
+def sem_vice(e: Edicao) -> bool:
+    """Edição só com parte dos jogos (ou sem jogos) e sem o vice na lista da RSSSF: a ordem da tabela da página (às vezes a
+    do meio do campeonato, 1956) não prova quem foi o vice (RC5-116)."""
+    return bool((e.incompleta or e.sem_jogos) and not VICES.get(e.temporada))
+
+
+def situacao(r: dict, campeao: str | None, k: int, sem_vice: bool = False) -> str:
     if r["clube"] == campeao:
         return "campeao"
-    if k == 2 and campeao:   # edição sem campeão não tem vice (D-31; MEX1-001, CUW1-002)
+    if k == 2 and campeao and not sem_vice:   # edição sem campeão não tem vice (D-31; MEX1-001, CUW1-002); sem prova (RC5-116)
         return "vice"
     if classificacao_comum.REBAIXADO.search(r.get("obs") or ""):   # não quem só foi à repescagem (item 7, revisão de 03/12)
         return "rebaixado"
@@ -365,8 +460,8 @@ def gravar(eds: list[dict]) -> None:
         # classificação final
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
-                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
-                                             classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
+                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], sem_vice(e)), r["fonte"],
+                                             classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"], sem_vice(e)))])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)
@@ -404,7 +499,7 @@ def gravar(eds: list[dict]) -> None:
                         L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
         # edição
         final = d["final"]
-        vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
+        vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] and not sem_vice(e) else ""   # edição sem campeão (2022 Clausura): sem vice
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),

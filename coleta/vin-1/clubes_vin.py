@@ -15,7 +15,9 @@ sem cidade na página, fica vazia). Os nomes de patrocinador saem ("Nemwil", "Un
   Leeward" de 2013/14 também); Parkside Rollers = Parkside Rollerz = Parkside Rovers (2013/14) = Parkside; Pepsi (Sion Hill,
   1998/99) = Sion Hill; Bequia United = Bequia, separado do United Force e do Zodiac (também de Bequia);
 - a seleção sub-20 do país jogou o campeonato ("Under-20" em 2003/04 e 2005/06, "National U-20" em 2010/11): "SVG Under-20";
-- homônimo de clube do banco leva o país: Hotspurs (São Vicente).
+- homônimo de clube do banco leva o país: Hotspurs (São Vicente);
+- Richmond Hill (só no ogol de 2014/15, "Richmond Hill FC", D-144): nenhum homônimo no banco (há Richmond, Richmond Athletic
+  e Richmond City, da Nova Zelândia, com outro nome de exibição).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 """
@@ -39,6 +41,7 @@ CLUBES: dict[str, tuple[str | None, str | None, str]] = {
     "Bequia United": _N("Bequia"), "United Force": _N("Bequia"), "Zodiac": _N("Bequia"), "SVG Under-20": _N(),
     "Awesome FC": _N(), "Largo Height": _N("Largo Height"), "Layou FC": _N("Layou"), "SV United": _N(), "Volcanoes": _N(),
     "Cowdrey Village": _N("Cowdrey Village"), "Rose Place": _N("Rose Place"), "Eagles": _N(), "Jappers": _N(),
+    "Richmond Hill": _N("Richmond Hill"),
 }
 
 REGRAS: list[tuple[str, str, int, int]] = [
@@ -61,6 +64,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"awesome( fc)?", "Awesome FC", 1950, 2100), (r"largo heights?", "Largo Height", 1950, 2100), (r"layou( fc)?", "Layou FC", 1950, 2100),
     (r"sv united( fc)?", "SV United", 1950, 2100), (r"volcanoes", "Volcanoes", 1950, 2100), (r"cowdrey village", "Cowdrey Village", 1950, 2100),
     (r"rose place", "Rose Place", 1950, 2100), (r"eagles", "Eagles", 1950, 2100), (r"jappers", "Jappers", 1950, 2100),
+    (r"richmond hill( united)?", "Richmond Hill", 1950, 2100),
 ]
 
 _LIXO = re.compile(r"\s*\([^)]*\)?|\[\[|\]\]")   # cidade entre parênteses: "Camdonia Chelsea SC (Lowmans)"

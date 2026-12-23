@@ -22,7 +22,8 @@ import outras_fontes  # noqa: E402
 from clubes_guy import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, NAO_REBAIXADOS, REBAIXADOS_OUTRAS_FONTES  # noqa: E402
+from explicacoes import (CORRIGE, EXPLICACOES, EXTRAS, MOTIVO_AJUSTE, NAO_REBAIXADOS, OBS_EDICAO,  # noqa: E402
+                         REBAIXADOS_OUTRAS_FONTES)
 from ler_rsssf import VICES_PAGINA, campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -35,8 +36,15 @@ NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "
               "Finalíssima": 7, "Triangulares": 4, "Disputa do 3º lugar": 4}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
-TOPS: dict[str, list] = {}
-TOPS_FONTE: dict[str, str] = {}
+# artilheiros: só onde duas fontes se conferem (D-75; GUY1-007). 2016/17, 2017/18, 2023, 2024 e 2025 só têm a Wikipédia en
+TOPS: dict[str, list] = {"2000/01": [("Matthew Pollard", "Netrockers", 16)],
+                         "2019": [("Delon Lanferman", "Den Amstel", 9)]}
+TOPS_FONTE: dict[str, str] = {
+    "2000/01": "RSSSF (guyana01: \"Top Scorers\") e Wikipédia en (GFF National Super League: \"Best scorers\")",
+    "2019": "RSSSF (guyana2019: \"Topscorers\") e Wikipédia en (GFF Elite League)"}
+# edições cuja 1ª fase (o "Round 1", sem título de fase reconhecido) é de mata-mata: 1992 jogo único (Champion of Champions,
+# mata-mata do começo ao fim) e 1998 ida e volta (NBIC: "two-legged knock-out system") (GUY1-006)
+PRIMEIRA_FASE_MATA = {"1992", "1998"}
 
 
 def nome_fase(f: str, fases: set[str]) -> str:
@@ -126,8 +134,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                       else r["pts"] - pontos(r["v"], r["e"], r["d"]))
             linhas.append({"clube": r["clube"], "pos_pagina": r.get("pos"), "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            "pts": r["pts"], "ajuste": ajuste, "obs": r.get("obs", ""),
-                           "motivo_ajuste": e.pontos_fora and ("pontos dos pênaltis nos empates (o ajuste é a diferença para "
-                                                               f"{pv} por vitória e 1 por empate; HON1-005)"),
+                           "motivo_ajuste": MOTIVO_AJUSTE.get((e.temporada, r["clube"])) or (
+                               e.pontos_fora and ("pontos dos pênaltis nos empates (o ajuste é a diferença para "
+                                                  f"{pv} por vitória e 1 por empate; HON1-005)")),
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     elif e.sem_jogos or e.incompleta:   # sem tabela: só o campeão e o vice (anos sem página e era amadora)
@@ -232,7 +241,7 @@ def gravar(eds: list[dict]) -> None:
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
-            mata = eh_mata(f) or (f == "Liguilla" and not grupos)
+            mata = eh_mata(f) or (f == "Liguilla" and not grupos) or (f == "" and e.temporada in PRIMEIRA_FASE_MATA)
             pares = Counter(frozenset((j["m"], j["v"])) for j in js)
             serie = ("jogo_unico" if max(pares.values(), default=1) == 1 else "ida_volta") if mata else "pontos_corridos"
             tipo = "mata_mata" if mata else ("grupos" if len(grupos) >= 2 else "liga")
@@ -400,6 +409,13 @@ def gravar(eds: list[dict]) -> None:
                         L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
         # edição
         final = d["final"]
+        # tabela parcial (D-37): clubes com jogos que não estão na classificação (GUY1-010)
+        fora = sorted(set(d["clubes"]) - {r["clube"] for r in final})
+        obs_ed = list(OBS_EDICAO.get(e.temporada, []))
+        if fora and final:
+            obs_ed.append(f"{len(fora)} clube{'s' if len(fora) > 1 else ''} com jogos fora da classificação (tabela parcial: só "
+                          f"{'o campeão e o vice' if len(final) == 2 else 'o campeão' if len(final) == 1 else 'parte dos clubes'}; "
+                          f"D-37): {', '.join(fora)}")
         vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
@@ -408,7 +424,8 @@ def gravar(eds: list[dict]) -> None:
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +
                                        (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else [])),
                              "; ".join(x for x in (e.obs, e.incompleta and f"jogos incompletos: {e.incompleta}", e.sem_campeao,
-                                                   e.pontos_fora and f"pontuação: {e.pontos_fora} (a classificação é a tabela publicada)")
+                                                   e.pontos_fora and f"pontuação: {e.pontos_fora} (a classificação é a tabela publicada)",
+                                                   *obs_ed)
                                        if x)])
         n_tab = 0 if e.sem_jogos or e.incompleta else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
@@ -531,8 +548,8 @@ def relatorio(eds: list[dict]) -> None:
               "jogos.", "",
               "**Fonte:** RSSSF (`data/coleta/guy-1/rsssf/`). A ESPN não cobre a liga; o ogol só para os escudos.", "",
               "**Clubes:** nomes e identidades no começo de `coleta/guy-1/clubes_guy.py` (Conquerors = Fruta Conquerors; GDF = "
-              "Guyana Defence Force; Police = Guyana Police Force; Bakewell Topp XX = Topp XX; dois Beacons, o YSM Beacons de "
-              "Bartica e o Beacon FC de Georgetown). Homônimos de clubes do banco levam o país: Arsenal, Botafogo, Santos e "
+              "Guyana Defence Force; Police = Guyana Police Force; Bakewell Topp XX = Topp XX; Pouderoyen = Seawall United (D-99); "
+              "dois Beacons, o Beacons (Bartica) e o Beacon FC de Georgetown, ex-YSM Beacon (D-100)). Homônimos de clubes do banco levam o país: Arsenal, Botafogo, Santos e "
               "Western Tigers (Guiana).", "",
               "**Pontos:** 3 por vitória.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",

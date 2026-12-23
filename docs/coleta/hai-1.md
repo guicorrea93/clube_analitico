@@ -47,7 +47,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 | 2002 Ouverture | 16 | 113 (112) | 195 | 1 | 1 / 0 | Roulado | RSSSF (haiti02) |
 | 2002 Clôture | 16 | 122 (120) | 261 | 1 | 1 / 0 | Racing Club Haïtien | RSSSF (haiti02) |
 | 2003 Ouverture | 16 | 125 (122) | 203 | 0 | 0 / 1 | Don Bosco | RSSSF (haiti03 + jogos da fase final) |
-| 2003 Clôture | 16 | 119 (119) | 206 | 0 | 0 / 1 | Roulado | RSSSF (haiti03) |
+| 2003 Clôture | 16 | 119 (119) | 209 | 0 | 0 / 1 | Roulado | RSSSF (haiti03) |
 | 2004/05 Ouverture | 16 | 120 (120) | 210 | 0 | 1 / 0 | AS Mirebalais | RSSSF (haiti05) |
 | 2004/05 Fermeture | 16 | 122 (120) | 253 | 0 | 1 / 0 | Baltimore | RSSSF (haiti05) |
 | 2005/06 Ouverture | 16 | 120 (120) | 204 | 16 | 1 / 0 | Baltimore | RSSSF (haiti06) |
@@ -210,11 +210,11 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 ### 2002 Ouverture
 
 - decidido fora de campo — Roulado FICA (2002-02-24): FICA dns, awarded 3-0
-- abandonado/suspenso, sem valer — Carioca Aigle Noir (2002-05-10): abandoned at 0-0 in 85'
+- abandonado/suspenso, sem valer — Carioca Aigle Noir (s/d): abandoned at 0-0 in 85'; data entre 10/05/2002 e 12/05/2002 (a página dá só o intervalo)
 
 ### 2002 Clôture
 
-- abandonado/suspenso, sem valer — Cavaly Carioca (2002-08-02)
+- abandonado/suspenso, sem valer — Cavaly Carioca (s/d): data entre 02/08/2002 e 04/08/2002 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Triomphe Don Bosco (2002-08-18): abandoned in 45'
 - decidido fora de campo — Excelsior Club Triomphe (2002-10-04): awarded 0-3, forfait Excelsior
 - decidido fora de campo — Baltimore Racing Club Haïtien (2002-10-09): awarded 0-3, forfait Baltimore
@@ -229,27 +229,25 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 - tabela publicada x jogos — haiti03:18: Valencia de Léogâne tabela [15, 4, 5, 6, 12, 15] jogos [13, 4, 4, 5, 12, 14] — a diferença vem de Valencia de Léogâne x Roulado (2003-04-06), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — haiti03:18: Roulado tabela [15, 3, 7, 5, 8, 12] jogos [13, 2, 6, 5, 6, 11] — a diferença vem de Violette x Roulado (2003-03-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - não jogado — Valencia de Léogâne Cavaly (2003-03-01): annulled; originally 0-1 but Cavaly
-- não jogado — Valencia de Léogâne Cavaly (2003-05-17): eventually win for Cavaly, presumably
+- não jogado — Valencia de Léogâne Cavaly (2003-05-17): eventually win for Cavaly, presumably by 0-1
 - abandonado/suspenso, sem valer — Violette Roulado (2003-03-23): annulled; originally 1-2 but Roulado Mar 30]                             fielded suspended players with the
-- não jogado — Violette Roulado (2003-05-20): eventually win for Roulado, presumably; jogo repetido (o primeiro foi suspenso)
+- não jogado — Violette Roulado (2003-05-20): eventually win for Roulado, presumably by 1-2; jogo repetido (o primeiro foi suspenso)
 - não jogado — AS Capoise Cavaly (2003-04-05): awarded 3-0 as Cavaly did not show,
 - anulado — Valencia de Léogâne 0-0 Roulado (2003-04-06): award later annulled]
-- não jogado — AS Capoise Cavaly (2003-05-20): eventually win for Capoise, presumably
+- não jogado — AS Capoise Cavaly (2003-05-20): eventually win for Capoise, presumably by 3-0 award
 
 ### 2003 Clôture
 
 - jogos adiados que a página não completa ("FICA ppd Baltimore"): Zénith, Cavaly, Baltimore e FICA com um jogo a menos ou um resultado diferente da tabela
-- tabela publicada x jogos — haiti03:276: Zénith tabela [15, 7, 3, 5, 15, 9] jogos [14, 7, 3, 4, 15, 6] — a diferença vem de FICA x Zénith (2003-09-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — haiti03:276: Cavaly tabela [15, 7, 3, 5, 15, 13] jogos [15, 6, 3, 6, 13, 15] — a diferença vem de Cavaly x Racing Club Haïtien (2003-11-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — haiti03:276: Baltimore tabela [14, 6, 4, 4, 15, 9] jogos [13, 5, 4, 4, 12, 9] — a diferença vem de AS Carrefour x Baltimore (2003-11-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — haiti03:276: FICA tabela [14, 6, 3, 5, 13, 9] jogos [13, 5, 3, 5, 10, 9] — a diferença vem de FICA x Zénith (2003-09-14), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — haiti03:276: Racing Club Haïtien tabela [15, 6, 3, 6, 14, 13] jogos [15, 7, 3, 5, 16, 11] — a diferença vem de Cavaly x Racing Club Haïtien (2003-11-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — haiti03:276: AS Carrefour tabela [15, 6, 3, 6, 14, 15] jogos [14, 6, 3, 5, 14, 12] — a diferença vem de AS Carrefour x Baltimore (2003-11-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- decidido fora de campo — FICA Zénith (2003-09-14): FICA dns; Zénith refuse to replay;
+- decidido fora de campo — FICA Zénith (2003-09-14): FICA dns; Zénith refuse to replay; awarded 3-0
 - decidido fora de campo — Roulado Valencia de Léogâne (2003-10-26): awarded 3-0 forfeit
 - decidido fora de campo — AS Carrefour Baltimore (2003-11-02): Baltimore dns; Carrefour refuse to
 - decidido fora de campo — Cavaly 2-1 Racing Club Haïtien (2003-11-02): replay; awarded 0-3]
-- decidido fora de campo — Cavaly Roulado (2003-12-13): awarded 0-3; match was abandoned
+- decidido fora de campo — Cavaly Roulado (s/d): awarded 0-3; match was abandoned; data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
 
 ### 2004/05 Ouverture
 
@@ -416,6 +414,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 2017 Clôture
 
+- o "Playoff" de 17/12 (Racing G 2-0 Mirebalais) desempatou a semifinal, cuja volta foi abandonada: é jogo da semifinal e entra na soma (RC5-113)
 - decidido fora de campo — Petit-Goâve Tempête (2017-11-19): awarded 3-0; abandoned at 2-0 in 70'
 - não jogado — Juventus des Cayes Racing des Gonaïves (2017-11-26): Racing dns due to transport problems
 
@@ -429,6 +428,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 2018 Clôture
 
+- o "Playoff" de 27/12 (Arcahaie 1-2 Don Bosco) foi a final que deu o título, depois da 2ª final abandonada no escuro: é jogo da final e entra na soma (RC5-113)
 - decidido fora de campo — Valencia de Léogâne Petit-Goâve (2018-09-20): awarded 0-3; abandoned at 0-1 in 72' due to crowd trouble
 - abandonado/suspenso, sem valer — Racing des Gonaïves Racing Club Haïtien (2018-09-20): abandoned at half-time due to insufficient security
 - abandonado/suspenso, sem valer — Tempête Don Bosco (2018-09-23): abandoned at 0-0 in 15' due to heavy rain
@@ -456,7 +456,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 ### 2020/21 Ouverture
 
 - decidido fora de campo — Juventus des Cayes Ouanaminthe (2020-10-04): awarded 3-0; not played due to colour clash
-- abandonado/suspenso, sem valer — Arcahaie Violette (2021-01-10): abandoned at 1-1 in 28' due to crowd trouble;
+- abandonado/suspenso, sem valer — Arcahaie Violette (2021-01-10): abandoned at 1-1 in 28' due to crowd trouble; awarded 0-3 on Jan 15 but that decision was revoked on Feb 6 and a replay ordered
 
 ### 2020/21 Clôture
 

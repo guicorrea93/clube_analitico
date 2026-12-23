@@ -22,7 +22,7 @@ import outras_fontes  # noqa: E402
 from clubes_gua import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, VICES_OUTRAS_FONTES  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, NAO_REBAIXADOS, VICES_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -32,6 +32,10 @@ from rsssf_concacaf import chave  # noqa: E402
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Segunda fase": 1, "Fase final": 3,
               "Quartas de final": 3, "Semifinal": 4, "Final": 6, "Desempate do título": 6}
+# parte de baixo da classificação pela tabela acumulada publicada (página, início, fim): a página dá só o resultado ("home
+# win", "draw") de 12 jogos do grupo do rebaixamento de 1998/99, e a soma dos jogos com placar (28 por clube) não é a campanha;
+# a tabela acumulada (fase regular + grupo, 32 jogos) traz os números e a ordem do 7º ao 12º (RC5-111)
+TABELA_ACUMULADA_PARTE: dict[str, tuple[str, int, int]] = {"1998/99": ("guat99", 319, 327)}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
 TOPS: dict[str, list] = {}
@@ -161,7 +165,29 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
+    if e.temporada in TABELA_ACUMULADA_PARTE:   # RC5-111: 7º ao 12º de 1998/99 pela tabela acumulada da página
+        import rsssf_concacaf
+        from ler_rsssf import linhas as _ls_pagina
+        pg, a, b = TABELA_ACUMULADA_PARTE[e.temporada]
+        tab = [t for l in _ls_pagina(pg)[a:b] if (t := rsssf_concacaf.linha_tabela(l))]
+        por_clube = {clube(re.sub(r"\s*\([^)]*\)?\s*$", "", t["nome"]).strip(), e.ano_inicio): t for t in tab}
+        resto = [r for r in linhas if r["clube"] not in por_clube]
+        parte = []
+        for c, t in sorted(por_clube.items(), key=lambda kv: kv[1]["pos"]):
+            r = next(r for r in linhas if r["clube"] == c)
+            r.update(j=t["j"], v=t["v"], e=t["e"], d=t["d"], gp=t["gp"], gc=t["gc"], pts=t["pts"],
+                     ajuste=t["pts"] - pontos(t["v"], t["e"], t["d"]), obs=t["obs"],
+                     fonte=f"RSSSF ({pg}, tabela acumulada: fase regular + grupo do rebaixamento)")
+            parte.append(r)
+        assert [t["pos"] for t in sorted(tab, key=lambda t: t["pos"])] == list(range(len(resto) + 1, len(linhas) + 1)), \
+            f"{e.temporada}: a tabela acumulada {pg}:{a} não é a parte de baixo da classificação"
+        linhas = resto + parte
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
+    if e.temporada in NAO_REBAIXADOS:   # rebaixamento desfeito pela página (RC5-110)
+        nome, motivo = NAO_REBAIXADOS[e.temporada]
+        r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
+        r["obs"] = classificacao_comum.REBAIXADO.sub("", r.get("obs") or "").strip()
+        r["nota"] = f"não rebaixado: {motivo}"
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)

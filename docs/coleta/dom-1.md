@@ -8,7 +8,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 **Fonte:** RSSSF (`data/coleta/dom-1/rsssf/`). A ESPN não cobre a liga; o ogol só para os escudos.
 
-**Clubes:** nomes e identidades no começo de `coleta/dom-1/clubes_dom.py` (CD/Deportivo/Atlético Pantoja; Barcelona FC = Barcelona Atlético; Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) = Moca FC; Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC; San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real separados). Homônimos de clubes do banco levam o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal (República Dominicana).
+**Clubes:** nomes e identidades no começo de `coleta/dom-1/clubes_dom.py` (CD/Deportivo/Atlético Pantoja; Barcelona FC = Barcelona Atlético = Bancredicard (nome de época, D-82); Escuela Jorge Bauger = Bauger FC; Don Bosco (Moca) = Moca FC; Don Bosco (Jarabacoa) = SDB Jarabacoa = Don Bosco Jarabacoa (2005-2014), separado do Jarabacoa FC (2018 em diante, D-81); "La Romana" de 2005 e 2007 separado do Delfines del Este (D-83); San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Baninter e Don Bosco Jarabacoa (D-85), Salcedo e Salcedo FC (D-86) separados; em 2006, as seleções provinciais com nome de clube de outro ano ficam em cadastros "(seleção provincial)", D-84). Homônimos de clubes do banco levam o país: Sporting (República Dominicana), Santos (República Dominicana), San Cristóbal FC (República Dominicana), Atlético San Cristóbal (República Dominicana).
 
 **Pontos:** 3 por vitória.
 
@@ -31,10 +31,10 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 | 1988 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UASD | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 1989 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UASD | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 1990 | 0 | 0 (0) | 0 | 0 | 0 / 0 | UASD | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
-| 1991 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Bancredicard | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
-| 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Bancredicard | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
+| 1991 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Barcelona Atlético | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
+| 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Barcelona Atlético | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | San Cristóbal FC (República Dominicana) | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
-| 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Bancredicard | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
+| 1994 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Barcelona Atlético | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Moca FC | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 1997 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Santos (República Dominicana) | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 1998 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Domingo Savio | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
@@ -43,7 +43,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 | 2001/02 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Baninter | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 2002/03 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Baninter | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 2004/05 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Pantoja | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
-| 2005 | 13 | 49 (49) | 148 | 1 | 0 / 0 | Jarabacoa FC | RSSSF (domrep06) |
+| 2005 | 13 | 49 (49) | 148 | 1 | 0 / 0 | Don Bosco Jarabacoa | RSSSF (domrep06) |
 | 2006 | 17 | 34 (34) | 157 | 6 | 0 / 0 | La Vega | lista de campeões da RSSSF (domrepchamp.html; campeão e vice) |
 | 2007 | 8 | 81 (80) | 230 | 183 | 0 / 1 | Barcelona Atlético | RSSSF (domrep07a) |
 | 2009 | 7 | 42 (42) | 109 | 75 | 1 / 0 | Atlético Pantoja | RSSSF (domrep09) |
@@ -56,7 +56,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 | 2017 | 10 | 95 (95) | 239 | 0 | 1 / 0 | Atlántico FC | RSSSF (domrep2017 + jogos da fase final) |
 | 2018 | 12 | 152 (152) | 424 | 1 | 2 / 0 | Cibao FC | RSSSF (domrep2018 + jogos da fase final) |
 | 2019 | 11 | 122 (122) | 270 | 7 | 2 / 0 | Atlético Pantoja | RSSSF (domrep2019 + jogos da fase final) |
-| 2020 | 8 | 32 (32) | 85 | 0 | 1 / 0 | Universidad O&M | RSSSF (domrep2020 + jogos da fase final) |
+| 2020 | 8 | 32 (32) | 85 | 0 | 2 / 0 | Universidad O&M | RSSSF (domrep2020 + jogos da fase final) |
 | 2021 | 10 | 126 (126) | 320 | 6 | 2 / 0 | Cibao FC | RSSSF (domrep2021 + jogos da fase final) |
 | 2022 | 8 | 92 (92) | 236 | 0 | 2 / 0 | Cibao FC | RSSSF (domrep2022 + jogos da fase final) |
 | 2023 | 9 | 109 (109) | 257 | 3 | 2 / 0 | Cibao FC | RSSSF (domrep2023 + jogos da fase final) |
@@ -87,6 +87,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 1975
 
+- campeão Moca FC pela lista da RSSSF; a mesma página da RSSSF também diz que o Moca foi 3º em 1975 ("Moca, who finished 4th in 1972, 2nd in 1973 and 3rd in 1975"); a Wikipédia es (Moca FC) conta o título de 1975 nos 13 do clube, e a en dá 1975 como "Unknown"
 - só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
 
 ### 1976
@@ -107,6 +108,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 1984
 
+- campeão Moca FC pela lista da RSSSF e pela Wikipédia es (Moca FC, 13 títulos); a Wikipédia en dá 1984 como "Unknown"
 - só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
 
 ### 1985
@@ -172,7 +174,8 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 2001/02
 
-- só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- vice Moca FC só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor: "2001-02 | Baninter Jarabacoa FC | Moca FC"); a RSSSF não dá o vice (DOM1-010)
+- só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada; o vice (Moca FC) só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor)
 
 ### 2002/03
 
@@ -180,7 +183,8 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 2004/05
 
-- só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada
+- vice Moca FC só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor: "2004-05 | Deportivo Pantoja | Moca FC"); a RSSSF não dá o vice (DOM1-010)
+- só o campeão (lista da RSSSF, domrepchamp.html): a RSSSF não tem página desta temporada; o vice (Moca FC) só pela Wikipédia es (Primera División de República Dominicana, tabela de campeões da Liga Mayor)
 
 ### 2005
 
@@ -189,18 +193,20 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 - semifinais Jarabacoa bt Sporting e Bayaguana bt La Romana: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - tabela domrep06:44 fora da conferência: tabela da Zona Norte depois da 2ª rodada
 - tabela domrep06:53 fora da conferência: tabela da Zona Sur depois da 2ª rodada
-- decidido fora de campo — Bayaguana Delfines del Este (2005-09-04): awarded 0-2, Bayaguana dns
-- abandonado/suspenso, sem valer — Flamingo de Mendoza Bayaguana (2005-09-11): abandoned at 2-2, Flamingo protested
+- decidido fora de campo — Bayaguana La Romana (2005-09-04): awarded 0-2, Bayaguana dns
+- abandonado/suspenso, sem valer — Flamingo de Mendoza Bayaguana (2005-09-11): abandoned at 2-2, Flamingo protested referee decision, who then abandoned
 - vitória do mandante sem placar conhecido — San Cristóbal FC (República Dominicana) Flamingo de Mendoza (2005-09-18)
-- abandonado/suspenso, sem valer — Salcedo Jarabacoa FC (2005-10-16): abandoned at 0-1 due to rain
-- decidido fora de campo — Sporting (República Dominicana) UCE (2005-11-26): awarded 3-0, UCE dns
-- vitória do mandante sem placar conhecido — Jarabacoa FC Sporting (República Dominicana) (2005-12-10)
-- vitória do mandante sem placar conhecido — Bayaguana Delfines del Este (2005-12-10)
+- abandonado/suspenso, sem valer — Salcedo Don Bosco Jarabacoa (2005-10-16): abandoned at 0-1 due to rain
+- decidido fora de campo — Sporting (República Dominicana) UCE (s/d): awarded 3-0, UCE dns; data entre 26/11/2005 e 27/11/2005 (a página dá só o intervalo)
+- vitória do mandante sem placar conhecido — Don Bosco Jarabacoa Sporting (República Dominicana) (s/d)
+- vitória do mandante sem placar conhecido — Bayaguana La Romana (s/d)
 
 ### 2006
 
 - Campeonato Nacional (XXXVII Torneo Nacional): sem Liga Mayor em 2006, a competição mais alta do ano; a página tem só três rodadas e algumas datas da 1ª fase (por zona, sem tabelas) e o mata-mata; a classificação é o campeão (La Vega) e o vice da final (San Cristóbal)
 - "Under-17" (Zona Este) é a seleção sub-17 da República Dominicana
+- equipes das províncias (D-84, DOM1-007): nenhuma se liga a clube; San Cristóbal, La Romana, Puerto Plata, Bayaguana, Salcedo e Castillo, que têm o nome de um clube de outro ano, ficam em cadastros "(seleção provincial)"
+- campeão: a RSSSF (lista e página) dá "La Vega", a Wikipédia es "La Vega (selección provincial)"; a Wikipédia en dá o título ao Domingo Savio (La Vega): fica o da RSSSF
 
 ### 2007
 
@@ -208,11 +214,11 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 - Casa España bt Dep. Pantoja e Barcelona bt Jarabacoa: vitória sem placar ("bt", "beat"): entra como vitória do primeiro clube, sem placar conhecido (como no sur-1)
 - campeão Barcelona FC, vice Deportivo Pantoja ("Runners-Up" da página e a tabela)
 - tabela publicada x jogos — domrep07a:19: Moca FC tabela [20, 10, 6, 4, 41, 22] jogos [19, 10, 5, 4, 41, 22] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — domrep07a:19: Jarabacoa FC tabela [20, 9, 4, 7, 29, 21] jogos [19, 9, 3, 7, 29, 21] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — domrep07a:19: Don Bosco Jarabacoa tabela [20, 9, 4, 7, 29, 21] jogos [19, 9, 3, 7, 29, 21] — faltam 1 jogo(s) do clube na página
 - vitória do mandante sem placar conhecido — Casa de España Atlético Pantoja (s/d)
-- vitória do mandante sem placar conhecido — Barcelona Atlético Jarabacoa FC (2007-08-29)
+- vitória do mandante sem placar conhecido — Barcelona Atlético Don Bosco Jarabacoa (2007-08-29)
 - não jogado — Casa de España Montellano (2007-10-07): Montellano dns
-- não jogado — Jarabacoa FC Barcelona Atlético (2007-10-07): referees dns
+- não jogado — Don Bosco Jarabacoa Barcelona Atlético (2007-10-07): referees dns
 
 ### 2009
 
@@ -223,7 +229,7 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 - "remaining matches not played due to irrelevance": os jogos que faltavam não foram jogados (n/p)
 - decidido fora de campo — San Cristóbal FC (República Dominicana) Universidad O&M (2010-06-20): apparently awarded 0-2;
 - não jogado — Bauger FC Atlético Pantoja (2010-09-22)
-- não jogado — Bauger FC Jarabacoa FC (2010-10-31)
+- não jogado — Bauger FC Don Bosco Jarabacoa (2010-10-31)
 - não jogado — San Cristóbal FC (República Dominicana) Barcelona Atlético (2010-10-31)
 - não jogado — Domingo Savio Moca FC (2010-10-31)
 - não jogado — Atlético Pantoja Universidad O&M (2010-10-31)
@@ -238,16 +244,19 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 2014
 
-- não jogado — Domingo Savio Jarabacoa FC (2014-06-18)
+- não jogado — Domingo Savio Don Bosco Jarabacoa (2014-06-18)
 
 ### 2015
 
-- decidido fora de campo — Atlético San Cristóbal (República Dominicana) Moca FC (2015-04-26): awarded 0-3; abandoned at 1-1 due to
+- corrigido — Moca FC x Bauger FC (2015-03-08): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube (Moca x Bauger no Estadio Bragaña García, casa do Moca)
+- corrigido — Bauger FC x Moca FC (2015-05-17): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube
+- decidido fora de campo — Atlético San Cristóbal (República Dominicana) Moca FC (2015-04-26): awarded 0-3; abandoned at 1-1 due to crowd trouble
 - abandonado/suspenso, sem valer — Atlético Vega Real Barcelona Atlético (2015-05-31): abandoned at 0-0 at half-time
 
 ### 2016
 
-- sem ocorrências
+- corrigido — Moca FC x Cibao FC (2016-05-28): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- corrigido — Moca FC x Atlético Pantoja (2016-06-19): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
 
 ### 2017
 
@@ -255,11 +264,15 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 2018
 
+- corrigido — Atlético Pantoja x Universidad O&M (2018-04-15): o transfermarkt dá o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- corrigido — Atlético San Francisco x Atlético Pantoja (2018-05-27): o transfermarkt dá o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
 - decidido fora de campo — Atlético Vega Real Delfines del Este (2018-07-28): awarded 3-0, Delfines dns due to player strike
 
 ### 2019
 
 - Apertura e Clausura são fases da edição; a Gran Final entre os campeões dos dois (Atlético Pantoja x Cibao FC) decide o título; a Tabla Anual fica fora do trecho
+- classificação pela D-02 (DOM1-002): campeão, vice, o finalista do Clausura (Atlético San Cristóbal), os semifinalistas do Apertura e do Clausura (pelos pontos de todos os jogos) e os que não passaram da fase de liga
+- Moca FC com 1 ponto a menos (DOM1-003): a tabela do Clausura dá "13 [-1]" e "NB: Moca 1 point deducted for incidents at semifinal Apertura" (a Tabla Anual também: 29 [-1]); a punição vai para a classificação final
 
 ### 2020
 
@@ -275,16 +288,20 @@ Gerado por `python coleta/dom-1/importar.py`. Pacote em `data/coleta/dom-1/pacot
 
 ### 2023
 
-- sem ocorrências
+- corrigido — Atlético Vega Real x Atlético Pantoja (2023-04-12): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- corrigido — Cibao FC x Atlántico FC (2023-08-05): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
+- corrigido — Moca FC x Atlético Pantoja (2023-08-12): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube
+- corrigido — Atlético Pantoja x Moca FC (2023-09-23): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube
 
 ### 2024
 
+- corrigido — Universidad O&M x Moca FC (2024-03-09): o transfermarkt e a Wikipédia (es) dão o mando ao outro clube, e a página fica com o mesmo mando nos dois turnos
 - abandonado/suspenso, sem valer — Atlético Vega Real Atlético Pantoja (2024-04-26): abandoned in 36' due to
 - decidido fora de campo — Atlántico FC Universidad O&M (2024-06-15): awarded 0-3; abandoned at 0-1 in 45+3'
 
 ### 2025/26
 
-- Atlético San Cristóbal excluído pela FIFA (manipulação de resultados) no meio da temporada: os jogos que faltavam foram dados aos adversários (3-0)
+- Atlético San Cristóbal excluído pela FIFA (manipulação de resultados) no meio da temporada: os jogos que faltavam foram dados aos adversários (3-0); rebaixado à LDF Expansión (DOM1-004)
 - decidido fora de campo — Jarabacoa FC Atlético Pantoja (2025-08-29): awarded 0-2; originally 0-4, Jarabacoa
 - decidido fora de campo — Moca FC Atlético San Cristóbal (República Dominicana) (2025-11-22): awarded 3-0
 - decidido fora de campo — Atlántico FC Atlético San Cristóbal (República Dominicana) (2025-11-29): awarded 3-0

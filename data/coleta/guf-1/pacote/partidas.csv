@@ -1244,7 +1244,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0039,2008/09,Fase única,,9,2009-01-10,,CSC de Cayenne,ASC Le Geldar,0,1,,,,,,,RSSSF,rsssf:frguy09:87,,
 2008-09-0040,2008/09,Fase única,,9,2009-01-10,,EF Iracoubo,US Matoury,2,1,,,,,,,RSSSF,rsssf:frguy09:88,,
 2008-09-0041,2008/09,Fase única,,9,2009-01-10,,US Macouria,US Sinnamary,2,0,,,,,,,RSSSF,rsssf:frguy09:89,,
-2008-09-0042,2008/09,Fase única,,9,2009-01-10,,ASC Remire,AS Oyapock,1,0,,,,,,,RSSSF,rsssf:frguy09:90,,abandoned as Oyapock were left with 7 players;
+2008-09-0042,2008/09,Fase única,,9,2009-01-10,,ASC Remire,AS Oyapock,1,0,,,,,,,RSSSF,rsssf:frguy09:90,,abandoned as Oyapock were left with 7 players; result apparently stands
 2008-09-0043,2008/09,Fase única,,10,2009-01-17,,AJ Saint-Georges,ASC Remire,3,1,,,,,,,RSSSF,rsssf:frguy09:93,,
 2008-09-0044,2008/09,Fase única,,10,2009-01-17,,AS Oyapock,Cosma Foot,1,3,,,,,,,RSSSF,rsssf:frguy09:94,,
 2008-09-0045,2008/09,Fase única,,10,2009-01-17,,ASC Agouado,CSC de Cayenne,0,3,,,,,,,RSSSF,rsssf:frguy09:95,,
@@ -1406,7 +1406,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0069,2009/10,Fase única,,12,2010-01-09,,US Matoury,US Macouria,4,1,,,,,,,RSSSF,rsssf:frguy2010:165,,
 2009-10-0070,2009/10,Fase única,,12,2010-01-09,,ASC Le Geldar,ASC Agouado,1,2,,,,,,,RSSSF,rsssf:frguy2010:166,,
 2009-10-0071,2009/10,Fase única,,12,2010-01-09,,Cosma Foot,US Sinnamary,1,1,,,,,,,RSSSF,rsssf:frguy2010:167,,
-2009-10-0072,2009/10,Fase única,,12,2010-01-09,,CSC de Cayenne,ASC Remire,0,3,,,awd,,,,RSSSF,rsssf:frguy2010:168,,"decidido fora de campo; awarded 0-3; originally 1-0, CSCC"
+2009-10-0072,2009/10,Fase única,,12,2010-01-09,,CSC de Cayenne,ASC Remire,0,3,,,awd,,,,RSSSF,rsssf:frguy2010:168,,"decidido fora de campo; awarded 0-3; originally 1-0, CSCC used suspended player"
 2009-10-0073,2009/10,Fase única,,13,2010-01-15,,Olympique de Cayenne,ASC Le Geldar,0,1,,,,,,,RSSSF,rsssf:frguy2010:172,,
 2009-10-0074,2009/10,Fase única,,13,2010-01-15,,US Sinnamary,CSC de Cayenne,1,2,,,,,,,RSSSF,rsssf:frguy2010:173,,
 2009-10-0075,2009/10,Fase única,,13,2010-01-16,,US Macouria,ASC Agouado,0,1,,,,,,,RSSSF,rsssf:frguy2010:175,,
@@ -2883,7 +2883,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0115,2022/23,Primeira fase,B,9,2022-12-10,,EF Iracoubo,US Matoury,1,3,,,,,,,RSSSF,rsssf:frguy2023:332,,
 2022-23-0116,2022/23,Primeira fase,B,9,2022-12-10,,USL Montjoly,ASC Ouest,2,4,,,,,,,RSSSF,rsssf:frguy2023:333,,
 2022-23-0117,2022/23,Primeira fase,B,9,2022-12-10,,AS Etoile Matoury,SC Kouroucien,2,2,,,,,,,RSSSF,rsssf:frguy2023:334,,
-2022-23-0118,2022/23,Primeira fase,B,9,2023-05-06,,ASC Agouado,AJ Saint-Georges,,,,,awd,,,,RSSSF,rsssf:frguy2023:336,,"placar em campo 5-0; derrota dada aos dois clubes (0-0 para o ASC Agouado e 0-5 para o AJ Saint-Georges, como a tabela conta); replay; awarded  0-0 loss to Agouado;"
+2022-23-0118,2022/23,Primeira fase,B,9,2023-05-06,,ASC Agouado,AJ Saint-Georges,,,,,awd,,,,RSSSF,rsssf:frguy2023:336,,"placar em campo 5-0; derrota dada aos dois clubes (0-0 para o ASC Agouado e 0-5 para o AJ Saint-Georges, como a tabela conta); replay; awarded  0-0 loss to Agouado; result stood for St.-Georges"
 2022-23-0119,2022/23,Primeira fase,B,10,2023-02-08,,USL Montjoly,CSC de Cayenne,1,3,,,,,,,RSSSF,rsssf:frguy2023:340,,
 2022-23-0120,2022/23,Primeira fase,B,10,2023-02-08,,AJ Saint-Georges,Loyola OC,1,1,,,,,,,RSSSF,rsssf:frguy2023:341,,
 2022-23-0121,2022/23,Primeira fase,B,10,2023-02-11,,EF Iracoubo,ASC Agouado,0,2,,,,,,,RSSSF,rsssf:frguy2023:343,,

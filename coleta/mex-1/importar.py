@@ -27,7 +27,7 @@ import outras_fontes  # noqa: E402
 from clubes_mex import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import CAIU_E_FICOU, CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -216,6 +216,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
+    if e.temporada in CAIU_E_FICOU:   # caiu em campo e ficou pela franquia (RC5-112): segue rebaixado, com o motivo
+        nome, motivo = CAIU_E_FICOU[e.temporada]
+        r = next(r for r in linhas if r["clube"] == nome)
+        assert classificacao_comum.REBAIXADO.search(r.get("obs") or ""), f"{e.temporada}: {nome} sem a marca de rebaixado"
+        r["nota"] = motivo
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)

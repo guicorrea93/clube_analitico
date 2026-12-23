@@ -220,7 +220,7 @@ Gerado por `python coleta/skn-1/importar.py`. Pacote em `data/coleta/skn-1/pacot
 
 ### 2007/08
 
-- abandonado/suspenso, sem valer — Conaree Mantab (2007-10-25): abandoned at 2-0 in 68' due to
+- abandonado/suspenso, sem valer — Conaree Mantab (2007-10-25): abandoned at 2-0 in 68' due to heavy rain
 
 ### 2008/09
 

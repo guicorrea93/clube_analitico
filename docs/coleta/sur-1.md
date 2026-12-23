@@ -16,7 +16,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 |---|---|---|---|---|---|---|---|
 | 1923/24 | 8 | 42 (42) | 62 | 0 | 1 / 0 | Olympia | RSSSF (suri24) |
 | 1925 | 5 | 21 (20) | 35 | 0 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri25) |
-| 1926 | 6 | 12 (12) | 18 | 0 | 0 / 1 | Ajax de Paramaribo | RSSSF (suri26) |
+| 1926 | 6 | 12 (12) | 13 | 0 | 0 / 1 | Ajax de Paramaribo | RSSSF (suri26) |
 | 1928 | 8 | 12 (12) | 27 | 0 | 0 / 0 | Ajax de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
 | 1929 | 7 | 10 (10) | 20 | 0 | 0 / 0 | None | - |
 | 1930/31 | 6 | 15 (12) | 35 | 0 | 1 / 0 | Blauw-Wit-Excelsior | RSSSF (suri31) |
@@ -36,7 +36,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1953 | 6 | 21 (21) | 102 | 0 | 0 / 0 | Robinhood | RSSSF (suri53) |
 | 1954/55 | 6 | 28 (28) | 152 | 0 | 0 / 0 | Robinhood | RSSSF (suri54) |
 | 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
-| 1955/56 | 10 | 33 (33) | 141 | 0 | 0 / 0 | Robinhood | RSSSF (suri55) |
+| 1955/56 | 10 | 33 (33) | 141 | 0 | 0 / 0 | Robinhood | RSSSF (suri55, Top Final Table) |
 | 1956 | 6 | 21 (21) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri56, tabela parcial) |
 | 1957/58 | 6 | 6 (6) | 30 | 0 | 0 / 0 | Voorwaarts | RSSSF (suri57, tabela parcial) |
 | 1958 | 6 | 17 (17) | 66 | 0 | 1 / 0 | None | RSSSF (suri58) |
@@ -52,12 +52,12 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1968 | 9 | 20 (20) | 70 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
 | 1969 | 9 | 39 (39) | 147 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri69) |
 | 1970 | 9 | 25 (25) | 91 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri70) |
-| 1971 | 9 | 22 (22) | 75 | 0 | 0 / 0 | Robinhood | RSSSF (suri71) |
-| 1973/74 | 10 | 30 (30) | 107 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73, tabela parcial) |
+| 1971 | 9 | 22 (22) | 75 | 0 | 0 / 0 | Robinhood | RSSSF (suri71, Top Final Table) |
+| 1973/74 | 10 | 30 (30) | 107 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73) |
 | 1974 | 10 | 87 (87) | 271 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri74) |
-| 1975/76 | 10 | 68 (68) | 229 | 0 | 0 / 0 | Robinhood | RSSSF (suri75) |
-| 1976/77 | 10 | 24 (24) | 87 | 0 | 0 / 0 | Robinhood | RSSSF (suri76, tabela parcial) |
-| 1977/78 | 10 | 27 (27) | 81 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77, tabela parcial) |
+| 1975/76 | 10 | 68 (68) | 229 | 0 | 0 / 0 | Robinhood | RSSSF (suri75, Top Final Table) |
+| 1976/77 | 10 | 24 (24) | 87 | 0 | 0 / 0 | Robinhood | RSSSF (suri76) |
+| 1977/78 | 10 | 27 (27) | 81 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77) |
 | 1978 | 10 | 25 (25) | 88 | 0 | 0 / 0 | Leo Victor | RSSSF (suri78) |
 | 1979/80 | 10 | 19 (19) | 77 | 0 | 0 / 0 | Robinhood | RSSSF (suri79) |
 | 1980/81 | 10 | 20 (20) | 54 | 0 | 0 / 0 | Robinhood | RSSSF (suri80) |
@@ -123,14 +123,16 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 ### 1926
 
 - o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página ("drw"): fica fora; a tabela o conta
+- Excelsior e Transvaal desistiram e tiveram todos os resultados anulados (o 5-0 dado ao Ajax sobre o Transvaal também): ficam no fim, sem números e sem a marca de rebaixado, pois foram readmitidos em abril de 1927 (RC5-117)
 - tabela publicada x jogos — suri26:22: M.V.V. de Paramaribo tabela [3, 0, 3, 0, 2, 2] jogos [2, 0, 2, 0, 2, 2] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — suri26:22: Blauw-Wit tabela [3, 0, 2, 1, 1, 5] jogos [2, 0, 1, 1, 1, 5] — faltam 1 jogo(s) do clube na página
+- corrigido — Ajax de Paramaribo x Transvaal de Paramaribo (1926-09-26): o 5-0 dado ao Ajax foi anulado com os outros resultados do Transvaal, que desistiu («all results annulled»): fica fora da soma
 - anulado — Ajax de Paramaribo 2-0 Excelsior de Paramaribo (1926-07-18): annulled
 - anulado — M.V.V. de Paramaribo 1-0 Transvaal de Paramaribo (1926-08-01): annulled
 - anulado — Excelsior de Paramaribo 0-2 M.V.V. de Paramaribo (1926-08-15): annulled
 - anulado — Voorwaarts 3-2 Transvaal de Paramaribo (1926-08-22): annulled
 - não jogado — Excelsior de Paramaribo Blauw-Wit (1926-09-05)
-- decidido fora de campo — Ajax de Paramaribo Transvaal de Paramaribo (1926-09-26): annulled; awarded 5-0, Transvaal dns
+- anulado — Ajax de Paramaribo Transvaal de Paramaribo (1926-09-26): annulled; awarded 5-0, Transvaal dns
 - não jogado — Blauw-Wit Transvaal de Paramaribo (1926-11-28)
 
 ### 1928
@@ -211,6 +213,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1950/51
 
+- P.V.V. sem a marca de rebaixado: perdeu a repescagem para o Xerxes, que subiu, mas a página diz que «P.V.V. remained at the top level» (joga 1952; RC5-114)
 - corrigido — Transvaal de Paramaribo x None (1951-06-24): jogo de homenagem ("Erewedstrijd") do Transvaal contra a seleção da S.V.B. ("S.V.B. XI"): não é da liga
 
 ### 1952
@@ -232,6 +235,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1955/56
 
+- Robinhood com a linha da Top Final Table (8 J, 6-1-1, 39-8, 13 pts) e não a da tabela de 05/06; Billiton rebaixado pela frase «Billiton S.C., N.A.K.S. and P.V.V. relegated» (RC5-118)
 - anulado — Robinhood 3-2 Voorwaarts (1955-06-05): annulled after protest Voorwaarts; replayed Feb 3, 1956, as it was relevant for first place
 - anulado — Voorwaarts 18-0 Bintang Merah (1955-06-26): annulled; Ursie Samsey scored 8 goals
 - anulado — M.V.V. de Paramaribo 9-1 Bintang Merah (1955-07-10): annulled
@@ -242,7 +246,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1956
 
-- sem ocorrências
+- sem vice: a lista da RSSSF só dá o campeão e a única tabela é a do meio do campeonato («at halfway stage»), que fica como ordem dos 6, com essa observação (RC5-116)
 
 ### 1957/58
 
@@ -273,7 +277,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1962
 
-- sem ocorrências
+- Coronie Boys com a punição de 2 pontos da página («walking off with 15 minutes left to play»): 15 pts, 4º, e o Voorwaarts 3º, como na tabela de 03/12 (RC5-119); o último jogo, Leo Victor x Coronie Boys (09/12), não tem resultado
 
 ### 1963/64
 
@@ -342,10 +346,11 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1976/77
 
-- sem ocorrências
+- Robinhood com a linha da Top Final Table (18 J, 15-1-2, 60-9, 31 pts); os outros na ordem da tabela de 21/03, só com jogos e pontos (RC5-115)
 
 ### 1977/78
 
+- os 4 do Championship Playoff pela tabela final dele (Voorwaarts, Transvaal, Robinhood, M.V.V.); os outros 6 pelas tabelas de 10/01 dos dois grupos da 1ª fase, por pontos; Coronie Boys e Paloeloe rebaixados (RC5-115)
 - vitória do mandante sem placar conhecido — Transvaal de Paramaribo Voorwaarts (s/d)
 
 ### 1978
@@ -487,7 +492,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 - anulado — FCS Nacional 1-1 Jai Hanuman (2010-03-20): annulled
 - anulado — Boskamp 3-2 FCS Nacional (2010-03-27): annulled
 - abandonado/suspenso, sem valer — Transvaal de Paramaribo Robinhood (2010-03-28): abandoned at 0-2 at half-time
-- anulado — FCS Nacional 3-3 Leo Victor (2010-04-24): annulled
+- anulado — FCS Nacional 3-3 Leo Victor (s/d): annulled; data entre 24/04/2010 e 25/04/2010 (a página dá só o intervalo)
 - não jogado — FCS Nacional Robinhood (2010-05-09)
 
 ### 2010/11
@@ -512,7 +517,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 2015/16
 
-- não jogado — Notch Leo Victor (2016-04-02): pitch not prepared by hosts; Notch 3 points deducted;
+- não jogado — Notch Leo Victor (2016-04-02): pitch not prepared by hosts; Notch 3 points deducted; the match was not refixtured due to irrelevance
 
 ### 2016/17
 

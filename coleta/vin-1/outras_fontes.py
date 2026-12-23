@@ -1,5 +1,6 @@
-"""Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Em Antígua e Barbuda não há 2ª fonte dos jogos: a ESPN não
-cobre a liga e o ogol fica só para os escudos (data/cache/ogol-vin-1/); as funções ficam para quando houver.
+"""Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Em São Vicente e Granadinas a ESPN não cobre a liga; o
+ogol (cache da coleta, data/cache/ogol-vin-1/) serve para os escudos e, na edição sem página da RSSSF (2014/15, D-144), é a
+fonte dos jogos (jogos_ogol). As funções de casar ficam para quando houver outra fonte.
 """
 from __future__ import annotations
 
@@ -98,6 +99,26 @@ def ogol(e: Edicao, jogos: list[dict]) -> dict:
     eds = Counter(g["edicao"] for g in ligado.values())
     ed = eds.most_common(1)[0][0] if eds else None
     return {"ligado": ligado, "codigo": codigo, "n": sum(1 for g in fonte if g["edicao"] == ed), "edicao": ed}
+
+
+def jogos_ogol(id_ogol: int, ano: int, corte_fase_final: str, grupos: dict[str, set[str]]) -> list[dict]:
+    """Jogos de uma edição do ogol (data/cache/ogol-vin-1/<id>.json) como EXTRAS da edição: até `corte_fase_final` a fase de
+    zonas (grupo pelo conjunto de clubes de `grupos`), dali em diante a "Fase final". O ogol dá a rodada de cada fase ("R1" a
+    "R7" nas duas) e a data da rodada (não a do jogo: VIN1-017), que entra com o aviso."""
+    pasta = PASTA_DADOS.parent.parent / "cache" / "ogol-vin-1"
+    saida = []
+    nome = lambda n: clube(n[:-3] if n.endswith(" FC") else n, ano)  # noqa: E731   ("Prospect United FC")
+    for g in sorted(json.loads((pasta / f"{id_ogol}.json").read_text(encoding="utf-8")), key=lambda g: (g["data"], int(g["id"]))):
+        m, v = nome(g["mandante"]), nome(g["visitante"])
+        assert m and v, (g["mandante"], g["visitante"])
+        final = g["data"] >= corte_fase_final
+        grupo = "" if final else next(k for k, cs in grupos.items() if m in cs)
+        assert final or v in grupos[grupo], (m, v)
+        saida.append({"mandante": m, "visitante": v, "gm": g["gols_mandante"], "gv": g["gols_visitante"],
+                      "fase": "Fase final" if final else "", "grupo": grupo, "rodada": g["rodada"], "data": g["data"],
+                      "fonte": "ogol", "fonte_id": f"ogol:{g['id']}", "nomes": (g["mandante"], g["visitante"]),
+                      "obs": "data do ogol (a da rodada; pode não ser a do jogo)"})
+    return saida
 
 
 # ------------------------------------------------------------------------------------------------ ESPN

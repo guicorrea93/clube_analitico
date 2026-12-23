@@ -38,7 +38,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 21.
 - **Edições com alguma tabela divergente** (5; motivo no relatório, na edição): 1995/96, 1996/97, 2000/01, 2001/02, 2007/08.
 - **Edições sem tabela para conferir** (37): 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1997/98, 1998/99, 1999/00, 2010/11, 2020/21.
-- **Edições com menos jogos que o esperado:** 2000/01 (53 de 56), 2001/02 (54 de 56), 2003/04 (57 de 56), 2014/15 (91 de 90), 2025/26 (91 de 90).
+- **Edições com menos jogos que o esperado:** 2000/01 (53 de 56), 2001/02 (54 de 56).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2003/04 (57 de 56), 2014/15 (91 de 90), 2025/26 (91 de 90).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -49,8 +50,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 7 | 17 | 65% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 39 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 268 | 43% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 590 | 95% | 0% | 100% | 0% | 0% | 0% | 36% | 0.0 |
+| 1990s | 10 | 268 | 17% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 590 | 91% | 0% | 100% | 0% | 0% | 0% | 36% | 0.0 |
 | 2010s | 10 | 892 | 100% | 0% | 100% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 6 | 517 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

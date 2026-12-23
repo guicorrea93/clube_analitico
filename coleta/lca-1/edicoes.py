@@ -187,3 +187,17 @@ next(x for x in EDICOES if x.temporada == "2015").fases = [(r"^Playoff 1st-4th P
 for _x in EDICOES:
     if _x.temporada in ("2000", "2003/04", "2005/06"):
         _x.pontos_fora = "3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto (RSSSF: \"score draws yield 2 points\")"
+    elif _x.temporada == "1999":   # a tabela só com os pontos: a página presume a mesma regra (LCA1-009)
+        _x.pontos_fora = ("3 por vitória; empate com gols: 2 pontos; 0-0: 1 ponto, presumido pela RSSSF (\"it is assumed score "
+                          "draws gave 2 points to both teams\")")
+
+# observação da edição
+# 2016 (D-134, LCA1-001): os rebaixados que a página dá fora da tabela (só os 3 primeiros; do 4º ao 8º ninguém sabe): sem
+# posição, ficam aqui
+next(x for x in EDICOES if x.temporada == "2016").obs = (
+    "rebaixados: Ciceron Seagulls e Rovers United (RSSSF: \"Relegated: Ciceron Seagulls, Rovers United\"); a página só tem os 3 "
+    "primeiros da tabela final e a Wikipédia en diz que não se sabe quem ficou do 4º ao 8º, então os dois ficam sem posição")
+# 2018 (D-75, LCA1-002): artilheiro só com duas fontes que se conferem
+next(x for x in EDICOES if x.temporada == "2018").obs = (
+    "artilheiro fora (D-75): a RSSSF dá 6 gols a Randolph Peltier (Northern United) e Lincoln Phillip (Big Players); a Wikipédia en "
+    "dá 7 a Peltier e 6 a Phillip")

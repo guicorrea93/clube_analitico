@@ -2,7 +2,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1956-0003,Casino Español,José Doce,12,,normal,RSSSF
 1956-0003,Casino Español,José Doce,21,,normal,RSSSF
 1956-0003,Diablos Rojos (Santiago de Cuba),Carlos M. Faraudi,78,,penalti,RSSSF
-1999-00-0084,Matanzas,Grupo C vs Grupo D,,,normal,RSSSF
 1999-00-0122,Pinar del Río,Carlos Torres,,,normal,RSSSF
 1999-00-0123,Villa Clara,Rudy Lay,23,,normal,RSSSF
 1999-00-0123,Villa Clara,Ariel Alvarez,49,,normal,RSSSF
@@ -114,7 +113,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0010,Pinar del Río,Yorlandy Puente,89,,normal,RSSSF
 2004-05-0011,Villa Clara,Maikel Galindo,55,,normal,RSSSF
 2004-05-0012,Cienfuegos,Manuel Abreu,75,,normal,RSSSF
-2004-05-0012,Industriales,Didier Castillo,77,,penalti,RSSSF
+2004-05-0012,Industriales (1999),Didier Castillo,77,,penalti,RSSSF
 2004-05-0013,Ciego de Ávila,Félix Moreno,35,,normal,RSSSF
 2004-05-0013,Ciego de Ávila,Alaín Cervantes,38,,normal,RSSSF
 2004-05-0014,Camagüey,Alberto Martínez,19,,normal,RSSSF
@@ -145,11 +144,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0026,Villa Clara,E. Díaz,5,,penalti,RSSSF
 2004-05-0026,Villa Clara,Serguey Prado,43,,normal,RSSSF
 2004-05-0026,Provincia de La Habana,Julio Montano,20,,normal,RSSSF
-2004-05-0027,Industriales,Jimmy Fernández,83,,normal,RSSSF
+2004-05-0027,Industriales (1999),Jimmy Fernández,83,,normal,RSSSF
 2004-05-0029,Granma,Ramón Ocaña,19,,normal,RSSSF
 2004-05-0029,Sancti Spíritus,Carlos Madrigal,53,,normal,RSSSF
 2004-05-0032,Las Tunas,Yosvani Márquez,10,,normal,RSSSF
-2004-05-0032,Azucareros (Cuba),Julio Morales,55,,normal,RSSSF
+2004-05-0032,Azucareros (2004),Julio Morales,55,,normal,RSSSF
 2004-05-0034,Villa Clara,Serguey Prado,36,,normal,RSSSF
 2004-05-0034,Villa Clara,Serguey Prado,74,,normal,RSSSF
 2004-05-0034,Villa Clara,Michel Alvarez,68,,normal,RSSSF
@@ -157,7 +156,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0036,Sancti Spíritus,Carlos Madrigal,50,,normal,RSSSF
 2004-05-0038,Camagüey,Armando Cruz,40,,normal,RSSSF
 2004-05-0039,Las Tunas,Maikel Celada,55,,normal,RSSSF
-2004-05-0040,Industriales,Kasube Amikale,45,,normal,RSSSF
+2004-05-0040,Industriales (1999),Kasube Amikale,45,,normal,RSSSF
 2004-05-0040,La Habana,Mario Gil,44,,normal,RSSSF
 2004-05-0040,La Habana,Mario Gil,48,,normal,RSSSF
 2004-05-0040,La Habana,Yoel Apesteguía,76,,normal,RSSSF
@@ -168,8 +167,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0043,Ciego de Ávila,Lester Moré,45,,normal,RSSSF
 2004-05-0043,Ciego de Ávila,Lester Moré,90,,normal,RSSSF
 2004-05-0043,Granma,Ramón Ocaña,74,,normal,RSSSF
-2004-05-0044,Azucareros (Cuba),Isbel Rodríguez,20,,normal,RSSSF
-2004-05-0044,Azucareros (Cuba),Yasmani Izanaga,64,,normal,RSSSF
+2004-05-0044,Azucareros (2004),Isbel Rodríguez,20,,normal,RSSSF
+2004-05-0044,Azucareros (2004),Yasmani Izanaga,64,,normal,RSSSF
 2004-05-0044,Santiago de Cuba,Abel Chercole,44,,normal,RSSSF
 2004-05-0047,Provincia de La Habana,Hansel Zayas,70,,normal,RSSSF
 2004-05-0047,Matanzas,Nayuri Ribero,58,,normal,RSSSF
@@ -182,11 +181,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0050,Holguín,Yoandry Vega,43,,normal,RSSSF
 2004-05-0051,Ciego de Ávila,Lester Moré,46,,normal,RSSSF
 2004-05-0051,Granma,Ramón Ocaña,78,,normal,RSSSF
-2004-05-0052,Azucareros (Cuba),Yoandry Cárdenas,39,,normal,RSSSF
-2004-05-0052,Azucareros (Cuba),Yunieski López,77,,normal,RSSSF
+2004-05-0052,Azucareros (2004),Yoandry Cárdenas,39,,normal,RSSSF
+2004-05-0052,Azucareros (2004),Yunieski López,77,,normal,RSSSF
 2004-05-0054,Isla de la Juventud,Juan Carlos Labrada,58,,normal,RSSSF
-2004-05-0054,Industriales,Mario Ruíz,14,,normal,RSSSF
-2004-05-0054,Industriales,Reinaldo Rodríguez,82,,normal,RSSSF
+2004-05-0054,Industriales (1999),Mario Ruíz,14,,normal,RSSSF
+2004-05-0054,Industriales (1999),Reinaldo Rodríguez,82,,normal,RSSSF
 2004-05-0055,Matanzas,Yordanis Tielves,62,,normal,RSSSF
 2004-05-0055,Matanzas,Eduardo Morales,84,,normal,RSSSF
 2004-05-0056,La Habana,Héctor Montalvo,13,,normal,RSSSF
@@ -229,12 +228,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0073,Pinar del Río,Reinier Alcántara,71,,normal,RSSSF
 2004-05-0075,Isla de la Juventud,Alexei Almaguer,90,,normal,RSSSF
 2004-05-0075,Cienfuegos,Yoandris Céspedes,68,,normal,RSSSF
-2004-05-0076,Industriales,Yosmel Herrera,40,,normal,RSSSF
-2004-05-0076,Industriales,Mohamed Pérez,72,,normal,RSSSF
+2004-05-0076,Industriales (1999),Yosmel Herrera,40,,normal,RSSSF
+2004-05-0076,Industriales (1999),Mohamed Pérez,72,,normal,RSSSF
 2004-05-0077,Holguín,Yoandry Lupetey,25,,normal,RSSSF
 2004-05-0077,Holguín,Alberto Linares,48,,penalti,RSSSF
 2004-05-0078,Camagüey,Angel Horta,15,,normal,RSSSF
 2004-05-0078,Camagüey,Angel Horta,30,,normal,RSSSF
+2004-05-0080,Sancti Spíritus,Carlos Madrigal,75,,normal,RSSSF
+2004-05-0080,Santiago de Cuba,Yulieski Salgado,14,,normal,RSSSF
 2004-05-0081,Matanzas,Yoanqui Gastón,50,,normal,RSSSF
 2004-05-0082,La Habana,Mario Gil,6,,normal,RSSSF
 2004-05-0082,La Habana,Mario Gil,87,,normal,RSSSF
@@ -242,7 +243,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0082,Villa Clara,Mario Cuesta,79,,normal,RSSSF
 2004-05-0083,Cienfuegos,Yusniel Benítez,25,,normal,RSSSF
 2004-05-0083,Cienfuegos,Yoandrys Céspedes,56,,normal,RSSSF
-2004-05-0085,Azucareros (Cuba),Yasmani Iznaga,66,,normal,RSSSF
+2004-05-0085,Azucareros (2004),Yasmani Iznaga,66,,normal,RSSSF
 2004-05-0085,Holguín,Héctor Ramírez,28,,normal,RSSSF
 2004-05-0085,Holguín,Oliver Matos,37,,normal,RSSSF
 2004-05-0085,Holguín,Yoandry Lupetey,84,,normal,RSSSF
@@ -288,13 +289,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0106,Provincia de La Habana,Lázaro Roca,89,,normal,RSSSF
 2004-05-0107,La Habana,Ruben Sierra,32,,normal,RSSSF
 2004-05-0107,La Habana,Yoel Apestequía,90,,normal,RSSSF
-2004-05-0108,Industriales,Mario Ruíz,88,,normal,RSSSF
+2004-05-0108,Industriales (1999),Mario Ruíz,88,,normal,RSSSF
 2004-05-0108,Villa Clara,Yoel Fajardo,5,,normal,RSSSF
 2004-05-0108,Villa Clara,Mario Cuesta,10,,normal,RSSSF
 2004-05-0108,Villa Clara,Mario Cuesta,23,,normal,RSSSF
 2004-05-0108,Villa Clara,Serguey Prado,81,,normal,RSSSF
 2004-05-0109,Cienfuegos,Manuel Abreu,66,,normal,RSSSF
-2004-05-0110,Azucareros (Cuba),Yunieski López,75,,normal,RSSSF
+2004-05-0110,Azucareros (2004),Yunieski López,75,,normal,RSSSF
 2004-05-0110,Camagüey,Osmani Montero,27,,normal,RSSSF
 2004-05-0110,Camagüey,Héctor Elio,35,,normal,RSSSF
 2004-05-0110,Camagüey,Angel Horta,80,,normal,RSSSF
@@ -1179,8 +1180,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0005,Holguín,Luis Pérez,97,,normal,RSSSF
 2007-08-0006,Ciego de Ávila,Liván Pérez,15,,normal,RSSSF
 2007-08-0006,La Habana,Kasude Amikale,45,,normal,RSSSF
-2007-08-0007,Industriales,Alfredo Carrera,13,,normal,RSSSF
-2007-08-0007,Industriales,Alfredo Carrera,23,,normal,RSSSF
+2007-08-0007,Industriales (1999),Alfredo Carrera,13,,normal,RSSSF
+2007-08-0007,Industriales (1999),Alfredo Carrera,23,,normal,RSSSF
 2007-08-0007,Santiago de Cuba,Disney Aquino,5,,normal,RSSSF
 2007-08-0007,Santiago de Cuba,Disney Aquino,21,,normal,RSSSF
 2007-08-0007,Santiago de Cuba,Disney Aquino,49,,normal,RSSSF
@@ -1259,7 +1260,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0040,Granma,Ray Fidel Martínez,80,,normal,RSSSF
 2007-08-0041,La Habana,Jaime Colomé,43,,penalti,RSSSF
 2007-08-0041,La Habana,Lázaro Arocha,54,,normal,RSSSF
-2007-08-0041,Industriales,Joel Pantoja,83,,penalti,RSSSF
+2007-08-0041,Industriales (1999),Joel Pantoja,83,,penalti,RSSSF
 2007-08-0042,Provincia de La Habana,Carlos Zayas,56,,normal,RSSSF
 2007-08-0042,Matanzas,Yordanis Tielves,26,,normal,RSSSF
 2007-08-0042,Matanzas,Yandy Chirino,85,,normal,RSSSF
@@ -1309,10 +1310,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0061,Sancti Spíritus,Yaser Gutiérrez,80,,normal,RSSSF
 2007-08-0061,Sancti Spíritus,Yoandri Dorta,83,,normal,RSSSF
 2007-08-0061,Isla de la Juventud,Yoandi Puga,59,,normal,RSSSF
-2007-08-0062,Industriales,Ernesto Cárdenas,31,,normal,RSSSF
-2007-08-0062,Industriales,Henny Rodríguez,40,,normal,RSSSF
-2007-08-0062,Industriales,Onay Martínez,63,,normal,RSSSF
-2007-08-0062,Industriales,Onay Martínez,89,,normal,RSSSF
+2007-08-0062,Industriales (1999),Ernesto Cárdenas,31,,normal,RSSSF
+2007-08-0062,Industriales (1999),Henny Rodríguez,40,,normal,RSSSF
+2007-08-0062,Industriales (1999),Onay Martínez,63,,normal,RSSSF
+2007-08-0062,Industriales (1999),Onay Martínez,89,,normal,RSSSF
 2007-08-0062,Granma,Tomás Losada,18,,normal,RSSSF
 2007-08-0062,Granma,Yadiel González,27,,contra,RSSSF
 2007-08-0062,Granma,Javier Aldama,34,,normal,RSSSF
@@ -1327,7 +1328,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0064,La Habana,Jaine Colomé,41,,normal,RSSSF
 2007-08-0064,La Habana,Hensi Muñoz,48,,normal,RSSSF
 2007-08-0065,Granma,Alejandro Marrero,3,,normal,RSSSF
-2007-08-0066,Industriales,Onay Martínez,10,,normal,RSSSF
+2007-08-0066,Industriales (1999),Onay Martínez,10,,normal,RSSSF
 2007-08-0066,Holguín,Oliver Matos,6,,normal,RSSSF
 2007-08-0066,Holguín,Oliver Matos,85,,normal,RSSSF
 2007-08-0066,Holguín,Héctor Ramírez,20,,normal,RSSSF
@@ -1391,7 +1392,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0084,Sancti Spíritus,Yoel Zanetti,30,,normal,RSSSF
 2007-08-0085,Camagüey,Osmani Montero,17,,normal,RSSSF
 2007-08-0085,Camagüey,Yaisel Napolés,20,,normal,RSSSF
-2007-08-0085,Industriales,Mohammed Pérez,45,,normal,RSSSF
+2007-08-0085,Industriales (1999),Mohammed Pérez,45,,normal,RSSSF
 2007-08-0086,Las Tunas,Geovanni Ayala,23,,normal,RSSSF
 2007-08-0086,Las Tunas,Yosvani Márquez,53,,normal,RSSSF
 2007-08-0086,Las Tunas,Yosvani Márquez,74,,normal,RSSSF
@@ -1413,8 +1414,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0093,Holguín,William Doffa,78,,normal,RSSSF
 2007-08-0093,Matanzas,Raúl Fernández,45,,contra,RSSSF
 2007-08-0093,Matanzas,Ernel Castillo,65,,normal,RSSSF
-2007-08-0094,Industriales,Reynaldo Rodríguez,34,,normal,RSSSF
-2007-08-0094,Industriales,Onay Martínez,80,,normal,RSSSF
+2007-08-0094,Industriales (1999),Reynaldo Rodríguez,34,,normal,RSSSF
+2007-08-0094,Industriales (1999),Onay Martínez,80,,normal,RSSSF
 2007-08-0095,Ciego de Ávila,Yasmani López,59,,normal,RSSSF
 2007-08-0097,Pinar del Río,Reinier Alcántara,42,,normal,RSSSF
 2007-08-0097,Pinar del Río,Reinier Alcántara,80,,normal,RSSSF
@@ -1435,8 +1436,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0103,Holguín,Luis Felipe Gómez,23,,normal,RSSSF
 2007-08-0103,Holguín,Héctor Ramírez,32,,penalti,RSSSF
 2007-08-0103,Holguín,Alexander Cruzata,70,,normal,RSSSF
-2007-08-0103,Industriales,Onay Martínez,28,,normal,RSSSF
-2007-08-0103,Industriales,Ernesto Kindelán,40,,normal,RSSSF
+2007-08-0103,Industriales (1999),Onay Martínez,28,,normal,RSSSF
+2007-08-0103,Industriales (1999),Ernesto Kindelán,40,,normal,RSSSF
 2007-08-0104,Granma,Reidel Viñales,2,,normal,RSSSF
 2007-08-0104,Granma,Yoandry Jorge,42,,penalti,RSSSF
 2007-08-0104,Matanzas,Raúl Fernández,69,,normal,RSSSF
@@ -1506,7 +1507,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0133,Villa Clara,Yanier Martinez,17,,normal,RSSSF
 2007-08-0133,Villa Clara,Serguei Prado,80,,normal,RSSSF
 2007-08-0134,Santiago de Cuba,Rodolfo Pico,28,,normal,RSSSF
-2007-08-0134,Industriales,Ariel Milian,12,,normal,RSSSF
+2007-08-0134,Industriales (1999),Ariel Milian,12,,normal,RSSSF
 2007-08-0135,Guantánamo,Alain Urgelles,18,,normal,RSSSF
 2007-08-0135,Guantánamo,Lesner Lamouth,21,,normal,RSSSF
 2007-08-0135,Guantánamo,Kanier Dranguet,65,,penalti,RSSSF
@@ -1564,10 +1565,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0157,Cienfuegos,Yordanis Álvarez,79,,normal,RSSSF
 2007-08-0158,Villa Clara,Luis Enrique Villegas,50,,normal,RSSSF
 2007-08-0158,Camagüey,Armando Coroneaux,25,,normal,RSSSF
-2007-08-0159,Industriales,Onay Martínez,39,,normal,RSSSF
-2007-08-0159,Industriales,Onay Martínez,68,,normal,RSSSF
+2007-08-0159,Industriales (1999),Onay Martínez,39,,normal,RSSSF
+2007-08-0159,Industriales (1999),Onay Martínez,68,,normal,RSSSF
 2007-08-0161,Matanzas,Liván Vasconcelos,72,,penalti,RSSSF
-2007-08-0162,Industriales,Onay Martínez,72,,normal,RSSSF
+2007-08-0162,Industriales (1999),Onay Martínez,72,,normal,RSSSF
 2007-08-0162,Pinar del Río,Reinier Alcántara,15,,normal,RSSSF
 2007-08-0162,Pinar del Río,Reinier Alcántara,43,,normal,RSSSF
 2007-08-0162,Pinar del Río,Jenny Rodríguez,77,,normal,RSSSF
@@ -1589,8 +1590,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0169,Matanzas,Eduardo Morales,85,,normal,RSSSF
 2007-08-0169,Pinar del Río,Yoerlandi Puente,30,,normal,RSSSF
 2007-08-0169,Pinar del Río,Yoerlandi Puente,55,,normal,RSSSF
-2007-08-0170,Industriales,Onay Martínez,15,,normal,RSSSF
-2007-08-0170,Industriales,Yusniel de Armas,25,,normal,RSSSF
+2007-08-0170,Industriales (1999),Onay Martínez,15,,normal,RSSSF
+2007-08-0170,Industriales (1999),Yusniel de Armas,25,,normal,RSSSF
 2007-08-0170,Isla de la Juventud,Daniel Brito,75,,normal,RSSSF
 2007-08-0172,Villa Clara,Yenier Márquez,4,,penalti,RSSSF
 2007-08-0172,Villa Clara,Michel Álvarez,29,,normal,RSSSF
@@ -1607,7 +1608,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0176,Sancti Spíritus,Ariel Martínez,34,,normal,RSSSF
 2007-08-0176,Sancti Spíritus,Sergio Roque,62,,normal,RSSSF
 2007-08-0177,Pinar del Río,Reinier Alcántara,85,,normal,RSSSF
-2007-08-0178,Industriales,Reinaldo Rodríguez,61,,normal,RSSSF
+2007-08-0178,Industriales (1999),Reinaldo Rodríguez,61,,normal,RSSSF
 2007-08-0178,Villa Clara,Yoandri Cárdenas,30,,normal,RSSSF
 2007-08-0178,Villa Clara,Serguei Prado,44,,penalti,RSSSF
 2007-08-0178,Villa Clara,Roberto Linares,58,,normal,RSSSF
@@ -1636,7 +1637,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0186,Cienfuegos,Yosniel Mesa,61,,normal,RSSSF
 2007-08-0186,Cienfuegos,Diosney Pez,65,,normal,RSSSF
 2007-08-0186,Cienfuegos,Duniel Calderón,67,,normal,RSSSF
-2007-08-0186,Industriales,Onay Martínez,9,,normal,RSSSF
+2007-08-0186,Industriales (1999),Onay Martínez,9,,normal,RSSSF
 2007-08-0187,Villa Clara,Roberto Linares,33,,normal,RSSSF
 2007-08-0187,Matanzas,Yoel Mercerón,31,,normal,RSSSF
 2007-08-0187,Matanzas,José Miranda,45,,penalti,RSSSF
@@ -1694,7 +1695,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0211,Pinar del Río,Raúl Ordaz,37,,normal,RSSSF
 2007-08-0211,Pinar del Río,Denis Soto,39,,normal,RSSSF
 2007-08-0211,Pinar del Río,Yampier Rodríguez,79,,normal,RSSSF
-2007-08-0211,Industriales,Reinaldo Rodríguez,,,normal,RSSSF
+2007-08-0211,Industriales (1999),Reinaldo Rodríguez,,,normal,RSSSF
 2007-08-0212,Isla de la Juventud,Miguel Ángel Sánchez,57,,normal,RSSSF
 2007-08-0212,Isla de la Juventud,Fermín Aranda,89,,normal,RSSSF
 2007-08-0213,Sancti Spíritus,Yaser Gutiérrez,64,,normal,RSSSF
@@ -1715,7 +1716,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0218,Villa Clara,Pedro Faife,64,,normal,RSSSF
 2007-08-0219,Pinar del Río,Diego Santos,40,,normal,RSSSF
 2007-08-0219,Pinar del Río,Félix Morejón,82,,normal,RSSSF
-2007-08-0220,Industriales,Liván Pérez,88,,normal,RSSSF
+2007-08-0220,Industriales (1999),Liván Pérez,88,,normal,RSSSF
 2007-08-0221,Ciego de Ávila,Jesús Rodríguez,11,,normal,RSSSF
 2007-08-0221,Ciego de Ávila,Alain Cervantes,80,,penalti,RSSSF
 2007-08-0221,Holguín,Luis Felipe Gómez,7,,normal,RSSSF
@@ -1742,7 +1743,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0228,Villa Clara,Mario Álvarez,90,,normal,RSSSF
 2007-08-0228,Villa Clara,Pedro Faife,53,,normal,RSSSF
 2007-08-0228,Villa Clara,Yasniel Martínez,74,,normal,RSSSF
-2007-08-0228,Industriales,Ariel Milián,48,,normal,RSSSF
+2007-08-0228,Industriales (1999),Ariel Milián,48,,normal,RSSSF
 2007-08-0229,Sancti Spíritus,Ariel Martínez,3,,normal,RSSSF
 2007-08-0229,Ciego de Ávila,Adrián Hernández,41,,normal,RSSSF
 2007-08-0229,Ciego de Ávila,Leodanis Vargas,82,,normal,RSSSF
@@ -1763,7 +1764,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0234,Isla de la Juventud,Yoandi Puga,44,,normal,RSSSF
 2007-08-0234,Pinar del Río,Félix Morejón,78,,normal,RSSSF
 2007-08-0234,Pinar del Río,Félix Morejón,88,,normal,RSSSF
-2007-08-0235,Industriales,Yoerlandi Raudel,51,,contra,RSSSF
+2007-08-0235,Industriales (1999),Yoerlandi Raudel,51,,contra,RSSSF
 2007-08-0235,Matanzas,Eduardo Morales,,,normal,RSSSF
 2007-08-0236,Villa Clara,Tomás Mazorra,22,,normal,RSSSF
 2007-08-0236,Cienfuegos,Yusniel Benítez,15,,normal,RSSSF
@@ -1801,7 +1802,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0256,Cienfuegos,Walberto Carrazana,75,,normal,RSSSF
 2008-09-0001,Matanzas,Eduardo Morales,74,,normal,RSSSF
 2008-09-0001,La Habana,Heviel Cordovés,91,,normal,RSSSF
-2008-09-0002,Industriales,Salvador Gutiérrez,6,,normal,RSSSF
+2008-09-0002,Industriales (1999),Salvador Gutiérrez,6,,normal,RSSSF
 2008-09-0002,Provincia de La Habana,Boris González,36,,normal,RSSSF
 2008-09-0003,Pinar del Río,Félix Morejón,11,,normal,RSSSF
 2008-09-0004,Villa Clara,Roberto Linares,27,,normal,RSSSF
@@ -1814,7 +1815,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0007,Ciego de Ávila,Ariel Estrada,85,,normal,RSSSF
 2008-09-0008,Sancti Spíritus,Ariel Martínez,15,,normal,RSSSF
 2008-09-0008,Sancti Spíritus,Klay Castiñeira,48,,normal,RSSSF
-2008-09-0009,Industriales,Lian Pérez Mora,29,,normal,RSSSF
+2008-09-0009,Industriales (1999),Lian Pérez Mora,29,,normal,RSSSF
 2008-09-0009,La Habana,Katsude Amicale,13,,normal,RSSSF
 2008-09-0009,La Habana,Mario Ruiz,18,,normal,RSSSF
 2008-09-0009,La Habana,Elliot Reine,58,,normal,RSSSF
@@ -1853,7 +1854,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0025,Pinar del Río,Yurisán Hernández,28,,normal,RSSSF
 2008-09-0025,Pinar del Río,José Ciprian Alfonso,87,,normal,RSSSF
 2008-09-0025,Matanzas,Yordanis Thielves,53,,normal,RSSSF
-2008-09-0026,Industriales,Sergio Rodríguez,23,,normal,RSSSF
+2008-09-0026,Industriales (1999),Sergio Rodríguez,23,,normal,RSSSF
 2008-09-0027,Provincia de La Habana,Boris Gonzalez,,,normal,RSSSF
 2008-09-0027,Cienfuegos,Yaisel Padrón,,,normal,RSSSF
 2008-09-0027,Cienfuegos,Yosniel Mesa,,,normal,RSSSF
@@ -1883,14 +1884,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0035,Matanzas,Eduardo Morales,70,,normal,RSSSF
 2008-09-0036,Villa Clara,Yuniesky Rodríguez,46,,normal,RSSSF
 2008-09-0036,Villa Clara,Lázaro Ruiz,66,,normal,RSSSF
-2008-09-0036,Industriales,Richard Arenal,25,,normal,RSSSF
+2008-09-0036,Industriales (1999),Richard Arenal,25,,normal,RSSSF
 2008-09-0037,Sancti Spíritus,Yasser Gutierrez,85,,normal,RSSSF
 2008-09-0038,Las Tunas,Edgar Marquez,62,,normal,RSSSF
 2008-09-0040,Santiago de Cuba,Jorge Kindelan,38,,normal,RSSSF
 2008-09-0040,Guantánamo,Yoannis Lara,86,,normal,RSSSF
 2008-09-0041,Isla de la Juventud,Dasniel Brito,11,,normal,RSSSF
-2008-09-0043,Industriales,Salvador Gutiérrez,2,,normal,RSSSF
-2008-09-0043,Industriales,Salvador Gutiérrez,63,,normal,RSSSF
+2008-09-0043,Industriales (1999),Salvador Gutiérrez,2,,normal,RSSSF
+2008-09-0043,Industriales (1999),Salvador Gutiérrez,63,,normal,RSSSF
 2008-09-0044,Cienfuegos,Yosniel Mesa,76,,normal,RSSSF
 2008-09-0045,Ciego de Ávila,Sander Fernández,9,,normal,RSSSF
 2008-09-0045,Camagüey,Dagoberto Quesada,7,,normal,RSSSF
@@ -1939,8 +1940,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0065,Granma,Adonis Ramos,,,normal,RSSSF
 2008-09-0065,Matanzas,Eduardo Morales,,,normal,RSSSF
 2008-09-0066,Holguín,Yordanis Vegas,82,,normal,RSSSF
-2008-09-0066,Industriales,Salvador Gutiérrez,70,,normal,RSSSF
-2008-09-0066,Industriales,Hiran Álvarez,85,,normal,RSSSF
+2008-09-0066,Industriales (1999),Salvador Gutiérrez,70,,normal,RSSSF
+2008-09-0066,Industriales (1999),Hiran Álvarez,85,,normal,RSSSF
 2008-09-0067,Sancti Spíritus,Yasmany Marrero,38,,normal,RSSSF
 2008-09-0069,Provincia de La Habana,Raciel Torres,31,,normal,RSSSF
 2008-09-0070,La Habana,Yasniel de Armas,67,,normal,RSSSF
@@ -1951,8 +1952,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0073,Ciego de Ávila,Alaín Cervantes,49,,normal,RSSSF
 2008-09-0075,Pinar del Río,José Ciprián,89,,normal,RSSSF
 2008-09-0075,Camagüey,Osmany Montero,75,,normal,RSSSF
-2008-09-0076,Industriales,Richard Arenal,35,,normal,RSSSF
-2008-09-0076,Industriales,Richard Arenal,91,,normal,RSSSF
+2008-09-0076,Industriales (1999),Richard Arenal,35,,normal,RSSSF
+2008-09-0076,Industriales (1999),Richard Arenal,91,,normal,RSSSF
 2008-09-0076,Santiago de Cuba,Leonardo Vila,2,,normal,RSSSF
 2008-09-0076,Santiago de Cuba,Leonardo Vila,34,,normal,RSSSF
 2008-09-0077,Cienfuegos,Walberto Carrazana,15,,normal,RSSSF
@@ -1974,7 +1975,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0085,Villa Clara,Yuniesky Lopez,90,,normal,RSSSF
 2008-09-0086,Cienfuegos,Michel Muñoz,78,,normal,RSSSF
 2008-09-0087,Santiago de Cuba,Alberto Salmerón,36,,normal,RSSSF
-2008-09-0088,Industriales,Yunior Ramírez,56,,normal,RSSSF
+2008-09-0088,Industriales (1999),Yunior Ramírez,56,,normal,RSSSF
 2008-09-0088,Guantánamo,Kenier Dranguet,80,,penalti,RSSSF
 2008-09-0089,Holguín,Yadian Casa del Valle,29,,normal,RSSSF
 2008-09-0089,Holguín,Luis Perez,47,,normal,RSSSF
@@ -1989,7 +1990,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0095,Matanzas,Eduardo Morales,44,,normal,RSSSF
 2008-09-0095,Matanzas,Eduardo Morales,55,,normal,RSSSF
 2008-09-0095,Sancti Spíritus,Yosvel Caballero,50,,normal,RSSSF
-2008-09-0096,Industriales,Salvador Gutierrez,10,,penalti,RSSSF
+2008-09-0096,Industriales (1999),Salvador Gutierrez,10,,penalti,RSSSF
 2008-09-0097,Granma,Adonis Ramos,16,,normal,RSSSF
 2008-09-0097,Granma,Damanso Céspedes,65,,normal,RSSSF
 2008-09-0098,Holguín,Luis Pérez,6,,normal,RSSSF
@@ -2013,7 +2014,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0107,Camagüey,Alexis González,89,,normal,RSSSF
 2008-09-0108,Las Tunas,Maikel Celada,38,,normal,RSSSF
 2008-09-0108,Las Tunas,Reinier Leyva,48,,normal,RSSSF
-2008-09-0108,Industriales,Hirán Álvarez,78,,normal,RSSSF
+2008-09-0108,Industriales (1999),Hirán Álvarez,78,,normal,RSSSF
 2008-09-0109,Villa Clara,Roberto Linares,15,,normal,RSSSF
 2008-09-0110,Cienfuegos,Manuel Abreu,81,,normal,RSSSF
 2008-09-0110,Ciego de Ávila,Leodanis Vargas,16,,normal,RSSSF
@@ -2065,9 +2066,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0131,Matanzas,Yordanis Tielves,15,,normal,RSSSF
 2008-09-0131,Matanzas,Raúl Fernández,76,,normal,RSSSF
 2008-09-0132,Camagüey,Nicolás Piñeiro,52,,normal,RSSSF
-2008-09-0132,Industriales,Richard Arenal,4,,normal,RSSSF
-2008-09-0132,Industriales,Yaser Ramírez,57,,normal,RSSSF
-2008-09-0132,Industriales,Yunior Ramírez,90,,normal,RSSSF
+2008-09-0132,Industriales (1999),Richard Arenal,4,,normal,RSSSF
+2008-09-0132,Industriales (1999),Yaser Ramírez,57,,normal,RSSSF
+2008-09-0132,Industriales (1999),Yunior Ramírez,90,,normal,RSSSF
 2008-09-0133,Cienfuegos,Yosniel Mesa,36,,normal,RSSSF
 2008-09-0133,Sancti Spíritus,Ariel Martínez,62,,normal,RSSSF
 2008-09-0133,Sancti Spíritus,Arístides Abreu,67,,normal,RSSSF
@@ -2086,10 +2087,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0137,Ciego de Ávila,Liván Pérez,47,,normal,RSSSF
 2008-09-0137,Matanzas,Jorge Luis Amaro,9,,normal,RSSSF
 2008-09-0138,Sancti Spíritus,Yaser Gutiérrez,18,,normal,RSSSF
-2008-09-0138,Industriales,Sergio Rodríguez,14,,normal,RSSSF
-2008-09-0138,Industriales,Yaser Leonard,43,,normal,RSSSF
-2008-09-0138,Industriales,Yaser Leonard,49,,normal,RSSSF
-2008-09-0138,Industriales,Lian Pérez,91,,normal,RSSSF
+2008-09-0138,Industriales (1999),Sergio Rodríguez,14,,normal,RSSSF
+2008-09-0138,Industriales (1999),Yaser Leonard,43,,normal,RSSSF
+2008-09-0138,Industriales (1999),Yaser Leonard,49,,normal,RSSSF
+2008-09-0138,Industriales (1999),Lian Pérez,91,,normal,RSSSF
 2008-09-0139,Cienfuegos,Yosniel Mesa,30,,normal,RSSSF
 2008-09-0139,Cienfuegos,Reinier Serdeira,92,,normal,RSSSF
 2008-09-0141,Pinar del Río,Yurisán Hernández,40,,normal,RSSSF
@@ -2124,8 +2125,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0152,Isla de la Juventud,Michel Márquez,65,,normal,RSSSF
 2008-09-0152,Holguín,Yunior Ricardo,38,,normal,RSSSF
 2008-09-0152,Holguín,Yoandri Simón,58,,normal,RSSSF
-2008-09-0153,Industriales,Yordanis Vinent,37,,penalti,RSSSF
-2008-09-0153,Industriales,Yaser Leonard,90,,normal,RSSSF
+2008-09-0153,Industriales (1999),Yordanis Vinent,37,,penalti,RSSSF
+2008-09-0153,Industriales (1999),Yaser Leonard,90,,normal,RSSSF
 2008-09-0153,Pinar del Río,Raúl Ordaz,31,,penalti,RSSSF
 2008-09-0154,Matanzas,Yoel Mercerón,27,,normal,RSSSF
 2008-09-0154,Isla de la Juventud,Yoandri Pugas,89,,normal,RSSSF
@@ -2145,7 +2146,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0159,Camagüey,Dagoberto Quesada,91,,normal,RSSSF
 2008-09-0160,Las Tunas,Maikel Celada,47,,normal,RSSSF
 2008-09-0161,Pinar del Río,José Ciprián Alfonso,24,,normal,RSSSF
-2008-09-0162,Industriales,Yordanis Vinent,36,,normal,RSSSF
+2008-09-0162,Industriales (1999),Yordanis Vinent,36,,normal,RSSSF
 2008-09-0162,Isla de la Juventud,Yoandri Pugas,51,,normal,RSSSF
 2008-09-0162,Isla de la Juventud,Yoandri Pugas,75,,normal,RSSSF
 2008-09-0162,Isla de la Juventud,Yoandri Pugas,84,,normal,RSSSF
@@ -2174,8 +2175,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0175,Santiago de Cuba,Andro Martinez,71,,normal,RSSSF
 2008-09-0177,Pinar del Río,José Ciprián Alfonso,69,,normal,RSSSF
 2008-09-0178,Matanzas,Yaisel Abreu,6,,normal,RSSSF
-2008-09-0178,Industriales,Yunior Ramírez,29,,normal,RSSSF
-2008-09-0178,Industriales,Yunior Ramírez,73,,normal,RSSSF
+2008-09-0178,Industriales (1999),Yunior Ramírez,29,,normal,RSSSF
+2008-09-0178,Industriales (1999),Yunior Ramírez,73,,normal,RSSSF
 2008-09-0179,Cienfuegos,Reinier Serdeira,25,,normal,RSSSF
 2008-09-0180,Camagüey,Keiler García,13,,normal,RSSSF
 2008-09-0180,Camagüey,Osmani Montero,29,,normal,RSSSF
@@ -2202,8 +2203,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0189,Camagüey,Armando Coroneaux,59,,normal,RSSSF
 2008-09-0189,Camagüey,Osmani Montero,63,,normal,RSSSF
 2008-09-0189,Camagüey,Alexis González,70,,normal,RSSSF
-2008-09-0190,Industriales,Dino Corujedo,4,,normal,RSSSF
-2008-09-0190,Industriales,Yaser Leonard,44,,normal,RSSSF
+2008-09-0190,Industriales (1999),Dino Corujedo,4,,normal,RSSSF
+2008-09-0190,Industriales (1999),Yaser Leonard,44,,normal,RSSSF
 2008-09-0190,Las Tunas,Geovanny Ayala,23,,normal,RSSSF
 2008-09-0192,Isla de la Juventud,Miguel A. Sánchez,14,,normal,RSSSF
 2008-09-0192,Isla de la Juventud,Miguel A. Sánchez,30,,normal,RSSSF
@@ -2238,9 +2239,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0206,Matanzas,Yordanis Tielves,20,,normal,RSSSF
 2008-09-0206,Matanzas,Eduardo Morales,22,,normal,RSSSF
 2008-09-0206,Holguín,Héctor Ramírez,83,,normal,RSSSF
-2008-09-0207,Industriales,Lian Pérez,12,,normal,RSSSF
-2008-09-0207,Industriales,Yaser Leonard,18,,normal,RSSSF
-2008-09-0207,Industriales,Dino Corujedo,75,,normal,RSSSF
+2008-09-0207,Industriales (1999),Lian Pérez,12,,normal,RSSSF
+2008-09-0207,Industriales (1999),Yaser Leonard,18,,normal,RSSSF
+2008-09-0207,Industriales (1999),Dino Corujedo,75,,normal,RSSSF
 2008-09-0207,Granma,Edilver Rodríguez,88,,normal,RSSSF
 2008-09-0208,Santiago de Cuba,Disney Aquino,38,,normal,RSSSF
 2008-09-0208,Santiago de Cuba,Leonardo Vila,44,,normal,RSSSF
@@ -2297,7 +2298,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0228,La Habana,Hensi Muñoz,20,,normal,RSSSF
 2008-09-0228,La Habana,Heviel Cordovés,35,,normal,RSSSF
 2008-09-0228,La Habana,Heviel Cordovés,53,,normal,RSSSF
-2008-09-0228,Industriales,Yunior Ramírez,14,,normal,RSSSF
+2008-09-0228,Industriales (1999),Yunior Ramírez,14,,normal,RSSSF
 2008-09-0230,Ciego de Ávila,Reysánder Fernández,36,,normal,RSSSF
 2008-09-0230,Ciego de Ávila,Sánder Fernández,69,,normal,RSSSF
 2008-09-0231,Holguín,Yunior Ricardo,72,,normal,RSSSF
@@ -2392,8 +2393,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0010,Villa Clara,Raidemis Dueñas,57,,normal,RSSSF
 2009-10-0011,La Habana,Jaine Colomé,51,,normal,RSSSF
 2009-10-0011,La Habana,Pancracio Nkema,75,,normal,RSSSF
-2009-10-0011,Industriales,Randy Lizama,53,,normal,RSSSF
-2009-10-0011,Industriales,Darío Suárez,90,,normal,RSSSF
+2009-10-0011,Industriales (1999),Randy Lizama,53,,normal,RSSSF
+2009-10-0011,Industriales (1999),Darío Suárez,90,,normal,RSSSF
 2009-10-0012,Provincia de La Habana,Raciel Torres,36,,normal,RSSSF
 2009-10-0012,Provincia de La Habana,Carlos Enrique de Armas,85,,normal,RSSSF
 2009-10-0012,Matanzas,Yurisán Beltrán,4,,normal,RSSSF
@@ -2413,7 +2414,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0017,Provincia de La Habana,Carlos Enrique de Armas,71,,normal,RSSSF
 2009-10-0018,La Habana,Yaudel Lahera,35,,normal,RSSSF
 2009-10-0018,La Habana,Yaudel Lahera,46,,normal,RSSSF
-2009-10-0019,Industriales,Randy Lizama,68,,normal,RSSSF
+2009-10-0019,Industriales (1999),Randy Lizama,68,,normal,RSSSF
 2009-10-0019,Cienfuegos,Eldin Soriano,12,,normal,RSSSF
 2009-10-0019,Cienfuegos,Gualberto Carrazana,33,,normal,RSSSF
 2009-10-0019,Cienfuegos,Diosney Pez,56,,normal,RSSSF
@@ -2447,7 +2448,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0032,Holguín,Yadian Casa del Valle,7,,normal,RSSSF
 2009-10-0033,Matanzas,Aldy Alfonso Pérez,47,,normal,RSSSF
 2009-10-0033,Matanzas,Yordanis Tielves,86,,normal,RSSSF
-2009-10-0034,Industriales,Yosmel Pérez,57,,normal,RSSSF
+2009-10-0034,Industriales (1999),Yosmel Pérez,57,,normal,RSSSF
 2009-10-0034,Pinar del Río,Osmel Blanco,17,,normal,RSSSF
 2009-10-0034,Pinar del Río,José Ciprian,40,,normal,RSSSF
 2009-10-0035,La Habana,Jaime Colomé,44,,normal,RSSSF
@@ -2472,9 +2473,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0041,Matanzas,Yohandy Guevara,36,,normal,RSSSF
 2009-10-0041,Pinar del Río,José Ciprian,43,,normal,RSSSF
 2009-10-0041,Pinar del Río,José Ciprian,49,,normal,RSSSF
-2009-10-0042,Industriales,Randy Lizama,21,,normal,RSSSF
-2009-10-0042,Industriales,Osay Martínez,39,,normal,RSSSF
-2009-10-0042,Industriales,Carlos Sánchez,77,,normal,RSSSF
+2009-10-0042,Industriales (1999),Randy Lizama,21,,normal,RSSSF
+2009-10-0042,Industriales (1999),Osay Martínez,39,,normal,RSSSF
+2009-10-0042,Industriales (1999),Carlos Sánchez,77,,normal,RSSSF
 2009-10-0043,Cienfuegos,Manolo Abreu,52,,normal,RSSSF
 2009-10-0043,Cienfuegos,Alexey Carrazana,62,,normal,RSSSF
 2009-10-0043,Cienfuegos,Yosniel Mesa,75,,normal,RSSSF
@@ -2530,8 +2531,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0064,Santiago de Cuba,Andro Martínez,61,,normal,RSSSF
 2009-10-0065,Matanzas,Raidel Dihigo,,,normal,RSSSF
 2009-10-0065,Granma,Ruslan Batista,2,,normal,RSSSF
-2009-10-0066,Industriales,Pedro Darío Suárez,50,,normal,RSSSF
-2009-10-0066,Industriales,Pedro Darío Suárez,90,,normal,RSSSF
+2009-10-0066,Industriales (1999),Pedro Darío Suárez,50,,normal,RSSSF
+2009-10-0066,Industriales (1999),Pedro Darío Suárez,90,,normal,RSSSF
 2009-10-0067,La Habana,Yaudel Lahera,19,,normal,RSSSF
 2009-10-0067,La Habana,Yunior Ramirez,60,,normal,RSSSF
 2009-10-0067,La Habana,Eviel Cordovez,65,,normal,RSSSF
@@ -2608,7 +2609,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0103,Cienfuegos,Manuel Abreu,89,,normal,RSSSF
 2009-10-0103,Guantánamo,Yoannis Vazquez,13,,normal,RSSSF
 2009-10-0104,Holguín,Fernando Chapman,41,,normal,RSSSF
-2009-10-0105,Industriales,Dino Corugedo,1,,normal,RSSSF
+2009-10-0105,Industriales (1999),Dino Corugedo,1,,normal,RSSSF
 2009-10-0105,Provincia de La Habana,Dalain Aira,45,,normal,RSSSF
 2009-10-0105,Provincia de La Habana,Yusnier Arrozarena,75,,normal,RSSSF
 2009-10-0106,Villa Clara,Lázaro Ruiz,4,,normal,RSSSF
@@ -2646,7 +2647,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0125,Santiago de Cuba,Abel Chercolé,50,,normal,RSSSF
 2009-10-0125,Villa Clara,Raidemis Dueñas,56,,normal,RSSSF
 2009-10-0125,Villa Clara,Raidemis Dueñas,70,,normal,RSSSF
-2009-10-0126,Industriales,Onay Martínez,82,,normal,RSSSF
+2009-10-0126,Industriales (1999),Onay Martínez,82,,normal,RSSSF
 2009-10-0126,Granma,Adonis Ramos,19,,normal,RSSSF
 2009-10-0127,Matanzas,Eduardo Morales,50,,normal,RSSSF
 2009-10-0127,Holguín,Carlos Vinent,12,,normal,RSSSF
@@ -2671,7 +2672,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0134,Villa Clara,Yunieski López,28,,normal,RSSSF
 2009-10-0134,Villa Clara,Silvio Pedro,50,,penalti,RSSSF
 2009-10-0134,Villa Clara,Raidemis Dueñas,74,,normal,RSSSF
-2009-10-0135,Industriales,Lian Pérez,24,,normal,RSSSF
+2009-10-0135,Industriales (1999),Lian Pérez,24,,normal,RSSSF
 2009-10-0136,Guantánamo,Alexei Suaznabar,29,,normal,RSSSF
 2009-10-0137,Granma,Javier Aldama,70,,normal,RSSSF
 2009-10-0137,Granma,Yasnier Alcolea,82,,normal,RSSSF
@@ -2685,9 +2686,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0140,Guantánamo,Reinier Correoso,38,,normal,RSSSF
 2009-10-0140,Guantánamo,Alexei Suaznabar,42,,normal,RSSSF
 2009-10-0140,Guantánamo,Alberto Gómez,75,,normal,RSSSF
-2009-10-0140,Industriales,Eduardo Salgado,54,,normal,RSSSF
-2009-10-0140,Industriales,Maikel Chang,82,,normal,RSSSF
-2009-10-0140,Industriales,Maikel Chang,84,,normal,RSSSF
+2009-10-0140,Industriales (1999),Eduardo Salgado,54,,normal,RSSSF
+2009-10-0140,Industriales (1999),Maikel Chang,82,,normal,RSSSF
+2009-10-0140,Industriales (1999),Maikel Chang,84,,normal,RSSSF
 2009-10-0142,Camagüey,Armando Coroneaux,36,,normal,RSSSF
 2009-10-0143,Las Tunas,Geovanny Ayala,20,,normal,RSSSF
 2009-10-0143,Las Tunas,Armando Trejo,30,,normal,RSSSF
@@ -2701,7 +2702,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0146,Ciego de Ávila,Sander Fernández,82,,normal,RSSSF
 2009-10-0146,Ciego de Ávila,Yasser Francis,53,,normal,RSSSF
 2009-10-0146,Ciego de Ávila,Ernesto Duany,84,,normal,RSSSF
-2009-10-0146,Industriales,Maykel Chang,38,,normal,RSSSF
+2009-10-0146,Industriales (1999),Maykel Chang,38,,normal,RSSSF
 2009-10-0147,Santiago de Cuba,Disney Aquino,28,,normal,RSSSF
 2009-10-0148,Granma,Adonis Ramos,35,,normal,RSSSF
 2009-10-0148,Granma,Ray Fidel Martínez,48,,normal,RSSSF
@@ -2744,8 +2745,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0164,Camagüey,Nicolás Piñero,24,,normal,RSSSF
 2009-10-0164,Camagüey,Keyler García,46,,normal,RSSSF
 2009-10-0164,Camagüey,Keyler García,51,,normal,RSSSF
-2009-10-0165,Industriales,Pedro Darío Suárez,41,,normal,RSSSF
-2009-10-0165,Industriales,Pedro Darío Suárez,55,,normal,RSSSF
+2009-10-0165,Industriales (1999),Pedro Darío Suárez,41,,normal,RSSSF
+2009-10-0165,Industriales (1999),Pedro Darío Suárez,55,,normal,RSSSF
 2009-10-0165,Las Tunas,Maikel Celada,51,,normal,RSSSF
 2009-10-0165,Las Tunas,Maikel Celada,54,,normal,RSSSF
 2009-10-0165,Las Tunas,Yovani Ayala,90,,normal,RSSSF
@@ -2782,8 +2783,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0182,Camagüey,Asney Agüero,90,,normal,RSSSF
 2009-10-0183,Santiago de Cuba,Carlos Francisco Domingo,11,,normal,RSSSF
 2009-10-0183,Santiago de Cuba,Leonardo Vila,18,,normal,RSSSF
-2009-10-0184,Industriales,Randy Lizama,11,,normal,RSSSF
-2009-10-0184,Industriales,Maikel Chang,34,,normal,RSSSF
+2009-10-0184,Industriales (1999),Randy Lizama,11,,normal,RSSSF
+2009-10-0184,Industriales (1999),Maikel Chang,34,,normal,RSSSF
 2009-10-0184,Guantánamo,Yudisniel Vasil,33,,normal,RSSSF
 2009-10-0184,Guantánamo,Aliannis Urgellés,88,,normal,RSSSF
 2009-10-0185,Villa Clara,Juan Manuel García,89,,normal,RSSSF
@@ -2825,7 +2826,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0198,Guantánamo,Aliannis Urgellés,69,,normal,RSSSF
 2009-10-0198,Guantánamo,Cándido Álvarez,82,,normal,RSSSF
 2009-10-0198,Provincia de La Habana,Raciel Torres,56,,normal,RSSSF
-2009-10-0199,Industriales,Pedro Darío Suárez,68,,normal,RSSSF
+2009-10-0199,Industriales (1999),Pedro Darío Suárez,68,,normal,RSSSF
 2009-10-0199,Sancti Spíritus,Ariel Martínez,23,,normal,RSSSF
 2009-10-0200,Holguín,Karel Meriño,24,,normal,RSSSF
 2009-10-0200,Pinar del Río,Yoerlandi Puente,28,,normal,RSSSF
@@ -2838,7 +2839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0204,Holguín,Luis Castro Noa,35,,normal,RSSSF
 2009-10-0204,Holguín,Fernando Chapman,45,,normal,RSSSF
 2009-10-0204,Holguín,Fernando Chapman,88,,normal,RSSSF
-2009-10-0205,Industriales,Onay Martínez,70,,normal,RSSSF
+2009-10-0205,Industriales (1999),Onay Martínez,70,,normal,RSSSF
 2009-10-0205,Ciego de Ávila,Ernesto Duany,10,,normal,RSSSF
 2009-10-0205,Ciego de Ávila,Ernesto Duany,46,,normal,RSSSF
 2009-10-0205,Ciego de Ávila,Sánder Fernández,13,,normal,RSSSF
@@ -2867,7 +2868,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0214,Holguín,Reinaldo Batista,20,,normal,RSSSF
 2009-10-0215,Pinar del Río,Yurisán Hernández,60,,normal,RSSSF
 2009-10-0215,Pinar del Río,Yurisán Hernández,68,,normal,RSSSF
-2009-10-0215,Industriales,Pedro Darío Suarez,45,,normal,RSSSF
+2009-10-0215,Industriales (1999),Pedro Darío Suarez,45,,normal,RSSSF
 2009-10-0217,La Habana,Marcel Hernández,25,,normal,RSSSF
 2009-10-0217,La Habana,Yaudel Lahera,40,,normal,RSSSF
 2009-10-0217,La Habana,Yunior Ramírez,76,,normal,RSSSF
@@ -3457,4 +3458,4 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0088,Holguín,Orlando Delgado,38,,contra,RSSSF
 2023-0088,Holguín,Cristian C. Valiente,71,,normal,RSSSF
 2023-0089,Holguín,Reynaldo A. Silva,22,,normal,RSSSF
-2025-0095,La Habana,Enzo Viamontes,55,,normal,RSSSF
+2025-0099,La Habana,Enzo Viamontes,55,,normal,RSSSF

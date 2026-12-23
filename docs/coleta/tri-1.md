@@ -614,5 +614,5 @@ Gerado por `python coleta/tri-1/importar.py`. Pacote em `data/coleta/tri-1/pacot
 - decidido fora de campo — Point Fortin Civic Club Sando (2025-12-26): awarded 0-3
 - decidido fora de campo — Eagles FC Caledonia AIA (2026-01-09): awarded 0-3, Eagles forfeited
 - decidido fora de campo — 1976 FC Phoenix Central FC (2026-03-15): awarded 3-0, Central forfeited
-- decidido fora de campo — Miscellaneous Police 1976 FC Phoenix (2026-04-06): awarded 0-0; match not played; clubs agreed
+- decidido fora de campo — Miscellaneous Police 1976 FC Phoenix (2026-04-06): awarded 0-0; match not played; clubs agreed to an awarded draw as suggested by the FA
 

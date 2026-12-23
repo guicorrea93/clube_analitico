@@ -61,6 +61,10 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("suri2010", 177): ("result reinstated after appeal]", "", "continuação da nota do jogo Inter Moengotapoe x WBC"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
+    # RC5-117: "Ajax awd Transvaal [annulled; awarded 5-0, Transvaal dns]": o Transvaal desistiu e todos os resultados dele
+    # foram anulados ("-.Transvaal withdrew; all results annulled"); o 5-0 dado ao Ajax também (a tabela final não o conta)
+    ("1926", "suri26:54"): {"esp": "anulado", "motivo": "o 5-0 dado ao Ajax foi anulado com os outros resultados do Transvaal, que "
+                                                        "desistiu («all results annulled»): fica fora da soma"},
     ("1958", "suri58:17"): {"descartar": True, "motivo": "amistoso: a liga começou com dois amistosos entre os campeões e vices "
                                                          "da 1ª e da 2ª divisão de 1957/58 (Voorwaarts x Robinhood)"},
     ("1958", "suri58:18"): {"descartar": True, "motivo": "amistoso de abertura entre clubes da 2ª divisão (Coronie Boys x Rio Boys)"},
@@ -80,11 +84,25 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2025/26", "suri2026:128"): _PERIODO, ("2025/26", "suri2026:226"): _PERIODO, ("2025/26", "suri2026:332"): _PERIODO,
 }
 EXPLICACOES: dict[str, list[str]] = {
-    "1926": ["o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página (\"drw\"): fica fora; a tabela o conta"],
+    "1926": ["o empate Blauw-Wit x M.V.V. de 7 de novembro não tem placar na página (\"drw\"): fica fora; a tabela o conta",
+             "Excelsior e Transvaal desistiram e tiveram todos os resultados anulados (o 5-0 dado ao Ajax sobre o Transvaal "
+             "também): ficam no fim, sem números e sem a marca de rebaixado, pois foram readmitidos em abril de 1927 (RC5-117)"],
     "1932": ["Cicerone e Transvaal com dois gols de diferença entre os jogos e a tabela: a página dá Transvaal 1-5 Cicerone e a "
              "tabela conta o jogo como 1-3"],
     "1935": ["a vitória do Cicerone sobre o M.V.V. não tem placar na página (\"bt\"): entra como vitória sem placar conhecido; "
              "a página avisa que faltam os gols de um jogo do Cicerone e de um do M.V.V."],
+    "1950/51": ["P.V.V. sem a marca de rebaixado: perdeu a repescagem para o Xerxes, que subiu, mas a página diz que «P.V.V. "
+                "remained at the top level» (joga 1952; RC5-114)"],
+    "1955/56": ["Robinhood com a linha da Top Final Table (8 J, 6-1-1, 39-8, 13 pts) e não a da tabela de 05/06; Billiton "
+                "rebaixado pela frase «Billiton S.C., N.A.K.S. and P.V.V. relegated» (RC5-118)"],
+    "1956": ["sem vice: a lista da RSSSF só dá o campeão e a única tabela é a do meio do campeonato («at halfway stage»), que "
+             "fica como ordem dos 6, com essa observação (RC5-116)"],
+    "1962": ["Coronie Boys com a punição de 2 pontos da página («walking off with 15 minutes left to play»): 15 pts, 4º, e o "
+             "Voorwaarts 3º, como na tabela de 03/12 (RC5-119); o último jogo, Leo Victor x Coronie Boys (09/12), não tem resultado"],
+    "1976/77": ["Robinhood com a linha da Top Final Table (18 J, 15-1-2, 60-9, 31 pts); os outros na ordem da tabela de 21/03, só "
+                "com jogos e pontos (RC5-115)"],
+    "1977/78": ["os 4 do Championship Playoff pela tabela final dele (Voorwaarts, Transvaal, Robinhood, M.V.V.); os outros 6 pelas "
+                "tabelas de 10/01 dos dois grupos da 1ª fase, por pontos; Coronie Boys e Paloeloe rebaixados (RC5-115)"],
     "2006/07": ["Walking Bout Company e Jai Hanuman com um gol a mais para cada lado na tabela do que nos dois jogos entre eles "
                 "(1-0 e 3-1 na página)"],
 }
@@ -94,4 +112,28 @@ EXPLICACOES: dict[str, list[str]] = {
 CLASSIFICACAO_CORRIGE: dict[tuple[str, str], dict] = {
     ("1961", "De Ster"): {"j": 16, "v": 0, "e": 1, "d": 15, "gp": 16, "gc": 72, "pts": -1, "ajuste": -2,
                           "obs": "[-2] Relegated", "fonte": "RSSSF (suri61, tabela final)"},
+}
+
+# rebaixado que a frase da página dá e o leitor comum não pega: (temporada, clube) -> fonte. "NB: Billiton S.C., N.A.K.S.
+# and P.V.V. relegated" (suri55 l.179): a lista com vírgula antes do "and" só marca os dois últimos (RC5-118)
+REBAIXADOS_OUTRAS_FONTES: dict[tuple[str, str], str] = {
+    ("1955/56", "Billiton"): "RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)",
+}
+
+# rebaixamento que a página marca (frase, linha da tabela ou repescagem) e depois desfaz: (temporada, clube) -> motivo.
+# A marca sai da coluna situação e o motivo vai para a observação da linha.
+_READMITIDOS26 = ("rebaixados pela desistência e readmitidos em abr/1927, por sugestão do campeão Ajax (suri26: «Excelsior and "
+                  "Transvaal were relegated because of their withdrawals, but readmitted in Apr 1927»; os dois jogam 1928)")
+NAO_REBAIXADOS: dict[tuple[str, str], str] = {
+    ("1926", "Excelsior de Paramaribo"): _READMITIDOS26,   # RC5-117
+    ("1926", "Transvaal de Paramaribo"): _READMITIDOS26,
+    # RC5-114: perdeu a repescagem (1ª partida 5-4 para o Xerxes; a 2ª sem resultado), mas ficou na 1ª divisão
+    ("1950/51", "P.V.V."): ("foi à repescagem com o Xerxes, que subiu, mas ficou na 1ª divisão (suri51: «Xerxes were promoted but "
+                            "P.V.V. remained at the top level»; joga 1952)"),
+}
+
+# edição só com parte dos jogos em que a página não diz quem foi o vice (a lista surichamp só dá o campeão e a única tabela
+# é a do meio do campeonato): fica sem vice, e a ordem da tabela leva esta observação (RC5-116)
+ORDEM_DO_MEIO: dict[str, str] = {
+    "1956": "ordem do meio do campeonato (tabela «at halfway stage» da suri56); a página não diz quem foi o vice",
 }

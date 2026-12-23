@@ -13,6 +13,10 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
+    "2017 Clôture": ["o \"Playoff\" de 17/12 (Racing G 2-0 Mirebalais) desempatou a semifinal, cuja volta foi abandonada: é jogo "
+                     "da semifinal e entra na soma (RC5-113)"],
+    "2018 Clôture": ["o \"Playoff\" de 27/12 (Arcahaie 1-2 Don Bosco) foi a final que deu o título, depois da 2ª final abandonada "
+                     "no escuro: é jogo da final e entra na soma (RC5-113)"],
     "2003 Ouverture": ["a rodada 9 foi adiada e os jogos dela não estão na página (a tabela publicada os conta): Cavaly, AS "
                        "Capoise, Violette e Valencia com um ou dois jogos a menos"],
     "2003 Clôture": ["jogos adiados que a página não completa (\"FICA ppd Baltimore\"): Zénith, Cavaly, Baltimore e FICA com "

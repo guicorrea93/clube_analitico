@@ -176,7 +176,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 - Aruba Juniors 2-2 R.C.A. foi abandonado faltando 10 minutos, e o placar valeu ("result stood")
 - corrigido — Racing Club Aruba x Trappers (Aruba) (1947-09-28): W.O. para o R.C.A. ("awarded 0-0 win to R.C.A.; Trappers dns")
 - anulado — Arsenal (Aruba) 7-1 Jong Holland (Aruba) (1947-04-13): annulled
-- anulado — Jong Holland (Aruba) 0-3 Trappers (Aruba) (1947-05-04): annulled
+- anulado — Jong Holland (Aruba) 0-3 Trappers (Aruba) (s/d): annulled; data entre 04/05/1947 e 11/05/1947 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Aruba Juniors 0-0 Trappers (Aruba) (1947-09-07): awarded 0-0 win to Aruba Jrs.; Trappers dns
 - W.O./pontos para o mandante — Racing Club Aruba Trappers (Aruba) (1947-09-28): awarded 0-0 win to R.C.A.; Trappers dns
 - W.O./pontos para o mandante — Arsenal (Aruba) 0-0 Trappers (Aruba) (1947-10-12): awarded 0-0 win to Arsenal; Trappers dns
@@ -365,7 +365,7 @@ Gerado por `python coleta/aru-1/importar.py`. Pacote em `data/coleta/aru-1/pacot
 
 - A liga de Aruba numa seção da página das Antilhas Holandesas (a Kopa Antiano e Curaçao ficam de fora) (nedant83): a tabela da fase regular, as semifinais e a final; a semifinal R.C.A. x Estrella não tem resultados ("R.C.A. eliminated Estrella; results not known")
 - corrigido — Dakota x Racing Club Aruba (1983-10-30): abandonado com 1-1 ("R.C.A. assaulted referee") e dado ao Dakota ("awarded to Dakota"; a lista: "w/o")
-- W.O./pontos para o mandante — Dakota Racing Club Aruba (1983-10-30): abandoned at 1-1 as R.C.A. assaulted referee;
+- W.O./pontos para o mandante — Dakota Racing Club Aruba (1983-10-30): abandoned at 1-1 as R.C.A. assaulted referee; awarded to Dakota
 
 ### 1984
 

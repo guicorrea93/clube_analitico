@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3113 (3095 com placar); **gols:** 9469; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 3 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 319 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** fb33efef.
 - **Observação da competição:** Liga da Ligue de Football de la Guyane (criada em 1962), a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18, de 1962/63 a 2024/25: uma edição por título da lista de campeões da RSSSF (61 títulos) e 2020/21 e 2021/22, abandonados sem campeão. Pontos corridos (2021/22 e 2022/23 em dois grupos; 2022/23 com o playoff do título). Pontuação de 4 por vitória, 2 por empate e 1 por derrota de 1996/97 em diante (3-2-1 em 1992/93). Até 1995/96 quase só o campeão (e algumas tabelas finais); jogos de 1996/97 em diante (sem 2000/01, 2001/02, 2019/20, 2020/21 e 2024/25). Ficam de fora os títulos de antes da liga, as copas, as divisões de baixo e a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -49,7 +49,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2002/03, 2005/06, 2008/09.
 - **Edições sem tabela para conferir** (42): 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2000/01, 2001/02, 2019/20, 2020/21, 2024/25.
-- **Edições com menos jogos que o esperado:** 2002/03 (131 de 132), 2003/04 (92 de 90), 2004/05 (92 de 90), 2007/08 (134 de 132), 2010/11 (133 de 132), 2013/14 (133 de 132), 2014/15 (133 de 132).
+- **Edições com menos jogos que o esperado:** 2002/03 (131 de 132).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2003/04 (92 de 90), 2004/05 (92 de 90), 2007/08 (134 de 132), 2010/11 (133 de 132), 2013/14 (133 de 132), 2014/15 (133 de 132).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -445,7 +446,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Sem página da RSSSF, 26 títulos ficam só com o campeão: 1962/63, 1963/64, 1965/66 a 1980/81, 1982/83, 1983/84, 1986/87, 1987/88, 1989/90, 1991/92, 1993/94 e 1995/96. Mais 2 têm página só com o campeão (1964/65 e 2001/02) e 2 só com os dois primeiros da tabela (1984/85 e 1994/95). Fonte que resolveria: a Ligue de Football de la Guyane, o France-Guyane da época ou a France Football, que a página de 1999/00 cita.
 - 8 edições têm só a tabela: 1985/86 (só pontos, e a página não sabe se é a final), 1988/89 (os seis primeiros), 1990/91 e 2000/01 (só pontos), 1992/93, 2019/20 e 2020/21 (na parada) e 2024/25. Outras 4 têm só parte dos jogos: 1981/82 (as rodadas 21 e 22), 1996/97, 1997/98 e 1998/99. Nos anos antigos a pontuação fica vazia (só 1992/93, com 3-2-1, deixa conferir); 0 gols com autor; artilheiros só de 2004/05 a 2006/07.
 - Identidades decididas sem fonte que as ligue: "Mana" de 1990/91 e 1992/93 = AS Jahouvey (ASJ Mana); US Saint-Élie = AS Saint-Elie. Ficam separados: AS Sinnamary (1985/86) do US Sinnamary, AS Oyapock do FC Oyapock, KC Kourou do SC Kouroucien e do Kourou FC, Mana SMA, AS Matoury, AC Macouria e FC Montsinery.
-- Ficam fora os 5 títulos de antes de 1962, as copas, a Promotion d'Honneur/Régional 2 e 3, a repescagem e a 2025/26, que não está na RSSSF. Escudos: o ogol tem a liga (competição 1738, edição /edicao/liga-da-guiana-francesa-2026-27/222067), mas às vezes devolve a página de outra competição no mesmo endereço; conferir o <title> antes de usar.
+- Ficam fora os 5 títulos de antes de 1962, as copas, a Promotion d'Honneur/Régional 2 e 3, a repescagem e a 2025/26, que não está na RSSSF. Escudos: o ogol tem a liga (competição 1738, edição /edicao/liga-da-guiana-francesa-2026-27/222067), mas às vezes devolve a página de outra competição no mesmo endereço; conferir o <title> antes de usar. 67 temporadas baixadas (data/cache/ogol-guf-1/), 28 clubes com nome no ogol.
 
 ## 10. Arquivos e comandos
 

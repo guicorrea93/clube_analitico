@@ -254,3 +254,10 @@ for _a in range(1996, 2026):
                           hist=f"{_tor} {_ano}",
                           sem_campeao="torneio cancelado na 10ª rodada pela pandemia de covid-19, sem campeão; a classificação "
                                       "é a tabela do cancelamento" if _t == "2020 Clausura" else ""))
+
+# RC5-112: caiu em campo e ficou na 1ª divisão pela franquia (o motivo vai também na linha do clube, explicacoes.CAIU_E_FICOU)
+for _t, _txt in (("1987/88", "o Correcaminos UAT caiu em campo e ficou na 1ª divisão com a franquia do Deportivo Neza (RSSSF mex88)"),
+                 ("2013 Clausura", "o Querétaro caiu em campo e ficou na 1ª divisão com a franquia do Jaguares de Chiapas, que se "
+                                   "mudou para Querétaro (RSSSF mex2013 e mex2014)")):
+    _ed = next(x for x in EDICOES if x.temporada == _t)
+    _ed.obs = "; ".join(x for x in (_ed.obs, _txt) if x)

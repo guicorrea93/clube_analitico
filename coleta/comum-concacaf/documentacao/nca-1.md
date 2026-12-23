@@ -42,7 +42,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 37.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (57): 1933, 1934, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1953, 1954, 1955, 1956, 1958, 1959, 1960, 1961, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2011/12.
-- **Edições com menos jogos que o esperado:** 2004 Apertura (96 de 95), 2006/07 (163 de 162), 2010/11 (143 de 142), 2013/14 (193 de 192).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2004 Apertura (96 de 95), 2006/07 (163 de 162), 2010/11 (143 de 142), 2013/14 (193 de 192).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -57,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 332 | 83% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
-| 2000s | 12 | 1510 | 100% | 0% | 93% | 0% | 0% | 0% | 31% | 0.0 |
+| 2000s | 12 | 1510 | 93% | 0% | 93% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 12 | 1556 | 100% | 0% | 94% | 0% | 0% | 0% | 45% | 0.0 |
 | 2020s | 13 | 1274 | 100% | 0% | 92% | 0% | 0% | 0% | 0% | 0.0 |
 

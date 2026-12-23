@@ -53,7 +53,9 @@ APELIDOS = {
     "nca-1": {"Chinandega-ISA": "Chinandega FC", "Junior Managua": "Junior", "Juventus Managua": "Juventus"},
     # República Dominicana: o ogol chama o Jarabacoa FC de "Don Bosco" de 2023 em diante (Don Bosco Jarabacoa) e o Atlético
     # San Cristóbal (2015 em diante) quase sempre de "San Cristobal FC"
-    "dom-1": {"Don Bosco": "Jarabacoa FC", "San Cristobal FC": "Atlético San Cristóbal", "At. San Francisco": "Atlético San Francisco",
+    # (o "Don Bosco" do ogol, página 237269, não é mais apelido do Jarabacoa FC: pela D-81 o Don Bosco Jarabacoa é outro
+    # clube; DOM1-018, 23/12/2026)
+    "dom-1": {"San Cristobal FC": "Atlético San Cristóbal", "At. San Francisco": "Atlético San Francisco",
               "Univ. O&M Santo Domingo": "Universidad OyM"},
     "guy-1": {"Sunburst Camptown": "Camptown"},   # o nome do patrocinador (Elite League 2026)
     "pur-1": {"Caribe": "Caribe Soccer", "Edusoccer": "DS Edusoccer", "PR Surf": "Puerto Rico Surf SC"},
@@ -78,6 +80,12 @@ APELIDOS = {
     # 23/12/2026 (territórios): o "Entente Lucéenne" (2021/22) fica sem clube, nada o liga a um clube do pacote
     "mtq-1": {"L´Assaut Saint-Pierre": "Assaut Saint-Pierre", "Monnérot": "UJ Monnérot", "Morne Esses": "AS Morne-des-Esses",
               "Olympique du Marin": "Olympique Marin", "Trénelle": "CO Trénelle"},
+    # 23/12/2026: AOJ = AO Javouhey (Mana, de 2005 em diante); ficam sem clube os de 2025/26 (fora do escopo) e o "AS Moulienne"
+    # e o "USR Sainte-Rose" de Guadalupe (nada os liga a um clube do pacote)
+    "guf-1": {"AO Javouhey de Mana": "AOJ Mana", "Loyola Omnisports": "Loyola OC", "Ol. de Cayenne": "Olympique de Cayenne"},
+    "glp-1": {"ASC Juventus Sainte-Anne": "Juventus (Guadalupe)", "ASC Red Star": "Red Star (Guadalupe)",
+              "CS Capesterre": "CS Capesterrien", "Dynamo Le Moule": "Dynamo", "Siroco Les Abymes": "Siroco",
+              "Solidarité Scolaire CS": "Solidarité Scolaire"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

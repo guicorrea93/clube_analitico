@@ -403,7 +403,7 @@ Gerado por `python coleta/glp-1/importar.py`. Pacote em `data/coleta/glp-1/pacot
 - os pontos da tabela têm descontos: Arsenal "presumably 1 point deducted", Racing Club, Frégate (a página marca [-1], mas os números dão 2 a menos) e Juventus [-1], Phare "6 points deducted?"; o AS Dragon entrou no lugar do US Rosienne ("replacing US Rosienne?")
 - decidido fora de campo — AS Gosier Frégate (2001-09-09): awarded 3-0; originally reported 0-0:
 - decidido fora de campo — Racing Club (Guadalupe) Siroco (2002-01-13): awarded 0-3, Racing dns
-- decidido fora de campo — Juventus (Guadalupe) Red Star (Guadalupe) (s/d): awarded 0-3, originally 2-2, Juventus
+- decidido fora de campo — Juventus (Guadalupe) Red Star (Guadalupe) (s/d): awarded 0-3, originally 2-2, Juventus fielded ineligble player
 - decidido fora de campo — Arsenal (Guadalupe) Etoile de Morne-à-l'Eau (2002-05-05): awarded 0-3, originally 2-2; Arsenal
 
 ### 2002/03

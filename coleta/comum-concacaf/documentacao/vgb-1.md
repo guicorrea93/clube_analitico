@@ -43,7 +43,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 11.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (5): 2009/10, 2011/12, 2013/14, 2014/15, 2015/16.
-- **Edições com menos jogos que o esperado:** 2010/11 (72 de 71), 2016/17 (57 de 56), 2018 (72 de 71).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2010/11 (72 de 71), 2016/17 (57 de 56), 2018 (72 de 71).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -52,7 +53,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2000s | 1 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 51% | 0.0 |
-| 2010s | 9 | 446 | 96% | 0% | 26% | 0% | 0% | 0% | 19% | 0.0 |
+| 2010s | 9 | 446 | 95% | 0% | 26% | 0% | 0% | 0% | 19% | 0.0 |
 | 2020s | 6 | 563 | 100% | 0% | 60% | 0% | 0% | 0% | 9% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.

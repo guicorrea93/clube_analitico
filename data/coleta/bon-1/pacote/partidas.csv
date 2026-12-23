@@ -21,8 +21,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0001,1976,Primeira fase,,,1976-03-14,,Estrellas,Vespo,1,0,,,,,,,RSSSF,rsssf:nedant76:187,,
 1976-0002,1976,Desempate do título,,,1976-11-14,,Real Rincon,Juventus (Bonaire),2,3,,,,,,,RSSSF,rsssf:nedant76:194,,
 1976-0003,1976,Desempate do título,,,1976-11-21,,Juventus (Bonaire),Real Rincon,2,1,,,,,,,RSSSF,rsssf:nedant76:197,,
-1977-0001,1977,Primeira fase,,,1977-10-08,,Estrellas,Vespo,3,1,,,,,,,RSSSF,rsssf:nedant77:289,,
-1977-0002,1977,Primeira fase,,,1977-10-15,,S.U.N.T.,Juventus (Bonaire),0,5,,,,,,,RSSSF,rsssf:nedant77:291,,
+1977-0001,1977,Primeira fase,,,,,Estrellas,Vespo,3,1,,,,,,,RSSSF,rsssf:nedant77:289,,data entre 08/10/1977 e 09/10/1977 (a página dá só o intervalo)
+1977-0002,1977,Primeira fase,,,,,S.U.N.T.,Juventus (Bonaire),0,5,,,,,,,RSSSF,rsssf:nedant77:291,,data entre 15/10/1977 e 16/10/1977 (a página dá só o intervalo)
 1977-0003,1977,Fase final,,,,,Real Rincon,Estrellas,1,1,,,,,,,RSSSF,rsssf:nedant77:305,,
 1977-0004,1977,Fase final,,,1977-10-23,,Estrellas,Juventus (Bonaire),1,1,,,,,,,RSSSF,rsssf:nedant77:307,,
 1977-0005,1977,Fase final,,,1977-10-30,,Juventus (Bonaire),Real Rincon,1,1,,,,,,,RSSSF,rsssf:nedant77:309,,

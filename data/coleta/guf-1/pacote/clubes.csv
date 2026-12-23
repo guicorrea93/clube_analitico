@@ -2,7 +2,7 @@ clube,regiao,cidade,pais,nomes_fonte
 AC Macouria,Macouria,Macouria,GUF,rsssf:AC Macouria:1985
 AJ Balata Abriba,Matoury,Matoury,GUF,ogol:AJ Balata Abriba:2023|rsssf:AJ Balata:2002|rsssf:AJ Balata Abriba:2023|rsssf:AJ Balata Abrida:1999|rsssf:Balata:2002|rsssf:Balata Abriba:2004-2010
 AJ Saint-Georges,Cayenne,Cayenne,GUF,ogol:AJ Saint-Georges:2011-2024|rsssf:AJ Saint Georges:1997-1999|rsssf:AJ Saint-Georges:1998|rsssf:AJ St-Georges:2002-2011|rsssf:AJ St.-Georges:2012-2023|rsssf:ASJ Saint Georges:1996|rsssf:Saint Georges:1996-1997|rsssf:Saint-Georges:1981-2009|rsssf:St Georges:2005|rsssf:St-Georges:2002-2006|rsssf:St.-Georges:2002-2003
-AOJ Mana,Mana,Mana,GUF,rsssf:AOJ Mana:2013|rsssf:Mana:2011-2012
+AOJ Mana,Mana,Mana,GUF,ogol:AO Javouhey de Mana:2011|rsssf:AOJ Mana:2013|rsssf:Mana:2011-2012
 AS Awala,Awala-Yalimapo,Awala-Yalimapo,GUF,rsssf:AS Awala:1996|rsssf:Awala:1996
 AS Etoile Matoury,Matoury,Matoury,GUF,ogol:Etoile Matoury:2017-2025|rsssf:AS Etoile Matoury:2015-2023
 AS Jahouvey,Mana,Mana,GUF,rsssf:ASJ Mana:1996-1999|rsssf:Mana:1996-1997
@@ -29,10 +29,10 @@ FC Oyapock,Saint-Georges-de-l'Oyapock,Saint-Georges-de-l'Oyapock,GUF,ogol:Oyapoc
 FC Spatial,,,GUF,rsssf:FC Spatial:1996-1998|rsssf:Spatial:1996-1997
 KC Kourou,Kourou,Kourou,GUF,rsssf:KC Kourou:1981
 Kourou FC,Kourou,Kourou,GUF,ogol:Kourou FC:2017-2018|rsssf:Kourou FC:2014-2018
-Loyola OC,,,GUF,rsssf:Loyola OC:2021-2023
+Loyola OC,,,GUF,ogol:Loyola Omnisports:2021-2025|rsssf:Loyola OC:2021-2023
 Mana SMA,Mana,Mana,GUF,rsssf:Mana SMA:1985
 Maroni,,,GUF,rsssf:Maroni:1990
-Olympique de Cayenne,Cayenne,Cayenne,GUF,rsssf:Olympique:1981-2012|rsssf:Olympique de Cayenne:2016-2023
+Olympique de Cayenne,Cayenne,Cayenne,GUF,ogol:Ol. de Cayenne:2011-2025|rsssf:Olympique:1981-2012|rsssf:Olympique de Cayenne:2016-2023
 Racing Club (Guiana Francesa),Cayenne,Cayenne,GUF,wikipedia:Racing Club (Guiana Francesa):1962
 Red Star (Guiana Francesa),Cayenne,Cayenne,GUF,rsssf:Red Star:1981-1999
 Régina,Régina,Régina,GUF,rsssf:Régina:1992

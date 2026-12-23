@@ -53,8 +53,10 @@ class Edicao:
 
     @property
     def pontos_vitoria(self) -> int:
-        """3 por vitória nas tabelas (de 1999/00 em diante; antes, 2: as tabelas de 1966 a 1982)."""
-        return 3 if self.ano_inicio >= 1999 else 2
+        """3 por vitória nas tabelas de 1997 em diante (CUB1-008: o hexagonal de 1998 dá Villa Clara 11-3-1 = 36 e Ciudad de
+        La Habana 7-4-4 = 25, cuba98; no de 1997 o Villa Clara tem 26 pontos, mais que os 20 possíveis com 2 por vitória em
+        10 jogos, cuba97); antes, 2 (as tabelas de 1966 a 1982)."""
+        return 3 if self.ano_inicio >= 1997 else 2
 
     @property
     def sem_jogos(self) -> bool:
@@ -132,6 +134,7 @@ _PAGINAS = {
     "1966": ("cuba66", r"Campeonato nacional de f.tbol, pri.*", 8), "1967": ("cuba67", r"Campeonato nacional de f.tbol, pri.*", 8),
     "1968": ("cuba68", r"Campeonato nacional de f.tbol, pri.*", 8), "1969": ("cuba69", r"Campeonato nacional de f.tbol, pri.*", 8),
     "1970/71": ("cuba70", r"Campeonato nacional de f.tbol, pri.*", 8),
+    "1912": ("cuba12", r"1912", 20),   # CUB1-018: 2 rodadas, parte da 3ª e a tabela de depois da 2ª (cuba12)
     "1980": ("cuba80", r"Campeonato Nacional 1980", 8), "1992": ("cuba92", r"Championship Final", 8),
     "1996": ("cuba96", r"Championship Final", 8), "1997": ("cuba97", r"Hexagonal Final", 8), "1998": ("cuba98", r"First Round", 8),
     "1999/00": ("cuba00", r"Tables:", 8), "2000/01": ("cuba01", r"Elimination Phase", 8),
@@ -146,7 +149,7 @@ for _t, _pg in (("2009/10", "cuba2010"), ("2010/11", "cuba2011"), ("2012", "cuba
     _PAGINAS[_t] = (_pg, r"Campeonato Nacional de Liga 20.*", 14)   # o 2º título (o 1º é o índice da página)
 # 2010/11: a página começa pelo Torneo de Ascenso 2010; o campeonato vem depois (linha 149 do índice, 154 do título)
 _PAGINAS["2010/11"] = ("cuba2011", r"Campeonato Nacional de Liga 20.*", 150)
-_INCOMPLETAS = {"1917", "1927", "1930", "1932", "1956", "1992", "1996", "1997", "1998"}
+_INCOMPLETAS = {"1912", "1917", "1927", "1930", "1932", "1956", "1992", "1996", "1997", "1998"}
 
 # a lista: 1912 a 1977 (clubes) e 1978/79 a 2025 (províncias); "no championship", "abandoned" e "not held" sem edição
 _TEMPORADAS = ([str(a) for a in range(1912, 1945)] + ["1944/45", "1947"] + [str(a) for a in range(1948, 1962)] +
@@ -173,9 +176,44 @@ EDICOES[next(i for i, x in enumerate(EDICOES) if x.temporada == "1982")] = _e(
 # shootout follows for an extra point (so 3-2-1-0)"; em 2003 "no more penalty shoot-outs after draws")
 for _x in EDICOES:
     if _x.temporada in ("1999/00", "2000/01", "2001/02", "2002/03"):
-        _x.pontos_fora = "3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00)"
+        _pg = _x.trechos[0][0]
+        _x.pontos_fora = ("3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na "
+                          "RSSSF cuba00" + ("" if _pg == "cuba00" else f"; as tabelas da {_pg} trazem os empates como vencidos/"
+                                            "perdidos nos pênaltis") + ")")   # CUB1-020
+
+# 1948: a tabela final da Federación de La Habana (cuba48), com o desempate do título (sem placar) (CUB1-018)
+EDICOES[next(i for i, x in enumerate(EDICOES) if x.temporada == "1948")] = _e(
+    "1948", 1948, 1948, [], _nome(1948), tabelas=[("cuba48", 52, 61)],
+    obs="a tabela final da Federación de Fútbol de La Habana (cuba48; quatro turnos entre seis clubes); Juventud Asturiana "
+        "e España empataram em 1º com 28 pontos, e o desempate de 4 de abril foi \"Juventud Asturiana bt Deportivo España\", "
+        "sem placar; o Primer Campeonato de Futbol Nacional (profissional) da mesma página fica de fora")
+
+# observações das edições (CUB1-017, D-112: os campeões da lista da RSSSF ficam, com a nota dela; CUB1-018)
+_NOTA_PRA = ("a lista da RSSSF (nota [*{n}]) cita o [Pra 13], que dá o {c} como \"championship leader\" de {a}{w}; fica o "
+             "campeão da lista (D-112)")
+_TROCA_OBS = {
+    "1912": "a página da RSSSF (cuba12) tem as duas primeiras rodadas, a 3ª em parte (um jogo sem resultado conhecido) e a "
+            "tabela de depois da 2ª rodada (fica fora da classificação); campeão Rovers AC (\"Champions: Rovers AC\")",
+    "1934": "só o campeão (lista da RSSSF, cubachamp.html): a página da temporada (cuba34) tem só uma tabela do Torneo de "
+            "Campeones de 6 de novembro (\"Reported Table\", com o Olimpia em 1º), sem os jogos e sem o fim do torneio",
+}
+_MAIS_OBS = {
+    "1913": _NOTA_PRA.format(n=1, c="Euskeria SC", a=1913, w=" (a Wikipédia es dá o Euskeria campeão)"),
+    "1914": _NOTA_PRA.format(n=2, c="Euskeria SC", a=1914, w=" (a Wikipédia es dá o Euskeria campeão)"),
+    "1916": _NOTA_PRA.format(n=3, c="CD Hispano-América", a=1916, w=" (a Wikipédia es dá o Hispano-América campeão)"),
+    "1918": _NOTA_PRA.format(n=4, c="Fortuna SC", a=1918, w=" (a Wikipédia es dá o Fortuna campeão)"),
+    "1930": _NOTA_PRA.format(n=5, c="Juventud Asturiana", a=1930, w=""),
+}
+for _x in EDICOES:
+    if _x.temporada in _TROCA_OBS:
+        _x.obs = _TROCA_OBS[_x.temporada]
+    if _x.temporada in _MAIS_OBS:
+        _x.obs = "; ".join(o for o in (_x.obs, _MAIS_OBS[_x.temporada]) if o)
 
 # 1980: o desempate do 8º lugar (Guantánamo x Santiago de Cuba) não é o do título; 2025: o "Play-In" do Apertura é a
 # repescagem para o Clausura, não a final do Apertura
 next(x for x in EDICOES if x.temporada == "1980").fases = [(r"^Playoff for 8th place.*", "Disputa do 8º lugar")]
 next(x for x in EDICOES if x.temporada == "2025").fases = [(r"^Play-In$", "Repescagem")]
+# 1998 (CUB1-010): a 1ª fase ("First Round", só tabelas) e o hexagonal de pontos corridos (cuba98: "Hexagonal (apparently also
+# known as "semifinal")", 15 rodadas), antes da final ("Championship Playoff")
+next(x for x in EDICOES if x.temporada == "1998").fases = [(r"^First Round$", ""), (r"^Hexagonal \(apparently.*", "Hexagonal final")]

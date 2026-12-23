@@ -266,3 +266,9 @@ _e96 = next(x for x in EDICOES if x.temporada == "1996")
 _e96.obs = "; ".join(x for x in (_e96.obs, "divergência (D-42 A): a Wikipédia (en e fr) dá o título de 1996 ao Racing FC "
                                  "(Gonaïves), vencedor da final contra o Tempête; a nota [*2] da lista da RSSSF diz que isso "
                                  "parece incorreto") if x)
+
+# RC5-113: o "Playoff" de 2018 Clôture (Arcahaie 1-2 Don Bosco, 27/12; a 2ª final foi abandonada no escuro) é a final que deu o
+# título, e o de 2017 Clôture (Racing G 2-0 Mirebalais, 17/12; a 2ª semifinal foi abandonada) desempatou a semifinal: são
+# jogos do mata-mata, não desempates fora da tabela; ganham a fase dele e entram na soma
+next(x for x in EDICOES if x.temporada == "2018 Clôture").fases = [(r"^Playoff \[Dec 27\b.*\]$", "Final")]
+next(x for x in EDICOES if x.temporada == "2017 Clôture").fases = [(r"^Playoff \[Dec 17\b.*\]$", "Semifinal")]

@@ -369,7 +369,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 - decidido fora de campo — San Marcos FC Chinandega FC (2001-12-16): awarded 3-0, Chinandega dns
 - decidido fora de campo — Deportivo Bluefields Deportivo Masachapa (2001-12-23): awarded 3-0, Masachapa abandoned match
-- decidido fora de campo — Parmalat Chinandega FC (2002-01-13): awarded 3-0; Chinandega retired from the
+- decidido fora de campo — Parmalat Chinandega FC (2002-01-13): awarded 3-0; Chinandega retired from the championship
 
 ### 2002/03
 
@@ -389,7 +389,7 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 ### 2004 Apertura
 
-- decidido fora de campo — Walter Ferretti Masatepe (2004-09-05): awarded 0-3 to Masatepe; Ferretti
+- decidido fora de campo — Walter Ferretti Masatepe (2004-09-05): awarded 0-3 to Masatepe; Ferretti suspended for debts to FA
 - decidido fora de campo — Real Estelí Deportivo Bluefields (2004-09-12): awarded 3-0; Bluefields dns
 - não jogado — Deportivo Masachapa Deportivo Bluefields (2004-10-16): Bluefields dns
 
@@ -397,17 +397,17 @@ Gerado por `python coleta/nca-1/importar.py`. Pacote em `data/coleta/nca-1/pacot
 
 - decidido fora de campo — Parmalat Deportivo Masachapa (2005-01-16): awarded 3-0; Masachapa dns
 - decidido fora de campo — Deportivo Masachapa Deportivo Jalapa (2005-01-23): awarded 0-3; Masachapa withdrew
-- decidido fora de campo — Real Madriz Deportivo Masachapa (2005-01-29): awarded 3-0; Masachapa withdrew
+- decidido fora de campo — Real Madriz Deportivo Masachapa (s/d): awarded 3-0; Masachapa withdrew; data entre 29/01/2005 e 30/01/2005 (a página dá só o intervalo)
 - decidido fora de campo — Deportivo Masachapa Walter Ferretti (2005-02-06): awarded 0-3; Masachapa withdrew
 - decidido fora de campo — Atlético Estelí Deportivo Masachapa (2005-02-13): awarded 3-0; Masachapa withdrew
-- decidido fora de campo — Deportivo Masachapa Deportivo Bluefields (2005-02-26): awarded 0-3; Masachapa withdrew
+- decidido fora de campo — Deportivo Masachapa Deportivo Bluefields (s/d): awarded 0-3; Masachapa withdrew; data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)
 
 ### 2005/06
 
 - América x Real Estelí de 30/10/2005 (Apertura, rodada 15): não jogado por choque de uniformes; o árbitro deu 3-0 ao América, mas a federação mandou jogar de novo: vale o jogo de 16/11 (Real Estelí 1-0), e o de 30/10 sai
 - título decidido na "Overall Championship Final" entre o campeão do Apertura (Diriangén) e o do Clausura (Real Estelí): Diriangén pelo gol fora
 - corrigido — América de Managua x Real Estelí (2005-10-30): não jogado em 30/10 (choque de uniformes); a federação mandou jogar de novo, e o jogo de 16/11 é o que vale
-- decidido fora de campo — Deportivo Jalapa Deportivo Bluefields (2005-08-13): awarded 3-0, Bluefields dns
+- decidido fora de campo — Deportivo Jalapa Deportivo Bluefields (s/d): awarded 3-0, Bluefields dns; data entre 13/08/2005 e 14/08/2005 (a página dá só o intervalo)
 - decidido fora de campo — Deportivo Bluefields Atlético Estelí (2006-03-04): awarded 3-0, Atlético dns
 
 ### 2006/07

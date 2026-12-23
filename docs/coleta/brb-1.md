@@ -377,7 +377,7 @@ Gerado por `python coleta/brb-1/importar.py`. Pacote em `data/coleta/brb-1/pacot
 
 ### 2025
 
-- decidido fora de campo — Deacons FC Weymouth Wales (2025-02-11): awarded 0-3; abandoned at 0-2 at half-time
+- decidido fora de campo — Deacons FC Weymouth Wales (2025-02-11): awarded 0-3; abandoned at 0-2 at half-time due to injured player
 
 ### 2026
 

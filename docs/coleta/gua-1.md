@@ -60,7 +60,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 | 1995/96 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Xelajú MC | RSSSF (guat96) |
 | 1996/97 | 12 | 164 (164) | 419 | 2 | 1 / 1 | Comunicaciones | RSSSF (guat97 + jogos da fase final) |
 | 1997/98 | 12 | 162 (162) | 417 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat98 + jogos da fase final) |
-| 1998/99 | 15 | 220 (220) | 598 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat99 + jogos da fase final) |
+| 1998/99 | 15 | 183 (183) | 499 | 0 | 2 / 0 | Comunicaciones | RSSSF (guat99 + jogos da fase final) |
 | 1999 Apertura | 12 | 145 (146) | 402 | 0 | 0 / 1 | Comunicaciones | RSSSF (guat00 + jogos da fase final) |
 | 2000 Clausura | 12 | 146 (146) | 417 | 0 | 1 / 0 | Municipal | RSSSF (guat00 + jogos da fase final) |
 | 2000 Apertura | 12 | 146 (146) | 414 | 0 | 0 / 1 | Municipal | RSSSF (guat01 + jogos da fase final) |
@@ -304,6 +304,8 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 1998/99
 
+- o "Relegation Playoff" da página (l.315) é o grupo do rebaixamento (10 rodadas): fase da liga, entra na soma; como 12 jogos dele só têm o resultado ("home win", "draw"), o 7º ao 12º vêm da tabela acumulada publicada (32 jogos; Xelajú MC 12º, rebaixado) (RC5-111)
+- a copa da temporada ('Guatemala Cup ["Aqua Cup"] 1998/99', l.426) fica fora: o trecho para no título dela (antes, 37 jogos da copa entravam como fases da liga) (RC5-111)
 - tabela guat99:319 fora da conferência: tabela acumulada (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do rebaixamento só com o resultado ("home win", "draw"), sem placar
 - tabela guat99:380 fora da conferência: a mesma tabela acumulada, repetida no fim (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do rebaixamento só com o resultado ("home win", "draw"), sem placar
 - decidido fora de campo — Cobán Imperial Zacapa (s/d): awarded 0-3, originally 4-1
@@ -341,7 +343,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2003 Clausura
 
 - decidido fora de campo — Zacapa Aurora de Guatemala (2003-01-26): awarded 0-3; originally 0-1
-- decidido fora de campo — Municipal Antigua GFC (2003-04-30): awarded 0-3; originally 2-0;
+- decidido fora de campo — Municipal Antigua GFC (2003-04-30): awarded 0-3; originally 2-0; Municipal fielded suspended player
 - decidido fora de campo — Comunicaciones Municipal (2003-04-27): awarded 3-0; abandoned after 5'
 
 ### 2003 Apertura
@@ -372,7 +374,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2006 Apertura
 
 - ESPN: 96 jogos casados
-- decidido fora de campo — Suchitepéquez Comunicaciones (2006-10-01): awarded 0-3; abandoned at 1-1 in
+- decidido fora de campo — Suchitepéquez Comunicaciones (2006-10-01): awarded 0-3; abandoned at 1-1 in 87',Suchitepéquez walked off
 
 ### 2007 Clausura
 
@@ -384,6 +386,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 
 ### 2008 Clausura
 
+- o Heredia perdeu a repescagem em campo, mas ganhou no tribunal o 1º jogo (3-0) e ficou na 1ª divisão: não é rebaixado (nota da guat08, l.493-496) (RC5-110)
 - ESPN: 75 jogos casados
 
 ### 2008 Apertura
@@ -393,7 +396,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2009 Clausura
 
 - ESPN: 100 jogos casados
-- decidido fora de campo — Zacapa Comunicaciones (2009-05-17): awarded 0-3; abandoned at 1-2
+- decidido fora de campo — Zacapa Comunicaciones (2009-05-17): awarded 0-3; abandoned at 1-2 in 88' due to crowd trouble
 
 ### 2009 Apertura
 

@@ -4,10 +4,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ## 1. O que temos
 
-- **Edições:** 107, de 1912 a 2025; 69 sem jogos.
-- **Jogos:** 3724 (3602 com placar); **gols:** 8663; **gols com autor:** 3459 (40%); **cartões:** 0.
-- **Clubes:** 48; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
-- **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 452 linhas.
+- **Edições:** 107, de 1912 a 2025; 68 sem jogos.
+- **Jogos:** 3729 (3607 com placar); **gols:** 8676; **gols com autor:** 3460 (40%); **cartões:** 0.
+- **Clubes:** 55; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
+- **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 478 linhas.
 - **No banco:** sim; **último commit do pacote:** 1c8d53b2.
 - **Observação da competição:** Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora.
 
@@ -35,10 +35,11 @@ Edições da 1ª divisão de Cuba (cub-1), uma por título, como na lista de cam
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 26.
+- **Edições em que todas as tabelas fecham com os jogos:** 27.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (81): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1944/45, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1972, 1973, 1974, 1975, 1976, 1977, 1978/79, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000/01, 2001/02, 2003.
-- **Edições com menos jogos que o esperado:** 2008/09 (257 de 256), 2009/10 (256 de 255), 2015 (90 de 89), 2016 (90 de 89).
+- **Edições sem tabela para conferir** (80): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1944/45, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1972, 1973, 1974, 1975, 1976, 1977, 1978/79, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000/01, 2001/02.
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2008/09 (257 de 256), 2009/10 (256 de 255), 2015 (90 de 89), 2016 (90 de 89).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -46,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1910s | 8 | 2 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1910s | 8 | 7 | 14% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 10 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 10 | 2 | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 9 | 0 | — | — | — | — | — | — | — | — |
@@ -54,8 +55,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 9 | 126 | 100% | 0% | 47% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 42 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 92 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 228 | 68% | 0% | 90% | 0% | 0% | 0% | 11% | 0.0 |
-| 2000s | 10 | 1966 | 93% | 0% | 96% | 0% | 0% | 0% | 67% | 0.0 |
+| 1990s | 10 | 228 | 64% | 0% | 90% | 0% | 0% | 0% | 11% | 0.0 |
+| 2000s | 10 | 1966 | 90% | 0% | 96% | 0% | 0% | 0% | 67% | 0.0 |
 | 2010s | 9 | 883 | 99% | 0% | 97% | 1% | 0% | 0% | 15% | 0.0 |
 | 2020s | 3 | 376 | 100% | 0% | 98% | 0% | 0% | 0% | 20% | 0.0 |
 
@@ -65,7 +66,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1912 a 1916: 0 clubes
+- 1912: 4 clubes
+- 1913 a 1916: 0 clubes
 - 1917: 4 clubes
 - 1918 a 1926: 0 clubes
 - 1927: 2 clubes
@@ -73,7 +75,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1930: 2 clubes
 - 1931: 0 clubes
 - 1932: 2 clubes
-- 1933 a 1955: 0 clubes
+- 1933 a 1947: 0 clubes
+- 1948: 6 clubes
+- 1949 a 1955: 0 clubes
 - 1956: 4 clubes
 - 1957 a 1965: 0 clubes
 - 1966: 12 clubes
@@ -99,8 +103,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1912 a 1998: 2
-- 1999/00 a 2025: 3
+- 1912 a 1996: 2
+- 1997 a 2025: 3
 
 **Nome oficial:**
 
@@ -108,7 +112,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1912 a 1916: sem jogos (só a tabela final)
+- 1912: jogos incompletos; pontos corridos
+- 1913 a 1916: sem jogos (só a tabela final)
 - 1917: jogos incompletos; pontos corridos
 - 1918 a 1926: sem jogos (só a tabela final)
 - 1927: jogos incompletos; desempate
@@ -127,14 +132,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1992: jogos incompletos; mata-mata
 - 1993 a 1995: sem jogos (só a tabela final)
 - 1996: jogos incompletos; mata-mata
-- 1997: jogos incompletos; pontos corridos + mata-mata
-- 1998: jogos incompletos; mata-mata
-- 1999/00 a 2004/05: pontos corridos + mata-mata
+- 1997 a 1998: jogos incompletos; pontos corridos + mata-mata
+- 1999/00 a 2004/05: 4 grupos + pontos corridos + mata-mata
 - 2005/06 a 2006: 3 grupos + pontos corridos
-- 2007/08 a 2013: pontos corridos + mata-mata
-- 2014 a 2018: pontos corridos
-- 2019: pontos corridos + mata-mata
-- 2022 a 2025: pontos corridos + mata-mata + pontos corridos + mata-mata
+- 2007/08 a 2012: pontos corridos + mata-mata
+- 2013: 4 grupos + pontos corridos + mata-mata
+- 2014 a 2016: pontos corridos
+- 2017 a 2018: 3 grupos + pontos corridos
+- 2019: 2 grupos + pontos corridos + mata-mata
+- 2022 a 2023: 2 grupos + mata-mata + pontos corridos + mata-mata
+- 2025: 4 grupos + mata-mata + pontos corridos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -142,13 +149,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1966: Primeira fase (grupos, 2 grupos); Fase final (liga); Desempate do título (mata_mata, jogo_unico)
 - 1980: Primeira fase (liga); Disputa do 8º lugar (mata_mata, jogo_unico)
 - 1997: Fase final (liga); Final (mata_mata, ida_volta)
-- 1998: Quartas de final (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1999/00: Primeira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2000/01: Primeira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2001/02: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2002/03: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2003: Primeira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2004/05: Primeira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1998: Hexagonal final (liga); Final (mata_mata, ida_volta)
+- 1999/00: Primeira fase (grupos, 4 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2000/01: Primeira fase (grupos, 4 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2001/02: Primeira fase (grupos, 4 grupos); Fase final (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2002/03: Primeira fase (grupos, 4 grupos); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2003: Primeira fase (grupos, 4 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2004/05: Primeira fase (grupos, 4 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2005/06: Primeira fase (grupos, 3 grupos); Fase final (liga)
 - 2006: Primeira fase (grupos, 3 grupos); Fase final (liga)
 - 2007/08: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -156,29 +163,29 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009/10: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2010/11: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2012: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2013: Fase classificatória (liga); Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2017: Primeira fase (liga); Fase final (liga)
-- 2018: Primeira fase (liga); Fase final (liga)
-- 2019: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
-- 2022: Apertura (liga); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Final do Clausura (mata_mata, ida_volta)
-- 2023: Apertura (liga); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Final do Clausura (mata_mata, ida_volta)
-- 2025: Apertura (liga); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Disputa do 3º lugar do Clausura (mata_mata, jogo_unico); Final do Clausura (mata_mata, jogo_unico); Repescagem (mata_mata, ida_volta)
+- 2013: Primeira fase (grupos, 4 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2017: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 2018: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 2019: Primeira fase (grupos, 2 grupos); Fase final (liga); Final (mata_mata, ida_volta)
+- 2022: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Final do Clausura (mata_mata, ida_volta)
+- 2023: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Final do Clausura (mata_mata, ida_volta)
+- 2025: Apertura (grupos, 4 grupos); Repescagem (mata_mata, ida_volta); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Disputa do 3º lugar do Clausura (mata_mata, jogo_unico); Final do Clausura (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- lista de campeões da RSSSF: 75 edições
-- RSSSF: 26 edições
-- calculada: 6 edições
+- lista de campeões da RSSSF: 73 edições
+- RSSSF: 31 edições
+- calculada: 3 edições
 
 **Observações das edições:**
 
-- 1912: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
-- 1913: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
-- 1914: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
+- 1912: a página da RSSSF (cuba12) tem as duas primeiras rodadas, a 3ª em parte (um jogo sem resultado conhecido) e a tabela de depois da 2ª rodada (fica fora da classificação); campeão Rovers AC ("Champions: Rovers AC"); jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
+- 1913: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*1]) cita o [Pra 13], que dá o Euskeria SC como "championship leader" de 1913 (a Wikipédia es dá o Euskeria campeão); fica o campeão da lista (D-112)
+- 1914: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*2]) cita o [Pra 13], que dá o Euskeria SC como "championship leader" de 1914 (a Wikipédia es dá o Euskeria campeão); fica o campeão da lista (D-112)
 - 1915: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
-- 1916: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
+- 1916: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*3]) cita o [Pra 13], que dá o CD Hispano-América como "championship leader" de 1916 (a Wikipédia es dá o Hispano-América campeão); fica o campeão da lista (D-112)
 - 1917: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-- 1918: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
+- 1918: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*4]) cita o [Pra 13], que dá o Fortuna SC como "championship leader" de 1918 (a Wikipédia es dá o Fortuna campeão); fica o campeão da lista (D-112)
 - 1919: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1920: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1921: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
@@ -190,11 +197,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1927: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
 - 1928: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1929: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
-- 1930: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
+- 1930: a lista da RSSSF (nota [*5]) cita o [Pra 13], que dá o Juventud Asturiana como "championship leader" de 1930; fica o campeão da lista (D-112); jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
 - 1931: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1932: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
 - 1933: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
-- 1934: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
+- 1934: só o campeão (lista da RSSSF, cubachamp.html): a página da temporada (cuba34) tem só uma tabela do Torneo de Campeones de 6 de novembro ("Reported Table", com o Olimpia em 1º), sem os jogos e sem o fim do torneio
 - 1935: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1936: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1937: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
@@ -207,7 +214,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1944: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1944/45: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1947: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
-- 1948: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
+- 1948: a tabela final da Federación de Fútbol de La Habana (cuba48; quatro turnos entre seis clubes); Juventud Asturiana e España empataram em 1º com 28 pontos, e o desempate de 4 de abril foi "Juventud Asturiana bt Deportivo España", sem placar; o Primer Campeonato de Futbol Nacional (profissional) da mesma página fica de fora
 - 1949: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1950: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
 - 1951: só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada
@@ -250,10 +257,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
 - 1997: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
 - 1998: jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-- 1999/00: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-- 2000/01: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-- 2001/02: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-- 2002/03: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
+- 1999/00: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00) (a classificação é a tabela publicada)
+- 2000/01: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00; as tabelas da cuba01 trazem os empates como vencidos/perdidos nos pênaltis) (a classificação é a tabela publicada)
+- 2001/02: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00; as tabelas da cuba02 trazem os empates como vencidos/perdidos nos pênaltis) (a classificação é a tabela publicada)
+- 2002/03: pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00; as tabelas da cuba03 trazem os empates como vencidos/perdidos nos pênaltis) (a classificação é a tabela publicada)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -270,14 +277,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Granjeros: 5
 - Cienfuegos: 5
 - Ciego de Ávila: 5
-- La Habana FC: 4
 - Industriales: 4
 - Deportivo Mordazo: 3
+- Habana (seleção provincial): 3
 - Santiago de Cuba: 3
 - Rovers AC: 2
 - Deportivo Puentes Grandes: 2
 - Azucareros (Cuba): 2
 - CD Hatüey: 1
+- La Habana FC: 1
 - Olimpia SC (Cuba): 1
 - Fortuna SC: 1
 - Deportivo Español (Cuba): 1
@@ -311,9 +319,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1928 | Real Iberia | — |
 | 1929 | Real Iberia | — |
 | 1930 | Deportivo Español (Cuba) | Juventud Asturiana |
-| 1931 | CD Centro Gallego | — |
+| 1931 | CD Centro Gallego | Real Iberia |
 | 1932 | CD Centro Gallego | Real Iberia |
-| 1933 | Juventud Asturiana | — |
+| 1933 | Juventud Asturiana | Real Iberia |
 | 1934 | Real Iberia | — |
 | 1935 | Juventud Asturiana | — |
 | 1936 | Juventud Asturiana | — |
@@ -321,14 +329,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1938 | CD Centro Gallego | — |
 | 1939 | CD Centro Gallego | — |
 | 1940 | CD Centro Gallego | — |
-| 1941 | Juventud Asturiana | — |
+| 1941 | Juventud Asturiana | CD Centro Gallego |
 | 1942 | Deportivo Puentes Grandes | — |
 | 1943 | Deportivo Puentes Grandes | — |
 | 1944 | Juventud Asturiana | — |
 | 1944/45 | CD Centro Gallego | — |
 | 1947 | CD Centro Gallego | — |
-| 1948 | Juventud Asturiana | — |
-| 1949 | Diablos Rojos (Santiago de Cuba) | — |
+| 1948 | Juventud Asturiana | Deportivo España (Cuba) |
+| 1949 | Diablos Rojos (Santiago de Cuba) | Juventud Social Ceiba |
 | 1950 | CD Hispano-América | — |
 | 1951 | Deportivo San Francisco | — |
 | 1952 | Deportivo San Francisco | — |
@@ -343,12 +351,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1961 | Deportivo Mordazo | — |
 | 1963 | Industriales | — |
 | 1964 | Industriales | — |
-| 1965 | La Habana FC | — |
-| 1966 | La Habana FC | Industriales |
-| 1967 | La Habana FC | Orientales |
+| 1965 | Habana (seleção provincial) | — |
+| 1966 | Habana (seleção provincial) | Industriales |
+| 1967 | Habana (seleção provincial) | Orientales |
 | 1968 | Granjeros | Orientales |
-| 1969 | Granjeros | La Habana FC |
-| 1970/71 | Granjeros | La Habana FC |
+| 1969 | Granjeros | Habana (seleção provincial) |
+| 1970/71 | Granjeros | Habana (seleção provincial) |
 | 1972 | Industriales | — |
 | 1973 | Industriales | — |
 | 1974 | Azucareros (Cuba) | — |
@@ -400,24 +408,55 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023 | Cienfuegos | Holguín |
 | 2025 | La Habana | Santiago de Cuba |
 
-**Rebaixados marcados na classificação:** 7 em 6 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ciego de Ávila (1), Guantánamo (1), Provincia de La Habana (1), Holguín (1), Pinar del Río (1).
+**Rebaixados marcados na classificação:** 23 em 8 edições (só onde a tabela publicada marca a queda); quem mais caiu: Holguín (3), Sancti Spíritus (3), Matanzas (3), Santiago de Cuba (2), Ciego de Ávila (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1998: La Habana +7
-- 1998: Villa Clara +11
-- 1998: Camagüey +6
-- 1998: Santiago de Cuba +6
-- 1998: Cienfuegos +5
-- 1998: Pinar del Río +3
-- 1999/00: Pinar del Río +2
-- 1999/00: La Habana +1
-- 1999/00: Camagüey +5
-- 1999/00: Holguín +3
-- 1999/00: Ciego de Ávila +5
+- 1999/00: Pinar del Río +5
+- 1999/00: La Habana +2
+- 1999/00: Camagüey +8
+- 1999/00: Holguín +4
+- 1999/00: Villa Clara +1
+- 1999/00: Ciego de Ávila +6
+- 1999/00: Santiago de Cuba +1
+- 1999/00: Matanzas +1
+- 1999/00: Sancti Spíritus +3
+- 1999/00: Cienfuegos +2
+- 1999/00: Las Tunas +1
+- 1999/00: Industriales (1999) +1
+- 1999/00: Provincia de La Habana +2
+- 1999/00: Granma +2
+- 1999/00: Isla de la Juventud +1
+- 2000/01: La Habana +6
+- 2000/01: Villa Clara +6
+- 2000/01: Santiago de Cuba +4
+- 2000/01: Holguín +11
+- 2000/01: Cienfuegos +5
+- 2000/01: Ciego de Ávila +4
+- 2000/01: Industriales (1999) +5
+- 2000/01: Sancti Spíritus +4
+- 2000/01: Pinar del Río +1
+- 2000/01: Camagüey +5
+- 2000/01: Granma +2
+- 2000/01: Guantánamo +1
+- 2000/01: Las Tunas +1
+- 2000/01: Isla de la Juventud +1
+- 2001/02: Ciego de Ávila +5
+- 2001/02: Granma +2
+- 2001/02: Villa Clara +3
+- 2001/02: Santiago de Cuba +9
+- 2001/02: La Habana +4
+- 2001/02: Holguín +6
+- 2001/02: Pinar del Río +2
+- 2001/02: Sancti Spíritus +6
+- 2001/02: Cienfuegos +6
+- 2001/02: Camagüey +1
+- 2001/02: Las Tunas +3
+- 2001/02: Matanzas +1
+- 2001/02: Provincia de La Habana +2
 - 2002/03: La Habana +3
-- 2002/03: Pinar del Río +1
 - 2002/03: Cienfuegos +2
+- 2002/03: Pinar del Río +1
 - 2002/03: Camagüey +5
 - 2002/03: Ciego de Ávila +4
 - 2002/03: Holguín +2
@@ -426,7 +465,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2002/03: Guantánamo +2
 - 2002/03: Las Tunas +2
 - 2002/03: Santiago de Cuba +1
-- 2002/03: Industriales +2
+- 2002/03: Industriales (1999) +2
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -443,14 +482,23 @@ Registradas em `coleta/cub-1/explicacoes.py`; cada uma também aparece no relat�
 - **cuba02 · 415:** «Third Place Match» → «Third Place Match [date unknown]»: jogos sem data
 - **cuba03a · 56:** «Other known results rounds 4-5» → «Other known results rounds 4-5 [date unknown]»: jogos sem data
 
-### Tabelas da página que não são da edição (`TABELAS_FORA`, 36)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 6)
 
+- **1980 · cuba80:175:** [wo_m] desempate do 8º lugar: "Guantánamo w/o Santiago" (W.O. do Guantánamo)
+- **2001/02 · cuba02:74:** [wo_m] "awarded to HOL (GTM?)": pontos para o Holguín (a página põe a dúvida "GTM?" ao lado)
+- **2001/02 · cuba02:83:** [wo_m] "awarded to SSP, GRM showed late": pontos para o Sancti Spíritus
+- **2001/02 · cuba02:134:** [wo_v] "awarded to CFG, LHA dns": pontos para o Cienfuegos
+- **2001/02 · cuba02:149:** [wo_v] "awarded to CFG; IJV did not organise transportation": pontos para o Cienfuegos
+- **2001/02 · cuba02:257:** [wo_m] "awarded to IND, VCL dns": pontos para o Industriales
+
+### Tabelas da página que não são da edição (`TABELAS_FORA`, 31)
+
+- **1912 · cuba12:39:** tabela de depois da 2ª rodada (a 3ª rodada vem depois; CUB1-018)
 - **2003 · cuba03a:157:** tabela do grupo A da 1ª fase (a página só tem parte dos resultados da 1ª fase)
 - **2003 · cuba03a:163:** tabela do grupo B da 1ª fase (a página só tem parte dos resultados da 1ª fase)
 - **2003 · cuba03a:169:** tabela do grupo C da 1ª fase (a página só tem parte dos resultados da 1ª fase)
 - **2003 · cuba03a:175:** tabela do grupo D da 1ª fase (a página só tem parte dos resultados da 1ª fase)
 - **2003 · cuba03a:177:** tabela do grupo D da 1ª fase (a página só tem parte dos resultados da 1ª fase)
-- **2003 · cuba03a:195:** tabela da 2ª fase: faltam jogos na página e o Ciego de Ávila x Santiago de Cuba tem o placar trocado
 - **1999/00 · cuba00:36:** grupo C: faltam jogos na página
 - **1999/00 · cuba00:43:** grupo D: faltam jogos na página
 - **1999/00 · cuba00:410:** tabela repetida do grupo D: faltam jogos na página
@@ -476,13 +524,8 @@ Registradas em `coleta/cub-1/explicacoes.py`; cada uma também aparece no relat�
 - **2001/02 · cuba02:390:** tabela repetida da 2ª fase
 - **2002/03 · cuba03:442:** tabela repetida da 2ª fase
 - **2002/03 · cuba03:459:** tabela repetida da 2ª fase
-- **2004/05 · cuba04:29:** falta o jogo Sancti Spíritus x Santiago de Cuba
-- **2004/05 · cuba04:35:** falta o jogo Sancti Spíritus x Santiago de Cuba
-- **2004/05 · cuba04:303:** tabela repetida: falta o jogo Sancti Spíritus x Santiago de Cuba
-- **2004/05 · cuba04:309:** tabela repetida: falta o jogo Sancti Spíritus x Santiago de Cuba
-- **2003 · cuba03a:358:** tabela repetida da 2ª fase: faltam jogos e um placar trocado
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 18)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 29)
 
 - **1917:** a página só tem dois jogos da 1ª rodada e a tabela final; campeão Real Iberia (Iberia FBC na lista)
 - **1927:** Juventud Asturiana e Fortuna empataram em 1º; os quatro jogos de desempate (o 3º anulado depois de protesto)
@@ -491,17 +534,28 @@ Registradas em `coleta/cub-1/explicacoes.py`; cada uma também aparece no relat�
 - **1956:** o título de 1956 da lista (Casino Español) é o Torneo Nacional de la Confederación de Balompié de dezembro de 1955 (semifinais e final); o Campeonato Cubano Profesional de 1956, na mesma página, fica de fora
 - **1966:** as datas vêm no começo do jogo na página ("20-Nov-66 Matanzas 6-3 Vegueros")
 - **1967:** as datas vêm no começo do jogo na página ("8-Oct-67 Habana 0-0 Oriente")
-- **1982:** só a tabela final da página (a lista dá também o vice e o 3º)
-- **1998:** a página tem as tabelas da 1ª fase, só parte dos resultados do hexagonal e a final: a classificação é o campeão e o vice da lista
-- **1999/00:** empates decididos nos pênaltis com ponto extra (3-2-1-0); as tabelas dos grupos C e D ficam fora da conferência (faltam jogos na página)
+- **1980:** a tabela final põe Guantánamo e Santiago de Cuba em "=8." (12 pontos); o desempate do 8º lugar foi "Guantánamo w/o Santiago": 8º Guantánamo, 9º Santiago de Cuba (CUB1-001)
+- **1980:** os 6 de baixo (9º a 14º) foram para a Segunda División de 1981, quando a liga passou de 14 para 8: rebaixados (D-113, CUB1-002)
+- **1982:** só a tabela final da página (a lista dá também o vice e o 3º), na ordem da página
+- **1982:** o Matanzas (7º) perdeu o "Promotion/Relegation Playoff" para o Santiago de Cuba: rebaixado (CUB1-002)
+- **1997:** a página tem só parte dos jogos do hexagonal final, a tabela com os pontos e a final: a classificação é a tabela (só os pontos), com o campeão e o vice da lista; 3 pontos por vitória (o Villa Clara tem 26 pontos; CUB1-008)
+- **1998:** a página tem as tabelas da 1ª fase (só os pontos, sem os jogos), o hexagonal final ("Hexagonal", pontos corridos, 15 rodadas; parte dos resultados) e a final: a classificação é a tabela do hexagonal, com o campeão e o vice da lista; 3 pontos por vitória (Villa Clara 11-3-1 = 36; CUB1-008)
+- **1999/00:** empates decididos nos pênaltis com ponto extra (3-2-1-0); a página não tem todos os jogos: as tabelas dos grupos C e D ficam fora da conferência
+- **1999/00:** classificação: soma das tabelas publicadas (grupos da 1ª fase e Octogonal) mais os jogos das semifinais, do 3º lugar e da final; o ajuste é o que os pênaltis deram (CUB1-005)
 - **2000/01:** da 1ª fase a página só tem alguns resultados: as tabelas dos grupos ficam fora da conferência; empates nos pênaltis (3-2-1-0)
+- **2000/01:** classificação: soma das tabelas publicadas (grupos da 1ª fase e 2ª fase) mais os jogos das semifinais, do 3º lugar e da final; o ajuste é o que os pênaltis deram (CUB1-005)
 - **2001/02:** empates nos pênaltis (3-2-1-0); faltam jogos na página: as tabelas ficam fora da conferência
+- **2001/02:** classificação: soma das tabelas publicadas (grupos da 1ª fase e 2ª fase) mais os jogos das semifinais, do 3º lugar e da final; o ajuste é o que os pênaltis deram (CUB1-005)
 - **2002/03:** empates nos pênaltis (3-2-1-0); faltam jogos da 2ª fase: a tabela fica fora da conferência
 - **2002/03:** uma nota com "48-38" e "86-15" (os gols do Ciudad La Habana) era lida como jogo: consertada
-- **2003:** da 1ª fase a página só tem parte dos resultados; na 2ª fase faltam jogos e o Ciego de Ávila x Santiago de Cuba tem o placar trocado em relação à tabela: as tabelas ficam fora da conferência
-- **2004/05:** falta na página um jogo Sancti Spíritus x Santiago de Cuba: as tabelas dos dois ficam fora da conferência
-- **2008/09:** a 2ª linha de uma nota ("quarterfinals") parecia o título das quartas: consertada
+- **2002/03:** 3º Cienfuegos e 4º Pinar del Río, pela lista e pela página ("Cienfuegos finished third, presumably after defeating Pinar del Río"; CUB1-004)
+- **2003:** da 1ª fase a página só tem parte dos resultados e as tabelas dos grupos quase só com os pontos: ficam fora da conferência; a tabela da 2ª fase fecha com os jogos (a nota de duas linhas do Matanzas x Cienfuegos, "awarded 0-3", estava indo para o Ciego de Ávila 3-0 Santiago de Cuba de baixo; CUB1-006)
+- **2003:** classificação: a tabela da 2ª fase mais os jogos das semifinais e da final; os 6 eliminados na 1ª fase, pela tabela do grupo (a maioria só com os pontos) (CUB1-005)
+- **2004/05:** a nota de duas linhas do Ciego de Ávila x Las Tunas ("awarded 0-3 due to incidents; abandoned at 0-2 in 80'") estava indo para o Sancti Spíritus 1-1 Santiago de Cuba de baixo, que ficava anulado: consertado, as tabelas fecham (CUB1-006)
 - **2009/10:** a 2ª linha de três notas ("quarterfinals") parecia o título das quartas: consertada
+- **2009/10:** rebaixados os 8 de baixo da tabela geral ("Ascenso") e o Santiago de Cuba, que perdeu a repescagem de dezembro de 2010; o Cienfuegos, rebaixado, voltou por ela (CUB1-002)
+- **2025:** Apertura (4 grupos), Play-In (repescagem dos 2ºs colocados para o Clausura), Clausura (6 clubes), disputa do 3º lugar e final: o Clausura fica acima do Apertura na classificação (CUB1-003)
+- **2008/09:** a 2ª linha de uma nota ("quarterfinals") parecia o título das quartas: consertada
 
 ### Identidade dos clubes
 
@@ -513,10 +567,19 @@ Identidade dos clubes (e das seleções das províncias) da 1ª divisão de Cuba
 Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/12/2026 com a lista de campeões da RSSSF
 (tablesc/cubachamp.html, em data/coleta/cub-1/rsssf/), a contagem de títulos dela e as tabelas das páginas:
 - até 1977, clubes: Iberia FBC = Iberia Foot Ball Club = Real Iberia (a RSSSF: "Real Iberia [includes Iberia Foot Ball
-  Club]"); CD Hispano-América = Hispano América; CD Centro Gallego = Deportivo Centro Gallego; La Habana FC (1916) = "La Habana"
-  / "Habana" dos anos 1960 (a RSSSF conta juntos: "La Habana (includes La Habana FC) (until 1978)"); Azucareros (Las Villas)
-  = Azucareros (Santa Clara, 2004/05); Industriales (La Habana) dos anos 1960 e 1970 = Industriales (La Habana) de 2004/05 a
-  2009/10 (o mesmo nome, ao lado da seleção da capital);
+  Club]"); CD Hispano-América = Hispano América = "Hispano" (1948); CD Centro Gallego = Deportivo Centro Gallego;
+- separados por falta de prova de continuidade (decisões do Guilherme de 16/12/2026, opção A; D-29 a e o caso Pas Hamedan):
+  D-109 (CUB1-014): o La Habana FC (campeão de 1916) e a "La Habana" / "Habana" de 1965 a 1970/71, seleção da província
+  (cuba67: "Centrales, Occidentales and Orientales all were regional selections"; os clubes privados acabaram em 1961), que
+  passa a "Habana (seleção provincial)" (a RSSSF conta os dois juntos, "La Habana (includes La Habana FC) (until 1978)", sem
+  prova); D-110 (CUB1-015): o Azucareros de 2004/05, 2º time da província de Villa Clara, criado para a vaga do Guantánamo
+  (cuba03a: "replaced by Azucareros (2nd team from Villa Clara province)"), passa a "Azucareros (2004)", e o campeão de 1974
+  e 1976 fica "Azucareros (Cuba)"; D-111 (CUB1-016): o Industriales dos anos 1960 e 1970 (campeão de 1963, 1964, 1972 e
+  1973) fica "Industriales", e o Industriales (La Habana) de 1999/00 a 2009/10 passa a "Industriales (1999)", até uma 2ª
+  fonte (só a Wikipédia en, sem fonte, liga os dois);
+- clubes que só aparecem nas páginas de 1912, 1948 e 1949 (CUB1-011, CUB1-018): Euskeria SC (1912), Deportivo España e
+  Universidad de La Habana (1948; o "Deportivo España" de Havana não é o Deportivo Español de Santiago de Cuba), Juventud
+  Social Ceiba (vice de 1949);
 - de 1978 em diante, as províncias, com todas as grafias das páginas ("Ciego de Avila", "Ciego de A", "Isla de la Juv",
   "Sancti Sp", "Pinar Río", "Villa Vlara"...) e a cidade da tabela entre parênteses ("Villa Clara (Zulueta)"); a seleção da
   capital: Ciudad de La Habana (1978 a 2010) = La Habana (2011 em diante, depois da divisão da antiga província), como a
@@ -525,15 +588,16 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/
 - separados: Granjeros (Camagüey) e Camagüey; Azucareros e Villa Clara; os times das regiões dos anos 1960 (Occidentales,
   Centrales, Orientales, Oriente, Las Villas, Mineros, Henequeneros, Vegueros) e as províncias de 1978 em diante, menos
   Pinar del Río, Matanzas e Camagüey, que têm o mesmo nome nas duas épocas;
-- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing, Azucareros e Deportivo España
+  (Cuba) (o Deportivo España da Venezuela já está no banco).
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
 ```
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (69) e com parte dos jogos (9):** até 1977 quase só o campeão (1917, 1927, 1930, 1932, 1956 e 1966 a 1970/71 com jogos); de 1978/79 a 1995 o campeão e o vice da lista, menos 1980, 1982 (só a tabela), 1992 e 1996 (só a final).
-- **Edições sem jogos** (69): 1912, 1913, 1914, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1928, 1929, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1944/45, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1972, 1973, 1974, 1975, 1976, 1977, 1978/79, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1993, 1994, 1995.
+- **Edições sem jogos (68) e com parte dos jogos (10):** até 1977 quase só o campeão (1917, 1927, 1930, 1932, 1956 e 1966 a 1970/71 com jogos); de 1978/79 a 1995 o campeão e o vice da lista, menos 1980, 1982 (só a tabela), 1992 e 1996 (só a final).
+- **Edições sem jogos** (68): 1913, 1914, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1928, 1929, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1944/45, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1972, 1973, 1974, 1975, 1976, 1977, 1978/79, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1993, 1994, 1995.
 - **Décadas com menos da metade dos gols com autor:** 1910s, 1920s, 1930s, 1960s, 1970s, 1980s, 1990s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1910s, 1920s, 1930s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.

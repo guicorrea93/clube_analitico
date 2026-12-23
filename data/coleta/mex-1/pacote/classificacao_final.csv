@@ -1032,7 +1032,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987/88,17,Irapuato,38,12,7,19,40,67,31,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1987/88,18,Ángeles,38,9,12,17,57,79,30,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1987/88,19,Atlético Potosino,38,7,15,16,34,55,29,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
-1987/88,20,Correcaminos UAT,38,10,9,19,39,64,29,0,rebaixado,"calculada (fase alcançada, pontos, saldo, gols pró)",
+1987/88,20,Correcaminos UAT,38,10,9,19,39,64,29,0,rebaixado,"calculada (fase alcançada, pontos, saldo, gols pró)","caiu em campo, mas ficou na 1ª divisão em 1988/89 com a franquia do Deportivo Neza, que comprou; a franquia rebaixada foi para Ciudad Nezahualcóyotl como Potros Neza (RSSSF mex88)"
 1988/89,1,América do México,46,21,12,13,75,49,54,0,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1988/89,2,Cruz Azul,46,20,12,14,82,73,52,0,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",
 1988/89,3,Puebla,44,21,16,7,80,41,58,0,,"calculada (fase alcançada, pontos, saldo, gols pró)",
@@ -1802,7 +1802,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013 Clausura,6,Morelia,19,9,6,4,28,22,33,0,,RSSSF (mex2013 + jogos da fase final),
 2013 Clausura,7,Atlas,19,9,6,4,21,16,33,0,,RSSSF (mex2013 + jogos da fase final),
 2013 Clausura,8,Pumas,19,8,5,6,20,17,29,0,,RSSSF (mex2013 + jogos da fase final),
-2013 Clausura,9,Querétaro,17,6,6,5,18,20,24,0,rebaixado,RSSSF (mex2013),
+2013 Clausura,9,Querétaro,17,6,6,5,18,20,24,0,rebaixado,RSSSF (mex2013),"caiu em campo (tabela de porcentagem), mas ficou na 1ª divisão no Apertura 2013 com a franquia do Jaguares de Chiapas, que se mudou para Querétaro (RSSSF mex2013 e mex2014)"
 2013 Clausura,10,Tijuana,17,6,3,8,19,21,21,0,,RSSSF (mex2013),
 2013 Clausura,11,Pachuca,17,6,2,9,18,25,20,0,,RSSSF (mex2013),
 2013 Clausura,12,Puebla,17,5,4,8,20,27,19,0,,RSSSF (mex2013),

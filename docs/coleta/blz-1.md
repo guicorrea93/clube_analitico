@@ -137,7 +137,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 - a linha do Sagitún na tabela tem 22 jogos e 12-6-3 (21 jogos): com os 45 pontos, são 13 vitórias, como nos jogos
 - tabela publicada x jogos — belize01:14: Sagitún tabela [22, 12, 6, 3, 41, 11] jogos [22, 13, 6, 3, 41, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - decidido fora de campo — Juventud Benqueña Belmopan Bandits (2000-11-19): awarded 0-3, originally 1-0
-- decidido fora de campo — Griga United San Pedro Dolphins (2001-04-07): awarded 3-0, Dolphins dns
+- decidido fora de campo — Griga United San Pedro Dolphins (s/d): awarded 3-0, Dolphins dns; data entre 07/04/2001 e 08/04/2001 (a página dá só o intervalo)
 
 ### 2001/02
 
@@ -238,7 +238,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 - não jogado — San Pedro Sea Dogs Georgetown Ibayani (2010-04-28)
 - decidido fora de campo — Georgetown Ibayani Shanaiah Corozal (2010-04-03): awarded 3-0; Shanaiah
 - vitória do visitante sem placar conhecido — Freedom Fighters Georgetown Ibayani (2010-05-05)
-- decidido fora de campo — Belize Defence Force FC Belize (2010-05-16): awarded 3-0; FC Belize
+- decidido fora de campo — Belize Defence Force FC Belize (2010-05-16): awarded 3-0; FC Belize walked off at 0-0
 
 ### 2010 Apertura
 
@@ -346,7 +346,7 @@ Gerado por `python coleta/blz-1/importar.py`. Pacote em `data/coleta/blz-1/pacot
 
 ### 2023 Clausura
 
-- decidido fora de campo — Verdes FC Port Layola (2023-01-29): awarded 3-0, Port Layola fielded
+- decidido fora de campo — Verdes FC Port Layola (2023-01-29): awarded 3-0, Port Layola fielded ineligible player
 - decidido fora de campo — San Pedro Pirates Belmopan Bandits (2023-03-18): awarded 3-0, Internacional dns
 - abandonado/suspenso, sem valer — Port Layola Verdes FC (2023-03-19): abandoned at 0-0 at half-time due to heavy rain
 - não jogado — San Pedro Pirates Verdes FC (2023-04-08): match not played as hosts failed to

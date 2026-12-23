@@ -236,7 +236,8 @@ def conferir_tabelas(p: dict) -> list[tuple]:
         if tb.get("desempate") or tb.get("parcial"):
             continue
         # liga de turno único: tabela com no máximo 60% dos jogos é parcial (meio do campeonato, minitabela de desempate)
-        so_liga = all(f == "" or eh_mata(f) for f in {j["fase"] for j in p["jogos"]})
+        # (tabela de grupo não: em 2010 os grupos têm 6 jogos e os semifinalistas chegam a 10; PUR1-001)
+        so_liga = all(f == "" or eh_mata(f) for f in {j["fase"] for j in p["jogos"]}) and not tb["t"].grupo
         if so_liga and teto >= 10 and all(r["j"] is not None and r["j"] <= 0.6 * teto for r in tb["linhas"]) and                 not any(j["fase"] for j in p["jogos"] if {j["m"], j["v"]} <= {r["clube"] for r in tb["linhas"]}):
             tb["parcial"] = True
             continue

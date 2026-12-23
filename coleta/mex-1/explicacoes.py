@@ -33,3 +33,16 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Pachuca, no Campo Santa Gertrudis de Orizaba; a nota do jornal citada é a lista de jogos marcados) e British x "
                 "Pachuca em 08/12/1902 (a RSSSF: 07/12). Fica a RSSSF."],
 }
+
+
+# Caiu em campo e ficou na 1ª divisão por compra ou mudança de franquia (reconferência de 15/12, RC5-112): temporada -> (clube,
+# motivo). Fica "rebaixado" (a queda em campo é certa) com o motivo na observação da linha e da edição.
+CAIU_E_FICOU: dict[str, tuple[str, str]] = {
+    # mex88 l.2199-2205: "Relegated from first level: U.A.Tamaulipas" e "NB: U.A. Tamaulipas had been relegated, however bought
+    # the franchise of Deportivo Neza and remains at first level"
+    "1987/88": ("Correcaminos UAT", "caiu em campo, mas ficou na 1ª divisão em 1988/89 com a franquia do Deportivo Neza, que "
+                                    "comprou; a franquia rebaixada foi para Ciudad Nezahualcóyotl como Potros Neza (RSSSF mex88)"),
+    # mex2013 l.1059: "Querétaro 1.0196 Relegated" (tabela de porcentagem); mex2014 l.28: "-Jaguares Chiapas moved to Querétaro"
+    "2013 Clausura": ("Querétaro", "caiu em campo (tabela de porcentagem), mas ficou na 1ª divisão no Apertura 2013 com a "
+                                   "franquia do Jaguares de Chiapas, que se mudou para Querétaro (RSSSF mex2013 e mex2014)"),
+}

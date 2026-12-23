@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 51.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2002 Clausura.
 - **Edições sem tabela para conferir** (59): 1926, 1927, 1928, 1929/30, 1937, 1938, 1942, 1943, 1946, 1948/49, 1950/51, 1951/52, 1952/53, 1953/54, 1955, 1955/56, 1956/57, 1957/58, 1959, 1960/61, 1961/62, 1962, 1963/64, 1964, 1965/66, 1966/67, 1967/68, 1968/69, 1970, 1971, 1972, 1973, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981, 1982, 1983, 1984, 1985, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2009 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura.
-- **Edições com menos jogos que o esperado:** 2000 Apertura (96 de 95), 2009 Apertura (97 de 96), 2014 Apertura (96 de 95), 2023 Apertura (146 de 145), 2025 Apertura (146 de 145).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2000 Apertura (96 de 95), 2009 Apertura (97 de 96), 2014 Apertura (96 de 95), 2023 Apertura (146 de 145), 2025 Apertura (146 de 145).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -60,8 +61,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 515 | 99% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 20 | 1908 | 91% | 28% | 95% | 20% | 0% | 0% | 27% | 0.0 |
+| 1990s | 10 | 515 | 65% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 20 | 1908 | 90% | 28% | 95% | 20% | 0% | 0% | 27% | 0.0 |
 | 2010s | 20 | 1971 | 100% | 96% | 92% | 79% | 46% | 0% | 28% | 0.0 |
 | 2020s | 13 | 1617 | 100% | 98% | 91% | 98% | 91% | 0% | 0% | 0.0 |
 
@@ -462,7 +463,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Luis Ángel Firpo | Alianza de El Salvador |
 | 2026 Clausura | FAS | Águila |
 
-**Rebaixados marcados na classificação:** 75 em 62 edições (só onde a tabela publicada marca a queda); quem mais caiu: Dragón (6), Luis Ángel Firpo (5), Universidad de El Salvador (4), Once Municipal (4), Municipal Limeño (4).
+**Rebaixados marcados na classificação:** 71 em 61 edições (só onde a tabela publicada marca a queda); quem mais caiu: Luis Ángel Firpo (5), Dragón (5), Universidad de El Salvador (4), Once Municipal (4), Municipal Limeño (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

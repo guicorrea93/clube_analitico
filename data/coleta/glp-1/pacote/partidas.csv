@@ -398,7 +398,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0039,2001/02,Fase única,,7,2001-11-18,,AJCS,Red Star (Guadalupe),3,5,,,,,,,RSSSF,rsssf:guad02:89,,
 2001-02-0040,2001/02,Fase única,,7,2001-11-18,,AS Gosier,US Ansoise,1,0,,,,,,,RSSSF,rsssf:guad02:90,,
 2001-02-0041,2001/02,Fase única,,7,2001-11-18,,Etoile de Morne-à-l'Eau,AS Dragon (Guadalupe),2,1,,,,,,,RSSSF,rsssf:guad02:91,,
-2001-02-0042,2001/02,Fase única,,7,,,Frégate,Phare du Canal,3,0,,,,,,,RSSSF,rsssf:guad02:93,,NB: possibly Phare dns and match
+2001-02-0042,2001/02,Fase única,,7,,,Frégate,Phare du Canal,3,0,,,,,,,RSSSF,rsssf:guad02:93,,NB: possibly Phare dns and match was awarded
 2001-02-0043,2001/02,Fase única,,8,2001-11-25,,Racing Club (Guadalupe),AJCS,2,0,,,,,,,RSSSF,rsssf:guad02:97,,
 2001-02-0044,2001/02,Fase única,,8,2001-11-25,,Juventus (Guadalupe),Phare du Canal,2,2,,,,,,,RSSSF,rsssf:guad02:98,,
 2001-02-0045,2001/02,Fase única,,8,2001-11-25,,Red Star (Guadalupe),AS Gosier,0,0,,,,,,,RSSSF,rsssf:guad02:99,,
@@ -428,7 +428,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0069,2001/02,Fase única,,12,2002-01-20,,AJCS,Etoile de Morne-à-l'Eau,1,2,,,,,,,RSSSF,rsssf:guad02:134,,
 2001-02-0070,2001/02,Fase única,,12,2002-01-20,,AS Dragon (Guadalupe),US Ansoise,1,1,,,,,,,RSSSF,rsssf:guad02:135,,
 2001-02-0071,2001/02,Fase única,,12,2002-01-26,,Siroco,Arsenal (Guadalupe),0,1,,,,,,,RSSSF,rsssf:guad02:137,,
-2001-02-0072,2001/02,Fase única,,12,,,Juventus (Guadalupe),Red Star (Guadalupe),0,3,,,awd,,,,RSSSF,rsssf:guad02:139,,"decidido fora de campo; awarded 0-3, originally 2-2, Juventus"
+2001-02-0072,2001/02,Fase única,,12,,,Juventus (Guadalupe),Red Star (Guadalupe),0,3,,,awd,,,,RSSSF,rsssf:guad02:139,,"decidido fora de campo; awarded 0-3, originally 2-2, Juventus fielded ineligble player"
 2001-02-0073,2001/02,Fase única,,13,2002-02-02,,Red Star (Guadalupe),AS Dragon (Guadalupe),1,1,,,,,,,RSSSF,rsssf:guad02:143,,
 2001-02-0074,2001/02,Fase única,,13,2002-02-02,,Racing Club (Guadalupe),Juventus (Guadalupe),1,1,,,,,,,RSSSF,rsssf:guad02:144,,
 2001-02-0075,2001/02,Fase única,,13,2002-02-02,,AJCS,Siroco,1,0,,,,,,,RSSSF,rsssf:guad02:145,,

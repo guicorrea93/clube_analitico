@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 70, de 1932/33 a 2025/26 Clôture; 29 sem jogos.
-- **Jogos:** 4241 (4181 com placar); **gols:** 7494; **gols com autor:** 992 (13%); **cartões:** 0.
+- **Jogos:** 4241 (4182 com placar); **gols:** 7497; **gols com autor:** 992 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
 - **No banco:** sim; **último commit do pacote:** 48550716.
@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 31.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2003 Ouverture, 2003 Clôture, 2005/06 Fermeture.
 - **Edições sem tabela para conferir** (36): 1932/33, 1937, 1937/38, 1939, 1941, 1942, 1944, 1945, 1947, 1949, 1950, 1951/52, 1954, 1955/56, 1960, 1962, 1970, 1971, 1987/88, 1988/89, 1990, 1992/93, 1993/94, 1994/95, 1996, 1997, 1998, 1999, 2000, 2001, 2011 Ouverture, 2011 Clôture, 2012, 2019 Clôture, 2020 Ouverture, 2025/26 Clôture.
-- **Edições com menos jogos que o esperado:** 2002 Ouverture (113 de 112), 2002 Clôture (122 de 120), 2003 Ouverture (125 de 122), 2004/05 Fermeture (122 de 120), 2005/06 Troisième phase (122 de 120), 2007 Ouverture (121 de 120), 2008 Ouverture (93 de 91), 2009 Ouverture (121 de 120), 2009 Clôture (122 de 120), 2010/11 Ouverture (121 de 120), 2013 (195 de 192), 2015 Ouverture (198 de 196), 2016 Clôture (160 de 159), 2017 Ouverture (132 de 130), 2017 Clôture (131 de 130), 2018 Ouverture (131 de 130), 2018 Clôture (135 de 131), 2020/21 Clôture (74 de 73).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2002 Ouverture (113 de 112), 2002 Clôture (122 de 120), 2003 Ouverture (125 de 122), 2004/05 Fermeture (122 de 120), 2005/06 Troisième phase (122 de 120), 2007 Ouverture (121 de 120), 2008 Ouverture (93 de 91), 2009 Ouverture (121 de 120), 2009 Clôture (122 de 120), 2010/11 Ouverture (121 de 120), 2013 (195 de 192), 2015 Ouverture (198 de 196), 2016 Clôture (160 de 159), 2017 Ouverture (132 de 130), 2017 Clôture (131 de 130), 2018 Ouverture (131 de 130), 2018 Clôture (135 de 131), 2020/21 Clôture (74 de 73).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -60,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 2 | 18 | 100% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1990s | 8 | 36 | 72% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 17 | 1751 | 98% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 17 | 1751 | 97% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 18 | 1966 | 100% | 0% | 96% | 0% | 0% | 0% | 7% | 0.0 |
 | 2020s | 7 | 470 | 100% | 0% | 87% | 0% | 0% | 0% | 1% | 0.0 |
 
@@ -154,11 +155,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2002 Ouverture a 2010/11 Clôture: pontos corridos
 - 2011 Ouverture a 2012: sem jogos (só a tabela final)
 - 2013 a 2014 Clôture: pontos corridos
-- 2015 Ouverture a 2017 Ouverture: pontos corridos + mata-mata
-- 2017 Clôture: pontos corridos + mata-mata + desempate + mata-mata
-- 2018 Ouverture: pontos corridos + mata-mata
-- 2018 Clôture: pontos corridos + mata-mata + desempate
-- 2019 Ouverture: pontos corridos + mata-mata
+- 2015 Ouverture a 2019 Ouverture: pontos corridos + mata-mata
 - 2019 Clôture a 2020 Ouverture: pontos corridos
 - 2020/21 Ouverture: pontos corridos + mata-mata
 - 2020/21 Clôture: pontos corridos
@@ -179,9 +176,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016 Ouverture: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2016 Clôture: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2017 Ouverture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2017 Clôture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 2017 Clôture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2018 Ouverture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2018 Clôture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
+- 2018 Clôture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2019 Ouverture: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2020/21 Ouverture: Primeira fase (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2024 Spécial: Primeira fase (liga); Fase final (liga); Disputa do 3º lugar (liga); Final (mata_mata, jogo_unico)
@@ -356,8 +353,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/hai-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 7)
 
+- **2017 Clôture:** o "Playoff" de 17/12 (Racing G 2-0 Mirebalais) desempatou a semifinal, cuja volta foi abandonada: é jogo da semifinal e entra na soma (RC5-113)
+- **2018 Clôture:** o "Playoff" de 27/12 (Arcahaie 1-2 Don Bosco) foi a final que deu o título, depois da 2ª final abandonada no escuro: é jogo da final e entra na soma (RC5-113)
 - **2003 Ouverture:** a rodada 9 foi adiada e os jogos dela não estão na página (a tabela publicada os conta): Cavaly, AS Capoise, Violette e Valencia com um ou dois jogos a menos
 - **2003 Clôture:** jogos adiados que a página não completa ("FICA ppd Baltimore"): Zénith, Cavaly, Baltimore e FICA com um jogo a menos ou um resultado diferente da tabela
 - **2005/06 Fermeture:** a página avisa que os oito jogos dados como derrota 0-3 ao Dynamite valem com os gols descartados nos desempates: Don Bosco e Victory com um gol de diferença entre os jogos e a tabela

@@ -258,7 +258,7 @@ Gerado por `python coleta/ber-1/importar.py`. Pacote em `data/coleta/ber-1/pacot
 - placares que não fecham com a tabela (a página marca alguns com "?") e jogos que faltam: a tabela diverge nos gols de 8 clubes
 - tabela publicada x jogos — berm02:16: North Village Community Club tabela [14, 9, 0, 5, 27, 18] jogos [14, 9, 0, 5, 21, 12] — a diferença vem de North Village Community Club x Devonshire Colts (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — berm02:16: Dandy Town Hornets tabela [14, 6, 5, 3, 21, 18] jogos [14, 6, 5, 3, 18, 15] — a diferença vem de St. George's Colts x Dandy Town Hornets (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — berm02:16: Devonshire Cougars tabela [14, 6, 4, 4, 31, 20] jogos [13, 6, 3, 4, 25, 14] — a diferença vem de Dandy Town Hornets x Devonshire Cougars (2001-11-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — berm02:16: Devonshire Cougars tabela [14, 6, 4, 4, 31, 20] jogos [13, 6, 3, 4, 25, 14] — a diferença vem de Dandy Town Hornets x Devonshire Cougars (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — berm02:16: Somerset Trojans tabela [14, 6, 4, 4, 22, 14] jogos [14, 6, 4, 4, 20, 14] — a diferença vem de St. George's Colts x Somerset Trojans (2001-12-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — berm02:16: PHC Zebras tabela [14, 6, 3, 5, 25, 21] jogos [13, 6, 2, 5, 21, 20] — a diferença vem de PHC Zebras x North Village Community Club (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — berm02:16: Devonshire Colts tabela [14, 6, 2, 6, 16, 30] jogos [13, 6, 1, 6, 14, 27] — a diferença vem de North Village Community Club x Devonshire Colts (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
@@ -267,7 +267,7 @@ Gerado por `python coleta/ber-1/importar.py`. Pacote em `data/coleta/ber-1/pacot
 - vitória do mandante sem placar conhecido — North Village Community Club Devonshire Colts (s/d)
 - vitória do mandante sem placar conhecido — PHC Zebras North Village Community Club (s/d)
 - vitória do visitante sem placar conhecido — St. George's Colts Dandy Town Hornets (s/d)
-- vitória do visitante sem placar conhecido — Dandy Town Hornets Devonshire Cougars (2001-11-24)
+- vitória do visitante sem placar conhecido — Dandy Town Hornets Devonshire Cougars (s/d)
 - vitória do visitante sem placar conhecido — North Village Community Club Dandy Town Hornets (2001-12-09)
 - vitória do visitante sem placar conhecido — St. George's Colts Somerset Trojans (2001-12-09)
 - vitória do visitante sem placar conhecido — Devonshire Cougars North Village Community Club (2002-01-06)

@@ -24,7 +24,8 @@ from clubes_pur import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, NAO_REBAIXADOS, REBAIXADOS_OUTRAS_FONTES  # noqa: E402
-from ler_rsssf import VICES_PAGINA, campeoes  # noqa: E402
+from explicacoes import GOLS_FORA, OBS_EDICAO, OBS_JOGO, SOMA_TABELAS  # noqa: E402
+from ler_rsssf import PONTOS_PAGINA, VICES_PAGINA, campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
@@ -118,6 +119,21 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         ls_.sort(key=lambda r: (-(r["pts"] or 0), -((r["gp"] or 0) - (r["gc"] or 0)), -(r["gp"] or 0)))
         if juntas:
             pub = {**juntas[0], "linhas": ls_, "fonte": " + ".join(dict.fromkeys(tb["fonte"] for tb in juntas))}
+    if e.temporada in SOMA_TABELAS:   # só as tabelas dos torneios do ano (2016): a classificação é a soma delas (PUR1-008)
+        somas: dict[str, dict] = {}
+        vistas_t = set()
+        for tb in p["tabelas"]:
+            ch = tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"])
+            if ch in vistas_t:
+                continue
+            vistas_t.add(ch)
+            for r in tb["linhas"]:
+                x = somas.setdefault(r["clube"], {"clube": r["clube"], "pos": None, "obs": "",
+                                                  **{k: 0 for k in ("j", "v", "e", "d", "gp", "gc", "pts")}})
+                for k in ("j", "v", "e", "d", "gp", "gc", "pts"):
+                    x[k] += r[k] or 0
+        ls_ = sorted(somas.values(), key=lambda r: (-r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+        pub = {"linhas": ls_, "fonte": SOMA_TABELAS[e.temporada]}
     linhas = []
     if pub:
         parcial = any(r["v"] is None for r in pub["linhas"])
@@ -138,7 +154,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             if c and all(r["clube"] != c for r in linhas):
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                                "ajuste": None, "obs": "",
-                               "fonte": ("RSSSF (o vice da final, na página da temporada)"
+                               "fonte": ("RSSSF (o vice, na página da temporada)"
                                          if c != campeao and e.temporada in VICES_PAGINA
                                          else "lista de campeões da RSSSF (p-ricochamp.html; campeão e vice)")})
     else:
@@ -165,6 +181,16 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    # 1982 e 1990 (fora da lista da RSSSF): o campeão é do futbolboricua e da Wikipédia en (D-118, PUR1-002)
+    if e.campeao_rsssf:
+        for r in linhas:
+            if r["fonte"].startswith("lista de campeões"):
+                r["fonte"] = "futbolboricua e Wikipédia en (a lista da RSSSF não tem o ano; D-118)"
+    # topo da tabela final só com os pontos (1998/99: o campeão e o vice; PUR1-007)
+    for r in linhas:
+        if (pts_ := PONTOS_PAGINA.get(e.temporada, {}).get(r["clube"])) is not None:
+            r["pts"] = pts_
+            r["fonte"] = "RSSSF (topo da tabela final da página da temporada: só os pontos)"
     # clube da fase de liga fora da tabela escolhida (revisão de 03/12, SUR1-003)
     classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
@@ -181,6 +207,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
         r["obs"] = classificacao_comum.REBAIXADO.sub("", r.get("obs") or "").strip()
         r["nota"] = f"não rebaixado: {motivo}"
+    if e.temporada in GOLS_FORA:   # gols da tabela publicada errados (2000/01: os de 1999/00; PUR1-009)
+        for r in linhas:
+            r["gp"] = r["gc"] = None
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
@@ -215,7 +244,8 @@ def gravar(eds: list[dict]) -> None:
         "rotulo_painel": "Porto-Riquenho", "menu_painel": "Porto Rico · 1ª divisão", "do_painel": "do Campeonato Porto-Riquenho",
         "o_painel": "o Campeonato Porto-Riquenho",
         "observacao": "1ª divisão de Porto Rico de 1911 ao Apertura 2026, uma edição por título da linha oficial da lista de "
-                      "campeões da RSSSF (88 títulos): Torneo Nacional Superior (1911 a 2001/02; até 1997/98 só o campeão), "
+                      "campeões da RSSSF (88 títulos) e as de 1982 e 1990, que a lista não tem (futbolboricua e Wikipédia en; "
+                      "90 edições): Torneo Nacional Superior (1911 a 2001/02; até 1997/98 só o campeão), "
                       "Campeonato Nacional (2005 a 2007), Puerto Rico Soccer League e Liga Nacional (2008 a 2016) e Liga "
                       "Puerto Rico (2018/19 em diante, com Apertura e Clausura de 2022 em diante). Fica de fora a Liga Mayor "
                       "dissidente (1997 a 2005)."},
@@ -225,6 +255,9 @@ def gravar(eds: list[dict]) -> None:
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     usados: set[str] = set()
     so_tabela: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
+    # nomes da lista de campeões (o campeão e o vice como a lista escreve: os nomes de época da D-03, como "Interguayamés FC"
+    # e "Brujos de Guayama" no Guayama FC; revisão de 16/12, PUR1-003/004): entram também nos clubes que têm jogos
+    so_lista: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     for d in eds:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
@@ -297,6 +330,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.nota and x.nota not in ("bt", "lt"):
                 obs.append(x.nota)
+            if x and (e.temporada, x.texto) in OBS_JOGO:   # observação a mais (PUR1-018)
+                obs.append(OBS_JOGO[(e.temporada, x.texto)])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
@@ -365,8 +400,10 @@ def gravar(eds: list[dict]) -> None:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
                                              classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
-            if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
-                so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
+            if r["clube"] in CLUBES and r["fonte"].startswith(("lista de campeões", "futbolboricua")):   # campeão e vice da lista
+                txt = d["camp_txt"] if r["clube"] == d["campeao"] else (VICES.get(e.temporada) or r["clube"])
+                pref = "futbolboricua" if r["fonte"].startswith("futbolboricua") else "rsssf"
+                so_lista[r["clube"]][f"{pref}:{txt}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -409,7 +446,8 @@ def gravar(eds: list[dict]) -> None:
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +
                                        (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else [])),
-                             "; ".join(x for x in (e.obs, e.incompleta and f"jogos incompletos: {e.incompleta}", e.sem_campeao,
+                             "; ".join(x for x in (e.obs, OBS_EDICAO.get(e.temporada, ""),
+                                                   e.incompleta and f"jogos incompletos: {e.incompleta}", e.sem_campeao,
                                                    e.pontos_fora and f"pontuação: {e.pontos_fora} (a classificação é a tabela publicada)")
                                        if x)])
         n_tab = 0 if e.sem_jogos or e.incompleta else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
@@ -421,6 +459,10 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    for c, nfs in so_lista.items():
+        usados.add(c)
+        for nf, anos in nfs.items():
+            nomes_fonte[c][nf] += anos
     # nomes do ogol (escudos; revisão de 03/12, CL4-035 e HON1-007): só quando há calendários em data/cache/ogol-pur-1/
     nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
     for c in sorted(usados):
@@ -522,18 +564,24 @@ def relatorio(eds: list[dict]) -> None:
     n_inc = sum(1 for d in eds if d["e"].incompleta)
     linhas = ["# Campeonato Porto-Riquenho (Torneo Nacional Superior / PRSL / Liga Puerto Rico) — coleta de dados", "",
               "Gerado por `python coleta/pur-1/importar.py`. Pacote em `data/coleta/pur-1/pacote/`.", "",
-              f"**Edições:** {n_ed}, uma por título da linha oficial da lista de campeões da RSSSF (`p-ricochamp.html`). "
+              f"**Edições:** {n_ed}, uma por título da linha oficial da lista de campeões da RSSSF (`p-ricochamp.html`), mais "
+              "1982 e 1990, que a lista não tem (futbolboricua e Wikipédia en; D-118, revisão de 16/12). "
               "Escopo aprovado pelo Guilherme em 16/12/2026 (opção A): Torneo Nacional Superior de 1911 a 2001/02 (os anos "
               "\"not known\" sem edição; 1963 com Apertura e Clausura), Campeonato Nacional de 2005 a 2007, Puerto Rico "
               "Soccer League e Liga Nacional de 2008 a 2016 e Liga Puerto Rico de 2018/19 ao Apertura 2026. Ficam de fora a "
               "Liga Mayor de Fútbol (1997 a 2005, dissidente) e a Copa Excelencia de 2017.", "",
               f"**Edições sem jogos ({n_sem}) e com parte dos jogos ({n_inc}):** de 1911 a 1997/98 só o campeão (1957 com a "
-              "tabela; os resultados de 1911 a 1949 da RSSSF são de status incerto e não entram); PRSL 2010 só o campeão.", "",
+              "tabela; os resultados de 1911 a 1949 da RSSSF são de status incerto e não entram). A PRSL 2010 é a Supercopa "
+              "DirecTV 2010 (a página p-rico2010, 31 jogos; D-117).", "",
               "**Fonte:** RSSSF (`data/coleta/pur-1/rsssf/`). A ESPN não cobre a liga.", "",
               "**Clubes:** nomes e identidades no começo de `coleta/pur-1/clubes_pur.py` (Academia Quintana; Atléticos "
-              "Fraigcomar = Fraigcomar; Nacional de Carolina; dois Leones, de Ponce e de Maunabo). Homônimos de clubes do "
+              "Fraigcomar = Fraigcomar; Nacional de Carolina; dois Leones, de Ponce e de Maunabo; pelas decisões D-119 a "
+              "D-123 da revisão de 16/12: San Juan FC = Real San Juan FC; Interguayamés, Atlético Guayamés, Brujos de Guayama e "
+              "Guayama Cruz Azul = Guayama FC; Vaqueros de Bayamón = Bayamón FC; o Guaynabo do Apertura 2023 é o Guaynabo Gol; "
+              "o CF Maunabo de 2001/02 à parte dos Leones). Homônimos de clubes do "
               "banco levam o país: River Plate Ponce, Sevilla FC, Don Bosco, España FC e Deportivo Español (Porto Rico).", "",
-              "**Pontos:** 3 por vitória.", "",
+              "**Pontos:** 2 por vitória até 1999/00 (1998/99 com 3: os 36 pontos do campeão não cabem com 2; PUR1-007); "
+              "3 de 2000/01 em diante.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",
               "|---|---|---|---|---|---|---|---|"]
     conf = {r[0]: r for r in CONF}

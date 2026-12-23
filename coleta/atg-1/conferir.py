@@ -15,7 +15,7 @@ sys.path.insert(0, str(AQUI))
 from clubes_atg import clube  # noqa: E402
 from edicoes import EDICOES, Edicao  # noqa: E402
 from edicoes import PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, TABELAS_FORA  # noqa: E402
+from explicacoes import CORRIGE, TABELAS_FINAIS, TABELAS_FORA  # noqa: E402
 from ler_rsssf import ler  # noqa: E402
 from ler_rsssf import linhas as linhas_pag  # noqa: E402
 import re  # noqa: E402
@@ -36,6 +36,8 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
         if j["m"] not in clubes or j["v"] not in clubes or j["esp"] in ("anulado", "n/p", "abd"):
             continue
         gm, gv = j["gm"], j["gv"]
+        if j["esp"] == "emp":   # empate sem placar conhecido ("drw"): conta o empate, sem gols (ATG1-006, como a civ-1)
+            gm = gv = 0
         if j["esp"] in ("wo_m", "wo_v"):   # W.O. ou pontos dados pelo tribunal: a tabela conta os gols do campo (sem placar, nenhum)
             res = 1 if j["esp"] == "wo_m" else -1
             if gm is None:
@@ -114,6 +116,8 @@ def preparar(e: Edicao) -> dict:
                                    r"teams with (they )?tied|goal average in the accum", acima, re.I))
         # tabela da metade do campeonato ("Halfway Table"): parcial, fora da conferência
         parcial = bool(re.search(r"Halfway|Half-way|Table after|First half|at the end of Round|as of|at abandonment|at the moment|at suspension", " ".join(linhas_pag(pag0)[max(0, t.linha - 3):t.linha]) if pag0 else "", re.I))
+        if (e.temporada, f"{pag0}:{t.linha}") in TABELAS_FINAIS:   # 2019/20: a "Table at abandonment" é a final (ATG1-017)
+            parcial = False
         tabelas.append({"t": t, "linhas": linhas, "fonte": pag0 or t.secao, "desempate": desempate, "parcial": parcial})
     # grupos da fase: as conferências e divisões são só de classificação (os clubes jogam contra os das outras):
     # jogo entre clubes de grupos diferentes na fase -> a fase não tem grupo nos jogos. Quando todos os jogos são dentro do
@@ -129,7 +133,7 @@ def preparar(e: Edicao) -> dict:
         if len(zonas) >= 2 and all(de(jg["m"]) and de(jg["m"]) == de(jg["v"]) for jg in js):
             for jg in js:
                 jg["grupo"] = de(jg["m"])
-        elif not eh_mata(f):
+        elif not eh_mata(f) and f != "Fase final":   # a fase final de 2022/23 a 2024/25 fica com o grupo da página (ATG1-012)
             for jg in js:
                 jg["grupo"] = ""
     # tabelas finais do índice por década que pertencem a esta edição (os clubes e os jogos batem)

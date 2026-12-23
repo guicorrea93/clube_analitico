@@ -1,10 +1,15 @@
 """Edições da 1ª divisão de Porto Rico (pur-1), uma por título, como na lista de campeões da RSSSF (tablesp/p-ricochamp.html).
-Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: a linha oficial, 88 edições):
+Escopo aprovado pelo Guilherme em 16/12/2026 (opção A: a linha oficial, 88 edições; 90 com 1982 e 1990, D-118):
 
 - Torneo Nacional Superior (a liga oficial), 1911 a 2001/02: um campeão por ano (os "not known" sem edição; 1963 com o
   Apertura e o Clausura); até 1997/98 só o campeão (1957 com a tabela da página de 1957/58); de 1998/99 a 2001/02 as páginas.
 - Campeonato Nacional (2005 a 2007), da federação, que reunificou o futebol do país.
-- Puerto Rico Soccer League (2008 a 2011 e 2016) e Liga Nacional (2012 a 2015): 2010 só o campeão (sem página).
+- Puerto Rico Soccer League (2008 a 2011 e 2016) e Liga Nacional (2012 a 2015): 2010 é a Supercopa DirecTV 2010, a temporada
+  da PRSL (Wikipédias en e es; D-117 A, revisão de 16/12, PUR1-001).
+- 1982 (Brujos de Guayama) e 1990 (Guayama Cruz Azul), que a lista da RSSSF não tem: só o campeão, pelo futbolboricua e pela
+  Wikipédia en (D-118 A, PUR1-002).
+- 2024 e 2025 da lista são o Apertura 2024 e o Clausura 2025 da temporada 2024-25 (Wikipédia en, futbolboricua,
+  transfermarkt; PUR1-014).
 - Liga Puerto Rico (2018/19 ao Apertura 2026), com os títulos da lista (de 2022 em diante Apertura e Clausura e a temporada).
 - Fica de fora a Liga Mayor de Fútbol (1997 a 2005), liga dissidente paralela à oficial, e a Copa Excelencia de 2017.
 """
@@ -53,9 +58,10 @@ class Edicao:
 
     @property
     def pontos_vitoria(self) -> int:
-        """2 por vitória até 1999/00 (Academia Quintana 1999/00: 18 jogos, 29 pontos); 3 de 2000/01 em diante (Academia
-        Quintana 2000/01: 12 V, 2 E, 38 pontos)."""
-        return 3 if self.ano_inicio >= 2000 else 2
+        """2 por vitória em 1999/00 (Academia Quintana 1999/00: 18 jogos, 29 pontos) e antes; 3 de 2000/01 em diante (Academia
+        Quintana 2000/01: 12 V, 2 E, 38 pontos) e em 1998/99 (9 clubes, 16 jogos cada: o Nacional fez 36 pontos, que com 2 por
+        vitória passariam do máximo de 32; PUR1-007)."""
+        return 3 if self.ano_inicio >= 2000 or self.ano_inicio == 1998 else 2
 
     @property
     def sem_jogos(self) -> bool:
@@ -129,7 +135,15 @@ _INCERTO = ("só o campeão (lista da RSSSF); a página p-rico-oud.html tem algu
 # os anos da lista (os "not known" sem edição); 1963 com dois títulos (Apertura e Clausura)
 _ANOS = ([1911, 1914, 1915, 1920, 1921, 1922, 1926, 1927, 1928, 1929, 1930, 1934, 1935, 1936, 1946, 1947, 1948, 1949, 1951,
           1953, 1956, 1957, 1958, 1959, 1960, 1961, 1962] + ["1963 Apertura", "1963 Clausura"] +
-         [1964, 1965] + list(range(1967, 1982)) + list(range(1983, 1990)) + [1991, 1992, 1993, 1994])
+         [1964, 1965] + list(range(1967, 1990)) + [1990, 1991, 1992, 1993, 1994])
+# 1982 e 1990: a lista da RSSSF não tem ("1982 not known"; 1990 sem linha); o campeão é do futbolboricua (a fonte que a própria
+# lista cita, com recortes do El Nuevo Día e do El Vocero) e da Wikipédia en (D-118 A, PUR1-002)
+_FORA_DA_LISTA = {
+    1982: ("Brujos de Guayama", "só o campeão: a lista da RSSSF diz \"not known\"; o campeão é do futbolboricua (\"1982 – "
+                                "Brujos de Guayama\", história do Guayama FC) e da Wikipédia en (\"Guayama FC\"); D-118"),
+    1990: ("Guayama Cruz Azul", "só o campeão: a lista da RSSSF não tem o ano; o campeão é do futbolboricua (\"1990 – Guayama "
+                                "Cruz Azul\") e das Wikipédias en (\"Cruz Azul (Guayama)\") e es (\"1990-91 Cruz Azul (Guayama)\"); D-118"),
+}
 for _a in _ANOS:
     _t = str(_a)
     _ano = int(_t[:4])
@@ -138,6 +152,11 @@ for _a in _ANOS:
     elif _ano == 1948:
         EDICOES.append(_e(_t, _ano, _ano, [], _nome(_t),
                           obs="só o campeão (a página p-rico-oud.html só tem os participantes do Campeonato Nacional 1948)"))
+    elif _ano in _FORA_DA_LISTA:
+        EDICOES.append(_e(_t, _ano, _ano, [], _nome(_t), campeao=_FORA_DA_LISTA[_ano][0], obs=_FORA_DA_LISTA[_ano][1]))
+    elif _ano == 1994:
+        EDICOES.append(_e(_t, _ano, _ano, [], _nome(_t), obs=_SO_CAMPEAO + "; as Wikipédias en e es dão também um \"Rafael "
+                          "Santiago\" campeão de 1994 (es: 1993-94), que o futbolboricua não tem (lá 1994 = Don Bosco)"))
     elif _ano == 1957:   # a tabela da página de 1957/58 só tem jogos e pontos (4 clubes, 6 jogos cada): não entra
         EDICOES.append(_e(_t, _ano, _ano, [], _nome(_t),
                           obs="só o campeão (lista da RSSSF); a tabela da página p-rico58 (1957/58) só tem jogos e pontos"))
@@ -160,6 +179,7 @@ _PAGINAS = [
     # Puerto Rico Soccer League e Liga Nacional
     ("2008", 2008, 2008, "p-rico08", r"Puerto Rico Soccer League 2008", 10),
     ("2009", 2009, 2009, "p-rico09", r"Puerto Rico Soccer League 2009", 10),
+    ("2010", 2010, 2010, "p-rico2010", r"Supercopa DirecTV", 10),   # D-117: a temporada 2010 da PRSL
     ("2011", 2011, 2011, "p-rico2011", r"Group Stage \| Knockout Stage", 10),
     ("2012", 2012, 2012, "p-rico2012", r"Liga Nacional de F.tbol", 10),
     ("2013", 2013, 2013, "p-rico2013", r"Liga Nacional de F.tbol", 10),
@@ -174,8 +194,8 @@ _PAGINAS = [
     ("2023 Clausura", 2023, 2023, "p-rico2023", r"Torneo Clausura 2023", 20),
     ("2023 Apertura", 2023, 2023, "p-rico2023a", r"Torneo Apertura 2023", 17),
     ("2024 Clausura", 2024, 2024, "p-rico2023a", r"Torneo Clausura 2024", 20),
-    ("2024", 2024, 2024, "p-rico2025", r"Liga Puerto Rico", 10),
-    ("2025", 2025, 2025, "p-rico2025a", r"Liga Puerto Rico Pro", 10),
+    ("2024 Apertura", 2024, 2024, "p-rico2025", r"Liga Puerto Rico", 10),   # a lista escreve "2024" (PUR1-014)
+    ("2025 Clausura", 2025, 2025, "p-rico2025a", r"Liga Puerto Rico Pro", 10),   # a lista escreve "2025" (PUR1-014)
     ("2025 Apertura", 2025, 2025, "p-rico2026", r"Liga Puerto Rico Pro", 10),
     ("2026 Clausura", 2026, 2026, "p-rico2026a", r"Liga Puerto Rico Pro", 10),
     ("2026 Apertura", 2026, 2026, "p-rico2026b", r"Liga Puerto Rico Pro", 10),
@@ -186,9 +206,10 @@ for _t, _a0, _a1, _pg, _rx, _dep in _PAGINAS:
     if _t in ("2022 Apertura", "2023 Apertura"):   # o Apertura acaba onde começa o Clausura
         _f = _linha(_pg, r"Torneo Clausura 20\d\d", _ini + 1)
     EDICOES.append(_e(_t, _a0, _a1, [(_pg, _ini, _f)], _nome(_t), torneios=(_t == "2016")))
-# 2010: a Puerto Rico Soccer League 2010 não tem página (a de 2010 é da Supercopa DirecTV)
-EDICOES.insert(next(i for i, x in enumerate(EDICOES) if x.temporada == "2011"),
-               _e("2010", 2010, 2010, [], _nome(2010), obs=_SO_CAMPEAO + " (a página p-rico2010 é da Supercopa DirecTV)"))
+# 2010: a Puerto Rico Soccer League 2010 foi a Supercopa DirecTV 2010 (D-117)
+_x10 = next(x for x in EDICOES if x.temporada == "2010")
+_x10.obs = ("a temporada 2010 da Puerto Rico Soccer League foi a Supercopa DirecTV 2010 (Wikipédia en: \"officially known as the "
+            "SúperCopa DirecTV 2010 for sponsorship reasons\"; es diz o mesmo); D-117")
 # página que não tem os jogos da fase de liga (menos de 90% dos que a tabela diz): sem nenhum jogo, só a tabela publicada
 # (1999/00, 2000/01, 2012); com alguns jogos, a edição fica com eles e a classificação é a tabela ou o campeão e o vice
 for _x in EDICOES:

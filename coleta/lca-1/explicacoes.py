@@ -6,6 +6,8 @@
 - TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
 - EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
 - REBAIXADOS_OUTRAS_FONTES: rebaixado que a página não marca: temporada -> (nome, fonte).
+- GRUPO_DO_JOGO, NUM_GRUPOS, ELIMINADOS_TABELA, NOTAS_CLASSIFICACAO: ver o comentário de cada um.
+- CORRIGE aceita também "data" (AAAA-MM-DD, tira a nota do intervalo) e "obs" (vai para a observação do jogo).
 - NAO_REBAIXADOS: rebaixamento que a página marca e depois desfaz: temporada -> (nome, motivo).
 """
 from __future__ import annotations
@@ -26,7 +28,53 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("stlucia2017", 37): (" .VSADC", " 3.VSADC", "3º lugar dividido sem número"),
     ("stlucia2017", 42): ("-.Survivals", "[Survivals did not enter]", "clube que não jogou, na tabela"),
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+_WIKI_2011 = "data: Wikipédia en (2011 Saint Lucia Gold Division, Round 4); a RSSSF dá a rodada em \"Jul 9-10\""
+_WIKI_2016 = ("a Wikipédia en (2016 SLFA First Division) diz que a temporada terminou em 08/12/2016{}; fica a data da RSSSF "
+              "(\"[Dec 14]\") até uma 3ª fonte")
+CORRIGE: dict[tuple[str, str], dict] = {
+    # 2003/04 (LCA1-005): o bloco "[date unknown]" depois da tabela de 27/11 repete, com placar e mando, dois jogos do
+    # "[Nov 29,30]" (linhas 57 e 58); turno e returno não repetem mando: fica a primeira vez
+    ("2003/04", "stlucia03:74"): {"descartar": True, "motivo": "repete o Orion 3-0 Pakis do \"[Nov 29,30]\" (linha 58), mesmo "
+                                                               "placar e mando (LCA1-005)"},
+    ("2003/04", "stlucia03:75"): {"descartar": True, "motivo": "repete o Northern United 4-0 Nyabinghi do \"[Nov 29,30]\" (linha "
+                                                               "57), mesmo placar e mando (LCA1-005)"},
+    ("2003/04", "stlucia03:76"): {"obs": "pode ser repetição do Pioneers 1-1 VSADC de 19/11/2003 ou de 03/12/2003 (a página dá o "
+                                         "mesmo placar três vezes)",
+                                  "motivo": "1-1 sem data que pode repetir o de 19/11 ou o de 03/12 (LCA1-005): fica, com a nota"},
+    # 2011 (LCA1-011): a rodada 4 em dois dias ("Round 4 [Jul 9-10]"); a Wikipédia en dá o dia de cada jogo
+    ("2011", "stlucia2012:45"): {"data": "2011-07-09", "obs": _WIKI_2011, "motivo": "data da Wikipédia en (LCA1-011)"},
+    ("2011", "stlucia2012:46"): {"data": "2011-07-09", "obs": _WIKI_2011, "motivo": "data da Wikipédia en (LCA1-011)"},
+    ("2011", "stlucia2012:47"): {"data": "2011-07-10", "obs": _WIKI_2011, "motivo": "data da Wikipédia en (LCA1-011)"},
+    ("2011", "stlucia2012:48"): {"data": "2011-07-10", "obs": _WIKI_2011, "motivo": "data da Wikipédia en (LCA1-011)"},
+    # 2016 (LCA1-008): "Platinum FC n/p Ciceron Seagulls [Ciceron dns]": o Ciceron não apareceu, W.O. para o Platinum
+    ("2016", "stlucia2016:43"): {"esp": "wo_m", "gm": None, "gv": None,
+                                 "motivo": "\"n/p\" com \"[Ciceron dns]\": o Ciceron Seagulls não apareceu, W.O. para o Platinum FC "
+                                           "(LCA1-008)"},
+    # 2016 (LCA1-012): os dois jogos de 14/12 da RSSSF; a Wikipédia en dá o fim da temporada em 08/12
+    ("2016", "stlucia2016:53"): {"obs": _WIKI_2016.format(""), "motivo": "data divergente na Wikipédia en (LCA1-012)"},
+    ("2016", "stlucia2016:54"): {"obs": _WIKI_2016.format(" e dá este jogo nesse dia (\"Platinum 3-0 RV Juniors (8 Dec 2016)\")"),
+                                 "motivo": "data divergente na Wikipédia en (LCA1-012)"},
+    # 2002 (LCA1-014): o único jogo é do Group B da fase de grupos (os grupos A e B, "top-2 qualify")
+    ("2002", "stlucia02:40"): {"fase": "Primeira fase", "motivo": "jogo do Group B da fase de grupos (LCA1-014)"},
+}
+# grupo do jogo que a página dá pelo título da lista de clubes, sem tabela: (temporada, "página:linha") -> grupo (o grupo de
+# preparar() vem das tabelas, e 2002 não tem tabela)
+GRUPO_DO_JOGO: dict[tuple[str, str], str] = {("2002", "stlucia02:40"): "B"}
+# fase com grupos de que os jogos da página trazem só um: (temporada, fase) -> número de grupos (2002: Group A e Group B)
+NUM_GRUPOS: dict[tuple[str, str], int] = {("2002", "Primeira fase"): 2}
+# eliminados na 1ª fase de edição com a ordem pela fase alcançada (D-02) que a página dá numa tabela fora da conferência:
+# temporada -> (página, linha do título da tabela, nota). 2010 (D-134 A, LCA1-001): do 5º ao 8º pela tabela de 23/08
+ELIMINADOS_TABELA: dict[str, tuple[str, int, str]] = {
+    "2010": ("stlucia2011", 84, "eliminado na 1ª fase; ordem e números da tabela de 23/08/2010, com 6 das 14 rodadas "
+                                "(tabela parcial; D-02, D-134)"),
+}
+# nota de uma linha da classificação: (temporada, clube) -> nota
+NOTAS_CLASSIFICACAO: dict[tuple[str, str], str] = {
+    ("2017", "Ti Rocher"): "3º lugar dividido com o VSADC (a página dá os dois sem número, logo abaixo do 2º)",
+    ("2017", "VSADC"): "3º lugar dividido com o Ti Rocher (a página dá os dois sem número, logo abaixo do 2º)",
+    ("2017", "Young Roots"): ("abaixo da linha de corte da página e fora da edição de 2018 (os 8 da stlucia2018), mas a página não "
+                              "diz \"Relegated\": sem a marca de rebaixado (LCA1-013)"),
+}
 _MEIO = "tabela do meio do campeonato (a página não tem a final): não é a classificação"
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2003/04", "stlucia03:64"): "tabela de 27/11/2003, do meio do campeonato (só os 4 primeiros): não é a classificação",
@@ -52,14 +100,19 @@ EXPLICACOES: dict[str, list[str]] = {
                 "jogos; o vice é o perdedor da final (Anse La Raye); o torneio de classificação de abril fica de fora",
                 "empate com gols: 2 pontos; 0-0: 1 ponto"],
     "2006/07": ["a página só tem a final e a disputa do 3º lugar"],
-    "2010": ["a página tem 2 jogos da fase de liga, a tabela de 23/08 (6 das 14 rodadas: fora da classificação), as "
-             "semifinais, o 3º lugar e a final"],
+    "2010": ["a página tem 2 jogos da fase de liga, a tabela de 23/08 (6 das 14 rodadas: fora da conferência), as "
+             "semifinais, o 3º lugar e a final; a classificação vai pela fase alcançada (D-02): do 1º ao 4º pelo mata-mata e do "
+             "5º ao 8º os eliminados na 1ª fase, na ordem da tabela de 23/08 (D-134; Roots Alley Ballers e GSYO rebaixados pela "
+             "página: \"Relegated: Roots Alley Ballers FC, GSYO FC\")"],
     "2011": ["a página tem parte dos jogos (a maioria das 14 rodadas) e tabelas do meio do campeonato; a classificação é o "
              "campeão e o vice da última tabela (\"Top of Table\", com 13 jogos)"],
     "2015": ["a President's Cup, o título da lista: das fases de zona a página só tem os participantes; do quadrangular "
              "final, as quartas de final e as semifinais (do 1º ao 4º e do 5º ao 8º lugar), sem a final; a classificação é "
              "a ordem final da página"],
-    "2016": ["a página tem parte dos jogos e só os 3 primeiros da tabela final"],
+    "2016": ["a página tem parte dos jogos e só os 3 primeiros da tabela final (a Wikipédia en: \"It is unknown who finished 4th "
+             "through 8th\"); rebaixados pela página: Ciceron Seagulls e Rovers United (\"Relegated: Ciceron Seagulls, Rovers "
+             "United\"), sem posição: ficam na observação da edição (D-134; o Rovers United não tem jogo com placar, e a marca de "
+             "rebaixado na lista da D-38 depende do painel)"],
     "2017": ["a página tem 2 jogos e a tabela final só com a ordem (3º lugar dividido entre Ti Rocher e VSADC); o "
              "Survivals, campeão de 2016, não jogou"],
 }

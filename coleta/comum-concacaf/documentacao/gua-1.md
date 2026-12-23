@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 101, de 1942/43 a 2026 Clausura; 48 sem jogos.
-- **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 3003 (17%); **cartões:** 0.
+- **Jogos:** 6799 (6796 com placar); **gols:** 17463; **gols com autor:** 3003 (17%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
 - **No banco:** sim; **último commit do pacote:** e3514d61.
@@ -43,7 +43,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 48.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1996/97, 1999 Apertura, 2000 Apertura.
 - **Edições sem tabela para conferir** (50): 1942/43, 1943, 1944/45, 1947, 1950/51, 1952/53, 1954/55, 1956, 1957/58, 1959/60, 1961/62, 1963/64, 1964, 1965/66, 1966, 1967/68, 1968/69, 1969/70, 1970/71, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979/80, 1980, 1981, 1982, 1983, 1984, 1985/86, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2009 Clausura, 2010 Apertura, 2011 Clausura, 2011 Apertura, 2012 Clausura, 2020 Clausura.
-- **Edições com menos jogos que o esperado:** 1999 Apertura (145 de 146), 2001 Clausura (147 de 146), 2015 Clausura (143 de 142).
+- **Edições com menos jogos que o esperado:** 1999 Apertura (145 de 146).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2001 Clausura (147 de 146), 2015 Clausura (143 de 142).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -56,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 691 | 87% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 654 | 50% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 20 | 2227 | 100% | 31% | 90% | 23% | 3% | 0% | 24% | 0.0 |
 | 2010s | 20 | 2289 | 100% | 93% | 92% | 69% | 32% | 0% | 27% | 0.0 |
 | 2020s | 13 | 1629 | 100% | 99% | 90% | 99% | 99% | 0% | 0% | 0.0 |
@@ -150,7 +151,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1942/43 a 1995/96: sem jogos (só a tabela final)
 - 1996/97: pontos corridos + mata-mata
 - 1997/98: pontos corridos
-- 1998/99: pontos corridos + desempate + pontos corridos + mata-mata
+- 1998/99: pontos corridos + desempate + pontos corridos
 - 1999 Apertura a 2010 Clausura: pontos corridos + mata-mata
 - 2010 Apertura a 2012 Clausura: sem jogos (só a tabela final)
 - 2012 Apertura a 2019 Apertura: pontos corridos + mata-mata
@@ -161,7 +162,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1996/97: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
 - 1997/98: Primeira fase (liga); Fase final (liga)
-- 1998/99: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Fase final (liga); Semifinal (mata_mata, jogo_unico)
+- 1998/99: Primeira fase (liga); Grupo do rebaixamento (liga); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final (liga)
 - 1999 Apertura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2000 Clausura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2000 Apertura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -393,7 +394,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Antigua GFC | Municipal |
 | 2026 Clausura | Municipal | Xelajú MC |
 
-**Rebaixados marcados na classificação:** 89 em 61 edições (só onde a tabela publicada marca a queda); quem mais caiu: Zacapa (6), Antigua GFC (4), Cobán Imperial (4), Petapa (4), Sacachispas (3).
+**Rebaixados marcados na classificação:** 88 em 61 edições (só onde a tabela publicada marca a queda); quem mais caiu: Zacapa (6), Antigua GFC (4), Cobán Imperial (4), Petapa (4), Sacachispas (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -416,6 +417,12 @@ Registradas em `coleta/gua-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **1998/99 · guat99:319:** tabela acumulada (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do rebaixamento só com o resultado ("home win", "draw"), sem placar
 - **1998/99 · guat99:380:** a mesma tabela acumulada, repetida no fim (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do rebaixamento só com o resultado ("home win", "draw"), sem placar
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+
+- **1998/99:** o "Relegation Playoff" da página (l.315) é o grupo do rebaixamento (10 rodadas): fase da liga, entra na soma; como 12 jogos dele só têm o resultado ("home win", "draw"), o 7º ao 12º vêm da tabela acumulada publicada (32 jogos; Xelajú MC 12º, rebaixado) (RC5-111)
+- **1998/99:** a copa da temporada ('Guatemala Cup ["Aqua Cup"] 1998/99', l.426) fica fora: o trecho para no título dela (antes, 37 jogos da copa entravam como fases da liga) (RC5-111)
+- **2008 Clausura:** o Heredia perdeu a repescagem em campo, mas ganhou no tribunal o 1º jogo (3-0) e ficou na 1ª divisão: não é rebaixado (nota da guat08, l.493-496) (RC5-110)
 
 ### Identidade dos clubes
 

@@ -27,6 +27,10 @@ PASTA = PASTA_DADOS / "rsssf"
 # fim de título de fase: a linha inteira (a nota que quebra a linha não vale)
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
 FASES = [
+    # Porto Rico 2011: playoff de Page ("Match Against Fourth Place": 3º x 4º; "Match Against Third Place": o vencedor x 2º;
+    # o vencedor vai à final com o 1º): mata-mata, não liga (PUR1-012)
+    (r"^Match Against Fourth Place( \[.*\])?" + _FIM, "Quartas de final"),
+    (r"^Match Against Third Place( \[.*\])?" + _FIM, "Semifinal"),
     # São Cristóvão e Névis: a fase final ("Super Four", "Final Four", "Super Six", "Final Stage") e a fase de liga ("Regular
     # Phase")
     (r"^(Super (Four|Six|Seven)( Playoffs?| Series)?|Final Four|Final Stage)( \[.*\])?" + _FIM, "Fase final"),
@@ -447,9 +451,26 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
+        # "Rounds 1-2 [date unknown]" (2005, grupo 2): rodadas juntas, sem dizer qual jogo é de qual; o leitor comum não lê
+        # o título e o jogo herdava a rodada de cima (a 4 do grupo 1): fica sem rodada (PUR1-010)
+        juntas, dentro_r = set(), False
+        for k in range(ini, fim):
+            s_ = ls[k].strip()
+            if re.match(r"^Rounds \d+\s*-\s*\d+", s_):
+                dentro_r = True
+            elif re.match(r"^(Rounds?|Table|Final|Third|Grupo|Group)\b", s_):
+                dentro_r = False
+            elif dentro_r:
+                juntas.add(k)
+        for x in j:
+            if x.linha in juntas:
+                x.rodada = None
         jogos += j
         for x in tabelas_texto(pagina, ini, fim):   # a tabela fica no torneio do ano em que está (Apertura, Clausura)
             x.fase = _fase("", tor.get(x.linha, ""))
+            # o título "Grupo 1" / "Grupo A" acima da tabela é o grupo dela (2005 e 2010; sem isso os jogos perdiam o grupo
+            # na conferência, que tira o grupo da fase sem tabelas de grupo; PUR1-010)
+            x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
             tabelas.append(x)
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final
         tabelas += tabelas_texto(pagina, ini, fim)
@@ -517,14 +538,20 @@ def _lista() -> list[tuple[str, str, str]]:
         temp = ano + {"Ap": " Apertura", "Cl": " Clausura"}.get(tor or "", "")
         if mn := re.search(r"\[(Apertura|Clausura) (\d{4})\]\s*$", resto):
             temp = f"{mn.group(2)} {mn.group(1)}"
+        temp = RENOMEIA.get(temp, temp)
         resto = re.sub(r"\s*\[[^\]]*\]\s*$", "", resto).strip()
         partes = [x.strip() for x in re.split(r"(?:\s+(?:\d{1,2}-\d{1,2}|bt))+\s+|\s{3,}", resto) if x.strip()]
         saida.append((temp, partes[0], partes[1] if len(partes) > 1 else ""))
     return saida
 
 
+# a lista escreve só o ano: são o Apertura 2024 e o Clausura 2025 da temporada 2024-25 (Wikipédia en, futbolboricua,
+# transfermarkt; PUR1-014)
+RENOMEIA = {"2024": "2024 Apertura", "2025": "2025 Clausura"}
+
+
 def vices_texto(e: Edicao) -> str:
-    """(Não usado: a lista de campeões de Honduras traz o vice.)"""
+    """(Não usado: a lista de campeões traz o vice.)"""
     return ""
 
 
@@ -533,7 +560,14 @@ def campeoes() -> dict[str, str]:
 
 
 # vice que a lista não dá e a página da temporada dá (edição com parte dos jogos, sem tabela)
-VICES_PAGINA: dict[str, str] = {}
+VICES_PAGINA: dict[str, str] = {
+    # "Top of Final Table: 1.Nacional (Carolina) 36 Champions, 2.Academia Quintana (Hato Rey) 33" (p-rico99; PUR1-007)
+    "1998/99": "Academia Quintana",
+}
+# pontos do topo da tabela final que a página dá sem jogos, vitórias e gols (só os pontos): temporada -> {nome: pontos}
+PONTOS_PAGINA: dict[str, dict[str, int]] = {
+    "1998/99": {"Nacional de Carolina": 36, "Academia Quintana": 33},
+}
 
 
 def vices() -> dict[str, str]:

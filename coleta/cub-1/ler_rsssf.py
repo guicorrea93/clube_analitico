@@ -27,13 +27,15 @@ PASTA = PASTA_DADOS / "rsssf"
 # fim de título de fase: a linha inteira (a nota que quebra a linha não vale)
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
 FASES = [
-    # Cuba: a fase de grupos ("Elimination Phase") e a 2ª fase ("Second Phase (Quintos de Final)"); 2013: a fase
-    # classificatória ("Qualifying Stage (Apertura)") antes da fase de liga ("Regular Stage (Clausura)")
+    # Cuba: a fase de grupos ("Elimination Phase") e a 2ª fase ("Second Phase (Quintos de Final)"); 2013: a 1ª fase, de
+    # grupos ("Qualifying Stage (Apertura)"), e a 2ª, de liga ("Regular Stage (Clausura)") (CUB1-010)
     (r"^Elimination Phase" + _FIM, ""),
     (r"^Octogonal( \(.*\))?" + _FIM, "Segunda fase"),   # 1999/00: "Octogonal (Cuartos de Finales)"
     (r"^Second (Phase|Stage) \(.*\)" + _FIM, "Segunda fase"),
-    (r"^Qualifying Stage( \(.*\))?" + _FIM, "Fase classificatória"),
-    (r"^Regular Stage \(.*\)" + _FIM, ""),
+    (r"^Qualifying Stage( \(.*\))?" + _FIM, ""),
+    (r"^Regular Stage \(.*\)" + _FIM, "Segunda fase"),
+    # 1999/00 e 2000/01: "Third Place Matches" (ida e volta) (CUB1-010)
+    (r"^Third Place Matches" + _FIM, "Disputa do 3º lugar"),
     # São Cristóvão e Névis: a fase final ("Super Four", "Final Four", "Super Six", "Final Stage") e a fase de liga ("Regular
     # Phase")
     (r"^(Super (Four|Six|Seven)( Playoffs?| Series)?|Final Four|Final Stage)( \[.*\])?" + _FIM, "Fase final"),
@@ -184,11 +186,47 @@ def linhas(pagina: str) -> tuple[str, ...]:
         for k, l in enumerate(ls):
             if len(l) > b and re.search(r"\s\d{1,2}-\d{1,2}\s*$", l) and l[a - 1] == " " and l[a] != " " and not rsssf_concacaf.linha_tabela(l):
                 ls[k] = f"{l[:a].rstrip()}  {l[a:b].rstrip()}  {l[b:].strip()}"
+    # Cuba 1980: posição empatada na tabela ("=8.Guantánamo", "=8.Santiago de Cuba"): o leitor só lê "8." (CUB1-001)
+    ls = [re.sub(r"^=(\d{1,2}\.)", r" \1", l) for l in ls]
+    ls = _nota_em_coluna(ls)
     for (pg, n), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
         if pg == pagina:
             assert antes in ls[n], f"{pagina}:{n} mudou: {ls[n]!r}"
             ls[n] = ls[n].replace(antes, depois)
     return tuple(ls)
+
+
+def nome_grupo(titulo: str) -> str:
+    """Nome do grupo no pacote, sem o "Grupo" (o painel já escreve "Grupo"): "Grupo A (Occidental)", "Group A (West)",
+    "Llave A", "Zona Occidental - Llave A" -> "A"; "Grupo Occidental" -> "Ocidental" (CUB1-009). Outro título fica como está."""
+    if m := re.search(r"\b(?:Grupo|Group|Llave)\s+([A-Z0-9])\b", titulo):
+        return m.group(1)
+    if m := re.fullmatch(r"(?:Grupo|Group)\s+(Occidental|Oriental)", titulo.strip()):
+        return {"Occidental": "Ocidental"}.get(m.group(1), m.group(1))
+    return titulo
+
+
+def _nota_em_coluna(ls: list[str]) -> list[str]:
+    """Nota de várias linhas na coluna da direita (CUB1-006, GUY1-003): a continuação fica na linha de baixo, ao lado de outro
+    jogo, de um título ou dos autores ("Matanzas  awd Cienfuegos  [abandoned at 3-2 in 86;" / "Ciego de Ávila 3-0 Santiago de
+    Cuba  awarded 0-3]"). A continuação volta para a linha da nota (que fecha o colchete) e sai da linha de baixo, que fica
+    só com o que é dela. Vale para a coluna da nota (a partir de 3 casas antes do "["), até 3 linhas, até fechar o colchete."""
+    ls = list(ls)
+    for i, l in enumerate(ls):
+        p = l.rfind("[")
+        if p < 0 or "]" in l[p:] or not re.search(r"\S\s{2,}\[[^\]]*$", l):
+            continue
+        for k in range(i + 1, min(i + 4, len(ls))):
+            s = ls[k]
+            gap = next((m for m in re.finditer(r"(?:^|(?<=\S))\s{2,}(?=\S)", s) if m.end() >= p - 3), None)
+            if gap is None or s[gap.end()] == "[" or not s.strip():
+                break
+            cont = s[gap.end():].rstrip()
+            ls[i] = ls[i].rstrip() + " " + cont
+            ls[k] = s[:gap.start()].rstrip()
+            if "]" in cont:
+                break
+    return ls
 
 
 def fim_padrao(ls: tuple[str, ...], ini: int) -> int:
@@ -361,6 +399,7 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
     (ASL 1932: "6  3  2  1   8") também valem. O subtítulo logo acima ("Eastern Division") vira o grupo."""
     ls = linhas(pagina)
     saida, tab, cols, grupo = [], None, _PADRAO, ""
+    grupo_livre = False   # título de grupo ainda sem tabela embaixo
     for i in range(ini, min(fim, len(ls))):
         s = ls[i].rstrip()
         if not s.strip():
@@ -379,11 +418,17 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
             if not re.match(r"^[-=_\s]+$", st):
                 tab = None
                 if len(st) < 45 and not re.search(r"\d", st):
-                    grupo = re.sub(r"\s*:$", "", st)
+                    anterior, grupo = grupo, re.sub(r"\s*:$", "", st)
                     # "Final Table:", "Halfway Table:", "First Round Table:" não são nome de grupo (os jogos herdavam o
                     # "grupo" Final Table quando a fase tem duas tabelas; vinha do hon-1); nem nota ("[date?]", "for the ...")
                     if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw)\s", grupo):
-                        grupo = ""
+                        # Cuba (CUB1-009): "Grupo A (Occidental)" ou "Llave A" e, logo abaixo, "Final Table:" ou "Table:": o
+                        # grupo é o do título de cima
+                        grupo = (anterior if re.fullmatch(r"(Final )?Tables?:?", st, re.I) and grupo_livre and
+                                 re.match(r"^(?:Grupo|Group|(?:Zona \w+ - )?Llave)\s+(?:[A-Z0-9]\b|Occidental|Oriental)",
+                                          anterior) else "")
+                    elif "|" not in grupo:
+                        grupo_livre = True
             continue
         nums = [int(x) for x in m.group(2).split()]
         cs = cols
@@ -407,9 +452,10 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
         if re.search(r"head-to-head", grupo, re.I):   # confronto entre os canadenses (2020): não é classificação
             continue
         if tab is None:
-            tab = rsssf_concacaf.Tabela(i, grupo, "", grupo=grupo)
+            tab = rsssf_concacaf.Tabela(i, grupo, "", grupo=nome_grupo(grupo))
             saida.append(tab)
         tab.linhas.append(linha)
+        grupo_livre = False
     return saida
 
 
@@ -524,6 +570,23 @@ def _lista() -> list[tuple[str, str, str]]:
     return saida
 
 
+def terceiros() -> dict[str, list[str]]:
+    """cubachamp.html, coluna "Third" (1978/79 em diante): {temporada: [3º colocado(s)]} (2013: "Camagüey and La Habana
+    [shared]", dois). CUB1-012, CUB1-004."""
+    saida = {}
+    for l in linhas("cubachamp"):
+        s = l.strip()
+        if s.startswith("Total Number of Titles"):
+            break
+        m = re.match(r"^(\d{4}(?:/\d{2})?)\s+(\S.*)$", s)
+        if not m or int(m.group(1)[:4]) < 1978:
+            continue
+        partes = [x.strip() for x in re.split(r"\s{3,}", m.group(2)) if x.strip()]
+        if len(partes) >= 3:
+            saida[m.group(1)] = [x.strip() for x in re.split(r"\s+and\s+", re.sub(r"\s*\[shared\]", "", partes[2]))]
+    return saida
+
+
 def vices_texto(e: Edicao) -> str:
     """(Não usado: a lista de campeões de Honduras traz o vice.)"""
     return ""
@@ -534,9 +597,17 @@ def campeoes() -> dict[str, str]:
 
 
 # vice que a lista não dá e a página da temporada dá (edição com parte dos jogos, sem tabela)
-VICES_PAGINA: dict[str, str] = {"1927": "Fortuna", "1930": "Juventud Asturiana", "1932": "Iberia", "1956": "Diablos Rojos"}
-# (1927 e 1932: o perdedor do desempate; 1930: o perdedor do Campeonato Nacional; 1956: o perdedor da final de dezembro de
-# 1955)
+VICES_PAGINA: dict[str, str] = {"1927": "Fortuna", "1930": "Juventud Asturiana", "1931": "Iberia", "1932": "Iberia",
+                                "1933": "Iberia", "1941": "Centro Gallego", "1948": "España", "1949": "Juventud Social Ceiba",
+                                "1956": "Diablos Rojos"}
+# como a página dá o vice (CUB1-011: 1931, 1933, 1941, 1948 e 1949; 1912 e 1925, que só a Wikipédia es tem, ficam sem vice)
+VICES_COMO: dict[str, str] = {
+    "1927": "o perdedor do desempate, cuba27", "1930": "o perdedor do Campeonato Nacional 1930, cuba30",
+    "1931": "o 2º do \"Top Overall Ranking\", 34 pontos contra 35, cuba31", "1932": "o perdedor do desempate, cuba32",
+    "1933": "o 2º do \"Top Final Ranking\", cuba33", "1941": "o 2º do \"Top Overall Ranking\", 4 pontos atrás, cuba41",
+    "1948": "o perdedor do desempate do título (\"Juventud Asturiana bt Deportivo España\"), cuba48",
+    "1949": "o perdedor da final (\"Diablos Rojos bt Juventud Social Ceiba\"), cuba49",
+    "1956": "o perdedor da final de dezembro de 1955, cuba56"}
 
 
 def vices() -> dict[str, str]:

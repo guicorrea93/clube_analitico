@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 308 (285 com placar); **gols:** 1150; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 1 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 108 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** fb33efef.
 - **Observação da competição:** Liga do lado francês da ilha de São Martinho (Saint-Martin; Première Division, depois "Ligue") de 1970 a 2024/25, uma edição por título da lista de campeões da RSSSF (52 títulos de 1970/71 a 2024/25), mais 1970 (campeão desconhecido) e 2018/19 (abandonada, sem campeão). 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas. A liga de Saint-Barthélemy, a outra ilha da coletividade, é outra e fica de fora. Até 2008/09 quase só o campeão; de 1999/00 em diante as tabelas e parte dos jogos das páginas da RSSSF (completos em 2013/14, 2015/16, 2016/17 e na fase regular de 2020/21).
 
 ## 2. Edições, fontes e regras
@@ -50,6 +50,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2018/19.
 - **Edições sem tabela para conferir** (49): 1970, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2005/06, 2006/07, 2007/08, 2008/09, 2009/10, 2010/11, 2011/12, 2012/13, 2014/15, 2021/22, 2023, 2023/24, 2024/25.
 - **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 

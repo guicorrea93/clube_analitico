@@ -9,7 +9,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2001,2,Semifinal,mata_mata,,jogo_unico,
 2001,3,Disputa do 3º lugar,mata_mata,,jogo_unico,
 2001,4,Final,mata_mata,,jogo_unico,
-2002,1,Fase única,liga,,pontos_corridos,
+2002,1,Primeira fase,grupos,2,pontos_corridos,
 2003/04,1,Fase única,liga,,pontos_corridos,
 2005/06,1,Primeira fase,grupos,2,pontos_corridos,
 2005/06,2,Semifinal,mata_mata,,jogo_unico,

@@ -18,6 +18,7 @@ from edicoes import PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, TABELAS_FORA  # noqa: E402
 from ler_rsssf import ler  # noqa: E402
 from ler_rsssf import linhas as linhas_pag  # noqa: E402
+from ler_rsssf import nome_grupo  # noqa: E402
 import re  # noqa: E402
 import rsssf_concacaf  # noqa: E402
 
@@ -122,13 +123,28 @@ def preparar(e: Edicao) -> dict:
     for tb in tabelas:
         if tb["t"].grupo and len(tb["linhas"]) >= 3:
             zonas_fase[tb["t"].fase].setdefault(tb["t"].grupo, set()).update(r["clube"] for r in tb["linhas"] if r["clube"])
+    zonas_tit = _zonas_titulos(e)
     for f in {jg["fase"] for jg in jogos}:
         zonas = zonas_fase.get(f, {})
+        if f in ("", "Apertura") and len(zonas_tit) >= 2 and not all(
+                any(c in cs for cs in zonas.values()) for jg in jogos if jg["fase"] == f for c in (jg["m"], jg["v"])):
+            # (CUB1-009) as tabelas lidas não cobrem os clubes (tabela fora da conferência, linha só com os pontos): os
+            # grupos saem dos títulos da página ("Group A" e as linhas da tabela embaixo)
+            zonas = zonas_tit
         de = lambda c: next((g for g, cs in zonas.items() if c in cs), None)
         js = [jg for jg in jogos if jg["fase"] == f]
+        clubes_f = {x for jg in js for x in (jg["m"], jg["v"])}
+        pares = {frozenset((jg["m"], jg["v"])) for jg in js}
+        todos_x_todos = len(pares) >= len(clubes_f) * (len(clubes_f) - 1) // 2
         if len(zonas) >= 2 and all(de(jg["m"]) and de(jg["m"]) == de(jg["v"]) for jg in js):
             for jg in js:
                 jg["grupo"] = de(jg["m"])
+        elif len(zonas) >= 2 and not eh_mata(f) and all(de(c) for c in clubes_f) and not todos_x_todos:
+            # Cuba (CUB1-009): grupos da página com jogos entre grupos ("[Grupo A vs Grupo B]", 1999/00 a 2004/05): o jogo
+            # dentro do grupo fica com o grupo, o de fora é interzonal. Quando todos jogam contra todos (2007/08 a 2009/10),
+            # o grupo é só de classificação e os jogos ficam sem grupo
+            for jg in js:
+                jg["grupo"] = de(jg["m"]) if de(jg["m"]) == de(jg["v"]) else "Interzonal"
         elif not eh_mata(f):
             for jg in js:
                 jg["grupo"] = ""
@@ -170,6 +186,34 @@ def preparar(e: Edicao) -> dict:
         p["jogos_conf"] = [j for x in EDICOES if x.temporada in e.soma_de for j in preparar(x)["jogos"] if j["fase"] == ""]
         p["jogos"] = []
     return p
+
+
+_TIT_GRUPO = re.compile(r"^(?:Grupo|Group|(?:Zona \w+ - )?Llave)\s+[A-Z]\w*\b[^|\d]*$")
+
+
+def _zonas_titulos(e: Edicao) -> dict[str, set]:
+    """Grupos da 1ª fase pelos títulos da página (CUB1-009): {título ("Group A"): clubes das linhas de tabela logo abaixo}.
+    Vale também para linha só com os pontos ("2.Pinar del Río   19", cuba03a). O grupo acaba na 1ª linha que não é da
+    tabela, depois dela."""
+    zonas: dict[str, set] = {}
+    for pag, ini, fim in e.trechos:
+        ls = linhas_pag(pag)
+        g, viu = None, False
+        for s in ls[ini:fim if fim is not None else len(ls)]:
+            st = s.strip()
+            if _TIT_GRUPO.match(st) and len(st) < 45 and " vs " not in st:
+                g, viu = nome_grupo(re.sub(r"\s*:$", "", st)), False
+                continue
+            if g is None:
+                continue
+            m = re.match(r"^\s*\d{1,2}\s*\.\s*([^\d\[]+?)(?=\s+\d|\s{2,}|\s*\[|\s*$)", s)
+            c = clube(m.group(1).strip(), e.ano_inicio) if m else None
+            if c:
+                zonas.setdefault(g, set()).add(c)
+                viu = True
+            elif st and viu and not re.match(r"^[-=\s]+$", st):
+                g = None
+    return zonas
 
 
 def _melhor(tb: dict, jogos: list) -> tuple[list, str]:

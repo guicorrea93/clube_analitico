@@ -16,48 +16,48 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,10,Challengers,,,,,,,9,,,"RSSSF (stlucia99, tabela parcial)",
 1999,11,Juventus (Santa Lúcia),,,,,,,9,,,"RSSSF (stlucia99, tabela parcial)",
 1999,12,Ghetto Lions,,,,,,,3,,,"RSSSF (stlucia99, tabela parcial)",
-2000,1,Roots Alley Ballers,10,5,2,3,17,8,18,1,campeao,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2000,2,Square United,10,5,2,3,21,15,19,2,vice,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2000,1,Roots Alley Ballers,10,5,2,3,17,8,18,1,campeao,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2000,2,Square United,10,5,2,3,21,15,19,2,vice,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
 2000,3,Northern United (Santa Lúcia),10,6,2,2,14,8,20,0,,RSSSF (stlucia00),
 2000,4,Nyabinghi,10,5,1,4,16,10,16,0,,RSSSF (stlucia00),
-2000,5,VSADC,10,6,3,1,17,6,23,2,,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2000,6,DCYO,10,4,3,3,15,12,18,3,,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2000,7,Lancers,10,5,1,4,22,15,17,1,,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2000,8,Orion,10,5,1,4,12,7,17,1,,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2000,9,GSYO,10,3,3,4,10,12,13,1,,RSSSF (stlucia00),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2000,5,VSADC,10,6,3,1,17,6,23,2,,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2000,6,DCYO,10,4,3,3,15,12,18,3,,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2000,7,Lancers,10,5,1,4,22,15,17,1,,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2000,8,Orion (Santa Lúcia),10,5,1,4,12,7,17,1,,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2000,9,GSYO,10,3,3,4,10,12,13,1,,RSSSF (stlucia00),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
 2000,10,Challengers,10,2,0,8,15,28,6,0,,RSSSF (stlucia00),
 2000,11,Pioneers FC,10,2,0,8,7,21,6,0,,RSSSF (stlucia00),
 2000,12,Fire Strikers,10,1,2,7,14,28,5,0,,RSSSF (stlucia00),
 2001,1,VSADC,,,,,,,,,campeao,lista de campeões da RSSSF (stluciachamp.html),
 2001,2,GSYO,,,,,,,,,vice,"RSSSF (o vice da final, na página da temporada)",
 2001,3,Lancers,,,,,,,,,,RSSSF (o mata-mata da página: a fase alcançada),
-2001,4,Orion,,,,,,,,,,RSSSF (o mata-mata da página: a fase alcançada),
+2001,4,Orion (Santa Lúcia),,,,,,,,,,RSSSF (o mata-mata da página: a fase alcançada),
 2001,5,Roots Alley Ballers,,,,,,,,,,RSSSF (o mata-mata da página: a fase alcançada),
 2002,1,VSADC,,,,,,,,,campeao,lista de campeões da RSSSF (stluciachamp.html),
 2003/04,1,Roots Alley Ballers,,,,,,,,,campeao,lista de campeões da RSSSF (stluciachamp.html),
 2004/05,1,Northern United (Santa Lúcia),,,,,,,,,campeao,lista de campeões da RSSSF (stluciachamp.html),
-2005/06,1,Canaries,13,9,2,2,26,12,30,1,campeao,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,2,Anse La Raye,11,6,2,3,24,12,21,1,vice,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,3,Big Players,12,9,1,2,33,15,29,1,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,4,VSADC,12,8,3,1,27,8,30,3,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2005/06,1,Canaries,13,9,2,2,26,12,30,1,campeao,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,2,Anse La Raye,11,6,2,3,24,12,21,1,vice,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,3,Big Players,12,9,1,2,33,15,29,1,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,4,VSADC,12,8,3,1,27,8,30,3,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
 2005/06,5,Rovers United,12,10,1,1,36,5,31,0,,RSSSF (stlucia05),
-2005/06,6,Northern United (Santa Lúcia),11,8,3,0,34,8,29,2,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,7,GSYO,13,9,1,3,29,16,29,1,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,8,Mabouya Valley,13,8,2,3,33,11,28,2,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,9,Laborie,13,6,4,3,13,9,25,3,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,10,Challengers,13,7,2,4,28,17,24,1,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,11,Roseau Valley,12,4,6,2,20,13,22,4,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2005/06,6,Northern United (Santa Lúcia),11,8,3,0,34,8,29,2,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,7,GSYO,13,9,1,3,29,16,29,1,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,8,Mabouya Valley,13,8,2,3,33,11,28,2,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,9,Laborie,13,6,4,3,13,9,25,3,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,10,Challengers,13,7,2,4,28,17,24,1,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,11,Roseau Valley,12,4,6,2,20,13,22,4,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
 2005/06,12,Pakis,13,7,0,6,31,20,21,0,,RSSSF (stlucia05),
-2005/06,13,NYAH,12,4,5,3,23,18,21,4,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,14,Vieux Fort South,13,5,3,5,15,18,21,3,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,15,Pioneers FC,12,4,4,4,19,16,20,4,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,16,Gros Islet,12,5,3,4,21,21,20,2,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,17,Lancers,12,5,2,5,18,20,19,2,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,18,Square United,13,3,6,4,15,21,19,4,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,19,Roots Alley Ballers,12,4,4,4,15,13,18,2,,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,20,Mon Repos,13,4,2,7,14,19,16,2,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,21,Faux a Chaux,12,2,3,7,13,27,12,3,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2005/06,22,Micoud,13,3,1,9,9,33,11,1,rebaixado,RSSSF (stlucia05),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2005/06,13,NYAH,12,4,5,3,23,18,21,4,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,14,Vieux Fort South,13,5,3,5,15,18,21,3,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,15,Pioneers FC,12,4,4,4,19,16,20,4,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,16,Gros Islet,12,5,3,4,21,21,20,2,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,17,Lancers,12,5,2,5,18,20,19,2,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,18,Square United,13,3,6,4,15,21,19,4,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,19,Roots Alley Ballers,12,4,4,4,15,13,18,2,,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,20,Mon Repos,13,4,2,7,14,19,16,2,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,21,Faux a Chaux,12,2,3,7,13,27,12,3,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
+2005/06,22,Micoud,13,3,1,9,9,33,11,1,rebaixado,RSSSF (stlucia05),empate com gols vale 2 pontos e 0-0 vale 1 (o ajuste é a diferença para 3-1-0)
 2005/06,23,South Castries,12,3,0,9,17,34,9,0,rebaixado,RSSSF (stlucia05),
 2005/06,24,FC Platinum (Babonneau),12,2,0,10,10,30,6,0,rebaixado,RSSSF (stlucia05),
 2005/06,25,Vieux Fort North,13,1,0,12,4,36,3,0,rebaixado,RSSSF (stlucia05),
@@ -74,6 +74,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,2,Big Players,,,,,,,,,vice,"RSSSF (o vice da final, na página da temporada)",
 2010,3,VSADC,,,,,,,,,,RSSSF (o mata-mata da página: a fase alcançada),
 2010,4,Pakis,,,,,,,,,,RSSSF (o mata-mata da página: a fase alcançada),
+2010,5,Rovers United,7,2,3,2,9,9,9,,,"RSSSF (stlucia2011, linha 86, tabela parcial)","eliminado na 1ª fase; ordem e números da tabela de 23/08/2010, com 6 das 14 rodadas (tabela parcial; D-02, D-134)"
+2010,6,Challengers,4,2,1,1,3,3,7,,,"RSSSF (stlucia2011, linha 86, tabela parcial)","eliminado na 1ª fase; ordem e números da tabela de 23/08/2010, com 6 das 14 rodadas (tabela parcial; D-02, D-134)"
+2010,7,Roots Alley Ballers,6,1,0,5,8,15,3,,rebaixado,"RSSSF (stlucia2011, linha 86, tabela parcial)","eliminado na 1ª fase; ordem e números da tabela de 23/08/2010, com 6 das 14 rodadas (tabela parcial; D-02, D-134)"
+2010,8,GSYO,4,0,1,3,4,6,1,,rebaixado,"RSSSF (stlucia2011, linha 86, tabela parcial)","eliminado na 1ª fase; ordem e números da tabela de 23/08/2010, com 6 das 14 rodadas (tabela parcial; D-02, D-134)"
 2011,1,VSADC,13,9,1,3,,,28,0,campeao,RSSSF (stlucia2012),
 2011,2,Northern United (Santa Lúcia),13,7,3,3,,,24,0,vice,RSSSF (stlucia2012),
 2012,1,VSADC,,,,,,,,,campeao,lista de campeões da RSSSF (stluciachamp.html),
@@ -98,11 +102,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016,3,Northern United (Santa Lúcia),7,4,2,1,,,14,0,,RSSSF (stlucia2016),
 2017,1,Northern United (Santa Lúcia),,,,,,,,,campeao,"RSSSF (stlucia2017, tabela parcial)",
 2017,2,Platinum FC,,,,,,,,,vice,"RSSSF (stlucia2017, tabela parcial)",
-2017,3,Ti Rocher,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)",
-2017,4,VSADC,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)",
+2017,3,Ti Rocher,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)","3º lugar dividido com o VSADC (a página dá os dois sem número, logo abaixo do 2º)"
+2017,3,VSADC,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)","3º lugar dividido com o Ti Rocher (a página dá os dois sem número, logo abaixo do 2º)"
 2017,5,Big Players,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)",
 2017,6,Roseau Valley Juniors,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)",
-2017,7,Young Roots,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)",
+2017,7,Young Roots,,,,,,,,,,"RSSSF (stlucia2017, tabela parcial)","abaixo da linha de corte da página e fora da edição de 2018 (os 8 da stlucia2018), mas a página não diz ""Relegated"": sem a marca de rebaixado (LCA1-013)"
 2018,1,Platinum FC,7,4,3,0,18,3,15,0,campeao,RSSSF (stlucia2018),
 2018,2,VSADC,7,4,3,0,13,9,15,0,vice,RSSSF (stlucia2018),
 2018,3,Ti Rocher,7,2,4,1,15,11,10,0,,RSSSF (stlucia2018),

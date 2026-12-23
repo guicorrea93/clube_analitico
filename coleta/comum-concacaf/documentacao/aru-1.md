@@ -42,7 +42,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 25.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
 - **Edições sem tabela para conferir** (64): 1930/31, 1933/34, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1948, 1949, 1951, 1952/53, 1953/54, 1955/56, 1956, 1957, 1958, 1959, 1960, 1961, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1970/71, 1971/72, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004/05, 2011/12, 2019/20.
-- **Edições com menos jogos que o esperado:** 2010/11 (105 de 104), 2022/23 (83 de 82).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2010/11 (105 de 104), 2022/23 (83 de 82).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -51,13 +52,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1930s | 5 | 42 | 88% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 10 | 23 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 10 | 23 | 91% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 36 | 97% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 56 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 23 | 100% | 0% | 52% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 84 | 100% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 96 | 52% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 798 | 87% | 0% | 90% | 0% | 0% | 0% | 23% | 0.0 |
+| 1990s | 10 | 96 | 43% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 798 | 86% | 0% | 90% | 0% | 0% | 0% | 23% | 0.0 |
 | 2010s | 10 | 890 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 433 | 100% | 0% | 99% | 0% | 0% | 0% | 10% | 0.0 |
 

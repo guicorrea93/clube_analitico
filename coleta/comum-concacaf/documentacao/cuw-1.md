@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 21.
 - **Edições com alguma tabela divergente** (6; motivo no relatório, na edição): 1966/67, 1969/70, 2003/04, 2004/05, 2006/07, 2009/10.
 - **Edições sem tabela para conferir** (69): 1921, 1921/22, 1923/24, 1924/25, 1925/26, 1926/27, 1928, 1929, 1930, 1931, 1932, 1934/35, 1935/36, 1936/37, 1937/38, 1938, 1939, 1940, 1940-42, 1942/43, 1943/44, 1944-46, 1946, 1947, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1955/56, 1956, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1964/65, 1967/68, 1968/69, 1971/72, 1973, 1974/75, 1976, 1976/77, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990/91, 1991, 1992, 1993, 1994, 1995/96, 1996, 1997, 1998/99, 2000, 2012, 2023/24.
-- **Edições com menos jogos que o esperado:** 1963/64 (59 de 57), 1965/66 (57 de 56), 1966/67 (57 de 56), 1969/70 (69 de 68), 2001/02 (113 de 203), 2002/03 (111 de 201), 2005/06 (92 de 182), 2006/07 (110 de 199), 2007/08 (97 de 187), 2009 (154 de 153), 2009/10 (132 de 131).
+- **Edições com menos jogos que o esperado:** 2001/02 (113 de 203), 2002/03 (111 de 201), 2005/06 (92 de 182), 2006/07 (110 de 199), 2007/08 (97 de 187).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 1963/64 (59 de 57), 1965/66 (57 de 56), 1966/67 (57 de 56), 1969/70 (69 de 68), 2009 (154 de 153), 2009/10 (132 de 131).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -61,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 8 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1071 | 96% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 10 | 1071 | 95% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 10 | 1010 | 100% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 4 | 407 | 100% | 0% | 99% | 0% | 0% | 0% | 22% | 0.0 |
 
@@ -389,7 +390,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023/24 | — | — |
 | 2025/26 | Inter Willemstad | Scherpenheuvel |
 
-**Rebaixados marcados na classificação:** 35 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Vesta (5), Sithoc (3), Centro Dominguito (3), Jong Colombia (3), Centro Deportivo Mahuma (2).
+**Rebaixados marcados na classificação:** 36 em 34 edições (só onde a tabela publicada marca a queda); quem mais caiu: Vesta (5), Sithoc (3), Centro Dominguito (3), Hubentut Fortuna (3), Jong Colombia (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

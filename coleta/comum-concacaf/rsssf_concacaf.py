@@ -221,6 +221,10 @@ _RODADA = re.compile(r"^\s*(?:(?:Round|Fecha|Matchday|Jornada|Rodada|Date)\s*(?P
 _DATA = re.compile(r"(?P<d1>\d{1,2})\s*(?:de\s+)?(?P<m1>[A-Za-z]{3,5})\.?(?:\s+(?P<a1>\d{4}))?|(?P<m2>[A-Za-z]{3,5})\.?\s*(?P<d2>\d{1,2})(?:\s*,\s*(?P<a2>\d{4}))?|(?P<d3>\d{1,2})[/.](?P<m3>\d{1,2})(?:[/.](?P<a3>\d{2,4}))?")
 
 
+# o que vem depois do dia num intervalo de datas: "-30", ",28", " & 9", " and 9" (não um horário, "Apr 5, 15:00")
+_INTERVALO = re.compile(r"^\s*(?:[-–]|,|&|and\b)\s*\d{1,2}(?![\d:.])", re.I)
+
+
 def _mes(s: str) -> int | None:
     s = s.lower().rstrip(".")
     return MESES.get(s) or MESES.get(s[:3]) if s[:3] in MESES or s in MESES else None
@@ -232,6 +236,8 @@ def achar_data(s: str) -> tuple[int, int, int | None] | None:
     for m in _DATA.finditer(s):
         if s[m.end():].lstrip().startswith("?"):
             return None
+        if _INTERVALO.match(s[m.end():]) and ((m.group("m1") and _mes(m.group("m1"))) or (m.group("m2") and _mes(m.group("m2")))):
+            return None   # intervalo ("[Nov 26-30]", "[Nov 27,28]", "[Jan 8 & 9]"): o dia de cada jogo não se sabe (ATG1-013)
         if m.group("m1") and _mes(m.group("m1")):
             return _mes(m.group("m1")), int(m.group("d1")), int(m.group("a1")) if m.group("a1") else None
         if m.group("m2") and _mes(m.group("m2")):
@@ -260,6 +266,11 @@ def _linha_de_data(l: str) -> bool:
     return not resto.strip()
 
 
+def _com_mes(m) -> bool:
+    """O começo de data achado por _DATA_INICIO tem um mês de verdade ("Nov 26", não "awarded 0" de "awarded 0-3")."""
+    return bool(m) and any(_mes(w) for w in re.findall(r"[A-Za-z]{3,9}", m.group(1)))
+
+
 _DATA_INICIO = re.compile(r"^\s*((?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?)(?:\s*,?\s*\d{4}\b)?)")
 
 
@@ -268,8 +279,8 @@ def data_do_titulo(s: str) -> tuple[int, int, int | None] | None:
     "Final [Nov 21, BMO Field]", "Moved Matches [Jun 16]", "[Oct 25, Stadion Ergilio Hato, Willemstad]")."""
     for c in re.findall(r"\[([^\]]*)\]?", s):
         m = _DATA_INICIO.match(c)
-        if m and c[m.end():].lstrip().startswith("?"):
-            return None   # "[Apr 2?]": data incerta (RC5-059)
+        if m and (c[m.end():].lstrip().startswith("?") or (_INTERVALO.match(c[m.end():]) and _com_mes(m))):
+            return None   # "[Apr 2?]": data incerta (RC5-059); "[Nov 26-30]": intervalo (ATG1-013)
         if m and _linha_de_data(m.group(1)):
             return achar_data(m.group(1))
         # data depois do lugar ("[Estadio Cuscatlán (San Salvador), Jun 22]", "[San Salvador, May 8]", "[one match, Jul 20]";
@@ -280,10 +291,31 @@ def data_do_titulo(s: str) -> tuple[int, int, int | None] | None:
     return None
 
 
+def intervalo(s: str) -> tuple[int, int, int, int] | None:
+    """(mês, dia, mês, dia) do primeiro intervalo de datas em s ou nos colchetes dele: "[Nov 26-30]", "Round 11 [Nov 26-30]",
+    "[Nov 27,28]", "[Jan 31, Feb 1]" não (só o mesmo mês ou o dia seguinte que vira o mês, "[Jan 31-2]") (ATG1-013)."""
+    for m in _DATA_INTERVALO.finditer(s):
+        if not _com_mes(m):
+            continue
+        md = achar_data(m.group(1))
+        if not md:
+            continue
+        d2 = int(m.group(2))
+        mes2 = md[0] if d2 >= md[1] else md[0] % 12 + 1
+        return md[0], md[1], mes2, d2
+    return None
+
+
+# "Nov 26-30", "Aug 16-19" (também "[?, Aug 16-19]"), "Oct 2,3", "Jan 8 & 9"
+_DATA_INTERVALO = re.compile(r"(?<![A-Za-z])((?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?))\s*(?:[-–]|,|&|and\b)\s*(\d{1,2})(?![\d:.])", re.I)
+# linha que é só um intervalo de datas, entre colchetes ou parênteses: "(Oct 2,3)", "[Nov 27,28]"
+_SO_INTERVALO = re.compile(r"^[\[(]?\s*[A-Za-z]{3,9}\.?\s+\d{1,2}\s*(?:[-–]|,|&|and\b)\s*\d{1,2}\s*[\])]?\s*:?\s*$", re.I)
+
+
 def data_incerta(s: str) -> bool:
     """Colchete com data com interrogação ("Round 18 [Apr 2?]") ou sem data conhecida ("[dates?; inferred]", "[date unknown]"):
     a data da linha não vale (RC5-059, RC5-069)."""
-    return any(((m := _DATA_INICIO.match(c)) and c[m.end():].lstrip().startswith("?")) or
+    return any(((m := _DATA_INICIO.match(c)) and (c[m.end():].lstrip().startswith("?") or (_INTERVALO.match(c[m.end():]) and _com_mes(m)))) or
                re.match(r"^\s*dates?\s*(\?|unknown)", c, re.I) for c in re.findall(r"\[([^\]]*)\]?", s))
 
 
@@ -521,6 +553,16 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             return None   # dia que não existe ("Apr 31")
 
     pular: set[int] = set()   # linhas de continuação dos autores, já juntadas à linha de cima
+    iv_txt = ""   # intervalo de datas do título em vigor ("Round 11 [Nov 26-30]"): vai para a nota dos jogos sem data
+
+    def texto_intervalo(iv) -> str:
+        a, b = fixa_data((iv[0], iv[1], None)), fixa_data((iv[2], iv[3], None))
+        if not a or not b:
+            return ""
+        if b < a:   # dezembro-janeiro numa temporada de um ano só
+            return ""
+        f = lambda x: f"{x[8:10]}/{x[5:7]}/{x[:4]}"
+        return f"data entre {f(a)} e {f(b)} (a página dá só o intervalo)"
     for i, l in enumerate(linhas):
         if i in pular:
             continue
@@ -564,7 +606,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                         if nome_fase in _MATA_MATA and not _jogo(l):
                             # mata-mata: não herda a rodada nem a data da fase de liga (HON1-001); a data vem do título
                             # ("First Leg [Dec 14]") ou das linhas de baixo
-                            rodada, data = None, None
+                            rodada, data, iv_txt = None, None, ""
                     fase = nome_fase
                     break
         mg = _GRUPO.match(s)
@@ -585,11 +627,16 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 fase = ""
             md = achar_data(resto)
             data = fixa_data(md) if md else None
+            iv_txt = texto_intervalo(iv) if not md and (iv := intervalo(resto)) else ""
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
+            continue
+        if _SO_INTERVALO.match(s) and (iv := intervalo(s)):
+            data, iv_txt = None, texto_intervalo(iv)
             continue
         if _linha_de_data(s):
             md = achar_data(s)
             data = fixa_data(md) if md else data
+            iv_txt = "" if md else iv_txt
             continue
         j = _jogo(l)
         if j:
@@ -600,8 +647,34 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 # data do jogo no fim da linha ("Olimpia  2-2 Independiente  [Aug 27]": adiado): vale só para ele
                 d = fixa_data(md)
                 j["nota"] = re.sub(r"^\s*" + re.escape(_DATA_INICIO.match(j["nota"]).group(1)) + r"\s*[,;]?\s*", "", j["nota"])
+            if d is None and not j["data"]:
+                # sem data, com intervalo: o do próprio jogo ("[Nov 26-30]" ao lado) ou o do título em vigor (ATG1-013)
+                ivj = intervalo(f"[{j['nota']}]") if j["nota"] else None
+                txt = texto_intervalo(ivj) if ivj else iv_txt
+                # (a nota que é só a marca "bt"/"lt" do leitor da liga fica sozinha: os importar.py a testam com
+                # x.nota in ("bt", "lt"); achado da lca-1)
+                if txt and j["nota"].strip() not in ("bt", "lt"):
+                    j["nota"] = (j["nota"] + "; " + txt if j["nota"] else txt).strip("; ")
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s)
+            if s.rfind("[") > s.rfind("]"):
+                # nota que continua nas linhas de baixo sem abrir outro colchete ("Uitvlugt awd Pele [abandoned at 0-2 ..." +
+                # "players refusing to play with a new ball;" + "awarded to Pele]"): junta até a linha que fecha o colchete,
+                # no máximo 4 (GUY1-003, GUY1-004)
+                extra = []
+                for k in range(i + 1, min(i + 5, len(linhas))):
+                    t = linhas[k].strip()
+                    # (só linha recuada, como a nota de cima; texto no começo da linha é outra coluna ou outro jogo)
+                    if not t or t.startswith("[") or _jogo(linhas[k]) or linha_tabela(linhas[k]) or \
+                            len(linhas[k]) - len(linhas[k].lstrip()) < 8:
+                        extra = []
+                        break
+                    extra.append(t)
+                    if "]" in t:
+                        break
+                if extra and "]" in extra[-1]:
+                    ult_jogo.nota = (ult_jogo.nota + " " + " ".join(extra).split("]")[0]).strip()
+                    pular.update(range(i + 1, i + 1 + len(extra)))
             jogos.append(ult_jogo)
             ult_l = i
             continue
@@ -609,11 +682,14 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         # "[Oct 25, Stadion Ergilio Hato]") muda a data dos jogos de baixo (HON1-001, USA1-006, CUW1-004)
         if len(s) < 100 and (md := data_do_titulo(s)):
             data = fixa_data(md)
-        elif len(s) < 100 and data_incerta(s):
+            iv_txt = ""
+        elif len(s) < 100 and (data_incerta(s) or intervalo(s)):
             data = None
+            iv_txt = texto_intervalo(iv) if (iv := intervalo(s)) else ""
         elif fase in _MATA_MATA and re.match(r"^((First|Second|Third|1st|2nd|3rd)\.?\s+legs?|(Second |Third )?replay)\b", s, re.I):
             # "Second Leg" sem data no mata-mata: o jogo não herda a data da ida (GUA1-005)
             data = None
+            iv_txt = ""
         if len(s) < 100 and not s.startswith("."):
             secao = s
             if re.search(r"(round|fecha|jornada)\b", s, re.I) is None:
@@ -629,8 +705,8 @@ def _continuados(jogos: list[Jogo]) -> None:
     """Jogo suspenso e continuado depois aparece duas vezes na página: fica a linha da continuação (placar final),
     com a nota da suspensão; a primeira vira "duplicado" e sai."""
     for i, j in enumerate(jogos):
-        if not re.search(r"suspend|interrupt|abandon", j.nota, re.I) or j.gm_of is not None:
-            continue
+        if not re.search(r"suspend|interrupt|abandon", j.nota, re.I) or j.gm_of is not None or j.especial in ("wo_m", "wo_v"):
+            continue   # (abandonado e dado a um lado, "awarded to Pele": não é jogo repetido, GUY1-003)
         continuado = re.search(r"continu|resum|complet|finished on|played on", j.nota, re.I)
         for k in jogos[i + 1:i + 400]:
             if k.mandante == j.mandante and k.visitante == j.visitante and k.especial != "duplicado":
@@ -665,6 +741,19 @@ def oficial(j: Jogo) -> None:
         if not j.especial:
             j.especial = "awd"
         return
+    # "awarded to Pele" sem placar (a decisão na última linha da nota, GUY1-003): W.O. para o clube citado; "awarded loss to
+    # both" não é W.O. de ninguém
+    # (só em jogo sem placar, "Uitvlugt awd Pele": com placar em campo, "Pumas 3-3 León [match awarded to León]", fica
+    # para a liga; e sem negação: "awarded to Franciscain revoked", "no points awarded", "temporarily", "originally")
+    m = re.search(r"\bawarded\s+(?:the\s+(?:match|game|points)\s+)?to\s+([A-Z][\w'.() -]{1,40}?)\s*(?:[;,.\]]|due\b|because\b|$)", j.nota)
+    if m and j.gm is None and not re.search(r"\bboth\b", m.group(1), re.I) and \
+            not re.search(r"revok|overturn|annul|cancel|replay|appeal|\bno\s+points|\bnot\b|temporar|original|initial|\bfirst\b", j.nota, re.I):
+        quem = chave(m.group(1)).split()
+        casa = bool(quem) and any(w in chave(j.mandante).split() for w in quem)
+        fora = bool(quem) and any(w in chave(j.visitante).split() for w in quem)
+        if casa != fora:
+            j.especial = "wo_m" if casa else "wo_v"
+            return
     for rx, perdeu in ((r"([A-Z][\w'.() -]{2,40}?)\s+lost the points", True), (r"([A-Z][\w'.() -]{2,40}?)\s+won (?:the )?points", False)):
         m = re.search(rx, j.nota)
         if m:

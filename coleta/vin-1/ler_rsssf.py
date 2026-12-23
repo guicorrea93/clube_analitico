@@ -111,7 +111,8 @@ def linhas(pagina: str) -> tuple[str, ...]:
         ls = [re.sub(r"\bSystem 3\b", "System Three", l) for l in ls]
     # "América  bt  Diriangén" (1988), "Jalapa  bt  Matagalpa  [score unknown]" (1998/99): só quem venceu, sem placar
     # (como no sur-1): vira "w-l"/"l-w" com a nota "[bt]"/"[lt]". Com a nota de W.O. ("[forfeit]", "[Estelí dns]",
-    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") ficam de fora
+    # "[forfeit; Matagalpa did not show]") fica a nota: é W.O. Os empates sem placar ("drw") viram "0-0" com a nota "[drw]",
+    # e ler() troca por empate sem placar conhecido (resultado especial "emp", como na civ-1; VIN1-008)
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if not m:
@@ -122,6 +123,14 @@ def linhas(pagina: str) -> tuple[str, ...]:
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
         return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
     ls = [_so_vencedor(l) for l in ls]
+
+    def _empate(l):
+        m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+drw\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
+        if not m or rsssf_concacaf.linha_tabela(l):
+            return l
+        nota = (m.group(3) or "").strip().strip("[]").strip()
+        return f"{m.group(1)}  0-0  {m.group(2)}  [drw{'; ' + nota if nota else ''}]"
+    ls = [_empate(l) for l in ls]
     # Cuba 1999/00 a 2002/03: empates decididos nos pênaltis, a tabela dá "vencidos/perdidos" nos pênaltis ("11  1/ 1  1"): a
     # coluna de empates vira a soma (a pontuação vai em edicoes.pontos_fora)
     # Santa Lúcia 2000, 2003/04 e 2005/06: o empate com gols vale 2 pontos e o 0-0 vale 1, e a tabela dá "empates com gols/0-0"
@@ -469,6 +478,9 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
             x.texto = f"{pagina}:{x.linha}"
             _vitoria_dada(x)
             _dado_a(x)
+            if re.match(r"^drw\b", x.nota or ""):   # "A drw B": empate sem placar conhecido (VIN1-008)
+                x.especial, x.gm, x.gv = "emp", None, None
+                x.nota = re.sub(r"^drw;?\s*", "", x.nota)
             if not x.fase and ult.get(x.linha, "").startswith("Desempate"):
                 x.fase = ult[x.linha]   # desempate com "Round 1", "Round 2": o leitor comum volta à fase de liga a cada rodada
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
@@ -542,8 +554,9 @@ def campeoes() -> dict[str, str]:
 
 
 # vice que a lista não dá e a página da temporada dá (edição com parte dos jogos, sem tabela)
-VICES_PAGINA: dict[str, str] = {"1998/99": "Nemwil Hope International", "2003/04": "System 3"}
-# (1998/99: o 2º do "Final Ranking" e o perdedor da final, stvin98; 2003/04: "2.System 3 FC" no "Total Record", stvin03)
+VICES_PAGINA: dict[str, str] = {"1998/99": "Nemwil Hope International", "2003/04": "Nemwil Hope International"}
+# (1998/99: o 2º do "Final Ranking" e o perdedor da final, stvin98; 2003/04: o perdedor da final de 30/04/2004 da Guinness
+# National Club Championship, Searchlight de 07/05/2004, D-143)
 
 
 def vices() -> dict[str, str]:

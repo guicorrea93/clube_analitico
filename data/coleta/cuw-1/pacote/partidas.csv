@@ -34,11 +34,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1922-23-0025,1922/23,Fase única,,,,,Jong Holland,Volharding de Willemstad,2,1,,,,,,,RSSSF,rsssf:nedant23:78,,
 1922-23-0026,1922/23,Fase única,,,,,Asiento,Progreso de Willemstad,1,1,,,,,,,RSSSF,rsssf:nedant23:79,,
 1922-23-0027,1922/23,Fase única,,,1923-04-15,,Asiento,Jong Holland,0,4,,,,,,,RSSSF,rsssf:nedant23:81,,
-1922-23-0028,1922/23,Fase única,,,,,Asiento,Leonidas,0,4,,,,,,,RSSSF,rsssf:nedant23:83,,
-1922-23-0029,1922/23,Fase única,,,,,Progreso de Willemstad,Sparta,0,1,,,,,,,RSSSF,rsssf:nedant23:84,,
-1922-23-0030,1922/23,Fase única,,,,,Leonidas,Volharding de Willemstad,0,2,,,,,,,RSSSF,rsssf:nedant23:85,,
-1922-23-0031,1922/23,Fase única,,,,,Asiento,Volharding de Willemstad,0,5,,,,,,,RSSSF,rsssf:nedant23:87,,
-1922-23-0032,1922/23,Fase única,,,,,Leonidas,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant23:88,,
+1922-23-0028,1922/23,Fase única,,,,,Asiento,Leonidas,0,4,,,,,,,RSSSF,rsssf:nedant23:83,,data entre 13/05/1923 e 27/05/1923 (a página dá só o intervalo)
+1922-23-0029,1922/23,Fase única,,,,,Progreso de Willemstad,Sparta,0,1,,,,,,,RSSSF,rsssf:nedant23:84,,data entre 13/05/1923 e 27/05/1923 (a página dá só o intervalo)
+1922-23-0030,1922/23,Fase única,,,,,Leonidas,Volharding de Willemstad,0,2,,,,,,,RSSSF,rsssf:nedant23:85,,data entre 13/05/1923 e 27/05/1923 (a página dá só o intervalo)
+1922-23-0031,1922/23,Fase única,,,,,Asiento,Volharding de Willemstad,0,5,,,,,,,RSSSF,rsssf:nedant23:87,,data entre 03/06/1923 e 10/06/1923 (a página dá só o intervalo)
+1922-23-0032,1922/23,Fase única,,,,,Leonidas,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant23:88,,data entre 03/06/1923 e 10/06/1923 (a página dá só o intervalo)
 1922-23-0033,1922/23,Fase única,,,1923-06-17,,Volharding de Willemstad,Sparta,1,2,,,,,,,RSSSF,rsssf:nedant23:90,,
 1925-26-0001,1925/26,Fase única,,,1925-08-23,,Sparta,Volharding de Willemstad,,,,,n/p,,,,RSSSF,rsssf:nedant26:26,reportedly the first match on Curaçao for which entrance money was asked for those who wanted to be seated: 25 cents,jogo anulado (1-1); annulled
 1925-26-0002,1925/26,Fase única,,,1925-08-30,,Paramaribo,D.F.C.,1,0,,,,,,,RSSSF,rsssf:nedant26:30,,
@@ -217,7 +217,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0054,1963/64,Primeira fase,,,1964-02-28,,Sithoc,Centro Deportivo Mahuma,0,2,,,,,,,RSSSF,rsssf:nedant64:151,,
 1963-64-0055,1963/64,Primeira fase,,,1964-03-02,,S.U.B.T.,Veendam de Willemstad,2,2,,,,,,,RSSSF,rsssf:nedant64:153,,
 1963-64-0056,1963/64,Primeira fase,,,1964-03-09,,Scherpenheuvel,Veendam de Willemstad,5,2,,,,,,,RSSSF,rsssf:nedant64:155,,
-1963-64-0057,1963/64,Primeira fase,,,1963-07-07,,Veendam de Willemstad,Jong Colombia,,,,,n/p,,,,RSSSF,rsssf:nedant64:157,,"replay Nov 18, 1963; match was postponed on Jul 7; jogo repetido (o primeiro foi suspenso)"
+1963-64-0057,1963/64,Primeira fase,,,1963-07-07,,Veendam de Willemstad,Jong Colombia,,,,,n/p,,,,RSSSF,rsssf:nedant64:157,,"replay Nov 18, 1963; match was postponed on Jul 7 and eventually never played; jogo repetido (o primeiro foi suspenso)"
 1963-64-0058,1963/64,Desempate do 2º lugar,,,1964-03-18,,S.U.B.T.,Scherpenheuvel,3,1,,,,,,,RSSSF,rsssf:nedant64:174,,
 1963-64-0059,1963/64,Desempate do 2º lugar,,,1964-03-23,,S.U.B.T.,Scherpenheuvel,4,0,,,,,,,RSSSF,rsssf:nedant64:177,,
 1965-66-0001,1965/66,Fase única,,,1965-08-30,,Scherpenheuvel,Sithoc,5,2,,,,,,,RSSSF,rsssf:nedant66:67,,
@@ -417,10 +417,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0003,1997,Terceira fase,,,1997-11-01,,Undeba,Jong Holland,3,2,,,,,,,RSSSF,rsssf:nedant97:70,,
 1997-0004,1997,Terceira fase,,,1997-11-26,,Undeba,Jong Colombia,2,1,,,,,,,RSSSF,rsssf:nedant97:84,,
 1997-0005,1997,Terceira fase,,,1997-11-30,,Jong Colombia,Undeba,1,2,,,,,,,RSSSF,rsssf:nedant97:86,,
-2000-0001,2000,Fase única,,1,2000-05-03,,Jong Holland,Undeba,0,0,,,,,,,RSSSF,rsssf:nedant00:48,,
-2000-0002,2000,Fase única,,1,2000-05-03,,Sithoc,Victory Boys,1,2,,,,,,,RSSSF,rsssf:nedant00:49,,
-2000-0003,2000,Fase única,,1,2000-05-03,,Centro Barber,Hubentut Fortuna,1,1,,,,,,,RSSSF,rsssf:nedant00:50,,
-2000-0004,2000,Fase única,,1,2000-05-03,,S.U.B.T.,Santa Cruz de Curaçao,0,2,,,,,,,RSSSF,rsssf:nedant00:51,,
+2000-0001,2000,Fase única,,1,,,Jong Holland,Undeba,0,0,,,,,,,RSSSF,rsssf:nedant00:48,,data entre 03/05/2000 e 10/05/2000 (a página dá só o intervalo)
+2000-0002,2000,Fase única,,1,,,Sithoc,Victory Boys,1,2,,,,,,,RSSSF,rsssf:nedant00:49,,data entre 03/05/2000 e 10/05/2000 (a página dá só o intervalo)
+2000-0003,2000,Fase única,,1,,,Centro Barber,Hubentut Fortuna,1,1,,,,,,,RSSSF,rsssf:nedant00:50,,data entre 03/05/2000 e 10/05/2000 (a página dá só o intervalo)
+2000-0004,2000,Fase única,,1,,,S.U.B.T.,Santa Cruz de Curaçao,0,2,,,,,,,RSSSF,rsssf:nedant00:51,,data entre 03/05/2000 e 10/05/2000 (a página dá só o intervalo)
 2000-0005,2000,Fase única,,2,2000-05-14,,Centro Barber,Victory Boys,2,1,,,,,,,RSSSF,rsssf:nedant00:57,,
 2000-0006,2000,Fase única,,2,2000-05-14,,Sithoc,Undeba,1,0,,,,,,,RSSSF,rsssf:nedant00:58,,
 2000-0007,2000,Fase única,,3,2000-05-21,,Victory Boys,S.U.B.T.,2,0,,,,,,,RSSSF,rsssf:nedant00:64,,
@@ -2375,7 +2375,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0099,2018/19,Segunda fase,,3,2019-05-26,,Centro Dominguito,Jong Holland,0,1,,,,,,,RSSSF,rsssf:curacao2019:294,,
 2018-19-0100,2018/19,Segunda fase,,4,2019-07-05,,Centro Dominguito,Vesta,1,3,,,,,,,RSSSF,rsssf:curacao2019:298,,
 2018-19-0101,2018/19,Segunda fase,,4,2019-07-06,,Undeba,Centro Barber,1,3,,,,,,,RSSSF,rsssf:curacao2019:300,,
-2018-19-0102,2018/19,Segunda fase,,4,2019-07-08,,Jong Holland,Scherpenheuvel,0,0,,,awd,,,,RSSSF,rsssf:curacao2019:302,,decidido fora de campo; awarded 0-0; not played due to a conflict
+2018-19-0102,2018/19,Segunda fase,,4,2019-07-08,,Jong Holland,Scherpenheuvel,0,0,,,awd,,,,RSSSF,rsssf:curacao2019:302,,decidido fora de campo; awarded 0-0; not played due to a conflict between referees and FFK
 2018-19-0103,2018/19,Segunda fase,,5,2019-07-10,,Vesta,Undeba,3,1,,,,,,,RSSSF,rsssf:curacao2019:306,,
 2018-19-0104,2018/19,Segunda fase,,5,2019-07-11,,Centro Barber,Jong Holland,1,0,,,,,,,RSSSF,rsssf:curacao2019:308,,
 2018-19-0105,2018/19,Segunda fase,,5,2019-07-12,,Scherpenheuvel,Centro Dominguito,1,0,,,,,,,RSSSF,rsssf:curacao2019:310,,

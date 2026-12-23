@@ -41,3 +41,13 @@ EXPLICACOES: dict[str, list[str]] = {
     "2006/07": [_SEM_PLACAR],
     "2009/10": ["Sithoc: um gol a mais nos jogos da página do que na tabela da fase final"],
 }
+
+
+# Rebaixado que a página da temporada não marca (reconferência de 15/12, RC5-055): temporada -> (nome, fonte)
+REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
+    # nedant02 l.59: Hubentut Fortuna 10º "Relegation Playoff" (a página não traz a repescagem); nedant03 l.493 "Hubentut
+    # Fortuna won the 2nd level and qualified for the promotion playoff" e l.500 "Jong Holland remain at 1st level, Hubentut
+    # Fortuna at 2nd level": jogou a 2ª divisão em 2002/03 (na 1ª entrou o Inter Willemstad)
+    "2001/02": ("Hubentut Fortuna", "jogou a 2ª divisão em 2002/03 (RSSSF nedant03: \"Hubentut Fortuna won the 2nd level\"; "
+                                    "\"Hubentut Fortuna at 2nd level\")"),
+}

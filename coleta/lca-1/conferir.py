@@ -15,7 +15,7 @@ sys.path.insert(0, str(AQUI))
 from clubes_lca import clube  # noqa: E402
 from edicoes import EDICOES, Edicao  # noqa: E402
 from edicoes import PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, TABELAS_FORA  # noqa: E402
+from explicacoes import CORRIGE, GRUPO_DO_JOGO, TABELAS_FORA  # noqa: E402
 from ler_rsssf import ler  # noqa: E402
 from ler_rsssf import linhas as linhas_pag  # noqa: E402
 import re  # noqa: E402
@@ -81,11 +81,14 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of", "data")})
+            if "data" in c:   # dia do jogo de outra fonte (a página dá só o intervalo): sai a nota do intervalo
+                jg["j"].data = c["data"]
+                jg["j"].nota = re.sub(r"(^|;\s*)data entre [^;]*?\(a página dá só o intervalo\)", "", jg["j"].nota).strip("; ")
             if "gm_of" in c:   # placar dado fora de campo: vale na tabela; o de campo vai para a observação
                 jg["j"].gm_of, jg["j"].gv_of = c["gm_of"], c["gv_of"]
                 jg["gm"], jg["gv"] = c["gm_of"], c["gv_of"]
-            log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
+            log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data or 's/d'}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
     pares = Counter((jg["m"], jg["v"]) for jg in jogos)
@@ -131,7 +134,7 @@ def preparar(e: Edicao) -> dict:
                 jg["grupo"] = de(jg["m"])
         elif not eh_mata(f):
             for jg in js:
-                jg["grupo"] = ""
+                jg["grupo"] = GRUPO_DO_JOGO.get((e.temporada, jg["j"].texto), "")   # 2002: grupo sem tabela (LCA1-014)
     # tabelas finais do índice por década que pertencem a esta edição (os clubes e os jogos batem)
     if _HIST is None:
         _HIST = _hist()

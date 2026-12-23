@@ -326,6 +326,28 @@ def _dado_a(x: rsssf_concacaf.Jogo) -> None:
         x.especial = "wo_m" if casa else "wo_v"
 
 
+_SO_DATA = re.compile(r"^\s*\[[^\]]*\]\s*$")
+
+
+def _sem_rodada(ls: tuple[str, ...], ini: int, fim: int) -> set[int]:
+    """Linhas de jogo que não são de rodada conhecida (LCA1-010): os jogos de "Round ? [Sep 11]" e dos blocos de data que vêm
+    depois dele, até o próximo "Round N"; e os blocos de data depois de uma rodada com a data no título e sem jogo ("Round 2
+    [Oct 26]" vazio e depois "[date unknown]", "[Nov 13]": 2016). "Round 1" sem data e a data na linha de baixo é a rodada."""
+    saida, cur, viu_jogo, data_no_titulo = set(), True, True, False
+    for i in range(ini, min(fim, len(ls))):
+        s = ls[i].strip()
+        if m := re.match(r"^Round\s+(\d+|\?)", s, re.I):
+            cur, viu_jogo, data_no_titulo = m.group(1) != "?", False, "[" in s
+        elif _SO_DATA.match(s):
+            if cur and not viu_jogo and data_no_titulo:
+                cur = False
+        elif rsssf_concacaf._jogo(ls[i]):
+            viu_jogo = True
+            if not cur:
+                saida.add(i)
+    return saida
+
+
 def _fase(base: str, torneio: str) -> str:
     if not torneio:
         return base
@@ -460,7 +482,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
         tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES)
         if not e.torneios:   # a edição já é o torneio (ou não tem torneios): o título não vira fase
             tor = {}
+        sem_rod = _sem_rodada(ls, ini, fim)
         for x in j:
+            if x.linha in sem_rod:   # "Round ?" e bloco de data depois de rodada vazia: rodada não conhecida (LCA1-010)
+                x.rodada = None
             x.texto = f"{pagina}:{x.linha}"
             _vitoria_dada(x)
             _dado_a(x)

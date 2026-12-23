@@ -287,6 +287,21 @@ def _dado_a(x: rsssf_concacaf.Jogo) -> None:
         x.especial = "wo_m" if casa else "wo_v"
 
 
+def _nao_compareceu(x: rsssf_concacaf.Jogo) -> None:
+    """"Milerock  n/p  Santos  [Santos dns]" (2000/01): o jogo não houve porque um lado não compareceu; vira W.O. para o outro
+    (vitória sem gols, como a tabela conta; GUY1-004)."""
+    if x.especial != "n/p" or x.gm is not None or x.gm_of is not None:
+        return
+    m = re.search(r"([A-Za-zÀ-ÿ][\w .'/-]*?)\s+(?:dns|did not show)\b", x.nota, re.I)
+    if not m:
+        return
+    quem = [w for w in chave(m.group(1)).split() if len(w) > 2 and w not in ("club", "the")]
+    casa = any(w in chave(x.mandante).split() for w in quem)
+    fora = any(w in chave(x.visitante).split() for w in quem)
+    if casa != fora:   # quem não compareceu perde
+        x.especial = "wo_v" if casa else "wo_m"
+
+
 def _fase(base: str, torneio: str) -> str:
     if not torneio:
         return base
@@ -425,6 +440,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
             x.texto = f"{pagina}:{x.linha}"
             _vitoria_dada(x)
             _dado_a(x)
+            _nao_compareceu(x)
             if not x.fase and ult.get(x.linha, "").startswith("Desempate"):
                 x.fase = ult[x.linha]   # desempate com "Round 1", "Round 2": o leitor comum volta à fase de liga a cada rodada
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))

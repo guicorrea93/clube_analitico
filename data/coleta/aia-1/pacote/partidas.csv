@@ -1,15 +1,15 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 2004-0001,2004,Final,,,2004-12-05,,Spartans International,Cool Runnings,1,0,,,,,,,RSSSF,rsssf:anguilla04:13,,
 2005-06-0001,2005/06,Final,,,2006-04-09,,Roaring Lions,Attackers (Anguila),1,0,,,,,,,RSSSF,rsssf:anguilla05:31,,
-2006-07-0001,2006/07,Fase única,,8,2007-01-27,,Spartans International,Full Monty,7,0,,,,,,,RSSSF,rsssf:anguilla07:28,,
-2006-07-0002,2006/07,Fase única,,8,2007-01-27,,Attackers (Anguila),ALHCS Spartans,6,0,,,,,,,RSSSF,rsssf:anguilla07:29,,
-2006-07-0003,2006/07,Fase única,,8,2007-01-27,,Roaring Lions,Kicks United,0,5,,,,,,,RSSSF,rsssf:anguilla07:30,,
+2006-07-0001,2006/07,Fase única,,8,,,Spartans International,Full Monty,7,0,,,,,,,RSSSF,rsssf:anguilla07:28,,data entre 27/01/2007 e 28/01/2007 (a página dá só o intervalo)
+2006-07-0002,2006/07,Fase única,,8,,,Attackers (Anguila),ALHCS Spartans,6,0,,,,,,,RSSSF,rsssf:anguilla07:29,,data entre 27/01/2007 e 28/01/2007 (a página dá só o intervalo)
+2006-07-0003,2006/07,Fase única,,8,,,Roaring Lions,Kicks United,0,5,,,,,,,RSSSF,rsssf:anguilla07:30,,data entre 27/01/2007 e 28/01/2007 (a página dá só o intervalo)
 2006-07-0004,2006/07,Fase única,,9,2007-02-03,,Attackers (Anguila),Full Monty,18,1,,,,,,,RSSSF,rsssf:anguilla07:34,,
 2006-07-0005,2006/07,Fase única,,9,2007-02-04,,Roaring Lions,ALHCS Spartans,1,0,,,,,,,RSSSF,rsssf:anguilla07:36,,
 2006-07-0006,2006/07,Fase única,,9,2007-02-04,,Kicks United,Spartans International,0,1,,,,,,,RSSSF,rsssf:anguilla07:37,,
-2006-07-0007,2006/07,Fase única,,10,2007-02-10,,Spartans International,ALHCS Spartans,3,0,,,,,,,RSSSF,rsssf:anguilla07:40,,
-2006-07-0008,2006/07,Fase única,,10,2007-02-10,,Kicks United,Full Monty,1,0,,,,,,,RSSSF,rsssf:anguilla07:41,,
-2006-07-0009,2006/07,Fase única,,10,2007-02-10,,Roaring Lions,Attackers (Anguila),0,2,,,,,,,RSSSF,rsssf:anguilla07:42,,
+2006-07-0007,2006/07,Fase única,,10,,,Spartans International,ALHCS Spartans,3,0,,,,,,,RSSSF,rsssf:anguilla07:40,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
+2006-07-0008,2006/07,Fase única,,10,,,Kicks United,Full Monty,1,0,,,,,,,RSSSF,rsssf:anguilla07:41,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
+2006-07-0009,2006/07,Fase única,,10,,,Roaring Lions,Attackers (Anguila),0,2,,,,,,,RSSSF,rsssf:anguilla07:42,,data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)
 2006-07-0010,2006/07,Fase única,,11,2007-02-17,,Full Monty,ALHCS Spartans,2,4,,,,,,,RSSSF,rsssf:anguilla07:46,,
 2006-07-0011,2006/07,Fase única,,11,2007-02-17,,Attackers (Anguila),Kicks United,3,4,,,,,,,RSSSF,rsssf:anguilla07:47,,
 2007-08-0001,2007/08,Fase única,,,2007-10-27,,Doc's United,Spartans International,3,1,,,,,,,RSSSF,rsssf:anguilla08:15,,

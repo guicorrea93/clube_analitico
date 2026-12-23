@@ -76,7 +76,7 @@ Gerado por `python coleta/vgb-1/importar.py`. Pacote em `data/coleta/vgb-1/pacot
 - o Sugar Boys perdeu 6 pontos por abandonar a final da Terry Evans Cup (a tabela: "[-6]")
 - a semifinal Ball Stars 3-2 One Love foi dada ao One Love por 3-0: o Ball Stars usou quatro jogadores das Ilhas Virgens Americanas
 - decidido fora de campo — VG Ballstars St Lucian Stars (2012-12-08): awarded 3-0, Lucian Stars dns
-- decidido fora de campo — St Lucian Stars East End Eagles (2012-12-15): awarded 0-3, Lucian Stars dns
+- decidido fora de campo — St Lucian Stars East End Eagles (s/d): awarded 0-3, Lucian Stars dns; data entre 15/12/2012 e 16/12/2012 (a página dá só o intervalo)
 - decidido fora de campo — St Lucian Stars Islanders FC (2013-01-13): awarded 0-3, Lucian Stars dns
 - não jogado — Islanders FC St Lucian Stars (2013-01-23)
 - não jogado — Old Madrid St Lucian Stars (2013-01-27)

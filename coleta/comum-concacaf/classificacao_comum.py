@@ -34,14 +34,30 @@ _SEGUNDA = re.compile(r"^(second|segunda|2nd|tier 2|primera b|liga (nacional )?d
 _REL_LISTA = re.compile(r"^\s*(?:NB:\s*)?Relegated(?:\s*\([^)]*\))?(?:\s+(?:from\s+(?:the\s+)?first\s+level|to\s+(?:the\s+)?second\s+level|"
                         r"in\s+(?:the\s+)?play-?offs?|after\s+[^:]+))?\s*:\s*(?P<nomes>.+?)\s*\.?\s*$", re.I)
 _REL_PERDEU = re.compile(r"^\s*(?:NB:\s*)?(?P<nome>[^,;:]+?)\s+lost\b.*\b(?:were|was|are|is)\s+relegated\b", re.I)
-_REL_FRASE = re.compile(r"(?:^\s*|NB:\s*|[,;:]\s*)(?P<nome>[A-ZÁ-ÚÑ][^,;:()\[\]]*?)\s+(?:(?:are|were|is|was|also)\s+)?relegated\b"
+_REL_FRASE = re.compile(r"(?:^\s*|NB:\s*|[,;:]\s*)(?P<nome>[A-ZÁ-ÚÑ][^,;:()\[\]]*?)\s+(?:(?:are|were|is|was|also)\s+)?(?i:relegated)\b"
                         r"(?!\s+(?:to|from)\s+(?:the\s+)?(?:third|3rd|amateur|regional|\"?f[uú]tbol|second\s+level\s+to))")
 _TITULO_PLAYOFF_REB = re.compile(r"^(?:Promotion\s*/\s*)?Relegation\s+Play-?offs?\b", re.I)
+# frase de rebaixamento negada ou desfeita (reconferência de 15/12): "to be relegated but reprieved" (RC5-108), "were
+# readmitted to the first level" (RC5-109), "thereby escaping relegation" (RC5-110), "remained at the top level" (RC5-114),
+# "relegation annulled" (D-140)
+_REL_NEGADO = re.compile(r"\breprieved\b|\breadmitted\b|\bescap\w*\s+relegation|\bavoid\w*\s+relegation|\bsaved\s+from\s+relegation|"
+                         r"\bremain\w*\s+(?:at|in)\s+(?:the\s+)?(?:top|first)\b|\brelegation\s+(?:was\s+)?(?:annul|cancel|revok|overturn)\w*|"
+                         r"\bnot\s+(?:be\s+)?relegated\b|\bno\s+(?:team|club)s?\s+(?:was|were|will\s+be)\s+relegated", re.I)
+# título de outra temporada numa página de várias ("1990/91", "1991-92", "Season 1994/95"): o fim da última edição da
+# página (RC5-107: a elsalhist da slv-1)
+_TITULO_TEMPORADA = re.compile(r"^(?:Season\s+)?(?:19|20)\d{2}(?:\s*[/-]\s*(?:\d{2}|\d{4}))?(?:\s+(?:Season|Championship|"
+                               r"Apertura|Clausura|Ouverture|Cl[ôo]ture))?\s*:?\s*$", re.I)
 
 
 def _nomes_rebaixados(l: str) -> list[str]:
     """Nomes que a linha diz que caíram (ver as frases acima)."""
-    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", l).strip()
+    s = l.strip()
+    if _REL_NEGADO.search(s):
+        return []
+    if s.startswith("[") and s.count("[") == 1:   # a linha é toda uma nota ("[Bassa and Liberta relegated; ...]", ATG1-001)
+        s = s.strip("[] ")
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", s).strip()
+    s = re.sub(r"^(?:\d{1,2}|-)\s*\.\s*", "", s)   # linha de tabela sem números ("11.Toni's Store Jugglers Relegated", VIN1-002)
     if not re.search(r"\brelegated\b", s, re.I) or re.search(r"\b(third|3rd)\s+level|from\s+second\s+level", s, re.I):
         return []
     if m := _REL_LISTA.match(s):
@@ -126,8 +142,8 @@ def rebaixados_do_ano(linhas: list[dict], tabelas: list[dict], e=None, edicoes=N
             ultima = not any(t[0] == pag and (t[1] or 0) > ini for x in edicoes if x is not e for t in (x.trechos or x.tabelas))
             fim2 = fim
             if ultima:   # o resto da página até o título da 2ª divisão (tabela acumulada, repescagem, notas)
-                fim2 = next((q for q in range(fim, len(ls)) if ls[q].strip() and not re.search(r"\d", ls[q])
-                             and _SEGUNDA.match(ls[q].strip())), len(ls))
+                fim2 = next((q for q in range(fim, len(ls)) if ls[q].strip() and ((not re.search(r"\d", ls[q])
+                             and _SEGUNDA.match(ls[q].strip())) or _TITULO_TEMPORADA.match(ls[q].strip()))), len(ls))
             for l in ls[ini:fim2]:
                 r = rsssf_concacaf.linha_tabela(l)
                 if r and REBAIXADO.search(r["obs"] or ""):
@@ -292,7 +308,9 @@ def _vencedor(j: dict) -> str | None:
 
 
 def _sem_desempates(calc: dict, jogos: list[dict]) -> dict:
-    """calc menos os jogos das fases que começam por "Desempate" (a mesma conta do conferir.soma de cada liga)."""
+    """calc menos os jogos das fases que começam por "Desempate" (a mesma conta do conferir.soma de cada liga). Jogo de
+    mata-mata que a página chama de "Playoff" (o Arcahaie 1-2 Don Bosco que deu o título do Clôture 2018 do Haiti, RC5-113)
+    não é desempate: a liga dá a ele a fase do mata-mata (Final, Semifinal). Grupo do rebaixamento também não (RC5-111)."""
     out = {c: list(x) for c, x in calc.items()}
     for j in jogos:
         if not str(j.get("fase") or "").startswith("Desempate") or j.get("esp") in ("anulado", "n/p", "abd"):

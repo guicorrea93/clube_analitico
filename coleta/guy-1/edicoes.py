@@ -170,6 +170,10 @@ for _t, _a0, _a1, _lg, _pg, _rx, _dep, _kw in _TABELA:
     else:
         EDICOES.append(_da_pagina(_t, _a0, _a1, _pg, _ini, None, _nome(_t, _lg), **_kw))
 
+# 2009/10: o torneio é a "Guyana Football Federation Super League 2009" (RSSSF guyana2010; jogos de agosto a 29/11/2009; Stabroek
+# News 01/12/2009); o rótulo 2009/10 é o da lista de campeões (GUY1-011)
+next(x for x in EDICOES if x.temporada == "2009/10").nome_oficial = "GFF Super League 2009"
+
 # 2013/14: empate decidido nos pênaltis, e o vencedor ganha um ponto a mais (guyana2013: "draws followed by penalty shoot-outs
 # with winners obtaining extra point"; GDF 10 V, 1/2 E, 34 pontos = 30 + 2 + 2): a classificação é a tabela publicada
 next(x for x in EDICOES if x.temporada == "2013/14").pontos_fora = (

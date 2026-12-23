@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4012 (3999 com placar); **gols:** 9226; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 3 edições com artilheiro (18 linhas, com empates).
 - **Classificação final:** 87 edições; **tabelas publicadas guardadas para conferência:** 392 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** fb33efef.
 - **Observação da competição:** Campeonato de Guadalupe (Ligue Guadeloupéenne de Football) de 1937 a 2025/26: a Division d'Honneur e, de 2017/18 em diante, a Régional 1, uma edição por título da lista de campeões da RSSSF (86 títulos; 1945/46 e 1958/59 com o campeão desconhecido; 1938 não foi disputado). Até 1943 as ligas de Grande-Terre e de Basse-Terre e uma final; 1944/45 e 1945/46 em dois grupos e uma final; depois, liga única, com grupos e playoff de 2020/21 a 2022/23. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota. 1996/97 foi a liga conjunta das Antilhas, com a Martinica: o campeão de Guadalupe é o Etoile, o clube de Guadalupe mais bem colocado (3º). Até 1998/99 quase só o campeão; de 1999/00 em diante os jogos das páginas da RSSSF (2019/20, 2020/21, 2024/25 e 2025/26 só com a tabela). A Ligue des Antilles, as copas e as divisões de baixo ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -45,7 +45,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 18.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2003/04, 2006/07.
 - **Edições sem tabela para conferir** (68): 1937, 1939, 1940, 1941, 1942, 1943, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 2000/01, 2002/03, 2019/20, 2020/21, 2021/22, 2024/25, 2025/26.
-- **Edições com menos jogos que o esperado:** 2004/05 (183 de 182), 2007/08 (183 de 182), 2011/12 (183 de 182).
+- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2004/05 (183 de 182), 2007/08 (183 de 182), 2011/12 (183 de 182).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -517,7 +518,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 56 edições ficam só com o campeão (e o vice, quando a lista ou a página dá). 21 delas têm algumas posições que as páginas dão sem tabela: a página do Etoile de 1966/67 a 1980/81, os anos 1940 e 1950 e as notas da lista. 1945/46 e 1958/59 ficam com o campeão desconhecido. 6 edições têm só a tabela final: 1987/88 e 1988/89, só com jogos e pontos; 2019/20 e 2020/21, a tabela da parada; 2024/25 e 2025/26. Fonte que resolveria: a Ligue Guadeloupéenne de Football (liguefoot-guadeloupe.fff.fr) ou os jornais da época (France-Antilles).
 - Têm só parte dos jogos: 1944/45 (só a final), 1953/54 (só os jogos do Arsenal), 1996/97 (faltam as rodadas 1, 7 e 13 da liga conjunta), 2000/01, 2002/03 (greve; a tabela só tem o saldo de gols) e 2021/22 (só as tabelas dos grupos e o playoff). Não há autores dos gols, hora, estádio nem cartões. Os artilheiros vêm só das listas das páginas de 2002/03, 2003/04 e 2005/06.
 - Identidades presumidas ou separadas por falta de fonte (clubes_glp.py): US Rosienne = USR; US Gosier = AS Gosier; Siroco (Gosier, 2000/01) = Siroco (Abymes); Arsenal (Grand-Bois, 1999/00) = Arsenal (Petit-Bourg). O AJCS (Terre-de-Haut) fica separado do AJSS (Les Saintes), e o Sporting de 1987/88 do SC Baie-Mahault. Em 1996/97, os 6 clubes da Martinica entram com país MTQ e o nome da página. Os nomes entre glp-1 e mtq-1 ainda precisam ser acertados.
-- Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem só a Division d'Honneur 2026/27 (/edicao/division-d-honneur-2026-27/223631, que redireciona para a lista geral, sem clubes). Os escudos teriam de vir dos links /equipe/ da página do país (pais/guadalupe); o CS Moulien tem 2 ids, 265390 e 265391.
+- Ficam fora 1938 (não disputado), os campeões alternativos da Coupe D.O.M. (nota [*1]: Etoile em 1990 e 1992, Red Star em 1996), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97. A ESPN não cobre a liga. O ogol tem a liga: 81 temporadas baixadas para os escudos (data/cache/ogol-glp-1/; o endereço /edicao/division-d-honneur-2026-27/223631 às vezes devolve a lista geral: conferir o título), 25 clubes com nome no ogol; sem clube o "AS Moulienne" e o "USR Sainte-Rose"; o CS Moulien tem 2 ids no ogol, 265390 e 265391.
 
 ## 10. Arquivos e comandos
 
@@ -537,7 +538,7 @@ Código em `coleta/glp-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com outras fontes (copiado de coleta/hon-1/). Em Guadalupe não há 2ª fonte dos jogos: a ESPN não |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/glp-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/glp-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-glp-1/`.
 - Pacote: `data/coleta/glp-1/pacote/`; relatório: `docs/coleta/glp-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

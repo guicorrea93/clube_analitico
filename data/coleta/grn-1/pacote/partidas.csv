@@ -205,11 +205,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0077,2005,Fase única,,16,,,Springs,Hard Rock FC,0,0,,,,,,,RSSSF,rsssf:grenada05:184,,
 2005-0078,2005,Fase única,,16,,,Ball Dogs,St. John's Sports,7,1,,,,,,,RSSSF,rsssf:grenada05:185,,
 2005-0079,2005,Fase única,,16,,,Paradise FC,Hurricanes FC,1,2,,,,,,,RSSSF,rsssf:grenada05:186,,played later
-2005-0080,2005,Fase única,,17,2005-10-29,,Fontenoy United,Springs,0,0,,,,,,,RSSSF,rsssf:grenada05:189,,
-2005-0081,2005,Fase única,,17,2005-10-29,,Morne Jaloux,Hurricanes FC,0,2,,,,,,,RSSSF,rsssf:grenada05:190,,
-2005-0082,2005,Fase única,,17,2005-10-29,,Hard Rock FC,Paradise FC,0,2,,,,,,,RSSSF,rsssf:grenada05:191,,
-2005-0083,2005,Fase única,,17,2005-10-29,,GBSS,Ball Dogs,4,2,,,,,,,RSSSF,rsssf:grenada05:192,,
-2005-0084,2005,Fase única,,17,2005-10-29,,St. John's Sports,Queens Park Rangers,3,2,,,,,,,RSSSF,rsssf:grenada05:193,,
+2005-0080,2005,Fase única,,17,,,Fontenoy United,Springs,0,0,,,,,,,RSSSF,rsssf:grenada05:189,,data entre 29/10/2005 e 30/10/2005 (a página dá só o intervalo)
+2005-0081,2005,Fase única,,17,,,Morne Jaloux,Hurricanes FC,0,2,,,,,,,RSSSF,rsssf:grenada05:190,,data entre 29/10/2005 e 30/10/2005 (a página dá só o intervalo)
+2005-0082,2005,Fase única,,17,,,Hard Rock FC,Paradise FC,0,2,,,,,,,RSSSF,rsssf:grenada05:191,,data entre 29/10/2005 e 30/10/2005 (a página dá só o intervalo)
+2005-0083,2005,Fase única,,17,,,GBSS,Ball Dogs,4,2,,,,,,,RSSSF,rsssf:grenada05:192,,data entre 29/10/2005 e 30/10/2005 (a página dá só o intervalo)
+2005-0084,2005,Fase única,,17,,,St. John's Sports,Queens Park Rangers,3,2,,,,,,,RSSSF,rsssf:grenada05:193,,data entre 29/10/2005 e 30/10/2005 (a página dá só o intervalo)
 2005-0085,2005,Fase única,,18,,,Hurricanes FC,Ball Dogs,2,0,,,,,,,RSSSF,rsssf:grenada05:196,,
 2005-0086,2005,Fase única,,18,,,Paradise FC,Fontenoy United,0,1,,,,,,,RSSSF,rsssf:grenada05:197,,
 2005-0087,2005,Fase única,,18,,,Hard Rock FC,Morne Jaloux,3,2,,,,,,,RSSSF,rsssf:grenada05:198,,

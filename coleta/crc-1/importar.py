@@ -23,7 +23,7 @@ import outras_fontes  # noqa: E402
 from clubes_crc import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, VICES_OUTRAS_FONTES  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, NAO_REBAIXADOS, VICES_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -178,6 +178,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
+    if e.temporada in NAO_REBAIXADOS:   # rebaixamento desfeito pela página (RC5-109)
+        nome, motivo = NAO_REBAIXADOS[e.temporada]
+        r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
+        r["obs"] = classificacao_comum.REBAIXADO.sub("", r.get("obs") or "").strip()
+        r["nota"] = f"não rebaixado: {motivo}"
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)

@@ -184,3 +184,11 @@ for _t in lista_temporadas():
 
 # 1997/98 (GUA1-006): o "Championship Playoff" é um hexagonal em pontos corridos (10 rodadas), não a final
 next(x for x in EDICOES if x.temporada == "1997/98").fases = [(r"^Championship Playoff$", "Fase final")]
+
+# 1998/99 (RC5-111): o "Relegation Playoff" da linha 315 é o grupo do rebaixamento (10 rodadas, tabela acumulada de 32 jogos),
+# fase da liga e da soma; não começa por "Desempate" (que sai da soma). O "Relegation Playoffs:" da linha 391 (contra clubes
+# da 2ª divisão) segue como repescagem. O trecho para no título da copa ("Guatemala Cup [\"Aqua Cup\"] 1998/99", l.426): os
+# jogos dela não são da liga (a "Semifinal" Municipal 0-0 Comunicaciones e Aurora 0-0 Suchitepéquez)
+_e99 = next(x for x in EDICOES if x.temporada == "1998/99")
+_e99.fases = [(r"^Relegation Playoff$", "Grupo do rebaixamento")]
+_e99.trechos = [(_p, _i, min(_f, _linha(_p, r"Guatemala Cup.*"))) for _p, _i, _f in _e99.trechos]

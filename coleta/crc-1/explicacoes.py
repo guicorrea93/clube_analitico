@@ -30,3 +30,14 @@ VICES_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
     # dá o Orión como subcampeão
     "1932": ("Orión", "RSSSF cos32 (tabela final) e Wikipédia es"),
 }
+
+
+# Rebaixamento que a página desfaz (reconferência de 15/12, RC5-109): temporada -> (nome, motivo). O perdedor da repescagem
+# entra como rebaixado pela regra comum; aqui a nota da página o devolve à 1ª divisão.
+NAO_REBAIXADOS: dict[str, tuple[str, str]] = {
+    # cos49 l.51: "NB: Uruguay promoted; La Libertad were readmitted to the first level" (joga 1950, 5º)
+    "1949": ("La Libertad", "perdeu a repescagem para o Uruguay, mas foi readmitido na 1ª divisão (RSSSF cos49)"),
+    # cos89 l.36-38: "as the 1990 edition was cancelled ..., Palmares were eventually reprieved" (joga 1990/91; o mesmo tipo
+    # do RC5-108, achado na conferência de 23/12)
+    "1989/90": ("Palmares", "marcado 'Relegated' na tabela, mas foi mantido na 1ª divisão porque a edição de 1990 foi cancelada (RSSSF cos89)"),
+}

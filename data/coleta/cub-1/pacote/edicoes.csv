@@ -1,11 +1,11 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,campeao,vice,fontes,observacao
-1912,1912,1912,Campeonato Nacional de Fútbol de Cuba 1912,0,2,sem jogos (só a tabela final),Rovers AC,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1913,1913,1913,Campeonato Nacional de Fútbol de Cuba 1913,0,2,sem jogos (só a tabela final),CD Hatüey,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1914,1914,1914,Campeonato Nacional de Fútbol de Cuba 1914,0,2,sem jogos (só a tabela final),Rovers AC,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1912,1912,1912,Campeonato Nacional de Fútbol de Cuba 1912,4,2,jogos incompletos; pontos corridos,Rovers AC,,RSSSF,"a página da RSSSF (cuba12) tem as duas primeiras rodadas, a 3ª em parte (um jogo sem resultado conhecido) e a tabela de depois da 2ª rodada (fica fora da classificação); campeão Rovers AC (""Champions: Rovers AC""); jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)"
+1913,1913,1913,Campeonato Nacional de Fútbol de Cuba 1913,0,2,sem jogos (só a tabela final),CD Hatüey,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*1]) cita o [Pra 13], que dá o Euskeria SC como ""championship leader"" de 1913 (a Wikipédia es dá o Euskeria campeão); fica o campeão da lista (D-112)"
+1914,1914,1914,Campeonato Nacional de Fútbol de Cuba 1914,0,2,sem jogos (só a tabela final),Rovers AC,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*2]) cita o [Pra 13], que dá o Euskeria SC como ""championship leader"" de 1914 (a Wikipédia es dá o Euskeria campeão); fica o campeão da lista (D-112)"
 1915,1915,1915,Campeonato Nacional de Fútbol de Cuba 1915,0,2,sem jogos (só a tabela final),CD Hispano-América,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1916,1916,1916,Campeonato Nacional de Fútbol de Cuba 1916,0,2,sem jogos (só a tabela final),La Habana FC,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1916,1916,1916,Campeonato Nacional de Fútbol de Cuba 1916,0,2,sem jogos (só a tabela final),La Habana FC,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*3]) cita o [Pra 13], que dá o CD Hispano-América como ""championship leader"" de 1916 (a Wikipédia es dá o Hispano-América campeão); fica o campeão da lista (D-112)"
 1917,1917,1917,Campeonato Nacional de Fútbol de Cuba 1917,4,2,jogos incompletos; pontos corridos,Real Iberia,CD Hispano-América,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-1918,1918,1918,Campeonato Nacional de Fútbol de Cuba 1918,0,2,sem jogos (só a tabela final),Real Iberia,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1918,1918,1918,Campeonato Nacional de Fútbol de Cuba 1918,0,2,sem jogos (só a tabela final),Real Iberia,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada; a lista da RSSSF (nota [*4]) cita o [Pra 13], que dá o Fortuna SC como ""championship leader"" de 1918 (a Wikipédia es dá o Fortuna campeão); fica o campeão da lista (D-112)"
 1919,1919,1919,Campeonato Nacional de Fútbol de Cuba 1919,0,2,sem jogos (só a tabela final),CD Hispano-América,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1920,1920,1920,Campeonato Nacional de Fútbol de Cuba 1920,0,2,sem jogos (só a tabela final),CD Hispano-América,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1921,1921,1921,Campeonato Nacional de Fútbol de Cuba 1921,0,2,sem jogos (só a tabela final),CD Hispano-América,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
@@ -17,25 +17,25 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1927,1927,1927,Campeonato Nacional de Fútbol de Cuba 1927,2,2,jogos incompletos; desempate,Juventud Asturiana,Fortuna SC,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
 1928,1928,1928,Campeonato Nacional de Fútbol de Cuba 1928,0,2,sem jogos (só a tabela final),Real Iberia,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1929,1929,1929,Campeonato Nacional de Fútbol de Cuba 1929,0,2,sem jogos (só a tabela final),Real Iberia,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1930,1930,1930,Campeonato Nacional de Fútbol de Cuba 1930,2,2,jogos incompletos; pontos corridos,Deportivo Español (Cuba),Juventud Asturiana,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-1931,1931,1931,Campeonato Nacional de Fútbol de Cuba 1931,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1930,1930,1930,Campeonato Nacional de Fútbol de Cuba 1930,2,2,jogos incompletos; pontos corridos,Deportivo Español (Cuba),Juventud Asturiana,RSSSF,"a lista da RSSSF (nota [*5]) cita o [Pra 13], que dá o Juventud Asturiana como ""championship leader"" de 1930; fica o campeão da lista (D-112); jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)"
+1931,1931,1931,Campeonato Nacional de Fútbol de Cuba 1931,0,2,sem jogos (só a tabela final),CD Centro Gallego,Real Iberia,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1932,1932,1932,Campeonato Nacional de Fútbol de Cuba 1932,2,2,jogos incompletos; mata-mata,CD Centro Gallego,Real Iberia,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-1933,1933,1933,Campeonato Nacional de Fútbol de Cuba 1933,0,2,sem jogos (só a tabela final),Juventud Asturiana,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1934,1934,1934,Campeonato Nacional de Fútbol de Cuba 1934,0,2,sem jogos (só a tabela final),Real Iberia,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1933,1933,1933,Campeonato Nacional de Fútbol de Cuba 1933,0,2,sem jogos (só a tabela final),Juventud Asturiana,Real Iberia,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1934,1934,1934,Campeonato Nacional de Fútbol de Cuba 1934,0,2,sem jogos (só a tabela final),Real Iberia,,,"só o campeão (lista da RSSSF, cubachamp.html): a página da temporada (cuba34) tem só uma tabela do Torneo de Campeones de 6 de novembro (""Reported Table"", com o Olimpia em 1º), sem os jogos e sem o fim do torneio"
 1935,1935,1935,Campeonato Nacional de Fútbol de Cuba 1935,0,2,sem jogos (só a tabela final),Juventud Asturiana,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1936,1936,1936,Campeonato Nacional de Fútbol de Cuba 1936,0,2,sem jogos (só a tabela final),Juventud Asturiana,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1937,1937,1937,Campeonato Nacional de Fútbol de Cuba 1937,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1938,1938,1938,Campeonato Nacional de Fútbol de Cuba 1938,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1939,1939,1939,Campeonato Nacional de Fútbol de Cuba 1939,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1940,1940,1940,Campeonato Nacional de Fútbol de Cuba 1940,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1941,1941,1941,Campeonato Nacional de Fútbol de Cuba 1941,0,2,sem jogos (só a tabela final),Juventud Asturiana,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1941,1941,1941,Campeonato Nacional de Fútbol de Cuba 1941,0,2,sem jogos (só a tabela final),Juventud Asturiana,CD Centro Gallego,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1942,1942,1942,Campeonato Nacional de Fútbol de Cuba 1942,0,2,sem jogos (só a tabela final),Deportivo Puentes Grandes,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1943,1943,1943,Campeonato Nacional de Fútbol de Cuba 1943,0,2,sem jogos (só a tabela final),Deportivo Puentes Grandes,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1944,1944,1944,Campeonato Nacional de Fútbol de Cuba 1944,0,2,sem jogos (só a tabela final),Juventud Asturiana,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1944/45,1944,1945,Campeonato Nacional de Fútbol de Cuba 1944/45,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1947,1947,1947,Campeonato Nacional de Fútbol de Cuba 1947,0,2,sem jogos (só a tabela final),CD Centro Gallego,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1948,1948,1948,Campeonato Nacional de Fútbol de Cuba 1948,0,2,sem jogos (só a tabela final),Juventud Asturiana,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1949,1949,1949,Campeonato Nacional de Fútbol de Cuba 1949,0,2,sem jogos (só a tabela final),Diablos Rojos (Santiago de Cuba),,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1948,1948,1948,Campeonato Nacional de Fútbol de Cuba 1948,6,2,sem jogos (só a tabela final),Juventud Asturiana,Deportivo España (Cuba),RSSSF,"a tabela final da Federación de Fútbol de La Habana (cuba48; quatro turnos entre seis clubes); Juventud Asturiana e España empataram em 1º com 28 pontos, e o desempate de 4 de abril foi ""Juventud Asturiana bt Deportivo España"", sem placar; o Primer Campeonato de Futbol Nacional (profissional) da mesma página fica de fora"
+1949,1949,1949,Campeonato Nacional de Fútbol de Cuba 1949,0,2,sem jogos (só a tabela final),Diablos Rojos (Santiago de Cuba),Juventud Social Ceiba,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1950,1950,1950,Campeonato Nacional de Fútbol de Cuba 1950,0,2,sem jogos (só a tabela final),CD Hispano-América,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1951,1951,1951,Campeonato Nacional de Fútbol de Cuba 1951,0,2,sem jogos (só a tabela final),Deportivo San Francisco,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1952,1952,1952,Campeonato Nacional de Fútbol de Cuba 1952,0,2,sem jogos (só a tabela final),Deportivo San Francisco,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
@@ -50,12 +50,12 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1961,1961,1961,Campeonato Nacional de Fútbol de Cuba 1961,0,2,sem jogos (só a tabela final),Deportivo Mordazo,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1963,1963,1963,Campeonato Nacional de Fútbol de Cuba 1963,0,2,sem jogos (só a tabela final),Industriales,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1964,1964,1964,Campeonato Nacional de Fútbol de Cuba 1964,0,2,sem jogos (só a tabela final),Industriales,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1965,1965,1965,Campeonato Nacional de Fútbol de Cuba 1965,0,2,sem jogos (só a tabela final),La Habana FC,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
-1966,1966,1966,Campeonato Nacional de Fútbol de Cuba 1966,12,2,2 grupos + pontos corridos + desempate,La Habana FC,Industriales,RSSSF,
-1967,1967,1967,Campeonato Nacional de Fútbol de Cuba 1967,6,2,pontos corridos,La Habana FC,Orientales,RSSSF,
+1965,1965,1965,Campeonato Nacional de Fútbol de Cuba 1965,0,2,sem jogos (só a tabela final),Habana (seleção provincial),,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
+1966,1966,1966,Campeonato Nacional de Fútbol de Cuba 1966,12,2,2 grupos + pontos corridos + desempate,Habana (seleção provincial),Industriales,RSSSF,
+1967,1967,1967,Campeonato Nacional de Fútbol de Cuba 1967,6,2,pontos corridos,Habana (seleção provincial),Orientales,RSSSF,
 1968,1968,1968,Campeonato Nacional de Fútbol de Cuba 1968,6,2,pontos corridos,Granjeros,Orientales,RSSSF,
-1969,1969,1969,Campeonato Nacional de Fútbol de Cuba 1969,6,2,pontos corridos,Granjeros,La Habana FC,RSSSF,
-1970/71,1970,1971,Campeonato Nacional de Fútbol de Cuba 1970/71,10,2,pontos corridos,Granjeros,La Habana FC,RSSSF,
+1969,1969,1969,Campeonato Nacional de Fútbol de Cuba 1969,6,2,pontos corridos,Granjeros,Habana (seleção provincial),RSSSF,
+1970/71,1970,1971,Campeonato Nacional de Fútbol de Cuba 1970/71,10,2,pontos corridos,Granjeros,Habana (seleção provincial),RSSSF,
 1972,1972,1972,Campeonato Nacional de Fútbol de Cuba 1972,0,2,sem jogos (só a tabela final),Industriales,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1973,1973,1973,Campeonato Nacional de Fútbol de Cuba 1973,0,2,sem jogos (só a tabela final),Industriales,,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1974,1974,1974,Campeonato Nacional de Fútbol de Cuba 1974,0,2,sem jogos (só a tabela final),Azucareros (Cuba),,,"só o campeão (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
@@ -81,14 +81,14 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1994,1994,1994,Campeonato Nacional de Fútbol de Cuba 1994,0,2,sem jogos (só a tabela final),La Habana,Santiago de Cuba,,"só o campeão e o vice (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1995,1995,1995,Campeonato Nacional de Fútbol de Cuba 1995,0,2,sem jogos (só a tabela final),Pinar del Río,Ciego de Ávila,,"só o campeão e o vice (lista da RSSSF, cubachamp.html): a RSSSF não tem os jogos desta temporada"
 1996,1996,1996,Campeonato Nacional de Fútbol de Cuba 1996,2,2,jogos incompletos; mata-mata,Villa Clara,Cienfuegos,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-1997,1997,1997,Campeonato Nacional de Fútbol de Cuba 1997,6,2,jogos incompletos; pontos corridos + mata-mata,Villa Clara,Pinar del Río,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-1998,1998,1998,Campeonato Nacional de Fútbol de Cuba 1998,6,2,jogos incompletos; mata-mata,La Habana,Villa Clara,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
-1999/00,1999,2000,Campeonato Nacional de Fútbol de Cuba 1999/00,16,3,pontos corridos + mata-mata,Pinar del Río,La Habana,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-2000/01,2000,2001,Campeonato Nacional de Fútbol de Cuba 2000/01,16,3,pontos corridos + mata-mata,La Habana,Villa Clara,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-2001/02,2001,2002,Campeonato Nacional de Fútbol de Cuba 2001/02,16,3,pontos corridos + mata-mata,Ciego de Ávila,Granma,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-2002/03,2002,2003,Campeonato Nacional de Fútbol de Cuba 2002/03,16,3,pontos corridos + mata-mata,Villa Clara,La Habana,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (RSSSF cuba00) (a classificação é a tabela publicada)
-2003,2003,2003,Campeonato Nacional de Fútbol de Cuba 2003,16,3,pontos corridos + mata-mata,Ciego de Ávila,Villa Clara,RSSSF,
-2004/05,2004,2005,Campeonato Nacional de Fútbol de Cuba 2004/05,16,3,pontos corridos + mata-mata,Villa Clara,Pinar del Río,RSSSF,
+1997,1997,1997,Campeonato Nacional de Fútbol de Cuba 1997,6,3,jogos incompletos; pontos corridos + mata-mata,Villa Clara,Pinar del Río,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
+1998,1998,1998,Campeonato Nacional de Fútbol de Cuba 1998,6,3,jogos incompletos; pontos corridos + mata-mata,La Habana,Villa Clara,RSSSF,jogos incompletos: a página da RSSSF tem só parte dos jogos (a classificação é o campeão e o vice da lista)
+1999/00,1999,2000,Campeonato Nacional de Fútbol de Cuba 1999/00,16,3,4 grupos + pontos corridos + mata-mata,Pinar del Río,La Habana,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00) (a classificação é a tabela publicada)
+2000/01,2000,2001,Campeonato Nacional de Fútbol de Cuba 2000/01,16,3,4 grupos + pontos corridos + mata-mata,La Habana,Villa Clara,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00; as tabelas da cuba01 trazem os empates como vencidos/perdidos nos pênaltis) (a classificação é a tabela publicada)
+2001/02,2001,2002,Campeonato Nacional de Fútbol de Cuba 2001/02,16,3,4 grupos + pontos corridos + mata-mata,Ciego de Ávila,Granma,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00; as tabelas da cuba02 trazem os empates como vencidos/perdidos nos pênaltis) (a classificação é a tabela publicada)
+2002/03,2002,2003,Campeonato Nacional de Fútbol de Cuba 2002/03,16,3,4 grupos + pontos corridos + mata-mata,Villa Clara,La Habana,RSSSF,pontuação: 3 por vitória; empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (a regra está na RSSSF cuba00; as tabelas da cuba03 trazem os empates como vencidos/perdidos nos pênaltis) (a classificação é a tabela publicada)
+2003,2003,2003,Campeonato Nacional de Fútbol de Cuba 2003,16,3,4 grupos + pontos corridos + mata-mata,Ciego de Ávila,Villa Clara,RSSSF,
+2004/05,2004,2005,Campeonato Nacional de Fútbol de Cuba 2004/05,16,3,4 grupos + pontos corridos + mata-mata,Villa Clara,Pinar del Río,RSSSF,
 2005/06,2005,2006,Campeonato Nacional de Fútbol de Cuba 2005/06,15,3,3 grupos + pontos corridos,Holguín,La Habana,RSSSF,
 2006,2006,2006,Campeonato Nacional de Fútbol de Cuba 2006,15,3,3 grupos + pontos corridos,Pinar del Río,Villa Clara,RSSSF,
 2007/08,2007,2008,Campeonato Nacional de Fútbol de Cuba 2007/08,16,3,pontos corridos + mata-mata,Cienfuegos,La Habana,RSSSF,
@@ -96,13 +96,13 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2009/10,2009,2010,Campeonato Nacional de Fútbol de Cuba 2009/10,16,3,pontos corridos + mata-mata,Ciego de Ávila,Camagüey,RSSSF,
 2010/11,2010,2011,Campeonato Nacional de Fútbol de Cuba 2010/11,8,3,pontos corridos + mata-mata,Villa Clara,Guantánamo,RSSSF,
 2012,2012,2012,Campeonato Nacional de Fútbol de Cuba 2012,8,3,pontos corridos + mata-mata,Villa Clara,Camagüey,RSSSF,
-2013,2013,2013,Campeonato Nacional de Fútbol de Cuba 2013,16,3,pontos corridos + mata-mata,Villa Clara,Pinar del Río,RSSSF,
+2013,2013,2013,Campeonato Nacional de Fútbol de Cuba 2013,16,3,4 grupos + pontos corridos + mata-mata,Villa Clara,Pinar del Río,RSSSF,
 2014,2014,2014,Campeonato Nacional de Fútbol de Cuba 2014,10,3,pontos corridos,Ciego de Ávila,Villa Clara,RSSSF,
 2015,2015,2015,Campeonato Nacional de Fútbol de Cuba 2015,10,3,pontos corridos,Camagüey,Cienfuegos,RSSSF,
 2016,2016,2016,Campeonato Nacional de Fútbol de Cuba 2016,10,3,pontos corridos,Villa Clara,Guantánamo,RSSSF,
-2017,2017,2017,Campeonato Nacional de Fútbol de Cuba 2017,12,3,pontos corridos,Santiago de Cuba,Camagüey,RSSSF,
-2018,2018,2018,Campeonato Nacional de Fútbol de Cuba 2018,12,3,pontos corridos,Santiago de Cuba,Ciego de Ávila,RSSSF,
-2019,2019,2019,Campeonato Nacional de Fútbol de Cuba 2019,16,3,pontos corridos + mata-mata,Santiago de Cuba,La Habana,RSSSF,
-2022,2022,2022,Campeonato Nacional de Fútbol de Cuba 2022,16,3,pontos corridos + mata-mata + pontos corridos + mata-mata,Artemisa,Santiago de Cuba,RSSSF,
-2023,2023,2023,Campeonato Nacional de Fútbol de Cuba 2023,16,3,pontos corridos + mata-mata + pontos corridos + mata-mata,Cienfuegos,Holguín,RSSSF,
-2025,2025,2025,Campeonato Nacional de Fútbol de Cuba 2025,16,3,pontos corridos + mata-mata + pontos corridos + mata-mata,La Habana,Santiago de Cuba,RSSSF,
+2017,2017,2017,Campeonato Nacional de Fútbol de Cuba 2017,12,3,3 grupos + pontos corridos,Santiago de Cuba,Camagüey,RSSSF,
+2018,2018,2018,Campeonato Nacional de Fútbol de Cuba 2018,12,3,3 grupos + pontos corridos,Santiago de Cuba,Ciego de Ávila,RSSSF,
+2019,2019,2019,Campeonato Nacional de Fútbol de Cuba 2019,16,3,2 grupos + pontos corridos + mata-mata,Santiago de Cuba,La Habana,RSSSF,
+2022,2022,2022,Campeonato Nacional de Fútbol de Cuba 2022,16,3,2 grupos + mata-mata + pontos corridos + mata-mata,Artemisa,Santiago de Cuba,RSSSF,
+2023,2023,2023,Campeonato Nacional de Fútbol de Cuba 2023,16,3,2 grupos + mata-mata + pontos corridos + mata-mata,Cienfuegos,Holguín,RSSSF,
+2025,2025,2025,Campeonato Nacional de Fútbol de Cuba 2025,16,3,4 grupos + mata-mata + pontos corridos + mata-mata,La Habana,Santiago de Cuba,RSSSF,

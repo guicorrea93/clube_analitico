@@ -25,8 +25,10 @@ CONTA = ("j", "v", "e", "d", "gp", "gc")
 
 
 def eh_mata(f: str) -> bool:
-    """Fase de mata-mata ou desempate (fora das somas de liga). "Finalización" (torneio) e "Hexagonal 2" (grupo) são de liga."""
-    return f.startswith(("Final", "Semifinal", "Desempate", "Oitavas", "Quartas", "Repescagem", "Disputa"))
+    """Fase de mata-mata ou desempate (fora das somas de liga). "Finalización" (torneio), "Finale" (o League Finale de 2015/16,
+    turno e returno; GUY1-005) e "Hexagonal 2" (grupo) são de liga: "Final" só como palavra inteira ("Final", "Final do
+    Genesis", "Final dos grupos") ou "Finalíssima"."""
+    return bool(re.match(r"(Final(?![A-Za-zÀ-ÿ])|Finalíssima|Semifinal|Desempate|Oitavas|Quartas|Repescagem|Disputa)", f))
 
 
 def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:

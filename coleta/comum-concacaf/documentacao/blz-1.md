@@ -42,7 +42,8 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 41.
 - **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1998/99, 2000/01, 2003, 2005/06.
 - **Edições sem tabela para conferir** (10): 1991, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2012 Clausura, 2020 Clausura.
-- **Edições com menos jogos que o esperado:** 1998/99 (103 de 104), 2010 Clausura (64 de 63), 2018 Clausura (65 de 64), 2023 Clausura (64 de 62), 2026 Apertura (48 de 47).
+- **Edições com menos jogos que o esperado:** 1998/99 (103 de 104).
+- **Edições com mais jogos que o esperado** (desempates, repescagens, jogos refeitos ou fases a mais): 2010 Clausura (64 de 63), 2018 Clausura (65 de 64), 2023 Clausura (64 de 62), 2026 Apertura (48 de 47).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -50,8 +51,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 10 | 257 | 69% | 0% | 87% | 0% | 0% | 0% | 4% | 0.0 |
-| 2000s | 14 | 1074 | 94% | 0% | 92% | 0% | 0% | 0% | 56% | 0.0 |
+| 1990s | 10 | 257 | 64% | 0% | 87% | 0% | 0% | 0% | 4% | 0.0 |
+| 2000s | 14 | 1074 | 89% | 0% | 92% | 0% | 0% | 0% | 56% | 0.0 |
 | 2010s | 19 | 1024 | 100% | 0% | 89% | 0% | 0% | 0% | 11% | 0.0 |
 | 2020s | 12 | 553 | 100% | 0% | 90% | 0% | 0% | 0% | 0% | 0.0 |
 

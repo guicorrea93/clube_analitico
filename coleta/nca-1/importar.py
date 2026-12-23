@@ -28,11 +28,15 @@ import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
-# ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
-# de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
+# ordem das fases (quanto maior, mais longe o clube chegou); a fase regular de cada torneio do ano (Apertura, Clausura) fica
+# no nível 0; o mata-mata de cada torneio conta (abaixo da final da temporada)
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Segunda fase": 1, "Fase final": 3,
               "Quartas de final": 3, "Semifinal": 4, "Final": 6, "Desempate do título": 6, "Final dos grupos": 4, "Repescagem": 1,
-              "Finalíssima": 7, "Triangulares": 4, "Disputa do 3º lugar": 4}
+              "Finalíssima": 7, "Triangulares": 4, "Disputa do 3º lugar": 4,
+              # 2005/06 a 2016/17, Apertura e Clausura na mesma temporada (o mesmo defeito do DOM1-002 da dom-1): a fase final, as
+              # semifinais e a final de cada torneio também contam na fase alcançada (D-02), abaixo da final da temporada
+              "Fase final do Apertura": 3, "Fase final do Clausura": 3, "Semifinal do Apertura": 4, "Semifinal do Clausura": 4,
+              "Final do Apertura": 5, "Final do Clausura": 5}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
 TOPS: dict[str, list] = {}
@@ -223,7 +227,8 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
-        ordem_f = sorted(fases, key=lambda f: (NIVEL_FASE.get(f, 0),
+        # (as fases de cada torneio do ano ficam na ordem da página: o nível delas vale só para a fase alcançada)
+        ordem_f = sorted(fases, key=lambda f: (0 if f.endswith((" do Apertura", " do Clausura")) else NIVEL_FASE.get(f, 0),
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]

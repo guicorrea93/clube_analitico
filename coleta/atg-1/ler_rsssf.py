@@ -72,6 +72,10 @@ FASES = [
     (r"^(First Stage|Regular Stage|Primera Fase|Regular Season)( \[.*\])?" + _FIM, ""),
 ]
 
+# edições com a "Regular Stage | Final Stage": os jogos depois do título "Final Stage" são da fase final, em grupos que levam
+# a campanha da fase regular (a classificação continua a "Overall Final Table", D-74 A; ATG1-012)
+FASE_FINAL_STAGE = {"2022/23", "2023/24", "2024/25"}
+
 # título que abre o campeonato numa página que começa por outra competição (os trechos já dizem onde começa)
 INICIO = r"^NUNCA$"
 
@@ -118,6 +122,16 @@ def linhas(pagina: str) -> tuple[str, ...]:
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
         return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
     ls = [_so_vencedor(l) for l in ls]
+    # "Parham  drw  Liberta" (1999/00 a 2002/03, "[*i] w/o goals rd i"): empate sem placar conhecido (ATG1-006). Vira
+    # "0-0" com a nota "[drw]", para o leitor comum pegar o jogo; ler() tira o placar e marca o jogo "emp" (como a civ-1)
+    def _empate(l):
+        m = re.match(r"^([A-Za-zÀ-ÿ][^\[]*?\S)\s+drw\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
+        if not m:
+            return l
+        resto = (m.group(3) or "").strip()
+        resto = resto[1:].rstrip("]").strip() if resto.startswith("[") else resto
+        return f"{m.group(1)}  0-0  {m.group(2)}  [drw{'; ' + resto if resto else ''}]"
+    ls = [_empate(l) for l in ls]
     # Cuba 1999/00 a 2002/03: empates decididos nos pênaltis, a tabela dá "vencidos/perdidos" nos pênaltis ("11  1/ 1  1"): a
     # coluna de empates vira a soma (a pontuação vai em edicoes.pontos_fora)
     # Santa Lúcia 2000, 2003/04 e 2005/06: o empate com gols vale 2 pontos e o 0-0 vale 1, e a tabela dá "empates com gols/0-0"
@@ -386,7 +400,8 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
                     grupo = re.sub(r"\s*:$", "", st)
                     # "Final Table:", "Halfway Table:", "First Round Table:" não são nome de grupo (os jogos herdavam o
                     # "grupo" Final Table quando a fase tem duas tabelas; vinha do hon-1); nem nota ("[date?]", "for the ...")
-                    if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw|-)\s", grupo):
+                    # (nem jogo adiado: "Parham          Ppd English Harbour", 1997/98, ATG1-014)
+                    if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw|ppd|awd|n/p|bye|-)\s", grupo, re.I):
                         grupo = ""
             continue
         nums = [int(x) for x in m.group(2).split()]
@@ -461,8 +476,20 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
         tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES)
         if not e.torneios:   # a edição já é o torneio (ou não tem torneios): o título não vira fase
             tor = {}
+        from explicacoes import SEM_RODADA
+        final_stage = next((i for i in range(ini, fim) if e.temporada in FASE_FINAL_STAGE and
+                            re.fullmatch(r"Final Stage", ls[i].strip())), None)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
+            if re.match(r"^drw\b", x.nota):   # "A drw B" (linhas()): empate sem placar conhecido (ATG1-006)
+                x.especial, x.gm, x.gv = "emp", None, None
+                x.nota = re.sub(r"^drw;?\s*", "", x.nota)
+            if any(pg == pagina and a <= x.linha <= b for pg, a, b, _ in SEM_RODADA):
+                x.rodada = None   # jogos que a página não põe em rodada nenhuma (herdavam a de cima; ATG1-013)
+            if final_stage is not None and x.linha > final_stage and not x.fase:
+                # "Final Stage" (2022/23 a 2024/25): o "Group A" logo abaixo faz o leitor comum voltar à fase de liga; os
+                # jogos dos grupos são da fase final, com o grupo da página (ATG1-012)
+                x.fase = "Fase final"
             _vitoria_dada(x)
             _dado_a(x)
             if not x.fase and ult.get(x.linha, "").startswith("Desempate"):
