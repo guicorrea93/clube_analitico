@@ -3,33 +3,33 @@ clube,regiao,cidade,pais,nomes_fonte
 ARBA,MS,Rio Brilhante,BRA,fn:ARBA:1998
 Aquidauanense,MS,Aquidauana,BRA,fn:Aquidauanense:2020-2025|ogol:Aquidauanense:2008-2025|rsssf:Aquidauanense:2008-2024
 Atlântico (Campo Grande),MS,Campo Grande,BRA,rsssf:Atlântico:1979-1980
-Bataguassu,MS,Bataguassu,BRA,fn:Bataguassu:2026|ogol:Bataguassu:2026
+Bataguassu,MS,Bataguassu,BRA,ogol:Bataguassu:2026|rsssf:Bataguassu:2026
 Botafogo (Aquidauana),MS,Aquidauana,BRA,fn:Botafogo:1998
 CENE,MS,Campo Grande,BRA,ogol:CENE:2008-2015|rsssf:CENE:2002-2015|rsssf:Cene:2008|rsssf:Nova Esperança:2000-2001
-CR Aquidauana,MS,Aquidauana,BRA,fn:Aquidauana:2026|ogol:CR Aquidauana:2026
+CR Aquidauana,MS,Aquidauana,BRA,ogol:CR Aquidauana:2026|rsssf:Aquidauana:2026
 Cassilandense,MS,Cassilândia,BRA,fn:Cassilandense:1998|rsssf:Cassilandense:1995-2002
 Colorado-MS,MS,Caarapó,BRA,ogol:Colorado-MS:2012|rsssf:Colorado:2012
 Comercial (Jardim),MS,Jardim,BRA,fn:Comercial(J):1998
 Comercial (Ponta Porã),MS,Ponta Porã,BRA,rsssf:Clube Comercial/PP:1988|rsssf:Comercial-PP:1985|rsssf:Comercial/PP:1982-1987
 Comercial-MS,MS,Campo Grande,BRA,fn:Comercial:1998-2023|ogol:Comercial-MS:2008-2023|rsssf:Comercial:1979-2022|rsssf:Comercial-CG:1985|rsssf:Comercial/CG:1982-1997
 Corinthians (Bataguassu),MS,Bataguassu,BRA,rsssf:Corinthians:1999-2002
-Corumbaense,MS,Corumbá,BRA,fn:Corumbaense:1998-2026|ogol:Corumbaense:2008-2026|rsssf:Corumbaense:1980-2024
+Corumbaense,MS,Corumbá,BRA,fn:Corumbaense:1998-2025|ogol:Corumbaense:2008-2026|rsssf:Corumbaense:1980-2026
 Costa Rica 1998,MS,,BRA,fn:Costa Rica:1998
-Costa Rica EC,MS,Costa Rica,BRA,fn:Costa Rica:2020-2026|ogol:Costa Rica EC:2008-2026|rsssf:Costa Rica:2007-2024
+Costa Rica EC,MS,Costa Rica,BRA,fn:Costa Rica:2020-2025|ogol:Costa Rica EC:2008-2026|rsssf:Costa Rica:2007-2026
 Coxim,MS,Coxim,BRA,fn:Coxim:2023-2025|ogol:Coxim:2008-2025|rsssf:Coxim:2002-2024
 Dom Bosco (Três Lagoas),MS,Três Lagoas,BRA,rsssf:Dom Bosco:1995
 Douradense,MS,Dourados,BRA,rsssf:Douradense:1985-1988
-Dourados AC,MS,Dourados,BRA,fn:Dourados:2023-2026|ogol:Dourados AC:2021-2026|rsssf:Dourados:2021-2024
+Dourados AC,MS,Dourados,BRA,fn:Dourados:2023-2025|ogol:Dourados AC:2021-2026|rsssf:Dourados:2021-2026
 Dourados EC,MS,Dourados,BRA,rsssf:Dourados:1979-1994
 EASA,MS,,BRA,rsssf:EASA:1988
 EC Aquidauana,MS,Aquidauana,BRA,rsssf:Aquidauana:1979-1988|rsssf:Aquidauanense:1980
-FC Pantanal,MS,Campo Grande,BRA,fn:Pantanal:2025-2026|ogol:FC Pantanal:2025-2026|ogol:Portuguesa-MS:2024|rsssf:Portuguesa:2024
+FC Pantanal,MS,Campo Grande,BRA,fn:Pantanal:2025|ogol:FC Pantanal:2025-2026|ogol:Portuguesa-MS:2024|rsssf:Pantanal:2026|rsssf:Portuguesa:2024
 Giannini,MS,,BRA,rsssf:Giannini:1988
 Guaicurus,MS,Campo Grande,BRA,ogol:Guaicurus:2010|rsssf:Guaicurus:2010
 Iguatemiense,MS,Iguatemi,BRA,rsssf:Iguatemiense:1979-1980
 Independente (Sidrolândia),MS,Sidrolândia,BRA,fn:Independente:1998|rsssf:Independente:1999
 Itaporã,MS,Itaporã,BRA,ogol:Itaporã:2009-2014|rsssf:Itaporã:2009-2014
-Ivinhema,MS,Ivinhema,BRA,fn:Ivinhema:2023-2026|ogol:Ivinhema:2008-2026|rsssf:Ivinhema:2008-2024
+Ivinhema,MS,Ivinhema,BRA,fn:Ivinhema:2023-2025|ogol:Ivinhema:2008-2026|rsssf:Ivinhema:2008-2026
 Ivinhema AC,MS,Ivinhema,BRA,rsssf:Ivinhema:2001-2003
 Ivinhema EC,MS,,BRA,fn:Ivinhema EC:1998
 Ivinhema FC 1994,MS,Ivinhema,BRA,rsssf:Ivinhema:1994
@@ -39,13 +39,13 @@ Marítimos,MS,Corumbá,BRA,fn:Marítimos:1998|rsssf:Maritimos:1997|rsssf:Maríti
 Misto,MS,Três Lagoas,BRA,ogol:Misto:2008-2016|rsssf:Misto:2000-2016
 Moreninhas,MS,Campo Grande,BRA,fn:Moreninhas:1998|rsssf:Moreninhas:1999-2003
 Mundo Novo EC,MS,Mundo Novo,BRA,rsssf:Mundo Novo:2000-2003
-Naviraiense,MS,Naviraí,BRA,fn:Naviraiense:2025-2026|ogol:Naviraiense:2008-2026|rsssf:Naviraiense:2008-2022
+Naviraiense,MS,Naviraí,BRA,fn:Naviraiense:2025|ogol:Naviraiense:2008-2026|rsssf:Naviraiense:2008-2026
 Naviraiense 1994,MS,Naviraí,BRA,rsssf:Naviraiense:1994
 Nova Andradina,MS,Nova Andradina,BRA,fn:CENA:2020|ogol:Nova Andradina:2009-2020|rsssf:Nova Andradina:2009
 Novoperário,MS,Sidrolândia,BRA,fn:Novo:2023|ogol:Novoperário:2013-2024|rsssf:Novo:2018-2024|rsssf:Novoperário:2013-2017
 Náutico-MS,MS,Campo Grande,BRA,ogol:Náutico-MS:2024|rsssf:Náutico:2024
 Operário de Dourados,MS,Dourados,BRA,fn:Operário AC:1998-2023|ogol:Operário AC:2018-2023|rsssf:Operário Dourados:1999|rsssf:Operário-AC:1999|rsssf:Operário-D:1999|rsssf:Operário/AC:1999|rsssf:Operário/D:1979-2019
-Operário-MS,MS,Campo Grande,BRA,fn:Operário:2020-2026|ogol:Operário-MS:2008-2026|rsssf:Operario/CG:1997|rsssf:Operário:1981-2024|rsssf:Operário-CG:1999|rsssf:Operário/CG:1979-2002
+Operário-MS,MS,Campo Grande,BRA,fn:Operário:2020-2025|ogol:Operário-MS:2008-2026|rsssf:Operario/CG:1997|rsssf:Operário:1981-2026|rsssf:Operário-CG:1999|rsssf:Operário/CG:1979-2002
 Pantanal,MS,Ladário,BRA,fn:Ladário:1998|ogol:Pantanal:2008-2010|rsssf:Ladário:1999-2003|rsssf:Ladário Pantanal:2004|rsssf:Pantanal:2005-2010
 Paranaibense,MS,Paranaíba,BRA,rsssf:Paranaibense:1994-2007
 Ponta Porã,MS,Ponta Porã,BRA,fn:Ponta Porã:1998|ogol:Ponta Porã:2011|rsssf:Ponta Porã:2000-2011
@@ -64,4 +64,4 @@ URSO Mundo Novo,MS,Mundo Novo,BRA,ogol:URSO Mundo Novo:2010-2019|rsssf:Mundo Nov
 Ubiratan,MS,Dourados,BRA,fn:Ubiratan:1998|ogol:Ubiratan-MS:2014-2015|rsssf:Ubiratan:1985-2015
 União-MS,MS,Campo Grande,BRA,fn:União:1998|ogol:União-MS:2008-2022|rsssf:União:1999-2010|rsssf:União ABC:2021-2022|rsssf:União-ABC:2017-2019
 XXI de Abril,MS,Fátima do Sul,BRA,rsssf:XXI de Abril:1979
-Águia Negra,MS,Rio Brilhante,BRA,fn:Águia Negra:2020-2026|ogol:Águia Negra:2008-2026|rsssf:Aguia Negra:2010|rsssf:Águia Negra:2002-2022
+Águia Negra,MS,Rio Brilhante,BRA,fn:Águia Negra:2020-2025|ogol:Águia Negra:2008-2026|rsssf:Aguia Negra:2010|rsssf:Águia Negra:2002-2026

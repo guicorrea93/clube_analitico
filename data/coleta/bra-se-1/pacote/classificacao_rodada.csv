@@ -383,6 +383,252 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1989,Segunda fase,6,Confiança,2,7,6,3,1,2,9,7,meio
 1989,Segunda fase,6,Lagarto EC,3,5,6,2,1,3,13,9,meio
 1989,Segunda fase,6,Vasco-SE,4,1,6,0,1,5,2,16,meio
+1991,1º Turno,1,Sergipe,1,2,1,1,0,0,5,0,meio
+1991,1º Turno,1,Confiança,2,2,1,1,0,0,2,1,meio
+1991,1º Turno,1,Maruinense,3,2,1,1,0,0,1,0,meio
+1991,1º Turno,1,Itabaiana,4,1,1,0,1,0,0,0,meio
+1991,1º Turno,1,Pirambu,5,1,1,0,1,0,0,0,meio
+1991,1º Turno,1,Estanciano,6,0,0,0,0,0,0,0,meio
+1991,1º Turno,1,Lagarto EC,7,0,1,0,0,1,1,2,meio
+1991,1º Turno,1,Amadense,8,0,1,0,0,1,0,1,rebaixamento
+1991,1º Turno,1,União-SE,9,0,1,0,0,1,0,5,rebaixamento
+1991,1º Turno,2,Sergipe,1,3,2,1,1,0,5,0,meio
+1991,1º Turno,2,Maruinense,2,3,2,1,1,0,1,0,meio
+1991,1º Turno,2,Confiança,3,2,1,1,0,0,2,1,meio
+1991,1º Turno,2,Amadense,4,2,2,1,0,1,2,2,meio
+1991,1º Turno,2,Itabaiana,5,2,2,0,2,0,1,1,meio
+1991,1º Turno,2,Estanciano,6,1,1,0,1,0,0,0,meio
+1991,1º Turno,2,Lagarto EC,7,1,2,0,1,1,1,2,meio
+1991,1º Turno,2,Pirambu,8,1,2,0,1,1,1,2,rebaixamento
+1991,1º Turno,2,União-SE,9,1,2,0,1,1,1,6,rebaixamento
+1991,1º Turno,3,Sergipe,1,5,3,2,1,0,10,2,meio
+1991,1º Turno,3,Maruinense,2,5,3,2,1,0,3,0,meio
+1991,1º Turno,3,Confiança,3,3,2,1,1,0,3,2,meio
+1991,1º Turno,3,União-SE,4,3,3,1,1,1,3,6,meio
+1991,1º Turno,3,Amadense,5,2,3,1,0,2,4,7,meio
+1991,1º Turno,3,Estanciano,6,2,2,0,2,0,1,1,meio
+1991,1º Turno,3,Itabaiana,7,2,3,0,2,1,1,3,meio
+1991,1º Turno,3,Pirambu,8,1,2,0,1,1,1,2,rebaixamento
+1991,1º Turno,3,Lagarto EC,9,1,3,0,1,2,1,4,rebaixamento
+1991,1º Turno,4,Maruinense,1,7,4,3,1,0,4,0,meio
+1991,1º Turno,4,Sergipe,2,5,3,2,1,0,10,2,meio
+1991,1º Turno,4,Confiança,3,5,3,2,1,0,6,2,meio
+1991,1º Turno,4,Amadense,4,3,4,1,1,2,5,8,meio
+1991,1º Turno,4,União-SE,5,3,4,1,1,2,3,7,meio
+1991,1º Turno,4,Estanciano,6,3,3,0,3,0,2,2,meio
+1991,1º Turno,4,Itabaiana,7,3,4,0,3,1,1,3,meio
+1991,1º Turno,4,Lagarto EC,8,2,4,0,2,2,1,4,rebaixamento
+1991,1º Turno,4,Pirambu,9,1,3,0,1,2,1,5,rebaixamento
+1991,1º Turno,5,Confiança,1,7,4,3,1,0,9,4,meio
+1991,1º Turno,5,Maruinense,2,7,5,3,1,1,6,3,meio
+1991,1º Turno,5,Sergipe,3,6,4,2,2,0,12,4,meio
+1991,1º Turno,5,Amadense,4,4,5,1,2,2,6,9,meio
+1991,1º Turno,5,União-SE,5,4,5,1,2,2,4,8,meio
+1991,1º Turno,5,Estanciano,6,4,4,0,4,0,3,3,meio
+1991,1º Turno,5,Itabaiana,7,3,4,0,3,1,1,3,meio
+1991,1º Turno,5,Lagarto EC,8,3,5,0,3,2,2,5,rebaixamento
+1991,1º Turno,5,Pirambu,9,2,4,0,2,2,3,7,rebaixamento
+1991,1º Turno,6,Confiança,1,9,5,4,1,0,14,5,meio
+1991,1º Turno,6,Maruinense,2,8,6,3,2,1,7,4,meio
+1991,1º Turno,6,Sergipe,3,7,5,2,3,0,12,4,meio
+1991,1º Turno,6,Estanciano,4,5,5,0,5,0,4,4,meio
+1991,1º Turno,6,Pirambu,5,4,5,1,2,2,6,8,meio
+1991,1º Turno,6,União-SE,6,4,5,1,2,2,4,8,meio
+1991,1º Turno,6,Amadense,7,4,6,1,2,3,7,14,meio
+1991,1º Turno,6,Itabaiana,8,4,5,0,4,1,1,3,rebaixamento
+1991,1º Turno,6,Lagarto EC,9,3,6,0,3,3,3,8,rebaixamento
+1991,1º Turno,7,Confiança,1,10,6,4,2,0,14,5,meio
+1991,1º Turno,7,Sergipe,2,9,6,3,3,0,13,4,meio
+1991,1º Turno,7,Maruinense,3,8,6,3,2,1,7,4,meio
+1991,1º Turno,7,Estanciano,4,7,6,1,5,0,5,4,meio
+1991,1º Turno,7,Itabaiana,5,6,6,1,4,1,4,3,meio
+1991,1º Turno,7,União-SE,6,5,6,1,3,2,4,8,meio
+1991,1º Turno,7,Pirambu,7,4,6,1,2,3,6,9,meio
+1991,1º Turno,7,Amadense,8,4,7,1,2,4,7,17,rebaixamento
+1991,1º Turno,7,Lagarto EC,9,3,7,0,3,4,3,9,rebaixamento
+1991,1º Turno,8,Confiança,1,12,7,5,2,0,15,5,meio
+1991,1º Turno,8,Maruinense,2,10,7,4,2,1,8,4,meio
+1991,1º Turno,8,Sergipe,3,10,7,3,4,0,16,7,meio
+1991,1º Turno,8,Estanciano,4,8,7,1,6,0,8,7,meio
+1991,1º Turno,8,Itabaiana,5,6,7,1,4,2,4,4,meio
+1991,1º Turno,8,União-SE,6,6,7,1,4,2,4,8,meio
+1991,1º Turno,8,Pirambu,7,5,7,1,3,3,6,9,meio
+1991,1º Turno,8,Amadense,8,4,7,1,2,4,7,17,rebaixamento
+1991,1º Turno,8,Lagarto EC,9,3,8,0,3,5,3,10,rebaixamento
+1991,1º Turno,9,Confiança,1,13,8,5,3,0,15,5,meio
+1991,1º Turno,9,Maruinense,2,12,8,5,2,1,9,4,meio
+1991,1º Turno,9,Sergipe,3,11,8,3,5,0,16,7,meio
+1991,1º Turno,9,Estanciano,4,9,8,1,7,0,8,7,meio
+1991,1º Turno,9,Itabaiana,5,7,8,1,5,2,4,4,meio
+1991,1º Turno,9,União-SE,6,7,8,1,5,2,4,8,meio
+1991,1º Turno,9,Pirambu,7,5,8,1,3,4,6,10,meio
+1991,1º Turno,9,Amadense,8,5,8,1,3,4,7,17,rebaixamento
+1991,1º Turno,9,Lagarto EC,9,3,8,0,3,5,3,10,rebaixamento
+1991,1º Turno - Segunda fase,1,Sergipe,1,2,1,1,0,0,3,2,meio
+1991,1º Turno - Segunda fase,1,Confiança,2,2,1,1,0,0,1,0,meio
+1991,1º Turno - Segunda fase,1,Maruinense,3,0,1,0,0,1,2,3,meio
+1991,1º Turno - Segunda fase,1,Estanciano,4,0,1,0,0,1,0,1,meio
+1991,1º Turno - Segunda fase,2,Sergipe,1,3,2,1,1,0,4,3,meio
+1991,1º Turno - Segunda fase,2,Confiança,2,3,2,1,1,0,2,1,meio
+1991,1º Turno - Segunda fase,2,Maruinense,3,2,2,1,0,1,3,3,meio
+1991,1º Turno - Segunda fase,2,Estanciano,4,0,2,0,0,2,0,2,meio
+1991,1º Turno - Segunda fase,3,Sergipe,1,5,3,2,1,0,7,5,meio
+1991,1º Turno - Segunda fase,3,Confiança,2,5,3,2,1,0,3,1,meio
+1991,1º Turno - Segunda fase,3,Maruinense,3,2,3,1,0,2,3,4,meio
+1991,1º Turno - Segunda fase,3,Estanciano,4,0,3,0,0,3,2,5,meio
+1991,1º Turno - Segunda fase,4,Sergipe,1,7,4,3,1,0,9,5,meio
+1991,1º Turno - Segunda fase,4,Confiança,2,5,4,2,1,1,3,2,meio
+1991,1º Turno - Segunda fase,4,Estanciano,3,2,4,1,0,3,3,5,meio
+1991,1º Turno - Segunda fase,4,Maruinense,4,2,4,1,0,3,3,6,meio
+1991,1º Turno - Segunda fase,5,Sergipe,1,7,5,3,1,1,9,6,meio
+1991,1º Turno - Segunda fase,5,Confiança,2,7,5,3,1,1,4,2,meio
+1991,1º Turno - Segunda fase,5,Estanciano,3,4,5,2,0,3,4,5,meio
+1991,1º Turno - Segunda fase,5,Maruinense,4,2,5,1,0,4,3,7,meio
+1991,1º Turno - Segunda fase,6,Confiança,1,9,6,4,1,1,6,2,meio
+1991,1º Turno - Segunda fase,6,Sergipe,2,7,6,3,1,2,9,8,meio
+1991,1º Turno - Segunda fase,6,Estanciano,3,4,6,2,0,4,4,6,meio
+1991,1º Turno - Segunda fase,6,Maruinense,4,4,6,2,0,4,4,7,meio
+1991,2º Turno,1,Confiança,1,2,1,1,0,0,3,0,meio
+1991,2º Turno,1,Maruinense,2,2,1,1,0,0,2,1,meio
+1991,2º Turno,1,Itabaiana,3,2,1,1,0,0,1,0,meio
+1991,2º Turno,1,Sergipe,4,1,1,0,1,0,0,0,meio
+1991,2º Turno,1,União-SE,5,1,1,0,1,0,0,0,meio
+1991,2º Turno,1,Estanciano,6,0,0,0,0,0,0,0,meio
+1991,2º Turno,1,Amadense,7,0,1,0,0,1,1,2,meio
+1991,2º Turno,1,Pirambu,8,0,1,0,0,1,0,1,rebaixamento
+1991,2º Turno,1,Lagarto EC,9,0,1,0,0,1,0,3,rebaixamento
+1991,2º Turno,2,Itabaiana,1,4,2,2,0,0,2,0,meio
+1991,2º Turno,2,Sergipe,2,3,2,1,1,0,1,0,meio
+1991,2º Turno,2,Confiança,3,2,1,1,0,0,3,0,meio
+1991,2º Turno,2,Estanciano,4,2,1,1,0,0,1,0,meio
+1991,2º Turno,2,Maruinense,5,2,2,1,0,1,2,2,meio
+1991,2º Turno,2,Amadense,6,1,2,0,1,1,2,3,meio
+1991,2º Turno,2,Pirambu,7,1,2,0,1,1,1,2,meio
+1991,2º Turno,2,União-SE,8,1,2,0,1,1,0,1,rebaixamento
+1991,2º Turno,2,Lagarto EC,9,0,2,0,0,2,0,4,rebaixamento
+1991,2º Turno,3,Itabaiana,1,6,3,3,0,0,3,0,meio
+1991,2º Turno,3,Confiança,2,4,2,2,0,0,7,0,meio
+1991,2º Turno,3,Amadense,3,3,3,1,1,1,5,5,meio
+1991,2º Turno,3,Sergipe,4,3,3,1,1,1,3,3,meio
+1991,2º Turno,3,Maruinense,5,2,3,1,0,2,2,3,meio
+1991,2º Turno,3,Lagarto EC,6,2,3,1,0,2,3,6,meio
+1991,2º Turno,3,Estanciano,7,2,2,1,0,1,1,4,meio
+1991,2º Turno,3,Pirambu,8,1,2,0,1,1,1,2,rebaixamento
+1991,2º Turno,3,União-SE,9,1,3,0,1,2,2,4,rebaixamento
+1991,2º Turno,4,Itabaiana,1,7,4,3,1,0,3,0,meio
+1991,2º Turno,4,Confiança,2,5,3,2,1,0,7,0,meio
+1991,2º Turno,4,Maruinense,3,4,4,2,0,2,4,4,meio
+1991,2º Turno,4,Amadense,4,4,4,1,2,1,5,5,meio
+1991,2º Turno,4,Sergipe,5,3,3,1,1,1,3,3,meio
+1991,2º Turno,4,Lagarto EC,6,3,4,1,1,2,3,6,meio
+1991,2º Turno,4,Estanciano,7,3,3,1,1,1,1,4,meio
+1991,2º Turno,4,Pirambu,8,2,3,0,2,1,1,2,rebaixamento
+1991,2º Turno,4,União-SE,9,1,4,0,1,3,3,6,rebaixamento
+1991,2º Turno,5,Itabaiana,1,8,5,3,2,0,3,0,meio
+1991,2º Turno,5,Confiança,2,6,4,2,2,0,7,0,meio
+1991,2º Turno,5,Sergipe,3,5,4,2,1,1,10,4,meio
+1991,2º Turno,5,Maruinense,4,5,5,2,1,2,5,5,meio
+1991,2º Turno,5,Amadense,5,4,4,1,2,1,5,5,meio
+1991,2º Turno,5,Lagarto EC,6,4,5,1,2,2,4,7,meio
+1991,2º Turno,5,União-SE,7,3,5,1,1,3,7,8,meio
+1991,2º Turno,5,Estanciano,8,3,4,1,1,2,2,11,rebaixamento
+1991,2º Turno,5,Pirambu,9,2,4,0,2,2,3,6,rebaixamento
+1991,2º Turno,6,Itabaiana,1,9,6,3,3,0,5,2,meio
+1991,2º Turno,6,Confiança,2,8,5,3,2,0,9,0,meio
+1991,2º Turno,6,Lagarto EC,3,6,6,2,2,2,5,7,meio
+1991,2º Turno,6,Sergipe,4,5,5,2,1,2,10,5,meio
+1991,2º Turno,6,Maruinense,5,5,5,2,1,2,5,5,meio
+1991,2º Turno,6,Amadense,6,5,5,1,3,1,7,7,meio
+1991,2º Turno,6,Estanciano,7,4,5,1,2,2,3,12,meio
+1991,2º Turno,6,União-SE,8,3,6,1,1,4,7,10,rebaixamento
+1991,2º Turno,6,Pirambu,9,3,5,0,3,2,4,7,rebaixamento
+1991,2º Turno,7,Confiança,1,9,6,3,3,0,9,0,meio
+1991,2º Turno,7,Itabaiana,2,9,6,3,3,0,5,2,meio
+1991,2º Turno,7,Sergipe,3,7,6,3,1,2,12,5,meio
+1991,2º Turno,7,Amadense,4,7,6,2,3,1,10,7,meio
+1991,2º Turno,7,Maruinense,5,6,6,2,2,2,5,5,meio
+1991,2º Turno,7,Lagarto EC,6,6,7,2,2,3,5,10,meio
+1991,2º Turno,7,Estanciano,7,6,6,2,2,2,6,13,meio
+1991,2º Turno,7,União-SE,8,3,7,1,1,5,8,13,rebaixamento
+1991,2º Turno,7,Pirambu,9,3,6,0,3,3,4,9,rebaixamento
+1991,2º Turno,8,Confiança,1,11,7,4,3,0,10,0,meio
+1991,2º Turno,8,Sergipe,2,9,7,4,1,2,14,6,meio
+1991,2º Turno,8,Itabaiana,3,9,7,3,3,1,6,4,meio
+1991,2º Turno,8,Maruinense,4,8,7,3,2,2,6,5,meio
+1991,2º Turno,8,Lagarto EC,5,8,8,3,2,3,7,10,meio
+1991,2º Turno,8,Amadense,6,7,7,2,3,2,10,8,meio
+1991,2º Turno,8,Estanciano,7,6,7,2,2,3,6,14,meio
+1991,2º Turno,8,União-SE,8,3,7,1,1,5,8,13,rebaixamento
+1991,2º Turno,8,Pirambu,9,3,7,0,3,4,4,11,rebaixamento
+1991,2º Turno,9,Sergipe,1,11,8,5,1,2,16,6,meio
+1991,2º Turno,9,Confiança,2,11,8,4,3,1,10,2,meio
+1991,2º Turno,9,Itabaiana,3,10,8,3,4,1,6,4,meio
+1991,2º Turno,9,Maruinense,4,8,8,3,2,3,6,6,meio
+1991,2º Turno,9,Lagarto EC,5,8,8,3,2,3,7,10,meio
+1991,2º Turno,9,Amadense,6,7,8,2,3,3,10,12,meio
+1991,2º Turno,9,Estanciano,7,7,8,2,3,3,6,14,meio
+1991,2º Turno,9,União-SE,8,5,8,2,1,5,12,13,rebaixamento
+1991,2º Turno,9,Pirambu,9,5,8,1,3,4,5,11,rebaixamento
+1991,2º Turno - Segunda fase,1,Itabaiana,1,2,1,1,0,0,2,1,meio
+1991,2º Turno - Segunda fase,1,Confiança,2,2,1,1,0,0,1,0,meio
+1991,2º Turno - Segunda fase,1,Sergipe,3,2,1,1,0,0,1,0,meio
+1991,2º Turno - Segunda fase,1,Maruinense,4,0,1,0,0,1,1,2,meio
+1991,2º Turno - Segunda fase,1,Amadense,5,0,1,0,0,1,0,1,meio
+1991,2º Turno - Segunda fase,1,União-SE,6,0,1,0,0,1,0,1,meio
+1991,2º Turno - Segunda fase,2,Itabaiana,1,4,2,2,0,0,4,1,meio
+1991,2º Turno - Segunda fase,2,Confiança,2,3,2,1,1,0,1,0,meio
+1991,2º Turno - Segunda fase,2,Amadense,3,2,2,1,0,1,2,1,meio
+1991,2º Turno - Segunda fase,2,Sergipe,4,2,2,1,0,1,1,2,meio
+1991,2º Turno - Segunda fase,2,Maruinense,5,1,2,0,1,1,1,2,meio
+1991,2º Turno - Segunda fase,2,União-SE,6,0,2,0,0,2,0,3,meio
+1991,2º Turno - Segunda fase,3,Itabaiana,1,6,3,3,0,0,6,1,meio
+1991,2º Turno - Segunda fase,3,Confiança,2,5,3,2,1,0,7,0,meio
+1991,2º Turno - Segunda fase,3,Sergipe,3,3,3,1,1,1,1,2,meio
+1991,2º Turno - Segunda fase,3,Amadense,4,2,3,1,0,2,2,3,meio
+1991,2º Turno - Segunda fase,3,Maruinense,5,2,3,0,2,1,1,2,meio
+1991,2º Turno - Segunda fase,3,União-SE,6,0,3,0,0,3,0,9,meio
+1991,2º Turno - Segunda fase,4,Itabaiana,1,8,4,4,0,0,7,1,meio
+1991,2º Turno - Segunda fase,4,Confiança,2,5,4,2,1,1,7,1,meio
+1991,2º Turno - Segunda fase,4,Sergipe,3,5,4,2,1,1,4,3,meio
+1991,2º Turno - Segunda fase,4,Amadense,4,2,4,1,0,3,3,6,meio
+1991,2º Turno - Segunda fase,4,União-SE,5,2,4,1,0,3,3,9,meio
+1991,2º Turno - Segunda fase,4,Maruinense,6,2,4,0,2,2,1,5,meio
+1991,2º Turno - Segunda fase,5,Itabaiana,1,10,5,5,0,0,8,1,meio
+1991,2º Turno - Segunda fase,5,Sergipe,2,7,5,3,1,1,6,4,meio
+1991,2º Turno - Segunda fase,5,Confiança,3,5,5,2,1,2,8,3,meio
+1991,2º Turno - Segunda fase,5,Maruinense,4,4,5,1,2,2,3,6,meio
+1991,2º Turno - Segunda fase,5,Amadense,5,2,5,1,0,4,4,8,meio
+1991,2º Turno - Segunda fase,5,União-SE,6,2,5,1,0,4,3,10,meio
+1991,2º Turno - Segunda fase,6,Itabaiana,1,11,6,5,1,0,8,1,meio
+1991,2º Turno - Segunda fase,6,Sergipe,2,9,6,4,1,1,7,4,meio
+1991,2º Turno - Segunda fase,6,Confiança,3,6,6,2,2,2,8,3,meio
+1991,2º Turno - Segunda fase,6,Maruinense,4,5,6,1,3,2,3,6,meio
+1991,2º Turno - Segunda fase,6,Amadense,5,3,6,1,1,4,4,8,meio
+1991,2º Turno - Segunda fase,6,União-SE,6,2,6,1,0,5,3,11,meio
+1991,2º Turno - Segunda fase,7,Itabaiana,1,11,7,5,1,1,9,3,meio
+1991,2º Turno - Segunda fase,7,Sergipe,2,11,7,5,1,1,9,5,meio
+1991,2º Turno - Segunda fase,7,Confiança,3,8,7,3,2,2,11,4,meio
+1991,2º Turno - Segunda fase,7,Maruinense,4,5,7,1,3,3,4,9,meio
+1991,2º Turno - Segunda fase,7,Amadense,5,4,7,1,2,4,4,8,meio
+1991,2º Turno - Segunda fase,7,União-SE,6,3,7,1,1,5,3,11,meio
+1991,2º Turno - Segunda fase,8,Itabaiana,1,13,8,6,1,1,11,3,meio
+1991,2º Turno - Segunda fase,8,Sergipe,2,13,8,6,1,1,10,5,meio
+1991,2º Turno - Segunda fase,8,Confiança,3,10,8,4,2,2,12,4,meio
+1991,2º Turno - Segunda fase,8,Maruinense,4,5,8,1,3,4,4,10,meio
+1991,2º Turno - Segunda fase,8,Amadense,5,4,8,1,2,5,4,10,meio
+1991,2º Turno - Segunda fase,8,União-SE,6,3,8,1,1,6,3,12,meio
+1991,2º Turno - Segunda fase,9,Itabaiana,1,15,9,7,1,1,16,4,meio
+1991,2º Turno - Segunda fase,9,Sergipe,2,14,9,6,2,1,10,5,meio
+1991,2º Turno - Segunda fase,9,Confiança,3,10,9,4,2,3,13,9,meio
+1991,2º Turno - Segunda fase,9,Maruinense,4,7,9,2,3,4,6,10,meio
+1991,2º Turno - Segunda fase,9,Amadense,5,5,9,1,3,5,4,10,meio
+1991,2º Turno - Segunda fase,9,União-SE,6,3,9,1,1,7,3,14,meio
+1991,2º Turno - Segunda fase,10,Itabaiana,1,16,10,7,2,1,17,5,meio
+1991,2º Turno - Segunda fase,10,Sergipe,2,16,10,7,2,1,12,5,meio
+1991,2º Turno - Segunda fase,10,Confiança,3,10,10,4,2,4,13,11,meio
+1991,2º Turno - Segunda fase,10,Maruinense,4,7,10,2,3,5,7,12,meio
+1991,2º Turno - Segunda fase,10,Amadense,5,7,10,2,3,5,6,11,meio
+1991,2º Turno - Segunda fase,10,União-SE,6,4,10,1,2,7,4,15,meio
 1992,1º Turno - Segunda fase,1,São Cristóvão (Carmópolis),1,2,1,1,0,0,2,1,meio
 1992,1º Turno - Segunda fase,1,Sergipe,2,2,1,1,0,0,1,0,meio
 1992,1º Turno - Segunda fase,1,Confiança,3,0,1,0,0,1,1,2,meio
@@ -731,6 +977,30 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,2º Turno - Fase final,6,Vasco-SE,2,9,6,2,3,1,7,5,meio
 1996,2º Turno - Fase final,6,Sergipe,3,8,6,2,2,2,6,6,meio
 1996,2º Turno - Fase final,6,Itabaiana,4,3,6,0,3,3,3,8,meio
+1997,Terceira fase,1,Confiança,1,3,1,1,0,0,3,0,meio
+1997,Terceira fase,1,Itabaiana,2,1,1,0,1,0,2,2,meio
+1997,Terceira fase,1,Sergipe,3,1,1,0,1,0,2,2,meio
+1997,Terceira fase,1,Gararu,4,0,1,0,0,1,0,3,meio
+1997,Terceira fase,2,Sergipe,1,4,2,1,1,0,4,3,meio
+1997,Terceira fase,2,Itabaiana,2,4,2,1,1,0,3,2,meio
+1997,Terceira fase,2,Confiança,3,3,2,1,0,1,3,1,meio
+1997,Terceira fase,2,Gararu,4,0,2,0,0,2,1,5,meio
+1997,Terceira fase,3,Sergipe,1,5,3,1,2,0,5,4,meio
+1997,Terceira fase,3,Confiança,2,4,3,1,1,1,4,2,meio
+1997,Terceira fase,3,Itabaiana,3,4,3,1,1,1,3,3,meio
+1997,Terceira fase,3,Gararu,4,3,3,1,0,2,2,5,meio
+1997,Terceira fase,4,Sergipe,1,8,4,2,2,0,10,4,meio
+1997,Terceira fase,4,Confiança,2,7,4,2,1,1,6,3,meio
+1997,Terceira fase,4,Itabaiana,3,4,4,1,1,2,3,8,meio
+1997,Terceira fase,4,Gararu,4,3,4,1,0,3,3,7,meio
+1997,Terceira fase,5,Sergipe,1,11,5,3,2,0,11,4,meio
+1997,Terceira fase,5,Confiança,2,7,5,2,1,2,6,4,meio
+1997,Terceira fase,5,Itabaiana,3,7,5,2,1,2,4,8,meio
+1997,Terceira fase,5,Gararu,4,3,5,1,0,4,3,8,meio
+1997,Terceira fase,6,Sergipe,1,11,6,3,2,1,11,9,meio
+1997,Terceira fase,6,Confiança,2,10,6,3,1,2,11,4,meio
+1997,Terceira fase,6,Itabaiana,3,8,6,2,2,2,7,11,meio
+1997,Terceira fase,6,Gararu,4,4,6,1,1,4,6,11,meio
 2000,1º Turno,1,Gararu,1,3,1,1,0,0,2,1,meio
 2000,1º Turno,1,Lagartense,2,3,1,1,0,0,2,1,meio
 2000,1º Turno,1,Amadense,3,3,1,1,0,0,1,0,meio
@@ -1025,6 +1295,186 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2001,Segunda fase,10,Amadense,4,10,10,3,1,6,9,20,meio
 2001,Segunda fase,10,São Cristóvão (Carmópolis),5,10,10,3,1,6,14,27,meio
 2001,Segunda fase,10,Gararu,6,7,10,2,1,7,8,22,meio
+2005,Fase única,1,Confiança,1,3,1,1,0,0,4,0,titulo
+2005,Fase única,1,Itabaiana,2,3,1,1,0,0,4,0,meio
+2005,Fase única,1,Sergipe,3,3,1,1,0,0,3,2,meio
+2005,Fase única,1,Olímpico-SE,4,1,1,0,1,0,2,2,meio
+2005,Fase única,1,Riachuelo-SE,5,1,1,0,1,0,2,2,meio
+2005,Fase única,1,Guarany-SE,6,1,1,0,1,0,1,1,meio
+2005,Fase única,1,Lagartense,7,1,1,0,1,0,1,1,meio
+2005,Fase única,1,Boca Júnior-SE,8,0,1,0,0,1,2,3,meio
+2005,Fase única,1,América-SE,9,0,1,0,0,1,0,4,rebaixamento
+2005,Fase única,1,Maruinense,10,0,1,0,0,1,0,4,rebaixamento
+2005,Fase única,2,Itabaiana,1,4,2,1,1,0,5,1,titulo
+2005,Fase única,2,Olímpico-SE,2,4,2,1,1,0,4,2,meio
+2005,Fase única,2,Sergipe,3,4,2,1,1,0,4,3,meio
+2005,Fase única,2,Lagartense,4,4,2,1,1,0,3,2,meio
+2005,Fase única,2,Guarany-SE,5,4,2,1,1,0,2,1,meio
+2005,Fase única,2,Boca Júnior-SE,6,3,2,1,0,1,6,3,meio
+2005,Fase única,2,Confiança,7,3,2,1,0,1,4,2,meio
+2005,Fase única,2,Riachuelo-SE,8,1,2,0,1,1,2,3,meio
+2005,Fase única,2,Maruinense,9,0,2,0,0,2,1,6,rebaixamento
+2005,Fase única,2,América-SE,10,0,2,0,0,2,0,8,rebaixamento
+2005,Fase única,3,Sergipe,1,7,3,2,1,0,6,4,titulo
+2005,Fase única,3,Guarany-SE,2,7,3,2,1,0,3,1,meio
+2005,Fase única,3,Boca Júnior-SE,3,6,3,2,0,1,7,3,meio
+2005,Fase única,3,Olímpico-SE,4,5,3,1,2,0,5,3,meio
+2005,Fase única,3,Lagartense,5,5,3,1,2,0,5,4,meio
+2005,Fase única,3,Itabaiana,6,4,3,1,1,1,5,2,meio
+2005,Fase única,3,Confiança,7,3,3,1,0,2,4,3,meio
+2005,Fase única,3,Riachuelo-SE,8,1,3,0,1,2,3,5,meio
+2005,Fase única,3,Maruinense,9,1,3,0,1,2,2,7,rebaixamento
+2005,Fase única,3,América-SE,10,1,3,0,1,2,2,10,rebaixamento
+2005,Fase única,4,Lagartense,1,8,4,2,2,0,7,5,titulo
+2005,Fase única,4,Guarany-SE,2,8,4,2,2,0,4,2,meio
+2005,Fase única,4,Boca Júnior-SE,3,7,4,2,1,1,8,4,meio
+2005,Fase única,4,Itabaiana,4,7,4,2,1,1,8,4,meio
+2005,Fase única,4,Sergipe,5,7,4,2,1,1,6,6,meio
+2005,Fase única,4,Olímpico-SE,6,6,4,1,3,0,6,4,meio
+2005,Fase única,4,Maruinense,7,4,4,1,1,2,4,7,meio
+2005,Fase única,4,Confiança,8,3,4,1,0,3,5,5,meio
+2005,Fase única,4,América-SE,9,2,4,0,2,2,3,11,rebaixamento
+2005,Fase única,4,Riachuelo-SE,10,1,4,0,1,3,5,8,rebaixamento
+2005,Fase única,5,Boca Júnior-SE,1,10,5,3,1,1,10,4,titulo
+2005,Fase única,5,Itabaiana,2,10,5,3,1,1,9,4,meio
+2005,Fase única,5,Sergipe,3,10,5,3,1,1,8,7,meio
+2005,Fase única,5,Lagartense,4,9,5,2,3,0,9,7,meio
+2005,Fase única,5,Guarany-SE,5,8,5,2,2,1,4,3,meio
+2005,Fase única,5,Olímpico-SE,6,7,5,1,4,0,8,6,meio
+2005,Fase única,5,Riachuelo-SE,7,4,5,1,1,3,7,9,meio
+2005,Fase única,5,Maruinense,8,4,5,1,1,3,4,9,meio
+2005,Fase única,5,Confiança,9,3,5,1,0,4,6,7,rebaixamento
+2005,Fase única,5,América-SE,10,2,5,0,2,3,4,13,rebaixamento
+2005,Fase única,6,Boca Júnior-SE,1,13,6,4,1,1,12,4,titulo
+2005,Fase única,6,Sergipe,2,13,6,4,1,1,10,7,meio
+2005,Fase única,6,Itabaiana,3,10,6,3,1,2,9,5,meio
+2005,Fase única,6,Guarany-SE,4,9,6,2,3,1,5,4,meio
+2005,Fase única,6,Lagartense,5,9,6,2,3,1,9,9,meio
+2005,Fase única,6,Riachuelo-SE,6,7,6,2,1,3,10,10,meio
+2005,Fase única,6,Olímpico-SE,7,7,6,1,4,1,8,8,meio
+2005,Fase única,6,Confiança,8,6,6,2,0,4,7,7,meio
+2005,Fase única,6,Maruinense,9,5,6,1,2,3,5,10,rebaixamento
+2005,Fase única,6,América-SE,10,2,6,0,2,4,5,16,rebaixamento
+2005,Fase única,7,Sergipe,1,14,7,4,2,1,13,10,titulo
+2005,Fase única,7,Boca Júnior-SE,2,13,7,4,1,2,12,6,meio
+2005,Fase única,7,Itabaiana,3,13,7,4,1,2,10,5,meio
+2005,Fase única,7,Riachuelo-SE,4,10,7,3,1,3,13,10,meio
+2005,Fase única,7,Guarany-SE,5,10,7,2,4,1,6,5,meio
+2005,Fase única,7,Lagartense,6,10,7,2,4,1,12,12,meio
+2005,Fase única,7,Confiança,7,9,7,3,0,4,9,7,meio
+2005,Fase única,7,Olímpico-SE,8,8,7,1,5,1,9,9,meio
+2005,Fase única,7,Maruinense,9,5,7,1,2,4,5,13,rebaixamento
+2005,Fase única,7,América-SE,10,2,7,0,2,5,5,17,rebaixamento
+2005,Fase única,8,Sergipe,1,17,8,5,2,1,14,10,titulo
+2005,Fase única,8,Itabaiana,2,16,8,5,1,2,12,5,meio
+2005,Fase única,8,Boca Júnior-SE,3,14,8,4,2,2,13,7,meio
+2005,Fase única,8,Riachuelo-SE,4,11,8,3,2,3,14,11,meio
+2005,Fase única,8,Guarany-SE,5,11,8,2,5,1,7,6,meio
+2005,Fase única,8,Lagartense,6,11,8,2,5,1,13,13,meio
+2005,Fase única,8,Confiança,7,9,8,3,0,5,9,8,meio
+2005,Fase única,8,Maruinense,8,8,8,2,2,4,7,13,meio
+2005,Fase única,8,Olímpico-SE,9,8,8,1,5,2,9,11,rebaixamento
+2005,Fase única,8,América-SE,10,2,8,0,2,6,5,19,rebaixamento
+2005,Fase única,9,Sergipe,1,20,9,6,2,1,17,11,titulo
+2005,Fase única,9,Boca Júnior-SE,2,17,9,5,2,2,14,7,meio
+2005,Fase única,9,Itabaiana,3,17,9,5,2,2,14,7,meio
+2005,Fase única,9,Confiança,4,12,9,4,0,5,10,8,meio
+2005,Fase única,9,Lagartense,5,12,9,2,6,1,15,15,meio
+2005,Fase única,9,Riachuelo-SE,6,11,9,3,2,4,14,12,meio
+2005,Fase única,9,Guarany-SE,7,11,9,2,5,2,8,9,meio
+2005,Fase única,9,Olímpico-SE,8,9,9,1,6,2,11,13,meio
+2005,Fase única,9,Maruinense,9,8,9,2,2,5,7,14,rebaixamento
+2005,Fase única,9,América-SE,10,3,9,0,3,6,7,21,rebaixamento
+2005,Fase única,10,Sergipe,1,23,10,7,2,1,19,11,titulo
+2005,Fase única,10,Itabaiana,2,20,10,6,2,2,17,7,meio
+2005,Fase única,10,Boca Júnior-SE,3,17,10,5,2,3,14,9,meio
+2005,Fase única,10,Confiança,4,13,10,4,1,5,11,9,meio
+2005,Fase única,10,Lagartense,5,13,10,2,7,1,17,17,meio
+2005,Fase única,10,Olímpico-SE,6,12,10,2,6,2,12,13,meio
+2005,Fase única,10,Guarany-SE,7,12,10,2,6,2,10,11,meio
+2005,Fase única,10,Riachuelo-SE,8,11,10,3,2,5,14,13,meio
+2005,Fase única,10,Maruinense,9,8,10,2,2,6,7,17,rebaixamento
+2005,Fase única,10,América-SE,10,4,10,0,4,6,8,22,rebaixamento
+2005,Fase única,11,Sergipe,1,24,11,7,3,1,21,13,titulo
+2005,Fase única,11,Itabaiana,2,21,11,6,3,2,19,9,meio
+2005,Fase única,11,Boca Júnior-SE,3,17,11,5,2,4,14,11,meio
+2005,Fase única,11,Lagartense,4,16,11,3,7,1,21,19,meio
+2005,Fase única,11,Olímpico-SE,5,15,11,3,6,2,14,14,meio
+2005,Fase única,11,Confiança,6,13,11,4,1,6,12,11,meio
+2005,Fase única,11,Guarany-SE,7,13,11,2,7,2,11,12,meio
+2005,Fase única,11,Riachuelo-SE,8,12,11,3,3,5,15,14,meio
+2005,Fase única,11,Maruinense,9,8,11,2,2,7,9,21,rebaixamento
+2005,Fase única,11,América-SE,10,7,11,1,4,6,10,22,rebaixamento
+2005,Fase única,12,Sergipe,1,27,12,8,3,1,26,14,titulo
+2005,Fase única,12,Itabaiana,2,24,12,7,3,2,24,12,meio
+2005,Fase única,12,Lagartense,3,19,12,4,7,1,26,23,meio
+2005,Fase única,12,Olímpico-SE,4,18,12,4,6,2,15,14,meio
+2005,Fase única,12,Boca Júnior-SE,5,17,12,5,2,5,17,16,meio
+2005,Fase única,12,Confiança,6,16,12,5,1,6,13,11,meio
+2005,Fase única,12,Guarany-SE,7,13,12,2,7,3,11,13,meio
+2005,Fase única,12,Riachuelo-SE,8,12,12,3,3,6,16,19,meio
+2005,Fase única,12,Maruinense,9,8,12,2,2,8,9,22,rebaixamento
+2005,Fase única,12,América-SE,10,7,12,1,4,7,14,27,rebaixamento
+2005,Fase única,13,Itabaiana,1,27,13,8,3,2,25,12,titulo
+2005,Fase única,13,Sergipe,2,27,13,8,3,2,26,15,meio
+2005,Fase única,13,Lagartense,3,22,13,5,7,1,28,23,meio
+2005,Fase única,13,Olímpico-SE,4,21,13,5,6,2,18,14,meio
+2005,Fase única,13,Boca Júnior-SE,5,17,13,5,2,6,17,19,meio
+2005,Fase única,13,Confiança,6,16,13,5,1,7,13,13,meio
+2005,Fase única,13,Guarany-SE,7,13,13,2,7,4,12,16,meio
+2005,Fase única,13,Riachuelo-SE,8,12,13,3,3,7,16,20,meio
+2005,Fase única,13,Maruinense,9,11,13,3,2,8,10,22,rebaixamento
+2005,Fase única,13,América-SE,10,10,13,2,4,7,17,28,rebaixamento
+2005,Fase única,14,Sergipe,1,30,14,9,3,2,29,17,titulo
+2005,Fase única,14,Itabaiana,2,28,14,8,4,2,27,14,meio
+2005,Fase única,14,Lagartense,3,23,14,5,8,1,31,26,meio
+2005,Fase única,14,Olímpico-SE,4,22,14,5,7,2,21,17,meio
+2005,Fase única,14,Boca Júnior-SE,5,20,14,6,2,6,22,20,meio
+2005,Fase única,14,Confiança,6,19,14,6,1,7,17,14,meio
+2005,Fase única,14,Guarany-SE,7,14,14,2,8,4,14,18,meio
+2005,Fase única,14,Riachuelo-SE,8,12,14,3,3,8,17,24,meio
+2005,Fase única,14,Maruinense,9,11,14,3,2,9,11,27,rebaixamento
+2005,Fase única,14,América-SE,10,10,14,2,4,8,19,31,rebaixamento
+2005,Fase única,15,Itabaiana,1,31,15,9,4,2,28,14,titulo
+2005,Fase única,15,Sergipe,2,31,15,9,4,2,31,19,meio
+2005,Fase única,15,Lagartense,3,26,15,6,8,1,37,28,meio
+2005,Fase única,15,Olímpico-SE,4,23,15,5,8,2,23,19,meio
+2005,Fase única,15,Boca Júnior-SE,5,20,15,6,2,7,24,26,meio
+2005,Fase única,15,Confiança,6,19,15,6,1,8,17,15,meio
+2005,Fase única,15,Guarany-SE,7,15,15,2,9,4,15,19,meio
+2005,Fase única,15,América-SE,8,13,15,3,4,8,21,32,meio
+2005,Fase única,15,Riachuelo-SE,9,12,15,3,3,9,18,26,rebaixamento
+2005,Fase única,15,Maruinense,10,12,15,3,3,9,12,28,rebaixamento
+2005,Fase única,16,Itabaiana,1,34,16,10,4,2,30,15,titulo
+2005,Fase única,16,Sergipe,2,31,16,9,4,3,31,20,meio
+2005,Fase única,16,Lagartense,3,29,16,7,8,1,38,28,meio
+2005,Fase única,16,Boca Júnior-SE,4,23,16,7,2,7,27,27,meio
+2005,Fase única,16,Olímpico-SE,5,23,16,5,8,3,23,21,meio
+2005,Fase única,16,Confiança,6,19,16,6,1,9,18,18,meio
+2005,Fase única,16,Guarany-SE,7,18,16,3,9,4,17,19,meio
+2005,Fase única,16,Riachuelo-SE,8,15,16,4,3,9,21,28,meio
+2005,Fase única,16,América-SE,9,13,16,3,4,9,22,34,rebaixamento
+2005,Fase única,16,Maruinense,10,12,16,3,3,10,14,31,rebaixamento
+2005,Fase única,17,Itabaiana,1,35,17,10,5,2,30,15,titulo
+2005,Fase única,17,Sergipe,2,34,17,10,4,3,33,21,meio
+2005,Fase única,17,Lagartense,3,30,17,7,9,1,39,29,meio
+2005,Fase única,17,Olímpico-SE,4,24,17,5,9,3,23,21,meio
+2005,Fase única,17,Boca Júnior-SE,5,23,17,7,2,8,29,31,meio
+2005,Fase única,17,Guarany-SE,6,21,17,4,9,4,21,21,meio
+2005,Fase única,17,Confiança,7,19,17,6,1,10,19,20,meio
+2005,Fase única,17,Riachuelo-SE,8,16,17,4,4,9,22,29,meio
+2005,Fase única,17,Maruinense,9,15,17,4,3,10,19,32,rebaixamento
+2005,Fase única,17,América-SE,10,13,17,3,4,10,23,39,rebaixamento
+2005,Fase única,18,Itabaiana,1,38,18,11,5,2,33,15,titulo
+2005,Fase única,18,Sergipe,2,37,18,11,4,3,34,21,meio
+2005,Fase única,18,Lagartense,3,30,18,7,9,2,39,32,meio
+2005,Fase única,18,Boca Júnior-SE,4,24,18,7,3,8,31,33,meio
+2005,Fase única,18,Olímpico-SE,5,24,18,5,9,4,24,23,meio
+2005,Fase única,18,Confiança,6,22,18,7,1,10,23,20,meio
+2005,Fase única,18,Guarany-SE,7,21,18,4,9,5,21,22,meio
+2005,Fase única,18,Riachuelo-SE,8,17,18,4,5,9,24,31,meio
+2005,Fase única,18,América-SE,9,16,18,4,4,10,25,40,rebaixamento
+2005,Fase única,18,Maruinense,10,15,18,4,3,11,19,36,rebaixamento
 2006,Fase única,1,Itabaiana,1,3,1,1,0,0,3,1,titulo
 2006,Fase única,1,Confiança,2,3,1,1,0,0,2,1,meio
 2006,Fase única,1,Pirambu,3,3,1,1,0,0,2,1,meio
@@ -1205,6 +1655,210 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2006,Fase única,18,Amadense,8,7,10,1,4,5,9,16,meio
 2006,Fase única,18,Boca Júnior-SE,9,7,10,1,4,5,7,19,rebaixamento
 2006,Fase única,18,Riachuelo-SE,10,3,9,0,3,6,9,25,rebaixamento
+2007,Primeira fase,1,Olímpico-SE,1,3,1,1,0,0,3,1,meio
+2007,Primeira fase,1,Itabaiana,2,3,1,1,0,0,2,0,meio
+2007,Primeira fase,1,Sergipe,3,3,1,1,0,0,2,0,meio
+2007,Primeira fase,1,Pirambu,4,3,1,1,0,0,2,1,meio
+2007,Primeira fase,1,Confiança,5,3,1,1,0,0,1,0,meio
+2007,Primeira fase,1,São Cristóvão-SE,6,0,1,0,0,1,1,2,meio
+2007,Primeira fase,1,América-SE,7,0,1,0,0,1,0,1,meio
+2007,Primeira fase,1,Lagartense,8,0,1,0,0,1,1,3,meio
+2007,Primeira fase,1,Amadense,9,0,1,0,0,1,0,2,rebaixamento
+2007,Primeira fase,1,Guarany-SE,10,0,1,0,0,1,0,2,rebaixamento
+2007,Primeira fase,2,Confiança,1,6,2,2,0,0,4,0,meio
+2007,Primeira fase,2,Pirambu,2,6,2,2,0,0,4,2,meio
+2007,Primeira fase,2,Itabaiana,3,4,2,1,1,0,4,2,meio
+2007,Primeira fase,2,Sergipe,4,4,2,1,1,0,4,2,meio
+2007,Primeira fase,2,América-SE,5,3,2,1,0,1,3,1,meio
+2007,Primeira fase,2,Olímpico-SE,6,3,2,1,0,1,4,3,meio
+2007,Primeira fase,2,Lagartense,7,3,2,1,0,1,4,4,meio
+2007,Primeira fase,2,Guarany-SE,8,0,2,0,0,2,1,5,meio
+2007,Primeira fase,2,São Cristóvão-SE,9,0,2,0,0,2,1,5,rebaixamento
+2007,Primeira fase,2,Amadense,10,0,2,0,0,2,0,5,rebaixamento
+2007,Primeira fase,3,Confiança,1,7,3,2,1,0,6,2,meio
+2007,Primeira fase,3,Itabaiana,2,7,3,2,1,0,7,4,meio
+2007,Primeira fase,3,Pirambu,3,7,3,2,1,0,6,4,meio
+2007,Primeira fase,3,Olímpico-SE,4,6,3,2,0,1,6,4,meio
+2007,Primeira fase,3,Sergipe,5,5,3,1,2,0,5,3,meio
+2007,Primeira fase,3,Lagartense,6,4,3,1,1,1,5,5,meio
+2007,Primeira fase,3,América-SE,7,3,3,1,0,2,5,4,meio
+2007,Primeira fase,3,São Cristóvão-SE,8,3,3,1,0,2,2,5,meio
+2007,Primeira fase,3,Guarany-SE,9,0,3,0,0,3,2,7,rebaixamento
+2007,Primeira fase,3,Amadense,10,0,3,0,0,3,0,6,rebaixamento
+2007,Primeira fase,4,Pirambu,1,10,4,3,1,0,10,5,meio
+2007,Primeira fase,4,Itabaiana,2,8,4,2,2,0,8,5,meio
+2007,Primeira fase,4,Olímpico-SE,3,7,4,2,1,1,9,7,meio
+2007,Primeira fase,4,Confiança,4,7,4,2,1,1,6,4,meio
+2007,Primeira fase,4,América-SE,5,6,4,2,0,2,9,7,meio
+2007,Primeira fase,4,Sergipe,6,6,4,1,3,0,8,6,meio
+2007,Primeira fase,4,Lagartense,7,4,4,1,1,2,8,9,meio
+2007,Primeira fase,4,São Cristóvão-SE,8,4,4,1,1,2,3,6,meio
+2007,Primeira fase,4,Amadense,9,3,4,1,0,3,2,6,rebaixamento
+2007,Primeira fase,4,Guarany-SE,10,0,4,0,0,4,3,11,rebaixamento
+2007,Primeira fase,5,Itabaiana,1,11,5,3,2,0,10,6,meio
+2007,Primeira fase,5,Olímpico-SE,2,10,5,3,1,1,11,7,meio
+2007,Primeira fase,5,Pirambu,3,10,5,3,1,1,10,7,meio
+2007,Primeira fase,5,Sergipe,4,9,5,2,3,0,10,6,meio
+2007,Primeira fase,5,Confiança,5,8,5,2,2,1,8,6,meio
+2007,Primeira fase,5,América-SE,6,6,5,2,0,3,9,10,meio
+2007,Primeira fase,5,Lagartense,7,5,5,1,2,2,10,11,meio
+2007,Primeira fase,5,São Cristóvão-SE,8,4,5,1,1,3,3,8,meio
+2007,Primeira fase,5,Guarany-SE,9,3,5,1,0,4,6,11,rebaixamento
+2007,Primeira fase,5,Amadense,10,3,5,1,0,4,3,8,rebaixamento
+2007,Primeira fase,6,Itabaiana,1,14,6,4,2,0,11,6,meio
+2007,Primeira fase,6,Olímpico-SE,2,11,6,3,2,1,12,8,meio
+2007,Primeira fase,6,Confiança,3,11,6,3,2,1,10,7,meio
+2007,Primeira fase,6,Pirambu,4,11,6,3,2,1,10,7,meio
+2007,Primeira fase,6,Sergipe,5,10,6,2,4,0,11,7,meio
+2007,Primeira fase,6,América-SE,6,7,6,2,1,3,9,10,meio
+2007,Primeira fase,6,Lagartense,7,5,6,1,2,3,10,12,meio
+2007,Primeira fase,6,São Cristóvão-SE,8,5,6,1,2,3,4,9,meio
+2007,Primeira fase,6,Amadense,9,4,6,1,1,4,4,9,rebaixamento
+2007,Primeira fase,6,Guarany-SE,10,3,6,1,0,5,7,13,rebaixamento
+2007,Primeira fase,7,Itabaiana,1,14,7,4,2,1,15,11,meio
+2007,Primeira fase,7,Pirambu,2,14,7,4,2,1,15,11,meio
+2007,Primeira fase,7,Confiança,3,14,7,4,2,1,13,9,meio
+2007,Primeira fase,7,Olímpico-SE,4,11,7,3,2,2,14,11,meio
+2007,Primeira fase,7,América-SE,5,10,7,3,1,3,11,11,meio
+2007,Primeira fase,7,Sergipe,6,10,7,2,4,1,12,9,meio
+2007,Primeira fase,7,São Cristóvão-SE,7,8,7,2,2,3,6,9,meio
+2007,Primeira fase,7,Amadense,8,7,7,2,1,4,6,10,meio
+2007,Primeira fase,7,Lagartense,9,5,7,1,2,4,11,14,rebaixamento
+2007,Primeira fase,7,Guarany-SE,10,3,7,1,0,6,7,15,rebaixamento
+2007,Primeira fase,8,Itabaiana,1,17,8,5,2,1,19,11,meio
+2007,Primeira fase,8,Pirambu,2,17,8,5,2,1,16,11,meio
+2007,Primeira fase,8,Confiança,3,14,8,4,2,2,13,13,meio
+2007,Primeira fase,8,Sergipe,4,13,8,3,4,1,13,9,meio
+2007,Primeira fase,8,Olímpico-SE,5,12,8,3,3,2,14,11,meio
+2007,Primeira fase,8,América-SE,6,11,8,3,2,3,11,11,meio
+2007,Primeira fase,8,Lagartense,7,8,8,2,2,4,12,14,meio
+2007,Primeira fase,8,São Cristóvão-SE,8,8,8,2,2,4,6,10,meio
+2007,Primeira fase,8,Amadense,9,7,8,2,1,5,6,11,rebaixamento
+2007,Primeira fase,8,Guarany-SE,10,3,8,1,0,7,7,16,rebaixamento
+2007,Primeira fase,9,Itabaiana,1,17,9,5,2,2,19,12,meio
+2007,Primeira fase,9,Pirambu,2,17,9,5,2,2,17,13,meio
+2007,Primeira fase,9,Olímpico-SE,3,15,9,4,3,2,15,11,meio
+2007,Primeira fase,9,Confiança,4,15,9,4,3,2,13,13,meio
+2007,Primeira fase,9,Sergipe,5,14,9,3,5,1,13,9,meio
+2007,Primeira fase,9,Lagartense,6,11,9,3,2,4,14,15,meio
+2007,Primeira fase,9,América-SE,7,11,9,3,2,4,12,13,meio
+2007,Primeira fase,9,São Cristóvão-SE,8,11,9,3,2,4,8,11,meio
+2007,Primeira fase,9,Amadense,9,8,9,2,2,5,6,11,rebaixamento
+2007,Primeira fase,9,Guarany-SE,10,4,9,1,1,7,7,16,rebaixamento
+2007,Primeira fase,10,Olímpico-SE,1,18,10,5,3,2,16,11,meio
+2007,Primeira fase,10,Pirambu,2,18,10,5,3,2,17,13,meio
+2007,Primeira fase,10,Itabaiana,3,17,10,5,2,3,20,14,meio
+2007,Primeira fase,10,Sergipe,4,17,10,4,5,1,15,9,meio
+2007,Primeira fase,10,Confiança,5,16,10,4,4,2,13,13,meio
+2007,Primeira fase,10,América-SE,6,12,10,3,3,4,12,13,meio
+2007,Primeira fase,10,São Cristóvão-SE,7,12,10,3,3,4,8,11,meio
+2007,Primeira fase,10,Lagartense,8,11,10,3,2,5,14,16,meio
+2007,Primeira fase,10,Amadense,9,8,10,2,2,6,6,13,rebaixamento
+2007,Primeira fase,10,Guarany-SE,10,7,10,2,1,7,9,17,rebaixamento
+2007,Primeira fase,11,Pirambu,1,21,11,6,3,2,23,16,meio
+2007,Primeira fase,11,Sergipe,2,20,11,5,5,1,17,9,meio
+2007,Primeira fase,11,Confiança,3,19,11,5,4,2,14,13,meio
+2007,Primeira fase,11,Olímpico-SE,4,18,11,5,3,3,19,17,meio
+2007,Primeira fase,11,Itabaiana,5,17,11,5,2,4,20,16,meio
+2007,Primeira fase,11,Lagartense,6,14,11,4,2,5,15,16,meio
+2007,Primeira fase,11,América-SE,7,13,11,3,4,4,12,13,meio
+2007,Primeira fase,11,São Cristóvão-SE,8,12,11,3,3,5,8,12,meio
+2007,Primeira fase,11,Amadense,9,9,11,2,3,6,6,13,rebaixamento
+2007,Primeira fase,11,Guarany-SE,10,7,11,2,1,8,9,18,rebaixamento
+2007,Primeira fase,12,Confiança,1,22,12,6,4,2,17,15,meio
+2007,Primeira fase,12,Pirambu,2,21,12,6,3,3,25,19,meio
+2007,Primeira fase,12,Sergipe,3,21,12,5,6,1,17,9,meio
+2007,Primeira fase,12,Olímpico-SE,4,19,12,5,4,3,20,18,meio
+2007,Primeira fase,12,Itabaiana,5,17,12,5,2,5,20,17,meio
+2007,Primeira fase,12,América-SE,6,16,12,4,4,4,13,13,meio
+2007,Primeira fase,12,Lagartense,7,15,12,4,3,5,15,16,meio
+2007,Primeira fase,12,São Cristóvão-SE,8,13,12,3,4,5,9,13,meio
+2007,Primeira fase,12,Amadense,9,10,12,2,4,6,7,14,rebaixamento
+2007,Primeira fase,12,Guarany-SE,10,8,12,2,2,8,10,19,rebaixamento
+2007,Primeira fase,13,Confiança,1,25,13,7,4,2,19,16,meio
+2007,Primeira fase,13,Olímpico-SE,2,22,13,6,4,3,22,19,meio
+2007,Primeira fase,13,Pirambu,3,21,13,6,3,4,26,22,meio
+2007,Primeira fase,13,Sergipe,4,21,13,5,6,2,18,11,meio
+2007,Primeira fase,13,América-SE,5,19,13,5,4,4,14,13,meio
+2007,Primeira fase,13,Itabaiana,6,18,13,5,3,5,21,18,meio
+2007,Primeira fase,13,Lagartense,7,15,13,4,3,6,15,17,meio
+2007,Primeira fase,13,São Cristóvão-SE,8,14,13,3,5,5,10,14,meio
+2007,Primeira fase,13,Guarany-SE,9,11,13,3,2,8,13,20,rebaixamento
+2007,Primeira fase,13,Amadense,10,10,13,2,4,7,8,16,rebaixamento
+2007,Primeira fase,14,Confiança,1,28,14,8,4,2,20,16,meio
+2007,Primeira fase,14,Sergipe,2,24,14,6,6,2,21,13,meio
+2007,Primeira fase,14,América-SE,3,22,14,6,4,4,16,14,meio
+2007,Primeira fase,14,Olímpico-SE,4,22,14,6,4,4,23,26,meio
+2007,Primeira fase,14,Itabaiana,5,21,14,6,3,5,22,18,meio
+2007,Primeira fase,14,Pirambu,6,21,14,6,3,5,28,25,meio
+2007,Primeira fase,14,São Cristóvão-SE,7,17,14,4,5,5,17,15,meio
+2007,Primeira fase,14,Lagartense,8,15,14,4,3,7,15,18,meio
+2007,Primeira fase,14,Guarany-SE,9,11,14,3,2,9,14,22,rebaixamento
+2007,Primeira fase,14,Amadense,10,10,14,2,4,8,8,17,rebaixamento
+2007,Primeira fase,15,Confiança,1,31,15,9,4,2,22,17,meio
+2007,Primeira fase,15,Sergipe,2,27,15,7,6,2,22,13,meio
+2007,Primeira fase,15,Olímpico-SE,3,25,15,7,4,4,24,26,meio
+2007,Primeira fase,15,Itabaiana,4,24,15,7,3,5,25,18,meio
+2007,Primeira fase,15,América-SE,5,23,15,6,5,4,17,15,meio
+2007,Primeira fase,15,Pirambu,6,22,15,6,4,5,29,26,meio
+2007,Primeira fase,15,São Cristóvão-SE,7,17,15,4,5,6,17,16,meio
+2007,Primeira fase,15,Lagartense,8,15,15,4,3,8,15,21,meio
+2007,Primeira fase,15,Guarany-SE,9,11,15,3,2,10,15,24,rebaixamento
+2007,Primeira fase,15,Amadense,10,10,15,2,4,9,8,18,rebaixamento
+2007,Primeira fase,16,Confiança,1,32,16,9,5,2,23,18,meio
+2007,Primeira fase,16,Itabaiana,2,27,16,8,3,5,26,18,meio
+2007,Primeira fase,16,Sergipe,3,27,16,7,6,3,22,14,meio
+2007,Primeira fase,16,América-SE,4,26,16,7,5,4,18,15,meio
+2007,Primeira fase,16,Olímpico-SE,5,26,16,7,5,4,25,27,meio
+2007,Primeira fase,16,Pirambu,6,22,16,6,4,6,29,27,meio
+2007,Primeira fase,16,São Cristóvão-SE,7,17,16,4,5,7,17,17,meio
+2007,Primeira fase,16,Lagartense,8,16,16,4,4,8,15,21,meio
+2007,Primeira fase,16,Guarany-SE,9,14,16,4,2,10,16,24,rebaixamento
+2007,Primeira fase,16,Amadense,10,11,16,2,5,9,8,18,rebaixamento
+2007,Primeira fase,17,Confiança,1,35,17,10,5,2,24,18,meio
+2007,Primeira fase,17,América-SE,2,29,17,8,5,4,20,15,meio
+2007,Primeira fase,17,Itabaiana,3,27,17,8,3,6,26,19,meio
+2007,Primeira fase,17,Sergipe,4,27,17,7,6,4,23,16,meio
+2007,Primeira fase,17,Olímpico-SE,5,26,17,7,5,5,25,29,meio
+2007,Primeira fase,17,Pirambu,6,25,17,7,4,6,34,27,meio
+2007,Primeira fase,17,São Cristóvão-SE,7,18,17,4,6,7,17,17,meio
+2007,Primeira fase,17,Guarany-SE,8,17,17,5,2,10,18,25,meio
+2007,Primeira fase,17,Lagartense,9,17,17,4,5,8,15,21,rebaixamento
+2007,Primeira fase,17,Amadense,10,11,17,2,5,10,8,23,rebaixamento
+2007,Primeira fase,18,Confiança,1,35,18,10,5,3,25,22,meio
+2007,Primeira fase,18,América-SE,2,32,18,9,5,4,22,15,meio
+2007,Primeira fase,18,Itabaiana,3,30,18,9,3,6,29,20,meio
+2007,Primeira fase,18,Sergipe,4,30,18,8,6,4,27,17,meio
+2007,Primeira fase,18,Pirambu,5,26,18,7,5,6,36,29,meio
+2007,Primeira fase,18,Olímpico-SE,6,26,18,7,5,6,26,32,meio
+2007,Primeira fase,18,Guarany-SE,7,20,18,6,2,10,20,26,meio
+2007,Primeira fase,18,São Cristóvão-SE,8,18,18,4,6,8,17,19,meio
+2007,Primeira fase,18,Lagartense,9,18,18,4,6,8,17,23,rebaixamento
+2007,Primeira fase,18,Amadense,10,11,18,2,5,11,9,25,rebaixamento
+2007,Fase final,1,Sergipe,1,3,1,1,0,0,3,0,titulo
+2007,Fase final,1,América-SE,2,1,1,0,1,0,0,0,meio
+2007,Fase final,1,Itabaiana,3,1,1,0,1,0,0,0,meio
+2007,Fase final,1,Confiança,4,0,1,0,0,1,0,3,meio
+2007,Fase final,2,América-SE,1,4,2,1,1,0,3,1,titulo
+2007,Fase final,2,Sergipe,2,3,2,1,0,1,4,3,meio
+2007,Fase final,2,Confiança,3,3,2,1,0,1,1,3,meio
+2007,Fase final,2,Itabaiana,4,1,2,0,1,1,0,1,meio
+2007,Fase final,3,América-SE,1,7,3,2,1,0,5,2,titulo
+2007,Fase final,3,Sergipe,2,6,3,2,0,1,7,5,meio
+2007,Fase final,3,Confiança,3,3,3,1,0,2,2,5,meio
+2007,Fase final,3,Itabaiana,4,1,3,0,1,2,2,4,meio
+2007,Fase final,4,América-SE,1,7,4,2,1,1,7,5,titulo
+2007,Fase final,4,Sergipe,2,6,4,2,0,2,7,6,meio
+2007,Fase final,4,Confiança,3,6,4,2,0,2,5,7,meio
+2007,Fase final,4,Itabaiana,4,4,4,1,1,2,3,4,meio
+2007,Fase final,5,América-SE,1,10,5,3,1,1,9,6,titulo
+2007,Fase final,5,Confiança,2,9,5,3,0,2,7,8,meio
+2007,Fase final,5,Sergipe,3,6,5,2,0,3,8,8,meio
+2007,Fase final,5,Itabaiana,4,4,5,1,1,3,4,6,meio
+2007,Fase final,6,América-SE,1,11,6,3,2,1,10,7,titulo
+2007,Fase final,6,Sergipe,2,9,6,3,0,3,10,8,meio
+2007,Fase final,6,Confiança,3,9,6,3,0,3,7,10,meio
+2007,Fase final,6,Itabaiana,4,5,6,1,2,3,5,7,meio
 2008,Primeira fase,1,Itabaiana,1,3,1,1,0,0,3,0,meio
 2008,Primeira fase,1,Sergipe,2,3,1,1,0,0,3,0,meio
 2008,Primeira fase,1,São Cristóvão-SE,3,3,1,1,0,0,1,0,meio
@@ -1433,6 +2087,210 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2009,Segunda fase,6,Confiança,2,10,6,3,1,2,11,10,meio
 2009,Segunda fase,6,Sete de Junho,3,10,6,3,1,2,8,8,meio
 2009,Segunda fase,6,Itabaiana,4,1,6,0,1,5,2,8,meio
+2010,Primeira fase,1,Confiança,1,3,1,1,0,0,4,3,meio
+2010,Primeira fase,1,Olímpico-SE,2,3,1,1,0,0,2,1,meio
+2010,Primeira fase,1,Guarany-SE,3,3,1,1,0,0,1,0,meio
+2010,Primeira fase,1,América-SE,4,1,1,0,1,0,3,3,meio
+2010,Primeira fase,1,São Domingos-SE,5,1,1,0,1,0,3,3,meio
+2010,Primeira fase,1,Riachuelo-SE,6,1,1,0,1,0,1,1,meio
+2010,Primeira fase,1,Sete de Junho,7,1,1,0,1,0,1,1,meio
+2010,Primeira fase,1,River Plate-SE,8,0,1,0,0,1,3,4,meio
+2010,Primeira fase,1,Itabaiana,9,0,1,0,0,1,1,2,rebaixamento
+2010,Primeira fase,1,Sergipe,10,0,1,0,0,1,0,1,rebaixamento
+2010,Primeira fase,2,Confiança,1,6,2,2,0,0,6,3,meio
+2010,Primeira fase,2,Olímpico-SE,2,4,2,1,1,0,4,3,meio
+2010,Primeira fase,2,Riachuelo-SE,3,4,2,1,1,0,2,1,meio
+2010,Primeira fase,2,Guarany-SE,4,3,2,1,0,1,1,1,meio
+2010,Primeira fase,2,Sete de Junho,5,2,2,0,2,0,3,3,meio
+2010,Primeira fase,2,São Domingos-SE,6,2,2,0,2,0,3,3,meio
+2010,Primeira fase,2,River Plate-SE,7,1,2,0,1,1,5,6,meio
+2010,Primeira fase,2,Sergipe,8,1,2,0,1,1,2,3,meio
+2010,Primeira fase,2,Itabaiana,9,1,2,0,1,1,1,2,rebaixamento
+2010,Primeira fase,2,América-SE,10,1,2,0,1,1,3,5,rebaixamento
+2010,Primeira fase,3,Confiança,1,9,3,3,0,0,8,4,meio
+2010,Primeira fase,3,Olímpico-SE,2,7,3,2,1,0,6,3,meio
+2010,Primeira fase,3,Riachuelo-SE,3,5,3,1,2,0,2,1,meio
+2010,Primeira fase,3,Itabaiana,4,4,3,1,1,1,3,3,meio
+2010,Primeira fase,3,Sergipe,5,4,3,1,1,1,3,3,meio
+2010,Primeira fase,3,Guarany-SE,6,3,3,1,0,2,2,3,meio
+2010,Primeira fase,3,River Plate-SE,7,2,3,0,2,1,5,6,meio
+2010,Primeira fase,3,São Domingos-SE,8,2,3,0,2,1,4,5,meio
+2010,Primeira fase,3,Sete de Junho,9,2,3,0,2,1,3,4,rebaixamento
+2010,Primeira fase,3,América-SE,10,1,3,0,1,2,3,7,rebaixamento
+2010,Primeira fase,4,Confiança,1,12,4,4,0,0,11,5,meio
+2010,Primeira fase,4,Olímpico-SE,2,10,4,3,1,0,8,3,meio
+2010,Primeira fase,4,River Plate-SE,3,5,4,1,2,1,8,7,meio
+2010,Primeira fase,4,Itabaiana,4,5,4,1,2,1,3,3,meio
+2010,Primeira fase,4,Riachuelo-SE,5,5,4,1,2,1,3,4,meio
+2010,Primeira fase,4,América-SE,6,4,4,1,1,2,5,7,meio
+2010,Primeira fase,4,Sergipe,7,4,4,1,1,2,4,6,meio
+2010,Primeira fase,4,Guarany-SE,8,3,4,1,0,3,2,5,meio
+2010,Primeira fase,4,Sete de Junho,9,3,4,0,3,1,3,4,rebaixamento
+2010,Primeira fase,4,São Domingos-SE,10,2,4,0,2,2,4,7,rebaixamento
+2010,Primeira fase,5,Confiança,1,12,5,4,0,1,12,7,meio
+2010,Primeira fase,5,Olímpico-SE,2,10,5,3,1,1,8,5,meio
+2010,Primeira fase,5,River Plate-SE,3,8,5,2,2,1,10,7,meio
+2010,Primeira fase,5,Itabaiana,4,8,5,2,2,1,5,4,meio
+2010,Primeira fase,5,Sergipe,5,7,5,2,1,2,9,10,meio
+2010,Primeira fase,5,São Domingos-SE,6,5,5,1,2,2,6,7,meio
+2010,Primeira fase,5,Riachuelo-SE,7,5,5,1,2,2,3,6,meio
+2010,Primeira fase,5,América-SE,8,4,5,1,1,3,9,12,meio
+2010,Primeira fase,5,Guarany-SE,9,4,5,1,1,3,4,7,rebaixamento
+2010,Primeira fase,5,Sete de Junho,10,4,5,0,4,1,5,6,rebaixamento
+2010,Primeira fase,6,Olímpico-SE,1,13,6,4,1,1,11,7,meio
+2010,Primeira fase,6,Confiança,2,12,6,4,0,2,14,10,meio
+2010,Primeira fase,6,River Plate-SE,3,8,6,2,2,2,10,8,meio
+2010,Primeira fase,6,Itabaiana,4,8,6,2,2,2,6,6,meio
+2010,Primeira fase,6,Sergipe,5,8,6,2,2,2,10,11,meio
+2010,Primeira fase,6,América-SE,6,7,6,2,1,3,11,13,meio
+2010,Primeira fase,6,Guarany-SE,7,7,6,2,1,3,5,7,meio
+2010,Primeira fase,6,Sete de Junho,8,7,6,1,4,1,8,8,meio
+2010,Primeira fase,6,São Domingos-SE,9,6,6,1,3,2,7,8,rebaixamento
+2010,Primeira fase,6,Riachuelo-SE,10,5,6,1,2,3,5,9,rebaixamento
+2010,Primeira fase,7,Olímpico-SE,1,16,7,5,1,1,13,7,meio
+2010,Primeira fase,7,Confiança,2,13,7,4,1,2,16,12,meio
+2010,Primeira fase,7,River Plate-SE,3,11,7,3,2,2,11,8,meio
+2010,Primeira fase,7,Itabaiana,4,11,7,3,2,2,8,6,meio
+2010,Primeira fase,7,Guarany-SE,5,8,7,2,2,3,7,9,meio
+2010,Primeira fase,7,Riachuelo-SE,6,8,7,2,2,3,7,9,meio
+2010,Primeira fase,7,Sergipe,7,8,7,2,2,3,10,13,meio
+2010,Primeira fase,7,América-SE,8,7,7,2,1,4,11,15,meio
+2010,Primeira fase,7,Sete de Junho,9,7,7,1,4,2,8,10,rebaixamento
+2010,Primeira fase,7,São Domingos-SE,10,6,7,1,3,3,7,9,rebaixamento
+2010,Primeira fase,8,Olímpico-SE,1,16,8,5,1,2,13,8,meio
+2010,Primeira fase,8,Itabaiana,2,14,8,4,2,2,13,6,meio
+2010,Primeira fase,8,Confiança,3,14,8,4,2,2,16,12,meio
+2010,Primeira fase,8,River Plate-SE,4,11,8,3,2,3,11,9,meio
+2010,Primeira fase,8,Guarany-SE,5,11,8,3,2,3,8,9,meio
+2010,Primeira fase,8,América-SE,6,10,8,3,1,4,12,15,meio
+2010,Primeira fase,8,São Domingos-SE,7,9,8,2,3,3,10,9,meio
+2010,Primeira fase,8,Sergipe,8,9,8,2,3,3,10,13,meio
+2010,Primeira fase,8,Riachuelo-SE,9,8,8,2,2,4,7,14,rebaixamento
+2010,Primeira fase,8,Sete de Junho,10,7,8,1,4,3,8,13,rebaixamento
+2010,Primeira fase,9,Olímpico-SE,1,19,9,6,1,2,15,9,meio
+2010,Primeira fase,9,Itabaiana,2,14,9,4,2,3,14,8,meio
+2010,Primeira fase,9,Confiança,3,14,9,4,2,3,17,14,meio
+2010,Primeira fase,9,River Plate-SE,4,14,9,4,2,3,13,10,meio
+2010,Primeira fase,9,América-SE,5,13,9,4,1,4,14,15,meio
+2010,Primeira fase,9,Guarany-SE,6,12,9,3,3,3,10,11,meio
+2010,Primeira fase,9,São Domingos-SE,7,10,9,2,4,3,12,11,meio
+2010,Primeira fase,9,Sergipe,8,10,9,2,4,3,11,14,meio
+2010,Primeira fase,9,Riachuelo-SE,9,9,9,2,3,4,8,15,rebaixamento
+2010,Primeira fase,9,Sete de Junho,10,7,9,1,4,4,8,15,rebaixamento
+2010,Primeira fase,10,Olímpico-SE,1,19,10,6,1,3,15,10,meio
+2010,Primeira fase,10,Itabaiana,2,17,10,5,2,3,15,8,meio
+2010,Primeira fase,10,River Plate-SE,3,17,10,5,2,3,14,10,meio
+2010,Primeira fase,10,América-SE,4,16,10,5,1,4,15,15,meio
+2010,Primeira fase,10,Confiança,5,14,10,4,2,4,17,15,meio
+2010,Primeira fase,10,Guarany-SE,6,13,10,3,4,3,11,12,meio
+2010,Primeira fase,10,Sergipe,7,11,10,2,5,3,12,15,meio
+2010,Primeira fase,10,São Domingos-SE,8,10,10,2,4,4,12,12,meio
+2010,Primeira fase,10,Sete de Junho,9,10,10,2,4,4,9,15,rebaixamento
+2010,Primeira fase,10,Riachuelo-SE,10,9,10,2,3,5,8,16,rebaixamento
+2010,Primeira fase,11,Itabaiana,1,20,11,6,2,3,17,9,meio
+2010,Primeira fase,11,Olímpico-SE,2,20,11,6,2,3,18,13,meio
+2010,Primeira fase,11,River Plate-SE,3,20,11,6,2,3,15,10,meio
+2010,Primeira fase,11,América-SE,4,17,11,5,2,4,16,16,meio
+2010,Primeira fase,11,Confiança,5,15,11,4,3,4,18,16,meio
+2010,Primeira fase,11,Guarany-SE,6,14,11,3,5,3,13,14,meio
+2010,Primeira fase,11,Sergipe,7,12,11,2,6,3,15,18,meio
+2010,Primeira fase,11,São Domingos-SE,8,10,11,2,4,5,13,14,meio
+2010,Primeira fase,11,Sete de Junho,9,10,11,2,4,5,9,16,rebaixamento
+2010,Primeira fase,11,Riachuelo-SE,10,10,11,2,4,5,10,18,rebaixamento
+2010,Primeira fase,12,River Plate-SE,1,23,12,7,2,3,17,10,meio
+2010,Primeira fase,12,Itabaiana,2,21,12,6,3,3,18,10,meio
+2010,Primeira fase,12,Olímpico-SE,3,21,12,6,3,3,20,15,meio
+2010,Primeira fase,12,Confiança,4,18,12,5,3,4,21,18,meio
+2010,Primeira fase,12,América-SE,5,18,12,5,3,4,18,18,meio
+2010,Primeira fase,12,Guarany-SE,6,15,12,3,6,3,14,15,meio
+2010,Primeira fase,12,Sete de Junho,7,13,12,3,4,5,13,18,meio
+2010,Primeira fase,12,Sergipe,8,12,12,2,6,4,17,22,meio
+2010,Primeira fase,12,São Domingos-SE,9,10,12,2,4,6,15,17,rebaixamento
+2010,Primeira fase,12,Riachuelo-SE,10,10,12,2,4,6,10,20,rebaixamento
+2010,Primeira fase,13,Itabaiana,1,24,13,7,3,3,19,10,meio
+2010,Primeira fase,13,River Plate-SE,2,23,13,7,2,4,17,12,meio
+2010,Primeira fase,13,Olímpico-SE,3,21,13,6,3,4,20,16,meio
+2010,Primeira fase,13,Confiança,4,19,13,5,4,4,21,18,meio
+2010,Primeira fase,13,América-SE,5,19,13,5,4,4,20,20,meio
+2010,Primeira fase,13,Guarany-SE,6,16,13,3,7,3,16,17,meio
+2010,Primeira fase,13,Sergipe,7,15,13,3,6,4,19,22,meio
+2010,Primeira fase,13,São Domingos-SE,8,13,13,3,4,6,16,17,meio
+2010,Primeira fase,13,Sete de Junho,9,13,13,3,4,6,13,19,rebaixamento
+2010,Primeira fase,13,Riachuelo-SE,10,11,13,2,5,6,10,20,rebaixamento
+2010,Primeira fase,14,Itabaiana,1,27,14,8,3,3,22,11,meio
+2010,Primeira fase,14,River Plate-SE,2,24,14,7,3,4,18,13,meio
+2010,Primeira fase,14,Olímpico-SE,3,22,14,6,4,4,21,17,meio
+2010,Primeira fase,14,Confiança,4,19,14,5,4,5,22,21,meio
+2010,Primeira fase,14,América-SE,5,19,14,5,4,5,20,22,meio
+2010,Primeira fase,14,Sergipe,6,18,14,4,6,4,21,22,meio
+2010,Primeira fase,14,São Domingos-SE,7,16,14,4,4,6,18,18,meio
+2010,Primeira fase,14,Sete de Junho,8,16,14,4,4,6,15,20,meio
+2010,Primeira fase,14,Guarany-SE,9,16,14,3,7,4,17,19,rebaixamento
+2010,Primeira fase,14,Riachuelo-SE,10,11,14,2,5,7,11,22,rebaixamento
+2010,Primeira fase,15,Itabaiana,1,27,15,8,3,4,23,13,meio
+2010,Primeira fase,15,Olímpico-SE,2,25,15,7,4,4,23,17,meio
+2010,Primeira fase,15,River Plate-SE,3,24,15,7,3,5,19,15,meio
+2010,Primeira fase,15,América-SE,4,22,15,6,4,5,22,23,meio
+2010,Primeira fase,15,Confiança,5,20,15,5,5,5,24,23,meio
+2010,Primeira fase,15,São Domingos-SE,6,19,15,5,4,6,20,19,meio
+2010,Primeira fase,15,Guarany-SE,7,19,15,4,7,4,19,20,meio
+2010,Primeira fase,15,Sergipe,8,18,15,4,6,5,22,24,meio
+2010,Primeira fase,15,Sete de Junho,9,17,15,4,5,6,17,22,rebaixamento
+2010,Primeira fase,15,Riachuelo-SE,10,11,15,2,5,8,11,24,rebaixamento
+2010,Primeira fase,16,Olímpico-SE,1,28,16,8,4,4,25,17,meio
+2010,Primeira fase,16,Itabaiana,2,27,16,8,3,5,24,15,meio
+2010,Primeira fase,16,River Plate-SE,3,27,16,8,3,5,21,15,meio
+2010,Primeira fase,16,América-SE,4,25,16,7,4,5,24,23,meio
+2010,Primeira fase,16,Confiança,5,23,16,6,5,5,28,23,meio
+2010,Primeira fase,16,Sergipe,6,21,16,5,6,5,24,25,meio
+2010,Primeira fase,16,São Domingos-SE,7,19,16,5,4,7,20,21,meio
+2010,Primeira fase,16,Guarany-SE,8,19,16,4,7,5,19,24,meio
+2010,Primeira fase,16,Sete de Junho,9,17,16,4,5,7,17,24,rebaixamento
+2010,Primeira fase,16,Riachuelo-SE,10,11,16,2,5,9,11,26,rebaixamento
+2010,Primeira fase,17,Itabaiana,1,30,17,9,3,5,26,15,meio
+2010,Primeira fase,17,River Plate-SE,2,30,17,9,3,5,23,15,meio
+2010,Primeira fase,17,Olímpico-SE,3,29,17,8,5,4,27,19,meio
+2010,Primeira fase,17,Confiança,4,26,17,7,5,5,31,24,meio
+2010,Primeira fase,17,América-SE,5,25,17,7,4,6,24,25,meio
+2010,Primeira fase,17,São Domingos-SE,6,22,17,6,4,7,23,23,meio
+2010,Primeira fase,17,Sergipe,7,21,17,5,6,6,25,28,meio
+2010,Primeira fase,17,Guarany-SE,8,20,17,4,8,5,21,26,meio
+2010,Primeira fase,17,Sete de Junho,9,17,17,4,5,8,19,27,rebaixamento
+2010,Primeira fase,17,Riachuelo-SE,10,11,17,2,5,10,11,28,rebaixamento
+2010,Primeira fase,18,River Plate-SE,1,33,18,10,3,5,26,16,meio
+2010,Primeira fase,18,Itabaiana,2,30,18,9,3,6,27,18,meio
+2010,Primeira fase,18,Confiança,3,29,18,8,5,5,34,26,meio
+2010,Primeira fase,18,Olímpico-SE,4,29,18,8,5,5,29,22,meio
+2010,Primeira fase,18,América-SE,5,28,18,8,4,6,28,27,meio
+2010,Primeira fase,18,São Domingos-SE,6,25,18,7,4,7,25,23,meio
+2010,Primeira fase,18,Sergipe,7,22,18,5,7,6,25,28,meio
+2010,Primeira fase,18,Guarany-SE,8,20,18,4,8,6,21,28,meio
+2010,Primeira fase,18,Sete de Junho,9,17,18,4,5,9,21,31,rebaixamento
+2010,Primeira fase,18,Riachuelo-SE,10,12,18,2,6,10,11,28,rebaixamento
+2010,Segunda fase,1,Confiança,1,1,1,0,1,0,2,2,titulo
+2010,Segunda fase,1,River Plate-SE,2,1,1,0,1,0,2,2,meio
+2010,Segunda fase,1,Itabaiana,3,1,1,0,1,0,1,1,meio
+2010,Segunda fase,1,Olímpico-SE,4,1,1,0,1,0,1,1,meio
+2010,Segunda fase,2,River Plate-SE,1,4,2,1,1,0,4,3,titulo
+2010,Segunda fase,2,Olímpico-SE,2,4,2,1,1,0,3,2,meio
+2010,Segunda fase,2,Confiança,3,1,2,0,1,1,3,4,meio
+2010,Segunda fase,2,Itabaiana,4,1,2,0,1,1,2,3,meio
+2010,Segunda fase,3,River Plate-SE,1,5,3,1,2,0,4,3,titulo
+2010,Segunda fase,3,Olímpico-SE,2,5,3,1,2,0,3,2,meio
+2010,Segunda fase,3,Confiança,3,4,3,1,1,1,6,5,meio
+2010,Segunda fase,3,Itabaiana,4,1,3,0,1,2,3,6,meio
+2010,Segunda fase,4,River Plate-SE,1,8,4,2,2,0,6,4,titulo
+2010,Segunda fase,4,Confiança,2,7,4,2,1,1,7,5,meio
+2010,Segunda fase,4,Olímpico-SE,3,5,4,1,2,1,4,4,meio
+2010,Segunda fase,4,Itabaiana,4,1,4,0,1,3,3,7,meio
+2010,Segunda fase,5,River Plate-SE,1,11,5,3,2,0,7,4,titulo
+2010,Segunda fase,5,Confiança,2,7,5,2,1,2,7,6,meio
+2010,Segunda fase,5,Olímpico-SE,3,6,5,1,3,1,4,4,meio
+2010,Segunda fase,5,Itabaiana,4,2,5,0,2,3,3,7,meio
+2010,Segunda fase,6,River Plate-SE,1,12,6,3,3,0,8,5,titulo
+2010,Segunda fase,6,Confiança,2,10,6,3,1,2,10,8,meio
+2010,Segunda fase,6,Olímpico-SE,3,6,6,1,3,2,6,7,meio
+2010,Segunda fase,6,Itabaiana,4,3,6,0,3,3,4,8,meio
 2013,Segunda fase,1,Itabaiana,1,3,1,1,0,0,5,0,meio
 2013,Segunda fase,1,Socorrense-SE,2,3,1,1,0,0,5,2,meio
 2013,Segunda fase,1,River Plate-SE,3,3,1,1,0,0,2,1,meio

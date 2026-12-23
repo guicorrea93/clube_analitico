@@ -8,9 +8,9 @@ do estado (1979); antes, os clubes de Mato Grosso do Sul jogavam o Mato-Grossens
 Nenhum título dividido. Edições sem jogos em nenhuma fonte entram só com campeão e vice (7: 1984, 1986, 1989-1993).
 
 **Fontes:** RSSSF Brasil (`tablesfq/ms{ano}.htm`: 1979-1983, 1985, 1987, 1988 e 1994-2024: jogos, fases, datas, autores
-e tabelas; o site estava fora do ar em 22/12/2026 e as páginas vieram do Internet Archive); ogol (calendário de cada
+e tabelas; o site estava fora do ar em 22/12/2026 e as páginas vieram do Internet Archive, iguais às do site); ogol (calendário de cada
 edição e o código de cada clube; jogos de 2008 a 2026); Futebol Nacional (futebolnacional.com.br; D-60) em 1998, 2020 e
-2023 (a página tem menos de 90% dos jogos dele) e em 2025-2026 (sem página), e o resumo da competição (campeão e vice);
+2023 (a página tem menos de 90% dos jogos dele) e em 2025 (sem página), e o resumo da competição (campeão e vice);
 Wikipédia em português (artigo "Campeonato Sul-Mato-Grossense de Futebol": campeão e vice).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela,
@@ -67,7 +67,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2023 | RSSSF + ogol | 10 | 54 (54) | 135 | 131 | 0 / 0 | Costa Rica EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 54 (54) | 134 | 123 | 9 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 10 | 55 (55) | 158 | 152 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 10 | 55 (55) | 146 | 143 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 10 | 55 (55) | 146 | 140 | 6 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -378,7 +378,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- jogos do Futebol Nacional (55): a RSSSF Brasil não tem a página (o site estava fora do ar e o Internet Archive não tem cópia); o Futebol Nacional tem 55 jogos com placar
+- placar diferente no ogol — Operário-MS x Corumbaense (2026-03-18): RSSSF 2-1, ogol 1-0; fica o da RSSSF
 
 ## Identidade dos clubes
 

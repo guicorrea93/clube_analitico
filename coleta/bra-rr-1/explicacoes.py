@@ -13,7 +13,7 @@ INTRO = [
     "",
     "**Fontes:** RSSSF Brasil (`tablesr/rr{ano}.htm` e `rr199597.htm`: jogos, fases, datas, autores e tabelas); ogol",
     "(calendário de cada edição e o código de cada clube; jogos de 2008 a 2026); Futebol Nacional (futebolnacional.com.br;",
-    "D-60) em 1954, 1983, 1984, 2021 e 2023-2026 (edicoes.FUTEBOL_NACIONAL), e o resumo da competição (campeão e vice);",
+    "D-60) em 1954, 1983, 1984, 2021, 2024 e 2025 (edicoes.FUTEBOL_NACIONAL), e o resumo da competição (campeão e vice);",
     "Wikipédia em português (artigo \"Campeonato Roraimense de Futebol\", seção \"O Estadual\": campeão e vice).",
     "",
     "**Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela,",

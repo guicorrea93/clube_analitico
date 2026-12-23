@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; seção 3, item 1).
+Última atualização: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -128,15 +128,15 @@ As 27 posições foram conferidas no PDF.
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | **pronto** (16/12; falta o agente 1 carregar) |
 | 16 | PB | 5.507 | `bra-pb-1` Paraibano | **pronto** (16/12; falta o agente 1 carregar) |
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | **pronto** (16/12; falta o agente 1 carregar) |
-| 18 | SE | 5.082 | `bra-se-1` Sergipano | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
+| 18 | SE | 5.082 | `bra-se-1` Sergipano | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive, conferidas com o site: iguais) |
 | 19 | DF | 3.633 | `bra-df-1` Brasiliense | **pronto** (22/12; falta o agente 1 carregar) |
-| 20 | PI | 3.545 | `bra-pi-1` Piauiense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
+| 20 | PI | 3.545 | `bra-pi-1` Piauiense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive, conferidas com o site: iguais) |
 | 21 | ES | 2.623 | `bra-es-1` Capixaba | **pronto** (23/12; falta o agente 1 carregar) |
 | 22 | TO | 2.435 | `bra-to-1` Tocantinense | **pronto** (23/12; falta o agente 1 carregar) |
-| 23 | AC | 2.306 | `bra-ac-1` Acreano | **pronto** (22/12; falta o agente 1 carregar; 42 páginas do Internet Archive) |
+| 23 | AC | 2.306 | `bra-ac-1` Acreano | **pronto** (22/12; falta o agente 1 carregar; 42 páginas do Internet Archive, conferidas com o site: iguais) |
 | 24 | RO | 1.648 | `bra-ro-1` Rondoniense | **pronto** (22/12; falta o agente 1 carregar) |
-| 25 | RR | 1.598 | `bra-rr-1` Roraimense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
-| 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive) |
+| 25 | RR | 1.598 | `bra-rr-1` Roraimense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive, conferidas com o site: iguais) |
+| 26 | MS | 1.450 | `bra-ms-1` Sul-Mato-Grossense | **pronto** (22/12; falta o agente 1 carregar; páginas do Internet Archive, conferidas com o site: iguais) |
 | 27 | AP | 1.375 | `bra-ap-1` Amapaense | **pronto** (23/12; falta o agente 1 carregar) |
 
 Já prontos fora dos estaduais de 1ª divisão: Séries C e D, Copa do Brasil e Paulista A2 (`bra-sp-2`, que pela ordem nova
@@ -190,8 +190,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      pela Wikipédia e pelo Futebol Nacional. Vice por duas das três fontes; 1987: Corumbaense (a final da página; a
      Wikipédia dá o Operário; decisão do Guilherme); 1986, 1989, 1990 e 1991 só pela Wikipédia, com nota (decisão do
      Guilherme).
-   - Jogos: RSSSF (`tablesfq/ms{ano}.htm`: 1979-1983, 1985, 1987, 1988 e 1994-2024); ogol de 2008 a 2026; Futebol Nacional
-     em 1998, 2020 e 2023 (D-60) e em 2025-2026 (sem página). Sem jogos (só pódio): 1984 (só a campanha do campeão e a final
+   - Jogos: RSSSF (`tablesfq/ms{ano}.htm`: 1979-1983, 1985, 1987, 1988, 1994-2024 e 2026); ogol de 2008 a 2026; Futebol
+     Nacional em 1998, 2020 e 2023 (D-60) e em 2025 (sem página). Sem jogos (só pódio): 1984 (só a campanha do campeão e a final
      jogada de novo em 1985, com nota; decisão do Guilherme), 1986, 1989-1991 (sem página), 1992 e 1993 (só a
      classificação final).
    - Clubes: o Operário de Campo Grande (3374) e o Operário Atlético Clube, de Dourados (o "Operário de Dourados" do
@@ -213,8 +213,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      1979 Atlético Roraima; 2025 e 2026 (GAS) pela Wikipédia e pelo Futebol Nacional. Vice por duas das três fontes
      (Wikipédia, Futebol Nacional e a tabela ou a final da página); com uma fonte só, ou nenhuma, indefinido.
    - Jogos: RSSSF (`tablesr/rr{ano}.htm` e `rr199597.htm`: 1953, 1961, 1970, 1974, 1977, 1978, 1981, 1985, 1986 e
-     1995-2022); ogol de 2008 a 2026; Futebol Nacional em 1983 e 1984 (sem página), 1954, 2021 e 2024 (D-60) e 2023, 2025 e
-     2026 (sem página). Sem jogos (só pódio): 29 edições (as 27 com 0 a 2 jogos em todas as fontes e 1989 e 1994, com uns
+     1995-2023 e 2026, as de 2023 e 2026 baixadas do site em 23/12); ogol de 2008 a 2026; Futebol Nacional em 1983 e
+     1984 (sem página), 1954, 2021 e 2024 (D-60) e 2025 (sem página). Sem jogos (só pódio): 29 edições (as 27 com 0 a 2 jogos em todas as fontes e 1989 e 1994, com uns
      poucos jogos soltos; decisão do Guilherme).
    - Clubes: o River (15722, fundado em 1973) pelo ogol; Flamengo, Operário, Rio Branco, São Francisco e São Paulo só pela
      RSSSF (`rs-rr1-`), sem casar com os homônimos de outros estados; "Roraima" é o Atlético Roraima e "Sampaio"/"Grêmio"
@@ -303,7 +303,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela ou a final da página); sem vice em 1943, 1945,
      1947, 1969 (sem acordo), 1975 e nas 42 ligas; 2025: Fluminense (o resumo do Futebol Nacional dá o Altos, por erro).
    - Jogos: RSSSF (`tablesfq/pi{ano}.htm`: 1955, só os do Ríver, 1960-1965, 1970, 1971, 1973-1977, 1981, 1983, 1984,
-     1986-1991 e 1995-2024, menos 2022); ogol de 2000 a 2026 (2025 e 2026 só nele: sem página da RSSSF); Futebol Nacional
+     1986-1991, 1995-2024, menos 2022, e 2026, baixada do site em 23/12); ogol de 2000 a 2026 (2025 só nele: sem página
+     da RSSSF); Futebol Nacional
      em 1950 (sem página) e em 1978, 1980 e 2022 (D-60). Sem jogos (só pódio): 70 edições (as 42 ligas; da Federação,
      1941-1949, 1951-1954, 1956-1959, 1966-1969, 1972, 1979, 1985, 1992-1994 e 1982, com 3 jogos: decisão do Guilherme).
    - Clubes: o Parnahyba SC é o Parnaíba do ogol (3384, de 1913); o Paysandu de Parnaíba é o 62016 do ogol
@@ -399,8 +400,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
      indefinido (1969).
    - Jogos: RSSSF (`tablessz/se{ano}.htm`: 1918, 1943-1954, 1956-1961, 1972-2026); ogol de 2001 a 2026; Futebol Nacional
      em 1968-1971 (sem página) e onde a RSSSF tiver menos de 90% dos jogos dele (D-60: 1918 entrou na coleta). Sem jogos
-     (só pódio): 25 edições do escopo (1920-1924, 1927-1929, 1932-1937, 1939-1942, 1955, 1962-1967) e 1990, 1991 e 1997
-     (páginas que não vieram com o site fora do ar; baixar de novo).
+     (só pódio): 25 edições do escopo (1920-1924, 1927-1929, 1932-1937, 1939-1942, 1955, 1962-1967); 1990, 1991 e 1997
+     entram com os jogos das páginas, baixadas do site em 23/12 (como 2005, 2007, 2010 e 2022, que vinham do ogol).
    - Clubes: três Olímpicos (Aracaju/Pirambu 15728, Itabaianinha 3372); Lagarto EC (241324) até 1998 x Lagarto FC (2009);
      São Cristóvão de Carmópolis até 2003 x o do ogol (2006); o Riachuelo duplicado no ogol (3424 = 39066).
    - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.

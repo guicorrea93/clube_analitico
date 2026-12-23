@@ -1260,7 +1260,7 @@ OBS_EDICAO: dict[str, list[str]] = {
              "de 02/06, interrompido por invasão de campo) e ficam de fora"],
     **{a: ["jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele"] for a in ("1998", "2020", "2023")},
     **{a: ["jogos do Futebol Nacional: a RSSSF Brasil não tem a página (o site estava fora do ar em 22/12/2026)"]
-       for a in ("2025", "2026")},
+       for a in ("2025",)},
 }
 
 def _sem_cidade(n: str) -> str:

@@ -4,11 +4,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 1. O que temos
 
-- **Edições:** 103, de 1918 a 2026; sem nenhum jogo: 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967, 1990, 1991, 1997.
-- **Jogos:** 6752; **gols:** 17967; **gols com autor:** 2604 (14%); **cartões:** 0.
+- **Edições:** 103, de 1918 a 2026; sem nenhum jogo: 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967.
+- **Jogos:** 7119; **gols:** 18767; **gols com autor:** 3022 (16%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 46 temporadas com artilheiro (53 linhas, com empates).
-- **Classificação final:** 75 temporadas; **rodada a rodada:** 24 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1777 linhas.
+- **Classificação final:** 78 temporadas; **rodada a rodada:** 29 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 2012 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,10 +22,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 147 tabelas fecham com os jogos e 123 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1954, 1956, 1957, 1958, 1959, 1960, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1992, 1994, 1995, 1996, 1998, 2000, 2002, 2003, 2004, 2006, 2008, 2009, 2011, 2012, 2014, 2016, 2017, 2018, 2024, 2026.
-- Temporadas sem tabela para conferir: 1918, 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1990, 1991, 1997, 1999, 2005, 2007, 2010, 2022.
-- Temporadas com menos jogos do que o ogol: 2017 (88 de 89), 2018 (61 de 62), 2022 (55 de 56).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 169 tabelas fecham com os jogos e 137 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1943, 1944, 1945, 1947, 1948, 1949, 1952, 1953, 1954, 1956, 1957, 1958, 1959, 1960, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1994, 1995, 1996, 1997, 1998, 2000, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012, 2014, 2016, 2017, 2018, 2022, 2024, 2026.
+- Temporadas sem tabela para conferir: 1918, 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1999.
+- Temporadas com menos jogos do que o ogol: 2017 (88 de 89), 2018 (61 de 62).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -39,12 +39,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 355 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1080 | 92% | 0% | 1% | 0% | 0% | 0% | 7% | 0.0 |
 | 1980s | 1102 | 99% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1009 | 99% | 0% | 30% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1104 | 100% | 9% | 78% | 0% | 0% | 0% | 21% | 0.0 |
-| 2010s | 913 | 100% | 96% | 68% | 0% | 0% | 12% | 56% | 0.0 |
-| 2020s | 378 | 100% | 100% | 62% | 0% | 0% | 0% | 54% | 0.0 |
+| 1990s | 1375 | 99% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1104 | 100% | 9% | 95% | 0% | 0% | 0% | 22% | 0.0 |
+| 2010s | 913 | 100% | 96% | 79% | 0% | 0% | 12% | 68% | 0.0 |
+| 2020s | 379 | 100% | 100% | 75% | 0% | 0% | 0% | 68% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 5833; ogol: 538; Futebol Nacional: 381.
+**Fonte de cada jogo:** RSSSF Brasil: 6549; Futebol Nacional: 381; ogol: 189.
 
 ## 5. Formato ao longo do tempo
 
@@ -81,10 +81,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979 a 1980: 12 clubes
 - 1981 a 1988: 8 clubes
 - 1989: 7 clubes
-- 1990 a 1991:  clubes
-- 1992: 9 clubes
-- 1993 a 1996: 10 clubes
-- 1997:  clubes
+- 1990 a 1992: 9 clubes
+- 1993 a 1997: 10 clubes
 - 1998: 9 clubes
 - 1999: 8 clubes
 - 2000: 12 clubes
@@ -141,14 +139,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 1986: pontos corridos
 - 1987: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1988 a 1989: pontos corridos
-- 1990 a 1991: 
+- 1988 a 1990: pontos corridos
+- 1991: pontos corridos + mata-mata
 - 1992: pontos corridos + mata-mata + pontos corridos
 - 1993 a 1994: pontos corridos
 - 1995: pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata
 - 1996: 2 grupos + mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata
-- 1997: 
-- 1998 a 1999: pontos corridos
+- 1997 a 1999: pontos corridos
 - 2000: pontos corridos + 2 grupos + pontos corridos + 2 grupos + mata-mata + pontos corridos
 - 2001: pontos corridos + mata-mata
 - 2002: 2 grupos + pontos corridos + mata-mata
@@ -159,11 +156,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012: 2 grupos + mata-mata + pontos corridos
 - 2013 a 2019: pontos corridos + mata-mata
 - 2020: pontos corridos
-- 2021: pontos corridos + mata-mata
-- 2022: 2 grupos + mata-mata
-- 2023 a 2026: pontos corridos + mata-mata
+- 2021 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (33); Final (29); 1º Turno (25); 2º Turno (25); Fase regional (16); Segunda fase (16); Fase final (15); Semifinal (12); 2º Turno - Segunda fase (11); 2º Turno - Final (10); 1º Turno - Segunda fase (9); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); 4º Turno (4); 1º Turno - Fase final (4); Quartas de final (4); Terceira fase (3); 2º Turno - Desempate (3); 1º Turno - Desempate (3); Fase única (2); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); Disputa do 3º lugar (2); Torneio de rebaixamento (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 2º Turno - Semifinal (1); 3º Turno - Final (1); Desempate do vice (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (33); Final (28); 1º Turno (26); 2º Turno (26); Segunda fase (17); Fase final (17); Fase regional (16); 2º Turno - Segunda fase (12); 2º Turno - Final (11); Semifinal (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Terceira fase (5); Fase única (4); 4º Turno (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); 2º Turno - Semifinal (2); Disputa do 3º lugar (2); Torneio de rebaixamento (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 3º Turno - Final (1); Desempate do vice (1).
 
 **Observações das edições:**
 
@@ -197,9 +192,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1970: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - 1971: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - 1982: título dividido entre Itabaiana e Sergipe (RSSSF, Futebol Nacional e Wikipédia)
-- 1990: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; sem jogos: página da RSSSF a baixar (o site estava fora do ar)
-- 1991: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar
-- 1997: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar
 - 2000: campeão: Sergipe (RSSSF; decisão do Guilherme); a Wikipédia dá o título "sub judice" e conta também o Confiança, que pede o título na Justiça (Globo Esporte, 11/06/2013); o Futebol Nacional não dá campeão
 
 ## 6. Campeões, acessos, rebaixados e punições
@@ -225,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 42 no total; quem mais teve: Propriá (4), América-SE (3), Maruinense (3), Pirambu (3), Estanciano (3), Lagarto EC (2), Santa Cruz (Estância) (2), Olímpico-SE (2).
+**Rebaixamentos:** 50 no total; quem mais teve: América-SE (4), Maruinense (4), Propriá (4), Pirambu (4), Lagarto EC (3), Estanciano (3), Riachuelo-SE (3), Santa Cruz (Estância) (2).
 
 **Punições em pontos:**
 
@@ -248,9 +240,6 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 - **1965:** vice indefinido: só a Wikipédia dá (América de Propriá)
 - **1966:** vice indefinido: só a Wikipédia dá (Confiança)
 - **1967:** vice indefinido: só a Wikipédia dá (Confiança)
-- **1991:** vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar
-- **1997:** vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar
-- **1990:** sem jogos: página da RSSSF a baixar (o site estava fora do ar)
 - **1968:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - **1969:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - **1970:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
@@ -347,6 +336,9 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 - **1993-1995 · Olímpico:** [3372] Olímpico EC, de Itabaianinha (cabeçalho de 1993; 1994-1995 sem cidade na página)
 - **1996 · Olímpico EC:** [3372] Olímpico EC, de Itabaianinha (cabeçalho de 1996)
 - **1996 · Olímpico FC:** [15728] Olímpico FC (cabeçalho de 1996: "Olímpico FC (Itabi)"), o antigo de Aracaju
+- **1997 · Olímpico-Ita:** [3372] Olímpico EC (Itabaianinha), participantes de 1997
+- **1997 · Olímpico-Car:** [15728] Olímpico FC (Carmópolis, depois Lagarto), vindo de Itabi: participantes e nota da página de 1997
+- **1997 · Olímpico-Lag:** [15728] Olímpico FC (Carmópolis, depois Lagarto), vindo de Itabi: participantes e nota da página de 1997
 - **2000 · Olímpico:** [15728] OLÍMPICO Futebol Clube (Aracaju), cabeçalho de 2000
 - **1918-2008 · Lagarto:** [241324] LAGARTO Esporte Clube (cabeçalhos dos anos 1970-1990); o Lagarto-SE do ogol é o Lagarto FC, de 2009
 - **1918-2008 · Lagarto EC:** [241324] LAGARTO Esporte Clube (cabeçalhos dos anos 1970-1990); o Lagarto-SE do ogol é o Lagarto FC, de 2009
@@ -356,6 +348,7 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 ### Grafias erradas da página (texto escaneado) (`rsssf_se1.GRAFIAS`)
 
 - **mItabaiana:** Itabaiana
+- **Itabiana:** Itabaiana
 - **Cotingüiba:** Cotinguiba
 - **Socorernse:** Socorrense
 - **São Domignos:** São Domingos
@@ -481,10 +474,10 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
-- Escopo de 22/12/2026: 1918 a 2026, 103 edições (fora 1919, 1925, 1926, 1930, 1931 e 1938, não disputados, e 2027). 28 edições sem jogos (25 do escopo e 1990, 1991 e 1997, cujas páginas não vieram com a RSSSF fora do ar: baixar de novo). 1982 dividido entre Itabaiana e Sergipe; 2000: Sergipe com nota (sub judice). Futebol Nacional em 1918 e 1968-1971 (D-60).
-- Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando ele voltar; faltam também 2005, 2007, 2010 e 2022 (cobertos pelo ogol).
+- Escopo de 22/12/2026: 1918 a 2026, 103 edições (fora 1919, 1925, 1926, 1930, 1931 e 1938, não disputados, e 2027). 25 edições sem jogos (as do escopo; 1990, 1991 e 1997 entram com os jogos das páginas, baixadas do site em 23/12/2026). 1982 dividido entre Itabaiana e Sergipe; 2000: Sergipe com nota (sub judice). Futebol Nacional em 1918 e 1968-1971 (D-60).
+- As páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12) e foram conferidas com o site em 23/12/2026: iguais. As de 1990, 1991, 1997, 2005, 2007, 2010 e 2022 vieram do site em 23/12 (antes, só pódio ou ogol). 1997: o Olímpico de Carmópolis, depois Lagarto, é o 15728 (o de 1996, de Itabi); a revisar se é o "Olímpico Lagartense" de 1998 (3323).
 - Identidade: três Olímpicos (o de Aracaju, hoje Pirambu, 15728; o de Itabaianinha, 3372; os dois em 1996); o "Olimpico Lagartense" de 1998 é o Atlético Lagartense; o Lagarto EC (até 1998) não é o Lagarto FC (2009); o São Cristóvão de Carmópolis (até 2003) à parte do de 2006; 1994-1995: Olímpico sem cidade na página (a revisar).
-- Tabelas divergentes a explicar (123, contra 147 que batem; mais em 1978, 1989, 2004 e 2011). 136 jogos sem data (1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 14%. O ogol tem jogos de 2001 em diante.
+- Tabelas divergentes a explicar (137, contra 169 que batem; mais em 1978, 1989, 2004 e 2011; 14 novas com as páginas de 1990, 1991 e 1997). 140 jogos sem data (1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 16%. O ogol tem jogos de 2001 em diante.
 
 ## 10. Arquivos e comandos
 

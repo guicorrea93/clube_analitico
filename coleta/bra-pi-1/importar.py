@@ -3,9 +3,9 @@ docs/coleta/bra-pi-1.md. Mesmo método do Rondoniense (coleta/bra-ro-1/importar.
 Sul-Mato-Grossense e do Sergipano).
 
 Fontes: RSSSF Brasil (tablesfq/pi{ano}.htm: 1955, 1960-1965, 1970, 1971, 1973-1977, 1981, 1983, 1984, 1986-1991,
-1995-2021, 2023 e 2024: jogos, fases, grupos, datas e autores; as tabelas publicadas são a conferência; o site ficou fora
+1995-2021, 2023, 2024 e 2026: jogos, fases, grupos, datas e autores; as tabelas publicadas são a conferência; o site ficou fora
 do ar em 22/12/2026 e as páginas vieram do Internet Archive); ogol (calendário de 2000 a 2026 e o código de cada clube, que
-dá a identidade; confere placares e completa jogos; 2025 e 2026 só nele); Futebol Nacional (1950, sem página; 1978, 1980 e
+dá a identidade; confere placares e completa jogos; 2025 só nele); Futebol Nacional (1950, sem página; 1978, 1980 e
 2022, D-60; as datas que faltam; resumo da competição: terceira lista de campeão e vice); Wikipédia (lista de campeões,
 segunda fonte do campeão e do vice).
 
@@ -1254,8 +1254,6 @@ OBS_EDICAO: dict[str, list[str]] = {
              "cópia); o Futebol Nacional tem os mesmos 38 jogos",
              "vice: Fluminense (Wikipédia e a página do Futebol Nacional: final Fluminense 2-2 e 0-2 Piauí, \"Fluminense "
              "vice-campeão\"); o resumo do Futebol Nacional dá o Altos, por erro"],
-    "2026": ["jogos do ogol: a página da RSSSF não veio (o site ficou fora do ar em 22/12/2026, e o Internet Archive não tem "
-             "cópia); o Futebol Nacional tem os mesmos 34 jogos"],
 }
 for _a, _m in __import__("edicoes").FUTEBOL_NACIONAL.items():
     OBS_EDICAO.setdefault(_a, []).append(f"jogos do Futebol Nacional (D-60): {_m}")

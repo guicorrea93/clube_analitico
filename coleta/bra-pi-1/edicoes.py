@@ -9,8 +9,8 @@ anos sem campeão conhecido em Parnaíba (1920, 1923, 1932, 1933, 1934 e 1936: o
 decisão do Guilherme), 1916-1917 em Teresina (não houve campeonato) e 2027 (ainda não jogado). Título dividido em 1975
 (River e Tiradentes). Edições sem jogos em nenhuma fonte entram só com campeão e vice (SEM_JOGOS: as 42 das ligas, 27 da
 Federação e 1982, só com 3 jogos, decisão do Guilherme). 1950 (sem página da RSSSF), 1978, 1980 e 2022 (a página tem menos
-de 90% dos jogos dele) vêm do Futebol Nacional (FUTEBOL_NACIONAL, D-60); 2025 e 2026 (sem página: o site ficou fora do ar
-em 22/12/2026), do ogol. Fontes da lista: RSSSF
+de 90% dos jogos dele) vêm do Futebol Nacional (FUTEBOL_NACIONAL, D-60); 2025 (sem página no site, 404), do ogol;
+2026 pela página da RSSSF (baixada do site em 23/12/2026). Fontes da lista: RSSSF
 Brasil (tablesfq/picamp.htm), Futebol Nacional (resumo do Campeonato Piauiense e as listas das ligas) e Wikipédia
 ("Campeonato Piauiense de Futebol").
 """

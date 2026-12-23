@@ -10,8 +10,8 @@ Parnaíba; "1918 DPET", de Teresina), só com o campeão. Ficam de fora os anos 
 só com campeão e vice (as 42 das ligas e 28 da Federação, com 1982, só 3 jogos).
 
 **Fontes:** RSSSF Brasil (`tablesfq/pi{ano}.htm`: jogos, fases, datas, autores e tabelas; o site ficou fora do ar em
-22/12/2026 e as páginas vieram do Internet Archive, `rsssfbrasil/origem.json`); ogol (calendário de cada edição e o código
-de cada clube; jogos de 2000 a 2026; 2025 e 2026 só nele); Futebol Nacional (futebolnacional.com.br; D-60) em 1950 (sem
+22/12/2026 e as páginas vieram do Internet Archive, `rsssfbrasil/origem.json`, iguais às do site); ogol (calendário de cada edição e o código
+de cada clube; jogos de 2000 a 2026; 2025 só nele); Futebol Nacional (futebolnacional.com.br; D-60) em 1950 (sem
 página) e em 1978, 1980 e 2022 (a página tem menos de 90% dos jogos dele), as datas que faltam e o resumo da competição
 (campeão e vice); Wikipédia em português (artigo "Campeonato Piauiense de Futebol": campeão e vice).
 
@@ -149,7 +149,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2023 | RSSSF + ogol | 8 | 62 (62) | 104 | 102 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 8 | 38 (38) | 85 | 85 | 9 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 38 (38) | 94 | 0 | 0 / 0 | Piauí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | ogol | 8 | 34 (34) | 75 | 0 | 0 / 0 | Piauí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 8 | 34 (34) | 75 | 66 | 4 / 0 | Piauí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -876,40 +876,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- jogo só no ogol, incluído em Primeira fase: Oeirense 1-2 Fluminense-PI (2026-01-10)
-- jogo só no ogol, incluído em Primeira fase: Piauí 0-1 Altos (2026-01-10)
-- jogo só no ogol, incluído em Primeira fase: Parnaíba 2-2 Atlético Piauiense (2026-01-11)
-- jogo só no ogol, incluído em Primeira fase: Corisabbá 1-2 Teresina EC (2026-01-11)
-- jogo só no ogol, incluído em Primeira fase: Oeirense 1-0 Atlético Piauiense (2026-01-17)
-- jogo só no ogol, incluído em Primeira fase: Fluminense-PI 1-2 Piauí (2026-01-17)
-- jogo só no ogol, incluído em Primeira fase: Teresina EC 1-1 Altos (2026-01-18)
-- jogo só no ogol, incluído em Primeira fase: Corisabbá 2-1 Parnaíba (2026-01-18)
-- jogo só no ogol, incluído em Primeira fase: Teresina EC 1-0 Oeirense (2026-01-23)
-- jogo só no ogol, incluído em Primeira fase: Altos 2-2 Fluminense-PI (2026-01-24)
-- jogo só no ogol, incluído em Primeira fase: Atlético Piauiense 3-0 Corisabbá (2026-01-25)
-- jogo só no ogol, incluído em Primeira fase: Piauí 1-0 Parnaíba (2026-01-26)
-- jogo só no ogol, incluído em Primeira fase: Oeirense 3-1 Corisabbá (2026-01-31)
-- jogo só no ogol, incluído em Primeira fase: Parnaíba 0-0 Altos (2026-01-31)
-- jogo só no ogol, incluído em Primeira fase: Atlético Piauiense 4-1 Piauí (2026-01-31)
-- jogo só no ogol, incluído em Primeira fase: Fluminense-PI 1-0 Teresina EC (2026-02-01)
-- jogo só no ogol, incluído em Primeira fase: Corisabbá 1-1 Fluminense-PI (2026-02-07)
-- jogo só no ogol, incluído em Primeira fase: Altos 0-0 Atlético Piauiense (2026-02-07)
-- jogo só no ogol, incluído em Primeira fase: Parnaíba 1-2 Oeirense (2026-02-08)
-- jogo só no ogol, incluído em Primeira fase: Teresina EC 0-2 Piauí (2026-02-08)
-- jogo só no ogol, incluído em Primeira fase: Atlético Piauiense 1-0 Teresina EC (2026-02-11)
-- jogo só no ogol, incluído em Primeira fase: Altos 3-1 Corisabbá (2026-02-12)
-- jogo só no ogol, incluído em Primeira fase: Piauí 2-1 Oeirense (2026-02-13)
-- jogo só no ogol, incluído em Primeira fase: Fluminense-PI 4-0 Parnaíba (2026-02-18)
-- jogo só no ogol, incluído em Primeira fase: Oeirense 0-0 Altos (2026-02-22)
-- jogo só no ogol, incluído em Primeira fase: Corisabbá 0-0 Piauí (2026-02-22)
-- jogo só no ogol, incluído em Primeira fase: Parnaíba 1-1 Teresina EC (2026-02-22)
-- jogo só no ogol, incluído em Primeira fase: Fluminense-PI 1-3 Atlético Piauiense (2026-02-22)
-- jogo só no ogol, incluído em Semifinal: Fluminense-PI 0-1 Piauí (2026-02-28)
-- jogo só no ogol, incluído em Semifinal: Altos 0-2 Atlético Piauiense (2026-03-02)
-- jogo só no ogol, incluído em Semifinal: Atlético Piauiense 2-1 Altos (2026-03-07)
-- jogo só no ogol, incluído em Semifinal: Piauí 3-1 Fluminense-PI (2026-03-14)
-- jogo só no ogol, incluído em Final: Piauí 1-0 Atlético Piauiense (2026-03-18)
-- jogo só no ogol, incluído em Final: Atlético Piauiense 0-0 Piauí (2026-03-21)
+- sem ocorrências
 
 ## Identidade dos clubes
 

@@ -2294,13 +2294,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0001,Operário-MS,Jonas,27,,normal,RSSSF
 2026-0001,Operário-MS,Luisinho,39,,normal,RSSSF
 2026-0001,Operário-MS,Léo Fenga,90,2,normal,RSSSF
-2026-0002,CR Aquidauana,Nicolas,75,,normal,RSSSF
-2026-0002,Costa Rica EC,Bruninho,84,,normal,RSSSF
-2026-0003,FC Pantanal,Luizão,15,,normal,RSSSF
-2026-0003,Águia Negra,Eto'o,57,,normal,RSSSF
-2026-0003,Águia Negra,Vitor Ramos,63,,normal,RSSSF
-2026-0005,Bataguassu,Alex Choco,16,,normal,RSSSF
-2026-0005,Bataguassu,Felipe,58,,normal,RSSSF
+2026-0002,FC Pantanal,Luizão,15,,normal,RSSSF
+2026-0002,Águia Negra,Eto'o,57,,normal,RSSSF
+2026-0002,Águia Negra,Vitor Ramos,63,,normal,RSSSF
+2026-0003,CR Aquidauana,Nicolas,75,,normal,RSSSF
+2026-0003,Costa Rica EC,Bruninho,84,,normal,RSSSF
+2026-0004,Bataguassu,Alex Choco,16,,normal,RSSSF
+2026-0004,Bataguassu,Felipe,58,,normal,RSSSF
 2026-0006,Ivinhema,Pedrinho,59,,normal,RSSSF
 2026-0006,Dourados AC,Júlio,6,,normal,RSSSF
 2026-0007,FC Pantanal,Coruja,16,,normal,RSSSF
@@ -2357,11 +2357,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0028,Naviraiense,João Carlos,38,,normal,RSSSF
 2026-0028,Naviraiense,João Paulo,90,6,normal,RSSSF
 2026-0028,Dourados AC,Jean Roberto,45,2,normal,RSSSF
-2026-0029,Corumbaense,Rincón,17,,normal,RSSSF
-2026-0030,Águia Negra,Jo,47,,normal,RSSSF
-2026-0030,CR Aquidauana,Rômulo,6,,normal,RSSSF
-2026-0030,CR Aquidauana,Wesley Pacheco,43,,normal,RSSSF
-2026-0030,CR Aquidauana,Marcão,90,7,normal,RSSSF
+2026-0029,Águia Negra,Jo,47,,normal,RSSSF
+2026-0029,CR Aquidauana,Rômulo,6,,normal,RSSSF
+2026-0029,CR Aquidauana,Wesley Pacheco,43,,normal,RSSSF
+2026-0029,CR Aquidauana,Marcão,90,7,normal,RSSSF
 2026-0032,Costa Rica EC,Tcharles,46,,normal,RSSSF
 2026-0032,Naviraiense,Perea,86,,normal,RSSSF
 2026-0033,Dourados AC,Luisinho,7,,normal,RSSSF
@@ -2374,14 +2373,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0033,Bataguassu,Antônio,54,,normal,RSSSF
 2026-0033,Bataguassu,Raul Sudati,63,,normal,RSSSF
 2026-0034,Ivinhema,Tuninho,45,3,normal,RSSSF
-2026-0035,Águia Negra,Vitor Ramos,84,,normal,RSSSF
-2026-0035,Corumbaense,Rincón,51,,normal,RSSSF
 2026-0036,Corumbaense,Charles,52,,normal,RSSSF
 2026-0036,Corumbaense,Rincón,75,,normal,RSSSF
 2026-0037,Bataguassu,Alex Choco,9,,normal,RSSSF
 2026-0037,Bataguassu,Alex Choco,72,,normal,RSSSF
-2026-0038,CR Aquidauana,Murilo Xavier,61,,normal,RSSSF
-2026-0038,CR Aquidauana,Murilo Xavier,90,4,normal,RSSSF
+2026-0039,CR Aquidauana,Murilo Xavier,61,,normal,RSSSF
+2026-0039,CR Aquidauana,Murilo Xavier,90,4,normal,RSSSF
 2026-0040,Ivinhema,Wendel,48,,normal,RSSSF
 2026-0040,Ivinhema,Tuninho,90,5,normal,RSSSF
 2026-0040,Águia Negra,Vitão,71,,normal,RSSSF
@@ -2390,35 +2387,35 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0041,Operário-MS,Leylon,90,7,normal,RSSSF
 2026-0041,Bataguassu,Alex Choco,30,,normal,RSSSF
 2026-0041,Bataguassu,Marcos Vinícius,89,,normal,RSSSF
-2026-0042,Dourados AC,Luisinho,10,,normal,RSSSF
-2026-0042,Dourados AC,Luisinho,83,,normal,RSSSF
-2026-0042,Dourados AC,Jeffinho,90,7,normal,RSSSF
-2026-0042,CR Aquidauana,Gabriel Ataliba,19,,normal,RSSSF
-2026-0042,CR Aquidauana,Wesley Pacheco,45,4,normal,RSSSF
-2026-0042,CR Aquidauana,Murilo Xavier,58,,normal,RSSSF
-2026-0043,FC Pantanal,Maicon,63,,normal,RSSSF
-2026-0043,FC Pantanal,Pedro Neto,70,,normal,RSSSF
-2026-0043,Ivinhema,Wendel,2,,normal,RSSSF
-2026-0043,Ivinhema,Filipe Alves,45,4,contra,RSSSF
-2026-0044,Águia Negra,Vitão,69,,normal,RSSSF
-2026-0044,Naviraiense,Augusto,21,,normal,RSSSF
-2026-0044,Naviraiense,Formigão,67,,normal,RSSSF
-2026-0045,Corumbaense,Robinho,45,4,normal,RSSSF
-2026-0045,Corumbaense,Fábio,90,,normal,RSSSF
+2026-0042,Corumbaense,Robinho,45,4,normal,RSSSF
+2026-0042,Corumbaense,Fábio,90,,normal,RSSSF
+2026-0043,Águia Negra,Vitão,69,,normal,RSSSF
+2026-0043,Naviraiense,Augusto,21,,normal,RSSSF
+2026-0043,Naviraiense,Formigão,67,,normal,RSSSF
+2026-0044,Dourados AC,Luisinho,10,,normal,RSSSF
+2026-0044,Dourados AC,Luisinho,83,,normal,RSSSF
+2026-0044,Dourados AC,Jeffinho,90,7,normal,RSSSF
+2026-0044,CR Aquidauana,Gabriel Ataliba,19,,normal,RSSSF
+2026-0044,CR Aquidauana,Wesley Pacheco,45,4,normal,RSSSF
+2026-0044,CR Aquidauana,Murilo Xavier,58,,normal,RSSSF
+2026-0045,FC Pantanal,Maicon,63,,normal,RSSSF
+2026-0045,FC Pantanal,Pedro Neto,70,,normal,RSSSF
+2026-0045,Ivinhema,Wendel,2,,normal,RSSSF
+2026-0045,Ivinhema,Filipe Alves,45,4,contra,RSSSF
 2026-0046,Bataguassu,Luizão,34,,normal,RSSSF
 2026-0046,Bataguassu,Alex Choco,56,,normal,RSSSF
 2026-0046,Ivinhema,Tiuí,76,,normal,RSSSF
 2026-0047,Dourados AC,Flaviano,25,,normal,RSSSF
 2026-0047,Corumbaense,Rincon,17,,normal,RSSSF
-2026-0048,Corumbaense,Cauã Andrade,68,,normal,RSSSF
-2026-0048,Corumbaense,Lucas Schmidt,83,,normal,RSSSF
-2026-0049,Ivinhema,Jonatas,3,,normal,RSSSF
-2026-0049,Ivinhema,Jonatas,38,,normal,RSSSF
-2026-0049,Ivinhema,Tuninho,50,,normal,RSSSF
-2026-0049,Ivinhema,Luan,68,,normal,RSSSF
-2026-0049,Bataguassu,Alex Choco,45,3,normal,RSSSF
-2026-0049,Bataguassu,Alex Choco,55,,normal,RSSSF
-2026-0049,Bataguassu,Alex Choco,74,,normal,RSSSF
+2026-0048,Ivinhema,Jonatas,3,,normal,RSSSF
+2026-0048,Ivinhema,Jonatas,38,,normal,RSSSF
+2026-0048,Ivinhema,Tuninho,50,,normal,RSSSF
+2026-0048,Ivinhema,Luan,68,,normal,RSSSF
+2026-0048,Bataguassu,Alex Choco,45,3,normal,RSSSF
+2026-0048,Bataguassu,Alex Choco,55,,normal,RSSSF
+2026-0048,Bataguassu,Alex Choco,74,,normal,RSSSF
+2026-0049,Corumbaense,Cauã Andrade,68,,normal,RSSSF
+2026-0049,Corumbaense,Lucas Schmidt,83,,normal,RSSSF
 2026-0050,Corumbaense,Cauã Andrade,90,12,penalti,RSSSF
 2026-0050,Operário-MS,Robinho,69,,penalti,RSSSF
 2026-0050,Operário-MS,Gabriel Biteco,79,,normal,RSSSF

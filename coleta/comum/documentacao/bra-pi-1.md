@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 128, de 1916 LSP a 2026; sem nenhum jogo: 1916 LSP, 1917 LSP, 1918 LSP, 1918 DPET, 1919 LSP, 1919 LST, 1920 LST, 1921 LSP, 1921 LPSA, 1922 LSP, 1922 LPSA, 1923 LPSA, 1924 LPET, 1924 LPST, 1925 LPET, 1925 LPST, 1926 LPET, 1926 LPST, 1927 LPET, 1927 LPST, 1928 LPET, 1928 LPST, 1929 LPET, 1929 LPST, 1930 LPET, 1930 LPST, 1931 LPET, 1931 LPST, 1932 LPST, 1933 LPST, 1934 LPST, 1935 LPET, 1935 LPST, 1936 LPST, 1937 LPET, 1937 LPST, 1938 LPET, 1938 LPST, 1939 LPET, 1939 LPST, 1940 LPET, 1940 LTET, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1956, 1957, 1958, 1959, 1966, 1967, 1968, 1969, 1972, 1979, 1982, 1985, 1992, 1993, 1994.
-- **Jogos:** 3649; **gols:** 9995; **gols com autor:** 2198 (22%); **cartões:** 0.
+- **Jogos:** 3649; **gols:** 9995; **gols com autor:** 2264 (23%); **cartões:** 0.
 - **Clubes:** 39; **artilheiros:** 77 temporadas com artilheiro (90 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 25 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1449 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1463 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Piauí. De 1916 a 1940, os campeonatos das ligas de Parnaíba e de Teresina, uma edição por liga ("1918 LSP", "1918 DPET"), só com o campeão; a Federação começa em 1941. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -16,15 +16,15 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 **Temporadas:** 1916 a 2026, 128 edições (escopo aprovado pelo Guilherme em 22/12/2026): as 86 da Federação (1941-2026) e as 42 das ligas de cidade de 1916-1940, uma edição por liga, com a sigla da liga na temporada ("1918 LSP", de Parnaíba; "1918 DPET", de Teresina), só com o campeão. Ficam de fora os anos sem campeão conhecido em Parnaíba (1920, 1923, 1932-1934 e 1936) e 2027. Título dividido em 1975 (River e Tiradentes). Edições sem jogos em nenhuma fonte entram só com campeão e vice (as 42 das ligas e 28 da Federação, com 1982, só 3 jogos).
 
-**Fontes:** RSSSF Brasil (`tablesfq/pi{ano}.htm`: jogos, fases, datas, autores e tabelas; o site ficou fora do ar em 22/12/2026 e as páginas vieram do Internet Archive, `rsssfbrasil/origem.json`); ogol (calendário de cada edição e o código de cada clube; jogos de 2000 a 2026; 2025 e 2026 só nele); Futebol Nacional (futebolnacional.com.br; D-60) em 1950 (sem página) e em 1978, 1980 e 2022 (a página tem menos de 90% dos jogos dele), as datas que faltam e o resumo da competição (campeão e vice); Wikipédia em português (artigo "Campeonato Piauiense de Futebol": campeão e vice).
+**Fontes:** RSSSF Brasil (`tablesfq/pi{ano}.htm`: jogos, fases, datas, autores e tabelas; o site ficou fora do ar em 22/12/2026 e as páginas vieram do Internet Archive, `rsssfbrasil/origem.json`, iguais às do site); ogol (calendário de cada edição e o código de cada clube; jogos de 2000 a 2026; 2025 só nele); Futebol Nacional (futebolnacional.com.br; D-60) em 1950 (sem página) e em 1978, 1980 e 2022 (a página tem menos de 90% dos jogos dele), as datas que faltam e o resumo da competição (campeão e vice); Wikipédia em português (artigo "Campeonato Piauiense de Futebol": campeão e vice).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela, fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória sem gols (decisão D-15). Autores dos gols só entram quando a soma bate com o placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 208 tabelas fecham com os jogos e 52 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 212 tabelas fecham com os jogos e 52 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1963, 1964, 1965, 1971, 1974, 1976, 1981, 1983, 1984, 1986, 1988, 1989, 1990, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2005, 2009, 2013, 2016.
-- Temporadas sem tabela para conferir: 1916 LSP, 1917 LSP, 1918 LSP, 1918 DPET, 1919 LSP, 1919 LST, 1920 LST, 1921 LSP, 1921 LPSA, 1922 LSP, 1922 LPSA, 1923 LPSA, 1924 LPET, 1924 LPST, 1925 LPET, 1925 LPST, 1926 LPET, 1926 LPST, 1927 LPET, 1927 LPST, 1928 LPET, 1928 LPST, 1929 LPET, 1929 LPST, 1930 LPET, 1930 LPST, 1931 LPET, 1931 LPST, 1932 LPST, 1933 LPST, 1934 LPST, 1935 LPET, 1935 LPST, 1936 LPST, 1937 LPET, 1937 LPST, 1938 LPET, 1938 LPST, 1939 LPET, 1939 LPST, 1940 LPET, 1940 LTET, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1966, 1967, 1968, 1969, 1972, 1978, 1979, 1980, 1982, 1985, 1992, 1993, 1994, 2018, 2022, 2025, 2026.
+- Temporadas sem tabela para conferir: 1916 LSP, 1917 LSP, 1918 LSP, 1918 DPET, 1919 LSP, 1919 LST, 1920 LST, 1921 LSP, 1921 LPSA, 1922 LSP, 1922 LPSA, 1923 LPSA, 1924 LPET, 1924 LPST, 1925 LPET, 1925 LPST, 1926 LPET, 1926 LPST, 1927 LPET, 1927 LPST, 1928 LPET, 1928 LPST, 1929 LPET, 1929 LPST, 1930 LPET, 1930 LPST, 1931 LPET, 1931 LPST, 1932 LPST, 1933 LPST, 1934 LPST, 1935 LPET, 1935 LPST, 1936 LPST, 1937 LPET, 1937 LPST, 1938 LPET, 1938 LPST, 1939 LPET, 1939 LPST, 1940 LPET, 1940 LTET, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1966, 1967, 1968, 1969, 1972, 1978, 1979, 1980, 1982, 1985, 1992, 1993, 1994, 2018, 2022, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -40,9 +40,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 548 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 747 | 100% | 12% | 69% | 0% | 0% | 0% | 28% | 0.0 |
 | 2010s | 584 | 100% | 96% | 86% | 0% | 0% | 0% | 52% | 0.0 |
-| 2020s | 350 | 100% | 82% | 63% | 0% | 0% | 0% | 77% | 0.0 |
+| 2020s | 350 | 100% | 82% | 63% | 0% | 0% | 0% | 85% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3402; Futebol Nacional: 170; ogol: 77.
+**Fonte de cada jogo:** RSSSF Brasil: 3436; Futebol Nacional: 170; ogol: 43.
 
 ## 5. Formato ao longo do tempo
 
@@ -184,7 +184,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2024 a 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 1º Turno (37); 2º Turno (36); Final (34); 1º Turno - Final (26); 2º Turno - Final (25); 2º Turno - Semifinal (24); 1º Turno - Semifinal (24); Primeira fase (19); Segunda fase (9); Semifinal (9); Fase final (8); 1º Turno - Segunda fase (8); 3º Turno (8); 2º Turno - Segunda fase (7); 3º Turno - Semifinal (5); 3º Turno - Final (5); 2º Turno - Fase final (4); Terceira fase (3); 1º Turno - Fase final (3); Fase única (2); Torneio de rebaixamento (2); 2º Turno - Desempate (2); 4º Turno (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); Primeira fase - Desempate (1); Quarta fase (1); 1º Turno - Quartas de final (1); 2º Turno - Quartas de final (1).
+**Fases que aparecem** (número de temporadas): 1º Turno (37); 2º Turno (36); Final (33); 1º Turno - Final (26); 2º Turno - Final (25); 2º Turno - Semifinal (25); 1º Turno - Semifinal (24); Primeira fase (19); Segunda fase (9); Fase final (8); 1º Turno - Segunda fase (8); 3º Turno (8); Semifinal (8); 2º Turno - Segunda fase (7); 3º Turno - Semifinal (5); 3º Turno - Final (5); Terceira fase (4); 2º Turno - Fase final (4); 1º Turno - Fase final (3); Fase única (2); Torneio de rebaixamento (2); 2º Turno - Desempate (2); 4º Turno (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); Primeira fase - Desempate (1); Quarta fase (1); 1º Turno - Quartas de final (1); 2º Turno - Quartas de final (1).
 
 **Observações das edições:**
 
@@ -265,7 +265,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: edição sem jogos em nenhuma fonte; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; vice pelas que o dão
 - 2022: jogos do Futebol Nacional (D-60): a página da RSSSF (de 10/03/2022, no meio do campeonato) tem 39 dos 62 jogos do Futebol Nacional (D-60)
 - 2025: jogos do ogol: a página da RSSSF não veio (o site ficou fora do ar em 22/12/2026, e o Internet Archive não tem cópia); o Futebol Nacional tem os mesmos 38 jogos; vice: Fluminense (Wikipédia e a página do Futebol Nacional: final Fluminense 2-2 e 0-2 Piauí, "Fluminense vice-campeão"); o resumo do Futebol Nacional dá o Altos, por erro
-- 2026: jogos do ogol: a página da RSSSF não veio (o site ficou fora do ar em 22/12/2026, e o Internet Archive não tem cópia); o Futebol Nacional tem os mesmos 34 jogos
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -325,7 +324,6 @@ Registradas nos módulos de `coleta/bra-pi-1/`; cada uma também aparece no rela
 - **1955:** a página da RSSSF só traz os 10 jogos do Ríver ("Only Ríver's matches available"); o Futebol Nacional também
 - **1959:** a página da RSSSF só traz os participantes e o campeão
 - **2025:** jogos do ogol: a página da RSSSF não veio (o site ficou fora do ar em 22/12/2026, e o Internet Archive não tem cópia); o Futebol Nacional tem os mesmos 38 jogos / vice: Fluminense (Wikipédia e a página do Futebol Nacional: final Fluminense 2-2 e 0-2 Piauí, "Fluminense vice-campeão"); o resumo do Futebol Nacional dá o Altos, por erro
-- **2026:** jogos do ogol: a página da RSSSF não veio (o site ficou fora do ar em 22/12/2026, e o Internet Archive não tem cópia); o Futebol Nacional tem os mesmos 34 jogos
 - **1950:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; o Futebol Nacional tem 13 jogos, só os do River (completude de 58,5%)
 - **1978:** jogos do Futebol Nacional (D-60): a página da RSSSF tem 15 dos 25 jogos do Futebol Nacional (D-60)
 - **1980:** jogos do Futebol Nacional (D-60): a página da RSSSF só traz o 1º turno (32 jogos); o Futebol Nacional tem 70 (D-60)
@@ -541,11 +539,11 @@ Registradas nos módulos de `coleta/bra-pi-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
-- Escopo de 22/12/2026: 1916 a 2026, 128 edições: as 86 da Federação (1941-2026) e as 42 das ligas de cidade de 1916-1940 (19 de Parnaíba e 23 de Teresina), uma edição por liga, com a sigla da liga na temporada ("1918 LSP", "1918 DPET"), só com o campeão (nenhum vice com duas fontes). Fora: 1936 em Parnaíba (o Paysandu, só a Wikipédia), os outros anos sem campeão conhecido em Parnaíba e 2027. 70 edições só com o pódio (as 42 das ligas, 27 da Federação e 1982, com 3 jogos). 1975: título dividido (River e Tiradentes). 1943: Flamengo (RSSSF e Wikipédia; o Futebol Nacional dá o Botafogo). Futebol Nacional em 1950 (sem página), 1978, 1980 e 2022 (D-60); 2025 e 2026 só do ogol.
-- Todas as páginas de ano da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir com o site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026; o Internet Archive não tem cópia).
+- Escopo de 22/12/2026: 1916 a 2026, 128 edições: as 86 da Federação (1941-2026) e as 42 das ligas de cidade de 1916-1940 (19 de Parnaíba e 23 de Teresina), uma edição por liga, com a sigla da liga na temporada ("1918 LSP", "1918 DPET"), só com o campeão (nenhum vice com duas fontes). Fora: 1936 em Parnaíba (o Paysandu, só a Wikipédia), os outros anos sem campeão conhecido em Parnaíba e 2027. 70 edições só com o pódio (as 42 das ligas, 27 da Federação e 1982, com 3 jogos). 1975: título dividido (River e Tiradentes). 1943: Flamengo (RSSSF e Wikipédia; o Futebol Nacional dá o Botafogo). Futebol Nacional em 1950 (sem página), 1978, 1980 e 2022 (D-60); 2025 só do ogol (a página não existe, 404); 2026 pela página da RSSSF (baixada do site em 23/12/2026).
+- As páginas de ano da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json) e foram conferidas com o site em 23/12/2026: iguais.
 - Vice por duas das três fontes; sem vice: 1943, 1945, 1947, 1969 (sem acordo) e 1975 (título dividido); 2025: Fluminense (o resumo do Futebol Nacional dá o Altos, por erro); 1960, 1974 e 1976 pela Wikipédia e pelo Futebol Nacional (VICE_PELA_WIKI).
 - Identidade: o Parnahyba SC é o Parnaíba do ogol (3384, de 1913; "Parnaíba Sport Club" nas páginas de 1973-2002); o Paysandu de Parnaíba (1928) é o 62016 do ogol ("Paysandu-PI"); o Ferroviário de 1964-1965 é o de Parnaíba (112470, o mesmo de 2023); os clubes antigos de Teresina (Botafogo, Artístico, Auto Esporte, Rio Negro, Santa Cruz, Cruzeiro, Militar, Theresinense, Tiradentes AC, Palmeiras) e de Parnaíba (Belga, International, Piauhy, Artístico, Fluminense e Flamengo de Parnaíba) só pela RSSSF; o Timon é de Teresina pela ficha do ogol e pela página de 2020 (o escopo supunha Timon-MA).
-- A revisar: tabelas divergentes (52, contra 208 que batem; mais em 1986, 1963, 1990, 1988 e 2001); 24 jogos sem data (1962: 11, "[unknown dates]" na página; 1955: 10, só os jogos do Ríver); as fases dos anos de turnos (1964, 1965, 1975-2006, 2009 e 2011). Autores dos gols: 22%. O ogol tem jogos de 2000 em diante.
+- A revisar: tabelas divergentes (52, contra 212 que batem; mais em 1986, 1963, 1990, 1988 e 2001); 24 jogos sem data (1962: 11, "[unknown dates]" na página; 1955: 10, só os jogos do Ríver); as fases dos anos de turnos (1964, 1965, 1975-2006, 2009 e 2011). Autores dos gols: 23%. O ogol tem jogos de 2000 em diante.
 
 ## 10. Arquivos e comandos
 

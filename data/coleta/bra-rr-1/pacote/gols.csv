@@ -1254,143 +1254,156 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0027,São Raimundo-RR,Randerson Fininho,23,,normal,RSSSF
 2022-0027,São Raimundo-RR,Rian,77,,penalti,RSSSF
 2022-0027,Real-RR,Jerinha,45,2,normal,RSSSF
-2023-0001,Náutico-RR,Juan,40,,normal,RSSSF
-2023-0001,Náutico-RR,Guilherme Capota,81,,normal,RSSSF
-2023-0001,GAS,Robemar,12,,normal,RSSSF
-2023-0001,GAS,Robemar,75,,normal,RSSSF
-2023-0001,GAS,Matheus Henrique,87,,normal,RSSSF
-2023-0002,Náutico-RR,Ruan,10,,normal,RSSSF
-2023-0002,Náutico-RR,Wallace,17,,normal,RSSSF
-2023-0002,Náutico-RR,Luiz Eduardo,45,1,normal,RSSSF
-2023-0002,Náutico-RR,Negão,90,5,normal,RSSSF
-2023-0003,Baré,Matheus Brito,90,5,normal,RSSSF
-2023-0004,GAS,Raylson,18,,normal,RSSSF
-2023-0004,GAS,Bacural,25,,normal,RSSSF
-2023-0004,GAS,Diego Jurandir,44,,normal,RSSSF
-2023-0004,GAS,Jorel,57,,normal,RSSSF
-2023-0004,GAS,Sudário,89,,normal,RSSSF
-2023-0004,Rio Negro-RR,Leonam,74,,normal,RSSSF
-2023-0006,Atlético Roraima,Daniel,8,,normal,RSSSF
-2023-0006,Atlético Roraima,Daniel,19,,normal,RSSSF
-2023-0006,Atlético Roraima,Daniel,46,,normal,RSSSF
-2023-0006,Atlético Roraima,Daniel,87,,normal,RSSSF
-2023-0006,Atlético Roraima,Marquinhos,57,,normal,RSSSF
-2023-0006,Atlético Roraima,Joelson,84,,normal,RSSSF
-2023-0007,Baré,Kiki,41,,contra,RSSSF
-2023-0007,Baré,Soter,42,,normal,RSSSF
-2023-0007,Náutico-RR,Denner,14,,normal,RSSSF
-2023-0007,Náutico-RR,Luciano Pit,89,,normal,RSSSF
+2023-0001,Atlético Roraima,Daniel Douglas,9,,normal,RSSSF
+2023-0001,Atlético Roraima,Daniel Douglas,20,,normal,RSSSF
+2023-0001,Atlético Roraima,Daniel Douglas,46,,normal,RSSSF
+2023-0001,Atlético Roraima,Daniel Douglas,87,,normal,RSSSF
+2023-0001,Atlético Roraima,Marquinhos,57,,normal,RSSSF
+2023-0001,Atlético Roraima,Joelson,85,,penalti,RSSSF
+2023-0002,Náutico-RR,Juan Avelino,40,,normal,RSSSF
+2023-0002,Náutico-RR,Guilherme Otávio,81,,normal,RSSSF
+2023-0002,GAS,Robemar,11,,normal,RSSSF
+2023-0002,GAS,Robemar,30,,normal,RSSSF
+2023-0002,GAS,Matheus Henrique,86,,normal,RSSSF
+2023-0003,Náutico-RR,Juan Avelino,9,,normal,RSSSF
+2023-0003,Náutico-RR,Wallace,17,,normal,RSSSF
+2023-0003,Náutico-RR,Luiz Eduardo,45,1,normal,RSSSF
+2023-0003,Náutico-RR,Kelson Negão,90,5,normal,RSSSF
+2023-0004,Baré,Matheus Britto,90,4,normal,RSSSF
+2023-0005,GAS,Raylson,18,,normal,RSSSF
+2023-0005,GAS,Jonathan,26,,normal,RSSSF
+2023-0005,GAS,Diogo Batista,44,,normal,RSSSF
+2023-0005,GAS,Jorel Kaleb,57,,normal,RSSSF
+2023-0005,GAS,Lucas Sudário,89,,normal,RSSSF
+2023-0005,Rio Negro-RR,Leonam,74,,normal,RSSSF
 2023-0008,Náutico-RR,Nailson,22,,normal,RSSSF
 2023-0008,Náutico-RR,Guilherme Capota,73,,normal,RSSSF
 2023-0008,Náutico-RR,Kewyn,90,7,normal,RSSSF
 2023-0008,Atlético Roraima,Damasceno,84,,normal,RSSSF
-2023-0009,GAS,Wesley Bigode,59,,normal,RSSSF
-2023-0009,GAS,Diguinho,63,,normal,RSSSF
-2023-0009,GAS,Robemar,74,,normal,RSSSF
-2023-0009,GAS,Mateus Neymar,90,,normal,RSSSF
-2023-0009,Baré,Índio,82,,normal,RSSSF
-2023-0009,Baré,Índio,89,,normal,RSSSF
-2023-0010,Atlético Roraima,Alemão,18,,normal,RSSSF
-2023-0010,GAS,Robemar,8,,normal,RSSSF
+2023-0009,GAS,Weslly,15,,normal,RSSSF
+2023-0009,GAS,Diguinho,19,,normal,RSSSF
+2023-0009,GAS,Robemar,29,,normal,RSSSF
+2023-0009,GAS,Neymar,90,,normal,RSSSF
+2023-0009,Baré,Luciano Índio,82,,penalti,RSSSF
+2023-0009,Baré,Luciano Índio,89,,normal,RSSSF
+2023-0010,Atlético Roraima,Alemão,18,,penalti,RSSSF
+2023-0010,GAS,Robemar,9,,normal,RSSSF
 2023-0010,GAS,Robemar,41,,normal,RSSSF
 2023-0010,GAS,Enival,48,,normal,RSSSF
 2023-0010,GAS,Enival,64,,normal,RSSSF
 2023-0010,GAS,Jardeson,51,,normal,RSSSF
-2023-0010,GAS,Wesley Bigode,58,,normal,RSSSF
-2023-0011,River-RR,Rafael Batatinha,74,,normal,RSSSF
-2023-0011,São Raimundo-RR,Juninho,50,,normal,RSSSF
+2023-0010,GAS,Weslly,58,,penalti,RSSSF
+2023-0011,River-RR,Rafael Batatinha,73,,penalti,RSSSF
+2023-0011,São Raimundo-RR,Juninho,49,,normal,RSSSF
 2023-0011,São Raimundo-RR,Paulo Meneses,59,,normal,RSSSF
-2023-0011,São Raimundo-RR,Guigui,63,,normal,RSSSF
-2023-0011,São Raimundo-RR,Carlos Sá,78,,normal,RSSSF
-2023-0012,Real-RR,Blaise,66,,normal,RSSSF
-2023-0013,River-RR,Batatinha,76,,normal,RSSSF
-2023-0013,Real-RR,Capixaba,28,,normal,RSSSF
+2023-0011,São Raimundo-RR,Guigui,62,,normal,RSSSF
+2023-0011,São Raimundo-RR,Carlos Sá,77,,normal,RSSSF
+2023-0012,Real-RR,Blaise Tsague,64,,normal,RSSSF
+2023-0013,River-RR,Rafael Batatinha,76,,normal,RSSSF
+2023-0013,Real-RR,Lucas Capixaba,28,,normal,RSSSF
 2023-0013,Real-RR,Sérgio Baiano,60,,normal,RSSSF
-2023-0013,Real-RR,Júnior Souop,64,,normal,RSSSF
-2023-0014,São Raimundo-RR,Paulo Meneses,5,,normal,RSSSF
-2023-0014,São Raimundo-RR,Raí,19,,normal,RSSSF
-2023-0014,São Raimundo-RR,Luã,22,,normal,RSSSF
+2023-0013,Real-RR,Junior,65,,normal,RSSSF
+2023-0014,São Raimundo-RR,Paulo Meneses,6,,normal,RSSSF
+2023-0014,São Raimundo-RR,Raí,20,,normal,RSSSF
+2023-0014,São Raimundo-RR,Luã Niger,23,,normal,RSSSF
 2023-0014,São Raimundo-RR,Juninho,41,,normal,RSSSF
 2023-0014,São Raimundo-RR,Panda,45,1,normal,RSSSF
 2023-0014,São Raimundo-RR,Jerinha,80,,normal,RSSSF
-2023-0017,GAS,Robemar,6,,normal,RSSSF
-2023-0017,GAS,Robemar,89,,normal,RSSSF
-2023-0017,GAS,Mateus Neymar,76,,normal,RSSSF
-2023-0017,Real-RR,Blaise,15,,normal,RSSSF
-2023-0017,Real-RR,Blaise,66,,normal,RSSSF
-2023-0018,São Raimundo-RR,Paulo Meneses,58,,normal,RSSSF
-2023-0019,São Raimundo-RR,Juninho,55,,normal,RSSSF
-2023-0019,São Raimundo-RR,Juca Maranhão,89,,normal,RSSSF
-2023-0020,Baré,Klebinho,71,,normal,RSSSF
-2023-0021,Real-RR,Leandro Silva,41,,normal,RSSSF
-2023-0021,Real-RR,Blaise,59,,normal,RSSSF
-2023-0021,Real-RR,Blaise,89,,normal,RSSSF
-2023-0021,Real-RR,Mosquito,90,4,normal,RSSSF
-2023-0022,São Raimundo-RR,Reina,7,,normal,RSSSF
-2023-0022,São Raimundo-RR,Jerinha,21,,normal,RSSSF
-2023-0022,São Raimundo-RR,Kanté,36,,normal,RSSSF
-2023-0022,São Raimundo-RR,Kanté,66,,normal,RSSSF
-2023-0023,GAS,Raylson,78,,normal,RSSSF
-2023-0023,GAS,Enival,85,,normal,RSSSF
-2023-0024,São Raimundo-RR,Rafael Barros,6,,normal,RSSSF
-2023-0024,São Raimundo-RR,Allan Rosário,21,,normal,RSSSF
-2023-0024,São Raimundo-RR,Jerinha,86,,normal,RSSSF
-2023-0025,São Raimundo-RR,Rafael Barros,64,,normal,RSSSF
-2023-0025,São Raimundo-RR,Guigui,84,,normal,RSSSF
-2023-0025,São Raimundo-RR,Juninho,85,,normal,RSSSF
-2023-0026,Real-RR,Raí,2,,normal,RSSSF
-2023-0026,Real-RR,Raí,54,,normal,RSSSF
-2023-0026,Real-RR,Blaise,27,,normal,RSSSF
-2023-0030,River-RR,Edevithy,19,,normal,RSSSF
-2023-0030,River-RR,Edevithy,34,,normal,RSSSF
-2023-0030,River-RR,Batatinha,90,4,normal,RSSSF
-2023-0030,Baré,Willyan,50,,normal,RSSSF
-2023-0030,Baré,Tony Love,77,,normal,RSSSF
-2023-0031,Progresso-RR,Jadson,43,,normal,RSSSF
-2023-0031,Atlético Roraima,Joelson,45,4,normal,RSSSF
-2023-0031,Atlético Roraima,Victor Peres,90,12,normal,RSSSF
-2023-0032,São Raimundo-RR,Rafael Barros,46,,normal,RSSSF
-2023-0032,São Raimundo-RR,Raí Teles,75,,normal,RSSSF
-2023-0032,São Raimundo-RR,Kanté,90,1,normal,RSSSF
-2023-0033,Náutico-RR,Wesley,4,,normal,RSSSF
-2023-0033,Náutico-RR,Luiz Eduardo,57,,normal,RSSSF
-2023-0033,Náutico-RR,Guilherme Capota,77,,normal,RSSSF
-2023-0033,Náutico-RR,Denison,90,2,normal,RSSSF
-2023-0033,Real-RR,Sérgio Baiano,17,,normal,RSSSF
-2023-0033,Real-RR,Blaise,45,5,normal,RSSSF
-2023-0033,Real-RR,Blaise,81,,normal,RSSSF
-2023-0033,Real-RR,Branco,88,,normal,RSSSF
-2023-0034,Rio Negro-RR,Ricardo Loiola,53,,normal,RSSSF
-2023-0034,Rio Negro-RR,Manuel,66,,normal,RSSSF
-2023-0034,River-RR,Foguinho,14,,normal,RSSSF
-2023-0035,Real-RR,Lucas Capixaba,37,,normal,RSSSF
-2023-0035,Real-RR,Jairo,50,,normal,RSSSF
-2023-0035,Real-RR,Lucas Sousa,82,,normal,RSSSF
-2023-0035,Baré,Tony Love,71,,normal,RSSSF
-2023-0036,Atlético Roraima,Joelson,74,,normal,RSSSF
-2023-0036,Atlético Roraima,Victor Recife,88,,normal,RSSSF
-2023-0037,GAS,Matheus Henrique,21,,normal,RSSSF
-2023-0037,GAS,Matheus Henrique,24,,normal,RSSSF
-2023-0037,GAS,Matheus Henrique,44,,normal,RSSSF
-2023-0037,GAS,Raylson,55,,normal,RSSSF
-2023-0039,River-RR,Leandro Verón,51,,normal,RSSSF
-2023-0039,Náutico-RR,Guilherme Capota,10,,normal,RSSSF
-2023-0039,Náutico-RR,Wallace,33,,normal,RSSSF
-2023-0039,Náutico-RR,Kiki,71,,normal,RSSSF
-2023-0039,Náutico-RR,Kiki,86,,normal,RSSSF
-2023-0039,Náutico-RR,Kewyn,77,,normal,RSSSF
-2023-0040,GAS,Matheus Henrique,45,5,normal,RSSSF
-2023-0040,GAS,Robemar,74,,normal,RSSSF
-2023-0040,Real-RR,Blaise,34,,normal,RSSSF
-2023-0040,Real-RR,Blaise,46,,normal,RSSSF
-2023-0041,São Raimundo-RR,Carlinhos Souza,25,,normal,RSSSF
-2023-0041,São Raimundo-RR,Carlinhos Souza,31,,normal,RSSSF
-2023-0041,São Raimundo-RR,Juninho,36,,normal,RSSSF
-2023-0041,São Raimundo-RR,Allan Rosário,47,,normal,RSSSF
-2023-0041,Atlético Roraima,Kayo Fernando,10,,contra,RSSSF
-2023-0041,Atlético Roraima,Joelson,58,,normal,RSSSF
-2023-0042,Real-RR,Gonzaga,81,,normal,RSSSF
-2023-0042,Real-RR,Lucas Capixaba,90,,normal,RSSSF
+2023-0015,Progresso-RR,Felipe Santos,36,,penalti,RSSSF
+2023-0015,River-RR,Celsinho,3,,normal,RSSSF
+2023-0015,River-RR,Rafael Batatinha,15,,normal,RSSSF
+2023-0015,River-RR,Dentinho,79,,normal,RSSSF
+2023-0017,Baré,Klebinho,71,,normal,RSSSF
+2023-0019,Real-RR,Leandro,5,,normal,RSSSF
+2023-0019,Real-RR,Blaise Tsague,59,,penalti,RSSSF
+2023-0019,Real-RR,Blaise Tsague,86,,normal,RSSSF
+2023-0019,Real-RR,Iwisson,90,4,normal,RSSSF
+2023-0020,São Raimundo-RR,Nelson Reina,7,,normal,RSSSF
+2023-0020,São Raimundo-RR,Jerinha,22,,normal,RSSSF
+2023-0020,São Raimundo-RR,Kanté,36,,normal,RSSSF
+2023-0020,São Raimundo-RR,Kanté,67,,normal,RSSSF
+2023-0021,GAS,Raylson,79,,normal,RSSSF
+2023-0021,GAS,Enival,86,,normal,RSSSF
+2023-0022,São Raimundo-RR,Rafael Barros,7,,normal,RSSSF
+2023-0022,São Raimundo-RR,Allan Rosário,21,,normal,RSSSF
+2023-0022,São Raimundo-RR,Jerinha,86,,normal,RSSSF
+2023-0023,São Raimundo-RR,Rafael Barros,64,,normal,RSSSF
+2023-0023,São Raimundo-RR,Rafael Barros,85,,normal,RSSSF
+2023-0023,São Raimundo-RR,Guigui,84,,normal,RSSSF
+2023-0024,Real-RR,Rai,3,,normal,RSSSF
+2023-0024,Real-RR,Rai,54,,normal,RSSSF
+2023-0024,Real-RR,Blaise Tsague,27,,normal,RSSSF
+2023-0025,Náutico-RR,Guilherme Capota,22,,normal,RSSSF
+2023-0025,Náutico-RR,Guilherme Capota,42,,normal,RSSSF
+2023-0025,Náutico-RR,Kiki,31,,normal,RSSSF
+2023-0025,Náutico-RR,Kiki,64,,penalti,RSSSF
+2023-0025,Náutico-RR,Kewyn,83,,normal,RSSSF
+2023-0025,Progresso-RR,Joenes,23,,normal,RSSSF
+2023-0025,Progresso-RR,Cleiton,44,,normal,RSSSF
+2023-0025,Progresso-RR,Cristiann,59,,normal,RSSSF
+2023-0027,River-RR,Edevithy,19,,normal,RSSSF
+2023-0027,River-RR,Edevithy,35,,normal,RSSSF
+2023-0027,River-RR,Rafael Batatinha,90,5,normal,RSSSF
+2023-0027,Baré,Willyan,50,,penalti,RSSSF
+2023-0027,Baré,Tony Love,77,,normal,RSSSF
+2023-0028,Progresso-RR,Jadson,43,,normal,RSSSF
+2023-0028,Atlético Roraima,Joelson,45,4,penalti,RSSSF
+2023-0028,Atlético Roraima,Victor Bonfim,90,12,penalti,RSSSF
+2023-0029,Náutico-RR,Wesley,4,,normal,RSSSF
+2023-0029,Náutico-RR,Luiz Eduardo,57,,normal,RSSSF
+2023-0029,Náutico-RR,Guilherme Capota,77,,normal,RSSSF
+2023-0029,Náutico-RR,Denison,90,2,normal,RSSSF
+2023-0029,Real-RR,Sérgio Baiano,17,,normal,RSSSF
+2023-0029,Real-RR,Blaise Tsague,45,4,penalti,RSSSF
+2023-0029,Real-RR,Blaise Tsague,82,,normal,RSSSF
+2023-0029,Real-RR,Branco,88,,normal,RSSSF
+2023-0031,Real-RR,Lucas Capixaba,37,,normal,RSSSF
+2023-0031,Real-RR,Jairo,50,,normal,RSSSF
+2023-0031,Real-RR,Lucas Bitoca,82,,normal,RSSSF
+2023-0031,Baré,Tony Love,71,,normal,RSSSF
+2023-0032,Atlético Roraima,Joelson,74,,normal,RSSSF
+2023-0032,Atlético Roraima,Victor Recife,88,,penalti,RSSSF
+2023-0033,São Raimundo-RR,Rafael Barros,47,,normal,RSSSF
+2023-0033,São Raimundo-RR,Rai Teles,76,,normal,RSSSF
+2023-0033,São Raimundo-RR,Kanté,90,2,normal,RSSSF
+2023-0034,Progresso-RR,Daniel Messias,13,,normal,RSSSF
+2023-0034,Progresso-RR,Daniel Messias,61,,penalti,RSSSF
+2023-0034,Progresso-RR,Cristiann,34,,normal,RSSSF
+2023-0034,Progresso-RR,Everton Carioca,42,,normal,RSSSF
+2023-0034,Rio Negro-RR,Ricardo Loiola,26,,normal,RSSSF
+2023-0034,Rio Negro-RR,Souza,59,,normal,RSSSF
+2023-0034,Rio Negro-RR,Souza,88,,penalti,RSSSF
+2023-0034,Rio Negro-RR,Paulo Darlan,90,4,normal,RSSSF
+2023-0035,River-RR,Leandro Verón,51,,normal,RSSSF
+2023-0035,Náutico-RR,Guilherme Capota,17,,normal,RSSSF
+2023-0035,Náutico-RR,Wallace,36,,normal,RSSSF
+2023-0035,Náutico-RR,Kiki,71,,normal,RSSSF
+2023-0035,Náutico-RR,Kiki,86,,normal,RSSSF
+2023-0035,Náutico-RR,Kewyn,76,,normal,RSSSF
+2023-0036,GAS,Matheus Henrique,21,,normal,RSSSF
+2023-0036,GAS,Matheus Henrique,24,,penalti,RSSSF
+2023-0036,GAS,Matheus Henrique,44,,penalti,RSSSF
+2023-0036,GAS,Raylson,54,,normal,RSSSF
+2023-0037,GAS,Robemar,5,,penalti,RSSSF
+2023-0037,GAS,Robemar,89,,penalti,RSSSF
+2023-0037,GAS,Neymar,77,,normal,RSSSF
+2023-0037,Real-RR,Blaise Tsague,16,,normal,RSSSF
+2023-0037,Real-RR,Blaise Tsague,67,,normal,RSSSF
+2023-0038,GAS,Matheus Henrique,45,6,penalti,RSSSF
+2023-0038,GAS,Robemar,74,,normal,RSSSF
+2023-0038,Real-RR,Blaise Tsague,34,,penalti,RSSSF
+2023-0038,Real-RR,Blaise Tsague,46,,normal,RSSSF
+2023-0039,São Raimundo-RR,Paulo Meneses,59,,normal,RSSSF
+2023-0040,São Raimundo-RR,Carlinhos Souza,25,,normal,RSSSF
+2023-0040,São Raimundo-RR,Carlinhos Souza,31,,normal,RSSSF
+2023-0040,São Raimundo-RR,Juninho,37,,normal,RSSSF
+2023-0040,São Raimundo-RR,Allan Rosário,47,,normal,RSSSF
+2023-0040,Atlético Roraima,Thiago Paiva,10,,normal,RSSSF
+2023-0040,Atlético Roraima,Joelson,53,,normal,RSSSF
+2023-0041,São Raimundo-RR,Juninho,56,,penalti,RSSSF
+2023-0041,São Raimundo-RR,Juca Maranhão,90,,normal,RSSSF
+2023-0042,Real-RR,Matheus Gonzaga,81,,normal,RSSSF
+2023-0042,Real-RR,Lucas Capixaba,90,1,normal,RSSSF
 2023-0042,São Raimundo-RR,Kanté,18,,normal,RSSSF
 2023-0042,São Raimundo-RR,Carlinhos Souza,44,,normal,RSSSF
 2024-0001,São Raimundo-RR,Paulo Meneses,20,,falta,RSSSF
@@ -1650,13 +1663,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0030,Monte Roraima,Luiz Gustavo,45,,normal,RSSSF
 2025-0031,GAS,Genilson,46,,normal,RSSSF
 2025-0031,Monte Roraima,Raimundinho,53,,normal,RSSSF
-2026-0001,Monte Roraima,Luis Gustavo,20,,normal,RSSSF
-2026-0001,Monte Roraima,Romarinho,43,,normal,RSSSF
-2026-0001,Baré,Kakim,36,,normal,RSSSF
-2026-0002,GAS,João Cardoso,30,,normal,RSSSF
-2026-0002,GAS,Vanilson,58,,normal,RSSSF
-2026-0002,River-RR,Tikó,35,,normal,RSSSF
-2026-0002,River-RR,Alexsander Coca,87,,normal,RSSSF
+2026-0001,GAS,João Cardoso,30,,normal,RSSSF
+2026-0001,GAS,Vanilson,58,,normal,RSSSF
+2026-0001,River-RR,Tikó,35,,normal,RSSSF
+2026-0001,River-RR,Alexsander Coca,87,,normal,RSSSF
+2026-0002,Monte Roraima,Luis Gustavo,20,,normal,RSSSF
+2026-0002,Monte Roraima,Romarinho,43,,normal,RSSSF
+2026-0002,Baré,Kakim,36,,normal,RSSSF
 2026-0003,São Raimundo-RR,Lucão,21,,normal,RSSSF
 2026-0003,São Raimundo-RR,Rafael Carioca,47,,normal,RSSSF
 2026-0003,São Raimundo-RR,Rafael Carioca,67,,normal,RSSSF
@@ -1675,15 +1688,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0008,Atlético Roraima,Luís Fernando,42,,normal,RSSSF
 2026-0008,River-RR,Picadinho,69,,normal,RSSSF
 2026-0008,River-RR,Tikó,79,,normal,RSSSF
-2026-0009,GAS,Vanilson,13,,penalti,RSSSF
-2026-0009,GAS,Railson Queiroz,32,,normal,RSSSF
-2026-0009,GAS,Railson Queiroz,72,,normal,RSSSF
-2026-0009,GAS,Eric Santos,61,,normal,RSSSF
-2026-0009,GAS,Eric Santos,68,,normal,RSSSF
-2026-0009,GAS,Elmi,78,,normal,RSSSF
-2026-0009,Atlético Roraima,Maranhão,59,,normal,RSSSF
-2026-0010,São Raimundo-RR,Paulo Meneses,18,,normal,RSSSF
-2026-0010,Monte Roraima,Romarinho,70,,penalti,RSSSF
+2026-0009,São Raimundo-RR,Paulo Meneses,18,,normal,RSSSF
+2026-0009,Monte Roraima,Romarinho,70,,penalti,RSSSF
+2026-0010,GAS,Vanilson,13,,penalti,RSSSF
+2026-0010,GAS,Railson Queiroz,32,,normal,RSSSF
+2026-0010,GAS,Railson Queiroz,72,,normal,RSSSF
+2026-0010,GAS,Eric Santos,61,,normal,RSSSF
+2026-0010,GAS,Eric Santos,68,,normal,RSSSF
+2026-0010,GAS,Elmi,78,,normal,RSSSF
+2026-0010,Atlético Roraima,Maranhão,59,,normal,RSSSF
 2026-0011,Baré,Kakim,33,,normal,RSSSF
 2026-0011,Baré,Muniz,45,3,normal,RSSSF
 2026-0012,River-RR,Picadinho,8,,normal,RSSSF
@@ -1719,13 +1732,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0018,São Raimundo-RR,Quinha,75,,normal,RSSSF
 2026-0018,São Raimundo-RR,Guilherme,86,,normal,RSSSF
 2026-0018,São Raimundo-RR,Cássio,87,,normal,RSSSF
-2026-0020,Baré,Danilo Pires,23,,normal,RSSSF
-2026-0020,Baré,Negueba,88,,contra,RSSSF
-2026-0020,River-RR,Tita,82,,normal,RSSSF
-2026-0021,Progresso-RR,Mono,29,,normal,RSSSF
-2026-0021,Progresso-RR,Léo,66,,normal,RSSSF
-2026-0021,Progresso-RR,Léo,90,5,normal,RSSSF
-2026-0021,Rio Negro-RR,Gullyt,22,,normal,RSSSF
+2026-0020,Progresso-RR,Mono,29,,normal,RSSSF
+2026-0020,Progresso-RR,Léo,66,,normal,RSSSF
+2026-0020,Progresso-RR,Léo,90,5,normal,RSSSF
+2026-0020,Rio Negro-RR,Gullyt,22,,normal,RSSSF
+2026-0021,Baré,Danilo Pires,23,,normal,RSSSF
+2026-0021,Baré,Negueba,88,,contra,RSSSF
+2026-0021,River-RR,Tita,82,,normal,RSSSF
 2026-0022,São Raimundo-RR,Paulo Meneses,26,,normal,RSSSF
 2026-0023,GAS,Vanilson,2,,normal,RSSSF
 2026-0023,GAS,Vanilson,86,,normal,RSSSF

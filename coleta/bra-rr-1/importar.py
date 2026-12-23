@@ -4,7 +4,7 @@ docs/coleta/bra-rr-1.md. Mesmo método do Sergipano (coleta/bra-se-1/importar.py
 Fontes: RSSSF Brasil (tablesr/rr{ano}.htm e rr199597.htm: 1953, 1961, 1970, 1974, 1977, 1978, 1981, 1985,
 1986 e 1995-2022: jogos, fases, grupos, datas e autores; as tabelas publicadas são a conferência); ogol
 (calendário de 2008 a 2026 e o código de cada clube, que dá a identidade; confere placares e completa jogos);
-Futebol Nacional (D-60: 1954, 1983, 1984, 2021 e 2023-2026; resumo da competição: terceira lista de campeão e vice);
+Futebol Nacional (D-60: 1954, 1983, 1984, 2021, 2024 e 2025; resumo da competição: terceira lista de campeão e vice);
 Wikipédia (lista de campeões, segunda fonte do campeão e do vice).
 
 A edição é a temporada ("1950"); o ano sai de temporada[:4].
@@ -1183,6 +1183,8 @@ def codigo_podio(c: str) -> str:
 VICE_PELA_WIKI: dict[str, str] = {
     # o vice da Wikipédia e do Futebol Nacional, que concordam; o 2º da tabela calculada é outro
     "1986": "Wikipédia e Futebol Nacional (Náutico); o Baré venceu os dois turnos e não houve final",
+    "2023": "Wikipédia e Futebol Nacional (GAS, finalista do 1º turno); o São Raimundo venceu os dois turnos e não houve "
+            "final (página da RSSSF, baixada em 23/12/2026); a tabela calculada dá o Real, finalista do 2º turno",
 }
 VICE_PELA_TABELA: dict[str, str] = {}
 VICES_MANUAIS: dict[str, tuple[str, str]] = {

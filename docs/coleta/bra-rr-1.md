@@ -11,7 +11,7 @@ nem no Futebol Nacional (ou com uns poucos jogos soltos) entram só com campeão
 
 **Fontes:** RSSSF Brasil (`tablesr/rr{ano}.htm` e `rr199597.htm`: jogos, fases, datas, autores e tabelas); ogol
 (calendário de cada edição e o código de cada clube; jogos de 2008 a 2026); Futebol Nacional (futebolnacional.com.br;
-D-60) em 1954, 1983, 1984, 2021 e 2023-2026 (edicoes.FUTEBOL_NACIONAL), e o resumo da competição (campeão e vice);
+D-60) em 1954, 1983, 1984, 2021, 2024 e 2025 (edicoes.FUTEBOL_NACIONAL), e o resumo da competição (campeão e vice);
 Wikipédia em português (artigo "Campeonato Roraimense de Futebol", seção "O Estadual": campeão e vice).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela,
@@ -90,10 +90,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2020 | RSSSF + ogol | 5 | 22 (21) | 65 | 53 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 5 | 23 (23) | 75 | 75 | 0 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 6 | 27 (27) | 86 | 86 | 3 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 9 | 42 (42) | 159 | 139 | 0 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 9 | 42 (42) | 159 | 152 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 9 | 43 (43) | 160 | 160 | 0 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 8 | 31 (31) | 97 | 97 | 0 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 9 | 39 (39) | 132 | 128 | 0 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 9 | 39 (39) | 132 | 128 | 1 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -493,8 +493,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2023
 
-- jogos do Futebol Nacional (42): a RSSSF Brasil não tem a página (a lista liga a de 2023, que não existe); o Futebol Nacional tem 42 jogos
-- campeão pela lista oficial, São Raimundo-RR; o 1º pela soma dos jogos da última fase é Real-RR (desempate, jogo extra ou pontos tirados fora de campo)
+- 4 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Real-RR x Atlético Roraima, ogol 2023-04-26); fica a do ogol
+- vice pela Wikipédia: GAS (Wikipédia e Futebol Nacional (GAS, finalista do 1º turno); o São Raimundo venceu os dois turnos e não houve final (página da RSSSF, baixada em 23/12/2026); a tabela calculada dá o Real, finalista do 2º turno)
 
 ### 2024
 
@@ -506,7 +507,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- jogos do Futebol Nacional (39): a RSSSF Brasil não tem a página (ou não estava no ar em 22/12/2026); o Futebol Nacional tem 39 jogos
+- 3 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 
 ## Identidade dos clubes
 

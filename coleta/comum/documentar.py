@@ -356,16 +356,18 @@ PENDENCIAS: dict[str, list[str]] = {
     ],
     "bra-se-1": [
         "Escopo de 22/12/2026: 1918 a 2026, 103 edições (fora 1919, 1925, 1926, 1930, 1931 e 1938, não disputados, e 2027). "
-        "28 edições sem jogos (25 do escopo e 1990, 1991 e 1997, cujas páginas não vieram com a RSSSF fora do ar: baixar de "
-        "novo). 1982 dividido entre Itabaiana e Sergipe; 2000: Sergipe com nota (sub judice). Futebol Nacional em 1918 e "
+        "25 edições sem jogos (as do escopo; 1990, 1991 e 1997 entram com os jogos das páginas, baixadas do site em "
+        "23/12/2026). 1982 dividido entre Itabaiana e Sergipe; 2000: Sergipe com nota (sub judice). Futebol Nacional em 1918 e "
         "1968-1971 (D-60).",
-        "Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando "
-        "ele voltar; faltam também 2005, 2007, 2010 e 2022 (cobertos pelo ogol).",
+        "As páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12) e foram conferidas com o site em "
+        "23/12/2026: iguais. As de 1990, 1991, 1997, 2005, 2007, 2010 e 2022 vieram do site em 23/12 (antes, só pódio ou "
+        "ogol). 1997: o Olímpico de Carmópolis, depois Lagarto, é o 15728 (o de 1996, de Itabi); a revisar se é o "
+        "\"Olímpico Lagartense\" de 1998 (3323).",
         "Identidade: três Olímpicos (o de Aracaju, hoje Pirambu, 15728; o de Itabaianinha, 3372; os dois em 1996); o "
         "\"Olimpico Lagartense\" de 1998 é o Atlético Lagartense; o Lagarto EC (até 1998) não é o Lagarto FC (2009); o São "
         "Cristóvão de Carmópolis (até 2003) à parte do de 2006; 1994-1995: Olímpico sem cidade na página (a revisar).",
-        "Tabelas divergentes a explicar (123, contra 147 que batem; mais em 1978, 1989, 2004 e 2011). 136 jogos sem data "
-        "(1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 14%. O ogol tem jogos de 2001 em diante.",
+        "Tabelas divergentes a explicar (137, contra 169 que batem; mais em 1978, 1989, 2004 e 2011; 14 novas com as páginas de 1990, 1991 e 1997). 140 jogos sem data "
+        "(1972: 83). 18 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 16%. O ogol tem jogos de 2001 em diante.",
     ],
     "bra-df-1": [
         "Escopo de 22/12/2026: 1959 a 2026, 71 edições (68 anos; em 1964, 1965 e 1966 o campeonato amador é a edição "
@@ -389,15 +391,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "Escopo de 22/12/2026: 1979 a 2026, 48 edições (o campeonato começa com a divisão do estado; antes, os clubes jogavam o "
         "Mato-Grossense). 7 edições sem jogos (1984, 1986, 1989-1993). Vice de 1987: Corumbaense (decisão do Guilherme); "
         "vices de 1986, 1989, 1990 e 1991 só pela Wikipédia, com nota; 1984 só com o pódio, com nota (final jogada de novo em "
-        "1985). Futebol Nacional em 1998, 2020 e 2023 (D-60) e em 2025-2026 (sem página).",
-        "Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando "
-        "ele voltar e baixar as de 2025 e 2026 (ligadas na current.htm).",
+        "1985). Futebol Nacional em 1998, 2020 e 2023 (D-60) e em 2025 (sem página); 2026 pela página da RSSSF (baixada "
+        "do site em 23/12/2026).",
+        "As páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12) e foram conferidas com o site em "
+        "23/12/2026: iguais. A de 2025 não existe (404).",
         "Identidade: os Operários de Campo Grande (3374) e de Dourados (o Operário Atlético Clube, rs-mt1-operario-de-dourados "
         "do Mato-Grossense; jogou 2023 em Caarapó como Operário Caarapoense; o ogol o tem como 110995: CORRIGE_OGOL); "
         "Comercial de Campo Grande, de Ponta Porã (1982-1988) e de Jardim (1998); Ladário FC = Ladário Pantanal = Pantanal FC "
         "(15593); Mundo Novo EC (2000-2003) à parte do URSO (2004); clubes antigos à parte dos de hoje pela fundação do ogol: "
         "EC Aquidauana, Dourados EC, SE Nova Andradina, Naviraiense 1994, Ivinhema FC 1994 / EC / AC, Costa Rica 1998.",
-        "Tabelas divergentes a explicar (28, contra 185 que batem). 8 jogos sem data (1988 e 1997, sem Futebol Nacional). "
+        "Tabelas divergentes a explicar (28, contra 191 que batem). 8 jogos sem data (1988 e 1997, sem Futebol Nacional). "
         "1987: Operário x Aquidauana sem placar (\"bt\", vitória do Operário) no mesmo dia de outro jogo do Aquidauana. "
         "1988: 5 vitórias sem placar (\"won\"/\"lost\") e os empates sem placar fora. Autores dos gols: 25%. O ogol tem jogos de "
         "2008 em diante.",
@@ -407,17 +410,19 @@ PENDENCIAS: dict[str, list[str]] = {
         "da cidade de Boa Vista, 1943-1945, 1947, 1957-1959, 1966, 1971 (cancelado), 1972 (campeão incerto), 1973, o amador "
         "de 1995 e 2027). 29 edições sem jogos (27 com 0 a 2 jogos em todas as fontes, mais 1989 e 1994, com 5 e 3 jogos "
         "soltos). 1946 com nota (antes da federação); campeão de 1954 e 1967 o Baré (duas das três listas), 1976 o Atlético "
-        "Roraima, com nota. Futebol Nacional em 1954, 1983, 1984, 2021 e 2023-2026 (D-60).",
-        "Todas as páginas da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir com o "
-        "site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026) e, se existir, a de 2023.",
+        "Roraima, com nota. Futebol Nacional em 1954, 1983, 1984, 2021, 2024 e 2025 (D-60).",
+        "As páginas da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json) e foram conferidas com o "
+        "site em 23/12/2026: iguais. As de 2023 e 2026 vieram do site em 23/12 (antes, Futebol Nacional); a de 2023 traz "
+        "um mandante errado (Baré no lugar do Real, rsssf_rr1._POR_PAGINA). A de 2025 não existe (404).",
         "Vice por duas das três fontes; 2003: Baré (Wikipédia, Futebol Nacional e a ficha da final do Bola na Área; a "
-        "RSSSF dá o São Raimundo por desempate nos gols sofridos; pesquisa e decisão do Guilherme de 23/12/2026); 1986 Náutico (Wikipédia e Futebol Nacional, sem final). Vice indefinido em 1954, 1974, "
+        "RSSSF dá o São Raimundo por desempate nos gols sofridos; pesquisa e decisão do Guilherme de 23/12/2026); 1986 Náutico (Wikipédia e Futebol Nacional, sem final); 2023 GAS (Wikipédia e Futebol "
+        "Nacional; o São Raimundo venceu os dois turnos). Vice indefinido em 1954, 1974, "
         "1975, 1979, 1985, 1988, 1989, 1992 e 1994 (só uma fonte ou nenhuma) e em mais 15 edições sem jogos.",
         "Identidade: o River (15722, fundado em 1973) entra pelo ogol desde 1974; Flamengo, Operário, Rio Branco, São Francisco "
         "e São Paulo só pela RSSSF (rs-rr1-, nunca casados com os de outros estados); o GAS e o Náutico são de Boa Vista (registro.FICHA_COMUM; a "
         "ficha do ogol diz Caracaraí, que eles só representaram, jogando em Boa Vista: Náutico 2012-2015, GAS 2018-2022; "
         "pesquisa e decisão do Guilherme de 23/12/2026); o Rio Negro representou Mucajaí em 2006.",
-        "Tabelas divergentes a explicar (16, contra 75 que batem; 1986: a página diz que faltam resultados; 1999, 2000, 2006 "
+        "Tabelas divergentes a explicar (16, contra 80 que batem; 1986: a página diz que faltam resultados; 1999, 2000, 2006 "
         "e 2012: os W.O. contam como vitória sem gols). 30 jogos sem data (1961: 17; 1974: 7). Autores dos gols: 49%. O ogol "
         "tem jogos de 2008 em diante.",
     ],
@@ -450,7 +455,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "2009, 2016, 2022 e 2024 (D-60); 2026 pela página da RSSSF.",
         "Páginas da RSSSF: o site caiu e voltou várias vezes em 22/12; as de 1973, 1976, 1978, 1980, 1984 e 1988-2024 (42) "
         "são as cópias do Internet Archive (rsssfbrasil/origem.json; a de 1992 é a de 07/12/2023, a mais nova é a tela "
-        "\"Bot Verification\"): trocar pelas do site quando ele voltar. Nomes de jogadores com o caractere de substituição "
+        "\"Bot Verification\"), conferidas com o site em 23/12/2026: iguais. A de 2025 não existe (404). Nomes de jogadores com o caractere de substituição "
         "nessas cópias (2000-2009): os de grafia sem dúvida corrigidos (rsssf_ac1._ACENTOS_PERDIDOS), os outros ficam.",
         "Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela da página): VICE_PELA_WIKI em 1919, 1946, "
         "1957, 1992 e 2022; 1958 Rio Branco (Wikipédia e Futebol Nacional, fora dos 4 jogos); sem vice 1940, 1941 e "
@@ -471,11 +476,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "\"1918 DPET\"), só com o campeão (nenhum vice com duas fontes). Fora: 1936 em Parnaíba (o Paysandu, só a "
         "Wikipédia), os outros anos sem campeão conhecido em Parnaíba e 2027. 70 edições só com o pódio (as 42 das ligas, 27 "
         "da Federação e 1982, com 3 jogos). 1975: título dividido (River e Tiradentes). 1943: Flamengo (RSSSF e Wikipédia; o "
-        "Futebol Nacional dá o Botafogo). Futebol Nacional em 1950 (sem página), 1978, 1980 e 2022 (D-60); 2025 e 2026 só do "
-        "ogol.",
-        "Todas as páginas de ano da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json): conferir "
-        "com o site quando ele voltar e baixar as de 2025 e 2026 (a current.htm liga a de 2026; o Internet Archive não tem "
-        "cópia).",
+        "Futebol Nacional dá o Botafogo). Futebol Nacional em 1950 (sem página), 1978, 1980 e 2022 (D-60); 2025 só do ogol (a "
+        "página não existe, 404); 2026 pela página da RSSSF (baixada do site em 23/12/2026).",
+        "As páginas de ano da RSSSF vieram do Internet Archive (o site não respondeu em 22/12; origem.json) e foram "
+        "conferidas com o site em 23/12/2026: iguais.",
         "Vice por duas das três fontes; sem vice: 1943, 1945, 1947, 1969 (sem acordo) e 1975 (título dividido); 2025: "
         "Fluminense (o resumo do Futebol Nacional dá o Altos, por erro); 1960, 1974 e 1976 pela Wikipédia e pelo Futebol "
         "Nacional (VICE_PELA_WIKI).",
@@ -485,10 +489,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "Cruzeiro, Militar, Theresinense, Tiradentes AC, Palmeiras) e de Parnaíba (Belga, International, Piauhy, Artístico, "
         "Fluminense e Flamengo de Parnaíba) só pela RSSSF; o Timon é de Teresina pela ficha do ogol e pela página de 2020 (o "
         "escopo supunha Timon-MA).",
-        "A revisar: tabelas divergentes (52, contra 208 que batem; mais em 1986, 1963, 1990, 1988 e 2001); 24 jogos sem "
+        "A revisar: tabelas divergentes (52, contra 212 que batem; mais em 1986, 1963, 1990, 1988 e 2001); 24 jogos sem "
         "data (1962: "
         "11, \"[unknown dates]\" na página; 1955: 10, só os jogos do Ríver); as fases dos anos de turnos (1964, 1965, "
-        "1975-2006, 2009 e 2011). Autores dos gols: 22%. O ogol tem jogos de 2000 em diante.",
+        "1975-2006, 2009 e 2011). Autores dos gols: 23%. O ogol tem jogos de 2000 em diante.",
     ],
     "bra-to-1": [
         "Escopo de 22/12/2026 (versão 2, refeita com a RSSSF): 1993 a 2026, 34 edições, as profissionais, que a Federação "
@@ -497,7 +501,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "Futebol Nacional em 2009 e 2024 (D-60) e 2025 (sem página).",
         "Páginas da RSSSF: as de ano e a lista de campeões vieram do site em 22/12 (pesquisa do escopo); a lista de "
         "artilheiros (totops.htm) é a cópia do Internet Archive de 04/08/2025 (o site estava fora do ar em 23/12; "
-        "origem.json): trocar pela do site quando ele voltar.",
+        "origem.json), conferida com o site em 23/12/2026: igual.",
         "Vice por duas das três fontes (Wikipédia, Futebol Nacional e a tabela ou a final da página): 1993 Intercap "
         "(VICE_PELA_TABELA; a Wikipédia dá o Gurupi); as três concordam nos outros anos.",
         "Identidade: o Intercap (1993-2006) à parte do Paraíso EC do ogol (3293, de 2007; \"Intercap\" nas linhas de 2010 e "

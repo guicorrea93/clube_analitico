@@ -3329,3 +3329,28 @@ e do Capixaba, e decidiu pelas recomendações (23/12/2026):
      Rio Doce (Futebol Nacional: Cariacica; RSSSF: Vitória).
 
 Teste de carga OK: bra-rr-1, bra-es-1, bra-serie-c, bra-serie-d e bra-copa-do-brasil.
+
+## Páginas do Internet Archive conferidas com o site da RSSSF — 23/12/2026
+
+Com a RSSSF Brasil de volta, as páginas que tinham vindo do Internet Archive foram baixadas de novo do site (numa pasta à
+parte) e comparadas pelo texto: **as 258 são iguais** (Sergipano 75, Sul-Mato-Grossense 43, Roraimense 40, Piauiense 57,
+Acreano 42 e a lista de artilheiros do Tocantinense). Nada a corrigir nelas. O Rondoniense fica como está (no site, as de
+1998 e 1999 são o feminino). Páginas que não existiam e agora existem, e que passam a ser a fonte dos jogos (regra do
+escopo: ano com página entra pela página):
+
+1. **Sergipano:** 1990 (72 jogos), 1991 (119) e 1997 (175), antes só com o pódio; 2005, 2007, 2010 e 2022, antes do ogol
+   (os mesmos jogos; 2022 com 1 a mais). Vice de 1991 e 1997: Confiança, agora com duas fontes. 1997: "Olímpico-Ita" é o
+   Olímpico EC de Itabaianinha (3372); "Olímpico-Car" e "Olímpico-Lag" são o Olímpico FC que a página diz ter ido de
+   Itabi para Carmópolis e depois para Lagarto, o mesmo de 1996 (15728) — **a revisar** se é o "Olímpico Lagartense"
+   campeão de 1998 (3323); "Itabiana" = Itabaiana (GRAFIAS). Os 4 códigos provisórios saíram do cadastro. 7.119 jogos
+   (eram 6.752); só pódio 25 edições (eram 28).
+2. **Sul-Mato-Grossense 2026:** pela página (55 jogos, os mesmos do Futebol Nacional, agora com os autores); Operário x
+   Corumbaense de 18/03 fica 2-1 (RSSSF e Futebol Nacional; o ogol dá 1-0). A de 2025 não existe (404).
+3. **Roraimense 2023 e 2026:** pelas páginas (42 e 39 jogos). 2023: o São Raimundo venceu os dois turnos, sem final; vice
+   GAS (Wikipédia e Futebol Nacional, VICE_PELA_WIKI; a tabela calculada dá o Real); a página traz "Baré 3-0 Atlético
+   Roraima" no lugar de Real 3-0 (a tabela da página, o Futebol Nacional e o ogol dão o Real; corrigido em
+   rsssf_rr1._POR_PAGINA). A de 2025 não existe.
+4. **Piauiense 2026:** pela página (34 jogos, os mesmos do ogol, agora com os autores). A de 2025 não existe.
+5. **Acreano:** a de 2025 não existe.
+
+Teste de carga OK: bra-se-1, bra-ms-1, bra-rr-1 e bra-pi-1; nenhum clube novo. **Agente 1:** recarregar essas quatro.

@@ -6,7 +6,7 @@
 realizado pela Wikipédia e pelo Futebol Nacional; a RSSSF dá o Baré), 1971 (cancelado pelo TJD), 1972 (campeão incerto), o
 campeonato amador de 1995 (River, paralelo ao 1º profissional) e 2027 (ainda não jogado). 1946 entra com nota (organizado
 pelos clubes, antes da federação). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional (ou com uns poucos
-jogos soltos: 1989 e 1994) entram só com campeão e vice (SEM_JOGOS, 29); 1954, 1983, 1984, 2021 e 2023-2026 vêm do
+jogos soltos: 1989 e 1994) entram só com campeão e vice (SEM_JOGOS, 29); 1954, 1983, 1984, 2021, 2024 e 2025 vêm do
 Futebol Nacional (FUTEBOL_NACIONAL, D-60). Fontes da lista: RSSSF Brasil (tablesr/rrcamp.htm), Futebol Nacional (resumo do
 Campeonato Roraimense) e Wikipédia ("Campeonato Roraimense de Futebol", seção "O Estadual").
 """
@@ -33,10 +33,8 @@ FUTEBOL_NACIONAL: dict[str, str] = {
     "1983": "a RSSSF Brasil não tem a página; o Futebol Nacional tem 11 jogos com placar (de 15)",
     "1984": "a RSSSF Brasil não tem a página; o Futebol Nacional tem 14 jogos com placar (de 31)",
     "2021": "a página da RSSSF para em 23/05/2021, no meio do campeonato (19 jogos); o Futebol Nacional tem 23",
-    "2023": "a RSSSF Brasil não tem a página (a lista liga a de 2023, que não existe); o Futebol Nacional tem 42 jogos",
     "2024": "a página da RSSSF só tem o calendário, sem placares; o Futebol Nacional tem 43 jogos",
     "2025": "a RSSSF Brasil não tem a página (ou não estava no ar em 22/12/2026); o Futebol Nacional tem 31 jogos",
-    "2026": "a RSSSF Brasil não tem a página (ou não estava no ar em 22/12/2026); o Futebol Nacional tem 39 jogos",
 }
 # título da fase na página do Futebol Nacional -> nome da fase, por temporada (onde a leitura geral não acerta)
 FASES_FN: dict[str, dict[str, str]] = {}

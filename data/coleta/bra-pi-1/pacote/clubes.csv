@@ -1,38 +1,38 @@
 clube,regiao,cidade,pais,nomes_fonte
 4 de Julho,PI,Piripiri,BRA,fn:4 de Julho:2022|ogol:4 de Julho:2000-2025|rsssf:Quatro de Julho:1988-2024
-Altos,PI,Altos,BRA,fn:Altos:2022|ogol:Altos:2016-2026|rsssf:Altos:2016-2024
+Altos,PI,Altos,BRA,fn:Altos:2022|ogol:Altos:2016-2026|rsssf:Altos:2016-2026
 Artístico,PI,Teresina,BRA,fn:Artístico:1950|rsssf:Artístico:1920 LST-1961
 Artístico (Parnaíba),PI,Parnaíba,BRA,rsssf:Artístico (Parnaíba):1918 LSP
-Atlético Piauiense,PI,Teresina,BRA,ogol:Atlético Piauiense:2025-2026
+Atlético Piauiense,PI,Teresina,BRA,ogol:Atlético Piauiense:2025-2026|rsssf:Atlético Piauiense:2026
 Auto Esporte-PI,PI,Teresina,BRA,fn:Auto Esporte:1978-1980|rsssf:Auto Esporte:1955-1991
 Barras,PI,Barras,BRA,ogol:Barras:2006-2014|rsssf:Barras:2006-2014
 Belga,PI,Parnaíba,BRA,rsssf:Belga:1917 LSP
 Botafogo-PI,PI,Teresina,BRA,fn:Botafogo:1950-1978|rsssf:Botafogo:1934 LPST-1977
 Caiçara,PI,Campo Maior,BRA,ogol:Caiçara:2000-2016|rsssf:Caicara:1997-1998|rsssf:Caiçara:1961-2016
 Comercial-PI,PI,Campo Maior,BRA,fn:Comercial:1978-1980|ogol:Comercial-PI:2002-2023|rsssf:Comercial:1960-2023
-Corisabbá,PI,Floriano,BRA,fn:Corisabbá:2022|ogol:Corisabbá:2000-2026|rsssf:Cori-Sabba:1998|rsssf:Cori-Sabbá:1991-2016|rsssf:Cori-sabbá:2009|rsssf:Corisabba:1997|rsssf:Corisabbá:1999-2024|rsssf:Corissabá:2003
+Corisabbá,PI,Floriano,BRA,fn:Corisabbá:2022|ogol:Corisabbá:2000-2026|rsssf:Cori-Sabba:1998|rsssf:Cori-Sabbá:1991-2016|rsssf:Cori-sabbá:2009|rsssf:Corisabba:1997|rsssf:Corisabbá:1999-2026|rsssf:Corissabá:2003
 Cruzeiro-PI,PI,Teresina,BRA,fn:Cruzeiro:1950|rsssf:Cruzeiro:1955
 Ferroviário-PI,PI,Parnaíba,BRA,ogol:Ferroviário-PI:2023|rsssf:Ferroviário:1964-2023
 Flamengo (Parnaíba),PI,Parnaíba,BRA,rsssf:Flamengo (Parnaíba):1937 LPET
 Flamengo-PI,PI,Teresina,BRA,fn:Flamengo:1978-2022|ogol:Flamengo-PI:2000-2022|rsssf:Flamengo:1960-2021
 Fluminense (Parnaíba),PI,Parnaíba,BRA,rsssf:Fluminense (Parnaíba):1931 LPET
-Fluminense-PI,PI,Teresina,BRA,fn:Fluminense:1950-2022|ogol:Fluminense-PI:2021-2026|rsssf:Fluminense:1955-2024
+Fluminense-PI,PI,Teresina,BRA,fn:Fluminense:1950-2022|ogol:Fluminense-PI:2021-2026|rsssf:Fluminense:1955-2026
 International,PI,Parnaíba,BRA,rsssf:International:1921 LSP
 Militar,PI,Teresina,BRA,rsssf:Militar:1921 LPSA
 Oeiras AC,PI,Oeiras,BRA,ogol:Oeiras AC:2000-2009|rsssf:Oeiras:1998-2009
-Oeirense,PI,Oeiras,BRA,fn:Oeirense:2022|ogol:Oeirense:2022-2026|rsssf:Oeirense:2024
+Oeirense,PI,Oeiras,BRA,fn:Oeirense:2022|ogol:Oeirense:2022-2026|rsssf:Oeirense:2024-2026
 Palmeiras-PI,PI,Teresina,BRA,rsssf:Palmeiras:1918 DPET
-Parnaíba,PI,Parnaíba,BRA,fn:Parnahyba:2022|fn:Parnaíba:1978-1980|ogol:Parnahyba:2000-2026|rsssf:Parnahiba:2018|rsssf:Parnahyba:1981-2024|rsssf:Parnaiba:1997-1998|rsssf:Parnaíba:1973-2002
+Parnaíba,PI,Parnaíba,BRA,fn:Parnahyba:2022|fn:Parnaíba:1978-1980|ogol:Parnahyba:2000-2026|rsssf:Parnahiba:2018|rsssf:Parnahyba:1981-2026|rsssf:Parnaiba:1997-1998|rsssf:Parnaíba:1973-2002
 Paysandu-PI,PI,Parnaíba,BRA,ogol:Paysandu EC:2000|rsssf:Paissandu:1988|rsssf:Paysandu:1989-2000
 Piauhy (Parnaíba),PI,Parnaíba,BRA,rsssf:Piauhy (Parnaíba):1922 LSP
-Piauí,PI,Teresina,BRA,fn:Piauí:1978-1980|ogol:Piauí:2000-2026|rsssf:Piauí:1960-2020
+Piauí,PI,Teresina,BRA,fn:Piauí:1978-1980|ogol:Piauí:2000-2026|rsssf:Piauí:1960-2026
 Picos,PI,Picos,BRA,fn:Picos:1978-1980|ogol:Picos:2000-2024|rsssf:Picos:1977-2024
 Princesa do Sul,PI,Floriano,BRA,ogol:Princesa do Sul:2006-2011|rsssf:Princesa do Sul:2006-2011
 Rio Negro-PI,PI,Teresina,BRA,rsssf:Rio Negro:1960-1963
 River-PI,PI,Teresina,BRA,fn:River:1950-2022|ogol:River-PI:2000-2025|rsssf:River:1977-2024|rsssf:Ríver:1955-2018
 Santa Cruz-PI,PI,Teresina,BRA,fn:Santa Cruz:1950|rsssf:Santa Cruz:1955-1960
 Sírio-Brasileiro,PI,,BRA,rsssf:Sírio-Brasileiro:1952
-Teresina EC,PI,Teresina,BRA,ogol:Teresina EC:2026
+Teresina EC,PI,Teresina,BRA,ogol:Teresina EC:2026|rsssf:Teresina:2026
 Teresinense,PI,,BRA,fn:Teresinense:1950
 Theresinense,PI,Teresina,BRA,rsssf:Theresinense:1919 LST
 Timon-PI,PI,Teresina,BRA,ogol:Timon-PI:2020|rsssf:Timon:2020

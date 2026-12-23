@@ -65,14 +65,14 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1987,127,,2,2,227,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
 1988,111,,2,3,216,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 1989,78,,0,10,174,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
-1990,0,,0,0,0,0,campeão ? (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
-1991,0,,0,0,0,0,campeão ? (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
+1990,72,,0,1,128,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
+1991,119,,4,3,242,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1992,110,,6,4,258,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1993,216,,8,0,424,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 1994,216,,7,1,534,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1995,206,,3,1,505,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1996,114,,3,3,250,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
-1997,0,,0,0,0,0,campeão ? (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana)
+1997,175,,3,6,430,0,campeão Itabaiana (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana); divergências explicadas no relatório
 1998,66,,1,1,163,0,campeão Lagartense (RSSSF: Olimpico Lagartense; Wikipédia: Atlético Lagartense); divergências explicadas no relatório
 1999,81,,0,0,222,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 2000,169,,8,2,437,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe / Confiança); divergências explicadas no relatório
@@ -80,12 +80,12 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2002,74,74,3,2,190,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 2003,213,213,2,3,631,78,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 2004,122,122,0,6,325,165,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
-2005,90,90,0,0,273,0,campeão Itabaiana (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana)
+2005,90,90,0,2,273,14,campeão Itabaiana (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana); divergências explicadas no relatório
 2006,50,,0,1,139,131,campeão Pirambu (RSSSF: Olímpico Pirambu Futebol Clube; Wikipédia: Olímpico de Pirambu); divergências explicadas no relatório
-2007,102,102,0,0,260,0,campeão América-SE (RSSSF: América Futebol Clube; Wikipédia: América de Propriá)
+2007,102,102,5,0,260,0,campeão América-SE (RSSSF: América Futebol Clube; Wikipédia: América de Propriá)
 2008,102,102,2,3,303,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 2009,104,104,2,3,275,270,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
-2010,102,102,0,0,275,0,campeão River Plate-SE (RSSSF: Sociedade Esportiva River Plate; Wikipédia: River Plate)
+2010,102,102,7,0,275,275,campeão River Plate-SE (RSSSF: Sociedade Esportiva River Plate; Wikipédia: River Plate)
 2011,104,104,2,7,256,253,campeão River Plate-SE (RSSSF: Sociedade Esportiva River Plate; Wikipédia: River Plate); divergências explicadas no relatório
 2012,104,104,2,2,228,0,campeão Itabaiana (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana); divergências explicadas no relatório
 2013,124,124,4,0,285,94,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
@@ -97,7 +97,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2019,53,53,3,0,124,121,campeão Frei Paulistano (RSSSF: Frei Paulistano; Wikipédia: Freipaulistano)
 2020,40,40,2,0,98,98,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
 2021,56,56,2,0,152,42,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
-2022,55,56,0,0,150,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
+2022,56,56,3,2,150,129,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 2023,59,59,1,0,119,0,campeão Itabaiana (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana)
 2024,59,59,2,1,136,91,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 2025,54,54,1,0,146,146,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)

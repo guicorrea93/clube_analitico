@@ -199,6 +199,13 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
             "Olímpico"),
     **_anos("3372", "Olímpico EC, de Itabaianinha (cabeçalho de 1996)", (1996,), "Olímpico EC"),
     **_anos("15728", "Olímpico FC (cabeçalho de 1996: \"Olímpico FC (Itabi)\"), o antigo de Aracaju", (1996,), "Olímpico FC"),
+    # 1997 (página baixada do site em 23/12/2026): "Olímpico EC (Itabaianinha)" é o Olímpico-Ita; "Olímpico FC (Carmópolis)",
+    # que a página diz ter vindo de Itabi ("moved from Itabi to Carmópolis") e ter ido para Lagarto antes da 2ª fase
+    # ("Olímpico Carmópolis relocated to Lagarto"), é o Olímpico-Car e o Olímpico-Lag: o mesmo de 1996 (15728). A revisar:
+    # o "Olímpico Lagartense" campeão de 1998 (3323) pode ser esse clube depois da mudança
+    **_anos("3372", "Olímpico EC (Itabaianinha), participantes de 1997", (1997,), "Olímpico-Ita"),
+    **_anos("15728", "Olímpico FC (Carmópolis, depois Lagarto), vindo de Itabi: participantes e nota da página de 1997",
+            (1997,), "Olímpico-Car", "Olímpico-Lag"),
     **_anos("15728", "OLÍMPICO Futebol Clube (Aracaju), cabeçalho de 2000", (2000,), "Olímpico"),
     # o Lagarto Esporte Clube (241324, da Série C) até 2008; o Lagarto FC do ogol (39060) é de 2009
     **_anos("241324", "LAGARTO Esporte Clube (cabeçalhos dos anos 1970-1990); o Lagarto-SE do ogol é o Lagarto FC, de 2009",
@@ -1194,9 +1201,6 @@ PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
     "1940": ("3473", "rs:Laranjeiras AC"), "1941": ("39066", ""), "1942": ("rs:Cotinguiba", ""),
     "1955": ("3473", "rs:Santa Cruz (Estância)"), "1962": ("3204", ""), "1963": ("3204", ""), "1964": ("3473", ""),
     "1965": ("3204", ""), "1966": ("9782", ""), "1967": ("3473", ""),
-    # a lista da RSSSF liga as páginas de 1990, 1991 e 1997, que não vieram (o site estava fora do ar em 22/12/2026 e o
-    # Internet Archive não as tem); o Futebol Nacional não tem os jogos. A baixar de novo quando o site voltar
-    "1990": ("3204", "3473"), "1991": ("3473", ""), "1997": ("3301", ""),
 }
 
 def codigo_podio(c: str) -> str:
@@ -1250,9 +1254,6 @@ OBS_EDICAO: dict[str, list[str]] = {
     "1965": ["vice indefinido: só a Wikipédia dá (América de Propriá)"],
     "1966": ["vice indefinido: só a Wikipédia dá (Confiança)"],
     "1967": ["vice indefinido: só a Wikipédia dá (Confiança)"],
-    "1991": ["vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar"],
-    "1997": ["vice indefinido: só a Wikipédia dá (Confiança); página da RSSSF a baixar"],
-    "1990": ["sem jogos: página da RSSSF a baixar (o site estava fora do ar)"],
     **{a: ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página"] for a in ("1968", "1969", "1970", "1971")},
     "1982": ["título dividido entre Itabaiana e Sergipe (RSSSF, Futebol Nacional e Wikipédia)"],
     "2000": ["campeão: Sergipe (RSSSF; decisão do Guilherme); a Wikipédia dá o título \"sub judice\" e conta também o "

@@ -364,6 +364,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      "os jogos do campeão, sem data e sem título de fase, depois de \"Iniciado em Outubro de 1974.\"")]),
     ("rr1997.htm", [(_turnos_1997, None, "os dois turnos de 1997, com a semifinal e a final de cada um, e a final do campeonato")]),
     ("rr1998.htm", [(_data_por_extenso, None, "data \"March 27th:\" sozinha na linha")]),
+    ("rr2023.htm", [(r"^Baré 3-0 Atlético Roraima[ \t]*$", "Real 3-0 Atlético Roraima",
+                     "o mandante é o Real (a tabela da página dá 5 jogos ao Real e 4 ao Baré; Futebol Nacional e ogol: Real "
+                     "3-0 Roraima; o autor do 1º gol, Rai, é do Real na lista de artilheiros da página)")]),
     ("rr1999.htm", [(r"^Final Table \((First|Second) Stage\)[ \t]*$", r"Table (\1 Stage)",
                      "\"Final Table (First Stage)\" é o título da tabela, não uma fase nova"),
                     (r"\[extra time: 1-1; pen: 3-4\]", "[after extra time; pen 3-4]",

@@ -442,7 +442,7 @@ for _a in range(1943, 1959):
         "COUNTRYSIDE DIVISION - FINALS": "Fase regional|Divisão do Interior - Final", "STATE FINALS": "Final"})
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo
-GRAFIAS: dict[str, str] = {"mItabaiana": "Itabaiana", "Cotingüiba": "Cotinguiba", "Socorernse": "Socorrense", "São Domignos": "São Domingos",
+GRAFIAS: dict[str, str] = {"mItabaiana": "Itabaiana", "Itabiana": "Itabaiana", "Cotingüiba": "Cotinguiba", "Socorernse": "Socorrense", "São Domignos": "São Domingos",
                            "Depsortiva Aracaju": "Desportiva Aracaju", "Flacon": "Falcon"}
 # nota colada ao nome na página ("Londrina   Played in Rolândia", "Esperança  It did not finish", o estádio ou os
 # autores dos gols na mesma coluna): sai do nome

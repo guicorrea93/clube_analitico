@@ -23,8 +23,9 @@ NAO_OFICIAIS: dict[str, str] = {}
 _SEM_PAGINA = "a RSSSF Brasil não tem a página, o ogol não tem os jogos e o Futebol Nacional não os tem (ou só 1 ou 2)"
 # edições sem página da RSSSF e sem jogos no ogol: só campeão e vice (escopo de 16/12/2026)
 SEM_JOGOS = {str(a) for a in (*range(1920, 1925), 1927, 1928, 1929, *range(1932, 1938), *range(1939, 1943), 1955,
-                              *range(1962, 1968), 1990, 1991, 1997)}
-# (1990, 1991 e 1997: as páginas da RSSSF que a lista liga não vieram em 22/12/2026, com o site fora do ar; a baixar)
+                              *range(1962, 1968))}
+# (1990, 1991 e 1997: as páginas da RSSSF, que não vieram em 22/12/2026 com o site fora do ar, foram baixadas do site
+# em 23/12/2026 e entram com os jogos)
 FUTEBOL_NACIONAL: dict[str, str] = {
     "1918": "a página da RSSSF tem 6 dos 8 jogos do Futebol Nacional (D-60)",
     "1968": "a RSSSF Brasil não tem a página; o Futebol Nacional tem 92 jogos com placar",

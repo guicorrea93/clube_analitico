@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 48, de 1979 a 2026; sem nenhum jogo: 1984, 1986, 1989, 1990, 1991, 1992, 1993.
-- **Jogos:** 3515; **gols:** 9860; **gols com autor:** 2435 (25%); **cartões:** 0.
+- **Jogos:** 3515; **gols:** 9860; **gols com autor:** 2432 (25%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 45 temporadas com artilheiro (49 linhas, com empates).
-- **Classificação final:** 41 temporadas; **rodada a rodada:** 15 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 969 linhas.
+- **Classificação final:** 41 temporadas; **rodada a rodada:** 16 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 989 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -16,15 +16,15 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 **Temporadas:** 1979 a 2026, 48 edições (escopo aprovado pelo Guilherme em 22/12/2026). O campeonato começa com a divisão do estado (1979); antes, os clubes de Mato Grosso do Sul jogavam o Mato-Grossense (`bra-mt-1`). Fica de fora 2027. Nenhum título dividido. Edições sem jogos em nenhuma fonte entram só com campeão e vice (7: 1984, 1986, 1989-1993).
 
-**Fontes:** RSSSF Brasil (`tablesfq/ms{ano}.htm`: 1979-1983, 1985, 1987, 1988 e 1994-2024: jogos, fases, datas, autores e tabelas; o site estava fora do ar em 22/12/2026 e as páginas vieram do Internet Archive); ogol (calendário de cada edição e o código de cada clube; jogos de 2008 a 2026); Futebol Nacional (futebolnacional.com.br; D-60) em 1998, 2020 e 2023 (a página tem menos de 90% dos jogos dele) e em 2025-2026 (sem página), e o resumo da competição (campeão e vice); Wikipédia em português (artigo "Campeonato Sul-Mato-Grossense de Futebol": campeão e vice).
+**Fontes:** RSSSF Brasil (`tablesfq/ms{ano}.htm`: 1979-1983, 1985, 1987, 1988 e 1994-2024: jogos, fases, datas, autores e tabelas; o site estava fora do ar em 22/12/2026 e as páginas vieram do Internet Archive, iguais às do site); ogol (calendário de cada edição e o código de cada clube; jogos de 2008 a 2026); Futebol Nacional (futebolnacional.com.br; D-60) em 1998, 2020 e 2023 (a página tem menos de 90% dos jogos dele) e em 2025 (sem página), e o resumo da competição (campeão e vice); Wikipédia em português (artigo "Campeonato Sul-Mato-Grossense de Futebol": campeão e vice).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela, fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória sem gols (decisão D-15). Autores dos gols só entram quando a soma bate com o placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 191 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1980, 1981, 1983, 1985, 1994, 1995, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2010, 2012.
-- Temporadas sem tabela para conferir: 1984, 1986, 1988, 1989, 1990, 1991, 1992, 1993, 1998, 1999, 2020, 2023, 2025, 2026.
+- Temporadas sem tabela para conferir: 1984, 1986, 1988, 1989, 1990, 1991, 1992, 1993, 1998, 1999, 2020, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -38,9 +38,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 530 | 100% | 0% | 48% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1134 | 100% | 18% | 94% | 0% | 0% | 0% | 16% | 0.0 |
 | 2010s | 936 | 100% | 93% | 85% | 0% | 0% | 0% | 45% | 0.0 |
-| 2020s | 417 | 100% | 47% | 43% | 0% | 0% | 0% | 62% | 0.0 |
+| 2020s | 417 | 100% | 60% | 54% | 0% | 0% | 0% | 62% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3111; Futebol Nacional: 388; ogol: 16.
+**Fonte de cada jogo:** RSSSF Brasil: 3166; Futebol Nacional: 333; ogol: 16.
 
 ## 5. Formato ao longo do tempo
 
@@ -119,7 +119,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023 a 2024: 2 grupos + mata-mata
 - 2025 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (29); Semifinal (25); Segunda fase (20); Fase final (9); Quartas de final (9); 1º Turno (7); 2º Turno (7); 1º Turno - Final (3); 2º Turno - Final (3); Fase classificatória (3); 1º Turno - Semifinal (2); 2º Turno - Semifinal (2); Fase única (2); Terceira fase (2); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Torneio de rebaixamento (1); Disputa do 3º lugar (1).
+**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (29); Semifinal (24); Segunda fase (20); Fase final (9); Quartas de final (9); 1º Turno (7); 2º Turno (7); 1º Turno - Final (3); 2º Turno - Final (3); Fase classificatória (3); Terceira fase (3); 1º Turno - Semifinal (2); 2º Turno - Semifinal (2); Fase única (2); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Torneio de rebaixamento (1); Disputa do 3º lugar (1).
 
 **Observações das edições:**
 
@@ -136,7 +136,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020: jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
 - 2023: jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
 - 2025: jogos do Futebol Nacional: a RSSSF Brasil não tem a página (o site estava fora do ar em 22/12/2026)
-- 2026: jogos do Futebol Nacional: a RSSSF Brasil não tem a página (o site estava fora do ar em 22/12/2026)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -183,7 +182,6 @@ Registradas nos módulos de `coleta/bra-ms-1/`; cada uma também aparece no rela
 - **2020:** jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
 - **2023:** jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
 - **2025:** jogos do Futebol Nacional: a RSSSF Brasil não tem a página (o site estava fora do ar em 22/12/2026)
-- **2026:** jogos do Futebol Nacional: a RSSSF Brasil não tem a página (o site estava fora do ar em 22/12/2026)
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 
@@ -372,10 +370,10 @@ Registradas nos módulos de `coleta/bra-ms-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
-- Escopo de 22/12/2026: 1979 a 2026, 48 edições (o campeonato começa com a divisão do estado; antes, os clubes jogavam o Mato-Grossense). 7 edições sem jogos (1984, 1986, 1989-1993). Vice de 1987: Corumbaense (decisão do Guilherme); vices de 1986, 1989, 1990 e 1991 só pela Wikipédia, com nota; 1984 só com o pódio, com nota (final jogada de novo em 1985). Futebol Nacional em 1998, 2020 e 2023 (D-60) e em 2025-2026 (sem página).
-- Todas as páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12): conferir com o site quando ele voltar e baixar as de 2025 e 2026 (ligadas na current.htm).
+- Escopo de 22/12/2026: 1979 a 2026, 48 edições (o campeonato começa com a divisão do estado; antes, os clubes jogavam o Mato-Grossense). 7 edições sem jogos (1984, 1986, 1989-1993). Vice de 1987: Corumbaense (decisão do Guilherme); vices de 1986, 1989, 1990 e 1991 só pela Wikipédia, com nota; 1984 só com o pódio, com nota (final jogada de novo em 1985). Futebol Nacional em 1998, 2020 e 2023 (D-60) e em 2025 (sem página); 2026 pela página da RSSSF (baixada do site em 23/12/2026).
+- As páginas da RSSSF vieram do Internet Archive (o site estava fora do ar em 22/12) e foram conferidas com o site em 23/12/2026: iguais. A de 2025 não existe (404).
 - Identidade: os Operários de Campo Grande (3374) e de Dourados (o Operário Atlético Clube, rs-mt1-operario-de-dourados do Mato-Grossense; jogou 2023 em Caarapó como Operário Caarapoense; o ogol o tem como 110995: CORRIGE_OGOL); Comercial de Campo Grande, de Ponta Porã (1982-1988) e de Jardim (1998); Ladário FC = Ladário Pantanal = Pantanal FC (15593); Mundo Novo EC (2000-2003) à parte do URSO (2004); clubes antigos à parte dos de hoje pela fundação do ogol: EC Aquidauana, Dourados EC, SE Nova Andradina, Naviraiense 1994, Ivinhema FC 1994 / EC / AC, Costa Rica 1998.
-- Tabelas divergentes a explicar (28, contra 185 que batem). 8 jogos sem data (1988 e 1997, sem Futebol Nacional). 1987: Operário x Aquidauana sem placar ("bt", vitória do Operário) no mesmo dia de outro jogo do Aquidauana. 1988: 5 vitórias sem placar ("won"/"lost") e os empates sem placar fora. Autores dos gols: 25%. O ogol tem jogos de 2008 em diante.
+- Tabelas divergentes a explicar (28, contra 191 que batem). 8 jogos sem data (1988 e 1997, sem Futebol Nacional). 1987: Operário x Aquidauana sem placar ("bt", vitória do Operário) no mesmo dia de outro jogo do Aquidauana. 1988: 5 vitórias sem placar ("won"/"lost") e os empates sem placar fora. Autores dos gols: 25%. O ogol tem jogos de 2008 em diante.
 
 ## 10. Arquivos e comandos
 

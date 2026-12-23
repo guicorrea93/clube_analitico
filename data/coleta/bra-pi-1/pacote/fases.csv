@@ -307,5 +307,5 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2025,3,Semifinal,mata_mata,,ida_volta,
 2025,4,Final,mata_mata,,ida_volta,
 2026,1,Primeira fase,liga,,pontos_corridos,
-2026,2,Semifinal,mata_mata,,ida_volta,
-2026,3,Final,mata_mata,,ida_volta,
+2026,2,2º Turno - Semifinal,mata_mata,,ida_volta,
+2026,3,Terceira fase,mata_mata,,ida_volta,

@@ -85,14 +85,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1987 | RSSSF | 8 | 127 (0) | 227 | 0 | 2 / 2 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 8 | 111 (0) | 216 | 0 | 2 / 3 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 7 | 78 (0) | 174 | 0 | 0 / 10 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1990 | RSSSF | 9 | 72 (0) | 128 | 0 | 0 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 9 | 119 (0) | 242 | 0 | 4 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 9 | 110 (0) | 258 | 0 | 6 / 4 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 216 (0) | 424 | 0 | 8 / 0 | Sergipe | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 10 | 216 (0) | 534 | 0 | 7 / 1 | Sergipe | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 10 | 206 (0) | 505 | 0 | 3 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 114 (0) | 250 | 0 | 3 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1997 | RSSSF | 10 | 175 (0) | 430 | 0 | 3 / 6 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 9 | 66 (0) | 163 | 0 | 1 / 1 | Lagartense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 8 | 81 (0) | 222 | 0 | 0 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 169 (0) | 437 | 0 | 8 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -100,12 +100,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF + ogol | 12 | 74 (74) | 190 | 0 | 3 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 14 | 213 (213) | 631 | 78 | 2 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 10 | 122 (122) | 325 | 165 | 0 / 6 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | ogol | 10 | 90 (90) | 273 | 0 | 0 / 0 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 10 | 90 (90) | 273 | 14 | 0 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 10 | 50 (0) | 139 | 131 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | ogol | 10 | 102 (102) | 260 | 0 | 0 / 0 | América-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 102 (102) | 260 | 0 | 5 / 0 | América-SE | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 10 | 102 (102) | 303 | 0 | 2 / 3 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 104 (104) | 275 | 270 | 2 / 3 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | ogol | 10 | 102 (102) | 275 | 0 | 0 / 0 | River Plate-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 10 | 102 (102) | 275 | 275 | 7 / 0 | River Plate-SE | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 104 (104) | 256 | 253 | 2 / 7 | River Plate-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 228 | 0 | 2 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 10 | 124 (124) | 285 | 94 | 4 / 0 | Sergipe | RSSSF (classificação geral publicada) |
@@ -117,7 +117,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 9 | 53 (53) | 124 | 121 | 3 / 0 | Frei Paulistano | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 40 (40) | 98 | 98 | 2 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 10 | 56 (56) | 152 | 42 | 2 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | ogol | 10 | 55 (56) | 150 | 0 | 0 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 10 | 56 (56) | 150 | 129 | 3 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 10 | 59 (59) | 119 | 0 | 1 / 0 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 59 (59) | 136 | 91 | 2 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 10 | 54 (54) | 146 | 146 | 1 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1041,11 +1041,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1990
 
-- sem ocorrências
+- tabela publicada x jogos — Fase única / -: Sergipe tabela [15, 9, 5, 1, 18, 4] jogos [16, 9, 6, 1, 19, 5] — a tabela conta 15 jogos e as fontes trazem 16
+- tabela publicada x jogos — Fase única / -: Confiança tabela [15, 10, 2, 3, 24, 7] jogos [16, 10, 3, 3, 24, 8] — a tabela conta 15 jogos e as fontes trazem 16
+- tabela publicada x jogos — Fase única / -: Itabaiana tabela [16, 8, 2, 6, 15, 13] jogos [16, 8, 2, 6, 15, 12] — há jogo do clube sem conferência no ogol
+- campeão pela lista oficial, Confiança; o 1º pela soma dos jogos da última fase é Sergipe (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1991
 
-- sem ocorrências
+- tabela publicada x jogos — 1º Turno / -: Sergipe tabela [8, 4, 4, 0, 16, 7] jogos [8, 3, 5, 0, 16, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Pirambu tabela [8, 1, 2, 5, 6, 10] jogos [8, 1, 3, 4, 6, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Sergipe tabela [8, 4, 4, 0, 16, 7] jogos [8, 3, 5, 0, 16, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Pirambu tabela [8, 1, 2, 5, 6, 10] jogos [8, 1, 3, 4, 6, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Sergipe tabela [36, 22, 9, 5, 58, 28] jogos [37, 22, 10, 5, 60, 29] — a tabela conta 36 jogos e as fontes trazem 37
+- tabela publicada x jogos — Fase final / -: Itabaiana tabela [26, 11, 11, 4, 27, 13] jogos [27, 11, 11, 5, 28, 15] — a tabela conta 26 jogos e as fontes trazem 27
+- tabela publicada x jogos — Fase final / -: Pirambu tabela [16, 2, 5, 9, 11, 21] jogos [16, 2, 6, 8, 11, 21] — há jogo do clube sem conferência no ogol
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
+- União — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1992
 
@@ -1063,7 +1074,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Gararu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
-- União — clube que o ogol não tem; entra só pela RSSSF
+- União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-SE)
 - 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sergipe 0-0 Confiança
 
 ### 1993
@@ -1124,7 +1135,37 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1997
 
-- sem ocorrências
+- tabela publicada x jogos — Segunda fase / -: Confiança tabela [7, 7, 0, 0, 12, 1] jogos [16, 13, 2, 1, 31, 4] — a tabela conta 7 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Itabaiana tabela [7, 4, 2, 1, 10, 6] jogos [16, 12, 2, 2, 33, 15] — a tabela conta 7 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Maruinense tabela [7, 3, 1, 3, 12, 12] jogos [16, 5, 4, 7, 19, 19] — a tabela conta 7 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Guarany-SE tabela [7, 1, 5, 1, 10, 10] jogos [16, 4, 7, 5, 25, 26] — a tabela conta 7 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Vasco-SE tabela [7, 1, 3, 3, 9, 11] jogos [15, 5, 5, 5, 20, 19] — a tabela conta 7 jogos e as fontes trazem 15
+- tabela publicada x jogos — Segunda fase / -: Sergipe tabela [7, 1, 3, 3, 7, 9] jogos [15, 4, 5, 6, 17, 19] — a tabela conta 7 jogos e as fontes trazem 15
+- tabela publicada x jogos — Fase final / -: Confiança tabela [5, 2, 3, 0, 6, 4] jogos [10, 4, 4, 2, 13, 10] — a tabela conta 5 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Itabaiana tabela [5, 3, 0, 2, 7, 5] jogos [10, 7, 0, 3, 17, 11] — a tabela conta 5 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Sergipe tabela [6, 0, 4, 2, 5, 8] jogos [10, 0, 5, 5, 9, 17] — a tabela conta 6 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Confiança tabela [6, 3, 3, 0, 9, 5] jogos [10, 4, 4, 2, 13, 10] — a tabela conta 6 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Itabaiana tabela [6, 3, 0, 3, 8, 8] jogos [10, 7, 0, 3, 17, 11] — a tabela conta 6 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Sergipe tabela [6, 0, 4, 2, 5, 8] jogos [10, 0, 5, 5, 9, 17] — a tabela conta 6 jogos e as fontes trazem 10
+- tabela publicada x jogos — Primeira fase / -: Confiança tabela [9, 8, 0, 1, 17, 5] jogos [16, 12, 3, 1, 29, 7] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Primeira fase / -: Itabaiana tabela [9, 6, 2, 1, 16, 8] jogos [16, 7, 6, 3, 23, 18] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Primeira fase / -: Sergipe tabela [9, 6, 1, 2, 14, 7] jogos [16, 10, 3, 3, 27, 14] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Primeira fase / -: Guarany-SE tabela [9, 3, 5, 1, 9, 7] jogos [16, 4, 9, 3, 15, 14] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Primeira fase / -: Vasco-SE tabela [9, 2, 3, 4, 12, 12] jogos [16, 2, 8, 6, 17, 20] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Primeira fase / -: Maruinense tabela [9, 2, 1, 6, 10, 14] jogos [16, 3, 6, 7, 15, 19] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Itabaiana tabela [8, 8, 0, 0, 22, 6] jogos [16, 12, 2, 2, 33, 15] — a tabela conta 8 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Confiança tabela [9, 6, 2, 1, 16, 2] jogos [16, 13, 2, 1, 31, 4] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Vasco-SE tabela [8, 4, 2, 2, 11, 8] jogos [15, 5, 5, 5, 20, 19] — a tabela conta 8 jogos e as fontes trazem 15
+- tabela publicada x jogos — Segunda fase / -: Sergipe tabela [9, 4, 2, 3, 10, 10] jogos [15, 4, 5, 6, 17, 19] — a tabela conta 9 jogos e as fontes trazem 15
+- tabela publicada x jogos — Segunda fase / -: Guarany-SE tabela [9, 3, 2, 4, 15, 16] jogos [16, 4, 7, 5, 25, 26] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Segunda fase / -: Maruinense tabela [9, 2, 3, 4, 7, 7] jogos [16, 5, 4, 7, 19, 19] — a tabela conta 9 jogos e as fontes trazem 16
+- tabela publicada x jogos — Fase final / -: Itabaiana tabela [4, 4, 0, 0, 9, 3] jogos [10, 7, 0, 3, 17, 11] — a tabela conta 4 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Confiança tabela [4, 1, 1, 2, 4, 5] jogos [10, 4, 4, 2, 13, 10] — a tabela conta 4 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Sergipe tabela [4, 0, 1, 3, 4, 9] jogos [10, 0, 5, 5, 9, 17] — a tabela conta 4 jogos e as fontes trazem 10
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Gararu
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco
+- Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
+- Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 
 ### 1998
 
@@ -1273,96 +1314,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2005
 
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 4-0 América-SE (2005-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 2-3 Sergipe (2005-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 4-0 Maruinense (2005-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 1-1 Guarany-SE (2005-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 2-2 Olímpico-SE (2005-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 2-0 Confiança (2005-02-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 1-0 Riachuelo-SE (2005-02-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 1-1 Itabaiana (2005-02-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 0-4 Boca Júnior-SE (2005-02-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 1-2 Lagartense (2005-02-23)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 0-1 Boca Júnior-SE (2005-02-27)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 0-1 Guarany-SE (2005-02-27)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 1-1 Maruinense (2005-02-27)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 1-2 Sergipe (2005-02-27)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 2-2 América-SE (2005-02-27)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 2-1 Confiança (2005-03-06)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 2-3 Itabaiana (2005-03-06)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 1-1 Olímpico-SE (2005-03-06)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 1-1 América-SE (2005-03-06)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 0-2 Maruinense (2005-03-06)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 1-0 Guarany-SE (2005-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 1-2 Riachuelo-SE (2005-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 2-2 Lagartense (2005-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 0-2 Boca Júnior-SE (2005-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 1-2 Sergipe (2005-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 1-0 Confiança (2005-03-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 2-0 Lagartense (2005-03-23)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 3-1 América-SE (2005-03-23)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 2-0 Olímpico-SE (2005-03-23)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 1-1 Maruinense (2005-03-23)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 0-1 Confiança (2005-03-24)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 2-0 Boca Júnior-SE (2005-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 0-1 Itabaiana (2005-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 3-3 Sergipe (2005-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 0-3 Riachuelo-SE (2005-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 1-1 Guarany-SE (2005-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 2-0 Olímpico-SE (2005-04-02)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 2-0 América-SE (2005-04-02)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 1-1 Guarany-SE (2005-04-02)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 1-1 Lagartense (2005-04-02)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 1-3 Sergipe (2005-04-10)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 1-0 Maruinense (2005-04-10)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 2-2 Olímpico-SE (2005-04-10)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 1-0 Riachuelo-SE (2005-04-10)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 2-2 Itabaiana (2005-04-10)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 1-1 Confiança (2005-04-17)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 2-0 Boca Júnior-SE (2005-04-17)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 0-3 Itabaiana (2005-04-17)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 2-2 Lagartense (2005-04-17)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 1-0 Riachuelo-SE (2005-04-17)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 1-2 Olímpico-SE (2005-04-21)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 1-1 Guarany-SE (2005-04-21)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 4-2 Maruinense (2005-04-21)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 2-2 Sergipe (2005-04-21)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 0-2 América-SE (2005-04-21)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 0-1 Confiança (2005-04-24)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 0-1 Olímpico-SE (2005-04-24)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 5-1 Riachuelo-SE (2005-04-24)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 4-5 Lagartense (2005-04-24)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 3-5 Itabaiana (2005-04-24)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 1-0 Riachuelo-SE (2005-05-01)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 0-2 Lagartense (2005-05-01)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 3-0 Boca Júnior-SE (2005-05-01)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 3-1 Guarany-SE (2005-05-01)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 1-0 Sergipe (2005-05-01)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 1-4 Confiança (2005-05-08)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 3-3 Olímpico-SE (2005-05-08)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 2-2 Itabaiana (2005-05-08)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 5-1 Maruinense (2005-05-08)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 3-2 América-SE (2005-05-08)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 0-1 Itabaiana (2005-05-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 6-2 Boca Júnior-SE (2005-05-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 2-1 Riachuelo-SE (2005-05-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 2-2 Sergipe (2005-05-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 1-1 Guarany-SE (2005-05-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 2-1 América-SE (2005-05-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Boca Júnior-SE 3-1 Confiança (2005-05-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 0-1 Lagartense (2005-05-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 3-2 Maruinense (2005-05-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 2-0 Olímpico-SE (2005-05-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Confiança 1-2 Sergipe (2005-05-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: América-SE 1-5 Maruinense (2005-05-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Guarany-SE 4-2 Boca Júnior-SE (2005-05-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 0-0 Itabaiana (2005-05-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Lagartense 1-1 Riachuelo-SE (2005-05-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Maruinense 0-4 Confiança (2005-05-29)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Sergipe 1-0 Guarany-SE (2005-05-29)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Olímpico-SE 1-2 América-SE (2005-05-29)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Riachuelo-SE 2-2 Boca Júnior-SE (2005-05-29)
-- jogo só no ogol, incluído em Primeira fase / Grupo C: Itabaiana 3-0 Lagartense (2005-05-29)
+- tabela publicada x jogos — Fase única / -: Olímpico-SE tabela [18, 5, 9, 4, 23, 22] jogos [18, 5, 9, 4, 24, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Riachuelo-SE tabela [18, 4, 5, 9, 23, 30] jogos [18, 4, 5, 9, 24, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Olímpico-SE tabela [18, 5, 9, 4, 23, 22] jogos [18, 5, 9, 4, 24, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: Riachuelo-SE tabela [18, 4, 5, 9, 23, 30] jogos [18, 4, 5, 9, 24, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
 ### 2006
 
@@ -1386,109 +1341,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- jogo só no ogol, incluído em Primeira fase: Pirambu 2-1 São Cristóvão-SE (2007-01-14)
-- jogo só no ogol, incluído em Primeira fase: Confiança 1-0 América-SE (2007-01-14)
-- jogo só no ogol, incluído em Primeira fase: Amadense 0-2 Sergipe (2007-01-14)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 2-0 Guarany-SE (2007-01-14)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 1-3 Olímpico-SE (2007-01-14)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 2-2 Itabaiana (2007-01-17)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 1-2 Pirambu (2007-01-21)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-3 Lagartense (2007-01-21)
-- jogo só no ogol, incluído em Primeira fase: América-SE 3-0 Amadense (2007-01-21)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 0-3 Confiança (2007-01-21)
-- jogo só no ogol, incluído em Primeira fase: Confiança 2-2 Pirambu (2007-01-25)
-- jogo só no ogol, incluído em Primeira fase: Amadense 0-1 São Cristóvão-SE (2007-01-25)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 3-2 América-SE (2007-01-25)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 1-1 Sergipe (2007-01-25)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-1 Guarany-SE (2007-01-25)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 4-1 Guarany-SE (2007-01-28)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 3-3 Olímpico-SE (2007-01-28)
-- jogo só no ogol, incluído em Primeira fase: América-SE 4-3 Lagartense (2007-01-28)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 1-1 Itabaiana (2007-01-28)
-- jogo só no ogol, incluído em Primeira fase: Amadense 2-0 Confiança (2007-01-28)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 0-2 Sergipe (2007-02-04)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 3-0 América-SE (2007-02-04)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-0 São Cristóvão-SE (2007-02-04)
-- jogo só no ogol, incluído em Primeira fase: Confiança 2-2 Lagartense (2007-02-04)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 2-1 Amadense (2007-02-04)
-- jogo só no ogol, incluído em Primeira fase: América-SE 0-0 Pirambu (2007-02-08)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 1-1 São Cristóvão-SE (2007-02-08)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-2 Confiança (2007-02-08)
-- jogo só no ogol, incluído em Primeira fase: Amadense 1-1 Olímpico-SE (2007-02-08)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 0-1 Itabaiana (2007-02-08)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 5-4 Itabaiana (2007-02-11)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 1-2 Amadense (2007-02-11)
-- jogo só no ogol, incluído em Primeira fase: Confiança 3-2 Olímpico-SE (2007-02-11)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 2-0 Guarany-SE (2007-02-11)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-1 Sergipe (2007-02-11)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 4-0 Confiança (2007-02-24)
-- jogo só no ogol, incluído em Primeira fase: Amadense 0-1 Pirambu (2007-02-25)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 1-0 São Cristóvão-SE (2007-02-25)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 0-0 América-SE (2007-02-25)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 1-0 Guarany-SE (2007-02-25)
-- jogo só no ogol, incluído em Primeira fase: Confiança 0-0 Sergipe (2007-03-03)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 2-1 América-SE (2007-03-03)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 1-0 Itabaiana (2007-03-04)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 0-0 Amadense (2007-03-04)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 1-2 Lagartense (2007-03-05)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 0-0 Pirambu (2007-03-08)
-- jogo só no ogol, incluído em Primeira fase: América-SE 0-0 Confiança (2007-03-08)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 2-0 Amadense (2007-03-08)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 2-1 Itabaiana (2007-03-08)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 1-0 Lagartense (2007-03-08)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 6-3 Olímpico-SE (2007-03-11)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 1-0 Guarany-SE (2007-03-11)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 0-2 Sergipe (2007-03-11)
-- jogo só no ogol, incluído em Primeira fase: Amadense 0-0 América-SE (2007-03-11)
-- jogo só no ogol, incluído em Primeira fase: Confiança 1-0 São Cristóvão-SE (2007-03-11)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 2-3 Confiança (2007-03-15)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 1-1 Amadense (2007-03-15)
-- jogo só no ogol, incluído em Primeira fase: América-SE 1-0 Itabaiana (2007-03-15)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 0-0 Lagartense (2007-03-15)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-1 Olímpico-SE (2007-03-15)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 3-1 Pirambu (2007-03-18)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-1 Sergipe (2007-03-18)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 0-1 América-SE (2007-03-18)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-1 São Cristóvão-SE (2007-03-18)
-- jogo só no ogol, incluído em Primeira fase: Confiança 2-1 Amadense (2007-03-18)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 3-2 Pirambu (2007-03-22)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-1 Guarany-SE (2007-03-22)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 7-1 Olímpico-SE (2007-03-22)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 0-1 Confiança (2007-03-22)
-- jogo só no ogol, incluído em Primeira fase: Amadense 0-1 Itabaiana (2007-03-22)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 1-1 América-SE (2007-03-25)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 0-1 Sergipe (2007-03-25)
-- jogo só no ogol, incluído em Primeira fase: Confiança 2-1 Guarany-SE (2007-03-25)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 1-0 Amadense (2007-03-25)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 3-0 Lagartense (2007-03-25)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-0 Pirambu (2007-03-29)
-- jogo só no ogol, incluído em Primeira fase: Amadense 0-0 Lagartense (2007-03-29)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 1-1 Confiança (2007-03-29)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-0 São Cristóvão-SE (2007-03-29)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 0-1 América-SE (2007-03-29)
-- jogo só no ogol, incluído em Primeira fase: Pirambu 5-0 Amadense (2007-04-01)
-- jogo só no ogol, incluído em Primeira fase: Confiança 1-0 Itabaiana (2007-04-01)
-- jogo só no ogol, incluído em Primeira fase: São Cristóvão-SE 0-0 Lagartense (2007-04-01)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-0 Olímpico-SE (2007-04-01)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 2-1 Sergipe (2007-04-01)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 4-1 Confiança (2007-04-08)
-- jogo só no ogol, incluído em Primeira fase: Lagartense 2-2 Pirambu (2007-04-08)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 3-1 Olímpico-SE (2007-04-08)
-- jogo só no ogol, incluído em Primeira fase: Amadense 1-2 Guarany-SE (2007-04-08)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-0 São Cristóvão-SE (2007-04-08)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: América-SE 0-0 Itabaiana (2007-04-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Confiança 0-3 Sergipe (2007-04-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Sergipe 1-3 América-SE (2007-04-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Itabaiana 0-1 Confiança (2007-04-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Sergipe 3-2 Itabaiana (2007-04-18)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Confiança 1-2 América-SE (2007-04-19)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: América-SE 2-3 Confiança (2007-04-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Itabaiana 1-0 Sergipe (2007-04-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Confiança 2-1 Itabaiana (2007-04-25)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: América-SE 2-1 Sergipe (2007-04-25)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Sergipe 2-0 Confiança (2007-04-29)
-- jogo só no ogol, incluído em Primeira fase / Grupo QDF: Itabaiana 1-1 América-SE (2007-04-29)
-- campeão pela lista oficial, América-SE; o 1º pela soma dos jogos da última fase é Confiança (desempate, jogo extra ou pontos tirados fora de campo)
+- sem ocorrências
 
 ### 2008
 
@@ -1527,108 +1380,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2010
 
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-2 Olímpico-SE (2010-01-15)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 3-4 Confiança (2010-01-16)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 1-1 Sete de Junho (2010-01-17)
-- jogo só no ogol, incluído em Primeira fase: América-SE 3-3 São Domingos-SE (2010-01-17)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 0-1 Guarany-SE (2010-01-17)
-- jogo só no ogol, incluído em Primeira fase: Confiança 2-0 América-SE (2010-01-28)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 0-0 Itabaiana (2010-01-28)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-2 Sergipe (2010-01-28)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 2-2 River Plate-SE (2010-01-28)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 0-1 Riachuelo-SE (2010-01-28)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 1-2 Confiança (2010-01-31)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 2-1 Guarany-SE (2010-01-31)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 0-0 River Plate-SE (2010-01-31)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 1-0 Sete de Junho (2010-01-31)
-- jogo só no ogol, incluído em Primeira fase: América-SE 0-2 Olímpico-SE (2010-01-31)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 0-0 Itabaiana (2010-02-03)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 0-2 São Domingos-SE (2010-02-03)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 2-0 Olímpico-SE (2010-02-03)
-- jogo só no ogol, incluído em Primeira fase: Confiança 3-1 Riachuelo-SE (2010-02-07)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 3-1 Sergipe (2010-02-07)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-0 São Domingos-SE (2010-02-07)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 0-2 América-SE (2010-02-07)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 2-2 Guarany-SE (2010-02-10)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 2-1 Confiança (2010-02-10)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 1-1 Sergipe (2010-02-13)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 3-2 Riachuelo-SE (2010-02-13)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-0 River Plate-SE (2010-02-13)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-1 Itabaiana (2010-02-13)
-- jogo só no ogol, incluído em Primeira fase: Confiança 2-3 Sete de Junho (2010-02-13)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 0-2 Olímpico-SE (2010-02-17)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 2-2 Confiança (2010-02-17)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 2-0 América-SE (2010-02-17)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 0-2 Itabaiana (2010-02-17)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 1-0 São Domingos-SE (2010-02-18)
-- jogo só no ogol, incluído em Primeira fase: Confiança 0-0 Sergipe (2010-02-21)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 3-0 Sete de Junho (2010-02-21)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 0-1 Guarany-SE (2010-02-21)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 5-0 Riachuelo-SE (2010-02-21)
-- jogo só no ogol, incluído em Primeira fase: América-SE 1-0 River Plate-SE (2010-02-21)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 5-4 América-SE (2010-02-25)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-1 Confiança (2010-02-27)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 2-1 Itabaiana (2010-02-27)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 0-2 América-SE (2010-02-28)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 1-1 Riachuelo-SE (2010-02-28)
-- jogo só no ogol, incluído em Primeira fase: Confiança 0-1 River Plate-SE (2010-03-03)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 0-1 América-SE (2010-03-04)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 1-0 Riachuelo-SE (2010-03-04)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-1 Sergipe (2010-03-04)
-- jogo só no ogol, incluído em Primeira fase: América-SE 1-1 Confiança (2010-03-07)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 2-2 Guarany-SE (2010-03-07)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 2-1 São Domingos-SE (2010-03-07)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 3-3 Olímpico-SE (2010-03-07)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 1-0 Sete de Junho (2010-03-08)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 0-1 Itabaiana (2010-03-10)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 2-2 São Domingos-SE (2010-03-10)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-2 América-SE (2010-03-13)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-1 Itabaiana (2010-03-14)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 4-2 Sergipe (2010-03-14)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 2-0 Riachuelo-SE (2010-03-14)
-- jogo só no ogol, incluído em Primeira fase: Confiança 3-2 São Domingos-SE (2010-03-14)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-0 Sete de Junho (2010-03-17)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-2 Guarany-SE (2010-03-18)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 1-0 Olímpico-SE (2010-03-18)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 0-0 Confiança (2010-03-18)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 2-0 River Plate-SE (2010-03-18)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 2-1 Riachuelo-SE (2010-03-21)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 1-1 River Plate-SE (2010-03-21)
-- jogo só no ogol, incluído em Primeira fase: América-SE 0-2 Sergipe (2010-03-21)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 1-2 Sete de Junho (2010-03-21)
-- jogo só no ogol, incluído em Primeira fase: Confiança 1-3 Itabaiana (2010-03-21)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 2-2 Confiança (2010-03-24)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 0-2 Olímpico-SE (2010-03-24)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-2 América-SE (2010-03-24)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 1-2 São Domingos-SE (2010-03-25)
-- jogo só no ogol, incluído em Primeira fase: Confiança 4-0 Guarany-SE (2010-03-28)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 0-2 River Plate-SE (2010-03-28)
-- jogo só no ogol, incluído em Primeira fase: Olímpico-SE 2-0 Sete de Junho (2010-03-28)
-- jogo só no ogol, incluído em Primeira fase: América-SE 2-0 Riachuelo-SE (2010-03-28)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-2 Sergipe (2010-03-28)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 1-2 Guarany-SE (2010-04-01)
-- jogo só no ogol, incluído em Primeira fase: River Plate-SE 2-0 América-SE (2010-04-04)
-- jogo só no ogol, incluído em Primeira fase: Sete de Junho 2-3 São Domingos-SE (2010-04-04)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 0-2 Itabaiana (2010-04-04)
-- jogo só no ogol, incluído em Primeira fase: Guarany-SE 2-2 Olímpico-SE (2010-04-04)
-- jogo só no ogol, incluído em Primeira fase: Sergipe 1-3 Confiança (2010-04-04)
-- jogo só no ogol, incluído em Primeira fase: Itabaiana 1-3 River Plate-SE (2010-04-08)
-- jogo só no ogol, incluído em Primeira fase: São Domingos-SE 2-0 Guarany-SE (2010-04-08)
-- jogo só no ogol, incluído em Primeira fase: Confiança 3-2 Olímpico-SE (2010-04-09)
-- jogo só no ogol, incluído em Segunda fase: Olímpico-SE 1-1 Itabaiana (2010-04-11)
-- jogo só no ogol, incluído em Segunda fase: River Plate-SE 2-2 Confiança (2010-04-15)
-- jogo só no ogol, incluído em Primeira fase: Riachuelo-SE 0-0 Sergipe (2010-04-15)
-- jogo só no ogol, incluído em Primeira fase: América-SE 4-2 Sete de Junho (2010-04-15)
-- jogo só no ogol, incluído em Segunda fase: Itabaiana 1-2 River Plate-SE (2010-04-17)
-- jogo só no ogol, incluído em Segunda fase: Confiança 1-2 Olímpico-SE (2010-04-18)
-- jogo só no ogol, incluído em Segunda fase: Olímpico-SE 0-0 River Plate-SE (2010-04-25)
-- jogo só no ogol, incluído em Segunda fase: Confiança 3-1 Itabaiana (2010-04-25)
-- jogo só no ogol, incluído em Segunda fase: River Plate-SE 2-1 Olímpico-SE (2010-05-02)
-- jogo só no ogol, incluído em Segunda fase: Itabaiana 0-1 Confiança (2010-05-02)
-- jogo só no ogol, incluído em Segunda fase: Itabaiana 0-0 Olímpico-SE (2010-05-06)
-- jogo só no ogol, incluído em Segunda fase: Confiança 0-1 River Plate-SE (2010-05-07)
-- jogo só no ogol, incluído em Segunda fase: Olímpico-SE 2-3 Confiança (2010-05-09)
-- jogo só no ogol, incluído em Segunda fase: River Plate-SE 1-1 Itabaiana (2010-05-09)
+- sem ocorrências
 
 ### 2011
 
@@ -1922,61 +1674,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2022
 
-- jogo só no ogol, incluído em Primeira fase / Grupo B: Sergipe 2-1 Falcon FC (2022-01-15)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Itabaiana 4-0 Maruinense (2022-01-16)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: América-SE 0-2 Boca Júnior-SE (2022-01-19)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Frei Paulistano 1-2 Confiança (2022-01-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Boca Júnior-SE 0-6 Sergipe (2022-01-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Atlético Gloriense 1-2 Lagarto (2022-01-23)
-- jogo só no ogol, incluído em Primeira fase / Grupo B: Falcon FC 0-1 Itabaiana (2022-01-25)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Confiança 5-0 América-SE (2022-01-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Lagarto 2-0 Frei Paulistano (2022-01-27)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Itabaiana 3-0 Boca Júnior-SE (2022-01-29)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Frei Paulistano 2-1 Maruinense (2022-01-30)
-- jogo só no ogol, incluído em Primeira fase / Grupo B: Atlético Gloriense 1-3 Falcon FC (2022-01-30)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Sergipe 1-1 Confiança (2022-02-03)
-- jogo só no ogol, incluído em Primeira fase / Grupo B: Falcon FC 4-1 América-SE (2022-02-04)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Boca Júnior-SE 0-1 Frei Paulistano (2022-02-05)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Lagarto 1-2 Itabaiana (2022-02-05)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Confiança 2-2 Atlético Gloriense (2022-02-07)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: América-SE 0-1 Lagarto (2022-02-09)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Maruinense 1-1 Sergipe (2022-02-09)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: América-SE 6-0 Maruinense (2022-02-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo B: Frei Paulistano 0-2 Falcon FC (2022-02-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Atlético Gloriense 1-0 Boca Júnior-SE (2022-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Itabaiana 0-0 Confiança (2022-02-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo B: Lagarto 2-2 Atlético Gloriense (2022-02-17)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Confiança 1-0 Frei Paulistano (2022-02-19)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Boca Júnior-SE 1-1 América-SE (2022-02-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Maruinense 0-2 Itabaiana (2022-02-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Itabaiana 2-1 Falcon FC (2022-02-25)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: América-SE 0-4 Confiança (2022-02-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Sergipe 2-1 Lagarto (2022-02-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Atlético Gloriense 1-0 Maruinense (2022-02-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Frei Paulistano 0-2 Lagarto (2022-03-05)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Falcon FC 1-0 Sergipe (2022-03-09)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Maruinense 1-4 Frei Paulistano (2022-03-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Lagarto 4-1 América-SE (2022-03-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Confiança 1-1 Sergipe (2022-03-12)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Boca Júnior-SE 0-2 Itabaiana (2022-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Falcon FC 1-0 Atlético Gloriense (2022-03-13)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Sergipe 2-1 Boca Júnior-SE (2022-03-16)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Frei Paulistano 4-1 Boca Júnior-SE (2022-03-19)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: América-SE 0-1 Falcon FC (2022-03-19)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Atlético Gloriense 0-0 Confiança (2022-03-19)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Itabaiana 0-0 Lagarto (2022-03-20)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Sergipe 9-0 Maruinense (2022-03-22)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Boca Júnior-SE 1-3 Atlético Gloriense (2022-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Maruinense 0-1 América-SE (2022-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Lagarto 0-2 Sergipe (2022-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Confiança 2-1 Itabaiana (2022-03-26)
-- jogo só no ogol, incluído em Primeira fase / Grupo A: Falcon FC 6-0 Frei Paulistano (2022-03-26)
-- jogo só no ogol, incluído em Semifinal: Sergipe 2-0 Itabaiana (2022-03-31)
-- jogo só no ogol, incluído em Semifinal: Confiança 1-1 Falcon FC (2022-04-01)
-- jogo só no ogol, incluído em Semifinal: Itabaiana 1-0 Sergipe (2022-04-02)
-- jogo só no ogol, incluído em Semifinal: Falcon FC 1-1 Confiança (2022-04-03)
-- jogo só no ogol, incluído em Final: Falcon FC 1-2 Sergipe (2022-04-07)
-- jogo só no ogol, incluído em Final: Sergipe 1-1 Falcon FC (2022-04-09)
+- tabela publicada x jogos — Primeira fase / -: Atlético Gloriense tabela [10, 4, 3, 3, 14, 11] jogos [10, 4, 3, 3, 11, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Maruinense tabela [10, 0, 1, 9, 3, 33] jogos [10, 0, 1, 9, 3, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
 ### 2023
 

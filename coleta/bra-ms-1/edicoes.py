@@ -5,7 +5,7 @@ Wikipédia e do ogol, que concordam: o campeonato começa com a divisão do esta
 Grosso do Sul jogavam o Mato-Grossense, `bra-mt-1`). Fica de fora 2027 (ainda não jogado). Nenhum título dividido.
 Edições sem jogos em nenhuma fonte entram só com campeão e vice (SEM_JOGOS, 7: 1986 e 1989-1991 sem página da RSSSF;
 1992 e 1993 com a página só com a classificação final; 1984 com a página só com a campanha do campeão, sem mando nem
-data). 1998, 2020 e 2023 (a página tem menos de 90% dos jogos, D-60) e 2025-2026 (sem página) vêm do Futebol Nacional
+data). 1998, 2020 e 2023 (a página tem menos de 90% dos jogos, D-60) e 2025 (sem página) vêm do Futebol Nacional
 (FUTEBOL_NACIONAL). Fontes da lista: RSSSF Brasil (tablesfq/mscamp.htm), Futebol Nacional (resumo do Campeonato
 Sul-Mato-Grossense) e Wikipédia ("Campeonato Sul-Mato-Grossense de Futebol").
 """
@@ -32,7 +32,6 @@ FUTEBOL_NACIONAL: dict[str, str] = {
     "2020": "a página da RSSSF tem 45 dos 55 jogos do Futebol Nacional (D-60; atualizada em 15/3/2020, antes da parada pela pandemia)",
     "2023": "a página da RSSSF tem 40 dos 54 jogos do Futebol Nacional (D-60; só a 1ª fase, atualizada em 20/3/2023)",
     "2025": "a RSSSF Brasil não tem a página (o site estava fora do ar e o Internet Archive não tem cópia); o Futebol Nacional tem 55 jogos com placar",
-    "2026": "a RSSSF Brasil não tem a página (o site estava fora do ar e o Internet Archive não tem cópia); o Futebol Nacional tem 55 jogos com placar",
 }
 # título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
 FASES_FN: dict[str, dict[str, str]] = {}
