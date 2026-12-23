@@ -1,0 +1,683 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2005-0029,Military Police de Phnom Penh,Houy Sy,18,,normal,RSSSF
+2005-0029,Military Police de Phnom Penh,Khlem Hun,66,,normal,RSSSF
+2005-0029,Military Police de Phnom Penh,Om Sen,68,,normal,RSSSF
+2005-0030,Khemara Keila,Khoch Sokompheak,73,,normal,RSSSF
+2005-0030,Khemara Keila,Khoch Sokompheak,81,,normal,RSSSF
+2005-0030,Khemara Keila,Ike Michael,90,,normal,RSSSF
+2007-0008,Build Bright United,Prom Puth Sithi,21,,normal,RSSSF
+2007-0008,Build Bright United,Prom Puth Sithi,32,,normal,RSSSF
+2007-0008,Lion Squad,Seth Camel,65,,normal,RSSSF
+2007-0008,Lion Squad,Nwakuna Friday,81,,normal,RSSSF
+2007-0008,Lion Squad,Olawale Izman Bill,87,,normal,RSSSF
+2007-0010,Red Eagle,Tek Dem,30,,normal,RSSSF
+2007-0010,Khemara Keila,Ung Korn Yanith,27,,normal,RSSSF
+2007-0010,Khemara Keila,Ung Korn Yanith,38,,normal,RSSSF
+2007-0010,Khemara Keila,Seng Narath,34,,normal,RSSSF
+2007-0010,Khemara Keila,Kuoch Sokomphiak,90,,normal,RSSSF
+2007-0011,Lion Squad,Seth Came,9,,normal,RSSSF
+2007-0011,Lion Squad,Seth Came,81,,normal,RSSSF
+2007-0011,Lion Squad,Akeeptunji Ayoyinka,78,,normal,RSSSF
+2007-0012,Nagaworld,Teap Vathanak,13,,normal,RSSSF
+2007-0012,Nagaworld,Teap Vathanak,69,,normal,RSSSF
+2007-0013,Phnom Penh Crown,Akpeeze Kenneth,25,,normal,RSSSF
+2007-0013,Phnom Penh Crown,Ajayi Gbenga Samual,30,,normal,RSSSF
+2007-0013,Phnom Penh Crown,Hok Sochivorn,65,,normal,RSSSF
+2007-0013,Phnom Penh Crown,Hok Sochivorn,90,,normal,RSSSF
+2007-0013,Khemara Keila,Kuoch So Kumphiak,36,,normal,RSSSF
+2007-0013,Khemara Keila,Srey Veasna,45,,penalti,RSSSF
+2007-0013,Khemara Keila,Abosede Olabode Paul,55,,normal,RSSSF
+2007-0014,Royal Cambodian Armed Forces,Khim Bory,51,,penalti,RSSSF
+2007-0015,Nagaworld,Teap Vathanak,12,,normal,RSSSF
+2007-0015,Nagaworld,Teap Vathanak,23,,normal,RSSSF
+2007-0015,Nagaworld,Teap Vathanak,39,,normal,RSSSF
+2007-0015,Nagaworld,Teap Vathanak,62,,normal,RSSSF
+2007-0015,Nagaworld,Teap Vathanak,68,,normal,RSSSF
+2007-0015,Nagaworld,Teap Vathanak,89,,normal,RSSSF
+2007-0015,Nagaworld,Nwaodika Ike Chukwu,5,,normal,RSSSF
+2007-0015,Nagaworld,Nwaodika Ike Chukwu,44,,normal,RSSSF
+2007-0015,Nagaworld,Nwaodika Ike Chukwu,45,,normal,RSSSF
+2007-0015,Nagaworld,Nwaodika Ike Chukwu,81,,normal,RSSSF
+2007-0015,Nagaworld,Ngeng Dipita Herve Ernest,32,,normal,RSSSF
+2007-0015,Nagaworld,Ngeng Dipita Herve Ernest,50,,normal,RSSSF
+2007-0015,Nagaworld,Ngeng Dipita Herve Ernest,59,,normal,RSSSF
+2007-0015,Nagaworld,Ngeng Dipita Herve Ernest,71,,normal,RSSSF
+2007-0015,Nagaworld,Sun Sam Prathna,41,,normal,RSSSF
+2007-0015,Nagaworld,Sun Sam Prathna,70,,normal,RSSSF
+2007-0015,Nagaworld,Meas Channa,64,,normal,RSSSF
+2007-0015,Nagaworld,Neang Chenla,78,,normal,RSSSF
+2007-0015,Nagaworld,Un Sothara,87,,normal,RSSSF
+2007-0017,Build Bright United,Chhun Sothiarath,44,,normal,RSSSF
+2007-0017,Build Bright United,Prum Putsithy,47,,normal,RSSSF
+2007-0017,Build Bright United,Pech Saravoeun,57,,normal,RSSSF
+2007-0017,Build Bright United,Nnamdi Sylverster,73,,normal,RSSSF
+2007-0017,Build Bright United,Phan Sophanara,89,,normal,RSSSF
+2007-0018,Phnom Penh Crown,Ajayi Gbenga Samual,30,,normal,RSSSF
+2007-0018,Phnom Penh Crown,Hok Sochivorn,88,,normal,RSSSF
+2007-0019,Red Eagle,Chidinda Joseph,21,,normal,RSSSF
+2007-0019,Red Eagle,Chidinda Joseph,47,,normal,RSSSF
+2007-0019,Red Eagle,Chidinda Joseph,65,,normal,RSSSF
+2007-0019,Red Eagle,Soth Sa Aun,71,,normal,RSSSF
+2007-0019,Red Eagle,Phany Chamroeun,89,,normal,RSSSF
+2007-0019,Lion Squad,Seth Kamel,17,,normal,RSSSF
+2007-0019,Lion Squad,Nwakuna Friday,27,,normal,RSSSF
+2007-0021,Khemara Keila,Srey Veasna,9,,normal,RSSSF
+2007-0021,Khemara Keila,Sophal Odom,26,,normal,RSSSF
+2007-0022,Nagaworld,Teap Vathanak,1,,normal,RSSSF
+2007-0022,Nagaworld,Teap Vathanak,24,,normal,RSSSF
+2007-0022,Nagaworld,Teap Vathanak,26,,normal,RSSSF
+2007-0022,Nagaworld,Teap Vathanak,34,,normal,RSSSF
+2007-0022,Nagaworld,Ngeng Dipita Herve Ernest,55,,normal,RSSSF
+2007-0022,Nagaworld,Ngeng Dipita Herve Ernest,65,,normal,RSSSF
+2007-0022,Nagaworld,Ngeng Dipita Herve Ernest,81,,normal,RSSSF
+2007-0022,Nagaworld,Eang Saknida,66,,normal,RSSSF
+2007-0022,Nagaworld,Chhim Sambo,73,,normal,RSSSF
+2007-0022,Nagaworld,Chin Chum,80,,normal,RSSSF
+2007-0022,Nagaworld,Chin Chum,90,,normal,RSSSF
+2007-0022,Red Eagle,Chidindo Joseph,85,,normal,RSSSF
+2007-0023,Phnom Penh Crown,Akpeeze Kenneth,45,,normal,RSSSF
+2007-0023,Phnom Penh Crown,Hok Sochivorn,52,,normal,RSSSF
+2007-0023,Phnom Penh Crown,Ajayi Gbenga Samuel,79,,normal,RSSSF
+2007-0023,Phnom Penh Crown,Ajayi Gbenga Samuel,82,,normal,RSSSF
+2007-0023,Lion Squad,Set Kamel,15,,normal,RSSSF
+2007-0024,Build Bright United,Prom Putsithy,63,,normal,RSSSF
+2007-0024,Build Bright United,Pech Saravoeun,64,,normal,RSSSF
+2007-0024,Build Bright United,Lansana Dukuray,83,,normal,RSSSF
+2007-0024,Build Bright United,Ung Marady,88,,normal,RSSSF
+2007-0024,Red Eagle,Olecce,50,,normal,RSSSF
+2007-0024,Red Eagle,Olecce,90,,normal,RSSSF
+2008-0001,Phnom Penh Crown,Phuong Narong,16,,normal,RSSSF
+2008-0001,Phnom Penh Crown,Chan Rithy,83,,normal,RSSSF
+2008-0001,Build Bright United,O.Olisaemeka,61,,normal,RSSSF
+2008-0002,Post Tel,Hok Sokithya,29,,normal,RSSSF
+2008-0002,Post Tel,O.O.Joseph,38,,normal,RSSSF
+2008-0002,Khemara Keila,A.Tunjiayoyinka,70,,normal,RSSSF
+2008-0002,Khemara Keila,A.Tunjiayoyinka,81,,normal,RSSSF
+2008-0003,Phnom Penh Crown,Chan Rithy,18,,normal,RSSSF
+2008-0003,Phnom Penh Crown,Sun So Panha,77,,normal,RSSSF
+2008-0004,Preah Khan Reach Svay Rieng,Hok Sochivorn,14,,normal,RSSSF
+2008-0004,Preah Khan Reach Svay Rieng,Sam El Naza,66,,normal,RSSSF
+2008-0004,Preah Khan Reach Svay Rieng,Sam El Naza,71,,normal,RSSSF
+2008-0004,Post Tel,Ek Vannak,6,,normal,RSSSF
+2008-0004,Post Tel,Ek Vannak,31,,normal,RSSSF
+2008-0005,Khemara Keila,Kuoch Komphiak,21,,normal,RSSSF
+2008-0005,Khemara Keila,Kuoch Komphiak,24,,normal,RSSSF
+2008-0005,Khemara Keila,Kuoch Komphiak,47,,normal,RSSSF
+2008-0005,Khemara Keila,Kuoch Komphiak,82,,normal,RSSSF
+2008-0005,Khemara Keila,A.Tunjiayoyinka,70,,normal,RSSSF
+2008-0005,Khemara Keila,A.Tunjiayoyinka,90,,normal,RSSSF
+2008-0005,Phuchung Neak,Koua Mpoko,87,,normal,RSSSF
+2008-0006,Royal Cambodian Armed Forces,Khim Borey,22,,normal,RSSSF
+2008-0006,Royal Cambodian Armed Forces,Khim Borey,52,,normal,RSSSF
+2008-0006,Royal Cambodian Armed Forces,Khim Borey,82,,normal,RSSSF
+2008-0006,Royal Cambodian Armed Forces,Um Komphiak,85,,normal,RSSSF
+2008-0006,Royal Cambodian Armed Forces,Um Komphiak,90,,normal,RSSSF
+2008-0007,Phnom Penh Crown,Chim Ratanak,3,,normal,RSSSF
+2008-0007,Phnom Penh Crown,Chan Rithy,34,,normal,RSSSF
+2008-0007,Phnom Penh Crown,Chan Rithy,53,,normal,RSSSF
+2008-0007,Phnom Penh Crown,Chan Rithy,90,,normal,RSSSF
+2008-0007,Phnom Penh Crown,Lappe Lappe,76,,normal,RSSSF
+2008-0008,Nagaworld,S.Z.Sani,64,,contra,RSSSF
+2008-0008,Nagaworld,Sunn Sovanna Rith,75,,normal,RSSSF
+2008-0008,Nagaworld,A.P.Uademebuo,90,,normal,RSSSF
+2008-0008,Build Bright United,Prom Put Sithy,50,,normal,RSSSF
+2008-0009,Phuchung Neak,Hok Sochivorn,21,,normal,RSSSF
+2008-0009,Phuchung Neak,Hok Sochivorn,23,,normal,RSSSF
+2008-0009,Phuchung Neak,Hok Sochivorn,90,1,normal,RSSSF
+2008-0009,Build Bright United,N'Namdi Syvestrahiem,55,,normal,RSSSF
+2008-0009,Build Bright United,Sem Bunny,75,,normal,RSSSF
+2008-0011,Khemara Keila,Sok Phal Odom,33,,normal,RSSSF
+2008-0011,Khemara Keila,Sok Phal Odom,73,,normal,RSSSF
+2008-0011,Khemara Keila,Ty Bun Vichitr,60,,normal,RSSSF
+2008-0011,Kirivong Sok Sen Chey,Lam Thang Giang,7,,penalti,RSSSF
+2008-0016,Build Bright United,Prom Puthisith,2,,normal,RSSSF
+2008-0016,Build Bright United,Olisaemeka,85,,normal,RSSSF
+2008-0017,Khemara Keila,Akeed Tunjiayoyinka,46,,normal,RSSSF
+2008-0017,Khemara Keila,Y Ratha,72,,normal,RSSSF
+2008-0017,Phuchung Neak,Hok Sokchivoan,11,,penalti,RSSSF
+2008-0019,Phuchung Neak,Chham Bun Chhay,14,,normal,RSSSF
+2008-0019,Phuchung Neak,Lappe Lappe,87,,normal,RSSSF
+2008-0020,Kirivong Sok Sen Chey,Mam Sophal,6,,normal,RSSSF
+2008-0020,Kirivong Sok Sen Chey,O.J.Chukwuma,41,,normal,RSSSF
+2008-0020,Kirivong Sok Sen Chey,O.Amarachi Jothan,76,,normal,RSSSF
+2008-0020,Kirivong Sok Sen Chey,In Vichhika,85,,normal,RSSSF
+2008-0020,Post Tel,Nuon Sam Bol,29,,normal,RSSSF
+2008-0022,Moha Garuda,Pelap Taboula,14,,normal,RSSSF
+2008-0023,Phuchung Neak,Lappe Lappe,17,,normal,RSSSF
+2008-0023,Phuchung Neak,Hok Sochivorn,30,,normal,RSSSF
+2008-0023,Phuchung Neak,Hok Sochivorn,90,,normal,RSSSF
+2008-0023,Kirivong Sok Sen Chey,Ly Ravy,35,,normal,RSSSF
+2008-0023,Kirivong Sok Sen Chey,O.J.Chukwuma,43,,normal,RSSSF
+2008-0023,Kirivong Sok Sen Chey,A.Jothan,44,,normal,RSSSF
+2008-0026,Preah Khan Reach Svay Rieng,Kao Kiri,89,,normal,RSSSF
+2008-0026,Preah Khan Reach Svay Rieng,M.W.Seyinmi,90,2,normal,RSSSF
+2008-0027,Nagaworld,Chin Chum,30,,normal,RSSSF
+2008-0027,Nagaworld,Chin Chum,44,,normal,RSSSF
+2008-0027,Nagaworld,Chin Chum,85,,normal,RSSSF
+2008-0027,Build Bright United,N.S.Ahiem,18,,normal,RSSSF
+2008-0027,Build Bright United,N.S.Ahiem,59,,normal,RSSSF
+2008-0027,Build Bright United,Sem Bunny,32,,normal,RSSSF
+2008-0027,Build Bright United,Sem Bunny,55,,normal,RSSSF
+2008-0028,Phnom Penh Crown,Srey Veasna,17,,normal,RSSSF
+2008-0028,Phnom Penh Crown,Ajayi Gbenga Samuel,40,,normal,RSSSF
+2008-0030,Kirivong Sok Sen Chey,O.J.Chukwuma,40,,normal,RSSSF
+2008-0030,Kirivong Sok Sen Chey,O.J.Chukwuma,47,,normal,RSSSF
+2008-0030,Kirivong Sok Sen Chey,Ly Ravy,57,,normal,RSSSF
+2008-0030,Royal Cambodian Armed Forces,To Van Than,19,,normal,RSSSF
+2008-0030,Royal Cambodian Armed Forces,Sok Pheng,29,,normal,RSSSF
+2008-0030,Royal Cambodian Armed Forces,Khim Bory,44,,normal,RSSSF
+2008-0031,Phnom Penh Crown,Chan Rithy,43,,normal,RSSSF
+2008-0031,Phnom Penh Crown,Sam Minea,49,,normal,RSSSF
+2008-0031,Nagaworld,N.Pierre,5,,normal,RSSSF
+2008-0031,Nagaworld,N.D.Hervé Ernest,8,,normal,RSSSF
+2008-0031,Nagaworld,Chhim Sambo,75,,normal,RSSSF
+2008-0032,Phuchung Neak,Lappe Lappe,65,,normal,RSSSF
+2008-0032,Phuchung Neak,Hok Sochivorn,66,,normal,RSSSF
+2008-0032,Royal Cambodian Armed Forces,Khim Bory,5,,normal,RSSSF
+2008-0032,Royal Cambodian Armed Forces,Laun Sotheara,45,,normal,RSSSF
+2008-0032,Royal Cambodian Armed Forces,Um Komphiak,51,,normal,RSSSF
+2008-0032,Royal Cambodian Armed Forces,Phiak Rady,64,,normal,RSSSF
+2008-0033,Preah Khan Reach Svay Rieng,M.W.Seyinmi,39,,normal,RSSSF
+2008-0033,Preah Khan Reach Svay Rieng,M.W.Seyinmi,79,,normal,RSSSF
+2008-0033,Preah Khan Reach Svay Rieng,Bou Mesa,66,,normal,RSSSF
+2008-0033,Post Tel,N.Kennet,47,,normal,RSSSF
+2008-0034,Phnom Penh Crown,Chan Rithy,61,,normal,RSSSF
+2008-0035,Royal Cambodian Armed Forces,Khim Bory,12,,normal,RSSSF
+2008-0035,Royal Cambodian Armed Forces,Khim Bory,82,,normal,RSSSF
+2008-0035,Royal Cambodian Armed Forces,Khim Bory,87,,normal,RSSSF
+2008-0035,Post Tel,Yem Vanak,63,,normal,RSSSF
+2008-0036,Nagaworld,A.Kenneth,90,,normal,RSSSF
+2008-0036,Khemara Keila,A.Tunjiayonianka,15,,normal,RSSSF
+2008-0036,Khemara Keila,A.Tunjiayonianka,60,,normal,RSSSF
+2008-0036,Khemara Keila,Nwankun Friday,24,,normal,RSSSF
+2008-0037,Preah Khan Reach Svay Rieng,M.W.Seyinmi,60,,normal,RSSSF
+2008-0037,Kirivong Sok Sen Chey,O.J.Chukwuma,37,,normal,RSSSF
+2008-0037,Kirivong Sok Sen Chey,O.J.Chukwuma,61,,normal,RSSSF
+2008-0037,Kirivong Sok Sen Chey,In Vichheka,48,,normal,RSSSF
+2008-0038,Build Bright United,S.Z.Sani,21,,normal,RSSSF
+2008-0038,Phnom Penh Crown,Chan Rithy,45,,normal,RSSSF
+2008-0038,Phnom Penh Crown,Keo Sok Ngan,89,,normal,RSSSF
+2008-0039,Nagaworld,Pich Sana,84,,normal,RSSSF
+2008-0040,Preah Khan Reach Svay Rieng,Sam El Naza,16,,normal,RSSSF
+2008-0040,Preah Khan Reach Svay Rieng,Kao Kiri,75,,normal,RSSSF
+2008-0040,Phuchung Neak,Hok Sochivorn,54,,normal,RSSSF
+2008-0041,Royal Cambodian Armed Forces,Nao So Seyla,27,,normal,RSSSF
+2008-0042,Nagaworld,Ndjana Pierre,38,,normal,RSSSF
+2008-0042,Nagaworld,A.Kenneth,71,,normal,RSSSF
+2008-0042,Moha Garuda,Ek Vannak,23,,normal,RSSSF
+2008-0042,Moha Garuda,A.Sila Sunday,49,,normal,RSSSF
+2008-0042,Moha Garuda,Loch Sophia,86,,normal,RSSSF
+2008-0043,Phnom Penh Crown,Keo So Ngan,11,,normal,RSSSF
+2008-0043,Phnom Penh Crown,Chim Ratanak,42,,normal,RSSSF
+2008-0043,Phnom Penh Crown,Chan Rithy,81,,normal,RSSSF
+2008-0043,Phnom Penh Crown,Chan Rithy,88,,normal,RSSSF
+2008-0044,Royal Cambodian Armed Forces,Khim Borey,51,,normal,RSSSF
+2008-0044,Phnom Penh Crown,Srey Veasna,10,,normal,RSSSF
+2008-0044,Phnom Penh Crown,Chim Ratanak,86,,normal,RSSSF
+2008-0045,Nagaworld,Meas Channa,13,,normal,RSSSF
+2008-0045,Nagaworld,Meas Channa,33,,normal,RSSSF
+2008-0045,Nagaworld,Meas Channa,70,,normal,RSSSF
+2008-0045,Nagaworld,Ndajana Pierre,32,,normal,RSSSF
+2008-0045,Nagaworld,Ndajana Pierre,35,,normal,RSSSF
+2008-0045,Nagaworld,N.D.H.Ernest,84,,normal,RSSSF
+2008-0045,Phuchung Neak,Hok Sochivorn,24,,normal,RSSSF
+2008-0046,Preah Khan Reach Svay Rieng,Kao Kiri,41,,normal,RSSSF
+2008-0046,Preah Khan Reach Svay Rieng,Kao Kiri,80,,normal,RSSSF
+2008-0048,Kirivong Sok Sen Chey,Him Salam,36,,normal,RSSSF
+2008-0048,Kirivong Sok Sen Chey,C.H. Chibuke,52,,normal,RSSSF
+2008-0048,Nagaworld,Chego Ikiapi,23,,normal,RSSSF
+2008-0049,Khemara Keila,A.Tunjiayoyinka,88,,normal,RSSSF
+2008-0049,Khemara Keila,A.Tunjiayoyinka,89,,normal,RSSSF
+2008-0050,Nagaworld,Akpueze Kenneth,22,,normal,RSSSF
+2008-0050,Nagaworld,Sun Sovannarit,77,,normal,RSSSF
+2008-0051,Preah Khan Reach Svay Rieng,Hok Sochivorn,8,,normal,RSSSF
+2008-0051,Preah Khan Reach Svay Rieng,Hok Sochivorn,88,,normal,RSSSF
+2008-0051,Preah Khan Reach Svay Rieng,Gnuon Chan Sothea,49,,normal,RSSSF
+2008-0051,Royal Cambodian Armed Forces,Khim Borey,2,,normal,RSSSF
+2008-0051,Royal Cambodian Armed Forces,Khim Borey,86,,normal,RSSSF
+2008-0052,Phnom Penh Crown,Srey Veasna,17,,normal,RSSSF
+2008-0052,Phnom Penh Crown,Srey Veasna,50,,normal,RSSSF
+2008-0052,Phnom Penh Crown,Srey Veasna,61,,normal,RSSSF
+2008-0052,Nagaworld,Sun Sovanarith,71,,normal,RSSSF
+2008-0054,Royal Cambodian Armed Forces,Sok Pheng,7,,normal,RSSSF
+2008-0054,Royal Cambodian Armed Forces,Ieng Pisitha,90,,normal,RSSSF
+2008-0054,Nagaworld,NH.D.Herve Ernest,17,,normal,RSSSF
+2008-0054,Nagaworld,Sun Sovanarith,64,,normal,RSSSF
+2008-0055,Kirivong Sok Sen Chey,O.J.Chukwuma,29,,normal,RSSSF
+2008-0055,Kirivong Sok Sen Chey,Mit Attrey,83,,normal,RSSSF
+2008-0055,Moha Garuda,A.Silva Sunday,18,,normal,RSSSF
+2008-0057,Post Tel,Ek Vanak,65,,normal,RSSSF
+2008-0058,Phnom Penh Crown,Yim Ratanak,16,,normal,RSSSF
+2008-0058,Phnom Penh Crown,Linford B. Nyiki,40,,normal,RSSSF
+2008-0058,Phnom Penh Crown,Hong Ratanak,82,,normal,RSSSF
+2008-0058,Phnom Penh Crown,Lappe Lappe,87,,normal,RSSSF
+2008-0059,Build Bright United,O.Olisaemeka,6,,normal,RSSSF
+2008-0059,Build Bright United,O.Olisaemeka,71,,normal,RSSSF
+2008-0060,Kirivong Sok Sen Chey,Ly Sokry,76,,normal,RSSSF
+2008-0060,Preah Khan Reach Svay Rieng,Sok Chan Rasmey,4,,normal,RSSSF
+2008-0060,Preah Khan Reach Svay Rieng,Sam El Naza,15,,normal,RSSSF
+2008-0060,Preah Khan Reach Svay Rieng,Sam El Naza,33,,normal,RSSSF
+2008-0061,Royal Cambodian Armed Forces,Nao Sok Seyla,1,,normal,RSSSF
+2008-0061,Royal Cambodian Armed Forces,Phuong Sok Sanna,43,,normal,RSSSF
+2008-0061,Royal Cambodian Armed Forces,To Vanthann,82,,normal,RSSSF
+2008-0061,Royal Cambodian Armed Forces,Lan Sotheara,90,,normal,RSSSF
+2008-0061,Post Tel,Ek Vannak,17,,normal,RSSSF
+2008-0061,Post Tel,A.Duro,27,,normal,RSSSF
+2008-0061,Post Tel,Ensi M.M,87,,normal,RSSSF
+2008-0062,Build Bright United,Onyemerela O,35,,normal,RSSSF
+2008-0062,Build Bright United,Onyemerela O,62,,normal,RSSSF
+2008-0062,Build Bright United,Onyemerela O,88,,normal,RSSSF
+2008-0062,Preah Khan Reach Svay Rieng,Khuonla Bravy,20,,normal,RSSSF
+2008-0063,Royal Cambodian Armed Forces,Khim Borey,34,,normal,RSSSF
+2008-0063,Royal Cambodian Armed Forces,Khim Borey,57,,normal,RSSSF
+2008-0063,Royal Cambodian Armed Forces,Um Komphiak,41,,normal,RSSSF
+2008-0063,Royal Cambodian Armed Forces,Sok Pheng,80,,normal,RSSSF
+2008-0063,Phuchung Neak,Chan Pich Chealy,52,,normal,RSSSF
+2008-0063,Phuchung Neak,Heng Sokly,81,,normal,RSSSF
+2008-0064,Nagaworld,A.Peter Uademebuo,15,,normal,RSSSF
+2008-0064,Nagaworld,A.Peter Uademebuo,58,,normal,RSSSF
+2008-0064,Nagaworld,Pech Sina,19,,normal,RSSSF
+2008-0064,Nagaworld,Men Piseth,46,,normal,RSSSF
+2008-0064,Nagaworld,O.Mohamdou,86,,normal,RSSSF
+2008-0064,Nagaworld,Sun Samprathna,90,,normal,RSSSF
+2008-0064,Phuchung Neak,Heng Sokly,2,,normal,RSSSF
+2008-0064,Phuchung Neak,Toukaml P,63,,normal,RSSSF
+2008-0065,Royal Cambodian Armed Forces,Khim Borey,21,,normal,RSSSF
+2008-0066,Build Bright United,Sem Bunny,26,,normal,RSSSF
+2008-0066,Build Bright United,Onyemerela O,46,,normal,RSSSF
+2008-0066,Post Tel,Duro A,70,,normal,RSSSF
+2008-0066,Post Tel,Hok Sitithya,85,,normal,RSSSF
+2008-0066,Post Tel,Ek Vanak,90,2,normal,RSSSF
+2008-0067,Phuchung Neak,Chhun Kirivatharo,79,,normal,RSSSF
+2008-0067,Phuchung Neak,Pao Samnang,89,,normal,RSSSF
+2008-0067,Phnom Penh Crown,Keo Sognan,45,,normal,RSSSF
+2008-0068,Kirivong Sok Sen Chey,In Vichheka,16,,normal,RSSSF
+2008-0068,Nagaworld,Pech Karo,58,,normal,RSSSF
+2008-0069,Preah Khan Reach Svay Rieng,Lay Rasmey,64,,normal,RSSSF
+2008-0070,Post Tel,Ho Sambo,,,normal,RSSSF
+2008-0070,Post Tel,Ho Sambo,,,normal,RSSSF
+2008-0070,Post Tel,Ensi M.M,,,normal,RSSSF
+2008-0070,Phnom Penh Crown,Lappe Lappe,,,normal,RSSSF
+2008-0072,Build Bright United,O.Olisaemeka,4,,normal,RSSSF
+2008-0072,Build Bright United,N.S Ahiem,79,,normal,RSSSF
+2008-0072,Build Bright United,S.Z.Sani,90,2,normal,RSSSF
+2008-0072,Khemara Keila,Kupch Sokomphiak,86,,normal,RSSSF
+2008-0073,Royal Cambodian Armed Forces,Khim Borey,17,,normal,RSSSF
+2008-0073,Royal Cambodian Armed Forces,Khim Borey,47,,normal,RSSSF
+2008-0074,Phuchung Neak,Chhun Kiri Vatharo,90,2,normal,RSSSF
+2008-0074,Kirivong Sok Sen Chey,In Vichheka,53,,normal,RSSSF
+2008-0075,Nagaworld,O.Mohamadou,42,,normal,RSSSF
+2009-0001,Kirivong Sok Sen Chey,In Vichheka,56,,normal,RSSSF
+2009-0001,Kirivong Sok Sen Chey,Ly Ravy,72,,normal,RSSSF
+2009-0001,Kirivong Sok Sen Chey,Juliuos Chukwumeka,81,,normal,RSSSF
+2009-0001,Kirivong Sok Sen Chey,Him Salam,85,,normal,RSSSF
+2009-0001,Khemara Keila,Kouch Sokumpheak,4,,normal,RSSSF
+2009-0001,Khemara Keila,Alichigozie Anthony,54,,normal,RSSSF
+2009-0002,Build Bright United,Ogunsanwo Oriola Adeseye,31,,normal,RSSSF
+2009-0003,Wat Phnom,Justine Uch Prince,15,,normal,RSSSF
+2009-0003,Wat Phnom,Justine Uch Prince,61,,normal,RSSSF
+2009-0003,Nagaworld,Sun Sovannarith,38,,normal,RSSSF
+2009-0003,Nagaworld,Om Thavarak,48,,normal,RSSSF
+2009-0004,Preah Khan Reach Svay Rieng,houn Laboravy,45,,normal,RSSSF
+2009-0004,Preah Khan Reach Svay Rieng,Alex Ifeanyi Ikeduba,68,,normal,RSSSF
+2009-0004,Preah Khan Reach Svay Rieng,Alex Ifeanyi Ikeduba,77,,normal,RSSSF
+2009-0005,Kirivong Sok Sen Chey,Abosede Olabode Paule,17,,normal,RSSSF
+2009-0005,Kirivong Sok Sen Chey,Juliuos Chukwumeka,18,,normal,RSSSF
+2009-0005,Kirivong Sok Sen Chey,Oseika Samuel Eromoselle,68,,normal,RSSSF
+2009-0006,Nagaworld,Okonkwo Sunday Patrick,82,,normal,RSSSF
+2009-0006,Nagaworld,Sun Sovannarith,90,4,normal,RSSSF
+2009-0006,Phnom Penh Crown,Lappe Lappe Jean Roger,2,,normal,RSSSF
+2009-0006,Phnom Penh Crown,Keo Sokgnorn,15,,normal,RSSSF
+2009-0006,Phnom Penh Crown,Keo Sokgnorn,68,,normal,RSSSF
+2009-0007,Royal Cambodian Armed Forces,Oum Kumpheak,81,,normal,RSSSF
+2009-0008,Wat Phnom,Justine Uch Prince,63,,normal,RSSSF
+2009-0008,Build Bright United,O.O. Adeye,65,,normal,RSSSF
+2009-0009,Khemara Keila,O.N. Olatunde,46,,normal,RSSSF
+2009-0010,Phnom Penh Crown,Keo Sokgnorn,75,,normal,RSSSF
+2009-0010,Phnom Penh Crown,Keo Sokgnorn,84,,normal,RSSSF
+2009-0010,Phnom Penh Crown,Tieng Tiny,77,,normal,RSSSF
+2009-0010,Phnom Penh Crown,A. Tunji Ayoyinka,79,,normal,RSSSF
+2009-0011,Phuchung Neak,O.O.Joseph,4,,normal,RSSSF
+2009-0011,Post Tel,Touch Sok Heng,19,,normal,RSSSF
+2009-0011,Post Tel,Touch Sok Heng,53,,normal,RSSSF
+2009-0011,Post Tel,Phanny Chamroeun,63,,normal,RSSSF
+2009-0013,Preah Khan Reach Svay Rieng,Khoun Laboravy,,,normal,RSSSF
+2009-0013,Preah Khan Reach Svay Rieng,Olisa Emeka Onyemerea,,,normal,RSSSF
+2009-0018,Royal Cambodian Armed Forces,Khim Borey,,,normal,RSSSF
+2009-0018,Royal Cambodian Armed Forces,Khim Borey,,,normal,RSSSF
+2009-0019,Kirivong Sok Sen Chey,Him Salam,45,,normal,RSSSF
+2009-0020,Wat Phnom,Justine Uch Prince,6,,normal,RSSSF
+2009-0021,Royal Cambodian Armed Forces,Thong Udom,72,,normal,RSSSF
+2009-0021,Wat Phnom,Meak Chhordaravuth,80,,normal,RSSSF
+2009-0022,Build Bright United,Prum Puth Sethy,43,,normal,RSSSF
+2009-0023,Nagaworld,Nwakuna Friday,13,,normal,RSSSF
+2009-0023,Nagaworld,Meas Channa,29,,normal,RSSSF
+2009-0023,Nagaworld,Okonkwo Sunday Patrick,40,,normal,RSSSF
+2009-0023,Nagaworld,Okonkwo Sunday Patrick,78,,normal,RSSSF
+2009-0023,Nagaworld,Neang Chenla,67,,normal,RSSSF
+2009-0023,Phuchung Neak,Ouk Thorn,39,,normal,RSSSF
+2009-0023,Phuchung Neak,Pov Samnang,74,,normal,RSSSF
+2009-0027,Khemara Keila,Kouch Sokumpheak,50,,normal,RSSSF
+2009-0027,Khemara Keila,Kouch Sokumpheak,65,,normal,RSSSF
+2009-0027,Khemara Keila,Kouch Sokumpheak,69,,normal,RSSSF
+2009-0027,Khemara Keila,Oladiji N. Olatunde,76,,normal,RSSSF
+2009-0027,Post Tel,Phanny Chamroeun,13,,normal,RSSSF
+2009-0028,Preah Khan Reach Svay Rieng,Saidu Sani Zila,,,normal,RSSSF
+2009-0028,Preah Khan Reach Svay Rieng,Tum Saray,,,normal,RSSSF
+2009-0028,Wat Phnom,Justine Uch Prince,,,normal,RSSSF
+2009-0029,Nagaworld,Oyewole Yemi Joseph,57,,normal,RSSSF
+2009-0029,Nagaworld,Okonkwo Sunday Patrick,61,,normal,RSSSF
+2009-0029,Nagaworld,Teab Vatanak,64,,normal,RSSSF
+2009-0030,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,36,,normal,RSSSF
+2009-0030,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,50,,normal,RSSSF
+2009-0030,Nagaworld,Om Thavarak,40,,normal,RSSSF
+2009-0030,Nagaworld,Meas Channa,70,,normal,RSSSF
+2009-0031,Kirivong Sok Sen Chey,Julious Chukwumeka,43,,normal,RSSSF
+2009-0031,Kirivong Sok Sen Chey,Julious Chukwumeka,58,,normal,RSSSF
+2009-0031,Phuchung Neak,Pov Samnang,22,,normal,RSSSF
+2009-0033,Khemara Keila,Alichigozie Anthony,9,,normal,RSSSF
+2009-0033,Khemara Keila,Alichigozie Anthony,41,,normal,RSSSF
+2009-0033,Khemara Keila,Kouch Sokumpheak,18,,normal,RSSSF
+2009-0033,Khemara Keila,Ty Bunvicheth,24,,normal,RSSSF
+2009-0033,Khemara Keila,Oladiji N. Olatunde,41,,normal,RSSSF
+2009-0033,Wat Phnom,Justine Uch Prince,3,,normal,RSSSF
+2009-0033,Wat Phnom,Olajide Olawaseun,83,,normal,RSSSF
+2009-0034,Kirivong Sok Sen Chey,Oseika Samuel Eromoselle,13,,normal,RSSSF
+2009-0034,Kirivong Sok Sen Chey,Juliuos Chukwumeka,73,,normal,RSSSF
+2009-0034,Royal Cambodian Armed Forces,Um Kumpheak,11,,penalti,RSSSF
+2009-0034,Royal Cambodian Armed Forces,Um Kumpheak,90,3,normal,RSSSF
+2009-0035,Phuchung Neak,Heng Sok Ly,45,,normal,RSSSF
+2009-0035,Phnom Penh Crown,Chan Chhaya,30,,normal,RSSSF
+2009-0035,Phnom Penh Crown,Keo Sokgnorn,53,,penalti,RSSSF
+2009-0036,Wat Phnom,Olajide Olawaseun,23,,normal,RSSSF
+2009-0036,Wat Phnom,Justine Uch Prince,86,,penalti,RSSSF
+2009-0037,Preah Khan Reach Svay Rieng,Sam El Nasa,90,,penalti,RSSSF
+2009-0038,Phnom Penh Crown,Akeep Tunji Ayoyinka,75,,normal,RSSSF
+2009-0038,Phnom Penh Crown,Keo Sokgnorn,78,,penalti,RSSSF
+2009-0039,Khemara Keila,Alichigozie Anthony,71,,normal,RSSSF
+2009-0039,Khemara Keila,Kouch Sokumpheak,78,,normal,RSSSF
+2009-0039,Nagaworld,Teab Vatanak,15,,normal,RSSSF
+2009-0039,Nagaworld,Okonkwo Sunday Patrick,65,,normal,RSSSF
+2009-0040,Phnom Penh Crown,Koua Mpoko Oscar,75,,normal,RSSSF
+2009-0040,Phnom Penh Crown,Akeep Tunji Ayoyinka,77,,normal,RSSSF
+2009-0040,Wat Phnom,Justine Uch Prince,28,,normal,RSSSF
+2009-0041,Royal Cambodian Armed Forces,Sin Dalin,30,,normal,RSSSF
+2009-0042,Preah Khan Reach Svay Rieng,Keo Kosal,15,,normal,RSSSF
+2009-0042,Preah Khan Reach Svay Rieng,Nuth Sinoun,45,1,normal,RSSSF
+2009-0042,Preah Khan Reach Svay Rieng,Prak Mony Udom,88,,normal,RSSSF
+2009-0043,Post Tel,Durosinmi Gafar Adefolarin,5,,normal,RSSSF
+2009-0043,Nagaworld,Teab Vatanak,32,,normal,RSSSF
+2009-0043,Nagaworld,Teab Vatanak,87,,normal,RSSSF
+2009-0043,Nagaworld,Sun Sovanrith,53,,normal,RSSSF
+2009-0043,Nagaworld,Pech Sina,73,,normal,RSSSF
+2009-0043,Nagaworld,Kim Chanbunrith,80,,normal,RSSSF
+2009-0044,Phnom Penh Crown,Chim Ratanak,43,,normal,RSSSF
+2009-0044,Phnom Penh Crown,Akeep Tunji Ayoyinka,70,,normal,RSSSF
+2009-0044,Phnom Penh Crown,Hong Ratana,88,,normal,RSSSF
+2009-0044,Phnom Penh Crown,Keo Sokgnorn,90,1,normal,RSSSF
+2009-0044,Post Tel,Saing Neth,90,2,normal,RSSSF
+2009-0045,Khemara Keila,Samut Dalin,22,,normal,RSSSF
+2009-0045,Khemara Keila,Kouch Sokumpheak,45,1,normal,RSSSF
+2009-0045,Khemara Keila,Oladiji N.Olatunde,49,,normal,RSSSF
+2009-0045,Build Bright United,Prum Puth Sethy,13,,normal,RSSSF
+2009-0046,Phnom Penh Crown,Srey Vesna,51,,normal,RSSSF
+2009-0046,Phnom Penh Crown,Koua Mpoko Oscar,85,,normal,RSSSF
+2009-0046,Phnom Penh Crown,Akeep Tunji Ayoyinka,90,1,normal,RSSSF
+2009-0046,Royal Cambodian Armed Forces,Nov Sok Seila,22,,normal,RSSSF
+2009-0047,Nagaworld,Oyemwole Yemi Joseph,16,,normal,RSSSF
+2009-0047,Nagaworld,Olajide Olawaseun,33,,contra,RSSSF
+2009-0047,Nagaworld,Nwakuna Friday,87,,normal,RSSSF
+2009-0048,Phuchung Neak,Tith Dina,19,,normal,RSSSF
+2009-0048,Phuchung Neak,Mene Wilson Weyinmi,20,,normal,RSSSF
+2009-0048,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,31,,normal,RSSSF
+2009-0048,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,61,,normal,RSSSF
+2009-0049,Build Bright United,Oggbni Augustine Ogbeide,,,normal,RSSSF
+2009-0049,Build Bright United,Ogunsano Oriola Adeseye,,,normal,RSSSF
+2009-0050,Khemara Keila,Oladiji N. Olatunde,,,normal,RSSSF
+2009-0050,Khemara Keila,David Adeyinka,,,normal,RSSSF
+2009-0051,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,20,,normal,RSSSF
+2009-0051,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,90,1,normal,RSSSF
+2009-0052,Wat Phnom,Seng Komsen,7,,normal,RSSSF
+2009-0052,Wat Phnom,Sun Sovanratha,15,,normal,RSSSF
+2009-0052,Build Bright United,Prum Puth Sethy,90,2,penalti,RSSSF
+2009-0053,Khemara Keila,Oladiji N. Olatunde,41,,normal,RSSSF
+2009-0053,Khemara Keila,Oladiji N. Olatunde,90,2,normal,RSSSF
+2009-0053,Khemara Keila,Kouch Sokumpheak,65,,normal,RSSSF
+2009-0053,Khemara Keila,Chan Vesna,72,,normal,RSSSF
+2009-0053,Khemara Keila,David Adeyinka,82,,normal,RSSSF
+2009-0054,Post Tel,Durosinmi Gafar Adefolarin,49,,normal,RSSSF
+2009-0054,Post Tel,Touch Sok Heng,54,,normal,RSSSF
+2009-0054,Post Tel,Bitga Henri,77,,penalti,RSSSF
+2009-0054,Kirivong Sok Sen Chey,Ouk Thorn,73,,normal,RSSSF
+2009-0054,Kirivong Sok Sen Chey,Juliuos Chuwumeka,88,,normal,RSSSF
+2009-0054,Kirivong Sok Sen Chey,Him Salam,90,3,normal,RSSSF
+2009-0055,Phnom Penh Crown,Mohamadou Ousmanou,48,,normal,RSSSF
+2009-0056,Nagaworld,Okonkwo Sunday Patrick,44,,normal,RSSSF
+2009-0056,Nagaworld,Sun Sovanrith,89,,normal,RSSSF
+2009-0056,Build Bright United,Prum Puth Sethy,13,,normal,RSSSF
+2009-0056,Build Bright United,Oum Chandara,30,,normal,RSSSF
+2009-0056,Build Bright United,Oum Chandara,75,,normal,RSSSF
+2009-0057,Khemara Keila,David Adeyinka,77,,normal,RSSSF
+2009-0058,Wat Phnom,Justine Uch Prince,40,,normal,RSSSF
+2009-0058,Wat Phnom,Justine Uch Prince,78,,penalti,RSSSF
+2009-0058,Wat Phnom,Tan Rachana Udom,71,,normal,RSSSF
+2009-0058,Kirivong Sok Sen Chey,Juliuos Chukwumeka,24,,normal,RSSSF
+2009-0058,Kirivong Sok Sen Chey,Juliuos Chukwumeka,65,,normal,RSSSF
+2009-0058,Kirivong Sok Sen Chey,Vinh Nhuk Treung,37,,normal,RSSSF
+2009-0059,Phnom Penh Crown,Tieng Tiny,65,,normal,RSSSF
+2009-0059,Preah Khan Reach Svay Rieng,Ikenwa Ekene Michael,79,,normal,RSSSF
+2009-0060,Post Tel,Bitga Henry,70,,penalti,RSSSF
+2009-0061,Phnom Penh Crown,Ousmanou Mahamadou,48,,normal,RSSSF
+2009-0061,Phnom Penh Crown,Ousmanou Mahamadou,59,,normal,RSSSF
+2009-0061,Phnom Penh Crown,Chan Chhaya,55,,normal,RSSSF
+2009-0061,Post Tel,Durosinmi Gafar Adefolarin,45,,normal,RSSSF
+2009-0061,Post Tel,Kao Nisey,77,,normal,RSSSF
+2009-0062,Build Bright United,Chhun Sothearoath,32,,normal,RSSSF
+2009-0062,Build Bright United,Chhun Sothearoath,64,,normal,RSSSF
+2009-0062,Khemara Keila,Oladiji N. Olatunde,29,,normal,RSSSF
+2009-0062,Khemara Keila,Oladiji N. Olatunde,54,,normal,RSSSF
+2009-0062,Khemara Keila,Loch Ratha,40,,normal,RSSSF
+2009-0062,Khemara Keila,Kouch Sokumpheak,66,,normal,RSSSF
+2009-0063,Wat Phnom,Justine Uch Prince,18,,normal,RSSSF
+2009-0063,Wat Phnom,Justine Uch Prince,61,,normal,RSSSF
+2009-0063,Wat Phnom,Plong Chanthou,41,,normal,RSSSF
+2009-0063,Wat Phnom,Plong Chanthou,54,,normal,RSSSF
+2009-0063,Phuchung Neak,Heng Sok Ly,44,,normal,RSSSF
+2009-0063,Phuchung Neak,Heng Sok Ly,59,,normal,RSSSF
+2009-0064,Nagaworld,Chin Choum,,,normal,RSSSF
+2009-0064,Nagaworld,Pech Sina,,,normal,RSSSF
+2009-0064,Nagaworld,Sun Sovannarith,,,normal,RSSSF
+2009-0064,Nagaworld,Kim Chanbunrith,,,normal,RSSSF
+2009-0064,Kirivong Sok Sen Chey,Juliuos Chukwumeka,,,normal,RSSSF
+2009-0064,Kirivong Sok Sen Chey,Vin Nhek Troeung,,,normal,RSSSF
+2009-0065,Preah Khan Reach Svay Rieng,Ikenwa Ekene Michael,19,,normal,RSSSF
+2009-0065,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,45,,normal,RSSSF
+2009-0065,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,88,,normal,RSSSF
+2009-0065,Preah Khan Reach Svay Rieng,Saidu Sani Zila,53,,normal,RSSSF
+2009-0065,Post Tel,Bitga Henry,90,,penalti,RSSSF
+2009-0066,Kirivong Sok Sen Chey,Ly Ravy,25,,normal,RSSSF
+2009-0066,Kirivong Sok Sen Chey,Vin Nhoek Troeung,29,,normal,RSSSF
+2009-0066,Kirivong Sok Sen Chey,Vin Nhoek Troeung,70,,normal,RSSSF
+2009-0066,Kirivong Sok Sen Chey,Vin Nhoek Troeung,80,,normal,RSSSF
+2009-0066,Kirivong Sok Sen Chey,Juliuos Chukwumeka,65,,normal,RSSSF
+2009-0066,Kirivong Sok Sen Chey,Mim Sophal,90,2,normal,RSSSF
+2009-0066,Build Bright United,Ogbni Augustine Ogbeide,88,,normal,RSSSF
+2009-0066,Build Bright United,Ogbni Augustine Ogbeide,89,,normal,RSSSF
+2009-0067,Phuchung Neak,Mene Wilson Weyinmi,83,,normal,RSSSF
+2009-0067,Nagaworld,Chin Chum,46,,normal,RSSSF
+2009-0067,Nagaworld,Kop Isa,79,,normal,RSSSF
+2009-0067,Nagaworld,Tuy Sam,88,,contra,RSSSF
+2009-0068,Wat Phnom,Justine Uch Prince,48,,normal,RSSSF
+2009-0068,Wat Phnom,Justine Uch Prince,63,,normal,RSSSF
+2009-0068,Royal Cambodian Armed Forces,Um Kumpheak,66,,normal,RSSSF
+2009-0068,Royal Cambodian Armed Forces,Thong Udom,87,,normal,RSSSF
+2009-0069,Khemara Keila,Oladiji N. Olatunde,43,,normal,RSSSF
+2009-0069,Phnom Penh Crown,Chan Rithy,15,,normal,RSSSF
+2009-0069,Phnom Penh Crown,Keo Sokgnorn,50,,normal,RSSSF
+2009-0070,Khemara Keila,Sophal Udom,32,,normal,RSSSF
+2009-0070,Post Tel,Durosinmi Gafar Adefolarin,85,,normal,RSSSF
+2009-0071,Royal Cambodian Armed Forces,Pheak Rady,11,,normal,RSSSF
+2009-0071,Nagaworld,Okonkwo Sunday Patrick,5,,normal,RSSSF
+2009-0071,Nagaworld,Okonkwo Sunday Patrick,72,,normal,RSSSF
+2009-0071,Nagaworld,Oyewole Yemi Joseph,8,,normal,RSSSF
+2009-0072,Build Bright United,Ek Vannak,45,,normal,RSSSF
+2009-0072,Build Bright United,Um Chandara,61,,normal,RSSSF
+2009-0072,Build Bright United,Ogbni Augustine Ogbeide,90,2,normal,RSSSF
+2009-0072,Phuchung Neak,Mene Wilson Weyinmi,72,,penalti,RSSSF
+2009-0073,Phnom Penh Crown,Chan Rithy,55,,normal,RSSSF
+2009-0073,Phnom Penh Crown,Chan Rithy,67,,normal,RSSSF
+2009-0073,Phnom Penh Crown,Chan Chhaya,70,,normal,RSSSF
+2009-0074,Post Tel,Tek Dem,1,,normal,RSSSF
+2009-0074,Royal Cambodian Armed Forces,Thong Udom,74,,normal,RSSSF
+2009-0074,Royal Cambodian Armed Forces,Samreth Seiha,86,,penalti,RSSSF
+2009-0074,Royal Cambodian Armed Forces,Sin Dalin,90,1,normal,RSSSF
+2009-0075,Preah Khan Reach Svay Rieng,Ikenwa Ekene Michael,23,,normal,RSSSF
+2009-0075,Preah Khan Reach Svay Rieng,Tan Rachana Udom,28,,contra,RSSSF
+2009-0075,Preah Khan Reach Svay Rieng,Onyemerea Olisa Emeka,72,,normal,RSSSF
+2009-0075,Wat Phnom,Justine Uch Prince,3,,normal,RSSSF
+2009-0076,Phnom Penh Crown,Phoung Narong,6,,normal,RSSSF
+2009-0076,Phnom Penh Crown,Akeep Tunji Ayoyinka,41,,normal,RSSSF
+2009-0076,Phnom Penh Crown,Akeep Tunji Ayoyinka,90,2,normal,RSSSF
+2009-0076,Build Bright United,Ogbni Augustine Ogbeide,33,,normal,RSSSF
+2009-0077,Kirivong Sok Sen Chey,Vin Nhek Troeung,53,,normal,RSSSF
+2009-0077,Kirivong Sok Sen Chey,Ouk Thorn,89,,normal,RSSSF
+2009-0078,Nagaworld,Okonkwo Sunday Patrick,52,,normal,RSSSF
+2009-0078,Nagaworld,Okonkwo Sunday Patrick,71,,normal,RSSSF
+2009-0079,Khemara Keila,Sophal Udom,40,,normal,RSSSF
+2009-0079,Khemara Keila,Kouch Sokumpheak,63,,normal,RSSSF
+2009-0079,Wat Phnom,Justine Uch Prince,13,,normal,RSSSF
+2009-0079,Wat Phnom,Justine Uch Prince,56,,normal,RSSSF
+2009-0080,Royal Cambodian Armed Forces,Um Kumpheak,76,,normal,RSSSF
+2009-0080,Build Bright United,Kang Sopheak,71,,normal,RSSSF
+2009-0081,Build Bright United,Ogbni Augustine Ogbeide,47,,normal,RSSSF
+2009-0081,Preah Khan Reach Svay Rieng,Sam El Nasa,43,,penalti,RSSSF
+2009-0081,Preah Khan Reach Svay Rieng,Tum Saray,71,,normal,RSSSF
+2009-0081,Preah Khan Reach Svay Rieng,Kao Kiri,85,,normal,RSSSF
+2009-0082,Khemara Keila,Omoraka Joel,27,,normal,RSSSF
+2009-0082,Khemara Keila,Oladiji N. Alatunde,56,,normal,RSSSF
+2009-0083,Royal Cambodian Armed Forces,Phoung Soksana,6,,normal,RSSSF
+2009-0083,Royal Cambodian Armed Forces,Nov Soseila,74,,normal,RSSSF
+2009-0084,Post Tel,Durosinmi Gafar Adefolarin,15,,normal,RSSSF
+2009-0085,Khemara Keila,Samuth Dalin,17,,normal,RSSSF
+2009-0085,Khemara Keila,Loch Ratha,48,,normal,RSSSF
+2009-0085,Khemara Keila,Oladiji N. Olatunde,90,1,normal,RSSSF
+2009-0085,Preah Khan Reach Svay Rieng,Kao Kiri,65,,normal,RSSSF
+2009-0086,Phnom Penh Crown,Akeep Tunji Ayoyinka,26,,normal,RSSSF
+2009-0086,Phnom Penh Crown,Akeep Tunji Ayoyinka,85,,normal,RSSSF
+2009-0086,Phnom Penh Crown,O. Mohamadou,75,,normal,RSSSF
+2009-0086,Phnom Penh Crown,O. Mohamadou,89,,normal,RSSSF
+2009-0086,Phnom Penh Crown,O. Mohamadou,90,1,normal,RSSSF
+2009-0086,Phnom Penh Crown,Chan Rithy,77,,normal,RSSSF
+2009-0086,Wat Phnom,Justine Uch Prince,41,,normal,RSSSF
+2009-0086,Wat Phnom,Justine Uch Prince,61,,normal,RSSSF
+2009-0086,Wat Phnom,Justine Uch Prince,72,,normal,RSSSF
+2009-0087,Phuchung Neak,O.O. Laoye Joseph,69,,normal,RSSSF
+2009-0087,Phuchung Neak,O.O. Laoye Joseph,83,,normal,RSSSF
+2009-0087,Royal Cambodian Armed Forces,Sin Dalin,46,,normal,RSSSF
+2009-0087,Royal Cambodian Armed Forces,Sin Dalin,60,,normal,RSSSF
+2009-0087,Royal Cambodian Armed Forces,Chhin Chhoeurn,67,,normal,RSSSF
+2009-0087,Royal Cambodian Armed Forces,Um Kumpheak,81,,normal,RSSSF
+2009-0088,Kirivong Sok Sen Chey,Vin Nhek Troeung,,,normal,RSSSF
+2009-0088,Kirivong Sok Sen Chey,Juliuos Chuwumeka,,,normal,RSSSF
+2009-0088,Kirivong Sok Sen Chey,Juliuos Chuwumeka,,,normal,RSSSF
+2009-0088,Kirivong Sok Sen Chey,Juliuos Chuwumeka,,,normal,RSSSF
+2009-0088,Kirivong Sok Sen Chey,Him Salam,,,normal,RSSSF
+2009-0088,Preah Khan Reach Svay Rieng,Olisa Onyemerea,,,normal,RSSSF
+2009-0088,Preah Khan Reach Svay Rieng,Olisa Onyemerea,,,normal,RSSSF
+2009-0088,Preah Khan Reach Svay Rieng,Michael Ikenwa,,,normal,RSSSF
+2009-0088,Preah Khan Reach Svay Rieng,Keo Kosal,,,normal,RSSSF
+2009-0089,Nagaworld,Sun Sampratna,,,normal,RSSSF
+2009-0090,Phuchung Neak,Tuy Sam,,,normal,RSSSF
+2009-0090,Phuchung Neak,Joseph Olatubosn,,,normal,RSSSF
+2009-0090,Phuchung Neak,Mene Wilson Weyinme,,,normal,RSSSF
+2009-0090,Phnom Penh Crown,Chea Virath,,,normal,RSSSF
+2009-0090,Phnom Penh Crown,Chea Virath,,,normal,RSSSF
+2009-0090,Phnom Penh Crown,Keo Sokgnorn,,,normal,RSSSF
+2009-0091,Nagaworld,Okonkwo Sunday Patrick,16,,normal,RSSSF
+2009-0091,Nagaworld,Nwakuna Friday,83,,normal,RSSSF
+2009-0092,Khemara Keila,Oladiji N. Olatunde,43,,normal,RSSSF
+2009-0092,Khemara Keila,Oladiji N. Olatunde,81,,normal,RSSSF
+2009-0093,Phnom Penh Crown,Chan Rithy,8,,normal,RSSSF
+2009-0093,Preah Khan Reach Svay Rieng,Sam El Nasa,30,,normal,RSSSF
+2009-0093,Preah Khan Reach Svay Rieng,Khoun Laboravy,42,,normal,RSSSF
+2009-0094,Nagaworld,Okonkwo Sunday Patrick,102,,normal,RSSSF
+2009-0094,Nagaworld,Okonkwo Sunday Patrick,114,,normal,RSSSF
+2009-0094,Khemara Keila,Kao Ravuth,120,,normal,RSSSF
+2010-0001,Phnom Penh Crown,J.Uche Prince,1,,normal,RSSSF
+2010-0001,Phnom Penh Crown,J.Uche Prince,84,,normal,RSSSF
+2010-0001,Phnom Penh Crown,Keo Chea,6,,normal,RSSSF
+2010-0001,Phnom Penh Crown,Sok Pheng,41,,normal,RSSSF
+2010-0001,Phnom Penh Crown,Kuoa Mpoko Oscar,71,,normal,RSSSF
+2010-0001,Phnom Penh Crown,Sun Sopanha,74,,normal,RSSSF
+2010-0001,Phnom Penh Crown,Keo Sokgnorn,78,,normal,RSSSF
+2010-0001,Phnom Penh Crown,Chan Chhaya,89,,normal,RSSSF
+2010-0001,Wat Phnom,Ry Phearoeun,67,,normal,RSSSF
+2010-0002,Preah Khan Reach Svay Rieng,Khoun Laboravy,45,,normal,RSSSF
+2010-0002,Preah Khan Reach Svay Rieng,Khoun Laboravy,49,,normal,RSSSF
+2010-0002,Preah Khan Reach Svay Rieng,Khoun Laboravy,76,,normal,RSSSF
+2010-0002,Preah Khan Reach Svay Rieng,Sam El Nasa,71,,normal,RSSSF
+2010-0002,Preah Khan Reach Svay Rieng,Sam El Nasa,85,,normal,RSSSF
+2010-0002,Preah Khan Reach Svay Rieng,San Narith,80,,normal,RSSSF
+2010-0003,Nagaworld,Tiep Vathanak,21,,normal,RSSSF
+2010-0003,Nagaworld,own goal,35,,normal,RSSSF
+2010-0003,Nagaworld,Sin Sovanarithy,43,,penalti,RSSSF
+2010-0003,Nagaworld,Sin Sovanarithy,87,,penalti,RSSSF
+2010-0003,Nagaworld,O.Yemi Joseph,52,,normal,RSSSF
+2010-0004,Royal Cambodian Armed Forces,Suong Virak,,,normal,RSSSF
+2010-0004,Royal Cambodian Armed Forces,Chhin Chhoeurn,,,normal,RSSSF
+2010-0004,Khemara Keila,Sophal Udom,,,normal,RSSSF
+2010-0006,Royal Cambodian Armed Forces,Oum Kompeak,8,,normal,RSSSF
+2010-0006,Royal Cambodian Armed Forces,Oum Kompeak,28,,normal,RSSSF
+2010-0006,Royal Cambodian Armed Forces,Phuong Soksana,72,,normal,RSSSF
+2010-0006,Royal Cambodian Armed Forces,Sin Dalin,90,,contra,RSSSF
+2010-0010,Nagaworld,Joseph Oyewole,60,,normal,RSSSF
+2010-0013,Build Bright United,Phin Pheara,40,,normal,RSSSF
+2010-0013,Build Bright United,Phin Pheara,72,,normal,RSSSF
+2010-0013,Build Bright United,Sun Sovanratha,81,,contra,RSSSF
+2010-0014,Preah Khan Reach Svay Rieng,Chea Samnang,50,,normal,RSSSF
+2010-0015,Phnom Penh Crown,Heng Sok Ly,9,,normal,RSSSF
+2010-0015,Phnom Penh Crown,Heng Sok Ly,11,,normal,RSSSF
+2010-0015,Prek Pra Keila,Feut Sulkiphly,37,,normal,RSSSF
+2010-0016,Prek Pra Keila,Philip Ali,79,,penalti,RSSSF
+2010-0016,Build Bright United,Chan Pech Chealy,33,,normal,RSSSF
+2010-0016,Build Bright United,Prum Puth Sethy,63,,normal,RSSSF
+2010-0016,Build Bright United,Prum Puth Sethy,72,,normal,RSSSF
+2010-0016,Build Bright United,Phin Pheara,82,,normal,RSSSF
+2010-0017,Khemara Keila,Sophal Udom,70,,normal,RSSSF
+2010-0017,Khemara Keila,Sophal Udom,71,,normal,RSSSF
+2010-0017,Phnom Penh Crown,Mpoko Oscar,32,,normal,RSSSF
+2010-0017,Phnom Penh Crown,Uche Prince Justine,93,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Julius Chukwumeka,12,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Julius Chukwumeka,33,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Julius Chukwumeka,37,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Julius Chukwumeka,52,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Julius Chukwumeka,70,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Ndukwe Felix Obinna,38,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,Mich Sophasith,40,,normal,RSSSF
+2010-0018,Kirivong Sok Sen Chey,In Vichheka,88,,normal,RSSSF
+2010-0019,Preah Khan Reach Svay Rieng,Devide Njoku,14,,normal,RSSSF
+2010-0019,Preah Khan Reach Svay Rieng,Nzekwest Udorjia Anthony,19,,normal,RSSSF
+2010-0019,Nagaworld,Teab Vatanak,16,,normal,RSSSF
+2010-0019,Nagaworld,Joseph Oyewole,31,,normal,RSSSF
+2010-0020,Royal Cambodian Armed Forces,Khim Borey,2,,normal,RSSSF
+2010-0020,Royal Cambodian Armed Forces,Soung Vireak,6,,normal,RSSSF
+2010-0020,Royal Cambodian Armed Forces,Soung Vireak,8,,normal,RSSSF
+2010-0020,Royal Cambodian Armed Forces,Phoung Sok Sana,26,,normal,RSSSF
+2010-0020,Royal Cambodian Armed Forces,Phoung Sok Sana,80,,normal,RSSSF
+2010-0020,Royal Cambodian Armed Forces,Thong Udom,32,,normal,RSSSF
+2010-0091,Preah Khan Reach Svay Rieng,Devide Njoku,2,,normal,RSSSF
+2010-0091,Preah Khan Reach Svay Rieng,Nhim Sovannara,41,,contra,RSSSF
+2010-0091,Build Bright United,Chhun Sothearath,42,,normal,RSSSF
+2010-0092,Phnom Penh Crown,Uche Prince Justine,21,,normal,RSSSF
+2010-0092,Phnom Penh Crown,Sun Sopanha,23,,normal,RSSSF
+2010-0092,Phnom Penh Crown,Sun Sopanha,88,,normal,RSSSF
+2010-0092,Phnom Penh Crown,Sok Pheng,40,,normal,RSSSF
+2010-0092,Nagaworld,Joseph Oyewole,50,,normal,RSSSF
+2010-0092,Nagaworld,Sun Sovanrithy,55,,penalti,RSSSF
+2010-0094,Preah Khan Reach Svay Rieng,Khuon Laboravy,7,,normal,RSSSF
+2010-0094,Preah Khan Reach Svay Rieng,Tum Saray,33,,normal,RSSSF
+2010-0094,Preah Khan Reach Svay Rieng,Sam El Nasa,90,,normal,RSSSF
+2010-0094,Phnom Penh Crown,Keo Songan,17,,normal,RSSSF
+2010-0094,Phnom Penh Crown,Keo Songan,88,,normal,RSSSF
+2010-0094,Phnom Penh Crown,Srey Veasna,53,,normal,RSSSF
+2010-0094,Phnom Penh Crown,Hong Makara,81,,normal,RSSSF

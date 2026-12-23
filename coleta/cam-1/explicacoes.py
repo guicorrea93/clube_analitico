@@ -1,0 +1,85 @@
+"""Correções e casos especiais da liga cambojana, com a prova de cada um.
+
+- CONSERTA_TEXTO: erros de digitação e trechos fora do lugar da página da RSSSF, corrigidos antes da leitura: chave
+  (temporada, nº) -> (texto da página, texto corrigido, motivo).
+- OGOL_CORRIGE: clubes com o nome errado no calendário do ogol: chave (temporada, nome no ogol) -> {"clube": clube
+  certo, "motivo": a prova}.
+- AWD: jogos decididos fora de campo: chave (temporada, mandante, visitante) -> {"gm", "gv" (o placar dado), "campo"
+  (o de campo, quando o ogol tem outro), "motivo"}.
+- JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
+  ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
+  com a divergência.
+- TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
+  "temporada/assunto" para uma segunda nota).
+- TEXTO_TEMPORADA: o que a temporada tem de diferente (vai para a observação da edição).
+"""
+from __future__ import annotations
+
+CONSERTA_TEXTO: dict = {
+    ("2008", 1): ("Min At Trey 83", "Mit Attrey 83",
+                  "Kirivong Sok Sen Chey 2-1 Moha Garuda (24/7): o autor do Kirivong é o Mit Attrey, que a mesma página dá "
+                  "com dois gols do Kirivong na Hun Sen Cup de 2008 (\"Mit Attrey 35, 42\")"),
+    ("2025/26", 1): (" 6.MoI Kampong Dewa                 30  11  7 12  41-46  41",
+                     " 6.MoI Kampong Dewa                 30  11  7 12  41-46  40",
+                     "a tabela final do grupo do título dá 41 pontos ao MOI Kompong Dewa com 11 vitórias e 7 empates (40), sem "
+                     "nota de bônus; os jogos dão 40 (8-6-6 na fase regular, 30 pontos, como a tabela dela; 3-1-6 no grupo)"),
+}
+OGOL_CORRIGE: dict = {
+    ("2010", "Chhlam Sakmut"): {"clube": "Wat Phnom", "motivo": "o ogol põe os 18 jogos do Wat Phnom (ex-Spark) de 2010 com o "
+                                "nome e o código do Chhlam Sakmut, que só chega à liga em 2011: a RSSSF e a Wikipédia de 2010 "
+                                "têm o Wat Phnom e não o Chhlam, e os 18 jogos batem em data e placar com os do Wat Phnom na "
+                                "RSSSF"},
+}
+AWD: dict = {}
+JOGO_CORRIGE: dict = {}
+AWD_SEM_GOLS: set = set()
+TABELA_RSSSF: dict = {
+    "2005/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 5 pares (a página tem parte dos jogos e não "
+                  "diz o mando): fica como na RSSSF",
+    "2008/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o "
+                  "ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável",
+    "2009/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os "
+                  "jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável",
+    "2011/mando": "o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a "
+                  "Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável",
+    "2012": "o ogol dá Preah Khan Reach 4-3 Police Commissary na disputa do 3º lugar e a RSSSF e a Wikipédia, 4-2: fica o da "
+            "RSSSF; a final no ogol vem com o mando trocado (Nagaworld 1-3 Boeung Ket, como na Wikipédia)",
+    "2014": "o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a "
+            "matriz de resultados: fica o mando da RSSSF",
+    "2015": "a tabela da Wikipédia tem 1 ou 2 gols de diferença em 4 clubes; a da RSSSF fecha com os jogos dela, e o ogol dá "
+            "os mesmos 140 placares: fica a RSSSF",
+    "2016": "a tabela da Wikipédia dá 15 gols pró ao Asia Euro United, e a matriz de resultados dela, 16, como a RSSSF",
+    "2017": "a matriz de resultados da Wikipédia diverge em 7 jogos (um deles com o placar invertido, Kirivong Sok Sen Chey "
+            "1-6 Angkor Tiger) e a tabela dela, em 5 clubes; a RSSSF e o ogol dão os mesmos 135 placares e a tabela da RSSSF "
+            "fecha com eles: fica a RSSSF",
+    "2018": "o ogol dá Nagaworld 0-1 Preah Khan Reach Svay Rieng (4/3); a RSSSF e a matriz da Wikipédia, 0-0",
+    "2022": "o ogol dá Phnom Penh Crown 4-2 Visakha no Top-4 (29/10); a RSSSF e a matriz do Top-4 na Wikipédia, 4-3",
+    "2023/24": "o ogol dá Royal Cambodian Armed Forces 2-2 ISI Dangkor Senchey (21/4); a RSSSF dá 3-2, que fecha a tabela "
+               "final dela",
+}
+TEXTO_TEMPORADA: dict = {
+    "2000": "10 clubes, com os nomes em khmer na RSSSF (Nokorbal Cheat = National Police, Kang Yothipoi Khemara Phumin = "
+            "Royal Cambodian Armed Forces, Sala Vekvoeun Yothes = Military Training School, Nokorbal Krung Phnom Penh = "
+            "Phnom Penh Police, Kangtorp Choeung Tek = Navy); os 4 primeiros no playoff; a RSSSF não tem os jogos da "
+            "primeira fase (\"NB: total goal difference -3\": a tabela não fecha no saldo)",
+    "2005": "a RSSSF tem só o topo da tabela depois da 17ª rodada (sem os gols; do 3º ao 5º, só os pontos) e parte dos "
+            "jogos; os 4 primeiros no playoff; Siem Reap Province e Kandal Province rebaixados",
+    "2006": "a liga parou em abril e voltou em 2 de setembro (\"a power struggle within the CFA which led to a temporary "
+            "suspension by the AFC\") e foi encurtada para 9 rodadas, em vez de 18; a RSSSF tem os jogos e a tabela das 4 "
+            "primeiras rodadas e a ordem dos 4 primeiros no fim (\"Top Final Table\"); semifinais e final",
+    "2007": "tabela única em turno e returno (8 clubes, 14 rodadas); a RSSSF tem a tabela final só com os jogos, o saldo e "
+            "os pontos e parte dos jogos (\"Phnom Penh Emp. 13-0 Baksey Chamkrong\", com os autores de 14 gols: \"14-0?\"; "
+            "\"Baksey Chamkrong 0-10 Army\", com 11 autores: \"0-11?\")",
+    "2008": "a RSSSF tem 75 dos 90 jogos (os outros sem placar: \"bt\", \"lt\", \"drw\"; alguns placares sem o hífen, "
+            "\"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo "
+            "real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão "
+            "na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense "
+            "Ministry, Intry Kraham Post = Post-Tel",
+    "2017": "playoff em escada: na 1ª rodada o 3º (Nagaworld) e o 4º (National Defense Ministry); o vencedor contra o 2º "
+            "na semifinal e depois contra o 1º na final",
+    "2020": "o National Defense Ministry voltou ao nome Royal Cambodian Armed Forces; Boeung Ket e Preah Khan Reach Svay "
+            "Rieng empatados em 41 pontos no grupo do título, decidido pelo confronto direto",
+    "2023/24": "fase regular em três turnos (10 clubes, 27 rodadas) e o Top-4 em turno único, com os pontos acumulados",
+    "2022": "fase regular em três turnos (8 clubes, 21 rodadas) e o Top-4 em turno único, com os pontos acumulados; Phnom Penh Crown e Visakha empatados em 52 pontos, decidido pelo confronto direto (RSSSF, entre colchetes)",
+    "2025/26": "o Ministry of Interior FA passou a se chamar MOI Kompong Dewa (nova direção; a sede em Sihanoukville)",
+}

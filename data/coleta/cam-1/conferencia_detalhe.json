@@ -1,0 +1,599 @@
+[
+{
+"temporada": "1982",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1983",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1984",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1985",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1986",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1987",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1988",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1989",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1990",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1991",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1992",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1993",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1994",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1995",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1996",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1997",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1998",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "1999",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2000",
+"difs": [],
+"obs": [
+"10 clubes, com os nomes em khmer na RSSSF (Nokorbal Cheat = National Police, Kang Yothipoi Khemara Phumin = Royal Cambodian Armed Forces, Sala Vekvoeun Yothes = Military Training School, Nokorbal Krung Phnom Penh = Phnom Penh Police, Kangtorp Choeung Tek = Navy); os 4 primeiros no playoff; a RSSSF não tem os jogos da primeira fase (\"NB: total goal difference -3\": a tabela não fecha no saldo)",
+"primeira fase: sem os jogos (a RSSSF só tem a tabela)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros (a primeira fase sem jogos: só a tabela)"
+},
+{
+"temporada": "2002",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos (sem a tabela: só o campeão)"
+},
+{
+"temporada": "2005",
+"difs": [],
+"obs": [
+"a RSSSF tem só o topo da tabela depois da 17ª rodada (sem os gols; do 3º ao 5º, só os pontos) e parte dos jogos; os 4 primeiros no playoff; Siem Reap Province e Kandal Province rebaixados",
+"a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 5 pares (a página tem parte dos jogos e não diz o mando): fica como na RSSSF",
+"primeira fase: 26 jogos na RSSSF (a página não tem os outros)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros (jogos incompletos)"
+},
+{
+"temporada": "2006",
+"difs": [],
+"obs": [
+"a liga parou em abril e voltou em 2 de setembro (\"a power struggle within the CFA which led to a temporary suspension by the AFC\") e foi encurtada para 9 rodadas, em vez de 18; a RSSSF tem os jogos e a tabela das 4 primeiras rodadas e a ordem dos 4 primeiros no fim (\"Top Final Table\"); semifinais e final",
+"classificação: campeão e vice pela final, os eliminados do playoff pela posição na primeira fase, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff); sem os números (a tabela da RSSSF é a da 4ª rodada; a ordem do topo pela \"Top Final Table\" e a do resto pela tabela da 4ª rodada)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros (jogos incompletos)"
+},
+{
+"temporada": "2007",
+"difs": [],
+"obs": [
+"tabela única em turno e returno (8 clubes, 14 rodadas); a RSSSF tem a tabela final só com os jogos, o saldo e os pontos e parte dos jogos (\"Phnom Penh Emp. 13-0 Baksey Chamkrong\", com os autores de 14 gols: \"14-0?\"; \"Baksey Chamkrong 0-10 Army\", com 11 autores: \"0-11?\")",
+"liga: 24 jogos na RSSSF, de 56 (a página não tem os outros)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 8 clubes (jogos incompletos)"
+},
+{
+"temporada": "2008",
+"difs": [],
+"obs": [
+"a RSSSF tem 75 dos 90 jogos (os outros sem placar: \"bt\", \"lt\", \"drw\"; alguns placares sem o hífen, \"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel",
+"a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes (jogos incompletos)"
+},
+{
+"temporada": "2009",
+"difs": [],
+"obs": [
+"a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros"
+},
+{
+"temporada": "2010",
+"difs": [],
+"obs": [
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {
+"ogol": [
+93,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros"
+},
+{
+"temporada": "2011",
+"difs": [],
+"obs": [
+"o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável"
+],
+"conf": {},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2012",
+"difs": [
+"2012-09-15 Boeung Ket 3-1 Nagaworld (mando trocado no ogol: Nagaworld 1-3 Boeung Ket)",
+"2012-09-12 Preah Khan Reach Svay Rieng 4-2 MOI Kompong Dewa (ogol 4-3)"
+],
+"obs": [
+"o ogol dá Preah Khan Reach 4-3 Police Commissary na disputa do 3º lugar e a RSSSF e a Wikipédia, 4-2: fica o da RSSSF; a final no ogol vem com o mando trocado (Nagaworld 1-3 Boeung Ket, como na Wikipédia)",
+"jogos da primeira fase pelo ogol (a RSSSF só tem a tabela); o playoff pela RSSSF",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {
+"ogol": [
+2,
+1
+],
+"ogol (mando trocado)": [
+1,
+0
+]
+},
+"fonte_jogos": "ogol (primeira fase) e RSSSF (playoff)",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros"
+},
+{
+"temporada": "2013",
+"difs": [],
+"obs": [
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {
+"ogol": [
+92,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros"
+},
+{
+"temporada": "2014",
+"difs": [
+"2014-02-01 Angkor Tiger 2-1 Boeung Ket (mando trocado no ogol: Boeung Ket 1-2 Angkor Tiger)",
+"2014-02-01 Kirivong Sok Sen Chey 0-0 Nagaworld (mando trocado no ogol: Nagaworld 0-0 Kirivong Sok Sen Chey)",
+"2014-02-01 Albirex Niigata Phnom Penh 2-6 Preah Khan Reach Svay Rieng (mando trocado no ogol: Preah Khan Reach Svay Rieng 6-2 Albirex Niigata Phnom Penh)",
+"2014-02-02 Royal Cambodian Armed Forces 1-1 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 1-1 Royal Cambodian Armed Forces)",
+"2014-02-02 MOI Kompong Dewa 1-1 Build Bright United (mando trocado no ogol: Build Bright United 1-1 MOI Kompong Dewa)",
+"2014-02-08 Nagaworld 5-0 Build Bright United (mando trocado no ogol: Build Bright United 0-5 Nagaworld)",
+"2014-02-08 Angkor Tiger 8-1 Albirex Niigata Phnom Penh (mando trocado no ogol: Albirex Niigata Phnom Penh 1-8 Angkor Tiger)",
+"2014-02-22 Kirivong Sok Sen Chey 1-1 Asia Euro United (mando trocado no ogol: Asia Euro United 1-1 Kirivong Sok Sen Chey)",
+"2014-02-22 Phnom Penh Crown 1-3 Boeung Ket (mando trocado no ogol: Boeung Ket 3-1 Phnom Penh Crown)",
+"2014-02-23 Nagaworld 2-0 Albirex Niigata Phnom Penh (mando trocado no ogol: Albirex Niigata Phnom Penh 0-2 Nagaworld)",
+"2014-04-06 Royal Cambodian Armed Forces 1-7 Boeung Ket (mando trocado no ogol: Boeung Ket 7-1 Royal Cambodian Armed Forces)",
+"2014-05-21 Preah Khan Reach Svay Rieng 3-3 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 3-3 Preah Khan Reach Svay Rieng)",
+"2014-05-10 Albirex Niigata Phnom Penh 0-3 Build Bright United (mando trocado no ogol: Build Bright United 3-0 Albirex Niigata Phnom Penh)",
+"2014-05-10 Angkor Tiger 1-0 Kirivong Sok Sen Chey (mando trocado no ogol: Kirivong Sok Sen Chey 0-1 Angkor Tiger)",
+"2014-05-10 Royal Cambodian Armed Forces 2-0 MOI Kompong Dewa (mando trocado no ogol: MOI Kompong Dewa 0-2 Royal Cambodian Armed Forces)",
+"2014-05-10 Western Phnom Penh 0-1 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 1-0 Western Phnom Penh)",
+"2014-05-11 Asia Euro United 1-1 Nagaworld (mando trocado no ogol: Nagaworld 1-1 Asia Euro United)",
+"2014-06-04 Boeung Ket 2-1 Preah Khan Reach Svay Rieng (mando trocado no ogol: Preah Khan Reach Svay Rieng 1-2 Boeung Ket)",
+"2014-05-17 MOI Kompong Dewa 5-0 Kirivong Sok Sen Chey (mando trocado no ogol: Kirivong Sok Sen Chey 0-5 MOI Kompong Dewa)",
+"2014-05-17 Angkor Tiger 0-1 Build Bright United (mando trocado no ogol: Build Bright United 1-0 Angkor Tiger)",
+"2014-05-18 Royal Cambodian Armed Forces 2-1 Nagaworld (mando trocado no ogol: Nagaworld 1-2 Royal Cambodian Armed Forces)",
+"2014-05-24 Boeung Ket 2-1 Angkor Tiger (mando trocado no ogol: Angkor Tiger 1-2 Boeung Ket)",
+"2014-05-25 Phnom Penh Crown 2-1 Royal Cambodian Armed Forces (mando trocado no ogol: Royal Cambodian Armed Forces 1-2 Phnom Penh Crown)",
+"2014-05-25 Build Bright United 0-1 MOI Kompong Dewa (mando trocado no ogol: MOI Kompong Dewa 1-0 Build Bright United)",
+"2014-06-11 Preah Khan Reach Svay Rieng 3-0 Albirex Niigata Phnom Penh (mando trocado no ogol: Albirex Niigata Phnom Penh 0-3 Preah Khan Reach Svay Rieng)",
+"2014-05-31 Albirex Niigata Phnom Penh 1-1 Angkor Tiger (mando trocado no ogol: Angkor Tiger 1-1 Albirex Niigata Phnom Penh)",
+"2014-06-11 Build Bright United 1-1 Nagaworld (mando trocado no ogol: Nagaworld 1-1 Build Bright United)",
+"2014-06-14 Kirivong Sok Sen Chey 1-4 Angkor Tiger (mando trocado no ogol: Angkor Tiger 4-1 Kirivong Sok Sen Chey)",
+"2014-06-15 Preah Khan Reach Svay Rieng 2-1 Boeung Ket (mando trocado no ogol: Boeung Ket 1-2 Preah Khan Reach Svay Rieng)",
+"2014-06-15 Nagaworld 3-1 Asia Euro United (mando trocado no ogol: Asia Euro United 1-3 Nagaworld)",
+"2014-07-27 Boeung Ket 1-2 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 2-1 Boeung Ket)"
+],
+"obs": [
+"o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a matriz de resultados: fica o mando da RSSSF",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"6 jogo(s) com o mando do ogol (a RSSSF dá o mesmo mandante nos dois jogos do par)"
+],
+"conf": {
+"ogol": [
+101,
+0
+],
+"ogol (mando trocado)": [
+31,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2015",
+"difs": [
+"tabela RSSSF x Wikipédia, Phnom Penh Crown: 22 16-3-3 77-24 x 22 16-3-3 76-23",
+"tabela RSSSF x Wikipédia, Preah Khan Reach Svay Rieng: 22 10-5-7 52-44 x 22 10-5-7 51-44",
+"tabela RSSSF x Wikipédia, MOI Kompong Dewa: 22 10-5-7 32-27 x 22 10-5-7 31-26",
+"tabela RSSSF x Wikipédia, CMAC United: 22 4-5-13 29-63 x 22 4-5-13 29-61"
+],
+"obs": [
+"a tabela da Wikipédia tem 1 ou 2 gols de diferença em 4 clubes; a da RSSSF fecha com os jogos dela, e o ogol dá os mesmos 140 placares: fica a RSSSF",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {
+"ogol": [
+140,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (12 clubes) e playoff dos 4 primeiros em ida e volta"
+},
+{
+"temporada": "2016",
+"difs": [
+"2016-07-24 Royal Cambodian Armed Forces 6-2 Western Phnom Penh (mando trocado no ogol: Western Phnom Penh 2-6 Royal Cambodian Armed Forces)",
+"tabela RSSSF x Wikipédia, Asia Euro United: 18 1-3-14 16-51 x 18 1-3-14 15-51"
+],
+"obs": [
+"a tabela da Wikipédia dá 15 gols pró ao Asia Euro United, e a matriz de resultados dela, 16, como a RSSSF",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+89,
+0
+],
+"ogol (mando trocado)": [
+1,
+0
+],
+"Wikipédia": [
+90,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2017",
+"difs": [
+"2017-03-19 Angkor Tiger 0-0 Nagaworld (Wikipédia 2-1)",
+"2017-04-01 Royal Cambodian Armed Forces 6-1 CMAC United (Wikipédia 6-0)",
+"2017-04-02 Angkor Tiger 2-2 Phnom Penh Crown (Wikipédia 1-1)",
+"2017-04-23 Kirivong Sok Sen Chey 1-6 Angkor Tiger (Wikipédia 6-1)",
+"2017-10-27 CMAC United 0-7 Royal Cambodian Armed Forces (Wikipédia 0-6)",
+"2017-11-19 Royal Cambodian Armed Forces 5-3 Kirivong Sok Sen Chey (Wikipédia 2-1)",
+"2017-12-03 Kirivong Sok Sen Chey 0-2 CMAC United (Wikipédia 3-0)",
+"tabela RSSSF x Wikipédia, Royal Cambodian Armed Forces: 22 13-3-6 55-28 x 22 13-3-6 51-25",
+"tabela RSSSF x Wikipédia, Phnom Penh Crown: 22 12-6-4 64-31 x 22 12-6-4 63-30",
+"tabela RSSSF x Wikipédia, Angkor Tiger: 22 9-8-5 42-31 x 22 8-8-6 36-35",
+"tabela RSSSF x Wikipédia, CMAC United: 22 3-5-14 27-81 x 22 2-5-15 24-83",
+"tabela RSSSF x Wikipédia, Kirivong Sok Sen Chey: 22 1-3-18 20-62 x 22 3-3-16 26-52"
+],
+"obs": [
+"playoff em escada: na 1ª rodada o 3º (Nagaworld) e o 4º (National Defense Ministry); o vencedor contra o 2º na semifinal e depois contra o 1º na final",
+"a matriz de resultados da Wikipédia diverge em 7 jogos (um deles com o placar invertido, Kirivong Sok Sen Chey 1-6 Angkor Tiger) e a tabela dela, em 5 clubes; a RSSSF e o ogol dão os mesmos 135 placares e a tabela da RSSSF fecha com eles: fica a RSSSF",
+"classificação: campeão e vice pela final, os eliminados do playoff pela posição na primeira fase, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+],
+"conf": {
+"ogol": [
+135,
+0
+],
+"Wikipédia": [
+125,
+7
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (12 clubes) e playoff dos 4 primeiros em escada (1ª rodada 3º x 4º, semifinal com o 2º, final com o 1º)"
+},
+{
+"temporada": "2018",
+"difs": [
+"2018-03-04 Angkor Tiger 0-1 Royal Cambodian Armed Forces (mando trocado no ogol: Royal Cambodian Armed Forces 1-0 Angkor Tiger)",
+"2018-03-04 Nagaworld 0-0 Preah Khan Reach Svay Rieng (ogol 0-1)"
+],
+"obs": [
+"o ogol dá Nagaworld 0-1 Preah Khan Reach Svay Rieng (4/3); a RSSSF e a matriz da Wikipédia, 0-0",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+],
+"conf": {
+"ogol": [
+130,
+1
+],
+"ogol (mando trocado)": [
+1,
+0
+],
+"Wikipédia": [
+132,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2019",
+"difs": [],
+"obs": [
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+],
+"conf": {
+"ogol": [
+182,
+0
+],
+"Wikipédia": [
+154,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2020",
+"difs": [
+"2020-03-15 Phnom Penh Crown 1-0 Angkor Tiger (mando trocado no ogol: Angkor Tiger 0-1 Phnom Penh Crown)"
+],
+"obs": [
+"o National Defense Ministry voltou ao nome Royal Cambodian Armed Forces; Boeung Ket e Preah Khan Reach Svay Rieng empatados em 41 pontos no grupo do título, decidido pelo confronto direto",
+"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 13º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
+],
+"conf": {
+"ogol": [
+113,
+0
+],
+"ogol (mando trocado)": [
+1,
+0
+],
+"tabela da Wikipédia": [
+13,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (13 clubes), segunda fase em dois grupos (título, 6 clubes; rebaixamento, 7) com os pontos da primeira"
+},
+{
+"temporada": "2021",
+"difs": [],
+"obs": [
+"classificação: o grupo do título (1º ao 8º) e o do rebaixamento (9º ao 13º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
+],
+"conf": {
+"ogol": [
+106,
+0
+],
+"tabela da Wikipédia": [
+13,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (13 clubes), segunda fase em dois grupos (título, 8 clubes; rebaixamento, 5) com os pontos da primeira"
+},
+{
+"temporada": "2022",
+"difs": [
+"2022-10-29 Phnom Penh Crown 4-3 Visakha (ogol 4-2)"
+],
+"obs": [
+"fase regular em três turnos (8 clubes, 21 rodadas) e o Top-4 em turno único, com os pontos acumulados; Phnom Penh Crown e Visakha empatados em 52 pontos, decidido pelo confronto direto (RSSSF, entre colchetes)",
+"o ogol dá Phnom Penh Crown 4-2 Visakha no Top-4 (29/10); a RSSSF e a matriz do Top-4 na Wikipédia, 4-3",
+"classificação: o grupo do título (1º ao 4º), pela tabela final da RSSSF (soma a fase regular e o Top-4), e o resto pela fase regular"
+],
+"conf": {
+"ogol": [
+95,
+1
+],
+"tabela da Wikipédia": [
+8,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (8 clubes), segunda fase com os 4 primeiros (Top-4) e os pontos da primeira"
+},
+{
+"temporada": "2023/24",
+"difs": [
+"2024-04-21 Royal Cambodian Armed Forces 3-2 ISI Dangkor Senchey (ogol 2-2)"
+],
+"obs": [
+"fase regular em três turnos (10 clubes, 27 rodadas) e o Top-4 em turno único, com os pontos acumulados",
+"o ogol dá Royal Cambodian Armed Forces 2-2 ISI Dangkor Senchey (21/4); a RSSSF dá 3-2, que fecha a tabela final dela",
+"classificação: o grupo do título (1º ao 4º), pela tabela final da RSSSF (soma a fase regular e o Top-4), e o resto pela fase regular"
+],
+"conf": {
+"ogol": [
+139,
+1
+],
+"tabela da Wikipédia": [
+10,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (10 clubes), segunda fase com os 4 primeiros (Top-4) e os pontos da primeira"
+},
+{
+"temporada": "2024/25",
+"difs": [],
+"obs": [
+"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 11º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
+],
+"conf": {
+"ogol": [
+151,
+0
+],
+"tabela da Wikipédia": [
+11,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (11 clubes), segunda fase em dois grupos (título, 6 clubes; rebaixamento, 5) com os pontos da primeira"
+},
+{
+"temporada": "2025/26",
+"difs": [],
+"obs": [
+"o Ministry of Interior FA passou a se chamar MOI Kompong Dewa (nova direção; a sede em Sihanoukville)",
+"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 11º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
+],
+"conf": {
+"ogol": [
+159,
+0
+],
+"tabela da Wikipédia": [
+11,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em pontos corridos (11 clubes), segunda fase em dois grupos (título, 6 clubes; rebaixamento, 5) com os pontos da primeira"
+}
+]

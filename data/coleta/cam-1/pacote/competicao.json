@@ -1,0 +1,16 @@
+{
+ "slug": "cam-1",
+ "nome": "Campeonato Cambojano",
+ "nome_curto": "Cambojano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CAM",
+ "pais_nome": "Camboja",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Cambojano",
+ "menu_painel": "Camboja · 1ª divisão",
+ "do_painel": "do Campeonato Cambojano",
+ "o_painel": "o Campeonato Cambojano",
+ "observacao": "campeonato nacional desde 1982 (de 1982 a 2002 só o campeão é conhecido; C-League e, desde 2022, Cambodian Premier League); 1965, os anos sem liga (2001, 2003 e 2004) e as copas não entram"
+}
