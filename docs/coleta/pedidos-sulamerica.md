@@ -2534,3 +2534,29 @@ ven-1.
    "Mariscal Sucre" (2016) como o de Cobija e "Stormers" como o de Sucre.
 8. **Próxima competição:** a definir com o Guilherme: o 4º nível e abaixo (fase 4, letra a) ou a letra b (supercopas e
    copas da liga), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — arg-copa-liga — 23/12/2026
+
+1. **O que foi feito:** copa da liga argentina (`arg-copa-liga`), fase 4 do plano, letra b (escopo A, ok do Guilherme
+   em 23/12): as copas da liga da 1ª divisão, 7 edições: a Copa de la Superliga 2019 (Tigre) e 2020 (abandonada na 1ª
+   rodada pela pandemia, sem campeão) e a Copa de la Liga Profesional 2020 "Diego Armando Maradona" (Boca Juniors), 2021
+   (Colón), 2022 (Boca Juniors), 2023 (Rosario Central) e 2024 (Estudiantes). 980 jogos, todos da RSSSF (a seção da copa
+   nas páginas do ano da arg-1). Nenhum clube novo (são os da arg-1).
+2. **Commit:** o deste recado (`Coleta copa da liga argentina (arg-copa-liga): 7 edições, 980 jogos`).
+3. **Teste de carga:** OK nos dois testes (0 clubes novos).
+4. **Pedidos ao banco/painel (agente 1):** carregar `arg-copa-liga` (`tipo` copa, `nivel` vazio, como a `arg-copa`).
+   Nenhum outro pacote mudou.
+5. **Decisões:** escopo A da letra b (só as competições modernas agora: depois desta, a `arg-supercopa`; as copas
+   antigas da AFA ficam para depois, como competições à parte). A edição de 2020 da Superliga entra sem campeão (os jogos
+   foram oficiais). Em 2020 entram as três partes da Copa Maradona (classificação em seis zonas, fase do campeão e fase de
+   complementação, cada uma com a sua final); a decisão da vaga na Sul-Americana (Banfield x Vélez Sarsfield, março de
+   2021) fica de fora. De 2021 a 2024 o grupo de cada jogo sai das tabelas da página; o interzonal de cada rodada fica sem
+   grupo. Importador: o comum das copas (`copa_rsssf.py`), só com a configuração em `coleta/arg-copa-liga/importar.py`.
+6. **O que não deu (limite de fonte):** sem autores de gol (a seção da copa na RSSSF não os traz) e sem cartões.
+   Conferência: todas as tabelas publicadas (2020 Superliga, 2020, 2021, 2022, 2023 e 2024) fecham com os jogos; 2019 não
+   tem tabela (mata-mata). O importador das copas não confere as tabelas: a conferência foi feita à parte, e as de 2023
+   (com colunas de desempate) não entram no `tabelas_publicadas.csv`.
+7. **Onde a revisão deve olhar primeiro:** a ordem das fases de 2020 (a fase de complementação e a final dela ficam abaixo
+   do mata-mata do título na classificação); os jogos interzonais de 2021-2024 sem grupo.
+8. **Próxima competição:** `arg-supercopa` (Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional e Copa
+   Campeonato 2013/14); escopo antes.
