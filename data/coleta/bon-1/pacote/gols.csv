@@ -1,0 +1,380 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2003-04-0055,Real Rincon,Ricky Jansen,54,,normal,RSSSF
+2004-05-0019,Juventus (Bonaire),Obi Winklaar,,,normal,RSSSF
+2006-07-0076,Vespo,Shahairo Oleana,15,,normal,RSSSF
+2007-08-0002,Juventus (Bonaire),Giovani Makaai,38,,normal,RSSSF
+2007-08-0002,Estrellas,Kerrel Alberto,83,,normal,RSSSF
+2007-08-0002,Estrellas,Kerrel Alberto,89,,normal,RSSSF
+2007-08-0002,Estrellas,Kerrel Alberto,90,,normal,RSSSF
+2007-08-0002,Estrellas,Alexson Craane,87,,normal,RSSSF
+2007-08-0003,Atlétiko Tera Corá,Verney Agostien,51,,penalti,RSSSF
+2007-08-0003,Atlétiko Tera Corá,Nielsen Christiaan,60,,normal,RSSSF
+2007-08-0006,Estrellas,Kerrel Alberto,,,normal,RSSSF
+2007-08-0006,Estrellas,Alexson Craane,,,normal,RSSSF
+2007-08-0006,Atlétiko Tera Corá,Rishinel Domacassé,,,normal,RSSSF
+2007-08-0019,Uruguay (Bonaire),Jason Kraal,60,,normal,RSSSF
+2007-08-0021,Vitesse (Bonaire),Dederick Coffie,10,,normal,RSSSF
+2007-08-0021,Arriba Perú,Miguel Valenzuela,27,,normal,RSSSF
+2007-08-0021,Arriba Perú,Gian Carlo Cueva,39,,normal,RSSSF
+2007-08-0023,Arriba Perú,Gian Carlo Cueva,71,,normal,RSSSF
+2007-08-0023,Estrellas,Kerrel Alberto,10,,normal,RSSSF
+2007-08-0023,Estrellas,Alexson Craane,35,,normal,RSSSF
+2007-08-0023,Estrellas,Kurendy Alberto,61,,normal,RSSSF
+2007-08-0023,Estrellas,Jair Francees,86,,normal,RSSSF
+2007-08-0024,Atlétiko Tera Corá,Angelo St. Jago,57,,normal,RSSSF
+2007-08-0024,Atlétiko Tera Corá,Verney Agostien,64,,normal,RSSSF
+2007-08-0024,Atlétiko Tera Corá,Pedro Rodriguez,86,,normal,RSSSF
+2007-08-0024,Uruguay (Bonaire),Asharif Saragoza,71,,penalti,RSSSF
+2007-08-0025,Juventus (Bonaire),Leonard Coffie,14,,normal,RSSSF
+2007-08-0025,Juventus (Bonaire),Leonard Coffie,57,,normal,RSSSF
+2007-08-0025,Juventus (Bonaire),Ricky Janzen,41,,normal,RSSSF
+2007-08-0025,Juventus (Bonaire),Rilove Janga,90,,normal,RSSSF
+2007-08-0026,Vitesse (Bonaire),Ovaris Wanga,,,normal,RSSSF
+2007-08-0026,Vitesse (Bonaire),Cassius Coffie,,,normal,RSSSF
+2007-08-0026,Vitesse (Bonaire),Kenneth Tjin-A-Soe,,,normal,RSSSF
+2007-08-0026,Atlétiko Flamingo,Roberto Winklaar,,,normal,RSSSF
+2007-08-0027,Atlétiko Tera Corá,Verny Agostien,11,,normal,RSSSF
+2007-08-0027,Atlétiko Tera Corá,Verny Agostien,25,,normal,RSSSF
+2007-08-0027,Atlétiko Tera Corá,Verny Agostien,53,,normal,RSSSF
+2007-08-0027,Atlétiko Tera Corá,Pedro Rodriguez,32,,normal,RSSSF
+2007-08-0027,Atlétiko Tera Corá,Pedro Rodriguez,36,,normal,RSSSF
+2007-08-0027,Arriba Perú,Jonathan Crispin,38,,penalti,RSSSF
+2007-08-0028,Real Rincon,Lacey Pauletta,5,,normal,RSSSF
+2007-08-0028,Real Rincon,Ilfred Piar,17,,normal,RSSSF
+2007-08-0028,Real Rincon,Ilfred Piar,53,,normal,RSSSF
+2007-08-0028,Real Rincon,Ilfred Piar,54,,normal,RSSSF
+2007-08-0028,Real Rincon,Johan Zuñinga,62,,normal,RSSSF
+2007-08-0028,Vespo,Adel Beaumont,34,,normal,RSSSF
+2007-08-0028,Vespo,Adel Beaumont,78,,normal,RSSSF
+2007-08-0028,Vespo,Giovani Priest,80,,normal,RSSSF
+2007-08-0029,Estrellas,Kerrel Alberto,50,,normal,RSSSF
+2007-08-0030,Juventus (Bonaire),Jurendy Barzey,32,,normal,RSSSF
+2007-08-0030,Juventus (Bonaire),Lloyd Thielman,56,,normal,RSSSF
+2007-08-0030,Juventus (Bonaire),Ricky Janzen,68,,normal,RSSSF
+2007-08-0030,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2007-08-0030,Juventus (Bonaire),Steven Mercera,81,,normal,RSSSF
+2007-08-0030,Juventus (Bonaire),Tiko Emerenciana,,,normal,RSSSF
+2007-08-0031,Uruguay (Bonaire),Gildrick Molina,,,normal,RSSSF
+2007-08-0031,Uruguay (Bonaire),Gildrick Molina,68,,normal,RSSSF
+2007-08-0031,Uruguay (Bonaire),Rashid Pauletta,57,,normal,RSSSF
+2007-08-0031,Uruguay (Bonaire),Juliano Clarenda,67,,normal,RSSSF
+2007-08-0031,Vitesse (Bonaire),Genaro Cicilia,89,,penalti,RSSSF
+2007-08-0033,Atlétiko Tera Corá,Verny Agostien,22,,normal,RSSSF
+2007-08-0033,Atlétiko Tera Corá,Nielsen Christiaan,79,,normal,RSSSF
+2007-08-0033,Atlétiko Flamingo,Obi Winklaar,45,,penalti,RSSSF
+2007-08-0033,Atlétiko Flamingo,Enzo Finies,,,normal,RSSSF
+2007-08-0034,Uruguay (Bonaire),Asharif Saragoza,47,,normal,RSSSF
+2007-08-0035,Vitesse (Bonaire),Luthgairo Merenciana,14,,normal,RSSSF
+2007-08-0035,Vespo,Danielo Trenidad,3,,normal,RSSSF
+2007-08-0035,Vespo,Jason Pourier,56,,normal,RSSSF
+2007-08-0036,Juventus (Bonaire),Eldrit Alberto,,,normal,RSSSF
+2007-08-0036,Juventus (Bonaire),Jurendy Barzey,,,normal,RSSSF
+2007-08-0036,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2007-08-0037,Estrellas,Roger Boekhoudt,,,normal,RSSSF
+2007-08-0037,Estrellas,Roger Boekhoudt,84,,normal,RSSSF
+2007-08-0037,Estrellas,Alexson Craane,46,,normal,RSSSF
+2007-08-0037,Estrellas,Alexson Craane,59,,normal,RSSSF
+2007-08-0037,Estrellas,Jair Francees,78,,normal,RSSSF
+2007-08-0037,Estrellas,Gabriel Alberto,82,,normal,RSSSF
+2007-08-0037,Vitesse (Bonaire),Cassius Coffie,3,,normal,RSSSF
+2007-08-0037,Vitesse (Bonaire),Genaro Cicilia,74,,penalti,RSSSF
+2007-08-0038,Real Rincon,Decho Piar,66,,normal,RSSSF
+2007-08-0038,Real Rincon,Ilfred Piar,,,normal,RSSSF
+2007-08-0039,Atlétiko Tera Corá,Verny Agostien,58,,normal,RSSSF
+2007-08-0039,Atlétiko Tera Corá,Nielsen Christiaan,82,,normal,RSSSF
+2007-08-0039,Vespo,Steven Mercera,18,,normal,RSSSF
+2007-08-0041,Uruguay (Bonaire),Edsel Martha,27,,normal,RSSSF
+2007-08-0041,Uruguay (Bonaire),Gildrick Molina,51,,normal,RSSSF
+2007-08-0041,Uruguay (Bonaire),Ringo Saragoza,66,,normal,RSSSF
+2007-08-0041,Uruguay (Bonaire),Ringo Saragoza,80,,normal,RSSSF
+2007-08-0041,Atlétiko Tera Corá,Roque Domacassé,18,,normal,RSSSF
+2007-08-0041,Atlétiko Tera Corá,Verny Agostien,76,,normal,RSSSF
+2007-08-0041,Atlétiko Tera Corá,Verny Agostien,82,,normal,RSSSF
+2007-08-0042,Real Rincon,Bertje Winklaar,6,,normal,RSSSF
+2007-08-0042,Real Rincon,Decho Piar,38,,normal,RSSSF
+2007-08-0042,Real Rincon,Decho Piar,63,,normal,RSSSF
+2007-08-0042,Real Rincon,Jezus Trincon,78,,normal,RSSSF
+2007-08-0043,Vespo,Genaro Anthony,68,,normal,RSSSF
+2007-08-0047,Atlétiko Flamingo,Jair Mercera,8,,normal,RSSSF
+2007-08-0047,Atlétiko Tera Corá,Pedro Rodriguez,72,,normal,RSSSF
+2007-08-0048,Uruguay (Bonaire),Jorge Bernabela,32,,normal,RSSSF
+2007-08-0048,Uruguay (Bonaire),Ringo Saragoza,76,,normal,RSSSF
+2007-08-0049,Vespo,Jimmy Pourier,84,,normal,RSSSF
+2007-08-0051,Real Rincon,Deebro Trinidad,14,,penalti,RSSSF
+2007-08-0051,Real Rincon,Ilfred Piar,23,,normal,RSSSF
+2007-08-0051,Real Rincon,Ilfred Piar,25,,normal,RSSSF
+2007-08-0051,Real Rincon,Decho Piar,85,,normal,RSSSF
+2007-08-0052,Vitesse (Bonaire),Genaro Cicilia,41,,penalti,RSSSF
+2007-08-0052,Atlétiko Tera Corá,Nielsen Christiaan,53,,normal,RSSSF
+2007-08-0055,Real Rincon,Deebro Trinidad,,,normal,RSSSF
+2007-08-0055,Real Rincon,Raymiro Coffie,88,,normal,RSSSF
+2007-08-0057,Arriba Perú,Miguel Valenzuela,41,,normal,RSSSF
+2007-08-0057,Arriba Perú,Miguel Valenzuela,90,,normal,RSSSF
+2007-08-0057,Vitesse (Bonaire),Chal Braafhart,60,,normal,RSSSF
+2007-08-0058,Vespo,Giovani Priest,88,,normal,RSSSF
+2007-08-0058,Real Rincon,Decho Piar,68,,normal,RSSSF
+2007-08-0058,Real Rincon,Philberon Albertus,76,,normal,RSSSF
+2007-08-0058,Real Rincon,Lacey Pauletta,82,,normal,RSSSF
+2007-08-0059,Atlétiko Flamingo,Gilbert Seraus,89,,normal,RSSSF
+2007-08-0059,Uruguay (Bonaire),Reki Silberie,48,,normal,RSSSF
+2007-08-0059,Uruguay (Bonaire),Wolter Valverde,81,,normal,RSSSF
+2007-08-0060,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2007-08-0060,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2007-08-0061,Uruguay (Bonaire),Edshel Martha,66,,normal,RSSSF
+2007-08-0061,Estrellas,Bryan Virginia,68,,penalti,RSSSF
+2007-08-0063,Real Rincon,Ilfred Piar,37,,normal,RSSSF
+2007-08-0063,Real Rincon,Ilfred Piar,43,,normal,RSSSF
+2007-08-0063,Real Rincon,Ilfred Piar,90,,normal,RSSSF
+2007-08-0063,Atlétiko Flamingo,Raymison Makaai,73,,normal,RSSSF
+2007-08-0064,Vitesse (Bonaire),Chal Braafhart,28,,normal,RSSSF
+2007-08-0064,Juventus (Bonaire),Giovanni Makaai,7,,normal,RSSSF
+2007-08-0064,Juventus (Bonaire),Leonard Coffie,86,,normal,RSSSF
+2007-08-0074,Juventus (Bonaire),Lloyd,,,penalti,RSSSF
+2007-08-0074,Juventus (Bonaire),Suehendley Barzey,,,normal,RSSSF
+2007-08-0074,Juventus (Bonaire),Suehendley Barzey,,,normal,RSSSF
+2007-08-0074,Estrellas,Brian Virginie,,,penalti,RSSSF
+2007-08-0074,Estrellas,Brian Virginie,,,penalti,RSSSF
+2007-08-0075,Real Rincon,Pedro Luis Janzen,,,normal,RSSSF
+2007-08-0075,Real Rincon,Lacey Pauletta,,,normal,RSSSF
+2007-08-0075,Real Rincon,Andre Piar,,,normal,RSSSF
+2007-08-0076,Juventus (Bonaire),Rilove Janga,4,,normal,RSSSF
+2007-08-0076,Juventus (Bonaire),Suehendley Barzey,18,,normal,RSSSF
+2007-08-0076,Juventus (Bonaire),Leonard Coffie,44,,normal,RSSSF
+2007-08-0076,Juventus (Bonaire),Leonard Coffie,80,,normal,RSSSF
+2007-08-0076,Juventus (Bonaire),Ricky Janzen,75,,normal,RSSSF
+2007-08-0076,Juventus (Bonaire),Tiko Emerenciana,88,,normal,RSSSF
+2007-08-0076,Uruguay (Bonaire),Ringo Saragoza,82,,normal,RSSSF
+2007-08-0077,Juventus (Bonaire),Carlos Pikerie,4,,normal,RSSSF
+2007-08-0077,Juventus (Bonaire),Suehendley Barzey,89,,normal,RSSSF
+2007-08-0079,Juventus (Bonaire),Suehendley Barzey,22,,normal,RSSSF
+2007-08-0079,Juventus (Bonaire),Leonard Coffie,90,,normal,RSSSF
+2007-08-0079,Real Rincon,Jonathan Pourier,55,,normal,RSSSF
+2009-0003,Juventus (Bonaire),Geno Cicilia,62,,normal,RSSSF
+2009-0003,Juventus (Bonaire),Rilove Janga,69,,normal,RSSSF
+2009-0003,Uruguay (Bonaire),Gerbert Louisa,78,,penalti,RSSSF
+2009-0006,Atlétiko Flamingo,Kerrel Alberto,60,,normal,RSSSF
+2009-0006,Juventus (Bonaire),Suendly Barzey,81,,normal,RSSSF
+2009-0007,Real Rincon,Ilfred Piar,42,,normal,RSSSF
+2009-0007,Real Rincon,Ilfred Piar,56,,normal,RSSSF
+2009-0008,Uruguay (Bonaire),Alexson Craane,,,penalti,RSSSF
+2009-0008,Estrellas,Adri Serberie,,,normal,RSSSF
+2009-0008,Estrellas,Shurendy Alberto,,,normal,RSSSF
+2009-0009,Vespo,Bèrtje Winklaar,45,,normal,RSSSF
+2009-0009,Vespo,Adel Beaumont,71,,normal,RSSSF
+2009-0010,Atlétiko Tera Corá,Julius Christiaan,2,,normal,RSSSF
+2009-0010,Atlétiko Tera Corá,Obi Winklaar,45,,normal,RSSSF
+2009-0010,Atlétiko Tera Corá,Obi Winklaar,72,,normal,RSSSF
+2009-0010,Arriba Perú,Jean-Carlo Cueva,41,,normal,RSSSF
+2009-0010,Arriba Perú,Miguel Sosa,71,,normal,RSSSF
+2009-0010,Arriba Perú,José Luis Rodríguez,90,,normal,RSSSF
+2009-0011,Juventus (Bonaire),Shuendley Barzey,8,,normal,RSSSF
+2009-0011,Juventus (Bonaire),Rilove Janga,42,,normal,RSSSF
+2009-0011,Juventus (Bonaire),Leonard Coffie,78,,normal,RSSSF
+2009-0011,Estrellas,Gabriël Alberto,62,,normal,RSSSF
+2009-0011,Estrellas,Gabriël Alberto,85,,normal,RSSSF
+2009-0011,Estrellas,Wilson Alvorado,72,,normal,RSSSF
+2009-0012,Real Rincon,Ilfred Piar,47,,normal,RSSSF
+2009-0012,Atlétiko Flamingo,Silvio Villela,57,,normal,RSSSF
+2009-0013,Uruguay (Bonaire),Alexson Craane,29,,normal,RSSSF
+2009-0013,Uruguay (Bonaire),Alexson Craane,40,,normal,RSSSF
+2009-0013,Vitesse (Bonaire),Edgar Perez,52,,normal,RSSSF
+2009-0017,Estrellas,Jovani Melaan,,,normal,RSSSF
+2009-0017,Vespo,Jason Pourier,,,normal,RSSSF
+2009-0017,Vespo,Jason Pourier,49,,normal,RSSSF
+2009-0018,Vitesse (Bonaire),Francis Statia,,,normal,RSSSF
+2009-0018,Vitesse (Bonaire),Bas Timmers,,,normal,RSSSF
+2009-0018,Arriba Perú,Luis Torres,,,normal,RSSSF
+2009-0018,Arriba Perú,Sandro Osorio,,,normal,RSSSF
+2009-0021,Real Rincon,Lacey Pauletta,,,normal,RSSSF
+2009-0021,Vespo,Adel Beaumont,23,,normal,RSSSF
+2009-0023,Atlétiko Tera Corá,Robert Winklaar,58,,normal,RSSSF
+2009-0023,Atlétiko Tera Corá,Kumar Piar,84,,normal,RSSSF
+2009-0024,Juventus (Bonaire),Sigmar Celestin,,,normal,RSSSF
+2009-0024,Juventus (Bonaire),Sigmar Celestin,,,normal,RSSSF
+2009-0024,Juventus (Bonaire),Sigmar Celestin,,,normal,RSSSF
+2009-0024,Juventus (Bonaire),Leonard Coffie,,,normal,RSSSF
+2009-0026,Real Rincon,Robert Frans,9,,normal,RSSSF
+2009-0026,Real Rincon,Verney Agostein,20,,normal,RSSSF
+2009-0026,Real Rincon,Ilfred Piar,26,,normal,RSSSF
+2009-0026,Real Rincon,Lacey Pauletta,43,,normal,RSSSF
+2009-0026,Real Rincon,Decho Piar,81,,normal,RSSSF
+2009-0026,Estrellas,Gabriël Alberto,17,,normal,RSSSF
+2009-0027,Atlétiko Flamingo,Steven Mercera,23,,penalti,RSSSF
+2009-0027,Atlétiko Flamingo,Steven Mercera,50,,normal,RSSSF
+2009-0027,Atlétiko Flamingo,Rulianne Martijn,60,,normal,RSSSF
+2009-0027,Atlétiko Flamingo,Leonard Janga,,,normal,RSSSF
+2009-0027,Vitesse (Bonaire),Francis Statia,,,normal,RSSSF
+2009-0028,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0028,Vespo,Gachi Beaumont,40,,normal,RSSSF
+2009-0029,Atlétiko Flamingo,Steven Mercera,12,,normal,RSSSF
+2009-0029,Atlétiko Flamingo,Chofi Janga,81,,penalti,RSSSF
+2009-0029,Estrellas,Gabriël Alberto,76,,normal,RSSSF
+2009-0030,Vespo,Juelsten Koeks,,,normal,RSSSF
+2009-0030,Vespo,Jimmy Pourier,,,normal,RSSSF
+2009-0030,Vespo,Jimmy Pourier,,,normal,RSSSF
+2009-0030,Uruguay (Bonaire),Alexson Craane,,,penalti,RSSSF
+2009-0031,Real Rincon,Verney Agostien,,,normal,RSSSF
+2009-0031,Real Rincon,Terrence Frans,,,normal,RSSSF
+2009-0032,Juventus (Bonaire),Debro Trinidad,,,normal,RSSSF
+2009-0032,Juventus (Bonaire),Debro Trinidad,,,normal,RSSSF
+2009-0032,Juventus (Bonaire),Sigmar Celestin,,,normal,RSSSF
+2009-0032,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0033,Atlétiko Tera Corá,Kumar Piar,4,,normal,RSSSF
+2009-0033,Atlétiko Tera Corá,Shairo Emerenciana,84,,normal,RSSSF
+2009-0035,Vespo,Adel Beaumont,70,,normal,RSSSF
+2009-0035,Vespo,Steven Piard,77,,normal,RSSSF
+2009-0035,Atlétiko Flamingo,Steven Mercera,26,,normal,RSSSF
+2009-0035,Atlétiko Flamingo,Rulianne Martijn,55,,normal,RSSSF
+2009-0037,Real Rincon,Andre Piar,25,,normal,RSSSF
+2009-0037,Real Rincon,Verney Agostien,42,,normal,RSSSF
+2009-0037,Real Rincon,Ilfred Piar,90,,normal,RSSSF
+2009-0037,Juventus (Bonaire),Ricky Janzen,68,,penalti,RSSSF
+2009-0041,Real Rincon,Lacey Pauletta,53,,normal,RSSSF
+2009-0042,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0042,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0042,Juventus (Bonaire),Ricky Janzen,,,normal,RSSSF
+2009-0042,Juventus (Bonaire),Leo Coffie,,,normal,RSSSF
+2009-0042,Juventus (Bonaire),Sigmar Celestin,,,normal,RSSSF
+2009-0044,Vespo,Leroy Anthony,11,,normal,RSSSF
+2009-0044,Vespo,Steven Piard,71,,normal,RSSSF
+2009-0044,Vespo,Gachi Beaumont,74,,normal,RSSSF
+2009-0044,Vitesse (Bonaire),Francis Statie,15,,normal,RSSSF
+2009-0044,Vitesse (Bonaire),Francis Statie,64,,normal,RSSSF
+2009-0044,Vitesse (Bonaire),Bienvenido Coffie,89,,normal,RSSSF
+2009-0045,Estrellas,Gabriel Alberto,,,penalti,RSSSF
+2009-0045,Estrellas,Gabriel Alberto,,,normal,RSSSF
+2009-0045,Estrellas,Wilson Alvarado,,,normal,RSSSF
+2009-0045,Uruguay (Bonaire),Gerbert Louisa,,,penalti,RSSSF
+2009-0046,Real Rincon,Ilfred Piar,60,,normal,RSSSF
+2009-0046,Real Rincon,Verney Agostien,84,,normal,RSSSF
+2009-0049,Vitesse (Bonaire),Dederick Coffie,86,,normal,RSSSF
+2009-0049,Estrellas,Bryan Virginie,50,,normal,RSSSF
+2009-0049,Estrellas,Giovani Melaan,58,,normal,RSSSF
+2009-0049,Estrellas,Giovani Melaan,75,,normal,RSSSF
+2009-0050,Uruguay (Bonaire),Edsel Martha,,,normal,RSSSF
+2009-0050,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0050,Juventus (Bonaire),Suendly Barzey,,,normal,RSSSF
+2009-0050,Juventus (Bonaire),Sigmar Celestin,,,normal,RSSSF
+2009-0053,Juventus (Bonaire),Shuendly Barzey,,,normal,RSSSF
+2009-0053,Juventus (Bonaire),Jurgen Rojer,,,normal,RSSSF
+2009-0053,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0054,Atlétiko Flamingo,Kerrel Alberto,,,normal,RSSSF
+2009-0054,Atlétiko Flamingo,Steven Mercera,,,penalti,RSSSF
+2009-0054,Atlétiko Flamingo,Steven Mercera,,,normal,RSSSF
+2009-0054,Atlétiko Flamingo,Steven Mercera,,,normal,RSSSF
+2009-0054,Atlétiko Flamingo,Lendy Leito,,,normal,RSSSF
+2009-0055,Real Rincon,Philberon Albertus,6,,normal,RSSSF
+2009-0057,Estrellas,Gabriël Alberto,40,,normal,RSSSF
+2009-0057,Estrellas,Gabriël Alberto,44,,normal,RSSSF
+2009-0057,Estrellas,Adimir Pelipa,80,,normal,RSSSF
+2009-0057,Arriba Perú,Elias Galves,29,,penalti,RSSSF
+2009-0058,Atlétiko Flamingo,Steven Mercera,69,,normal,RSSSF
+2009-0058,Vespo,Adel Beaumont,42,,normal,RSSSF
+2009-0058,Vespo,Javier Ortega,54,,normal,RSSSF
+2009-0059,Uruguay (Bonaire),Edsel Martha,,,penalti,RSSSF
+2009-0059,Real Rincon,Dechy Piar,,,normal,RSSSF
+2009-0059,Real Rincon,Lacey Pauletta,,,normal,RSSSF
+2009-0059,Real Rincon,Ilfred Piar,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Shuendley Barzey,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Shuendley Barzey,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Jurgen Rojer,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Jurgen Rojer,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Leonard Coffie,,,normal,RSSSF
+2009-0061,Juventus (Bonaire),Ròi Burleson,,,normal,RSSSF
+2009-0062,Vitesse (Bonaire),Dederick Koffie,16,,normal,RSSSF
+2009-0062,Real Rincon,Ilfred Piar,,,normal,RSSSF
+2009-0063,Vespo,Adel Beaumont,,,normal,RSSSF
+2009-0063,Vespo,Lalo Frans,,,normal,RSSSF
+2009-0065,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0065,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0065,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0065,Juventus (Bonaire),Shuendley Barzey,,,normal,RSSSF
+2009-0065,Juventus (Bonaire),Leonard Coffie,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Gabriël Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Wilson Alvarado,,,normal,RSSSF
+2009-0066,Estrellas,Wilson Alvarado,,,normal,RSSSF
+2009-0066,Estrellas,Wilson Alvarado,,,normal,RSSSF
+2009-0066,Estrellas,Giovani Melaan,,,normal,RSSSF
+2009-0066,Estrellas,Giovani Melaan,,,normal,RSSSF
+2009-0066,Estrellas,Nòki Melaan,,,normal,RSSSF
+2009-0066,Estrellas,Jurendy Alberto,,,normal,RSSSF
+2009-0066,Estrellas,Paolo Semeleer,,,normal,RSSSF
+2009-0072,Atlétiko Flamingo,Steven Mercera,,,normal,RSSSF
+2009-0072,Atlétiko Flamingo,Roger Watson,,,normal,RSSSF
+2009-0072,Atlétiko Flamingo,Jarzihno Trinidad,,,normal,RSSSF
+2009-0073,Atlétiko Flamingo,Rutsel Sint Jago,50,,penalti,RSSSF
+2009-0074,Juventus (Bonaire),Leonard Coffie,7,,normal,RSSSF
+2009-0074,Juventus (Bonaire),Rilove Janga,9,,normal,RSSSF
+2009-0074,Juventus (Bonaire),Suendley Barzey,18,,normal,RSSSF
+2009-0074,Vespo,Jason Pourier,,,normal,RSSSF
+2009-0075,Juventus (Bonaire),Rilove Janga,12,,normal,RSSSF
+2009-0075,Juventus (Bonaire),Ricky Janzen,,,penalti,RSSSF
+2009-0075,Juventus (Bonaire),Suendley Barzey,,,normal,RSSSF
+2009-0075,Real Rincon,Ilfred Piar,,,normal,RSSSF
+2009-0076,Vespo,Yeyo Trinidad,56,,normal,RSSSF
+2009-0076,Vespo,Yeyo Trinidad,89,,normal,RSSSF
+2009-0077,Real Rincon,Verney Agostien,90,,normal,RSSSF
+2009-0078,Juventus (Bonaire),Ricky Janzen,,,normal,RSSSF
+2009-0078,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0078,Juventus (Bonaire),Leonard Coffie,,,normal,RSSSF
+2009-0078,Atlétiko Flamingo,Rulianne Martijn,,,normal,RSSSF
+2009-0079,Real Rincon,Philberon Albertus,7,,normal,RSSSF
+2009-0079,Real Rincon,Lacey Pauletta,,,normal,RSSSF
+2009-0079,Real Rincon,Decho Piar,,,normal,RSSSF
+2009-0080,Atlétiko Flamingo,Steven Mercera,66,,normal,RSSSF
+2009-0080,Atlétiko Flamingo,Steven Mercera,80,,normal,RSSSF
+2009-0080,Atlétiko Flamingo,Gunther Seraus,70,,normal,RSSSF
+2009-0080,Atlétiko Flamingo,Jarzihno Trinidad,,,normal,RSSSF
+2009-0080,Juventus (Bonaire),Earon Rosario,,,contra,RSSSF
+2009-0080,Juventus (Bonaire),Hensley de Windt,,,contra,RSSSF
+2009-0081,Atlétiko Flamingo,Chofi Janga,12,,normal,RSSSF
+2009-0081,Vespo,Jason Pourier,3,,normal,RSSSF
+2009-0081,Vespo,Gachi Beaumont,23,,normal,RSSSF
+2009-0081,Vespo,Gachi Beaumont,46,,normal,RSSSF
+2009-0081,Vespo,Pedro-Luis Janzen,32,,normal,RSSSF
+2009-0082,Real Rincon,Raymiro Coffie,14,,normal,RSSSF
+2009-0082,Real Rincon,Verney Agostien,90,,normal,RSSSF
+2009-0082,Juventus (Bonaire),Ricky Janzen,30,,penalti,RSSSF
+2009-0082,Juventus (Bonaire),Rilove Janga,77,,normal,RSSSF
+2009-0083,Atlétiko Flamingo,Rulianne Martijn,44,,normal,RSSSF
+2009-0083,Real Rincon,Decho Piar,53,,normal,RSSSF
+2009-0083,Real Rincon,Decho Piar,64,,normal,RSSSF
+2009-0083,Real Rincon,Ilfred Piar,60,,normal,RSSSF
+2009-0085,Real Rincon,Jurick Cicilia,,,penalti,RSSSF
+2009-0085,Juventus (Bonaire),Rilove Janga,,,normal,RSSSF
+2009-0085,Juventus (Bonaire),Shuendly Barzey,,,normal,RSSSF
+2009-0086,Juventus (Bonaire),Leonard Coffie,,,normal,RSSSF
+2009-0086,Juventus (Bonaire),Ricky Janzen,,,normal,RSSSF
+2009-0086,Real Rincon,Jurick Cicilia,82,,normal,RSSSF
+2013-0085,Real Rincon,Igmar Gijsbertha,1,,normal,RSSSF
+2013-0085,Real Rincon,Robert Frans,49,,normal,RSSSF
+2013-0085,Juventus (Bonaire),Giandro Steba,29,,normal,RSSSF
+2013-0085,Juventus (Bonaire),Suehendley Barzey,76,,normal,RSSSF
+2013-0085,Juventus (Bonaire),Leonard Coffie,81,,normal,RSSSF
+2014-0086,Real Rincon,Robert Frans,30,,penalti,RSSSF
+2014-0086,Estrellas,Omar Semeleer,46,,normal,RSSSF
+2014-0087,Real Rincon,Tevin Francis,,,normal,RSSSF
+2014-0087,Real Rincon,Ilfred Piar,,,normal,RSSSF
+2016-17-0094,Real Rincon,Yurick Seinpaal,78,,normal,RSSSF
+2016-17-0094,Real Rincon,Robert Frans,90,1,normal,RSSSF
+2021-0053,Real Rincon,Fabio Hierck,39,,normal,RSSSF
+2021-0053,Real Rincon,Justin Michel,82,,normal,RSSSF
+2021-0053,Vespo,Christopher Isenia,90,,normal,RSSSF
+2022-0067,Real Rincon,Levi Renjaan,53,,normal,RSSSF
+2022-0067,Real Rincon,Ayrton Cicilia,81,,normal,RSSSF
+2022-0067,Atlétiko Flamingo,Rogyaer Anita,66,,normal,RSSSF
+2024-25-0077,Real Rincon,Jamrick Sintjago,2,,normal,RSSSF
+2024-25-0077,Real Rincon,Fabio Hierck,51,,normal,RSSSF
+2024-25-0077,Atlétiko Flamingo,Ashar Bernardus,61,,normal,RSSSF
+2024-25-0077,Atlétiko Flamingo,Yurick Seinpaal,87,,normal,RSSSF

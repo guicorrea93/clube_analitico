@@ -75,6 +75,9 @@ APELIDOS = {
               "Portsmouth Bombers FC": "Bombers", "Sagicor South East Utd": "South East FC", "Sam Martin": "Pointe Michel"},
     "tca-1": {"Gran Turk United": "Grand Turk United FC"},
     "bah-1": {"University of Bahamas": "University of the Bahamas FC"},
+    # 23/12/2026 (territórios): o "Entente Lucéenne" (2021/22) fica sem clube, nada o liga a um clube do pacote
+    "mtq-1": {"L´Assaut Saint-Pierre": "Assaut Saint-Pierre", "Monnérot": "UJ Monnérot", "Morne Esses": "AS Morne-des-Esses",
+              "Olympique du Marin": "Olympique Marin", "Trénelle": "CO Trénelle"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

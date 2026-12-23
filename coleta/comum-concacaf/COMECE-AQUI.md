@@ -70,14 +70,20 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `brb-1` Barbadiano | 67 (1937/38–2026, os 66 títulos da lista + 2020 abandonado) | 2.250 | 51 | 8f665af3 (22/12) | não |
 | `msr-1` Montserratense | 9 (1974–2016, os 8 títulos da lista + 1996/97 abandonado) | 3 | 7 | d7f51b4d (22/12) | não |
 | `blz-1` Belizenho | 55 (1991–2026 Apertura, liga nacional: os 53 títulos + 2011 e 2020 Clausura abandonados) | 2.908 | 63 | 52c66471 (22/12) | não |
-| `aru-1` Arubano | 89 (1930/31–2025/26, A.V.B.: os 87 títulos da lista, 1944 com campeão desconhecido, + 1933/34 e 2019/20 abandonados) | 2.481 | 49 | sem commit | não |
-| `dma-1` Dominiquense | 62 (1958–2026, liga nacional: os 59 títulos da lista + 1975, 2017/18 e 2021 abandonados) | 1.343 | 50 | sem commit | não |
-| `cay-1` Caimanês | 55 (1970/71–2025/26, liga nacional da CIFA: os 55 títulos da lista, com os playoffs como fases; 35 com parte dos jogos) | 3.074 | 75 | sem commit | não |
-| `tca-1` Turco-Caicense | 27 (1999–2025/26, os 27 títulos da lista; 2001 a Micro Soccer League e 2002 o torneio de verão) | 885 | 45 | sem commit | não |
-| `vir-1` Virginense Americano | 19 (1997/98–2025, título nacional: os 18 títulos da lista + 2019/20 abandonado) | 150 | 18 | sem commit | não |
-| `bah-1` Bahamense | 27 (1991/92–2025/26, títulos nacionais: a final nacional de 1991/92 a 2002/03 + BFA Senior League 2008/09–2025/26, com 2020 abandonado) | 916 | 29 | sem commit | não |
-| `vgb-1` Ilhas Virgens Britânicas | 16 (2009/10–2025/26, liga nacional: os 16 títulos da lista, com os 2 torneios de 9 por lado) | 1.034 | 18 | sem commit | não |
-| `aia-1` Anguilano | 27 (1997/98–2026, os 26 títulos da lista + 2019 abandonado) | 653 | 22 | sem commit | não |
+| `aru-1` Arubano | 89 (1930/31–2025/26, A.V.B.: os 87 títulos da lista, 1944 com campeão desconhecido, + 1933/34 e 2019/20 abandonados) | 2.481 | 49 | 970f7a5d (22/12) | não |
+| `dma-1` Dominiquense | 62 (1958–2026, liga nacional: os 59 títulos da lista + 1975, 2017/18 e 2021 abandonados) | 1.343 | 50 | 970f7a5d (22/12) | não |
+| `cay-1` Caimanês | 55 (1970/71–2025/26, liga nacional da CIFA: os 55 títulos da lista, com os playoffs como fases; 35 com parte dos jogos) | 3.074 | 75 | 970f7a5d (22/12) | não |
+| `tca-1` Turco-Caicense | 27 (1999–2025/26, os 27 títulos da lista; 2001 a Micro Soccer League e 2002 o torneio de verão) | 885 | 45 | 970f7a5d (22/12) | não |
+| `vir-1` Virginense Americano | 19 (1997/98–2025, título nacional: os 18 títulos da lista + 2019/20 abandonado) | 150 | 18 | 970f7a5d (22/12) | não |
+| `bah-1` Bahamense | 27 (1991/92–2025/26, títulos nacionais: a final nacional de 1991/92 a 2002/03 + BFA Senior League 2008/09–2025/26, com 2020 abandonado) | 916 | 29 | 970f7a5d (22/12) | não |
+| `vgb-1` Ilhas Virgens Britânicas | 16 (2009/10–2025/26, liga nacional: os 16 títulos da lista, com os 2 torneios de 9 por lado) | 1.034 | 18 | 970f7a5d (22/12) | não |
+| `aia-1` Anguilano | 27 (1997/98–2026, os 26 títulos da lista + 2019 abandonado) | 653 | 22 | 970f7a5d (22/12) | não |
+| `guf-1` Franco-Guianense | 63 (1962/63–2024/25, Ligue de Guyane: os 61 títulos da lista + 2020/21 e 2021/22 abandonados) | 3.113 | 46 | sem commit | não |
+| `glp-1` Guadalupense | 88 (1937–2025/26: os 86 títulos da lista + 1945/46 e 1958/59 com campeão desconhecido; 1996/97 a liga conjunta com a Martinica) | 4.012 | 58 | sem commit | não |
+| `mtq-1` Martinicano | 108 (1919–2025/26, a lista inteira: 105 títulos, 1934 anulado, 1983 e 1986/87 com campeão desconhecido; 1996/97 a liga das Antilhas, com 6 clubes de Guadalupe) | 4.454 | 65 | sem commit | não |
+| `sxm-1` Sint Maarten | 15 (1975/76–2025/26, os 14 títulos da lista + 2001 com campeão desconhecido) | 344 | 24 | sem commit | não |
+| `smn-1` Saint-Martin | 54 (1970–2024/25, os 52 títulos da lista + 1970 sem campeão conhecido + 2018/19 abandonado) | 308 | 22 | sem commit | não |
+| `bon-1` Bonairiano | 52 (1960/61–2024/25, B.V.B./F.F.B.: os 51 títulos da lista + 2019/20 abandonado) | 1.258 | 15 | sem commit | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -125,15 +131,15 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 25 | Barbados (174) | `brb-1` | no GitHub 8f665af3 (22/12) |
 | 26 | Montserrat (175) | `msr-1` | no GitHub d7f51b4d (22/12) |
 | 27 | Belize (181) | `blz-1` | no GitHub 52c66471 (22/12) |
-| 28 | Aruba (183) | `aru-1` | pronta, sem commit (22/12) |
-| 29 | Dominica (184) | `dma-1` | pronta, sem commit (22/12) |
-| 30 | Ilhas Cayman (201) | `cay-1` | pronta, sem commit (22/12) |
-| 31 | Turks e Caicos (204) | `tca-1` | pronta, sem commit (22/12) |
-| 32 | Ilhas Virgens Americanas (206) | `vir-1` | pronta, sem commit (22/12) |
-| 33 | Bahamas (208) | `bah-1` | pronta, sem commit (22/12) |
-| 34 | Ilhas Virgens Britânicas (209) | `vgb-1` | pronta, sem commit (22/12) |
-| 35 | Anguila (210) | `aia-1` | pronta, sem commit (22/12) |
-| 36-41 | Fora do ranking (filiadas à CONCACAF, não à FIFA): Guiana Francesa, Guadalupe, Martinica, Sint Maarten, Saint-Martin, Bonaire | `guf-1`, `glp-1`, `mtq-1`, `sxm-1`, `smn-1`, `bon-1` | no fim, se houver fonte |
+| 28 | Aruba (183) | `aru-1` | no GitHub 970f7a5d (22/12) |
+| 29 | Dominica (184) | `dma-1` | no GitHub 970f7a5d (22/12) |
+| 30 | Ilhas Cayman (201) | `cay-1` | no GitHub 970f7a5d (22/12) |
+| 31 | Turks e Caicos (204) | `tca-1` | no GitHub 970f7a5d (22/12) |
+| 32 | Ilhas Virgens Americanas (206) | `vir-1` | no GitHub 970f7a5d (22/12) |
+| 33 | Bahamas (208) | `bah-1` | no GitHub 970f7a5d (22/12) |
+| 34 | Ilhas Virgens Britânicas (209) | `vgb-1` | no GitHub 970f7a5d (22/12) |
+| 35 | Anguila (210) | `aia-1` | no GitHub 970f7a5d (22/12) |
+| 36-41 | Fora do ranking (filiadas à CONCACAF, não à FIFA): Guiana Francesa, Guadalupe, Martinica, Sint Maarten, Saint-Martin, Bonaire | `guf-1`, `glp-1`, `mtq-1`, `sxm-1`, `smn-1`, `bon-1` | prontos, sem commit (23/12) |
 
 Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco antes de criar.
 
@@ -191,15 +197,22 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    **Belize (`blz-1`):** pronta em 22/12 (escopo A aprovado nesse dia: a liga nacional de 1991 ao Apertura 2026, os 53 títulos
    da lista da RSSSF, e 2011 e 2020 Clausura abandonados; dois torneios por temporada de 2009 em diante, "AAAA Apertura" e
    "AAAA Clausura"), no GitHub 52c66471 (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Aruba (`aru-1`):** pronta em 22/12, sem commit. Escopo A aprovado nesse dia: os 87 títulos da lista da RSSSF, de 1930/31 a 2025/26 (1944 com o campeão desconhecido), mais 1933/34 e 2019/20, abandonados. De 1959 a 1984 a liga de Aruba está nas seções "Aruba" das páginas das Antilhas Holandesas, `nedantAA.html`. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Dominica (`dma-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 59 títulos da lista da RSSSF de 1958 a 2026, com 1985 dividido entre Kensborough United e Harlem Bombers, e 1975, 2017/18 e 2021 abandonados; a temporada leva o nome da página, "2001/02" é o "2002" da lista), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Ilhas Cayman (`cay-1`):** pronta em 22/12, sem commit. Escopo A aprovado nesse dia: a liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), os 55 títulos da lista da RSSSF, com os playoffs de campeonato como fases. 1987, 1988 e 2022 são de um ano só, como na lista; 1982/83 não teve liga. 35 edições têm só parte dos jogos (fonte de jornal até 2007/08). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Turks e Caicos (`tca-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 27 títulos da lista da RSSSF, de 1999 a 2025/26, cada um uma edição, com a Micro Soccer League de 2001 e o Men's Summer Tournament de 2002; de 2019/20 em diante Apertura, Clausura e a final da PPL como fases da temporada; 2020/21 não teve campeonato), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Ilhas Virgens Americanas (`vir-1`):** pronta em 22/12 (escopo A aprovado nesse dia: as 19 edições da seção "Overall championship" da lista da RSSSF, de 1997/98 a 2025, ou seja, os 18 títulos e a 2019/20 abandonada; só a fase nacional, isto é, o quadrangular final entre os 2 primeiros de Saint Croix e os 2 de Saint Thomas e, em 2018/19 e 2019/20, a Premier League com as duas ilhas; as ligas das ilhas ficam de fora), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Bahamas (`bah-1`):** pronta em 22/12. O escopo A foi aprovado nesse dia: os 26 títulos nacionais da lista da RSSSF, de 1991/92 a 2025/26, e 2020, abandonado sem campeão, num total de 27 edições. De 1991/92 a 2002/03 a edição é só a final entre os campeões de New Providence e de Grand Bahama; de 2008/09 em diante é a BFA Senior League. Sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Ilhas Virgens Britânicas (`vgb-1`):** pronta em 22/12 (escopo A aprovado nesse dia: a liga nacional de 2009/10 a 2025/26, os 16 títulos da seção "BVI Championship" da lista da RSSSF, com os torneios de 9 por lado de 2014/15 e 2015/16; 2018/19 não disputado; fora as ligas de Tortola e de Virgin Gorda), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Anguila (`aia-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 26 títulos da lista da RSSSF, 1997/98 a 2026, e 2019 abandonado sem campeão; 2021, abandonada pela covid-19, entra com o campeão declarado em fevereiro de 2022; em 2020 e 2022 a fase regular e o playoff, que decidiu o título), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **As 8 últimas do ranking (Aruba a Anguila) foram coletadas em paralelo em 22/12** (multiagente, pedido do Guilherme: etapa 1, um agente por liga levantou as fontes e propôs o escopo, e o Guilherme escolheu a opção A em todas; etapa 2, um agente por liga coletou só na pasta da liga; a integração dos arquivos comuns, o ogol e a varredura juntas ficaram com o agente principal). **Próximas: os 6 territórios fora do ranking (seção 3.1, 36-41), se houver fonte**, com o escopo antes.
+   **Aruba (`aru-1`):** pronta em 22/12, no GitHub 970f7a5d (22/12). Escopo A aprovado nesse dia: os 87 títulos da lista da RSSSF, de 1930/31 a 2025/26 (1944 com o campeão desconhecido), mais 1933/34 e 2019/20, abandonados. De 1959 a 1984 a liga de Aruba está nas seções "Aruba" das páginas das Antilhas Holandesas, `nedantAA.html`. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Dominica (`dma-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 59 títulos da lista da RSSSF de 1958 a 2026, com 1985 dividido entre Kensborough United e Harlem Bombers, e 1975, 2017/18 e 2021 abandonados; a temporada leva o nome da página, "2001/02" é o "2002" da lista), no GitHub 970f7a5d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Ilhas Cayman (`cay-1`):** pronta em 22/12, no GitHub 970f7a5d (22/12). Escopo A aprovado nesse dia: a liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), os 55 títulos da lista da RSSSF, com os playoffs de campeonato como fases. 1987, 1988 e 2022 são de um ano só, como na lista; 1982/83 não teve liga. 35 edições têm só parte dos jogos (fonte de jornal até 2007/08). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Turks e Caicos (`tca-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 27 títulos da lista da RSSSF, de 1999 a 2025/26, cada um uma edição, com a Micro Soccer League de 2001 e o Men's Summer Tournament de 2002; de 2019/20 em diante Apertura, Clausura e a final da PPL como fases da temporada; 2020/21 não teve campeonato), no GitHub 970f7a5d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Ilhas Virgens Americanas (`vir-1`):** pronta em 22/12 (escopo A aprovado nesse dia: as 19 edições da seção "Overall championship" da lista da RSSSF, de 1997/98 a 2025, ou seja, os 18 títulos e a 2019/20 abandonada; só a fase nacional, isto é, o quadrangular final entre os 2 primeiros de Saint Croix e os 2 de Saint Thomas e, em 2018/19 e 2019/20, a Premier League com as duas ilhas; as ligas das ilhas ficam de fora), no GitHub 970f7a5d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Bahamas (`bah-1`):** pronta em 22/12. O escopo A foi aprovado nesse dia: os 26 títulos nacionais da lista da RSSSF, de 1991/92 a 2025/26, e 2020, abandonado sem campeão, num total de 27 edições. De 1991/92 a 2002/03 a edição é só a final entre os campeões de New Providence e de Grand Bahama; de 2008/09 em diante é a BFA Senior League. No GitHub 970f7a5d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Ilhas Virgens Britânicas (`vgb-1`):** pronta em 22/12 (escopo A aprovado nesse dia: a liga nacional de 2009/10 a 2025/26, os 16 títulos da seção "BVI Championship" da lista da RSSSF, com os torneios de 9 por lado de 2014/15 e 2015/16; 2018/19 não disputado; fora as ligas de Tortola e de Virgin Gorda), no GitHub 970f7a5d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Anguila (`aia-1`):** pronta em 22/12 (escopo A aprovado nesse dia: os 26 títulos da lista da RSSSF, 1997/98 a 2026, e 2019 abandonado sem campeão; 2021, abandonada pela covid-19, entra com o campeão declarado em fevereiro de 2022; em 2020 e 2022 a fase regular e o playoff, que decidiu o título), no GitHub 970f7a5d (22/12). Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **As 8 últimas do ranking (Aruba a Anguila) foram coletadas em paralelo em 22/12** (multiagente, pedido do Guilherme: etapa 1, um agente por liga levantou as fontes e propôs o escopo, e o Guilherme escolheu a opção A em todas; etapa 2, um agente por liga coletou só na pasta da liga; a integração dos arquivos comuns, o ogol e a varredura juntas ficaram com o agente principal). 
+   **Guiana Francesa (`guf-1`):** pronta em 23/12 (escopo A aprovado nesse dia: a era da Ligue de Guyane, de 1962/63 a 2024/25, com os 61 títulos da lista da RSSSF e 2020/21 e 2021/22, abandonados sem campeão. 2019/20 entra com o campeão da tabela da parada, e 2024/25 com o da tabela de 16 rodadas. A pontuação é 4-2-1 de 1996/97 em diante, 3-2-1 em 1992/93 e desconhecida nos outros anos antigos), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Guadalupe (`glp-1`):** pronta em 23/12 (escopo A aprovado nesse dia: a lista inteira da RSSSF, de 1937 a 2025/26, com os 86 títulos e 1945/46 e 1958/59 com o campeão desconhecido; 1996/97 é a liga conjunta das Antilhas com a Martinica, com o Etoile, 3º, como campeão de Guadalupe e os 6 clubes da Martinica só como adversários; 2019/20 e 2020/21 abandonados com o título dado ao AS Gosier; pontuação 4-2-1, em `pontos_empate` e `pontos_derrota`; de 2009/10 em diante a liga está na seção de Guadalupe das páginas `frantAAAA.html`), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Martinica (`mtq-1`):** pronta em 23/12. O escopo A foi aprovado nesse dia: as 108 linhas da lista da RSSSF (`martinchamp.html`), de 1919 a 2025/26, com os 105 títulos, 1934 anulado e 1983 e 1986/87 com o campeão desconhecido. Entram as finais Ville x Commune de 1923 a 1945, os grupos com playoff dos anos 1940 e a Division d'Honneur/Régional 1, e 1996/97 é a liga das Antilhas, com 6 clubes de Guadalupe como adversários. As páginas são a `martinpre61.html` (1919 a 1977/78), as `martinAA.html`, a `martinguad97.html` e a seção de Martinica das `frantAAAA.html` (2009/10 em diante). Está sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Sint Maarten (`sxm-1`):** pronta em 23/12 (escopo A aprovado nesse dia: os 14 títulos da lista da RSSSF, de 1975/76 a 2025/26, com 2002 e 2005 marcados "(?)", mais a SMSF League de 2001, disputada, com o campeão desconhecido; os anos "not known" sem página e os "not played" ficam fora; em 2018/19 entram a fase regular e o playoff que deu o título; o Flamingo de 1975/76 é de Saint-Martin, país SMN), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Saint-Martin (`smn-1`):** pronta em 23/12 (escopo A aprovado nesse dia: os 52 títulos da lista da RSSSF, de 1970/71 a 2024/25, mais 1970, com o campeão desconhecido e as tabelas dos dois grupos, e 2018/19, abandonada sem campeão; 2017/18 e 2019/20 não foram disputadas; em 1999/00, 2014/15, 2015/16 e 2020/21 entram a fase regular e a fase final, que decidiu o título; de fora a liga de Saint-Barthélemy, a Division d'Excellence e as copas), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Bonaire (`bon-1`):** pronta em 23/12 (escopo A aprovado nesse dia: os 51 títulos oficiais da lista da RSSSF, de 1960/61 a 2024/25, e 2019/20, abandonado sem campeão; de 1967 a 2010 a liga está nas seções "Bonaire" das páginas das Antilhas Holandesas, `nedantAA.html`, aruba67 e aruba68, e de 2013 em diante na seção "Kampionato" das páginas `bonaireAAAA.html`; ficam de fora os três torneios de transição, a liga da FDF de 2008 e a 2025/26, suspensa), sem commit. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Os 6 territórios fora do ranking (Guiana Francesa a Bonaire) foram coletados em paralelo em 23/12** (multiagente, pedido do Guilherme, como as 8 últimas do ranking: etapa 1, um agente por território levantou as fontes e propôs o escopo, e o Guilherme escolheu a opção A em todos; etapa 2, um agente por território coletou e rodou a varredura só na pasta da liga; a integração dos arquivos comuns, os nomes entre as ligas, o ogol e a varredura juntas ficaram com o agente principal). **A CONCACAF está completa na 1ª divisão (41 ligas).** Próximo: perguntar ao Guilherme (fase 2, as copas nacionais, ou fase 3, as 2ªs divisões, pelo plano de coleta), com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -610,6 +623,120 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
   por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
   Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- **Guiana Francesa (23/12, opção A, escolhida pelo Guilherme):** a era da Ligue de Football de la Guyane, criada em 1962: a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18. Entram os 61 títulos da lista da RSSSF (`frguychamp.html`, sem o vice), de 1962/63 a 2024/25, e 2020/21 e 2021/22, abandonados sem campeão: 63 edições. A linha 1981/82, repetida na lista, conta uma vez. 2019/20 entra como título (Olympique de Cayenne, 1º da tabela da parada pela covid-19). Em 2024/25 as 10 últimas rodadas foram canceladas, e o campeão (US Sinnamary) é o 1º da tabela de 16 rodadas. Os dois excluídos (AJ Saint-Georges e USC Montsinery) ficam no fim. Em 1996/97 a página diz que a sua tabela final está errada: o Sinnamary, campeão pela lista, fica em 1º. Formatos: 2021/22 em dois grupos; 2022/23 em dois grupos e o playoff do título (AS Etoile Matoury 3-0 Geldar). Ficam de fora:
+  - os 5 títulos de antes da liga, todos do ASL Le Sport Guyanais (1936/37?, 1944/45?, 1946/47?, 1951/52 e 1957/58);
+  - as copas (Coupe de Guyane, Coupe de France zona Guiana, UNAF, Coupe des Savanes, Coupe Municipale de Cayenne);
+  - a 2ª divisão (Promotion d'Honneur / Régional 2, e a "Première Division" de 1972/73 e 1988/89, que era a 2ª) e a Régional 3;
+  - a repescagem com o clube da 2ª divisão;
+  - a 2025/26, que não está na RSSSF.
+
+  Pontuação: 4-2-1 (vitória, empate, derrota) de 1996/97 em diante, conferida nas tabelas. Em 1996/97 conferi pela conta dos jogos; em 2000/01 é presumida. Em 1992/93 é 3-2-1, pela conta da tabela. Nos anos antigos sem tabela completa fica vazia. O `edicoes.csv` leva `pontos_empate` e `pontos_derrota`, como o `tah-1`. Quatro jogos tiveram derrota dada aos dois clubes ("awarded loss to both", 2014/15 e 2022/23): entram como awd sem placar, e a conta da liga dá a derrota aos dois, como a tabela.
+
+  Identidades:
+  - CSC de Cayenne = AS Club Colonial = Club Colonial = CSCC (renomeado em 2006/07; não é o Club Colonial da Martinica);
+  - ASL Sport Guyanais = ASL Le Sport Guyanais = "ASI Sport Guyanais" = AS Sport Guyanais;
+  - ASC Le Geldar = Geldar = "Gildar"/"Gelder";
+  - SC Kouroucien = SC Kourou;
+  - AJ Saint-Georges (Cayenne) = St-Georges = ASJ Saint Georges;
+  - AS Jahouvey = ASJ Mana = "Mana" até 2004 (presumido em 1990/91 e 1992/93);
+  - AOJ Mana = "Mana" de 2005 em diante;
+  - US Saint-Élie = US/AS Saint-Elie;
+  - AJ Balata Abriba = "Abrida";
+  - Transit Macouria = "Transit".
+
+  Ficam à parte: o KC Kourou (1981/82), o Kourou FC, o AS Etoile Matoury, o ED Matoury, o AS Matoury, o AS Sinnamary (1985/86; sem fonte que o ligue ao US Sinnamary), o Mana SMA, o AC Macouria, o FC Montsinery (separado do USC Montsinery), o AS Oyapock (até 2011/12) e o FC Oyapock (2018/19 em diante). Homônimos com o país: Racing Club e Red Star (Guiana Francesa); Saint-Laurent (Guiana Francesa) também leva o país, por prevenção. O nome é "Franco-Guianense" porque "Guianense" já é a `guy-1`.
+- **Guadalupe (23/12, opção A, escolhida pelo Guilherme):** a lista inteira da RSSSF (`guadchamp.html`), de 1937 a 2025/26: os 86 títulos e 1945/46 e 1958/59 com o campeão desconhecido ("unknown"), 88 edições. 1938 não foi disputado e fica fora. Eras: 1937 a 1943, antes e logo depois da fusão das ligas de Grande-Terre (1931) e de Basse-Terre (1933) na Fédération Sportive de Guadeloupe (1939); 1939 foi uma final (Racing Club bt AS Redoutable) e 1941 foi o 1º campeonato da ilha inteira. 1944/45 e 1945/46 foram dois grupos e uma final. De 1946/47 em diante é liga única: Division d'Honneur e, de 2017/18 em diante, Régional 1, com grupos e playoff de 2020/21 a 2022/23.
+
+  1996/97 é a liga conjunta das Antilhas (`tablesm/martinguad97.html`, 6 clubes de cada território). O campeão de Guadalupe é o Etoile, o mais bem colocado de Guadalupe (3º; nota [*2]). A classificação são só os 6 de Guadalupe, na ordem da tabela conjunta; os 6 da Martinica entram só como adversários, com país MTQ e o nome da página. 2019/20 e 2020/21 foram abandonados com o título dado ao AS Gosier; a classificação é a tabela da parada (em 2020/21, a do playoff do título e depois a do rebaixamento).
+
+  Ficam fora os campeões alternativos da Coupe D.O.M. (nota [*1]: 1990, 1992 e 1996), a Ligue des Antilles, a Coupe de Guadeloupe, a Coupe de France (fase regional), as divisões de baixo e a 2ª divisão da liga conjunta de 1996/97.
+
+  Pontuação: 4-2-1 (vitória, empate, derrota) de 1987/88 em diante ("[4-2-1 point system]", conferida nas tabelas). Vai em `pontos_empate` e `pontos_derrota` do `edicoes.csv`, como na tah-1. 1953/54 é 3-2-1 e 1946/47 é 2-1-0, pela linha do campeão; nos anos só com o campeão a pontuação fica vazia. As posições que as páginas dão sem tabela entram com a posição da página (`TOPO` no `importar.py`): a página do Etoile (`guadetoile.html`) de 1966/67 a 1980/81, os anos 1940 e 1950 e as notas da lista.
+
+  Identidades:
+  - CS Moulien = CSM = CS Moule = Moule (outro clube que o AS Le Moule, o Dynamo e o AS Nénuphars);
+  - Juventus de Sainte-Anne = ASG Juventus (não é o Juventa nem o Intrépide);
+  - o Solidarité Scolaire e o Red Star mudaram de Pointe-à-Pitre para Baie-Mahault e ficam com a cidade de agora;
+  - SC Baie-Mahault = Sporting Club B/M (o mesmo clube nas tabelas e nos jogos de 2020/21 a 2022/23); USBM = US Baie-Mahault = US Baie-Mahaultienne;
+  - JS Capesterre (Marie-Galante) é outro clube que o CS Capesterrien (CSC);
+  - Amical Club (Grand-Bourg) é outro clube que o CA Marquisat (= Club Amical Marquisat = CAM);
+  - Olympic Marie-Galante e Olympic Morne-à-l'Eau são clubes diferentes;
+  - presumidos: US Rosienne = USR, US Gosier = AS Gosier, Siroco (Gosier) = Siroco e Arsenal (Grand-Bois) = Arsenal;
+  - separados por falta de fonte: o AJCS (Terre-de-Haut) do AJSS, e o Sporting de 1987/88 do SC Baie-Mahault.
+
+  Homônimos com o país: Racing Club, Red Star, Arsenal, Juventus, Zénith, AS Dragon e Intrépide (Guadalupe; o Intrépide da Martinica é outro clube). Etoile de Morne-à-l'Eau e La Gauloise de Basse-Terre levam a cidade, porque a Martinica também tem um Etoile e um La Gauloise.
+
+  O ogol só tem a Division d'Honneur 2026/27 (edição 223631, que redireciona sem os clubes). Os escudos teriam de vir dos links `/equipe/` da página do país.
+- **Martinica (23/12, opção A, escolhida pelo Guilherme):** a lista inteira da RSSSF (`martinchamp.html`, sem vice), de 1919 a 2025/26: 105 títulos, 1934 anulado (o Intrépide estava na frente) e 1983 e 1986/87 com o campeão desconhecido. "1982" é a linha da lista ("[1981/82 or 1982/83?]"), e 1983 é a outra das duas temporadas.
+
+  As eras:
+  - De 1919 a 1922, só clubes de Fort-de-France.
+  - Nos anos de final (1923 a 1933, 1939, 1940, 1944 e 1945), a edição é só a final entre o campeão de Fort-de-France e o do resto da ilha, escrita à mão em `EXTRAS`. Os resultados soltos dos campeonatos da Ville e da Commune ficam de fora. 1927 é o triangular final.
+  - De 1935 a 1938, a ilha inteira com 1ª e 2ª divisão; 1941 a 1943, liga ou grupos com final.
+  - De 1946 a 1950/51, três grupos e o "Championship play-off".
+  - Desde 1951/52, a Division d'Honneur (Régional 1 desde 2017/18). Têm grupos e fase final 1970/71, 1976/77 a 1979/80 e 2020/21 a 2022/23.
+  - 1996/97 é a liga das Antilhas, que é o título da lista. A liga local daquele ano foi a 2ª divisão e fica de fora.
+
+  Ficam de fora a Ligue des Antilles, as copas (Coupe de la Martinique, Coupe de France, Coupe La Protectrice, Trophée du Conseil Général), as divisões de baixo e as repescagens.
+
+  Pontos (colunas `pontos_empate` e `pontos_derrota` em `edicoes.csv`):
+  - 3-2-1 até 1995/96 e de 2002/03 a 2008/09;
+  - 4-2-1 de 1999/00 a 2001/02 e desde 2009/10;
+  - 1996/97 presumido 4-2-1;
+  - a tabela do playoff de 1970/71 conta 2-1-0.
+
+  Tabelas só com pontos ou só com a ordem: lidas por `tabelas_ordem` no `ler_rsssf.py` e `_tabela_pagina` no `importar.py`.
+
+  Identidades:
+  - Aiglon du Lamentin = Aiglon = L'Aiglon = Aiglons;
+  - RC Rivière-Pilote = Racing Club (Rivière-Pilote) = RCR Pilote;
+  - Rapid Club Lorrain = RC Lorrain = Rapid Club (a página de 1965/66: "RC (Rapid Club) Lorrain");
+  - Essor-Préchotain = Essor (de 1956/57 em diante);
+  - Excelsior (Fort-de-France na lista, Schoelcher nos anos 2010);
+  - Etoile de Basse-Pointe = Etoile = AS Etoile;
+  - La Gauloise de Trinité = Gauloise.
+
+  Separados:
+  - o Essor (Le Robert) dos anos 1920 e 1930, sem fonte que o ligue ao Essor-Préchotain;
+  - Golden Lion e RC Saint-Joseph (a lista separa);
+  - JA Trénelle e CO Trénelle;
+  - US Ducos e FR Durivage;
+  - o Racing Club de Fort-de-France (1949 a 1952/53) e o RC Rivière-Pilote;
+  - Stade Franciscain e Club Franciscain;
+  - Anses d'Arlet FC (fusão) e RC Arlésien.
+
+  Homônimos com o país (Martinica): Golden Star, Eclair, Excelsior, Racing Club, Santana, New Club, New Star, Olympique, Renaissance e Avenir.
+
+  Os 6 clubes de Guadalupe de 1996/97 têm o país GLP e os nomes da glp-1: Arsenal (Guadalupe), Racing Club (Guadalupe), Red Star (Guadalupe), Etoile de Morne-à-l'Eau, Siroco e CS Bouillante. Arsenal e Red Star já existem no banco (ENG, FRA).
+
+  O ogol tem a "Liga Martinica" de 1996/97 a 2026/27 (/competicao/liga-martinica), só para os escudos.
+- **Sint Maarten (23/12, opção A, escolhida pelo Guilherme):** os 14 títulos da lista da RSSSF (`stmaartenchamp.html`, sem o vice), de 1975/76 a 2025/26, e a SMSF League de 2001, que foi disputada (7 participantes na página) e entra com o campeão desconhecido, sem classificação, como o 1944 de Aruba: 15 edições. 2002 (Victory Boys) e 2005 (C&D) têm "(?)" na lista. 2005 e 2005/06 (C&D nos dois) podem ser o mesmo título contado duas vezes; os dois ficam, como na lista, até uma 3ª fonte decidir. Ficam fora os anos "not known" sem página (1977 a 2000, 2003-04 e 2008-10), os "not played" (2011 a 2014, 2017/18 pelo furacão e 2019/20), as copas (Firgos-beker 1976, SXMFF Cup 2018, League Cup 2021 a 2023, Super Cup 2021 a 2024), o torneio de empresas de 2014, o torneio misto Saint Martin/Sint Maarten de 2001 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite Championship 2022/23). Sint Maarten nunca jogou a Kopa Antiano: as páginas nedant* não servem.
+
+  Pontos: 2 por vitória em 1975/76, 3 de 2016/17 em diante, pelas tabelas.
+
+  Como cada edição entra:
+  - 2018/19: a fase regular, com parte dos jogos, e o playoff dos 4 primeiros; a classificação vai pela fase alcançada (campeão, vice da final, vencedor da disputa do 3º lugar) e, abaixo, pela tabela da fase regular;
+  - 2022/23: a classificação é a tabela de 11/02;
+  - 2025/26: a "Top Final Table" e, abaixo, a tabela de 14/04 (`COMPLETA_COM`);
+  - 2005/06: o vice é o NAGICO, da final da página (C&D drw NAGICO, 3-1 nos pênaltis; o jogo fica fora porque não tem placar).
+
+  Identidades:
+  - C&D = C&D Connection = C&D FC Connection; o D&P Connection é outro clube;
+  - Flames United = Flames United SC;
+  - SCSA Eagles = scsa Eagles;
+  - Hot Spurs = Hottspurs = Hott Spurs = FC Hott Spurs = "Veendam/Hot Spurs A" de 2018/19 ("aka Hot Spurs");
+  - Veendam (Sint Maarten) = Veendam FC = "Veendam/Hot Spurs B" ("aka Veendam");
+  - United Super Stars = United Superstars;
+  - 758 Boyz = 758 Boys;
+  - PSV (Sint Maarten) = P.S.V. (Politie Sport Vereniging);
+  - A.R.C. = Antillian Racing Club;
+  - o Flamingo de 1975/76 é do lado francês: "Flamingo (Saint-Martin)", país SMN, separado de um Flamingo da smn-1 por falta de fonte que os ligue.
+
+  Homônimos com o país no nome: PSV, Victory Boys (há um em Curaçao), Veendam (Países Baixos e Curaçao), Funmakers (Suriname), Belvedere (Uruguai), e Shell e Ennia, que são nomes de empresa.
+
+  O ogol tem a competição /competicao/campeonato-de-sao-martinho-paises-baixos/2998 (10 edições, de 2001/02 a 2022/23), só para os escudos.
+- **Saint-Martin (23/12, opção A, escolhida pelo Guilherme):** entram os 52 títulos da seção "Saint-Martin" da lista da RSSSF (`stmartinchamp.html`, 1970/71 a 2024/25, sem o vice), mais 1970 e 2018/19. Em 1970 o campeão é desconhecido ("not known"); a classificação são os dois grupos de 17/06/1970 lado a lado, sem números, com os pontos só do A.R.C. e do Shell. 2018/19 foi abandonada; "according to some sources Junior were declared champions", sem confirmação: fica sem campeão. 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas. Depois de 2021/22 a temporada é por ano ("2023", de janeiro a abril; o ogol a chama de 2022/23). O título saiu de um quadrangular final em 1999/00, de semifinais e final em 2014/15 e 2020/21, e do "SMFA Playoff" em 2015/16 (o 1º da fase regular foi o FC Marigot; o campeão da lista é o FC Concordia). Nesses anos entram a fase regular e a fase final. Ficam de fora a liga de Saint-Barthélemy (a 2ª seção da lista), a Division d'Excellence 2011/12 a 2013/14 (com clubes de Sint Maarten e Saint-Barthélemy), a Ligue du Nord 2008/09, as copas (Coupe de Saint-Martin, Coupe de Noël, Coupe des Îles du Nord/CCISM, Trophée des Clubs Champions), a Rencontre des Champions 2023 e a 2ª divisão. Pontos: 3-2-1 em 1999/00 e 2000/01, com bônus em 2000/01; 4-2-1 de 2008/09 em diante; o W.O. não dá o ponto da derrota. O `edicoes.csv` traz `pontos_empate` e `pontos_derrota`, e a pontuação fica em branco nas edições só com o campeão até 2007/08. 1999/00 tem o quadrangular numa tabela de confrontos simétrica (`CRUZ_SIMETRICA` no ler_rsssf, só a metade de cima, sem mando). O W.O. duplo de Jah Rebels x Orléans Attackers entra como não disputado (EXTRAS). As classificações escritas à mão (topo da tabela final) estão em `TOPO_PAGINA` (1970, 2002/03, 2010/11, 2011/12), e as linhas do fim (1ª fase de 1999/00, desistentes de 2000/01) em `FIM_DA_CLASSIFICACAO`. Identidades: Orléans Attackers = Attackers = FC Attackers = Attackers SM (a lista separa "Attackers" e "Orleans Attackers"; a página de 2005/06 mostra que são o mesmo); Saint-Louis Stars = ASC St. Louis Stars = St.-Louis = Saint-Louis ACSM; Junior Stars = AS Junior Stars = Junior ("formerly Junior Stars"); Juventus de Saint-Martin = Juventus; Mixte Stars = Saint-Martin Mixte Stars; FC Flamingo = Flamingo. O FC Marigot A de 2016/17 é o FC Marigot (campeão), e o FC Marigot B fica à parte. Presumidos, porque a página não diz: o Juniors de 1970 é o Junior Stars e o Concordia de 1970 é o FC Concordia. O A.R.C. (Antillian Racing Club) e o Shell, do grupo B de 1970, são do lado holandês e ficam com o país SXM. Homônimos com o lugar no nome: Sporting Club (Saint-Martin), Tigers (Saint-Martin) (há o Tigers FC de Cayman), Jeunesse (Saint-Martin), Dynamo (Saint-Martin), Shell (Sint Maarten). Saint-Louis Stars fica hifenizado (há o St. Louis Stars dos EUA), e Orléans Attackers difere do Attackers de Antígua e do Attackers (Anguila). O ogol tem a liga (`/competicao/liga-sao-martinho-franca/2869`), só para os escudos.
+- **Bonaire (23/12, opção A, escolhida pelo Guilherme):** os 51 títulos oficiais da liga da B.V.B. (F.F.B. desde 1988) na lista da RSSSF (`bonairechamp.html`, com o vice desde 1967/68), de 1960/61 a 2024/25, e 2019/20, abandonado pela covid-19, sem campeão (a classificação é a tabela da parada): 52 edições. De 1967 a 2010 a liga está numa seção "Bonaire <temporada>" das páginas das Antilhas Holandesas (`nedantAA.html`, e também aruba67 e aruba68). Lê-se só essa seção: Curaçao, Aruba e a Kopa Antiano ficam de fora. Em 2007/08 entra só o campeonato da FFB, com a liga unificada; a Pre-Temporada e a liga da FDF, abandonada, ficam fora. De 2013 em diante vale a seção "Kampionato" das páginas `bonaireAAAA.html`, cujo rótulo não é o da temporada (bonaire2015 = 2015/16, bonaire2017 = 2016/17, ..., bonaire2023 = 2023/24, bonaire2024 = 2024/25). Ficam fora os três torneios de transição que a lista não conta (2000/01, 2002/03 e 2005/06), os anos sem liga (1964/65, 1966/67, 1973/74, 1982 e 2011), a 2025/26 (suspensa em junho de 2026, sem campeão), as copas (Kopa MCB, Kopa FFB/FFB Cup, Super Cup, Day Cup, Torneo 60 Aña) e as divisões de baixo (A-Klasse e B-Klasse). São 24 anos só com o campeão (17 deles com o vice), 4 só com as tabelas (1967/68 só com a ordem dos quatro primeiros, 1973, 1974/75 e 1999/00) e 7 com parte dos jogos (1976, 1977, 1983, 1988, 1997, 2001/02 e 2004/05). Nas edições com parte dos jogos, a classificação vem da tabela da fase final, completada pela da fase regular (`COMPLETA_COM`). Pontos: 2 por vitória até 1988, 3 de 1999/00 em diante, pelas tabelas. Identidades: Real Rincon = Real (Rincon) = SV Real; Atlétiko Tera Corá = ATC = A.T.C. = SV Atlético (Tera Kòrá); Estrellas = SV Estrellas (Nort Saliña Kunuku Bieu). O Atlétiko Flamingo (Nikiboko), clube novo em 2008, fica separado do Flamingo dos anos 60 a 80, por falta de fonte que os ligue. Homônimos com o país: Juventus, Vitesse, Uruguay, Young Boys, Independiente, Deportivo e Flamingo (Bonaire). O ogol tem a liga (/competicao/liga-bonaire/2861), só para os escudos.
 - **Aruba (22/12, opção A, escolhida pelo Guilherme):** os 87 títulos da A.V.B. na lista da RSSSF (`arubachamp.html`, com o vice), de 1930/31 a 2025/26, e os abandonados 1933/34 e 2019/20 (covid), sem campeão: 89 edições. 1944 entra com o campeão desconhecido (Aruba Juniors ou Hollandia), sem classificação. São as três eras da lista: o Escudo Rodger (1930/31 a 1959), a era das Antilhas (1960 a 1985) e o campeonato depois do status aparte (1986 a 2025/26). De 1959 a 1984 a liga está numa seção "Aruba <temporada>" das páginas das Antilhas Holandesas (`nedantAA.html`, e também aruba64, aruba67, aruba68 e aruba81). Lê-se só essa seção: a Kopa Antiano, Curaçao e Bonaire ficam de fora. Também ficam fora a LIPROF de 1990 (liga dissidente, em itálico na lista), o Torneo AVB 2021 (não oficial), o futebol da refinaria de Lago, as copas, as divisões de baixo, a repescagem com os clubes da 2ª divisão (Promotion/Relegation, Silver League) e a 2026/27, em andamento. São 2 pontos por vitória até 1994 e 3 de 1998 em diante, pelas tabelas. Identidades: Racing Club Aruba = R.C.A. = RCA Solito; Deportivo Nacional = Nacional; Juventud Tanki Leendert = JTL = Tanki Leendert; Independiente Caravel = Caravel. O Independiente Porto Caravel (fusão com o FC Porto em 2018/19) fica à parte. O Arsenal que entrou no R.C.A. em 1954 fica separado do SV Arsenal de 1990-91, e o Jong San Nicolas e o FC San Nicolas ficam separados do San Nicolas Juniors. Homônimos com o país: Estrella, Deportivo Nacional, Hollandia, Trappers, Republiek, Jong Holland, Volharding, Velocitas, Atomic, Lasalle, Universal, Estudiantes, Sporting, Standard e os dois Arsenal (Aruba). Os seis primeiros dessa lista existem também em Curaçao. O ogol tem só a 2026/27, em andamento (sem escudos pelo ogol).
 - **Dominica (22/12, opção A, escolhida pelo Guilherme):** os 59 títulos da lista da RSSSF (`domichamp.html`, 1958 a 2026), mais 1975, 2017/18 (furacão Maria) e 2021, abandonados sem campeão: 62 edições. 1985 é título dividido (D-07): o Kensborough United fica como campeão e o Harlem United (Harlem Bombers) como co-campeão. "Division I" até 1987 e "Premier League" depois são o mesmo campeonato. O ano da lista é o ano em que a temporada termina; aqui a temporada leva o nome da página ("2001/02" é o "2002" da lista, "2009/10" é o "2010"; 2009 e 2009/10 são temporadas diferentes; "2020" é a página "2019/20", jogada em 2020). Ficam fora os anos "unknown", 2022 ("not held", só copa), 1980 e 2010/11 (fora da lista), as copas, as divisões de baixo, a Intermediate, a All-Island, as ligas comunitárias e os playoffs de acesso e rebaixamento. Pontos: 2 por vitória até 1979 e 3 de 1987 em diante.
 

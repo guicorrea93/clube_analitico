@@ -1850,3 +1850,348 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    ALHCS); 2019 (a WFR dá o Kicks United campeão); a linha do Attackers corrigida em 2026; 2016/17 sem vice (tabela de 4
    rodadas). Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 14 achados; nenhum virou conserto; os 14 que ficam são esperados (10 de "na classificação sem jogar" em edições que a página dá só com o campeão ou a tabela, sem jogos — 1997/98, 1998/99, 2000/01, 2001/02, 2002/03, 2010/11, 2011/12, 2013/14 —, no Jam Boyz de 2006/07, que desistiu antes das rodadas conhecidas, e em 2019, abandonada sem placar; 2 de "jogou e não está na classificação" em 2008/09 e 2009/10, em que a página tem só o topo da tabela final; e "pódio x final" e "classificação x final" em 2020, em que a disputa do 3º lugar e a final foram no mesmo dia, 12/07, e a varredura pega a fase errada como a última).
 8. **Próxima competição:** as 8 últimas do ranking foram coletadas juntas (multiagente, 22/12); depois os 6 territórios fora do ranking, se houver fonte, com o escopo antes.
+
+## Recado de fim de coleta — guf-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Franco-Guianense (`guf-1`), 63 edições: os 61 títulos da Ligue de Guyane na lista de
+   campeões da RSSSF (`frguychamp.html`, sem o vice), de 1962/63 a 2024/25, e 2020/21 e 2021/22, abandonados sem campeão.
+   São 3.113 jogos, 46 clubes e 0 gols com autor, mais 9 artilheiros (2004/05 a 2006/07). Fonte: RSSSF, as páginas de
+   temporada `frguyAA.html` e `frguyAAAA.html`. A ESPN não cobre a liga. O campeão bate com a lista em todas as edições.
+   Das 21 edições com todos os jogos, 18 fecham com as tabelas da página. 2002/03, 2005/06 e 2008/09 têm uma diferença
+   da própria página, explicada em `docs/coleta/guf-1.md`.
+2. **Commit:** o deste recado (`Coleta CONCACAF: os 6 territórios fora do ranking (guf-1, glp-1, mtq-1, sxm-1, smn-1, bon-1)`).
+3. **Teste de carga:** `guf-1: 63 edições, 3113 jogos, 46 clubes novos -> OK` (0 clubes fora da classificação, 0 linhas de
+   tabela não lidas).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/guf-1/pacote/`;
+   - **país novo: Guiana Francesa (`GUF`, CONCACAF)**, em `paises.csv`; **baixar a bandeira**. Não confundir com a Guiana
+     (`GUY`, da `guy-1`): por isso o nome é "Franco-Guianense";
+   - escudos pelo ogol: calendários em `data/cache/ogol-guf-1/` (67 temporadas no menu, de 1936/37 a 2025/26; download
+     em andamento em 23/12, com o ogol lento: os nomes do ogol entram no `clubes.csv` num commit seguinte). O ogol às vezes devolve a página de outra liga no mesmo
+     endereço: conferir o título da página;
+   - pontuação 4-2-1 (vitória, empate, derrota) de 1996/97 em diante e 3-2-1 em 1992/93, com `pontos_empate` e
+     `pontos_derrota` em `edicoes.csv`, como no `tah-1`. Nos anos antigos sem tabela completa a pontuação fica vazia;
+   - quatro jogos com derrota dada aos dois clubes (2014/15: Grand Santi x Matoury e Kourou FC x Sinnamary; 2022/23: Agouado x
+     Saint-Georges e Agouado x Montjoly). Entram como `awd` sem placar, com a observação; a classificação conta as duas derrotas;
+   - liga de dado mínimo até 1995/96: quase só o campeão e algumas tabelas finais.
+5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
+   - entra a era da liga (criada em 1962): a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18;
+   - 2019/20 entra como título (Olympique de Cayenne, 1º da tabela da parada pela covid-19);
+   - 2024/25 tem as 10 últimas rodadas canceladas; o campeão (US Sinnamary) é o 1º da tabela, e os dois excluídos ficam no fim;
+   - em 1996/97 a página diz que a tabela final está errada; o Sinnamary, campeão pela lista, fica em 1º e o Geldar em 2º;
+   - ficam fora:
+     - os 5 títulos de antes da liga (todos do ASL Le Sport Guyanais, com o ano incerto);
+     - as copas;
+     - a Promotion d'Honneur / Régional 2 (e a "Première Division" de 1972/73 e 1988/89, que era a 2ª divisão);
+     - a Régional 3;
+     - a repescagem;
+     - a 2025/26, que não está na RSSSF;
+   - identidades:
+     - CSC de Cayenne = AS Club Colonial = CSCC (renomeado em 2006/07);
+     - ASL Sport Guyanais = ASL Le Sport Guyanais;
+     - ASC Le Geldar = Geldar;
+     - SC Kouroucien = SC Kourou;
+     - AS Jahouvey = ASJ Mana ("Mana" até 2004);
+     - AOJ Mana ("Mana" de 2005 em diante);
+     - US Saint-Élie = AS Saint-Elie;
+     - Transit Macouria = "Transit";
+   - ficam à parte: KC Kourou, Kourou FC, AS Etoile Matoury, ED Matoury, AS Matoury, AS Sinnamary, Mana SMA, AC Macouria,
+     FC Montsinery, e o AS Oyapock separado do FC Oyapock;
+   - homônimos com o país: Racing Club e Red Star (Guiana Francesa), e Saint-Laurent (Guiana Francesa), por prevenção.
+6. **O que não deu para coletar:**
+   - 26 títulos sem página, só com o campeão; 1964/65 e 2001/02 com página só com o campeão;
+   - 1984/85 e 1994/95 só com os dois primeiros;
+   - 8 edições só com a tabela (1985/86, 1988/89, 1990/91, 1992/93, 2000/01, 2019/20, 2020/21 e 2024/25);
+   - 4 com parte dos jogos (1981/82, 1996/97, 1997/98 e 1998/99);
+   - a pontuação dos anos antigos;
+   - os autores dos gols, a hora, o estádio e os cartões.
+
+   Fonte que resolveria: a Ligue de Football de la Guyane, o France-Guyane da época ou a France Football (a página de 1999/00
+   traz os pontos dela).
+7. **Onde a revisão deve olhar primeiro:**
+   - as identidades sem fonte: "Mana" de 1990/91 e 1992/93 = AS Jahouvey; US Saint-Élie = AS Saint-Elie; o AS Sinnamary de
+     1985/86 separado do US Sinnamary; o AS Oyapock separado do FC Oyapock;
+   - 1996/97, com a tabela que a página diz estar errada;
+   - 1998/99, com a tabela dos jogos conhecidos e a ordem pelos pontos finais entre colchetes;
+   - os rebaixamentos que a página desfaz em nota: 2009/10, o Oyapock no lugar do Olympique; 2015/16, o Cosma ficou e o
+     Iracoubo caiu (`NAO_REBAIXADOS` e `REBAIXADOS_OUTRAS_FONTES`);
+   - os quatro jogos com derrota dada aos dois clubes.
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 45 achados. 3 viraram consertos: em
+   2004/05, "[later]" e "[Sep 10?, replay]" não eram lidos como data, e o jogo refeito Iracoubo x Sinnamary herdava o 14/05
+   do jogo anulado. Mais as datas herdadas que a varredura não pega:
+   - os dias duplos e intervalos ("Round 22 [May 24,25]", "[Feb 14,15?]", "[Mar 17-19]"), que ficam sem data;
+   - os "[played later]" de 1998/99 e 2003/04;
+   - o "[Apr 21, replay]" de 2010/11;
+   - os "[tba]" de 2021/22.
+
+   Os 42 que ficam são esperados: 38 de "na classificação sem jogar", nas edições só com o campeão, o vice ou a tabela; e 4 de
+   "clube 2 jogos no mesmo dia" em 1999/00, em que a página põe dois jogos adiados da 19ª rodada em 7 de maio, o mesmo dia
+   da 20ª (fica como a página).
+8. **Próxima competição:** os 6 territórios fora do ranking foram coletados juntos (multiagente, 23/12): a CONCACAF fica completa na 1ª divisão.
+
+## Recado de fim de coleta — glp-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Guadalupense (`glp-1`), 88 edições: os 86 títulos da lista de campeões da RSSSF (`guadchamp.html`, de 1937 a 2025/26) e 1945/46 e 1958/59, com o campeão desconhecido ("unknown").
+   - Números: 4.012 jogos, 58 clubes (52 de Guadalupe e 6 da Martinica, de 1996/97), nenhum gol com autor e 18 artilheiros (listas das páginas de 2002/03, 2003/04 e 2005/06).
+   - Fonte: RSSSF, com as páginas da temporada (`guadAA.html`), a do Etoile de 1966 a 1981 (`guadetoile.html`), a da liga conjunta com a Martinica de 1996/97 (`tablesm/martinguad97.html`) e, de 2009/10 em diante, a seção de Guadalupe das páginas `tablesf/frantAAAA.html`. A ESPN não cobre a liga.
+   - O campeão bate com a lista em todas as edições. Das 20 edições com todos os jogos, 18 fecham com as tabelas da página; 2003/04 e 2006/07 têm erro de gols da própria tabela, explicado no relatório.
+2. **Commit:** o deste recado (`Coleta CONCACAF: os 6 territórios fora do ranking (guf-1, glp-1, mtq-1, sxm-1, smn-1, bon-1)`).
+3. **Teste de carga:** `glp-1: 88 edições, 4012 jogos, 58 clubes novos -> OK` (0 clubes fora da classificação, 0 linhas de tabela não lidas).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/glp-1/pacote/`;
+   - **país novo: Guadalupe (`GLP`)**, em `paises.csv`; **baixar a bandeira** (não há `gp.png` em `painel/bandeiras/`);
+   - **país novo também: Martinica (`MTQ`)**, em `paises.csv`, para os 6 clubes da liga conjunta de 1996/97. Ele vem também na `mtq-1`; baixar a bandeira (`mq.png`);
+   - **pontuação 4-2-1**: colunas `pontos_empate` e `pontos_derrota` do `edicoes.csv`, como na tah-1. 1953/54 é 3-2-1 e 1946/47 é 2-1-0. Nas edições só com o campeão a pontuação fica vazia, porque não é conhecida;
+   - **posições com buraco** na classificação das edições sem tabela (ex.: 1946/47 só com o 1º e o 5º; 1968/69 com o 1º, o 2º e o 8º). O painel deve mostrar a posição da página, não uma numeração seguida;
+   - **1958/59** fica sem classificação (campeão desconhecido) e **1945/46** só com o 4º (CS Moulien). O painel deve mostrar "campeão desconhecido";
+   - **1996/97**: a classificação são só os 6 clubes de Guadalupe, com o Etoile (3º na tabela conjunta) como campeão. A posição na tabela conjunta vai na observação; os jogos têm os 12 clubes;
+   - escudos pelo ogol: o endereço da edição (`/edicao/division-d-honneur-2026-27/223631`) devolveu uma página genérica
+     em 23/12 (ogol lento); o agente principal tenta de novo, e os nomes do ogol entram no `clubes.csv` num commit seguinte;
+5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
+   - entra a lista inteira, com as quatro eras: 1937 a 1943, antes e logo depois da fusão das ligas de Grande-Terre e de Basse-Terre; 1944/45 e 1945/46, com dois grupos e uma final; a liga única de 1946/47 em diante (Division d'Honneur, Régional 1 desde 2017/18, grupos e playoff de 2020/21 a 2022/23); e os casos especiais;
+   - 1996/97 é a liga conjunta das Antilhas. O campeão de Guadalupe é o Etoile, como a lista; os 6 da Martinica entram como adversários (país MTQ, nome da página, sem sufixo);
+   - 2019/20 e 2020/21 foram abandonados, com o título dado ao AS Gosier. A classificação é a tabela da parada; em 2020/21, a do playoff do título e depois a do rebaixamento;
+   - ficam fora 1938 (não disputado), os campeões da Coupe D.O.M. (nota [*1]), a Ligue des Antilles, as copas, as divisões de baixo e a 2ª divisão de 1996/97;
+   - identidades:
+     - CS Moulien = CSM = CS Moule;
+     - Juventus de Sainte-Anne = ASG Juventus;
+     - o Solidarité Scolaire e o Red Star mudaram de Pointe-à-Pitre para Baie-Mahault;
+     - SC Baie-Mahault = Sporting Club B/M;
+     - CA Marquisat = Club Amical Marquisat, outro clube que o Amical Club;
+     - JS Capesterre é outro clube que o CS Capesterrien;
+     - Olympic Marie-Galante e Olympic Morne-à-l'Eau são clubes diferentes;
+   - homônimos com o país: Racing Club, Red Star, Arsenal, Juventus, Zénith, AS Dragon e Intrépide (Guadalupe; o Intrépide da Martinica é outro clube). Etoile de Morne-à-l'Eau e La Gauloise de Basse-Terre levam a cidade, porque a Martinica também tem um Etoile e um La Gauloise.
+6. **O que não deu para coletar:**
+   - 56 edições só com o campeão, 21 delas com algumas posições da página; 1945/46 e 1958/59 com o campeão desconhecido;
+   - 6 edições só com a tabela final: 1987/88 e 1988/89, só com jogos e pontos; 2019/20, 2020/21, 2024/25 e 2025/26;
+   - 6 edições com parte dos jogos: 1944/45, 1953/54, 1996/97, 2000/01, 2002/03 e 2021/22;
+   - autores dos gols, hora, estádio e cartões.
+
+   Fonte que resolveria: a Ligue Guadeloupéenne de Football ou os jornais da época (France-Antilles).
+7. **Onde a revisão deve olhar primeiro:**
+   - **1996/97:** a classificação só com os clubes de Guadalupe (`SO_DO_PAIS` no `importar.py`) e os nomes dos 12 clubes, que precisam bater com os da `mtq-1`;
+   - **as identidades presumidas:** US Rosienne = USR; US Gosier = AS Gosier; Siroco (Gosier) = Siroco; Arsenal (Grand-Bois) = Arsenal. Ficam separados o AJCS e o AJSS, e o Sporting de 1987/88 e o SC Baie-Mahault;
+   - **2023/24:** a tabela numera os clubes fora da ordem das linhas, e vale o número (`ORDEM_DA_PAGINA`);
+   - **2006/07:** os 2 gols do CSM x Phare;
+   - **2005/06:** o Phare 0-3 CSM deduzido ("inferred; awarded?; reported 1-0").
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 71 achados. 1 virou conserto (3 achados): a linha repetida "Phare 2-1 Arsenal" da rodada 18 de 2002/03, descartada. Antes da 1ª varredura, 48 linhas de data já tinham virado "[date unknown]": 24 de dois dias ou intervalo ("[Mar 8,9]", "Round 10 [Dec 20,21]", "[Apr 4-6]", "[Jan 8.9]"), 15 "[played later]"/"[later, inferred]"/"[inferred]" e 9 de data só com o mês ou com "?".
+
+   Os 68 achados que ficam são esperados:
+   - 62 "na classificação sem jogar": edições só com o campeão, com as posições da página, só com a tabela, e 2021/22, só com as tabelas dos grupos;
+   - 2 "jogou e não está na classificação": em 1953/54 a página tem só os jogos do Arsenal; em 1996/97 os 6 da Martinica ficam só nos jogos;
+   - 2 "clube 2 jogos no mesmo dia" em 2010/11: a página dá 18/03 a CSM 0-1 AS Dragon, da rodada 18, e aos jogos da rodada 19;
+   - "pódio x final" e "classificação x final" em 2021/22: a disputa do 3º lugar e a final foram no mesmo dia, 29/06, e a varredura pega a fase errada como a última.
+8. **Próxima competição:** os 6 territórios fora do ranking foram coletados juntos (multiagente, 23/12): a CONCACAF fica completa na 1ª divisão.
+
+## Recado de fim de coleta — mtq-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Martinicano (`mtq-1`), 108 edições: as 108 linhas da lista de campeões da RSSSF (`martinchamp.html`, de 1919 a 2025/26, sem o vice). São 105 títulos, 1934 anulado (o Intrépide estava na frente) e 1983 e 1986/87 com o campeão desconhecido. 4.454 jogos, 65 clubes (59 de Martinica e 6 de Guadalupe), 0 gols com autor e 6 artilheiros das linhas "Topscorer" (1991/92, 2005/06, 2007/08, 2008/09 e 2021/22). As páginas da RSSSF:
+   - `martinpre61.html`, de 1919 a 1977/78, um bloco por ano;
+   - `martinAA.html`, de 1978/79 a 2008/09;
+   - `martinguad97.html`, a liga das Antilhas de 1996/97;
+   - a seção de Martinica das `frantAAAA.html`, de 2009/10 em diante.
+
+   A ESPN não cobre a liga. O campeão bate com a lista em todas as edições. Das 20 edições com todos os jogos, 18 fecham com as tabelas da página; 2005/06 e 2006/07 têm divergências da própria página, explicadas no relatório.
+2. **Commit:** o deste recado (`Coleta CONCACAF: os 6 territórios fora do ranking (guf-1, glp-1, mtq-1, sxm-1, smn-1, bon-1)`).
+3. **Teste de carga:** `mtq-1: 108 edições, 4454 jogos, 65 clubes novos -> OK` (0 clubes fora da classificação, 0 linhas de tabela não lidas).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/mtq-1/pacote/`;
+   - **país novo: Martinica (`MTQ`)**, em `paises.csv`. O `paises.csv` traz também **Guadalupe (`GLP`)**, por causa dos 6 adversários de 1996/97. **Baixar as bandeiras** (não há em `painel/bandeiras/`);
+   - pontuação 3-2-1 e 4-2-1: as colunas `pontos_empate` e `pontos_derrota` estão em `edicoes.csv` (o carregador já aceita, como na tah-1);
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `mtq-1` (calendários em `data/cache/ogol-mtq-1/`, 106
+     temporadas, de 1919/20 a 2025/26; 36 clubes com nome no ogol; o "Entente Lucéenne" de 2021/22 ficou sem clube);
+   - 1934, 1983 e 1986/87 não têm classificação: o painel deve mostrar "anulado" e "campeão desconhecido", não um buraco;
+   - os 6 clubes de Guadalupe de 1996/97 usam os nomes da glp-1: Arsenal (Guadalupe), Racing Club (Guadalupe), Red Star (Guadalupe), Etoile de Morne-à-l'Eau, Siroco e CS Bouillante. A glp-1 usa os nomes daqui para os 6 da Martinica (Aiglon du Lamentin, RC Rivière-Pilote e Rapid Club Lorrain,
+     acertados na integração).
+5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
+   - entra a lista inteira;
+   - nos anos de final (1923 a 1933, 1939, 1940, 1944 e 1945), a edição é só a final entre o campeão de Fort-de-France e o do resto da ilha, escrita à mão em `EXTRAS`. 1927 é o triangular. Os resultados soltos dos campeonatos regionais ficam de fora;
+   - 1946 a 1950/51: grupos e o "Championship play-off";
+   - 1996/97 é a liga das Antilhas, que é o título da lista; a liga local foi a 2ª divisão e fica de fora;
+   - fora também a Ligue des Antilles, as copas, as divisões de baixo e as repescagens;
+   - datas de dois dias ou de intervalo ("[Jan 25,26]", "[Oct 4-6]", "[Feb 21 or 22]") viram data desconhecida;
+   - identidades: Aiglon du Lamentin = Aiglon = L'Aiglon; RC Rivière-Pilote = Racing Club (Rivière-Pilote) = RCR Pilote; Rapid Club Lorrain = RC Lorrain = Rapid Club; Essor-Préchotain = Essor (de 1956/57 em diante); Etoile de Basse-Pointe = Etoile;
+   - ficam separados: o Essor (Le Robert) dos anos 1920 e 1930; Golden Lion e RC Saint-Joseph; JA Trénelle e CO Trénelle; US Ducos e FR Durivage; o Racing Club de Fort-de-France; o Stade Franciscain;
+   - homônimos com o país: Golden Star, Eclair, Excelsior, Racing Club, Santana, New Club, New Star, Olympique, Renaissance e Avenir (Martinica).
+6. **O que não deu para coletar:**
+   - 22 anos só com o campeão;
+   - 20 anos só com a tabela final, quase todas só com os jogos e os pontos;
+   - 46 edições com parte dos jogos: as 15 finais, os "Known results" de 1935 a 1960/61, as finais e os playoffs de 1970/71 e 1976/77 a 1979/80, 1991/92, 1996/97, 1999/00, 2000/01, 2020/21 e 2021/22;
+   - os autores dos gols, a hora, o estádio e os cartões.
+
+   Fonte que resolveria: a Ligue de Football de la Martinique, o France-Antilles da época (Archives de Martinique) ou a France Football.
+7. **Onde a revisão deve olhar primeiro:**
+   - as classificações das edições só com tabela de pontos ou só com a ordem (`_tabela_pagina`): 1935 (tabela do meio do campeonato), 1953/54 (3º a 5º empatados), 1957/58 (só 4 posições), 1969/70 (4 desclassificados fora) e 1970/71 (só o topo dos 4 grupos);
+   - 2022/23: a ordem da Poule Haute e da Poule Basse (`ORDEM_TABELAS`);
+   - 1996/97: pontos 4-2-1 presumidos;
+   - as identidades sem fonte (os dois Essor, os dois Trénelle, Rapid Club = RC Lorrain).
+
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 61 achados. Nenhum virou conserto: as datas que os jogos herdavam da linha de cima já tinham sido consertadas antes, pela conferência das linhas de data. Eram datas de dois dias ou de intervalo, "[Dec/Jan]", "[Nov 22 (Oct 22?)]" e datas presas à continuação das notas da coluna da direita, como "[Oct 31]" de 2009/10, "[Mar 13]" e "[May 14]" de 2002/03. Os 61 que ficam são esperados:
+   - 52 "na classificação sem jogar", em edições só com o campeão, só com a tabela ou só com as tabelas dos grupos;
+   - 8 "jogou e não está na classificação" (1943, 1946 a 1949/50, 1954/55 e 1957/58), clubes dos resultados conhecidos que nenhuma tabela da página traz;
+   - 1 "clube 2 jogos no mesmo dia": o Club Franciscain em 25/04/2004. A própria página dá essa data ao jogo de novo com o Golden Star e ao jogo com o US Robert; a mesma edição aparece em `datas_repetidas`.
+8. **Próxima competição:** os 6 territórios fora do ranking foram coletados juntos (multiagente, 23/12): a CONCACAF fica completa na 1ª divisão.
+
+## Recado de fim de coleta — sxm-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato de Sint Maarten (`sxm-1`, a liga do lado holandês de São Martinho), 15 edições: os 14
+   títulos da lista de campeões da RSSSF (`stmaartenchamp.html`, de 1975/76 a 2025/26, sem o vice; 2002 e 2005 com "(?)")
+   e a SMSF League de 2001, disputada, com o campeão desconhecido. São 344 jogos, 24 clubes e 1 gol com autor. Fonte:
+   RSSSF, com uma página por temporada (`stmaartenAA.html`, `stmaartenAAAA.html`); a `stmaarten02` não tem link em
+   nenhuma página e foi achada por sondagem. A ESPN não cobre a liga. O campeão bate com a lista em todas as edições, e
+   as 5 edições com todos os jogos (2016/17, 2020/21, 2021/22, 2023/24 e 2024/25) fecham com as tabelas da página.
+2. **Commit:** o deste recado (`Coleta CONCACAF: os 6 territórios fora do ranking (guf-1, glp-1, mtq-1, sxm-1, smn-1, bon-1)`).
+3. **Teste de carga:** `sxm-1: 15 edições, 344 jogos, 24 clubes novos -> OK` (0 clubes fora da classificação). As 2 linhas
+   de tabela não lidas são as tabelas zeradas da SXMFF League Cup 2023, que foi cancelada; ela está na página de 2022/23
+   e fica fora.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/sxm-1/pacote/`;
+   - **país novo: Sint Maarten (`SXM`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - `paises.csv` também traz **Saint-Martin (`SMN`)**, o país do Flamingo de 1975/76; o código e o nome devem ser os
+     mesmos da `smn-1`;
+   - escudos pelo ogol: o endereço da edição (`/edicao/campeonato-de-sao-martinho-paises-baixos-2022/181761`) devolveu uma
+     página genérica em 23/12 (ogol lento); o agente principal tenta de novo, e os nomes do ogol entram no `clubes.csv` num commit seguinte;
+   - a edição 2001 não tem classificação (campeão desconhecido): o painel deve mostrar "campeão desconhecido", não um buraco;
+   - liga de dado mínimo até 2015 (quase só o campeão).
+5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
+   - entram os 14 títulos da lista e a 2001 (os 7 participantes estão na página; a tabela da página é de um torneio misto Saint Martin/Sint Maarten e fica fora);
+   - ficam fora os anos "not known" sem página e os "not played" (2011 a 2014, 2017/18 e 2019/20), as copas (Firgos-beker, SXMFF Cup, League Cup, Super Cup), o torneio de empresas de 2014 e os torneios da ilha inteira (Division Excellence 2011/12 e 2012/13, SXM Elite 2022/23);
+   - 2005 e 2005/06 (C&D nos dois) ficam como na lista, embora possam ser o mesmo título;
+   - em 2018/19 o título saiu do playoff: a classificação vai pela fase alcançada e, abaixo, pela tabela da fase regular;
+   - 2005/06 tem o NAGICO como vice, pela final da página (empate sem placar e 3-1 nos pênaltis; o jogo fica fora);
+   - em 2021/22, o jogo não disputado com o Reggae Lions, excluído da liga, fica fora;
+   - em 2018/19, os jogos do Funmakers, que desistiu, ficam anulados;
+   - identidades: C&D = C&D Connection, e o D&P Connection é outro clube; Hot Spurs = Hottspurs = Hott Spurs = "Veendam/Hot Spurs A"; Veendam = "Veendam/Hot Spurs B"; United Super Stars = United Superstars; 758 Boyz = 758 Boys; PSV = Politie Sport Vereniging;
+   - o Flamingo de 1975/76 é de Saint-Martin: fica como "Flamingo (Saint-Martin)", país SMN;
+   - homônimos com o país: PSV, Victory Boys, Veendam, Funmakers e Belvedere (Sint Maarten); Shell e Ennia (Sint Maarten), por serem nomes de empresa.
+6. **O que não deu para coletar:**
+   - 2001 sem campeão;
+   - os jogos de 2002, 2005, 2005/06, 2006/07 e 2015, que têm só o campeão;
+   - os jogos de 2025/26 (só as tabelas);
+   - a maior parte de 1975/76, 2018/19 e 2022/23 (muitos jogos só com o vencedor ou empatados sem placar);
+   - autores dos gols (só 1), hora, estádio e cartões.
+   Fonte que resolveria: a SXMFF (página no Facebook), The Daily Herald e, para 1975/76, o Amigoe di Curaçao no Delpher.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2005 x 2005/06 (título duplicado?) e os "(?)" de 2002 e 2005;
+   - a classificação de 2018/19 pela fase alcançada, e os 29 pontos do Young Strikers na tabela (8-4-6 dá 28);
+   - o Flamingo de 1975/76 contra o Flamingo da `smn-1`.
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 10 achados; nenhum virou conserto,
+   porque as datas herdadas tinham sido consertadas antes: "[Jan 24,25, 1976]", o jogo de 4/11/2018 "postponed and played
+   sometime in Dec", "[Apr 6,7]" e "[May 4,5]" de 2018/19. Os 10 que ficam são esperados:
+   - 7 de "na classificação sem jogar": as edições só com o campeão ou só com as tabelas (2002, 2005, 2005/06, 2006/07, 2015 e 2025/26) e o A.R.C. em 1975/76, que folgou na única rodada da página;
+   - "pódio x final" e "classificação x final" em 2018/19: a disputa do 3º lugar e a final foram no mesmo dia (29/06), e a varredura pega a fase errada como a última;
+   - "jogou e não está na classificação" em 2018/19: o Funmakers desistiu, e os resultados dele foram anulados.
+8. **Próxima competição:** os 6 territórios fora do ranking foram coletados juntos (multiagente, 23/12): a CONCACAF fica completa na 1ª divisão.
+
+## Recado de fim de coleta — smn-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato de Saint-Martin (`smn-1`, o lado francês de São Martinho), 54 edições: os 52 títulos da
+   seção "Saint-Martin" da lista de campeões da RSSSF (`stmartinchamp.html`, 1970/71 a 2024/25, sem o vice), mais 1970
+   (campeão desconhecido, com as tabelas dos dois grupos) e 2018/19 (abandonada, sem campeão). 308 jogos, 22 clubes,
+   nenhum gol com autor, 2 artilheiros (John Addi "Cham" e Ryan Steward, Junior Stars, 14 gols em 2010/11). Fonte: RSSSF, com as páginas
+   `tabless/stmartinAA.html` até 2008/09 e, de 2009/10 em diante, a seção de Saint-Martin das páginas das Antilhas Francesas
+   (`tablesf/frantAAAA.html`). A ESPN não cobre a liga. O campeão bate com a lista em todas as edições. As 4 edições com
+   todos os jogos da fase de liga (2013/14, 2015/16, 2016/17 e 2020/21) fecham com as tabelas da página. Fica 1 divergência,
+   que é da própria página: 2018/19, na linha do United Stars.
+2. **Commit:** o deste recado (`Coleta CONCACAF: os 6 territórios fora do ranking (guf-1, glp-1, mtq-1, sxm-1, smn-1, bon-1)`).
+3. **Teste de carga:** `smn-1: 54 edições, 308 jogos, 22 clubes novos -> OK` (0 clubes fora da classificação; 2 linhas de
+   tabela não lidas, de competições que ficam de fora: a Division d'Excellence 2013/14 e o torneio de clubes de Saint-Martin
+   e Sint Maarten de 2000/01).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/smn-1/pacote/`;
+   - **país novo: Saint-Martin (`SMN`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - o `paises.csv` traz também **Sint Maarten (`SXM`)**, de 2 clubes do grupo B de 1970 (Antillian Racing Club e Shell
+     (Sint Maarten)). Conferir o nome com o pacote da `sxm-1`;
+   - o `edicoes.csv` traz as colunas `pontos_empate` e `pontos_derrota` (3-2-1 em 1999/00 e 2000/01; 4-2-1 de 2008/09 em
+     diante); `pontos_vitoria` fica em branco nas edições só com o campeão até 2007/08;
+   - escudos pelo ogol: rodar `baixar_escudos.py --ogol` para a `smn-1` (calendários em `data/cache/ogol-smn-1/`, 48
+     temporadas, de 1970/71 a 2022/23; 9 clubes com nome no ogol);
+   - 1970 e 2018/19 não têm campeão: o painel deve mostrar "campeão desconhecido" em 1970 e "abandonado" em 2018/19.
+5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
+   - entram os 52 títulos e as duas edições sem campeão (1970, 2018/19);
+   - 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas; depois de 2021/22 a temporada é por ano ("2023");
+   - em 1999/00 (quadrangular), 2014/15, 2015/16 ("SMFA Playoff") e 2020/21 entram a fase regular e a fase final, que
+     decidiu o título;
+   - ficam fora a liga de Saint-Barthélemy, a Division d'Excellence, a Ligue du Nord 2008/09, as copas, a Rencontre des
+     Champions 2023 e a 2ª divisão;
+   - identidades: Orléans Attackers = Attackers = Attackers SM; Saint-Louis Stars = St.-Louis = Saint-Louis ACSM; Junior
+     Stars = Junior; FC Marigot A = FC Marigot e FC Marigot B à parte (2016/17); presumidos o Juniors (= Junior Stars) e o
+     Concordia (= FC Concordia) de 1970;
+   - homônimos com o lugar: Sporting Club (Saint-Martin), Tigers (Saint-Martin), Jeunesse (Saint-Martin), Dynamo
+     (Saint-Martin), Shell (Sint Maarten).
+6. **O que não deu para coletar:**
+   - 39 anos só com o campeão (1970/71 a 1998/99, 2001/02, 2003/04 a 2007/08, 2021/22 e 2023/24);
+   - 1970 só com as tabelas dos grupos, e 2000/01 e 2024/25 só com a tabela final;
+   - parte dos jogos em 1999/00, 2002/03, 2008/09 a 2012/13, 2014/15 e 2023; em 2020/21, uma semifinal e o placar da final;
+   - autores dos gols, hora, estádio e cartões.
+   Fonte que resolveria: a Ligue de Football de Saint-Martin (saintmartinfootball.com) ou os jornais locais da época.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1999/00: a tabela de confrontos simétrica do quadrangular, lida só na metade de cima e sem mando, e o W.O. duplo de
+     Jah Rebels x Orléans Attackers como não disputado;
+   - as classificações escritas à mão (`TOPO_PAGINA`: 1970, 2002/03, 2010/11 e 2011/12) e as linhas do fim
+     (`FIM_DA_CLASSIFICACAO`: a 1ª fase de 1999/00 e os desistentes de 2000/01);
+   - 2011/12: os dois "annulled?" anulados (o FC Concordia terminou invicto); 2020/21: o "possibly annulled" valendo;
+   - 2009/10 e 2012/13 sem vice (tabelas da 6ª e da 3ª rodada);
+   - as identidades presumidas de 1970 (Juniors e Concordia).
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 48 achados. Nenhum virou conserto;
+   2 consertos vieram da conferência à mão (a rodada que os jogos do SMFA Playoff de 2015/16 herdavam e o "[forfeit
+   Marigot]" de 2018/19 como W.O.). As datas em dúvida ou herdadas ("[tba]", "[Mar ?]", "Round 8 [Mar 25?]", "[Jan 29,30]",
+   "[dates?; originally fixtured ...]") já tinham virado "[date unknown]" antes da varredura. Os 48 que ficam são esperados:
+   - 42 de "na classificação sem jogar", nas edições sem jogos (só o campeão, só a tabela ou as tabelas dos grupos) e nos
+     clubes de 1999/00 e 2002/03 que só aparecem nas tabelas;
+   - 1 de "jogou e não está na classificação" em 2023: 1 placar e só o campeão declarado;
+   - "pódio x final" e "classificação x final" em 2015/16: a disputa do 3º lugar e a final foram no mesmo dia, 22/05;
+   - "jogo repetido" e 2 de "clube 2 jogos no mesmo dia" em 2015/16: FC Concordia x Orléans Attackers aparece em 19/03 na
+     5ª e na 10ª rodada, as duas contadas na tabela final, que fecha. É também a única data repetida.
+8. **Próxima competição:** os 6 territórios fora do ranking foram coletados juntos (multiagente, 23/12): a CONCACAF fica completa na 1ª divisão.
+
+## Recado de fim de coleta — bon-1 — 23/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Bonairiano (`bon-1`), 52 edições: os 51 títulos oficiais da liga da B.V.B. (F.F.B. desde 1988) na lista de campeões da RSSSF (`bonairechamp.html`, com o vice desde 1967/68), de 1960/61 a 2024/25, e 2019/20, abandonado pela covid-19, sem campeão. São 1.258 jogos, 15 clubes e 379 gols com autor. Fonte: RSSSF. De 1967 a 2010 a liga está nas seções "Bonaire" das páginas das Antilhas Holandesas (`nedantAA.html`, e também aruba67 e aruba68); de 2013 em diante, na seção "Kampionato" das páginas `bonaireAAAA.html`. A ESPN não cobre a liga. O campeão bate com a lista em todas as edições, e as 17 edições com todos os jogos (1968/69, 2003/04, 2006/07 a 2010 e 2013 a 2024/25, com 2019/20 até a parada) fecham com as tabelas da página.
+2. **Commit:** o deste recado (`Coleta CONCACAF: os 6 territórios fora do ranking (guf-1, glp-1, mtq-1, sxm-1, smn-1, bon-1)`).
+3. **Teste de carga:** `bon-1: 52 edições, 1258 jogos, 15 clubes novos -> OK` (0 clubes fora da classificação). Há 7 linhas de tabela não lidas, todas esperadas: a Kopa MCB 2015, o Torneo ACM 2009 e a Kopa Antiano 1977/78, que são outras competições das páginas, e a tabela da metade de 2015/16, com o Estrellas, que desistiu e teve os jogos anulados.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/bon-1/pacote/`;
+   - **país novo: Bonaire (`BOE`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos pelo ogol: calendários em `data/cache/ogol-bon-1/` (57 temporadas no menu, de 1962 a 2021/22; download em
+     andamento em 23/12: os nomes do ogol entram no `clubes.csv` num commit seguinte); poucos escudos (em 2021, só o Real Rincon);
+   - a 2019/20 fica sem campeão e sem vice (abandonada); a classificação é a tabela da parada;
+   - liga de dado mínimo até 2012: muitos anos só com o campeão e o vice.
+5. **Decisões** (23/12, opção A do escopo, escolhida pelo Guilherme):
+   - entram os 51 títulos oficiais e 2019/20; ficam fora os três torneios de transição que a lista não conta (2000/01, 2002/03 e 2005/06), os anos sem liga (1964/65, 1966/67, 1973/74, 1982 e 2011) e a 2025/26, suspensa em junho de 2026, sem campeão;
+   - das páginas das Antilhas, só a seção "Bonaire <temporada>": Curaçao, Aruba e a Kopa Antiano ficam de fora; na nedant02, o "Bonaire 2001" é o torneio de transição e fica fora (entra o "Bonaire 2002", que é a 2001/02);
+   - em 2007/08 entra só o campeonato da FFB, com a liga unificada (os jogos de antes da unificação valem); a Pre-Temporada e a liga da FDF, abandonada, ficam fora;
+   - também ficam fora as copas (Kopa MCB, Kopa FFB/FFB Cup, Super Cup, Day Cup, Torneo 60 Aña) e as divisões de baixo (A-Klasse e B-Klasse);
+   - identidades: Real Rincon = Real (Rincon) = SV Real; Atlétiko Tera Corá = ATC = A.T.C. = SV Atlético (Tera Kòrá); Estrellas = SV Estrellas; o Atlétiko Flamingo (clube novo em 2008) fica separado do Flamingo dos anos 60 a 80;
+   - homônimos com o país: Juventus, Vitesse, Uruguay, Young Boys, Independiente, Deportivo e Flamingo (Bonaire).
+6. **O que não deu para coletar:**
+   - 24 anos só com o campeão (17 deles com o vice), sem os jogos;
+   - 4 anos só com as tabelas: 1967/68 (só a ordem dos quatro primeiros), 1973, 1974/75 e 1999/00;
+   - 7 anos com parte dos jogos: 1976, 1977, 1983, 1988 (a final sem placar), 1997, 2001/02 e 2004/05;
+   - as finais de 1996 e 2012, que a lista dá sem data nem mando;
+   - hora, estádio e cartões.
+   Fonte que resolveria: os jornais que a RSSSF usa (Amigoe di Curaçao, no Delpher) ou a F.F.B.
+7. **Onde a revisão deve olhar primeiro:**
+   - as classificações montadas com a tabela da fase final e a da fase regular, nas edições com parte dos jogos: 1977, 1999/00, 2001/02 e 2004/05 (`COMPLETA_COM` no `importar.py`);
+   - os ajustes de pontos das tabelas, que a página não explica: -2 para o S.U.N.T. em 1973 e +3 para o Juventus em 2007/08;
+   - 2007/08: o Uruguay 4-3 ATC, em que a decisão de dar o jogo ao ATC foi revogada (vale o 4-3, como a tabela);
+   - o Flamingo x Atlétiko Flamingo, separados sem fonte.
+   Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa cópia do banco): 37 achados; 3 viraram consertos. Em 2001/02, o W.O. ATC x Real Rincon, sem data, herdava o 25/08 (dois achados de "2 jogos no mesmo dia"). Em 1977, os triangulares da decisão tinham a fase "Final" e agora são "Fase final" e as duas repetições. Antes da varredura já tinham sido consertadas as datas herdadas que ela não pega: "Moved Matches [Apr/May]" e "[Jul 29-Aug 3]" em 2007/08, "[Mar]" e "[Apr]" em 2004/05, e as notas da coluna da direita grudadas na linha da data de baixo, em 1968/69, 2006/07, 2007/08, 2009, 2010, 2014, 2016/17 e 2024/25. Os 34 que ficam são esperados:
+   - 31 de "na classificação sem jogar": as 28 edições sem jogos e 1983, 1988 e 2001/02, com parte dos jogos;
+   - 2 de "jogou e não está na classificação": 1976, só com o 1º jogo e a decisão do título, sem tabela; e o Estrellas de 2015/16, que desistiu e teve os jogos anulados;
+   - 1 de "2 jogos no mesmo dia": o Vitesse em 21/04/2010, que completou nesse dia dois jogos abandonados, como a página põe.
+8. **Próxima competição:** os 6 territórios fora do ranking foram coletados juntos (multiagente, 23/12): a CONCACAF fica completa na 1ª divisão.

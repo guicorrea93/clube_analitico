@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 653 (652 com placar); **gols:** 2898; **gols com autor:** 12 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 128 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
 - **Observação da competição:** Liga nacional de Anguila (AFA; League, AFA League Competition, National Football League, Premier League e AFA Football League) de 1997/98 a 2026, uma edição por título da lista de campeões da RSSSF (26 títulos), e 2019, abandonada sem campeão. 1999/00 não foi disputada (furacão Lenny). Até 2011/12 quase só o campeão e o topo da tabela; de 2012/13 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras

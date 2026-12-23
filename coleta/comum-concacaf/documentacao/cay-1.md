@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3074 (2941 com placar); **gols:** 11681; **gols com autor:** 409 (4%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 727 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
 - **Observação da competição:** Liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), uma edição por título da lista de campeões da RSSSF (55 títulos; 1982/83 não houve liga), com os playoffs de campeonato como fases. Até 2007/08 quase sempre só parte dos jogos (fonte de jornal); de 2008/09 em diante os jogos completos, menos 2011/12, 2022, 2022/23 e 2024/25.
 
 ## 2. Edições, fontes e regras

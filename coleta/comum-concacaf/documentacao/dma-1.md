@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1343 (1303 com placar); **gols:** 5048; **gols com autor:** 1 (0%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 312 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
 - **Observação da competição:** Liga nacional de Dominica (Division I até 1987; Premier League depois) de 1958 a 2026, uma edição por título da lista de campeões da RSSSF (59 títulos; 1985 dividido entre Kensborough United e Harlem Bombers), e 1975, 2017/18 e 2021, abandonados sem campeão. Até 2011/12 quase só o campeão, a tabela ou os jogos conhecidos; de 2012/13 em diante os jogos rodada a rodada das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras

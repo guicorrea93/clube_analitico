@@ -57,6 +57,14 @@ EDICAO_ATUAL = {
     "tca-1": "/edicao/liga-ilhas-turcas-e-caicos-2026-27/228475",
     "bah-1": "/edicao/liga-bahamas-2023/179277",
     "vgb-1": "/edicao/bvifa-national-league-2026-27/228095",
+    # 23/12/2026, os 6 territórios fora do ranking (etapa 1 do multiagente; o ogol às vezes devolve outra liga no mesmo endereço:
+    # conferir o <title> de edicao_atual.html)
+    "guf-1": "/edicao/liga-da-guiana-francesa-2026-27/222067",
+    "glp-1": "/edicao/division-d-honneur-2026-27/223631",
+    "mtq-1": "/edicao/liga-martinica-2025-26/206445",
+    "sxm-1": "/edicao/campeonato-de-sao-martinho-paises-baixos-2022/181761",
+    "smn-1": "/edicao/saint-martin-ligue-2020-21/163996",
+    "bon-1": "/edicao/kampionato-2021/165052",
     "usa-1": "/edicao/major-league-soccer-2026/210285",   # USA1-015 (10/12/2026; só a MLS: a NASL e a ASL não estão no ogol)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)

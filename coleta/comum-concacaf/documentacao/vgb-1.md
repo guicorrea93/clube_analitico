@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1034 (1013 com placar); **gols:** 4545; **gols com autor:** 618 (14%); **cartões:** 0.
 - **Clubes:** 18; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 16 edições; **tabelas publicadas guardadas para conferência:** 172 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
 - **Observação da competição:** Liga nacional das Ilhas Virgens Britânicas (Tortola e Virgin Gorda juntas) de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF (16 títulos; 2018/19 não foi disputado), com os torneios de 9 por lado de 2014/15 e 2015/16, que a lista põe na liga nacional. As ligas de Tortola (1968-2005) e de Virgin Gorda (1996-2008) ficam de fora. 2009/10, 2011/12, 2013/14 e os de 9 por lado com parte dos jogos; as outras temporadas com todos os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras

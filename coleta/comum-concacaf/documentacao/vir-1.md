@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 150 (132 com placar); **gols:** 612; **gols com autor:** 74 (12%); **cartões:** 0.
 - **Clubes:** 18; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 21 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
 - **Observação da competição:** Título nacional das Ilhas Virgens Americanas, uma edição por título da seção "Overall championship" da lista de campeões da RSSSF (18 títulos de 1997/98 a 2025, com o vice), e 2019/20, abandonada pela covid-19. Só a fase nacional: até 2016/17, em 2022/23, 2024 e 2025 o quadrangular final entre os 2 primeiros da liga de Saint Croix e os 2 de Saint Thomas/Saint John (semifinais, 3º lugar e final); 2018/19 e 2019/20 a Premier League com clubes das duas ilhas. As ligas das ilhas ficam de fora; 1997/98 só com o campeão e o vice.
 
 ## 2. Edições, fontes e regras

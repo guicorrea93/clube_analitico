@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 916 (884 com placar); **gols:** 4124; **gols com autor:** 122 (3%); **cartões:** 0.
 - **Clubes:** 29; **artilheiros:** 1 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 970f7a5d.
 - **Observação da competição:** Títulos nacionais das Bahamas da lista de campeões da RSSSF (26, de 1991/92 a 2025/26) e 2020, abandonado sem campeão. De 1991/92 a 2002/03 o título saía de uma final entre os campeões da liga de New Providence (Nassau) e da de Grand Bahama: a edição é só essa final (o jogo em 5 anos; nos outros, só o campeão). De 2008/09 em diante a BFA Senior League, a liga nacional que nasceu da fusão das duas, com os jogos das páginas da RSSSF (2009/10, 2015/16 e 2016/17 com parte dos jogos).
 
 ## 2. Edições, fontes e regras

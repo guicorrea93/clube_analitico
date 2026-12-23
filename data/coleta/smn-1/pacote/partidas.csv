@@ -1,0 +1,309 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+1999-00-0001,1999/00,Fase final,,,,,Junior Stars,Sporting Club (Saint-Martin),2,1,,,,,,,RSSSF,rsssf:stmartin00:40,,mando não conhecido (tabela de confrontos simétrica)
+1999-00-0002,1999/00,Fase final,,,,,Junior Stars,Jah Rebels,3,0,,,,,,,RSSSF,rsssf:stmartin00:40,,mando não conhecido (tabela de confrontos simétrica)
+1999-00-0003,1999/00,Fase final,,,,,Junior Stars,Orléans Attackers,5,0,,,,,,,RSSSF,rsssf:stmartin00:40,,mando não conhecido (tabela de confrontos simétrica)
+1999-00-0004,1999/00,Fase final,,,,,Sporting Club (Saint-Martin),Jah Rebels,0,2,,,,,,,RSSSF,rsssf:stmartin00:41,,mando não conhecido (tabela de confrontos simétrica)
+1999-00-0005,1999/00,Fase final,,,,,Sporting Club (Saint-Martin),Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:stmartin00:41,,decidido fora de campo; mando não conhecido (tabela de confrontos simétrica)
+1999-00-0006,1999/00,Fase final,,,,,Jah Rebels,Orléans Attackers,,,,,n/p,,,,RSSSF,rsssf:stmartin00:42,,"os dois clubes perderam por W.O. (""Orléans and Rebels both forfeited their encounter""; 0-3 para os dois, sem pontos); mando não conhecido (tabela de confrontos simétrica)"
+2002-03-0001,2002/03,Fase única,,18,2003-04-06,,Junior Stars,FC Marigot,,,,,wo,,,,RSSSF,rsssf:stmartin03:15,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
+2008-09-0001,2008/09,Fase única,,8,2009-03-20,,Junior Stars,FC Marigot,1,3,,,,,,,RSSSF,rsssf:stmartin09:42,,
+2008-09-0002,2008/09,Fase única,,8,2009-03-21,,Mixte Stars,FC Concordia,4,5,,,,,,,RSSSF,rsssf:stmartin09:44,,
+2008-09-0003,2008/09,Fase única,,8,2009-03-21,,Tigers (Saint-Martin),FC Flamingo,1,0,,,,,,,RSSSF,rsssf:stmartin09:45,,
+2008-09-0004,2008/09,Fase única,,8,2009-03-22,,Juventus de Saint-Martin,Saint-Louis Stars,2,5,,,,,,,RSSSF,rsssf:stmartin09:47,,
+2008-09-0005,2008/09,Fase única,,8,2009-03-22,,Orléans Attackers,United Stars,2,0,,,,,,,RSSSF,rsssf:stmartin09:48,,
+2008-09-0006,2008/09,Fase única,,9,,,Saint-Louis Stars,Tigers (Saint-Martin),3,1,,,,,,,RSSSF,rsssf:stmartin09:51,,
+2008-09-0007,2008/09,Fase única,,9,,,United Stars,FC Marigot,1,1,,,,,,,RSSSF,rsssf:stmartin09:52,,
+2008-09-0008,2008/09,Fase única,,9,,,FC Concordia,Junior Stars,4,1,,,,,,,RSSSF,rsssf:stmartin09:53,,
+2008-09-0009,2008/09,Fase única,,9,,,Orléans Attackers,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:stmartin09:54,,
+2008-09-0010,2008/09,Fase única,,9,,,FC Flamingo,Mixte Stars,3,0,,,awd,,,,RSSSF,rsssf:stmartin09:55,,decidido fora de campo; awarded 3-0
+2009-10-0001,2009/10,Fase única,,1,,,Saint-Louis Stars,FC Marigot,0,3,,,awd,,,,RSSSF,rsssf:frant2010:2456,,"decidido fora de campo; awarded 0-3, forfeit"
+2009-10-0002,2009/10,Fase única,,1,,,Orléans Attackers,Junior Stars,2,1,,,,,,,RSSSF,rsssf:frant2010:2457,,
+2009-10-0003,2009/10,Fase única,,1,,,United Stars,FC Concordia,1,1,,,,,,,RSSSF,rsssf:frant2010:2458,,
+2009-10-0004,2009/10,Fase única,,2,,,Junior Stars,FC Marigot,1,1,,,,,,,RSSSF,rsssf:frant2010:2461,,
+2009-10-0005,2009/10,Fase única,,2,,,United Stars,Orléans Attackers,1,1,,,,,,,RSSSF,rsssf:frant2010:2462,,
+2009-10-0006,2009/10,Fase única,,2,,,FC Concordia,Saint-Louis Stars,3,0,,,awd,,,,RSSSF,rsssf:frant2010:2463,,"decidido fora de campo; awarded 3-0, forfeit"
+2009-10-0007,2009/10,Fase única,,6,,,United Stars,Orléans Attackers,1,2,,,,,,,RSSSF,rsssf:frant2010:2477,,
+2009-10-0008,2009/10,Fase única,,6,,,FC Concordia,Junior Stars,1,1,,,,,,,RSSSF,rsssf:frant2010:2478,,
+2009-10-0009,2009/10,Fase única,,6,,,FC Marigot,Saint-Louis Stars,1,1,,,,,,,RSSSF,rsssf:frant2010:2479,,
+2010-11-0001,2010/11,Fase única,,1,2011-01-14,,FC Concordia,United Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1379,,
+2010-11-0002,2010/11,Fase única,,1,2011-01-15,,Orléans Attackers,Junior Stars,1,3,,,,,,,RSSSF,rsssf:frant2011:1381,,
+2010-11-0003,2010/11,Fase única,,1,2011-01-16,,Saint-Louis Stars,Juventus de Saint-Martin,2,2,,,,,,,RSSSF,rsssf:frant2011:1383,,
+2010-11-0004,2010/11,Fase única,,2,2011-01-21,,FC Marigot,Orléans Attackers,1,1,,,,,,,RSSSF,rsssf:frant2011:1388,,
+2010-11-0005,2010/11,Fase única,,2,2011-01-22,,FC Concordia,Saint-Louis Stars,9,0,,,,,,,RSSSF,rsssf:frant2011:1390,,
+2010-11-0006,2010/11,Fase única,,2,2011-01-23,,United Stars,Juventus de Saint-Martin,1,5,,,,,,,RSSSF,rsssf:frant2011:1392,,
+2010-11-0007,2010/11,Fase única,,3,2011-01-26,,FC Marigot,Saint-Louis Stars,4,2,,,,,,,RSSSF,rsssf:frant2011:1397,,
+2010-11-0008,2010/11,Fase única,,3,,,United Stars,Junior Stars,1,5,,,,,,,RSSSF,rsssf:frant2011:1399,,
+2010-11-0009,2010/11,Fase única,,3,,,Orléans Attackers,FC Concordia,1,1,,,,,,,RSSSF,rsssf:frant2011:1400,,
+2010-11-0010,2010/11,Fase única,,4,2011-02-11,,Orléans Attackers,United Stars,1,2,,,,,,,RSSSF,rsssf:frant2011:1405,,
+2010-11-0011,2010/11,Fase única,,4,2011-02-12,,Junior Stars,Juventus de Saint-Martin,6,0,,,,,,,RSSSF,rsssf:frant2011:1407,,
+2010-11-0012,2010/11,Fase única,,4,,,FC Marigot,FC Concordia,,,,,wo,,,,RSSSF,rsssf:frant2011:1409,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2010-11-0013,2010/11,Fase única,,5,2011-02-18,,FC Marigot,United Stars,3,3,,,,,,,RSSSF,rsssf:frant2011:1414,,
+2010-11-0014,2010/11,Fase única,,5,2011-02-19,,FC Concordia,Juventus de Saint-Martin,2,3,,,,,,,RSSSF,rsssf:frant2011:1416,,
+2010-11-0015,2010/11,Fase única,,5,2011-02-20,,Saint-Louis Stars,Junior Stars,0,8,,,,,,,RSSSF,rsssf:frant2011:1418,,
+2010-11-0016,2010/11,Fase única,,6,2011-02-25,,Junior Stars,FC Marigot,4,3,,,,,,,RSSSF,rsssf:frant2011:1423,,
+2010-11-0017,2010/11,Fase única,,6,2011-02-26,,Saint-Louis Stars,United Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1425,,
+2010-11-0018,2010/11,Fase única,,6,2011-02-27,,Orléans Attackers,Juventus de Saint-Martin,0,1,,,,,,,RSSSF,rsssf:frant2011:1427,,
+2010-11-0019,2010/11,Fase única,,7,2011-03-18,,Junior Stars,FC Concordia,,,,,wo,,,,RSSSF,rsssf:frant2011:1431,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
+2010-11-0020,2010/11,Fase única,,7,2011-03-18,,Saint-Louis Stars,Orléans Attackers,,,,,wo,,,,RSSSF,rsssf:frant2011:1432,,vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)
+2010-11-0021,2010/11,Fase única,,7,2011-03-18,,FC Marigot,Juventus de Saint-Martin,,,,,wo,,,,RSSSF,rsssf:frant2011:1433,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
+2010-11-0022,2010/11,Fase única,,8,,,FC Concordia,FC Marigot,1,6,,,,,,,RSSSF,rsssf:frant2011:1437,,
+2010-11-0023,2010/11,Fase única,,8,,,Juventus de Saint-Martin,Junior Stars,2,2,,,,,,,RSSSF,rsssf:frant2011:1438,,
+2010-11-0024,2010/11,Fase única,,8,,,United Stars,Orléans Attackers,0,3,,,,,,,RSSSF,rsssf:frant2011:1439,,
+2010-11-0025,2010/11,Fase única,,9,2011-04-08,,Saint-Louis Stars,FC Concordia,,,,,wo,,,,RSSSF,rsssf:frant2011:1444,,vitória do FC Concordia sem placar conhecido (a página diz só quem venceu)
+2010-11-0026,2010/11,Fase única,,9,2011-04-09,,Juventus de Saint-Martin,United Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1446,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
+2010-11-0027,2010/11,Fase única,,10,2011-04-15,,Orléans Attackers,FC Concordia,4,1,,,,,,,RSSSF,rsssf:frant2011:1453,,
+2010-11-0028,2010/11,Fase única,,10,2011-04-17,,United Stars,Junior Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1455,,
+2010-11-0029,2010/11,Fase única,,10,2011-04-29,,Saint-Louis Stars,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2011:1457,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2010-11-0030,2010/11,Fase única,,11,2011-04-26,,Juventus de Saint-Martin,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2011:1462,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2010-11-0031,2010/11,Fase única,,11,2011-04-27,,FC Concordia,Junior Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1464,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
+2010-11-0032,2010/11,Fase única,,11,,,Orléans Attackers,Saint-Louis Stars,,,,,wo,,,,RSSSF,rsssf:frant2011:1466,,W.O.: vitória do Orléans Attackers (a tabela conta a vitória sem gols)
+2010-11-0033,2010/11,Fase única,,12,,,Junior Stars,Saint-Louis Stars,4,0,,,,,,,RSSSF,rsssf:frant2011:1471,,
+2010-11-0034,2010/11,Fase única,,12,,,Juventus de Saint-Martin,FC Concordia,0,0,,,,,,,RSSSF,rsssf:frant2011:1472,,
+2010-11-0035,2010/11,Fase única,,14,,,Junior Stars,Orléans Attackers,0,0,,,,,,,RSSSF,rsssf:frant2011:1487,,
+2011-12-0001,2011/12,Fase única,,1,2011-11-05,,Juventus de Saint-Martin,FC Marigot,1,0,,,,,,,RSSSF,rsssf:frant2012:1380,,
+2011-12-0002,2011/12,Fase única,,1,2011-11-05,,FC Concordia,Junior Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1381,,
+2011-12-0003,2011/12,Fase única,,1,2011-11-05,,Orléans Attackers,Saint-Louis Stars,3,0,,,,,,,RSSSF,rsssf:frant2012:1382,,
+2011-12-0004,2011/12,Fase única,,2,2011-11-18,,FC Marigot,FC Concordia,0,4,,,awd,,,,RSSSF,rsssf:frant2012:1387,,decidido fora de campo; awarded 0-4 (inferred)
+2011-12-0005,2011/12,Fase única,,2,2011-11-19,,United Stars,Orléans Attackers,1,4,,,,,,,RSSSF,rsssf:frant2012:1389,,
+2011-12-0006,2011/12,Fase única,,2,2011-11-20,,Junior Stars,Juventus de Saint-Martin,2,1,,,,,,,RSSSF,rsssf:frant2012:1391,,
+2011-12-0007,2011/12,Fase única,,3,,,Junior Stars,United Stars,4,0,,,awd,,,,RSSSF,rsssf:frant2012:1396,,decidido fora de campo; awarded 4-0
+2011-12-0008,2011/12,Fase única,,3,2011-11-25,,FC Marigot,Saint-Louis Stars,5,0,,,,,,,RSSSF,rsssf:frant2012:1398,,inferred
+2011-12-0009,2011/12,Fase única,,3,,,Orléans Attackers,FC Concordia,,,,,n/p,,,,RSSSF,rsssf:frant2012:1400,,jogo anulado (3-0); annulled?
+2011-12-0010,2011/12,Fase única,,4,2011-12-02,,FC Marigot,United Stars,3,3,,,,,,,RSSSF,rsssf:frant2012:1405,,
+2011-12-0011,2011/12,Fase única,,4,2011-12-03,,Juventus de Saint-Martin,FC Concordia,2,7,,,,,,,RSSSF,rsssf:frant2012:1407,,
+2011-12-0012,2011/12,Fase única,,4,2011-12-04,,Saint-Louis Stars,Junior Stars,1,4,,,,,,,RSSSF,rsssf:frant2012:1409,,
+2011-12-0013,2011/12,Fase única,,5,2011-12-10,,FC Concordia,Saint-Louis Stars,4,1,,,,,,,RSSSF,rsssf:frant2012:1414,,
+2011-12-0014,2011/12,Fase única,,5,,,Orléans Attackers,FC Marigot,,,,,wo,,,,RSSSF,rsssf:frant2012:1416,,vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)
+2011-12-0015,2011/12,Fase única,,5,,,United Stars,Juventus de Saint-Martin,,,,,wo,,,,RSSSF,rsssf:frant2012:1417,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
+2011-12-0016,2011/12,Fase única,,6,2012-01-14,,United Stars,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2012:1424,,
+2011-12-0017,2011/12,Fase única,,6,2012-01-15,,Junior Stars,Orléans Attackers,1,1,,,,,,,RSSSF,rsssf:frant2012:1426,,
+2011-12-0018,2011/12,Fase única,,7,,,Orléans Attackers,Juventus de Saint-Martin,2,1,,,,,,,RSSSF,rsssf:frant2012:1430,,
+2011-12-0019,2011/12,Fase única,,7,,,Junior Stars,FC Marigot,5,0,,,,,,,RSSSF,rsssf:frant2012:1431,,
+2011-12-0020,2011/12,Fase única,,7,,,Saint-Louis Stars,United Stars,1,4,,,,,,,RSSSF,rsssf:frant2012:1432,,
+2011-12-0021,2011/12,Fase única,,8,2012-03-02,,Juventus de Saint-Martin,Junior Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1437,,
+2011-12-0022,2011/12,Fase única,,8,2012-03-03,,Orléans Attackers,United Stars,0,0,,,,,,,RSSSF,rsssf:frant2012:1439,,
+2011-12-0023,2011/12,Fase única,,8,2012-03-04,,FC Marigot,FC Concordia,3,3,,,,,,,RSSSF,rsssf:frant2012:1441,,
+2011-12-0024,2011/12,Fase única,,9,2012-03-09,,FC Concordia,Saint-Louis Stars,5,0,,,,,,,RSSSF,rsssf:frant2012:1458,,
+2011-12-0025,2011/12,Fase única,,9,2012-03-10,,Juventus de Saint-Martin,United Stars,1,0,,,,,,,RSSSF,rsssf:frant2012:1460,,
+2011-12-0026,2011/12,Fase única,,9,2012-03-11,,FC Marigot,Orléans Attackers,3,1,,,,,,,RSSSF,rsssf:frant2012:1462,,
+2011-12-0027,2011/12,Fase única,,10,2012-03-30,,Junior Stars,United Stars,3,2,,,,,,,RSSSF,rsssf:frant2012:1467,,
+2011-12-0028,2011/12,Fase única,,10,2012-03-31,,FC Marigot,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:frant2012:1469,,
+2011-12-0029,2011/12,Fase única,,10,2012-04-01,,FC Concordia,Orléans Attackers,,,,,n/p,,,,RSSSF,rsssf:frant2012:1471,,jogo anulado (3-5); annulled?
+2011-12-0030,2011/12,Fase única,,11,,,Junior Stars,FC Concordia,1,2,,,,,,,RSSSF,rsssf:frant2012:1475,,
+2011-12-0031,2011/12,Fase única,,11,,,FC Marigot,Juventus de Saint-Martin,1,0,,,,,,,RSSSF,rsssf:frant2012:1476,,
+2011-12-0032,2011/12,Fase única,,11,,,Saint-Louis Stars,Orléans Attackers,0,3,,,,,,,RSSSF,rsssf:frant2012:1477,,
+2011-12-0033,2011/12,Fase única,,14,2012-05-20,,FC Concordia,Orléans Attackers,0,0,,,,,,,RSSSF,rsssf:frant2012:1486,,
+2012-13-0001,2012/13,Fase única,,1,2012-11-16,,FC Concordia,FC Marigot,0,2,,,,,,,RSSSF,rsssf:frant2013:1602,,
+2012-13-0002,2012/13,Fase única,,1,2012-11-17,,United Stars,Orléans Attackers,0,5,,,,,,,RSSSF,rsssf:frant2013:1604,,
+2012-13-0003,2012/13,Fase única,,1,2012-11-18,,Junior Stars,Juventus de Saint-Martin,2,0,,,,,,,RSSSF,rsssf:frant2013:1606,,
+2012-13-0004,2012/13,Fase única,,2,2012-11-25,,Orléans Attackers,Junior Stars,2,1,,,,,,,RSSSF,rsssf:frant2013:1612,,
+2012-13-0005,2012/13,Fase única,,2,,,FC Marigot,Saint-Louis Stars,3,0,,,,,,,RSSSF,rsssf:frant2013:1614,,
+2012-13-0006,2012/13,Fase única,,2,,,FC Concordia,United Stars,3,1,,,,,,,RSSSF,rsssf:frant2013:1616,,
+2012-13-0007,2012/13,Fase única,,3,2012-11-30,,FC Marigot,Junior Stars,1,2,,,,,,,RSSSF,rsssf:frant2013:1622,,
+2012-13-0008,2012/13,Fase única,,3,2012-12-01,,Saint-Louis Stars,FC Concordia,2,1,,,,,,,RSSSF,rsssf:frant2013:1624,,
+2012-13-0009,2012/13,Fase única,,3,2012-12-01,,FC Flamingo,United Stars,4,2,,,,,,,RSSSF,rsssf:frant2013:1625,,
+2012-13-0010,2012/13,Fase única,,3,2012-12-02,,Juventus de Saint-Martin,Orléans Attackers,1,3,,,,,,,RSSSF,rsssf:frant2013:1627,,inferred; reported 3-1
+2013-14-0001,2013/14,Fase única,,1,2013-11-15,,United Stars,FC Concordia,1,4,,,,,,,RSSSF,rsssf:frant2014:1556,,
+2013-14-0002,2013/14,Fase única,,1,2013-11-16,,FC Marigot,Saint-Louis Stars,2,3,,,,,,,RSSSF,rsssf:frant2014:1558,,
+2013-14-0003,2013/14,Fase única,,1,2013-11-17,,Junior Stars,Orléans Attackers,2,1,,,,,,,RSSSF,rsssf:frant2014:1560,,
+2013-14-0004,2013/14,Fase única,,2,2013-11-22,,Orléans Attackers,Juventus de Saint-Martin,5,0,,,,,,,RSSSF,rsssf:frant2014:1565,,
+2013-14-0005,2013/14,Fase única,,2,2013-11-23,,Saint-Louis Stars,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2014:1567,,
+2013-14-0006,2013/14,Fase única,,2,2013-11-24,,FC Marigot,Junior Stars,2,3,,,,,,,RSSSF,rsssf:frant2014:1569,,
+2013-14-0007,2013/14,Fase única,,3,2013-11-29,,FC Marigot,United Stars,2,2,,,,,,,RSSSF,rsssf:frant2014:1574,,
+2013-14-0008,2013/14,Fase única,,3,2013-12-01,,Orléans Attackers,Saint-Louis Stars,1,1,,,,,,,RSSSF,rsssf:frant2014:1576,,
+2013-14-0009,2013/14,Fase única,,3,2013-12-01,,FC Concordia,Juventus de Saint-Martin,2,1,,,,,,,RSSSF,rsssf:frant2014:1577,,
+2013-14-0010,2013/14,Fase única,,4,2013-12-06,,FC Concordia,Junior Stars,3,0,,,,,,,RSSSF,rsssf:frant2014:1582,,
+2013-14-0011,2013/14,Fase única,,4,,,Juventus de Saint-Martin,FC Marigot,0,5,,,,,,,RSSSF,rsssf:frant2014:1584,,
+2013-14-0012,2013/14,Fase única,,4,,,Saint-Louis Stars,United Stars,,,,,wo,,,,RSSSF,rsssf:frant2014:1585,,W.O.: vitória do Saint-Louis Stars (a tabela conta a vitória sem gols); awarded win to St.-Louis; United Stars forfeited
+2013-14-0013,2013/14,Fase única,,5,2013-12-14,,United Stars,Junior Stars,2,2,,,,,,,RSSSF,rsssf:frant2014:1590,,
+2013-14-0014,2013/14,Fase única,,5,2013-12-15,,Juventus de Saint-Martin,Saint-Louis Stars,0,1,,,,,,,RSSSF,rsssf:frant2014:1592,,
+2013-14-0015,2013/14,Fase única,,5,2013-12-15,,Orléans Attackers,FC Concordia,2,1,,,,,,,RSSSF,rsssf:frant2014:1593,,
+2013-14-0016,2013/14,Fase única,,6,2014-01-05,,Orléans Attackers,United Stars,6,1,,,,,,,RSSSF,rsssf:frant2014:1598,,
+2013-14-0017,2013/14,Fase única,,6,,,FC Concordia,FC Marigot,0,4,,,,,,,RSSSF,rsssf:frant2014:1600,,
+2013-14-0018,2013/14,Fase única,,6,2014-06-29,,Juventus de Saint-Martin,Junior Stars,3,0,,,awd,,,,RSSSF,rsssf:frant2014:1602,,"decidido fora de campo; awarded 3-0, Junior Stars forfeited"
+2013-14-0019,2013/14,Fase única,,7,2014-01-10,,Juventus de Saint-Martin,United Stars,1,1,,,,,,,RSSSF,rsssf:frant2014:1607,,
+2013-14-0020,2013/14,Fase única,,7,2014-01-11,,FC Marigot,Orléans Attackers,0,1,,,,,,,RSSSF,rsssf:frant2014:1609,,
+2013-14-0021,2013/14,Fase única,,7,2014-01-12,,Saint-Louis Stars,Junior Stars,1,4,,,,,,,RSSSF,rsssf:frant2014:1611,,
+2013-14-0022,2013/14,Fase única,,8,2014-01-17,,Saint-Louis Stars,United Stars,2,1,,,,,,,RSSSF,rsssf:frant2014:1616,,
+2013-14-0023,2013/14,Fase única,,8,2014-01-19,,FC Marigot,Juventus de Saint-Martin,5,1,,,,,,,RSSSF,rsssf:frant2014:1618,,
+2013-14-0024,2013/14,Fase única,,8,2014-06-28,,FC Concordia,Junior Stars,1,2,,,,,,,RSSSF,rsssf:frant2014:1620,,
+2013-14-0025,2013/14,Fase única,,9,,,United Stars,FC Marigot,0,3,,,awd,,,,RSSSF,rsssf:frant2014:1624,,"decidido fora de campo; awarded 0-3, United Stars forfeited"
+2013-14-0026,2013/14,Fase única,,9,,,FC Concordia,Juventus de Saint-Martin,1,2,,,,,,,RSSSF,rsssf:frant2014:1625,,
+2013-14-0027,2013/14,Fase única,,9,,,Saint-Louis Stars,Orléans Attackers,2,3,,,,,,,RSSSF,rsssf:frant2014:1626,,
+2013-14-0028,2013/14,Fase única,,10,2014-01-31,,Saint-Louis Stars,FC Marigot,1,1,,,,,,,RSSSF,rsssf:frant2014:1631,,
+2013-14-0029,2013/14,Fase única,,10,2014-02-01,,Orléans Attackers,Junior Stars,0,3,,,awd,,,,RSSSF,rsssf:frant2014:1633,,"decidido fora de campo; awarded 0-3, Attackers forfeited"
+2013-14-0030,2013/14,Fase única,,10,2014-02-02,,FC Concordia,United Stars,2,2,,,,,,,RSSSF,rsssf:frant2014:1635,,
+2013-14-0031,2013/14,Fase única,,11,2014-02-13,,FC Marigot,FC Concordia,2,2,,,,,,,RSSSF,rsssf:frant2014:1640,,
+2013-14-0032,2013/14,Fase única,,11,2014-02-15,,Orléans Attackers,United Stars,9,0,,,,,,,RSSSF,rsssf:frant2014:1642,,
+2013-14-0033,2013/14,Fase única,,11,2014-02-16,,Juventus de Saint-Martin,Junior Stars,0,3,,,,,,,RSSSF,rsssf:frant2014:1644,,
+2013-14-0034,2013/14,Fase única,,12,2014-02-22,,United Stars,Juventus de Saint-Martin,1,1,,,,,,,RSSSF,rsssf:frant2014:1649,,
+2013-14-0035,2013/14,Fase única,,12,2014-02-23,,Junior Stars,Saint-Louis Stars,3,2,,,,,,,RSSSF,rsssf:frant2014:1651,,
+2013-14-0036,2013/14,Fase única,,12,2014-02-23,,Orléans Attackers,FC Marigot,3,2,,,,,,,RSSSF,rsssf:frant2014:1652,,
+2013-14-0037,2013/14,Fase única,,13,2014-03-14,,Orléans Attackers,Juventus de Saint-Martin,2,5,,,,,,,RSSSF,rsssf:frant2014:1657,,
+2013-14-0038,2013/14,Fase única,,13,2014-03-15,,Junior Stars,FC Marigot,2,0,,,,,,,RSSSF,rsssf:frant2014:1659,,
+2013-14-0039,2013/14,Fase única,,13,2014-03-16,,FC Concordia,Saint-Louis Stars,2,0,,,,,,,RSSSF,rsssf:frant2014:1661,,
+2013-14-0040,2013/14,Fase única,,14,,,Junior Stars,United Stars,3,0,,,,,,,RSSSF,rsssf:frant2014:1666,,possibly awarded
+2013-14-0041,2013/14,Fase única,,14,2014-03-23,,Saint-Louis Stars,Juventus de Saint-Martin,1,2,,,,,,,RSSSF,rsssf:frant2014:1668,,
+2013-14-0042,2013/14,Fase única,,14,2014-03-23,,FC Concordia,Orléans Attackers,4,1,,,,,,,RSSSF,rsssf:frant2014:1669,,
+2013-14-0043,2013/14,Fase única,,15,2014-03-29,,Orléans Attackers,United Stars,2,0,,,,,,,RSSSF,rsssf:frant2014:1674,,
+2013-14-0044,2013/14,Fase única,,15,2014-03-30,,Junior Stars,Juventus de Saint-Martin,4,2,,,,,,,RSSSF,rsssf:frant2014:1676,,
+2013-14-0045,2013/14,Fase única,,15,2014-03-30,,FC Marigot,FC Concordia,4,0,,,,,,,RSSSF,rsssf:frant2014:1677,,
+2013-14-0046,2013/14,Fase única,,16,,,United Stars,FC Concordia,0,3,,,awd,,,,RSSSF,rsssf:frant2014:1682,,decidido fora de campo; possibly awarded 0-3
+2013-14-0047,2013/14,Fase única,,16,2014-04-06,,Saint-Louis Stars,FC Marigot,3,4,,,,,,,RSSSF,rsssf:frant2014:1684,,"inferred, reported 2-4"
+2013-14-0048,2013/14,Fase única,,16,2014-04-06,,Orléans Attackers,Junior Stars,1,4,,,,,,,RSSSF,rsssf:frant2014:1685,,
+2013-14-0049,2013/14,Fase única,,17,2014-04-12,,Saint-Louis Stars,FC Concordia,2,2,,,,,,,RSSSF,rsssf:frant2014:1690,,
+2013-14-0050,2013/14,Fase única,,17,2014-04-13,,FC Marigot,Junior Stars,3,3,,,,,,,RSSSF,rsssf:frant2014:1692,,
+2013-14-0051,2013/14,Fase única,,17,2014-06-28,,Juventus de Saint-Martin,Orléans Attackers,3,2,,,,,,,RSSSF,rsssf:frant2014:1694,,
+2013-14-0052,2013/14,Fase única,,18,2014-05-03,,FC Marigot,United Stars,3,1,,,,,,,RSSSF,rsssf:frant2014:1699,,
+2013-14-0053,2013/14,Fase única,,18,2014-05-03,,Orléans Attackers,Saint-Louis Stars,0,1,,,,,,,RSSSF,rsssf:frant2014:1700,,
+2013-14-0054,2013/14,Fase única,,18,2014-05-04,,FC Concordia,Juventus de Saint-Martin,3,2,,,,,,,RSSSF,rsssf:frant2014:1702,,
+2013-14-0055,2013/14,Fase única,,19,2014-05-10,,Saint-Louis Stars,United Stars,3,0,,,awd,,,,RSSSF,rsssf:frant2014:1707,,"decidido fora de campo; awarded 3-0, United Stars forfeited"
+2013-14-0056,2013/14,Fase única,,19,2014-05-11,,Junior Stars,FC Concordia,1,1,,,,,,,RSSSF,rsssf:frant2014:1709,,
+2013-14-0057,2013/14,Fase única,,19,2014-05-11,,Juventus de Saint-Martin,FC Marigot,2,0,,,,,,,RSSSF,rsssf:frant2014:1710,,
+2013-14-0058,2013/14,Fase única,,20,2014-05-30,,Juventus de Saint-Martin,Saint-Louis Stars,3,1,,,,,,,RSSSF,rsssf:frant2014:1715,,
+2013-14-0059,2013/14,Fase única,,20,2014-05-31,,United Stars,Junior Stars,0,3,,,,,,,RSSSF,rsssf:frant2014:1717,,
+2013-14-0060,2013/14,Fase única,,20,2014-05-31,,Orléans Attackers,FC Concordia,1,4,,,,,,,RSSSF,rsssf:frant2014:1718,,
+2013-14-0061,2013/14,Fase única,,21,2014-06-07,,Saint-Louis Stars,Junior Stars,1,3,,,,,,,RSSSF,rsssf:frant2014:1723,,
+2013-14-0062,2013/14,Fase única,,21,2014-06-07,,United Stars,Juventus de Saint-Martin,0,3,,,awd,,,,RSSSF,rsssf:frant2014:1724,,"decidido fora de campo; awarded 0-3, United Stars forfeited"
+2013-14-0063,2013/14,Fase única,,21,2014-06-29,,FC Marigot,Orléans Attackers,0,3,,,awd,,,,RSSSF,rsssf:frant2014:1726,,"decidido fora de campo; awarded 0-3, Marigot forfeited"
+2014-15-0001,2014/15,Primeira fase,,1,2015-01-10,,Junior Stars,Saint-Louis Stars,2,0,,,,,,,RSSSF,rsssf:frant2015:1489,,
+2014-15-0002,2014/15,Primeira fase,,1,2015-01-11,,FC Concordia,FC Marigot,3,4,,,,,,,RSSSF,rsssf:frant2015:1491,,
+2014-15-0003,2014/15,Primeira fase,,1,2015-01-12,,Orléans Attackers,United Stars,5,3,,,,,,,RSSSF,rsssf:frant2015:1493,,
+2014-15-0004,2014/15,Primeira fase,,2,2015-01-18,,FC Marigot,Junior Stars,0,4,,,,,,,RSSSF,rsssf:frant2015:1497,,
+2014-15-0005,2014/15,Primeira fase,,2,2015-01-24,,Saint-Louis Stars,Orléans Attackers,0,2,,,,,,,RSSSF,rsssf:frant2015:1499,,
+2014-15-0006,2014/15,Primeira fase,,2,2015-01-25,,United Stars,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2015:1501,,
+2014-15-0007,2014/15,Primeira fase,,3,2015-01-31,,Junior Stars,United Stars,3,1,,,,,,,RSSSF,rsssf:frant2015:1505,,
+2014-15-0008,2014/15,Primeira fase,,3,2015-02-07,,Orléans Attackers,FC Concordia,2,1,,,,,,,RSSSF,rsssf:frant2015:1507,,
+2014-15-0009,2014/15,Primeira fase,,4,2015-02-08,,United Stars,FC Marigot,0,8,,,,,,,RSSSF,rsssf:frant2015:1513,,
+2014-15-0010,2014/15,Primeira fase,,7,2015-03-27,,Saint-Louis Stars,United Stars,0,4,,,,,,,RSSSF,rsssf:frant2015:1536,,
+2014-15-0011,2014/15,Primeira fase,,7,2015-03-28,,Junior Stars,FC Concordia,3,0,,,awd,,,,RSSSF,rsssf:frant2015:1538,,decidido fora de campo; awarded 3-0
+2014-15-0012,2014/15,Primeira fase,,7,2015-03-29,,Orléans Attackers,FC Marigot,3,4,,,,,,,RSSSF,rsssf:frant2015:1540,,
+2014-15-0013,2014/15,Primeira fase,,8,2015-04-12,,FC Marigot,FC Concordia,1,3,,,,,,,RSSSF,rsssf:frant2015:1548,,
+2014-15-0014,2014/15,Primeira fase,,9,2015-04-11,,United Stars,FC Concordia,0,2,,,,,,,RSSSF,rsssf:frant2015:1552,,
+2014-15-0015,2014/15,Primeira fase,,9,,,Junior Stars,FC Marigot,3,2,,,,,,,RSSSF,rsssf:frant2015:1554,,
+2014-15-0016,2014/15,Primeira fase,,10,2015-04-25,,Orléans Attackers,FC Concordia,1,4,,,,,,,RSSSF,rsssf:frant2015:1559,,
+2014-15-0017,2014/15,Primeira fase,,10,2015-04-25,,Junior Stars,United Stars,4,1,,,,,,,RSSSF,rsssf:frant2015:1560,,
+2014-15-0018,2014/15,Primeira fase,,10,2015-04-25,,FC Marigot,Saint-Louis Stars,3,0,,,awd,,,,RSSSF,rsssf:frant2015:1561,,decidido fora de campo; St.-Louis forfeited; awarded 3-0
+2014-15-0019,2014/15,Primeira fase,,12,2015-05-09,,United Stars,Saint-Louis Stars,0,2,,,,,,,RSSSF,rsssf:frant2015:1565,,
+2014-15-0020,2014/15,Primeira fase,,12,2015-05-10,,FC Marigot,Orléans Attackers,3,1,,,,,,,RSSSF,rsssf:frant2015:1567,,
+2014-15-0021,2014/15,Primeira fase,,12,,,Junior Stars,FC Concordia,1,1,,,,,,,RSSSF,rsssf:frant2015:1569,,
+2014-15-0022,2014/15,Semifinal,,,2015-06-06,,FC Marigot,Saint-Louis Stars,,,,,wo,,,,RSSSF,rsssf:frant2015:1589,,vitória do Saint-Louis Stars sem placar conhecido (a página diz só quem venceu)
+2014-15-0023,2014/15,Semifinal,,,2015-06-07,,Junior Stars,Orléans Attackers,,,,,wo,,,,RSSSF,rsssf:frant2015:1591,,vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)
+2014-15-0024,2014/15,Final,,,2015-06-28,,Orléans Attackers,Saint-Louis Stars,3,1,,,,,,,RSSSF,rsssf:frant2015:1594,,
+2015-16-0001,2015/16,Primeira fase,,1,2016-01-08,,FC Concordia,Saint-Louis Stars,9,1,,,,,,,RSSSF,rsssf:frant2016:1048,,
+2015-16-0002,2015/16,Primeira fase,,1,2016-01-09,,United Stars,Junior Stars,1,5,,,,,,,RSSSF,rsssf:frant2016:1050,,
+2015-16-0003,2015/16,Primeira fase,,1,2016-01-10,,Orléans Attackers,FC Marigot,0,3,,,awd,,,,RSSSF,rsssf:frant2016:1052,,"decidido fora de campo; awarded 0-3, Attackers forfeited"
+2015-16-0004,2015/16,Primeira fase,,2,2016-01-15,,Junior Stars,FC Concordia,3,0,,,,,,,RSSSF,rsssf:frant2016:1056,,
+2015-16-0005,2015/16,Primeira fase,,2,2016-01-16,,Saint-Louis Stars,FC Marigot,1,2,,,,,,,RSSSF,rsssf:frant2016:1058,,
+2015-16-0006,2015/16,Primeira fase,,2,2016-01-17,,United Stars,Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1060,,"decidido fora de campo; awarded 3-0, Attackers forfeited"
+2015-16-0007,2015/16,Primeira fase,,3,2016-01-22,,Junior Stars,Orléans Attackers,2,2,,,,,,,RSSSF,rsssf:frant2016:1064,,
+2015-16-0008,2015/16,Primeira fase,,3,2016-01-23,,Saint-Louis Stars,United Stars,2,2,,,,,,,RSSSF,rsssf:frant2016:1066,,
+2015-16-0009,2015/16,Primeira fase,,3,2016-01-24,,FC Marigot,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2016:1068,,
+2015-16-0010,2015/16,Primeira fase,,4,2016-01-29,,FC Concordia,United Stars,6,0,,,,,,,RSSSF,rsssf:frant2016:1072,,
+2015-16-0011,2015/16,Primeira fase,,4,2016-01-30,,Orléans Attackers,Saint-Louis Stars,0,0,,,,,,,RSSSF,rsssf:frant2016:1074,,
+2015-16-0012,2015/16,Primeira fase,,4,2016-02-05,,FC Marigot,Junior Stars,4,0,,,,,,,RSSSF,rsssf:frant2016:1076,,
+2015-16-0013,2015/16,Primeira fase,,5,2016-02-12,,Junior Stars,Saint-Louis Stars,3,1,,,,,,,RSSSF,rsssf:frant2016:1080,,
+2015-16-0014,2015/16,Primeira fase,,5,2016-02-14,,United Stars,FC Marigot,2,2,,,,,,,RSSSF,rsssf:frant2016:1082,,
+2015-16-0015,2015/16,Primeira fase,,5,2016-03-19,,FC Concordia,Orléans Attackers,3,0,,,,,,,RSSSF,rsssf:frant2016:1084,,
+2015-16-0016,2015/16,Primeira fase,,6,2016-02-19,,Junior Stars,United Stars,0,0,,,,,,,RSSSF,rsssf:frant2016:1088,,
+2015-16-0017,2015/16,Primeira fase,,6,2016-02-21,,FC Marigot,Orléans Attackers,2,1,,,,,,,RSSSF,rsssf:frant2016:1090,,
+2015-16-0018,2015/16,Primeira fase,,6,2016-04-01,,Saint-Louis Stars,FC Concordia,4,2,,,,,,,RSSSF,rsssf:frant2016:1092,,
+2015-16-0019,2015/16,Primeira fase,,7,2016-02-26,,FC Concordia,Junior Stars,1,4,,,,,,,RSSSF,rsssf:frant2016:1096,,
+2015-16-0020,2015/16,Primeira fase,,7,2016-02-27,,FC Marigot,Saint-Louis Stars,3,0,,,,,,,RSSSF,rsssf:frant2016:1098,,
+2015-16-0021,2015/16,Primeira fase,,7,2016-02-28,,Orléans Attackers,United Stars,2,1,,,,,,,RSSSF,rsssf:frant2016:1100,,
+2015-16-0022,2015/16,Primeira fase,,8,2016-03-06,,FC Concordia,FC Marigot,0,3,,,,,,,RSSSF,rsssf:frant2016:1104,,
+2015-16-0023,2015/16,Primeira fase,,8,2016-04-08,,United Stars,Saint-Louis Stars,0,1,,,,,,,RSSSF,rsssf:frant2016:1106,,
+2015-16-0024,2015/16,Primeira fase,,8,2016-04-10,,Orléans Attackers,Junior Stars,0,3,,,awd,,,,RSSSF,rsssf:frant2016:1108,,"decidido fora de campo; awarded 0-3, Attackers forfeited"
+2015-16-0025,2015/16,Primeira fase,,9,2016-03-11,,United Stars,FC Concordia,3,2,,,,,,,RSSSF,rsssf:frant2016:1112,,
+2015-16-0026,2015/16,Primeira fase,,9,2016-03-12,,Saint-Louis Stars,Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1114,,"decidido fora de campo; awarded 3-0, Attackers forfeited"
+2015-16-0027,2015/16,Primeira fase,,9,2016-03-13,,FC Marigot,Junior Stars,3,2,,,,,,,RSSSF,rsssf:frant2016:1116,,
+2015-16-0028,2015/16,Primeira fase,,10,2016-03-18,,Junior Stars,Saint-Louis Stars,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1120,,"decidido fora de campo; awarded 3-0, Saint-Louis forfeited"
+2015-16-0029,2015/16,Primeira fase,,10,2016-03-19,,FC Concordia,Orléans Attackers,3,0,,,awd,,,,RSSSF,rsssf:frant2016:1122,,"decidido fora de campo; awarded 3-0, Attackers forfeited"
+2015-16-0030,2015/16,Primeira fase,,10,2016-03-20,,United Stars,FC Marigot,3,5,,,,,,,RSSSF,rsssf:frant2016:1124,,
+2015-16-0031,2015/16,Fase final,,,2016-04-15,,FC Marigot,United Stars,2,0,,,,,,,RSSSF,rsssf:frant2016:1148,,
+2015-16-0032,2015/16,Fase final,,,2016-04-24,,FC Concordia,United Stars,2,0,,,,,,,RSSSF,rsssf:frant2016:1150,,
+2015-16-0033,2015/16,Fase final,,,2016-05-08,,FC Concordia,FC Marigot,3,0,,,,,,,RSSSF,rsssf:frant2016:1152,,
+2015-16-0034,2015/16,Semifinal,,,2016-05-13,,FC Concordia,Saint-Louis Stars,4,3,,,,,,,RSSSF,rsssf:frant2016:1166,,
+2015-16-0035,2015/16,Semifinal,,,,,FC Marigot,Junior Stars,,,,,wo,,,,RSSSF,rsssf:frant2016:1168,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2015-16-0036,2015/16,Disputa do 3º lugar,,,2016-05-22,,Junior Stars,Saint-Louis Stars,,,,,wo,,,,RSSSF,rsssf:frant2016:1171,,W.O.: vitória do Junior Stars (a tabela conta a vitória sem gols); Saint-Louis forfeited
+2015-16-0037,2015/16,Final,,,2016-05-22,,FC Concordia,FC Marigot,3,1,,,,,,,RSSSF,rsssf:frant2016:1174,,
+2016-17-0001,2016/17,Fase única,,1,2017-01-20,,FC Flamingo,FC Concordia,2,3,,,,,,,RSSSF,rsssf:frant2017:994,,
+2016-17-0002,2016/17,Fase única,,1,2017-01-21,,FC Marigot B,FC Marigot,1,9,,,,,,,RSSSF,rsssf:frant2017:996,,
+2016-17-0003,2016/17,Fase única,,1,2017-01-22,,Junior Stars,Saint-Louis Stars,1,3,,,,,,,RSSSF,rsssf:frant2017:998,,
+2016-17-0004,2016/17,Fase única,,2,2017-01-27,,Orléans Attackers,FC Marigot B,9,3,,,,,,,RSSSF,rsssf:frant2017:1003,,
+2016-17-0005,2016/17,Fase única,,2,2017-01-28,,Saint-Louis Stars,FC Marigot,5,1,,,,,,,RSSSF,rsssf:frant2017:1005,,
+2016-17-0006,2016/17,Fase única,,2,2017-03-18,,Junior Stars,FC Flamingo,3,0,,,awd,,,,RSSSF,rsssf:frant2017:1007,,decidido fora de campo; awarded 3-0; Flamingo forfeited
+2016-17-0007,2016/17,Fase única,,3,2017-02-01,,Saint-Louis Stars,Orléans Attackers,3,1,,,,,,,RSSSF,rsssf:frant2017:1012,,
+2016-17-0008,2016/17,Fase única,,3,2017-02-03,,FC Concordia,FC Marigot B,5,0,,,,,,,RSSSF,rsssf:frant2017:1014,,
+2016-17-0009,2016/17,Fase única,,3,2017-02-04,,FC Flamingo,FC Marigot,0,6,,,,,,,RSSSF,rsssf:frant2017:1016,,
+2016-17-0010,2016/17,Fase única,,4,2017-02-08,,FC Marigot B,Junior Stars,1,7,,,,,,,RSSSF,rsssf:frant2017:1021,,
+2016-17-0011,2016/17,Fase única,,4,2017-02-10,,Orléans Attackers,FC Flamingo,6,1,,,,,,,RSSSF,rsssf:frant2017:1023,,
+2016-17-0012,2016/17,Fase única,,4,2017-03-17,,Saint-Louis Stars,FC Concordia,2,1,,,,,,,RSSSF,rsssf:frant2017:1025,,
+2016-17-0013,2016/17,Fase única,,5,2017-02-15,,Junior Stars,FC Concordia,6,0,,,,,,,RSSSF,rsssf:frant2017:1030,,
+2016-17-0014,2016/17,Fase única,,5,2017-02-17,,FC Marigot,Orléans Attackers,7,1,,,,,,,RSSSF,rsssf:frant2017:1032,,
+2016-17-0015,2016/17,Fase única,,5,2017-02-18,,FC Marigot B,FC Flamingo,4,4,,,,,,,RSSSF,rsssf:frant2017:1034,,
+2016-17-0016,2016/17,Fase única,,6,2017-03-03,,Orléans Attackers,Junior Stars,1,1,,,,,,,RSSSF,rsssf:frant2017:1039,,
+2016-17-0017,2016/17,Fase única,,6,2017-03-04,,FC Concordia,FC Marigot,0,4,,,,,,,RSSSF,rsssf:frant2017:1041,,
+2016-17-0018,2016/17,Fase única,,6,2017-03-05,,FC Flamingo,Saint-Louis Stars,1,4,,,,,,,RSSSF,rsssf:frant2017:1043,,
+2016-17-0019,2016/17,Fase única,,7,2017-02-24,,Saint-Louis Stars,FC Marigot B,10,1,,,,,,,RSSSF,rsssf:frant2017:1048,,
+2016-17-0020,2016/17,Fase única,,7,2017-03-10,,Orléans Attackers,FC Concordia,2,3,,,,,,,RSSSF,rsssf:frant2017:1050,,
+2016-17-0021,2016/17,Fase única,,7,2017-03-11,,FC Marigot,Junior Stars,7,0,,,,,,,RSSSF,rsssf:frant2017:1052,,
+2016-17-0022,2016/17,Fase única,,8,2017-03-22,,FC Concordia,FC Flamingo,3,0,,,awd,,,,RSSSF,rsssf:frant2017:1067,,decidido fora de campo; awarded 3-0; Flamingo forfeited
+2016-17-0023,2016/17,Fase única,,8,2017-03-25,,Saint-Louis Stars,Junior Stars,3,3,,,,,,,RSSSF,rsssf:frant2017:1069,,
+2016-17-0024,2016/17,Fase única,,8,2017-03-27,,FC Marigot,FC Marigot B,12,3,,,,,,,RSSSF,rsssf:frant2017:1071,,
+2016-17-0025,2016/17,Fase única,,9,2017-03-29,,FC Marigot B,Orléans Attackers,1,7,,,,,,,RSSSF,rsssf:frant2017:1076,,
+2016-17-0026,2016/17,Fase única,,9,2017-03-31,,FC Marigot,Saint-Louis Stars,3,2,,,,,,,RSSSF,rsssf:frant2017:1078,,
+2016-17-0027,2016/17,Fase única,,9,2017-04-01,,FC Flamingo,Junior Stars,2,1,,,,,,,RSSSF,rsssf:frant2017:1080,,
+2016-17-0028,2016/17,Fase única,,10,2017-04-07,,Orléans Attackers,Saint-Louis Stars,1,0,,,,,,,RSSSF,rsssf:frant2017:1085,,
+2016-17-0029,2016/17,Fase única,,10,2017-04-08,,FC Marigot B,FC Concordia,3,2,,,,,,,RSSSF,rsssf:frant2017:1087,,
+2016-17-0030,2016/17,Fase única,,10,2017-04-09,,FC Marigot,FC Flamingo,3,1,,,,,,,RSSSF,rsssf:frant2017:1089,,
+2016-17-0031,2016/17,Fase única,,11,2017-04-21,,Saint-Louis Stars,FC Concordia,3,8,,,,,,,RSSSF,rsssf:frant2017:1094,,
+2016-17-0032,2016/17,Fase única,,11,2017-04-22,,FC Flamingo,Orléans Attackers,3,0,,,,,,,RSSSF,rsssf:frant2017:1096,,
+2016-17-0033,2016/17,Fase única,,11,2017-04-23,,Junior Stars,FC Marigot B,9,2,,,,,,,RSSSF,rsssf:frant2017:1098,,
+2016-17-0034,2016/17,Fase única,,12,2017-04-26,,Orléans Attackers,FC Marigot,0,3,,,,,,,RSSSF,rsssf:frant2017:1103,,
+2016-17-0035,2016/17,Fase única,,12,2017-04-28,,FC Flamingo,FC Marigot B,2,3,,,,,,,RSSSF,rsssf:frant2017:1105,,
+2016-17-0036,2016/17,Fase única,,12,2017-04-29,,FC Concordia,Junior Stars,2,6,,,,,,,RSSSF,rsssf:frant2017:1107,,
+2016-17-0037,2016/17,Fase única,,13,2017-05-06,,Junior Stars,Orléans Attackers,1,2,,,,,,,RSSSF,rsssf:frant2017:1112,,
+2016-17-0038,2016/17,Fase única,,13,2017-05-07,,FC Marigot B,Saint-Louis Stars,3,3,,,,,,,RSSSF,rsssf:frant2017:1114,,
+2016-17-0039,2016/17,Fase única,,13,2017-05-21,,FC Marigot,FC Concordia,1,3,,,,,,,RSSSF,rsssf:frant2017:1116,,
+2016-17-0040,2016/17,Fase única,,14,2017-05-12,,FC Marigot,Junior Stars,2,4,,,,,,,RSSSF,rsssf:frant2017:1121,,
+2016-17-0041,2016/17,Fase única,,14,2017-05-13,,Orléans Attackers,FC Concordia,3,3,,,,,,,RSSSF,rsssf:frant2017:1123,,
+2016-17-0042,2016/17,Fase única,,14,2017-05-14,,FC Flamingo,Saint-Louis Stars,3,2,,,,,,,RSSSF,rsssf:frant2017:1125,,
+2018-19-0001,2018/19,Fase única,,,2019-01-13,,Junior Stars,United Stars,3,1,,,,,,,RSSSF,rsssf:frant2019:1175,,
+2018-19-0002,2018/19,Fase única,,,2019-01-20,,United Stars,Saint-Louis Stars,0,2,,,,,,,RSSSF,rsssf:frant2019:1177,,
+2018-19-0003,2018/19,Fase única,,,2019-01-27,,United Stars,FC Flamingo,0,6,,,,,,,RSSSF,rsssf:frant2019:1179,,
+2018-19-0004,2018/19,Fase única,,,2019-02-02,,FC Concordia,FC Marigot,3,0,,,awd,,,,RSSSF,rsssf:frant2019:1181,,forfeit Marigot
+2018-19-0005,2018/19,Fase única,,,2019-02-03,,Junior Stars,Orléans Attackers,3,3,,,,,,,RSSSF,rsssf:frant2019:1183,,
+2020-21-0001,2020/21,Primeira fase,,1,2021-01-16,,FC Concordia,Phoenicks,2,2,,,,,,,RSSSF,rsssf:frant2021:708,,
+2020-21-0002,2020/21,Primeira fase,,1,2021-01-17,,Junior Stars,Orléans Attackers,2,1,,,,,,,RSSSF,rsssf:frant2021:710,,
+2020-21-0003,2020/21,Primeira fase,,1,2021-01-24,,Saint-Louis Stars,FC Flamingo,1,2,,,,,,,RSSSF,rsssf:frant2021:712,,
+2020-21-0004,2020/21,Primeira fase,,2,2021-02-02,,Phoenicks,Saint-Louis Stars,2,1,,,,,,,RSSSF,rsssf:frant2021:716,,
+2020-21-0005,2020/21,Primeira fase,,2,2021-02-06,,Junior Stars,FC Concordia,0,2,,,,,,,RSSSF,rsssf:frant2021:718,,
+2020-21-0006,2020/21,Primeira fase,,2,2021-02-07,,FC Flamingo,Orléans Attackers,,,,,awd,,,,RSSSF,rsssf:frant2021:720,,pontos para o FC Flamingo (decisão fora de campo); placar em campo 1-1; awarded win to Flamingo; originally 1-1; goals stood
+2020-21-0007,2020/21,Primeira fase,,3,2021-02-20,,Phoenicks,Junior Stars,2,1,,,,,,,RSSSF,rsssf:frant2021:724,,
+2020-21-0008,2020/21,Primeira fase,,3,2021-02-20,,Orléans Attackers,Saint-Louis Stars,4,2,,,,,,,RSSSF,rsssf:frant2021:725,,
+2020-21-0009,2020/21,Primeira fase,,3,2021-03-11,,FC Concordia,FC Flamingo,3,0,,,awd,,,,RSSSF,rsssf:frant2021:727,,decidido fora de campo; awarded 3-0; Flamingo forfeited
+2020-21-0010,2020/21,Primeira fase,,4,2021-03-06,,Junior Stars,FC Flamingo,3,2,,,,,,,RSSSF,rsssf:frant2021:731,,
+2020-21-0011,2020/21,Primeira fase,,4,2021-03-06,,Phoenicks,Orléans Attackers,3,2,,,,,,,RSSSF,rsssf:frant2021:732,,
+2020-21-0012,2020/21,Primeira fase,,4,2021-03-07,,Saint-Louis Stars,FC Concordia,0,1,,,,,,,RSSSF,rsssf:frant2021:734,,
+2020-21-0013,2020/21,Primeira fase,,5,2021-03-20,,FC Concordia,Orléans Attackers,3,0,,,,,,,RSSSF,rsssf:frant2021:738,,
+2020-21-0014,2020/21,Primeira fase,,5,2021-03-20,,FC Flamingo,Phoenicks,0,3,,,awd,,,,RSSSF,rsssf:frant2021:739,,decidido fora de campo; awarded 0-3; Flamingo forfeited
+2020-21-0015,2020/21,Primeira fase,,5,2021-05-09,,Junior Stars,Saint-Louis Stars,4,2,,,,,,,RSSSF,rsssf:frant2021:741,,possibly annulled
+2020-21-0016,2020/21,Primeira fase,,6,2021-04-03,,FC Concordia,Junior Stars,1,1,,,,,,,RSSSF,rsssf:frant2021:745,,
+2020-21-0017,2020/21,Primeira fase,,6,2021-04-03,,FC Flamingo,Orléans Attackers,0,3,,,awd,,,,RSSSF,rsssf:frant2021:746,,decidido fora de campo; awarded 0-3; Flamingo forfeited
+2020-21-0018,2020/21,Primeira fase,,6,2021-04-04,,Saint-Louis Stars,Phoenicks,1,1,,,,,,,RSSSF,rsssf:frant2021:748,,
+2020-21-0019,2020/21,Primeira fase,,7,2021-04-17,,Saint-Louis Stars,Orléans Attackers,1,1,,,,,,,RSSSF,rsssf:frant2021:752,,
+2020-21-0020,2020/21,Primeira fase,,7,2021-04-17,,Junior Stars,Phoenicks,1,0,,,,,,,RSSSF,rsssf:frant2021:753,,
+2020-21-0021,2020/21,Primeira fase,,7,2021-04-18,,FC Concordia,FC Flamingo,3,0,,,awd,,,,RSSSF,rsssf:frant2021:755,,decidido fora de campo; awarded 3-0; Flamingo forfeited
+2020-21-0022,2020/21,Primeira fase,,8,2021-05-01,,Junior Stars,Saint-Louis Stars,8,6,,,,,,,RSSSF,rsssf:frant2021:759,,
+2020-21-0023,2020/21,Primeira fase,,8,2021-05-01,,Phoenicks,FC Flamingo,3,0,,,awd,,,,RSSSF,rsssf:frant2021:760,,decidido fora de campo; awarded 3-0; Flamingo forfeited
+2020-21-0024,2020/21,Primeira fase,,8,2021-05-02,,Orléans Attackers,FC Concordia,2,4,,,,,,,RSSSF,rsssf:frant2021:762,,
+2020-21-0025,2020/21,Primeira fase,,9,2021-05-15,,Orléans Attackers,Junior Stars,1,1,,,,,,,RSSSF,rsssf:frant2021:766,,
+2020-21-0026,2020/21,Primeira fase,,9,2021-05-15,,FC Flamingo,Saint-Louis Stars,0,3,,,awd,,,,RSSSF,rsssf:frant2021:767,,decidido fora de campo; awarded 0-3; Flamingo forfeited
+2020-21-0027,2020/21,Primeira fase,,9,2021-05-16,,Phoenicks,FC Concordia,5,4,,,,,,,RSSSF,rsssf:frant2021:769,,
+2020-21-0028,2020/21,Primeira fase,,10,2021-05-29,,Saint-Louis Stars,FC Concordia,0,3,,,,,,,RSSSF,rsssf:frant2021:773,,
+2020-21-0029,2020/21,Primeira fase,,10,2021-05-29,,Phoenicks,Orléans Attackers,2,0,,,,,,,RSSSF,rsssf:frant2021:774,,
+2020-21-0030,2020/21,Primeira fase,,10,2021-05-30,,FC Flamingo,Junior Stars,0,3,,,awd,,,,RSSSF,rsssf:frant2021:776,,decidido fora de campo; awarded 0-3; Flamingo forfeited
+2020-21-0031,2020/21,Semifinal,,,,,FC Concordia,Junior Stars,0,2,,,,,,,RSSSF,rsssf:frant2021:788,,
+2020-21-0032,2020/21,Final,,,,,Junior Stars,Phoenicks,,,,,wo,,,,RSSSF,rsssf:frant2021:791,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
+2023-0001,2023,Fase única,,10,2023-04-30,,Junior Stars,Orléans Attackers,5,2,,,,,,,RSSSF,rsssf:frant2023:1626,,
