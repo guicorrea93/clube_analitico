@@ -136,6 +136,10 @@ def ler_wiki(ano: int) -> list[rsssf_sul.Jogo]:
         FICHAS["wikipedia:" + texto.split("-", 1)[1]] = {
             "hora": hora.group(1).zfill(5) if hora else "", "estadio": j.local, "cidade": _limpa(_campo(bloco, "ciudad")),
             "publico": "" if fechado or not publico.isdigit() else publico}
+        # o copa_rsssf.py grava hora, estádio, cidade e público dos jogos do extras pelos atributos do Jogo
+        f_ = FICHAS["wikipedia:" + texto.split("-", 1)[1]]
+        j.hora, j.estadio, j.cidade, j.publico = (f_["hora"] or None, f_["estadio"] or None, f_["cidade"] or None,
+                                                  f_["publico"] or None)
         jogos.append(j)
         k += 1
     return jogos
@@ -186,46 +190,6 @@ CAMPEOES_WIKI = {"2020": "Liga de Quito", "2021": "Liga de Quito", "2023": "Inde
 
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=lambda pagina: (), clube=clube,
             clubes=CLUBES, autores=autores, campeoes_wiki=CAMPEOES_WIKI)
-
-
-def _regravar(arq: str, troca) -> None:
-    p = PACOTE / arq
-    with open(p, encoding="utf-8", newline="") as f:
-        linhas = list(csv.reader(f))
-    cab = linhas[0]
-    novas = [cab] + [troca(dict(zip(cab, l))) for l in linhas[1:]]
-    with open(p, "w", encoding="utf-8", newline="") as f:
-        csv.writer(f).writerows([l if isinstance(l, list) else [l[c] for c in cab] for l in novas])
-
-
-def completar_pacote() -> None:
-    """Depois do importador comum: hora, estádio, cidade e público da ficha da Wikipédia em espanhol (o importador só os
-    traz da ESPN) e a fonte dos gols e dos artilheiros (o importador escreve "RSSSF")."""
-    def partida(r: dict) -> dict:
-        ficha = FICHAS[r["fonte_id"]]
-        r.update(hora=ficha["hora"], estadio=ficha["estadio"], cidade=ficha["cidade"], publico=ficha["publico"])
-        return r
-
-    def gol(r: dict) -> dict:
-        r["fonte"] = "Wikipédia (es)"
-        return r
-
-    def artilheiro(r: dict) -> dict:
-        r["fonte"] = "contagem dos gols com autor (Wikipédia es)"
-        return r
-
-    def conferencia(r: dict) -> dict:
-        r["observacao"] = r["observacao"].replace("(RSSSF: final;", "(fonte: final;")
-        return r
-
-    def clube_(r: dict) -> dict:   # o importador marca todo nome lido como "rsssf:"; aqui todos vêm da Wikipédia em espanhol
-        r["nomes_fonte"] = re.sub(r"(^|\|)rsssf:", r"\1wikipedia:", r["nomes_fonte"])
-        return r
-    _regravar("partidas.csv", partida)
-    _regravar("clubes.csv", clube_)
-    _regravar("gols.csv", gol)
-    _regravar("artilheiros.csv", artilheiro)
-    _regravar("conferencia.csv", conferencia)
 
 
 def _partidas() -> list[dict]:
@@ -326,10 +290,9 @@ def conferir() -> list[str]:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     importar(COPA, RELATORIO)
-    completar_pacote()
     rel = RELATORIO.read_text(encoding="utf-8")
     rel = rel.replace("Sem cartões; público e estádio só nos jogos ligados à ESPN (a RSSSF não traz).",
-                      "Sem cartões. Hora, estádio, cidade e público da ficha {{Partidos}} da Wikipédia em espanhol (gravados "
-                      f"por coleta/{SLUG}/importar.py depois do importador comum); 2021 sem público (portões fechados) e 2026 "
-                      "sem público na fonte.")
+                      "Sem cartões. Hora, estádio, cidade e público da ficha {{Partidos}} da Wikipédia em espanhol (atributos do "
+                      "jogo do extras, gravados pelo importador comum); 2021 sem público (portões fechados) e 2026 sem público "
+                      "na fonte.")
     RELATORIO.write_text(rel.rstrip("\n") + "\n" + "\n".join(conferir()) + "\n", encoding="utf-8")

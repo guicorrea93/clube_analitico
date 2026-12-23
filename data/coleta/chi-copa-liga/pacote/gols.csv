@@ -1,146 +1,146 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2026-0001,Universidad de Chile,Maximiliano Guerrero,19,,normal,RSSSF
-2026-0001,Universidad de Chile,Eduardo Vargas,53,,normal,RSSSF
-2026-0001,Deportes La Serena,Felipe Chamorro,29,,normal,RSSSF
-2026-0001,Deportes La Serena,Felipe Chamorro,40,,normal,RSSSF
-2026-0002,Audax Italiano,Franco Troyansky,22,,penalti,RSSSF
-2026-0003,Huachipato,Lionel Altamirano,14,,penalti,RSSSF
-2026-0003,Huachipato,Ezequiel Cañete,56,,normal,RSSSF
-2026-0003,Deportes Concepción,Joaquín Larrivey,25,,normal,RSSSF
-2026-0003,Deportes Concepción,Joaquín Larrivey,52,,normal,RSSSF
-2026-0004,Colo Colo,Matías Fernández Cordero,34,,normal,RSSSF
-2026-0004,Coquimbo Unido,Alejandro Azócar,79,,normal,RSSSF
-2026-0005,Cobresal,Steffan Pino,16,,normal,RSSSF
-2026-0005,Ñublense,Diego Sanhueza,18,,normal,RSSSF
-2026-0006,Universidad Católica,Justo Giani,45,2,penalti,RSSSF
-2026-0006,Universidad Católica,Diego Valencia,75,,normal,RSSSF
-2026-0006,Universidad de Concepción,Cristhofer Mesías,71,,normal,RSSSF
-2026-0007,O'Higgins,Alan Robledo,55,,normal,RSSSF
-2026-0007,Deportes Limache,Daniel Castro Santibáñez,71,,penalti,RSSSF
-2026-0008,Palestino,Ronnie Fernández,21,,normal,RSSSF
-2026-0008,Everton de Viña del Mar,Alan Medina Silva,29,,normal,RSSSF
-2026-0008,Everton de Viña del Mar,Nicolás Montiel,81,,normal,RSSSF
-2026-0009,Deportes Concepción,Fausto Grillo,90,1,normal,RSSSF
-2026-0009,Colo Colo,Tomás Alarcón,45,1,normal,RSSSF
-2026-0009,Colo Colo,Álvaro Madrid,63,,normal,RSSSF
-2026-0009,Colo Colo,Francisco Marchant,67,,normal,RSSSF
-2026-0010,Unión La Calera,Bayron Oyarzo,26,,normal,RSSSF
-2026-0011,Coquimbo Unido,Salvador Cordero Leiva,70,,normal,RSSSF
-2026-0012,Ñublense,Giovanny Ávalos,45,1,normal,RSSSF
-2026-0013,Audax Italiano,Giovani Chiaverano,8,,normal,RSSSF
-2026-0013,Audax Italiano,Daniel Piña,42,,normal,RSSSF
-2026-0013,Audax Italiano,Diego Coelho,90,1,normal,RSSSF
-2026-0013,Deportes La Serena,Matías Marín,56,,normal,RSSSF
-2026-0014,Universidad de Concepción,Jeison Fuentealba,73,,penalti,RSSSF
-2026-0014,Universidad de Concepción,Jeison Fuentealba,76,,normal,RSSSF
-2026-0014,Cobresal,Franco Frías,52,,normal,RSSSF
-2026-0015,Deportes Limache,Joaquín Montecinos,35,,normal,RSSSF
-2026-0015,Palestino,Nelson Da Silva,64,,normal,RSSSF
-2026-0016,Everton de Viña del Mar,Alan Medina Silva,59,,normal,RSSSF
-2026-0016,O'Higgins,Francisco Agustín González,45,1,normal,RSSSF
-2026-0016,O'Higgins,Juan Leiva,76,,normal,RSSSF
-2026-0017,Unión La Calera,Matías Campos López,85,,normal,RSSSF
-2026-0017,Unión La Calera,Sebastián Sáez,90,5,normal,RSSSF
-2026-0017,Deportes La Serena,Jeisson Vargas,33,,normal,RSSSF
-2026-0018,Coquimbo Unido,Francisco Salinas Concha,77,,normal,RSSSF
-2026-0018,Coquimbo Unido,Lucas Pratto,90,3,normal,RSSSF
-2026-0018,Deportes Concepción,Ignacio Mesías,6,,normal,RSSSF
-2026-0019,Cobresal,Francisco Moreno,48,,normal,RSSSF
-2026-0019,Universidad Católica,Clemente Montes,11,,normal,RSSSF
-2026-0019,Universidad Católica,Justo Giani,32,,normal,RSSSF
-2026-0019,Universidad Católica,Fernando Zampedri,64,,penalti,RSSSF
-2026-0020,Ñublense,Ignacio Jeraldino,28,,normal,RSSSF
-2026-0020,Ñublense,Fernando Ovelar,83,,normal,RSSSF
-2026-0021,Palestino,Francisco Montes Romero,71,,normal,RSSSF
-2026-0021,O'Higgins,Arnaldo Castillo,2,,normal,RSSSF
-2026-0021,O'Higgins,Arnaldo Castillo,51,,normal,RSSSF
-2026-0021,O'Higgins,Francisco Agustín González,69,,normal,RSSSF
-2026-0022,Everton de Viña del Mar,Alan Medina Silva,5,,normal,RSSSF
-2026-0022,Deportes Limache,Ramón Martínez López,21,,normal,RSSSF
-2026-0022,Deportes Limache,Joaquín Montecinos,32,,normal,RSSSF
-2026-0023,Audax Italiano,Rodrigo Cabral,90,5,penalti,RSSSF
-2026-0023,Universidad de Chile,Agustín Arce,7,,normal,RSSSF
-2026-0023,Universidad de Chile,Maximiliano Guerrero,24,,normal,RSSSF
-2026-0023,Universidad de Chile,Marcelo Morales Suárez,55,,normal,RSSSF
-2026-0024,Colo Colo,Leandro Hernández,44,,normal,RSSSF
-2026-0025,Ñublense,Gabriel Graciani,50,,normal,RSSSF
-2026-0025,Ñublense,Giovanny Ávalos,90,6,normal,RSSSF
-2026-0026,Everton de Viña del Mar,Cristian Palacios,45,,normal,RSSSF
-2026-0026,Everton de Viña del Mar,Diego Oyarzún,86,,normal,RSSSF
-2026-0026,Palestino,Gonzalo Tapia Pérez,21,,normal,RSSSF
-2026-0026,Palestino,Ronnie Fernández,40,,penalti,RSSSF
-2026-0027,Audax Italiano,Michael Vadulli,90,,normal,RSSSF
-2026-0027,Unión La Calera,Kevin Méndez,84,,normal,RSSSF
-2026-0028,Universidad de Chile,Agustín Arce,12,,normal,RSSSF
-2026-0028,Universidad de Chile,Juan Martín Lucero,31,,normal,RSSSF
-2026-0028,Universidad de Chile,Ignacio Vásquez,44,,normal,RSSSF
-2026-0028,Universidad de Chile,Maximiliano Guerrero,62,,normal,RSSSF
-2026-0028,Universidad de Chile,Maximiliano Guerrero,64,,normal,RSSSF
-2026-0029,Universidad de Concepción,Agustín Urzi,3,,normal,RSSSF
-2026-0029,Universidad de Concepción,David Retamal,81,,normal,RSSSF
-2026-0029,Universidad Católica,Matías Palavecino,13,,normal,RSSSF
-2026-0029,Universidad Católica,Diego Corral,29,,normal,RSSSF
-2026-0030,Deportes Limache,Carlos Morales Gatica,50,,normal,RSSSF
-2026-0030,O'Higgins,Thiago Vecino,78,,normal,RSSSF
-2026-0031,Huachipato,Lionel Altamirano,58,,normal,RSSSF
-2026-0032,Colo Colo,Maximiliano Romero,51,,normal,RSSSF
-2026-0032,Colo Colo,Leandro Hernández,57,,normal,RSSSF
-2026-0032,Colo Colo,Álvaro Madrid,78,,normal,RSSSF
-2026-0032,Deportes Concepción,Joaquín Larrivey,45,,normal,RSSSF
-2026-0033,Cobresal,Steffan Pino,16,,normal,RSSSF
-2026-0033,Cobresal,Rodrigo Sandoval,46,,normal,RSSSF
-2026-0033,Universidad de Concepción,Jeison Fuentealba,61,,penalti,RSSSF
-2026-0034,Deportes La Serena,Gonzalo Escalante,2,,normal,RSSSF
-2026-0034,Deportes La Serena,Nicolás Stefanelli,36,,normal,RSSSF
-2026-0034,Audax Italiano,Ignacio Fuenzalida,24,,normal,RSSSF
-2026-0034,Audax Italiano,Ignacio Fuenzalida,45,5,normal,RSSSF
-2026-0034,Audax Italiano,Ignacio Fuenzalida,64,,normal,RSSSF
-2026-0034,Audax Italiano,Michael Vadulli,50,,penalti,RSSSF
-2026-0035,Coquimbo Unido,Luis Riveros Valenzuela,9,,normal,RSSSF
-2026-0035,Coquimbo Unido,Pablo Rodríguez Salgado,28,,penalti,RSSSF
-2026-0035,Huachipato,Álvaro Abarzúa,45,3,normal,RSSSF
-2026-0035,Huachipato,Álvaro Abarzúa,69,,normal,RSSSF
-2026-0036,Universidad Católica,Justo Giani,31,,normal,RSSSF
-2026-0036,Ñublense,Giovanny Ávalos,90,6,normal,RSSSF
-2026-0037,O'Higgins,Thiago Vecino,51,,normal,RSSSF
-2026-0037,O'Higgins,Benjamín Schamine,86,,normal,RSSSF
-2026-0037,Everton de Viña del Mar,Lucas Soto,16,,normal,RSSSF
-2026-0038,Unión La Calera,Carlo Villanueva Fuentes,33,,normal,RSSSF
-2026-0039,Palestino,Gonzalo Tapia Pérez,2,,normal,RSSSF
-2026-0039,Palestino,Bryan Carrasco,87,,penalti,RSSSF
-2026-0039,Palestino,Ronnie Fernández,89,,normal,RSSSF
-2026-0039,Deportes Limache,Marcos Arturia,5,,normal,RSSSF
-2026-0039,Deportes Limache,Daniel Castro Santibáñez,18,,normal,RSSSF
-2026-0040,Coquimbo Unido,Luis Riveros Valenzuela,35,,normal,RSSSF
-2026-0041,Deportes Concepción,Matías Cavalleri,60,,normal,RSSSF
-2026-0041,Coquimbo Unido,Benjamín Gazzolo,21,,normal,RSSSF
-2026-0041,Coquimbo Unido,Nicolás Johansen,66,,normal,RSSSF
-2026-0042,Ñublense,Ignacio Jeraldino,35,,normal,RSSSF
-2026-0042,Ñublense,Diego Sanhueza,86,,normal,RSSSF
-2026-0042,Universidad de Concepción,Leonel González,49,,normal,RSSSF
-2026-0043,Universidad Católica,Alfred Canales,44,,normal,RSSSF
-2026-0043,Universidad Católica,Diego Corral,54,,normal,RSSSF
-2026-0043,Universidad Católica,Justo Giani,59,,normal,RSSSF
-2026-0043,Universidad Católica,Jimmy Martínez,63,,normal,RSSSF
-2026-0043,Universidad Católica,Juan Francisco Rossel,90,,normal,RSSSF
-2026-0043,Cobresal,Steffan Pino,22,,penalti,RSSSF
-2026-0044,Huachipato,Mario Briceño,28,,normal,RSSSF
-2026-0045,O'Higgins,Arnaldo Castillo,38,,penalti,RSSSF
-2026-0045,O'Higgins,Joaquín Tapia,42,,normal,RSSSF
-2026-0045,Palestino,Alan Robledo,49,,contra,RSSSF
-2026-0046,Everton de Viña del Mar,Alan Medina Silva,83,,normal,RSSSF
-2026-0047,Unión La Calera,Carlo Villanueva Fuentes,31,,normal,RSSSF
-2026-0047,Unión La Calera,Carlo Villanueva Fuentes,44,,penalti,RSSSF
-2026-0048,Universidad de Chile,Eduardo Vargas,32,,normal,RSSSF
-2026-0048,Universidad de Chile,Lucas Ramón Romero,90,1,normal,RSSSF
-2026-0048,Audax Italiano,Michael Vadulli,18,,normal,RSSSF
-2026-0048,Audax Italiano,Franco Troyansky,38,,normal,RSSSF
-2026-0049,Coquimbo Unido,Luis Riveros Valenzuela,30,,normal,RSSSF
-2026-0050,Ñublense,Pablo Calderón,25,,normal,RSSSF
-2026-0050,Ñublense,Ignacio Jeraldino,90,6,normal,RSSSF
-2026-0050,O'Higgins,Bastián Yáñez,38,,normal,RSSSF
-2026-0051,Unión La Calera,Matías Campos López,86,,normal,RSSSF
-2026-0052,O'Higgins,Francisco Agustín González,68,,penalti,RSSSF
-2026-0053,Coquimbo Unido,Luis Riveros Valenzuela,31,,normal,RSSSF
-2026-0053,Coquimbo Unido,Luis Riveros Valenzuela,55,,normal,RSSSF
-2026-0053,Coquimbo Unido,Guido Vadalá,45,2,normal,RSSSF
+2026-0001,Universidad de Chile,Maximiliano Guerrero,19,,normal,Wikipédia (es)
+2026-0001,Universidad de Chile,Eduardo Vargas,53,,normal,Wikipédia (es)
+2026-0001,Deportes La Serena,Felipe Chamorro,29,,normal,Wikipédia (es)
+2026-0001,Deportes La Serena,Felipe Chamorro,40,,normal,Wikipédia (es)
+2026-0002,Audax Italiano,Franco Troyansky,22,,penalti,Wikipédia (es)
+2026-0003,Huachipato,Lionel Altamirano,14,,penalti,Wikipédia (es)
+2026-0003,Huachipato,Ezequiel Cañete,56,,normal,Wikipédia (es)
+2026-0003,Deportes Concepción,Joaquín Larrivey,25,,normal,Wikipédia (es)
+2026-0003,Deportes Concepción,Joaquín Larrivey,52,,normal,Wikipédia (es)
+2026-0004,Colo Colo,Matías Fernández Cordero,34,,normal,Wikipédia (es)
+2026-0004,Coquimbo Unido,Alejandro Azócar,79,,normal,Wikipédia (es)
+2026-0005,Cobresal,Steffan Pino,16,,normal,Wikipédia (es)
+2026-0005,Ñublense,Diego Sanhueza,18,,normal,Wikipédia (es)
+2026-0006,Universidad Católica,Justo Giani,45,2,penalti,Wikipédia (es)
+2026-0006,Universidad Católica,Diego Valencia,75,,normal,Wikipédia (es)
+2026-0006,Universidad de Concepción,Cristhofer Mesías,71,,normal,Wikipédia (es)
+2026-0007,O'Higgins,Alan Robledo,55,,normal,Wikipédia (es)
+2026-0007,Deportes Limache,Daniel Castro Santibáñez,71,,penalti,Wikipédia (es)
+2026-0008,Palestino,Ronnie Fernández,21,,normal,Wikipédia (es)
+2026-0008,Everton de Viña del Mar,Alan Medina Silva,29,,normal,Wikipédia (es)
+2026-0008,Everton de Viña del Mar,Nicolás Montiel,81,,normal,Wikipédia (es)
+2026-0009,Deportes Concepción,Fausto Grillo,90,1,normal,Wikipédia (es)
+2026-0009,Colo Colo,Tomás Alarcón,45,1,normal,Wikipédia (es)
+2026-0009,Colo Colo,Álvaro Madrid,63,,normal,Wikipédia (es)
+2026-0009,Colo Colo,Francisco Marchant,67,,normal,Wikipédia (es)
+2026-0010,Unión La Calera,Bayron Oyarzo,26,,normal,Wikipédia (es)
+2026-0011,Coquimbo Unido,Salvador Cordero Leiva,70,,normal,Wikipédia (es)
+2026-0012,Ñublense,Giovanny Ávalos,45,1,normal,Wikipédia (es)
+2026-0013,Audax Italiano,Giovani Chiaverano,8,,normal,Wikipédia (es)
+2026-0013,Audax Italiano,Daniel Piña,42,,normal,Wikipédia (es)
+2026-0013,Audax Italiano,Diego Coelho,90,1,normal,Wikipédia (es)
+2026-0013,Deportes La Serena,Matías Marín,56,,normal,Wikipédia (es)
+2026-0014,Universidad de Concepción,Jeison Fuentealba,73,,penalti,Wikipédia (es)
+2026-0014,Universidad de Concepción,Jeison Fuentealba,76,,normal,Wikipédia (es)
+2026-0014,Cobresal,Franco Frías,52,,normal,Wikipédia (es)
+2026-0015,Deportes Limache,Joaquín Montecinos,35,,normal,Wikipédia (es)
+2026-0015,Palestino,Nelson Da Silva,64,,normal,Wikipédia (es)
+2026-0016,Everton de Viña del Mar,Alan Medina Silva,59,,normal,Wikipédia (es)
+2026-0016,O'Higgins,Francisco Agustín González,45,1,normal,Wikipédia (es)
+2026-0016,O'Higgins,Juan Leiva,76,,normal,Wikipédia (es)
+2026-0017,Unión La Calera,Matías Campos López,85,,normal,Wikipédia (es)
+2026-0017,Unión La Calera,Sebastián Sáez,90,5,normal,Wikipédia (es)
+2026-0017,Deportes La Serena,Jeisson Vargas,33,,normal,Wikipédia (es)
+2026-0018,Coquimbo Unido,Francisco Salinas Concha,77,,normal,Wikipédia (es)
+2026-0018,Coquimbo Unido,Lucas Pratto,90,3,normal,Wikipédia (es)
+2026-0018,Deportes Concepción,Ignacio Mesías,6,,normal,Wikipédia (es)
+2026-0019,Cobresal,Francisco Moreno,48,,normal,Wikipédia (es)
+2026-0019,Universidad Católica,Clemente Montes,11,,normal,Wikipédia (es)
+2026-0019,Universidad Católica,Justo Giani,32,,normal,Wikipédia (es)
+2026-0019,Universidad Católica,Fernando Zampedri,64,,penalti,Wikipédia (es)
+2026-0020,Ñublense,Ignacio Jeraldino,28,,normal,Wikipédia (es)
+2026-0020,Ñublense,Fernando Ovelar,83,,normal,Wikipédia (es)
+2026-0021,Palestino,Francisco Montes Romero,71,,normal,Wikipédia (es)
+2026-0021,O'Higgins,Arnaldo Castillo,2,,normal,Wikipédia (es)
+2026-0021,O'Higgins,Arnaldo Castillo,51,,normal,Wikipédia (es)
+2026-0021,O'Higgins,Francisco Agustín González,69,,normal,Wikipédia (es)
+2026-0022,Everton de Viña del Mar,Alan Medina Silva,5,,normal,Wikipédia (es)
+2026-0022,Deportes Limache,Ramón Martínez López,21,,normal,Wikipédia (es)
+2026-0022,Deportes Limache,Joaquín Montecinos,32,,normal,Wikipédia (es)
+2026-0023,Audax Italiano,Rodrigo Cabral,90,5,penalti,Wikipédia (es)
+2026-0023,Universidad de Chile,Agustín Arce,7,,normal,Wikipédia (es)
+2026-0023,Universidad de Chile,Maximiliano Guerrero,24,,normal,Wikipédia (es)
+2026-0023,Universidad de Chile,Marcelo Morales Suárez,55,,normal,Wikipédia (es)
+2026-0024,Colo Colo,Leandro Hernández,44,,normal,Wikipédia (es)
+2026-0025,Ñublense,Gabriel Graciani,50,,normal,Wikipédia (es)
+2026-0025,Ñublense,Giovanny Ávalos,90,6,normal,Wikipédia (es)
+2026-0026,Everton de Viña del Mar,Cristian Palacios,45,,normal,Wikipédia (es)
+2026-0026,Everton de Viña del Mar,Diego Oyarzún,86,,normal,Wikipédia (es)
+2026-0026,Palestino,Gonzalo Tapia Pérez,21,,normal,Wikipédia (es)
+2026-0026,Palestino,Ronnie Fernández,40,,penalti,Wikipédia (es)
+2026-0027,Audax Italiano,Michael Vadulli,90,,normal,Wikipédia (es)
+2026-0027,Unión La Calera,Kevin Méndez,84,,normal,Wikipédia (es)
+2026-0028,Universidad de Chile,Agustín Arce,12,,normal,Wikipédia (es)
+2026-0028,Universidad de Chile,Juan Martín Lucero,31,,normal,Wikipédia (es)
+2026-0028,Universidad de Chile,Ignacio Vásquez,44,,normal,Wikipédia (es)
+2026-0028,Universidad de Chile,Maximiliano Guerrero,62,,normal,Wikipédia (es)
+2026-0028,Universidad de Chile,Maximiliano Guerrero,64,,normal,Wikipédia (es)
+2026-0029,Universidad de Concepción,Agustín Urzi,3,,normal,Wikipédia (es)
+2026-0029,Universidad de Concepción,David Retamal,81,,normal,Wikipédia (es)
+2026-0029,Universidad Católica,Matías Palavecino,13,,normal,Wikipédia (es)
+2026-0029,Universidad Católica,Diego Corral,29,,normal,Wikipédia (es)
+2026-0030,Deportes Limache,Carlos Morales Gatica,50,,normal,Wikipédia (es)
+2026-0030,O'Higgins,Thiago Vecino,78,,normal,Wikipédia (es)
+2026-0031,Huachipato,Lionel Altamirano,58,,normal,Wikipédia (es)
+2026-0032,Colo Colo,Maximiliano Romero,51,,normal,Wikipédia (es)
+2026-0032,Colo Colo,Leandro Hernández,57,,normal,Wikipédia (es)
+2026-0032,Colo Colo,Álvaro Madrid,78,,normal,Wikipédia (es)
+2026-0032,Deportes Concepción,Joaquín Larrivey,45,,normal,Wikipédia (es)
+2026-0033,Cobresal,Steffan Pino,16,,normal,Wikipédia (es)
+2026-0033,Cobresal,Rodrigo Sandoval,46,,normal,Wikipédia (es)
+2026-0033,Universidad de Concepción,Jeison Fuentealba,61,,penalti,Wikipédia (es)
+2026-0034,Deportes La Serena,Gonzalo Escalante,2,,normal,Wikipédia (es)
+2026-0034,Deportes La Serena,Nicolás Stefanelli,36,,normal,Wikipédia (es)
+2026-0034,Audax Italiano,Ignacio Fuenzalida,24,,normal,Wikipédia (es)
+2026-0034,Audax Italiano,Ignacio Fuenzalida,45,5,normal,Wikipédia (es)
+2026-0034,Audax Italiano,Ignacio Fuenzalida,64,,normal,Wikipédia (es)
+2026-0034,Audax Italiano,Michael Vadulli,50,,penalti,Wikipédia (es)
+2026-0035,Coquimbo Unido,Luis Riveros Valenzuela,9,,normal,Wikipédia (es)
+2026-0035,Coquimbo Unido,Pablo Rodríguez Salgado,28,,penalti,Wikipédia (es)
+2026-0035,Huachipato,Álvaro Abarzúa,45,3,normal,Wikipédia (es)
+2026-0035,Huachipato,Álvaro Abarzúa,69,,normal,Wikipédia (es)
+2026-0036,Universidad Católica,Justo Giani,31,,normal,Wikipédia (es)
+2026-0036,Ñublense,Giovanny Ávalos,90,6,normal,Wikipédia (es)
+2026-0037,O'Higgins,Thiago Vecino,51,,normal,Wikipédia (es)
+2026-0037,O'Higgins,Benjamín Schamine,86,,normal,Wikipédia (es)
+2026-0037,Everton de Viña del Mar,Lucas Soto,16,,normal,Wikipédia (es)
+2026-0038,Unión La Calera,Carlo Villanueva Fuentes,33,,normal,Wikipédia (es)
+2026-0039,Palestino,Gonzalo Tapia Pérez,2,,normal,Wikipédia (es)
+2026-0039,Palestino,Bryan Carrasco,87,,penalti,Wikipédia (es)
+2026-0039,Palestino,Ronnie Fernández,89,,normal,Wikipédia (es)
+2026-0039,Deportes Limache,Marcos Arturia,5,,normal,Wikipédia (es)
+2026-0039,Deportes Limache,Daniel Castro Santibáñez,18,,normal,Wikipédia (es)
+2026-0040,Coquimbo Unido,Luis Riveros Valenzuela,35,,normal,Wikipédia (es)
+2026-0041,Deportes Concepción,Matías Cavalleri,60,,normal,Wikipédia (es)
+2026-0041,Coquimbo Unido,Benjamín Gazzolo,21,,normal,Wikipédia (es)
+2026-0041,Coquimbo Unido,Nicolás Johansen,66,,normal,Wikipédia (es)
+2026-0042,Ñublense,Ignacio Jeraldino,35,,normal,Wikipédia (es)
+2026-0042,Ñublense,Diego Sanhueza,86,,normal,Wikipédia (es)
+2026-0042,Universidad de Concepción,Leonel González,49,,normal,Wikipédia (es)
+2026-0043,Universidad Católica,Alfred Canales,44,,normal,Wikipédia (es)
+2026-0043,Universidad Católica,Diego Corral,54,,normal,Wikipédia (es)
+2026-0043,Universidad Católica,Justo Giani,59,,normal,Wikipédia (es)
+2026-0043,Universidad Católica,Jimmy Martínez,63,,normal,Wikipédia (es)
+2026-0043,Universidad Católica,Juan Francisco Rossel,90,,normal,Wikipédia (es)
+2026-0043,Cobresal,Steffan Pino,22,,penalti,Wikipédia (es)
+2026-0044,Huachipato,Mario Briceño,28,,normal,Wikipédia (es)
+2026-0045,O'Higgins,Arnaldo Castillo,38,,penalti,Wikipédia (es)
+2026-0045,O'Higgins,Joaquín Tapia,42,,normal,Wikipédia (es)
+2026-0045,Palestino,Alan Robledo,49,,contra,Wikipédia (es)
+2026-0046,Everton de Viña del Mar,Alan Medina Silva,83,,normal,Wikipédia (es)
+2026-0047,Unión La Calera,Carlo Villanueva Fuentes,31,,normal,Wikipédia (es)
+2026-0047,Unión La Calera,Carlo Villanueva Fuentes,44,,penalti,Wikipédia (es)
+2026-0048,Universidad de Chile,Eduardo Vargas,32,,normal,Wikipédia (es)
+2026-0048,Universidad de Chile,Lucas Ramón Romero,90,1,normal,Wikipédia (es)
+2026-0048,Audax Italiano,Michael Vadulli,18,,normal,Wikipédia (es)
+2026-0048,Audax Italiano,Franco Troyansky,38,,normal,Wikipédia (es)
+2026-0049,Coquimbo Unido,Luis Riveros Valenzuela,30,,normal,Wikipédia (es)
+2026-0050,Ñublense,Pablo Calderón,25,,normal,Wikipédia (es)
+2026-0050,Ñublense,Ignacio Jeraldino,90,6,normal,Wikipédia (es)
+2026-0050,O'Higgins,Bastián Yáñez,38,,normal,Wikipédia (es)
+2026-0051,Unión La Calera,Matías Campos López,86,,normal,Wikipédia (es)
+2026-0052,O'Higgins,Francisco Agustín González,68,,penalti,Wikipédia (es)
+2026-0053,Coquimbo Unido,Luis Riveros Valenzuela,31,,normal,Wikipédia (es)
+2026-0053,Coquimbo Unido,Luis Riveros Valenzuela,55,,normal,Wikipédia (es)
+2026-0053,Coquimbo Unido,Guido Vadalá,45,2,normal,Wikipédia (es)

@@ -2634,3 +2634,27 @@ ven-1.
    (3 na tabela de goleadores da Wikipédia).
 8. **Próxima competição:** a definir com o Guilherme: o 4º nível e abaixo (letra a), a letra c (regionais) ou as copas
    antigas (Argentina e os outros países), sempre com escopo antes.
+
+## Recado — pendência do importador comum das copas (copa_rsssf.py) — 23/12/2026
+
+1. **O que foi feito:** a pendência do código comum (pedido do Guilherme, 23/12: "vamos fazer as pendências"). O
+   `coleta/comum-sulamerica/copa_rsssf.py` passa a usar a fonte de cada jogo (RSSSF ou Wikipédia) nos gols, nos
+   artilheiros, nos `nomes_fonte` do `clubes.csv` e na conferência (antes, "RSSSF" fixo); grava hora, estádio, cidade e
+   público dos jogos do `extras` pelos atributos opcionais do `Jogo` (sem eles, o `local` "Estádio, Cidade"); e a edição
+   sem jogo ganhou `fonte_titulo` (fonte da edição, da classificação e da conferência; formato "só o campeão (título sem
+   jogo)"). Os contornos que regravavam o pacote na par-, ven- e ecu-supercopa saíram.
+2. **Commit:** o deste recado (`Copas: fonte de cada jogo no importador comum e sem contornos nas supercopas`).
+3. **Teste de carga:** OK nos dois testes, nos 14 pacotes que mudaram.
+4. **Pedidos ao banco/painel (agente 1):** recarregar `chi-copa`, `col-copa`, `ecu-copa` e `ven-copa`, que já estão no
+   banco: mudam os `nomes_fonte` dos clubes lidos na Wikipédia ("wikipedia:" em vez de "rsssf:") e, na `col-copa`, o
+   estádio de 16 jogos de 2011 (Wikipédia). As outras dez que mudaram (arg-trofeo-campeones e as da letra b) ainda
+   esperam a primeira carga. As copas só da RSSSF (arg-copa, par-copa, uru-copa, arg-copa-liga, as supercopas argentinas
+   da RSSSF, col-supercopa, bol-torneo-play-off, per-torneo-inca, per-copa-bicentenario) saem idênticas.
+5. **Decisões:** os campos novos do `Jogo` (`hora`, `estadio`, `cidade`, `publico`) só valem nos jogos do `extras`
+   (texto "wiki-..."); o `local` dos jogos da RSSSF ("at Boca Juniors") continua fora do estádio. A coluna "arbitro"
+   que a ven-supercopa acrescentava ao `partidas.csv` (fora do formato) saiu; o árbitro foi para a observação do jogo.
+6. **O que não deu:** nada.
+7. **Onde a revisão deve olhar primeiro:** o estádio e a cidade dos jogos da Wikipédia (o `local` quebrado na última
+   vírgula); os `nomes_fonte` das copas nacionais (chi, col, ecu, ven).
+8. **Próximo:** a identidade de clubes sinalizada nos recados (item 4 da lista de pendências de 23/12), depois os achados
+   da revisão (ARG3-001 a 020, os trabalhos grandes e a 3ª fonte).

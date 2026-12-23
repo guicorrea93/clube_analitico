@@ -57,6 +57,8 @@ class EdicaoCopa:
     campeao_fonte: str = ""              # campeão quando os jogos não o decidem: final empatada sem o placar dos pênaltis
     # ("(Colo Colo on pen)", Copa Chile 1958), edição sem final ou sem jogos (Copa Venezuela); nome da fonte, passa pelo clube()
     vice_fonte: str = ""                 # vice nesses casos (sem ele, o outro finalista)
+    fonte_titulo: str = ""               # edição sem jogo: de onde vem o título ("Wikipédia (es)"); vale para a fonte da
+    # edição, da classificação e da conferência (sem ele, como antes: "RSSSF")
     final_desempate: bool = False        # final com jogos de desempate ("Replay", Copa Venezuela 1966 e 1968): decide o
     # último jogo, não o placar somado
     campeao_tabela: bool = False         # a última fase é de pontos (quadrangular final, Copa Chile 1982): campeão e vice
@@ -337,8 +339,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
             if not m or not v:
                 sem_nome.append(f"{ed.temporada} {x.texto}: {x.mandante!r} x {x.visitante!r}")
                 continue
-            nomes_fonte[m][f"rsssf:{x.mandante}"].append(ed.ano_inicio)
-            nomes_fonte[v][f"rsssf:{x.visitante}"].append(ed.ano_inicio)
+            pre = "wikipedia" if x.texto.startswith("wiki") else "rsssf"   # (jogo do extras: o nome é o da Wikipédia)
+            nomes_fonte[m][f"{pre}:{x.mandante}"].append(ed.ano_inicio)
+            nomes_fonte[v][f"{pre}:{x.visitante}"].append(ed.ano_inicio)
             wo = _wo(x)
             gm, gv = (wo[0], wo[1]) if wo else (x.gm, x.gv)
             pm_, pv_ = x.pen_m, x.pen_v
@@ -444,7 +447,7 @@ def importar(copa: Copa, relatorio: Path) -> None:
             if sep:
                 for lado, gs in ((j["m"], sep[0]), (j["v"], sep[1])):
                     for g in gs:
-                        L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], "RSSSF"])
+                        L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], _fonte(x.texto)[0]])
                         autor_ed += 1
             obs = [j["obs"]] + ([x.nota] if x.nota and not j["obs"] and not re.search(r"\bpen\b|\dpen", x.nota) else []) + \
                 j.get("obs_espn", [])
@@ -457,6 +460,12 @@ def importar(copa: Copa, relatorio: Path) -> None:
                            f"a fonte não dá o placar")
             fonte, fonte_id = _fonte(x.texto)
             hora = estadio = cidade = publico = None
+            if x.texto.startswith("wiki"):   # jogo do extras: o que o leitor da Wikipédia trouxe (atributos opcionais do Jogo)
+                hora, estadio, cidade, publico = (getattr(x, "hora", None), getattr(x, "estadio", None),
+                                                  getattr(x, "cidade", None), getattr(x, "publico", None))
+                if not estadio and x.local:   # "Estadio Mario Alberto Kempes, Córdoba"
+                    estadio, _, cid = x.local.rpartition(", ") if ", " in x.local else (x.local, "", "")
+                    cidade = cidade or cid or None
             if j.get("espn"):
                 _, hora, estadio, cidade, publico, eid_espn = j["espn"]
                 fonte_id += f" espn:{eid_espn}"
@@ -533,6 +542,8 @@ def importar(copa: Copa, relatorio: Path) -> None:
         for k, c in enumerate(linhas, 1):
             r = camp[c]
             fonte_cl = "calculada (fase alcançada, pontos, vitórias, saldo, gols pró)"
+            if not jogos and ed.fonte_titulo:
+                fonte_cl = f"{ed.fonte_titulo}: título sem jogo"
             if c in da_tabela:
                 r = [da_tabela[c].get(x) for x in ("j", "v", "e", "d", "gp", "gc", "pts")]
                 fonte_cl = "RSSSF (tabelas publicadas; a fonte não traz os jogos)"
@@ -553,15 +564,20 @@ def importar(copa: Copa, relatorio: Path) -> None:
             topo = max(cont.values(), default=0)
             for (jog, c), ng in sorted(cont.items()):
                 if ng == topo:
-                    L["artilheiros"].append([ed.temporada, jog, c, ng, "contagem dos gols com autor (RSSSF)"])
+                    fontes_g = " + ".join(dict.fromkeys(g[6] for g in L["gols"] if g[0].startswith(eid + "-"))) or "RSSSF"
+                    L["artilheiros"].append([ed.temporada, jog, c, ng, f"contagem dos gols com autor ({fontes_g})"])
         wiki = copa.campeoes_wiki.get(ed.temporada)
         wiki_c = copa.clube(wiki, ed.ano_inicio) if wiki else None
-        obs_conf = f"campeão {campeao} (RSSSF: final; Wikipédia: {wiki or '—'})" + ("" if not wiki or wiki_c == campeao else
+        finais = [_fonte(j["x"].texto)[0] for j in jogos if j["fase"] == "Final"]
+        de_onde = (f"{' + '.join(dict.fromkeys(finais))}: final" if finais and finais != ["RSSSF"] else
+                   f"{ed.fonte_titulo}: título sem jogo" if not jogos and ed.fonte_titulo else "RSSSF: final")
+        obs_conf = f"campeão {campeao} ({de_onde}; Wikipédia: {wiki or '—'})" + ("" if not wiki or wiki_c == campeao else
                                                                                    " — DIVERGE")
         L["conferencia"].append([ed.temporada, len(jogos), len(jogos), 0, 0, gols_ed, autor_ed, obs_conf])
         L["edicoes"].append([ed.temporada, ed.ano_inicio, ed.ano_fim, ed.nome_oficial, len(linhas), 3,
+                             "só o campeão (título sem jogo)" if not jogos and ed.fonte_titulo else
                              "mata-mata" if all(r[3] == "mata_mata" for r in L["fases"] if r[0] == ed.temporada) else
-                             "fase de grupos e mata-mata", campeao or "", vice or "", " + ".join(dict.fromkeys(_fonte(j["x"].texto)[0] for j in jogos)) or "RSSSF", ed.obs])
+                             "fase de grupos e mata-mata", campeao or "", vice or "", " + ".join(dict.fromkeys(_fonte(j["x"].texto)[0] for j in jogos)) or ed.fonte_titulo or "RSSSF", ed.obs])
         rel.append(f"| {ed.temporada} | {len(jogos)} | {', '.join(fases)} | {campeao or '—'} | {vice or '—'} | "
                    f"{wiki or '—'}{'' if not wiki or wiki_c == campeao else ' (DIVERGE)'} | {autor_ed} de {gols_ed} |")
     # clubes

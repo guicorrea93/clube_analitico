@@ -20,7 +20,7 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ecu-s
 - 2025: El Nacional (campeão da Copa Ecuador 2024) x LDU de Quito (campeã da Serie A 2024), 1/2/2025, em Quito, 0-0 e 5-4 nos pênaltis para a LDU
 - 2026: Universidad Católica de Quito (campeã da Copa Ecuador 2025) x Independiente del Valle (campeão da Serie A 2025), 13/5/2026, em Quito, fora do padrão de fevereiro; fonte única (a ESPN não tem o jogo; a ficha da Wikipédia em espanhol não dá o público)
 
-**Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões. Hora, estádio, cidade e público da ficha {{Partidos}} da Wikipédia em espanhol (gravados por coleta/ecu-supercopa/importar.py depois do importador comum); 2021 sem público (portões fechados) e 2026 sem público na fonte.
+**Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões. Hora, estádio, cidade e público da ficha {{Partidos}} da Wikipédia em espanhol (atributos do jogo do extras, gravados pelo importador comum); 2021 sem público (portões fechados) e 2026 sem público na fonte.
 
 ## Conferência com a 2ª fonte
 

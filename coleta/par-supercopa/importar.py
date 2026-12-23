@@ -90,7 +90,6 @@ def _gols(campo: str, contra_ok: bool = True) -> list[str]:
     return saida
 
 
-INFO: dict[str, tuple[str, str, str, str]] = {}   # temporada -> (hora, estádio, cidade, público) da página, para o pacote
 
 
 def jogo_wiki(ano: int) -> rsssf_sul.Jogo:
@@ -119,10 +118,13 @@ def jogo_wiki(ano: int) -> rsssf_sul.Jogo:
     publico = re.search(r"—\s*([\d.]+)\s*Espectadores", linha_ficha)
     lm, lv = _gols(_campo(bloco, "goleslocal")), _gols(_campo(bloco, "golesvisita"))
     nota = "campo neutro"
-    INFO[str(ano)] = (hora.group(1) if hora else "", estadio, cidade, re.sub(r"\D", "", publico.group(1)) if publico else "")
-    return rsssf_sul.Jogo(0, _limpa(_campo(bloco, "local")), _limpa(_campo(bloco, "visita")), gm, gv, data=data, fase=FIN,
-                          local=f"{estadio}, {cidade}", nota=nota, gols_texto=f"{', '.join(lm)}; {', '.join(lv)}",
-                          texto=f"wiki-es_supercopa_{ano}:{t[:ini].count(chr(10)) + 1}")   # linha do {{Partidos}}
+    j = rsssf_sul.Jogo(0, _limpa(_campo(bloco, "local")), _limpa(_campo(bloco, "visita")), gm, gv, data=data, fase=FIN,
+                       local=f"{estadio}, {cidade}", nota=nota, gols_texto=f"{', '.join(lm)}; {', '.join(lv)}",
+                       texto=f"wiki-es_supercopa_{ano}:{t[:ini].count(chr(10)) + 1}")   # linha do {{Partidos}}
+    # hora, estádio, cidade e público da página: o copa_rsssf.py os grava nos jogos do extras
+    j.hora, j.estadio, j.cidade = (hora.group(1) if hora else None), estadio, cidade
+    j.publico = re.sub(r"\D", "", publico.group(1)) if publico else None
+    return j
 
 
 _WIKI = "do jogo único na Wikipédia em espanhol (a RSSSF não tem a Supercopa)"
@@ -135,6 +137,7 @@ EDICOES = [
                obs="jogada em janeiro de 2023 (25/01): Sportivo Ameliano (campeão da Copa Paraguay 2022) x Olimpia (tabela "
                    "acumulada); dados " + _WIKI),
     EdicaoCopa("2023", 2023, 2023, "Supercopa Paraguay 2023", [], fase_padrao=FIN, campeao_fonte="Libertad",
+               fonte_titulo=WIKI_FONTE,
                obs="sem jogo: o Libertad ganhou o Apertura, o Clausura e a Copa Paraguay de 2023 e levou o título sem "
                    "jogar (Wikipédia em espanhol; ABC Color, 05/12/2023); campeão pela fonte, sem vice"),
     EdicaoCopa("2024", 2024, 2025, "Supercopa Paraguay 2024", [], fase_padrao=FIN, anos_leitura=(2025, 2025),
@@ -173,75 +176,7 @@ def _conferir_palmares() -> None:
             raise SystemExit(f"palmarés da Wikipédia: {temp} = {m and m.group(1)!r}, esperado {esperado!r}")
 
 
-def _reescrever(arq: str, troca) -> None:
-    caminho = PACOTE / arq
-    with open(caminho, encoding="utf-8", newline="") as f:
-        linhas = list(csv.reader(f))
-    linhas = [linhas[0]] + [troca(l, linhas[0]) for l in linhas[1:]]
-    with open(caminho, "w", encoding="utf-8", newline="") as f:
-        csv.writer(f).writerows(linhas)
-
-
-def _ajustes() -> None:
-    """O importador comum supõe a RSSSF (e a ESPN para hora, estádio e público); aqui toda a fonte é a Wikipédia em
-    espanhol: acerta o rótulo da fonte nos gols, artilheiros, clubes, edição e classificação de 2023 e na conferência, e
-    põe nas colunas próprias da partida a hora, o estádio, a cidade e o público que a página da edição dá."""
-    def partidas(l, cab):
-        hora, estadio, cidade, publico = INFO[l[cab.index("temporada")]]
-        for col, v in (("hora", hora), ("estadio", estadio), ("cidade", cidade), ("publico", publico)):
-            l[cab.index(col)] = v
-        return l
-
-    def gols(l, cab):
-        l[cab.index("fonte")] = WIKI_FONTE
-        return l
-
-    def artilheiros(l, cab):
-        l[cab.index("fonte")] = "contagem dos gols com autor (Wikipédia es)"
-        return l
-
-    def clubes(l, cab):
-        # "rsssf:Libertad:2024|wikipedia:Libertad:2023" -> "wikipedia:Libertad:2023-2024" (o nome é o da página)
-        anos: dict[str, list[int]] = {}
-        for parte in l[cab.index("nomes_fonte")].split("|"):
-            _, nome, faixa = parte.split(":")
-            a, b = (faixa.split("-") + [faixa])[:2]
-            anos.setdefault(nome, []).extend((int(a), int(b)))
-        l[cab.index("nomes_fonte")] = "|".join(f"wikipedia:{n}:{min(a)}" + (f"-{max(a)}" if max(a) != min(a) else "")
-                                               for n, a in sorted(anos.items()))
-        return l
-
-    def edicoes(l, cab):
-        if l[cab.index("temporada")] == "2023":
-            l[cab.index("fontes")] = WIKI_FONTE
-        return l
-
-    def classificacao(l, cab):
-        if l[cab.index("temporada")] == "2023":
-            l[cab.index("fonte")] = "Wikipédia (es): título sem jogo"
-        return l
-
-    def conferencia(l, cab):
-        k = cab.index("observacao")
-        l[k] = l[k].replace("(RSSSF: final;", "(página da edição na Wikipédia: final;" if l[cab.index("jogos")] != "0" else
-                            "(página da edição na Wikipédia: título sem jogo;").replace("; Wikipédia:", "; palmarés da Wikipédia:")
-        return l
-
-    for arq, f in (("partidas.csv", partidas), ("gols.csv", gols), ("artilheiros.csv", artilheiros), ("clubes.csv", clubes),
-                   ("edicoes.csv", edicoes), ("classificacao_final.csv", classificacao), ("conferencia.csv", conferencia)):
-        _reescrever(arq, f)
-    rel = RELATORIO.read_text(encoding="utf-8")
-    rel += ("\n**Fonte desta competição:** só a Wikipédia em espanhol (página de cada edição e a página-mãe "
-            "\"Supercopa de Paraguay\", em data/coleta/par-supercopa/wikipedia/). Por isso, ao contrário da regra acima, a "
-            "hora, o estádio e a cidade de cada jogo vêm da página da edição (e o público, só em 2021: 33.570; nas outras "
-            "a página deixa vazio). O importador comum rotula a fonte como RSSSF nos gols, artilheiros e clubes: o "
-            "coleta/par-supercopa/importar.py acerta para a Wikipédia depois. A RSSSF (para2021 a para2026) e a ESPN não "
-            "têm estes jogos; não há terceira fonte de jogos conferida.\n")
-    RELATORIO.write_text(rel, encoding="utf-8")
-
-
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     _conferir_palmares()
     importar(COPA, RELATORIO)
-    _ajustes()

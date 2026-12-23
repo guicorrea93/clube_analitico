@@ -175,7 +175,7 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **22/12: `bol-3` coletada (fase 4, letra a; escopo A, ok do Guilherme em 22/12: a Copa Bolivia, 2012-2016; o Interprovincial e as ligas departamentais ficam de fora).** No GitHub (952a1422). Recado no fim de `pedidos-sulamerica.md`. Com ela o 3º nível fica pronto nos nove países; depois, ver com o Guilherme (4º nível e abaixo ou letra b).
 - **23/12: `arg-copa-liga` coletada (fase 4, letra b; escopo A, ok do Guilherme em 23/12: a Copa de la Superliga 2019 e 2020, esta abandonada na 1ª rodada e sem campeão, e a Copa de la Liga Profesional 2020-2024; 7 edições).** No GitHub (b536583e). Recado no fim de `pedidos-sulamerica.md`. Próxima: `arg-supercopa` (escopo antes).
 - **23/12: supercopas argentinas coletadas (fase 4, letra b; opção B: uma competição por troféu): `arg-supercopa` (Supercopa Argentina, 12 edições, 2012-2019 e 2022-2025), `arg-trofeo-campeones` (8 edições, 2019-2026; 2020 sem campeão; 2026 pela Wikipédia), `arg-supercopa-internacional` (4 edições, 2022-2025) e `arg-copa-campeonato` (2013/14).** No GitHub (f85af3ff). Recado no fim de `pedidos-sulamerica.md`. Próxima: os outros países da letra b, pelo ranking (Colômbia; escopo antes).
-- **23/12: letra b dos outros oito países coletada em multiagente (pedido do Guilherme): 13 competições, 65 edições, 912 jogos, 1 clube novo de fato (Pedro Anselmo Bazalar, per-torneo-inca; o teste conta 3, com 2 da per-3).** Pesquisa de escopo e construção em dois workflows (um agente por país; os agentes não commitam). Commit e push pendentes (pedir ok). Recado no fim de `pedidos-sulamerica.md`. Próxima: a ver com o Guilherme (4º nível e abaixo, letra c ou as copas antigas).
+- **23/12: letra b dos outros oito países coletada em multiagente (pedido do Guilherme): 13 competições, 65 edições, 912 jogos, 1 clube novo de fato (Pedro Anselmo Bazalar, per-torneo-inca; o teste conta 3, com 2 da per-3).** Pesquisa de escopo e construção em dois workflows (um agente por país; os agentes não commitam). No GitHub (b09e2f83). Recado no fim de `pedidos-sulamerica.md`. Próxima: a ver com o Guilherme (4º nível e abaixo, letra c ou as copas antigas).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -605,10 +605,14 @@ abaixo são o histórico; o que está em aberto é esta lista.
       | `per-supercopa` (2012 Copa Federación, 2020) | 2 | 2 |
       | `bol-copa-liga` (2023, 2025, 2026) | 3 | 306 |
       | `bol-torneo-play-off` (2008, 2009, 2010 Invierno) | 3 | 88 |
-      Pendência do código comum (não mexida pelos agentes): o `copa_rsssf.py` grava a fonte "RSSSF" nos gols, artilheiros
-      e `nomes_fonte` dos jogos que vêm da Wikipédia pelo `extras`, e só põe hora, estádio e público pela ESPN. A par, a
-      ven e a ecu contornam regravando o pacote dentro da própria pasta; as outras (e a arg-trofeo-campeones 2026) ficam
-      com o rótulo errado. Corrigir no comum (fonte pelo `texto` do jogo; local/público do `extras`) e tirar os contornos.
+      Pendência do código comum RESOLVIDA (23/12, pedido do Guilherme): o `copa_rsssf.py` usa a fonte de cada jogo
+      (RSSSF ou Wikipédia) nos gols, nos artilheiros, nos `nomes_fonte` e na conferência; grava hora, estádio, cidade e
+      público dos jogos do `extras` pelos atributos opcionais do `Jogo` (`hora`, `estadio`, `cidade`, `publico`; sem
+      eles, o `local` "Estádio, Cidade"); e a edição sem jogo ganhou `fonte_titulo` (fonte da edição, da classificação
+      e da conferência; formato "só o campeão (título sem jogo)"). Os contornos da par-, ven- e ecu-supercopa saíram (a
+      coluna "arbitro" da ven-supercopa, fora do formato, virou observação). As copas só da RSSSF saem idênticas; mudam
+      14 pacotes (os rótulos e o estádio dos jogos da Wikipédia), entre eles chi-, col-, ecu- e ven-copa, que já estão
+      no banco: recarregar.
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

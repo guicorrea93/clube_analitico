@@ -61,8 +61,8 @@ def _ficha_2025():
 def _wiki_2025() -> list[rsssf_sul.Jogo]:
     """O jogo de 2025 pela ficha {{Partidos}} da Wikipédia em espanhol. A ficha dá "22 de marzo" sem o ano (o ano vem do
     título da página e do texto, edição 2025); os pênaltis vêm de "resultado penalti" do ponto de vista do mandante
-    (1 – 4: o La Guaira ganhou). Hora, estádio, cidade e árbitro entram no pacote em _ajustar_pacote (o importador comum
-    só grava estádio e hora dos jogos ligados à ESPN, que não tem a competição)."""
+    (1 – 4: o La Guaira ganhou). Hora, estádio e cidade vão nos atributos do Jogo (o copa_rsssf.py os grava nos jogos
+    do extras); o árbitro, na observação."""
     linha, campo, cru = _ficha_2025()
     gm, gv = map(int, re.fullmatch(r"(\d+)\s*[–-]\s*(\d+)", campo("resultado")).groups())
     pm, pv = map(int, re.fullmatch(r"(\d+)\s*[–-]\s*(\d+)", campo("resultado penalti")).groups())
@@ -70,9 +70,11 @@ def _wiki_2025() -> list[rsssf_sul.Jogo]:
     gol = lambda c: "; ".join(f"{n.strip()} {m}" for n, m in re.findall(
         r"([^{}]+?)\s*\{\{gol\|([\d+]+)\}\}", re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", cru(c))))
     gols = f"{gol('goleslocal')} - {gol('golesvisita')}"
-    return [rsssf_sul.Jogo(linha, campo("local"), campo("visita"), gm, gv, data="2025-03-22", fase=FIN, pen_m=pm, pen_v=pv,
-                           prorrogacao=True, nota="após a prorrogação", gols_texto=gols,
-                           local=f"{campo('estadio')}, {campo('ciudad')}", texto=f"wiki-es_2025:{linha}")]
+    j = rsssf_sul.Jogo(linha, campo("local"), campo("visita"), gm, gv, data="2025-03-22", fase=FIN, pen_m=pm, pen_v=pv,
+                       prorrogacao=True, nota=f"após a prorrogação; árbitro: {campo('árbitro')}", gols_texto=gols,
+                       local=f"{campo('estadio')}, {campo('ciudad')}", texto=f"wiki-es_2025:{linha}")
+    j.hora, j.estadio, j.cidade = campo("hora"), campo("estadio"), campo("ciudad")   # hora local (UTC-4)
+    return [j]
 
 
 _SV = "Supercopa de Venezuela"
@@ -83,6 +85,7 @@ EDICOES = [
                    "pênaltis. Jogo da Wikipédia em espanhol (página da edição), conferido com a em inglês; a RSSSF não tem a "
                    "edição"),
     EdicaoCopa("2026", 2026, 2026, f"{_SV} 2026", [], fase_padrao=FIN, campeao_fonte="Universidad Central",
+               fonte_titulo="Wikipédia (es)",
                obs="sem jogo: a Universidad Central ganhou a Liga FUTVE 2025 e a Copa Venezuela 2025 e recebeu o título sem "
                    "final (Wikipédia em espanhol: \"No se disputó final por ser campeón absoluto\"; em inglês: \"Match "
                    "cancelled\"; ref. Liga FUTVE, 30/05/2026); sem vice"),
@@ -107,65 +110,6 @@ def copa() -> Copa:
                 autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesv/{pagina}.html")
 
 
-_W = "Wikipédia (es)"
-
-
-def _ajustar_pacote() -> None:
-    """O importador comum das copas foi feito para a RSSSF: grava "RSSSF" como fonte dos gols, dos artilheiros, dos nomes
-    dos clubes e de uma edição sem jogos, e só preenche hora e estádio nos jogos ligados à ESPN. Aqui nenhum dado vem da
-    RSSSF: o pacote é ajustado depois de gerado (só nesta pasta; o código comum não muda): fontes "Wikipédia (es)", e a
-    hora, o estádio e a cidade do jogo de 2025 pela ficha da Wikipédia."""
-    import csv
-    pac = RAIZ / "data" / "coleta" / SLUG / "pacote"
-
-    def troca(arq: str, f, novas: tuple = ()) -> None:
-        with open(pac / arq, encoding="utf-8", newline="") as h:
-            ls = list(csv.DictReader(h))
-            cab = (list(ls[0].keys()) + [c for c in novas if c not in ls[0]]) if ls else None
-        if not ls:
-            return
-        for r in ls:
-            f(r)
-        with open(pac / arq, "w", encoding="utf-8", newline="") as h:
-            w = csv.DictWriter(h, fieldnames=cab)
-            w.writeheader()
-            w.writerows(ls)
-
-    def edicoes(r):
-        r["fontes"] = _W
-        if not r["vice"]:   # 2026: sem jogo nem fase (o importador comum põe "mata-mata"); como "só o campeão" do banco
-            r["formato"] = "só o campeão (título automático, sem jogo)"
-
-    _, campo, _ = _ficha_2025()   # hora local (UTC-4, a ficha diz), estádio, cidade e árbitro do jogo de 2025
-
-    def partidas(r):
-        r.setdefault("arbitro", "")
-        if r["temporada"] == "2025":
-            r.update(hora=campo("hora"), estadio=campo("estadio"), cidade=campo("ciudad"), arbitro=campo("árbitro"))
-
-    def clubes(r):
-        r["nomes_fonte"] = r["nomes_fonte"].replace("rsssf:", "wikipedia:")
-
-    def conferencia(r):
-        r["observacao"] = r["observacao"].replace("(RSSSF: final;", "(Wikipédia es: final;" if r["jogos"] != "0" else
-                                                  "(sem jogo: título automático;")
-
-    troca("edicoes.csv", edicoes)
-    troca("partidas.csv", partidas, novas=("arbitro",))
-    troca("gols.csv", lambda r: r.update(fonte=_W))
-    troca("artilheiros.csv", lambda r: r.update(fonte="contagem dos gols com autor (Wikipédia em espanhol)"))
-    troca("clubes.csv", clubes)
-    troca("conferencia.csv", conferencia)
-    with open(RELATORIO, "a", encoding="utf-8") as h:
-        h.write("\n**Ajuste do pacote (coleta/ven-supercopa/importar.py, depois do importador comum):** nada vem da RSSSF, "
-                "então as fontes dos gols, dos artilheiros, dos nomes dos clubes e das edições ficam \"Wikipédia (es)\" "
-                "(o importador comum grava \"RSSSF\"); o jogo de 2025 ganha a hora (17:45, horário de Venezuela), o estádio "
-                "(Polideportivo de Pueblo Nuevo), a cidade (San Cristóbal) e o árbitro (Yender Herrera) da ficha da "
-                "Wikipédia em espanhol (a em inglês dá o mesmo estádio, cidade e árbitro), e a edição de 2026, sem jogo, "
-                "fica com o formato \"só o campeão (título automático, sem jogo)\" (o importador comum põe \"mata-mata\").\n")
-
-
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     importar(copa(), RELATORIO)
-    _ajustar_pacote()
