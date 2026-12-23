@@ -160,7 +160,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009: interrompida depois da 7ª rodada (de 9) pelo tsunami de 29/09/2009, que estragou o único campo de Pago Pago; os playoffs dos 4 primeiros também foram cancelados e o líder foi declarado campeão
 - 2010: dois grupos (turno único); os 6 primeiros de cada ao mata-mata (os 2 primeiros direto às quartas)
 - 2011: dois grupos de 9 (turno único); os 2 primeiros de cada às semifinais; a RSSSF só tem as tabelas dos grupos e o mata-mata
-- 2012: Divisão 1, 8 clubes, turno e returno; o 7º e o 8º ao playoff de rebaixamento (sem dados)
+- 2012: Divisão 1, 8 clubes, turno e returno; o 7º e o 8º ao playoff de rebaixamento (sem dados); o Vaitogi United (6º) e o Kiwi Soccers (8º) não estão na Divisão 1 de 2013, "replaced" pelo FC SKBC e pelo Taputimu Youth (OFC, 09/08/2013, sem a causa); o Kiwi não teve time masculino em 2013, o Vaitogi jogou a Divisão 2 e o Pago Youth B (7º) ficou
 - 2013: Divisão 1, 8 clubes, turno único; o Black Roses (7º) perdeu o playoff de rebaixamento para o Vaiala Tongan (3-1) e o Pago Youth B (8º) caiu direto
 - 2014: Divisão 1, 5 clubes, turno e returno (o Pago Youth estava suspenso, o Tafuna Jets desistiu e o Taputimu Youth saiu da federação)
 - 2015: Divisão 1, 6 clubes, turno e returno; o Vaiala Tongan foi excluído (os jogos dele no 2º turno foram anulados) e o PanSa, depois do 2º W.O.; a RSSSF só tem parte dos jogos com placar (as rodadas 9 e 10 só com o resultado)

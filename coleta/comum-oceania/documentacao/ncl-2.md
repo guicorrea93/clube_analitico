@@ -234,7 +234,8 @@ Ordem: ANTES (regras que vêm antes da copa, por grafia e ano), depois a copa, d
   clube do Taiti no banco); "USPC" = US Pénélo-Cuaden; "ASC Emo" = AS Emo Bélep; "FC Mahamate" (2017) = AS Mahamaté
   (2004/05); "FC Bourail" separado do "AC Bourail" e do "CS Bourail" (3º nível);
 - "OC Hmeleck" da PH de Lifou (2022) é outro clube que o "CO/OC Hmeleck Nouméa" da PH Sud do mesmo ano (o da copa):
-  "OC Hmeleck (Lifou)". Ponto para a revisão: a ncl-copa põe no OC Hmeleck de Nouméa o jogo da fase de Lifou de 2022;
+  "OC Hmeleck (Lifou)". (Conferido em 23/12/2026: a ncl-copa está certa; o jogo da fase de Lifou de 2022 fica nas
+  eliminatórias, fora do escopo da copa, e os jogos do OC Hmeleck na copa, 2022 e 2026, são do de Nouméa);
 - "AS Weneky" (Ouvéa 2026) = o "Wénéki" da copa (2000; a tribo de Wénéki, em Ouvéa);
 - "ES Maré" (PH Grande Terre 2014) = ES Maréenne (a copa já junta as duas grafias em 2012-2013);
 - "ESN" (PH Sud 2002/03-2004/05) é outro clube que o "Entente du Sud" ("ES Sud", "E. Sud", PH Sud 2002): em 2009 os dois
@@ -256,7 +257,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 ## 9. Pendências e próximos passos
 
 - Promotion d'Honneur, 2002-2026 (sem 2011, 2012, 2021, 2024, 2025), em duas partes: sem campeão em todas as edições (D-31); 2013 e 2015 só com os promovidos, 2019 e 2023 só com a barragem.
-- Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone; a ncl-copa põe no OC Hmeleck de Nouméa o jogo de Lifou de 2022.
+- Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone (o OC Hmeleck de Lifou e o de Nouméa estão separados; conferido em 23/12: a ncl-copa está certa).
 - Tabelas só com o topo em 2003/04-2007/08; a tabela da PH Sud de 2026 é de 01/12/2026.
 
 ## 10. Arquivos e comandos

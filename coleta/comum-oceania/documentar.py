@@ -243,7 +243,7 @@ PENDENCIAS: dict[str, list[str]] = {
     ],
     "ncl-2": [
         "Promotion d'Honneur, 2002-2026 (sem 2011, 2012, 2021, 2024, 2025), em duas partes: sem campeão em todas as edições (D-31); 2013 e 2015 só com os promovidos, 2019 e 2023 só com a barragem.",
-        "Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone; a ncl-copa põe no OC Hmeleck de Nouméa o jogo de Lifou de 2022.",
+        "Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone (o OC Hmeleck de Lifou e o de Nouméa estão separados; conferido em 23/12: a ncl-copa está certa).",
         "Tabelas só com o topo em 2003/04-2007/08; a tabela da PH Sud de 2026 é de 01/12/2026.",
     ],
     "tah-2": [

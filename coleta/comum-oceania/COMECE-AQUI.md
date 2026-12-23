@@ -61,7 +61,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sam-copa` Copa de Samoa (copa) | 9 (1997–1999, 2002, 2005, 2009/10–2014) | 58 | 22 (2 só da copa) | ff23b43e | não |
 | `asa-copa` President's Cup (copa) | 4 (2010, 2012–2014) | 17 | 16 (os da asa-1) | d230cb0b | não |
 | `tga-copa` Copa de Tonga (copa) | 18 (1981–2024/25, com lacunas) | 55 | 32 (11 só da copa) | 5dd5645e | não |
-| `tuv-copa` Independence Cup de Tuvalu (copa) | 28 (1988, 1990, 1998–2013, 2015–2024) | 86 | 8 (os da tuv-1) | "Coleta Oceania: tah-2 2015/16-2016/17 e Independence Cup de Tuvalu (tuv-copa)" | não |
+| `tuv-copa` Independence Cup de Tuvalu (copa) | 28 (1988, 1990, 1998–2013, 2015–2024) | 86 | 8 (os da tuv-1) | b11b18e3 | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -280,9 +280,15 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    L2_P1_2016, em `data/coleta/tah-2/ftf/`), que fecham 100% com as tabelas da RSSSF (que continuam valendo: a FTF não tem
    os bônus de 2015/16); 3 regras de clube em `clubes_tah2.py` ("AS PUEU" 2015 = AS Taravao AC; "TEFANA" e "TAIARAPU FC"
    2016 = os times B). A tah-2 passa a 1.995 jogos; as duas edições deixam de ser "jogos incompletos"; carga OK.
-38. **Tuvalu, copa (`tuv-copa`), a fase 2 que ficou para trás: pronta em 23/12** (feita por subagente, conferida; escopo
+38. **Tuvalu, copa (`tuv-copa`), a fase 2 que ficou para trás: pronta em 23/12** (b11b18e3) (feita por subagente, conferida; escopo
    aprovado; ver "Tuvalu: escopo da copa"); 28 edições, 86 jogos, os 8 clubes da tuv-1 (0 novos carregada depois dela);
    carga OK; recado no fim de `docs/coleta/pedidos-oceania.md`. Kiribati: sem copa (fase 2 pulada).
+39. **Pontas pequenas (23/12, ordem do Guilherme):** fij-1 de 1991 com o vice (Nasinu) e as notas de 1991 e 1996, pelas
+   páginas fiji91 e fiji96 (que a lista de campeões não liga; copiadas para `data/coleta/fij-1/rsssf/`; `VICE_PAGINA` em
+   `coleta/fij-1/edicoes.py`); ncl-copa com a data da final de 1988 (16/10, pela newcal88, copiada para
+   `data/coleta/ncl-copa/rsssf/`); asa-1 de 2012 com a observação da saída do Vaitogi e do Kiwi (OFC); a nota sobre o OC
+   Hmeleck corrigida (não era erro na ncl-copa). Carga OK nas três. Restam: nzl-1 de 2026 (esperar a nz2026 da RSSSF;
+   decisão do playoff de acesso a 2027), Waterside Canterbury = Woolston (baixa) e a KIFF Pro League (janeiro).
 
 ### Decisões do Guilherme (23/11)
 

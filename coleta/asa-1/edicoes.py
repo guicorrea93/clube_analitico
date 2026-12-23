@@ -96,7 +96,9 @@ _ED: list[tuple] = [
      P3, "dois grupos de 9 (turno único); os 2 primeiros de cada às semifinais",
      "a RSSSF só tem as tabelas dos grupos e o mata-mata"),
     ("2012", 2012, 2012, "FFAS Senior League 2012 Division 1", [("amsamoa2012", 19, 136, UNICA, "")], P3,
-     "Divisão 1, 8 clubes, turno e returno; o 7º e o 8º ao playoff de rebaixamento (sem dados)", ""),
+     "Divisão 1, 8 clubes, turno e returno; o 7º e o 8º ao playoff de rebaixamento (sem dados); o Vaitogi United (6º) e o "
+     "Kiwi Soccers (8º) não estão na Divisão 1 de 2013, \"replaced\" pelo FC SKBC e pelo Taputimu Youth (OFC, 09/08/2013, "
+     "sem a causa); o Kiwi não teve time masculino em 2013, o Vaitogi jogou a Divisão 2 e o Pago Youth B (7º) ficou", ""),
     ("2013", 2013, 2013, "FFAS Senior League 2013 Division 1", [("amsamoa2013", 19, 97, UNICA, "")], P3,
      "Divisão 1, 8 clubes, turno único; o Black Roses (7º) perdeu o playoff de rebaixamento para o Vaiala Tongan (3-1) e "
      "o Pago Youth B (8º) caiu direto", ""),

@@ -21,7 +21,8 @@ Ordem: ANTES (regras que vêm antes da copa, por grafia e ano), depois a copa, d
   clube do Taiti no banco); "USPC" = US Pénélo-Cuaden; "ASC Emo" = AS Emo Bélep; "FC Mahamate" (2017) = AS Mahamaté
   (2004/05); "FC Bourail" separado do "AC Bourail" e do "CS Bourail" (3º nível);
 - "OC Hmeleck" da PH de Lifou (2022) é outro clube que o "CO/OC Hmeleck Nouméa" da PH Sud do mesmo ano (o da copa):
-  "OC Hmeleck (Lifou)". Ponto para a revisão: a ncl-copa põe no OC Hmeleck de Nouméa o jogo da fase de Lifou de 2022;
+  "OC Hmeleck (Lifou)". (Conferido em 23/12/2026: a ncl-copa está certa; o jogo da fase de Lifou de 2022 fica nas
+  eliminatórias, fora do escopo da copa, e os jogos do OC Hmeleck na copa, 2022 e 2026, são do de Nouméa);
 - "AS Weneky" (Ouvéa 2026) = o "Wénéki" da copa (2000; a tribo de Wénéki, em Ouvéa);
 - "ES Maré" (PH Grande Terre 2014) = ES Maréenne (a copa já junta as duas grafias em 2012-2013);
 - "ESN" (PH Sud 2002/03-2004/05) é outro clube que o "Entente du Sud" ("ES Sud", "E. Sud", PH Sud 2002): em 2009 os dois

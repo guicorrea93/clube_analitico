@@ -69,7 +69,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983 a 1986: 8 clubes
 - 1987: 1 clubes
 - 1988: 8 clubes
-- 1989 a 1993: 1 clubes
+- 1989 a 1990: 1 clubes
+- 1991: 2 clubes
+- 1992 a 1993: 1 clubes
 - 1994: 10 clubes
 - 1995 a 1996: 1 clubes
 - 1997: 10 clubes
@@ -106,7 +108,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983 a 1986: só a tabela final (sem jogos); 2 pontos por vitória
 - 1987: só o campeão (sem jogos nem tabela)
 - 1988: só a tabela final (sem jogos); 3 pontos por vitória
-- 1989 a 1993: só o campeão (sem jogos nem tabela)
+- 1989 a 1990: só o campeão (sem jogos nem tabela)
+- 1991: só o campeão e o vice (sem jogos nem tabela)
+- 1992 a 1993: só o campeão (sem jogos nem tabela)
 - 1994: só a tabela final (sem jogos); 3 pontos por vitória
 - 1995 a 1996: só o campeão (sem jogos nem tabela)
 - 1997: só a tabela final (sem jogos); 3 pontos por vitória
@@ -151,12 +155,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: só a tabela final na RSSSF
 - 1989: só o campeão na RSSSF
 - 1990: só o campeão na RSSSF
-- 1991: só o campeão na RSSSF
+- 1991: só o campeão e o vice na RSSSF; a página fiji91 (que a lista de campeões não liga) dá o vice, Nasinu, e os semifinalistas eliminados, Nadroga e Ba (a liga terminou com um mata-mata de 4); o Suva, último, ficou na 1ª divisão ao ganhar a repescagem do Levuka
 - 1992: só o campeão na RSSSF
 - 1993: só o campeão na RSSSF
 - 1994: só a tabela final na RSSSF
 - 1995: só o campeão na RSSSF
-- 1996: só o campeão na RSSSF
+- 1996: só o campeão na RSSSF; a página fiji96 (que a lista de campeões não liga): "Rewa beat Lami to remain at top level" (repescagem)
 - 1997: só a tabela final na RSSSF
 - 1998: a página da RSSSF traz só parte dos jogos (a tabela é a publicada)
 - 1999: a página da RSSSF traz só parte dos jogos (a tabela é a publicada)
@@ -198,7 +202,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1988 | Lautoka | Rewa |
 | 1989 | Nadroga | — |
 | 1990 | Nadroga | — |
-| 1991 | Labasa | — |
+| 1991 | Labasa | Nasinu |
 | 1992 | Ba FC | — |
 | 1993 | Nadroga | — |
 | 1994 | Ba FC | Labasa |

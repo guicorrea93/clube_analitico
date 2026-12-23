@@ -1028,6 +1028,8 @@ clubes novos -> OK`; `nzl-copa: 98 edições, 8360 jogos, 1 clubes novos -> OK`.
 7. **Onde a revisão deve olhar primeiro.**
    - **AS Wet x AS Wetr:** pode ser um clube só; a RSSSF de 2007/08 escreve "AS Wet [aka AS Wetr]".
    - **ncl-copa 2022 (não mexi):** a copa põe no OC Hmeleck de Nouméa o jogo da fase de Lifou ("OC Hmeleck 0-1 SJB Hnathalo").
+     **Conferido em 23/12/2026: não era erro.** O jogo de Lifou fica nas eliminatórias, fora do escopo da copa (não entrou),
+     e os jogos do OC Hmeleck na copa (2022 e 2026) são do de Nouméa.
    - **Identidades sem fonte:** ESN, FC/SC Thuahaïck, ES/CS Nengone, Wénéki e FC Lito.
    - **2002 Nord:** a nota da RSSSF diz que subiu o FC Koh "em 2º", mas a tabela o põe em 3º.
    - **2002/03 Sud:** o campeão da RSSSF é o Gaïtcha, 2º na tabela.
@@ -1311,3 +1313,14 @@ Taiarapu B (os principais jogavam a 1ª divisão). Nenhum clube novo. Teste de c
    ao contrário; vale a página).
 8. **Próxima competição:** as pontas soltas restantes (nzl-1 2026, fij-1 1991/1996, ncl-copa 1988, notas da ncl-2 e da
    asa-1); a fase 4 está parada.
+
+## Correção — pontas pequenas (fij-1, ncl-copa, asa-1) — 23/12/2026
+
+Por ordem do Guilherme (itens 9, 10 e 12 de `coleta/comum-oceania/pontas-soltas-2026-12-23.md`):
+- **fij-1 1991:** o vice (Nasinu) e a nota dos semifinalistas e da repescagem, pela página fiji91 (que a lista de campeões
+  não liga); **1996:** a nota da repescagem (fiji96). Nenhum jogo muda.
+- **ncl-copa 1988:** a data da final (16/10/1988), pela newcal88.
+- **asa-1 2012:** a observação da saída do Vaitogi United e do Kiwi Soccers (OFC, 09/08/2013). Nenhum jogo muda.
+- A nota de 23/12 sobre o OC Hmeleck na ncl-copa não era erro (corrigida na `ncl-2` e acima).
+- Testes de carga: `fij-1: 50 edições, 2175 jogos -> OK`; `ncl-copa: 71 edições, 549 jogos -> OK`; `asa-1: 30 edições,
+  958 jogos -> OK`. **Pedido ao agente 1:** recarregar a fij-1, a ncl-copa e a asa-1.

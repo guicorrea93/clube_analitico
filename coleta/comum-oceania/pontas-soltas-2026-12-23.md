@@ -4,7 +4,8 @@ Feita por 3 subagentes, só análise (nada mudado). Fase 4 parada por ordem do G
 por enquanto. Nada aqui foi corrigido: cada item espera a ordem do Guilherme. **Feitos em 23/12 (ordem do Guilherme): itens 1, 2, 3,
 5, 6 e 7** (correção de identidades da Nova Zelândia; ver o item 36 do COMECE-AQUI). **Item 13 (tah-2) feito em 23/12** (item 37 do
 COMECE-AQUI). **Item 14 (tuv-copa) feito em 23/12** (item 38); item 16: Kiribati registrado como
-sem copa, com a nota da National Day Tournament de 2025.
+sem copa, com a nota da National Day Tournament de 2025. **Itens 9, 10 e 12 (fiji91, fiji96, newcal88) feitos em 23/12** (item 39);
+item 11 sem nada a fazer. Restam os itens 4, 8 e 15.
 
 ## Nova Zelândia
 

@@ -52,12 +52,12 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 | 1988 | só a tabela final (sem jogos); 3 pontos por vitória | 0 | 0 | 0 | 0 | Lautoka | Rewa | só a tabela final na RSSSF |
 | 1989 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Nadroga |  | só o campeão na RSSSF |
 | 1990 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Nadroga |  | só o campeão na RSSSF |
-| 1991 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Labasa |  | só o campeão na RSSSF |
+| 1991 | só o campeão e o vice (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Labasa | Nasinu | só o campeão e o vice na RSSSF; a página fiji91 (que a lista de campeões não liga) dá o vice, Nasinu, e os semifinalistas eliminados, Nadroga e Ba (a liga terminou com um mata-mata de 4); o Suva, último, ficou na 1ª divisão ao ganhar a repescagem do Levuka |
 | 1992 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Ba FC |  | só o campeão na RSSSF |
 | 1993 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Nadroga |  | só o campeão na RSSSF |
 | 1994 | só a tabela final (sem jogos); 3 pontos por vitória | 0 | 0 | 0 | 0 | Ba FC | Labasa | só a tabela final na RSSSF |
 | 1995 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Ba FC |  | só o campeão na RSSSF |
-| 1996 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Suva |  | só o campeão na RSSSF |
+| 1996 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Suva |  | só o campeão na RSSSF; a página fiji96 (que a lista de campeões não liga): "Rewa beat Lami to remain at top level" (repescagem) |
 | 1997 | só a tabela final (sem jogos); 3 pontos por vitória | 0 | 0 | 0 | 0 | Suva | Labasa | só a tabela final na RSSSF |
 | 1998 | jogos incompletos: pontos corridos (9 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 30 | 30 | 75 | 0 | Nadi | Ba FC | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |
 | 1999 | jogos incompletos: pontos corridos (9 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 44 | 44 | 117 | 0 | Ba FC | Nadi | a página da RSSSF traz só parte dos jogos (a tabela é a publicada) |

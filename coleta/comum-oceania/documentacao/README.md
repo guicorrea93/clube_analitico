@@ -31,12 +31,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 244 | 20 / 37 | não | 7371f691 | 0 | [nzl-2](nzl-2.md) |
 | 2ª Divisão Fijiana | 26 (1985–2026) | 3 | 526 | 17 | 0 | 18 | 12 / 1 | não | 0c2fd677 | 0 | [fij-2](fij-2.md) |
 | Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 2 | 1288 | 0 | 0 | 108 | 5 / 3 | não | 0c2fd677 | 0 | [ncl-2](ncl-2.md) |
-| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1995 | 169 | 0 | 48 | 19 / 0 | não | 0c2fd677 | 0 | [tah-2](tah-2.md) |
+| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1995 | 169 | 0 | 48 | 19 / 0 | não | b11b18e3 | 0 | [tah-2](tah-2.md) |
 | Liga de Port Vila | 17 (2009/10–2025/26) | 1 | 1011 | 107 | 0 | 20 | 15 / 0 | não | 0c2fd677 | 0 | [van-2](van-2.md) |
 | Segunda Divisão Samoana | 13 (1984–2023) | 10 | 288 | 0 | 0 | 49 | 3 / 0 | não | 0c2fd677 | 0 | [sam-2](sam-2.md) |
 | Segunda Divisão Samoano-Americana | 4 (2012–2015) | 0 | 102 | 0 | 0 | 13 | 4 / 0 | não | 0c2fd677 | 0 | [asa-2](asa-2.md) |
 | Segunda Divisão Tonganesa | 6 (2009–2023) | 0 | 61 | 6 | 0 | 35 | 1 / 0 | não | 0c2fd677 | 0 | [tga-2](tga-2.md) |
-| Independence Cup de Tuvalu | 28 (1988–2024) | 4 | 86 | 0 | 0 | 8 | 4 / 0 | não | — | 0 | [tuv-copa](tuv-copa.md) |
+| Independence Cup de Tuvalu | 28 (1988–2024) | 4 | 86 | 0 | 0 | 8 | 4 / 0 | não | b11b18e3 | 0 | [tuv-copa](tuv-copa.md) |
 
 ## Pendências de todas as competições
 
@@ -135,7 +135,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **fij-2:** 2026: 5 linhas da tabela não fecham com os jogos da plataforma da federação (ficam os placares dos jogos); 2018 só com o campeão (Nasinu, "Promoted"); 2021 com campeão sem final.
 - **fij-2:** Os artilheiros das zonas da plataforma (2019-2026) não entraram.
 - **ncl-2:** Promotion d'Honneur, 2002-2026 (sem 2011, 2012, 2021, 2024, 2025), em duas partes: sem campeão em todas as edições (D-31); 2013 e 2015 só com os promovidos, 2019 e 2023 só com a barragem.
-- **ncl-2:** Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone; a ncl-copa põe no OC Hmeleck de Nouméa o jogo de Lifou de 2022.
+- **ncl-2:** Identidades sem fonte: AS Wet x AS Wetr, ESN, FC/SC Thuahaïck e ES/CS Nengone (o OC Hmeleck de Lifou e o de Nouméa estão separados; conferido em 23/12: a ncl-copa está certa).
 - **ncl-2:** Tabelas só com o topo em 2003/04-2007/08; a tabela da PH Sud de 2026 é de 01/12/2026.
 - **tah-2:** 2ª divisão de Tahiti, 1965-2025/26 (31 edições), com os playoffs mistos e as barragens como fase final; o campeão é o 1º mesmo sendo time B sem acesso.
 - **tah-2:** 2003/04, 2004/05 e 2011/12 sem campeão (D-31); em 2021/22 e 2022/23 a RSSSF anula um jogo que a FTF conta (vale a FTF).

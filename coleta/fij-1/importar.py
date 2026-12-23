@@ -25,7 +25,7 @@ sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
 import conferir as conf  # noqa: E402
 from clubes_fij import CLUBES, clube  # noqa: E402
-from edicoes import EDICOES, GRUPOS, LIGA, PACOTE, PASTA_DADOS, REBAIX, RELATORIO, SLUG, TITULO, UNICA, Edicao  # noqa: E402
+from edicoes import EDICOES, GRUPOS, LIGA, PACOTE, PASTA_DADOS, REBAIX, RELATORIO, SLUG, TITULO, UNICA, VICE_PAGINA, Edicao  # noqa: E402
 
 REGIONAL = LIGA   # (nomes do importador da Nova Caledônia: aqui a "fase regular")
 ELIM, QUARTAS, SEMI, TERCEIRO, FINAL = "Rodada preliminar", "Quartas de final", "Semifinal", "Disputa do 3º lugar", "Final"
@@ -122,6 +122,10 @@ def _junta(tabs: list) -> list:
     return out
 
 
+def _pagina_vice(e) -> str:
+    return f"fiji{e.ano_inicio % 100:02d}"
+
+
 def classificacao(d: dict) -> list[dict]:
     """Campeão, vice e 3º; depois o playoff do título (ordem oficial), os eliminados do mata-mata (da fase mais alta para a
     mais baixa) e as tabelas da fase única, de grupos ou da Grande Terre (com o grupo do rebaixamento à frente da fase
@@ -145,7 +149,10 @@ def classificacao(d: dict) -> list[dict]:
             for r in t.linhas:
                 linha_de[r["clube"]] = (r, f"RSSSF ({t.pagina}, linha {t.linha})", f"campanha na {f.lower()}" if f != UNICA else "")
     for c in (d["campeao"], d["vice"], d["terceiro"]):
-        add(c, *linha_de.get(c, (None, "", "")))
+        if c == d["vice"] and e.temporada in VICE_PAGINA:   # o vice da página de temporada, não da lista
+            add(c, None, f"RSSSF ({_pagina_vice(e)})")
+        else:
+            add(c, *linha_de.get(c, (None, "", "")))
     for t in [t for t in tabs if t.fase == TITULO][-1:]:
         for r in t.linhas:
             add(r["clube"], *linha_de[r["clube"]])
@@ -234,7 +241,7 @@ def esperados(d: dict) -> int:
 def formato(d: dict) -> str:
     e = d["e"]
     if not d["jogos"] and not d["tabelas"]:
-        return "só o campeão (sem jogos nem tabela)"
+        return "só o campeão" + (" e o vice" if e.temporada in VICE_PAGINA else "") + " (sem jogos nem tabela)"
     if not d["jogos"]:
         return "só a tabela final (sem jogos)" + (f"; {e.pontos[0]} pontos por vitória" if e.pontos else "")
     if not e.trechos:
@@ -416,6 +423,8 @@ def relatorio(eds: list[dict]) -> None:
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     cps, wcp = campeoes(), wiki_campeoes()
+    for _t, _v in VICE_PAGINA.items():   # vice dado pela página de temporada (a lista só dá o campeão)
+        cps[_t] = (cps[_t][0], _v, cps[_t][2])
     eds = [montar(e, cps, wcp) for e in EDICOES]
     gravar(eds)
     relatorio(eds)

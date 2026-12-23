@@ -90,13 +90,23 @@ _PAGINAS: dict[int, list] = {
 # jogos que a formam)
 _PARCIAL = {a: "a página da RSSSF traz só parte dos jogos (a tabela é a publicada)" for a in range(1998, 2005)}
 _SEM_PAGINA = {1977, 1978, 1979, 1980, 1981, 1982, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1996}
+# páginas de temporada que a lista de campeões não liga (achadas em 23/12/2026): o vice e a nota que elas dão
+VICE_PAGINA = {"1991": "Nasinu"}
+_OBS_PAGINA = {
+    1991: "a página fiji91 (que a lista de campeões não liga) dá o vice, Nasinu, e os semifinalistas eliminados, Nadroga e "
+          "Ba (a liga terminou com um mata-mata de 4); o Suva, último, ficou na 1ª divisão ao ganhar a repescagem do "
+          "Levuka",
+    1996: "a página fiji96 (que a lista de campeões não liga): \"Rewa beat Lami to remain at top level\" (repescagem)",
+}
 
 EDICOES: list[Edicao] = []
 for _a in range(1977, 2027):
     _nome = f"National Football League {_a}" if _a < 2015 else f"Fiji Premier League {_a}"
     _pts = (2, 1, 0) if _a <= 1986 else (3, 1, 0) if _a >= 1988 else None
     if _a in _SEM_PAGINA:
-        EDICOES.append(Edicao(str(_a), _a, _a, _nome, [], None, obs="só o campeão na RSSSF"))
+        EDICOES.append(Edicao(str(_a), _a, _a, _nome, [], None,
+                              obs=("só o campeão e o vice na RSSSF" if str(_a) in VICE_PAGINA else "só o campeão na RSSSF") +
+                                  (f"; {_OBS_PAGINA[_a]}" if _a in _OBS_PAGINA else "")))
     elif _a in _PAGINAS:
         EDICOES.append(Edicao(str(_a), _a, _a, _nome, _PAGINAS[_a], _pts,
                               obs="grupos, depois o Super 6 (título) e o Pepsi 4 (rebaixamento)" if _a == 2005 else "",

@@ -58,7 +58,8 @@ WIKI_NOMES = {   # grafias das listas da Wikipédia -> a da RSSSF (só para conf
     "Patronage laïc Georges-Clemenceau": "PLGC", "Olympique de Nouméa": "Olympique Nouméa",
     "JS Vallée du Tir Nouméa": "JS Vallée du Tir", "ASLN Nouméa": "AS Le Nickel", "AS Le Nickel Nouméa": "AS Le Nickel",
 }
-LISTA_EXTRA = {1985: ("1985-11-03", "Stade PLGC", "Nouméa")}   # newcal85: a final
+LISTA_EXTRA = {1985: ("1985-11-03", "Stade PLGC", "Nouméa"),   # newcal85: a final
+               1988: ("1988-10-16", "", "")}   # newcal88 (baixada em 23/12/2026): "Final [Oct 16]"
 OBS_1964 = ("a RSSSF marca esta final com dúvida: segundo Dick Saihu (Facebook), a final de 1964 foi USC Nouméa bt Pôms de "
             "Mou (Lifou)")
 OBS = {
