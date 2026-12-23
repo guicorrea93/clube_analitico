@@ -1,0 +1,57 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+3468115,2013-10-18,01:00,Tafea FC,Tupuji Imere,17491,27825,2,0,2-0,R1,1,https://www.ogol.com.br/jogo/2013-10-18-tafea-fc-tupuji-imere/3468115
+3468116,2013-10-19,21:00,Shepherds United,Erakor Golden Star,115812,27823,0,2,0-2,R1,1,https://www.ogol.com.br/jogo/2013-10-19-shepherds-united-erakor-golden-star/3468116
+3468117,2013-10-19,23:00,Amicale,Ifira Black Bird FC,27206,27824,1,2,1-2,R1,1,https://www.ogol.com.br/jogo/2013-10-19-amicale-ifira-black-bird-fc/3468117
+3468118,2013-10-19,01:00,Spirit 08 FC,Yatel FC,64937,27827,4,0,4-0,R1,1,https://www.ogol.com.br/jogo/2013-10-19-spirit-08-fc-yatel-fc/3468118
+3468119,2013-10-25,02:00,Shepherds United,Amicale,115812,27206,0,2,0-2,R2,2,https://www.ogol.com.br/jogo/2013-10-25-shepherds-united-amicale/3468119
+3468120,2013-10-26,22:00,Spirit 08 FC,Tupuji Imere,64937,27825,2,2,2-2,R2,2,https://www.ogol.com.br/jogo/2013-10-26-spirit-08-fc-tupuji-imere/3468120
+3468121,2013-10-26,00:00,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,1,1-1,R2,2,https://www.ogol.com.br/jogo/2013-10-26-erakor-golden-star-ifira-black-bird-fc/3468121
+3468122,2013-10-26,02:00,Tafea FC,Yatel FC,17491,27827,2,1,2-1,R2,2,https://www.ogol.com.br/jogo/2013-10-26-tafea-fc-yatel-fc/3468122
+3468123,2013-11-01,02:00,Erakor Golden Star,Spirit 08 FC,27823,64937,3,2,3-2,R3,3,https://www.ogol.com.br/jogo/2013-11-01-erakor-golden-star-spirit-08-fc/3468123
+3468124,2013-11-02,22:00,Amicale,Tupuji Imere,27206,27825,2,1,2-1,R3,3,https://www.ogol.com.br/jogo/2013-11-02-amicale-tupuji-imere/3468124
+3468125,2013-11-02,00:00,Tafea FC,Ifira Black Bird FC,17491,27824,1,0,1-0,R3,3,https://www.ogol.com.br/jogo/2013-11-02-tafea-fc-ifira-black-bird-fc/3468125
+3468126,2013-11-02,02:00,Yatel FC,Shepherds United,27827,115812,0,0,0-0,R3,3,https://www.ogol.com.br/jogo/2013-11-02-yatel-fc-shepherds-united/3468126
+3468127,2013-11-08,02:00,Tupuji Imere,Yatel FC,27825,27827,1,0,1-0,R4,4,https://www.ogol.com.br/jogo/2013-11-08-tupuji-imere-yatel-fc/3468127
+3468128,2013-11-09,22:00,Ifira Black Bird FC,Shepherds United,27824,115812,1,2,1-2,R4,4,https://www.ogol.com.br/jogo/2013-11-09-ifira-black-bird-fc-shepherds-united/3468128
+3468129,2013-11-09,00:00,Amicale,Spirit 08 FC,27206,64937,4,2,4-2,R4,4,https://www.ogol.com.br/jogo/2013-11-09-amicale-spirit-08-fc/3468129
+3468130,2013-11-09,02:00,Tafea FC,Erakor Golden Star,17491,27823,1,2,1-2,R4,4,https://www.ogol.com.br/jogo/2013-11-09-tafea-fc-erakor-golden-star/3468130
+3468131,2013-11-15,02:00,Shepherds United,Spirit 08 FC,115812,64937,2,3,2-3,R5,5,https://www.ogol.com.br/jogo/2013-11-15-shepherds-united-spirit-08-fc/3468131
+3468132,2013-11-16,22:00,Erakor Golden Star,Yatel FC,27823,27827,2,0,2-0,R5,5,https://www.ogol.com.br/jogo/2013-11-16-erakor-golden-star-yatel-fc/3468132
+3468133,2013-11-16,00:00,Tupuji Imere,Ifira Black Bird FC,27825,27824,1,3,1-3,R5,5,https://www.ogol.com.br/jogo/2013-11-16-tupuji-imere-ifira-black-bird-fc/3468133
+3468134,2013-11-16,02:00,Tafea FC,Amicale,17491,27206,0,2,0-2,R5,5,https://www.ogol.com.br/jogo/2013-11-16-tafea-fc-amicale/3468134
+3468135,2013-11-22,02:00,Erakor Golden Star,Tupuji Imere,27823,27825,3,2,3-2,R6,6,https://www.ogol.com.br/jogo/2013-11-22-erakor-golden-star-tupuji-imere/3468135
+3468136,2013-11-23,22:00,Ifira Black Bird FC,Spirit 08 FC,27824,64937,1,2,1-2,R6,6,https://www.ogol.com.br/jogo/2013-11-23-ifira-black-bird-fc-spirit-08-fc/3468136
+3468137,2013-11-23,00:00,Amicale,Yatel FC,27206,27827,5,0,5-0,R6,6,https://www.ogol.com.br/jogo/2013-11-23-amicale-yatel-fc/3468137
+3468138,2013-11-23,02:00,Shepherds United,Tafea FC,115812,17491,1,1,1-1,R6,6,https://www.ogol.com.br/jogo/2013-11-23-shepherds-united-tafea-fc/3468138
+3468139,2013-12-06,02:00,Ifira Black Bird FC,Yatel FC,27824,27827,6,0,6-0,R7,7,https://www.ogol.com.br/jogo/2013-12-06-ifira-black-bird-fc-yatel-fc/3468139
+3468140,2013-12-07,22:00,Tafea FC,Spirit 08 FC,17491,64937,0,1,0-1,R7,7,https://www.ogol.com.br/jogo/2013-12-07-tafea-fc-spirit-08-fc/3468140
+3468141,2013-12-07,00:00,Amicale,Erakor Golden Star,27206,27823,4,0,4-0,R7,7,https://www.ogol.com.br/jogo/2013-12-07-amicale-erakor-golden-star/3468141
+3468142,2013-12-07,02:00,Shepherds United,Tupuji Imere,115812,27825,1,3,1-3,R7,7,https://www.ogol.com.br/jogo/2013-12-07-shepherds-united-tupuji-imere/3468142
+3468143,2014-01-31,02:00,Ifira Black Bird FC,Yatel FC,27824,27827,2,3,2-3,R8,8,https://www.ogol.com.br/jogo/2014-01-31-ifira-black-bird-fc-yatel-fc/3468143
+3468144,2014-02-01,22:00,Spirit 08 FC,Tafea FC,64937,17491,0,2,0-2,R8,8,https://www.ogol.com.br/jogo/2014-02-01-spirit-08-fc-tafea-fc/3468144
+3468145,2014-02-01,00:00,Erakor Golden Star,Amicale,27823,27206,2,1,2-1,R8,8,https://www.ogol.com.br/jogo/2014-02-01-erakor-golden-star-amicale/3468145
+3468146,2014-02-01,02:00,Shepherds United,Tupuji Imere,115812,27825,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2014-02-01-shepherds-united-tupuji-imere/3468146
+3468147,2014-02-07,02:00,Tafea FC,Tupuji Imere,17491,27825,1,1,1-1,R9,9,https://www.ogol.com.br/jogo/2014-02-07-tafea-fc-tupuji-imere/3468147
+3468148,2014-02-08,22:00,Erakor Golden Star,Shepherds United,27823,115812,1,1,1-1,R9,9,https://www.ogol.com.br/jogo/2014-02-08-erakor-golden-star-shepherds-united/3468148
+3468149,2014-02-08,00:00,Amicale,Ifira Black Bird FC,27206,27824,3,0,3-0,R9,9,https://www.ogol.com.br/jogo/2014-02-08-amicale-ifira-black-bird-fc/3468149
+3468150,2014-02-08,02:00,Spirit 08 FC,Yatel FC,64937,27827,0,1,0-1,R9,9,https://www.ogol.com.br/jogo/2014-02-08-spirit-08-fc-yatel-fc/3468150
+3468151,2014-02-14,02:00,Amicale,Shepherds United,27206,115812,3,1,3-1,R10,10,https://www.ogol.com.br/jogo/2014-02-14-amicale-shepherds-united/3468151
+3468152,2014-02-15,22:00,Tupuji Imere,Spirit 08 FC,27825,64937,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2014-02-15-tupuji-imere-spirit-08-fc/3468152
+3468153,2014-02-15,00:00,Erakor Golden Star,Ifira Black Bird FC,27823,27824,2,2,2-2,R10,10,https://www.ogol.com.br/jogo/2014-02-15-erakor-golden-star-ifira-black-bird-fc/3468153
+3468154,2014-02-15,02:00,Yatel FC,Tafea FC,27827,17491,1,4,1-4,R10,10,https://www.ogol.com.br/jogo/2014-02-15-yatel-fc-tafea-fc/3468154
+3468155,2014-02-21,23:00,Spirit 08 FC,Erakor Golden Star,64937,27823,2,2,2-2,R11,11,https://www.ogol.com.br/jogo/2014-02-21-spirit-08-fc-erakor-golden-star/3468155
+3468156,2014-02-21,01:00,Amicale,Tupuji Imere,27206,27825,1,1,1-1,R11,11,https://www.ogol.com.br/jogo/2014-02-21-amicale-tupuji-imere/3468156
+3468157,2014-02-22,23:00,Ifira Black Bird FC,Tafea FC,27824,17491,1,4,1-4,R11,11,https://www.ogol.com.br/jogo/2014-02-22-ifira-black-bird-fc-tafea-fc/3468157
+3468158,2014-02-22,01:00,Shepherds United,Yatel FC,115812,27827,1,0,1-0,R11,11,https://www.ogol.com.br/jogo/2014-02-22-shepherds-united-yatel-fc/3468158
+3468161,2014-02-28,01:00,Amicale,Spirit 08 FC,27206,64937,1,1,1-1,R12,12,https://www.ogol.com.br/jogo/2014-02-28-amicale-spirit-08-fc/3468161
+3468160,2014-03-01,21:00,Ifira Black Bird FC,Shepherds United,27824,115812,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2014-03-01-ifira-black-bird-fc-shepherds-united/3468160
+3468159,2014-03-01,23:00,Yatel FC,Tupuji Imere,27827,27825,0,3,0-3,R12,12,https://www.ogol.com.br/jogo/2014-03-01-yatel-fc-tupuji-imere/3468159
+3468162,2014-03-01,01:00,Tafea FC,Erakor Golden Star,17491,27823,0,0,0-0,R12,12,https://www.ogol.com.br/jogo/2014-03-01-tafea-fc-erakor-golden-star/3468162
+3468163,2014-03-07,01:00,Spirit 08 FC,Shepherds United,64937,115812,1,0,1-0,R13,13,https://www.ogol.com.br/jogo/2014-03-07-spirit-08-fc-shepherds-united/3468163
+3468164,2014-03-08,21:00,Erakor Golden Star,Yatel FC,27823,27827,4,1,4-1,R13,13,https://www.ogol.com.br/jogo/2014-03-08-erakor-golden-star-yatel-fc/3468164
+3468165,2014-03-08,23:00,Ifira Black Bird FC,Tupuji Imere,27824,27825,0,2,0-2,R13,13,https://www.ogol.com.br/jogo/2014-03-08-ifira-black-bird-fc-tupuji-imere/3468165
+3468166,2014-03-08,01:00,Amicale,Tafea FC,27206,17491,0,0,0-0,R13,13,https://www.ogol.com.br/jogo/2014-03-08-amicale-tafea-fc/3468166
+3468167,2014-03-15,21:00,Spirit 08 FC,Ifira Black Bird FC,64937,27824,3,0,3-0,R14,14,https://www.ogol.com.br/jogo/2014-03-15-spirit-08-fc-ifira-black-bird-fc/3468167
+3468168,2014-03-15,23:00,Tupuji Imere,Erakor Golden Star,27825,27823,0,1,0-1,R14,14,https://www.ogol.com.br/jogo/2014-03-15-tupuji-imere-erakor-golden-star/3468168
+3468169,2014-03-15,01:00,Tafea FC,Shepherds United,17491,115812,2,1,2-1,R14,14,https://www.ogol.com.br/jogo/2014-03-15-tafea-fc-shepherds-united/3468169
+3468170,2014-03-22,01:00,Amicale,Yatel FC,27206,27827,6,0,6-0,R14,14,https://www.ogol.com.br/jogo/2014-03-22-amicale-yatel-fc/3468170

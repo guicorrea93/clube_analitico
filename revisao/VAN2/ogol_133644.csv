@@ -1,0 +1,57 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+6893627,2018-01-18,,Tupuji Imere,Erakor Golden Star,27825,27823,0,6,0-6,R8,8,https://www.ogol.com.br/jogo/2018-01-18-tupuji-imere-erakor-golden-star/6893627
+6893628,2018-01-18,,Shepherds United,Amicale,115812,27206,2,3,2-3,R8,8,https://www.ogol.com.br/jogo/2018-01-18-shepherds-united-amicale/6893628
+6893629,2018-01-18,,Yatel FC,Ifira Black Bird FC,27827,27824,1,3,1-3,R8,8,https://www.ogol.com.br/jogo/2018-01-18-yatel-fc-ifira-black-bird-fc/6893629
+6893630,2018-01-18,,ABM Galaxy,Tafea FC,238870,17491,2,1,2-1,R8,8,https://www.ogol.com.br/jogo/2018-01-18-abm-galaxy-tafea-fc/6893630
+6893599,2018-10-27,,Amicale,Shepherds United,27206,115812,4,1,4-1,R1,1,https://www.ogol.com.br/jogo/2018-10-27-amicale-shepherds-united/6893599
+6893600,2018-10-27,,Ifira Black Bird FC,Yatel FC,27824,27827,2,0,2-0,R1,1,https://www.ogol.com.br/jogo/2018-10-27-ifira-black-bird-fc-yatel-fc/6893600
+6893601,2018-10-27,,Tafea FC,ABM Galaxy,17491,238870,3,2,3-2,R1,1,https://www.ogol.com.br/jogo/2018-10-27-tafea-fc-abm-galaxy/6893601
+6893602,2018-10-27,,Erakor Golden Star,Tupuji Imere,27823,27825,0,0,0-0,R1,1,https://www.ogol.com.br/jogo/2018-10-27-erakor-golden-star-tupuji-imere/6893602
+6893603,2018-11-03,,ABM Galaxy,Amicale,238870,27206,4,1,4-1,R2,2,https://www.ogol.com.br/jogo/2018-11-03-abm-galaxy-amicale/6893603
+6893604,2018-11-03,,Tupuji Imere,Yatel FC,27825,27827,2,2,2-2,R2,2,https://www.ogol.com.br/jogo/2018-11-03-tupuji-imere-yatel-fc/6893604
+6893605,2018-11-03,,Tafea FC,Ifira Black Bird FC,17491,27824,3,0,3-0,R2,2,https://www.ogol.com.br/jogo/2018-11-03-tafea-fc-ifira-black-bird-fc/6893605
+6893606,2018-11-03,,Erakor Golden Star,Shepherds United,27823,115812,1,1,1-1,R2,2,https://www.ogol.com.br/jogo/2018-11-03-erakor-golden-star-shepherds-united/6893606
+6893607,2018-11-10,,Tafea FC,Tupuji Imere,17491,27825,4,1,4-1,R3,3,https://www.ogol.com.br/jogo/2018-11-10-tafea-fc-tupuji-imere/6893607
+6893608,2018-11-10,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,1,0,1-0,R3,3,https://www.ogol.com.br/jogo/2018-11-10-ifira-black-bird-fc-erakor-golden-star/6893608
+6893609,2018-11-10,,Shepherds United,ABM Galaxy,115812,238870,1,1,1-1,R3,3,https://www.ogol.com.br/jogo/2018-11-10-shepherds-united-abm-galaxy/6893609
+6893610,2018-11-10,,Amicale,Yatel FC,27206,27827,3,1,3-1,R3,3,https://www.ogol.com.br/jogo/2018-11-10-amicale-yatel-fc/6893610
+6893611,2018-11-17,,Tafea FC,Erakor Golden Star,17491,27823,5,0,5-0,R4,4,https://www.ogol.com.br/jogo/2018-11-17-tafea-fc-erakor-golden-star/6893611
+6893612,2018-11-17,,ABM Galaxy,Ifira Black Bird FC,238870,27824,2,0,2-0,R4,4,https://www.ogol.com.br/jogo/2018-11-17-abm-galaxy-ifira-black-bird-fc/6893612
+6893613,2018-11-17,,Tupuji Imere,Amicale,27825,27206,1,2,1-2,R4,4,https://www.ogol.com.br/jogo/2018-11-17-tupuji-imere-amicale/6893613
+6893614,2018-11-17,,Yatel FC,Shepherds United,27827,115812,2,2,2-2,R4,4,https://www.ogol.com.br/jogo/2018-11-17-yatel-fc-shepherds-united/6893614
+6893615,2018-11-24,,ABM Galaxy,Yatel FC,238870,27827,2,2,2-2,R5,5,https://www.ogol.com.br/jogo/2018-11-24-abm-galaxy-yatel-fc/6893615
+6893616,2018-11-24,,Shepherds United,Tafea FC,115812,17491,1,3,1-3,R5,5,https://www.ogol.com.br/jogo/2018-11-24-shepherds-united-tafea-fc/6893616
+6893617,2018-11-24,,Ifira Black Bird FC,Tupuji Imere,27824,27825,3,1,3-1,R5,5,https://www.ogol.com.br/jogo/2018-11-24-ifira-black-bird-fc-tupuji-imere/6893617
+6893618,2018-11-24,,Erakor Golden Star,Amicale,27823,27206,2,1,2-1,R5,5,https://www.ogol.com.br/jogo/2018-11-24-erakor-golden-star-amicale/6893618
+6893619,2018-12-01,,Erakor Golden Star,Yatel FC,27823,27827,3,1,3-1,R6,6,https://www.ogol.com.br/jogo/2018-12-01-erakor-golden-star-yatel-fc/6893619
+6893620,2018-12-01,,Tafea FC,Amicale,17491,27206,2,2,2-2,R6,6,https://www.ogol.com.br/jogo/2018-12-01-tafea-fc-amicale/6893620
+6893621,2018-12-01,,Ifira Black Bird FC,Shepherds United,27824,115812,1,0,1-0,R6,6,https://www.ogol.com.br/jogo/2018-12-01-ifira-black-bird-fc-shepherds-united/6893621
+6893622,2018-12-01,,ABM Galaxy,Tupuji Imere,238870,27825,5,0,5-0,R6,6,https://www.ogol.com.br/jogo/2018-12-01-abm-galaxy-tupuji-imere/6893622
+6893623,2018-12-08,,Tafea FC,Yatel FC,17491,27827,4,1,4-1,R7,7,https://www.ogol.com.br/jogo/2018-12-08-tafea-fc-yatel-fc/6893623
+6893624,2018-12-08,,Erakor Golden Star,ABM Galaxy,27823,238870,1,0,1-0,R7,7,https://www.ogol.com.br/jogo/2018-12-08-erakor-golden-star-abm-galaxy/6893624
+6893625,2018-12-08,,Tupuji Imere,Shepherds United,27825,115812,3,2,3-2,R7,7,https://www.ogol.com.br/jogo/2018-12-08-tupuji-imere-shepherds-united/6893625
+6893626,2018-12-08,,Ifira Black Bird FC,Amicale,27824,27206,3,3,3-3,R7,7,https://www.ogol.com.br/jogo/2018-12-08-ifira-black-bird-fc-amicale/6893626
+6893631,2019-01-25,,Amicale,ABM Galaxy,27206,238870,1,3,1-3,R9,9,https://www.ogol.com.br/jogo/2019-01-25-amicale-abm-galaxy/6893631
+6893632,2019-01-25,,Yatel FC,Tupuji Imere,27827,27825,1,4,1-4,R9,9,https://www.ogol.com.br/jogo/2019-01-25-yatel-fc-tupuji-imere/6893632
+6893633,2019-01-25,,Ifira Black Bird FC,Tafea FC,27824,17491,0,0,0-0,R9,9,https://www.ogol.com.br/jogo/2019-01-25-ifira-black-bird-fc-tafea-fc/6893633
+6893634,2019-01-25,,Shepherds United,Erakor Golden Star,115812,27823,0,5,0-5,R9,9,https://www.ogol.com.br/jogo/2019-01-25-shepherds-united-erakor-golden-star/6893634
+6893635,2019-02-01,,Tupuji Imere,Tafea FC,27825,17491,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2019-02-01-tupuji-imere-tafea-fc/6893635
+6893636,2019-02-01,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,1,1-1,R10,10,https://www.ogol.com.br/jogo/2019-02-01-erakor-golden-star-ifira-black-bird-fc/6893636
+6893637,2019-02-01,,ABM Galaxy,Shepherds United,238870,115812,4,3,4-3,R10,10,https://www.ogol.com.br/jogo/2019-02-01-abm-galaxy-shepherds-united/6893637
+6893638,2019-02-01,,Yatel FC,Amicale,27827,27206,2,3,2-3,R10,10,https://www.ogol.com.br/jogo/2019-02-01-yatel-fc-amicale/6893638
+6893639,2019-03-08,,Yatel FC,Tafea FC,27827,17491,0,11,0-11,R11,11,https://www.ogol.com.br/jogo/2019-03-08-yatel-fc-tafea-fc/6893639
+6893640,2019-03-08,,ABM Galaxy,Erakor Golden Star,238870,27823,2,3,2-3,R11,11,https://www.ogol.com.br/jogo/2019-03-08-abm-galaxy-erakor-golden-star/6893640
+6893641,2019-03-08,,Shepherds United,Tupuji Imere,115812,27825,1,1,1-1,R11,11,https://www.ogol.com.br/jogo/2019-03-08-shepherds-united-tupuji-imere/6893641
+6893642,2019-03-08,,Amicale,Ifira Black Bird FC,27206,27824,6,1,6-1,R11,11,https://www.ogol.com.br/jogo/2019-03-08-amicale-ifira-black-bird-fc/6893642
+6893643,2019-03-16,,Amicale,Tupuji Imere,27206,27825,6,1,6-1,R12,12,https://www.ogol.com.br/jogo/2019-03-16-amicale-tupuji-imere/6893643
+6893644,2019-03-16,,Erakor Golden Star,Tafea FC,27823,17491,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2019-03-16-erakor-golden-star-tafea-fc/6893644
+6893645,2019-03-16,,Ifira Black Bird FC,ABM Galaxy,27824,238870,0,0,0-0,R12,12,https://www.ogol.com.br/jogo/2019-03-16-ifira-black-bird-fc-abm-galaxy/6893645
+6893646,2019-03-16,,Shepherds United,Yatel FC,115812,27827,3,2,3-2,R12,12,https://www.ogol.com.br/jogo/2019-03-16-shepherds-united-yatel-fc/6893646
+6893647,2019-03-23,,Yatel FC,ABM Galaxy,27827,238870,0,6,0-6,R13,13,https://www.ogol.com.br/jogo/2019-03-23-yatel-fc-abm-galaxy/6893647
+6893648,2019-03-23,,Tafea FC,Shepherds United,17491,115812,1,0,1-0,R13,13,https://www.ogol.com.br/jogo/2019-03-23-tafea-fc-shepherds-united/6893648
+6893649,2019-03-23,,Amicale,Erakor Golden Star,27206,27823,1,1,1-1,R13,13,https://www.ogol.com.br/jogo/2019-03-23-amicale-erakor-golden-star/6893649
+6893650,2019-03-23,,Tupuji Imere,Ifira Black Bird FC,27825,27824,4,1,4-1,R13,13,https://www.ogol.com.br/jogo/2019-03-23-tupuji-imere-ifira-black-bird-fc/6893650
+6893651,2019-03-30,,Tupuji Imere,ABM Galaxy,27825,238870,0,1,0-1,R14,14,https://www.ogol.com.br/jogo/2019-03-30-tupuji-imere-abm-galaxy/6893651
+6893652,2019-03-30,,Shepherds United,Ifira Black Bird FC,115812,27824,1,1,1-1,R14,14,https://www.ogol.com.br/jogo/2019-03-30-shepherds-united-ifira-black-bird-fc/6893652
+6893653,2019-03-30,,Yatel FC,Erakor Golden Star,27827,27823,3,0,3-0,R14,14,https://www.ogol.com.br/jogo/2019-03-30-yatel-fc-erakor-golden-star/6893653
+6893654,2019-03-30,,Amicale,Tafea FC,27206,17491,0,0,0-0,R14,14,https://www.ogol.com.br/jogo/2019-03-30-amicale-tafea-fc/6893654

@@ -1,0 +1,57 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+4478186,0000-00-00,,Shepherds United,Amicale,115812,27206,10,0,10-0,R20415,20415,https://www.ogol.com.br/jogo/0000-00-00-shepherds-united-amicale/4478186
+4478147,2014-10-24,,Amicale,Tupuji Imere,27206,27825,1,0,1-0,R1,1,https://www.ogol.com.br/jogo/2014-10-24-amicale-tupuji-imere/4478147
+4478148,2014-10-27,,Erakor Golden Star,Spirit 08 FC,27823,64937,2,1,2-1,R1,1,https://www.ogol.com.br/jogo/2014-10-27-erakor-golden-star-spirit-08-fc/4478148
+4478149,2014-10-29,,Ifira Black Bird FC,Shepherds United,27824,115812,4,2,4-2,R1,1,https://www.ogol.com.br/jogo/2014-10-29-ifira-black-bird-fc-shepherds-united/4478149
+4478151,2014-10-31,,Tafea FC,Tupuji Imere,17491,27825,0,0,0-0,R2,2,https://www.ogol.com.br/jogo/2014-10-31-tafea-fc-tupuji-imere/4478151
+4478152,2014-10-31,,Ifira Black Bird FC,Spirit 08 FC,27824,64937,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2014-10-31-ifira-black-bird-fc-spirit-08-fc/4478152
+4478150,2014-10-31,,Amicale,Narak,27206,97275,1,0,1-0,R5,5,https://www.ogol.com.br/jogo/2014-10-31-amicale-narak/4478150
+4478153,2014-11-01,,Shepherds United,Erakor Golden Star,115812,27823,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2014-11-01-shepherds-united-erakor-golden-star/4478153
+4478154,2014-11-07,,Amicale,Ifira Black Bird FC,27206,27824,1,1,1-1,R2,2,https://www.ogol.com.br/jogo/2014-11-07-amicale-ifira-black-bird-fc/4478154
+4478155,2014-11-07,,Narak,Erakor Golden Star,97275,27823,1,4,1-4,R3,3,https://www.ogol.com.br/jogo/2014-11-07-narak-erakor-golden-star/4478155
+4478156,2014-11-07,,Tafea FC,Shepherds United,17491,115812,1,0,1-0,R3,3,https://www.ogol.com.br/jogo/2014-11-07-tafea-fc-shepherds-united/4478156
+4478157,2014-11-14,,Ifira Black Bird FC,Narak,27824,97275,1,1,1-1,R3,3,https://www.ogol.com.br/jogo/2014-11-14-ifira-black-bird-fc-narak/4478157
+4478158,2014-11-14,,Tafea FC,Erakor Golden Star,17491,27823,5,2,5-2,R3,3,https://www.ogol.com.br/jogo/2014-11-14-tafea-fc-erakor-golden-star/4478158
+4478159,2014-11-14,,Shepherds United,Tupuji Imere,115812,27825,0,1,0-1,R4,4,https://www.ogol.com.br/jogo/2014-11-14-shepherds-united-tupuji-imere/4478159
+4478160,2014-11-21,,Narak,Tupuji Imere,97275,27825,1,2,1-2,R4,4,https://www.ogol.com.br/jogo/2014-11-21-narak-tupuji-imere/4478160
+4478161,2014-11-21,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,1,3,1-3,R4,4,https://www.ogol.com.br/jogo/2014-11-21-ifira-black-bird-fc-erakor-golden-star/4478161
+4478162,2014-11-21,,Shepherds United,Spirit 08 FC,115812,64937,5,2,5-2,R4,4,https://www.ogol.com.br/jogo/2014-11-21-shepherds-united-spirit-08-fc/4478162
+4478163,2014-11-25,,Narak,Tafea FC,97275,17491,0,2,0-2,R1,1,https://www.ogol.com.br/jogo/2014-11-25-narak-tafea-fc/4478163
+4478164,2014-11-27,,Amicale,Shepherds United,27206,115812,2,0,2-0,R5,5,https://www.ogol.com.br/jogo/2014-11-27-amicale-shepherds-united/4478164
+4478165,2014-11-28,,Spirit 08 FC,Narak,64937,97275,0,1,0-1,R5,5,https://www.ogol.com.br/jogo/2014-11-28-spirit-08-fc-narak/4478165
+4478166,2014-11-28,,Ifira Black Bird FC,Tafea FC,27824,17491,0,0,0-0,R5,5,https://www.ogol.com.br/jogo/2014-11-28-ifira-black-bird-fc-tafea-fc/4478166
+4478167,2014-11-28,,Tupuji Imere,Erakor Golden Star,27825,27823,0,2,0-2,R6,6,https://www.ogol.com.br/jogo/2014-11-28-tupuji-imere-erakor-golden-star/4478167
+4478168,2014-12-02,,Amicale,Spirit 08 FC,27206,64937,4,1,4-1,R6,6,https://www.ogol.com.br/jogo/2014-12-02-amicale-spirit-08-fc/4478168
+4478169,2014-12-05,,Ifira Black Bird FC,Tupuji Imere,27824,27825,2,0,2-0,R6,6,https://www.ogol.com.br/jogo/2014-12-05-ifira-black-bird-fc-tupuji-imere/4478169
+4478170,2014-12-05,,Shepherds United,Narak,115812,97275,1,2,1-2,R6,6,https://www.ogol.com.br/jogo/2014-12-05-shepherds-united-narak/4478170
+4478171,2014-12-05,,Amicale,Erakor Golden Star,27206,27823,1,2,1-2,R7,7,https://www.ogol.com.br/jogo/2014-12-05-amicale-erakor-golden-star/4478171
+4478172,2014-12-10,,Tafea FC,Spirit 08 FC,17491,64937,3,1,3-1,R7,7,https://www.ogol.com.br/jogo/2014-12-10-tafea-fc-spirit-08-fc/4478172
+4478173,2015-02-17,,Tupuji Imere,Spirit 08 FC,27825,64937,4,2,4-2,R7,7,https://www.ogol.com.br/jogo/2015-02-17-tupuji-imere-spirit-08-fc/4478173
+4478174,2015-02-24,,Amicale,Tafea FC,27206,17491,0,0,0-0,R7,7,https://www.ogol.com.br/jogo/2015-02-24-amicale-tafea-fc/4478174
+4478175,2015-02-26,,Shepherds United,Ifira Black Bird FC,115812,27824,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2015-02-26-shepherds-united-ifira-black-bird-fc/4478175
+4478176,2015-03-06,,Ifira Black Bird FC,Spirit 08 FC,27824,64937,1,1,1-1,R8,8,https://www.ogol.com.br/jogo/2015-03-06-ifira-black-bird-fc-spirit-08-fc/4478176
+4478177,2015-03-06,,Erakor Golden Star,Shepherds United,27823,115812,4,1,4-1,R8,8,https://www.ogol.com.br/jogo/2015-03-06-erakor-golden-star-shepherds-united/4478177
+4478178,2015-03-08,,Tupuji Imere,Tafea FC,27825,17491,2,1,2-1,R8,8,https://www.ogol.com.br/jogo/2015-03-08-tupuji-imere-tafea-fc/4478178
+4478179,2015-03-11,,Narak,Amicale,97275,27206,0,2,0-2,R9,9,https://www.ogol.com.br/jogo/2015-03-11-narak-amicale/4478179
+4478180,2015-03-25,,Tupuji Imere,Amicale,27825,27206,1,3,1-3,R9,9,https://www.ogol.com.br/jogo/2015-03-25-tupuji-imere-amicale/4478180
+4478181,2015-03-27,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,0,0,0-0,R9,9,https://www.ogol.com.br/jogo/2015-03-27-erakor-golden-star-ifira-black-bird-fc/4478181
+4478182,2015-03-27,,Tupuji Imere,Narak,27825,97275,5,0,5-0,R9,9,https://www.ogol.com.br/jogo/2015-03-27-tupuji-imere-narak/4478182
+4478183,2015-03-27,,Amicale,Tafea FC,27206,17491,3,0,3-0,R10,10,https://www.ogol.com.br/jogo/2015-03-27-amicale-tafea-fc/4478183
+4478184,2015-03-28,,Spirit 08 FC,Shepherds United,64937,115812,3,1,3-1,R10,10,https://www.ogol.com.br/jogo/2015-03-28-spirit-08-fc-shepherds-united/4478184
+4478185,2015-03-31,,Amicale,Ifira Black Bird FC,27206,27824,1,0,1-0,R10,10,https://www.ogol.com.br/jogo/2015-03-31-amicale-ifira-black-bird-fc/4478185
+4478187,2015-04-03,,Tafea FC,Ifira Black Bird FC,17491,27824,1,1,1-1,R11,11,https://www.ogol.com.br/jogo/2015-04-03-tafea-fc-ifira-black-bird-fc/4478187
+4478188,2015-04-05,,Erakor Golden Star,Tupuji Imere,27823,27825,2,0,2-0,R11,11,https://www.ogol.com.br/jogo/2015-04-05-erakor-golden-star-tupuji-imere/4478188
+4478189,2015-04-10,,Tupuji Imere,Ifira Black Bird FC,27825,27824,0,1,0-1,R11,11,https://www.ogol.com.br/jogo/2015-04-10-tupuji-imere-ifira-black-bird-fc/4478189
+4478190,2015-04-10,,Narak,Spirit 08 FC,97275,64937,1,2,1-2,R11,11,https://www.ogol.com.br/jogo/2015-04-10-narak-spirit-08-fc/4478190
+4478191,2015-04-16,,Shepherds United,Narak,115812,97275,1,0,1-0,R12,12,https://www.ogol.com.br/jogo/2015-04-16-shepherds-united-narak/4478191
+4478192,2015-04-16,,Spirit 08 FC,Tupuji Imere,64937,27825,2,0,2-0,R12,12,https://www.ogol.com.br/jogo/2015-04-16-spirit-08-fc-tupuji-imere/4478192
+4478193,2015-04-24,,Ifira Black Bird FC,Narak,27824,97275,7,3,7-3,R12,12,https://www.ogol.com.br/jogo/2015-04-24-ifira-black-bird-fc-narak/4478193
+4478194,2015-04-24,,Shepherds United,Tupuji Imere,115812,27825,1,2,1-2,R12,12,https://www.ogol.com.br/jogo/2015-04-24-shepherds-united-tupuji-imere/4478194
+4478195,2015-04-25,,Spirit 08 FC,Erakor Golden Star,64937,27823,3,1,3-1,R13,13,https://www.ogol.com.br/jogo/2015-04-25-spirit-08-fc-erakor-golden-star/4478195
+4478196,2015-04-25,,Tafea FC,Erakor Golden Star,17491,27823,1,1,1-1,R13,13,https://www.ogol.com.br/jogo/2015-04-25-tafea-fc-erakor-golden-star/4478196
+4478197,2015-04-29,,Narak,Tafea FC,97275,17491,0,0,0-0,R13,13,https://www.ogol.com.br/jogo/2015-04-29-narak-tafea-fc/4478197
+4478198,2015-05-01,,Shepherds United,Tafea FC,115812,17491,0,1,0-1,R13,13,https://www.ogol.com.br/jogo/2015-05-01-shepherds-united-tafea-fc/4478198
+4478199,2015-05-01,,Spirit 08 FC,Amicale,64937,27206,1,1,1-1,R14,14,https://www.ogol.com.br/jogo/2015-05-01-spirit-08-fc-amicale/4478199
+4478200,2015-05-01,,Erakor Golden Star,Narak,27823,97275,1,0,1-0,R14,14,https://www.ogol.com.br/jogo/2015-05-01-erakor-golden-star-narak/4478200
+4478201,2015-05-08,,Spirit 08 FC,Tafea FC,64937,17491,2,1,2-1,R14,14,https://www.ogol.com.br/jogo/2015-05-08-spirit-08-fc-tafea-fc/4478201
+4478202,2015-05-09,,Amicale,Erakor Golden Star,27206,27823,2,0,2-0,R14,14,https://www.ogol.com.br/jogo/2015-05-09-amicale-erakor-golden-star/4478202

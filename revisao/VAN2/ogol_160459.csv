@@ -1,0 +1,60 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+8394998,2019-10-11,,Tupuji Imere,Erakor Golden Star,27825,27823,0,3,0-3,C,,https://www.ogol.com.br/jogo/2019-10-11-tupuji-imere-erakor-golden-star/8394998
+8394999,2019-10-12,,ABM Galaxy,Yatel FC,238870,27827,14,0,14-0,C,,https://www.ogol.com.br/jogo/2019-10-12-abm-galaxy-yatel-fc/8394999
+8395000,2019-10-12,,Ifira Black Bird FC,Mauwia FC,27824,98056,2,0,2-0,C,,https://www.ogol.com.br/jogo/2019-10-12-ifira-black-bird-fc-mauwia-fc/8395000
+8395001,2019-10-12,,Tafea FC,Sia Raga FC,17491,98035,2,0,2-0,C,,https://www.ogol.com.br/jogo/2019-10-12-tafea-fc-sia-raga-fc/8395001
+8395002,2019-10-18,,ABM Galaxy,Mauwia FC,238870,98056,10,0,10-0,C,,https://www.ogol.com.br/jogo/2019-10-18-abm-galaxy-mauwia-fc/8395002
+8395003,2019-10-19,,Tupuji Imere,Sia Raga FC,27825,98035,0,4,0-4,C,,https://www.ogol.com.br/jogo/2019-10-19-tupuji-imere-sia-raga-fc/8395003
+8395004,2019-10-19,,Tafea FC,Yatel FC,17491,27827,3,1,3-1,C,,https://www.ogol.com.br/jogo/2019-10-19-tafea-fc-yatel-fc/8395004
+8395005,2019-10-19,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,0,0,0-0,C,,https://www.ogol.com.br/jogo/2019-10-19-ifira-black-bird-fc-erakor-golden-star/8395005
+8395006,2019-10-25,,Tafea FC,Mauwia FC,17491,98056,3,1,3-1,C,,https://www.ogol.com.br/jogo/2019-10-25-tafea-fc-mauwia-fc/8395006
+8395007,2019-10-26,,Tupuji Imere,Yatel FC,27825,27827,0,0,0-0,C,,https://www.ogol.com.br/jogo/2019-10-26-tupuji-imere-yatel-fc/8395007
+8395008,2019-10-26,,Ifira Black Bird FC,Sia Raga FC,27824,98035,2,0,2-0,C,,https://www.ogol.com.br/jogo/2019-10-26-ifira-black-bird-fc-sia-raga-fc/8395008
+8395009,2019-10-26,,ABM Galaxy,Erakor Golden Star,238870,27823,2,2,2-2,C,,https://www.ogol.com.br/jogo/2019-10-26-abm-galaxy-erakor-golden-star/8395009
+8395010,2019-11-01,,Ifira Black Bird FC,Yatel FC,27824,27827,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-11-01-ifira-black-bird-fc-yatel-fc/8395010
+8395011,2019-11-02,,ABM Galaxy,Sia Raga FC,238870,98035,0,1,0-1,C,,https://www.ogol.com.br/jogo/2019-11-02-abm-galaxy-sia-raga-fc/8395011
+8395012,2019-11-02,,Tupuji Imere,Mauwia FC,27825,98056,6,1,6-1,C,,https://www.ogol.com.br/jogo/2019-11-02-tupuji-imere-mauwia-fc/8395012
+8395013,2019-11-02,,Tafea FC,Erakor Golden Star,17491,27823,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-11-02-tafea-fc-erakor-golden-star/8395013
+8395014,2019-11-08,,Sia Raga FC,Yatel FC,98035,27827,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-11-08-sia-raga-fc-yatel-fc/8395014
+8395015,2019-11-09,,Mauwia FC,Erakor Golden Star,98056,27823,0,2,0-2,C,,https://www.ogol.com.br/jogo/2019-11-09-mauwia-fc-erakor-golden-star/8395015
+8395016,2019-11-09,,Ifira Black Bird FC,Tupuji Imere,27824,27825,4,0,4-0,C,,https://www.ogol.com.br/jogo/2019-11-09-ifira-black-bird-fc-tupuji-imere/8395016
+8395017,2019-11-09,,Tafea FC,ABM Galaxy,17491,238870,0,0,0-0,C,,https://www.ogol.com.br/jogo/2019-11-09-tafea-fc-abm-galaxy/8395017
+8395018,2019-11-15,,Tafea FC,Ifira Black Bird FC,17491,27824,0,1,0-1,C,,https://www.ogol.com.br/jogo/2019-11-15-tafea-fc-ifira-black-bird-fc/8395018
+8395019,2019-11-16,,Yatel FC,Erakor Golden Star,27827,27823,2,0,2-0,C,,https://www.ogol.com.br/jogo/2019-11-16-yatel-fc-erakor-golden-star/8395019
+8395020,2019-11-16,,Sia Raga FC,Mauwia FC,98035,98056,1,3,1-3,C,,https://www.ogol.com.br/jogo/2019-11-16-sia-raga-fc-mauwia-fc/8395020
+8395021,2019-11-16,,ABM Galaxy,Tupuji Imere,238870,27825,2,0,2-0,C,,https://www.ogol.com.br/jogo/2019-11-16-abm-galaxy-tupuji-imere/8395021
+8395022,2019-11-22,,Sia Raga FC,Erakor Golden Star,98035,27823,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-11-22-sia-raga-fc-erakor-golden-star/8395022
+8395023,2019-11-23,,Yatel FC,Mauwia FC,27827,98056,1,0,1-0,C,,https://www.ogol.com.br/jogo/2019-11-23-yatel-fc-mauwia-fc/8395023
+8395024,2019-11-23,,ABM Galaxy,Ifira Black Bird FC,238870,27824,0,1,0-1,C,,https://www.ogol.com.br/jogo/2019-11-23-abm-galaxy-ifira-black-bird-fc/8395024
+8395025,2019-11-23,,Tafea FC,Tupuji Imere,17491,27825,5,2,5-2,C,,https://www.ogol.com.br/jogo/2019-11-23-tafea-fc-tupuji-imere/8395025
+8395026,2019-11-29,,Yatel FC,ABM Galaxy,27827,238870,1,4,1-4,C,,https://www.ogol.com.br/jogo/2019-11-29-yatel-fc-abm-galaxy/8395026
+8395027,2019-11-30,,Erakor Golden Star,Tupuji Imere,27823,27825,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-11-30-erakor-golden-star-tupuji-imere/8395027
+8395028,2019-11-30,,Mauwia FC,Ifira Black Bird FC,98056,27824,1,0,1-0,C,,https://www.ogol.com.br/jogo/2019-11-30-mauwia-fc-ifira-black-bird-fc/8395028
+8395029,2019-11-30,,Sia Raga FC,Tafea FC,98035,17491,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-11-30-sia-raga-fc-tafea-fc/8395029
+8395030,2019-12-06,,Mauwia FC,ABM Galaxy,98056,238870,0,3,0-3,C,,https://www.ogol.com.br/jogo/2019-12-06-mauwia-fc-abm-galaxy/8395030
+8395031,2019-12-07,,Sia Raga FC,Tupuji Imere,98035,27825,0,1,0-1,C,,https://www.ogol.com.br/jogo/2019-12-07-sia-raga-fc-tupuji-imere/8395031
+8395032,2019-12-07,,Yatel FC,Tafea FC,27827,17491,1,3,1-3,C,,https://www.ogol.com.br/jogo/2019-12-07-yatel-fc-tafea-fc/8395032
+8395033,2019-12-07,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,1,1-1,C,,https://www.ogol.com.br/jogo/2019-12-07-erakor-golden-star-ifira-black-bird-fc/8395033
+8395034,2020-09-11,,Mauwia FC,Tafea FC,98056,17491,0,1,0-1,C,,https://www.ogol.com.br/jogo/2020-09-11-mauwia-fc-tafea-fc/8395034
+8395035,2020-09-12,,Yatel FC,Tupuji Imere,27827,27825,1,3,1-3,C,,https://www.ogol.com.br/jogo/2020-09-12-yatel-fc-tupuji-imere/8395035
+8395036,2020-09-12,,Sia Raga FC,Ifira Black Bird FC,98035,27824,0,5,0-5,C,,https://www.ogol.com.br/jogo/2020-09-12-sia-raga-fc-ifira-black-bird-fc/8395036
+8395037,2020-09-12,,Erakor Golden Star,ABM Galaxy,27823,238870,0,4,0-4,C,,https://www.ogol.com.br/jogo/2020-09-12-erakor-golden-star-abm-galaxy/8395037
+8395038,2020-09-18,,Yatel FC,Ifira Black Bird FC,27827,27824,0,1,0-1,C,,https://www.ogol.com.br/jogo/2020-09-18-yatel-fc-ifira-black-bird-fc/8395038
+8395039,2020-09-19,,Sia Raga FC,ABM Galaxy,98035,238870,1,3,1-3,C,,https://www.ogol.com.br/jogo/2020-09-19-sia-raga-fc-abm-galaxy/8395039
+8395040,2020-09-19,,Mauwia FC,Tupuji Imere,98056,27825,2,0,2-0,C,,https://www.ogol.com.br/jogo/2020-09-19-mauwia-fc-tupuji-imere/8395040
+8395041,2020-09-19,,Erakor Golden Star,Tafea FC,27823,17491,1,0,1-0,C,,https://www.ogol.com.br/jogo/2020-09-19-erakor-golden-star-tafea-fc/8395041
+8395042,2020-09-25,,Tupuji Imere,Ifira Black Bird FC,27825,27824,0,1,0-1,C,,https://www.ogol.com.br/jogo/2020-09-25-tupuji-imere-ifira-black-bird-fc/8395042
+8395043,2020-09-26,,Yatel FC,Sia Raga FC,27827,98035,2,2,2-2,C,,https://www.ogol.com.br/jogo/2020-09-26-yatel-fc-sia-raga-fc/8395043
+8395044,2020-09-26,,Erakor Golden Star,Mauwia FC,27823,98056,1,1,1-1,C,,https://www.ogol.com.br/jogo/2020-09-26-erakor-golden-star-mauwia-fc/8395044
+8395045,2020-09-26,,Tafea FC,ABM Galaxy,17491,238870,0,0,0-0,C,,https://www.ogol.com.br/jogo/2020-09-26-tafea-fc-abm-galaxy/8395045
+8395046,2020-10-03,,Ifira Black Bird FC,ABM Galaxy,27824,238870,2,0,2-0,C,,https://www.ogol.com.br/jogo/2020-10-03-ifira-black-bird-fc-abm-galaxy/8395046
+8395047,2020-10-03,,Mauwia FC,Yatel FC,98056,27827,0,0,0-0,C,,https://www.ogol.com.br/jogo/2020-10-03-mauwia-fc-yatel-fc/8395047
+8395048,2020-10-03,,Tupuji Imere,Tafea FC,27825,17491,2,1,2-1,C,,https://www.ogol.com.br/jogo/2020-10-03-tupuji-imere-tafea-fc/8395048
+8395049,2020-10-05,,Erakor Golden Star,Sia Raga FC,27823,98035,2,1,2-1,C,,https://www.ogol.com.br/jogo/2020-10-05-erakor-golden-star-sia-raga-fc/8395049
+8395050,2020-10-10,,Mauwia FC,Sia Raga FC,98056,98035,0,3,0-3,C,,https://www.ogol.com.br/jogo/2020-10-10-mauwia-fc-sia-raga-fc/8395050
+8395051,2020-10-10,,Erakor Golden Star,Yatel FC,27823,27827,0,1,0-1,C,,https://www.ogol.com.br/jogo/2020-10-10-erakor-golden-star-yatel-fc/8395051
+8395052,2020-10-10,,Tupuji Imere,ABM Galaxy,27825,238870,0,4,0-4,C,,https://www.ogol.com.br/jogo/2020-10-10-tupuji-imere-abm-galaxy/8395052
+8395053,2020-10-10,,Ifira Black Bird FC,Tafea FC,27824,17491,0,1,0-1,C,,https://www.ogol.com.br/jogo/2020-10-10-ifira-black-bird-fc-tafea-fc/8395053
+8394997,2020-10-17,,Tafea FC,Erakor Golden Star,17491,27823,0,0,0-0 (2-3 Pen.),1R,,https://www.ogol.com.br/jogo/2020-10-17-tafea-fc-erakor-golden-star/8394997
+8394996,2020-10-21,,ABM Galaxy,Erakor Golden Star,238870,27823,5,1,5-1,SF,,https://www.ogol.com.br/jogo/2020-10-21-abm-galaxy-erakor-golden-star/8394996
+8394995,2020-10-24,,Ifira Black Bird FC,ABM Galaxy,27824,238870,1,3,1-3,F,,https://www.ogol.com.br/jogo/2020-10-24-ifira-black-bird-fc-abm-galaxy/8394995

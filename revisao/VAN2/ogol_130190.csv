@@ -1,0 +1,57 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+6399419,2017-09-08,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,3,1-3,R1,1,https://www.ogol.com.br/jogo/2017-09-08-erakor-golden-star-ifira-black-bird-fc/6399419
+6399420,2017-09-08,,Tafea FC,Mauwia FC,17491,98056,3,1,3-1,R1,1,https://www.ogol.com.br/jogo/2017-09-08-tafea-fc-mauwia-fc/6399420
+6399421,2017-09-08,,Amicale,Sia Raga FC,27206,98035,1,1,1-1,R1,1,https://www.ogol.com.br/jogo/2017-09-08-amicale-sia-raga-fc/6399421
+6399422,2017-09-08,,Tupuji Imere,Shepherds United,27825,115812,2,1,2-1,R1,1,https://www.ogol.com.br/jogo/2017-09-08-tupuji-imere-shepherds-united/6399422
+6399423,2017-09-15,,Shepherds United,Mauwia FC,115812,98056,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2017-09-15-shepherds-united-mauwia-fc/6399423
+6399424,2017-09-15,,Ifira Black Bird FC,Sia Raga FC,27824,98035,1,1,1-1,R2,2,https://www.ogol.com.br/jogo/2017-09-15-ifira-black-bird-fc-sia-raga-fc/6399424
+6399425,2017-09-15,,Tupuji Imere,Amicale,27825,27206,2,0,2-0,R2,2,https://www.ogol.com.br/jogo/2017-09-15-tupuji-imere-amicale/6399425
+6399426,2017-09-15,,Erakor Golden Star,Tafea FC,27823,17491,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2017-09-15-erakor-golden-star-tafea-fc/6399426
+6399427,2017-09-22,,Ifira Black Bird FC,Tupuji Imere,27824,27825,2,1,2-1,R3,3,https://www.ogol.com.br/jogo/2017-09-22-ifira-black-bird-fc-tupuji-imere/6399427
+6399428,2017-09-22,,Amicale,Erakor Golden Star,27206,27823,1,3,1-3,R3,3,https://www.ogol.com.br/jogo/2017-09-22-amicale-erakor-golden-star/6399428
+6399429,2017-09-22,,Tafea FC,Shepherds United,17491,115812,2,1,2-1,R3,3,https://www.ogol.com.br/jogo/2017-09-22-tafea-fc-shepherds-united/6399429
+6399430,2017-09-22,,Mauwia FC,Sia Raga FC,98056,98035,0,1,0-1,R3,3,https://www.ogol.com.br/jogo/2017-09-22-mauwia-fc-sia-raga-fc/6399430
+6399431,2017-09-29,,Sia Raga FC,Tafea FC,98035,17491,1,2,1-2,R4,4,https://www.ogol.com.br/jogo/2017-09-29-sia-raga-fc-tafea-fc/6399431
+6399432,2017-09-29,,Shepherds United,Amicale,115812,27206,0,0,0-0,R4,4,https://www.ogol.com.br/jogo/2017-09-29-shepherds-united-amicale/6399432
+6399433,2017-09-29,,Mauwia FC,Ifira Black Bird FC,98056,27824,0,1,0-1,R4,4,https://www.ogol.com.br/jogo/2017-09-29-mauwia-fc-ifira-black-bird-fc/6399433
+6399434,2017-09-29,,Erakor Golden Star,Tupuji Imere,27823,27825,2,1,2-1,R4,4,https://www.ogol.com.br/jogo/2017-09-29-erakor-golden-star-tupuji-imere/6399434
+6399435,2017-10-06,,Mauwia FC,Erakor Golden Star,98056,27823,1,7,1-7,R5,5,https://www.ogol.com.br/jogo/2017-10-06-mauwia-fc-erakor-golden-star/6399435
+6399436,2017-10-06,,Tafea FC,Tupuji Imere,17491,27825,0,0,0-0,R5,5,https://www.ogol.com.br/jogo/2017-10-06-tafea-fc-tupuji-imere/6399436
+6399437,2017-10-06,,Sia Raga FC,Shepherds United,98035,115812,1,2,1-2,R5,5,https://www.ogol.com.br/jogo/2017-10-06-sia-raga-fc-shepherds-united/6399437
+6399438,2017-10-06,,Amicale,Ifira Black Bird FC,27206,27824,0,0,0-0,R5,5,https://www.ogol.com.br/jogo/2017-10-06-amicale-ifira-black-bird-fc/6399438
+6399439,2018-03-02,,Sia Raga FC,Tupuji Imere,98035,27825,1,2,1-2,R6,6,https://www.ogol.com.br/jogo/2018-03-02-sia-raga-fc-tupuji-imere/6399439
+6399440,2018-03-02,,Ifira Black Bird FC,Tafea FC,27824,17491,2,1,2-1,R6,6,https://www.ogol.com.br/jogo/2018-03-02-ifira-black-bird-fc-tafea-fc/6399440
+6399441,2018-03-02,,Mauwia FC,Amicale,98056,27206,0,2,0-2,R6,6,https://www.ogol.com.br/jogo/2018-03-02-mauwia-fc-amicale/6399441
+6399442,2018-03-02,,Erakor Golden Star,Shepherds United,27823,115812,0,3,0-3,R6,6,https://www.ogol.com.br/jogo/2018-03-02-erakor-golden-star-shepherds-united/6399442
+6399443,2018-03-05,,Amicale,Tafea FC,27206,17491,0,1,0-1,R7,7,https://www.ogol.com.br/jogo/2018-03-05-amicale-tafea-fc/6399443
+6399444,2018-03-05,,Tupuji Imere,Mauwia FC,27825,98056,3,0,3-0,R7,7,https://www.ogol.com.br/jogo/2018-03-05-tupuji-imere-mauwia-fc/6399444
+6399445,2018-03-05,,Shepherds United,Ifira Black Bird FC,115812,27824,3,0,3-0,R7,7,https://www.ogol.com.br/jogo/2018-03-05-shepherds-united-ifira-black-bird-fc/6399445
+6399446,2018-03-05,,Erakor Golden Star,Sia Raga FC,27823,98035,1,0,1-0,R7,7,https://www.ogol.com.br/jogo/2018-03-05-erakor-golden-star-sia-raga-fc/6399446
+6399447,2018-03-17,,Mauwia FC,Tafea FC,98056,17491,2,4,2-4,R8,8,https://www.ogol.com.br/jogo/2018-03-17-mauwia-fc-tafea-fc/6399447
+6399448,2018-03-17,,Sia Raga FC,Amicale,98035,27206,1,1,1-1,R8,8,https://www.ogol.com.br/jogo/2018-03-17-sia-raga-fc-amicale/6399448
+6399449,2018-03-17,,Shepherds United,Tupuji Imere,115812,27825,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2018-03-17-shepherds-united-tupuji-imere/6399449
+6399450,2018-03-17,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,0,4,0-4,R8,8,https://www.ogol.com.br/jogo/2018-03-17-ifira-black-bird-fc-erakor-golden-star/6399450
+6399451,2018-03-23,,Sia Raga FC,Ifira Black Bird FC,98035,27824,0,4,0-4,R9,9,https://www.ogol.com.br/jogo/2018-03-23-sia-raga-fc-ifira-black-bird-fc/6399451
+6399452,2018-03-23,,Shepherds United,Tafea FC,115812,17491,0,0,0-0,R9,9,https://www.ogol.com.br/jogo/2018-03-23-shepherds-united-tafea-fc/6399452
+6399453,2018-03-23,,Amicale,Tupuji Imere,27206,27825,0,0,0-0,R9,9,https://www.ogol.com.br/jogo/2018-03-23-amicale-tupuji-imere/6399453
+6399454,2018-03-23,,Erakor Golden Star,Mauwia FC,27823,98056,2,1,2-1,R9,9,https://www.ogol.com.br/jogo/2018-03-23-erakor-golden-star-mauwia-fc/6399454
+6399455,2018-03-31,,Sia Raga FC,Tafea FC,98035,17491,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2018-03-31-sia-raga-fc-tafea-fc/6399455
+6399456,2018-03-31,,Ifira Black Bird FC,Tupuji Imere,27824,27825,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2018-03-31-ifira-black-bird-fc-tupuji-imere/6399456
+6399457,2018-03-31,,Erakor Golden Star,Amicale,27823,27206,3,1,3-1,R10,10,https://www.ogol.com.br/jogo/2018-03-31-erakor-golden-star-amicale/6399457
+6399458,2018-03-31,,Shepherds United,Mauwia FC,115812,98056,3,1,3-1,R10,10,https://www.ogol.com.br/jogo/2018-03-31-shepherds-united-mauwia-fc/6399458
+6399459,2018-04-13,,Amicale,Shepherds United,27206,115812,4,2,4-2,R11,11,https://www.ogol.com.br/jogo/2018-04-13-amicale-shepherds-united/6399459
+6399460,2018-04-13,,Mauwia FC,Sia Raga FC,98056,98035,1,2,1-2,R11,11,https://www.ogol.com.br/jogo/2018-04-13-mauwia-fc-sia-raga-fc/6399460
+6399461,2018-04-13,,Ifira Black Bird FC,Tafea FC,27824,17491,1,1,1-1,R11,11,https://www.ogol.com.br/jogo/2018-04-13-ifira-black-bird-fc-tafea-fc/6399461
+6399462,2018-04-13,,Tupuji Imere,Erakor Golden Star,27825,27823,1,1,1-1,R11,11,https://www.ogol.com.br/jogo/2018-04-13-tupuji-imere-erakor-golden-star/6399462
+6399463,2018-04-21,,Shepherds United,Sia Raga FC,115812,98035,0,1,0-1,R12,12,https://www.ogol.com.br/jogo/2018-04-21-shepherds-united-sia-raga-fc/6399463
+6399464,2018-04-21,,Tupuji Imere,Mauwia FC,27825,98056,4,1,4-1,R12,12,https://www.ogol.com.br/jogo/2018-04-21-tupuji-imere-mauwia-fc/6399464
+6399465,2018-04-21,,Ifira Black Bird FC,Amicale,27824,27206,2,0,2-0,R12,12,https://www.ogol.com.br/jogo/2018-04-21-ifira-black-bird-fc-amicale/6399465
+6399466,2018-04-21,,Erakor Golden Star,Tafea FC,27823,17491,0,2,0-2,R12,12,https://www.ogol.com.br/jogo/2018-04-21-erakor-golden-star-tafea-fc/6399466
+6399467,2018-04-28,,Mauwia FC,Amicale,98056,27206,0,3,0-3,R13,13,https://www.ogol.com.br/jogo/2018-04-28-mauwia-fc-amicale/6399467
+6399468,2018-04-28,,Sia Raga FC,Erakor Golden Star,98035,27823,2,3,2-3,R13,13,https://www.ogol.com.br/jogo/2018-04-28-sia-raga-fc-erakor-golden-star/6399468
+6399469,2018-04-28,,Tafea FC,Tupuji Imere,17491,27825,0,1,0-1,R13,13,https://www.ogol.com.br/jogo/2018-04-28-tafea-fc-tupuji-imere/6399469
+6399470,2018-04-28,,Ifira Black Bird FC,Shepherds United,27824,115812,1,3,1-3,R13,13,https://www.ogol.com.br/jogo/2018-04-28-ifira-black-bird-fc-shepherds-united/6399470
+6399471,2018-05-05,,Tupuji Imere,Sia Raga FC,27825,98035,1,1,1-1,R14,14,https://www.ogol.com.br/jogo/2018-05-05-tupuji-imere-sia-raga-fc/6399471
+6399472,2018-05-05,,Mauwia FC,Ifira Black Bird FC,98056,27824,2,4,2-4,R14,14,https://www.ogol.com.br/jogo/2018-05-05-mauwia-fc-ifira-black-bird-fc/6399472
+6399473,2018-05-05,,Erakor Golden Star,Shepherds United,27823,115812,0,2,0-2,R14,14,https://www.ogol.com.br/jogo/2018-05-05-erakor-golden-star-shepherds-united/6399473
+6399474,2018-05-05,,Amicale,Tafea FC,27206,17491,1,1,1-1,R14,14,https://www.ogol.com.br/jogo/2018-05-05-amicale-tafea-fc/6399474

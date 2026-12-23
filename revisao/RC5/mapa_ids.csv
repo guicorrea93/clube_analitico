@@ -136,3 +136,7 @@ RC5-134,SA3-N02,ecu-1,baixa,coleta-sulamerica
 RC5-135,SA4-N01,par-2,baixa,coleta-sulamerica
 RC5-136,SA4-N02,col-2,media,coleta-sulamerica
 RC5-137,SA4-N03,bol-1; ven-1; arg-2; col-2; uru-2,media,coleta-sulamerica
+RC5-138,OC2-N01,"varias (tah-1, ncl-1, fij-1, png-1, cok-1, sam-1)",baixa,coleta-oceania
+RC5-139,OC2-N02,"varias (nzl-1, ncl-1, fij-1, png-1, tah-1)",baixa,coleta-oceania
+RC5-140,OC2-N03,tah-1,baixa,coleta-oceania
+RC5-141,OC2-N04,nzl-copa,media,coleta-oceania

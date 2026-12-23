@@ -1,0 +1,28 @@
+('2005/06', 'Fase única', '') 12 linhas fecha
+('2006/07', 'Fase única', '') 12 linhas fecha
+('2007/08', 'Fase única', '') 12 linhas fecha
+('2008/09', 'Fase regular', '') 10 linhas AS Arue: tabela [18, 6, 3, 9, 15, 27] jogos [17, 6, 3, 8, 15, 26]; AS Roniu: tabela [18, 3, 2, 13, 20, 38] jogos [17, 3, 2, 12, 19, 38]
+('2008/09', 'Grupo do rebaixamento', '') 6 linhas AS Vairao: tabela [28, 13, 10, 5, 50, 31] jogos [10, 6, 4, 0, 23, 12]; AS Olympic Mahina: tabela [28, 13, 10, 5, 59, 31] jogos [10, 6, 2, 2, 28, 13]; AS Arue: tabela [28, 9, 6, 13, 27, 44] jogos [10, 3, 3, 4, 12, 17]; AS Roniu: tabela [28, 8, 6, 14, 50, 53] jogos [10, 5, 4, 1, 30, 15]; AS Vaiari Nui: tabela [28, 4, 7, 17, 26, 74] jogos [10, 0, 3, 7, 12, 31]; AS Papenoo: tabela [28, 4, 7, 17, 37, 77] jogos [10, 1, 2, 7, 14, 31]
+('2008/09', 'Playoff de acesso', '') 8 linhas fecha
+('2009/10', 'Fase regular', '') 10 linhas fecha
+('2009/10', 'Play-down', '') 5 linhas fecha
+('2009/10', 'Playoff de acesso', '') 8 linhas fecha
+('2012/13', 'Fase regular', '') 8 linhas fecha
+('2012/13', 'Playoff de acesso', '') 14 linhas fecha
+('2013/14', 'Fase regular', '') 9 linhas fecha
+('2014/15', 'Fase regular', '') 9 linhas fecha
+('2014/15', 'Playoff de acesso', '') 11 linhas fecha
+('2015/16', 'Fase única', '') 9 linhas fecha
+('2016/17', 'Fase única', '') 8 linhas fecha
+('2017/18', 'Fase única', '') 8 linhas fecha
+('2018/19', 'Fase única', '') 9 linhas fecha
+('2019/20', 'Fase única', '') 8 linhas fecha
+('2020/21', 'Fase regular', '') 13 linhas fecha
+('2020/21', 'Play-down', '') 6 linhas fecha
+('2020/21', 'Play-in', '') 7 linhas fecha
+('2021/22', 'Fase única', '') 12 linhas AS Arue: tabela [21, 12, 4, 5, 45, 29] jogos [22, 12, 5, 5, 47, 31]; AS Vaiete: tabela [21, 8, 1, 12, 38, 65] jogos [22, 8, 2, 12, 40, 67]
+('2022/23', 'Fase única', '') 11 linhas AS Manu-Ura: tabela [19, 12, 4, 3, 60, 21] jogos [20, 12, 5, 3, 60, 21]; AS Arue: tabela [19, 12, 5, 2, 53, 17] jogos [20, 12, 6, 2, 53, 17]
+('2023/24', 'Fase única', '') 9 linhas fecha
+('2024/25', 'Barragem', '') 2 linhas fecha
+('2024/25', 'Fase única', '') 7 linhas fecha
+('2025/26', 'Fase única', '') 5 linhas fecha

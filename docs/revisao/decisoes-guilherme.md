@@ -168,6 +168,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-109 a D-142 (dez ligas da tarde):** recomendação em todas (ver a tabela da seção "Decisões novas (16/12/2026, dez
   ligas da tarde)"; D-125 é B: Brisbane Lions e Brisbane Roar separados).
 - **D-143 a D-157 (seis ligas da noite):** recomendação em todas (D-150 é C; D-153 é B).
+- **D-158 a D-175 (Oceania, respondidas em 23/12):** recomendação em todas (D-159 B; D-164 B; títulos divididos com
+  co-campeões pela D-07 na Chatham Cup 1952, Fiji 1997, Samoa Americana 2000 e Tonga 1971/72).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -2383,6 +2385,296 @@ Pacote do commit ecd6e9c8 (coleta África). Relatório: `docs/revisao/sen-1.md`.
 - **Recomendação:** A. É a regra da D-31 (sem campeão: só a nota) levada às outras linhas; não mexe em rebaixamentos
   nem na ordem, e o painel não precisa tratar posição vazia.
 - **Ids:** CHN1-007.
+
+## Decisões novas (23/12/2026, Oceania)
+
+1ªs revisões de 22 competições da Oceania (recado da coleta de 23/12). Os títulos divididos (D-162, D-166 a D-168) são a mesma
+pergunta em quatro competições: a recomendação é aplicar a D-07 em todas. **Todas respondidas em 23/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-158 | 2ª Nova Zelândia | 2000: o Caversham é o campeão da edição? | A: Caversham campeão (**respondida 23/12: recomendação**) |
+| D-159 | 2ª Nova Zelândia | 1973-1975 (e 1971, 2002): o último da 1ª divisão entra na classificação do playoff? | B: o da 1ª divisão fora da classificação (**respondida 23/12: recomendação**) |
+| D-160 | 2ª Nova Zelândia | New Plymouth Old Boys (até 1992) e New Plymouth Rangers (desde 1993): o mesmo clube? | A: mesmo clube (**respondida 23/12: recomendação**) |
+| D-161 | Chatham Cup | Diamond e Wellington United (1965-1967): quem continua como o Wellington United? | A: a linha do Diamond continua (**respondida 23/12: recomendação**) |
+| D-162 | Chatham Cup | 1952: título dividido (dois campeões) ou edição sem campeão? | A: dois campeões (D-07) (**respondida 23/12: recomendação**) |
+| D-163 | Chatham Cup | Hospital (campeão de 1935) é o Western Suburbs? | A: mesmo clube (**respondida 23/12: recomendação**) |
+| D-164 | Chatham Cup | Tramways (1929) e Tramurewa (1931) são o Manurewa? | B: juntar a Tramurewa ao Manurewa (**respondida 23/12: recomendação**) |
+| D-165 | Chatham Cup | FC Nelson (2011) é a continuação do Nelson United (campeão de 1977)? | A: FC Nelson continua o Nelson United (**respondida 23/12: recomendação**) |
+| D-166 | Copa de Fiji | FACT 1997: título dividido entre Ba e Labasa, co-campeões ou sem campeão? | A: co-campeões (D-07) (**respondida 23/12: recomendação**) |
+| D-167 | Samoa Americana | Samoa Americana 2000: título dividido entra com dois campeões (D-07) ou fica sem campeão? | A: co-campeões (D-07) (**respondida 23/12: recomendação**) |
+| D-168 | Tonga | Tonga 1971/72: título dividido entre três entra com co-campeões (D-07) ou fica sem campeão? | A: co-campeões (D-07) (**respondida 23/12: recomendação**) |
+| D-169 | Copa das Ilhas Cook | Copa das Ilhas Cook de 1984: a final é o mesmo jogo da final da Round Cup (cok-1)? | A: a copa fica só com o campeão (**respondida 23/12: recomendação**) |
+| D-170 | Copa de Tonga | Challenge Cup de Tonga 2020: quem passou nas oitavas, o Lotoha'apai ou o Nukuhetulu? | A: Nukuhetulu passou, com nota (**respondida 23/12: recomendação**) |
+| D-171 | 2ª Nova Caledônia | O "AS Wet" da PH Sud (2002/03-2010) e o "AS Wetr" (Super Ligue 2013-2023, PH Sud 2026) são um clube só, da Gra | A: um clube só, da Grande Terre (**respondida 23/12: recomendação**) |
+| D-172 | 2ª Nova Caledônia | O "FC Thuahaïck" (PH Sud 2008/09-2010) é o "SC Thuahaïck" da copa (2004-2005)? | A: separados (**respondida 23/12: recomendação**) |
+| D-173 | 2ª Nova Caledônia | O "ES Nengone" da PH Maré de 2026 é o "CS Nengone" da copa? | A: separados (**respondida 23/12: recomendação**) |
+| D-174 | 2ª Vanuatu | 2012/13: o Seveners United conta como rebaixado? | A: rebaixado, com nota (**respondida 23/12: recomendação**) |
+| D-175 | Kiribati | Kiribati 2025: os times de clubes ficam à parte das seleções das ilhas? | A: times de clubes à parte (**respondida 23/12: recomendação**) |
+
+#### D-158 (NZL2-D1) 2000: o Caversham é o campeão da edição?
+- **Hoje:** campeão Caversham, vice Tauranga City. O Caversham venceu a série entre os três campeões de zona (Memorial Park,
+  25-27/08 pela RSSSF), mas perdeu o jogo de acesso para o Metro, último da liga nacional (3-2, 03/09), e não subiu; o
+  Tauranga City (2º da série) subiu no lugar do Nelson Suburbs, que desistiu. A coleta escreve "confirmado pelo Guilherme
+  em 23/12" (docs/coleta/pedidos-oceania.md, recado das partes 2 a 4, item 5), mas não há registro em
+  docs/revisao/decisoes-guilherme.md.
+- **Opções:** A) manter o Caversham campeão (o vencedor da série entre os clubes das ligas regionais, como em 2001 e
+  2002); B) edição sem campeão (D-31), porque ninguém ganhou o acesso pela série; C) campeão Tauranga City, o único que
+  subiu.
+- **Prova:** https://www.rsssf.org/tablesn/nz00.html (série e jogo com o Metro); Wikipédia en "2001 New Zealand National
+  Soccer League", seção Promotion and relegation (os 4 jogos iguais aos do pacote; "Controversially ... their place was
+  offered not to Caversham, but to Tauranga City United").
+- **Recomendação:** A, que é a regra das outras edições (o campeão é o melhor clube das ligas regionais na decisão entre
+  elas) e o que a coleta diz que já foi confirmado; só falta registrar.
+- **Ids:** NZL2-011
+
+#### D-159 (NZL2-D2) 1973-1975 (e 1971, 2002): o último da 1ª divisão entra na classificação do playoff?
+- **Hoje:** a classificação da edição é a do playoff de acesso, com o último da NSL dentro: ele é o vice em 1973
+  (Caversham), 1974 (Wellington United) e 1975 (Wellington City), e o 3º em 1971 (Western Suburbs) e 2002 (Waitakere City).
+  Em 2000 o jogo com o último da liga nacional (Metro) fica fora. Escolha da coleta, sem registro seu.
+- **Opções:** A) manter (a classificação é a do playoff inteiro); B) só os clubes das ligas regionais na classificação
+  (os jogos contra o clube da 1ª divisão continuam contando), com o clube da liga nacional na observação, como em 2000
+  (vices: 1973 Christchurch Rangers, 1974 Porirua United, 1975 Christchurch Rangers; 1971 e 2002 não mudam o vice).
+- **Prova:** https://www.rsssf.org/tablesn/nz73.html , nz74.html , nz75.html ; Wikipédia en "1974/1975/1976 New Zealand
+  National Soccer League" (Promotion and relegation); plano de coleta 2.2 (promoção contra outra divisão fora da tabela).
+- **Recomendação:** B: um clube da 1ª divisão como vice da 2ª dá a ele um pódio de divisão em que ele não jogava, e fica
+  coerente com 2000.
+- **Ids:** NZL2-012
+
+#### D-160 (NZL2-D3) New Plymouth Old Boys (até 1992) e New Plymouth Rangers (desde 1993): o mesmo clube?
+- **Hoje:** a nzl-2 tem o New Plymouth Old Boys (campeão da Central League de 1989, que subiu para a NSL de 1990); a
+  nzl-1 (no banco e no site) chama o clube da NSL de 1990-1995 de "New Plymouth Rangers"; a nzl-copa chama de Old Boys
+  até 1993 e de Rangers depois. Seja qual for a resposta, a nzl-1 de 1990-1992 deve virar Old Boys (NZL2-008).
+- **Opções:** A) um clube só (o Rangers continua o Old Boys, com o nome de época até 1992); B) dois clubes (a fusão do
+  Old Boys com o New Plymouth United no fim de 1992 é outro clube, D-29 a).
+- **Prova:** https://en.wikipedia.org/wiki/New_Plymouth_Rangers ("Founded as New Plymouth Old Boys in 1940 ... in 1989
+  won the Central League Division One and promotion to the 1990 National League ... amalgamating with Old Boys at the end
+  of that year and competing in the 1993 Central League Division Two as New Plymouth Rangers"; a ficha diz "founded 1993");
+  https://www.rsssf.org/tablesn/nz89.html ("Promoted - New Plymouth Old Boys").
+- **Recomendação:** A: o clube novo assumiu a história do Old Boys (o artigo do Rangers começa em 1940, como Old Boys), que
+  é o caso de continuação da D-29 a.
+- **Ids:** NZL2-008
+
+#### D-161 (NZLC-D1) Diamond e Wellington United (1965-1967): quem continua como o Wellington United?
+- **Hoje:** o "Diamond" de 1965-1967 está junto com o Wellington United (ex-Zealandia), que jogava ao mesmo tempo: o clube
+  aparece em 2 jogos da mesma fase e herda a semifinal de 1965 do Diamond (NZLC-001, erro de dado, conserta-se de qualquer jeito).
+  O "Diamond" dos anos 1920 é outro cadastro.
+- **Opções:**
+  - A) a linha do Diamond (1893; Diamond 1923-1967, Wellington Diamond United 1968, Wellington United) é o Wellington United
+    da nzl-1; o Wellington United de 1964-1967 (ex-Zealandia) fica à parte com outro nome ("Wellington United (1964-1967)");
+    o Diamond dos anos 1920 entra na mesma linha;
+  - B) a fusão de 1968 é clube novo (D-29 a 4, "senão, clube novo"): Diamond (1923-1967) e Wellington United (1964-1967)
+    separados, e o Wellington United da nzl-1 começa em 1968.
+- **Prova:** https://en.wikipedia.org/wiki/Wellington_United ("Wellington Diamond United was the result of the merger of
+  Diamond and Zealandia/Wellington United in 1968. Diamond was founded ... in 1893 ... Zealandia was founded in 1954 ...
+  changing its name to Wellington United in 1964"); https://www.rsssf.org/tablesn/nz65.html (os dois na mesma rodada).
+- **Recomendação:** A. O clube conta a história a partir do Diamond de 1893 e manteve o "Diamond" no nome depois da fusão.
+- **Ids:** NZLC-001.
+
+#### D-162 (NZLC-D2) 1952: título dividido (dois campeões) ou edição sem campeão?
+- **Hoje:** 1952 sem campeão, sem vice e sem classificação (escopo de 16/12, "D-31").
+- **Opções:** A) dois campeões, North Shore United e Western AFC (`co_campeao`), sem vice, como a D-07 a (Paulista 1973);
+  B) sem campeão, como hoje.
+- **Prova:** https://en.wikipedia.org/wiki/1952_Chatham_Cup ("it was decided that the trophy would be shared");
+  https://en.wikipedia.org/wiki/Chatham_Cup ("North Shore United and Western (title shared)");
+  https://www.rsssf.org/tablesn/nzcuphist.html ("1-1 *aet (Cup Shared)"); Wikipédia fr ("titre partagé"). A D-31 trata de
+  edição **sem** título; aqui as fontes dão o título aos dois.
+- **Recomendação:** A. É o caso da D-07 (título dividido) e o pacote já tem a coluna `co_campeao`.
+- **Ids:** NZLC-008.
+
+#### D-163 (NZLC-D3) Hospital (campeão de 1935) é o Western Suburbs?
+- **Hoje:** "Hospital" (1923-1940) e Western Suburbs (Porirua, 1956 em diante) são dois clubes; a coleta separou na dúvida.
+- **Opções:** A) um clube só (troca de nome; o Western Suburbs passa a ter os títulos de 1935, 1971 e 2006); B) separados.
+- **Prova:** https://en.wikipedia.org/wiki/Western_Suburbs_FC ("founded 1906, as Mental Hospital AFC ... winning the Chatham
+  Cup in 1935 ... In 1956 the name of the club changed to Western Suburbs").
+- **Recomendação:** A, pela regra de troca de nome (D-29 a 3).
+- **Ids:** NZLC-009.
+
+#### D-164 (NZLC-D4) Tramways (1929) e Tramurewa (1931) são o Manurewa?
+- **Hoje:** três clubes: Tramways (Auckland), Tramurewa e Manurewa (este junta o Manurewa de antes da fusão e o de 1959 em diante).
+- **Opções:** A) Tramurewa = Manurewa (troca de nome em 1959) e Tramways = a mesma linha (fusão que assume a história);
+  B) só Tramurewa = Manurewa; C) como hoje.
+- **Prova:** https://en.wikipedia.org/wiki/Manurewa_AFC ("formed by the merger of Tramways (1929 Chatham Cup winner) and
+  another club named Manurewa ... initially used the portmanteau name of Tramurewa, during which time the club won the 1931
+  Chatham Cup. Tramuwera reverted to the name of Manurewa in 1959"; "founded 1929, re-formed 1959").
+- **Recomendação:** B no mínimo (troca de nome, D-29 a 3); A se aceitar que o clube conta o título de 1929 (D-29 a 4).
+- **Ids:** NZLC-010.
+
+#### D-165 (NZLC-D5) FC Nelson (2011) é a continuação do Nelson United (campeão de 1977)?
+- **Hoje:** Nelson United (1968-2009) e FC Nelson (2011-2026) separados (na nzl-copa; a nzl-1 e a nzl-2 têm o Nelson United).
+- **Opções:** A) um clube só (o FC Nelson assume a história do Nelson United); B) separados, como hoje.
+- **Prova:** https://en.wikipedia.org/wiki/FC_Nelson ("founded in 2011 through the amalgamation of Nelson United (founded
+  1968), Nelson Metro, Nelson City and Tahuna Juniors ... They were winners of the 1977 Chatham Cup"); a lista de vencedores da
+  https://en.wikipedia.org/wiki/Chatham_Cup liga o título de 1977 ao FC Nelson.
+- **Recomendação:** A, pela D-29 a 4 (fusão em que o clube resultante assume a história de um dos dois). Muda também a nzl-1
+  e a nzl-2.
+- **Ids:** NZLC-011.
+
+#### D-166 (FIJC-D1) FACT 1997: título dividido entre Ba e Labasa, co-campeões ou sem campeão?
+- **Hoje:** no pacote da `fij-copa` (commit 8212d77b), 1997 tem o Ba FC como campeão e o Labasa como `co_campeao`, sem vice; na
+  classificação os dois são "campeao" (1º e 2º) e ninguém é vice. O escopo que você aprovou em 16/12 dizia "1997 sem campeão";
+  a coleta mudou para co-campeões seguindo o plano de coleta ("título dividido: coluna `co_campeao`") e pediu a sua
+  confirmação no recado da fij-copa (16/12), que não está registrada em `decisoes-guilherme.md` nem em `pedidos-oceania.md`.
+  Na própria Oceania, outros três títulos divididos ficaram "sem campeão": Chatham Cup 1952 (`nzl-copa`), Samoa Americana 2000
+  (`asa-1`) e Tonga 1971/72 (`tga-1`); a Samoa 1981 (`sam-1`) usa `co_campeao`.
+- **Opções:**
+  - A) co-campeões (como está): Ba FC campeão, Labasa co-campeão, sem vice; os dois contam o título.
+  - B) sem campeão (como o escopo de 16/12 e a Chatham Cup 1952): sem vice e sem classificação (D-31), a final 0-0 fica com a
+    nota "título e prêmio divididos".
+- **Prova:** RSSSF fiji97 ("title and prize were shared") e fijicuphist; Wikipédia en ("Joint winners"), de ("Ba FC + Labasa FC",
+  "geteilter Titel"; a contagem dá 8 títulos ao Ba e 4 ao Labasa, "ein geteilter Titel (1997)") e fr ("titre partagé"; infobox:
+  Ba FC 9 títulos, contando 1997). https://www.rsssf.org/tablesf/fiji97.html ;
+  https://de.wikipedia.org/wiki/Fidschianischer_Fu%C3%9Fballpokal ; https://fr.wikipedia.org/wiki/Coupe_des_Fidji_de_football
+- **Recomendação:** A. É a D-07 (Paulista 1973: dois campeões) e o plano de coleta, e todas as fontes contam o título para os
+  dois clubes. Se escolher A, vale pensar em levar a mesma regra à Chatham Cup 1952, à Samoa Americana 2000 e a Tonga 1971/72
+  (hoje "sem campeão"), para a Oceania ficar com um critério só; se escolher B, a fij-copa volta a "sem campeão" e a Samoa 1981
+  fica como exceção.
+- **Ids:** FIJC-003 (registro; nao-e-erro pela D-07).
+
+#### D-167 (ASA1-D1) Samoa Americana 2000: título dividido entra com dois campeões (D-07) ou fica sem campeão?
+- **Hoje:** a edição 2000 está sem campeão, sem vice e sem classificação, com o único jogo conhecido e a observação "título
+  dividido entre PanSa e Wild Wild West" (escopo de 15/12, "como a D-31").
+- **Opções:**
+  - A) campeão PanSa e co_campeao Wild Wild West, sem vice (D-07, como a sam-1 de 1981 e a fij-copa de 1997, da mesma
+    coleta). O PanSa passa a 4 títulos;
+  - B) manter sem campeão.
+- **Prova:** RSSSF https://www.rsssf.org/tablesa/amsamoachamp.html ("shared"); Wikipédia de
+  https://de.wikipedia.org/wiki/FFAS_Senior_League ("PanSa East FC und Wild Wild West (geteilt)"); Wikipédia en, artigo
+  "2000 ASFA Soccer League". A RSSSF não põe o Wild Wild West entre os 8 participantes que lista.
+- **Recomendação:** A. A D-07 já decidiu como gravar títulos divididos, e as outras ligas da Oceania fazem assim. A dúvida
+  sobre o Wild Wild West fica na observação.
+- **Ids:** ASA1-005 (e TGA1-D1, o mesmo caso em Tonga).
+
+#### D-168 (TGA1-D1) Tonga 1971/72: título dividido entre três entra com co-campeões (D-07) ou fica sem campeão?
+- **Hoje:** 1971/72 está sem campeão, sem jogos, com a observação "título dividido entre Kolofo'ou, Veitongo e Ngele'ia"
+  (escopo de 15/12, "como a D-31").
+- **Opções:**
+  - A) campeão Kolofo'ou e co_campeao Veitongo e Ngele'ia, sem vice (D-07; a coluna aceita mais de um nome, como a bra-ce-1
+    de 1992 e a bra-rs-1 de 1918). Com isso Ngele'ia passa a 9, Veitongo a 9 e Kolofo'ou a 5, como na contagem da RSSSF;
+  - B) manter sem campeão.
+- **Prova:** RSSSF https://www.rsssf.org/tablest/tongachamp.html ("Kolofo'ou, Veitongo A and Ngele'ia (shared)"; "9
+  Ngele'ia [one title shared]"); Wikipédia de https://de.wikipedia.org/wiki/Tonga_Major_League ("(geteilt)").
+- **Recomendação:** A, pelo mesmo motivo da ASA1-D1.
+- **Ids:** TGA1-001.
+
+#### D-169 (COKC-D1) Copa das Ilhas Cook de 1984: a final é o mesmo jogo da final da Round Cup (cok-1)?
+- **Hoje:** a cok-copa 1984 tem o jogo Titikaveka 6-1 Puaikura (final). A cok-1 1984, já no banco e no site, tem o mesmo
+  jogo como final do mata-mata da Round Cup. O jogo aparece duas vezes, uma em cada competição.
+- **Opções:** A) a cok-copa 1984 fica só com o campeão (Titikaveka), sem o jogo e sem vice, com a nota "a RSSSF dá a
+  mesma final 6-1 da Round Cup; pode ser o mesmo jogo"; B) como está (o jogo nas duas competições, com o vice Puaikura na
+  copa).
+- **Prova:** https://www.rsssf.org/tablesc/cook84.html: "Round Cup (championship) ... Semifinals ... Final: Titikaveka 6-1
+  Arorangi" e logo abaixo "Cup Final 1984: Titikaveka 6-1 Arorangi" (mesmo par e mesmo placar, os dois sem data). O
+  recado de fim de coleta da cok-copa (docs/coleta/pedidos-oceania.md, item 7) diz que a "Cup" de 1984 pode ter sido o
+  playoff dos 4 primeiros da liga. Não há 2ª fonte para 1984.
+- **Recomendação:** A. Os dois registros são idênticos. Contar o jogo duas vezes infla os confrontos e as goleadas do
+  clube. O título da copa fica, porque a lista de campeões da RSSSF o reconhece.
+- **Ids:** COKC-003.
+
+#### D-170 (TGAC-D1) Challenge Cup de Tonga 2020: quem passou nas oitavas, o Lotoha'apai ou o Nukuhetulu?
+- **Hoje:** o jogo das oitavas (28/11/2020) está como Lotoha'apai United x Nukuhetulu, empate sem placar conhecido e
+  pênaltis 5-4 para o Lotoha'apai. Mas o Nukuhetulu joga as quartas (Navutoka 1-0 Nukuhetulu), e a classificação o põe em
+  8º ("alcançou: quartas"), com o Lotoha'apai em 9º ("alcançou: oitavas"). O próprio pacote se contradiz.
+- **Opções:** A) inverter os pênaltis (4-5, vitória do Nukuhetulu), com a nota "a RSSSF escreve 5-4 para o Lotoha'apai,
+  mas o Nukuhetulu jogou as quartas e a disputa de 5º a 8º"; B) como está (o jogo como a RSSSF), com a contradição
+  explicada na observação do jogo.
+- **Prova:** https://www.rsssf.org/tablest/tonga2020.html. Nos "1/8 Finals", "Lotoha'apai drw Nukuhetulu [5-4 pen]". Nas
+  "Quarterfinals", "Navutoka 1-0 Nukuhetulu". Nas "Lower Semifinals (5th-8th Place)", "Ha'amoko 1-2 Nukuhetulu". Na "Fifth
+  Place Match", "Folaha - Nukuhetulu". A fonte da RSSSF é a página da federação no Facebook. Não há 2ª fonte.
+- **Recomendação:** A. Três linhas da página põem o Nukuhetulu adiante e só uma, a do placar dos pênaltis, o tira.
+  Com A, o jogo fica coerente com a classificação que a coleta já montou.
+- **Ids:** TGAC-001.
+
+#### D-171 (NCL2-D1) O "AS Wet" da PH Sud (2002/03-2010) e o "AS Wetr" (Super Ligue 2013-2023, PH Sud 2026) são um clube só, da Grande Terre?
+- **Hoje:** são dois clubes, na ncl-2, na ncl-1 e na ncl-copa. O "AS Wet" fica na região Sud. O "AS Wetr" fica em Lifou (Îles
+  Loyauté), e a ncl-copa põe nele também o "ES Wetr" de 2009 (liga de Lifou).
+- **Opções:**
+  - A) Um clube só, "AS Wetr", da Grande Terre (região Sud), com "AS Wet" como nome de fonte. O "ES Wetr"/"Entente Wetr" da liga de
+    Lifou fica à parte.
+  - B) Como hoje: dois clubes, com o AS Wetr em Lifou.
+  - C) Dois clubes, mas com o AS Wetr na Grande Terre (corrige só a região).
+- **Prova:**
+  - https://www.rsssf.org/tablesn/newcal08.html: "AS Wet [aka AS Wetr]" na PH Sud de 2007/08. No mesmo ano, o "ES Wetr" joga a liga de
+    Lifou.
+  - https://www.rsssf.org/tablesn/newcal2010.html e newcal2009.html: o "AS Wetr" joga a PH Sud, e o "AS Wetr 2" joga uma divisão de
+    Nouméa em 2009.
+  - https://www.rsssf.org/tablesn/newcal2013.html: só o SC Ne Drehu e o AS Qanono têm a marca "[Lifou]". O Qanono, 8º, cai como "the
+    worst club from Lifou", e o AS Wetr, 9º, fica.
+  - https://www.rsssf.org/tablesn/newcal2016.html: "the two clubs des Iles (i.e. not from Grande Terre, viz. SC Ne Drehu and Horizon
+    Patho)". O AS Wetr terminou em 7º.
+  - https://www.rsssf.org/tablesn/newcal2026.html: o AS Wetr joga a PH Sud.
+  - O AS Wet aparece até 2012 (copa) e o AS Wetr a partir de 2013, sem os dois no mesmo ano.
+- **Recomendação:** A. O "aka" da RSSSF liga os dois nomes. As notas de 2013 e de 2016 mostram que o AS Wetr da Super Ligue não é de
+  Lifou. O nome "AS Wet" some em 2012, e o "AS Wetr" da Grande Terre segue a partir de 2013. É troca de nome, não fusão (D-29).
+- **Ids:** NCL2-001.
+
+#### D-172 (NCL2-D2) O "FC Thuahaïck" (PH Sud 2008/09-2010) é o "SC Thuahaïck" da copa (2004-2005)?
+- **Hoje:** são dois clubes.
+- **Opções:**
+  - A) Separados, como hoje (regra do Pas Hamedan), com a dúvida na observação.
+  - B) Um clube só, "FC Thuahaïck", com "SC Thuahaïck" como nome de época.
+- **Prova:** há um só Thuahaïck por temporada, e a grafia muda de SC para FC entre 2005 e 2006, sem nenhuma frase que diga que é o
+  mesmo clube:
+  - "SC Thuahaick": https://www.rsssf.org/tablesn/newcal04.html;
+  - "Thuahaick SC (D2)": https://www.rsssf.org/tablesn/newcal05.html;
+  - "Thuahaïck (D1)" e "Thuahaick FC (D1)", na mesma página: https://www.rsssf.org/tablesn/newcal06.html;
+  - "FC Thuahaick": https://www.rsssf.org/tablesn/newcal08.html;
+  - "FC Thuahaïck (PH)": https://www.rsssf.org/tablesn/newcal09.html.
+  O caso Wet/Wetr (NCL2-D1) mostra que a mesma tribo pode ter dois clubes, um em Lifou e outro em Nouméa.
+- **Recomendação:** A. A sequência sugere a troca de nome, mas não prova.
+- **Ids:** NCL2-005.
+
+#### D-173 (NCL2-D3) O "ES Nengone" da PH Maré de 2026 é o "CS Nengone" da copa?
+- **Hoje:** a coleta juntou os dois no "CS Nengone".
+- **Opções:**
+  - A) "ES Nengone" é um clube à parte, de Maré.
+  - B) Um clube só, como hoje.
+- **Prova:**
+  - https://www.rsssf.org/tablesn/newcal2026.html: a mesma página escreve "CS Nengone" na copa (Trio Sport 3-2 CS Nengone, 17/05) e
+    "ES Nengone" na tabela e nos jogos da PH Maré.
+  - "ES" costuma ser "Entente Sportive". Há também a "Entente Sportive de Maré" (newcal2009, 3º nível de Nouméa), que a ncl-copa liga à
+    ES Maréenne.
+- **Recomendação:** A. A junção não tem prova, e a regra do Pas Hamedan diz que, sem prova, os clubes ficam separados. É só uma
+  temporada (8 jogos).
+- **Ids:** NCL2-004.
+
+#### D-174 (VAN2-D1) 2012/13: o Seveners United conta como rebaixado?
+- **Hoje:** o Seveners United, 7º de 2012/13, não tem a marca de rebaixado. Ele sai da liga em 2013/14, e o Yatel entra
+  no lugar dele. O 8º, o Ifira Black Bird, fica na liga.
+- **Opções:**
+  - A) marcar "rebaixado", com a observação "jogou a 2ª divisão de Port Vila em 2013/14 (RSSSF vanuatu2014); a página de
+    2012/13 não diz como caiu";
+  - B) deixar sem a marca e pôr só a observação.
+- **Prova:**
+  - https://www.rsssf.org/tablesv/vanuatu2013.html: a tabela final de 2012/13 (linhas 22-32 do texto) não escreve
+    "Relegated" nem traz nota;
+  - https://www.rsssf.org/tablesv/vanuatu2014.html: o Seveners United está na "PVFA Lik - Fes Divisen 2013/14" (a 2ª de
+    Port Vila) e lidera a tabela de 09/03 com 29 pontos em 13 jogos (linhas 333-441). A Premia Divisen 2013/14 não tem o
+    Seveners e tem o Yatel.
+- **Recomendação:** A. A prova é que ele jogou a divisão de baixo, e não só que sumiu da liga. Por isso não é o caso da
+  D-140, em que a ausência sozinha não bastava. É o caso da D-113: jogou a 2ª no ano seguinte por causa da posição.
+  Por que ele caiu e o 8º não, a página não diz. Talvez tenha sido numa repescagem com a 2ª divisão, como em 2009/10 e
+  2017/18. A observação deixa isso claro.
+- **Ids:** VAN2-001.
+
+#### D-175 (KIR1-D1) Kiribati 2025: os times de clubes ficam à parte das seleções das ilhas?
+- **Hoje:** em 2025 o Te Runga foi jogado por clubes com nome de patrocinador. O campeão DJ Joren Trading e o vice SB
+  Rainbow são clubes novos (escopo de 22/12). Mas, por decisão do agente de coleta e não sua, o "TUC" / "Teinainano Urban
+  Council FC [Goodlife II]" foi juntado ao Tarawa Urban Council das edições de seleções (1996-2023), e o "Marakei FC" e o
+  "Nonouti FC" às seleções das ilhas. O "Keangini Makin" ficou à parte do Makin.
+- **Opções:**
+  - A) em 2025 todos os times são clubes à parte: "Teinainano Urban Council FC", "Marakei FC" e "Nonouti FC" viram clubes
+    novos, como o Keangini Makin;
+  - B) manter como está;
+  - C) seguir a RSSSF também na identidade: DJ Joren Trading = Tarawa Urban Council e SB Rainbow = Betio Town Council (o
+    título de 2025 iria para o TUC; reabre o escopo de 22/12).
+- **Prova:** RSSSF https://www.rsssf.org/tablesk/kiri2025.html: "NB: both finalists from Tarawa atoll; DJ Joren Trading
+  = Tarawa Urban Council = TUC; SB Rainbow = Betio Town Council = BTC"; na tabela do Pool D, o "Teinainano Urban Council FC"
+  tem o patrocinador "Goodlife II", e o DJ Joren é "formerly Lyke It", um clube de Tarawa. Com a B, o TUC de 2025 e o campeão
+  de 2025, que a RSSSF chama de TUC, são dois times diferentes e só um deles herda o TUC histórico.
+- **Recomendação:** A. É coerente com a escolha do DJ Joren como clube e não mistura um time de patrocinador com a seleção
+  do conselho. Não há 2ª fonte para 2025.
+- **Ids:** KIR1-006 (ver KIR1-011).
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

@@ -95,11 +95,11 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (16/12/2026)
+## 4. Números do `achados.csv` (23/12/2026)
 
-- 2113 achados: 763 abertos (74 altos, 332 médios, 357 baixos), 1125 corrigidos, 225 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 93, Brasil 70, CONCACAF 133, África 186, Europa 48,
-  América do Sul 119, Oceania 5, Ásia 109.
+- 2299 achados: 878 abertos (80 altos, 372 médios, 426 baixos), 1129 corrigidos, 292 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 97, Brasil 70, CONCACAF 133, África 186, Europa 48,
+  América do Sul 119, Oceania 116, Ásia 109.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -143,7 +143,8 @@ Números de 03/12 (4ª rodada):
    `python -I revisao/RC6/consolidar.py <SCRATCH> <dd/mm> <grupos>`). Oceania e Brasil já commitaram parte dos consertos:
    reconferir quando pedirem. 1ª revisão feita (16/12): lby-1, tha-1, swe-1, mas-1, guy-1, cgo-1, zam-1, cub-1, gui-1, pur-1, aus-1, ven-2, bol-2,
    lca-1, uzb-1, atg-1, bot-1, vin-1, uru-3, mtn-1, sen-1, arg-3, chn-1. Sem revisão (não pedidas): chi-2, per-2, rou-1,
-   bra-rn-1. Decisões até D-157, todas respondidas.
+   bra-rn-1. Oceania completa revisada em 23/12 (22 competições novas e as 9 antigas; seção 12 do relatório;
+   roteiro em revisao/RC6/brutos/brief-oce-23-12.md). Decisões até D-175, todas respondidas.
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

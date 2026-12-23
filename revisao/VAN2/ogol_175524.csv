@@ -1,0 +1,91 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+9396198,2021-09-30,,Mauriki FC,Yatel FC,98049,27827,1,0,1-0,R1,1,https://www.ogol.com.br/jogo/2021-09-30-mauriki-fc-yatel-fc/9396198
+9396199,2021-10-01,,ABM Galaxy,Erakor Golden Star,238870,27823,2,2,2-2,R1,1,https://www.ogol.com.br/jogo/2021-10-01-abm-galaxy-erakor-golden-star/9396199
+9396203,2021-10-05,,Tupuji Imere,Mauriki FC,27825,98049,1,1,1-1,R2,2,https://www.ogol.com.br/jogo/2021-10-05-tupuji-imere-mauriki-fc/9396203
+9396204,2021-10-05,,Erakor Golden Star,Shepherds United,27823,115812,1,1,1-1,R2,2,https://www.ogol.com.br/jogo/2021-10-05-erakor-golden-star-shepherds-united/9396204
+9396205,2021-10-05,,North Efate United,Mauwia FC,98046,98056,2,2,2-2,R2,2,https://www.ogol.com.br/jogo/2021-10-05-north-efate-united-mauwia-fc/9396205
+9396208,2021-10-08,,Mauriki FC,Shepherds United,98049,115812,2,1,2-1,R3,3,https://www.ogol.com.br/jogo/2021-10-08-mauriki-fc-shepherds-united/9396208
+9396209,2021-10-09,,Yatel FC,Erakor Golden Star,27827,27823,3,1,3-1,R3,3,https://www.ogol.com.br/jogo/2021-10-09-yatel-fc-erakor-golden-star/9396209
+9396210,2021-10-09,,Ifira Black Bird FC,North Efate United,27824,98046,2,2,2-2,R3,3,https://www.ogol.com.br/jogo/2021-10-09-ifira-black-bird-fc-north-efate-united/9396210
+9396211,2021-10-09,,ABM Galaxy,Tupuji Imere,238870,27825,1,1,1-1,R3,3,https://www.ogol.com.br/jogo/2021-10-09-abm-galaxy-tupuji-imere/9396211
+9396213,2021-10-15,,Ifira Black Bird FC,ABM Galaxy,27824,238870,1,0,1-0,R4,4,https://www.ogol.com.br/jogo/2021-10-15-ifira-black-bird-fc-abm-galaxy/9396213
+9396214,2021-10-16,,Tupuji Imere,Shepherds United,27825,115812,1,0,1-0,R4,4,https://www.ogol.com.br/jogo/2021-10-16-tupuji-imere-shepherds-united/9396214
+9396215,2021-10-16,,Erakor Golden Star,Mauwia FC,27823,98056,5,1,5-1,R4,4,https://www.ogol.com.br/jogo/2021-10-16-erakor-golden-star-mauwia-fc/9396215
+9396216,2021-10-16,,Tafea FC,Yatel FC,17491,27827,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2021-10-16-tafea-fc-yatel-fc/9396216
+9396217,2021-10-16,,North Efate United,Mauriki FC,98046,98049,1,0,1-0,R4,4,https://www.ogol.com.br/jogo/2021-10-16-north-efate-united-mauriki-fc/9396217
+9396200,2021-10-20,,North Efate United,Tafea FC,98046,17491,3,1,3-1,R1,1,https://www.ogol.com.br/jogo/2021-10-20-north-efate-united-tafea-fc/9396200
+9396218,2021-10-22,,Ifira Black Bird FC,Yatel FC,27824,27827,1,2,1-2,R5,5,https://www.ogol.com.br/jogo/2021-10-22-ifira-black-bird-fc-yatel-fc/9396218
+9396219,2021-10-23,,ABM Galaxy,Mauwia FC,238870,98056,8,2,8-2,R5,5,https://www.ogol.com.br/jogo/2021-10-23-abm-galaxy-mauwia-fc/9396219
+9396220,2021-10-23,,Mauriki FC,Tafea FC,98049,17491,3,0,3-0,R5,5,https://www.ogol.com.br/jogo/2021-10-23-mauriki-fc-tafea-fc/9396220
+9396221,2021-10-23,,Tupuji Imere,Erakor Golden Star,27825,27823,2,2,2-2,R5,5,https://www.ogol.com.br/jogo/2021-10-23-tupuji-imere-erakor-golden-star/9396221
+9396222,2021-10-23,,North Efate United,Shepherds United,98046,115812,3,0,3-0,R5,5,https://www.ogol.com.br/jogo/2021-10-23-north-efate-united-shepherds-united/9396222
+9396201,2021-10-27,,Mauwia FC,Shepherds United,98056,115812,1,0,1-0,R1,1,https://www.ogol.com.br/jogo/2021-10-27-mauwia-fc-shepherds-united/9396201
+9396223,2021-10-30,,Erakor Golden Star,Tafea FC,27823,17491,1,2,1-2,R6,6,https://www.ogol.com.br/jogo/2021-10-30-erakor-golden-star-tafea-fc/9396223
+9396224,2021-10-30,,Tupuji Imere,North Efate United,27825,98046,2,0,2-0,R6,6,https://www.ogol.com.br/jogo/2021-10-30-tupuji-imere-north-efate-united/9396224
+9396225,2021-10-30,,Shepherds United,ABM Galaxy,115812,238870,1,4,1-4,R6,6,https://www.ogol.com.br/jogo/2021-10-30-shepherds-united-abm-galaxy/9396225
+9396226,2021-10-30,,Ifira Black Bird FC,Mauriki FC,27824,98049,5,0,5-0,R6,6,https://www.ogol.com.br/jogo/2021-10-30-ifira-black-bird-fc-mauriki-fc/9396226
+9396227,2021-10-30,,Yatel FC,Mauwia FC,27827,98056,1,1,1-1,R6,6,https://www.ogol.com.br/jogo/2021-10-30-yatel-fc-mauwia-fc/9396227
+9396202,2021-11-03,,Ifira Black Bird FC,Tupuji Imere,27824,27825,1,1,1-1,R1,1,https://www.ogol.com.br/jogo/2021-11-03-ifira-black-bird-fc-tupuji-imere/9396202
+9396206,2021-11-03,,Yatel FC,ABM Galaxy,27827,238870,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2021-11-03-yatel-fc-abm-galaxy/9396206
+9396212,2021-11-03,,Mauwia FC,Tafea FC,98056,17491,0,1,0-1,R3,3,https://www.ogol.com.br/jogo/2021-11-03-mauwia-fc-tafea-fc/9396212
+9396228,2021-11-06,,Tupuji Imere,Mauwia FC,27825,98056,2,1,2-1,R7,7,https://www.ogol.com.br/jogo/2021-11-06-tupuji-imere-mauwia-fc/9396228
+9396229,2021-11-06,,Yatel FC,North Efate United,27827,98046,2,4,2-4,R7,7,https://www.ogol.com.br/jogo/2021-11-06-yatel-fc-north-efate-united/9396229
+9396230,2021-11-06,,Erakor Golden Star,Mauriki FC,27823,98049,1,4,1-4,R7,7,https://www.ogol.com.br/jogo/2021-11-06-erakor-golden-star-mauriki-fc/9396230
+9396231,2021-11-06,,ABM Galaxy,Tafea FC,238870,17491,2,1,2-1,R7,7,https://www.ogol.com.br/jogo/2021-11-06-abm-galaxy-tafea-fc/9396231
+9396232,2021-11-06,,Ifira Black Bird FC,Shepherds United,27824,115812,3,0,3-0,R7,7,https://www.ogol.com.br/jogo/2021-11-06-ifira-black-bird-fc-shepherds-united/9396232
+9396207,2021-11-10,,Tafea FC,Ifira Black Bird FC,17491,27824,0,1,0-1,R2,2,https://www.ogol.com.br/jogo/2021-11-10-tafea-fc-ifira-black-bird-fc/9396207
+9396233,2021-11-13,,North Efate United,ABM Galaxy,98046,238870,0,5,0-5,R8,8,https://www.ogol.com.br/jogo/2021-11-13-north-efate-united-abm-galaxy/9396233
+9396234,2021-11-13,,Tafea FC,Shepherds United,17491,115812,2,0,2-0,R8,8,https://www.ogol.com.br/jogo/2021-11-13-tafea-fc-shepherds-united/9396234
+9396235,2021-11-13,,Yatel FC,Tupuji Imere,27827,27825,0,0,0-0,R8,8,https://www.ogol.com.br/jogo/2021-11-13-yatel-fc-tupuji-imere/9396235
+9396236,2021-11-13,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,2,1,2-1,R8,8,https://www.ogol.com.br/jogo/2021-11-13-ifira-black-bird-fc-erakor-golden-star/9396236
+9396237,2021-11-16,,Mauwia FC,Mauriki FC,98056,98049,2,3,2-3,R8,8,https://www.ogol.com.br/jogo/2021-11-16-mauwia-fc-mauriki-fc/9396237
+9396238,2021-11-20,,Tafea FC,Tupuji Imere,17491,27825,1,0,1-0,R9,9,https://www.ogol.com.br/jogo/2021-11-20-tafea-fc-tupuji-imere/9396238
+9396239,2021-11-20,,North Efate United,Erakor Golden Star,98046,27823,2,1,2-1,R9,9,https://www.ogol.com.br/jogo/2021-11-20-north-efate-united-erakor-golden-star/9396239
+9396240,2021-11-20,,ABM Galaxy,Mauriki FC,238870,98049,1,1,1-1,R9,9,https://www.ogol.com.br/jogo/2021-11-20-abm-galaxy-mauriki-fc/9396240
+9396241,2021-11-20,,Ifira Black Bird FC,Mauwia FC,27824,98056,7,1,7-1,R9,9,https://www.ogol.com.br/jogo/2021-11-20-ifira-black-bird-fc-mauwia-fc/9396241
+9396242,2021-11-20,,Yatel FC,Shepherds United,27827,115812,0,0,0-0,R9,9,https://www.ogol.com.br/jogo/2021-11-20-yatel-fc-shepherds-united/9396242
+9396243,2022-05-26,,Tupuji Imere,Ifira Black Bird FC,27825,27824,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2022-05-26-tupuji-imere-ifira-black-bird-fc/9396243
+9396244,2022-05-26,,Yatel FC,Mauriki FC,27827,98049,2,3,2-3,R10,10,https://www.ogol.com.br/jogo/2022-05-26-yatel-fc-mauriki-fc/9396244
+9396245,2022-05-28,,Shepherds United,Mauwia FC,115812,98056,2,1,2-1,R10,10,https://www.ogol.com.br/jogo/2022-05-28-shepherds-united-mauwia-fc/9396245
+9396246,2022-05-28,,Erakor Golden Star,ABM Galaxy,27823,238870,1,2,1-2,R10,10,https://www.ogol.com.br/jogo/2022-05-28-erakor-golden-star-abm-galaxy/9396246
+9396247,2022-05-28,,Tafea FC,North Efate United,17491,98046,1,0,1-0,R10,10,https://www.ogol.com.br/jogo/2022-05-28-tafea-fc-north-efate-united/9396247
+9396248,2022-06-02,,Mauriki FC,Tupuji Imere,98049,27825,1,0,1-0,R11,11,https://www.ogol.com.br/jogo/2022-06-02-mauriki-fc-tupuji-imere/9396248
+9396249,2022-06-03,,Mauwia FC,North Efate United,98056,98046,1,3,1-3,R11,11,https://www.ogol.com.br/jogo/2022-06-03-mauwia-fc-north-efate-united/9396249
+9396250,2022-06-04,,Ifira Black Bird FC,Tafea FC,27824,17491,4,1,4-1,R11,11,https://www.ogol.com.br/jogo/2022-06-04-ifira-black-bird-fc-tafea-fc/9396250
+9396251,2022-06-04,,Shepherds United,Erakor Golden Star,115812,27823,3,0,3-0,R11,11,https://www.ogol.com.br/jogo/2022-06-04-shepherds-united-erakor-golden-star/9396251
+9396252,2022-06-04,,ABM Galaxy,Yatel FC,238870,27827,0,2,0-2,R11,11,https://www.ogol.com.br/jogo/2022-06-04-abm-galaxy-yatel-fc/9396252
+9396253,2022-06-11,,Erakor Golden Star,Yatel FC,27823,27827,1,1,1-1,R12,12,https://www.ogol.com.br/jogo/2022-06-11-erakor-golden-star-yatel-fc/9396253
+9396254,2022-06-11,,Shepherds United,Mauriki FC,115812,98049,0,2,0-2,R12,12,https://www.ogol.com.br/jogo/2022-06-11-shepherds-united-mauriki-fc/9396254
+9396255,2022-06-11,,Tafea FC,Mauwia FC,17491,98056,0,0,0-0,R12,12,https://www.ogol.com.br/jogo/2022-06-11-tafea-fc-mauwia-fc/9396255
+9396256,2022-06-11,,Tupuji Imere,ABM Galaxy,27825,238870,0,5,0-5,R12,12,https://www.ogol.com.br/jogo/2022-06-11-tupuji-imere-abm-galaxy/9396256
+9396257,2022-06-11,,North Efate United,Ifira Black Bird FC,98046,27824,1,2,1-2,R12,12,https://www.ogol.com.br/jogo/2022-06-11-north-efate-united-ifira-black-bird-fc/9396257
+9396258,2022-06-18,,Erakor Golden Star,Tupuji Imere,27823,27825,2,2,2-2,R13,13,https://www.ogol.com.br/jogo/2022-06-18-erakor-golden-star-tupuji-imere/9396258
+9396259,2022-06-18,,Tafea FC,Mauriki FC,17491,98049,1,2,1-2,R13,13,https://www.ogol.com.br/jogo/2022-06-18-tafea-fc-mauriki-fc/9396259
+9396260,2022-06-18,,Yatel FC,Ifira Black Bird FC,27827,27824,0,2,0-2,R13,13,https://www.ogol.com.br/jogo/2022-06-18-yatel-fc-ifira-black-bird-fc/9396260
+9396261,2022-06-18,,Shepherds United,North Efate United,115812,98046,1,4,1-4,R13,13,https://www.ogol.com.br/jogo/2022-06-18-shepherds-united-north-efate-united/9396261
+9396262,2022-06-22,,Mauwia FC,ABM Galaxy,98056,238870,1,9,1-9,R13,13,https://www.ogol.com.br/jogo/2022-06-22-mauwia-fc-abm-galaxy/9396262
+9396263,2022-06-24,,Tafea FC,Erakor Golden Star,17491,27823,1,2,1-2,R14,14,https://www.ogol.com.br/jogo/2022-06-24-tafea-fc-erakor-golden-star/9396263
+9396264,2022-06-25,,North Efate United,Tupuji Imere,98046,27825,2,3,2-3,R14,14,https://www.ogol.com.br/jogo/2022-06-25-north-efate-united-tupuji-imere/9396264
+9396265,2022-06-25,,Mauwia FC,Yatel FC,98056,27827,1,5,1-5,R14,14,https://www.ogol.com.br/jogo/2022-06-25-mauwia-fc-yatel-fc/9396265
+9396266,2022-06-25,,Mauriki FC,Ifira Black Bird FC,98049,27824,2,3,2-3,R14,14,https://www.ogol.com.br/jogo/2022-06-25-mauriki-fc-ifira-black-bird-fc/9396266
+9396267,2022-06-29,,ABM Galaxy,Shepherds United,238870,115812,1,0,1-0,R14,14,https://www.ogol.com.br/jogo/2022-06-29-abm-galaxy-shepherds-united/9396267
+9396268,2022-06-30,,Mauriki FC,Erakor Golden Star,98049,27823,0,1,0-1,R15,15,https://www.ogol.com.br/jogo/2022-06-30-mauriki-fc-erakor-golden-star/9396268
+9396269,2022-07-01,,Mauwia FC,Tupuji Imere,98056,27825,1,3,1-3,R15,15,https://www.ogol.com.br/jogo/2022-07-01-mauwia-fc-tupuji-imere/9396269
+9396270,2022-07-02,,Shepherds United,Ifira Black Bird FC,115812,27824,1,8,1-8,R15,15,https://www.ogol.com.br/jogo/2022-07-02-shepherds-united-ifira-black-bird-fc/9396270
+9396271,2022-07-02,,Tafea FC,ABM Galaxy,17491,238870,2,3,2-3,R15,15,https://www.ogol.com.br/jogo/2022-07-02-tafea-fc-abm-galaxy/9396271
+9396272,2022-07-02,,North Efate United,Yatel FC,98046,27827,4,0,4-0,R15,15,https://www.ogol.com.br/jogo/2022-07-02-north-efate-united-yatel-fc/9396272
+9396273,2022-07-07,,ABM Galaxy,North Efate United,238870,98046,2,1,2-1,R16,16,https://www.ogol.com.br/jogo/2022-07-07-abm-galaxy-north-efate-united/9396273
+9396274,2022-07-08,,Mauriki FC,Mauwia FC,98049,98056,3,1,3-1,R16,16,https://www.ogol.com.br/jogo/2022-07-08-mauriki-fc-mauwia-fc/9396274
+9396275,2022-07-09,,Tupuji Imere,Yatel FC,27825,27827,1,3,1-3,R16,16,https://www.ogol.com.br/jogo/2022-07-09-tupuji-imere-yatel-fc/9396275
+9396276,2022-07-09,,Shepherds United,Tafea FC,115812,17491,0,5,0-5,R16,16,https://www.ogol.com.br/jogo/2022-07-09-shepherds-united-tafea-fc/9396276
+9396277,2022-07-09,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,1,1-1,R16,16,https://www.ogol.com.br/jogo/2022-07-09-erakor-golden-star-ifira-black-bird-fc/9396277
+9396278,2022-07-16,,Mauriki FC,ABM Galaxy,98049,238870,1,0,1-0,R17,17,https://www.ogol.com.br/jogo/2022-07-16-mauriki-fc-abm-galaxy/9396278
+9396279,2022-07-16,,Erakor Golden Star,North Efate United,27823,98046,1,3,1-3,R17,17,https://www.ogol.com.br/jogo/2022-07-16-erakor-golden-star-north-efate-united/9396279
+9396280,2022-07-16,,Tupuji Imere,Tafea FC,27825,17491,2,2,2-2,R17,17,https://www.ogol.com.br/jogo/2022-07-16-tupuji-imere-tafea-fc/9396280
+9396281,2022-07-20,,Shepherds United,Yatel FC,115812,27827,1,2,1-2,R17,17,https://www.ogol.com.br/jogo/2022-07-20-shepherds-united-yatel-fc/9396281
+9396282,2022-07-20,,Mauwia FC,Ifira Black Bird FC,98056,27824,0,5,0-5,R17,17,https://www.ogol.com.br/jogo/2022-07-20-mauwia-fc-ifira-black-bird-fc/9396282
+9396283,2022-07-23,,Shepherds United,Tupuji Imere,115812,27825,5,2,5-2,R18,18,https://www.ogol.com.br/jogo/2022-07-23-shepherds-united-tupuji-imere/9396283
+9396284,2022-07-23,,Yatel FC,Tafea FC,27827,17491,1,0,1-0,R18,18,https://www.ogol.com.br/jogo/2022-07-23-yatel-fc-tafea-fc/9396284
+9396285,2022-07-23,,Mauriki FC,North Efate United,98049,98046,2,2,2-2,R18,18,https://www.ogol.com.br/jogo/2022-07-23-mauriki-fc-north-efate-united/9396285
+9396286,2022-07-23,,ABM Galaxy,Ifira Black Bird FC,238870,27824,1,1,1-1,R18,18,https://www.ogol.com.br/jogo/2022-07-23-abm-galaxy-ifira-black-bird-fc/9396286
+9396287,2022-07-23,,Mauwia FC,Erakor Golden Star,98056,27823,1,1,1-1,R18,18,https://www.ogol.com.br/jogo/2022-07-23-mauwia-fc-erakor-golden-star/9396287

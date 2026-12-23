@@ -1,0 +1,61 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+5828162,2017-01-27,,Ifira Black Bird FC,Tupuji Imere,27824,27825,4,1,4-1,R1,1,https://www.ogol.com.br/jogo/2017-01-27-ifira-black-bird-fc-tupuji-imere/5828162
+5828163,2017-01-27,,Tafea FC,Mauwia FC,17491,98056,0,0,0-0,R1,1,https://www.ogol.com.br/jogo/2017-01-27-tafea-fc-mauwia-fc/5828163
+5828164,2017-01-27,,Sia Raga FC,Mauriki FC,98035,98049,3,2,3-2,R1,1,https://www.ogol.com.br/jogo/2017-01-27-sia-raga-fc-mauriki-fc/5828164
+5828165,2017-01-31,,Erakor Golden Star,Amicale,27823,27206,7,0,7-0,R1,1,https://www.ogol.com.br/jogo/2017-01-31-erakor-golden-star-amicale/5828165
+5828166,2017-02-02,,Tupuji Imere,Mauriki FC,27825,98049,2,1,2-1,R2,2,https://www.ogol.com.br/jogo/2017-02-02-tupuji-imere-mauriki-fc/5828166
+5828167,2017-02-03,,Amicale,Mauwia FC,27206,98056,3,2,3-2,R2,2,https://www.ogol.com.br/jogo/2017-02-03-amicale-mauwia-fc/5828167
+5828168,2017-02-03,,Erakor Golden Star,Sia Raga FC,27823,98035,2,1,2-1,R2,2,https://www.ogol.com.br/jogo/2017-02-03-erakor-golden-star-sia-raga-fc/5828168
+5828169,2017-02-03,,Ifira Black Bird FC,Tafea FC,27824,17491,3,1,3-1,R2,2,https://www.ogol.com.br/jogo/2017-02-03-ifira-black-bird-fc-tafea-fc/5828169
+5828170,2017-02-23,,Mauriki FC,Erakor Golden Star,98049,27823,0,3,0-3,R3,3,https://www.ogol.com.br/jogo/2017-02-23-mauriki-fc-erakor-golden-star/5828170
+5828171,2017-02-24,,Sia Raga FC,Ifira Black Bird FC,98035,27824,0,2,0-2,R3,3,https://www.ogol.com.br/jogo/2017-02-24-sia-raga-fc-ifira-black-bird-fc/5828171
+5828172,2017-02-24,,Mauwia FC,Tupuji Imere,98056,27825,0,3,0-3,R3,3,https://www.ogol.com.br/jogo/2017-02-24-mauwia-fc-tupuji-imere/5828172
+5828173,2017-02-24,,Tafea FC,Amicale,17491,27206,1,2,1-2,R3,3,https://www.ogol.com.br/jogo/2017-02-24-tafea-fc-amicale/5828173
+5828174,2017-03-03,,Mauriki FC,Amicale,98049,27206,1,3,1-3,R4,4,https://www.ogol.com.br/jogo/2017-03-03-mauriki-fc-amicale/5828174
+5828175,2017-03-03,,Mauwia FC,Sia Raga FC,98056,98035,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2017-03-03-mauwia-fc-sia-raga-fc/5828175
+5828176,2017-03-04,,Tupuji Imere,Tafea FC,27825,17491,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2017-03-04-tupuji-imere-tafea-fc/5828176
+5828177,2017-03-10,,Amicale,Ifira Black Bird FC,27206,27824,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2017-03-10-amicale-ifira-black-bird-fc/5828177
+5828178,2017-03-10,,Sia Raga FC,Tupuji Imere,98035,27825,1,2,1-2,R5,5,https://www.ogol.com.br/jogo/2017-03-10-sia-raga-fc-tupuji-imere/5828178
+5828179,2017-03-11,,Mauriki FC,Mauwia FC,98049,98056,1,2,1-2,R5,5,https://www.ogol.com.br/jogo/2017-03-11-mauriki-fc-mauwia-fc/5828179
+5828180,2017-03-17,,Tafea FC,Sia Raga FC,17491,98035,0,0,0-0,R5,5,https://www.ogol.com.br/jogo/2017-03-17-tafea-fc-sia-raga-fc/5828180
+5828181,2017-03-18,,Tupuji Imere,Amicale,27825,27206,2,1,2-1,R5,5,https://www.ogol.com.br/jogo/2017-03-18-tupuji-imere-amicale/5828181
+5828182,2017-03-20,,Ifira Black Bird FC,Mauriki FC,27824,98049,5,1,5-1,R6,6,https://www.ogol.com.br/jogo/2017-03-20-ifira-black-bird-fc-mauriki-fc/5828182
+5828183,2017-03-24,,Amicale,Sia Raga FC,27206,98035,1,1,1-1,R6,6,https://www.ogol.com.br/jogo/2017-03-24-amicale-sia-raga-fc/5828183
+5828184,2017-03-24,,Mauwia FC,Ifira Black Bird FC,98056,27824,0,1,0-1,R6,6,https://www.ogol.com.br/jogo/2017-03-24-mauwia-fc-ifira-black-bird-fc/5828184
+5828185,2017-03-24,,Mauriki FC,Tafea FC,98049,17491,0,4,0-4,R6,6,https://www.ogol.com.br/jogo/2017-03-24-mauriki-fc-tafea-fc/5828185
+5828186,2017-03-25,,Tupuji Imere,Erakor Golden Star,27825,27823,1,1,1-1,R7,7,https://www.ogol.com.br/jogo/2017-03-25-tupuji-imere-erakor-golden-star/5828186
+5828187,2017-03-31,,Tafea FC,Erakor Golden Star,17491,27823,1,1,1-1,R7,7,https://www.ogol.com.br/jogo/2017-03-31-tafea-fc-erakor-golden-star/5828187
+5828188,2017-04-11,,Erakor Golden Star,Mauwia FC,27823,98056,3,2,3-2,R7,7,https://www.ogol.com.br/jogo/2017-04-11-erakor-golden-star-mauwia-fc/5828188
+5828189,2017-04-12,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,0,0,0-0,R7,7,https://www.ogol.com.br/jogo/2017-04-12-erakor-golden-star-ifira-black-bird-fc/5828189
+5828190,2017-04-16,,Mauriki FC,Sia Raga FC,98049,98035,1,0,1-0,R8,8,https://www.ogol.com.br/jogo/2017-04-16-mauriki-fc-sia-raga-fc/5828190
+5828191,2017-04-16,,Tupuji Imere,Ifira Black Bird FC,27825,27824,0,1,0-1,R8,8,https://www.ogol.com.br/jogo/2017-04-16-tupuji-imere-ifira-black-bird-fc/5828191
+5828192,2017-04-16,,Mauwia FC,Tafea FC,98056,17491,1,0,1-0,R8,8,https://www.ogol.com.br/jogo/2017-04-16-mauwia-fc-tafea-fc/5828192
+5828193,2017-04-17,,Amicale,Erakor Golden Star,27206,27823,1,1,1-1,R8,8,https://www.ogol.com.br/jogo/2017-04-17-amicale-erakor-golden-star/5828193
+5828194,2017-04-21,,Tupuji Imere,Mauriki FC,27825,98049,3,1,3-1,R9,9,https://www.ogol.com.br/jogo/2017-04-21-tupuji-imere-mauriki-fc/5828194
+5828195,2017-04-21,,Amicale,Mauwia FC,27206,98056,2,1,2-1,R9,9,https://www.ogol.com.br/jogo/2017-04-21-amicale-mauwia-fc/5828195
+5828196,2017-04-21,,Erakor Golden Star,Sia Raga FC,27823,98035,4,2,4-2,R9,9,https://www.ogol.com.br/jogo/2017-04-21-erakor-golden-star-sia-raga-fc/5828196
+5828197,2017-04-22,,Ifira Black Bird FC,Tafea FC,27824,17491,3,1,3-1,R9,9,https://www.ogol.com.br/jogo/2017-04-22-ifira-black-bird-fc-tafea-fc/5828197
+5828198,2017-04-28,,Ifira Black Bird FC,Sia Raga FC,27824,98035,2,1,2-1,R10,10,https://www.ogol.com.br/jogo/2017-04-28-ifira-black-bird-fc-sia-raga-fc/5828198
+5828199,2017-04-28,,Erakor Golden Star,Mauriki FC,27823,98049,1,0,1-0,R10,10,https://www.ogol.com.br/jogo/2017-04-28-erakor-golden-star-mauriki-fc/5828199
+5828200,2017-04-28,,Tupuji Imere,Mauwia FC,27825,98056,2,2,2-2,R10,10,https://www.ogol.com.br/jogo/2017-04-28-tupuji-imere-mauwia-fc/5828200
+5828201,2017-04-29,,Amicale,Tafea FC,27206,17491,1,0,1-0,R10,10,https://www.ogol.com.br/jogo/2017-04-29-amicale-tafea-fc/5828201
+5828202,2017-05-12,,Mauwia FC,Sia Raga FC,98056,98035,0,2,0-2,R11,11,https://www.ogol.com.br/jogo/2017-05-12-mauwia-fc-sia-raga-fc/5828202
+5828203,2017-05-12,,Tafea FC,Tupuji Imere,17491,27825,2,3,2-3,R11,11,https://www.ogol.com.br/jogo/2017-05-12-tafea-fc-tupuji-imere/5828203
+5828204,2017-05-13,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,1,2,1-2,R11,11,https://www.ogol.com.br/jogo/2017-05-13-ifira-black-bird-fc-erakor-golden-star/5828204
+5828205,2017-05-14,,Amicale,Mauriki FC,27206,98049,0,2,0-2,R11,11,https://www.ogol.com.br/jogo/2017-05-14-amicale-mauriki-fc/5828205
+5828206,2017-05-19,,Tupuji Imere,Sia Raga FC,27825,98035,3,1,3-1,R12,12,https://www.ogol.com.br/jogo/2017-05-19-tupuji-imere-sia-raga-fc/5828206
+5828207,2017-05-19,,Erakor Golden Star,Tafea FC,27823,17491,1,1,1-1,R12,12,https://www.ogol.com.br/jogo/2017-05-19-erakor-golden-star-tafea-fc/5828207
+5828208,2017-05-19,,Mauwia FC,Mauriki FC,98056,98049,2,0,2-0,R12,12,https://www.ogol.com.br/jogo/2017-05-19-mauwia-fc-mauriki-fc/5828208
+5828209,2017-05-20,,Ifira Black Bird FC,Amicale,27824,27206,1,1,1-1,R12,12,https://www.ogol.com.br/jogo/2017-05-20-ifira-black-bird-fc-amicale/5828209
+5828210,2017-05-26,,Mauwia FC,Erakor Golden Star,98056,27823,0,0,0-0,R13,13,https://www.ogol.com.br/jogo/2017-05-26-mauwia-fc-erakor-golden-star/5828210
+5828211,2017-05-26,,Mauriki FC,Ifira Black Bird FC,98049,27824,1,2,1-2,R13,13,https://www.ogol.com.br/jogo/2017-05-26-mauriki-fc-ifira-black-bird-fc/5828211
+5828212,2017-05-26,,Amicale,Tupuji Imere,27206,27825,0,0,0-0,R13,13,https://www.ogol.com.br/jogo/2017-05-26-amicale-tupuji-imere/5828212
+5828213,2017-05-27,,Sia Raga FC,Tafea FC,98035,17491,0,6,0-6,R13,13,https://www.ogol.com.br/jogo/2017-05-27-sia-raga-fc-tafea-fc/5828213
+5828214,2017-06-01,,Tafea FC,Mauriki FC,17491,98049,2,1,2-1,R14,14,https://www.ogol.com.br/jogo/2017-06-01-tafea-fc-mauriki-fc/5828214
+5828215,2017-06-02,,Sia Raga FC,Amicale,98035,27206,1,6,1-6,R14,14,https://www.ogol.com.br/jogo/2017-06-02-sia-raga-fc-amicale/5828215
+5828216,2017-06-02,,Ifira Black Bird FC,Mauwia FC,27824,98056,1,1,1-1,R14,14,https://www.ogol.com.br/jogo/2017-06-02-ifira-black-bird-fc-mauwia-fc/5828216
+5828217,2017-06-03,,Erakor Golden Star,Tupuji Imere,27823,27825,4,2,4-2,R14,14,https://www.ogol.com.br/jogo/2017-06-03-erakor-golden-star-tupuji-imere/5828217
+5848255,2017-06-10,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,0,0,0-0 (3-0 Pen.),SF,,https://www.ogol.com.br/jogo/2017-06-10-ifira-black-bird-fc-erakor-golden-star/5848255
+5848256,2017-06-10,,Tupuji Imere,Amicale,27825,27206,1,3,1-3,SF,,https://www.ogol.com.br/jogo/2017-06-10-tupuji-imere-amicale/5848256
+5848254,2017-07-01,,Erakor Golden Star,Amicale,27823,27206,1,0,1-0,POff,,https://www.ogol.com.br/jogo/2017-07-01-erakor-golden-star-amicale/5848254
+5848253,2017-07-08,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,0,2,0-2,F,,https://www.ogol.com.br/jogo/2017-07-08-ifira-black-bird-fc-erakor-golden-star/5848253

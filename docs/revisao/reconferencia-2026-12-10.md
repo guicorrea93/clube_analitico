@@ -266,3 +266,25 @@ coletou a nca-1, a dom-1 e a guy-1 com o código antigo; a lby-1 (África, cc1fd
 225 `nao-e-erro`. Abertos por dono: banco e painel 93, Brasil 70, CONCACAF 133, África 186,
 Europa 48, América do Sul 119, Oceania 5, Ásia 109. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
 Scripts: `revisao/RC6/<grupo>/`, `revisao/CIV1`, `revisao/CRO1`, `revisao/DOM1`; brutos: `revisao/RC6/brutos/`.
+
+## 12. Oceania completa (23/12/2026)
+
+A coleta Oceania mandou o recado de coleta completa (31 competições). Oito revisores: sete fizeram a 1ª revisão das 22
+competições que nunca tinham sido revisadas e um reconferiu as 9 antigas (OC2) contra o pacote de 10/12 (`773deb0b`).
+
+- **Reconferência (OC2):** RC5-047 a RC5-050 corrigidos; NZL1-004 aberto (datas do mata-mata de 1994, sem fonte); nenhuma
+  regressão nas 9 ligas; a nzl-1 2026 está certa (Grand Final de 13/12, Wellington Olympic campeão nos pênaltis). Novos:
+  RC5-138 a RC5-141.
+- **1ªs revisões:** nzl-2 (15 achados, 0 altos), nzl-copa (21, 3), asa-1 (12, 1, NO AR: anos das edições 1997, 2000 e 2005),
+  tga-1 (8, 0), tuv-1 (8, 0), kir-1 (14, 1), sol-copa (2), fij-copa (4), ncl-copa (8), tah-copa (10), cok-copa (11),
+  sam-copa (4), asa-copa (3), tga-copa (6), tuv-copa (5), fij-2 (11), ncl-2 (8), tah-2 (5, 1), van-2 (9), sam-2 (6),
+  asa-2 (5), tga-2 (7). Prefixos e relatórios em `docs/revisao/<slug>.md`.
+- **O defeito que mais se repete:** "bt"/"lt" (vitória sem placar conhecido) gravado como W.O., em quase todas as copas e
+  2ªs divisões, inclusive finais; depois W.O. sem vencedor, datas de cabeçalho não lidas e a identidade de clubes entre
+  as competições do mesmo país.
+- Decisões D-158 a D-175 respondidas em 23/12 (recomendação; títulos divididos com co-campeões pela D-07 em quatro
+  competições). Recado: seção "Agente Oceania (23/12)" de `recado-rc6-2026-12-15.md`.
+
+`achados.csv` em 23/12: 2299 achados, 878 abertos (80 altos, 372 médios, 426 baixos), 1129 corrigidos,
+292 `nao-e-erro`. Abertos por dono: África 186, CONCACAF 133, América do Sul 119, Ásia 109,
+Oceania 116, banco e painel 97, Brasil 70, Europa 48.

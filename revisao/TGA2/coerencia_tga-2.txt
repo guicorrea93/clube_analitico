@@ -1,0 +1,10 @@
+tga-2 2009 x tga-1 2009: 4 x 5 clubes; nos dois: []
+tga-2 2010/11 x tga-1 2010/11: 12 x 7 clubes; nos dois: []
+tga-2 2010/11 x tga-1 2011/12: 12 x 1 clubes; nos dois: []
+tga-2 2013/14 x tga-1 2013: 15 x 4 clubes; nos dois: ['Popua']
+tga-2 2013/14 x tga-1 2013/14: 15 x 5 clubes; nos dois: []
+tga-2 2019 x tga-1 2019: 10 x 8 clubes; nos dois: []
+tga-2 2021 x tga-1 2021: 8 x 8 clubes; nos dois: []
+tga-2 2023 x tga-1 2023: 2 x 7 clubes; nos dois: []
+--- clubes da 2ª que estão no clubes.csv da 1ª, com cidade/região diferente:
+--- clubes da 2ª que não estão no clubes.csv da 1ª: ['Ahonohou', "Fua'amotu", "Ha'amoko United B", 'Hakautapu', 'Halatahi', 'Havelu', 'Hihifo Young Stars', 'Houmakelikao Steelers', 'Houmakelikao Zion', 'Lapaha', 'Lavengatonga B', 'Longolongo', 'Longoteme B', 'Maamaloa Boys', 'Manuka B', 'Matalangifualu', 'Nukuleka', 'Tokomololo']

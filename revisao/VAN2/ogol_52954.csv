@@ -1,0 +1,57 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+2564752,2012-09-13,02:00,Seveners United,Spirit 08 FC,27828,64937,0,5,0-5,R1,1,https://www.ogol.com.br/jogo/2012-09-13-seveners-united-spirit-08-fc/2564752
+2564753,2012-09-15,22:00,Tafea FC,Tupuji Imere,17491,27825,0,1,0-1,R1,1,https://www.ogol.com.br/jogo/2012-09-15-tafea-fc-tupuji-imere/2564753
+2564754,2012-09-15,00:00,Ifira Black Bird FC,Erakor Golden Star,27824,27823,1,1,1-1,R1,1,https://www.ogol.com.br/jogo/2012-09-15-ifira-black-bird-fc-erakor-golden-star/2564754
+2564755,2012-09-15,02:00,Amicale,Shepherds United,27206,115812,3,0,3-0,R1,1,https://www.ogol.com.br/jogo/2012-09-15-amicale-shepherds-united/2564755
+2564756,2012-09-20,02:00,Tafea FC,Seveners United,17491,27828,0,0,0-0,R2,2,https://www.ogol.com.br/jogo/2012-09-20-tafea-fc-seveners-united/2564756
+2564757,2012-09-22,22:00,Spirit 08 FC,Ifira Black Bird FC,64937,27824,4,1,4-1,R2,2,https://www.ogol.com.br/jogo/2012-09-22-spirit-08-fc-ifira-black-bird-fc/2564757
+2564758,2012-09-22,00:00,Amicale,Tupuji Imere,27206,27825,4,0,4-0,R2,2,https://www.ogol.com.br/jogo/2012-09-22-amicale-tupuji-imere/2564758
+2564759,2012-09-22,02:00,Erakor Golden Star,Shepherds United,27823,115812,3,1,3-1,R2,2,https://www.ogol.com.br/jogo/2012-09-22-erakor-golden-star-shepherds-united/2564759
+2564760,2012-09-27,02:00,Seveners United,Tupuji Imere,27828,27825,4,2,4-2,R3,3,https://www.ogol.com.br/jogo/2012-09-27-seveners-united-tupuji-imere/2564760
+2564763,2012-09-28,02:00,Tafea FC,Ifira Black Bird FC,17491,27824,1,0,1-0,R3,3,https://www.ogol.com.br/jogo/2012-09-28-tafea-fc-ifira-black-bird-fc/2564763
+2564761,2012-09-29,22:00,Erakor Golden Star,Amicale,27823,27206,0,1,0-1,R3,3,https://www.ogol.com.br/jogo/2012-09-29-erakor-golden-star-amicale/2564761
+2564762,2012-09-29,00:00,Shepherds United,Spirit 08 FC,115812,64937,1,2,1-2,R3,3,https://www.ogol.com.br/jogo/2012-09-29-shepherds-united-spirit-08-fc/2564762
+2564764,2012-10-04,,Erakor Golden Star,Seveners United,27823,27828,2,1,2-1,R4,4,https://www.ogol.com.br/jogo/2012-10-04-erakor-golden-star-seveners-united/2564764
+2564765,2012-10-04,,Tafea FC,Spirit 08 FC,17491,64937,0,2,0-2,R4,4,https://www.ogol.com.br/jogo/2012-10-04-tafea-fc-spirit-08-fc/2564765
+2564766,2012-10-04,,Amicale,Ifira Black Bird FC,27206,27824,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2012-10-04-amicale-ifira-black-bird-fc/2564766
+2564767,2012-10-04,,Shepherds United,Tupuji Imere,115812,27825,2,1,2-1,R4,4,https://www.ogol.com.br/jogo/2012-10-04-shepherds-united-tupuji-imere/2564767
+2564768,2012-10-11,,Ifira Black Bird FC,Seveners United,27824,27828,2,1,2-1,R5,5,https://www.ogol.com.br/jogo/2012-10-11-ifira-black-bird-fc-seveners-united/2564768
+2564769,2012-10-11,,Tupuji Imere,Erakor Golden Star,27825,27823,0,2,0-2,R5,5,https://www.ogol.com.br/jogo/2012-10-11-tupuji-imere-erakor-golden-star/2564769
+2564770,2012-10-11,,Tafea FC,Shepherds United,17491,115812,1,1,1-1,R5,5,https://www.ogol.com.br/jogo/2012-10-11-tafea-fc-shepherds-united/2564770
+2564771,2012-10-11,,Spirit 08 FC,Amicale,64937,27206,0,3,0-3,R5,5,https://www.ogol.com.br/jogo/2012-10-11-spirit-08-fc-amicale/2564771
+2564772,2012-10-18,,Seveners United,Amicale,27828,27206,0,1,0-1,R6,6,https://www.ogol.com.br/jogo/2012-10-18-seveners-united-amicale/2564772
+2564773,2012-10-18,,Shepherds United,Ifira Black Bird FC,115812,27824,1,0,1-0,R6,6,https://www.ogol.com.br/jogo/2012-10-18-shepherds-united-ifira-black-bird-fc/2564773
+2564774,2012-10-18,,Spirit 08 FC,Tupuji Imere,64937,27825,0,2,0-2,R6,6,https://www.ogol.com.br/jogo/2012-10-18-spirit-08-fc-tupuji-imere/2564774
+2564775,2012-10-18,,Erakor Golden Star,Tafea FC,27823,17491,2,1,2-1,R6,6,https://www.ogol.com.br/jogo/2012-10-18-erakor-golden-star-tafea-fc/2564775
+2564776,2012-10-25,,Shepherds United,Seveners United,115812,27828,3,3,3-3,R7,7,https://www.ogol.com.br/jogo/2012-10-25-shepherds-united-seveners-united/2564776
+2564777,2012-10-25,,Erakor Golden Star,Spirit 08 FC,27823,64937,0,0,0-0,R7,7,https://www.ogol.com.br/jogo/2012-10-25-erakor-golden-star-spirit-08-fc/2564777
+2564778,2012-10-25,,Ifira Black Bird FC,Tupuji Imere,27824,27825,1,3,1-3,R7,7,https://www.ogol.com.br/jogo/2012-10-25-ifira-black-bird-fc-tupuji-imere/2564778
+2564779,2012-10-25,,Amicale,Tafea FC,27206,17491,1,0,1-0,R7,7,https://www.ogol.com.br/jogo/2012-10-25-amicale-tafea-fc/2564779
+2564780,2012-11-01,,Seveners United,Spirit 08 FC,27828,64937,0,3,0-3,R8,8,https://www.ogol.com.br/jogo/2012-11-01-seveners-united-spirit-08-fc/2564780
+2564781,2012-11-01,,Shepherds United,Amicale,115812,27206,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2012-11-01-shepherds-united-amicale/2564781
+2564782,2012-11-01,,Tupuji Imere,Tafea FC,27825,17491,0,2,0-2,R8,8,https://www.ogol.com.br/jogo/2012-11-01-tupuji-imere-tafea-fc/2564782
+2564783,2012-11-01,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,0,1-0,R8,8,https://www.ogol.com.br/jogo/2012-11-01-erakor-golden-star-ifira-black-bird-fc/2564783
+2564784,2012-11-08,,Seveners United,Tafea FC,27828,17491,0,1,0-1,R9,9,https://www.ogol.com.br/jogo/2012-11-08-seveners-united-tafea-fc/2564784
+2564785,2012-11-08,,Ifira Black Bird FC,Spirit 08 FC,27824,64937,1,2,1-2,R9,9,https://www.ogol.com.br/jogo/2012-11-08-ifira-black-bird-fc-spirit-08-fc/2564785
+2564786,2012-11-08,,Tupuji Imere,Amicale,27825,27206,0,1,0-1,R9,9,https://www.ogol.com.br/jogo/2012-11-08-tupuji-imere-amicale/2564786
+2564787,2012-11-08,,Shepherds United,Erakor Golden Star,115812,27823,2,4,2-4,R9,9,https://www.ogol.com.br/jogo/2012-11-08-shepherds-united-erakor-golden-star/2564787
+2564788,2012-11-15,,Tupuji Imere,Seveners United,27825,27828,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2012-11-15-tupuji-imere-seveners-united/2564788
+2564789,2012-11-15,,Ifira Black Bird FC,Tafea FC,27824,17491,2,2,2-2,R10,10,https://www.ogol.com.br/jogo/2012-11-15-ifira-black-bird-fc-tafea-fc/2564789
+2564790,2012-11-15,,Amicale,Erakor Golden Star,27206,27823,1,2,1-2,R10,10,https://www.ogol.com.br/jogo/2012-11-15-amicale-erakor-golden-star/2564790
+2564791,2012-11-15,,Spirit 08 FC,Shepherds United,64937,115812,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2012-11-15-spirit-08-fc-shepherds-united/2564791
+2564792,2012-11-22,,Seveners United,Erakor Golden Star,27828,27823,1,2,1-2,R11,11,https://www.ogol.com.br/jogo/2012-11-22-seveners-united-erakor-golden-star/2564792
+2564793,2012-11-22,,Tupuji Imere,Shepherds United,27825,115812,0,0,0-0,R11,11,https://www.ogol.com.br/jogo/2012-11-22-tupuji-imere-shepherds-united/2564793
+2564794,2012-11-22,,Spirit 08 FC,Tafea FC,64937,17491,0,3,0-3,R11,11,https://www.ogol.com.br/jogo/2012-11-22-spirit-08-fc-tafea-fc/2564794
+2564795,2012-11-22,,Ifira Black Bird FC,Amicale,27824,27206,0,2,0-2,R11,11,https://www.ogol.com.br/jogo/2012-11-22-ifira-black-bird-fc-amicale/2564795
+2564796,2012-11-28,,Seveners United,Ifira Black Bird FC,27828,27824,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2012-11-28-seveners-united-ifira-black-bird-fc/2564796
+2564797,2012-11-28,,Amicale,Spirit 08 FC,27206,64937,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2012-11-28-amicale-spirit-08-fc/2564797
+2564798,2012-11-28,,Erakor Golden Star,Tupuji Imere,27823,27825,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2012-11-28-erakor-golden-star-tupuji-imere/2564798
+2564799,2012-11-28,,Shepherds United,Tafea FC,115812,17491,2,2,2-2,R12,12,https://www.ogol.com.br/jogo/2012-11-28-shepherds-united-tafea-fc/2564799
+2564800,2012-12-01,03:00,Tupuji Imere,Spirit 08 FC,27825,64937,1,0,1-0,R13,13,https://www.ogol.com.br/jogo/2012-12-01-tupuji-imere-spirit-08-fc/2564800
+2564801,2012-12-01,05:00,Tafea FC,Erakor Golden Star,17491,27823,1,0,1-0,R13,13,https://www.ogol.com.br/jogo/2012-12-01-tafea-fc-erakor-golden-star/2564801
+2564802,2012-12-05,23:00,Ifira Black Bird FC,Shepherds United,27824,115812,3,7,3-7,R13,13,https://www.ogol.com.br/jogo/2012-12-05-ifira-black-bird-fc-shepherds-united/2564802
+2564803,2012-12-06,03:00,Amicale,Seveners United,27206,27828,8,1,8-1,R13,13,https://www.ogol.com.br/jogo/2012-12-06-amicale-seveners-united/2564803
+2564804,2012-12-08,22:00,Tupuji Imere,Ifira Black Bird FC,27825,27824,6,2,6-2,R14,14,https://www.ogol.com.br/jogo/2012-12-08-tupuji-imere-ifira-black-bird-fc/2564804
+2564805,2012-12-08,00:00,Erakor Golden Star,Spirit 08 FC,27823,64937,2,1,2-1,R14,14,https://www.ogol.com.br/jogo/2012-12-08-erakor-golden-star-spirit-08-fc/2564805
+2564806,2012-12-08,02:00,Tafea FC,Amicale,17491,27206,1,0,1-0,R14,14,https://www.ogol.com.br/jogo/2012-12-08-tafea-fc-amicale/2564806
+2564807,2012-12-13,02:00,Seveners United,Shepherds United,27828,115812,0,2,0-2,R14,14,https://www.ogol.com.br/jogo/2012-12-13-seveners-united-shepherds-united/2564807

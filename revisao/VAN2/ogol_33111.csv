@@ -1,0 +1,57 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+1977219,2011-09-29,03:00,Seveners United,Spirit 08 FC,27828,64937,0,0,0-0,R1,1,https://www.ogol.com.br/jogo/2011-09-29-seveners-united-spirit-08-fc/1977219
+1977221,2011-09-30,00:45,Shepherds United,Tafea FC,115812,17491,0,2,0-2,R1,1,https://www.ogol.com.br/jogo/2011-09-30-shepherds-united-tafea-fc/1977221
+1977220,2011-10-01,23:00,Teouma Academy,Amicale,64938,27206,0,4,0-4,R1,1,https://www.ogol.com.br/jogo/2011-10-01-teouma-academy-amicale/1977220
+1977222,2011-10-01,02:30,Tupuji Imere,Ifira Black Bird FC,27825,27824,0,1,0-1,R1,1,https://www.ogol.com.br/jogo/2011-10-01-tupuji-imere-ifira-black-bird-fc/1977222
+1977224,2011-10-08,22:00,Spirit 08 FC,Tafea FC,64937,17491,0,3,0-3,R2,2,https://www.ogol.com.br/jogo/2011-10-08-spirit-08-fc-tafea-fc/1977224
+1977225,2011-10-08,23:45,Teouma Academy,Ifira Black Bird FC,64938,27824,0,3,0-3,R2,2,https://www.ogol.com.br/jogo/2011-10-08-teouma-academy-ifira-black-bird-fc/1977225
+1977226,2011-10-08,01:30,Shepherds United,Amicale,115812,27206,0,8,0-8,R2,2,https://www.ogol.com.br/jogo/2011-10-08-shepherds-united-amicale/1977226
+1977227,2011-10-13,02:00,Seveners United,Amicale,27828,27206,0,3,0-3,R3,3,https://www.ogol.com.br/jogo/2011-10-13-seveners-united-amicale/1977227
+1977228,2011-10-15,22:00,Spirit 08 FC,Shepherds United,64937,115812,2,1,2-1,R3,3,https://www.ogol.com.br/jogo/2011-10-15-spirit-08-fc-shepherds-united/1977228
+1977229,2011-10-15,23:45,Tupuji Imere,Teouma Academy,27825,64938,2,0,2-0,R3,3,https://www.ogol.com.br/jogo/2011-10-15-tupuji-imere-teouma-academy/1977229
+1977230,2011-10-15,01:30,Ifira Black Bird FC,Tafea FC,27824,17491,0,7,0-7,R3,3,https://www.ogol.com.br/jogo/2011-10-15-ifira-black-bird-fc-tafea-fc/1977230
+1977232,2011-10-22,23:00,Tupuji Imere,Shepherds United,27825,115812,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2011-10-22-tupuji-imere-shepherds-united/1977232
+1977233,2011-10-22,00:45,Spirit 08 FC,Amicale,64937,27206,0,0,0-0,R4,4,https://www.ogol.com.br/jogo/2011-10-22-spirit-08-fc-amicale/1977233
+1977234,2011-10-22,02:30,Teouma Academy,Tafea FC,64938,17491,0,5,0-5,R4,4,https://www.ogol.com.br/jogo/2011-10-22-teouma-academy-tafea-fc/1977234
+1977223,2011-11-01,04:00,Tupuji Imere,Seveners United,27825,27828,1,2,1-2,R2,2,https://www.ogol.com.br/jogo/2011-11-01-tupuji-imere-seveners-united/1977223
+1977235,2011-11-03,03:00,Seveners United,Teouma Academy,27828,64938,1,1,1-1,R5,5,https://www.ogol.com.br/jogo/2011-11-03-seveners-united-teouma-academy/1977235
+1977236,2011-11-05,23:00,Amicale,Tafea FC,27206,17491,1,2,1-2,R5,5,https://www.ogol.com.br/jogo/2011-11-05-amicale-tafea-fc/1977236
+1977237,2011-11-05,00:45,Shepherds United,Ifira Black Bird FC,115812,27824,2,1,2-1,R5,5,https://www.ogol.com.br/jogo/2011-11-05-shepherds-united-ifira-black-bird-fc/1977237
+1977238,2011-11-05,02:30,Spirit 08 FC,Tupuji Imere,64937,27825,0,1,0-1,R5,5,https://www.ogol.com.br/jogo/2011-11-05-spirit-08-fc-tupuji-imere/1977238
+1977239,2011-11-10,03:00,Tafea FC,Seveners United,17491,27828,3,1,3-1,R6,6,https://www.ogol.com.br/jogo/2011-11-10-tafea-fc-seveners-united/1977239
+1977240,2011-11-12,23:00,Tupuji Imere,Amicale,27825,27206,0,7,0-7,R6,6,https://www.ogol.com.br/jogo/2011-11-12-tupuji-imere-amicale/1977240
+1977241,2011-11-12,00:45,Spirit 08 FC,Ifira Black Bird FC,64937,27824,2,2,2-2,R6,6,https://www.ogol.com.br/jogo/2011-11-12-spirit-08-fc-ifira-black-bird-fc/1977241
+1977242,2011-11-12,02:30,Teouma Academy,Shepherds United,64938,115812,0,2,0-2,R6,6,https://www.ogol.com.br/jogo/2011-11-12-teouma-academy-shepherds-united/1977242
+1977243,2011-11-24,03:00,Seveners United,Shepherds United,27828,115812,3,6,3-6,R7,7,https://www.ogol.com.br/jogo/2011-11-24-seveners-united-shepherds-united/1977243
+1977244,2011-11-26,23:00,Spirit 08 FC,Teouma Academy,64937,64938,4,0,4-0,R7,7,https://www.ogol.com.br/jogo/2011-11-26-spirit-08-fc-teouma-academy/1977244
+1977245,2011-11-26,00:45,Tupuji Imere,Tafea FC,27825,17491,0,1,0-1,R7,7,https://www.ogol.com.br/jogo/2011-11-26-tupuji-imere-tafea-fc/1977245
+1977246,2011-11-26,02:30,Amicale,Ifira Black Bird FC,27206,27824,2,0,2-0,R7,7,https://www.ogol.com.br/jogo/2011-11-26-amicale-ifira-black-bird-fc/1977246
+1977231,2011-11-29,03:00,Ifira Black Bird FC,Seveners United,27824,27828,1,0,1-0,R4,4,https://www.ogol.com.br/jogo/2011-11-29-ifira-black-bird-fc-seveners-united/1977231
+1977247,2011-12-01,03:00,Spirit 08 FC,Seveners United,64937,27828,0,1,0-1,R8,8,https://www.ogol.com.br/jogo/2011-12-01-spirit-08-fc-seveners-united/1977247
+1977248,2011-12-03,23:00,Ifira Black Bird FC,Tupuji Imere,27824,27825,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2011-12-03-ifira-black-bird-fc-tupuji-imere/1977248
+1977249,2011-12-03,00:45,Amicale,Teouma Academy,27206,64938,6,1,6-1,R8,8,https://www.ogol.com.br/jogo/2011-12-03-amicale-teouma-academy/1977249
+1977250,2011-12-03,02:30,Tafea FC,Shepherds United,17491,115812,0,2,0-2,R8,8,https://www.ogol.com.br/jogo/2011-12-03-tafea-fc-shepherds-united/1977250
+1977251,2011-12-08,03:00,Seveners United,Tupuji Imere,27828,27825,2,2,2-2,R9,9,https://www.ogol.com.br/jogo/2011-12-08-seveners-united-tupuji-imere/1977251
+1977253,2011-12-10,00:45,Tafea FC,Spirit 08 FC,17491,64937,2,1,2-1,R9,9,https://www.ogol.com.br/jogo/2011-12-10-tafea-fc-spirit-08-fc/1977253
+1977255,2011-12-15,03:00,Amicale,Seveners United,27206,27828,2,0,2-0,R10,10,https://www.ogol.com.br/jogo/2011-12-15-amicale-seveners-united/1977255
+1977262,2012-01-28,02:30,Amicale,Spirit 08 FC,27206,64937,4,1,4-1,R11,11,https://www.ogol.com.br/jogo/2012-01-28-amicale-spirit-08-fc/1977262
+1977259,2012-01-30,03:00,Seveners United,Ifira Black Bird FC,27828,27824,3,1,3-1,R11,11,https://www.ogol.com.br/jogo/2012-01-30-seveners-united-ifira-black-bird-fc/1977259
+1977263,2012-02-02,03:00,Teouma Academy,Seveners United,64938,27828,1,1,1-1,R12,12,https://www.ogol.com.br/jogo/2012-02-02-teouma-academy-seveners-united/1977263
+1977267,2012-02-09,03:00,Seveners United,Tafea FC,27828,17491,1,0,1-0,R13,13,https://www.ogol.com.br/jogo/2012-02-09-seveners-united-tafea-fc/1977267
+1977268,2012-02-11,23:00,Shepherds United,Teouma Academy,115812,64938,2,0,2-0,R13,13,https://www.ogol.com.br/jogo/2012-02-11-shepherds-united-teouma-academy/1977268
+1977269,2012-02-11,00:45,Amicale,Tupuji Imere,27206,27825,5,0,5-0,R13,13,https://www.ogol.com.br/jogo/2012-02-11-amicale-tupuji-imere/1977269
+1977270,2012-02-11,02:30,Ifira Black Bird FC,Spirit 08 FC,27824,64937,0,3,0-3,R13,13,https://www.ogol.com.br/jogo/2012-02-11-ifira-black-bird-fc-spirit-08-fc/1977270
+1977271,2012-02-16,03:00,Shepherds United,Seveners United,115812,27828,3,0,3-0,R14,14,https://www.ogol.com.br/jogo/2012-02-16-shepherds-united-seveners-united/1977271
+1977273,2012-02-18,00:45,Teouma Academy,Spirit 08 FC,64938,64937,3,2,3-2,R14,14,https://www.ogol.com.br/jogo/2012-02-18-teouma-academy-spirit-08-fc/1977273
+1977274,2012-02-18,02:30,Tafea FC,Tupuji Imere,17491,27825,4,0,4-0,R14,14,https://www.ogol.com.br/jogo/2012-02-18-tafea-fc-tupuji-imere/1977274
+1977256,2012-02-20,23:00,Tafea FC,Ifira Black Bird FC,17491,27824,4,0,4-0,R10,10,https://www.ogol.com.br/jogo/2012-02-20-tafea-fc-ifira-black-bird-fc/1977256
+1977257,2012-02-20,00:45,Shepherds United,Spirit 08 FC,115812,64937,1,3,1-3,R10,10,https://www.ogol.com.br/jogo/2012-02-20-shepherds-united-spirit-08-fc/1977257
+1977258,2012-02-20,02:30,Teouma Academy,Tupuji Imere,64938,27825,0,1,0-1,R10,10,https://www.ogol.com.br/jogo/2012-02-20-teouma-academy-tupuji-imere/1977258
+1977264,2012-02-25,23:00,Tupuji Imere,Spirit 08 FC,27825,64937,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2012-02-25-tupuji-imere-spirit-08-fc/1977264
+1977265,2012-02-25,00:45,Tafea FC,Amicale,17491,27206,0,1,0-1,R12,12,https://www.ogol.com.br/jogo/2012-02-25-tafea-fc-amicale/1977265
+1977266,2012-02-25,02:30,Ifira Black Bird FC,Shepherds United,27824,115812,1,3,1-3,R12,12,https://www.ogol.com.br/jogo/2012-02-25-ifira-black-bird-fc-shepherds-united/1977266
+1977260,2012-03-03,22:00,Tafea FC,Teouma Academy,17491,64938,2,1,2-1,R11,11,https://www.ogol.com.br/jogo/2012-03-03-tafea-fc-teouma-academy/1977260
+1977261,2012-03-03,23:45,Shepherds United,Tupuji Imere,115812,27825,2,2,2-2,R11,11,https://www.ogol.com.br/jogo/2012-03-03-shepherds-united-tupuji-imere/1977261
+1977252,2012-03-10,22:00,Amicale,Shepherds United,27206,115812,1,0,1-0,R9,9,https://www.ogol.com.br/jogo/2012-03-10-amicale-shepherds-united/1977252
+1977254,2012-03-10,01:30,Ifira Black Bird FC,Teouma Academy,27824,64938,2,6,2-6,R9,9,https://www.ogol.com.br/jogo/2012-03-10-ifira-black-bird-fc-teouma-academy/1977254
+1977272,2012-03-17,22:00,Ifira Black Bird FC,Amicale,27824,27206,0,6,0-6,R14,14,https://www.ogol.com.br/jogo/2012-03-17-ifira-black-bird-fc-amicale/1977272

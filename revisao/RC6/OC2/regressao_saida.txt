@@ -1,0 +1,307 @@
+===== nzl-1 =====
+total: edições 55 -> 56; jogos 7481 -> 7849; gols 26367 -> 27683; datas vazias 3875 -> 3875; fora da janela 0 -> 0
+  1978: clubes -['Christchurch Rangers'] +['Courier Rangers']
+  1979: clubes -['Christchurch Rangers'] +['Courier Rangers']
+  2026: edição nova (campeão Wellington Olympic, vice Auckland City, 368 jogos, 1316 gols, 32 na classificação)
+  [partidas] linhas 7481 -> 7849; saíram 0; entraram 368; mudaram: data 1, gols_texto 1, mandante 22, observacao 10, visitante 22
+     entraram: temporadas Counter({'2026': 368})
+     data 2000-0066: '2000-06-25' -> '2000-07-02'
+     gols_texto 2000-0065: 'A Brown 5, K Waetford 21, M Buhagiar 37 - J Taylor 54, M Akers 55, P Cotton 73 Jul 2 - moved forward from round 15' -> ''
+     mandante 1979-0022: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0018: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0015: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0027: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0013: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0014: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0019: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0025: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0017: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0026: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0033: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0020: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0021: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0012: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0029: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0031: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0030: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0032: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0023: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0028: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1979-0016: 'Christchurch Rangers' -> 'Courier Rangers'
+     mandante 1978-0024: 'Christchurch Rangers' -> 'Courier Rangers'
+     observacao 2019-20-0002: 'placar em campo None-None; awarded 0-3; originally 4-0,' -> 'decidido fora de campo; awarded 0-3; originally 4-0,'
+     observacao 2024-0357: 'após prorrogação' -> 'após prorrogação; North Harbour Stadium, Auckland'
+     observacao 2017-18-0042: 'placar em campo None-None; awarded 0-3; originally 3-1, Auckland fielded' -> 'decidido fora de campo; awarded 0-3; originally 3-1, Auckland fielded'
+     observacao 2013-14-0032: 'placar em campo None-None; awarded 3-0, originally 1-3' -> 'decidido fora de campo; awarded 3-0, originally 1-3'
+     observacao 2000-0066: '' -> 'moved forward from round 15'
+     observacao 2014-15-0014: 'placar em campo None-None; awarded 0-3, originally 3-1' -> 'decidido fora de campo; awarded 0-3, originally 3-1'
+     visitante 1978-0013: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0069: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0002: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0113: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0024: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0001: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0035: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0047: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0057: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0091: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0123: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0068: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0124: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0058: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0101: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0080: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0036: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0090: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0112: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1978-0102: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0046: 'Christchurch Rangers' -> 'Courier Rangers'
+     visitante 1979-0079: 'Christchurch Rangers' -> 'Courier Rangers'
+  [edicoes] linhas 55 -> 56; saíram 0; entraram 1; mudaram: 
+     entraram (amostra): ['2026']
+  [classificacao_final] linhas 727 -> 759; saíram 2; entraram 34; mudaram: 
+     saíram (amostra): [('1978', 'Christchurch Rangers'), ('1979', 'Christchurch Rangers')]
+     entraram (amostra): [('1978', 'Courier Rangers'), ('1979', 'Courier Rangers'), ('2026', 'Wellington Olympic'), ('2026', 'Auckland City'), ('2026', 'Miramar Rangers'), ('2026', 'Cashmere Technical')]
+  [tabelas_publicadas] linhas 792 -> 835; saíram 0; entraram 43; mudaram: clube 2
+     entraram (amostra): [('2026', 'Fase regional', 'Northern League', 'Birkenhead United'), ('2026', 'Fase regional', 'Northern League', 'Eastern Suburbs'), ('2026', 'Fase regional', 'Northern League', 'Auckland City'), ('2026', 'Fase regional', 'Northern League', 'Auckland United'), ('2026', 'Fase regional', 'Northern League', 'Fencibles United'), ('2026', 'Fase regional', 'Northern League', 'East Coast Bays')]
+     clube ('1979', 'Fase única', '', 'Courier Rangers'): 'Christchurch Rangers' -> 'Courier Rangers'
+     clube ('1978', 'Fase única', '', 'Courier Rangers'): 'Christchurch Rangers' -> 'Courier Rangers'
+  [clubes] linhas 99 -> 102; saíram 0; entraram 3; mudaram: nomes_fonte 31
+     entraram (amostra): ['Courier Rangers', 'FC Western', 'Northern AFC']
+     nomes_fonte East Coast Bays: 'ogol:East Coast Bays:2025|rsssf:East Coast Bays:1982-2025|wikipedia:East Coast Bays:2024-2025' -> 'ogol:East Coast Bays:2025-2026|rsssf:East Coast Bays:1982-2025|wikipedia:East Coast Bays:2024-2026'
+     nomes_fonte Fencibles United: 'ogol:Fencibles United:2025|rsssf:Fencibles United:2025|wikipedia:Fencibles United:2025' -> 'ogol:Fencibles United:2025-2026|rsssf:Fencibles United:2025|wikipedia:Fencibles United:2025-2026'
+     nomes_fonte Ferrymead Bays: 'ogol:Ferrymead Bays:2025|rsssf:Ferrymead Bays:2022-2025|wikipedia:Ferrymead Bays:2022-2024' -> 'ogol:Ferrymead Bays:2025-2026|rsssf:Ferrymead Bays:2022-2025|wikipedia:Ferrymead Bays:2022-2026'
+     nomes_fonte Dunedin City Royals: 'ogol:South City Royals:2025|rsssf:Dunedin City Royals:2022-2025|wikipedia:Dunedin City Royals:2022-2024' -> 'ogol:South City Royals:2025-2026|rsssf:Dunedin City Royals:2022-2025|wikipedia:Dunedin City Royals:2022-2026'
+     nomes_fonte Upper Hutt City: 'ogol:Upper Hutt City:2025|rsssf:Upper Hutt City:2025' -> 'ogol:Upper Hutt City:2025-2026|rsssf:Upper Hutt City:2025|wikipedia:Upper Hutt City:2026'
+     nomes_fonte Waterside Karori: 'ogol:Waterside Karori:2025|rsssf:Waterside Karori:1989-2025|rsssf:Waterside-Karori:1993|wikipedia:Waterside Karori:2022-2024' -> 'ogol:Waterside Karori:2025-2026|rsssf:Waterside Karori:1989-2025|rsssf:Waterside-Karori:1993|wikipedia:Waterside Karori:2022-2026'
+  [conferencia] linhas 55 -> 56; saíram 0; entraram 1; mudaram: gols_com_autor 1
+     entraram (amostra): ['2026']
+     gols_com_autor 2000: '311' -> '317'
+  [fases] linhas 129 -> 132; saíram 0; entraram 3; mudaram: 
+     entraram (amostra): [('2026', '1'), ('2026', '2'), ('2026', '3')]
+  [gols] 2888 -> 2894; partidas com nº de gols mudado 1: [('2000-0065', (0, 6))]
+  varreduras: 14 em 10/12 -> 7 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2000 2000-06-25 Christchurch City: Christchurch City 3-1 Nelson Suburbs (Fase de liga); Christchurch City 1-1 Napier City Rovers (Fase de liga)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-06-25 Napier City Rovers: Mount Wellington 3-3 Napier City Rovers (Fase de liga); Christchurch City 1-1 Napier City Rovers (Fase de liga)
+    (saiu) texto com None: 2013/14 2014-01-12 Wanderers SC x Hawke's Bay United: placar em campo None-None; awarded 3-0, originally 1-3
+    (saiu) texto com None: 2014/15 2014-11-22 WaiBOP United x Wanderers SC: placar em campo None-None; awarded 0-3, originally 3-1
+    (saiu) texto com None: 2017/18 2017-12-17 Auckland City x Tasman United: placar em campo None-None; awarded 0-3; originally 3-1, Auckland fielded
+    (saiu) texto com None: 2018/19 2019-03-17 Tasman United x Canterbury United: placar em campo None-None; awarded 0-0; match cancelled because
+    (saiu) texto com None: 2019/20 2019-11-02 Southern United x Tasman United: placar em campo None-None; awarded 0-3; originally 4-0,
+===== tah-1 =====
+total: edições 79 -> 79; jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 115 -> 115; fora da janela 0 -> 0
+  2002/03: vazias 8->7
+  2003/04: vazias 36->37
+  2004/05: vazias 2->3
+  2006/07: vazias 14->13
+  [partidas] linhas 2647 -> 2647; saíram 0; entraram 0; mudaram: data 10, gols_texto 4, observacao 35
+     data 2008-09-0086: '2009-02-06' -> '2009-02-07'
+     data 2003-04-0028: '2003-10-26' -> ''
+     data 2006-07-0057: '' -> '2007-01-29'
+     data 2004-05-0006: '2004-10-09' -> ''
+     data 2008-09-0088: '2009-02-06' -> '2009-02-07'
+     data 2024-25-0005: '2024-09-21' -> '2024-12-10'
+     data 2006-07-0058: '' -> '2007-01-29'
+     data 2006-07-0082: '2007-04-13' -> ''
+     data 2002-03-0061: '' -> '2003-04-03'
+     data 2008-09-0087: '2009-02-06' -> '2009-02-07'
+     gols_texto 2003-04-0027: 'Nov 15 or 16' -> ''
+     gols_texto 2006-07-0081: 'May ?' -> ''
+     gols_texto 1968-0004: 'May ?' -> ''
+     gols_texto 2004-05-0005: 'Oct/Nov ?' -> ''
+     observacao 2022-23-0048: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2000-01-0018: '' -> 'data desconhecida (RSSSF: "Apr ?")'
+     observacao 2020-21-0001: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2002-03-0021: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2024-25-0008: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2021-22-0022: 'derrota para os dois clubes (decisão fora de campo); placar em campo None-None; corrigido: a federação deu derrota aos dois clubes ("awarded 0-0 loss to both"); em campo, 3-0' -> 'derrota para os dois clubes (decisão fora de campo); corrigido: a federação deu derrota a
+  [conferencia] linhas 79 -> 79; saíram 0; entraram 0; mudaram: gols_com_autor 1
+     gols_com_autor 2002/03: '32' -> '31'
+  [gols] 113 -> 112; partidas com nº de gols mudado 1: [('2002-03-0061', (1, 0))]
+  varreduras: 32 em 10/12 -> 5 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2004/05 2004-10-09 AS Vénus: AS Vénus 6-0 AS Vairao (Fase regular); AS Vénus 1-2 Central Sport (Fase regular)
+    (saiu) 2 jogos no mesmo dia: 2004/05 2004-10-09 Central Sport: AS Pirae 6-0 Central Sport (Fase regular); AS Vénus 1-2 Central Sport (Fase regular)
+    (saiu) texto com None: 2002/03 2002-10-24 AS Vénus x AS Dragon: placar em campo None-None
+    (saiu) texto com None: 2006/07 2006-10-23 AS Tamarii Faa'a x AS Tamarii Temanava: placar em campo None-None
+    (saiu) texto com None: 2007/08 2008-01-25 Central Sport x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2007/08 2008-05-03 AS Tamarii Temanava x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2012/13 2013-03-03 AS Roniu x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2017/18 2018-04-08 AS Tamarii Punaruu x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2018/19 2018-12-01 AS Dragon x AS Tiare Tahiti: placar em campo None-None
+    (saiu) texto com None: 2018/19 2018-12-04 AS Dragon x AS Pirae: placar em campo None-None
+    (saiu) texto com None: 2020/21 2020-10-08 Central Sport x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2021/22 2021-07-16 AS Vénus x AS Tiare Tahiti: placar em campo None-None
+    (saiu) texto com None: 2021/22 2021-12-03 AS Tamarii Punaruu x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2021/22 2021-12-04 AS Mataiea x AS Olympic Mahina: placar em campo None-None
+    (saiu) texto com None: 2021/22 2021-12-04 AS Pirae x AS Tiare Tahiti: derrota para os dois clubes (decisão fora de campo); placar em campo None-None; 
+    (saiu) texto com None: 2021/22 2021-12-04 AS Tamarii Temanava x AS Dragon: placar em campo None-None
+    (saiu) texto com None: 2021/22 2022-05-28 AS Tamarii Temanava x AS Tiare Tahiti: placar em campo None-None
+    (saiu) texto com None: 2022/23 2022-12-17 AS Dragon x AS Olympic Mahina: placar em campo None-None
+    (saiu) texto com None: 2022/23 2023-04-20 AS Pirae x AS Tamarii Temanava: placar em campo None-None
+    (saiu) texto com None: 2022/23 2023-05-06 AS Tamarii Punaruu x AS Pirae: placar em campo None-None
+    (saiu) texto com None: 2023/24 2023-09-15 AS Taiarapu x AS Dragon: placar em campo None-None
+    (saiu) texto com None: 2023/24 2023-10-21 AS Olympic Mahina x AS Pirae: placar em campo None-None
+    (saiu) texto com None: 2024/25 2024-09-20 AS Dragon x AS Taiarapu: placar em campo None-None
+    (saiu) texto com None: 2024/25 2024-09-27 Central Sport x AS Taiarapu: placar em campo None-None
+    (saiu) texto com None: 2024/25 2025-02-22 AS Tefana x AS Mira: placar em campo None-None
+    (saiu) texto com None: 2024/25 2025-06-20 AS Manu-Ura x AS Tefana: placar em campo None-None
+    (saiu) texto com None: 2025/26 2026-05-30 AS Taiarapu x AS Dragon: placar em campo None-None
+===== ncl-1 =====
+total: edições 76 -> 76; jogos 2473 -> 2473; gols 9960 -> 9960; datas vazias 18 -> 14; fora da janela 0 -> 0
+  2002/03: vazias 4->0
+  [partidas] linhas 2473 -> 2473; saíram 0; entraram 0; mudaram: data 11, gols_texto 1, observacao 43
+     data 2023-0102: '2023-08-05' -> '2023-08-06'
+     data 2002-0012: '2002-03-23' -> '2002-06-08'
+     data 2002-03-0062: '' -> '2003-02-15'
+     data 2002-03-0060: '' -> '2003-02-15'
+     data 2023-0101: '2023-08-05' -> '2023-08-06'
+     data 2013-0079: '2013-10-12' -> '2013-10-13'
+     data 2002-03-0061: '' -> '2003-02-15'
+     data 2013-0015: '2013-05-18' -> '2013-08-17'
+     data 2013-0080: '2013-10-12' -> '2013-10-13'
+     data 2004-05-0087: '2005-02-19' -> '2005-02-26'
+     data 2002-03-0059: '' -> '2003-02-15'
+     gols_texto 2023-0100: 'Aug 6]                                      to "tensions"' -> ''
+     observacao 2016-0086: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2008-09-0074: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2012-0075: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2005-06-0042: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2014-0080: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2015-0097: 'placar em campo None-None' -> 'decidido fora de campo'
+  varreduras: 44 em 10/12 -> 4 hoje; novos 0:
+    (saiu) texto com None: 2002 2002-05-20 AS Auteuil x CS Nékoué: placar em campo None-None
+    (saiu) texto com None: 2002/03 2002-12-21 FC Koh x AS Magenta: placar em campo None-None
+    (saiu) texto com None: 2004/05 2005-01-29 Gaïtcha FC x AS Poum: placar em campo None-None
+    (saiu) texto com None: 2005/06 2006-03-04 Stade Koniambo x Thio Sport: placar em campo None-None
+    (saiu) texto com None: 2007/08 2008-05-17 AS Lössi x Thio Sport: placar em campo None-None
+    (saiu) texto com None: 2007/08 2008-05-17 Gaïtcha FC x ACB Poya: placar em campo None-None
+    (saiu) texto com None: 2007/08 2008-05-24 AS Témala-Ouélisse x Gaïtcha FC: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-04-11 AS Mont-Dore x AS Kirikitr: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-04-18 AS Magenta x AS Kirikitr: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-04-25 AS Lössi x AS Kirikitr: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-05-02 AS Kirikitr x AS Mont-Dore: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-05-09 AS Kirikitr x AS Magenta: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-05-16 AS Kirikitr x AS Lössi: placar em campo None-None
+    (saiu) texto com None: 2008/09 2009-06-06 AS Témala-Ouélisse x Hienghène Sport: placar em campo None-None
+    (saiu) texto com None: 2011 2011-02-12 AS Mont-Dore x AS Magenta: placar em campo None-None
+    (saiu) texto com None: 2012 2012-07-28 AS Qanono x AS Mont-Dore: placar em campo None-None
+    (saiu) texto com None: 2012 2012-08-25 AS Kunié x AS Mont-Dore: placar em campo None-None
+    (saiu) texto com None: 2012 2012-10-06 AS Mouli x AS Kunié: placar em campo None-None
+    (saiu) texto com None: 2013 2013-05-18 AS Qanono x AS Grand Nord: placar em campo None-None
+    (saiu) texto com None: 2013 2013-07-20 AS Lössi x Gaïtcha FC: placar em campo None-None
+    (saiu) texto com None: 2013 2013-10-12 Hienghène Sport x AS Qanono: placar em campo None-None
+    (saiu) texto com None: 2013 2013-10-17 SC Ne Drehu x Hienghène Sport: placar em campo None-None
+    (saiu) texto com None: 2013 2013-12-14 AS Qanono x AS Mont-Dore: placar em campo None-None
+    (saiu) texto com None: 2014 2014-05-24 AS Lössi x Thio Sport: placar em campo None-None
+    (saiu) texto com None: 2014 2014-07-31 AGJP x AS Magenta: placar em campo None-None
+    (saiu) texto com None: 2014 2014-08-16 AS Magenta x Gaïtcha FC: placar em campo None-None
+    (saiu) texto com None: 2015 2015-09-19 SC Ne Drehu x FC Bélep: placar em campo None-None
+    (saiu) texto com None: 2016 2016-07-14 AS Tiga Sport x AS Horizon Patho: placar em campo None-None
+    (saiu) texto com None: 2016 2016-07-30 Gaïtcha FC x SC Ne Drehu: placar em campo None-None
+    (saiu) texto com None: 2016 2016-11-26 AS Kunié x AS Tiga Sport: placar em campo None-None
+    (saiu) texto com None: 2016 2016-12-03 AS Lössi x AS Kunié: placar em campo None-None
+    (saiu) texto com None: 2017 2017-07-08 AS Tiga Sport x AS Lössi: placar em campo None-None
+    (saiu) texto com None: 2017 2017-08-12 FC Bélep x AS Tiga Sport: placar em campo None-None
+    (saiu) texto com None: 2017 2017-08-26 AS Mont-Dore x AS Tiga Sport: placar em campo None-None
+    (saiu) texto com None: 2017 2017-12-09 AS Horizon Patho x AS Lössi: placar em campo None-None
+    (saiu) texto com None: 2018 2018-06-09 Hienghène Sport x AS Lössi: placar em campo None-None
+    (saiu) texto com None: 2018 2018-10-20 AS Wetr x AGJP: placar em campo None-None
+    (saiu) texto com None: 2020 2020-07-11 Hienghène Sport x AS Mont-Dore: placar em campo None-None
+    (saiu) texto com None: 2023 2023-08-05 AS Tiga Sport x AS Horizon Patho: placar em campo None-None
+    (saiu) texto com None: 2023 2023-10-07 AS Horizon Patho x AS Qanono: placar em campo None-None
+===== fij-1 =====
+total: edições 50 -> 50; jogos 2175 -> 2175; gols 6719 -> 6719; datas vazias 10 -> 11; fora da janela 0 -> 0
+  1991: vice ''->'Nasinu'; nclas 1->2; clubes -[] +['Nasinu']
+  2006: vazias 0->1
+  [partidas] linhas 2175 -> 2175; saíram 0; entraram 0; mudaram: data 3, gols_texto 5, observacao 16
+     data 2006-0094: '2006-08-27' -> ''
+     data 2006-0104: '2006-09-09' -> '2006-09-10'
+     data 2003-0035: '2003-03-30' -> '2003-04-02'
+     gols_texto 2006-0094: 'tba' -> ''
+     gols_texto 2004-0062: 'Jul 31, Aug 1 - ppd?' -> ''
+     gols_texto 2006-0103: 'Sep 10]                                    Nasinu fielded 6 foreigners' -> ''
+     gols_texto 2003-0034: 'Apr 2]                     originally 1-1' -> ''
+     gols_texto 2006-0093: 'date unknown, between Sep 18 and Oct 4' -> ''
+     observacao 2009-0005: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2018-0002: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2006-0005: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2008-0046: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2009-0051: 'placar em campo None-None' -> 'decidido fora de campo'
+     observacao 2009-0012: 'placar em campo None-None' -> 'decidido fora de campo'
+  [edicoes] linhas 50 -> 50; saíram 0; entraram 0; mudaram: formato 1, num_clubes 1, observacao 2, vice 1
+     formato 1991: 'só o campeão (sem jogos nem tabela)' -> 'só o campeão e o vice (sem jogos nem tabela)'
+     num_clubes 1991: '1' -> '2'
+     observacao 1991: 'só o campeão na RSSSF' -> 'só o campeão e o vice na RSSSF; a página fiji91 (que a lista de campeões não liga) dá o vice, Nasinu, e os semifinalistas eliminados, Nadroga e Ba (a liga terminou com um mata-mata de 4); o Suva, último, ficou na 1ª divisão ao ganhar a repescagem do 
+     observacao 1996: 'só o campeão na RSSSF' -> 'só o campeão na RSSSF; a página fiji96 (que a lista de campeões não liga): "Rewa beat Lami to remain at top level" (repescagem)'
+     vice 1991: '' -> 'Nasinu'
+  [classificacao_final] linhas 353 -> 354; saíram 0; entraram 1; mudaram: 
+     entraram (amostra): [('1991', 'Nasinu')]
+  [conferencia] linhas 50 -> 50; saíram 0; entraram 0; mudaram: gols_com_autor 1
+     gols_com_autor 2004: '8' -> '5'
+  [gols] 194 -> 191; partidas com nº de gols mudado 1: [('2004-0060', (3, 0))]
+  varreduras: 62 em 10/12 -> 46 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2006 2006-08-27 Nasinu: Labasa 1-3 Nasinu (Fase única); Nasinu 1-5 Rewa (Fase única)
+    (saiu) texto com None: 1998 1998-09-04 Rewa x Lautoka: placar em campo None-None
+    (saiu) texto com None: 2001 2001-02-24 Lautoka x Rewa: placar em campo None-None
+    (saiu) texto com None: 2001 2001-03-03 Lautoka x Rewa: placar em campo None-None
+    (saiu) texto com None: 2001 2001-03-24 Lautoka x Tavua: placar em campo None-None
+    (saiu) texto com None: 2001 2001-06-16 Nasinu x Lautoka: placar em campo None-None
+    (saiu) texto com None: 2003 2003-03-30 Nadroga x Tavua: placar em campo None-None
+    (saiu) texto com None: 2006 2006-03-05 Nadroga x Rewa: placar em campo None-None
+    (saiu) texto com None: 2006 2006-09-09 Nasinu x Nadi: placar em campo None-None
+    (saiu) texto com None: 2008 2008-06-20 Rewa x Labasa: placar em campo None-None
+    (saiu) texto com None: 2009 2009-03-01 Nasinu x Labasa: placar em campo None-None
+    (saiu) texto com None: 2009 2009-03-14 Tavua x Lautoka: placar em campo None-None
+    (saiu) texto com None: 2009 2009-06-27 Tavua x Nasinu: placar em campo None-None
+    (saiu) texto com None: 2009 2009-09-27 Tavua x Navua: placar em campo None-None
+    (saiu) texto com None: 2010 2010-06-25 Nadi x Ba FC: placar em campo None-None
+    (saiu) texto com None: 2018 2018-01-14 Nadi x Ba FC: placar em campo None-None
+===== png-1 =====
+total: edições 19 -> 19; jogos 1337 -> 1337; gols 4704 -> 4704; datas vazias 1 -> 1; fora da janela 0 -> 0
+  [classificacao_final] linhas 196 -> 196; saíram 0; entraram 0; mudaram: fonte 2
+     fonte ('2014', 'Admiralty Island'): 'RSSSF (png2014, linha 27)' -> 'Wikipédia (en), 2014 Papua New Guinea National Soccer League (a RSSSF não conta o replay)'
+     fonte ('2014', 'Lae City'): 'RSSSF (png2014, linha 27)' -> 'Wikipédia (en), 2014 Papua New Guinea National Soccer League (a RSSSF não conta o replay)'
+  [tabelas_publicadas] linhas 200 -> 200; saíram 0; entraram 0; mudaram: fonte 2
+     fonte ('2014', 'Fase regular', '', 'Admiralty Palaiau FC (Port Moresby)'): 'RSSSF (png2014, linha 27)' -> 'Wikipédia (en), 2014 Papua New Guinea National Soccer League (a RSSSF não conta o replay)'
+     fonte ('2014', 'Fase regular', '', 'Lae FC (Lae)'): 'RSSSF (png2014, linha 27)' -> 'Wikipédia (en), 2014 Papua New Guinea National Soccer League (a RSSSF não conta o replay)'
+  varreduras: 5 em 10/12 -> 5 hoje; novos 0:
+===== sol-1 =====
+total: edições 25 -> 25; jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 3 -> 3; fora da janela 0 -> 0
+  [partidas] linhas 1464 -> 1464; saíram 0; entraram 0; mudaram: data 4, observacao 2
+     data 2009-10-0024: '2010-05-24' -> '2010-05-25'
+     data 2009-10-0023: '2010-05-24' -> '2010-05-25'
+     data 2009-10-0022: '2010-05-24' -> '2010-05-25'
+     data 2009-10-0025: '2010-05-24' -> '2010-05-25'
+     observacao 2009-10-0022: '' -> 'postponed from May 21 due to unplayable pitch'
+     observacao 2009-10-0021: 'May 25 - postponed from May 21 due to unplayable pitch' -> ''
+  varreduras: 11 em 10/12 -> 6 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2009/10 2010-05-24 KOSSA: KOSSA 4-1 Naha (Fase de grupos); KOSSA 5-1 Soloso (Fase de grupos)
+    (saiu) 2 jogos no mesmo dia: 2009/10 2010-05-24 Naha: KOSSA 4-1 Naha (Fase de grupos); Naha 2-2 SIPA (Fase de grupos)
+    (saiu) 2 jogos no mesmo dia: 2009/10 2010-05-24 Northern United Malaita: Northern United Malaita 2-0 Harbour Lights (Fase de grupos); Ka'arua 1-4 Northern United Malaita (Fase de grupos)
+    (saiu) 2 jogos no mesmo dia: 2009/10 2010-05-24 SIPA: Soloso 2-2 SIPA (Fase de grupos); Naha 2-2 SIPA (Fase de grupos)
+    (saiu) 2 jogos no mesmo dia: 2009/10 2010-05-24 Soloso: Soloso 2-2 SIPA (Fase de grupos); KOSSA 5-1 Soloso (Fase de grupos)
+===== van-1 =====
+total: edições 16 -> 16; jogos 259 -> 259; gols 1230 -> 1230; datas vazias 0 -> 0; fora da janela 1 -> 1
+  varreduras: 0 em 10/12 -> 0 hoje; novos 0:
+===== cok-1 =====
+total: edições 53 -> 53; jogos 817 -> 817; gols 3679 -> 3679; datas vazias 18 -> 20; fora da janela 0 -> 0
+  2001: vazias 0->2
+  [partidas] linhas 817 -> 817; saíram 0; entraram 0; mudaram: data 3, gols_texto 1, observacao 5
+     data 2004-0005: '2004-09-11' -> '2004-09-22'
+     data 2001-0006: '2001-11-08' -> ''
+     data 2001-0005: '2001-11-08' -> ''
+     gols_texto 2004-0001: 'Sep 4? (before Sep 11)' -> ''
+     observacao 2004-0004: 'Sep 22? (postponed from Sep 11)' -> ''
+     observacao 2004-0005: '' -> 'postponed from Sep 11; data aproximada (RSSSF)'
+     observacao 2001-0006: '' -> 'data desconhecida (RSSSF: "Nov ?")'
+     observacao 2001-0005: '' -> 'data desconhecida (RSSSF: "Nov ?")'
+     observacao 2004-0002: '' -> 'before Sep 11; data aproximada (RSSSF)'
+  varreduras: 0 em 10/12 -> 0 hoje; novos 0:
+===== sam-1 =====
+total: edições 36 -> 36; jogos 1451 -> 1451; gols 7306 -> 7306; datas vazias 37 -> 39; fora da janela 0 -> 0
+  2023: vazias 0->2
+  [partidas] linhas 1451 -> 1451; saíram 0; entraram 0; mudaram: data 2, observacao 1
+     data 2023-0033: '2023-06-06' -> ''
+     data 2023-0034: '2023-06-06' -> ''
+     observacao 2023-0032: 'postponed from Jun 7' -> ''
+  varreduras: 1 em 10/12 -> 1 hoje; novos 0:

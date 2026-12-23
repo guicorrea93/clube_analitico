@@ -1,0 +1,79 @@
+id,data,hora,mandante,visitante,mandante_id,visitante_id,gols_mandante,gols_visitante,resultado,fase,rodada,url
+5825466,2016-06-23,,Amicale,Shepherds United,27206,115812,4,1,4-1,R1,1,https://www.ogol.com.br/jogo/2016-06-23-amicale-shepherds-united/5825466
+5825467,2016-06-24,,Ifira Black Bird FC,Spirit 08 FC,27824,64937,1,0,1-0,R1,1,https://www.ogol.com.br/jogo/2016-06-24-ifira-black-bird-fc-spirit-08-fc/5825467
+5825468,2016-06-24,,Tafea FC,Tupuji Imere,17491,27825,2,1,2-1,R1,1,https://www.ogol.com.br/jogo/2016-06-24-tafea-fc-tupuji-imere/5825468
+5825469,2016-06-25,,Erakor Golden Star,Mauriki FC,27823,98049,9,1,9-1,R1,1,https://www.ogol.com.br/jogo/2016-06-25-erakor-golden-star-mauriki-fc/5825469
+5825470,2016-06-30,,Erakor Golden Star,Sia Raga FC,27823,98035,3,0,3-0,R2,2,https://www.ogol.com.br/jogo/2016-06-30-erakor-golden-star-sia-raga-fc/5825470
+5825471,2016-08-01,,Tafea FC,Mauriki FC,17491,98049,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2016-08-01-tafea-fc-mauriki-fc/5825471
+5825472,2016-08-01,,Tupuji Imere,Spirit 08 FC,27825,64937,5,0,5-0,R2,2,https://www.ogol.com.br/jogo/2016-08-01-tupuji-imere-spirit-08-fc/5825472
+5825473,2016-08-02,,Ifira Black Bird FC,Shepherds United,27824,115812,1,0,1-0,R2,2,https://www.ogol.com.br/jogo/2016-08-02-ifira-black-bird-fc-shepherds-united/5825473
+5825474,2016-08-04,,Sia Raga FC,Ifira Black Bird FC,98035,27824,2,3,2-3,R3,3,https://www.ogol.com.br/jogo/2016-08-04-sia-raga-fc-ifira-black-bird-fc/5825474
+5825475,2016-08-05,,Mauriki FC,Tupuji Imere,98049,27825,1,1,1-1,R3,3,https://www.ogol.com.br/jogo/2016-08-05-mauriki-fc-tupuji-imere/5825475
+5825476,2016-08-05,,Amicale,Erakor Golden Star,27206,27823,0,5,0-5,R3,3,https://www.ogol.com.br/jogo/2016-08-05-amicale-erakor-golden-star/5825476
+5825477,2016-08-06,,Shepherds United,Tafea FC,115812,17491,1,3,1-3,R3,3,https://www.ogol.com.br/jogo/2016-08-06-shepherds-united-tafea-fc/5825477
+5825478,2016-08-11,,Shepherds United,Erakor Golden Star,115812,27823,0,5,0-5,R4,4,https://www.ogol.com.br/jogo/2016-08-11-shepherds-united-erakor-golden-star/5825478
+5825479,2016-08-12,,Amicale,Sia Raga FC,27206,98035,1,1,1-1,R4,4,https://www.ogol.com.br/jogo/2016-08-12-amicale-sia-raga-fc/5825479
+5825480,2016-08-12,,Mauriki FC,Ifira Black Bird FC,98049,27824,1,2,1-2,R4,4,https://www.ogol.com.br/jogo/2016-08-12-mauriki-fc-ifira-black-bird-fc/5825480
+5825481,2016-08-12,,Spirit 08 FC,Tafea FC,64937,17491,0,3,0-3,R4,4,https://www.ogol.com.br/jogo/2016-08-12-spirit-08-fc-tafea-fc/5825481
+5825482,2016-09-22,,Shepherds United,Spirit 08 FC,115812,64937,1,3,1-3,R5,5,https://www.ogol.com.br/jogo/2016-09-22-shepherds-united-spirit-08-fc/5825482
+5825483,2016-09-23,,Sia Raga FC,Tupuji Imere,98035,27825,2,3,2-3,R5,5,https://www.ogol.com.br/jogo/2016-09-23-sia-raga-fc-tupuji-imere/5825483
+5825484,2016-09-23,,Erakor Golden Star,Ifira Black Bird FC,27823,27824,1,0,1-0,R5,5,https://www.ogol.com.br/jogo/2016-09-23-erakor-golden-star-ifira-black-bird-fc/5825484
+5825485,2016-09-23,,Amicale,Tafea FC,27206,17491,1,1,1-1,R5,5,https://www.ogol.com.br/jogo/2016-09-23-amicale-tafea-fc/5825485
+5825486,2016-09-29,,Ifira Black Bird FC,Amicale,27824,27206,1,4,1-4,R6,6,https://www.ogol.com.br/jogo/2016-09-29-ifira-black-bird-fc-amicale/5825486
+5825487,2016-09-30,,Spirit 08 FC,Mauriki FC,64937,98049,0,2,0-2,R6,6,https://www.ogol.com.br/jogo/2016-09-30-spirit-08-fc-mauriki-fc/5825487
+5825488,2016-09-30,,Tafea FC,Sia Raga FC,17491,98035,2,1,2-1,R6,6,https://www.ogol.com.br/jogo/2016-09-30-tafea-fc-sia-raga-fc/5825488
+5825489,2016-09-30,,Tupuji Imere,Shepherds United,27825,115812,5,1,5-1,R6,6,https://www.ogol.com.br/jogo/2016-09-30-tupuji-imere-shepherds-united/5825489
+5825490,2016-10-03,,Spirit 08 FC,Erakor Golden Star,64937,27823,1,3,1-3,R7,7,https://www.ogol.com.br/jogo/2016-10-03-spirit-08-fc-erakor-golden-star/5825490
+5825491,2016-10-04,,Shepherds United,Sia Raga FC,115812,98035,1,3,1-3,R7,7,https://www.ogol.com.br/jogo/2016-10-04-shepherds-united-sia-raga-fc/5825491
+5825492,2016-10-04,,Mauriki FC,Amicale,98049,27206,0,4,0-4,R7,7,https://www.ogol.com.br/jogo/2016-10-04-mauriki-fc-amicale/5825492
+5825493,2016-10-04,,Tupuji Imere,Ifira Black Bird FC,27825,27824,1,2,1-2,R7,7,https://www.ogol.com.br/jogo/2016-10-04-tupuji-imere-ifira-black-bird-fc/5825493
+5825494,2016-10-07,,Mauriki FC,Shepherds United,98049,115812,0,5,0-5,R8,8,https://www.ogol.com.br/jogo/2016-10-07-mauriki-fc-shepherds-united/5825494
+5825495,2016-10-07,,Tupuji Imere,Amicale,27825,27206,1,1,1-1,R8,8,https://www.ogol.com.br/jogo/2016-10-07-tupuji-imere-amicale/5825495
+5825496,2016-10-07,,Tafea FC,Erakor Golden Star,17491,27823,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2016-10-07-tafea-fc-erakor-golden-star/5825496
+5825497,2016-10-10,,Sia Raga FC,Mauriki FC,98035,98049,1,2,1-2,R8,8,https://www.ogol.com.br/jogo/2016-10-10-sia-raga-fc-mauriki-fc/5825497
+5825498,2016-10-11,,Amicale,Spirit 08 FC,27206,64937,5,0,5-0,R9,9,https://www.ogol.com.br/jogo/2016-10-11-amicale-spirit-08-fc/5825498
+5825499,2016-10-12,,Erakor Golden Star,Tupuji Imere,27823,27825,2,1,2-1,R9,9,https://www.ogol.com.br/jogo/2016-10-12-erakor-golden-star-tupuji-imere/5825499
+5825500,2016-10-13,,Ifira Black Bird FC,Tafea FC,27824,17491,1,2,1-2,R9,9,https://www.ogol.com.br/jogo/2016-10-13-ifira-black-bird-fc-tafea-fc/5825500
+5825501,2016-10-16,,Spirit 08 FC,Sia Raga FC,64937,98035,0,3,0-3,R9,9,https://www.ogol.com.br/jogo/2016-10-16-spirit-08-fc-sia-raga-fc/5825501
+5825502,2016-10-17,,Mauriki FC,Erakor Golden Star,98049,27823,1,3,1-3,R10,10,https://www.ogol.com.br/jogo/2016-10-17-mauriki-fc-erakor-golden-star/5825502
+5825503,2016-10-18,,Shepherds United,Amicale,115812,27206,0,5,0-5,R10,10,https://www.ogol.com.br/jogo/2016-10-18-shepherds-united-amicale/5825503
+5825504,2016-10-20,,Sia Raga FC,Erakor Golden Star,98035,27823,1,1,1-1,R10,10,https://www.ogol.com.br/jogo/2016-10-20-sia-raga-fc-erakor-golden-star/5825504
+5825505,2016-10-21,,Shepherds United,Ifira Black Bird FC,115812,27824,2,2,2-2,R10,10,https://www.ogol.com.br/jogo/2016-10-21-shepherds-united-ifira-black-bird-fc/5825505
+5825506,2016-10-21,,Spirit 08 FC,Tupuji Imere,64937,27825,1,6,1-6,R11,11,https://www.ogol.com.br/jogo/2016-10-21-spirit-08-fc-tupuji-imere/5825506
+5825507,2016-10-21,,Mauriki FC,Tafea FC,98049,17491,0,2,0-2,R11,11,https://www.ogol.com.br/jogo/2016-10-21-mauriki-fc-tafea-fc/5825507
+5825508,2016-10-24,,Spirit 08 FC,Ifira Black Bird FC,64937,27824,2,3,2-3,R11,11,https://www.ogol.com.br/jogo/2016-10-24-spirit-08-fc-ifira-black-bird-fc/5825508
+5825509,2016-10-25,,Tupuji Imere,Tafea FC,27825,17491,3,2,3-2,R11,11,https://www.ogol.com.br/jogo/2016-10-25-tupuji-imere-tafea-fc/5825509
+5825510,2016-10-28,,Tafea FC,Shepherds United,17491,115812,2,1,2-1,R12,12,https://www.ogol.com.br/jogo/2016-10-28-tafea-fc-shepherds-united/5825510
+5825511,2016-10-28,,Tupuji Imere,Mauriki FC,27825,98049,5,0,5-0,R12,12,https://www.ogol.com.br/jogo/2016-10-28-tupuji-imere-mauriki-fc/5825511
+5825512,2016-10-28,,Erakor Golden Star,Amicale,27823,27206,0,0,0-0,R12,12,https://www.ogol.com.br/jogo/2016-10-28-erakor-golden-star-amicale/5825512
+5825513,2016-11-01,,Erakor Golden Star,Shepherds United,27823,115812,4,1,4-1,R12,12,https://www.ogol.com.br/jogo/2016-11-01-erakor-golden-star-shepherds-united/5825513
+5825514,2016-11-02,,Sia Raga FC,Amicale,98035,27206,0,4,0-4,R13,13,https://www.ogol.com.br/jogo/2016-11-02-sia-raga-fc-amicale/5825514
+5825515,2016-11-04,,Spirit 08 FC,Shepherds United,64937,115812,2,1,2-1,R13,13,https://www.ogol.com.br/jogo/2016-11-04-spirit-08-fc-shepherds-united/5825515
+5825516,2016-11-04,,Tupuji Imere,Sia Raga FC,27825,98035,1,2,1-2,R13,13,https://www.ogol.com.br/jogo/2016-11-04-tupuji-imere-sia-raga-fc/5825516
+5825517,2016-11-04,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,1,1,1-1,R13,13,https://www.ogol.com.br/jogo/2016-11-04-ifira-black-bird-fc-erakor-golden-star/5825517
+5825518,2016-11-05,,Tafea FC,Amicale,17491,27206,0,0,0-0,R14,14,https://www.ogol.com.br/jogo/2016-11-05-tafea-fc-amicale/5825518
+5825519,2016-11-07,,Ifira Black Bird FC,Mauriki FC,27824,98049,3,0,3-0,R14,14,https://www.ogol.com.br/jogo/2016-11-07-ifira-black-bird-fc-mauriki-fc/5825519
+5825520,2016-11-08,,Tafea FC,Spirit 08 FC,17491,64937,3,0,3-0,R14,14,https://www.ogol.com.br/jogo/2016-11-08-tafea-fc-spirit-08-fc/5825520
+5825521,2016-11-10,,Amicale,Ifira Black Bird FC,27206,27824,0,0,0-0,R14,14,https://www.ogol.com.br/jogo/2016-11-10-amicale-ifira-black-bird-fc/5825521
+5825522,2016-11-11,,Mauriki FC,Spirit 08 FC,98049,64937,2,1,2-1,R15,15,https://www.ogol.com.br/jogo/2016-11-11-mauriki-fc-spirit-08-fc/5825522
+5825523,2016-11-11,,Sia Raga FC,Tafea FC,98035,17491,2,2,2-2,R15,15,https://www.ogol.com.br/jogo/2016-11-11-sia-raga-fc-tafea-fc/5825523
+5825524,2016-11-11,,Shepherds United,Tupuji Imere,115812,27825,1,4,1-4,R15,15,https://www.ogol.com.br/jogo/2016-11-11-shepherds-united-tupuji-imere/5825524
+5825525,2016-11-14,,Sia Raga FC,Shepherds United,98035,115812,2,2,2-2,R15,15,https://www.ogol.com.br/jogo/2016-11-14-sia-raga-fc-shepherds-united/5825525
+5825526,2016-11-15,,Amicale,Mauriki FC,27206,98049,3,1,3-1,R16,16,https://www.ogol.com.br/jogo/2016-11-15-amicale-mauriki-fc/5825526
+5825527,2016-11-17,,Sia Raga FC,Spirit 08 FC,98035,64937,1,2,1-2,R16,16,https://www.ogol.com.br/jogo/2016-11-17-sia-raga-fc-spirit-08-fc/5825527
+5825528,2016-11-18,,Shepherds United,Mauriki FC,115812,98049,2,4,2-4,R16,16,https://www.ogol.com.br/jogo/2016-11-18-shepherds-united-mauriki-fc/5825528
+5825529,2016-11-18,,Amicale,Tupuji Imere,27206,27825,5,0,5-0,R16,16,https://www.ogol.com.br/jogo/2016-11-18-amicale-tupuji-imere/5825529
+5825530,2016-11-18,,Erakor Golden Star,Tafea FC,27823,17491,1,0,1-0,R17,17,https://www.ogol.com.br/jogo/2016-11-18-erakor-golden-star-tafea-fc/5825530
+5825531,2016-11-21,,Erakor Golden Star,Spirit 08 FC,27823,64937,5,1,5-1,R17,17,https://www.ogol.com.br/jogo/2016-11-21-erakor-golden-star-spirit-08-fc/5825531
+5825532,2016-11-22,,Ifira Black Bird FC,Tupuji Imere,27824,27825,1,3,1-3,R17,17,https://www.ogol.com.br/jogo/2016-11-22-ifira-black-bird-fc-tupuji-imere/5825532
+5825533,2016-11-24,,Mauriki FC,Sia Raga FC,98049,98035,0,0,0-0,R17,17,https://www.ogol.com.br/jogo/2016-11-24-mauriki-fc-sia-raga-fc/5825533
+5825534,2016-11-25,,Spirit 08 FC,Amicale,64937,27206,1,2,1-2,R18,18,https://www.ogol.com.br/jogo/2016-11-25-spirit-08-fc-amicale/5825534
+5825535,2016-11-25,,Tafea FC,Ifira Black Bird FC,17491,27824,0,0,0-0,R18,18,https://www.ogol.com.br/jogo/2016-11-25-tafea-fc-ifira-black-bird-fc/5825535
+5825536,2016-11-25,,Tupuji Imere,Erakor Golden Star,27825,27823,0,0,0-0,R18,18,https://www.ogol.com.br/jogo/2016-11-25-tupuji-imere-erakor-golden-star/5825536
+5825537,2016-11-27,,Ifira Black Bird FC,Sia Raga FC,27824,98035,2,0,2-0,R18,18,https://www.ogol.com.br/jogo/2016-11-27-ifira-black-bird-fc-sia-raga-fc/5825537
+5848257,2016-12-03,,Erakor Golden Star,Amicale,27823,27206,0,0,0-0,A,,https://www.ogol.com.br/jogo/2016-12-03-erakor-golden-star-amicale/5848257
+5848258,2016-12-03,,Tafea FC,Ifira Black Bird FC,17491,27824,0,0,0-0,A,,https://www.ogol.com.br/jogo/2016-12-03-tafea-fc-ifira-black-bird-fc/5848258
+5848259,2016-12-10,,Erakor Golden Star,Tafea FC,27823,17491,1,1,1-1,A,,https://www.ogol.com.br/jogo/2016-12-10-erakor-golden-star-tafea-fc/5848259
+5848260,2016-12-10,,Amicale,Ifira Black Bird FC,27206,27824,0,0,0-0,A,,https://www.ogol.com.br/jogo/2016-12-10-amicale-ifira-black-bird-fc/5848260
+5848261,2016-12-17,,Amicale,Tafea FC,27206,17491,3,2,3-2,A,,https://www.ogol.com.br/jogo/2016-12-17-amicale-tafea-fc/5848261
+5848262,2016-12-17,,Ifira Black Bird FC,Erakor Golden Star,27824,27823,0,4,0-4,A,,https://www.ogol.com.br/jogo/2016-12-17-ifira-black-bird-fc-erakor-golden-star/5848262
